@@ -1,7 +1,7 @@
 {
   "title": "厳島の戦い 四千で二万を破った毛利元就",
   "date": "2026-11-28",
-  "stage": "find",
+  "stage": "render",
   "issue": 99,
   "style": "band",
   "kicker": "戦国の物語",
@@ -55,7 +55,19 @@
           "text": "五十九歳の毛利元就は、わずか四千の兵で、二万の大軍を打ち破りました。",
           "quote": true
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "5-5",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.45
+          ]
+        }
+      ],
+      "cut": "hard",
+      "why": "Mở bằng cổng torii Itsukushima giữa biển lúc hoàng hôn."
     },
     {
       "label": "相手",
@@ -71,7 +83,26 @@
           "say": "あいては、しゅくんをうって、さいごくいちのだいみょう・おおうちけをのっとった、すえはるかたです。"
         },
         "兵の数は五倍、まともに戦えば勝ち目はありません。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "1-4",
+          "move": "pan-right",
+          "depth": false
+        },
+        {
+          "pick": "3-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "fit": "contain",
+          "depth": false
+        }
+      ],
+      "cut": "slide",
+      "why": "Bản đồ trận Itsukushima, rồi chân dung Sue Harukata."
     },
     {
       "label": "謀略",
@@ -82,7 +113,31 @@
           "text": "元就はまず、陶の重臣・江良房栄が毛利に寝返るといううわさを流し、陶晴賢自身の手で斬らせました。",
           "say": "もとなりはまず、すえのじゅうしん・えらふさひでがもうりにねがえるといううわさをながし、すえはるかたじしんのてできらせました。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "2-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.7
+          ],
+          "fit": "contain",
+          "depth": false
+        },
+        {
+          "pick": "2-16",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "fit": "contain",
+          "depth": false
+        }
+      ],
+      "cut": "dip",
+      "why": "Motonari và các gia thần: mưu tung tin đồn."
     },
     {
       "label": "厳島の城",
@@ -98,7 +153,25 @@
           "say": "すえはるかたはそのしろをおとそうと、にまんのへいをつれてしまへわたりました。"
         },
         "狭い島に、大軍が詰め込まれたのです。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "1-7",
+          "move": "push-in"
+        },
+        {
+          "pick": "6-1",
+          "move": "pan-right",
+          "depth": false
+        },
+        {
+          "pick": "1-12",
+          "move": "pan-left",
+          "depth": false
+        }
+      ],
+      "cut": "zoom",
+      "why": "Di tích thành Miyao, quân Sue vượt biển sang đảo."
     },
     {
       "label": "嵐",
@@ -111,7 +184,28 @@
           "say": "もとなりはあらしのなかをふねでしまのうらがわへわたり、やまをこえてすえぐんのはいごにまわります。"
         },
         "海は村上水軍がふさぎ、逃げ道はありません。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "1-8",
+          "move": "push-in",
+          "focus": [
+            0.6,
+            0.75
+          ],
+          "depth": false
+        },
+        {
+          "pick": "12-4",
+          "move": "pan-left"
+        },
+        {
+          "pick": "14-6",
+          "move": "push-in"
+        }
+      ],
+      "cut": "flash",
+      "why": "Đêm bão, thuyền vượt biển, đường núi Hakuchi-o."
     },
     {
       "label": "奇襲",
@@ -127,7 +221,26 @@
           "say": "すえはるかたはふねをさがしてはまをさまよい、さんじゅうごさいでじがいします。"
         },
         "戦いは、わずか一日で終わりました。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "6-8",
+          "move": "pan-right",
+          "depth": false
+        },
+        {
+          "pick": "1-11",
+          "move": "pan-left",
+          "depth": false
+        },
+        {
+          "pick": "1-2",
+          "move": "pan-right",
+          "depth": false
+        }
+      ],
+      "cut": "flash",
+      "why": "Tranh trận đánh: đánh úp từ hai phía."
     },
     {
       "label": "その後",
@@ -146,7 +259,27 @@
           "text": "そして毛利家の長州藩から、のちに明治維新の志士たちが生まれるのです。",
           "say": "そしてもうりけのちょうしゅうはんから、のちにめいじいしんのししたちがうまれるのです。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "5-16",
+          "move": "push-in"
+        },
+        {
+          "pick": "18-2",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        },
+        {
+          "pick": "16-6",
+          "move": "pan-right"
+        }
+      ],
+      "cut": "dip",
+      "why": "Hòn đảo thiêng, tượng Motonari, thành Hagi của phiên Chōshū."
     }
   ]
 }
