@@ -51,7 +51,18 @@
           "say": "トップスリー！いつの間にか消えた、日本のチェーン店。",
           "quote": true
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "5-15",
+          "focus": [
+            0.4,
+            0.5
+          ],
+          "move": "push-in"
+        }
+      ],
+      "why": "Mở đầu: tiệm Cowboy Kazoku sáng đèn buổi tối, ảnh nét, gợi hoài niệm."
     },
     {
       "label": "第3位",
@@ -64,7 +75,42 @@
           "say": "だいさんいは、こぞうずし。お祝いの日に、手軽にお寿司を持ち帰れる店として、せんきゅうひゃくはちじゅうななねんには全国に、にせんさんびゃくてん。持ち帰り寿司の代名詞でした。"
         },
         "ところが、コンビニやスーパーのお寿司、そして回転寿司が広がると、街角の店は一つ、また一つと姿を消していきました。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "1-1",
+          "focus": [
+            0.2,
+            0.6
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "15-1",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "4-1",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "3-18",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pull-back"
+        }
+      ],
+      "why": "Kozo Sushi: tiệm đầu phố, hộp sushi mang về (phim gốc), sushi băng chuyền, biển cậu bé Kozo ngày xưa."
     },
     {
       "label": "第2位",
@@ -80,7 +126,43 @@
           "text": "2015年には39店舗まで広がりましたが、2020年には18店舗のうち11店舗が一度に閉店。そして2022年6月、最後の店舗が閉まりました。",
           "say": "にせんじゅうごねんには、さんじゅうきゅうてんぽまで広がりましたが、にせんにじゅうねんには、ジューハッテンポのうち、じゅういちてんぽが一度に閉店。そしてにせんにじゅうにねんろくがつ、最後の店舗が閉まりました。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "5-2",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "6-4",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "5-16",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "8-2",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "move": "pull-back",
+          "depth": false
+        }
+      ],
+      "why": "Cowboy Kazoku: tiệm ban ngày, hamburg trên chảo gang, bên trong kiểu miền Tây, thông báo đóng tiệm Kasuga 2/2022."
     },
     {
       "label": "第1位",
@@ -104,7 +186,46 @@
           "text": "ところが1993年ごろ、約20年の歴史に幕を下ろしました。あなたは、この中のお店、いくつ覚えていますか？",
           "say": "ところがせんきゅうひゃくきゅうじゅうさんねんごろ、やくにじゅうねんの歴史に幕を下ろしました。あなたは、この中のお店、いくつ覚えていますか？"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "19-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "12-1",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "9-11",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "20-1",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pull-back"
+        }
+      ],
+      "why": "Glicoa: quầy tiệm năm xưa (phim gốc), McDonald's Ginza 1971, taiyaki và mì xào trong giấy Glicoa, tiệm Glicoa ven đường."
     }
-  ]
+  ],
+  "music": {
+    "pick": "13-1",
+    "volume": 0.7
+  }
 }

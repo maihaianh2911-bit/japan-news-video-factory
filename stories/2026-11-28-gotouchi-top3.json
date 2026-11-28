@@ -32,7 +32,8 @@
     "file:stories/media/2026-11-28-gotouchi-top3/v-goya-tamago.mp4",
     "file:stories/media/2026-11-28-gotouchi-top3/v-goya-sara.mp4",
     "file:stories/media/2026-11-28-gotouchi-top3/v-ankake-age.mp4",
-    "file:stories/media/2026-11-28-gotouchi-top3/v-ankake-itame.mp4"
+    "file:stories/media/2026-11-28-gotouchi-top3/v-ankake-itame.mp4",
+    "file:stories/media/2026-11-28-gotouchi-top3/web-tong.jpg"
   ],
   "scenes": [
     {
@@ -43,7 +44,33 @@
           "text": "トップ3！期待して食べたらガッカリした、ご当地グルメ。",
           "say": "トップスリー！期待して食べたらガッカリした、ご当地グルメ。"
         }
-      ]
+      ],
+      "product": {
+        "pick": "17-1",
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "photo": [
+        {
+          "pick": "1-7",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "4-9",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pull-back"
+        }
+      ],
+      "why": "Mở đầu: ảnh ghép 3 món, bát mì đen Toyama, rồi đĩa xào mướp đắng."
     },
     {
       "label": "第3位",
@@ -56,7 +83,49 @@
         },
         "ところが一口すすった瞬間、口いっぱいに広がるのは、強烈なしょっぱさ。スープを残して帰る観光客も少なくありません。",
         "実はこのラーメン、戦後の復興工事で汗を流す人たちの塩分補給のために、ご飯のおかずとして生まれた一杯。地元の人にとっては、これが普通の味なんです。"
-      ]
+      ],
+      "product": {
+        "pick": "2-4",
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "photo": [
+        {
+          "pick": "11-1",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "2-8",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "12-1",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "1-13",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pull-back"
+        }
+      ],
+      "why": "Mì Toyama Black: nước dùng đen (phim gốc), gắp sợi mì, miếng thịt (phim gốc), bát mì kèm cơm."
     },
     {
       "label": "第2位",
@@ -69,7 +138,49 @@
         },
         "ゴーヤーの苦味が、豆腐も卵も押しのけて、いつまでも口の中に残るんです。",
         "チャンプルーは、沖縄の言葉で「混ぜこぜ」。好きな人にはたまらない夏の定番ですが、苦手な人にとっては、まさに試練の一皿です。"
-      ]
+      ],
+      "product": {
+        "pick": "4-5",
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "photo": [
+        {
+          "pick": "13-1",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "5-14",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "14-1",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "4-9",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pull-back"
+        }
+      ],
+      "why": "Goya Champuru: đổ trứng vào chảo (phim gốc), quả mướp đắng, đĩa món xào (phim gốc), đĩa xào kèm bia Orion."
     },
     {
       "label": "第1位",
@@ -85,7 +196,53 @@
           "say": "直径にてんにミリのごくぶとめんをラードで炒め、そこにピリッとコショウの効いた、とろみの強いソースがたっぷり。"
         },
         "名古屋の人は「これぞ名古屋の味」と胸を張りますが、初めての人は思わず聞き返します。「これ、本当にスパゲッティ？」"
-      ]
+      ],
+      "product": {
+        "pick": "7-7",
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "photo": [
+        {
+          "pick": "15-1",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "8-2",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "16-1",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "7-9",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pull-back"
+        }
+      ],
+      "why": "Mì Ý sốt sệt: rán sợi mì to (phim gốc), đĩa mì quán Yokoi, xào mì (phim gốc), đĩa mì có tôm chiên."
     }
-  ]
+  ],
+  "music": {
+    "pick": "10-1",
+    "volume": 0.7
+  }
 }
