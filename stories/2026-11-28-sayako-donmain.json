@@ -30,7 +30,26 @@
           "quote": true
         }
       ],
-      "era": "母と娘"
+      "era": "1970年代",
+      "photo": [
+        {
+          "pick": "20-1",
+          "move": "push-in",
+          "focus": [
+            0.46,
+            0.05
+          ]
+        },
+        {
+          "pick": "6-2",
+          "move": "pan-left",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "why": "Bà Michiko cười bên bé Sayako ở Karuizawa, rồi bà ngồi chơi với Sayako lúc mới biết đi."
     },
     {
       "label": "特別な夜",
@@ -41,7 +60,24 @@
           "say": "その、むすめが、とついで、じゅうよねんご、りょうへいかは、ある、とくべつな、よるに、かのじょの、いえを、たずねます。"
         }
       ],
-      "era": "2019年"
+      "era": "平成",
+      "photo": [
+        {
+          "pick": "2-2",
+          "move": "push-in",
+          "fit": "contain"
+        },
+        {
+          "pick": "12-8",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "why": "Hai ông bà Thiên hoàng thời Heisei, rồi cảnh hai người đi thăm, bà cầm bó hoa.",
+      "cut": "dip"
     },
     {
       "label": "サーヤ",
@@ -52,7 +88,24 @@
           "say": "じょうこうごふさいの、ただひとりの、むすめ、のりのみや、さやこさま。あいしょうは、サーヤです。"
         }
       ],
-      "era": "紀宮清子さま"
+      "era": "1969年 ― 1980年代",
+      "photo": [
+        {
+          "pick": "6-5",
+          "move": "push-in",
+          "fit": "contain"
+        },
+        {
+          "pick": "5-2",
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.2
+          ]
+        }
+      ],
+      "why": "Ảnh gia đình 1969 với bé gái mới sinh, rồi Sayako tuổi học trò bên mẹ.",
+      "cut": "page"
     },
     {
       "label": "カワセミ",
@@ -63,18 +116,55 @@
           "say": "とりが、だいすきで、カワセミの、けんきゅうを、つづける、けんきゅうしゃでも、ありました。"
         }
       ],
-      "era": "研究者として"
+      "era": "山階鳥類研究所",
+      "photo": [
+        {
+          "pick": "8-1",
+          "move": "push-in",
+          "focus": [
+            0.55,
+            0.3
+          ]
+        },
+        {
+          "pick": "4-4",
+          "move": "close-up",
+          "focus": [
+            0.45,
+            0.4
+          ]
+        }
+      ],
+      "why": "Sayako cầm ống nhòm ngắm chim, rồi con chim bói cá (カワセミ) bà nghiên cứu.",
+      "cut": "fade"
     },
     {
       "label": "婚約",
       "headline": "黒田慶樹さんとの\n結婚",
       "lines": [
         {
-          "text": "2005年、36歳の清子さまは、兄の友人だった東京都職員、黒田慶樹さんとの結婚を決めます。",
-          "say": "にせんごねん、さんじゅうろくさいの、さやこさまは、あにの、ゆうじんだった、とうきょうと、しょくいん、くろだよしきさんとの、けっこんを、きめます。"
+          "text": "2004年、35歳の清子さまは、兄の友人だった東京都職員、黒田慶樹さんとの結婚を決めます。",
+          "say": "にせんよねん、さんじゅうごさいの、さやこさまは、あにの、ゆうじんだった、とうきょうと、しょくいん、くろだよしきさんとの、けっこんを、きめます。"
         }
       ],
-      "era": "2005年"
+      "era": "2004年12月",
+      "photo": [
+        {
+          "pick": "7-7",
+          "move": "push-in",
+          "fit": "contain"
+        },
+        {
+          "pick": "9-1",
+          "move": "push-in",
+          "focus": [
+            0.6,
+            0.35
+          ]
+        }
+      ],
+      "why": "Họp báo đính hôn 30/12/2004: Sayako và ông Kuroda nhìn nhau cười.",
+      "cut": "hard"
     },
     {
       "label": "運転免許",
@@ -85,7 +175,19 @@
           "say": "こうしつを、はなれるひに、そなえて、うんてんめんきょも、とりました。"
         }
       ],
-      "era": "2005年"
+      "era": "2005年",
+      "photo": [
+        {
+          "pick": "1-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "why": "Sayako năm 2005 vẫy tay ở Expo Aichi, năm bà chuẩn bị rời Hoàng gia.",
+      "cut": "fade"
     },
     {
       "label": "母の言葉",
@@ -96,7 +198,27 @@
           "say": "この、ドンマーインの、はなしを、あかしたのは、みちこさま、じしんです。むすめが、とつぐ、としの、たんじょうびの、ぶんしょに、そう、つづりました。"
         }
       ],
-      "era": "2005年10月"
+      "era": "母と娘",
+      "photo": [
+        {
+          "pick": "6-8",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "pick": "5-1",
+          "move": "pull-back",
+          "focus": [
+            0.35,
+            0.3
+          ]
+        }
+      ],
+      "why": "Bà Michiko ôm con gái giữa hoa thủy tiên, rồi hai mẹ con đã lớn đứng dưới hoa anh đào.",
+      "cut": "dip"
     },
     {
       "label": "結婚",
@@ -107,7 +229,19 @@
           "say": "そして、じゅういちがつ、さやこさまは、こうしつを、はなれ、くろださやこさんに、なります。"
         }
       ],
-      "era": "2005年11月15日"
+      "era": "2005年11月15日",
+      "photo": [
+        {
+          "pick": "13-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "why": "Ngày cưới 15/11/2005: hai vợ chồng đứng ở họp báo sau lễ cưới.",
+      "cut": "page"
     },
     {
       "label": "元号発表の前夜",
@@ -118,7 +252,21 @@
           "say": "それから、じゅうよねん。あたらしい、げんごうが、はっぴょうされる、まえのばん、りょうへいかが、たずねたのは、うちの、ドンマインさん、さやこさんの、いえでした。"
         }
       ],
-      "era": "2019年3月31日"
+      "era": "2019年",
+      "photo": [
+        {
+          "pick": "14-3",
+          "move": "push-in",
+          "fit": "contain"
+        },
+        {
+          "pick": "14-6",
+          "move": "pull-back",
+          "fit": "contain"
+        }
+      ],
+      "why": "Ba người ngồi bên nhau (ảnh của bài báo về chuyến thăm 31/3/2019), rồi Sayako cười giải thích cho cha mẹ năm 2019.",
+      "cut": "fade"
     }
   ],
   "searches": [
@@ -140,6 +288,11 @@
     "web:カワセミ 枝 => a kingfisher perched on a branch",
     "page:https://bunshun.jp/articles/-/47577",
     "page:https://bunshun.jp/articles/photo/11578",
-    "music:file:stories/media/music/owner-flute-1-long.mp3"
-  ]
+    "music:file:stories/media/music/owner-flute-1-long.mp3",
+    "file:stories/media/2026-11-28-sayako-donmain/hook-michiko-sayako.jpg"
+  ],
+  "music": {
+    "pick": "19-1",
+    "volume": 0.7
+  }
 }
