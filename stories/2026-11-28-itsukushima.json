@@ -50,7 +50,8 @@
     "web:村上武吉 肖像",
     "web:毛利元就 三子 隆元 元春 隆景 大河",
     "file:stories/media/2026-11-28-itsukushima/hook-motonari-drama.jpg",
-    "file:stories/media/2026-11-28-itsukushima/hook-motonari-wide.jpg"
+    "file:stories/media/2026-11-28-itsukushima/hook-motonari-wide.jpg",
+    "file:stories/media/2026-11-28-itsukushima/hook-motonari-frame.jpg"
   ],
   "music": {
     "pick": "20-1",
@@ -69,13 +70,12 @@
       ],
       "photo": [
         {
-          "pick": "31-1",
+          "pick": "32-1",
           "move": "push-in",
           "focus": [
             0.4,
-            0.48
-          ],
-          "depth": false
+            0.55
+          ]
         }
       ],
       "cut": "hard",
