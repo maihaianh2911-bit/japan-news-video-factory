@@ -358,6 +358,12 @@ deleted (common rule 18).
     run `tools/listen.py <video> ja 13 9` and read it against the script. It caught 暇 read as いとま in
     「値札を付ける暇がありません」; the `say` now writes ひま. Words to write in kana in `say` from the start: 暇,
     質 (しち/しつ), 借家, 夜逃げ, 値札, 銭失い, 度外視, 罵る, numbers with 店 or 億円.
+  - **The hook says what the founder did, not what was done to him** (third video, `2026-11-28-shinkansen-sogo`,
+    issue #104, 63.6 s, rendered once). The owner of the first hook, 「新幹線の生みの親は、その出発式に呼ばれなかった
+    男でした。」: "hook ko hay, chuyện thì ổn"; approved 「新幹線の生みの親は、国会にウソの予算を出した男でした。」
+    with "dựng đi". Claude's reading: the two hooks before it named the founder's own striking act or state (left
+    school in the 4th year; ran away with a debt of 7 million yen), so the hook takes the boldest thing he did, in
+    plain words, and the body explains it. Only the hook was changed; the story stayed.
   Not set yet by the owner: the seal (the choice above stands in); the voice is 青山龍星 as on every channel
   (common rule 21). Never borrow another channel's rule.
 - **Business people, politicians and the like**: the "father of …" angle of the sample (「ユニクロを作った男」), people the
