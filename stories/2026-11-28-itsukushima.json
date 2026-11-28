@@ -49,7 +49,8 @@
     "web:毛利元就 浮世絵 厳島 => a woodblock print of a samurai warrior",
     "web:村上武吉 肖像",
     "web:毛利元就 三子 隆元 元春 隆景 大河",
-    "file:stories/media/2026-11-28-itsukushima/hook-motonari-drama.jpg"
+    "file:stories/media/2026-11-28-itsukushima/hook-motonari-drama.jpg",
+    "file:stories/media/2026-11-28-itsukushima/hook-motonari-wide.jpg"
   ],
   "music": {
     "pick": "20-1",
@@ -68,16 +69,17 @@
       ],
       "photo": [
         {
-          "pick": "5-5",
+          "pick": "31-1",
           "move": "push-in",
           "focus": [
-            0.45,
-            0.45
-          ]
+            0.4,
+            0.48
+          ],
+          "depth": false
         }
       ],
       "cut": "hard",
-      "why": "Mở bằng cổng torii Itsukushima giữa biển lúc hoàng hôn."
+      "why": "Mở bằng cận mặt Mōri Motonari (phim NHK 1997)."
     },
     {
       "label": "相手",
@@ -96,8 +98,13 @@
       ],
       "photo": [
         {
-          "pick": "1-4",
-          "move": "pan-right",
+          "pick": "8-2",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.5
+          ],
+          "fit": "contain",
           "depth": false
         },
         {
@@ -112,7 +119,7 @@
         }
       ],
       "cut": "slide",
-      "why": "Bản đồ trận Itsukushima, rồi chân dung Sue Harukata."
+      "why": "Motonari mặc giáp, rồi chân dung Sue Harukata."
     },
     {
       "label": "謀略",
@@ -126,17 +133,15 @@
       ],
       "photo": [
         {
-          "pick": "2-1",
+          "pick": "8-3",
           "move": "push-in",
           "focus": [
             0.5,
-            0.7
-          ],
-          "fit": "contain",
-          "depth": false
+            0.35
+          ]
         },
         {
-          "pick": "2-16",
+          "pick": "29-16",
           "move": "push-in",
           "focus": [
             0.5,
@@ -147,7 +152,7 @@
         }
       ],
       "cut": "dip",
-      "why": "Motonari và các gia thần: mưu tung tin đồn."
+      "why": "Motonari bày mưu: tin đồn giết trọng thần nhà Sue."
     },
     {
       "label": "厳島の城",
@@ -166,8 +171,12 @@
       ],
       "photo": [
         {
-          "pick": "1-7",
-          "move": "push-in"
+          "pick": "8-13",
+          "move": "push-in",
+          "focus": [
+            0.3,
+            0.35
+          ]
         },
         {
           "pick": "6-1",
@@ -175,13 +184,12 @@
           "depth": false
         },
         {
-          "pick": "1-12",
-          "move": "pan-left",
-          "depth": false
+          "pick": "1-7",
+          "move": "push-in"
         }
       ],
       "cut": "zoom",
-      "why": "Di tích thành Miyao, quân Sue vượt biển sang đảo."
+      "why": "Motonari ở Itsukushima, quân Sue kéo sang đảo, thành Miyao."
     },
     {
       "label": "嵐",
@@ -200,22 +208,29 @@
           "pick": "1-8",
           "move": "push-in",
           "focus": [
-            0.6,
-            0.75
+            0.55,
+            0.6
           ],
+          "fit": "contain",
+          "depth": false
+        },
+        {
+          "pick": "28-4",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "fit": "contain",
           "depth": false
         },
         {
           "pick": "12-4",
           "move": "pan-left"
-        },
-        {
-          "pick": "14-6",
-          "move": "push-in"
         }
       ],
       "cut": "flash",
-      "why": "Đêm bão, thuyền vượt biển, đường núi Hakuchi-o."
+      "why": "Tranh Motonari vượt bão, tướng thủy quân Murakami, thuyền chiến."
     },
     {
       "label": "奇襲",
@@ -239,18 +254,21 @@
           "depth": false
         },
         {
-          "pick": "1-11",
-          "move": "pan-left",
-          "depth": false
+          "pick": "27-7",
+          "move": "push-in",
+          "focus": [
+            0.35,
+            0.55
+          ]
         },
         {
-          "pick": "1-2",
-          "move": "pan-right",
+          "pick": "1-11",
+          "move": "pan-left",
           "depth": false
         }
       ],
       "cut": "flash",
-      "why": "Tranh trận đánh: đánh úp từ hai phía."
+      "why": "Tấn công hai phía, Sue Harukata tự sát trên bờ."
     },
     {
       "label": "その後",
@@ -272,8 +290,12 @@
       ],
       "photo": [
         {
-          "pick": "5-16",
-          "move": "push-in"
+          "pick": "5-5",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.45
+          ]
         },
         {
           "pick": "18-2",
@@ -284,12 +306,16 @@
           ]
         },
         {
-          "pick": "16-6",
-          "move": "pan-right"
+          "pick": "17-11",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ]
         }
       ],
       "cut": "dip",
-      "why": "Hòn đảo thiêng, tượng Motonari, thành Hagi của phiên Chōshū."
+      "why": "Hòn đảo thiêng, tượng Motonari, chí sĩ Chōshū."
     }
   ]
 }
