@@ -1,7 +1,7 @@
 {
   "title": "小田原征伐 二十二万で北条百年を終わらせた秀吉",
   "date": "2026-11-28",
-  "stage": "find",
+  "stage": "render",
   "issue": 100,
   "style": "slide",
   "kicker": "戦国の物語",
@@ -42,7 +42,7 @@
     "music:Debussy Clair de lune piano"
   ],
   "music": {
-    "pick": "20-1",
+    "pick": "20-2",
     "volume": 0.7
   },
   "scenes": [
@@ -61,7 +61,27 @@
           "quote": true,
           "say": "とよとみひでよしは、にじゅうにまんのたいぐんで、ひゃくねんつづいたほうじょうけをわずかひゃくにちでこうふくさせました。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "1-1",
+          "move": "push-in",
+          "focus": [
+            0.6,
+            0.3
+          ]
+        },
+        {
+          "pick": "13-4",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "cut": "hard",
+      "why": "Hideyoshi (phim 豊臣兄弟!), rồi thành Odawara."
     },
     {
       "label": "小田原城",
@@ -77,7 +97,23 @@
           "say": "せんごひゃくきゅうじゅうねん、てんかとういつのさいごにのこったのが、かんとうのほうじょうけです。"
         },
         "本拠の小田原城は、町全体を周囲九キロの堀と土塁で囲んだ巨大な城でした。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "13-13",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        },
+        {
+          "pick": "14-2",
+          "move": "pan-right"
+        }
+      ],
+      "cut": "slide",
+      "why": "Thành Odawara và hào lũy bao quanh thị trấn."
     },
     {
       "label": "難攻不落",
@@ -94,7 +130,41 @@
           "text": "北条の兵はおよそ5万、城にこもれば勝てると考えたのです。",
           "say": "ほうじょうのへいはおよそごまん、しろにこもればかてるとかんがえたのです。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "11-2",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ],
+          "fit": "contain",
+          "depth": false
+        },
+        {
+          "pick": "12-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ],
+          "fit": "contain",
+          "depth": false
+        },
+        {
+          "pick": "8-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ],
+          "fit": "contain",
+          "depth": false
+        }
+      ],
+      "cut": "zoom",
+      "why": "Kenshin, Shingen, rồi Hōjō Ujimasa."
     },
     {
       "label": "石垣山",
@@ -110,7 +180,19 @@
           "text": "小田原城を見下ろす石垣山に、およそ80日で石垣の城を築き、完成すると周りの木を一気に切り倒させます。",
           "say": "おだわらじょうをみおろすいしがきやまに、およそはちじゅうにちでいしがきのしろをきずき、かんせいするとまわりのきをいっきにきりたおさせます。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "6-20",
+          "move": "pan-right"
+        },
+        {
+          "pick": "15-3",
+          "move": "push-in"
+        }
+      ],
+      "cut": "slide",
+      "why": "Từ núi Ishigaki nhìn xuống Odawara, tường đá còn lại."
     },
     {
       "label": "一夜城",
@@ -125,7 +207,19 @@
           "text": "これが石垣山一夜城です。",
           "say": "これがいしがきやまいちやじょうです。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "15-1",
+          "move": "push-in"
+        },
+        {
+          "pick": "6-6",
+          "move": "pan-left"
+        }
+      ],
+      "cut": "flash",
+      "why": "Thành một đêm: tường đá Ishigakiyama."
     },
     {
       "label": "余裕",
@@ -139,7 +233,35 @@
       "lines": [
         "秀吉は陣中に淀殿を呼び寄せ、千利休に茶会を開かせて、余裕を見せつけます。",
         "関東各地の北条の城は次々と落とされていきます。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "9-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "fit": "contain",
+          "depth": false
+        },
+        {
+          "pick": "10-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.75
+          ],
+          "fit": "contain",
+          "depth": false
+        },
+        {
+          "pick": "7-1",
+          "move": "push-in"
+        }
+      ],
+      "cut": "dip",
+      "why": "Yodo-dono, Sen no Rikyū, các thành nhánh của nhà Hōjō."
     },
     {
       "label": "評定",
@@ -151,7 +273,29 @@
       "lines": [
         "城の中では、戦うか降伏するか、話し合いがいつまでも続きました。",
         "結論の出ない会議を「小田原評定」と呼ぶのは、ここからです。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "18-1",
+          "move": "push-in",
+          "focus": [
+            0.4,
+            0.5
+          ]
+        },
+        {
+          "pick": "8-4",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "fit": "contain",
+          "depth": false
+        }
+      ],
+      "cut": "zoom",
+      "why": "Trong thành Odawara: bàn mãi không xong."
     },
     {
       "label": "降伏",
@@ -166,7 +310,25 @@
           "text": "囲まれておよそ百日、北条家はついに降伏し、当主の父・北条氏政は切腹しました。",
           "say": "かこまれておよそひゃくにち、ほうじょうけはついにこうふくし、とうしゅのちち・ほうじょううじまさはせっぷくしました。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "8-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ],
+          "fit": "contain",
+          "depth": false
+        },
+        {
+          "pick": "8-2",
+          "move": "push-in"
+        }
+      ],
+      "cut": "dip",
+      "why": "Hōjō Ujimasa và mộ của ông."
     },
     {
       "label": "江戸",
@@ -178,7 +340,24 @@
       ],
       "lines": [
         "そして空いた関東を与えられた徳川家康が本拠としたのが、まだ小さな町だった江戸でした。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "4-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        },
+        {
+          "pick": "17-3",
+          "move": "pan-right",
+          "depth": false
+        }
+      ],
+      "cut": "slide",
+      "why": "Ieyasu, rồi Edo trên bình phong cổ."
     }
   ]
 }
