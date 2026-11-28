@@ -56,7 +56,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 27/11/2026 | 17歳の悠仁さまが書いたトンボの論文 | Hoàng tử Hisahito và bài nghiên cứu chuồn chuồn ở vườn Akasaka | #95 | `2026-11-27-hisahito-tombo` |
 | 28/11/2026 | 軽井沢のテニスコートで上皇さまが敗れた相手 | Thái tử Akihito thua bà Michiko trên sân tennis Karuizawa và "giải nỗ lực", "bằng cảm ơn" sau 25 năm | #103 | `2026-11-28-tennis-court` |
 
-## Sao, người nổi tiếng (25 video)
+## Sao, người nổi tiếng (27 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -85,6 +85,8 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 26/11/2026 | 小林麻央さんが旅立って9年、團十郎が再婚しない理由 | 9 năm sau khi Kobayashi Mao mất, Danjuro vẫn chưa tái hôn vì con gái | #81 | `2026-11-26-danjuro-mao` |
 | 27/11/2026 | 妻を失って2年、後を追うように旅立った野村克也 | Nomura Katsuya mất 2 năm sau vợ Sachiyo, lời cảm ơn chưa nói được | #91 | `2026-11-27-nomura-sachiyo` |
 | 27/11/2026 | 乳がんから11年、北斗晶と佐々木健介 | 11 năm sau ung thư vú, Hokuto Akira vẫn cười bên chồng Kensuke | #92 | `2026-11-27-hokuto-kensuke` |
+| 28/11/2026 | 坂本九と妻・柏木由紀子「上を向いて歩こう」 | Sakamoto Kyu, ca sĩ Nhật duy nhất số 1 ở Mỹ, và người vợ ở lại sau tai nạn JAL 123 | #101 | `2026-11-28-sakamoto-kyu` |
+| 28/11/2026 | 人気絶頂で引退した安室奈美恵 | Amuro Namie giải nghệ ở đỉnh cao, đúng ngày ra mắt, chưa từng quay lại | #102 | `2026-11-28-amuro-namie` |
 
 ## Lịch sử (18 video)
 
