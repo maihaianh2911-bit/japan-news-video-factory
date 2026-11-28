@@ -7,3 +7,5 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | File | Nội dung | Cỡ | Nguồn | Video |
 |---|---|---|---|---|
 | `lower-house-chamber.jpg` | Hội trường Hạ viện Nhật đầy nghị sĩ | 638×420 | nikkei.com | 2026-11-24-aiko-kokoro |
+| `diet-building-front.jpg` | Tòa nhà Quốc hội Nhật nhìn chính diện, trời xanh (Commons) | 1920×1185 | Kakidai / CC BY-SA 4.0 | 2026-11-28-shinkansen-sogo |
+| `lower-house-chamber-color.jpg` | Phòng họp Hạ viện Nhật trống, ảnh màu lớn (Commons) | 1920×1440 | Kimtaro / CC BY 3.0 | 2026-11-28-shinkansen-sogo |

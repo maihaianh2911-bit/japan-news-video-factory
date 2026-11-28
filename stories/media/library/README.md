@@ -51,7 +51,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [kitano-takeshi](kitano-takeshi/README.md) | 4 |
 | [kobayakawa-hideaki](kobayakawa-hideaki/README.md) | 3 |
 | [kobayashi-mao](kobayashi-mao/README.md) | 3 |
-| [kokkai](kokkai/README.md) | 1 |
+| [kokkai](kokkai/README.md) | 3 |
 | [kokyo](kokyo/README.md) | 1 |
 | [kudo-shizuka](kudo-shizuka/README.md) | 2 |
 | [kumamoto-2026](kumamoto-2026/README.md) | 2 |
@@ -86,7 +86,9 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [sasaki-nozomi](sasaki-nozomi/README.md) | 9 |
 | [sasaki-watabe](sasaki-watabe/README.md) | 2 |
 | [sekigahara-1600](sekigahara-1600/README.md) | 4 |
+| [shinkansen](shinkansen/README.md) | 9 |
 | [showa-tenno](showa-tenno/README.md) | 2 |
+| [sogo-shinji](sogo-shinji/README.md) | 8 |
 | [takeda-katsuyori](takeda-katsuyori/README.md) | 8 |
 | [takeda-shingen](takeda-shingen/README.md) | 29 |
 | [thai-people](thai-people/README.md) | 1 |
