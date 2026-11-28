@@ -9,7 +9,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [aiko](aiko/README.md) | 12 |
 | [akechi-mitsuhide](akechi-mitsuhide/README.md) | 14 |
 | [akihito](akihito/README.md) | 2 |
-| [akihito-michiko](akihito-michiko/README.md) | 2 |
+| [akihito-michiko](akihito-michiko/README.md) | 11 |
 | [akishino](akishino/README.md) | 6 |
 | [akishino-family](akishino-family/README.md) | 1 |
 | [akishino-kiko](akishino-kiko/README.md) | 5 |
@@ -42,6 +42,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [kanda-uno](kanda-uno/README.md) | 1 |
 | [kanegasaki-1570](kanegasaki-1570/README.md) | 1 |
 | [kanie-keizo](kanie-keizo/README.md) | 1 |
+| [karuizawa](karuizawa/README.md) | 1 |
 | [kiko](kiko/README.md) | 4 |
 | [kitagawa-keiko](kitagawa-keiko/README.md) | 1 |
 | [kitano-takeshi](kitano-takeshi/README.md) | 4 |
@@ -57,7 +58,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [masako-aiko](masako-aiko/README.md) | 14 |
 | [matsudaira-nobuyasu](matsudaira-nobuyasu/README.md) | 1 |
 | [matsushita-konosuke](matsushita-konosuke/README.md) | 9 |
-| [michiko](michiko/README.md) | 4 |
+| [michiko](michiko/README.md) | 9 |
 | [miura-kihara](miura-kihara/README.md) | 9 |
 | [mori-mitsuko](mori-mitsuko/README.md) | 1 |
 | [mori-ranmaru](mori-ranmaru/README.md) | 2 |
