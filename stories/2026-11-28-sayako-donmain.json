@@ -1,0 +1,145 @@
+{
+  "title": "美智子さまに「ドンマーイン」と声をかけた娘",
+  "date": "2026-11-28",
+  "issue": 107,
+  "source": "文春オンライン、週刊女性PRIME",
+  "style": "album",
+  "kicker": "皇室の物語",
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "stage": "find",
+  "scenes": [
+    {
+      "label": "ドンマーイン",
+      "headline": "「ドンマーイン」\nと言う娘",
+      "lines": [
+        {
+          "text": "美智子さまが失敗して落ち込むと、いつもそばに来て「ドンマーイン」と声をかける娘がいました。",
+          "say": "みちこさまが、しっぱいして、おちこむと、いつも、そばにきて、ドンマーイン、と、こえを、かける、むすめが、いました。",
+          "quote": true
+        }
+      ],
+      "era": "母と娘"
+    },
+    {
+      "label": "特別な夜",
+      "headline": "14年後の\n特別な夜",
+      "lines": [
+        {
+          "text": "その娘が嫁いで14年後、両陛下は、ある特別な夜に彼女の家を訪ねます。",
+          "say": "その、むすめが、とついで、じゅうよねんご、りょうへいかは、ある、とくべつな、よるに、かのじょの、いえを、たずねます。"
+        }
+      ],
+      "era": "2019年"
+    },
+    {
+      "label": "サーヤ",
+      "headline": "ただ一人の娘\nサーヤ",
+      "lines": [
+        {
+          "text": "上皇ご夫妻のただ一人の娘、紀宮清子さま。愛称は「サーヤ」です。",
+          "say": "じょうこうごふさいの、ただひとりの、むすめ、のりのみや、さやこさま。あいしょうは、サーヤです。"
+        }
+      ],
+      "era": "紀宮清子さま"
+    },
+    {
+      "label": "カワセミ",
+      "headline": "カワセミの\n研究者",
+      "lines": [
+        {
+          "text": "鳥が大好きで、カワセミの研究を続ける研究者でもありました。",
+          "say": "とりが、だいすきで、カワセミの、けんきゅうを、つづける、けんきゅうしゃでも、ありました。"
+        }
+      ],
+      "era": "研究者として"
+    },
+    {
+      "label": "婚約",
+      "headline": "黒田慶樹さんとの\n結婚",
+      "lines": [
+        {
+          "text": "2005年、36歳の清子さまは、兄の友人だった東京都職員、黒田慶樹さんとの結婚を決めます。",
+          "say": "にせんごねん、さんじゅうろくさいの、さやこさまは、あにの、ゆうじんだった、とうきょうと、しょくいん、くろだよしきさんとの、けっこんを、きめます。"
+        }
+      ],
+      "era": "2005年"
+    },
+    {
+      "label": "運転免許",
+      "headline": "新しい暮らしへ",
+      "lines": [
+        {
+          "text": "皇室を離れる日に備えて、運転免許も取りました。",
+          "say": "こうしつを、はなれるひに、そなえて、うんてんめんきょも、とりました。"
+        }
+      ],
+      "era": "2005年"
+    },
+    {
+      "label": "母の言葉",
+      "headline": "母が明かした\n娘の口ぐせ",
+      "lines": [
+        {
+          "text": "このドンマーインの話を明かしたのは、美智子さま自身です。娘が嫁ぐ年の誕生日の文書に、そう綴りました。",
+          "say": "この、ドンマーインの、はなしを、あかしたのは、みちこさま、じしんです。むすめが、とつぐ、としの、たんじょうびの、ぶんしょに、そう、つづりました。"
+        }
+      ],
+      "era": "2005年10月"
+    },
+    {
+      "label": "結婚",
+      "headline": "黒田清子さんに",
+      "lines": [
+        {
+          "text": "そして11月、清子さまは皇室を離れ、黒田清子さんになります。",
+          "say": "そして、じゅういちがつ、さやこさまは、こうしつを、はなれ、くろださやこさんに、なります。"
+        }
+      ],
+      "era": "2005年11月15日"
+    },
+    {
+      "label": "元号発表の前夜",
+      "headline": "うちの\nドンマインさん",
+      "lines": [
+        {
+          "text": "それから14年。新しい元号が発表される前の晩、両陛下が訪ねたのは、うちのドンマインさん、清子さんの家でした。",
+          "say": "それから、じゅうよねん。あたらしい、げんごうが、はっぴょうされる、まえのばん、りょうへいかが、たずねたのは、うちの、ドンマインさん、さやこさんの、いえでした。"
+        }
+      ],
+      "era": "2019年3月31日"
+    }
+  ],
+  "searches": [
+    "wiki:黒田清子",
+    "wiki:上皇后美智子",
+    "wiki:山階鳥類研究所",
+    "wiki:カワセミ",
+    "web:紀宮さま 美智子さま 母娘 笑顔 => a Japanese empress and her adult daughter smiling together",
+    "web:紀宮さま 幼少期 美智子さま => a Japanese empress with her little daughter",
+    "web:紀宮清子 サーヤ 笑顔 => a young Japanese princess smiling",
+    "web:紀宮さま 山階鳥類研究所 カワセミ 調査 => a Japanese woman researcher observing birds",
+    "web:紀宮さま 黒田慶樹 婚約内定 記者会見 2004 => a Japanese princess and her fiance at a press conference",
+    "web:紀宮さま 結婚式 帝国ホテル 2005年11月15日 => a Japanese bride in a white dress with her husband",
+    "web:紀宮さま 朝見の儀 2005 天皇皇后 => a Japanese princess bowing to the emperor and empress",
+    "web:紀宮さま 御所 出発 2005年11月15日 美智子さま 見送り => a Japanese empress seeing off her daughter",
+    "web:黒田清子さん 結婚会見 2005 => a Japanese couple smiling at a press conference",
+    "web:黒田清子さん 2019 => a Japanese woman in her fifties smiling",
+    "web:天皇皇后両陛下 黒田清子さん 2019 => an elderly Japanese couple with their daughter",
+    "web:カワセミ 枝 => a kingfisher perched on a branch",
+    "page:https://bunshun.jp/articles/-/47577",
+    "page:https://bunshun.jp/articles/photo/11578",
+    "music:file:stories/media/music/owner-flute-1-long.mp3"
+  ]
+}
