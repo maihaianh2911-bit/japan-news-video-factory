@@ -1,7 +1,7 @@
 {
   "title": "厳島の戦い 四千で二万を破った毛利元就",
   "date": "2026-11-28",
-  "stage": "render",
+  "stage": "find",
   "issue": 99,
   "style": "band",
   "kicker": "戦国の物語",
@@ -39,7 +39,16 @@
     "web:長州藩士 古写真 => an old black and white photograph of samurai",
     "web:毛利元就 銅像",
     "jps:厳島",
-    "music:Chopin Nocturne piano"
+    "music:Chopin Nocturne piano",
+    "web:毛利元就 中村橋之助 大河ドラマ => close-up of a Japanese samurai lord's face",
+    "web:大河ドラマ 毛利元就 1997 場面写真",
+    "web:毛利元就 中村芝翫 甲冑",
+    "web:陶晴賢 陣内孝則 毛利元就",
+    "web:月岡芳年 毛利元就 => a woodblock print of a samurai warrior",
+    "web:陶晴賢 浮世絵 武者絵 => a woodblock print of a samurai warrior",
+    "web:毛利元就 浮世絵 厳島 => a woodblock print of a samurai warrior",
+    "web:村上武吉 肖像",
+    "web:毛利元就 三子 隆元 元春 隆景 大河"
   ],
   "music": {
     "pick": "20-1",
