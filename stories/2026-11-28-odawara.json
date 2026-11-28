@@ -1,7 +1,7 @@
 {
   "title": "小田原征伐 二十二万で北条百年を終わらせた秀吉",
   "date": "2026-11-28",
-  "stage": "render",
+  "stage": "find",
   "issue": 100,
   "style": "slide",
   "kicker": "戦国の物語",
@@ -39,7 +39,15 @@
     "web:江戸図屏風 => an old Japanese folding screen painting of a city",
     "web:小田原城 空撮",
     "jps:小田原",
-    "music:Debussy Clair de lune piano"
+    "music:Debussy Clair de lune piano",
+    "file:stories/media/library/toyotomi-hideyoshi/drama-toyotomi-ikematsu-armor.jpg",
+    "file:stories/media/library/toyotomi-hideyoshi/drama-toyotomi-ikematsu-rain-shout.jpg",
+    "file:stories/media/library/toyotomi-hideyoshi/drama-toyotomi-kampaku-robe.jpg",
+    "web:豊臣兄弟 池松壮亮 秀吉 場面写真 => close-up of a Japanese man's face in samurai costume",
+    "web:豊臣兄弟 池松壮亮 甲冑",
+    "web:小田原攻め 浮世絵 秀吉 => a woodblock print of samurai lords",
+    "web:北条氏政 北条氏直 大河ドラマ",
+    "web:真田丸 小田原 北条氏政 高嶋政伸"
   ],
   "music": {
     "pick": "20-2",
