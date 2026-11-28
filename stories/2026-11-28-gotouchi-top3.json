@@ -6,7 +6,7 @@
   "style": "goods",
   "kicker": "ご当地グルメ",
   "pace": {
-    "speed": 1.2,
+    "speed": 1.27,
     "line_pause": 0.1,
     "scene_pause": 0.25
   },
