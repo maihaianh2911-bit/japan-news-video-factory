@@ -1,5 +1,5 @@
 {
-  "stage": "find",
+  "stage": "render",
   "issue": 105,
   "title": "期待して食べたらガッカリしたご当地グルメ トップ3",
   "date": "2026-11-28",
@@ -62,7 +62,7 @@
           "move": "push-in"
         },
         {
-          "pick": "4-9",
+          "pick": "7-20",
           "focus": [
             0.5,
             0.5
@@ -70,7 +70,7 @@
           "move": "pull-back"
         }
       ],
-      "why": "Mở đầu: ảnh ghép 3 món, bát mì đen Toyama, rồi đĩa xào mướp đắng."
+      "why": "Mở đầu: ảnh ghép 3 món, bát mì đen Toyama, rồi đĩa mì Ý sốt sệt."
     },
     {
       "label": "第3位",

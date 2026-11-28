@@ -145,7 +145,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 24/11/2026 | 史上最悪の大災害 第10位 タイタニック号の沈没 | Titanic và người Nhật duy nhất sống sót | #67 | — |
 | 24/11/2026 | 史上最悪の大災害 第9位 ニオス湖の悲劇 | Hồ Nyos: khí độc giết hơn 1.700 người trong một đêm | #76 | — |
 
-## Đồ dùng (8 video)
+## Đồ dùng (10 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -157,6 +157,8 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 26/11/2026 | トップ4！1000円払っても買って損なし ダイソーの神商品 | Kênh đồ dùng: 4 món Daiso đáng mua | #86 | `2026-11-26-daiso-top4` |
 | 26/11/2026 | トップ4！マジで便利なセリアの神商品 | Kênh đồ dùng: 4 món Seria tiện lợi (bản top 4) | #87 | `2026-11-26-seria-top4` |
 | 27/11/2026 | トップ3！一度は行くべき食べ放題チェーン店 | Kênh đồ dùng: 3 chuỗi quán buffet (Yuzuan, One-Karubi, Gyukaku) | #96 | `2026-11-27-tabehoudai-top3` |
+| 28/11/2026 | トップ3！期待して食べたらガッカリしたご当地グルメ | Kênh đồ dùng: 3 đặc sản địa phương ăn rồi thất vọng (Toyama Black, Goya Champuru, mì Ý sốt sệt) | #105 | `2026-11-28-gotouchi-top3` |
+| 28/11/2026 | トップ3！いつの間にか消えた日本のチェーン店 | Kênh đồ dùng: 3 chuỗi cửa hàng biến mất (Kozo Sushi, Cowboy Kazoku, Glicoa) | #106 | `2026-11-28-kieta-chain-top3` |
 
 ## Phim, truyện (0 video)
 
