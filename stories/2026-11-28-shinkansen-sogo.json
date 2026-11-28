@@ -1,6 +1,6 @@
 {
  "title": "新幹線の生みの親 十河信二",
- "stage": "find",
+ "stage": "render",
  "date": "2026-11-28",
  "style": "band",
  "kicker": "創業者の物語",
@@ -43,7 +43,23 @@
      "quote": true
     },
     "男の名は、十河信二。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "9-8",
+     "move": "push-in",
+     "focus": [
+      0.55,
+      0.45
+     ]
+    },
+    {
+     "pick": "8-1",
+     "fit": "contain",
+     "move": "push-in"
+    }
+   ],
+   "why": "Mở bằng ảnh ông Sogo vẫy tay từ buồng lái tàu Shinkansen, rồi ông đi bên con tàu"
   },
   {
    "label": "71歳",
@@ -52,14 +68,43 @@
    "lines": [
     "事故が相次ぎ、総裁が次々と辞めていた国鉄のトップを、71歳で引き受けます。",
     "そのときの言葉が、「線路を枕に討ち死にする覚悟でやります」。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "9-7",
+     "move": "pan-right",
+     "focus": [
+      0.3,
+      0.4
+     ]
+    },
+    {
+     "pick": "9-15",
+     "fit": "contain",
+     "move": "push-in"
+    }
+   ],
+   "why": "Ông Sogo phát biểu trước nhân viên khi nhận chức, rồi cận mặt ông lúc nói đầy quyết liệt",
+   "cut": "slide"
   },
   {
    "label": "夢の超特急",
    "headline": "東京と大阪を4時間で",
    "lines": [
     "十河が賭けたのは、東京と大阪を4時間で結ぶ、夢の超特急でした。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "3-2",
+     "move": "pull-back",
+     "focus": [
+      0.75,
+      0.5
+     ]
+    }
+   ],
+   "why": "Đoàn tàu 0 màu trắng xanh, con tàu siêu tốc trong mơ",
+   "cut": "zoom"
   },
   {
    "label": "予算",
@@ -67,7 +112,35 @@
    "lines": [
     "ところが、技術陣が出した建設費は、およそ3000億円。",
     "それでは国会を通らないと考えた十河は、1972億円と説明して、承認を取りつけます。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "7-20",
+     "move": "push-in",
+     "focus": [
+      0.19,
+      0.01
+     ]
+    },
+    {
+     "pick": "4-1",
+     "move": "rise",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "pick": "4-3",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "why": "Ông Sogo ngồi trên tàu, vẻ đăm chiêu; rồi tòa nhà quốc hội và phòng họp Hạ viện",
+   "cut": "dip"
   },
   {
    "label": "世界銀行",
@@ -75,7 +148,27 @@
    "headline": "やめられない事業に",
    "lines": [
     "さらに世界銀行からお金を借り、途中でやめられない事業にしました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "12-1",
+     "move": "push-in",
+     "focus": [
+      0.37,
+      0.33
+     ]
+    },
+    {
+     "pick": "11-4",
+     "move": "pan-right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "why": "Lễ ký vay tiền Ngân hàng Thế giới, rồi công nhân đặt đường ray",
+   "cut": "hard"
   },
   {
    "label": "退任",
@@ -84,7 +177,24 @@
    "lines": [
     "やがて予算の不足が明らかになり、十河は責任を負う形で、国鉄を去ります。",
     "開業の前の年でした。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "9-4",
+     "fit": "contain",
+     "move": "push-in"
+    },
+    {
+     "pick": "11-19",
+     "move": "pan-left",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "why": "Ngày ông Sogo rời Đường sắt Quốc gia giữa đám đông tiễn, rồi hai đoàn tàu đã sẵn sàng ở ga Tokyo",
+   "cut": "flash"
   },
   {
    "label": "出発式",
@@ -93,7 +203,35 @@
    "lines": [
     "1964年10月1日、東京駅での出発式に、十河の姿はありません。",
     "自宅のテレビで、走り出す新幹線を見ていました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "13-3",
+     "move": "push-in",
+     "focus": [
+      0.45,
+      0.5
+     ]
+    },
+    {
+     "pick": "13-7",
+     "move": "pan-right",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "pick": "11-7",
+     "move": "pan-left",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "why": "Lễ xuất phát ở ga Tokyo ngày 1/10/1964, quả cầu hoa giấy, rồi con tàu lăn bánh",
+   "cut": "fade"
   },
   {
    "label": "別れ",
@@ -102,7 +240,24 @@
    "lines": [
     "1981年、十河は97歳で世を去ります。",
     "遺骨は新幹線でふるさとへ帰り、各駅で国鉄の職員が敬礼で迎えました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "1-12",
+     "fit": "contain",
+     "move": "push-in"
+    },
+    {
+     "pick": "9-14",
+     "move": "pan-right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "why": "Bức phù điêu ông Sogo ở sân ga Tokyo, rồi nhà tưởng niệm ở quê ông (Saijo)",
+   "cut": "dip"
   },
   {
    "label": "現在",
@@ -111,7 +266,27 @@
    "lines": [
     "その新幹線は今、60年で70億人を運び、列車事故で亡くなった乗客は一人もいません。",
     "あなたが初めて新幹線に乗ったのは、いつですか。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "2-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    },
+    {
+     "pick": "1-7",
+     "move": "pan-right",
+     "focus": [
+      0.45,
+      0.55
+     ]
+    }
+   ],
+   "why": "Tàu Shinkansen chạy dưới chân núi Phú Sĩ, rồi con tàu lao đi bên hồ",
+   "cut": "zoom"
   }
  ],
  "searches": [
@@ -136,5 +311,9 @@
   "music:Chopin Nocturne piano",
   "music:Debussy Clair de lune piano",
   "file:stories/media/library/kokkai/lower-house-chamber.jpg"
- ]
+ ],
+ "music": {
+  "pick": "20-2",
+  "volume": 0.7
+ }
 }
