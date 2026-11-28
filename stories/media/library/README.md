@@ -13,6 +13,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [akishino](akishino/README.md) | 6 |
 | [akishino-family](akishino-family/README.md) | 1 |
 | [akishino-kiko](akishino-kiko/README.md) | 5 |
+| [amuro-namie](amuro-namie/README.md) | 15 |
 | [arimura-kasumi](arimura-kasumi/README.md) | 5 |
 | [azai-nagamasa](azai-nagamasa/README.md) | 1 |
 | [bangkok](bangkok/README.md) | 3 |
@@ -37,12 +38,14 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [imperial-family](imperial-family/README.md) | 15 |
 | [ishida-mitsunari](ishida-mitsunari/README.md) | 1 |
 | [ishiyama-honganji](ishiyama-honganji/README.md) | 3 |
+| [jal123-1985](jal123-1985/README.md) | 2 |
 | [kako](kako/README.md) | 2 |
 | [kako-mako](kako-mako/README.md) | 4 |
 | [kanda-uno](kanda-uno/README.md) | 1 |
 | [kanegasaki-1570](kanegasaki-1570/README.md) | 1 |
 | [kanie-keizo](kanie-keizo/README.md) | 1 |
 | [karuizawa](karuizawa/README.md) | 1 |
+| [kashiwagi-yukiko](kashiwagi-yukiko/README.md) | 5 |
 | [kiko](kiko/README.md) | 4 |
 | [kitagawa-keiko](kitagawa-keiko/README.md) | 1 |
 | [kitano-takeshi](kitano-takeshi/README.md) | 4 |
@@ -78,6 +81,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [otani-yoshitsugu](otani-yoshitsugu/README.md) | 1 |
 | [oxford](oxford/README.md) | 1 |
 | [panasonic](panasonic/README.md) | 5 |
+| [sakamoto-kyu](sakamoto-kyu/README.md) | 8 |
 | [sanada-yukimura](sanada-yukimura/README.md) | 15 |
 | [sasaki-nozomi](sasaki-nozomi/README.md) | 9 |
 | [sasaki-watabe](sasaki-watabe/README.md) | 2 |
