@@ -257,6 +257,12 @@ deleted (common rule 18).
     ukiyo-e of Kuniyoshi and Yoshitoshi, the old portraits; `wiki:` and Commons, `jps:`) and on the places today; a
     few drama stills remain where a face must be shown, the first picture still a drama still or a fine photograph
     (the must above);
+  - **People on screen, always** (owner, 28/11/2026, of the first cut of `itsukushima`, which opened on the torii in
+    the sea and showed mostly maps, prints of the shrine and places: "ảnh người đâu, hook cái cánh cửa…"): the hook
+    is the face of the main person (a drama still), and nearly every scene shows a person (a drama still, a portrait,
+    an ukiyo-e of the warrior); a place, a map or a wall only for a line that is about it, never several scenes of
+    them in a row. A drama still as large as the face itself can be widened with its own blurred copy around it
+    (`stories/media/2026-11-28-itsukushima/hook-motonari-frame.jpg`) so that the push-in keeps the whole face;
   - a hook with the name everyone knows and a number or a contrast (「二十七歳の織田信長は、わずか二千の兵で、
     二万五千の大軍を打ち破りました。」).
 - The seal by the period of the story: `戦国の物語` / `江戸の物語`.
