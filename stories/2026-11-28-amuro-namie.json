@@ -1,0 +1,287 @@
+{
+  "title": "人気絶頂で引退した安室奈美恵",
+  "date": "2026-11-28",
+  "style": "magazine",
+  "kicker": "平成の歌姫",
+  "source": "J-CAST、デイリースポーツ、オリコン",
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "stage": "render",
+  "issue": 102,
+  "searches": [
+    "wiki:安室奈美恵",
+    "web:安室奈美恵",
+    "web:安室奈美恵 デビュー 1992 SUPER MONKEY'S",
+    "web:安室奈美恵 アムラー 1996",
+    "web:安室奈美恵 日本レコード大賞 1996",
+    "web:安室奈美恵 CAN YOU CELEBRATE 1997",
+    "web:安室奈美恵 結婚 1997",
+    "web:安室奈美恵 引退発表 2017",
+    "web:安室奈美恵 ラストツアー 東京ドーム 2018",
+    "web:安室奈美恵 Finally ベストアルバム",
+    "web:安室奈美恵 引退 2018年9月16日 沖縄",
+    "web:安室奈美恵 ライブ ステージ",
+    "web:安室奈美恵 若い頃",
+    "page:https://www.daily.co.jp/gossip/2018/09/16/0011647352.shtml",
+    "page:https://realsound.jp/2018/06/post-210684.html",
+    "music:file:stories/media/music/owner-flute-1-long.mp3"
+  ],
+  "scenes": [
+    {
+      "label": "人気の絶頂で",
+      "era": "2017年 ― 2026年",
+      "headline": "人気の絶頂で",
+      "lines": [
+        {
+          "text": "人気の絶頂、40歳の誕生日に引退を発表した安室奈美恵。あの日から一度も、表舞台に戻っていません。",
+          "quote": true
+        },
+        "引退の日付には、ある思いが込められていました。"
+      ],
+      "photo": [
+        {
+          "pick": "2-12",
+          "focus": [
+            0.45,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "9-7",
+          "focus": [
+            0.5,
+            0.25
+          ],
+          "move": "pull-back"
+        }
+      ],
+      "why": "Mở đầu: Amuro mỉm cười giữa rừng điện thoại, rồi trên sân khấu tour cuối."
+    },
+    {
+      "label": "アムラー",
+      "era": "1992年 ― 1997年",
+      "headline": "アムラー",
+      "lines": [
+        "沖縄から上京し、14歳でデビュー。19歳で日本レコード大賞に輝きます。",
+        "90年代には、彼女をまねる「アムラー」が街にあふれました。",
+        {
+          "text": "『CAN YOU CELEBRATE?』は229万枚を売り上げ、女性ソロ歌手のシングルとして今も最高の記録です。",
+          "say": "『キャンユーセレブレイト』は229万枚を売り上げ、女性ソロ歌手のシングルとして今も最高の記録です。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "3-2",
+          "focus": [
+            0.28,
+            0.37
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "4-9",
+          "focus": [
+            0.53,
+            0.06
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "4-5",
+          "move": "push-in",
+          "fit": "contain"
+        },
+        {
+          "pick": "6-3",
+          "fit": "contain",
+          "move": "push-in",
+          "depth": false
+        }
+      ],
+      "why": "Amuro thời nhỏ ở Okinawa, Amuro thập niên 90, các cô gái 'Amuraa', áp phích CAN YOU CELEBRATE?.",
+      "cut": "slide"
+    },
+    {
+      "label": "母として",
+      "era": "1997年 ― 2002年",
+      "headline": "母として",
+      "lines": [
+        "20歳で結婚し、母になります。",
+        "21歳のときには、最愛の母を事件で失いました。",
+        "それでも、ひとりで息子を育てながら、歌い続けました。"
+      ],
+      "photo": [
+        {
+          "pick": "2-14",
+          "focus": [
+            0.41,
+            0
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "8-17",
+          "focus": [
+            0.5,
+            0.51
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "2-9",
+          "move": "push-in",
+          "fit": "contain"
+        }
+      ],
+      "why": "Amuro và chồng năm 1997, Amuro, rồi Amuro trên sân khấu.",
+      "cut": "dip"
+    },
+    {
+      "label": "引退の言葉",
+      "era": "2017年9月",
+      "headline": "引退の言葉",
+      "lines": [
+        "引退を発表した公式サイトの言葉は、こうでした。",
+        {
+          "text": "「この25周年という節目の年に決意致しました」",
+          "quote": true
+        }
+      ],
+      "photo": [
+        {
+          "pick": "8-2",
+          "fit": "contain",
+          "move": "push-in",
+          "depth": false
+        },
+        {
+          "pick": "8-5",
+          "focus": [
+            0.54,
+            0
+          ],
+          "move": "pull-back"
+        }
+      ],
+      "why": "Lời tuyên bố giải nghệ trên trang chính thức, rồi Amuro cầm hoa hồng.",
+      "cut": "fade"
+    },
+    {
+      "label": "80万人",
+      "era": "2018年",
+      "headline": "80万人",
+      "lines": [
+        "最後のツアーには、510万件を超える申し込みが殺到。",
+        "動員はおよそ80万人と、日本のソロ歌手の記録を塗り替えました。"
+      ],
+      "photo": [
+        {
+          "pick": "9-1",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "9-6",
+          "focus": [
+            0.43,
+            0
+          ],
+          "move": "pull-back"
+        }
+      ],
+      "why": "Tour cuối 'THANK YOU I LOVE FAN', rồi sân khấu tour.",
+      "cut": "zoom"
+    },
+    {
+      "label": "Finally",
+      "era": "2017年",
+      "headline": "Finally",
+      "lines": [
+        {
+          "text": "ベスト盤『Finally』も、220万枚を超える大ヒットになります。",
+          "say": "ベスト盤『ファイナリー』も、220万枚を超える大ヒットになります。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "9-5",
+          "focus": [
+            0.43,
+            0
+          ],
+          "move": "push-in"
+        }
+      ],
+      "why": "Amuro trên sân khấu tour cuối.",
+      "cut": "fade"
+    },
+    {
+      "label": "同じ日付",
+      "era": "2018年9月16日",
+      "headline": "同じ日付",
+      "lines": [
+        "そして2018年9月16日、安室奈美恵は引退します。",
+        "それは26年前、彼女がデビューした日と、同じ日付でした。"
+      ],
+      "photo": [
+        {
+          "pick": "2-20",
+          "focus": [
+            0.5,
+            0.2
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "2-15",
+          "focus": [
+            0.84,
+            0.35
+          ],
+          "move": "pull-back"
+        }
+      ],
+      "why": "Buổi diễn cuối cùng ở Đài Loan, rồi đêm trước ngày giải nghệ ở Okinawa.",
+      "cut": "slide"
+    },
+    {
+      "label": "最後の言葉",
+      "era": "2018年9月16日",
+      "headline": "最後の言葉",
+      "lines": [
+        {
+          "text": "ファンに宛てた最後のメッセージは、「25年間ありがとうございました」。",
+          "quote": true
+        }
+      ],
+      "photo": [
+        {
+          "pick": "2-1",
+          "move": "push-in",
+          "fit": "contain"
+        }
+      ],
+      "why": "Amuro cười, lời cảm ơn cuối cùng.",
+      "cut": "dip"
+    }
+  ],
+  "music": {
+    "pick": "16-1",
+    "volume": 0.7
+  }
+}

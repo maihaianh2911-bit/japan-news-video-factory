@@ -90,15 +90,19 @@ it stands in that channel's own section.
     into a video yet: that needs new code and a trial the owner approves.
 
 **E. Frame, voice, music**
-21. **One voice for every channel: 青山龍星** (owner, 26/11/2026: "quay hết về giọng nam cũ của kênh hoàng gia";
-    before, the voice could change with the story). No `"speaker"` key in a new story; another voice only in a
-    trial the owner asks for. **No channel has a fixed frame, and the look is never a hard rule** (owner,
+21. **One voice for every channel: 青山龍星, held by the machine** (owner, 26/11/2026: "quay hết về giọng nam cũ của
+    kênh hoàng gia"; 27/11/2026, after videos of that day still came out in もち子さん and 玄野武宏: "Ép tất cả các
+    kênh quay về giọng nhật cũ, k đổi lung tung nữa, giọng nam cũ của kênh hoàng gia nhật ấy"). The voice step
+    reads every line with 青山龍星/ノーマル whatever the story says: a `"speaker"` key is not read
+    (`news/voice.py`, `voice_name`; `python -m news.custom` warns of it), so leave it out. No voice trials and no
+    other voice offered to the owner. **No channel has a fixed frame, and the look is never a hard rule** (owner,
     26/11/2026: "tao ko muốn có luật cứng như kiểu khung hay full hình… vì luật cứng thì có video phù hợp có
     video ko phù hợp"): the frame, the narrator character, the moves and the cuts are chosen for each video by
     its pictures and its story ("Frame and voice by content"). Where a channel's own rules name a frame (history
     `band`, `ts` `full`), that is where to start, not a must; say in one line which frame and why. One exception the owner made
     (26/11/2026): the imperial-family kind keeps a set of three frames and turns among them (its block in "The
-    rules of each kind of video"). Two things
+    rules of each kind of video"); the history kind has one frame for each of its three kinds of content (owner,
+    27/11/2026: "chốt 3 khung cho 3 loại nội dung", its block). Two things
     the engine ties: a narrator character stands only in the `band` frame, and `full` needs tall, sharp pictures.
     The speed of the voice and the music are the channel's own rule.
 
@@ -227,16 +231,32 @@ deleted (common rule 18).
   angry: "cái hook mở đầu quan trọng nhất mà lại để cái tranh cổ rõ xấu"); the gentle piano (above).
 - **One battle or one decision a video** (61–65 s since 26/11/2026; the earlier videos ran 63–138 s). A "top 3"
   (`shingen-top3`, `nobunaga-top3`) keeps two sentences an item.
+- **Must — three frames for three kinds of content** (owner, 27/11/2026: "chốt 3 khung cho 3 loại nội dung"):
+  - **a battle, two sides against each other, a "top 3"** → `band` with a `masthead`, no narrator (`sekigahara`,
+    `okehazama`, `shingen-top3`, `nobunaga-top3`);
+  - **the story of one person** (a life, a turn of a life) → `band` with the samurai narrator (`"host": {"name":
+    "samurai", …}`; `hideyoshi`, `mitsuhide`; `ieyasu` of 27/11 was made before this rule, without it);
+  - **a video full of figures** (troops, guns, the dead, the years) → `"slide"` with `"points"` in its scenes
+    (`nagashino`, the trial approved on 27/11/2026). The hook there is printed smaller than the yellow title of the
+    battle (owner: "cho chữ hook nhỏ lại, chữ tên trận để to").
+  Say in the issue which of the three and why (one line).
+  **Since 28/11/2026 two of them** (owner: "làm 2 loại, bỏ loại 2 đi"): the samurai narrator kind is dropped; the
+  history videos are battles (`band`) and videos full of figures (`slide`), and the samurai stays in
+  `stories/media/host/samurai/` unused unless the owner brings it back.
 - **To start from**:
-  - the `band` frame with a `masthead` (owner, 24/11/2026: "lịch sử dựng dạng này đẹp hơn, vì mình toàn tìm đc ảnh
-    ngang"), another frame when the pictures of the video ask for it;
+  - the `masthead` (a big title of at most 9 characters, the battle or the person; owner, 24/11/2026: "lịch sử dựng
+    dạng này đẹp hơn, vì mình toàn tìm đc ảnh ngang");
   - **drama stills first** (owner, 24/11/2026: "nên dùng nhiều hình ảnh phim ảnh hơn"): the people of a history
     story are shown mostly by stills of one taiga drama (one face per person for the whole video: Nobunaga = Oguri
     Shun in `豊臣兄弟！`, Yukimura = Sakai Masato in `真田丸`), found through the press galleries of the episode
     (`page:` of a cinematoday / thetv gallery, `web:<drama> <episode> 場面写真`); two or three real pictures (the
     place today, the real portrait) keep it true;
-  - the samurai narrator (`"host": {"name": "samurai", …}`, trial approved on 26/11/2026: "Ổn") when it fits the
-    video, not on every one;
+  - **more old paintings, fewer drama stills** (owner, 27/11/2026, told that the stills of NHK or a film company can
+    bring a copyright strike on YouTube: "ok, tăng ảnh tranh cổ, từ video sau thôi"): from the video after
+    `nagashino`, the scenes in the middle lean on old pictures free of rights (folding screens such as 長篠合戦図屏風,
+    ukiyo-e of Kuniyoshi and Yoshitoshi, the old portraits; `wiki:` and Commons, `jps:`) and on the places today; a
+    few drama stills remain where a face must be shown, the first picture still a drama still or a fine photograph
+    (the must above);
   - a hook with the name everyone knows and a number or a contrast (「二十七歳の織田信長は、わずか二千の兵で、
     二万五千の大軍を打ち破りました。」).
 - The seal by the period of the story: `戦国の物語` / `江戸の物語`.
@@ -334,6 +354,16 @@ deleted (common rule 18).
     estimate: a script estimated at 65 s came out at 59.5 s. For 61–65 s write about 540–560 kana (about 470–490
     written characters), and read the real length after the voice step before telling the owner a number. `python tools/readings.py` gives the
     estimate from the reading now (common rule 23).
+  - **Check the readings by listening** (second video, `2026-11-27-daiso-yano`, issue #93, 64.4 s): after a render
+    run `tools/listen.py <video> ja 13 9` and read it against the script. It caught 暇 read as いとま in
+    「値札を付ける暇がありません」; the `say` now writes ひま. Words to write in kana in `say` from the start: 暇,
+    質 (しち/しつ), 借家, 夜逃げ, 値札, 銭失い, 度外視, 罵る, numbers with 店 or 億円.
+  - **The hook says what the founder did, not what was done to him** (third video, `2026-11-28-shinkansen-sogo`,
+    issue #104, 63.6 s, rendered once). The owner of the first hook, 「新幹線の生みの親は、その出発式に呼ばれなかった
+    男でした。」: "hook ko hay, chuyện thì ổn"; approved 「新幹線の生みの親は、国会にウソの予算を出した男でした。」
+    with "dựng đi". Claude's reading: the two hooks before it named the founder's own striking act or state (left
+    school in the 4th year; ran away with a debt of 7 million yen), so the hook takes the boldest thing he did, in
+    plain words, and the body explains it. Only the hook was changed; the story stayed.
   Not set yet by the owner: the seal (the choice above stands in); the voice is 青山龍星 as on every channel
   (common rule 21). Never borrow another channel's rule.
 - **Business people, politicians and the like**: the "father of …" angle of the sample (「ユニクロを作った男」), people the
@@ -392,20 +422,19 @@ machine voice and press photos, barely changed, is what gets flagged as unorigin
   conference). `"paper"` and `"history"` stay for their own uses. In `album` and `magazine` no text lies on the
   picture (the quote stands under it, like `band`), and no credits are printed (they are in `credits.txt`). The same story may not suit `full` if its pictures are small or wide: then `band` or
   `story`. Say in the issue which frame and why (one line).
-- **One voice for every channel: 青山龍星** (owner, 26/11/2026: "quay hết về giọng nam cũ của kênh hoàng gia";
-  common rule 21). A new story carries no `"speaker"` key (without it the voice is 青山龍星). What came before, so
+- **One voice for every channel: 青山龍星, held by the machine since 27/11/2026** (owner, 26/11/2026: "quay hết về
+  giọng nam cũ của kênh hoàng gia"; 27/11/2026: "Ép tất cả các kênh quay về giọng nhật cũ, k đổi lung tung nữa";
+  common rule 21). A new story carries no `"speaker"` key; one that does still comes out in 青山龍星. What came before, so
   that nobody goes back to it: on 25/11/2026 the owner allowed the voice to change with the story ("voice thì có
   thể tùy biến nam nữ ở voicevox, hợp là đc") and chose もち子さん for the imperial-family and star videos from a
   sampler of 13 voices; on 26/11/2026, after two videos in it: "Giọng đ hay, quay về giọng cũ đi". 冥鳴ひまり and
   No.7 読み聞かせ were turned down too ("ko hay"), and the history videos tried 剣崎雌雄 (at speed 1.15: "đọc nhanh
   hơi bị cướp chữ, nghe nhiều chữ dính vào nhau") and 玄野武宏. None of these is used any more.
-- **Another voice is tried only when the owner asks**: the story key `"speaker"` names a VOICEVOX voice,
-  `"<name>"` (its ノーマル style) or `"<name>/<style>"`, and a scene may have its own `"speaker"` (a sampler of
-  voices). A name the engine does not have stops the voice step with the list of the voices it has: copy the
-  exact name from it. When the owner wants voices compared, send an **mp3** (owner, 25/11/2026: "làm file mp3
-  trc, chốt voice đã") with the time each voice starts, not a video. The render credits the voice as
-  `VOICEVOX:<name>` on screen and in `credits.txt` (VOICEVOX asks for that credit; keep it in the video
-  description).
+- **No other voice, not even in a trial** (owner, 27/11/2026: "k đổi lung tung nữa"): the voice step does not read
+  `"speaker"` (of the story or of a scene; the stories of the voices tried on 25–26/11/2026 keep the key, which is
+  not read: a story file changed is rendered again, so they were not edited), and no voice sampler or mp3 of voices
+  is made any more. The render credits the voice as `VOICEVOX:青山龍星` on screen and in `credits.txt` (VOICEVOX
+  asks for that credit; keep it in the video description). Another voice needs the owner to lift this rule first.
 - The speed and the music of each kind: "The rules of each kind of video" above.
 
 ## The picture rules of the edit (owner, 19/11/2026: "hook 5s đầu phải là ảnh đẹp, rồi ảnh k bị mất mặt") — approved one by one
@@ -474,6 +503,15 @@ videos by their frame and by the name in the seal:
   on the picture (owner, 24/11/2026, of the small lines at the foot: "m ghi những cái gì ở góc cuối màn hình vậy"):
   the source, the voice (VOICEVOX:青山龍星), the music and the pictures are all in `credits.txt`, which the owner
   pastes in the video's description; say so when giving the links.
+- `"style": "slide"` (owner, 27/11/2026, from a short he showed, "hợp làm kiểu video có số liệu nhiều"; trial
+  `2026-11-27-nagashino`, issue #98, then "chốt 3 khung cho 3 loại nội dung"): the scene's picture blurred and dark
+  behind; a light card (y 620–1510) with the `kicker` and a red rule at its head, the `era` on the right; on the right
+  of the card the picture in a dark window with three dots (594×400); on the left the headline (first row black,
+  the next red) and the scene's `"points"` — a list of 1–3 short strings (16 characters at most), numbered boxes
+  01/02/03 that come in one after the other through the scene (`"points": ["織田・徳川 38,000", "武田 15,000"]`);
+  the captions on a black pill at the foot of the card; above the card the `masthead` big in yellow (the hook in its
+  place while it is read, smaller); a line of words running under the card. The foot of the screen stays empty for
+  TikTok's own buttons and text. No text lies on the picture.
 - `"style": "band"` — **the frame the history videos start from since 24/11/2026** (where to start, not a must,
   since 26/11/2026: common rule 21; owner, showing a short he liked:
   "lịch sử dựng dạng này đẹp hơn, vì mình toàn tìm đc ảnh ngang"; approved on a 30-second trial: "Dựng đi"): the

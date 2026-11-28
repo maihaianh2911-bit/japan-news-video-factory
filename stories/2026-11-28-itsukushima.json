@@ -1,0 +1,321 @@
+{
+  "title": "厳島の戦い 四千で二万を破った毛利元就",
+  "date": "2026-11-28",
+  "stage": "render",
+  "issue": 99,
+  "style": "band",
+  "kicker": "戦国の物語",
+  "masthead": "厳島の戦い",
+  "voice": 2.4,
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "wiki:厳島の戦い",
+    "wiki:毛利元就",
+    "wiki:陶晴賢",
+    "wiki:厳島神社",
+    "web:厳島神社 大鳥居 海 => the great red torii gate standing in the sea",
+    "web:厳島合戦 浮世絵 => an old Japanese woodblock print of a battle",
+    "web:厳島合戦図 屏風",
+    "web:毛利元就 大河ドラマ 中村橋之助 場面",
+    "web:毛利元就 肖像 豊栄神社",
+    "web:陶晴賢 肖像 浮世絵",
+    "web:宮尾城跡 宮島",
+    "web:村上海賊 小早船 => old Japanese wooden boats with oars on the sea",
+    "web:宮島 嵐 荒れた海 => a stormy sea with dark clouds near an island",
+    "web:博奕尾 宮島 山道",
+    "web:吉田郡山城跡 毛利元就",
+    "web:萩城跡 長州藩",
+    "web:長州藩士 古写真 => an old black and white photograph of samurai",
+    "web:毛利元就 銅像",
+    "jps:厳島",
+    "music:Chopin Nocturne piano",
+    "web:毛利元就 中村橋之助 大河ドラマ => close-up of a Japanese samurai lord's face",
+    "web:大河ドラマ 毛利元就 1997 場面写真",
+    "web:毛利元就 中村芝翫 甲冑",
+    "web:陶晴賢 陣内孝則 毛利元就",
+    "web:月岡芳年 毛利元就 => a woodblock print of a samurai warrior",
+    "web:陶晴賢 浮世絵 武者絵 => a woodblock print of a samurai warrior",
+    "web:毛利元就 浮世絵 厳島 => a woodblock print of a samurai warrior",
+    "web:村上武吉 肖像",
+    "web:毛利元就 三子 隆元 元春 隆景 大河",
+    "file:stories/media/2026-11-28-itsukushima/hook-motonari-drama.jpg",
+    "file:stories/media/2026-11-28-itsukushima/hook-motonari-wide.jpg",
+    "file:stories/media/2026-11-28-itsukushima/hook-motonari-frame.jpg"
+  ],
+  "music": {
+    "pick": "20-1",
+    "volume": 0.7
+  },
+  "scenes": [
+    {
+      "label": "フック",
+      "era": "1555年",
+      "headline": "四千で二万を破る",
+      "lines": [
+        {
+          "text": "五十九歳の毛利元就は、わずか四千の兵で、二万の大軍を打ち破りました。",
+          "quote": true
+        }
+      ],
+      "photo": [
+        {
+          "pick": "32-1",
+          "move": "push-in",
+          "focus": [
+            0.4,
+            0.55
+          ]
+        }
+      ],
+      "cut": "hard",
+      "why": "Mở bằng cận mặt Mōri Motonari (phim NHK 1997)."
+    },
+    {
+      "label": "相手",
+      "era": "1555年",
+      "headline": "主君を討った男\n陶晴賢",
+      "lines": [
+        {
+          "text": "1555年、安芸の国。",
+          "say": "せんごひゃくごじゅうごねん、あきのくに。"
+        },
+        {
+          "text": "相手は、主君を討って西国一の大名・大内家を乗っ取った陶晴賢です。",
+          "say": "あいては、しゅくんをうって、さいごくいちのだいみょう・おおうちけをのっとった、すえはるかたです。"
+        },
+        "兵の数は五倍、まともに戦えば勝ち目はありません。"
+      ],
+      "photo": [
+        {
+          "pick": "8-2",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.5
+          ],
+          "fit": "contain",
+          "depth": false
+        },
+        {
+          "pick": "3-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "fit": "contain",
+          "depth": false
+        }
+      ],
+      "cut": "slide",
+      "why": "Motonari mặc giáp, rồi chân dung Sue Harukata."
+    },
+    {
+      "label": "謀略",
+      "era": "謀略",
+      "headline": "うわさで\n重臣を斬らせる",
+      "lines": [
+        {
+          "text": "元就はまず、陶の重臣・江良房栄が毛利に寝返るといううわさを流し、陶晴賢自身の手で斬らせました。",
+          "say": "もとなりはまず、すえのじゅうしん・えらふさひでがもうりにねがえるといううわさをながし、すえはるかたじしんのてできらせました。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "8-3",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        },
+        {
+          "pick": "29-16",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "fit": "contain",
+          "depth": false
+        }
+      ],
+      "cut": "dip",
+      "why": "Motonari bày mưu: tin đồn giết trọng thần nhà Sue."
+    },
+    {
+      "label": "厳島の城",
+      "era": "厳島",
+      "headline": "厳島のわな",
+      "lines": [
+        {
+          "text": "次に厳島に小さな城を築き、「あの城を造ったのは失敗だった」とうわさを流します。",
+          "say": "つぎにいつくしまにちいさなしろをきずき、あのしろをつくったのはしっぱいだった、とうわさをながします。"
+        },
+        {
+          "text": "陶晴賢はその城を落とそうと、二万の兵を連れて島へ渡りました。",
+          "say": "すえはるかたはそのしろをおとそうと、にまんのへいをつれてしまへわたりました。"
+        },
+        "狭い島に、大軍が詰め込まれたのです。"
+      ],
+      "photo": [
+        {
+          "pick": "8-13",
+          "move": "push-in",
+          "focus": [
+            0.3,
+            0.35
+          ]
+        },
+        {
+          "pick": "6-1",
+          "move": "pan-right",
+          "depth": false
+        },
+        {
+          "pick": "1-7",
+          "move": "push-in"
+        }
+      ],
+      "cut": "zoom",
+      "why": "Motonari ở Itsukushima, quân Sue kéo sang đảo, thành Miyao."
+    },
+    {
+      "label": "嵐",
+      "era": "嵐の夜",
+      "headline": "嵐の海を渡る",
+      "lines": [
+        "その夜、海は嵐でした。",
+        {
+          "text": "元就は嵐の中を船で島の裏側へ渡り、山を越えて陶軍の背後に回ります。",
+          "say": "もとなりはあらしのなかをふねでしまのうらがわへわたり、やまをこえてすえぐんのはいごにまわります。"
+        },
+        "海は村上水軍がふさぎ、逃げ道はありません。"
+      ],
+      "photo": [
+        {
+          "pick": "1-8",
+          "move": "push-in",
+          "focus": [
+            0.55,
+            0.6
+          ],
+          "fit": "contain",
+          "depth": false
+        },
+        {
+          "pick": "28-4",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "fit": "contain",
+          "depth": false
+        },
+        {
+          "pick": "12-4",
+          "move": "pan-left"
+        }
+      ],
+      "cut": "flash",
+      "why": "Tranh Motonari vượt bão, tướng thủy quân Murakami, thuyền chiến."
+    },
+    {
+      "label": "奇襲",
+      "era": "夜明け",
+      "headline": "前後から\n総攻撃",
+      "lines": [
+        {
+          "text": "夜明けとともに前と後ろから攻めかかると、陶軍は総崩れになりました。",
+          "say": "よあけとともにまえとうしろからせめかかると、すえぐんはそうくずれになりました。"
+        },
+        {
+          "text": "陶晴賢は船を探して浜をさまよい、35歳で自害します。",
+          "say": "すえはるかたはふねをさがしてはまをさまよい、さんじゅうごさいでじがいします。"
+        },
+        "戦いは、わずか一日で終わりました。"
+      ],
+      "photo": [
+        {
+          "pick": "6-8",
+          "move": "pan-right",
+          "depth": false
+        },
+        {
+          "pick": "27-7",
+          "move": "push-in",
+          "focus": [
+            0.35,
+            0.55
+          ]
+        },
+        {
+          "pick": "1-11",
+          "move": "pan-left",
+          "depth": false
+        }
+      ],
+      "cut": "flash",
+      "why": "Tấn công hai phía, Sue Harukata tự sát trên bờ."
+    },
+    {
+      "label": "その後",
+      "era": "その後",
+      "headline": "神の島と\n毛利家",
+      "lines": [
+        {
+          "text": "勝った元就は、神の島を汚した血を洗い流させ、土まで削り取らせました。",
+          "say": "かったもとなりは、かみのしまをけがしたちをあらいながさせ、つちまでけずりとらせました。"
+        },
+        {
+          "text": "この一戦から、毛利家は中国地方十か国を治める大大名へと上りつめます。",
+          "say": "このいっせんから、もうりけはちゅうごくちほうじゅっかこくをおさめるだいだいみょうへとのぼりつめます。"
+        },
+        {
+          "text": "そして毛利家の長州藩から、のちに明治維新の志士たちが生まれるのです。",
+          "say": "そしてもうりけのちょうしゅうはんから、のちにめいじいしんのししたちがうまれるのです。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "5-5",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.45
+          ]
+        },
+        {
+          "pick": "18-2",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        },
+        {
+          "pick": "17-11",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "cut": "dip",
+      "why": "Hòn đảo thiêng, tượng Motonari, chí sĩ Chōshū."
+    }
+  ]
+}

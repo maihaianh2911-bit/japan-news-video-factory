@@ -8,7 +8,7 @@ một dòng ở cuối bảng của loại đó, cùng lúc đẩy kịch bản 
 Cùng một người thì được làm tiếp, cùng một chuyện thì không.
 
 
-## Hoàng gia Nhật (40 video)
+## Hoàng gia Nhật (43 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -52,8 +52,11 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 26/11/2026 | 「このまま時間が止まってくれたら」両陛下、思い出のオックスフォードへ | Thiên hoàng và Hoàng hậu trở lại Oxford, việc học dang dở của bà Masako trọn vẹn sau 34 năm | #83 | `2026-11-26-oxford-futari` |
 | 26/11/2026 | 皇室を去る姉を抱きしめた佳子さま | Kako ôm chị Mako ngày rời Hoàng gia và câu viết "nổi loạn" 2 năm trước | #84 | `2026-11-26-kako-dakishime` |
 | 27/11/2026 | 即位パレードで雅子さまが涙をぬぐった場所 | Hoàng hậu Masako lau nước mắt gần Bộ Ngoại giao trong lễ diễu hành đăng quang 2019 | #88 | `2026-11-27-masako-parade-namida` |
+| 27/11/2026 | 秋篠宮さまのプロポーズは大学近くの交差点 | Hoàng tử Akishino cầu hôn bà Kiko ở ngã tư và câu trả lời "cho em suy nghĩ" | #94 | `2026-11-27-kiko-kosaten` |
+| 27/11/2026 | 17歳の悠仁さまが書いたトンボの論文 | Hoàng tử Hisahito và bài nghiên cứu chuồn chuồn ở vườn Akasaka | #95 | `2026-11-27-hisahito-tombo` |
+| 28/11/2026 | 軽井沢のテニスコートで上皇さまが敗れた相手 | Thái tử Akihito thua bà Michiko trên sân tennis Karuizawa và "giải nỗ lực", "bằng cảm ơn" sau 25 năm | #103 | `2026-11-28-tennis-court` |
 
-## Sao, người nổi tiếng (24 video)
+## Sao, người nổi tiếng (28 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -80,9 +83,13 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 24/11/2026 | DAIGOと北川景子、結婚10年 | lời cầu hôn 3 chữ KSK | #71 | `2026-11-24-daigo-kitagawa` |
 | 26/11/2026 | 佐々木希が離婚しなかった理由 | vì sao Sasaki Nozomi không ly hôn Watabe Ken | #79 | `2026-11-26-sasaki-watabe` |
 | 26/11/2026 | 小林麻央さんが旅立って9年、團十郎が再婚しない理由 | 9 năm sau khi Kobayashi Mao mất, Danjuro vẫn chưa tái hôn vì con gái | #81 | `2026-11-26-danjuro-mao` |
+| 27/11/2026 | 妻を失って2年、後を追うように旅立った野村克也 | Nomura Katsuya mất 2 năm sau vợ Sachiyo, lời cảm ơn chưa nói được | #91 | `2026-11-27-nomura-sachiyo` |
+| 27/11/2026 | 乳がんから11年、北斗晶と佐々木健介 | 11 năm sau ung thư vú, Hokuto Akira vẫn cười bên chồng Kensuke | #92 | `2026-11-27-hokuto-kensuke` |
 | 27/11/2026 | トップ3！芸能人がプロデュースして大コケした悲惨な飲食店 | Quán của Hamaie, Katsumi-Sayuri, Motoki Daisuke thất bại | #97 | `2026-11-27-geinin-koke-top3` |
+| 28/11/2026 | 坂本九と妻・柏木由紀子「上を向いて歩こう」 | Sakamoto Kyu, ca sĩ Nhật duy nhất số 1 ở Mỹ, và người vợ ở lại sau tai nạn JAL 123 | #101 | `2026-11-28-sakamoto-kyu` |
+| 28/11/2026 | 人気絶頂で引退した安室奈美恵 | Amuro Namie giải nghệ ở đỉnh cao, đúng ngày ra mắt, chưa từng quay lại | #102 | `2026-11-28-amuro-namie` |
 
-## Lịch sử (13 video)
+## Lịch sử (18 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -99,6 +106,11 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 24/11/2026 | 甲斐の虎・武田信玄 戦果トップ3 | Top 3 chiến tích huy hoàng nhất của mãnh hổ xứ Kai Takeda Shingen | #77 | `2026-11-24-shingen-top3` |
 | 26/11/2026 | 第六天魔王・織田信長 最も苦しんだ戦いトップ3 | Top 3 trận chiến khó khăn nhất của Oda Nobunaga | #80 | `2026-11-26-nobunaga-top3` |
 | 26/11/2026 | 農民から天下人へ 豊臣秀吉 | Hideyoshi: từ con nhà nông lên ngôi thiên hạ | #82 | `2026-11-26-hideyoshi` |
+| 27/11/2026 | 主君を討ち、神として祀られた男 明智光秀 | Mitsuhide: giết chủ, rồi được thờ như thần | #89 | `2026-11-27-mitsuhide` |
+| 27/11/2026 | 耐えて天下を取った男 徳川家康 | Ieyasu: nhẫn nhịn mà lấy được thiên hạ | #90 | `2026-11-27-ieyasu` |
+| 27/11/2026 | 長篠の戦い 八時間で一万人を失った最強騎馬隊 | Trận Nagashino: kỵ binh mạnh nhất mất 1 vạn người trong 8 giờ (thử khung slide) | #98 | `2026-11-27-nagashino` |
+| 28/11/2026 | 厳島の戦い 四千で二万を破った毛利元就 | Trận Itsukushima: Mōri Motonari 4 nghìn quân đánh tan 2 vạn | #99 | `2026-11-28-itsukushima` |
+| 28/11/2026 | 小田原征伐 二十二万で北条百年を終わらせた秀吉 | Hideyoshi vây Odawara: 22 vạn quân, 100 ngày, nhà Hōjō đầu hàng | #100 | `2026-11-28-odawara` |
 
 ## Luật ngầm (1 video)
 
@@ -118,11 +130,13 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | --- | --- | --- | --- | --- |
 | 24/11/2026 | 親の手で育てられた初めての天皇 | Thiên hoàng Naruhito: từ cậu bé được mẹ tự nuôi đến lúc lên ngôi | #66 | `2026-11-24-naruhito-oyamoto` |
 
-## Doanh nhân, chính trị gia (1 video)
+## Doanh nhân, chính trị gia (3 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 26/11/2026 | パナソニックの生みの親 松下幸之助 | Cha đẻ của đế chế Panasonic | #85 | `2026-11-26-panasonic-konosuke` |
+| 27/11/2026 | ダイソーの生みの親 矢野博丈 | Cha đẻ của Daiso: ôm nợ bỏ trốn, đổi việc 9 lần, rồi bán đồng giá 100 yên | #93 | `2026-11-27-daiso-yano` |
+| 28/11/2026 | 新幹線の生みの親 十河信二 | Cha đẻ của tàu Shinkansen: khai bớt ngân sách trước quốc hội, rồi ngồi nhà xem tàu lăn bánh | #104 | `2026-11-28-shinkansen-sogo` |
 
 ## Thảm họa (2 video)
 
@@ -136,12 +150,12 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 21/11/2026 | セリアの神商品ランキング | Kênh đồ dùng: 4 món Seria (khung mới) | #52 | — |
-| 24/11/2026 | 大阪の激うまお土産 8〜5位 | Kênh đồ dùng: quà bánh Osaka | #59 | — |
-| 24/11/2026 | トップ10！マジで便利なセリアの神商品(10〜6位) | Kênh đồ dùng: 5 món Seria tiện lợi | #63 | — |
-| 24/11/2026 | トップ10！大流行してたのに一瞬で見なくなったもの(10〜6位) | Kênh đồ dùng: 5 món từng gây sốt | #64 | — |
-| 25/11/2026 | トップ10！大流行してたのに一瞬で見なくなったもの パート2(5〜1位) | Món từng gây sốt rồi biến mất, phần 2 | #78 | — |
-| 26/11/2026 | トップ4！1000円払っても買って損なし ダイソーの神商品 | Kênh đồ dùng: 4 món Daiso đáng mua | #86 | — |
-| 26/11/2026 | トップ4！マジで便利なセリアの神商品 | Kênh đồ dùng: 4 món Seria tiện lợi (bản top 4) | #87 | — |
+| 24/11/2026 | 大阪の激うまお土産 8〜5位 | Kênh đồ dùng: quà bánh Osaka | #59 | `2026-11-24-osaka-okashi` |
+| 24/11/2026 | トップ10！マジで便利なセリアの神商品(10〜6位) | Kênh đồ dùng: 5 món Seria tiện lợi | #63 | `2026-11-24-seria-10-6` |
+| 24/11/2026 | トップ10！大流行してたのに一瞬で見なくなったもの(10〜6位) | Kênh đồ dùng: 5 món từng gây sốt | #64 | `2026-11-24-boom-10-6` |
+| 25/11/2026 | トップ10！大流行してたのに一瞬で見なくなったもの パート2(5〜1位) | Món từng gây sốt rồi biến mất, phần 2 | #78 | `2026-11-25-boom-5-1` |
+| 26/11/2026 | トップ4！1000円払っても買って損なし ダイソーの神商品 | Kênh đồ dùng: 4 món Daiso đáng mua | #86 | `2026-11-26-daiso-top4` |
+| 26/11/2026 | トップ4！マジで便利なセリアの神商品 | Kênh đồ dùng: 4 món Seria tiện lợi (bản top 4) | #87 | `2026-11-26-seria-top4` |
 | 27/11/2026 | トップ3！一度は行くべき食べ放題チェーン店 | Kênh đồ dùng: 3 chuỗi quán buffet (Yuzuan, One-Karubi, Gyukaku) | #96 | `2026-11-27-tabehoudai-top3` |
 
 ## Phim, truyện (0 video)
