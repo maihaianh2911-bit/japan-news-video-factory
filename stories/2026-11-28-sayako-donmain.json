@@ -18,7 +18,7 @@
     "face": true,
     "enhance": true
   },
-  "stage": "find",
+  "stage": "render",
   "scenes": [
     {
       "label": "ドンマーイン",

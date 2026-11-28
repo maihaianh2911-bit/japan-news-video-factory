@@ -8,7 +8,7 @@ một dòng ở cuối bảng của loại đó, cùng lúc đẩy kịch bản 
 Cùng một người thì được làm tiếp, cùng một chuyện thì không.
 
 
-## Hoàng gia Nhật (43 video)
+## Hoàng gia Nhật (44 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -55,6 +55,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 27/11/2026 | 秋篠宮さまのプロポーズは大学近くの交差点 | Hoàng tử Akishino cầu hôn bà Kiko ở ngã tư và câu trả lời "cho em suy nghĩ" | #94 | `2026-11-27-kiko-kosaten` |
 | 27/11/2026 | 17歳の悠仁さまが書いたトンボの論文 | Hoàng tử Hisahito và bài nghiên cứu chuồn chuồn ở vườn Akasaka | #95 | `2026-11-27-hisahito-tombo` |
 | 28/11/2026 | 軽井沢のテニスコートで上皇さまが敗れた相手 | Thái tử Akihito thua bà Michiko trên sân tennis Karuizawa và "giải nỗ lực", "bằng cảm ơn" sau 25 năm | #103 | `2026-11-28-tennis-court` |
+| 28/11/2026 | 美智子さまに「ドンマーイン」と声をかけた娘 | Công chúa Sayako, cô con gái hay nói "đừng bận tâm" (ドンマーイン) với mẹ Michiko, và đêm cha mẹ đến nhà con gái trước khi công bố niên hiệu mới | #107 | `2026-11-28-sayako-donmain` |
 
 ## Sao, người nổi tiếng (27 video)
 
