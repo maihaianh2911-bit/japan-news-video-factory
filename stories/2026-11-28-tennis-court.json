@@ -18,7 +18,7 @@
     "face": true,
     "enhance": true
   },
-  "stage": "find",
+  "stage": "render",
   "scenes": [
     {
       "label": "テニスコート",
@@ -30,7 +30,26 @@
           "quote": true
         }
       ],
-      "era": "1957年8月"
+      "era": "1957年8月",
+      "photo": [
+        {
+          "pick": "9-2",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.25
+          ]
+        },
+        {
+          "pick": "6-5",
+          "move": "pull-back",
+          "focus": [
+            0.45,
+            0.3
+          ]
+        }
+      ],
+      "why": "Mở đầu: Thái tử và cô Michiko ngồi trên ghế sân tennis, cầm vợt (ảnh dọc nét), rồi cô Michiko đánh bóng."
     },
     {
       "label": "25年後",
@@ -41,7 +60,19 @@
           "say": "そして、にじゅうごねんご、ふたりは、たがいに、ある、しょうを、おくりあいます。"
         }
       ],
-      "era": "1957年 ― 1984年"
+      "era": "1957年 ― 1984年",
+      "photo": [
+        {
+          "pick": "16-7",
+          "move": "push-in",
+          "focus": [
+            0.4,
+            0.0
+          ]
+        }
+      ],
+      "why": "Hai người ngồi cạnh nhau bên sân tennis, ảnh màu.",
+      "cut": "fade"
     },
     {
       "label": "軽井沢",
@@ -52,7 +83,25 @@
           "say": "せんきゅうひゃくごじゅうななねんの、なつ、にじゅうさんさいの、こうたいしは、テニスたいかいで、しょうだみちこさんの、ペアと、たいせんします。"
         }
       ],
-      "era": "1957年8月"
+      "era": "1957年8月",
+      "photo": [
+        {
+          "pick": "3-1",
+          "move": "push-in",
+          "fit": "contain",
+          "tone": "sepia"
+        },
+        {
+          "pick": "6-9",
+          "move": "push-in",
+          "focus": [
+            0.66,
+            0.0
+          ]
+        }
+      ],
+      "why": "Sân tennis Karuizawa ngày xưa (bưu thiếp cũ), rồi cô Michiko chơi tennis.",
+      "cut": "dip"
     },
     {
       "label": "敗戦",
@@ -63,7 +112,19 @@
           "say": "どんな、たまも、ねばりづよく、ひろいかえされ、こうたいしの、ペアは、まけました。"
         }
       ],
-      "era": "1957年8月"
+      "era": "1957年8月",
+      "photo": [
+        {
+          "pick": "6-5",
+          "move": "push-in",
+          "focus": [
+            0.4,
+            0.3
+          ]
+        }
+      ],
+      "why": "Cô Michiko đỡ bóng kiên trì.",
+      "cut": "fade"
     },
     {
       "label": "テニス",
@@ -74,7 +135,19 @@
           "say": "このしあいから、ふたりは、テニスを、つうじて、したしくなります。"
         }
       ],
-      "era": "1957年"
+      "era": "1957年",
+      "photo": [
+        {
+          "pick": "7-2",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.25
+          ]
+        }
+      ],
+      "why": "Hai người cầm vợt đi cạnh nhau trên sân.",
+      "cut": "slide"
     },
     {
       "label": "民間出身",
@@ -85,7 +158,27 @@
           "say": "けれど、みちこさんは、みんかんの、しゅっしん。こうぞくでも、かぞくでもない、こうたいしひは、ぜんれいが、ありません。"
         }
       ],
-      "era": "1958年"
+      "era": "1958年",
+      "photo": [
+        {
+          "pick": "10-10",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.2
+          ]
+        },
+        {
+          "pick": "10-1",
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "why": "Cô Shoda Michiko 24 tuổi, rồi chân dung thời con gái.",
+      "cut": "dip"
     },
     {
       "label": "婚約",
@@ -96,7 +189,24 @@
           "say": "はんたいの、こえも、あるなか、よくねん、こんやくが、きまります。"
         }
       ],
-      "era": "1958年11月27日"
+      "era": "1958年11月27日",
+      "photo": [
+        {
+          "pick": "10-9",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        },
+        {
+          "pick": "10-4",
+          "move": "pull-back",
+          "fit": "contain"
+        }
+      ],
+      "why": "Gia đình nhà Shoda, rồi Hội nghị Hoàng gia thông qua hôn sự 11/1958.",
+      "cut": "fade"
     },
     {
       "label": "婚約会見",
@@ -107,7 +217,24 @@
           "say": "かいけんで、みちこさんは、こうたいしのことを、とても、ごせいじつで、ごしんらい、もうしあげられる、かた、と、かたりました。"
         }
       ],
-      "era": "1958年11月27日"
+      "era": "1958年11月27日",
+      "photo": [
+        {
+          "pick": "11-3",
+          "fit": "contain",
+          "move": "push-in"
+        },
+        {
+          "pick": "10-6",
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "why": "Cô Michiko ở họp báo đính hôn 27/11/1958, rồi cô ở nhà.",
+      "cut": "zoom"
     },
     {
       "label": "成婚",
@@ -118,7 +245,27 @@
           "say": "せいこんパレードには、ごじゅうさんまんにんもの、ひとびとが、つめかけました。"
         }
       ],
-      "era": "1959年4月10日"
+      "era": "1959年4月10日",
+      "photo": [
+        {
+          "pick": "13-2",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.4
+          ]
+        },
+        {
+          "pick": "13-1",
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "why": "Xe ngựa diễu hành ngày cưới 10/4/1959, rồi đám đông hai bên đường.",
+      "cut": "slide"
     },
     {
       "label": "銀婚式",
@@ -129,7 +276,24 @@
           "say": "そして、けっこん、にじゅうごねんの、かいけん。じょうこうさまは、みちこさまに、どりょくしょうを、みちこさまは、じょうこうさまに、かんしゃじょうを、おくりたいと、かたったのです。"
         }
       ],
-      "era": "1984年"
+      "era": "結婚25年",
+      "photo": [
+        {
+          "pick": "15-6",
+          "move": "push-in",
+          "focus": [
+            0.59,
+            0.15
+          ]
+        },
+        {
+          "pick": "16-2",
+          "fit": "contain",
+          "move": "push-in"
+        }
+      ],
+      "why": "Hai vợ chồng cười bên nhau (bài kỷ niệm bạc hôn), rồi hai người vẫn chơi tennis ở sân kỷ niệm khi đã lớn tuổi.",
+      "cut": "fade"
     }
   ],
   "searches": [
@@ -153,5 +317,9 @@
     "page:https://gendai.media/articles/-/139708",
     "page:https://www.jprime.jp/articles/-/13155",
     "music:file:stories/media/music/owner-flute-1-long.mp3"
-  ]
+  ],
+  "music": {
+    "pick": "20-1",
+    "volume": 0.7
+  }
 }
