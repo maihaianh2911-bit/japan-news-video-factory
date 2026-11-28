@@ -144,7 +144,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 24/11/2026 | 史上最悪の大災害 第10位 タイタニック号の沈没 | Titanic và người Nhật duy nhất sống sót | #67 | — |
 | 24/11/2026 | 史上最悪の大災害 第9位 ニオス湖の悲劇 | Hồ Nyos: khí độc giết hơn 1.700 người trong một đêm | #76 | — |
 
-## Đồ dùng (7 video)
+## Đồ dùng (9 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -155,6 +155,8 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 25/11/2026 | トップ10！大流行してたのに一瞬で見なくなったもの パート2(5〜1位) | Món từng gây sốt rồi biến mất, phần 2 | #78 | — |
 | 26/11/2026 | トップ4！1000円払っても買って損なし ダイソーの神商品 | Kênh đồ dùng: 4 món Daiso đáng mua | #86 | — |
 | 26/11/2026 | トップ4！マジで便利なセリアの神商品 | Kênh đồ dùng: 4 món Seria tiện lợi (bản top 4) | #87 | — |
+| 27/11/2026 | トップ3！一度は行くべき食べ放題チェーン店 | Kênh đồ dùng: 3 chuỗi quán buffet nên đi một lần (ゆず庵, ワンカルビ, 牛角) | #96 | `2026-11-27-tabehoudai-top3` |
+| 27/11/2026 | トップ3！芸能人がプロデュースして大コケした悲惨な飲食店 | 3 quán của người nổi tiếng thất bại thảm (濱家, かつみ・さゆり, 元木大介) | #97 | `2026-11-27-geinin-koke-top3` |
 
 ## Phim, truyện (0 video)
 

@@ -26,6 +26,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [enthronement-parade-2019](enthronement-parade-2019/README.md) | 2 |
 | [gaimusho](gaimusho/README.md) | 1 |
 | [gakushuin](gakushuin/README.md) | 4 |
+| [gyukaku](gyukaku/README.md) | 6 |
 | [hanae-mori](hanae-mori/README.md) | 1 |
 | [hieizan](hieizan/README.md) | 2 |
 | [hisahito](hisahito/README.md) | 8 |
@@ -41,11 +42,13 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [jal123-1985](jal123-1985/README.md) | 2 |
 | [kako](kako/README.md) | 2 |
 | [kako-mako](kako-mako/README.md) | 4 |
+| [kamaitachi-hamaie](kamaitachi-hamaie/README.md) | 4 |
 | [kanda-uno](kanda-uno/README.md) | 1 |
 | [kanegasaki-1570](kanegasaki-1570/README.md) | 1 |
 | [kanie-keizo](kanie-keizo/README.md) | 1 |
 | [karuizawa](karuizawa/README.md) | 1 |
 | [kashiwagi-yukiko](kashiwagi-yukiko/README.md) | 5 |
+| [katsumi-sayuri](katsumi-sayuri/README.md) | 4 |
 | [kiko](kiko/README.md) | 4 |
 | [kitagawa-keiko](kitagawa-keiko/README.md) | 1 |
 | [kitano-takeshi](kitano-takeshi/README.md) | 4 |
@@ -65,6 +68,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [miura-kihara](miura-kihara/README.md) | 9 |
 | [mori-mitsuko](mori-mitsuko/README.md) | 1 |
 | [mori-ranmaru](mori-ranmaru/README.md) | 2 |
+| [motoki-daisuke](motoki-daisuke/README.md) | 4 |
 | [museum](museum/README.md) | 1 |
 | [nagashino-1575](nagashino-1575/README.md) | 9 |
 | [nakao-akira](nakao-akira/README.md) | 2 |
@@ -77,6 +81,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [oda-nobunaga](oda-nobunaga/README.md) | 17 |
 | [oichi](oichi/README.md) | 1 |
 | [okehazama-1560](okehazama-1560/README.md) | 5 |
+| [one-karubi](one-karubi/README.md) | 5 |
 | [osaka-1615](osaka-1615/README.md) | 4 |
 | [otani-yoshitsugu](otani-yoshitsugu/README.md) | 1 |
 | [oxford](oxford/README.md) | 1 |
@@ -89,6 +94,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [shinkansen](shinkansen/README.md) | 9 |
 | [showa-tenno](showa-tenno/README.md) | 2 |
 | [sogo-shinji](sogo-shinji/README.md) | 8 |
+| [tabehoudai-chains](tabehoudai-chains/README.md) | 1 |
 | [takeda-katsuyori](takeda-katsuyori/README.md) | 8 |
 | [takeda-shingen](takeda-shingen/README.md) | 29 |
 | [thai-people](thai-people/README.md) | 1 |
@@ -101,3 +107,4 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [yamanakako](yamanakako/README.md) | 1 |
 | [yamazaki-1582](yamazaki-1582/README.md) | 2 |
 | [yano-hirotake](yano-hirotake/README.md) | 9 |
+| [yuzuan](yuzuan/README.md) | 6 |
