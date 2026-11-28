@@ -17,3 +17,5 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `1959-wedding-parade-crowd.jpg` | Xe ngựa đi qua đám đông ngày cưới 1959 | 1000×755 | yomiuri.co.jp | 2026-11-28-tennis-court |
 | `1984-laughing-together.jpg` | Hai vợ chồng cười bên nhau, ảnh đen trắng (bài kỷ niệm bạc hôn) | 640×643 | fujingaho.jp | 2026-11-28-tennis-court |
 | `2013-tennis-karuizawa-elderly.jpg` | Hai người lớn tuổi chơi tennis ở sân kỷ niệm Karuizawa (dùng contain) | 650×490 | jiji.com | 2026-11-28-tennis-court |
+| `2009-waving-hat.jpg` | Thiên hoàng Akihito vẫy tay, bà Michiko đội mũ trắng bên cạnh (2009, Commons) | 1920×1782 | Shawnc / CC BY 3.0 | 2026-11-28-sayako-donmain |
+| `2000s-walking-bouquet.jpg` | Hai ông bà đi cạnh nhau, bà Michiko cầm bó hoa nhỏ (khổ dọc) | 750×1134 | bunshun.jp | 2026-11-28-sayako-donmain |

@@ -9,7 +9,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [aiko](aiko/README.md) | 12 |
 | [akechi-mitsuhide](akechi-mitsuhide/README.md) | 14 |
 | [akihito](akihito/README.md) | 2 |
-| [akihito-michiko](akihito-michiko/README.md) | 11 |
+| [akihito-michiko](akihito-michiko/README.md) | 13 |
 | [akishino](akishino/README.md) | 6 |
 | [akishino-family](akishino-family/README.md) | 1 |
 | [akishino-kiko](akishino-kiko/README.md) | 5 |
@@ -36,7 +36,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [iijima-ai](iijima-ai/README.md) | 2 |
 | [ikenami-shino](ikenami-shino/README.md) | 2 |
 | [imagawa-yoshimoto](imagawa-yoshimoto/README.md) | 2 |
-| [imperial-family](imperial-family/README.md) | 15 |
+| [imperial-family](imperial-family/README.md) | 16 |
 | [ishida-mitsunari](ishida-mitsunari/README.md) | 1 |
 | [ishiyama-honganji](ishiyama-honganji/README.md) | 3 |
 | [jal123-1985](jal123-1985/README.md) | 2 |
@@ -49,6 +49,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [karuizawa](karuizawa/README.md) | 1 |
 | [kashiwagi-yukiko](kashiwagi-yukiko/README.md) | 5 |
 | [katsumi-sayuri](katsumi-sayuri/README.md) | 4 |
+| [kawasemi](kawasemi/README.md) | 1 |
 | [kiko](kiko/README.md) | 4 |
 | [kitagawa-keiko](kitagawa-keiko/README.md) | 1 |
 | [kitano-takeshi](kitano-takeshi/README.md) | 4 |
@@ -65,6 +66,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [matsudaira-nobuyasu](matsudaira-nobuyasu/README.md) | 1 |
 | [matsushita-konosuke](matsushita-konosuke/README.md) | 9 |
 | [michiko](michiko/README.md) | 9 |
+| [michiko-sayako](michiko-sayako/README.md) | 5 |
 | [miura-kihara](miura-kihara/README.md) | 9 |
 | [mori-mitsuko](mori-mitsuko/README.md) | 1 |
 | [mori-ranmaru](mori-ranmaru/README.md) | 2 |
@@ -90,6 +92,8 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [sanada-yukimura](sanada-yukimura/README.md) | 15 |
 | [sasaki-nozomi](sasaki-nozomi/README.md) | 9 |
 | [sasaki-watabe](sasaki-watabe/README.md) | 2 |
+| [sayako](sayako/README.md) | 4 |
+| [sayako-kuroda](sayako-kuroda/README.md) | 3 |
 | [sekigahara-1600](sekigahara-1600/README.md) | 4 |
 | [shinkansen](shinkansen/README.md) | 9 |
 | [showa-tenno](showa-tenno/README.md) | 2 |

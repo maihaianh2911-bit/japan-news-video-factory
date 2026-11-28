@@ -21,3 +21,4 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `2002-baby-aiko-cream-hat.jpg` | Thái tử và bà Masako (mũ kem) bế bé Aiko, 2002 (dùng contain) | 750×502 | bunshun.jp | 2026-11-24-naruhito-oyamoto |
 | `aiko-small-mandarins.jpg` | Ba người hái quýt, Aiko khoảng 3-4 tuổi (dùng contain) | 1280×853 | cocreco.kodansha.co.jp | 2026-11-24-naruhito-oyamoto |
 | `aiko-small-tree.jpg` | Thái tử nâng Aiko nhỏ lên cây, bà Masako bên cạnh (dùng contain) | 1280×853 | cocreco.kodansha.co.jp | 2026-11-24-naruhito-oyamoto |
+| `1969-family-newborn-sayako.jpg` | Gia đình Thái tử Akihito 1969: bà Michiko bế bé Sayako mới sinh, hai anh Naruhito và Fumihito (dùng contain) | 1280×992 | cocreco.kodansha.co.jp | 2026-11-28-sayako-donmain |
