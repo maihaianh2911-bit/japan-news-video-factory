@@ -255,7 +255,7 @@
       "era": "2019年",
       "photo": [
         {
-          "pick": "14-3",
+          "pick": "21-1",
           "move": "push-in",
           "fit": "contain"
         },
@@ -265,7 +265,7 @@
           "fit": "contain"
         }
       ],
-      "why": "Ba người ngồi bên nhau (ảnh của bài báo về chuyến thăm 31/3/2019), rồi Sayako cười giải thích cho cha mẹ năm 2019.",
+      "why": "Ba người ngồi bên nhau (ảnh NTV dùng cho bài về chuyến thăm 31/3/2019, cắt sát ba người), rồi Sayako cười giải thích cho cha mẹ năm 2019.",
       "cut": "fade"
     }
   ],
@@ -289,7 +289,8 @@
     "page:https://bunshun.jp/articles/-/47577",
     "page:https://bunshun.jp/articles/photo/11578",
     "music:file:stories/media/music/owner-flute-1-long.mp3",
-    "file:stories/media/2026-11-28-sayako-donmain/hook-michiko-sayako.jpg"
+    "file:stories/media/2026-11-28-sayako-donmain/hook-michiko-sayako.jpg",
+    "file:stories/media/2026-11-28-sayako-donmain/2019-three-together.jpg"
   ],
   "music": {
     "pick": "19-1",
