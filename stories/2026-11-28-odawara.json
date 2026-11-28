@@ -1,7 +1,7 @@
 {
   "title": "小田原征伐 二十二万で北条百年を終わらせた秀吉",
   "date": "2026-11-28",
-  "stage": "find",
+  "stage": "render",
   "issue": 100,
   "style": "slide",
   "kicker": "戦国の物語",
@@ -72,11 +72,11 @@
       ],
       "photo": [
         {
-          "pick": "1-1",
+          "pick": "24-10",
           "move": "push-in",
           "focus": [
-            0.6,
-            0.3
+            0.4,
+            0.35
           ]
         },
         {
@@ -89,7 +89,7 @@
         }
       ],
       "cut": "hard",
-      "why": "Hideyoshi (phim 豊臣兄弟!), rồi thành Odawara."
+      "why": "Cận mặt Hideyoshi (豊臣兄弟!), rồi thành Odawara."
     },
     {
       "label": "小田原城",
@@ -116,12 +116,18 @@
           ]
         },
         {
-          "pick": "14-2",
-          "move": "pan-right"
+          "pick": "26-7",
+          "move": "push-in",
+          "focus": [
+            0.6,
+            0.4
+          ],
+          "fit": "contain",
+          "depth": false
         }
       ],
       "cut": "slide",
-      "why": "Thành Odawara và hào lũy bao quanh thị trấn."
+      "why": "Thành Odawara, tranh khắc gỗ cuộc vây Odawara."
     },
     {
       "label": "難攻不落",
@@ -161,18 +167,16 @@
           "depth": false
         },
         {
-          "pick": "8-1",
+          "pick": "28-5",
           "move": "push-in",
           "focus": [
-            0.5,
+            0.55,
             0.35
-          ],
-          "fit": "contain",
-          "depth": false
+          ]
         }
       ],
       "cut": "zoom",
-      "why": "Kenshin, Shingen, rồi Hōjō Ujimasa."
+      "why": "Kenshin, Shingen, rồi Hōjō Ujimasa (真田丸)."
     },
     {
       "label": "石垣山",
@@ -191,8 +195,12 @@
       ],
       "photo": [
         {
-          "pick": "6-20",
-          "move": "pan-right"
+          "pick": "24-7",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.3
+          ]
         },
         {
           "pick": "15-3",
@@ -200,7 +208,7 @@
         }
       ],
       "cut": "slide",
-      "why": "Từ núi Ishigaki nhìn xuống Odawara, tường đá còn lại."
+      "why": "Hideyoshi cho xây thành, tường đá Ishigakiyama."
     },
     {
       "label": "一夜城",
@@ -222,12 +230,18 @@
           "move": "push-in"
         },
         {
-          "pick": "6-6",
-          "move": "pan-left"
+          "pick": "26-13",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "fit": "contain",
+          "depth": false
         }
       ],
       "cut": "flash",
-      "why": "Thành một đêm: tường đá Ishigakiyama."
+      "why": "Thành một đêm, tranh Hideyoshi của Yoshitoshi."
     },
     {
       "label": "余裕",
@@ -244,14 +258,12 @@
       ],
       "photo": [
         {
-          "pick": "9-1",
+          "pick": "24-8",
           "move": "push-in",
           "focus": [
-            0.5,
+            0.65,
             0.3
-          ],
-          "fit": "contain",
-          "depth": false
+          ]
         },
         {
           "pick": "10-1",
@@ -264,12 +276,18 @@
           "depth": false
         },
         {
-          "pick": "7-1",
-          "move": "push-in"
+          "pick": "26-3",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "fit": "contain",
+          "depth": false
         }
       ],
       "cut": "dip",
-      "why": "Yodo-dono, Sen no Rikyū, các thành nhánh của nhà Hōjō."
+      "why": "Hideyoshi bên phụ nữ, Sen no Rikyū, các thành nhánh bị hạ."
     },
     {
       "label": "評定",
@@ -284,11 +302,11 @@
       ],
       "photo": [
         {
-          "pick": "18-1",
+          "pick": "28-9",
           "move": "push-in",
           "focus": [
-            0.4,
-            0.5
+            0.55,
+            0.35
           ]
         },
         {
@@ -303,7 +321,7 @@
         }
       ],
       "cut": "zoom",
-      "why": "Trong thành Odawara: bàn mãi không xong."
+      "why": "Ujimasa trong thành: bàn mãi không xong."
     },
     {
       "label": "降伏",
@@ -321,6 +339,14 @@
       ],
       "photo": [
         {
+          "pick": "27-17",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        },
+        {
           "pick": "8-1",
           "move": "push-in",
           "focus": [
@@ -329,14 +355,10 @@
           ],
           "fit": "contain",
           "depth": false
-        },
-        {
-          "pick": "8-2",
-          "move": "push-in"
         }
       ],
       "cut": "dip",
-      "why": "Hōjō Ujimasa và mộ của ông."
+      "why": "Ujimasa (真田丸), chân dung Ujimasa."
     },
     {
       "label": "江戸",
