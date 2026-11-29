@@ -1,0 +1,112 @@
+{
+ "title": "沖縄で火炎瓶を投げられた上皇さまが、その夜に送った言葉",
+ "issue": 110,
+ "style": "story",
+ "source": "琉球新報、プレジデントオンライン、NEWSポストセブン",
+ "date": "2026-11-29",
+ "stage": "find",
+ "kicker": "皇室の物語",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "wiki:ひめゆりの塔事件",
+  "wiki:ひめゆりの塔",
+  "wiki:沖縄戦",
+  "wiki:国立沖縄戦没者墓苑",
+  "web:ひめゆりの塔事件 1975 火炎瓶 皇太子ご夫妻 写真 => fire burning in front of a memorial with people scrambling, 1970s press photo",
+  "web:皇太子ご夫妻 沖縄 1975年7月 ひめゆりの塔 献花 => a Japanese crown prince and princess laying flowers at a memorial in the 1970s",
+  "web:皇太子明仁 美智子妃 1975 沖縄 初訪問 => a Japanese crown prince and princess in the 1970s, faces clear",
+  "web:皇太子ご夫妻 1975 沖縄国際海洋博覧会 開会式 => a Japanese crown prince and princess at an exposition opening in 1975",
+  "web:沖縄戦 1945 住民 避難 写真 => civilians during the Battle of Okinawa in 1945",
+  "web:沖縄 1975 皇太子来沖 反対 デモ => a street protest march with banners in Okinawa in the 1970s",
+  "web:ひめゆりの塔 慰霊碑 献花台 壕 => the Himeyuri memorial monument beside a cave with flowers",
+  "web:皇太子ご夫妻 1975 沖縄 摩文仁 慰霊 拝礼 => a crown prince and princess bowing at a war memorial in Okinawa",
+  "web:皇太子明仁 1975 沖縄 談話 => a Japanese crown prince in the 1970s speaking",
+  "web:両陛下 国立沖縄戦没者墓苑 供花 拝礼 => the Japanese emperor and empress offering flowers at a war cemetery in Okinawa",
+  "web:天皇陛下 琉歌 歌碑 沖縄 => a stone monument engraved with a poem in Okinawa",
+  "web:両陛下 沖縄訪問 2018年3月 沿道 歓迎 => crowds along a road welcoming the Japanese emperor and empress in Okinawa in 2018",
+  "web:両陛下 沖縄 2018 提灯奉迎 那覇 => the emperor and empress waving at night to a crowd holding lanterns",
+  "web:両陛下 与那国島 2018年3月 => the Japanese emperor and empress on Yonaguni island in 2018",
+  "music:file:stories/media/music/owner-flute-1-long.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "怒り",
+   "era": "1975年7月",
+   "headline": "沖縄の怒りと\n火炎瓶",
+   "lines": [
+    {
+     "text": "沖縄の人々の怒りは、炎となって、上皇さまと美智子さまに投げつけられました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "戦争",
+   "era": "1945年",
+   "headline": "4人に1人が\n命を落とした島",
+   "lines": [
+    "あの戦争で本土を守る盾にされ、4人に1人が命を落とした島です。",
+    "それから30年。初めてやって来る皇太子を、島の人々の多くは、まだ許していませんでした。"
+   ]
+  },
+  {
+   "label": "覚悟",
+   "era": "1975年7月",
+   "headline": "「石ぐらい\n投げられてもいい」",
+   "lines": [
+    "それを知っていた皇太子は、出発の前、周囲にこう話しています。",
+    "「石ぐらい投げられてもいい」。"
+   ]
+  },
+  {
+   "label": "火炎瓶",
+   "era": "1975年7月17日",
+   "headline": "石ではなく\n火炎瓶",
+   "lines": [
+    "けれど、花を手向けたその足元に飛んできたのは、石ではなく、火炎瓶でした。",
+    "美智子さまが地面に倒れこむほどの混乱のなか、皇太子は取り乱すこともなく、まず案内役の女性を気づかいます。",
+    "そして何事もなかったように次の慰霊の地へ向かい、祈りを続けました。"
+   ]
+  },
+  {
+   "label": "言葉",
+   "era": "その夜",
+   "headline": "この地に\n心を寄せ続ける",
+   "lines": [
+    "その夜、皇太子は、自分に炎を向けた島の人々に、言葉を送ります。",
+    "この痛みは、一度の訪問や言葉で償えるものではない。だから長い年月をかけて、この地に心を寄せ続けていく、と。"
+   ]
+  },
+  {
+   "label": "約束",
+   "era": "平成",
+   "headline": "沖縄へ\n11回",
+   "lines": [
+    "その約束を、皇太子は、天皇になってからも守り続けました。",
+    "島を訪れるたび、まず戦没者の墓に足を運び、沖縄の言葉で歌を詠みます。",
+    "その訪問は、11回。"
+   ]
+  },
+  {
+   "label": "43年後",
+   "era": "2018年3月",
+   "headline": "炎ではなく\n歓迎の人波",
+   "lines": [
+    "最後に島を訪れたのは、あの日から43年後のことでした。",
+    "沿道でお二人を待っていたのは、炎ではなく、歓迎の人波でした。"
+   ]
+  }
+ ]
+}

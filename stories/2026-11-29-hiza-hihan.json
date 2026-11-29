@@ -1,0 +1,113 @@
+{
+ "title": "「ひざまずく必要はない」と批判された両陛下",
+ "issue": 111,
+ "style": "magazine",
+ "source": "時事ドットコム、長崎新聞、nippon.com",
+ "date": "2026-11-29",
+ "stage": "find",
+ "kicker": "皇室の物語",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "wiki:雲仙岳",
+  "wiki:江藤淳",
+  "wiki:北海道南西沖地震",
+  "wiki:阪神・淡路大震災",
+  "wiki:新潟県中越地震",
+  "web:雲仙普賢岳 1991 天皇陛下 避難所 膝をついて ワイシャツ => the Japanese emperor in a white shirt kneeling on a gym floor talking to evacuees in 1991",
+  "web:両陛下 島原 1991年7月 被災者 お見舞い 体育館 => the Japanese emperor and empress kneeling in an evacuation shelter in 1991",
+  "web:雲仙普賢岳 1991 避難所 体育館 住民 避難生活 => evacuees sitting on the floor of a gymnasium shelter in 1991",
+  "web:美智子さま 被災者 手を握る 膝をついて 避難所 => the Japanese empress kneeling and holding the hands of a disaster victim",
+  "web:両陛下 奥尻島 1993 お見舞い 被災者 => the Japanese emperor and empress visiting tsunami victims in 1993",
+  "web:両陛下 阪神淡路大震災 1995 避難所 お見舞い 膝をついて => the Japanese emperor and empress kneeling to talk to earthquake evacuees in Kobe in 1995",
+  "web:美智子さま 水仙 菅原市場 1995 神戸 => the Japanese empress laying a bouquet of daffodils on burnt rubble in Kobe in 1995",
+  "web:美智子さま バスの窓 こぶし 神戸 1995 励まし => the Japanese empress making fists of encouragement through a bus window",
+  "web:江藤淳 評論家 肖像 => portrait of the Japanese literary critic Eto Jun",
+  "web:両陛下 新潟県中越地震 2004 避難所 お見舞い => the Japanese emperor and empress kneeling in a shelter after the 2004 Niigata earthquake",
+  "web:両陛下 東日本大震災 2011 避難所 膝をついて 東京武道館 => the elderly Japanese emperor and empress kneeling before evacuees in 2011",
+  "web:両陛下 東日本大震災 2011 避難所 お見舞い 宮城 岩手 福島 => the elderly Japanese emperor kneeling on the floor of a shelter talking with evacuees",
+  "web:両陛下 2011 被災地 黙礼 南三陸 => the Japanese emperor and empress bowing toward a tsunami-devastated town",
+  "web:天皇皇后両陛下 能登 2024 避難所 膝をついて 被災者 => Emperor Naruhito and Empress Masako kneeling to talk to evacuees in Noto in 2024",
+  "music:file:stories/media/music/owner-flute-1-long.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "批判",
+   "era": "平成",
+   "headline": "膝をついて\n批判された両陛下",
+   "lines": [
+    {
+     "text": "被災者の前で膝をついた上皇さまと美智子さまは、かつて、厳しく批判されました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "雲仙",
+   "era": "1991年7月",
+   "headline": "避難所の床に\n膝をつく",
+   "lines": [
+    "1991年、雲仙・普賢岳の噴火で家を失った人々は、避難所の床で身を寄せ合っていました。",
+    "陛下はワイシャツの袖をまくると、その床に膝をつき、一人ひとりの顔をのぞきこむように、声をかけます。",
+    "「大変だったですね」。",
+    "美智子さまも隣で膝をつき、被災者の手を握りました。"
+   ]
+  },
+  {
+   "label": "奥尻・神戸",
+   "era": "1993年・1995年",
+   "headline": "奥尻でも\n神戸でも",
+   "lines": [
+    "津波に襲われた奥尻島でも、大地震の神戸でも、お二人は同じように膝をつきます。",
+    "神戸の焼け跡には、美智子さまが皇居の庭で摘んだ水仙を、そっと手向けました。",
+    "帰りのバスの窓からは、両手のこぶしを握って、被災者を励まし続けます。"
+   ]
+  },
+  {
+   "label": "批判",
+   "era": "1995年",
+   "headline": "「ひざまずく\n必要はない」",
+   "lines": [
+    "ところが、ある評論家は、こう書きます。",
+    "「何もひざまずく必要はない。被災者と同じ目線である必要もない。立ったままで構わない」。",
+    "陛下は、何も言い返しませんでした。"
+   ]
+  },
+  {
+   "label": "新潟",
+   "era": "2004年",
+   "headline": "それでも\n膝をつく",
+   "lines": [
+    "新潟の地震でも、やはり避難所の床に膝をつきます。"
+   ]
+  },
+  {
+   "label": "東日本大震災",
+   "era": "2011年",
+   "headline": "77歳\n7週続けて",
+   "lines": [
+    "東日本大震災のとき、陛下は77歳になっていました。",
+    "それでも7週続けて、東京から東北まで避難所を回り、固い床に、何度も膝をつきました。"
+   ]
+  },
+  {
+   "label": "能登",
+   "era": "2024年",
+   "headline": "息子の天皇陛下と\n雅子さま",
+   "lines": [
+    "そして2024年。能登の避難所で膝をついていたのは、息子の天皇陛下と、雅子さまでした。"
+   ]
+  }
+ ]
+}
