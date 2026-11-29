@@ -161,8 +161,24 @@ here and pushed, or the next chat starts without it. This repo makes:
     risen in 30 years, how much a retirement costs), then 3–4 numbered reasons or a worked sum, then what it does to
     the viewer's own purse. Figures from official sources (日本銀行, 財務省, 総務省, 厚生労働省), each checked. The
     `slide` frame with `points` (the owner's sample for it, 27/11/2026: a Vietnamese TikTok of @dieuvu274, a slide
-    card with numbered boxes and a picture in a window). Never the day's news: that is the news channel's. A first
-    script, 「なぜ円安は止まらないのか」 (about 63 s), was shown on 27/11/2026 and waits for the owner's yes;
+    card with numbered boxes and a picture in a window). Never the day's news: that is the news channel's.
+    **The first video**: `2026-11-29-enyasu-naze` (「なぜ円安は止まらないのか」, issue #108, 62.6 s; the owner approved
+    the script with "Ok" on 29/11/2026; the video itself waits for the owner's verdict). How it was made (Claude's
+    choices, kept until the owner says otherwise): the issue `[Kinh tế] <Japanese title> — <Vietnamese idea>` with the
+    label `kinh-te` (`jnews-busy` while working); `"style": "slide"`, `"kicker": "お金のなぜ"` (the red square of the
+    card then shows 金: `slide_badge` in `news/render.py`), the `masthead` the theme in at most 9 characters
+    (止まらない円安), each scene's `era` 理由 1 … 理由 4, its headline `1つ目\n金利の差`, two or three `points` with
+    the scene's figure; pace 1.25 / 0.05 / 0.15, `"voice": 2.4`, the gentle piano at 0.7. The hook gives the biggest
+    figure (27兆円), then the question and 「理由は4つあります」. 582 kana were estimated at 63.1 s and came out at
+    62.6 s. Pictures: real press photographs from `web:` searches in Japanese words (the currency board showing the
+    rate, the governor of the Bank of Japan, a tanker, a petrol price sign, a supermarket till), three a scene, each
+    on screen while its phrase is read. A board or a banknote whose figure starts at the picture's edge takes its
+    `focus` at that edge (x = 0), or the push-in cuts the first digit (the first render showed 「60.784」 for 160.784
+    and was made again once); the portraits on banknotes count as faces for the preview's warnings (take notes shown
+    whole, or bundles). Every figure was checked against two sources on the day of the render and listed in the
+    issue; the caption says in a ※ note where the figures come from and that a board photograph may show an earlier
+    low of the yen. Its table in `DA-LAM.md` is "Kinh tế: giải thích chuyện tiền"; its pictures are in the library
+    (`yen-dollar`, `boj`, `frb`, `energy`, `digital`, `stock-market`, `supermarket`);
   - *everyday life in the Edo period*: a question of daily life as the hook (what a day's work paid, how people got
     through a winter without electricity); ukiyo-e and old photographs, with AI pictures of streets, houses and
     unnamed townspeople (common rule 14; the survey the owner brought names the YouTube channel ガチ江戸時代, which
