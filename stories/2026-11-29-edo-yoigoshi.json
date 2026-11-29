@@ -1,0 +1,148 @@
+{
+ "title": "宵越しの銭は持てなかった 江戸の野菜売りの一日の家計",
+ "date": "2026-11-29",
+ "source": "栗原柳庵『文政年間漫録』",
+ "stage": "find",
+ "issue": 109,
+ "style": "full",
+ "kicker": "江戸の暮らし",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "wiki:振売",
+  "wiki:長屋",
+  "wiki:寛永通宝",
+  "wiki:大はしあたけの夕立",
+  "wiki:名所江戸百景",
+  "Kusakabe Kimbei vegetable peddler",
+  "Japan street vendor shoulder pole hand-colored photograph",
+  "jps:振売",
+  "jps:青物市場",
+  "web:棒手振り 野菜売り 古写真 明治 彩色 => old hand-colored photograph of a Japanese vendor carrying vegetable baskets on a shoulder pole",
+  "web:棒手振り 野菜売り 浮世絵 江戸 => ukiyo-e print of a vegetable seller carrying baskets on a shoulder pole",
+  "web:江戸時代 町並み 朝 町人 AI 再現 リアル => realistic image of an Edo period street with townspeople in the morning",
+  "web:江戸時代 棒手振り 天秤棒 AI 画像 リアル => a man in Edo period Japan carrying baskets on a shoulder pole through a street",
+  "web:神田青物市場 江戸 やっちゃ場 絵 => old Japanese painting of a busy vegetable market",
+  "web:江戸野菜 大根 蓮根 里芋 かご => daikon radish, lotus root and taro in a bamboo basket",
+  "web:深川江戸資料館 長屋 再現 室内 => interior of a reconstructed Edo period tenement room with tatami",
+  "web:江戸 長屋 かまど 土間 再現 => a clay cooking stove in a small old Japanese kitchen",
+  "web:浮世絵 母と子 昼寝 歌麿 => ukiyo-e print of a mother sleeping beside her small child",
+  "web:寛永通宝 銭さし 江戸時代 銭 => old Japanese copper coins with square holes strung on a cord",
+  "web:江戸時代 竹筒 貯金箱 銭筒 => a bamboo tube money box with old coins",
+  "web:江戸時代 米屋 浮世絵 米俵 升 => old Japanese picture of a rice shop with straw rice bales",
+  "web:江戸 味噌 醤油 樽 量り売り 店 再現 => wooden barrels of miso and soy sauce in an old Japanese shop",
+  "web:江戸時代 子供 飴売り 浮世絵 => ukiyo-e of children gathering around a candy seller",
+  "web:二八そば 屋台 浮世絵 江戸 => ukiyo-e of a soba noodle stall at night",
+  "web:深川江戸資料館 二八そば 屋台 => a reconstructed Edo period soba noodle stall",
+  "web:江戸時代 居酒屋 酒 浮世絵 徳利 => ukiyo-e of men drinking sake",
+  "web:江戸 夕立 浮世絵 広重 傘 町人 => ukiyo-e of people hurrying through heavy rain",
+  "web:江戸時代 長屋 家族 夕暮れ AI 再現 => an Edo period family in a small tenement room in the evening",
+  "web:江戸 長屋 路地 夕焼け イラスト 町人 => an alley of Edo tenement houses at sunset",
+  "music:Chopin Nocturne piano"
+ ],
+ "scenes": [
+  {
+   "label": "宵越しの銭",
+   "headline": "江戸っ子の\n本当の家計",
+   "lines": [
+    {
+     "text": "「宵越しの銭は持たない」と言われた江戸っ子の、本当の一日の家計が、二百年前の記録に残っています。",
+     "say": "「よいごしのぜには持たない」と言われた江戸っ子の、本当の一日の家計が、二百年前の記録に残っています。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "朝",
+   "era": "夜明け",
+   "headline": "元手は\n六、七百文",
+   "lines": [
+    "主人公は、天秤棒で野菜を売り歩く、長屋住まいの男です。",
+    {
+     "text": "夜明けとともに六百文か七百文を握って市場へ行き、大根や蓮根、芋を、担げるだけ仕入れます。",
+     "say": "夜明けとともにろっぴゃくもんかななひゃくもんを握っていちばへ行き、大根やれんこん、芋を、かつげるだけ仕入れます。"
+    },
+    "肩の痛みもかまわず、声を張り上げて町を歩き、日が傾くころ、ようやく家に帰りました。"
+   ]
+  },
+  {
+   "label": "帰宅",
+   "era": "日暮れ",
+   "headline": "女房は\n昼寝の最中",
+   "lines": [
+    "ところが家では、女房が幼い子ども二人と、まだ昼寝の最中です。",
+    "男は自分でかまどに火を入れ、財布を開いて、まず明日の仕入れ代を取り分け、家賃の分を竹筒に落とします。"
+   ]
+  },
+  {
+   "label": "女房と子",
+   "era": "日暮れ",
+   "headline": "米に二百文\n味噌醤油に五十文",
+   "lines": [
+    {
+     "text": "そこへ女房が目を覚まして、「お米のお金は」。",
+     "say": "そこへ女房が目を覚まして、「おこめのお金は」。"
+    },
+    {
+     "text": "二百文を渡すと、「味噌も醤油もないよ」。",
+     "say": "にひゃくもんを渡すと、「味噌も醤油もないよ」。"
+    },
+    {
+     "text": "また五十文。",
+     "say": "またごじゅうもん。"
+    },
+    "今度は子どもが起き出して、「父ちゃん、お菓子のお金」。",
+    {
+     "text": "十二、三文を握らせると、外へ駆け出していきました。",
+     "say": "じゅうに、さんもんを握らせると、外へ駆け出していきました。"
+    }
+   ]
+  },
+  {
+   "label": "残り",
+   "era": "夜",
+   "headline": "残りは\n百文か二百文",
+   "lines": [
+    {
+     "text": "手元に残ったのは、百文か二百文。",
+     "say": "手元に残ったのは、ひゃくもんかにひゃくもん。"
+    },
+    {
+     "text": "かけそば一杯が十六文の時代ですから、いまのお金で三千円から六千円ほどです。",
+     "say": "かけそば一杯がじゅうろくもんの時代ですから、いまのお金で三千円から六千円ほどです。"
+    },
+    "記録は、こう結ばれています。",
+    {
+     "text": "「この銭は酒代に消えるのか。それとも、雨の日のために貯めるのか」。",
+     "say": "「このぜには酒代に消えるのか。それとも、雨の日のために貯めるのか」。"
+    }
+   ]
+  },
+  {
+   "label": "結び",
+   "era": "雨の日",
+   "headline": "持たないのではなく\n持てなかった",
+   "lines": [
+    {
+     "text": "雨が降れば、売り歩きは一文にもなりません。",
+     "say": "雨が降れば、売り歩きはいちもんにもなりません。"
+    },
+    {
+     "text": "宵越しの銭は、持たないのではなく、持てなかったのです。",
+     "say": "よいごしのぜには、持たないのではなく、持てなかったのです。"
+    }
+   ]
+  }
+ ]
+}
