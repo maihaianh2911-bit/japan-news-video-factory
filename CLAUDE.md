@@ -163,7 +163,8 @@ here and pushed, or the next chat starts without it. This repo makes:
     `slide` frame with `points` (the owner's sample for it, 27/11/2026: a Vietnamese TikTok of @dieuvu274, a slide
     card with numbered boxes and a picture in a window). Never the day's news: that is the news channel's.
     **The first video**: `2026-11-29-enyasu-naze` (「なぜ円安は止まらないのか」, issue #108, 62.6 s; the owner approved
-    the script with "Ok" on 29/11/2026; the video itself waits for the owner's verdict). How it was made (Claude's
+    the script with "Ok" on 29/11/2026, saw the video and answered "ok thu video 2 di": no change asked, the next
+    trial ordered). How it was made (Claude's
     choices, kept until the owner says otherwise): the issue `[Kinh tế] <Japanese title> — <Vietnamese idea>` with the
     label `kinh-te` (`jnews-busy` while working); `"style": "slide"`, `"kicker": "お金のなぜ"` (the red square of the
     card then shows 金: `slide_badge` in `news/render.py`), the `masthead` the theme in at most 9 characters
