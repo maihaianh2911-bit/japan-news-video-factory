@@ -440,6 +440,24 @@ deleted (common rule 18).
   - a hook with the name everyone knows and a number or a contrast (「二十七歳の織田信長は、わずか二千の兵で、
     二万五千の大軍を打ち破りました。」).
 - The seal by the period of the story: `戦国の物語` / `江戸の物語`.
+- **The script: the nine script rules of block 1 (the imperial family) hold here too** (owner, 29/11/2026, going
+  through the kinds one after the other, "quét tiếp loại tiếp theo để sửa nào"; of what a kind may tell: "đừng ép
+  nội dung, ép cách viết thôi"). The subject stays free (a battle, a decision, a person); the writing is ruled. What
+  the look at the batch of 28/11 found, and how the nine rules read for a battle (Claude's reading, to start from):
+  - `itsukushima` is close to a story already (the rumour, the bait castle, the storm, the dawn attack), but it
+    piles up names the audience does not know (陶晴賢, 江良房栄, 大内家, 村上水軍), explains (「兵の数は五倍、まともに
+    戦えば勝ち目はありません」) and ends on two sentences of afterwards (the Mōri domain, the Meiji restoration)
+    when it holds two pictures to end on (the beaten general walking the beach in search of a boat; the blood washed
+    from the sacred island);
+  - `odawara` reads as a lesson: sentences that only name or explain (「これが石垣山一夜城です」, 「結論の出ない会議を
+    「小田原評定」と呼ぶのは、ここからです」), an ending of trivia (Ieyasu and Edo), and a hook with no hard spot
+    (220,000 men beating 50,000 surprises nobody);
+  - so, for a battle: **the hard spot is the side in danger, and the story is told from one person on it** (the
+    general with 4,000 men; the lord shut in his castle who sees a castle stand on the hill overnight); only names
+    the audience knows at once, the others by their role (the enemy general, his retainer); no sentence that
+    explains a word or a custom; the last sentence is a picture of that day, not what came of it centuries later.
+    The hook pattern of this kind (the name everyone knows, a number or a contrast) stands when the weaker side
+    wins; it gives nothing when the stronger side does.
 
 ### 4 and 5. Hidden rules and traditional life; the truth behind places and haunting real photographs
 - "Luật ngầm & Đời sống truyền thống Nhật Bản" (seal `日本の掟`) and "Sự thật đằng sau những địa danh & bức ảnh
