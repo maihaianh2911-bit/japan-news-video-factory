@@ -1305,6 +1305,15 @@ def slide_ticker(words):
     return strip, piece_width
 
 
+def slide_badge(kicker):
+    """The character in the red square at the head of the slide card: 史 for the history videos (a kicker
+    "…の物語", or none), else the kicker's first kanji (お金のなぜ → 金), so that a video that is not history does
+    not carry the history mark (29/11/2026, the first economy video)."""
+    if not kicker or kicker.endswith("の物語"):
+        return "史"
+    return next((char for char in kicker if "\u4e00" <= char <= "\u9fff"), "史")
+
+
 def slide_layout(beat, release, has_photo, demo):
     """The "slide" frame. The card, the picture window, the title at the top and the ticker are drawn by
     Scene.render; here: the card's header (a red square, the kicker, a red rule, the era on the right), the
@@ -1316,7 +1325,7 @@ def slide_layout(beat, release, has_photo, demo):
 
     def header(d):
         d.rounded_rectangle((x0 + 34, y0 + 30, x0 + 74, y0 + 70), radius=8, fill=style.accent)
-        d.text((x0 + 54, y0 + 50), "史", font=font(26), fill="#ffffff", anchor="mm")
+        d.text((x0 + 54, y0 + 50), slide_badge(kicker), font=font(26), fill="#ffffff", anchor="mm")
         d.text((x0 + 88, y0 + 50), kicker, font=font(30), fill=style.card_ink, anchor="lm")
         d.rectangle((x0 + 34, y0 + 92, x0 + 330, y0 + 96), fill=style.accent)
         d.rectangle((x0 + 330, y0 + 93, x1 - 34, y0 + 95), fill=style.rule)

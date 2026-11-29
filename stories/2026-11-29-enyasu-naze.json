@@ -1,7 +1,7 @@
 {
  "title": "なぜ円安は止まらないのか 4つの理由",
  "date": "2026-11-29",
- "stage": "find",
+ "stage": "render",
  "issue": 108,
  "style": "slide",
  "kicker": "お金のなぜ",
@@ -59,7 +59,35 @@
     },
     "それでも11月、円は一時1ドル160円まで下がりました。",
     "なぜ円安は止まらないのか。理由は4つあります。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "6-15",
+     "move": "push-in",
+     "focus": [
+      0.27,
+      0.36
+     ]
+    },
+    {
+     "pick": "6-19",
+     "move": "push-in",
+     "focus": [
+      0.52,
+      0.5
+     ]
+    },
+    {
+     "pick": "4-12",
+     "move": "pan-right",
+     "focus": [
+      0.62,
+      0.4
+     ]
+    }
+   ],
+   "cut": "hard",
+   "why": "Mở bằng bảng tỷ giá 160 yên có hai lá cờ, rồi tờ yên nằm trên đô la (bán đô mua yên), rồi phòng giao dịch."
   },
   {
    "label": "金利",
@@ -76,7 +104,35 @@
      "text": "日銀は金利を、31年ぶりの高さとなる1.25%まで上げましたが、アメリカの金利はそれよりずっと高く、お金は利息の多いドルへ流れていきます。",
      "say": "日銀は金利を、31年ぶりの高さとなるいってんにごパーセントまで上げましたが、アメリカの金利はそれよりずっと高く、お金は利息の多いドルへ流れていきます。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "8-1",
+     "move": "push-in",
+     "focus": [
+      0.55,
+      0.42
+     ]
+    },
+    {
+     "pick": "9-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "10-15",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "cut": "slide",
+   "why": "Thống đốc Ueda, trụ sở Ngân hàng Nhật, rồi trụ sở Fed của Mỹ khi nói lãi suất Mỹ cao hơn."
   },
   {
    "label": "エネルギー",
@@ -89,7 +145,35 @@
    "lines": [
     "2つ目は、エネルギーです。",
     "日本は石油やガスのほとんどを輸入に頼っていて、中東の戦争で原油が高くなるほど、払うドルが増えていきます。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "11-9",
+     "move": "pan-right",
+     "focus": [
+      0.45,
+      0.6
+     ]
+    },
+    {
+     "pick": "12-7",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "pick": "13-1",
+     "move": "close-up",
+     "focus": [
+      0.3,
+      0.55
+     ]
+    }
+   ],
+   "cut": "zoom",
+   "why": "Tàu chở dầu cập bến Nhật, tàu chở khí LNG, rồi bảng giá xăng."
   },
   {
    "label": "デジタル",
@@ -103,7 +187,35 @@
     "3つ目は、デジタル赤字です。",
     "動画、クラウド、スマホのアプリ、ネットの広告。",
     "日本が海外のIT企業に払うお金は、受け取る分より、年間6兆円以上も多いのです。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "16-10",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "pick": "15-5",
+     "move": "pan-left",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "7-19",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "cut": "slide",
+   "why": "Hành khách tàu điện đều cầm điện thoại, tủ máy chủ, rồi những cọc tiền yên."
   },
   {
    "label": "NISA",
@@ -119,7 +231,28 @@
      "text": "新NISAが始まった2024年、投資信託を通じて海外へ向かったお金は、11兆円を超えました。",
      "say": "新ニーサが始まった2024年、投資信託を通じて海外へ向かったお金は、11兆円を超えました。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "18-6",
+     "move": "push-in",
+     "focus": [
+      0.55,
+      0.55
+     ]
+    },
+    {
+     "pick": "17-1",
+     "move": "rise",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "depth": false
+    }
+   ],
+   "cut": "zoom",
+   "why": "Người dân chụp bảng chứng khoán, rồi màn hình app quỹ đầu tư."
   },
   {
    "label": "結び",
@@ -134,7 +267,39 @@
     "今年、値上げされた食品は、すでに2万品目を超えました。",
     "円安は、ニュースの中の数字ではありません。",
     "毎日のレジで、私たちが払っている値段そのものなのです。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "21-5",
+     "move": "push-in",
+     "focus": [
+      0.45,
+      0.5
+     ]
+    },
+    {
+     "pick": "19-19",
+     "move": "pan-right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "20-5",
+     "move": "close-up",
+     "focus": [
+      0.55,
+      0.45
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Xe đẩy bên quầy thực phẩm, kệ hàng đầy bảng giá, rồi quầy tính tiền."
   }
- ]
+ ],
+ "music": {
+  "pick": "22-1",
+  "volume": 0.7
+ }
 }

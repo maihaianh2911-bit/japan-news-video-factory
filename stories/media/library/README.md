@@ -18,12 +18,16 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [azai-nagamasa](azai-nagamasa/README.md) | 1 |
 | [bangkok](bangkok/README.md) | 3 |
 | [bhumibol](bhumibol/README.md) | 1 |
+| [boj](boj/README.md) | 2 |
 | [daigo](daigo/README.md) | 2 |
 | [daigo-kitagawa](daigo-kitagawa/README.md) | 3 |
 | [daiso](daiso/README.md) | 4 |
 | [danjuro-children](danjuro-children/README.md) | 7 |
 | [danjuro-mao](danjuro-mao/README.md) | 3 |
+| [digital](digital/README.md) | 2 |
+| [energy](energy/README.md) | 3 |
 | [enthronement-parade-2019](enthronement-parade-2019/README.md) | 2 |
+| [frb](frb/README.md) | 1 |
 | [gaimusho](gaimusho/README.md) | 1 |
 | [gakushuin](gakushuin/README.md) | 4 |
 | [gyukaku](gyukaku/README.md) | 6 |
@@ -98,6 +102,8 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [shinkansen](shinkansen/README.md) | 9 |
 | [showa-tenno](showa-tenno/README.md) | 2 |
 | [sogo-shinji](sogo-shinji/README.md) | 8 |
+| [stock-market](stock-market/README.md) | 2 |
+| [supermarket](supermarket/README.md) | 3 |
 | [tabehoudai-chains](tabehoudai-chains/README.md) | 1 |
 | [takeda-katsuyori](takeda-katsuyori/README.md) | 8 |
 | [takeda-shingen](takeda-shingen/README.md) | 29 |
@@ -111,4 +117,5 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [yamanakako](yamanakako/README.md) | 1 |
 | [yamazaki-1582](yamazaki-1582/README.md) | 2 |
 | [yano-hirotake](yano-hirotake/README.md) | 9 |
+| [yen-dollar](yen-dollar/README.md) | 4 |
 | [yuzuan](yuzuan/README.md) | 6 |

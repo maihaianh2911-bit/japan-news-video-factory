@@ -159,6 +159,12 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 27/11/2026 | トップ3！一度は行くべき食べ放題チェーン店 | Kênh đồ dùng: 3 chuỗi quán buffet nên đi một lần (ゆず庵, ワンカルビ, 牛角) | #96 | `2026-11-27-tabehoudai-top3` |
 | 27/11/2026 | トップ3！芸能人がプロデュースして大コケした悲惨な飲食店 | 3 quán của người nổi tiếng thất bại thảm (濱家, かつみ・さゆり, 元木大介) | #97 | `2026-11-27-geinin-koke-top3` |
 
+## Kinh tế: giải thích chuyện tiền (1 video)
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+| 29/11/2026 | なぜ円安は止まらないのか 4つの理由 | Vì sao đồng yên mất giá mãi: lãi suất, năng lượng, thâm hụt kỹ thuật số, NISA (video thử đầu tiên của kênh) | #108 | `2026-11-29-enyasu-naze` |
+
 ## Phim, truyện (0 video)
 
 _Chưa có video nào._

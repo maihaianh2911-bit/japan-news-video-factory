@@ -1,0 +1,3 @@
+cloud.sakura.ad.jp
+https://cloud.sakura.ad.jp/column/datacenter/
+データセンターとは？クラウドとの違いをわかりやすく解説 ...
