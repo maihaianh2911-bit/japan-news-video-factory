@@ -224,6 +224,22 @@ deleted (common rule 18).
   numbers (common rule 30): 0–50 views a video points at the channel (settings, re-uploads, VPN), a few hundred
   that stop at the videos. The owner refused shorter test videos (25/11/2026, angry: "Sao lại 36s. Video k đc
   dưới 60s cơ mà").
+- **What drew views** (common rule 30; owner, 29/11/2026, sending the TikTok copy of `2026-11-24-rikuryu`, issue
+  #65: "Vidoe này có nhiều lượt xem nhất" — no numbers yet). What that video has, against the videos made after it:
+  - **a couple in the news now, with a happy ending**: Olympic gold in 2/2026, the engagement in 8/2026; young
+    athletes the whole country cheered for. The videos after it were mostly a death or a loss told years later
+    (Nomura, Danjuro, Sakamoto Kyu);
+  - **a hook that promises a reveal**: 「「戦友」と呼び合ってきたりくりゅうの二人が、ついに本当の関係を明かしました。」
+    (34 characters, the nickname everyone knows, a question the viewer wants answered);
+  - **an underdog arc with a turn in every scene**: near retirement at 26, a part-time job → a chance meeting
+    (「雷が落ちた」) → 5th place and tears → her line 「璃来が龍一くんのために滑るね」 → gold → the press conference
+    that held back → the engagement → the proposal on the rink where they first met → a light last detail (the ring
+    stuck at the knuckle, both laughing);
+  - **the look**: `full`, tall sharp modern photographs, faces large, 24 pictures in 69 s (a new one about every
+    3 s); 青山龍星 and the gentle piano (`Chopin Nocturne`), made before the flute and もち子さん.
+  One video is not a rule: lean towards fresh, happy love stories of young famous couples with a reveal hook and a
+  `full` frame of sharp photographs, and settle it with the week's numbers (views, viewed vs swiped away, average %
+  viewed) of this video and 3–4 others.
 - Its issues carry `[Tin Nhật]` like kind 1 (the workflow knows that title only); the seal tells the two apart.
 
 ### 3. History
