@@ -53,7 +53,9 @@ gh api "repos/$R/issues?state=open&labels=jnews&per_page=50" --jq '[.[] | select
   replaced by one commit every week). Trust a folder only when its `status.json` has the commit you pushed.
 
 ## Owner's standing decisions
-- Real pictures only, never AI pictures. You look at every picture yourself.
+- AI pictures are allowed since 29/11/2026 (owner: "Bỏ luật cấm ảnh AI"; `CLAUDE.md`, common rule 14): a real person is
+  still shown by a real photograph, and the caption says in a ※ note when AI pictures are used. You look at every
+  picture yourself.
 - Pictures may come from anywhere on the web (owner, 14/11/2026, risk accepted): `web:` searches (`CLAUDE.md` step
   1) next to Commons ones. Skip pictures with a watermark, a logo or text burnt in, or a small blurred copy.
 - The script is the owner's: put it into Japanese and **improve it** (owner, 19/11/2026: "Sửa cả kịch bản tao gửi";

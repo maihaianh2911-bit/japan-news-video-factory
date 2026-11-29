@@ -66,10 +66,9 @@ it stands in that channel's own section.
     star channel's rule.)
 
 **D. The pictures** (the detail of 15 and 16, and what the machine watches: "The picture rules of the edit" below)
-14. **Real pictures only, never a picture an image generator made up** (ChatGPT and the like). Claude looks at
-    every picture itself. A colourised copy of a real black-and-white photograph is a real picture (owner,
-    26/11/2026: "ảnh có màu ko tính là ảnh AI"). The narrator characters the owner had drawn (the samurai, the
-    Shiba) are the one exception: they present the story.
+14. **AI pictures are allowed** (owner, 29/11/2026: "Bỏ luật cấm ảnh AI"; until then: real pictures only, never a picture an image generator made up). Claude has no image generator: an AI picture is one found by a search (`web:`, `page:`) or one the owner makes from a prompt Claude writes. What stays, because common rule 9 stays (an event or a quote of a real person is never made up and told as a fact): **a real person is shown by a real photograph**, and an AI picture never stands for a real person in a moment that did not happen, nor passes as a press photo, a film still or a real work. AI pictures show what has no photograph: a scene of the past, an era, a mood, an object, an unnamed crowd. A video that carries one says so in a ※ note of its caption (「一部の画像はAIで生成したイメージです」), and the owner switches on the platform's AI-content label when posting a realistic one (TikTok and YouTube ask for it). Claude still looks at every picture itself. A colourised copy of a real black-and-white
+    photograph is a real picture (owner, 26/11/2026: "ảnh có màu ko tính là ảnh AI"). The narrator characters
+    (the samurai, the Shiba) were drawn by ChatGPT for the owner.
 15. **The first picture is the best of the video**: sharp, the face of the main person clear (or a place or a
     thing the Japanese audience recognises at once), right for the hook line, a photograph (not a newspaper page,
     a document or a collage with text), the face in the upper half of the frame.
@@ -599,7 +598,7 @@ videos by their frame and by the name in the seal:
 
 The owner is Vietnamese and not technical: answer in short, simple Vietnamese, no jargon. They write "tao" (I) and
 "mày" (you); answer the same way, "tao" for yourself and "mày" for them. Their standing decisions
-are in `maihaianh2911-bit/japan-video-factory` → `docs/HANDOVER.md` (real pictures only, Claude looks at every
+are in `maihaianh2911-bit/japan-video-factory` → `docs/HANDOVER.md` (AI pictures allowed since 29/11/2026, common rule 14; Claude looks at every
 picture, quality is not traded for usage; a script the owner sends was translated faithfully and never cut or
 rewritten until 19/11/2026: it may now be improved, common rule 7).
 
