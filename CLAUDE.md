@@ -355,21 +355,6 @@ deleted (common rule 18).
   ngày mai hãy cải thiện"; the kind of story that drew views, `masako-rikon`). No beauty tips, backstage gossip
   or gossip lists (another channel, if the owner opens one).
 - **Must — the music**: the owner's flute (above).
-- **Must — the script: the nine script rules of block 1 (the imperial family) hold here as they stand** (owner,
-  29/11/2026, after the same look at this kind's videos). **The subject is free; only the writing is ruled.** Claude
-  had proposed two limits on the subject as well (love and family stories only; couples in the news with a happy
-  ending first) and the owner refused them: "Ko thể nào, có thể làm cả bi kịch v...v.v chứ, đừng ép nội dung, ép cách
-  viết thôi". So a love, a marriage, a family, a tragedy, a turn of a career of a famous Japanese person may all be
-  told; the "Must — the subject" above (love and married life) says where the stories that drew views came from, it
-  is no longer a limit.
-- **What the look at the batch of 28/11 found** (29/11/2026): `sakamoto-kyu` opened on two facts everyone knows
-  (number one in America, dead at 43), then a vague teaser (「残された妻は、夫の歌に、もう一度救われることに
-  なります。」), a telling by dates, a turn told without its words (「スタッフの言葉に心を動かされたのです」) and
-  a narrator's conclusion as the last line; in the `album` frame the photograph takes the top third of the screen
-  and the first one stands for 5 s. `amuro-namie` is a summary of a career: more than half of its 16 sentences are
-  ages, figures and records, and the heaviest moment of the life (her mother's death) is one clause. `rikuryu`, the
-  most viewed of the kind: a hook that leaves a question, 18 short sentences each an act or a line, a turn in every
-  scene, a picture as the last line (the ring stuck at the knuckle).
 - **To start from**: the owner's model script (Takeuchi Yuko's widower, in "When the owner sends an original
   video"); what people said on SNS only as a press article reports it; any of the five frames, by the pictures
   (`full` for tall, sharp modern photographs, `album` for a couple or a family looked back on, `magazine` for a
