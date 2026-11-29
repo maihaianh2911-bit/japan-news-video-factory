@@ -137,6 +137,47 @@ Delivery:
 30. **Once a week, for each channel**, the owner sends the numbers of 3–5 videos (views, viewed against swiped
     away, average % viewed); Claude writes what got views into that channel's own rules.
 
+## The plan of 29/11/2026: 14 channels on 9 topics — what this repo makes (owner)
+The owner moved the 14 channels onto the strongest topics for Japanese viewers of 35 and over ("Bây giờ sẽ đẩy 14 kênh
+của mình về 7 chủ đề mạnh nhất, giữ 1 kênh hoàng gia nhật và 1 kênh hoàng gia anh"). The whole plan, with the owner's
+words and what is still only Claude's proposal, is the first section of `docs/KENH-NHAT.md` in
+`maihaianh2911-bit/japan-video-factory`. **A chat knows only what is written on `main`**: the owner opens one chat a
+kind, so what a kind's chat learns (a rule the owner gives, what a trial showed) is written into that kind's block
+here and pushed, or the next chat starts without it. This repo makes:
+
+| Topic of the plan | Kind here | State on 29/11/2026 |
+| --- | --- | --- |
+| Japanese imperial family (1 channel) | block 1 | running |
+| Famous people (2 channels) | A: stars, love and married life (block 2) · B: biographies, `ts` (block 6) | A running · B one video |
+| History and everyday life of old Japan (2) | A: battles and people (block 3) · B: **everyday life in the Edo period** | A running · B **new: no video, a trial first** |
+| Japanese business empires (2) | A: "the father of …" (block 7) · B: **the rise and fall of a company** | A running · B **new: no video, a trial first** |
+| The economy (2) | the **explainer channel** ("why …?", "how much …?"); the economy *news* channel is `tin-tuc/` of `japan-remix-video-factory` | **new: no video, a trial first** |
+| Shōwa–Heisei nostalgia (2) | A: **top-3 lists**, the đồ dùng kind; B is the drawn videos of the remix repo | the đồ dùng kind is running; the nostalgia direction is new |
+
+- **The new kinds have no rules of their own yet** (common rule 4): the common rules, and a trial video the owner
+  approves before the kind runs daily. What Claude proposed to the owner in the chat of 29/11/2026 (heard, not
+  approved: where to start, not rules):
+  - *the economy explainer*: a question about money everyone feels (why the yen keeps falling, why wages have not
+    risen in 30 years, how much a retirement costs), then 3–4 numbered reasons or a worked sum, then what it does to
+    the viewer's own purse. Figures from official sources (日本銀行, 財務省, 総務省, 厚生労働省), each checked. The
+    `slide` frame with `points` (the owner's sample for it, 27/11/2026: a Vietnamese TikTok of @dieuvu274, a slide
+    card with numbered boxes and a picture in a window). Never the day's news: that is the news channel's. A first
+    script, 「なぜ円安は止まらないのか」 (about 63 s), was shown on 27/11/2026 and waits for the owner's yes;
+  - *everyday life in the Edo period*: a question of daily life as the hook (what a day's work paid, how people got
+    through a winter without electricity); ukiyo-e and old photographs, with AI pictures of streets, houses and
+    unnamed townspeople (common rule 14; the survey the owner brought names the YouTube channel ガチ江戸時代, which
+    rebuilds Edo life with AI pictures); the `full` frame;
+  - *the rise and fall of a company*: the company, not its founder (why Sony lost its lead, what broke Toshiba, how
+    Toyota grew); the `slide` frame with sales and market share;
+  - *top-3 nostalgia*: things every home had, snacks, toys, shops and chains that vanished (the đồ dùng kind already
+    made 「大流行してたのに一瞬で見なくなったもの」 and 「いつの間にか消えた日本のチェーン店」).
+- **Every pair of channels on one topic differs clearly** (the telling and the frame), and a story is never told on
+  two channels.
+- **The đồ dùng kind has no block in this file** (29/11/2026): its videos are listed in `DA-LAM.md`, its rules live
+  only in the chat that makes it. That chat writes them here.
+- **Not among the 14 channels** — made only when the owner asks for one: hidden rules (4), places (5), disasters,
+  films and stories (8).
+
 ## The rules of each kind of video (owner, 26/11/2026: "oke ổn") — one block a kind
 Each chat makes one kind: it follows the common rules above and its own block here, and never borrows another
 kind's block (common rule 4). In a block, **must** is what the owner said for that kind; **to start from** is a
