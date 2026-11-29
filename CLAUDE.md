@@ -149,9 +149,9 @@ here and pushed, or the next chat starts without it. This repo makes:
 | --- | --- | --- |
 | Japanese imperial family (1 channel) | block 1 | running |
 | Famous people (2 channels) | A: stars, love and married life (block 2) · B: biographies, `ts` (block 6) | A running · B one video |
-| History and everyday life of old Japan (2) | A: battles and people (block 3) · B: **everyday life in the Edo period** | A running · B **new: no video, a trial first** |
+| History and everyday life of old Japan (2) | A: battles and people (block 3) · B: **everyday life in the Edo period** | A running · B **the first trial made on 29/11/2026** (issue #109), the owner's verdict awaited |
 | Japanese business empires (2) | A: "the father of …" (block 7) · B: **the rise and fall of a company** | A running · B **new: no video, a trial first** |
-| The economy (2) | the **explainer channel** ("why …?", "how much …?"); the economy *news* channel is `tin-tuc/` of `japan-remix-video-factory` | **new: no video, a trial first** |
+| The economy (2) | the **explainer channel** ("why …?", "how much …?"); the economy *news* channel is `tin-tuc/` of `japan-remix-video-factory` | **the first trial made on 29/11/2026** (issue #108); the owner saw it and asked for the next trial |
 | Shōwa–Heisei nostalgia (2) | A: **top-3 lists**, the đồ dùng kind; B is the drawn videos of the remix repo | the đồ dùng kind is running; the nostalgia direction is new |
 
 - **The new kinds have no rules of their own yet** (common rule 4): the common rules, and a trial video the owner
@@ -183,7 +183,47 @@ here and pushed, or the next chat starts without it. This repo makes:
   - *everyday life in the Edo period*: a question of daily life as the hook (what a day's work paid, how people got
     through a winter without electricity); ukiyo-e and old photographs, with AI pictures of streets, houses and
     unnamed townspeople (common rule 14; the survey the owner brought names the YouTube channel ガチ江戸時代, which
-    rebuilds Edo life with AI pictures); the `full` frame;
+    rebuilds Edo life with AI pictures); the `full` frame.
+    **The first video**: `2026-11-29-edo-yoigoshi` (「宵越しの銭は持てなかった」, issue #109, 63.7 s; the owner approved
+    the script with "ok dựng đi" on 29/11/2026; the video itself waits for the owner's verdict). How it was made
+    (Claude's choices, kept until the owner says otherwise):
+    - **the story is one page of an Edo-period record, told as one person's day**: the vegetable hawker of 栗原柳庵
+      『文政年間漫録』, every figure from the record (600–700 mon of capital, 200 for rice, 50 for miso and soy sauce,
+      12–13 for the child's sweets, 100–200 left). The hook is a saying everyone knows, turned into a promise
+      (「「宵越しの銭は持たない」と言われた江戸っ子の、本当の一日の家計が、二百年前の記録に残っています。」); the
+      words of the wife and the child are the record's, put into today's Japanese; one sum in today's yen, its
+      yardstick said in the narration (soba at 16 mon); the ending turns the saying round (持たないのではなく、
+      持てなかった). The caption's ※ notes say where the figures come from, how the yen were reckoned, and that the
+      photographs are Meiji;
+    - the issue `[Đời sống Edo] <Japanese title> — <Vietnamese idea>` with the label `edo` (`jnews-busy` while
+      working, `jnews-done` after; the workflow adds `jnews-check` after the render because the story carries
+      `issue`: take it off with the closing comment); `"style": "full"`, `"kicker": "江戸の暮らし"`, each scene's `era`
+      the time of the day (夜明け, 日暮れ, 夜, 雨の日); pace 1.25 / 0.05 / 0.15, `"voice": 2.4`, piano (Chopin) at 0.7.
+      560 kana were estimated at 63.9 s and came out at 63.7 s;
+    - a `say` in kana from the start for 文 (もん), 銭 (ぜに), 市場 (いちば), お米, 一文, 蓮根, 担げる: the dictionary
+      reads ぶん, せん, しじょう, おべい;
+    - **pictures: no AI picture in the end.** Those the searches brought (`web:… AI 再現`) were landscape and had
+      details of the wrong era (rickshaws, carriages). What carried the video: hand-coloured Meiji photographs of a
+      vegetable seller (Wellcome Collection through `wiki:振売`, Kusakabe Kimbei at the NGV), ukiyo-e and nishiki-e
+      (`wiki:名所江戸百景`, `wiki:大はしあたけの夕立`, Utamaro, the shop prints of museum pages), photographs of the
+      rebuilt tenement, stove and soba stall of 深川江戸資料館, real 寛永通宝 coins. `jps:` and plain Commons words
+      brought almost nothing; a bamboo money tube has no usable picture;
+    - **the `full` frame prints the headline across the middle of the frame (about 0.62–0.74 of its height) and the
+      captions under it (to about 0.85)**: a face ends above three fifths, and the thing a line names stands above
+      the text too. A landscape photograph is cut to 9:16 in the repository first, the person where the text is not
+      (`stories/media/<story>/<name>.jpg` with `<name>.credit.txt`, a `file:` search; **a `file:` search appended
+      needs one more push at stage `find` before the render**: the render does not search). A print whose faces
+      touch its edge is cut wider and its own paper margin continued at the foot, so that the move keeps every
+      face; a headline of one row (`菓子に十二、三文`) covers less than two; `close-up` with the `focus` under the
+      figures lifts them above the text (the people on Hiroshige's bridge);
+    - **the hook picture**: the Kimbei colour photograph (1280×1008) leaves 488 px of width once cut to the man,
+      and the preview refuses that as a first picture (under 640 px). The hook became the Wellcome plate of the
+      hawker looking into the camera (746×1327 after the cut), the dots of the old print smoothed (a light blur,
+      then an unsharp mask); the same picture closes the video under the last line, printed big (`"quote": true`);
+    - a scene's pictures share its time equally, so the scenes were cut where the pictures change: 10 scenes,
+      21 pictures (about 3 s each), each on screen while its own phrase is read (`tools/review_picks.py` shows it);
+    - its table in `DA-LAM.md` is "Đời sống thời Edo"; its pictures are in the library (`edo-furiuri`, `edo-machi`,
+      `edo-nagaya`, `edo-zeni`, `edo-tabemono`, `edo-kodomo`);
   - *the rise and fall of a company*: the company, not its founder (why Sony lost its lead, what broke Toshiba, how
     Toyota grew); the `slide` frame with sales and market share;
   - *top-3 nostalgia*: things every home had, snacks, toys, shops and chains that vanished (the đồ dùng kind already
