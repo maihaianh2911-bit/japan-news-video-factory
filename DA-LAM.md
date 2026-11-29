@@ -165,6 +165,12 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | --- | --- | --- | --- | --- |
 | 29/11/2026 | なぜ円安は止まらないのか 4つの理由 | Vì sao đồng yên mất giá mãi: lãi suất, năng lượng, thâm hụt kỹ thuật số, NISA (video thử đầu tiên của kênh) | #108 | `2026-11-29-enyasu-naze` |
 
+## Đời sống thời Edo (1 video)
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+| 29/11/2026 | 宵越しの銭は持てなかった 江戸の野菜売りの一日の家計 | Sổ chi tiêu một ngày của người gánh rau thời Edo theo 『文政年間漫録』: vốn 600–700 văn, gạo 200, miso 50, kẹo 12–13, còn 100–200 (video thử đầu tiên của kênh) | #109 | `2026-11-29-edo-yoigoshi` |
+
 ## Phim, truyện (0 video)
 
 _Chưa có video nào._
