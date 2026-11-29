@@ -298,6 +298,52 @@ deleted (common rule 18).
   over 100k views were made before `album` and `magazine` existed: with a week of numbers (common rule 30), see
   which frame draws.
 - **Must — the music**: the owner's flute (above).
+- **Must — the script** (owner, 29/11/2026, in the chat that looked into the videos without views: of the day's
+  videos "0 video nào có view, tỉ lệ xem hết chỉ loanh quanh 8-10%, xem tb cũng ngắn". Claude wrote two trial
+  scripts, the owner corrected each draft, then said "2 kịch bản vừa rồi ổn đấy" and "Đẩy luật mới lên đi"). The two
+  scripts are the models: `2026-11-29-okinawa-kaenbin` (issue #110) and `2026-11-29-hiza-hihan` (issue #111). They
+  win over the older "to start from" lines below:
+  1. **The story passes three questions**: is someone in a hard spot (pressure, loss, criticism, illness, a
+     choice)? is there one moment that answers it, a real line **or a real act**? does the first sentence leave a
+     question? Any member of the family, the faces everyone knows first. (Claude's first proposal, only "a wife
+     under pressure and her husband's one line", was turned down: "như thế thì làm đc 10 video là hết nội dung rồi".)
+  2. **Rumours may be used, a source need not be certain** (owner: "Đừng ép nguồn phải có dẫn chứng 100%, lời đồn
+     v..v cũng đc"). What is unconfirmed is said in the caption's ※ note; Claude never makes one up (common rules 9
+     and 10).
+  3. **The first sentence is one simple sentence**: the name everyone knows and the tensest point of the story (an
+     anger, a criticism, a shock). No second line that teases (owner, of 「それでもお二人は、その日の予定を、一つも
+     変えませんでした。」: "Câu này ko hay"; then giving the hook himself: "Thượng hoàng và bà Michiko từng bị ném
+     chai xăng khi đi thăm người dân trên đảo X. T thấy chỉ cần tn thôi"). A hook that opens on a line nobody can
+     place, with the name at second 4 and the strong word last, does not hold (Claude's first hook,
+     「石ぐらい投げられてもいい」。そう言って沖縄へ向かった皇太子に…).
+  4. **The other side opens**: the anger of the people, the criticism; the video is then how the person answers it
+     (owner: "có thể cho phần tức giận của ng dân lên làm hook, còn thái tử xoa dịu cơn giận dữ ấy").
+  5. **Every sentence is something someone did or something someone said.** No sentence of the narrator that
+     explains, concludes, or only carries the story from one scene to the next (owner, of 「そこへやって来たのが、
+     即位して間もない天皇陛下です。」: "Sao cứ viết mấy câu vô thưởng vô phạt kiểu này? Nó mang ý nghĩa gì đối với
+     m?"; of 「天皇は、立ったまま国民に声をかけるもの。それが、それまでの当たり前でした。」: "Sao m có thể viết
+     những cái câu ngu xuẩn như thế đc, nó mang lại ý nghĩa gì?").
+  6. **One thread told as a story, never a report**: the hard spot, the moment, what the person did in answer, what
+     became of it years later; few figures and proper names (owner, of a draft that strung fifteen facts together:
+     "M thử tự đọc và cảm nhận xem m đang viết cái cục cứt gì").
+  7. **The last sentence is a picture**, not a conclusion (「沿道でお二人を待っていたのは、炎ではなく、歓迎の
+     人波でした。」; 「能登の避難所で膝をついていたのは、息子の天皇陛下と、雅子さまでした。」).
+  8. **Before a script is shown, read it as a Japanese viewer scrolling past** (owner: "Nếu m là người nhật, m cảm
+     thấy hook như vậy có đủ để giữ chân m ko?"): a sentence that would not hold you is rewritten first, and the
+     owner is told so plainly. The Vietnamese meaning shown to the owner reads as a story too: the owner judges
+     the script by it.
+  9. **61–65 s, measured, not guessed**: `tools/readings.py` on the final text before a number is given (owner:
+     "Vẫn 64s à ?", of a figure Claude had added up in its head), 12–15 sentences. **No comma after every word in a
+     `say`**: the stories of 26–28/11 had it, the voice turned slow and choppy, and only 9–10 sentences fitted in
+     64 s (423–442 kana), where the three videos that drew views had 14–15 (663–765 kana in 81–93 s at speed 1.2,
+     pauses 0.1 and 0.2).
+- **What the look into the videos without views found** (29/11/2026; the owner had them taken apart one by one,
+  "Làm lần lượt từ video đầu tiên, lúc nào xong t báo thì mới làm video thứ 2"; only the first, `2026-11-28-
+  tennis-court`, was done before the script rules were rewritten): its hook told what everyone knows and gave the
+  answer at once; the same sentence stood on screen for 8 s; a small picture in a dark box came right after the hook
+  (seconds 13–16); the body was a summary year by year; the teaser of second 8 was paid at second 54. The three
+  videos that drew views (Claude's guess from the note on hooks of 44–48 characters: `masako-rikon`,
+  `masako-propose`, `showa-sokushitsu`, all in the `story` frame) opened on a hard spot and a real line.
 - **To start from**: a story with a love, couple or mother-and-child side leads with it in the first line (owner,
   17/11/2026: `masako-rikon` was the only video with views); one moment a video (a whole life is the `ts` kind's);
   the owner's model script of 24/11/2026 ("When the owner sends an original video").
