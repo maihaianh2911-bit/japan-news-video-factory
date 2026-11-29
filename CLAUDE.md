@@ -241,6 +241,14 @@ kind's block (common rule 4). In a block, **must** is what the owner said for th
 suggestion, because the look of a video is chosen for that video (common rule 21). These blocks win over any
 older sentence about a kind further down in this file.
 
+**How the rules of a kind are changed** (owner, 29/11/2026: "Quét, đưa luật cũ, ví dụ cũ, đề xuất lụat mới, viết kịch
+bản thử theo luật mới, sửa, duyệt, rồi mới đẩy luật mới lên"): (1) look at the kind's recent videos; (2) show the
+owner the kind's old rules; (3) show examples of the old writing; (4) propose the new rules; (5) write one trial script
+by them, in the chat; (6) the owner corrects it; (7) the owner approves; (8) only then are the new rules written on
+`main`. Nothing of a kind's rules goes to `main` before step 7: on 29/11/2026 Claude pushed rules for two kinds after
+step 4 and was told "chưa viết thử kịch bản tao chưa duyệt gì đã đẩy lên nhánh chính, m làm việc kiểu đéo gì đây"; both
+were taken off again. Each of the two channels of one topic (A and B) is done on its own.
+
 **The same for every kind**, so that no block repeats it: Japanese; 61–65 seconds, only the film kind 2–3
 minutes; the voice 青山龍星 (no `"speaker"` key); **loud: every new story carries `"voice": 2.4`** (owner,
 26/11/2026, asked whether the imperial-family and star videos, until then at 1, should come up to the other
@@ -355,6 +363,36 @@ deleted (common rule 18).
   ngày mai hãy cải thiện"; the kind of story that drew views, `masako-rikon`). No beauty tips, backstage gossip
   or gossip lists (another channel, if the owner opens one).
 - **Must — the music**: the owner's flute (above).
+- **Must — the script** (owner, 29/11/2026; the steps above were followed, the owner said "Ổn" of the trial script and
+  "Đẩy cho nhánh A"). This kind is **branch A of the famous-people topic**: the story of a couple or a family of
+  famous people, told round one moment; branch B is a whole life (block 6), and a story stands in one branch only.
+  - **Inside branch A the subject is free; only the writing is ruled.** Claude had proposed to keep to love stories
+    and to put couples in the news with a happy ending first, and the owner refused: "Ko thể nào, có thể làm cả bi
+    kịch v...v.v chứ, đừng ép nội dung, ép cách viết thôi". A love, a marriage, a loss, a tragedy may all be told.
+  - **The writing: the nine script rules of block 1 (the imperial family), as they stand.** Against the model script
+    of 24/11/2026 (Takeuchi Yuko's widower, in "When the owner sends an original video") three things change: no
+    second line that teases; no narrator's line that raises the stakes (every sentence is something someone did or
+    said); the last sentence is a picture.
+  - **The model** (the trial script, 63.4 s by `tools/readings.py`, 15 sentences; not built as a video yet, and its
+    story is free to be made): 内田裕也が勝手に出した離婚届を、樹木希林は裁判で取り消させました。結婚して間もなく、
+    夫は酒に酔っては暴れ、わずか1年半で家を出ていきます。そして結婚から8年後、妻に黙って、役所に離婚届を出しました。
+    樹木希林は裁判を起こし、その離婚を無効にさせます。一人娘の也哉子さんは、母を問い詰めました。「なぜ、こんな関係を
+    続けるの」。母は平然と答えます。「だってお父さんには、ひとかけらの純なものがあるから」。二人が顔を合わせるのは、
+    年にほんの数回。それでも、71歳の夫が逮捕されたとき、カメラの前で頭を下げたのは、妻でした。2018年。全身をがんに
+    冒された樹木希林は、最期に、夫に会いたがります。75歳で息を引き取った妻の葬儀。喪主の席には、車いすの夫が座って
+    いました。その前で娘は、若い日の父が母に送った手紙を読み上げます。手紙は、自分の夢と賭けごとで苦労をかけている
+    ことを詫び、こう結ばれていました。「メシ、この野郎、てめぇ。でも、本当に心から愛しています」。その半年後、内田裕也は、
+    あとを追うように亡くなります。40年以上、別々に暮らした二人は、いま、同じ墓に眠っています。 (From memory, not
+    checked again, so for the caption's ※ note when it is made: the letter's last line and its apology, the wheelchair,
+    the shared grave, the arrest at 71 and her apology, the daughter's question and its answer, his death half a year
+    later.)
+  - **What the look at the batch of 28/11 found**: `sakamoto-kyu` opened on two facts everyone knows, then a vague
+    teaser (「残された妻は、夫の歌に、もう一度救われることになります。」), a telling by dates, a turn told without
+    its words (「スタッフの言葉に心を動かされたのです」) and a narrator's conclusion as the last line; in the `album`
+    frame the photograph takes the top third of the screen and the first one stands for 5 s. `amuro-namie` is a
+    summary of a career: more than half of its 16 sentences are ages, figures and records. `rikuryu`, the most viewed
+    of the kind: a hook that leaves a question, 18 short sentences each an act or a line, a turn in every scene, a
+    picture as the last line.
 - **To start from**: the owner's model script (Takeuchi Yuko's widower, in "When the owner sends an original
   video"); what people said on SNS only as a press article reports it; any of the five frames, by the pictures
   (`full` for tall, sharp modern photographs, `album` for a couple or a family looked back on, `magazine` for a
