@@ -63,7 +63,11 @@
   "web:守貞謾稿 菜蔬売 八百屋 振売 図 国立国会図書館 => old Japanese ink drawing of a vegetable seller carrying baskets on a shoulder pole",
   "web:江戸時代 町人 長屋 暮らし AI生成 イメージ 縦 => realistic image of Edo period townspeople in a narrow alley of wooden row houses",
   "web:浮世絵 子供 駆ける 菓子 銭 春信 子供遊び => ukiyo-e of small children running and playing",
-  "web:江戸時代 銭 竹筒 銭入れ 寛永通宝 手のひら => old Japanese copper coins held in a hand"
+  "web:江戸時代 銭 竹筒 銭入れ 寛永通宝 手のひら => old Japanese copper coins held in a hand",
+  "file:stories/media/2026-11-29-edo-yoigoshi/yasaiuri-tenbinbo.jpg",
+  "file:stories/media/2026-11-29-edo-yoigoshi/kodomo-okashi.jpg",
+  "file:stories/media/2026-11-29-edo-yoigoshi/hook-kimbei-yasaiuri.jpg",
+  "file:stories/media/2026-11-29-edo-yoigoshi/kimbei-yasai.jpg"
  ],
  "scenes": [
   {
@@ -75,7 +79,26 @@
      "say": "「よいごしのぜには持たない」と言われた江戸っ子の、本当の一日の家計が、二百年前の記録に残っています。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "45-1",
+     "focus": [
+      0.3,
+      0.2
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "11-2",
+     "focus": [
+      0.45,
+      0.35
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "why": "Mở đầu: người gánh rau thật nhìn thẳng vào máy ảnh, rồi hình vẽ người gánh hàng trong sách thời Edo."
   },
   {
    "label": "朝",
@@ -86,9 +109,64 @@
     {
      "text": "夜明けとともに六百文か七百文を握って市場へ行き、大根や蓮根、芋を、担げるだけ仕入れます。",
      "say": "夜明けとともにろっぴゃくもんかななひゃくもんを握っていちばへ行き、大根やれんこん、芋を、かつげるだけ仕入れます。"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "47-1",
+     "focus": [
+      0.48,
+      0.25
+     ],
+     "move": "push-in"
     },
+    {
+     "pick": "14-2",
+     "focus": [
+      0.45,
+      0.6
+     ],
+     "move": "pan-right"
+    },
+    {
+     "pick": "48-1",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "fade",
+   "why": "Ảnh màu người bán rau bên hàng của mình, chợ rau Kanda lúc sáng, rồi đống rau củ vừa mua."
+  },
+  {
+   "label": "売り歩き",
+   "era": "日暮れ",
+   "headline": "一日中\n町を売り歩く",
+   "lines": [
     "肩の痛みもかまわず、声を張り上げて町を歩き、日が傾くころ、ようやく家に帰りました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "5-10",
+     "focus": [
+      0.5,
+      0.7
+     ],
+     "move": "rise"
+    },
+    {
+     "pick": "16-2",
+     "focus": [
+      0.55,
+      0.5
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Phố Edo đông người dưới núi Phú Sĩ, rồi cửa căn nhà thuê treo nón và áo tơi."
   },
   {
    "label": "帰宅",
@@ -97,10 +175,38 @@
    "lines": [
     "ところが家では、女房が幼い子ども二人と、まだ昼寝の最中です。",
     "男は自分でかまどに火を入れ、財布を開いて、まず明日の仕入れ代を取り分け、家賃の分を竹筒に落とします。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "18-3",
+     "focus": [
+      0.8,
+      0.55
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "39-7",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "19-11",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "page",
+   "why": "Vợ ngủ bên con (tranh Utamaro), bếp lò nhà thuê, rồi những xâu tiền đồng."
   },
   {
-   "label": "女房と子",
+   "label": "女房",
    "era": "日暮れ",
    "headline": "米に二百文\n味噌醤油に五十文",
    "lines": [
@@ -115,13 +221,60 @@
     {
      "text": "また五十文。",
      "say": "またごじゅうもん。"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "21-5",
+     "focus": [
+      0.4,
+      0.5
+     ],
+     "move": "push-in"
     },
+    {
+     "pick": "22-18",
+     "focus": [
+      0.45,
+      0.45
+     ],
+     "move": "pan-right"
+    }
+   ],
+   "cut": "fade",
+   "why": "Hàng gạo với những bao rơm, rồi các thùng gỗ ủ miso."
+  },
+  {
+   "label": "子ども",
+   "era": "日暮れ",
+   "headline": "菓子に十二、三文",
+   "lines": [
     "今度は子どもが起き出して、「父ちゃん、お菓子のお金」。",
     {
      "text": "十二、三文を握らせると、外へ駆け出していきました。",
      "say": "じゅうに、さんもんを握らせると、外へ駆け出していきました。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "46-1",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "23-2",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "hard",
+   "why": "Lũ trẻ chụm đầu quanh đĩa bánh, rồi ông hàng kẹo với hai đứa bé."
   },
   {
    "label": "残り",
@@ -135,28 +288,120 @@
     {
      "text": "かけそば一杯が十六文の時代ですから、いまのお金で三千円から六千円ほどです。",
      "say": "かけそば一杯がじゅうろくもんの時代ですから、いまのお金で三千円から六千円ほどです。"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "19-14",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "fall"
     },
+    {
+     "pick": "24-5",
+     "focus": [
+      0.55,
+      0.62
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "25-10",
+     "focus": [
+      0.55,
+      0.5
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "dip",
+   "why": "Xâu tiền còn lại, rồi gánh mì soba trong tranh và quán mì dựng lại ở bảo tàng."
+  },
+  {
+   "label": "記録の結び",
+   "era": "夜",
+   "headline": "酒代か\n雨の日の備えか",
+   "lines": [
     "記録は、こう結ばれています。",
     {
      "text": "「この銭は酒代に消えるのか。それとも、雨の日のために貯めるのか」。",
      "say": "「このぜには酒代に消えるのか。それとも、雨の日のために貯めるのか」。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "26-5",
+     "focus": [
+      0.62,
+      0.5
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "3-1",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "pull-back",
+     "depth": false
+    }
+   ],
+   "cut": "fade",
+   "why": "Tranh bình rượu cho câu hỏi về rượu, rồi những đồng tiền để dành."
   },
   {
-   "label": "結び",
+   "label": "雨",
    "era": "雨の日",
-   "headline": "持たないのではなく\n持てなかった",
+   "headline": "雨の日は\n一文にもならない",
    "lines": [
     {
      "text": "雨が降れば、売り歩きは一文にもなりません。",
      "say": "雨が降れば、売り歩きはいちもんにもなりません。"
-    },
+    }
+   ],
+   "photo": [
+    {
+     "pick": "4-2",
+     "focus": [
+      0.68,
+      0.76
+     ],
+     "move": "close-up"
+    }
+   ],
+   "cut": "dip",
+   "why": "Mưa rào trên cầu (tranh Hiroshige): lại gần những người co ro chạy mưa."
+  },
+  {
+   "label": "結び",
+   "era": "江戸の暮らし",
+   "headline": "宵越しの銭は\n持てなかった",
+   "lines": [
     {
      "text": "宵越しの銭は、持たないのではなく、持てなかったのです。",
-     "say": "よいごしのぜには、持たないのではなく、持てなかったのです。"
+     "say": "よいごしのぜには、持たないのではなく、持てなかったのです。",
+     "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "45-1",
+     "focus": [
+      0.3,
+      0.22
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "fade",
+   "why": "Câu kết in to trên ảnh người gánh rau nhìn thẳng vào máy ảnh."
   }
- ]
+ ],
+ "music": {
+  "pick": "30-1",
+  "volume": 0.7
+ }
 }
