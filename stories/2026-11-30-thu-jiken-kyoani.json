@@ -1,7 +1,7 @@
 {
  "title": "京アニ放火殺人事件（新しい事件の枠・試作10秒）",
  "date": "2026-11-30",
- "stage": "render",
+ "stage": "find",
  "issue": 117,
  "style": "jiken",
  "kicker": "日本を震撼させた事件",
@@ -28,7 +28,8 @@
   "web:京都アニメーション 第1スタジオ 焼け跡 => a burnt-out building",
   "web:京アニ事件 京都府警 捜査 => police officers investigating a burnt building",
   "web:青葉真司 法廷 イラスト => a courtroom sketch of a defendant",
-  "music:Chopin Prelude E minor piano"
+  "music:Chopin Prelude E minor piano",
+  "file:stories/media/2026-11-30-thu-jiken-kyoani/hook-aoba-studio.jpg"
  ],
  "scenes": [
   {
@@ -44,24 +45,25 @@
    ],
    "photo": [
     {
-     "pick": "1-5",
+     "pick": "10-1",
      "move": "push-in",
      "focus": [
-      0.62,
-      0.42
-     ]
+      0.68,
+      0.33
+     ],
+     "depth": false
     },
     {
-     "pick": "3-15",
+     "pick": "1-1",
      "move": "push-in",
      "focus": [
-      0.35,
+      0.5,
       0.4
      ]
     }
    ],
    "cut": "hard",
-   "why": "Mở bằng xưởng phim đang bốc khói (ảnh từ trên cao), rồi mặt Aoba trên cáng khi bị bắt."
+   "why": "Mở bằng ảnh ghép: Aoba tách nền đặt trên xưởng phim đang bốc khói (chủ kênh muốn hình hung thủ ở hook), rồi khói đen trùm tòa nhà."
   },
   {
    "label": "被害",
