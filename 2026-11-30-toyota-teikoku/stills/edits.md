@@ -12,5 +12,5 @@
 - Cảnh 10 · 毎日1%の 改善 · ảnh 1: push-in · ảnh 2: pull-back · vào cảnh: fade · vì: Người thợ cặm cụi trên dây chuyền khi nói kỷ luật và cải tiến, kết lại bằng chân dung Kiichirō.
 
 Các kiểu chuyển động của ảnh: push-in, pull-back, pan-right, pan-left, rise, fall, close-up, reveal, punch-in, hold.
-Các kiểu vào cảnh: fade, page, hard, dip, flash, slide, zoom.
+Các kiểu vào cảnh: fade, page, hard, dip, flash, flip, slide, zoom.
 Muốn đổi: bình luận, ví dụ "cảnh 5 đổi sang kiểu pull-back".
