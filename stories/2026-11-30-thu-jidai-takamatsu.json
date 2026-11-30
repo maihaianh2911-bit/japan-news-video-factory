@@ -1,0 +1,45 @@
+{
+  "title": "備中高松城の水攻め（新しい歴史の枠・試作15秒）",
+  "date": "2026-11-30",
+  "stage": "find",
+  "issue": 112,
+  "style": "jidai",
+  "kicker": "戦国の物語",
+  "masthead": "高松城の水攻め",
+  "voice": 2.4,
+  "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15},
+  "fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance": true},
+  "searches": [
+    "file:stories/media/library/toyotomi-hideyoshi/drama-toyotomi-ikematsu-yamazaki.jpg",
+    "file:stories/media/library/toyotomi-hideyoshi/drama-toyotomi-ikematsu-armor.jpg",
+    "wiki:備中高松城",
+    "wiki:清水宗治",
+    "web:備中高松城 水攻め 浮世絵 => an old Japanese woodblock print of a castle surrounded by flood water",
+    "web:備中高松城跡 水攻め 再現 => a flooded plain around a castle ruin",
+    "web:清水宗治 切腹 舟 => a samurai on a small boat on a lake",
+    "web:備中高松城跡 沼 => a marsh with reeds near a castle ruin",
+    "music:Chopin Nocturne piano"
+  ],
+  "scenes": [
+    {
+      "label": "フック",
+      "era": "1582年",
+      "headline": "12日で\n城を湖に",
+      "lines": [
+        {"text": "豊臣秀吉が、12日で築いた堤防で、岡山の高松城を水攻めにすると、城主は、小舟の上で腹を切りました。", "quote": true}
+      ]
+    },
+    {
+      "label": "高松城",
+      "era": "1582年",
+      "headline": "毛利方の\n備中高松城",
+      "lines": ["1582年、織田信長の命令で、秀吉は毛利方の備中高松城を攻めます。"]
+    },
+    {
+      "label": "沼の城",
+      "era": "備中",
+      "headline": "兵も馬も\n近づけない",
+      "lines": ["城のまわりは深い沼で、兵も馬も近づけず、ひと月攻めても落ちません。"]
+    }
+  ]
+}

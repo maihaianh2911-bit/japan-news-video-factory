@@ -20,7 +20,7 @@ from .visuals import Footage, Photo
 
 STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "scenes", "issue", "style", "kicker",
               "music", "pace", "fx", "voice", "masthead", "speaker", "host"}
-STYLES = ("news", "paper", "story", "history", "full", "band", "slide", "album", "magazine")
+STYLES = ("news", "paper", "story", "history", "full", "band", "slide", "album", "magazine", "jidai")
 SCENE_KEYS = {"label", "headline", "lines", "value", "evidence", "photo", "cut", "why", "era", "speaker", "points"}
 LINE_KEYS = {"text", "say", "quote"}
 QUOTE_MOST = 56   # characters of a quote line: 4 rows (owner, 21/11/2026: 3 rows, 42; 25/11/2026: "Cho phép kể hết ý chứ k ép xuống 3 dòng")

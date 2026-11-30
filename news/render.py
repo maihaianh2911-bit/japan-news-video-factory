@@ -111,6 +111,18 @@ STYLES = {
                    photo_tag_text="#ffffff", value="#c8231b", card="#e8e5de", card_ink="#151515",
                    card_muted="#555555", rule="#c9c4ba", caption_box="#161616", caption_text="#ffffff", grain=False,
                    layout="slide"),
+    # "jidai" (owner, 30/11/2026, of the history frames: "khung của phần lịch sử khá là k ổn, cả phần trình bày và
+    # text cũng k ổn, đề xuất cách mới"): the history videos with the picture large and the words large and plain.
+    # A black bar at the top with the title of the story in big white type over a red rule; the picture under it
+    # across the whole width (1080 x 1180), its foot darkened so that the scene's headline stands there in big white
+    # type (its second row yellow) with a dark outline; the era in a red tag at the top left of the picture; the
+    # captions in big white gothic type with a dark outline on the black under the picture; the hook in big yellow
+    # type over the foot of the picture. No ornaments, no card, no blurred copy of the picture.
+    "jidai": Style(family="Sans", background="#0b0b0b", text="#ffffff", muted="#c9c9c9", accent="#c8231b",
+                   tag="#c8231b", tag_text="#ffffff", photo_bed="#0b0b0b", photo_tag="#0b0b0b",
+                   photo_tag_text="#ffffff", value="#ffd21f", card="#1d1d1d", card_ink="#ffffff",
+                   card_muted="#c9c9c9", rule="#3a3a3a", caption_box="", caption_text="#ffffff", grain=False,
+                   layout="jidai"),
 }
 style = STYLES["news"]
 
@@ -391,9 +403,14 @@ SLIDE_CARD = (36, 620, W - 36, 1510)
 SLIDE_PX, SLIDE_PY, SLIDE_PW, SLIDE_PH = 424, 790, 594, 400
 SLIDE_HEIGHT = round(SLIDE_PH * W / SLIDE_PW)
 SLIDE_YELLOW = "#ffd21f"
+# "jidai": the picture from under the title bar (the top of the frame stays clear of the app's own tabs), the
+# shade on its foot, where the headline's foot stands, the middle of the captions under the picture, their size
+JIDAI_TOP, JIDAI_HEIGHT, JIDAI_SHADE = 290, 1180, 460
+JIDAI_HEAD_FOOT, JIDAI_CAPTION_CENTRE, JIDAI_CAPTION = 1428, 1600, 60
+JIDAI_QUOTE_FOOT = 1560   # the hook runs from the foot of the picture onto the black under it: it covers less of the face
 BOXES = {"story": (STORY_TOP, STORY_HEIGHT), "ink": (INK_TOP, INK_HEIGHT), "full": (0, H),
          "band": (BAND_TOP, BAND_HEIGHT), "album": (ALBUM_TOP, ALBUM_HEIGHT), "magazine": (0, MAG_HEIGHT),
-         "slide": (0, SLIDE_HEIGHT)}
+         "slide": (0, SLIDE_HEIGHT), "jidai": (JIDAI_TOP, JIDAI_HEIGHT)}
 ON_PICTURE = ("story", "ink", "full")   # frames whose headline and quote are printed on the picture
 
 
@@ -413,6 +430,8 @@ def page_area():
         return (0, BAND_TOP - 90, W, H)
     if style.layout in ("full", "magazine", "slide"):
         return (0, 0, W, H)
+    if style.layout == "jidai":   # the title bar stays while the scene changes under it
+        return (0, JIDAI_TOP, W, H)
     if style.layout == "album":   # the kicker at the top stays
         return (0, 150, W, H)
     return (0, 0, W, 1752) if style.layout in ON_PICTURE else (0, 245, W, 1700)
@@ -422,7 +441,7 @@ def caption_centre():
     if HOST and style.layout == "band":
         return HOST_CAPTION_CENTRE
     return {"story": 1590, "ink": 1614, "full": 1560, "band": 1590, "album": 1652, "magazine": 1622,
-            "slide": 1392}.get(style.layout, 1598)
+            "slide": 1392, "jidai": JIDAI_CAPTION_CENTRE}.get(style.layout, 1598)
 TEXT_IN, CAPTION_IN, PHOTO_FADE, TRANSITION = 0.45, 0.2, 0.5, 0.5   # seconds
 HOOK_SECONDS = 5.0   # the first picture of a video with "fx" stays at most this long (owner, 21/11/2026)
 MOTIONS = ("in", "right", "out", "left")   # one per picture, in turn
@@ -659,7 +678,7 @@ def face_warnings(photo, hook=False, seconds=5.0, height=PHOTO_HEIGHT):
     if not main:   # a crowd
         return []
     windows = frame_windows(photo, seconds, height)
-    zone = (HOOK_ZONE if hook else HEADLINE_ZONE) if style.layout in ON_PICTURE else 0.0
+    zone = (HOOK_ZONE if hook else HEADLINE_ZONE) if style.layout in ON_PICTURE + ("jidai",) else 0.0
 
     def place(box, window, part=0.5):   # how far down the frame the middle (or `part`) of the face is (0 top, 1 bottom)
         return (box[1] + (box[3] - box[1]) * part - window[1]) / max(0.001, window[3] - window[1])
@@ -1113,6 +1132,82 @@ def band_backdrop(picture):
     return frame
 
 
+def jidai_layout(beat, release, has_photo, demo):
+    """The "jidai" frame (owner, 30/11/2026): the title bar at the top ("fixed"), the era in a red tag at the top
+    left of the picture, the headline at the darkened foot of the picture in big type, white then yellow, with a dark
+    outline (with "fx": text the tag is wiped in and the rows rise into place)."""
+    animated, parts = bool(FX.get("text")) and has_photo, []
+    image = Image.new("RGB", (W, H), style.background)
+    title = release.masthead or release.kicker or ""
+
+    def head(d):
+        d.rectangle((0, 0, W, JIDAI_TOP), fill=style.background)
+        if title:
+            words, size = fit(title, 980, 104, 1, smallest=64)
+            outlined(d, W // 2, JIDAI_TOP - 92, words, size, "#ffffff", anchor="mm", stroke=4)
+        d.rectangle((0, JIDAI_TOP - 8, W, JIDAI_TOP - 1), fill=style.accent)
+
+    parts.append(piece("fixed", head))
+    if demo:
+        parts.append(piece("fixed", lambda d: text(d, W // 2, 30, "動作確認", 26, GOLD, anchor="mt")))
+
+    def era(d):
+        value, size = fit(beat.era, 600, 44, 1, smallest=30)
+        width = int(font(size).getlength(value)) + 48
+        d.rounded_rectangle((36, JIDAI_TOP + 30, 36 + width, JIDAI_TOP + 30 + size + 30), radius=10, fill=style.tag)
+        d.text((36 + 24, JIDAI_TOP + 30 + 15), value, font=font(size), fill=style.tag_text, anchor="lt")
+
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    if beat.era:
+        if animated:
+            parts.append(piece("tag", era))
+        else:
+            era(draw)
+    if not has_photo:   # a text card in the place of the picture
+        draw.rectangle((0, JIDAI_TOP, W, JIDAI_TOP + JIDAI_HEIGHT), fill=style.card)
+        headline, size = fit(beat.headline, 900, 84, 3, smallest=48)
+        y = text(draw, 90, JIDAI_TOP + 120, headline, size, style.card_ink)
+        if beat.value:
+            value, value_size = fit(beat.value, 900, 140, 1, smallest=64)
+            y = text(draw, 90, y + 60, value, value_size, style.value)
+        if beat.evidence:
+            evidence, evidence_size = fit(beat.evidence, 900, 44, 5, bold=False, smallest=28)
+            text(draw, 90, y + 50, evidence, evidence_size, style.card_muted, bold=False)
+        return image, layer, [part for part in parts if part]
+    rows = []   # (text, size, colour), from the top; the block stands with its foot at JIDAI_HEAD_FOOT
+    if beat.value:
+        value, value_size = fit(beat.value, 980, 132, 1, smallest=72)
+        rows.append((value, value_size, style.value))
+    headline, size = fit(beat.headline, 980, 92, 2, smallest=56)
+    for number, line in enumerate(headline.splitlines()):
+        rows.append((line, size, "#ffffff" if number == 0 else style.value))
+    gap = 14
+    y = JIDAI_HEAD_FOOT - sum(size for _, size, _ in rows) - gap * (len(rows) - 1)
+    for order, (line, size, colour) in enumerate(rows):
+        paint = (lambda d, line=line, at=y, size=size, colour=colour:
+                 outlined(d, W // 2, at, line, size, colour, stroke=8))
+        if animated:
+            parts.append(piece("row", paint, order))
+        else:
+            part = piece("row", paint)
+            if part:
+                layer.paste(part[1], part[2], part[1])
+        y += size + gap
+    return image, layer, [part for part in parts if part]
+
+
+@lru_cache(maxsize=1)
+def jidai_shade():
+    """Over the foot of the picture of the "jidai" frame: clear at its top, darker down to the picture's foot, where
+    the headline stands (the picture stays bright above it)."""
+    shade = Image.new("RGBA", (W, JIDAI_SHADE), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(shade)
+    for y in range(JIDAI_SHADE):
+        draw.line((0, y, W, y), fill=(0, 0, 0, round(215 * (y / JIDAI_SHADE) ** 1.6)))
+    return shade
+
+
 ALBUM_INK = "#2f2116"
 
 
@@ -1377,6 +1472,8 @@ def layout(beat, release, has_photo, demo):
         return magazine_layout(beat, release, has_photo, demo)
     if style.layout == "band":
         return band_layout(beat, release, has_photo, demo)
+    if style.layout == "jidai":
+        return jidai_layout(beat, release, has_photo, demo)
     if style.layout == "story":
         return story_layout(beat, release, has_photo, demo)
     if style.layout == "ink":
@@ -1519,6 +1616,9 @@ class Scene:
                 frame.paste(slide_card(), (0, 0), slide_card())
                 frame.paste(slide_window(picture), (SLIDE_PX - 6, SLIDE_PY - 40))
                 self.draw_slide_extras(frame, moment)
+            elif style.layout == "jidai":   # the picture under the title bar, its foot darkened for the headline
+                frame.paste(picture, (0, self.top))
+                frame.paste(jidai_shade(), (0, self.top + self.height - JIDAI_SHADE), jidai_shade())
             elif style.layout == "band":   # the picture over its own blurred copy, between two thin gold lines
                 frame = band_backdrop(picture)
                 frame.paste(picture, (0, self.top))
@@ -1535,7 +1635,7 @@ class Scene:
                 frame.paste(part, at, part)
         if QUOTE_ON and style.layout != "slide":   # a quote stands on the picture: the headline comes in after it
             self.quiet_until = moment
-            if style.layout in ("full", "band", "album", "magazine", "slide"):   # the tag (the era) comes in all the same
+            if style.layout in ("full", "band", "album", "magazine", "slide", "jidai"):   # the tag (the era) comes in all the same
                 self.draw_parts(frame, age, only="tag")
         else:
             age = moment - max(self.start, getattr(self, "quiet_until", self.start))
@@ -1543,7 +1643,7 @@ class Scene:
             layer = faded(self.text, amount) if amount < 1 else self.text
             frame.paste(layer, (self.text_at[0], self.text_at[1] + round(36 * (1 - amount))), layer)
             self.draw_parts(frame, age)
-        if photo and style.layout not in ("full", "band", "album", "magazine", "slide"):   # these: credits.txt only
+        if photo and style.layout not in ("full", "band", "album", "magazine", "slide", "jidai"):   # credits.txt only
             draw = ImageDraw.Draw(frame)
             creator = photo.creator if len(photo.creator) <= 36 else photo.creator[:34] + "…"   # the full credit is in credits.txt
             credit = ("映像  " if photo.footage else "写真  ") + creator + (f" / {photo.license}" if photo.license else "")
@@ -1750,7 +1850,7 @@ def sweep_edge(height):
 def caption_art(caption, key):
     """A caption drawn twice, paler (not yet spoken) and in full ink (spoken), with the x of every character edge
     and the reading weight of every character, line by line. `key`: what the drawing depends on besides the text."""
-    face = font(CAPTION_SIZE)
+    face = face_of("Sans", JIDAI_CAPTION, True) if style.layout == "jidai" else font(CAPTION_SIZE)
     contents = caption.splitlines()
     height = 83 * len(contents) + 26
     layers = []
@@ -1758,7 +1858,7 @@ def caption_art(caption, key):
         layer = Image.new("RGBA", (W, height + 4), (0, 0, 0, 0))
         draw = ImageDraw.Draw(layer)
         for line_index, line in enumerate(contents):
-            if style.layout == "full":   # printed on the picture itself: a dark outline
+            if style.layout in ("full", "jidai"):   # a dark outline: it reads on the picture, and stands out
                 draw.text((W / 2, 21 + 83 * line_index), line, font=face, fill=colour, anchor="mt",
                           stroke_width=6, stroke_fill=OUTLINE)
             else:
@@ -1832,7 +1932,7 @@ def draw_captions(image, caption, age=1.0, span=None, marks=()):
     voice reaches which part of it, see voice.Caption)."""
     if span and FX.get("text"):
         return draw_spoken_caption(image, caption, age, span, marks)
-    face = font(CAPTION_SIZE)
+    face = face_of("Sans", JIDAI_CAPTION, True) if style.layout == "jidai" else font(CAPTION_SIZE)
     contents = caption.splitlines()
     height = 83 * len(contents) + 26
     centre = caption_centre()
@@ -1842,7 +1942,7 @@ def draw_captions(image, caption, age=1.0, span=None, marks=()):
     top = 0 if layer else centre - height // 2
     if style.caption_box:
         draw.rounded_rectangle((69, top, 1011, top + height), radius=19, fill=style.caption_box)
-    outline = (6, OUTLINE) if style.layout == "full" else (1, style.caption_text)
+    outline = (6, OUTLINE) if style.layout in ("full", "jidai") else (1, style.caption_text)
     for line_index, line in enumerate(contents):
         draw.text((W / 2, top + 21 + 83 * line_index), line,
                   font=face, fill=style.caption_text, anchor="mt", stroke_width=outline[0], stroke_fill=outline[1])
@@ -1884,7 +1984,7 @@ def ink_quote_band(height):
     return band
 
 
-HOOK_SIZE = {"full": 124, "band": 124, "album": 108, "magazine": 108, "slide": 72}   # a short opening line, printed larger
+HOOK_SIZE = {"full": 124, "band": 124, "album": 108, "magazine": 108, "slide": 72, "jidai": 104}   # a short opening line, printed larger
 # "slide": the hook smaller than the title of the battle (owner, 27/11/2026: "cho chữ hook nhỏ lại, chữ tên trận để to")
 
 
@@ -1905,8 +2005,8 @@ def draw_quote(image, line, age, hook=False):
     # 4 rows at most (owner, 21/11/2026: 3 rows; 25/11/2026, after the three videos with the most views had hooks of
     # 44-48 characters on 4 rows: "Cho phép kể hết ý chứ k ép xuống 3 dòng"): more pieces are run together and wrapped
     joined = "\n".join(pieces) if len(pieces) <= QUOTE_ROWS else "".join(pieces)
-    if style.layout in ("full", "band", "album", "magazine", "slide"):   # as large as the rows allow
-        largest = 96 if style.layout in ("full", "band") else 72 if style.layout == "slide" else 84
+    if style.layout in ("full", "band", "album", "magazine", "slide", "jidai"):   # as large as the rows allow
+        largest = 96 if style.layout in ("full", "band", "jidai") else 72 if style.layout == "slide" else 84
         if hook and FX.get("text"):   # the opening line: larger when it is short enough
             largest = HOOK_SIZE[style.layout]
         if HOST and style.layout == "band":   # the narrator frame: the words sit between the picture and the character
@@ -1923,6 +2023,8 @@ def draw_quote(image, line, age, hook=False):
         return draw_band_quote(image, rows, size, block, age)
     if style.layout == "slide":
         return draw_slide_quote(image, rows, size, block, age)
+    if style.layout == "jidai":
+        return draw_jidai_quote(image, rows, size, block, age)
     if style.layout in ("album", "magazine"):
         return draw_page_quote(image, rows, size, block, age)
     band_height = min(height, block + 330)
@@ -1979,6 +2081,20 @@ def draw_slide_quote(image, rows, size, block, age):
         ink = Image.new("RGBA", (W, size + 60), (0, 0, 0, 0))
         ImageDraw.Draw(ink).text((W // 2, 24), row, font=font(size), fill=SLIDE_YELLOW, anchor="mt",
                                  stroke_width=7, stroke_fill="#141414")
+        ink = faded(ink, shown) if shown < 1 else ink
+        image.paste(ink, (0, y - 24 + index * (size + 22) + round(24 * (1 - shown))), ink)
+
+
+def draw_jidai_quote(image, rows, size, block, age):
+    """A quote in the "jidai" frame (the hook above all): big and yellow with a dark outline, its foot on the foot of
+    the picture, where the headline stands at other times, row after row rising into place."""
+    y = JIDAI_QUOTE_FOOT - block
+    for index, row in enumerate(rows):
+        shown = ease((age - 0.1 - 0.2 * index) / 0.4) if FX.get("text") else ease(age / QUOTE_IN)
+        if shown <= 0:
+            continue
+        ink = Image.new("RGBA", (W, size + 60), (0, 0, 0, 0))
+        outlined(ImageDraw.Draw(ink), W // 2, 24, row, size, SLIDE_YELLOW, stroke=9)
         ink = faded(ink, shown) if shown < 1 else ink
         image.paste(ink, (0, y - 24 + index * (size + 22) + round(24 * (1 - shown))), ink)
 
@@ -2221,9 +2337,9 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
                                       getattr(captions[shown], "marks", ()))
                     if grain:
                         frame = grain.apply(frame, frame_index)
-                    if style.layout in ("ink", "band"):   # the video comes out of the dark and goes back into it
+                    if style.layout in ("ink", "band", "jidai"):   # the video comes out of the dark and goes back into it
                         # ("band": the hook is seen at once, the video only goes back into the dark at its end)
-                        edge = (duration - moment) / 0.8 if style.layout == "band" else min(moment / 0.5, (duration - moment) / 0.8)
+                        edge = (duration - moment) / 0.8 if style.layout in ("band", "jidai") else min(moment / 0.5, (duration - moment) / 0.8)
                         if edge < 1:
                             frame = Image.blend(Image.new("RGB", (W, H), "#000000"), frame, ease(max(0.0, edge)))
                     process.stdin.write(frame.tobytes())
