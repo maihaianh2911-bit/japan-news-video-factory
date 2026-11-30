@@ -1,0 +1,143 @@
+{
+ "title": "長嶋茂雄と松井秀喜 師弟の素振り",
+ "date": "2026-11-30",
+ "style": "full",
+ "kicker": "人物伝",
+ "pace": {
+  "speed": 1.3,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "voice": 2.4,
+ "stage": "find",
+ "issue": 120,
+ "searches": [
+  "wiki:松井秀喜",
+  "wiki:長嶋茂雄",
+  "web:松井秀喜 弔辞 長嶋茂雄 告別式 => a Japanese man in a black suit at a funeral",
+  "web:松井秀喜 長嶋茂雄 告別式 2025 喪服 => a Japanese man in a black mourning suit speaking",
+  "web:長嶋茂雄 遺影 => a portrait of a smiling elderly Japanese man",
+  "web:1992 ドラフト 長嶋茂雄 松井 くじ 引き当てる => a man holding up a lottery card with his thumb up",
+  "web:松井秀喜 星稜高校 1992 ドラフト => a Japanese high school baseball player",
+  "web:長嶋茂雄 色紙 松井君 君は巨人の星だ => a handwritten Japanese calligraphy board",
+  "web:長嶋茂雄 松井秀喜 素振り 指導 => an older man watching a young baseball player swing a bat",
+  "web:長嶋監督 松井 若い頃 巨人 1993 => a young Japanese baseball player in a Giants uniform",
+  "web:長嶋茂雄 退任 2001 最終戦 胴上げ => a baseball manager tossed in the air by his players",
+  "web:松井秀喜 2001 長嶋監督 退任 涙 => a baseball player in tears beside his manager",
+  "web:松井秀喜 ヤンキース 2003 => a baseball player in a New York Yankees uniform",
+  "web:松井秀喜 ヤンキース スイング => a New York Yankees batter swinging",
+  "web:長嶋茂雄 晩年 笑顔 => a smiling elderly Japanese man",
+  "web:長嶋茂雄 死去 2025 => an elderly Japanese baseball legend",
+  "web:松井秀喜 巨人 監督 就任会見 背番号90 => a man holding a Giants uniform with the number 90",
+  "web:松井秀喜 監督 就任会見 笑顔 => a smiling Japanese man at a press conference",
+  "web:長嶋茂雄 監督 背番号90 1975 => a baseball manager wearing the number 90 in the 1970s",
+  "web:国民栄誉賞 長嶋茂雄 松井秀喜 2013 => two men in baseball uniforms at a ceremony",
+  "page:https://news.yahoo.co.jp/articles/9b689be2f9c4746bae238fc765391694a200ad11",
+  "page:https://news.yahoo.co.jp/articles/9b4b75366bdc9d2c66941afaa25679bc87212690",
+  "page:https://www.daily.co.jp/baseball/2025/06/09/0019084859.shtml",
+  "web:長嶋茂雄 監督 1993 巨人 笑顔 => a smiling Japanese baseball manager in a Giants uniform",
+  "web:松井秀喜 巨人 1990年代 打撃 => a Japanese batter of the Yomiuri Giants hitting",
+  "web:長嶋茂雄 勇退 セレモニー 2001 東京ドーム => a baseball manager waving goodbye to fans in a stadium",
+  "web:松井秀喜 告別式 弔問 2025 取材 => a Japanese man in a black suit speaking to reporters",
+  "web:長嶋茂雄 松井秀喜 2人 笑顔 => an old man and a younger man smiling together",
+  "web:松井秀喜 監督 ユニフォーム 背番号90 => a baseball manager in a Giants uniform with the number 90",
+  "music:Chopin Nocturne piano"
+ ],
+ "scenes": [
+  {
+   "label": "弔辞",
+   "era": "2025年6月",
+   "headline": "長嶋茂雄と\n松井秀喜",
+   "lines": [
+    {
+     "text": "長嶋茂雄の葬儀で、松井秀喜は、弔辞の最初にこう語りかけました。「監督、きょうは素振りないですよね？」",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "ドラフト",
+   "era": "1992年",
+   "headline": "くじを引き当てた\n長嶋監督",
+   "lines": [
+    "1992年、ドラフトのくじで18歳の松井を引き当てたのは、監督の長嶋でした。",
+    {
+     "text": "監督は、「君は巨人の星だ」と書いた色紙を贈ります。",
+     "say": "監督は、「君は巨人の星だ」と書いたしきしを贈ります。"
+    }
+   ]
+  },
+  {
+   "label": "素振り",
+   "era": "1993年〜",
+   "headline": "明かりを消して\n音だけを聞く",
+   "lines": [
+    "それから、明かりを消した部屋で、監督がバットの音だけを聞く、二人きりの素振りが始まります。"
+   ]
+  },
+  {
+   "label": "退任の日",
+   "era": "2001年",
+   "headline": "最後だと思った\n素振り",
+   "lines": [
+    "2001年、監督が退任する日も、二人はバットを振りました。",
+    "「振っている途中、涙が止まりませんでした。これが最後の素振りになると思ったからです」"
+   ]
+  },
+  {
+   "label": "海の向こう",
+   "era": "2003年",
+   "headline": "電話の向こうの\nバットの音",
+   "lines": [
+    "2003年、松井はアメリカへ渡ります。",
+    "それでも監督は、国際電話で、松井のバットの音を聞きました。"
+   ]
+  },
+  {
+   "label": "別れ",
+   "era": "2025年6月",
+   "headline": "言おうとして\n言わなかったこと",
+   "lines": [
+    "2025年6月、長嶋茂雄は亡くなります。",
+    "弔辞の中で、松井は明かします。",
+    {
+     "text": "「日本に帰ってくるたび、監督にごあいさつに行くと、監督の言いたそうなことを、言おうとするのに言わない。でも、その気持ちはいつも受け取っておりました」",
+     "say": "「にほんに帰ってくるたび、監督にごあいさつに行くと、監督の言いたそうなことを、言おうとするのに言わない。でも、その気持ちはいつも受け取っておりました」"
+    }
+   ]
+  },
+  {
+   "label": "結び",
+   "era": "2025年6月",
+   "headline": "今度は私が\n逃がしません",
+   "lines": [
+    "そして、こう結びました。「今度は、私が監督を逃がしません」"
+   ]
+  },
+  {
+   "label": "監督",
+   "era": "2026年10月",
+   "headline": "背番号90の\n巨人監督",
+   "lines": [
+    "翌年の秋、松井秀喜は、巨人の監督になりました。",
+    "背番号は、長嶋が初めて監督になったときと同じ、90。"
+   ]
+  },
+  {
+   "label": "師匠の声",
+   "era": "2026年10月",
+   "headline": "天国の師匠からの\nひと言",
+   "lines": [
+    "天国の師匠からの言葉を聞かれ、松井は笑いました。",
+    "「『遅いよ』じゃないですかね」"
+   ]
+  }
+ ]
+}
