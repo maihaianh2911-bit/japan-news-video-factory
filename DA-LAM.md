@@ -134,7 +134,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | --- | --- | --- | --- | --- |
 | 24/11/2026 | 親の手で育てられた初めての天皇 | Thiên hoàng Naruhito: từ cậu bé được mẹ tự nuôi đến lúc lên ngôi | #66 | `2026-11-24-naruhito-oyamoto` |
 
-## Doanh nhân, chính trị gia (4 video)
+## Doanh nhân, chính trị gia (5 video; một kênh với các video tập đoàn từ 30/11/2026)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -142,6 +142,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 27/11/2026 | ダイソーの生みの親 矢野博丈 | Cha đẻ của Daiso: ôm nợ bỏ trốn, đổi việc 9 lần, rồi bán đồng giá 100 yên | #93 | `2026-11-27-daiso-yano` |
 | 28/11/2026 | 新幹線の生みの親 十河信二 | Cha đẻ của tàu Shinkansen: khai bớt ngân sách trước quốc hội, rồi ngồi nhà xem tàu lăn bánh | #104 | `2026-11-28-shinkansen-sogo` |
 | 30/11/2026 | ホンダの生みの親 本田宗一郎 | Cha đẻ của Honda: bị Toyota trả hàng, động đất, bộ chặn cửa, rồi thắng F1 | #115 | `2026-11-30-honda-soichiro` |
+| 30/11/2026 | トヨタ帝国の誕生 織機工場の片隅から世界一へ | Toyota từ góc xưởng dệt thành đế chế: ý "cắt bỏ mọi lãng phí", Kaizen, Just-In-Time, "xe không bao giờ hỏng" (kiểu viết 7B, theo video mẫu chủ kênh gửi) | #116 | `2026-11-30-toyota-teikoku` |
 
 ## Thảm họa (2 video)
 
@@ -177,12 +178,6 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 29/11/2026 | 宵越しの銭は持てなかった 江戸の野菜売りの一日の家計 | Sổ chi tiêu một ngày của người gánh rau thời Edo theo 『文政年間漫録』: vốn 600–700 văn, gạo 200, miso 50, kẹo 12–13, còn 100–200 (video thử đầu tiên của kênh) | #109 | `2026-11-29-edo-yoigoshi` |
-
-## Doanh nghiệp B: đế chế tập đoàn (1 video)
-
-| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
-| --- | --- | --- | --- | --- |
-| 30/11/2026 | トヨタ帝国の誕生 織機工場の片隅から世界一へ | Toyota từ góc xưởng dệt thành đế chế: ý "cắt bỏ mọi lãng phí", Kaizen, Just-In-Time, "xe không bao giờ hỏng" (video đầu của kênh, viết theo video mẫu chủ kênh gửi) | #116 | `2026-11-30-toyota-teikoku` |
 
 ## Phim, truyện (0 video)
 

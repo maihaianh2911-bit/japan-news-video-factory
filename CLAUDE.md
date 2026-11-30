@@ -150,7 +150,7 @@ here and pushed, or the next chat starts without it. This repo makes:
 | Japanese imperial family (1 channel) | block 1 | running |
 | Famous people (2 channels) | A: stars, love and married life (block 2) · B: biographies, `ts` (block 6) | A running · B one video |
 | History and everyday life of old Japan (2) | A: battles and people (block 3) · B: **everyday life in the Edo period** | A running · B **the first trial made on 29/11/2026** (issue #109), the owner's verdict awaited |
-| Japanese business empires (2) | A: "the father of …" (block 7) · B: **the rise and fall of a company** | A running · B **rules set on 30/11/2026** (block 7B), no video yet |
+| Japanese business empires (**1 since 30/11/2026**) | **one channel**: "the father of …" (block 7) and the empire of a company (block 7B) are two ways of writing for it | **merged on 30/11/2026** (owner: "ok chốt, gộp 2 kênh vào nhau"); the channel freed is not given yet |
 | The economy (2) | the **explainer channel** ("why …?", "how much …?"); the economy *news* channel is `tin-tuc/` of `japan-remix-video-factory` | **dropped on 30/11/2026** (owner: "BỎ KÊNH NÀY", below); the economy news channel goes on. **Its place goes to the Japan's mysteries top 3 channel** (block 10) |
 | Shōwa–Heisei nostalgia (2) | A: **top-3 lists**, the đồ dùng kind; B is the drawn videos of the remix repo | **the đồ dùng kind goes on as rankings of goods** (block 9, 30/11/2026: the two shorts with views are 100-yen/300-yen shop rankings, not nostalgia) |
 
@@ -285,7 +285,7 @@ deleted (common rule 18).
 | 5. Places | `[Địa danh]` (`lich-su`) | `あの場所の真実` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 6. Biographies (`ts`) | `[TS]` (`ts`) | `人物伝` | 1.3, 0.05, 0.15 | gentle piano, 0.7 |
 | 7. Business people, politicians | `[Doanh nhân]` (`doanh-nhan`) | `創業者の物語` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
-| 7B. Business empires | `[Tập đoàn]` (`doanh-nhan`), Claude's choice | not settled (`企業の物語` to start from) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 7B. Business empires (same channel as 7 since 30/11) | `[Tập đoàn]` (`doanh-nhan`), Claude's choice | not settled (`企業の物語` to start from) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 9. Goods rankings (đồ dùng) | `[Tin Nhật]` (`jnews`), as its videos so far | none on screen (`kami`) | 1.25, 0.05, 0.15 | a light, cheerful piece, 0.7 |
 | 10. Japan's mysteries, top 3 | `[Bí ẩn]` (`lich-su`), Claude's choice | none on screen (`nazo`) | 1.25, 0.05, 0.15 | a dark, quiet piece, 0.7 |
 | 8. Films and stories | not settled | not settled | not settled | not settled |
@@ -714,7 +714,19 @@ thread below, which win over the older lines of this block.
 - First video: `2026-11-24-naruhito-oyamoto` (issue #66), made under the rule of 24/11/2026.
 
 ### 7. Business people and politicians
-This kind is **branch A of the business topic** ("the father of …"); branch B, how a company became an empire, is
+**The business topic is one channel since 30/11/2026** (owner, asked whether the two business channels should become
+one: "ok chốt, gộp 2 kênh vào nhau"; Claude's reasons, given before: the two branches drew on the same few dozen
+companies and founders everyone knows, so they would run out of stories and tell the same ones; the three videos of the
+old branch A drew no views and the two new ones were not posted yet; one channel less a day leaves more care for each
+video). Blocks 7 and 7B stay as **the two ways of writing of that one channel**: this block (a founder's blows and
+comebacks, the Honda model) and 7B (how a company became an empire, told with force, the owner's Toyota model). Both
+videos of 30/11/2026, `2026-11-30-honda-soichiro` (#115) and `2026-11-30-toyota-teikoku` (#116), go on the one channel;
+**with a week of numbers (common rule 30) the channel keeps the way that holds viewers**. A company or a founder is told
+once on it, whichever way. The channel freed goes to a topic that draws views (Claude's proposal: a second goods
+channel or a second mysteries channel; the owner has not chosen). Its list in `DA-LAM.md` is one table,
+"Doanh nhân, chính trị gia". What follows was written when the two were branches A and B: read "branch" as "way of
+writing".
+This kind was **branch A of the business topic** ("the father of …"); branch B, how a company became an empire, was
 another channel (block 7B). **The rules of 30/11/2026 below win over every older line of this block** (the owner's steps:
 the three videos `panasonic-konosuke`, `daiso-yano`, `shinkansen-sogo` were posted and drew no views, "tỉ lệ xem hết
 ko quá 10%, thường lướt đi ngay"; a Walkman trial was turned down, "ko hay"; the Honda trial below was approved,
@@ -844,7 +856,7 @@ ko quá 10%, thường lướt đi ngay"; a Walkman trial was turned down, "ko h
 - **To start from** (the look, not a must): the `band` frame with the narrator `shiba` and the title
   「…の生みの親」 as `masthead`, as on the first video above.
 
-### 7B. Business empires (business, branch B)
+### 7B. Business empires (business, branch B; one channel with block 7 since 30/11/2026)
 This kind is **branch B of the business topic**: how a big Japanese company became an empire (branch A, "the father
 of …", a founder's blows and comebacks, is block 7; a story stands in one branch only). Its rules were set on
 30/11/2026 by the owner's steps (owner: "tập đoàn lớn nhật bản, toyota đã từng suýt phá sản v...v"; then, sending a
