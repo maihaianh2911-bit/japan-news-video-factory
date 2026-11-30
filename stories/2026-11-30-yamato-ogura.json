@@ -1,0 +1,139 @@
+{
+  "title": "宅急便の生みの親 小倉昌男",
+  "date": "2026-11-30",
+  "stage": "find",
+  "issue": 124,
+  "style": "jidai",
+  "kicker": "創業者の物語",
+  "masthead": "宅急便の生みの親",
+  "voice": 2.4,
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "wiki:小倉昌男",
+    "web:小倉昌男 ヤマト運輸 写真 => a Japanese businessman with glasses in a suit",
+    "web:小倉昌男 社長 1970年代 => a Japanese businessman in the 1970s",
+    "page:https://www.yamato-hd.co.jp/100th-anniversary/commemorative/16-21.html",
+    "page:https://www.yamato-hd.co.jp/100th-anniversary/commemorative/22-27.html",
+    "web:宅急便 1976年 発売 当時 写真 => an old small delivery truck with a black cat logo in 1970s Japan",
+    "web:宅急便 昭和 集荷 家庭 荷物 => a delivery man taking a parcel from a housewife at the door in old Japan",
+    "web:宅急便 初日 11個 小倉昌男",
+    "wiki:日本橋三越本店",
+    "web:三越 日本橋本店 昭和 写真 => an old department store building in Tokyo",
+    "web:松下電器 本社 昭和 => an old Japanese electronics factory or headquarters",
+    "web:ヤマト運輸 宅急便 昭和 営業所 トラック => many small delivery trucks with a black cat mark",
+    "web:クロネコヤマト 宅急便 1980年代 => a delivery driver with parcels in the 1980s",
+    "wiki:運輸省",
+    "web:運輸省 霞が関 庁舎 昭和 => an old government office building in Tokyo",
+    "web:小倉昌男 運輸省 免許 => an elderly Japanese businessman speaking at a press conference",
+    "wiki:橋本龍太郎",
+    "web:橋本龍太郎 運輸大臣 1986 => a Japanese politician in the 1980s",
+    "wiki:東京地方裁判所",
+    "web:小倉昌男 会長 => an elderly Japanese man with glasses smiling",
+    "wiki:父島",
+    "web:父島 二見港 小笠原 => a harbor on a green island with blue sea",
+    "web:小笠原 父島 宅急便 ヤマト",
+    "music:Chopin Nocturne piano",
+    "page:https://www.kuronekoyamato.co.jp/ytc/corporate/ad/40th/",
+    "page:https://www.yamato-hd.co.jp/100th-anniversary/column/detail09.html",
+    "web:小倉昌男 1980年代 => an elderly Japanese businessman with glasses in the 1980s",
+    "web:三越 配送 トラック 昭和 => an old delivery truck of a Japanese department store",
+    "web:松下電器 工場 昭和 出荷 => an old Japanese electronics factory shipping boxes",
+    "web:クロネコヤマト トラック 宅急便 => a white delivery truck with a black cat logo",
+    "web:ヤマト運輸 小笠原 父島 => a delivery truck on a small island in Japan"
+  ],
+  "scenes": [
+    {
+      "label": "フック",
+      "era": "1976年",
+      "headline": "初日の荷物は\nたった11個",
+      "lines": [
+        {
+          "text": "宅急便の生みの親・小倉昌男が、家庭の荷物を1個から運び始めた日、集まった荷物は、たった11個でした。",
+          "quote": true
+        }
+      ]
+    },
+    {
+      "label": "集荷",
+      "era": "1976年",
+      "headline": "サービスが先\n利益は後",
+      "lines": [
+        "それでも小倉は、「サービスが先、利益は後」と言い続け、電話1本で、家まで荷物を取りに行かせます。"
+      ]
+    },
+    {
+      "label": "1年目",
+      "era": "1976年",
+      "headline": "最初の1年で\n170万個",
+      "lines": [
+        "最初の1年で、宅急便は170万個の荷物を運びました。"
+      ]
+    },
+    {
+      "label": "三越",
+      "era": "1979年",
+      "headline": "三越との取引を\n打ち切る",
+      "lines": [
+        "1979年、小倉は、50年以上続いた三越との取引を、自分から打ち切ります。",
+        "三越は、配送料の値下げを求め、駐車場の料金まで取っていたのです。"
+      ]
+    },
+    {
+      "label": "松下電器",
+      "era": "1979年",
+      "headline": "家庭の荷物に\n会社を懸ける",
+      "lines": [
+        "同じころ、いちばんの大口だった松下電器の荷物も断り、家庭の荷物だけに会社を懸けました。"
+      ]
+    },
+    {
+      "label": "黒字",
+      "era": "1981年",
+      "headline": "年3000万個\nようやく黒字",
+      "lines": [
+        "2年後、宅急便は1年に3000万個を超え、ようやく利益が出るようになります。"
+      ]
+    },
+    {
+      "label": "運輸省",
+      "era": "1981年",
+      "headline": "免許を出さない\n運輸省",
+      "lines": [
+        "ところが、宅急便の路線を延ばす免許を、運輸省は5年も出しませんでした。",
+        "役人は、「既存業者が反対を取り下げれば、いつでも免許を下ろしてやる」と言い放ちます。"
+      ]
+    },
+    {
+      "label": "裁判",
+      "era": "1986年",
+      "headline": "運輸大臣を\n訴える",
+      "lines": [
+        "1986年、小倉は、運輸大臣を相手に裁判を起こしました。",
+        "運輸省は、とうとう免許を出しました。"
+      ]
+    },
+    {
+      "label": "小笠原",
+      "era": "1997年",
+      "headline": "最後の島にも\n宅急便",
+      "lines": [
+        "1997年、東京から1000キロ南、最後に残っていた小笠原の父島と母島でも、宅急便が始まりました。"
+      ]
+    }
+  ],
+  "music": {
+    "pick": "24-1",
+    "volume": 0.7
+  }
+}
