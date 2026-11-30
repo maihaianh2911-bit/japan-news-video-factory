@@ -1,14 +1,24 @@
 {
   "title": "備中高松城の水攻め（新しい歴史の枠・試作15秒）",
   "date": "2026-11-30",
-  "stage": "find",
+  "stage": "render",
   "issue": 112,
   "style": "jidai",
   "kicker": "戦国の物語",
   "masthead": "高松城の水攻め",
   "voice": 2.4,
-  "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15},
-  "fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance": true},
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
   "searches": [
     "file:stories/media/library/toyotomi-hideyoshi/drama-toyotomi-ikematsu-yamazaki.jpg",
     "file:stories/media/library/toyotomi-hideyoshi/drama-toyotomi-ikematsu-armor.jpg",
@@ -26,20 +36,75 @@
       "era": "1582年",
       "headline": "12日で\n城を湖に",
       "lines": [
-        {"text": "豊臣秀吉が、12日で築いた堤防で、岡山の高松城を水攻めにすると、城主は、小舟の上で腹を切りました。", "quote": true}
-      ]
+        {
+          "text": "豊臣秀吉が、12日で築いた堤防で、岡山の高松城を水攻めにすると、城主は、小舟の上で腹を切りました。",
+          "quote": true
+        }
+      ],
+      "photo": [
+        {
+          "pick": "1-1",
+          "move": "push-in",
+          "focus": [
+            0.22,
+            0.3
+          ]
+        },
+        {
+          "pick": "3-19",
+          "move": "push-in",
+          "focus": [
+            0.3,
+            0.0
+          ]
+        }
+      ],
+      "cut": "hard",
+      "why": "Cận mặt Hideyoshi (豊臣兄弟!), rồi tranh Muneharu trên thuyền giữa hồ."
     },
     {
       "label": "高松城",
       "era": "1582年",
       "headline": "毛利方の\n備中高松城",
-      "lines": ["1582年、織田信長の命令で、秀吉は毛利方の備中高松城を攻めます。"]
+      "lines": [
+        "1582年、織田信長の命令で、秀吉は毛利方の備中高松城を攻めます。"
+      ],
+      "photo": [
+        {
+          "pick": "5-10",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "cut": "slide",
+      "why": "Tranh khắc thành Takamatsu bị vây."
     },
     {
       "label": "沼の城",
       "era": "備中",
       "headline": "兵も馬も\n近づけない",
-      "lines": ["城のまわりは深い沼で、兵も馬も近づけず、ひと月攻めても落ちません。"]
+      "lines": [
+        "城のまわりは深い沼で、兵も馬も近づけず、ひと月攻めても落ちません。"
+      ],
+      "photo": [
+        {
+          "pick": "5-6",
+          "move": "pan-left",
+          "focus": [
+            0.55,
+            0.5
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Tranh thành Takamatsu giữa nước, máy quay lướt ngang."
     }
-  ]
+  ],
+  "music": {
+    "pick": "9-1",
+    "volume": 0.7
+  }
 }
