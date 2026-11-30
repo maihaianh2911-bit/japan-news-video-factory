@@ -1,0 +1,171 @@
+{
+ "title": "江戸わずらい 白いご飯が招いた江戸の病",
+ "date": "2026-11-30",
+ "stage": "find",
+ "style": "full",
+ "kicker": "江戸の暮らし",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "wiki:徳川家茂",
+  "wiki:参勤交代",
+  "wiki:脚気",
+  "wiki:東海道五十三次 (浮世絵)",
+  "file:stories/media/library/edo-machi/hiroshige-surugacho-fuji.jpg",
+  "file:stories/media/library/edo-nagaya/fukagawa-kamado.jpg",
+  "music:Chopin Nocturne piano",
+  "music:Gymnopédie Satie piano",
+  "web:江戸時代 町人 白米 山盛り ご飯 食べる AI 生成 リアル => realistic image of an Edo period Japanese man eating a big bowl of white rice with chopsticks",
+  "web:浮世絵 ご飯 茶碗 食べる 江戸 町人 => ukiyo-e print of a Japanese person eating rice from a bowl with chopsticks",
+  "web:浮世絵 飯櫃 おひつ 女性 ご飯 よそう => ukiyo-e print of a woman serving rice from a wooden rice tub",
+  "web:米搗き 浮世絵 搗米屋 江戸 臼 杵 => ukiyo-e of men pounding rice in a large mortar",
+  "web:近世職人尽絵詞 米搗 鍬形蕙斎 => old Japanese colored painting of workers pounding rice",
+  "jps:米搗",
+  "web:白米 精米 ぬか 玄米 比較 => polished white rice grains next to brown rice and rice bran",
+  "web:浮世絵 農家 百姓 食事 田舎 => ukiyo-e print of Japanese farmers eating a meal in the countryside",
+  "web:麦飯 茶碗 玄米 ご飯 => a bowl of rice mixed with barley",
+  "web:歌麿 台所美人 浮世絵 => ukiyo-e of women cooking rice at a clay stove in a kitchen",
+  "Utamaro kitchen women cooking stove => ukiyo-e of women cooking at a kitchen stove",
+  "web:江戸時代 長屋 かまど ご飯 炊く 女性 AI 生成 => realistic image of an Edo period Japanese woman cooking rice in an iron pot on a clay stove",
+  "web:浮世絵 茶漬け 冷や飯 かき込む => ukiyo-e of a man eating rice quickly from a bowl",
+  "web:広重 東海道五十三次 日本橋 朝之景 大名行列 => ukiyo-e of a daimyo procession crossing a bridge at dawn",
+  "Hiroshige Nihonbashi morning view Tokaido => ukiyo-e of a feudal lord procession crossing a wooden bridge at dawn",
+  "web:大名行列 参勤交代 浮世絵 侍 => ukiyo-e of a long procession of samurai on a road",
+  "web:浮世絵 按摩 足 揉む 江戸 => ukiyo-e of a blind masseur massaging a man's legs",
+  "web:浮世絵 病人 寝込む 江戸 => ukiyo-e of a sick man lying in bed",
+  "web:広重 東海道五十三次 箱根 湖水図 => ukiyo-e of steep colorful mountains beside a lake with travellers on a mountain pass",
+  "Hiroshige Hakone Lake Tokaido fifty-three stations => ukiyo-e of steep colorful mountains beside a lake",
+  "web:箱根 浮世絵 旅人 峠 => ukiyo-e of travellers walking over a mountain pass",
+  "web:浮世絵 武士 食事 膳 江戸 => ukiyo-e of a samurai eating a meal at a small tray table",
+  "web:江戸時代 武士 食事 白米 AI 生成 リアル => realistic image of an Edo period samurai eating white rice at a tray table",
+  "web:浮世絵 医者 脈 診る 江戸 => ukiyo-e of a doctor taking a patient's pulse",
+  "web:江戸時代 医者 往診 浮世絵 => ukiyo-e of a Japanese doctor visiting a patient",
+  "web:小豆ご飯 赤飯 麦飯 茶碗 => a bowl of rice cooked with red azuki beans",
+  "web:米ぬか 精米 ぬか => rice bran powder next to polished rice",
+  "web:徳川家茂 肖像画 川村清雄 => a painted portrait of a young Japanese shogun in court dress",
+  "web:浪花百景 大坂城 浮世絵 => ukiyo-e of Osaka castle with stone walls and moat",
+  "web:江戸時代 和菓子 浮世絵 菓子 羊羹 => ukiyo-e print of Japanese sweets",
+  "web:金平糖 江戸 和菓子 => colorful konpeito sugar candies",
+  "jps:菓子"
+ ],
+ "scenes": [
+  {
+   "label": "江戸わずらい",
+   "headline": "江戸わずらい",
+   "lines": [
+    {
+     "text": "白いご飯を一日五合も食べた江戸の人々は、「江戸わずらい」という病に苦しみました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "白米",
+   "era": "元禄のころ",
+   "headline": "真っ白なお米が\n町人の食卓へ",
+   "lines": [
+    {
+     "text": "元禄のころから、江戸では、ぬかを削り落とした真っ白なお米が、町人の食卓にまで広がります。",
+     "say": "げんろくのころから、江戸では、ぬかを削り落とした真っ白なおこめが、町人の食卓にまで広がります。"
+    }
+   ]
+  },
+  {
+   "label": "田舎",
+   "era": "田舎",
+   "headline": "田舎は\n玄米と麦飯",
+   "lines": [
+    "一方、田舎では、玄米や麦を混ぜたご飯が当たり前でした。"
+   ]
+  },
+  {
+   "label": "冷や飯",
+   "era": "朝",
+   "headline": "朝に\n一日分を炊く",
+   "lines": [
+    "江戸っ子は、おかずを削ってでも白いご飯を選び、朝に一日分を炊いて、昼も夜も冷やご飯をかき込みます。"
+   ]
+  },
+  {
+   "label": "発病",
+   "era": "江戸",
+   "headline": "足がむくみ\nしびれる",
+   "lines": [
+    "ところが、参勤交代の侍や、地方から来た商人たちが、江戸で暮らすうちに、足がむくみ、しびれ、体がだるくなっていきます。"
+   ]
+  },
+  {
+   "label": "箱根",
+   "era": "箱根",
+   "headline": "箱根を越えると\n治る",
+   "lines": [
+    "それが、故郷へ帰る道で箱根の山を越えると、すっかり治ってしまうのです。"
+   ]
+  },
+  {
+   "label": "体面",
+   "era": "江戸屋敷",
+   "headline": "江戸では\n白いご飯ばかり",
+   "lines": [
+    "国では麦や雑穀を食べていた侍も、江戸では体面を気にして、白いご飯ばかり食べていたのです。"
+   ]
+  },
+  {
+   "label": "医者",
+   "era": "江戸の医者",
+   "headline": "麦飯と\n小豆のご飯",
+   "lines": [
+    {
+     "text": "医者たちは、白いご飯をやめさせ、麦飯や小豆のご飯を食べさせて治しました。",
+     "say": "医者たちは、白いご飯をやめさせ、むぎめしやあずきのご飯を食べさせて治しました。"
+    }
+   ]
+  },
+  {
+   "label": "正体",
+   "era": "病の正体",
+   "headline": "ぬかと一緒に\n削られたもの",
+   "lines": [
+    {
+     "text": "白いお米からは、体に欠かせないビタミンB1が、ぬかと一緒に削り落とされていたのです。",
+     "say": "白いおこめからは、体に欠かせないビタミンビーワンが、ぬかと一緒に削り落とされていたのです。"
+    }
+   ]
+  },
+  {
+   "label": "家茂",
+   "era": "1866年",
+   "headline": "将軍・家茂\n21歳の死",
+   "lines": [
+    {
+     "text": "1866年、14代将軍・徳川家茂は、大坂城で足がむくんで座ることもできなくなり、21歳で亡くなります。",
+     "say": "せんはっぴゃくろくじゅうろくねん、じゅうよんだい将軍・とくがわいえもちは、おおさかじょうで足がむくんで座ることもできなくなり、にじゅういっさいで亡くなります。"
+    },
+    "命を奪ったのも、江戸わずらいでした。"
+   ]
+  },
+  {
+   "label": "虫歯",
+   "era": "将軍の歯",
+   "headline": "31本のうち\n30本が虫歯",
+   "lines": [
+    {
+     "text": "甘いものが大好きだった将軍の歯は、残っていた31本のうち、30本が虫歯でした。",
+     "say": "甘いものが大好きだった将軍の歯は、残っていたさんじゅういっぽんのうち、さんじゅっぽんが虫歯でした。"
+    }
+   ]
+  }
+ ],
+ "issue": 119
+}
