@@ -271,6 +271,7 @@ deleted (common rule 18).
 | 1. Japanese imperial family | `[Tin Nhật]` (`jnews`) | `皇室の物語` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
 | 2. Stars | `[Tin Nhật]` (`jnews`) | `夫婦の物語`, `家族の物語`, `昭和のスター` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
 | 3. History | `[Lịch sử]` (`lich-su`) | `戦国の物語`, `江戸の物語` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 3B. Everyday life in Edo | `[Đời sống Edo]` (`edo`) | `江戸の暮らし` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 4. Hidden rules | `[Luật ngầm]` (`lich-su`) | `日本の掟` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 5. Places | `[Địa danh]` (`lich-su`) | `あの場所の真実` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 6. Biographies (`ts`) | `[TS]` (`ts`) | `人物伝` | 1.3, 0.05, 0.15 | gentle piano, 0.7 |
@@ -467,8 +468,7 @@ ng nhật, m đọc hook m có hiểu ko, m có ở lại k hay lướt đi". Th
 
 ### 3. History
 This kind is **branch A of the history topic**: battles and the people in them. Branch B, everyday life in the Edo
-period, is another channel with no block yet (its first trial is in the plan section above); a story stands in one
-branch only.
+period, is another channel (block 3B); a story stands in one branch only.
 - **Must**: the first picture is a drama still or a fine photograph, never an old painting (owner, 24/11/2026,
   angry: "cái hook mở đầu quan trọng nhất mà lại để cái tranh cổ rõ xấu"); the gentle piano (above).
 - **Must — the script** (owner, 30/11/2026: "ổn rồi, đẩy luật lịch sử lên"; the owner's steps were followed: the
@@ -590,6 +590,55 @@ branch only.
   - a hook with the name everyone knows and a number or a contrast (「二十七歳の織田信長は、わずか二千の兵で、
     二万五千の大軍を打ち破りました。」).
 - The seal by the period of the story: `戦国の物語` / `江戸の物語`.
+
+### 3B. Everyday life in the Edo period (history, branch B)
+This kind is **branch B of the history topic** (branch A, battles and the people in them, is block 3; a story stands
+in one branch only). Its rules were set on 30/11/2026 by the owner's steps (owner, of the first video, not posted yet:
+"chưa đăng nên k biết có view k, cứ cải thiện trc đi"; of the trial script below: "ok đc, chốt kênh này"). They win
+over the lines about this kind in the plan section above, which tell how the first video was made.
+What the look at the first video (`2026-11-29-edo-yoigoshi`, issue #109) found: a first line that only promised
+(「…本当の一日の家計が、二百年前の記録に残っています。」); eight sums of money, a budget read out; a narrator's
+explaining and bridging lines (「かけそば一杯が十六文の時代ですから…」, 「記録は、こう結ばれています。」) and a
+narrator's conclusion as the end; in the pictures, the headline across the middle of prints with people there, Meiji
+photographs standing for Edo, museum reconstructions with a modern sky, prints with handwriting, the hawker shown as
+two different men, a soft black-and-white first picture. Kept from it: one person's day told in order, the real words
+of the record.
+- **Must — the script**:
+  1. **One story of ordinary life in Edo**: a food, a custom, a trade, or one person's day, told as a story with a
+     "why", never a list of facts about Edo.
+  2. **The first line is one plain statement** naming who and what, with an everyday figure or a contrast
+     (「白いご飯を一日五合も食べた江戸の人々は、「江戸わずらい」という病に苦しみました。」); never a riddle or a vague
+     promise.
+  3. **Told in order; every scene a thing one can see** (cold rice eaten at noon and at night, swollen legs); two or
+     three figures in the whole video at most.
+  4. **From the records of the time or trusted sources**, with the words or sayings of the people of the time when
+     there are (「江戸の土が合わないのだ」); what historians doubt goes in a ※ note of the caption (common rule 10).
+  5. **A link to today when the story has one**, never forced.
+  6. **The end is a small, concrete, surprising detail** (the shōgun who loved sweets: 30 of his 31 teeth decayed),
+     never a narrator's conclusion or an explaining line.
+  7. 61–65 s, measured with `tools/readings.py` before a number is given.
+- **Must — the pictures**: Edo prints in colour and sharp; AI pictures for unnamed townspeople, streets and houses
+  (common rule 14, with its ※ note); no Meiji photograph standing for Edo; no museum reconstruction with a modern
+  background; no print crowded with writing; one main person shown the same way through the video; every picture
+  fills the frame, and the people of a print stand above the text (the `full` frame prints the headline across the
+  middle, about 0.62–0.74 of the height).
+- **The frame and the settings**: `full`, so that the two history channels differ clearly (branch A is `jidai`);
+  `"kicker": "江戸の暮らし"`, each scene's `era` the time or the place; pace 1.25 / 0.05 / 0.15, `"voice": 2.4`, the
+  gentle piano at 0.7; the issue `[Đời sống Edo] <Japanese title> — <Vietnamese idea>` with the label `edo`
+  (`jnews-busy` while working, `jnews-done` after).
+- **The model** (the trial script approved on 30/11/2026, 63.9 s at 1.25, 13 sentences; not built yet, its story is
+  free to be made; `say`: お米 おこめ, 米の値段 こめのねだん, ビタミンB1 ビタミンビーワン):
+  白いご飯を一日五合も食べた江戸の人々は、「江戸わずらい」という病に苦しみました。元禄のころから、江戸では、ぬかを
+  削り落とした真っ白なお米が、町人の食卓にまで広がります。一方、田舎では、まだ玄米や麦を混ぜたご飯が当たり前でした。
+  江戸っ子は、おかずを削ってでも白いご飯を選び、朝に一日分を炊いて、昼も夜も冷やご飯をかき込みます。ところが、参勤
+  交代の侍や、地方から出てきた商人たちが、江戸で暮らすうちに、足がむくみ、しびれ、体がだるくなっていきます。それが、
+  故郷に帰ると、すっかり治ってしまうのです。人々は、「江戸の土が合わないのだ」と言い合いました。米の値段が下がり、
+  誰もが白いご飯をおなかいっぱい食べられた年ほど、この病は広がりました。医者たちは、白いご飯の代わりに、麦飯やそば、
+  小豆を食べさせて治しました。白いお米からは、体に欠かせないビタミンB1が、ぬかと一緒に削り落とされていたのです。
+  1866年、14代将軍・徳川家茂は、足がむくんで座ることもできなくなり、21歳で亡くなります。命を奪ったのも、江戸わずら
+  いでした。甘いものが大好きだった将軍の歯は、残っていた31本のうち、30本が虫歯でした。
+  (For the ※ notes: 「一日五合」 is the figure of popular accounts; the 30 decayed teeth of 31 come from the study of
+  his remains, read in retellings; Iemochi's death is taken to be 脚気衝心.)
 
 ### 4 and 5. Hidden rules and traditional life; the truth behind places and haunting real photographs
 - "Luật ngầm & Đời sống truyền thống Nhật Bản" (seal `日本の掟`) and "Sự thật đằng sau những địa danh & bức ảnh
