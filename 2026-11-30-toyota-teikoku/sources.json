@@ -1,0 +1,452 @@
+{
+  "demo": false,
+  "duration_seconds": 66.27,
+  "release": {
+    "url": "",
+    "published": "2026-11-30",
+    "publisher": "",
+    "title": "トヨタ帝国の誕生 織機工場の片隅から世界一へ"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "kiichiro-portrait-tall.jpg",
+      "creator": "豊田喜一郎の肖像写真（パブリックドメイン, Wikimedia Commons: File:Kiichiro Toyoda.jpg）。縦長の画面に合わせて下側を延長。",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://global.toyota/jp/kids/history/toyota/",
+      "title": "トヨタ自動車のはじまり | クルマっていつごろできたの ...",
+      "creator": "global.toyota",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.toyota.co.jp/jpn/company/history/75years/text/taking_on_the_automotive_business/chapter2/section2/item1.html",
+      "title": "トヨタ企業サイト｜トヨタ自動車75年史｜第1部 第2章 第2節｜第1 ...",
+      "creator": "toyota.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.hus.ac.jp/hokukadai-jiten/detail/2cfe33c70e838bf569250d74302c6034173499cb-19979/",
+      "title": "T型フォードとはどんな車？世界を変えた自動車生産の先駆け ...",
+      "creator": "hus.ac.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.youtube.com/watch?v=RI7X9lu3uMM",
+      "title": "豊田喜一郎 紹介ビデオ（1） - YouTube",
+      "creator": "youtube.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Toyotasangyoukinen9.JPG",
+      "title": "Toyotasangyoukinen9.JPG",
+      "creator": "Bariston",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kiichiro-portrait-tall.jpg",
+      "creator": "豊田喜一郎の肖像写真（パブリックドメイン, Wikimedia Commons: File:Kiichiro Toyoda.jpg）。縦長の画面に合わせて下側を延長。",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.toyota.co.jp/jpn/company/history/75years/text/taking_on_the_automotive_business/chapter2/section5/item11_a.html",
+      "title": "トヨタ企業サイト｜トヨタ自動車75年史｜第1部 第2章 第5節｜第 ...",
+      "creator": "toyota.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://global.toyota/jp/kids/history/toyota/",
+      "title": "トヨタ自動車のはじまり | クルマっていつごろできたの ...",
+      "creator": "global.toyota",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://en.wikipedia.org/wiki/File:%E3%83%88%E3%83%A8%E3%82%BF%E6%9C%AC%E7%A4%BE_-_panoramio.jpg",
+      "title": "トヨタ本社 - panoramio.jpg - Wikipedia",
+      "creator": "en.wikipedia.org",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.toyota-body.co.jp/about/flow",
+      "title": "クルマの企画・開発～生産まで｜トヨタ車体株式会社",
+      "creator": "toyota-body.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://toyotatimes.jp/spotlights/159.html",
+      "title": "人と財布だけでなく地球にも 現場で進む\"やさしい\"改善",
+      "creator": "toyotatimes.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://toyotatimes.jp/spotlights/landcruiser_70th/048.html",
+      "title": "道をつくり、クルマを鍛える──ランクルマイスターが語る ...",
+      "creator": "toyotatimes.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.reddit.com/r/OldSchoolCool/comments/149z9tg/detroits_automobile_factory_1950s/?tl=ja",
+      "title": "デトロイトの自動車工場 1950年代 : r/OldSchoolCool",
+      "creator": "reddit.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.asprova.jp/column/a0/kanbanweakpoint/",
+      "title": "カンバン方式の弱点やデメリットとは？克服するためのツールや ...",
+      "creator": "asprova.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.toyota.co.jp/jpn/company/history/75years/text/entering_the_automotive_business/chapter1/section4/item4.html",
+      "title": "トヨタ企業サイト｜トヨタ自動車75年史｜第2部 第1章 第4節｜第4 ...",
+      "creator": "toyota.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://toyotatimes.jp/spotlights/159.html",
+      "title": "人と財布だけでなく地球にも 現場で進む\"やさしい\"改善",
+      "creator": "toyotatimes.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://web.motormagazine.co.jp/_ct/17497910",
+      "title": "トヨタ ランドクルーザーは悪路になるほど活き活きする頼もしい ...",
+      "creator": "web.motormagazine.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://toyotatimes.jp/spotlights/landcruiser_75th/001_1.html",
+      "title": "ランドクルーザー75周年】伝統と継承が育てた\"信頼\"",
+      "creator": "toyotatimes.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://toyota.jp/info/landcruiser70_40th/country/africa/",
+      "title": "Vol.03 | COUNTRY | ランドクルーザー“70” 40周年記念サイト ...",
+      "creator": "toyota.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.catalist.jp/blogs/20241202",
+      "title": "株式会社CATALIST（株式会社カタリスト）| METRIKA x 株式会社 ...",
+      "creator": "catalist.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Toyota_tecno_museum.jpg",
+      "title": "Toyota tecno museum.jpg",
+      "creator": "Bariston",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://global.toyota/jp/company/profile/facilities/manufacturing-worldwide/japan.html",
+      "title": "統括会社・生産拠点 | 事業所 | 会社概要 | 企業情報 | トヨタ ...",
+      "creator": "global.toyota",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kiichiro-portrait-tall.jpg",
+      "creator": "豊田喜一郎の肖像写真（パブリックドメイン, Wikimedia Commons: File:Kiichiro Toyoda.jpg）。縦長の画面に合わせて下側を延長。",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "Chopin, Nocturne op 32 no 1.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chopin,_Nocturne_op_32_no_1.ogg",
+    "creator": "Constantin Stephan, piano",
+    "license": "CC BY-SA 4.0"
+  },
+  "scenes": [
+    {
+      "label": "始まり",
+      "headline": "織機工場の\n片隅から",
+      "lines": [
+        "トヨタの創業者・豊田喜一郎が車づくりを始めたのは、父の織機工場の、狭い片隅でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "トヨタの創業者・豊田喜一郎が車づくりを始めたのは、父の織機工場の狭い片隅でした。"
+      ],
+      "cut": "",
+      "why": "Mở đầu: chân dung Toyoda Kiichirō, rồi xưởng thử ô tô đầu tiên trong nhà máy dệt.",
+      "era": "1933年",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://global.toyota/jp/kids/history/toyota/"
+      ]
+    },
+    {
+      "label": "遅れ",
+      "headline": "欧米に\n何十年も遅れ",
+      "lines": [
+        "資源に乏しい日本は、機械の技術で、欧米の大企業に何十年も遅れていました。",
+        "喜一郎は、生き残りをかけた重圧を背負っていました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Kỹ sư Nhật xem phụ tùng xe ngoại tháo rời, dây chuyền Ford của Mỹ, rồi Kiichirō đứng cạnh chiếc xe gánh áp lực sống còn.",
+      "era": "昭和初め",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "image_url": "https://www.toyota.co.jp/jpn/company/history/75years/text/taking_on_the_automotive_business/chapter2/section2/item1.html",
+      "image_urls": [
+        "https://www.toyota.co.jp/jpn/company/history/75years/text/taking_on_the_automotive_business/chapter2/section2/item1.html",
+        "https://www.hus.ac.jp/hokukadai-jiten/detail/2cfe33c70e838bf569250d74302c6034173499cb-19979/",
+        "https://www.youtube.com/watch?v=RI7X9lu3uMM"
+      ]
+    },
+    {
+      "label": "考え方",
+      "headline": "ムダを\n徹底的になくす",
+      "lines": [
+        "力強さや速さを夢見る人たちと違い、この物静かな技術者には、恐ろしい考え方がありました。",
+        "どんなに小さなムダも、徹底的になくすこと。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "zoom",
+      "why": "Chiếc xe AA đầu tiên, gương mặt người kỹ sư trầm lặng, rồi xưởng máy thời đầu khi nói về việc cắt bỏ lãng phí.",
+      "era": "1930年代",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Toyotasangyoukinen9.JPG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Toyotasangyoukinen9.JPG",
+        "",
+        "https://www.toyota.co.jp/jpn/company/history/75years/text/taking_on_the_automotive_business/chapter2/section5/item11_a.html"
+      ]
+    },
+    {
+      "label": "帝国へ",
+      "headline": "トヨタ帝国の\n誕生",
+      "lines": [
+        "その考えが、やがて、欧米を震え上がらせる作り方を生みます。",
+        "ここから、トヨタ帝国の誕生を、一気に振り返ります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "その考えが、やがて、欧米を震え上がらせる作り方を生みます。",
+        "ここからトヨタ帝国の誕生を、一気に振り返ります。"
+      ],
+      "cut": "flash",
+      "why": "Toàn cảnh nhà máy Koromo, rồi trụ sở Toyota hôm nay khi nói 'đế chế Toyota'.",
+      "era": "戦後",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "image_url": "https://global.toyota/jp/kids/history/toyota/",
+      "image_urls": [
+        "https://global.toyota/jp/kids/history/toyota/",
+        "https://en.wikipedia.org/wiki/File:%E3%83%88%E3%83%A8%E3%82%BF%E6%9C%AC%E7%A4%BE_-_panoramio.jpg"
+      ]
+    },
+    {
+      "label": "カイゼン",
+      "headline": "終わりのない\n改善",
+      "lines": [
+        "トヨタの躍進を支えたのは、派手なデザインではなく、終わりのない改善、「カイゼン」でした。",
+        "それが、丈夫さの限界を、次々に打ち破っていきます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "slide",
+      "why": "Dây chuyền Toyota, người thợ tỉ mỉ với thùng phụ tùng khi nói Kaizen, rồi Land Cruiser vượt rãnh sâu khi nói độ bền.",
+      "era": "戦後",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "image_url": "https://www.toyota-body.co.jp/about/flow",
+      "image_urls": [
+        "https://www.toyota-body.co.jp/about/flow",
+        "https://toyotatimes.jp/spotlights/159.html",
+        "https://toyotatimes.jp/spotlights/landcruiser_70th/048.html"
+      ]
+    },
+    {
+      "label": "JIT",
+      "headline": "ジャスト・\nイン・タイム",
+      "lines": [
+        "ライバルが大量に作って倉庫を在庫で埋めるなか、トヨタは「ジャスト・イン・タイム」を取り入れます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "Dây chuyền xe Mỹ thập niên 1950 sản xuất ồ ạt, kho đầy hàng tồn, rồi dây chuyền Toyota thập niên 1950 khi nói áp dụng Just-In-Time.",
+      "era": "1950年代",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "image_url": "https://www.reddit.com/r/OldSchoolCool/comments/149z9tg/detroits_automobile_factory_1950s/?tl=ja",
+      "image_urls": [
+        "https://www.reddit.com/r/OldSchoolCool/comments/149z9tg/detroits_automobile_factory_1950s/?tl=ja",
+        "https://www.asprova.jp/column/a0/kanbanweakpoint/",
+        "https://www.toyota.co.jp/jpn/company/history/75years/text/entering_the_automotive_business/chapter1/section4/item4.html"
+      ]
+    },
+    {
+      "label": "仕組み",
+      "headline": "必要なだけ\n作る",
+      "lines": [
+        "必要なものを、必要なときに、必要なだけ作る仕組みです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "slide",
+      "why": "Dây chuyền Toyota hôm nay chỉ làm đúng thứ cần, đúng lúc cần.",
+      "era": "いま",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "image_url": "https://toyotatimes.jp/spotlights/159.html",
+      "image_urls": [
+        "https://toyotatimes.jp/spotlights/159.html"
+      ]
+    },
+    {
+      "label": "世界へ",
+      "headline": "壊れない車",
+      "lines": [
+        "こうしてトヨタの車は「壊れない車」と呼ばれ、その信頼で、黙々と世界のシェアを奪っていきました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "zoom",
+      "why": "Land Cruiser lao qua bùn khi nói 'xe không hỏng', rồi xe đua sa mạc và xe Toyota ở châu Phi khi nói chiếm thị phần thế giới.",
+      "era": "世界へ",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "image_url": "https://web.motormagazine.co.jp/_ct/17497910",
+      "image_urls": [
+        "https://web.motormagazine.co.jp/_ct/17497910",
+        "https://toyotatimes.jp/spotlights/landcruiser_75th/001_1.html",
+        "https://toyota.jp/info/landcruiser70_40th/country/africa/"
+      ]
+    },
+    {
+      "label": "歩み",
+      "headline": "片隅から\n世界へ",
+      "lines": [
+        "織機工場の片隅から始まったトヨタの歩みは、厳しい教えを残しています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "dip",
+      "why": "Chiếc máy dệt kiểu G, rồi xưởng gạch đỏ cũ nay là bảo tàng Toyota.",
+      "era": "いま",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "image_url": "https://www.catalist.jp/blogs/20241202",
+      "image_urls": [
+        "https://www.catalist.jp/blogs/20241202",
+        "https://commons.wikimedia.org/wiki/File:Toyota_tecno_museum.jpg"
+      ]
+    },
+    {
+      "label": "教え",
+      "headline": "毎日1%の\n改善",
+      "lines": [
+        "派手な発明で、先頭を走る必要はありません。",
+        "容赦のない規律と、毎日1%の改善が、どんな巨人の強みも打ち砕くのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "派手な発明で先頭を走る必要はありません。",
+        "容赦のない規律と、毎日1%の改善が、どんな巨人の強みも打ち砕くのです。"
+      ],
+      "cut": "fade",
+      "why": "Người thợ cặm cụi trên dây chuyền khi nói kỷ luật và cải tiến, kết lại bằng chân dung Kiichirō.",
+      "era": "いま",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "image_url": "https://global.toyota/jp/company/profile/facilities/manufacturing-worldwide/japan.html",
+      "image_urls": [
+        "https://global.toyota/jp/company/profile/facilities/manufacturing-worldwide/japan.html",
+        ""
+      ]
+    }
+  ]
+}
