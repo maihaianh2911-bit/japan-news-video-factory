@@ -114,7 +114,12 @@ Before the render (no render is spent):
     one is written `{"text": …, "say": "<kana>"}` in the story, and the tool is run again.
 23. **The length.** The same tool estimates the voice from that reading and the real speed of the voice (measured
     on 34 videos: 0.5 s off on average, 1.8 s at most), never from the written characters. Aim at an
-    estimate of 63–64 s: the tool warns under 63 s and over 65 s (only the film channel is longer, common rule 3).
+    estimate of 63–64 s: the tool warns under 63 s and over 64 s (only the film channel is longer, common rule 3).
+    **Since 30/11/2026 it also counts the pauses at quote marks inside a line (「」『』) and at every ・**: three of the
+    four videos of that day came out 2–2.5 s longer than estimated for want of them and were rendered again. On 17
+    videos the estimate is now 0.6 s off on average, 1.9 s at most; a video estimated over 64 s can come out over
+    65 s. The lengths written beside the model scripts in the blocks below were measured before this change:
+    measure a script again before the build.
 24. **The pictures.** Rule 19 on the preview (the stills of every scene and `tools/review_picks.py`), and every
     `warning:` of the preview settled (a cut face, text over a face); and no face that is very small.
 25. **The caption** is written and checked (`python -m news.captions`) before the render, and pushed with it.
@@ -136,6 +141,42 @@ Delivery:
     previews, stills or progress pictures.
 30. **Once a week, for each channel**, the owner sends the numbers of 3–5 videos (views, viewed against swiped
     away, average % viewed); Claude writes what got views into that channel's own rules.
+
+## The 14 channels after 30/11/2026 — the ten this repo makes (start here)
+The owner went through every channel on 30/11/2026 (scan, old rules, new rules, a trial script, approval, then the
+push) and opens **one chat for each channel**. A chat reads the common rules above, the lines "The same for every
+kind" and **its own block only** (common rule 4), and `DA-LAM.md` before a story is proposed. The whole list of the 14
+channels is the first section of `docs/KENH-NHAT.md` in `maihaianh2911-bit/japan-video-factory`; channels 2 (British
+royal family), 10 (sports news), 11 (society news) and 12 (health) are made in `japan-remix-video-factory`.
+
+| # | Channel | Its rules | Frame | Issue title (label) | What the owner sends |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Japanese imperial family | block 1 | `story`, `album`, `magazine` in turn | `[Tin Nhật]` (`jnews`) | a source video, or nothing (Claude proposes) |
+| 3 | Famous people A: a couple or a family round one moment | "2 and 6", block 2 | chosen for the video | `[Tin Nhật]` (`jnews`) | the same |
+| 4 | Famous people B: a whole life (`ts`) | "2 and 6", block 6 | `full` to start from | `[TS]` (`ts`) | the same |
+| 5 | History A: battles, "how was it done" | block 3 | `jidai` | `[Lịch sử]` (`lich-su`) | nothing (Claude proposes) |
+| 6 | History B: everyday life in Edo | block 3B | `full` | `[Đời sống Edo]` (`edo`) | nothing (Claude proposes) |
+| 7 | Business: one channel, two ways of writing | blocks 7 and 7B | `jidai` (7); 7B not settled (its first video is in `full`) | `[Doanh nhân]`, `[Tập đoàn]` (`doanh-nhan`) | a model video for 7B when there is one |
+| 8 | Japan's mysteries, top 3 | block 10 | `nazo` | `[Bí ẩn]` (`lich-su`) | **the AI pictures**, made from Claude's prompts |
+| 9 | Goods rankings (đồ dùng) | block 9 | `kami` | `[Tin Nhật]` (`jnews`) | **a model video for every video** |
+| 13 | Crimes that shook Japan | block 11 | `jiken` | `[Vụ án]` (`vu-an`) | nothing (Claude proposes the case) |
+| 14 | Japanese ghost stories | block 12 | `band` to start from | `[Kinh dị]` (`kinh-di`) | **the source video of every video** |
+
+- **Not channels** (made only when the owner asks): hidden rules (block 4), places (block 5), disasters, films
+  (block 8). **Dropped**: the economy explainer (six trial scripts turned down, 30/11/2026).
+- **Nobody is called when a machine step ends**: this repo has no `CLAUDE_TASK_URL` / `CLAUDE_TASK_TOKEN` (the
+  workflow writes "Chưa gọi được Claude" on an issue without a fresh `jnews-busy`), so every video is made in a chat:
+  keep `jnews-busy` on the issue while working, and end on `jnews-done` with `jnews-check` and `jnews-failed` taken
+  off (on 30/11/2026 twenty-two finished issues still carried one of them and were put right).
+- **A push that changes a story file runs that story again** (find or render, by its `stage`): a merge that brings
+  old story files to `main` renders them all again (it happened on 30/11/2026 with the goods branch). Leave a story
+  file as it is once its video is delivered.
+- **The length**: `tools/readings.py`, aim at 63–64 s (common rule 23, calibrated on 30/11/2026).
+- **A line heard in the source's own sound** (block 12): `{"text": "<the words>", "sound": "stories/media/<story>/<clip>.mp4"}`
+  in `lines` — the voice step puts the clip's sound there instead of the voice (`news/voice.py`, `source_sound`).
+
+The section below is the plan as it stood on 29/11/2026 with the changes of 30/11 written into it: a record of how
+each kind came about. Where it differs from the table above, the table wins.
 
 ## The plan of 29/11/2026: 14 channels on 9 topics — what this repo makes (owner)
 The owner moved the 14 channels onto the strongest topics for Japanese viewers of 35 and over ("Bây giờ sẽ đẩy 14 kênh

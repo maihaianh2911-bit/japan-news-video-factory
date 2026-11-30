@@ -17,6 +17,12 @@ Common rules 22 and 23 (`CLAUDE.md`, owner 26/11/2026: check before the render, 
    after every word reads much slower). `voice`: 1 for 青山龍星, the one voice of every video since 27/11/2026 (a
    "speaker" key is not read); the factors of the voices tried before (もち子さん 1.08, 剣崎雌雄 0.99, 玄野武宏
    0.94) stay in VOICES for the record only.
+   **Since 30/11/2026 the quote marks and the middle dot count too**: the voice also pauses at a 「 『 （ that does
+   not open the line, at a 」 』 ） that does not close it (0.425 each, like a comma) and at every ・ (0.33). Found
+   on the videos of 28–30/11/2026: three of four came out 2 to 2.5 s longer than estimated and were rendered again
+   (「ジャスト・イン・タイム」, 能の『誓願寺』, 主君・信長). On 17 videos the estimate was then 0.6 s off on average,
+   1.9 s at most, with no lean to either side (before: 0.7 s too short on average, 2.8 s at most). **The warning
+   "over" now starts at 64 s**: a video estimated at 64–65 s came out over 65 s four times in those 17.
 """
 import json
 import re
@@ -31,6 +37,20 @@ DEFAULT_SPEED = 0.96          # news/custom.py: the speed of a story without "pa
 MINIMUM, MARGIN = 61.0, 2.0   # common rule 2, and the margin of common rule 23
 LOUD = 2.4                    # "voice" of every new story (CLAUDE.md, "The rules of each kind of video")
 MAXIMUM = 65.0                # common rule 3 (owner, 26/11/2026: every video 61–65 s, the film channel excepted)
+OVER = 64.0                   # the estimate warns from here: the real voice can come out a second longer
+PER_BRACKET, PER_DOT = 0.425, 0.33   # a quote mark inside a line, a middle dot: pauses of the voice (30/11/2026)
+MARKS = "、，,。！？!?"
+OPENING, CLOSING = "「『（(", "」』）)"
+
+
+def inner_pauses(text):
+    """(quote marks, middle dots) the voice pauses at inside a line: a mark that opens the line, closes it or
+    stands beside a comma or a full stop adds nothing of its own."""
+    text = text.rstrip(LINE_END)
+    opening = sum(1 for at, char in enumerate(text) if char in OPENING and at > 0 and text[at - 1] not in MARKS)
+    closing = sum(1 for at, char in enumerate(text)
+                  if char in CLOSING and at < len(text) - 1 and text[at + 1] not in MARKS)
+    return opening + closing, text.count("・")
 KANA = re.compile(r"[ァ-ヺー]")
 PAUSES = re.compile(r"[、，,。！？!?]")
 LINE_END = "。．.！？!?」』）) 　"
@@ -68,7 +88,9 @@ def main(path):
             reading = pyopenjtalk.g2p(text, kana=True)
             k, c = len(KANA.findall(reading)), len(PAUSES.findall(text.rstrip(LINE_END)))
             kana, commas, lines = kana + k, commas + c, lines + 1
-            seconds += (PER_KANA * k + PER_COMMA * c + PER_LINE) / speed * VOICES.get(name, 1.0) + line_pause
+            brackets, dots = inner_pauses(text)
+            seconds += ((PER_KANA * k + PER_COMMA * c + PER_BRACKET * brackets + PER_DOT * dots + PER_LINE) / speed
+                        * VOICES.get(name, 1.0) + line_pause)
             shown = line if isinstance(line, str) else line["text"]
             print(f"   {shown}")
             print(f"   → {reading}" + ("   (say)" if not isinstance(line, str) and line.get("say") else ""))
@@ -86,6 +108,10 @@ def main(path):
     if seconds > MAXIMUM:
         print(f"warning: over {MAXIMUM:g} s: every video is {MINIMUM:g}–{MAXIMUM:g} s (common rule 3): cut it to the main "
               f"thread before the render (only the film channel, 2–3 minutes, is longer)")
+    elif seconds > OVER:
+        print(f"warning: over {OVER:g} s: the real voice can come out a second longer than this estimate, and the "
+              f"video must stay under {MAXIMUM:g} s (common rule 3): aim at {MINIMUM + MARGIN:g}–{OVER:g} s, cut a "
+              f"few words before the render")
     if float(story.get("voice", 1.0)) < LOUD:
         print(f'warning: the sound is at {float(story.get("voice", 1.0)):g}: every new story carries "voice": {LOUD:g} '
               f'(owner, 26/11/2026: every video is loud)')
