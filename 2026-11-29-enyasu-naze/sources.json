@@ -1,0 +1,331 @@
+{
+  "demo": false,
+  "duration_seconds": 62.58,
+  "release": {
+    "url": "",
+    "published": "2026-11-29",
+    "publisher": "",
+    "title": "なぜ円安は止まらないのか 4つの理由"
+  },
+  "photos": [
+    {
+      "page": "https://www.reuters.com/jp/opinion/7Z6XX3T7AZLJFFK2YQO37D5C3E-2026-07-31/",
+      "title": "米財務省、円相場介入の可能性を銀行に通知か 円159円前半 ...",
+      "creator": "reuters.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.reuters.com/jp/opinion/G6OKG5W7AVNKFFTL3OP5W3JJTQ-2026-08-01/",
+      "title": "PBYCAWECWFOP5CHA7LKFJABLCI.jpg ...",
+      "creator": "reuters.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.yomiuri.co.jp/economy/20240627-OYT1T50082/",
+      "title": "東京円、38年ぶり円安水準の1ドル＝160円台半ばで取引 ...",
+      "creator": "yomiuri.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.reuters.com/jp/economy/7HARRKKDWFLSZB4LSCCITXCRNY-2026-09-18/",
+      "title": "A7NPGBYLLBLE3GKYSM2627KYTA.jpg",
+      "creator": "reuters.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.boj.or.jp/about/services/kengaku.htm",
+      "title": "本店見学 : 日本銀行 Bank of Japan",
+      "creator": "boj.or.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.47news.jp/15017828.html",
+      "title": "FRB本部改修工事に事件性なし トランプ氏、前議長に辞任要求 ...",
+      "creator": "47news.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.sankei.com/article/20260403-CIHZSZ2FEVNFFPXT4TJD2HQW6M/",
+      "title": "動画】〝最後〟のタンカーが日本到着 封鎖直前にホルムズ海峡を ...",
+      "creator": "sankei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.reuters.com/jp/markets/commodities/GE3L4UXWL5MARHBNKEBQOH7ZAA-2024-08-02/",
+      "title": "アングル：日本がアジアでLNG市場構築、国内需要減でも購買力 ...",
+      "creator": "reuters.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.sankei.com/article/20260318-43H2K6LNP5OSXKABPQTFSWLOHQ/",
+      "title": "ガソリン価格、史上最高値190円 補助金で下落見込みも…無策なら ...",
+      "creator": "sankei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://architectingstories.com/en/fieldnotes/post-4/",
+      "title": "Daisuke Nakazawa - 電車に乗るというプロトコル",
+      "creator": "architectingstories.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://cloud.sakura.ad.jp/column/datacenter/",
+      "title": "データセンターとは？クラウドとの違いをわかりやすく解説 ...",
+      "creator": "cloud.sakura.ad.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.fuku-chan.info/column/kottou-kaitori/88163/",
+      "title": "旧一万円札は使える？聖徳太子札・福澤諭吉札の歴史と価値を紹介 ...",
+      "creator": "fuku-chan.info",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.reuters.com/jp/markets/japan/NNG52BZVSRJKLCDYRVTGNJU2YQ-2026-11-20/",
+      "title": "日経平均は急反落、7カ月ぶり5万6000円台 「陰の極」との声も ...",
+      "creator": "reuters.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_fund&cat1=fund&cat2=none&dir=info&file=fund_info_tumitateapp.html",
+      "title": "投信つみたてアプリ｜SBI証券",
+      "creator": "sbisec.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://diamond.jp/articles/-/342095",
+      "title": "食品値上げ」が6月に家計を直撃！インフレ経済の“深刻な ...",
+      "creator": "diamond.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://nics-gp.co.jp/media/money/price-increase-2026-saving/",
+      "title": "2026年最新】値上げラッシュ対策｜年間10万円節約する方法と今 ...",
+      "creator": "nics-gp.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://lasisa.net/post/46874",
+      "title": "スーパーの「レジ」早く済ませるコツって？ 元レジ係が明かす3 ...",
+      "creator": "lasisa.net",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "Satie Gymnopedie No. 3 for piano solo 01.wav",
+    "page": "https://commons.wikimedia.org/wiki/File:Satie_Gymnopedie_No._3_for_piano_solo_01.wav",
+    "creator": "Satie",
+    "license": "Public domain"
+  },
+  "scenes": [
+    {
+      "label": "フック",
+      "headline": "27兆円でも\n止まらない",
+      "lines": [
+        "今年、日本政府は過去最大となる27兆円を超えるドルを売って、円を買い支えました。",
+        "それでも11月、円は一時1ドル160円まで下がりました。",
+        "なぜ円安は止まらないのか。理由は4つあります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "Mở bằng bảng tỷ giá 160 yên có hai lá cờ, rồi tờ yên nằm trên đô la (bán đô mua yên), rồi phòng giao dịch.",
+      "era": "2026年11月",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [
+        "円買い介入 27兆円超",
+        "11月 一時160円台"
+      ],
+      "image_url": "https://www.reuters.com/jp/opinion/7Z6XX3T7AZLJFFK2YQO37D5C3E-2026-07-31/",
+      "image_urls": [
+        "https://www.reuters.com/jp/opinion/7Z6XX3T7AZLJFFK2YQO37D5C3E-2026-07-31/",
+        "https://www.reuters.com/jp/opinion/G6OKG5W7AVNKFFTL3OP5W3JJTQ-2026-08-01/",
+        "https://www.yomiuri.co.jp/economy/20240627-OYT1T50082/"
+      ]
+    },
+    {
+      "label": "金利",
+      "headline": "1つ目\n金利の差",
+      "lines": [
+        "1つ目は、金利の差です。",
+        "日銀は金利を、31年ぶりの高さとなる1.25%まで上げましたが、アメリカの金利はそれよりずっと高く、お金は利息の多いドルへ流れていきます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "1つ目は、金利の差です。",
+        "日銀は金利を、31年ぶりの高さとなるいってんにごパーセントまで上げましたが、アメリカの金利はそれよりずっと高く、お金は利息の多いドルへ流れていきます。"
+      ],
+      "cut": "slide",
+      "why": "Thống đốc Ueda, trụ sở Ngân hàng Nhật, rồi trụ sở Fed của Mỹ khi nói lãi suất Mỹ cao hơn.",
+      "era": "理由 1",
+      "quotes": [],
+      "speaker": "",
+      "points": [
+        "日銀の政策金利 1.25%",
+        "約31年ぶりの高さ",
+        "米国はさらに高金利"
+      ],
+      "image_url": "https://www.reuters.com/jp/economy/7HARRKKDWFLSZB4LSCCITXCRNY-2026-09-18/",
+      "image_urls": [
+        "https://www.reuters.com/jp/economy/7HARRKKDWFLSZB4LSCCITXCRNY-2026-09-18/",
+        "https://www.boj.or.jp/about/services/kengaku.htm",
+        "https://www.47news.jp/15017828.html"
+      ]
+    },
+    {
+      "label": "エネルギー",
+      "headline": "2つ目\nエネルギー",
+      "lines": [
+        "2つ目は、エネルギーです。",
+        "日本は石油やガスのほとんどを輸入に頼っていて、中東の戦争で原油が高くなるほど、払うドルが増えていきます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "zoom",
+      "why": "Tàu chở dầu cập bến Nhật, tàu chở khí LNG, rồi bảng giá xăng.",
+      "era": "理由 2",
+      "quotes": [],
+      "speaker": "",
+      "points": [
+        "原油の中東依存 9割超",
+        "支払いはドル"
+      ],
+      "image_url": "https://www.sankei.com/article/20260403-CIHZSZ2FEVNFFPXT4TJD2HQW6M/",
+      "image_urls": [
+        "https://www.sankei.com/article/20260403-CIHZSZ2FEVNFFPXT4TJD2HQW6M/",
+        "https://www.reuters.com/jp/markets/commodities/GE3L4UXWL5MARHBNKEBQOH7ZAA-2024-08-02/",
+        "https://www.sankei.com/article/20260318-43H2K6LNP5OSXKABPQTFSWLOHQ/"
+      ]
+    },
+    {
+      "label": "デジタル",
+      "headline": "3つ目\nデジタル赤字",
+      "lines": [
+        "3つ目は、デジタル赤字です。",
+        "動画、クラウド、スマホのアプリ、ネットの広告。",
+        "日本が海外のIT企業に払うお金は、受け取る分より、年間6兆円以上も多いのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "slide",
+      "why": "Hành khách tàu điện đều cầm điện thoại, tủ máy chủ, rồi những cọc tiền yên.",
+      "era": "理由 3",
+      "quotes": [],
+      "speaker": "",
+      "points": [
+        "動画・クラウド・広告",
+        "赤字 年6兆円超"
+      ],
+      "image_url": "https://architectingstories.com/en/fieldnotes/post-4/",
+      "image_urls": [
+        "https://architectingstories.com/en/fieldnotes/post-4/",
+        "https://cloud.sakura.ad.jp/column/datacenter/",
+        "https://www.fuku-chan.info/column/kottou-kaitori/88163/"
+      ]
+    },
+    {
+      "label": "NISA",
+      "headline": "最後は\n私たち自身",
+      "lines": [
+        "そして最後は、私たち自身です。",
+        "新NISAが始まった2024年、投資信託を通じて海外へ向かったお金は、11兆円を超えました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そして最後は、私たち自身です。",
+        "新ニーサが始まった2024年、投資信託を通じて海外へ向かったお金は、11兆円を超えました。"
+      ],
+      "cut": "zoom",
+      "why": "Người dân chụp bảng chứng khoán, rồi màn hình app quỹ đầu tư.",
+      "era": "理由 4",
+      "quotes": [],
+      "speaker": "",
+      "points": [
+        "新NISA 2024年開始",
+        "投信で海外へ 11兆円超"
+      ],
+      "image_url": "https://www.reuters.com/jp/markets/japan/NNG52BZVSRJKLCDYRVTGNJU2YQ-2026-11-20/",
+      "image_urls": [
+        "https://www.reuters.com/jp/markets/japan/NNG52BZVSRJKLCDYRVTGNJU2YQ-2026-11-20/",
+        "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_fund&cat1=fund&cat2=none&dir=info&file=fund_info_tumitateapp.html"
+      ]
+    },
+    {
+      "label": "結び",
+      "headline": "円安は\nレジの値段",
+      "lines": [
+        "円が安くなると、輸入する食料や燃料が高くなります。",
+        "今年、値上げされた食品は、すでに2万品目を超えました。",
+        "円安は、ニュースの中の数字ではありません。",
+        "毎日のレジで、私たちが払っている値段そのものなのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Xe đẩy bên quầy thực phẩm, kệ hàng đầy bảng giá, rồi quầy tính tiền.",
+      "era": "2026年",
+      "quotes": [],
+      "speaker": "",
+      "points": [
+        "食品の値上げ 2万品目超",
+        "2年連続"
+      ],
+      "image_url": "https://diamond.jp/articles/-/342095",
+      "image_urls": [
+        "https://diamond.jp/articles/-/342095",
+        "https://nics-gp.co.jp/media/money/price-increase-2026-saving/",
+        "https://lasisa.net/post/46874"
+      ]
+    }
+  ]
+}
