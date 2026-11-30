@@ -171,6 +171,9 @@ royal family), 10 (sports news), 11 (society news) and 12 (health) are made in `
 - **A push that changes a story file runs that story again** (find or render, by its `stage`): a merge that brings
   old story files to `main` renders them all again (it happened on 30/11/2026 with the goods branch). Leave a story
   file as it is once its video is delivered.
+- **First thing in a new chat: `bash tools/setup_session.sh`** (add `listen` when the owner sends a source video,
+  `cut` for the crime channel's hook): the fonts, ffmpeg, the Python packages of the preview and the effects, the
+  reading dictionary and the display typeface in one go; each part answers ok or MISSING.
 - **The length**: `tools/readings.py`, aim at 63–64 s (common rule 23, calibrated on 30/11/2026).
 - **The files of a find folder, one by one** (never the whole `renders` branch, which holds every video):
   `tools/get_find.sh <story> <dir>` takes `index.json`, `status.json` and the sheets; `tools/get_find.sh <story> <dir>
