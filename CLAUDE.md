@@ -288,6 +288,7 @@ deleted (common rule 18).
 | 7B. Business empires (same channel as 7 since 30/11) | `[Tập đoàn]` (`doanh-nhan`), Claude's choice | not settled (`企業の物語` to start from) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 9. Goods rankings (đồ dùng) | `[Tin Nhật]` (`jnews`), as its videos so far | none on screen (`kami`) | 1.25, 0.05, 0.15 | a light, cheerful piece, 0.7 |
 | 10. Japan's mysteries, top 3 | `[Bí ẩn]` (`lich-su`), Claude's choice | none on screen (`nazo`) | 1.25, 0.05, 0.15 | a dark, quiet piece, 0.7 |
+| 11. Crimes that shook Japan | `[Vụ án]` (`vu-an`) | the bar 日本を震撼させた事件 (`jiken`) | 1.25, 0.05, 0.15 | a dark, quiet piano, 0.7 |
 | 8. Films and stories | not settled | not settled | not settled | not settled |
 
 - The speed 1.25 is one speed for every kind since 26/11/2026 (the history videos read at 1.08–1.15 before); `ts`
@@ -979,6 +980,77 @@ himself** from Claude's prompts (owner: "kênh bí ẩn kia tao sẽ trực ti�
   `"dip"` before a chapter card. `"fx": {"motion": true, "text": true}`.
 - The issue `[Bí ẩn] <Japanese title> — <Vietnamese idea>` with the label `lich-su` (`jnews-busy` while working,
   `jnews-done` after); its table in `DA-LAM.md` "Bí ẩn Nhật Bản top 3", made with the first video.
+
+### 11. Crimes that shook Japan (vụ án)
+A channel of its own since 30/11/2026, on one of the two accounts that were the 3D channels (owner: "làm 1 kênh vụ án
+nhật đc ko, series những vụ án chấn động nhật bản, làm từ những năm mà có hình ảnh rồi ấy"; then "làm án mạng ấy" and
+"làm series những tên sát nhân ấy"). The 14 videos of the old crime channel (`japan-crime-video-factory`, kênh 5,
+mid-November) drew no views ("14 video đó đều k có view"): their first lines named no case and gave no shock
+(「現場には、犯人の血、DNA、指紋が残されていた。」), they ran about two minutes in another voice, their pictures were
+small black-and-white prints on a dark desk. Their cases may be told again here.
+- **Must — the subject**: murders that shook Japan, from the years that have press photographs, told as a series of
+  killers: **a killer who was caught, tried and judged**, an adult (少年法: a killer under 20 is never named or shown).
+  An unsolved case is not this channel's (it has no face for the killer).
+- **Must — the script** (the owner's steps; the two trial scripts below were approved: "ổn"):
+  1. **The hook, the owner's own** (of 秋葉原: "chốt hook này"): the year, the killer's name, the act with its
+     numbers, the dead and the injured, then **the reason, told as chilling** (「そして、その理由はぞっとするもの
+     でした。掲示板で自分になりすました人たちに、仕返しをするためだけだったのです。」). For a case every Japanese
+     viewer remembers, the hook is the most chilling moment or a detail they do not know, never the news of the day
+     again (Claude's first hook for 秋葉原 retold the 2008 news and would be swiped by second 5–8).
+  2. **Only what belongs to the crime**: the act, the minutes, the weapon, the words the killer wrote or said, the
+     arrest, the trial, the sentence, what changed after. No profile of the killer (owner, of 「静岡の工場で働く
+     25歳の派遣社員」: "đừng viết những chi tiết k liên quan kiểu này").
+  3. **Told in order after the hook**, never saying again what the hook said; the end is the sentence (and the
+     execution), or the last turn of the trial.
+  4. **A line the owner writes is kept as written**: only a wrong year, name or figure is corrected, and said so (owner,
+     when Claude softened his 「trả đũa」 into the court's word 抗議: "sao m lại thay đổi rồi, m thấy câu của m hay hơn à").
+  5. **True and fair**: what the police, the courts and the press made public; a verdict as the court gave it; a
+     suspect not yet judged is not named; no rumour that accuses a named person (名誉毀損). The victims are never named
+     and their faces never shown; no blood, no bodies. What rests on one report goes in a ※ note of the caption.
+  6. 61–65 s, measured with `tools/readings.py`.
+- **Must — the pictures** (owner: "hình ảnh sẽ dùng hình thật của hung thủ, hiện trường, công an v..v"): real
+  photographs of the killer (the press photographs of the arrest, the trial), the scene, the police, the firefighters,
+  the court; never a victim's face.
+- **Must — the hook picture is the killer on the scene** (owner, of the first trial, which opened on the burning
+  studio alone: "hình hook có thể dùng hình hung thủ ko, hoặc là tách nền hung thủ ra rồi cho lên cùng với hiện
+  trường"): the killer cut out of a press photograph (rembg, model `isnet-general-use`; keep the largest part of the
+  mask, fade the cut edges) and laid over a photograph of the scene, his face in the upper half, a thin white edge and a
+  soft shadow round him; kept as `stories/media/<story>/hook-<name>.jpg` with its `.credit.txt` (both sources), asked
+  for by a `file:` search (one more push at stage `find` before the render), picked with `"depth": false`. Common
+  rule 15 ("not a collage") does not hold for this hook. The first trial's composite:
+  `stories/media/2026-11-30-thu-jiken-kyoani/hook-aoba-studio.jpg`.
+- **The frame: `"style": "jiken"`** (`news/render.py`; owner, of the trial #117: "kênh 13 khá ổn"; before: "mình sẽ có cái tiêu đề trên đầu video: những vụ án
+  chấn động nước nhật, ở dưới sẽ ghi tên vụ"): the `jidai` frame with a taller title bar of two rows, the series
+  `"kicker": "日本を震撼させた事件"` in white on a red band and the case (`"masthead"`, 「京アニ放火殺人事件」) in big
+  yellow type under it; pace 1.25 / 0.05 / 0.15, `"voice": 2.4`, a dark quiet piano at 0.7.
+- The issue `[Vụ án] <Japanese title> — <Vietnamese idea>` with the label `vu-an` (`jnews-busy` while working,
+  `jnews-done` after); its table in `DA-LAM.md` "Vụ án chấn động", made with the first video.
+- **The models** (approved on 30/11/2026: "ổn", "ok ổn"; not built yet but for the 10-second trial #117; their facts
+  were checked through press search results, read again before the build; `say` for the names: かとうともひろ,
+  あおばしんじ, 京アニ きょうアニ):
+  - **秋葉原通り魔事件** (63.3 s at 1.25, 13 sentences; the first three are the owner's hook):
+    2008年、加藤智大は、掲示板に「時間です」と書き込み、その23分後、秋葉原の人ごみにトラックで突っ込みました。7人が死に、
+    10人が重軽傷を負いました。そして、その理由はぞっとするものでした。掲示板で自分になりすました人たちに、仕返しをするため
+    だけだったのです。その7時間前、加藤はこう書き込んでいます。「車でつっこんで、車が使えなくなったらナイフを使います」
+    日曜日の昼、歩行者天国の交差点に突っ込んだ2トントラックは、5人をはね、3人が亡くなります。トラックを降りた加藤は、
+    刃渡り13センチのダガーナイフで、通行人や警察官を、次々に12人刺していきました。交番から駆けつけた警察官が、一人で
+    立ちはだかり、加藤は取り押さえられます。ここまで、わずか3分ほどでした。事件までの3週間あまりで、加藤の書き込みは、
+    3000回を超えていました。法廷で加藤は、事件をニュースで知らせれば、なりすましの嫌がらせがやむと思ったと語っています。
+    翌年、ダガーナイフは持つことが禁止され、秋葉原の歩行者天国は、2年7か月のあいだ止まりました。2015年に最高裁で死刑が
+    確定し、2022年7月26日、加藤智大の死刑が執行されました。
+  - **京アニ放火殺人事件** (62.6 s, 14 sentences):
+    2019年、青葉真司は、京都アニメーションのスタジオにガソリンをまいて火をつけ、36人を殺しました。32人が重軽傷を負いました。
+    理由は、自分の小説を、京アニに盗まれたという思い込みでした。その朝、青葉は、ガソリンスタンドで、携行缶2つに40リットルの
+    ガソリンを買っています。午前10時半すぎ、第1スタジオに入った青葉は、ガソリンをまき、火をつけました。炎と黒い煙は、
+    またたく間に、建物の中に広がります。亡くなった36人は、みな京アニで働く人たちで、戦後の殺人事件で最も多い犠牲者でした。
+    青葉自身も、全身の9割以上にやけどを負い、近くの路上で警察に確保されました。医師たちは手術を重ね、青葉の命を救います。
+    青葉は以前、京アニのコンテストに小説を応募し、落選していました。法廷で青葉は、そのアイデアを京アニにパクられたと、
+    言い続けます。京アニの社長は、「被告の思い込み」だと証言しました。応募は600作を超え、青葉の作品は、あらすじの段階で
+    落ちていたのです。2024年1月、死刑を言い渡された青葉は、自ら控訴を取り下げ、死刑が確定しました。
+    (※ notes: the 40 litres are the police's account in the press; 「戦後最多」 is the press's word; the defence asked
+    for the withdrawal of the appeal to be void, and the Osaka High Court held it valid in March 2026.)
+- **Next cases proposed** (not chosen by the owner): 地下鉄サリン事件, 市橋達也 (two years and seven months on the run),
+  福田和子 (caught 21 days before the time limit), 大久保清, 座間9人殺害事件 (executed 2025).
 
 ### 8. Films and stories — no video made yet
 - **The chat of this kind** (owner, 26/11/2026: "Ở chat này mình sẽ chỉ làm riêng nội dung về phim hoặc là chuyện.
