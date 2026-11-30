@@ -40,7 +40,8 @@
     "web:特振法 本田宗一郎 通産省 1961 => a Japanese man arguing with officials in the 1960s",
     "web:トヨペット クラウン 1960 => a 1960 Toyota Crown sedan",
     "web:通産省 旧庁舎 霞が関 昭和30年代 => an old government office building in Tokyo in the 1960s",
-    "file:stories/media/2026-11-30-honda-soichiro/honda-donaru.jpg"
+    "file:stories/media/2026-11-30-honda-soichiro/honda-donaru.jpg",
+    "file:stories/media/2026-11-30-honda-soichiro/mexico-1965-yusho.jpg"
   ],
   "scenes": [
     {
@@ -55,7 +56,7 @@
       ],
       "photo": [
         {"pick": "9-10", "move": "push-in", "focus": [0.5, 0.3]},
-        {"pick": "17-14", "move": "push-in", "focus": [0.55, 0.5]}
+        {"pick": "17-13", "move": "push-in", "focus": [0.5, 0.4]}
       ],
       "cut": "hard",
       "why": "Mở bằng chân dung Honda thời trẻ, rồi chiếc pít-tông với xéc-măng."
@@ -69,11 +70,11 @@
         "30歳を過ぎた宗一郎は、若い学生にまじって教室の椅子に座り、金属を一から学び直します。"
       ],
       "photo": [
-        {"pick": "5-1", "move": "pan-right", "focus": [0.5, 0.5]},
+        {"pick": "5-2", "move": "pan-right", "focus": [0.5, 0.5]},
         {"pick": "2-1", "move": "push-in", "focus": [0.4, 0.3]}
       ],
       "cut": "slide",
-      "why": "Trường cao đẳng kỹ thuật Hamamatsu, rồi Honda 34 tuổi nghiên cứu xéc-măng."
+      "why": "Trường cao đẳng kỹ thuật Hamamatsu (ảnh của thư viện thành phố), rồi Honda chừng 34 tuổi nghiên cứu xéc-măng."
     },
     {
       "label": "合格",
@@ -83,10 +84,10 @@
         "そして、トヨタの検査を通る部品を作り上げました。"
       ],
       "photo": [
-        {"pick": "2-7", "move": "push-in", "focus": [0.5, 0.3]}
+        {"pick": "17-6", "move": "push-in", "focus": [0.5, 0.5]}
       ],
       "cut": "fade",
-      "why": "Honda thời trẻ, thời làm xéc-măng cho Toyota."
+      "why": "Những chiếc xéc-măng: món hàng cuối cùng qua được kiểm tra của Toyota."
     },
     {
       "label": "地震",
@@ -168,7 +169,7 @@
       ],
       "photo": [
         {"pick": "14-6", "move": "push-in", "focus": [0.5, 0.5]},
-        {"pick": "14-8", "move": "push-in", "focus": [0.3, 0.4]}
+        {"pick": "22-1", "move": "push-in", "focus": [0.45, 0.4]}
       ],
       "cut": "zoom",
       "why": "RA272 chạy ở Mexico 1965, rồi đám đông vây quanh xe về nhất."
