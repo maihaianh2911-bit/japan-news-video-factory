@@ -151,12 +151,20 @@ here and pushed, or the next chat starts without it. This repo makes:
 | Famous people (2 channels) | A: stars, love and married life (block 2) · B: biographies, `ts` (block 6) | A running · B one video |
 | History and everyday life of old Japan (2) | A: battles and people (block 3) · B: **everyday life in the Edo period** | A running · B **the first trial made on 29/11/2026** (issue #109), the owner's verdict awaited |
 | Japanese business empires (2) | A: "the father of …" (block 7) · B: **the rise and fall of a company** | A running · B **rules set on 30/11/2026** (block 7B), no video yet |
-| The economy (2) | the **explainer channel** ("why …?", "how much …?"); the economy *news* channel is `tin-tuc/` of `japan-remix-video-factory` | **the first trial made on 29/11/2026** (issue #108); the owner saw it and asked for the next trial |
+| The economy (2) | the **explainer channel** ("why …?", "how much …?"); the economy *news* channel is `tin-tuc/` of `japan-remix-video-factory` | **dropped on 30/11/2026** (owner: "BỎ KÊNH NÀY", below); the economy news channel goes on |
 | Shōwa–Heisei nostalgia (2) | A: **top-3 lists**, the đồ dùng kind; B is the drawn videos of the remix repo | the đồ dùng kind is running; the nostalgia direction is new |
 
 - **The new kinds have no rules of their own yet** (common rule 4): the common rules, and a trial video the owner
   approves before the kind runs daily. What Claude proposed to the owner in the chat of 29/11/2026 (heard, not
   approved: where to start, not rules):
+  - **The economy explainer channel is dropped** (owner, 30/11/2026: "BỎ KÊNH NÀY, CHUYỂN KÊNH KHÁC"). After the
+    first video (#108) Claude wrote six trial scripts in the chat of 30/11/2026, every one turned down: the rice
+    price of 2024–2026 ("những chuyện thế này ko ai xem"); why wages stood still for 30 years, four drafts (the owner
+    kept only his own opening, 「なぜ日本の給料は、この30年間、ほとんど上がらなかったのでしょうか。」 with Toyota's
+    zero base-up of 2002, and of the rest: "đoạn sau tao đọc còn k muốn ở lại", "quá chán"); how big the pension fund
+    is (GPIF), two drafts ("VẪN Đ HAY, TỪ KỊCH BẢN ĐẾN HOOK … M K VIẾT ĐC"). Claude's reading: without a model video
+    that drew views it guessed, and wrote a news report or a lecture. No video of this kind is made unless the owner
+    brings it back, best with a model video. What follows is kept as the record of the first video:
   - *the economy explainer*: a question about money everyone feels (why the yen keeps falling, why wages have not
     risen in 30 years, how much a retirement costs), then 3–4 numbered reasons or a worked sum, then what it does to
     the viewer's own purse. Figures from official sources (日本銀行, 財務省, 総務省, 厚生労働省), each checked. The
