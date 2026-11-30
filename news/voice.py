@@ -2,6 +2,7 @@
 from dataclasses import dataclass
 from io import BytesIO
 import json
+import subprocess
 from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
@@ -176,6 +177,22 @@ def speaker_id(choice=""):
     return found
 
 
+SOURCE_LOUDNESS = -17   # LUFS: a line of the source's own sound stands as loud as the voice (about -16 before the mix)
+
+
+def source_sound(path, rate):
+    """The sound of a file of the repository (a clip the owner's source video gave: its hook, a line of its
+    dialogue), mono 16-bit at the voice's rate and brought to the voice's loudness, as raw frames. The ghost-story
+    channel (owner, 30/11/2026: "lấy giọng của họ luôn đc ko"): the line is heard in the source's own voice."""
+    file = Path(__file__).resolve().parent.parent / path
+    if not file.is_file():
+        raise FileNotFoundError(f"sound of a line not found: {path}")
+    return subprocess.run(["ffmpeg", "-v", "error", "-i", str(file), "-vn",
+                           "-af", f"loudnorm=I={SOURCE_LOUDNESS}:TP=-1.5:LRA=11,aresample={rate}",
+                           "-ac", "1", "-ar", str(rate), "-f", "s16le", "-"],
+                          check=True, capture_output=True).stdout
+
+
 def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, exact=False, speaker_choice=""):
     """The voice of every line, one after the other, with `line_pause` seconds of silence after each line (a quote
     also gets one before it and a longer one after it) and `scene_pause` more at the end of each scene.
@@ -207,21 +224,29 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
             for index, line in enumerate(beat.lines):
                 if index in beat.quotes and index:
                     silence(line_pause)
-                spoken = beat.say[index] if beat.say else line
-                query = json.loads(request("/audio_query", params={"text": spoken, "speaker": speaker}, data=b""))
-                query.update(speedScale=speed, prePhonemeLength=0.07, postPhonemeLength=0.12,
-                             pauseLengthScale=0.72, outputSamplingRate=rate, outputStereo=False)
-                wav = request("/synthesis", params={"speaker": speaker}, data=json.dumps(query).encode())
-                with wave.open(BytesIO(wav)) as segment:
-                    if (segment.getnchannels(), segment.getsampwidth(), segment.getframerate()) != (1, 2, rate):
-                        raise ValueError("Unexpected VOICEVOX audio format")
-                    duration = segment.getnframes() / rate
-                    output.writeframesraw(segment.readframes(segment.getnframes()))
                 chunks = caption_chunks(line)
-                try:   # the real moment of every character; any surprise in the answer: the estimate, as before
-                    times = spoken_times("".join(chunk.replace("\n", "") for chunk in chunks), query, duration)
-                except (AttributeError, KeyError, TypeError, ValueError):
+                sound = beat.sounds[index] if index < len(beat.sounds) else ""
+                if sound:   # the ghost-story channel: the source's own sound (a line of its dialogue, the hook)
+                    frames = source_sound(sound, rate)
+                    duration = len(frames) / 2 / rate
+                    output.writeframesraw(frames)
                     times = None
+                else:
+                    spoken = beat.say[index] if beat.say else line
+                    query = json.loads(request("/audio_query", params={"text": spoken, "speaker": speaker},
+                                               data=b""))
+                    query.update(speedScale=speed, prePhonemeLength=0.07, postPhonemeLength=0.12,
+                                 pauseLengthScale=0.72, outputSamplingRate=rate, outputStereo=False)
+                    wav = request("/synthesis", params={"speaker": speaker}, data=json.dumps(query).encode())
+                    with wave.open(BytesIO(wav)) as segment:
+                        if (segment.getnchannels(), segment.getsampwidth(), segment.getframerate()) != (1, 2, rate):
+                            raise ValueError("Unexpected VOICEVOX audio format")
+                        duration = segment.getnframes() / rate
+                        output.writeframesraw(segment.readframes(segment.getnframes()))
+                    try:   # the real moment of every character; any surprise in the answer: the estimate, as before
+                        times = spoken_times("".join(chunk.replace("\n", "") for chunk in chunks), query, duration)
+                    except (AttributeError, KeyError, TypeError, ValueError):
+                        times = None
                 captions += line_captions(chunks, position, duration, times, exact)
                 position += duration
                 silence(line_pause * (1.6 if index in beat.quotes else 1.0))

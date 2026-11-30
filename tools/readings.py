@@ -20,6 +20,7 @@ Common rules 22 and 23 (`CLAUDE.md`, owner 26/11/2026: check before the render, 
 """
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -54,6 +55,15 @@ def main(path):
         name = DEFAULT_VOICE   # the one voice: a "speaker" key is not read (news/voice.py, owner 27/11/2026)
         print(f"\n{number}. {scene.get('label', '')}")
         for line in scene.get("lines") or []:
+            if isinstance(line, dict) and line.get("sound"):   # the source's own sound: its real length
+                length = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of",
+                                               "csv=p=0", line["sound"]], capture_output=True, text=True,
+                                              check=True).stdout.strip())
+                seconds += length + line_pause
+                lines += 1
+                print(f"   {line['text']}")
+                print(f"   → (the source's own sound, {length:.1f} s: {line['sound']})")
+                continue
             text = spoken(line)
             reading = pyopenjtalk.g2p(text, kana=True)
             k, c = len(KANA.findall(reading)), len(PAUSES.findall(text.rstrip(LINE_END)))

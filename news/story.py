@@ -29,6 +29,7 @@ class Beat:
     quotes: tuple[int, ...] = ()   # indexes of the lines shown as a big quote over the picture
     speaker: str = ""           # the VOICEVOX voice of this scene when it differs from the story's ("speaker")
     points: tuple[str, ...] = ()   # "slide" frame: the numbered boxes (01, 02, 03) beside the picture
+    sounds: tuple[str, ...] = ()   # per line: a sound file of the repository heard instead of the voice ("" = voice)
 
 
 def japanese_date(release):

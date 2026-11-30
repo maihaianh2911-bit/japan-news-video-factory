@@ -25,7 +25,7 @@ STYLES = ("news", "paper", "story", "history", "full", "band", "slide", "album",
           "kami", "nazo", "jiken")
 SCENE_KEYS = {"label", "headline", "lines", "value", "evidence", "photo", "cut", "why", "era", "speaker", "points",
               "product"}
-LINE_KEYS = {"text", "say", "quote"}
+LINE_KEYS = {"text", "say", "quote", "sound"}
 QUOTE_MOST = 56   # characters of a quote line: 4 rows (owner, 21/11/2026: 3 rows, 42; 25/11/2026: "Cho phép kể hết ý chứ k ép xuống 3 dòng")
 PHOTO_KEYS = {"pick", "focus", "fit", "move", "tone", "depth", "start", "seconds", "enhance"}
 FX_KEYS = {"motion", "depth", "text", "face", "enhance"}
@@ -303,6 +303,14 @@ def validate(data, name=None):
                     problems += text_problem(line.get("say"), f'{at}: "say"', required=False)
                     if "quote" in line and not isinstance(line["quote"], bool):
                         problems.append(f'{at}: "quote" must be true or false, got {line["quote"]!r}')
+                    if "sound" in line:   # the ghost-story channel: a line heard in the source's own sound
+                        sound = line["sound"]
+                        if (not isinstance(sound, str) or not sound.startswith("stories/media/")
+                                or Path(sound).suffix.lower() not in (".mp4", ".m4a", ".wav", ".mp3")):
+                            problems.append(f'{at}: "sound" is a file of the repository under stories/media/ '
+                                            f'(.mp4, .m4a, .wav, .mp3), got {sound!r}')
+                        elif not (Path(__file__).resolve().parent.parent / sound).is_file():
+                            problems.append(f'{at}: "sound": no such file {sound}')
 
                 else:
                     problems += text_problem(line, at)
@@ -474,7 +482,9 @@ def load_story(path, pictures=None):
                           scene.get("cut", ""), scene.get("why", ""), scene.get("era", ""),
                           tuple(number for number, line in enumerate(scene["lines"])
                                 if isinstance(line, dict) and line.get("quote")), scene.get("speaker", ""),
-                          tuple(scene.get("points") or ())))
+                          tuple(scene.get("points") or ()),
+                          tuple(line.get("sound", "") if isinstance(line, dict) else "" for line in scene["lines"])
+                          if any(isinstance(line, dict) and line.get("sound") for line in scene["lines"]) else ()))
         if picks:
             if found is None:
                 raise StoryError(f"Scene {index + 1} picks picture {picks[0]['pick']}, but no find folder with "
