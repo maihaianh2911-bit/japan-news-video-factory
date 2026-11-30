@@ -149,19 +149,35 @@ kind" and **its own block only** (common rule 4), and `DA-LAM.md` before a story
 channels is the first section of `docs/KENH-NHAT.md` in `maihaianh2911-bit/japan-video-factory`; channels 2 (British
 royal family), 10 (sports news), 11 (society news) and 12 (health) are made in `japan-remix-video-factory`.
 
-| # | Channel | Its rules | Frame | Issue title (label) | What the owner sends |
+| # | Channel | Its rules | Frame | Issue title = its label | What the owner sends |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Japanese imperial family | block 1 | `story`, `album`, `magazine` in turn | `[Tin Nhật]` (`jnews`) | a source video, or nothing (Claude proposes) |
-| 3 | Famous people A: a couple or a family round one moment | "2 and 6", block 2 | chosen for the video | `[Tin Nhật]` (`jnews`) | the same |
-| 4 | Famous people B: a whole life (`ts`) | "2 and 6", block 6 | `full` to start from | `[TS]` (`ts`) | the same |
-| 5 | History A: battles, "how was it done" | block 3 | `jidai` | `[Lịch sử]` (`lich-su`) | nothing (Claude proposes) |
-| 6 | History B: everyday life in Edo | block 3B | `full` | `[Đời sống Edo]` (`edo`) | nothing (Claude proposes) |
-| 7 | Business: one channel, two ways of writing | blocks 7 and 7B | `jidai` (7); 7B not settled (its first video is in `full`) | `[Doanh nhân]`, `[Tập đoàn]` (`doanh-nhan`) | a model video for 7B when there is one |
-| 8 | Japan's mysteries, top 3 | block 10 | `nazo` | `[Bí ẩn]` (`lich-su`) | **the AI pictures**, made from Claude's prompts |
-| 9 | Goods rankings (đồ dùng) | block 9 | `kami` | `[Tin Nhật]` (`jnews`) | **a model video for every video** |
-| 13 | Crimes that shook Japan | block 11 | `jiken` | `[Vụ án]` (`vu-an`) | nothing (Claude proposes the case) |
-| 14 | Japanese ghost stories | block 12 | `band` to start from | `[Kinh dị]` (`kinh-di`) | **the source video of every video** |
+| 1 | Japanese imperial family | block 1 | `story`, `album`, `magazine` in turn | `[1. Hoàng gia Nhật]` | a source video, or nothing (Claude proposes) |
+| 3 | Famous people A: a couple or a family round one moment | "2 and 6", block 2 | chosen for the video | `[3. Người nổi tiếng A]` | the same |
+| 4 | Famous people B: a whole life (`ts`) | "2 and 6", block 6 | `full` to start from | `[4. Người nổi tiếng B]` | the same |
+| 5 | History A: battles, "how was it done" | block 3 | `jidai` | `[5. Lịch sử A]` | nothing (Claude proposes) |
+| 6 | History B: everyday life in Edo | block 3B | `full` | `[6. Lịch sử B]` | nothing (Claude proposes) |
+| 7 | Business: one channel, two ways of writing | blocks 7 and 7B | `jidai` (7); 7B not settled (its first video is in `full`) | `[7. Doanh nghiệp]` (both ways of writing) | a model video for 7B when there is one |
+| 8 | Japan's mysteries, top 3 | block 10 | `nazo` | `[8. Bí ẩn Nhật Bản top 3]` | **the AI pictures**, made from Claude's prompts |
+| 9 | Goods rankings (đồ dùng) | block 9 | `kami` | `[9. Đồ dùng]` | **a model video for every video** |
+| 13 | Crimes that shook Japan | block 11 | `jiken` | `[13. Vụ án chấn động]` | nothing (Claude proposes the case) |
+| 14 | Japanese ghost stories | block 12 | `band` to start from | `[14. Truyện kinh dị]` | **the source video of every video** |
 
+- **Every video has one issue, opened with `tools/video_issue.py`, its title starting with the exact name of its
+  channel** (owner, 30/11/2026, looking at GitHub's "Created by me" list: "Làm cách nào để tất cả video mai làm đều đc đẩy
+  lên phần created by me, và phần tên kênh chính xác (cẩn thận nhầm)"). As soon as the owner approves the script, before
+  any story file is pushed: `python tools/video_issue.py <channel number> "<Japanese title>" "<the idea in Vietnamese>"`.
+  It writes the title `[<number>. <channel name>] <Japanese title> — <the idea in Vietnamese>` (the names of the table
+  above, as in `docs/KENH-NHAT.md`), puts the channel's label (the same words) and `jnews-busy` on it, prints its number
+  for the story's `"issue"`, and refuses a channel of the other repo or a GitHub account that is not the owner's (the
+  issue would not stand in "Created by me"). Never type a title by hand, never use an old one: **this wins over every
+  older issue title in this file** (`[Tin Nhật]`, `[TS]`, `[Lịch sử]`, `[Đời sống Edo]`, `[Doanh nhân]`, `[Tập đoàn]`,
+  `[Bí ẩn]`, `[Vụ án]`, `[Kinh dị]`) **and every older kind label** (`jnews`, `ts`, `lich-su`, `edo`, `doanh-nhan`,
+  `vu-an`, `kinh-di`): `[Tin Nhật]` stood for three channels (1, 3, 9) and `lich-su` for two (5, 8). The step labels
+  (`jnews-find`, `jnews-pick`, `jnews-render`, `jnews-check`, `jnews-done`, `jnews-failed`, `jnews-busy`) stay: the
+  workflow moves them by the story's `"issue"`, whatever the title. The workflow's opening step (labels and a comment
+  when an issue opens) runs only for `[Tin Nhật]`: nothing is lost, it only called a Claude task this repo does not have.
+  `python tools/video_issue.py --list` shows the 14 channels and the repo of each; `--check <issue> <channel>` says
+  whether an issue is one of that channel.
 - **Not channels** (made only when the owner asks): hidden rules (block 4), places (block 5), disasters, films
   (block 8). **Dropped**: the economy explainer (six trial scripts turned down, 30/11/2026).
 - **Nobody is called when a machine step ends**: this repo has no `CLAUDE_TASK_URL` / `CLAUDE_TASK_TOKEN` (the
@@ -334,19 +350,19 @@ deleted (common rule 18).
 
 | Kind | Issue title (label) | Seal (`kicker`) | `pace`: speed, line pause, scene pause | Music |
 | --- | --- | --- | --- | --- |
-| 1. Japanese imperial family | `[Tin Nhật]` (`jnews`) | `皇室の物語` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
-| 2. Stars | `[Tin Nhật]` (`jnews`) | `夫婦の物語`, `家族の物語`, `昭和のスター` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
-| 3. History | `[Lịch sử]` (`lich-su`) | `戦国の物語`, `江戸の物語` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
-| 3B. Everyday life in Edo | `[Đời sống Edo]` (`edo`) | `江戸の暮らし` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
-| 4. Hidden rules | `[Luật ngầm]` (`lich-su`) | `日本の掟` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
-| 5. Places | `[Địa danh]` (`lich-su`) | `あの場所の真実` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
-| 6. Biographies (`ts`) | `[TS]` (`ts`) | `人物伝` | 1.3, 0.05, 0.15 | gentle piano, 0.7 |
-| 7. Business people, politicians | `[Doanh nhân]` (`doanh-nhan`) | `創業者の物語` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
-| 7B. Business empires (same channel as 7 since 30/11) | `[Tập đoàn]` (`doanh-nhan`), Claude's choice | not settled (`企業の物語` to start from) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
-| 9. Goods rankings (đồ dùng) | `[Tin Nhật]` (`jnews`), as its videos so far | none on screen (`kami`) | 1.25, 0.05, 0.15 | a light, cheerful piece, 0.7 |
-| 10. Japan's mysteries, top 3 | `[Bí ẩn]` (`lich-su`), Claude's choice | none on screen (`nazo`) | 1.25, 0.05, 0.15 | a dark, quiet piece, 0.7 |
-| 11. Crimes that shook Japan | `[Vụ án]` (`vu-an`) | the bar 日本を震撼させた事件 (`jiken`) | 1.25, 0.05, 0.15 | a dark, quiet piano, 0.7 |
-| 12. Ghost stories | `[Kinh dị]` (`kinh-di`), Claude's choice | `日本の怪談` to start from | 1.25, 0.05, 0.15 | a dark, quiet piece, 0.7, lowered under the clips |
+| 1. Japanese imperial family | `[1. Hoàng gia Nhật]` | `皇室の物語` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
+| 2. Stars | `[3. Người nổi tiếng A]` | `夫婦の物語`, `家族の物語`, `昭和のスター` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
+| 3. History | `[5. Lịch sử A]` | `戦国の物語`, `江戸の物語` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 3B. Everyday life in Edo | `[6. Lịch sử B]` | `江戸の暮らし` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 4. Hidden rules | not a channel: asked of the owner | `日本の掟` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 5. Places | not a channel: asked of the owner | `あの場所の真実` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 6. Biographies (`ts`) | `[4. Người nổi tiếng B]` | `人物伝` | 1.3, 0.05, 0.15 | gentle piano, 0.7 |
+| 7. Business people, politicians | `[7. Doanh nghiệp]` | `創業者の物語` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 7B. Business empires (same channel as 7 since 30/11) | `[7. Doanh nghiệp]` | not settled (`企業の物語` to start from) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 9. Goods rankings (đồ dùng) | `[9. Đồ dùng]` | none on screen (`kami`) | 1.25, 0.05, 0.15 | a light, cheerful piece, 0.7 |
+| 10. Japan's mysteries, top 3 | `[8. Bí ẩn Nhật Bản top 3]` | none on screen (`nazo`) | 1.25, 0.05, 0.15 | a dark, quiet piece, 0.7 |
+| 11. Crimes that shook Japan | `[13. Vụ án chấn động]` | the bar 日本を震撼させた事件 (`jiken`) | 1.25, 0.05, 0.15 | a dark, quiet piano, 0.7 |
+| 12. Ghost stories | `[14. Truyện kinh dị]` | `日本の怪談` to start from | 1.25, 0.05, 0.15 | a dark, quiet piece, 0.7, lowered under the clips |
 | 8. Films and stories | not settled | not settled | not settled | not settled |
 
 - The speed 1.25 is one speed for every kind since 26/11/2026 (the history videos read at 1.08–1.15 before); `ts`
@@ -359,10 +375,12 @@ deleted (common rule 18).
 - **The gentle piano** (owner, 21/11/2026: "nhạc nền rít quá, cho nhẹ thôi"): `music:Gymnopédie Satie piano`,
   `music:Chopin Nocturne piano`, `music:Debussy Clair de lune piano` at `"volume": 0.7`; no shakuhachi or other
   shrill solo instrument.
-- **The issues**: `[Tin Nhật]` issues (label `jnews`) are moved by the workflow and the Claude task
-  (`AGENT_JNEWS.md`). The other titles are not: Claude in the chat opens the issue `[<kind>] <Japanese title> —
-  <Vietnamese idea>` with the kind's label, comments the links, and sets `jnews-busy` while working, `jnews-done`
-  after.
+- **The issues** (since 30/11/2026, "The 14 channels after 30/11/2026"): Claude in the chat opens the issue with
+  `python tools/video_issue.py <channel number> "<Japanese title>" "<Vietnamese idea>"` (the title and the label are the
+  channel's exact name, the number of the channel list, not of the blocks here), comments the links, keeps `jnews-busy`
+  while working and ends on `jnews-done`. The kind numbers of this table are not the channel numbers: kind 2 is
+  channel 3, kind 6 channel 4, kind 3 channel 5, kind 3B channel 6, kind 10 channel 8, kind 11 channel 13, kind 12
+  channel 14.
 
 ### 1. The Japanese imperial family
 - **Must — the subject**: the Japanese imperial family only (owner, 25/11/2026: "Chat này vẫn chỉ làm hoàng gia
@@ -535,7 +553,7 @@ ng nhật, m đọc hook m có hiểu ko, m có ở lại k hay lướt đi". Th
     3 s); 青山龍星 and the gentle piano (`Chopin Nocturne`), made before the flute and もち子さん.
   Settle what draws views with the week's numbers (views, viewed vs swiped away, average % viewed) of the three
   videos with views and 3–4 others.
-- Its issues carry `[Tin Nhật]` like kind 1 (the workflow knows that title only); the seal tells the two apart.
+- Its issues: `python tools/video_issue.py 3 …` (title `[3. Người nổi tiếng A] …`), never kind 1's `[1. Hoàng gia Nhật]`.
 
 ### 3. History
 This kind is **branch A of the history topic**: battles and the people in them. Branch B, everyday life in the Edo
@@ -695,8 +713,8 @@ of the record.
   middle, about 0.62–0.74 of the height).
 - **The frame and the settings**: `full`, so that the two history channels differ clearly (branch A is `jidai`);
   `"kicker": "江戸の暮らし"`, each scene's `era` the time or the place; pace 1.25 / 0.05 / 0.15, `"voice": 2.4`, the
-  gentle piano at 0.7; the issue `[Đời sống Edo] <Japanese title> — <Vietnamese idea>` with the label `edo`
-  (`jnews-busy` while working, `jnews-done` after).
+  gentle piano at 0.7; the issue opened with `python tools/video_issue.py 6 …` (title `[6. Lịch sử B] <Japanese title> —
+  <Vietnamese idea>`, `jnews-busy` while working, `jnews-done` after).
 - **The model** (the trial script approved on 30/11/2026, 63.9 s at 1.25, 13 sentences; not built yet, its story is
   free to be made; `say`: お米 おこめ, 米の値段 こめのねだん, ビタミンB1 ビタミンビーワン):
   白いご飯を一日五合も食べた江戸の人々は、「江戸わずらい」という病に苦しみました。元禄のころから、江戸では、ぬかを
@@ -883,8 +901,8 @@ ko quá 10%, thường lướt đi ngay"; a Walkman trial was turned down, "ko h
     <sheet2>:present,surprised`, look at `sheet.jpg`, then a short trial for the owner before the first video.
   - **How the first video was made** (`2026-11-26-panasonic-konosuke`, issue #85; the owner approved the script
     with "Chốt, cho đẩy" and sent sheet 1 of the character; these are Claude's choices where the owner set nothing,
-    kept until the owner says otherwise): issue `[Doanh nhân] <Japanese title> — <Vietnamese idea>` with the label
-    `doanh-nhan` (not `jnews`; `jnews-busy` while working, `jnews-done` after, as the `lich-su` kinds); `"style":
+    kept until the owner says otherwise): issue then `[Doanh nhân] …` with the label
+    `doanh-nhan` (since 30/11/2026 `python tools/video_issue.py 7 …`, title `[7. Doanh nghiệp] …`); `"style":
     "band"`, `"host": {"name": "shiba", …}`, `"kicker": "創業者の物語"`, `"masthead": "<ブランド>の生みの親"` (the
     check now allows 12 characters: over 9 the title is drawn smaller, 11 characters still stand at about 85 px);
     the default voice 青山龍星 at `"pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}`, `"voice": 2.4`,
@@ -947,8 +965,8 @@ at the end, which block 7 forbids, are part of this kind's model.
   cặc luôn t thề". Without a model, Claude writes in the same order.
 - **Must — 61–65 s**, measured with `tools/readings.py` before a number is given.
 - **Not settled yet**: the frame (it must differ clearly from branch A's `jidai`; the plan proposed `slide`; chosen
-  on the first video and judged by the owner), the seal, the issue title (`[Tập đoàn] <Japanese title> — <Vietnamese
-  idea>` with the label `doanh-nhan`, `jnews-busy` while working, `jnews-done` after, is Claude's choice).
+  on the first video and judged by the owner), the seal. The issue: `python tools/video_issue.py 7 …` (title `[7. Doanh
+  nghiệp] <Japanese title> — <Vietnamese idea>`, the same channel as block 7), `jnews-busy` while working, `jnews-done` after.
 - **The model** (the trial script approved on 30/11/2026, 64.7 s at 1.25, 15 sentences; not built yet, its story is
   free to be made; for the ※ notes: the car work began in 1933 in a corner of 豊田自動織機製作所; 「欧米を震え上がらせる」
   and 「壊れない車」 are the telling, not a record; カイゼン and ジャスト・イン・タイム are Toyota's own words):
@@ -995,8 +1013,8 @@ dựng"): 「正直高いけどクソ買うべき3coinsの神商品8選（1〜4�
     stacked in big yellow-to-orange letters over the shop's front; no credits on screen (`credits.txt`);
   - `"fx": {"motion": true, "text": true}` (no depth on clips, no display face); `"cut": "hard"` between items.
   - The `goods` frame (the product's card on a light page, 21/11/2026) stays in the engine for the videos made in it.
-- The issues keep the title `[Tin Nhật]` (label `jnews`) of this kind's videos so far; its table in `DA-LAM.md` is
-  "Đồ dùng".
+- The issue: `python tools/video_issue.py 9 …` (title `[9. Đồ dùng] …`; its videos before 30/11/2026 carried
+  `[Tin Nhật]`); its table in `DA-LAM.md` is "Đồ dùng".
 
 ### 10. Japan's mysteries, top 3 (bí ẩn)
 This kind **takes the place of the economy explainer channel** (owner, 30/11/2026: "THAY CHO KÊNH KINH TẾ VỪA BỎ"). The
@@ -1036,8 +1054,8 @@ himself** from Claude's prompts (owner: "kênh bí ẩn kia tao sẽ trực ti�
   short `headline` above it, in gold over the picture; the hook (the first scene's quote line) in big white letters with
   its keywords in red. Slow moves on every picture (`push-in`, `pull-back`, `pan-…`), `"cut": "fade"` within a secret,
   `"dip"` before a chapter card. `"fx": {"motion": true, "text": true}`.
-- The issue `[Bí ẩn] <Japanese title> — <Vietnamese idea>` with the label `lich-su` (`jnews-busy` while working,
-  `jnews-done` after); its table in `DA-LAM.md` "Bí ẩn Nhật Bản top 3", made with the first video.
+- The issue: `python tools/video_issue.py 8 …` (title `[8. Bí ẩn Nhật Bản top 3] <Japanese title> — <Vietnamese
+  idea>`; `jnews-busy` while working, `jnews-done` after); its table in `DA-LAM.md` "Bí ẩn Nhật Bản top 3", made with the first video.
 
 ### 11. Crimes that shook Japan (vụ án)
 A channel of its own since 30/11/2026, on one of the two accounts that were the 3D channels (owner: "làm 1 kênh vụ án
@@ -1081,8 +1099,8 @@ small black-and-white prints on a dark desk. Their cases may be told again here.
   chấn động nước nhật, ở dưới sẽ ghi tên vụ"): the `jidai` frame with a taller title bar of two rows, the series
   `"kicker": "日本を震撼させた事件"` in white on a red band and the case (`"masthead"`, 「京アニ放火殺人事件」) in big
   yellow type under it; pace 1.25 / 0.05 / 0.15, `"voice": 2.4`, a dark quiet piano at 0.7.
-- The issue `[Vụ án] <Japanese title> — <Vietnamese idea>` with the label `vu-an` (`jnews-busy` while working,
-  `jnews-done` after); its table in `DA-LAM.md` "Vụ án chấn động", made with the first video.
+- The issue: `python tools/video_issue.py 13 …` (title `[13. Vụ án chấn động] <Japanese title> — <Vietnamese
+  idea>`; `jnews-busy` while working, `jnews-done` after); its table in `DA-LAM.md` "Vụ án chấn động", made with the first video.
 - **The models** (approved on 30/11/2026: "ổn", "ok ổn"; not built yet but for the 10-second trial #117; their facts
   were checked through press search results, read again before the build; `say` for the names: かとうともひろ,
   あおばしんじ, 京アニ きょうアニ):
@@ -1154,8 +1172,8 @@ trial script below: "ổn, đẩy cách edit video và kịch bản lên kênh 1
   The preview warns that the first picture is small and soft (a film frame of 1276×720): accepted for this kind.
 - **To start from (not settled)**: the `band` frame (the film's horizontal shots shown whole in the band over their own
   blurred copy), `"masthead"` the name of the story (八尺様), `"kicker": "日本の怪談"`; pace 1.25 / 0.05 / 0.15,
-  `"voice": 2.4`, a dark quiet piece at 0.7 (lowered under the clips). The issue `[Kinh dị] <Japanese title> —
-  <Vietnamese idea>` with the label `kinh-di` (`jnews-busy` while working, `jnews-done` after); its table in
+  `"voice": 2.4`, a dark quiet piece at 0.7 (lowered under the clips). The issue: `python tools/video_issue.py 14 …`
+  (title `[14. Truyện kinh dị] <Japanese title> — <Vietnamese idea>`; `jnews-busy` while working, `jnews-done` after); its table in
   `DA-LAM.md` "Truyện kinh dị", made with the first video.
 - **The model** (approved on 30/11/2026: "ổn"; only its first 20 seconds are built, the trial #118; the film file stays
   in the owner's hands: send it again in the channel's chat). The clips of the 八尺様 film (850×480, 13 min 25 s), times in the film:
@@ -1390,7 +1408,8 @@ rewritten until 19/11/2026: it may now be improved, common rule 7).
 
 This repo makes vertical Japanese news shorts (1080×1920): news frame, VOICEVOX voice 青山龍星, captions timed to
 the voice. The daily schedule is off (owner, 12/11/2026). Since 13/11/2026 it works like the owner's other channels:
-one issue `[Tin Nhật] …` = one video, opened by the owner from the issue form or by you from a chat. The machine
+one issue = one video (since 30/11/2026 opened by you in a chat with `tools/video_issue.py`, its title the exact
+channel name: "The 14 channels after 30/11/2026"; `[Tin Nhật] …` before). The machine
 steps run in `.github/workflows/news-video.yml` (results on the `renders` branch); Claude's steps at each label are
 in `AGENT_JNEWS.md`. Unattended, the owner's Claude task "japan-video-factory" does them when GitHub calls it
 (it also checks `jnews-*` issues, see `maihaianh2911-bit/japan-video-factory` → `AGENT_NIGHTLY.md`), or this
@@ -1404,12 +1423,10 @@ adds a line such as "Phiếu tin Nhật số 2: ảnh đã tìm xong, chờ ch�
 (🤖, Vietnamese).
 
 ## When the owner pastes a script in a chat
-1. Create one issue in this repo: title `[Tin Nhật] <Japanese headline> — <main idea in Vietnamese>`, body with
-   the sections of the issue form (`.github/ISSUE_TEMPLATE/tin-nhat.yml`): `### Kịch bản (bắt buộc)` = the script
-   exactly as pasted, `### Nguồn tin (không bắt buộc)`, `### Ngày của tin (không bắt buộc)`, `### Ghi chú (không
-   bắt buộc)` (`_No response_` when empty). No labels: the workflow adds them.
-2. Add `jnews-busy` to the issue right after creating it (the workflow wakes the Claude task at the same time; the
-   label keeps it off this issue), then do the steps of `AGENT_JNEWS.md` for that issue right away. Keep
+1. Open the issue with `python tools/video_issue.py <channel number> "<Japanese title>" "<the idea in Vietnamese>"
+   [--note "<the script as pasted, the owner's wishes>"]` (since 30/11/2026: the title starts with the exact channel
+   name, "The 14 channels after 30/11/2026"; before, `[Tin Nhật] …` from the issue form).
+2. The tool puts `jnews-busy` on it (keep it while you work), then do the steps of `AGENT_JNEWS.md` for that issue right away. Keep
    `jnews-busy` on while you work and wait in the chat: for an issue with a fresh `jnews-busy` (added less than
    2 hours ago) the workflow does not call the Claude task after a machine step and does not write "chưa gọi được
    Claude" on the issue. On a longer chat remove and add it again; remove it after the closing comment. While a
