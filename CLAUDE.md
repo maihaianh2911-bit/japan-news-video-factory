@@ -289,6 +289,7 @@ deleted (common rule 18).
 | 9. Goods rankings (đồ dùng) | `[Tin Nhật]` (`jnews`), as its videos so far | none on screen (`kami`) | 1.25, 0.05, 0.15 | a light, cheerful piece, 0.7 |
 | 10. Japan's mysteries, top 3 | `[Bí ẩn]` (`lich-su`), Claude's choice | none on screen (`nazo`) | 1.25, 0.05, 0.15 | a dark, quiet piece, 0.7 |
 | 11. Crimes that shook Japan | `[Vụ án]` (`vu-an`) | the bar 日本を震撼させた事件 (`jiken`) | 1.25, 0.05, 0.15 | a dark, quiet piano, 0.7 |
+| 12. Ghost stories | `[Kinh dị]` (`kinh-di`), Claude's choice | `日本の怪談` to start from | 1.25, 0.05, 0.15 | a dark, quiet piece, 0.7, lowered under the clips |
 | 8. Films and stories | not settled | not settled | not settled | not settled |
 
 - The speed 1.25 is one speed for every kind since 26/11/2026 (the history videos read at 1.08–1.15 before); `ts`
@@ -1051,6 +1052,66 @@ small black-and-white prints on a dark desk. Their cases may be told again here.
     for the withdrawal of the appeal to be void, and the Osaka High Court held it valid in March 2026.)
 - **Next cases proposed** (not chosen by the owner): 地下鉄サリン事件, 市橋達也 (two years and seven months on the run),
   福田和子 (caught 21 days before the time limit), 大久保清, 座間9人殺害事件 (executed 2025).
+
+### 12. Japanese ghost stories (kinh dị, 怪談・都市伝説)
+A channel of its own since 30/11/2026, on the second of the two accounts that were the 3D channels. The owner sent a
+13-minute Japanese short film of the internet ghost story 八尺様 (a girl, Yuko, at her grandparents' village; the
+tall woman who laughs 「ぽぽぽ」; the room with charms; the voice at the door at night; the flight by car; a last jump
+scare) and asked "video dạng này m dựng lại ( sử dụng 1 ít video của họ ) thành của mình đc k", then "lấy giọng của họ
+luôn đc ko", "đoạn hook chọn đoạn rợn ng của họ đc k, dưới 5s nhé, nếu trên 5s mới hết ý thì dùng tăng tốc", and of the
+trial script below: "ổn, đẩy cách edit video và kịch bản lên kênh 14, cả việc tao sẽ gửi video cho kênh 14 nữa".
+- **Must — the way of working: the owner sends the source video of every video** (a film, a drama, another channel's
+  ghost-story video; a file in the chat or a link). Claude writes down its words (`tools/listen.py`, windows 20/15
+  then 3/1 round the lines wanted; a window of silence or music comes back as 「ご視聴ありがとうございました」: ignore
+  it), lays out its shots (`ffmpeg … fps=1/20 … tile`, then 1 fps round the scenes wanted), finds its creepiest moment
+  and its strongest lines, and asks for the film's title and maker when the file carries none (for the credits).
+- **Must — the script, our own words** (rule change 1 of 19/11/2026: the source is retold, never read out):
+  1. **The hook is the source's creepiest moment with its own sound, under 5 seconds** (owner); when the idea needs
+     more, the clip is sped up to fit (picture and sound together). In 八尺様: the woman's face rising grinning out of
+     the dark with her laugh 「あはは」, the film's last shot.
+  2. Then the narrator (青山龍星) names the thing in one plain sentence (「身長は八尺、およそ2メートル40センチ。帽子を
+     かぶり、「ぽぽぽ」と笑う女。それが、八尺様です。」), says where the story comes from, and tells it in order.
+  3. **Four or five short lines of the source's own dialogue are set into the telling** where they carry the fear (a
+     warning, a rule, the false voice at the door, the cry in the flight), each 1.5–5 s, sped up if longer.
+  4. A legend is told as a legend: where it was first told (a 2ch thread, a village tale) is said in the narration
+     once, and the caption says in a ※ note that it is a story, not a true event, and names the source film. No
+     invented "true story" claims; no real person or real place blamed.
+  5. The end leaves the fear open (「この話を書き込んだ人が、そのあとどうなったのかは、誰も知りません。」).
+  6. 61–65 s in all, the clips included: the narration measured with `tools/readings.py`, the clips by their cut
+     lengths.
+- **Must — the pictures**: the source's clips (a few, short: the more of another channel's footage, the more TikTok
+  and YouTube count it as reused content, and the film's sound is easily recognised: the owner knows) and pictures of
+  our own search for the rest (a village, a hedge, a jizo at a crossroads, a lit window at night, the old forum page
+  redrawn); dark, no gore.
+- **The engine part that does not exist yet** (to be written and tried on the first video, the owner approves the
+  trial): a scene that is a clip of the source **with its sound** — `"clip": {"file": "stories/media/<story>/<name>.mp4",
+  "sound": true, "speed": 1.0}` and the clip's words as its one caption line — has no voice: the voice step leaves its
+  length in silence, the render plays the clip there with its sound and lowers the music under it; `"speed"` > 1
+  speeds picture and sound together (`setpts`, `atempo`). The hook is such a scene at 0 s. The clips are cut in the
+  session from the owner's file (`news/clips.py`, `-crf 20`, at most 1080 px high, with their sound) and pushed with
+  the story.
+- **To start from (not settled)**: the `band` frame (the film's horizontal shots shown whole in the band over their own
+  blurred copy), `"masthead"` the name of the story (八尺様), `"kicker": "日本の怪談"`; pace 1.25 / 0.05 / 0.15,
+  `"voice": 2.4`, a dark quiet piece at 0.7 (lowered under the clips). The issue `[Kinh dị] <Japanese title> —
+  <Vietnamese idea>` with the label `kinh-di` (`jnews-busy` while working, `jnews-done` after); its table in
+  `DA-LAM.md` "Truyện kinh dị", made with the first video.
+- **The model** (approved on 30/11/2026: "ổn"; not built yet; the film file stays in the owner's hands: send it again in
+  the channel's chat). The clips of the 八尺様 film (850×480, 13 min 25 s), times in the film:
+  hook about 13:17–13:22 (a breath 「ん」 in the dark, then the grinning face and the laugh 「あはは」); grandpa 5:33–5:39 「お前は八尺様に見入られちまったみたいだで」 (the
+  rest, 「連れていかれちまう、あの世へ」, follows to about 5:42: speed up to keep it); the priest from 6:21
+  「いいか、明日日が昇るまでこの部屋から一歩も出ちゃなんねえぞ」; the false voice 9:41–9:43 「大丈夫かえ？」; the car
+  11:06–11:10 「村出るぞ！八尺様はついてこれねえ！」. Narration 46.8 s by `tools/readings.py` (`say`: 八尺 はっしゃく,
+  八尺様 はっしゃくさま), the clips about 17 s:
+  [clip: the grin] 身長は八尺、およそ2メートル40センチ。帽子をかぶり、「ぽぽぽ」と笑う女。それが、八尺様です。2008年、
+  ネットの掲示板に、ひとつの怪談が書き込まれました。田舎の祖父母の家を訪ねた若者が、背の高い生け垣の上を、白い帽子が
+  動いていくのを見ます。聞こえてきたのは、「ぽぽぽ」という声でした。その話を聞いた祖父の顔が、こわばります。
+  [clip: grandpa] 八尺様に魅入られた者は、数日のうちに、とり殺されるといいます。その夜、若者は、お札を貼った部屋に、
+  朝までこもることになりました。[clip: the priest] 真夜中、戸の向こうから、聞き慣れた家族の声がします。[clip: 「大丈夫
+  かえ？」] けれど、それは家族ではありませんでした。家族は若者を車に乗せ、村の外へ急ぎます。[clip: the car] 八尺様は、
+  村の四方の境に立つ地蔵に封じられ、村の外へは出られないのです。この話を書き込んだ人が、そのあとどうなったのかは、
+  誰も知りません。
+  (The story: 2ch オカルト板, 「死ぬ程洒落にならない怖い話を集めてみない？196」, 26/8/2008, as the press and
+  Nicopedia retell it; its ending with a broken jizo, told in some retellings, was not found and is left out.)
 
 ### 8. Films and stories — no video made yet
 - **The chat of this kind** (owner, 26/11/2026: "Ở chat này mình sẽ chỉ làm riêng nội dung về phim hoặc là chuyện.
