@@ -54,6 +54,7 @@ class Release:
     masthead: str = ""           # "band" frame: the big title at the top of the video (the kicker stands above it)
     speaker: str = ""            # VOICEVOX voice "<name>" or "<name>/<style>" ("" = 青山龍星/ノーマル, voice.SPEAKER)
     host: object = None          # "band" frame: a narrator character at the foot ({"name": …, "poses": [...]}), or None
+    keywords: tuple = ()         # "nazo" frame: words printed in colour in the captions and the hook
 
 
 def compact(value):

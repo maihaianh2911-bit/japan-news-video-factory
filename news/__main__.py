@@ -9,7 +9,8 @@ import tempfile
 import wave
 
 from .custom import StoryError, load_story
-from .render import encode, stills, use_fx, use_host, use_speaker, use_style, use_voice, write_subtitles
+from .render import (encode, stills, use_fx, use_host, use_keywords, use_speaker, use_style, use_voice,
+                     write_subtitles)
 from .sources import JST, discover, get_release
 from .story import build_story
 from .visuals import find_photos
@@ -68,6 +69,7 @@ def main():
         except StoryError as error:
             raise SystemExit(f"error: {error}") from None
         use_style(release.style)
+        use_keywords(release.keywords)
         use_fx(release.fx)
         use_voice(release.voice)
         use_host(getattr(release, "host", None))

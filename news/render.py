@@ -8,7 +8,7 @@ import re
 import subprocess
 
 import budoux
-from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
+from PIL import Image, ImageChops, ImageColor, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 from .clips import WARN as CLIP_WARN, close_all as close_clips
 from . import faces
@@ -132,7 +132,29 @@ STYLES["goods"] = Style(family="Sans", background="#fafafa", text="#1c1c1e", mut
                         tag="#ff5c5c", tag_text="#ffffff", photo_bed="#fafafa", value="#ff5c5c", card="#ffffff",
                         card_ink="#1c1c1e", card_muted="#8a8a8e", rule="#d9d9de", caption_box="#ffd600",
                         caption_text="#1c1c1e", layout="goods")
+# "kami": the goods ranking in the look of the two shorts that drew views (owner, 30/11/2026: 「正直高いけどクソ買う
+# べき3coinsの神商品8選」 and 「再入荷してもスグ即消えるセリアの神商品8選」): the footage of the product in use fills the
+# frame; the rank big and yellow at the top; the product's name in a yellow box while it is said; white captions with a
+# black outline in the lower middle, all there at once; the hook stacked in big yellow-to-orange letters.
+STYLES["kami"] = Style(family="Sans", background="#000000", text="#ffffff", muted="#dddddd", accent="#ffe100",
+                       tag="#ffe100", tag_text="#111111", photo_bed="#000000", photo_tag="#000000", value="#ffe100",
+                       card="#111111", card_ink="#ffffff", card_muted="#bbbbbb", rule="#333333", caption_box="",
+                       caption_text="#ffffff", layout="kami")
+# "nazo": Japan's mysteries, top 3 (owner, 30/11/2026, from 「調べてはいけない日本の秘密3選」): dark cinematic pictures
+# filling the frame (every picture graded teal and orange, the corners darkened), white serif captions in the lower
+# middle with the story's keywords in orange, a dark chapter card 「― 一つ目 ―」 for each secret, a big gold figure
+# over the picture where a scene has a value, the hook in big white letters with its keywords in red.
+STYLES["nazo"] = Style(family="Serif", background="#07090b", text="#ffffff", muted="#cfc6b2", accent="#ffa035",
+                       tag="#ffa035", tag_text="#111111", photo_bed="#07090b", photo_tag="#07090b", value="#f3c66b",
+                       card="#07090b", card_ink="#ffffff", card_muted="#cfc6b2", rule="#3a3328", caption_box="",
+                       caption_text="#ffffff", layout="nazo")
 style = STYLES["news"]
+KEYWORDS = ()   # "nazo": the words printed in colour in the captions and the hook (the story's "keywords")
+
+
+def use_keywords(words):
+    global KEYWORDS
+    KEYWORDS = tuple(sorted({word for word in (words or ()) if word}, key=len, reverse=True))
 
 
 def use_style(name):
@@ -418,11 +440,17 @@ SLIDE_YELLOW = "#ffd21f"
 # shade on its foot, where the headline's foot stands, the middle of the captions under the picture, their size
 JIDAI_TOP, JIDAI_HEIGHT, JIDAI_SHADE = 290, 1180, 460
 JIDAI_HEAD_FOOT, JIDAI_CAPTION_CENTRE, JIDAI_CAPTION = 1428, 1600, 60
-JIDAI_QUOTE_FOOT = 1560   # the hook runs from the foot of the picture onto the black under it: it covers less of the face
+JIDAI_QUOTE_FOOT = 1560
+# "kami": the rank at the top, the name box, the middle of the captions; the yellow and orange of the letters
+KAMI_RANK_Y, KAMI_NAME_Y, KAMI_CAPTION_Y, KAMI_CAPTION = 110, 1330, 1430, 66
+KAMI_YELLOW, KAMI_ORANGE, KAMI_INK = "#ffe100", "#ff7a00", "#2b1200"
+# "nazo": the middle of the captions, their size, the colours of the keywords, the figure, the hook's keywords
+NAZO_CAPTION_Y, NAZO_CAPTION = 1290, 60
+NAZO_ORANGE, NAZO_GOLD, NAZO_RED = "#ffa035", "#f3c66b", "#e3262c"   # the hook runs from the foot of the picture onto the black under it: it covers less of the face
 BOXES = {"story": (STORY_TOP, STORY_HEIGHT), "ink": (INK_TOP, INK_HEIGHT), "full": (0, H),
          "band": (BAND_TOP, BAND_HEIGHT), "album": (ALBUM_TOP, ALBUM_HEIGHT), "magazine": (0, MAG_HEIGHT),
          "slide": (0, SLIDE_HEIGHT), "jidai": (JIDAI_TOP, JIDAI_HEIGHT),
-         "goods": (GOODS_CARD[1], round(GOODS_CARD[3] * W / GOODS_CARD[2]))}
+         "goods": (GOODS_CARD[1], round(GOODS_CARD[3] * W / GOODS_CARD[2])), "kami": (0, H), "nazo": (0, H)}
 ON_PICTURE = ("story", "ink", "full")   # frames whose headline and quote are printed on the picture
 
 
@@ -440,7 +468,7 @@ def page_area():
     """The part of the frame that turns like a page, goes dark in a dip (the rest stays)."""
     if style.layout == "band":   # the title at the top stays while the scene changes under it
         return (0, BAND_TOP - 90, W, H)
-    if style.layout in ("full", "magazine", "slide", "goods"):
+    if style.layout in ("full", "magazine", "slide", "goods", "kami", "nazo"):
         return (0, 0, W, H)
     if style.layout == "jidai":   # the title bar stays while the scene changes under it
         return (0, JIDAI_TOP, W, H)
@@ -453,7 +481,8 @@ def caption_centre():
     if HOST and style.layout == "band":
         return HOST_CAPTION_CENTRE
     return {"story": 1590, "ink": 1614, "full": 1560, "band": 1590, "album": 1652, "magazine": 1622,
-            "slide": 1392, "jidai": JIDAI_CAPTION_CENTRE, "goods": GOODS_CAPTION_Y}.get(style.layout, 1598)
+            "slide": 1392, "jidai": JIDAI_CAPTION_CENTRE, "goods": GOODS_CAPTION_Y, "kami": KAMI_CAPTION_Y,
+            "nazo": NAZO_CAPTION_Y}.get(style.layout, 1598)
 TEXT_IN, CAPTION_IN, PHOTO_FADE, TRANSITION = 0.45, 0.2, 0.5, 0.5   # seconds
 HOOK_SECONDS = 5.0   # the first picture of a video with "fx" stays at most this long (owner, 21/11/2026)
 MOTIONS = ("in", "right", "out", "left")   # one per picture, in turn
@@ -712,7 +741,7 @@ def face_warnings(photo, hook=False, seconds=5.0, height=PHOTO_HEIGHT):
     cut = any(not inside(box, window) for box in main for window in windows)
     kept = [box for box in main if all(inside(box, window) for window in windows)]
     under = bool(zone) and any(place(box, window) > 1 - zone for box in kept for window in windows)
-    if style.layout == "full":   # the text stands in the middle of the picture: the whole face stays above it
+    if style.layout in ("full", "kami", "nazo"):   # the text stands in the middle of the picture: the whole face stays above it
         under = any(place(box, window, 1.0) > FULL_LINE for box in kept for window in windows)
     low = hook and any(place(box, windows[0]) > 0.5 for box in kept)
     advice = 'another move, the whole picture ("fit": "contain") or another picture'
@@ -1050,6 +1079,119 @@ def full_layout(beat, release, has_photo, demo):
                 outlined(draw, W // 2, at, line, size, colour, bold=bold, stroke=7 if bold else 4)
         y += height + 22
     return image, layer, [part for part in parts if part]
+
+
+def kami_layout(beat, release, has_photo, demo):
+    """The "kami" frame: nothing over the footage but the rank at the top (the scene's label, when it names a rank:
+    「第1位：」), wiped in like a tag; a scene without a picture shows its headline big in the middle."""
+    image = Image.new("RGB", (W, H), style.background)
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    parts = []
+    rank = beat.label.strip()
+    if "位" in rank:
+        words, size = fit(rank, 1000, 132, 1, smallest=70)
+        parts.append(piece("tag", lambda d: d.text((W // 2, KAMI_RANK_Y), words, font=face_of("Sans", size, True),
+                                                   fill=KAMI_YELLOW, anchor="mt", stroke_width=11,
+                                                   stroke_fill="#000000")))
+    if not has_photo:
+        draw = ImageDraw.Draw(layer)
+        headline, size = fit(beat.headline, 940, 100, 3, smallest=56)
+        for row_index, row in enumerate(headline.splitlines()):
+            draw.text((W // 2, 760 + row_index * (size + 24)), row, font=face_of("Sans", size, True),
+                      fill="#ffffff", anchor="mt", stroke_width=9, stroke_fill="#000000")
+    return image, layer, [part for part in parts if part]
+
+
+@lru_cache(maxsize=1)
+def nazo_vignette():
+    """The dark corners and the darker foot of the "nazo" frame (the captions stand there)."""
+    small = Image.new("L", (108, 192), 0)
+    pixels = small.load()
+    for y in range(192):
+        for x in range(108):
+            r = math.hypot((x - 54) / 54, (y - 86) / 106)
+            level = 175 * clamp((r - 0.55) / 0.6, 0.0, 1.0) ** 1.6
+            level += 120 * clamp((y - 110) / 82, 0.0, 1.0) ** 1.4   # under the middle, for the captions
+            pixels[x, y] = round(clamp(level, 0, 225))
+    alpha = small.resize((W, H), Image.Resampling.BICUBIC).filter(ImageFilter.GaussianBlur(20))
+    shade = Image.new("RGBA", (W, H), (4, 6, 8, 255))
+    shade.putalpha(alpha)
+    return shade
+
+
+@lru_cache(maxsize=1)
+def nazo_tables():
+    """Teal shadows and warm highlights, a little darker and harder: the cinematic grade of every "nazo" picture."""
+    tables = []
+    for channel, push in ((0, 0.09), (1, 0.0), (2, -0.09)):
+        table = []
+        for level in range(256):
+            v = clamp((level / 255 - 0.5) * 1.12 + 0.46, 0.0, 1.0)
+            v = clamp(v + push * (v - 0.45) * 1.6 - (0.02 if channel == 1 else 0.0), 0.0, 1.0)
+            table.append(round(v * 255))
+        tables += table
+    return tables
+
+
+def nazo_grade(picture):
+    graded = picture.convert("RGB").point(nazo_tables())
+    graded = graded.convert("RGBA")
+    graded.alpha_composite(nazo_vignette())
+    return graded.convert("RGB")
+
+
+@lru_cache(maxsize=1)
+def nazo_card_page():
+    """The page of a chapter card: near black, a faint warm light in the middle."""
+    small = Image.new("RGB", (108, 192), "#07090b")
+    pixels = small.load()
+    for y in range(192):
+        for x in range(108):
+            glow = clamp(1 - math.hypot((x - 54) / 60, (y - 92) / 70), 0.0, 1.0) ** 2
+            pixels[x, y] = (round(7 + 38 * glow), round(9 + 26 * glow), round(11 + 14 * glow))
+    return small.resize((W, H), Image.Resampling.BICUBIC).filter(ImageFilter.GaussianBlur(8))
+
+
+def nazo_layout(beat, release, has_photo, demo):
+    """The "nazo" frame. A scene without a picture is a chapter card: its value (「一つ目」) big in gold between two
+    rules, its headline (the name of the secret) under it. A picture scene with a value shows the figure big in gold
+    over the picture, its headline small above it; otherwise nothing but the captions lies on the picture."""
+    parts = []
+    if not has_photo:
+        image = nazo_card_page().copy()
+        chapter = beat.value or beat.label
+
+        def head(d):
+            face = face_of("Serif", 124, True)
+            d.text((W // 2, 800), chapter, font=face, fill=NAZO_GOLD, anchor="mm")
+            half = face.getlength(chapter) / 2
+            for side in (-1, 1):
+                x = W // 2 + side * (half + 40)
+                d.rectangle((min(x, x + side * 110), 798, max(x, x + side * 110), 802), fill=NAZO_GOLD)
+
+        def name(d):
+            words, size = fit(beat.headline, 900, 58, 2, smallest=40)
+            for row_index, row in enumerate(words.splitlines()):
+                d.text((W // 2, 900 + row_index * (size + 18)), row, font=face_of("Serif", size, True),
+                       fill="#f1e8d4", anchor="mt")
+        parts.append(piece("row", head, 0))
+        if beat.headline:
+            parts.append(piece("row", name, 1))
+        return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), [part for part in parts if part]
+    image = Image.new("RGB", (W, H), style.background)
+    if beat.value:
+        value, value_size = fit(beat.value, 960, 170, 1, smallest=80)
+        order = 0
+        if beat.headline:
+            words, size = fit(beat.headline, 900, 52, 1, smallest=36)
+            parts.append(piece("row", lambda d: d.text((W // 2, 880), words, font=face_of("Serif", size, True),
+                                                       fill="#f1e8d4", anchor="mt", stroke_width=4,
+                                                       stroke_fill="#050505"), order))
+            order += 1
+        parts.append(piece("row", lambda d: d.text((W // 2, 950), value, font=face_of("Serif", value_size, True),
+                                                   fill=NAZO_GOLD, anchor="mt", stroke_width=5,
+                                                   stroke_fill="#050505"), order))
+    return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), [part for part in parts if part]
 
 
 def goods_font(size):
@@ -1580,6 +1722,10 @@ def layout(beat, release, has_photo, demo):
         return full_layout(beat, release, has_photo, demo)
     if style.layout == "goods":
         return goods_layout(beat, release, has_photo, demo)
+    if style.layout == "kami":
+        return kami_layout(beat, release, has_photo, demo)
+    if style.layout == "nazo":
+        return nazo_layout(beat, release, has_photo, demo)
     return (*plain_layout(beat, release, has_photo, demo), [])
 
 
@@ -1774,6 +1920,8 @@ class Scene:
                 frame.paste(slide_card(), (0, 0), slide_card())
                 frame.paste(slide_window(picture), (SLIDE_PX - 6, SLIDE_PY - 40))
                 self.draw_slide_extras(frame, moment)
+            elif style.layout == "nazo":   # the cinematic grade and the dark corners over every picture
+                frame.paste(nazo_grade(picture), (0, self.top))
             elif style.layout == "jidai":   # the picture under the title bar, its foot darkened for the headline
                 frame.paste(picture, (0, self.top))
                 frame.paste(jidai_shade(), (0, self.top + self.height - JIDAI_SHADE), jidai_shade())
@@ -1791,9 +1939,9 @@ class Scene:
         for kind, part, at, _ in self.parts:   # what never moves: the seal and the year of the "history" page
             if kind == "fixed":
                 frame.paste(part, at, part)
-        if QUOTE_ON and style.layout != "slide":   # a quote stands on the picture: the headline comes in after it
+        if QUOTE_ON and style.layout not in ("slide", "nazo"):   # a quote stands on the picture: the headline comes in after it
             self.quiet_until = moment
-            if style.layout in ("full", "band", "album", "magazine", "slide", "jidai"):   # the tag (the era) comes in all the same
+            if style.layout in ("full", "band", "album", "magazine", "slide", "jidai", "kami"):   # the tag (the era, the rank) comes in all the same
                 self.draw_parts(frame, age, only="tag")
         else:
             age = moment - max(self.start, getattr(self, "quiet_until", self.start))
@@ -1801,7 +1949,7 @@ class Scene:
             layer = faded(self.text, amount) if amount < 1 else self.text
             frame.paste(layer, (self.text_at[0], self.text_at[1] + round(36 * (1 - amount))), layer)
             self.draw_parts(frame, age)
-        if photo and style.layout not in ("full", "band", "album", "magazine", "slide", "jidai"):   # credits.txt only
+        if photo and style.layout not in ("full", "band", "album", "magazine", "slide", "jidai", "kami", "nazo"):   # credits.txt only
             draw = ImageDraw.Draw(frame)
             creator = photo.creator if len(photo.creator) <= 36 else photo.creator[:34] + "…"   # the full credit is in credits.txt
             credit = ("映像  " if photo.footage else "写真  ") + creator + (f" / {photo.license}" if photo.license else "")
@@ -2108,11 +2256,61 @@ def draw_goods_caption(image, caption, age=1.0):
     image.paste(bar, ((W - width) // 2, GOODS_CAPTION_Y - tall // 2), bar)
 
 
+def marked_spans(row):
+    """The row cut where the story's keywords stand: [(text, is_keyword)]."""
+    spans, rest = [], row
+    while rest:
+        hits = [(rest.find(word), word) for word in KEYWORDS if word in rest]
+        if not hits:
+            spans.append((rest, False))
+            break
+        at, word = min(hits, key=lambda hit: (hit[0], -len(hit[1])))
+        if at:
+            spans.append((rest[:at], False))
+        spans.append((word, True))
+        rest = rest[at + len(word):]
+    return spans
+
+
+def draw_marked_row(draw, y, row, face, fill, mark_fill, stroke, stroke_fill):
+    """One centred row with the keywords in `mark_fill` (the outline first, then the letters, so that the outline
+    of a coloured word never covers its neighbour)."""
+    x = W / 2 - face.getlength(row) / 2
+    spans, place = marked_spans(row), []
+    for words, keyword in spans:
+        place.append((x, words, keyword))
+        x += face.getlength(words)
+    for x, words, _ in place:
+        draw.text((x, y), words, font=face, fill=stroke_fill, anchor="lt", stroke_width=stroke, stroke_fill=stroke_fill)
+    for x, words, keyword in place:
+        draw.text((x, y), words, font=face, fill=mark_fill if keyword else fill, anchor="lt")
+
+
+def draw_plain_caption(image, caption, age=1.0):
+    """"kami" and "nazo": the whole caption is there at once (the shorts these frames follow print each line whole):
+    "kami" white with a heavy black outline, "nazo" white with a dark outline and its keywords in orange."""
+    rows = caption.splitlines()
+    if style.layout == "kami":
+        face, step, stroke, mark = face_of("Serif", KAMI_CAPTION, True), KAMI_CAPTION + 20, 7, "#ffffff"
+    else:
+        face, step, stroke, mark = face_of("Serif", NAZO_CAPTION, True), NAZO_CAPTION + 22, 5, NAZO_ORANGE
+    height = step * len(rows) + 20
+    layer = Image.new("RGBA", (W, height + 30), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    for index, row in enumerate(rows):
+        draw_marked_row(draw, 10 + step * index, row, face, "#ffffff", mark, stroke, "#050505")
+    amount = ease(age / 0.18) if age < 0.18 else 1.0
+    layer = faded(layer, amount) if amount < 1 else layer
+    image.paste(layer, (0, caption_centre() - height // 2), layer)
+
+
 def draw_captions(image, caption, age=1.0, span=None, marks=()):
     """`span`: how long the caption is spoken; with "fx": text it then darkens as it is read (`marks`: when the
     voice reaches which part of it, see voice.Caption)."""
     if style.layout == "goods":
         return draw_goods_caption(image, caption, age)
+    if style.layout in ("kami", "nazo"):
+        return draw_plain_caption(image, caption, age)
     if span and FX.get("text"):
         return draw_spoken_caption(image, caption, age, span, marks)
     face = face_of("Sans", JIDAI_CAPTION, True) if style.layout == "jidai" else font(CAPTION_SIZE)
@@ -2183,6 +2381,10 @@ def draw_quote(image, line, age, hook=False):
     amount = ease(age / QUOTE_IN) if age < QUOTE_IN else 1.0
     if amount <= 0:
         return
+    if style.layout == "kami":
+        return draw_kami_quote(image, line, age, hook)
+    if style.layout == "nazo":
+        return draw_nazo_quote(image, line, age, hook)
     # break where the captions break (after a comma, between phrases), each piece on its own line if it fits
     pieces = [row for chunk in caption_chunks(line) for row in chunk.splitlines()]
     # 4 rows at most (owner, 21/11/2026: 3 rows; 25/11/2026, after the three videos with the most views had hooks of
@@ -2231,6 +2433,79 @@ def draw_quote(image, line, age, hook=False):
                                    stroke_width=3, stroke_fill=(12, 8, 4))
         strip = faded(strip, shown) if shown < 1 else strip
         image.paste(strip, (0, y + 30 + index * (size + 22) + round(22 * (1 - shown))), strip)
+
+
+@lru_cache(maxsize=32)
+def kami_title_row(row, size):
+    """One row of the "kami" hook: yellow running into orange, a thick dark outline, a soft shadow."""
+    face = face_of("Sans", size, True)
+    width, tall, pad = round(face.getlength(row)) + 60, size + 70, 30
+    ink = Image.new("RGBA", (width, tall), (0, 0, 0, 0))
+    ImageDraw.Draw(ink).text((width // 2, pad), row, font=face, fill=KAMI_INK, anchor="mt", stroke_width=13,
+                             stroke_fill=KAMI_INK)
+    mask = Image.new("L", (width, tall), 0)
+    ImageDraw.Draw(mask).text((width // 2, pad), row, font=face, fill=255, anchor="mt")
+    top, bottom = ImageColor.getrgb(KAMI_YELLOW), ImageColor.getrgb(KAMI_ORANGE)
+    fill = Image.new("RGBA", (width, tall))
+    paint = ImageDraw.Draw(fill)
+    for y in range(tall):
+        share = clamp((y - pad - size * 0.15) / (size * 0.9), 0.0, 1.0)
+        paint.line((0, y, width, y), fill=tuple(round(a + (b - a) * share) for a, b in zip(top, bottom)) + (255,))
+    ink.paste(fill, (0, 0), mask)
+    shadow = Image.new("RGBA", (width, tall), (0, 0, 0, 0))
+    shadow.putalpha(ImageChops.offset(ink.getchannel("A"), 6, 8).filter(ImageFilter.GaussianBlur(6))
+                    .point(lambda level: round(level * 0.55)))
+    return Image.alpha_composite(shadow, ink)
+
+
+def draw_kami_quote(image, line, age, hook):
+    """"kami": the hook is the title stacked in big yellow-to-orange rows in the middle of the frame (every row there
+    from the first frame); any other quote line is the product's name in a yellow box that pops in while it is said."""
+    if hook:
+        words, size = fit(line, 980, 116, 7, smallest=64)
+        rows = words.splitlines()
+        step = size + 16
+        y = round(H * 0.44 - step * len(rows) / 2)
+        for index, row in enumerate(rows):
+            art = kami_title_row(row, size)
+            image.paste(art, ((W - art.width) // 2, y + index * step - 30), art)
+        return
+    words, size = fit(line, 860, 78, 2, smallest=48)
+    rows = words.splitlines()
+    face = face_of("Sans", size, True)
+    width = round(max(face.getlength(row) for row in rows)) + 90
+    height = (size + 18) * len(rows) + 46
+    box = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(box)
+    draw.rounded_rectangle((0, 0, width - 1, height - 1), radius=26, fill=KAMI_YELLOW)
+    for index, row in enumerate(rows):
+        draw.text((width // 2, 23 + index * (size + 18)), row, font=face, fill="#111111", anchor="mt")
+    grow = overshoot(age / 0.3) if age < 0.3 else 1.0
+    shown = (max(2, round(width * (0.88 + 0.12 * grow))), max(2, round(height * (0.88 + 0.12 * grow))))
+    if shown != box.size:
+        box = box.resize(shown, Image.Resampling.BICUBIC)
+    image.paste(box, ((W - shown[0]) // 2, KAMI_NAME_Y - shown[1] // 2), box)
+
+
+def draw_nazo_quote(image, line, age, hook):
+    """"nazo": the hook in big white serif rows in the middle of the frame, its keywords in red (every row there from
+    the first frame). Any other quote line draws nothing: it is the line of a chapter card, whose own text says it."""
+    if not hook:
+        return
+    words, size = fit(line, 1000, 112, 4, smallest=64)
+    rows = words.splitlines()
+    step = size + 26
+    y = round(H * 0.47 - step * len(rows) / 2)
+    face = face_of("Serif", size, True)
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    for index, row in enumerate(rows):
+        draw_marked_row(draw, y + index * step, row, face, "#ffffff", NAZO_RED, 8, "#050505")
+    soft = ImageChops.offset(layer.getchannel("A"), 0, 6).filter(ImageFilter.GaussianBlur(9))
+    shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    shadow.putalpha(soft.point(lambda level: round(level * 0.6)))
+    image.paste(shadow, (0, 0), shadow)
+    image.paste(layer, (0, 0), layer)
 
 
 def draw_full_quote(image, rows, size, block, age):

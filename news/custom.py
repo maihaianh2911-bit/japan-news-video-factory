@@ -20,8 +20,9 @@ from .story import Beat
 from .visuals import Footage, Photo
 
 STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "scenes", "issue", "style", "kicker",
-              "music", "pace", "fx", "voice", "masthead", "speaker", "host"}
-STYLES = ("news", "paper", "story", "history", "full", "band", "slide", "album", "magazine", "jidai", "goods")
+              "music", "pace", "fx", "voice", "masthead", "speaker", "host", "keywords"}
+STYLES = ("news", "paper", "story", "history", "full", "band", "slide", "album", "magazine", "jidai", "goods",
+          "kami", "nazo")
 SCENE_KEYS = {"label", "headline", "lines", "value", "evidence", "photo", "cut", "why", "era", "speaker", "points",
               "product"}
 LINE_KEYS = {"text", "say", "quote"}
@@ -202,6 +203,11 @@ def validate(data, name=None):
     problems += text_problem(data.get("source"), '"source"', required=False)
     problems += text_problem(data.get("source_url"), '"source_url"', required=False)
     problems += text_problem(data.get("kicker"), '"kicker"', required=False)
+    keywords = data.get("keywords")
+    if keywords is not None and (not isinstance(keywords, list) or not all(isinstance(word, str) and 0 < len(word) <= 16
+                                                                           for word in keywords)):
+        problems.append('"keywords": a list of short words (16 characters at most) printed in colour in the captions '
+                        'of the "nazo" frame')
     problems += text_problem(data.get("masthead"), '"masthead"', required=False)
     host = data.get("host")
     if host is not None:
@@ -454,7 +460,8 @@ def load_story(path, pictures=None):
                       data.get("source", ""), (), data.get("style", "news"), data.get("kicker", ""), music,
                       float(pace.get("speed", 0.96)), float(pace.get("line_pause", 0.0)),
                       float(pace.get("scene_pause", 0.0)), data.get("fx"), float(data.get("voice", 1.0)),
-                      data.get("masthead", ""), data.get("speaker", ""), data.get("host"))
+                      data.get("masthead", ""), data.get("speaker", ""), data.get("host"),
+                      tuple(data.get("keywords") or ()))
     report_without_picture(data)
     beats, photos = [], {}
     for index, scene in enumerate(data["scenes"]):

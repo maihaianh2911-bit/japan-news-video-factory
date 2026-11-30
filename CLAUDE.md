@@ -151,8 +151,8 @@ here and pushed, or the next chat starts without it. This repo makes:
 | Famous people (2 channels) | A: stars, love and married life (block 2) · B: biographies, `ts` (block 6) | A running · B one video |
 | History and everyday life of old Japan (2) | A: battles and people (block 3) · B: **everyday life in the Edo period** | A running · B **the first trial made on 29/11/2026** (issue #109), the owner's verdict awaited |
 | Japanese business empires (2) | A: "the father of …" (block 7) · B: **the rise and fall of a company** | A running · B **rules set on 30/11/2026** (block 7B), no video yet |
-| The economy (2) | the **explainer channel** ("why …?", "how much …?"); the economy *news* channel is `tin-tuc/` of `japan-remix-video-factory` | **dropped on 30/11/2026** (owner: "BỎ KÊNH NÀY", below); the economy news channel goes on |
-| Shōwa–Heisei nostalgia (2) | A: **top-3 lists**, the đồ dùng kind; B is the drawn videos of the remix repo | the đồ dùng kind is running; the nostalgia direction is new |
+| The economy (2) | the **explainer channel** ("why …?", "how much …?"); the economy *news* channel is `tin-tuc/` of `japan-remix-video-factory` | **dropped on 30/11/2026** (owner: "BỎ KÊNH NÀY", below); the economy news channel goes on. **Its place goes to the Japan's mysteries top 3 channel** (block 10) |
+| Shōwa–Heisei nostalgia (2) | A: **top-3 lists**, the đồ dùng kind; B is the drawn videos of the remix repo | **the đồ dùng kind goes on as rankings of goods** (block 9, 30/11/2026: the two shorts with views are 100-yen/300-yen shop rankings, not nostalgia) |
 
 - **The new kinds have no rules of their own yet** (common rule 4): the common rules, and a trial video the owner
   approves before the kind runs daily. What Claude proposed to the owner in the chat of 29/11/2026 (heard, not
@@ -286,6 +286,8 @@ deleted (common rule 18).
 | 6. Biographies (`ts`) | `[TS]` (`ts`) | `人物伝` | 1.3, 0.05, 0.15 | gentle piano, 0.7 |
 | 7. Business people, politicians | `[Doanh nhân]` (`doanh-nhan`) | `創業者の物語` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 7B. Business empires | `[Tập đoàn]` (`doanh-nhan`), Claude's choice | not settled (`企業の物語` to start from) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 9. Goods rankings (đồ dùng) | `[Tin Nhật]` (`jnews`), as its videos so far | none on screen (`kami`) | 1.25, 0.05, 0.15 | a light, cheerful piece, 0.7 |
+| 10. Japan's mysteries, top 3 | `[Bí ẩn]` (`lich-su`), Claude's choice | none on screen (`nazo`) | 1.25, 0.05, 0.15 | a dark, quiet piece, 0.7 |
 | 8. Films and stories | not settled | not settled | not settled | not settled |
 
 - The speed 1.25 is one speed for every kind since 26/11/2026 (the history videos read at 1.08–1.15 before); `ts`
@@ -889,6 +891,83 @@ at the end, which block 7 forbids, are part of this kind's model.
   世界のシェアを奪っていきました。織機工場の片隅から始まったトヨタの歩みは、厳しい教えを残しています。派手な発明で、
   先頭を走る必要はありません。容赦のない規律と、毎日1%の改善が、どんな巨人の強みも打ち砕くのです。
 
+### 9. Goods rankings (đồ dùng)
+This kind ranks goods anyone can buy, above all the "神商品" of the 100-yen and 300-yen shops (Daiso, Seria, 3COINS,
+Can★Do), and the other top-N lists it made (souvenirs, chains, local food). It runs in its own chat and **every video is
+made from a model video the owner sends** (owner, 30/11/2026: "video đồ dùng tao sẽ gửi video mẫu"; "2 kênh này k cần
+làm video mẫu, tao sẽ làm ở chat riêng của kênh"). Its writing and its editing were set on 30/11/2026 from the two
+shorts of the kind that drew views, sent by the owner ("ĐÂY LÀ 2 VIDEO CÓ VIEW"; then "oke ổn, xây dựng cách viết và cách
+dựng"): 「正直高いけどクソ買うべき3coinsの神商品8選（1〜4）」 and 「再入荷してもスグ即消えるセリアの神商品8選（1〜4）」, both
+62 s. (Claude's proposal of 29/11/2026 to turn this kind into Shōwa–Heisei nostalgia is dropped: the views are on goods.)
+- **Must — the writing** (as the two shorts are written):
+  1. **The first line is the title, read aloud**, nothing before it: a push to buy, the shop, 神商品, the count and the
+     part (「再入荷してもスグ即消える、セリアの神商品8選、1から4。」). Keep the model's own hook words; never invent a new
+     hook (owner, 24/11/2026: the new ones were turned down).
+  2. **Four items a video** (an 8選 in two parts, 1〜4 and 5〜8), about 15 s each, in the order of the model the owner
+     sends (the two shorts with views start at 第1位 and go down to 第4位).
+  3. **Each item**: the rank and the name, said once and shown in the yellow name box (a quote line: `{"text":
+     "解凍プレート", "say": "だいいちい、かいとうプレート", "quote": true}`), then **5–6 short lines, each one use or one
+     punchline** (「冷凍肉を乗せるだけで自然解凍できる」「水洗いして繰り返し使えるエコな神だ」「見た目以上の吸着力にきっと
+     驚くはず」), the voice reading exactly the caption. No long sentence, no bridge, no closing line: the video ends on the
+     last item's last line.
+  4. Only what is true of the product (its use as the model shows it, the shop's own name and price); a claim the model
+     makes that cannot be checked is left out.
+  5. 61–65 s, measured with `tools/readings.py` (the goods videos ran 62–66 s; common rule 3).
+- **Must — the editing: the `kami` frame** (`"style": "kami"`, `news/render.py`), the look of the two shorts:
+  - **the footage of the product in use fills the frame**: clips cut from the model video (`file:stories/media/<story>/
+    <name>.mp4`, `news/clips.py`; the model's burnt-in captions and marks cropped away, made sharper and more vivid, 2–3 s a
+    clip, `"move": "hold"`), with pictures found outside for the package and the shop (owner, 24/11/2026: "nhớ là phải tìm
+    cả ảnh bên ngoài, đừng dùng nguyên video gốc"): the more of another channel's footage a video carries, the more TikTok
+    and YouTube count it as reused content;
+  - the scene's `label` (`第1位：`) big and yellow at the top; a quote line in the yellow name box; the captions white
+    with a heavy black outline in the lower middle, each one whole at once; the hook (the first scene's quote line)
+    stacked in big yellow-to-orange letters over the shop's front; no credits on screen (`credits.txt`);
+  - `"fx": {"motion": true, "text": true}` (no depth on clips, no display face); `"cut": "hard"` between items.
+  - The `goods` frame (the product's card on a light page, 21/11/2026) stays in the engine for the videos made in it.
+- The issues keep the title `[Tin Nhật]` (label `jnews`) of this kind's videos so far; its table in `DA-LAM.md` is
+  "Đồ dùng".
+
+### 10. Japan's mysteries, top 3 (bí ẩn)
+This kind **takes the place of the economy explainer channel** (owner, 30/11/2026: "THAY CHO KÊNH KINH TẾ VỪA BỎ"). The
+model is a short the owner sent, 「調べてはいけない日本の秘密3選」 (161 s: 沖ノ島, 仁徳天皇陵, 八咫烏; owner: "ĐÂY LÀ DẠNG
+TOP 3 GÌ", then "oke ổn, xây dựng cách viết và cách dựng"). It runs in its own chat; **the owner makes its AI pictures
+himself** from Claude's prompts (owner: "kênh bí ẩn kia tao sẽ trực tiếp làm ảnh").
+- **Must — the writing** (as the model is written):
+  1. **The first line is the title**, nothing before it: a forbidden-to-know promise, Japan, 3選
+     (「調べてはいけない日本の秘密3選」, 「絶対に入ってはいけない日本の場所3選」).
+  2. **Three secrets, each opened by a chapter card**: its line 「一つ目、沖ノ島。」 is a quote line (the card says it).
+  3. **Each secret in four beats**: the taboo (nobody may land, dig, see); its strange rules, each a concrete act
+     (「島に入る前には、裸で海に入り、身を清めること」); then 「でも、実は…」 one startling true fact with one figure
+     (「およそ8万点にのぼる古代の宝物」); then an open question (「果たして、何を秘密にしようとしているのでしょうか？」).
+  4. **Short lines**, each one or two caption rows; the narrator's です/ます with the words of suspense (でも実は、ところが、
+     さらに、果たして…でしょうか). The words that carry each beat go in the story's `"keywords"` and print in orange.
+  5. **Real places, objects and records first**; a legend is named as one (「…という都市伝説があります」 states what is
+     told, it is not a hedge), and what is not confirmed is said in the caption's ※ note (common rule 10). Never a curse
+     or a danger told so that a viewer is put at risk; never a private person.
+  6. **The end**: the question to the viewer of the model (「皆さんは、どの秘密が一番気になりましたか？コメント欄で教えて
+     ください。」) or a last surprising detail.
+  7. **61–65 s** (common rule 3), measured: each secret then has about 18 s (the taboo, one rule, the fact, the question).
+     The model ran 161 s; a longer length needs the owner's word.
+- **Must — the pictures**: dark cinematic pictures, one every 2–3 s (about 20–25 a video): real photographs of the real
+  places where they help (the island, the shrine, the mound), AI pictures for what has no photograph (rituals, legends,
+  unnamed people), **made by the owner from Claude's prompts**, one prompt a picture, numbered, in English: the scene
+  (what, where, the era, the mood, the camera: a close-up, a wide view, from behind) and the same tail every time —
+  `vertical 9:16, cinematic photograph, dark and moody, teal and orange colour grade, volumetric light, mist, ultra
+  detailed, no text, no watermark`. Never an AI picture of a real person (common rule 14): people are unnamed figures (a
+  Shinto priest seen from behind, villagers, a hand). The owner sends the pictures in the chat: each is kept as
+  `stories/media/<story>/<nn>.jpg` with `<nn>.credit.txt` (`AI画像（ChatGPTで生成）`) and asked for by a `file:` search; the
+  caption carries 「※一部の画像はAIで生成したイメージです」.
+- **Must — the editing: the `nazo` frame** (`"style": "nazo"`, `news/render.py`): every picture fills the frame, graded
+  teal and orange by the engine with dark corners (so photographs and AI pictures look of one piece); captions white
+  serif with a dark outline in the lower middle, each whole at once, the `"keywords"` in orange; **a chapter card** is a
+  scene without a picture whose `value` is 「一つ目」 and `headline` the name (「沖ノ島」): dark page, the chapter big in
+  gold between two rules, the name under it; **a figure** is a picture scene with a `value` (「8万点」, 「1150年前」) and a
+  short `headline` above it, in gold over the picture; the hook (the first scene's quote line) in big white letters with
+  its keywords in red. Slow moves on every picture (`push-in`, `pull-back`, `pan-…`), `"cut": "fade"` within a secret,
+  `"dip"` before a chapter card. `"fx": {"motion": true, "text": true}`.
+- The issue `[Bí ẩn] <Japanese title> — <Vietnamese idea>` with the label `lich-su` (`jnews-busy` while working,
+  `jnews-done` after); its table in `DA-LAM.md` "Bí ẩn Nhật Bản top 3", made with the first video.
+
 ### 8. Films and stories — no video made yet
 - **The chat of this kind** (owner, 26/11/2026: "Ở chat này mình sẽ chỉ làm riêng nội dung về phim hoặc là chuyện.
   Như tao đã nói, mày chỉ cần để ý đến luật chung và luật riêng của kênh này, còn những luật của kênh khác thì
@@ -1027,6 +1106,8 @@ videos by their frame and by the name in the seal:
   the captions on a black pill at the foot of the card; above the card the `masthead` big in yellow (the hook in its
   place while it is read, smaller); a line of words running under the card. The foot of the screen stays empty for
   TikTok's own buttons and text. No text lies on the picture.
+- `"style": "kami"` (block 9, 30/11/2026) and `"style": "nazo"` (block 10, 30/11/2026): the frames of the goods
+  rankings and of Japan's mysteries, drawn after the shorts the owner sent; `tools/encode_test.py` encodes both.
 - `"style": "jidai"` — **the frame of every history video since 30/11/2026** (block 3, "Must — the frame and the
   pictures"; trial `2026-11-30-thu-jidai-takamatsu`, issue #112, owner: "ổn"): the title bar, the picture across the
   whole width, the headline and the hook on its darkened foot, big captions on the black under it. `tools/encode_test.py`
