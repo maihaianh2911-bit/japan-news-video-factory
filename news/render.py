@@ -1090,6 +1090,7 @@ def kami_layout(beat, release, has_photo, demo):
     rank = beat.label.strip()
     if "位" in rank:
         words, size = fit(rank, 1000, 132, 1, smallest=70)
+        words = words.replace("\n", "")   # one row whatever its length (pillow draws no anchor on several rows)
         parts.append(piece("tag", lambda d: d.text((W // 2, KAMI_RANK_Y), words, font=face_of("Sans", size, True),
                                                    fill=KAMI_YELLOW, anchor="mt", stroke_width=11,
                                                    stroke_fill="#000000")))
@@ -1181,9 +1182,11 @@ def nazo_layout(beat, release, has_photo, demo):
     image = Image.new("RGB", (W, H), style.background)
     if beat.value:
         value, value_size = fit(beat.value, 960, 170, 1, smallest=80)
+        value = value.replace("\n", "")   # one row (pillow draws no anchor on several rows)
         order = 0
         if beat.headline:
             words, size = fit(beat.headline, 900, 52, 1, smallest=36)
+            words = words.replace("\n", "")
             parts.append(piece("row", lambda d: d.text((W // 2, 880), words, font=face_of("Serif", size, True),
                                                        fill="#f1e8d4", anchor="mt", stroke_width=4,
                                                        stroke_fill="#050505"), order))
