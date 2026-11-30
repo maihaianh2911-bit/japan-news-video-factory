@@ -174,12 +174,20 @@ royal family), 10 (sports news), 11 (society news) and 12 (health) are made in `
 - **First thing in a new chat: `bash tools/setup_session.sh`** (add `listen` when the owner sends a source video,
   `cut` for the crime channel's hook): the fonts, ffmpeg, the Python packages of the preview and the effects, the
   reading dictionary and the display typeface in one go; each part answers ok or MISSING.
+- **Several chats push to `main` on the same day** (one for each channel): `git pull --rebase origin main` right
+  before every push; a push that is refused is pulled and pushed again, never forced. Touch only the files of your own
+  video (its story, its caption, its `stories/media/<story>/`, your own table of `DA-LAM.md`, your own block of this
+  file, your pictures in the library): then two chats never meet in one file. The machine takes several stories at once.
 - **The length**: `tools/readings.py`, aim at 63–64 s (common rule 23, calibrated on 30/11/2026).
 - **The files of a find folder, one by one** (never the whole `renders` branch, which holds every video):
   `tools/get_find.sh <story> <dir>` takes `index.json`, `status.json` and the sheets; `tools/get_find.sh <story> <dir>
   3-2.jpg …` the named files; `tools/get_find.sh --picks stories/<story>.json <dir>` every file the story picks. The
   folder to give `--pictures` and `tools/review_picks.py` is `<dir>/<story>/find`. A finished video the same way:
   common rule 26.
+- **Tried end to end on 30/11/2026**: `jidai` (four videos), `jiken` (trial #117), `band` with the source's sound
+  (trial #118) on GitHub; `kami` (the rank, the yellow name box, clips) and `nazo` (the hook, a chapter card, keywords,
+  a figure) as whole short videos with the voice in a session. `DA-LAM.md` has an empty table ready for the three new
+  channels.
 - **A line heard in the source's own sound** (block 12): `{"text": "<the words>", "sound": "stories/media/<story>/<clip>.mp4"}`
   in `lines` — the voice step puts the clip's sound there instead of the voice (`news/voice.py`, `source_sound`).
 

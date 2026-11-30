@@ -179,6 +179,30 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | --- | --- | --- | --- | --- |
 | 29/11/2026 | 宵越しの銭は持てなかった 江戸の野菜売りの一日の家計 | Sổ chi tiêu một ngày của người gánh rau thời Edo theo 『文政年間漫録』: vốn 600–700 văn, gạo 200, miso 50, kẹo 12–13, còn 100–200 (video thử đầu tiên của kênh) | #109 | `2026-11-29-edo-yoigoshi` |
 
+## Bí ẩn Nhật Bản top 3 (0 video)
+
+Kênh mới từ 30/11/2026 (khung `nazo`, `CLAUDE.md` block 10). Mỗi video thêm một dòng, ghi cả ba bí mật trong cột "Ý chính"
+(một bí mật đã kể thì không kể lại ở video khác).
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
+## Vụ án chấn động (0 video)
+
+Kênh mới từ 30/11/2026 (khung `jiken`, `CLAUDE.md` block 11). Hai kịch bản mẫu đã duyệt, chưa dựng trọn video: 秋葉原通り魔事件,
+京アニ放火殺人事件 (bản thử 12,7 giây: `2026-11-30-thu-jiken-kyoani`, phiếu #117).
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
+## Truyện kinh dị (0 video)
+
+Kênh mới từ 30/11/2026 (`CLAUDE.md` block 12). Kịch bản mẫu 八尺様 đã duyệt, mới dựng thử 20,8 giây
+(`2026-11-30-thu-kaidan-hasshaku`, phiếu #118).
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
 ## Phim, truyện (0 video)
 
 _Chưa có video nào._
