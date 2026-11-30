@@ -1,0 +1,152 @@
+{
+  "title": "秋葉原通り魔事件 加藤智大",
+  "date": "2026-11-30",
+  "stage": "find",
+  "issue": 121,
+  "style": "jiken",
+  "kicker": "日本を震撼させた事件",
+  "masthead": "秋葉原通り魔事件",
+  "voice": 2.4,
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "wiki:秋葉原通り魔事件",
+    "web:加藤智大 容疑者 2008 逮捕 => a young Japanese man escorted by police officers",
+    "web:加藤智大 被告 写真 => a young Japanese man photographed by the press",
+    "web:秋葉原 通り魔 2008 トラック 現場 => a small truck with a broken windshield on a city street",
+    "web:秋葉原 無差別殺傷 2008 現場 警察 => police officers at a cordoned street in Tokyo",
+    "web:秋葉原 事件 2008 救急車 消防 中央通り => ambulances and firefighters on a city street",
+    "web:秋葉原 通り魔 ダガーナイフ 凶器 => a dagger knife",
+    "web:秋葉原 加藤 取り押さえ 警察官 => police officers holding down a man on the street",
+    "web:加藤智大 携帯 掲示板 犯行予告 書き込み => a mobile phone screen showing a message board",
+    "web:秋葉原事件 加藤被告 東京地裁 判決 2011 => a court building in Tokyo with reporters",
+    "web:加藤智大 法廷 イラスト => a courtroom sketch of a defendant",
+    "web:秋葉原 歩行者天国 再開 2011 => a crowd walking on a closed street in Akihabara",
+    "web:秋葉原 歩行者天国 中止 2008 => an empty street in Akihabara with police",
+    "web:秋葉原 事件 献花台 2008 交差点 => flowers laid at a street corner",
+    "wiki:最高裁判所 (日本)",
+    "wiki:東京拘置所",
+    "web:加藤智大 死刑執行 2022 東京拘置所 => a large prison building in Tokyo",
+    "web:改正銃刀法 ダガーナイフ 所持禁止 2009 => knives collected by police",
+    "web:秋葉原 外神田 交差点 中央通り => a busy shopping street in Akihabara with crowds",
+    "web:秋葉原 歩行者天国 日曜日 => a crowd on a pedestrian street in Akihabara",
+    "music:Chopin Prelude E minor piano",
+    "web:加藤智大 顔写真 => a portrait of a young Japanese man with glasses",
+    "web:加藤智大容疑者 送検 万世橋署 => a young man inside a police car",
+    "web:秋葉原 通り魔 事件直後 交差点 規制線 => a cordoned-off intersection in Akihabara with police officers",
+    "web:秋葉原で人を殺します 掲示板 画面 => a mobile phone screen with Japanese text",
+    "web:スミス&ウェッソン HRT ダガー => a black double-edged dagger knife",
+    "wiki:東京地方裁判所",
+    "geo:35.6997,139.7714 200"
+  ],
+  "scenes": [
+    {
+      "label": "フック",
+      "era": "2008年6月8日",
+      "headline": "「時間です」\nその23分後",
+      "lines": [
+        {
+          "text": "2008年、加藤智大は、掲示板に「時間です」と書き込み、その23分後、秋葉原の人ごみにトラックで突っ込みました。",
+          "say": "2008年、かとうともひろは、掲示板に「時間です」と書き込み、その23分後、秋葉原の人ごみにトラックで突っ込みました。",
+          "quote": true
+        }
+      ]
+    },
+    {
+      "label": "被害",
+      "era": "秋葉原",
+      "headline": "7人が死亡\n10人が重軽傷",
+      "lines": [
+        "7人が死に、10人が重軽傷を負いました。"
+      ]
+    },
+    {
+      "label": "動機",
+      "era": "動機",
+      "headline": "理由は\n「仕返し」",
+      "lines": [
+        "そして、その理由はぞっとするものでした。",
+        "掲示板で自分になりすました人たちに、仕返しをするためだけだったのです。"
+      ]
+    },
+    {
+      "label": "予告",
+      "era": "午前5時21分",
+      "headline": "7時間前の\n犯行予告",
+      "lines": [
+        "その7時間前、加藤はこう書き込んでいます。",
+        "「車でつっこんで、車が使えなくなったらナイフを使います」"
+      ]
+    },
+    {
+      "label": "突入",
+      "era": "日曜日の昼",
+      "headline": "トラックが\n5人をはねる",
+      "lines": [
+        "日曜日の歩行者天国の交差点に突っ込んだ2トントラックは、5人をはね、3人が亡くなります。"
+      ]
+    },
+    {
+      "label": "凶行",
+      "era": "外神田",
+      "headline": "ダガーナイフで\n12人を刺す",
+      "lines": [
+        "トラックを降りた加藤は、刃渡り13センチのダガーナイフで、通行人や警察官を12人刺していきました。"
+      ]
+    },
+    {
+      "label": "逮捕",
+      "era": "現行犯逮捕",
+      "headline": "警察官が\n一人で立ち向かう",
+      "lines": [
+        "交番から駆けつけた警察官が、一人で立ちはだかり、加藤は取り押さえられます。",
+        "ここまで、わずか2分ほどでした。"
+      ]
+    },
+    {
+      "label": "書き込み",
+      "era": "事件まで",
+      "headline": "書き込みは\n3000回超",
+      "lines": [
+        "事件までの3週間あまりで、加藤の書き込みは、3000回を超えていました。"
+      ]
+    },
+    {
+      "label": "法廷",
+      "era": "東京地裁",
+      "headline": "法廷で\n語った理由",
+      "lines": [
+        "法廷で加藤は、事件をニュースで知らせれば、なりすましの嫌がらせがやむと思ったと語っています。"
+      ]
+    },
+    {
+      "label": "その後",
+      "era": "2009年",
+      "headline": "ダガーナイフ禁止\nホコ天も中止",
+      "lines": [
+        "翌年、ダガーナイフは持つことが禁止され、秋葉原の歩行者天国は、2年7か月のあいだ止まりました。"
+      ]
+    },
+    {
+      "label": "判決",
+      "era": "2022年7月26日",
+      "headline": "死刑確定\nそして執行",
+      "lines": [
+        {
+          "text": "2015年に最高裁で死刑が確定し、2022年7月26日、加藤智大の死刑が執行されました。",
+          "say": "2015年に最高裁で死刑が確定し、2022年7月26日、かとうともひろの死刑が執行されました。"
+        }
+      ]
+    }
+  ]
+}
