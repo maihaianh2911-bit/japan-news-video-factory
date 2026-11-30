@@ -22,7 +22,7 @@ from .visuals import Footage, Photo
 STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "scenes", "issue", "style", "kicker",
               "music", "pace", "fx", "voice", "masthead", "speaker", "host", "keywords"}
 STYLES = ("news", "paper", "story", "history", "full", "band", "slide", "album", "magazine", "jidai", "goods",
-          "kami", "nazo")
+          "kami", "nazo", "jiken")
 SCENE_KEYS = {"label", "headline", "lines", "value", "evidence", "photo", "cut", "why", "era", "speaker", "points",
               "product"}
 LINE_KEYS = {"text", "say", "quote"}

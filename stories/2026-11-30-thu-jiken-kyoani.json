@@ -1,0 +1,47 @@
+{
+ "title": "京アニ放火殺人事件（新しい事件の枠・試作10秒）",
+ "date": "2026-11-30",
+ "stage": "find",
+ "issue": 117,
+ "style": "jiken",
+ "kicker": "日本を震撼させた事件",
+ "masthead": "京アニ放火殺人事件",
+ "voice": 2.4,
+ "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15},
+ "fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance": true},
+ "searches": [
+  "web:京アニ 放火 第1スタジオ 黒煙 => black smoke rising from a burning three-storey building",
+  "web:京都アニメーション 火災 2019 煙 => a building on fire with thick smoke in a Japanese town",
+  "web:青葉真司 容疑者 逮捕 担架 => a man carried on a stretcher by police officers",
+  "web:青葉真司 被告 => a Japanese man photographed by the press",
+  "web:京アニ 放火 消防 救急 現場 => firefighters and ambulances at a fire scene",
+  "web:京都アニメーション 第1スタジオ 焼け跡 => a burnt-out building",
+  "web:京アニ事件 京都府警 捜査 => police officers investigating a burnt building",
+  "web:青葉真司 法廷 イラスト => a courtroom sketch of a defendant",
+  "music:Chopin Prelude E minor piano"
+ ],
+ "scenes": [
+  {
+   "label": "フック",
+   "era": "2019年7月18日",
+   "headline": "ガソリンで\n36人を殺害",
+   "lines": [
+    {"text": "2019年、青葉真司は、京都アニメーションのスタジオにガソリンをまいて火をつけ、36人を殺しました。", "say": "2019年、あおばしんじは、京都アニメーションのスタジオにガソリンをまいて火をつけ、36人を殺しました。", "quote": true}
+   ]
+  },
+  {
+   "label": "被害",
+   "era": "京都市伏見区",
+   "headline": "32人が\n重軽傷",
+   "lines": ["32人が重軽傷を負いました。"]
+  },
+  {
+   "label": "動機",
+   "era": "動機",
+   "headline": "理由は\n「盗まれた」",
+   "lines": [
+    {"text": "理由は、自分の小説を、京アニに盗まれたという思い込みでした。", "say": "理由は、自分の小説を、きょうアニに盗まれたという思い込みでした。"}
+   ]
+  }
+ ]
+}

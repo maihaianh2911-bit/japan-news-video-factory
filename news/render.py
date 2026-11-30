@@ -47,6 +47,7 @@ class Style:
     caption_text: str = WHITE
     grain: bool = False
     layout: str = "news"           # "news": picture in the upper part; "story": a large picture with the text on it
+    series: bool = False           # "jiken": the kicker is the series title, printed above the masthead (the case)
 
 
 STYLES = {
@@ -125,6 +126,11 @@ STYLES = {
                    card_muted="#c9c9c9", rule="#3a3a3a", caption_box="", caption_text="#ffffff", grain=False,
                    layout="jidai"),
 }
+# "jiken": the crime channel (owner, 30/11/2026: "mình sẽ có cái tiêu đề trên đầu video: những vụ án chấn động nước
+# nhật, ở dưới sẽ ghi tên vụ, hình ảnh sẽ dùng hình thật của hung thủ, hiện trường, công an"): the "jidai" frame with a
+# taller title bar of two rows, the series title (the story's "kicker", 「日本を震撼させた事件」) in white on a red band
+# and under it the name of the case (the "masthead") in big yellow type; the picture under it, the captions under that.
+STYLES["jiken"] = replace(STYLES["jidai"], accent="#d11f1f", tag="#d11f1f", series=True)
 # "goods": the frame of the goods channel (owner, 21/11/2026, "kiểu 3"): a light page, the product's card at the top
 # with its rank on a red ribbon, its name on a black bar, the footage of it in use in a card below and the line spoken
 # on a yellow bar; a rank turns away like a card ("flip") before the next one.
@@ -158,8 +164,11 @@ def use_keywords(words):
 
 
 def use_style(name):
-    global style
+    global style, JIDAI_TOP, JIDAI_HEIGHT
     style = STYLES[name]
+    # "jiken" has a taller title bar (two rows): its picture starts lower and ends where the "jidai" picture ends
+    JIDAI_TOP, JIDAI_HEIGHT = (JIKEN_TOP, JIDAI_FOOT - JIKEN_TOP) if style.series else (290, 1180)
+    BOXES["jidai"] = (JIDAI_TOP, JIDAI_HEIGHT)
 
 
 # --- "host": a narrator character in the lower part of the "band" frame (owner, 26/11/2026, from a short he liked:
@@ -439,6 +448,7 @@ SLIDE_YELLOW = "#ffd21f"
 # "jidai": the picture from under the title bar (the top of the frame stays clear of the app's own tabs), the
 # shade on its foot, where the headline's foot stands, the middle of the captions under the picture, their size
 JIDAI_TOP, JIDAI_HEIGHT, JIDAI_SHADE = 290, 1180, 460
+JIDAI_FOOT, JIKEN_TOP = 290 + 1180, 384   # "jiken": the same foot of the picture under a taller title bar
 JIDAI_HEAD_FOOT, JIDAI_CAPTION_CENTRE, JIDAI_CAPTION = 1428, 1600, 60
 JIDAI_QUOTE_FOOT = 1560
 # "kami": the rank at the top, the name box, the middle of the captions; the yellow and orange of the letters
@@ -1385,7 +1395,16 @@ def jidai_layout(beat, release, has_photo, demo):
 
     def head(d):
         d.rectangle((0, 0, W, JIDAI_TOP), fill=style.background)
-        if title:
+        if style.series:   # "jiken": the series on a red band, the case under it in big yellow type
+            if release.kicker:
+                words, size = fit(release.kicker.replace("\n", ""), 900, 76, 1, smallest=48)
+                width = int(font(size).getlength(words)) + 80
+                d.rectangle(((W - width) // 2, 150, (W + width) // 2, 150 + size + 34), fill=style.accent)
+                d.text((W // 2, 150 + (size + 34) // 2), words, font=font(size), fill="#ffffff", anchor="mm")
+            if release.masthead:
+                words, size = fit(release.masthead.replace("\n", ""), 1000, 92, 1, smallest=56)
+                outlined(d, W // 2, JIDAI_TOP - 64, words, size, style.value, anchor="mm", stroke=5)
+        elif title:
             words, size = fit(title, 980, 104, 1, smallest=64)
             outlined(d, W // 2, JIDAI_TOP - 92, words, size, "#ffffff", anchor="mm", stroke=4)
         d.rectangle((0, JIDAI_TOP - 8, W, JIDAI_TOP - 1), fill=style.accent)
