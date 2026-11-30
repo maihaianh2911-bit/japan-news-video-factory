@@ -150,7 +150,7 @@ here and pushed, or the next chat starts without it. This repo makes:
 | Japanese imperial family (1 channel) | block 1 | running |
 | Famous people (2 channels) | A: stars, love and married life (block 2) · B: biographies, `ts` (block 6) | A running · B one video |
 | History and everyday life of old Japan (2) | A: battles and people (block 3) · B: **everyday life in the Edo period** | A running · B **the first trial made on 29/11/2026** (issue #109), the owner's verdict awaited |
-| Japanese business empires (2) | A: "the father of …" (block 7) · B: **the rise and fall of a company** | A running · B **new: no video, a trial first** |
+| Japanese business empires (2) | A: "the father of …" (block 7) · B: **the rise and fall of a company** | A running · B **rules set on 30/11/2026** (block 7B), no video yet |
 | The economy (2) | the **explainer channel** ("why …?", "how much …?"); the economy *news* channel is `tin-tuc/` of `japan-remix-video-factory` | **the first trial made on 29/11/2026** (issue #108); the owner saw it and asked for the next trial |
 | Shōwa–Heisei nostalgia (2) | A: **top-3 lists**, the đồ dùng kind; B is the drawn videos of the remix repo | the đồ dùng kind is running; the nostalgia direction is new |
 
@@ -225,7 +225,8 @@ here and pushed, or the next chat starts without it. This repo makes:
     - its table in `DA-LAM.md` is "Đời sống thời Edo"; its pictures are in the library (`edo-furiuri`, `edo-machi`,
       `edo-nagaya`, `edo-zeni`, `edo-tabemono`, `edo-kodomo`);
   - *the rise and fall of a company*: the company, not its founder (why Sony lost its lead, what broke Toshiba, how
-    Toyota grew); the `slide` frame with sales and market share;
+    Toyota grew); the `slide` frame with sales and market share. **Replaced on 30/11/2026 by block 7B**, written from
+    the owner's model video;
   - *top-3 nostalgia*: things every home had, snacks, toys, shops and chains that vanished (the đồ dùng kind already
     made 「大流行してたのに一瞬で見なくなったもの」 and 「いつの間にか消えた日本のチェーン店」).
 - **Every pair of channels on one topic differs clearly** (the telling and the frame), and a story is never told on
@@ -276,6 +277,7 @@ deleted (common rule 18).
 | 5. Places | `[Địa danh]` (`lich-su`) | `あの場所の真実` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 6. Biographies (`ts`) | `[TS]` (`ts`) | `人物伝` | 1.3, 0.05, 0.15 | gentle piano, 0.7 |
 | 7. Business people, politicians | `[Doanh nhân]` (`doanh-nhan`) | `創業者の物語` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 7B. Business empires | `[Tập đoàn]` (`doanh-nhan`), Claude's choice | not settled (`企業の物語` to start from) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 8. Films and stories | not settled | not settled | not settled | not settled |
 
 - The speed 1.25 is one speed for every kind since 26/11/2026 (the history videos read at 1.08–1.15 before); `ts`
@@ -702,8 +704,8 @@ thread below, which win over the older lines of this block.
 - First video: `2026-11-24-naruhito-oyamoto` (issue #66), made under the rule of 24/11/2026.
 
 ### 7. Business people and politicians
-This kind is **branch A of the business topic** ("the father of …"); branch B, the rise and fall of a company, is
-another channel. **The rules of 30/11/2026 below win over every older line of this block** (the owner's steps:
+This kind is **branch A of the business topic** ("the father of …"); branch B, how a company became an empire, is
+another channel (block 7B). **The rules of 30/11/2026 below win over every older line of this block** (the owner's steps:
 the three videos `panasonic-konosuke`, `daiso-yano`, `shinkansen-sogo` were posted and drew no views, "tỉ lệ xem hết
 ko quá 10%, thường lướt đi ngay"; a Walkman trial was turned down, "ko hay"; the Honda trial below was approved,
 "ok dựng ngầm").
@@ -831,6 +833,53 @@ ko quá 10%, thường lướt đi ngay"; a Walkman trial was turned down, "ko h
   life in order with ages and figures, one decision, a saying, a question to the viewer.
 - **To start from** (the look, not a must): the `band` frame with the narrator `shiba` and the title
   「…の生みの親」 as `masthead`, as on the first video above.
+
+### 7B. Business empires (business, branch B)
+This kind is **branch B of the business topic**: how a big Japanese company became an empire (branch A, "the father
+of …", a founder's blows and comebacks, is block 7; a story stands in one branch only). Its rules were set on
+30/11/2026 by the owner's steps (owner: "tập đoàn lớn nhật bản, toyota đã từng suýt phá sản v...v"; then, sending a
+Vietnamese short on Toyota: "đây, viết theo dạng này, điều chỉnh 1 chút cho phù hợp với ng nhật hơn"; of the trial
+below: "chốt kiểu này"). **Branch A's rules do not hold here** (common rule 4): the narrator's bridge and the lesson
+at the end, which block 7 forbids, are part of this kind's model.
+- **Must — the subject**: big Japanese companies every Japanese viewer knows (Toyota, Sony, Nintendo, Panasonic,
+  Uniqlo …): what built the empire, and the time it nearly fell when the story has one.
+- **Must — the script: written like the owner's model video**, a Vietnamese TikTok of about 60 s on Toyota (big
+  glowing captions over film of the old factory and the cars). Its order:
+  1. the humble start and the founder, in the first line (a corner of his father's loom factory);
+  2. the odds against: a poor country, decades behind the West; the pressure on the founder;
+  3. the founder's idea, called frightening, in one short phrase (どんなに小さなムダも、徹底的になくすこと);
+  4. what it would do to the world (欧米を震え上がらせる), then the bridge 「ここから、<company>帝国の誕生を、一気に
+     振り返ります。」;
+  5. two or three keys of the rise, each set against the rivals (not flashy design but カイゼン; rivals filling
+     their stores while Toyota made only what was needed, ジャスト・イン・タイム);
+  6. what the company became (「壊れない車」, the world's share);
+  7. the end: back to the start and a hard lesson in two short lines (「派手な発明で、先頭を走る必要はありません。
+     容赦のない規律と、毎日1%の改善が、どんな巨人の強みも打ち砕くのです。」).
+  Strong words (恐ろしい, 帝国, 震え上がらせる, 打ち砕く), the warm です/ます of the narrator.
+- **Must — a model video the owner sends is adapted, not rewritten.** Keep its order, its sentences, its bridge and
+  its lesson; change only what a Japanese viewer would find wrong or unclear: the company and the founder named in
+  the first line (the model named the founder at second 7 and Toyota at second 25); a wrong fact put right (no
+  "ruined Japan" in 1933; "a century behind" became 何十年も); the words the Japanese use for the thing (「壊れない
+  車」 for "an indestructible machine"; 「必要なものを、必要なときに、必要なだけ」 added to ジャスト・イン・タイム).
+  Claude's first adaptation replaced the model with a story of facts of its own (the self-stopping loom, the
+  supermarket, the kanban card, the GM plant in California, GM's bankruptcy) and was turned down: "m sửa như cái đầu
+  cặc luôn t thề". Without a model, Claude writes in the same order.
+- **Must — 61–65 s**, measured with `tools/readings.py` before a number is given.
+- **Not settled yet**: the frame (it must differ clearly from branch A's `jidai`; the plan proposed `slide`; chosen
+  on the first video and judged by the owner), the seal, the issue title (`[Tập đoàn] <Japanese title> — <Vietnamese
+  idea>` with the label `doanh-nhan`, `jnews-busy` while working, `jnews-done` after, is Claude's choice).
+- **The model** (the trial script approved on 30/11/2026, 64.7 s at 1.25, 15 sentences; not built yet, its story is
+  free to be made; for the ※ notes: the car work began in 1933 in a corner of 豊田自動織機製作所; 「欧米を震え上がらせる」
+  and 「壊れない車」 are the telling, not a record; カイゼン and ジャスト・イン・タイム are Toyota's own words):
+  トヨタの創業者・豊田喜一郎が車づくりを始めたのは、父の織機工場の、狭い片隅でした。資源に乏しい日本は、機械の技術で、
+  欧米の大企業に何十年も遅れていました。喜一郎は、生き残りをかけた重圧を背負っていました。力強さや速さを夢見る人
+  たちと違い、この物静かな技術者には、恐ろしい考え方がありました。どんなに小さなムダも、徹底的になくすこと。その考え
+  が、やがて、欧米を震え上がらせる作り方を生みます。ここから、トヨタ帝国の誕生を、一気に振り返ります。トヨタの躍進を
+  支えたのは、派手なデザインではなく、終わりのない改善、「カイゼン」でした。それが、丈夫さの限界を、次々に打ち破って
+  いきます。ライバルが大量に作って倉庫を在庫で埋めるなか、トヨタは「ジャスト・イン・タイム」を取り入れます。必要な
+  ものを、必要なときに、必要なだけ作る仕組みです。こうしてトヨタの車は「壊れない車」と呼ばれ、その信頼で、黙々と
+  世界のシェアを奪っていきました。織機工場の片隅から始まったトヨタの歩みは、厳しい教えを残しています。派手な発明で、
+  先頭を走る必要はありません。容赦のない規律と、毎日1%の改善が、どんな巨人の強みも打ち砕くのです。
 
 ### 8. Films and stories — no video made yet
 - **The chat of this kind** (owner, 26/11/2026: "Ở chat này mình sẽ chỉ làm riêng nội dung về phim hoặc là chuyện.
