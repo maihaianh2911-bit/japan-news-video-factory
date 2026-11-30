@@ -43,7 +43,10 @@
   "web:トヨタ 1950年代 工場 クラウン 生産 => an old car production line in the 1950s",
   "web:トヨタ 世界販売 ランドクルーザー アフリカ => a Toyota SUV in Africa",
   "web:大野耐一 => a portrait of an elderly Japanese engineer",
-  "web:デトロイト 自動車工場 1950年代 => a big American car factory in the 1950s"
+  "web:デトロイト 自動車工場 1950年代 => a big American car factory in the 1950s",
+  "web:新車 在庫 ヤード 大量 => thousands of new unsold cars parked in long rows at a storage yard",
+  "web:トヨタ かんばん 部品箱 生産ライン => a worker taking a box of parts with a card from a shelf at a car factory",
+  "file:stories/media/2026-11-30-toyota-teikoku/kiichiro-portrait-tall.jpg"
  ],
  "scenes": [
   {
@@ -55,7 +58,26 @@
      "text": "トヨタの創業者・豊田喜一郎が車づくりを始めたのは、父の織機工場の、狭い片隅でした。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "28-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.18
+     ]
+    },
+    {
+     "pick": "6-1",
+     "move": "pan-right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "why": "Mở đầu: chân dung Toyoda Kiichirō, rồi xưởng thử ô tô đầu tiên trong nhà máy dệt."
   },
   {
    "label": "遅れ",
@@ -63,7 +85,27 @@
    "headline": "欧米に\n何十年も遅れ",
    "lines": [
     "資源に乏しい日本は、機械の技術で、欧米の大企業に何十年も遅れていました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "6-10",
+     "move": "push-in",
+     "focus": [
+      0.6,
+      0.5
+     ]
+    },
+    {
+     "pick": "9-7",
+     "move": "pan-left",
+     "focus": [
+      0.45,
+      0.5
+     ]
+    }
+   ],
+   "why": "Kỹ sư Nhật ngồi xem phụ tùng xe ngoại tháo rời, rồi dây chuyền Ford của Mỹ đang chạy.",
+   "cut": "fade"
   },
   {
    "label": "重圧",
@@ -71,7 +113,19 @@
    "headline": "生き残りを\nかけた重圧",
    "lines": [
     "喜一郎は、生き残りをかけた重圧を背負っていました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "5-17",
+     "move": "push-in",
+     "focus": [
+      0.62,
+      0.4
+     ]
+    }
+   ],
+   "why": "Kiichirō đứng cạnh chiếc xe, gánh áp lực sống còn.",
+   "cut": "dip"
   },
   {
    "label": "考え方",
@@ -80,7 +134,35 @@
    "lines": [
     "力強さや速さを夢見る人たちと違い、この物静かな技術者には、恐ろしい考え方がありました。",
     "どんなに小さなムダも、徹底的になくすこと。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "4-12",
+     "move": "pan-right",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    },
+    {
+     "pick": "28-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.2
+     ]
+    },
+    {
+     "pick": "10-3",
+     "move": "pan-right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "why": "Chiếc xe AA đầu tiên, gương mặt người kỹ sư trầm lặng, rồi xưởng máy thời đầu khi nói về việc cắt bỏ lãng phí.",
+   "cut": "zoom"
   },
   {
    "label": "帝国へ",
@@ -89,7 +171,27 @@
    "lines": [
     "その考えが、やがて、欧米を震え上がらせる作り方を生みます。",
     "ここから、トヨタ帝国の誕生を、一気に振り返ります。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "6-4",
+     "move": "pan-right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "17-11",
+     "move": "push-in",
+     "focus": [
+      0.45,
+      0.45
+     ]
+    }
+   ],
+   "why": "Toàn cảnh nhà máy Koromo, rồi trụ sở Toyota hôm nay khi nói 'đế chế Toyota'.",
+   "cut": "flash"
   },
   {
    "label": "カイゼン",
@@ -98,7 +200,35 @@
    "lines": [
     "トヨタの躍進を支えたのは、派手なデザインではなく、終わりのない改善、「カイゼン」でした。",
     "それが、丈夫さの限界を、次々に打ち破っていきます。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "11-3",
+     "move": "push-in",
+     "focus": [
+      0.6,
+      0.5
+     ]
+    },
+    {
+     "pick": "13-2",
+     "move": "push-in",
+     "focus": [
+      0.92,
+      0.71
+     ]
+    },
+    {
+     "pick": "14-10",
+     "move": "rise",
+     "focus": [
+      0.45,
+      0.5
+     ]
+    }
+   ],
+   "why": "Công nhân trên dây chuyền Toyota, cô thợ kéo dây báo lỗi khi nói Kaizen, rồi Land Cruiser vượt rãnh sâu khi nói độ bền.",
+   "cut": "slide"
   },
   {
    "label": "JIT",
@@ -107,7 +237,27 @@
    "lines": [
     "ライバルが大量に作って倉庫を在庫で埋めるなか、トヨタは「ジャスト・イン・タイム」を取り入れます。",
     "必要なものを、必要なときに、必要なだけ作る仕組みです。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "25-1",
+     "move": "pan-right",
+     "focus": [
+      0.45,
+      0.5
+     ]
+    },
+    {
+     "pick": "11-18",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "why": "Dây chuyền xe Mỹ thập niên 1950 sản xuất ồ ạt, rồi dây chuyền Toyota chỉ làm đúng thứ cần.",
+   "cut": "hard"
   },
   {
    "label": "世界へ",
@@ -115,7 +265,35 @@
    "headline": "壊れない車",
    "lines": [
     "こうしてトヨタの車は「壊れない車」と呼ばれ、その信頼で、黙々と世界のシェアを奪っていきました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "14-12",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "14-9",
+     "move": "pan-left",
+     "focus": [
+      0.55,
+      0.55
+     ]
+    },
+    {
+     "pick": "23-5",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "why": "Land Cruiser lao qua bùn khi nói 'xe không hỏng', rồi xe đua sa mạc và xe Toyota ở châu Phi khi nói chiếm thị phần thế giới.",
+   "cut": "zoom"
   },
   {
    "label": "歩み",
@@ -123,7 +301,27 @@
    "headline": "片隅から\n世界へ",
    "lines": [
     "織機工場の片隅から始まったトヨタの歩みは、厳しい教えを残しています。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "7-12",
+     "move": "push-in",
+     "focus": [
+      0.45,
+      0.5
+     ]
+    },
+    {
+     "pick": "4-1",
+     "move": "pan-right",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    }
+   ],
+   "why": "Chiếc máy dệt kiểu G, rồi xưởng gạch đỏ cũ nay là bảo tàng Toyota.",
+   "cut": "dip"
   },
   {
    "label": "教え",
@@ -132,7 +330,31 @@
    "lines": [
     "派手な発明で、先頭を走る必要はありません。",
     "容赦のない規律と、毎日1%の改善が、どんな巨人の強みも打ち砕くのです。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "11-4",
+     "move": "push-in",
+     "focus": [
+      0.45,
+      0.4
+     ]
+    },
+    {
+     "pick": "28-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.18
+     ]
+    }
+   ],
+   "why": "Người thợ cặm cụi trên dây chuyền khi nói kỷ luật và cải tiến, kết lại bằng chân dung Kiichirō.",
+   "cut": "fade"
   }
- ]
+ ],
+ "music": {
+  "pick": "19-1",
+  "volume": 0.7
+ }
 }
