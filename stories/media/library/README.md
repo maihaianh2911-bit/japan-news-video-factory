@@ -126,10 +126,14 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [thai-people](thai-people/README.md) | 1 |
 | [thailand](thailand/README.md) | 2 |
 | [tokugawa-ieyasu](tokugawa-ieyasu/README.md) | 17 |
+| [toyoda-kiichiro](toyoda-kiichiro/README.md) | 2 |
+| [toyota](toyota/README.md) | 17 |
 | [toyotomi-hideyoshi](toyotomi-hideyoshi/README.md) | 17 |
 | [tsukiyama-dono](tsukiyama-dono/README.md) | 1 |
 | [uesugi-kenshin](uesugi-kenshin/README.md) | 1 |
 | [unzen-1991](unzen-1991/README.md) | 1 |
+| [us-auto](us-auto/README.md) | 2 |
+| [warehouse](warehouse/README.md) | 1 |
 | [watabe-ken](watabe-ken/README.md) | 5 |
 | [yamanakako](yamanakako/README.md) | 1 |
 | [yamazaki-1582](yamazaki-1582/README.md) | 2 |
