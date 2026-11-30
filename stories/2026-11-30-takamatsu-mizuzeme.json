@@ -1,0 +1,142 @@
+{
+  "title": "備中高松城の水攻め",
+  "date": "2026-11-30",
+  "stage": "find",
+  "issue": 114,
+  "style": "jidai",
+  "kicker": "戦国の物語",
+  "masthead": "高松城の水攻め",
+  "voice": 2.4,
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "file:stories/media/library/toyotomi-hideyoshi/drama-toyotomi-ikematsu-yamazaki.jpg",
+    "file:stories/media/library/toyotomi-hideyoshi/drama-toyotomi-ikematsu-armor.jpg",
+    "file:stories/media/library/toyotomi-hideyoshi/drama-toyotomi-ikematsu-rain-shout.jpg",
+    "file:stories/media/library/toyotomi-hideyoshi/drama-toyotomi-chugoku-ogaeshi-horse.jpg",
+    "file:stories/media/library/honnoji/kuniyoshi-honnoji-attack.jpg",
+    "wiki:備中高松城",
+    "wiki:清水宗治",
+    "web:備中高松城 水攻め 浮世絵 => an old Japanese woodblock print of a castle surrounded by flood water",
+    "web:清水宗治 切腹 舟 => a samurai on a small boat on a lake",
+    "web:備中高松城 1985年 水没 写真 => a flooded plain around a castle ruin",
+    "web:高松城水攻め 堤防 築堤 絵 => workers building an earth dike, old Japanese painting",
+    "web:豊臣兄弟 秀吉 池松壮亮 備中高松城 水攻め 場面写真 => a samurai lord looking over a flooded field",
+    "web:備中高松城 水攻め 毛利 援軍 => a samurai army on a hill",
+    "web:豊臣兄弟 本能寺の変 知らせ 秀吉 場面写真 => a samurai lord receiving shocking news",
+    "music:Chopin Nocturne piano"
+  ],
+  "scenes": [
+    {
+      "label": "フック",
+      "era": "1582年",
+      "headline": "12日で\n城を湖に",
+      "lines": [
+        {
+          "text": "豊臣秀吉が、12日で築いた堤防で、岡山の高松城を水攻めにすると、城主は、小舟の上で腹を切りました。",
+          "quote": true
+        }
+      ]
+    },
+    {
+      "label": "高松城",
+      "era": "1582年",
+      "headline": "毛利方の\n備中高松城",
+      "lines": [
+        "1582年、織田信長の命令で、秀吉は毛利方の備中高松城を攻めます。"
+      ]
+    },
+    {
+      "label": "沼の城",
+      "era": "備中",
+      "headline": "兵も馬も\n近づけない",
+      "lines": [
+        "城のまわりは深い沼で、兵も馬も近づけず、ひと月攻めても落ちません。"
+      ]
+    },
+    {
+      "label": "堤防",
+      "era": "1582年5月",
+      "headline": "村人に\n土を運ばせる",
+      "lines": [
+        "そこで秀吉は、近くの村人たちにも土を運ばせ、城を囲む長い堤防を築かせました。"
+      ]
+    },
+    {
+      "label": "湖",
+      "era": "梅雨",
+      "headline": "城が\n湖の島に",
+      "lines": [
+        "梅雨の雨が流れ込み、城はたちまち、湖に浮かぶ島になりました。"
+      ]
+    },
+    {
+      "label": "援軍",
+      "era": "毛利の援軍",
+      "headline": "毛利の大軍も\n手が出せない",
+      "lines": [
+        "助けに来た毛利の大軍も、湖を前に、手が出せません。"
+      ]
+    },
+    {
+      "label": "本能寺",
+      "era": "6月",
+      "headline": "主君信長\n討たれる",
+      "lines": [
+        "そのさなか、京都から知らせが届きます。",
+        "主君・信長が、本能寺で討たれたのです。"
+      ]
+    },
+    {
+      "label": "和睦",
+      "era": "6月",
+      "headline": "城主の命と\n引き換えに",
+      "lines": [
+        "秀吉は信長の死を隠し、和睦を急ぎます。",
+        "条件は、城主・清水宗治の命と引き換えに、城の兵を助けること。"
+      ]
+    },
+    {
+      "label": "切腹",
+      "era": "6月4日",
+      "headline": "小舟の上で\n腹を切る",
+      "lines": [
+        "6月4日、白い着物の宗治は、小舟で湖へこぎ出し、能の『誓願寺』を舞ってから、腹を切りました。"
+      ]
+    },
+    {
+      "label": "辞世",
+      "era": "6月4日",
+      "headline": "宗治の\n辞世の歌",
+      "lines": [
+        "残した歌は、「浮世をば、今こそ渡れ、武士の、名を高松の、苔に残して」。"
+      ]
+    },
+    {
+      "label": "大返し",
+      "era": "6月6日",
+      "headline": "京都へ\n兵を返す",
+      "lines": [
+        "その2日後、秀吉は、京都へ向けて兵を返しました。"
+      ]
+    },
+    {
+      "label": "1985年",
+      "era": "1985年",
+      "headline": "403年ぶりの\n湖",
+      "lines": [
+        "1985年の梅雨、大雨で城跡のまわりが水につかり、あの湖が、403年ぶりに姿を現しました。"
+      ]
+    }
+  ]
+}
