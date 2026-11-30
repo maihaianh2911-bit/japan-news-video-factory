@@ -172,6 +172,11 @@ royal family), 10 (sports news), 11 (society news) and 12 (health) are made in `
   old story files to `main` renders them all again (it happened on 30/11/2026 with the goods branch). Leave a story
   file as it is once its video is delivered.
 - **The length**: `tools/readings.py`, aim at 63–64 s (common rule 23, calibrated on 30/11/2026).
+- **The files of a find folder, one by one** (never the whole `renders` branch, which holds every video):
+  `tools/get_find.sh <story> <dir>` takes `index.json`, `status.json` and the sheets; `tools/get_find.sh <story> <dir>
+  3-2.jpg …` the named files; `tools/get_find.sh --picks stories/<story>.json <dir>` every file the story picks. The
+  folder to give `--pictures` and `tools/review_picks.py` is `<dir>/<story>/find`. A finished video the same way:
+  common rule 26.
 - **A line heard in the source's own sound** (block 12): `{"text": "<the words>", "sound": "stories/media/<story>/<clip>.mp4"}`
   in `lines` — the voice step puts the clip's sound there instead of the voice (`news/voice.py`, `source_sound`).
 
@@ -1124,20 +1129,25 @@ trial script below: "ổn, đẩy cách edit video và kịch bản lên kênh 1
   and YouTube count it as reused content, and the film's sound is easily recognised: the owner knows) and pictures of
   our own search for the rest (a village, a hedge, a jizo at a crossroads, a lit window at night, the old forum page
   redrawn); dark, no gore.
-- **The engine part that does not exist yet** (to be written and tried on the first video, the owner approves the
-  trial): a scene that is a clip of the source **with its sound** — `"clip": {"file": "stories/media/<story>/<name>.mp4",
-  "sound": true, "speed": 1.0}` and the clip's words as its one caption line — has no voice: the voice step leaves its
-  length in silence, the render plays the clip there with its sound and lowers the music under it; `"speed"` > 1
-  speeds picture and sound together (`setpts`, `atempo`). The hook is such a scene at 0 s. The clips are cut in the
-  session from the owner's file (`news/clips.py`, `-crf 20`, at most 1080 px high, with their sound) and pushed with
-  the story.
+- **The engine part, written on 30/11/2026 and tried on the trial `2026-11-30-thu-kaidan-hasshaku`** (issue #118,
+  20.8 s: the hook with its laugh, the narrator, the grandfather's line in his own voice): a line of `lines` written
+  `{"text": "<the words, as its caption>", "sound": "stories/media/<story>/<clip>.mp4"}` is heard in the clip's own
+  sound instead of the voice (`news/voice.py`, `source_sound`: the sound is brought to the voice's loudness; the line
+  lasts as long as the clip; `tools/readings.py` counts it by that length). Give such a line a scene of its own whose
+  one picture is the same clip (`file:` search, `"move": "hold"`): the clip starts with the scene, so picture and
+  sound run together. The clips are cut in the session from the owner's file with their sound
+  (`ffmpeg -ss <start> -t <length> -i <film> -vf scale=-2:720 -c:v libx264 -crf 20 -c:a aac`, kept under
+  `stories/media/<story>/`) and pushed with the story; a shot used only as a picture is cut without sound (`-an`).
+  **Not written yet**: speeding a clip up (cut it shorter for now, or speed it with ffmpeg when cutting: `setpts`
+  and `atempo` together) and lowering the music under a clip (the music is quiet under everything as it is).
+  The preview warns that the first picture is small and soft (a film frame of 1276×720): accepted for this kind.
 - **To start from (not settled)**: the `band` frame (the film's horizontal shots shown whole in the band over their own
   blurred copy), `"masthead"` the name of the story (八尺様), `"kicker": "日本の怪談"`; pace 1.25 / 0.05 / 0.15,
   `"voice": 2.4`, a dark quiet piece at 0.7 (lowered under the clips). The issue `[Kinh dị] <Japanese title> —
   <Vietnamese idea>` with the label `kinh-di` (`jnews-busy` while working, `jnews-done` after); its table in
   `DA-LAM.md` "Truyện kinh dị", made with the first video.
-- **The model** (approved on 30/11/2026: "ổn"; not built yet; the film file stays in the owner's hands: send it again in
-  the channel's chat). The clips of the 八尺様 film (850×480, 13 min 25 s), times in the film:
+- **The model** (approved on 30/11/2026: "ổn"; only its first 20 seconds are built, the trial #118; the film file stays
+  in the owner's hands: send it again in the channel's chat). The clips of the 八尺様 film (850×480, 13 min 25 s), times in the film:
   hook about 13:17–13:22 (a breath 「ん」 in the dark, then the grinning face and the laugh 「あはは」); grandpa 5:33–5:39 「お前は八尺様に見入られちまったみたいだで」 (the
   rest, 「連れていかれちまう、あの世へ」, follows to about 5:42: speed up to keep it); the priest from 6:21
   「いいか、明日日が昇るまでこの部屋から一歩も出ちゃなんねえぞ」; the false voice 9:41–9:43 「大丈夫かえ？」; the car
