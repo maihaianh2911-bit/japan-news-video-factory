@@ -8,7 +8,7 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 |---|---|---|---|---|
 | `kodaiji-portrait.jpg` | Chân dung Toyotomi Hideyoshi chùa Kōdai-ji, khổ dọc | 960×1734 | Kanō Mitsunobu / Public domain | 2026-11-24-nobunaga-honnoji |
 | `drama-toyotomi-ikematsu-armor.jpg` | Phim 豊臣兄弟!: Hideyoshi (Ikematsu Sōsuke) mặc giáp chắp vá | 1200×800 | crank-in.net | 2026-11-24-nobunaga-honnoji |
-| `drama-toyotomi-ikematsu-yamazaki.jpg` | Phim 豊臣兄弟!: Hideyoshi (Ikematsu Sōsuke) trước trận Yamazaki, ảnh lớn | 2400×1600 | iza.ne.jp | 2026-11-24-nobunaga-honnoji |
+| `drama-toyotomi-ikematsu-yamazaki.jpg` | Phim 豊臣兄弟!: **KHÔNG phải Ikematsu Sōsuke** (kiểm tra 30/11/2026: một võ tướng khác của phim, chưa rõ là ai). Đừng dùng cho Hideyoshi | 2400×1600 | iza.ne.jp | 2026-11-24-nobunaga-honnoji |
 | `drama-toyotomi-ikematsu-kanegasaki.jpg` | Phim 豊臣兄弟!: Hideyoshi (Ikematsu) và Hidenaga chặn hậu ở Kanegasaki, cờ vàng | 900×600 | lmaga.jp | 2026-11-26-nobunaga-top3 |
 | `drama-toyotomi-ikematsu-young-smile.jpg` | Phim 豊臣兄弟!: Tōkichirō trẻ (Ikematsu Sōsuke) cười tươi giữa rừng | 1200×800 | oricon.co.jp | 2026-11-26-hideyoshi |
 | `drama-toyotomi-ikematsu-golden-hall.jpg` | Phim 豊臣兄弟!: Hideyoshi già ngồi trong điện vàng | 900×600 | lmaga.jp | 2026-11-26-hideyoshi |
