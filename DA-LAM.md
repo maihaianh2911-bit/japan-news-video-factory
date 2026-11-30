@@ -176,6 +176,12 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | --- | --- | --- | --- | --- |
 | 29/11/2026 | 宵越しの銭は持てなかった 江戸の野菜売りの一日の家計 | Sổ chi tiêu một ngày của người gánh rau thời Edo theo 『文政年間漫録』: vốn 600–700 văn, gạo 200, miso 50, kẹo 12–13, còn 100–200 (video thử đầu tiên của kênh) | #109 | `2026-11-29-edo-yoigoshi` |
 
+## Doanh nghiệp B: đế chế tập đoàn (1 video)
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+| 30/11/2026 | トヨタ帝国の誕生 織機工場の片隅から世界一へ | Toyota từ góc xưởng dệt thành đế chế: ý "cắt bỏ mọi lãng phí", Kaizen, Just-In-Time, "xe không bao giờ hỏng" (video đầu của kênh, viết theo video mẫu chủ kênh gửi) | #116 | `2026-11-30-toyota-teikoku` |
+
 ## Phim, truyện (0 video)
 
 _Chưa có video nào._
