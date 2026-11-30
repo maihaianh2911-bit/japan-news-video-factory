@@ -357,6 +357,38 @@ deleted (common rule 18).
   the owner's model script of 24/11/2026 ("When the owner sends an original video").
 - The seal: `皇室の物語` (`皇室の話題` for news of the day).
 
+### 2 and 6. Famous people: the writing of both branches (owner, 30/11/2026)
+The famous-people topic has two branches: A, a couple or a family round one moment (block 2), and B, a whole life
+(block 6). Their writing was set together on 30/11/2026 (owner, after the list below was shown: "đc, đẩy 2 luật lên
+đi"). How it came: four drafts of a life of 志村けん were turned down ("vẫn ko ra gì", "nghe nó đéo liên quan gì đến
+nhau mà nó cũng đéo hay"); the owner then showed the three videos of the topic that drew views ("đây là 3 video có
+view": `2026-11-24-nakao-ikenami`, `2026-11-26-danjuro-mao`, `2026-11-24-rikuryu`); a script forced into their shape
+was turned down too ("nó phải phù hợp với câu chuyện chứ, k thể cứ kể gượng ép như thế đc"); and of a hook: "nếu m là
+ng nhật, m đọc hook m có hiểu ko, m có ở lại k hay lướt đi". These points win over any older line of blocks 2 and 6:
+1. **The telling follows the story's own shape.** Before writing, say in one sentence what this story is and what
+   question its first line asks. Never press the shape of another video onto it: the 志村けん and 松井秀喜 drafts
+   that copied the shape of a hit ("N years since …, a promise revealed") promised what the story could not give
+   and jumped back and forth in time.
+2. **Real words first, writing after.** The heart of the script is three or four real lines of the people of the
+   story themselves (the wife, the husband, the child, the master, the pupil), found in press or book sources
+   before a sentence is written. A story without such lines is not written: choose another (the 志村けん drafts had
+   none).
+3. **The first line is one concrete moment or one real line** that a Japanese viewer understands at once and whose
+   answer they cannot guess. A vague line (「…には、最後まで言えなかった願いがありました。」) or a riddle whose
+   answer everyone knows (Nagashima's wish that Matsui manage the Giants, in every paper for years) is scrolled
+   past. Before a script is shown, ask as a Japanese viewer: do I understand it, would I stay, do I already know the
+   answer.
+4. **After the first line, the story is told in the order it happened**, never back and forth.
+5. **Few moments, each told as a scene** in two or three sentences; never one sentence a year.
+6. **The end is a small, concrete, private detail or a real line that answers the first line**: the twisted scarf
+   she dressed him in (`nakao-ikenami`), the blog title 「ママと結婚式したところだよ」 (`danjuro-mao`), the ring
+   stuck at the knuckle (`rikuryu`), 「『遅いよ』じゃないですかね」, 「頼むから、仕事をさせてくれ」. Never a
+   narrator's conclusion; never the first line again.
+7. **A fresh angle helps**: what the people said recently (an interview, a book, a press conference), with the time
+   since the event in the first line (「中尾彬が亡くなって2年半。」, 「…旅立って9年。」).
+8. **The subject is free**: a death and a loss draw views as a love story does (`nakao-ikenami` and `danjuro-mao`
+   are both about a death).
+
 ### 2. Stars
 - **Must — the subject**: the love and married life of famous Japanese people — Showa stars, actors, singers,
   athletes: couples, a marriage, a loss, a promise kept (the growth plan the owner accepted on 25/11/2026: "Ok từ
@@ -369,11 +401,20 @@ deleted (common rule 18).
   - **Inside branch A the subject is free; only the writing is ruled.** Claude had proposed to keep to love stories
     and to put couples in the news with a happy ending first, and the owner refused: "Ko thể nào, có thể làm cả bi
     kịch v...v.v chứ, đừng ép nội dung, ép cách viết thôi". A love, a marriage, a loss, a tragedy may all be told.
-  - **The writing: the nine script rules of block 1 (the imperial family), as they stand.** Against the model script
-    of 24/11/2026 (Takeuchi Yuko's widower, in "When the owner sends an original video") three things change: no
-    second line that teases; no narrator's line that raises the stakes (every sentence is something someone did or
-    said); the last sentence is a picture.
-  - **The model** (the trial script, 63.4 s by `tools/readings.py`, 15 sentences; not built as a video yet, and its
+  - **The writing: the eight points of "2 and 6" above, and the nine script rules of block 1 (the imperial family)
+    with two changes** (owner, 30/11/2026; the three videos with views do both):
+    - **a second line after the first is allowed when it says what the video will show** (「妻の池波志乃が明かした
+      最期の姿に、涙する人が後を絶ちません。」, 「父の再婚について聞かれた、12歳の娘の答えに、多くの人が胸を打たれま
+      した。」); a reaction of the public in it is a real one a press article reports. A second line that only
+      teases, with nothing in it (「それでもお二人は、その日の予定を、一つも変えませんでした。」), stays forbidden;
+    - **a short narrator's line that leads into a real line is allowed** (「池波はこう明かしています。」,
+      「弔辞の中で、松井は明かします。」). A narrator's sentence that explains, concludes or only carries the story
+      on stays forbidden.
+    The last sentence follows point 6 of "2 and 6".
+  - **The models**: the three videos with views, `2026-11-24-nakao-ikenami`, `2026-11-26-danjuro-mao`,
+    `2026-11-24-rikuryu` (their scripts are in `stories/`). The trial script of 29/11/2026 below was written before
+    the points of 30/11/2026 and still stands as an example of the nine rules.
+  - **The trial script of 29/11/2026** (63.4 s by `tools/readings.py`, 15 sentences; not built as a video yet, and its
     story is free to be made): 内田裕也が勝手に出した離婚届を、樹木希林は裁判で取り消させました。結婚して間もなく、
     夫は酒に酔っては暴れ、わずか1年半で家を出ていきます。そして結婚から8年後、妻に黙って、役所に離婚届を出しました。
     樹木希林は裁判を起こし、その離婚を無効にさせます。一人娘の也哉子さんは、母を問い詰めました。「なぜ、こんな関係を
@@ -408,8 +449,10 @@ deleted (common rule 18).
 - **What drew views** (common rule 30; owner, 29/11/2026, sending the TikTok copy of `2026-11-24-rikuryu`, issue
   #65: "Vidoe này có nhiều lượt xem nhất" — no numbers yet). What that video has, against the videos made after it:
   - **a couple in the news now, with a happy ending**: Olympic gold in 2/2026, the engagement in 8/2026; young
-    athletes the whole country cheered for. The videos after it were mostly a death or a loss told years later
-    (Nomura, Danjuro, Sakamoto Kyu);
+    athletes the whole country cheered for. (Claude wrote here on 29/11/2026 that the videos after it, mostly a death
+    or a loss told years later, drew no views. Wrong: on 30/11/2026 the owner showed the three videos of the kind
+    with views, `rikuryu`, `2026-11-24-nakao-ikenami` and `2026-11-26-danjuro-mao`, two of them about a death.
+    What the three share is in "2 and 6" above.)
   - **a hook that promises a reveal**: 「「戦友」と呼び合ってきたりくりゅうの二人が、ついに本当の関係を明かしました。」
     (34 characters, the nickname everyone knows, a question the viewer wants answered);
   - **an underdog arc with a turn in every scene**: near retirement at 26, a part-time job → a chance meeting
@@ -418,9 +461,8 @@ deleted (common rule 18).
     stuck at the knuckle, both laughing);
   - **the look**: `full`, tall sharp modern photographs, faces large, 24 pictures in 69 s (a new one about every
     3 s); 青山龍星 and the gentle piano (`Chopin Nocturne`), made before the flute and もち子さん.
-  One video is not a rule: lean towards fresh, happy love stories of young famous couples with a reveal hook and a
-  `full` frame of sharp photographs, and settle it with the week's numbers (views, viewed vs swiped away, average %
-  viewed) of this video and 3–4 others.
+  Settle what draws views with the week's numbers (views, viewed vs swiped away, average % viewed) of the three
+  videos with views and 3–4 others.
 - Its issues carry `[Tin Nhật]` like kind 1 (the workflow knows that title only); the seal tells the two apart.
 
 ### 3. History
@@ -473,18 +515,57 @@ deleted (common rule 18).
   owner, never borrowed from another kind (common rule 4).
 
 ### 6. Biographies of famous people (`ts`)
-- **Must**: the life of one person from childhood to fame (owner, 24/11/2026: "Cho cái này vào 1 kênh riêng nhé,
+This kind is **branch B of the famous-people topic**: a whole life (branch A, a couple or a family round one moment,
+is block 2; a story stands in one branch only). Its writing: the eight points of "2 and 6" (before block 2) and the
+thread below, which win over the older lines of this block.
+- **Must — one thread through the life** (owner, 30/11/2026: "đc, đẩy 2 luật lên đi"). The rule of 24/11/2026,
+  "four or five turns of the life, a sentence each, from childhood to fame", made every draft a list (the four
+  志村けん drafts of 29–30/11/2026). Now:
+  - **a whole life is told through one thread**: one bond (a master and a pupil, a parent and a child) or one
+    passion, followed from where it begins to its end;
+  - **the first line is the strongest real moment of that thread**, often near the end of the life (a line at a
+    funeral, a diary page in a hospital room); then the story goes back to where the thread began and is told in
+    order;
+  - **childhood only when the thread begins there**;
+  - the last line answers the first (point 6 of "2 and 6").
+- **The models** (trial scripts measured with `tools/readings.py` at 1.3, not built as videos yet; their stories are
+  free to be made; every line and figure to be checked against its article before the build, because they were
+  read through search results only):
+  - **松井秀喜, the thread of master and pupil** (64.1 s, 14 sentences): 長嶋茂雄の葬儀で、松井秀喜は、弔辞の最初に
+    こう語りかけました。「監督、きょうは素振りないですよね？」1992年、ドラフトのくじで18歳の松井を引き当てたのは、
+    監督の長嶋でした。監督は、「君は巨人の星だ」と書いた色紙を贈ります。それから、明かりを消した部屋で、監督がバット
+    の音だけを聞く、二人きりの素振りが始まります。2001年、監督が退任を発表した日も、二人はバットを振りました。
+    「振っている途中、涙が止まりませんでした。これが最後の素振りになると思ったからです」。翌年、松井はアメリカへ渡り
+    ます。それでも監督は、国際電話で、松井のバットの音を聞きました。2025年6月、長嶋茂雄は亡くなります。弔辞の中で、
+    松井は明かします。「日本に帰ってくるたび、監督にごあいさつに行くと、監督の言いたそうなことを、言おうとするのに
+    言わない。でも、その気持ちはいつも受け取っておりました」。そして、こう結びました。「私は長嶋茂雄から逃げられ
+    ません。これからもそうです。それが私の幸せです」。1年半後、松井秀喜は、巨人の監督になりました。背番号は、長嶋が
+    初めて監督になったときと同じ、90。天国の師匠からの言葉を聞かれ、松井は笑いました。「『遅いよ』じゃないですかね」。
+    (色紙 is read いろがみ: write `say` しきし. For the caption's ※ note: the telephone is the account of a team
+    scorer, 三井康浩; that Nagashima wished Matsui to manage the Giants is the press's, not Matsui's words.)
+  - **手塚治虫, the thread of the work he loved** (63.8 s, 15 sentences): 手塚治虫が、亡くなる3週間前に病室の日記に
+    書いたのは、「今日、すばらしいアイデアを思いついた！」でした。医学生だった手塚は、医者になるか、漫画家になるかで
+    迷い、母に相談します。母は、どちらが好きなのかと聞き、漫画だと答えた息子に言いました。「じゃあ、漫画家になり
+    なさい」。医師の免許を取ってからも、手塚は漫画を描き続け、『鉄腕アトム』と『ブラック・ジャック』を生みます。
+    1988年、手塚の胃に、がんが見つかります。けれど本人には、がんだとは知らされませんでした。入院してからも、手塚は
+    病室で連載を描き続けます。病室の日記には、毎日の体の具合と、新しい作品のアイデアが、書き連ねられていきました。
+    1月15日の日記に書いたのが、最後のアイデアでした。がんを告げられた患者が、何もしないまま死ぬのはばかげていると、
+    病院のトイレの天井に絵を描く。題名は、『トイレのピエタ』。亡くなる2週間前、手塚はもう寝たきりで、意識も薄れて
+    いました。それでも目を覚ますと、起き上がろうとして、「鉛筆をくれ」と言います。描きかけのまま残った連載は、3本
+    ありました。1989年2月9日、立ち会ったマネージャーが聞いた、手塚の最後の言葉は、「頼むから、仕事をさせてくれ」
+    でした。 (The mother's words differ from one retelling to another, and 「鉛筆をくれ」 was found only in
+    retellings; the last words are those of his manager 松谷孝征, who was there.)
+- **Must**: the life of one person (owner, 24/11/2026: "Cho cái này vào 1 kênh riêng nhé,
   đặt tên là tiểu sử nhân vật nổi tiếng đi, viết tắt kênh ts"), with real pictures of every age; a person the
   Japanese audience loves (the format came from a short on Putin's life the owner sent; the owner agreed that a
   loved person fits better than a foreign politician they dislike); **read fast**, `"pace": {"speed": 1.3,
   "line_pause": 0.05, "scene_pause": 0.15}` (owner: "ban nãy đọc nghe rề rà quá, đọc nhanh như mấy thể loại khác";
   1.2 with pauses was too slow); the gentle piano (above).
-- **Four or five turns of the life, a sentence each** (61–65 s since 26/11/2026; before: at most about 80 s, the
-  owner of the first cut at 133 s: "Bình thường chỉ 80s là cao thôi mà"). The hook says the one contrast of that
-  life.
+- **61–65 s** since 26/11/2026 (before: at most about 80 s, the owner of the first cut at 133 s: "Bình thường chỉ
+  80s là cao thôi mà").
 - **To start from**: the `"full"` frame (owner, 24/11/2026: "Làm kiểu để ảnh full màn hình") when the pictures are
   tall and sharp, another frame when they are not.
-- First video: `2026-11-24-naruhito-oyamoto` (issue #66).
+- First video: `2026-11-24-naruhito-oyamoto` (issue #66), made under the rule of 24/11/2026.
 
 ### 7. Business people and politicians
 - **The chat of this kind** (owner, 26/11/2026: "Kênh này sẽ làm về doanh nhân, chính trị gia như tao đã dán ở chat
