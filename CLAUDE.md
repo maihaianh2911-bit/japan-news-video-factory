@@ -495,8 +495,9 @@ branch only.
      conclusion (`yukimura-osaka` ended on 「…今も語り継がれているのです。」).
   6. **Legends and traditional accounts may be told**; where historians now disagree, the caption says so in a ※
      note (common rule 10).
-  7. **The kind of video follows the story**: a story full of figures → `slide` with `points` (`odawara`, the most
-     viewed); a story with one deciding scene → `band` (the frames below).
+  7. **Every history video is made in the `jidai` frame** (since 30/11/2026, the must below; until then a story full
+     of figures went to `slide` with `points`, as `odawara`, and a story with one deciding scene to `band`). A
+     figure the story turns on goes into the scene's headline or its `value`.
   8. **61–65 s, measured** with `tools/readings.py` before a number is given.
 - **The models**: the video `2026-11-28-odawara`, and two trial scripts approved on 30/11/2026, not built yet (their
   stories are free to be made; every line to be checked against its source before the build, the ※ notes named):
@@ -537,6 +538,35 @@ branch only.
   **Since 28/11/2026 two of them** (owner: "làm 2 loại, bỏ loại 2 đi"): the samurai narrator kind is dropped; the
   history videos are battles (`band`) and videos full of figures (`slide`), and the samurai stays in
   `stories/media/host/samurai/` unused unless the owner brings it back.
+  **Since 30/11/2026 one frame, `jidai`, for every history video** (the must below): `band` and `slide` stay in the
+  engine for the videos made in them and for other kinds.
+- **Must — the frame and the pictures** (owner, 30/11/2026: "khung của phần lịch sử khá là k ổn, cả phần trình bày
+  và text cũng k ổn, đề xuất cách mới, làm thử video 15s"; of the trial `2026-11-30-thu-jidai-takamatsu`, issue #112:
+  "ổn, đẩy cách làm hình lên luôn đi"). What was wrong with the old ones (seen on `odawara` and `itsukushima`): the
+  picture took a tenth of the screen in `slide`'s window and a wide band in `band`; a tall scroll put whole in a wide
+  box left its people tiny; a modern boat race stood for Motonari's crossing of 1555; a drama still cut out on white
+  and a print full of text; one man shown by two actors and a portrait; old portraits too dark and small to show a
+  face; the text small, thin and pale gold.
+  - **`"style": "jidai"`** (`news/render.py`): a black bar at the top with the `masthead` (the battle or the story,
+    12 characters at most) in big white type over a red rule, low enough to stay clear of the app's tabs; the picture
+    under it across the whole width (1080×1180), nothing beside it, its foot darkened; the scene's `era` in a red tag
+    at the top left of the picture; the headline at the foot of the picture in big type, its first row white, its
+    second yellow, with a dark outline; the captions in big white gothic type with a dark outline on the black under
+    the picture, pale until the voice reaches them; the hook in big yellow type from the foot of the picture onto the
+    black under it. Every scene carries a two-row headline (6–8 characters a row) and an `era`.
+  - **Every picture fills the frame**: no `"fit": "contain"` except for a document the line is about; a tall scroll
+    or portrait is framed on the face (`focus`), a wide print or folding screen is cut to the part the line names.
+  - **One face for one person in the whole video**: the same actor of one drama (Hideyoshi = Ikematsu Sōsuke in
+    `豊臣兄弟！`, in the library `toyotomi-hideyoshi`), or the same portrait; never two actors, or an actor and a portrait.
+  - **The right era**: no photograph of today for an event of the past; a place today only for a line about today
+    (often the last one).
+  - **Clean and sharp**: no cut-out on a white ground, no print crowded with writing, no small blurred copy; a
+    three-sheet print is cut inside one sheet, so that the white seams between the sheets do not show (the last
+    picture of the trial showed them).
+  - **Old paintings and prints only when in colour, sharp, with their people large enough to see**; the first picture
+    is still a drama still or a fine photograph (the must above).
+  - **Faces stand above the text**: the headline and the hook lie on the foot of the picture, so a face ends above
+    its lower third (the preview warns of a face under them).
 - **To start from**:
   - the `masthead` (a big title of at most 9 characters, the battle or the person; owner, 24/11/2026: "lịch sử dựng
     dạng này đẹp hơn, vì mình toàn tìm đc ảnh ngang");
@@ -851,7 +881,11 @@ videos by their frame and by the name in the seal:
   the captions on a black pill at the foot of the card; above the card the `masthead` big in yellow (the hook in its
   place while it is read, smaller); a line of words running under the card. The foot of the screen stays empty for
   TikTok's own buttons and text. No text lies on the picture.
-- `"style": "band"` — **the frame the history videos start from since 24/11/2026** (where to start, not a must,
+- `"style": "jidai"` — **the frame of every history video since 30/11/2026** (block 3, "Must — the frame and the
+  pictures"; trial `2026-11-30-thu-jidai-takamatsu`, issue #112, owner: "ổn"): the title bar, the picture across the
+  whole width, the headline and the hook on its darkened foot, big captions on the black under it. `tools/encode_test.py`
+  encodes it with the other frames.
+- `"style": "band"` — **the frame the history videos started from on 24/11/2026** (until 30/11/2026) (where to start, not a must,
   since 26/11/2026: common rule 21; owner, showing a short he liked:
   "lịch sử dựng dạng này đẹp hơn, vì mình toàn tìm đc ảnh ngang"; approved on a 30-second trial: "Dựng đi"): the
   scene's own picture, blurred and dark, fills the frame; at the top the `kicker` small between two gold rules and
