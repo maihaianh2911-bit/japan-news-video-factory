@@ -466,13 +466,68 @@ ng nhật, m đọc hook m có hiểu ko, m có ở lại k hay lướt đi". Th
 - Its issues carry `[Tin Nhật]` like kind 1 (the workflow knows that title only); the seal tells the two apart.
 
 ### 3. History
+This kind is **branch A of the history topic**: battles and the people in them. Branch B, everyday life in the Edo
+period, is another channel with no block yet (its first trial is in the plan section above); a story stands in one
+branch only.
 - **Must**: the first picture is a drama still or a fine photograph, never an old painting (owner, 24/11/2026,
   angry: "cái hook mở đầu quan trọng nhất mà lại để cái tranh cổ rõ xấu"); the gentle piano (above).
-- **One battle or one decision a video** (61–65 s since 26/11/2026; the earlier videos ran 63–138 s). A "top 3"
-  (`shingen-top3`, `nobunaga-top3`) keeps two sentences an item.
+- **Must — the script** (owner, 30/11/2026: "ổn rồi, đẩy luật lịch sử lên"; the owner's steps were followed: the
+  owner sent the views of five videos, 1,851 for `2026-11-28-odawara` against 156–403 for `shingen-top3`,
+  `yukimura-osaka`, `nobunaga-top3` and `ieyasu`, though `odawara` was posted last; two trial scripts were
+  corrected and approved). These win over every older line of this block about the script:
+  1. **One story, told as "how was it done"**: why it looked impossible → the trick or the turn → what came of it
+     (`odawara`: a castle even 謙信 and 信玄 could not take → a stone castle built in about 80 days and shown all at
+     once → the endless council inside → surrender). **No more "top 3"** (they ran 107–137 s and drew fewer views);
+     no life told age by age (`ieyasu`: one sentence for each age, the fewest views).
+  2. **The first line is one plain statement**: the name everyone knows, with numbers or a concrete contrast that
+     promise the "how" (「豊臣秀吉は、二十二万の大軍で、百年続いた北条家をわずか百日で降伏させました。」). It names
+     who, where and what. Never a riddle or wordplay (owner, of 「…和睦の約束の、たった一文字で丸裸にしました。」:
+     "ko ổn, nhất là câu mồi này"; a trick that needs the kanji to be seen, such as 惣 = すべて, is lost when heard),
+     and never a thing left unnamed (owner, of 「…力で落とせなかった城を、湖の中に閉じ込めました。」: "đã bảo k dụ
+     bằng những câu k cụ thể, k biết nhắc tới gì kiểu này mà"). Before a script is shown, ask as a Japanese viewer:
+     do I understand it, would I stay, do I already know the answer.
+  3. **Every scene has one surprising, concrete detail** (a figure, a thing, a place: the 9 km wall, the castle
+     that appeared overnight, the tea chest smashed by a cannonball). No dates for their own sake; few names the
+     audience does not know.
+  4. **A link to today when the story has one**: a word still used (小田原評定), a place people know (Edo), a thing
+     still there (the Toyotomi stone wall shown again in 2025). Never forced.
+  5. **Told in the order it happened**; the end is the last turn or the link to today, never a narrator's
+     conclusion (`yukimura-osaka` ended on 「…今も語り継がれているのです。」).
+  6. **Legends and traditional accounts may be told**; where historians now disagree, the caption says so in a ※
+     note (common rule 10).
+  7. **The kind of video follows the story**: a story full of figures → `slide` with `points` (`odawara`, the most
+     viewed); a story with one deciding scene → `band` (the frames below).
+  8. **61–65 s, measured** with `tools/readings.py` before a number is given.
+- **The models**: the video `2026-11-28-odawara`, and two trial scripts approved on 30/11/2026, not built yet (their
+  stories are free to be made; every line to be checked against its source before the build, the ※ notes named):
+  - **大坂の陣, `slide`** (64.0 s at 1.25, 16 sentences; `say` おおさかじょう in the first line):
+    二十万の大軍で囲んでも落ちなかった大坂城を、徳川家康は、和睦からわずか半年足らずで攻め落としました。1614年の冬、
+    徳川方は、豊臣秀頼と母・淀殿がこもる大坂城を囲みます。秀吉が築いた城は、何重もの堀に守られていました。真田幸村の
+    守る真田丸に攻めかかった徳川軍は、多くの兵を失います。そこで家康は、西洋から手に入れた大砲を、城に撃ち込ませ
+    ました。その一発が、淀殿の部屋の茶だんすを打ち砕きます。おびえた淀殿は、和睦を受け入れます。和睦の条件のひとつ
+    が、城のいちばん外の堀を埋めること。ところが徳川方は、内側の堀まで、一気に埋めてしまいます。大坂城に残ったのは、
+    堀のない本丸だけでした。翌年の夏、家康はふたたび大坂城に攻め寄せます。堀のない城ではもう守れず、豊臣方は城の外へ
+    打って出るしかありません。真田幸村は家康の本陣まで斬り込みますが、討ち死にします。大坂城は燃え落ち、秀頼と淀殿は
+    自害しました。徳川は、豊臣の城を覆い隠すように、その上に新しい大阪城を築きます。去年の春、その地下に眠っていた
+    豊臣の石垣が、四百十年ぶりに、人々の前に姿を見せました。
+    (※ notes: the cannonball in Yodo-dono's room is a traditional account; historians now think the inner moats were
+    filled as the treaty said. The 豊臣石垣館 opened on 1/4/2025.)
+  - **備中高松城の水攻め, `band`** (63.4 s at 1.25, 13 sentences):
+    豊臣秀吉が、12日で築いた堤防で、岡山の高松城を水攻めにすると、城主は、小舟の上で腹を切りました。1582年、織田信長
+    の命令で、秀吉は毛利方の備中高松城を攻めます。城のまわりは深い沼で、兵も馬も近づけず、ひと月攻めても落ちません。
+    そこで秀吉は、近くの村人たちにも土を運ばせ、城を囲む長い堤防を築かせました。梅雨の雨が流れ込み、城はたちまち、
+    湖に浮かぶ島になりました。助けに来た毛利の大軍も、湖を前に、手が出せません。そのさなか、京都から知らせが届きます。
+    主君・信長が、本能寺で討たれたのです。秀吉は信長の死を隠し、和睦を急ぎます。条件は、城主・清水宗治の命と引き換え
+    に、城の兵を助けること。6月4日、白い着物の宗治は、小舟で湖へこぎ出し、能の『誓願寺』を舞ってから、腹を切りました。
+    残した歌は、「浮世をば、今こそ渡れ、武士の、名を高松の、苔に残して」。その2日後、秀吉は、京都へ向けて兵を返しまし
+    た。1985年の梅雨、大雨で城跡のまわりが水につかり、あの湖が、403年ぶりに姿を現しました。
+    (※ notes: the 12 days and the length of the dike are the old accounts, some historians think it was far shorter;
+    the 1985 flood looked like the old lake, though the river did not break its banks.)
+- **One story a video** (61–65 s since 26/11/2026; the earlier videos ran 63–138 s).
 - **Must — three frames for three kinds of content** (owner, 27/11/2026: "chốt 3 khung cho 3 loại nội dung"):
-  - **a battle, two sides against each other, a "top 3"** → `band` with a `masthead`, no narrator (`sekigahara`,
-    `okehazama`, `shingen-top3`, `nobunaga-top3`);
+  - **a battle, two sides against each other** → `band` with a `masthead`, no narrator (`sekigahara`,
+    `okehazama`; the "top 3" videos `shingen-top3` and `nobunaga-top3` were made in it, and are not made any more
+    since 30/11/2026);
   - **the story of one person** (a life, a turn of a life) → `band` with the samurai narrator (`"host": {"name":
     "samurai", …}`; `hideyoshi`, `mitsuhide`; `ieyasu` of 27/11 was made before this rule, without it);
   - **a video full of figures** (troops, guns, the dead, the years) → `"slide"` with `"points"` in its scenes
