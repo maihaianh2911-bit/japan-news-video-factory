@@ -1,7 +1,7 @@
 {
   "title": "大坂城の堀を埋めさせた家康",
   "date": "2026-11-30",
-  "stage": "find",
+  "stage": "render",
   "issue": 113,
   "style": "jidai",
   "kicker": "戦国の物語",
@@ -62,8 +62,8 @@
           "pick": "12-2",
           "move": "push-in",
           "focus": [
-            0.5,
-            0.3
+            0.69,
+            0.0
           ]
         },
         {
@@ -99,8 +99,8 @@
           "pick": "4-1",
           "move": "rise",
           "focus": [
-            0.35,
-            0.4
+            0.75,
+            0.2
           ]
         }
       ],
@@ -157,8 +157,8 @@
           "pick": "13-8",
           "move": "push-in",
           "focus": [
-            0.45,
-            0.3
+            0.13,
+            0.05
           ]
         }
       ],
@@ -175,24 +175,24 @@
       ],
       "photo": [
         {
-          "pick": "17-7",
-          "move": "pan-right",
+          "pick": "18-1",
+          "move": "push-in",
           "focus": [
-            0.25,
-            0.4
+            0.5,
+            0.7
           ]
         },
         {
-          "pick": "3-1",
+          "pick": "16-20",
           "move": "push-in",
           "focus": [
-            0.25,
-            0.3
+            0.4,
+            0.5
           ]
         }
       ],
       "cut": "fade",
-      "why": "Bình phong thành Osaka và các lớp hào."
+      "why": "Bình phong thành Osaka với các lớp hào, rồi hình minh họa quân lính lấp hào (ảnh AI)."
     },
     {
       "label": "本丸だけ",
@@ -203,11 +203,11 @@
       ],
       "photo": [
         {
-          "pick": "5-1",
+          "pick": "23-1",
           "move": "push-in",
           "focus": [
-            0.2,
-            0.2
+            0.3,
+            0.1
           ]
         }
       ],
@@ -232,11 +232,11 @@
           ]
         },
         {
-          "pick": "6-1",
-          "move": "rise",
+          "pick": "24-1",
+          "move": "push-in",
           "focus": [
             0.5,
-            0.4
+            0.95
           ]
         }
       ],
@@ -315,8 +315,8 @@
           "pick": "20-2",
           "move": "push-in",
           "focus": [
-            0.6,
-            0.5
+            1.0,
+            0.17
           ]
         },
         {

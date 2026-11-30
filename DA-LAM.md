@@ -91,7 +91,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 28/11/2026 | 坂本九と妻・柏木由紀子「上を向いて歩こう」 | Sakamoto Kyu, ca sĩ Nhật duy nhất số 1 ở Mỹ, và người vợ ở lại sau tai nạn JAL 123 | #101 | `2026-11-28-sakamoto-kyu` |
 | 28/11/2026 | 人気絶頂で引退した安室奈美恵 | Amuro Namie giải nghệ ở đỉnh cao, đúng ngày ra mắt, chưa từng quay lại | #102 | `2026-11-28-amuro-namie` |
 
-## Lịch sử (18 video)
+## Lịch sử (20 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -113,6 +113,8 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 27/11/2026 | 長篠の戦い 八時間で一万人を失った最強騎馬隊 | Trận Nagashino: kỵ binh mạnh nhất mất 1 vạn người trong 8 giờ (thử khung slide) | #98 | `2026-11-27-nagashino` |
 | 28/11/2026 | 厳島の戦い 四千で二万を破った毛利元就 | Trận Itsukushima: Mōri Motonari 4 nghìn quân đánh tan 2 vạn | #99 | `2026-11-28-itsukushima` |
 | 28/11/2026 | 小田原征伐 二十二万で北条百年を終わらせた秀吉 | Hideyoshi vây Odawara: 22 vạn quân, 100 ngày, nhà Hōjō đầu hàng | #100 | `2026-11-28-odawara` |
+| 30/11/2026 | 大坂城の堀を埋めさせた家康 | Ieyasu lấp hào, chiếm thành Osaka chưa đầy nửa năm sau hòa ước | #113 | `2026-11-30-osaka-horiume` |
+| 30/11/2026 | 備中高松城の水攻め | Hideyoshi dìm thành Takamatsu, thành chủ Muneharu tự sát trên thuyền | #114 | `2026-11-30-takamatsu-mizuzeme` |
 
 ## Luật ngầm (1 video)
 

@@ -23,3 +23,4 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `drama-toyotomi-oguri-dark-hall.jpg` | Phim 豊臣兄弟!: Nobunaga trong điện tối, gườm gườm | 1200×800 | crank-in.net | 2026-11-26-nobunaga-top3 |
 | `drama-toyotomi-oguri-standing-hall.jpg` | Phim 豊臣兄弟!: Nobunaga đứng trong điện, quân lính quỳ | 1220×813 | chunichi.co.jp | 2026-11-26-nobunaga-top3 |
 | `drama-ieyasu-okada-armor.jpg` | Phim どうする家康: Nobunaga (Okada Junichi) áo giáp vàng, cận mặt | 1200×800 | oricon.co.jp | 2026-11-27-nagashino |
+| `drama-toyotomi-oguri-honnoji-flames.jpg` | Phim 豊臣兄弟!: Nobunaga (Oguri Shun) máu me giữa lửa chùa Honnō-ji | 1200×800 | yomiuri.co.jp | 2026-11-30-takamatsu-mizuzeme |

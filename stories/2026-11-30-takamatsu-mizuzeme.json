@@ -1,7 +1,7 @@
 {
   "title": "備中高松城の水攻め",
   "date": "2026-11-30",
-  "stage": "find",
+  "stage": "render",
   "issue": 114,
   "style": "jidai",
   "kicker": "戦国の物語",
@@ -50,7 +50,27 @@
           "text": "豊臣秀吉が、12日で築いた堤防で、岡山の高松城を水攻めにすると、城主は、小舟の上で腹を切りました。",
           "quote": true
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "3-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "pick": "6-19",
+          "move": "push-in",
+          "focus": [
+            0.3,
+            0.0
+          ]
+        }
+      ],
+      "cut": "hard",
+      "why": "Hideyoshi (Ikematsu Sōsuke, 豊臣兄弟!) gào giữa mưa, rồi tranh Muneharu trên thuyền."
     },
     {
       "label": "高松城",
@@ -58,7 +78,19 @@
       "headline": "毛利方の\n備中高松城",
       "lines": [
         "1582年、織田信長の命令で、秀吉は毛利方の備中高松城を攻めます。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "12-1",
+          "move": "push-in",
+          "focus": [
+            0.6,
+            0.5
+          ]
+        }
+      ],
+      "cut": "slide",
+      "why": "Tranh trận đánh thành Takamatsu."
     },
     {
       "label": "沼の城",
@@ -66,7 +98,19 @@
       "headline": "兵も馬も\n近づけない",
       "lines": [
         "城のまわりは深い沼で、兵も馬も近づけず、ひと月攻めても落ちません。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "6-21",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Tranh quân lính lội nước quanh thành."
     },
     {
       "label": "堤防",
@@ -74,7 +118,19 @@
       "headline": "村人に\n土を運ばせる",
       "lines": [
         "そこで秀吉は、近くの村人たちにも土を運ばせ、城を囲む長い堤防を築かせました。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "11-5",
+          "move": "push-in",
+          "focus": [
+            0.6,
+            0.5
+          ]
+        }
+      ],
+      "cut": "slide",
+      "why": "Tranh dân làng chở đất đắp đê."
     },
     {
       "label": "湖",
@@ -82,7 +138,19 @@
       "headline": "城が\n湖の島に",
       "lines": [
         "梅雨の雨が流れ込み、城はたちまち、湖に浮かぶ島になりました。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "16-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "cut": "dip",
+      "why": "Tranh Yoshitora: thành Takamatsu giữa hồ (một tấm, không có đường nối)."
     },
     {
       "label": "援軍",
@@ -90,7 +158,19 @@
       "headline": "毛利の大軍も\n手が出せない",
       "lines": [
         "助けに来た毛利の大軍も、湖を前に、手が出せません。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "11-7",
+          "move": "pan-right",
+          "focus": [
+            0.3,
+            0.5
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Tranh các đạo quân đứng nhìn hồ."
     },
     {
       "label": "本能寺",
@@ -99,7 +179,19 @@
       "lines": [
         "そのさなか、京都から知らせが届きます。",
         "主君・信長が、本能寺で討たれたのです。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "14-3",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "cut": "flash",
+      "why": "Nobunaga (Oguri Shun, 豊臣兄弟!) giữa lửa chùa Honnō-ji."
     },
     {
       "label": "和睦",
@@ -108,7 +200,27 @@
       "lines": [
         "秀吉は信長の死を隠し、和睦を急ぎます。",
         "条件は、城主・清水宗治の命と引き換えに、城の兵を助けること。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "2-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "pick": "16-1",
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "cut": "slide",
+      "why": "Hideyoshi cầm lá thư báo tin, mặt lạnh lại; rồi thành Takamatsu với binh lính bên trong."
     },
     {
       "label": "切腹",
@@ -116,7 +228,27 @@
       "headline": "小舟の上で\n腹を切る",
       "lines": [
         "6月4日、白い着物の宗治は、小舟で湖へこぎ出し、能の『誓願寺』を舞ってから、腹を切りました。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "6-22",
+          "move": "push-in",
+          "focus": [
+            1.0,
+            0.5
+          ]
+        },
+        {
+          "pick": "6-19",
+          "move": "push-in",
+          "focus": [
+            0.3,
+            0.0
+          ]
+        }
+      ],
+      "cut": "dip",
+      "why": "Chiếc thuyền giữa hồ, Muneharu trên thuyền."
     },
     {
       "label": "辞世",
@@ -124,7 +256,27 @@
       "headline": "宗治の\n辞世の歌",
       "lines": [
         "残した歌は、「浮世をば、今こそ渡れ、武士の、名を高松の、苔に残して」。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "6-17",
+          "move": "push-in",
+          "focus": [
+            0.86,
+            0.0
+          ]
+        },
+        {
+          "pick": "6-18",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.25
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Tranh chiếc thuyền và gia thần của Muneharu."
     },
     {
       "label": "大返し",
@@ -132,7 +284,19 @@
       "headline": "京都へ\n兵を返す",
       "lines": [
         "その2日後、秀吉は、京都へ向けて兵を返しました。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "4-1",
+          "move": "push-in",
+          "focus": [
+            0.86,
+            0.0
+          ]
+        }
+      ],
+      "cut": "zoom",
+      "why": "Hideyoshi (Ikematsu) phi ngựa quay về Kyoto."
     },
     {
       "label": "1985年",
@@ -140,7 +304,31 @@
       "headline": "403年ぶりの\n湖",
       "lines": [
         "1985年の梅雨、大雨で城跡のまわりが水につかり、あの湖が、403年ぶりに姿を現しました。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "17-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "8-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Ảnh trận ngập 1985, rồi tranh cái hồ năm 1582."
     }
-  ]
+  ],
+  "music": {
+    "pick": "15-1",
+    "volume": 0.7
+  }
 }

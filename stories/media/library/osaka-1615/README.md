@@ -10,3 +10,4 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `summer-screen-battle.jpg` | Bình phong trận Osaka mùa hè: thành và trận đánh | 2400×2021 | osakacastle.net | 2026-11-24-yukimura-osaka |
 | `summer-screen-castle-keep.jpg` | Bình phong trận Osaka mùa hè: tháp thành Osaka | 1920×1665 | Several painters commissioned by Kuroda Nagamasa. / Public domain | 2026-11-24-yukimura-osaka |
 | `summer-screen-castle-clouds.jpg` | Bình phong: thành Osaka giữa mây vàng | 2400×2293 | osakacastle.net | 2026-11-24-yukimura-osaka |
+| `summer-screen-keep-one-panel.jpg` | Bình phong trận Osaka mùa hè: tháp thành, một tấm (không có đường nối) | 1140×1665 | Several painters commissioned by Kuroda Nagamasa. / Public domain | 2026-11-30-osaka-horiume |

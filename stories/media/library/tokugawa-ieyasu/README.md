@@ -22,3 +22,4 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `drama-ieyasu-young-grass.jpg` | Phim どうする家康: Ieyasu trẻ giữa đồng cỏ | 600×400 | tvfan.kyodo.co.jp | 2026-11-27-ieyasu |
 | `drama-ieyasu-old-camp.jpg` | Phim どうする家康: Ieyasu già trong doanh trại (logo NHK góc phải) | 640×427 | tvguide.or.jp | 2026-11-27-ieyasu |
 | `nikko-yomeimon.jpg` | Cổng Yōmeimon đền Tōshōgū ở Nikkō | 2400×1800 | nikko-kankou.org | 2026-11-27-ieyasu |
+| `drama-ieyasu-matsumoto-old-osaka-field.jpg` | Phim どうする家康: Ieyasu già (Matsumoto Jun) đứng trước công sự trận Osaka | 1200×800 | oricon.co.jp | 2026-11-30-osaka-horiume |
