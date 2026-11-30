@@ -33,6 +33,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [edo-zeni](edo-zeni/README.md) | 3 |
 | [energy](energy/README.md) | 3 |
 | [enthronement-parade-2019](enthronement-parade-2019/README.md) | 2 |
+| [eto-jun](eto-jun/README.md) | 1 |
 | [frb](frb/README.md) | 1 |
 | [gaimusho](gaimusho/README.md) | 1 |
 | [gakushuin](gakushuin/README.md) | 4 |
@@ -40,6 +41,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [hanae-mori](hanae-mori/README.md) | 1 |
 | [hieizan](hieizan/README.md) | 2 |
 | [hisahito](hisahito/README.md) | 8 |
+| [hisai-omimai](hisai-omimai/README.md) | 18 |
 | [hokuto-kensuke](hokuto-kensuke/README.md) | 10 |
 | [honnoji](honnoji/README.md) | 2 |
 | [ichikawa-danjuro](ichikawa-danjuro/README.md) | 2 |
@@ -88,11 +90,14 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [nakata-atsuhito](nakata-atsuhito/README.md) | 3 |
 | [nakata-takehito](nakata-takehito/README.md) | 2 |
 | [naruhito](naruhito/README.md) | 22 |
-| [naruhito-masako](naruhito-masako/README.md) | 30 |
+| [naruhito-masako](naruhito-masako/README.md) | 32 |
 | [nomura-sachiyo](nomura-sachiyo/README.md) | 11 |
 | [oda-nobunaga](oda-nobunaga/README.md) | 17 |
 | [oichi](oichi/README.md) | 1 |
 | [okehazama-1560](okehazama-1560/README.md) | 5 |
+| [okinawa](okinawa/README.md) | 10 |
+| [okinawa-1945](okinawa-1945/README.md) | 2 |
+| [okinawa-1975](okinawa-1975/README.md) | 9 |
 | [one-karubi](one-karubi/README.md) | 5 |
 | [osaka-1615](osaka-1615/README.md) | 4 |
 | [otani-yoshitsugu](otani-yoshitsugu/README.md) | 1 |
@@ -119,6 +124,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [toyotomi-hideyoshi](toyotomi-hideyoshi/README.md) | 17 |
 | [tsukiyama-dono](tsukiyama-dono/README.md) | 1 |
 | [uesugi-kenshin](uesugi-kenshin/README.md) | 1 |
+| [unzen-1991](unzen-1991/README.md) | 1 |
 | [watabe-ken](watabe-ken/README.md) | 5 |
 | [yamanakako](yamanakako/README.md) | 1 |
 | [yamazaki-1582](yamazaki-1582/README.md) | 2 |

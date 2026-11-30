@@ -4,7 +4,7 @@
  "style": "story",
  "source": "琉球新報、プレジデントオンライン、NEWSポストセブン",
  "date": "2026-11-29",
- "stage": "find",
+ "stage": "render",
  "kicker": "皇室の物語",
  "voice": 2.4,
  "pace": {
@@ -96,10 +96,10 @@
    ],
    "photo": [
     {
-     "pick": "9-8",
+     "pick": "3-10",
      "focus": [
-      0.45,
-      0.5
+      0.5,
+      0.3
      ],
      "move": "pull-back"
     },
@@ -113,7 +113,7 @@
     }
    ],
    "cut": "dip",
-   "why": "Lùi về 1945: hàng dân thường đi giữa lính Mỹ, rồi những người dân ngồi bên đường."
+   "why": "Lùi về 1945: những cậu bé bị đưa ra trận rồi bị bắt, và người dân ngồi bên đường giữa chiến trường."
   },
   {
    "label": "覚悟",
@@ -285,12 +285,20 @@
      "move": "push-in"
     },
     {
-     "pick": "20-5",
+     "pick": "33-2",
      "focus": [
-      0.5,
-      0.6
+      0.45,
+      0.3
      ],
      "move": "pull-back"
+    },
+    {
+     "pick": "33-11",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push-in"
     },
     {
      "pick": "15-10",
@@ -303,7 +311,7 @@
     }
    ],
    "cut": "page",
-   "why": "Năm 1993, đã là Thiên hoàng, ông trở lại đặt hoa; bia khắc tên người chết; rồi bia khắc bài thơ tiếng Okinawa của ông."
+   "why": "Năm 1993, đã là Thiên hoàng, ông trở lại đặt hoa ở tháp Himeyuri; gương mặt hai người năm ấy; nghĩa trang người chết trong chiến tranh; rồi bia khắc bài thơ tiếng Okinawa của ông."
   },
   {
    "label": "43年後",
