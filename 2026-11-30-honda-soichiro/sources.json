@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 66.32,
+  "duration_seconds": 64.38,
   "release": {
     "url": "",
     "published": "2026-11-30",
@@ -239,7 +239,10 @@
       "visual": "photo",
       "value": "",
       "evidence": "",
-      "say": [],
+      "say": [
+        "ところが1945年、三河地震でその工場が崩れ落ちます。",
+        "宗一郎は会社を売り払い、1年間何もせずに過ごしました。"
+      ],
       "cut": "flash",
       "why": "Nhà sập trong động đất Mikawa, rồi Honda ngồi cười.",
       "era": "1945年",
@@ -262,7 +265,10 @@
       "visual": "photo",
       "value": "",
       "evidence": "",
-      "say": [],
+      "say": [
+        "そして戦後、軍が使っていた小さなエンジンを拾い集めて自転車に取り付けます。",
+        "「バタバタ」と呼ばれたその自転車が、ホンダの始まりです。"
+      ],
       "cut": "slide",
       "why": "Chiếc xe đạp gắn máy kiểu A.",
       "era": "戦後",
@@ -284,7 +290,9 @@
       "visual": "photo",
       "value": "",
       "evidence": "",
-      "say": [],
+      "say": [
+        "1961年、ホンダが車を作ろうとすると、通産省はトヨタや日産のような、いまある会社にしか車を作らせない法律を作ろうとします。"
+      ],
       "cut": "fade",
       "why": "Honda đầu thập niên 1960, rồi chiếc Toyopet Crown: xe của hãng đã có sẵn.",
       "era": "1961年",
@@ -327,7 +335,9 @@
       "visual": "photo",
       "value": "",
       "evidence": "",
-      "say": [],
+      "say": [
+        "そしてわずか4か月半でスポーツカーと軽トラックを作り上げ、法案は一度も通りませんでした。"
+      ],
       "cut": "slide",
       "why": "Xe thể thao S500 và xe tải nhẹ T360.",
       "era": "1963年",
@@ -349,7 +359,9 @@
       "visual": "photo",
       "value": "",
       "evidence": "",
-      "say": [],
+      "say": [
+        "4年後、ホンダのF1マシンは標高2000メートルを超えるメキシコで世界の強豪を抑え、初優勝します。"
+      ],
       "cut": "zoom",
       "why": "RA272 chạy ở Mexico 1965, rồi đám đông vây quanh xe về nhất.",
       "era": "1965年",
