@@ -43,6 +43,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [hisahito](hisahito/README.md) | 8 |
 | [hisai-omimai](hisai-omimai/README.md) | 18 |
 | [hokuto-kensuke](hokuto-kensuke/README.md) | 10 |
+| [honda-soichiro](honda-soichiro/README.md) | 16 |
 | [honnoji](honnoji/README.md) | 2 |
 | [ichikawa-danjuro](ichikawa-danjuro/README.md) | 2 |
 | [iijima-ai](iijima-ai/README.md) | 2 |
