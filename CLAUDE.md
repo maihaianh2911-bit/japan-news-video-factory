@@ -702,6 +702,46 @@ thread below, which win over the older lines of this block.
 - First video: `2026-11-24-naruhito-oyamoto` (issue #66), made under the rule of 24/11/2026.
 
 ### 7. Business people and politicians
+This kind is **branch A of the business topic** ("the father of …"); branch B, the rise and fall of a company, is
+another channel. **The rules of 30/11/2026 below win over every older line of this block** (the owner's steps:
+the three videos `panasonic-konosuke`, `daiso-yano`, `shinkansen-sogo` were posted and drew no views, "tỉ lệ xem hết
+ko quá 10%, thường lướt đi ngay"; a Walkman trial was turned down, "ko hay"; the Honda trial below was approved,
+"ok dựng ngầm").
+- **Must — the subject**: big, familiar Japanese companies and great scientists the Japanese audience knows well
+  (owner: "chọn các tập đoàn lớn, quen thuộc, hoặc các khoa học gia lớn đc ng nhật biết đến nhiều ấy"): Toyota,
+  Honda, Sony, Nintendo, Uniqlo, Nissin; 野口英世, 北里柴三郎, 湯川秀樹, 牧野富太郎, 山中伸弥.
+- **Must — the script**:
+  1. **The first line names the person and the company**: `<company>の生みの親・<name>は…` (owner, of a hook without
+     the name: "cả cái hook còn đéo m nhắc đến nhân vật chính, tài thật"), with the boldest concrete fact and a
+     number or a contrast (「ホンダの生みの親・本田宗一郎がトヨタに納めた部品は、50本のうち47本が突き返されました。」).
+     It never gives away the whole point: a hook that told the founder's refused funeral and its reason left nothing
+     to wait for, and spent the best card in the first second.
+  2. **Every sentence is something someone did or said**: no profile line (「鍛冶屋の息子に生まれた…」 right after
+     the hook stopped the story), no bridge, no line that says the hook again (owner: "cái quy tắc tránh viết những
+     câu vô nghĩa đâu rồi").
+  3. **The shape: a chain of blows and comebacks, told with force** (the owner's model, a Vietnamese short on 本田宗一郎
+     sent on 30/11/2026: "kênh này làm theo kịch bản này đc k"). In 61–65 s: **three blows**, each a scene of three or
+     four sentences, each heavier than the one before, tied by one thread (Toyota rejecting his parts → the law that
+     would have kept the car trade for Toyota and Nissan). Not a whole life, not nine events of one sentence each.
+  4. **The end is a real, concrete detail** (the telegram 「来た、見た、勝った」), not today's sales figure with a
+     question to the viewer (the three videos without views all ended so), not a motto.
+  5. **Told as it was**: what the model exaggerates is told true (a bill that failed three times, not a ban; the
+     factory destroyed by the 三河地震), and what is only retold goes in a ※ note.
+  6. 61–65 s, measured with `tools/readings.py` before a number is given.
+- **The model** (63.6 s at 1.25, 13 sentences; ※ notes: the 3 of 50 and the school are told in many sources; 「バカヤロー」
+  and the telegram are retold, Honda's own page heads the RA272 with 「来た見た勝った」):
+  ホンダの生みの親・本田宗一郎がトヨタに納めた部品は、50本のうち47本が突き返されました。大学の教授に調べてもらうと、
+  金属の配合が間違っていました。30歳を過ぎた宗一郎は、若い学生にまじって教室の椅子に座り、金属を一から学び直します。
+  そして、トヨタの検査を通る部品を作り上げました。ところが1945年、三河地震で、その工場が崩れ落ちます。宗一郎は会社
+  を売り払い、1年間、何もせずに過ごしました。そして戦後、軍が使っていた小さなエンジンを拾い集めて、自転車に取り付け
+  ます。「バタバタ」と呼ばれたその自転車が、ホンダの始まりです。1961年、ホンダが車を作ろうとすると、通産省は、トヨタ
+  や日産のような、いまある会社にしか車を作らせない法律を作ろうとします。宗一郎は役所に乗り込み、役人を「バカヤロー」
+  と怒鳴りつけました。そしてわずか4か月半で、スポーツカーと軽トラックを作り上げ、法案は一度も通りませんでした。4年後、
+  ホンダのF1マシンは、標高2000メートルを超えるメキシコで世界の強豪を抑え、初優勝します。チームの監督が日本の本社に
+  打った電報は、短いものでした。「来た、見た、勝った」。
+- **The frame**: the Honda video is made in `jidai` (the big picture and big text of the history kind), without the
+  Shiba narrator: the three videos in `band` with the Shiba drew none, their picture a third of the screen and their
+  text small. Claude's choice for this video; the owner judges it on the video.
 - **The chat of this kind** (owner, 26/11/2026: "Kênh này sẽ làm về doanh nhân, chính trị gia như tao đã dán ở chat
   khác") makes videos of business people, politicians and the like only. It began with a Vietnamese short the
   owner showed (a presenter at the foot, the pictures above, a big title between them: "Cha đẻ của TĐ Phú
