@@ -1,14 +1,24 @@
 {
  "title": "京アニ放火殺人事件（新しい事件の枠・試作10秒）",
  "date": "2026-11-30",
- "stage": "find",
+ "stage": "render",
  "issue": 117,
  "style": "jiken",
  "kicker": "日本を震撼させた事件",
  "masthead": "京アニ放火殺人事件",
  "voice": 2.4,
- "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15},
- "fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance": true},
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
  "searches": [
   "web:京アニ 放火 第1スタジオ 黒煙 => black smoke rising from a burning three-storey building",
   "web:京都アニメーション 火災 2019 煙 => a building on fire with thick smoke in a Japanese town",
@@ -26,22 +36,79 @@
    "era": "2019年7月18日",
    "headline": "ガソリンで\n36人を殺害",
    "lines": [
-    {"text": "2019年、青葉真司は、京都アニメーションのスタジオにガソリンをまいて火をつけ、36人を殺しました。", "say": "2019年、あおばしんじは、京都アニメーションのスタジオにガソリンをまいて火をつけ、36人を殺しました。", "quote": true}
-   ]
+    {
+     "text": "2019年、青葉真司は、京都アニメーションのスタジオにガソリンをまいて火をつけ、36人を殺しました。",
+     "say": "2019年、あおばしんじは、京都アニメーションのスタジオにガソリンをまいて火をつけ、36人を殺しました。",
+     "quote": true
+    }
+   ],
+   "photo": [
+    {
+     "pick": "1-5",
+     "move": "push-in",
+     "focus": [
+      0.62,
+      0.42
+     ]
+    },
+    {
+     "pick": "3-15",
+     "move": "push-in",
+     "focus": [
+      0.35,
+      0.4
+     ]
+    }
+   ],
+   "cut": "hard",
+   "why": "Mở bằng xưởng phim đang bốc khói (ảnh từ trên cao), rồi mặt Aoba trên cáng khi bị bắt."
   },
   {
    "label": "被害",
    "era": "京都市伏見区",
    "headline": "32人が\n重軽傷",
-   "lines": ["32人が重軽傷を負いました。"]
+   "lines": [
+    "32人が重軽傷を負いました。"
+   ],
+   "photo": [
+    {
+     "pick": "5-2",
+     "move": "pan-right",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Xe cứu hỏa trước tòa nhà cháy đen: con số người bị thương."
   },
   {
    "label": "動機",
    "era": "動機",
    "headline": "理由は\n「盗まれた」",
    "lines": [
-    {"text": "理由は、自分の小説を、京アニに盗まれたという思い込みでした。", "say": "理由は、自分の小説を、きょうアニに盗まれたという思い込みでした。"}
-   ]
+    {
+     "text": "理由は、自分の小説を、京アニに盗まれたという思い込みでした。",
+     "say": "理由は、自分の小説を、きょうアニに盗まれたという思い込みでした。"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "3-14",
+     "move": "push-in",
+     "focus": [
+      0.42,
+      0.42
+     ]
+    }
+   ],
+   "cut": "flash",
+   "why": "Cận mặt Aoba khi nói ra lý do."
   }
- ]
+ ],
+ "music": {
+  "pick": "9-1",
+  "volume": 0.7
+ }
 }
