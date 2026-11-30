@@ -1,0 +1,147 @@
+[
+ {
+  "k": 1,
+  "query": "file:stories/media/2026-11-30-thu-kaidan-hasshaku/hook-warai.mp4",
+  "results": [
+   {
+    "title": "hook-warai.mp4",
+    "page": "",
+    "width": 1276,
+    "height": 720,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "clip from the source video: stories/media/2026-11-30-thu-kaidan-hasshaku/hook-warai.mp4",
+    "file": "1-1.jpg",
+    "clip": "1-1.mp4",
+    "seconds": 4.84
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "file:stories/media/2026-11-30-thu-kaidan-hasshaku/onna-ushiro.mp4",
+  "results": [
+   {
+    "title": "onna-ushiro.mp4",
+    "page": "",
+    "width": 1276,
+    "height": 720,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "clip from the source video: stories/media/2026-11-30-thu-kaidan-hasshaku/onna-ushiro.mp4",
+    "file": "2-1.jpg",
+    "clip": "2-1.mp4",
+    "seconds": 3.0
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "file:stories/media/2026-11-30-thu-kaidan-hasshaku/onna-sora.mp4",
+  "results": [
+   {
+    "title": "onna-sora.mp4",
+    "page": "",
+    "width": 1276,
+    "height": 720,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "clip from the source video: stories/media/2026-11-30-thu-kaidan-hasshaku/onna-sora.mp4",
+    "file": "3-1.jpg",
+    "clip": "3-1.mp4",
+    "seconds": 1.6
+   }
+  ]
+ },
+ {
+  "k": 4,
+  "query": "file:stories/media/2026-11-30-thu-kaidan-hasshaku/jiisan-kao.mp4",
+  "results": [
+   {
+    "title": "jiisan-kao.mp4",
+    "page": "",
+    "width": 1276,
+    "height": 720,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "clip from the source video: stories/media/2026-11-30-thu-kaidan-hasshaku/jiisan-kao.mp4",
+    "file": "4-1.jpg",
+    "clip": "4-1.mp4",
+    "seconds": 2.6
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "file:stories/media/2026-11-30-thu-kaidan-hasshaku/jiisan.mp4",
+  "results": [
+   {
+    "title": "jiisan.mp4",
+    "page": "",
+    "width": 1276,
+    "height": 720,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "clip from the source video: stories/media/2026-11-30-thu-kaidan-hasshaku/jiisan.mp4",
+    "file": "5-1.jpg",
+    "clip": "5-1.mp4",
+    "seconds": 5.64
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "music:Satie Gnossienne piano",
+  "results": [
+   {
+    "title": "File:Satie - Gnossienne 1.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:Satie_-_Gnossienne_1.ogg",
+    "size": 3578022,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Composer: Erik Satie Performer: La Pianista",
+    "description": "French composer Erik Satie created several works for the piano entitled Gnossienne. This is the first piece in a set of three published in 1893, and the first piece of what ultimately became seven works that shared the name Gnossienne. This rendition was performed by La Pianista.",
+    "file": "6-1.ogg",
+    "seconds": 218.0
+   },
+   {
+    "title": "File:Gnossienne 3 (Satie).ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gnossienne_3_(Satie).ogg",
+    "size": 2659757,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Composer: Erik Satie Performer: La Pianista",
+    "description": "French composer Erik Satie created several works for the piano entitled Gnossienne. This is the third piece in a set of three published in 1893, and the third piece of what ultimately became seven works that shared the name Gnossienne. This rendition was performed by the La Pianista.",
+    "file": "6-2.ogg",
+    "seconds": 162.7
+   },
+   {
+    "title": "File:Gnossienne 2 (Satie).ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gnossienne_2_(Satie).ogg",
+    "size": 1673037,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Composer: Erik Satie Performer: La Pianista",
+    "description": "French composer Erik Satie created several works for the piano entitled Gnossienne. This is the second piece in a set of three published in 1893, and the second piece of what ultimately became seven works that shared the name Gnossienne. This rendition was performed by the La Pianista.",
+    "file": "6-3.ogg",
+    "seconds": 101.6
+   },
+   {
+    "title": "File:Gnossienne 5 (Satie).ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gnossienne_5_(Satie).ogg",
+    "size": 3012321,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Composer: Erik Satie Performer: La Pianista",
+    "description": "French composer Erik Satie created several works for the piano entitled Gnossienne. This is the second piece in a set of three composed before the three works explicitly titled Gnossienne, but not published until after the composer's death, and not originally titled Gnossienne or numbered as such, a",
+    "file": "6-4.ogg",
+    "seconds": 172.3
+   }
+  ]
+ }
+]
