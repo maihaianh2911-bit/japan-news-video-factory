@@ -1,0 +1,138 @@
+{
+ "title": "トヨタ帝国の誕生 織機工場の片隅から世界一へ",
+ "date": "2026-11-30",
+ "stage": "find",
+ "issue": 116,
+ "style": "full",
+ "kicker": "企業の物語",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "wiki:豊田喜一郎",
+  "wiki:豊田佐吉",
+  "wiki:トヨタ自動車",
+  "wiki:トヨタ産業技術記念館",
+  "web:豊田喜一郎 写真 => a portrait photograph of a Japanese man with round glasses",
+  "web:豊田自動織機製作所 刈谷 自動車部 昭和 => an old Japanese factory building in the 1930s",
+  "web:G型自動織機 豊田佐吉 => an old automatic weaving loom machine",
+  "web:トヨダAA型乗用車 1936 => a black 1930s sedan car",
+  "web:フォード 組立ライン 1930年代 => a 1930s American car assembly line with many workers",
+  "web:トヨタ 挙母工場 1938 昭和 => an old car factory in Japan with workers",
+  "web:トヨタ 生産ライン 工場 => a modern car factory assembly line with workers",
+  "web:トヨタ かんばん 部品箱 => a card attached to a box of car parts on a shelf",
+  "web:トヨタ アンドン ひも 生産ライン => a cord hanging above a car assembly line",
+  "web:ランドクルーザー 悪路 砂漠 => an SUV driving through rough desert terrain",
+  "web:ハイラックス 過酷 走破 => a pickup truck in a harsh landscape",
+  "web:アメリカ 新車 在庫 駐車場 大量 => rows of many unsold new cars in a huge parking lot",
+  "web:トヨタ 本社 豊田市 => the Toyota headquarters building in Japan",
+  "web:トヨタ 改善 現場 作業員 => factory workers discussing improvements at a car plant",
+  "music:Chopin Nocturne piano",
+  "web:トヨタ産業技術記念館 赤レンガ 外観 => a red brick factory building",
+  "web:豊田喜一郎 自動車 試作 => a Japanese engineer with an early car",
+  "web:トヨタ 1950年代 工場 クラウン 生産 => an old car production line in the 1950s",
+  "web:トヨタ 世界販売 ランドクルーザー アフリカ => a Toyota SUV in Africa",
+  "web:大野耐一 => a portrait of an elderly Japanese engineer",
+  "web:デトロイト 自動車工場 1950年代 => a big American car factory in the 1950s"
+ ],
+ "scenes": [
+  {
+   "label": "始まり",
+   "era": "1933年",
+   "headline": "織機工場の\n片隅から",
+   "lines": [
+    {
+     "text": "トヨタの創業者・豊田喜一郎が車づくりを始めたのは、父の織機工場の、狭い片隅でした。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "遅れ",
+   "era": "昭和初め",
+   "headline": "欧米に\n何十年も遅れ",
+   "lines": [
+    "資源に乏しい日本は、機械の技術で、欧米の大企業に何十年も遅れていました。"
+   ]
+  },
+  {
+   "label": "重圧",
+   "era": "1930年代",
+   "headline": "生き残りを\nかけた重圧",
+   "lines": [
+    "喜一郎は、生き残りをかけた重圧を背負っていました。"
+   ]
+  },
+  {
+   "label": "考え方",
+   "era": "1930年代",
+   "headline": "ムダを\n徹底的になくす",
+   "lines": [
+    "力強さや速さを夢見る人たちと違い、この物静かな技術者には、恐ろしい考え方がありました。",
+    "どんなに小さなムダも、徹底的になくすこと。"
+   ]
+  },
+  {
+   "label": "帝国へ",
+   "era": "戦後",
+   "headline": "トヨタ帝国の\n誕生",
+   "lines": [
+    "その考えが、やがて、欧米を震え上がらせる作り方を生みます。",
+    "ここから、トヨタ帝国の誕生を、一気に振り返ります。"
+   ]
+  },
+  {
+   "label": "カイゼン",
+   "era": "戦後",
+   "headline": "終わりのない\n改善",
+   "lines": [
+    "トヨタの躍進を支えたのは、派手なデザインではなく、終わりのない改善、「カイゼン」でした。",
+    "それが、丈夫さの限界を、次々に打ち破っていきます。"
+   ]
+  },
+  {
+   "label": "JIT",
+   "era": "1950年代",
+   "headline": "ジャスト・\nイン・タイム",
+   "lines": [
+    "ライバルが大量に作って倉庫を在庫で埋めるなか、トヨタは「ジャスト・イン・タイム」を取り入れます。",
+    "必要なものを、必要なときに、必要なだけ作る仕組みです。"
+   ]
+  },
+  {
+   "label": "世界へ",
+   "era": "世界へ",
+   "headline": "壊れない車",
+   "lines": [
+    "こうしてトヨタの車は「壊れない車」と呼ばれ、その信頼で、黙々と世界のシェアを奪っていきました。"
+   ]
+  },
+  {
+   "label": "歩み",
+   "era": "いま",
+   "headline": "片隅から\n世界へ",
+   "lines": [
+    "織機工場の片隅から始まったトヨタの歩みは、厳しい教えを残しています。"
+   ]
+  },
+  {
+   "label": "教え",
+   "era": "いま",
+   "headline": "毎日1%の\n改善",
+   "lines": [
+    "派手な発明で、先頭を走る必要はありません。",
+    "容赦のない規律と、毎日1%の改善が、どんな巨人の強みも打ち砕くのです。"
+   ]
+  }
+ ]
+}
