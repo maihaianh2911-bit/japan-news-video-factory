@@ -318,6 +318,9 @@ here and pushed, or the next chat starts without it. This repo makes:
   films and stories (8).
 
 ## The rules of each kind of video (owner, 26/11/2026: "oke ổn") — one block a kind
+**The block numbers are not the channel numbers** (the owner names a chat by its channel number, "kênh 13"): each
+heading below ends with its CHANNEL; take the block whose heading names the channel the owner said, never the block
+with the same number. Channels 2, 10, 11 and 12 have no block here: they are made in `japan-remix-video-factory`.
 Each chat makes one kind: it follows the common rules above and its own block here, and never borrows another
 kind's block (common rule 4). In a block, **must** is what the owner said for that kind; **to start from** is a
 suggestion, because the look of a video is chosen for that video (common rule 21). These blocks win over any
@@ -382,7 +385,7 @@ deleted (common rule 18).
   channel 3, kind 6 channel 4, kind 3 channel 5, kind 3B channel 6, kind 10 channel 8, kind 11 channel 13, kind 12
   channel 14.
 
-### 1. The Japanese imperial family
+### 1. The Japanese imperial family — CHANNEL 1
 - **Must — the subject**: the Japanese imperial family only (owner, 25/11/2026: "Chat này vẫn chỉ làm hoàng gia
   nhật"; before, angry at a story of a singer: "mày làm hoàng gia nhật cơ mà"): 天皇家, 秋篠宮家, the princesses
   who left it, the emperors and empresses of the past; never a foreign royal family (channel 10 of
@@ -447,7 +450,7 @@ deleted (common rule 18).
   the owner's model script of 24/11/2026 ("When the owner sends an original video").
 - The seal: `皇室の物語` (`皇室の話題` for news of the day).
 
-### 2 and 6. Famous people: the writing of both branches (owner, 30/11/2026)
+### 2 and 6. Famous people: the writing of both branches (owner, 30/11/2026) — CHANNELS 3 AND 4
 The famous-people topic has two branches: A, a couple or a family round one moment (block 2), and B, a whole life
 (block 6). Their writing was set together on 30/11/2026 (owner, after the list below was shown: "đc, đẩy 2 luật lên
 đi"). How it came: four drafts of a life of 志村けん were turned down ("vẫn ko ra gì", "nghe nó đéo liên quan gì đến
@@ -479,7 +482,7 @@ ng nhật, m đọc hook m có hiểu ko, m có ở lại k hay lướt đi". Th
 8. **The subject is free**: a death and a loss draw views as a love story does (`nakao-ikenami` and `danjuro-mao`
    are both about a death).
 
-### 2. Stars
+### 2. Stars — CHANNEL 3
 - **Must — the subject**: the love and married life of famous Japanese people — Showa stars, actors, singers,
   athletes: couples, a marriage, a loss, a promise kept (the growth plan the owner accepted on 25/11/2026: "Ok từ
   ngày mai hãy cải thiện"; the kind of story that drew views, `masako-rikon`). No beauty tips, backstage gossip
@@ -555,7 +558,7 @@ ng nhật, m đọc hook m có hiểu ko, m có ở lại k hay lướt đi". Th
   videos with views and 3–4 others.
 - Its issues: `python tools/video_issue.py 3 …` (title `[3. Người nổi tiếng A] …`), never kind 1's `[1. Hoàng gia Nhật]`.
 
-### 3. History
+### 3. History — CHANNEL 5
 This kind is **branch A of the history topic**: battles and the people in them. Branch B, everyday life in the Edo
 period, is another channel (block 3B); a story stands in one branch only.
 - **Must**: the first picture is a drama still or a fine photograph, never an old painting (owner, 24/11/2026,
@@ -680,7 +683,7 @@ period, is another channel (block 3B); a story stands in one branch only.
     二万五千の大軍を打ち破りました。」).
 - The seal by the period of the story: `戦国の物語` / `江戸の物語`.
 
-### 3B. Everyday life in the Edo period (history, branch B)
+### 3B. Everyday life in the Edo period (history, branch B) — CHANNEL 6
 This kind is **branch B of the history topic** (branch A, battles and the people in them, is block 3; a story stands
 in one branch only). Its rules were set on 30/11/2026 by the owner's steps (owner, of the first video, not posted yet:
 "chưa đăng nên k biết có view k, cứ cải thiện trc đi"; of the trial script below: "ok đc, chốt kênh này"). They win
@@ -729,7 +732,7 @@ of the record.
   (For the ※ notes: 「一日五合」 is the figure of popular accounts; the 30 decayed teeth of 31 come from the study of
   his remains, read in retellings; Iemochi's death is taken to be 脚気衝心.)
 
-### 4 and 5. Hidden rules and traditional life; the truth behind places and haunting real photographs
+### 4 and 5. Hidden rules and traditional life; the truth behind places and haunting real photographs — NOT A CHANNEL
 - "Luật ngầm & Đời sống truyền thống Nhật Bản" (seal `日本の掟`) and "Sự thật đằng sau những địa danh & bức ảnh
   thật gây ám ảnh" (seal `あの場所の真実`). One video each so far (`sumo-banzuke`, `nagoro-kakashi`, 21/11/2026,
   in the `history` frame). Still made: that is Claude's reading of the owner's "có" of 26/11/2026; if the owner
@@ -737,7 +740,7 @@ of the record.
 - No rules of their own yet: the common rules and the row of the table. What else they need is asked of the
   owner, never borrowed from another kind (common rule 4).
 
-### 6. Biographies of famous people (`ts`)
+### 6. Biographies of famous people (`ts`) — CHANNEL 4
 This kind is **branch B of the famous-people topic**: a whole life (branch A, a couple or a family round one moment,
 is block 2; a story stands in one branch only). Its writing: the eight points of "2 and 6" (before block 2) and the
 thread below, which win over the older lines of this block.
@@ -790,7 +793,7 @@ thread below, which win over the older lines of this block.
   tall and sharp, another frame when they are not.
 - First video: `2026-11-24-naruhito-oyamoto` (issue #66), made under the rule of 24/11/2026.
 
-### 7. Business people and politicians
+### 7. Business people and politicians — CHANNEL 7
 **The business topic is one channel since 30/11/2026** (owner, asked whether the two business channels should become
 one: "ok chốt, gộp 2 kênh vào nhau"; Claude's reasons, given before: the two branches drew on the same few dozen
 companies and founders everyone knows, so they would run out of stories and tell the same ones; the three videos of the
@@ -933,7 +936,7 @@ ko quá 10%, thường lướt đi ngay"; a Walkman trial was turned down, "ko h
 - **To start from** (the look, not a must): the `band` frame with the narrator `shiba` and the title
   「…の生みの親」 as `masthead`, as on the first video above.
 
-### 7B. Business empires (business, branch B; one channel with block 7 since 30/11/2026)
+### 7B. Business empires (business, branch B; one channel with block 7 since 30/11/2026) — CHANNEL 7
 This kind is **branch B of the business topic**: how a big Japanese company became an empire (branch A, "the father
 of …", a founder's blows and comebacks, is block 7; a story stands in one branch only). Its rules were set on
 30/11/2026 by the owner's steps (owner: "tập đoàn lớn nhật bản, toyota đã từng suýt phá sản v...v"; then, sending a
@@ -980,7 +983,7 @@ at the end, which block 7 forbids, are part of this kind's model.
   世界のシェアを奪っていきました。織機工場の片隅から始まったトヨタの歩みは、厳しい教えを残しています。派手な発明で、
   先頭を走る必要はありません。容赦のない規律と、毎日1%の改善が、どんな巨人の強みも打ち砕くのです。
 
-### 9. Goods rankings (đồ dùng)
+### 9. Goods rankings (đồ dùng) — CHANNEL 9
 This kind ranks goods anyone can buy, above all the "神商品" of the 100-yen and 300-yen shops (Daiso, Seria, 3COINS,
 Can★Do), and the other top-N lists it made (souvenirs, chains, local food). It runs in its own chat and **every video is
 made from a model video the owner sends** (owner, 30/11/2026: "video đồ dùng tao sẽ gửi video mẫu"; "2 kênh này k cần
@@ -1016,7 +1019,7 @@ dựng"): 「正直高いけどクソ買うべき3coinsの神商品8選（1〜4�
 - The issue: `python tools/video_issue.py 9 …` (title `[9. Đồ dùng] …`; its videos before 30/11/2026 carried
   `[Tin Nhật]`); its table in `DA-LAM.md` is "Đồ dùng".
 
-### 10. Japan's mysteries, top 3 (bí ẩn)
+### 10. Japan's mysteries, top 3 (bí ẩn) — CHANNEL 8
 This kind **takes the place of the economy explainer channel** (owner, 30/11/2026: "THAY CHO KÊNH KINH TẾ VỪA BỎ"). The
 model is a short the owner sent, 「調べてはいけない日本の秘密3選」 (161 s: 沖ノ島, 仁徳天皇陵, 八咫烏; owner: "ĐÂY LÀ DẠNG
 TOP 3 GÌ", then "oke ổn, xây dựng cách viết và cách dựng"). It runs in its own chat; **the owner makes its AI pictures
@@ -1057,7 +1060,7 @@ himself** from Claude's prompts (owner: "kênh bí ẩn kia tao sẽ trực ti�
 - The issue: `python tools/video_issue.py 8 …` (title `[8. Bí ẩn Nhật Bản top 3] <Japanese title> — <Vietnamese
   idea>`; `jnews-busy` while working, `jnews-done` after); its table in `DA-LAM.md` "Bí ẩn Nhật Bản top 3", made with the first video.
 
-### 11. Crimes that shook Japan (vụ án)
+### 11. Crimes that shook Japan (vụ án) — CHANNEL 13
 A channel of its own since 30/11/2026, on one of the two accounts that were the 3D channels (owner: "làm 1 kênh vụ án
 nhật đc ko, series những vụ án chấn động nhật bản, làm từ những năm mà có hình ảnh rồi ấy"; then "làm án mạng ấy" and
 "làm series những tên sát nhân ấy"). The 14 videos of the old crime channel (`japan-crime-video-factory`, kênh 5,
@@ -1128,7 +1131,7 @@ small black-and-white prints on a dark desk. Their cases may be told again here.
 - **Next cases proposed** (not chosen by the owner): 地下鉄サリン事件, 市橋達也 (two years and seven months on the run),
   福田和子 (caught 21 days before the time limit), 大久保清, 座間9人殺害事件 (executed 2025).
 
-### 12. Japanese ghost stories (kinh dị, 怪談・都市伝説)
+### 12. Japanese ghost stories (kinh dị, 怪談・都市伝説) — CHANNEL 14
 A channel of its own since 30/11/2026, on the second of the two accounts that were the 3D channels. The owner sent a
 13-minute Japanese short film of the internet ghost story 八尺様 (a girl, Yuko, at her grandparents' village; the
 tall woman who laughs 「ぽぽぽ」; the room with charms; the voice at the door at night; the flight by car; a last jump
@@ -1193,7 +1196,7 @@ trial script below: "ổn, đẩy cách edit video và kịch bản lên kênh 1
   (The story: 2ch オカルト板, 「死ぬ程洒落にならない怖い話を集めてみない？196」, 26/8/2008, as the press and
   Nicopedia retell it; its ending with a broken jizo, told in some retellings, was not found and is left out.)
 
-### 8. Films and stories — no video made yet
+### 8. Films and stories — no video made yet — NOT A CHANNEL
 - **The chat of this kind** (owner, 26/11/2026: "Ở chat này mình sẽ chỉ làm riêng nội dung về phim hoặc là chuyện.
   Như tao đã nói, mày chỉ cần để ý đến luật chung và luật riêng của kênh này, còn những luật của kênh khác thì
   không cần quan tâm") makes film and story videos only. The owner named it with the business kind ("Tao định đẻ
