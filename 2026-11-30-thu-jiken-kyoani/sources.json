@@ -9,17 +9,17 @@
   },
   "photos": [
     {
-      "page": "https://www.sankei.com/article/20240123-25YIO3D77BOHPO2RZZRHOLGXNM/",
-      "title": "黒煙1分でフロアに充満、屋上への階段に折り重なる20遺体 あの日 ...",
-      "creator": "sankei.com",
+      "page": "",
+      "title": "hook-aoba-studio.jpg",
+      "creator": "産経新聞（sankei.com）の写真2枚を合成",
       "license": "",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://www.sankei.com/article/20240125-CMQHISMNA5O5BFEEH6UYMG64TQ/",
-      "title": "青葉真司！あんたはまだ生きているんだよ」 被害者が問うた救命 ...",
-      "creator": "sankei.com",
+      "page": "https://www.kyoto-np.co.jp/articles/-/305001",
+      "title": "あの日、京アニ第1スタジオで何が起きたのか 放火から犠牲者搬出 ...",
+      "creator": "kyoto-np.co.jp",
       "license": "",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
@@ -62,17 +62,17 @@
         "2019年、あおばしんじは、京都アニメーションのスタジオにガソリンをまいて火をつけ、36人を殺しました。"
       ],
       "cut": "hard",
-      "why": "Mở bằng xưởng phim đang bốc khói (ảnh từ trên cao), rồi mặt Aoba trên cáng khi bị bắt.",
+      "why": "Mở bằng ảnh ghép: Aoba tách nền đặt trên xưởng phim đang bốc khói (chủ kênh muốn hình hung thủ ở hook), rồi khói đen trùm tòa nhà.",
       "era": "2019年7月18日",
       "quotes": [
         0
       ],
       "speaker": "",
       "points": [],
-      "image_url": "https://www.sankei.com/article/20240123-25YIO3D77BOHPO2RZZRHOLGXNM/",
+      "image_url": "",
       "image_urls": [
-        "https://www.sankei.com/article/20240123-25YIO3D77BOHPO2RZZRHOLGXNM/",
-        "https://www.sankei.com/article/20240125-CMQHISMNA5O5BFEEH6UYMG64TQ/"
+        "",
+        "https://www.kyoto-np.co.jp/articles/-/305001"
       ]
     },
     {

@@ -1,6 +1,6 @@
 # Cách edit từng cảnh
 
-- Cảnh 1 · ガソリンで 36人を殺害 · ảnh 1: push-in · ảnh 2: push-in · vì: Mở bằng xưởng phim đang bốc khói (ảnh từ trên cao), rồi mặt Aoba trên cáng khi bị bắt.
+- Cảnh 1 · ガソリンで 36人を殺害 · ảnh 1: push-in · ảnh 2: push-in · vì: Mở bằng ảnh ghép: Aoba tách nền đặt trên xưởng phim đang bốc khói (chủ kênh muốn hình hung thủ ở hook), rồi khói đen trùm tòa nhà.
 - Cảnh 2 · 32人が 重軽傷 · ảnh 1: pan-right · vào cảnh: fade · vì: Xe cứu hỏa trước tòa nhà cháy đen: con số người bị thương.
 - Cảnh 3 · 理由は 「盗まれた」 · ảnh 1: push-in · vào cảnh: flash · vì: Cận mặt Aoba khi nói ra lý do.
 
