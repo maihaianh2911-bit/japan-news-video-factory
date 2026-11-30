@@ -1,0 +1,151 @@
+{
+  "title": "上田城で三万八千を足止めした真田昌幸",
+  "date": "2026-11-30",
+  "stage": "find",
+  "style": "jidai",
+  "kicker": "戦国の物語",
+  "masthead": "第二次上田合戦",
+  "voice": 2.4,
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "wiki:真田昌幸",
+    "wiki:上田城",
+    "wiki:徳川秀忠",
+    "wiki:上田合戦",
+    "wiki:神川 (長野県)",
+    "wiki:真田神社 (上田市)",
+    "web:真田丸 草刈正雄 真田昌幸 場面写真 => an old samurai lord with a grey beard wearing armor",
+    "web:真田丸 第36回 勝負 昌幸 上田城 場面写真 => an old samurai lord in a castle",
+    "web:真田丸 星野源 徳川秀忠 場面写真 => a young samurai lord in armor",
+    "web:真田丸 秀忠 上田城 攻め 星野源 甲冑 => a young samurai lord in armor with soldiers",
+    "web:真田丸 家康 秀忠 遅参 内野聖陽 星野源 => an old samurai lord scolding a young man",
+    "web:真田丸 昌幸 降伏 剃髪 草刈正雄 => an old samurai with a shaved head",
+    "web:上田合戦 錦絵 => a colourful woodblock print of a samurai battle at a castle",
+    "web:上田合戦図 屏風 絵 => a painting of samurai attacking a castle",
+    "web:戦国 刈田 稲刈り 足軽 絵 => soldiers cutting rice in a paddy field",
+    "web:上田城 櫓 写真 => a Japanese castle turret with a stone wall",
+    "web:上田城跡 真田神社 => a Shinto shrine with red banners",
+    "web:真田神社 上田 合格祈願 絵馬 => wooden votive tablets at a shrine",
+    "web:中山道 秀忠 軍勢 進軍 絵 => a samurai army marching on a mountain road",
+    "web:神川 上田合戦 堰 水攻め 絵 => samurai soldiers swept away by a flooding river",
+    "jps:上田合戦",
+    "jps:真田昌幸",
+    "file:stories/media/library/sekigahara-1600/folding-screen-wide.jpg",
+    "file:stories/media/library/tokugawa-ieyasu/drama-sanadamaru-uchino-shocked.jpg",
+    "file:stories/media/library/sanada-yukimura/ueda-festival-red-banners.jpg",
+    "music:Chopin Nocturne piano"
+  ],
+  "scenes": [
+    {
+      "label": "フック",
+      "era": "1600年",
+      "headline": "わずか二千五百で\n三万八千を足止め",
+      "lines": [
+        {
+          "text": "真田昌幸は、わずか二千五百の兵で、徳川秀忠の三万八千の大軍を上田城に足止めし、関ヶ原の戦いに遅れさせました。",
+          "quote": true
+        }
+      ]
+    },
+    {
+      "label": "中山道",
+      "era": "1600年8月",
+      "headline": "徳川の主力軍\n中山道を美濃へ",
+      "lines": [
+        "1600年、秀忠は徳川の主力を率いて、中山道を美濃へ向かいます。"
+      ]
+    },
+    {
+      "label": "降伏",
+      "era": "1600年9月",
+      "headline": "頭を丸めて\n降伏を申し出る",
+      "lines": [
+        "城を明け渡せと迫る秀忠に、昌幸は、頭を丸めて降伏すると答えます。"
+      ]
+    },
+    {
+      "label": "時間稼ぎ",
+      "era": "上田城",
+      "headline": "降伏ではなく\n戦いの申し込み",
+      "lines": [
+        "ところが昌幸は返事を引き延ばし、そのすきに城へ兵糧と弾薬を運び込みます。",
+        "届いた返事は、降伏ではなく、戦いの申し込みでした。"
+      ]
+    },
+    {
+      "label": "刈田",
+      "era": "9月6日",
+      "headline": "城の前の稲を\n刈り取る徳川勢",
+      "lines": [
+        "怒った秀忠の兵が城の前の稲を刈り取ると、数百の真田の兵が打って出て、すぐに逃げ戻ります。"
+      ]
+    },
+    {
+      "label": "伏兵",
+      "era": "9月6日",
+      "headline": "門に押し寄せた\n徳川勢に鉄砲",
+      "lines": [
+        "追いかけた徳川の兵が門に押し寄せると、城から鉄砲が放たれ、隠れていた伏兵が横から襲いかかりました。"
+      ]
+    },
+    {
+      "label": "神川",
+      "era": "神川",
+      "headline": "せき止めた水が\n徳川勢を流す",
+      "lines": [
+        {
+          "text": "逃げる徳川の兵を、せき止めてあった神川の水が、一気に押し流します。",
+          "say": "にげるとくがわのへいを、せきとめてあったかんがわのみずが、いっきにおしながします。"
+        }
+      ]
+    },
+    {
+      "label": "使者",
+      "era": "1600年9月",
+      "headline": "大雨で遅れた\n家康からの命令",
+      "lines": [
+        {
+          "text": "大雨で遅れた家康の使者から、美濃へ急げと命じられ、秀忠は上田城をあきらめます。",
+          "say": "おおあめでおくれたいえやすのししゃから、みのへいそげとめいじられ、ひでただはうえだじょうをあきらめます。"
+        }
+      ]
+    },
+    {
+      "label": "関ヶ原",
+      "era": "9月15日",
+      "headline": "関ヶ原の戦い\nわずか半日で決着",
+      "lines": [
+        "9月15日、関ヶ原の戦いは、わずか半日で決着します。"
+      ]
+    },
+    {
+      "label": "遅参",
+      "era": "9月19日",
+      "headline": "4日遅れの秀忠\n家康は激怒",
+      "lines": [
+        "秀忠が近江にたどり着いたのは、その4日後でした。",
+        "家康は激しく怒り、しばらく秀忠に会おうとしませんでした。"
+      ]
+    },
+    {
+      "label": "今",
+      "era": "いま",
+      "headline": "「落ちない城」で\n合格を祈る受験生",
+      "lines": [
+        "徳川の大軍を二度追い返した上田城の真田神社には、いま、「落ちない城」にあやかろうと、受験生が合格を祈りに来ます。"
+      ]
+    }
+  ],
+  "issue": 122
+}
