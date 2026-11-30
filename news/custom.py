@@ -13,6 +13,7 @@ import sys
 from PIL import Image, ImageOps
 
 from .captions import caption_path, check as check_caption
+from .clips import Clip
 from .edits import cut_problems, move_problems
 from .sources import Release
 from .story import Beat
@@ -20,8 +21,9 @@ from .visuals import Footage, Photo
 
 STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "scenes", "issue", "style", "kicker",
               "music", "pace", "fx", "voice", "masthead", "speaker", "host"}
-STYLES = ("news", "paper", "story", "history", "full", "band", "slide", "album", "magazine", "jidai")
-SCENE_KEYS = {"label", "headline", "lines", "value", "evidence", "photo", "cut", "why", "era", "speaker", "points"}
+STYLES = ("news", "paper", "story", "history", "full", "band", "slide", "album", "magazine", "jidai", "goods")
+SCENE_KEYS = {"label", "headline", "lines", "value", "evidence", "photo", "cut", "why", "era", "speaker", "points",
+              "product"}
 LINE_KEYS = {"text", "say", "quote"}
 QUOTE_MOST = 56   # characters of a quote line: 4 rows (owner, 21/11/2026: 3 rows, 42; 25/11/2026: "Cho phép kể hết ý chứ k ép xuống 3 dòng")
 PHOTO_KEYS = {"pick", "focus", "fit", "move", "tone", "depth", "start", "seconds", "enhance"}
@@ -121,9 +123,12 @@ def search_problems(search, where):
 def picks_of(scene):
     """The pictures of a scene as a list of {"pick": …} (a scene may have one picture or a list of them)."""
     photo = scene.get("photo")
-    if photo is None:
-        return []
-    return [{"pick": item} if isinstance(item, str) else item for item in (photo if isinstance(photo, list) else [photo])]
+    picks = [] if photo is None else [{"pick": item} if isinstance(item, str) else item
+                                      for item in (photo if isinstance(photo, list) else [photo])]
+    product = scene.get("product")   # "goods": the product's card at the top of the frame
+    if product is not None:
+        picks.append({**({"pick": product} if isinstance(product, str) else product), "role": "product"})
+    return picks
 
 
 def check_photos(photo, where, searches):
@@ -161,6 +166,10 @@ def check_photo(photo, where, searches):
                         f'and not enlarged), got {photo["enhance"]!r}')
     if "depth" in photo and not isinstance(photo["depth"], bool):
         problems.append(f'{where}: "depth" must be true or false (false: a flat picture such as a document), got {photo["depth"]!r}')
+    if "start" in photo and (not isinstance(photo["start"], (int, float)) or isinstance(photo["start"], bool)
+                             or photo["start"] < 0):
+        problems.append(f'{where}: "start" (seconds into a clip where it begins to play) must be a number from 0, '
+                        f'got {photo["start"]!r}')
     if "tone" in photo and photo["tone"] not in TONES:
         problems.append(f'{where}: "tone" must be one of {", ".join(TONES)}, got {photo["tone"]!r}')
     for key, most in (("start", 600), ("seconds", 20)):   # of a clip (a video: search)
@@ -293,6 +302,10 @@ def validate(data, name=None):
                     problems += text_problem(line, at)
         if "photo" in scene:
             problems += check_photos(scene["photo"], where, searches)
+        if "product" in scene:
+            if data.get("style") != "goods":
+                problems.append(f'{where}: "product" (the card of the product) belongs to the "goods" style')
+            problems += check_photo(scene["product"], f"{where}, product", searches)
         problems += cut_problems(scene, where)
     return problems
 
@@ -366,7 +379,8 @@ def found_pictures(data, pictures):
     searches = data.get("searches", [])
     problems = []
     for number, scene in enumerate(data["scenes"], 1):
-        for pick in (item["pick"] for item in picks_of(scene)):
+        for item in picks_of(scene):
+            pick = item["pick"]
             k, n = map(int, PICK.match(pick).groups())
             group = groups.get(k)
             if group is None:
@@ -383,6 +397,11 @@ def found_pictures(data, pictures):
             elif n > len(group["results"]):
                 problems.append(f"scene {number}: picture {pick} is not among the {len(group['results'])} "
                                 f"pictures found by search {k}")
+            elif "start" in item and not group["results"][n - 1].get("clip"):
+                problems.append(f'scene {number}: picture {pick} has "start", but it is a still picture, not a clip')
+            elif group["results"][n - 1].get("clip") and item.get("start", 0) >= group["results"][n - 1]["seconds"]:
+                problems.append(f'scene {number}: picture {pick}: "start" {item["start"]} is past the end of the '
+                                f'clip ({group["results"][n - 1]["seconds"]} s)')
     if isinstance(data.get("music"), dict):
         k, n = map(int, PICK.match(data["music"]["pick"]).groups())
         group = groups.get(k)
@@ -457,6 +476,15 @@ def load_story(path, pictures=None):
             for pick in picks:
                 entry = found[pick["pick"]]
                 tone = pick.get("tone", "color")
+                if entry.get("clip"):   # a clip of the repository (file:…mp4, news/clips.py)
+                    clip = Clip(Path(pictures) / entry["clip"], pick.get("start", 0.0))
+                    image = toned(clip.at(0.0).copy(), tone)
+                    photos[index].append(Photo(image, entry["page"], entry["title"].removeprefix("File:"),
+                                               entry.get("artist") or "Wikimedia Commons", entry.get("license", ""),
+                                               entry.get("license_url", ""), tuple(pick.get("focus", (0.5, 0.5))),
+                                               pick.get("fit", "cover"), pick.get("move", ""), False,
+                                               clip=clip, tone=tone, role=pick.get("role", "")))
+                    continue
                 if entry["file"].endswith(".mp4"):   # a clip: cut to the picture box of the frame, around its focus
                     from .render import W, box_height
                     footage = Footage(Path(pictures) / entry["file"], float(pick.get("start", 0.0)),
@@ -467,7 +495,7 @@ def load_story(path, pictures=None):
                                                entry["title"].removeprefix("File:"),
                                                entry.get("artist") or "Wikimedia Commons", entry.get("license", ""),
                                                entry.get("license_url", ""), (0.5, 0.5), "cover", "hold", False,
-                                               footage))
+                                               footage, role=pick.get("role", "")))
                     continue
                 with Image.open(Path(pictures) / entry["file"]) as original:
                     image = ImageOps.exif_transpose(original).convert("RGB")
@@ -480,7 +508,7 @@ def load_story(path, pictures=None):
                                            entry.get("artist") or "Wikimedia Commons", entry.get("license", ""),
                                            entry.get("license_url", ""), tuple(pick.get("focus", (0.5, 0.5))),
                                            pick.get("fit", "cover"), pick.get("move", ""), pick.get("depth", True),
-                                           source=source))
+                                           source=source, role=pick.get("role", "")))
     return release, beats, photos
 
 

@@ -33,6 +33,9 @@ class Photo:
     move: str = ""                            # a name of news/edits.py MOVES; "" = the automatic choice
     depth: bool = True                        # False: a flat picture (a document, a collage): no parallax with "fx"
     footage: object = None                    # Footage: the picture is a clip (image is then its middle frame)
+    clip: object = None                       # a news.clips.Clip: a moving picture (image is its first frame)
+    tone: str = "color"                       # the tone given to each frame of a clip ("sepia", "mono")
+    role: str = ""                            # "product": the card of the product in the "goods" frame
     source: tuple = ()                        # the size of the file when "fx": enhance enlarged it (news/enhance.py)
 
     def credit(self):

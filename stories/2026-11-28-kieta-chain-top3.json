@@ -1,0 +1,231 @@
+{
+  "stage": "render",
+  "issue": 106,
+  "title": "いつの間にか消えた日本のチェーン店 トップ3",
+  "date": "2026-11-28",
+  "style": "story",
+  "kicker": "消えた名店",
+  "pace": {
+    "speed": 1.23,
+    "line_pause": 0.1,
+    "scene_pause": 0.25
+  },
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "voice": 2.4,
+  "searches": [
+    "web:小僧寿し 店舗 外観",
+    "web:小僧寿し 持ち帰り寿司",
+    "web:小僧寿し 昭和 看板",
+    "web:回転寿司 レーン 寿司",
+    "web:カウボーイ家族 店舗",
+    "web:カウボーイ家族 ハンバーグ",
+    "web:カウボーイ家族 ステーキ",
+    "web:カウボーイ家族 閉店",
+    "web:グリコア 江崎グリコ",
+    "web:グリコア ハンバーガー 昭和",
+    "page:https://bunshun.jp/articles/-/44685",
+    "web:マクドナルド 銀座 1号店 1971",
+    "music:Debussy Clair de lune piano",
+    "file:stories/media/2026-11-28-kieta-chain-top3/v-kozo-tenpo.jpg",
+    "file:stories/media/2026-11-28-kieta-chain-top3/v-kozo-sushi.mp4",
+    "file:stories/media/2026-11-28-kieta-chain-top3/v-kozo-kanban.mp4",
+    "file:stories/media/2026-11-28-kieta-chain-top3/v-cowboy-tenpo.jpg",
+    "file:stories/media/2026-11-28-kieta-chain-top3/v-cowboy-yoru.jpg",
+    "file:stories/media/2026-11-28-kieta-chain-top3/v-glicoa-stand.jpg",
+    "file:stories/media/2026-11-28-kieta-chain-top3/v-glicoa-tenpo.jpg"
+  ],
+  "scenes": [
+    {
+      "label": "消えた店",
+      "era": "昭和〜令和",
+      "headline": "いつの間にか\n消えたチェーン店",
+      "lines": [
+        {
+          "text": "トップ3！いつの間にか消えた、日本のチェーン店。",
+          "say": "トップスリー！いつの間にか消えた、日本のチェーン店。",
+          "quote": true
+        }
+      ],
+      "photo": [
+        {
+          "pick": "5-15",
+          "focus": [
+            0.4,
+            0.5
+          ],
+          "move": "push-in"
+        }
+      ],
+      "why": "Mở đầu: tiệm Cowboy Kazoku sáng đèn buổi tối, ảnh nét, gợi hoài niệm."
+    },
+    {
+      "label": "第3位",
+      "era": "1987年",
+      "headline": "第3位　小僧寿し",
+      "cut": "slide",
+      "lines": [
+        {
+          "text": "第3位は、小僧寿し。お祝いの日に、手軽にお寿司を持ち帰れる店として、1987年には全国に2300店。持ち帰り寿司の代名詞でした。",
+          "say": "だいさんいは、こぞうずし。お祝いの日に、手軽にお寿司を持ち帰れる店として、せんきゅうひゃくはちじゅうななねんには全国に、にせんさんびゃくてん。持ち帰り寿司の代名詞でした。"
+        },
+        "ところが、コンビニやスーパーのお寿司、そして回転寿司が広がると、街角の店は一つ、また一つと姿を消していきました。"
+      ],
+      "photo": [
+        {
+          "pick": "1-1",
+          "focus": [
+            0.2,
+            0.6
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "15-1",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "4-1",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "3-18",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pull-back"
+        }
+      ],
+      "why": "Kozo Sushi: tiệm đầu phố, hộp sushi mang về (phim gốc), sushi băng chuyền, biển cậu bé Kozo ngày xưa."
+    },
+    {
+      "label": "第2位",
+      "era": "2022年",
+      "headline": "第2位　カウボーイ家族",
+      "cut": "zoom",
+      "lines": [
+        {
+          "text": "第2位は、カウボーイ家族。西部劇をイメージした店内で、鉄板のハンバーグや大きなステーキを楽しめるファミリーレストランでした。",
+          "say": "だいにいは、カウボーイかぞく。せいぶげきをイメージした店内で、てっぱんのハンバーグや大きなステーキを楽しめるファミリーレストランでした。"
+        },
+        {
+          "text": "2015年には39店舗まで広がりましたが、2020年には18店舗のうち11店舗が一度に閉店。そして2022年6月、最後の店舗が閉まりました。",
+          "say": "にせんじゅうごねんには、さんじゅうきゅうてんぽまで広がりましたが、にせんにじゅうねんには、ジューハッテンポのうち、じゅういちてんぽが一度に閉店。そしてにせんにじゅうにねんろくがつ、最後の店舗が閉まりました。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "5-2",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "6-4",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "5-16",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "8-2",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "move": "pull-back",
+          "depth": false
+        }
+      ],
+      "why": "Cowboy Kazoku: tiệm ban ngày, hamburg trên chảo gang, bên trong kiểu miền Tây, thông báo đóng tiệm Kasuga 2/2022."
+    },
+    {
+      "label": "第1位",
+      "era": "1973年",
+      "headline": "第1位　グリコア",
+      "cut": "flash",
+      "lines": [
+        {
+          "text": "そして第1位は、グリコア。お菓子のグリコが手がけた、知る人ぞ知る幻のファストフード店です。",
+          "say": "そしてだいいちいは、グリコア。お菓子のグリコが手がけた、知る人ぞ知るまぼろしのファストフード店です。"
+        },
+        {
+          "text": "生まれたのは1973年。マクドナルドが日本に上陸した、わずか2年後のことでした。",
+          "say": "生まれたのは、せんきゅうひゃくななじゅうさんねん。マクドナルドが日本に上陸した、わずかにねんごのことでした。"
+        },
+        {
+          "text": "ハンバーガーにフライドチキン、たい焼きに焼きそばまで並ぶ不思議なメニューで、最盛期には200店を超えました。",
+          "say": "ハンバーガーにフライドチキン、たい焼きに焼きそばまで並ぶ不思議なメニューで、最盛期には、にひゃくてんを超えました。"
+        },
+        {
+          "text": "ところが1993年ごろ、約20年の歴史に幕を下ろしました。あなたは、この中のお店、いくつ覚えていますか？",
+          "say": "ところがせんきゅうひゃくきゅうじゅうさんねんごろ、やくにじゅうねんの歴史に幕を下ろしました。あなたは、この中のお店、いくつ覚えていますか？"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "19-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "12-1",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "9-11",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "20-1",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pull-back"
+        }
+      ],
+      "why": "Glicoa: quầy tiệm năm xưa (phim gốc), McDonald's Ginza 1971, taiyaki và mì xào trong giấy Glicoa, tiệm Glicoa ven đường."
+    }
+  ],
+  "music": {
+    "pick": "13-1",
+    "volume": 0.7
+  }
+}

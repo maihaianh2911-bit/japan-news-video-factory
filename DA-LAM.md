@@ -150,19 +150,21 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 24/11/2026 | 史上最悪の大災害 第10位 タイタニック号の沈没 | Titanic và người Nhật duy nhất sống sót | #67 | — |
 | 24/11/2026 | 史上最悪の大災害 第9位 ニオス湖の悲劇 | Hồ Nyos: khí độc giết hơn 1.700 người trong một đêm | #76 | — |
 
-## Đồ dùng (9 video)
+## Đồ dùng (11 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 21/11/2026 | セリアの神商品ランキング | Kênh đồ dùng: 4 món Seria (khung mới) | #52 | — |
-| 24/11/2026 | 大阪の激うまお土産 8〜5位 | Kênh đồ dùng: quà bánh Osaka | #59 | — |
-| 24/11/2026 | トップ10！マジで便利なセリアの神商品(10〜6位) | Kênh đồ dùng: 5 món Seria tiện lợi | #63 | — |
-| 24/11/2026 | トップ10！大流行してたのに一瞬で見なくなったもの(10〜6位) | Kênh đồ dùng: 5 món từng gây sốt | #64 | — |
-| 25/11/2026 | トップ10！大流行してたのに一瞬で見なくなったもの パート2(5〜1位) | Món từng gây sốt rồi biến mất, phần 2 | #78 | — |
-| 26/11/2026 | トップ4！1000円払っても買って損なし ダイソーの神商品 | Kênh đồ dùng: 4 món Daiso đáng mua | #86 | — |
-| 26/11/2026 | トップ4！マジで便利なセリアの神商品 | Kênh đồ dùng: 4 món Seria tiện lợi (bản top 4) | #87 | — |
+| 24/11/2026 | 大阪の激うまお土産 8〜5位 | Kênh đồ dùng: quà bánh Osaka | #59 | `2026-11-24-osaka-okashi` |
+| 24/11/2026 | トップ10！マジで便利なセリアの神商品(10〜6位) | Kênh đồ dùng: 5 món Seria tiện lợi | #63 | `2026-11-24-seria-10-6` |
+| 24/11/2026 | トップ10！大流行してたのに一瞬で見なくなったもの(10〜6位) | Kênh đồ dùng: 5 món từng gây sốt | #64 | `2026-11-24-boom-10-6` |
+| 25/11/2026 | トップ10！大流行してたのに一瞬で見なくなったもの パート2(5〜1位) | Món từng gây sốt rồi biến mất, phần 2 | #78 | `2026-11-25-boom-5-1` |
+| 26/11/2026 | トップ4！1000円払っても買って損なし ダイソーの神商品 | Kênh đồ dùng: 4 món Daiso đáng mua | #86 | `2026-11-26-daiso-top4` |
+| 26/11/2026 | トップ4！マジで便利なセリアの神商品 | Kênh đồ dùng: 4 món Seria tiện lợi (bản top 4) | #87 | `2026-11-26-seria-top4` |
 | 27/11/2026 | トップ3！一度は行くべき食べ放題チェーン店 | Kênh đồ dùng: 3 chuỗi quán buffet nên đi một lần (ゆず庵, ワンカルビ, 牛角) | #96 | `2026-11-27-tabehoudai-top3` |
 | 27/11/2026 | トップ3！芸能人がプロデュースして大コケした悲惨な飲食店 | 3 quán của người nổi tiếng thất bại thảm (濱家, かつみ・さゆり, 元木大介) | #97 | `2026-11-27-geinin-koke-top3` |
+| 28/11/2026 | トップ3！期待して食べたらガッカリしたご当地グルメ | Kênh đồ dùng: 3 đặc sản địa phương ăn rồi thất vọng (Toyama Black, Goya Champuru, mì Ý sốt sệt) | #105 | `2026-11-28-gotouchi-top3` |
+| 28/11/2026 | トップ3！いつの間にか消えた日本のチェーン店 | Kênh đồ dùng: 3 chuỗi cửa hàng biến mất (Kozo Sushi, Cowboy Kazoku, Glicoa) | #106 | `2026-11-28-kieta-chain-top3` |
 
 ## Kinh tế: giải thích chuyện tiền (1 video)
 

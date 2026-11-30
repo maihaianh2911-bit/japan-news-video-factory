@@ -1205,15 +1205,29 @@ kèm caption cho mỗi video"):
    it), `… --keep 3,7 [--crop x,y,w,h]` saves the chosen ones as `stories/media/<story>/v-<m>m<ss>s.jpg` and
    prints the `file:` searches to append (credited 元動画). Pick clean moments: a frame with the source's caption,
    logo or watermark over the picture is cropped clean (`--crop` also cuts an inset picture out of its blurred
-   background) or left. Prefer a web copy of the same picture when it is larger. Moving footage (a clip inside a
-   scene) is allowed by the owner too, but the frames of this engine show still pictures only: a clip needs new
-   frame code and a trial the owner approves first; until then take stills. The source's voice and music are
-   allowed since 19/11/2026 as well (common rule 20: the risk was told, and the engine cannot do it yet).
+   background) or left. Prefer a web copy of the same picture when it is larger. **Moving clips** (owner, 18/11/2026: "dùng nhiều đoạn video
+   có công chúa trông rất đẹp"; the trial `2026-11-18-aiko-singapore` was delivered and the owner asked for more and
+   shorter clips, "nên sử dụng nhiều đoạn video ngắn hơn"): a short clip of the source video (inside one shot, the
+   burnt-in captions cropped away, no sound) is kept as `stories/media/<story>/<name>.mp4` and asked for the same
+   way, `file:stories/media/<story>/<name>.mp4`; the find stage copies it as `<k>-1.mp4` beside a still of its middle
+   (`<k>-1.jpg`, for the sheet and the review). Picked like a picture (`{"pick": "<k>-1", "focus": […], "move":
+   "hold"}`, optional `"start": <seconds into the clip>`, so one shot can give several moments), it plays in the
+   picture box and the move runs over it; never the depth effect, and never `"fit": "contain"` (a small band on a
+   dark page: the owner called it a broken picture). A clip shorter than its time on screen holds its last frame (the
+   render warns): cut clips a little longer than needed (`news/clips.py`). 2–3 seconds a piece, up to 4 pieces a
+   scene; check every piece in the rendered video (a still of the middle hides a first second of someone's back).
+   Keep each clip small (`-crf 20`, at most 1080 px high): they live in the repository. Footage of the TV channels is
+   easily recognised by YouTube/TikTok: the owner knows (18/11/2026).
+   Owner, 20/11/2026 (`2026-11-20-aiko-heiwa`): "viết kịch bản trc, chốt kịch bản mới làm video" (show the script,
+   wait for the owner's yes, then make the video) and "chỉ dùng đoạn video nhỏ cắt từ video tao gửi nhé, k cần tìm
+   ảnh ngoài" (that video: only clips of the source, no searches). The source's voice and music are
+   allowed since 19/11/2026 as well (rule change 5: the risk was told, and the engine cannot do it yet).
    Names the voice may misread get a `say` in kana.
 4. Write the posting caption (every video has one, owner 16/11/2026), see "Posting caption" below. Push it with
    the story.
-5. Send the owner the finished video file and its caption file in the chat (they want them there, not only as
-   links) and the links. Send only the finished videos: no previews, stills or progress pictures (owner,
+5. Send the owner only the finished video file in the chat, and the links (owner, 26/11/2026: "chỉ gửi cái video
+   lên thôi, mấy cái khác t lấy trong github": the caption, subtitles and `credits.txt` are taken from GitHub, not
+   sent as files). Send only the finished videos: no previews, stills or progress pictures (owner,
    18/11/2026: "gửi video cuối cùng đã xong thôi, không cần gửi nhiều").
 
 The workflow only runs for files on `main`: story files and their picks are pushed to `main` (the owner asked
@@ -1247,6 +1261,27 @@ ask the owner to allow `main`.
      Satie piano`; index.json gives title, `seconds` and licence; the piece loops, fades in and out, about 17 dB
      under the voice, credited on screen and in credits.txt); `"pace": {"speed": 0.92, "line_pause": 0.35,
      "scene_pause": 0.5}` (slower voice, silence after each line, more around a quote and at the end of a scene).
+   - `"style": "goods"` (owner, 21/11/2026, the goods channel made in this repo: "Ko làm ngay trên repo này đc à"; the
+     owner chose "kiểu 3" among three drawn proposals): a ranking of products from a video the owner sends. A light
+     page; at the top the product's card (600 square) with the rank on a red ribbon (the scene's `label`, e.g.
+     `第4位`); the product's name on a black bar (`headline`, one line); below, a tall card (960×760) with the footage
+     of the product in use (`photo`); the line spoken on a yellow bar at the foot. Each scene names its product card
+     with `"product": {"pick": "<k>-<n>", "focus": [x, y]}` (a still of the package; only in this style). Between
+     ranks the card turns away (`"cut": "flip"`, the default of this style). One clip a rank is fine: a clip shorter
+     than its place plays a little slower so that it lasts (`news/render.py`, `Scene.shot`). Cut the source's
+     footage and package stills with ffmpeg, sharper and more vivid (owner, 21/11/2026: "nên làm nét, và làm cho
+     video đậm màu hơn"): clips `crop=576:720:0:0,scale=864:1080:flags=lanczos,unsharp=5:5:0.9:5:5:0.0,
+     eq=saturation=1.3:contrast=1.06` (the source's captions and TikTok marks lie below y 720), stills scaled 2×
+     with the same sharpening and colour. Use `"fx": {"motion": true, "text": true}` (the mincho face does not suit
+     this frame). Example: `stories/2026-11-21-seria-top4.json` (count down 4 → 1, script approved by the owner).
+     **A ranking video opens with "トップ10" as its first word** (owner, 24/11/2026: "luôn bắt đầu bằng dạng: top
+     10 …", "của mình sẽ đưa top .. lên đầu"): the source's own hook words follow it, e.g. the source's
+     「知らなきゃヤバい マジで便利なセリアの神商品10選」 becomes 「トップ10！知らなきゃヤバい、マジで便利なセリアの神商品。」
+     (keep the source's hook words, do not invent a new hook: the owner rejected new ones). Length 62–66 s
+     (owner, 24/11/2026: "chỉ cần 62-66s thôi, phải cuốn"), count down from the lowest rank. Pictures: mostly web
+     searches (package, product, shop), the source's footage only for moments hard to find (owner, 24/11/2026:
+     "nhớ là phải tìm cả ảnh bên ngoài, đừng dùng nguyên video gốc"). Examples: `2026-11-24-osaka-okashi`,
+     `2026-11-24-seria-10-6`, `2026-11-24-boom-10-6`.
    - `"fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance": true}`: the picture effects.
      **The owner switched the first four on for this channel on 17/11/2026 and the fifth on 26/11/2026 ("đẩy công
      cụ lên luôn, cho vào bước phù hợp"): every new story carries this line with all five**; stories made before
