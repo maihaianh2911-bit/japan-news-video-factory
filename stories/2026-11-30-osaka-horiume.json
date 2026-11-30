@@ -41,7 +41,9 @@
     "web:大坂夏の陣図屏風 落城 炎 => a burning Japanese castle on an old folding screen",
     "web:豊臣石垣館 石垣 公開 => an old stone wall displayed underground in a museum hall",
     "web:どうする家康 最終回 茶々 炎 場面写真 => a noble lady in a burning castle",
-    "music:Chopin Nocturne piano"
+    "music:Chopin Nocturne piano",
+    "file:stories/media/2026-11-30-osaka-horiume/summer-screen-keep-panel.jpg",
+    "file:stories/media/2026-11-30-osaka-horiume/summer-screen-battle-panel.jpg"
   ],
   "scenes": [
     {
@@ -54,7 +56,27 @@
           "quote": true,
           "say": "二十万の大軍で囲んでも落ちなかったおおさかじょうを、徳川家康は、和睦からわずか半年足らずで攻め落としました。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "12-2",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "pick": "17-6",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "cut": "hard",
+      "why": "Ieyasu già (Matsumoto Jun, どうする家康) ở trận Osaka, rồi thành Osaka trên bình phong mùa đông."
     },
     {
       "label": "冬の陣",
@@ -63,7 +85,27 @@
       "lines": [
         "1614年の冬、徳川方は、豊臣秀頼と母・淀殿がこもる大坂城を囲みます。",
         "秀吉が築いた城は、何重もの堀に守られていました。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "13-10",
+          "move": "push-in",
+          "focus": [
+            0.72,
+            0.3
+          ]
+        },
+        {
+          "pick": "4-1",
+          "move": "rise",
+          "focus": [
+            0.35,
+            0.4
+          ]
+        }
+      ],
+      "cut": "slide",
+      "why": "Bà Yodo (Kitagawa Keiko), rồi thành Osaka giữa mây vàng."
     },
     {
       "label": "真田丸",
@@ -71,7 +113,19 @@
       "headline": "真田丸で\n大損害",
       "lines": [
         "真田幸村の守る真田丸に攻めかかった徳川軍は、多くの兵を失います。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "7-1",
+          "move": "push-in",
+          "focus": [
+            0.42,
+            0.3
+          ]
+        }
+      ],
+      "cut": "zoom",
+      "why": "Yukimura (Sakai Masato, 真田丸) giữ đồn Sanadamaru."
     },
     {
       "label": "大砲",
@@ -81,7 +135,35 @@
         "そこで家康は、西洋から手に入れた大砲を、城に撃ち込ませました。",
         "その一発が、淀殿の部屋の茶だんすを打ち砕きます。",
         "おびえた淀殿は、和睦を受け入れます。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "16-3",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "13-17",
+          "move": "push-in",
+          "focus": [
+            0.4,
+            0.55
+          ]
+        },
+        {
+          "pick": "13-8",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.3
+          ]
+        }
+      ],
+      "cut": "flash",
+      "why": "Đại bác, phát đạn trúng phòng, bà Yodo ngã và hoảng sợ."
     },
     {
       "label": "条件",
@@ -90,7 +172,27 @@
       "lines": [
         "和睦の条件のひとつが、城のいちばん外の堀を埋めること。",
         "ところが徳川方は、内側の堀まで、一気に埋めてしまいます。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "17-7",
+          "move": "pan-right",
+          "focus": [
+            0.25,
+            0.4
+          ]
+        },
+        {
+          "pick": "3-1",
+          "move": "push-in",
+          "focus": [
+            0.25,
+            0.3
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Bình phong thành Osaka và các lớp hào."
     },
     {
       "label": "本丸だけ",
@@ -98,7 +200,19 @@
       "headline": "残ったのは\n本丸だけ",
       "lines": [
         "大坂城に残ったのは、堀のない本丸だけでした。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "5-1",
+          "move": "push-in",
+          "focus": [
+            0.2,
+            0.2
+          ]
+        }
+      ],
+      "cut": "dip",
+      "why": "Tháp thành chính còn trơ lại."
     },
     {
       "label": "夏の陣",
@@ -107,7 +221,27 @@
       "lines": [
         "翌年の夏、家康はふたたび大坂城に攻め寄せます。",
         "堀のない城ではもう守れず、豊臣方は城の外へ打って出るしかありません。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "12-8",
+          "move": "push-in",
+          "focus": [
+            0.75,
+            0.3
+          ]
+        },
+        {
+          "pick": "6-1",
+          "move": "rise",
+          "focus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "cut": "slide",
+      "why": "Ieyasu kéo quân đến lần nữa, quân Toyotomi ra ngoài thành đánh."
     },
     {
       "label": "幸村",
@@ -115,7 +249,19 @@
       "headline": "幸村\n討ち死に",
       "lines": [
         "真田幸村は家康の本陣まで斬り込みますが、討ち死にします。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "8-1",
+          "move": "push-in",
+          "focus": [
+            0.65,
+            0.4
+          ]
+        }
+      ],
+      "cut": "zoom",
+      "why": "Yukimura xông thẳng vào bản doanh Ieyasu."
     },
     {
       "label": "落城",
@@ -123,7 +269,19 @@
       "headline": "大坂城\n燃え落ちる",
       "lines": [
         "大坂城は燃え落ち、秀頼と淀殿は自害しました。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "21-7",
+          "move": "push-in",
+          "focus": [
+            0.4,
+            0.35
+          ]
+        }
+      ],
+      "cut": "flash",
+      "why": "Bà Yodo giữa lửa, thành cháy."
     },
     {
       "label": "徳川の城",
@@ -131,7 +289,19 @@
       "headline": "豊臣の城を\n覆い隠す",
       "lines": [
         "徳川は、豊臣の城を覆い隠すように、その上に新しい大阪城を築きます。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "9-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Thành Osaka do Tokugawa xây lại, nay vẫn đứng đó."
     },
     {
       "label": "石垣",
@@ -139,7 +309,31 @@
       "headline": "410年ぶりに\n姿を見せた",
       "lines": [
         "去年の春、その地下に眠っていた豊臣の石垣が、四百十年ぶりに、人々の前に姿を見せました。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "20-2",
+          "move": "push-in",
+          "focus": [
+            0.6,
+            0.5
+          ]
+        },
+        {
+          "pick": "20-10",
+          "move": "push-in",
+          "focus": [
+            0.6,
+            0.5
+          ]
+        }
+      ],
+      "cut": "dip",
+      "why": "Bức tường đá Toyotomi trong 豊臣石垣館, mở năm 2025."
     }
-  ]
+  ],
+  "music": {
+    "pick": "22-1",
+    "volume": 0.7
+  }
 }
