@@ -46,7 +46,14 @@
   "page:https://www.asahi.com/articles/AST1J3DS1T1JOXIE02NM.html",
   "web:両陛下 奥尻島 1993年7月 避難所 被災者 膝 青苗 写真 => the Japanese emperor and empress kneeling with tsunami evacuees in a gymnasium in 1993",
   "web:美智子さま 水仙 手向け 1995年1月31日 神戸 長田 菅原市場 がれき => the Japanese empress placing a bouquet of daffodils on rubble in 1995",
-  "web:両陛下 雲仙 島原 1991年7月10日 避難所 体育館 お見舞い 写真 => the Japanese emperor kneeling in a white shirt among evacuees in a gymnasium in 1991"
+  "web:両陛下 雲仙 島原 1991年7月10日 避難所 体育館 お見舞い 写真 => the Japanese emperor kneeling in a white shirt among evacuees in a gymnasium in 1991",
+  "file:stories/media/2026-11-29-hiza-hihan/unzen-1991-shirt.jpg",
+  "file:stories/media/2026-11-29-hiza-hihan/basu-mado.jpg",
+  "file:stories/media/2026-11-29-hiza-hihan/basu-kobushi.jpg",
+  "file:stories/media/2026-11-29-hiza-hihan/kobe-dakishime.jpg",
+  "file:stories/media/2026-11-29-hiza-hihan/niigata-2004.jpg",
+  "file:stories/media/2026-11-29-hiza-hihan/budokan-2011.jpg",
+  "file:stories/media/2026-11-29-hiza-hihan/noto-2024.jpg"
  ],
  "scenes": [
   {
@@ -58,28 +65,176 @@
      "text": "被災者の前で膝をついた上皇さまと美智子さまは、かつて、厳しく批判されました。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "6-5",
+     "focus": [
+      0.42,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "9-15",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "why": "Mở đầu: hai ông bà quỳ giữa người sơ tán, mặt rõ; rồi chính cảnh quỳ năm 1991 từng bị chê."
   },
   {
    "label": "雲仙",
-   "era": "1991年7月",
-   "headline": "避難所の床に\n膝をつく",
+   "era": "1991年",
+   "headline": "雲仙・普賢岳の噴火",
    "lines": [
-    "1991年、雲仙・普賢岳の噴火で家を失った人々は、避難所の床で身を寄せ合っていました。",
+    "1991年、雲仙・普賢岳の噴火で家を失った人々は、避難所の床で身を寄せ合っていました。"
+   ],
+   "photo": [
+    {
+     "pick": "21-3",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "6-4",
+     "focus": [
+      0.3,
+      0.5
+     ],
+     "move": "pan-right"
+    }
+   ],
+   "cut": "dip",
+   "why": "Mây tro núi lửa trùm lên ngôi trường, rồi người sơ tán ngồi kín sàn nhà thể thao."
+  },
+  {
+   "label": "膝",
+   "era": "1991年7月",
+   "headline": "床に膝をつく両陛下",
+   "lines": [
     "陛下はワイシャツの袖をまくると、その床に膝をつき、一人ひとりの顔をのぞきこむように、声をかけます。",
     "「大変だったですね」。",
     "美智子さまも隣で膝をつき、被災者の手を握りました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "28-1",
+     "focus": [
+      0.3,
+      0.2
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "6-1",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "6-2",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Thiên hoàng áo sơ mi trắng xắn tay quỳ trước người sơ tán, ông nhìn vào mặt từng người, rồi bà Michiko quỳ ngay cạnh."
   },
   {
    "label": "奥尻・神戸",
    "era": "1993年・1995年",
-   "headline": "奥尻でも\n神戸でも",
+   "headline": "奥尻でも 神戸でも",
    "lines": [
-    "津波に襲われた奥尻島でも、大地震の神戸でも、お二人は同じように膝をつきます。",
-    "神戸の焼け跡には、美智子さまが皇居の庭で摘んだ水仙を、そっと手向けました。",
+    "津波に襲われた奥尻島でも、大地震の神戸でも、お二人は同じように膝をつきます。"
+   ],
+   "photo": [
+    {
+     "pick": "10-3",
+     "focus": [
+      0.6,
+      0.45
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "11-3",
+     "focus": [
+      0.55,
+      0.25
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "page",
+   "why": "Hai ông bà quỳ ở đảo Okushiri, rồi Thiên hoàng quỳ ở Kobe."
+  },
+  {
+   "label": "水仙",
+   "era": "1995年1月 神戸",
+   "headline": "焼け跡に\n手向けた水仙",
+   "lines": [
+    "神戸の焼け跡には、美智子さまが皇居の庭で摘んだ水仙を、そっと手向けました。"
+   ],
+   "photo": [
+    {
+     "pick": "12-1",
+     "focus": [
+      0.6,
+      0.25
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "12-2",
+     "focus": [
+      0.4,
+      0.5
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Bà Michiko cúi đặt bó thủy tiên, rồi bó hoa nằm trên gạch vụn."
+  },
+  {
+   "label": "バスの窓",
+   "era": "1995年1月 神戸",
+   "headline": "バスの窓から\n握りこぶし",
+   "lines": [
     "帰りのバスの窓からは、両手のこぶしを握って、被災者を励まし続けます。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "29-1",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "30-1",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "fade",
+   "why": "Bà Michiko sau cửa kính xe buýt, rồi hai nắm tay giơ lên động viên."
   },
   {
    "label": "批判",
@@ -87,9 +242,40 @@
    "headline": "「ひざまずく\n必要はない」",
    "lines": [
     "ところが、ある評論家は、こう書きます。",
-    "「何もひざまずく必要はない。被災者と同じ目線である必要もない。立ったままで構わない」。",
+    {
+     "text": "「何もひざまずく必要はない。被災者と同じ目線である必要もない。立ったままで構わない」。",
+     "quote": true
+    },
     "陛下は、何も言い返しませんでした。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "14-3",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "31-1",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "12-5",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "hard",
+   "why": "Nhà phê bình Etō Jun; lời chê in to dưới cảnh bà Michiko ôm người gặp nạn ở Kobe; rồi Thiên hoàng lặng lẽ đi giữa khu phố cháy."
   },
   {
    "label": "新潟",
@@ -97,7 +283,19 @@
    "headline": "それでも\n膝をつく",
    "lines": [
     "新潟の地震でも、やはり避難所の床に膝をつきます。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "32-1",
+     "focus": [
+      0.5,
+      0.0
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Năm 2004 ở Niigata, hai ông bà lại quỳ giữa người sơ tán."
   },
   {
    "label": "東日本大震災",
@@ -106,7 +304,43 @@
    "lines": [
     "東日本大震災のとき、陛下は77歳になっていました。",
     "それでも7週続けて、東京から東北まで避難所を回り、固い床に、何度も膝をつきました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "18-4",
+     "focus": [
+      0.84,
+      0.83
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "33-1",
+     "focus": [
+      0.45,
+      0.25
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "17-3",
+     "focus": [
+      0.7,
+      0.2
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "6-5",
+     "focus": [
+      0.42,
+      0.3
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "dip",
+   "why": "Hai ông bà cúi đầu trước thị trấn bị sóng thần cuốn, quỳ ở Tokyo, quỳ ở một nơi sơ tán khác, rồi cả hai quỳ giữa người sơ tán ở Chiba."
   },
   {
    "label": "能登",
@@ -114,7 +348,31 @@
    "headline": "息子の天皇陛下と\n雅子さま",
    "lines": [
     "そして2024年。能登の避難所で膝をついていたのは、息子の天皇陛下と、雅子さまでした。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "34-1",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "15-5",
+     "focus": [
+      0.47,
+      0.2
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "dip",
+   "why": "Năm 2024 ở Noto: Thiên hoàng bây giờ và bà Masako quỳ trước người sơ tán."
   }
- ]
+ ],
+ "music": {
+  "pick": "20-1",
+  "volume": 0.7
+ }
 }
