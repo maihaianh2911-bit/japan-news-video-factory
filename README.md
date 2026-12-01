@@ -14,6 +14,9 @@ Nhánh này chỉ để chứa video mẫu chủ kênh gửi. Nó tách khỏi n
   1. Bấm hình **cây bút chì** (Edit).
   2. Kéo thả video mới vào ô **Attach binaries**, chờ tải xong.
   3. Bấm **Update release**.
+- **Trước khi tải, đặt lại tên video**: GitHub đổi chữ Nhật trong tên file thành `_` và `.`, nên hai video có thể ra
+  cùng một tên và bị từ chối ("An attachment with that filename already exists"). Trên Windows: chọn hết các video,
+  bấm F2, gõ một chữ mới mỗi lần (ví dụ ngày `0212`), rồi Enter. Các file sẽ thành `0212 (1).mp4`, `0212 (2).mp4`…
 - Đừng xoá hay đổi tên video đã tải.
 
 **Cách phụ (file dưới 25 MB):** thư mục `kenh-9/`, tải lên tại
