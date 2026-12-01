@@ -15,6 +15,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [akishino-family](akishino-family/README.md) | 1 |
 | [akishino-kiko](akishino-kiko/README.md) | 5 |
 | [amuro-namie](amuro-namie/README.md) | 15 |
+| [anpanman](anpanman/README.md) | 9 |
 | [arimura-kasumi](arimura-kasumi/README.md) | 5 |
 | [azai-nagamasa](azai-nagamasa/README.md) | 1 |
 | [bangkok](bangkok/README.md) | 3 |
@@ -116,7 +117,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [otani-yoshitsugu](otani-yoshitsugu/README.md) | 1 |
 | [oxford](oxford/README.md) | 1 |
 | [panasonic](panasonic/README.md) | 5 |
-| [postwar-1945](postwar-1945/README.md) | 3 |
+| [postwar-1945](postwar-1945/README.md) | 5 |
 | [sakamoto-kyu](sakamoto-kyu/README.md) | 8 |
 | [sanada-masayuki](sanada-masayuki/README.md) | 4 |
 | [sanada-yukimura](sanada-yukimura/README.md) | 15 |
@@ -154,6 +155,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [watabe-ken](watabe-ken/README.md) | 5 |
 | [yamanakako](yamanakako/README.md) | 1 |
 | [yamazaki-1582](yamazaki-1582/README.md) | 2 |
+| [yanase-takashi](yanase-takashi/README.md) | 5 |
 | [yano-hirotake](yano-hirotake/README.md) | 9 |
 | [yen-dollar](yen-dollar/README.md) | 4 |
 | [yodo-dono](yodo-dono/README.md) | 4 |

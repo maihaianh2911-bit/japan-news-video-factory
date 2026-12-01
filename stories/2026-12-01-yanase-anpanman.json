@@ -16,7 +16,7 @@
   "enhance": true
  },
  "voice": 2.4,
- "stage": "find",
+ "stage": "render",
  "issue": 131,
  "searches": [
   "wiki:やなせたかし",
@@ -70,13 +70,13 @@
      "move": "push-in"
     },
     {
-     "pick": "4-13",
+     "pick": "14-1",
      "fit": "contain",
      "depth": false,
      "move": "push-in"
     }
    ],
-   "why": "Mở bằng ảnh Yanase rõ mặt, rồi đến đúng bức tranh năm 1973 bị chê tàn nhẫn."
+   "why": "Mở bằng ảnh Yanase rõ mặt, rồi bìa cuốn sách tranh đầu tiên năm 1973."
   },
   {
    "label": "戦争",
@@ -101,10 +101,10 @@
     {
      "pick": "7-13",
      "focus": [
-      0.5,
-      0.5
+      0.6,
+      0.4
      ],
-     "move": "pan-left"
+     "move": "push-in"
     }
    ],
    "cut": "dip",
@@ -123,10 +123,7 @@
    "photo": [
     {
      "pick": "6-14",
-     "focus": [
-      0.42,
-      0.28
-     ],
+     "fit": "contain",
      "move": "push-in"
     }
    ],
@@ -142,12 +139,12 @@
    ],
    "photo": [
     {
-     "pick": "13-1",
+     "pick": "13-15",
      "focus": [
-      0.5,
-      0.5
+      0.78,
+      0.28
      ],
-     "move": "pull-back"
+     "move": "push-in"
     },
     {
      "pick": "13-12",
@@ -159,7 +156,7 @@
     }
    ],
    "cut": "fade",
-   "why": "Người dân giữa đống đổ nát rồi cả thành phố tan hoang, cho hai điều ông rút ra."
+   "why": "Cái đói sau chiến tranh (người phụ nữ với giỏ bí ngô) rồi cả thành phố tan hoang, cho hai điều ông rút ra."
   },
   {
    "label": "絵本",
@@ -170,23 +167,23 @@
    ],
    "photo": [
     {
-     "pick": "14-1",
-     "focus": [
-      0.5,
-      0.45
-     ],
+     "pick": "4-13",
+     "fit": "contain",
      "depth": false,
      "move": "push-in"
     },
     {
-     "pick": "4-13",
-     "fit": "contain",
+     "pick": "15-6",
+     "focus": [
+      0.5,
+      0.42
+     ],
      "depth": false,
      "move": "push-in"
     }
    ],
    "cut": "dip",
-   "why": "Nhảy tới 1973: bìa cuốn sách đầu tiên, rồi cảnh Anpanman cho người đói ăn mặt mình."
+   "why": "Cảnh Anpanman cho người đói ăn mặt mình trong sách 1973, rồi Anpanman bay đi với khuôn mặt bị khuyết."
   },
   {
    "label": "あとがき",
@@ -212,16 +209,16 @@
      "move": "push-in"
     },
     {
-     "pick": "5-2",
+     "pick": "5-13",
      "focus": [
-      0.6,
-      0.42
+      0.57,
+      0.3
      ],
      "move": "push-in"
     }
    ],
    "cut": "fade",
-   "why": "Lời cuối sách trên tranh Anpanman mặt bị khuyết, câu hỏi các em nhỏ trên ảnh Yanase cười."
+   "why": "Lời cuối sách trên tranh Anpanman mặt bị khuyết, câu hỏi các em nhỏ trên ảnh Yanase cười cầm bánh anpan."
   },
   {
    "label": "描き続ける",
@@ -234,14 +231,11 @@
    "photo": [
     {
      "pick": "25-13",
-     "focus": [
-      0.4,
-      0.35
-     ],
+     "fit": "contain",
      "move": "push-in"
     },
     {
-     "pick": "18-6",
+     "pick": "18-14",
      "focus": [
       0.5,
       0.45
@@ -259,7 +253,19 @@
    "headline": "夢中になった\n子どもたち",
    "lines": [
     "絵本を夢中になって読んだのは、幼稚園や保育園の子どもたちでした。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "28-6",
+     "focus": [
+      0.4,
+      0.55
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Trẻ em một nhà trẻ thời Showa: những người đã yêu Anpanman trước người lớn."
   },
   {
    "label": "アニメ",
@@ -271,10 +277,7 @@
    "photo": [
     {
      "pick": "21-17",
-     "focus": [
-      0.5,
-      0.5
-     ],
+     "fit": "contain",
      "depth": false,
      "move": "push-in"
     }
@@ -291,7 +294,7 @@
    ],
    "photo": [
     {
-     "pick": "23-3",
+     "pick": "24-9",
      "focus": [
       0.5,
       0.5
@@ -300,15 +303,12 @@
     },
     {
      "pick": "24-10",
-     "focus": [
-      0.5,
-      0.45
-     ],
-     "move": "pull-back"
+     "fit": "contain",
+     "move": "push-in"
     }
    ],
    "cut": "dip",
-   "why": "Kết: lễ mừng tập 1000, rồi một em bé với Anpanman hôm nay, trả lời câu hỏi năm 1973."
+   "why": "Kết: Anpanman và các bạn hôm nay, rồi một em bé với Anpanman, trả lời câu hỏi năm 1973."
   }
  ],
  "music": {
