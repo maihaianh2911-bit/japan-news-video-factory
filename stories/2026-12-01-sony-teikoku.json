@@ -52,7 +52,8 @@
   "music:Chopin Nocturne piano",
   "file:stories/media/2026-12-01-sony-teikoku/founders-1990s-tall.jpg",
   "file:stories/media/2026-12-01-sony-teikoku/founders-1948-tall.jpg",
-  "file:stories/media/2026-12-01-sony-teikoku/totsuko-plaque-tall.jpg"
+  "file:stories/media/2026-12-01-sony-teikoku/totsuko-plaque-tall.jpg",
+  "file:stories/media/2026-12-01-sony-teikoku/newsweek-1989-tall.jpg"
  ],
  "scenes": [
   {
@@ -249,11 +250,11 @@
      ]
     },
     {
-     "pick": "23-3",
+     "pick": "23-2",
      "move": "push-in",
      "focus": [
-      0.6,
-      0.22
+      0.55,
+      0.2
      ]
     },
     {
@@ -265,7 +266,7 @@
      ]
     }
    ],
-   "why": "Walkman đời đầu, Morita cầm Walkman khi nói bị cười chê, rồi cô gái đeo tai nghe ở Shibuya khi nói giới trẻ mê nó.",
+   "why": "Walkman đời đầu, Morita giữa các đời Walkman khi nói bị cười chê, rồi cô gái đeo tai nghe ở Shibuya khi nói giới trẻ mê nó.",
    "cut": "slide"
   },
   {
@@ -286,11 +287,11 @@
      ]
     },
     {
-     "pick": "25-1",
+     "pick": "35-1",
      "move": "push-in",
      "focus": [
       0.5,
-      0.45
+      0.3
      ],
      "depth": false
     }
