@@ -1,0 +1,224 @@
+{
+ "title": "見てはいけない日本の秘密3選（草薙剣・心御柱・久高島）",
+ "date": "2026-12-01",
+ "stage": "find",
+ "issue": 132,
+ "style": "nazo",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "text": true
+ },
+ "keywords": [
+  "見てはいけない",
+  "秘密",
+  "天皇でさえ",
+  "箱",
+  "盗まれ",
+  "祟り",
+  "床下",
+  "真夜中",
+  "何も支えていません",
+  "小屋だけ",
+  "石ひとつ",
+  "神になる",
+  "1978年",
+  "午年",
+  "48年ぶり"
+ ],
+ "searches": [
+  "wiki:伊勢神宮",
+  "wiki:熱田神宮",
+  "wiki:久高島",
+  "web:伊勢神宮 宇治橋 鳥居 朝霧 => a large wooden torii gate at the end of a wooden bridge in morning mist",
+  "web:熱田神宮 本宮 => a dark wooden Shinto shrine hall among tall trees",
+  "web:剣璽等承継の儀 剣璽 2019 => palace attendants carrying boxes wrapped in cloth in a ceremony hall",
+  "web:剣璽 侍従 捧持 箱 => attendants in black coats carrying boxes wrapped in cloth",
+  "web:熱田神宮 清雪門 不開門 => an old closed wooden gate in a forest",
+  "web:伊勢神宮 内宮 正殿 御垣 => the thatched roof of a plain wooden shrine behind wooden fences",
+  "web:伊勢神宮 式年遷宮 新旧 正殿 並ぶ => two identical wooden shrine buildings side by side in a forest",
+  "web:伊勢神宮 古殿地 心御柱 覆屋 => a small wooden hut on an empty plot of white gravel",
+  "Ise Jingu kodenchi => a small wooden hut on an empty plot of white gravel",
+  "web:久高島 空撮 => a flat green island surrounded by turquoise sea",
+  "web:久高島 海岸 石 サンゴ => stones and coral on a white beach",
+  "web:イザイホー 1978 神女 => women in white robes in a traditional ritual",
+  "web:イザイホー 久高島 写真 => women in white robes with white headbands in a procession",
+  "web:久高殿 イザイホー 祭場 => a small wooden ritual house on an island",
+  "web:久高島 集落 夕暮れ => a quiet village lane with stone walls at dusk",
+  "web:フボー御嶽 立入禁止 => a sign at the entrance of a dense subtropical forest",
+  "music:Satie Gnossienne piano",
+  "file:stories/media/2026-12-01-nazo-miteha/06.jpg",
+  "file:stories/media/2026-12-01-nazo-miteha/07.jpg",
+  "file:stories/media/2026-12-01-nazo-miteha/08.jpg",
+  "file:stories/media/2026-12-01-nazo-miteha/10.jpg",
+  "file:stories/media/2026-12-01-nazo-miteha/11.jpg"
+ ],
+ "scenes": [
+  {
+   "label": "フック",
+   "lines": [
+    {
+     "text": "見てはいけない日本の秘密3選。",
+     "say": "みてはいけないにほんのひみつ、さんせん。",
+     "quote": true
+    }
+   ],
+   "headline": "見てはいけない\n日本の秘密"
+  },
+  {
+   "label": "一つ目",
+   "value": "一つ目",
+   "headline": "草薙剣",
+   "lines": [
+    {
+     "text": "一つ目、草薙剣。",
+     "say": "ひとつめ、くさなぎのつるぎ。"
+    }
+   ]
+  },
+  {
+   "label": "見られない剣",
+   "lines": [
+    {
+     "text": "天皇でさえ見ることを許されない、三種の神器のひとつです。",
+     "say": "てんのうでさえみることをゆるされない、さんしゅのじんぎのひとつです。"
+    }
+   ],
+   "headline": "天皇でさえ\n見られない"
+  },
+  {
+   "label": "即位の儀式",
+   "lines": [
+    {
+     "text": "即位の儀式でも、剣は箱に入ったまま運ばれます。",
+     "say": "そくいのぎしきでも、つるぎははこにはいったままはこばれます。"
+    }
+   ],
+   "headline": "箱に入った\nまま"
+  },
+  {
+   "label": "盗まれた剣",
+   "value": "668年",
+   "headline": "盗まれた神剣",
+   "lines": [
+    {
+     "text": "でも実は、この剣は668年に、一度盗まれています。",
+     "say": "でもじつは、このつるぎはろっぴゃくろくじゅうはちねんに、いちどぬすまれています。"
+    }
+   ]
+  },
+  {
+   "label": "剣の祟り",
+   "lines": [
+    {
+     "text": "その後、天皇が病に倒れると、占いは「剣の祟り」と告げました。",
+     "say": "そのご、てんのうがやまいにたおれると、うらないは「つるぎのたたり」とつげました。"
+    },
+    "果たして、箱の中には何があるのでしょうか？"
+   ],
+   "headline": "剣の祟り"
+  },
+  {
+   "label": "二つ目",
+   "value": "二つ目",
+   "headline": "心御柱",
+   "lines": [
+    {
+     "text": "二つ目、心御柱。",
+     "say": "ふたつめ、しんのみはしら。"
+    }
+   ]
+  },
+  {
+   "label": "床下の柱",
+   "lines": [
+    "伊勢神宮の床下には、誰も見てはいけない柱があります。"
+   ],
+   "headline": "床下の柱"
+  },
+  {
+   "label": "真夜中の祭り",
+   "lines": [
+    "その祭りは、真夜中にひそかに行われます。",
+    "でも実は、この柱は何も支えていません。"
+   ],
+   "headline": "真夜中の祭り"
+  },
+  {
+   "label": "残る小屋",
+   "value": "20年ごと",
+   "headline": "神殿は隣へ移る",
+   "lines": [
+    "神殿が20年ごとに移ると、空き地には、柱を覆う小屋だけが残されます。"
+   ]
+  },
+  {
+   "label": "何のための柱",
+   "lines": [
+    "果たして、何のための柱なのでしょうか？"
+   ],
+   "headline": "何のための柱"
+  },
+  {
+   "label": "三つ目",
+   "value": "三つ目",
+   "headline": "久高島",
+   "lines": [
+    {
+     "text": "三つ目、久高島。",
+     "say": "みっつめ、くだかじま。"
+    }
+   ]
+  },
+  {
+   "label": "神の島",
+   "lines": [
+    {
+     "text": "沖縄の神の島、久高島からは、石ひとつ持ち出してはいけません。",
+     "say": "おきなわのかみのしま、くだかじまからは、いしひとつもちだしてはいけません。"
+    }
+   ],
+   "headline": "神の島"
+  },
+  {
+   "label": "神になる儀式",
+   "value": "12年に一度",
+   "headline": "午年の儀式",
+   "lines": [
+    {
+     "text": "島の女性が神になる儀式は、12年に一度、午年に開かれてきました。",
+     "say": "しまのじょせいがかみになるぎしきは、じゅうにねんにいちど、うまどしにひらかれてきました。"
+    }
+   ]
+  },
+  {
+   "label": "途絶えた儀式",
+   "value": "1978年",
+   "headline": "最後の儀式",
+   "lines": [
+    "でも実は、1978年を最後に、一度も開かれていません。"
+   ]
+  },
+  {
+   "label": "今年は午年",
+   "lines": [
+    "そして今年が、その午年です。",
+    "果たして、48年ぶりに開かれるのでしょうか？"
+   ],
+   "headline": "48年ぶり？"
+  },
+  {
+   "label": "問いかけ",
+   "lines": [
+    "どの秘密が気になりましたか？",
+    "コメントで教えてください。"
+   ],
+   "headline": "どの秘密が\n気になる？"
+  }
+ ]
+}
