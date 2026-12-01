@@ -41,7 +41,11 @@
   "web:加藤智大 死刑執行 2022 => a Japanese detention center building",
   "music:Chopin Prelude E minor piano",
   "file:stories/media/2026-12-01-akihabara-torima/hook-kato-truck.jpg",
-  "file:stories/media/2026-12-01-akihabara-torima/officer-kato.jpg"
+  "file:stories/media/2026-12-01-akihabara-torima/officer-kato.jpg",
+  "file:stories/media/2026-12-01-akihabara-torima/officer-kato-wide.jpg",
+  "file:stories/media/2026-12-01-akihabara-torima/arrest-kato.jpg",
+  "file:stories/media/2026-12-01-akihabara-torima/jutouhou-2009.jpg",
+  "file:stories/media/2026-12-01-akihabara-torima/kato-sokan.jpg"
  ],
  "scenes": [
   {
@@ -109,11 +113,11 @@
    ],
    "photo": [
     {
-     "pick": "3-13",
+     "pick": "26-1",
      "move": "push-in",
      "focus": [
-      0.5,
-      0.45
+      1,
+      0
      ]
     },
     {
@@ -219,24 +223,24 @@
    ],
    "photo": [
     {
-     "pick": "22-1",
-     "move": "pan-right",
+     "pick": "23-1",
+     "move": "push-in",
      "focus": [
-      0.55,
-      0.5
+      0.5,
+      0.42
      ]
     },
     {
-     "pick": "3-1",
+     "pick": "24-1",
      "move": "push-in",
      "focus": [
-      0.66,
+      0.75,
       0.24
      ]
     }
    ],
    "cut": "slide",
-   "why": "Lướt từ viên cảnh sát sang Katō khi hai người đối mặt, rồi lúc Katō bị giữ bên xe cảnh sát."
+   "why": "Viên cảnh sát một mình chặn trước Katō (cả hai trong khung, tiến gần dần), rồi lúc Katō bị giữ bên xe cảnh sát."
   },
   {
    "label": "書き込み",
@@ -296,12 +300,9 @@
    ],
    "photo": [
     {
-     "pick": "17-2",
-     "move": "fall",
-     "focus": [
-      0.5,
-      0.4
-     ],
+     "pick": "25-1",
+     "move": "push-in",
+     "fit": "contain",
      "depth": false
     },
     {
@@ -314,7 +315,7 @@
     }
    ],
    "cut": "zoom",
-   "why": "Năm sau: tờ thông báo cấm dao găm, rồi tấm biển ngừng phố đi bộ."
+   "why": "Năm sau: thông báo luật cấm dao găm (cả tờ), rồi tấm biển ngừng phố đi bộ."
   },
   {
    "label": "死刑",
@@ -328,11 +329,11 @@
    ],
    "photo": [
     {
-     "pick": "14-2",
-     "move": "push-in",
+     "pick": "14-1",
+     "move": "pan-right",
      "focus": [
       0.5,
-      0.6
+      0.5
      ]
     },
     {
@@ -345,7 +346,7 @@
     }
    ],
    "cut": "dip",
-   "why": "Tối rồi sáng: Tòa án Tối cao, rồi trại giam Tokyo nơi thi hành án."
+   "why": "Tối rồi sáng: tòa nhà Tòa án Tối cao, rồi trại giam Tokyo nơi thi hành án."
   }
  ],
  "music": {
