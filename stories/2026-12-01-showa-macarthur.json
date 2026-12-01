@@ -1,0 +1,145 @@
+{
+ "title": "命乞いに来たと思われた昭和天皇が、マッカーサーに告げた言葉",
+ "issue": 126,
+ "style": "story",
+ "source": "マッカーサー回想記、藤田尚徳『侍従長の回想』ほか",
+ "date": "2026-12-01",
+ "stage": "find",
+ "kicker": "皇室の物語",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "wiki:昭和天皇・マッカーサー会見",
+  "wiki:ダグラス・マッカーサー",
+  "wiki:昭和天皇",
+  "wiki:極東国際軍事裁判",
+  "wiki:奥村勝蔵",
+  "web:昭和天皇 マッカーサー 会見 写真 1945年9月27日 => the Japanese emperor in a morning coat standing beside General MacArthur in an open-collar uniform",
+  "web:昭和天皇 マッカーサー 写真 カラー化 => a colorized photo of the Japanese emperor standing beside General MacArthur",
+  "web:Hirohito MacArthur first meeting 1945 photo => Emperor Hirohito and General MacArthur standing side by side",
+  "web:昭和天皇 モーニング 1945 肖像 => the Japanese emperor Hirohito in a morning coat in 1945, face clear",
+  "web:昭和天皇 白雪 騎乗 軍服 => the Japanese emperor in military uniform riding a white horse",
+  "web:昭和天皇 戦時中 軍服 肖像 => portrait of Emperor Hirohito in military uniform during the war",
+  "web:1945 対日戦勝 アメリカ 群衆 V-J Day => American crowds celebrating victory over Japan in 1945",
+  "web:アメリカ大使館公邸 1945 天皇 到着 車 マッカーサー訪問 => a car arriving at an embassy residence in Tokyo in 1945",
+  "web:アメリカ大使館 公邸 東京 赤坂 建物 => the US ambassador's residence in Tokyo, a white western-style building",
+  "web:マッカーサー コーンパイプ 厚木 1945 => General MacArthur with a corncob pipe in 1945",
+  "web:マッカーサー 元帥 肖像 1945 東京 => portrait of General Douglas MacArthur in 1945, face clear",
+  "web:マッカーサー 第一生命館 執務室 => General MacArthur at his desk in an office in Tokyo",
+  "web:終戦直後 東京 焼け跡 食糧難 配給 行列 1945 => hungry people lining up for food in bombed-out Tokyo in 1945",
+  "web:1945 東京 焼け野原 人々 戦災 => people walking among the ruins of bombed Tokyo in 1945",
+  "web:終戦直後 戦災孤児 上野 1945 => war orphans in the ruins of Tokyo in 1945",
+  "web:東京裁判 法廷 1946 写真 => the Tokyo war crimes tribunal courtroom in 1946",
+  "web:昭和天皇 記者会見 1977 那須 => the elderly Japanese emperor Showa at a press conference in the 1970s",
+  "web:昭和天皇 晩年 1970年代 写真 => the elderly Japanese emperor Showa in the 1970s, face clear",
+  "web:天皇 マッカーサー 写真 新聞 1945年9月29日 掲載 => a 1945 Japanese newspaper front page with a photo of the emperor and MacArthur",
+  "web:昭和天皇 全国巡幸 1946 帽子 国民 => the Japanese emperor Showa raising his hat to crowds in 1946",
+  "music:file:stories/media/music/owner-flute-1-long.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "会見",
+   "era": "1945年9月27日",
+   "headline": "命乞いに\n来たのか",
+   "lines": [
+    {
+     "text": "昭和天皇が会いに来たとき、マッカーサーは、命乞いに来たのだと思っていました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "処刑",
+   "era": "1945年",
+   "headline": "3人に1人が\n処刑を求めた",
+   "lines": [
+    "アメリカでは、国民の3人に1人が、天皇の処刑を求めていたのです。"
+   ]
+  },
+  {
+   "label": "対面",
+   "era": "1945年9月27日",
+   "headline": "通訳ひとりを\n連れて",
+   "lines": [
+    "敗戦の翌月、モーニング姿の天皇は、通訳ひとりだけを連れて、マッカーサーの待つ部屋に入ります。"
+   ]
+  },
+  {
+   "label": "震え",
+   "era": "会見の部屋",
+   "headline": "小さく震えた\n天皇の手",
+   "lines": [
+    "マッカーサーがたばこに火をつけてやると、天皇の手は、小さく震えていました。"
+   ]
+  },
+  {
+   "label": "責任",
+   "era": "会見の部屋",
+   "headline": "責任は\nすべて私に",
+   "lines": [
+    "そして天皇は、こう切り出します。",
+    {
+     "text": "「責任はすべて私にある。私の一身は、どうなろうと構わない。私はあなたにお委せする」。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "願い",
+   "era": "敗戦の年",
+   "headline": "国民を\n助けてほしい",
+   "lines": [
+    {
+     "text": "「どうか国民が生活に困らぬよう、連合国の援助をお願いしたい」。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "元帥",
+   "era": "のちの回想",
+   "headline": "骨の髄まで\nゆり動かした",
+   "lines": [
+    "マッカーサーは、のちにこう書いています。",
+    "「この勇気に満ちた態度は、私の骨の髄までもゆり動かした」。"
+   ]
+  },
+  {
+   "label": "見送り",
+   "era": "会見のあと",
+   "headline": "玄関まで\n自ら見送った",
+   "lines": [
+    "出迎えにも出なかった元帥は、帰りには、自ら玄関まで天皇を見送りました。",
+    "天皇が、東京裁判の被告席に立つことは、ありませんでした。"
+   ]
+  },
+  {
+   "label": "約束",
+   "era": "1977年8月",
+   "headline": "男子の一言",
+   "lines": [
+    "32年後、あの日に何を話したのかを記者に聞かれた天皇は、こう答えます。",
+    "「マッカーサー司令官と、はっきり、これはどこにも言わないという約束を交わしたことですから。男子の一言のごときことは、守らねばならない」。"
+   ]
+  },
+  {
+   "label": "写真",
+   "era": "1945年9月27日",
+   "headline": "あの日の\n二人",
+   "lines": [
+    "あの日の写真の中では、いまも、ノーネクタイで腰に手を当てた大男の隣に、モーニングの天皇が、まっすぐに立っています。"
+   ]
+  }
+ ]
+}
