@@ -1,7 +1,7 @@
 {
   "title": "勝手に出された離婚届を、裁判で無効にさせた樹木希林",
   "date": "2026-11-30",
-  "style": "album",
+  "style": "band",
   "kicker": "夫婦の物語",
   "source": "オリコン、シネマトゥデイ、MANTANWEB、デイリー新潮、J-CAST、アサ芸プラス、内田裕也オフィシャルサイト",
   "pace": {
@@ -28,7 +28,18 @@
           "text": "内田裕也が勝手に出した離婚届を、樹木希林は裁判で無効にさせました。",
           "quote": true
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "5-4",
+          "focus": [
+            0.55,
+            0.3
+          ],
+          "move": "punch-in"
+        }
+      ],
+      "why": "Mở đầu: ngày cưới 1973, Kiki cười lớn, Yuya nhìn vợ: hai người của câu chuyện."
     },
     {
       "label": "結婚",
@@ -37,7 +48,27 @@
       "lines": [
         "結婚して間もなく、夫は毎晩のように暴れ、わずか1年半で家を出ていきます。",
         "そして結婚から8年後、妻に黙って、役所に離婚届を出したのです。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "6-2",
+          "focus": [
+            0.45,
+            0.05
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "5-13",
+          "focus": [
+            0.6,
+            0.3
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Ảnh cưới năm 1973, rồi hai vợ chồng trẻ ở buổi họp báo."
     },
     {
       "label": "娘の問い",
@@ -46,7 +77,24 @@
       "lines": [
         "一人娘の也哉子さんは、母を問い詰めました。「なぜ、こういう関係を続けるの」。",
         "母は平然と答えます。「だってお父さんには、ひとかけら純なものがあるから」。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "5-14",
+          "focus": [
+            0.5,
+            0.2
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "9-11",
+          "fit": "contain",
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Mẹ con Kiki và Yayako; rồi gia đình ba người, người cha mà mẹ nói tới."
     },
     {
       "label": "逮捕",
@@ -54,7 +102,19 @@
       "headline": "記者の前に\n立った妻",
       "lines": [
         "71歳の夫が逮捕されたときも、記者の前に立ったのは、妻でした。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "25-1",
+          "focus": [
+            0.45,
+            0.3
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "dip",
+      "why": "Năm 2011, Kiki tự ra trước báo chí ở phòng họp báo tại nhà."
     },
     {
       "label": "最期",
@@ -63,7 +123,27 @@
       "lines": [
         "2018年、全身がんの樹木希林は、入院先で毎晩、「裕也さんに会いたい」と口にします。",
         "息を引き取るとき、その耳には、電話越しの夫の声が届いていました。「おい、しっかりしろ！」"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "22-9",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "25-7",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "pull-back"
+        }
+      ],
+      "cut": "dip",
+      "why": "Kiki năm 2018 ở Cannes, rồi Yuya năm 2018, giọng ông qua điện thoại."
     },
     {
       "label": "葬儀",
@@ -72,7 +152,32 @@
       "lines": [
         "75歳で旅立った妻の葬儀。喪主の席には、車いすの夫が座っていました。",
         "その前で娘は、結婚1年目の父が母に送った手紙を読み上げます。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "15-8",
+          "focus": [
+            0.49,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "15-5",
+          "fit": "contain",
+          "move": "push-in"
+        },
+        {
+          "pick": "11-18",
+          "focus": [
+            0.65,
+            0.35
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "dip",
+      "why": "Bàn thờ Kiki, Yuya ngồi xe lăn, rồi Yayako đọc thư trước mặt cha ở tang lễ."
     },
     {
       "label": "手紙",
@@ -84,7 +189,24 @@
           "text": "「メシ・コノヤロー・テメー！でも、本当に心から愛しています」",
           "quote": true
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "5-16",
+          "focus": [
+            0.45,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "29-1",
+          "fit": "contain",
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Đôi vợ chồng trẻ những năm 1970, thời lá thư được viết."
     },
     {
       "label": "同じ墓",
@@ -93,7 +215,35 @@
       "lines": [
         "その半年後、内田裕也は、あとを追うように亡くなります。",
         "40年以上、別々に暮らした二人は、いま、妻が買っておいた同じ墓に眠っています。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "17-3",
+          "focus": [
+            0.45,
+            0.35
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "5-2",
+          "focus": [
+            0.52,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "24-13",
+          "focus": [
+            0.5,
+            0.15
+          ],
+          "move": "pull-back"
+        }
+      ],
+      "cut": "dip",
+      "why": "Di ảnh Yuya 2019, hai người lúc về già, rồi ngôi mộ chung nhà Uchida."
     }
   ],
   "searches": [
@@ -124,7 +274,13 @@
     "web:樹木希林 記者会見 内田裕也 逮捕 => an elderly Japanese woman talking to reporters",
     "page:https://smart-flash.jp/entertainment/entertainment-news/157591/",
     "web:樹木希林 離婚届 1981年 会見",
-    "web:内田裕也 樹木希林 1970年代 夫婦 写真"
+    "web:内田裕也 樹木希林 1970年代 夫婦 写真",
+    "file:stories/media/2026-11-30-kiki-uchida/young-couple.jpg"
   ],
-  "issue": 123
+  "issue": 123,
+  "masthead": "希林と裕也",
+  "music": {
+    "pick": "23-1",
+    "volume": 0.7
+  }
 }
