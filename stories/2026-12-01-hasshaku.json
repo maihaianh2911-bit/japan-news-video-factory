@@ -1,0 +1,377 @@
+{
+ "title": "八尺様 「ぽぽぽ」と笑う、身長2メートル40センチの女",
+ "date": "2026-12-01",
+ "stage": "find",
+ "issue": 129,
+ "style": "band",
+ "kicker": "日本の怪談",
+ "masthead": "八尺様",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "file:stories/media/2026-11-30-thu-kaidan-hasshaku/hook-warai.mp4",
+  "file:stories/media/2026-11-30-thu-kaidan-hasshaku/onna-ushiro.mp4",
+  "file:stories/media/2026-11-30-thu-kaidan-hasshaku/onna-sora.mp4",
+  "file:stories/media/2026-11-30-thu-kaidan-hasshaku/jiisan-kao.mp4",
+  "file:stories/media/2026-12-01-hasshaku/jiisan.mp4",
+  "file:stories/media/2026-12-01-hasshaku/deruna.mp4",
+  "file:stories/media/2026-12-01-hasshaku/daijoubu.mp4",
+  "file:stories/media/2026-12-01-hasshaku/murederu.mp4",
+  "file:stories/media/2026-12-01-hasshaku/kiku.mp4",
+  "file:stories/media/2026-12-01-hasshaku/miageru.mp4",
+  "file:stories/media/2026-12-01-hasshaku/onna-michi.jpg",
+  "music:Satie Gnossienne piano",
+  "web:深夜 パソコン 画面 暗い部屋 => a computer screen glowing in a dark room at night",
+  "web:2ちゃんねる オカルト板 怖い話 => an old Japanese internet forum page on a computer screen",
+  "web:田舎 古民家 祖父母の家 => an old wooden Japanese farmhouse in the countryside",
+  "web:生け垣 田舎道 高い => a tall green hedge beside a narrow country lane in Japan",
+  "web:八尺様 生け垣 白い帽子 => a white hat moving above a tall green hedge",
+  "web:八尺様 イラスト 白いワンピース 帽子 => a very tall woman in a white dress and a white wide-brimmed hat",
+  "web:お札 貼られた 部屋 不気味 => paper talismans pasted on the walls of a dark room",
+  "web:護符 お札 壁 和室 => Japanese paper charms stuck on a wall",
+  "web:障子 夜 和室 暗い => a dark Japanese room with paper sliding doors at night",
+  "web:障子 人影 夜 怖い => the shadow of a person behind a paper sliding door at night",
+  "web:夜 田舎道 車 ヘッドライト => car headlights on a dark country road at night",
+  "web:地蔵 村境 道端 => a stone jizo statue standing by a country road",
+  "web:辻 地蔵 夕暮れ 田舎 => a small stone jizo at a rural crossroads at dusk",
+  "Jizo statue roadside Japan => a stone jizo statue by a road",
+  "web:田舎 夜 一軒家 窓 明かり => a lone house with a lit window in the dark countryside at night"
+ ],
+ "scenes": [
+  {
+   "label": "フック",
+   "era": "八尺様",
+   "headline": "それは\n笑っていた",
+   "lines": [
+    {
+     "text": "あはは……",
+     "sound": "stories/media/2026-11-30-thu-kaidan-hasshaku/hook-warai.mp4"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "1-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "why": "Mở bằng cảnh rợn nhất của phim: mặt người đàn bà hiện ra trong bóng tối và cười, giữ tiếng gốc."
+  },
+  {
+   "label": "八尺様",
+   "era": "八尺様",
+   "headline": "身長\n2メートル40センチ",
+   "lines": [
+    {
+     "text": "身長は八尺、およそ2メートル40センチ。",
+     "say": "身長は、はっしゃく、およそ2メートル40センチ。"
+    },
+    "帽子をかぶり、「ぽぽぽ」と笑う女。",
+    {
+     "text": "それが、八尺様です。",
+     "say": "それが、はっしゃくさまです。"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "10-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    },
+    {
+     "pick": "2-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "pick": "3-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    }
+   ],
+   "cut": "dip",
+   "why": "Cô gái ngẩng lên nhìn từ dưới, rồi người đàn bà tóc dài từ sau lưng, rồi bóng bà ta in lên nền trời: cho thấy bà ta cao thế nào."
+  },
+  {
+   "label": "掲示板",
+   "era": "2008年",
+   "headline": "ネットの\n掲示板から",
+   "lines": [
+    "2008年、ネットの掲示板に、ひとつの怪談が書き込まれました。"
+   ],
+   "cut": "fade",
+   "why": "Màn hình máy tính sáng trong phòng tối: câu chuyện được viết lên mạng."
+  },
+  {
+   "label": "生け垣",
+   "era": "祖父母の家",
+   "headline": "生け垣の上を\n白い帽子が",
+   "lines": [
+    {
+     "text": "田舎の祖父母の家を訪ねた若者が、背の高い生け垣の上を、白い帽子が動いていくのを見ます。",
+     "say": "いなかのそふぼの家を訪ねた若者が、背の高い生け垣の上を、白い帽子が動いていくのを見ます。"
+    }
+   ],
+   "cut": "slide",
+   "why": "Nhà quê của ông bà, rồi hàng rào cây cao: nơi chiếc mũ trắng lướt qua."
+  },
+  {
+   "label": "ぽぽぽ",
+   "era": "祖父母の家",
+   "headline": "「ぽぽぽ」",
+   "lines": [
+    "聞こえてきたのは、「ぽぽぽ」という声でした。"
+   ],
+   "photo": [
+    {
+     "pick": "9-1",
+     "move": "push-in",
+     "focus": [
+      0.4,
+      0.4
+     ]
+    }
+   ],
+   "cut": "hard",
+   "why": "Cô gái lặng người lắng nghe tiếng 'ぽぽぽ'."
+  },
+  {
+   "label": "祖父",
+   "era": "祖父の家",
+   "headline": "祖父の顔が\nこわばる",
+   "lines": [
+    "その話を聞いた祖父の顔が、こわばります。"
+   ],
+   "photo": [
+    {
+     "pick": "4-1",
+     "move": "push-in",
+     "focus": [
+      0.35,
+      0.4
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Mặt người ông cứng lại khi nghe kể."
+  },
+  {
+   "label": "祖父の言葉",
+   "era": "祖父の家",
+   "headline": "八尺様に\n魅入られた",
+   "lines": [
+    {
+     "text": "お前は、八尺様に見入られちまったみたいだで",
+     "sound": "stories/media/2026-12-01-hasshaku/jiisan.mp4"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "5-1",
+     "move": "hold",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "cut": "hard",
+   "why": "Tiếng người ông trong phim, hình là hai cô cháu cúi đầu sợ hãi."
+  },
+  {
+   "label": "言い伝え",
+   "era": "言い伝え",
+   "headline": "数日のうちに\nとり殺される",
+   "lines": [
+    {
+     "text": "八尺様に魅入られた者は、数日のうちに、とり殺されるといいます。",
+     "say": "はっしゃくさまにみいられた者は、すうじつのうちに、とり殺されるといいます。"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "11-1",
+     "move": "push-in",
+     "focus": [
+      0.68,
+      0.55
+     ]
+    }
+   ],
+   "cut": "dip",
+   "why": "Người đàn bà áo trắng đứng xa cuối con đường tre: lời đồn về cái chết."
+  },
+  {
+   "label": "お札の部屋",
+   "era": "その夜",
+   "headline": "お札を貼った\n部屋に",
+   "lines": [
+    {
+     "text": "その夜、若者は、お札を貼った部屋に、朝までこもることになりました。",
+     "say": "その夜、若者は、おふだを貼った部屋に、朝までこもることになりました。"
+    }
+   ],
+   "cut": "fade",
+   "why": "Căn phòng dán đầy bùa, nơi cậu phải ở đến sáng."
+  },
+  {
+   "label": "約束",
+   "era": "その夜",
+   "headline": "日が昇るまで\n出てはならない",
+   "lines": [
+    {
+     "text": "いいか、明日日が昇るまで、この部屋から一歩も出ちゃなんねえぞ",
+     "sound": "stories/media/2026-12-01-hasshaku/deruna.mp4"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "6-1",
+     "move": "hold",
+     "focus": [
+      0.4,
+      0.4
+     ]
+    }
+   ],
+   "cut": "hard",
+   "why": "Lời dặn của người ông bằng tiếng gốc của phim."
+  },
+  {
+   "label": "真夜中",
+   "era": "真夜中",
+   "headline": "戸の向こうから\n家族の声",
+   "lines": [
+    "真夜中、戸の向こうから、聞き慣れた家族の声がします。"
+   ],
+   "cut": "dip",
+   "why": "Cánh cửa giấy tối om lúc nửa đêm."
+  },
+  {
+   "label": "声",
+   "era": "真夜中",
+   "headline": "大丈夫かえ？",
+   "lines": [
+    {
+     "text": "大丈夫かえ？",
+     "sound": "stories/media/2026-12-01-hasshaku/daijoubu.mp4"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "7-1",
+     "move": "hold",
+     "focus": [
+      0.4,
+      0.4
+     ]
+    }
+   ],
+   "cut": "hard",
+   "why": "Giọng giả người nhà ngoài cửa, tiếng gốc của phim."
+  },
+  {
+   "label": "正体",
+   "era": "真夜中",
+   "headline": "それは\n家族ではない",
+   "lines": [
+    "けれど、それは家族ではありませんでした。"
+   ],
+   "cut": "flash",
+   "why": "Bóng người sau cửa giấy: không phải người nhà."
+  },
+  {
+   "label": "脱出",
+   "era": "村の道",
+   "headline": "車で\n村の外へ",
+   "lines": [
+    "家族は若者を車に乗せ、村の外へ急ぎます。"
+   ],
+   "cut": "zoom",
+   "why": "Đèn xe trên con đường quê tối: chạy khỏi làng."
+  },
+  {
+   "label": "村の外へ",
+   "era": "村の道",
+   "headline": "八尺様は\nついてこれない",
+   "lines": [
+    {
+     "text": "村出るぞ！八尺様はついてこれねえ！",
+     "sound": "stories/media/2026-12-01-hasshaku/murederu.mp4"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "8-1",
+     "move": "hold",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    }
+   ],
+   "cut": "hard",
+   "why": "Tiếng hét trong xe, tiếng gốc của phim."
+  },
+  {
+   "label": "地蔵",
+   "era": "村の境",
+   "headline": "四方の境に\n立つ地蔵",
+   "lines": [
+    {
+     "text": "八尺様は、村の四方の境に立つ地蔵に封じられ、村の外へは出られないのです。",
+     "say": "はっしゃくさまは、村のしほうのさかいに立つじぞうに封じられ、村の外へは出られないのです。"
+    }
+   ],
+   "cut": "slide",
+   "why": "Tượng địa tạng đứng ở ranh giới làng, giam người đàn bà trong làng."
+  },
+  {
+   "label": "結末",
+   "era": "そのあと",
+   "headline": "誰も\n知らない",
+   "lines": [
+    "この話を書き込んだ人が、そのあとどうなったのかは、誰も知りません。"
+   ],
+   "photo": [
+    {
+     "pick": "11-1",
+     "move": "pull-back",
+     "focus": [
+      0.68,
+      0.55
+     ]
+    }
+   ],
+   "cut": "dip",
+   "why": "Kết bằng người đàn bà áo trắng đứng xa cuối đường: nỗi sợ bỏ ngỏ."
+  }
+ ],
+ "music": {
+  "pick": "12-1",
+  "volume": 0.7
+ }
+}
