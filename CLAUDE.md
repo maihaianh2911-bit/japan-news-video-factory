@@ -152,7 +152,7 @@ royal family), 10 (sports news), 11 (society news) and 12 (health) are made in `
 | # | Channel | Its rules | Frame | Issue title = its label | What the owner sends |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Japanese imperial family | block 1 | `story`, `album`, `magazine` in turn | `[1. Hoàng gia Nhật]` | a source video, or nothing (Claude proposes) |
-| 3 | Famous people A: a couple or a family round one moment | "2 and 6", block 2 | chosen for the video | `[3. Người nổi tiếng A]` | the same |
+| 3 | Famous people A: the series 「…から〈N〉年後の今」 (since 1/12/2026; before, a couple or a family round one moment) | block 2 (its series wins over "2 and 6") | chosen for the video | `[3. Người nổi tiếng A]` | the same |
 | 4 | Famous people B: a whole life (`ts`) | "2 and 6", block 6 | `full` to start from | `[4. Người nổi tiếng B]` | the same |
 | 5 | History A: battles, "how was it done" | block 3 | `jidai` | `[5. Lịch sử A]` | nothing (Claude proposes) |
 | 6 | History B: everyday life in Edo | block 3B | `full` | `[6. Lịch sử B]` | nothing (Claude proposes) |
@@ -483,6 +483,37 @@ ng nhật, m đọc hook m có hiểu ko, m có ở lại k hay lướt đi". Th
    are both about a death).
 
 ### 2. Stars — CHANNEL 3
+- **Must — the series 「〈name〉、〈event〉から〈N〉年後の今」 (owner, 1/12/2026; it wins over every older line of this
+  block and over the eight points of "2 and 6" for this channel; channel 4 keeps them).** How it came: the owner asked
+  for "cuộc sống của những nghệ sĩ thời xưa (đối tượng khán giả 40+) bây giờ thế nào", "kể cả là cuộc sống của những
+  cặp đôi", and gave the example of a Vietnamese star of the past who ended up begging; then "muốn xây 1 series:
+  cuộc sống của .... sau ... năm". Three trial scripts were turned down: 大原麗子 dying alone in 2009 ("ko hay"),
+  堀ちえみ seven years after tongue cancer, a chain of press quotes ("đổi hẳn cách viết nhé", then "đổi người đi làm
+  ơn"; and of the way it was written: "dò báo để lấy chất liệu thôi, k ai chép lại báo như m cả"). The fourth, 清原和博
+  ten years after his arrest, was approved ("ổn đấy, cái này ổn hẳn luôn", then "ok lưu lại đi, dựng đi"):
+  1. **The subject**: a Showa or Heisei star the audience of 40 and over knows at once (a singer, an actor, an idol, an
+     athlete's life off the field), with one big event: an arrest, a grave illness, the death of a spouse, a
+     retirement, a debt, a fall. A person alone or a couple or a family; the life since then must be known from the
+     press of the last years.
+  2. **The first line is the series title, said plainly**: 「〈event〉から〈N〉年。〈name〉の、その後の暮らしです。」 (the
+     owner: "mở: sau xxx năm, cuộc sống của ... hoặc cuộc sống của xx sau xx năm"). Nothing before it.
+  3. **The body: the event, then the life from then to now, in the order it happened** (owner: "thân bài kể về biến cố
+     và cuộc sống đến bh"); the family (the spouse, the children) is the thread through it.
+  4. **The press is material only: the script is told in our own words, as a story.** No chain of quotes and figures
+     from the articles; one or two real words that hit hardest (a cry, a short line), no more. Every fact is true;
+     the telling may be dramatised (common rule 9).
+  5. **The end is a real scene of the last years** (in the model, Tokyo Dome calling his name), never a conclusion.
+  6. 61–65 s, measured with `tools/readings.py` before a number is given.
+- **The model** (63.6 s at 1.25, 15 sentences; `say`: 勝児 かつじ):
+  覚醒剤で逮捕されてから10年。清原和博の、その後の暮らしです。2016年2月、甲子園の英雄は、自宅で逮捕されました。そのとき家
+  には、もう妻も、二人の息子もいませんでした。本当の地獄は、保釈されてから始まります。重いうつ病に沈み、頭に浮かぶのは、死ぬ
+  ことばかりでした。医師は、治ることはないが、回復はできると告げました。そのころ長男の正吾は、父の事件と両親の離婚で野球を
+  嫌いになり、自分からバットを置いていました。それでも大学に入ると、父を元気にしたい一心で、6年ぶりにバットを握ります。2023
+  年春には、次男の勝児が甲子園でヒットを打ち、ネット裏の父は、何度も拳を突き上げました。2024年9月、神宮球場。慶応の4番に
+  座った正吾は、9回2アウトから、同点ホームランを放ちました。「見たか！」と、スタンドの父を指さします。父の目には、涙が浮かん
+  でいました。そして2025年11月、東京ドーム。「背番号5、ファースト清原和博」。巨人を去って20年、その名前が、ふたたびドーム
+  に響きました。「とんぼ」が流れ、スタンドから声が飛びます。「清原ーッ！」
+  (Material: 文藝春秋PLUS 2020/06/10, TV東京 2024/09/25, デイリー 2023/03/21, 2024/09/29, 2025/11/23.)
 - **Must — the subject**: the love and married life of famous Japanese people — Showa stars, actors, singers,
   athletes: couples, a marriage, a loss, a promise kept (the growth plan the owner accepted on 25/11/2026: "Ok từ
   ngày mai hãy cải thiện"; the kind of story that drew views, `masako-rikon`). No beauty tips, backstage gossip
