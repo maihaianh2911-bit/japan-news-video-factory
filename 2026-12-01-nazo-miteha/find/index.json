@@ -4814,5 +4814,107 @@
     "file": "25-1.jpg"
    }
   ]
+ },
+ {
+  "k": 26,
+  "query": "page:https://www.kunaicho.go.jp/odaigawari/kenjitosyokeinogi-ph.html",
+  "results": [
+   {
+    "title": "剣璽等承継の儀のお写真 – 宮内庁",
+    "page": "https://www.kunaicho.go.jp/odaigawari/kenjitosyokeinogi-ph.html",
+    "image": "https://www.kunaicho.go.jp/common/images/ogp.png",
+    "width": 1200,
+    "height": 630,
+    "license": "",
+    "license_url": "",
+    "artist": "kunaicho.go.jp",
+    "description": "剣璽等承継の儀のお写真 – 宮内庁",
+    "file": "26-1.jpg",
+    "sharp": 22
+   },
+   {
+    "title": "剣璽等承継の儀のお写真 – 宮内庁",
+    "page": "https://www.kunaicho.go.jp/odaigawari/kenjitosyokeinogi-ph.html",
+    "image": "https://www.kunaicho.go.jp/odaigawari/img/ph-r1-kenji1_high.jpg",
+    "width": 1800,
+    "height": 1200,
+    "license": "",
+    "license_url": "",
+    "artist": "kunaicho.go.jp",
+    "description": "剣璽等承継の儀のお写真 – 宮内庁",
+    "file": "26-2.jpg",
+    "sharp": 21
+   },
+   {
+    "title": "剣璽等承継の儀のお写真 – 宮内庁",
+    "page": "https://www.kunaicho.go.jp/odaigawari/kenjitosyokeinogi-ph.html",
+    "image": "https://www.kunaicho.go.jp/odaigawari/img/ph-r1-kenji3_high.jpg",
+    "width": 1800,
+    "height": 1200,
+    "license": "",
+    "license_url": "",
+    "artist": "kunaicho.go.jp",
+    "description": "剣璽等承継の儀のお写真 – 宮内庁",
+    "file": "26-3.jpg",
+    "sharp": 19
+   }
+  ]
+ },
+ {
+  "k": 27,
+  "query": "page:https://toyokeizai.net/articles/-/569041",
+  "results": []
+ },
+ {
+  "k": 28,
+  "query": "web:剣璽等承継の儀 侍従 剣璽 捧持 => an attendant in a tailcoat carrying a long box wrapped in patterned cloth",
+  "results": [
+   {
+    "title": "皇位とともに伝わる「三種の神器」などを受け継ぐ剣璽等承継の儀 ...",
+    "page": "https://www.youtube.com/watch?v=WljAen3_tgM",
+    "image": "https://i.ytimg.com/vi/WljAen3_tgM/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720,
+    "license": "",
+    "license_url": "",
+    "artist": "youtube.com",
+    "description": "皇位とともに伝わる「三種の神器」などを受け継ぐ剣璽等承継の儀 ...",
+    "match": 0.257,
+    "file": "28-1.jpg",
+    "sharp": 27
+   },
+   {
+    "title": "5年ぶり「剣璽動座」 皇位の証し伊勢神宮へ 両陛下三重県入り ...",
+    "page": "https://mainichi.jp/articles/20190417/k00/00m/040/247000c",
+    "image": "https://cdn.mainichi.jp/vol1/2019/04/17/20190417k0000m040209000p/9.jpg?1",
+    "width": 583,
+    "height": 799,
+    "license": "",
+    "license_url": "",
+    "artist": "mainichi.jp",
+    "description": "5年ぶり「剣璽動座」 皇位の証し伊勢神宮へ 両陛下三重県入り ...",
+    "match": 0.25,
+    "file": "28-2.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "剣璽は英語で？意味・発音・例文 | Mazii | Mazii 英和・和英 ...",
+    "page": "https://mazii.net/ja-JP/search/word/jaen/%25E5%2589%25A3%25E7%2592%25BD",
+    "image": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/candyken/20190501/20190501122948.jpg",
+    "width": 1200,
+    "height": 900,
+    "license": "",
+    "license_url": "",
+    "artist": "mazii.net",
+    "description": "剣璽は英語で？意味・発音・例文 | Mazii | Mazii 英和・和英 ...",
+    "match": 0.215,
+    "file": "28-3.jpg",
+    "sharp": 45
+   }
+  ],
+  "want": "an attendant in a tailcoat carrying a long box wrapped in patterned cloth",
+  "ranked": true,
+  "candidates": 24,
+  "left_out": 15
  }
 ]
