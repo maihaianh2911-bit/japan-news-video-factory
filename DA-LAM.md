@@ -141,7 +141,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | --- | --- | --- | --- | --- |
 | 01/12/2026 | 顔を食べさせるヒーローを描き続けた、やなせたかし | Yanase Takashi: từ cái đói thời chiến và người em tử trận đến Anpanman cho người đói ăn chính khuôn mặt mình | #131 | `2026-12-01-yanase-anpanman` |
 
-## Doanh nhân, chính trị gia (5 video; một kênh với các video tập đoàn từ 30/11/2026)
+## Doanh nhân, chính trị gia (6 video; một kênh với các video tập đoàn từ 30/11/2026)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -150,6 +150,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 28/11/2026 | 新幹線の生みの親 十河信二 | Cha đẻ của tàu Shinkansen: khai bớt ngân sách trước quốc hội, rồi ngồi nhà xem tàu lăn bánh | #104 | `2026-11-28-shinkansen-sogo` |
 | 30/11/2026 | ホンダの生みの親 本田宗一郎 | Cha đẻ của Honda: bị Toyota trả hàng, động đất, bộ chặn cửa, rồi thắng F1 | #115 | `2026-11-30-honda-soichiro` |
 | 30/11/2026 | トヨタ帝国の誕生 織機工場の片隅から世界一へ | Toyota từ góc xưởng dệt thành đế chế: ý "cắt bỏ mọi lãng phí", Kaizen, Just-In-Time, "xe không bao giờ hỏng" (kiểu viết 7B, theo video mẫu chủ kênh gửi) | #116 | `2026-11-30-toyota-teikoku` |
+| 01/12/2026 | ソニー帝国の誕生 焼け跡の一室からハリウッドへ | Sony từ căn phòng trong tòa bách hóa sót lại sau bom đạn: chỉ làm thứ công ty lớn không đụng tới (transistor, Walkman), rồi mua cả Hollywood (kiểu viết 7B, không có video mẫu) | #130 | `2026-12-01-sony-teikoku` |
 
 ## Thảm họa (2 video)
 

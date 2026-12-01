@@ -130,6 +130,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [showa-macarthur-1945](showa-macarthur-1945/README.md) | 3 |
 | [showa-tenno](showa-tenno/README.md) | 6 |
 | [sogo-shinji](sogo-shinji/README.md) | 8 |
+| [sony](sony/README.md) | 9 |
 | [stock-market](stock-market/README.md) | 2 |
 | [supermarket](supermarket/README.md) | 3 |
 | [tabehoudai-chains](tabehoudai-chains/README.md) | 1 |
@@ -142,6 +143,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [tokugawa-iemochi](tokugawa-iemochi/README.md) | 3 |
 | [tokugawa-ieyasu](tokugawa-ieyasu/README.md) | 18 |
 | [tokyo-courts](tokyo-courts/README.md) | 3 |
+| [tokyo-postwar](tokyo-postwar/README.md) | 1 |
 | [toyoda-kiichiro](toyoda-kiichiro/README.md) | 2 |
 | [toyota](toyota/README.md) | 17 |
 | [toyotomi-hideyoshi](toyotomi-hideyoshi/README.md) | 17 |
