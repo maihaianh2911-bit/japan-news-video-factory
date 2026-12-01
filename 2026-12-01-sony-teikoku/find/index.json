@@ -6906,5 +6906,22 @@
     "file": "34-1.jpg"
    }
   ]
+ },
+ {
+  "k": 35,
+  "query": "file:stories/media/2026-12-01-sony-teikoku/newsweek-1989-tall.jpg",
+  "results": [
+   {
+    "title": "newsweek-1989-tall.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "ニューズウィーク1989年10月9日号の表紙「Japan Invades Hollywood」（UMBC News & Magazine 掲載の写真）。縦長の画面に合わせ、下を暗く延長。",
+    "description": "composed from other pictures: stories/media/2026-12-01-sony-teikoku/newsweek-1989-tall.jpg",
+    "file": "35-1.jpg"
+   }
+  ]
  }
 ]
