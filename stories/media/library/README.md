@@ -40,6 +40,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [gyukaku](gyukaku/README.md) | 6 |
 | [hamaie-ryuichi](hamaie-ryuichi/README.md) | 2 |
 | [hanae-mori](hanae-mori/README.md) | 1 |
+| [hasshaku](hasshaku/README.md) | 2 |
 | [hieizan](hieizan/README.md) | 2 |
 | [hisahito](hisahito/README.md) | 8 |
 | [hisai-omimai](hisai-omimai/README.md) | 18 |
@@ -51,9 +52,12 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [ikenami-shino](ikenami-shino/README.md) | 2 |
 | [imagawa-yoshimoto](imagawa-yoshimoto/README.md) | 2 |
 | [imperial-family](imperial-family/README.md) | 16 |
+| [inaka](inaka/README.md) | 2 |
 | [ishida-mitsunari](ishida-mitsunari/README.md) | 1 |
 | [ishiyama-honganji](ishiyama-honganji/README.md) | 3 |
 | [jal123-1985](jal123-1985/README.md) | 2 |
+| [jizo](jizo/README.md) | 2 |
+| [kaidan](kaidan/README.md) | 6 |
 | [kako](kako/README.md) | 2 |
 | [kako-mako](kako-mako/README.md) | 4 |
 | [kamaitachi-hamaie](kamaitachi-hamaie/README.md) | 4 |

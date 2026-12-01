@@ -1,7 +1,7 @@
 {
  "title": "八尺様 「ぽぽぽ」と笑う、身長2メートル40センチの女",
  "date": "2026-12-01",
- "stage": "find",
+ "stage": "render",
  "issue": 129,
  "style": "band",
  "kicker": "日本の怪談",
@@ -64,8 +64,8 @@
      "pick": "1-1",
      "move": "push-in",
      "focus": [
-      0.5,
-      0.45
+      0.45,
+      0.3
      ]
     }
    ],
@@ -91,16 +91,16 @@
      "pick": "10-1",
      "move": "push-in",
      "focus": [
-      0.5,
-      0.4
+      0.48,
+      0.55
      ]
     },
     {
-     "pick": "2-1",
+     "pick": "17-3",
      "move": "push-in",
      "focus": [
       0.5,
-      0.45
+      0.3
      ]
     },
     {
@@ -113,7 +113,7 @@
     }
    ],
    "cut": "dip",
-   "why": "Cô gái ngẩng lên nhìn từ dưới, rồi người đàn bà tóc dài từ sau lưng, rồi bóng bà ta in lên nền trời: cho thấy bà ta cao thế nào."
+   "why": "Cô gái ngẩng lên nhìn từ dưới, rồi người đàn bà đội mũ tóc dài từ sau lưng, rồi bóng bà ta in lên nền trời: cho thấy bà ta cao thế nào."
   },
   {
    "label": "掲示板",
@@ -123,7 +123,17 @@
     "2008年、ネットの掲示板に、ひとつの怪談が書き込まれました。"
    ],
    "cut": "fade",
-   "why": "Màn hình máy tính sáng trong phòng tối: câu chuyện được viết lên mạng."
+   "why": "Màn hình máy tính sáng trong phòng tối: câu chuyện được viết lên mạng.",
+   "photo": [
+    {
+     "pick": "13-2",
+     "move": "push-in",
+     "focus": [
+      0.45,
+      0.4
+     ]
+    }
+   ]
   },
   {
    "label": "生け垣",
@@ -136,7 +146,25 @@
     }
    ],
    "cut": "slide",
-   "why": "Nhà quê của ông bà, rồi hàng rào cây cao: nơi chiếc mũ trắng lướt qua."
+   "why": "Ngôi nhà cũ sau hàng rào cây cao, rồi con đường giữa hai hàng rào: nơi chiếc mũ trắng lướt qua.",
+   "photo": [
+    {
+     "pick": "16-6",
+     "move": "pull-back",
+     "focus": [
+      0.45,
+      0.4
+     ]
+    },
+    {
+     "pick": "16-4",
+     "move": "push-in",
+     "focus": [
+      0.6,
+      0.35
+     ]
+    }
+   ]
   },
   {
    "label": "ぽぽぽ",
@@ -148,10 +176,10 @@
    "photo": [
     {
      "pick": "9-1",
-     "move": "push-in",
+     "move": "hold",
      "focus": [
       0.4,
-      0.4
+      0.35
      ]
     }
    ],
@@ -168,10 +196,10 @@
    "photo": [
     {
      "pick": "4-1",
-     "move": "push-in",
+     "move": "hold",
      "focus": [
-      0.35,
-      0.4
+      0.4,
+      0.3
      ]
     }
    ],
@@ -213,16 +241,16 @@
    ],
    "photo": [
     {
-     "pick": "11-1",
+     "pick": "17-2",
      "move": "push-in",
      "focus": [
-      0.68,
-      0.55
+      0.53,
+      0.35
      ]
     }
    ],
    "cut": "dip",
-   "why": "Người đàn bà áo trắng đứng xa cuối con đường tre: lời đồn về cái chết."
+   "why": "Người đàn bà áo trắng đội mũ đứng giữa làng, cạnh những cột đá cũ: lời đồn về cái chết."
   },
   {
    "label": "お札の部屋",
@@ -235,7 +263,25 @@
     }
    ],
    "cut": "fade",
-   "why": "Căn phòng dán đầy bùa, nơi cậu phải ở đến sáng."
+   "why": "Làng quê lúc đêm xuống, rồi cánh cửa dán đầy bùa: nơi cậu phải ở đến sáng.",
+   "photo": [
+    {
+     "pick": "27-6",
+     "move": "pull-back",
+     "focus": [
+      0.4,
+      0.45
+     ]
+    },
+    {
+     "pick": "19-8",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
   },
   {
    "label": "約束",
@@ -252,8 +298,8 @@
      "pick": "6-1",
      "move": "hold",
      "focus": [
-      0.4,
-      0.4
+      0.45,
+      0.2
      ]
     }
    ],
@@ -268,7 +314,17 @@
     "真夜中、戸の向こうから、聞き慣れた家族の声がします。"
    ],
    "cut": "dip",
-   "why": "Cánh cửa giấy tối om lúc nửa đêm."
+   "why": "Cánh cửa giấy tối om lúc nửa đêm.",
+   "photo": [
+    {
+     "pick": "21-11",
+     "move": "push-in",
+     "focus": [
+      0.62,
+      0.45
+     ]
+    }
+   ]
   },
   {
    "label": "声",
@@ -300,8 +356,18 @@
    "lines": [
     "けれど、それは家族ではありませんでした。"
    ],
-   "cut": "flash",
-   "why": "Bóng người sau cửa giấy: không phải người nhà."
+   "cut": "hard",
+   "why": "Bóng tay người đàn bà áp lên cửa giấy, hiện ra đột ngột: không phải người nhà.",
+   "photo": [
+    {
+     "pick": "22-2",
+     "move": "punch-in",
+     "focus": [
+      0.45,
+      0.4
+     ]
+    }
+   ]
   },
   {
    "label": "脱出",
@@ -311,7 +377,17 @@
     "家族は若者を車に乗せ、村の外へ急ぎます。"
    ],
    "cut": "zoom",
-   "why": "Đèn xe trên con đường quê tối: chạy khỏi làng."
+   "why": "Đèn xe trên con đường quê tối: chạy khỏi làng.",
+   "photo": [
+    {
+     "pick": "23-5",
+     "move": "push-in",
+     "focus": [
+      0.62,
+      0.5
+     ]
+    }
+   ]
   },
   {
    "label": "村の外へ",
@@ -347,7 +423,25 @@
     }
    ],
    "cut": "slide",
-   "why": "Tượng địa tạng đứng ở ranh giới làng, giam người đàn bà trong làng."
+   "why": "Tượng địa tạng bên đường làng, rồi tượng giữa hoa bỉ ngạn đỏ: thứ giam người đàn bà trong làng.",
+   "photo": [
+    {
+     "pick": "24-1",
+     "move": "push-in",
+     "focus": [
+      0.58,
+      0.45
+     ]
+    },
+    {
+     "pick": "25-1",
+     "move": "push-in",
+     "focus": [
+      0.62,
+      0.45
+     ]
+    }
+   ]
   },
   {
    "label": "結末",

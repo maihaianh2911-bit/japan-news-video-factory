@@ -201,13 +201,14 @@ Kênh mới từ 30/11/2026 (khung `jiken`, `CLAUDE.md` block 11). Hai kịch b�
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-## Truyện kinh dị (0 video)
+## Truyện kinh dị (1 video)
 
 Kênh mới từ 30/11/2026 (`CLAUDE.md` block 12). Kịch bản mẫu 八尺様 đã duyệt, mới dựng thử 20,8 giây
 (`2026-11-30-thu-kaidan-hasshaku`, phiếu #118).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 1/12/2026 | 八尺様 「ぽぽぽ」と笑う、身長2メートル40センチの女 | Truyện ma mạng 2008: người đàn bà cao 2m4 đội mũ trắng cười 'ぽぽぽ' nhắm vào chàng trai về quê; cả nhà đưa cậu ra khỏi làng (hook và 4 câu thoại dùng tiếng gốc của phim) | #129 | `2026-12-01-hasshaku` |
 
 ## Phim, truyện (0 video)
 

@@ -1201,6 +1201,17 @@ trial script below: "ổn, đẩy cách edit video và kịch bản lên kênh 1
   誰も知りません。
   (The story: 2ch オカルト板, 「死ぬ程洒落にならない怖い話を集めてみない？196」, 26/8/2008, as the press and
   Nicopedia retell it; its ending with a broken jizo, told in some retellings, was not found and is left out.)
+- **The first video, `2026-12-01-hasshaku`** (issue #129; the owner sent the film again on 1/12/2026 and said "có,
+  dựng đi"): the approved script word for word, the hook and four lines in the film's own sound, cut from the film
+  with `ffmpeg` (`setpts`/`atempo` to speed one up): grandpa 5:33.15–5:39.1 at 1.2× (「…あの世へ」 does not follow
+  it in the film), 「いいか、明日日が昇るまで…」 6:22.3–6:27.9 at 1.2× (said by the grandfather, not a priest),
+  「大丈夫かえ？」 9:42.2–9:44.6, the car 11:07.0–11:11.0 at 1.1×; the two night clips brightened (`eq=gamma=1.45`).
+  Measured at 70.6 s with the clips; asked whether to cut two sentences, the owner answered "Trên 65s cg đc, k sao"
+  (for this video). **The film's title and maker are still unknown**: its title card shows only 「八尺様」, and the full
+  title is in the name of the owner's file (it reached the chat as underscores and the number 136); the caption says
+  「八尺様を題材にした短編映画」 until the owner gives it. Pictures: 10 of the film (9 clips, 1 still), 12 of the search (AI pictures of the
+  woman with the hat, ぱくたそ stock photos of the dark room, the shoji and the shadow, roadside jizo), kept in the
+  library (`hasshaku`, `kaidan`, `inaka`, `jizo`).
 
 ### 8. Films and stories — no video made yet — NOT A CHANNEL
 - **The chat of this kind** (owner, 26/11/2026: "Ở chat này mình sẽ chỉ làm riêng nội dung về phim hoặc là chuyện.
