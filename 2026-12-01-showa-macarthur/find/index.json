@@ -5539,5 +5539,22 @@
     "seconds": 168.2
    }
   ]
+ },
+ {
+  "k": 27,
+  "query": "file:stories/media/2026-12-01-showa-macarthur/hook-showa.jpg",
+  "results": [
+   {
+    "title": "hook-showa.jpg",
+    "page": "",
+    "width": 825,
+    "height": 959,
+    "license": "",
+    "license_url": "",
+    "artist": "Wikimedia Commons (Gaetano Faillace / U.S. Army, public domain)",
+    "description": "composed from other pictures: stories/media/2026-12-01-showa-macarthur/hook-showa.jpg",
+    "file": "27-1.jpg"
+   }
+  ]
  }
 ]
