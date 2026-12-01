@@ -8017,5 +8017,39 @@
   "ranked": true,
   "candidates": 22,
   "left_out": 4
+ },
+ {
+  "k": 52,
+  "query": "file:stories/media/2026-11-30-ueda-gassen/flood-kuniyoshi.jpg",
+  "results": [
+   {
+    "title": "flood-kuniyoshi.jpg",
+    "page": "",
+    "width": 590,
+    "height": 645,
+    "license": "",
+    "license_url": "",
+    "artist": "歌川国芳「頼朝奥州平泉合戦水責之図」（部分、山田書店）",
+    "description": "composed from other pictures: stories/media/2026-11-30-ueda-gassen/flood-kuniyoshi.jpg",
+    "file": "52-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 53,
+  "query": "file:stories/media/2026-11-30-ueda-gassen/hook-masayuki.jpg",
+  "results": [
+   {
+    "title": "hook-masayuki.jpg",
+    "page": "",
+    "width": 1050,
+    "height": 1200,
+    "license": "",
+    "license_url": "",
+    "artist": "大河ドラマ「真田丸」©NHK（mantan-web.jp）",
+    "description": "composed from other pictures: stories/media/2026-11-30-ueda-gassen/hook-masayuki.jpg",
+    "file": "53-1.jpg"
+   }
+  ]
  }
 ]
