@@ -1,0 +1,140 @@
+{
+ "title": "ソニー帝国の誕生 焼け跡の一室からハリウッドへ",
+ "date": "2026-12-01",
+ "stage": "find",
+ "issue": 130,
+ "style": "full",
+ "kicker": "企業の物語",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "wiki:井深大",
+  "wiki:盛田昭夫",
+  "wiki:ソニー",
+  "wiki:白木屋 (デパート)",
+  "wiki:ウォークマン",
+  "wiki:Sony Pictures Studios",
+  "web:井深大 盛田昭夫 二人 写真 => two Japanese businessmen standing together smiling",
+  "web:井深大 盛田昭夫 若い頃 東京通信工業 => two young Japanese engineers in the 1940s",
+  "web:白木屋 日本橋 戦後 焼け跡 => a damaged department store building in postwar Tokyo",
+  "web:東京 焼け跡 1945 空襲 => ruins of a bombed city in Japan after the war",
+  "web:東京通信工業 創業 社員 集合写真 => a group photo of a small staff of a Japanese company in the 1940s",
+  "web:東京通信工業 白木屋 3階 創業の地 => an old small office room in a building",
+  "web:RCA factory 1940s workers => a huge American electronics factory with many workers",
+  "web:General Electric factory 1940s assembly line => many workers in a big American factory",
+  "web:東京通信工業 設立趣意書 井深大 => an old Japanese document written by hand",
+  "web:井深大 肖像 => a portrait of an elderly Japanese man with glasses",
+  "web:ソニー TR-55 トランジスタラジオ 1955 => a small vintage transistor radio",
+  "web:ソニー TR-63 トランジスタラジオ 手のひら => a small transistor radio held in a hand",
+  "web:トランジスタ 1950年代 初期 => early transistors electronic parts",
+  "web:補聴器 1950年代 アメリカ => an old hearing aid from the 1950s",
+  "web:初代ウォークマン TPS-L2 => a blue and silver portable cassette player with headphones",
+  "web:ウォークマン 1980年代 若者 ヘッドホン 街 => young people walking with headphones in the 1980s",
+  "web:ウォークマン 発売 1979 盛田昭夫 => a Japanese businessman holding a portable cassette player",
+  "web:ソニー コロンビア・ピクチャーズ 買収 1989 => a Hollywood film studio",
+  "web:Newsweek 1989 Japan Invades Hollywood cover => a magazine cover with a woman in a kimono",
+  "web:ソニー・ピクチャーズ スタジオ カルバーシティ 門 => the entrance gate of a Hollywood film studio",
+  "web:ハリウッド サイン => the Hollywood sign on a hill",
+  "web:ソニー本社 品川 ビル => the Sony headquarters building in Tokyo",
+  "web:銀座 ソニービル 1966 => a modern building with a Sony sign in Ginza",
+  "web:ソニー ロゴ 看板 ビル => a building with a large Sony sign",
+  "music:Chopin Nocturne piano"
+ ],
+ "scenes": [
+  {
+   "label": "始まり",
+   "era": "1946年",
+   "headline": "焼け跡の\n小さな一室",
+   "lines": [
+    {
+     "text": "焼け残ったデパートの小さな一室で、井深大と盛田昭夫は、日本最大級のテクノロジー企業、ソニーを立ち上げました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "20人",
+   "era": "1946年",
+   "headline": "社員は\n20人あまり",
+   "lines": [
+    "社員は、わずか20人あまり。"
+   ]
+  },
+  {
+   "label": "相手",
+   "era": "戦後",
+   "headline": "相手は\nアメリカの巨人",
+   "lines": [
+    "相手は、戦争に勝ったアメリカの、何万人もの社員を抱える大企業です。"
+   ]
+  },
+  {
+   "label": "決まり",
+   "era": "設立趣意書",
+   "headline": "大企業が\n手を出さないもの",
+   "lines": [
+    "だから井深は、恐ろしい決まりを作りました。",
+    "大きな会社が手を出さないものだけを、作ること。"
+   ]
+  },
+  {
+   "label": "帝国へ",
+   "era": "戦後",
+   "headline": "ソニー帝国の\n誕生",
+   "lines": [
+    "その決まりが、やがて、アメリカを震え上がらせます。",
+    "ここから、ソニー帝国の誕生を、一気に振り返ります。"
+   ]
+  },
+  {
+   "label": "武器1",
+   "era": "1955年",
+   "headline": "最初の武器\nトランジスタ",
+   "lines": [
+    "最初の武器は、トランジスタでした。",
+    "アメリカの会社が、補聴器にしか使えないと見ていた部品です。",
+    "ソニーはそれで、手のひらに乗るラジオを作りました。"
+   ]
+  },
+  {
+   "label": "武器2",
+   "era": "1979年",
+   "headline": "笑われた\nウォークマン",
+   "lines": [
+    "次はウォークマン。",
+    "録音もできない機械など誰が買うのかと、社内でも笑われました。",
+    "けれど、歩きながら音楽を聴く楽しさを、世界中の若者が覚えます。"
+   ]
+  },
+  {
+   "label": "ハリウッド",
+   "era": "1989年",
+   "headline": "ハリウッドの\n映画会社を買う",
+   "lines": [
+    "そして1989年、ソニーは、ハリウッドの映画会社を買い取ります。",
+    "アメリカの雑誌は、表紙にこう書きました。「日本が、ハリウッドに攻め込んできた」。"
+   ]
+  },
+  {
+   "label": "教え",
+   "era": "いま",
+   "headline": "焼け跡から\nハリウッドへ",
+   "lines": [
+    "焼け跡の一室から始まった会社が、ハリウッドを買ったのです。",
+    "大きな相手と、同じ道を行く必要はありません。",
+    "相手が手を出さない場所でこそ、小さな会社は、巨人を倒せるのです。"
+   ]
+  }
+ ]
+}
