@@ -4065,5 +4065,39 @@
     "seconds": 265.8
    }
   ]
+ },
+ {
+  "k": 21,
+  "query": "file:stories/media/2026-12-01-akihabara-torima/hook-kato-truck.jpg",
+  "results": [
+   {
+    "title": "hook-kato-truck.jpg",
+    "page": "",
+    "width": 1280,
+    "height": 912,
+    "license": "",
+    "license_url": "",
+    "artist": "テレビ朝日（ANN）の写真とWikimedia Commonsの写真（Carpkazu, CC BY-SA 3.0）を合成",
+    "description": "composed from other pictures: stories/media/2026-12-01-akihabara-torima/hook-kato-truck.jpg",
+    "file": "21-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 22,
+  "query": "file:stories/media/2026-12-01-akihabara-torima/officer-kato.jpg",
+  "results": [
+   {
+    "title": "officer-kato.jpg",
+    "page": "",
+    "width": 923,
+    "height": 675,
+    "license": "",
+    "license_url": "",
+    "artist": "読売新聞（yomiuri.co.jp）の写真（日本テレビの映像）",
+    "description": "composed from other pictures: stories/media/2026-12-01-akihabara-torima/officer-kato.jpg",
+    "file": "22-1.jpg"
+   }
+  ]
  }
 ]
