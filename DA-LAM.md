@@ -8,7 +8,7 @@ một dòng ở cuối bảng của loại đó, cùng lúc đẩy kịch bản 
 Cùng một người thì được làm tiếp, cùng một chuyện thì không.
 
 
-## Hoàng gia Nhật (47 video)
+## Hoàng gia Nhật (48 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -47,6 +47,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 23/11/2026 | 豪雨の中、動かなかった陛下 | Thiên hoàng đứng yên dưới mưa ở Thái Lan và tấm bia ở Campuchia | #56 | `2026-11-23-naruhito-thai-ame` |
 | 24/11/2026 | 土砂降りでも動かなかった皇太子さま | Thái tử đứng dưới mưa ở Thái Lan và bia tưởng niệm ở Campuchia (bản 65 giây) | #57 | `2026-11-24-thai-ame` |
 | 24/11/2026 | 陛下が愛子さまだけに伝えるもの | Điều Thiên hoàng chỉ truyền lại cho công chúa Aiko | #58 | `2026-11-24-aiko-kokoro` |
+| 24/11/2026 | 親の手で育てられた初めての天皇 | Thiên hoàng Naruhito: từ cậu bé được mẹ tự nuôi đến lúc lên ngôi (làm như video tiểu sử trước khi chia kênh; chuyển sang đây 01/12/2026) | #66 | `2026-11-24-naruhito-oyamoto` |
 | 24/11/2026 | 批判されても娘と学校へ通った雅子さま | Bà Masako đi học cùng Aiko suốt 19 tháng | #73 | `2026-11-24-masako-tsukisoi` |
 | 24/11/2026 | 「生まれてきてくれてありがとう」と「生んでくれてありがとう」 | Lời cảm ơn của mẹ và câu đáp của Aiko 20 năm sau | #75 | `2026-11-24-arigatou` |
 | 26/11/2026 | 「このまま時間が止まってくれたら」両陛下、思い出のオックスフォードへ | Thiên hoàng và Hoàng hậu trở lại Oxford, việc học dang dở của bà Masako trọn vẹn sau 34 năm | #83 | `2026-11-26-oxford-futari` |
@@ -131,11 +132,13 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | --- | --- | --- | --- | --- |
 | 21/11/2026 | 人より人形が多い村 徳島・名頃 | Làng Nagoro: 20 người sống giữa hơn 300 con búp bê | #50 | `2026-11-21-nagoro-kakashi` |
 
-## Tiểu sử (ts) (1 video)
+## Tiểu sử (ts) — kênh 4, Người nổi tiếng B (0 video)
+
+Chỉ người nổi tiếng, không làm hoàng gia (chủ kênh, 01/12/2026). Video Thiên hoàng Naruhito (#66, 24/11/2026) làm trước
+khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
-| 24/11/2026 | 親の手で育てられた初めての天皇 | Thiên hoàng Naruhito: từ cậu bé được mẹ tự nuôi đến lúc lên ngôi | #66 | `2026-11-24-naruhito-oyamoto` |
 
 ## Doanh nhân, chính trị gia (5 video; một kênh với các video tập đoàn từ 30/11/2026)
 

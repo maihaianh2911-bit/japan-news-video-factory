@@ -744,6 +744,11 @@ of the record.
 This kind is **branch B of the famous-people topic**: a whole life (branch A, a couple or a family round one moment,
 is block 2; a story stands in one branch only). Its writing: the eight points of "2 and 6" (before block 2) and the
 thread below, which win over the older lines of this block.
+- **Must — the subject: famous people, never a royal** (owner, 1/12/2026, told that the kind's first video was about
+  the emperor: "vô lí, kênh này làm ng nổi tiếng, sao lại có thiên hoàng"): actors, singers, comedians, athletes,
+  manga artists, writers and the like whom the Japanese audience loves; never the Japanese imperial family (channel 1)
+  nor a foreign royal family (channel 2, `japan-remix-video-factory`). The video `2026-11-24-naruhito-oyamoto` (#66)
+  was made before the channels were set: it stands in the imperial family's table of `DA-LAM.md`, not this channel's.
 - **Must — one thread through the life** (owner, 30/11/2026: "đc, đẩy 2 luật lên đi"). The rule of 24/11/2026,
   "four or five turns of the life, a sentence each, from childhood to fame", made every draft a list (the four
   志村けん drafts of 29–30/11/2026). Now:
@@ -791,7 +796,8 @@ thread below, which win over the older lines of this block.
   80s là cao thôi mà").
 - **To start from**: the `"full"` frame (owner, 24/11/2026: "Làm kiểu để ảnh full màn hình") when the pictures are
   tall and sharp, another frame when they are not.
-- First video: `2026-11-24-naruhito-oyamoto` (issue #66), made under the rule of 24/11/2026.
+- The video made under the rule of 24/11/2026, `2026-11-24-naruhito-oyamoto` (issue #66), is the emperor's: since
+  1/12/2026 it counts as a video of channel 1 (the must on the subject above); channel 4 has no video yet.
 
 ### 7. Business people and politicians — CHANNEL 7
 **The business topic is one channel since 30/11/2026** (owner, asked whether the two business channels should become
