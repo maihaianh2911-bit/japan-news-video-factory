@@ -8,7 +8,7 @@ một dòng ở cuối bảng của loại đó, cùng lúc đẩy kịch bản 
 Cùng một người thì được làm tiếp, cùng một chuyện thì không.
 
 
-## Hoàng gia Nhật (46 video)
+## Hoàng gia Nhật (47 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -58,6 +58,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 28/11/2026 | 美智子さまに「ドンマーイン」と声をかけた娘 | Công chúa Sayako, cô con gái hay nói "đừng bận tâm" (ドンマーイン) với mẹ Michiko, và đêm cha mẹ đến nhà con gái trước khi công bố niên hiệu mới | #107 | `2026-11-28-sayako-donmain` |
 | 29/11/2026 | 沖縄で火炎瓶を投げられた上皇さまが、その夜に送った言葉 | Năm 1975 vợ chồng Thái tử Akihito bị ném chai xăng ở tháp Himeyuri (Okinawa), lời ông gửi người dân đảo đêm đó, 11 lần trở lại và dòng người ra đón năm 2018 | #110 | `2026-11-29-okinawa-kaenbin` |
 | 29/11/2026 | 「ひざまずく必要はない」と批判された両陛下 | Thiên hoàng Akihito và bà Michiko quỳ trước người gặp nạn từ Unzen 1991, bị chê "không cần quỳ", vẫn quỳ đến 2011; năm 2024 con trai và bà Masako quỳ ở Noto | #111 | `2026-11-29-hiza-hihan` |
+| 01/12/2026 | 命乞いに来たと思われた昭和天皇が、マッカーサーに告げた言葉 | Thiên hoàng Chiêu Hòa gặp MacArthur 27/9/1945: bị nghĩ là đến xin tha mạng, nhận hết trách nhiệm, xin giúp dân; 32 năm sau vẫn giữ lời hứa không kể ("lời hứa của đàn ông") | #126 | `2026-12-01-showa-macarthur` |
 
 ## Sao, người nổi tiếng (28 video)
 

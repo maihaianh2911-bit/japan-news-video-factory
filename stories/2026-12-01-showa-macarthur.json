@@ -4,7 +4,7 @@
  "style": "story",
  "source": "マッカーサー回想記、藤田尚徳『侍従長の回想』ほか",
  "date": "2026-12-01",
- "stage": "find",
+ "stage": "render",
  "kicker": "皇室の物語",
  "voice": 2.4,
  "pace": {
@@ -67,9 +67,17 @@
       0.27
      ],
      "move": "push-in"
+    },
+    {
+     "pick": "1-1",
+     "focus": [
+      0.29,
+      0.2
+     ],
+     "move": "push-in"
     }
    ],
-   "why": "Mở đầu: Thiên hoàng trong phòng đại sứ quán ngày 27/9/1945, mặt rõ ở nửa trên, đẩy dần vào mặt."
+   "why": "Mở đầu: Thiên hoàng trong phòng đại sứ quán ngày 27/9/1945, mặt rõ ở nửa trên; rồi MacArthur trong cùng căn phòng, người nghĩ ông đến xin tha mạng."
   },
   {
    "label": "処刑",
@@ -80,10 +88,10 @@
    ],
    "photo": [
     {
-     "pick": "12-9",
+     "pick": "12-3",
      "focus": [
-      0.3,
-      0.4
+      0.5,
+      0.55
      ],
      "move": "push-in"
     },
@@ -97,7 +105,7 @@
     }
    ],
    "cut": "fade",
-   "why": "Nước Mỹ hò reo ngày Nhật đầu hàng, rồi Thiên hoàng trong quân phục: người mà một phần ba dân Mỹ muốn xử tử."
+   "why": "Nước Mỹ hò reo ngày chiến tranh kết thúc, rồi Thiên hoàng trong quân phục: người mà một phần ba dân Mỹ muốn xử tử."
   },
   {
    "label": "対面",
@@ -108,24 +116,24 @@
    ],
    "photo": [
     {
-     "pick": "13-2",
-     "focus": [
-      0.5,
-      0.35
-     ],
-     "move": "push-in"
-    },
-    {
      "pick": "6-13",
      "focus": [
       0.45,
       0.5
      ],
      "move": "push-in"
+    },
+    {
+     "pick": "13-2",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "move": "push-in"
     }
    ],
    "cut": "dip",
-   "why": "Đại sứ quán Mỹ có lính canh, rồi xe của Thiên hoàng tới cổng."
+   "why": "Xe của Thiên hoàng tới cổng đại sứ quán Mỹ, rồi đại sứ quán có lính Mỹ canh, nơi MacArthur ở và chờ."
   },
   {
    "label": "震え",
@@ -145,12 +153,12 @@
      "move": "push-in"
     },
     {
-     "pick": "1-1",
+     "pick": "27-1",
      "focus": [
-      0.71,
-      0.38
+      0.5,
+      0.42
      ],
-     "move": "close-up"
+     "move": "push-in"
     }
    ],
    "cut": "fade",
@@ -249,12 +257,12 @@
      "move": "push-in"
     },
     {
-     "pick": "1-4",
+     "pick": "21-4",
      "focus": [
       0.5,
-      0.45
+      0.4
      ],
-     "move": "pan-right"
+     "move": "push-in"
     }
    ],
    "cut": "fade",
@@ -272,18 +280,18 @@
     {
      "pick": "22-1",
      "focus": [
-      0.49,
-      0.32
+      0.27,
+      0.0
      ],
      "move": "push-in"
     },
     {
      "pick": "9-15",
      "focus": [
-      0.78,
-      0.6
+      0.98,
+      0.89
      ],
-     "move": "push-in"
+     "move": "pull-back"
     }
    ],
    "cut": "dip",
@@ -300,16 +308,16 @@
     {
      "pick": "1-1",
      "focus": [
-      0.29,
-      0.35
+      0.3,
+      0.42
      ],
      "move": "push-in"
     },
     {
      "pick": "1-1",
      "focus": [
-      0.62,
-      0.45
+      0.52,
+      0.0
      ],
      "move": "pull-back"
     }
