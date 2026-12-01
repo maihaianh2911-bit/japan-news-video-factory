@@ -93,7 +93,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 28/11/2026 | 人気絶頂で引退した安室奈美恵 | Amuro Namie giải nghệ ở đỉnh cao, đúng ngày ra mắt, chưa từng quay lại | #102 | `2026-11-28-amuro-namie` |
 | 01/12/2026 | 勝手に出された離婚届を、裁判で無効にさせた樹木希林 | Kiki Kirin ra tòa hủy đơn ly hôn chồng Uchida Yuya tự nộp; câu trả lời với con gái, lá thư đọc ở tang lễ, rồi chung một ngôi mộ | #123 | `2026-11-30-kiki-uchida` |
 
-## Lịch sử (20 video)
+## Lịch sử (21 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -117,6 +117,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 28/11/2026 | 小田原征伐 二十二万で北条百年を終わらせた秀吉 | Hideyoshi vây Odawara: 22 vạn quân, 100 ngày, nhà Hōjō đầu hàng | #100 | `2026-11-28-odawara` |
 | 30/11/2026 | 大坂城の堀を埋めさせた家康 | Ieyasu lấp hào, chiếm thành Osaka chưa đầy nửa năm sau hòa ước | #113 | `2026-11-30-osaka-horiume` |
 | 30/11/2026 | 備中高松城の水攻め | Hideyoshi dìm thành Takamatsu, thành chủ Muneharu tự sát trên thuyền | #114 | `2026-11-30-takamatsu-mizuzeme` |
+| 01/12/2026 | 第二次上田合戦 二千五百で三万八千を足止めした真田昌幸 | Sanada Masayuki 2.500 quân giữ chân 38.000 quân Hidetada, khiến ông trễ trận Sekigahara | #122 | `2026-11-30-ueda-gassen` |
 
 ## Luật ngầm (1 video)
 
