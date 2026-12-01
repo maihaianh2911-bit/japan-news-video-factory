@@ -69,7 +69,9 @@
     "web:米俵 運ぶ 足軽 城門 籠城 AI イラスト => samurai soldiers carrying straw rice bales through a castle gate",
     "web:刈田 足軽 鎌 稲を刈る 戦国 AI リアル => soldiers with sickles cutting golden rice in a paddy field",
     "web:濁流 川 鉄砲水 渓谷 写真 => a raging muddy river torrent in a mountain valley",
-    "web:真田丸 第13回 上田合戦 場面写真 徳川勢 => samurai soldiers charging through a castle town"
+    "web:真田丸 第13回 上田合戦 場面写真 徳川勢 => samurai soldiers charging through a castle town",
+    "file:stories/media/2026-11-30-ueda-gassen/flood-kuniyoshi.jpg",
+    "file:stories/media/2026-11-30-ueda-gassen/hook-masayuki.jpg"
   ],
   "scenes": [
     {
@@ -81,7 +83,35 @@
           "text": "真田昌幸は、わずか二千五百の兵で、徳川秀忠の三万八千の大軍を上田城に足止めし、関ヶ原の戦いに遅れさせました。",
           "quote": true
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "53-1",
+          "move": "push-in",
+          "focus": [
+            0.7,
+            0.2
+          ]
+        },
+        {
+          "pick": "9-11",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.2
+          ]
+        },
+        {
+          "pick": "23-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        }
+      ],
+      "cut": "hard",
+      "why": "Masayuki (Kusakari Masao, 真田丸) mưu mô, rồi lưng Hidetada trước đại quân Tokugawa, rồi bình phong Sekigahara."
     },
     {
       "label": "中山道",
@@ -89,24 +119,76 @@
       "headline": "徳川の主力軍\n中山道を美濃へ",
       "lines": [
         "1600年、秀忠は徳川の主力を率いて、中山道を美濃へ向かいます。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "36-4",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.25
+          ]
+        }
+      ],
+      "cut": "slide",
+      "why": "Hidetada (Hoshino Gen, 真田丸) mặc giáp, dẫn quân chủ lực."
     },
     {
       "label": "降伏",
-      "era": "1600年9月",
+      "era": "9月3日",
       "headline": "頭を丸めて\n降伏を申し出る",
       "lines": [
         "城を明け渡せと迫る秀忠に、昌幸は、頭を丸めて降伏すると答えます。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "36-3",
+          "move": "push-in",
+          "focus": [
+            0.42,
+            0.25
+          ]
+        },
+        {
+          "pick": "12-3",
+          "move": "push-in",
+          "focus": [
+            0.48,
+            0.25
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Hidetada đòi giao thành, Masayuki ngước lên giả vờ xin hàng."
     },
     {
       "label": "時間稼ぎ",
-      "era": "上田城",
+      "era": "9月4日",
       "headline": "降伏ではなく\n戦いの申し込み",
       "lines": [
         "ところが昌幸は返事を引き延ばし、そのすきに城へ兵糧と弾薬を運び込みます。",
         "届いた返事は、降伏ではなく、戦いの申し込みでした。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "7-14",
+          "move": "push-in",
+          "focus": [
+            0.37,
+            0.4
+          ]
+        },
+        {
+          "pick": "7-2",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.25
+          ]
+        }
+      ],
+      "cut": "zoom",
+      "why": "Masayuki liếc mắt kéo dài thời gian, rồi khoác giáp gửi lời thách đánh."
     },
     {
       "label": "刈田",
@@ -114,7 +196,27 @@
       "headline": "城の前の稲を\n刈り取る徳川勢",
       "lines": [
         "怒った秀忠の兵が城の前の稲を刈り取ると、数百の真田の兵が打って出て、すぐに逃げ戻ります。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "49-20",
+          "move": "pan-right",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "33-3",
+          "move": "push-in",
+          "focus": [
+            0.47,
+            0.25
+          ]
+        }
+      ],
+      "cut": "slide",
+      "why": "Bông lúa chín trước thành bị gặt, rồi quân Sanada (phim 真田丸) xông ra và chạy về."
     },
     {
       "label": "伏兵",
@@ -122,29 +224,83 @@
       "headline": "門に押し寄せた\n徳川勢に鉄砲",
       "lines": [
         "追いかけた徳川の兵が門に押し寄せると、城から鉄砲が放たれ、隠れていた伏兵が横から襲いかかりました。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "40-1",
+          "move": "push-in",
+          "focus": [
+            0.6,
+            0.45
+          ],
+          "depth": false
+        },
+        {
+          "pick": "33-1",
+          "move": "push-in",
+          "focus": [
+            0.75,
+            0.3
+          ]
+        }
+      ],
+      "cut": "flash",
+      "why": "Súng trong thành bắn ra (diễn lại ở thành Ueda), phục binh từ bên sườn lao tới."
     },
     {
       "label": "神川",
-      "era": "神川",
+      "era": "9月6日",
       "headline": "せき止めた水が\n徳川勢を流す",
       "lines": [
         {
           "text": "逃げる徳川の兵を、せき止めてあった神川の水が、一気に押し流します。",
           "say": "にげるとくがわのへいを、せきとめてあったかんがわのみずが、いっきにおしながします。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "52-1",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.45
+          ],
+          "depth": false
+        }
+      ],
+      "cut": "dip",
+      "why": "Tranh Kuniyoshi: quân lính bị nước lũ cuốn (minh hoạ cảnh nước sông Kangawa xả ra)."
     },
     {
       "label": "使者",
-      "era": "1600年9月",
+      "era": "9月9日",
       "headline": "大雨で遅れた\n家康からの命令",
       "lines": [
         {
           "text": "大雨で遅れた家康の使者から、美濃へ急げと命じられ、秀忠は上田城をあきらめます。",
           "say": "おおあめでおくれたいえやすのししゃから、みのへいそげとめいじられ、ひでただはうえだじょうをあきらめます。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "44-1",
+          "move": "push-in",
+          "focus": [
+            0.38,
+            0.75
+          ]
+        },
+        {
+          "pick": "36-2",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.25
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Mưa lớn (tranh Hiroshige), Hidetada đành bỏ thành Ueda."
     },
     {
       "label": "関ヶ原",
@@ -152,25 +308,98 @@
       "headline": "関ヶ原の戦い\nわずか半日で決着",
       "lines": [
         "9月15日、関ヶ原の戦いは、わずか半日で決着します。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "19-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "37-1",
+          "move": "push-in",
+          "focus": [
+            0.72,
+            0.3
+          ]
+        }
+      ],
+      "cut": "flash",
+      "why": "Bình phong trận Sekigahara, Ieyasu (Uchino Seiyō) ở doanh trại thắng trận."
     },
     {
       "label": "遅参",
-      "era": "9月19日",
-      "headline": "4日遅れの秀忠\n家康は激怒",
+      "era": "9月20日",
+      "headline": "5日遅れの秀忠\n家康は激怒",
       "lines": [
-        "秀忠が近江にたどり着いたのは、その4日後でした。",
+        "秀忠が近江にたどり着いたのは、その5日後でした。",
         "家康は激しく怒り、しばらく秀忠に会おうとしませんでした。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "9-2",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.2
+          ]
+        },
+        {
+          "pick": "37-5",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "cut": "slide",
+      "why": "Hidetada đến trễ, Ieyasu nổi giận."
     },
     {
       "label": "今",
-      "era": "いま",
+      "era": "現在",
       "headline": "「落ちない城」で\n合格を祈る受験生",
       "lines": [
         "徳川の大軍を二度追い返した上田城の真田神社には、いま、「落ちない城」にあやかろうと、受験生が合格を祈りに来ます。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "2-10",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.4
+          ]
+        },
+        {
+          "pick": "2-24",
+          "move": "push-in",
+          "focus": [
+            0.55,
+            0.45
+          ]
+        },
+        {
+          "pick": "18-5",
+          "move": "push-in",
+          "focus": [
+            0.35,
+            0.45
+          ],
+          "depth": false
+        }
+      ],
+      "cut": "dip",
+      "why": "Thành Ueda hôm nay, đền Sanada, thẻ ema 不落城 cầu đỗ."
     }
   ],
-  "issue": 122
+  "issue": 122,
+  "music": {
+    "pick": "26-2",
+    "volume": 0.7
+  }
 }
