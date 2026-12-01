@@ -59,7 +59,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 29/11/2026 | 沖縄で火炎瓶を投げられた上皇さまが、その夜に送った言葉 | Năm 1975 vợ chồng Thái tử Akihito bị ném chai xăng ở tháp Himeyuri (Okinawa), lời ông gửi người dân đảo đêm đó, 11 lần trở lại và dòng người ra đón năm 2018 | #110 | `2026-11-29-okinawa-kaenbin` |
 | 29/11/2026 | 「ひざまずく必要はない」と批判された両陛下 | Thiên hoàng Akihito và bà Michiko quỳ trước người gặp nạn từ Unzen 1991, bị chê "không cần quỳ", vẫn quỳ đến 2011; năm 2024 con trai và bà Masako quỳ ở Noto | #111 | `2026-11-29-hiza-hihan` |
 
-## Sao, người nổi tiếng (27 video)
+## Sao, người nổi tiếng (28 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -90,6 +90,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 27/11/2026 | 乳がんから11年、北斗晶と佐々木健介 | 11 năm sau ung thư vú, Hokuto Akira vẫn cười bên chồng Kensuke | #92 | `2026-11-27-hokuto-kensuke` |
 | 28/11/2026 | 坂本九と妻・柏木由紀子「上を向いて歩こう」 | Sakamoto Kyu, ca sĩ Nhật duy nhất số 1 ở Mỹ, và người vợ ở lại sau tai nạn JAL 123 | #101 | `2026-11-28-sakamoto-kyu` |
 | 28/11/2026 | 人気絶頂で引退した安室奈美恵 | Amuro Namie giải nghệ ở đỉnh cao, đúng ngày ra mắt, chưa từng quay lại | #102 | `2026-11-28-amuro-namie` |
+| 01/12/2026 | 勝手に出された離婚届を、裁判で無効にさせた樹木希林 | Kiki Kirin ra tòa hủy đơn ly hôn chồng Uchida Yuya tự nộp; câu trả lời với con gái, lá thư đọc ở tang lễ, rồi chung một ngôi mộ | #123 | `2026-11-30-kiki-uchida` |
 
 ## Lịch sử (20 video)
 

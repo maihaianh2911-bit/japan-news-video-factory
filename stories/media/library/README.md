@@ -64,6 +64,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [kashiwagi-yukiko](kashiwagi-yukiko/README.md) | 5 |
 | [katsumi-sayuri](katsumi-sayuri/README.md) | 4 |
 | [kawasemi](kawasemi/README.md) | 1 |
+| [kiki-uchida](kiki-uchida/README.md) | 16 |
 | [kiko](kiko/README.md) | 4 |
 | [kitagawa-keiko](kitagawa-keiko/README.md) | 1 |
 | [kitano-takeshi](kitano-takeshi/README.md) | 4 |
