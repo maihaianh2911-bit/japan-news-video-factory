@@ -64,7 +64,18 @@
   "web:和菓子 羊羹 金平糖 江戸 => traditional Japanese sweets on a plate",
   "jps:米搗",
   "jps:大名行列",
-  "web:小豆 あずき 豆 => a heap of small red azuki beans"
+  "web:小豆 あずき 豆 => a heap of small red azuki beans",
+  "wiki:白飯",
+  "web:白飯 山盛り 茶碗 => a heaped bowl of plain white rice",
+  "web:浮世絵 飯 茶碗 箸 食べる 男 江戸 => ukiyo-e of a man eating rice from a bowl with chopsticks",
+  "web:江戸時代 町人 ご飯 かきこむ AI イラスト => an Edo period man eating a big bowl of white rice with chopsticks",
+  "web:搗米屋 錦絵 米つき 踏み臼 => colour ukiyo-e of a man polishing rice with a foot pestle",
+  "jps:搗米",
+  "web:按摩 浮世絵 足 揉む => ukiyo-e of a masseur rubbing a man's legs",
+  "web:茶漬け 浮世絵 江戸 食べる 女 => ukiyo-e of a person eating rice with tea from a bowl",
+  "web:浮世絵 菓子 食べる 女 江戸 => ukiyo-e of a woman eating Japanese sweets",
+  "web:江戸わずらい 脚気 浮世絵 => ukiyo-e of a sick man in Edo",
+  "web:金平糖 羊羹 江戸 浮世絵 菓子 => ukiyo-e of Japanese sweets on a plate"
  ],
  "scenes": [
   {
