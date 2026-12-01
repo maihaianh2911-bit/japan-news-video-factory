@@ -1,7 +1,7 @@
 {
  "title": "白いご飯が生んだ病「江戸わずらい」",
  "date": "2026-12-01",
- "stage": "find",
+ "stage": "render",
  "issue": 128,
  "style": "full",
  "kicker": "江戸の暮らし",
@@ -86,7 +86,26 @@
      "text": "白いご飯を一日五合も食べた江戸の人々は、「江戸わずらい」という病に苦しみました。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "47-2",
+     "focus": [
+      0.47,
+      0.42
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "21-4",
+     "focus": [
+      0.45,
+      0.55
+     ],
+     "move": "pan-right"
+    }
+   ],
+   "why": "Mở đầu: bát cơm trắng đầy, rồi quán ăn Edo đông khách."
   },
   {
    "label": "白米",
@@ -97,7 +116,27 @@
      "text": "元禄のころから、江戸では、ぬかを削り落とした真っ白なお米が、町人の食卓にまで広がります。",
      "say": "元禄のころから、江戸ではぬかを削り落とした真っ白なおこめが、町人の食卓にまで広がります。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "26-1",
+     "focus": [
+      0.45,
+      0.45
+     ],
+     "move": "pan-right"
+    },
+    {
+     "pick": "16-7",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Phố Edo buổi sáng ở cầu Nihonbashi, rồi bát cơm trắng tinh."
   },
   {
    "label": "田舎",
@@ -108,7 +147,19 @@
      "text": "一方、田舎では、まだ玄米や麦を混ぜたご飯が当たり前でした。",
      "say": "一方、田舎ではまだ玄米や麦を混ぜたご飯が当たり前でした。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "13-1",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "slide",
+   "why": "Sang vùng quê: bát cơm độn lúa mạch đúng như lời đọc."
   },
   {
    "label": "冷やご飯",
@@ -119,7 +170,27 @@
      "text": "江戸っ子は、おかずを削ってでも白いご飯を選び、朝に一日分を炊いて、昼も夜も冷やご飯をかき込みます。",
      "say": "江戸っ子はおかずを削ってでも白いご飯を選び、朝に一日分を炊いて、昼も夜も冷やご飯をかき込みます。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "4-1",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "23-14",
+     "focus": [
+      0.55,
+      0.45
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "fade",
+   "why": "Nồi cơm trên bếp đất buổi sáng, rồi thùng gỗ đựng cơm nguội ăn cả ngày."
   },
   {
    "label": "むくみ",
@@ -130,7 +201,27 @@
      "text": "ところが、参勤交代の侍や、地方から出てきた商人たちが、江戸で暮らすうちに、足がむくみ、しびれ、体がだるくなっていきます。",
      "say": "ところが参勤交代の侍や地方から出てきた商人たちが、江戸で暮らすうちに、足がむくみ、しびれ、体がだるくなっていきます。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "10-10",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "rise"
+    },
+    {
+     "pick": "27-4",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "flash",
+   "why": "Bước ngoặt: đoàn rước daimyo ở Nihonbashi, rồi cửa hiệu đông thương nhân."
   },
   {
    "label": "故郷",
@@ -141,7 +232,19 @@
      "text": "それが、故郷に帰ると、すっかり治ってしまうのです。",
      "say": "それが故郷に帰ると、すっかり治ってしまうのです。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "11-1",
+     "focus": [
+      0.6,
+      0.6
+     ],
+     "move": "pan-right"
+    }
+   ],
+   "cut": "slide",
+   "why": "Lữ khách trên đường Tōkaidō về quê, núi Phú Sĩ phía sau."
   },
   {
    "label": "江戸の土",
@@ -149,7 +252,19 @@
    "headline": "江戸の土が\n合わない",
    "lines": [
     "人々は、「江戸の土が合わないのだ」と言い合いました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "5-1",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Dân phố Edo bàn tán dưới núi Phú Sĩ."
   },
   {
    "label": "豊作",
@@ -160,7 +275,27 @@
      "text": "米の値段が下がり、誰もが白いご飯をおなかいっぱい食べられた年ほど、この病は広がりました。",
      "say": "こめのねだんが下がり、誰もが白いご飯をおなかいっぱい食べられた年ほど、この病は広がりました。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "33-3",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "pan-right"
+    },
+    {
+     "pick": "21-4",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Chợ gạo Dōjima của Hiroshige (giá gạo), rồi quán ăn đông khách ăn no."
   },
   {
    "label": "医者",
@@ -171,7 +306,27 @@
      "text": "医者たちは、白いご飯の代わりに、麦飯やそば、小豆を食べさせて治しました。",
      "say": "医者たちは白いご飯の代わりに、麦飯やそば、小豆を食べさせて治しました。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "34-5",
+     "focus": [
+      0.42,
+      0.0
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "3-1",
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "page",
+   "why": "Ông thầy thuốc thời Edo, rồi quán mì soba, món chữa bệnh."
   },
   {
    "label": "ぬか",
@@ -182,7 +337,28 @@
      "text": "白いお米からは、体に欠かせないビタミンB1が、ぬかと一緒に削り落とされていたのです。",
      "say": "白いおこめからは、体に欠かせないビタミンビーワンが、ぬかと一緒に削り落とされていたのです。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "16-7",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "12-6",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push-in",
+     "depth": false
+    }
+   ],
+   "cut": "fade",
+   "why": "Gạo trắng, rồi lớp cám bị xay bỏ đi."
   },
   {
    "label": "将軍",
@@ -192,9 +368,48 @@
     {
      "text": "1866年、14代将軍・徳川家茂は、足がむくんで座ることもできなくなり、21歳で亡くなります。",
      "say": "1866年、14代将軍徳川家茂は、足がむくんで座ることもできなくなり、21歳で亡くなります。"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "6-3",
+     "focus": [
+      0.45,
+      0.33
+     ],
+     "move": "push-in"
     },
+    {
+     "pick": "6-13",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "rise"
+    }
+   ],
+   "cut": "dip",
+   "why": "Nhảy tới năm 1866: chân dung tướng quân Iemochi, rồi đoàn rước của ông."
+  },
+  {
+   "label": "命を奪った",
+   "era": "1866年",
+   "headline": "命を奪った\n江戸わずらい",
+   "lines": [
     "命を奪ったのも、江戸わずらいでした。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "6-3",
+     "focus": [
+      0.45,
+      0.3
+     ],
+     "move": "close-up"
+    }
+   ],
+   "cut": "hard",
+   "why": "Cận mặt Iemochi khi nói ông chết vì bệnh này."
   },
   {
    "label": "虫歯",
@@ -202,7 +417,31 @@
    "headline": "31本のうち\n30本が虫歯",
    "lines": [
     "甘いものが大好きだった将軍の歯は、残っていた31本のうち、30本が虫歯でした。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "43-3",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "6-2",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "dip",
+   "why": "Kẹo ngọt ông thích, rồi khép lại ở mộ ông tại chùa Zōjō-ji."
   }
- ]
+ ],
+ "music": {
+  "pick": "1-1",
+  "volume": 0.7
+ }
 }

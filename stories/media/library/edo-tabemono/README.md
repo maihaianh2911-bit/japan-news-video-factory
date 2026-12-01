@@ -11,3 +11,10 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `soba-yatai-carrier.jpg` | Tranh ukiyo-e: người gánh quán mì soba ban đêm (太田記念美術館) | 1200×1551 | otakinen-museum.note.jp | 2026-11-29-edo-yoigoshi |
 | `fukagawa-nihachi-soba.jpg` | Quán mì 二八そば dựng lại ở 深川江戸資料館, dưới cây liễu; khổ dọc | 800×1200 | arashi-golf.hatenablog.jp | 2026-11-29-edo-yoigoshi |
 | `sake-tokkuri-print.jpg` | Tranh in bình rượu và chén rượu thời Edo (白鹿記念酒造博物館) | 2041×1375 | sake-museum.jp | 2026-11-29-edo-yoigoshi |
+| `hakumai-chawan.jpg` | Bát cơm trắng đầy với đôi đũa, nền đen (Commons CC0; ảnh mở đầu video bệnh Edo) | 1920×1275 | Ocdp / CC0 | 2026-12-01-edo-wazurai |
+| `hakumai-closeup.jpg` | Cận cảnh cơm trắng bóng trong bát | 1600×1200 | tukurikata.pya.jp | 2026-12-01-edo-wazurai |
+| `mugimeshi.jpg` | Bát cơm độn lúa mạch (麦飯, Commons CC0) | 1920×1440 | Lombroso / CC0 | 2026-12-01-edo-wazurai |
+| `ohitsu-gohan.jpg` | Thùng gỗ đựng cơm (おひつ) đầy cơm trắng | 1280×1024 | minosarara.official.ec | 2026-12-01-edo-wazurai |
+| `kome-nuka.jpg` | Cám gạo (米ぬか) chụp gần, khổ dọc | 1920×2198 | Palagiri / CC BY-SA 3.0 | 2026-12-01-edo-wazurai |
+| `konpeito.jpg` | Kẹo konpeitō nhiều màu trong rổ tre | 1920×1280 | food-mania.jp | 2026-12-01-edo-wazurai |
+| `hiroshige-ryotei-sanya.jpg` | Hiroshige 江戸高名会亭尽 山谷: khách ăn uống trong quán, núi Phú Sĩ ngoài cửa | 1815×1249 | artexhibition.jp | 2026-12-01-edo-wazurai |

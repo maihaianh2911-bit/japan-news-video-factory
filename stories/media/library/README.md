@@ -27,10 +27,11 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [danjuro-mao](danjuro-mao/README.md) | 3 |
 | [digital](digital/README.md) | 2 |
 | [edo-furiuri](edo-furiuri/README.md) | 4 |
+| [edo-ishi](edo-ishi/README.md) | 1 |
 | [edo-kodomo](edo-kodomo/README.md) | 2 |
-| [edo-machi](edo-machi/README.md) | 3 |
+| [edo-machi](edo-machi/README.md) | 8 |
 | [edo-nagaya](edo-nagaya/README.md) | 3 |
-| [edo-tabemono](edo-tabemono/README.md) | 5 |
+| [edo-tabemono](edo-tabemono/README.md) | 12 |
 | [edo-zeni](edo-zeni/README.md) | 3 |
 | [energy](energy/README.md) | 3 |
 | [enthronement-parade-2019](enthronement-parade-2019/README.md) | 2 |
@@ -137,6 +138,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [thai-people](thai-people/README.md) | 1 |
 | [thailand](thailand/README.md) | 2 |
 | [tokugawa-hidetada](tokugawa-hidetada/README.md) | 5 |
+| [tokugawa-iemochi](tokugawa-iemochi/README.md) | 3 |
 | [tokugawa-ieyasu](tokugawa-ieyasu/README.md) | 18 |
 | [tokyo-courts](tokyo-courts/README.md) | 3 |
 | [toyoda-kiichiro](toyoda-kiichiro/README.md) | 2 |
