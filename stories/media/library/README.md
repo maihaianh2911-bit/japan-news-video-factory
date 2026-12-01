@@ -17,6 +17,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [amuro-namie](amuro-namie/README.md) | 15 |
 | [anpanman](anpanman/README.md) | 9 |
 | [arimura-kasumi](arimura-kasumi/README.md) | 5 |
+| [atsuta-jingu](atsuta-jingu/README.md) | 2 |
 | [azai-nagamasa](azai-nagamasa/README.md) | 1 |
 | [bangkok](bangkok/README.md) | 3 |
 | [bhumibol](bhumibol/README.md) | 1 |
@@ -54,8 +55,9 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [iijima-ai](iijima-ai/README.md) | 2 |
 | [ikenami-shino](ikenami-shino/README.md) | 2 |
 | [imagawa-yoshimoto](imagawa-yoshimoto/README.md) | 2 |
-| [imperial-family](imperial-family/README.md) | 16 |
+| [imperial-family](imperial-family/README.md) | 17 |
 | [inaka](inaka/README.md) | 2 |
+| [ise-jingu](ise-jingu/README.md) | 5 |
 | [ishida-mitsunari](ishida-mitsunari/README.md) | 1 |
 | [ishiyama-honganji](ishiyama-honganji/README.md) | 3 |
 | [jal123-1985](jal123-1985/README.md) | 2 |
@@ -80,6 +82,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [kobayashi-mao](kobayashi-mao/README.md) | 3 |
 | [kokkai](kokkai/README.md) | 3 |
 | [kokyo](kokyo/README.md) | 1 |
+| [kudaka](kudaka/README.md) | 7 |
 | [kudo-shizuka](kudo-shizuka/README.md) | 2 |
 | [kumamoto-2026](kumamoto-2026/README.md) | 2 |
 | [kunaicho](kunaicho/README.md) | 1 |

@@ -1,7 +1,7 @@
 {
  "title": "見てはいけない日本の秘密3選（草薙剣・心御柱・久高島）",
  "date": "2026-12-01",
- "stage": "find",
+ "stage": "render",
  "issue": 132,
  "style": "nazo",
  "voice": 2.4,
@@ -134,10 +134,10 @@
    "photo": [
     {
      "pick": "26-2",
-     "move": "push-in",
+     "move": "pull-back",
      "focus": [
-      0.72,
-      0.5
+      0.57,
+      0.55
      ]
     }
    ],
@@ -385,7 +385,7 @@
    "photo": [
     {
      "pick": "15-3",
-     "move": "push-in",
+     "move": "pan-left",
      "focus": [
       0.55,
       0.45
