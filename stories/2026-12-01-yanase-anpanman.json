@@ -44,7 +44,11 @@
   "web:やなせたかし 90歳 アンパンマン 誕生日 => an elderly Japanese man celebrating with a cartoon character",
   "web:アンパンマンミュージアム 子どもたち => children with a big cartoon character statue",
   "web:やなせたかし 写真 若い頃 漫画家 => a young Japanese cartoonist, old photograph",
-  "music:Chopin Nocturne piano"
+  "music:Chopin Nocturne piano",
+  "web:昭和 幼稚園 子どもたち 絵本 写真 1970年代 => Japanese kindergarten children in the 1970s reading a picture book, old photograph",
+  "web:昭和50年 保育園 子ども 写真 => Japanese nursery school children in the 1970s, old photograph",
+  "jps:幼稚園",
+  "web:アンパンマン 絵本 子ども 読む 昭和 => a small child reading an Anpanman picture book"
  ],
  "scenes": [
   {
@@ -55,7 +59,24 @@
      "text": "アンパンマンを初めて絵本にしたやなせたかしは、大人たちから、顔を食べさせるなんて残酷だと責められました。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "5-5",
+     "focus": [
+      0.56,
+      0.22
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "4-13",
+     "fit": "contain",
+     "depth": false,
+     "move": "push-in"
+    }
+   ],
+   "why": "Mở bằng ảnh Yanase rõ mặt, rồi đến đúng bức tranh năm 1973 bị chê tàn nhẫn."
   },
   {
    "label": "戦争",
@@ -67,7 +88,27 @@
      "text": "のちに、こう語っています。「一番辛いのは食べられない、餓えるということだったんです」。",
      "say": "のちに、こう語っています。「いちばんつらいのは食べられない、うえるということだったんです」。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "6-4",
+     "focus": [
+      0.5,
+      0.28
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "7-13",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "pan-left"
+    }
+   ],
+   "cut": "dip",
+   "why": "Lùi về thời chiến: ảnh thật Yanase thời lính, rồi đoàn lính hành quân lúc nói về cái đói."
   },
   {
    "label": "弟",
@@ -78,7 +119,19 @@
      "text": "戦争から戻ると、海軍の特攻隊に志願した弟の千尋は、戦死していました。",
      "say": "戦争から戻ると、海軍の特攻隊に志願した弟のちひろは、戦死していました。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "6-14",
+     "focus": [
+      0.42,
+      0.28
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Ảnh hai anh em, máy tiến chậm vào người em Chihiro."
   },
   {
    "label": "二つのこと",
@@ -86,7 +139,27 @@
    "headline": "食べなくては\n生きられない",
    "lines": [
     "戦争で思い知ったのは、二つのことでした。「人間は食べなくては生きられないということと、正義は簡単に逆転するということ」。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "13-1",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "13-12",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "pan-right"
+    }
+   ],
+   "cut": "fade",
+   "why": "Người dân giữa đống đổ nát rồi cả thành phố tan hoang, cho hai điều ông rút ra."
   },
   {
    "label": "絵本",
@@ -94,7 +167,26 @@
    "headline": "自分の顔を\n食べさせる",
    "lines": [
     "1973年の絵本で、アンパンマンは、おなかをすかせた人に、自分の顔を食べさせます。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "14-1",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "depth": false,
+     "move": "push-in"
+    },
+    {
+     "pick": "4-13",
+     "fit": "contain",
+     "depth": false,
+     "move": "push-in"
+    }
+   ],
+   "cut": "dip",
+   "why": "Nhảy tới 1973: bìa cuốn sách đầu tiên, rồi cảnh Anpanman cho người đói ăn mặt mình."
   },
   {
    "label": "あとがき",
@@ -103,7 +195,33 @@
    "lines": [
     "あとがきに、やなせはこう書きました。「ほんとうの正義というものは、けっしてかっこうのいいものではないし、そのためにかならず自分も深く傷つくものです」。",
     "そして、こう問いかけました。「こんな、あんぱんまんを子どもたちは、好きになってくれるでしょうか」。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "16-20",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "15-5",
+     "fit": "contain",
+     "depth": false,
+     "move": "push-in"
+    },
+    {
+     "pick": "5-2",
+     "focus": [
+      0.6,
+      0.42
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Lời cuối sách trên tranh Anpanman mặt bị khuyết, câu hỏi các em nhỏ trên ảnh Yanase cười."
   },
   {
    "label": "描き続ける",
@@ -112,7 +230,28 @@
    "lines": [
     "続きを頼んでくる出版社は、ありませんでした。",
     "それでもやなせは、その姿を変えずに、描き続けます。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "25-13",
+     "focus": [
+      0.4,
+      0.35
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "18-6",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "depth": false,
+     "move": "pull-back"
+    }
+   ],
+   "cut": "flash",
+   "why": "Cú hụt hẫng: không ai đặt vẽ tiếp; ông vẫn vẽ trên tạp chí của mình."
   },
   {
    "label": "子どもたち",
@@ -128,7 +267,20 @@
    "headline": "69歳で\nアニメに",
    "lines": [
     "1988年、やなせが69歳のとき、アンパンマンはアニメになります。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "21-17",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "depth": false,
+     "move": "push-in"
+    }
+   ],
+   "cut": "zoom",
+   "why": "Nhảy tới 1988: logo phim hoạt hình đầu tiên."
   },
   {
    "label": "今も",
@@ -136,7 +288,31 @@
    "headline": "38年続く\n番組",
    "lines": [
     "「3％いったらお祝いしましょう」と言われた番組は、38年たった今も、続いています。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "23-3",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "24-10",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "dip",
+   "why": "Kết: lễ mừng tập 1000, rồi một em bé với Anpanman hôm nay, trả lời câu hỏi năm 1973."
   }
- ]
+ ],
+ "music": {
+  "pick": "26-1",
+  "volume": 0.7
+ }
 }
