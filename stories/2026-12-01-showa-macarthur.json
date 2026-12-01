@@ -58,7 +58,18 @@
      "text": "昭和天皇が会いに来たとき、マッカーサーは、命乞いに来たのだと思っていました。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "27-1",
+     "focus": [
+      0.5,
+      0.27
+     ],
+     "move": "push-in"
+    }
+   ],
+   "why": "Mở đầu: Thiên hoàng trong phòng đại sứ quán ngày 27/9/1945, mặt rõ ở nửa trên, đẩy dần vào mặt."
   },
   {
    "label": "処刑",
@@ -66,7 +77,27 @@
    "headline": "3人に1人が\n処刑を求めた",
    "lines": [
     "アメリカでは、国民の3人に1人が、天皇の処刑を求めていたのです。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "12-9",
+     "focus": [
+      0.3,
+      0.4
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "3-1",
+     "focus": [
+      0.54,
+      0.19
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Nước Mỹ hò reo ngày Nhật đầu hàng, rồi Thiên hoàng trong quân phục: người mà một phần ba dân Mỹ muốn xử tử."
   },
   {
    "label": "対面",
@@ -74,27 +105,79 @@
    "headline": "通訳ひとりを\n連れて",
    "lines": [
     "敗戦の翌月、モーニング姿の天皇は、通訳ひとりだけを連れて、マッカーサーの待つ部屋に入ります。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "13-2",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "6-13",
+     "focus": [
+      0.45,
+      0.5
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "dip",
+   "why": "Đại sứ quán Mỹ có lính canh, rồi xe của Thiên hoàng tới cổng."
   },
   {
    "label": "震え",
    "era": "会見の部屋",
    "headline": "小さく震えた\n天皇の手",
    "lines": [
-    "マッカーサーがたばこに火をつけてやると、天皇の手は、小さく震えていました。"
-   ]
+    "マッカーサーがたばこに火をつけてやると、天皇の手は、小さく震えていました。",
+    "そして天皇は、こう切り出します。"
+   ],
+   "photo": [
+    {
+     "pick": "2-1",
+     "focus": [
+      0.57,
+      0.25
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "1-1",
+     "focus": [
+      0.71,
+      0.38
+     ],
+     "move": "close-up"
+    }
+   ],
+   "cut": "fade",
+   "why": "MacArthur với tẩu thuốc khi nói chuyện châm thuốc; rồi cận vào Thiên hoàng lúc tay run và sắp mở lời."
   },
   {
    "label": "責任",
    "era": "会見の部屋",
    "headline": "責任は\nすべて私に",
    "lines": [
-    "そして天皇は、こう切り出します。",
     {
      "text": "「責任はすべて私にある。私の一身は、どうなろうと構わない。私はあなたにお委せする」。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "9-13",
+     "focus": [
+      0.65,
+      0.2
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Câu nhận trách nhiệm in lớn, trên mặt Thiên hoàng mặc thường phục những năm sau chiến tranh."
   },
   {
    "label": "願い",
@@ -105,7 +188,19 @@
      "text": "「どうか国民が生活に困らぬよう、連合国の援助をお願いしたい」。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "18-6",
+     "focus": [
+      0.45,
+      0.3
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Lời xin cho dân: người dân xếp hàng nhận gạo phân phối thời hậu chiến."
   },
   {
    "label": "元帥",
@@ -114,7 +209,27 @@
    "lines": [
     "マッカーサーは、のちにこう書いています。",
     "「この勇気に満ちた態度は、私の骨の髄までもゆり動かした」。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "1-3",
+     "focus": [
+      0.5,
+      0.17
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "16-1",
+     "focus": [
+      0.52,
+      0.4
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "slide",
+   "why": "MacArthur về sau: đứng nói trước đám đông, rồi cận mặt ông khi đọc câu 'lay động tận xương tủy'."
   },
   {
    "label": "見送り",
@@ -123,7 +238,27 @@
    "lines": [
     "出迎えにも出なかった元帥は、帰りには、自ら玄関まで天皇を見送りました。",
     "天皇が、東京裁判の被告席に立つことは、ありませんでした。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "13-1",
+     "focus": [
+      0.45,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "1-4",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "pan-right"
+    }
+   ],
+   "cut": "fade",
+   "why": "Cửa ra vào có xe đậu và MacArthur chào; rồi tòa án Tokyo với hàng ghế bị cáo, nơi Thiên hoàng không phải đứng."
   },
   {
    "label": "約束",
@@ -132,7 +267,27 @@
    "lines": [
     "32年後、あの日に何を話したのかを記者に聞かれた天皇は、こう答えます。",
     "「マッカーサー司令官と、はっきり、これはどこにも言わないという約束を交わしたことですから。男子の一言のごときことは、守らねばならない」。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "22-1",
+     "focus": [
+      0.49,
+      0.32
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "9-15",
+     "focus": [
+      0.78,
+      0.6
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "dip",
+   "why": "Nhảy 32 năm: Thiên hoàng già trong buổi họp báo, rồi cận mặt ông khi nói câu 'lời hứa của đàn ông'."
   },
   {
    "label": "写真",
@@ -140,7 +295,31 @@
    "headline": "あの日の\n二人",
    "lines": [
     "あの日の写真の中では、いまも、ノーネクタイで腰に手を当てた大男の隣に、モーニングの天皇が、まっすぐに立っています。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "1-1",
+     "focus": [
+      0.29,
+      0.35
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "1-1",
+     "focus": [
+      0.62,
+      0.45
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "zoom",
+   "why": "Kết: quay về tấm ảnh hôm ấy, trước là MacArthur chống tay vào hông, rồi lùi ra thấy cả hai người đứng cạnh nhau."
   }
- ]
+ ],
+ "music": {
+  "pick": "26-1",
+  "volume": 0.7
+ }
 }
