@@ -1033,9 +1033,16 @@ dựng"): 「正直高いけどクソ買うべき3coinsの神商品8選（1〜4�
     model videos there: https://github.com/maihaianh2911-bit/japan-news-video-factory/releases/tag/kenh9-mau, the pencil
     (Edit), the videos dropped on "Attach binaries", "Update release" (the first time, `releases/new` with the new tag
     `kenh9-mau`). A session cannot create, edit or delete a release (GitHub answers 403), so it only reads the files:
-    `gh api repos/maihaianh2911-bit/japan-news-video-factory/releases/tags/kenh9-mau` lists them (`assets`: `id`,
-    `name`, `size`, `created_at`), `gh api repos/maihaianh2911-bit/japan-news-video-factory/releases/assets/<id> -H
-    "Accept: application/octet-stream" > <file>` fetches one. A file used is written in `kenh-9/da-lam.md` on the branch
+    `gh api "repos/maihaianh2911-bit/japan-news-video-factory/releases?per_page=100" --jq '.[] | select(.tag_name ==
+    "kenh9-mau") | .assets[] | [.id, .name, .size, .created_at] | @tsv'` lists them (it finds the release while it is
+    still a draft, which `releases/tags/kenh9-mau` does not), `gh api
+    repos/maihaianh2911-bit/japan-news-video-factory/releases/assets/<id> -H "Accept: application/octet-stream" >
+    <file>` fetches one (tried on 1/12/2026 on the draft: it works). GitHub turns the Japanese letters of a file name
+    into `_` and `.` (`_.8.5.8.mp4`), so the name says nothing and two files can collide ("An attachment with that
+    filename already exists"): the owner was told to rename the files before uploading (in Windows: select them all,
+    F2, a new word each time such as the date, so they become `0212 (1).mp4`, `0212 (2).mp4` …). The first three files
+    (1/12/2026): 817748928 「昭和に食べてた懐かしのアイス8選（5〜8）」, 817749177 「ガキの頃ばぁちゃん家で食ったなんか
+    不味いお菓子8選（1〜4）」, 817749293 「想像の5倍便利 100円なのに凄いSeria神商品8選（1〜4）」, none made before. A file used is written in `kenh-9/da-lam.md` on the branch
     `video-mau` (one line: the id, the name, `xong` and the story's name, or `trung` and the video that made it), never
     renamed or deleted. (b) **The folder `kenh-9/` of the branch `video-mau`** (a branch of its own, holding only the
     model videos, so that the heavy files stay off `main`; nothing runs on a push to it) for files under 25 MB:
