@@ -17,7 +17,7 @@
     "face": true,
     "enhance": true
   },
-  "stage": "find",
+  "stage": "render",
   "scenes": [
     {
       "label": "離婚届",
