@@ -71,7 +71,19 @@
      "quote": true
     }
    ],
-   "headline": "見てはいけない\n日本の秘密"
+   "headline": "見てはいけない\n日本の秘密",
+   "photo": [
+    {
+     "pick": "4-1",
+     "move": "push-in",
+     "focus": [
+      0.54,
+      0.5
+     ]
+    }
+   ],
+   "cut": "hard",
+   "why": "Mở bằng cổng torii đền Ise lúc mặt trời mọc: nơi người Nhật nhận ra ngay, hợp câu 'bí mật không được nhìn'."
   },
   {
    "label": "一つ目",
@@ -82,7 +94,9 @@
      "text": "一つ目、草薙剣。",
      "say": "ひとつめ、くさなぎのつるぎ。"
     }
-   ]
+   ],
+   "cut": "dip",
+   "why": "Thẻ chương mở bí mật thứ nhất."
   },
   {
    "label": "見られない剣",
@@ -92,7 +106,19 @@
      "say": "てんのうでさえみることをゆるされない、さんしゅのじんぎのひとつです。"
     }
    ],
-   "headline": "天皇でさえ\n見られない"
+   "headline": "天皇でさえ\n見られない",
+   "photo": [
+    {
+     "pick": "2-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Đền Atsuta, nơi thờ thanh kiếm không ai được nhìn."
   },
   {
    "label": "即位の儀式",
@@ -102,7 +128,19 @@
      "say": "そくいのぎしきでも、つるぎははこにはいったままはこばれます。"
     }
    ],
-   "headline": "箱に入った\nまま"
+   "headline": "箱に入った\nまま",
+   "photo": [
+    {
+     "pick": "7-1",
+     "move": "push-in",
+     "focus": [
+      0.47,
+      0.6
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Ảnh thật lễ lên ngôi 2019: hộp kiếm bọc vải được khiêng đi."
   },
   {
    "label": "盗まれた剣",
@@ -113,7 +151,19 @@
      "text": "でも実は、この剣は668年に、一度盗まれています。",
      "say": "でもじつは、このつるぎはろっぴゃくろくじゅうはちねんに、いちどぬすまれています。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "8-11",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Số 668 năm kiếm bị trộm; cổng Seisetsu-mon tương truyền tên trộm đi qua."
   },
   {
    "label": "剣の祟り",
@@ -124,7 +174,35 @@
     },
     "果たして、箱の中には何があるのでしょうか？"
    ],
-   "headline": "剣の祟り"
+   "headline": "剣の祟り",
+   "photo": [
+    {
+     "pick": "21-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "pick": "22-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "23-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Quẻ bói mai rùa, thanh kiếm bọc vải, rồi chiếc hộp kín cho câu hỏi."
   },
   {
    "label": "二つ目",
@@ -135,14 +213,36 @@
      "text": "二つ目、心御柱。",
      "say": "ふたつめ、しんのみはしら。"
     }
-   ]
+   ],
+   "cut": "dip",
+   "why": "Thẻ chương mở bí mật thứ hai."
   },
   {
    "label": "床下の柱",
    "lines": [
     "伊勢神宮の床下には、誰も見てはいけない柱があります。"
    ],
-   "headline": "床下の柱"
+   "headline": "床下の柱",
+   "photo": [
+    {
+     "pick": "9-2",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    },
+    {
+     "pick": "24-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Điện chính đền Ise có sàn cao, rồi cây cột trong bóng tối dưới sàn."
   },
   {
    "label": "真夜中の祭り",
@@ -150,7 +250,19 @@
     "その祭りは、真夜中にひそかに行われます。",
     "でも実は、この柱は何も支えていません。"
    ],
-   "headline": "真夜中の祭り"
+   "headline": "真夜中の祭り",
+   "photo": [
+    {
+     "pick": "25-1",
+     "move": "push-in",
+     "focus": [
+      0.6,
+      0.45
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Thầy tế cầm đuốc trong rừng lúc nửa đêm."
   },
   {
    "label": "残る小屋",
@@ -158,14 +270,47 @@
    "headline": "神殿は隣へ移る",
    "lines": [
     "神殿が20年ごとに移ると、空き地には、柱を覆う小屋だけが残されます。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "1-10",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "depth": false
+    },
+    {
+     "pick": "11-3",
+     "move": "push-in",
+     "focus": [
+      0.66,
+      0.62
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Ảnh từ trên cao hai khu đền cạnh nhau, rồi khoảnh đất trống chỉ còn túp lều."
   },
   {
    "label": "何のための柱",
    "lines": [
     "果たして、何のための柱なのでしょうか？"
    ],
-   "headline": "何のための柱"
+   "headline": "何のための柱",
+   "photo": [
+    {
+     "pick": "11-2",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Túp lều che cây cột, chụp gần, cho câu hỏi."
   },
   {
    "label": "三つ目",
@@ -176,7 +321,9 @@
      "text": "三つ目、久高島。",
      "say": "みっつめ、くだかじま。"
     }
-   ]
+   ],
+   "cut": "dip",
+   "why": "Thẻ chương mở bí mật thứ ba."
   },
   {
    "label": "神の島",
@@ -186,18 +333,57 @@
      "say": "おきなわのかみのしま、くだかじまからは、いしひとつもちだしてはいけません。"
     }
    ],
-   "headline": "神の島"
+   "headline": "神の島",
+   "photo": [
+    {
+     "pick": "3-2",
+     "move": "pan-left",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "14-18",
+     "move": "push-in",
+     "focus": [
+      0.62,
+      0.62
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Bờ biển đảo Kudaka, rồi đá trên bờ: không được mang đi dù một hòn."
   },
   {
    "label": "神になる儀式",
-   "value": "12年に一度",
    "headline": "午年の儀式",
    "lines": [
     {
      "text": "島の女性が神になる儀式は、12年に一度、午年に開かれてきました。",
      "say": "しまのじょせいがかみになるぎしきは、じゅうにねんにいちど、うまどしにひらかれてきました。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "15-3",
+     "move": "push-in",
+     "focus": [
+      0.55,
+      0.45
+     ]
+    },
+    {
+     "pick": "16-1",
+     "move": "pan-right",
+     "focus": [
+      0.6,
+      0.5
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Ảnh thật lễ Izaiho: phụ nữ áo trắng thành vòng, rồi hàng người lúc chiều tối."
   },
   {
    "label": "途絶えた儀式",
@@ -205,7 +391,19 @@
    "headline": "最後の儀式",
    "lines": [
     "でも実は、1978年を最後に、一度も開かれていません。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "18-5",
+     "move": "push-in",
+     "focus": [
+      0.4,
+      0.5
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Số 1978 trên ảnh đảo lúc chạng vạng: nghi lễ đã tắt."
   },
   {
    "label": "今年は午年",
@@ -213,7 +411,27 @@
     "そして今年が、その午年です。",
     "果たして、48年ぶりに開かれるのでしょうか？"
    ],
-   "headline": "48年ぶり？"
+   "headline": "48年ぶり？",
+   "photo": [
+    {
+     "pick": "3-20",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "19-13",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Rừng thiêng Fubō-utaki vắng người, câu hỏi bỏ ngỏ."
   },
   {
    "label": "問いかけ",
@@ -221,7 +439,39 @@
     "どの秘密が気になりましたか？",
     "コメントで教えてください。"
    ],
-   "headline": "どの秘密が\n気になる？"
+   "headline": "どの秘密が\n気になる？",
+   "photo": [
+    {
+     "pick": "22-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "24-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "16-1",
+     "move": "pull-back",
+     "focus": [
+      0.6,
+      0.5
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Nhắc lại ba bí mật: thanh kiếm, cây cột, nghi lễ."
   }
- ]
+ ],
+ "music": {
+  "pick": "20-1",
+  "volume": 0.7
+ }
 }
