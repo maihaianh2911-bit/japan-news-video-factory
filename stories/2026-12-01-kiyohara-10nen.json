@@ -29,7 +29,18 @@
           "text": "覚醒剤で逮捕されてから10年。清原和博の、その後の暮らしです。",
           "quote": true
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "27-1",
+          "focus": [
+            0.6,
+            0.3
+          ],
+          "move": "push-in"
+        }
+      ],
+      "why": "Mở đầu: Kiyohara bây giờ, râu bạc, giơ nắm đấm trên khán đài."
     },
     {
       "label": "逮捕",
@@ -38,7 +49,24 @@
       "lines": [
         "2016年2月、甲子園の英雄は、自宅で逮捕されました。",
         "そのとき家には、もう妻も、二人の息子もいませんでした。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "5-7",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "8-17",
+          "fit": "contain",
+          "move": "pull-back"
+        }
+      ],
+      "why": "Đêm bị bắt 2016 trong xe cảnh sát; rồi ảnh hai vợ chồng ngày trước: vợ đã đi.",
+      "cut": "flash"
     },
     {
       "label": "本当の地獄",
@@ -48,7 +76,35 @@
         "本当の地獄は、保釈されてから始まります。",
         "重いうつ病に沈み、頭に浮かぶのは、死ぬことばかりでした。",
         "医師は、治ることはないが、回復はできると告げました。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "11-14",
+          "focus": [
+            0.4,
+            0.1
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "11-12",
+          "focus": [
+            0.55,
+            0.3
+          ],
+          "move": "pan-left"
+        },
+        {
+          "pick": "10-3",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "push-in"
+        }
+      ],
+      "why": "Bóng tối, trầm cảm; rồi ông nói về cai nghiện ở diễn đàn của Bộ Y tế.",
+      "cut": "dip"
     },
     {
       "label": "長男・正吾",
@@ -61,7 +117,43 @@
           "text": "2023年春には、次男の勝児が甲子園でヒットを打ち、ネット裏の父は、何度も拳を突き上げました。",
           "say": "2023年春には、次男のかつじが甲子園でヒットを打ち、ネット裏の父は、何度も拳を突き上げました。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "9-4",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "12-9",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "16-9",
+          "focus": [
+            0.6,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "18-3",
+          "focus": [
+            1.0,
+            0.3
+          ],
+          "move": "push-in"
+        }
+      ],
+      "why": "Cậu con trai ôm bố ngày giải nghệ 2008; Shogo cầm lại gậy; Katsuji đánh trúng ở Koshien, bố vung nắm đấm.",
+      "cut": "fade"
     },
     {
       "label": "見たか",
@@ -71,7 +163,35 @@
         "2024年9月、神宮球場。慶応の4番に座った正吾は、9回2アウトから、同点ホームランを放ちました。",
         "「見たか！」と、スタンドの父を指さします。",
         "父の目には、涙が浮かんでいました。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "13-8",
+          "focus": [
+            0.6,
+            0.1
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "14-1",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "14-2",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "push-in"
+        }
+      ],
+      "why": "Cú home run ở Jingu 9/2024, Shogo giơ nắm đấm, người bố trên khán đài hôm đó.",
+      "cut": "fade"
     },
     {
       "label": "東京ドーム",
@@ -81,7 +201,40 @@
         "そして2025年11月、東京ドーム。「背番号5、ファースト清原和博」。",
         "巨人を去って20年、その名前が、ふたたびドームに響きました。",
         "「とんぼ」が流れ、スタンドから声が飛びます。「清原ーッ！」"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "23-3",
+          "focus": [
+            1.0,
+            0.4
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "2-7",
+          "focus": [
+            0.55,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "19-8",
+          "fit": "contain",
+          "move": "push-in"
+        },
+        {
+          "pick": "19-3",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "push-in"
+        }
+      ],
+      "why": "Tokyo Dome; số áo 5 thời Giants; Kiyohara bên Matsui ở Fan Festa 2025; rồi bước ra giơ nắm đấm.",
+      "cut": "dip"
     }
   ],
   "searches": [
@@ -110,6 +263,11 @@
     "web:東京ドーム 満員 スタンド",
     "music:file:stories/media/music/owner-flute-1-long.mp3",
     "page:https://www.tv-tokyo.co.jp/sports/articles/2024/09/035559.html",
-    "web:清原和博 巨人 背番号5 東京ドーム ホームラン"
-  ]
+    "web:清原和博 巨人 背番号5 東京ドーム ホームラン",
+    "file:stories/media/2026-12-01-kiyohara-10nen/hook-fist.jpg"
+  ],
+  "music": {
+    "pick": "24-1",
+    "volume": 0.7
+  }
 }
