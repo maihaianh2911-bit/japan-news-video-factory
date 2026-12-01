@@ -193,13 +193,14 @@ Kênh mới từ 30/11/2026 (khung `nazo`, `CLAUDE.md` block 10). Mỗi video th
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-## Vụ án chấn động (0 video)
+## Vụ án chấn động (1 video)
 
 Kênh mới từ 30/11/2026 (khung `jiken`, `CLAUDE.md` block 11). Hai kịch bản mẫu đã duyệt, chưa dựng trọn video: 秋葉原通り魔事件,
 京アニ放火殺人事件 (bản thử 12,7 giây: `2026-11-30-thu-jiken-kyoani`, phiếu #117).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 1/12/2026 | 秋葉原通り魔事件 「時間です」の23分後 | Katō Tomohiro lao xe tải vào phố đi bộ Akihabara rồi đâm người, 7 chết, 10 bị thương, chỉ để trả đũa những kẻ mạo danh hắn trên mạng | #127 | `2026-12-01-akihabara-torima` |
 
 ## Truyện kinh dị (1 video)
 

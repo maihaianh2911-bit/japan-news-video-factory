@@ -8,6 +8,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 |---|---|
 | [aiko](aiko/README.md) | 12 |
 | [akechi-mitsuhide](akechi-mitsuhide/README.md) | 14 |
+| [akihabara-2008](akihabara-2008/README.md) | 14 |
 | [akihito](akihito/README.md) | 2 |
 | [akihito-michiko](akihito-michiko/README.md) | 13 |
 | [akishino](akishino/README.md) | 6 |
@@ -68,6 +69,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [kashiwagi-yukiko](kashiwagi-yukiko/README.md) | 5 |
 | [katsumi-sayuri](katsumi-sayuri/README.md) | 4 |
 | [kawasemi](kawasemi/README.md) | 1 |
+| [keitai](keitai/README.md) | 1 |
 | [kiki-uchida](kiki-uchida/README.md) | 16 |
 | [kiko](kiko/README.md) | 4 |
 | [kitagawa-keiko](kitagawa-keiko/README.md) | 1 |
@@ -136,6 +138,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [thailand](thailand/README.md) | 2 |
 | [tokugawa-hidetada](tokugawa-hidetada/README.md) | 5 |
 | [tokugawa-ieyasu](tokugawa-ieyasu/README.md) | 18 |
+| [tokyo-courts](tokyo-courts/README.md) | 3 |
 | [toyoda-kiichiro](toyoda-kiichiro/README.md) | 2 |
 | [toyota](toyota/README.md) | 17 |
 | [toyotomi-hideyoshi](toyotomi-hideyoshi/README.md) | 17 |
