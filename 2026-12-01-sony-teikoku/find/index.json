@@ -6855,5 +6855,39 @@
     "seconds": 49.3
    }
   ]
+ },
+ {
+  "k": 32,
+  "query": "file:stories/media/2026-12-01-sony-teikoku/founders-1990s-tall.jpg",
+  "results": [
+   {
+    "title": "founders-1990s-tall.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "盛田昭夫（左）と井深大（右）。JBpress「会社と社員が互いに「選び合う」、ソニーに今も息づく創業者…」掲載写真。縦長の画面に合わせ、周りを暗く延長。",
+    "description": "composed from other pictures: stories/media/2026-12-01-sony-teikoku/founders-1990s-tall.jpg",
+    "file": "32-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 33,
+  "query": "file:stories/media/2026-12-01-sony-teikoku/founders-1948-tall.jpg",
+  "results": [
+   {
+    "title": "founders-1948-tall.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "創業間もないころの盛田昭夫（左）と井深大（右）、1948年。百度百科「盛田昭夫」掲載写真。縦長の画面に合わせ、周りを暗く延長。",
+    "description": "composed from other pictures: stories/media/2026-12-01-sony-teikoku/founders-1948-tall.jpg",
+    "file": "33-1.jpg"
+   }
+  ]
  }
 ]
