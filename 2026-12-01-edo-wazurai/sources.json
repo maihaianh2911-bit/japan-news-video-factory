@@ -1,0 +1,512 @@
+{
+  "demo": false,
+  "duration_seconds": 63.55,
+  "release": {
+    "url": "",
+    "published": "2026-12-01",
+    "publisher": "",
+    "title": "白いご飯が生んだ病「江戸わずらい」"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Meshi_002.jpg",
+      "title": "Meshi 002.jpg",
+      "creator": "Ocdp",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://artexhibition.jp/topics/news/20250106-AEJ2553202/",
+      "title": "レビュー】蕎麦も寿司も天ぷらも……浮世絵に描かれる大都市・江戸 ...",
+      "creator": "artexhibition.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.library.metro.tokyo.lg.jp/portals/0/edo/tokyo_library/modal/index.html?d=5540",
+      "title": "東海道五拾三次之内 日本橋（とうかいどうごじゅうさんつぎの ...",
+      "creator": "library.metro.tokyo.lg.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "http://tukurikata.pya.jp/archives/884",
+      "title": "炊飯器でふっくらツヤツヤご飯の作り方 | Make It",
+      "creator": "tukurikata.pya.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Mugimeshi.jpg",
+      "title": "Mugimeshi.jpg",
+      "creator": "Lombroso",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "fukagawa-kamado.jpg",
+      "creator": "Lionel Allorge / CC BY-SA 3.0",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://minosarara.official.ec/items/85748452",
+      "title": "おひつ 椹 江戸びつ 約3.5合 18cm 木曽さわら 木製おひつ ご飯 ...",
+      "creator": "minosarara.official.ec",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Utagawa_Kunisada_II_-_Nihonbashi.jpg",
+      "title": "Utagawa Kunisada II - Nihonbashi.jpg",
+      "creator": "Utagawa Kunisada II",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://mitsui-bunko.or.jp/archives/story13/",
+      "title": "13 呉服店2 「店前売」と巨大店舗 | 公益財団法人 三井文庫",
+      "creator": "mitsui-bunko.or.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tokaido53_Hara.jpg",
+      "title": "Tokaido53 Hara.jpg",
+      "creator": "Utagawa Hiroshige",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "hiroshige-surugacho-fuji.jpg",
+      "creator": "Utagawa Hiroshige / Public domain",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.jpx.co.jp/dojima/ja/",
+      "title": "堂島米市場",
+      "creator": "jpx.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://artexhibition.jp/topics/news/20250106-AEJ2553202/",
+      "title": "レビュー】蕎麦も寿司も天ぷらも……浮世絵に描かれる大都市・江戸 ...",
+      "creator": "artexhibition.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://mag.japaaan.com/archives/218338",
+      "title": "母と妻を実験台に…江戸時代、人体実験で医学の進歩と引き換えに ...",
+      "creator": "mag.japaaan.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "soba-yatai-carrier.jpg",
+      "creator": "otakinen-museum.note.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "http://tukurikata.pya.jp/archives/884",
+      "title": "炊飯器でふっくらツヤツヤご飯の作り方 | Make It",
+      "creator": "tukurikata.pya.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Rice_bran.jpg",
+      "title": "Rice bran.jpg",
+      "creator": "Palagiri",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tokugawa_Iemochi_by_Kawamura_Kiyoo_(Tokugawa_Memorial_Foundation).jpg",
+      "title": "Tokugawa Iemochi by Kawamura Kiyoo (Tokugawa Memorial Foundation).jpg",
+      "creator": "Kawamura Kiyoo",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:NDL-DC_1309531-Utagawa_Yoshikata-%E6%9D%B1%E6%B5%B7%E9%81%93_%E6%A1%91%E5%90%8D-crd.jpg",
+      "title": "NDL-DC 1309531-Utagawa Yoshikata-東海道 桑名-crd.jpg",
+      "creator": "Creator:Utagawa Yoshikata",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tokugawa_Iemochi_by_Kawamura_Kiyoo_(Tokugawa_Memorial_Foundation).jpg",
+      "title": "Tokugawa Iemochi by Kawamura Kiyoo (Tokugawa Memorial Foundation).jpg",
+      "creator": "Kawamura Kiyoo",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://food-mania.jp/okashi-wagashihistory/",
+      "title": "和菓子の歴史とその始まりは？お菓子マニアが詳しく解説 ...",
+      "creator": "food-mania.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:TokugawaIemochi_grave.JPG",
+      "title": "TokugawaIemochi grave.JPG",
+      "creator": "Okapia2",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "Chopin, Nocturne op 32 no 1.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chopin,_Nocturne_op_32_no_1.ogg",
+    "creator": "Constantin Stephan, piano",
+    "license": "CC BY-SA 4.0"
+  },
+  "scenes": [
+    {
+      "label": "江戸わずらい",
+      "headline": "白いご飯と\n江戸わずらい",
+      "lines": [
+        "白いご飯を一日五合も食べた江戸の人々は、「江戸わずらい」という病に苦しみました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Mở đầu: bát cơm trắng đầy, rồi quán ăn Edo đông khách.",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Meshi_002.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Meshi_002.jpg",
+        "https://artexhibition.jp/topics/news/20250106-AEJ2553202/"
+      ]
+    },
+    {
+      "label": "白米",
+      "headline": "真っ白な\nお米が広がる",
+      "lines": [
+        "元禄のころから、江戸では、ぬかを削り落とした真っ白なお米が、町人の食卓にまで広がります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "元禄のころから、江戸ではぬかを削り落とした真っ白なおこめが、町人の食卓にまで広がります。"
+      ],
+      "cut": "fade",
+      "why": "Phố Edo buổi sáng ở cầu Nihonbashi, rồi bát cơm trắng tinh.",
+      "era": "元禄のころ",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.library.metro.tokyo.lg.jp/portals/0/edo/tokyo_library/modal/index.html?d=5540",
+      "image_urls": [
+        "https://www.library.metro.tokyo.lg.jp/portals/0/edo/tokyo_library/modal/index.html?d=5540",
+        "http://tukurikata.pya.jp/archives/884"
+      ]
+    },
+    {
+      "label": "田舎",
+      "headline": "田舎は\n玄米と麦",
+      "lines": [
+        "一方、田舎では、まだ玄米や麦を混ぜたご飯が当たり前でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "一方、田舎ではまだ玄米や麦を混ぜたご飯が当たり前でした。"
+      ],
+      "cut": "slide",
+      "why": "Sang vùng quê: bát cơm độn lúa mạch đúng như lời đọc.",
+      "era": "田舎",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Mugimeshi.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Mugimeshi.jpg"
+      ]
+    },
+    {
+      "label": "冷やご飯",
+      "headline": "昼も夜も\n冷やご飯",
+      "lines": [
+        "江戸っ子は、おかずを削ってでも白いご飯を選び、朝に一日分を炊いて、昼も夜も冷やご飯をかき込みます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "江戸っ子はおかずを削ってでも白いご飯を選び、朝に一日分を炊いて、昼も夜も冷やご飯をかき込みます。"
+      ],
+      "cut": "fade",
+      "why": "Nồi cơm trên bếp đất buổi sáng, rồi thùng gỗ đựng cơm nguội ăn cả ngày.",
+      "era": "朝・昼・夜",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://minosarara.official.ec/items/85748452"
+      ]
+    },
+    {
+      "label": "むくみ",
+      "headline": "足がむくみ\nしびれる",
+      "lines": [
+        "ところが、参勤交代の侍や、地方から出てきた商人たちが、江戸で暮らすうちに、足がむくみ、しびれ、体がだるくなっていきます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ところが参勤交代の侍や地方から出てきた商人たちが、江戸で暮らすうちに、足がむくみ、しびれ、体がだるくなっていきます。"
+      ],
+      "cut": "flash",
+      "why": "Bước ngoặt: đoàn rước daimyo ở Nihonbashi, rồi cửa hiệu đông thương nhân.",
+      "era": "江戸の暮らし",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Utagawa_Kunisada_II_-_Nihonbashi.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Utagawa_Kunisada_II_-_Nihonbashi.jpg",
+        "https://mitsui-bunko.or.jp/archives/story13/"
+      ]
+    },
+    {
+      "label": "故郷",
+      "headline": "帰ると\n治る病",
+      "lines": [
+        "それが、故郷に帰ると、すっかり治ってしまうのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "それが故郷に帰ると、すっかり治ってしまうのです。"
+      ],
+      "cut": "slide",
+      "why": "Lữ khách trên đường Tōkaidō về quê, núi Phú Sĩ phía sau.",
+      "era": "故郷",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Tokaido53_Hara.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Tokaido53_Hara.jpg"
+      ]
+    },
+    {
+      "label": "江戸の土",
+      "headline": "江戸の土が\n合わない",
+      "lines": [
+        "人々は、「江戸の土が合わないのだ」と言い合いました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Dân phố Edo bàn tán dưới núi Phú Sĩ.",
+      "era": "江戸の町",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "豊作",
+      "headline": "腹いっぱいの年ほど\n病が広がる",
+      "lines": [
+        "米の値段が下がり、誰もが白いご飯をおなかいっぱい食べられた年ほど、この病は広がりました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "こめのねだんが下がり、誰もが白いご飯をおなかいっぱい食べられた年ほど、この病は広がりました。"
+      ],
+      "cut": "fade",
+      "why": "Chợ gạo Dōjima của Hiroshige (giá gạo), rồi quán ăn đông khách ăn no.",
+      "era": "米の安い年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.jpx.co.jp/dojima/ja/",
+      "image_urls": [
+        "https://www.jpx.co.jp/dojima/ja/",
+        "https://artexhibition.jp/topics/news/20250106-AEJ2553202/"
+      ]
+    },
+    {
+      "label": "医者",
+      "headline": "麦飯、そば\n小豆で治す",
+      "lines": [
+        "医者たちは、白いご飯の代わりに、麦飯やそば、小豆を食べさせて治しました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "医者たちは白いご飯の代わりに、麦飯やそば、小豆を食べさせて治しました。"
+      ],
+      "cut": "page",
+      "why": "Ông thầy thuốc thời Edo, rồi quán mì soba, món chữa bệnh.",
+      "era": "町医者",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://mag.japaaan.com/archives/218338",
+      "image_urls": [
+        "https://mag.japaaan.com/archives/218338",
+        ""
+      ]
+    },
+    {
+      "label": "ぬか",
+      "headline": "ぬかと一緒に\n削られた栄養",
+      "lines": [
+        "白いお米からは、体に欠かせないビタミンB1が、ぬかと一緒に削り落とされていたのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "白いおこめからは、体に欠かせないビタミンビーワンが、ぬかと一緒に削り落とされていたのです。"
+      ],
+      "cut": "fade",
+      "why": "Gạo trắng, rồi lớp cám bị xay bỏ đi.",
+      "era": "ぬか",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "http://tukurikata.pya.jp/archives/884",
+      "image_urls": [
+        "http://tukurikata.pya.jp/archives/884",
+        "https://commons.wikimedia.org/wiki/File:Rice_bran.jpg"
+      ]
+    },
+    {
+      "label": "将軍",
+      "headline": "十四代将軍\n家茂",
+      "lines": [
+        "1866年、14代将軍・徳川家茂は、足がむくんで座ることもできなくなり、21歳で亡くなります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "1866年、14代将軍徳川家茂は、足がむくんで座ることもできなくなり、21歳で亡くなります。"
+      ],
+      "cut": "dip",
+      "why": "Nhảy tới năm 1866: chân dung tướng quân Iemochi, rồi đoàn rước của ông.",
+      "era": "1866年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Tokugawa_Iemochi_by_Kawamura_Kiyoo_(Tokugawa_Memorial_Foundation).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Tokugawa_Iemochi_by_Kawamura_Kiyoo_(Tokugawa_Memorial_Foundation).jpg",
+        "https://commons.wikimedia.org/wiki/File:NDL-DC_1309531-Utagawa_Yoshikata-%E6%9D%B1%E6%B5%B7%E9%81%93_%E6%A1%91%E5%90%8D-crd.jpg"
+      ]
+    },
+    {
+      "label": "命を奪った",
+      "headline": "命を奪った\n江戸わずらい",
+      "lines": [
+        "命を奪ったのも、江戸わずらいでした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "Cận mặt Iemochi khi nói ông chết vì bệnh này.",
+      "era": "1866年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Tokugawa_Iemochi_by_Kawamura_Kiyoo_(Tokugawa_Memorial_Foundation).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Tokugawa_Iemochi_by_Kawamura_Kiyoo_(Tokugawa_Memorial_Foundation).jpg"
+      ]
+    },
+    {
+      "label": "虫歯",
+      "headline": "31本のうち\n30本が虫歯",
+      "lines": [
+        "甘いものが大好きだった将軍の歯は、残っていた31本のうち、30本が虫歯でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "dip",
+      "why": "Kẹo ngọt ông thích, rồi khép lại ở mộ ông tại chùa Zōjō-ji.",
+      "era": "増上寺",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://food-mania.jp/okashi-wagashihistory/",
+      "image_urls": [
+        "https://food-mania.jp/okashi-wagashihistory/",
+        "https://commons.wikimedia.org/wiki/File:TokugawaIemochi_grave.JPG"
+      ]
+    }
+  ]
+}
