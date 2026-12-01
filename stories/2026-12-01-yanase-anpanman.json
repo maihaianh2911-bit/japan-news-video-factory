@@ -1,0 +1,142 @@
+{
+ "title": "顔を食べさせるヒーローを描き続けた、やなせたかし",
+ "date": "2026-12-01",
+ "style": "full",
+ "kicker": "人物伝",
+ "pace": {
+  "speed": 1.3,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "voice": 2.4,
+ "stage": "find",
+ "issue": 131,
+ "searches": [
+  "wiki:やなせたかし",
+  "wiki:アンパンマン",
+  "wiki:それいけ!アンパンマン",
+  "web:やなせたかし アンパンマン 笑顔 => an elderly Japanese man smiling next to a cartoon character with a round bread face",
+  "web:やなせたかし 晩年 帽子 アンパンマン => an elderly Japanese man in a hat holding a cartoon character doll",
+  "web:やなせたかし 若い頃 軍服 写真 => a young Japanese soldier in uniform, old photograph",
+  "web:日中戦争 日本兵 中国 行軍 写真 => Japanese soldiers marching in China in the 1940s, old photograph",
+  "jps:日中戦争",
+  "web:やなせたかし 弟 千尋 写真 => an old photograph of a young Japanese man",
+  "web:柳瀬千尋 海軍 写真 => a young Japanese navy officer, old photograph",
+  "web:日本海軍 駆逐艦 1944 写真 => a Japanese navy destroyer at sea, old photograph",
+  "web:やなせたかし 戦争 語る 正義 => an elderly Japanese man speaking seriously",
+  "web:終戦 焼け跡 食糧難 1945 日本 写真 => hungry people in a ruined Japanese city in 1945",
+  "web:あんぱんまん 1973 絵本 フレーベル館 => a picture book cover with a cartoon hero flying",
+  "web:あんぱんまん 最初の絵本 1973 顔をあげる => an illustration of a cartoon hero giving his bread head to a hungry person",
+  "web:アンパンマン 顔をあげる 場面 => a cartoon hero sharing his bread face",
+  "web:やなせたかし 1970年代 仕事場 => a Japanese man drawing at his desk, 1970s",
+  "web:やなせたかし 詩とメルヘン 編集長 => a Japanese man holding a magazine",
+  "web:幼稚園 絵本 読み聞かせ 子どもたち => small children looking at a picture book",
+  "web:保育園 子どもたち 絵本 夢中 => young children reading picture books on the floor",
+  "web:それいけ!アンパンマン 1988 放送開始 => a cartoon hero with a round bread face, 1988 anime",
+  "web:それいけ!アンパンマン アニメ 場面 => a cartoon hero with a round bread face flying in the sky",
+  "web:やなせたかし 90歳 アンパンマン 誕生日 => an elderly Japanese man celebrating with a cartoon character",
+  "web:アンパンマンミュージアム 子どもたち => children with a big cartoon character statue",
+  "web:やなせたかし 写真 若い頃 漫画家 => a young Japanese cartoonist, old photograph",
+  "music:Chopin Nocturne piano"
+ ],
+ "scenes": [
+  {
+   "label": "アンパンマン",
+   "headline": "顔を食べさせる\nヒーロー",
+   "lines": [
+    {
+     "text": "アンパンマンを初めて絵本にしたやなせたかしは、大人たちから、顔を食べさせるなんて残酷だと責められました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "戦争",
+   "era": "1941年",
+   "headline": "兵隊として\n中国へ",
+   "lines": [
+    "1941年、やなせは兵隊として、中国へ送られます。",
+    {
+     "text": "のちに、こう語っています。「一番辛いのは食べられない、餓えるということだったんです」。",
+     "say": "のちに、こう語っています。「いちばんつらいのは食べられない、うえるということだったんです」。"
+    }
+   ]
+  },
+  {
+   "label": "弟",
+   "era": "1944年",
+   "headline": "弟・千尋の\n戦死",
+   "lines": [
+    {
+     "text": "戦争から戻ると、海軍の特攻隊に志願した弟の千尋は、戦死していました。",
+     "say": "戦争から戻ると、海軍の特攻隊に志願した弟のちひろは、戦死していました。"
+    }
+   ]
+  },
+  {
+   "label": "二つのこと",
+   "era": "戦後",
+   "headline": "食べなくては\n生きられない",
+   "lines": [
+    "戦争で思い知ったのは、二つのことでした。「人間は食べなくては生きられないということと、正義は簡単に逆転するということ」。"
+   ]
+  },
+  {
+   "label": "絵本",
+   "era": "1973年",
+   "headline": "自分の顔を\n食べさせる",
+   "lines": [
+    "1973年の絵本で、アンパンマンは、おなかをすかせた人に、自分の顔を食べさせます。"
+   ]
+  },
+  {
+   "label": "あとがき",
+   "era": "1973年",
+   "headline": "ほんとうの\n正義とは",
+   "lines": [
+    "あとがきに、やなせはこう書きました。「ほんとうの正義というものは、けっしてかっこうのいいものではないし、そのためにかならず自分も深く傷つくものです」。",
+    "そして、こう問いかけました。「こんな、あんぱんまんを子どもたちは、好きになってくれるでしょうか」。"
+   ]
+  },
+  {
+   "label": "描き続ける",
+   "era": "1970年代",
+   "headline": "それでも\n描き続けた",
+   "lines": [
+    "続きを頼んでくる出版社は、ありませんでした。",
+    "それでもやなせは、その姿を変えずに、描き続けます。"
+   ]
+  },
+  {
+   "label": "子どもたち",
+   "era": "1970年代",
+   "headline": "夢中になった\n子どもたち",
+   "lines": [
+    "絵本を夢中になって読んだのは、幼稚園や保育園の子どもたちでした。"
+   ]
+  },
+  {
+   "label": "アニメ",
+   "era": "1988年",
+   "headline": "69歳で\nアニメに",
+   "lines": [
+    "1988年、やなせが69歳のとき、アンパンマンはアニメになります。"
+   ]
+  },
+  {
+   "label": "今も",
+   "era": "2026年",
+   "headline": "38年続く\n番組",
+   "lines": [
+    "「3％いったらお祝いしましょう」と言われた番組は、38年たった今も、続いています。"
+   ]
+  }
+ ]
+}
