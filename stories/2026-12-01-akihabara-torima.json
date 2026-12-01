@@ -39,7 +39,9 @@
   "web:ダガーナイフ 所持禁止 銃刀法 2009 => police officers inspecting confiscated knives",
   "web:秋葉原 歩行者天国 再開 2011 => crowds walking on a car-free street in Akihabara",
   "web:加藤智大 死刑執行 2022 => a Japanese detention center building",
-  "music:Chopin Prelude E minor piano"
+  "music:Chopin Prelude E minor piano",
+  "file:stories/media/2026-12-01-akihabara-torima/hook-kato-truck.jpg",
+  "file:stories/media/2026-12-01-akihabara-torima/officer-kato.jpg"
  ],
  "scenes": [
   {
@@ -52,7 +54,27 @@
      "say": "2008年、かとうともひろは、掲示板に「時間です」と書き込み、その23分後、あきはばらの人ごみにトラックで突っ込みました。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "21-1",
+     "move": "push-in",
+     "focus": [
+      0.66,
+      0.36
+     ],
+     "depth": false
+    },
+    {
+     "pick": "1-15",
+     "move": "pan-left",
+     "focus": [
+      0.3,
+      0.55
+     ]
+    }
+   ],
+   "why": "Mở bằng ảnh ghép: Katō tách nền đặt trên chiếc xe tải ở hiện trường (hook có mặt hung thủ), rồi lướt sang chiếc xe tải giữa đám đông."
   },
   {
    "label": "被害",
@@ -63,7 +85,19 @@
      "text": "7人が死に、10人が重軽傷を負いました。",
      "say": "7人が死に、10人がじゅうけいしょうを負いました。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "5-3",
+     "move": "punch-in",
+     "focus": [
+      0.55,
+      0.5
+     ]
+    }
+   ],
+   "cut": "hard",
+   "why": "Cắt gắt rồi giật gần ảnh chụp từ trên cao ngã tư: con số người chết."
   },
   {
    "label": "動機",
@@ -72,7 +106,27 @@
    "lines": [
     "そして、その理由はぞっとするものでした。",
     "掲示板で自分になりすました人たちに、仕返しをするためだけだったのです。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "3-13",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "pick": "11-4",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    }
+   ],
+   "cut": "flash",
+   "why": "Lóe sáng khi nói lý do rợn người: mặt Katō cúi đầu, rồi chiếc điện thoại gập."
   },
   {
    "label": "予告",
@@ -81,7 +135,20 @@
    "lines": [
     "その7時間前、加藤はこう書き込んでいます。",
     "「車でつっこんで、車が使えなくなったらナイフを使います」"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "11-6",
+     "move": "fall",
+     "focus": [
+      0.45,
+      0.5
+     ],
+     "depth": false
+    }
+   ],
+   "cut": "fade",
+   "why": "Màn hình những bài Katō viết sáng hôm đó, trượt xuống như đang đọc."
   },
   {
    "label": "突入",
@@ -89,7 +156,27 @@
    "headline": "歩行者天国に\nトラック",
    "lines": [
     "日曜日の昼、歩行者天国の交差点に突っ込んだ2トントラックは、5人をはね、3人が亡くなります。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "2-8",
+     "move": "pan-right",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    },
+    {
+     "pick": "4-6",
+     "move": "push-in",
+     "focus": [
+      0.55,
+      0.55
+     ]
+    }
+   ],
+   "cut": "hard",
+   "why": "Phố đi bộ ngày Chủ nhật, rồi cắt gắt sang chiếc xe tải vỡ kính."
   },
   {
    "label": "凶器",
@@ -97,10 +184,30 @@
    "headline": "ダガーナイフで\n12人を刺す",
    "lines": [
     {
-     "text": "トラックを降りた加藤は、刃渡り13センチのダガーナイフで、通行人や警察官を、次々に12人刺していきました。",
-     "say": "トラックを降りた加藤は、はわたり13センチのダガーナイフで、通行人や警察官を、次々に12人刺していきました。"
+     "text": "トラックを降りた加藤は、刃渡り13センチのダガーナイフで、通行人や警察官を、12人刺していきました。",
+     "say": "トラックを降りた加藤は、はわたり13センチのダガーナイフで、通行人や警察官を、12人刺していきました。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "9-2",
+     "move": "pan-right",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    },
+    {
+     "pick": "5-5",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "cut": "flash",
+   "why": "Lóe sáng: dao găm và đồ Katō mua, rồi cảnh sát ở hiện trường."
   },
   {
    "label": "逮捕",
@@ -109,7 +216,27 @@
    "lines": [
     "交番から駆けつけた警察官が、一人で立ちはだかり、加藤は取り押さえられます。",
     "ここまで、わずか3分ほどでした。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "22-1",
+     "move": "pan-right",
+     "focus": [
+      0.55,
+      0.5
+     ]
+    },
+    {
+     "pick": "3-1",
+     "move": "push-in",
+     "focus": [
+      0.66,
+      0.24
+     ]
+    }
+   ],
+   "cut": "slide",
+   "why": "Lướt từ viên cảnh sát sang Katō khi hai người đối mặt, rồi lúc Katō bị giữ bên xe cảnh sát."
   },
   {
    "label": "書き込み",
@@ -117,7 +244,20 @@
    "headline": "書き込み\n3000回超",
    "lines": [
     "事件までの3週間あまりで、加藤の書き込みは、3000回を超えていました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "11-6",
+     "move": "push-in",
+     "focus": [
+      0.45,
+      0.35
+     ],
+     "depth": false
+    }
+   ],
+   "cut": "fade",
+   "why": "Lại màn hình bài viết, tiến gần: hơn 3000 lần viết."
   },
   {
    "label": "法廷",
@@ -125,15 +265,56 @@
    "headline": "「嫌がらせが\nやむと思った」",
    "lines": [
     "法廷で加藤は、事件をニュースで知らせれば、なりすましの嫌がらせがやむと思ったと語っています。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "13-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "4-3",
+     "move": "push-in",
+     "focus": [
+      0.6,
+      0.45
+     ]
+    }
+   ],
+   "cut": "dip",
+   "why": "Tối rồi sáng: mấy năm sau, tòa án Tokyo, rồi mặt Katō."
   },
   {
    "label": "その後",
    "era": "2009年",
    "headline": "ダガーナイフ禁止\n歩行者天国も中止",
    "lines": [
-    "翌年、ダガーナイフは持つことが禁止され、秋葉原の歩行者天国は、2年7か月のあいだ止まりました。"
-   ]
+    "翌年、ダガーナイフは持つことが禁止され、秋葉原の歩行者天国は、2年7か月止まりました。"
+   ],
+   "photo": [
+    {
+     "pick": "17-2",
+     "move": "fall",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "depth": false
+    },
+    {
+     "pick": "1-10",
+     "move": "push-in",
+     "focus": [
+      0.72,
+      0.45
+     ]
+    }
+   ],
+   "cut": "zoom",
+   "why": "Năm sau: tờ thông báo cấm dao găm, rồi tấm biển ngừng phố đi bộ."
   },
   {
    "label": "死刑",
@@ -141,10 +322,34 @@
    "headline": "死刑確定\nそして執行",
    "lines": [
     {
-     "text": "2015年に最高裁で死刑が確定し、2022年7月26日、加藤智大の死刑が執行されました。",
-     "say": "2015年に最高裁で死刑が確定し、2022年7月26日、かとうともひろの死刑が執行されました。"
+     "text": "2015年に最高裁で死刑が確定し、2022年7月、加藤智大の死刑が執行されました。",
+     "say": "2015年に最高裁で死刑が確定し、2022年7月、かとうともひろの死刑が執行されました。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "14-2",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.6
+     ]
+    },
+    {
+     "pick": "15-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "cut": "dip",
+   "why": "Tối rồi sáng: Tòa án Tối cao, rồi trại giam Tokyo nơi thi hành án."
   }
- ]
+ ],
+ "music": {
+  "pick": "20-2",
+  "volume": 0.7
+ }
 }
