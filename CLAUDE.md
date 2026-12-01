@@ -1028,22 +1028,33 @@ dựng"): 「正直高いけどクソ買うべき3coinsの神商品8選（1〜4�
   cho tao, tao nhét sẵn vào nhiều video, mỗi ngày m tự làm video, k dùng video cũ"; then, asked: "Tự làm hết, khỏi
   hỏi", one video a day, started at about 5:00 Vietnam time). **Common rule 5 does not hold for this daily video**: the
   script is not shown for approval, it is written on the issue and built at once.
-  - **The box**: the folder `kenh-9/` of the branch `video-mau` (a branch of its own, holding only the model videos, so
-    that the heavy files stay off `main`; nothing runs on a push to it). The owner uploads there:
-    https://github.com/maihaianh2911-bit/japan-news-video-factory/upload/video-mau/kenh-9 (25 MB a file in the browser).
-  - **Each morning a scheduled task starts a fresh session** that: (1) lists `kenh-9/` (`gh api
-    "repos/maihaianh2911-bit/japan-news-video-factory/contents/kenh-9?ref=video-mau"`) and takes the first `.mp4` by
-    name, fetching that one file only (`… contents/kenh-9/<file>?ref=video-mau` with `-H "Accept:
-    application/vnd.github.raw"`), never the whole branch; (2) reads its words (the caption sheets of "When the owner
-    sends an original video", step 1; `tools/listen.py` when it has none) and **checks `DA-LAM.md` and the stories**:
-    a model whose list is already made (the same shop or chain and the same items) is not made again ("k dùng video
-    cũ"; the three models the owner sent on 1/12/2026 were all made before: `tabehoudai-top3`, `geinin-koke-top3`,
-    `seria-10-6`): it goes to `kenh-9/trung/` with one line in `kenh-9/trung/README.md` saying which video made it, and
-    the next file is taken; (3) makes the whole video by this block and the common rules (issue, story, clips cut from
-    the model, searches, picks, review, caption, render, one look at the finished video); (4) sends the owner the
-    finished video and its caption in that session's chat, and the links on the issue; (5) moves the model to
-    `kenh-9/da-lam/<story>.mp4` on `video-mau` and adds the story's line to the "Đồ dùng" table of `DA-LAM.md`.
-    No model left in the box: nothing is made, and the session tells the owner so in one line.
+  - **The box, in two places.** (a) **The release `kenh9-mau`** (its files, up to 2 GB each): the owner's first
+    upload to the folder below failed, "The file is too large" (the browser takes 25 MB a file), so the owner puts the
+    model videos there: https://github.com/maihaianh2911-bit/japan-news-video-factory/releases/tag/kenh9-mau, the pencil
+    (Edit), the videos dropped on "Attach binaries", "Update release" (the first time, `releases/new` with the new tag
+    `kenh9-mau`). A session cannot create, edit or delete a release (GitHub answers 403), so it only reads the files:
+    `gh api repos/maihaianh2911-bit/japan-news-video-factory/releases/tags/kenh9-mau` lists them (`assets`: `id`,
+    `name`, `size`, `created_at`), `gh api repos/maihaianh2911-bit/japan-news-video-factory/releases/assets/<id> -H
+    "Accept: application/octet-stream" > <file>` fetches one. A file used is written in `kenh-9/da-lam.md` on the branch
+    `video-mau` (one line: the id, the name, `xong` and the story's name, or `trung` and the video that made it), never
+    renamed or deleted. (b) **The folder `kenh-9/` of the branch `video-mau`** (a branch of its own, holding only the
+    model videos, so that the heavy files stay off `main`; nothing runs on a push to it) for files under 25 MB:
+    https://github.com/maihaianh2911-bit/japan-news-video-factory/upload/video-mau/kenh-9.
+  - **Each morning a scheduled task starts a fresh session** that: (1) takes the oldest file of the release
+    (`created_at`) whose id is not in `kenh-9/da-lam.md`, else the first `.mp4` by name of `kenh-9/` (`gh api
+    "repos/maihaianh2911-bit/japan-news-video-factory/contents/kenh-9?ref=video-mau"`, the file fetched alone with
+    `… contents/kenh-9/<file>?ref=video-mau` and `-H "Accept: application/vnd.github.raw"`), never the whole branch;
+    (2) reads its words (the caption sheets of "When the owner sends an original video", step 1; `tools/listen.py`
+    when it has none) and **checks `DA-LAM.md` and the stories**: a model whose list is already made (the same shop or
+    chain and the same items) is not made again ("k dùng video cũ"; the three models the owner sent on 1/12/2026 were
+    all made before: `tabehoudai-top3`, `geinin-koke-top3`, `seria-10-6`): it is marked `trung` in `kenh-9/da-lam.md`
+    (a file of the folder goes to `kenh-9/trung/`), with the video that made it, and the next file is taken;
+    (3) makes the whole video by this block and the common rules (issue, story, clips cut from the model, searches,
+    picks, review, caption, render, one look at the finished video); (4) sends the owner the finished video and its
+    caption in that session's chat, and the links on the issue; (5) marks the model `xong` with the story's name in
+    `kenh-9/da-lam.md` (a file of the folder moves to `kenh-9/da-lam/<story>.mp4`) and adds the story's line to the
+    "Đồ dùng" table of `DA-LAM.md`. No model left in the box: nothing is made, and the session tells the owner so in
+    one line.
 
 ### 10. Japan's mysteries, top 3 (bí ẩn) — CHANNEL 8
 This kind **takes the place of the economy explainer channel** (owner, 30/11/2026: "THAY CHO KÊNH KINH TẾ VỪA BỎ"). The
