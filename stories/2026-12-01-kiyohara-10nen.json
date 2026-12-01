@@ -17,7 +17,7 @@
     "face": true,
     "enhance": true
   },
-  "stage": "find",
+  "stage": "render",
   "issue": 133,
   "scenes": [
     {

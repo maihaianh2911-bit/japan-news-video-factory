@@ -78,6 +78,9 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [kiko](kiko/README.md) | 4 |
 | [kitagawa-keiko](kitagawa-keiko/README.md) | 1 |
 | [kitano-takeshi](kitano-takeshi/README.md) | 4 |
+| [kiyohara](kiyohara/README.md) | 12 |
+| [kiyohara-katsuji](kiyohara-katsuji/README.md) | 1 |
+| [kiyohara-shogo](kiyohara-shogo/README.md) | 3 |
 | [kobayakawa-hideaki](kobayakawa-hideaki/README.md) | 3 |
 | [kobayashi-mao](kobayashi-mao/README.md) | 3 |
 | [kokkai](kokkai/README.md) | 3 |
@@ -146,6 +149,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [tokugawa-iemochi](tokugawa-iemochi/README.md) | 3 |
 | [tokugawa-ieyasu](tokugawa-ieyasu/README.md) | 18 |
 | [tokyo-courts](tokyo-courts/README.md) | 3 |
+| [tokyo-dome](tokyo-dome/README.md) | 1 |
 | [tokyo-postwar](tokyo-postwar/README.md) | 1 |
 | [toyoda-kiichiro](toyoda-kiichiro/README.md) | 2 |
 | [toyota](toyota/README.md) | 17 |
