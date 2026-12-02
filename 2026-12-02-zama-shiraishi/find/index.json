@@ -2164,5 +2164,22 @@
     "seconds": 265.8
    }
   ]
+ },
+ {
+  "k": 16,
+  "query": "file:stories/media/2026-12-02-zama-shiraishi/hook-shiraishi-apartment.jpg",
+  "results": [
+   {
+    "title": "hook-shiraishi-apartment.jpg",
+    "page": "",
+    "width": 1920,
+    "height": 1440,
+    "license": "",
+    "license_url": "",
+    "artist": "朝日新聞（asahi.com）の写真とWikimedia Commonsの写真（パブリックドメイン）を合成",
+    "description": "composed from other pictures: stories/media/2026-12-02-zama-shiraishi/hook-shiraishi-apartment.jpg",
+    "file": "16-1.jpg"
+   }
+  ]
  }
 ]
