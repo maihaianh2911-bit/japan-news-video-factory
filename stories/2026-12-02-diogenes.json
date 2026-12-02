@@ -47,7 +47,9 @@
   "web:地中海 日差し 古代ギリシャ 太陽 => bright sunlight over an ancient Greek city",
   "wiki:Diogenes of Sinope",
   "file:stories/media/2026-12-02-diogenes/monsiau.jpg",
-  "Monsiau Alexander Diogenes"
+  "Monsiau Alexander Diogenes",
+  "Salvator Rosa Diogenes cup => a painting of an old man throwing away a bowl while a boy drinks water with his hands",
+  "web:ディオゲネス 椀を捨てる 絵画 サルヴァトール・ローザ => a painting of an old man throwing away a bowl while a boy drinks water with his hands"
  ],
  "scenes": [
   {
@@ -116,8 +118,8 @@
     {
      "pick": "27-1",
      "focus": [
-      0.5,
-      0.45
+      0.76,
+      0.0
      ],
      "move": "push-in"
     }
