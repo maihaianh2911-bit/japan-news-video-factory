@@ -1,5 +1,5 @@
 {
-  "stage": "find",
+  "stage": "render",
   "title": "昭和に食べてた懐かしのアイス8選（5〜8）",
   "date": "2026-12-02",
   "style": "kami",
@@ -135,7 +135,7 @@
           "move": "push-in",
           "focus": [
             0.5,
-            0.45
+            0.5
           ]
         },
         {
@@ -163,14 +163,24 @@
       "cut": "fade",
       "lines": [
         "赤いシロップと、白い氷の二層なんだ。",
-        "最後の甘い汁を飲み干すのが、お約束。",
-        "値上げで売れなくなったピンチから、ガリガリ君が生まれた。"
+        "最後の甘い汁を飲み干すのが、お約束。"
       ],
       "photo": [
         {
           "pick": "20-1",
           "move": "hold"
-        },
+        }
+      ],
+      "why": "Thìa xúc đá hồng: lớp siro đỏ và đá trắng."
+    },
+    {
+      "label": "第6位：",
+      "headline": "赤城しぐれ",
+      "cut": "fade",
+      "lines": [
+        "値上げで売れなくなったピンチから、ガリガリ君が生まれた。"
+      ],
+      "photo": [
         {
           "pick": "9-2",
           "move": "push-in",
@@ -180,7 +190,7 @@
           ]
         }
       ],
-      "why": "Thìa xúc đá hồng, rồi Garigari-kun cho câu chót."
+      "why": "Garigari-kun đúng lúc câu chót nhắc đến nó."
     },
     {
       "label": "第7位：",

@@ -160,7 +160,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 24/11/2026 | 史上最悪の大災害 第10位 タイタニック号の沈没 | Titanic và người Nhật duy nhất sống sót | #67 | — |
 | 24/11/2026 | 史上最悪の大災害 第9位 ニオス湖の悲劇 | Hồ Nyos: khí độc giết hơn 1.700 người trong một đêm | #76 | — |
 
-## Đồ dùng (11 video)
+## Đồ dùng (12 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -175,6 +175,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 27/11/2026 | トップ3！芸能人がプロデュースして大コケした悲惨な飲食店 | 3 quán của người nổi tiếng thất bại thảm (濱家, かつみ・さゆり, 元木大介) | #97 | `2026-11-27-geinin-koke-top3` |
 | 28/11/2026 | トップ3！期待して食べたらガッカリしたご当地グルメ | Kênh đồ dùng: 3 đặc sản địa phương ăn rồi thất vọng (Toyama Black, Goya Champuru, mì Ý sốt sệt) | #105 | `2026-11-28-gotouchi-top3` |
 | 28/11/2026 | トップ3！いつの間にか消えた日本のチェーン店 | Kênh đồ dùng: 3 chuỗi cửa hàng biến mất (Kozo Sushi, Cowboy Kazoku, Glicoa) | #106 | `2026-11-28-kieta-chain-top3` |
+| 2/12/2026 | 昭和に食べてた懐かしのアイス8選（5〜8） | Kênh đồ dùng, video tự làm mỗi sáng từ hộp video mẫu: 4 cây kem thời Showa (Delicious, Akagi Shigure, 3色トリノ, Lady Borden) | #134 | `2026-12-02-showa-ice-5-8` |
 
 ## Kinh tế: giải thích chuyện tiền (1 video)
 
