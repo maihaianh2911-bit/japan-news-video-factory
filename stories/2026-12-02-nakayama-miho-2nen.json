@@ -17,7 +17,7 @@
     "face": true,
     "enhance": true
   },
-  "stage": "find",
+  "stage": "render",
   "issue": 145,
   "scenes": [
     {
@@ -144,8 +144,7 @@
       "era": "2024年12月",
       "headline": "10年ぶりの\n再会",
       "lines": [
-        "およそ10年ぶりに会う20歳の甥は、マスクを外して、叔母に声をかけます。「ぶーちゃん？」",
-        "そして、眠る母の手を握り、静かに寄り添いました。"
+        "およそ10年ぶりに会う20歳の甥は、マスクを外して、叔母に声をかけます。「ぶーちゃん？」"
       ],
       "photo": [
         {
@@ -155,7 +154,19 @@
             0.3
           ],
           "move": "push-in"
-        },
+        }
+      ],
+      "cut": "fade",
+      "why": "Người cháu 20 tuổi gặp lại dì sau gần 10 năm, gọi 'Bu-chan'."
+    },
+    {
+      "label": "母の手",
+      "era": "2024年12月",
+      "headline": "眠る母の\n手を握る",
+      "lines": [
+        "そして、眠る母の手を握り、静かに寄り添いました。"
+      ],
+      "photo": [
         {
           "pick": "22-9",
           "focus": [
@@ -174,7 +185,7 @@
         }
       ],
       "cut": "fade",
-      "why": "Người dì được gọi 'Bu-chan', đôi tay nắm lấy nhau, người mẹ đang ngủ yên."
+      "why": "Đôi tay nắm lấy nhau, rồi gương mặt người mẹ đang ngủ yên."
     },
     {
       "label": "おにぎり",

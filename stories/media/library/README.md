@@ -127,6 +127,9 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [nakao-ikenami](nakao-ikenami/README.md) | 6 |
 | [nakata-atsuhito](nakata-atsuhito/README.md) | 3 |
 | [nakata-takehito](nakata-takehito/README.md) | 2 |
+| [nakayama-miho](nakayama-miho/README.md) | 6 |
+| [nakayama-shinobu](nakayama-shinobu/README.md) | 3 |
+| [nakayama-sisters](nakayama-sisters/README.md) | 3 |
 | [naruhito](naruhito/README.md) | 22 |
 | [naruhito-masako](naruhito-masako/README.md) | 32 |
 | [nomura-sachiyo](nomura-sachiyo/README.md) | 11 |

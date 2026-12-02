@@ -97,6 +97,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 01/12/2026 | 勝手に出された離婚届を、裁判で無効にさせた樹木希林 | Kiki Kirin ra tòa hủy đơn ly hôn chồng Uchida Yuya tự nộp; câu trả lời với con gái, lá thư đọc ở tang lễ, rồi chung một ngôi mộ | #123 | `2026-11-30-kiki-uchida` |
 | 01/12/2026 | 清原和博、逮捕から10年後の今 | Series mới: cuộc sống của Kiyohara 10 năm sau khi bị bắt — trầm cảm, con trai bỏ bóng chày rồi cầm lại gậy vì bố, home run trước mặt bố, Tokyo Dome gọi tên ông 2025 | #133 | `2026-12-01-kiyohara-10nen` |
 | 02/12/2026 | 西城秀樹が亡くなって8年、妻と3人の子どもの今 | Series kênh 3: gia đình Saijo Hideki 8 năm sau khi ông mất — đột quỵ 2003, chống gậy hát YOUNG MAN, con trai 14 tuổi khiêng quan tài, 2025 mặc đồ của cha hát Blue Sky Blue | #141 | `2026-12-02-saijo-hideki-8nen` |
+| 02/12/2026 | 中山美穂が亡くなって2年、妹と一人息子の今 | Series kênh 3: em gái Shinobu và con trai của Nakayama Miho 2 năm sau khi chị mất — con ở lại Paris năm 2014, Shinobu đưa chị về nhà và gọi cháu về sau 10 năm, cháu gọi dì "Bu-chan?" và nắm tay mẹ, dì gói onigiri cho cháu mang về, Obon 2026 nướng bánh táo của chị, cháu nhắn "ありがとう！" | #145 | `2026-12-02-nakayama-miho-2nen` |
 
 ## Lịch sử (22 video)
 
