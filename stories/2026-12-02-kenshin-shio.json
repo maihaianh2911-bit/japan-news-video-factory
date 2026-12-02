@@ -1,0 +1,212 @@
+{
+ "title": "「敵に塩を送る」謙信と信玄",
+ "date": "2026-12-02",
+ "stage": "find",
+ "issue": 147,
+ "style": "jidai",
+ "kicker": "戦国の物語",
+ "masthead": "敵に塩を送る",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "music:Gymnopédie Satie piano",
+  "wiki:上杉謙信",
+  "wiki:武田信玄",
+  "wiki:川中島の戦い",
+  "wiki:敵に塩を送る",
+  "wiki:あめ市",
+  "wiki:千国街道",
+  "wiki:武田勝頼",
+  "wiki:北条氏康",
+  "wiki:今川氏真",
+  "file:stories/media/library/takeda-shingen/shingen-kuniyoshi-kabuto-print.jpg",
+  "file:stories/media/library/takeda-shingen/kawanakajima-ichikiuchi-ukiyoe.jpg",
+  "file:stories/media/library/takeda-shingen/kawanakajima-statues-flag.jpg",
+  "file:stories/media/library/takeda-shingen/shingen-portrait-famous-jokeiin.jpg",
+  "file:stories/media/library/takeda-shingen/shingen-yoshitoshi-print.jpg",
+  "file:stories/media/library/takeda-shingen/shingen-yoshitoshi-print-2.jpg",
+  "file:stories/media/library/takeda-shingen/uesugi-kenshin-portrait.jpg",
+  "file:stories/media/library/takeda-shingen/kawanakajima-screen.jpg",
+  "web:川中島 八幡原史跡公園 信玄 謙信 一騎討ち 像 => a bronze statue of a samurai on horseback striking down at a seated samurai who blocks with a war fan",
+  "web:上杉謙信 浮世絵 歌川国芳 錦絵 => a colourful ukiyo-e of a samurai lord in armour with a white hood",
+  "web:上杉謙信 月岡芳年 錦絵 => a colourful woodblock print of a samurai lord with a white head cloth",
+  "web:信玄 謙信 一騎討ち 浮世絵 錦絵 => a colourful ukiyo-e of a mounted samurai striking a seated samurai who blocks with a fan",
+  "web:川中島合戦 浮世絵 三枚続 錦絵 => a large colourful ukiyo-e battle scene with many samurai and banners",
+  "web:今川氏真 肖像画 => a portrait painting of a Japanese feudal lord",
+  "web:北条氏康 肖像画 => a portrait painting of a Japanese samurai lord",
+  "web:塩止め 戦国 甲斐 塩 => sacks of salt piled up in an old Japanese storehouse",
+  "web:塩の道 千国街道 牛 塩 運ぶ 絵 => oxen carrying straw bags along an old mountain road",
+  "web:牛方 塩 浮世絵 牛 荷物 山道 => ukiyo-e of oxen carrying loads on a mountain road",
+  "web:松本 牛つなぎ石 => a stone with a small sign beside a street in a Japanese town",
+  "web:松本 あめ市 写真 => a crowded winter street festival with stalls in a Japanese town",
+  "web:松本 あめ市 福あめ だるま => colourful candy and good luck charms at a festival stall",
+  "web:松本 あめ市 塩市 のぼり => people and banners at a winter street market in Japan",
+  "web:越後 製塩 浜 塩田 浮世絵 => ukiyo-e of people making salt on a beach",
+  "web:浮世絵 農民 冬 貧しい 江戸 => ukiyo-e of poor peasants in winter",
+  "web:武田信玄 臨終 浮世絵 => ukiyo-e of a dying samurai lord lying in bed with his son beside him",
+  "web:武田勝頼 肖像画 => a portrait painting of a young Japanese samurai lord",
+  "web:上杉謙信 春日山城 浮世絵 錦絵 => ukiyo-e of a samurai lord seated in a castle hall",
+  "web:浮世絵 武将 食事 膳 箸 => ukiyo-e of a samurai eating at a small table with chopsticks",
+  "web:上杉謙信 毘 旗 毘沙門天 => a war banner with one large kanji character",
+  "web:春日山城跡 上杉謙信 銅像 => a bronze statue of a samurai lord with a head cloth on a hill",
+  "web:松本城 冬 雪 => a black Japanese castle in snow",
+  "jps:川中島",
+  "jps:上杉謙信",
+  "web:浮世絵 祭り 踊り 町人 江戸 => ukiyo-e of townspeople dancing at a festival",
+  "web:上杉謙信 浮世絵 馬上 白頭巾 => a colourful ukiyo-e of a samurai on horseback wearing a white hood"
+ ],
+ "scenes": [
+  {
+   "label": "フック",
+   "era": "戦国時代",
+   "headline": "「敵に塩を送る」\nその始まり",
+   "lines": [
+    {
+     "text": "「敵に塩を送る」という言葉は、上杉謙信が、宿敵・武田信玄の国に塩を届けた話から生まれたって、知っていましたか？",
+     "say": "「敵に塩を送る」という言葉は、うえすぎけんしんが、宿敵・たけだしんげんの国に塩を届けた話から生まれたって、知っていましたか？",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "裏切り",
+   "era": "甲斐",
+   "headline": "塩が\n止められる",
+   "lines": [
+    {
+     "text": "信玄が、同盟相手の今川を裏切ると、今川と北条は、海のない甲斐への塩を止めてしまいます。",
+     "say": "しんげんが、同盟相手の今川を裏切ると、今川と北条は、海のないかいへの塩を止めてしまいます。"
+    }
+   ]
+  },
+  {
+   "label": "塩不足",
+   "era": "甲斐・信濃",
+   "headline": "塩が尽き\n民が苦しむ",
+   "lines": [
+    {
+     "text": "塩が底をつき、甲斐と信濃の民は、苦しみ始めました。",
+     "say": "塩が底をつき、かいとしなののたみは、苦しみ始めました。"
+    }
+   ]
+  },
+  {
+   "label": "誘い",
+   "era": "越後",
+   "headline": "北条の誘い",
+   "lines": [
+    {
+     "text": "北条は、越後の謙信にも、塩を止めるよう誘います。",
+     "say": "北条は、えちごのけんしんにも、塩を止めるよう誘います。"
+    }
+   ]
+  },
+  {
+   "label": "謙信の言葉",
+   "era": "越後",
+   "headline": "戦は\n弓矢で決める",
+   "lines": [
+    {
+     "text": "謙信は言いました。「戦は弓矢で決めるもの。塩で民を苦しめることはしない」",
+     "say": "けんしんは言いました。「戦は弓矢で決めるもの。塩でたみを苦しめることはしない」"
+    }
+   ]
+  },
+  {
+   "label": "塩を売る",
+   "era": "越後",
+   "headline": "いつもの値段で\n甲斐へ",
+   "lines": [
+    {
+     "text": "そして越後の塩を、いつもの値段で、甲斐へ売らせました。",
+     "say": "そしてえちごの塩を、いつもの値段で、かいへ売らせました。"
+    }
+   ]
+  },
+  {
+   "label": "松本へ",
+   "era": "正月11日",
+   "headline": "塩を積んだ\n牛の列",
+   "lines": [
+    {
+     "text": "塩を積んだ牛の列が、松本に着いたのは、正月11日でした。",
+     "say": "塩を積んだ牛の列が、松本に着いたのは、しょうがつ11日でした。"
+    }
+   ]
+  },
+  {
+   "label": "病",
+   "era": "1573年",
+   "headline": "信玄\n病に倒れる",
+   "lines": [
+    {
+     "text": "やがて、信玄は、病に倒れます。",
+     "say": "やがて、しんげんは、病に倒れます。"
+    }
+   ]
+  },
+  {
+   "label": "遺言",
+   "era": "1573年",
+   "headline": "謙信を\n頼れ",
+   "lines": [
+    {
+     "text": "死の床で、信玄は息子の勝頼に言い残しました。「わしが死んだら、謙信を頼れ。あの男は、頼めば決して見捨てない」",
+     "say": "死の床で、しんげんは息子のかつよりに言い残しました。「わしが死んだら、けんしんを頼れ。あの男は、頼めば決して見捨てない」"
+    }
+   ]
+  },
+  {
+   "label": "涙",
+   "era": "越後",
+   "headline": "箸を落とし\n涙を流す",
+   "lines": [
+    {
+     "text": "信玄の死を知らされたとき、謙信は、箸を落とし、涙を流しました。「惜しい人を亡くした」",
+     "say": "しんげんの死を知らされたとき、けんしんは、箸を落とし、涙を流しました。「惜しい人を亡くした」"
+    },
+    {
+     "text": "城下の歌や踊りを、三日の間、止めさせました。",
+     "say": "じょうかの歌や踊りを、三日の間、止めさせました。"
+    }
+   ]
+  },
+  {
+   "label": "攻めず",
+   "era": "越後",
+   "headline": "甲斐を\n攻めない",
+   "lines": [
+    {
+     "text": "今こそ甲斐を攻めよという声にも、謙信は、首を振りました。",
+     "say": "今こそかいを攻めよという声にも、けんしんは、首を振りました。"
+    }
+   ]
+  },
+  {
+   "label": "今の松本",
+   "era": "今",
+   "headline": "松本の\n「あめ市」",
+   "lines": [
+    {
+     "text": "あの塩が届いた松本では、四百五十年あまりたった今も、正月になると市が立ちます。",
+     "say": "あの塩が届いた松本では、四百五十年あまりたった今も、しょうがつになるといちがたちます。"
+    },
+    {
+     "text": "その名は「あめ市」。始まりは、「塩市」でした。",
+     "say": "その名は「あめいち」。始まりは、「しおいち」でした。"
+    }
+   ]
+  }
+ ]
+}
