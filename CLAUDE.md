@@ -160,7 +160,7 @@ royal family), 10 (sports news), 11 (society news) and 12 (health) are made in `
 | 8 | Japan's mysteries, top 3 | block 10 | `nazo` | `[8. Bí ẩn Nhật Bản top 3]` | **the AI pictures**, made from Claude's prompts |
 | 9 | Goods rankings (đồ dùng) | block 9 | `kami` | `[9. Đồ dùng]` | **a model video for every video** |
 | 13 | Crimes that shook Japan | block 11 | `jiken` | `[13. Vụ án chấn động]` | nothing (Claude proposes the case) |
-| 14 | Japanese ghost stories | block 12 | `band` to start from | `[14. Truyện kinh dị]` | **the source video of every video** |
+| 14 | Psychology explainers (ghost stories until 1/12/2026) | block 12 | not settled | `[14. Truyện kinh dị]` (until the owner renames it) | not settled (the model: the re-cuts of 心理学チャンネル「深淵回廊」) |
 
 - **Every video has one issue, opened with `tools/video_issue.py`, its title starting with the exact name of its
   channel** (owner, 30/11/2026, looking at GitHub's "Created by me" list: "Làm cách nào để tất cả video mai làm đều đc đẩy
@@ -204,7 +204,7 @@ royal family), 10 (sports news), 11 (society news) and 12 (health) are made in `
   (trial #118) on GitHub; `kami` (the rank, the yellow name box, clips) and `nazo` (the hook, a chapter card, keywords,
   a figure) as whole short videos with the voice in a session. `DA-LAM.md` has an empty table ready for the three new
   channels.
-- **A line heard in the source's own sound** (block 12): `{"text": "<the words>", "sound": "stories/media/<story>/<clip>.mp4"}`
+- **A line heard in the source's own sound** (made for the ghost-story videos of channel 14, 30/11/2026): `{"text": "<the words>", "sound": "stories/media/<story>/<clip>.mp4"}`
   in `lines` — the voice step puts the clip's sound there instead of the voice (`news/voice.py`, `source_sound`).
 
 The section below is the plan as it stood on 29/11/2026 with the changes of 30/11 written into it: a record of how
@@ -365,7 +365,7 @@ deleted (common rule 18).
 | 9. Goods rankings (đồ dùng) | `[9. Đồ dùng]` | none on screen (`kami`) | 1.25, 0.05, 0.15 | a light, cheerful piece, 0.7 |
 | 10. Japan's mysteries, top 3 | `[8. Bí ẩn Nhật Bản top 3]` | none on screen (`nazo`) | 1.25, 0.05, 0.15 | a dark, quiet piece, 0.7 |
 | 11. Crimes that shook Japan | `[13. Vụ án chấn động]` | the bar 日本を震撼させた事件 (`jiken`) | 1.25, 0.05, 0.15 | a dark, quiet piano, 0.7 |
-| 12. Ghost stories | `[14. Truyện kinh dị]` | `日本の怪談` to start from | 1.25, 0.05, 0.15 | a dark, quiet piece, 0.7, lowered under the clips |
+| 12. Psychology explainers (channel 14; ghost stories until 1/12/2026) | `[14. Truyện kinh dị]` | not settled | 1.25, 0.05, 0.15 | not settled |
 | 8. Films and stories | not settled | not settled | not settled | not settled |
 
 - The speed 1.25 is one speed for every kind since 26/11/2026 (the history videos read at 1.08–1.15 before); `ts`
@@ -1228,81 +1228,18 @@ small black-and-white prints on a dark desk. Their cases may be told again here.
 - **Next cases proposed** (not chosen by the owner): 地下鉄サリン事件, 市橋達也 (two years and seven months on the run),
   福田和子 (caught 21 days before the time limit), 大久保清, 座間9人殺害事件 (executed 2025).
 
-### 12. Japanese ghost stories (kinh dị, 怪談・都市伝説) — CHANNEL 14
-A channel of its own since 30/11/2026, on the second of the two accounts that were the 3D channels. The owner sent a
-13-minute Japanese short film of the internet ghost story 八尺様 (a girl, Yuko, at her grandparents' village; the
-tall woman who laughs 「ぽぽぽ」; the room with charms; the voice at the door at night; the flight by car; a last jump
-scare) and asked "video dạng này m dựng lại ( sử dụng 1 ít video của họ ) thành của mình đc k", then "lấy giọng của họ
-luôn đc ko", "đoạn hook chọn đoạn rợn ng của họ đc k, dưới 5s nhé, nếu trên 5s mới hết ý thì dùng tăng tốc", and of the
-trial script below: "ổn, đẩy cách edit video và kịch bản lên kênh 14, cả việc tao sẽ gửi video cho kênh 14 nữa".
-- **Must — the way of working: the owner sends the source video of every video** (a film, a drama, another channel's
-  ghost-story video; a file in the chat or a link). Claude writes down its words (`tools/listen.py`, windows 20/15
-  then 3/1 round the lines wanted; a window of silence or music comes back as 「ご視聴ありがとうございました」: ignore
-  it), lays out its shots (`ffmpeg … fps=1/20 … tile`, then 1 fps round the scenes wanted), finds its creepiest moment
-  and its strongest lines, and asks for the film's title and maker when the file carries none (for the credits).
-- **Must — the script, our own words** (rule change 1 of 19/11/2026: the source is retold, never read out):
-  1. **The hook is the source's creepiest moment with its own sound, under 5 seconds** (owner); when the idea needs
-     more, the clip is sped up to fit (picture and sound together). In 八尺様: the woman's face rising grinning out of
-     the dark with her laugh 「あはは」, the film's last shot.
-  2. Then the narrator (青山龍星) names the thing in one plain sentence (「身長は八尺、およそ2メートル40センチ。帽子を
-     かぶり、「ぽぽぽ」と笑う女。それが、八尺様です。」), says where the story comes from, and tells it in order.
-  3. **Four or five short lines of the source's own dialogue are set into the telling** where they carry the fear (a
-     warning, a rule, the false voice at the door, the cry in the flight), each 1.5–5 s, sped up if longer.
-  4. A legend is told as a legend: where it was first told (a 2ch thread, a village tale) is said in the narration
-     once, and the caption says in a ※ note that it is a story, not a true event, and names the source film. No
-     invented "true story" claims; no real person or real place blamed.
-  5. The end leaves the fear open (「この話を書き込んだ人が、そのあとどうなったのかは、誰も知りません。」).
-  6. 61–65 s in all, the clips included: the narration measured with `tools/readings.py`, the clips by their cut
-     lengths.
-- **Must — the pictures**: the source's clips (a few, short: the more of another channel's footage, the more TikTok
-  and YouTube count it as reused content, and the film's sound is easily recognised: the owner knows) and pictures of
-  our own search for the rest (a village, a hedge, a jizo at a crossroads, a lit window at night, the old forum page
-  redrawn); dark, no gore.
-- **The engine part, written on 30/11/2026 and tried on the trial `2026-11-30-thu-kaidan-hasshaku`** (issue #118,
-  20.8 s: the hook with its laugh, the narrator, the grandfather's line in his own voice): a line of `lines` written
-  `{"text": "<the words, as its caption>", "sound": "stories/media/<story>/<clip>.mp4"}` is heard in the clip's own
-  sound instead of the voice (`news/voice.py`, `source_sound`: the sound is brought to the voice's loudness; the line
-  lasts as long as the clip; `tools/readings.py` counts it by that length). Give such a line a scene of its own whose
-  one picture is the same clip (`file:` search, `"move": "hold"`): the clip starts with the scene, so picture and
-  sound run together. The clips are cut in the session from the owner's file with their sound
-  (`ffmpeg -ss <start> -t <length> -i <film> -vf scale=-2:720 -c:v libx264 -crf 20 -c:a aac`, kept under
-  `stories/media/<story>/`) and pushed with the story; a shot used only as a picture is cut without sound (`-an`).
-  **Not written yet**: speeding a clip up (cut it shorter for now, or speed it with ffmpeg when cutting: `setpts`
-  and `atempo` together) and lowering the music under a clip (the music is quiet under everything as it is).
-  The preview warns that the first picture is small and soft (a film frame of 1276×720): accepted for this kind.
-- **To start from (not settled)**: the `band` frame (the film's horizontal shots shown whole in the band over their own
-  blurred copy), `"masthead"` the name of the story (八尺様), `"kicker": "日本の怪談"`; pace 1.25 / 0.05 / 0.15,
-  `"voice": 2.4`, a dark quiet piece at 0.7 (lowered under the clips). The issue: `python tools/video_issue.py 14 …`
-  (title `[14. Truyện kinh dị] <Japanese title> — <Vietnamese idea>`; `jnews-busy` while working, `jnews-done` after); its table in
-  `DA-LAM.md` "Truyện kinh dị", made with the first video.
-- **The model** (approved on 30/11/2026: "ổn"; only its first 20 seconds are built, the trial #118; the film file stays
-  in the owner's hands: send it again in the channel's chat). The clips of the 八尺様 film (850×480, 13 min 25 s), times in the film:
-  hook about 13:17–13:22 (a breath 「ん」 in the dark, then the grinning face and the laugh 「あはは」); grandpa 5:33–5:39 「お前は八尺様に見入られちまったみたいだで」 (the
-  rest, 「連れていかれちまう、あの世へ」, follows to about 5:42: speed up to keep it); the priest from 6:21
-  「いいか、明日日が昇るまでこの部屋から一歩も出ちゃなんねえぞ」; the false voice 9:41–9:43 「大丈夫かえ？」; the car
-  11:06–11:10 「村出るぞ！八尺様はついてこれねえ！」. Narration 46.8 s by `tools/readings.py` (`say`: 八尺 はっしゃく,
-  八尺様 はっしゃくさま), the clips about 17 s:
-  [clip: the grin] 身長は八尺、およそ2メートル40センチ。帽子をかぶり、「ぽぽぽ」と笑う女。それが、八尺様です。2008年、
-  ネットの掲示板に、ひとつの怪談が書き込まれました。田舎の祖父母の家を訪ねた若者が、背の高い生け垣の上を、白い帽子が
-  動いていくのを見ます。聞こえてきたのは、「ぽぽぽ」という声でした。その話を聞いた祖父の顔が、こわばります。
-  [clip: grandpa] 八尺様に魅入られた者は、数日のうちに、とり殺されるといいます。その夜、若者は、お札を貼った部屋に、
-  朝までこもることになりました。[clip: the priest] 真夜中、戸の向こうから、聞き慣れた家族の声がします。[clip: 「大丈夫
-  かえ？」] けれど、それは家族ではありませんでした。家族は若者を車に乗せ、村の外へ急ぎます。[clip: the car] 八尺様は、
-  村の四方の境に立つ地蔵に封じられ、村の外へは出られないのです。この話を書き込んだ人が、そのあとどうなったのかは、
-  誰も知りません。
-  (The story: 2ch オカルト板, 「死ぬ程洒落にならない怖い話を集めてみない？196」, 26/8/2008, as the press and
-  Nicopedia retell it; its ending with a broken jizo, told in some retellings, was not found and is left out.)
-- **The first video, `2026-12-01-hasshaku`** (issue #129; the owner sent the film again on 1/12/2026 and said "có,
-  dựng đi"): the approved script word for word, the hook and four lines in the film's own sound, cut from the film
-  with `ffmpeg` (`setpts`/`atempo` to speed one up): grandpa 5:33.15–5:39.1 at 1.2× (「…あの世へ」 does not follow
-  it in the film), 「いいか、明日日が昇るまで…」 6:22.3–6:27.9 at 1.2× (said by the grandfather, not a priest),
-  「大丈夫かえ？」 9:42.2–9:44.6, the car 11:07.0–11:11.0 at 1.1×; the two night clips brightened (`eq=gamma=1.45`).
-  Measured at 70.6 s with the clips; asked whether to cut two sentences, the owner answered "Trên 65s cg đc, k sao"
-  (for this video). **The film's title and maker are still unknown**: its title card shows only 「八尺様」, and the full
-  title is in the name of the owner's file (it reached the chat as underscores and the number 136); the caption says
-  「八尺様を題材にした短編映画」 until the owner gives it. Pictures: 10 of the film (9 clips, 1 still), 12 of the search (AI pictures of the
-  woman with the hat, ぱくたそ stock photos of the dark room, the shoji and the shadow, roadside jizo), kept in the
-  library (`hasshaku`, `kaidan`, `inaka`, `jizo`).
+### 12. Psychology explainers (until 1/12/2026: ghost stories) — CHANNEL 14
+**The ghost-story rules are dropped** (owner, 2/12/2026, sending three full-length re-cuts of the TikTok account of
+心理学チャンネル「深淵回廊」 — 「IQ70とIQ160は見えている世界が違う」, 「本当に頭が良い人は何を考えているのか」,
+「言語化が上手い人の脳内の仕組み」: "phân tích kịch bản/cách làm hình ảnh/âm thanh của 3 video này, kênh này sẽ
+chuyển qua làm dạng này (xoá các luật cũ của riêng kênh kinh dị này)"). The channel now makes videos of that kind.
+Its new rules are written here only after the owner approves a trial script ("How the rules of a kind are changed"):
+until then the common rules alone hold (common rule 4), and nothing of the ghost-story block is borrowed.
+- What stays of the ghost-story time: its one video, `2026-12-01-hasshaku` (#129), in `DA-LAM.md`; its pictures in the
+  library (`hasshaku`, `kaidan`, `inaka`, `jizo`); the engine part, a line heard in the source's own sound (the bullet
+  in "The 14 channels after 30/11/2026").
+- The issue title stays `[14. Truyện kinh dị]` (the name in `tools/video_issue.py` and `docs/KENH-NHAT.md`) until the
+  owner gives the channel its new name.
 
 ### 8. Films and stories — no video made yet — NOT A CHANNEL
 - **The chat of this kind** (owner, 26/11/2026: "Ở chat này mình sẽ chỉ làm riêng nội dung về phim hoặc là chuyện.
