@@ -16,7 +16,7 @@
   "enhance": true
  },
  "voice": 2.4,
- "stage": "find",
+ "stage": "render",
  "issue": 140,
  "searches": [
   "wiki:高倉健",
@@ -69,13 +69,15 @@
      "move": "push-in"
     },
     {
-     "pick": "18-6",
-     "fit": "contain",
-     "depth": false,
+     "pick": "22-5",
+     "focus": [
+      0.64,
+      0.28
+     ],
      "move": "push-in"
     }
    ],
-   "why": "Mở bằng chân dung đen trắng nổi tiếng của ông, rồi bìa cuốn sách khi nói 'người ấy là mẹ'."
+   "why": "Mở bằng chân dung đen trắng nổi tiếng của ông, rồi gương mặt ông lúc về già khi nói 'người ấy là mẹ'."
   },
   {
    "label": "炭鉱町から",
@@ -163,22 +165,21 @@
    ],
    "photo": [
     {
-     "pick": "14-3",
-     "focus": [
-      0.72,
-      0.26
-     ],
-     "depth": false,
-     "move": "close-up"
-    },
-    {
      "pick": "16-8",
      "fit": "contain",
+     "move": "push-in"
+    },
+    {
+     "pick": "15-3",
+     "focus": [
+      0.46,
+      0.32
+     ],
      "move": "push-in"
     }
    ],
    "cut": "dip",
-   "why": "Phim 'A-un' lúc mẹ mất, rồi gương mặt ông những năm ấy khi nói về nỗi buồn."
+   "why": "Ông những năm cuối thập niên 1980 khi mẹ mất, rồi gương mặt lặng lẽ khi nói về nỗi buồn."
   },
   {
    "label": "骨箱",
@@ -198,16 +199,13 @@
      "move": "push-in"
     },
     {
-     "pick": "15-3",
-     "focus": [
-      0.46,
-      0.32
-     ],
+     "pick": "16-7",
+     "fit": "contain",
      "move": "push-in"
     }
    ],
    "cut": "fade",
-   "why": "Hộp tro cốt, rồi gương mặt ông lặng lẽ khi đọc lời ông viết."
+   "why": "Hộp tro cốt, rồi chân dung đen trắng của ông khi đọc lời ông viết."
   },
   {
    "label": "本の最後",

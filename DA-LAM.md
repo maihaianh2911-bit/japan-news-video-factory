@@ -135,7 +135,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | --- | --- | --- | --- | --- |
 | 21/11/2026 | 人より人形が多い村 徳島・名頃 | Làng Nagoro: 20 người sống giữa hơn 300 con búp bê | #50 | `2026-11-21-nagoro-kakashi` |
 
-## Tiểu sử (ts) — kênh 4, Người nổi tiếng B (1 video)
+## Tiểu sử (ts) — kênh 4, Người nổi tiếng B (2 video)
 
 Chỉ người nổi tiếng, không làm hoàng gia (chủ kênh, 01/12/2026). Video Thiên hoàng Naruhito (#66, 24/11/2026) làm trước
 khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
@@ -143,6 +143,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 01/12/2026 | 顔を食べさせるヒーローを描き続けた、やなせたかし | Yanase Takashi: từ cái đói thời chiến và người em tử trận đến Anpanman cho người đói ăn chính khuôn mặt mình | #131 | `2026-12-01-yanase-anpanman` |
+| 02/12/2026 | あなたに褒められたくて 高倉健と母 | Takakura Ken cả đời đóng phim chỉ để được mẹ khen, mẹ chưa từng khen; không kịp đưa tang, cắn xương mẹ; cuối sách gọi mẹ | #140 | `2026-12-02-takakura-haha` |
 
 ## Doanh nhân, chính trị gia (6 video; một kênh với các video tập đoàn từ 30/11/2026)
 

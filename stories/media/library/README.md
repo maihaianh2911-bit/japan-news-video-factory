@@ -23,6 +23,8 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [bhumibol](bhumibol/README.md) | 1 |
 | [boj](boj/README.md) | 2 |
 | [buddhist](buddhist/README.md) | 2 |
+| [butsudan](butsudan/README.md) | 1 |
+| [chikuho-tanko](chikuho-tanko/README.md) | 1 |
 | [dagashiya](dagashiya/README.md) | 1 |
 | [daigo](daigo/README.md) | 2 |
 | [daigo-kitagawa](daigo-kitagawa/README.md) | 3 |
@@ -153,6 +155,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [stock-market](stock-market/README.md) | 2 |
 | [supermarket](supermarket/README.md) | 3 |
 | [tabehoudai-chains](tabehoudai-chains/README.md) | 1 |
+| [takakura-ken](takakura-ken/README.md) | 16 |
 | [takamatsu-1582](takamatsu-1582/README.md) | 11 |
 | [takeda-katsuyori](takeda-katsuyori/README.md) | 8 |
 | [takeda-shingen](takeda-shingen/README.md) | 29 |
