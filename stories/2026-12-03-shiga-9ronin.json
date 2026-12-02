@@ -1,0 +1,144 @@
+{
+ "title": "医学部9浪 母親殺害事件 「モンスターを倒した」",
+ "date": "2026-12-03",
+ "stage": "find",
+ "issue": 151,
+ "style": "jiken",
+ "kicker": "日本を震撼させた事件",
+ "masthead": "医学部9浪 母親殺害事件",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "web:滋賀 守山 母親殺害 9浪 娘 => a portrait photo of a young Japanese woman",
+  "web:桐生のぞみ 被告 => a portrait photo of a young Japanese woman",
+  "web:守山市 母親 遺体 2018 自宅 捜査 => a Japanese house with police officers",
+  "web:野洲川 河川敷 遺体 2018 守山 => a riverbank in Japan with police officers",
+  "wiki:滋賀医科大学",
+  "wiki:大阪高等裁判所",
+  "web:大津地裁 9浪 母親殺害 判決 => a court building in Japan",
+  "web:通信教育 教材 机 => a desk covered with study workbooks",
+  "web:医学部 合格発表 掲示板 => a university entrance exam results board",
+  "web:浪人 勉強 夜 机 => a desk lamp at night over open books, no person",
+  "web:スマホ 取り上げ 手 => a hand taking a smartphone away",
+  "web:鉄パイプ 床 暗い => a metal pipe lying on a dark floor",
+  "web:病院 廊下 看護師 後ろ姿 => a hospital corridor with a nurse seen from behind",
+  "web:スマホ 画面 割れ => a smartphone with a shattered screen",
+  "web:夜 庭 住宅 暗い => a dark garden of a Japanese house at night",
+  "web:夜 部屋 暗い 窓 一人 => a dark room at night with a window",
+  "web:スマホ 暗闇 画面 光 => a smartphone screen glowing in a dark room",
+  "web:刑務所 廊下 女子 => a prison corridor",
+  "music:Chopin Prelude E minor piano"
+ ],
+ "scenes": [
+  {
+   "label": "フック",
+   "era": "2018年 滋賀県",
+   "headline": "教育熱心な母と\n応えようとした娘",
+   "lines": [
+    {
+     "text": "2018年、滋賀県。教育熱心な母と、その期待に応えようとした娘のあいだで、事件は起きました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "娘",
+   "era": "滋賀県守山市",
+   "headline": "娘の名前は\n桐生のぞみ",
+   "lines": [
+    {
+     "text": "娘の名前は、桐生のぞみ。",
+     "say": "娘の名前は、きりゅうのぞみ。"
+    },
+    "母は、一人娘を医者にすると決め、通信教育の教材ばかりを与えます。"
+   ]
+  },
+  {
+   "label": "不合格",
+   "era": "大学受験",
+   "headline": "医学部\n不合格",
+   "lines": [
+    "ところが娘は、国立大学の医学部に落ちます。",
+    "母は、親戚に「医学部に合格した」とうそをつき、娘にも話を合わせるよう命じました。"
+   ]
+  },
+  {
+   "label": "浪人",
+   "era": "9年間",
+   "headline": "9年間の\n浪人生活",
+   "lines": [
+    "そこから、9年間の浪人生活が始まります。",
+    "母は娘の携帯を取り上げ、一日の時間を、すべて管理しました。"
+   ]
+  },
+  {
+   "label": "暴力",
+   "era": "浪人生活",
+   "headline": "成績が足りないと\n鉄パイプで",
+   "lines": [
+    "成績が足りないと、鉄パイプで殴ることもありました。"
+   ]
+  },
+  {
+   "label": "内定",
+   "era": "2017年",
+   "headline": "看護師の内定\n断らせた母",
+   "lines": [
+    "看護学科に入った娘は、病院から看護師の内定をもらいます。",
+    "それでも母は内定を断らせ、助産師になれと迫りました。"
+   ]
+  },
+  {
+   "label": "土下座",
+   "era": "2017年12月",
+   "headline": "庭で土下座\nスマホを破壊",
+   "lines": [
+    "隠していたスマホが見つかると、母は娘を庭で土下座させ、スマホを叩き壊しました。"
+   ]
+  },
+  {
+   "label": "夜通し",
+   "era": "2018年1月",
+   "headline": "「看護師に\nなりたい」",
+   "lines": [
+    "看護師になりたいと打ち明けた娘を、母は夜通し責め続けます。"
+   ]
+  },
+  {
+   "label": "犯行",
+   "era": "2018年1月20日",
+   "headline": "「モンスターを\n倒した」",
+   "lines": [
+    "その深夜、娘は眠った母の命を奪い、SNSにこう書き込みました。",
+    "「モンスターを倒した。これで一安心だ」"
+   ]
+  },
+  {
+   "label": "判決",
+   "era": "大阪高裁",
+   "headline": "控訴審で\n懲役10年",
+   "lines": [
+    "殺害を認めた娘に言い渡されたのは、懲役10年。"
+   ]
+  },
+  {
+   "label": "いま",
+   "era": "いま",
+   "headline": "「今のほうが\n楽です」",
+   "lines": [
+    "娘はいま、こう話しています。「母と暮らしていた浪人生活より、今のほうが、気持ちとしては楽です」"
+   ]
+  }
+ ]
+}
