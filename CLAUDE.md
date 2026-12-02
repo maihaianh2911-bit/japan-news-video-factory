@@ -1243,26 +1243,46 @@ small black-and-white prints on a dark desk. Their cases may be told again here.
 - **Must — the subject**: murders that shook Japan, from the years that have press photographs, told as a series of
   killers: **a killer who was caught, tried and judged**, an adult (少年法: a killer under 20 is never named or shown).
   An unsolved case is not this channel's (it has no face for the killer).
-- **Must — the script** (the owner's steps; the two trial scripts below were approved: "ổn"):
-  1. **The hook, the owner's own** (of 秋葉原: "chốt hook này"): the year, the killer's name, the act with its
-     numbers, the dead and the injured, then **the reason, told as chilling** (「そして、その理由はぞっとするもの
-     でした。掲示板で自分になりすました人たちに、仕返しをするためだけだったのです。」). For a case every Japanese
-     viewer remembers, the hook is the most chilling moment or a detail they do not know, never the news of the day
-     again (Claude's first hook for 秋葉原 retold the 2008 news and would be swiped by second 5–8).
-  2. **Only what belongs to the crime**: the act, the minutes, the weapon, the words the killer wrote or said, the
-     arrest, the trial, the sentence, what changed after. No profile of the killer (owner, of 「静岡の工場で働く
-     25歳の派遣社員」: "đừng viết những chi tiết k liên quan kiểu này").
-  3. **Told in order after the hook**, never saying again what the hook said; the end is the sentence (and the
-     execution), or the last turn of the trial.
-  4. **A line the owner writes is kept as written**: only a wrong year, name or figure is corrected, and said so (owner,
+- **What the Japanese crime channels that draw views do** (Claude's look of 2/12/2026, told to the owner): the 29
+  biggest 事件解説 channels are long videos (10–20 min) in a synthetic voice, and nearly all tell **Japanese cases**;
+  of the channels whose videos could be read, the most viewed titles are a killing inside a family with one strange,
+  concrete detail in the title, yakuza shootings and executions, gruesome acts named plainly, compilations
+  (総集編) and one famous case told in several parts. The one channel of foreign cases that does well tells Korean
+  cases only. Shorts numbers could not be read (YouTube and yutura refused the session).
+- **Must — the script, written like the owner's model video** (owner, 3/12/2026, of 怖い事件's most viewed video,
+  「桐生のぞみ 9浪の末、母に復讐…『モンスターを倒した、これで安心だ』【滋賀県母親事件】」, 9 min 27 s, 6.04M views:
+  "đổi luật, học theo nó"; of the trial script below: "ok dựng"). These win over the rules of 30/11/2026, whose hook
+  (the year, the killer's name, the act with its numbers, then the chilling reason: the 秋葉原 model below) and
+  "only what belongs to the crime, no profile of the killer" are replaced:
+  1. **The subject**: as before, a killer caught, tried and judged, an adult; **first the cases with a long pressure
+     behind them**, above all inside a family (a parent and a child, a couple), with a reason a viewer can feel.
+  2. **The hook says the year, the place and who stood against whom, plainly** (「2018年、滋賀県。教育熱心な母と、
+     その期待に応えようとした娘のあいだで、事件は起きました。」): the relationship, not yet the act. The shock is carried
+     by the title on screen (`"masthead"`, 「医学部9浪 母親殺害事件」) and by the caption's first line. The killer's
+     name comes in the second sentence.
+  3. **The body is the killer's life told as the road to the crime, in the order it happened**, from where the
+     pressure began: every step heavier than the one before, every step a concrete act (a lie to the relatives, the
+     phone taken away, an iron pipe, kneeling in the garden). A detail of the life that does not push towards the
+     crime is still left out (owner, 30/11/2026, of 「静岡の工場で働く25歳の派遣社員」: "đừng viết những chi tiết k liên
+     quan kiểu này").
+  4. **The peak**: the last push (a real line or act), the night of the crime, and **the killer's own words** (the
+     post, the statement), quoted.
+  5. **After the crime**: the verdict and the turn (a confession, what the killer says now). The end is the killer's
+     words now, or one short line of the narrator's lesson, as the model ends.
+  6. **A line the owner writes is kept as written**: only a wrong year, name or figure is corrected, and said so (owner,
      when Claude softened his 「trả đũa」 into the court's word 抗議: "sao m lại thay đổi rồi, m thấy câu của m hay hơn à").
-  5. **True and fair**: what the police, the courts and the press made public; a verdict as the court gave it; a
-     suspect not yet judged is not named; no rumour that accuses a named person (名誉毀損). The victims are never named
-     and their faces never shown; no blood, no bodies. What rests on one report goes in a ※ note of the caption.
-  6. 61–65 s, measured with `tools/readings.py`.
+  7. **True and fair**: what the police, the courts, the press and the books on the case made public; a verdict as the
+     court gave it; a suspect not yet judged is not named; no rumour that accuses a named person (名誉毀損). The victims
+     are never shown; no blood, no bodies, no word of how a body was cut. The narration has no hedging words (the model
+     says 「〜そうです」「〜といいます」; common rule 10): what rests on one report or a book goes in a ※ note.
+  8. 61–65 s, measured with `tools/readings.py` (the model runs 9 min 27 s; the owner has not asked for long videos).
 - **Must — the pictures** (owner: "hình ảnh sẽ dùng hình thật của hung thủ, hiện trường, công an v..v"): real
   photographs of the killer (the press photographs of the arrest, the trial), the scene, the police, the firefighters,
-  the court; never a victim's face.
+  the court; never a victim's face. **The life before the crime** (3/12/2026, after the model, which shows stock
+  footage of unnamed actors and one real photograph of the killer) is shown by pictures **with no face in them**
+  (hands, backs, things: a desk of workbooks, a phone, a garden at night, a hospital corridor), dark and cool like the
+  model; a ※ note of the caption says they are イメージ. The words that carry each step stand big on the picture as
+  the scene's headline (the model's 二人暮らし, 不合格, 尽く落ちる).
 - **Must — the hook picture is the killer on the scene** (owner, of the first trial, which opened on the burning
   studio alone: "hình hook có thể dùng hình hung thủ ko, hoặc là tách nền hung thủ ra rồi cho lên cùng với hiện
   trường"): the killer cut out of a press photograph (rembg, model `isnet-general-use`; keep the largest part of the
@@ -1270,14 +1290,34 @@ small black-and-white prints on a dark desk. Their cases may be told again here.
   soft shadow round him; kept as `stories/media/<story>/hook-<name>.jpg` with its `.credit.txt` (both sources), asked
   for by a `file:` search (one more push at stage `find` before the render), picked with `"depth": false`. Common
   rule 15 ("not a collage") does not hold for this hook. The first trial's composite:
-  `stories/media/2026-11-30-thu-jiken-kyoani/hook-aoba-studio.jpg`.
+  `stories/media/2026-11-30-thu-jiken-kyoani/hook-aoba-studio.jpg`. **The killer is cut out from the head to the chest,
+  never a head alone** (owner, 2/12/2026, of the first 座間 hook, where the shoulders faded into the scene: "ảnh nền chưa
+  ổn lắm, nta k xem, m tách nền kiểu gì mà giữ lại mỗi cái đầu thôi v"): the person large on one side, made sharper
+  (`news/enhance.py`, `four_times`), the scene darkened and cooled, its foot dark, so that the body goes into the
+  shadow where the hook line is printed (`stories/media/2026-12-02-zama-shiraishi/hook-shiraishi-tape.jpg`). The hook
+  stays the killer on the scene under the rules of 3/12/2026 too (common rule 15: the first picture shows the main
+  person's face).
 - **The frame: `"style": "jiken"`** (`news/render.py`; owner, of the trial #117: "kênh 13 khá ổn"; before: "mình sẽ có cái tiêu đề trên đầu video: những vụ án
   chấn động nước nhật, ở dưới sẽ ghi tên vụ"): the `jidai` frame with a taller title bar of two rows, the series
   `"kicker": "日本を震撼させた事件"` in white on a red band and the case (`"masthead"`, 「京アニ放火殺人事件」) in big
   yellow type under it; pace 1.25 / 0.05 / 0.15, `"voice": 2.4`, a dark quiet piano at 0.7.
 - The issue: `python tools/video_issue.py 13 …` (title `[13. Vụ án chấn động] <Japanese title> — <Vietnamese
   idea>`; `jnews-busy` while working, `jnews-done` after); its table in `DA-LAM.md` "Vụ án chấn động", made with the first video.
-- **The models** (approved on 30/11/2026: "ổn", "ok ổn"; not built yet but for the 10-second trial #117; their facts
+- **The model of 3/12/2026** (the trial script, 64.0 s at 1.25, 16 sentences; `say`: 桐生 きりゅう; for the ※ notes:
+  the lie to the relatives, the correspondence courses and her words now come from the model video and 齊藤彩
+  『母という呪縛 娘という牢獄』; the iron pipe, the phone smashed and the kneeling in the garden, the post and the 10 years
+  on appeal from 現代ビジネス and 文春オンライン; the bath together and the mother's 「あんたが我を通すから…」 of the model
+  were not found in the press and were left out):
+  2018年、滋賀県。教育熱心な母と、その期待に応えようとした娘のあいだで、事件は起きました。娘の名前は、桐生のぞみ。母は、
+  一人娘を医者にすると決め、通信教育の教材ばかりを買い与えます。ところが娘は、国立大学の医学部に落ちてしまいます。すると
+  母は、親戚に「医学部に合格した」とうそをつき、娘にも話を合わせるよう命じました。そこから、9年間の浪人生活が始まります。
+  母は娘の携帯電話を取り上げ、一日の時間を、すべて管理しました。成績が足りないと、鉄パイプで殴ることもありました。やがて
+  看護学科に入った娘は、病院から看護師の内定をもらいます。それでも母は内定を断らせ、助産師になれと迫りました。隠していた
+  スマホが見つかると、母は娘を庭で土下座させ、スマホを叩き壊しました。看護師になりたいと打ち明けた娘を、母は夜通し責め
+  続けます。その深夜、娘は眠った母の命を奪い、SNSにこう書き込みました。「モンスターを倒した。これで一安心だ」。控訴審で
+  殺害を認めた娘に言い渡されたのは、懲役10年。娘はいま、こう話しています。「母と暮らしていた浪人生活より、今のほうが、
+  気持ちとしては楽です」
+- **The models of 30/11/2026** (written under the replaced rules; approved then: "ổn", "ok ổn"; not built yet but for the 10-second trial #117; their facts
   were checked through press search results, read again before the build; `say` for the names: かとうともひろ,
   あおばしんじ, 京アニ きょうアニ):
   - **秋葉原通り魔事件** (63.3 s at 1.25, 13 sentences; the first three are the owner's hook):
@@ -1302,7 +1342,8 @@ small black-and-white prints on a dark desk. Their cases may be told again here.
     (※ notes: the 40 litres are the police's account in the press; 「戦後最多」 is the press's word; the defence asked
     for the withdrawal of the appeal to be void, and the Osaka High Court held it valid in March 2026.)
 - **Next cases proposed** (not chosen by the owner): 地下鉄サリン事件, 市橋達也 (two years and seven months on the run),
-  福田和子 (caught 21 days before the time limit), 大久保清, 座間9人殺害事件 (executed 2025).
+  福田和子 (caught 21 days before the time limit), 大久保清, 宮崎勤, 附属池田小事件 (宅間守), 和歌山毒物カレー事件 (林眞須美, who
+  still says she is innocent: say so in the caption). Made: 秋葉原 (#127), 座間 (#139).
 
 ### 12. Psychology explainers (until 1/12/2026: ghost stories) — CHANNEL 14
 **The ghost-story rules are dropped** (owner, 2/12/2026, sending three full-length re-cuts of the TikTok account of
