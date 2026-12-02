@@ -5412,5 +5412,90 @@
     "seconds": 172.3
    }
   ]
+ },
+ {
+  "k": 21,
+  "query": "file:stories/media/2026-12-02-nazo-fureteha/01.jpg",
+  "results": [
+   {
+    "title": "01.jpg",
+    "page": "",
+    "width": 941,
+    "height": 1672,
+    "license": "",
+    "license_url": "",
+    "artist": "AI画像（ChatGPTで生成）",
+    "description": "composed from other pictures: stories/media/2026-12-02-nazo-fureteha/01.jpg",
+    "file": "21-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 22,
+  "query": "file:stories/media/2026-12-02-nazo-fureteha/02.jpg",
+  "results": [
+   {
+    "title": "02.jpg",
+    "page": "",
+    "width": 1024,
+    "height": 1536,
+    "license": "",
+    "license_url": "",
+    "artist": "AI画像（ChatGPTで生成）",
+    "description": "composed from other pictures: stories/media/2026-12-02-nazo-fureteha/02.jpg",
+    "file": "22-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 23,
+  "query": "file:stories/media/2026-12-02-nazo-fureteha/03.jpg",
+  "results": [
+   {
+    "title": "03.jpg",
+    "page": "",
+    "width": 941,
+    "height": 1672,
+    "license": "",
+    "license_url": "",
+    "artist": "AI画像（ChatGPTで生成）",
+    "description": "composed from other pictures: stories/media/2026-12-02-nazo-fureteha/03.jpg",
+    "file": "23-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 24,
+  "query": "file:stories/media/2026-12-02-nazo-fureteha/03b.jpg",
+  "results": [
+   {
+    "title": "03b.jpg",
+    "page": "",
+    "width": 1024,
+    "height": 1536,
+    "license": "",
+    "license_url": "",
+    "artist": "AI画像（ChatGPTで生成）",
+    "description": "composed from other pictures: stories/media/2026-12-02-nazo-fureteha/03b.jpg",
+    "file": "24-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 25,
+  "query": "file:stories/media/2026-12-02-nazo-fureteha/04.jpg",
+  "results": [
+   {
+    "title": "04.jpg",
+    "page": "",
+    "width": 1024,
+    "height": 1536,
+    "license": "",
+    "license_url": "",
+    "artist": "AI画像（ChatGPTで生成）",
+    "description": "composed from other pictures: stories/media/2026-12-02-nazo-fureteha/04.jpg",
+    "file": "25-1.jpg"
+   }
+  ]
  }
 ]
