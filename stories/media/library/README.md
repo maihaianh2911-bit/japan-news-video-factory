@@ -86,6 +86,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [keitai](keitai/README.md) | 2 |
 | [kiki-uchida](kiki-uchida/README.md) | 16 |
 | [kiko](kiko/README.md) | 4 |
+| [kimoto-shinnosuke](kimoto-shinnosuke/README.md) | 4 |
 | [kitagawa-keiko](kitagawa-keiko/README.md) | 1 |
 | [kitano-takeshi](kitano-takeshi/README.md) | 4 |
 | [kiyohara](kiyohara/README.md) | 12 |
@@ -139,6 +140,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [oxford](oxford/README.md) | 1 |
 | [panasonic](panasonic/README.md) | 5 |
 | [postwar-1945](postwar-1945/README.md) | 5 |
+| [saijo-hideki](saijo-hideki/README.md) | 11 |
 | [saito-tatsuoki](saito-tatsuoki/README.md) | 3 |
 | [sakamoto-kyu](sakamoto-kyu/README.md) | 8 |
 | [sanada-masayuki](sanada-masayuki/README.md) | 4 |

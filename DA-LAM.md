@@ -62,7 +62,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 01/12/2026 | 命乞いに来たと思われた昭和天皇が、マッカーサーに告げた言葉 | Thiên hoàng Chiêu Hòa gặp MacArthur 27/9/1945: bị nghĩ là đến xin tha mạng, nhận hết trách nhiệm, xin giúp dân; 32 năm sau vẫn giữ lời hứa không kể ("lời hứa của đàn ông") | #126 | `2026-12-01-showa-macarthur` |
 | 02/12/2026 | 戦争孤児の寺で涙を流した昭和天皇 | Thiên hoàng Chiêu Hòa thăm chùa Intsū-ji nuôi trẻ mồ côi ở Saga (1949): bé gái cầm hai bài vị nói "con là con của Phật" khiến ông rơi nước mắt; dưới dốc, người đàn ông giấu dao gục khóc | #136 | `2026-12-02-showa-insuji` |
 
-## Sao, người nổi tiếng (29 video)
+## Sao, người nổi tiếng (30 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -95,6 +95,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 28/11/2026 | 人気絶頂で引退した安室奈美恵 | Amuro Namie giải nghệ ở đỉnh cao, đúng ngày ra mắt, chưa từng quay lại | #102 | `2026-11-28-amuro-namie` |
 | 01/12/2026 | 勝手に出された離婚届を、裁判で無効にさせた樹木希林 | Kiki Kirin ra tòa hủy đơn ly hôn chồng Uchida Yuya tự nộp; câu trả lời với con gái, lá thư đọc ở tang lễ, rồi chung một ngôi mộ | #123 | `2026-11-30-kiki-uchida` |
 | 01/12/2026 | 清原和博、逮捕から10年後の今 | Series mới: cuộc sống của Kiyohara 10 năm sau khi bị bắt — trầm cảm, con trai bỏ bóng chày rồi cầm lại gậy vì bố, home run trước mặt bố, Tokyo Dome gọi tên ông 2025 | #133 | `2026-12-01-kiyohara-10nen` |
+| 02/12/2026 | 西城秀樹が亡くなって8年、妻と3人の子どもの今 | Series kênh 3: gia đình Saijo Hideki 8 năm sau khi ông mất — đột quỵ 2003, chống gậy hát YOUNG MAN, con trai 14 tuổi khiêng quan tài, 2025 mặc đồ của cha hát Blue Sky Blue | #141 | `2026-12-02-saijo-hideki-8nen` |
 
 ## Lịch sử (22 video)
 
