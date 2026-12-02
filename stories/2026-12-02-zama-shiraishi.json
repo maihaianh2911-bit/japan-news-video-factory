@@ -1,0 +1,136 @@
+{
+ "title": "座間9人殺害事件 「死にたい」若者を狙った男",
+ "date": "2026-12-02",
+ "stage": "find",
+ "issue": 139,
+ "style": "jiken",
+ "kicker": "日本を震撼させた事件",
+ "masthead": "座間9人殺害事件",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "wiki:座間9人殺害事件",
+  "web:白石隆浩 容疑者 送検 => a young Japanese man with long hair in a police car",
+  "web:白石隆浩 => a young Japanese man with long hair",
+  "web:座間 アパート 事件現場 2017 => a small two-storey apartment building with police",
+  "web:座間9遺体 アパート 外観 => the outside of a small apartment building",
+  "web:座間 アパート 捜査員 運び出す 箱 => police officers carrying boxes out of a building",
+  "web:座間 事件 現場 献花 => flowers laid on a street corner",
+  "web:ツイッター 自殺 投稿 スマホ => a smartphone screen showing social media posts",
+  "web:白石隆浩 被告 法廷 イラスト => a courtroom sketch of a defendant with long hair",
+  "web:東京地裁立川支部 => a court building",
+  "web:白石隆浩 判決 傍聴券 行列 => many people lining up outside a court",
+  "web:白石隆浩 死刑執行 法相 会見 => a Japanese minister speaking at a press conference",
+  "file:stories/media/library/tokyo-courts/tokyo-detention-house-2018.jpg",
+  "file:stories/media/library/akihabara-2008/2008-kato-car-glasses.jpg",
+  "music:Chopin Prelude E minor piano"
+ ],
+ "scenes": [
+  {
+   "label": "フック",
+   "era": "2017年",
+   "headline": "2か月で\n9人を殺害",
+   "lines": [
+    {
+     "text": "2017年、白石隆浩は、ツイッターで「死にたい」とつぶやいた若者を部屋に誘い込み、2か月で9人を殺しました。",
+     "say": "2017年、しらいしたかひろは、ツイッターで「死にたい」とつぶやいた若者を部屋に誘い込み、2か月で9人を殺しました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "動機",
+   "era": "動機",
+   "headline": "理由は\n金と性欲",
+   "lines": [
+    "そして、その理由はぞっとするものでした。",
+    "お金と性欲のためだけに、自分も死にたいふりをして、近づいていたのです。"
+   ]
+  },
+  {
+   "label": "現場",
+   "era": "神奈川県座間市",
+   "headline": "アパートの\n一室",
+   "lines": [
+    "誘い込んだ先は、神奈川県座間市のアパートの一室でした。"
+   ]
+  },
+  {
+   "label": "被害者",
+   "era": "被害者",
+   "headline": "8人が女性\n最年少は15歳",
+   "lines": [
+    "殺された9人のうち8人は女性で、最年少は、15歳の高校生でした。"
+   ]
+  },
+  {
+   "label": "発覚",
+   "era": "2017年10月",
+   "headline": "兄が調べた\n妹のツイッター",
+   "lines": [
+    "事件は、行方不明になった女性の兄が、妹のツイッターを調べたことから発覚します。",
+    "そのやり取りから、警察は白石の部屋を突き止めます。"
+   ]
+  },
+  {
+   "label": "逮捕",
+   "era": "2017年10月31日",
+   "headline": "9人の遺体\n白石を逮捕",
+   "lines": [
+    "部屋のクーラーボックスなどから9人の遺体が見つかり、10月31日、白石は逮捕されました。"
+   ]
+  },
+  {
+   "label": "裁判",
+   "era": "東京地裁立川支部",
+   "headline": "弁護側は\n「承諾殺人」",
+   "lines": [
+    "裁判で弁護側は、被害者は殺されることを承諾していたと訴えます。"
+   ]
+  },
+  {
+   "label": "証言",
+   "era": "法廷",
+   "headline": "白石が\n語ったこと",
+   "lines": [
+    "ところが白石は、ある被害者について、法廷でこう語っています。",
+    "「強く自殺願望を持ってもらい、殺害しようと思っていました」"
+   ]
+  },
+  {
+   "label": "判決",
+   "era": "2020年12月",
+   "headline": "承諾はなかった\n死刑判決",
+   "lines": [
+    "判決は、承諾はなかったとして、2020年12月、死刑を言い渡しました。",
+    "白石は自ら控訴を取り下げ、死刑が確定します。"
+   ]
+  },
+  {
+   "label": "執行",
+   "era": "2025年6月27日",
+   "headline": "死刑執行\n3年ぶり",
+   "lines": [
+    {
+     "text": "2025年6月27日、白石隆浩の死刑が執行されました。",
+     "say": "2025年6月27日、しらいしたかひろの死刑が執行されました。"
+    },
+    {
+     "text": "秋葉原事件の加藤智大から、3年ぶりの執行でした。",
+     "say": "秋葉原事件のかとうともひろから、3年ぶりの執行でした。"
+    }
+   ]
+  }
+ ]
+}
