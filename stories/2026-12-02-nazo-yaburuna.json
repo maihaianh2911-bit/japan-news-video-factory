@@ -1,0 +1,190 @@
+{
+ "title": "破ってはいけない日本の掟3選（大峰山・宮島・出雲大社）",
+ "date": "2026-12-02",
+ "stage": "find",
+ "issue": 148,
+ "style": "nazo",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "text": true
+ },
+ "keywords": [
+  "破ってはいけない",
+  "掟",
+  "女人結界",
+  "一歩も入れません",
+  "命綱一本",
+  "1872年",
+  "1300年",
+  "子どもを産むこと",
+  "死者を葬ること",
+  "お墓がひとつもありません",
+  "神の島",
+  "音を立てずに",
+  "48メートル",
+  "直径3メートル"
+ ],
+ "searches": [
+  "wiki:大峰山寺",
+  "wiki:山上ヶ岳",
+  "wiki:厳島",
+  "wiki:厳島神社",
+  "wiki:出雲大社",
+  "web:大峰山 女人結界門 => a wooden gate with a sign at the entrance of a mountain trail",
+  "web:大峰山 西の覗 修行 => a man in white leaning over a cliff edge held by ropes",
+  "web:大峰山 山伏 修行 => mountain ascetics in white robes on a rocky mountain",
+  "web:大峰山寺 本堂 霧 => an old temple hall on a mountain top in mist",
+  "web:宮島 大鳥居 夕暮れ => a large torii gate standing in the sea at dusk",
+  "web:宮島 遠景 海 => a mountainous island seen across the sea",
+  "web:宮島 赤崎 墓地 => a cemetery on a hillside facing the sea",
+  "web:厳島神社 回廊 夜 => a red shrine corridor over the water at night",
+  "web:出雲大社 神楽殿 しめ縄 => a giant straw rope over a shrine hall",
+  "web:稲佐の浜 神迎神事 => a bonfire on a dark beach with priests at night",
+  "web:出雲大社 宇豆柱 => three huge tree trunks bundled together as one excavated pillar",
+  "web:古代出雲大社 復元模型 => a model of a very tall wooden shrine on long pillars with a long staircase",
+  "web:出雲大社 本殿 八足門 => a large old wooden shrine building with a thick thatched roof",
+  "music:Satie Gnossienne piano"
+ ],
+ "scenes": [
+  {
+   "label": "フック",
+   "headline": "破ってはいけない\n日本の掟",
+   "lines": [
+    {
+     "text": "破ってはいけない日本の掟3選。",
+     "say": "やぶってはいけないにほんのおきて、さんせん。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "一つ目",
+   "value": "一つ目",
+   "headline": "大峰山",
+   "lines": [
+    {
+     "text": "一つ目、大峰山。",
+     "say": "ひとつめ、おおみねさん。"
+    }
+   ]
+  },
+  {
+   "label": "女人結界",
+   "headline": "女人結界",
+   "lines": [
+    {
+     "text": "奈良の大峰山には「女人結界」の門が立ち、女性は一歩も入れません。",
+     "say": "ならのおおみねさんには「にょにんけっかい」のもんがたち、じょせいはいっぽもはいれません。"
+    },
+    "男たちは、命綱一本で崖から身を乗り出す修行を続けています。"
+   ]
+  },
+  {
+   "label": "明治の命令",
+   "value": "1872年",
+   "headline": "女人禁制をやめよ",
+   "lines": [
+    {
+     "text": "でも実は、明治政府は1872年に、女人禁制をやめるよう命じていました。",
+     "say": "でもじつは、めいじせいふはせんはっぴゃくななじゅうにねんに、にょにんきんせいをやめるようめいじていました。"
+    },
+    "それでもこの山は、1300年の掟を守っています。"
+   ]
+  },
+  {
+   "label": "開く日",
+   "headline": "開く日は",
+   "lines": [
+    "果たして、この門が開く日は来るのでしょうか？"
+   ]
+  },
+  {
+   "label": "二つ目",
+   "value": "二つ目",
+   "headline": "宮島",
+   "lines": [
+    {
+     "text": "二つ目、宮島。",
+     "say": "ふたつめ、みやじま。"
+    }
+   ]
+  },
+  {
+   "label": "産めない島",
+   "headline": "産めない島",
+   "lines": [
+    "広島の宮島では、昔、島で子どもを産むことも、死者を葬ることも許されませんでした。"
+   ]
+  },
+  {
+   "label": "墓のない島",
+   "value": "墓ゼロ",
+   "headline": "今も島には",
+   "lines": [
+    "でも実は、今も島には、お墓がひとつもありません。",
+    "亡くなった人は、対岸で眠っています。"
+   ]
+  },
+  {
+   "label": "遠ざけるもの",
+   "headline": "神の島",
+   "lines": [
+    {
+     "text": "果たして、神の島は、何を遠ざけているのでしょうか？",
+     "say": "はたして、かみのしまは、なにをとおざけているのでしょうか？"
+    }
+   ]
+  },
+  {
+   "label": "三つ目",
+   "value": "三つ目",
+   "headline": "出雲大社",
+   "lines": [
+    {
+     "text": "三つ目、出雲大社。",
+     "say": "みっつめ、いずもたいしゃ。"
+    }
+   ]
+  },
+  {
+   "label": "神在月",
+   "headline": "神在月",
+   "lines": [
+    {
+     "text": "旧暦の10月、全国の神様が出雲に集まると、人々は音を立てずに過ごします。",
+     "say": "きゅうれきのじゅうがつ、ぜんこくのかみさまがいずもにあつまると、ひとびとはおとをたてずにすごします。"
+    }
+   ]
+  },
+  {
+   "label": "48メートル",
+   "value": "48m",
+   "headline": "本殿の高さ",
+   "lines": [
+    "でも実は、本殿の高さは、48メートルあったと伝えられています。",
+    "2000年、その地下から、杉3本を束ねた、直径3メートルの柱が見つかりました。"
+   ]
+  },
+  {
+   "label": "高い場所",
+   "headline": "神々の場所",
+   "lines": [
+    "果たして、神様たちは、どれほど高い場所に集まったのでしょうか？"
+   ]
+  },
+  {
+   "label": "問いかけ",
+   "headline": "どの掟が\n気になる？",
+   "lines": [
+    "どの掟が気になりましたか？",
+    "コメントで教えてください。"
+   ]
+  }
+ ]
+}
