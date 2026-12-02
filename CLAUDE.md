@@ -541,6 +541,16 @@ ng nhật, m đọc hook m có hiểu ko, m có ở lại k hay lướt đi". Th
   でいました。そして2025年11月、東京ドーム。「背番号5、ファースト清原和博」。巨人を去って20年、その名前が、ふたたびドーム
   に響きました。「とんぼ」が流れ、スタンドから声が飛びます。「清原ーッ！」
   (Material: 文藝春秋PLUS 2020/06/10, TV東京 2024/09/25, デイリー 2023/03/21, 2024/09/29, 2025/11/23.)
+- **What drew views (common rule 30; the owner's TikTok numbers of 2/12/2026, views / likes)**: `danjuro-mao` 60K / 513,
+  `nakao-ikenami` 18K / 185, `saijo-hideki-8nen` 3,460 / 49 (on the day it was posted), `rikuryu` 2,519 / 241;
+  against `nomura-sachiyo` 555, `kiki-uchida` 442, `sakamoto-kyu` 345 (`kiyohara-10nen` not posted yet). Claude's
+  reading, told to the owner: **the three that drew views open on 「〈name〉が亡くなって〈N〉年。」 and tell the life of
+  someone still living** (a husband who has not remarried and a 12-year-old daughter's answer; a wife who tells his last
+  days; a wife and three children, a son singing his father's song), with something they said or did in the last two
+  years; the three without views are about people who are all dead (Nomura and his wife, Kiki and Uchida, Sakamoto Kyu
+  dead since 1985), open on a fact of the past (a court case, a record in America, a death after a death), and end on a
+  death or a narrator's conclusion. So for this series: **the "now" is a living spouse or child, in the press of the
+  last years**; the end is their scene, never the death. The frame did not decide (`album`, `full`, `band` all drew).
 - **Must — the subject**: the love and married life of famous Japanese people — Showa stars, actors, singers,
   athletes: couples, a marriage, a loss, a promise kept (the growth plan the owner accepted on 25/11/2026: "Ok từ
   ngày mai hãy cải thiện"; the kind of story that drew views, `masako-rikon`). No beauty tips, backstage gossip
