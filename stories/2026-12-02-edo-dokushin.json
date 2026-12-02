@@ -1,0 +1,186 @@
+{
+ "title": "嫁をもらえなかった江戸の男たち",
+ "date": "2026-12-02",
+ "stage": "find",
+ "issue": 137,
+ "style": "full",
+ "kicker": "江戸の暮らし",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "music:Gymnopédie Satie piano",
+  "file:stories/media/library/edo-machi/echigoya-misemae.jpg",
+  "file:stories/media/library/edo-tabemono/soba-yatai-carrier.jpg",
+  "file:stories/media/library/edo-tabemono/fukagawa-nihachi-soba.jpg",
+  "file:stories/media/library/edo-nagaya/fukagawa-nagaya-door.jpg",
+  "file:stories/media/library/edo-tabemono/sake-tokkuri-print.jpg",
+  "file:stories/media/library/edo-machi/hiroshige-surugacho-fuji.jpg",
+  "file:stories/media/library/edo-tabemono/hiroshige-ryotei-sanya.jpg",
+  "wiki:明暦の大火",
+  "wiki:三行半",
+  "wiki:褌",
+  "wiki:火熨斗",
+  "wiki:長屋",
+  "wiki:銭湯",
+  "wiki:江戸前寿司",
+  "wiki:天ぷら",
+  "wiki:丁稚",
+  "wiki:番頭",
+  "web:江戸時代 長屋 独身 男 一人 AI 画像 => a lonely young man in Edo period clothes sitting alone in a small tatami room",
+  "web:江戸時代 町人 男 AI 画像 リアル => a realistic portrait of a young Japanese townsman in Edo period clothes",
+  "web:浮世絵 江戸 町 男たち 賑わい 魚河岸 => ukiyo-e of a crowded Edo street full of working men",
+  "web:明暦の大火 絵 むさしあぶみ => old Japanese painting of a great fire burning a city",
+  "web:江戸 大工 浮世絵 普請 => ukiyo-e of carpenters building a wooden house",
+  "web:丁稚 奉公人 浮世絵 商家 => ukiyo-e of young apprentices working in a merchant shop",
+  "web:番頭 帳場 浮世絵 そろばん => ukiyo-e of a shop clerk with an abacus at a desk",
+  "web:浮世絵 美人画 町娘 歩く 清長 => ukiyo-e of beautiful women walking in a street",
+  "web:三行半 離縁状 実物 => an old Japanese divorce letter written in ink",
+  "web:江戸時代 嫁入り 花嫁 浮世絵 => ukiyo-e of a bride in a white kimono at a wedding",
+  "web:江戸 長屋 四畳半 部屋 再現 => a small tatami room of an Edo period tenement house",
+  "web:浮世絵 大工 職人 江戸 => ukiyo-e of a carpenter at work",
+  "web:高輪二十六夜待遊興之図 広重 屋台 => ukiyo-e of food stalls along the seashore at night",
+  "web:浮世絵 すし 屋台 江戸 => ukiyo-e of a sushi food stall",
+  "web:浮世絵 天ぷら 屋台 => ukiyo-e of a tempura food stall",
+  "web:国芳 縞揃女弁慶 安宅の松 寿司 => ukiyo-e of a woman and a child with a plate of sushi",
+  "web:江戸前寿司 握り 天ぷら 盛り合わせ => nigiri sushi and tempura on a plate",
+  "web:江戸 湯屋 浮世絵 男湯 => ukiyo-e of men bathing in a public bath",
+  "web:浮世絵 居酒屋 酒 男 飲む => ukiyo-e of men drinking sake at a tavern",
+  "web:損料屋 江戸 絵 => old Japanese drawing of a rental shop",
+  "web:古着屋 江戸 浮世絵 => ukiyo-e of a used clothing shop",
+  "web:江戸時代 布団 鍋 道具 長屋 => an old Japanese futon and a cooking pot",
+  "web:浮世絵 ふんどし 駕籠かき 人足 => ukiyo-e of working men wearing loincloths",
+  "web:火のし 火熨斗 アイロン 炭 => an antique Japanese pan-shaped iron for charcoal",
+  "web:歌麿 針仕事 火のし => ukiyo-e of women ironing cloth with a charcoal iron",
+  "web:江戸時代 屋台 そば 食べる 男 AI => a man in Edo period clothes eating soba at a street stall at night, realistic"
+ ],
+ "scenes": [
+  {
+   "label": "男が多い町",
+   "era": "江戸の町",
+   "headline": "男32万人に\n女18万人",
+   "lines": [
+    {
+     "text": "300年前の江戸は、男32万人に女18万人という町で、多くの男が一生、嫁をもらえませんでした。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "大火のあと",
+   "era": "明暦の大火",
+   "headline": "全国から\n男が集まる",
+   "lines": [
+    {
+     "text": "明暦の大火で焼け野原になった江戸には、町を建て直すため、全国から若い男たちが一人でやって来ます。",
+     "say": "めいれきの大火で焼け野原になった江戸には、町を建て直すため、全国から若い男たちが一人でやって来ます。"
+    }
+   ]
+  },
+  {
+   "label": "奉公人",
+   "era": "商家",
+   "headline": "番頭になるまで\n嫁は持てない",
+   "lines": [
+    {
+     "text": "商家に住み込んだ奉公人は、番頭になるまで、嫁をもらうことを許されません。",
+     "say": "商家に住み込んだ奉公人は、ばんとうになるまで、嫁をもらうことを許されません。"
+    }
+   ]
+  },
+  {
+   "label": "一握り",
+   "era": "商家",
+   "headline": "番頭は\nほんの一握り",
+   "lines": [
+    {
+     "text": "その番頭になれるのは、ほんの一握りでした。",
+     "say": "そのばんとうになれるのは、ほんの一握りでした。"
+    }
+   ]
+  },
+  {
+   "label": "女が選ぶ",
+   "era": "江戸の女",
+   "headline": "女が\n相手を選ぶ",
+   "lines": [
+    "数の少ない女たちは、相手を選ぶことができました。",
+    "夫に愛想をつかせば離縁状を書かせ、さっさと次の男と再婚する女も、珍しくありませんでした。"
+   ]
+  },
+  {
+   "label": "再婚",
+   "era": "江戸の女",
+   "headline": "三度、四度と\n嫁ぐ女",
+   "lines": [
+    "三度、四度と嫁いでいく女もいました。"
+   ]
+  },
+  {
+   "label": "長屋",
+   "era": "長屋",
+   "headline": "四畳半の\n一人暮らし",
+   "lines": [
+    "嫁のいない大工や日雇いの男たちは、長屋の四畳半で、一人で暮らします。"
+   ]
+  },
+  {
+   "label": "屋台",
+   "era": "仕事帰り",
+   "headline": "屋台で\n立ち食い",
+   "lines": [
+    "料理をしてくれる人はいないので、仕事帰りには屋台に寄り、立ったまま、そばをすすり、すしをつまみ、天ぷらをほおばりました。"
+   ]
+  },
+  {
+   "label": "屋台の味",
+   "era": "いま",
+   "headline": "すしも天ぷらも\n屋台の味",
+   "lines": [
+    "いま日本中で食べられているすしも天ぷらも、もとは、こうした独り者の腹を満たす屋台の味でした。"
+   ]
+  },
+  {
+   "label": "湯屋",
+   "era": "湯屋",
+   "headline": "毎日の湯と\n一杯",
+   "lines": [
+    "湯屋へは毎日のように通い、帰りには屋台で一杯ひっかけます。"
+   ]
+  },
+  {
+   "label": "損料屋",
+   "era": "損料屋",
+   "headline": "買わずに\n借りる",
+   "lines": [
+    "鍋も布団も買わず、損料屋という店から借りるのが当たり前でした。"
+   ]
+  },
+  {
+   "label": "ふんどし",
+   "era": "損料屋",
+   "headline": "ふんどしまで\n借りる",
+   "lines": [
+    "借りられるものの中には、ふんどしまでありました。"
+   ]
+  },
+  {
+   "label": "火のし",
+   "era": "損料屋",
+   "headline": "洗って\n火のしをかけて",
+   "lines": [
+    "汚れたら店に返して、洗って火のしをかけたものと取り替えてもらうのです。"
+   ]
+  }
+ ]
+}
