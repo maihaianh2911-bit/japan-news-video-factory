@@ -190,7 +190,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 29/11/2026 | 宵越しの銭は持てなかった 江戸の野菜売りの一日の家計 | Sổ chi tiêu một ngày của người gánh rau thời Edo theo 『文政年間漫録』: vốn 600–700 văn, gạo 200, miso 50, kẹo 12–13, còn 100–200 (video thử đầu tiên của kênh) | #109 | `2026-11-29-edo-yoigoshi` |
 | 01/12/2026 | 白いご飯が生んだ病「江戸わずらい」 | Dân Edo ăn cơm trắng 5 hợp mỗi ngày nên mắc 'bệnh Edo' (tê phù), về quê thì khỏi; tướng quân Iemochi chết vì nó năm 21 tuổi, 30/31 răng sâu (kịch bản mẫu của kênh 6) | #128 | `2026-12-01-edo-wazurai` |
 
-## Bí ẩn Nhật Bản top 3 (1 video)
+## Bí ẩn Nhật Bản top 3 (2 video)
 
 Kênh mới từ 30/11/2026 (khung `nazo`, `CLAUDE.md` block 10). Mỗi video thêm một dòng, ghi cả ba bí mật trong cột "Ý chính"
 (một bí mật đã kể thì không kể lại ở video khác).
@@ -198,6 +198,7 @@ Kênh mới từ 30/11/2026 (khung `nazo`, `CLAUDE.md` block 10). Mỗi video th
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 01/12/2026 | 見てはいけない日本の秘密3選 | (1) kiếm Kusanagi: đến Thiên hoàng cũng không được nhìn, bị trộm năm 668, quẻ bói "lời nguyền của kiếm"; (2) cột thiêng 心御柱 dưới sàn đền Ise: lễ nửa đêm, không chống đỡ gì, túp lều trên đất cũ; (3) đảo Kudaka: không mang đá ra khỏi đảo, lễ Izaiho 12 năm một lần dừng từ 1978, 2026 lại là năm Ngọ | #132 | `2026-12-01-nazo-miteha` |
+| 02/12/2026 | 触れてはいけない日本の秘密3選 | (1) gò mộ Masakado ở Ōtemachi: công ty kê bàn không quay lưng về gò mộ, sau động đất 1923 Bộ Tài chính phá gò thì bộ trưởng và quan chức lần lượt chết; (2) đảo Ōkunoshima: bị xoá khỏi bản đồ thời chiến, làm khí độc từ 1929, nay có hàng trăm con thỏ; (3) núi Miwa: chính ngọn núi là thần, chỉ người đeo băng trắng được leo, cấm chụp ảnh và ăn uống, đền Ōmiwa không có chính điện | #135 | `2026-12-02-nazo-fureteha` |
 
 ## Vụ án chấn động (1 video)
 
