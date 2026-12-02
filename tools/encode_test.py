@@ -25,16 +25,18 @@ def main():
     intervals = [(index * half, (index + 1) * half) for index in range(len(beats))]
     captions = [Caption(start, end, caption_chunks(beat.lines[0])[0]) for beat, (start, end) in zip(beats, intervals)]
     use_keywords(release.keywords)
-    for name in ("news", "paper", "story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken"):
+    for name in ("news", "paper", "story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square"):
         folder = out / name
         folder.mkdir(parents=True, exist_ok=True)
         scene_beats, scene_release = beats, release
-        if name in ("story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken"):   # the first line printed big as a quote, a test tone as the music
+        if name in ("story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square"):   # the first line printed big as a quote, a test tone as the music
             tone = folder / "tone.ogg"
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "sine=frequency=330:duration=2",
                             "-c:a", "libvorbis", str(tone)], check=True)
             scene_beats = [replace(beats[0], quotes=(0,), era="1921年"), *beats[1:]]
             scene_release = replace(release, music=Music(str(tone), "Test tone.ogg", "", "", ""))
+            if name == "square":   # its title: a real line of the story, up to 3 rows
+                scene_release = replace(scene_release, masthead="もし私がアレクサンドロスでなかったら、ディオゲネスになりたかった")
         wav = folder / "silence.wav"
         with wave.open(str(wav), "wb") as silence:
             silence.setparams((1, 2, RATE, 0, "NONE", "not compressed"))

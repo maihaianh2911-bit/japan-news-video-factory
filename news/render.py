@@ -48,6 +48,7 @@ class Style:
     grain: bool = False
     layout: str = "news"           # "news": picture in the upper part; "story": a large picture with the text on it
     series: bool = False           # "jiken": the kicker is the series title, printed above the masthead (the case)
+    square: bool = False           # "square": the "band" frame with the picture in a 1:1 square and a long title on top
 
 
 STYLES = {
@@ -131,6 +132,11 @@ STYLES = {
 # taller title bar of two rows, the series title (the story's "kicker", 「日本を震撼させた事件」) in white on a red band
 # and under it the name of the case (the "masthead") in big yellow type; the picture under it, the captions under that.
 STYLES["jiken"] = replace(STYLES["jidai"], accent="#d11f1f", tag="#d11f1f", series=True)
+# "square" (owner, 2/12/2026, for the history anecdotes of channel 6: "để câu nói … ở trên đầu, dựng ảnh khung 1:1 và cho
+# có nền"): the story's "masthead" (a real line of the story, up to 3 rows) stays at the top of the frame for the whole
+# video, the picture stands in a 960 x 960 square in the middle over its own blurred, darkened copy (the background),
+# the captions under the square. No kicker, no era, no headline: only the title, the picture and the words spoken.
+STYLES["square"] = replace(STYLES["band"], caption_text="#fff4d6", square=True)
 # "goods": the frame of the goods channel (owner, 21/11/2026, "kiểu 3"): a light page, the product's card at the top
 # with its rank on a red ribbon, its name on a black bar, the footage of it in use in a card below and the line spoken
 # on a yellow bar; a rank turns away like a card ("flip") before the next one.
@@ -169,6 +175,7 @@ def use_style(name):
     # "jiken" has a taller title bar (two rows): its picture starts lower and ends where the "jidai" picture ends
     JIDAI_TOP, JIDAI_HEIGHT = (JIKEN_TOP, JIDAI_FOOT - JIKEN_TOP) if style.series else (290, 1180)
     BOXES["jidai"] = (JIDAI_TOP, JIDAI_HEIGHT)
+    band_geometry()
 
 
 # --- "host": a narrator character in the lower part of the "band" frame (owner, 26/11/2026, from a short he liked:
@@ -187,10 +194,18 @@ HOST_IMAGES = {}
 
 def use_host(host):
     """Switch the "band" frame to its narrator form (or back to the plain band when `host` is None)."""
-    global HOST, BAND_TOP, BAND_HEIGHT, BAND_QUOTE_CENTRE
+    global HOST
     HOST = dict(host) if host else None
+    band_geometry()
+
+
+def band_geometry():
+    """Where the picture of the "band" frame stands: the narrator form, the square form, or the plain band."""
+    global BAND_TOP, BAND_HEIGHT, BAND_QUOTE_CENTRE
     if HOST:
         BAND_TOP, BAND_HEIGHT, BAND_QUOTE_CENTRE = HOST_TOP, HOST_PICTURE, HOST_QUOTE_CENTRE
+    elif style.square:   # the picture is made 1080 x 1080 and shown at 960 x 960 (SQUARE_SIDE) from SQUARE_X
+        BAND_TOP, BAND_HEIGHT, BAND_QUOTE_CENTRE = SQUARE_TOP, W, SQUARE_QUOTE_CENTRE
     else:
         BAND_TOP, BAND_HEIGHT, BAND_QUOTE_CENTRE = 470, 780, 1490
     BOXES["band"] = (BAND_TOP, BAND_HEIGHT)
@@ -436,6 +451,10 @@ FULL_TEXT_CENTRE, FULL_TEXT_FOOT, OUTLINE = 1300, 1420, "#140e08"   # "full": th
 # it); its picture is made 1080 wide and then fitted. The product's card is 600 square at (240, 120).
 GOODS_CARD, GOODS_PRODUCT, GOODS_BAR_Y, GOODS_CAPTION_Y = (60, 920, 960, 760), (240, 120, 600), 750, 1782
 BAND_TOP, BAND_HEIGHT = 470, 780       # "band": the picture in a wide band across the middle (about 7:5)
+# "square": the picture shown in a 960 x 960 square from (60, 470); the title rows above it, the middle of the captions
+# and of a quote under it (clear of the app's text at the foot of the screen)
+SQUARE_X, SQUARE_TOP, SQUARE_SIDE = 60, 470, 960
+SQUARE_CAPTION_CENTRE, SQUARE_QUOTE_CENTRE, SQUARE_TITLE = 1548, 1566, (150, 445)
 # "album": the picture is made full width (W x ALBUM_HEIGHT) and set into the print at ALBUM_W x ALBUM_SHOWN
 ALBUM_X, ALBUM_TOP, ALBUM_W, ALBUM_SHOWN = 80, 196, 920, 1000
 ALBUM_HEIGHT = round(ALBUM_SHOWN * W / ALBUM_W)
@@ -477,7 +496,7 @@ def photo_box():
 def page_area():
     """The part of the frame that turns like a page, goes dark in a dip (the rest stays)."""
     if style.layout == "band":   # the title at the top stays while the scene changes under it
-        return (0, BAND_TOP - 90, W, H)
+        return (0, BAND_TOP - (16 if style.square else 90), W, H)
     if style.layout in ("full", "magazine", "slide", "goods", "kami", "nazo"):
         return (0, 0, W, H)
     if style.layout == "jidai":   # the title bar stays while the scene changes under it
@@ -490,6 +509,8 @@ def page_area():
 def caption_centre():
     if HOST and style.layout == "band":
         return HOST_CAPTION_CENTRE
+    if style.square:
+        return SQUARE_CAPTION_CENTRE
     return {"story": 1590, "ink": 1614, "full": 1560, "band": 1590, "album": 1652, "magazine": 1622,
             "slide": 1392, "jidai": JIDAI_CAPTION_CENTRE, "goods": GOODS_CAPTION_Y, "kami": KAMI_CAPTION_Y,
             "nazo": NAZO_CAPTION_Y}.get(style.layout, 1598)
@@ -1307,6 +1328,15 @@ def band_layout(beat, release, has_photo, demo):
         d.line((W // 2 + 22, y, W // 2 + 150, y), fill=BAND_GOLD, width=2)
         d.polygon(((W // 2, y - 10), (W // 2 + 10, y), (W // 2, y + 10), (W // 2 - 10, y)), fill="#c23a26")
 
+    if style.square:   # the long title (a real line of the story) on top, nothing else but the picture and captions
+        parts.append(piece("fixed", lambda d: square_title(d, title)))
+        layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        if not has_photo:   # a text card in the place of the picture
+            draw = ImageDraw.Draw(layer)
+            draw.rectangle((SQUARE_X, SQUARE_TOP, SQUARE_X + SQUARE_SIDE, SQUARE_TOP + SQUARE_SIDE), fill=style.card)
+            headline, size = fit(beat.headline, SQUARE_SIDE - 120, 68, 3, smallest=40)
+            text(draw, SQUARE_X + 60, SQUARE_TOP + 90, headline, size, style.card_ink)
+        return image, layer, [part for part in parts if part]
     parts.append(piece("fixed", masthead))
     if demo:
         parts.append(piece("fixed", lambda d: text(d, W // 2, 40, "動作確認", 26, GOLD, anchor="mt")))
@@ -1362,16 +1392,46 @@ def band_layout(beat, release, has_photo, demo):
     return image, layer, [part for part in parts if part]
 
 
+def square_title(d, title):
+    """The title of the "square" frame: up to 3 rows, white with a dark outline and a soft shadow, in the middle of
+    the band above the square, a short gold rule under it."""
+    if not title:
+        return
+    top, foot = SQUARE_TITLE
+    words, size = fit(title.replace("\n", ""), 960, 76, 3, smallest=50)
+    rows = words.splitlines()
+    spacing = 16
+    block = len(rows) * size + (len(rows) - 1) * spacing
+    y = top + (foot - 24 - top - block) // 2
+    for index, row in enumerate(rows):
+        at = y + index * (size + spacing)
+        d.text((W // 2 + 3, at + 5), row, font=font(size), fill=(0, 0, 0, 140), anchor="mt")
+        d.text((W // 2, at), row, font=font(size), fill="#ffffff", anchor="mt", stroke_width=3,
+               stroke_fill=(20, 14, 8))
+    rule = y + block + 22
+    d.line((W // 2 - 120, rule, W // 2 + 120, rule), fill=BAND_GOLD, width=3)
+
+
 @lru_cache(maxsize=1)
 def band_shade():
     """Over the blurred backdrop of the "band" frame: darker at the top (the title) and at the foot (the captions)."""
     shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(shade)
+    bottom = BAND_TOP + (SQUARE_SIDE if style.square and not HOST else BAND_HEIGHT)
     for y in range(H):
         top = max(0.0, 1 - y / BAND_TOP) ** 1.2 * 110
-        foot = max(0.0, (y - BAND_TOP - BAND_HEIGHT) / (H - BAND_TOP - BAND_HEIGHT)) ** 1.1 * 120
+        foot = max(0.0, (y - bottom) / (H - bottom)) ** 1.1 * 120
         draw.line((0, y, W, y), fill=(6, 4, 2, round(min(200, 40 + top + foot))))
     return shade
+
+
+@lru_cache(maxsize=1)
+def square_shadow():
+    """A soft shadow under the square of the "square" frame, so that it stands off its background."""
+    size = (SQUARE_SIDE + 80, SQUARE_SIDE + 100)
+    shadow = Image.new("RGBA", size, (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).rectangle((40, 50, 40 + SQUARE_SIDE, 50 + SQUARE_SIDE), fill=(0, 0, 0, 170))
+    return shadow.filter(ImageFilter.GaussianBlur(18))
 
 
 def band_backdrop(picture):
@@ -1947,6 +2007,13 @@ class Scene:
             elif style.layout == "jidai":   # the picture under the title bar, its foot darkened for the headline
                 frame.paste(picture, (0, self.top))
                 frame.paste(jidai_shade(), (0, self.top + self.height - JIDAI_SHADE), jidai_shade())
+            elif style.layout == "band" and style.square and not HOST:   # the 1:1 square over its blurred copy
+                frame = band_backdrop(picture)
+                shown = picture.resize((SQUARE_SIDE, SQUARE_SIDE), Image.Resampling.LANCZOS)
+                frame.paste(square_shadow(), (SQUARE_X - 40, self.top - 30), square_shadow())
+                frame.paste(shown, (SQUARE_X, self.top))
+                ImageDraw.Draw(frame).rectangle((SQUARE_X - 3, self.top - 3, SQUARE_X + SQUARE_SIDE + 2,
+                                                 self.top + SQUARE_SIDE + 2), outline="#f4ead2", width=3)
             elif style.layout == "band":   # the picture over its own blurred copy, between two thin gold lines
                 frame = band_backdrop(picture)
                 frame.paste(picture, (0, self.top))
@@ -2418,6 +2485,8 @@ def draw_quote(image, line, age, hook=False):
             largest = HOOK_SIZE[style.layout]
         if HOST and style.layout == "band":   # the narrator frame: the words sit between the picture and the character
             largest = 80
+        elif style.square:   # under the square there is room for about 3 rows
+            largest = 68
         words, size = fit("".join(pieces), 960, largest, QUOTE_ROWS, smallest=52)
     else:
         words, size = fit(joined, 920, 104 if hook and FX.get("text") else 92, min(QUOTE_ROWS, max(len(pieces), 2)),

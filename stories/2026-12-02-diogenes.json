@@ -1,0 +1,139 @@
+{
+ "title": "アレクサンドロス大王がうらやんだ男、ディオゲネス",
+ "date": "2026-12-02",
+ "stage": "find",
+ "issue": 142,
+ "style": "square",
+ "kicker": "歴史の小話",
+ "masthead": "もし私がアレクサンドロスでなかったら、ディオゲネスになりたかった",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "music:Debussy Clair de lune piano",
+  "wiki:シノペのディオゲネス",
+  "wiki:アレクサンドロス3世",
+  "wiki:コリントス",
+  "wiki:バビロン",
+  "wiki:Diogenes (Gérôme)",
+  "Alexander and Diogenes painting => a painting of a young king standing before an old bearded man sitting by a large jar",
+  "Diogenes painting jar => a painting of an old bearded man sitting in a large clay jar",
+  "Diogenes lantern painting => a painting of an old bearded man holding a lamp in daylight",
+  "Poussin Landscape with Diogenes => a painting of a man throwing away a cup while a boy drinks water with his hands",
+  "Landseer Alexander and Diogenes dogs => a painting of two dogs, one in a barrel",
+  "Waterhouse Diogenes => a painting of an old man in a jar on stone steps with women",
+  "Death of Alexander the Great painting => a painting of a dying young king on a bed surrounded by soldiers",
+  "Alexander Mosaic Pompeii => an ancient mosaic of a young king on horseback in battle",
+  "Alexander the Great bust marble => a marble bust of a young king",
+  "web:アレクサンドロス大王 ディオゲネス 絵画 日光 => a painting of a young king standing before an old bearded man sitting by a large jar",
+  "web:ディオゲネス 樽 絵画 => a painting of an old bearded man sitting in a large clay jar",
+  "web:ディオゲネス ランプ 昼間 正直者 絵画 => a painting of an old bearded man holding a lamp in daylight",
+  "web:ディオゲネス 茶碗 捨てる 子供 水 両手 絵 => a painting of a man throwing away a cup while a boy drinks water with his hands",
+  "web:古代ギリシャ 奴隷 市場 競売 絵画 男 => a painting of a man being sold at an ancient market",
+  "web:古代 海賊 船 地中海 絵画 => an old painting of pirates on a ship in the Mediterranean",
+  "web:アレクサンドロス大王 死 バビロン 絵画 => a painting of a dying young king on a bed",
+  "web:古代コリントス 遺跡 アポロン神殿 => ruins of an ancient Greek temple with columns",
+  "web:古代ギリシャ 家来 兵士 王 絵画 笑う => a painting of soldiers and courtiers of an ancient king",
+  "web:地中海 日差し 古代ギリシャ 太陽 => bright sunlight over an ancient Greek city",
+  "wiki:Diogenes of Sinope"
+ ],
+ "scenes": [
+  {
+   "label": "放浪者",
+   "headline": "放浪者",
+   "lines": [
+    {
+     "text": "アレクサンドロス大王が、ただ一人うらやんだのは、樽の中で暮らす、一人の放浪者でした。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "若き王",
+   "headline": "若き王",
+   "lines": [
+    "ギリシャを従え、名声の頂点にあった若き王は、自らその男、ディオゲネスを訪ね、こう申し出ます。「望みを何でも言うがよい」"
+   ]
+  },
+  {
+   "label": "日なた",
+   "headline": "日なた",
+   "lines": [
+    "日なたで寝そべっていたディオゲネスは、顔も上げずに答えました。「そこをどいてくれ。日が当たらない」"
+   ]
+  },
+  {
+   "label": "家来",
+   "headline": "家来",
+   "lines": [
+    "家来たちは笑いましたが、王だけは笑いませんでした。"
+   ]
+  },
+  {
+   "label": "王の言葉",
+   "headline": "王の言葉",
+   "lines": [
+    "「もし私がアレクサンドロスでなかったら、ディオゲネスになりたかった」"
+   ]
+  },
+  {
+   "label": "持ち物",
+   "headline": "持ち物",
+   "lines": [
+    "この男は、家も財産も持たず、持ち物は、マントと杖と、水を飲む茶わん一つだけでした。"
+   ]
+  },
+  {
+   "label": "犬",
+   "headline": "犬",
+   "lines": [
+    "人々は彼を「犬」と呼び、本人も平気でそう名乗りました。"
+   ]
+  },
+  {
+   "label": "茶わん",
+   "headline": "茶わん",
+   "lines": [
+    "ある日、子どもが両手で水をすくって飲むのを見ると、「子どもに負けた」と言って、その茶わんまで捨ててしまいます。"
+   ]
+  },
+  {
+   "label": "ランプ",
+   "headline": "ランプ",
+   "lines": [
+    "昼間からランプをともして町を歩き、「人間を探しているのだ」と言ったこともあります。"
+   ]
+  },
+  {
+   "label": "奴隷",
+   "headline": "奴隷",
+   "lines": [
+    "海賊にさらわれ、奴隷として売られたときも、「何ができる」と聞かれて、「人を治めることだ。主人が要る者に、私を売れ」と答えました。"
+   ]
+  },
+  {
+   "label": "同じ日",
+   "headline": "同じ日",
+   "lines": [
+    "それから十数年後、王はバビロンで、ディオゲネスはコリントスで、同じ日にこの世を去りました。"
+   ]
+  },
+  {
+   "label": "教え",
+   "headline": "教え",
+   "lines": [
+    "何も欲しがらない人を、世界の王でさえ、動かすことはできないのです。"
+   ]
+  }
+ ]
+}

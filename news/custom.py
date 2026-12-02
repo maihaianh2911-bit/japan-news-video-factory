@@ -21,7 +21,7 @@ from .visuals import Footage, Photo
 
 STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "scenes", "issue", "style", "kicker",
               "music", "pace", "fx", "voice", "masthead", "speaker", "host", "keywords"}
-STYLES = ("news", "paper", "story", "history", "full", "band", "slide", "album", "magazine", "jidai", "goods",
+STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide", "album", "magazine", "jidai", "goods",
           "kami", "nazo", "jiken")
 SCENE_KEYS = {"label", "headline", "lines", "value", "evidence", "photo", "cut", "why", "era", "speaker", "points",
               "product"}
@@ -223,7 +223,11 @@ def validate(data, name=None):
             problems.append(f'"host": "poses" is one pose per scene, each one of {", ".join(HOST_POSES)}, got {poses!r}')
         if data.get("style") != "band":
             problems.append('"host" works with "style": "band" only')
-    if isinstance(data.get("masthead"), str) and len(data["masthead"]) > 12:
+    if data.get("style") == "square":   # a real line of the story, up to 3 rows on top of the square
+        if isinstance(data.get("masthead"), str) and len(data["masthead"]) > 45:
+            problems.append(f'"masthead": the title on top of the "square" frame, 45 characters at most, got '
+                            f'{len(data["masthead"])}')
+    elif isinstance(data.get("masthead"), str) and len(data["masthead"]) > 12:
         problems.append(f'"masthead": the big title at the top of the "band" frame, 12 characters at most (9 keep '
                         f'it at its full size, a longer one is drawn smaller), got {len(data["masthead"])}')
     if data.get("style", "news") not in STYLES:
