@@ -43,6 +43,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [frb](frb/README.md) | 1 |
 | [gaimusho](gaimusho/README.md) | 1 |
 | [gakushuin](gakushuin/README.md) | 4 |
+| [gifu-castle](gifu-castle/README.md) | 4 |
 | [gyukaku](gyukaku/README.md) | 6 |
 | [hamaie-ryuichi](hamaie-ryuichi/README.md) | 2 |
 | [hanae-mori](hanae-mori/README.md) | 1 |
@@ -59,6 +60,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [ikenami-shino](ikenami-shino/README.md) | 2 |
 | [imagawa-yoshimoto](imagawa-yoshimoto/README.md) | 2 |
 | [imperial-family](imperial-family/README.md) | 17 |
+| [inabayama-1564](inabayama-1564/README.md) | 2 |
 | [inaka](inaka/README.md) | 2 |
 | [interiors](interiors/README.md) | 1 |
 | [ise-jingu](ise-jingu/README.md) | 5 |
@@ -133,6 +135,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [oxford](oxford/README.md) | 1 |
 | [panasonic](panasonic/README.md) | 5 |
 | [postwar-1945](postwar-1945/README.md) | 5 |
+| [saito-tatsuoki](saito-tatsuoki/README.md) | 3 |
 | [sakamoto-kyu](sakamoto-kyu/README.md) | 8 |
 | [sanada-masayuki](sanada-masayuki/README.md) | 4 |
 | [sanada-yukimura](sanada-yukimura/README.md) | 15 |
@@ -153,6 +156,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [takamatsu-1582](takamatsu-1582/README.md) | 11 |
 | [takeda-katsuyori](takeda-katsuyori/README.md) | 8 |
 | [takeda-shingen](takeda-shingen/README.md) | 29 |
+| [takenaka-hanbei](takenaka-hanbei/README.md) | 7 |
 | [thai-people](thai-people/README.md) | 1 |
 | [thailand](thailand/README.md) | 2 |
 | [tokugawa-hidetada](tokugawa-hidetada/README.md) | 5 |
