@@ -65,7 +65,26 @@
      "text": "昭和天皇が終戦を告げる声を録音した夜、反乱軍が、そのレコードを奪おうと皇居を占拠しました。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "9-1",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "13-10",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "push-in"
+    }
+   ],
+   "why": "Mở đầu: gương mặt Thiên hoàng Chiêu Hòa rõ nét; rồi lính gác Hoàng cung, phản quân chiếm Hoàng cung."
   },
   {
    "label": "反乱",
@@ -73,7 +92,27 @@
    "headline": "師団長を殺し\n皇居へ",
    "lines": [
     "1945年8月14日の深夜、降伏を認めない陸軍の若い将校たちが、師団長を殺し、偽の命令で兵を皇居に送り込みます。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "1-3",
+     "focus": [
+      0.45,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "1-6",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "dip",
+   "why": "Thiếu tá Hatanaka, sĩ quan trẻ cầm đầu; rồi sư đoàn trưởng Mori, người bị giết."
   },
   {
    "label": "捜索",
@@ -81,7 +120,27 @@
    "headline": "レコードを\n探せ",
    "lines": [
     "門は閉ざされ、外とつながる電話線は切られ、兵士たちは、翌日の正午に流れるはずのレコードを探して、部屋という部屋を荒らします。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "14-8",
+     "focus": [
+      0.65,
+      0.45
+     ],
+     "move": "pan-left"
+    },
+    {
+     "pick": "15-7",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Cổng Hoàng cung bên hào nước bị đóng; tòa nhà Bộ Hoàng cung nơi lính lục tung từng phòng."
   },
   {
    "label": "金庫",
@@ -90,7 +149,28 @@
    "lines": [
     "そのレコードは、侍従の徳川義寛が、小さな金庫の書類の山に、紛れ込ませていました。",
     "徳川は、天皇のいる御文庫へ、反乱を知らせに走ります。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "10-2",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "close-up",
+     "depth": false
+    },
+    {
+     "pick": "16-10",
+     "focus": [
+      0.45,
+      0.45
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Chiếc đĩa ghi lời tuyên bố kết thúc chiến tranh; hành lang cửa thép của Gobunko nơi Thiên hoàng ở."
   },
   {
    "label": "軍曹",
@@ -99,7 +179,27 @@
    "lines": [
     "戻ったところで兵士たちと言い争いになり、一人の軍曹に殴り倒されました。",
     "のちに軍曹は、家族に明かしています。周りの兵が本気で侍従を殺しそうだった、だから、とっさに殴って気を失わせたのだ、と。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "17-17",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "13-10",
+     "focus": [
+      0.75,
+      0.25
+     ],
+     "move": "close-up"
+    }
+   ],
+   "cut": "flash",
+   "why": "Lính cầm súng vây quanh: thị thần bị đánh ngã; cận mặt người lính khi kể lời viên trung sĩ."
   },
   {
    "label": "天皇",
@@ -111,7 +211,27 @@
      "text": "「自らが兵の前に出向いて諭そう」。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "2-7",
+     "focus": [
+      0.75,
+      0.35
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "23-8",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "dip",
+   "why": "Thiên hoàng trong quân phục rạng sáng; cận mặt ông khi nói câu tự ra khuyên binh lính."
   },
   {
    "label": "放送局へ",
@@ -119,7 +239,27 @@
    "headline": "粗末な袋で\n放送局へ",
    "lines": [
     "やがて反乱は崩れ、レコードは粗末な袋に入れられて、木炭自動車で放送局へ運ばれます。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "18-12",
+     "focus": [
+      0.35,
+      0.35
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "19-1",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "pan-right"
+    }
+   ],
+   "cut": "fade",
+   "why": "Xe chạy than củi chở chiếc đĩa; tòa nhà đài phát thanh Uchisaiwaichō."
   },
   {
    "label": "自決",
@@ -127,7 +267,27 @@
    "headline": "二重橋の前の\n芝生で",
    "lines": [
     "反乱を率いた将校は、正午を待たずに、二重橋の前の芝生で命を絶ちました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "1-3",
+     "focus": [
+      0.45,
+      0.3
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "22-5",
+     "focus": [
+      0.55,
+      0.5
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Lại gương mặt Hatanaka; cầu Nijubashi, nơi ông tự sát trên bãi cỏ trước cầu."
   },
   {
    "label": "正午",
@@ -138,7 +298,31 @@
      "text": "そして正午、反乱軍が一晩中探し続けたあの声が、日本中のラジオから流れ出しました。",
      "say": "そして正午、反乱軍が一晩中探し続けたあの声が、にほんじゅうのラジオから流れ出しました。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "2-6",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "20-6",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "zoom",
+   "why": "Trưa 15/8: người dân quỳ quanh radio giữa đống đổ nát; rồi dòng người cúi lạy trước Hoàng cung."
   }
- ]
+ ],
+ "music": {
+  "pick": "30-1",
+  "volume": 0.7
+ }
 }
