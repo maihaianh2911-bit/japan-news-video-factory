@@ -57,7 +57,8 @@
     "file:stories/media/2026-12-02-kyujo-jiken/guards-wide.jpg",
     "file:stories/media/2026-12-02-kyujo-jiken/marching-wide.jpg",
     "file:stories/media/2026-12-02-kyujo-jiken/konoe-two.jpg",
-    "file:stories/media/2026-12-02-kyujo-jiken/konoe-left.jpg"
+    "file:stories/media/2026-12-02-kyujo-jiken/konoe-left.jpg",
+    "file:stories/media/2026-12-02-kyujo-jiken/konoe-left-wide.jpg"
   ],
   "scenes": [
     {
@@ -229,13 +230,13 @@
             0.5,
             0.35
           ],
-          "move": "pull-back"
+          "move": "push-in"
         },
         {
-          "pick": "38-1",
+          "pick": "39-1",
           "focus": [
             0.5,
-            0.35
+            0.33
           ],
           "move": "push-in"
         }
@@ -284,6 +285,15 @@
       ],
       "photo": [
         {
+          "pick": "10-2",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pull-back",
+          "depth": false
+        },
+        {
           "pick": "18-12",
           "focus": [
             0.35,
@@ -301,7 +311,7 @@
         }
       ],
       "cut": "fade",
-      "why": "Xe chạy than củi chở chiếc đĩa; tòa nhà đài phát thanh Uchisaiwaichō."
+      "why": "Đĩa ghi âm được mang đi: đĩa, xe chạy than củi, rồi tòa nhà đài phát thanh."
     },
     {
       "label": "自決",
