@@ -9476,5 +9476,39 @@
   "ranked": true,
   "candidates": 24,
   "left_out": 0
+ },
+ {
+  "k": 45,
+  "query": "file:stories/media/2026-12-02-edo-dokushin/yuya-otoko.jpg",
+  "results": [
+   {
+    "title": "yuya-otoko.jpg",
+    "page": "",
+    "width": 476,
+    "height": 963,
+    "license": "",
+    "license_url": "",
+    "artist": "jk-tokyo.tv",
+    "description": "composed from other pictures: stories/media/2026-12-02-edo-dokushin/yuya-otoko.jpg",
+    "file": "45-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 46,
+  "query": "file:stories/media/2026-12-02-edo-dokushin/utamaro-nuno.jpg",
+  "results": [
+   {
+    "title": "utamaro-nuno.jpg",
+    "page": "",
+    "width": 506,
+    "height": 900,
+    "license": "",
+    "license_url": "",
+    "artist": "ja.ukiyo-e.org",
+    "description": "composed from other pictures: stories/media/2026-12-02-edo-dokushin/utamaro-nuno.jpg",
+    "file": "46-1.jpg"
+   }
+  ]
  }
 ]
