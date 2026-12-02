@@ -62,6 +62,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [hiraga-gennai](hiraga-gennai/README.md) | 1 |
 | [hisahito](hisahito/README.md) | 8 |
 | [hisai-omimai](hisai-omimai/README.md) | 18 |
+| [hojo-ujiyasu](hojo-ujiyasu/README.md) | 1 |
 | [hokuto-kensuke](hokuto-kensuke/README.md) | 10 |
 | [honda-soichiro](honda-soichiro/README.md) | 16 |
 | [honnoji](honnoji/README.md) | 2 |
@@ -116,6 +117,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [masako](masako/README.md) | 24 |
 | [masako-aiko](masako-aiko/README.md) | 14 |
 | [matsudaira-nobuyasu](matsudaira-nobuyasu/README.md) | 1 |
+| [matsumoto-ameichi](matsumoto-ameichi/README.md) | 3 |
 | [matsushita-konosuke](matsushita-konosuke/README.md) | 9 |
 | [michiko](michiko/README.md) | 9 |
 | [michiko-sayako](michiko-sayako/README.md) | 5 |
@@ -166,7 +168,9 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [sayako](sayako/README.md) | 4 |
 | [sayako-kuroda](sayako-kuroda/README.md) | 3 |
 | [sekigahara-1600](sekigahara-1600/README.md) | 5 |
+| [sengoku-tami](sengoku-tami/README.md) | 1 |
 | [shinkansen](shinkansen/README.md) | 9 |
+| [shio](shio/README.md) | 4 |
 | [showa-ice](showa-ice/README.md) | 14 |
 | [showa-macarthur-1945](showa-macarthur-1945/README.md) | 3 |
 | [showa-okashi](showa-okashi/README.md) | 14 |
@@ -178,8 +182,8 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [tabehoudai-chains](tabehoudai-chains/README.md) | 1 |
 | [takakura-ken](takakura-ken/README.md) | 16 |
 | [takamatsu-1582](takamatsu-1582/README.md) | 11 |
-| [takeda-katsuyori](takeda-katsuyori/README.md) | 8 |
-| [takeda-shingen](takeda-shingen/README.md) | 29 |
+| [takeda-katsuyori](takeda-katsuyori/README.md) | 9 |
+| [takeda-shingen](takeda-shingen/README.md) | 32 |
 | [takenaka-hanbei](takenaka-hanbei/README.md) | 7 |
 | [thai-people](thai-people/README.md) | 1 |
 | [thailand](thailand/README.md) | 2 |
@@ -195,7 +199,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [tsukiyama-dono](tsukiyama-dono/README.md) | 1 |
 | [ueda-1600](ueda-1600/README.md) | 1 |
 | [ueda-castle](ueda-castle/README.md) | 4 |
-| [uesugi-kenshin](uesugi-kenshin/README.md) | 1 |
+| [uesugi-kenshin](uesugi-kenshin/README.md) | 7 |
 | [unagi](unagi/README.md) | 5 |
 | [unzen-1991](unzen-1991/README.md) | 1 |
 | [us-auto](us-auto/README.md) | 2 |

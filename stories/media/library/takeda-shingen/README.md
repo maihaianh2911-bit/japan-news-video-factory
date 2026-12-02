@@ -35,3 +35,6 @@ Dùng trong kịch bản bằng tìm kiếm `file:stories/media/library/takeda-s
 | `saijosan-view-kawanakajima.jpg` | Núi Saijo nhìn xuống bình nguyên Kawanakajima hôm nay | 1200×904 | chunichi.co.jp | 2026-11-24-shingen-top3 |
 | `grave-kofu.jpg` | Mộ Takeda Shingen ở Kōfu hôm nay | 1200×800 | ohakakiwame.jp | 2026-11-24-shingen-top3 |
 | `mikatagahara-snow-ukiyoe.jpg` | Tranh khắc gỗ trận Mikatagahara giữa tuyết | 1280×720 | mag.japaaan.com | 2026-11-24-shingen-top3 |
+| `kuniyoshi-seated-fan.jpg` | Tranh Kuniyoshi 本朝武優鏡: Shingen áo hồng cầm quạt chỉ huy, mặt lớn ở trên | 800×800 | ukiyoe-takei.com | 2026-12-02-kenshin-shio |
+| `kawanakajima-statue-hachimansha.jpg` | Ảnh tượng đồng Kenshin trên ngựa chém Shingen ngồi đỡ bằng quạt, 八幡社 川中島 | 2400×1802 | ameblo.jp | 2026-12-02-kenshin-shio |
+| `kawanakajima-kumiuchi-print.jpg` | Tranh 川中島大合戦組討盡: các võ sĩ vật nhau giữa trận | 1664×2400 | ukiyoe.yamabosi.jp | 2026-12-02-kenshin-shio |

@@ -14,3 +14,4 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `drama-ieyasu-red-helmet-sword.jpg` | Phim どうする家康: tướng Takeda mũ lông đỏ giơ kiếm (cảnh cuối của Katsuyori) | 800×533 | billboard-japan.com | 2026-11-27-nagashino |
 | `drama-ieyasu-speech-shouting.jpg` | Phim どうする家康 tập 22: tướng Takeda gào lên khi xuất trận | 1200×805 | news.allabout.co.jp | 2026-11-27-nagashino |
 | `keitokuin-today.jpg` | Chùa Keitoku-in (景徳院), nơi Katsuyori tự sát năm 1582 | 2049×1537 | favoriteslibrary-castletour.com | 2026-11-27-nagashino |
+| `portrait-seated-fan.jpg` | Chân dung Katsuyori ngồi, quạt vàng (Commons) | 960×1248 | Unknown authorUnknown author / Public domain | 2026-12-02-kenshin-shio |
