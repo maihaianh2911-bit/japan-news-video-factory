@@ -32,10 +32,10 @@
       ],
       "photo": [
         {
-          "pick": "29-1",
+          "pick": "38-1",
           "focus": [
-            0.45,
-            0.3
+            0.5,
+            0.05
           ],
           "move": "push-in"
         }
@@ -103,10 +103,10 @@
       ],
       "photo": [
         {
-          "pick": "10-5",
+          "pick": "9-5",
           "focus": [
-            0.5,
-            0.25
+            0.3,
+            0.2
           ],
           "move": "push-in"
         },
@@ -137,12 +137,12 @@
         }
       ],
       "cut": "dip",
-      "why": "Bức chân dung cuối, tờ thông báo huỷ buổi diễn ở Osaka, Shinobu lặng người, chuyến bay từ Paris."
+      "why": "Miho hát ở Billboard Live, tờ thông báo huỷ buổi diễn ở Osaka, Shinobu lặng người, chuyến bay từ Paris."
     },
     {
       "label": "10年ぶり",
       "era": "2024年12月",
-      "headline": "「ぶーちゃん？」",
+      "headline": "10年ぶりの\n再会",
       "lines": [
         "およそ10年ぶりに会う20歳の甥は、マスクを外して、叔母に声をかけます。「ぶーちゃん？」",
         "そして、眠る母の手を握り、静かに寄り添いました。"
@@ -293,12 +293,12 @@
         }
       ],
       "cut": "dip",
-      "why": "Paris, chuyến bay về, chiếc bánh táo Miho tự làm cho cháu mang lên máy bay."
+      "why": "Paris, chuyến bay về Nhật, chiếc bánh táo Miho tự làm cho em gái mang lên máy bay."
     },
     {
       "label": "お盆",
       "era": "2026年 お盆",
-      "headline": "「ありがとう！」",
+      "headline": "お盆に\n焼いたパイ",
       "lines": [
         {
           "text": "今年のお盆、忍は、そのアップルパイを焼いて供え、パリの甥に知らせます。",
@@ -308,19 +308,13 @@
       ],
       "photo": [
         {
-          "pick": "15-2",
-          "focus": [
-            0.5,
-            0.6
-          ],
+          "pick": "39-1",
+          "fit": "contain",
           "move": "push-in"
         },
         {
           "pick": "31-1",
-          "focus": [
-            0.5,
-            0.6
-          ],
+          "fit": "contain",
           "move": "push-in"
         }
       ],
@@ -365,7 +359,9 @@
     "web:中山忍 アップルパイ 姉 思い出 2026",
     "page:https://mainichikirei.jp/article/20260724dog00m100003000a.html",
     "page:https://www.huffingtonpost.jp/entry/story_jp_6a645b2fe4b089c330669bbc",
-    "page:https://www.sanspo.com/article/20260724-5HKWDY2RVJP4PIZANHSOWHWS74/"
+    "page:https://www.sanspo.com/article/20260724-5HKWDY2RVJP4PIZANHSOWHWS74/",
+    "file:stories/media/2026-12-02-nakayama-miho-2nen/hook-sisters-tall.jpg",
+    "file:stories/media/2026-12-02-nakayama-miho-2nen/pie-whole.jpg"
   ],
   "masthead": "中山美穂の妹と息子",
   "music": {
