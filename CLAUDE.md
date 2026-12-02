@@ -464,6 +464,14 @@ deleted (common rule 18).
     face large in the upper half (`stories/media/2026-12-01-showa-macarthur/hook-showa.jpg`), then MacArthur in the same
     room; 18 pictures in 65 s; the owner's flute. Its picks are in the library (`showa-macarthur-1945`, `macarthur`,
     `showa-tenno`, `postwar-1945`).
+- **Less gripping than the MacArthur video** (owner, 2/12/2026, of `2026-12-02-showa-insuji`, issue #136, the Shōwa
+  emperor at the orphans' temple 因通寺 in 1949: "khá ổn, nhưng chưa cuốn bằng video trc về thiên hoàng showa"). Its
+  hook was the owner's own plain statement (「昭和天皇は、戦争孤児たちが引き取られた佐賀の寺を訪ね、涙を流しました。」,
+  after Claude's teasing hook was found too long). Claude's reading, told to the owner, not a rule: the first line
+  gave the outcome (he wept) with no danger and no other side; the threat (the men with banners, one with a dagger)
+  came only at second 35; two stories in one video (the girl, then the slope), the peak in the middle; no little-known
+  turn at the end and no anchoring real photograph (none of the girl). For such a story, open on the other side and
+  the danger (the man with the dagger waiting) and tell the gentle scene as what broke him; keep one thread.
 - **To start from**: a story with a love, couple or mother-and-child side leads with it in the first line (owner,
   17/11/2026: `masako-rikon` was the only video with views); one moment a video (a whole life is the `ts` kind's);
   the owner's model script of 24/11/2026 ("When the owner sends an original video").
