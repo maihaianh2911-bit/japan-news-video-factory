@@ -1,7 +1,7 @@
 {
  "title": "「敵に塩を送る」謙信と信玄",
  "date": "2026-12-02",
- "stage": "find",
+ "stage": "render",
  "issue": 147,
  "style": "jidai",
  "kicker": "戦国の物語",
@@ -404,8 +404,8 @@
      "pick": "32-1",
      "move": "push-in",
      "focus": [
-      0.5,
-      0.4
+      1,
+      0.77
      ]
     },
     {
@@ -420,5 +420,9 @@
    "cut": "page",
    "why": "Nhảy về hôm nay ở Matsumoto: đá buộc bò, chợ đầu năm, rồi tấm cờ “あめ市”."
   }
- ]
+ ],
+ "music": {
+  "pick": "1-3",
+  "volume": 0.7
+ }
 }

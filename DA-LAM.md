@@ -99,7 +99,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 02/12/2026 | 西城秀樹が亡くなって8年、妻と3人の子どもの今 | Series kênh 3: gia đình Saijo Hideki 8 năm sau khi ông mất — đột quỵ 2003, chống gậy hát YOUNG MAN, con trai 14 tuổi khiêng quan tài, 2025 mặc đồ của cha hát Blue Sky Blue | #141 | `2026-12-02-saijo-hideki-8nen` |
 | 02/12/2026 | 中山美穂が亡くなって2年、妹と一人息子の今 | Series kênh 3: em gái Shinobu và con trai của Nakayama Miho 2 năm sau khi chị mất — con ở lại Paris năm 2014, Shinobu đưa chị về nhà và gọi cháu về sau 10 năm, cháu gọi dì "Bu-chan?" và nắm tay mẹ, dì gói onigiri cho cháu mang về, Obon 2026 nướng bánh táo của chị, cháu nhắn "ありがとう！" | #145 | `2026-12-02-nakayama-miho-2nen` |
 
-## Lịch sử (22 video)
+## Lịch sử (23 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -125,6 +125,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 30/11/2026 | 備中高松城の水攻め | Hideyoshi dìm thành Takamatsu, thành chủ Muneharu tự sát trên thuyền | #114 | `2026-11-30-takamatsu-mizuzeme` |
 | 01/12/2026 | 第二次上田合戦 二千五百で三万八千を足止めした真田昌幸 | Sanada Masayuki 2.500 quân giữ chân 38.000 quân Hidetada, khiến ông trễ trận Sekigahara | #122 | `2026-11-30-ueda-gassen` |
 | 02/12/2026 | 16人で稲葉山城を乗っ取った竹中半兵衛 | Takenaka Hanbei chiếm thành Inabayama chỉ với 16 người, rồi trả thành và vào núi ở ẩn | #138 | `2026-12-02-hanbei-inabayama` |
+| 02/12/2026 | 「敵に塩を送る」謙信と信玄 | Câu "gửi muối cho kẻ thù" sinh ra từ chuyện Kenshin bán muối cho nước của kẻ thù Shingen khi Kai bị cắt muối; Shingen dặn con dựa vào Kenshin, Kenshin khóc khi Shingen mất; Matsumoto nay vẫn có chợ あめ市 | #147 | `2026-12-02-kenshin-shio` |
 
 ## Luật ngầm (1 video)
 
@@ -190,7 +191,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | --- | --- | --- | --- | --- |
 | 29/11/2026 | なぜ円安は止まらないのか 4つの理由 | Vì sao đồng yên mất giá mãi: lãi suất, năng lượng, thâm hụt kỹ thuật số, NISA (video thử đầu tiên của kênh) | #108 | `2026-11-29-enyasu-naze` |
 
-## Đời sống thời Edo (5 video) — kênh 6 (Lịch sử B; video Diogenes là video thử dạng khác, kênh vẫn làm Edo)
+## Đời sống thời Edo (4 video) — kênh 6 (Lịch sử B; video Diogenes là video thử dạng khác, kênh vẫn làm Edo)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -198,9 +199,8 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 01/12/2026 | 白いご飯が生んだ病「江戸わずらい」 | Dân Edo ăn cơm trắng 5 hợp mỗi ngày nên mắc 'bệnh Edo' (tê phù), về quê thì khỏi; tướng quân Iemochi chết vì nó năm 21 tuổi, 30/31 răng sâu (kịch bản mẫu của kênh 6) | #128 | `2026-12-01-edo-wazurai` |
 | 02/12/2026 | 嫁をもらえなかった江戸の男たち | Edo 300 năm trước: 32 vạn đàn ông, 18 vạn phụ nữ; người học việc chưa lên quản lý thì chưa được lấy vợ, phụ nữ được chọn chồng, đàn ông ăn quán vỉa hè, thuê cả khố | #137 | `2026-12-02-edo-dokushin` |
 | 02/12/2026 | アレクサンドロス大王がうらやんだ男、ディオゲネス | Alexander Đại đế chỉ ghen tị với Diogenes sống trong cái chum: "tránh ra, che nắng của tôi", "nếu ta không phải Alexander, ta muốn làm Diogenes"; vứt cả cái chén, cầm đèn giữa ban ngày tìm người, bị bán làm nô lệ; hai người chết cùng ngày (video đầu dạng chuyện lịch sử thế giới + bài học, khung vuông) | #142 | `2026-12-02-diogenes` |
-| 02/12/2026 | 土用の丑の日のうなぎは、客の来ない店から始まった | Tục ăn lươn ngày Sửu mùa hè bắt đầu từ một quán lươn ế khách: Hiraga Gennai bảo dán giấy 「本日、土用丑の日」, người Edo tin ăn món có chữ 'u' thì không bị ốm mùa hè; nhưng nghìn năm trước Ōtomo no Yakamochi đã làm thơ khuyên bạn gầy ăn lươn, 'đừng để nước cuốn trôi' | #149 | `2026-12-02-doyo-unagi` |
 
-## Bí ẩn Nhật Bản top 3 (3 video)
+## Bí ẩn Nhật Bản top 3 (2 video)
 
 Kênh mới từ 30/11/2026 (khung `nazo`, `CLAUDE.md` block 10). Mỗi video thêm một dòng, ghi cả ba bí mật trong cột "Ý chính"
 (một bí mật đã kể thì không kể lại ở video khác).
@@ -209,7 +209,6 @@ Kênh mới từ 30/11/2026 (khung `nazo`, `CLAUDE.md` block 10). Mỗi video th
 | --- | --- | --- | --- | --- |
 | 01/12/2026 | 見てはいけない日本の秘密3選 | (1) kiếm Kusanagi: đến Thiên hoàng cũng không được nhìn, bị trộm năm 668, quẻ bói "lời nguyền của kiếm"; (2) cột thiêng 心御柱 dưới sàn đền Ise: lễ nửa đêm, không chống đỡ gì, túp lều trên đất cũ; (3) đảo Kudaka: không mang đá ra khỏi đảo, lễ Izaiho 12 năm một lần dừng từ 1978, 2026 lại là năm Ngọ | #132 | `2026-12-01-nazo-miteha` |
 | 02/12/2026 | 触れてはいけない日本の秘密3選 | (1) gò mộ Masakado ở Ōtemachi: công ty kê bàn không quay lưng về gò mộ, sau động đất 1923 Bộ Tài chính phá gò thì bộ trưởng và quan chức lần lượt chết; (2) đảo Ōkunoshima: bị xoá khỏi bản đồ thời chiến, làm khí độc từ 1929, nay có hàng trăm con thỏ; (3) núi Miwa: chính ngọn núi là thần, chỉ người đeo băng trắng được leo, cấm chụp ảnh và ăn uống, đền Ōmiwa không có chính điện | #135 | `2026-12-02-nazo-fureteha` |
-| 02/12/2026 | 破ってはいけない日本の掟3選 | (1) núi Ōmine: cổng 「女人結界」 cấm phụ nữ, tu đu người ra vách đá, Minh Trị ra lệnh bỏ năm 1872 nhưng núi vẫn giữ luật 1300 năm; (2) Miyajima: xưa cấm sinh con và chôn người trên đảo, nay vẫn không có mộ, người chết chôn ở bờ bên kia; (3) đền Izumo: tháng thần tụ về người dân sống lặng lẽ, chính điện tương truyền cao 48 m, năm 2000 đào được cột 3 thân tuyết tùng đường kính 3 m | #148 | `2026-12-02-nazo-yaburuna` |
 
 ## Vụ án chấn động (2 video)
 
