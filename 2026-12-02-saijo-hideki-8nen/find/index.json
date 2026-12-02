@@ -5580,5 +5580,56 @@
     "sharp": 8
    }
   ]
+ },
+ {
+  "k": 29,
+  "query": "file:stories/media/2026-12-02-saijo-hideki-8nen/shinnosuke-bluesky.jpg",
+  "results": [
+   {
+    "title": "shinnosuke-bluesky.jpg",
+    "page": "",
+    "width": 595,
+    "height": 445,
+    "license": "",
+    "license_url": "",
+    "artist": "BS日テレ『現役歌王JAPAN』（YouTube公式）",
+    "description": "composed from other pictures: stories/media/2026-12-02-saijo-hideki-8nen/shinnosuke-bluesky.jpg",
+    "file": "29-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 30,
+  "query": "file:stories/media/2026-12-02-saijo-hideki-8nen/hook-family.jpg",
+  "results": [
+   {
+    "title": "hook-family.jpg",
+    "page": "",
+    "width": 1200,
+    "height": 733,
+    "license": "",
+    "license_url": "",
+    "artist": "産経新聞（sankei.com）",
+    "description": "composed from other pictures: stories/media/2026-12-02-saijo-hideki-8nen/hook-family.jpg",
+    "file": "30-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 31,
+  "query": "file:stories/media/2026-12-02-saijo-hideki-8nen/youngman-arms.jpg",
+  "results": [
+   {
+    "title": "youngman-arms.jpg",
+    "page": "",
+    "width": 714,
+    "height": 513,
+    "license": "",
+    "license_url": "",
+    "artist": "デイリー新潮（dailyshincho.jp）",
+    "description": "composed from other pictures: stories/media/2026-12-02-saijo-hideki-8nen/youngman-arms.jpg",
+    "file": "31-1.jpg"
+   }
+  ]
  }
 ]
