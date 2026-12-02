@@ -1,0 +1,148 @@
+{
+ "title": "戦争孤児の寺で涙を流した昭和天皇",
+ "issue": 136,
+ "style": "album",
+ "source": "調寛雅『天皇さまが泣いてござった』ほか",
+ "date": "2026-12-02",
+ "stage": "find",
+ "kicker": "皇室の物語",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "wiki:昭和天皇",
+  "wiki:基山町",
+  "page:https://senthugu-kagoshima.com/2457/",
+  "page:https://shinjihi.hatenablog.com/entry/2022/01/04/151400",
+  "page:https://ameblo.jp/hoshusaisei/entry-10857487913.html",
+  "web:因通寺 基山町 昭和天皇 行幸 洗心寮 写真 => the Japanese emperor Hirohito in a suit visiting a Buddhist temple with children in 1949",
+  "web:因通寺 基山 寺 => a Japanese Buddhist temple on a hillside",
+  "web:昭和天皇 巡幸 1949 佐賀 => Emperor Hirohito in a suit and hat greeting people in 1949",
+  "web:昭和天皇 巡幸 子ども 声をかける 帽子 => Emperor Hirohito bending to speak to children, late 1940s photograph",
+  "web:昭和天皇 戦後巡幸 背広 ソフト帽 肖像 => portrait of Emperor Hirohito in a suit and soft hat after the war, face clear",
+  "web:戦災孤児 施設 1940年代 子どもたち 写真 => Japanese war orphans in an orphanage in the late 1940s",
+  "web:戦災孤児 少女 昭和20年代 写真 => a little Japanese orphan girl in the late 1940s, black and white photograph",
+  "web:位牌 仏壇 白木 => Japanese Buddhist memorial tablets on an altar",
+  "web:引き揚げ 母子 引揚船 遺骨 1946 => Japanese mothers and children repatriated from Manchuria in 1946",
+  "web:満州 引き揚げ 子ども 1946 写真 => Japanese refugee children leaving Manchuria in 1946",
+  "web:ソ満国境 関東軍 兵士 1945 => Japanese soldiers at the Soviet-Manchurian border in 1945",
+  "web:お寺 仏像 子ども 合掌 昭和 => a Japanese child with joined hands before a Buddha statue, old photograph",
+  "web:畳 和室 寺 障子 => an empty Japanese tatami room in a temple with shoji screens",
+  "web:シベリア抑留 引き揚げ 舞鶴 1949 復員 => repatriated Japanese men from Siberia arriving at Maizuru port in 1949",
+  "web:むしろ旗 戦後 デモ 1949 => a postwar Japanese protest with straw-mat banners",
+  "web:昭和天皇 巡幸 群衆 坂道 => Emperor Hirohito walking among crowds on a road in the late 1940s",
+  "web:昭和天皇 巡幸 帽子を取る お辞儀 => Emperor Hirohito taking off his hat and bowing to people",
+  "web:昭和天皇 巡幸 引揚者 遺族 => Emperor Hirohito speaking with repatriated people after the war",
+  "web:三谷隆信 侍従長 => portrait of the Japanese chamberlain Mitani Takanobu",
+  "music:file:stories/media/music/owner-flute-1-long.mp3",
+  "file:stories/media/library/showa-tenno/postwar-reading-microphone.jpg"
+ ],
+ "scenes": [
+  {
+   "label": "涙",
+   "era": "昭和24年",
+   "headline": "戦争孤児の寺へ",
+   "lines": [
+    {
+     "text": "昭和天皇は、戦争孤児たちが引き取られた佐賀の寺を訪ね、涙を流しました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "巡幸",
+   "era": "佐賀・基山",
+   "headline": "「おいくつ」と\n声をかけて",
+   "lines": [
+    "天皇は、子どもたち一人ひとりに「おいくつ」と声をかけて回ります。"
+   ]
+  },
+  {
+   "label": "位牌",
+   "era": "最後の部屋",
+   "headline": "二つの位牌を\n持った女の子",
+   "lines": [
+    "最後の部屋で、天皇は、二つの位牌を手にした女の子に目を留めました。",
+    "帽子を持ち替えて女の子の頭をなで、やさしく尋ねます。"
+   ]
+  },
+  {
+   "label": "父と母",
+   "era": "女の子の答え",
+   "headline": "父は戦死\n母は引き揚げで",
+   "lines": [
+    "「お父さん、お母さん？」",
+    "「はい。父はソ満国境で、名誉の戦死をしました。母は、引き揚げの途中で、病気で亡くなりました」。"
+   ]
+  },
+  {
+   "label": "仏の子",
+   "era": "女の子の答え",
+   "headline": "淋しくない",
+   "lines": [
+    "「お淋しい？」",
+    {
+     "text": "「いいえ。淋しいことはありません。私は仏の子どもです」。",
+     "say": "「いいえ。さびしいことはありません。わたしはほとけのこどもです」。"
+    }
+   ]
+  },
+  {
+   "label": "涙",
+   "era": "最後の部屋",
+   "headline": "畳に落ちた涙",
+   "lines": [
+    {
+     "text": "「仏の子どもはお幸せね。これからも立派に育っておくれよ」。",
+     "say": "「ほとけのこどもはおしあわせね。これからもりっぱにそだっておくれよ」。"
+    },
+    "その目から、大粒の涙が畳に落ちました。"
+   ]
+  },
+  {
+   "label": "むしろ旗",
+   "era": "寺を出た坂の下",
+   "headline": "待ち構えた\n男たち",
+   "lines": [
+    "ところが寺を出た坂の下で、シベリア帰りの男たちが、むしろ旗を立てて待っていました。",
+    "その一人の懐には短剣が隠されていました。"
+   ]
+  },
+  {
+   "label": "恨み",
+   "era": "坂の下",
+   "headline": "恨んでいた\n引き揚げ者",
+   "lines": [
+    "天皇が男たちに深々と頭を下げると、一人の引き揚げ者が言いました。",
+    "「天皇陛下さまを、恨みました。しかし、天皇陛下さまも苦しんでいらっしゃることが、今、わかりました」。"
+   ]
+  },
+  {
+   "label": "号泣",
+   "era": "坂の下",
+   "headline": "泣き伏した男",
+   "lines": [
+    "そのとき、むしろ旗の男が、地面に手をついて泣き伏します。",
+    "「こんなはずじゃなかった。俺が間違っておった」。"
+   ]
+  },
+  {
+   "label": "天皇",
+   "era": "坂の下",
+   "headline": "動かなかった\n天皇",
+   "lines": [
+    "天皇は、侍従長に促されるまで、泣きじゃくる男たちの前を動きませんでした。"
+   ]
+  }
+ ]
+}
