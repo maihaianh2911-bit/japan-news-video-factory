@@ -23,3 +23,10 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `sushi-today.jpg` | Đĩa sushi hôm nay trên nền trắng | 2005×1504 | onodera-group.com | 2026-12-02-edo-dokushin |
 | `sushi-tempura-today.jpg` | Mâm sushi và tempura hôm nay | 1000×1000 | ozmall.co.jp | 2026-12-02-edo-dokushin |
 | `sumidagawa-shirozake.jpg` | Tranh quán rượu 隅田川志ろ酒: đàn ông uống rượu (國酒デジタルミュージアム) | 1024×740 | kokushu-museum.com | 2026-12-02-edo-dokushin |
+| `unagi-yatai-kabayaki.jpg` | Tranh Edo: người phụ nữ bán lươn nướng ở quầy (瀬田前かばやき) | 1845×1200 | guide.michelin.com | 2026-12-02-doyo-unagi |
+| `unagiya-kyou-ushinohi.jpg` | Tranh Edo: thợ lươn một mình trong quán, biển 「今日うしの日」 trước cửa | 1689×1296 | benricho.org | 2026-12-02-doyo-unagi |
+| `ryogoku-yoru-suzumi.jpg` | Tranh ba tờ: đêm hè hóng mát bên cầu Ryōgoku, các cô gái gảy shamisen | 1645×800 | syokubunka.or.jp | 2026-12-02-doyo-unagi |
+| `unagiya-kyaku-nigiwai.jpg` | Trang sách Edo: khách chen nhau ở quán lươn | 1993×2104 | ameblo.jp | 2026-12-02-doyo-unagi |
+| `hiroshige-arai-kabayaki.jpg` | Hiroshige, Tōkaidō Arai: cô gái mời món lươn nướng (名物蒲焼) | 1388×2048 | x.com | 2026-12-02-doyo-unagi |
+| `ookabayaki-kanban.jpg` | Tranh ba tờ: quán lươn treo biển lớn 大蒲焼, các cô gái và khách | 1640×800 | syokubunka.or.jp | 2026-12-02-doyo-unagi |
+| `hiroshige-miyatogawa-unagi.jpg` | Hiroshige, 東都宮戸川之図: người lội sông bắt lươn giữa lau sậy | 1656×1100 | magazine.palacehoteltokyo.com | 2026-12-02-doyo-unagi |

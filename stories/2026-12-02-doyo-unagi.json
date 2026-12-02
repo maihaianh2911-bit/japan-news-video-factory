@@ -1,36 +1,347 @@
 {
  "title": "土用の丑の日のうなぎは、客の来ない店から始まった",
  "date": "2026-12-02",
- "stage": "find",
+ "stage": "render",
  "issue": 149,
  "style": "full",
  "kicker": "江戸の暮らし",
  "voice": 2.4,
- "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15},
- "fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance": true},
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
  "scenes": [
-  {"label": "丑の日", "era": "江戸の夏", "headline": "うなぎの丑の日は\n客の来ない店から",
-   "lines": [{"text": "土用の丑の日にうなぎを食べる習慣は、実は、客の来ないうなぎ屋の主人から始まりました。", "say": "どようのうしのひにうなぎをたべるしゅうかんは、じつは、きゃくのこないうなぎやのしゅじんからはじまりました。", "quote": true}]},
-  {"label": "夏のうなぎ", "era": "うなぎの旬", "headline": "旬は\n秋から冬",
-   "lines": ["うなぎの旬は、脂ののる秋から冬です。", "夏のうなぎはやせて味が落ちるため、店に客が寄りつきませんでした。"]},
-  {"label": "源内", "era": "ある夏", "headline": "発明家\n平賀源内",
-   "lines": [{"text": "ある夏、困り果てた主人は、発明家の平賀源内に、知恵を借りに行きました。", "say": "あるなつ、こまりはてたしゅじんは、はつめいかのひらがげんないに、ちえをかりにいきました。"}]},
-  {"label": "貼り紙", "era": "うなぎ屋の店先", "headline": "本日\n土用丑の日",
-   "lines": [{"text": "源内は、「本日、土用丑の日」と大きく書いた紙を、店の前に貼り出させました。", "say": "げんないは、「ほんじつ、どよううしのひ」とおおきくかいたかみを、みせのまえにはりださせました。"}]},
-  {"label": "「う」", "era": "江戸の言い伝え", "headline": "「う」のつくもので\n夏負けしない",
-   "lines": ["江戸には、丑の日に「う」のつくものを食べると、夏負けしないという言い伝えがありました。", "うどんに、梅干しに、うり。"]},
-  {"label": "のれん", "era": "丑の日", "headline": "うなぎも\n「う」がつく",
-   "lines": ["うなぎも「う」がつく。", "そう気づいた人々が、次々にのれんをくぐっていきました。"]},
-  {"label": "江戸じゅう", "era": "江戸の町", "headline": "江戸じゅうに\n広まる",
-   "lines": ["ほかの店もこぞって真似をして、丑の日のうなぎは、江戸じゅうに広まります。"]},
-  {"label": "今", "era": "今", "headline": "それから\n二百五十年",
-   "lines": ["それから二百五十年。", "今も夏が来ると、店先には「土用丑の日」ののぼりが並びます。"]},
-  {"label": "千年前", "era": "奈良時代", "headline": "源内より\n千年前",
-   "lines": [{"text": "ただ、うなぎで夏やせを防ぐという考えは、源内より千年も前からありました。", "say": "ただ、うなぎでなつやせをふせぐというかんがえは、げんないよりせんねんもまえからありました。"}]},
-  {"label": "万葉集", "era": "万葉集", "headline": "大伴家持の\nうなぎの歌",
-   "lines": [{"text": "万葉集の歌人、大伴家持は、やせっぽちの友人、石麻呂に、こんな歌を贈っています。", "say": "まんようしゅうのかじん、おおとものやかもちは、やせっぽちのゆうじん、いわまろに、こんなうたをおくっています。"}, "「夏やせにいいそうだから、うなぎをとって食べなさい」。"]},
-  {"label": "次の歌", "era": "万葉集", "headline": "川に\n流されるなよ",
-   "lines": ["そして次の歌で、こう付け加えました。", "「やせていても、生きていればいい。うなぎをとろうとして、川に流されるなよ」。"]}
+  {
+   "label": "丑の日",
+   "era": "江戸の夏",
+   "headline": "うなぎの丑の日は\n客の来ない店から",
+   "lines": [
+    {
+     "text": "土用の丑の日にうなぎを食べる習慣は、実は、客の来ないうなぎ屋の主人から始まりました。",
+     "say": "どようのうしのひにうなぎをたべるしゅうかんは、じつは、きゃくのこないうなぎやのしゅじんからはじまりました。",
+     "quote": true
+    }
+   ],
+   "why": "Mở đầu: lươn xiên que nướng trên than hồng (ai cũng nhận ra), rồi tranh quầy lươn nướng thời Edo.",
+   "photo": [
+    {
+     "pick": "28-8",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "9-4",
+     "focus": [
+      0.42,
+      0.15
+     ],
+     "move": "push-in"
+    }
+   ]
+  },
+  {
+   "label": "夏のうなぎ",
+   "era": "うなぎの旬",
+   "headline": "旬は\n秋から冬",
+   "lines": [
+    "うなぎの旬は、脂ののる秋から冬です。",
+    "夏のうなぎはやせて味が落ちるため、店に客が寄りつきませんでした。"
+   ],
+   "cut": "dip",
+   "why": "Lươn sống trong chậu (mùa ngon là thu đông), rồi tranh ông thợ lươn ngồi một mình trong quán vắng.",
+   "photo": [
+    {
+     "pick": "11-6",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "9-19",
+     "focus": [
+      0.33,
+      0.5
+     ],
+     "move": "push-in"
+    }
+   ]
+  },
+  {
+   "label": "源内",
+   "era": "ある夏",
+   "headline": "発明家\n平賀源内",
+   "lines": [
+    {
+     "text": "ある夏、困り果てた主人は、発明家の平賀源内に、知恵を借りに行きました。",
+     "say": "あるなつ、こまりはてたしゅじんは、はつめいかのひらがげんないに、ちえをかりにいきました。"
+    }
+   ],
+   "cut": "slide",
+   "why": "Chân dung Hiraga Gennai, nhà phát minh: người ông chủ quán tìm đến.",
+   "photo": [
+    {
+     "pick": "12-4",
+     "focus": [
+      0.42,
+      0.38
+     ],
+     "move": "push-in"
+    }
+   ]
+  },
+  {
+   "label": "貼り紙",
+   "era": "うなぎ屋の店先",
+   "headline": "本日\n土用丑の日",
+   "lines": [
+    {
+     "text": "源内は、「本日、土用丑の日」と大きく書いた紙を、店の前に貼り出させました。",
+     "say": "げんないは、「ほんじつ、どよううしのひ」とおおきくかいたかみを、みせのまえにはりださせました。"
+    }
+   ],
+   "cut": "fade",
+   "why": "Cùng quán ấy, nay treo biển 「今日うしの日」 trước cửa.",
+   "photo": [
+    {
+     "pick": "9-19",
+     "focus": [
+      0.7,
+      0.22
+     ],
+     "move": "push-in",
+     "depth": false
+    }
+   ]
+  },
+  {
+   "label": "「う」",
+   "era": "江戸の言い伝え",
+   "headline": "「う」のつくもので\n夏負けしない",
+   "lines": [
+    "江戸には、丑の日に「う」のつくものを食べると、夏負けしないという言い伝えがありました。",
+    "うどんに、梅干しに、うり。"
+   ],
+   "cut": "page",
+   "why": "Tối hè Edo hóng mát, rồi udon, mơ muối, dưa uri: các món có chữ 'u'.",
+   "photo": [
+    {
+     "pick": "9-9",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "pan-right"
+    },
+    {
+     "pick": "15-8",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "14-6",
+     "focus": [
+      0.45,
+      0.55
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "16-17",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push-in"
+    }
+   ]
+  },
+  {
+   "label": "のれん",
+   "era": "丑の日",
+   "headline": "うなぎも\n「う」がつく",
+   "lines": [
+    "うなぎも「う」がつく。",
+    "そう気づいた人々が、次々にのれんをくぐっていきました。"
+   ],
+   "cut": "hard",
+   "why": "Khách chen nhau ở quầy lươn, rồi tranh cô gái mời món lươn nướng (名物蒲焼).",
+   "photo": [
+    {
+     "pick": "10-12",
+     "focus": [
+      0.6,
+      0.45
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "10-16",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "move": "push-in"
+    }
+   ]
+  },
+  {
+   "label": "江戸じゅう",
+   "era": "江戸の町",
+   "headline": "江戸じゅうに\n広まる",
+   "lines": [
+    "ほかの店もこぞって真似をして、丑の日のうなぎは、江戸じゅうに広まります。"
+   ],
+   "cut": "slide",
+   "why": "Tờ giữa của tranh quán lươn treo biển 大蒲焼, rồi cả Edo đông nghịt người.",
+   "photo": [
+    {
+     "pick": "9-10",
+     "focus": [
+      0.53,
+      0.5
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "31-1",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "push-in"
+    }
+   ]
+  },
+  {
+   "label": "今",
+   "era": "今",
+   "headline": "それから\n二百五十年",
+   "lines": [
+    "それから二百五十年。",
+    "今も夏が来ると、店先には「土用丑の日」ののぼりが並びます。"
+   ],
+   "cut": "zoom",
+   "why": "Hôm nay: rèm 鰻 của một quán lươn, rồi quán lươn khác treo cờ のぼり trước cửa.",
+   "photo": [
+    {
+     "pick": "18-19",
+     "focus": [
+      0.55,
+      0.45
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "18-9",
+     "focus": [
+      1.0,
+      0.5
+     ],
+     "move": "push-in"
+    }
+   ]
+  },
+  {
+   "label": "千年前",
+   "era": "奈良時代",
+   "headline": "源内より\n千年前",
+   "lines": [
+    {
+     "text": "ただ、うなぎで夏やせを防ぐという考えは、源内より千年も前からありました。",
+     "say": "ただ、うなぎでなつやせをふせぐというかんがえは、げんないよりせんねんもまえからありました。"
+    }
+   ],
+   "cut": "dip",
+   "why": "Ngược về nghìn năm trước: trang chép tay Man'yōshū.",
+   "photo": [
+    {
+     "pick": "4-6",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push-in",
+     "depth": false
+    }
+   ]
+  },
+  {
+   "label": "万葉集",
+   "era": "万葉集",
+   "headline": "大伴家持の\nうなぎの歌",
+   "lines": [
+    {
+     "text": "万葉集の歌人、大伴家持は、やせっぽちの友人、石麻呂に、こんな歌を贈っています。",
+     "say": "まんようしゅうのかじん、おおとものやかもちは、やせっぽちのゆうじん、いわまろに、こんなうたをおくっています。"
+    },
+    "「夏やせにいいそうだから、うなぎをとって食べなさい」。"
+   ],
+   "cut": "fade",
+   "why": "Tượng Ōtomo no Yakamochi, rồi đĩa lươn nướng lúc đọc câu thơ 'bắt lươn mà ăn'.",
+   "photo": [
+    {
+     "pick": "19-14",
+     "focus": [
+      0.4,
+      0.35
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "8-18",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "push-in"
+    }
+   ]
+  },
+  {
+   "label": "次の歌",
+   "era": "万葉集",
+   "headline": "川に\n流されるなよ",
+   "lines": [
+    "そして次の歌で、こう付け加えました。",
+    "「やせていても、生きていればいい。うなぎをとろうとして、川に流されるなよ」。"
+   ],
+   "cut": "fade",
+   "why": "Lại tượng Yakamochi (cùng một tượng, máy lùi ra), rồi tranh Hiroshige người lội sông bắt lươn (câu thơ 'đừng để nước cuốn trôi').",
+   "photo": [
+    {
+     "pick": "19-14",
+     "focus": [
+      0.45,
+      0.2
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "10-15",
+     "focus": [
+      0.3,
+      0.65
+     ],
+     "move": "push-in"
+    }
+   ]
+  }
  ],
  "searches": [
   "music:Chopin Nocturne piano",
@@ -65,5 +376,9 @@
   "file:stories/media/library/edo-tabemono/hiroshige-ryotei-sanya.jpg",
   "file:stories/media/library/edo-machi/hiroshige-nihonbashi-yuuhi.jpg",
   "web:やせた男 浮世絵 => a thin man, japanese woodblock print"
- ]
+ ],
+ "music": {
+  "pick": "1-1",
+  "volume": 0.7
+ }
 }

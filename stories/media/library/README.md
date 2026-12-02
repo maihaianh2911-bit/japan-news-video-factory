@@ -44,7 +44,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [edo-machi](edo-machi/README.md) | 16 |
 | [edo-nagaya](edo-nagaya/README.md) | 4 |
 | [edo-onna](edo-onna/README.md) | 5 |
-| [edo-tabemono](edo-tabemono/README.md) | 17 |
+| [edo-tabemono](edo-tabemono/README.md) | 24 |
 | [edo-zeni](edo-zeni/README.md) | 3 |
 | [energy](energy/README.md) | 3 |
 | [enthronement-parade-2019](enthronement-parade-2019/README.md) | 2 |
@@ -59,6 +59,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [hasshaku](hasshaku/README.md) | 2 |
 | [hieizan](hieizan/README.md) | 2 |
 | [hikiage](hikiage/README.md) | 4 |
+| [hiraga-gennai](hiraga-gennai/README.md) | 1 |
 | [hisahito](hisahito/README.md) | 8 |
 | [hisai-omimai](hisai-omimai/README.md) | 18 |
 | [hokuto-kensuke](hokuto-kensuke/README.md) | 10 |
@@ -110,6 +111,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [macarthur](macarthur/README.md) | 4 |
 | [mako-komuro](mako-komuro/README.md) | 5 |
 | [manchuria](manchuria/README.md) | 1 |
+| [manyoshu](manyoshu/README.md) | 1 |
 | [masakadozuka](masakadozuka/README.md) | 5 |
 | [masako](masako/README.md) | 24 |
 | [masako-aiko](masako-aiko/README.md) | 14 |
@@ -134,6 +136,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [nakayama-sisters](nakayama-sisters/README.md) | 3 |
 | [naruhito](naruhito/README.md) | 22 |
 | [naruhito-masako](naruhito-masako/README.md) | 32 |
+| [natsu-tabemono](natsu-tabemono/README.md) | 3 |
 | [nomura-sachiyo](nomura-sachiyo/README.md) | 11 |
 | [oda-nobunaga](oda-nobunaga/README.md) | 18 |
 | [oichi](oichi/README.md) | 1 |
@@ -149,6 +152,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [osaka-1615](osaka-1615/README.md) | 5 |
 | [osaka-castle](osaka-castle/README.md) | 2 |
 | [otani-yoshitsugu](otani-yoshitsugu/README.md) | 1 |
+| [otomo-no-yakamochi](otomo-no-yakamochi/README.md) | 1 |
 | [oxford](oxford/README.md) | 1 |
 | [panasonic](panasonic/README.md) | 5 |
 | [postwar-1945](postwar-1945/README.md) | 6 |
@@ -192,6 +196,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [ueda-1600](ueda-1600/README.md) | 1 |
 | [ueda-castle](ueda-castle/README.md) | 4 |
 | [uesugi-kenshin](uesugi-kenshin/README.md) | 1 |
+| [unagi](unagi/README.md) | 5 |
 | [unzen-1991](unzen-1991/README.md) | 1 |
 | [us-auto](us-auto/README.md) | 2 |
 | [warehouse](warehouse/README.md) | 1 |
