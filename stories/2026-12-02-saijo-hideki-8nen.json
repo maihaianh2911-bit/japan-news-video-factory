@@ -1,7 +1,7 @@
 {
   "title": "西城秀樹が亡くなって8年、妻と3人の子どもの今",
   "date": "2026-12-02",
-  "style": "album",
+  "style": "band",
   "kicker": "家族の物語",
   "source": "文春オンライン、デイリースポーツ、女性セブン、家庭画報、西日本スポーツ",
   "pace": {
@@ -29,7 +29,18 @@
           "text": "西城秀樹が亡くなって8年。妻と3人の子どもの、その後の暮らしです。",
           "quote": true
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "30-1",
+          "focus": [
+            0.41,
+            0
+          ],
+          "move": "push-in"
+        }
+      ],
+      "why": "Mở đầu: cả nhà Hideki ngồi trên cỏ, vợ và ba đứa con nhỏ."
     },
     {
       "label": "脳梗塞",
@@ -38,7 +49,24 @@
       "lines": [
         "2003年、48歳の秀樹は、韓国でのディナーショーの朝、脳梗塞を起こし、言葉がうまく出なくなります。",
         "妻のおなかには、2人目の子がいました。「この子のために生きなきゃ」と、リハビリを始めます。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "6-1",
+          "fit": "contain",
+          "move": "push-in"
+        },
+        {
+          "pick": "15-6",
+          "focus": [
+            0.6,
+            0.1
+          ],
+          "move": "push-in"
+        }
+      ],
+      "why": "Tháng 6/2003 Hideki nói với báo chí sau cơn nhồi máu não; rồi ông bế đứa con mới sinh.",
+      "cut": "dip"
     },
     {
       "label": "YOUNG MAN",
@@ -53,7 +81,35 @@
           "text": "2018年4月、その日もジムで「YOUNG MAN」の練習をした夜、夕食の席で倒れ、翌月、家族に見守られて63歳で旅立ちました。",
           "say": "2018年4月、その日もジムで「ヤングマン」の練習をした夜、夕食の席で倒れ、翌月、家族に見守られて63歳で旅立ちました。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "8-4",
+          "focus": [
+            0.5,
+            0.2
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "31-1",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "7-8",
+          "focus": [
+            0.4,
+            0.2
+          ],
+          "move": "push-in"
+        }
+      ],
+      "why": "Ông vẫn lên sân khấu với áo YMCA, giơ tay hát YOUNG MAN, rồi tập ở phòng tập.",
+      "cut": "fade"
     },
     {
       "label": "葬儀",
@@ -68,7 +124,40 @@
           "text": "妻の美紀さんは、一人で3人の子を育てました。翌年の納骨の日、息子たちの喪服は、もう丈が短くなっていました。",
           "say": "妻のみきさんは、一人で3人の子を育てました。翌年の納骨の日、息子たちの喪服は、もう丈が短くなっていました。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "11-4",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "11-2",
+          "focus": [
+            0.7,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "14-1",
+          "fit": "contain",
+          "move": "push-in"
+        },
+        {
+          "pick": "11-5",
+          "focus": [
+            0.5,
+            0.2
+          ],
+          "move": "push-in"
+        }
+      ],
+      "why": "Một vạn người ở tang lễ, quan tài được khiêng ra; rồi người vợ Miki và ba đứa con mặc đồ tang.",
+      "cut": "dip"
     },
     {
       "label": "長男・慎之介",
@@ -77,7 +166,32 @@
       "lines": [
         "父のすごさを知らずに育った長男は、高校2年でけがをしてサッカーができなくなり、初めて父の映像を見て、歌い始めます。",
         "大事な日には、いつも父の衣装を着ていきます。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "17-10",
+          "focus": [
+            0.45,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "2-10",
+          "focus": [
+            0.35,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "19-8",
+          "fit": "contain",
+          "move": "push-in"
+        }
+      ],
+      "why": "Cậu con trai Shinnosuke; video người cha thời trẻ; rồi cậu mặc áo da của cha.",
+      "cut": "fade"
     },
     {
       "label": "ブルースカイ ブルー",
@@ -88,7 +202,27 @@
           "text": "そして2025年夏、歌番組の決勝。父の衣装を着た慎之介が選んだのは、あの葬儀で流れていた「ブルースカイ ブルー」でした。",
           "say": "そして2025年夏、歌番組の決勝。父の衣装を着たしんのすけが選んだのは、あの葬儀で流れていた「ブルースカイブルー」でした。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "19-1",
+          "focus": [
+            0.45,
+            0.35
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "29-1",
+          "focus": [
+            0.34,
+            0.88
+          ],
+          "move": "push-in"
+        }
+      ],
+      "why": "Vòng chung kết Genyaku Kaou 2025, Shinnosuke hát Blue Sky Blue.",
+      "cut": "dip"
     }
   ],
   "searches": [
@@ -119,6 +253,14 @@
     "music:file:stories/media/music/owner-flute-1-long.mp3",
     "web:西城秀樹 1980年代 笑顔 => a smiling Japanese male singer in the 1980s, close portrait",
     "web:西城秀樹 納骨 墓 2019",
-    "page:https://times.abema.tv/articles/-/10187616"
-  ]
+    "page:https://times.abema.tv/articles/-/10187616",
+    "file:stories/media/2026-12-02-saijo-hideki-8nen/shinnosuke-bluesky.jpg",
+    "file:stories/media/2026-12-02-saijo-hideki-8nen/hook-family.jpg",
+    "file:stories/media/2026-12-02-saijo-hideki-8nen/youngman-arms.jpg"
+  ],
+  "music": {
+    "pick": "25-1",
+    "volume": 0.7
+  },
+  "masthead": "西城秀樹の家族"
 }
