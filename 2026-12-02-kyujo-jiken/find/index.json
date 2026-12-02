@@ -5641,5 +5641,39 @@
     "file": "36-1.jpg"
    }
   ]
+ },
+ {
+  "k": 37,
+  "query": "file:stories/media/2026-12-02-kyujo-jiken/konoe-two.jpg",
+  "results": [
+   {
+    "title": "konoe-two.jpg",
+    "page": "",
+    "width": 749,
+    "height": 1424,
+    "license": "",
+    "license_url": "",
+    "artist": "南日本新聞 (373news.com)",
+    "description": "composed from other pictures: stories/media/2026-12-02-kyujo-jiken/konoe-two.jpg",
+    "file": "37-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 38,
+  "query": "file:stories/media/2026-12-02-kyujo-jiken/konoe-left.jpg",
+  "results": [
+   {
+    "title": "konoe-left.jpg",
+    "page": "",
+    "width": 691,
+    "height": 1424,
+    "license": "",
+    "license_url": "",
+    "artist": "南日本新聞 (373news.com)",
+    "description": "composed from other pictures: stories/media/2026-12-02-kyujo-jiken/konoe-left.jpg",
+    "file": "38-1.jpg"
+   }
+  ]
  }
 ]
