@@ -1097,7 +1097,10 @@ dựng"): 「正直高いけどクソ買うべき3coinsの神商品8選（1〜4�
     renamed or deleted. (b) **The folder `kenh-9/` of the branch `video-mau`** (a branch of its own, holding only the
     model videos, so that the heavy files stay off `main`; nothing runs on a push to it) for files under 25 MB:
     https://github.com/maihaianh2911-bit/japan-news-video-factory/upload/video-mau/kenh-9.
-  - **Each morning a scheduled task starts a fresh session** that: (1) takes the oldest file of the release
+  - **Each morning (4:43 Vietnam time) a scheduled task wakes the channel 9 chat itself**, not a fresh session: the
+    first run (2/12/2026) started a fresh session, which had no GitHub access to this repository (no `add_repo`, the
+    API and the push answered 403) and made nothing; the task was then bound to the chat of channel 9, which has the
+    repository. That chat: (1) takes the oldest file of the release
     (`created_at`) whose id is not in `kenh-9/da-lam.md`, else the first `.mp4` by name of `kenh-9/` (`gh api
     "repos/maihaianh2911-bit/japan-news-video-factory/contents/kenh-9?ref=video-mau"`, the file fetched alone with
     `… contents/kenh-9/<file>?ref=video-mau` and `-H "Accept: application/vnd.github.raw"`), never the whole branch;
