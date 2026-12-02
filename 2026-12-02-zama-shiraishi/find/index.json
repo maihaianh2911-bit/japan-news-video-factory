@@ -2181,5 +2181,22 @@
     "file": "16-1.jpg"
    }
   ]
+ },
+ {
+  "k": 17,
+  "query": "file:stories/media/2026-12-02-zama-shiraishi/hook-shiraishi-tape.jpg",
+  "results": [
+   {
+    "title": "hook-shiraishi-tape.jpg",
+    "page": "",
+    "width": 1200,
+    "height": 845,
+    "license": "",
+    "license_url": "",
+    "artist": "東京新聞（tokyo-np.co.jp）の写真と産経新聞（sankei.com）の写真を合成",
+    "description": "composed from other pictures: stories/media/2026-12-02-zama-shiraishi/hook-shiraishi-tape.jpg",
+    "file": "17-1.jpg"
+   }
+  ]
  }
 ]
