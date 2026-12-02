@@ -187,7 +187,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | --- | --- | --- | --- | --- |
 | 29/11/2026 | なぜ円安は止まらないのか 4つの理由 | Vì sao đồng yên mất giá mãi: lãi suất, năng lượng, thâm hụt kỹ thuật số, NISA (video thử đầu tiên của kênh) | #108 | `2026-11-29-enyasu-naze` |
 
-## Đời sống thời Edo (4 video) — kênh 6 (Lịch sử B), từ 02/12/2026 cả chuyện lịch sử thế giới
+## Đời sống thời Edo (4 video) — kênh 6 (Lịch sử B; video Diogenes là video thử dạng khác, kênh vẫn làm Edo)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |

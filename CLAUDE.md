@@ -781,6 +781,17 @@ of the record.
   いでした。甘いものが大好きだった将軍の歯は、残っていた31本のうち、30本が虫歯でした。
   (For the ※ notes: 「一日五合」 is the figure of popular accounts; the 30 decayed teeth of 31 come from the study of
   his remains, read in retellings; Iemochi's death is taken to be 脚気衝心.)
+- **What drew views** (common rule 30; owner, 2/12/2026: "t thấy có ng xem video bệnh ăn cơm trắng rồi"; no numbers
+  yet): `2026-12-01-edo-wazurai` (#128), the model above made into a video (63.6 s, `full`). What it has: a thing every
+  viewer eats today (white rice) turned into a disease with a name of its own (江戸わずらい); a riddle of the time told
+  as people lived it (ill in Edo, well again at home, 「江戸の土が合わないのだ」) and its answer (vitamin B1 gone with the
+  bran); a famous person's surprising, physical detail as the last line (the shōgun's 30 decayed teeth of 31).
+- **A trial in another form, not taken up** (2/12/2026): after three Vietnamese talking-head shorts the owner sent (a
+  world-history anecdote and a one-line lesson), one video was made in that form, `2026-12-02-diogenes` (#142,
+  Alexander and Diogenes, 63.0 s), in the frame `"style": "square"` made for it (the quote fixed at the top, the
+  picture in a 1:1 square on its own blurred copy, the captions under it; it stays in the engine). The same day the
+  owner kept the channel as it was: "kênh lịch sử B này khả năng vẫn làm như cũ đc". The rules above stand; no rule
+  of the trial was written.
 
 ### 4 and 5. Hidden rules and traditional life; the truth behind places and haunting real photographs — NOT A CHANNEL
 - "Luật ngầm & Đời sống truyền thống Nhật Bản" (seal `日本の掟`) and "Sự thật đằng sau những địa danh & bức ảnh
