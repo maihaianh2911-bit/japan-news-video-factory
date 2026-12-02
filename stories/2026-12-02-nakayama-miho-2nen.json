@@ -1,7 +1,7 @@
 {
   "title": "中山美穂が亡くなって2年、妹と一人息子の今",
   "date": "2026-12-02",
-  "style": "album",
+  "style": "band",
   "kicker": "家族の物語",
   "source": "女性セブン、デイリースポーツ、ORICON NEWS、J-CAST、NEWSポストセブン",
   "pace": {
@@ -29,7 +29,18 @@
           "text": "中山美穂が亡くなって2年。残された妹と、一人息子の、その後の暮らしです。",
           "quote": true
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "29-1",
+          "focus": [
+            0.45,
+            0.3
+          ],
+          "move": "push-in"
+        }
+      ],
+      "why": "Mở đầu: Miho và em gái Shinobu cười bên nhau — hai người của câu chuyện."
     },
     {
       "label": "離婚",
@@ -41,7 +52,43 @@
           "say": "2014年、離婚した美穂は、10歳の息子をパリに残し、にほんへ戻ります。"
         },
         "会えない日々を、彼女は「体の一部がもぎ取られた感じ」と書いていました。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "6-3",
+          "focus": [
+            0.6,
+            0.15
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "18-17",
+          "focus": [
+            0.5,
+            0.55
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "8-1",
+          "focus": [
+            0.55,
+            0.05
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "11-3",
+          "focus": [
+            0.45,
+            0.4
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Ly hôn với Tsuji, đứa con ở lại Paris, Miho một mình về Nhật năm 2014; rồi gương mặt buồn của cô."
     },
     {
       "label": "突然の別れ",
@@ -53,7 +100,44 @@
           "text": "妹の忍は、姉を家に連れて帰り、パリにいる甥を呼び寄せました。",
           "say": "妹のしのぶは、姉を家に連れて帰り、パリにいる甥を呼び寄せました。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "10-5",
+          "focus": [
+            0.5,
+            0.25
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "10-6",
+          "focus": [
+            0.5,
+            0.15
+          ],
+          "move": "push-in",
+          "depth": false
+        },
+        {
+          "pick": "12-1",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "pan-left"
+        },
+        {
+          "pick": "19-4",
+          "focus": [
+            0.5,
+            0.6
+          ],
+          "move": "pan-right"
+        }
+      ],
+      "cut": "dip",
+      "why": "Bức chân dung cuối, tờ thông báo huỷ buổi diễn ở Osaka, Shinobu lặng người, chuyến bay từ Paris."
     },
     {
       "label": "10年ぶり",
@@ -62,7 +146,35 @@
       "lines": [
         "およそ10年ぶりに会う20歳の甥は、マスクを外して、叔母に声をかけます。「ぶーちゃん？」",
         "そして、眠る母の手を握り、静かに寄り添いました。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "14-4",
+          "focus": [
+            0.7,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "22-9",
+          "focus": [
+            0.5,
+            0.55
+          ],
+          "move": "close-up"
+        },
+        {
+          "pick": "9-15",
+          "focus": [
+            0.55,
+            0.3
+          ],
+          "move": "pull-back"
+        }
+      ],
+      "cut": "fade",
+      "why": "Người dì được gọi 'Bu-chan', đôi tay nắm lấy nhau, người mẹ đang ngủ yên."
     },
     {
       "label": "おにぎり",
@@ -74,7 +186,35 @@
           "say": "パリへ帰る甥に、しのぶはおにぎりを持たせます。"
         },
         "パリから届いたメッセージは、「離れて暮らしているけど、ぶーちゃんは大事な家族だからね」。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "20-1",
+          "focus": [
+            0.6,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "17-13",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "14-9",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "page",
+      "why": "Nắm cơm gói mang về Paris, đêm Paris, và Shinobu mỉm cười khi nhận lời nhắn."
     },
     {
       "label": "それから",
@@ -86,23 +226,106 @@
           "say": "あれから、姉の遺骨はしのぶの家のリビングに置かれ、毎朝、お茶とご飯が供えられてきました。"
         },
         "22歳になった息子は、大学を出て、パリで一人で暮らしています。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "23-11",
+          "focus": [
+            0.6,
+            0.5
+          ],
+          "move": "pan-left"
+        },
+        {
+          "pick": "23-3",
+          "focus": [
+            0.65,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "18-18",
+          "focus": [
+            0.6,
+            0.4
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Mỗi sáng dâng trà và cơm; cậu con trai sống một mình bên khung cửa Paris."
     },
     {
       "label": "アップルパイ",
-      "era": "2026年 お盆",
+      "era": "2000年代 ― 2010年代",
       "headline": "姉の\nアップルパイ",
       "lines": [
         {
           "text": "幼い甥に会いにパリへ通っていたころ、姉は帰りの飛行機で食べてと、手作りのアップルパイを持たせてくれました。",
           "say": "幼い甥に会いにパリへかよっていたころ、姉は帰りの飛行機で食べてと、手作りのアップルパイを持たせてくれました。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "17-6",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pan-left"
         },
+        {
+          "pick": "19-10",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "21-1",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "move": "close-up"
+        }
+      ],
+      "cut": "dip",
+      "why": "Paris, chuyến bay về, chiếc bánh táo Miho tự làm cho cháu mang lên máy bay."
+    },
+    {
+      "label": "お盆",
+      "era": "2026年 お盆",
+      "headline": "「ありがとう！」",
+      "lines": [
         {
           "text": "今年のお盆、忍は、そのアップルパイを焼いて供え、パリの甥に知らせます。",
           "say": "今年のお盆、しのぶは、そのアップルパイを焼いて供え、パリの甥に知らせます。"
         },
         "返ってきたのは、ひと言でした。「ありがとう！」"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "15-2",
+          "focus": [
+            0.5,
+            0.6
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "31-1",
+          "focus": [
+            0.5,
+            0.6
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Chiếc bánh táo thật Shinobu nướng dâng chị mùa Obon, và câu trả lời của đứa cháu."
     }
   ],
   "searches": [
@@ -140,5 +363,10 @@
     "page:https://mdpr.jp/photo/detail/20310386",
     "page:https://www.sponichi.co.jp/entertainment/news/2026/07/24/kiji/20260724s00041000121000c.htm",
     "web:中山忍 アップルパイ 姉 思い出 2026"
-  ]
+  ],
+  "masthead": "中山美穂の妹と息子",
+  "music": {
+    "pick": "28-1",
+    "volume": 0.7
+  }
 }
