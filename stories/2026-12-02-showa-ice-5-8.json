@@ -1,0 +1,129 @@
+{
+  "stage": "find",
+  "title": "昭和に食べてた懐かしのアイス8選（5〜8）",
+  "date": "2026-12-02",
+  "style": "kami",
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true
+  },
+  "searches": [
+    "web:駄菓子屋 店先 昭和レトロ => a retro Japanese candy shop storefront",
+    "web:駄菓子屋 アイス 冷凍ケース 昭和 => an old shop freezer full of ice cream",
+    "web:フタバ食品 デリシャス アイス",
+    "page:https://retrox.biz/archives/13844013.html",
+    "web:デリシャス 花束アイス 昭和",
+    "web:赤城しぐれ いちご カップ",
+    "web:やわらか赤城しぐれ いちご",
+    "web:赤城乳業 赤城しぐれ 1964",
+    "web:ガリガリ君 ソーダ パッケージ",
+    "web:3色トリノ フタバ食品",
+    "web:3色トリノ アイス 断面",
+    "web:レディーボーデン バニラ パイント ロッテ",
+    "web:レディーボーデン ミニカップ バニラ",
+    "music:Joplin The Entertainer piano",
+    "music:Joplin Maple Leaf Rag piano",
+    "file:stories/media/2026-12-02-showa-ice-5-8/v-deli-meron.mp4",
+    "file:stories/media/2026-12-02-showa-ice-5-8/v-deli-yonhon.mp4",
+    "file:stories/media/2026-12-02-showa-ice-5-8/v-deli-sara.mp4",
+    "file:stories/media/2026-12-02-showa-ice-5-8/v-deli-fukuro.mp4",
+    "file:stories/media/2026-12-02-showa-ice-5-8/v-shigure-spoon.mp4",
+    "file:stories/media/2026-12-02-showa-ice-5-8/v-torino-up.mp4",
+    "file:stories/media/2026-12-02-showa-ice-5-8/v-torino-kuruma.mp4",
+    "file:stories/media/2026-12-02-showa-ice-5-8/v-borden-spoon.mp4"
+  ],
+  "scenes": [
+    {
+      "label": "昭和の懐かしアイス",
+      "headline": "懐かしのアイス8選",
+      "lines": [
+        {
+          "text": "昭和に食べてた懐かしのアイス8選（5〜8）",
+          "say": "しょうわにたべてた、なつかしのアイス、はっせん、5から8。",
+          "quote": true
+        }
+      ]
+    },
+    {
+      "label": "第5位：",
+      "headline": "デリシャス",
+      "lines": [
+        {
+          "text": "デリシャス",
+          "say": "だいごい、デリシャス。",
+          "quote": true
+        },
+        "花束みたいな袋に、色とりどりの棒アイス。",
+        "「花束アイス」とも呼ばれていたのさ。",
+        "フタバ食品の、シャーベットアイスだよ。",
+        "一本ずつ、色も味も違うんだ。",
+        "どれから食べるか、毎回まよったのさ。"
+      ],
+      "cut": "hard"
+    },
+    {
+      "label": "第6位：",
+      "headline": "赤城しぐれ",
+      "lines": [
+        {
+          "text": "赤城しぐれ",
+          "say": "だいろくい、あかぎしぐれ。",
+          "quote": true
+        },
+        "1964年生まれの、カップかき氷だよ。",
+        "発売の年に、4000万個も売れたのさ。",
+        "赤いシロップと、白い氷の二層なんだ。",
+        "最後の甘い汁を飲み干すのが、お約束。",
+        "値上げで売れなくなったピンチから、ガリガリ君が生まれたのさ。"
+      ],
+      "cut": "hard"
+    },
+    {
+      "label": "第7位：",
+      "headline": "3色トリノ",
+      "lines": [
+        {
+          "text": "3色トリノ",
+          "say": "だいなない、さんしょくトリノ。",
+          "quote": true
+        },
+        "デリシャスと同じ、フタバ食品の棒アイスだよ。",
+        "チョコ、バナナ、イチゴが、一本に並んでいる。",
+        "三色のしま模様が、とにかくきれいなのさ。",
+        "どこからかじるかで、味が変わるんだ。",
+        "昭和っ子なら、誰もが食べた味だよ。"
+      ],
+      "cut": "hard"
+    },
+    {
+      "label": "第8位：",
+      "headline": "レディーボーデン",
+      "lines": [
+        {
+          "text": "レディーボーデン",
+          "say": "第八位、レディーボーデン。",
+          "quote": true
+        },
+        {
+          "text": "1971年に日本へ来た、アメリカ生まれのアイス。",
+          "say": "1971年に、にほんへ来た、アメリカ生まれのアイス。"
+        },
+        {
+          "text": "日本初のプレミアムアイスと呼ばれたブランドさ。",
+          "say": "にほん初のプレミアムアイスと呼ばれたブランドさ。"
+        },
+        "バニラの濃さが、別格なんだ。",
+        "特別な日だけの、ごほうびアイスだったのさ。",
+        "今もロッテが売っている、現役の逸品だよ。"
+      ],
+      "cut": "hard"
+    }
+  ],
+  "issue": 134
+}
