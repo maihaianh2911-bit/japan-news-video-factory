@@ -1,7 +1,7 @@
 {
  "title": "破ってはいけない日本の掟3選（大峰山・宮島・出雲大社）",
  "date": "2026-12-02",
- "stage": "find",
+ "stage": "render",
  "issue": 148,
  "style": "nazo",
  "voice": 2.4,
@@ -64,7 +64,19 @@
      "say": "やぶってはいけないにほんのおきて、さんせん。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "10-5",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "cut": "hard",
+   "why": "Mở bằng cổng torii Miyajima lúc hoàng hôn: nơi người Nhật nhận ra ngay."
   },
   {
    "label": "一つ目",
@@ -75,7 +87,9 @@
      "text": "一つ目、大峰山。",
      "say": "ひとつめ、おおみねさん。"
     }
-   ]
+   ],
+   "cut": "dip",
+   "why": "Thẻ chương mở bí mật mới."
   },
   {
    "label": "女人結界",
@@ -86,7 +100,27 @@
      "say": "ならのおおみねさんには「にょにんけっかい」のもんがたち、じょせいはいっぽもはいれません。"
     },
     "男たちは、命綱一本で崖から身を乗り出す修行を続けています。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "1-10",
+     "move": "push-in",
+     "focus": [
+      0.6,
+      0.45
+     ]
+    },
+    {
+     "pick": "7-6",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Cột đá 「従是女人結界」 ở lối lên núi, rồi người tu đu ra vách đá trong sương."
   },
   {
    "label": "明治の命令",
@@ -98,14 +132,46 @@
      "say": "でもじつは、めいじせいふはせんはっぴゃくななじゅうにねんに、にょにんきんせいをやめるようめいじていました。"
     },
     "それでもこの山は、1300年の掟を守っています。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "9-3",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "1-2",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Cổng chùa Ōminesan trong sương: lệnh cấm vẫn giữ sau năm 1872."
   },
   {
    "label": "開く日",
    "headline": "開く日は",
    "lines": [
     "果たして、この門が開く日は来るのでしょうか？"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "6-13",
+     "move": "push-in",
+     "focus": [
+      0.55,
+      0.45
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Cổng kết giới cấm phụ nữ, cho câu hỏi."
   },
   {
    "label": "二つ目",
@@ -116,14 +182,36 @@
      "text": "二つ目、宮島。",
      "say": "ふたつめ、みやじま。"
     }
-   ]
+   ],
+   "cut": "dip",
+   "why": "Thẻ chương mở bí mật mới."
   },
   {
    "label": "産めない島",
    "headline": "産めない島",
    "lines": [
     "広島の宮島では、昔、島で子どもを産むことも、死者を葬ることも許されませんでした。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "11-3",
+     "move": "pan-left",
+     "focus": [
+      0.6,
+      0.5
+     ]
+    },
+    {
+     "pick": "20-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Đảo Miyajima trong sương, rồi thuyền chở quan tài rời đảo (ảnh AI)."
   },
   {
    "label": "墓のない島",
@@ -132,7 +220,27 @@
    "lines": [
     "でも実は、今も島には、お墓がひとつもありません。",
     "亡くなった人は、対岸で眠っています。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "12-20",
+     "move": "push-in",
+     "focus": [
+      0.6,
+      0.45
+     ]
+    },
+    {
+     "pick": "11-11",
+     "move": "pan-right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Núi rừng Miyajima, rồi đảo nhìn từ bên kia biển: người chết nằm ở bờ đối diện."
   },
   {
    "label": "遠ざけるもの",
@@ -142,7 +250,19 @@
      "text": "果たして、神の島は、何を遠ざけているのでしょうか？",
      "say": "はたして、かみのしまは、なにをとおざけているのでしょうか？"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "10-8",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Cổng torii giữa biển lúc chạng vạng, cho câu hỏi."
   },
   {
    "label": "三つ目",
@@ -153,7 +273,9 @@
      "text": "三つ目、出雲大社。",
      "say": "みっつめ、いずもたいしゃ。"
     }
-   ]
+   ],
+   "cut": "dip",
+   "why": "Thẻ chương mở bí mật mới."
   },
   {
    "label": "神在月",
@@ -163,7 +285,27 @@
      "text": "旧暦の10月、全国の神様が出雲に集まると、人々は音を立てずに過ごします。",
      "say": "きゅうれきのじゅうがつ、ぜんこくのかみさまがいずもにあつまると、ひとびとはおとをたてずにすごします。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "21-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "pick": "15-10",
+     "move": "push-in",
+     "focus": [
+      0.6,
+      0.5
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Làng im lặng trong sương (ảnh AI), rồi lễ đón thần ở bãi Inasa."
   },
   {
    "label": "48メートル",
@@ -172,14 +314,62 @@
    "lines": [
     "でも実は、本殿の高さは、48メートルあったと伝えられています。",
     "2000年、その地下から、杉3本を束ねた、直径3メートルの柱が見つかりました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "5-10",
+     "move": "push-in",
+     "focus": [
+      0.4,
+      0.45
+     ]
+    },
+    {
+     "pick": "17-12",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "pick": "16-3",
+     "move": "push-in",
+     "focus": [
+      0.0,
+      0.12
+     ]
+    },
+    {
+     "pick": "5-15",
+     "move": "pan-left",
+     "focus": [
+      0.45,
+      0.5
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Chính điện Izumo hôm nay, mô hình đền cao 48 m, cây cột đào được năm 2000, các cột trong mô hình."
   },
   {
    "label": "高い場所",
    "headline": "神々の場所",
    "lines": [
     "果たして、神様たちは、どれほど高い場所に集まったのでしょうか？"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "22-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Ngôi đền cổ khổng lồ trên các cột cao (ảnh AI)."
   },
   {
    "label": "問いかけ",
@@ -187,7 +377,39 @@
    "lines": [
     "どの掟が気になりましたか？",
     "コメントで教えてください。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "1-10",
+     "move": "pull-back",
+     "focus": [
+      0.6,
+      0.45
+     ]
+    },
+    {
+     "pick": "20-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "pick": "22-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Nhắc lại ba luật: cổng cấm phụ nữ, thuyền rời đảo, ngôi đền 48 m."
   }
- ]
+ ],
+ "music": {
+  "pick": "19-1",
+  "volume": 0.7
+ }
 }

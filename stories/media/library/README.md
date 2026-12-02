@@ -75,6 +75,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [ise-jingu](ise-jingu/README.md) | 5 |
 | [ishida-mitsunari](ishida-mitsunari/README.md) | 1 |
 | [ishiyama-honganji](ishiyama-honganji/README.md) | 3 |
+| [izumo-taisha](izumo-taisha/README.md) | 5 |
 | [jal123-1985](jal123-1985/README.md) | 2 |
 | [jizo](jizo/README.md) | 2 |
 | [kaidan](kaidan/README.md) | 6 |
@@ -118,6 +119,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [michiko-sayako](michiko-sayako/README.md) | 5 |
 | [miura-kihara](miura-kihara/README.md) | 9 |
 | [miwayama](miwayama/README.md) | 3 |
+| [miyajima](miyajima/README.md) | 5 |
 | [mori-mitsuko](mori-mitsuko/README.md) | 1 |
 | [mori-ranmaru](mori-ranmaru/README.md) | 2 |
 | [motoki-daisuke](motoki-daisuke/README.md) | 4 |
@@ -140,6 +142,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [okinawa-1945](okinawa-1945/README.md) | 2 |
 | [okinawa-1975](okinawa-1975/README.md) | 9 |
 | [okunoshima](okunoshima/README.md) | 5 |
+| [ominesan](ominesan/README.md) | 5 |
 | [omiwa-jinja](omiwa-jinja/README.md) | 1 |
 | [one-karubi](one-karubi/README.md) | 5 |
 | [osaka-1614](osaka-1614/README.md) | 4 |

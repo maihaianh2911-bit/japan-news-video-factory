@@ -199,7 +199,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 02/12/2026 | 嫁をもらえなかった江戸の男たち | Edo 300 năm trước: 32 vạn đàn ông, 18 vạn phụ nữ; người học việc chưa lên quản lý thì chưa được lấy vợ, phụ nữ được chọn chồng, đàn ông ăn quán vỉa hè, thuê cả khố | #137 | `2026-12-02-edo-dokushin` |
 | 02/12/2026 | アレクサンドロス大王がうらやんだ男、ディオゲネス | Alexander Đại đế chỉ ghen tị với Diogenes sống trong cái chum: "tránh ra, che nắng của tôi", "nếu ta không phải Alexander, ta muốn làm Diogenes"; vứt cả cái chén, cầm đèn giữa ban ngày tìm người, bị bán làm nô lệ; hai người chết cùng ngày (video đầu dạng chuyện lịch sử thế giới + bài học, khung vuông) | #142 | `2026-12-02-diogenes` |
 
-## Bí ẩn Nhật Bản top 3 (2 video)
+## Bí ẩn Nhật Bản top 3 (3 video)
 
 Kênh mới từ 30/11/2026 (khung `nazo`, `CLAUDE.md` block 10). Mỗi video thêm một dòng, ghi cả ba bí mật trong cột "Ý chính"
 (một bí mật đã kể thì không kể lại ở video khác).
@@ -208,6 +208,7 @@ Kênh mới từ 30/11/2026 (khung `nazo`, `CLAUDE.md` block 10). Mỗi video th
 | --- | --- | --- | --- | --- |
 | 01/12/2026 | 見てはいけない日本の秘密3選 | (1) kiếm Kusanagi: đến Thiên hoàng cũng không được nhìn, bị trộm năm 668, quẻ bói "lời nguyền của kiếm"; (2) cột thiêng 心御柱 dưới sàn đền Ise: lễ nửa đêm, không chống đỡ gì, túp lều trên đất cũ; (3) đảo Kudaka: không mang đá ra khỏi đảo, lễ Izaiho 12 năm một lần dừng từ 1978, 2026 lại là năm Ngọ | #132 | `2026-12-01-nazo-miteha` |
 | 02/12/2026 | 触れてはいけない日本の秘密3選 | (1) gò mộ Masakado ở Ōtemachi: công ty kê bàn không quay lưng về gò mộ, sau động đất 1923 Bộ Tài chính phá gò thì bộ trưởng và quan chức lần lượt chết; (2) đảo Ōkunoshima: bị xoá khỏi bản đồ thời chiến, làm khí độc từ 1929, nay có hàng trăm con thỏ; (3) núi Miwa: chính ngọn núi là thần, chỉ người đeo băng trắng được leo, cấm chụp ảnh và ăn uống, đền Ōmiwa không có chính điện | #135 | `2026-12-02-nazo-fureteha` |
+| 02/12/2026 | 破ってはいけない日本の掟3選 | (1) núi Ōmine: cổng 「女人結界」 cấm phụ nữ, tu đu người ra vách đá, Minh Trị ra lệnh bỏ năm 1872 nhưng núi vẫn giữ luật 1300 năm; (2) Miyajima: xưa cấm sinh con và chôn người trên đảo, nay vẫn không có mộ, người chết chôn ở bờ bên kia; (3) đền Izumo: tháng thần tụ về người dân sống lặng lẽ, chính điện tương truyền cao 48 m, năm 2000 đào được cột 3 thân tuyết tùng đường kính 3 m | #148 | `2026-12-02-nazo-yaburuna` |
 
 ## Vụ án chấn động (2 video)
 
