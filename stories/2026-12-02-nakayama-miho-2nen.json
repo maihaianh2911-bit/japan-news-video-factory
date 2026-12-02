@@ -1,0 +1,138 @@
+{
+  "title": "中山美穂が亡くなって2年、妹と一人息子の今",
+  "date": "2026-12-02",
+  "style": "album",
+  "kicker": "家族の物語",
+  "source": "女性セブン、デイリースポーツ、ORICON NEWS、J-CAST、NEWSポストセブン",
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "stage": "find",
+  "issue": 145,
+  "scenes": [
+    {
+      "label": "亡くなって2年",
+      "era": "2024年 ― 2026年",
+      "headline": "中山美穂の\n妹と息子",
+      "lines": [
+        {
+          "text": "中山美穂が亡くなって2年。残された妹と、一人息子の、その後の暮らしです。",
+          "quote": true
+        }
+      ]
+    },
+    {
+      "label": "離婚",
+      "era": "2014年",
+      "headline": "パリに残した\n10歳の息子",
+      "lines": [
+        {
+          "text": "2014年、離婚した美穂は、10歳の息子をパリに残し、日本へ戻ります。",
+          "say": "2014年、離婚した美穂は、10歳の息子をパリに残し、にほんへ戻ります。"
+        },
+        "会えない日々を、彼女は「体の一部がもぎ取られた感じ」と書いていました。"
+      ]
+    },
+    {
+      "label": "突然の別れ",
+      "era": "2024年12月",
+      "headline": "54歳の\n突然の死",
+      "lines": [
+        "2024年12月、大阪でのコンサートの日、54歳の美穂は、自宅の浴室で倒れているのが見つかります。",
+        {
+          "text": "妹の忍は、姉を家に連れて帰り、パリにいる甥を呼び寄せました。",
+          "say": "妹のしのぶは、姉を家に連れて帰り、パリにいる甥を呼び寄せました。"
+        }
+      ]
+    },
+    {
+      "label": "10年ぶり",
+      "era": "2024年12月",
+      "headline": "「ぶーちゃん？」",
+      "lines": [
+        "およそ10年ぶりに会う20歳の甥は、マスクを外して、叔母に声をかけます。「ぶーちゃん？」",
+        "そして、眠る母の手を握り、静かに寄り添いました。"
+      ]
+    },
+    {
+      "label": "おにぎり",
+      "era": "2024年12月",
+      "headline": "大事な\n家族",
+      "lines": [
+        {
+          "text": "パリへ帰る甥に、忍はおにぎりを持たせます。",
+          "say": "パリへ帰る甥に、しのぶはおにぎりを持たせます。"
+        },
+        "パリから届いたメッセージは、「離れて暮らしているけど、ぶーちゃんは大事な家族だからね」。"
+      ]
+    },
+    {
+      "label": "それから",
+      "era": "2025年 ― 2026年",
+      "headline": "リビングの\n姉",
+      "lines": [
+        {
+          "text": "あれから、姉の遺骨は忍の家のリビングに置かれ、毎朝、お茶とご飯が供えられてきました。",
+          "say": "あれから、姉の遺骨はしのぶの家のリビングに置かれ、毎朝、お茶とご飯が供えられてきました。"
+        },
+        "22歳になった息子は、大学を出て、パリで一人で暮らしています。"
+      ]
+    },
+    {
+      "label": "アップルパイ",
+      "era": "2026年 お盆",
+      "headline": "姉の\nアップルパイ",
+      "lines": [
+        {
+          "text": "幼い甥に会いにパリへ通っていたころ、姉は帰りの飛行機で食べてと、手作りのアップルパイを持たせてくれました。",
+          "say": "幼い甥に会いにパリへかよっていたころ、姉は帰りの飛行機で食べてと、手作りのアップルパイを持たせてくれました。"
+        },
+        {
+          "text": "今年のお盆、忍は、そのアップルパイを焼いて供え、パリの甥に知らせます。",
+          "say": "今年のお盆、しのぶは、そのアップルパイを焼いて供え、パリの甥に知らせます。"
+        },
+        "返ってきたのは、ひと言でした。「ありがとう！」"
+      ]
+    }
+  ],
+  "searches": [
+    "wiki:中山美穂",
+    "wiki:中山忍",
+    "web:中山美穂 若い頃 アイドル => a young Japanese female idol singer smiling, 1980s portrait",
+    "web:中山美穂 1990年代 笑顔",
+    "web:中山美穂 中山忍 姉妹 2ショット",
+    "web:中山美穂 辻仁成 結婚 2002",
+    "web:中山美穂 パリ 生活",
+    "web:中山美穂 離婚 2014 帰国",
+    "web:中山美穂 2023 コンサート ステージ",
+    "web:中山美穂 ビルボードライブ 2024",
+    "web:中山美穂 急死 2024年12月 自宅",
+    "web:中山忍 喪主 家族葬 2024",
+    "web:中山美穂 お別れの会 東京国際フォーラム 祭壇",
+    "web:中山忍 2025",
+    "web:中山忍 アップルパイ インスタ",
+    "web:中山美穂 一周忌",
+    "web:パリ 街並み 夜 => a Paris street at night with warm lights",
+    "web:パリ アパルトマン 窓 => a window of an old Paris apartment building",
+    "web:羽田空港 夜 飛行機 => an airplane at a Japanese airport at night",
+    "web:手作り おにぎり 包み => homemade Japanese rice balls wrapped for a trip",
+    "web:手作り アップルパイ 焼きたて => a homemade apple pie fresh from the oven",
+    "web:手を握る 寄り添う => two hands holding each other gently",
+    "web:お茶 ご飯 供える 朝 => a small cup of green tea and a bowl of rice offered in the morning",
+    "page:https://www.oricon.co.jp/news/2469941/full/",
+    "page:https://www.oricon.co.jp/news/2380732/full/",
+    "page:https://j7p.jp/157939",
+    "page:https://www.daily.co.jp/gossip/2025/04/23/0018902399.shtml",
+    "music:file:stories/media/music/owner-flute-1-long.mp3"
+  ]
+}
