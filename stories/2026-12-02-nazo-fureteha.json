@@ -1,0 +1,199 @@
+{
+ "title": "触れてはいけない日本の秘密3選（将門塚・大久野島・三輪山）",
+ "date": "2026-12-02",
+ "stage": "find",
+ "issue": 135,
+ "style": "nazo",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "text": true
+ },
+ "keywords": [
+  "触れてはいけない",
+  "秘密",
+  "首",
+  "背を向けない",
+  "次々に亡くなった",
+  "偶然",
+  "地図から消され",
+  "毒ガス",
+  "うさぎ",
+  "神様",
+  "白いたすき",
+  "禁じられて",
+  "本殿がありません",
+  "467メートル",
+  "ぞっとした"
+ ],
+ "searches": [
+  "wiki:将門塚",
+  "wiki:大久野島",
+  "wiki:三輪山",
+  "wiki:大神神社",
+  "web:将門塚 夜 => a stone monument at night surrounded by tall office buildings",
+  "web:将門塚 大手町 ビル => a small shrine with a stone monument between skyscrapers",
+  "web:将門塚 首塚 石碑 => an old stone monument with incense and offerings",
+  "web:大手町 ビル街 夜景 => office towers at night in Tokyo",
+  "web:関東大震災 大蔵省 焼け跡 => ruins of government buildings after a great earthquake in 1923",
+  "web:大久野島 毒ガス 貯蔵庫跡 => an abandoned concrete storehouse covered in ivy",
+  "web:大久野島 発電場跡 廃墟 => a ruined concrete building on an island",
+  "web:大久野島 空撮 => a small green island in a calm sea",
+  "web:大久野島 うさぎ => many rabbits on grass on an island",
+  "web:大久野島 毒ガス資料館 防毒マスク => old gas masks displayed in a museum",
+  "web:三輪山 大神神社 大鳥居 => a huge torii gate in front of a cone-shaped mountain",
+  "web:大神神社 拝殿 三ツ鳥居 => a Shinto worship hall in a cedar forest",
+  "web:狭井神社 三輪山 登拝口 => the entrance gate of a sacred mountain trail with a sign",
+  "web:三輪山 遠景 => a cone-shaped forested mountain seen from far",
+  "web:三輪山 磐座 => sacred rocks tied with a shimenawa rope in a forest",
+  "music:Satie Gnossienne piano"
+ ],
+ "scenes": [
+  {
+   "label": "フック",
+   "headline": "触れてはいけない\n日本の秘密",
+   "lines": [
+    {
+     "text": "触れてはいけない日本の秘密3選。",
+     "say": "ふれてはいけないにほんのひみつ、さんせん。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "一つ目",
+   "value": "一つ目",
+   "headline": "将門塚",
+   "lines": [
+    {
+     "text": "一つ目、将門塚。",
+     "say": "ひとつめ、まさかどづか。"
+    }
+   ]
+  },
+  {
+   "label": "ビル街の塚",
+   "headline": "ビル街の塚",
+   "lines": [
+    {
+     "text": "東京・大手町のビル街に、平将門の首を祀る塚があります。",
+     "say": "とうきょうおおてまちのビルがいに、たいらのまさかどのくびをまつるつかがあります。"
+    },
+    {
+     "text": "塚に背を向けないよう、机を並べた会社もありました。",
+     "say": "つかにせをむけないよう、つくえをならべたかいしゃもありました。"
+    }
+   ]
+  },
+  {
+   "label": "崩された塚",
+   "value": "1923年",
+   "headline": "関東大震災のあと",
+   "lines": [
+    {
+     "text": "でも実は、関東大震災のあと、大蔵省が塚を崩すと、大臣や役人が、次々に亡くなったのです。",
+     "say": "でもじつは、かんとうだいしんさいのあと、おおくらしょうがつかをくずすと、だいじんややくにんが、つぎつぎになくなったのです。"
+    }
+   ]
+  },
+  {
+   "label": "偶然か",
+   "headline": "偶然か",
+   "lines": [
+    "果たして、ただの偶然でしょうか？"
+   ]
+  },
+  {
+   "label": "二つ目",
+   "value": "二つ目",
+   "headline": "大久野島",
+   "lines": [
+    {
+     "text": "二つ目、大久野島。",
+     "say": "ふたつめ、おおくのしま。"
+    }
+   ]
+  },
+  {
+   "label": "消された島",
+   "headline": "消された島",
+   "lines": [
+    {
+     "text": "瀬戸内海の大久野島は、戦争中、地図から消されていました。",
+     "say": "せとないかいのおおくのしまは、せんそうちゅう、ちずからけされていました。"
+    }
+   ]
+  },
+  {
+   "label": "毒ガスの島",
+   "value": "1929年",
+   "headline": "陸軍の毒ガス",
+   "lines": [
+    "でも実は、この島では、1929年から、陸軍の毒ガスが作られていたのです。"
+   ]
+  },
+  {
+   "label": "うさぎの島",
+   "headline": "うさぎの島",
+   "lines": [
+    "そして今、島には、数百羽のうさぎが暮らしています。",
+    "果たして、なぜこの島に、これほどのうさぎがいるのでしょうか？"
+   ]
+  },
+  {
+   "label": "三つ目",
+   "value": "三つ目",
+   "headline": "三輪山",
+   "lines": [
+    {
+     "text": "三つ目、三輪山。",
+     "say": "みっつめ、みわやま。"
+    }
+   ]
+  },
+  {
+   "label": "神の山",
+   "headline": "神の山",
+   "lines": [
+    {
+     "text": "奈良の三輪山は、山そのものが神様です。",
+     "say": "ならのみわやまは、やまそのものがかみさまです。"
+    },
+    "登れるのは、白いたすきを掛けた人だけ。",
+    "山では、写真を撮ることも、食べることも禁じられています。"
+   ]
+  },
+  {
+   "label": "本殿がない",
+   "value": "467m",
+   "headline": "本殿のない神社",
+   "lines": [
+    {
+     "text": "でも実は、ふもとの大神神社には、本殿がありません。",
+     "say": "でもじつは、ふもとのおおみわじんじゃには、ほんでんがありません。"
+    },
+    "人々は、高さ467メートルの山を、拝んできたのです。"
+   ]
+  },
+  {
+   "label": "山の頂",
+   "headline": "山の頂",
+   "lines": [
+    "果たして、山の頂には、何が眠っているのでしょうか？"
+   ]
+  },
+  {
+   "label": "問いかけ",
+   "headline": "どれが\nぞっとした？",
+   "lines": [
+    "一番ぞっとしたのは、どれですか？",
+    "コメントで教えてください。"
+   ]
+  }
+ ]
+}
