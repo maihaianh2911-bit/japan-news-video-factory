@@ -1,0 +1,131 @@
+{
+ "title": "あなたに褒められたくて 高倉健と母",
+ "date": "2026-12-02",
+ "style": "full",
+ "kicker": "人物伝",
+ "pace": {
+  "speed": 1.3,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "voice": 2.4,
+ "stage": "find",
+ "issue": 140,
+ "searches": [
+  "wiki:高倉健",
+  "wiki:網走番外地 (映画)",
+  "wiki:幸福の黄色いハンカチ",
+  "wiki:八甲田山 (映画)",
+  "web:高倉健 若い頃 東映 => a young Japanese film actor in the 1960s, black and white photo",
+  "web:高倉健 1960年代 => a Japanese film actor in the 1960s",
+  "web:昭和残侠伝 高倉健 背中 刺青 => a Japanese actor showing a tattooed back in a yakuza film",
+  "web:日本侠客伝 高倉健 着流し => a Japanese yakuza film actor in a kimono with a sword",
+  "web:網走番外地 高倉健 1965 => a Japanese actor in a 1960s prison film",
+  "web:筑豊 炭鉱 昭和 写真 => a coal mining town in Japan, old photograph",
+  "web:高倉健 中間市 炭鉱 生家 => a coal mining town in Kyushu",
+  "web:八甲田山 映画 1977 雪中行軍 => soldiers marching in deep snow in a Japanese film",
+  "web:八甲田山 高倉健 雪 => a Japanese actor in a military uniform in heavy snow",
+  "web:あ・うん 1989 高倉健 映画 => a Japanese actor in a 1930s-style suit and hat",
+  "web:高倉健 1980年代 => portrait of a Japanese actor in his fifties",
+  "web:高倉健 寂しげ 表情 => a Japanese actor with a sad face, close-up",
+  "web:仏壇 骨箱 骨壷 => a Japanese Buddhist family altar with an urn box",
+  "web:あなたに褒められたくて 高倉健 集英社 => a Japanese book cover",
+  "web:幸福の黄色いハンカチ 夕張 黄色いハンカチ => many yellow handkerchiefs hanging on a pole",
+  "web:幸福の黄色いハンカチ 高倉健 1977 => a Japanese actor in a 1970s road movie",
+  "web:網走 雪原 流氷 => a snowy plain in Hokkaido",
+  "web:高倉健 晩年 => an elderly Japanese actor with grey hair",
+  "web:高倉健 南極物語 => a Japanese actor in the Antarctic with sled dogs",
+  "web:高倉健 母 写真 => an old photograph of a Japanese mother",
+  "web:昭和 母 着物 写真 => a Japanese mother in a kimono, old photograph",
+  "music:Chopin Nocturne piano"
+ ],
+ "scenes": [
+  {
+   "label": "本の題名",
+   "headline": "あなたに\n褒められたくて",
+   "lines": [
+    {
+     "text": "高倉健が初めて出した本の題名は、『あなたに褒められたくて』。",
+     "say": "高倉健が初めて出した本の題名は、『あなたにほめられたくて』。",
+     "quote": true
+    },
+    "その「あなた」とは、息子をほめてくれなかった、母のことでした。"
+   ]
+  },
+  {
+   "label": "炭鉱町から",
+   "era": "1960年代",
+   "headline": "やくざ映画の\nスターに",
+   "lines": [
+    "九州の炭鉱町で育った高倉健は、俳優になると、やくざ映画で背中に刺青を入れ、返り血を浴びる男を演じて、日本中の人気者になります。"
+   ]
+  },
+  {
+   "label": "刺青",
+   "era": "1960年代",
+   "headline": "母が嫌った\n背中の刺青",
+   "lines": [
+    "けれど母は、その背中の刺青を、いやがりました。"
+   ]
+  },
+  {
+   "label": "八甲田山",
+   "era": "1977年",
+   "headline": "もうちょっと\nいい役を",
+   "lines": [
+    {
+     "text": "1977年、雪の中を這い回る『八甲田山』を観ても、母はこう言うだけでした。「雪だるまみたいに這いまわっていて、もうちょっといい役をやらせてもらいなさい」。",
+     "say": "1977年、雪の中をはい回る『はっこうださん』を観ても、母はこう言うだけでした。「雪だるまみたいにはいまわっていて、もうちょっといい役をやらせてもらいなさい」。"
+    }
+   ]
+  },
+  {
+   "label": "母の死",
+   "era": "1989年",
+   "headline": "葬式に\n出られなかった",
+   "lines": [
+    "映画『あ・うん』の撮影中に、母は亡くなります。",
+    "「葬式に出られなかったことって、この悲しみは深いんです」。"
+   ]
+  },
+  {
+   "label": "骨箱",
+   "era": "1989年",
+   "headline": "仏壇の\n骨箱",
+   "lines": [
+    "撮影を終えた高倉健は、仏壇の骨箱を開けて、母の骨を見つめました。",
+    "そのときのことを、こう書いています。「骨をバリバリかじってしまった」。"
+   ]
+  },
+  {
+   "label": "本の最後",
+   "era": "1991年",
+   "headline": "お母さん",
+   "lines": [
+    "そして1991年、その本の最後で、母にこう呼びかけます。",
+    {
+     "text": "「お母さん。僕はあなたに褒められたくて、ただ、それだけで、あなたがいやがってた背中に刺青を描れて、返り血浴びて、",
+     "say": "「おかあさん。僕はあなたにほめられたくて、ただ、それだけで、あなたがいやがってた背中にいれずみをいれて、返り血浴びて、"
+    }
+   ]
+  },
+  {
+   "label": "三十数年",
+   "era": "1991年",
+   "headline": "三十数年\n駆け続けて",
+   "lines": [
+    {
+     "text": "さいはての『網走番外地』、『幸福の黄色いハンカチ』の夕張炭鉱、雪の『八甲田山』。北極、南極、アラスカ、アフリカまで、三十数年駆け続けてこれました」。",
+     "say": "さいはての『あばしりばんがいち』、『しあわせの黄色いハンカチ』のゆうばり炭鉱、雪の『はっこうださん』。北極、南極、アラスカ、アフリカまで、さんじゅうすうねんかけ続けてこれました」。"
+    }
+   ]
+  }
+ ]
+}
