@@ -8,7 +8,7 @@ một dòng ở cuối bảng của loại đó, cùng lúc đẩy kịch bản 
 Cùng một người thì được làm tiếp, cùng một chuyện thì không.
 
 
-## Hoàng gia Nhật (49 video)
+## Hoàng gia Nhật (50 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -61,6 +61,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 29/11/2026 | 「ひざまずく必要はない」と批判された両陛下 | Thiên hoàng Akihito và bà Michiko quỳ trước người gặp nạn từ Unzen 1991, bị chê "không cần quỳ", vẫn quỳ đến 2011; năm 2024 con trai và bà Masako quỳ ở Noto | #111 | `2026-11-29-hiza-hihan` |
 | 01/12/2026 | 命乞いに来たと思われた昭和天皇が、マッカーサーに告げた言葉 | Thiên hoàng Chiêu Hòa gặp MacArthur 27/9/1945: bị nghĩ là đến xin tha mạng, nhận hết trách nhiệm, xin giúp dân; 32 năm sau vẫn giữ lời hứa không kể ("lời hứa của đàn ông") | #126 | `2026-12-01-showa-macarthur` |
 | 02/12/2026 | 戦争孤児の寺で涙を流した昭和天皇 | Thiên hoàng Chiêu Hòa thăm chùa Intsū-ji nuôi trẻ mồ côi ở Saga (1949): bé gái cầm hai bài vị nói "con là con của Phật" khiến ông rơi nước mắt; dưới dốc, người đàn ông giấu dao gục khóc | #136 | `2026-12-02-showa-insuji` |
+| 02/12/2026 | 終戦の声を奪おうとした反乱軍（宮城事件） | Đêm 14–15/8/1945 (sự kiện Kyūjō): sĩ quan trẻ giết sư đoàn trưởng, chiếm Hoàng cung để cướp đĩa ghi âm lời tuyên bố đầu hàng của Thiên hoàng Chiêu Hòa; thị thần Tokugawa giấu đĩa trong két giữa đống giấy tờ, bị một trung sĩ đánh ngất để cứu mạng; trưa 15/8 giọng nói vang khắp Nhật | #144 | `2026-12-02-kyujo-jiken` |
 
 ## Sao, người nổi tiếng (30 video)
 
