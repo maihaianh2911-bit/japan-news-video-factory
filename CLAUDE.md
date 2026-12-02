@@ -1268,8 +1268,14 @@ owner's steps: six drafts of one script, corrected each time, a 43-second trial 
   videos), no photograph and no AI picture. The lay-out is the model's: a dark page, the channel line with a short red
   rule, the title in two big rows with its key words red, the picture 16:9 across the middle with the chapter at its
   corner and the words at its foot phrase by phrase, the chips of the points under it, the lower third empty; one
-  person (a man in a blue suit) carries the situation; a new picture every 2–5 s, cross-faded, slowly pushing in. The
-  detail is in the last section of `doodle/README.md` of that repo.
+  person (a man in a blue suit) carries the situation; a new picture every 2–5 s, cross-faded. **The pictures were
+  redrawn on 2/12/2026** (the owner had Claude judge the first form, 5/10 against the models, then chose to redraw it
+  in code: "A, cải thiện cẩn thận vào, đừng để lần sau soát lại vẫn ra 1 đống lỗi"): adult people, never round cartoon
+  faces; rooms with light and shade in one palette (night blue, lamp amber); the camera moving in every picture and
+  standing in many places (behind the colleagues, over a shoulder, a close face, a reflection); every idea a thing in
+  the room with a pinned card, never a chart or an icon alone on an empty background (`src/KokoroArt.tsx`). Before
+  the render, two frames of every picture are looked at full size (nothing that matters under the words at the foot
+  or the chapter at the top left). The detail is in the last section of `doodle/README.md` of that repo.
 - **How a video is made** (the first one): the issue with `python tools/video_issue.py 14 …` here; the story
   `doodle/stories/<name>/story.json` in the remix repo (voice 青山龍星, pace 1.25 / 0.05 / 0.15, the music file in the
   story folder); `bash tools/setup_session.sh doodle` there (if it hangs on the voice step once the engine answers on
