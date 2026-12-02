@@ -153,7 +153,7 @@ royal family), 10 (sports news), 11 (society news) and 12 (health) are made in `
 | --- | --- | --- | --- | --- | --- |
 | 1 | Japanese imperial family | block 1 | `story`, `album`, `magazine` in turn | `[1. Hoàng gia Nhật]` | a source video, or nothing (Claude proposes) |
 | 3 | Famous people A: the series 「…から〈N〉年後の今」 (since 1/12/2026; before, a couple or a family round one moment) | block 2 (its series wins over "2 and 6") | chosen for the video | `[3. Người nổi tiếng A]` | the same |
-| 4 | Famous people B: a whole life (`ts`) | "2 and 6", block 6 | `full` to start from | `[4. Người nổi tiếng B]` | the same |
+| 4 | Famous people B: one moving moment (since 2/12/2026; before, a whole life, `ts`) | block 6 (its rules of 2/12 win over "2 and 6") | `full` to start from | `[4. Người nổi tiếng B]` | the same |
 | 5 | History A: battles, "how was it done" | block 3 | `jidai` | `[5. Lịch sử A]` | nothing (Claude proposes) |
 | 6 | History B: everyday life in Edo | block 3B | `full` | `[6. Lịch sử B]` | nothing (Claude proposes) |
 | 7 | Business: one channel, two ways of writing | blocks 7 and 7B | `jidai` (7); 7B not settled (its first video is in `full`) | `[7. Doanh nghiệp]` (both ways of writing) | a model video for 7B when there is one |
@@ -359,7 +359,7 @@ deleted (common rule 18).
 | 3B. Everyday life in Edo | `[6. Lịch sử B]` | `江戸の暮らし` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 4. Hidden rules | not a channel: asked of the owner | `日本の掟` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 5. Places | not a channel: asked of the owner | `あの場所の真実` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
-| 6. Biographies (`ts`) | `[4. Người nổi tiếng B]` | `人物伝` | 1.3, 0.05, 0.15 | gentle piano, 0.7 |
+| 6. Moving moments (biographies, `ts`, until 2/12/2026) | `[4. Người nổi tiếng B]` | `人物伝` | 1.3, 0.05, 0.15 | gentle piano, 0.7 |
 | 7. Business people, politicians | `[7. Doanh nghiệp]` | `創業者の物語` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 7B. Business empires (same channel as 7 since 30/11) | `[7. Doanh nghiệp]` | not settled (`企業の物語` to start from) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 9. Goods rankings (đồ dùng) | `[9. Đồ dùng]` | none on screen (`kami`) | 1.25, 0.05, 0.15 | a light, cheerful piece, 0.7 |
@@ -819,10 +819,55 @@ of the record.
 - No rules of their own yet: the common rules and the row of the table. What else they need is asked of the
   owner, never borrowed from another kind (common rule 4).
 
-### 6. Biographies of famous people (`ts`) — CHANNEL 4
-This kind is **branch B of the famous-people topic**: a whole life (branch A, a couple or a family round one moment,
-is block 2; a story stands in one branch only). Its writing: the eight points of "2 and 6" (before block 2) and the
-thread below, which win over the older lines of this block.
+### 6. Famous people's moving moments (until 2/12/2026: biographies, `ts`) — CHANNEL 4
+This kind is **branch B of the famous-people topic** (branch A, block 2, is the series 「…から〈N〉年後の今」; a story
+stands in one branch only). **Since 2/12/2026 a video tells one moment, not a whole life.** How it came: the owner
+showed the channel's TikTok numbers (the two videos made under the whole-life rule, `takakura-haha` 92 views and
+`yanase-anpanman` 114: "kênh này có vẻ k ổn lắm"), turned down two trial series ("thật sự là k có loại nào hay"), and
+asked Claude to look at Japanese YouTube ("tìm kiếm trên youtube nhật xem họ đang làm như nào"); of the proposal below
+and its trial script: "ok đc, viết thử kịch bản", "nội dung ổn, viết cho cuốn hơn", "ok dựng". **The rules of
+2/12/2026 win over every older line of this block and over the eight points of "2 and 6" where they differ** (point 4,
+the order: here the first moment, then where it began, then what came of it).
+- **What the look at YouTube found** (2/12/2026, Shorts in Japanese by views): a whole life of one person draws almost
+  nothing (「…の生涯」, 「偉人伝」: 4–9 views; the channel 人生の奥付, a Showa star's life and marriage, mostly 10–60
+  thousand). What draws is 「感動する話」, **one moving moment of a famous person**: four or five channels of 70–90
+  thousand subscribers (ピヨの芸能感動話, 蘇る芸能人感動エピソード, ハリーの芸人感動雑学, 感動エピソード【感動図書館】), their
+  shorts at hundreds of thousands to millions of views (「さんまの一言で柳原可奈子が涙を流した理由」 10.1M,
+  「杉良太郎…ベトナムで言われたことがキッカケで里親に」 2.5M, 「志村けんが感動した、やしきたかじんの気遣い」 1.5M,
+  「やなせたかし文通をしていた相手が奇跡を起こす」 1.5M, 「志村けんを翻意させた高倉健の本質を見る目」 0.56M). Each tells one
+  line or one act of a famous person toward someone else, its title the question 「…した理由」. Lists (「〇〇な芸能人
+  3選」) draw too but lean to gossip; 「〇〇 知られざる晩年!」 is too close to channel 3's series.
+- **Must — the writing (2/12/2026)**:
+  1. **One real moment of a famous person the audience of 40 and over knows**: one line they said or one act they
+     did toward another person (a reporter, a colleague, a fan, a parent). A known story may be told (the
+     YouTube channels told this one too): the telling is ours.
+  2. **The first line is that moment, ending on its tension** (the question put to the person); the answer comes in
+     the next line, within the first seconds. Never a line that sets the scene again after it (Claude's first draft
+     did, and was asked to be "cuốn hơn").
+  3. **The person's own words carry the video**: three or four real lines from interviews, books or TV, quoted as
+     said. A line that shows the person human is welcome (「まあ、修行が足りないね」); a line said as a pause before
+     the punch may stand alone (「でも、ひとつ付け加えていいですか」).
+  4. **Then why: where it began**, one earlier scene with the person's own words (the boy of 15 and the old people
+     putting their hands together), and what came of it, in order; few figures.
+  5. **The end is a picture that comes back to the first moment with something new** (the same curry, thirteen
+     years on, at 79, in Noto); never a conclusion.
+  6. 61–65 s, measured with `tools/readings.py`; what rests on one report or an estimate goes in a ※ note.
+- **The model** (the trial script approved on 2/12/2026, 63.7 s at 1.3, 13 sentences; the first video,
+  `2026-12-02-sugi-baimei`; sources: BuzzFeed Japan 2020/01/01 「もちろん売名だよ」超大物俳優の痛快すぎる福祉論,
+  日刊ゲンダイ 2024/01/24; ※ notes: 40億円 is the press's estimate, the date of the 外務省 official's question is not
+  known): 震災の避難所でカレーを配っていた杉良太郎に、テレビの記者が聞きました。「それってやっぱり、売名ですか？」
+  杉は、すぐに言い返しました。「もちろん売名だよ。売名に決まってるじゃないか」。のちに杉は、こう振り返っています。
+  「本当は相手にしない方がいいんだけど、売り言葉に買い言葉で。まあ、修行が足りないね」。外務省の高官に聞かれたとき
+  も、「もちろん売名です」と答えて、こう続けました。「でも、ひとつ付け加えていいですか」。「あなた、私がやってきた
+  こと全部やってから、もういっぺん同じ質問をしてくれますか」。杉が初めて人のために動いたのは、15歳のときでした。
+  当時は高価だったテレビの、一番安い白黒を買って、家族に捨てられた人も多い養老院へ届けます。すると、お年寄りたちが
+  ベッドの上に正座して、15歳の少年に手を合わせたのです。「手を合わせるっていうのは、普通は神や仏だけでしょ。人間に
+  手を合わせるところなんて、見たことがなかったわけです」。その日から60年あまり、杉は刑務所を回り、ベトナムの孤児
+  たちの里親になり、つぎ込んだお金は40億円を超えます。2024年の元日、能登半島を大きな地震が襲いました。避難先で包丁を
+  握り、自分の畑で採れた野菜でカレーを作っていたのは、79歳の杉良太郎でした。
+
+What follows was written for the whole-life videos (24/11–1/12/2026); the subject, the pace, the music and the length
+still hold, the thread and its models do not.
 - **Must — the subject: famous people, never a royal** (owner, 1/12/2026, told that the kind's first video was about
   the emperor: "vô lí, kênh này làm ng nổi tiếng, sao lại có thiên hoàng"): actors, singers, comedians, athletes,
   manga artists, writers and the like whom the Japanese audience loves; never the Japanese imperial family (channel 1)
@@ -876,7 +921,9 @@ thread below, which win over the older lines of this block.
 - **To start from**: the `"full"` frame (owner, 24/11/2026: "Làm kiểu để ảnh full màn hình") when the pictures are
   tall and sharp, another frame when they are not.
 - The video made under the rule of 24/11/2026, `2026-11-24-naruhito-oyamoto` (issue #66), is the emperor's: since
-  1/12/2026 it counts as a video of channel 1 (the must on the subject above); channel 4 has no video yet.
+  1/12/2026 it counts as a video of channel 1 (the must on the subject above). Channel 4's own videos: the two of the
+  whole-life rule (`2026-12-01-yanase-anpanman` #131, `2026-12-02-takakura-haha` #140, few views), then the
+  one-moment videos from `2026-12-02-sugi-baimei` on.
 
 ### 7. Business people and politicians — CHANNEL 7
 **The business topic is one channel since 30/11/2026** (owner, asked whether the two business channels should become
