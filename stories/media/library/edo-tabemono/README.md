@@ -18,3 +18,8 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `kome-nuka.jpg` | Cám gạo (米ぬか) chụp gần, khổ dọc | 1920×2198 | Palagiri / CC BY-SA 3.0 | 2026-12-01-edo-wazurai |
 | `konpeito.jpg` | Kẹo konpeitō nhiều màu trong rổ tre | 1920×1280 | food-mania.jp | 2026-12-01-edo-wazurai |
 | `hiroshige-ryotei-sanya.jpg` | Hiroshige 江戸高名会亭尽 山谷: khách ăn uống trong quán, núi Phú Sĩ ngoài cửa | 1815×1249 | artexhibition.jp | 2026-12-01-edo-wazurai |
+| `hiroshige-takanawa-yatai.jpg` | Hiroshige: bãi quán vỉa hè Takanawa đêm 26/7 (sushi, tempura, soba), khổ dọc lớn | 1667×2400 | vam-yamaguchi.com | 2026-12-02-edo-dokushin |
+| `tenpura-yatai-emaki.jpg` | Quán tempura vỉa hè, người võ sĩ che mặt đứng ăn (近世職人尽絵詞), khổ ngang | 1195×634 | shinryourimonogatari.com | 2026-12-02-edo-dokushin |
+| `sushi-today.jpg` | Đĩa sushi hôm nay trên nền trắng | 2005×1504 | onodera-group.com | 2026-12-02-edo-dokushin |
+| `sushi-tempura-today.jpg` | Mâm sushi và tempura hôm nay | 1000×1000 | ozmall.co.jp | 2026-12-02-edo-dokushin |
+| `sumidagawa-shirozake.jpg` | Tranh quán rượu 隅田川志ろ酒: đàn ông uống rượu (國酒デジタルミュージアム) | 1024×740 | kokushu-museum.com | 2026-12-02-edo-dokushin |

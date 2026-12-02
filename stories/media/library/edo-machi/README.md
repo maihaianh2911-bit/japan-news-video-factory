@@ -14,3 +14,11 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `kunisada2-nihonbashi-gyoretsu.jpg` | Kunisada II: đoàn rước daimyo trên cầu Nihonbashi, khổ dọc | 960×1421 | Utagawa Kunisada II / Public domain | 2026-12-01-edo-wazurai |
 | `echigoya-misemae.jpg` | Tranh cửa hiệu vải Echigoya đông khách và thương nhân (三井文庫) | 1200×1453 | mitsui-bunko.or.jp | 2026-12-01-edo-wazurai |
 | `hiroshige-tokaido-hara.jpg` | Hiroshige 東海道 原: lữ khách đi trước núi Phú Sĩ | 1920×1283 | Utagawa Hiroshige / Public domain | 2026-12-01-edo-wazurai |
+| `kunisada-mizuuri.jpg` | Kunisada: anh bán nước đứng một mình bên hai thùng nước, khổ dọc (ảnh mở đầu video đàn ông ế vợ) | 1233×1800 | harashobo.com | 2026-12-02-edo-dokushin |
+| `hiroshige-nihonbashi-yuuhi.jpg` | Hiroshige: cầu Nihonbashi và chợ cá đông nghịt, khổ dọc | 1200×1600 | brutus.jp | 2026-12-02-edo-dokushin |
+| `meireki-taika-emaki.jpg` | Tranh cuộn đại hỏa Meireki 1657: người chạy loạn trong lửa, khổ rất ngang | 1920×762 | 田代幸春 / Public domain | 2026-12-02-edo-dokushin |
+| `kuniteru-daiku-fushin.jpg` | Kuniteru: thợ mộc cưa, đục, dựng nhà, khổ dọc | 1593×2400 | ja.ukiyo-e.org | 2026-12-02-edo-dokushin |
+| `yoshikuni-detchi.jpg` | Tranh cậu học việc (丁稚長吉) ôm gói đồ, khổ dọc | 1000×1484 | ja.ukiyo-e.org | 2026-12-02-edo-dokushin |
+| `yuya-otoko-ai.jpg` | Tranh minh họa (có lẽ AI) người đàn ông đóng khố bước vào nhà tắm, đã cắt khổ dọc | 476×963 | jk-tokyo.tv | 2026-12-02-edo-dokushin |
+| `sonryoya-ai.jpg` | Tranh (có lẽ AI) tiệm cho thuê đồ: chủ tiệm đưa vải cho khách | 1029×800 | nol-share.com | 2026-12-02-edo-dokushin |
+| `hiroshige-okitsu-ninsoku.jpg` | Hiroshige 東海道 興津: phu khiêng kiệu đóng khố lội sông, khổ ngang | 1466×932 | kanazawabunko.net | 2026-12-02-edo-dokushin |

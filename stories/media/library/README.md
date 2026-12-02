@@ -32,12 +32,14 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [danjuro-children](danjuro-children/README.md) | 7 |
 | [danjuro-mao](danjuro-mao/README.md) | 3 |
 | [digital](digital/README.md) | 2 |
+| [edo-dougu](edo-dougu/README.md) | 1 |
 | [edo-furiuri](edo-furiuri/README.md) | 4 |
 | [edo-ishi](edo-ishi/README.md) | 1 |
 | [edo-kodomo](edo-kodomo/README.md) | 2 |
-| [edo-machi](edo-machi/README.md) | 8 |
-| [edo-nagaya](edo-nagaya/README.md) | 3 |
-| [edo-tabemono](edo-tabemono/README.md) | 12 |
+| [edo-machi](edo-machi/README.md) | 16 |
+| [edo-nagaya](edo-nagaya/README.md) | 4 |
+| [edo-onna](edo-onna/README.md) | 5 |
+| [edo-tabemono](edo-tabemono/README.md) | 17 |
 | [edo-zeni](edo-zeni/README.md) | 3 |
 | [energy](energy/README.md) | 3 |
 | [enthronement-parade-2019](enthronement-parade-2019/README.md) | 2 |

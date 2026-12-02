@@ -1,7 +1,7 @@
 {
  "title": "嫁をもらえなかった江戸の男たち",
  "date": "2026-12-02",
- "stage": "find",
+ "stage": "render",
  "issue": 137,
  "style": "full",
  "kicker": "江戸の暮らし",
@@ -277,23 +277,15 @@
      "move": "push-in"
     },
     {
-     "pick": "32-1",
+     "pick": "33-1",
      "focus": [
-      0.5,
-      0.55
-     ],
-     "move": "push-in"
-    },
-    {
-     "pick": "33-10",
-     "focus": [
-      0.05,
-      0.1
+      0.6,
+      0.4
      ],
      "move": "push-in"
     }
    ],
-   "why": "Bãi quán vỉa hè Takanawa, rồi quán soba, sushi, tempura theo đúng từng món được đọc.",
+   "why": "Bãi quán vỉa hè Takanawa (có cả quán sushi), rồi quán soba, rồi quán tempura theo đúng từng món được đọc.",
    "cut": "hard"
   },
   {
