@@ -1,0 +1,135 @@
+{
+ "title": "ヒュンダイ帝国の誕生 牛を盗んだ若者から世界の自動車メーカーへ",
+ "date": "2026-12-02",
+ "stage": "find",
+ "issue": 152,
+ "style": "band",
+ "kicker": "企業の物語",
+ "masthead": "ヒュンダイ帝国の誕生",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "wiki:鄭周永",
+  "wiki:現代自動車",
+  "wiki:ヒュンダイ・ポニー",
+  "wiki:ヒュンダイ・エクセル",
+  "wiki:ヒュンダイ・ソナタ",
+  "wiki:京釜高速道路",
+  "wiki:朝鮮戦争",
+  "web:鄭周永 若い頃 写真 => a young Korean businessman in an old black and white photo",
+  "web:정주영 젊은 시절 사진 => a young Korean man in an old photograph",
+  "web:鄭周永 会長 現代グループ => an elderly Korean businessman smiling",
+  "web:朝鮮 農村 牛 昔 写真 => an ox in an old Korean village",
+  "web:Korea farmer ox 1930s photograph => a Korean farmer with an ox in an old photograph",
+  "web:京城駅 1930年代 汽車 => an old railway station with a steam train",
+  "web:京城 1930年代 街並み 写真 => a street of old Seoul in the 1930s",
+  "web:정주영 쌀가게 복흥상회 => an old rice shop in Korea",
+  "web:米 配達 自転車 昔 => a man delivering rice sacks on a bicycle in the old days",
+  "web:현대 아도서비스 자동차 수리공장 => an old car repair garage",
+  "web:朝鮮戦争 ソウル 廃墟 1950 => ruins of Seoul during the Korean War",
+  "web:京釜高速道路 建設 1968 => construction of a highway in Korea in the 1960s",
+  "web:Hyundai Pony 1976 => a small vintage hatchback car",
+  "web:Hyundai Excel 1986 America => a small 1980s Korean car in America",
+  "web:Hyundai Ulsan plant assembly line => a car factory assembly line",
+  "web:Hyundai 10 year 100000 mile warranty 1999 advertisement => an advertisement for a car warranty",
+  "web:Hyundai Sonata 1999 => a 1999 sedan car",
+  "web:Hyundai dealership USA => a car dealership in America",
+  "web:Ulsan port Hyundai cars export ship => many new cars at a port waiting for a ship",
+  "web:Hyundai Ioniq 5 => a modern electric car",
+  "web:現代自動車 本社 ソウル => the Hyundai Motor headquarters building in Seoul",
+  "web:鄭周永 牛 1001頭 板門店 1998 => trucks carrying cattle in Korea",
+  "web:정주영 소떼 방북 1998 => an old Korean man with cattle",
+  "music:Chopin Nocturne piano"
+ ],
+ "scenes": [
+  {
+   "label": "生みの親",
+   "era": "1930年代",
+   "headline": "家の牛を盗んで\n汽車の切符を",
+   "lines": [
+    {
+     "text": "ヒュンダイの生みの親・鄭周永は、家の牛を盗んで汽車の切符を買い、貧しさから逃げ出しました。",
+     "say": "ヒュンダイの生みの親・チョンジュヨンは、家の牛を盗んで汽車の切符を買い、貧しさから逃げ出しました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "米の配達",
+   "era": "ソウル",
+   "headline": "泥まみれの\n米の配達から",
+   "lines": [
+    {
+     "text": "人生を変えたい一心で、彼は都会で、泥まみれの米の配達から始めます。",
+     "say": "人生を変えたい一心で、彼は都会で、泥まみれのこめの配達から始めます。"
+    },
+    "資金を待つ経営者と違い、この男には、とてつもない危険を引き受ける度胸がありました。"
+   ],
+   "cut": "fade"
+  },
+  {
+   "label": "再建",
+   "era": "戦後",
+   "headline": "焼け野原の国を\n造り直す",
+   "lines": [
+    {
+     "text": "無口で容赦のない執念で、小さな米屋と自動車の修理工場から、戦争で焼け野原になった国を造り直す役目を背負うまでになります。",
+     "say": "無口で容赦のない執念で、小さなこめやと自動車の修理工場から、戦争で焼け野原になった国を造り直す役目を背負うまでになります。"
+    }
+   ],
+   "cut": "fade"
+  },
+  {
+   "label": "帝国へ",
+   "era": "現代",
+   "headline": "ヒュンダイ帝国の\n誕生",
+   "lines": [
+    "ここから、ヒュンダイ帝国の誕生を、一気に振り返ります。"
+   ],
+   "cut": "flash"
+  },
+  {
+   "label": "賭け",
+   "era": "1970年代",
+   "headline": "華やかさではなく\n命がけの賭け",
+   "lines": [
+    "自動車でのヒュンダイの飛躍は、華やかさから始まったのではありません。",
+    "偏見を消し、自分たちの車の信頼を証明する、命がけの賭けだったのです。"
+   ],
+   "cut": "slide"
+  },
+  {
+   "label": "保証",
+   "era": "1999年",
+   "headline": "10年という\n前代未聞の保証",
+   "lines": [
+    "1999年、ヒュンダイは、前例のないことをします。",
+    "アメリカで、車に10年という、とてつもない保証をつけたのです。",
+    "この無謀な一手が、あらゆる疑いを吹き飛ばし、ヒュンダイを一躍時代の主役にして、世界で最も力のある自動車メーカーのひとつへ押し上げました。"
+   ],
+   "cut": "zoom"
+  },
+  {
+   "label": "教え",
+   "era": "1998年",
+   "headline": "牛を盗んだ\n若者から",
+   "lines": [
+    "牛を盗んで家を飛び出した若者から始まったヒュンダイの歩みは、燃えるような教えを残しています。",
+    "偉大さは、完璧さから始まるのではありません。",
+    "勇気から始まり、黙って耐え抜く強さで、逆境を、世界をひれ伏させる力に変えるのです。"
+   ],
+   "cut": "dip"
+  }
+ ]
+}
