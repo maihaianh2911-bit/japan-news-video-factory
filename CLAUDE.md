@@ -445,6 +445,25 @@ deleted (common rule 18).
   (seconds 13–16); the body was a summary year by year; the teaser of second 8 was paid at second 54. The three
   videos that drew views (Claude's guess from the note on hooks of 44–48 characters: `masako-rikon`,
   `masako-propose`, `showa-sokushitsu`, all in the `story` frame) opened on a hard spot and a real line.
+- **What drew views** (common rule 30; owner, 2/12/2026, of `2026-12-01-showa-macarthur`, issue #126: "hay lắm, video
+  mới nhất nó view rồi, kịch bản ổn"; no numbers yet). The first video made by the script rules of 29/11 that the owner
+  reports with views. Its script is in `stories/` beside the two models. What it has:
+  - **a story many viewers already know** (the Shōwa emperor's first meeting with MacArthur, 27/9/1945). Claude, reading
+    the first draft as a viewer, proposed to drop it because the answer is known; the owner: "Ko cần, nhiều ng biết thì
+    vẫn hay, chủ yếu là cách kể của m thôi". So a known story is not dropped for being known: the telling is rewritten.
+  - **what the rewrite changed** (the first draft opened on 「敗戦の翌月、…」 with 命乞い last, read a translated memoir
+    sentence of 10 s, and listed known facts in the middle): a short hook, the name first and the strong word at about
+    second 3 (「昭和天皇が会いに来たとき、マッカーサーは、命乞いに来たのだと思っていました。」); the other side right
+    after it (one American in three wanting him executed); one small physical detail (his hand trembling as MacArthur
+    lit his cigarette); the real lines short and plain to the ear (the account of 藤田尚徳: 「責任はすべて私にある。私の
+    一身は、どうなろうと構わない。私はあなたにお委せする」, then his plea for the people's food); MacArthur's change shown
+    as an act (he had not come out to greet him, and saw him to the door); the less-known turn last (1977: 「男子の一言の
+    ごときことは、守らねばならない」); the last sentence the photograph everyone knows. 14 sentences, 576 kana, estimated
+    63.9 s, came out 64.7 s; the disputed points in the caption's ※ notes.
+  - **the look**: `story`, old photographs; the hook picture cut from the Commons original to the emperor alone, his
+    face large in the upper half (`stories/media/2026-12-01-showa-macarthur/hook-showa.jpg`), then MacArthur in the same
+    room; 18 pictures in 65 s; the owner's flute. Its picks are in the library (`showa-macarthur-1945`, `macarthur`,
+    `showa-tenno`, `postwar-1945`).
 - **To start from**: a story with a love, couple or mother-and-child side leads with it in the first line (owner,
   17/11/2026: `masako-rikon` was the only video with views); one moment a video (a whole life is the `ts` kind's);
   the owner's model script of 24/11/2026 ("When the owner sends an original video").
