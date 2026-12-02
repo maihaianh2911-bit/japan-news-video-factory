@@ -6,3 +6,4 @@ Mỗi video mẫu Claude đã lấy có một dòng ở đây, nên không bao g
 
 | Ngày | Nơi (bản phát hành: id / thư mục) | Tên file | Kết quả | Kịch bản / video cũ |
 | --- | --- | --- | --- | --- |
+| 2/12/2026 | bản phát hành kenh9-mau / 817748928 | `_.8.5.8.mp4` (昭和に食べてた懐かしのアイス8選（5〜8）) | xong | `2026-12-02-showa-ice-5-8` (#134) |
