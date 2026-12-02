@@ -22,6 +22,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [bangkok](bangkok/README.md) | 3 |
 | [bhumibol](bhumibol/README.md) | 1 |
 | [boj](boj/README.md) | 2 |
+| [dagashiya](dagashiya/README.md) | 1 |
 | [daigo](daigo/README.md) | 2 |
 | [daigo-kitagawa](daigo-kitagawa/README.md) | 3 |
 | [daiso](daiso/README.md) | 4 |
@@ -133,6 +134,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [sayako-kuroda](sayako-kuroda/README.md) | 3 |
 | [sekigahara-1600](sekigahara-1600/README.md) | 5 |
 | [shinkansen](shinkansen/README.md) | 9 |
+| [showa-ice](showa-ice/README.md) | 14 |
 | [showa-macarthur-1945](showa-macarthur-1945/README.md) | 3 |
 | [showa-tenno](showa-tenno/README.md) | 6 |
 | [sogo-shinji](sogo-shinji/README.md) | 8 |
