@@ -1,0 +1,179 @@
+{
+  "stage": "find",
+  "title": "ガキの頃ばぁちゃん家で食ったなんか不味いお菓子8選（1〜4）",
+  "date": "2026-12-03",
+  "issue": 146,
+  "style": "kami",
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true
+  },
+  "searches": [
+    "web:昭和レトロ 茶の間 ちゃぶ台 お菓子 => an old Japanese living room with a low table and snacks",
+    "web:おばあちゃんの家 お茶菓子 菓子器 => a bowl of old-fashioned Japanese sweets on a table",
+    "web:生姜せんべい 鳥取 宝月堂",
+    "page:https://www.pref.tottori.lg.jp/178270.htm",
+    "web:柴舟 生姜せんべい 金沢",
+    "web:生姜せんべい 駄菓子 袋",
+    "web:一口マグロ 金紙 銀紙 おつまみ",
+    "web:ツナピコ おつまみ 昭和",
+    "page:https://jocr.jp/raditopi/2023/12/07/544239/",
+    "web:動物ヨーチ 志村菓生堂",
+    "web:動物ヨーチ ビスケット",
+    "web:甘食 ヤマザキ",
+    "web:甘食 パン => cone-shaped Japanese sweet buns on a plate",
+    "music:Joplin The Entertainer piano",
+    "music:Joplin Maple Leaf Rag piano",
+    "file:stories/media/2026-12-03-baachan-okashi-1-4/v-shoga-yama.mp4",
+    "file:stories/media/2026-12-03-baachan-okashi-1-4/v-shoga-bowl.mp4",
+    "file:stories/media/2026-12-03-baachan-okashi-1-4/v-shoga-te.mp4",
+    "file:stories/media/2026-12-03-baachan-okashi-1-4/v-maguro-akeru.mp4",
+    "file:stories/media/2026-12-03-baachan-okashi-1-4/v-maguro-bowl.mp4",
+    "file:stories/media/2026-12-03-baachan-okashi-1-4/v-maguro-kamu.mp4",
+    "file:stories/media/2026-12-03-baachan-okashi-1-4/v-maguro-te.mp4",
+    "file:stories/media/2026-12-03-baachan-okashi-1-4/v-yochi-fukuro.mp4",
+    "file:stories/media/2026-12-03-baachan-okashi-1-4/v-yochi-iro.mp4",
+    "file:stories/media/2026-12-03-baachan-okashi-1-4/v-yochi-sara.mp4",
+    "file:stories/media/2026-12-03-baachan-okashi-1-4/v-ama-ue.mp4",
+    "file:stories/media/2026-12-03-baachan-okashi-1-4/v-ama-naka.mp4",
+    "file:stories/media/2026-12-03-baachan-okashi-1-4/v-ama-te.mp4",
+    "file:stories/media/2026-12-03-baachan-okashi-1-4/v-ama-kiru.mp4",
+    "file:stories/media/2026-12-03-baachan-okashi-1-4/v-ama-fukuro.mp4"
+  ],
+  "scenes": [
+    {
+      "label": "ばあちゃん家のお菓子",
+      "headline": "不味いお菓子8選",
+      "lines": [
+        {
+          "text": "ガキの頃ばぁちゃん家で食ったなんか不味いお菓子8選（1〜4）",
+          "say": "ガキのころ、ばあちゃんちでくった、なんかまずいおかし、はっせん、1から4。",
+          "quote": true
+        }
+      ]
+    },
+    {
+      "label": "第1位：",
+      "headline": "生姜せんべい",
+      "lines": [
+        {
+          "text": "生姜せんべい",
+          "say": "だいいちい、しょうがせんべい。",
+          "quote": true
+        },
+        {
+          "text": "薄いせんべいに、白い生姜の蜜。",
+          "say": "うすいせんべいに、しろいしょうがのみつ。"
+        },
+        {
+          "text": "ひと口かじると、生姜の辛さが口いっぱいに。",
+          "say": "ひとくちかじると、しょうがのからさがくちいっぱいに。"
+        }
+      ]
+    },
+    {
+      "label": "第1位：",
+      "headline": "生姜せんべい",
+      "lines": [
+        {
+          "text": "甘いお菓子に慣れた子ども舌には、衝撃だった。",
+          "say": "あまいおかしになれたこどもじたには、しょうげきだった。"
+        },
+        "鳥取では明治の終わりに、駄菓子として一枚ずつ売られていたのさ。",
+        "まさに、大人の味だよ。"
+      ]
+    },
+    {
+      "label": "第2位：",
+      "headline": "一口マグロ",
+      "lines": [
+        {
+          "text": "一口マグロ",
+          "say": "だいにい、ひとくちマグロ。",
+          "quote": true
+        },
+        {
+          "text": "金紙や銀紙に包まれた、四角い粒。",
+          "say": "きんがみやぎんがみにつつまれた、しかくいつぶ。"
+        },
+        "見た目は、どう見てもチョコレート。"
+      ]
+    },
+    {
+      "label": "第2位：",
+      "headline": "一口マグロ",
+      "lines": [
+        "ところが口に入れると、魚の味。",
+        {
+          "text": "正体は、しょうゆと砂糖で味つけしたマグロ。",
+          "say": "しょうたいは、しょうゆとさとうであじつけしたマグロ。"
+        },
+        {
+          "text": "昭和の晩酌の、定番おつまみだったのさ。",
+          "say": "しょうわのばんしゃくの、ていばんおつまみだったのさ。"
+        },
+        "甘い期待を、見事に裏切る一品だよ。"
+      ]
+    },
+    {
+      "label": "第3位：",
+      "headline": "動物ヨーチ",
+      "lines": [
+        {
+          "text": "動物ヨーチ",
+          "say": "だいさんい、どうぶつヨーチ。",
+          "quote": true
+        },
+        "動物の形の、小さなビスケット。",
+        {
+          "text": "上には、ピンクや黄色の色砂糖。",
+          "say": "うえには、ピンクやきいろのいろざとう。"
+        }
+      ]
+    },
+    {
+      "label": "第3位：",
+      "headline": "動物ヨーチ",
+      "lines": [
+        "でも、どの動物かわからない形も多い。",
+        {
+          "text": "名前は、「幼稚園ビスケット」から来ているのさ。",
+          "say": "なまえは、ようちえんビスケットからきているのさ。"
+        },
+        "甘さだけが、口に残るんだ。"
+      ]
+    },
+    {
+      "label": "第4位：",
+      "headline": "甘食",
+      "lines": [
+        {
+          "text": "甘食",
+          "say": "だいよんい、あましょく。",
+          "quote": true
+        },
+        {
+          "text": "明治27年、東京のパン屋で生まれた素朴なパン。",
+          "say": "めいじにじゅうななねん、とうきょうのパンやでうまれた、そぼくなパン。"
+        },
+        "てっぺんは、とんがった山の形。"
+      ]
+    },
+    {
+      "label": "第4位：",
+      "headline": "甘食",
+      "lines": [
+        "食感は、スポンジとビスケットのあいだ。",
+        "口の中の水分を、どんどん奪っていく。",
+        "食べるそばから、水が欲しくなるのさ。",
+        "昭和の子どものおやつの、代表だったよ。"
+      ]
+    }
+  ]
+}
