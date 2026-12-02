@@ -5040,5 +5040,56 @@
     "seconds": 172.3
    }
   ]
+ },
+ {
+  "k": 20,
+  "query": "file:stories/media/2026-12-02-nazo-yaburuna/01.jpg",
+  "results": [
+   {
+    "title": "01.jpg",
+    "page": "",
+    "width": 1024,
+    "height": 1536,
+    "license": "",
+    "license_url": "",
+    "artist": "AI画像（ChatGPTで生成）",
+    "description": "composed from other pictures: stories/media/2026-12-02-nazo-yaburuna/01.jpg",
+    "file": "20-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 21,
+  "query": "file:stories/media/2026-12-02-nazo-yaburuna/02.jpg",
+  "results": [
+   {
+    "title": "02.jpg",
+    "page": "",
+    "width": 1024,
+    "height": 1536,
+    "license": "",
+    "license_url": "",
+    "artist": "AI画像（ChatGPTで生成）",
+    "description": "composed from other pictures: stories/media/2026-12-02-nazo-yaburuna/02.jpg",
+    "file": "21-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 22,
+  "query": "file:stories/media/2026-12-02-nazo-yaburuna/03.jpg",
+  "results": [
+   {
+    "title": "03.jpg",
+    "page": "",
+    "width": 1024,
+    "height": 1536,
+    "license": "",
+    "license_url": "",
+    "artist": "AI画像（ChatGPTで生成）",
+    "description": "composed from other pictures: stories/media/2026-12-02-nazo-yaburuna/03.jpg",
+    "file": "22-1.jpg"
+   }
+  ]
  }
 ]
