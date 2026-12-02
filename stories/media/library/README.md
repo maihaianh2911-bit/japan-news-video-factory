@@ -14,7 +14,10 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [akishino](akishino/README.md) | 6 |
 | [akishino-family](akishino-family/README.md) | 1 |
 | [akishino-kiko](akishino-kiko/README.md) | 5 |
+| [alexander-diogenes](alexander-diogenes/README.md) | 4 |
+| [alexander-the-great](alexander-the-great/README.md) | 3 |
 | [amuro-namie](amuro-namie/README.md) | 15 |
+| [ancient-ship](ancient-ship/README.md) | 1 |
 | [anpanman](anpanman/README.md) | 9 |
 | [arimura-kasumi](arimura-kasumi/README.md) | 5 |
 | [atsuta-jingu](atsuta-jingu/README.md) | 2 |
@@ -25,6 +28,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [buddhist](buddhist/README.md) | 2 |
 | [butsudan](butsudan/README.md) | 1 |
 | [chikuho-tanko](chikuho-tanko/README.md) | 1 |
+| [corinth](corinth/README.md) | 1 |
 | [dagashiya](dagashiya/README.md) | 1 |
 | [daigo](daigo/README.md) | 2 |
 | [daigo-kitagawa](daigo-kitagawa/README.md) | 3 |
@@ -32,6 +36,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [danjuro-children](danjuro-children/README.md) | 7 |
 | [danjuro-mao](danjuro-mao/README.md) | 3 |
 | [digital](digital/README.md) | 2 |
+| [diogenes](diogenes/README.md) | 7 |
 | [edo-dougu](edo-dougu/README.md) | 1 |
 | [edo-furiuri](edo-furiuri/README.md) | 4 |
 | [edo-ishi](edo-ishi/README.md) | 1 |
