@@ -1,7 +1,7 @@
 {
  "title": "座間9人殺害事件 「死にたい」若者を狙った男",
  "date": "2026-12-02",
- "stage": "render",
+ "stage": "find",
  "issue": 139,
  "style": "jiken",
  "kicker": "日本を震撼させた事件",
@@ -35,7 +35,8 @@
   "file:stories/media/library/tokyo-courts/tokyo-detention-house-2018.jpg",
   "file:stories/media/library/akihabara-2008/2008-kato-car-glasses.jpg",
   "music:Chopin Prelude E minor piano",
-  "file:stories/media/2026-12-02-zama-shiraishi/hook-shiraishi-apartment.jpg"
+  "file:stories/media/2026-12-02-zama-shiraishi/hook-shiraishi-apartment.jpg",
+  "file:stories/media/2026-12-02-zama-shiraishi/hook-shiraishi-tape.jpg"
  ],
  "scenes": [
   {
@@ -51,24 +52,24 @@
    ],
    "photo": [
     {
-     "pick": "16-1",
+     "pick": "17-1",
      "move": "push-in",
      "focus": [
-      0.76,
-      0.33
+      0.78,
+      0.37
      ],
      "depth": false
     },
     {
-     "pick": "4-15",
+     "pick": "1-1",
      "move": "pull-back",
      "focus": [
-      0.5,
+      0.4,
       0.5
      ]
     }
    ],
-   "why": "Mở bằng ảnh ghép: Shiraishi tách nền đặt trên căn hộ ở Zama bị cảnh sát phong tỏa, rồi dải băng của cảnh sát trước căn hộ."
+   "why": "Mở bằng ảnh ghép: Shiraishi (từ đầu xuống ngực) trước dải băng cảnh sát ở căn hộ Zama, nền tối dần; rồi căn hộ bị phong tỏa."
   },
   {
    "label": "動機",
