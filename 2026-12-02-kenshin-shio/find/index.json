@@ -8653,5 +8653,56 @@
   "ranked": true,
   "candidates": 26,
   "left_out": 9
+ },
+ {
+  "k": 46,
+  "query": "file:stories/media/2026-12-02-kenshin-shio/hook-ichikiuchi.jpg",
+  "results": [
+   {
+    "title": "hook-ichikiuchi.jpg",
+    "page": "",
+    "width": 1800,
+    "height": 1967,
+    "license": "",
+    "license_url": "",
+    "artist": "meisterdrucke.jp（歌川国芳「川中島合戦」の二枚を継いで一部を切り出し、パブリックドメイン）",
+    "description": "composed from other pictures: stories/media/2026-12-02-kenshin-shio/hook-ichikiuchi.jpg",
+    "file": "46-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 47,
+  "query": "file:stories/media/2026-12-02-kenshin-shio/kenshin-tsuki.jpg",
+  "results": [
+   {
+    "title": "kenshin-tsuki.jpg",
+    "page": "",
+    "width": 792,
+    "height": 1182,
+    "license": "",
+    "license_url": "",
+    "artist": "lescolverts.be（月岡芳年「月百姿 霜満軍営秋気清 数行過雁月三更 謙信」の絵の部分を切り出し、パブリックドメイン）",
+    "description": "composed from other pictures: stories/media/2026-12-02-kenshin-shio/kenshin-tsuki.jpg",
+    "file": "47-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 48,
+  "query": "file:stories/media/2026-12-02-kenshin-shio/kenshin-zazen.jpg",
+  "results": [
+   {
+    "title": "kenshin-zazen.jpg",
+    "page": "",
+    "width": 1300,
+    "height": 1376,
+    "license": "",
+    "license_url": "",
+    "artist": "五拾画廊 fifty-gallery.com（歌川国芳「本朝武優鑑 上杉謙信」の文字の下を切り出し、パブリックドメイン）",
+    "description": "composed from other pictures: stories/media/2026-12-02-kenshin-shio/kenshin-zazen.jpg",
+    "file": "48-1.jpg"
+   }
+  ]
  }
 ]
