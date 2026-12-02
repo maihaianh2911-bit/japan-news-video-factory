@@ -45,7 +45,9 @@
   "web:古代コリントス 遺跡 アポロン神殿 => ruins of an ancient Greek temple with columns",
   "web:古代ギリシャ 家来 兵士 王 絵画 笑う => a painting of soldiers and courtiers of an ancient king",
   "web:地中海 日差し 古代ギリシャ 太陽 => bright sunlight over an ancient Greek city",
-  "wiki:Diogenes of Sinope"
+  "wiki:Diogenes of Sinope",
+  "file:stories/media/2026-12-02-diogenes/monsiau.jpg",
+  "Monsiau Alexander Diogenes"
  ],
  "scenes": [
   {
@@ -56,84 +58,271 @@
      "text": "アレクサンドロス大王が、ただ一人うらやんだのは、樽の中で暮らす、一人の放浪者でした。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "14-1",
+     "focus": [
+      0.36,
+      0.25
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "2-12",
+     "focus": [
+      0.54,
+      0.32
+     ],
+     "move": "push-in"
+    }
+   ],
+   "why": "Mở đầu: gương mặt Alexander trong tranh khảm nổi tiếng, rồi Diogenes trong cái chum (Gérôme)."
   },
   {
    "label": "若き王",
    "headline": "若き王",
    "lines": [
     "ギリシャを従え、名声の頂点にあった若き王は、自らその男、ディオゲネスを訪ね、こう申し出ます。「望みを何でも言うがよい」"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "2-11",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "16-4",
+     "focus": [
+      0.62,
+      0.3
+     ],
+     "move": "push-in"
+    }
+   ],
+   "why": "Vị vua trẻ oai vệ giữa quân lính, rồi cúi xuống ngỏ lời với Diogenes.",
+   "cut": "fade"
   },
   {
    "label": "日なた",
    "headline": "日なた",
    "lines": [
     "日なたで寝そべっていたディオゲネスは、顔も上げずに答えました。「そこをどいてくれ。日が当たらない」"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "27-1",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "push-in"
+    }
+   ],
+   "why": "Diogenes nằm phơi nắng, giơ tay xua Alexander: 'tránh ra, che nắng của tôi' (tranh Monsiau).",
+   "cut": "hard"
   },
   {
    "label": "家来",
    "headline": "家来",
    "lines": [
     "家来たちは笑いましたが、王だけは笑いませんでした。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "16-3",
+     "focus": [
+      0.56,
+      0.38
+     ],
+     "move": "push-in"
+    }
+   ],
+   "why": "Đám tùy tùng đứng sau lưng vua, nhìn Diogenes nằm dưới đất (tranh 1787).",
+   "cut": "fade"
   },
   {
    "label": "王の言葉",
    "headline": "王の言葉",
    "lines": [
     "「もし私がアレクサンドロスでなかったら、ディオゲネスになりたかった」"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "15-2",
+     "focus": [
+      0.58,
+      0.19
+     ],
+     "move": "push-in"
+    }
+   ],
+   "why": "Tượng Alexander khi nói câu 'ta muốn được làm Diogenes'.",
+   "cut": "dip"
   },
   {
    "label": "持ち物",
    "headline": "持ち物",
    "lines": [
     "この男は、家も財産も持たず、持ち物は、マントと杖と、水を飲む茶わん一つだけでした。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "2-9",
+     "focus": [
+      0.6,
+      0.3
+     ],
+     "move": "push-in"
+    }
+   ],
+   "why": "Sang đời Diogenes: ông ngồi trần trụi, không gì trong tay.",
+   "cut": "slide"
   },
   {
    "label": "犬",
    "headline": "犬",
    "lines": [
     "人々は彼を「犬」と呼び、本人も平気でそう名乗りました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "11-1",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "push-in"
+    }
+   ],
+   "why": "Tranh Landseer vẽ chó tên 'Alexander và Diogenes': người ta gọi ông là chó.",
+   "cut": "fade"
   },
   {
    "label": "茶わん",
    "headline": "茶わん",
    "lines": [
     "ある日、子どもが両手で水をすくって飲むのを見ると、「子どもに負けた」と言って、その茶わんまで捨ててしまいます。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "10-3",
+     "focus": [
+      0.84,
+      0.86
+     ],
+     "move": "close-up"
+    },
+    {
+     "pick": "10-3",
+     "focus": [
+      0.8,
+      0.8
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "why": "Tranh Poussin: Diogenes vứt chén khi thấy đứa trẻ vốc nước uống.",
+   "cut": "fade"
   },
   {
    "label": "ランプ",
    "headline": "ランプ",
    "lines": [
     "昼間からランプをともして町を歩き、「人間を探しているのだ」と言ったこともあります。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "9-1",
+     "focus": [
+      0.4,
+      0.2
+     ],
+     "move": "push-in"
+    }
+   ],
+   "why": "Diogenes cầm đèn đi giữa ban ngày.",
+   "cut": "fade"
   },
   {
    "label": "奴隷",
    "headline": "奴隷",
    "lines": [
     "海賊にさらわれ、奴隷として売られたときも、「何ができる」と聞かれて、「人を治めることだ。主人が要る者に、私を売れ」と答えました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "21-3",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "move": "pan-right"
+    },
+    {
+     "pick": "9-5",
+     "focus": [
+      0.55,
+      0.25
+     ],
+     "move": "push-in"
+    }
+   ],
+   "why": "Thuyền chiến cổ trên biển (bị cướp biển bắt), rồi Diogenes đáp 'cai trị người'.",
+   "cut": "slide"
   },
   {
    "label": "同じ日",
    "headline": "同じ日",
    "lines": [
     "それから十数年後、王はバビロンで、ディオゲネスはコリントスで、同じ日にこの世を去りました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "13-1",
+     "focus": [
+      0.7,
+      0.35
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "23-1",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "why": "Alexander chết ở Babylon, rồi tàn tích Corinth nơi Diogenes chết cùng ngày.",
+   "cut": "dip"
   },
   {
    "label": "教え",
    "headline": "教え",
    "lines": [
     "何も欲しがらない人を、世界の王でさえ、動かすことはできないのです。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "2-3",
+     "focus": [
+      0.75,
+      0.82
+     ],
+     "move": "push-in"
+    }
+   ],
+   "why": "Khép lại: Diogenes trong cái chum giữa phố (Waterhouse).",
+   "cut": "dip"
   }
- ]
+ ],
+ "music": {
+  "pick": "1-2",
+  "volume": 0.7
+ }
 }
