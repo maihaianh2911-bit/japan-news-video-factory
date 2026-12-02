@@ -1,5 +1,5 @@
 {
-  "stage": "find",
+  "stage": "render",
   "title": "ガキの頃ばぁちゃん家で食ったなんか不味いお菓子8選（1〜4）",
   "date": "2026-12-03",
   "issue": 146,
@@ -56,7 +56,18 @@
           "say": "ガキのころ、ばあちゃんちでくった、なんかまずいおかし、はっせん、1から4。",
           "quote": true
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "2-2",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "why": "Mở đầu: hộp bánh kẹo sơn mài kiểu nhà bà, đầy kẹo gói giấy; chữ tiêu đề to."
     },
     {
       "label": "第1位：",
@@ -75,7 +86,27 @@
           "text": "ひと口かじると、生姜の辛さが口いっぱいに。",
           "say": "ひとくちかじると、しょうがのからさがくちいっぱいに。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "6-2",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        },
+        {
+          "pick": "16-1",
+          "move": "hold"
+        },
+        {
+          "pick": "18-1",
+          "move": "hold"
+        }
+      ],
+      "cut": "hard",
+      "why": "Hạng 1: gói bánh gừng phủ đường trắng, rồi cảnh bánh thật trong tay."
     },
     {
       "label": "第1位：",
@@ -87,7 +118,31 @@
         },
         "鳥取では明治の終わりに、駄菓子として一枚ずつ売られていたのさ。",
         "まさに、大人の味だよ。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "17-1",
+          "move": "hold"
+        },
+        {
+          "pick": "3-5",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "3-7",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.55
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Bánh gừng: cái giỏ bánh, rồi hộp 'bánh kẹo ngày xưa' của Tottori đúng câu nói về Tottori."
     },
     {
       "label": "第2位：",
@@ -103,7 +158,31 @@
           "say": "きんがみやぎんがみにつつまれた、しかくいつぶ。"
         },
         "見た目は、どう見てもチョコレート。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "7-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        },
+        {
+          "pick": "19-1",
+          "move": "hold"
+        },
+        {
+          "pick": "7-13",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.6
+          ]
+        }
+      ],
+      "cut": "hard",
+      "why": "Hạng 2: gói ツナピコ giấy vàng bạc, tay bóc giấy, viên cá ngừ nằm giữa giấy bạc như sô cô la."
     },
     {
       "label": "第2位：",
@@ -119,7 +198,35 @@
           "say": "しょうわのばんしゃくの、ていばんおつまみだったのさ。"
         },
         "甘い期待を、見事に裏切る一品だよ。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "21-1",
+          "move": "hold"
+        },
+        {
+          "pick": "8-9",
+          "move": "push-in",
+          "focus": [
+            0.4,
+            0.5
+          ]
+        },
+        {
+          "pick": "9-1",
+          "move": "push-in",
+          "focus": [
+            0.3,
+            0.5
+          ]
+        },
+        {
+          "pick": "20-1",
+          "move": "hold"
+        }
+      ],
+      "cut": "fade",
+      "why": "Cá ngừ: cắn ra là thớ cá, viên cá trên tay, đĩa nhắm bên chén rượu (bữa rượu tối), bát đầy viên cá."
     },
     {
       "label": "第3位：",
@@ -135,7 +242,27 @@
           "text": "上には、ピンクや黄色の色砂糖。",
           "say": "うえには、ピンクやきいろのいろざとう。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "2-8",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        },
+        {
+          "pick": "23-1",
+          "move": "hold"
+        },
+        {
+          "pick": "24-1",
+          "move": "hold"
+        }
+      ],
+      "cut": "hard",
+      "why": "Hạng 3: gói どうぶつヨーチ, tay cầm bánh, rồi cận lớp đường màu hồng xanh vàng."
     },
     {
       "label": "第3位：",
@@ -147,7 +274,31 @@
           "say": "なまえは、ようちえんビスケットからきているのさ。"
         },
         "甘さだけが、口に残るんだ。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "11-2",
+          "move": "pan-right",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "25-1",
+          "move": "hold"
+        },
+        {
+          "pick": "10-3",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "ヨーチ: cận hình thú khó đoán, đĩa bánh, gói 動物ヨーチ lúc nói tên gọi và vị ngọt."
     },
     {
       "label": "第4位：",
@@ -163,7 +314,31 @@
           "say": "めいじにじゅうななねん、とうきょうのパンやでうまれた、そぼくなパン。"
         },
         "てっぺんは、とんがった山の形。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "12-8",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        },
+        {
+          "pick": "26-1",
+          "move": "hold"
+        },
+        {
+          "pick": "13-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "cut": "hard",
+      "why": "Hạng 4: gói 甘食 Yamazaki, bánh thật trên tay, rồi cái bánh nhọn như núi đúng câu 'đỉnh nhọn'."
     },
     {
       "label": "第4位：",
@@ -173,7 +348,31 @@
         "口の中の水分を、どんどん奪っていく。",
         "食べるそばから、水が欲しくなるのさ。",
         "昭和の子どものおやつの、代表だったよ。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "27-1",
+          "move": "hold"
+        },
+        {
+          "pick": "13-7",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.6
+          ]
+        },
+        {
+          "pick": "30-1",
+          "move": "hold"
+        }
+      ],
+      "cut": "fade",
+      "why": "甘食: bẻ ra thấy ruột xốp khô, bánh cắt đôi, cuối cùng là các gói 甘食 trên kệ."
     }
-  ]
+  ],
+  "music": {
+    "pick": "14-1",
+    "volume": 0.7
+  }
 }
