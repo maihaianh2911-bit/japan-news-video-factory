@@ -38,7 +38,11 @@
   "web:夜 部屋 暗い 窓 一人 => a dark room at night with a window",
   "web:スマホ 暗闇 画面 光 => a smartphone screen glowing in a dark room",
   "web:刑務所 廊下 女子 => a prison corridor",
-  "music:Chopin Prelude E minor piano"
+  "music:Chopin Prelude E minor piano",
+  "file:stories/media/2026-12-03-shiga-9ronin/hook-kiryu-house.jpg",
+  "file:stories/media/2026-12-03-shiga-9ronin/kiryu-portrait.jpg",
+  "file:stories/media/2026-12-03-shiga-9ronin/kiryu-school.jpg",
+  "file:stories/media/2026-12-03-shiga-9ronin/phone-hands.jpg"
  ],
  "scenes": [
   {
@@ -50,7 +54,27 @@
      "text": "2018年、滋賀県。教育熱心な母と、その期待に応えようとした娘のあいだで、事件は起きました。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "20-1",
+     "move": "push-in",
+     "focus": [
+      0.6,
+      0.3
+     ],
+     "depth": false
+    },
+    {
+     "pick": "3-15",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "why": "Mở bằng ảnh ghép: Kiryu (từ đầu xuống ngực) trước ngôi nhà phủ bạt xanh của cảnh sát, rồi cảnh sát khám nghiệm hiện trường."
   },
   {
    "label": "娘",
@@ -62,7 +86,27 @@
      "say": "娘の名前は、きりゅうのぞみ。"
     },
     "母は、一人娘を医者にすると決め、通信教育の教材ばかりを与えます。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "21-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.36
+     ]
+    },
+    {
+     "pick": "8-2",
+     "move": "pan-right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "why": "Mặt Kiryu khi nêu tên, rồi bàn học chất sách học hàm thụ.",
+   "cut": "fade"
   },
   {
    "label": "不合格",
@@ -71,7 +115,28 @@
    "lines": [
     "ところが娘は、国立大学の医学部に落ちます。",
     "母は、親戚に「医学部に合格した」とうそをつき、娘にも話を合わせるよう命じました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "9-16",
+     "move": "fall",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "depth": false
+    },
+    {
+     "pick": "22-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.42
+     ]
+    }
+   ],
+   "why": "Cắt gắt sang bảng kết quả trường y, rồi ảnh Kiryu thời đi học khi mẹ nói dối họ hàng.",
+   "cut": "hard"
   },
   {
    "label": "浪人",
@@ -80,7 +145,27 @@
    "lines": [
     "そこから、9年間の浪人生活が始まります。",
     "母は娘の携帯を取り上げ、一日の時間を、すべて管理しました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "10-9",
+     "move": "push-in",
+     "focus": [
+      0.62,
+      0.5
+     ]
+    },
+    {
+     "pick": "23-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "why": "Tối rồi sáng: 9 năm ôn thi, bàn tay viết trong đêm, rồi chiếc điện thoại bị lấy đi.",
+   "cut": "dip"
   },
   {
    "label": "暴力",
@@ -88,7 +173,19 @@
    "headline": "成績が足りないと\n鉄パイプで",
    "lines": [
     "成績が足りないと、鉄パイプで殴ることもありました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "12-2",
+     "move": "punch-in",
+     "focus": [
+      0.45,
+      0.45
+     ]
+    }
+   ],
+   "why": "Lóe sáng: ống sắt.",
+   "cut": "flash"
   },
   {
    "label": "内定",
@@ -97,7 +194,27 @@
    "lines": [
     "看護学科に入った娘は、病院から看護師の内定をもらいます。",
     "それでも母は内定を断らせ、助産師になれと迫りました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "5-1",
+     "move": "pan-right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "13-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "why": "Trường y Shiga, rồi hành lang bệnh viện, người y tá nhìn từ sau lưng.",
+   "cut": "slide"
   },
   {
    "label": "土下座",
@@ -105,7 +222,28 @@
    "headline": "庭で土下座\nスマホを破壊",
    "lines": [
     "隠していたスマホが見つかると、母は娘を庭で土下座させ、スマホを叩き壊しました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "14-3",
+     "move": "punch-in",
+     "focus": [
+      0.55,
+      0.45
+     ],
+     "depth": false
+    },
+    {
+     "pick": "16-6",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "why": "Cắt gắt: điện thoại vỡ, rồi ô cửa sổ một ngôi nhà Nhật trong đêm.",
+   "cut": "hard"
   },
   {
    "label": "夜通し",
@@ -113,7 +251,19 @@
    "headline": "「看護師に\nなりたい」",
    "lines": [
     "看護師になりたいと打ち明けた娘を、母は夜通し責め続けます。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "16-14",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "why": "Tối rồi sáng: căn phòng tối, chỉ một ô cửa sáng suốt đêm.",
+   "cut": "dip"
   },
   {
    "label": "犯行",
@@ -122,7 +272,27 @@
    "lines": [
     "その深夜、娘は眠った母の命を奪い、SNSにこう書き込みました。",
     "「モンスターを倒した。これで一安心だ」"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "17-1",
+     "move": "push-in",
+     "focus": [
+      0.4,
+      0.45
+     ]
+    },
+    {
+     "pick": "4-2",
+     "move": "pan-left",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "why": "Lóe sáng: màn hình điện thoại sáng trong đêm, rồi cảnh sát lục soát bờ sông.",
+   "cut": "flash"
   },
   {
    "label": "判決",
@@ -130,7 +300,19 @@
    "headline": "控訴審で\n懲役10年",
    "lines": [
     "殺害を認めた娘に言い渡されたのは、懲役10年。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "6-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    }
+   ],
+   "why": "Tòa án cấp cao Osaka.",
+   "cut": "zoom"
   },
   {
    "label": "いま",
@@ -138,7 +320,31 @@
    "headline": "「今のほうが\n楽です」",
    "lines": [
     "娘はいま、こう話しています。「母と暮らしていた浪人生活より、今のほうが、気持ちとしては楽です」"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "18-1",
+     "move": "rise",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "1-12",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "why": "Tối rồi sáng: hành lang nhà tù, rồi một người ngồi ôm gối, không lộ mặt.",
+   "cut": "dip"
   }
- ]
+ ],
+ "music": {
+  "pick": "19-2",
+  "volume": 0.7
+ }
 }
