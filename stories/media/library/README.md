@@ -100,11 +100,12 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [kobayakawa-hideaki](kobayakawa-hideaki/README.md) | 3 |
 | [kobayashi-mao](kobayashi-mao/README.md) | 3 |
 | [kokkai](kokkai/README.md) | 3 |
-| [kokyo](kokyo/README.md) | 1 |
+| [kokyo](kokyo/README.md) | 2 |
 | [kudaka](kudaka/README.md) | 7 |
 | [kudo-shizuka](kudo-shizuka/README.md) | 2 |
 | [kumamoto-2026](kumamoto-2026/README.md) | 2 |
 | [kunaicho](kunaicho/README.md) | 1 |
+| [kyujo-jiken-1945](kyujo-jiken-1945/README.md) | 10 |
 | [macarthur](macarthur/README.md) | 4 |
 | [mako-komuro](mako-komuro/README.md) | 5 |
 | [manchuria](manchuria/README.md) | 1 |
@@ -144,7 +145,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [otani-yoshitsugu](otani-yoshitsugu/README.md) | 1 |
 | [oxford](oxford/README.md) | 1 |
 | [panasonic](panasonic/README.md) | 5 |
-| [postwar-1945](postwar-1945/README.md) | 5 |
+| [postwar-1945](postwar-1945/README.md) | 6 |
 | [saijo-hideki](saijo-hideki/README.md) | 11 |
 | [saito-tatsuoki](saito-tatsuoki/README.md) | 3 |
 | [sakamoto-kyu](sakamoto-kyu/README.md) | 8 |
@@ -158,7 +159,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [shinkansen](shinkansen/README.md) | 9 |
 | [showa-ice](showa-ice/README.md) | 14 |
 | [showa-macarthur-1945](showa-macarthur-1945/README.md) | 3 |
-| [showa-tenno](showa-tenno/README.md) | 12 |
+| [showa-tenno](showa-tenno/README.md) | 13 |
 | [sogo-shinji](sogo-shinji/README.md) | 8 |
 | [sony](sony/README.md) | 9 |
 | [stock-market](stock-market/README.md) | 2 |

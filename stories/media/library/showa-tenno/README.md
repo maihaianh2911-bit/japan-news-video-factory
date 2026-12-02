@@ -18,3 +18,4 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `junko-young-men.jpg` | Thiên hoàng Chiêu Hòa đội mũ phớt đứng trước nhóm thanh niên mặc đồ lao động (tuần du sau chiến tranh) | 700×540 | ameblo.jp | 2026-12-02-showa-insuji |
 | `visiting-repatriates-ward.jpg` | Thiên hoàng Chiêu Hòa thăm người hồi hương nằm giường trong trại (Showakan) | 1488×1200 | search.showakan.go.jp | 2026-12-02-showa-insuji |
 | `junko-women-children.jpg` | Thiên hoàng Chiêu Hòa đứng trước hàng phụ nữ và trẻ em trước nhà gỗ (tuần du 1946) | 798×573 | mainichi.jp | 2026-12-02-showa-insuji |
+| `1930s-uniform-portrait-close.jpg` | Chân dung Thiên hoàng Chiêu Hòa trẻ, quân phục, mặt to rõ (ảnh hook video 宮城事件) | 1280×853 | jp.wsj.com | 2026-12-02-kyujo-jiken |

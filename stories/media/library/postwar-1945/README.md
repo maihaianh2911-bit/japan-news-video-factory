@@ -11,3 +11,4 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `tokyo-trial-courtroom-overhead.jpg` | Phòng xử Tòa án Tokyo nhìn từ trên cao, toàn cảnh | 800×519 | mainichi.jp | 2026-12-01-showa-macarthur |
 | `woman-pumpkin-harvest.jpg` | Người phụ nữ thu hoạch bí ngô thời thiếu ăn sau chiến tranh (Mainichi) | 414×469 | mainichi.jp | 2026-12-01-yanase-anpanman |
 | `burnt-city-tokushima.jpg` | Thành phố cháy trụi sau chiến tranh nhìn từ trên cao (Tokushima) | 2400×1439 | topics.or.jp | 2026-12-01-yanase-anpanman |
+| `mokutan-jidosha.jpg` | Xe ô tô chạy than củi thời chiến, người đàn ông sửa máy | 1101×1200 | search.showakan.go.jp | 2026-12-02-kyujo-jiken |

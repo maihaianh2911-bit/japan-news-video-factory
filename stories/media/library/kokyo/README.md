@@ -7,3 +7,4 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | File | Nội dung | Cỡ | Nguồn | Video |
 |---|---|---|---|---|
 | `nijubashi-summer.jpg` | Cầu Nijubashi và Hoàng cung, trời xanh | 2000×1335 | visit-chiyoda.tokyo | 2026-11-21-natsuyasumi |
+| `nijubashi-old-photo.jpg` | Cầu Nijūbashi, ảnh cũ đen trắng | 600×480 | konjaku-photo.com | 2026-12-02-kyujo-jiken |
