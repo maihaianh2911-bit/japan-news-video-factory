@@ -6414,5 +6414,39 @@
     "sharp": 10
    }
   ]
+ },
+ {
+  "k": 38,
+  "query": "file:stories/media/2026-12-02-nakayama-miho-2nen/hook-sisters-tall.jpg",
+  "results": [
+   {
+    "title": "hook-sisters-tall.jpg",
+    "page": "",
+    "width": 856,
+    "height": 1100,
+    "license": "",
+    "license_url": "",
+    "artist": "中日スポーツ（中山忍公式Instagramより）",
+    "description": "composed from other pictures: stories/media/2026-12-02-nakayama-miho-2nen/hook-sisters-tall.jpg",
+    "file": "38-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 39,
+  "query": "file:stories/media/2026-12-02-nakayama-miho-2nen/pie-whole.jpg",
+  "results": [
+   {
+    "title": "pie-whole.jpg",
+    "page": "",
+    "width": 390,
+    "height": 542,
+    "license": "",
+    "license_url": "",
+    "artist": "モデルプレス（中山忍公式Instagramより）",
+    "description": "composed from other pictures: stories/media/2026-12-02-nakayama-miho-2nen/pie-whole.jpg",
+    "file": "39-1.jpg"
+   }
+  ]
  }
 ]
