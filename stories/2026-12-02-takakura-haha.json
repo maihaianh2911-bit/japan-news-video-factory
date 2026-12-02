@@ -44,7 +44,8 @@
   "web:高倉健 南極物語 => a Japanese actor in the Antarctic with sled dogs",
   "web:高倉健 母 写真 => an old photograph of a Japanese mother",
   "web:昭和 母 着物 写真 => a Japanese mother in a kimono, old photograph",
-  "music:Chopin Nocturne piano"
+  "music:Chopin Nocturne piano",
+  "file:stories/media/2026-12-02-takakura-haha/hook-portrait.jpg"
  ],
  "scenes": [
   {
@@ -57,7 +58,24 @@
      "quote": true
     },
     "その「あなた」とは、息子をほめてくれなかった、母のことでした。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "27-1",
+     "focus": [
+      0.3,
+      0.25
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "18-6",
+     "fit": "contain",
+     "depth": false,
+     "move": "push-in"
+    }
+   ],
+   "why": "Mở bằng chân dung đen trắng nổi tiếng của ông, rồi bìa cuốn sách khi nói 'người ấy là mẹ'."
   },
   {
    "label": "炭鉱町から",
@@ -65,7 +83,24 @@
    "headline": "やくざ映画の\nスターに",
    "lines": [
     "九州の炭鉱町で育った高倉健は、俳優になると、やくざ映画で背中に刺青を入れ、返り血を浴びる男を演じて、日本中の人気者になります。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "10-6",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "7-13",
+     "fit": "contain",
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Thị trấn mỏ than, rồi cảnh người ta vẽ hình xăm lên lưng ông ở trường quay."
   },
   {
    "label": "刺青",
@@ -73,7 +108,19 @@
    "headline": "母が嫌った\n背中の刺青",
    "lines": [
     "けれど母は、その背中の刺青を、いやがりました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "7-5",
+     "focus": [
+      0.05,
+      0.3
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "hard",
+   "why": "Chữ 'nhưng': cắt thẳng vào tấm lưng xăm mà mẹ ghét."
   },
   {
    "label": "八甲田山",
@@ -84,7 +131,27 @@
      "text": "1977年、雪の中を這い回る『八甲田山』を観ても、母はこう言うだけでした。「雪だるまみたいに這いまわっていて、もうちょっといい役をやらせてもらいなさい」。",
      "say": "1977年、雪の中をはい回る『はっこうださん』を観ても、母はこう言うだけでした。「雪だるまみたいにはいまわっていて、もうちょっといい役をやらせてもらいなさい」。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "12-5",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "13-9",
+     "focus": [
+      0.53,
+      0.38
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Đoàn quân bò giữa tuyết, rồi ông phủ đầy tuyết khi mẹ chê."
   },
   {
    "label": "母の死",
@@ -93,7 +160,25 @@
    "lines": [
     "映画『あ・うん』の撮影中に、母は亡くなります。",
     "「葬式に出られなかったことって、この悲しみは深いんです」。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "14-3",
+     "focus": [
+      0.72,
+      0.26
+     ],
+     "depth": false,
+     "move": "close-up"
+    },
+    {
+     "pick": "16-8",
+     "fit": "contain",
+     "move": "push-in"
+    }
+   ],
+   "cut": "dip",
+   "why": "Phim 'A-un' lúc mẹ mất, rồi gương mặt ông những năm ấy khi nói về nỗi buồn."
   },
   {
    "label": "骨箱",
@@ -102,7 +187,27 @@
    "lines": [
     "撮影を終えた高倉健は、仏壇の骨箱を開けて、母の骨を見つめました。",
     "そのときのことを、こう書いています。「骨をバリバリかじってしまった」。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "17-10",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "15-3",
+     "focus": [
+      0.46,
+      0.32
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Hộp tro cốt, rồi gương mặt ông lặng lẽ khi đọc lời ông viết."
   },
   {
    "label": "本の最後",
@@ -114,7 +219,25 @@
      "text": "「お母さん。僕はあなたに褒められたくて、ただ、それだけで、あなたがいやがってた背中に刺青を描れて、返り血浴びて、",
      "say": "「おかあさん。僕はあなたにほめられたくて、ただ、それだけで、あなたがいやがってた背中にいれずみをいれて、返り血浴びて、"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "18-6",
+     "fit": "contain",
+     "depth": false,
+     "move": "push-in"
+    },
+    {
+     "pick": "5-11",
+     "focus": [
+      0.66,
+      0.3
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "zoom",
+   "why": "Nhảy tới 1991: cuốn sách, rồi tấm lưng xăm, người đẫm máu trong phim giang hồ."
   },
   {
    "label": "三十数年",
@@ -125,7 +248,44 @@
      "text": "さいはての『網走番外地』、『幸福の黄色いハンカチ』の夕張炭鉱、雪の『八甲田山』。北極、南極、アラスカ、アフリカまで、三十数年駆け続けてこれました」。",
      "say": "さいはての『あばしりばんがいち』、『しあわせの黄色いハンカチ』のゆうばり炭鉱、雪の『はっこうださん』。北極、南極、アラスカ、アフリカまで、さんじゅうすうねんかけ続けてこれました」。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "1-2",
+     "focus": [
+      0.73,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "19-1",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "13-1",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "22-4",
+     "fit": "contain",
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Từng nơi ông kể: Abashiri, khăn vàng Yubari, tuyết Hakkoda, rồi ông lúc về già mỉm cười."
   }
- ]
+ ],
+ "music": {
+  "pick": "26-1",
+  "volume": 0.7
+ }
 }
