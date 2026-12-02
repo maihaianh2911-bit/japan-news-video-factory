@@ -8704,5 +8704,56 @@
     "file": "48-1.jpg"
    }
   ]
+ },
+ {
+  "k": 49,
+  "query": "file:stories/media/2026-12-02-kenshin-shio/hook-ichikiuchi2.jpg",
+  "results": [
+   {
+    "title": "hook-ichikiuchi2.jpg",
+    "page": "",
+    "width": 2150,
+    "height": 2349,
+    "license": "",
+    "license_url": "",
+    "artist": "meisterdrucke.jp（歌川国芳「川中島合戦」の二枚を継いで一部を切り出し、パブリックドメイン）",
+    "description": "composed from other pictures: stories/media/2026-12-02-kenshin-shio/hook-ichikiuchi2.jpg",
+    "file": "49-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 50,
+  "query": "file:stories/media/2026-12-02-kenshin-shio/tami.jpg",
+  "results": [
+   {
+    "title": "tami.jpg",
+    "page": "",
+    "width": 1024,
+    "height": 1284,
+    "license": "",
+    "license_url": "",
+    "artist": "ryukishouten.com（AIで生成されたとみられるイメージ画像。下を少し延ばして使用）",
+    "description": "composed from other pictures: stories/media/2026-12-02-kenshin-shio/tami.jpg",
+    "file": "50-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 51,
+  "query": "file:stories/media/2026-12-02-kenshin-shio/kashin.jpg",
+  "results": [
+   {
+    "title": "kashin.jpg",
+    "page": "",
+    "width": 961,
+    "height": 1179,
+    "license": "",
+    "license_url": "",
+    "artist": "fleenerlaw.com（月岡芳年「弾正大弼上杉謙信」三枚続の左の一枚、文字の下を切り出し、パブリックドメイン）",
+    "description": "composed from other pictures: stories/media/2026-12-02-kenshin-shio/kashin.jpg",
+    "file": "51-1.jpg"
+   }
+  ]
  }
 ]
