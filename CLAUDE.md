@@ -1405,6 +1405,15 @@ owner's steps: six drafts of one script, corrected each time, a 43-second trial 
   `caption.txt`, `subtitles.srt`, `cover.jpg`, `credits.txt`, `status.json`), pushed from a light copy of that one
   folder (`git clone --no-checkout --depth 1 --filter=blob:none --branch renders …`, `git sparse-checkout set
   --no-cone '/<folder>/'`), never the whole branch.
+- **A source video the owner sends is retold too** (3/12/2026, issue #153, `2026-12-03-uso-boro`, 123 s): a Vietnamese
+  video of 5 min 14 s, "6 ways to make a liar give himself away without proof"; the owner: "viết xuống còn 2p", then of
+  the script "ok dựng đi" (a first script of Claude's own on the same day, a dinner party and three illusions, was
+  turned down: "như cứt"; a second, on asking for help, was set aside for this source). What was done: its six ways
+  and its examples kept in its order, told in our own words inside one situation (the partner who says 「残業だった」);
+  its claim of "over 60 % more effective" left out (no study found); two real studies put in (a 4-second silence,
+  Koudenburg, Postmes & Gordijn 2011; the reverse order, Vrij et al. 2008) and the source's own warnings kept (a
+  reaction is not proof). So a "N ways" video stands beside the "3 illusions" one; the rules above hold for both. Its
+  chips are the six ways (`src/PsyFrame.tsx`, the lay-out shared by the channel's videos after the first).
 - **Not settled**: the channel's name (「心理のはなし」 stands in on screen), the issue title (`[14. Truyện kinh dị]`
   until the owner renames it), the music (Satie's Gnossienne 1, La Pianista, public domain on Commons: Claude's
   choice). Claude proposes the subjects.
