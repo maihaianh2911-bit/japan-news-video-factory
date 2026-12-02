@@ -5675,5 +5675,22 @@
     "file": "38-1.jpg"
    }
   ]
+ },
+ {
+  "k": 39,
+  "query": "file:stories/media/2026-12-02-kyujo-jiken/konoe-left-wide.jpg",
+  "results": [
+   {
+    "title": "konoe-left-wide.jpg",
+    "page": "",
+    "width": 1105,
+    "height": 1594,
+    "license": "",
+    "license_url": "",
+    "artist": "南日本新聞 (373news.com)",
+    "description": "composed from other pictures: stories/media/2026-12-02-kyujo-jiken/konoe-left-wide.jpg",
+    "file": "39-1.jpg"
+   }
+  ]
  }
 ]
