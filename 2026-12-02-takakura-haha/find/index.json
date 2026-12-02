@@ -6008,5 +6008,22 @@
     "seconds": 49.3
    }
   ]
+ },
+ {
+  "k": 27,
+  "query": "file:stories/media/2026-12-02-takakura-haha/hook-portrait.jpg",
+  "results": [
+   {
+    "title": "hook-portrait.jpg",
+    "page": "",
+    "width": 1200,
+    "height": 2133,
+    "license": "",
+    "license_url": "",
+    "artist": "otokaze.jp（写真提供：高倉プロモーション）",
+    "description": "composed from other pictures: stories/media/2026-12-02-takakura-haha/hook-portrait.jpg",
+    "file": "27-1.jpg"
+   }
+  ]
  }
 ]
