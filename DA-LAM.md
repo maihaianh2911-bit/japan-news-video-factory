@@ -215,14 +215,16 @@ Kênh mới từ 30/11/2026 (khung `jiken`, `CLAUDE.md` block 11). Hai kịch b�
 | 1/12/2026 | 秋葉原通り魔事件 「時間です」の23分後 | Katō Tomohiro lao xe tải vào phố đi bộ Akihabara rồi đâm người, 7 chết, 10 bị thương, chỉ để trả đũa những kẻ mạo danh hắn trên mạng | #127 | `2026-12-01-akihabara-torima` |
 | 2/12/2026 | 座間9人殺害事件 「死にたい」若者を狙った男 | Shiraishi Takahiro dụ những người trẻ viết 'muốn chết' trên Twitter về phòng, giết 9 người trong 2 tháng chỉ vì tiền và dục vọng | #139 | `2026-12-02-zama-shiraishi` |
 
-## Truyện kinh dị (1 video)
+## Kênh 14: tâm lý học (trước 2/12/2026: truyện kinh dị) (2 video)
 
 Kênh mới từ 30/11/2026 (`CLAUDE.md` block 12). Kịch bản mẫu 八尺様 đã duyệt, mới dựng thử 20,8 giây
-(`2026-11-30-thu-kaidan-hasshaku`, phiếu #118).
+(`2026-11-30-thu-kaidan-hasshaku`, phiếu #118). Từ 2/12/2026 kênh làm video tâm lý học, vẽ 2D bằng Remotion: kịch bản
+nằm ở `doodle/stories/<tên>/story.json` và `doodle/remotion/src/` của `japan-remix-video-factory`, không ở `stories/`.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 1/12/2026 | 八尺様 「ぽぽぽ」と笑う、身長2メートル40センチの女 | Truyện ma mạng 2008: người đàn bà cao 2m4 đội mũ trắng cười 'ぽぽぽ' nhắm vào chàng trai về quê; cả nhà đưa cậu ra khỏi làng (hook và 4 câu thoại dùng tiếng gốc của phim) | #129 | `2026-12-01-hasshaku` |
+| 2/12/2026 | 人の目が気になる人に起きている3つの錯覚 | Vì sao mình sợ ánh mắt người khác: hiệu ứng ánh đèn sân khấu, ảo giác trong suốt, sợ bị đánh giá thấp, kể qua một lần vấp lời trong cuộc họp | #143 | `2026-12-02-hitonome-sakkaku` (remix: `doodle/stories/hitonome-sakkaku`) |
 
 ## Phim, truyện (0 video)
 

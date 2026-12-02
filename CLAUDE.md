@@ -160,7 +160,7 @@ royal family), 10 (sports news), 11 (society news) and 12 (health) are made in `
 | 8 | Japan's mysteries, top 3 | block 10 | `nazo` | `[8. Bí ẩn Nhật Bản top 3]` | **the AI pictures**, made from Claude's prompts |
 | 9 | Goods rankings (đồ dùng) | block 9 | `kami` | `[9. Đồ dùng]` | **a model video for every video** |
 | 13 | Crimes that shook Japan | block 11 | `jiken` | `[13. Vụ án chấn động]` | nothing (Claude proposes the case) |
-| 14 | Psychology explainers (ghost stories until 1/12/2026) | block 12 | not settled | `[14. Truyện kinh dị]` (until the owner renames it) | not settled (the model: the re-cuts of 心理学チャンネル「深淵回廊」) |
+| 14 | Psychology explainers (ghost stories until 1/12/2026) | block 12 | drawn in 2D with Remotion (`japan-remix-video-factory` → `doodle/remotion`), the model's lay-out | `[14. Truyện kinh dị]` (until the owner renames it) | nothing (Claude proposes the subject; the model: the re-cuts of 心理学チャンネル「深淵回廊」) |
 
 - **Every video has one issue, opened with `tools/video_issue.py`, its title starting with the exact name of its
   channel** (owner, 30/11/2026, looking at GitHub's "Created by me" list: "Làm cách nào để tất cả video mai làm đều đc đẩy
@@ -335,7 +335,7 @@ step 4 and was told "chưa viết thử kịch bản tao chưa duyệt gì đã 
 were taken off again. Each of the two channels of one topic (A and B) is done on its own.
 
 **The same for every kind**, so that no block repeats it: Japanese; 61–65 seconds, only the film kind 2–3
-minutes; the voice 青山龍星 (no `"speaker"` key); **loud: every new story carries `"voice": 2.4`** (owner,
+minutes and the psychology channel (block 12: the approved script's length, never under 61 s); the voice 青山龍星 (no `"speaker"` key); **loud: every new story carries `"voice": 2.4`** (owner,
 26/11/2026, asked whether the imperial-family and star videos, until then at 1, should come up to the other
 kinds: "có, tăng tiếng của mọi video"); the five effects `fx`; the script approved before anything is built; the
 checks before the render; the caption. **A story already told is not told again, on any kind** (the same person
@@ -365,7 +365,7 @@ deleted (common rule 18).
 | 9. Goods rankings (đồ dùng) | `[9. Đồ dùng]` | none on screen (`kami`) | 1.25, 0.05, 0.15 | a light, cheerful piece, 0.7 |
 | 10. Japan's mysteries, top 3 | `[8. Bí ẩn Nhật Bản top 3]` | none on screen (`nazo`) | 1.25, 0.05, 0.15 | a dark, quiet piece, 0.7 |
 | 11. Crimes that shook Japan | `[13. Vụ án chấn động]` | the bar 日本を震撼させた事件 (`jiken`) | 1.25, 0.05, 0.15 | a dark, quiet piano, 0.7 |
-| 12. Psychology explainers (channel 14; ghost stories until 1/12/2026) | `[14. Truyện kinh dị]` | not settled | 1.25, 0.05, 0.15 | not settled |
+| 12. Psychology explainers (channel 14; ghost stories until 1/12/2026) | `[14. Truyện kinh dị]` | the channel line 「心理のはなし」 (until the owner names it) | 1.25, 0.05, 0.15 | Satie, Gnossienne 1 (piano), 0.7 |
 | 8. Films and stories | not settled | not settled | not settled | not settled |
 
 - The speed 1.25 is one speed for every kind since 26/11/2026 (the history videos read at 1.08–1.15 before); `ts`
@@ -1232,14 +1232,77 @@ small black-and-white prints on a dark desk. Their cases may be told again here.
 **The ghost-story rules are dropped** (owner, 2/12/2026, sending three full-length re-cuts of the TikTok account of
 心理学チャンネル「深淵回廊」 — 「IQ70とIQ160は見えている世界が違う」, 「本当に頭が良い人は何を考えているのか」,
 「言語化が上手い人の脳内の仕組み」: "phân tích kịch bản/cách làm hình ảnh/âm thanh của 3 video này, kênh này sẽ
-chuyển qua làm dạng này (xoá các luật cũ của riêng kênh kinh dị này)"). The channel now makes videos of that kind.
-Its new rules are written here only after the owner approves a trial script ("How the rules of a kind are changed"):
-until then the common rules alone hold (common rule 4), and nothing of the ghost-story block is borrowed.
+chuyển qua làm dạng này (xoá các luật cũ của riêng kênh kinh dị này)"). Its rules below were set the same day by the
+owner's steps: six drafts of one script, corrected each time, a 43-second trial in 2D ("ổn"), then the whole video
+(issue #143, `2026-12-02-hitonome-sakkaku`). Nothing of the ghost-story block is borrowed.
+- **What the model videos do** (Claude's reading, told to the owner; their sound could not be heard, the files had
+  none): the narrator's だ調 with あなた and 今夜; short phrases cut by commas; a ladder or a list as the thread
+  (「この帯域の人に、世界は、こう見えている」「だから、困ることは、こうなる」); names of real research; a line that
+  turns a point round (「困った人ではない。困っている人だ」); an end with something to do, a question for the comments
+  and a kind word. They run 10 minutes and more; ours do not.
+- **Must — the writing**:
+  1. **One everyday situation carries the whole video** (owner: "Gọn gàng trong 1 tình huống, k cần mồi bằng câu
+     hỏi- trả lời nữa"): a moment every viewer has lived (in the model: one word stuck in a meeting, the silence
+     coming back at night, the colleague who has already forgotten). It opens the video, every point is told inside
+     it, and the end comes back to it.
+  2. **Straight into the points.** No promise of what comes later (owner, of 「最後に、初対面の人が本当はあなたを
+     どう思っているのか、その答えを話します」: "Bỏ cái này, vào thẳng 3 ảo giác luôn"), no question asked to be
+     answered later, no mystery to keep people waiting.
+  3. **Each point in the same order**: what the person believes (「…という錯覚」), what really happens, the name
+     psychology gives it, at most one figure from the research, and one short line that turns it round
+     (「スポットライトは、周りがあなたに当てていたのではない。あなたが、自分に当てていたのだ。」).
+  4. **Every sentence follows from the one before, and one thing keeps one word** (owner, of two lines that did not
+     link, 「Tiếng ai đó khẽ hắng giọng. Vậy mà người ngồi bên cạnh đã chẳng còn nhớ gì.」: "cái này nối với nhau kiểu
+     gì, làm ơn"; before that: "ổn về nội dung, nhưng câu từ thì chưa ổn", "vẫn thấy k hay như bản mẫu t gửi"). The
+     narrator speaks だ調, to あなた, in short phrases.
+  5. **Only what research shows**, the studies named in the caption's ※ notes and in `credits.txt`; never a
+     diagnosis or a treatment.
+  6. **The end**: back to the opening situation as a picture (「あの人は、もう、覚えていない。」), then one question for
+     the comments about the viewer's own case (「3つの錯覚のうち、あなたに一番当てはまったのは、どれだったか。」).
+  7. **The length is the approved script's** (owner, 2/12/2026: "k cần ép thời gian, chốt kịch bản như nào thì làm
+     như thế thôi"): common rule 3 (61–65 s) does not hold for this channel, common rule 2 (never under 61 s) does.
+     The owner first asked for 120–140 s ("phải cuốn, học cách giữ chân khán giả của nó"), then "Cho kịch bản ngắn
+     lại"; the first video ran 93.4 s. The length is measured with `tools/readings.py` before it is given.
+- **Must — the making: drawn in 2D with Remotion** (owner: "cái này dựng 2d bằng remotion đc đó nhỉ", then of the
+  trial "ổn"). The pictures are drawn by code in `japan-remix-video-factory` → `doodle/remotion/` (the kit of the drawn
+  videos), no photograph and no AI picture. The lay-out is the model's: a dark page, the channel line with a short red
+  rule, the title in two big rows with its key words red, the picture 16:9 across the middle with the chapter at its
+  corner and the words at its foot phrase by phrase, the chips of the points under it, the lower third empty; one
+  person (a man in a blue suit) carries the situation; a new picture every 2–5 s, cross-faded, slowly pushing in. The
+  detail is in the last section of `doodle/README.md` of that repo.
+- **How a video is made** (the first one): the issue with `python tools/video_issue.py 14 …` here; the story
+  `doodle/stories/<name>/story.json` in the remix repo (voice 青山龍星, pace 1.25 / 0.05 / 0.15, the music file in the
+  story folder); `bash tools/setup_session.sh doodle` there (if it hangs on the voice step once the engine answers on
+  127.0.0.1:50021, stop it and run `npm ci` in `doodle/remotion`); `python -m doodle.voice doodle/stories/<name>`; its
+  `out/timing.json` copied to `doodle/remotion/src/timings/<name>.json`; a composition in `src/` timed on it; `npx
+  remotion render src/index.ts <id> ../stories/<name>/out/picture.mp4 --muted --concurrency=4
+  --browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell`;
+  `python -m doodle.sound doodle/stories/<name>`; one look at a frame a second. Then here: the caption in
+  `captions/<date>-<name>.txt`, the line in `DA-LAM.md`, and the folder `<date>-<name>/` on `renders` (`video.mp4`,
+  `caption.txt`, `subtitles.srt`, `cover.jpg`, `credits.txt`, `status.json`), pushed from a light copy of that one
+  folder (`git clone --no-checkout --depth 1 --filter=blob:none --branch renders …`, `git sparse-checkout set
+  --no-cone '/<folder>/'`), never the whole branch.
+- **Not settled**: the channel's name (「心理のはなし」 stands in on screen), the issue title (`[14. Truyện kinh dị]`
+  until the owner renames it), the music (Satie's Gnossienne 1, La Pianista, public domain on Commons: Claude's
+  choice). Claude proposes the subjects.
+- **The model** (the first video, 93.4 s at 1.25, 25 sentences; studies: Gilovich, Medvec & Savitsky 2000; Savitsky &
+  Gilovich 2003; Savitsky, Epley & Gilovich 2001):
+  会議で、一言だけ、言葉に詰まった。その夜、布団に入っても、そのときの沈黙が、頭の中で何度もよみがえる。ところが、隣の席の
+  同僚は、そんなことをもう覚えていない。同じ会議室にいたのに、二人には、まったく違う世界が見えていたのだ。人の目が気になっ
+  てしまうのは、気が弱いからではない。あの会議室で、あなたの頭の中には、3つの錯覚が起きていた。一つ目は、あの瞬間、全員が
+  自分を見ていた、という錯覚。だが実際には、ほとんどの人は、手元の資料か、次の自分の発言のことを考えていた。心理学では、
+  これをスポットライト効果と呼ぶ。人は、自分が見られている量を、実際のおよそ2倍に感じてしまう。スポットライトは、周りが
+  あなたに当てていたのではない。あなたが、自分に当てていたのだ。二つ目は、顔が熱くなったのも、声が上ずったのも、全部ばれ
+  ていた、という錯覚。これは、透明性の錯覚と呼ばれる。話し手が思うほど、聞き手は、緊張に気づいていない。あなたの焦りは、
+  会議室の誰にも、ほとんど見えていなかった。三つ目は、あの一言で、自分の評価が下がった、という錯覚。だが、失敗を見ていた
+  人は、本人が恐れるより、ずっと甘く評価することがわかっている。同僚が見ているのは、あの一言ではなく、毎日のあなただから
+  だ。3つの錯覚に共通しているのは、あなたが自分を、周りよりずっと厳しい目で見ている、ということだ。人の目が気になるの
+  は、それだけ、周りの人を大切にしている証拠でもある。だから今夜、布団の中で、あの一言がまたよみがえったら、隣の席の同僚
+  の顔を思い出してほしい。あの人は、もう、覚えていない。コメント欄で聞かせてほしい。3つの錯覚のうち、あなたに一番当て
+  はまったのは、どれだったか。
 - What stays of the ghost-story time: its one video, `2026-12-01-hasshaku` (#129), in `DA-LAM.md`; its pictures in the
   library (`hasshaku`, `kaidan`, `inaka`, `jizo`); the engine part, a line heard in the source's own sound (the bullet
   in "The 14 channels after 30/11/2026").
-- The issue title stays `[14. Truyện kinh dị]` (the name in `tools/video_issue.py` and `docs/KENH-NHAT.md`) until the
-  owner gives the channel its new name.
 
 ### 8. Films and stories — no video made yet — NOT A CHANNEL
 - **The chat of this kind** (owner, 26/11/2026: "Ở chat này mình sẽ chỉ làm riêng nội dung về phim hoặc là chuyện.
