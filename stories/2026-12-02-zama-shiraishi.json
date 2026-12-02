@@ -34,7 +34,8 @@
   "web:白石隆浩 死刑執行 法相 会見 => a Japanese minister speaking at a press conference",
   "file:stories/media/library/tokyo-courts/tokyo-detention-house-2018.jpg",
   "file:stories/media/library/akihabara-2008/2008-kato-car-glasses.jpg",
-  "music:Chopin Prelude E minor piano"
+  "music:Chopin Prelude E minor piano",
+  "file:stories/media/2026-12-02-zama-shiraishi/hook-shiraishi-apartment.jpg"
  ],
  "scenes": [
   {
@@ -47,7 +48,27 @@
      "say": "2017年、しらいしたかひろは、ツイッターで「死にたい」とつぶやいた若者を部屋に誘い込み、2か月で9人を殺しました。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "16-1",
+     "move": "push-in",
+     "focus": [
+      0.76,
+      0.33
+     ],
+     "depth": false
+    },
+    {
+     "pick": "4-15",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "why": "Mở bằng ảnh ghép: Shiraishi tách nền đặt trên căn hộ ở Zama bị cảnh sát phong tỏa, rồi dải băng của cảnh sát trước căn hộ."
   },
   {
    "label": "動機",
@@ -56,7 +77,27 @@
    "lines": [
     "そして、その理由はぞっとするものでした。",
     "お金と性欲のためだけに、自分も死にたいふりをして、近づいていたのです。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "3-14",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "pick": "8-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "why": "Lóe sáng khi nói lý do rợn người: mặt Shiraishi, rồi chiếc điện thoại mạng xã hội.",
+   "cut": "flash"
   },
   {
    "label": "現場",
@@ -64,7 +105,19 @@
    "headline": "アパートの\n一室",
    "lines": [
     "誘い込んだ先は、神奈川県座間市のアパートの一室でした。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "4-7",
+     "move": "pull-back",
+     "focus": [
+      0.55,
+      0.4
+     ]
+    }
+   ],
+   "why": "Căn hộ ở Zama nhìn từ trên cao, tấm bạt xanh của cảnh sát.",
+   "cut": "fade"
   },
   {
    "label": "被害者",
@@ -72,7 +125,19 @@
    "headline": "8人が女性\n最年少は15歳",
    "lines": [
     "殺された9人のうち8人は女性で、最年少は、15歳の高校生でした。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "4-10",
+     "move": "fall",
+     "focus": [
+      0.6,
+      0.5
+     ]
+    }
+   ],
+   "why": "Tối rồi sáng: hoa và đồ cúng bên đường cạnh căn hộ.",
+   "cut": "dip"
   },
   {
    "label": "発覚",
@@ -81,7 +146,27 @@
    "lines": [
     "事件は、行方不明になった女性の兄が、妹のツイッターを調べたことから発覚します。",
     "そのやり取りから、警察は白石の部屋を突き止めます。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "8-2",
+     "move": "push-in",
+     "focus": [
+      0.3,
+      0.5
+     ]
+    },
+    {
+     "pick": "6-6",
+     "move": "pan-right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "why": "Điện thoại mở Twitter, rồi cảnh sát kéo đến căn hộ.",
+   "cut": "slide"
   },
   {
    "label": "逮捕",
@@ -89,7 +174,27 @@
    "headline": "9人の遺体\n白石を逮捕",
    "lines": [
     "部屋のクーラーボックスなどから9人の遺体が見つかり、10月31日、白石は逮捕されました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "4-2",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "2-1",
+     "move": "punch-in",
+     "focus": [
+      0.45,
+      0.4
+     ]
+    }
+   ],
+   "why": "Cắt gắt: căn hộ bị phong tỏa, rồi giật gần Shiraishi che mặt trong xe cảnh sát.",
+   "cut": "hard"
   },
   {
    "label": "裁判",
@@ -97,7 +202,19 @@
    "headline": "弁護側は\n「承諾殺人」",
    "lines": [
     "裁判で弁護側は、被害者は殺されることを承諾していたと訴えます。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "10-2",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "why": "Ba năm sau: tòa nhà Tòa án Tokyo chi nhánh Tachikawa.",
+   "cut": "zoom"
   },
   {
    "label": "証言",
@@ -106,7 +223,27 @@
    "lines": [
     "ところが白石は、ある被害者について、法廷でこう語っています。",
     "「強く自殺願望を持ってもらい、殺害しようと思っていました」"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "9-2",
+     "move": "pan-right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "9-7",
+     "move": "push-in",
+     "focus": [
+      0.35,
+      0.4
+     ]
+    }
+   ],
+   "why": "Lóe sáng khi Shiraishi khai: tranh vẽ phiên tòa, rồi cận Shiraishi.",
+   "cut": "flash"
   },
   {
    "label": "判決",
@@ -115,7 +252,27 @@
    "lines": [
     "判決は、承諾はなかったとして、2020年12月、死刑を言い渡しました。",
     "白石は自ら控訴を取り下げ、死刑が確定します。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "11-2",
+     "move": "pan-right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "9-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.42
+     ]
+    }
+   ],
+   "why": "Hàng người xếp hàng xin vào nghe tuyên án, rồi tranh vẽ Shiraishi trước tòa.",
+   "cut": "fade"
   },
   {
    "label": "執行",
@@ -130,7 +287,39 @@
      "text": "秋葉原事件の加藤智大から、3年ぶりの執行でした。",
      "say": "秋葉原事件のかとうともひろから、3年ぶりの執行でした。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "12-10",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.3
+     ]
+    },
+    {
+     "pick": "13-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "14-1",
+     "move": "push-in",
+     "focus": [
+      0.6,
+      0.45
+     ]
+    }
+   ],
+   "why": "Tối rồi sáng: Bộ trưởng Tư pháp công bố, trại giam Tokyo, rồi Katō của vụ Akihabara.",
+   "cut": "dip"
   }
- ]
+ ],
+ "music": {
+  "pick": "15-2",
+  "volume": 0.7
+ }
 }
