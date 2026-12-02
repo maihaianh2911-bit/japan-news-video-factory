@@ -1,328 +1,368 @@
 {
- "title": "昭和天皇の終戦の声を奪おうとした、宮城事件の一夜",
- "issue": 144,
- "style": "story",
- "source": "宮城事件の記録（半藤一利『日本のいちばん長い日』ほか）",
- "date": "2026-12-02",
- "stage": "find",
- "kicker": "皇室の物語",
- "voice": 2.4,
- "pace": {
-  "speed": 1.25,
-  "line_pause": 0.05,
-  "scene_pause": 0.15
- },
- "fx": {
-  "motion": true,
-  "depth": true,
-  "text": true,
-  "face": true,
-  "enhance": true
- },
- "searches": [
-  "wiki:宮城事件",
-  "wiki:玉音放送",
-  "wiki:徳川義寛",
-  "wiki:畑中健二",
-  "wiki:森赳",
-  "wiki:御文庫",
-  "wiki:近衛師団",
-  "wiki:二重橋",
-  "web:昭和天皇 1945 軍服 肖像 => portrait of Emperor Hirohito in military uniform in the 1940s, face clear",
-  "web:玉音盤 レコード 写真 NHK放送博物館 => an old record disc of the 1945 Japanese surrender broadcast",
-  "web:日本のいちばん長い日 場面写真 皇居 兵士 => Japanese soldiers in 1945 uniforms inside a palace at night",
-  "web:日本のいちばん長い日 2015 場面写真 将校 => a young Japanese army officer in a 1945 uniform",
-  "web:近衛兵 皇居 昭和 写真 => Japanese imperial guard soldiers with rifles at the palace in the 1940s",
-  "web:皇居 坂下門 昭和 古写真 => an old gate of the Tokyo imperial palace with a guard",
-  "web:旧宮内省庁舎 宮内庁庁舎 => the old Imperial Household Ministry building in the Tokyo imperial palace",
-  "web:御文庫 皇居 写真 宮内庁 公開 => the Gobunko air raid shelter building inside the imperial palace",
-  "web:徳川義寛 侍従 写真 => portrait photo of the Japanese chamberlain Tokugawa Yoshihiro",
-  "web:木炭自動車 昭和 写真 => a 1940s Japanese car with a charcoal gas generator",
-  "web:放送会館 内幸町 1945 NHK 写真 => the NHK broadcasting building in Tokyo in the 1940s",
-  "web:玉音放送 皇居前 1945年8月15日 写真 => Japanese people bowing in front of the imperial palace on 15 August 1945",
-  "web:玉音放送 ラジオ 聞く 人々 写真 => Japanese people gathered around a radio listening in 1945",
-  "web:二重橋 戦前 古写真 => an old black and white photograph of the Nijubashi bridge of the Tokyo imperial palace",
-  "web:昭和天皇 終戦の詔書 録音 マイク => the Japanese emperor reading a speech into a microphone",
-  "web:宮城事件 畑中健二 写真 => portrait of Japanese army major Hatanaka Kenji",
-  "web:森赳 近衛師団長 写真 => portrait of Japanese lieutenant general Mori Takeshi",
-  "file:stories/media/library/showa-macarthur-1945/1945-emperor-cut.jpg",
-  "file:stories/media/library/showa-tenno/dress-uniform-portrait.jpg",
-  "file:stories/media/library/showa-tenno/postwar-reading-microphone.jpg",
-  "file:stories/media/library/kokyo/nijubashi-summer.jpg",
-  "music:file:stories/media/music/owner-flute-1-long.mp3",
-  "wiki:Yoshihiro Tokugawa",
-  "page:https://gendai.media/articles/-/160533",
-  "web:徳川義寛 侍従長 写真 => portrait of an elderly Japanese chamberlain in a suit with glasses",
-  "web:昭和 古い 金庫 小型 => an old small black iron safe with a dial"
- ],
- "scenes": [
-  {
-   "label": "録音の夜",
-   "era": "1945年8月14日",
-   "headline": "終戦の声を\n奪え",
-   "lines": [
-    {
-     "text": "昭和天皇が終戦を告げる声を録音した夜、反乱軍が、そのレコードを奪おうと皇居を占拠しました。",
-     "quote": true
-    }
-   ],
-   "photo": [
-    {
-     "pick": "9-1",
-     "focus": [
-      0.5,
-      0.3
-     ],
-     "move": "push-in"
-    },
-    {
-     "pick": "13-10",
-     "focus": [
-      0.5,
-      0.3
-     ],
-     "move": "push-in"
-    }
-   ],
-   "why": "Mở đầu: gương mặt Thiên hoàng Chiêu Hòa rõ nét; rồi lính gác Hoàng cung, phản quân chiếm Hoàng cung."
+  "title": "昭和天皇の終戦の声を奪おうとした、宮城事件の一夜",
+  "issue": 144,
+  "style": "story",
+  "source": "宮城事件の記録（半藤一利『日本のいちばん長い日』ほか）",
+  "date": "2026-12-02",
+  "stage": "find",
+  "kicker": "皇室の物語",
+  "voice": 2.4,
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
   },
-  {
-   "label": "反乱",
-   "era": "8月14日 深夜",
-   "headline": "師団長を殺し\n皇居へ",
-   "lines": [
-    "1945年8月14日の深夜、降伏を認めない陸軍の若い将校たちが、師団長を殺し、偽の命令で兵を皇居に送り込みます。"
-   ],
-   "photo": [
-    {
-     "pick": "1-3",
-     "focus": [
-      0.45,
-      0.3
-     ],
-     "move": "push-in"
-    },
-    {
-     "pick": "1-6",
-     "focus": [
-      0.5,
-      0.3
-     ],
-     "move": "push-in"
-    }
-   ],
-   "cut": "dip",
-   "why": "Thiếu tá Hatanaka, sĩ quan trẻ cầm đầu; rồi sư đoàn trưởng Mori, người bị giết."
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
   },
-  {
-   "label": "捜索",
-   "era": "皇居",
-   "headline": "レコードを\n探せ",
-   "lines": [
-    "門は閉ざされ、外とつながる電話線は切られ、兵士たちは、翌日の正午に流れるはずのレコードを探して、部屋という部屋を荒らします。"
-   ],
-   "photo": [
+  "searches": [
+    "wiki:宮城事件",
+    "wiki:玉音放送",
+    "wiki:徳川義寛",
+    "wiki:畑中健二",
+    "wiki:森赳",
+    "wiki:御文庫",
+    "wiki:近衛師団",
+    "wiki:二重橋",
+    "web:昭和天皇 1945 軍服 肖像 => portrait of Emperor Hirohito in military uniform in the 1940s, face clear",
+    "web:玉音盤 レコード 写真 NHK放送博物館 => an old record disc of the 1945 Japanese surrender broadcast",
+    "web:日本のいちばん長い日 場面写真 皇居 兵士 => Japanese soldiers in 1945 uniforms inside a palace at night",
+    "web:日本のいちばん長い日 2015 場面写真 将校 => a young Japanese army officer in a 1945 uniform",
+    "web:近衛兵 皇居 昭和 写真 => Japanese imperial guard soldiers with rifles at the palace in the 1940s",
+    "web:皇居 坂下門 昭和 古写真 => an old gate of the Tokyo imperial palace with a guard",
+    "web:旧宮内省庁舎 宮内庁庁舎 => the old Imperial Household Ministry building in the Tokyo imperial palace",
+    "web:御文庫 皇居 写真 宮内庁 公開 => the Gobunko air raid shelter building inside the imperial palace",
+    "web:徳川義寛 侍従 写真 => portrait photo of the Japanese chamberlain Tokugawa Yoshihiro",
+    "web:木炭自動車 昭和 写真 => a 1940s Japanese car with a charcoal gas generator",
+    "web:放送会館 内幸町 1945 NHK 写真 => the NHK broadcasting building in Tokyo in the 1940s",
+    "web:玉音放送 皇居前 1945年8月15日 写真 => Japanese people bowing in front of the imperial palace on 15 August 1945",
+    "web:玉音放送 ラジオ 聞く 人々 写真 => Japanese people gathered around a radio listening in 1945",
+    "web:二重橋 戦前 古写真 => an old black and white photograph of the Nijubashi bridge of the Tokyo imperial palace",
+    "web:昭和天皇 終戦の詔書 録音 マイク => the Japanese emperor reading a speech into a microphone",
+    "web:宮城事件 畑中健二 写真 => portrait of Japanese army major Hatanaka Kenji",
+    "web:森赳 近衛師団長 写真 => portrait of Japanese lieutenant general Mori Takeshi",
+    "file:stories/media/library/showa-macarthur-1945/1945-emperor-cut.jpg",
+    "file:stories/media/library/showa-tenno/dress-uniform-portrait.jpg",
+    "file:stories/media/library/showa-tenno/postwar-reading-microphone.jpg",
+    "file:stories/media/library/kokyo/nijubashi-summer.jpg",
+    "music:file:stories/media/music/owner-flute-1-long.mp3",
+    "wiki:Yoshihiro Tokugawa",
+    "page:https://gendai.media/articles/-/160533",
+    "web:徳川義寛 侍従長 写真 => portrait of an elderly Japanese chamberlain in a suit with glasses",
+    "web:昭和 古い 金庫 小型 => an old small black iron safe with a dial",
+    "file:stories/media/2026-12-02-kyujo-jiken/guards-wide.jpg",
+    "file:stories/media/2026-12-02-kyujo-jiken/marching-wide.jpg"
+  ],
+  "scenes": [
     {
-     "pick": "14-8",
-     "focus": [
-      0.65,
-      0.45
-     ],
-     "move": "pan-left"
+      "label": "録音の夜",
+      "era": "1945年8月14日",
+      "headline": "終戦の声を\n奪え",
+      "lines": [
+        {
+          "text": "昭和天皇が終戦を告げる声を録音した夜、反乱軍が、そのレコードを奪おうと皇居を占拠しました。",
+          "quote": true
+        }
+      ],
+      "photo": [
+        {
+          "pick": "9-1",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "35-1",
+          "focus": [
+            0.49,
+            0.3
+          ],
+          "move": "push-in"
+        }
+      ],
+      "why": "Mở đầu: gương mặt Thiên hoàng Chiêu Hòa rõ nét; rồi lính gác Hoàng cung, phản quân chiếm Hoàng cung."
     },
     {
-     "pick": "15-7",
-     "focus": [
-      0.5,
-      0.5
-     ],
-     "move": "push-in"
-    }
-   ],
-   "cut": "fade",
-   "why": "Cổng Hoàng cung bên hào nước bị đóng; tòa nhà Bộ Hoàng cung nơi lính lục tung từng phòng."
-  },
-  {
-   "label": "金庫",
-   "era": "宮内省",
-   "headline": "金庫の\n書類の山に",
-   "lines": [
-    "そのレコードは、侍従の徳川義寛が、小さな金庫の書類の山に、紛れ込ませていました。",
-    "徳川は、天皇のいる御文庫へ、反乱を知らせに走ります。"
-   ],
-   "photo": [
-    {
-     "pick": "10-2",
-     "focus": [
-      0.5,
-      0.5
-     ],
-     "move": "close-up",
-     "depth": false
+      "label": "反乱",
+      "era": "8月14日 深夜",
+      "headline": "師団長を殺し\n皇居へ",
+      "lines": [
+        "1945年8月14日の深夜、降伏を認めない陸軍の若い将校たちが、師団長を殺し、偽の命令で兵を皇居に送り込みます。"
+      ],
+      "photo": [
+        {
+          "pick": "1-3",
+          "focus": [
+            0.55,
+            0.12
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "1-6",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "dip",
+      "why": "Thiếu tá Hatanaka, sĩ quan trẻ cầm đầu; rồi sư đoàn trưởng Mori, người bị giết."
     },
     {
-     "pick": "16-10",
-     "focus": [
-      0.45,
-      0.45
-     ],
-     "move": "push-in"
-    }
-   ],
-   "cut": "fade",
-   "why": "Chiếc đĩa ghi lời tuyên bố kết thúc chiến tranh; hành lang cửa thép của Gobunko nơi Thiên hoàng ở."
-  },
-  {
-   "label": "軍曹",
-   "era": "8月15日 未明",
-   "headline": "殴り倒された\n侍従",
-   "lines": [
-    "戻ったところで兵士たちと言い争いになり、一人の軍曹に殴り倒されました。",
-    "のちに軍曹は、家族に明かしています。周りの兵が本気で侍従を殺しそうだった、だから、とっさに殴って気を失わせたのだ、と。"
-   ],
-   "photo": [
-    {
-     "pick": "17-17",
-     "focus": [
-      0.5,
-      0.4
-     ],
-     "move": "push-in"
+      "label": "捜索",
+      "era": "皇居",
+      "headline": "レコードを\n探せ",
+      "lines": [
+        "門は閉ざされ、外とつながる電話線は切られ、兵士たちは、翌日の正午に流れるはずのレコードを探して、部屋という部屋を荒らします。"
+      ],
+      "photo": [
+        {
+          "pick": "14-8",
+          "focus": [
+            0.65,
+            0.45
+          ],
+          "move": "pan-left"
+        },
+        {
+          "pick": "15-7",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Cổng Hoàng cung bên hào nước bị đóng; tòa nhà Bộ Hoàng cung nơi lính lục tung từng phòng."
     },
     {
-     "pick": "13-10",
-     "focus": [
-      0.75,
-      0.25
-     ],
-     "move": "close-up"
-    }
-   ],
-   "cut": "flash",
-   "why": "Lính cầm súng vây quanh: thị thần bị đánh ngã; cận mặt người lính khi kể lời viên trung sĩ."
-  },
-  {
-   "label": "天皇",
-   "era": "8月15日 夜明け",
-   "headline": "自ら兵を\n諭そう",
-   "lines": [
-    "夜明け、知らせを聞いた天皇は、こう言います。",
-    {
-     "text": "「自らが兵の前に出向いて諭そう」。",
-     "quote": true
-    }
-   ],
-   "photo": [
-    {
-     "pick": "2-7",
-     "focus": [
-      0.75,
-      0.35
-     ],
-     "move": "push-in"
+      "label": "金庫",
+      "era": "宮内省",
+      "headline": "金庫の\n書類の山に",
+      "lines": [
+        "そのレコードは、侍従の徳川義寛が、小さな金庫の書類の山に、紛れ込ませていました。"
+      ],
+      "photo": [
+        {
+          "pick": "10-2",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "close-up",
+          "depth": false
+        },
+        {
+          "pick": "34-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Chiếc đĩa ghi lời tuyên bố kết thúc chiến tranh; hành lang cửa thép của Gobunko nơi Thiên hoàng ở."
     },
     {
-     "pick": "23-8",
-     "focus": [
-      0.45,
-      0.4
-     ],
-     "move": "push-in"
-    }
-   ],
-   "cut": "dip",
-   "why": "Thiên hoàng trong quân phục rạng sáng; cận mặt ông khi nói câu tự ra khuyên binh lính."
-  },
-  {
-   "label": "放送局へ",
-   "era": "8月15日 朝",
-   "headline": "粗末な袋で\n放送局へ",
-   "lines": [
-    "やがて反乱は崩れ、レコードは粗末な袋に入れられて、木炭自動車で放送局へ運ばれます。"
-   ],
-   "photo": [
-    {
-     "pick": "18-12",
-     "focus": [
-      0.35,
-      0.35
-     ],
-     "move": "push-in"
+      "label": "御文庫へ",
+      "era": "8月15日 未明",
+      "headline": "天皇のいる\n御文庫へ",
+      "lines": [
+        "徳川は、天皇のいる御文庫へ、反乱を知らせに走ります。"
+      ],
+      "photo": [
+        {
+          "pick": "16-10",
+          "focus": [
+            0.45,
+            0.45
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Thị thần chạy đến hầm Obunko báo tin: ảnh cửa hầm."
     },
     {
-     "pick": "19-1",
-     "focus": [
-      0.5,
-      0.5
-     ],
-     "move": "pan-right"
-    }
-   ],
-   "cut": "fade",
-   "why": "Xe chạy than củi chở chiếc đĩa; tòa nhà đài phát thanh Uchisaiwaichō."
-  },
-  {
-   "label": "自決",
-   "era": "8月15日 午前",
-   "headline": "二重橋の前の\n芝生で",
-   "lines": [
-    "反乱を率いた将校は、正午を待たずに、二重橋の前の芝生で命を絶ちました。"
-   ],
-   "photo": [
-    {
-     "pick": "1-3",
-     "focus": [
-      0.45,
-      0.3
-     ],
-     "move": "pull-back"
+      "label": "軍曹",
+      "era": "8月15日 未明",
+      "headline": "殴り倒された\n侍従",
+      "lines": [
+        "戻ったところで兵士たちと言い争いになり、一人の軍曹に殴り倒されました。"
+      ],
+      "photo": [
+        {
+          "pick": "36-1",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "flash",
+      "why": "Lính cầm súng vây quanh: thị thần bị đánh ngã; cận mặt người lính khi kể lời viên trung sĩ."
     },
     {
-     "pick": "22-5",
-     "focus": [
-      0.55,
-      0.5
-     ],
-     "move": "push-in"
-    }
-   ],
-   "cut": "fade",
-   "why": "Lại gương mặt Hatanaka; cầu Nijubashi, nơi ông tự sát trên bãi cỏ trước cầu."
-  },
-  {
-   "label": "正午",
-   "era": "1945年8月15日 正午",
-   "headline": "あの声が\n流れた",
-   "lines": [
-    {
-     "text": "そして正午、反乱軍が一晩中探し続けたあの声が、日本中のラジオから流れ出しました。",
-     "say": "そして正午、反乱軍が一晩中探し続けたあの声が、にほんじゅうのラジオから流れ出しました。"
-    }
-   ],
-   "photo": [
-    {
-     "pick": "2-6",
-     "focus": [
-      0.5,
-      0.5
-     ],
-     "move": "push-in"
+      "label": "軍曹の告白",
+      "era": "のちに",
+      "headline": "とっさに\n殴った",
+      "lines": [
+        "のちに軍曹は、家族に明かしています。周りの兵が本気で侍従を殺しそうだった、だから、とっさに殴って気を失わせたのだ、と。"
+      ],
+      "photo": [
+        {
+          "pick": "13-11",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "13-11",
+          "focus": [
+            0.54,
+            0.45
+          ],
+          "move": "close-up"
+        }
+      ],
+      "cut": "fade",
+      "why": "Lời thú nhận của viên trung sĩ: ảnh lính thời đó, lùi ra rồi dí sát một người."
     },
     {
-     "pick": "20-6",
-     "focus": [
-      0.5,
-      0.6
-     ],
-     "move": "pull-back"
+      "label": "天皇",
+      "era": "8月15日 夜明け",
+      "headline": "自ら兵を\n諭そう",
+      "lines": [
+        "夜明け、知らせを聞いた天皇は、こう言います。",
+        {
+          "text": "「自らが兵の前に出向いて諭そう」。",
+          "quote": true
+        }
+      ],
+      "photo": [
+        {
+          "pick": "9-1",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "close-up"
+        },
+        {
+          "pick": "1-4",
+          "focus": [
+            0.53,
+            0.14
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "dip",
+      "why": "Thiên hoàng trong quân phục rạng sáng; cận mặt ông khi nói câu tự ra khuyên binh lính."
+    },
+    {
+      "label": "放送局へ",
+      "era": "8月15日 朝",
+      "headline": "粗末な袋で\n放送局へ",
+      "lines": [
+        "やがて反乱は崩れ、レコードは粗末な袋に入れられて、木炭自動車で放送局へ運ばれます。"
+      ],
+      "photo": [
+        {
+          "pick": "18-12",
+          "focus": [
+            0.35,
+            0.35
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "19-1",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pan-right"
+        }
+      ],
+      "cut": "fade",
+      "why": "Xe chạy than củi chở chiếc đĩa; tòa nhà đài phát thanh Uchisaiwaichō."
+    },
+    {
+      "label": "自決",
+      "era": "8月15日 午前",
+      "headline": "二重橋の前の\n芝生で",
+      "lines": [
+        "反乱を率いた将校は、正午を待たずに、二重橋の前の芝生で命を絶ちました。"
+      ],
+      "photo": [
+        {
+          "pick": "1-3",
+          "focus": [
+            0.45,
+            0.3
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "22-5",
+          "focus": [
+            0.55,
+            0.5
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Lại gương mặt Hatanaka; cầu Nijubashi, nơi ông tự sát trên bãi cỏ trước cầu."
+    },
+    {
+      "label": "正午",
+      "era": "1945年8月15日 正午",
+      "headline": "あの声が\n流れた",
+      "lines": [
+        {
+          "text": "そして正午、反乱軍が一晩中探し続けたあの声が、日本中のラジオから流れ出しました。",
+          "say": "そして正午、反乱軍が一晩中探し続けたあの声が、にほんじゅうのラジオから流れ出しました。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "2-6",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "20-6",
+          "focus": [
+            0.5,
+            0.6
+          ],
+          "move": "pull-back"
+        }
+      ],
+      "cut": "zoom",
+      "why": "Trưa 15/8: người dân quỳ quanh radio giữa đống đổ nát; rồi dòng người cúi lạy trước Hoàng cung."
     }
-   ],
-   "cut": "zoom",
-   "why": "Trưa 15/8: người dân quỳ quanh radio giữa đống đổ nát; rồi dòng người cúi lạy trước Hoàng cung."
+  ],
+  "music": {
+    "pick": "30-1",
+    "volume": 0.7
   }
- ],
- "music": {
-  "pick": "30-1",
-  "volume": 0.7
- }
 }
