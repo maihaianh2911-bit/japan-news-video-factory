@@ -77,7 +77,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [kashiwagi-yukiko](kashiwagi-yukiko/README.md) | 5 |
 | [katsumi-sayuri](katsumi-sayuri/README.md) | 4 |
 | [kawasemi](kawasemi/README.md) | 1 |
-| [keitai](keitai/README.md) | 1 |
+| [keitai](keitai/README.md) | 2 |
 | [kiki-uchida](kiki-uchida/README.md) | 16 |
 | [kiko](kiko/README.md) | 4 |
 | [kitagawa-keiko](kitagawa-keiko/README.md) | 1 |
@@ -158,7 +158,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [tokugawa-hidetada](tokugawa-hidetada/README.md) | 5 |
 | [tokugawa-iemochi](tokugawa-iemochi/README.md) | 3 |
 | [tokugawa-ieyasu](tokugawa-ieyasu/README.md) | 18 |
-| [tokyo-courts](tokyo-courts/README.md) | 3 |
+| [tokyo-courts](tokyo-courts/README.md) | 5 |
 | [tokyo-dome](tokyo-dome/README.md) | 1 |
 | [tokyo-postwar](tokyo-postwar/README.md) | 1 |
 | [toyoda-kiichiro](toyoda-kiichiro/README.md) | 2 |
@@ -179,3 +179,4 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [yen-dollar](yen-dollar/README.md) | 4 |
 | [yodo-dono](yodo-dono/README.md) | 4 |
 | [yuzuan](yuzuan/README.md) | 6 |
+| [zama-2017](zama-2017/README.md) | 12 |

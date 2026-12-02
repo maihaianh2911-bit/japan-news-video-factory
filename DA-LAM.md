@@ -201,7 +201,7 @@ Kênh mới từ 30/11/2026 (khung `nazo`, `CLAUDE.md` block 10). Mỗi video th
 | 01/12/2026 | 見てはいけない日本の秘密3選 | (1) kiếm Kusanagi: đến Thiên hoàng cũng không được nhìn, bị trộm năm 668, quẻ bói "lời nguyền của kiếm"; (2) cột thiêng 心御柱 dưới sàn đền Ise: lễ nửa đêm, không chống đỡ gì, túp lều trên đất cũ; (3) đảo Kudaka: không mang đá ra khỏi đảo, lễ Izaiho 12 năm một lần dừng từ 1978, 2026 lại là năm Ngọ | #132 | `2026-12-01-nazo-miteha` |
 | 02/12/2026 | 触れてはいけない日本の秘密3選 | (1) gò mộ Masakado ở Ōtemachi: công ty kê bàn không quay lưng về gò mộ, sau động đất 1923 Bộ Tài chính phá gò thì bộ trưởng và quan chức lần lượt chết; (2) đảo Ōkunoshima: bị xoá khỏi bản đồ thời chiến, làm khí độc từ 1929, nay có hàng trăm con thỏ; (3) núi Miwa: chính ngọn núi là thần, chỉ người đeo băng trắng được leo, cấm chụp ảnh và ăn uống, đền Ōmiwa không có chính điện | #135 | `2026-12-02-nazo-fureteha` |
 
-## Vụ án chấn động (1 video)
+## Vụ án chấn động (2 video)
 
 Kênh mới từ 30/11/2026 (khung `jiken`, `CLAUDE.md` block 11). Hai kịch bản mẫu đã duyệt, chưa dựng trọn video: 秋葉原通り魔事件,
 京アニ放火殺人事件 (bản thử 12,7 giây: `2026-11-30-thu-jiken-kyoani`, phiếu #117).
@@ -209,6 +209,7 @@ Kênh mới từ 30/11/2026 (khung `jiken`, `CLAUDE.md` block 11). Hai kịch b�
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 1/12/2026 | 秋葉原通り魔事件 「時間です」の23分後 | Katō Tomohiro lao xe tải vào phố đi bộ Akihabara rồi đâm người, 7 chết, 10 bị thương, chỉ để trả đũa những kẻ mạo danh hắn trên mạng | #127 | `2026-12-01-akihabara-torima` |
+| 2/12/2026 | 座間9人殺害事件 「死にたい」若者を狙った男 | Shiraishi Takahiro dụ những người trẻ viết 'muốn chết' trên Twitter về phòng, giết 9 người trong 2 tháng chỉ vì tiền và dục vọng | #139 | `2026-12-02-zama-shiraishi` |
 
 ## Truyện kinh dị (1 video)
 

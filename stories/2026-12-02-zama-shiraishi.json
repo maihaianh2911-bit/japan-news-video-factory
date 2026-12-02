@@ -1,7 +1,7 @@
 {
  "title": "座間9人殺害事件 「死にたい」若者を狙った男",
  "date": "2026-12-02",
- "stage": "find",
+ "stage": "render",
  "issue": 139,
  "style": "jiken",
  "kicker": "日本を震撼させた事件",
@@ -80,11 +80,11 @@
    ],
    "photo": [
     {
-     "pick": "3-14",
+     "pick": "2-12",
      "move": "push-in",
      "focus": [
       0.5,
-      0.45
+      0.42
      ]
     },
     {
@@ -149,23 +149,23 @@
    ],
    "photo": [
     {
-     "pick": "8-2",
+     "pick": "8-1",
      "move": "push-in",
      "focus": [
-      0.3,
-      0.5
+      0.55,
+      0.45
      ]
     },
     {
-     "pick": "6-6",
-     "move": "pan-right",
+     "pick": "4-8",
+     "move": "pull-back",
      "focus": [
       0.5,
-      0.5
+      0.6
      ]
     }
    ],
-   "why": "Điện thoại mở Twitter, rồi cảnh sát kéo đến căn hộ.",
+   "why": "Điện thoại mạng xã hội, rồi căn hộ nhìn từ trên cao với xe cảnh sát.",
    "cut": "slide"
   },
   {

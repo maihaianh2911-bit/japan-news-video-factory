@@ -7,3 +7,4 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | File | Nội dung | Cỡ | Nguồn | Video |
 |---|---|---|---|---|
 | `red-flip-phone.jpg` | Điện thoại di động đời cũ màu đỏ (king.mineo.jp) | 436×480 | king.mineo.jp | 2026-12-01-akihabara-torima |
+| `smartphone-sns.jpg` | Tay cầm điện thoại thông minh mở ứng dụng (Nikkei) | 638×425 | nikkei.com | 2026-12-02-zama-shiraishi |
