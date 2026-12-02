@@ -42,7 +42,9 @@
     "file:stories/media/library/oda-nobunaga/drama-toyotomi-oguri-standing-hall.jpg",
     "file:stories/media/library/toyotomi-hideyoshi/drama-toyotomi-ikematsu-young-smile.jpg",
     "music:Chopin Nocturne piano",
-    "jps:岐阜城"
+    "jps:岐阜城",
+    "file:stories/media/2026-12-02-hanbei-inabayama/drum-print.jpg",
+    "file:stories/media/2026-12-02-hanbei-inabayama/tatsuoki-smirk.jpg"
   ],
   "scenes": [
     {
@@ -55,7 +57,27 @@
           "say": "織田信長の大軍が何度攻めても落ちなかったいなばやまじょうを、竹中半兵衛は、わずか16人で乗っ取りました。",
           "quote": true
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "5-13",
+          "move": "push-in",
+          "focus": [
+            0.4,
+            0.2
+          ]
+        },
+        {
+          "pick": "10-5",
+          "move": "push-in",
+          "focus": [
+            0.3,
+            0.12
+          ]
+        }
+      ],
+      "cut": "hard",
+      "why": "Hanbei (Suda Masaki, 豊臣兄弟!) mặt rõ, rồi thành trên đỉnh núi Kinkazan."
     },
     {
       "label": "屈辱",
@@ -66,7 +88,27 @@
           "text": "1564年、美濃の斎藤龍興に仕えていた20歳の半兵衛は、城の櫓の上から、龍興の家臣に小便をかけられます。",
           "say": "1564年、美濃の斎藤龍興に仕えていた20歳の半兵衛は、城のやぐらの上から、龍興の家臣に小便をかけられます。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "7-2",
+          "move": "push-in",
+          "focus": [
+            0.6,
+            0.35
+          ]
+        },
+        {
+          "pick": "5-8",
+          "move": "push-in",
+          "focus": [
+            0.35,
+            0.3
+          ]
+        }
+      ],
+      "cut": "slide",
+      "why": "Lãnh chúa Tatsuoki (Hamada Tatsuomi), rồi Hanbei mặt lạnh khi bị sỉ nhục."
     },
     {
       "label": "笑いもの",
@@ -74,7 +116,27 @@
       "headline": "色白で\nおとなしい半兵衛",
       "lines": [
         "色白でおとなしい半兵衛を、龍興のまわりの家臣たちは、笑いものにしていたのです。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "5-4",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "pick": "25-1",
+          "move": "push-in",
+          "focus": [
+            0.0,
+            0.6
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Hanbei hiền lặng, rồi Tatsuoki cười cợt với gia thần."
     },
     {
       "label": "入城",
@@ -82,7 +144,28 @@
       "headline": "弟の看病と\n称して入城",
       "lines": [
         "半兵衛は、城に詰めていた弟が重い病だと言って、看病の名目で、16人の家来を連れて城に入ります。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "5-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.2
+          ]
+        },
+        {
+          "pick": "6-1",
+          "move": "push-in",
+          "focus": [
+            0.55,
+            0.5
+          ],
+          "depth": false
+        }
+      ],
+      "cut": "zoom",
+      "why": "Hanbei bước đi, rồi đoàn người khiêng hòm vào cổng thành (tranh AI, người không tên)."
     },
     {
       "label": "箱",
@@ -90,7 +173,20 @@
       "headline": "見舞いの箱に\n刀と鎧",
       "lines": [
         "見舞いの品を運ぶ箱の中には、刀と鎧が隠されていました。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "6-1",
+          "move": "push-in",
+          "focus": [
+            0.08,
+            0.6
+          ],
+          "depth": false
+        }
+      ],
+      "cut": "fade",
+      "why": "Cận cảnh những chiếc hòm được khiêng vào thành."
     },
     {
       "label": "白昼",
@@ -98,7 +194,28 @@
       "headline": "白昼\n側近を斬る",
       "lines": [
         "その日の昼、半兵衛たちは、自分に小便をかけた家臣を斬り捨て、城の太鼓を打ち鳴らします。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "15-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "24-1",
+          "move": "push-in",
+          "focus": [
+            0.9,
+            0.36
+          ],
+          "depth": false
+        }
+      ],
+      "cut": "flash",
+      "why": "Tuốt gươm giữa sân thành, rồi tranh võ sĩ nổi trống trận."
     },
     {
       "label": "逃亡",
@@ -106,7 +223,19 @@
       "headline": "龍興は\n城を捨てて逃げる",
       "lines": [
         "大軍が攻め込んできたと思った龍興は、城を捨てて逃げ出しました。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "7-12",
+          "move": "push-in",
+          "focus": [
+            0.52,
+            0.0
+          ]
+        }
+      ],
+      "cut": "zoom",
+      "why": "Tatsuoki (Hamada Tatsuomi) mặc giáp hốt hoảng giữa đám lính."
     },
     {
       "label": "誘い",
@@ -114,7 +243,19 @@
       "headline": "城を渡せば\n美濃の半分",
       "lines": [
         "知らせを聞いた信長は、城を渡せば美濃の半分を与えると、使いを送ります。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "18-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "cut": "slide",
+      "why": "Nobunaga (Oguri Shun) cầm quạt, ra điều kiện."
     },
     {
       "label": "返還",
@@ -125,7 +266,27 @@
           "text": "ところが半兵衛はこれを断り、城を龍興に返して、自分は山にこもってしまいました。",
           "say": "ところが半兵衛はこれを断り、城をたつおきに返して、自分は山にこもってしまいました。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "5-3",
+          "move": "push-in",
+          "focus": [
+            0.55,
+            0.3
+          ]
+        },
+        {
+          "pick": "16-13",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "cut": "dip",
+      "why": "Hanbei mỉm cười từ chối, rồi con đường núi nơi Hanbei ở ẩn (núi Kurihara)."
     },
     {
       "label": "岐阜",
@@ -137,16 +298,88 @@
           "say": "3年後、信長はついにいなばやまじょうを攻め落とし、城下の町の名を「岐阜」と改めます。"
         },
         "その名は、いまの岐阜県の名前になりました。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "9-5",
+          "move": "push-in",
+          "focus": [
+            0.7,
+            0.25
+          ],
+          "depth": false
+        },
+        {
+          "pick": "10-7",
+          "move": "push-in",
+          "focus": [
+            0.4,
+            0.3
+          ]
+        },
+        {
+          "pick": "11-3",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "cut": "flash",
+      "why": "Tranh Yoshitoshi 稲葉山の月 (trận Inabayama 1567), thành Gifu hôm nay, tượng Nobunaga vàng ở ga Gifu."
     },
     {
       "label": "秀吉",
       "era": "1567年",
       "headline": "山を訪ねて\n頭を下げた男",
       "lines": [
-        "そして、山にこもった半兵衛のもとに何度も足を運び、力を貸してほしいと頭を下げた男がいました。",
+        "そして、山にこもった半兵衛のもとに何度も足を運び、力を貸してほしいと頭を下げた男がいました。"
+      ],
+      "photo": [
+        {
+          "pick": "16-13",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.6
+          ]
+        },
+        {
+          "pick": "8-1",
+          "move": "push-in",
+          "focus": [
+            0.2,
+            0.3
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Đường lên núi nơi Hanbei ở ẩn, rồi Hanbei ngồi cùng anh em Tōkichirō."
+    },
+    {
+      "label": "藤吉郎",
+      "era": "1567年",
+      "headline": "木下藤吉郎\nのちの豊臣秀吉",
+      "lines": [
         "木下藤吉郎、のちの豊臣秀吉です。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "21-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "cut": "zoom",
+      "why": "Tōkichirō trẻ (Ikematsu Sōsuke, 豊臣兄弟!) cười: câu cuối là một hình ảnh."
     }
-  ]
+  ],
+  "music": {
+    "pick": "22-1",
+    "volume": 0.7
+  }
 }
