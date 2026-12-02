@@ -5191,5 +5191,27 @@
    "label": "ディオゲネス",
    "description": "古代ギリシアの哲学者（前412?-前323）"
   }
+ },
+ {
+  "k": 27,
+  "query": "file:stories/media/2026-12-02-diogenes/monsiau.jpg",
+  "results": [
+   {
+    "title": "monsiau.jpg",
+    "page": "",
+    "width": 833,
+    "height": 677,
+    "license": "",
+    "license_url": "",
+    "artist": "artmuseum.jpn.org",
+    "description": "composed from other pictures: stories/media/2026-12-02-diogenes/monsiau.jpg",
+    "file": "27-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 28,
+  "query": "Monsiau Alexander Diogenes",
+  "results": []
  }
 ]
