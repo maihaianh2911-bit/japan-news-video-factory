@@ -162,6 +162,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [shinkansen](shinkansen/README.md) | 9 |
 | [showa-ice](showa-ice/README.md) | 14 |
 | [showa-macarthur-1945](showa-macarthur-1945/README.md) | 3 |
+| [showa-okashi](showa-okashi/README.md) | 14 |
 | [showa-tenno](showa-tenno/README.md) | 13 |
 | [sogo-shinji](sogo-shinji/README.md) | 8 |
 | [sony](sony/README.md) | 9 |
