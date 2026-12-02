@@ -4,7 +4,7 @@
  "style": "album",
  "source": "調寛雅『天皇さまが泣いてござった』ほか",
  "date": "2026-12-02",
- "stage": "find",
+ "stage": "render",
  "kicker": "皇室の物語",
  "voice": 2.4,
  "pace": {
@@ -57,7 +57,18 @@
      "text": "昭和天皇は、戦争孤児たちが引き取られた佐賀の寺を訪ね、涙を流しました。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "6-1",
+     "focus": [
+      0.62,
+      0.32
+     ],
+     "move": "push-in"
+    }
+   ],
+   "why": "Mở đầu: ảnh màu Thiên hoàng cúi xuống nói chuyện với một bé gái ở Saga."
   },
   {
    "label": "巡幸",
@@ -65,7 +76,19 @@
    "headline": "「おいくつ」と\n声をかけて",
    "lines": [
     "天皇は、子どもたち一人ひとりに「おいくつ」と声をかけて回ります。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "3-1",
+     "focus": [
+      0.42,
+      0.15
+     ],
+     "move": "push-in"
+    }
+   ],
+   "why": "Thiên hoàng mỉm cười nhìn xuống bọn trẻ (ảnh trong bài kể lại chuyện ở chùa).",
+   "cut": "fade"
   },
   {
    "label": "位牌",
@@ -74,7 +97,27 @@
    "lines": [
     "最後の部屋で、天皇は、二つの位牌を手にした女の子に目を留めました。",
     "帽子を持ち替えて女の子の頭をなで、やさしく尋ねます。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "13-5",
+     "focus": [
+      0.6,
+      0.35
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "6-1",
+     "focus": [
+      0.6,
+      0.3
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "why": "Bài vị gỗ trắng, rồi lại cảnh Thiên hoàng cúi xuống bé gái khi ông xoa đầu và hỏi.",
+   "cut": "fade"
   },
   {
    "label": "父と母",
@@ -83,7 +126,27 @@
    "lines": [
     "「お父さん、お母さん？」",
     "「はい。父はソ満国境で、名誉の戦死をしました。母は、引き揚げの途中で、病気で亡くなりました」。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "16-4",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "14-2",
+     "focus": [
+      0.75,
+      0.3
+     ],
+     "move": "push-in"
+    }
+   ],
+   "why": "Lính Nhật trên thảo nguyên biên giới Mãn Châu; rồi trẻ mồ côi hồi hương đeo hộp tro cốt của cha mẹ.",
+   "cut": "dip"
   },
   {
    "label": "仏の子",
@@ -95,7 +158,27 @@
      "text": "「いいえ。淋しいことはありません。私は仏の子どもです」。",
      "say": "「いいえ。さびしいことはありません。わたしはほとけのこどもです」。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "14-1",
+     "focus": [
+      0.55,
+      0.35
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "17-2",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "move": "push-in"
+    }
+   ],
+   "why": "Trẻ mồ côi từ Mãn Châu về, rồi tượng Phật: câu 'con là con của Phật'.",
+   "cut": "fade"
   },
   {
    "label": "涙",
@@ -107,7 +190,27 @@
      "say": "「ほとけのこどもはおしあわせね。これからもりっぱにそだっておくれよ」。"
     },
     "その目から、大粒の涙が畳に落ちました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "8-12",
+     "focus": [
+      0.44,
+      0.14
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "18-2",
+     "focus": [
+      0.6,
+      0.75
+     ],
+     "move": "push-in"
+    }
+   ],
+   "why": "Cận mặt Thiên hoàng khi nói câu chúc, rồi chiếu tatami nơi nước mắt rơi.",
+   "cut": "fade"
   },
   {
    "label": "むしろ旗",
@@ -116,7 +219,27 @@
    "lines": [
     "ところが寺を出た坂の下で、シベリア帰りの男たちが、むしろ旗を立てて待っていました。",
     "その一人の懐には短剣が隠されていました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "19-5",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "6-3",
+     "focus": [
+      0.8,
+      0.35
+     ],
+     "move": "push-in"
+    }
+   ],
+   "why": "Cú ngoặt: những người từ Siberia về, rồi nhóm thanh niên đứng chờ Thiên hoàng.",
+   "cut": "flash"
   },
   {
    "label": "恨み",
@@ -125,7 +248,27 @@
    "lines": [
     "天皇が男たちに深々と頭を下げると、一人の引き揚げ者が言いました。",
     "「天皇陛下さまを、恨みました。しかし、天皇陛下さまも苦しんでいらっしゃることが、今、わかりました」。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "6-3",
+     "focus": [
+      0.3,
+      0.4
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "23-2",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "move": "push-in"
+    }
+   ],
+   "why": "Thiên hoàng đứng trước những người hồi hương, rồi ông thăm người hồi hương.",
+   "cut": "fade"
   },
   {
    "label": "号泣",
@@ -134,7 +277,19 @@
    "lines": [
     "そのとき、むしろ旗の男が、地面に手をついて泣き伏します。",
     "「こんなはずじゃなかった。俺が間違っておった」。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "19-1",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "push-in"
+    }
+   ],
+   "why": "Những người đàn ông từ Siberia trở về: người cầm cờ gục khóc.",
+   "cut": "fade"
   },
   {
    "label": "天皇",
@@ -142,7 +297,23 @@
    "headline": "動かなかった\n天皇",
    "lines": [
     "天皇は、侍従長に促されるまで、泣きじゃくる男たちの前を動きませんでした。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "8-6",
+     "focus": [
+      0.8,
+      0.35
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "why": "Kết: Thiên hoàng đứng yên trước dân chúng, lùi ra cho thấy cả đám đông.",
+   "cut": "dip"
   }
- ]
+ ],
+ "music": {
+  "pick": "25-1",
+  "volume": 0.7
+ }
 }

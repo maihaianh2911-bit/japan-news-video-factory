@@ -22,6 +22,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [bangkok](bangkok/README.md) | 3 |
 | [bhumibol](bhumibol/README.md) | 1 |
 | [boj](boj/README.md) | 2 |
+| [buddhist](buddhist/README.md) | 2 |
 | [dagashiya](dagashiya/README.md) | 1 |
 | [daigo](daigo/README.md) | 2 |
 | [daigo-kitagawa](daigo-kitagawa/README.md) | 3 |
@@ -47,6 +48,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [hanae-mori](hanae-mori/README.md) | 1 |
 | [hasshaku](hasshaku/README.md) | 2 |
 | [hieizan](hieizan/README.md) | 2 |
+| [hikiage](hikiage/README.md) | 4 |
 | [hisahito](hisahito/README.md) | 8 |
 | [hisai-omimai](hisai-omimai/README.md) | 18 |
 | [hokuto-kensuke](hokuto-kensuke/README.md) | 10 |
@@ -58,6 +60,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [imagawa-yoshimoto](imagawa-yoshimoto/README.md) | 2 |
 | [imperial-family](imperial-family/README.md) | 17 |
 | [inaka](inaka/README.md) | 2 |
+| [interiors](interiors/README.md) | 1 |
 | [ise-jingu](ise-jingu/README.md) | 5 |
 | [ishida-mitsunari](ishida-mitsunari/README.md) | 1 |
 | [ishiyama-honganji](ishiyama-honganji/README.md) | 3 |
@@ -92,6 +95,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [kunaicho](kunaicho/README.md) | 1 |
 | [macarthur](macarthur/README.md) | 4 |
 | [mako-komuro](mako-komuro/README.md) | 5 |
+| [manchuria](manchuria/README.md) | 1 |
 | [masakadozuka](masakadozuka/README.md) | 5 |
 | [masako](masako/README.md) | 24 |
 | [masako-aiko](masako-aiko/README.md) | 14 |
@@ -140,7 +144,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [shinkansen](shinkansen/README.md) | 9 |
 | [showa-ice](showa-ice/README.md) | 14 |
 | [showa-macarthur-1945](showa-macarthur-1945/README.md) | 3 |
-| [showa-tenno](showa-tenno/README.md) | 6 |
+| [showa-tenno](showa-tenno/README.md) | 12 |
 | [sogo-shinji](sogo-shinji/README.md) | 8 |
 | [sony](sony/README.md) | 9 |
 | [stock-market](stock-market/README.md) | 2 |
