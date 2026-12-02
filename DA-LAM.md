@@ -96,7 +96,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 01/12/2026 | 勝手に出された離婚届を、裁判で無効にさせた樹木希林 | Kiki Kirin ra tòa hủy đơn ly hôn chồng Uchida Yuya tự nộp; câu trả lời với con gái, lá thư đọc ở tang lễ, rồi chung một ngôi mộ | #123 | `2026-11-30-kiki-uchida` |
 | 01/12/2026 | 清原和博、逮捕から10年後の今 | Series mới: cuộc sống của Kiyohara 10 năm sau khi bị bắt — trầm cảm, con trai bỏ bóng chày rồi cầm lại gậy vì bố, home run trước mặt bố, Tokyo Dome gọi tên ông 2025 | #133 | `2026-12-01-kiyohara-10nen` |
 
-## Lịch sử (21 video)
+## Lịch sử (22 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -121,6 +121,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 30/11/2026 | 大坂城の堀を埋めさせた家康 | Ieyasu lấp hào, chiếm thành Osaka chưa đầy nửa năm sau hòa ước | #113 | `2026-11-30-osaka-horiume` |
 | 30/11/2026 | 備中高松城の水攻め | Hideyoshi dìm thành Takamatsu, thành chủ Muneharu tự sát trên thuyền | #114 | `2026-11-30-takamatsu-mizuzeme` |
 | 01/12/2026 | 第二次上田合戦 二千五百で三万八千を足止めした真田昌幸 | Sanada Masayuki 2.500 quân giữ chân 38.000 quân Hidetada, khiến ông trễ trận Sekigahara | #122 | `2026-11-30-ueda-gassen` |
+| 02/12/2026 | 16人で稲葉山城を乗っ取った竹中半兵衛 | Takenaka Hanbei chiếm thành Inabayama chỉ với 16 người, rồi trả thành và vào núi ở ẩn | #138 | `2026-12-02-hanbei-inabayama` |
 
 ## Luật ngầm (1 video)
 
