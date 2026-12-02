@@ -67,7 +67,10 @@
   "web:上杉謙信 浮世絵 馬上 白頭巾 => a colourful ukiyo-e of a samurai on horseback wearing a white hood",
   "file:stories/media/2026-12-02-kenshin-shio/hook-ichikiuchi.jpg",
   "file:stories/media/2026-12-02-kenshin-shio/kenshin-tsuki.jpg",
-  "file:stories/media/2026-12-02-kenshin-shio/kenshin-zazen.jpg"
+  "file:stories/media/2026-12-02-kenshin-shio/kenshin-zazen.jpg",
+  "file:stories/media/2026-12-02-kenshin-shio/hook-ichikiuchi2.jpg",
+  "file:stories/media/2026-12-02-kenshin-shio/tami.jpg",
+  "file:stories/media/2026-12-02-kenshin-shio/kashin.jpg"
  ],
  "scenes": [
   {
@@ -80,7 +83,27 @@
      "say": "「敵に塩を送る」という言葉は、うえすぎけんしんが、宿敵・たけだしんげんの国に塩を届けた話から生まれたって、知っていましたか？",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "49-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.35
+     ]
+    },
+    {
+     "pick": "19-10",
+     "move": "push-in",
+     "focus": [
+      0.45,
+      0.4
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Mở bằng tranh Kenshin và Shingen đối mặt, rồi tượng hai người ở Kawanakajima: ai cũng biết đây là hai kẻ thù."
   },
   {
    "label": "裏切り",
@@ -91,7 +114,27 @@
      "text": "信玄が、同盟相手の今川を裏切ると、今川と北条は、海のない甲斐への塩を止めてしまいます。",
      "say": "しんげんが、同盟相手の今川を裏切ると、今川と北条は、海のないかいへの塩を止めてしまいます。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "35-2",
+     "move": "push-in",
+     "focus": [
+      0.45,
+      0.2
+     ]
+    },
+    {
+     "pick": "33-2",
+     "move": "push-in",
+     "focus": [
+      0.8,
+      0.6
+     ]
+    }
+   ],
+   "cut": "flash",
+   "why": "Shingen phản bội Imagawa là một cú đánh: chớp sáng, rồi cảnh làm muối bên biển bị chặn."
   },
   {
    "label": "塩不足",
@@ -102,7 +145,17 @@
      "text": "塩が底をつき、甲斐と信濃の民は、苦しみ始めました。",
      "say": "塩が底をつき、かいとしなののたみは、苦しみ始めました。"
     }
-   ]
+   ],
+   "photo": {
+    "pick": "50-1",
+    "move": "push-in",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cut": "fade",
+   "why": "Người dân Kai thiếu muối: cảnh dân nghèo khổ, máy đẩy chậm vào."
   },
   {
    "label": "誘い",
@@ -113,7 +166,17 @@
      "text": "北条は、越後の謙信にも、塩を止めるよう誘います。",
      "say": "北条は、えちごのけんしんにも、塩を止めるよう誘います。"
     }
-   ]
+   ],
+   "photo": {
+    "pick": "9-1",
+    "move": "push-in",
+    "focus": [
+     0.45,
+     0.25
+    ]
+   },
+   "cut": "slide",
+   "why": "Hojo sang mời Kenshin: chuyển sang người khác bằng cú trượt."
   },
   {
    "label": "謙信の言葉",
@@ -124,7 +187,17 @@
      "text": "謙信は言いました。「戦は弓矢で決めるもの。塩で民を苦しめることはしない」",
      "say": "けんしんは言いました。「戦は弓矢で決めるもの。塩でたみを苦しめることはしない」"
     }
-   ]
+   ],
+   "photo": {
+    "pick": "48-1",
+    "move": "push-in",
+    "focus": [
+     0.7,
+     0.05
+    ]
+   },
+   "cut": "zoom",
+   "why": "Câu nói của Kenshin là lúc quan trọng: vào cảnh bằng zoom, mặt Kenshin lớn."
   },
   {
    "label": "塩を売る",
@@ -135,7 +208,17 @@
      "text": "そして越後の塩を、いつもの値段で、甲斐へ売らせました。",
      "say": "そしてえちごの塩を、いつもの値段で、かいへ売らせました。"
     }
-   ]
+   ],
+   "photo": {
+    "pick": "33-3",
+    "move": "push-in",
+    "focus": [
+     0.5,
+     0.8
+    ]
+   },
+   "cut": "fade",
+   "why": "Muối biển Echigo được bán sang Kai: biển Echigo của Hiroshige."
   },
   {
    "label": "松本へ",
@@ -146,7 +229,27 @@
      "text": "塩を積んだ牛の列が、松本に着いたのは、正月11日でした。",
      "say": "塩を積んだ牛の列が、松本に着いたのは、しょうがつ11日でした。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "28-1",
+     "move": "pan-left",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "28-9",
+     "move": "push-in",
+     "focus": [
+      0.4,
+      0.45
+     ]
+    }
+   ],
+   "cut": "slide",
+   "why": "Đoàn bò chở muối đi: máy lia theo hướng bò đi."
   },
   {
    "label": "病",
@@ -157,7 +260,17 @@
      "text": "やがて、信玄は、病に倒れます。",
      "say": "やがて、しんげんは、病に倒れます。"
     }
-   ]
+   ],
+   "photo": {
+    "pick": "3-9",
+    "move": "push-in",
+    "focus": [
+     0.1,
+     0.25
+    ]
+   },
+   "cut": "fade",
+   "why": "Shingen ngã bệnh: bức chân dung trầm tĩnh, vào cảnh chậm."
   },
   {
    "label": "遺言",
@@ -168,7 +281,27 @@
      "text": "死の床で、信玄は息子の勝頼に言い残しました。「わしが死んだら、謙信を頼れ。あの男は、頼めば決して見捨てない」",
      "say": "死の床で、しんげんは息子のかつよりに言い残しました。「わしが死んだら、けんしんを頼れ。あの男は、頼めば決して見捨てない」"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "8-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.2
+     ]
+    },
+    {
+     "pick": "2-19",
+     "move": "close-up",
+     "focus": [
+      0.25,
+      0.15
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Shingen dặn con trai Katsuyori, rồi hình Kenshin hiện lên đúng lúc nói “hãy dựa vào Kenshin”."
   },
   {
    "label": "涙",
@@ -183,7 +316,35 @@
      "text": "城下の歌や踊りを、三日の間、止めさせました。",
      "say": "じょうかの歌や踊りを、三日の間、止めさせました。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "21-7",
+     "move": "push-in",
+     "focus": [
+      0.55,
+      0.3
+     ]
+    },
+    {
+     "pick": "21-7",
+     "move": "close-up",
+     "focus": [
+      0.53,
+      0.29
+     ]
+    },
+    {
+     "pick": "51-1",
+     "move": "push-in",
+     "focus": [
+      0.45,
+      0.15
+     ]
+    }
+   ],
+   "cut": "dip",
+   "why": "Tin Shingen chết: màn tối, Kenshin ngồi lặng rồi cận mặt; câu dừng múa hát là cảnh gia thần cúi đầu khóc."
   },
   {
    "label": "攻めず",
@@ -194,7 +355,27 @@
      "text": "今こそ甲斐を攻めよという声にも、謙信は、首を振りました。",
      "say": "今こそかいを攻めよという声にも、けんしんは、首を振りました。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "23-11",
+     "move": "punch-in",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "pick": "47-1",
+     "move": "push-in",
+     "focus": [
+      0.45,
+      0.3
+     ]
+    }
+   ],
+   "cut": "hard",
+   "why": "Lời giục đánh Kai là trận chiến (cắt gọn), rồi Kenshin bình thản dưới trăng lắc đầu."
   },
   {
    "label": "今の松本",
@@ -209,7 +390,35 @@
      "text": "その名は「あめ市」。始まりは、「塩市」でした。",
      "say": "その名は「あめいち」。始まりは、「しおいち」でした。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "32-15",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "32-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    },
+    {
+     "pick": "32-2",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.35
+     ]
+    }
+   ],
+   "cut": "page",
+   "why": "Nhảy về hôm nay ở Matsumoto: đá buộc bò, chợ đầu năm, rồi tấm cờ “あめ市”."
   }
  ]
 }
