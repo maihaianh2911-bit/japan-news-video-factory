@@ -8,7 +8,7 @@ import re
 import subprocess
 
 import budoux
-from PIL import Image, ImageChops, ImageColor, ImageDraw, ImageFilter, ImageFont, ImageOps
+from PIL import Image, ImageChops, ImageColor, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
 
 from .clips import WARN as CLIP_WARN, close_all as close_clips
 from . import faces
@@ -49,6 +49,7 @@ class Style:
     layout: str = "news"           # "news": picture in the upper part; "story": a large picture with the text on it
     series: bool = False           # "jiken": the kicker is the series title, printed above the masthead (the case)
     square: bool = False           # "square": the "band" frame with the picture in a 1:1 square and a long title on top
+    retro: bool = False            # "showa": the "nazo" frame with plain pictures, gothic captions, a picture chapter card
 
 
 STYLES = {
@@ -160,6 +161,12 @@ STYLES["nazo"] = Style(family="Serif", background="#07090b", text="#ffffff", mut
                        tag="#ffa035", tag_text="#111111", photo_bed="#07090b", photo_tag="#07090b", value="#f3c66b",
                        card="#07090b", card_ink="#ffffff", card_muted="#cfc6b2", rule="#3a3328", caption_box="",
                        caption_text="#ffffff", layout="nazo")
+# "showa": the goods channel's new form (owner, 3/12/2026, of the channel 不思議な探究者: "Kênh 9 đổi sang dạng này"):
+# Showa photographs filling the frame as they are (black and white stays black and white, a soft vignette only), the
+# hook stacked in big rows of yellow and red with the count 「3選」 in white, a chapter card for each item laid on its
+# own darkened picture (「1つ目」 in white, the item's name in big yellow) with a deep hit on the sound, white gothic
+# captions with a heavy black outline in the middle, the story's keywords in yellow. The "nazo" frame underneath.
+STYLES["showa"] = replace(STYLES["nazo"], family="Sans", value="#ffe14d", accent="#ffe14d", tag="#ffe14d", retro=True)
 style = STYLES["news"]
 KEYWORDS = ()   # "nazo": the words printed in colour in the captions and the hook (the story's "keywords")
 
@@ -395,13 +402,14 @@ def balanced(parts, fits, size):
 def caption_chunks(line):
     """Split a spoken line into captions of one or two lines, broken only between Japanese phrases."""
     face = face_of(style.family, CAPTION_SIZE, True)   # not the display face: the split stays the same with it
+    width = SHOWA_CHUNK if style.retro else CAPTION_WIDTH   # "showa": shorter captions, printed larger
     line = re.sub(r"([0-9０-９])パーセント", r"\g<1>％", line)
-    pieces = [piece for part in phrases(line) for piece in split_wide(part, CAPTION_WIDTH, face)]
+    pieces = [piece for part in phrases(line) for piece in split_wide(part, width, face)]
     if not pieces:
         return []
 
     def one_line(group):
-        return face.getlength("".join(group)) <= CAPTION_WIDTH
+        return face.getlength("".join(group)) <= width
 
     def lines(group):
         return ["".join(line).strip() for line in balanced(group, one_line, face.getlength)]
@@ -477,7 +485,10 @@ KAMI_RANK_Y, KAMI_NAME_Y, KAMI_CAPTION_Y, KAMI_CAPTION = 110, 1330, 1430, 66
 KAMI_YELLOW, KAMI_ORANGE, KAMI_INK = "#ffe100", "#ff7a00", "#2b1200"
 # "nazo": the middle of the captions, their size, the colours of the keywords, the figure, the hook's keywords
 NAZO_CAPTION_Y, NAZO_CAPTION = 1290, 60
-NAZO_ORANGE, NAZO_GOLD, NAZO_RED = "#ffa035", "#f3c66b", "#e3262c"   # the hook runs from the foot of the picture onto the black under it: it covers less of the face
+NAZO_ORANGE, NAZO_GOLD, NAZO_RED = "#ffa035", "#f3c66b", "#e3262c"
+# "showa": the yellow and red of the hook and the chapter card, the size of the captions
+SHOWA_YELLOW, SHOWA_RED, SHOWA_CAPTION = "#ffe14d", "#ff3b30", 74
+SHOWA_CHUNK = 690   # the width a caption row may take at CAPTION_SIZE: about 13 characters, 980 px once printed   # the hook runs from the foot of the picture onto the black under it: it covers less of the face
 BOXES = {"story": (STORY_TOP, STORY_HEIGHT), "ink": (INK_TOP, INK_HEIGHT), "full": (0, H),
          "band": (BAND_TOP, BAND_HEIGHT), "album": (ALBUM_TOP, ALBUM_HEIGHT), "magazine": (0, MAG_HEIGHT),
          "slide": (0, SLIDE_HEIGHT), "jidai": (JIDAI_TOP, JIDAI_HEIGHT),
@@ -1174,7 +1185,26 @@ def nazo_tables():
     return tables
 
 
+@lru_cache(maxsize=1)
+def showa_vignette():
+    """The soft dark corners of the "showa" frame: the old photograph stays as it is, only its edges go quiet."""
+    small = Image.new("L", (108, 192), 0)
+    pixels = small.load()
+    for y in range(192):
+        for x in range(108):
+            r = math.hypot((x - 54) / 54, (y - 92) / 100)
+            pixels[x, y] = round(clamp(150 * clamp((r - 0.7) / 0.55, 0.0, 1.0) ** 1.5, 0, 170))
+    alpha = small.resize((W, H), Image.Resampling.BICUBIC).filter(ImageFilter.GaussianBlur(20))
+    shade = Image.new("RGBA", (W, H), (0, 0, 0, 255))
+    shade.putalpha(alpha)
+    return shade
+
+
 def nazo_grade(picture):
+    if style.retro:   # "showa": no colour grade, a little more contrast and the soft corners
+        graded = ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.06).convert("RGBA")
+        graded.alpha_composite(showa_vignette())
+        return graded.convert("RGB")
     graded = picture.convert("RGB").point(nazo_tables())
     graded = graded.convert("RGBA")
     graded.alpha_composite(nazo_vignette())
@@ -1220,6 +1250,8 @@ def nazo_layout(beat, release, has_photo, demo):
             parts.append(piece("row", name, 1))
         return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), [part for part in parts if part]
     image = Image.new("RGB", (W, H), style.background)
+    if style.retro and beat.value:
+        return showa_card(beat, image)
     if beat.value:
         value, value_size = fit(beat.value, 960, 170, 1, smallest=80)
         value = value.replace("\n", "")   # one row (pillow draws no anchor on several rows)
@@ -1234,6 +1266,36 @@ def nazo_layout(beat, release, has_photo, demo):
         parts.append(piece("row", lambda d: d.text((W // 2, 950), value, font=face_of("Serif", value_size, True),
                                                    fill=NAZO_GOLD, anchor="mt", stroke_width=5,
                                                    stroke_fill="#050505"), order))
+    return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), [part for part in parts if part]
+
+
+@lru_cache(maxsize=1)
+def showa_card_shade():
+    """The dark veil over the picture of a "showa" chapter card: the picture is still seen, the words stand clear."""
+    shade = Image.new("RGBA", (W, H), (0, 0, 0, 150))
+    return shade
+
+
+def showa_card(beat, image):
+    """"showa": a chapter card on the scene's own picture, darkened: 「1つ目」 in white over a short red rule, the
+    item's name under it in big yellow gothic with a heavy black outline. Each comes in with the hit of the sound."""
+    number = beat.value.strip()
+    chapter = f"{number}つ目" if number.isdigit() else number
+    parts = [("fixed", showa_card_shade(), (0, 0), 0)]
+
+    def head(d):
+        d.text((W // 2, 640), chapter, font=face_of("Sans", 150, True), fill="#ffffff", anchor="mt",
+               stroke_width=10, stroke_fill="#000000")
+        d.rectangle((W // 2 - 90, 830, W // 2 + 90, 842), fill=SHOWA_RED)
+
+    def name(d):
+        words, size = fit(beat.headline, 980, 140, 2, smallest=84)
+        for row_index, row in enumerate(words.splitlines()):
+            d.text((W // 2, 890 + row_index * (size + 24)), row, font=face_of("Sans", size, True),
+                   fill=SHOWA_YELLOW, anchor="mt", stroke_width=12, stroke_fill="#000000")
+    parts.append(piece("row", head, 0))
+    if beat.headline:
+        parts.append(piece("row", name, 1))
     return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), [part for part in parts if part]
 
 
@@ -2390,6 +2452,8 @@ def draw_plain_caption(image, caption, age=1.0):
     rows = caption.splitlines()
     if style.layout == "kami":
         face, step, stroke, mark = face_of("Serif", KAMI_CAPTION, True), KAMI_CAPTION + 20, 7, "#ffffff"
+    elif style.retro:   # "showa": white gothic, a heavy black outline, the keywords in yellow
+        face, step, stroke, mark = face_of("Sans", SHOWA_CAPTION, True), SHOWA_CAPTION + 22, 9, SHOWA_YELLOW
     else:
         face, step, stroke, mark = face_of("Serif", NAZO_CAPTION, True), NAZO_CAPTION + 22, 5, NAZO_ORANGE
     height = step * len(rows) + 20
@@ -2592,6 +2656,8 @@ def draw_nazo_quote(image, line, age, hook):
     the first frame). Any other quote line draws nothing: it is the line of a chapter card, whose own text says it."""
     if not hook:
         return
+    if style.retro:
+        return draw_showa_hook(image, line)
     words, size = fit(line, 1000, 112, 4, smallest=64)
     rows = words.splitlines()
     step = size + 26
@@ -2604,6 +2670,54 @@ def draw_nazo_quote(image, line, age, hook):
     soft = ImageChops.offset(layer.getchannel("A"), 0, 6).filter(ImageFilter.GaussianBlur(9))
     shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     shadow.putalpha(soft.point(lambda level: round(level * 0.6)))
+    image.paste(shadow, (0, 0), shadow)
+    image.paste(layer, (0, 0), layer)
+
+
+def showa_rows(words, width=1000, largest=132):
+    """The title broken between phrases into 1-3 rows of even length, at the largest size that fits."""
+    parts = phrases(words) or [words]
+    face = face_of("Sans", 100, True)
+    best = ([words], 40)
+    for count in range(1, min(3, len(parts)) + 1):
+        # the cut points that make the widest row the narrowest
+        candidates = [[]]
+        for _ in range(count - 1):
+            candidates = [cut + [point] for cut in candidates for point in range((cut[-1] if cut else 0) + 1, len(parts))]
+        for cuts in candidates:
+            edges = [0, *cuts, len(parts)]
+            rows = ["".join(parts[a:b]) for a, b in zip(edges, edges[1:])]
+            size = min(largest, int(width * 100 / max(face.getlength(row) for row in rows)))
+            if size > best[1] + 6 or (size > best[1] and len(rows) <= len(best[0])):
+                best = (rows, size)
+    return best
+
+
+def draw_showa_hook(image, line):
+    """"showa": the title of the video stacked in big gothic rows, yellow and red in turn, with a heavy black
+    outline, the count (「3選」) last, larger and white; all there from the first frame, a little above the middle."""
+    words = line.strip().rstrip("。").strip()
+    found = re.search(r"([0-9０-９]+選)$", words)
+    count = found.group(1) if found else ""
+    head = words[:found.start()].rstrip("、") if found else words
+    head = head.replace("、", "")   # the title is read as one phrase on screen, as the model prints it
+    rows = []
+    if head:
+        wrapped, size = showa_rows(head)
+        rows += [(row, size, SHOWA_YELLOW if index % 2 == 0 else SHOWA_RED) for index, row in enumerate(wrapped)]
+    if count:
+        rows.append((count, 230, "#ffffff"))
+    heights = [size + 30 for _, size, _ in rows]
+    y = round(H * 0.43 - sum(heights) / 2)
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    for (row, size, colour), height in zip(rows, heights):
+        draw.text((W // 2, y), row, font=face_of("Sans", size, True), fill=colour, anchor="mt",
+                  stroke_width=max(10, size // 11), stroke_fill="#000000")
+        y += height
+    soft = ImageChops.offset(layer.getchannel("A"), 0, 8).filter(ImageFilter.GaussianBlur(12))
+    shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    shadow.putalpha(soft.point(lambda level: round(level * 0.7)))
     image.paste(shadow, (0, 0), shadow)
     image.paste(layer, (0, 0), layer)
 
@@ -2827,11 +2941,31 @@ def codec_args(duration, mixed=False):
             "-movflags", "+faststart", "-shortest"]
 
 
-def music_args(music, duration):
-    """Inputs and audio graph that lay the music (looped if short, faded in and out) under the voice (input 1)."""
+HIT = ("aevalsrc=exprs='0.9*sin(2*PI*(46*t+6*(1-exp(-t/0.08))))*exp(-7*t)+0.25*(2*random(0)-1)*exp(-45*t)'"
+       ":s=44100:d=0.7")   # "showa": the deep hit of a chapter card, a falling low tone and a short burst of noise
+
+
+def hit_graph(hits):
+    """The hits mixed into the voice (input 1) at the given moments: the graph's first part, ending in [voice]."""
+    if not hits:
+        return "[1:a]aformat=sample_rates=44100:channel_layouts=mono[voice];"
+    copies = "".join(f"[h{index}]" for index in range(len(hits)))
+    graph = f"{HIT},aformat=sample_rates=44100:channel_layouts=mono,asplit={len(hits)}{copies};" if len(hits) > 1 \
+        else f"{HIT},aformat=sample_rates=44100:channel_layouts=mono[h0];"
+    for index, moment in enumerate(hits):
+        graph += f"[h{index}]adelay={round(max(0.0, moment) * 1000)}:all=1[d{index}];"
+    delayed = "".join(f"[d{index}]" for index in range(len(hits)))
+    graph += (f"[1:a]aformat=sample_rates=44100:channel_layouts=mono[spoken];"
+              f"[spoken]{delayed}amix=inputs={len(hits) + 1}:duration=first:normalize=0[voice];")
+    return graph
+
+
+def music_args(music, duration, hits=()):
+    """Inputs and audio graph that lay the music (looped if short, faded in and out) under the voice (input 1).
+    `hits`: the moments of the "showa" chapter cards, where a deep hit is mixed into the voice."""
     level = MUSIC_LUFS + 20 * math.log10(max(0.2, music.volume)) - 20 * math.log10(max(1.0, VOICE))
     fade_out = max(0.0, duration - 3.0)
-    graph = (f"[1:a]aformat=sample_rates=44100:channel_layouts=mono[voice];"
+    graph = (hit_graph(hits) +
              f"[2:a]aformat=channel_layouts=mono,loudnorm=I={level:.1f}:TP=-9:LRA=11,aresample=44100,"
              f"afade=t=in:st=0:d=2,afade=t=out:st={fade_out:.2f}:d=3,atrim=0:{duration:.2f}[music];"
              f"[voice][music]amix=inputs=2:duration=first:normalize=0,{loudness()},aresample=44100[mix]")
@@ -2856,7 +2990,8 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
 
     duration = intervals[-1][1]
     music = getattr(release, "music", None)
-    inputs, mapping = music_args(music, duration) if music else ([], [])
+    hits = [scene.start for scene, beat in zip(scenes, beats) if style.retro and beat.value]
+    inputs, mapping = music_args(music, duration, hits) if music else ([], [])
     cmd = [
         "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
         "-f", "rawvideo", "-pixel_format", "rgb24", "-video_size", f"{W}x{H}", "-framerate", str(FPS), "-i", "-",
