@@ -7,6 +7,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | Chủ đề | Số ảnh |
 |---|---|
 | [aiko](aiko/README.md) | 12 |
+| [ainu](ainu/README.md) | 8 |
 | [akechi-mitsuhide](akechi-mitsuhide/README.md) | 14 |
 | [akihabara-2008](akihabara-2008/README.md) | 14 |
 | [akihito](akihito/README.md) | 2 |
@@ -25,6 +26,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [bangkok](bangkok/README.md) | 3 |
 | [bhumibol](bhumibol/README.md) | 1 |
 | [boj](boj/README.md) | 2 |
+| [bubble](bubble/README.md) | 10 |
 | [buddhist](buddhist/README.md) | 2 |
 | [butsudan](butsudan/README.md) | 1 |
 | [chikuho-tanko](chikuho-tanko/README.md) | 1 |
@@ -166,11 +168,13 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [panasonic](panasonic/README.md) | 5 |
 | [postwar-1945](postwar-1945/README.md) | 6 |
 | [prison](prison/README.md) | 1 |
+| [ryukyu](ryukyu/README.md) | 8 |
 | [saijo-hideki](saijo-hideki/README.md) | 11 |
 | [saito-tatsuoki](saito-tatsuoki/README.md) | 3 |
 | [sakamoto-kyu](sakamoto-kyu/README.md) | 8 |
 | [sanada-masayuki](sanada-masayuki/README.md) | 4 |
 | [sanada-yukimura](sanada-yukimura/README.md) | 15 |
+| [sanka](sanka/README.md) | 6 |
 | [sasaki-nozomi](sasaki-nozomi/README.md) | 9 |
 | [sasaki-watabe](sasaki-watabe/README.md) | 2 |
 | [sayako](sayako/README.md) | 4 |
@@ -181,6 +185,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [shinkansen](shinkansen/README.md) | 9 |
 | [shio](shio/README.md) | 4 |
 | [showa-ice](showa-ice/README.md) | 14 |
+| [showa-kurashi](showa-kurashi/README.md) | 13 |
 | [showa-macarthur-1945](showa-macarthur-1945/README.md) | 3 |
 | [showa-okashi](showa-okashi/README.md) | 14 |
 | [showa-tenno](showa-tenno/README.md) | 13 |
