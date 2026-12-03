@@ -213,7 +213,7 @@ Kênh mới từ 30/11/2026 (khung `nazo`, `CLAUDE.md` block 10). Mỗi video th
 | 01/12/2026 | 見てはいけない日本の秘密3選 | (1) kiếm Kusanagi: đến Thiên hoàng cũng không được nhìn, bị trộm năm 668, quẻ bói "lời nguyền của kiếm"; (2) cột thiêng 心御柱 dưới sàn đền Ise: lễ nửa đêm, không chống đỡ gì, túp lều trên đất cũ; (3) đảo Kudaka: không mang đá ra khỏi đảo, lễ Izaiho 12 năm một lần dừng từ 1978, 2026 lại là năm Ngọ | #132 | `2026-12-01-nazo-miteha` |
 | 02/12/2026 | 触れてはいけない日本の秘密3選 | (1) gò mộ Masakado ở Ōtemachi: công ty kê bàn không quay lưng về gò mộ, sau động đất 1923 Bộ Tài chính phá gò thì bộ trưởng và quan chức lần lượt chết; (2) đảo Ōkunoshima: bị xoá khỏi bản đồ thời chiến, làm khí độc từ 1929, nay có hàng trăm con thỏ; (3) núi Miwa: chính ngọn núi là thần, chỉ người đeo băng trắng được leo, cấm chụp ảnh và ăn uống, đền Ōmiwa không có chính điện | #135 | `2026-12-02-nazo-fureteha` |
 
-## Vụ án chấn động (3 video)
+## Vụ án chấn động (4 video)
 
 Kênh mới từ 30/11/2026 (khung `jiken`, `CLAUDE.md` block 11). Hai kịch bản mẫu đã duyệt, chưa dựng trọn video: 秋葉原通り魔事件,
 京アニ放火殺人事件 (bản thử 12,7 giây: `2026-11-30-thu-jiken-kyoani`, phiếu #117).
@@ -223,6 +223,7 @@ Kênh mới từ 30/11/2026 (khung `jiken`, `CLAUDE.md` block 11). Hai kịch b�
 | 1/12/2026 | 秋葉原通り魔事件 「時間です」の23分後 | Katō Tomohiro lao xe tải vào phố đi bộ Akihabara rồi đâm người, 7 chết, 10 bị thương, chỉ để trả đũa những kẻ mạo danh hắn trên mạng | #127 | `2026-12-01-akihabara-torima` |
 | 2/12/2026 | 座間9人殺害事件 「死にたい」若者を狙った男 | Shiraishi Takahiro dụ những người trẻ viết 'muốn chết' trên Twitter về phòng, giết 9 người trong 2 tháng chỉ vì tiền và dục vọng | #139 | `2026-12-02-zama-shiraishi` |
 | 3/12/2026 | 医学部9浪 母親殺害事件 「モンスターを倒した」 | Kiryū Nozomi bị mẹ ép thi y khoa suốt 9 năm, bị đánh, bị tịch thu điện thoại, bị bắt từ chối việc y tá; đêm ấy cô giết mẹ rồi viết lên mạng 'đã hạ được con quái vật' (luật mới 3/12: kể đời hung thủ như con đường dẫn tới vụ án) | #151 | `2026-12-03-shiga-9ronin` |
+| 3/12/2026 | 世田谷一家殺害事件　男はアイスを食べていた | Năm 2000 ở Setagaya, gã đàn ông giết cả nhà 4 người rồi ở lại ăn kem trong tủ lạnh; để lại nhiều dấu vết mà 25 năm vẫn chưa biết tên (video đầu tiên vẽ 2D bằng Remotion, vụ chưa bắt được hung thủ) | #154 | `2026-12-03-setagaya-ikka` |
 
 ## Kênh 14: tâm lý học (trước 2/12/2026: truyện kinh dị) (3 video)
 
