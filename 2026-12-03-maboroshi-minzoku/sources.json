@@ -1,0 +1,516 @@
+{
+  "demo": false,
+  "duration_seconds": 63.2,
+  "release": {
+    "url": "",
+    "published": "2026-12-03",
+    "publisher": "",
+    "title": "日本に実在した、幻の民族3選"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%22The_Ainu_Family.%22_(Taken_during_the_1904_World%27s_Fair)_(cropped).jpg",
+      "title": "\"The Ainu Family.\" (Taken during the 1904 World's Fair) (cropped).jpg",
+      "creator": "Gerhard Sisters",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tent_of_Sanka_people_01.jpg",
+      "title": "Tent of Sanka people 01.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Sanka_people_02.jpg",
+      "title": "Sanka people 02.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Winnows_of_Sanka_people_01.jpg",
+      "title": "Winnows of Sanka people 01.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://search.showakan.go.jp/search/photo/detail.php?id=90081874",
+      "title": "鎌で稲を刈る農家の人びと | 昭和館デジタルアーカイブ",
+      "creator": "search.showakan.go.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Sanka_children_01.jpg",
+      "title": "Sanka children 01.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://tsune-atelier.seesaa.net/article/2022-12-31.html",
+      "title": "丸ごとウソだった三角寛の「サンカ」研究。: 落合学（落合道人）",
+      "creator": "tsune-atelier.seesaa.net",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.town.moroyama.saitama.jp/soshikikarasagasu/rekishiminzokushiryokan/1226/1248/2982.html",
+      "title": "ミニ展示『毛呂山町葛貫の桜箕』(歴史民俗資料館)／毛呂山町",
+      "creator": "town.moroyama.saitama.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Sanka_child_01.jpg",
+      "title": "Sanka child 01.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Chishima_Ainu_1899_(No.1046)_recolor.jpg",
+      "title": "Chishima Ainu 1899 (No.1046) recolor.jpg",
+      "creator": "鳥居龍蔵（1870-1953）",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:NDL-DC_1306945-Utagawa_Toyokuni_IV-%E8%A8%93%E7%B8%AB-%E6%98%8E%E6%B2%BB4-crd_(cropped).jpg",
+      "title": "NDL-DC 1306945-Utagawa Toyokuni IV-訓縫-明治4-crd (cropped).jpg",
+      "creator": "Utagawa Kunisada II",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:AinuBearSacrificeCirca1870_(cropped).jpg",
+      "title": "AinuBearSacrificeCirca1870 (cropped).jpg",
+      "creator": "After Hirasawa Byōzan 平沢屏山 (1822–1876)[2]",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Ainusch%C3%B6nheit_(Sammlung_B%C3%A4lz).jpg",
+      "title": "Ainuschönheit (Sammlung Bälz).jpg - Wikimedia Commons",
+      "creator": "commons.wikimedia.org",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:AinuGroup.JPG",
+      "title": "AinuGroup.JPG",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://ainu-upopoy.go.jp/",
+      "title": "ウポポイ（民族共生象徴空間） NATIONAL AINU MUSEUM and PARK ...",
+      "creator": "ainu-upopoy.go.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://shiraoi.net/manabi/spot/spot01/",
+      "title": "ウポポイ（民族共生象徴空間）国立アイヌ民族博物館／国立民族 ...",
+      "creator": "shiraoi.net",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Naha_Shuri_Castle51s3s4200.jpg",
+      "title": "Naha Shuri Castle51s3s4200.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:King_Sho_Shin.jpg",
+      "title": "King Sho Shin.jpg",
+      "creator": "Shō Genko, 1748-1841",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Naha_Okinawa_Japan_Shuri-Castle-01.jpg",
+      "title": "Naha Okinawa Japan Shuri-Castle-01.jpg",
+      "creator": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shinkosen.jpg",
+      "title": "Shinkosen.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.okinawastory.jp/feature/shurijo_R5/rekishi",
+      "title": "首里城復興の現状】首里城の歴史 | 首里城復興の現状 | 沖縄観光 ...",
+      "creator": "okinawastory.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://amakuma.ryukyu/ryukyu-disposition/",
+      "title": "琉球処分りゅうきゅうしょぶん - あまくま琉球 amakuma ryukyu",
+      "creator": "amakuma.ryukyu",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://note.com/natsumiamano/n/n279943534709",
+      "title": "沖縄の86歳おじいがやっている民俗資料博物館へ｜天野夏海",
+      "creator": "note.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.asahi.com/special/okinawa/oldphoto2/special-article/",
+      "title": "特集】「琉球王国」から「沖縄県」へ 「裸足の女性」たちが支え ...",
+      "creator": "asahi.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "Satie - Gnossienne 1.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:Satie_-_Gnossienne_1.ogg",
+    "creator": "Composer: Erik Satie Performer: La Pianista",
+    "license": "Public domain"
+  },
+  "scenes": [
+    {
+      "label": "幻の民族",
+      "headline": "幻の民族3選",
+      "lines": [
+        "日本に実在した、幻の民族3選。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "にほんにじつざいした、まぼろしのみんぞく、さんせん。"
+      ],
+      "cut": "",
+      "why": "Mở đầu: ảnh gia đình người Ainu năm 1904, mặt rõ ở nửa trên, tiêu đề vàng-đỏ.",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:%22The_Ainu_Family.%22_(Taken_during_the_1904_World%27s_Fair)_(cropped).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:%22The_Ainu_Family.%22_(Taken_during_the_1904_World%27s_Fair)_(cropped).jpg"
+      ]
+    },
+    {
+      "label": "1",
+      "headline": "家を持たない人々",
+      "lines": [
+        "1つ目。"
+      ],
+      "visual": "photo",
+      "value": "1",
+      "evidence": "",
+      "say": [
+        "ひとつめ。"
+      ],
+      "cut": "hard",
+      "why": "Thẻ mục 1 trên ảnh lều của người Sanka bên bờ nước, tiếng đùng.",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Tent_of_Sanka_people_01.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Tent_of_Sanka_people_01.jpg"
+      ]
+    },
+    {
+      "label": "1つ目",
+      "headline": "山と川原の暮らし",
+      "lines": [
+        "昭和の中ごろまで、山や川原には、家を持たずに移り住む人々がいました。",
+        "川べりにテントを張り、竹で箕を作って、村で米に換えました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しょうわのなかごろまで、やまやかわらには、いえをもたずにうつりすむひとびとがいました。",
+        "かわべりにテントをはり、たけでみをつくって、むらでこめにかえました。"
+      ],
+      "cut": "fade",
+      "why": "Người Sanka ở lán, những chiếc箕 họ đan, rồi nông dân gặt lúa — nơi họ đổi箕 lấy gạo.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Sanka_people_02.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Sanka_people_02.jpg",
+        "https://commons.wikimedia.org/wiki/File:Winnows_of_Sanka_people_01.jpg",
+        "https://search.showakan.go.jp/search/photo/detail.php?id=90081874"
+      ]
+    },
+    {
+      "label": "1つ目",
+      "headline": "記録のない人々",
+      "lines": [
+        "戸籍を持たない人も多く、その暮らしは、ほとんど記録にありません。",
+        "作家の三角寛は、彼らを、独自の言葉と掟を持つ秘密の集団として描きました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "戸籍を持たない人も多く、その暮らしは、ほとんど記録にありません。",
+        "さっかのみすみかんは、かれらを、どくじのことばとおきてをもつひみつのしゅうだんとしてえがきました。"
+      ],
+      "cut": "fade",
+      "why": "Người phụ nữ và trẻ em Sanka, rồi nhà văn Mikado Kan.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Sanka_children_01.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Sanka_children_01.jpg",
+        "https://tsune-atelier.seesaa.net/article/2022-12-31.html"
+      ]
+    },
+    {
+      "label": "1つ目",
+      "headline": "消えた人々",
+      "lines": [
+        "農家が箕を使わなくなると、その姿も消えました。",
+        "その人々の呼び名は、サンカです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "のうかがみをつかわなくなると、そのすがたもきえました。",
+        "その人々の呼び名は、サンカです。"
+      ],
+      "cut": "fade",
+      "why": "Chiếc箕 cũ trong bảo tàng, rồi đứa trẻ Sanka khi tên họ được nói ra.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.town.moroyama.saitama.jp/soshikikarasagasu/rekishiminzokushiryokan/1226/1248/2982.html",
+      "image_urls": [
+        "https://www.town.moroyama.saitama.jp/soshikikarasagasu/rekishiminzokushiryokan/1226/1248/2982.html",
+        "https://commons.wikimedia.org/wiki/File:Sanka_child_01.jpg"
+      ]
+    },
+    {
+      "label": "2",
+      "headline": "北の人々",
+      "lines": [
+        "2つ目。"
+      ],
+      "visual": "photo",
+      "value": "2",
+      "evidence": "",
+      "say": [
+        "ふたつめ。"
+      ],
+      "cut": "hard",
+      "why": "Thẻ mục 2 trên ảnh thanh niên Ainu ở Chishima năm 1899, tối đi, tiếng đùng.",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Chishima_Ainu_1899_(No.1046)_recolor.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Chishima_Ainu_1899_(No.1046)_recolor.jpg"
+      ]
+    },
+    {
+      "label": "2つ目",
+      "headline": "熊を送る祭り",
+      "lines": [
+        "北海道には、熊の魂を神の国へ送る祭りを、守ってきた人々がいます。",
+        "女性は大人になると、口のまわりに入れ墨を入れました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "北海道には、熊の魂を神の国へ送る祭りを、守ってきた人々がいます。",
+        "じょせいはおとなになると、くちのまわりにいれずみをいれました。"
+      ],
+      "cut": "fade",
+      "why": "Tranh lễ tiễn hồn gấu, rồi người phụ nữ Ainu có hình xăm quanh miệng.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:NDL-DC_1306945-Utagawa_Toyokuni_IV-%E8%A8%93%E7%B8%AB-%E6%98%8E%E6%B2%BB4-crd_(cropped).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:NDL-DC_1306945-Utagawa_Toyokuni_IV-%E8%A8%93%E7%B8%AB-%E6%98%8E%E6%B2%BB4-crd_(cropped).jpg",
+        "https://commons.wikimedia.org/wiki/File:AinuBearSacrificeCirca1870_(cropped).jpg",
+        "https://commons.wikimedia.org/wiki/File:Ainusch%C3%B6nheit_(Sammlung_B%C3%A4lz).jpg"
+      ]
+    },
+    {
+      "label": "2つ目",
+      "headline": "禁じられた文化",
+      "lines": [
+        "ところが明治政府は、この入れ墨を禁じ、言葉も日本語に変えさせました。",
+        "2019年、日本は法律で初めて、彼らを先住民族と認めました。",
+        "その人々こそ、アイヌ民族です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ところがめいじせいふは、このいれずみをきんじ、ことばもにほんごにかえさせました。",
+        "にせんじゅうきゅうねん、にほんはほうりつではじめて、かれらをせんじゅうみんぞくとみとめました。",
+        "その人々こそ、アイヌ民族です。"
+      ],
+      "cut": "fade",
+      "why": "Nhóm người Ainu năm 1904, rồi điệu múa Ainu hôm nay ở Upopoy.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:AinuGroup.JPG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:AinuGroup.JPG",
+        "https://ainu-upopoy.go.jp/",
+        "https://shiraoi.net/manabi/spot/spot01/"
+      ]
+    },
+    {
+      "label": "3",
+      "headline": "南の王国",
+      "lines": [
+        "3つ目。"
+      ],
+      "visual": "photo",
+      "value": "3",
+      "evidence": "",
+      "say": [
+        "みっつめ。"
+      ],
+      "cut": "hard",
+      "why": "Thẻ mục 3 trên ảnh thành Shuri.",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Naha_Shuri_Castle51s3s4200.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Naha_Shuri_Castle51s3s4200.jpg"
+      ]
+    },
+    {
+      "label": "3つ目",
+      "headline": "450年の王国",
+      "lines": [
+        "沖縄には、450年続いた王国がありました。",
+        "首里城を都に、中国との貿易で栄えた国です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "沖縄には、450年続いた王国がありました。",
+        "しゅりじょうをみやこに、ちゅうごくとのぼうえきでさかえたくにです。"
+      ],
+      "cut": "fade",
+      "why": "Vua Shō Shin, thành Shuri, rồi tàu tiến cống sang nhà Minh.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:King_Sho_Shin.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:King_Sho_Shin.jpg",
+        "https://commons.wikimedia.org/wiki/File:Naha_Okinawa_Japan_Shuri-Castle-01.jpg",
+        "https://commons.wikimedia.org/wiki/File:Shinkosen.jpg"
+      ]
+    },
+    {
+      "label": "3つ目",
+      "headline": "方言札",
+      "lines": [
+        "しかし1879年、王国は沖縄県になりました。",
+        "学校では、方言を話した子どもが、首から方言札を下げさせられます。",
+        "その王国の名前は、琉球です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しかしせんはっぴゃくななじゅうきゅうねん、おうこくはおきなわけんになりました。",
+        "がっこうでは、ほうげんをはなしたこどもが、くびからほうげんふだをさげさせられます。",
+        "その王国の名前は、琉球です。"
+      ],
+      "cut": "fade",
+      "why": "Thành Shuri xưa, lính Minh Trị ở cổng thành năm 1879, tấm方言札, rồi phụ nữ Lưu Cầu xưa.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.okinawastory.jp/feature/shurijo_R5/rekishi",
+      "image_urls": [
+        "https://www.okinawastory.jp/feature/shurijo_R5/rekishi",
+        "https://amakuma.ryukyu/ryukyu-disposition/",
+        "https://note.com/natsumiamano/n/n279943534709",
+        "https://www.asahi.com/special/okinawa/oldphoto2/special-article/"
+      ]
+    }
+  ]
+}
