@@ -27,7 +27,7 @@
     {"label": "改暦", "era": "明治5年11月", "headline": "突然の\n改暦",
      "lines": ["そして11月9日、政府は突然、暦を西洋のものに変えると発表します。"]},
     {"label": "元日", "era": "明治5年11月", "headline": "12月3日が\n元日に",
-     "lines": ["12月3日を、明治6年の1月1日にする、というのです。"]},
+     "lines": ["12月3日を、明治6年の1月1日にするというのです。"]},
     {"label": "大騒ぎ", "era": "明治5年の暮れ", "headline": "年の瀬まで\nわずか3週間",
      "lines": ["年の瀬まで、わずか3週間。年末の支払いも正月の支度も間に合わず、町は大騒ぎになります。"]},
     {"label": "給料", "era": "明治5年", "headline": "役人の給料\n2か月分",
@@ -35,7 +35,7 @@
     {"label": "2日", "era": "明治5年12月", "headline": "12月は\nたった2日",
      "lines": [{"text": "明治5年の12月は、1日と2日の、たった2日で終わりました。", "say": "めいじごねんのじゅうにがつは、ついたちとふつかの、たったふつかでおわりました。"}]},
     {"label": "いま", "era": "現在", "headline": "2日しかない\n12月から",
-     "lines": ["いま私たちがめくっているカレンダーは、この、2日しかない12月から始まっています。"]}
+     "lines": ["いま私たちがめくっているカレンダーは、この2日しかない12月から始まっています。"]}
   ],
   "searches": [
     "music:Gymnopédie Satie piano",
@@ -83,6 +83,9 @@
     "Kusakabe Kimbei pilgrims => a hand-colored photograph of Japanese pilgrims in white robes",
     "web:巡礼 手彩色 古写真 明治 白装束 => a hand-colored photograph of Japanese pilgrims in white robes in the Meiji era",
     "web:富士講 浮世絵 白装束 登山 => a woodblock print of pilgrims in white robes climbing Mount Fuji",
-    "web:大山詣 浮世絵 白装束 => a colorful woodblock print of pilgrims in white clothes on a pilgrimage"
+    "web:大山詣 浮世絵 白装束 => a colorful woodblock print of pilgrims in white clothes on a pilgrimage",
+    "file:stories/media/2026-12-03-meiji5-koyomi/fuji-gyoja-a.jpg",
+    "file:stories/media/2026-12-03-meiji5-koyomi/fuji-gyoja-b.jpg",
+    "file:stories/media/2026-12-03-meiji5-koyomi/ryogoku-taika.jpg"
   ]
 }
