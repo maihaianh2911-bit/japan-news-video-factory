@@ -6829,5 +6829,56 @@
   "ranked": true,
   "candidates": 33,
   "left_out": 1
+ },
+ {
+  "k": 31,
+  "query": "file:stories/media/2026-12-02-sugi-baimei/hook-2011-mics.jpg",
+  "results": [
+   {
+    "title": "hook-2011-mics.jpg",
+    "page": "",
+    "width": 661,
+    "height": 927,
+    "license": "",
+    "license_url": "",
+    "artist": "BuzzFeed Japan",
+    "description": "composed from other pictures: stories/media/2026-12-02-sugi-baimei/hook-2011-mics.jpg",
+    "file": "31-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 32,
+  "query": "file:stories/media/2026-12-02-sugi-baimei/2024-knife.jpg",
+  "results": [
+   {
+    "title": "2024-knife.jpg",
+    "page": "",
+    "width": 554,
+    "height": 774,
+    "license": "",
+    "license_url": "",
+    "artist": "サンスポ",
+    "description": "composed from other pictures: stories/media/2026-12-02-sugi-baimei/2024-knife.jpg",
+    "file": "32-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 33,
+  "query": "file:stories/media/2026-12-02-sugi-baimei/1950s-yoroin.jpg",
+  "results": [
+   {
+    "title": "1950s-yoroin.jpg",
+    "page": "",
+    "width": 557,
+    "height": 720,
+    "license": "",
+    "license_url": "",
+    "artist": "聖ヨゼフの園",
+    "description": "composed from other pictures: stories/media/2026-12-02-sugi-baimei/1950s-yoroin.jpg",
+    "file": "33-1.jpg"
+   }
+  ]
  }
 ]
