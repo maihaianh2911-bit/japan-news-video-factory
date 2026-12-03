@@ -4369,5 +4369,73 @@
     "seconds": 265.8
    }
   ]
+ },
+ {
+  "k": 20,
+  "query": "file:stories/media/2026-12-03-shiga-9ronin/hook-kiryu-house.jpg",
+  "results": [
+   {
+    "title": "hook-kiryu-house.jpg",
+    "page": "",
+    "width": 1100,
+    "height": 1020,
+    "license": "",
+    "license_url": "",
+    "artist": "報道写真2枚を合成（本人の写真：hk01.com 掲載の報道映像、捜査中の自宅：47news.jp）",
+    "description": "composed from other pictures: stories/media/2026-12-03-shiga-9ronin/hook-kiryu-house.jpg",
+    "file": "20-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 21,
+  "query": "file:stories/media/2026-12-03-shiga-9ronin/kiryu-portrait.jpg",
+  "results": [
+   {
+    "title": "kiryu-portrait.jpg",
+    "page": "",
+    "width": 980,
+    "height": 1280,
+    "license": "",
+    "license_url": "",
+    "artist": "hk01.com 掲載の報道映像",
+    "description": "composed from other pictures: stories/media/2026-12-03-shiga-9ronin/kiryu-portrait.jpg",
+    "file": "21-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 22,
+  "query": "file:stories/media/2026-12-03-shiga-9ronin/kiryu-school.jpg",
+  "results": [
+   {
+    "title": "kiryu-school.jpg",
+    "page": "",
+    "width": 478,
+    "height": 522,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画（怖い事件「桐生のぞみ 9浪の末、母に復讐…」に映る本人の写真）",
+    "description": "composed from other pictures: stories/media/2026-12-03-shiga-9ronin/kiryu-school.jpg",
+    "file": "22-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 23,
+  "query": "file:stories/media/2026-12-03-shiga-9ronin/phone-hands.jpg",
+  "results": [
+   {
+    "title": "phone-hands.jpg",
+    "page": "",
+    "width": 870,
+    "height": 435,
+    "license": "",
+    "license_url": "",
+    "artist": "president.jp",
+    "description": "composed from other pictures: stories/media/2026-12-03-shiga-9ronin/phone-hands.jpg",
+    "file": "23-1.jpg"
+   }
+  ]
  }
 ]
