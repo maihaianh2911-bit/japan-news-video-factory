@@ -10195,5 +10195,56 @@
   "ranked": true,
   "candidates": 20,
   "left_out": 3
+ },
+ {
+  "k": 47,
+  "query": "file:stories/media/2026-12-03-meiji5-koyomi/fuji-gyoja-a.jpg",
+  "results": [
+   {
+    "title": "fuji-gyoja-a.jpg",
+    "page": "",
+    "width": 705,
+    "height": 1008,
+    "license": "",
+    "license_url": "",
+    "artist": "ameblo.jp（ふじ爺のブログ）",
+    "description": "composed from other pictures: stories/media/2026-12-03-meiji5-koyomi/fuji-gyoja-a.jpg",
+    "file": "47-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 48,
+  "query": "file:stories/media/2026-12-03-meiji5-koyomi/fuji-gyoja-b.jpg",
+  "results": [
+   {
+    "title": "fuji-gyoja-b.jpg",
+    "page": "",
+    "width": 1130,
+    "height": 721,
+    "license": "",
+    "license_url": "",
+    "artist": "ameblo.jp（ふじ爺のブログ）",
+    "description": "composed from other pictures: stories/media/2026-12-03-meiji5-koyomi/fuji-gyoja-b.jpg",
+    "file": "48-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 49,
+  "query": "file:stories/media/2026-12-03-meiji5-koyomi/ryogoku-taika.jpg",
+  "results": [
+   {
+    "title": "ryogoku-taika.jpg",
+    "page": "",
+    "width": 789,
+    "height": 512,
+    "license": "",
+    "license_url": "",
+    "artist": "東京都立図書館 TOKYOアーカイブ / ToMuCo（museumcollection.tokyo）",
+    "description": "composed from other pictures: stories/media/2026-12-03-meiji5-koyomi/ryogoku-taika.jpg",
+    "file": "49-1.jpg"
+   }
+  ]
  }
 ]
