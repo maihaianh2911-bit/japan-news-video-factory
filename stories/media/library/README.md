@@ -51,8 +51,9 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [enthronement-parade-2019](enthronement-parade-2019/README.md) | 2 |
 | [eto-jun](eto-jun/README.md) | 1 |
 | [frb](frb/README.md) | 1 |
-| [gaimusho](gaimusho/README.md) | 1 |
+| [gaimusho](gaimusho/README.md) | 2 |
 | [gakushuin](gakushuin/README.md) | 4 |
+| [gassho](gassho/README.md) | 1 |
 | [gifu-castle](gifu-castle/README.md) | 4 |
 | [gyukaku](gyukaku/README.md) | 6 |
 | [hamaie-ryuichi](hamaie-ryuichi/README.md) | 2 |
@@ -144,6 +145,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [naruhito-masako](naruhito-masako/README.md) | 32 |
 | [natsu-tabemono](natsu-tabemono/README.md) | 3 |
 | [nomura-sachiyo](nomura-sachiyo/README.md) | 11 |
+| [noto-2024](noto-2024/README.md) | 1 |
 | [oda-nobunaga](oda-nobunaga/README.md) | 18 |
 | [oichi](oichi/README.md) | 1 |
 | [okehazama-1560](okehazama-1560/README.md) | 5 |
@@ -182,9 +184,11 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [showa-macarthur-1945](showa-macarthur-1945/README.md) | 3 |
 | [showa-okashi](showa-okashi/README.md) | 14 |
 | [showa-tenno](showa-tenno/README.md) | 13 |
+| [showa-yoroin](showa-yoroin/README.md) | 2 |
 | [sogo-shinji](sogo-shinji/README.md) | 8 |
 | [sony](sony/README.md) | 9 |
 | [stock-market](stock-market/README.md) | 2 |
+| [sugi-ryotaro](sugi-ryotaro/README.md) | 14 |
 | [supermarket](supermarket/README.md) | 3 |
 | [tabehoudai-chains](tabehoudai-chains/README.md) | 1 |
 | [takakura-ken](takakura-ken/README.md) | 16 |
