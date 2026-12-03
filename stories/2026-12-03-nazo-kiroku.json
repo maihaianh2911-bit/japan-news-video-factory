@@ -58,7 +58,17 @@
     "music:Satie Gnossienne piano",
     "jps:天狗",
     "jps:うつろ舟",
-    "web:鹿島灘 夜明け 浜 => an empty sandy beach at dawn with waves"
+    "web:鹿島灘 夜明け 浜 => an empty sandy beach at dawn with waves",
+    "file:stories/media/2026-12-03-nazo-kiroku/01.mp4",
+    "file:stories/media/2026-12-03-nazo-kiroku/02.mp4",
+    "file:stories/media/2026-12-03-nazo-kiroku/03.mp4",
+    "file:stories/media/2026-12-03-nazo-kiroku/04.mp4",
+    "file:stories/media/2026-12-03-nazo-kiroku/05.mp4",
+    "file:stories/media/2026-12-03-nazo-kiroku/06.mp4",
+    "file:stories/media/2026-12-03-nazo-kiroku/07.mp4",
+    "file:stories/media/2026-12-03-nazo-kiroku/08.mp4",
+    "file:stories/media/2026-12-03-nazo-kiroku/09.mp4",
+    "file:stories/media/2026-12-03-nazo-kiroku/10.mp4"
   ],
   "scenes": [
     {
@@ -71,7 +81,36 @@
           "quote": true
         },
         "特に最後は、今も正体がわかっていません。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "23-1",
+          "move": "push-in",
+          "focus": [
+            0.55,
+            0.45
+          ],
+          "start": 0
+        },
+        {
+          "pick": "6-4",
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        },
+        {
+          "pick": "14-2",
+          "move": "push-in",
+          "focus": [
+            0.68,
+            0.5
+          ]
+        }
+      ],
+      "cut": "hard",
+      "why": "Mở bằng thuyền Utsuro-bune trên bãi biển (ảnh động AI), rồi tranh thiên cẩu Kuniyoshi và bản vẽ thuyền thời Edo: ba chuyện lạ có ghi chép."
     },
     {
       "label": "一つ目",
@@ -82,7 +121,9 @@
           "text": "一つ目、天狗にさらわれた少年。",
           "say": "ひとつめ、てんぐにさらわれたしょうねん。"
         }
-      ]
+      ],
+      "cut": "dip",
+      "why": "Thẻ chương mở chuyện thứ nhất."
     },
     {
       "label": "天狗の山",
@@ -90,14 +131,73 @@
       "lines": [
         "江戸の寅吉は7歳のとき、小さな壺に入って空へ飛び去る老人を見ました。",
         "後を追って壺に入ると、着いたのは、天狗の住む山でした。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "5-9",
+          "move": "push-in",
+          "focus": [
+            0.55,
+            0.4
+          ]
+        },
+        {
+          "pick": "24-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "start": 0
+        },
+        {
+          "pick": "25-1",
+          "move": "push-in",
+          "focus": [
+            0.6,
+            0.35
+          ],
+          "start": 0
+        },
+        {
+          "pick": "26-1",
+          "move": "push-in",
+          "focus": [
+            0.35,
+            0.4
+          ],
+          "start": 0
+        }
+      ],
+      "cut": "fade",
+      "why": "Chân dung Torakichi trong sách, ông lão chui vào hũ, cái hũ bay lên trời, rồi thiên cẩu trên núi."
     },
     {
       "label": "平田篤胤",
       "headline": "平田篤胤",
       "lines": [
         "でも実は、この話を本にしたのは、江戸の大学者、平田篤胤でした。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "9-2",
+          "move": "pan-left",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "1-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.25
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Bản chép tay Senkyō Ibun, rồi chân dung Hirata Atsutane."
     },
     {
       "label": "二つ目",
@@ -108,23 +208,101 @@
           "text": "二つ目、生まれ変わった少年。",
           "say": "ふたつめ、うまれかわったしょうねん。"
         }
-      ]
+      ],
+      "cut": "dip",
+      "why": "Thẻ chương mở chuyện thứ hai."
     },
     {
       "label": "前の世",
       "headline": "勝五郎",
       "lines": [
-        "8歳の勝五郎は、前の世では、隣の村で6歳で死んだ藤蔵だったと言い出しました。",
+        "8歳の勝五郎は、前の世では、隣の村で6歳で死んだ藤蔵だったと言い出しました。"
+      ],
+      "photo": [
+        {
+          "pick": "27-1",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.6
+          ],
+          "start": 0
+        },
+        {
+          "pick": "11-1",
+          "move": "pan-right",
+          "focus": [
+            0.6,
+            0.5
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Cậu bé kể chuyện kiếp trước bên bếp lửa, rồi ngôi làng bên cạnh."
+    },
+    {
+      "label": "本当にいた",
+      "headline": "藤蔵",
+      "lines": [
         "調べると、藤蔵は本当にいたのです。",
         "初めての村で、勝五郎は迷わず藤蔵の家に入り、向かいの木は前はなかったと言い当てます。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "10-3",
+          "move": "push-in",
+          "focus": [
+            0.4,
+            0.35
+          ]
+        },
+        {
+          "pick": "28-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "start": 0
+        },
+        {
+          "pick": "11-1",
+          "move": "push-in",
+          "focus": [
+            0.22,
+            0.45
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Bản ghi chép Saisei Kibun, hai bà cháu đi về làng, rồi cái cây trước ngôi nhà cũ."
     },
     {
       "label": "藤蔵の墓",
       "headline": "藤蔵の墓",
       "lines": [
         "でも実は、藤蔵の墓は今も、日野市に残っています。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "13-14",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.45
+          ]
+        },
+        {
+          "pick": "13-5",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Mộ Tōzō có biển ghi 「勝五郎の前世 藤蔵の墓」 ở Hino ngày nay."
     },
     {
       "label": "三つ目",
@@ -135,16 +313,84 @@
           "text": "三つ目、うつろ舟。",
           "say": "みっつめ、うつろぶね。"
         }
-      ]
+      ],
+      "cut": "dip",
+      "why": "Thẻ chương mở chuyện thứ ba."
     },
     {
       "label": "うつろ舟",
       "headline": "うつろ舟",
       "lines": [
-        "1803年、茨城の浜に、ガラスの窓がついた丸い舟が流れ着きました。",
+        "1803年、茨城の浜に、ガラスの窓がついた丸い舟が流れ着きました。"
+      ],
+      "photo": [
+        {
+          "pick": "23-1",
+          "move": "push-in",
+          "focus": [
+            0.55,
+            0.45
+          ],
+          "start": 2.5
+        },
+        {
+          "pick": "2-3",
+          "move": "push-in",
+          "focus": [
+            0.76,
+            0.62
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Thuyền dạt vào bãi biển (ảnh động AI), rồi bản vẽ thuyền có cửa kính thời Edo."
+    },
+    {
+      "label": "赤い髪",
+      "headline": "赤い髪の女性",
+      "lines": [
         "中にいたのは、言葉の通じない、赤い髪の女性。",
         "女性は箱を抱えて誰も近づけず、村人たちは舟ごと沖へ押し流しました。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "29-1",
+          "move": "push-in",
+          "focus": [
+            0.4,
+            0.45
+          ],
+          "start": 0
+        },
+        {
+          "pick": "2-3",
+          "move": "push-in",
+          "focus": [
+            0.2,
+            0.42
+          ]
+        },
+        {
+          "pick": "30-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "start": 0
+        },
+        {
+          "pick": "31-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "start": 0
+        }
+      ],
+      "cut": "fade",
+      "why": "Cô gái tóc đỏ ôm hộp (ảnh động AI và bản vẽ thật), đôi tay ôm hộp, dân làng đẩy thuyền ra khơi."
     },
     {
       "label": "新しい記録",
@@ -153,7 +399,45 @@
         "でも実は、今年9月にも、この舟の新しい記録が公開されました。",
         "箱の中には、何が入っていたのでしょうか？",
         "どの話が一番気になったか、コメント欄で教えてください。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "18-5",
+          "move": "push-in",
+          "focus": [
+            0.3,
+            0.62
+          ]
+        },
+        {
+          "pick": "17-1",
+          "move": "push-in",
+          "focus": [
+            0.3,
+            0.55
+          ]
+        },
+        {
+          "pick": "30-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "start": 2.5
+        },
+        {
+          "pick": "32-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "start": 0
+        }
+      ],
+      "cut": "fade",
+      "why": "Hai bản sách ở triển lãm tháng 9, trang Enkai Kibun, cái hộp, rồi thuyền trôi xa ngoài biển."
     }
   ]
 }
