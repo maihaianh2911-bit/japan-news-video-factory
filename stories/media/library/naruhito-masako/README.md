@@ -38,3 +38,4 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `2004-car-with-baby-aiko.jpg` | Thời bà Masako công bố bệnh: hai người và bé Aiko trong xe, bà cười | 1200×801 | jprime.jp | 2026-11-27-masako-parade-namida |
 | `2024-noto-shelter-crouch-a.jpg` | 3/2024 Noto: Thiên hoàng Naruhito và Hoàng hậu Masako đeo khẩu trang, ngồi thấp trước người sơ tán (ảnh Cơ quan Nội chính, lớn) | 1440×1600 | kunaicho.go.jp | 2026-11-29-hiza-hihan |
 | `2024-noto-shelter-crouch-b.jpg` | 2024 Noto: Thiên hoàng Naruhito và Hoàng hậu Masako quỳ một gối nói chuyện với người sơ tán | 1200×800 | jisin.jp | 2026-11-29-hiza-hihan |
+| `2002-aiko-baby-plum-garden.jpg` | 2002: hai người bế bé Aiko giữa vườn mận nở hoa | 1280×1000 | cocreco.kodansha.co.jp | 2026-12-03-veil-kikuko |

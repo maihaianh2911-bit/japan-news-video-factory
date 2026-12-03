@@ -30,3 +30,5 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `1985-harvard-graduation.jpg` | Bà Masako tốt nghiệp Đại học Harvard 1985, áo choàng, cùng người thân (ảnh nhỏ) | 750×520 | bunshun.jp | 2026-11-27-masako-parade-namida |
 | `1987-mofa-black-white.jpg` | Bà Masako thời làm ở Bộ Ngoại giao, ảnh đen trắng, cầm tài liệu | 750×764 | jbpress.ismedia.jp | 2026-11-27-masako-parade-namida |
 | `1993-leaving-mofa-bouquet.jpg` | Bà Masako ôm hoa rời Bộ Ngoại giao ngày chào từ biệt 1993, ảnh lớn | 2000×1288 | asahi.com | 2026-11-27-masako-parade-namida |
+| `mourning-veil-close.jpg` | Bà Masako đội voan tang đen, cận mặt, ảnh dọc (một tang lễ hoàng gia sau 2000) | 800×1200 | jisin.jp | 2026-12-03-veil-kikuko |
+| `2022-london-funeral-veil.jpg` | Bà Masako đội voan tang ở tang lễ Nữ hoàng Elizabeth II, London 9/2022, cận mặt | 1200×1200 | mi-mollet.com | 2026-12-03-veil-kikuko |

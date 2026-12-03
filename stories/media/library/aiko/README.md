@@ -18,3 +18,4 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `2022-press-conference-flowers-close.jpg` | Aiko nói ở họp báo 2022, hoa anh đào phía sau, cận | 800×569 | mainichi.jp | 2026-11-24-arigatou |
 | `2022-press-conference-flowers-vertical.jpg` | Aiko ở họp báo 2022, khổ dọc, hoa anh đào | 500×750 | news-postseven.com | 2026-11-24-arigatou |
 | `2022-press-conference-front.jpg` | Aiko chính diện ở họp báo 2022 (tag nhỏ 宮内庁提供 góc trái) | 1280×763 | news.yahoo.co.jp | 2026-11-24-arigatou |
+| `2026-25th-birthday-garden.jpg` | Aiko sinh nhật 25 tuổi 12/2026, áo len trắng giữa vườn hoa | 1200×800 | smartnews.com | 2026-12-03-veil-kikuko |

@@ -6,7 +6,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 
 | Chủ đề | Số ảnh |
 |---|---|
-| [aiko](aiko/README.md) | 12 |
+| [aiko](aiko/README.md) | 13 |
 | [ainu](ainu/README.md) | 8 |
 | [akechi-mitsuhide](akechi-mitsuhide/README.md) | 14 |
 | [akihabara-2008](akihabara-2008/README.md) | 14 |
@@ -79,7 +79,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [ikenami-shino](ikenami-shino/README.md) | 2 |
 | [imagawa-yoshimoto](imagawa-yoshimoto/README.md) | 2 |
 | [image-mood](image-mood/README.md) | 11 |
-| [imperial-family](imperial-family/README.md) | 17 |
+| [imperial-family](imperial-family/README.md) | 20 |
 | [inabayama-1564](inabayama-1564/README.md) | 2 |
 | [inaka](inaka/README.md) | 3 |
 | [interiors](interiors/README.md) | 1 |
@@ -125,7 +125,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [manchuria](manchuria/README.md) | 1 |
 | [manyoshu](manyoshu/README.md) | 1 |
 | [masakadozuka](masakadozuka/README.md) | 5 |
-| [masako](masako/README.md) | 24 |
+| [masako](masako/README.md) | 26 |
 | [masako-aiko](masako-aiko/README.md) | 14 |
 | [matsudaira-nobuyasu](matsudaira-nobuyasu/README.md) | 1 |
 | [matsumoto-ameichi](matsumoto-ameichi/README.md) | 3 |
@@ -136,7 +136,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [meiji-okane](meiji-okane/README.md) | 1 |
 | [meiji-tenno](meiji-tenno/README.md) | 1 |
 | [meiji-tetsudo](meiji-tetsudo/README.md) | 2 |
-| [michiko](michiko/README.md) | 9 |
+| [michiko](michiko/README.md) | 10 |
 | [michiko-sayako](michiko-sayako/README.md) | 5 |
 | [miura-kihara](miura-kihara/README.md) | 9 |
 | [miwayama](miwayama/README.md) | 3 |
@@ -154,7 +154,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [nakayama-shinobu](nakayama-shinobu/README.md) | 3 |
 | [nakayama-sisters](nakayama-sisters/README.md) | 3 |
 | [naruhito](naruhito/README.md) | 22 |
-| [naruhito-masako](naruhito-masako/README.md) | 32 |
+| [naruhito-masako](naruhito-masako/README.md) | 33 |
 | [natsu-tabemono](natsu-tabemono/README.md) | 3 |
 | [nomura-sachiyo](nomura-sachiyo/README.md) | 11 |
 | [noto-2024](noto-2024/README.md) | 1 |
@@ -208,6 +208,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [tabehoudai-chains](tabehoudai-chains/README.md) | 1 |
 | [takakura-ken](takakura-ken/README.md) | 16 |
 | [takamatsu-1582](takamatsu-1582/README.md) | 11 |
+| [takamatsu-kikuko](takamatsu-kikuko/README.md) | 5 |
 | [takeda-katsuyori](takeda-katsuyori/README.md) | 9 |
 | [takeda-shingen](takeda-shingen/README.md) | 32 |
 | [takenaka-hanbei](takenaka-hanbei/README.md) | 7 |

@@ -15,3 +15,4 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `1958-at-home-flower.jpg` | Cô Michiko cầm hoa trong nhà, đèn bàn lớn phía sau | 2048×1957 | x.com | 2026-11-28-tennis-court |
 | `1958-shoda-family.jpg` | Gia đình nhà Shoda: cha mẹ, anh trai và cô Michiko | 1024×683 | jisin.jp | 2026-11-28-tennis-court |
 | `1958-engagement-press-conference.jpg` | Họp báo đính hôn 27/11/1958 (dùng contain) | 1200×674 | nippon.com | 2026-11-28-tennis-court |
+| `mourning-long-veil-umbrella.jpg` | Bà Michiko mặc tang phục, voan dài, che ô trắng, toàn thân (dùng contain) | 414×766 | bunshun.jp | 2026-12-03-veil-kikuko |

@@ -23,3 +23,6 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `aiko-small-tree.jpg` | Thái tử nâng Aiko nhỏ lên cây, bà Masako bên cạnh (dùng contain) | 1280×853 | cocreco.kodansha.co.jp | 2026-11-24-naruhito-oyamoto |
 | `1969-family-newborn-sayako.jpg` | Gia đình Thái tử Akihito 1969: bà Michiko bế bé Sayako mới sinh, hai anh Naruhito và Fumihito (dùng contain) | 1280×992 | cocreco.kodansha.co.jp | 2026-11-28-sayako-donmain |
 | `2019-kenji-shokei.jpg` | Lễ 剣璽等承継の儀 1/5/2019: quan hầu khiêng hộp kiếm và ngọc bọc vải (ảnh Cục Hoàng gia) | 1800×1200 | kunaicho.go.jp | 2026-12-01-nazo-miteha |
+| `2016-mikasa-funeral-veils.jpg` | Tang lễ Thân vương Mikasa 11/2016: hàng phụ nữ hoàng gia đội voan tang đi bộ | 800×620 | mainichi.jp | 2026-12-03-veil-kikuko |
+| `2024-yuriko-funeral-veils.jpg` | Tang lễ bà Yuriko 11/2024: các phi đội voan tang đi trên sân sỏi, ảnh rất lớn | 2400×1703 | sankei.com | 2026-12-03-veil-kikuko |
+| `2004-kikuko-funeral-family.jpg` | Tang lễ bà Kikuko 12/2004: Thái tử Naruhito, Akishino, Kiko và các phi đội voan ngồi hàng ghế | 853×605 | hinomoto2678.seesaa.net | 2026-12-03-veil-kikuko |
