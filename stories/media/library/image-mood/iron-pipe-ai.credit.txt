@@ -1,0 +1,3 @@
+morphic.com
+https://morphic.com/jp/resources/sounds/metal-pipe-sound-effect
+鉄パイプの落下音をAI生成｜Morphic

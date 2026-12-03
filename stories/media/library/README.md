@@ -70,6 +70,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [iijima-ai](iijima-ai/README.md) | 2 |
 | [ikenami-shino](ikenami-shino/README.md) | 2 |
 | [imagawa-yoshimoto](imagawa-yoshimoto/README.md) | 2 |
+| [image-mood](image-mood/README.md) | 11 |
 | [imperial-family](imperial-family/README.md) | 17 |
 | [inabayama-1564](inabayama-1564/README.md) | 2 |
 | [inaka](inaka/README.md) | 2 |
@@ -153,11 +154,13 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [osaka-1614](osaka-1614/README.md) | 4 |
 | [osaka-1615](osaka-1615/README.md) | 5 |
 | [osaka-castle](osaka-castle/README.md) | 2 |
+| [osaka-courts](osaka-courts/README.md) | 1 |
 | [otani-yoshitsugu](otani-yoshitsugu/README.md) | 1 |
 | [otomo-no-yakamochi](otomo-no-yakamochi/README.md) | 1 |
 | [oxford](oxford/README.md) | 1 |
 | [panasonic](panasonic/README.md) | 5 |
 | [postwar-1945](postwar-1945/README.md) | 6 |
+| [prison](prison/README.md) | 1 |
 | [saijo-hideki](saijo-hideki/README.md) | 11 |
 | [saito-tatsuoki](saito-tatsuoki/README.md) | 3 |
 | [sakamoto-kyu](sakamoto-kyu/README.md) | 8 |
@@ -169,6 +172,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [sayako-kuroda](sayako-kuroda/README.md) | 3 |
 | [sekigahara-1600](sekigahara-1600/README.md) | 5 |
 | [sengoku-tami](sengoku-tami/README.md) | 1 |
+| [shiga-2018](shiga-2018/README.md) | 5 |
 | [shinkansen](shinkansen/README.md) | 9 |
 | [shio](shio/README.md) | 4 |
 | [showa-ice](showa-ice/README.md) | 14 |
