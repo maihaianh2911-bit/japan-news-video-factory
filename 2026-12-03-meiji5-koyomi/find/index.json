@@ -10246,5 +10246,56 @@
     "file": "49-1.jpg"
    }
   ]
+ },
+ {
+  "k": 50,
+  "query": "file:stories/media/2026-12-03-meiji5-koyomi/gyunikuten.jpg",
+  "results": [
+   {
+    "title": "gyunikuten.jpg",
+    "page": "",
+    "width": 702,
+    "height": 802,
+    "license": "",
+    "license_url": "",
+    "artist": "木村荘八「牛肉店帳場」（Wikimedia Commons, Public domain）",
+    "description": "composed from other pictures: stories/media/2026-12-03-meiji5-koyomi/gyunikuten.jpg",
+    "file": "50-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 51,
+  "query": "file:stories/media/2026-12-03-meiji5-koyomi/gakusei-kyoshitsu.jpg",
+  "results": [
+   {
+    "title": "gakusei-kyoshitsu.jpg",
+    "page": "",
+    "width": 680,
+    "height": 743,
+    "license": "",
+    "license_url": "",
+    "artist": "文部科学省ホームページ（shinryourimonogatari.com 経由）",
+    "description": "composed from other pictures: stories/media/2026-12-03-meiji5-koyomi/gakusei-kyoshitsu.jpg",
+    "file": "51-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 52,
+  "query": "file:stories/media/2026-12-03-meiji5-koyomi/fuji-gyoja-a2.jpg",
+  "results": [
+   {
+    "title": "fuji-gyoja-a2.jpg",
+    "page": "",
+    "width": 679,
+    "height": 1004,
+    "license": "",
+    "license_url": "",
+    "artist": "ameblo.jp（ふじ爺のブログ）",
+    "description": "composed from other pictures: stories/media/2026-12-03-meiji5-koyomi/fuji-gyoja-a2.jpg",
+    "file": "52-1.jpg"
+   }
+  ]
  }
 ]
