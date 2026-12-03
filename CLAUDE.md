@@ -155,7 +155,7 @@ royal family), 10 (sports news), 11 (society news) and 12 (health) are made in `
 | 3 | Famous people A: the series 「…から〈N〉年後の今」 (since 1/12/2026; before, a couple or a family round one moment) | block 2 (its series wins over "2 and 6") | chosen for the video | `[3. Người nổi tiếng A]` | the same |
 | 4 | Famous people B: one moving moment (since 2/12/2026; before, a whole life, `ts`) | block 6 (its rules of 2/12 win over "2 and 6") | `full` to start from | `[4. Người nổi tiếng B]` | the same |
 | 5 | History A: battles, "how was it done" | block 3 | `jidai` | `[5. Lịch sử A]` | nothing (Claude proposes) |
-| 6 | History B: everyday life in Edo | block 3B | `full` | `[6. Lịch sử B]` | nothing (Claude proposes) |
+| 6 | History B: everyday life in Edo | block 3B | `band` with `"gentle"` (since 3/12/2026) | `[6. Lịch sử B]` | nothing (Claude proposes) |
 | 7 | Business: one channel, two ways of writing | blocks 7 and 7B | `jidai` (7); 7B not settled (its first video is in `full`) | `[7. Doanh nghiệp]` (both ways of writing) | a model video for 7B when there is one |
 | 8 | Japan's mysteries, top 3 | block 10 | `nazo` | `[8. Bí ẩn Nhật Bản top 3]` | **the AI pictures**, made from Claude's prompts |
 | 9 | Goods rankings (đồ dùng) | block 9 | `kami` | `[9. Đồ dùng]` | **a model video for every video** |
@@ -779,10 +779,19 @@ of the record.
   7. 61–65 s, measured with `tools/readings.py` before a number is given.
 - **Must — the pictures**: Edo prints in colour and sharp; AI pictures for unnamed townspeople, streets and houses
   (common rule 14, with its ※ note); no Meiji photograph standing for Edo; no museum reconstruction with a modern
-  background; no print crowded with writing; one main person shown the same way through the video; every picture
-  fills the frame, and the people of a print stand above the text (the `full` frame prints the headline across the
-  middle, about 0.62–0.74 of the height).
-- **The frame and the settings**: `full`, so that the two history channels differ clearly (branch A is `jidai`);
+  background; no print crowded with writing; one main person shown the same way through the video; no scan of a
+  book page with its ruler, colour chart or facing page (cut the print out first: `stories/media/<story>/<name>.jpg`
+  with its `.credit.txt` and a `file:` search, one more push at stage `find` before the render).
+- **Must — the frame: `band` with `"fx": {"gentle": true}`** (owner, 3/12/2026, of the first cut of
+  `2026-12-02-doyo-unagi` in `full`: "mất ảnh nhiều quá, kiểu do m cắt khung 16:9 xong m còn zoom vào nên cảm giác ảnh
+  bị mất quá nhiều ấy"; shown the same pictures in `full` and in `band` side by side: "hàng dưới ổn hơn đó, dựng
+  lại"). The picture stands in the wide band across the middle (1080×780), nearly whole, with no text on it; the
+  `masthead` (the subject, at most 9 characters: 「土用丑の日」) at the top, the headline and the captions under the
+  band. `"gentle"` (`news/render.py`) keeps the moves small: a push-in or pull-back of about a tenth, a short pan, so
+  that the picture is seen to move without losing its edges. A print much wider than the band (about 2:1) is shown
+  whole (`"fit": "contain"`, `push-in`) rather than panned, so that the people at its edges are not cut. The first
+  videos (#109, #128, #137) were made in `full`, where the picture was cut to 9:16 and zoomed by a quarter or more.
+- **The settings**: the frame above, so that the two history channels differ clearly (branch A is `jidai`);
   `"kicker": "江戸の暮らし"`, each scene's `era` the time or the place; pace 1.25 / 0.05 / 0.15, `"voice": 2.4`, the
   gentle piano at 0.7; the issue opened with `python tools/video_issue.py 6 …` (title `[6. Lịch sử B] <Japanese title> —
   <Vietnamese idea>`, `jnews-busy` while working, `jnews-done` after).

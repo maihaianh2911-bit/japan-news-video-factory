@@ -1,10 +1,11 @@
 {
  "title": "土用の丑の日のうなぎは、客の来ない店から始まった",
  "date": "2026-12-02",
- "stage": "render",
+ "stage": "find",
  "issue": 149,
- "style": "full",
+ "style": "band",
  "kicker": "江戸の暮らし",
+ "masthead": "土用丑の日",
  "voice": 2.4,
  "pace": {
   "speed": 1.25,
@@ -16,7 +17,8 @@
   "depth": true,
   "text": true,
   "face": true,
-  "enhance": true
+  "enhance": true,
+  "gentle": true
  },
  "scenes": [
   {
@@ -139,11 +141,8 @@
    "photo": [
     {
      "pick": "9-9",
-     "focus": [
-      0.5,
-      0.45
-     ],
-     "move": "pan-right"
+     "move": "push-in",
+     "fit": "contain"
     },
     {
      "pick": "15-8",
@@ -183,10 +182,10 @@
    "why": "Khách chen nhau ở quầy lươn, rồi tranh cô gái mời món lươn nướng (名物蒲焼).",
    "photo": [
     {
-     "pick": "10-12",
+     "pick": "33-1",
      "focus": [
-      0.6,
-      0.45
+      0.5,
+      0.15
      ],
      "move": "push-in"
     },
@@ -375,7 +374,8 @@
   "file:stories/media/library/edo-tabemono/hiroshige-takanawa-yatai.jpg",
   "file:stories/media/library/edo-tabemono/hiroshige-ryotei-sanya.jpg",
   "file:stories/media/library/edo-machi/hiroshige-nihonbashi-yuuhi.jpg",
-  "web:やせた男 浮世絵 => a thin man, japanese woodblock print"
+  "web:やせた男 浮世絵 => a thin man, japanese woodblock print",
+  "file:stories/media/2026-12-02-doyo-unagi/unagiya-nishikie.jpg"
  ],
  "music": {
   "pick": "1-1",

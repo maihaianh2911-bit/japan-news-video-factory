@@ -193,7 +193,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | --- | --- | --- | --- | --- |
 | 29/11/2026 | なぜ円安は止まらないのか 4つの理由 | Vì sao đồng yên mất giá mãi: lãi suất, năng lượng, thâm hụt kỹ thuật số, NISA (video thử đầu tiên của kênh) | #108 | `2026-11-29-enyasu-naze` |
 
-## Đời sống thời Edo (4 video) — kênh 6 (Lịch sử B; video Diogenes là video thử dạng khác, kênh vẫn làm Edo)
+## Đời sống thời Edo (5 video) — kênh 6 (Lịch sử B; video Diogenes là video thử dạng khác, kênh vẫn làm Edo)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -201,6 +201,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 01/12/2026 | 白いご飯が生んだ病「江戸わずらい」 | Dân Edo ăn cơm trắng 5 hợp mỗi ngày nên mắc 'bệnh Edo' (tê phù), về quê thì khỏi; tướng quân Iemochi chết vì nó năm 21 tuổi, 30/31 răng sâu (kịch bản mẫu của kênh 6) | #128 | `2026-12-01-edo-wazurai` |
 | 02/12/2026 | 嫁をもらえなかった江戸の男たち | Edo 300 năm trước: 32 vạn đàn ông, 18 vạn phụ nữ; người học việc chưa lên quản lý thì chưa được lấy vợ, phụ nữ được chọn chồng, đàn ông ăn quán vỉa hè, thuê cả khố | #137 | `2026-12-02-edo-dokushin` |
 | 02/12/2026 | アレクサンドロス大王がうらやんだ男、ディオゲネス | Alexander Đại đế chỉ ghen tị với Diogenes sống trong cái chum: "tránh ra, che nắng của tôi", "nếu ta không phải Alexander, ta muốn làm Diogenes"; vứt cả cái chén, cầm đèn giữa ban ngày tìm người, bị bán làm nô lệ; hai người chết cùng ngày (video đầu dạng chuyện lịch sử thế giới + bài học, khung vuông) | #142 | `2026-12-02-diogenes` |
+| 02/12/2026 | 土用の丑の日のうなぎは、客の来ない店から始まった | Tục ăn lươn ngày Sửu mùa hè bắt đầu từ một quán lươn ế khách: Hiraga Gennai bảo dán giấy 「本日、土用丑の日」, người Edo tin ăn món có chữ 'u' thì không bị ốm mùa hè; nhưng nghìn năm trước Ōtomo no Yakamochi đã làm thơ khuyên bạn gầy ăn lươn, 'đừng để nước cuốn trôi' | #149 | `2026-12-02-doyo-unagi` | (dựng lại 03/12/2026 ở khung `band`, zoom nhẹ)
 
 ## Bí ẩn Nhật Bản top 3 (2 video)
 

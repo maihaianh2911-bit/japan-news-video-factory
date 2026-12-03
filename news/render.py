@@ -264,6 +264,8 @@ def voice_levels(wav, frames):
 #             $NEWS_DISPLAY_FONT / fonts/ShipporiMinchoB1-ExtraBold.ttf (SIL Open Font License)
 #   "enhance": every picked picture is lit when it is dull and enlarged by Real-ESRGAN when it is small, before
 #             it goes into the frame (news/enhance.py; done where the story is read, news/custom.py)
+#   "gentle": the moves keep nearly the whole picture: a push-in or pull-back of about a tenth, a short pan
+#             (owner, 3/12/2026, channel 6: "mất ảnh nhiều quá … cắt khung xong còn zoom vào")
 FX = {}
 DISPLAY_FONT = ""
 
@@ -595,8 +597,12 @@ def pan_plan(size, across, along, centre, seconds):
     """Zoom, start and end (0 to 1 of the room) and length in pixels of a pan along one side of the picture.
     `size` is that side of the picture and `across` the same side of the frame; `along` is the scale that fills
     the frame. About 70 pixels a second around the focus point, kept inside the picture."""
-    travel = clamp(120 * seconds, 200, 760)   # owner, 19/11/2026: a picture must be seen to move all the time
-    zoom = clamp((across + travel) / (size * along), 1.10, 1.50)
+    if FX.get("gentle"):   # "fx": gentle (owner, 3/12/2026): a short pan that keeps nearly the whole picture
+        travel = clamp(40 * seconds, 120, 240)
+        zoom = clamp((across + travel) / (size * along), 1.0, 1.12)
+    else:
+        travel = clamp(120 * seconds, 200, 760)   # owner, 19/11/2026: a picture must be seen to move all the time
+        zoom = clamp((across + travel) / (size * along), 1.10, 1.50)
     room = size * along * zoom - across
     half = min(travel, room) / room / 2
     middle = clamp(centre, half, 1 - half)
@@ -662,6 +668,9 @@ def named_photo(photo, t, name, seconds, height=PHOTO_HEIGHT, delay=0.0):
     # at least 25 % closer or wider, so that even a 2-second picture is seen to move; 45 % at most
     # (owner, 19/11/2026: "nhiều ảnh trông như không chuyển động gì")
     gain = clamp(0.08 * seconds, 0.25, 0.45)
+    if FX.get("gentle"):   # "fx": gentle (owner, 3/12/2026, of a video whose pictures lost too much to the
+        # zoom: "mất ảnh nhiều quá"): about a tenth closer or wider, the picture still seen to move
+        gain = clamp(0.025 * seconds, 0.08, 0.12)
     if name == "push-in":
         return view(image, height, 1.0 + gain * p, fx, fy)
     if name == "pull-back":
