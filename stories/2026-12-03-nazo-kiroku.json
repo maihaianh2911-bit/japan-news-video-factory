@@ -87,18 +87,10 @@
           "pick": "23-1",
           "move": "push-in",
           "focus": [
-            0.55,
-            0.45
+            0.6,
+            0.65
           ],
           "start": 0
-        },
-        {
-          "pick": "6-4",
-          "move": "pull-back",
-          "focus": [
-            0.5,
-            0.35
-          ]
         },
         {
           "pick": "14-2",
@@ -107,10 +99,19 @@
             0.68,
             0.5
           ]
+        },
+        {
+          "pick": "29-1",
+          "move": "push-in",
+          "focus": [
+            0.4,
+            0.4
+          ],
+          "start": 0
         }
       ],
       "cut": "hard",
-      "why": "Mở bằng thuyền Utsuro-bune trên bãi biển (ảnh động AI), rồi tranh thiên cẩu Kuniyoshi và bản vẽ thuyền thời Edo: ba chuyện lạ có ghi chép."
+      "why": "Mở bằng thuyền Utsuro-bune trên bãi biển (ảnh động AI), rồi bản vẽ thuyền thật thời Edo, rồi cô gái tóc đỏ bí ẩn cho câu 「最後は正体がわかっていません」."
     },
     {
       "label": "一つ目",
@@ -133,14 +134,6 @@
         "後を追って壺に入ると、着いたのは、天狗の住む山でした。"
       ],
       "photo": [
-        {
-          "pick": "5-9",
-          "move": "push-in",
-          "focus": [
-            0.55,
-            0.4
-          ]
-        },
         {
           "pick": "24-1",
           "move": "push-in",
@@ -170,7 +163,7 @@
         }
       ],
       "cut": "fade",
-      "why": "Chân dung Torakichi trong sách, ông lão chui vào hũ, cái hũ bay lên trời, rồi thiên cẩu trên núi."
+      "why": "Ông lão chui vào hũ ở đền, cái hũ bay lên trời chiều, rồi thiên cẩu đứng trên núi."
     },
     {
       "label": "平田篤胤",
@@ -288,8 +281,8 @@
           "pick": "13-14",
           "move": "push-in",
           "focus": [
-            0.45,
-            0.45
+            0.25,
+            0.4
           ]
         },
         {
@@ -337,7 +330,7 @@
           "pick": "2-3",
           "move": "push-in",
           "focus": [
-            0.76,
+            0.82,
             0.62
           ]
         }
@@ -413,7 +406,7 @@
           "pick": "17-1",
           "move": "push-in",
           "focus": [
-            0.3,
+            0.36,
             0.55
           ]
         },
