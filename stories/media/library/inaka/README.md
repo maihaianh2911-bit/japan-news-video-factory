@@ -8,3 +8,4 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 |---|---|---|---|---|
 | `old-house-hedge.jpg` | Ngôi nhà gỗ cũ sau hàng rào cây cao bên đường | 800×600 | forestgreen.co.jp | 2026-12-01-hasshaku |
 | `hedge-lane.jpg` | Con đường nhỏ giữa hai hàng rào cây, nhà quê phía xa | 1000×750 | ienakanote.com | 2026-12-01-hasshaku |
+| `edo-village-painting.jpg` | Tranh màu nước làng quê có nhà mái tranh và cây trụi lá (kusanomido) | 1000×780 | kusanomido.com | 2026-12-03-nazo-kiroku |

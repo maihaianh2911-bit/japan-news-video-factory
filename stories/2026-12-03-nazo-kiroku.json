@@ -1,7 +1,7 @@
 {
   "title": "江戸時代に本当に記録された、ありえない出来事3選（天狗小僧寅吉・勝五郎・うつろ舟）",
   "date": "2026-12-03",
-  "stage": "find",
+  "stage": "render",
   "issue": 159,
   "style": "nazo",
   "voice": 2.4,
@@ -432,5 +432,9 @@
       "cut": "fade",
       "why": "Hai bản sách ở triển lãm tháng 9, trang Enkai Kibun, cái hộp, rồi thuyền trôi xa ngoài biển."
     }
-  ]
+  ],
+  "music": {
+    "pick": "19-1",
+    "volume": 0.7
+  }
 }
