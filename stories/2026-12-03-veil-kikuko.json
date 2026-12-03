@@ -1,7 +1,7 @@
 {
   "title": "短すぎるベールの雅子さまを救った喜久子さま",
   "date": "2026-12-03",
-  "stage": "find",
+  "stage": "render",
   "issue": 160,
   "style": "band",
   "kicker": "皇室秘話",
@@ -29,7 +29,19 @@
           "text": "香淳皇后の葬儀に、雅子さまはただ一人、短すぎるベールで現れました。",
           "quote": true
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "10-11",
+          "focus": [
+            0.4,
+            0.15
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Mở bằng gương mặt bà Masako đội khăn voan tang, rõ nét (ảnh một tang lễ sau này)."
     },
     {
       "label": "しきたり",
@@ -45,7 +57,32 @@
         {
           "text": "皇太子妃の雅子さまのベールは、ほかの妃殿下たちよりも短かったのです。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "20-2",
+          "focus": [
+            0.5,
+            0.35
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "10-1",
+          "move": "push-in",
+          "fit": "contain"
+        },
+        {
+          "pick": "7-1",
+          "focus": [
+            0.5,
+            0.68
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Hàng phụ nữ hoàng gia đội voan tang, rồi voan dài của bà Michiko, rồi bà Masako."
     },
     {
       "label": "喜久子さま",
@@ -63,7 +100,41 @@
         {
           "text": "宮中では、短いベールを用意させたのは美智子さまの側だと、ささやかれました。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "15-20",
+          "focus": [
+            0.45,
+            0.33
+          ],
+          "move": "push-in",
+          "depth": false
+        },
+        {
+          "pick": "24-1",
+          "fit": "contain",
+          "move": "push-in"
+        },
+        {
+          "pick": "20-3",
+          "focus": [
+            0.7,
+            0.1
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "26-1",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "dip",
+      "why": "Bước ngoặt: bà Kikuko tuổi già xuất hiện, các phi đội voan quanh tang lễ, rồi bà Michiko ở câu tin đồn."
     },
     {
       "label": "子のない妃",
@@ -74,7 +145,25 @@
           "text": "高松宮さまとのあいだに子どもがいなかった喜久子さまは、著書に書いています。「私達は陛下の御期待にそわぬまま今日に至っている」",
           "say": "たかまつのみやさまとのあいだに子どもがいなかったきくこさまは、著書に書いています。「わたしたちは、へいかのごきたいにそわぬまま、こんにちにいたっている」"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "1-5",
+          "fit": "contain",
+          "move": "push-in"
+        },
+        {
+          "pick": "15-6",
+          "focus": [
+            0.5,
+            0.42
+          ],
+          "move": "push-in",
+          "depth": false
+        }
+      ],
+      "cut": "fade",
+      "why": "Vợ chồng Takamatsu không con, rồi cuốn sách của bà Kikuko lúc đọc câu trích."
     },
     {
       "label": "愛子さま誕生",
@@ -92,22 +181,86 @@
         {
           "text": "そして、女性の皇族が天皇になる場合を考えておくのは、決して不自然なことではないと。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "17-7",
+          "focus": [
+            0.36,
+            0.25
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "14-7",
+          "focus": [
+            0.5,
+            0.38
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "17-5",
+          "focus": [
+            0.55,
+            0.3
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Aiko ra đời, bà Kikuko lúc viết lời bênh bà Masako, rồi gia đình bế Aiko."
     },
     {
       "label": "喜びの歌",
-      "era": "2026年",
-      "headline": "あの赤ちゃんは\n25歳に",
+      "era": "2004年",
+      "headline": "喜びの歌を\nもう一度",
       "lines": [
         {
           "text": "元気なうちに、あと二遍でも三遍でも喜びの歌を詠んで差し上げたい。そう書いた喜久子さまは、3年後に亡くなります。",
           "say": "元気なうちに、あとにへんでもさんべんでも、喜びの歌を詠んでさしあげたい。そう書いたきくこさまは、3年後に亡くなります。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "12-4",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "push-in"
         },
+        {
+          "pick": "16-2",
+          "fit": "contain",
+          "move": "push-in"
+        }
+      ],
+      "cut": "dip",
+      "why": "Câu bà Kikuko muốn làm thơ mừng thêm, rồi tang lễ của bà năm 2004."
+    },
+    {
+      "label": "25歳",
+      "era": "2026年",
+      "headline": "あの赤ちゃんは\n25歳に",
+      "lines": [
         {
           "text": "喜久子さまが喜びの歌を詠んだ赤ちゃんは、この12月1日、25歳になりました。",
           "say": "きくこさまが喜びの歌を詠んだ赤ちゃんは、この12月1日、にじゅうごさいになりました。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "19-3",
+          "focus": [
+            0.5,
+            0.32
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Kết: đứa bé năm ấy, công chúa Aiko, nay 25 tuổi."
     }
   ],
   "searches": [
@@ -139,5 +292,9 @@
     "file:stories/media/2026-12-03-veil-kikuko/v-1m38s.jpg",
     "file:stories/media/2026-12-03-veil-kikuko/v-1m44s.jpg",
     "file:stories/media/2026-12-03-veil-kikuko/v-2m44s.jpg"
-  ]
+  ],
+  "music": {
+    "pick": "21-1",
+    "volume": 0.7
+  }
 }
