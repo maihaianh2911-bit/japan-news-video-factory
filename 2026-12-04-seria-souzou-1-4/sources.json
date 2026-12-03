@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 60.82,
+  "duration_seconds": 63.37,
   "release": {
     "url": "",
     "published": "2026-12-04",
@@ -57,9 +57,9 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "",
-      "title": "v-pack-atsude.mp4",
-      "creator": "元動画",
+      "page": "https://shop100.iwinz.net/classified/item4984831081550/",
+      "title": "エンボスキッチンパック",
+      "creator": "shop100.iwinz.net",
       "license": "",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
@@ -73,9 +73,9 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "",
-      "title": "v-pack-gomi.mp4",
-      "creator": "元動画",
+      "page": "https://100kinlab.jp/review/%E3%82%A8%E3%83%B3%E3%83%9C%E3%82%B9%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%E3%83%90%E3%83%83%E3%82%AF-%E3%82%BB%E3%83%AA%E3%82%A2-%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%E3%81%A7%E3%81%AF%E5%BF%85%E9%A0%88/",
+      "title": "エンボスキッチンバックの口コミ｜キッチンでは必須【セリア ...",
+      "creator": "100kinlab.jp",
       "license": "",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
@@ -358,17 +358,17 @@
         "ゴミだしのときも、そのままもっていける。"
       ],
       "cut": "fade",
-      "why": "Túi đựng thực phẩm, chia cho người khác, mang đi đổ rác.",
+      "why": "Hộp túi trên kệ cửa hàng, tay nhấc túi đựng đồ ăn, mặt sau hộp có hình dùng bảo quản và đổ rác.",
       "era": "",
       "quotes": [],
       "speaker": "",
       "points": [],
       "sounds": [],
-      "image_url": "",
+      "image_url": "https://shop100.iwinz.net/classified/item4984831081550/",
       "image_urls": [
+        "https://shop100.iwinz.net/classified/item4984831081550/",
         "",
-        "",
-        ""
+        "https://100kinlab.jp/review/%E3%82%A8%E3%83%B3%E3%83%9C%E3%82%B9%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%E3%83%90%E3%83%83%E3%82%AF-%E3%82%BB%E3%83%AA%E3%82%A2-%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%E3%81%A7%E3%81%AF%E5%BF%85%E9%A0%88/"
       ]
     },
     {
@@ -376,6 +376,7 @@
       "headline": "ドア下すき間ストッパー",
       "lines": [
         "ドア下すき間ストッパー",
+        "2本入りで、長さは45センチ。",
         "冬場の冷気を、しっかりブロック。",
         "すき間風だけでなく、虫の侵入も防ぐ。"
       ],
@@ -384,6 +385,7 @@
       "evidence": "",
       "say": [
         "だいにい、ドアしたすきまストッパー。",
+        "にほんいりで、ながさは、よんじゅうごセンチ。",
         "ふゆばのれいきを、しっかりブロック。",
         "すきまかぜだけでなく、むしのしんにゅうもふせぐ。"
       ],
