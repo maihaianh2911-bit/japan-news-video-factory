@@ -191,6 +191,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [sayako-kuroda](sayako-kuroda/README.md) | 3 |
 | [sekigahara-1600](sekigahara-1600/README.md) | 5 |
 | [sengoku-tami](sengoku-tami/README.md) | 1 |
+| [seria](seria/README.md) | 8 |
 | [shiga-2018](shiga-2018/README.md) | 5 |
 | [shinkansen](shinkansen/README.md) | 9 |
 | [shio](shio/README.md) | 4 |
