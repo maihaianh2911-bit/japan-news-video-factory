@@ -3,7 +3,7 @@
   "title": "日本に実在した、幻の民族3選",
   "date": "2026-12-03",
   "issue": 157,
-  "style": "nazo",
+  "style": "showa",
   "pace": {
     "speed": 1.25,
     "line_pause": 0.05,
@@ -12,7 +12,8 @@
   "voice": 2.4,
   "fx": {
     "motion": true,
-    "text": true
+    "text": true,
+    "enhance": true
   },
   "keywords": [
     "箕",
@@ -62,7 +63,18 @@
           "say": "にほんにじつざいした、まぼろしのみんぞく、さんせん。",
           "quote": true
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "9-3",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.18
+          ]
+        }
+      ],
+      "why": "Mở đầu: ảnh gia đình người Ainu năm 1904, mặt rõ ở nửa trên, tiêu đề vàng-đỏ."
     },
     {
       "label": "1",
@@ -74,7 +86,19 @@
           "quote": true
         }
       ],
-      "value": "1"
+      "value": "1",
+      "photo": [
+        {
+          "pick": "1-8",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "cut": "hard",
+      "why": "Thẻ mục 1 trên ảnh lều của người Sanka bên bờ nước, tiếng đùng."
     },
     {
       "label": "1つ目",
@@ -88,7 +112,35 @@
           "text": "川べりにテントを張り、竹で箕を作っては、村で米に換えて暮らします。",
           "say": "かわべりにテントをはり、たけでみをつくっては、むらでこめにかえてくらします。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "1-7",
+          "move": "pan-right",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "1-9",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "7-10",
+          "move": "pan-left",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Người Sanka ở lán, những chiếc箕 họ đan, rồi nông dân gặt lúa — nơi họ đổi箕 lấy gạo."
     },
     {
       "label": "1つ目",
@@ -99,7 +151,27 @@
           "text": "作家の三角寛は、彼らを、独自の言葉と掟を持つ秘密の集団として描きました。",
           "say": "さっかのみすみかんは、かれらを、どくじのことばとおきてをもつひみつのしゅうだんとしてえがきました。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "1-5",
+          "move": "push-in",
+          "focus": [
+            0.3,
+            0.35
+          ]
+        },
+        {
+          "pick": "6-11",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Người phụ nữ và trẻ em Sanka, rồi nhà văn Mikado Kan."
     },
     {
       "label": "1つ目",
@@ -110,7 +182,27 @@
           "say": "のうかがみをつかわなくなると、そのすがたもきえていきます。"
         },
         "その人々の呼び名は、サンカです。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "3-13",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "1-4",
+          "move": "push-in",
+          "focus": [
+            0.4,
+            0.3
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Chiếc箕 cũ trong bảo tàng, rồi đứa trẻ Sanka khi tên họ được nói ra."
     },
     {
       "label": "2",
@@ -122,7 +214,19 @@
           "quote": true
         }
       ],
-      "value": "2"
+      "value": "2",
+      "photo": [
+        {
+          "pick": "9-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        }
+      ],
+      "cut": "hard",
+      "why": "Thẻ mục 2 trên ảnh nhóm người Ainu năm 1904."
     },
     {
       "label": "2つ目",
@@ -133,7 +237,35 @@
           "text": "女性は大人になると、口のまわりに入れ墨を入れました。",
           "say": "じょせいはおとなになると、くちのまわりにいれずみをいれました。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "8-13",
+          "move": "rise",
+          "focus": [
+            0.5,
+            0.4
+          ]
+        },
+        {
+          "pick": "8-12",
+          "move": "pan-right",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "10-2",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.22
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Tranh lễ tiễn hồn gấu, rồi người phụ nữ Ainu có hình xăm quanh miệng."
     },
     {
       "label": "2つ目",
@@ -148,7 +280,35 @@
           "say": "にせんじゅうきゅうねん、にほんはほうりつではじめて、かれらをせんじゅうみんぞくとみとめました。"
         },
         "その人々こそ、アイヌ民族です。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "9-14",
+          "move": "pan-right",
+          "focus": [
+            0.5,
+            0.4
+          ]
+        },
+        {
+          "pick": "12-4",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "12-20",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Thanh niên Ainu thời Minh Trị, rồi điệu múa Ainu hôm nay ở Upopoy."
     },
     {
       "label": "3",
@@ -160,7 +320,19 @@
           "quote": true
         }
       ],
-      "value": "3"
+      "value": "3",
+      "photo": [
+        {
+          "pick": "13-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "cut": "hard",
+      "why": "Thẻ mục 3 trên ảnh thành Shuri."
     },
     {
       "label": "3つ目",
@@ -171,7 +343,35 @@
           "text": "首里城を都に、中国との貿易で栄えた国です。",
           "say": "しゅりじょうをみやこに、ちゅうごくとのぼうえきでさかえたくにです。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "14-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        },
+        {
+          "pick": "13-4",
+          "move": "pan-right",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "14-5",
+          "move": "rise",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Vua Shō Shin, thành Shuri, rồi tàu tiến cống sang nhà Minh."
     },
     {
       "label": "3つ目",
@@ -186,7 +386,47 @@
           "say": "がっこうでは、ほうげんをはなしたこどもが、くびからほうげんふだをさげさせられます。"
         },
         "その王国の名前は、琉球です。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "16-2",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "16-7",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        },
+        {
+          "pick": "17-6",
+          "move": "pan-right",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "18-5",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Thành Shuri xưa, lính Minh Trị ở cổng thành năm 1879, tấm方言札, rồi phụ nữ Lưu Cầu xưa."
     }
-  ]
+  ],
+  "music": {
+    "pick": "19-1",
+    "volume": 0.7
+  }
 }

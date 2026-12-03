@@ -169,7 +169,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 24/11/2026 | 史上最悪の大災害 第10位 タイタニック号の沈没 | Titanic và người Nhật duy nhất sống sót | #67 | — |
 | 24/11/2026 | 史上最悪の大災害 第9位 ニオス湖の悲劇 | Hồ Nyos: khí độc giết hơn 1.700 người trong một đêm | #76 | — |
 
-## Đồ dùng (13 video)
+## Đồ dùng (16 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -186,6 +186,9 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 28/11/2026 | トップ3！いつの間にか消えた日本のチェーン店 | Kênh đồ dùng: 3 chuỗi cửa hàng biến mất (Kozo Sushi, Cowboy Kazoku, Glicoa) | #106 | `2026-11-28-kieta-chain-top3` |
 | 2/12/2026 | 昭和に食べてた懐かしのアイス8選（5〜8） | Kênh đồ dùng, video tự làm mỗi sáng từ hộp video mẫu: 4 cây kem thời Showa (Delicious, Akagi Shigure, 3色トリノ, Lady Borden) | #134 | `2026-12-02-showa-ice-5-8` |
 | 3/12/2026 | ガキの頃ばぁちゃん家で食ったなんか不味いお菓子8選（1〜4） | Kênh đồ dùng, video tự làm mỗi sáng từ hộp video mẫu: 4 món bánh kẹo 'dở' ở nhà bà (生姜せんべい, 一口マグロ, 動物ヨーチ, 甘食) | #146 | `2026-12-03-baachan-okashi-1-4` |
+| 3/12/2026 | 今より、昭和の方が恵まれていたこと3選 | Kênh đồ dùng, dạng mới theo kênh @不思議な探究者 (khung `showa`, làm lại video mẫu bằng ảnh của mình): 3 cái thời Showa sướng hơn bây giờ (giá sinh hoạt rẻ, việc làm suốt đời, lương hưu và lãi tiết kiệm 8%) | #155 | `2026-12-03-showa-megumare` |
+| 3/12/2026 | バブル時代には当たり前だった、今では信じられないこと3選 | Kênh đồ dùng, dạng mới (khung `showa`): 3 chuyện thời bong bóng (sinh viên được mời đi Hawaii, アッシー・メッシー・ミツグくん, lãi tiết kiệm 6,08%) | #156 | `2026-12-03-bubble-shinjirarenai` |
+| 3/12/2026 | 日本に実在した、幻の民族3選 | Kênh đồ dùng, dạng mới (khung `showa`): 3 dân tộc 'biến mất' ở Nhật (Sanka, Ainu, Lưu Cầu) | #157 | `2026-12-03-maboroshi-minzoku` |
 
 ## Kinh tế: giải thích chuyện tiền (1 video)
 

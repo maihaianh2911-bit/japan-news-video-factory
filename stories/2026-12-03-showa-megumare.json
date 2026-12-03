@@ -3,7 +3,7 @@
   "title": "今より、昭和の方が恵まれていたこと3選",
   "date": "2026-12-03",
   "issue": 155,
-  "style": "nazo",
+  "style": "showa",
   "pace": {
     "speed": 1.25,
     "line_pause": 0.05,
@@ -12,7 +12,8 @@
   "voice": 2.4,
   "fx": {
     "motion": true,
-    "text": true
+    "text": true,
+    "enhance": true
   },
   "keywords": [
     "0%",
@@ -62,7 +63,18 @@
           "say": "いまより、しょうわのほうがめぐまれていたこと、さんせん。",
           "quote": true
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "8-8",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        }
+      ],
+      "why": "Mở đầu: phố Ginza năm 1962 ảnh dọc sắc nét, tiêu đề vàng-đỏ ở giữa."
     },
     {
       "label": "1",
@@ -74,7 +86,19 @@
           "quote": true
         }
       ],
-      "value": "1"
+      "value": "1",
+      "photo": [
+        {
+          "pick": "3-2",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.5
+          ]
+        }
+      ],
+      "cut": "hard",
+      "why": "Thẻ mục 1 trên ảnh hàng rau thời Showa tối đi, tiếng đùng."
     },
     {
       "label": "暮らしのお金",
@@ -85,7 +109,27 @@
           "text": "1973年からの10年間、70歳以上の医療費は、無料でした。",
           "say": "せんきゅうひゃくななじゅうさんねんからのじゅうねんかん、ななじゅっさいいじょうのいりょうひは、むりょうでした。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "1-4",
+          "move": "pan-right",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "5-1",
+          "move": "pan-left",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Đi chợ không thuế, rồi phòng chờ bệnh viện có người già."
     },
     {
       "label": "暮らしのお金",
@@ -99,7 +143,27 @@
           "text": "今は、その15倍近い、53万5800円です。",
           "say": "いまは、そのじゅうごばいちかい、ごじゅうさんまんごせんはっぴゃくえんです。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "6-9",
+          "move": "pan-right",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "7-13",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Sinh viên thi năm xưa, rồi giảng đường Đại học Tokyo hôm nay."
     },
     {
       "label": "2",
@@ -111,7 +175,19 @@
           "quote": true
         }
       ],
-      "value": "2"
+      "value": "2",
+      "photo": [
+        {
+          "pick": "8-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        }
+      ],
+      "cut": "hard",
+      "why": "Thẻ mục 2 trên ảnh người đi làm chen ở sân ga."
     },
     {
       "label": "仕事の安定",
@@ -120,14 +196,62 @@
         "一度会社に入れば、定年まで勤め上げるのが当たり前。",
         "長く勤めるほど給料が上がり、役職もついてきました。",
         "夏と冬のボーナスに、社宅や社員旅行まで、会社が用意してくれました。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "9-3",
+          "move": "pan-right",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "9-1",
+          "move": "pan-left",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "11-5",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.65
+          ]
+        },
+        {
+          "pick": "10-20",
+          "move": "pan-right",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Văn phòng năm 1962, rồi phát thưởng, rồi tiệc du lịch công ty."
     },
     {
       "label": "仕事の安定",
       "headline": "一生面倒を見てくれる",
       "lines": [
         "「会社が一生面倒を見てくれる」。そう信じて働けた時代です。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "9-10",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Nhóm nhân viên áo vest đứng cười: tin công ty lo cả đời."
     },
     {
       "label": "3",
@@ -139,7 +263,19 @@
           "quote": true
         }
       ],
-      "value": "3"
+      "value": "3",
+      "photo": [
+        {
+          "pick": "14-20",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "cut": "hard",
+      "why": "Thẻ mục 3 trên ảnh hai người ngồi nhìn ra vườn trong nhà cũ, tối đi."
     },
     {
       "label": "老後のお金",
@@ -157,7 +293,35 @@
           "text": "10年預ければ、お金は2倍以上になりました。",
           "say": "じゅうねんあずければ、おかねはにばいいじょうになりました。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "14-6",
+          "move": "pan-right",
+          "focus": [
+            0.5,
+            0.55
+          ]
+        },
+        {
+          "pick": "15-2",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.45
+          ]
+        },
+        {
+          "pick": "16-6",
+          "move": "rise",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Hai bà cụ trong nhà cũ, quầy bưu điện năm 1980, rồi bảng lãi định kỳ 10 năm gấp đôi."
     },
     {
       "label": "老後のお金",
@@ -167,9 +331,48 @@
         {
           "text": "2019年には、老後に2000万円足りないという国の報告書が、大騒ぎになりました。",
           "say": "にせんじゅうきゅうねんには、ろうごににせんまんえんたりないというくにのほうこくしょが、おおさわぎになりました。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "17-14",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
         },
+        {
+          "pick": "18-1",
+          "move": "push-in",
+          "fit": "contain"
+        }
+      ],
+      "cut": "fade",
+      "why": "Sổ tiết kiệm ra khỏi máy ATM hôm nay, rồi trang báo 'về già 2000 vạn yên không đủ'."
+    },
+    {
+      "label": "老後のお金",
+      "headline": "当たり前だと思っていた",
+      "lines": [
         "あの頃の親たちは、それが当たり前だと思っていたのです。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "2-1",
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Kết: bữa cơm gia đình Showa quanh bàn thấp."
     }
-  ]
+  ],
+  "music": {
+    "pick": "20-4",
+    "volume": 0.7
+  }
 }
