@@ -1278,7 +1278,8 @@ def showa_card_shade():
 
 def showa_card(beat, image):
     """"showa": a chapter card on the scene's own picture, darkened: 「1つ目」 in white over a short red rule, the
-    item's name under it in big yellow gothic with a heavy black outline. Each comes in with the hit of the sound."""
+    item's name under it in big yellow gothic with a heavy black outline. Both stand from the first frame of the card,
+    with the hit of the sound: a card read as 「1つ目。」 lasts about a second, too short for words that rise in."""
     number = beat.value.strip()
     chapter = f"{number}つ目" if number.isdigit() else number
     parts = [("fixed", showa_card_shade(), (0, 0), 0)]
@@ -1293,9 +1294,9 @@ def showa_card(beat, image):
         for row_index, row in enumerate(words.splitlines()):
             d.text((W // 2, 890 + row_index * (size + 24)), row, font=face_of("Sans", size, True),
                    fill=SHOWA_YELLOW, anchor="mt", stroke_width=12, stroke_fill="#000000")
-    parts.append(piece("row", head, 0))
+    parts.append(piece("fixed", head))
     if beat.headline:
-        parts.append(piece("row", name, 1))
+        parts.append(piece("fixed", name))
     return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), [part for part in parts if part]
 
 
