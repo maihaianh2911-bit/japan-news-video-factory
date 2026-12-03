@@ -28,6 +28,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [buddhist](buddhist/README.md) | 2 |
 | [butsudan](butsudan/README.md) | 1 |
 | [chikuho-tanko](chikuho-tanko/README.md) | 1 |
+| [chung-juyung](chung-juyung/README.md) | 7 |
 | [corinth](corinth/README.md) | 1 |
 | [dagashiya](dagashiya/README.md) | 1 |
 | [daigo](daigo/README.md) | 2 |
@@ -66,6 +67,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [hokuto-kensuke](hokuto-kensuke/README.md) | 10 |
 | [honda-soichiro](honda-soichiro/README.md) | 16 |
 | [honnoji](honnoji/README.md) | 2 |
+| [hyundai](hyundai/README.md) | 8 |
 | [ichikawa-danjuro](ichikawa-danjuro/README.md) | 2 |
 | [iijima-ai](iijima-ai/README.md) | 2 |
 | [ikenami-shino](ikenami-shino/README.md) | 2 |
@@ -105,6 +107,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [kobayashi-mao](kobayashi-mao/README.md) | 3 |
 | [kokkai](kokkai/README.md) | 3 |
 | [kokyo](kokyo/README.md) | 2 |
+| [korea-history](korea-history/README.md) | 5 |
 | [kudaka](kudaka/README.md) | 7 |
 | [kudo-shizuka](kudo-shizuka/README.md) | 2 |
 | [kumamoto-2026](kumamoto-2026/README.md) | 2 |

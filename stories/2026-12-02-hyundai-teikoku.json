@@ -1,7 +1,7 @@
 {
  "title": "ヒュンダイ帝国の誕生 牛を盗んだ若者から世界の自動車メーカーへ",
  "date": "2026-12-02",
- "stage": "find",
+ "stage": "render",
  "issue": 152,
  "style": "band",
  "kicker": "企業の物語",
@@ -55,7 +55,7 @@
  "scenes": [
   {
    "label": "生みの親",
-   "era": "1930年代",
+   "era": "創業者",
    "headline": "家の牛を盗んで\n汽車の切符を",
    "lines": [
     {
@@ -63,11 +63,38 @@
      "say": "ヒュンダイの生みの親・チョンジュヨンは、家の牛を盗んで汽車の切符を買い、貧しさから逃げ出しました。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "29-2",
+     "move": "push-in",
+     "focus": [
+      0.68,
+      0.25
+     ]
+    },
+    {
+     "pick": "12-8",
+     "move": "pan-right",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "pick": "13-13",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "why": "Mở bằng ông Chung Ju-yung già bên con bò (1998), rồi người nông dân Triều Tiên cày với bò, rồi ga Keijo (Seoul) khi nói mua vé tàu."
   },
   {
    "label": "米の配達",
-   "era": "ソウル",
+   "era": "1930年代",
    "headline": "泥まみれの\n米の配達から",
    "lines": [
     {
@@ -76,7 +103,36 @@
     },
     "資金を待つ経営者と違い、この男には、とてつもない危険を引き受ける度胸がありました。"
    ],
-   "cut": "fade"
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "14-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    },
+    {
+     "pick": "1-4",
+     "fit": "contain",
+     "move": "push-in"
+    },
+    {
+     "pick": "9-1",
+     "move": "push-in",
+     "focus": [
+      0.52,
+      0.17
+     ]
+    },
+    {
+     "pick": "1-20",
+     "fit": "contain",
+     "move": "push-in"
+    }
+   ],
+   "why": "Phố Seoul thập niên 1930, mô hình chàng trai giao gạo bằng xe đạp ở nhà tưởng niệm, rồi ảnh Chung thời trẻ khi nói về lòng gan dạ."
   },
   {
    "label": "再建",
@@ -88,7 +144,34 @@
      "say": "無口で容赦のない執念で、小さなこめやと自動車の修理工場から、戦争で焼け野原になった国を造り直す役目を背負うまでになります。"
     }
    ],
-   "cut": "fade"
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "9-4",
+     "move": "push-in",
+     "focus": [
+      0.51,
+      0.0
+     ]
+    },
+    {
+     "pick": "18-1",
+     "move": "pan-right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "19-5",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "why": "Chung đội mũ phớt thời lập nghiệp, Seoul tan hoang sau chiến tranh, rồi ngày khánh thành cao tốc Seoul–Busan khi nói xây lại đất nước."
   },
   {
    "label": "帝国へ",
@@ -97,17 +180,55 @@
    "lines": [
     "ここから、ヒュンダイ帝国の誕生を、一気に振り返ります。"
    ],
-   "cut": "flash"
+   "cut": "flash",
+   "photo": [
+    {
+     "pick": "26-11",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "why": "Toàn cảnh nhà máy và cảng Ulsan của Hyundai khi nói 'đế chế Hyundai'."
   },
   {
    "label": "賭け",
-   "era": "1970年代",
+   "era": "1970〜80年代",
    "headline": "華やかさではなく\n命がけの賭け",
    "lines": [
     "自動車でのヒュンダイの飛躍は、華やかさから始まったのではありません。",
     "偏見を消し、自分たちの車の信頼を証明する、命がけの賭けだったのです。"
    ],
-   "cut": "slide"
+   "cut": "slide",
+   "photo": [
+    {
+     "pick": "20-5",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    },
+    {
+     "pick": "21-7",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    },
+    {
+     "pick": "22-3",
+     "move": "pan-left",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "why": "Chiếc Pony đầu tiên, chiếc Excel cũ ở Mỹ khi nói bị coi thường, rồi dây chuyền lắp ráp khi nói ván cược."
   },
   {
    "label": "保証",
@@ -118,18 +239,90 @@
     "アメリカで、車に10年という、とてつもない保証をつけたのです。",
     "この無謀な一手が、あらゆる疑いを吹き飛ばし、ヒュンダイを一躍時代の主役にして、世界で最も力のある自動車メーカーのひとつへ押し上げました。"
    ],
-   "cut": "zoom"
+   "cut": "zoom",
+   "photo": [
+    {
+     "pick": "24-3",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    },
+    {
+     "pick": "23-4",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "depth": false
+    },
+    {
+     "pick": "25-4",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "27-11",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    }
+   ],
+   "why": "Sonata 1999, quảng cáo bảo hành 10 năm ở Mỹ, đại lý Hyundai ở Mỹ đầy xe khi nói thổi bay nghi ngờ, rồi chiếc Ioniq 5 hôm nay."
   },
   {
    "label": "教え",
-   "era": "1998年",
+   "era": "教え",
    "headline": "牛を盗んだ\n若者から",
    "lines": [
     "牛を盗んで家を飛び出した若者から始まったヒュンダイの歩みは、燃えるような教えを残しています。",
     "偉大さは、完璧さから始まるのではありません。",
     "勇気から始まり、黙って耐え抜く強さで、逆境を、世界をひれ伏させる力に変えるのです。"
    ],
-   "cut": "dip"
+   "cut": "dip",
+   "photo": [
+    {
+     "pick": "29-4",
+     "fit": "contain",
+     "move": "push-in"
+    },
+    {
+     "pick": "9-1",
+     "move": "push-in",
+     "focus": [
+      0.52,
+      0.17
+     ]
+    },
+    {
+     "pick": "9-17",
+     "move": "push-in",
+     "focus": [
+      0.42,
+      0.3
+     ]
+    },
+    {
+     "pick": "26-10",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "why": "Chung năm 1998 bên con bò (lia từ con bò sang ông) gợi lại câu trộm bò, Chung thời trẻ, Chung cười bên quả địa cầu khi nói bài học, rồi cảng xuất khẩu đầy xe khi nói khiến cả thế giới cúi đầu."
   }
- ]
+ ],
+ "music": {
+  "pick": "31-1",
+  "volume": 0.7
+ }
 }

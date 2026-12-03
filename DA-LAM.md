@@ -149,7 +149,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 01/12/2026 | 顔を食べさせるヒーローを描き続けた、やなせたかし | Yanase Takashi: từ cái đói thời chiến và người em tử trận đến Anpanman cho người đói ăn chính khuôn mặt mình | #131 | `2026-12-01-yanase-anpanman` |
 | 02/12/2026 | あなたに褒められたくて 高倉健と母 | Takakura Ken cả đời đóng phim chỉ để được mẹ khen, mẹ chưa từng khen; không kịp đưa tang, cắn xương mẹ; cuối sách gọi mẹ | #140 | `2026-12-02-takakura-haha` |
 
-## Doanh nhân, chính trị gia (6 video; một kênh với các video tập đoàn từ 30/11/2026)
+## Doanh nhân, chính trị gia (7 video; một kênh với các video tập đoàn từ 30/11/2026)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -159,6 +159,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 30/11/2026 | ホンダの生みの親 本田宗一郎 | Cha đẻ của Honda: bị Toyota trả hàng, động đất, bộ chặn cửa, rồi thắng F1 | #115 | `2026-11-30-honda-soichiro` |
 | 30/11/2026 | トヨタ帝国の誕生 織機工場の片隅から世界一へ | Toyota từ góc xưởng dệt thành đế chế: ý "cắt bỏ mọi lãng phí", Kaizen, Just-In-Time, "xe không bao giờ hỏng" (kiểu viết 7B, theo video mẫu chủ kênh gửi) | #116 | `2026-11-30-toyota-teikoku` |
 | 01/12/2026 | ソニー帝国の誕生 焼け跡の一室からハリウッドへ | Sony từ căn phòng trong tòa bách hóa sót lại sau bom đạn: chỉ làm thứ công ty lớn không đụng tới (transistor, Walkman), rồi mua cả Hollywood (kiểu viết 7B, không có video mẫu) | #130 | `2026-12-01-sony-teikoku` |
+| 02/12/2026 | ヒュンダイ帝国の誕生 牛を盗んだ若者から世界の自動車メーカーへ | Cha đẻ Hyundai Chung Ju-yung trộm bò bỏ nhà đi, từ giao gạo thành đế chế; ván cược bảo hành 10 năm ở Mỹ năm 1999 (kiểu viết 7B, dịch giữ nguyên kịch bản video mẫu chủ kênh gửi) | #152 | `2026-12-02-hyundai-teikoku` |
 
 ## Thảm họa (2 video)
 
