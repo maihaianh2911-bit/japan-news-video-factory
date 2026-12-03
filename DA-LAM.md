@@ -99,7 +99,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 02/12/2026 | 西城秀樹が亡くなって8年、妻と3人の子どもの今 | Series kênh 3: gia đình Saijo Hideki 8 năm sau khi ông mất — đột quỵ 2003, chống gậy hát YOUNG MAN, con trai 14 tuổi khiêng quan tài, 2025 mặc đồ của cha hát Blue Sky Blue | #141 | `2026-12-02-saijo-hideki-8nen` |
 | 02/12/2026 | 中山美穂が亡くなって2年、妹と一人息子の今 | Series kênh 3: em gái Shinobu và con trai của Nakayama Miho 2 năm sau khi chị mất — con ở lại Paris năm 2014, Shinobu đưa chị về nhà và gọi cháu về sau 10 năm, cháu gọi dì "Bu-chan?" và nắm tay mẹ, dì gói onigiri cho cháu mang về, Obon 2026 nướng bánh táo của chị, cháu nhắn "ありがとう！" | #145 | `2026-12-02-nakayama-miho-2nen` |
 
-## Lịch sử (23 video)
+## Lịch sử (24 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -126,6 +126,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 | 01/12/2026 | 第二次上田合戦 二千五百で三万八千を足止めした真田昌幸 | Sanada Masayuki 2.500 quân giữ chân 38.000 quân Hidetada, khiến ông trễ trận Sekigahara | #122 | `2026-11-30-ueda-gassen` |
 | 02/12/2026 | 16人で稲葉山城を乗っ取った竹中半兵衛 | Takenaka Hanbei chiếm thành Inabayama chỉ với 16 người, rồi trả thành và vào núi ở ẩn | #138 | `2026-12-02-hanbei-inabayama` |
 | 02/12/2026 | 「敵に塩を送る」謙信と信玄 | Câu "gửi muối cho kẻ thù" sinh ra từ chuyện Kenshin bán muối cho nước của kẻ thù Shingen khi Kai bị cắt muối; Shingen dặn con dựa vào Kenshin, Kenshin khóc khi Shingen mất; Matsumoto nay vẫn có chợ あめ市 | #147 | `2026-12-02-kenshin-shio` |
+| 03/12/2026 | 明治5年、12月が2日で終わった年 | Video lịch sử thuần đầu tiên (Minh Trị): năm Minh Trị 5 — Thiên hoàng ăn thịt bò, 10 người áo trắng xông vào Hoàng cung, Ginza cháy thành phố gạch, ai cũng phải đi học, tàu hỏa 53 phút; rồi chính phủ đột ngột đổi lịch, tháng 12 chỉ có 2 ngày (bớt 2 tháng lương quan chức) | #158 | `2026-12-03-meiji5-koyomi` |
 
 ## Luật ngầm (1 video)
 
