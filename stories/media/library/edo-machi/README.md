@@ -22,3 +22,5 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `yuya-otoko-ai.jpg` | Tranh minh họa (có lẽ AI) người đàn ông đóng khố bước vào nhà tắm, đã cắt khổ dọc | 476×963 | jk-tokyo.tv | 2026-12-02-edo-dokushin |
 | `sonryoya-ai.jpg` | Tranh (có lẽ AI) tiệm cho thuê đồ: chủ tiệm đưa vải cho khách | 1029×800 | nol-share.com | 2026-12-02-edo-dokushin |
 | `hiroshige-okitsu-ninsoku.jpg` | Hiroshige 東海道 興津: phu khiêng kiệu đóng khố lội sông, khổ ngang | 1466×932 | kanazawabunko.net | 2026-12-02-edo-dokushin |
+| `asakusa-ichi-hiroshige.jpg` | Tranh Hiroshige chợ Asakusa lúc chiều, chùa đỏ và đám đông, khổ dọc | 1200×1800 | note.com | 2026-12-03-meiji5-koyomi |
+| `asakusa-toshinoichi-balcony.jpg` | Tranh 'Edo jiman 36 kyō: chợ cuối năm Asakusa': người đàn ông trên ban công nhìn dòng người chen chúc, khổ dọc | 1211×1754 | library.metro.tokyo.lg.jp | 2026-12-03-meiji5-koyomi |

@@ -29,6 +29,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [bubble](bubble/README.md) | 10 |
 | [buddhist](buddhist/README.md) | 2 |
 | [butsudan](butsudan/README.md) | 1 |
+| [calendar-today](calendar-today/README.md) | 2 |
 | [chikuho-tanko](chikuho-tanko/README.md) | 1 |
 | [chung-juyung](chung-juyung/README.md) | 7 |
 | [corinth](corinth/README.md) | 1 |
@@ -44,7 +45,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [edo-furiuri](edo-furiuri/README.md) | 4 |
 | [edo-ishi](edo-ishi/README.md) | 1 |
 | [edo-kodomo](edo-kodomo/README.md) | 2 |
-| [edo-machi](edo-machi/README.md) | 16 |
+| [edo-machi](edo-machi/README.md) | 18 |
 | [edo-nagaya](edo-nagaya/README.md) | 4 |
 | [edo-onna](edo-onna/README.md) | 5 |
 | [edo-tabemono](edo-tabemono/README.md) | 24 |
@@ -57,6 +58,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [gakushuin](gakushuin/README.md) | 4 |
 | [gassho](gassho/README.md) | 1 |
 | [gifu-castle](gifu-castle/README.md) | 4 |
+| [gyoja](gyoja/README.md) | 2 |
 | [gyukaku](gyukaku/README.md) | 6 |
 | [hamaie-ryuichi](hamaie-ryuichi/README.md) | 2 |
 | [hanae-mori](hanae-mori/README.md) | 1 |
@@ -64,7 +66,6 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [hieizan](hieizan/README.md) | 2 |
 | [hikiage](hikiage/README.md) | 4 |
 | [hiraga-gennai](hiraga-gennai/README.md) | 1 |
-| [hirata-atsutane](hirata-atsutane/README.md) | 2 |
 | [hisahito](hisahito/README.md) | 8 |
 | [hisai-omimai](hisai-omimai/README.md) | 18 |
 | [hojo-ujiyasu](hojo-ujiyasu/README.md) | 1 |
@@ -79,7 +80,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [image-mood](image-mood/README.md) | 11 |
 | [imperial-family](imperial-family/README.md) | 17 |
 | [inabayama-1564](inabayama-1564/README.md) | 2 |
-| [inaka](inaka/README.md) | 3 |
+| [inaka](inaka/README.md) | 2 |
 | [interiors](interiors/README.md) | 1 |
 | [ise-jingu](ise-jingu/README.md) | 5 |
 | [ishida-mitsunari](ishida-mitsunari/README.md) | 1 |
@@ -96,7 +97,6 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [kanie-keizo](kanie-keizo/README.md) | 1 |
 | [karuizawa](karuizawa/README.md) | 1 |
 | [kashiwagi-yukiko](kashiwagi-yukiko/README.md) | 5 |
-| [katsugoro](katsugoro/README.md) | 3 |
 | [katsumi-sayuri](katsumi-sayuri/README.md) | 4 |
 | [kawasemi](kawasemi/README.md) | 1 |
 | [keitai](keitai/README.md) | 2 |
@@ -128,6 +128,12 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [matsudaira-nobuyasu](matsudaira-nobuyasu/README.md) | 1 |
 | [matsumoto-ameichi](matsumoto-ameichi/README.md) | 3 |
 | [matsushita-konosuke](matsushita-konosuke/README.md) | 9 |
+| [meiji-bunmei-kaika](meiji-bunmei-kaika/README.md) | 5 |
+| [meiji-gun](meiji-gun/README.md) | 1 |
+| [meiji-kaireki](meiji-kaireki/README.md) | 3 |
+| [meiji-okane](meiji-okane/README.md) | 1 |
+| [meiji-tenno](meiji-tenno/README.md) | 1 |
+| [meiji-tetsudo](meiji-tetsudo/README.md) | 2 |
 | [michiko](michiko/README.md) | 9 |
 | [michiko-sayako](michiko-sayako/README.md) | 5 |
 | [miura-kihara](miura-kihara/README.md) | 9 |
@@ -221,7 +227,6 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [unagi](unagi/README.md) | 5 |
 | [unzen-1991](unzen-1991/README.md) | 1 |
 | [us-auto](us-auto/README.md) | 2 |
-| [utsuro-bune](utsuro-bune/README.md) | 4 |
 | [warehouse](warehouse/README.md) | 1 |
 | [watabe-ken](watabe-ken/README.md) | 5 |
 | [yamanakako](yamanakako/README.md) | 1 |
