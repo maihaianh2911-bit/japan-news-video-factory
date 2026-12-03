@@ -16,7 +16,7 @@
   "enhance": true
  },
  "voice": 2.4,
- "stage": "find",
+ "stage": "render",
  "issue": 150,
  "searches": [
   "wiki:杉良太郎",
