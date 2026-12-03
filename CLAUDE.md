@@ -156,7 +156,7 @@ royal family), 10 (sports news), 11 (society news) and 12 (health) are made in `
 | 4 | Famous people B: one moving moment (since 2/12/2026; before, a whole life, `ts`) | block 6 (its rules of 2/12 win over "2 and 6") | `full` to start from | `[4. Người nổi tiếng B]` | the same |
 | 5 | History A: battles, "how was it done" | block 3 | `jidai` | `[5. Lịch sử A]` | nothing (Claude proposes) |
 | 6 | History B: everyday life in Edo | block 3B | `band` with `"gentle"` (since 3/12/2026) | `[6. Lịch sử B]` | nothing (Claude proposes) |
-| 7 | Business: one channel, two ways of writing | blocks 7 and 7B | `jidai` (7); 7B not settled (its first video is in `full`) | `[7. Doanh nghiệp]` (both ways of writing) | a model video for 7B when there is one |
+| 7 | Hoàng gia 2: the Japanese imperial family, from the owner's long videos (since 3/12/2026; before, business) | block 7H | chosen for the video (`band` on the first) | `[7. Hoàng gia 2]` | **a long video for every video** |
 | 8 | Japan's mysteries, top 3 | block 10 | `nazo` | `[8. Bí ẩn Nhật Bản top 3]` | **the AI pictures**, made from Claude's prompts |
 | 9 | Goods rankings (đồ dùng) | block 9 | `kami` | `[9. Đồ dùng]` | **a model video for every video** |
 | 13 | Crimes that shook Japan | block 11 | `jiken` | `[13. Vụ án chấn động]` | nothing (Claude proposes the case) |
@@ -360,7 +360,8 @@ deleted (common rule 18).
 | 4. Hidden rules | not a channel: asked of the owner | `日本の掟` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 5. Places | not a channel: asked of the owner | `あの場所の真実` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 6. Moving moments (biographies, `ts`, until 2/12/2026) | `[4. Người nổi tiếng B]` | `人物伝` | 1.3, 0.05, 0.15 | gentle piano, 0.7 |
-| 7. Business people, politicians | `[7. Doanh nghiệp]` | `創業者の物語` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 7H. Hoàng gia 2 (channel 7 since 3/12/2026) | `[7. Hoàng gia 2]` | `皇室秘話` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
+| 7. Business people, politicians (dropped 3/12/2026) | `[7. Doanh nghiệp]` | `創業者の物語` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 7B. Business empires (same channel as 7 since 30/11) | `[7. Doanh nghiệp]` | not settled (`企業の物語` to start from) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 9. Goods rankings (đồ dùng) | `[9. Đồ dùng]` | none on screen (`kami`) | 1.25, 0.05, 0.15 | a light, cheerful piece, 0.7 |
 | 10. Japan's mysteries, top 3 | `[8. Bí ẩn Nhật Bản top 3]` | none on screen (`nazo`) | 1.25, 0.05, 0.15 | a dark, quiet piece, 0.7 |
@@ -934,7 +935,38 @@ still hold, the thread and its models do not.
   whole-life rule (`2026-12-01-yanase-anpanman` #131, `2026-12-02-takakura-haha` #140, few views), then the
   one-moment videos from `2026-12-02-sugi-baimei` on.
 
-### 7. Business people and politicians — CHANNEL 7
+### 7H. Hoàng gia 2: the Japanese imperial family, retold from the owner's long videos — CHANNEL 7
+**Since 3/12/2026 channel 7 is no longer the business channel** (owner: "bỏ kênh doanh nhân này, chuyển kênh này
+thành hoàng gia 2, t sẽ gửi video dài cho m, m viết kịch bản dựng lại thành video của mình, có thể sử dụng 1 phần hình
+video tao gửi (mỗi lần k quá 5s, tránh trùng)"). Blocks 7 and 7B below are the dropped business channel, kept as a
+record; a G-SHOCK script written that day was dropped with it. The issue: `python tools/video_issue.py 7 …` (title
+`[7. Hoàng gia 2] …`; the old issues keep `[7. Doanh nghiệp]`).
+- **Must — what the owner sends**: a long video (the first: 「会うたびに嫌われた上皇后美智子さま 民間ご出身でも歓迎される
+  雅子さま」, 24 min, a Japanese YouTube channel of Masako's and Aiko's supporters, burnt-in captions). Claude reads
+  every caption (sheets of the caption band, "When the owner sends an original video", step 1), chooses the story,
+  writes the script in our own words, shows it, and builds only after the owner's yes. **One long video holds several
+  stories**: the owner, when the first gave one script, "video dài thế mà chỉ dựng còn 1 kịch bản thôi à": propose
+  the other stories of the same source as further scripts.
+- **Channel 1 is not touched by it** (owner: "kênh 1 nó tự làm kịch bản, còn m thì tao gửi, k ảnh hưởng"): channel 1
+  writes its own stories, this channel retells the owner's sources. A story already made on one is still not made on
+  the other (`DA-LAM.md`).
+- **Must — the source's pictures**: a clip or a still of the owner's video is used, **each at most 5 seconds and never
+  the same moment twice**, cropped clean of its captions, its title box and its pop-up words (`tools/video_frames.py`
+  for stills; ffmpeg for clips, as "Moving clips" says). A source's own label of a picture is checked: the first
+  source labels a 2024 funeral walk of Emperor Naruhito 「2000年、香淳皇后の大葬の礼」.
+- **Must — the source's claims**: the sources of this kind mix reported events with anonymous-blog rumours. The story
+  is built on what a paper or a book reported; a rumour of the source stays in at most one sentence, said as what
+  people whispered, and the caption's ※ note says it was never confirmed (common rule 10).
+- **The model** (the first script, approved on 3/12/2026, "kịch bản này ổn r, dựng đi"; 63.6 s at 1.25, 13
+  sentences; `say`: 喜久子 きくこ, 高松宮 たかまつのみや, 88歳 はちじゅうはっさい, 二太郎 にたろう): the 2000 funeral of
+  Empress Kōjun, Masako's short veil, Princess Kikuko (88) who had the right veil ready, then Kikuko's own words in her
+  book and in 婦人公論 of 22/1/2002 (「『二太郎』への期待が、雅子妃殿下に過度の心理的負担をお掛けするようなことがあっては
+  なりません」), and the end on Aiko turning 25 on 1/12/2026. `stories/2026-12-03-veil-kikuko.json`.
+- **The settings of the first video** (Claude's choices, until the owner says otherwise): `band` (the source's pictures
+  are landscape), `"kicker": "皇室秘話"`, the `masthead` the name of the incident; pace 1.25 / 0.05 / 0.15, `"voice":
+  2.4`, the owner's flute at 0.7 (the flute is the royal channels' music).
+
+### 7. Business people and politicians — DROPPED 3/12/2026 (was channel 7)
 **The business topic is one channel since 30/11/2026** (owner, asked whether the two business channels should become
 one: "ok chốt, gộp 2 kênh vào nhau"; Claude's reasons, given before: the two branches drew on the same few dozen
 companies and founders everyone knows, so they would run out of stories and tell the same ones; the three videos of the
@@ -1077,7 +1109,7 @@ ko quá 10%, thường lướt đi ngay"; a Walkman trial was turned down, "ko h
 - **To start from** (the look, not a must): the `band` frame with the narrator `shiba` and the title
   「…の生みの親」 as `masthead`, as on the first video above.
 
-### 7B. Business empires (business, branch B; one channel with block 7 since 30/11/2026) — CHANNEL 7
+### 7B. Business empires (business, branch B; one channel with block 7 since 30/11/2026) — DROPPED 3/12/2026 (was channel 7)
 This kind is **branch B of the business topic**: how a big Japanese company became an empire (branch A, "the father
 of …", a founder's blows and comebacks, is block 7; a story stands in one branch only). Its rules were set on
 30/11/2026 by the owner's steps (owner: "tập đoàn lớn nhật bản, toyota đã từng suýt phá sản v...v"; then, sending a

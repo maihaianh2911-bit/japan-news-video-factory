@@ -36,7 +36,7 @@ CHANNELS = {
     4: ("Người nổi tiếng B", NEWS, "f9d0c4", "Tiểu sử: cả đời một người theo một sợi chỉ"),
     5: ("Lịch sử A", NEWS, "8b4513", "Một trận đánh, một mưu kế kể như 'làm thế nào', khung jidai"),
     6: ("Lịch sử B", NEWS, "c5a572", "Đời sống thời Edo"),
-    7: ("Doanh nghiệp", NEWS, "0e8a16", "Người sáng lập và đế chế các công ty Nhật"),
+    7: ("Hoàng gia 2", NEWS, "0e8a16", "Hoàng gia Nhật từ video dài chủ kênh gửi (từ 3/12/2026; trước là Doanh nghiệp)"),
     8: ("Bí ẩn Nhật Bản top 3", NEWS, "3a3a3a", "調べてはいけない日本の秘密3選, khung nazo"),
     9: ("Đồ dùng", NEWS, "fbca04", "Xếp hạng 神商品 của Daiso, Seria, 3COINS…, khung kami"),
     10: ("Tin thể thao", REMIX, "0052cc", "Tin thể thao mới nhất (tin-tuc/)"),
