@@ -1,91 +1,403 @@
 {
-  "title": "明治5年、12月が2日で終わった年",
-  "date": "2026-12-03",
-  "stage": "find",
-  "issue": 158,
-  "style": "jidai",
-  "kicker": "明治の物語",
-  "masthead": "明治5年 激動の1年",
-  "voice": 2.4,
-  "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15},
-  "fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance": true},
-  "scenes": [
-    {"label": "フック", "era": "明治5年", "headline": "皇居に\n10人が乱入",
-     "lines": [{"text": "明治天皇が牛肉を食べたと伝わったひと月後、白装束の男たち10人が、皇居に押し入りました。", "quote": true}]},
-    {"label": "行者の訴え", "era": "明治5年2月", "headline": "肉を食べ\n神が去った",
-     "lines": [{"text": "「外国人が来てから、日本人は肉ばかり食べ、神々の住む場所がなくなった」。男たちは、そう訴えました。", "say": "「がいこくじんがきてから、にほんじんはにくばかりたべ、かみがみのすむばしょがなくなった」。おとこたちは、そううったえました。"}]},
-    {"label": "門の銃声", "era": "明治5年2月", "headline": "4人が\nその場で死亡",
-     "lines": ["門を守る兵が撃ち、4人がその場で命を落とします。"]},
-    {"label": "変わる国", "era": "明治5年", "headline": "たった1年で\n別の国へ",
-     "lines": ["明治5年、日本は、この1年で、別の国に変わろうとしていました。"]},
-    {"label": "銀座", "era": "明治5年2月", "headline": "焼けた銀座は\nレンガの町へ",
-     "lines": ["2月、銀座が大火事で焼け野原になると、政府は、燃えないレンガの町に造りかえると決めます。"]},
-    {"label": "学校", "era": "明治5年8月", "headline": "すべての子が\n学校へ",
-     "lines": ["8月には学制が出され、すべての子どもが、学校に通うことになりました。"]},
-    {"label": "汽車", "era": "明治5年9月", "headline": "新橋から横浜\nわずか53分",
-     "lines": ["9月、天皇を乗せた汽車が新橋から横浜まで走り、歩けば一日がかりだった道を、53分で結びます。"]},
-    {"label": "改暦", "era": "明治5年11月", "headline": "突然の\n改暦",
-     "lines": ["そして11月9日、政府は突然、暦を西洋のものに変えると発表します。"]},
-    {"label": "元日", "era": "明治5年11月", "headline": "12月3日が\n元日に",
-     "lines": ["12月3日を、明治6年の1月1日にするというのです。"]},
-    {"label": "大騒ぎ", "era": "明治5年の暮れ", "headline": "年の瀬まで\nわずか3週間",
-     "lines": ["年の瀬まで、わずか3週間。年末の支払いも正月の支度も間に合わず、町は大騒ぎになります。"]},
-    {"label": "給料", "era": "明治5年", "headline": "役人の給料\n2か月分",
-     "lines": ["もう一つのねらいは、役人の給料を、2か月分浮かせることでした。"]},
-    {"label": "2日", "era": "明治5年12月", "headline": "12月は\nたった2日",
-     "lines": [{"text": "明治5年の12月は、1日と2日の、たった2日で終わりました。", "say": "めいじごねんのじゅうにがつは、ついたちとふつかの、たったふつかでおわりました。"}]},
-    {"label": "いま", "era": "現在", "headline": "2日しかない\n12月から",
-     "lines": ["いま私たちがめくっているカレンダーは、この2日しかない12月から始まっています。"]}
-  ],
-  "searches": [
-    "music:Gymnopédie Satie piano",
-    "wiki:明治天皇",
-    "wiki:御岳行者皇居侵入事件",
-    "wiki:牛鍋",
-    "wiki:銀座煉瓦街",
-    "wiki:学制",
-    "wiki:新橋停車場",
-    "wiki:国鉄150形蒸気機関車",
-    "wiki:明治改暦",
-    "wiki:明治通宝",
-    "wiki:大隈重信",
-    "wiki:山伏",
-    "web:明治天皇 写真 内田九一 1872 束帯 => a photograph of the young Meiji emperor in traditional court dress",
-    "web:明治天皇 肖像 写真 カラー化 => a colorized portrait photograph of the young emperor Meiji",
-    "web:牛鍋 錦絵 安愚楽鍋 => a woodblock print of people eating beef hot pot in Meiji Japan",
-    "web:山伏 古写真 明治 白装束 => an old photograph of Japanese mountain ascetics in white robes",
-    "web:御嶽行者 白装束 古写真 => Japanese pilgrims in white robes, old photograph",
-    "web:明治初期 皇居 門 古写真 => an old photograph of a gate of the imperial palace in Tokyo in the Meiji era",
-    "web:明治初期 兵士 古写真 近衛 => Japanese soldiers in early Meiji uniforms with rifles, old photograph",
-    "web:文明開化 錦絵 東京 => a colorful Meiji woodblock print of a busy Tokyo street with western buildings",
-    "web:銀座大火 明治5年 錦絵 => a Meiji period print of a great fire burning a town",
-    "web:銀座煉瓦街 錦絵 => a woodblock print of Ginza brick street with gas lamps and rickshaws",
-    "web:銀座煉瓦街 古写真 => an old photograph of brick buildings along a Meiji era Ginza street",
-    "web:学制 明治 小学校 錦絵 授業 => a Meiji woodblock print of children studying in a classroom",
-    "web:明治初期 寺子屋 小学校 古写真 子ども => an old photograph of Japanese school children in the Meiji era",
-    "web:鉄道開業 錦絵 新橋 横浜 => a woodblock print of the first steam train in Japan",
-    "web:高輪 蒸気車 錦絵 海岸 => a woodblock print of a steam train running along the seashore",
-    "web:新橋停車場 錦絵 汐留 => a woodblock print of Shimbashi railway station with a steam train and crowds",
-    "web:1号機関車 鉄道博物館 => the first steam locomotive of Japan displayed in a museum",
-    "web:改暦詔書 明治5年 => an old Japanese government decree document",
-    "web:明治6年 太陽暦 略暦 => an old Japanese calendar sheet for the year 1873",
-    "web:改暦弁 福沢諭吉 => an old Japanese book cover about the new calendar",
-    "web:歳の市 浮世絵 年の瀬 => a crowded year-end market in an ukiyo-e print",
-    "web:大晦日 掛取り 浮世絵 => merchants collecting debts at the end of the year in an ukiyo-e print",
-    "web:明治通宝 紙幣 => old Meiji era Japanese paper money",
-    "web:明治 太政官 役人 古写真 => Japanese government officials in the early Meiji era, old photograph",
-    "web:日めくりカレンダー 1月1日 写真 => a tear-off calendar showing January 1",
-    "web:カレンダー めくる 手 写真 => a hand turning the page of a wall calendar",
-    "jps:錦絵 鉄道",
-    "jps:銀座 煉瓦",
-    "jps:太陽暦",
-    "jps:歳の市",
-    "Kusakabe Kimbei pilgrims => a hand-colored photograph of Japanese pilgrims in white robes",
-    "web:巡礼 手彩色 古写真 明治 白装束 => a hand-colored photograph of Japanese pilgrims in white robes in the Meiji era",
-    "web:富士講 浮世絵 白装束 登山 => a woodblock print of pilgrims in white robes climbing Mount Fuji",
-    "web:大山詣 浮世絵 白装束 => a colorful woodblock print of pilgrims in white clothes on a pilgrimage",
-    "file:stories/media/2026-12-03-meiji5-koyomi/fuji-gyoja-a.jpg",
-    "file:stories/media/2026-12-03-meiji5-koyomi/fuji-gyoja-b.jpg",
-    "file:stories/media/2026-12-03-meiji5-koyomi/ryogoku-taika.jpg"
-  ]
+ "title": "明治5年、12月が2日で終わった年",
+ "date": "2026-12-03",
+ "stage": "find",
+ "issue": 158,
+ "style": "jidai",
+ "kicker": "明治の物語",
+ "masthead": "明治5年 激動の1年",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "music": {
+  "pick": "1-4",
+  "volume": 0.7
+ },
+ "scenes": [
+  {
+   "label": "フック",
+   "era": "明治5年",
+   "headline": "皇居に\n10人が乱入",
+   "lines": [
+    {
+     "text": "明治天皇が牛肉を食べたと伝わったひと月後、白装束の男たち10人が、皇居に押し入りました。",
+     "quote": true
+    }
+   ],
+   "photo": [
+    {
+     "pick": "2-1",
+     "move": "push-in",
+     "focus": [
+      0.55,
+      0.22
+     ]
+    },
+    {
+     "pick": "52-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.35
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Mở bằng ảnh thật Thiên hoàng Minh Trị trẻ trong quân phục (ai cũng nhận ra), rồi tranh màu đám đàn ông áo trắng."
+  },
+  {
+   "label": "行者の訴え",
+   "era": "明治5年2月",
+   "headline": "肉を食べ\n神が去った",
+   "lines": [
+    {
+     "text": "「外国人が来てから、日本人は肉ばかり食べ、神々の住む場所がなくなった」。男たちは、そう訴えました。",
+     "say": "「がいこくじんがきてから、にほんじんはにくばかりたべ、かみがみのすむばしょがなくなった」。おとこたちは、そううったえました。"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "50-1",
+     "move": "push-in",
+     "focus": [
+      0.55,
+      0.3
+     ]
+    },
+    {
+     "pick": "48-1",
+     "move": "push-in",
+     "focus": [
+      0.3,
+      0.45
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Lời than 'người Nhật toàn ăn thịt': tranh quán thịt bò thời Minh Trị, rồi cận cảnh những người áo trắng chống gậy."
+  },
+  {
+   "label": "門の銃声",
+   "era": "明治5年2月",
+   "headline": "4人が\nその場で死亡",
+   "lines": [
+    "門を守る兵が撃ち、4人がその場で命を落とします。"
+   ],
+   "photo": [
+    {
+     "pick": "19-1",
+     "move": "push-in",
+     "focus": [
+      0.25,
+      0.55
+     ]
+    }
+   ],
+   "cut": "flash",
+   "why": "Tiếng súng ở cổng: lóe sáng, rồi ảnh thật đội cận vệ năm 1872 cầm súng."
+  },
+  {
+   "label": "変わる国",
+   "era": "明治5年",
+   "headline": "たった1年で\n別の国へ",
+   "lines": [
+    "明治5年、日本は、この1年で、別の国に変わろうとしていました。"
+   ],
+   "photo": [
+    {
+     "pick": "20-2",
+     "move": "push-in",
+     "focus": [
+      0.78,
+      0.6
+     ]
+    }
+   ],
+   "cut": "page",
+   "why": "Lật sang cả năm Minh Trị 5: phố xá đổi khác, người mặc Âu phục bên người mặc kimono."
+  },
+  {
+   "label": "銀座",
+   "era": "明治5年2月",
+   "headline": "焼けた銀座は\nレンガの町へ",
+   "lines": [
+    "2月、銀座が大火事で焼け野原になると、政府は、燃えないレンガの町に造りかえると決めます。"
+   ],
+   "photo": [
+    {
+     "pick": "49-1",
+     "move": "push-in",
+     "focus": [
+      0.55,
+      0.45
+     ]
+    },
+    {
+     "pick": "21-5",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Cảnh cháy lớn ở Tokyo thời Minh Trị (tranh Kobayashi Kiyochika), rồi phố gạch mới với đèn khí và hoa anh đào."
+  },
+  {
+   "label": "学校",
+   "era": "明治5年8月",
+   "headline": "すべての子が\n学校へ",
+   "lines": [
+    "8月には学制が出され、すべての子どもが、学校に通うことになりました。"
+   ],
+   "photo": [
+    {
+     "pick": "51-1",
+     "move": "push-in",
+     "focus": [
+      0.55,
+      0.45
+     ]
+    }
+   ],
+   "cut": "hard",
+   "why": "Trường học kiểu mới: thầy giáo chỉ bảng tranh cho lũ trẻ."
+  },
+  {
+   "label": "汽車",
+   "era": "明治5年9月",
+   "headline": "新橋から横浜\nわずか53分",
+   "lines": [
+    "9月、天皇を乗せた汽車が新橋から横浜まで走り、歩けば一日がかりだった道を、53分で結びます。"
+   ],
+   "photo": [
+    {
+     "pick": "28-11",
+     "move": "push-in",
+     "focus": [
+      0.58,
+      0.45
+     ]
+    },
+    {
+     "pick": "27-17",
+     "move": "pan-left",
+     "focus": [
+      0.7,
+      0.55
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Ảnh thật nhà ga Shimbashi, rồi tranh đoàn tàu chạy dọc bờ biển Takanawa."
+  },
+  {
+   "label": "改暦",
+   "era": "明治5年11月",
+   "headline": "突然の\n改暦",
+   "lines": [
+    "そして11月9日、政府は突然、暦を西洋のものに変えると発表します。"
+   ],
+   "photo": [
+    {
+     "pick": "30-11",
+     "move": "push-in",
+     "focus": [
+      0.15,
+      0.5
+     ],
+     "depth": false
+    }
+   ],
+   "cut": "dip",
+   "why": "Bước ngoặt: tờ bố cáo của Thái chính quan đề ngày 9 tháng 11."
+  },
+  {
+   "label": "元日",
+   "era": "明治5年11月",
+   "headline": "12月3日が\n元日に",
+   "lines": [
+    "12月3日を、明治6年の1月1日にするというのです。"
+   ],
+   "photo": [
+    {
+     "pick": "30-9",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "depth": false
+    }
+   ],
+   "cut": "hard",
+   "why": "Cuốn lịch 'năm Minh Trị thứ 6' của nhà nước: năm mới đến sớm."
+  },
+  {
+   "label": "大騒ぎ",
+   "era": "明治5年の暮れ",
+   "headline": "年の瀬まで\nわずか3週間",
+   "lines": [
+    "年の瀬まで、わずか3週間。年末の支払いも正月の支度も間に合わず、町は大騒ぎになります。"
+   ],
+   "photo": [
+    {
+     "pick": "33-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.72
+     ]
+    },
+    {
+     "pick": "33-8",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.75
+     ]
+    }
+   ],
+   "cut": "slide",
+   "why": "Chợ cuối năm đông nghẹt, rồi dòng người chen chúc ở chợ cuối năm Asakusa: phố xá nháo nhào."
+  },
+  {
+   "label": "給料",
+   "era": "明治5年",
+   "headline": "役人の給料\n2か月分",
+   "lines": [
+    "もう一つのねらいは、役人の給料を、2か月分浮かせることでした。"
+   ],
+   "photo": [
+    {
+     "pick": "35-9",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "depth": false
+    }
+   ],
+   "cut": "fade",
+   "why": "Lương quan chức: tờ tiền giấy Meiji Tsūhō 1 yên in đúng năm 1872."
+  },
+  {
+   "label": "2日",
+   "era": "明治5年12月",
+   "headline": "12月は\nたった2日",
+   "lines": [
+    {
+     "text": "明治5年の12月は、1日と2日の、たった2日で終わりました。",
+     "say": "めいじごねんのじゅうにがつは、ついたちとふつかの、たったふつかでおわりました。"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "30-5",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "depth": false
+    }
+   ],
+   "cut": "dip",
+   "why": "Cuốn lịch của năm Minh Trị 5, năm có tháng Chạp chỉ 2 ngày."
+  },
+  {
+   "label": "いま",
+   "era": "現在",
+   "headline": "2日しかない\n12月から",
+   "lines": [
+    "いま私たちがめくっているカレンダーは、この2日しかない12月から始まっています。"
+   ],
+   "photo": [
+    {
+     "pick": "38-3",
+     "move": "push-in",
+     "focus": [
+      0.55,
+      0.4
+     ]
+    },
+    {
+     "pick": "37-16",
+     "move": "pull-back",
+     "focus": [
+      0.4,
+      0.4
+     ]
+    }
+   ],
+   "cut": "page",
+   "why": "Về hôm nay: bàn tay lật tờ lịch, rồi tờ lịch 'ngày 1 tháng 1'."
+  }
+ ],
+ "searches": [
+  "music:Gymnopédie Satie piano",
+  "wiki:明治天皇",
+  "wiki:御岳行者皇居侵入事件",
+  "wiki:牛鍋",
+  "wiki:銀座煉瓦街",
+  "wiki:学制",
+  "wiki:新橋停車場",
+  "wiki:国鉄150形蒸気機関車",
+  "wiki:明治改暦",
+  "wiki:明治通宝",
+  "wiki:大隈重信",
+  "wiki:山伏",
+  "web:明治天皇 写真 内田九一 1872 束帯 => a photograph of the young Meiji emperor in traditional court dress",
+  "web:明治天皇 肖像 写真 カラー化 => a colorized portrait photograph of the young emperor Meiji",
+  "web:牛鍋 錦絵 安愚楽鍋 => a woodblock print of people eating beef hot pot in Meiji Japan",
+  "web:山伏 古写真 明治 白装束 => an old photograph of Japanese mountain ascetics in white robes",
+  "web:御嶽行者 白装束 古写真 => Japanese pilgrims in white robes, old photograph",
+  "web:明治初期 皇居 門 古写真 => an old photograph of a gate of the imperial palace in Tokyo in the Meiji era",
+  "web:明治初期 兵士 古写真 近衛 => Japanese soldiers in early Meiji uniforms with rifles, old photograph",
+  "web:文明開化 錦絵 東京 => a colorful Meiji woodblock print of a busy Tokyo street with western buildings",
+  "web:銀座大火 明治5年 錦絵 => a Meiji period print of a great fire burning a town",
+  "web:銀座煉瓦街 錦絵 => a woodblock print of Ginza brick street with gas lamps and rickshaws",
+  "web:銀座煉瓦街 古写真 => an old photograph of brick buildings along a Meiji era Ginza street",
+  "web:学制 明治 小学校 錦絵 授業 => a Meiji woodblock print of children studying in a classroom",
+  "web:明治初期 寺子屋 小学校 古写真 子ども => an old photograph of Japanese school children in the Meiji era",
+  "web:鉄道開業 錦絵 新橋 横浜 => a woodblock print of the first steam train in Japan",
+  "web:高輪 蒸気車 錦絵 海岸 => a woodblock print of a steam train running along the seashore",
+  "web:新橋停車場 錦絵 汐留 => a woodblock print of Shimbashi railway station with a steam train and crowds",
+  "web:1号機関車 鉄道博物館 => the first steam locomotive of Japan displayed in a museum",
+  "web:改暦詔書 明治5年 => an old Japanese government decree document",
+  "web:明治6年 太陽暦 略暦 => an old Japanese calendar sheet for the year 1873",
+  "web:改暦弁 福沢諭吉 => an old Japanese book cover about the new calendar",
+  "web:歳の市 浮世絵 年の瀬 => a crowded year-end market in an ukiyo-e print",
+  "web:大晦日 掛取り 浮世絵 => merchants collecting debts at the end of the year in an ukiyo-e print",
+  "web:明治通宝 紙幣 => old Meiji era Japanese paper money",
+  "web:明治 太政官 役人 古写真 => Japanese government officials in the early Meiji era, old photograph",
+  "web:日めくりカレンダー 1月1日 写真 => a tear-off calendar showing January 1",
+  "web:カレンダー めくる 手 写真 => a hand turning the page of a wall calendar",
+  "jps:錦絵 鉄道",
+  "jps:銀座 煉瓦",
+  "jps:太陽暦",
+  "jps:歳の市",
+  "Kusakabe Kimbei pilgrims => a hand-colored photograph of Japanese pilgrims in white robes",
+  "web:巡礼 手彩色 古写真 明治 白装束 => a hand-colored photograph of Japanese pilgrims in white robes in the Meiji era",
+  "web:富士講 浮世絵 白装束 登山 => a woodblock print of pilgrims in white robes climbing Mount Fuji",
+  "web:大山詣 浮世絵 白装束 => a colorful woodblock print of pilgrims in white clothes on a pilgrimage",
+  "file:stories/media/2026-12-03-meiji5-koyomi/fuji-gyoja-a.jpg",
+  "file:stories/media/2026-12-03-meiji5-koyomi/fuji-gyoja-b.jpg",
+  "file:stories/media/2026-12-03-meiji5-koyomi/ryogoku-taika.jpg",
+  "file:stories/media/2026-12-03-meiji5-koyomi/gyunikuten.jpg",
+  "file:stories/media/2026-12-03-meiji5-koyomi/gakusei-kyoshitsu.jpg",
+  "file:stories/media/2026-12-03-meiji5-koyomi/fuji-gyoja-a2.jpg"
+ ]
 }
