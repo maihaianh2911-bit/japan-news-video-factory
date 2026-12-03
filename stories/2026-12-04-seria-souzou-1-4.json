@@ -144,21 +144,28 @@
       ],
       "photo": [
         {
-          "pick": "12-1",
-          "move": "hold"
+          "pick": "3-1",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.6
+          ]
         },
         {
           "pick": "10-1",
           "move": "hold"
         },
         {
-          "pick": "13-1",
-          "move": "hold",
-          "start": 1.0
+          "pick": "3-16",
+          "move": "push-in",
+          "focus": [
+            0.3,
+            0.45
+          ]
         }
       ],
       "cut": "fade",
-      "why": "Túi đựng thực phẩm, chia cho người khác, mang đi đổ rác."
+      "why": "Hộp túi trên kệ cửa hàng, tay nhấc túi đựng đồ ăn, mặt sau hộp có hình dùng bảo quản và đổ rác."
     },
     {
       "label": "第2位：",
@@ -168,6 +175,10 @@
           "text": "ドア下すき間ストッパー",
           "say": "だいにい、ドアしたすきまストッパー。",
           "quote": true
+        },
+        {
+          "text": "2本入りで、長さは45センチ。",
+          "say": "にほんいりで、ながさは、よんじゅうごセンチ。"
         },
         {
           "text": "冬場の冷気を、しっかりブロック。",
