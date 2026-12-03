@@ -48,7 +48,10 @@
   "web:お年寄り 合掌 手を合わせる => an elderly Japanese person pressing both hands together in prayer",
   "web:昭和30年代 老人ホーム 写真 => elderly people in a Japanese old people's home in the 1950s, black and white photograph",
   "web:養老院 昭和 白黒写真 => an old black and white photo of elderly people sitting on beds in a Japanese nursing home",
-  "web:おばあさん 手を合わせる 拝む => an old Japanese woman with her palms together, praying"
+  "web:おばあさん 手を合わせる 拝む => an old Japanese woman with her palms together, praying",
+  "file:stories/media/2026-12-02-sugi-baimei/hook-2011-mics.jpg",
+  "file:stories/media/2026-12-02-sugi-baimei/2024-knife.jpg",
+  "file:stories/media/2026-12-02-sugi-baimei/1950s-yoroin.jpg"
  ],
  "scenes": [
   {
@@ -60,49 +63,202 @@
      "text": "震災の避難所でカレーを配っていた杉良太郎に、テレビの記者が聞きました。「それってやっぱり、売名ですか？」",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "31-1",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "3-2",
+     "focus": [
+      0.55,
+      0.35
+     ],
+     "move": "push-in"
+    }
+   ],
+   "why": "Mở bằng ảnh thật 2/4/2011 ở Ishinomaki: ông đứng trước micro phóng viên, rồi cảnh ông múc cà ri."
   },
   {
    "label": "言い返す",
-   "era": "2011年 石巻",
    "headline": "もちろん\n売名だよ",
    "lines": [
-    "杉は、すぐに言い返しました。「もちろん売名だよ。売名に決まってるじゃないか」。"
-   ]
+    "杉は、すぐ言い返しました。「もちろん売名だよ。売名に決まってるじゃないか」。"
+   ],
+   "photo": [
+    {
+     "pick": "1-1",
+     "focus": [
+      0.5,
+      0.2
+     ],
+     "move": "punch-in"
+    }
+   ],
+   "cut": "hard",
+   "why": "Câu vặc lại: cắt thẳng vào gương mặt ông nhìn thẳng ống kính."
   },
   {
    "label": "修行",
    "headline": "修行が\n足りないね",
    "lines": [
     "のちに杉は、こう振り返りました。「本当は相手にしない方がいいんだけど、売り言葉に買い言葉で。まあ、修行が足りないね」。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "3-4",
+     "focus": [
+      0.46,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "3-5",
+     "focus": [
+      0.62,
+      0.15
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Ông kể lại sau này trong buổi phỏng vấn, rồi nụ cười tự giễu 'tu chưa tới'."
   },
   {
    "label": "外務省",
    "headline": "もういっぺん\n同じ質問を",
    "lines": [
-    "外務省の高官に聞かれたときも、「もちろん売名です」と答えて、こう続けました。",
+    "外務省の高官に聞かれたときも、「もちろん売名です」と答え、こう続けました。",
     "「でも、ひとつ付け加えていいですか」。",
     "「あなた、私がやってきたこと全部やってから、もういっぺん同じ質問をしてくれますか」。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "25-6",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "pan-right"
+    },
+    {
+     "pick": "6-12",
+     "focus": [
+      0.44,
+      0.28
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "7-9",
+     "focus": [
+      0.56,
+      0.3
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Tòa nhà Bộ Ngoại giao, ông vừa nói vừa giơ tay 'cho tôi nói thêm', rồi gương mặt nghiêm ở câu chốt."
   },
   {
    "label": "15歳",
    "era": "1959年ごろ",
-   "headline": "少年に\n手を合わせた",
+   "headline": "15歳の\n白黒テレビ",
    "lines": [
     "杉が初めて人のために動いたのは、15歳のときでした。",
-    "当時は高価だったテレビの、一番安い白黒を買って、家族に捨てられた人も多い養老院へ届けます。",
+    "当時は高価なテレビの、一番安い白黒を買って、家族に捨てられた人も多い養老院へ届けます。"
+   ],
+   "photo": [
+    {
+     "pick": "8-3",
+     "focus": [
+      0.47,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "10-2",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "33-1",
+     "focus": [
+      0.6,
+      0.3
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "dip",
+   "why": "Lùi về năm 15 tuổi: ảnh ông thời trẻ, chiếc tivi đen trắng thời Showa, rồi một viện dưỡng lão thời đó."
+  },
+  {
+   "label": "手を合わせる",
+   "era": "1959年ごろ",
+   "headline": "少年に\n手を合わせた",
+   "lines": [
     "すると、お年寄りたちがベッドの上に正座して、15歳の少年に手を合わせたのです。",
     "「手を合わせるっていうのは、普通は神や仏だけでしょ。人間に手を合わせるところなんて、見たことがなかったわけです」。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "27-13",
+     "focus": [
+      0.29,
+      0.1
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "6-19",
+     "focus": [
+      0.5,
+      0.27
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Đôi bàn tay già chắp lại, rồi gương mặt ông bây giờ kể lại điều đã khắc sâu."
   },
   {
    "label": "60年",
    "headline": "60年あまり",
    "lines": [
     "その日から60年あまり、杉は刑務所を回り、ベトナムの孤児たちの里親になり、つぎ込んだお金は40億円を超えます。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "14-9",
+     "focus": [
+      0.47,
+      0.25
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "15-12",
+     "focus": [
+      0.4,
+      0.3
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "zoom",
+   "why": "60 năm: bộ đồng phục cai ngục danh dự, rồi ông với trẻ mồ côi Việt Nam."
   },
   {
    "label": "能登",
@@ -111,7 +267,47 @@
    "lines": [
     "2024年の元日、能登半島を大きな地震が襲いました。",
     "避難先で包丁を握り、自分の畑で採れた野菜でカレーを作っていたのは、79歳の杉良太郎でした。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "17-10",
+     "focus": [
+      0.45,
+      0.5
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "32-1",
+     "focus": [
+      0.4,
+      0.45
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "18-6",
+     "focus": [
+      0.38,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "18-5",
+     "focus": [
+      0.62,
+      0.25
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "dip",
+   "why": "Động đất Noto, rồi tay ông cầm dao, khuấy nồi cà ri, và kết bằng gương mặt ông 79 tuổi ở nơi cứu trợ."
   }
- ]
+ ],
+ "music": {
+  "pick": "26-1",
+  "volume": 0.7
+ }
 }
