@@ -65,15 +65,15 @@
       ],
       "photo": [
         {
-          "pick": "1-1",
+          "pick": "1-12",
           "move": "push-in",
           "focus": [
-            0.2,
-            0.35
+            0.5,
+            0.42
           ]
         }
       ],
-      "why": "Mở đầu: sàn disco thời bong bóng, cô gái váy bó cầm quạt lông, tiêu đề vàng-đỏ."
+      "why": "Mở đầu: sàn disco thời bong bóng đông nghẹt dưới đèn chùm, tiêu đề vàng-đỏ."
     },
     {
       "label": "1",
@@ -219,10 +219,10 @@
         },
         {
           "pick": "10-2",
-          "move": "pan-left",
+          "move": "push-in",
           "focus": [
-            0.5,
-            0.5
+            0.62,
+            0.45
           ]
         },
         {
@@ -316,7 +316,7 @@
           ]
         },
         {
-          "pick": "15-14",
+          "pick": "16-2",
           "move": "push-in",
           "focus": [
             0.5,
@@ -333,7 +333,7 @@
         }
       ],
       "cut": "fade",
-      "why": "Sổ tiết kiệm và tiền giấy cũ, rồi sổ của ba ngân hàng lớn hôm nay."
+      "why": "Cọc tiền 1 vạn yên in hình Fukuzawa thời đó, rồi sổ của ba ngân hàng lớn hôm nay."
     },
     {
       "label": "銀行の利息",
