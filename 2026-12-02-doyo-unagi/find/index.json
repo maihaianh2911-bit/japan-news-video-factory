@@ -6693,5 +6693,22 @@
   "ranked": true,
   "candidates": 38,
   "left_out": 0
+ },
+ {
+  "k": 33,
+  "query": "file:stories/media/2026-12-02-doyo-unagi/unagiya-nishikie.jpg",
+  "results": [
+   {
+    "title": "unagiya-nishikie.jpg",
+    "page": "",
+    "width": 1178,
+    "height": 1760,
+    "license": "",
+    "license_url": "",
+    "artist": "江戸の鰻屋を描いた錦絵 (ameblo.jp「うなぎの浮世絵」)",
+    "description": "composed from other pictures: stories/media/2026-12-02-doyo-unagi/unagiya-nishikie.jpg",
+    "file": "33-1.jpg"
+   }
+  ]
  }
 ]
