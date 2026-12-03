@@ -1,5 +1,5 @@
 {
-  "stage": "find",
+  "stage": "render",
   "title": "想像の5倍便利 100円なのに凄いSeria神商品8選（1〜4）",
   "date": "2026-12-04",
   "issue": 161,
@@ -61,7 +61,26 @@
           "say": "そうぞうのごばいべんり、ひゃくえんなのにすごい、セリアのかみしょうひん、はっせん、いちからよん。",
           "quote": true
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "1-13",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.4
+          ]
+        },
+        {
+          "pick": "2-14",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        }
+      ],
+      "why": "Mở đầu: mặt tiền cửa hàng Seria rồi bên trong cửa hàng; chữ tiêu đề to."
     },
     {
       "label": "第1位：",
@@ -80,7 +99,31 @@
           "text": "りんごも野菜も、そのまま入れて冷蔵庫へ。",
           "say": "りんごもやさいも、そのままいれてれいぞうこへ。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "3-12",
+          "move": "push-in",
+          "focus": [
+            0.4,
+            0.5
+          ]
+        },
+        {
+          "pick": "8-1",
+          "move": "hold"
+        },
+        {
+          "pick": "9-1",
+          "move": "hold"
+        },
+        {
+          "pick": "11-1",
+          "move": "hold"
+        }
+      ],
+      "cut": "hard",
+      "why": "Hạng 1: hộp túi Mini 130 tờ, rồi cảnh bỏ táo vào túi và cất tủ lạnh."
     },
     {
       "label": "第1位：",
@@ -98,7 +141,24 @@
           "text": "ゴミ出しの時も、そのまま持っていける。",
           "say": "ゴミだしのときも、そのままもっていける。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "12-1",
+          "move": "hold"
+        },
+        {
+          "pick": "10-1",
+          "move": "hold"
+        },
+        {
+          "pick": "13-1",
+          "move": "hold",
+          "start": 1.0
+        }
+      ],
+      "cut": "fade",
+      "why": "Túi đựng thực phẩm, chia cho người khác, mang đi đổ rác."
     },
     {
       "label": "第2位：",
@@ -117,7 +177,31 @@
           "text": "すき間風だけでなく、虫の侵入も防ぐ。",
           "say": "すきまかぜだけでなく、むしのしんにゅうもふせぐ。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "4-3",
+          "move": "push-in",
+          "focus": [
+            0.3,
+            0.45
+          ]
+        },
+        {
+          "pick": "15-1",
+          "move": "hold"
+        },
+        {
+          "pick": "16-1",
+          "move": "hold"
+        },
+        {
+          "pick": "17-1",
+          "move": "hold"
+        }
+      ],
+      "cut": "hard",
+      "why": "Hạng 2: gói thanh chặn khe cửa, rồi cảnh lắp dưới cửa và đóng cửa."
     },
     {
       "label": "第2位：",
@@ -139,7 +223,31 @@
           "text": "賃貸暮らしの、強い味方になってくれる。",
           "say": "ちんたいぐらしの、つよいみかたになってくれる。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "4-12",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        },
+        {
+          "pick": "19-1",
+          "move": "hold"
+        },
+        {
+          "pick": "14-1",
+          "move": "hold"
+        },
+        {
+          "pick": "18-1",
+          "move": "hold"
+        }
+      ],
+      "cut": "fade",
+      "why": "Cắt bằng kéo đúng câu nói, thanh xốp uốn được, nằm sát dưới cửa."
     },
     {
       "label": "第3位：",
@@ -158,7 +266,31 @@
           "text": "油汚れも、サッと拭き取れる強さ。",
           "say": "あぶらよごれも、サッとふきとれるつよさ。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "5-2",
+          "move": "push-in",
+          "focus": [
+            0.42,
+            0.35
+          ]
+        },
+        {
+          "pick": "26-1",
+          "move": "hold"
+        },
+        {
+          "pick": "21-1",
+          "move": "hold"
+        },
+        {
+          "pick": "24-1",
+          "move": "hold"
+        }
+      ],
+      "cut": "hard",
+      "why": "Hạng 3: gói khăn microfiber Seria, rồi giặt bằng nước, lau vết bẩn, lau bếp ga."
     },
     {
       "label": "第3位：",
@@ -176,7 +308,31 @@
           "text": "汚れが落ちた時の快感は、やみつきです。",
           "say": "よごれがおちたときのかいかんは、やみつきです。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "5-3",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "23-1",
+          "move": "hold"
+        },
+        {
+          "pick": "25-1",
+          "move": "hold"
+        },
+        {
+          "pick": "20-1",
+          "move": "hold"
+        }
+      ],
+      "cut": "fade",
+      "why": "Hai cái khăn đúng câu '2 cái', rồi giặt ở bồn rửa và lau tiếp."
     },
     {
       "label": "第4位：",
@@ -195,7 +351,31 @@
           "text": "ラップ代わりになって、エコに貢献。",
           "say": "ラップがわりになって、エコにこうけん。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "6-19",
+          "move": "push-in",
+          "focus": [
+            0.55,
+            0.45
+          ]
+        },
+        {
+          "pick": "29-1",
+          "move": "hold"
+        },
+        {
+          "pick": "33-1",
+          "move": "hold"
+        },
+        {
+          "pick": "30-1",
+          "move": "hold"
+        }
+      ],
+      "cut": "hard",
+      "why": "Hạng 4: gói nắp silicone Seria, rồi cảnh ấn nắp khít lên bát."
     },
     {
       "label": "第4位：",
@@ -213,7 +393,31 @@
           "text": "カラフルで、キッチンが映えるアイテム。",
           "say": "カラフルで、キッチンがはえるアイテム。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "31-1",
+          "move": "hold"
+        },
+        {
+          "pick": "34-1",
+          "move": "hold"
+        },
+        {
+          "pick": "27-1",
+          "move": "hold"
+        },
+        {
+          "pick": "32-1",
+          "move": "hold"
+        }
+      ],
+      "cut": "fade",
+      "why": "Lò vi sóng, nắp co giãn trên bát thủy tinh, nắp nhiều màu."
     }
-  ]
+  ],
+  "music": {
+    "pick": "7-1",
+    "volume": 0.7
+  }
 }

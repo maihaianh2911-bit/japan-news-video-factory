@@ -170,7 +170,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 24/11/2026 | 史上最悪の大災害 第10位 タイタニック号の沈没 | Titanic và người Nhật duy nhất sống sót | #67 | — |
 | 24/11/2026 | 史上最悪の大災害 第9位 ニオス湖の悲劇 | Hồ Nyos: khí độc giết hơn 1.700 người trong một đêm | #76 | — |
 
-## Đồ dùng (16 video)
+## Đồ dùng (17 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -190,6 +190,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 3/12/2026 | 今より、昭和の方が恵まれていたこと3選 | Kênh đồ dùng, dạng mới theo kênh @不思議な探究者 (khung `showa`, làm lại video mẫu bằng ảnh của mình): 3 cái thời Showa sướng hơn bây giờ (giá sinh hoạt rẻ, việc làm suốt đời, lương hưu và lãi tiết kiệm 8%) | #155 | `2026-12-03-showa-megumare` |
 | 3/12/2026 | バブル時代には当たり前だった、今では信じられないこと3選 | Kênh đồ dùng, dạng mới (khung `showa`): 3 chuyện thời bong bóng (sinh viên được mời đi Hawaii, アッシー・メッシー・ミツグくん, lãi tiết kiệm 6,08%) | #156 | `2026-12-03-bubble-shinjirarenai` |
 | 3/12/2026 | 日本に実在した、幻の民族3選 | Kênh đồ dùng, dạng mới (khung `showa`): 3 dân tộc 'biến mất' ở Nhật (Sanka, Ainu, Lưu Cầu) | #157 | `2026-12-03-maboroshi-minzoku` |
+| 4/12/2026 | 想像の5倍便利 100円なのに凄いSeria神商品8選（1〜4） | Kênh đồ dùng, video tự làm mỗi sáng từ hộp video mẫu: 4 món Seria (túi エンボスキッチンパック, thanh chặn khe cửa, khăn microfiber, nắp silicone) | #161 | `2026-12-04-seria-souzou-1-4` |
 
 ## Kinh tế: giải thích chuyện tiền (1 video)
 
