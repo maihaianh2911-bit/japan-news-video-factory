@@ -1,0 +1,219 @@
+{
+  "stage": "find",
+  "title": "想像の5倍便利 100円なのに凄いSeria神商品8選（1〜4）",
+  "date": "2026-12-04",
+  "issue": 161,
+  "style": "kami",
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true
+  },
+  "searches": [
+    "web:セリア 店舗 外観 => the front of a Seria 100-yen shop",
+    "web:セリア 店内 100均 売り場 => shelves of household goods in a Japanese 100-yen shop",
+    "web:セリア エンボス キッチンパック Mini 130枚",
+    "web:セリア ドア下 すき間 ストッパー",
+    "web:セリア マイクロファイバー キッチンクロス 2枚入",
+    "web:セリア シリコーン蓋 マルチサイズ",
+    "music:Joplin The Entertainer piano",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-pack-ringo.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-pack-ireru.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-pack-sink.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-pack-reizoko.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-pack-atsude.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-pack-gomi.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-door-mage.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-door-oku.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-door-shimeru.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-door-shita.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-door-heart.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-door-wa.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-cloth-ih.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-cloth-shimi.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-cloth-motsu.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-cloth-sink.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-cloth-gas.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-cloth-purple.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-cloth-arau.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-futa-oku.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-futa-sink.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-futa-green.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-futa-white.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-futa-renji.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-futa-rack.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-futa-kao.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-futa-glass.mp4",
+    "file:stories/media/2026-12-04-seria-souzou-1-4/v-futa-pan.mp4"
+  ],
+  "scenes": [
+    {
+      "label": "セリアの神商品",
+      "headline": "Seria神商品8選",
+      "lines": [
+        {
+          "text": "想像の5倍便利 100円なのに凄いSeria神商品8選（1〜4）",
+          "say": "そうぞうのごばいべんり、ひゃくえんなのにすごい、セリアのかみしょうひん、はっせん、いちからよん。",
+          "quote": true
+        }
+      ]
+    },
+    {
+      "label": "第1位：",
+      "headline": "エンボスキッチンパック",
+      "lines": [
+        {
+          "text": "エンボスキッチンパック",
+          "say": "だいいちい、エンボスキッチンパック。",
+          "quote": true
+        },
+        {
+          "text": "たっぷり130枚入り。",
+          "say": "たっぷりひゃくさんじゅうまいいり。"
+        },
+        {
+          "text": "りんごも野菜も、そのまま入れて冷蔵庫へ。",
+          "say": "りんごもやさいも、そのままいれてれいぞうこへ。"
+        }
+      ]
+    },
+    {
+      "label": "第1位：",
+      "headline": "エンボスキッチンパック",
+      "lines": [
+        {
+          "text": "冷凍保存にも便利。",
+          "say": "れいとうほぞんにもべんり。"
+        },
+        {
+          "text": "ちょっとしたお裾分けにも、ピッタリだね。",
+          "say": "ちょっとしたおすそわけにも、ピッタリだね。"
+        },
+        {
+          "text": "ゴミ出しの時も、そのまま持っていける。",
+          "say": "ゴミだしのときも、そのままもっていける。"
+        }
+      ]
+    },
+    {
+      "label": "第2位：",
+      "headline": "ドア下すき間ストッパー",
+      "lines": [
+        {
+          "text": "ドア下すき間ストッパー",
+          "say": "だいにい、ドアしたすきまストッパー。",
+          "quote": true
+        },
+        {
+          "text": "冬場の冷気を、しっかりブロック。",
+          "say": "ふゆばのれいきを、しっかりブロック。"
+        },
+        {
+          "text": "すき間風だけでなく、虫の侵入も防ぐ。",
+          "say": "すきまかぜだけでなく、むしのしんにゅうもふせぐ。"
+        }
+      ]
+    },
+    {
+      "label": "第2位：",
+      "headline": "ドア下すき間ストッパー",
+      "lines": [
+        {
+          "text": "ハサミでカットして、サイズを調整できる。",
+          "say": "ハサミでカットして、サイズをちょうせいできる。"
+        },
+        {
+          "text": "夏場は、冷房の効きも良くなるぞ。",
+          "say": "なつばは、れいぼうのききもよくなるぞ。"
+        },
+        {
+          "text": "省エネにもなって、魅力的だね。",
+          "say": "しょうエネにもなって、みりょくてきだね。"
+        },
+        {
+          "text": "賃貸暮らしの、強い味方になってくれる。",
+          "say": "ちんたいぐらしの、つよいみかたになってくれる。"
+        }
+      ]
+    },
+    {
+      "label": "第3位：",
+      "headline": "マイクロファイバー\nキッチンクロス",
+      "lines": [
+        {
+          "text": "マイクロファイバーキッチンクロス",
+          "say": "だいさんい、マイクロファイバーキッチンクロス。",
+          "quote": true
+        },
+        {
+          "text": "水だけで、汚れをきれいに落とす。",
+          "say": "みずだけで、よごれをきれいにおとす。"
+        },
+        {
+          "text": "油汚れも、サッと拭き取れる強さ。",
+          "say": "あぶらよごれも、サッとふきとれるつよさ。"
+        }
+      ]
+    },
+    {
+      "label": "第3位：",
+      "headline": "マイクロファイバー\nキッチンクロス",
+      "lines": [
+        {
+          "text": "2枚入りで、使い分けもできるんだ。",
+          "say": "にまいいりで、つかいわけもできるんだ。"
+        },
+        {
+          "text": "何度も洗って、繰り返し使えて経済的。",
+          "say": "なんどもあらって、くりかえしつかえてけいざいてき。"
+        },
+        {
+          "text": "汚れが落ちた時の快感は、やみつきです。",
+          "say": "よごれがおちたときのかいかんは、やみつきです。"
+        }
+      ]
+    },
+    {
+      "label": "第4位：",
+      "headline": "マルチサイズ\nシリコーン蓋",
+      "lines": [
+        {
+          "text": "マルチサイズシリコーン蓋",
+          "say": "だいよんい、マルチサイズシリコーンぶた。",
+          "quote": true
+        },
+        {
+          "text": "器にかぶせると、ピタッと密着するよ。",
+          "say": "うつわにかぶせると、ピタッとみっちゃくするよ。"
+        },
+        {
+          "text": "ラップ代わりになって、エコに貢献。",
+          "say": "ラップがわりになって、エコにこうけん。"
+        }
+      ]
+    },
+    {
+      "label": "第4位：",
+      "headline": "マルチサイズ\nシリコーン蓋",
+      "lines": [
+        {
+          "text": "電子レンジで、そのまま温められる。",
+          "say": "でんしレンジで、そのままあたためられる。"
+        },
+        {
+          "text": "伸縮性抜群で、いろんなサイズに対応。",
+          "say": "しんしゅくせいばつぐんで、いろんなサイズにたいおう。"
+        },
+        {
+          "text": "カラフルで、キッチンが映えるアイテム。",
+          "say": "カラフルで、キッチンがはえるアイテム。"
+        }
+      ]
+    }
+  ]
+}
