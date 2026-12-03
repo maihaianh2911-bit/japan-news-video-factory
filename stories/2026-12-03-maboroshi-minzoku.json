@@ -1,0 +1,192 @@
+{
+  "stage": "find",
+  "title": "日本に実在した、幻の民族3選",
+  "date": "2026-12-03",
+  "issue": 157,
+  "style": "nazo",
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true
+  },
+  "keywords": [
+    "箕",
+    "戸籍",
+    "三角寛",
+    "秘密の集団",
+    "サンカ",
+    "熊の魂",
+    "入れ墨",
+    "日本語",
+    "先住民族",
+    "アイヌ民族",
+    "450年",
+    "首里城",
+    "1879年",
+    "方言札",
+    "琉球"
+  ],
+  "searches": [
+    "wiki:サンカ",
+    "web:サンカ 山窩 写真 瀬降り => people living in tents by a river in old Japan",
+    "web:山窩 箕作り 竹細工 昭和 写真 => a man weaving a bamboo basket in old Japan",
+    "web:箕 竹 農具 => a Japanese bamboo winnowing basket",
+    "web:昭和初期 河原 テント 漂泊 写真 => a tent on a riverbank in the Japanese mountains",
+    "web:三角寛 作家 写真",
+    "web:昭和 農村 稲刈り 箕 写真 => Japanese farmers using a winnowing basket in the Showa era",
+    "wiki:イヨマンテ",
+    "wiki:アイヌ",
+    "web:アイヌ 女性 入れ墨 シヌイェ 古写真 => an old photograph of an Ainu woman with a lip tattoo",
+    "web:アイヌ 明治 集合写真 => an old photograph of a group of Ainu people",
+    "web:ウポポイ 民族共生象徴空間 アイヌ 古式舞踊 => Ainu people performing a traditional dance",
+    "wiki:首里城",
+    "wiki:琉球王国",
+    "web:進貢船 琉球 絵 => a painting of a Ryukyu trade ship",
+    "web:琉球処分 1879 首里城 明治 写真 => an old photograph of Shuri castle in the Meiji era",
+    "web:方言札 沖縄 学校 => a wooden tag with Japanese writing hung on a cord",
+    "web:琉球 明治 古写真 人々 => an old photograph of Okinawan people in the Meiji era",
+    "music:Satie Gnossienne piano"
+  ],
+  "scenes": [
+    {
+      "label": "幻の民族",
+      "headline": "幻の民族3選",
+      "lines": [
+        {
+          "text": "日本に実在した、幻の民族3選。",
+          "say": "にほんにじつざいした、まぼろしのみんぞく、さんせん。",
+          "quote": true
+        }
+      ]
+    },
+    {
+      "label": "1",
+      "headline": "家を持たない人々",
+      "lines": [
+        {
+          "text": "1つ目。",
+          "say": "ひとつめ。",
+          "quote": true
+        }
+      ],
+      "value": "1"
+    },
+    {
+      "label": "1つ目",
+      "headline": "山と川原の暮らし",
+      "lines": [
+        {
+          "text": "昭和の中ごろまで、日本の山や川原には、家を持たずに移り住む人々がいました。",
+          "say": "しょうわのなかごろまで、にほんのやまやかわらには、いえをもたずにうつりすむひとびとがいました。"
+        },
+        {
+          "text": "川べりにテントを張り、竹で箕を作っては、村で米に換えて暮らします。",
+          "say": "かわべりにテントをはり、たけでみをつくっては、むらでこめにかえてくらします。"
+        }
+      ]
+    },
+    {
+      "label": "1つ目",
+      "headline": "記録のない人々",
+      "lines": [
+        "戸籍を持たない人も多く、その暮らしは、ほとんど記録に残っていません。",
+        {
+          "text": "作家の三角寛は、彼らを、独自の言葉と掟を持つ秘密の集団として描きました。",
+          "say": "さっかのみすみかんは、かれらを、どくじのことばとおきてをもつひみつのしゅうだんとしてえがきました。"
+        }
+      ]
+    },
+    {
+      "label": "1つ目",
+      "headline": "消えた人々",
+      "lines": [
+        {
+          "text": "農家が箕を使わなくなると、その姿も消えていきます。",
+          "say": "のうかがみをつかわなくなると、そのすがたもきえていきます。"
+        },
+        "その人々の呼び名は、サンカです。"
+      ]
+    },
+    {
+      "label": "2",
+      "headline": "北の人々",
+      "lines": [
+        {
+          "text": "2つ目。",
+          "say": "ふたつめ。",
+          "quote": true
+        }
+      ],
+      "value": "2"
+    },
+    {
+      "label": "2つ目",
+      "headline": "熊を送る祭り",
+      "lines": [
+        "北海道には、熊の魂を神の国へ送り返す祭りを、守ってきた人々がいます。",
+        {
+          "text": "女性は大人になると、口のまわりに入れ墨を入れました。",
+          "say": "じょせいはおとなになると、くちのまわりにいれずみをいれました。"
+        }
+      ]
+    },
+    {
+      "label": "2つ目",
+      "headline": "禁じられた文化",
+      "lines": [
+        {
+          "text": "ところが明治政府は、この入れ墨を禁じ、言葉も日本語に変えさせていきます。",
+          "say": "ところがめいじせいふは、このいれずみをきんじ、ことばもにほんごにかえさせていきます。"
+        },
+        {
+          "text": "2019年、日本は法律で初めて、彼らを先住民族と認めました。",
+          "say": "にせんじゅうきゅうねん、にほんはほうりつではじめて、かれらをせんじゅうみんぞくとみとめました。"
+        },
+        "その人々こそ、アイヌ民族です。"
+      ]
+    },
+    {
+      "label": "3",
+      "headline": "南の王国",
+      "lines": [
+        {
+          "text": "3つ目。",
+          "say": "みっつめ。",
+          "quote": true
+        }
+      ],
+      "value": "3"
+    },
+    {
+      "label": "3つ目",
+      "headline": "450年の王国",
+      "lines": [
+        "沖縄には、かつて450年続いた王国がありました。",
+        {
+          "text": "首里城を都に、中国との貿易で栄えた国です。",
+          "say": "しゅりじょうをみやこに、ちゅうごくとのぼうえきでさかえたくにです。"
+        }
+      ]
+    },
+    {
+      "label": "3つ目",
+      "headline": "方言札",
+      "lines": [
+        {
+          "text": "しかし1879年、王国はなくなり、沖縄県になりました。",
+          "say": "しかしせんはっぴゃくななじゅうきゅうねん、おうこくはなくなり、おきなわけんになりました。"
+        },
+        {
+          "text": "学校では、方言を話した子どもが、首から方言札を下げさせられます。",
+          "say": "がっこうでは、ほうげんをはなしたこどもが、くびからほうげんふだをさげさせられます。"
+        },
+        "その王国の名前は、琉球です。"
+      ]
+    }
+  ]
+}

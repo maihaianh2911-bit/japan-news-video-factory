@@ -1,0 +1,175 @@
+{
+  "stage": "find",
+  "title": "今より、昭和の方が恵まれていたこと3選",
+  "date": "2026-12-03",
+  "issue": 155,
+  "style": "nazo",
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true
+  },
+  "keywords": [
+    "0%",
+    "無料",
+    "3万6千円",
+    "53万5800円",
+    "定年",
+    "ボーナス",
+    "社宅",
+    "社員旅行",
+    "60歳",
+    "65歳",
+    "8%",
+    "2倍以上",
+    "2000万円",
+    "当たり前"
+  ],
+  "searches": [
+    "web:昭和30年代 商店街 白黒写真 => a busy Japanese shopping street in the 1950s, black and white photo",
+    "web:昭和 家族 食卓 ちゃぶ台 白黒写真 => a Japanese family eating at a low table in the 1960s",
+    "web:昭和 八百屋 買い物 主婦 写真 => housewives shopping at a Japanese greengrocer in the Showa era",
+    "web:老人医療費 無料化 1973年 病院 待合室 写真 => elderly Japanese people waiting in a hospital in the 1970s",
+    "web:昭和 病院 待合室 高齢者 白黒",
+    "web:昭和50年 大学 キャンパス 学生 写真 => Japanese university students on campus in the 1970s",
+    "web:国立大学 授業料 学生 キャンパス 現在 => Japanese university students on campus today",
+    "web:昭和 サラリーマン 通勤 白黒写真 => Japanese salarymen commuting in the 1960s, black and white",
+    "web:昭和 会社 オフィス 白黒写真 => a Japanese office with workers at desks in the 1960s",
+    "web:昭和 社員旅行 集合写真 => Japanese company employees on a company trip in the Showa era",
+    "web:昭和 ボーナス 支給日 写真 => Japanese workers receiving bonus envelopes in the Showa era",
+    "web:昭和 社宅 団地 写真 => Japanese company housing apartment blocks in the 1960s",
+    "web:高度経済成長 工場 労働者 写真 白黒 => Japanese factory workers in the 1960s",
+    "web:昭和 老夫婦 縁側 写真 => an elderly Japanese couple sitting on a porch in the Showa era",
+    "web:郵便局 窓口 昭和 写真 => a Japanese post office counter in the 1970s",
+    "web:定額貯金 通帳 昭和 郵便貯金",
+    "web:ATM 銀行 通帳 記帳 => a person using a bank ATM in Japan",
+    "web:老後2000万円問題 報告書 2019 => news about Japanese pensions in 2019",
+    "web:昭和 家族写真 白黒 笑顔 => a smiling Japanese family photo in black and white",
+    "music:Gymnopédie Satie piano"
+  ],
+  "scenes": [
+    {
+      "label": "昭和の方が恵まれていた",
+      "headline": "恵まれていたこと3選",
+      "lines": [
+        {
+          "text": "今より、昭和の方が恵まれていたこと3選。",
+          "say": "いまより、しょうわのほうがめぐまれていたこと、さんせん。",
+          "quote": true
+        }
+      ]
+    },
+    {
+      "label": "1",
+      "headline": "暮らしのお金",
+      "lines": [
+        {
+          "text": "1つ目は、暮らしのお金。",
+          "say": "ひとつめは、くらしのおかね。",
+          "quote": true
+        }
+      ],
+      "value": "1"
+    },
+    {
+      "label": "暮らしのお金",
+      "headline": "消費税は0%",
+      "lines": [
+        "昭和のあいだ、消費税は、ずっと0%でした。",
+        {
+          "text": "1973年からの10年間、70歳以上の医療費は、無料でした。",
+          "say": "せんきゅうひゃくななじゅうさんねんからのじゅうねんかん、ななじゅっさいいじょうのいりょうひは、むりょうでした。"
+        }
+      ]
+    },
+    {
+      "label": "暮らしのお金",
+      "headline": "大学の授業料",
+      "lines": [
+        {
+          "text": "国立大学の授業料も、1975年には、年間3万6千円。",
+          "say": "こくりつだいがくのじゅぎょうりょうも、せんきゅうひゃくななじゅうごねんには、ねんかんさんまんろくせんえん。"
+        },
+        {
+          "text": "今は、その15倍近い、53万5800円です。",
+          "say": "いまは、そのじゅうごばいちかい、ごじゅうさんまんごせんはっぴゃくえんです。"
+        }
+      ]
+    },
+    {
+      "label": "2",
+      "headline": "仕事の安定",
+      "lines": [
+        {
+          "text": "2つ目は、仕事の安定。",
+          "say": "ふたつめは、しごとのあんてい。",
+          "quote": true
+        }
+      ],
+      "value": "2"
+    },
+    {
+      "label": "仕事の安定",
+      "headline": "定年まで同じ会社",
+      "lines": [
+        "一度会社に入れば、定年まで勤め上げるのが当たり前。",
+        "長く勤めるほど給料が上がり、役職もついてきました。",
+        "夏と冬のボーナスに、社宅や社員旅行まで、会社が用意してくれました。"
+      ]
+    },
+    {
+      "label": "仕事の安定",
+      "headline": "一生面倒を見てくれる",
+      "lines": [
+        "「会社が一生面倒を見てくれる」。そう信じて働けた時代です。"
+      ]
+    },
+    {
+      "label": "3",
+      "headline": "老後のお金",
+      "lines": [
+        {
+          "text": "3つ目は、老後のお金。",
+          "say": "みっつめは、ろうごのおかね。",
+          "quote": true
+        }
+      ],
+      "value": "3"
+    },
+    {
+      "label": "老後のお金",
+      "headline": "年金は60歳から",
+      "lines": [
+        {
+          "text": "年金は、60歳からもらえました。今は、原則65歳からです。",
+          "say": "ねんきんは、ろくじゅっさいからもらえました。いまは、げんそくろくじゅうごさいからです。"
+        },
+        {
+          "text": "1974年、郵便局の定額貯金の金利は、8%。",
+          "say": "せんきゅうひゃくななじゅうよねん、ゆうびんきょくのていがくちょきんのきんりは、はちパーセント。"
+        },
+        {
+          "text": "10年預ければ、お金は2倍以上になりました。",
+          "say": "じゅうねんあずければ、おかねはにばいいじょうになりました。"
+        }
+      ]
+    },
+    {
+      "label": "老後のお金",
+      "headline": "今は増えない",
+      "lines": [
+        "今、同じことをしても、ほとんど増えません。",
+        {
+          "text": "2019年には、老後に2000万円足りないという国の報告書が、大騒ぎになりました。",
+          "say": "にせんじゅうきゅうねんには、ろうごににせんまんえんたりないというくにのほうこくしょが、おおさわぎになりました。"
+        },
+        "あの頃の親たちは、それが当たり前だと思っていたのです。"
+      ]
+    }
+  ]
+}

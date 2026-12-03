@@ -1,0 +1,173 @@
+{
+  "stage": "find",
+  "title": "バブル時代には当たり前だった、今では信じられないこと3選",
+  "date": "2026-12-03",
+  "issue": 156,
+  "style": "nazo",
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true
+  },
+  "keywords": [
+    "交通費",
+    "ごちそう",
+    "ハワイ",
+    "ホテル",
+    "アッシーくん",
+    "メッシーくん",
+    "ミツグくん",
+    "1年前",
+    "6.08%",
+    "6万円",
+    "20円",
+    "3万8915円",
+    "数年"
+  ],
+  "searches": [
+    "web:バブル時代 ディスコ 若者 写真 => young Japanese people dancing at a disco around 1990",
+    "web:バブル期 就職活動 学生 1990 写真 => Japanese university students job hunting around 1990",
+    "web:バブル 会社説明会 学生 写真 => many Japanese students at a company information session",
+    "web:バブル期 内定者 接待 料亭 => a lavish Japanese banquet",
+    "web:1990年 ハワイ ワイキキ 日本人 観光客 => Japanese tourists on Waikiki beach around 1990",
+    "web:内定式 1990 新入社員 写真 => Japanese new recruits at a company ceremony around 1990",
+    "web:バブル 高級ホテル 宴会場 => a luxury hotel in Tokyo",
+    "web:バブル時代 カップル デート 写真 => a young Japanese couple on a date around 1990",
+    "web:アッシーくん 送り迎え 高級車 バブル => a luxury car at night in Tokyo around 1990",
+    "web:バブル 高級レストラン ディナー カップル => a couple dining at a fancy restaurant",
+    "web:バブル プレゼント ブランド バッグ ティファニー => a gift box from a luxury jewelry brand",
+    "web:クリスマスイブ 赤坂プリンスホテル 赤プリ バブル => a tall hotel lit up at night in Tokyo",
+    "web:クリスマス イルミネーション 東京 1990 => Christmas illuminations in Tokyo",
+    "web:1990年 銀行 窓口 写真 => a Japanese bank counter around 1990",
+    "web:定期預金 通帳 一万円札 => a Japanese bank passbook with ten thousand yen notes",
+    "web:一万円札 札束 => stacks of Japanese ten thousand yen notes",
+    "web:1989年 大納会 東京証券取引所 日経平均 最高値 => traders at the Tokyo Stock Exchange in 1989",
+    "web:バブル 東京 夜景 1989 => Tokyo skyline at night around 1990",
+    "web:バブル崩壊 1991 => a crowd of Japanese office workers in the early 1990s",
+    "music:Chopin Nocturne piano"
+  ],
+  "scenes": [
+    {
+      "label": "バブル時代",
+      "headline": "信じられないこと3選",
+      "lines": [
+        {
+          "text": "バブル時代には当たり前だった、今では信じられないこと3選。",
+          "say": "バブルじだいにはあたりまえだった、いまではしんじられないこと、さんせん。",
+          "quote": true
+        }
+      ]
+    },
+    {
+      "label": "1",
+      "headline": "就職活動",
+      "lines": [
+        {
+          "text": "1つ目は、就職活動。",
+          "say": "ひとつめは、しゅうしょくかつどう。",
+          "quote": true
+        }
+      ],
+      "value": "1"
+    },
+    {
+      "label": "就職活動",
+      "headline": "学生が会社を選ぶ",
+      "lines": [
+        "バブルの頃は人手が足りず、学生が会社を選ぶ時代でした。",
+        "説明会に行くだけで交通費が配られ、ごちそうまで出す会社もありました。"
+      ]
+    },
+    {
+      "label": "就職活動",
+      "headline": "内定者は囲い込み",
+      "lines": [
+        "内定を出した学生は、よその会社に取られないよう、旅行に連れ出して囲い込みます。",
+        "行き先が、ハワイだった人もいます。",
+        {
+          "text": "内定式の前には、学生をホテルに何日も泊め込む会社までありました。",
+          "say": "ないていしきのまえには、がくせいをホテルになんにちもとめこむかいしゃまでありました。"
+        }
+      ]
+    },
+    {
+      "label": "2",
+      "headline": "デート",
+      "lines": [
+        {
+          "text": "2つ目は、デート。",
+          "say": "ふたつめは、デート。",
+          "quote": true
+        }
+      ],
+      "value": "2"
+    },
+    {
+      "label": "デート",
+      "headline": "アッシーくん",
+      "lines": [
+        "当時、こんな言葉が流行りました。",
+        "車で送り迎えするだけの男、アッシーくん。",
+        "食事をおごるだけの男、メッシーくん。",
+        "プレゼントを貢ぐ男、ミツグくん。"
+      ]
+    },
+    {
+      "label": "デート",
+      "headline": "クリスマスイブ",
+      "lines": [
+        "デート代は、男性が払うのが当たり前でした。",
+        {
+          "text": "クリスマスイブの高級ホテルは、1年前から予約で埋まりました。",
+          "say": "クリスマスイブのこうきゅうホテルは、いちねんまえからよやくでうまりました。"
+        }
+      ]
+    },
+    {
+      "label": "3",
+      "headline": "銀行の利息",
+      "lines": [
+        {
+          "text": "3つ目は、銀行の利息。",
+          "say": "みっつめは、ぎんこうのりそく。",
+          "quote": true
+        }
+      ],
+      "value": "3"
+    },
+    {
+      "label": "銀行の利息",
+      "headline": "金利6.08%",
+      "lines": [
+        {
+          "text": "1990年、定期預金の金利は、6.08%。",
+          "say": "せんきゅうひゃくきゅうじゅうねん、ていきよきんのきんりは、ろくてんゼロはちパーセント。"
+        },
+        {
+          "text": "100万円を1年預けると、利息は、6万円を超えました。",
+          "say": "ひゃくまんえんをいちねんあずけると、りそくは、ろくまんえんをこえました。"
+        },
+        {
+          "text": "数年前までは、同じ100万円の利息が、わずか20円でした。",
+          "say": "すうねんまえまでは、おなじひゃくまんえんのりそくが、わずかにじゅうえんでした。"
+        }
+      ]
+    },
+    {
+      "label": "銀行の利息",
+      "headline": "株価は最高値",
+      "lines": [
+        {
+          "text": "1989年の暮れ、日経平均株価は、3万8915円の最高値をつけます。",
+          "say": "せんきゅうひゃくはちじゅうきゅうねんのくれ、にっけいへいきんかぶかは、さんまんはっせんきゅうひゃくじゅうごえんのさいたかねをつけます。"
+        },
+        "その夢が、わずか数年で消えることを、まだ誰も知りませんでした。"
+      ]
+    }
+  ]
+}
