@@ -1,0 +1,159 @@
+{
+  "title": "江戸時代に本当に記録された、ありえない出来事3選（天狗小僧寅吉・勝五郎・うつろ舟）",
+  "date": "2026-12-03",
+  "stage": "find",
+  "issue": 159,
+  "style": "nazo",
+  "voice": 2.4,
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "fx": {
+    "motion": true,
+    "text": true
+  },
+  "keywords": [
+    "本当に記録された",
+    "ありえない出来事",
+    "正体がわかっていません",
+    "天狗",
+    "空へ飛び去る",
+    "壺",
+    "平田篤胤",
+    "前の世",
+    "6歳で死んだ藤蔵",
+    "本当にいた",
+    "迷わず",
+    "言い当てます",
+    "藤蔵の墓",
+    "1803年",
+    "ガラスの窓",
+    "赤い髪の女性",
+    "箱を抱えて",
+    "沖へ押し流しました",
+    "新しい記録",
+    "何が入っていた"
+  ],
+  "searches": [
+    "wiki:平田篤胤",
+    "wiki:うつろ舟",
+    "wiki:天狗 => a long-nosed tengu with wings in an old Japanese painting",
+    "wiki:五條天神社",
+    "web:仙境異聞 寅吉 天狗 挿絵 => an old Japanese book illustration of a tengu or a boy",
+    "web:天狗 浮世絵 国芳 => an ukiyo-e print of a long-nosed tengu with wings",
+    "web:天狗 浮世絵 月岡芳年 => an ukiyo-e print of a tengu in the mountains",
+    "web:平田篤胤 肖像 => a portrait painting of an old Japanese scholar in a kimono",
+    "web:仙境異聞 写本 => an old handwritten Japanese book page",
+    "web:勝五郎再生記聞 => an old handwritten Japanese manuscript page",
+    "web:勝五郎生まれ変わり物語 日野市 => an illustration of a boy in an old Japanese village",
+    "web:藤蔵の墓 程久保 => an old stone grave on a hillside",
+    "web:勝五郎 藤蔵 墓 日野 => an old stone grave marker in a cemetery",
+    "web:うつろ舟 兎園小説 挿絵 => an old drawing of a round vessel with windows and a woman holding a box",
+    "web:うつろ舟 梅の塵 => an old Japanese drawing of a round boat",
+    "web:うつろ舟 蛮女 図 => an old Japanese drawing of a foreign woman holding a box",
+    "page:https://www.timeout.jp/tokyo/ja/news/special-exhibition-of-the-original-utsuro-bune-091026",
+    "web:沿海紀聞 うつろ舟 国立公文書館 => an old Japanese document with a drawing of a round vessel",
+    "music:Satie Gnossienne piano",
+    "jps:天狗",
+    "jps:うつろ舟",
+    "web:鹿島灘 夜明け 浜 => an empty sandy beach at dawn with waves"
+  ],
+  "scenes": [
+    {
+      "label": "フック",
+      "headline": "ありえない出来事",
+      "lines": [
+        {
+          "text": "江戸時代に本当に記録された、ありえない出来事3選。",
+          "say": "えどじだいにほんとうにきろくされた、ありえないできごと、さんせん。",
+          "quote": true
+        },
+        "特に最後は、今も正体がわかっていません。"
+      ]
+    },
+    {
+      "label": "一つ目",
+      "headline": "天狗にさらわれた少年",
+      "value": "一つ目",
+      "lines": [
+        {
+          "text": "一つ目、天狗にさらわれた少年。",
+          "say": "ひとつめ、てんぐにさらわれたしょうねん。"
+        }
+      ]
+    },
+    {
+      "label": "天狗の山",
+      "headline": "天狗の山",
+      "lines": [
+        "江戸の寅吉は7歳のとき、小さな壺に入って空へ飛び去る老人を見ました。",
+        "後を追って壺に入ると、着いたのは、天狗の住む山でした。"
+      ]
+    },
+    {
+      "label": "平田篤胤",
+      "headline": "平田篤胤",
+      "lines": [
+        "でも実は、この話を本にしたのは、江戸の大学者、平田篤胤でした。"
+      ]
+    },
+    {
+      "label": "二つ目",
+      "headline": "生まれ変わった少年",
+      "value": "二つ目",
+      "lines": [
+        {
+          "text": "二つ目、生まれ変わった少年。",
+          "say": "ふたつめ、うまれかわったしょうねん。"
+        }
+      ]
+    },
+    {
+      "label": "前の世",
+      "headline": "勝五郎",
+      "lines": [
+        "8歳の勝五郎は、前の世では、隣の村で6歳で死んだ藤蔵だったと言い出しました。",
+        "調べると、藤蔵は本当にいたのです。",
+        "初めての村で、勝五郎は迷わず藤蔵の家に入り、向かいの木は前はなかったと言い当てます。"
+      ]
+    },
+    {
+      "label": "藤蔵の墓",
+      "headline": "藤蔵の墓",
+      "lines": [
+        "でも実は、藤蔵の墓は今も、日野市に残っています。"
+      ]
+    },
+    {
+      "label": "三つ目",
+      "headline": "うつろ舟",
+      "value": "三つ目",
+      "lines": [
+        {
+          "text": "三つ目、うつろ舟。",
+          "say": "みっつめ、うつろぶね。"
+        }
+      ]
+    },
+    {
+      "label": "うつろ舟",
+      "headline": "うつろ舟",
+      "lines": [
+        "1803年、茨城の浜に、ガラスの窓がついた丸い舟が流れ着きました。",
+        "中にいたのは、言葉の通じない、赤い髪の女性。",
+        "女性は箱を抱えて誰も近づけず、村人たちは舟ごと沖へ押し流しました。"
+      ]
+    },
+    {
+      "label": "新しい記録",
+      "headline": "新しい記録",
+      "lines": [
+        "でも実は、今年9月にも、この舟の新しい記録が公開されました。",
+        "箱の中には、何が入っていたのでしょうか？",
+        "どの話が一番気になったか、コメント欄で教えてください。"
+      ]
+    }
+  ]
+}
