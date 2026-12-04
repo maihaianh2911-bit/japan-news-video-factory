@@ -964,7 +964,8 @@ Claude's basic rules (the owner, 4/12/2026: "m tự học cách viết, thêm lu
 - **To start from**: `band` with `"fx": {"gentle": true}` (the old photographs are mostly wide, and the band shows them
   nearly whole; channel 5 is `jidai`, channel 9 `showa`), the `masthead` the story in at most 9 characters
   (「29年目の帰還」), `"kicker": "戦争の記憶"`, the scene's `era` the year; pace 1.25 / 0.05 / 0.15, `"voice": 2.4`, the
-  gentle piano at 0.7.
+  gentle piano at 0.7. No `value` on a picture scene: in `band` the big figure falls on the captions (seen on the
+  stills of 4/12/2026); a number goes into the headline.
 - **Its tools** (beyond those of every channel): `tools/upscale.py` for the old photographs, which are often small
   and soft; a colourised copy searched beside each (`web:… カラー化`).
 - **The issue**: `python tools/video_issue.py 6 …` (title `[6. Lịch sử B] …`); its table "Kênh 6 — Lịch sử B (từ
@@ -1036,7 +1037,8 @@ the lists of millions on Japanese YouTube lean on gossip. Five videos, then judg
   what each said publicly (an interview, a book, a blog, a press conference). The same star is not the subject of two
   videos on the same point.
 - **The writing: the four points of the 「…3選」 list** in "What the videos with views share": the title read aloud
-  (「芸能界を離れて、まったく別の道で成功した芸能人3人。」), a card for each (「1人目。」), then for each star what they were known
+  (「芸能界を離れて、まったく別の道で成功した芸能人3人。」), a card for each (the quote 「1人目。」 with `"value": "1人目"`: a
+  value of digits alone is printed 「1つ目」, so the card would not match the voice), then for each star what they were known
   for, the turn, one real line of theirs, where they are now; the name held to the last line of the item when the
   answer surprises (「その人は、〇〇です。」), else said first; the most surprising star last; the end that star's last line.
 - **The pictures**: real photographs only: each star in their best-known years and now, faces large and sharp.
