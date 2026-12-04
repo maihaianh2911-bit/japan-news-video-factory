@@ -63,7 +63,7 @@ CHANNELS = {
     5: ("Lịch sử A", NEWS, "8b4513", "Lịch sử: giai thoại đấu trí / đối đáp chúa công & võ tướng, khung sengoku tràn viền"),
     6: ("Lịch sử B", NEWS, "c5a572", "Đang tạm dừng chờ gán chủ đề mới (đã dừng Lịch sử Thế chiến 2 từ 4/12/2026)"),
     8: ("Lịch sử C", NEWS, "3a3a3a", "Đang tạm dừng chờ gán chủ đề mới (đã dừng Bi kịch cá nhân từ 4/12/2026)"),
-    9: ("Lịch sử D", NEWS, "fbca04", "Lịch sử: 日本に実在した…3選, điều có thật ít người biết, khung showa"),
+    9: ("Lịch sử D", NEWS, "fbca04", "Lịch sử: sự thật ẩn giấu / làng biến mất / cấm địa có thật ở Nhật …3選, khung showa"),
     2: ("Hoàng gia Anh", REMIX, "1d76db", "Hoàng gia Anh (k10): Elizabeth II và thế hệ của bà"),
     12: ("Hoàng gia Anh 2", REMIX, "006b75", "Hoàng gia Anh (k10): Diana và hai con, tới William, Catherine và các cháu"),
 }

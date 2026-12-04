@@ -176,16 +176,16 @@ pushes, setup, find folders and lengths still hold.
 | Japanese history | 5 | Lịch sử A | **warlord wit, confrontation & dialogue drama (`戦国逸話ドラマ`)** around S-tier names (家康, 秀吉, 信長, 政宗, 信玄…), modeled on `ほんまかいな日本史`: `"style": "sengoku"` (100% full-bleed `1080×1920` photorealistic live-action period AI/taiga stills, zero bars/boxes, centered short keyword-colored captions) | block 3 (rebuilt 4/12) | **locked in 4/12** | own: 14K 小田原 (6 `jidai` videos fell to 155–267); model `ほんまかいな日本史` (15.9K subs): **1.04M, 190K, 180K, 164K, 158K, 147K** |
 | (slot open) | 6 | Lịch sử B *(paused)* | **paused 4/12/2026** (WWII stories dropped: small-channel static-photo Shorts get only 256–3.5K views + TikTok war-keyword reach suppression; history consolidated to 2 channels: 5, 9) | paused | **paused** | Edo life 114–516; small WWII Shorts 256–3.5K |
 | (slot open) | 8 | Lịch sử C *(paused)* | **paused 4/12/2026** (tragic historical biographies dropped: recent Shorts get only 778–2.3K views due to whole-life trap & Sengoku overlap; history consolidated to 2 channels: 5, 9) | paused | **paused** | mysteries 127–177; tragic princess Shorts 778–2.3K |
-| | 9 | Lịch sử D | 「日本に実在した…3選」: real things of Japan few know (peoples, vanished villages, forbidden places, old customs), real photographs; the Shōwa and bubble lists leave | block 9 (its `showa` frame and writing stay) | runs, narrowed | 4,046 幻の民族 in one day (posted on account 05); 83 バブル, 198 昭和; market: a サンカ video of 752K |
+| | 9 | Lịch sử D | **hidden & forgotten real Japan `…3選`** (`"style": "showa"`): 4 proven pillars — (1) hidden peoples/roles, (2) vanished villages & forbidden places (`禁足地`), (3) harsh old customs / dangerous items once normal, (4) history erased from textbooks; **search real archival photos first**, AI only for scenes with no surviving photo | block 9 (updated 4/12) | **locked in 4/12** | own: **4,046** 幻の民族 in 1 day (vs 83–198 bubble/Shōwa nostalgia); market: 4.05M 恐ろしい風習, 1.4M 幻の民族, 1.32M 立入禁止, 1.17M 教科書から消えた, 84K (2d, 804 subs) |
 | British royal family (`japan-remix-video-factory`) | 2 | Hoàng gia Anh | Elizabeth II and her generation (Philip, Margaret, her parents) | remix `CLAUDE.md`, k10 | runs | 101K Philip and Elizabeth, 4,871 Margaret (on account 12), 993, 871, 673, 632 |
 | | 12 | Hoàng gia Anh 2 | Diana and her two sons, through to William, Catherine and their children | remix `CLAUDE.md`, k10 (basic rules of 4/12) | **new** (health stopped): a trial script first | own: Diana 169, 399 (not love or family stories); market: shorts of 510K–1.4M |
 
 - **One story on one channel only.** Inside a topic the stories are split cleanly so no two channels ever overlap:
   pre-Reiwa emperors/royals to 1, palace contrasts & `スカッと` defences to 7, Reiwa `神対応` & warm bonds to 13 (14 paused);
   entertainment stars' bereaved families & living stars overcoming life crises to 3, one backstage/`神対応` moment of a
-  comedian or star toward another person to 4, baseball & national athletes to 10 (11 paused); a battle to 5, war and
-  postwar people to 6, a tragic fate to 8, hidden Japan to 9; Elizabeth's generation to 2, Diana and the Wales family to 12.
-  Before writing, read the tables of **every channel of the topic** in `DA-LAM.md`.
+  comedian or star toward another person to 4, baseball & national athletes to 10 (11 paused); warlord confrontation/wit
+  drama (`sengoku`) to 5, hidden & forgotten real Japan `…3選` (`showa`) to 9 (6 and 8 paused); Elizabeth's generation to 2,
+  Diana and the Wales family to 12. Before writing, read the tables of **every channel of the topic** in `DA-LAM.md`.
 - **Stopped on 4/12/2026**: Edo life, Japan's mysteries with AI pictures, crimes, psychology, the goods rankings and
   the Shōwa and bubble lists, and in `japan-remix-video-factory` sports news and society news (`tin-tuc/`) and health
   (`health-sign5/`). Their rules were taken out of the notes the same day (owner: "các kênh cũ k hiệu quả thì xoá đi";
@@ -693,12 +693,13 @@ formula of **`ほんまかいな日本史`** (`UCTgDJtLGfD2Xfw4dRgxQo5g` — onl
      - Hook (`0–4 s`): bold white Gothic rows in the center with heavy black stroke and `"keywords"` in **red**.
      - Body (`4–64 s`): short 1–2 line phrases (`~8–13 chars/row`) in **74px bold white Gothic** with heavy black stroke
        near center, `"keywords"` in **yellow**.
-  3. **15–18 static photorealistic live-action period AI images + slow `push-in` zoom** (no AI video needed, never copy a
-     frame from rival channels, and never fall back to faded yellow scrolls or modern photos with power lines): generate or
-     pick **vertical `9:16` photorealistic Japanese live-action cinema stills** (`35mm film, natural lighting, weathered
-     Sengoku armor/kimono, consistent character face & outfit across scenes`) matched directly to each spoken sentence
-     (3.5–4.5 s per image; ≥ 2 images if scene > 6 s). Always include `※ 一部の画像はAIで生成したイメージです` in the caption
-     (common rule 14).
+  3. **15–18 static photorealistic live-action period AI images + slow `push-in` zoom — generated directly after script
+     approval (skip futile web searches)**: because Sengoku interpersonal scenes have no real photographs, do not waste a
+     `find` pass on generic web searches or mix actors with AI faces; right after script approval, generate (directly via
+     Antigravity's image tool, or via prompt batch when running in Claude Code) a coherent set of **15–18 vertical `9:16`
+     photorealistic Japanese live-action cinema stills** (`35mm film, natural lighting, weathered Sengoku armor/kimono,
+     consistent character face & outfit across all scenes`) matched directly to each spoken sentence (3.5–4.5 s per image;
+     ≥ 2 images if scene > 6 s). Always include `※ 一部の画像はAIで生成したイメージです` in the caption (common rule 14).
   4. **Seal, voice, music**: `"kicker": "戦国の物語"` (or period seal in JSON); voice `青山龍星` (`"voice": 2.4`); gentle piano
      (`0.7`); `"fx": {"motion": true, "text": true, "enhance": true}`.
 
@@ -839,62 +840,61 @@ channel 1; pure Reiwa `神対応` and warm family moments belong to channel 13.)
     Masako's short veil, Princess Kikuko (88) replacing it on the spot and defending her in 婦人公論 (22/1/2002).
   *(Channel 7 was the business channel until 3/12/2026; old issues keep `[7. Doanh nghiệp]`, new ones `[7. Hoàng gia 2]`.)*
 
-### 9. Old Japan, 「…3選」 (until 4/12/2026: goods rankings, đồ dùng) — CHANNEL 9
-**Since 4/12/2026** (the section "The 14 channels after 4/12/2026"): channel 9 is called **Lịch sử D** and keeps only **「日本に実在した…3選」**: real things of
-Japan few know (peoples, vanished villages, forbidden places, old customs) in real photographs. The Shōwa and bubble
-lists stop (83 and 198 views against 4,046 for 幻の民族 at the same age). A tragic fate of one person is channel 8's.
-**Since 4/12/2026 channel 9 makes the 「…3選」 videos of the YouTube channel 不思議な探究者, no more goods rankings**
-(owner, 3/12/2026, after Claude looked at the 143 shorts of that channel: "Kênh 9 đổi sang dạng này", "Giữ 61–65 giây";
-three of its videos of a million views and more were retold in our words with our pictures, "ok dựng cả 3"; 4/12/2026:
-"Bỏ lệnh đồ dùng đi, kênh này sẽ làm 3 video như t bảo í"). The daily goods video from the box of model videos is
-stopped (its scheduled task, trig_01W4m8ymKn3QEqS4SP8zN4XE, switched off on 4/12/2026); the goods rules further down
-are kept only as the record of those videos. The models are the three videos: `2026-12-03-showa-megumare` (#155,
-62.7 s), `2026-12-03-bubble-shinjirarenai` (#156, 61.7 s), `2026-12-03-maboroshi-minzoku` (#157, 63.2 s).
-- **What the model channel does** (Claude's look of 3/12/2026, told to the owner): old Japan that is hard to believe
-  today (Shōwa, the bubble, before the war); the title read at second 0 in big yellow and red rows; three numbered
-  items, each opened by a card with a deep hit; in each one striking figure set against today (consumption tax 0 %,
-  6.08 % on savings); in 幻の民族 the name kept to the last line of each item; an end of one short line
-  (「いやー、恵まれてましたね」), no greeting; real old photographs, black and white, faces large, a new one every 3–5 s;
-  captions phrase by phrase in the middle, key words in colour; a deep male voice close to 青山龍星; the music very low.
-  Its videos run 66–104 s.
-- **Must — the writing**:
-  1. **The subject is old Japan against today**: Shōwa, the bubble, the years before the war, the Edo period, the
-     peoples of Japan; money, food, habits, work, things once used that were dangerous. What a viewer of 40 and over
-     remembers or never knew. Not the goods of a shop.
-  2. **The first line is the title 「…3選」, read aloud**, nothing before it (「今より、昭和の方が恵まれていたこと3選。」).
-  3. **Three items, each opened by its chapter card**: a scene whose only line is the quote 「1つ目。」, with `"value":
-     "1"` and the item's name as its `headline`. Then 3–5 short sentences: what it was, one striking figure, against
-     today; where the item allows, its name kept to the last line (「…その名前は、サンカ。」).
-  4. **Our own words, true facts**: the model's script is retold, never copied; its wrong or unverifiable claims are
-     left out or replaced by checked facts (the 幻の民族 model's 「サンカは20万人」 and 「原日本人」 come from the made-up
-     books of 三角寛: our narration says they are his, and the caption's ※ note says they are largely invented); a
-     figure is checked in two sources, an estimate goes in a ※ note.
-  5. **Peoples and minorities are told with respect** (Ainu, Ryukyu): what was done to them, and that they live on
-     (the ※ note of #157).
-  6. **The end is one short line**: no greeting, no call to subscribe.
-  7. 61–65 s, measured with `tools/readings.py`.
-- **Must — the editing: the `showa` frame** (`"style": "showa"`, `news/render.py`, made for these videos on
-  3/12/2026): real old photographs filling the frame as they are (black and white stays so, a soft vignette only; a
-  colourised copy is welcome); the hook stacked in big yellow and red rows with 「3選」 in white; a chapter card on the
-  item's own darkened picture (「1つ目」 in white over a red rule, the name in big yellow) with a deep hit on the sound;
-  white gothic captions with a heavy black outline in the middle of the frame, the story's `"keywords"` in yellow; no
-  `kicker`, no `masthead`. `"fx": {"motion": true, "text": true, "enhance": true}`, pace 1.25 / 0.05 / 0.15,
-  `"voice": 2.4`, the gentle piano at 0.7 (`music:Gymnopédie Satie piano`, `music:Satie Gnossienne piano`,
-  `music:Chopin Nocturne piano`). 19–24 pictures a video, each on screen while its own phrase is read, found by `wiki:`
-  and `web:` searches (Japanese words), never clips of another channel's video; an AI picture only for what has no
-  photograph (common rule 14).
-- **What drew views** (common rule 30; owner, 4/12/2026, a screenshot of the TikTok list: "video có view trong 3
-  video", no numbers yet): `2026-12-03-maboroshi-minzoku`, 「日本に実在した、幻の民族3選」, of the three. Claude's
-  reading, told to the owner: a promise of something real about Japan that few know, with names the viewer wants to
-  learn (サンカ, アイヌ, 琉球), each kept to the end of its item; the two others told Shōwa and the bubble, which many
-  viewers remember. Its model had 1.4 million views on the model channel.
-- **How a video is made**: no daily schedule; each video in the chat. Claude proposes the subject and shows the script
-  (common rule 5: built only after the owner's yes); a trial script, 「昭和の日本で普通に使われていた、危ない薬3選」
-  (赤チン, DDT, ヒロポン), was shown on 3/12/2026 and not answered yet. The issue: `python tools/video_issue.py 9 …` (title
-  `[9. Lịch sử D] …` since 4/12/2026); its line in channel 9's table ("Lịch sử D … — kênh 9") of `DA-LAM.md`. A subject of
-  channel 8 (Japan's mysteries) is not told here, and a story told on one is not told on the other.
+### 9. Hidden & forgotten real Japan, 「…3選」 (`showa`) — CHANNEL 9
+**Updated 4/12/2026 (owner: "ok đc")**: channel 9 (**Lịch sử D**) drops ordinary Shōwa/bubble nostalgia lists (`83–198`
+views, which viewers 40+ already remember) and focuses exclusively on **「…3選」 lists of real, documented things in Japan
+that were hidden, erased or shockingly different from what people think** (`2026-12-03-maboroshi-minzoku` drew **4,046
+views in 1 day**; market Shorts hit `459K–4.05M`).
 
-The goods rankings, until 4/12/2026: their rules were taken out ("The stopped kinds").
+- **Must — 4 proven `…3選` pillars & source radar**:
+  1. **Hidden peoples, vanished classes & unusual historical trades** (`幻の民族3選`, special Edo/Meiji roles…).
+  2. **Villages erased from the map & real forbidden places (`禁足地` / `立入禁止区域`)** (`地図から人が消えた場所3選`,
+     submerged dam villages, copper-poisoned valleys, sacred no-entry forests/islands…).
+  3. **Harsh documented customs or dangerous everyday items once normal in Japan** (`かつて実在した過酷な風習3選`,
+     `昔は普通に使われていた危ない薬3選`…).
+  4. **Real Japanese history erased from textbooks or events that nearly destroyed Japan** (`教科書から消えた日本史3選`,
+     `日本が滅亡しかけた出来事3選`…).
+  - **Radar channels**: scan breakout `…3選` Shorts on `@不思議な探究者` (`UCvflSID4rcFXiS5CnQCJcDQ`), `サクトシ`
+    (`UCbemdIKbFIOIbBfXM2X3Xuw`), `ノア【人類と地球の記録】` (`UCtwM593h51kB0HktuEgNK0A`), `歴史戦記`
+    (`UCfkAta8jW51xNJprKljEsvw`), `なるほど地理` (`UCmzj8pO1YtKLmcmaMPf9wbQ`) and `ヒロの都市伝説`
+    (`UCiYX_8_T7vdcIQ80ABxrlCA`). **Strict truth filter**: keep **only documented historical places, peoples and customs**
+    (drop fabricated internet horror legends like Inunaki/Sugisawa); verify every figure in two sources, treat minorities
+    with respect (Ainu, Ryukyu), and put scholarly disputes in a `※` note.
+
+- **Must — the script (`63–64 s` at `1.25`)**:
+  1. **Scene 1 = Title `「…3選。」` + a 1.5 s retention teaser for item #3**: read the title aloud at second 0, immediately
+     followed by one short sentence teasing why the 3rd item is the most shocking (`「特に3つ目は、かつて東京の9倍もの人口密度
+     がありました。」`) so viewers stay to the end.
+  2. **Three items (`「1つ目。」`, `「2つ目。」`, `「3つ目。」`)**: each opened by a chapter card (`"value": "1"`, `"headline"` =
+     short intriguing label without giving away the final name if withheld) + 2–3 crisp sentences with one striking figure,
+     **holding the item's true name to its very last words** (`「…その村の名前は、徳山村。」`). Put the strongest item at #3.
+  3. **Ending**: one quiet, resonant closing sentence; no greeting, no call to subscribe.
+
+- **Must — editing & two-step image workflow (`"style": "showa"`)**:
+  1. **Step 1 — Search real archival & site photographs first (`find`)**: run `wiki:`, `jps:` and Japanese `web:` searches
+     first, because authentic Meiji/Taishō/Shōwa black-and-white photographs and real desolate site photos are what make
+     viewers believe the story immediately.
+  2. **Step 2 — AI fallback ONLY when a scene has no surviving photograph**: if a specific pre-camera custom or vanished
+     detail returns no usable real photo during `pick`, report that exact scene and generate/supply 1–2 subdued archival-look
+     AI images (adding `※ 一部の画像はAIで生成したイメージです` to the caption).
+  3. **Pacing & settings**: `"style": "showa"` (full-bleed `1080×1920`, stacked yellow/red + white `3選` hook, chapter cards
+     with deep `hit` sound, centered `74px` white gothic captions with `"keywords"` in yellow, no `kicker`), **18–24
+     pictures per 64 s** (2.5–4 s per picture, matched to each phrase), `"fx": {"motion": true, "text": true, "enhance":
+     true}`, `pace`: `1.25 / 0.05 / 0.15`, `"voice": 2.4`, gentle piano (`0.7`).
+
+- **Approved model scripts**:
+  - **4/12/2026** (3 real places in Japan where entire populations vanished from the map; 8 scenes, 15 lines, 619 kana,
+    63.4 s at 1.25):
+    日本に実在した、地図から人が消えた場所3選。特に3つ目は、かつて東京の9倍もの人口密度がありました。1つ目。明治時代、日本一
+    の銅山から流れ出た有毒な煙で、周りの山の木が1本残らず枯れ果てた村がありました。田んぼも畑も作れなくなり、400年続いた村は
+    1902年にすべて買い上げられて地図から姿を消します。いまも岩肌がむき出しの渓谷に墓石だけが残るその村は、栃木の松木村。2つ
+    目。浜名湖の3倍もの水をためる日本最大のダムを造るため、1500人の住民が1000年受け継いだ土地を離れた岐阜の山奥の村です。
+    1987年に学校も神社も深い水の底へ沈みましたが、渇水の夏だけ、昔の橋や石垣が湖の底から姿を現します。その村の名前は、徳山
+    村。3つ目。長崎の海に浮かぶ小さな岩の島に、かつて5200人もの炭鉱の家族が肩を寄せ合って暮らしていました。日本初の鉄筋ア
+    パートや映画館、学校まで並びましたが、1974年の閉山で全員が島を去り、無人島になりました。その島の名前は、端島、通称・軍艦
+    島。かつてそこには、確かに人々の温かい暮らしがありました。
+  - **3/12/2026** (`stories/2026-12-03-maboroshi-minzoku.json`, #157, 63.2 s — 4,046 views in 1 day).
+- Its issues: `python tools/video_issue.py 9 …` (title `[9. Lịch sử D] …`). The pre-4/12 goods rankings are stopped.
 
 ### Lịch sử B — CHANNEL 6 *(PAUSED 4/12/2026 — open slot awaiting reassignment)*
 **Paused on 4/12/2026 (owner: "ok vậy thì làm 2 kênh thôi")**: WWII/postwar human stories were dropped after auditing
