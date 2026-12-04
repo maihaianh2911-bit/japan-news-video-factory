@@ -1,18 +1,28 @@
 # Japan News Video Factory
 
-Máy dựng video tin tức Nhật Bản dạng dọc 1080 × 1920: ảnh thật, giọng đọc tiếng Nhật, phụ đề khớp với giọng. Lịch tự chạy mỗi sáng đã tắt. Mỗi video là một phiếu `[Tin Nhật] …`, giống các kênh khác của chủ repo.
+Máy dựng video dọc `1080 × 1920` bằng tiếng Nhật cho 12 kênh thuộc repo này (trong hệ thống 14 kênh từ 04/12/2026): ảnh thật/kho ảnh `stories/media/library/`, giọng đọc `VOICEVOX:青山龍星`, phụ đề canh khớp từng chữ theo giọng đọc, thời lượng chuẩn `61–65 giây`. Lịch tự chạy mỗi sáng đã tắt; mỗi video gắn với một GitHub Issue riêng mang đúng số và tên kênh.
 
 ## Dựng từ kịch bản (cách dùng chính)
 
-1. Mở phiếu mới bằng mẫu **📰 Video tin Nhật (ảnh thật)**, dán kịch bản, bấm **Create**. Hoặc dán kịch bản vào một phiên chat Claude có kết nối repo này: Claude tự mở phiếu.
-2. Không cần làm gì thêm. Claude dịch sát sang tiếng Nhật và chia cảnh (`stories/<tên>.json`), máy tìm ảnh thật trên Wikimedia Commons và trên web (báo, blog; ảnh trên web có thể có bản quyền, chủ kênh đã chấp nhận), Claude xem và chọn ảnh cho từng cảnh, máy tạo giọng đọc VOICEVOX:青山龍星 và dựng video, Claude kiểm tra từng cảnh. Mỗi bước xong đều báo trong phiếu; link video ở bình luận cuối.
-3. Muốn sửa thì viết bình luận trong phiếu.
+1. **Mở phiếu đúng kênh:**
+   - Sau khi chủ kênh duyệt kịch bản trong chat, mở phiếu bằng công cụ chuẩn để gắn đúng số kênh và hiện trong mục *Created by me*:
+     ```sh
+     python tools/video_issue.py <số kênh> "<tiêu đề tiếng Nhật>" "<ý chính tiếng Việt>"
+     ```
+     (Tiêu đề phiếu có dạng `[<số>. <tên kênh>] …`, kèm nhãn kênh, `jnews` và `jnews-busy`. Vẫn hỗ trợ mẫu phiếu cũ **📰 Video tin Nhật (ảnh thật)** `[Tin Nhật] …`.)
+2. **Tìm ảnh, chọn ảnh và dựng video:**
+   - Claude tạo `stories/<tên>.json` (gắn `"issue": N`, kiểm tra phát âm và độ dài bằng `tools/readings.py`), đẩy lên `main` để GitHub Actions tìm ảnh (`Wikimedia Commons`, `wiki:`, `geo:`, `web:`, `page:`, `jps:` và kho ảnh `library/`).
+   - Claude duyệt ảnh (`tools/review_picks.py`), ghi dòng video vào đúng bảng kênh đang chạy trong `DA-LAM.md`, kiểm tra khớp kênh bằng `python tools/video_issue.py --story stories/<tên>.json`, viết `captions/<tên>.txt` rồi đặt `stage: "render"`.
+   - Workflow tự kiểm tra lại kênh trước khi tìm ảnh/dựng video (lệch kênh sẽ dừng ngay để không đăng nhầm tài khoản), tạo giọng `VOICEVOX:青山龍星`, chặn video lệch chuẩn thời lượng (`< 61s` hoặc `> 67s`, trừ video `"trial": true`) rồi xuất MP4.
+   - Khi giao video, `python tools/video_issue.py --deliver stories/<tên>.json <thư mục>` tải thành phẩm từ nhánh `renders` và đặt tên rõ kênh: `kenh<N>-<tên>.mp4` và `kenh<N>-<tên>-caption.txt`.
+3. **Yêu cầu chỉnh sửa:**
+   - Bình luận trực tiếp trong phiếu (mở hoặc đã đóng đều được workflow nhận diện cho cả phiếu kênh mới `[1. …]`..`[14. …]` lẫn phiếu `[Tin Nhật]` cũ).
 
-Kết quả nằm ở nhánh `renders`, thư mục `<tên>/`: video, phụ đề, `credits.txt` (nguồn ảnh để dán vào mô tả video), `caption.txt` (lời giới thiệu để đăng kèm video: tiêu đề, vài câu, hashtag), ảnh tĩnh; ảnh tìm được ở `<tên>/find/`. Mỗi lần đăng, thư mục được thay mới hoàn toàn và có `status.json` ghi lần chạy và commit. Chi tiết cho Claude: `CLAUDE.md`, `AGENT_JNEWS.md`.
+Kết quả nằm ở nhánh `renders`, thư mục `<tên>/`: `video.mp4`, `subtitles.srt`, `credits.txt` (nguồn ảnh/nhạc để dán vào mô tả video), `caption.txt` (bài đăng kèm hashtag và ghi chú `※`), ảnh tĩnh `stills/` và `status.json`; ảnh tìm được ở `<tên>/find/`. Chi tiết quy tắc từng kênh: `CLAUDE.md`, `AGENT_JNEWS.md`, danh sách chống trùng: `DA-LAM.md`.
 
 **Tải video về máy:** mỗi tuần workflow **Dọn video cũ (nhánh renders)** xóa video của phiếu đã đóng quá 2 ngày hoặc không có hoạt động trong 14 ngày, khi đó link video hết hiệu lực. Video luôn nhẹ hơn 100 MB (giới hạn của GitHub); video dài hơn khoảng 1 phút 50 giây được nén nhiều hơn một chút.
 
-**Cấu hình:** để GitHub gọi Claude sau mỗi bước, repo cần hai secret `CLAUDE_TASK_URL` và `CLAUDE_TASK_TOKEN` (cùng giá trị như ở `japan-video-factory`). Không có lượt chạy mỗi giờ: nếu Claude lỡ một lần gọi (ví dụ hết hạn mức), vào **Actions → Gọi Claude ngay → Run workflow**. Khi chưa gọi được Claude, máy ghi rõ điều đó trong phiếu kèm link nút bấm. Nhãn của phiếu được tạo bằng workflow **Tạo nhãn**.
+**Cấu hình tự động gọi Claude (tùy chọn):** nếu muốn GitHub tự gọi Claude sau mỗi bước mà không làm trực tiếp trong phiên chat, cài hai secret `CLAUDE_TASK_URL` và `CLAUDE_TASK_TOKEN` (hoặc bấm tay tại **Actions → Gọi Claude ngay → Run workflow**). Nhãn bước chạy và 12 nhãn kênh được tạo/cập nhật bằng workflow **Tạo nhãn** (`.github/workflows/labels.yml`) hoặc `python tools/video_issue.py --labels`.
 
 ## Ghi chú 17/11/2026: tìm ảnh tốt hơn (đã vào bản chính)
 

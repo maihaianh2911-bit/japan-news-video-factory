@@ -24,7 +24,7 @@ You may run unattended (started by GitHub through the Claude task's API trigger)
 **First action** (one API call, no clone):
 ```bash
 R=maihaianh2911-bit/japan-news-video-factory
-gh api "repos/$R/issues?state=open&labels=jnews&per_page=50" --jq '[.[] | select(any(.labels[]; .name | test("^jnews-(plan|pick|check|fix|failed)$"))) | .number]'
+gh api "repos/$R/issues?state=open&per_page=100" --jq '[.[] | select(.pull_request == null and any(.labels[]; .name | test("^jnews-(plan|pick|check|fix|failed)$"))) | .number]'
 ```
 `[]` → stop. Otherwise work on those issues, oldest first, one step per issue.
 
@@ -95,11 +95,12 @@ gh api "repos/$R/issues?state=open&labels=jnews&per_page=50" --jq '[.[] | select
   `"depth": false` in its picture entry. Stories made before 17/11 are not changed: add `fx` to an old story only
   when the owner asks for that video to be made again with the effects.
 - Voice, sound, music and frame (`CLAUDE.md`, "The rules of each kind of video"): the voice is 青山龍星 (no
-  `"speaker"` key); every **new** story carries `"voice": 2.4` (owner, 26/11/2026: "có, tăng tiếng của mọi video")
-  and the owner's flute, `"music:file:stories/media/music/owner-flute-1-long.mp3"` as a search and `"music":
-  {"pick": "<k>-1", "volume": 0.7}`. The frame of an imperial-family video is one of three in turn (`story`,
-  `album`, `magazine`; never more than two videos in a row in the same one); a star video takes any of the five
-  (`story`, `full`, `band`, `album`, `magazine`) by its pictures.
+  `"speaker"` key); every **new** story carries `"voice": 2.4` (owner, 26/11/2026: "có, tăng tiếng của mọi video").
+  Music follows the channel's table in `CLAUDE.md`: the owner's flute (`"music:file:stories/media/music/owner-flute-1-long.mp3"`
+  and `"music": {"pick": "<k>-1", "volume": 0.7}`) for channels 1, 3, 7, 10, 13 and 14; the gentle piano
+  (`music:Gymnopédie Satie piano`, `music:Chopin Nocturne piano`, `music:Debussy Clair de lune piano` at `"volume": 0.7`)
+  for channels 4, 5, 6, 8, 9 and 11. The frame of channel 1 turns among `story`, `album` and `magazine` (never more than
+  two videos in a row in the same one); each other channel follows its own block in `CLAUDE.md`.
 - Quality is not traded for usage: preview before rendering.
 
 ## 1. `jnews-plan` → `stories/<name>.json`
@@ -168,8 +169,9 @@ Read the issue form (Kịch bản, Nguồn tin, Ngày của tin, Ghi chú) and t
    commit it with the story.
 6. Write the posting caption `captions/<name>.txt` (format: `CLAUDE.md`, "Posting caption"; only facts of the
    script) and check it with `python -m news.captions captions/<name>.txt`; it is published with the video.
-7. Set `stage: "render"`, commit `[jnews #N] chọn ảnh`, push, remove `jnews-busy`. (Voice and video ~3–6 min; you
-   are called at `jnews-check`.)
+7. Run `python tools/video_issue.py --story stories/<name>.json` (making sure the story's line is in its active channel
+   table of `DA-LAM.md` and the channel matches the issue), set `stage: "render"`, commit `[jnews #N] chọn ảnh`, push,
+   remove `jnews-busy`. (Voice and video ~3–6 min; you are called at `jnews-check`.)
 
 ## Bảng cách edit (the catalogue of edits)
 The code no longer decides how a picture moves: you do, scene by scene, from what the lines say. There is no sample

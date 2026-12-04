@@ -30,4 +30,17 @@ jobs:
           jnews-fix|e99695|Tin Nhật: chủ kênh yêu cầu sửa
           jnews-failed|b60205|Tin Nhật: máy gặp lỗi
           jnews-busy|5319e7|Tin Nhật: Claude đang làm phiếu này
+          Chủ kênh đã xác nhận kênh|0e8a16|Chủ kênh đã nói video này đúng kênh, dù câu mở đầu nhắc người của kênh khác
+          1. Hoàng gia Nhật|b60205|Kênh 1: Hoàng gia Nhật: các Thiên hoàng đời trước, Shōwa và thời chiến trước hết
+          3. Người nổi tiếng A|e99695|Kênh 3: Ngôi sao: sao mất N năm, gia đình còn sống giờ ra sao
+          4. Người nổi tiếng B|f9d0c4|Kênh 4: Ngôi sao: một khoảnh khắc cảm động của danh hài, ông lớn truyền hình
+          5. Lịch sử A|8b4513|Kênh 5: Lịch sử: trận đánh 'làm thế nào', chỉ tên lớn, khung jidai
+          6. Lịch sử B|c5a572|Kênh 6: Lịch sử: chuyện thật thời chiến và sau chiến tranh của lính, dân thường
+          7. Hoàng gia 2|0e8a16|Kênh 7: Hoàng gia Nhật: gia đình Reiwa (Masako, Aiko) bị chê trách và câu trả lời thật
+          8. Lịch sử C|3a3a3a|Kênh 8: Lịch sử: số phận bi thảm của một người, không máu me
+          9. Lịch sử D|fbca04|Kênh 9: Lịch sử: 日本に実在した…3選, điều có thật ít người biết, khung showa
+          10. Người nổi tiếng C|0052cc|Kênh 10: Ngôi sao: sao, vận động viên còn sống, N năm sau biến cố giờ ra sao
+          11. Người nổi tiếng D|5319e7|Kênh 11: Ngôi sao: …な芸能人3人, 3 nghệ sĩ chung một điểm
+          13. Hoàng gia 3|d11f1f|Kênh 13: Hoàng gia Nhật: người đã rời hoàng gia, N năm sau giờ ra sao
+          14. Hoàng gia 4|4b0082|Kênh 14: Hoàng gia Nhật: 皇室の…3選, luật lệ và chuyện ít người biết
           LABELS

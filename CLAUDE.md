@@ -23,7 +23,9 @@ it stands in that channel's own section.
    (`2026-11-30-thu-jidai-takamatsu`). A real video is measured with `tools/readings.py` first, so it never gets there.
 3. **Every video is 61–65 seconds; only the film channel is longer, 2–3 minutes** (owner, 26/11/2026: "trừ phim
    ra, còn lại cho về hết 61-65s"; before, each channel had its own length: `ts` up to 80 s, history up to 138 s).
-   A script that runs longer is cut to its main thread and its most gripping details, never delivered long.
+   A script that runs longer is cut to its main thread and its most gripping details, never delivered long. `python -m
+   news` refuses a voice over 67 s before encoding (2 s allowance for VOICEVOX pause variance over a 65 s estimate),
+   unless `"trial": true` or a trial name.
 4. **A channel's own rules are for that channel only** (owner, 26/11/2026: "Đừng dùng luật của kênh phim vào
    đây"). A new channel that has no rules of its own yet follows these common rules and nothing else; ask the
    owner for the rest, never borrow another channel's rule.
@@ -243,15 +245,17 @@ own channel's block only** (common rule 4), and `DA-LAM.md` before a story is pr
 - **The channel number of a video comes from one place: the title of its issue** (owner, 04/12/2026: "cái này mà nhầm là
   đăng nhầm kênh đấy"). The video file and its folder carry no channel, so a wrong number is a video posted on the wrong
   account. Three checks, all from the issue's title:
-  - **before the push that sets `stage: "render"`** (with the story's line already in its table of `DA-LAM.md`):
+  - **before the push that sets `stage: "render"`** (with the story's line already in its active table of `DA-LAM.md`):
     `python tools/video_issue.py --story stories/<name>.json`. It prints `ok: kênh <N> · <name>`, or stops on
-    `WRONG CHANNEL?` when the story's seal (`kicker`), its frame (`showa` is 9, 11 and 14's) or its table of
-    `DA-LAM.md` (each heading says `kênh <N>`) belongs to another channel. Then the issue was opened under the wrong
+    `WRONG CHANNEL?` when the story's seal (`kicker`, required from 4/12/2026 on every non-list channel), its frame
+    (`showa` is 9, 11 and 14's) or its table of `DA-LAM.md` (each heading says `kênh <N>`, and a new story placed in a
+    `ĐÃ DỪNG` table is refused) belongs to another channel. Then the issue was opened under the wrong
     number (open a new one under the right channel and write its number in the story) or the story is wrong (fix it);
   - **channels that share one look are told apart by what the first line names** (owner, 04/12/2026, told that the
     machine could not tell two such channels apart: "ko thể sửa đc à"). The list channels 9, 11 and 14 share the `showa`
     frame and carry no seal, so for a story dated from 4/12/2026 the tool reads its first line (the title read aloud):
-    皇室, 天皇, 皇族, 皇后, 陛下, 宮中 is channel 14's, 芸能人, 芸能界, 3人, 俳優, 歌手 channel 11's, neither channel 9's. A first
+    imperial words and royals (皇室, 天皇, 皇族, 皇后, 陛下, 宮中, 上皇, 愛子さま, 雅子さま…) are channel 14's, star words
+    (芸能人, 芸能界, 俳優, 女優, 歌手, タレント, 芸人…) channel 11's, neither channel 9's (`3人` alone is not counted as 11's). A first
     line of another channel's kind stops on `WRONG CHANNEL?` (channels 2 and 12 of `japan-remix-video-factory` are told
     apart the same way, by the people the first line names; the word lists are `ALIKE` in the tool, tried by `python
     tools/video_issue_test.py`). When the story is right all the same, ask the owner in the chat which channel it is,
@@ -963,7 +967,7 @@ are kept only as the record of those videos. The models are the three videos: `2
 - **How a video is made**: no daily schedule; each video in the chat. Claude proposes the subject and shows the script
   (common rule 5: built only after the owner's yes); a trial script, 「昭和の日本で普通に使われていた、危ない薬3選」
   (赤チン, DDT, ヒロポン), was shown on 3/12/2026 and not answered yet. The issue: `python tools/video_issue.py 9 …` (title
-  `[9. Lịch sử D] …` since 4/12/2026); its line in the table "Đồ dùng" of `DA-LAM.md`. A subject of
+  `[9. Lịch sử D] …` since 4/12/2026); its line in channel 9's table ("Lịch sử D … — kênh 9") of `DA-LAM.md`. A subject of
   channel 8 (Japan's mysteries) is not told here, and a story told on one is not told on the other.
 
 The goods rankings, until 4/12/2026: their rules were taken out ("The stopped kinds").
@@ -1476,27 +1480,8 @@ ask the owner to allow `main`.
      Satie piano`; index.json gives title, `seconds` and licence; the piece loops, fades in and out, about 17 dB
      under the voice, credited on screen and in credits.txt); `"pace": {"speed": 0.92, "line_pause": 0.35,
      "scene_pause": 0.5}` (slower voice, silence after each line, more around a quote and at the end of a scene).
-   - `"style": "goods"` (owner, 21/11/2026, the goods channel made in this repo: "Ko làm ngay trên repo này đc à"; the
-     owner chose "kiểu 3" among three drawn proposals): a ranking of products from a video the owner sends. A light
-     page; at the top the product's card (600 square) with the rank on a red ribbon (the scene's `label`, e.g.
-     `第4位`); the product's name on a black bar (`headline`, one line); below, a tall card (960×760) with the footage
-     of the product in use (`photo`); the line spoken on a yellow bar at the foot. Each scene names its product card
-     with `"product": {"pick": "<k>-<n>", "focus": [x, y]}` (a still of the package; only in this style). Between
-     ranks the card turns away (`"cut": "flip"`, the default of this style). One clip a rank is fine: a clip shorter
-     than its place plays a little slower so that it lasts (`news/render.py`, `Scene.shot`). Cut the source's
-     footage and package stills with ffmpeg, sharper and more vivid (owner, 21/11/2026: "nên làm nét, và làm cho
-     video đậm màu hơn"): clips `crop=576:720:0:0,scale=864:1080:flags=lanczos,unsharp=5:5:0.9:5:5:0.0,
-     eq=saturation=1.3:contrast=1.06` (the source's captions and TikTok marks lie below y 720), stills scaled 2×
-     with the same sharpening and colour. Use `"fx": {"motion": true, "text": true}` (the mincho face does not suit
-     this frame). Example: `stories/2026-11-21-seria-top4.json` (count down 4 → 1, script approved by the owner).
-     **A ranking video opens with "トップ10" as its first word** (owner, 24/11/2026: "luôn bắt đầu bằng dạng: top
-     10 …", "của mình sẽ đưa top .. lên đầu"): the source's own hook words follow it, e.g. the source's
-     「知らなきゃヤバい マジで便利なセリアの神商品10選」 becomes 「トップ10！知らなきゃヤバい、マジで便利なセリアの神商品。」
-     (keep the source's hook words, do not invent a new hook: the owner rejected new ones). Length 62–66 s
-     (owner, 24/11/2026: "chỉ cần 62-66s thôi, phải cuốn"), count down from the lowest rank. Pictures: mostly web
-     searches (package, product, shop), the source's footage only for moments hard to find (owner, 24/11/2026:
-     "nhớ là phải tìm cả ảnh bên ngoài, đừng dùng nguyên video gốc"). Examples: `2026-11-24-osaka-okashi`,
-     `2026-11-24-seria-10-6`, `2026-11-24-boom-10-6`.
+   - `"style": "goods"`: the stopped goods-ranking frame (kept in the engine so old stories validate and render; see
+     "The stopped kinds" above).
    - `"fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance": true}`: the picture effects.
      **The owner switched the first four on for this channel on 17/11/2026 and the fifth on 26/11/2026 ("đẩy công
      cụ lên luôn, cho vào bước phù hợp"): every new story carries this line with all five**; stories made before

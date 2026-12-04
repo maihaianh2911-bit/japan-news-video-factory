@@ -216,7 +216,7 @@ def validate(data, name=None):
         name = host.get("name") if isinstance(host, dict) else None
         if not isinstance(name, str) or not re.fullmatch(r"[a-z0-9-]+", name or ""):
             problems.append(f'"host": {{"name": "<folder in stories/media/host>", "poses": [one per scene]}}, got {host!r}')
-        elif not (Path("stories/media/host") / name / "neutral.png").exists():
+        elif not (Path(__file__).resolve().parent.parent / "stories" / "media" / "host" / name / "neutral.png").exists():
             problems.append(f'"host": no pictures in stories/media/host/{name}/ (tools/host_cut.py makes them)')
         if not isinstance(poses, list) or len(poses) != len(data.get("scenes") or []) or not all(
                 pose in HOST_POSES for pose in poses):

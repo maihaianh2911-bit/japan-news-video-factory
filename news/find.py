@@ -778,7 +778,8 @@ def music_file(path, k, out):
     """A piece kept in the repository (owner, 25/11/2026: "dùng sáo tao gửi này"): "music:file:stories/media/…",
     credited by the first line of <name>.credit.txt beside it."""
     source = (REPO / path).resolve()
-    if not str(source).startswith(str((REPO / "stories" / "media").resolve()) + "/") or not source.is_file() \
+    media_root = (REPO / "stories" / "media").resolve()
+    if "\\" in path or not source.is_relative_to(media_root) or not source.is_file() \
             or source.suffix.lower() not in MUSIC_FILES:
         raise Unusable(f"music:file: must name an audio file under stories/media/, got {path!r}")
     credit = source.with_suffix(".credit.txt")
@@ -933,7 +934,8 @@ CLIP_SUFFIXES = (".mp4", ".mov", ".m4v", ".webm")
 def file_find(path, k, out):
     """One picture kept in the repository under stories/media/."""
     source = (REPO / path).resolve()
-    if not str(source).startswith(str((REPO / "stories" / "media").resolve()) + "/") or not source.is_file():
+    media_root = (REPO / "stories" / "media").resolve()
+    if "\\" in path or not source.is_relative_to(media_root) or not source.is_file():
         raise ValueError(f"file: must name a picture under stories/media/, got {path!r}")
     if source.suffix.lower() in CLIP_SUFFIXES:   # a moving picture (news/clips.py): the clip and a still of it
         from .clips import probe, still

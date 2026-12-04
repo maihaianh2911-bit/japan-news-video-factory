@@ -17,10 +17,11 @@ from .visuals import find_photos
 from .voice import narration, voice_credit
 
 DEMO_URL = "https://www.boj.or.jp/mopo/mpmdeci/state_2025/k250124a.htm"
-# Common rule 2 (CLAUDE.md; owner, 19/11/2026: "chỉ cần trên 61s"): never a video under 61 seconds. A trial or sample
-# video ("trial": true, or thu, mau, test or demo in the story's name) is the exception. Brought from
-# japan-remix-video-factory on 04/12/2026: until then only the estimate of tools/readings.py stood guard here.
+# Common rules 2 and 3 (CLAUDE.md; owner, 19/11/2026: "chỉ cần trên 61s"; 26/11/2026: "trừ phim ra, còn lại cho về hết
+# 61-65s"): every video is 61–65 s (67 s ceiling allows up to 2 s of VOICEVOX pause variance over a 65 s estimate).
+# A trial or sample video ("trial": true, or thu, mau, test or demo in the story's name) is the exception.
 MINIMUM = 61.0
+MAXIMUM = 67.0
 
 
 def refuse(why, message):
@@ -128,6 +129,10 @@ def main():
             refuse(f"lời đọc chỉ dài {duration:.1f} giây, dưới 61 giây (luật chung số 2): cần viết kịch bản dài hơn "
                    "rồi dựng lại", f"the narration is {duration:.1f} s, under {MINIMUM:.0f} s (common rule 2): write "
                    'the story longer (a trial or sample video carries "trial": true)')
+        if args.story and duration > MAXIMUM and not getattr(release, "trial", False):
+            refuse(f"lời đọc dài {duration:.1f} giây, vượt mức 61–65 giây (luật chung số 3, trần {MAXIMUM:.0f} giây): "
+                   "cần cắt gọn kịch bản rồi dựng lại", f"the narration is {duration:.1f} s, over {MAXIMUM:.0f} s "
+                   '(common rule 3, 61–65 s): cut the story shorter (a trial or sample video carries "trial": true)')
         with wave.open(str(wav)) as voice:
             if voice.getnframes() == 0:
                 raise RuntimeError("No voice audio produced")

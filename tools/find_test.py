@@ -528,7 +528,7 @@ def whole_run(folder):
     """A run over a story: searches done before are left alone, a failed one is recorded with "error" and makes
     the exit status 3, the others are kept, and a picture of the repository costs no pause. A search that cannot
     work as written is recorded with "unusable", is not run again and does not change the exit status."""
-    media = sorted((REPO / "stories" / "media").glob("*/*.jpg"))[0].relative_to(REPO)
+    media = sorted((REPO / "stories" / "media").glob("*/*.jpg"))[0].relative_to(REPO).as_posix()
     story = {"title": "t", "date": "2026-11-17", "searches": [f"file:{media}", "web:broken", "web:fine => a house",
                                                               "url:https://a.example/gone.jpg"],
              "scenes": [{"headline": "h", "lines": ["l"]}]}

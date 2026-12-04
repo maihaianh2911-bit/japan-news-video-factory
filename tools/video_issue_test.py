@@ -56,8 +56,15 @@ def main():
         (stops(story("天皇陛下が持っていないもの3選。", style="showa"), "2026-12-05-x", 9), "… and not 9's"),
         (not stops(story("芸能界を離れて、別の道で成功した芸能人3人。", style="showa"), "2026-12-05-x", 11), "a star list is 11's"),
         (stops(story("芸能界を離れて、別の道で成功した芸能人3人。", style="showa"), "2026-12-05-x", 9), "… and not 9's"),
+        (not stops(story("日本に実在した、伝説の剣豪3人。", style="showa"), "2026-12-05-x", 9), "3人 alone does not make a history list 11's"),
+        (not stops(story("愛子さまと雅子さまの知られざる習慣3選。", style="showa"), "2026-12-05-x", 14), "named royals pass as 14's"),
         (not stops(story("今より、昭和の方が恵まれていたこと3選。", style="showa"), "2026-12-03-x", 14), "old lists are left alone"),
         (not stops(story("昭和天皇は、涙を流しました。", style="story"), "2026-12-05-x", 9), "another frame is not judged"),
+        # missing or unknown seals on sealed channels (from SPLIT onwards)
+        (bool(tool.seal_problems(story("昭和天皇は涙を流しました。", style="story"), "2026-12-05-x", 1)), "a sealed channel without kicker stops"),
+        (bool(tool.seal_problems(story("昭和天皇は涙を流しました。", style="story", kicker="皇室の物語り"), "2026-12-05-x", 1)), "a mistyped kicker stops"),
+        (not tool.seal_problems(story("昭和天皇は涙を流しました。", style="story", kicker="皇室の物語"), "2026-12-05-x", 1), "a valid kicker passes"),
+        (not tool.seal_problems(story("昭和天皇は涙を流しました。", style="story"), "2026-12-03-x", 1), "stories before SPLIT are left alone"),
         # every word list belongs to a channel of the 14, and no word stands on two sides of one pair
         (all(channel in tool.CHANNELS for _, _, words in tool.ALIKE for channel in words), "the channels of ALIKE exist"),
         (all(len(set(sum(map(list, words.values()), []))) == sum(map(len, words.values())) for _, _, words in tool.ALIKE),

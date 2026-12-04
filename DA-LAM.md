@@ -69,7 +69,7 @@ của **mọi kênh cùng nội dung**: Hoàng gia Nhật (kênh 1, 7, 13, 14), 
 | 02/12/2026 | 戦争孤児の寺で涙を流した昭和天皇 | Thiên hoàng Chiêu Hòa thăm chùa Intsū-ji nuôi trẻ mồ côi ở Saga (1949): bé gái cầm hai bài vị nói "con là con của Phật" khiến ông rơi nước mắt; dưới dốc, người đàn ông giấu dao gục khóc | #136 | `2026-12-02-showa-insuji` |
 | 02/12/2026 | 終戦の声を奪おうとした反乱軍（宮城事件） | Đêm 14–15/8/1945 (sự kiện Kyūjō): sĩ quan trẻ giết sư đoàn trưởng, chiếm Hoàng cung để cướp đĩa ghi âm lời tuyên bố đầu hàng của Thiên hoàng Chiêu Hòa; thị thần Tokugawa giấu đĩa trong két giữa đống giấy tờ, bị một trung sĩ đánh ngất để cứu mạng; trưa 15/8 giọng nói vang khắp Nhật | #144 | `2026-12-02-kyujo-jiken` |
 
-## Sao, người nổi tiếng — kênh 3 (30 video)
+## Sao, người nổi tiếng — kênh 3, Người nổi tiếng A (30 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -105,7 +105,7 @@ của **mọi kênh cùng nội dung**: Hoàng gia Nhật (kênh 1, 7, 13, 14), 
 | 02/12/2026 | 西城秀樹が亡くなって8年、妻と3人の子どもの今 | Series kênh 3: gia đình Saijo Hideki 8 năm sau khi ông mất — đột quỵ 2003, chống gậy hát YOUNG MAN, con trai 14 tuổi khiêng quan tài, 2025 mặc đồ của cha hát Blue Sky Blue | #141 | `2026-12-02-saijo-hideki-8nen` |
 | 02/12/2026 | 中山美穂が亡くなって2年、妹と一人息子の今 | Series kênh 3: em gái Shinobu và con trai của Nakayama Miho 2 năm sau khi chị mất — con ở lại Paris năm 2014, Shinobu đưa chị về nhà và gọi cháu về sau 10 năm, cháu gọi dì "Bu-chan?" và nắm tay mẹ, dì gói onigiri cho cháu mang về, Obon 2026 nướng bánh táo của chị, cháu nhắn "ありがとう！" | #145 | `2026-12-02-nakayama-miho-2nen` |
 
-## Lịch sử — kênh 5 (24 video)
+## Lịch sử — kênh 5, Lịch sử A (24 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -157,7 +157,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 02/12/2026 | あなたに褒められたくて 高倉健と母 | Takakura Ken cả đời đóng phim chỉ để được mẹ khen, mẹ chưa từng khen; không kịp đưa tang, cắn xương mẹ; cuối sách gọi mẹ | #140 | `2026-12-02-takakura-haha` |
 | 02/12/2026 | 「売名ですか？」と聞かれた杉良太郎の答え | Sugi Ryotaro bị phóng viên hỏi có phải làm từ thiện để nổi tiếng không: "Tất nhiên là để nổi tiếng"; chuyện năm 15 tuổi các cụ chắp tay; 79 tuổi vẫn nấu cà ri ở Noto | #150 | `2026-12-02-sugi-baimei` |
 
-## Doanh nhân, chính trị gia (7 video; một kênh với các video tập đoàn từ 30/11/2026)
+## Doanh nhân, chính trị gia (ĐÃ DỪNG 3/12/2026 — trước là kênh 7, không ghi video mới vào đây) (7 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -176,7 +176,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 24/11/2026 | 史上最悪の大災害 第10位 タイタニック号の沈没 | Titanic và người Nhật duy nhất sống sót | #67 | — |
 | 24/11/2026 | 史上最悪の大災害 第9位 ニオス湖の悲劇 | Hồ Nyos: khí độc giết hơn 1.700 người trong một đêm | #76 | — |
 
-## Đồ dùng, từ 4/12/2026 là Lịch sử D — kênh 9 (17 video)
+## Lịch sử D (từ 4/12/2026; trước là Đồ dùng) — kênh 9 (17 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -204,7 +204,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | --- | --- | --- | --- | --- |
 | 29/11/2026 | なぜ円安は止まらないのか 4つの理由 | Vì sao đồng yên mất giá mãi: lãi suất, năng lượng, thâm hụt kỹ thuật số, NISA (video thử đầu tiên của kênh) | #108 | `2026-11-29-enyasu-naze` |
 
-## Đời sống thời Edo (5 video) — kênh 6 (Lịch sử B; video Diogenes là video thử dạng khác, kênh vẫn làm Edo)
+## Đời sống thời Edo (ĐÃ DỪNG 4/12/2026 — trước là kênh 6, không ghi video mới vào đây) (5 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -214,7 +214,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 02/12/2026 | アレクサンドロス大王がうらやんだ男、ディオゲネス | Alexander Đại đế chỉ ghen tị với Diogenes sống trong cái chum: "tránh ra, che nắng của tôi", "nếu ta không phải Alexander, ta muốn làm Diogenes"; vứt cả cái chén, cầm đèn giữa ban ngày tìm người, bị bán làm nô lệ; hai người chết cùng ngày (video đầu dạng chuyện lịch sử thế giới + bài học, khung vuông) | #142 | `2026-12-02-diogenes` |
 | 02/12/2026 | 土用の丑の日のうなぎは、客の来ない店から始まった | Tục ăn lươn ngày Sửu mùa hè bắt đầu từ một quán lươn ế khách: Hiraga Gennai bảo dán giấy 「本日、土用丑の日」, người Edo tin ăn món có chữ 'u' thì không bị ốm mùa hè; nhưng nghìn năm trước Ōtomo no Yakamochi đã làm thơ khuyên bạn gầy ăn lươn, 'đừng để nước cuốn trôi' | #149 | `2026-12-02-doyo-unagi` | (dựng lại 03/12/2026 ở khung `band`, zoom nhẹ)
 
-## Bí ẩn Nhật Bản top 3 (4 video)
+## Bí ẩn Nhật Bản top 3 (ĐÃ DỪNG 4/12/2026 — trước là kênh 8, không ghi video mới vào đây) (4 video)
 
 Kênh mới từ 30/11/2026 (khung `nazo`, `CLAUDE.md` block 10). Mỗi video thêm một dòng, ghi cả ba bí mật trong cột "Ý chính"
 (một bí mật đã kể thì không kể lại ở video khác).
@@ -226,7 +226,7 @@ Kênh mới từ 30/11/2026 (khung `nazo`, `CLAUDE.md` block 10). Mỗi video th
 | 02/12/2026 | 破ってはいけない日本の掟3選 | (1) núi Ōmine: cổng 「女人結界」 cấm phụ nữ, tu đu người ra vách đá, Minh Trị ra lệnh bỏ năm 1872 nhưng núi vẫn giữ luật 1300 năm; (2) Miyajima: xưa cấm sinh con và chôn người trên đảo, nay vẫn không có mộ, người chết chôn ở bờ bên kia; (3) đền Izumo: tháng thần tụ về người dân sống lặng lẽ, chính điện tương truyền cao 48 m, năm 2000 đào được cột 3 thân tuyết tùng đường kính 3 m | #148 | `2026-12-02-nazo-yaburuna` |
 | 03/12/2026 | 江戸時代に本当に記録された、ありえない出来事3選 | (1) Torakichi 7 tuổi thấy ông lão chui vào hũ bay lên trời, theo vào hũ thì tới núi thiên cẩu, Hirata Atsutane chép thành sách 仙境異聞; (2) Katsugorō 8 tuổi nói kiếp trước là Tōzō chết năm 6 tuổi ở làng bên, tìm ra Tōzō có thật, cậu tự đi đúng nhà và biết cái cây trước nhà là mới trồng, mộ Tōzō còn ở Hino; (3) thuyền rỗng うつろ舟 dạt vào bờ Ibaraki năm 1803, cửa kính, cô gái tóc đỏ ôm hộp, dân làng đẩy thuyền ra khơi, tháng 9/2026 công bố thêm bản ghi 沿海紀聞 (video thử cách làm mới: ~30 ảnh, 10 video AI) | #159 | `2026-12-03-nazo-kiroku` |
 
-## Vụ án chấn động (4 video)
+## Vụ án chấn động (ĐÃ DỪNG 4/12/2026 — trước là kênh 13, không ghi video mới vào đây) (4 video)
 
 Kênh mới từ 30/11/2026 (khung `jiken`, `CLAUDE.md` block 11). Hai kịch bản mẫu đã duyệt, chưa dựng trọn video: 秋葉原通り魔事件,
 京アニ放火殺人事件 (bản thử 12,7 giây: `2026-11-30-thu-jiken-kyoani`, phiếu #117).
@@ -238,7 +238,7 @@ Kênh mới từ 30/11/2026 (khung `jiken`, `CLAUDE.md` block 11). Hai kịch b�
 | 3/12/2026 | 医学部9浪 母親殺害事件 「モンスターを倒した」 | Kiryū Nozomi bị mẹ ép thi y khoa suốt 9 năm, bị đánh, bị tịch thu điện thoại, bị bắt từ chối việc y tá; đêm ấy cô giết mẹ rồi viết lên mạng 'đã hạ được con quái vật' (luật mới 3/12: kể đời hung thủ như con đường dẫn tới vụ án) | #151 | `2026-12-03-shiga-9ronin` |
 | 3/12/2026 | 世田谷一家殺害事件　男はアイスを食べていた | Năm 2000 ở Setagaya, gã đàn ông giết cả nhà 4 người rồi ở lại ăn kem trong tủ lạnh; để lại nhiều dấu vết mà 25 năm vẫn chưa biết tên (video đầu tiên vẽ 2D bằng Remotion, vụ chưa bắt được hung thủ) | #154 | `2026-12-03-setagaya-ikka` |
 
-## Kênh 14: tâm lý học (trước 2/12/2026: truyện kinh dị) (3 video)
+## Tâm lý học / truyện kinh dị (ĐÃ DỪNG 4/12/2026 — trước là kênh 14, không ghi video mới vào đây) (3 video)
 
 Kênh mới từ 30/11/2026 (`CLAUDE.md` block 12). Kịch bản mẫu 八尺様 đã duyệt, mới dựng thử 20,8 giây
 (`2026-11-30-thu-kaidan-hasshaku`, phiếu #118). Từ 2/12/2026 kênh làm video tâm lý học, vẽ 2D bằng Remotion: kịch bản
