@@ -7,6 +7,11 @@ một dòng ở cuối bảng của loại đó, cùng lúc đẩy kịch bản 
 
 Cùng một người thì được làm tiếp, cùng một chuyện thì không.
 
+**Từ 4/12/2026: 14 kênh, 4 nội dung** (`CLAUDE.md`, "The 14 channels after 4/12/2026"). Trước khi viết, đọc bảng
+của **mọi kênh cùng nội dung**: Hoàng gia Nhật (kênh 1, 7, 13, 14), Ngôi sao Nhật (3, 4, 10, 11), Lịch sử Nhật (5, 6, 8,
+9). Kênh 2 và 12 (hoàng gia Anh) ghi ở `DA-LAM.md` của `japan-remix-video-factory`. Kênh nào đổi dạng thì thêm bảng mới
+khi có video đầu; bảng cũ của dạng đã dừng (đời sống Edo, bí ẩn, vụ án, tâm lý, đồ dùng) giữ lại để khỏi làm trùng.
+
 
 ## Hoàng gia Nhật (50 video)
 

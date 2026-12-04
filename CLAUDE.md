@@ -142,7 +142,76 @@ Delivery:
 30. **Once a week, for each channel**, the owner sends the numbers of 3–5 videos (views, viewed against swiped
     away, average % viewed); Claude writes what got views into that channel's own rules.
 
-## The 14 channels after 30/11/2026 — the ten this repo makes (start here)
+## The 14 channels after 4/12/2026: 4 topics, 4 chats (start here)
+On 4/12/2026 the owner sent the TikTok numbers of all 14 accounts and had them reviewed ("hôm nay tổng kết 14 kênh, xem
+nội dung nào hiệu quả thì làm tiếp, nội dung nào k ổn thì dừng, thay đổi"). Of the eight videos over 10K views, all eight
+were on four topics (the Japanese imperial family, Japanese stars, the British royal family, Japanese history), and the
+explainers (health, psychology, business), the AI-picture videos and the stories of people few know stayed at 40–300.
+The owner then decided: "Giảm 14 kênh xuống còn 4 nội dung thôi đc k", and, when Claude proposed running only 8
+channels, "ko, 4 nội dung cho đủ 14 kênh, dĩ nhiên là làm mỗi kênh 1 dạng nội dung, nghiên cứu xem". Claude looked at
+what draws views in Japan for each topic (Japanese YouTube and TikTok, read through search results: the figures of the
+market below are from search summaries, not opened pages, and are a hint, not proof) and proposed one format a
+channel; then, asked whether 14 chats are needed, proposed 4; the owner: "bây giờ m chỉnh sửa lại 2 repo trên github đi,
+như những gì m vừa nói". **This section wins over every older line of this file about which channel makes what** (the
+table of 30/11 below, the plan of 29/11, the headings of the blocks); the bullets of the 30/11 section about issues,
+pushes, setup, find folders and lengths still hold.
+
+| Topic and chat | # | Channel (issue label) | The one format of the channel | Its rules | State on 4/12/2026 | Evidence (TikTok views, 4/12/2026) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Japanese imperial family | 1 | Hoàng gia Nhật | the emperors of the past in a moment of danger: the Shōwa emperor and the war years first (also Meiji, Taishō, Empress Kōjun, the Heisei couple), one real line or act | block 1 | runs | 127K 「良宮でよい」, 75K MacArthur, 2,326 因通寺, 747 宮城事件; a TikTok of another account on why the Shōwa emperor was not executed: about 1.2M |
+| | 7 | Hoàng gia 2 | the Reiwa family under pressure (雅子さま, 愛子さま): a criticism, then a documented answer; retold from the owner's long videos | block 7H | runs since 3/12 | 105K 「僕は、皇太子である前に、君の夫だ」 (made on channel 1); market: imperial channels of 200–250K subscribers, a short of 2.07M |
+| | 13 | Hoàng gia 3 | 「皇室を離れて〈N〉年、今」: those who left the family or stepped back (清子さん, 眞子さん, 三笠宮家, the former princes), only what is public; Mako and Kei Komuro are private citizens | none yet | **new**: a trial script first; a small pool (20–40), 2–3 videos a week | market: a short on 清子さん's life now, 7.1M |
+| | 14 | Hoàng gia 4 | 「皇室の…3選」: court rules, customs and little-known facts | none yet | **new**: a trial script first, then 5 videos before judging | no evidence found: the least certain of the four |
+| Japanese stars | 3 | Người nổi tiếng A | 「〈name〉が亡くなって〈N〉年。」 a star who died and the spouse or children living now | block 2 (its series of 1/12, for deaths only) | runs | 60K 團十郎・麻央, 18K 中尾彬, 11K 西城秀樹, 2,382 中山美穂; 356–560 when both of the couple are dead |
+| | 4 | Người nổi tiếng B | one moving moment of a **comedian or TV legend** (志村けん, 明石家さんま, タモリ, ドリフ, 桂歌丸…) toward another person | block 6 (its writing of 2/12; the subject narrows) | runs, narrowed: a trial script on a comedian first | own: 114–120 (an actor, a film star, a manga artist); market: shorts of 4–9.8M, all about comedians |
+| | 10 | Người nổi tiếng C | 「〈event〉から〈N〉年、〈name〉の今」: a **living** star or athlete after an arrest, an illness, a retirement, a fall; only what they or their family said publicly | block 2's series rules of 1/12 and its model (清原和博) move here | **new**: first video the Kiyohara story `2026-12-01-kiyohara-10nen` if the owner has not posted it yet | market: 「〈name〉 衝撃の現在」 shorts of about 3M |
+| | 11 | Người nổi tiếng D | 「…な芸能人3人」: three stars who share one point, life-stage themes (an illness made public, a second career, a late marriage or divorce, a famous parent); never mockery or gossip about a living person | none yet | **new**, the weakest pick: a trial script first, 5 videos then judge | own: 245–247 (two lists of 19/11); market: 1–6M, but the hits are gossip (defamation risk) |
+| Japanese history | 5 | Lịch sử A | a battle "how was it done", **only names everyone knows** (秀吉, 信長, 家康, 信玄, 謙信, 政宗…), the huge numbers in the first line | block 3 | runs, narrowed (no lesser-known warlord) | 14K 小田原征伐; 155–267 for 真田昌幸, 竹中半兵衛, 「敵に塩を送る」, 家康's life |
+| | 6 | Lịch sử B | true stories of the war and the years after it, of soldiers and ordinary people, in real photographs (a story with the emperor goes to channel 1) | none yet | **new** (Edo life stopped): a trial script first; the least certain of the four | own: Edo life 114–516; market: 戦史研究会, 318K subscribers, the largest history channel found |
+| | 8 | Lịch sử C | one person's tragic fate (a princess, a warlord's family, a man punished), told with feeling, never graphic | none yet | **new** (mysteries with AI pictures stopped): a trial script first | own: mysteries 127–177; market: long videos of 3.4M, ミッドナイトムーン |
+| | 9 | Lịch sử D | 「日本に実在した…3選」: real things of Japan few know (peoples, vanished villages, forbidden places, old customs), real photographs; the Shōwa and bubble lists leave | block 9 (its `showa` frame and writing stay) | runs, narrowed | 4,046 幻の民族 in one day (posted on account 05); 83 バブル, 198 昭和; market: a サンカ video of 752K |
+| British royal family (`japan-remix-video-factory`) | 2 | Hoàng gia Anh | Elizabeth II and her generation (Philip, Margaret, her parents) | remix `CLAUDE.md`, k10 | runs | 101K Philip and Elizabeth, 4,871 Margaret (on account 12), 993, 871, 673, 632 |
+| | 12 | Hoàng gia Anh 2 | Diana and her two sons, through to William, Catherine and their children | remix `CLAUDE.md`, k10 (none of its own yet) | **new** (health stopped): a trial script first | own: Diana 169, 399 (not love or family stories); market: shorts of 510K–1.4M |
+
+- **One story on one channel only.** Inside a topic the stories are split by person and time, as the table says: an
+  emperor of the past to 1, the Reiwa family to 7, those who left to 13, lists to 14; a dead star with a living family
+  to 3, a comedian or TV legend to 4, a living star after an event to 10, lists to 11; a battle to 5, war and postwar
+  people to 6, a tragic fate to 8, hidden Japan to 9; Elizabeth's generation to 2, Diana and the Wales family to 12.
+  Before writing, read the tables of **every channel of the topic** in `DA-LAM.md`.
+- **Stopped on 4/12/2026** (kept in the repos as a record; no video is made unless the owner brings one back): Edo life
+  (block 3B), Japan's mysteries with AI pictures (block 10), crimes (block 11), psychology (block 12), the goods
+  rankings and the Shōwa and bubble lists (block 9), and in `japan-remix-video-factory` sports news and society news
+  (`tin-tuc/`) and health (`health-sign5/`). What the owner was told is lost: the society news had two videos of 3,106
+  and 2,490; the sports news ran steadily at 300–800.
+- **The new formats (channels 6, 8, 10–14) get their rules by the owner's steps** (owner, 29/11/2026: a trial script
+  is written in the chat, corrected and approved before any rule goes to `main`). Until then a chat follows the common
+  rules and the format line of the table, and writes nothing of its own as a rule. Channel 10 is the exception: the
+  series rules of block 2 (1/12/2026) and the Kiyohara model were approved for it in substance and move to it.
+- **The numbers of 4/12/2026** (all 14 accounts) are in the first section of `docs/KENH-NHAT.md` of
+  `maihaianh2911-bit/japan-video-factory`. Videos less than two days old were not judged. Some videos stood on another
+  channel's account (幻の民族 of channel 9 on account 05, the Shōwa list on 06; the Sakai fire on both 10 and 11): the
+  owner was asked whether that was on purpose.
+
+**Four chats, not fourteen** (Claude's proposal of 4/12/2026, taken by the owner with the table): one chat a topic,
+**opened anew every day** (a chat that makes three or four videos grows long and slow), plus one chat a week that reviews
+the numbers of all 14 channels (common rule 30).
+
+| Chat | Channels | Repo |
+| --- | --- | --- |
+| Hoàng gia Nhật | 1, 7, 13, 14 | `japan-news-video-factory` |
+| Ngôi sao Nhật | 3, 4, 10, 11 | `japan-news-video-factory` |
+| Lịch sử Nhật | 5, 6, 8, 9 | `japan-news-video-factory` |
+| Hoàng gia Anh | 2, 12 | `japan-remix-video-factory` |
+
+- **Each channel keeps its own block**, whose heading names the channel; a chat that makes four channels never moves a
+  rule from one of them to another (common rule 4: the owner was angry each time a rule of one kind was taken for
+  another). What a chat learns is written into the block of the channel it concerns and pushed, so the next day's chat
+  starts with it.
+- The videos of one chat are made one after another; when a day needs speed, one topic may run in two chats.
+- Every video still has its own issue, opened with `python tools/video_issue.py <channel> …` (the names of the table
+  above; channels 10–14 were renamed on 4/12/2026, their old issues keep their old titles and labels).
+
+## The 14 channels after 30/11/2026 (its table replaced on 4/12/2026 by the section above; its bullets still hold)
 The owner went through every channel on 30/11/2026 (scan, old rules, new rules, a trial script, approval, then the
 push) and opens **one chat for each channel**. A chat reads the common rules above, the lines "The same for every
 kind" and **its own block only** (common rule 4), and `DA-LAM.md` before a story is proposed. The whole list of the 14
@@ -320,7 +389,9 @@ here and pushed, or the next chat starts without it. This repo makes:
 ## The rules of each kind of video (owner, 26/11/2026: "oke ổn") — one block a kind
 **The block numbers are not the channel numbers** (the owner names a chat by its channel number, "kênh 13"): each
 heading below ends with its CHANNEL; take the block whose heading names the channel the owner said, never the block
-with the same number. Channels 2, 10, 11 and 12 have no block here: they are made in `japan-remix-video-factory`.
+with the same number. Channels 2 and 12 have no block here: they are made in `japan-remix-video-factory`.
+**Since 4/12/2026** ("The 14 channels after 4/12/2026") channels 6, 8, 11, 13 and 14 make new formats that have no
+block yet (their old blocks are marked STOPPED and are a record); channel 10 follows the series rules of block 2.
 Each chat makes one kind: it follows the common rules above and its own block here, and never borrows another
 kind's block (common rule 4). In a block, **must** is what the owner said for that kind; **to start from** is a
 suggestion, because the look of a video is chosen for that video (common rule 21). These blocks win over any
@@ -387,6 +458,9 @@ deleted (common rule 18).
   channel 14.
 
 ### 1. The Japanese imperial family — CHANNEL 1
+**Since 4/12/2026** (the section "The 14 channels after 4/12/2026"): channel 1 tells **the emperors of the past in a moment of danger, the Shōwa emperor and
+the war years first** (127K, 75K, 2,326, 747 views); the Reiwa family under pressure (雅子さま, 愛子さま) is channel 7's,
+those who left the family channel 13's, lists channel 14's. The rules below stand for what is left.
 - **Must — the subject**: the Japanese imperial family only (owner, 25/11/2026: "Chat này vẫn chỉ làm hoàng gia
   nhật"; before, angry at a story of a singer: "mày làm hoàng gia nhật cơ mà"): 天皇家, 秋篠宮家, the princesses
   who left it, the emperors and empresses of the past; never a foreign royal family (channel 10 of
@@ -511,6 +585,10 @@ ng nhật, m đọc hook m có hiểu ko, m có ở lại k hay lướt đi". Th
    are both about a death).
 
 ### 2. Stars — CHANNEL 3
+**Since 4/12/2026** (the section "The 14 channels after 4/12/2026"): channel 3 keeps the series **for deaths only**: 「〈name〉が亡くなって〈N〉年。」 and the
+spouse or children living now (60K, 18K, 11K, 2,382 views; 356–560 when both of the couple are dead). A living star's
+own "now" after an arrest, an illness, a retirement (the Kiyohara model below) is **channel 10's** (Người nổi tiếng C),
+with the series rules below: those rules are channel 10's as much as channel 3's.
 - **Must — the series 「〈name〉、〈event〉から〈N〉年後の今」 (owner, 1/12/2026; it wins over every older line of this
   block and over the eight points of "2 and 6" for this channel; channel 4 keeps them).** How it came: the owner asked
   for "cuộc sống của những nghệ sĩ thời xưa (đối tượng khán giả 40+) bây giờ thế nào", "kể cả là cuộc sống của những
@@ -628,6 +706,8 @@ ng nhật, m đọc hook m có hiểu ko, m có ở lại k hay lướt đi". Th
 - Its issues: `python tools/video_issue.py 3 …` (title `[3. Người nổi tiếng A] …`), never kind 1's `[1. Hoàng gia Nhật]`.
 
 ### 3. History — CHANNEL 5
+**Since 4/12/2026** (the section "The 14 channels after 4/12/2026"): **only names everyone knows** (秀吉, 信長, 家康, 信玄, 謙信, 政宗…), the huge numbers in the
+first line: 小田原征伐 drew 14K, the lesser-known 真田昌幸, 竹中半兵衛 and the saying 「敵に塩を送る」 155–267.
 This kind is **branch A of the history topic**: battles and the people in them. Branch B, everyday life in the Edo
 period, is another channel (block 3B); a story stands in one branch only.
 - **Must**: the first picture is a drama still or a fine photograph, never an old painting (owner, 24/11/2026,
@@ -752,7 +832,9 @@ period, is another channel (block 3B); a story stands in one branch only.
     二万五千の大軍を打ち破りました。」).
 - The seal by the period of the story: `戦国の物語` / `江戸の物語`.
 
-### 3B. Everyday life in the Edo period (history, branch B) — CHANNEL 6
+### 3B. Everyday life in the Edo period (history, branch B) — STOPPED 4/12/2026 (was channel 6)
+**Stopped on 4/12/2026** (the section "The 14 channels after 4/12/2026"; its videos drew 114–516): channel 6 (Lịch sử B) now tells true stories of the war
+and the years after it, a new format with no rules yet. This block is the record of the Edo videos.
 This kind is **branch B of the history topic** (branch A, battles and the people in them, is block 3; a story stands
 in one branch only). Its rules were set on 30/11/2026 by the owner's steps (owner, of the first video, not posted yet:
 "chưa đăng nên k biết có view k, cứ cải thiện trc đi"; of the trial script below: "ok đc, chốt kênh này"). They win
@@ -830,6 +912,10 @@ of the record.
   owner, never borrowed from another kind (common rule 4).
 
 ### 6. Famous people's moving moments (until 2/12/2026: biographies, `ts`) — CHANNEL 4
+**Since 4/12/2026** (the section "The 14 channels after 4/12/2026"): the writing of 2/12 below stays, **the subject narrows to comedians and TV legends**
+(志村けん, 明石家さんま, タモリ, ドリフ, 桂歌丸…): the moving-moment shorts of millions found on Japanese YouTube are all
+about comedians, and our three (an actor, a film star, a manga artist) drew 114–120. A trial script on a comedian is
+shown to the owner before the next video.
 This kind is **branch B of the famous-people topic** (branch A, block 2, is the series 「…から〈N〉年後の今」; a story
 stands in one branch only). **Since 2/12/2026 a video tells one moment, not a whole life.** How it came: the owner
 showed the channel's TikTok numbers (the two videos made under the whole-life rule, `takakura-haha` 92 views and
@@ -936,6 +1022,9 @@ still hold, the thread and its models do not.
   one-moment videos from `2026-12-02-sugi-baimei` on.
 
 ### 7H. Hoàng gia 2: the Japanese imperial family, retold from the owner's long videos — CHANNEL 7
+**Since 4/12/2026** (the section "The 14 channels after 4/12/2026"): its stories are **the Reiwa family under pressure** (雅子さま, 愛子さま): a criticism,
+then a documented answer (the 105K video of channel 1, 「僕は、皇太子である前に、君の夫だ」, is of this kind). An emperor
+of the past is channel 1's, those who left the family channel 13's.
 **Since 3/12/2026 channel 7 is no longer the business channel** (owner: "bỏ kênh doanh nhân này, chuyển kênh này
 thành hoàng gia 2, t sẽ gửi video dài cho m, m viết kịch bản dựng lại thành video của mình, có thể sử dụng 1 phần hình
 video tao gửi (mỗi lần k quá 5s, tránh trùng)"). Blocks 7 and 7B below are the dropped business channel, kept as a
@@ -1157,6 +1246,9 @@ at the end, which block 7 forbids, are part of this kind's model.
   先頭を走る必要はありません。容赦のない規律と、毎日1%の改善が、どんな巨人の強みも打ち砕くのです。
 
 ### 9. Old Japan, 「…3選」 (until 4/12/2026: goods rankings, đồ dùng) — CHANNEL 9
+**Since 4/12/2026** (the section "The 14 channels after 4/12/2026"): channel 9 is called **Lịch sử D** and keeps only **「日本に実在した…3選」**: real things of
+Japan few know (peoples, vanished villages, forbidden places, old customs) in real photographs. The Shōwa and bubble
+lists stop (83 and 198 views against 4,046 for 幻の民族 at the same age). A tragic fate of one person is channel 8's.
 **Since 4/12/2026 channel 9 makes the 「…3選」 videos of the YouTube channel 不思議な探究者, no more goods rankings**
 (owner, 3/12/2026, after Claude looked at the 143 shorts of that channel: "Kênh 9 đổi sang dạng này", "Giữ 61–65 giây";
 three of its videos of a million views and more were retold in our words with our pictures, "ok dựng cả 3"; 4/12/2026:
@@ -1285,7 +1377,9 @@ dựng"): 「正直高いけどクソ買うべき3coinsの神商品8選（1〜4�
     "Đồ dùng" table of `DA-LAM.md`. No model left in the box: nothing is made, and the session tells the owner so in
     one line.
 
-### 10. Japan's mysteries, top 3 (bí ẩn) — CHANNEL 8
+### 10. Japan's mysteries, top 3 (bí ẩn) — STOPPED 4/12/2026 (was channel 8)
+**Stopped on 4/12/2026** (the section "The 14 channels after 4/12/2026"; its videos drew 127–177, and their AI pictures cost the owner much work): channel 8
+(Lịch sử C) now tells one person's tragic fate, a new format with no rules yet. This block is the record.
 This kind **takes the place of the economy explainer channel** (owner, 30/11/2026: "THAY CHO KÊNH KINH TẾ VỪA BỎ"). The
 model is a short the owner sent, 「調べてはいけない日本の秘密3選」 (161 s: 沖ノ島, 仁徳天皇陵, 八咫烏; owner: "ĐÂY LÀ DẠNG
 TOP 3 GÌ", then "oke ổn, xây dựng cách viết và cách dựng"). It runs in its own chat; **the owner makes its AI pictures
@@ -1326,7 +1420,9 @@ himself** from Claude's prompts (owner: "kênh bí ẩn kia tao sẽ trực ti�
 - The issue: `python tools/video_issue.py 8 …` (title `[8. Bí ẩn Nhật Bản top 3] <Japanese title> — <Vietnamese
   idea>`; `jnews-busy` while working, `jnews-done` after); its table in `DA-LAM.md` "Bí ẩn Nhật Bản top 3", made with the first video.
 
-### 11. Crimes that shook Japan (vụ án) — CHANNEL 13
+### 11. Crimes that shook Japan (vụ án) — STOPPED 4/12/2026 (was channel 13)
+**Stopped on 4/12/2026** (the section "The 14 channels after 4/12/2026"; its videos drew 215–262): channel 13 (Hoàng gia 3) now tells those who left the
+imperial family, a new format with no rules yet. This block is the record.
 A channel of its own since 30/11/2026, on one of the two accounts that were the 3D channels (owner: "làm 1 kênh vụ án
 nhật đc ko, series những vụ án chấn động nhật bản, làm từ những năm mà có hình ảnh rồi ấy"; then "làm án mạng ấy" and
 "làm series những tên sát nhân ấy"). The 14 videos of the old crime channel (`japan-crime-video-factory`, kênh 5,
@@ -1438,7 +1534,9 @@ small black-and-white prints on a dark desk. Their cases may be told again here.
   福田和子 (caught 21 days before the time limit), 大久保清, 宮崎勤, 附属池田小事件 (宅間守), 和歌山毒物カレー事件 (林眞須美, who
   still says she is innocent: say so in the caption). Made: 秋葉原 (#127), 座間 (#139).
 
-### 12. Psychology explainers (until 1/12/2026: ghost stories) — CHANNEL 14
+### 12. Psychology explainers (until 1/12/2026: ghost stories) — STOPPED 4/12/2026 (was channel 14)
+**Stopped on 4/12/2026** (the section "The 14 channels after 4/12/2026"; its videos drew 101–141): channel 14 (Hoàng gia 4) now makes 「皇室の…3選」, a new
+format with no rules yet. This block is the record.
 **The ghost-story rules are dropped** (owner, 2/12/2026, sending three full-length re-cuts of the TikTok account of
 心理学チャンネル「深淵回廊」 — 「IQ70とIQ160は見えている世界が違う」, 「本当に頭が良い人は何を考えているのか」,
 「言語化が上手い人の脳内の仕組み」: "phân tích kịch bản/cách làm hình ảnh/âm thanh của 3 video này, kênh này sẽ
