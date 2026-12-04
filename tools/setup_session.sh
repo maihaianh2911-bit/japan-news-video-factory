@@ -4,7 +4,7 @@
 #   bash tools/setup_session.sh            the fonts and ffmpeg, the Python packages of the preview and of the picture
 #                                          effects, the reading dictionary of tools/readings.py, the display typeface
 #   bash tools/setup_session.sh listen     … and the speech-to-text of tools/listen.py (a source video's words)
-#   bash tools/setup_session.sh cut        … and rembg (cutting a person out of a photograph: the crime channel's hook)
+#   bash tools/setup_session.sh cut        … and rembg (cutting a person out of a photograph)
 #
 # Nothing here stops on a failure: each part says "ok" or "MISSING", and the chat goes on with what it has (the
 # preview then says what it could not do: flat pictures, faces not checked, the usual typeface).

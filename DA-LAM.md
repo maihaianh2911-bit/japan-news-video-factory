@@ -273,7 +273,7 @@ Luật: block "Lịch sử C … — CHANNEL 8". Bảng "Bí ẩn Nhật Bản t
 
 ## Kênh 10 — Người nổi tiếng C (từ 4/12/2026: sao còn sống, N năm sau biến cố) (0 video)
 
-Luật: block "Người nổi tiếng C … — CHANNEL 10". Video Kiyohara (`2026-12-01-kiyohara-10nen`) nằm ở bảng "Sao, người nổi tiếng"; nếu chưa đăng thì đăng ở kênh này.
+Luật: block "Người nổi tiếng C … — CHANNEL 10". Video Kiyohara (`2026-12-01-kiyohara-10nen`) nằm ở bảng "Sao, người nổi tiếng", chủ kênh đã đăng: là bài mẫu, không làm lại.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |

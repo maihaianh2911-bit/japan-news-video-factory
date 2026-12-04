@@ -235,6 +235,28 @@ own channel's block only** (common rule 4), and `DA-LAM.md` before a story is pr
   when an issue opens) runs only for `[Tin Nhật]`: nothing is lost, it only called a Claude task this repo does not have.
   `python tools/video_issue.py --list` shows the 14 channels and the repo of each; `--check <issue> <channel>` says
   whether an issue is one of that channel.
+- **The tools of every channel** (owner, 04/12/2026: "gán các công cụ edit, tìm ảnh, làm nét v..v..v cho tất cả các
+  kênh"), in the order of a video; each channel's block says which of them it leans on:
+  - the source video (channels 1, 7 and any video the owner sends): `tools/video_frames.py` (a numbered sheet of its
+    shots, stills and clips cut clean), `tools/listen.py` (its words when it has no captions; `bash
+    tools/setup_session.sh listen`);
+  - the script: `tools/readings.py stories/<name>.json` (the reading of every line and the length, before a number is
+    given);
+  - the pictures: `python tools/library.py list` and `… sheet <subject>` first, then the searches of the story
+    (`wiki:`, `web:`, `page:`, `jps:`, `geo:`, `url:`, `file:`, `video:`, a wish ` => …`; the find runs on GitHub), and
+    `tools/get_find.sh` to take the found files one by one; `tools/library.py add` keeps the reviewed picks;
+  - sharpening: every story carries `"fx": {… "enhance": true}` (the render enlarges every picture under 1100 px on its
+    shorter side and gives a dull one its light back); `python tools/upscale.py <in.jpg> stories/media/<story>/<name>.jpg
+    --credit "<site>"` by hand for the picture that needs more or must be looked at before and after (the hook, a soft
+    old photograph; the same model, kept in the repository); a colourised copy of an old photograph is searched too
+    (`web:… カラー化`);
+  - faces: the preview's warnings (`news/faces.py`), `tools/mask_faces.py` to cover a face that must not be seen (a
+    private person's child, a stranger in the front), `bash tools/setup_session.sh cut` and rembg to cut a person out of
+    a photograph;
+  - the review: `tools/review_picks.py`, then `"review": "<n>/<n>"`; after the render, one look at a frame a second
+    (common rule 26);
+  - the caption: `python -m news.captions captions/<name>.txt`; the story: `python -m news.custom stories/<name>.json`;
+  - the issue: `tools/video_issue.py <channel> …`.
 - **Nobody is called when a machine step ends**: this repo has no `CLAUDE_TASK_URL` / `CLAUDE_TASK_TOKEN` (the
   workflow writes "Chưa gọi được Claude" on an issue without a fresh `jnews-busy`), so every video is made in a chat:
   keep `jnews-busy` on the issue while working, and end on `jnews-done` with `jnews-check` and `jnews-failed` taken
@@ -943,6 +965,8 @@ Claude's basic rules (the owner, 4/12/2026: "m tự học cách viết, thêm lu
   nearly whole; channel 5 is `jidai`, channel 9 `showa`), the `masthead` the story in at most 9 characters
   (「29年目の帰還」), `"kicker": "戦争の記憶"`, the scene's `era` the year; pace 1.25 / 0.05 / 0.15, `"voice": 2.4`, the
   gentle piano at 0.7.
+- **Its tools** (beyond those of every channel): `tools/upscale.py` for the old photographs, which are often small
+  and soft; a colourised copy searched beside each (`web:… カラー化`).
 - **The issue**: `python tools/video_issue.py 6 …` (title `[6. Lịch sử B] …`); its table "Kênh 6 — Lịch sử B (từ
   4/12/2026)" in `DA-LAM.md`.
 
@@ -971,6 +995,8 @@ Claude's basic rules (4/12/2026, as above); the mysteries with AI pictures (127�
 - **To start from**: `"style": "history"` (the dark ink page, the vermilion seal written downwards, the video coming
   out of black: approved by the owner on the trial `otani-yoshitsugu`, 20/11/2026), `"kicker": "悲運の人"`, the scene's
   `era`; pace 1.25 / 0.05 / 0.15, `"voice": 2.4`, the gentle piano at 0.7 (`music:Chopin Nocturne piano`).
+- **Its tools**: `tools/upscale.py` for the old portraits and prints; the library (`oichi`, `azai-nagamasa`,
+  `yodo-dono`, `otani-yoshitsugu`, `toyotomi-hideyoshi` …).
 - **The issue**: `python tools/video_issue.py 8 …` (title `[8. Lịch sử C] …`); its table "Kênh 8 — Lịch sử C (từ
   4/12/2026)" in `DA-LAM.md`.
 
@@ -991,11 +1017,13 @@ channel 3's.
   story built on an accusation no court has judged, or on a trouble still open; no mockery of the fall. A child appears
   only as the press shows them (a son on the field), never a minor named for a family trouble.
 - **The pictures**: real photographs only (common rule 14): their best-known years, the event (the arrest, the press
-  conference), the recent years; faces large; the family only in pictures the press published.
+  conference), the recent years; faces large; the family only in pictures the press published; a minor's face covered
+  with `tools/mask_faces.py` unless the press showed it (a son on the field). The library has `kiyohara`,
+  `kiyohara-shogo`, `kiyohara-katsuji`.
 - **To start from**: `magazine` (the weekly-magazine page of today's stories; the Kiyohara video was made in it),
   `"kicker": "あの人の今"`; pace 1.25 / 0.05 / 0.15, `"voice": 2.4`, the owner's flute at 0.7.
-- **The first video**: `2026-12-01-kiyohara-10nen` (made before the split, in channel 3's table of `DA-LAM.md`): if the
-  owner has not posted it yet, it goes on this channel's account. The issue: `python tools/video_issue.py 10 …` (title
+- **Already made**: `2026-12-01-kiyohara-10nen` (made before the split, in channel 3's table of `DA-LAM.md`; the owner
+  posted it, 04/12/2026: "đăng rồi"): the model, not to be made again. The issue: `python tools/video_issue.py 10 …` (title
   `[10. Người nổi tiếng C] …`); its table "Kênh 10 — Người nổi tiếng C (từ 4/12/2026)" in `DA-LAM.md`.
 
 ### Người nổi tiếng D: 「…な芸能人3人」 — CHANNEL 11 (basic rules of 4/12/2026)
@@ -1036,6 +1064,8 @@ Claude's basic rules (4/12/2026, as above). A small pool (20–40 stories): two 
 - **To start from**: `full` when the photographs are tall and sharp, `album` when they are old or small (channel 1
   turns among `story`, `album` and `magazine`, channel 7 is `band`); `"kicker": "皇室を離れて"`; pace 1.25 / 0.05 / 0.15,
   `"voice": 2.4`, the owner's flute at 0.7.
+- **Its tools**: the library first (`sayako`, `sayako-kuroda`, `michiko-sayako`, `mako-komuro`, `kako-mako`);
+  `tools/mask_faces.py` for a private person's child or a stranger caught in a photograph.
 - **The issue**: `python tools/video_issue.py 13 …` (title `[13. Hoàng gia 3] …`); its table "Kênh 13 — Hoàng gia 3 (từ
   4/12/2026)" in `DA-LAM.md`.
 
