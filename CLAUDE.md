@@ -174,7 +174,7 @@ pushes, setup, find folders and lengths still hold.
 | | 10 | Người nổi tiếng C | **Japanese baseball & national athletes (`球界秘話` / `伝説の瞬間`)**: **one match / one single incident** (never a 20-year biography flashback), picked from **hits in the last 2 weeks** on rival baseball Shorts channels, prioritizing active icons (大谷翔平, 山本由伸, イチロー, ダルビッシュ, 羽生結弦…); clean sports photos, `speed: 1.3`, piano | block "Người nổi tiếng C" (updated 4/12) | **locked in 4/12** | market Shorts in last 2w: **12.78M** Ohtani, **4.11M & 3.97M** Ichiro, **3.75M & 3.20M** Yamamoto, **1.14M** Ohtani booing (10d), **575K** Ichiro bow (3d), **125K** Ichiro (1d) |
 | (slot open) | 11 | Người nổi tiếng D *(paused)* | **paused 4/12/2026** (`…な芸能人3人` dropped: clean non-gossip lists cap at 1.6K–5K views while 1M+ lists carry defamation risk; consolidated to 3 channels: 3, 4, 10; channel 11 awaits reassignment) | paused | **paused** | own: 245–247; clean market lists: 1.6K–5.2K |
 | Japanese history | 5 | Lịch sử A | **warlord wit, confrontation & dialogue drama (`戦国逸話ドラマ`)** around S-tier names (家康, 秀吉, 信長, 政宗, 信玄…), modeled on `ほんまかいな日本史`: `"style": "sengoku"` (100% full-bleed `1080×1920` photorealistic live-action period AI/taiga stills, zero bars/boxes, centered short keyword-colored captions) | block 3 (rebuilt 4/12) | **locked in 4/12** | own: 14K 小田原 (6 `jidai` videos fell to 155–267); model `ほんまかいな日本史` (15.9K subs): **1.04M, 190K, 180K, 164K, 158K, 147K** |
-| (slot open) | 6 | Lịch sử B *(paused)* | **paused 4/12/2026** (WWII stories dropped: small-channel static-photo Shorts get only 256–3.5K views + TikTok war-keyword reach suppression; slot awaits reassignment) | paused | **paused** | Edo life 114–516; small WWII Shorts 256–3.5K |
+| Shōwa everyday memories | 6 | Lịch sử B | **relatable Shōwa everyday & school/childhood life that would be banned today (`今ならありえない / 今なら一発アウト！昭和の〇〇4選`, `"style": "dagashi"`)**, modeled on `昭和ルーティン`: classroom stoves, school lunches, `駄菓子屋`, winter holidays, night trains, offices (`1955–1989`) contrasted with modern figures + comment question, rendered in 16–20 warm 1970s Ghibli/Shōwa anime AI illustrations | block "Lịch sử B" (rebuilt 4/12) | **locked in 4/12** | model `昭和ルーティン` (23.5K subs, zero flops): **100K** 駄菓子屋4選, **96K** 冬の学校4選, **58K** 小学校 (3d), **57K** 給食/Xmas, **47K** 大掃除 (1d); new 146-sub clone hit **25K** |
 | Science, engineering & historical mysteries | 8 | Lịch sử C | **uncharted technical, geological, archaeological & historical mysteries — both `…3選` and deep single-mystery stories (`"style": "shinen"`)**, modeled on `@mystery_shinen` (`深淵のアーカイブ`): Japanese lost tech/National Treasures/genome, deep-earth/permafrost/megastructures, and documented ancient/archaeological enigmas (`諸説` noted in `※`); 16–20 photorealistic vertical `9:16` AI cinema stills, `だ・である` voice | block "Lịch sử C" (rebuilt 4/12) | **locked in 4/12** | model `深淵のアーカイブ` (33.2K subs): **3.4M** 規格外日本人3選, **1.2M** 永久凍土3選, **1.0M** 異様な存在3選, **942K**, **853K** 地図の嘘, **777K** 地球掘削3選, **728K** 日本人の謎3選, **712K** 大和 |
 | | 9 | Lịch sử D | **hidden & forgotten real Japan `…3選`** (`"style": "showa"`): 4 proven pillars — (1) hidden peoples/roles, (2) vanished villages & forbidden places (`禁足地`), (3) harsh old customs / dangerous items once normal, (4) history erased from textbooks; **search real archival photos first**, AI only for scenes with no surviving photo | block 9 (updated 4/12) | **locked in 4/12** | own: **4,046** 幻の民族 in 1 day (vs 83–198 bubble/Shōwa nostalgia); market: 4.05M 恐ろしい風習, 1.4M 幻の民族, 1.32M 立入禁止, 1.17M 教科書から消えた, 84K (2d, 804 subs) |
 | British royal family (`japan-remix-video-factory`) | 2 | Hoàng gia Anh | Elizabeth II and her generation (Philip, Margaret, her parents) | remix `CLAUDE.md`, k10 | runs | 101K Philip and Elizabeth, 4,871 Margaret (on account 12), 993, 871, 673, 632 |
@@ -184,9 +184,10 @@ pushes, setup, find folders and lengths still hold.
   pre-Reiwa emperors/royals to 1, palace contrasts & `スカッと` defences to 7, Reiwa `神対応` & warm bonds to 13 (14 paused);
   entertainment stars' bereaved families & living stars overcoming life crises to 3, one backstage/`神対応` moment of a
   comedian or star toward another person to 4, baseball & national athletes to 10 (11 paused); warlord confrontation/wit
-  drama (`sengoku`) to 5, science/engineering/earth/archaeological mysteries in cinematic `9:16` AI (`shinen`, both `…3選`
-  and single deep mysteries) to 8, hidden & forgotten real Japan `…3選` in archival photos (`showa`: vanished villages,
-  forbidden places, peoples, old customs) to 9 (6 paused); Elizabeth's generation to 2,
+  drama (`sengoku`) to 5, relatable Shōwa childhood/school/family/workplace memories (`1955–1989`, `今ならありえない昭和の〇〇4選`)
+  in warm 1970s anime AI illustrations (`dagashi`) to 6, science/engineering/earth/archaeological mysteries in dark cinematic
+  `9:16` AI (`shinen`, both `…3選` and single deep mysteries) to 8, hidden & forgotten real Japan `…3選` in archival B&W photos
+  (`showa`: vanished villages, forbidden places, hidden peoples, harsh village customs, textbook-erased history) to 9; Elizabeth's generation to 2,
   Diana and the Wales family to 12. Before writing, read the tables of **every channel of the topic** in `DA-LAM.md`.
 - **Stopped on 4/12/2026**: Edo life, Japan's mysteries with AI pictures, crimes, psychology, the goods rankings and
   the Shōwa and bubble lists, and in `japan-remix-video-factory` sports news and society news (`tin-tuc/`) and health
@@ -852,8 +853,9 @@ views in 1 day**; market Shorts hit `459K–4.05M`).
   1. **Hidden peoples, vanished classes & unusual historical trades** (`幻の民族3選`, special Edo/Meiji roles…).
   2. **Villages erased from the map & real forbidden places (`禁足地` / `立入禁止区域`)** (`地図から人が消えた場所3選`,
      submerged dam villages, copper-poisoned valleys, sacred no-entry forests/islands…).
-  3. **Harsh documented customs or dangerous everyday items once normal in Japan** (`かつて実在した過酷な風習3選`,
-     `昔は普通に使われていた危ない薬3選`…).
+  3. **Harsh documented rural/historical customs** (`かつて実在した過酷な風習3選` — prewar/feudal village rites and severe
+     traditions; everyday postwar `1955–1989` Shōwa household items, school life, snacks and medicines belong exclusively to
+     **channel 6 (`dagashi`)**).
   4. **Real Japanese history erased from textbooks or events that nearly destroyed Japan** (`教科書から消えた日本史3選`,
      `日本が滅亡しかけた出来事3選`…).
   - **Radar channels**: scan breakout `…3選` Shorts on `@不思議な探究者` (`UCvflSID4rcFXiS5CnQCJcDQ`), `サクトシ`
@@ -898,11 +900,71 @@ views in 1 day**; market Shorts hit `459K–4.05M`).
   - **3/12/2026** (`stories/2026-12-03-maboroshi-minzoku.json`, #157, 63.2 s — 4,046 views in 1 day).
 - Its issues: `python tools/video_issue.py 9 …` (title `[9. Lịch sử D] …`). The pre-4/12 goods rankings are stopped.
 
-### Lịch sử B — CHANNEL 6 *(PAUSED 4/12/2026 — open slot awaiting reassignment)*
-**Paused on 4/12/2026 (owner: "ok vậy thì làm 2 kênh thôi")**: WWII/postwar human stories were dropped after auditing
-small-channel static-photo Shorts (`256–3,570` views on Sugihara Chiune & soldier stories) and TikTok's reach suppression on
-war/military keywords (`戦争`, `特攻`, `自決`). Japanese History is consolidated into **2 channels (5, 9)**, and channel 6
-awaits reassignment alongside channels 8, 11 and 14. Do not open new `[6. …]` issues until reassigned.
+### Lịch sử B: Shōwa everyday & childhood memories (`今ならありえない昭和` · `dagashi`) — CHANNEL 6
+**Rebuilt 4/12/2026 (owner: "đc, chốt kênh 6 làm thời showa" → "ok dựng đi")**: after seeing why dry macro-economic Shōwa
+lists (`消費税0%, 郵便貯金`, generic B&W bank photos) stalled at `198` views while **`昭和ルーティン`** (`UC0ft-GjtHiul2fO1wamK0cA`,
+23.5K subscribers) hits **`40K–100K` views on every single upload without a flop** (`100K` 駄菓子屋4選, `96K` 冬の学校4選,
+`58K` 小学校4選 in 3 days, `47K` 大掃除4選 in 1 day — and even a 146-subscriber copycat `UCfIpJCfHdl58O_9b2KqS49Q` hit `25K`),
+channel 6 adopts that exact relatable-memory + warm 1970s anime AI visual formula (`300–500+` video pool).
+
+- **Must — topic & zero-overlap boundary (`今ならありえない / 今なら一発アウト！昭和の〇〇4選`)**:
+  1. **Concrete sensory memories of postwar Shōwa (`1955–1989`) that every Japanese viewer aged 45–75 lived through, yet would
+     be banned or unthinkable under Reiwa rules** (never dry macro-economic tax/pension lectures):
+     - **School & childhood**: winter classrooms, school lunches (`給食`), `駄菓子屋`, dangerous toys & stationery, summer/winter
+       vacations, sports days, school checkups.
+     - **Home, seasons & neighborhood**: New Year (`年末年始`), year-end cleaning (`大掃除`), living-room CRT TVs, home medicine
+       boxes (`赤チン`…), public baths, retro vending machines, vanished snacks/drinks.
+     - **Transit & workplace**: sleeper/local trains (`夜行列車`), buses, Shōwa `OL` & office habits, cash paydays, company trips.
+  2. **Source radar**: scan breakout Shorts on `昭和ルーティン` (`UC0ft-GjtHiul2fO1wamK0cA`), `昭和タイムカプセル`
+     (`UCA8u6KOOROpPS80DgMQtcsg`), `昭和のありえない日常` (`UC7uxYnQTi1BbgE8DRfj8xJw`), `昭和の一生、再現しました。`
+     (`UCfIpJCfHdl58O_9b2KqS49Q`) and the Shōwa food/daily-life hits of `@不思議な探究者` (`UCvflSID4rcFXiS5CnQCJcDQ`); verify
+     every modern comparison figure against official surveys (`文部科学省`, `厚生労働省`…) and rewrite 100% in our own words.
+  3. **Hard boundary with channel 9 (`showa`)**: vanished villages, `禁足地` forbidden zones, hidden peoples (`サンカ`, `アイヌ`),
+     harsh feudal village customs and textbook-erased dark history belong strictly to **channel 9** (archival B&W photos).
+     Channel 6 covers warm/humorous postwar everyday, school, snack, household and commuter memories in nostalgic anime art.
+
+- **Must — the script (`63–64 s` at `1.25`, warm `です・ます` narration)**:
+  1. **Hook (≤ 56 characters, 0–3.5 s)**: read the title straight (`「今なら一発アウトな、昭和の冬の学校4選。」` or
+     `「今ならありえない、昭和の〇〇4選。」`), no preamble.
+  2. **4 items (`1つ目は…` · `2つ目は…` · `3つ目は…` · `4つ目は…`, or `3選` when details run richer)** — flow straight from item
+     to item without dead dark chapter cards:
+     - **(a)** Name the familiar Shōwa habit or object;
+     - **(b)** Paint **one vivid sensory detail** viewers immediately feel (`bread toasted on the classroom stove`, `drawing
+       with fingers on white-fogged windowpanes`, `holding it in till home because the tiled squat toilet was freezing`);
+     - **(c)** Contrast directly with **one concrete Reiwa statistic or rule** (`99%+ of public schools now have A/C`,
+       `70%+ of school toilets are warm Western seats`, `hygiene rules ban taking an absent child's school bread home`).
+  3. **Comment-driving closing question**: end on one warm personal question (`「あなたが通っていた昭和の学校は、いくつ当てはま
+     りましたか。」`) so 45–75+ viewers flood the comments with their own memories.
+  4. **Pacing**: `"pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}`, measured with `tools/readings.py` at
+     **`63–64 s`** (rendered `61–65 s`).
+
+- **Must — editing & warm 1970s anime AI visuals (`"style": "dagashi"` in `news/render.py`)**:
+  1. **100% full-bleed warm frame (`"style": "dagashi"`) — ZERO bars, boxes or corner seals**:
+     - Hook (`0–3.5 s`): lead stamp (`今なら一発アウト` / `今ならありえない`) in **vivid warm yellow** above the theme + count
+       (`昭和の冬の学校4選`) in **crisp white**, both with heavy black stroke.
+     - Body captions: centered `74px` bold white Gothic with heavy black stroke, automatically highlighting `1つ目は`..`4つ目は`
+       and `"keywords"` in **warm yellow**.
+  2. **16–20 vertical `9:16` nostalgic 1970s Japanese anime/watercolor AI illustrations — generated directly after script
+     approval (skip futile web searches)**: right after script approval, generate a coherent set of **16–20 vertical `9:16`
+     warm hand-drawn 1970s Shōwa anime illustrations** (`Ghibli / Chibi Maruko nostalgic 1970s Japan aesthetic, warm golden
+     sunset & classroom wood tones, expressive everyday action matching every spoken phrase`, `3–4 s` per illustration, slow
+     `push-in` / `pan`, never > 5 s on one image; never mix B&W archival photos or modern photos). Always include
+     `※ イラストはAIで生成した昭和のイメージです` in the caption (common rule 14).
+  3. **Voice, music, fx**: voice `青山龍星` (`"voice": 2.4`); gentle nostalgic piano (`music:Gymnopédie Satie piano` at `0.7`);
+     `"fx": {"motion": true, "text": true, "enhance": true}`.
+
+- **Approved model script (5/12/2026 — 4 Shōwa winter-school memories unthinkable today; 14 lines, 634 kana, 63.3 s at 1.25;
+  modern figures checked against 文部科学省 公立学校施設調査)**:
+  今なら一発アウトな、昭和の冬の学校4選。1つ目は、教室の真ん中に置かれた一台だけのストーブです。ストーブのすぐ横は顔が火照るほど
+  熱いのに、隙間風の吹く窓際の席はコートを着たいほど震えていました。上に乗せた大きなやかんでお湯を沸かし、給食のパンを温める子も
+  いましたが、いまは公立校の99%以上にエアコンがあります。2つ目は、ストーブをつけたまま窓を閉め切ることです。当時の教室は窓ガラス
+  がいつも真っ白に曇り、休み時間になると指で絵や文字を書いて遊んでいました。いまでは国の厳しい基準があり、冬でも空気を入れ替える
+  ためこまめに窓を開ける決まりになっています。3つ目は、凍えるほど暗くて寒い和式トイレです。タイル張りのトイレは行くのが怖く、水道
+  の水も氷のように冷たかったので、家まで我慢する子も珍しくありませんでした。いまでは学校のトイレも、7割以上が温かい洋式に変わって
+  います。4つ目は、風邪で休んだ友達の家へ給食のパンを届けることです。放課後になると、近所の子がプリントと一緒に、袋に入れたコッペ
+  パンやみかんを玄関まで届けていました。いまでは食中毒を防ぐため、休んだ子の給食を持ち帰るのは禁止されています。あなたが通ってい
+  た昭和の学校は、いくつ当てはまりましたか。
+- Its issues: `python tools/video_issue.py 6 …` (title `[6. Lịch sử B] …`); its table "Kênh 6 — Lịch sử B" in `DA-LAM.md`.
 
 ### Lịch sử C: science, engineering, earth & historical mysteries (`shinen`) — CHANNEL 8
 **Rebuilt 4/12/2026 (owner: "ok chốt chủ đề này cho kênh 8" → "có, chốt, đẩy luật mới lên đi")**: channel 8 adopts the

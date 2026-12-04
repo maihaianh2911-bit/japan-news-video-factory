@@ -52,6 +52,7 @@ class Style:
     retro: bool = False            # "showa": the "nazo" frame with plain pictures, gothic captions, a picture chapter card
     drama: bool = False            # "sengoku": full-bleed plain picture, centered gothic hook (red keywords) & yellow-keyword captions
     shinen: bool = False           # "shinen": full-bleed archive frame (3選 & single-mystery hook + ① card on bright picture)
+    dagashi: bool = False          # "dagashi": warm 1970s Showa anime illustration frame (yellow/white hook + ordinal highlights)
 
 
 STYLES = {
@@ -176,6 +177,9 @@ STYLES["sengoku"] = replace(STYLES["showa"], drama=True)
 # stacked white/red hook with big golden 「3選」 (or bold red-keyword hook on single-mystery stories), 「① + Name」
 # chapter card directly over the bright opening picture with a deep hit, and centered 74px white gothic captions.
 STYLES["shinen"] = replace(STYLES["showa"], shinen=True)
+# "dagashi" (owner, 4/12/2026, from 昭和ルーティン): full-bleed warm 1970s Ghibli/Showa illustration, bright warm grade,
+# stacked yellow + white hook, and centered 74px white gothic captions with 1つ目は..4つ目は & keywords in warm yellow.
+STYLES["dagashi"] = replace(STYLES["showa"], dagashi=True)
 style = STYLES["news"]
 KEYWORDS = ()   # "nazo": the words printed in colour in the captions and the hook (the story's "keywords")
 
@@ -1215,6 +1219,11 @@ def showa_vignette():
 
 
 def nazo_grade(picture):
+    if style.dagashi:   # "dagashi": keep the warm 1970s anime sunlight bright, with only a light corner soften
+        graded = ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.04).convert("RGBA")
+        soft_vig = faded(showa_vignette(), 0.4)
+        graded.alpha_composite(soft_vig)
+        return graded.convert("RGB")
     if style.retro:   # "showa": no colour grade, a little more contrast and the soft corners
         graded = ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.06).convert("RGBA")
         graded.alpha_composite(showa_vignette())
@@ -2488,11 +2497,23 @@ def marked_spans(row):
     return spans
 
 
+DAGASHI_ORDINALS = ("1つ目は", "2つ目は", "3つ目は", "4つ目は", "5つ目は", "１つ目は", "２つ目は", "３つ目は", "４つ目は")
+
+
 def draw_marked_row(draw, y, row, face, fill, mark_fill, stroke, stroke_fill):
     """One centred row with the keywords in `mark_fill` (the outline first, then the letters, so that the outline
     of a coloured word never covers its neighbour)."""
     x = W / 2 - face.getlength(row) / 2
-    spans, place = marked_spans(row), []
+    extra = DAGASHI_ORDINALS if style.dagashi else ()
+    if extra:
+        global KEYWORDS
+        saved = KEYWORDS
+        KEYWORDS = tuple(sorted({*KEYWORDS, *extra}, key=len, reverse=True))
+        spans = marked_spans(row)
+        KEYWORDS = saved
+    else:
+        spans = marked_spans(row)
+    place = []
     for words, keyword in spans:
         place.append((x, words, keyword))
         x += face.getlength(words)
@@ -2712,6 +2733,8 @@ def draw_nazo_quote(image, line, age, hook):
     the first frame). Any other quote line draws nothing: it is the line of a chapter card, whose own text says it."""
     if not hook:
         return
+    if style.dagashi:
+        return draw_dagashi_hook(image, line)
     if style.shinen:
         return draw_shinen_hook(image, line)
     if style.retro and not style.drama:
@@ -2820,6 +2843,39 @@ def draw_showa_hook(image, line):
     soft = ImageChops.offset(layer.getchannel("A"), 0, 8).filter(ImageFilter.GaussianBlur(12))
     shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     shadow.putalpha(soft.point(lambda level: round(level * 0.7)))
+    image.paste(shadow, (0, 0), shadow)
+    image.paste(layer, (0, 0), layer)
+
+
+def draw_dagashi_hook(image, line):
+    """"dagashi": nostalgic Showa hook — lead phrase (e.g. 「今なら一発アウトな」) in vivid warm yellow above the theme
+    and count (e.g. 「昭和の冬の学校4選」) in crisp white, both with thick black outline."""
+    words = line.strip().rstrip("。").strip()
+    if "、" in words:
+        lead, tail = [part.strip() for part in words.split("、", 1)]
+    elif "昭和" in words and not words.startswith("昭和"):
+        cut = words.index("昭和")
+        lead, tail = words[:cut].strip(), words[cut:].strip()
+    else:
+        lead, tail = "", words
+    rows = []
+    if lead:
+        lead_rows, lead_size = showa_rows(lead.rstrip("な"), width=960, largest=112)
+        rows += [(r, lead_size, SHOWA_YELLOW) for r in lead_rows]
+    if tail:
+        tail_rows, tail_size = showa_rows(tail.replace("、", ""), width=980, largest=118)
+        rows += [(r, tail_size, "#ffffff") for r in tail_rows]
+    heights = [sz + 26 for _, sz, _ in rows]
+    y = round(H * 0.45 - sum(heights) / 2)
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    for (row, sz, colour), h in zip(rows, heights):
+        draw.text((W // 2, y), row, font=face_of("Sans", sz, True), fill=colour, anchor="mt",
+                  stroke_width=max(10, sz // 10), stroke_fill="#000000")
+        y += h
+    soft = ImageChops.offset(layer.getchannel("A"), 0, 7).filter(ImageFilter.GaussianBlur(10))
+    shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    shadow.putalpha(soft.point(lambda level: round(level * 0.65)))
     image.paste(shadow, (0, 0), shadow)
     image.paste(layer, (0, 0), layer)
 
