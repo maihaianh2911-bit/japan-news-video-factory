@@ -173,9 +173,9 @@ pushes, setup, find folders and lengths still hold.
 | | 4 | Người nổi tiếng B | one moving / `神対応` moment of a **comedian, TV legend or national star** (`人物伝`): topics picked from **hits uploaded in the last 2 weeks** on rival Shorts channels, fact-checked & rewritten in our own words + emotion-matched clean photos (no source video needed) | block 6 (updated 4/12) | **locked in 4/12** | market Shorts in last days: 2.02M Shimura×Hamada (6d), 730K Shimura×Yuki (2d), 460K Sugi (2d), 260K Matayoshi (2d), 120K Udo (21h) |
 | | 10 | Người nổi tiếng C | **Japanese baseball & national athletes (`球界秘話` / `伝説の瞬間`)**: **one match / one single incident** (never a 20-year biography flashback), picked from **hits in the last 2 weeks** on rival baseball Shorts channels, prioritizing active icons (大谷翔平, 山本由伸, イチロー, ダルビッシュ, 羽生結弦…); clean sports photos, `speed: 1.3`, piano | block "Người nổi tiếng C" (updated 4/12) | **locked in 4/12** | market Shorts in last 2w: **12.78M** Ohtani, **4.11M & 3.97M** Ichiro, **3.75M & 3.20M** Yamamoto, **1.14M** Ohtani booing (10d), **575K** Ichiro bow (3d), **125K** Ichiro (1d) |
 | (slot open) | 11 | Người nổi tiếng D *(paused)* | **paused 4/12/2026** (`…な芸能人3人` dropped: clean non-gossip lists cap at 1.6K–5K views while 1M+ lists carry defamation risk; consolidated to 3 channels: 3, 4, 10; channel 11 awaits reassignment) | paused | **paused** | own: 245–247; clean market lists: 1.6K–5.2K |
-| Japanese history | 5 | Lịch sử A | a battle "how was it done", **only names everyone knows** (秀吉, 信長, 家康, 信玄, 謙信, 政宗…), the huge numbers in the first line | block 3 | runs, narrowed (no lesser-known warlord) | 14K 小田原征伐; 155–267 for 真田昌幸, 竹中半兵衛, 「敵に塩を送る」, 家康's life |
-| | 6 | Lịch sử B | true stories of the war and the years after it, of soldiers and ordinary people, in real photographs (a story with the emperor goes to channel 1) | block "Lịch sử B" (basic, 4/12) | **new** (Edo life stopped): a trial script first; the least certain of the four | own: Edo life 114–516; market: 戦史研究会, 318K subscribers, the largest history channel found |
-| | 8 | Lịch sử C | one person's tragic fate (a princess, a warlord's family, a man punished), told with feeling, never graphic | block "Lịch sử C" (basic, 4/12) | **new** (mysteries with AI pictures stopped): a trial script first | own: mysteries 127–177; market: long videos of 3.4M, ミッドナイトムーン |
+| Japanese history | 5 | Lịch sử A | **warlord wit, confrontation & dialogue drama (`戦国逸話ドラマ`)** around S-tier names (家康, 秀吉, 信長, 政宗, 信玄…), modeled on `ほんまかいな日本史`: `"style": "sengoku"` (100% full-bleed `1080×1920` photorealistic live-action period AI/taiga stills, zero bars/boxes, centered short keyword-colored captions) | block 3 (rebuilt 4/12) | **locked in 4/12** | own: 14K 小田原 (6 `jidai` videos fell to 155–267); model `ほんまかいな日本史` (15.9K subs): **1.04M, 190K, 180K, 164K, 158K, 147K** |
+| (slot open) | 6 | Lịch sử B *(paused)* | **paused 4/12/2026** (WWII stories dropped: small-channel static-photo Shorts get only 256–3.5K views + TikTok war-keyword reach suppression; history consolidated to 2 channels: 5, 9) | paused | **paused** | Edo life 114–516; small WWII Shorts 256–3.5K |
+| (slot open) | 8 | Lịch sử C *(paused)* | **paused 4/12/2026** (tragic historical biographies dropped: recent Shorts get only 778–2.3K views due to whole-life trap & Sengoku overlap; history consolidated to 2 channels: 5, 9) | paused | **paused** | mysteries 127–177; tragic princess Shorts 778–2.3K |
 | | 9 | Lịch sử D | 「日本に実在した…3選」: real things of Japan few know (peoples, vanished villages, forbidden places, old customs), real photographs; the Shōwa and bubble lists leave | block 9 (its `showa` frame and writing stay) | runs, narrowed | 4,046 幻の民族 in one day (posted on account 05); 83 バブル, 198 昭和; market: a サンカ video of 752K |
 | British royal family (`japan-remix-video-factory`) | 2 | Hoàng gia Anh | Elizabeth II and her generation (Philip, Margaret, her parents) | remix `CLAUDE.md`, k10 | runs | 101K Philip and Elizabeth, 4,871 Margaret (on account 12), 993, 871, 673, 632 |
 | | 12 | Hoàng gia Anh 2 | Diana and her two sons, through to William, Catherine and their children | remix `CLAUDE.md`, k10 (basic rules of 4/12) | **new** (health stopped): a trial script first | own: Diana 169, 399 (not love or family stories); market: shorts of 510K–1.4M |
@@ -660,132 +660,60 @@ life-turn branches so its S-tier star pool stays deep (~150+ household names) wi
     `2026-12-02-saijo-hideki-8nen` (11K).
 - Its issues: `python tools/video_issue.py 3 …` (title `[3. Người nổi tiếng A] …`).
 
-### 3. History — CHANNEL 5
-**Since 4/12/2026** (the section "The 14 channels after 4/12/2026"): **only names everyone knows** (秀吉, 信長, 家康, 信玄, 謙信, 政宗…), the huge numbers in the
-first line: 小田原征伐 drew 14K, the lesser-known 真田昌幸, 竹中半兵衛 and the saying 「敵に塩を送る」 155–267.
-This kind is **branch A of the history topic**: battles and the people in them. Branch B, everyday life in the Edo
-period, was another channel until 4/12/2026 (stopped); a story stands in one branch only.
-- **Must**: the first picture is a drama still or a fine photograph, never an old painting (owner, 24/11/2026,
-  angry: "cái hook mở đầu quan trọng nhất mà lại để cái tranh cổ rõ xấu"); the gentle piano (above).
-- **Must — the script** (owner, 30/11/2026: "ổn rồi, đẩy luật lịch sử lên"; the owner's steps were followed: the
-  owner sent the views of five videos, 1,851 for `2026-11-28-odawara` against 156–403 for `shingen-top3`,
-  `yukimura-osaka`, `nobunaga-top3` and `ieyasu`, though `odawara` was posted last; two trial scripts were
-  corrected and approved). These win over every older line of this block about the script:
-  1. **One story, told as "how was it done"**: why it looked impossible → the trick or the turn → what came of it
-     (`odawara`: a castle even 謙信 and 信玄 could not take → a stone castle built in about 80 days and shown all at
-     once → the endless council inside → surrender). **No more "top 3"** (they ran 107–137 s and drew fewer views);
-     no life told age by age (`ieyasu`: one sentence for each age, the fewest views).
-  2. **The first line is one plain statement**: the name everyone knows, with numbers or a concrete contrast that
-     promise the "how" (「豊臣秀吉は、二十二万の大軍で、百年続いた北条家をわずか百日で降伏させました。」). It names
-     who, where and what. Never a riddle or wordplay (owner, of 「…和睦の約束の、たった一文字で丸裸にしました。」:
-     "ko ổn, nhất là câu mồi này"; a trick that needs the kanji to be seen, such as 惣 = すべて, is lost when heard),
-     and never a thing left unnamed (owner, of 「…力で落とせなかった城を、湖の中に閉じ込めました。」: "đã bảo k dụ
-     bằng những câu k cụ thể, k biết nhắc tới gì kiểu này mà"). Before a script is shown, ask as a Japanese viewer:
-     do I understand it, would I stay, do I already know the answer.
-  3. **Every scene has one surprising, concrete detail** (a figure, a thing, a place: the 9 km wall, the castle
-     that appeared overnight, the tea chest smashed by a cannonball). No dates for their own sake; few names the
-     audience does not know.
-  4. **A link to today when the story has one**: a word still used (小田原評定), a place people know (Edo), a thing
-     still there (the Toyotomi stone wall shown again in 2025). Never forced.
-  5. **Told in the order it happened**; the end is the last turn or the link to today, never a narrator's
-     conclusion (`yukimura-osaka` ended on 「…今も語り継がれているのです。」).
-  6. **Legends and traditional accounts may be told**; where historians now disagree, the caption says so in a ※
-     note (common rule 10).
-  7. **Every history video is made in the `jidai` frame** (since 30/11/2026, the must below; until then a story full
-     of figures went to `slide` with `points`, as `odawara`, and a story with one deciding scene to `band`). A
-     figure the story turns on goes into the scene's headline or its `value`.
-  8. **61–65 s, measured** with `tools/readings.py` before a number is given.
-- **The models**: the video `2026-11-28-odawara`, and two trial scripts approved on 30/11/2026, not built yet (their
-  stories are free to be made; every line to be checked against its source before the build, the ※ notes named):
-  - **大坂の陣, `slide`** (64.0 s at 1.25, 16 sentences; `say` おおさかじょう in the first line):
-    二十万の大軍で囲んでも落ちなかった大坂城を、徳川家康は、和睦からわずか半年足らずで攻め落としました。1614年の冬、
-    徳川方は、豊臣秀頼と母・淀殿がこもる大坂城を囲みます。秀吉が築いた城は、何重もの堀に守られていました。真田幸村の
-    守る真田丸に攻めかかった徳川軍は、多くの兵を失います。そこで家康は、西洋から手に入れた大砲を、城に撃ち込ませ
-    ました。その一発が、淀殿の部屋の茶だんすを打ち砕きます。おびえた淀殿は、和睦を受け入れます。和睦の条件のひとつ
-    が、城のいちばん外の堀を埋めること。ところが徳川方は、内側の堀まで、一気に埋めてしまいます。大坂城に残ったのは、
-    堀のない本丸だけでした。翌年の夏、家康はふたたび大坂城に攻め寄せます。堀のない城ではもう守れず、豊臣方は城の外へ
-    打って出るしかありません。真田幸村は家康の本陣まで斬り込みますが、討ち死にします。大坂城は燃え落ち、秀頼と淀殿は
-    自害しました。徳川は、豊臣の城を覆い隠すように、その上に新しい大阪城を築きます。去年の春、その地下に眠っていた
-    豊臣の石垣が、四百十年ぶりに、人々の前に姿を見せました。
-    (※ notes: the cannonball in Yodo-dono's room is a traditional account; historians now think the inner moats were
-    filled as the treaty said. The 豊臣石垣館 opened on 1/4/2025.)
-  - **備中高松城の水攻め, `band`** (63.4 s at 1.25, 13 sentences):
-    豊臣秀吉が、12日で築いた堤防で、岡山の高松城を水攻めにすると、城主は、小舟の上で腹を切りました。1582年、織田信長
-    の命令で、秀吉は毛利方の備中高松城を攻めます。城のまわりは深い沼で、兵も馬も近づけず、ひと月攻めても落ちません。
-    そこで秀吉は、近くの村人たちにも土を運ばせ、城を囲む長い堤防を築かせました。梅雨の雨が流れ込み、城はたちまち、
-    湖に浮かぶ島になりました。助けに来た毛利の大軍も、湖を前に、手が出せません。そのさなか、京都から知らせが届きます。
-    主君・信長が、本能寺で討たれたのです。秀吉は信長の死を隠し、和睦を急ぎます。条件は、城主・清水宗治の命と引き換え
-    に、城の兵を助けること。6月4日、白い着物の宗治は、小舟で湖へこぎ出し、能の『誓願寺』を舞ってから、腹を切りました。
-    残した歌は、「浮世をば、今こそ渡れ、武士の、名を高松の、苔に残して」。その2日後、秀吉は、京都へ向けて兵を返しまし
-    た。1985年の梅雨、大雨で城跡のまわりが水につかり、あの湖が、403年ぶりに姿を現しました。
-    (※ notes: the 12 days and the length of the dike are the old accounts, some historians think it was far shorter;
-    the 1985 flood looked like the old lake, though the river did not break its banks.)
-- **One story a video** (61–65 s since 26/11/2026; the earlier videos ran 63–138 s).
-- **Must — three frames for three kinds of content** (owner, 27/11/2026: "chốt 3 khung cho 3 loại nội dung"):
-  - **a battle, two sides against each other** → `band` with a `masthead`, no narrator (`sekigahara`,
-    `okehazama`; the "top 3" videos `shingen-top3` and `nobunaga-top3` were made in it, and are not made any more
-    since 30/11/2026);
-  - **the story of one person** (a life, a turn of a life) → `band` with the samurai narrator (`"host": {"name":
-    "samurai", …}`; `hideyoshi`, `mitsuhide`; `ieyasu` of 27/11 was made before this rule, without it);
-  - **a video full of figures** (troops, guns, the dead, the years) → `"slide"` with `"points"` in its scenes
-    (`nagashino`, the trial approved on 27/11/2026). The hook there is printed smaller than the yellow title of the
-    battle (owner: "cho chữ hook nhỏ lại, chữ tên trận để to").
-  Say in the issue which of the three and why (one line).
-  **Since 28/11/2026 two of them** (owner: "làm 2 loại, bỏ loại 2 đi"): the samurai narrator kind is dropped; the
-  history videos are battles (`band`) and videos full of figures (`slide`), and the samurai stays in
-  `stories/media/host/samurai/` unused unless the owner brings it back.
-  **Since 30/11/2026 one frame, `jidai`, for every history video** (the must below): `band` and `slide` stay in the
-  engine for the videos made in them and for other kinds.
-- **Must — the frame and the pictures** (owner, 30/11/2026: "khung của phần lịch sử khá là k ổn, cả phần trình bày
-  và text cũng k ổn, đề xuất cách mới, làm thử video 15s"; of the trial `2026-11-30-thu-jidai-takamatsu`, issue #112:
-  "ổn, đẩy cách làm hình lên luôn đi"). What was wrong with the old ones (seen on `odawara` and `itsukushima`): the
-  picture took a tenth of the screen in `slide`'s window and a wide band in `band`; a tall scroll put whole in a wide
-  box left its people tiny; a modern boat race stood for Motonari's crossing of 1555; a drama still cut out on white
-  and a print full of text; one man shown by two actors and a portrait; old portraits too dark and small to show a
-  face; the text small, thin and pale gold.
-  - **`"style": "jidai"`** (`news/render.py`): a black bar at the top with the `masthead` (the battle or the story,
-    12 characters at most) in big white type over a red rule, low enough to stay clear of the app's tabs; the picture
-    under it across the whole width (1080×1180), nothing beside it, its foot darkened; the scene's `era` in a red tag
-    at the top left of the picture; the headline at the foot of the picture in big type, its first row white, its
-    second yellow, with a dark outline; the captions in big white gothic type with a dark outline on the black under
-    the picture, pale until the voice reaches them; the hook in big yellow type from the foot of the picture onto the
-    black under it. Every scene carries a two-row headline (6–8 characters a row) and an `era`.
-  - **Every picture fills the frame**: no `"fit": "contain"` except for a document the line is about; a tall scroll
-    or portrait is framed on the face (`focus`), a wide print or folding screen is cut to the part the line names.
-  - **One face for one person in the whole video**: the same actor of one drama (Hideyoshi = Ikematsu Sōsuke in
-    `豊臣兄弟！`, in the library `toyotomi-hideyoshi`), or the same portrait; never two actors, or an actor and a portrait.
-  - **The right era**: no photograph of today for an event of the past; a place today only for a line about today
-    (often the last one).
-  - **Clean and sharp**: no cut-out on a white ground, no print crowded with writing, no small blurred copy; a
-    three-sheet print is cut inside one sheet, so that the white seams between the sheets do not show (the last
-    picture of the trial showed them).
-  - **Old paintings and prints only when in colour, sharp, with their people large enough to see**; the first picture
-    is still a drama still or a fine photograph (the must above).
-  - **Faces stand above the text**: the headline and the hook lie on the foot of the picture, so a face ends above
-    its lower third (the preview warns of a face under them).
-- **To start from**:
-  - the `masthead` (a big title of at most 9 characters, the battle or the person; owner, 24/11/2026: "lịch sử dựng
-    dạng này đẹp hơn, vì mình toàn tìm đc ảnh ngang");
-  - **drama stills first** (owner, 24/11/2026: "nên dùng nhiều hình ảnh phim ảnh hơn"): the people of a history
-    story are shown mostly by stills of one taiga drama (one face per person for the whole video: Nobunaga = Oguri
-    Shun in `豊臣兄弟！`, Yukimura = Sakai Masato in `真田丸`), found through the press galleries of the episode
-    (`page:` of a cinematoday / thetv gallery, `web:<drama> <episode> 場面写真`); two or three real pictures (the
-    place today, the real portrait) keep it true;
-  - **more old paintings, fewer drama stills** (owner, 27/11/2026, told that the stills of NHK or a film company can
-    bring a copyright strike on YouTube: "ok, tăng ảnh tranh cổ, từ video sau thôi"): from the video after
-    `nagashino`, the scenes in the middle lean on old pictures free of rights (folding screens such as 長篠合戦図屏風,
-    ukiyo-e of Kuniyoshi and Yoshitoshi, the old portraits; `wiki:` and Commons, `jps:`) and on the places today; a
-    few drama stills remain where a face must be shown, the first picture still a drama still or a fine photograph
-    (the must above);
-  - **People on screen, always** (owner, 28/11/2026, of the first cut of `itsukushima`, which opened on the torii in
-    the sea and showed mostly maps, prints of the shrine and places: "ảnh người đâu, hook cái cánh cửa…"): the hook
-    is the face of the main person (a drama still), and nearly every scene shows a person (a drama still, a portrait,
-    an ukiyo-e of the warrior); a place, a map or a wall only for a line that is about it, never several scenes of
-    them in a row. A drama still as large as the face itself can be widened with its own blurred copy around it
-    (`stories/media/2026-11-28-itsukushima/hook-motonari-frame.jpg`) so that the push-in keeps the whole face;
-  - a hook with the name everyone knows and a number or a contrast (「二十七歳の織田信長は、わずか二千の兵で、
-    二万五千の大軍を打ち破りました。」).
-- The seal by the period of the story: `戦国の物語` / `江戸の物語`.
+### 3. History: warlord wit, confrontation & dialogue drama (`sengoku`) — CHANNEL 5
+**Rebuilt 4/12/2026 (owner: "ok chốt phương án cho kênh 5")**: after checking our own results (all 6 videos forced into the
+heavy `jidai` frame drew only 155–267 views) and visually inspecting the storyboards of active Japanese History Shorts
+channels, channel 5 drops dry battle-map lectures and the cluttered `jidai` frame, adopting the exact content + visual
+formula of **`ほんまかいな日本史`** (`UCTgDJtLGfD2Xfw4dRgxQo5g` — only 15.9K subscribers yet hitting **`1.04M`, `190K`, `180K`,
+`164K`, `158K`, `147K`** views across its 2026 Shorts).
+
+- **Must — topic & content (`戦国逸話ドラマ`)**:
+  1. **One dramatic interpersonal scene — confrontation, bluff, rebuke or unexpected kindness — between a Tier-S warlord
+     everyone knows (`徳川家康`, `豊臣秀吉`, `織田信長`, `伊達政宗`, `武田信玄`, `上杉謙信`, `前田利家`…) and a retainer or rival**,
+     told like a **60-second short film with direct spoken dialogue in `「」`**. Never dry troop-map lectures, never
+     whole-life biographies, never unknown warlords in line 1.
+  2. **Source radar**: scan proven `100K–1M+` anecdotes on `ほんまかいな日本史` (`UCTgDJtLGfD2Xfw4dRgxQo5g`), `深掘りJAPAN`
+     (`UCrrk65x1q3gnnvIZTnTy-iQ`) and `日本史雑学チャンネル` (`UC52yH5u1rjeERpz71pFtuEQ`), cross-check the historical chronicle
+     (`藩翰譜`, `信長公記`, `名将言行録`…; note scholarly disputes in `※` in the caption), and **rewrite completely in our own
+     words**.
+
+- **Must — the script**:
+  1. **Hook (≤ 56 characters, 0–4 s)**: one crisp, ironic or tense sentence naming the Tier-S warlord + the surprising
+     predicament (`敵が残した処刑道具を喜んで持ち帰ろうとした徳川家康は、たった一人の家臣に一喝されました。`). Put 2–3 key words in
+     `"keywords"` so the hook highlights them in vivid red.
+  2. **Body told straight as a live scene**: enter the scene immediately → the warlord's move or mistake → **1–2 sharp
+     spoken lines in `「」`** that turn the tables → crisp resolution.
+  3. **`pace`: `1.25 / 0.05 / 0.15`, measured at `63–64 s`** (`tools/readings.py`, rendered `61–65 s`).
+
+- **Must — editing & AI visuals (`"style": "sengoku"` in `news/render.py`)**:
+  1. **100% full-bleed vertical frame (`"style": "sengoku"`) — ZERO bars, tags or boxes**: picture fills `1080×1920`
+     edge-to-edge; no top `masthead` bar, no `era` badge, no `headline` sub-banner, no bottom black box (`kicker` stays in
+     JSON metadata for `video_issue.py` channel verification without cluttering the screen).
+  2. **Single centered text focal point (`y ≈ 50–60%`)**:
+     - Hook (`0–4 s`): bold white Gothic rows in the center with heavy black stroke and `"keywords"` in **red**.
+     - Body (`4–64 s`): short 1–2 line phrases (`~8–13 chars/row`) in **74px bold white Gothic** with heavy black stroke
+       near center, `"keywords"` in **yellow**.
+  3. **15–18 static photorealistic live-action period AI images + slow `push-in` zoom** (no AI video needed, never copy a
+     frame from rival channels, and never fall back to faded yellow scrolls or modern photos with power lines): generate or
+     pick **vertical `9:16` photorealistic Japanese live-action cinema stills** (`35mm film, natural lighting, weathered
+     Sengoku armor/kimono, consistent character face & outfit across scenes`) matched directly to each spoken sentence
+     (3.5–4.5 s per image; ≥ 2 images if scene > 6 s). Always include `※ 一部の画像はAIで生成したイメージです` in the caption
+     (common rule 14).
+  4. **Seal, voice, music**: `"kicker": "戦国の物語"` (or period seal in JSON); voice `青山龍星` (`"voice": 2.4`); gentle piano
+     (`0.7`); `"fx": {"motion": true, "text": true, "enhance": true}`.
+
+- **Approved model script (4/12/2026 — Tokugawa Ieyasu scolded by Honda Shigetsugu over Takeda's execution cauldron, from
+  `藩翰譜`; 11 sentences, 632 kana, 63.5 s at 1.25)**:
+  敵が残した処刑道具を喜んで持ち帰ろうとした徳川家康は、たった一人の家臣に一喝されました。武田家が滅びたあと、新たに手に入れた駿
+  河の地を家康が巡回していたときのことです。安倍川の河原に、見たこともないほど大きな鉄の釜が二つ置かれているのを見つけました。物
+  を無駄にしない家康は、「これは珍しい、城へ運んで大切に使おう」と上機嫌で命じます。実はその大釜、武田の時代から罪人を釜ゆでにす
+  るために使われていた恐ろしい処刑道具でした。まわりの家臣たちが家康の機嫌を損ねるのを恐れて黙り込むなか、鬼作左と呼ばれた本多重
+  次だけが立ちはだかります。重次は釜を運ぶ人夫たちを呼び止めると、「殿のお許しなどいらぬ、今すぐここで叩き割れ！」と命じました。
+  重たい槌が振り下ろされ、家康お気に入りの大釜はその場で木っ端みじんに砕け散ります。知らせを聞いて駆けつけた家康の前へ進み出ると、
+  重次は一歩も引かずにこう言い放ちました。「天下を治めるお方が、人を煮殺すようなむごい道具を城に置いてどうなさいますか！」。「武
+  田が滅びたのも、こうしたむごい仕置きで民の心が離れたからでございます」。真っすぐな言葉にハッとした家康は、自分の浅はかさを深く
+  恥じてその場で重次に頭を下げ、二度と残酷な刑具を近づけませんでした。
+- Its issues: `python tools/video_issue.py 5 …` (title `[5. Lịch sử A] …`).
 
 ### 6. Famous people's moving moments & `神対応` (`人物伝`) — CHANNEL 4
 **Updated 4/12/2026 (approved by owner)**: channel 4 tells **one moving, generous or `神対応` moment — one spoken line or
@@ -968,71 +896,17 @@ are kept only as the record of those videos. The models are the three videos: `2
 
 The goods rankings, until 4/12/2026: their rules were taken out ("The stopped kinds").
 
-### Lịch sử B: true stories of the war and the years after it — CHANNEL 6 (basic rules of 4/12/2026)
-Claude's basic rules (the owner, 4/12/2026: "m tự học cách viết, thêm luật cơ bản vào các kênh mới"), written from
-"What the videos with views share"; the owner has not seen a script of this kind yet. The Edo videos of the channel
-(114–516 views) stopped the same day.
-- **The subject**: what ordinary people lived through in the war and the years after it, from about 1937 to about
-  1960: a soldier, a pilot, a nurse, a student, a child sent to the country, a family at home, a man who came back
-  years late (横井庄一, Guam, 28 years; 小野田寛郎, Lubang, 29 years), a diplomat who saved lives (杉原千畝), the bombed
-  cities, the way home from Manchuria, the black markets, the war orphans. **One person or one family a video**, never
-  the course of a battle or a lecture on the war. A story with the emperor at its centre is channel 1's; a tragic fate
-  before the war, channel 8's.
-- **Its sources**: what the people wrote or said (letters, diaries, the last letters kept at 知覧特攻平和会館, testimonies
-  such as NHK's 戦争証言アーカイブス, memoirs) and the press and books; every date and number checked in two sources;
-  what rests on one account goes in a ※ note of the caption.
-- **The writing**: the eight points of "What the videos with views share". The first line names what the person did
-  or lived with its numbers (「終戦を知らずに、フィリピンのジャングルで、29年も戦い続けた日本兵がいました。」); a name the
-  audience does not know comes in the second sentence (common rule 12). The person's own words (a letter, a diary, an
-  answer in old age) carry the video. The end is what became of them, as a picture (a thing kept, a place seen again,
-  a line said years later).
-- **Never graphic, never politics**: no bodies, wounds, burned victims or ruins with the dead in them, in words or in
-  pictures (TikTok takes such videos down, and viewers swipe); no side taken on war guilt, the shrine visits, the
-  textbook quarrels or the claims between countries; no scorn for any people: the other side is people too. The war
-  is never made glorious.
-- **The pictures**: real photographs of the time (Commons, the US National Archives, the old Japanese photographs out
-  of copyright, the museums), a colourised copy when it is as sharp; the person by their own photograph; never a
-  photograph of another war, place or year standing in; an AI picture only for an unnamed scene with no photograph,
-  with its ※ note (common rule 14).
-- **To start from**: `band` with `"fx": {"gentle": true}` (the old photographs are mostly wide, and the band shows them
-  nearly whole; channel 5 is `jidai`, channel 9 `showa`), the `masthead` the story in at most 9 characters
-  (「29年目の帰還」), `"kicker": "戦争の記憶"`, the scene's `era` the year; pace 1.25 / 0.05 / 0.15, `"voice": 2.4`, the
-  gentle piano at 0.7. No `value` on a picture scene: in `band` the big figure falls on the captions (seen on the
-  stills of 4/12/2026); a number goes into the headline.
-- **Its tools** (beyond those of every channel): `tools/upscale.py` for the old photographs, which are often small
-  and soft; a colourised copy searched beside each (`web:… カラー化`).
-- **The issue**: `python tools/video_issue.py 6 …` (title `[6. Lịch sử B] …`); its table "Kênh 6 — Lịch sử B (từ
-  4/12/2026)" in `DA-LAM.md`.
+### Lịch sử B — CHANNEL 6 *(PAUSED 4/12/2026 — open slot awaiting reassignment)*
+**Paused on 4/12/2026 (owner: "ok vậy thì làm 2 kênh thôi")**: WWII/postwar human stories were dropped after auditing
+small-channel static-photo Shorts (`256–3,570` views on Sugihara Chiune & soldier stories) and TikTok's reach suppression on
+war/military keywords (`戦争`, `特攻`, `自決`). Japanese History is consolidated into **2 channels (5, 9)**, and channel 6
+awaits reassignment alongside channels 8, 11 and 14. Do not open new `[6. …]` issues until reassigned.
 
-### Lịch sử C: one person's tragic fate — CHANNEL 8 (basic rules of 4/12/2026)
-Claude's basic rules (4/12/2026, as above); the mysteries with AI pictures (127–177 views) stopped the same day.
-- **The subject**: one person of Japanese history whose fate breaks the heart, from the oldest times to the end of
-  Meiji (the war years and after are channel 6's): a princess married off as a pawn (お市, 千姫, 和宮), a family that fell
-  (淀殿 and 秀頼, the family of 豊臣秀次 and 駒姫), a woman who would not bend (細川ガラシャ, 静御前), a loyal man betrayed or
-  punished (源義経, 菅原道真). **Names the audience knows first**: on channel 5 the lesser-known 真田昌幸 and 竹中半兵衛 drew
-  155–267 against 14K for 秀吉.
-- **The writing**: the eight points of "What the videos with views share". The first line is the name and the
-  cruelty of the fate, plainly, with a contrast (「織田信長の妹・お市は、最初の夫を兄の信長に、二度目の夫を秀吉に滅ぼされました。」).
-  Then the life in order, few moments. The real words of history carry it: a letter, a 辞世の句 (細川ガラシャ:
-  「散りぬべき 時知りてこそ 世の中の 花も花なれ 人も人なれ」). The end is a concrete thing that stays: the poem, a thing
-  left behind, what became of a child.
-- **Legends may be told**, plainly (common rule 10); where historians doubt them, the caption says so in a ※ note.
-- **Never graphic**: a death is said in one plain sentence (「自ら命を絶ちました」); never how a body was cut or an
-  execution was done; no blood in the pictures.
-- **The pictures**: one face for one person through the video (the same drama's actor, or the same portrait); the
-  first picture a sharp face that holds the eye (a drama still or a fine colour portrait), never a dark, small old
-  painting (the owner, of channel 5's hook: "cái hook mở đầu quan trọng nhất mà lại để cái tranh cổ rõ xấu"); old
-  paintings and prints in colour and sharp, cut to the person spoken of; the place today only for a line about today;
-  an AI picture only for a scene with no picture (a castle burning at night, an unnamed crowd), never standing for the
-  person, with its ※ note. Drama stills carry a copyright risk the owner knows (channel 5): use them where a face must
-  be shown.
-- **To start from**: `"style": "history"` (the dark ink page, the vermilion seal written downwards, the video coming
-  out of black: approved by the owner on the trial `otani-yoshitsugu`, 20/11/2026), `"kicker": "悲運の人"`, the scene's
-  `era`; pace 1.25 / 0.05 / 0.15, `"voice": 2.4`, the gentle piano at 0.7 (`music:Chopin Nocturne piano`).
-- **Its tools**: `tools/upscale.py` for the old portraits and prints; the library (`oichi`, `azai-nagamasa`,
-  `yodo-dono`, `otani-yoshitsugu`, `toyotomi-hideyoshi` …).
-- **The issue**: `python tools/video_issue.py 8 …` (title `[8. Lịch sử C] …`); its table "Kênh 8 — Lịch sử C (từ
-  4/12/2026)" in `DA-LAM.md`.
+### Lịch sử C — CHANNEL 8 *(PAUSED 4/12/2026 — open slot awaiting reassignment)*
+**Paused on 4/12/2026 (owner: "ok vậy thì làm 2 kênh thôi")**: tragic historical fates (princesses, fallen clans) were
+dropped after live YouTube Shorts checks showed `778–2,324` views on 60 s biographies and heavy overlap with channel 5.
+Japanese History is consolidated into **2 channels (5, 9)**, and channel 8 awaits reassignment alongside channels 6, 11 and
+14. Do not open new `[8. …]` issues until reassigned.
 
 ### Người nổi tiếng C: Japanese baseball & athlete single-moment stories (`球界秘話`) — CHANNEL 10
 **Rebuilt 4/12/2026 (owner: "phương án A" → "ok chốt")**: to achieve **0% overlap** with channels 3 and 4, living

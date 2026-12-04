@@ -50,6 +50,7 @@ class Style:
     series: bool = False           # "jiken": the kicker is the series title, printed above the masthead (the case)
     square: bool = False           # "square": the "band" frame with the picture in a 1:1 square and a long title on top
     retro: bool = False            # "showa": the "nazo" frame with plain pictures, gothic captions, a picture chapter card
+    drama: bool = False            # "sengoku": full-bleed plain picture, centered gothic hook (red keywords) & yellow-keyword captions
 
 
 STYLES = {
@@ -167,6 +168,9 @@ STYLES["nazo"] = Style(family="Serif", background="#07090b", text="#ffffff", mut
 # own darkened picture (「1つ目」 in white, the item's name in big yellow) with a deep hit on the sound, white gothic
 # captions with a heavy black outline in the middle, the story's keywords in yellow. The "nazo" frame underneath.
 STYLES["showa"] = replace(STYLES["nazo"], family="Sans", value="#ffe14d", accent="#ffe14d", tag="#ffe14d", retro=True)
+# "sengoku" (owner, 4/12/2026, from ほんまかいな日本史 1.04M views): full-bleed 1080x1920 period picture, zero bars/tags/boxes,
+# centered bold gothic hook with red keywords, and short centered 74px white gothic captions with yellow keywords.
+STYLES["sengoku"] = replace(STYLES["showa"], drama=True)
 style = STYLES["news"]
 KEYWORDS = ()   # "nazo": the words printed in colour in the captions and the hook (the story's "keywords")
 
@@ -305,7 +309,12 @@ def display_face(path, size):
 @lru_cache(maxsize=128)
 def face_of(family, size, bold):
     weight = "Bold" if bold else "Regular"
-    return ImageFont.truetype(f"{FONT.format(family)}-{weight}.ttc", size, index=0)
+    linux_path = f"{FONT.format(family)}-{weight}.ttc"
+    if os.path.exists(linux_path):
+        return ImageFont.truetype(linux_path, size, index=0)
+    win = ("C:/Windows/Fonts/YuGothB.ttc" if bold else "C:/Windows/Fonts/YuGothM.ttc") if family == "Sans" else (
+        "C:/Windows/Fonts/yuminb.ttf" if bold else "C:/Windows/Fonts/yumin.ttf")
+    return ImageFont.truetype(win if os.path.exists(win) else "C:/Windows/Fonts/msgothic.ttc", size, index=0)
 
 
 # Japanese line breaking rules (kinsoku): a line never ends with an opening bracket and never starts with
@@ -2657,17 +2666,19 @@ def draw_nazo_quote(image, line, age, hook):
     the first frame). Any other quote line draws nothing: it is the line of a chapter card, whose own text says it."""
     if not hook:
         return
-    if style.retro:
+    if style.retro and not style.drama:
         return draw_showa_hook(image, line)
     words, size = fit(line, 1000, 112, 4, smallest=64)
     rows = words.splitlines()
     step = size + 26
     y = round(H * 0.47 - step * len(rows) / 2)
-    face = face_of("Serif", size, True)
+    face = face_of("Sans" if style.drama else "Serif", size, True)
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
+    mark_colour = SHOWA_RED if style.drama else NAZO_RED
+    stroke_w = 9 if style.drama else 8
     for index, row in enumerate(rows):
-        draw_marked_row(draw, y + index * step, row, face, "#ffffff", NAZO_RED, 8, "#050505")
+        draw_marked_row(draw, y + index * step, row, face, "#ffffff", mark_colour, stroke_w, "#050505")
     soft = ImageChops.offset(layer.getchannel("A"), 0, 6).filter(ImageFilter.GaussianBlur(9))
     shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     shadow.putalpha(soft.point(lambda level: round(level * 0.6)))

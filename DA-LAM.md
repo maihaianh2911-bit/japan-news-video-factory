@@ -261,16 +261,16 @@ Kênh 7 từ 3/12/2026 (`CLAUDE.md` block 7H): hoàng gia Nhật, kể lại t�
 | --- | --- | --- | --- | --- |
 | 03/12/2026 | 短すぎるベールの雅子さまを救った喜久子さま | Vụ khăn voan ngắn của bà Masako ở tang lễ Hoàng thái hậu Kōjun năm 2000; bà Kikuko (88 tuổi) thay khăn cho bà, rồi viết bênh bà khi Aiko ra đời (từ video 24 phút chủ kênh gửi) | #160 | `2026-12-03-veil-kikuko` |
 
-## Kênh 6 — Lịch sử B (từ 4/12/2026: chuyện thật thời chiến và sau chiến tranh) (0 video)
+## Kênh 6 — ĐÃ DỪNG / Tạm dừng chờ gán chủ đề mới (đã dừng Lịch sử B ngày 4/12/2026) (0 video)
 
-Luật: `CLAUDE.md`, block "Lịch sử B … — CHANNEL 6". Bảng "Đời sống thời Edo" là dạng cũ của kênh này (đã dừng).
+Đã rút chủ đề Lịch sử Nhật xuống 2 kênh (5, 9); kênh 6 để trống chờ gán chủ đề mới (không ghi video mới vào đây). Bảng "Đời sống thời Edo" là dạng cũ (đã dừng).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-## Kênh 8 — Lịch sử C (từ 4/12/2026: số phận bi thảm của một người) (0 video)
+## Kênh 8 — ĐÃ DỪNG / Tạm dừng chờ gán chủ đề mới (đã dừng Lịch sử C ngày 4/12/2026) (0 video)
 
-Luật: block "Lịch sử C … — CHANNEL 8". Bảng "Bí ẩn Nhật Bản top 3" là dạng cũ (đã dừng).
+Đã rút chủ đề Lịch sử Nhật xuống 2 kênh (5, 9); kênh 8 để trống chờ gán chủ đề mới (không ghi video mới vào đây). Bảng "Bí ẩn Nhật Bản top 3" là dạng cũ (đã dừng).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |

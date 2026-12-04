@@ -60,9 +60,9 @@ CHANNELS = {
     4: ("Người nổi tiếng B", NEWS, "f9d0c4", "Ngôi sao: khoảnh khắc cảm động / 神対応 từ radar YouTube 2 tuần gần nhất (人物伝)"),
     10: ("Người nổi tiếng C", NEWS, "0052cc", "Bóng chày & thể thao Nhật: 1 trận / 1 khoảnh khắc từ radar YouTube 2 tuần (球界秘話 / 伝説の瞬間)"),
     11: ("Người nổi tiếng D", NEWS, "5319e7", "Đang tạm dừng chờ gán chủ đề mới (đã bỏ …な芸能人3人 từ 4/12/2026)"),
-    5: ("Lịch sử A", NEWS, "8b4513", "Lịch sử: trận đánh 'làm thế nào', chỉ tên lớn, khung jidai"),
-    6: ("Lịch sử B", NEWS, "c5a572", "Lịch sử: chuyện thật thời chiến và sau chiến tranh của lính, dân thường"),
-    8: ("Lịch sử C", NEWS, "3a3a3a", "Lịch sử: số phận bi thảm của một người, không máu me"),
+    5: ("Lịch sử A", NEWS, "8b4513", "Lịch sử: giai thoại đấu trí / đối đáp chúa công & võ tướng, khung sengoku tràn viền"),
+    6: ("Lịch sử B", NEWS, "c5a572", "Đang tạm dừng chờ gán chủ đề mới (đã dừng Lịch sử Thế chiến 2 từ 4/12/2026)"),
+    8: ("Lịch sử C", NEWS, "3a3a3a", "Đang tạm dừng chờ gán chủ đề mới (đã dừng Bi kịch cá nhân từ 4/12/2026)"),
     9: ("Lịch sử D", NEWS, "fbca04", "Lịch sử: 日本に実在した…3選, điều có thật ít người biết, khung showa"),
     2: ("Hoàng gia Anh", REMIX, "1d76db", "Hoàng gia Anh (k10): Elizabeth II và thế hệ của bà"),
     12: ("Hoàng gia Anh 2", REMIX, "006b75", "Hoàng gia Anh (k10): Diana và hai con, tới William, Catherine và các cháu"),
@@ -76,7 +76,7 @@ SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {7}, "�
          "江戸の物語": {5}, "明治の物語": {5}, "幕末の物語": {5}, "平安の物語": {5}, "鎌倉の物語": {5}, "日本の歴史": {5},
          "戦争の記憶": {6}, "悲運の人": {8}}
 SEALED_CHANNELS = {n for group in SEALS.values() for n in group}
-FRAMES = {"showa": {9, 11, 14}}
+FRAMES = {"showa": {9, 11, 14}, "sengoku": {5}}
 ENGINES = {"k10": {2, 12}}
 # Channels that share one look (2 and 12: the same engine channel, frame, voice and music; 9, 11 and 14: the list
 # frame showa) are told apart by what the first line of the story names: the hook names the main person, and a list
