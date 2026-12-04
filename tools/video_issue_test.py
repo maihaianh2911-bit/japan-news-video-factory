@@ -75,6 +75,12 @@ def main():
         (tool.FRAMES["dagashi"] == {6}, "dagashi frame belongs solely to channel 6"),
         (not tool.frame_problems(story("今なら一発アウトな、昭和の冬の学校4選。", style="dagashi"), "2026-12-05-x", 6), "dagashi passes on channel 6"),
         (bool(tool.frame_problems(story("今なら一発アウトな、昭和の冬の学校4選。", style="showa"), "2026-12-05-x", 6)), "non-dagashi stops on channel 6"),
+        (tool.FRAMES["omotenashi"] == {11} and tool.FRAMES["mochi"] == {14} and tool.FRAMES["showa"] == {9},
+         "omotenashi, mochi and showa belong solely to channels 11, 14 and 9"),
+        (not tool.frame_problems(story("「これが本当の先進国なんだよ」。", style="omotenashi"), "2026-12-05-x", 11), "omotenashi passes on channel 11"),
+        (bool(tool.frame_problems(story("「これが本当の先進国なんだよ」。", style="full"), "2026-12-05-x", 11)), "non-omotenashi stops on channel 11"),
+        (not tool.frame_problems(story("高さ15メートルの壁を造り抜いた村長がいました。", style="mochi"), "2026-12-05-x", 14), "mochi passes on channel 14"),
+        (bool(tool.frame_problems(story("高さ15メートルの壁を造り抜いた村長がいました。", style="square"), "2026-12-05-x", 14)), "non-mochi stops on channel 14"),
         (not tool.seal_problems(story("昭和天皇は涙を流しました。", style="story"), "2026-12-03-x", 1), "stories before SPLIT are left alone"),
         # every word list belongs to a channel of the 14, and no word stands on two sides of one pair
         (all(channel in tool.CHANNELS for _, _, words in tool.ALIKE for channel in words), "the channels of ALIKE exist"),

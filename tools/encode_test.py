@@ -25,12 +25,12 @@ def main():
     intervals = [(index * half, (index + 1) * half) for index in range(len(beats))]
     captions = [Caption(start, end, caption_chunks(beat.lines[0])[0]) for beat, (start, end) in zip(beats, intervals)]
     use_keywords(release.keywords)
-    for name in ("news", "paper", "story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa", "sengoku", "shinen", "dagashi", "history"):
+    for name in ("news", "paper", "story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history"):
         folder = out / name
         folder.mkdir(parents=True, exist_ok=True)
         scene_beats, scene_release = beats, release
         if name in ("story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa",
-                    "sengoku", "shinen", "dagashi", "history"):   # the first line printed big as a quote, a test tone as the music
+                    "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history"):   # the first line printed big as a quote, a test tone as the music
             tone = folder / "tone.ogg"
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "sine=frequency=330:duration=2",
                             "-c:a", "libvorbis", str(tone)], check=True)
@@ -38,7 +38,7 @@ def main():
             scene_release = replace(release, music=Music(str(tone), "Test tone.ogg", "", "", ""))
             if name in ("showa", "shinen"):   # the second scene a chapter card on its picture, with the hit on the sound
                 scene_beats = [scene_beats[0], replace(scene_beats[1], value="1", headline="暮らしのお金"), *scene_beats[2:]]
-            if name == "square":   # its title: a real line of the story, up to 3 rows
+            if name in ("square", "mochi"):   # its title: a real line of the story, up to 3 rows
                 scene_release = replace(scene_release, masthead="もし私がアレクサンドロスでなかったら、ディオゲネスになりたかった")
         wav = folder / "silence.wav"
         with wave.open(str(wav), "wb") as silence:

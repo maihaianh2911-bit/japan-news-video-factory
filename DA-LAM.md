@@ -282,9 +282,9 @@ Luật: block "Người nổi tiếng C … — CHANNEL 10" (1 trận / 1 khoả
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-## Kênh 11 — ĐÃ DỪNG / Tạm dừng chờ gán chủ đề mới (đã bỏ …な芸能人3人 ngày 4/12/2026) (0 video)
+## Kênh 11 — Người nổi tiếng D (từ 5/12/2026: người thường Nhật tử tế qua mắt khách nước ngoài — 知られざる日本の輝き) (0 video)
 
-Đã rút chủ đề Ngôi sao Nhật xuống 3 kênh (3, 4, 10); kênh 11 để trống chờ gán chủ đề mới (không ghi video mới vào đây).
+Luật: `CLAUDE.md`, block "Người nổi tiếng D … — CHANNEL 11" (1 khoảnh khắc đời thường thật của người dân Nhật làm khách nước ngoài xúc động, bộ ảnh AI đường phố Nhật khung `omotenashi`).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -296,9 +296,9 @@ Luật: block "Hoàng gia 3 … — CHANNEL 13". Bảng "Vụ án chấn động
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-## Kênh 14 — Tạm dừng chờ gán chủ đề mới (đã bỏ 皇室の…3選 ngày 4/12/2026) (0 video)
+## Kênh 14 — Hoàng gia 4 (từ 5/12/2026: quyết định sinh tử & người hùng đời thực — もちもちラボ) (0 video)
 
-Đã rút chủ đề Hoàng gia Nhật xuống 3 kênh (1, 7, 13); kênh 14 để trống chờ gán chủ đề mới. Bảng "Tâm lý học / truyện kinh dị" là dạng cũ (đã dừng).
+Luật: `CLAUDE.md`, block "Hoàng gia 4 … — CHANNEL 14" (chuyện thật 1 người dám đi ngược đám đông / đánh đổi tất cả để cứu mạng người, khung trang trắng ô vuông `mochi`). Bảng "Tâm lý học / truyện kinh dị" phía trên là dạng cũ (đã dừng).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |

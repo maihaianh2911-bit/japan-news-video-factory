@@ -55,11 +55,11 @@ CHANNELS = {
     1: ("Hoàng gia Nhật", NEWS, "b60205", "Hoàng gia Nhật: Chiêu Hòa, Heisei và các đời trước — khí phách và giai thoại"),
     7: ("Hoàng gia 2", NEWS, "0e8a16", "Hoàng gia Nhật: hậu trường cung đình, đối lập và màn giải vây (皇室秘話)"),
     13: ("Hoàng gia 3", NEWS, "d11f1f", "Hoàng gia Nhật: gia đình Thiên hoàng Reiwa — 神対応 và tình cảm ấm áp"),
-    14: ("Hoàng gia 4", NEWS, "4b0082", "Đang tạm dừng chờ gán chủ đề mới (đã bỏ 皇室の…3選 từ 4/12/2026)"),
+    14: ("Hoàng gia 4", NEWS, "4b0082", "Quyết định sinh tử & người hùng đời thực (もちもちラボ: 1 người cứu sống tập thể, khung trắng mochi)"),
     3: ("Người nổi tiếng A", NEWS, "e99695", "Ngôi sao giải trí: gia đình sao đã mất & sao còn sống vượt biến cố (家族の物語 / あの人の今)"),
     4: ("Người nổi tiếng B", NEWS, "f9d0c4", "Ngôi sao: khoảnh khắc cảm động / 神対応 từ radar YouTube 2 tuần gần nhất (人物伝)"),
     10: ("Người nổi tiếng C", NEWS, "0052cc", "Bóng chày & thể thao Nhật: 1 trận / 1 khoảnh khắc từ radar YouTube 2 tuần (球界秘話 / 伝説の瞬間)"),
-    11: ("Người nổi tiếng D", NEWS, "5319e7", "Đang tạm dừng chờ gán chủ đề mới (đã bỏ …な芸能人3人 từ 4/12/2026)"),
+    11: ("Người nổi tiếng D", NEWS, "5319e7", "Người thường Nhật tử tế qua mắt khách nước ngoài (知られざる日本の輝き, khung omotenashi)"),
     5: ("Lịch sử A", NEWS, "8b4513", "Lịch sử: giai thoại đấu trí / đối đáp chúa công & võ tướng, khung sengoku tràn viền"),
     6: ("Lịch sử B", NEWS, "c5a572", "Ký ức đời thường thời Shōwa (今ならありえない昭和の〇〇4選, tranh AI hoài niệm khung dagashi)"),
     8: ("Lịch sử C", NEWS, "3a3a3a", "Hồ sơ khoa học · kỹ thuật · khảo cổ & bí ẩn chưa giải mã (深淵のアーカイブ: …3選 & 1 chủ đề sâu, khung shinen)"),
@@ -75,8 +75,8 @@ SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {7}, "�
          "球界秘話": {10}, "伝説の瞬間": {10}, "戦国の物語": {5},
          "江戸の物語": {5}, "明治の物語": {5}, "幕末の物語": {5}, "平安の物語": {5}, "鎌倉の物語": {5}, "日本の歴史": {5}}
 SEALED_CHANNELS = {n for group in SEALS.values() for n in group}
-FRAMES = {"showa": {9, 11, 14}, "sengoku": {5}, "shinen": {8}, "dagashi": {6}}
-REQUIRED_FRAMES = {6: "dagashi", 8: "shinen"}
+FRAMES = {"showa": {9}, "sengoku": {5}, "shinen": {8}, "dagashi": {6}, "omotenashi": {11}, "mochi": {14}}
+REQUIRED_FRAMES = {6: "dagashi", 8: "shinen", 11: "omotenashi", 14: "mochi"}
 ENGINES = {"k10": {2, 12}}
 # Channels that share one look (2 and 12: the same engine channel, frame, voice and music; 9, 11 and 14: the list
 # frame showa) are told apart by what the first line of the story names: the hook names the main person, and a list

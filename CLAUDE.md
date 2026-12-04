@@ -168,11 +168,11 @@ pushes, setup, find folders and lengths still hold.
 | Japanese imperial family | 1 | Hoàng gia Nhật | the imperial family before Reiwa (Shōwa & Kōjun, the Heisei couple Akihito & Michiko, Empress Teimei, the princely brothers; select Meiji/Taishō moments): (a) courage, protecting a spouse or loyal retainer under pressure, and (b) surprising human episodes from chamberlains' memoirs | block 1 (updated 4/12) | runs | 127K 「良宮でよい」, 75K MacArthur; market Shorts: 6.9M Shōwa episode, 5.9M MacArthur, 4.24M defending a retainer, 3.31M fugu episode |
 | | 7 | Hoàng gia 2 | palace winds, contrasts & `スカッと` defences (`皇室秘話`): court/宮内庁 pressure, contrasts between branches (Akishino/Kiko vs the Emperor's household), and poised defences by Kikuko, Hisako, Hanako, Sayako, Masako — autonomous from high-view topics + press photos (owner video optional) | block 7H (updated 4/12) | runs since 3/12 | 105K 「僕は、皇太子である前に、君の夫だ」; market Shorts: 1.83M & 1.28M 違和感, 1.76M Sayako defending Masako, 135K–323K スカッと/ベール事件 |
 | | 13 | Hoàng gia 3 | the Reiwa household's `神対応` & warm family moments (`令和の皇室`): Naruhito, Masako & Aiko handling unexpected moments at duties/diplomacy/streets + warm bonds (with Sayako, Hanako, Hisako); owner sends long source videos (`<= 5s` non-adjacent cuts + press photos) | block "Hoàng gia 3" (updated 4/12) | **locked in 4/12** | market Shorts: **1M–12.39M views** (12.39M Aiko guide moment, 6.25M Aiko 神対応, 4.58M motorcade yielding to ambulance, 3.57M–3.36M Masako) |
-| (slot open) | 14 | Hoàng gia 4 *(paused)* | **paused 4/12/2026** (`皇室の…3選` dropped: YouTube ceiling only 3K–64K after 1–2 years; imperial topic consolidated to 3 channels: 1, 7, 13; channel 14 awaits reassignment) | paused | **paused** | `皇室 3選` topped out at 3K–64K on YouTube |
+| True life-or-death decisions & unsung heroes | 14 | Hoàng gia 4 | **true stories of one real person making a life-or-death rescue decision or standing against public criticism to save lives (`"style": "mochi"`)**, modeled on `もちもちラボ`: pure white `#ffffff` page, bold black 2-row `masthead`, `920×920` rounded `1:1` silhouette-comic AI illustrations, black captions with red keywords | block "Hoàng gia 4" (rebuilt 5/12) | **locked in 5/12** | model `もちもちラボ` (12.2K subs, zero flops): **190K** 普代村15.5m水門, **93K** エベレスト400m引き返し, **46K** 関東大震災・大川署長 |
 | Japanese stars & athletes | 3 | Người nổi tiếng A | **entertainment stars** (singers, actors, idols — never athletes): **(a)** a star who died & the living spouse/children now, AND **(b)** a **living** star overcoming a major crisis/illness/retirement (`家族の物語` / `夫婦の物語` / `あの人の今`); emotion-matched photos | block 2 (updated 4/12) | **locked in 4/12** | 60K 團十郎・麻央, 18K 中尾彬, 11K 西城秀樹; market: 1.56M, 1.07M 中森明菜, 520K 石橋貴明 |
 | | 4 | Người nổi tiếng B | one moving / `神対応` moment of a **comedian, TV legend or national star** (`人物伝`): topics picked from **hits uploaded in the last 2 weeks** on rival Shorts channels, fact-checked & rewritten in our own words + emotion-matched clean photos (no source video needed) | block 6 (updated 4/12) | **locked in 4/12** | market Shorts in last days: 2.02M Shimura×Hamada (6d), 730K Shimura×Yuki (2d), 460K Sugi (2d), 260K Matayoshi (2d), 120K Udo (21h) |
 | | 10 | Người nổi tiếng C | **Japanese baseball & national athletes (`球界秘話` / `伝説の瞬間`)**: **one match / one single incident** (never a 20-year biography flashback), picked from **hits in the last 2 weeks** on rival baseball Shorts channels, prioritizing active icons (大谷翔平, 山本由伸, イチロー, ダルビッシュ, 羽生結弦…); clean sports photos, `speed: 1.3`, piano | block "Người nổi tiếng C" (updated 4/12) | **locked in 4/12** | market Shorts in last 2w: **12.78M** Ohtani, **4.11M & 3.97M** Ichiro, **3.75M & 3.20M** Yamamoto, **1.14M** Ohtani booing (10d), **575K** Ichiro bow (3d), **125K** Ichiro (1d) |
-| (slot open) | 11 | Người nổi tiếng D *(paused)* | **paused 4/12/2026** (`…な芸能人3人` dropped: clean non-gossip lists cap at 1.6K–5K views while 1M+ lists carry defamation risk; consolidated to 3 channels: 3, 4, 10; channel 11 awaits reassignment) | paused | **paused** | own: 245–247; clean market lists: 1.6K–5.2K |
+| Everyday Japanese kindness through foreign eyes | 11 | Người nổi tiếng D | **one quiet everyday moment of ordinary Japanese people (bus drivers, station staff, passengers, shopkeepers, children) moving foreign visitors/residents (`"style": "omotenashi"`)**, modeled on `知られざる日本の輝き`: 16–18 full-bleed candid Japan street AI photos, red `「…」` exclamation hook | block "Người nổi tiếng D" (rebuilt 5/12) | **locked in 5/12** | model `知られざる日本の輝き` (109K subs): **1.24M** peak, **170K** McDonald's (9d), **100K** 路線バス (1d!), **92K** & **91K** last week |
 | Japanese history | 5 | Lịch sử A | **warlord wit, confrontation & dialogue drama (`戦国逸話ドラマ`)** around S-tier names (家康, 秀吉, 信長, 政宗, 信玄…), modeled on `ほんまかいな日本史`: `"style": "sengoku"` (100% full-bleed `1080×1920` photorealistic live-action period AI/taiga stills, zero bars/boxes, centered short keyword-colored captions) | block 3 (rebuilt 4/12) | **locked in 4/12** | own: 14K 小田原 (6 `jidai` videos fell to 155–267); model `ほんまかいな日本史` (15.9K subs): **1.04M, 190K, 180K, 164K, 158K, 147K** |
 | Shōwa everyday memories | 6 | Lịch sử B | **relatable Shōwa everyday & school/childhood life that would be banned today (`今ならありえない / 今なら一発アウト！昭和の〇〇4選`, `"style": "dagashi"`)**, modeled on `昭和ルーティン`: classroom stoves, school lunches, `駄菓子屋`, winter holidays, night trains, offices (`1955–1989`) contrasted with modern figures + comment question, rendered in 16–20 warm 1970s Ghibli/Shōwa anime AI illustrations | block "Lịch sử B" (rebuilt 4/12) | **locked in 4/12** | model `昭和ルーティン` (23.5K subs, zero flops): **100K** 駄菓子屋4選, **96K** 冬の学校4選, **58K** 小学校 (3d), **57K** 給食/Xmas, **47K** 大掃除 (1d); new 146-sub clone hit **25K** |
 | Science, engineering & historical mysteries | 8 | Lịch sử C | **uncharted technical, geological, archaeological & historical mysteries — both `…3選` and deep single-mystery stories (`"style": "shinen"`)**, modeled on `@mystery_shinen` (`深淵のアーカイブ`): Japanese lost tech/National Treasures/genome, deep-earth/permafrost/megastructures, and documented ancient/archaeological enigmas (`諸説` noted in `※`); 16–20 photorealistic vertical `9:16` AI cinema stills, `だ・である` voice | block "Lịch sử C" (rebuilt 4/12) | **locked in 4/12** | model `深淵のアーカイブ` (33.2K subs): **3.4M** 規格外日本人3選, **1.2M** 永久凍土3選, **1.0M** 異様な存在3選, **942K**, **853K** 地図の嘘, **777K** 地球掘削3選, **728K** 日本人の謎3選, **712K** 大和 |
@@ -180,15 +180,17 @@ pushes, setup, find folders and lengths still hold.
 | British royal family (`japan-remix-video-factory`) | 2 | Hoàng gia Anh | Elizabeth II and her generation (Philip, Margaret, her parents) | remix `CLAUDE.md`, k10 | runs | 101K Philip and Elizabeth, 4,871 Margaret (on account 12), 993, 871, 673, 632 |
 | | 12 | Hoàng gia Anh 2 | Diana and her two sons, through to William, Catherine and their children | remix `CLAUDE.md`, k10 (basic rules of 4/12) | **new** (health stopped): a trial script first | own: Diana 169, 399 (not love or family stories); market: shorts of 510K–1.4M |
 
-- **One story on one channel only.** Inside a topic the stories are split cleanly so no two channels ever overlap:
-  pre-Reiwa emperors/royals to 1, palace contrasts & `スカッと` defences to 7, Reiwa `神対応` & warm bonds to 13 (14 paused);
+- **One story on one channel only.** All 12 channels of this repo now hold distinct, non-overlapping formats:
+  pre-Reiwa emperors/royals to 1, palace contrasts & `スカッと` defences to 7, Reiwa `神対応` & warm bonds to 13;
   entertainment stars' bereaved families & living stars overcoming life crises to 3, one backstage/`神対応` moment of a
-  comedian or star toward another person to 4, baseball & national athletes to 10 (11 paused); warlord confrontation/wit
-  drama (`sengoku`) to 5, relatable Shōwa childhood/school/family/workplace memories (`1955–1989`, `今ならありえない昭和の〇〇4選`)
-  in warm 1970s anime AI illustrations (`dagashi`) to 6, science/engineering/earth/archaeological mysteries in dark cinematic
-  `9:16` AI (`shinen`, both `…3選` and single deep mysteries) to 8, hidden & forgotten real Japan `…3選` in archival B&W photos
-  (`showa`: vanished villages, forbidden places, hidden peoples, harsh village customs, textbook-erased history) to 9; Elizabeth's generation to 2,
-  Diana and the Wales family to 12. Before writing, read the tables of **every channel of the topic** in `DA-LAM.md`.
+  comedian or star toward another person to 4, baseball & national athletes to 10; ordinary Japanese citizens' quiet
+  everyday kindness through foreign visitors' eyes (`omotenashi`) to 11; warlord confrontation/wit drama (`sengoku`) to 5,
+  relatable Shōwa childhood/school/family/workplace memories (`1955–1989`, `今ならありえない昭和の〇〇4選`, `dagashi`) to 6,
+  science/engineering/earth/archaeological mysteries in dark cinematic `9:16` AI (`shinen`, `…3選` & single deep mysteries) to 8,
+  hidden & forgotten real Japan `…3選` in archival B&W photos (`showa`: vanished villages, forbidden places, hidden peoples,
+  harsh village customs, textbook-erased history) to 9; true life-or-death rescue decisions & unsung heroes on a pure white
+  `1:1` page (`mochi`) to 14; Elizabeth's generation to 2, Diana and the Wales family to 12. Before writing, read the tables
+  of **every channel of the topic** in `DA-LAM.md`.
 - **Stopped on 4/12/2026**: Edo life, Japan's mysteries with AI pictures, crimes, psychology, the goods rankings and
   the Shōwa and bubble lists, and in `japan-remix-video-factory` sports news and society news (`tin-tuc/`) and health
   (`health-sign5/`). Their rules were taken out of the notes the same day (owner: "các kênh cũ k hiệu quả thì xoá đi";
@@ -1110,13 +1112,58 @@ and iconic national athletes (~20%: figure skating, Olympics, Sumo)** — one of
 - Its issues: `python tools/video_issue.py 10 …` (title `[10. Người nổi tiếng C] …`); its table "Kênh 10 — Người nổi tiếng C"
   in `DA-LAM.md`.
 
-### Người nổi tiếng D — CHANNEL 11 *(PAUSED 4/12/2026 — open slot awaiting reassignment)*
-**Paused on 4/12/2026 (owner: "đc, thế bây giờ làm kênh 4")**: `…な芸能人3人` was dropped after live YouTube Shorts checks
-showed clean non-gossip celebrity lists cap at `1.6K–5.2K` views (matching our earlier `245–247` views), while 500K–1.8M
-lists rely on defamation-prone gossip, and cramming 3 stars into 63 s wastes stories that belong on channels 3 or 10. The
-Japanese Stars topic is consolidated into **3 channels (3, 4, 10)**, and channel 11 is held open (alongside channel 14) to
-be assigned a new high-view topic/format after reviewing all remaining channels. Do not open new `[11. …]` issues until
-reassigned.
+### Người nổi tiếng D: everyday Japanese kindness through foreign eyes (`omotenashi`) — CHANNEL 11
+**Rebuilt 5/12/2026 (owner: "1 và 2" → "ok chốt")**: channel 11 adopts the active, fast-moving formula of
+**`知られざる日本の輝き`** (`UC3epIVVRArb_m-65JYHXJag` — 109K subscribers, hitting **`100K` in 1 day on 3/12/2026**, `170K`,
+`92K`, `91K` in the past week, peak `1.24M`), telling **one real, quiet everyday scene of ordinary Japanese people** that
+deeply moved a foreign visitor or resident.
+
+- **Must — topic & zero-overlap boundary**:
+  1. **Ordinary Japanese citizens only** — bus drivers, train/airport staff, shopkeepers, police officers at neighborhood
+     `交番`, schoolchildren, fellow commuters — witnessed by a foreign visitor or foreign parent living in Japan. **Never**
+     imperial family members (channels 1, 7, 13) and **never** celebrities or pro athletes (channels 3, 4, 10).
+  2. **2–4 week YouTube radar**: scan recent breakout Shorts on `知られざる日本の輝き` (`UC3epIVVRArb_m-65JYHXJag`),
+     `海外バズり紹介` and active `海外の反応 日本 感動` Shorts channels; rewrite 100% in our own storytelling words (never copy
+     rival scripts and never rip watermarked/copyrighted TikTok videos).
+
+- **Must — the script (`63–64 s` at `1.25`, warm `です・ます` narration)**:
+  1. **Hook (≤ 56 characters)**: open immediately with **the foreigner's astonished spoken exclamation inside `「…」`** +
+     the ordinary Japanese setting (`「これが本当の先進国なんだよ」。日本の路線バスでイタリア人男性が目撃した光景に、世界が感動し
+     ました。`).
+  2. **Single-scene 3-beat body (never generic praise)**:
+     - **Beat 1**: the concrete helpful act (e.g., the bus driver stepping out to lay a wheelchair ramp for 3 minutes).
+     - **Beat 2 *(the emotional core)***: the quiet, unforced reaction of **everyone around them** (not one passenger sighing
+       or glancing impatiently at their watch).
+     - **Beat 3**: **1–2 reflective lines in `「…」`** from the visitor comparing it to home → warm closing image.
+  3. **Pacing**: `"pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}`, measured with `tools/readings.py` at
+     **`63–64 s`** (rendered `61–65 s`).
+
+- **Must — editing & candid street AI visuals (`"style": "omotenashi"` in `news/render.py`)**:
+  1. **100% full-bleed natural-daylight frame (`"style": "omotenashi"`)**:
+     - Hook (`0–4 s`): automatically highlights the `「…」` exclamation and `"keywords"` in **vivid red** over bold white
+       Gothic text with heavy black stroke.
+     - Body captions: centered `74px` bold white Gothic with heavy black stroke and `"keywords"` in **yellow**.
+  2. **16–18 vertical `9:16` photorealistic candid Japan street AI photographs — generated directly after script approval
+     (skip futile web searches and never rip foreign TikTok clips)**: generate a coherent set of **16–18 vertical `9:16`
+     natural-daylight 35mm documentary-style Japanese street stills** matching every spoken sentence (`3.5–4 s` per image,
+     slow `push-in` / `pan`, consistent faces & uniforms across the story). Always include `※ 一部の画像はAIで生成したイメージです`
+     in the caption (common rule 14).
+  3. **Voice, music, fx**: voice `青山龍星` (`"voice": 2.4`); warm gentle piano (`0.7`); `"fx": {"motion": true, "text": true,
+     "enhance": true}`.
+
+- **Approved model script (5/12/2026 — An Italian visitor moved to silence by 3 ordinary minutes on a Japanese city bus; 13
+  lines, 647 kana, 63.3 s at 1.25)**:
+  「これが本当の先進国なんだよ」。日本の路線バスでイタリア人男性が目撃した光景に、世界が感動しました。日本の街中にあるごく普通
+  のバス停に、一台の路線バスが止まったときのことです。車椅子の乗客が乗り込もうとすると、運転手は迷わず席を立ち、外へ駆け寄り
+  ました。運転手は慣れた手つきでスロープを歩道に渡し、付き添いの人と一緒にゆっくり車内へ案内します。座席のベルトをしっかり固
+  定し終えるまで、バスが止まったままおよそ3分の時間が流れました。しかし撮影していた男性が本当に息をのんだのは、運転手の丁寧さ
+  以上に、周りの乗客たちの姿でした。バスが止まっている間、車内の誰一人として不満そうにため息をつく人がいません。イライラして
+  腕時計やスマホを気にする素振りさえ見せず、全員が当たり前のように静かに待っていたのです。特別な予約が必要な福祉車両ではなく、
+  誰もが毎日乗る普通のバスでの出来事でした。イタリアから訪れた男性は、胸を打たれた様子で動画にこう言葉を添えました。「社会の
+  成熟や本当の豊かさは、こうした何気ない数分間にこそ現れる」。「自分の母国で、これほど自然で穏やかな光景を見たことがあっただ
+  ろうか」。名もなき運転手と乗客たちの静かな思いやりが、海を越えて多くの人の胸を打ちました。
+- Its issues: `python tools/video_issue.py 11 …` (title `[11. Người nổi tiếng D] …`); its table "Kênh 11 — Người nổi tiếng D"
+  in `DA-LAM.md`.
 
 ### Hoàng gia 3: Reiwa imperial household — `神対応` & warm family moments (`令和の皇室`) — CHANNEL 13
 **Approved 4/12/2026 (owner: "ổn, chốt 3 kênh này cho chủ đề này")**: replaces the narrow "those who left the family"
@@ -1171,10 +1218,56 @@ draft. Channel 13 covers **the biggest Imperial Shorts subgenre on Japanese YouT
   急車両は迷うことなく一気に駆け抜けていきました。通り過ぎる助手席から隊員が深く頭を下げたとき、止まった御料車の窓の奥では、
   両陛下がその背中を静かに見送られていました。
 
-### Channel 14 — PAUSED ON 4/12/2026 (awaiting new topic assignment)
-The Japanese imperial family topic was consolidated from 4 channels down to **3 channels (1, 7, 13)** on 4/12/2026
-(`皇室の…3選` dropped after YouTube research showed a 3K–64K view ceiling). Do not build new imperial list videos on
-channel 14; this slot is held open for reassignment after reviewing the Stars and History channel groups.
+### Hoàng gia 4: true life-or-death decisions & unsung heroes (`mochi`) — CHANNEL 14
+**Rebuilt 5/12/2026 (owner: "1 và 2" → "ok chốt")**: channel 14 adopts the gripping real-incident + pure-white `1:1`
+illustration formula of **`もちもちラボ`** (`UC8rKqrCRIn71ZuzvvZFd1og` — 12.2K subscribers with zero flops: **`190K`** Mayor
+Wamura's 15.5 m Fudai floodgate, **`93K`** turning back 400 m below Everest's summit to save a stranger, **`46K`** Police
+Chief Ōkawa Tsukekichi protecting 300 lives in the Great Kantō Earthquake).
+
+- **Must — topic & zero-overlap boundary**:
+  1. **One real person in Japan or the world who faced a life-or-death crisis or stood firm against fierce public criticism
+     to save human lives** — mountain/sea/air/mine rescues, disaster mayors/engineers/police chiefs/doctors/captains
+     (`300–500+` documented stories worldwide). Never royals, entertainment stars, Sengoku warlords (channel 5) or pure
+     material/geological trivia without a human decision (channel 8).
+  2. **Source radar & fact check**: scan `もちもちラボ` (`UC8rKqrCRIn71ZuzvvZFd1og`) and documented rescue/disaster archives
+     in Japanese & international press; verify exact names, dates, heights/distances and survival counts in at least two
+     sources, rewriting completely in our own words.
+
+- **Must — the script (`63–64 s` at `1.25`, taut `です・ます` storytelling)**:
+  1. **Permanent `masthead` (2 short rows at top) + Hook (≤ 56 characters)**: set a punchy 2-row `"masthead"` (`「高すぎる」
+     と笑われた壁が\nあの日、村を救った`), and open Line 1 directly on the harsh criticism or agonizing sacrifice the person
+     faced (`「税金の無駄だ」と激しく批判されながら、高さ15メートルの壁を造り抜いた村長がいました。`).
+  2. **4-beat dramatic arc**: (1) the past tragedy or lethal danger → (2) public opposition or the lifelong dream on the line
+     → (3) **one resolute real quote in `「…」`** locking in the choice → (4) the day disaster strikes & the exact number of
+     lives saved, ending on a concrete image that endures today (villagers laying flowers at the mayor's grave).
+  3. **Pacing**: `"pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}`, measured with `tools/readings.py` at
+     **`63–64 s`** (rendered `61–65 s`).
+
+- **Must — editing & white-page `1:1` silhouette-comic visuals (`"style": "mochi"` in `news/render.py`)**:
+  1. **Pure white page (`"style": "mochi"`, `#ffffff`) — visually distinct from all 13 other channels**:
+     - Top: fixed 2-row bold `#111111` black Gothic `"masthead"` directly on the white page.
+     - Center: **`920×920` rounded-corner (`32px`) `1:1` square window** with smooth `push-in` / `pan` motion.
+     - Bottom (`y ≈ 1545`): crisp 2-row bold `#111111` black Gothic captions with `"keywords"` and numbers in **vivid red**.
+  2. **15–18 square `1:1` clean graphic-novel / silhouette-character AI illustrations — generated directly after script
+     approval (skip futile web searches)**: generate a coherent set of **15–18 square `1:1` crisp black-ink-outlined color
+     illustrations with expressive dark silhouette figures against detailed dramatic environments** (the towering black
+     tsunami wave halted by the 15.5 m concrete gate, a headlamp beam cutting across Everest's dark snow ridge at 8,450 m;
+     `3.5–4 s` per illustration). Always include `※ イラストはAIで生成したイメージです` in the caption (common rule 14).
+  3. **Voice, music, fx**: voice `青山龍星` (`"voice": 2.4`); somber piano (`music:Chopin Nocturne piano` or `Satie
+     Gnossienne piano` at `0.7`); `"fx": {"motion": true, "text": true, "enhance": true}`.
+
+- **Approved model script (5/12/2026 — Fudai Village Mayor Wamura Kōtoku's ridiculed 15.5 m floodgate saving all 3,000
+  villagers on 11/3/2011; 10 lines, 641 kana, 63.3 s at 1.25; sources: 岩手県普代村公式記録『普代水門・太田名部防潮堤』)**:
+  「税金の無駄だ」と激しく批判されながら、高さ15メートルの壁を造り抜いた村長がいました。岩手県の海辺にある小さな普代村は、明
+  治と昭和の二度の大津波で、439人もの命を失った村です。若き日に泥の中の遺体を見つめた和村幸得は、村長になると巨大な防潮堤と水
+  門の建設を訴えました。しかし計画された高さは15.5メートル、費用は35億円を超えます。県の計画でも10メートルまでとされ、周囲か
+  らは「高すぎる」「お金の無駄遣いだ」と強い反対の声が上がりました。それでも10期40年も村長を務めた和村は、「明治に15メートル
+  の波が来たなら、また必ず来る」と一歩も譲りません。「人が反対しても、命を守る仕事は最後までやり抜け」と言い残し、村長は2007
+  年にこの世を去りました。それから4年後の2011年3月11日、20メートルに迫る黒い大津波が三陸の海から押し寄せました。周りの町が次々
+  と波に飲まれるなか、巨大な水門が濁流を食い止め、壁の内側にいた村民3000人のうち亡くなった人は一人もいませんでした。小学校も
+  家々もそのまま残った村で、救われた人々は亡き村長の墓前に花を供え、いまも深く頭を下げ続けています。
+- Its issues: `python tools/video_issue.py 14 …` (title `[14. Hoàng gia 4] …`); its table "Kênh 14 — Hoàng gia 4" in
+  `DA-LAM.md`.
 
 ### The stopped kinds (4/12/2026)
 Their rules were taken out of this file on 4/12/2026 (owner: "các kênh cũ k hiệu quả thì xoá đi"): everyday life in

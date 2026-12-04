@@ -53,6 +53,8 @@ class Style:
     drama: bool = False            # "sengoku": full-bleed plain picture, centered gothic hook (red keywords) & yellow-keyword captions
     shinen: bool = False           # "shinen": full-bleed archive frame (3選 & single-mystery hook + ① card on bright picture)
     dagashi: bool = False          # "dagashi": warm 1970s Showa anime illustration frame (yellow/white hook + ordinal highlights)
+    omotenashi: bool = False       # "omotenashi": full-bleed Japan street-photo frame (red 「…」 quote hook + yellow-keyword captions)
+    mochi: bool = False            # "mochi": pure white page, bold black masthead, 920x920 rounded 1:1 square & dark captions
 
 
 STYLES = {
@@ -180,6 +182,16 @@ STYLES["shinen"] = replace(STYLES["showa"], shinen=True)
 # "dagashi" (owner, 4/12/2026, from 昭和ルーティン): full-bleed warm 1970s Ghibli/Showa illustration, bright warm grade,
 # stacked yellow + white hook, and centered 74px white gothic captions with 1つ目は..4つ目は & keywords in warm yellow.
 STYLES["dagashi"] = replace(STYLES["showa"], dagashi=True)
+# "omotenashi" (owner, 5/12/2026, from 知られざる日本の輝き): full-bleed candid Japan street AI photo, bright daylight grade,
+# centered bold gothic hook highlighting spoken 「…」 exclamations & keywords in vivid red, yellow-keyword captions.
+STYLES["omotenashi"] = replace(STYLES["showa"], omotenashi=True)
+# "mochi" (owner, 5/12/2026, from もちもちラボ 190K views): pure white page (#ffffff), bold black 2-row masthead above,
+# 920x920 rounded-corner 1:1 illustration in the middle, and crisp bold black captions (red keywords) underneath.
+STYLES["mochi"] = Style(family="Sans", background="#ffffff", text="#111111", muted="#555555", accent="#d11f1f",
+                        tag="#d11f1f", tag_text="#ffffff", photo_bed="#ffffff", photo_tag="#ffffff",
+                        photo_tag_text="#111111", value="#d11f1f", card="#f5f5f5", card_ink="#111111",
+                        card_muted="#555555", rule="#e0e0e0", caption_box="", caption_text="#111111", grain=False,
+                        layout="band", square=True, mochi=True)
 style = STYLES["news"]
 KEYWORDS = ()   # "nazo": the words printed in colour in the captions and the hook (the story's "keywords")
 
@@ -1219,7 +1231,7 @@ def showa_vignette():
 
 
 def nazo_grade(picture):
-    if style.dagashi:   # "dagashi": keep the warm 1970s anime sunlight bright, with only a light corner soften
+    if style.dagashi or style.omotenashi:   # keep warm sunlight / natural street daylight bright, light corner soften
         graded = ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.04).convert("RGBA")
         soft_vig = faded(showa_vignette(), 0.4)
         graded.alpha_composite(soft_vig)
@@ -1530,8 +1542,23 @@ def band_layout(beat, release, has_photo, demo):
 
 def square_title(d, title):
     """The title of the "square" frame: up to 3 rows, white with a dark outline and a soft shadow, in the middle of
-    the band above the square, a short gold rule under it."""
+    the band above the square, a short gold rule under it. On "mochi": bold black Sans directly on the white page."""
     if not title:
+        return
+    if style.mochi:
+        explicit = [r.strip() for r in title.splitlines() if r.strip()]
+        if len(explicit) >= 2:
+            face100 = face_of("Sans", 100, True)
+            size = min(74, int(940 * 100 / max(face100.getlength(r) for r in explicit)))
+            rows = explicit
+        else:
+            rows, size = showa_rows(title.replace("\n", ""), width=940, largest=74)
+        spacing = 18
+        block = len(rows) * size + (len(rows) - 1) * spacing
+        y = 175 + (270 - block) // 2
+        for index, row in enumerate(rows):
+            d.text((W // 2, y + index * (size + spacing)), row, font=face_of("Sans", size, True),
+                   fill="#111111", anchor="mt", stroke_width=2, stroke_fill="#111111")
         return
     top, foot = SQUARE_TITLE
     words, size = fit(title.replace("\n", ""), 960, 76, 3, smallest=50)
@@ -2143,13 +2170,24 @@ class Scene:
             elif style.layout == "jidai":   # the picture under the title bar, its foot darkened for the headline
                 frame.paste(picture, (0, self.top))
                 frame.paste(jidai_shade(), (0, self.top + self.height - JIDAI_SHADE), jidai_shade())
-            elif style.layout == "band" and style.square and not HOST:   # the 1:1 square over its blurred copy
-                frame = band_backdrop(picture)
-                shown = picture.resize((SQUARE_SIDE, SQUARE_SIDE), Image.Resampling.LANCZOS)
-                frame.paste(square_shadow(), (SQUARE_X - 40, self.top - 30), square_shadow())
-                frame.paste(shown, (SQUARE_X, self.top))
-                ImageDraw.Draw(frame).rectangle((SQUARE_X - 3, self.top - 3, SQUARE_X + SQUARE_SIDE + 2,
-                                                 self.top + SQUARE_SIDE + 2), outline="#f4ead2", width=3)
+            elif style.layout == "band" and style.square and not HOST:   # the 1:1 square over its blurred copy (or white page on mochi)
+                if style.mochi:
+                    frame = Image.new("RGB", (W, H), "#ffffff")
+                    side = 920
+                    mx = (W - side) // 2
+                    shown = picture.resize((side, side), Image.Resampling.LANCZOS)
+                    mask = Image.new("L", (side, side), 0)
+                    ImageDraw.Draw(mask).rounded_rectangle((0, 0, side - 1, side - 1), radius=32, fill=255)
+                    frame.paste(shown, (mx, self.top), mask)
+                    ImageDraw.Draw(frame).rounded_rectangle((mx, self.top, mx + side - 1, self.top + side - 1),
+                                                            radius=32, outline="#e4e4e7", width=2)
+                else:
+                    frame = band_backdrop(picture)
+                    shown = picture.resize((SQUARE_SIDE, SQUARE_SIDE), Image.Resampling.LANCZOS)
+                    frame.paste(square_shadow(), (SQUARE_X - 40, self.top - 30), square_shadow())
+                    frame.paste(shown, (SQUARE_X, self.top))
+                    ImageDraw.Draw(frame).rectangle((SQUARE_X - 3, self.top - 3, SQUARE_X + SQUARE_SIDE + 2,
+                                                     self.top + SQUARE_SIDE + 2), outline="#f4ead2", width=3)
             elif style.layout == "band":   # the picture over its own blurred copy, between two thin gold lines
                 frame = band_backdrop(picture)
                 frame.paste(picture, (0, self.top))
@@ -2543,9 +2581,26 @@ def draw_plain_caption(image, caption, age=1.0):
     image.paste(layer, (0, caption_centre() - height // 2), layer)
 
 
+def draw_mochi_text(image, text_str, size=56, age=1.0):
+    """"mochi": crisp bold black gothic rows on the white page under the 1:1 square, with keywords in vivid red."""
+    rows = text_str.splitlines()
+    step = size + 20
+    height = step * len(rows) + 16
+    layer = Image.new("RGBA", (W, height + 20), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    face = face_of("Sans", size, True)
+    for index, row in enumerate(rows):
+        draw_marked_row(draw, 8 + step * index, row, face, "#111111", "#d11f1f", 1, "#111111")
+    amount = ease(age / 0.18) if age < 0.18 else 1.0
+    layer = faded(layer, amount) if amount < 1 else layer
+    image.paste(layer, (0, 1545 - height // 2), layer)
+
+
 def draw_captions(image, caption, age=1.0, span=None, marks=()):
     """`span`: how long the caption is spoken; with "fx": text it then darkens as it is read (`marks`: when the
     voice reaches which part of it, see voice.Caption)."""
+    if style.mochi:
+        return draw_mochi_text(image, caption, size=58, age=age)
     if style.layout == "goods":
         return draw_goods_caption(image, caption, age)
     if style.layout in ("kami", "nazo"):
@@ -2620,6 +2675,9 @@ def draw_quote(image, line, age, hook=False):
     amount = ease(age / QUOTE_IN) if age < QUOTE_IN else 1.0
     if amount <= 0:
         return
+    if style.mochi:
+        words, size = fit(line, 940, 62, 3, smallest=44)
+        return draw_mochi_text(image, words, size=size, age=age)
     if style.layout == "kami":
         return draw_kami_quote(image, line, age, hook)
     if style.layout == "nazo":
@@ -2733,6 +2791,8 @@ def draw_nazo_quote(image, line, age, hook):
     the first frame). Any other quote line draws nothing: it is the line of a chapter card, whose own text says it."""
     if not hook:
         return
+    if style.omotenashi:
+        return draw_omotenashi_hook(image, line)
     if style.dagashi:
         return draw_dagashi_hook(image, line)
     if style.shinen:
@@ -2873,6 +2933,48 @@ def draw_dagashi_hook(image, line):
         draw.text((W // 2, y), row, font=face_of("Sans", sz, True), fill=colour, anchor="mt",
                   stroke_width=max(10, sz // 10), stroke_fill="#000000")
         y += h
+    soft = ImageChops.offset(layer.getchannel("A"), 0, 7).filter(ImageFilter.GaussianBlur(10))
+    shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    shadow.putalpha(soft.point(lambda level: round(level * 0.65)))
+    image.paste(shadow, (0, 0), shadow)
+    image.paste(layer, (0, 0), layer)
+
+
+def draw_omotenashi_hook(image, line):
+    """"omotenashi": highlights any spoken quote inside 「…」 (even when wrapped across rows) and keywords in vivid red."""
+    words, size = fit(line, 1000, 104, 5, smallest=60)
+    rows = words.splitlines()
+    in_quote = False
+    row_pieces = []
+    for row in rows:
+        pieces = []
+        for m in re.finditer(r"「[^」]*」|「[^」]*|[^「]*」", row):
+            seg = m.group(0)
+            if seg.startswith("「") and seg.endswith("」"):
+                pieces.append(seg)
+            elif seg.startswith("「"):
+                pieces.append(seg)
+                in_quote = True
+            elif seg.endswith("」") and in_quote:
+                pieces.append(seg)
+                in_quote = False
+        if not pieces and in_quote:
+            pieces.append(row)
+        row_pieces.extend(pieces)
+    global KEYWORDS
+    saved = KEYWORDS
+    # Also match keywords split across rows if any full keyword is present on a row
+    KEYWORDS = tuple(sorted({*KEYWORDS, *row_pieces}, key=len, reverse=True))
+    try:
+        step = size + 24
+        y = round(H * 0.46 - step * len(rows) / 2)
+        face = face_of("Sans", size, True)
+        layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        draw = ImageDraw.Draw(layer)
+        for index, row in enumerate(rows):
+            draw_marked_row(draw, y + index * step, row, face, "#ffffff", SHOWA_RED, 10, "#000000")
+    finally:
+        KEYWORDS = saved
     soft = ImageChops.offset(layer.getchannel("A"), 0, 7).filter(ImageFilter.GaussianBlur(10))
     shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     shadow.putalpha(soft.point(lambda level: round(level * 0.65)))
