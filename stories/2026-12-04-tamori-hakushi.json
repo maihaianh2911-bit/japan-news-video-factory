@@ -1,0 +1,128 @@
+{
+ "title": "白紙の弔辞　タモリと赤塚不二夫",
+ "date": "2026-12-04",
+ "style": "full",
+ "kicker": "人物伝",
+ "pace": {
+  "speed": 1.3,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "voice": 2.4,
+ "stage": "find",
+ "issue": 168,
+ "searches": [
+  "wiki:タモリ",
+  "wiki:赤塚不二夫",
+  "web:タモリ 弔辞 赤塚不二夫 告別式 2008 => a Japanese man in sunglasses and a black suit reading a eulogy at a funeral",
+  "web:タモリ 弔辞 白紙 => a man in sunglasses holding a sheet of paper in front of a funeral altar",
+  "web:赤塚不二夫 告別式 宝仙寺 祭壇 遺影 => a Buddhist funeral altar with a portrait photograph and white flowers",
+  "web:赤塚不二夫 笑顔 => a smiling Japanese man with glasses, portrait photograph",
+  "web:タモリ 若い頃 1970年代 アイパッチ => a young Japanese man wearing an eye patch in the 1970s",
+  "web:赤塚不二夫 若い頃 仕事場 漫画 => a Japanese cartoonist drawing manga at his desk",
+  "web:タモリ 赤塚不二夫 ツーショット => two Japanese men laughing together",
+  "web:赤塚不二夫 タモリ 昭和 写真 => two Japanese men in the 1970s, old photograph",
+  "web:タモリ 密室芸 四カ国語麻雀 若い頃 => a young Japanese comedian performing on television in the 1970s",
+  "web:新宿 ゴールデン街 昭和 夜 => a narrow alley of small bars in Shinjuku at night",
+  "web:メルセデス・ベンツ 1970年代 セダン => a 1970s Mercedes-Benz sedan",
+  "web:赤塚不二夫 天才バカボン 原画 => a Japanese manga page by Fujio Akatsuka",
+  "web:タモリ 2008 赤塚不二夫 葬儀 => a man in sunglasses at a funeral in 2008",
+  "web:赤塚不二夫 1970年代 写真 => a Japanese cartoonist with glasses in the 1970s",
+  "web:タモリ 弔辞 頭を下げる => a man in sunglasses bowing at a funeral",
+  "music:Gymnopédie Satie piano",
+  "web:赤塚不二夫 漫画家 笑う 写真 => a Japanese cartoonist laughing",
+  "web:タモリ 若い頃 福岡 => a young Japanese man with glasses in the 1970s"
+ ],
+ "scenes": [
+  {
+   "label": "白紙",
+   "era": "2008年8月",
+   "headline": "白紙の弔辞",
+   "lines": [
+    {
+     "text": "赤塚不二夫の葬儀で、タモリが弔辞を読みながら見つめていた紙は、白紙でした。",
+     "say": "あかつかふじおの葬儀で、タモリが弔辞を読みながら見つめていた紙は、白紙でした。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "笑わせてみろ",
+   "era": "2008年8月",
+   "headline": "弔辞で\n笑わせてみろ",
+   "cut": "fade",
+   "lines": [
+    "タモリは8分近く、遺影に語りかけます。「あなたは今、この会場のどこか片隅で、ちょっと高いところから、ニコニコと眺めていることでしょう」。",
+    {
+     "text": "「そして私に、『お前もお笑いやってるなら、弔辞で笑わせてみろ』と言っているに違いありません」。",
+     "say": "「そしてわたしに、『お前もお笑いやってるなら、弔辞で笑わせてみろ』と言っているに違いありません」。"
+    }
+   ]
+  },
+  {
+   "label": "出会い",
+   "era": "1975年",
+   "headline": "福岡に\n帰したくない",
+   "cut": "dip",
+   "lines": [
+    "二人が出会ったのは1975年。福岡から出てきたばかりの無名の男の、でたらめな外国語の芸に、赤塚はほれ込みます。",
+    {
+     "text": "福岡に帰したくなかった赤塚は、タモリを自分のマンションに住まわせました。",
+     "say": "福岡に帰したくなかったあかつかは、タモリを自分のマンションに住まわせました。"
+    }
+   ]
+  },
+  {
+   "label": "仕事場",
+   "era": "1975年",
+   "headline": "仕事場で\n寝ていた",
+   "cut": "fade",
+   "lines": [
+    "タモリは毎月3万円ほどの小遣いをもらい、赤塚のベンツまで乗り回しました。",
+    "半年ほどたったころ、タモリは気づきます。赤塚は自分の部屋を明け渡して、仕事場で寝ていたのです。"
+   ]
+  },
+  {
+   "label": "居候",
+   "era": "1976年",
+   "headline": "夫婦で居候",
+   "cut": "fade",
+   "lines": [
+    {
+     "text": "出ていこうかと迷ったタモリは、赤塚の気持ちを無にしないよう、福岡から妻を呼び寄せ、夫婦で居候を続けました。",
+     "say": "出ていこうかと迷ったタモリは、あかつかの気持ちを無にしないよう、福岡から妻を呼び寄せ、夫婦でいそうろうを続けました。"
+    }
+   ]
+  },
+  {
+   "label": "お礼",
+   "era": "2008年8月",
+   "headline": "一度も\nお礼を言えず",
+   "cut": "dip",
+   "lines": [
+    "それから33年。弔辞の終わりに、タモリは打ち明けます。生前、あなたに一度もお礼を言ったことがない、と。",
+    "肉親以上の関係のあなたに、お礼を言うときの他人行儀な雰囲気が、たまらなかったのだと。"
+   ]
+  },
+  {
+   "label": "作品",
+   "era": "2008年8月",
+   "headline": "あなたの\n作品の一つ",
+   "cut": "fade",
+   "lines": [
+    "そして、初めてのお礼を口にします。",
+    {
+     "text": "「赤塚先生、本当にお世話になりました。ありがとうございました。私も、あなたの数多くの作品の一つです」。",
+     "say": "「あかつか先生、本当にお世話になりました。ありがとうございました。わたしも、あなたの数多くの作品のひとつです」。"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "title": "人気絶頂でアイドルをやめた3人のその後",
+ "date": "2026-12-04",
+ "style": "showa",
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "text": true,
+  "enhance": true
+ },
+ "voice": 2.4,
+ "stage": "find",
+ "issue": 170,
+ "keywords": [
+  "SMAP",
+  "キャンディーズ",
+  "オートレーサー",
+  "日本一",
+  "約束",
+  "普通の女の子",
+  "水谷豊",
+  "46年ぶり",
+  "趣里",
+  "若嶋津",
+  "おかみさん",
+  "32年",
+  "穏やか",
+  "硝子坂"
+ ],
+ "searches": [
+  "wiki:森且行",
+  "wiki:伊藤蘭",
+  "wiki:高田みづえ",
+  "wiki:若嶋津六夫",
+  "wiki:キャンディーズ",
+  "web:SMAP 6人 森且行 デビュー => six young Japanese male idols posing together in the early 1990s",
+  "web:森且行 SMAP時代 => a young Japanese male idol in the 1990s",
+  "web:森且行 日本選手権 優勝 2020 => a Japanese motorcycle racer crying and holding a trophy",
+  "web:森且行 オートレース => a motorcycle speedway race on an oval track in Japan",
+  "web:キャンディーズ 1977 => three Japanese female singers in matching dresses on stage in the 1970s",
+  "web:キャンディーズ 解散宣言 日比谷 1977 => three young Japanese women crying on stage in 1977",
+  "web:伊藤蘭 水谷豊 => a Japanese actor and his wife",
+  "web:伊藤蘭 紅白 2023 => a Japanese woman in her sixties singing on the Kohaku stage",
+  "web:趣里 ブギウギ => a Japanese actress singing in a 1940s stage costume",
+  "web:伊藤蘭 趣里 共演 2026 => a mother and daughter singing together on a concert stage",
+  "web:高田みづえ 若い頃 硝子坂 => a young Japanese female singer in the 1970s",
+  "web:高田みづえ 若嶋津 結婚式 1985 => a sumo wrestler and his bride at a Japanese wedding",
+  "web:若嶋津 大関 => a sumo wrestler in the ring",
+  "web:高田みづえ おかみさん 相撲部屋 => a Japanese woman in kimono at a sumo stable with wrestlers",
+  "web:若嶋津 告別式 みづえ 2026 => a Japanese widow in black at a funeral",
+  "web:高田みづえ うたコン 2026 硝子坂 => a Japanese woman singing on a TV music show",
+  "music:Debussy Clair de lune piano",
+  "web:SMAP 1996 森且行 最後 => six members of a Japanese boy band on a TV show in 1996"
+ ],
+ "scenes": [
+  {
+   "label": "3人",
+   "headline": "アイドルを\nやめた3人",
+   "lines": [
+    {
+     "text": "SMAP、キャンディーズ。人気の絶頂でアイドルをやめた3人の、その後の人生。",
+     "say": "スマップ、キャンディーズ。人気の絶頂でアイドルをやめた3人の、その後の人生。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "1人目",
+   "headline": "森且行",
+   "value": "1人目",
+   "cut": "hard",
+   "lines": [
+    {
+     "text": "1人目。",
+     "say": "ひとりめ。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "1人目",
+   "era": "1996年 ― 2020年",
+   "headline": "日本一の\n約束",
+   "cut": "hard",
+   "lines": [
+    {
+     "text": "1996年、22歳でSMAPを抜けた森且行は、オートレーサーになりました。",
+     "say": "1996年、22歳でスマップを抜けた、もりかつゆきは、オートレーサーになりました。"
+    },
+    "5人の仲間に誓ったのは、日本一になることでした。",
+    "2020年、46歳で日本選手権を制した彼は、涙声で言いました。「やっと、約束が守れて良かった」。"
+   ]
+  },
+  {
+   "label": "2人目",
+   "headline": "伊藤蘭",
+   "value": "2人目",
+   "cut": "hard",
+   "lines": [
+    {
+     "text": "2人目。",
+     "say": "ふたりめ。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "2人目",
+   "era": "1977年",
+   "headline": "普通の女の子に\n戻りたい",
+   "cut": "hard",
+   "lines": [
+    {
+     "text": "1977年、キャンディーズの伊藤蘭は叫びました。「普通の女の子に戻りたい！」",
+     "say": "1977年、キャンディーズのいとうらんは叫びました。「普通の女の子に戻りたい！」"
+    },
+    {
+     "text": "のちに彼女は、水谷豊と結婚します。",
+     "say": "のちに彼女は、みずたにゆたかと結婚します。"
+    }
+   ]
+  },
+  {
+   "label": "2人目",
+   "era": "2023年 ― 2026年",
+   "headline": "46年ぶりの\n紅白",
+   "cut": "fade",
+   "lines": [
+    {
+     "text": "2023年の大みそか、46年ぶりの紅白。朝ドラの主役だった娘の趣里から、メールが届きます。「えっ！頑張って！」",
+     "say": "2023年の大みそか、46年ぶりの紅白。朝ドラの主役だった娘のしゅりから、メールが届きます。「えっ！頑張って！」"
+    },
+    "そして今年5月、母のステージに娘が立ち、二人で歌いました。"
+   ]
+  },
+  {
+   "label": "3人目",
+   "headline": "高田みづえ",
+   "value": "3人目",
+   "cut": "hard",
+   "lines": [
+    {
+     "text": "3人目。",
+     "say": "さんにんめ。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "3人目",
+   "era": "1985年",
+   "headline": "大関の妻に",
+   "cut": "hard",
+   "lines": [
+    {
+     "text": "1985年、高田みづえは、大関・若嶋津と結婚し、芸能界を去りました。",
+     "say": "1985年、たかだみづえは、大関・わかしまづと結婚し、芸能界を去りました。"
+    },
+    "相撲部屋のおかみさんとして32年、力士たちを支えます。"
+   ]
+  },
+  {
+   "label": "3人目",
+   "era": "2026年",
+   "headline": "一夜だけの\n硝子坂",
+   "cut": "fade",
+   "lines": [
+    "今年3月、夫を亡くした彼女は、涙ながらに語りました。「最後は本当に穏やかで」。",
+    {
+     "text": "5か月後、彼女は一夜だけ、テレビで歌います。デビュー曲の、『硝子坂』でした。",
+     "say": "5か月後、彼女は一夜だけ、テレビで歌います。デビュー曲の、『がらすざか』でした。"
+    }
+   ]
+  }
+ ]
+}

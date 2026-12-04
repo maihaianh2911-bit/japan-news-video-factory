@@ -1,0 +1,137 @@
+{
+ "title": "声を失ってから12年　つんく♂のその後",
+ "date": "2026-12-04",
+ "style": "magazine",
+ "kicker": "あの人の今",
+ "source": "デイリースポーツ、オリコン、モデルプレス、ブックバン",
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "voice": 2.4,
+ "stage": "find",
+ "issue": 169,
+ "searches": [
+  "wiki:つんく♂",
+  "wiki:近畿大学",
+  "web:つんく♂ 2025 => a Japanese man smiling with a scarf around his neck",
+  "web:つんく シャ乱Q 歌う 若い頃 => a Japanese rock singer singing into a microphone on stage in the 1990s",
+  "web:つんく♂ 2014 会見 => a Japanese music producer in sunglasses in 2014",
+  "web:つんく♂ 近畿大学 入学式 2015 => a man standing on a stage at a university entrance ceremony",
+  "web:近畿大学 入学式 2015 つんく スクリーン => a huge screen with Japanese text above a stage at a ceremony",
+  "web:近畿大学 入学式 新入生 => thousands of students at a university entrance ceremony in a hall",
+  "web:つんく♂ 妻 加奈子 => a Japanese man and his wife",
+  "web:つんく♂ 家族 ハワイ => a family walking on a beach in Hawaii",
+  "web:ハワイ ホノルル ワイキキ => Waikiki beach in Honolulu",
+  "web:つんく♂ 弁当 インスタグラム => a Japanese lunch box with fried chicken",
+  "web:つんく♂ 弁当 最終日 2026 => a Japanese bento lunch box",
+  "web:唐揚げ 弁当 手作り => a homemade Japanese bento with fried chicken",
+  "web:つんく♂ スカーフ 首 => a man with a scarf around his neck",
+  "web:つんく♂ 2015 痩せた => a thin Japanese man with a scarf in 2015",
+  "web:つんく♂ 2026 => a Japanese man in his fifties smiling",
+  "music:file:stories/media/music/owner-flute-1-long.mp3",
+  "web:つんく♂ プロデューサー 近大 => a Japanese man at Kindai University",
+  "web:喉頭がん 病院 手術室 => a hospital operating room"
+ ],
+ "scenes": [
+  {
+   "label": "12年",
+   "era": "2014年 ― 2026年",
+   "headline": "声を失って\n12年",
+   "lines": [
+    {
+     "text": "喉頭がんで声を失ってから12年。つんく♂の、その後の暮らしです。",
+     "say": "こうとうがんで声を失ってから12年。つんくの、その後の暮らしです。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "再発",
+   "era": "2014年",
+   "headline": "がんが\nふたたび",
+   "cut": "dip",
+   "lines": [
+    {
+     "text": "2014年、45歳のつんく♂に、喉頭がんが見つかります。治療を続け、いったんは寛解と告げられました。",
+     "say": "2014年、45歳のつんくに、こうとうがんが見つかります。治療を続け、いったんは、かんかいと告げられました。"
+    },
+    "ところが2週間もしないうちに、がんがふたたび見つかりました。"
+   ]
+  },
+  {
+   "label": "声帯",
+   "era": "2014年10月",
+   "headline": "声帯を\n取る",
+   "cut": "fade",
+   "lines": [
+    "10月、手術で声帯を取り、歌う声も、話す声も失いました。",
+    "家には、6歳の双子と、まだ幼い末っ子がいました。"
+   ]
+  },
+  {
+   "label": "妻",
+   "era": "2014年 ― 2015年",
+   "headline": "妻の\nひと言",
+   "cut": "fade",
+   "lines": [
+    "手術のあとは食べ物がのどを通らず、10キロ以上やせました。",
+    "食事を面倒がる夫を、妻は叱ります。入学式のステージに立つのに、げっそりしていたら学生が心配する、と。"
+   ]
+  },
+  {
+   "label": "入学式",
+   "era": "2015年4月",
+   "headline": "声を捨て\n生きる道を",
+   "cut": "dip",
+   "lines": [
+    {
+     "text": "翌年4月、母校・近畿大学の入学式。7000人の新入生の前に立った彼の言葉が、スクリーンに映し出されます。",
+     "say": "翌年4月、母校・きんきだいがくの入学式。7000人の新入生の前に立った彼の言葉が、スクリーンに映し出されます。「一番大事にしてきた声を捨て、生きる道を選びました」。"
+    }
+   ]
+  },
+  {
+   "label": "ハワイ",
+   "era": "2016年",
+   "headline": "ハワイへ",
+   "cut": "fade",
+   "lines": [
+    "翌年、家族はハワイへ移り住みます。"
+   ]
+  },
+  {
+   "label": "お弁当",
+   "era": "2026年5月",
+   "headline": "最後の\nお弁当",
+   "cut": "fade",
+   "lines": [
+    {
+     "text": "そして2026年5月、あのころ幼かった双子の、高校生活最後のお弁当の日。中には、長男のリクエストの唐揚げが入っていました。",
+     "say": "そして2026年5月、あのころ幼かった双子の、高校生活最後のお弁当の日。中には、長男のリクエストのからあげが入っていました。"
+    },
+    "あの日、夫を叱った妻のお弁当は、17年続いていました。"
+   ]
+  },
+  {
+   "label": "17年",
+   "era": "2026年5月",
+   "headline": "17年の\nお弁当",
+   "cut": "fade",
+   "lines": [
+    {
+     "text": "つんく♂はインスタグラムに、こう書きました。「姉弟三人揃ってのお弁当が、ついに最終日を迎えました」。",
+     "say": "つんくはインスタグラムに、こう書きました。「きょうだい三人そろってのお弁当が、ついに最終日を迎えました」。"
+    }
+   ]
+  }
+ ]
+}
