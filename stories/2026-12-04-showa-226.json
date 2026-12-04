@@ -1,0 +1,124 @@
+{
+ "title": "二・二六事件「自ら近衛師団を率いる」と言った昭和天皇",
+ "issue": 166,
+ "style": "story",
+ "source": "本庄繁『本庄日記』、鈴木たかの証言ほか",
+ "date": "2026-12-04",
+ "stage": "find",
+ "kicker": "皇室の物語",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "wiki:二・二六事件",
+  "wiki:鈴木貫太郎",
+  "wiki:高橋是清",
+  "wiki:斎藤実",
+  "wiki:本庄繁",
+  "wiki:鈴木たか",
+  "web:二・二六事件 雪 兵士 1936 写真 => Japanese soldiers with rifles standing in the snow in Tokyo in 1936",
+  "web:二・二六事件 反乱軍 山王ホテル 写真 => rebel Japanese soldiers in front of a hotel in 1936",
+  "web:二・二六事件 首相官邸 占拠 1936 => Japanese soldiers occupying a government building in the snow",
+  "web:鈴木貫太郎 侍従長 肖像 => portrait of an old Japanese admiral with a mustache, face clear",
+  "web:鈴木たか 鈴木貫太郎 妻 写真 => an old photograph of a Japanese woman in kimono, face clear",
+  "web:二・二六事件 アドバルーン 勅命下る 軍旗に手向かふな => an advertising balloon with a long banner of Japanese writing over a building",
+  "web:二・二六事件 兵に告ぐ ラジオ 放送 => a 1930s radio announcer speaking into a microphone",
+  "web:二・二六事件 帰順 兵士 原隊 => Japanese soldiers marching back through the snow after a rebellion",
+  "web:昭和天皇 1930年代 軍服 肖像 => the young Japanese emperor Hirohito in military uniform in the 1930s, face clear",
+  "web:鈴木貫太郎 首相 1945 内閣 => Japanese prime minister Suzuki Kantaro in 1945, face clear",
+  "web:本庄繁 侍従武官長 肖像 => portrait of a Japanese army general in uniform in the 1930s",
+  "web:二・二六事件 陸軍 首脳 将軍 1936 => Japanese army generals in uniform in 1936",
+  "web:鈴木貫太郎 終戦 1945年8月 => an elderly Japanese prime minister in a suit in 1945",
+  "web:二・二六事件 カラー化 => a colorized photo of Japanese soldiers in the snow in 1936",
+  "music:file:stories/media/music/owner-flute-1-long.mp3",
+  "file:stories/media/library/showa-tenno/1930s-uniform-portrait-close.jpg",
+  "file:stories/media/library/showa-tenno/dress-uniform-portrait.jpg",
+  "web:二・二六事件 号外 新聞 1936 => a 1936 Japanese newspaper extra edition"
+ ],
+ "scenes": [
+  {
+   "label": "二・二六",
+   "era": "1936年",
+   "headline": "自ら兵を\n率いる",
+   "lines": [
+    {
+     "text": "二・二六事件のとき、昭和天皇は、陸軍が動かないなら、自分が近衛師団を率いて反乱軍を鎮めると言い放ちました。",
+     "say": "にーにーろくじけんのとき、しょうわてんのうは、りくぐんがうごかないなら、じぶんが、このえしだんをひきいて、はんらんぐんをしずめると、いいはなちました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "反乱",
+   "era": "1936年2月26日",
+   "headline": "雪の朝の\n反乱",
+   "lines": [
+    {
+     "text": "1936年2月26日の雪の朝、千四百人あまりの兵が、首相官邸や大臣の家を襲います。",
+     "say": "せんきゅうひゃくさんじゅうろくねん、にがつにじゅうろくにちのゆきのあさ、せんよんひゃくにんあまりのへいが、しゅしょうかんていや、だいじんのいえをおそいます。"
+    },
+    {
+     "text": "重臣たちが次々に殺され、侍従長の鈴木貫太郎も、四発の銃弾を浴びて倒れました。",
+     "say": "じゅうしんたちがつぎつぎにころされ、じじゅうちょうのすずきかんたろうも、よんはつのじゅうだんをあびて、たおれました。"
+    }
+   ]
+  },
+  {
+   "label": "妻・たか",
+   "era": "1936年2月26日",
+   "headline": "とどめの前に\n立った妻",
+   "lines": [
+    {
+     "text": "とどめを刺そうとする将校の前に出たのは、幼い日の天皇を育てた、鈴木の妻・たかでした。",
+     "say": "とどめをさそうとするしょうこうのまえにでたのは、おさないひのてんのうをそだてた、すずきのつま、たかでした。"
+    },
+    "「どうしても必要というなら、私が致します」。",
+    "将校はとどめをやめ、敬礼して立ち去ります。"
+   ]
+  },
+  {
+   "label": "天皇の怒り",
+   "era": "1936年",
+   "headline": "真綿で\n首を締める",
+   "lines": [
+    "ところが陸軍の幹部たちは、反乱軍に同情して、動こうとしません。",
+    "天皇は侍従武官長を、一日に何度も呼びつけました。",
+    {
+     "text": "「朕が最も信頼する老臣をことごとく倒すのは、真綿で朕の首を締めるに等しい」。",
+     "say": "「ちんがもっともしんらいするろうしんを、ことごとくたおすのは、まわたで、ちんのくびをしめるにひとしい」。"
+    }
+   ]
+  },
+  {
+   "label": "兵に告ぐ",
+   "era": "1936年2月29日",
+   "headline": "兵に告ぐ",
+   "lines": [
+    "三日後、ついに天皇の命令が下り、ラジオが兵たちに呼びかけます。",
+    "「兵に告ぐ。今からでも遅くないから、原隊へ帰れ」。",
+    "兵たちは次々と銃を置き、反乱は、わずか四日で終わりました。"
+   ]
+  },
+  {
+   "label": "終戦",
+   "era": "1945年",
+   "headline": "生き延びた\n侍従長",
+   "lines": [
+    {
+     "text": "九年後の夏、天皇とともに戦争を終わらせた総理大臣は、あの朝、四発の銃弾を受けて生き延びた、鈴木貫太郎でした。",
+     "say": "きゅうねんごのなつ、てんのうとともにせんそうをおわらせたそうりだいじんは、あのあさ、よんはつのじゅうだんをうけていきのびた、すずきかんたろうでした。"
+    }
+   ]
+  }
+ ]
+}

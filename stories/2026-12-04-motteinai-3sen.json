@@ -1,0 +1,192 @@
+{
+ "title": "天皇陛下が持っていないもの3選",
+ "issue": 167,
+ "style": "showa",
+ "date": "2026-12-04",
+ "stage": "find",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "text": true,
+  "enhance": true
+ },
+ "keywords": [
+  "戸籍",
+  "住民票",
+  "皇統譜",
+  "名字",
+  "マイナンバー",
+  "衆議院選挙",
+  "当分の間、停止する",
+  "憲法",
+  "選挙権",
+  "国賓",
+  "入国審査",
+  "パスポート"
+ ],
+ "searches": [
+  "wiki:皇統譜",
+  "wiki:マイナンバー",
+  "wiki:天皇皇后両陛下の英国訪問",
+  "file:stories/media/library/naruhito/2019-formal-portrait.jpg",
+  "file:stories/media/library/naruhito-masako/2019-official-portrait-standing.jpg",
+  "web:マイナンバーカード 見本 => a Japanese My Number identity card",
+  "web:市役所 住民票 戸籍 窓口 => a Japanese city hall counter where people get family registers",
+  "web:皇統譜 宮内庁 => an old Japanese register book with handwritten entries",
+  "web:衆議院選挙 2024 投票所 => people voting at a polling station in Japan",
+  "web:投票箱 投票用紙 選挙 日本 => a ballot paper going into a ballot box in Japan",
+  "file:stories/media/library/akihito-michiko/2009-waving-hat.jpg",
+  "file:stories/media/library/aiko/smile-waving-vertical.jpg",
+  "web:天皇皇后両陛下 英国 国賓 2024 空港 到着 => the Japanese emperor and empress stepping off a plane at a London airport",
+  "web:天皇皇后両陛下 英国 2024 馬車 チャールズ国王 => the Japanese emperor riding in a horse carriage with King Charles in London",
+  "web:日本 パスポート 旅券 => a Japanese passport booklet",
+  "web:空港 入国審査 列 => passengers lining up at airport immigration counters",
+  "file:stories/media/library/kokkai/diet-building-front.jpg",
+  "web:日本国憲法 原本 御名御璽 => the original document of the Constitution of Japan",
+  "web:天皇陛下 英国 2024 晩餐会 バッキンガム宮殿 => the Japanese emperor at a state banquet in Buckingham Palace",
+  "web:天皇陛下 投票 選挙権 皇族 => the Japanese emperor",
+  "music:file:stories/media/music/owner-flute-1-long.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "3選",
+   "headline": "持っていないもの3選",
+   "lines": [
+    {
+     "text": "天皇陛下が持っていないもの3選。",
+     "say": "てんのうへいかがもっていないもの、さんせん。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "1",
+   "headline": "役所の記録にない",
+   "value": "1",
+   "lines": [
+    {
+     "text": "1つ目。",
+     "say": "ひとつめ。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "1つ目",
+   "headline": "戸籍も住民票もない",
+   "lines": [
+    {
+     "text": "天皇陛下は、役所の戸籍にも、住民票にも載っていません。",
+     "say": "てんのうへいかは、やくしょのこせきにも、じゅうみんひょうにものっていません。"
+    },
+    {
+     "text": "記録されるのは、皇統譜という特別な帳簿だけ。",
+     "say": "きろくされるのは、こうとうふという、とくべつなちょうぼだけ。"
+    }
+   ]
+  },
+  {
+   "label": "1つ目",
+   "headline": "12桁の番号",
+   "lines": [
+    {
+     "text": "だから名字もなく、住民票をもとに国民一人ひとりに届く、12桁の番号も、陛下には届きません。",
+     "say": "だから、みょうじもなく、じゅうみんひょうをもとに、こくみんひとりひとりにとどく、じゅうにけたのばんごうも、へいかにはとどきません。"
+    },
+    {
+     "text": "陛下が持っていないもの。それは、マイナンバーです。",
+     "say": "へいかがもっていないもの。それは、マイナンバーです。"
+    }
+   ]
+  },
+  {
+   "label": "2",
+   "headline": "投票所にいない",
+   "value": "2",
+   "lines": [
+    {
+     "text": "2つ目。",
+     "say": "ふたつめ。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "2つ目",
+   "headline": "当分の間、停止",
+   "lines": [
+    {
+     "text": "2024年の衆議院選挙の日も、陛下の姿は、投票所にありませんでした。",
+     "say": "にせんにじゅうよねんの、しゅうぎいんせんきょのひも、へいかのすがたは、とうひょうじょにありませんでした。"
+    },
+    {
+     "text": "戸籍のない人の選挙権は、法律で「当分の間、停止する」と決められているからです。",
+     "say": "こせきのないひとのせんきょけんは、ほうりつで、「とうぶんのあいだ、ていしする」と、きめられているからです。"
+    }
+   ]
+  },
+  {
+   "label": "2つ目",
+   "headline": "一度も一票を",
+   "lines": [
+    {
+     "text": "憲法も、天皇は国の政治に関わらないと定めています。",
+     "say": "けんぽうも、てんのうは、くにのせいじにかかわらないと、さだめています。"
+    },
+    {
+     "text": "上皇さまも、愛子さまも、一度も一票を投じたことがありません。",
+     "say": "じょうこうさまも、あいこさまも、いちども、いっぴょうをとうじたことがありません。"
+    },
+    {
+     "text": "陛下が持っていないもの。それは、選挙権です。",
+     "say": "へいかがもっていないもの。それは、せんきょけんです。"
+    }
+   ]
+  },
+  {
+   "label": "3",
+   "headline": "空港の列に並ばない",
+   "value": "3",
+   "lines": [
+    {
+     "text": "3つ目。",
+     "say": "みっつめ。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "3つ目",
+   "headline": "国賓として英国へ",
+   "lines": [
+    {
+     "text": "2024年6月、両陛下は国賓として、イギリスを訪れました。",
+     "say": "にせんにじゅうよねん、ろくがつ、りょうへいかはこくひんとして、イギリスをおとずれました。"
+    },
+    {
+     "text": "ロンドンの空港に降り立っても、入国審査の列に並ぶことはありません。",
+     "say": "ロンドンのくうこうにおりたっても、にゅうこくしんさのれつにならぶことはありません。"
+    }
+   ]
+  },
+  {
+   "label": "3つ目",
+   "headline": "それすら持たない",
+   "lines": [
+    {
+     "text": "ほかの皇族には、旅のたびに一度きりのものが発行されますが、天皇と皇后だけは、それすら持たずに出かけます。",
+     "say": "ほかのこうぞくには、たびのたびに、いちどきりのものがはっこうされますが、てんのうとこうごうだけは、それすらもたずにでかけます。"
+    },
+    {
+     "text": "陛下が持っていないもの。それは、パスポートです。",
+     "say": "へいかがもっていないもの。それは、パスポートです。"
+    }
+   ]
+  }
+ ]
+}
