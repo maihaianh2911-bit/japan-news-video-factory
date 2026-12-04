@@ -166,7 +166,7 @@ pushes, setup, find folders and lengths still hold.
 | Topic and chat | # | Channel (issue label) | The one format of the channel | Its rules | State on 4/12/2026 | Evidence (TikTok views, 4/12/2026) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Japanese imperial family | 1 | Hoàng gia Nhật | the imperial family before Reiwa (Shōwa & Kōjun, the Heisei couple Akihito & Michiko, Empress Teimei, the princely brothers; select Meiji/Taishō moments): (a) courage, protecting a spouse or loyal retainer under pressure, and (b) surprising human episodes from chamberlains' memoirs | block 1 (updated 4/12) | runs | 127K 「良宮でよい」, 75K MacArthur; market Shorts: 6.9M Shōwa episode, 5.9M MacArthur, 4.24M defending a retainer, 3.31M fugu episode |
-| | 7 | Hoàng gia 2 | the Reiwa family under pressure (雅子さま, 愛子さま): a criticism, then a documented answer; retold from the owner's long videos | block 7H | runs since 3/12 | 105K 「僕は、皇太子である前に、君の夫だ」 (made on channel 1); market: imperial channels of 200–250K subscribers, a short of 2.07M |
+| | 7 | Hoàng gia 2 | palace winds, contrasts & `スカッと` defences (`皇室秘話`): court/宮内庁 pressure, contrasts between branches (Akishino/Kiko vs the Emperor's household), and poised defences by Kikuko, Hisako, Hanako, Sayako, Masako — from the owner's long videos + weekly press | block 7H (updated 4/12) | runs since 3/12 | 105K 「僕は、皇太子である前に、君の夫だ」; market Shorts: 1.83M & 1.28M 違和感, 1.76M Sayako defending Masako, 135K–323K スカッと/ベール事件 |
 | | 13 | Hoàng gia 3 | 「皇室を離れて〈N〉年、今」: those who left the family or stepped back (清子さん, 眞子さん, 三笠宮家, the former princes), only what is public; Mako and Kei Komuro are private citizens | block "Hoàng gia 3" (basic, 4/12) | **new**: a trial script first; a small pool (20–40), 2–3 videos a week | market: a short on 清子さん's life now, 7.1M |
 | | 14 | Hoàng gia 4 | 「皇室の…3選」: court rules, customs and little-known facts | block "Hoàng gia 4" (basic, 4/12) | **new**: a trial script first, then 5 videos before judging | no evidence found: the least certain of the four |
 | Japanese stars | 3 | Người nổi tiếng A | 「〈name〉が亡くなって〈N〉年。」 a star who died and the spouse or children living now | block 2 (its series of 1/12, for deaths only) | runs | 60K 團十郎・麻央, 18K 中尾彬, 11K 西城秀樹, 2,382 中山美穂; 356–560 when both of the couple are dead |
@@ -923,39 +923,57 @@ the order: here the first moment, then where it began, then what came of it).
   rules were taken out on 4/12/2026 (the version before: `git show 9bc918d:CLAUDE.md`). The one-moment videos start with
   `2026-12-02-sugi-baimei`.
 
-### 7H. Hoàng gia 2: the Japanese imperial family, retold from the owner's long videos — CHANNEL 7
-**Since 4/12/2026** (the section "The 14 channels after 4/12/2026"): its stories are **the Reiwa family under pressure** (雅子さま, 愛子さま): a criticism,
-then a documented answer (the 105K video of channel 1, 「僕は、皇太子である前に、君の夫だ」, is of this kind). An emperor
-of the past is channel 1's, those who left the family channel 13's.
-**Since 3/12/2026 channel 7 is no longer the business channel** (owner: "bỏ kênh doanh nhân này, chuyển kênh này
-thành hoàng gia 2, t sẽ gửi video dài cho m, m viết kịch bản dựng lại thành video của mình, có thể sử dụng 1 phần hình
-video tao gửi (mỗi lần k quá 5s, tránh trùng)"). Blocks 7 and 7B below are the dropped business channel, kept as a
-record; a G-SHOCK script written that day was dropped with it. The issue: `python tools/video_issue.py 7 …` (title
-`[7. Hoàng gia 2] …`; the old issues keep `[7. Doanh nghiệp]`).
-- **Must — what the owner sends**: a long video (the first: 「会うたびに嫌われた上皇后美智子さま 民間ご出身でも歓迎される
-  雅子さま」, 24 min, a Japanese YouTube channel of Masako's and Aiko's supporters, burnt-in captions). Claude reads
-  every caption (sheets of the caption band, "When the owner sends an original video", step 1), chooses the story,
-  writes the script in our own words, shows it, and builds only after the owner's yes. **One long video holds several
-  stories**: the owner, when the first gave one script, "video dài thế mà chỉ dựng còn 1 kịch bản thôi à": propose
-  the other stories of the same source as further scripts.
-- **Channel 1 is not touched by it** (owner: "kênh 1 nó tự làm kịch bản, còn m thì tao gửi, k ảnh hưởng"): channel 1
-  writes its own stories, this channel retells the owner's sources. A story already made on one is still not made on
-  the other (`DA-LAM.md`).
-- **Must — the source's pictures**: a clip or a still of the owner's video is used, **each at most 5 seconds and never
-  the same moment twice**, cropped clean of its captions, its title box and its pop-up words (`tools/video_frames.py`
-  for stills; ffmpeg for clips, as "Moving clips" says). A source's own label of a picture is checked: the first
-  source labels a 2024 funeral walk of Emperor Naruhito 「2000年、香淳皇后の大葬の礼」.
-- **Must — the source's claims**: the sources of this kind mix reported events with anonymous-blog rumours. The story
-  is built on what a paper or a book reported; a rumour of the source stays in at most one sentence, said as what
-  people whispered, and the caption's ※ note says it was never confirmed (common rule 10).
-- **The model** (the first script, approved on 3/12/2026, "kịch bản này ổn r, dựng đi"; 63.6 s at 1.25, 13
-  sentences; `say`: 喜久子 きくこ, 高松宮 たかまつのみや, 88歳 はちじゅうはっさい, 二太郎 にたろう): the 2000 funeral of
-  Empress Kōjun, Masako's short veil, Princess Kikuko (88) who had the right veil ready, then Kikuko's own words in her
-  book and in 婦人公論 of 22/1/2002 (「『二太郎』への期待が、雅子妃殿下に過度の心理的負担をお掛けするようなことがあっては
-  なりません」), and the end on Aiko turning 25 on 1/12/2026. `stories/2026-12-03-veil-kikuko.json`.
-- **The settings of the first video** (Claude's choices, until the owner says otherwise): `band` (the source's pictures
-  are landscape), `"kicker": "皇室秘話"`, the `masthead` the name of the incident; pace 1.25 / 0.05 / 0.15, `"voice":
-  2.4`, the owner's flute at 0.7 (the flute is the royal channels' music).
+### 7H. Hoàng gia 2: palace winds, contrasts & poised defences (`皇室秘話`) — CHANNEL 7
+**Updated 4/12/2026 (approved by owner with trial script)**: channel 7 tells **behind-the-scenes palace pressure,
+contrasts between imperial branches, and poised `スカッと` defences/rescues** — pressure from 宮内庁 or weekly press,
+contrasts in conduct at ceremonies/press conferences (Akishino/Kiko vs the Emperor's household), and quiet, dignified
+interventions by Princesses Kikuko, Hisako, Hanako, Sayako or Empress Masako. (Pre-Reiwa historical episodes belong to
+channel 1; pure Reiwa `神対応` and warm family moments belong to channel 13.)
+- **Two parallel material sources** (so the channel never stalls):
+  1. **Long videos sent by the owner** (one 20–25 min video yields several separate scripts, one incident per video).
+  2. **Press conference transcripts and Japanese weeklies/memoirs** (`宮内庁` transcripts, `週刊文春`, `女性自身`, `婦人公論`,
+     chamberlains' memoirs) when no source video is sent.
+- **Must — the script (4-beat structure, approved 4/12/2026)**:
+  1. **Hook (≤ 56 characters, 4 rows max)**: name the royal figure immediately + a concrete, visible anomaly or moment of
+     pressure at a ceremony or press conference (the too-short mourning veil, a pointed reporter question, an out-of-place
+     seating/gift). Never open with a nameless generality (「祝いの裏で起きた返り討ち…」).
+  2. **Raise the isolation/stakes in sentences 2–3**: 1–2 sentences showing why the moment was tense (relentless weekly
+     articles, strict court protocol, or public criticism even from within the family).
+  3. **The poised turnaround (`スカッと` / rescue)**: the defender answers **without raising their voice** — through
+     impeccable protocol or one calm, devastatingly clear real quote in `「」`.
+  4. **Safe boundary & visual ending**: no vulgar abuse words (`大発狂`, `意地悪`) that risk strikes/defamation; place
+     documented acts side by side so viewers see the contrast themselves, keep unconfirmed palace rumours to at most one
+     objective sentence with a `※` note in the caption, and **end on a concrete present-day scene** (never *"あなたはどう思いますか？"*).
+  5. **11–15 sentences, `pace`: `1.25 / 0.05 / 0.15`, measured at `63–64 s`** (`tools/readings.py`, rendered `61–65 s`).
+- **Must — pictures, source-video cuts & pacing (owner, 4/12/2026)**:
+  1. **Source-video cuts ≤ 5 s each, never two adjacent cuts back-to-back**: cut small clips of **at most 5 seconds**
+     from the owner's source video (cropped clean of burnt-in captions, title boxes and logos). **Never place two
+     consecutive 5 s cuts from adjacent moments of the source video right after each other** (that creates a 10 s
+     continuous stretch of the original video and risks duplicate/reused-content detection) — break them up with external
+     press photos (`wiki:`, `web:`, `page:`) or jump to a non-adjacent part. **Reusing the same cut or picture later in
+     another scene is allowed** when it fits the story. Always verify the year of any photo shown in a source video (the
+     first source mislabelled a 2024 photo as 2000).
+  2. **No picture held too long; cut on the person named**: hook picture ≤ **5 s** (2 pictures if scene 1 > 5 s); body
+     pictures/clips **3–4.5 s each** (16–22 visuals per 64 s; ≥ 2 visuals for any scene > 6 s, 3–4 visuals if > 10 s). In
+     contrast scenes, **switch the face on screen immediately when the narration names the other person**.
+  3. **Look, seal, voice, music**: alternate `"magazine"` (modern weekly-magazine look) and `"band"` (with `masthead` ≤ 9
+     chars when source clips/photos are landscape); seal **`皇室秘話`**; voice `青山龍星` (`"voice": 2.4`); owner's flute
+     (`owner-flute-1-long.mp3`, `"volume": 0.7`).
+- **Approved model scripts**:
+  - **4/12/2026** (2004 press conference — Princess Sayako's calm defence of Masako at the height of palace criticism;
+    11 sentences, 640 kana, 63.8 s at 1.25; owner: "hay, ổn"):
+    療養中の雅子さまに批判が集まっていた2004年、義理の妹・紀宮さまが会見で返した答えが空気を一変させました。世継ぎの重圧の
+    中で雅子さまが公務を離れると、週刊誌は連日のように厳しい記事を書き立てます。さらに秋篠宮さままでが会見で東宮家のあり方
+    に苦言を呈し、皇室の中の溝までが公の場で取り沙汰されました。そんな渦中で開かれた、たった一人の義理の妹、紀宮さまの誕生
+    日会見。記者たちは、小姑にあたる内親王からも厳しい言葉が出るのではないかと、質問をぶつけます。しかし紀宮さまは、静かな
+    声でこう答えました。「東宮妃殿下のお立場やご苦労は、私などには計り知れない重さがあると思います」。さらに公務を休んでい
+    ることにも、「何もお気になさらず、ゆっくり休んでいただきたい」と、真っすぐにかばい続けたのです。実際、紀宮さまは報道
+    陣の目を避けて東宮御所へ足を運び、幼い愛子さまの遊び相手になって雅子さまを支えていました。翌年に結婚して黒田清子さんと
+    なった後も、両陛下は彼女のマンションを笑顔で訪ね、一緒に夕食を囲んでいます。令和の即位礼の日、伊勢神宮の祭主として白い
+    装束で誰よりも深く祈りを捧げていたのは、あの日、姉を守り抜いた義理の妹でした。
+  - **3/12/2026** (`stories/2026-12-03-veil-kikuko.json`, issue #160, 63.6 s at 1.25): the 2000 funeral of Empress Kōjun,
+    Masako's short veil, Princess Kikuko (88) replacing it on the spot and defending her in 婦人公論 (22/1/2002).
+  *(Channel 7 was the business channel until 3/12/2026; old issues keep `[7. Doanh nghiệp]`, new ones `[7. Hoàng gia 2]`.)*
 
 ### 9. Old Japan, 「…3選」 (until 4/12/2026: goods rankings, đồ dùng) — CHANNEL 9
 **Since 4/12/2026** (the section "The 14 channels after 4/12/2026"): channel 9 is called **Lịch sử D** and keeps only **「日本に実在した…3選」**: real things of
