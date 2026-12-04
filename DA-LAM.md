@@ -7,12 +7,14 @@ một dòng ở cuối bảng của loại đó, cùng lúc đẩy kịch bản 
 
 Cùng một người thì được làm tiếp, cùng một chuyện thì không.
 
+Tiêu đề mỗi bảng ghi số kênh của nó: `python tools/video_issue.py --story stories/<tên>.json` so số kênh trong tên phiếu với bảng chứa kịch bản, và dừng lại nếu khác (đăng nhầm kênh).
+
 **Từ 4/12/2026: 14 kênh, 4 nội dung** (`CLAUDE.md`, "The 14 channels after 4/12/2026"). Trước khi viết, đọc bảng
 của **mọi kênh cùng nội dung**: Hoàng gia Nhật (kênh 1, 7, 13, 14), Ngôi sao Nhật (3, 4, 10, 11), Lịch sử Nhật (5, 6, 8,
 9). Kênh 2 và 12 (hoàng gia Anh) ghi ở `DA-LAM.md` của `japan-remix-video-factory`. Bảng của các kênh mới (6, 8, 10, 11, 13, 14) có sẵn từ 4/12/2026, ở cuối trang; bảng cũ của dạng đã dừng (đời sống Edo, bí ẩn, vụ án, tâm lý, đồ dùng) giữ lại để khỏi làm trùng.
 
 
-## Hoàng gia Nhật (50 video)
+## Hoàng gia Nhật — kênh 1 (50 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -67,7 +69,7 @@ của **mọi kênh cùng nội dung**: Hoàng gia Nhật (kênh 1, 7, 13, 14), 
 | 02/12/2026 | 戦争孤児の寺で涙を流した昭和天皇 | Thiên hoàng Chiêu Hòa thăm chùa Intsū-ji nuôi trẻ mồ côi ở Saga (1949): bé gái cầm hai bài vị nói "con là con của Phật" khiến ông rơi nước mắt; dưới dốc, người đàn ông giấu dao gục khóc | #136 | `2026-12-02-showa-insuji` |
 | 02/12/2026 | 終戦の声を奪おうとした反乱軍（宮城事件） | Đêm 14–15/8/1945 (sự kiện Kyūjō): sĩ quan trẻ giết sư đoàn trưởng, chiếm Hoàng cung để cướp đĩa ghi âm lời tuyên bố đầu hàng của Thiên hoàng Chiêu Hòa; thị thần Tokugawa giấu đĩa trong két giữa đống giấy tờ, bị một trung sĩ đánh ngất để cứu mạng; trưa 15/8 giọng nói vang khắp Nhật | #144 | `2026-12-02-kyujo-jiken` |
 
-## Sao, người nổi tiếng (30 video)
+## Sao, người nổi tiếng — kênh 3 (30 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -103,7 +105,7 @@ của **mọi kênh cùng nội dung**: Hoàng gia Nhật (kênh 1, 7, 13, 14), 
 | 02/12/2026 | 西城秀樹が亡くなって8年、妻と3人の子どもの今 | Series kênh 3: gia đình Saijo Hideki 8 năm sau khi ông mất — đột quỵ 2003, chống gậy hát YOUNG MAN, con trai 14 tuổi khiêng quan tài, 2025 mặc đồ của cha hát Blue Sky Blue | #141 | `2026-12-02-saijo-hideki-8nen` |
 | 02/12/2026 | 中山美穂が亡くなって2年、妹と一人息子の今 | Series kênh 3: em gái Shinobu và con trai của Nakayama Miho 2 năm sau khi chị mất — con ở lại Paris năm 2014, Shinobu đưa chị về nhà và gọi cháu về sau 10 năm, cháu gọi dì "Bu-chan?" và nắm tay mẹ, dì gói onigiri cho cháu mang về, Obon 2026 nướng bánh táo của chị, cháu nhắn "ありがとう！" | #145 | `2026-12-02-nakayama-miho-2nen` |
 
-## Lịch sử (24 video)
+## Lịch sử — kênh 5 (24 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -174,7 +176,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 24/11/2026 | 史上最悪の大災害 第10位 タイタニック号の沈没 | Titanic và người Nhật duy nhất sống sót | #67 | — |
 | 24/11/2026 | 史上最悪の大災害 第9位 ニオス湖の悲劇 | Hồ Nyos: khí độc giết hơn 1.700 người trong một đêm | #76 | — |
 
-## Đồ dùng (17 video)
+## Đồ dùng, từ 4/12/2026 là Lịch sử D — kênh 9 (17 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |

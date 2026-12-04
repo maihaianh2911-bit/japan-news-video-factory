@@ -141,7 +141,9 @@ After the render (light):
 
 Delivery:
 29. **Only the finished video is sent**: the video file and its caption file in the chat, with the links. No
-    previews, stills or progress pictures.
+    previews, stills or progress pictures. The files are the ones `python tools/video_issue.py --deliver` names
+    `kenh<N>-<name>.mp4` from the issue's title, and the message starts with `Kênh <N> · <channel name>` (owner,
+    04/12/2026: "cái này mà nhầm là đăng nhầm kênh đấy"; "How every chat works").
 30. **Once a week, for each channel**, the owner sends the numbers of 3–5 videos (views, viewed against swiped
     away, average % viewed); Claude writes what got views into that channel's own rules.
 
@@ -238,6 +240,19 @@ own channel's block only** (common rule 4), and `DA-LAM.md` before a story is pr
   when an issue opens) runs only for `[Tin Nhật]`: nothing is lost, it only called a Claude task this repo does not have.
   `python tools/video_issue.py --list` shows the 14 channels and the repo of each; `--check <issue> <channel>` says
   whether an issue is one of that channel.
+- **The channel number of a video comes from one place: the title of its issue** (owner, 04/12/2026: "cái này mà nhầm là
+  đăng nhầm kênh đấy"). The video file and its folder carry no channel, so a wrong number is a video posted on the wrong
+  account. Three checks, all from the issue's title:
+  - **before the push that sets `stage: "render"`** (with the story's line already in its table of `DA-LAM.md`):
+    `python tools/video_issue.py --story stories/<name>.json`. It prints `ok: kênh <N> · <name>`, or stops on
+    `WRONG CHANNEL?` when the story's seal (`kicker`), its frame (`showa` is 9, 11 and 14's) or its table of
+    `DA-LAM.md` (each heading says `kênh <N>`) belongs to another channel. Then the issue was opened under the wrong
+    number (open a new one under the right channel and write its number in the story) or the story is wrong (fix it);
+  - **the delivery**: `python tools/video_issue.py --deliver stories/<name>.json <folder>` takes the finished video and
+    its caption from `renders` after the same check and names them `kenh<N>-<name>.mp4` and `kenh<N>-<name>-caption.txt`;
+    only that file is sent to the owner, and the message starts with `Kênh <N> · <channel name>`;
+  - an issue opened before 4/12/2026 keeps the old name of its channel (`[9. Đồ dùng]`): the number is the account, and
+    the tool says so.
 - **The tools of every channel** (owner, 04/12/2026: "gán các công cụ edit, tìm ảnh, làm nét v..v..v cho tất cả các
   kênh"), in the order of a video; each channel's block says which of them it leans on:
   - the source video (channels 1, 7 and any video the owner sends): `tools/video_frames.py` (a numbered sheet of its
@@ -259,7 +274,8 @@ own channel's block only** (common rule 4), and `DA-LAM.md` before a story is pr
   - the review: `tools/review_picks.py`, then `"review": "<n>/<n>"`; after the render, one look at a frame a second
     (common rule 26);
   - the caption: `python -m news.captions captions/<name>.txt`; the story: `python -m news.custom stories/<name>.json`;
-  - the issue: `tools/video_issue.py <channel> …`.
+  - the issue: `tools/video_issue.py <channel> …`; the channel before the render and at the delivery:
+    `tools/video_issue.py --story` and `--deliver` (above).
 - **Nobody is called when a machine step ends**: this repo has no `CLAUDE_TASK_URL` / `CLAUDE_TASK_TOKEN` (the
   workflow writes "Chưa gọi được Claude" on an issue without a fresh `jnews-busy`), so every video is made in a chat:
   keep `jnews-busy` on the issue while working, and end on `jnews-done` with `jnews-check` and `jnews-failed` taken
