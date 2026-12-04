@@ -1,0 +1,182 @@
+{
+ "title": "二人の夫を兄と秀吉に滅ぼされたお市",
+ "date": "2026-12-04",
+ "stage": "find",
+ "issue": 164,
+ "style": "history",
+ "kicker": "悲運の人",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "scenes": [
+  {
+   "label": "フック",
+   "era": "戦国",
+   "headline": "二人の夫を\n滅ぼされた妹",
+   "lines": [
+    {
+     "text": "織田信長の妹・お市は、最初の夫を兄の信長に、二度目の夫を秀吉に滅ぼされました。",
+     "say": "おだのぶながのいもうと、おいちは、さいしょのおっとをあにののぶながに、にどめのおっとをひでよしにほろぼされました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "嫁入り",
+   "era": "近江",
+   "headline": "兄の命令で\n嫁ぐ",
+   "lines": [
+    {
+     "text": "戦国一の美女と呼ばれたお市は、兄の命令で、浅井長政に嫁ぎます。",
+     "say": "せんごくいちのびじょとよばれたおいちは、あにのめいれいで、あざいながまさにとつぎます。"
+    },
+    {
+     "text": "夫婦の仲はよく、三人の娘が生まれました。"
+    }
+   ]
+  },
+  {
+   "label": "小豆",
+   "era": "1570年",
+   "headline": "小豆の袋",
+   "lines": [
+    {
+     "text": "けれど夫が兄を裏切ると、お市は、両端を縛った小豆の袋を、兄の陣へ届けさせました。",
+     "say": "けれどおっとがあにをうらぎると、おいちは、りょうはしをしばったあずきのふくろを、あにのじんへとどけさせました。"
+    },
+    {
+     "text": "前も後ろも塞がれた、という知らせです。"
+    }
+   ]
+  },
+  {
+   "label": "落城",
+   "era": "1573年",
+   "headline": "小谷城\n落城",
+   "lines": [
+    {
+     "text": "兄は京へ逃げ帰り、3年後、夫の城を攻め落とします。",
+     "say": "あにはきょうへにげかえり、さんねんご、おっとのしろをせめおとします。"
+    },
+    {
+     "text": "夫は自害し、お市は三人の娘を連れて、兄のもとへ戻されました。",
+     "say": "おっとはじがいし、おいちはさんにんのむすめをつれて、あにのもとへもどされました。"
+    }
+   ]
+  },
+  {
+   "label": "再婚",
+   "era": "1582年",
+   "headline": "柴田勝家と\n再婚",
+   "lines": [
+    {
+     "text": "その兄も本能寺で倒れ、お市は、兄の家臣・柴田勝家に嫁ぎます。",
+     "say": "そのあにもほんのうじでたおれ、おいちは、あにのかしん、しばたかついえにとつぎます。"
+    },
+    {
+     "text": "けれど翌年、勝家は秀吉に敗れ、城を囲まれました。",
+     "say": "けれどよくねん、かついえはひでよしにやぶれ、しろをかこまれました。"
+    }
+   ]
+  },
+  {
+   "label": "別れ",
+   "era": "1583年",
+   "headline": "娘たちだけを\n城の外へ",
+   "lines": [
+    {
+     "text": "勝家は、お市に、娘たちと城を出るよう勧めます。",
+     "say": "かついえは、おいちに、むすめたちとしろをでるようすすめます。"
+    },
+    {
+     "text": "お市は首を横に振り、三人の娘だけを、秀吉の陣へ送り出しました。",
+     "say": "おいちはくびをよこにふり、さんにんのむすめだけを、ひでよしのじんへおくりだしました。"
+    }
+   ]
+  },
+  {
+   "label": "最期",
+   "era": "北ノ庄城",
+   "headline": "燃える城で",
+   "lines": [
+    {
+     "text": "その夜、お市は夫とともに、燃える城で自ら命を絶ちます。",
+     "say": "そのよる、おいちはおっとともに、もえるしろでみずからいのちをたちます。"
+    },
+    {
+     "text": "37歳でした。",
+     "say": "さんじゅうななさいでした。"
+    }
+   ]
+  },
+  {
+   "label": "茶々",
+   "era": "豊臣の世",
+   "headline": "母の仇の\n側室に",
+   "lines": [
+    {
+     "text": "長女の茶々、のちの淀殿は、母を死に追いやった秀吉の側室になり、秀頼を生みます。",
+     "say": "ちょうじょのちゃちゃ、のちのよどどのは、母をしにおいやったひでよしのそくしつになり、ひでよりをうみます。"
+    }
+   ]
+  },
+  {
+   "label": "同じ最期",
+   "era": "1615年",
+   "headline": "母と同じ\n最期",
+   "lines": [
+    {
+     "text": "そして32年後、徳川の大軍に囲まれた大坂城で、茶々は息子とともに命を絶ちました。",
+     "say": "そしてさんじゅうにねんご、とくがわのたいぐんにかこまれたおおさかじょうで、ちゃちゃはむすことともにいのちをたちました。"
+    },
+    {
+     "text": "燃え落ちる城の中で。母と同じ最期でした。",
+     "say": "もえおちるしろのなかで。母とおなじさいごでした。"
+    }
+   ]
+  }
+ ],
+ "searches": [
+  "music:Chopin Nocturne piano",
+  "music:Gymnopédie Satie piano",
+  "file:stories/media/library/oichi/drama-toyotomi-miyazaki-aoi.jpg",
+  "file:stories/media/library/azai-nagamasa/drama-toyotomi-nakajima-portrait.jpg",
+  "file:stories/media/library/yodo-dono/drama-chacha-kitagawa-red.jpg",
+  "file:stories/media/library/yodo-dono/drama-chacha-kitagawa-flames.jpg",
+  "file:stories/media/library/yodo-dono/drama-chacha-kitagawa-scared.jpg",
+  "file:stories/media/library/osaka-1615/summer-screen-castle-keep.jpg",
+  "file:stories/media/library/osaka-1615/summer-screen-keep-one-panel.jpg",
+  "file:stories/media/library/oda-nobunaga/drama-ieyasu-okada-armor.jpg",
+  "file:stories/media/library/oda-nobunaga/yoshitoshi-honnoji-flames.jpg",
+  "file:stories/media/library/toyotomi-hideyoshi/drama-ieyasu-muro-enthroned.jpg",
+  "wiki:お市の方",
+  "wiki:浅井長政",
+  "wiki:小谷城",
+  "wiki:北ノ庄城",
+  "wiki:柴田勝家",
+  "wiki:淀殿",
+  "web:どうする家康 北川景子 お市 場面写真",
+  "web:どうする家康 お市 北ノ庄城 最期",
+  "web:どうする家康 お市 浅井長政 大貫勇輔",
+  "web:どうする家康 柴田勝家 吉原光夫",
+  "web:どうする家康 茶々 北川景子 大坂城",
+  "web:お市の方 肖像画 持明院",
+  "web:浅井長政 肖像画 持明院",
+  "web:小豆袋 お市 金ヶ崎",
+  "web:小谷城跡 本丸",
+  "web:北ノ庄城址 柴田神社 お市像",
+  "web:浅井三姉妹 像",
+  "web:燃える城 浮世絵 落城",
+  "web:大坂夏の陣 落城 屏風 炎"
+ ]
+}

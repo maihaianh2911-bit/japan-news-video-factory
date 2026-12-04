@@ -1,0 +1,178 @@
+{
+ "title": "上杉謙信、ただ一騎で信玄の本陣へ 川中島の戦い",
+ "date": "2026-12-04",
+ "stage": "find",
+ "issue": 162,
+ "style": "jidai",
+ "kicker": "戦国の物語",
+ "masthead": "川中島の戦い",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "scenes": [
+  {
+   "label": "フック",
+   "era": "1561年",
+   "headline": "ただ一騎\n本陣へ",
+   "lines": [
+    {
+     "text": "上杉謙信は、二万の武田軍の策を見破り、ただ一騎で、武田信玄の本陣に斬り込みました。",
+     "say": "うえすぎけんしんは、にまんのたけだぐんのさくをみやぶり、ただいっきで、たけだしんげんのほんじんにきりこみました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "策",
+   "era": "川中島",
+   "headline": "キツツキ\n戦法",
+   "lines": [
+    {
+     "text": "1561年、川中島。一万三千の兵で妻女山にこもる謙信を、信玄は、山の裏と麓から挟み撃ちにしようとします。",
+     "say": "せんごひゃくろくじゅういちねん、かわなかじま。いちまんさんぜんのへいで、さいじょさんにこもるけんしんを、しんげんは、やまのうらとふもとから、はさみうちにしようとします。"
+    },
+    {
+     "text": "山をつついて敵を追い出す、「キツツキ戦法」です。"
+    }
+   ]
+  },
+  {
+   "label": "煙",
+   "era": "その夕方",
+   "headline": "いつもより\n多い煙",
+   "lines": [
+    {
+     "text": "ところがその夕方、謙信は、海津城から上がる炊き出しの煙が、いつもより多いのに気づきました。",
+     "say": "ところがそのゆうがた、けんしんは、かいづじょうからあがるたきだしのけむりが、いつもよりおおいのにきづきました。"
+    },
+    {
+     "text": "敵は、今夜動く。",
+     "say": "てきは、こんやうごく。"
+    }
+   ]
+  },
+  {
+   "label": "夜",
+   "era": "その夜",
+   "headline": "音もなく\n千曲川へ",
+   "lines": [
+    {
+     "text": "謙信はかがり火を残したまま山を下り、音もなく、千曲川を渡ります。"
+    }
+   ]
+  },
+  {
+   "label": "夜明け",
+   "era": "夜明け",
+   "headline": "霧の中から\n上杉の全軍",
+   "lines": [
+    {
+     "text": "夜明け、武田の別働隊一万二千が山を攻め上ると、そこはもう空っぽでした。",
+     "say": "よあけ、たけだのべつどうたい、いちまんにせんがやまをせめのぼると、そこはもうからっぽでした。"
+    },
+    {
+     "text": "同じころ麓では、霧が晴れ、八千の信玄の目の前に、上杉の全軍が現れます。",
+     "say": "おなじころふもとでは、きりがはれ、はっせんのしんげんのめのまえに、うえすぎのぜんぐんがあらわれます。"
+    }
+   ]
+  },
+  {
+   "label": "崩れる",
+   "era": "八幡原",
+   "headline": "武田の陣\n崩れる",
+   "lines": [
+    {
+     "text": "武田の陣は崩れ、信玄の弟・信繁も討ち死にしました。",
+     "say": "たけだのじんはくずれ、しんげんのおとうと、のぶしげも、うちじにしました。"
+    }
+   ]
+  },
+  {
+   "label": "一騎",
+   "era": "八幡原",
+   "headline": "白い頭巾の\n騎馬武者",
+   "lines": [
+    {
+     "text": "そこへ白い頭巾の騎馬武者がただ一騎、本陣に飛び込み、床几に座る信玄に、馬上から斬りつけます。",
+     "say": "そこへしろいずきんのきばむしゃがただいっき、ほんじんにとびこみ、しょうぎにすわるしんげんに、ばじょうからきりつけます。"
+    },
+    {
+     "text": "立ち上がる間もなく、信玄は、手にした軍配で受け止めました。",
+     "say": "たちあがるまもなく、しんげんは、てにしたぐんばいでうけとめました。"
+    }
+   ]
+  },
+  {
+   "label": "謙信",
+   "era": "八幡原",
+   "headline": "その武者こそ\n上杉謙信",
+   "lines": [
+    {
+     "text": "その武者こそ、上杉謙信でした。",
+     "say": "そのむしゃこそ、うえすぎけんしんでした。"
+    },
+    {
+     "text": "二人が刃を交えたのは、生涯でこの一度きりです。",
+     "say": "ふたりがやいばをまじえたのは、しょうがいでこのいちどきりです。"
+    }
+   ]
+  },
+  {
+   "label": "今",
+   "era": "いま",
+   "headline": "七つの\n刀傷",
+   "lines": [
+    {
+     "text": "いまその場所には、軍配に七つの刀傷が残ったという「三太刀七太刀之跡」の石碑が立っています。",
+     "say": "いまそのばしょには、ぐんばいにななつのかたなきずがのこったという、みたちななたちのあとのせきひがたっています。"
+    }
+   ]
+  }
+ ],
+ "searches": [
+  "music:Gymnopédie Satie piano",
+  "music:Chopin Nocturne piano",
+  "file:stories/media/library/uesugi-kenshin/drama-furinkazan-gackt.jpg",
+  "file:stories/media/library/uesugi-kenshin/yoshitoshi-horse-charge.jpg",
+  "file:stories/media/library/uesugi-kenshin/kuniyoshi-ichikiuchi-shingen.jpg",
+  "file:stories/media/library/uesugi-kenshin/kuniyoshi-seated-hood.jpg",
+  "file:stories/media/library/uesugi-kenshin/yoshitoshi-tsuki-camp.jpg",
+  "file:stories/media/library/takeda-shingen/saijosan-view-kawanakajima.jpg",
+  "file:stories/media/library/takeda-shingen/kawanakajima-screen.jpg",
+  "file:stories/media/library/takeda-shingen/kawanakajima-statue-hachimansha.jpg",
+  "file:stories/media/library/takeda-shingen/kawanakajima-statues-flag.jpg",
+  "file:stories/media/library/takeda-shingen/kawanakajima-ichikiuchi-ukiyoe.jpg",
+  "file:stories/media/library/takeda-shingen/kawanakajima-kumiuchi-print.jpg",
+  "file:stories/media/library/takeda-shingen/shingen-kuniyoshi-kabuto-print.jpg",
+  "file:stories/media/library/takeda-shingen/film-furinkazan-shingen-horse.jpg",
+  "wiki:川中島の戦い",
+  "wiki:松代城",
+  "wiki:妻女山",
+  "wiki:川中島古戦場",
+  "wiki:武田信繁",
+  "web:風林火山 GACKT 上杉謙信 場面写真",
+  "web:風林火山 市川亀治郎 武田信玄 場面写真",
+  "web:風林火山 最終回 川中島 一騎打ち",
+  "web:天と地と 川中島 一騎打ち 映画",
+  "web:三太刀七太刀之跡 石碑",
+  "web:川中島古戦場 一騎打ち像",
+  "web:千曲川 夜 川中島",
+  "web:川中島 朝霧 八幡原",
+  "web:海津城跡 松代城 太鼓門",
+  "web:妻女山 展望台 川中島",
+  "web:武田信繁 肖像 典厩寺",
+  "web:鞭声粛々 夜河を過る 浮世絵 謙信",
+  "web:川中島合戦図屏風 車懸り",
+  "web:かがり火 戦国 陣 夜"
+ ]
+}
