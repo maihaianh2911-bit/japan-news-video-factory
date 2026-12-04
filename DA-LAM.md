@@ -14,7 +14,7 @@ của **mọi kênh cùng nội dung**: Hoàng gia Nhật (kênh 1, 7, 13, 14), 
 9). Kênh 2 và 12 (hoàng gia Anh) ghi ở `DA-LAM.md` của `japan-remix-video-factory`. Bảng của các kênh mới (6, 8, 10, 11, 13, 14) có sẵn từ 4/12/2026, ở cuối trang; bảng cũ của dạng đã dừng (đời sống Edo, bí ẩn, vụ án, tâm lý, đồ dùng) giữ lại để khỏi làm trùng.
 
 
-## Hoàng gia Nhật trước Reiwa — kênh 1 (50 video)
+## Hoàng gia Nhật trước Reiwa — kênh 1 (51 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -68,6 +68,7 @@ của **mọi kênh cùng nội dung**: Hoàng gia Nhật (kênh 1, 7, 13, 14), 
 | 01/12/2026 | 命乞いに来たと思われた昭和天皇が、マッカーサーに告げた言葉 | Thiên hoàng Chiêu Hòa gặp MacArthur 27/9/1945: bị nghĩ là đến xin tha mạng, nhận hết trách nhiệm, xin giúp dân; 32 năm sau vẫn giữ lời hứa không kể ("lời hứa của đàn ông") | #126 | `2026-12-01-showa-macarthur` |
 | 02/12/2026 | 戦争孤児の寺で涙を流した昭和天皇 | Thiên hoàng Chiêu Hòa thăm chùa Intsū-ji nuôi trẻ mồ côi ở Saga (1949): bé gái cầm hai bài vị nói "con là con của Phật" khiến ông rơi nước mắt; dưới dốc, người đàn ông giấu dao gục khóc | #136 | `2026-12-02-showa-insuji` |
 | 02/12/2026 | 終戦の声を奪おうとした反乱軍（宮城事件） | Đêm 14–15/8/1945 (sự kiện Kyūjō): sĩ quan trẻ giết sư đoàn trưởng, chiếm Hoàng cung để cướp đĩa ghi âm lời tuyên bố đầu hàng của Thiên hoàng Chiêu Hòa; thị thần Tokugawa giấu đĩa trong két giữa đống giấy tờ, bị một trung sĩ đánh ngất để cứu mạng; trưa 15/8 giọng nói vang khắp Nhật | #144 | `2026-12-02-kyujo-jiken` |
+| 05/12/2026 | 二・二六事件「自ら近衛師団を率いる」と言った昭和天皇 | Biến cố 2.26 (1936): lần duy nhất Thiên hoàng Chiêu Hòa nổi giận bảo vệ Thị tùng trưởng Suzuki Kantarō, đòi tự dẫn Sư đoàn Cận vệ dẹp loạn; 9 năm sau cùng Thủ tướng Suzuki kết thúc chiến tranh | #171 | `2026-12-04-showa-226` |
 
 ## Sao, người nổi tiếng — kênh 3, Chuyện đời sao Nhật (30 video)
 

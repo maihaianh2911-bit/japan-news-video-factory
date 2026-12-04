@@ -156,6 +156,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [naruhito](naruhito/README.md) | 22 |
 | [naruhito-masako](naruhito-masako/README.md) | 33 |
 | [natsu-tabemono](natsu-tabemono/README.md) | 3 |
+| [ni-ni-roku-1936](ni-ni-roku-1936/README.md) | 1 |
 | [nomura-sachiyo](nomura-sachiyo/README.md) | 11 |
 | [noto-2024](noto-2024/README.md) | 1 |
 | [oda-nobunaga](oda-nobunaga/README.md) | 18 |
@@ -206,6 +207,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [stock-market](stock-market/README.md) | 2 |
 | [sugi-ryotaro](sugi-ryotaro/README.md) | 14 |
 | [supermarket](supermarket/README.md) | 3 |
+| [suzuki-kantaro](suzuki-kantaro/README.md) | 4 |
 | [tabehoudai-chains](tabehoudai-chains/README.md) | 1 |
 | [takakura-ken](takakura-ken/README.md) | 16 |
 | [takamatsu-1582](takamatsu-1582/README.md) | 11 |
