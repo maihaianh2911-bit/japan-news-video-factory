@@ -9,8 +9,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 
 **Từ 4/12/2026: 14 kênh, 4 nội dung** (`CLAUDE.md`, "The 14 channels after 4/12/2026"). Trước khi viết, đọc bảng
 của **mọi kênh cùng nội dung**: Hoàng gia Nhật (kênh 1, 7, 13, 14), Ngôi sao Nhật (3, 4, 10, 11), Lịch sử Nhật (5, 6, 8,
-9). Kênh 2 và 12 (hoàng gia Anh) ghi ở `DA-LAM.md` của `japan-remix-video-factory`. Kênh nào đổi dạng thì thêm bảng mới
-khi có video đầu; bảng cũ của dạng đã dừng (đời sống Edo, bí ẩn, vụ án, tâm lý, đồ dùng) giữ lại để khỏi làm trùng.
+9). Kênh 2 và 12 (hoàng gia Anh) ghi ở `DA-LAM.md` của `japan-remix-video-factory`. Bảng của các kênh mới (6, 8, 10, 11, 13, 14) có sẵn từ 4/12/2026, ở cuối trang; bảng cũ của dạng đã dừng (đời sống Edo, bí ẩn, vụ án, tâm lý, đồ dùng) giữ lại để khỏi làm trùng.
 
 
 ## Hoàng gia Nhật (50 video)
@@ -257,6 +256,48 @@ Kênh 7 từ 3/12/2026 (`CLAUDE.md` block 7H): hoàng gia Nhật, kể lại t�
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 03/12/2026 | 短すぎるベールの雅子さまを救った喜久子さま | Vụ khăn voan ngắn của bà Masako ở tang lễ Hoàng thái hậu Kōjun năm 2000; bà Kikuko (88 tuổi) thay khăn cho bà, rồi viết bênh bà khi Aiko ra đời (từ video 24 phút chủ kênh gửi) | #160 | `2026-12-03-veil-kikuko` |
+
+## Kênh 6 — Lịch sử B (từ 4/12/2026: chuyện thật thời chiến và sau chiến tranh) (0 video)
+
+Luật: `CLAUDE.md`, block "Lịch sử B … — CHANNEL 6". Bảng "Đời sống thời Edo" là dạng cũ của kênh này (đã dừng).
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
+## Kênh 8 — Lịch sử C (từ 4/12/2026: số phận bi thảm của một người) (0 video)
+
+Luật: block "Lịch sử C … — CHANNEL 8". Bảng "Bí ẩn Nhật Bản top 3" là dạng cũ (đã dừng).
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
+## Kênh 10 — Người nổi tiếng C (từ 4/12/2026: sao còn sống, N năm sau biến cố) (0 video)
+
+Luật: block "Người nổi tiếng C … — CHANNEL 10". Video Kiyohara (`2026-12-01-kiyohara-10nen`) nằm ở bảng "Sao, người nổi tiếng"; nếu chưa đăng thì đăng ở kênh này.
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
+## Kênh 11 — Người nổi tiếng D (từ 4/12/2026: …な芸能人3人) (0 video)
+
+Luật: block "Người nổi tiếng D … — CHANNEL 11".
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
+## Kênh 13 — Hoàng gia 3 (từ 4/12/2026: người đã rời hoàng gia, N năm sau) (0 video)
+
+Luật: block "Hoàng gia 3 … — CHANNEL 13". Bảng "Vụ án chấn động" là dạng cũ (đã dừng).
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
+## Kênh 14 — Hoàng gia 4 (từ 4/12/2026: 皇室の…3選) (0 video)
+
+Luật: block "Hoàng gia 4 … — CHANNEL 14". Bảng "Kênh 14: tâm lý học" là dạng cũ (đã dừng).
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
 
 ## Phim, truyện (0 video)
 
