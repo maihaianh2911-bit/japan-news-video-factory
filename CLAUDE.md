@@ -158,7 +158,7 @@ royal family), 10 (sports news), 11 (society news) and 12 (health) are made in `
 | 6 | History B: everyday life in Edo | block 3B | `band` with `"gentle"` (since 3/12/2026) | `[6. Lịch sử B]` | nothing (Claude proposes) |
 | 7 | Hoàng gia 2: the Japanese imperial family, from the owner's long videos (since 3/12/2026; before, business) | block 7H | chosen for the video (`band` on the first) | `[7. Hoàng gia 2]` | **a long video for every video** |
 | 8 | Japan's mysteries, top 3 | block 10 | `nazo` | `[8. Bí ẩn Nhật Bản top 3]` | **the AI pictures**, made from Claude's prompts |
-| 9 | Goods rankings (đồ dùng) | block 9 | `kami` | `[9. Đồ dùng]` | **a model video for every video** |
+| 9 | Old Japan 「…3選」 (until 4/12/2026: goods rankings, đồ dùng) | block 9 | `showa` | `[9. Đồ dùng]` | nothing (Claude proposes) |
 | 13 | Crimes that shook Japan | block 11 | `jiken` | `[13. Vụ án chấn động]` | nothing (Claude proposes the case) |
 | 14 | Psychology explainers (ghost stories until 1/12/2026) | block 12 | drawn in 2D with Remotion (`japan-remix-video-factory` → `doodle/remotion`), the model's lay-out | `[14. Truyện kinh dị]` (until the owner renames it) | nothing (Claude proposes the subject; the model: the re-cuts of 心理学チャンネル「深淵回廊」) |
 
@@ -363,7 +363,7 @@ deleted (common rule 18).
 | 7H. Hoàng gia 2 (channel 7 since 3/12/2026) | `[7. Hoàng gia 2]` | `皇室秘話` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
 | 7. Business people, politicians (dropped 3/12/2026) | `[7. Doanh nghiệp]` | `創業者の物語` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 7B. Business empires (same channel as 7 since 30/11) | `[7. Doanh nghiệp]` | not settled (`企業の物語` to start from) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
-| 9. Goods rankings (đồ dùng) | `[9. Đồ dùng]` | none on screen (`kami`) | 1.25, 0.05, 0.15 | a light, cheerful piece, 0.7 |
+| 9. Old Japan 「…3選」 (goods rankings until 4/12/2026) | `[9. Đồ dùng]` | none on screen (`showa`) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 10. Japan's mysteries, top 3 | `[8. Bí ẩn Nhật Bản top 3]` | none on screen (`nazo`) | 1.25, 0.05, 0.15 | a dark, quiet piece, 0.7 |
 | 11. Crimes that shook Japan | `[13. Vụ án chấn động]` | the bar 日本を震撼させた事件 (`jiken`) | 1.25, 0.05, 0.15 | a dark, quiet piano, 0.7 |
 | 12. Psychology explainers (channel 14; ghost stories until 1/12/2026) | `[14. Truyện kinh dị]` | the channel line 「心理のはなし」 (until the owner names it) | 1.25, 0.05, 0.15 | Satie, Gnossienne 1 (piano), 0.7 |
@@ -1156,7 +1156,59 @@ at the end, which block 7 forbids, are part of this kind's model.
   世界のシェアを奪っていきました。織機工場の片隅から始まったトヨタの歩みは、厳しい教えを残しています。派手な発明で、
   先頭を走る必要はありません。容赦のない規律と、毎日1%の改善が、どんな巨人の強みも打ち砕くのです。
 
-### 9. Goods rankings (đồ dùng) — CHANNEL 9
+### 9. Old Japan, 「…3選」 (until 4/12/2026: goods rankings, đồ dùng) — CHANNEL 9
+**Since 4/12/2026 channel 9 makes the 「…3選」 videos of the YouTube channel 不思議な探究者, no more goods rankings**
+(owner, 3/12/2026, after Claude looked at the 143 shorts of that channel: "Kênh 9 đổi sang dạng này", "Giữ 61–65 giây";
+three of its videos of a million views and more were retold in our words with our pictures, "ok dựng cả 3"; 4/12/2026:
+"Bỏ lệnh đồ dùng đi, kênh này sẽ làm 3 video như t bảo í"). The daily goods video from the box of model videos is
+stopped (its scheduled task, trig_01W4m8ymKn3QEqS4SP8zN4XE, switched off on 4/12/2026); the goods rules further down
+are kept only as the record of those videos. The models are the three videos: `2026-12-03-showa-megumare` (#155,
+62.7 s), `2026-12-03-bubble-shinjirarenai` (#156, 61.7 s), `2026-12-03-maboroshi-minzoku` (#157, 63.2 s).
+- **What the model channel does** (Claude's look of 3/12/2026, told to the owner): old Japan that is hard to believe
+  today (Shōwa, the bubble, before the war); the title read at second 0 in big yellow and red rows; three numbered
+  items, each opened by a card with a deep hit; in each one striking figure set against today (consumption tax 0 %,
+  6.08 % on savings); in 幻の民族 the name kept to the last line of each item; an end of one short line
+  (「いやー、恵まれてましたね」), no greeting; real old photographs, black and white, faces large, a new one every 3–5 s;
+  captions phrase by phrase in the middle, key words in colour; a deep male voice close to 青山龍星; the music very low.
+  Its videos run 66–104 s.
+- **Must — the writing**:
+  1. **The subject is old Japan against today**: Shōwa, the bubble, the years before the war, the Edo period, the
+     peoples of Japan; money, food, habits, work, things once used that were dangerous. What a viewer of 40 and over
+     remembers or never knew. Not the goods of a shop.
+  2. **The first line is the title 「…3選」, read aloud**, nothing before it (「今より、昭和の方が恵まれていたこと3選。」).
+  3. **Three items, each opened by its chapter card**: a scene whose only line is the quote 「1つ目。」, with `"value":
+     "1"` and the item's name as its `headline`. Then 3–5 short sentences: what it was, one striking figure, against
+     today; where the item allows, its name kept to the last line (「…その名前は、サンカ。」).
+  4. **Our own words, true facts**: the model's script is retold, never copied; its wrong or unverifiable claims are
+     left out or replaced by checked facts (the 幻の民族 model's 「サンカは20万人」 and 「原日本人」 come from the made-up
+     books of 三角寛: our narration says they are his, and the caption's ※ note says they are largely invented); a
+     figure is checked in two sources, an estimate goes in a ※ note.
+  5. **Peoples and minorities are told with respect** (Ainu, Ryukyu): what was done to them, and that they live on
+     (the ※ note of #157).
+  6. **The end is one short line**: no greeting, no call to subscribe.
+  7. 61–65 s, measured with `tools/readings.py`.
+- **Must — the editing: the `showa` frame** (`"style": "showa"`, `news/render.py`, made for these videos on
+  3/12/2026): real old photographs filling the frame as they are (black and white stays so, a soft vignette only; a
+  colourised copy is welcome); the hook stacked in big yellow and red rows with 「3選」 in white; a chapter card on the
+  item's own darkened picture (「1つ目」 in white over a red rule, the name in big yellow) with a deep hit on the sound;
+  white gothic captions with a heavy black outline in the middle of the frame, the story's `"keywords"` in yellow; no
+  `kicker`, no `masthead`. `"fx": {"motion": true, "text": true, "enhance": true}`, pace 1.25 / 0.05 / 0.15,
+  `"voice": 2.4`, the gentle piano at 0.7 (`music:Gymnopédie Satie piano`, `music:Satie Gnossienne piano`,
+  `music:Chopin Nocturne piano`). 19–24 pictures a video, each on screen while its own phrase is read, found by `wiki:`
+  and `web:` searches (Japanese words), never clips of another channel's video; an AI picture only for what has no
+  photograph (common rule 14).
+- **What drew views** (common rule 30; owner, 4/12/2026, a screenshot of the TikTok list: "video có view trong 3
+  video", no numbers yet): `2026-12-03-maboroshi-minzoku`, 「日本に実在した、幻の民族3選」, of the three. Claude's
+  reading, told to the owner: a promise of something real about Japan that few know, with names the viewer wants to
+  learn (サンカ, アイヌ, 琉球), each kept to the end of its item; the two others told Shōwa and the bubble, which many
+  viewers remember. Its model had 1.4 million views on the model channel.
+- **How a video is made**: no daily schedule; each video in the chat. Claude proposes the subject and shows the script
+  (common rule 5: built only after the owner's yes); a trial script, 「昭和の日本で普通に使われていた、危ない薬3選」
+  (赤チン, DDT, ヒロポン), was shown on 3/12/2026 and not answered yet. The issue: `python tools/video_issue.py 9 …` (title
+  `[9. Đồ dùng] …` until the owner renames the channel); its line in the table "Đồ dùng" of `DA-LAM.md`. A subject of
+  channel 8 (Japan's mysteries) is not told here, and a story told on one is not told on the other.
+
+**The goods rankings, until 4/12/2026** (the record of how those videos were made; not made any more):
 This kind ranks goods anyone can buy, above all the "神商品" of the 100-yen and 300-yen shops (Daiso, Seria, 3COINS,
 Can★Do), and the other top-N lists it made (souvenirs, chains, local food). It runs in its own chat and **every video is
 made from a model video the owner sends** (owner, 30/11/2026: "video đồ dùng tao sẽ gửi video mẫu"; "2 kênh này k cần
