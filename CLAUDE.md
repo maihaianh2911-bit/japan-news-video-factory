@@ -259,7 +259,9 @@ own channel's block only** (common rule 4), and `DA-LAM.md` before a story is pr
     issue; never without the owner's word);
   - **the workflow runs the same check itself** before it searches or renders a story whose issue carries a channel
     number: a mismatch is not made, the issue gets `jnews-failed` and the reason in Vietnamese. So a wrong channel
-    cannot reach a finished video even when a chat forgets `--story`;
+    cannot reach a finished video even when a chat forgets `--story`. Tried on GitHub on 04/12/2026: a trial list
+    「天皇陛下が持っていないもの3選。」 under a channel-9 issue was refused at the step "Check the story" (nothing searched,
+    nothing rendered, the reason on the issue), and every story since 30/11/2026 passes the check;
   - **the delivery**: `python tools/video_issue.py --deliver stories/<name>.json <folder>` takes the finished video and
     its caption from `renders` after the same check and names them `kenh<N>-<name>.mp4` and `kenh<N>-<name>-caption.txt`;
     only that file is sent to the owner, and the message starts with `Kênh <N> · <channel name>`;
