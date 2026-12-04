@@ -165,7 +165,7 @@ pushes, setup, find folders and lengths still hold.
 
 | Topic and chat | # | Channel (issue label) | The one format of the channel | Its rules | State on 4/12/2026 | Evidence (TikTok views, 4/12/2026) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Japanese imperial family | 1 | Hoàng gia Nhật | the emperors of the past in a moment of danger: the Shōwa emperor and the war years first (also Meiji, Taishō, Empress Kōjun, the Heisei couple), one real line or act | block 1 | runs | 127K 「良宮でよい」, 75K MacArthur, 2,326 因通寺, 747 宮城事件; a TikTok of another account on why the Shōwa emperor was not executed: about 1.2M |
+| Japanese imperial family | 1 | Hoàng gia Nhật | the imperial family before Reiwa (Shōwa & Kōjun, the Heisei couple Akihito & Michiko, Empress Teimei, the princely brothers; select Meiji/Taishō moments): (a) courage, protecting a spouse or loyal retainer under pressure, and (b) surprising human episodes from chamberlains' memoirs | block 1 (updated 4/12) | runs | 127K 「良宮でよい」, 75K MacArthur; market Shorts: 6.9M Shōwa episode, 5.9M MacArthur, 4.24M defending a retainer, 3.31M fugu episode |
 | | 7 | Hoàng gia 2 | the Reiwa family under pressure (雅子さま, 愛子さま): a criticism, then a documented answer; retold from the owner's long videos | block 7H | runs since 3/12 | 105K 「僕は、皇太子である前に、君の夫だ」 (made on channel 1); market: imperial channels of 200–250K subscribers, a short of 2.07M |
 | | 13 | Hoàng gia 3 | 「皇室を離れて〈N〉年、今」: those who left the family or stepped back (清子さん, 眞子さん, 三笠宮家, the former princes), only what is public; Mako and Kei Komuro are private citizens | block "Hoàng gia 3" (basic, 4/12) | **new**: a trial script first; a small pool (20–40), 2–3 videos a week | market: a short on 清子さん's life now, 7.1M |
 | | 14 | Hoàng gia 4 | 「皇室の…3選」: court rules, customs and little-known facts | block "Hoàng gia 4" (basic, 4/12) | **new**: a trial script first, then 5 videos before judging | no evidence found: the least certain of the four |
@@ -434,21 +434,63 @@ on it is written into that channel's block.
    subscribe.
 
 ### 1. The Japanese imperial family — CHANNEL 1
-**Since 4/12/2026** (the section "The 14 channels after 4/12/2026"): channel 1 tells **the emperors of the past in a moment of danger, the Shōwa emperor and
-the war years first** (127K, 75K, 2,326, 747 views); the Reiwa family under pressure (雅子さま, 愛子さま) is channel 7's,
-those who left the family channel 13's, lists channel 14's. The rules below stand for what is left.
-- **Must — the subject**: the Japanese imperial family only (owner, 25/11/2026: "Chat này vẫn chỉ làm hoàng gia
-  nhật"; before, angry at a story of a singer: "mày làm hoàng gia nhật cơ mà"): 天皇家, 秋篠宮家, the princesses
-  who left it, the emperors and empresses of the past; never a foreign royal family (channel 10 of
-  `japan-remix-video-factory`) or a star.
-- **Must — the frame is one of three, in turn** (owner, 26/11/2026: "hoàng gia nhật, hoàng gia anh vẫn phải có
-  luật khung cụ thể, nhưng có thể thay đổi giữa các khung"; the set is Claude's, approved "oke ổn"): `"story"`
-  (the old newspaper: a story of the past, old photographs), `"album"` (the family album: love, a couple, a mother
-  and child), `"magazine"` (the weekly-magazine page: news of today, a statement, a press conference). Chosen by
-  the story; never more than two videos in a row in the same frame. `"full"` and `"band"` are not used here (the
-  looks of the biography and history kinds). Of the 39 videos to 26/11/2026, 35 are in `story`, and the videos
-  over 100k views were made before `album` and `magazine` existed: with a week of numbers (common rule 30), see
-  which frame draws.
+**Updated 4/12/2026 (approved by owner with trial script)**: channel 1 covers **the imperial family before Reiwa** —
+the Shōwa emperor and Empress Kōjun, the Heisei couple (Akihito and Michiko), Empress Teimei and the three princely
+brothers (Chichibu, Takamatsu, Mikasa), plus select iconic Meiji/Taishō episodes. (The current Reiwa household's
+`神対応` and warm moments belong to channel 13; palace drama, contrasts and `スカッと` defences belong to channel 7.)
+Two proven pillars on Japanese YouTube (650K–6.9M views):
+1. **Courage and protection under heavy pressure**: war/rebellion, foreign pressure, rigid court custom, public hostility
+   — answered by one decisive real line or act (protecting a wife, defending a loyal retainer, taking responsibility).
+2. **Surprising, warm or humorous human episodes** from chamberlains' diaries and memoirs (`侍従長の回想`, `入江相政日記`…).
+
+- **Must — the script (approved 4/12/2026, winning over older lines below where they differ)**:
+  1. **Hook (≤ 56 characters, printed on at most 4 rows)**: name the well-known imperial figure in the first half of the
+     sentence + put the sharpest tension or contrast by second 3 (a threat, an insult, or an act wholly out of character,
+     such as the gentle Shōwa emperor's single outburst of fury). Never open by giving away a soft emotional outcome
+     (「…涙を流しました」) and never open with a vague teaser.
+  2. **Put the opposing force or pressure in sentences 2–3**: the rebels, the court faction, the hostile crowd, or the
+     dilemma comes immediately after the hook; the body is how the imperial figure answers it.
+  3. **One video = one single story thread, with the imperial figure at the centre of the narration**: never pack two
+     separate anecdotes into 64 s (the fault of `showa-insuji`, 2,326 views), and never let minor figures (soldiers,
+     chamberlains) take over the middle 40 seconds while the emperor disappears (`kyujo-jiken`, 747 views).
+  4. **2–3 short real lines, plain to the ear**: archaic written Japanese in diaries/records (`朕`, `悉く`) is put into
+     natural spoken Japanese keeping the exact true meaning, with a `※` note in the caption naming the source wording.
+     No Wikipedia-style explanation or filler transitions.
+  5. **End on a concrete visual scene or a time-jump payoff (X years later)** — never a narrator's moral or conclusion.
+  6. **12–15 sentences, `pace`: `1.25 / 0.05 / 0.15`, measured at `63–64 s`** (`tools/readings.py`) so the rendered video
+     lands cleanly in `61–65 s`.
+
+- **Must — the pictures and pacing (approved 4/12/2026)**:
+  1. **No picture stays on screen too long (~3–5 s per picture, ~16–20 pictures in a 64 s video)**: the hook picture
+     stays at most **5 seconds** (if scene 1 lasts over 5 s, give it 2 pictures); in the body, **any scene/idea over 6 s
+     must have at least 2 pictures**, and a long beat over 10 s must use 3–4 pictures (or be split into two scenes) so
+     the visual rhythm never stalls.
+  2. **Hook picture**: the sharpest real photograph of the main imperial figure (enlarged/lit with `enhance` or
+     `tools/upscale.py`, or a clean colourised copy `web:… カラー化`), face clear in the upper half, clear of the hook text.
+  3. **Body pictures (solving scarce event photos)**: do not force every scene to show a photo of that exact room/hour —
+     alternate period portraits of the imperial figure with authentic historical context photos (the snowy street, the
+     troops, the opposing statesman, postwar ruins). For Meiji/Taishō stories, crisp colour historical prints (`錦絵` /
+     lithographs) may be used in middle scenes, while the hook remains a real portrait.
+  4. **Tone, frame, voice, music**: old B&W or light `sepia` for the past, shifting to colour when the ending reaches
+     later years; every picture moves (`push-in`, `pull-back`, `pan`), whole face inside the frame, `"depth": false` on
+     flat documents/newspapers; turn among `"story"`, `"album"` and `"magazine"` (never >2 in a row); seal `皇室の物語`;
+     voice `青山龍星` (`"voice": 2.4`); the owner's flute (`owner-flute-1-long.mp3`, `"volume": 0.7`).
+
+- **Approved model script of 4/12/2026** (2.26 Incident — the one morning the gentle Shōwa emperor erupted in anger to
+  defend his loyal chamberlain Suzuki Kantarō; 12 sentences, 629 kana, 63.5 s at 1.25; owner: "đc đó, rất hay"):
+  穏やかだった昭和天皇が、生涯でただ一度だけ激怒したのは、信頼していた老臣たちが銃で撃たれた朝でした。1936年2月26日、
+  雪の東京で千四百人もの若い兵士が反乱を起こし、重臣たちの屋敷を襲います。侍従長の鈴木貫太郎も四発の銃弾を浴びて倒れ、
+  妻が身を挺して、とどめの一撃だけを食い止めました。ところが宮中へ来た陸軍の首脳は、反乱軍を責めるどころか、「国を思う
+  気持ちは認めてほしい」とかばい始めたのです。その瞬間、三十四歳の天皇は、陸軍大臣をまっすぐ見据えて言い放ちました。
+  「わたしが最も信頼する老臣を倒すのは、真綿でわたしの首を締めるのと同じだ」。それでも軍が討伐をためらうと、天皇はさらに
+  言い切ります。「それなら、わたしが自ら近衛師団を率いて鎮圧に行く」。その気迫に押されて軍は動き出し、反乱はわずか四日で
+  崩れ去りました。それから九年後の夏、敗戦の瀬戸際で、天皇が総理大臣に呼び戻した人物がいます。あの雪の朝に撃ち込まれた
+  銃弾を胸に残したまま、七十七歳で立ち上がった鈴木貫太郎でした。終戦を決める地下の防空壕で、天皇のすぐ隣に座っていたの
+  は、あの日、天皇が怒りで守り抜いた老臣でした。
+  (※ note: spoken wording adapted from General Honjō Shigeru's diary 『本庄日記』.)
+
+- **Earlier history and references** (kept for context):
+  - **Must — the frame is one of three, in turn** (owner, 26/11/2026): `"story"`, `"album"`, `"magazine"`, never more than two videos in a row in the same frame; `"full"` and `"band"` are not used here.
 - **Must — the music**: the owner's flute (above).
 - **Must — the script** (owner, 29/11/2026, in the chat that looked into the videos without views: of the day's
   videos "0 video nào có view, tỉ lệ xem hết chỉ loanh quanh 8-10%, xem tb cũng ngắn". Claude wrote two trial
