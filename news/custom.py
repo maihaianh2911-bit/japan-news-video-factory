@@ -20,7 +20,7 @@ from .story import Beat
 from .visuals import Footage, Photo
 
 STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "scenes", "issue", "style", "kicker",
-              "music", "pace", "fx", "voice", "masthead", "speaker", "host", "keywords"}
+              "music", "pace", "fx", "voice", "masthead", "speaker", "host", "keywords", "trial"}
 STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide", "album", "magazine", "jidai", "goods",
           "kami", "nazo", "jiken", "showa")
 SCENE_KEYS = {"label", "headline", "lines", "value", "evidence", "photo", "cut", "why", "era", "speaker", "points",
@@ -269,6 +269,9 @@ def validate(data, name=None):
     voice = data.get("voice", 1.0)
     if not isinstance(voice, (int, float)) or isinstance(voice, bool) or not 0.5 <= voice <= 2.5:
         problems.append(f'"voice" must be a number from 0.5 to 2.5 (1.7 = 70 % louder), got {voice!r}')
+    if "trial" in data and not isinstance(data["trial"], bool):
+        problems.append(f'"trial" must be true or false (true: a trial or sample video, the 61-second rule does not '
+                        f'stop its render), got {data["trial"]!r}')
     pace = data.get("pace")
     if pace is not None:
         if not isinstance(pace, dict):
@@ -456,6 +459,15 @@ def toned(image, tone):
     return ImageOps.colorize(grey, black="#1d130a", mid="#8c6c47", white="#f6e8cb")
 
 
+TRIAL_NAME = re.compile(r"(^|-)(thu|mau|test|demo)(-|$)", re.I)
+
+
+def is_trial(data, path):
+    """A trial or sample video (common rule 2's exception): "trial": true, or a story name with thu, mau, test or demo
+    (the trials of this repo are named so: 2026-11-30-thu-jidai-takamatsu, mau-boj). The 61-second rule does not stop it."""
+    return data.get("trial") is True or bool(TRIAL_NAME.search(Path(path).stem))
+
+
 def load_story(path, pictures=None):
     data = read(path)
     found = found_pictures(data, pictures)
@@ -473,7 +485,7 @@ def load_story(path, pictures=None):
                       float(pace.get("speed", 0.96)), float(pace.get("line_pause", 0.0)),
                       float(pace.get("scene_pause", 0.0)), data.get("fx"), float(data.get("voice", 1.0)),
                       data.get("masthead", ""), data.get("speaker", ""), data.get("host"),
-                      tuple(data.get("keywords") or ()))
+                      tuple(data.get("keywords") or ()), is_trial(data, path))
     report_without_picture(data)
     beats, photos = [], {}
     for index, scene in enumerate(data["scenes"]):

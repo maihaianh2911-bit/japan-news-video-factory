@@ -55,6 +55,7 @@ class Release:
     speaker: str = ""            # VOICEVOX voice "<name>" or "<name>/<style>" ("" = 青山龍星/ノーマル, voice.SPEAKER)
     host: object = None          # "band" frame: a narrator character at the foot ({"name": …, "poses": [...]}), or None
     keywords: tuple = ()         # "nazo" frame: words printed in colour in the captions and the hook
+    trial: bool = False          # a trial or sample video: the 61-second rule (common rule 2) does not stop its render
 
 
 def compact(value):

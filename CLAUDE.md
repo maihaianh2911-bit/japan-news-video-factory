@@ -17,7 +17,10 @@ it stands in that channel's own section.
 2. **Vertical (1080×1920), and never under 61 seconds** (owner, 19/11/2026: "chỉ cần trên 61s"; the "60 seconds"
    of the older text is gone). Under 61 s: add true scenes and details of the same story, never padding, and tell
    the owner what was added. Only exception: a trial or sample video — the owner says so, or the issue title or
-   notes say `thử`, `mẫu`, `test` or `demo`.
+   notes say `thử`, `mẫu`, `test` or `demo`. **The machine holds to it since 04/12/2026** (as in
+   `japan-remix-video-factory`): `python -m news` refuses a voice under 61 s before the video is made (the run fails
+   and the issue says why), unless the story carries `"trial": true` or its name has `thu`, `mau`, `test` or `demo`
+   (`2026-11-30-thu-jidai-takamatsu`). A real video is measured with `tools/readings.py` first, so it never gets there.
 3. **Every video is 61–65 seconds; only the film channel is longer, 2–3 minutes** (owner, 26/11/2026: "trừ phim
    ra, còn lại cho về hết 61-65s"; before, each channel had its own length: `ts` up to 80 s, history up to 138 s).
    A script that runs longer is cut to its main thread and its most gripping details, never delivered long.
