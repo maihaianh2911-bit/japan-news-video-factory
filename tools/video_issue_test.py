@@ -64,6 +64,10 @@ def main():
         (bool(tool.seal_problems(story("昭和天皇は涙を流しました。", style="story"), "2026-12-05-x", 1)), "a sealed channel without kicker stops"),
         (bool(tool.seal_problems(story("昭和天皇は涙を流しました。", style="story", kicker="皇室の物語り"), "2026-12-05-x", 1)), "a mistyped kicker stops"),
         (not tool.seal_problems(story("昭和天皇は涙を流しました。", style="story", kicker="皇室の物語"), "2026-12-05-x", 1), "a valid kicker passes"),
+        (not tool.seal_problems(story("中森明菜は舞台に戻りました。", style="magazine", kicker="あの人の今"), "2026-12-05-x", 3), "あの人の今 passes seal_problems"),
+        (tool.SEALS["あの人の今"] == {3}, "あの人の今 belongs solely to channel 3"),
+        (not tool.seal_problems(story("大谷翔平はホームランを放ちました。", style="full", kicker="球界秘話"), "2026-12-05-x", 10), "球界秘話 passes seal_problems"),
+        (tool.SEALS["球界秘話"] == {10} and tool.SEALS["伝説の瞬間"] == {10}, "球界秘話 and 伝説の瞬間 belong solely to channel 10"),
         (not tool.seal_problems(story("昭和天皇は涙を流しました。", style="story"), "2026-12-03-x", 1), "stories before SPLIT are left alone"),
         # every word list belongs to a channel of the 14, and no word stands on two sides of one pair
         (all(channel in tool.CHANNELS for _, _, words in tool.ALIKE for channel in words), "the channels of ALIKE exist"),

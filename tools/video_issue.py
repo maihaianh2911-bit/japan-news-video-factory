@@ -56,9 +56,9 @@ CHANNELS = {
     7: ("Hoàng gia 2", NEWS, "0e8a16", "Hoàng gia Nhật: hậu trường cung đình, đối lập và màn giải vây (皇室秘話)"),
     13: ("Hoàng gia 3", NEWS, "d11f1f", "Hoàng gia Nhật: gia đình Thiên hoàng Reiwa — 神対応 và tình cảm ấm áp"),
     14: ("Hoàng gia 4", NEWS, "4b0082", "Đang tạm dừng chờ gán chủ đề mới (đã bỏ 皇室の…3選 từ 4/12/2026)"),
-    3: ("Người nổi tiếng A", NEWS, "e99695", "Ngôi sao: sao mất N năm, gia đình còn sống giờ ra sao"),
+    3: ("Người nổi tiếng A", NEWS, "e99695", "Ngôi sao giải trí: gia đình sao đã mất & sao còn sống vượt biến cố (家族の物語 / あの人の今)"),
     4: ("Người nổi tiếng B", NEWS, "f9d0c4", "Ngôi sao: khoảnh khắc cảm động / 神対応 từ radar YouTube 2 tuần gần nhất (人物伝)"),
-    10: ("Người nổi tiếng C", NEWS, "0052cc", "Ngôi sao: sao, vận động viên còn sống, N năm sau biến cố giờ ra sao"),
+    10: ("Người nổi tiếng C", NEWS, "0052cc", "Bóng chày & thể thao Nhật: 1 trận / 1 khoảnh khắc từ radar YouTube 2 tuần (球界秘話 / 伝説の瞬間)"),
     11: ("Người nổi tiếng D", NEWS, "5319e7", "Đang tạm dừng chờ gán chủ đề mới (đã bỏ …な芸能人3人 từ 4/12/2026)"),
     5: ("Lịch sử A", NEWS, "8b4513", "Lịch sử: trận đánh 'làm thế nào', chỉ tên lớn, khung jidai"),
     6: ("Lịch sử B", NEWS, "c5a572", "Lịch sử: chuyện thật thời chiến và sau chiến tranh của lính, dân thường"),
@@ -71,7 +71,8 @@ CHANNELS = {
 # "The rules of each kind of video"); the list frame showa (no seal) is channels 9, 11 and 14's; a k10 story is
 # channel 2's or 12's. A story whose issue is of another channel was opened under the wrong number.
 SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {7}, "令和の皇室": {13}, "皇室の絆": {13}, "皇室を離れて": {13},
-         "夫婦の物語": {3}, "家族の物語": {3}, "昭和のスター": {3}, "人物伝": {4}, "あの人の今": {10}, "戦国の物語": {5},
+         "夫婦の物語": {3}, "家族の物語": {3}, "昭和のスター": {3}, "あの人の今": {3}, "人物伝": {4},
+         "球界秘話": {10}, "伝説の瞬間": {10}, "戦国の物語": {5},
          "江戸の物語": {5}, "明治の物語": {5}, "幕末の物語": {5}, "平安の物語": {5}, "鎌倉の物語": {5}, "日本の歴史": {5},
          "戦争の記憶": {6}, "悲運の人": {8}}
 SEALED_CHANNELS = {n for group in SEALS.values() for n in group}

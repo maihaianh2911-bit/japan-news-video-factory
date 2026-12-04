@@ -169,10 +169,10 @@ pushes, setup, find folders and lengths still hold.
 | | 7 | Hoàng gia 2 | palace winds, contrasts & `スカッと` defences (`皇室秘話`): court/宮内庁 pressure, contrasts between branches (Akishino/Kiko vs the Emperor's household), and poised defences by Kikuko, Hisako, Hanako, Sayako, Masako — autonomous from high-view topics + press photos (owner video optional) | block 7H (updated 4/12) | runs since 3/12 | 105K 「僕は、皇太子である前に、君の夫だ」; market Shorts: 1.83M & 1.28M 違和感, 1.76M Sayako defending Masako, 135K–323K スカッと/ベール事件 |
 | | 13 | Hoàng gia 3 | the Reiwa household's `神対応` & warm family moments (`令和の皇室`): Naruhito, Masako & Aiko handling unexpected moments at duties/diplomacy/streets + warm bonds (with Sayako, Hanako, Hisako); owner sends long source videos (`<= 5s` non-adjacent cuts + press photos) | block "Hoàng gia 3" (updated 4/12) | **locked in 4/12** | market Shorts: **1M–12.39M views** (12.39M Aiko guide moment, 6.25M Aiko 神対応, 4.58M motorcade yielding to ambulance, 3.57M–3.36M Masako) |
 | (slot open) | 14 | Hoàng gia 4 *(paused)* | **paused 4/12/2026** (`皇室の…3選` dropped: YouTube ceiling only 3K–64K after 1–2 years; imperial topic consolidated to 3 channels: 1, 7, 13; channel 14 awaits reassignment) | paused | **paused** | `皇室 3選` topped out at 3K–64K on YouTube |
-| Japanese stars | 3 | Người nổi tiếng A | a star who died and the spouse or children living now (`家族の物語` / `夫婦の物語`): hook names deceased + living family + striking present-day step/turn (no `「…その後の暮らしです。」` suffix); pictures match each line's emotion | block 2 (updated 4/12) | runs | 60K 團十郎・麻央, 18K 中尾彬, 11K 西城秀樹, 2,382 中山美穂; 356–560 when both of the couple are dead |
+| Japanese stars & athletes | 3 | Người nổi tiếng A | **entertainment stars** (singers, actors, idols — never athletes): **(a)** a star who died & the living spouse/children now, AND **(b)** a **living** star overcoming a major crisis/illness/retirement (`家族の物語` / `夫婦の物語` / `あの人の今`); emotion-matched photos | block 2 (updated 4/12) | **locked in 4/12** | 60K 團十郎・麻央, 18K 中尾彬, 11K 西城秀樹; market: 1.56M, 1.07M 中森明菜, 520K 石橋貴明 |
 | | 4 | Người nổi tiếng B | one moving / `神対応` moment of a **comedian, TV legend or national star** (`人物伝`): topics picked from **hits uploaded in the last 2 weeks** on rival Shorts channels, fact-checked & rewritten in our own words + emotion-matched clean photos (no source video needed) | block 6 (updated 4/12) | **locked in 4/12** | market Shorts in last days: 2.02M Shimura×Hamada (6d), 730K Shimura×Yuki (2d), 460K Sugi (2d), 260K Matayoshi (2d), 120K Udo (21h) |
-| | 10 | Người nổi tiếng C | 「〈event〉から〈N〉年、〈name〉の今」: a **living** star or athlete after an arrest, an illness, a retirement, a fall; only what they or their family said publicly | block "Người nổi tiếng C" (block 2's series of 1/12 and its model 清原和博) | **new**: first video the Kiyohara story `2026-12-01-kiyohara-10nen` if the owner has not posted it yet | market: 「〈name〉 衝撃の現在」 shorts of about 3M |
-| (slot open) | 11 | Người nổi tiếng D *(paused)* | **paused 4/12/2026** (`…な芸能人3人` dropped: clean non-gossip lists cap at 1.6K–5K views while 1M+ lists carry defamation risk; stars topic consolidated to 3 channels: 3, 4, 10; channel 11 awaits reassignment) | paused | **paused** | own: 245–247; clean market lists: 1.6K–5.2K |
+| | 10 | Người nổi tiếng C | **Japanese baseball & national athletes (`球界秘話` / `伝説の瞬間`)**: **one match / one single incident** (never a 20-year biography flashback), picked from **hits in the last 2 weeks** on rival baseball Shorts channels, prioritizing active icons (大谷翔平, 山本由伸, イチロー, ダルビッシュ, 羽生結弦…); clean sports photos, `speed: 1.3`, piano | block "Người nổi tiếng C" (updated 4/12) | **locked in 4/12** | market Shorts in last 2w: **12.78M** Ohtani, **4.11M & 3.97M** Ichiro, **3.75M & 3.20M** Yamamoto, **1.14M** Ohtani booing (10d), **575K** Ichiro bow (3d), **125K** Ichiro (1d) |
+| (slot open) | 11 | Người nổi tiếng D *(paused)* | **paused 4/12/2026** (`…な芸能人3人` dropped: clean non-gossip lists cap at 1.6K–5K views while 1M+ lists carry defamation risk; consolidated to 3 channels: 3, 4, 10; channel 11 awaits reassignment) | paused | **paused** | own: 245–247; clean market lists: 1.6K–5.2K |
 | Japanese history | 5 | Lịch sử A | a battle "how was it done", **only names everyone knows** (秀吉, 信長, 家康, 信玄, 謙信, 政宗…), the huge numbers in the first line | block 3 | runs, narrowed (no lesser-known warlord) | 14K 小田原征伐; 155–267 for 真田昌幸, 竹中半兵衛, 「敵に塩を送る」, 家康's life |
 | | 6 | Lịch sử B | true stories of the war and the years after it, of soldiers and ordinary people, in real photographs (a story with the emperor goes to channel 1) | block "Lịch sử B" (basic, 4/12) | **new** (Edo life stopped): a trial script first; the least certain of the four | own: Edo life 114–516; market: 戦史研究会, 318K subscribers, the largest history channel found |
 | | 8 | Lịch sử C | one person's tragic fate (a princess, a warlord's family, a man punished), told with feeling, never graphic | block "Lịch sử C" (basic, 4/12) | **new** (mysteries with AI pictures stopped): a trial script first | own: mysteries 127–177; market: long videos of 3.4M, ミッドナイトムーン |
@@ -180,10 +180,11 @@ pushes, setup, find folders and lengths still hold.
 | British royal family (`japan-remix-video-factory`) | 2 | Hoàng gia Anh | Elizabeth II and her generation (Philip, Margaret, her parents) | remix `CLAUDE.md`, k10 | runs | 101K Philip and Elizabeth, 4,871 Margaret (on account 12), 993, 871, 673, 632 |
 | | 12 | Hoàng gia Anh 2 | Diana and her two sons, through to William, Catherine and their children | remix `CLAUDE.md`, k10 (basic rules of 4/12) | **new** (health stopped): a trial script first | own: Diana 169, 399 (not love or family stories); market: shorts of 510K–1.4M |
 
-- **One story on one channel only.** Inside a topic the stories are split by person and time, as the table says: an
-  emperor of the past to 1, the Reiwa family to 7, those who left to 13, lists to 14; a dead star with a living family
-  to 3, a comedian or TV legend to 4, a living star after an event to 10, lists to 11; a battle to 5, war and postwar
-  people to 6, a tragic fate to 8, hidden Japan to 9; Elizabeth's generation to 2, Diana and the Wales family to 12.
+- **One story on one channel only.** Inside a topic the stories are split cleanly so no two channels ever overlap:
+  pre-Reiwa emperors/royals to 1, palace contrasts & `スカッと` defences to 7, Reiwa `神対応` & warm bonds to 13 (14 paused);
+  entertainment stars' bereaved families & living stars overcoming life crises to 3, one backstage/`神対応` moment of a
+  comedian or star toward another person to 4, baseball & national athletes to 10 (11 paused); a battle to 5, war and
+  postwar people to 6, a tragic fate to 8, hidden Japan to 9; Elizabeth's generation to 2, Diana and the Wales family to 12.
   Before writing, read the tables of **every channel of the topic** in `DA-LAM.md`.
 - **Stopped on 4/12/2026**: Edo life, Japan's mysteries with AI pictures, crimes, psychology, the goods rankings and
   the Shōwa and bubble lists, and in `japan-remix-video-factory` sports news and society news (`tin-tuc/`) and health
@@ -602,43 +603,48 @@ ng nhật, m đọc hook m có hiểu ko, m có ở lại k hay lướt đi". Th
 8. **The subject is free**: a death and a loss draw views as a love story does (`nakao-ikenami` and `danjuro-mao`
    are both about a death).
 
-### 2. Stars: a star who died and the family living now — CHANNEL 3
-**Updated 4/12/2026 (approved by owner with trial script)**: channel 3 is exclusively **a Shōwa or Heisei star whom
-viewers of 40+ know at once who has died, and the life of their living spouse, child or sibling in recent years**
-(60K `danjuro-mao`, 18K `nakao-ikenami`, 11K `saijo-hideki-8nen`). **Never make a video where both people of the couple
-are dead** (`nomura-sachiyo` 555, `kiki-uchida` 442, `sakamoto-kyu` 345). A **living** star's own life after a crisis
-belongs to **channel 10** (`あの人の今`).
+### 2. Stars: bereaved family & living entertainment stars after a life turn — CHANNEL 3
+**Updated 4/12/2026 (owner: "ok chốt, cả việc gộp kênh 3 nữa")**: channel 3 covers **all Shōwa and Heisei entertainment
+stars (singers, actors, idols, TV personalities — never athletes, who belong exclusively to channel 10)** across **both**
+life-turn branches so its S-tier star pool stays deep (~150+ household names) with zero artificial split:
+1. **A deceased star (or deceased spouse/child of a star) and the living family today** (`danjuro-mao` 60K,
+   `nakao-ikenami` 18K, `saijo-hideki-8nen` 11K). **Never make a video where both people of the couple are dead**
+   (`nomura-sachiyo` 555, `kiki-uchida` 442, `sakamoto-kyu` 345).
+2. **A living entertainment star overcoming a major life turn or crisis** — severe illness, peak retirement into an
+   unexpected path, or rebuilding life after a fall/debt (`中森明菜`, `山口百恵`, `石橋貴明`, `見栄晴`…). **Fairness rule for
+   living people**: only facts confirmed publicly by the person, their family, the courts or major press; never mock age or
+   appearance, and never touch unjudged accusations or open scandals. *(One short backstage/`神対応` interaction toward
+   another person belongs to channel 4.)*
 
 - **Must — the script (approved 4/12/2026)**:
-  1. **Hook (≤ 56 characters, 4 rows max)**: name the deceased star + the living family member + **immediately plant the
-     striking present-day detail or turn that moves viewers** (the 12-year-old daughter's answer on her father
-     remarrying, the quiet step Matsuda Seiko revealed at 62, the son stepping onto stage in his father's jacket). **Drop
-     the mechanical suffix `「…その後の暮らしです。」`** so hooks never sound repetitive.
+  1. **Hook (≤ 56 characters, 4 rows max)**: name the household-name star immediately + **plant the striking present-day
+     step, turn or contrast that moves viewers** (the quiet step Matsuda Seiko revealed at 62, the 12-year-old daughter's
+     answer on her father remarrying, the star's unexpected life years after retiring). **Drop the mechanical suffix
+     `「…その後の暮らしです。」`** unless completely natural, so hooks never sound repetitive.
   2. **Chronological 3-beat body (never jump back and forth)**:
-     - Beat 1 (the parting): one concrete visual detail of the loss or funeral (the 14-year-old son carrying the coffin,
-       the mother holding the small urn in the snow).
-     - Beat 2 (the quiet years after): told in our own storytelling words from press material — never a list of dates or
-       career records.
-     - Beat 3 (the living family's step in recent years — the heart of the video): a concrete act or 1–2 real spoken
-       lines in `「」` from the last few years showing how the deceased lives on through them.
-  3. **End on a concrete present-day scene** (on stage, at home, with a keepsake) — never end on the death or a
-     narrator's conclusion.
+     - Beat 1 (the loss or crisis): one concrete visual detail of the parting, illness or turning point.
+     - Beat 2 (the quiet struggle after): told in our own storytelling words using press as raw material — never a dry list
+       of dates or career records.
+     - Beat 3 (the step forward in recent years — the heart of the video): a concrete act or 1–2 real spoken lines in `「」`
+       from the last few years, with family as the emotional thread.
+  3. **End on a concrete, hopeful present-day scene** (on stage, at home, with a keepsake) — never end on the death, the
+     fall, or a narrator's conclusion.
   4. **11–15 sentences, `pace`: `1.25 / 0.05 / 0.15`, measured at `63–64 s`** (`tools/readings.py`, rendered `61–65 s`).
 
 - **Must — pictures & pacing (owner, 4/12/2026: "chỉ cần hình ảnh phù hợp với ý nghĩa câu nói là đc")**:
-  1. **Every picture matches the exact meaning and emotion of the line being spoken**: a sorrowful or parting line takes
-     a quiet, somber photograph; a warm memory or hopeful step forward takes a bright, smiling or expressive stage/family
+  1. **Every picture matches the exact meaning and emotion of the line being spoken**: a sorrowful or crisis line takes a
+     quiet, somber photograph; a warm memory or hopeful step forward takes a bright, smiling or expressive stage/family
      photograph; switch immediately to the person named by the line (mask any unpublicised minor's face with
      `tools/mask_faces.py`).
   2. **No picture held too long**: hook ≤ **5 s** (2 pictures if scene 1 > 5 s); body pictures **3–4.5 s each** (16–22
      pictures per 64 s; ≥ 2 pictures for any scene > 6 s, 3–4 pictures if > 10 s).
   3. **Look, seal, voice, music**: turn among `"album"`, `"band"`, `"full"` and `"magazine"` by the pictures (never >2
-     in a row in the same frame); seal `家族の物語` or `夫婦の物語`; voice `青山龍星` (`"voice": 2.4`); owner's flute (`0.7`).
-     Autonomous from press + library (no owner source video required).
+     in a row in the same frame); seal `家族の物語`, `夫婦の物語` or `あの人の今`; voice `青山龍星` (`"voice": 2.4`); owner's flute
+     (`0.7`). Autonomous from press + library (no owner source video required).
 
 - **Approved model scripts**:
-  - **4/12/2026** (Matsuda Seiko after losing her only daughter Kanda Sayaka — earning a law degree at 62 in silence;
-    12 sentences, 634 kana, 63.8 s at 1.25):
+  - **4/12/2026 — Bereaved family branch** (Matsuda Seiko after losing her only daughter Kanda Sayaka — earning a law degree
+    at 62 in silence; 12 sentences, 634 kana, 63.8 s at 1.25):
     一人娘の神田沙也加さんを亡くした松田聖子が、六十二歳で明かした静かな一歩に、多くの人が涙しました。2021年12月、舞台で主
     演を務めていた三十五歳の沙也加さんが、公演当日の札幌で突然この世を去ります。雪の降る斎場の前で、父の神田正輝と並んで小
     さな骨壺を抱えた松田聖子は、深々と頭を下げたまま言葉を失っていました。「しばらくの間、そっとしておいていただけたらあり
@@ -648,8 +654,10 @@ belongs to **channel 10** (`あの人の今`).
     部の勉強をやり遂げていたのです。法律の本を開き、レポートを書き続けた四年間でした。2024年の春、六十二歳で卒業を果たした
     彼女は、「学ぶことが前を向く力をくれた」と明かしました。昨年末には紅白の舞台へ戻り、いまもコンサートではマイクを握りし
     め、空を見上げて娘のデビュー曲『ever since』を歌い続けています。
+  - **1/12/2026 — Living comeback pacing reference** (`2026-12-01-kiyohara-10nen`, #133, 63.6 s at 1.25; already posted on
+    channel 3 — note: from 4/12/2026 athletes go to channel 10, entertainment stars stay here).
   - **Earlier hits in `stories/`**: `2026-11-26-danjuro-mao` (60K), `2026-11-24-nakao-ikenami` (18K),
-    `2026-12-02-saijo-hideki-8nen` (11K), `2026-11-24-rikuryu` (couple hit before the split).
+    `2026-12-02-saijo-hideki-8nen` (11K).
 - Its issues: `python tools/video_issue.py 3 …` (title `[3. Người nổi tiếng A] …`).
 
 ### 3. History — CHANNEL 5
@@ -1026,41 +1034,61 @@ Claude's basic rules (4/12/2026, as above); the mysteries with AI pictures (127�
 - **The issue**: `python tools/video_issue.py 8 …` (title `[8. Lịch sử C] …`); its table "Kênh 8 — Lịch sử C (từ
   4/12/2026)" in `DA-LAM.md`.
 
-### Người nổi tiếng C: a living star or athlete, years after the event — CHANNEL 10 (basic rules of 4/12/2026)
-Claude's basic rules (4/12/2026, as above). The owner approved the series 「〈event〉から〈N〉年後の今」 and its model,
-清原和博, on 1/12/2026 (block 2); since 4/12/2026 a living person's "now" is this channel's and a dead star's is
-channel 3's.
-- **The subject**: a star or athlete of Shōwa and Heisei whom viewers of 40 and over know at once, still living, after
-  one big event: an arrest, a grave illness, a retirement, a fall, a debt; the life since known from their own words and
-  the press of the last years. One moment of a comedian is channel 4's, a list channel 11's.
-- **The writing: the six points of the 1/12/2026 series and its model 清原和博**: the first line the series title
-  (「覚醒剤で逮捕されてから10年。清原和博の、その後の暮らしです。」), the event, then the life to now in the order it
-  happened with the family as its thread, the press as material only, one or two real words, the end a real scene of the
-  last years. What the hits of channel 3 add: the "now" is their own steps and their family's, in the press of the
-  last two years; the end is hopeful and concrete (Tokyo Dome calling his name), never the fall.
-  - **The 1/12/2026 model** (`2026-12-01-kiyohara-10nen`, 63.6 s at 1.25, 15 sentences; `say`: 勝児 かつじ):
-    覚醒剤で逮捕されてから10年。清原和博の、その後の暮らしです。2016年2月、甲子園の英雄は、自宅で逮捕されました。そのとき家
-    には、もう妻も、二人の息子もいませんでした。本当の地獄は、保釈されてから始まります。重いうつ病に沈み、頭に浮かぶのは、死ぬ
-    ことばかりでした。医師は、治ることはないが、回復はできると告げました。そのころ長男の正吾は、父の事件と両親の離婚で野球を
-    嫌いになり、自分からバットを置いていました。それでも大学に入ると、父を元気にしたい一心で、6年ぶりにバットを握ります。2023
-    年春には、次男の勝児が甲子園でヒットを打ち、ネット裏の父は、何度も拳を突き上げました。2024年9月、神宮球場。慶応の4番に
-    座った正吾は、9回2アウトから、同点ホームランを放ちました。「見たか！」と、スタンドの父を指さします。父の目には、涙が浮かん
-    でいました。そして2025年11月、東京ドーム。「背番号5、ファースト清原和博」。巨人を去って20年、その名前が、ふたたびドーム
-    に響きました。「とんぼ」が流れ、スタンドから声が飛びます。「清原ーッ！」
-    (Material: 文藝春秋PLUS 2020/06/10, TV東京 2024/09/25, デイリー 2023/03/21, 2024/09/29, 2025/11/23.)
-- **Fair to a living person**: only what they, their family, the courts and the press made public; a sentence as the
-  court gave it; nothing about their present they have not confirmed (a relapse, a new trouble, their money); never a
-  story built on an accusation no court has judged, or on a trouble still open; no mockery of the fall. A child appears
-  only as the press shows them (a son on the field), never a minor named for a family trouble.
-- **The pictures**: real photographs only (common rule 14): their best-known years, the event (the arrest, the press
-  conference), the recent years; faces large; the family only in pictures the press published; a minor's face covered
-  with `tools/mask_faces.py` unless the press showed it (a son on the field). The library has `kiyohara`,
-  `kiyohara-shogo`, `kiyohara-katsuji`.
-- **To start from**: `magazine` (the weekly-magazine page of today's stories; the Kiyohara video was made in it),
-  `"kicker": "あの人の今"`; pace 1.25 / 0.05 / 0.15, `"voice": 2.4`, the owner's flute at 0.7.
-- **Already made**: `2026-12-01-kiyohara-10nen` (made before the split, in channel 3's table of `DA-LAM.md`; the owner
-  posted it, 04/12/2026: "đăng rồi"): the model, not to be made again. The issue: `python tools/video_issue.py 10 …` (title
-  `[10. Người nổi tiếng C] …`); its table "Kênh 10 — Người nổi tiếng C (từ 4/12/2026)" in `DA-LAM.md`.
+### Người nổi tiếng C: Japanese baseball & athlete single-moment stories (`球界秘話`) — CHANNEL 10
+**Rebuilt 4/12/2026 (owner: "phương án A" → "ok chốt")**: to achieve **0% overlap** with channels 3 and 4, living
+entertainment stars returned to channel 3 and channel 10 moved exclusively to **Japanese Pro Baseball / MLB (`プロ野球` ~80%)
+and iconic national athletes (~20%: figure skating, Olympics, Sumo)** — one of the largest Shorts niches in Japan
+(`12.78M` Ohtani, `4.11M & 3.97M` Ichiro, `3.75M & 3.20M` Yamamoto, `1.14M` Ohtani booing in 10 days, `575K` Ichiro bow in
+3 days). Never dry daily game-score news.
+
+- **Must — topic selection from the 2-week YouTube radar (autonomous, no owner source video needed)**:
+  1. Scan Shorts uploaded within the **last 2 weeks (`直近2週間`)** on top Japanese baseball/athlete story channels:
+     - `なんでジャパン` (`UCn6eoiDrocx1a-nudjFSNDg`)
+     - `人生送りバント` (`UCshB0aLPfJb_XBrSvSt_2Dw`)
+     - `9回裏の野球雑学` (`UCjhUR4JEP3GM550A6kgsWIw`)
+     - `代打の神様` (`UCVQnQcXGx-wOpnAPIgCFmbw`), `ノノたまTV` (`UC4DfUTbVd0dlIsVj3tmIYxA`), `鳥肌ベースボール` (`UCJfHT4b37eP-1B1fFYSwA2A`)
+  2. **Prioritize active, currently hot icons first** (大谷翔平, 山本由伸, イチロー, ダルビッシュ有, 佐々木朗希, 今永昇太, WBC侍ジャパン,
+     羽生結弦, りくりゅう…) whose recent Shorts broke out in views and are not yet in `DA-LAM.md`.
+  3. Cross-check facts & verbatim quotes in sports press (`Full-Count`, `Number Web`, `Sponichi`, `J SPORTS`, `The Answer`),
+     then **rewrite completely in our own words** and build with clean sports press photographs (never cut copyrighted
+     NPB/MLB/WBC broadcast footage).
+
+- **Must — the script (single-incident rule, approved 4/12/2026)**:
+  1. **NEVER jump back 10–20 years to tell biography (`1999年、18歳で…`) in sentence 2** (owner, 4/12/2026: "kể chuyện từ
+     năm 1999 thế này có ổn ko" — biographical flashbacks kill Shorts retention). The entire 63 s video **stays locked onto
+     ONE single match or ONE single incident from start to finish**!
+  2. **Hook (≤ 56 characters, 4 rows max)**: name the star athlete + the high-tension stadium/game moment while holding back
+     what they did or said next.
+  3. **Straight-line 4-beat flow**: (1) high-tension game/stadium moment → (2) immediate context of *that* match in 1–2
+     sentences → (3) the play or act on the field → (4) **1–2 verbatim spoken lines in `「」`** (from the athlete, manager
+     or rival) that command respect from fans and media.
+  4. **Read fast**: `"pace": {"speed": 1.3, "line_pause": 0.05, "scene_pause": 0.15}`, measured at **`63–64 s`**
+     (`tools/readings.py`, rendered `61–65 s`).
+
+- **Must — pictures & pacing**:
+  1. **Every picture matches the exact meaning and emotion of the spoken line**: tense crowd/at-bat photos for boos or
+     pressure; full-swing/celebration photos for the decisive play; warm smiling interview/dugout photos for the post-game
+     quote; switch immediately to the manager/teammate/rival when named.
+  2. **Clean sports photographs only**: no TV broadcast screenshots carrying scorebugs, tickers or channel logos. Hook ≤
+     **5 s**; body **3–4.5 s each** (16–22 pictures per 64 s; ≥ 2 pictures if scene > 6 s).
+  3. **Look, seal, voice, music**: `"full"` or `"band"` (with `masthead` ≤ 9 chars for wide stadium photos); seal
+     **`球界秘話`** (baseball) or **`伝説の瞬間`** (other sports/Olympics); voice `青山龍星` (`"voice": 2.4`); **gentle piano
+     (`0.7`)** so its sound differs from channel 3's flute.
+
+- **Approved model script (4/12/2026 — Ohtani Shōhei silencing 40,000 booing Blue Jays fans & praising their passion; 12
+  sentences, 661 kana, 63.3 s at 1.3; sources: Full-Count & J SPORTS 2024/04/27)**:
+  敵地の4万人から激しいブーイングを浴びた大谷翔平が、直後に見せた振る舞いにアメリカ中が静まり返りました。移籍騒動のさなかにトロ
+  ント行きの誤報が出たことで、ブルージェイズのファンは大谷の加入をすっかり信じ込んでいました。そのためドジャースの一員として初
+  めて敵地に立った瞬間、裏切られたと感じた客席から、地鳴りのようなブーイングが降り注ぎます。しかし第1打席に入った大谷は、表情
+  ひとつ変えません。内角へ食い込む変化球を完璧に振り抜くと、打球はそのままライトスタンドへ突き刺さる先制ホームランになったの
+  です。騒然としていた球場が一瞬で静まり返り、ベンチへ戻った大谷は、わざとブーイングする仲間たちと無邪気に笑い合いました。ロ
+  バーツ監督も、「彼はブーイングを聞いた。そして打席に立てば、ただ打つだけだ」と舌を巻きます。さらに現地メディアを心から驚かせ
+  たのは、試合後のインタビューでした。記者から容赦ないブーイングについて聞かれると、大谷は穏やかな笑顔でこう答えたのです。
+  「自分のチームが好きだからこそ、相手の選手にブーイングをするんだと思います」。「その熱量に、野球が好きなんだというリスペクト
+  を逆に感じましたし、ファンが楽しいのが一番です」。自分を叩いた4万人さえ称えてみせた器の大きさに、翌日の地元メディアやファンか
+  らも最大級の賛辞が送られました。
+- Its issues: `python tools/video_issue.py 10 …` (title `[10. Người nổi tiếng C] …`); its table "Kênh 10 — Người nổi tiếng C"
+  in `DA-LAM.md`.
 
 ### Người nổi tiếng D — CHANNEL 11 *(PAUSED 4/12/2026 — open slot awaiting reassignment)*
 **Paused on 4/12/2026 (owner: "đc, thế bây giờ làm kênh 4")**: `…な芸能人3人` was dropped after live YouTube Shorts checks

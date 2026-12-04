@@ -71,6 +71,8 @@ của **mọi kênh cùng nội dung**: Hoàng gia Nhật (kênh 1, 7, 13, 14), 
 
 ## Sao, người nổi tiếng — kênh 3, Người nổi tiếng A (30 video)
 
+Từ 4/12/2026: giới nghệ sĩ giải trí (ca sĩ, diễn viên, idol — không làm vận động viên): (a) ngôi sao đã mất & gia đình còn sống hiện nay, và (b) ngôi sao còn sống vượt biến cố lớn (`家族の物語` / `夫婦の物語` / `あの人の今`). Vận động viên thuộc kênh 10.
+
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 16/11/2026 | 昭和の歌姫 美空ひばり | thử kênh nghệ sĩ Showa | #7 | `2026-11-16-misora-hibari` |
@@ -273,9 +275,9 @@ Luật: block "Lịch sử C … — CHANNEL 8". Bảng "Bí ẩn Nhật Bản t
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-## Kênh 10 — Người nổi tiếng C (từ 4/12/2026: sao còn sống, N năm sau biến cố) (0 video)
+## Kênh 10 — Người nổi tiếng C (từ 4/12/2026: huyền thoại bóng chày & thể thao Nhật — 球界秘話 / 伝説の瞬間) (0 video)
 
-Luật: block "Người nổi tiếng C … — CHANNEL 10". Video Kiyohara (`2026-12-01-kiyohara-10nen`) nằm ở bảng "Sao, người nổi tiếng", chủ kênh đã đăng: là bài mẫu, không làm lại.
+Luật: block "Người nổi tiếng C … — CHANNEL 10" (1 trận / 1 khoảnh khắc duy nhất từ radar YouTube 2 tuần, không lùi kể tiểu sử cũ). Bài `rikuryu` (#65) và `kiyohara-10nen` (#133) đã đăng ở bảng kênh 3 trước khi chia kênh, không làm lại.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
