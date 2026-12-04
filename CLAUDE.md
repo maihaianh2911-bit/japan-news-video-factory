@@ -169,7 +169,7 @@ pushes, setup, find folders and lengths still hold.
 | | 7 | Hoàng gia 2 | palace winds, contrasts & `スカッと` defences (`皇室秘話`): court/宮内庁 pressure, contrasts between branches (Akishino/Kiko vs the Emperor's household), and poised defences by Kikuko, Hisako, Hanako, Sayako, Masako — autonomous from high-view topics + press photos (owner video optional) | block 7H (updated 4/12) | runs since 3/12 | 105K 「僕は、皇太子である前に、君の夫だ」; market Shorts: 1.83M & 1.28M 違和感, 1.76M Sayako defending Masako, 135K–323K スカッと/ベール事件 |
 | | 13 | Hoàng gia 3 | the Reiwa household's `神対応` & warm family moments (`令和の皇室`): Naruhito, Masako & Aiko handling unexpected moments at duties/diplomacy/streets + warm bonds (with Sayako, Hanako, Hisako); owner sends long source videos (`<= 5s` non-adjacent cuts + press photos) | block "Hoàng gia 3" (updated 4/12) | **locked in 4/12** | market Shorts: **1M–12.39M views** (12.39M Aiko guide moment, 6.25M Aiko 神対応, 4.58M motorcade yielding to ambulance, 3.57M–3.36M Masako) |
 | (slot open) | 14 | Hoàng gia 4 *(paused)* | **paused 4/12/2026** (`皇室の…3選` dropped: YouTube ceiling only 3K–64K after 1–2 years; imperial topic consolidated to 3 channels: 1, 7, 13; channel 14 awaits reassignment) | paused | **paused** | `皇室 3選` topped out at 3K–64K on YouTube |
-| Japanese stars | 3 | Người nổi tiếng A | 「〈name〉が亡くなって〈N〉年。」 a star who died and the spouse or children living now | block 2 (its series of 1/12, for deaths only) | runs | 60K 團十郎・麻央, 18K 中尾彬, 11K 西城秀樹, 2,382 中山美穂; 356–560 when both of the couple are dead |
+| Japanese stars | 3 | Người nổi tiếng A | a star who died and the spouse or children living now (`家族の物語` / `夫婦の物語`): hook names deceased + living family + striking present-day step/turn (no `「…その後の暮らしです。」` suffix); pictures match each line's emotion | block 2 (updated 4/12) | runs | 60K 團十郎・麻央, 18K 中尾彬, 11K 西城秀樹, 2,382 中山美穂; 356–560 when both of the couple are dead |
 | | 4 | Người nổi tiếng B | one moving moment of a **comedian or TV legend** (志村けん, 明石家さんま, タモリ, ドリフ, 桂歌丸…) toward another person | block 6 (its writing of 2/12; the comedians' basic rules of 4/12) | runs, narrowed: a trial script on a comedian first | own: 114–120 (an actor, a film star, a manga artist); market: shorts of 4–9.8M, all about comedians |
 | | 10 | Người nổi tiếng C | 「〈event〉から〈N〉年、〈name〉の今」: a **living** star or athlete after an arrest, an illness, a retirement, a fall; only what they or their family said publicly | block "Người nổi tiếng C" (block 2's series of 1/12 and its model 清原和博) | **new**: first video the Kiyohara story `2026-12-01-kiyohara-10nen` if the owner has not posted it yet | market: 「〈name〉 衝撃の現在」 shorts of about 3M |
 | | 11 | Người nổi tiếng D | 「…な芸能人3人」: three stars who share one point, life-stage themes (an illness made public, a second career, a late marriage or divorce, a famous parent); never mockery or gossip about a living person | block "Người nổi tiếng D" (basic, 4/12) | **new**, the weakest pick: a trial script first, 5 videos then judge | own: 245–247 (two lists of 19/11); market: 1–6M, but the hits are gossip (defamation risk) |
@@ -602,126 +602,55 @@ ng nhật, m đọc hook m có hiểu ko, m có ở lại k hay lướt đi". Th
 8. **The subject is free**: a death and a loss draw views as a love story does (`nakao-ikenami` and `danjuro-mao`
    are both about a death).
 
-### 2. Stars — CHANNEL 3
-**Since 4/12/2026** (the section "The 14 channels after 4/12/2026"): channel 3 keeps the series **for deaths only**: 「〈name〉が亡くなって〈N〉年。」 and the
-spouse or children living now (60K, 18K, 11K, 2,382 views; 356–560 when both of the couple are dead). A living star's
-own "now" after an arrest, an illness, a retirement (the Kiyohara model below) is **channel 10's** (Người nổi tiếng C),
-with the series rules below: those rules are channel 10's as much as channel 3's.
-- **Must — the series 「〈name〉、〈event〉から〈N〉年後の今」 (owner, 1/12/2026; it wins over every older line of this
-  block and over the eight points of "2 and 6" for this channel; channel 4 keeps them).** How it came: the owner asked
-  for "cuộc sống của những nghệ sĩ thời xưa (đối tượng khán giả 40+) bây giờ thế nào", "kể cả là cuộc sống của những
-  cặp đôi", and gave the example of a Vietnamese star of the past who ended up begging; then "muốn xây 1 series:
-  cuộc sống của .... sau ... năm". Three trial scripts were turned down: 大原麗子 dying alone in 2009 ("ko hay"),
-  堀ちえみ seven years after tongue cancer, a chain of press quotes ("đổi hẳn cách viết nhé", then "đổi người đi làm
-  ơn"; and of the way it was written: "dò báo để lấy chất liệu thôi, k ai chép lại báo như m cả"). The fourth, 清原和博
-  ten years after his arrest, was approved ("ổn đấy, cái này ổn hẳn luôn", then "ok lưu lại đi, dựng đi"):
-  1. **The subject**: a Showa or Heisei star the audience of 40 and over knows at once (a singer, an actor, an idol, an
-     athlete's life off the field), with one big event: an arrest, a grave illness, the death of a spouse, a
-     retirement, a debt, a fall. A person alone or a couple or a family; the life since then must be known from the
-     press of the last years.
-  2. **The first line is the series title, said plainly**: 「〈event〉から〈N〉年。〈name〉の、その後の暮らしです。」 (the
-     owner: "mở: sau xxx năm, cuộc sống của ... hoặc cuộc sống của xx sau xx năm"). Nothing before it.
-  3. **The body: the event, then the life from then to now, in the order it happened** (owner: "thân bài kể về biến cố
-     và cuộc sống đến bh"); the family (the spouse, the children) is the thread through it.
-  4. **The press is material only: the script is told in our own words, as a story.** No chain of quotes and figures
-     from the articles; one or two real words that hit hardest (a cry, a short line), no more. Every fact is true;
-     the telling may be dramatised (common rule 9).
-  5. **The end is a real scene of the last years** (in the model, Tokyo Dome calling his name), never a conclusion.
-  6. 61–65 s, measured with `tools/readings.py` before a number is given.
-- **The model** (63.6 s at 1.25, 15 sentences; `say`: 勝児 かつじ):
-  覚醒剤で逮捕されてから10年。清原和博の、その後の暮らしです。2016年2月、甲子園の英雄は、自宅で逮捕されました。そのとき家
-  には、もう妻も、二人の息子もいませんでした。本当の地獄は、保釈されてから始まります。重いうつ病に沈み、頭に浮かぶのは、死ぬ
-  ことばかりでした。医師は、治ることはないが、回復はできると告げました。そのころ長男の正吾は、父の事件と両親の離婚で野球を
-  嫌いになり、自分からバットを置いていました。それでも大学に入ると、父を元気にしたい一心で、6年ぶりにバットを握ります。2023
-  年春には、次男の勝児が甲子園でヒットを打ち、ネット裏の父は、何度も拳を突き上げました。2024年9月、神宮球場。慶応の4番に
-  座った正吾は、9回2アウトから、同点ホームランを放ちました。「見たか！」と、スタンドの父を指さします。父の目には、涙が浮かん
-  でいました。そして2025年11月、東京ドーム。「背番号5、ファースト清原和博」。巨人を去って20年、その名前が、ふたたびドーム
-  に響きました。「とんぼ」が流れ、スタンドから声が飛びます。「清原ーッ！」
-  (Material: 文藝春秋PLUS 2020/06/10, TV東京 2024/09/25, デイリー 2023/03/21, 2024/09/29, 2025/11/23.)
-- **What drew views (common rule 30; the owner's TikTok numbers of 2/12/2026, views / likes)**: `danjuro-mao` 60K / 513,
-  `nakao-ikenami` 18K / 185, `saijo-hideki-8nen` 3,460 / 49 (on the day it was posted), `rikuryu` 2,519 / 241;
-  against `nomura-sachiyo` 555, `kiki-uchida` 442, `sakamoto-kyu` 345 (`kiyohara-10nen` not posted yet). Claude's
-  reading, told to the owner: **the three that drew views open on 「〈name〉が亡くなって〈N〉年。」 and tell the life of
-  someone still living** (a husband who has not remarried and a 12-year-old daughter's answer; a wife who tells his last
-  days; a wife and three children, a son singing his father's song), with something they said or did in the last two
-  years; the three without views are about people who are all dead (Nomura and his wife, Kiki and Uchida, Sakamoto Kyu
-  dead since 1985), open on a fact of the past (a court case, a record in America, a death after a death), and end on a
-  death or a narrator's conclusion. So for this series: **the "now" is a living spouse or child, in the press of the
-  last years**; the end is their scene, never the death. The frame did not decide (`album`, `full`, `band` all drew).
-- **Must — the subject**: the love and married life of famous Japanese people — Showa stars, actors, singers,
-  athletes: couples, a marriage, a loss, a promise kept (the growth plan the owner accepted on 25/11/2026: "Ok từ
-  ngày mai hãy cải thiện"; the kind of story that drew views, `masako-rikon`). No beauty tips, backstage gossip
-  or gossip lists (another channel, if the owner opens one).
-- **Must — the music**: the owner's flute (above).
-- **Must — the script** (owner, 29/11/2026; the steps above were followed, the owner said "Ổn" of the trial script and
-  "Đẩy cho nhánh A"). This kind is **branch A of the famous-people topic**: the story of a couple or a family of
-  famous people, told round one moment; branch B is a whole life (block 6), and a story stands in one branch only.
-  - **Inside branch A the subject is free; only the writing is ruled.** Claude had proposed to keep to love stories
-    and to put couples in the news with a happy ending first, and the owner refused: "Ko thể nào, có thể làm cả bi
-    kịch v...v.v chứ, đừng ép nội dung, ép cách viết thôi". A love, a marriage, a loss, a tragedy may all be told.
-  - **The writing: the eight points of "2 and 6" above, and the nine script rules of block 1 (the imperial family)
-    with two changes** (owner, 30/11/2026; the three videos with views do both):
-    - **a second line after the first is allowed when it says what the video will show** (「妻の池波志乃が明かした
-      最期の姿に、涙する人が後を絶ちません。」, 「父の再婚について聞かれた、12歳の娘の答えに、多くの人が胸を打たれま
-      した。」); a reaction of the public in it is a real one a press article reports. A second line that only
-      teases, with nothing in it (「それでもお二人は、その日の予定を、一つも変えませんでした。」), stays forbidden;
-    - **a short narrator's line that leads into a real line is allowed** (「池波はこう明かしています。」,
-      「弔辞の中で、松井は明かします。」). A narrator's sentence that explains, concludes or only carries the story
-      on stays forbidden.
-    The last sentence follows point 6 of "2 and 6".
-  - **The models**: the three videos with views, `2026-11-24-nakao-ikenami`, `2026-11-26-danjuro-mao`,
-    `2026-11-24-rikuryu` (their scripts are in `stories/`). The trial script of 29/11/2026 below was written before
-    the points of 30/11/2026 and still stands as an example of the nine rules.
-  - **The trial script of 29/11/2026** (63.4 s by `tools/readings.py`, 15 sentences; not built as a video yet, and its
-    story is free to be made): 内田裕也が勝手に出した離婚届を、樹木希林は裁判で取り消させました。結婚して間もなく、
-    夫は酒に酔っては暴れ、わずか1年半で家を出ていきます。そして結婚から8年後、妻に黙って、役所に離婚届を出しました。
-    樹木希林は裁判を起こし、その離婚を無効にさせます。一人娘の也哉子さんは、母を問い詰めました。「なぜ、こんな関係を
-    続けるの」。母は平然と答えます。「だってお父さんには、ひとかけらの純なものがあるから」。二人が顔を合わせるのは、
-    年にほんの数回。それでも、71歳の夫が逮捕されたとき、カメラの前で頭を下げたのは、妻でした。2018年。全身をがんに
-    冒された樹木希林は、最期に、夫に会いたがります。75歳で息を引き取った妻の葬儀。喪主の席には、車いすの夫が座って
-    いました。その前で娘は、若い日の父が母に送った手紙を読み上げます。手紙は、自分の夢と賭けごとで苦労をかけている
-    ことを詫び、こう結ばれていました。「メシ、この野郎、てめぇ。でも、本当に心から愛しています」。その半年後、内田裕也は、
-    あとを追うように亡くなります。40年以上、別々に暮らした二人は、いま、同じ墓に眠っています。 (From memory, not
-    checked again, so for the caption's ※ note when it is made: the letter's last line and its apology, the wheelchair,
-    the shared grave, the arrest at 71 and her apology, the daughter's question and its answer, his death half a year
-    later.)
-  - **What the look at the batch of 28/11 found**: `sakamoto-kyu` opened on two facts everyone knows, then a vague
-    teaser (「残された妻は、夫の歌に、もう一度救われることになります。」), a telling by dates, a turn told without
-    its words (「スタッフの言葉に心を動かされたのです」) and a narrator's conclusion as the last line; in the `album`
-    frame the photograph takes the top third of the screen and the first one stands for 5 s. `amuro-namie` is a
-    summary of a career: more than half of its 16 sentences are ages, figures and records. `rikuryu`, the most viewed
-    of the kind: a hook that leaves a question, 18 short sentences each an act or a line, a turn in every scene, a
-    picture as the last line.
-- **To start from**: the owner's model script (Takeuchi Yuko's widower, in "When the owner sends an original
-  video"); what people said on SNS only as a press article reports it; any of the five frames, by the pictures
-  (`full` for tall, sharp modern photographs, `album` for a couple or a family looked back on, `magazine` for a
-  statement), and when two fit as well, the one the last video did not use; the first picture the most striking
-  face of the story, moving from the first frame (with `fx` the engine shows the hook from the very first frame,
-  larger when it is short).
-- **The growth plan** (25/11/2026, after videos without views; the causes Claude gave: a weak first two seconds, a
-  machine voice, one channel mixing every topic, a mass-produced look). Posting is the owner's side: one or two
-  videos a day at 19–21 h Japan time, about 20 videos before judging, never delete a video. With the week's
-  numbers (common rule 30): 0–50 views a video points at the channel (settings, re-uploads, VPN), a few hundred
-  that stop at the videos. The owner refused shorter test videos (25/11/2026, angry: "Sao lại 36s. Video k đc
-  dưới 60s cơ mà").
-- **What drew views** (common rule 30; owner, 29/11/2026, sending the TikTok copy of `2026-11-24-rikuryu`, issue
-  #65: "Vidoe này có nhiều lượt xem nhất" — no numbers yet). What that video has, against the videos made after it:
-  - **a couple in the news now, with a happy ending**: Olympic gold in 2/2026, the engagement in 8/2026; young
-    athletes the whole country cheered for. (Claude wrote here on 29/11/2026 that the videos after it, mostly a death
-    or a loss told years later, drew no views. Wrong: on 30/11/2026 the owner showed the three videos of the kind
-    with views, `rikuryu`, `2026-11-24-nakao-ikenami` and `2026-11-26-danjuro-mao`, two of them about a death.
-    What the three share is in "2 and 6" above.)
-  - **a hook that promises a reveal**: 「「戦友」と呼び合ってきたりくりゅうの二人が、ついに本当の関係を明かしました。」
-    (34 characters, the nickname everyone knows, a question the viewer wants answered);
-  - **an underdog arc with a turn in every scene**: near retirement at 26, a part-time job → a chance meeting
-    (「雷が落ちた」) → 5th place and tears → her line 「璃来が龍一くんのために滑るね」 → gold → the press conference
-    that held back → the engagement → the proposal on the rink where they first met → a light last detail (the ring
-    stuck at the knuckle, both laughing);
-  - **the look**: `full`, tall sharp modern photographs, faces large, 24 pictures in 69 s (a new one about every
-    3 s); 青山龍星 and the gentle piano (`Chopin Nocturne`), made before the flute and もち子さん.
-  Settle what draws views with the week's numbers (views, viewed vs swiped away, average % viewed) of the three
-  videos with views and 3–4 others.
-- Its issues: `python tools/video_issue.py 3 …` (title `[3. Người nổi tiếng A] …`), never kind 1's `[1. Hoàng gia Nhật]`.
+### 2. Stars: a star who died and the family living now — CHANNEL 3
+**Updated 4/12/2026 (approved by owner with trial script)**: channel 3 is exclusively **a Shōwa or Heisei star whom
+viewers of 40+ know at once who has died, and the life of their living spouse, child or sibling in recent years**
+(60K `danjuro-mao`, 18K `nakao-ikenami`, 11K `saijo-hideki-8nen`). **Never make a video where both people of the couple
+are dead** (`nomura-sachiyo` 555, `kiki-uchida` 442, `sakamoto-kyu` 345). A **living** star's own life after a crisis
+belongs to **channel 10** (`あの人の今`).
+
+- **Must — the script (approved 4/12/2026)**:
+  1. **Hook (≤ 56 characters, 4 rows max)**: name the deceased star + the living family member + **immediately plant the
+     striking present-day detail or turn that moves viewers** (the 12-year-old daughter's answer on her father
+     remarrying, the quiet step Matsuda Seiko revealed at 62, the son stepping onto stage in his father's jacket). **Drop
+     the mechanical suffix `「…その後の暮らしです。」`** so hooks never sound repetitive.
+  2. **Chronological 3-beat body (never jump back and forth)**:
+     - Beat 1 (the parting): one concrete visual detail of the loss or funeral (the 14-year-old son carrying the coffin,
+       the mother holding the small urn in the snow).
+     - Beat 2 (the quiet years after): told in our own storytelling words from press material — never a list of dates or
+       career records.
+     - Beat 3 (the living family's step in recent years — the heart of the video): a concrete act or 1–2 real spoken
+       lines in `「」` from the last few years showing how the deceased lives on through them.
+  3. **End on a concrete present-day scene** (on stage, at home, with a keepsake) — never end on the death or a
+     narrator's conclusion.
+  4. **11–15 sentences, `pace`: `1.25 / 0.05 / 0.15`, measured at `63–64 s`** (`tools/readings.py`, rendered `61–65 s`).
+
+- **Must — pictures & pacing (owner, 4/12/2026: "chỉ cần hình ảnh phù hợp với ý nghĩa câu nói là đc")**:
+  1. **Every picture matches the exact meaning and emotion of the line being spoken**: a sorrowful or parting line takes
+     a quiet, somber photograph; a warm memory or hopeful step forward takes a bright, smiling or expressive stage/family
+     photograph; switch immediately to the person named by the line (mask any unpublicised minor's face with
+     `tools/mask_faces.py`).
+  2. **No picture held too long**: hook ≤ **5 s** (2 pictures if scene 1 > 5 s); body pictures **3–4.5 s each** (16–22
+     pictures per 64 s; ≥ 2 pictures for any scene > 6 s, 3–4 pictures if > 10 s).
+  3. **Look, seal, voice, music**: turn among `"album"`, `"band"`, `"full"` and `"magazine"` by the pictures (never >2
+     in a row in the same frame); seal `家族の物語` or `夫婦の物語`; voice `青山龍星` (`"voice": 2.4`); owner's flute (`0.7`).
+     Autonomous from press + library (no owner source video required).
+
+- **Approved model scripts**:
+  - **4/12/2026** (Matsuda Seiko after losing her only daughter Kanda Sayaka — earning a law degree at 62 in silence;
+    12 sentences, 634 kana, 63.8 s at 1.25):
+    一人娘の神田沙也加さんを亡くした松田聖子が、六十二歳で明かした静かな一歩に、多くの人が涙しました。2021年12月、舞台で主
+    演を務めていた三十五歳の沙也加さんが、公演当日の札幌で突然この世を去ります。雪の降る斎場の前で、父の神田正輝と並んで小
+    さな骨壺を抱えた松田聖子は、深々と頭を下げたまま言葉を失っていました。「しばらくの間、そっとしておいていただけたらあり
+    がたいです」。その言葉を残して紅白歌合戦も辞退し、彼女は表舞台から姿を消します。数か月後、黒いドレスでステージに戻った
+    彼女は、涙をこらえながら客席へこう語りかけました。「沙也加の歌声は、いまもわたしの中でずっと生き続けています」。そんな
+    深い悲しみの中で、彼女が誰にも言わずに続けていたことがありました。毎晩のように一人で机に向かい、通信教育で中央大学法学
+    部の勉強をやり遂げていたのです。法律の本を開き、レポートを書き続けた四年間でした。2024年の春、六十二歳で卒業を果たした
+    彼女は、「学ぶことが前を向く力をくれた」と明かしました。昨年末には紅白の舞台へ戻り、いまもコンサートではマイクを握りし
+    め、空を見上げて娘のデビュー曲『ever since』を歌い続けています。
+  - **Earlier hits in `stories/`**: `2026-11-26-danjuro-mao` (60K), `2026-11-24-nakao-ikenami` (18K),
+    `2026-12-02-saijo-hideki-8nen` (11K), `2026-11-24-rikuryu` (couple hit before the split).
+- Its issues: `python tools/video_issue.py 3 …` (title `[3. Người nổi tiếng A] …`).
 
 ### 3. History — CHANNEL 5
 **Since 4/12/2026** (the section "The 14 channels after 4/12/2026"): **only names everyone knows** (秀吉, 信長, 家康, 信玄, 謙信, 政宗…), the huge numbers in the
@@ -1108,11 +1037,21 @@ channel 3's.
 - **The subject**: a star or athlete of Shōwa and Heisei whom viewers of 40 and over know at once, still living, after
   one big event: an arrest, a grave illness, a retirement, a fall, a debt; the life since known from their own words and
   the press of the last years. One moment of a comedian is channel 4's, a list channel 11's.
-- **The writing: the six points of block 2's series (1/12/2026) and its model 清原和博**, as written there: the first line
-  the series title (「覚醒剤で逮捕されてから10年。清原和博の、その後の暮らしです。」), the event, then the life to now in the order it
+- **The writing: the six points of the 1/12/2026 series and its model 清原和博**: the first line the series title
+  (「覚醒剤で逮捕されてから10年。清原和博の、その後の暮らしです。」), the event, then the life to now in the order it
   happened with the family as its thread, the press as material only, one or two real words, the end a real scene of the
   last years. What the hits of channel 3 add: the "now" is their own steps and their family's, in the press of the
   last two years; the end is hopeful and concrete (Tokyo Dome calling his name), never the fall.
+  - **The 1/12/2026 model** (`2026-12-01-kiyohara-10nen`, 63.6 s at 1.25, 15 sentences; `say`: 勝児 かつじ):
+    覚醒剤で逮捕されてから10年。清原和博の、その後の暮らしです。2016年2月、甲子園の英雄は、自宅で逮捕されました。そのとき家
+    には、もう妻も、二人の息子もいませんでした。本当の地獄は、保釈されてから始まります。重いうつ病に沈み、頭に浮かぶのは、死ぬ
+    ことばかりでした。医師は、治ることはないが、回復はできると告げました。そのころ長男の正吾は、父の事件と両親の離婚で野球を
+    嫌いになり、自分からバットを置いていました。それでも大学に入ると、父を元気にしたい一心で、6年ぶりにバットを握ります。2023
+    年春には、次男の勝児が甲子園でヒットを打ち、ネット裏の父は、何度も拳を突き上げました。2024年9月、神宮球場。慶応の4番に
+    座った正吾は、9回2アウトから、同点ホームランを放ちました。「見たか！」と、スタンドの父を指さします。父の目には、涙が浮かん
+    でいました。そして2025年11月、東京ドーム。「背番号5、ファースト清原和博」。巨人を去って20年、その名前が、ふたたびドーム
+    に響きました。「とんぼ」が流れ、スタンドから声が飛びます。「清原ーッ！」
+    (Material: 文藝春秋PLUS 2020/06/10, TV東京 2024/09/25, デイリー 2023/03/21, 2024/09/29, 2025/11/23.)
 - **Fair to a living person**: only what they, their family, the courts and the press made public; a sentence as the
   court gave it; nothing about their present they have not confirmed (a relapse, a new trouble, their money); never a
   story built on an accusation no court has judged, or on a trouble still open; no mockery of the fall. A child appears
