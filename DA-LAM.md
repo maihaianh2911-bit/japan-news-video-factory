@@ -280,9 +280,9 @@ Luật: block "Người nổi tiếng C … — CHANNEL 10". Video Kiyohara (`20
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-## Kênh 11 — Người nổi tiếng D (từ 4/12/2026: …な芸能人3人) (0 video)
+## Kênh 11 — ĐÃ DỪNG / Tạm dừng chờ gán chủ đề mới (đã bỏ …な芸能人3人 ngày 4/12/2026) (0 video)
 
-Luật: block "Người nổi tiếng D … — CHANNEL 11".
+Đã rút chủ đề Ngôi sao Nhật xuống 3 kênh (3, 4, 10); kênh 11 để trống chờ gán chủ đề mới (không ghi video mới vào đây).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |

@@ -170,9 +170,9 @@ pushes, setup, find folders and lengths still hold.
 | | 13 | Hoàng gia 3 | the Reiwa household's `神対応` & warm family moments (`令和の皇室`): Naruhito, Masako & Aiko handling unexpected moments at duties/diplomacy/streets + warm bonds (with Sayako, Hanako, Hisako); owner sends long source videos (`<= 5s` non-adjacent cuts + press photos) | block "Hoàng gia 3" (updated 4/12) | **locked in 4/12** | market Shorts: **1M–12.39M views** (12.39M Aiko guide moment, 6.25M Aiko 神対応, 4.58M motorcade yielding to ambulance, 3.57M–3.36M Masako) |
 | (slot open) | 14 | Hoàng gia 4 *(paused)* | **paused 4/12/2026** (`皇室の…3選` dropped: YouTube ceiling only 3K–64K after 1–2 years; imperial topic consolidated to 3 channels: 1, 7, 13; channel 14 awaits reassignment) | paused | **paused** | `皇室 3選` topped out at 3K–64K on YouTube |
 | Japanese stars | 3 | Người nổi tiếng A | a star who died and the spouse or children living now (`家族の物語` / `夫婦の物語`): hook names deceased + living family + striking present-day step/turn (no `「…その後の暮らしです。」` suffix); pictures match each line's emotion | block 2 (updated 4/12) | runs | 60K 團十郎・麻央, 18K 中尾彬, 11K 西城秀樹, 2,382 中山美穂; 356–560 when both of the couple are dead |
-| | 4 | Người nổi tiếng B | one moving moment of a **comedian or TV legend** (志村けん, 明石家さんま, タモリ, ドリフ, 桂歌丸…) toward another person | block 6 (its writing of 2/12; the comedians' basic rules of 4/12) | runs, narrowed: a trial script on a comedian first | own: 114–120 (an actor, a film star, a manga artist); market: shorts of 4–9.8M, all about comedians |
+| | 4 | Người nổi tiếng B | one moving / `神対応` moment of a **comedian, TV legend or national star** (`人物伝`): topics picked from **hits uploaded in the last 2 weeks** on rival Shorts channels, fact-checked & rewritten in our own words + emotion-matched clean photos (no source video needed) | block 6 (updated 4/12) | **locked in 4/12** | market Shorts in last days: 2.02M Shimura×Hamada (6d), 730K Shimura×Yuki (2d), 460K Sugi (2d), 260K Matayoshi (2d), 120K Udo (21h) |
 | | 10 | Người nổi tiếng C | 「〈event〉から〈N〉年、〈name〉の今」: a **living** star or athlete after an arrest, an illness, a retirement, a fall; only what they or their family said publicly | block "Người nổi tiếng C" (block 2's series of 1/12 and its model 清原和博) | **new**: first video the Kiyohara story `2026-12-01-kiyohara-10nen` if the owner has not posted it yet | market: 「〈name〉 衝撃の現在」 shorts of about 3M |
-| | 11 | Người nổi tiếng D | 「…な芸能人3人」: three stars who share one point, life-stage themes (an illness made public, a second career, a late marriage or divorce, a famous parent); never mockery or gossip about a living person | block "Người nổi tiếng D" (basic, 4/12) | **new**, the weakest pick: a trial script first, 5 videos then judge | own: 245–247 (two lists of 19/11); market: 1–6M, but the hits are gossip (defamation risk) |
+| (slot open) | 11 | Người nổi tiếng D *(paused)* | **paused 4/12/2026** (`…な芸能人3人` dropped: clean non-gossip lists cap at 1.6K–5K views while 1M+ lists carry defamation risk; stars topic consolidated to 3 channels: 3, 4, 10; channel 11 awaits reassignment) | paused | **paused** | own: 245–247; clean market lists: 1.6K–5.2K |
 | Japanese history | 5 | Lịch sử A | a battle "how was it done", **only names everyone knows** (秀吉, 信長, 家康, 信玄, 謙信, 政宗…), the huge numbers in the first line | block 3 | runs, narrowed (no lesser-known warlord) | 14K 小田原征伐; 155–267 for 真田昌幸, 竹中半兵衛, 「敵に塩を送る」, 家康's life |
 | | 6 | Lịch sử B | true stories of the war and the years after it, of soldiers and ordinary people, in real photographs (a story with the emperor goes to channel 1) | block "Lịch sử B" (basic, 4/12) | **new** (Edo life stopped): a trial script first; the least certain of the four | own: Edo life 114–516; market: 戦史研究会, 318K subscribers, the largest history channel found |
 | | 8 | Lịch sử C | one person's tragic fate (a princess, a warlord's family, a man punished), told with feeling, never graphic | block "Lịch sử C" (basic, 4/12) | **new** (mysteries with AI pictures stopped): a trial script first | own: mysteries 127–177; market: long videos of 3.4M, ミッドナイトムーン |
@@ -779,78 +779,74 @@ period, was another channel until 4/12/2026 (stopped); a story stands in one bra
     二万五千の大軍を打ち破りました。」).
 - The seal by the period of the story: `戦国の物語` / `江戸の物語`.
 
-### 6. Famous people's moving moments (until 2/12/2026: biographies, `ts`) — CHANNEL 4
-**Since 4/12/2026** (the section "The 14 channels after 4/12/2026"): the writing of 2/12 below stays, **the subject narrows to comedians and TV legends**
-(志村けん, 明石家さんま, タモリ, ドリフ, 桂歌丸…): the moving-moment shorts of millions found on Japanese YouTube are all
-about comedians, and our three (an actor, a film star, a manga artist) drew 114–120. Claude's basic rules for the
-comedians are at the end of this block; a trial script on a comedian is shown to the owner before the next video.
-This kind is **branch B of the famous-people topic** (branch A, block 2, is the series 「…から〈N〉年後の今」; a story
-stands in one branch only). **Since 2/12/2026 a video tells one moment, not a whole life.** How it came: the owner
-showed the channel's TikTok numbers (the two videos made under the whole-life rule, `takakura-haha` 92 views and
-`yanase-anpanman` 114: "kênh này có vẻ k ổn lắm"), turned down two trial series ("thật sự là k có loại nào hay"), and
-asked Claude to look at Japanese YouTube ("tìm kiếm trên youtube nhật xem họ đang làm như nào"); of the proposal below
-and its trial script: "ok đc, viết thử kịch bản", "nội dung ổn, viết cho cuốn hơn", "ok dựng". **The rules of
-2/12/2026 win over every older line of this block and over the eight points of "2 and 6" where they differ** (point 4,
-the order: here the first moment, then where it began, then what came of it).
-- **What the look at YouTube found** (2/12/2026, Shorts in Japanese by views): a whole life of one person draws almost
-  nothing (「…の生涯」, 「偉人伝」: 4–9 views; the channel 人生の奥付, a Showa star's life and marriage, mostly 10–60
-  thousand). What draws is 「感動する話」, **one moving moment of a famous person**: four or five channels of 70–90
-  thousand subscribers (ピヨの芸能感動話, 蘇る芸能人感動エピソード, ハリーの芸人感動雑学, 感動エピソード【感動図書館】), their
-  shorts at hundreds of thousands to millions of views (「さんまの一言で柳原可奈子が涙を流した理由」 10.1M,
-  「杉良太郎…ベトナムで言われたことがキッカケで里親に」 2.5M, 「志村けんが感動した、やしきたかじんの気遣い」 1.5M,
-  「やなせたかし文通をしていた相手が奇跡を起こす」 1.5M, 「志村けんを翻意させた高倉健の本質を見る目」 0.56M). Each tells one
-  line or one act of a famous person toward someone else, its title the question 「…した理由」. Lists (「〇〇な芸能人
-  3選」) draw too but lean to gossip; 「〇〇 知られざる晩年!」 is too close to channel 3's series.
-- **Must — the writing (2/12/2026)**:
-  1. **One real moment of a famous person the audience of 40 and over knows**: one line they said or one act they
-     did toward another person (a reporter, a colleague, a fan, a parent). A known story may be told (the
-     YouTube channels told this one too): the telling is ours.
-  2. **The first line is that moment, ending on its tension** (the question put to the person); the answer comes in
-     the next line, within the first seconds. Never a line that sets the scene again after it (Claude's first draft
-     did, and was asked to be "cuốn hơn").
-  3. **The person's own words carry the video**: three or four real lines from interviews, books or TV, quoted as
-     said. A line that shows the person human is welcome (「まあ、修行が足りないね」); a line said as a pause before
-     the punch may stand alone (「でも、ひとつ付け加えていいですか」).
-  4. **Then why: where it began**, one earlier scene with the person's own words (the boy of 15 and the old people
-     putting their hands together), and what came of it, in order; few figures.
-  5. **The end is a picture that comes back to the first moment with something new** (the same curry, thirteen
-     years on, at 79, in Noto); never a conclusion.
-  6. 61–65 s, measured with `tools/readings.py`; what rests on one report or an estimate goes in a ※ note.
-- **The model** (the trial script approved on 2/12/2026, 63.7 s at 1.3, 13 sentences; the first video,
-  `2026-12-02-sugi-baimei`; sources: BuzzFeed Japan 2020/01/01 「もちろん売名だよ」超大物俳優の痛快すぎる福祉論,
-  日刊ゲンダイ 2024/01/24; ※ notes: 40億円 is the press's estimate, the date of the 外務省 official's question is not
-  known): 震災の避難所でカレーを配っていた杉良太郎に、テレビの記者が聞きました。「それってやっぱり、売名ですか？」
-  杉は、すぐに言い返しました。「もちろん売名だよ。売名に決まってるじゃないか」。のちに杉は、こう振り返っています。
-  「本当は相手にしない方がいいんだけど、売り言葉に買い言葉で。まあ、修行が足りないね」。外務省の高官に聞かれたとき
-  も、「もちろん売名です」と答えて、こう続けました。「でも、ひとつ付け加えていいですか」。「あなた、私がやってきた
-  こと全部やってから、もういっぺん同じ質問をしてくれますか」。杉が初めて人のために動いたのは、15歳のときでした。
-  当時は高価だったテレビの、一番安い白黒を買って、家族に捨てられた人も多い養老院へ届けます。すると、お年寄りたちが
-  ベッドの上に正座して、15歳の少年に手を合わせたのです。「手を合わせるっていうのは、普通は神や仏だけでしょ。人間に
-  手を合わせるところなんて、見たことがなかったわけです」。その日から60年あまり、杉は刑務所を回り、ベトナムの孤児
-  たちの里親になり、つぎ込んだお金は40億円を超えます。2024年の元日、能登半島を大きな地震が襲いました。避難先で包丁を
-  握り、自分の畑で採れた野菜でカレーを作っていたのは、79歳の杉良太郎でした。
+### 6. Famous people's moving moments & `神対応` (`人物伝`) — CHANNEL 4
+**Updated 4/12/2026 (approved by owner)**: channel 4 tells **one moving, generous or `神対応` moment — one spoken line or
+one act — of a famous comedian, TV legend or national star toward another person** (a junior, a staffer, a fan, a parent,
+disaster victims). Never a whole-life biography (`生涯`).
 
-- **Must — the subject: famous people, never a royal** (owner, 1/12/2026, told that the kind's first video was about
-  the emperor: "vô lí, kênh này làm ng nổi tiếng, sao lại có thiên hoàng"); since 4/12/2026 comedians and TV legends
-  (below). The video `2026-11-24-naruhito-oyamoto` (#66) stands in the imperial family's table of `DA-LAM.md`.
-- **The settings**: **read fast**, `"pace": {"speed": 1.3, "line_pause": 0.05, "scene_pause": 0.15}` (owner,
-  24/11/2026: "ban nãy đọc nghe rề rà quá, đọc nhanh như mấy thể loại khác"); the gentle piano at 0.7; 61–65 s; `full`
-  to start from (owner, 24/11/2026: "Làm kiểu để ảnh full màn hình") when the pictures are tall and sharp, another frame
-  when they are not; `"kicker": "人物伝"`.
-- **Comedians and TV legends — Claude's basic rules of 4/12/2026** (owner: "m tự học cách viết, thêm luật cơ bản vào
-  các kênh mới"; the writing of 2/12/2026 above stays):
-  - **who**: the comedians and TV faces viewers of 40 and over grew up with (志村けん, 加藤茶, いかりや長介 and the ドリフ,
-    明石家さんま, タモリ, ビートたけし, 萩本欽一, 桂歌丸, 笑福亭鶴瓶, 出川哲朗…); never one whose name is tied to an
-    accusation no court has judged or to a trouble still open;
-  - **the moment**: one line or one act of the comedian toward another person (a junior, a colleague, a fan, a
-    parent), known from interviews, books or TV, as in the Japanese shorts of millions (「さんまの一言で柳原可奈子が涙を流
-    した理由」, 「志村けんが感動した、やしきたかじんの気遣い」); a joke of theirs may be quoted as said: it shows them human;
-  - **the pictures**: real photographs of the comedian and of the other person at the time, one face for each through
-    the video; no TV still that carries a channel's logo or captions;
-  - the rest as "What the videos with views share" and the writing of 2/12/2026 above.
-- The whole-life videos (`2026-12-01-yanase-anpanman` #131, `2026-12-02-takakura-haha` #140) drew few views; their
-  rules were taken out on 4/12/2026 (the version before: `git show 9bc918d:CLAUDE.md`). The one-moment videos start with
-  `2026-12-02-sugi-baimei`.
+- **Must — topic selection from the 2-week YouTube radar (owner, 4/12/2026: "lấy những nội dung mà các kênh youtube đã
+  dựng gần đây (tạm lấy mốc 2 tuần), xem nội dung nào có view thì mình viết lại kịch bản và dựng lại")**:
+  1. **Do NOT brainstorm random old stories from memory** (overexposed stories everyone already knows flop at ~3K views).
+     Instead, scan Shorts uploaded within the **last 2 weeks (`直近2週間`)** on the top Japanese channels in this niche:
+     - `ハリーの芸人感動雑学` (`UC9-nV3PkE-D6z34n7_mxVaw`)
+     - `ピヨの芸能感動話` (`UCUt4iOxXyQeU2wf_0yuTtEQ`)
+     - `芸能界ほっこりFile` (`UCuSjP0j-Iz0sYjg1oyoynwA`)
+     - `蘇る芸能人感動エピソード` (`UCJzoogtjN98wVXoUao-1N4g`)
+     - `芸能人の感動エピソード集` (`UCUH6vxlW5gJxlFoZwXm0TTw`)
+     - `感動エピソード【感動図書館】` (`UCGe1sZLQtIr7PnXLgBUCoVw`)
+  2. Pick stories from that 2-week window that **already broke out in views** (tens of thousands to millions) and are not
+     yet in `DA-LAM.md`.
+  3. **Cross-check the primary source** (interview, radio, book, press article) to verify every quote, name and date, then
+     **rewrite the script completely in our own storytelling words** (never copy the rival channel's script).
+  4. **Autonomous — no owner source video needed**: never cut TV broadcast clips (Fuji TV/NTV/TBS/TV Asahi strikes + burnt-in
+     variety telops/logos); build with clean press, stage and event photographs.
+
+- **Who (viewers 35–65+ know at once, never a royal)**:
+  - **Core (~70%) — Comedians & TV legends**: 志村けん, 加藤茶 & ドリフ, 明石家さんま, タモリ, ビートたけし, とんねるず,
+    ダウンタウン浜田, ナインティナイン, 千鳥大悟, サンドウィッチマン, 江頭2:50, ウド鈴木, ピース又吉, 笑福亭鶴瓶, 桂歌丸…
+  - **Also (~30%) — National actors & singers** when a sharp `神対応` or generosity episode breaks out on the 2-week radar
+    (杉良太郎, 高倉健, 天海祐希, 由紀さおり, 木村拓哉, 大泉洋…).
+  - **Excluded**: anyone in an open scandal or unjudged accusation; deceased star's bereaved family now → channel 3; living
+    star's own comeback from illness/retirement/crisis → channel 10.
+
+- **Must — the script (approved 4/12/2026)**:
+  1. **Hook (≤ 56 characters, 4 rows max)**: open right at **the contrast (`ギャップ`), pointed question or puzzling act
+     while holding back the answer/payoff** so viewers stay for sentence 2 (never spoil the whole resolution in sentence 1,
+     and never pad with biographical setup after the hook).
+  2. **The person's own real words carry the story**: **2–4 verbatim lines in `「」`** checked against interviews, books or
+     broadcasts (self-deprecating jokes or gruff kindness are welcome — they feel human, never preachy).
+  3. **4-beat flow**: (1) tension/curiosity hook → (2) the act and real spoken comeback → (3) one earlier scene or creed
+     explaining *why* they act that way → (4) a concrete recent/final image echoing the opening (never a moralizing conclusion).
+  4. **Read fast**: `"pace": {"speed": 1.3, "line_pause": 0.05, "scene_pause": 0.15}`, measured at **`63–64 s`**
+     (`tools/readings.py`, rendered `61–65 s`).
+
+- **Must — pictures & pacing**:
+  1. **Every picture matches the exact meaning and emotion of the spoken line**: comedic stage/smiling photos for lighthearted
+     or self-deprecating lines; quiet, earnest photos for serious or emotional lines; **switch immediately to the other
+     person's face** when the narration names them.
+  2. **Clean photographs only**: press, stage and event photographs — **no TV screenshots carrying channel logos, variety
+     telops or corner wipes**.
+  3. **No picture held too long**: hook ≤ **5 s** (2 pictures if > 5 s); body **3–4.5 s each** (16–22 pictures per 64 s;
+     ≥ 2 pictures for any scene > 6 s).
+  4. **Look, seal, voice, music**: `"full"` first when tall, sharp pictures are available (`"band"` or `"magazine"` when
+     landscape); seal **`人物伝`**; voice `青山龍星` (`"voice": 2.4`); gentle piano (`0.7`).
+
+- **Approved pacing & writing models** (at `speed: 1.3`):
+  - **2/12/2026** (`2026-12-02-sugi-baimei`, #150, 63.7 s at 1.3, 13 sentences; BuzzFeed Japan 2020/01/01, 日刊ゲンダイ
+    2024/01/24):
+    震災の避難所でカレーを配っていた杉良太郎に、テレビの記者が聞きました。「それってやっぱり、売名ですか？」杉は、すぐに言い返し
+    ました。「もちろん売名だよ。売名に決まってるじゃないか」。のちに杉は、こう振り返っています。「本当は相手にしない方がいいんだ
+    けど、売り言葉に買い言葉で。まあ、修行が足りないね」。外務省の高官に聞かれたときも、「もちろん売名です」と答えて、こう続けま
+    した。「でも、ひとつ付け加えていいですか」。「あなた、私がやってきたこと全部やってから、もういっぺん同じ質問をしてくれます
+    か」。杉が初めて人のために動いたのは、15歳のときでした。当時は高価だったテレビの、一番安い白黒を買って、家族に捨てられた人
+    も多い養老院へ届けます。すると、お年寄りたちがベッドの上に正座して、15歳の少年に手を合わせたのです。「手を合わせるっていうの
+    は、普通は神や仏だけでしょ。人間に手を合わせるところなんて、見たことがなかったわけです」。その日から60年あまり、杉は刑務所を
+    回り、ベトナムの孤児たちの里親になり、つぎ込んだお金は40億円を超えます。2024年の元日、能登半島を大きな地震が襲いました。避
+    難先で包丁を握り、自分の畑で採れた野菜でカレーを作っていたのは、79歳の杉良太郎でした。
+  - **4/12/2026** (Egashira 2:50 pacing reference, 63.5 s at 1.3, 12 sentences; note: live stories are chosen from the
+    2-week YouTube radar above rather than overexposed classics).
+- Its issues: `python tools/video_issue.py 4 …` (title `[4. Người nổi tiếng B] …`). The earlier whole-life videos
+  (`2026-12-01-yanase-anpanman` #131, `2026-12-02-takakura-haha` #140) are retired.
 
 ### 7H. Hoàng gia 2: palace winds, contrasts & poised defences (`皇室秘話`) — CHANNEL 7
 **Updated 4/12/2026 (approved by owner with trial script)**: channel 7 tells **behind-the-scenes palace pressure,
@@ -1066,26 +1062,13 @@ channel 3's.
   posted it, 04/12/2026: "đăng rồi"): the model, not to be made again. The issue: `python tools/video_issue.py 10 …` (title
   `[10. Người nổi tiếng C] …`); its table "Kênh 10 — Người nổi tiếng C (từ 4/12/2026)" in `DA-LAM.md`.
 
-### Người nổi tiếng D: 「…な芸能人3人」 — CHANNEL 11 (basic rules of 4/12/2026)
-Claude's basic rules (4/12/2026, as above). The weakest pick of the four topics: two lists of 19/11 drew 245–247, and
-the lists of millions on Japanese YouTube lean on gossip. Five videos, then judge.
-- **The subject**: three stars who share one point that viewers of 40 and over care about at their own stage of life:
-  an illness made public and the way back, a second career far from show business, a late marriage or a late first
-  child, a famous parent, leaving show business at the top. A dead star may be one of the three.
-- **Never gossip**: no affair, scandal, accusation, looks, weight or age mocked; no 「消えた」「ヤバい」「劣化」; only
-  what each said publicly (an interview, a book, a blog, a press conference). The same star is not the subject of two
-  videos on the same point.
-- **The writing: the four points of the 「…3選」 list** in "What the videos with views share": the title read aloud
-  (「芸能界を離れて、まったく別の道で成功した芸能人3人。」), a card for each (the quote 「1人目。」 with `"value": "1人目"`: a
-  value of digits alone is printed 「1つ目」, so the card would not match the voice), then for each star what they were known
-  for, the turn, one real line of theirs, where they are now; the name held to the last line of the item when the
-  answer surprises (「その人は、〇〇です。」), else said first; the most surprising star last; the end that star's last line.
-- **The pictures**: real photographs only: each star in their best-known years and now, faces large and sharp.
-- **To start from**: `showa` (the list frame: the title stacked in big rows, a card for each item with a deep hit,
-  `"keywords"` in yellow; channel 9 uses it on another account), `"fx": {"motion": true, "text": true, "enhance": true}`;
-  pace 1.25 / 0.05 / 0.15, `"voice": 2.4`, the gentle piano at 0.7.
-- **The issue**: `python tools/video_issue.py 11 …` (title `[11. Người nổi tiếng D] …`); its table "Kênh 11 — Người nổi
-  tiếng D (từ 4/12/2026)" in `DA-LAM.md`.
+### Người nổi tiếng D — CHANNEL 11 *(PAUSED 4/12/2026 — open slot awaiting reassignment)*
+**Paused on 4/12/2026 (owner: "đc, thế bây giờ làm kênh 4")**: `…な芸能人3人` was dropped after live YouTube Shorts checks
+showed clean non-gossip celebrity lists cap at `1.6K–5.2K` views (matching our earlier `245–247` views), while 500K–1.8M
+lists rely on defamation-prone gossip, and cramming 3 stars into 63 s wastes stories that belong on channels 3 or 10. The
+Japanese Stars topic is consolidated into **3 channels (3, 4, 10)**, and channel 11 is held open (alongside channel 14) to
+be assigned a new high-view topic/format after reviewing all remaining channels. Do not open new `[11. …]` issues until
+reassigned.
 
 ### Hoàng gia 3: Reiwa imperial household — `神対応` & warm family moments (`令和の皇室`) — CHANNEL 13
 **Approved 4/12/2026 (owner: "ổn, chốt 3 kênh này cho chủ đề này")**: replaces the narrow "those who left the family"
