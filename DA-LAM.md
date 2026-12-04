@@ -14,7 +14,7 @@ của **mọi kênh cùng nội dung**: Hoàng gia Nhật (kênh 1, 7, 13, 14), 
 9). Kênh 2 và 12 (hoàng gia Anh) ghi ở `DA-LAM.md` của `japan-remix-video-factory`. Bảng của các kênh mới (6, 8, 10, 11, 13, 14) có sẵn từ 4/12/2026, ở cuối trang; bảng cũ của dạng đã dừng (đời sống Edo, bí ẩn, vụ án, tâm lý, đồ dùng) giữ lại để khỏi làm trùng.
 
 
-## Hoàng gia Nhật — kênh 1 (50 video)
+## Hoàng gia Nhật trước Reiwa — kênh 1 (50 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -69,7 +69,7 @@ của **mọi kênh cùng nội dung**: Hoàng gia Nhật (kênh 1, 7, 13, 14), 
 | 02/12/2026 | 戦争孤児の寺で涙を流した昭和天皇 | Thiên hoàng Chiêu Hòa thăm chùa Intsū-ji nuôi trẻ mồ côi ở Saga (1949): bé gái cầm hai bài vị nói "con là con của Phật" khiến ông rơi nước mắt; dưới dốc, người đàn ông giấu dao gục khóc | #136 | `2026-12-02-showa-insuji` |
 | 02/12/2026 | 終戦の声を奪おうとした反乱軍（宮城事件） | Đêm 14–15/8/1945 (sự kiện Kyūjō): sĩ quan trẻ giết sư đoàn trưởng, chiếm Hoàng cung để cướp đĩa ghi âm lời tuyên bố đầu hàng của Thiên hoàng Chiêu Hòa; thị thần Tokugawa giấu đĩa trong két giữa đống giấy tờ, bị một trung sĩ đánh ngất để cứu mạng; trưa 15/8 giọng nói vang khắp Nhật | #144 | `2026-12-02-kyujo-jiken` |
 
-## Sao, người nổi tiếng — kênh 3, Người nổi tiếng A (30 video)
+## Sao, người nổi tiếng — kênh 3, Chuyện đời sao Nhật (30 video)
 
 Từ 4/12/2026: giới nghệ sĩ giải trí (ca sĩ, diễn viên, idol — không làm vận động viên): (a) ngôi sao đã mất & gia đình còn sống hiện nay, và (b) ngôi sao còn sống vượt biến cố lớn (`家族の物語` / `夫婦の物語` / `あの人の今`). Vận động viên thuộc kênh 10.
 
@@ -107,7 +107,7 @@ Từ 4/12/2026: giới nghệ sĩ giải trí (ca sĩ, diễn viên, idol — kh
 | 02/12/2026 | 西城秀樹が亡くなって8年、妻と3人の子どもの今 | Series kênh 3: gia đình Saijo Hideki 8 năm sau khi ông mất — đột quỵ 2003, chống gậy hát YOUNG MAN, con trai 14 tuổi khiêng quan tài, 2025 mặc đồ của cha hát Blue Sky Blue | #141 | `2026-12-02-saijo-hideki-8nen` |
 | 02/12/2026 | 中山美穂が亡くなって2年、妹と一人息子の今 | Series kênh 3: em gái Shinobu và con trai của Nakayama Miho 2 năm sau khi chị mất — con ở lại Paris năm 2014, Shinobu đưa chị về nhà và gọi cháu về sau 10 năm, cháu gọi dì "Bu-chan?" và nắm tay mẹ, dì gói onigiri cho cháu mang về, Obon 2026 nướng bánh táo của chị, cháu nhắn "ありがとう！" | #145 | `2026-12-02-nakayama-miho-2nen` |
 
-## Lịch sử — kênh 5, Lịch sử A (24 video)
+## Lịch sử — kênh 5, Đấu trí thời Sengoku (24 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -148,7 +148,7 @@ Từ 4/12/2026: giới nghệ sĩ giải trí (ca sĩ, diễn viên, idol — kh
 | --- | --- | --- | --- | --- |
 | 21/11/2026 | 人より人形が多い村 徳島・名頃 | Làng Nagoro: 20 người sống giữa hơn 300 con búp bê | #50 | `2026-11-21-nagoro-kakashi` |
 
-## Khoảnh khắc cảm động (từ 02/12/2026; trước là tiểu sử, ts) — kênh 4, Người nổi tiếng B (3 video)
+## Khoảnh khắc cảm động (từ 02/12/2026; trước là tiểu sử, ts) — kênh 4, Khoảnh khắc đẹp của sao Nhật (3 video)
 
 Chỉ người nổi tiếng, không làm hoàng gia (chủ kênh, 01/12/2026). Video Thiên hoàng Naruhito (#66, 24/11/2026) làm trước
 khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
@@ -178,7 +178,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 24/11/2026 | 史上最悪の大災害 第10位 タイタニック号の沈没 | Titanic và người Nhật duy nhất sống sót | #67 | — |
 | 24/11/2026 | 史上最悪の大災害 第9位 ニオス湖の悲劇 | Hồ Nyos: khí độc giết hơn 1.700 người trong một đêm | #76 | — |
 
-## Lịch sử D (từ 4/12/2026; trước là Đồ dùng) — kênh 9 (17 video)
+## Nhật Bản bị lãng quên (từ 4/12/2026; trước là Đồ dùng) — kênh 9 (17 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -252,7 +252,7 @@ nằm ở `doodle/stories/<tên>/story.json` và `doodle/remotion/src/` của `j
 | 2/12/2026 | 人の目が気になる人に起きている3つの錯覚 | Vì sao mình sợ ánh mắt người khác: hiệu ứng ánh đèn sân khấu, ảo giác trong suốt, sợ bị đánh giá thấp, kể qua một lần vấp lời trong cuộc họp | #143 | `2026-12-02-hitonome-sakkaku` (remix: `doodle/stories/hitonome-sakkaku`) |
 | 3/12/2026 | 嘘をつく人に、自分でボロを出させる6つの方法 | 6 cách khiến người nói dối tự lộ sơ hở khi không có bằng chứng, quanh một tình huống: người yêu nói "hôm nay tăng ca" (rút từ video tiếng Việt chủ kênh gửi, 123 s) | #153 | `2026-12-03-uso-boro` (remix: `doodle/stories/uso-boro`) |
 
-## Hoàng gia 2 (từ 3/12/2026; trước là Doanh nghiệp) — kênh 7 (1 video)
+## Hậu trường Hoàng gia Nhật (từ 3/12/2026; trước là Doanh nghiệp) — kênh 7 (1 video)
 
 Kênh 7 từ 3/12/2026 (`CLAUDE.md` block 7H): hoàng gia Nhật, kể lại từ video dài chủ kênh gửi. Chuyện đã làm ở bảng
 "Hoàng gia Nhật" (kênh 1) thì không làm lại ở đây, và ngược lại.
@@ -261,42 +261,42 @@ Kênh 7 từ 3/12/2026 (`CLAUDE.md` block 7H): hoàng gia Nhật, kể lại t�
 | --- | --- | --- | --- | --- |
 | 03/12/2026 | 短すぎるベールの雅子さまを救った喜久子さま | Vụ khăn voan ngắn của bà Masako ở tang lễ Hoàng thái hậu Kōjun năm 2000; bà Kikuko (88 tuổi) thay khăn cho bà, rồi viết bênh bà khi Aiko ra đời (từ video 24 phút chủ kênh gửi) | #160 | `2026-12-03-veil-kikuko` |
 
-## Kênh 6 — Lịch sử B (từ 4/12/2026: ký ức đời thường thời Shōwa — 今ならありえない昭和の〇〇4選) (0 video)
+## Kênh 6 — Ký ức Shōwa (từ 4/12/2026: ký ức đời thường thời Shōwa — 今ならありえない昭和の〇〇4選) (0 video)
 
 Luật: `CLAUDE.md`, block "Lịch sử B … — CHANNEL 6" (ký ức trường lớp, tiệm kẹo, gia đình, tàu xe thời Shōwa `1955–1989` đối chiếu thời nay, dựng bộ tranh AI hoạt hình hoài niệm khung `dagashi`). Bảng "Đời sống thời Edo" phía trên là dạng cũ (đã dừng).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-## Kênh 8 — Lịch sử C (từ 4/12/2026: hồ sơ khoa học · kỹ thuật · khảo cổ & bí ẩn chưa giải mã — 深淵のアーカイブ) (0 video)
+## Kênh 8 — Bí ẩn khoa học và khảo cổ (từ 4/12/2026: hồ sơ khoa học · kỹ thuật · khảo cổ & bí ẩn chưa giải mã — 深淵のアーカイブ) (0 video)
 
 Luật: `CLAUDE.md`, block "Lịch sử C … — CHANNEL 8" (làm cả dạng `…3選` lẫn bài 1 câu chuyện sâu trong khung tràn viền `shinen`, bộ ảnh AI dọc `9:16` điện ảnh). Bảng "Bí ẩn Nhật Bản top 3" phía trên là dạng cũ trước 4/12/2026 (không làm trùng lại các đề tài đã đăng ở đó).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-## Kênh 10 — Người nổi tiếng C (từ 4/12/2026: huyền thoại bóng chày & thể thao Nhật — 球界秘話 / 伝説の瞬間) (0 video)
+## Kênh 10 — Bóng chày và thể thao Nhật (từ 4/12/2026: huyền thoại bóng chày & thể thao Nhật — 球界秘話 / 伝説の瞬間) (0 video)
 
 Luật: block "Người nổi tiếng C … — CHANNEL 10" (1 trận / 1 khoảnh khắc duy nhất từ radar YouTube 2 tuần, không lùi kể tiểu sử cũ). Bài `rikuryu` (#65) và `kiyohara-10nen` (#133) đã đăng ở bảng kênh 3 trước khi chia kênh, không làm lại.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-## Kênh 11 — Người nổi tiếng D (từ 5/12/2026: người thường Nhật tử tế qua mắt khách nước ngoài — 知られざる日本の輝き) (0 video)
+## Kênh 11 — Lòng tốt của người Nhật (từ 5/12/2026: người thường Nhật tử tế qua mắt khách nước ngoài — 知られざる日本の輝き) (0 video)
 
 Luật: `CLAUDE.md`, block "Người nổi tiếng D … — CHANNEL 11" (1 khoảnh khắc đời thường thật của người dân Nhật làm khách nước ngoài xúc động, bộ ảnh AI đường phố Nhật khung `omotenashi`).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-## Kênh 13 — Hoàng gia 3 (từ 4/12/2026: gia đình Thiên hoàng Reiwa — 神対応 và tình cảm ấm áp) (0 video)
+## Kênh 13 — Gia đình Thiên hoàng Reiwa (từ 4/12/2026: gia đình Thiên hoàng Reiwa — 神対応 và tình cảm ấm áp) (0 video)
 
 Luật: block "Hoàng gia 3 … — CHANNEL 13". Bảng "Vụ án chấn động" là dạng cũ (đã dừng).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-## Kênh 14 — Hoàng gia 4 (từ 5/12/2026: quyết định sinh tử & người hùng đời thực — もちもちラボ) (0 video)
+## Kênh 14 — Người hùng giữa lằn sinh tử (từ 5/12/2026: quyết định sinh tử & người hùng đời thực — もちもちラボ) (0 video)
 
 Luật: `CLAUDE.md`, block "Hoàng gia 4 … — CHANNEL 14" (chuyện thật 1 người dám đi ngược đám đông / đánh đổi tất cả để cứu mạng người, khung trang trắng ô vuông `mochi`). Bảng "Tâm lý học / truyện kinh dị" phía trên là dạng cũ (đã dừng).
 

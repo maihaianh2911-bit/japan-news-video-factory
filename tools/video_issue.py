@@ -8,8 +8,7 @@ tool**, before its story is pushed:
 
 It prints the issue's number (write it as the story's "issue") and its address. The title is
     [<number>. <channel name>] <Japanese title> — <the idea in Vietnamese>
-with the channel's name exactly as in the list of the 14 channels (`docs/KENH-NHAT.md` of japan-video-factory; the list of 4/12/2026: 4
-topics, one format a channel); the issue carries the channel's own label (same words, made the first time) and the
+with the channel's name exactly as in the list of the 14 channels (`docs/KENH-NHAT.md` of japan-video-factory; names updated on 5/12/2026); the issue carries the channel's own label (same words, made the first time) and the
 busy label of this repo (channels 2 and 12 also `remix`, `k10`, `remix-plan`, which the steps of AGENT_REMIX.md read). The tool refuses a channel this repo does
 not make (it names the repo that does), a number that is not a channel, and a GitHub account that is not the owner's:
 the issues must stand in the owner's "Created by me".
@@ -52,21 +51,39 @@ NEWS, REMIX = "maihaianh2911-bit/japan-news-video-factory", "maihaianh2911-bit/j
 # (docs/KENH-NHAT.md; CLAUDE.md, "The 14 channels after 4/12/2026"). Channels 6 and 8–14 changed their format that day,
 # and 10–14 their name: the issues opened before keep their old titles and labels.
 CHANNELS = {
-    1: ("Hoàng gia Nhật", NEWS, "b60205", "Hoàng gia Nhật: Chiêu Hòa, Heisei và các đời trước — khí phách và giai thoại"),
-    7: ("Hoàng gia 2", NEWS, "0e8a16", "Hoàng gia Nhật: hậu trường cung đình, đối lập và màn giải vây (皇室秘話)"),
-    13: ("Hoàng gia 3", NEWS, "d11f1f", "Hoàng gia Nhật: gia đình Thiên hoàng Reiwa — 神対応 và tình cảm ấm áp"),
-    14: ("Hoàng gia 4", NEWS, "4b0082", "Quyết định sinh tử & người hùng đời thực (もちもちラボ: 1 người cứu sống tập thể, khung trắng mochi)"),
-    3: ("Người nổi tiếng A", NEWS, "e99695", "Ngôi sao giải trí: gia đình sao đã mất & sao còn sống vượt biến cố (家族の物語 / あの人の今)"),
-    4: ("Người nổi tiếng B", NEWS, "f9d0c4", "Ngôi sao: khoảnh khắc cảm động / 神対応 từ radar YouTube 2 tuần gần nhất (人物伝)"),
-    10: ("Người nổi tiếng C", NEWS, "0052cc", "Bóng chày & thể thao Nhật: 1 trận / 1 khoảnh khắc từ radar YouTube 2 tuần (球界秘話 / 伝説の瞬間)"),
-    11: ("Người nổi tiếng D", NEWS, "5319e7", "Người thường Nhật tử tế qua mắt khách nước ngoài (知られざる日本の輝き, khung omotenashi)"),
-    5: ("Lịch sử A", NEWS, "8b4513", "Lịch sử: giai thoại đấu trí / đối đáp chúa công & võ tướng, khung sengoku tràn viền"),
-    6: ("Lịch sử B", NEWS, "c5a572", "Ký ức đời thường thời Shōwa (今ならありえない昭和の〇〇4選, tranh AI hoài niệm khung dagashi)"),
-    8: ("Lịch sử C", NEWS, "3a3a3a", "Hồ sơ khoa học · kỹ thuật · khảo cổ & bí ẩn chưa giải mã (深淵のアーカイブ: …3選 & 1 chủ đề sâu, khung shinen)"),
-    9: ("Lịch sử D", NEWS, "fbca04", "Lịch sử: sự thật ẩn giấu / làng biến mất / cấm địa có thật ở Nhật …3選, khung showa"),
-    2: ("Hoàng gia Anh", REMIX, "1d76db", "Hoàng gia Anh (k10): Elizabeth II và thế hệ của bà"),
-    12: ("Hoàng gia Anh 2", REMIX, "006b75", "Hoàng gia Anh (k10): Diana và hai con, tới William, Catherine và các cháu"),
+    1: ("Hoàng gia Nhật trước Reiwa", NEWS, "b60205", "Hoàng gia Nhật: Chiêu Hòa, Heisei và các đời trước — khí phách và giai thoại"),
+    7: ("Hậu trường Hoàng gia Nhật", NEWS, "0e8a16", "Hoàng gia Nhật: hậu trường cung đình, đối lập và màn giải vây (皇室秘話)"),
+    13: ("Gia đình Thiên hoàng Reiwa", NEWS, "d11f1f", "Hoàng gia Nhật: gia đình Thiên hoàng Reiwa — 神対応 và tình cảm ấm áp"),
+    14: ("Người hùng giữa lằn sinh tử", NEWS, "4b0082", "Quyết định sinh tử & người hùng đời thực (もちもちラボ: 1 người cứu sống tập thể, khung trắng mochi)"),
+    3: ("Chuyện đời sao Nhật", NEWS, "e99695", "Ngôi sao giải trí: gia đình sao đã mất & sao còn sống vượt biến cố (家族の物語 / あの人の今)"),
+    4: ("Khoảnh khắc đẹp của sao Nhật", NEWS, "f9d0c4", "Ngôi sao: khoảnh khắc cảm động / 神対応 từ radar YouTube 2 tuần gần nhất (人物伝)"),
+    10: ("Bóng chày và thể thao Nhật", NEWS, "0052cc", "Bóng chày & thể thao Nhật: 1 trận / 1 khoảnh khắc từ radar YouTube 2 tuần (球界秘話 / 伝説の瞬間)"),
+    11: ("Lòng tốt của người Nhật", NEWS, "5319e7", "Người thường Nhật tử tế qua mắt khách nước ngoài (知られざる日本の輝き, khung omotenashi)"),
+    5: ("Đấu trí thời Sengoku", NEWS, "8b4513", "Lịch sử: giai thoại đấu trí / đối đáp chúa công & võ tướng, khung sengoku tràn viền"),
+    6: ("Ký ức Shōwa", NEWS, "c5a572", "Ký ức đời thường thời Shōwa (今ならありえない昭和の〇〇4選, tranh AI hoài niệm khung dagashi)"),
+    8: ("Bí ẩn khoa học và khảo cổ", NEWS, "3a3a3a", "Hồ sơ khoa học · kỹ thuật · khảo cổ & bí ẩn chưa giải mã (深淵のアーカイブ: …3選 & 1 chủ đề sâu, khung shinen)"),
+    9: ("Nhật Bản bị lãng quên", NEWS, "fbca04", "Lịch sử: sự thật ẩn giấu / làng biến mất / cấm địa có thật ở Nhật …3選, khung showa"),
+    2: ("Nét đẹp Hoàng gia Anh", REMIX, "1d76db", "Hoàng gia Anh (k10): 神対応, hóm hỉnh kiểu Anh & tình cảm gia đình ấm áp (英国王室の物語)"),
+    12: ("Bí mật Hoàng gia Anh", REMIX, "006b75", "Hoàng gia Anh (k10): sóng gió cung đình, đối đầu スカッと & bí mật hậu trường (英国王室秘話)"),
 }
+# Issue titles already in use before the channel rename on 5 December.
+PREVIOUS_NAMES = {
+    1: "Hoàng gia Nhật",
+    2: "Hoàng gia Anh",
+    3: "Người nổi tiếng A",
+    4: "Người nổi tiếng B",
+    5: "Lịch sử A",
+    6: "Lịch sử B",
+    7: "Hoàng gia 2",
+    8: "Lịch sử C",
+    9: "Lịch sử D",
+    10: "Người nổi tiếng C",
+    11: "Người nổi tiếng D",
+    12: "Hoàng gia Anh 2",
+    13: "Hoàng gia 3",
+    14: "Hoàng gia 4",
+}
+
 # The seal (kicker) of a story and the channels it is the seal of (CLAUDE.md of japan-news-video-factory, the table of
 # "The rules of each kind of video"); the list frame showa (no seal) is channels 9, 11 and 14's; a k10 story is
 # channel 2's or 12's. A story whose issue is of another channel was opened under the wrong number.
@@ -130,7 +147,11 @@ def title_of(number, japanese, vietnamese):
 
 def channel_of(title):
     """The channel number whose exact prefix "[<n>. <name>]" starts an issue title, or None."""
-    return next((n for n in CHANNELS if (title or "").strip().startswith(f"[{label_of(n)}]")), None)
+    title = (title or "").strip()
+    for number in CHANNELS:
+        if title.startswith(f"[{label_of(number)}]"):
+            return number
+    return next((n for n, name in PREVIOUS_NAMES.items() if title.startswith(f"[{n}. {name}]")), None)
 
 
 def check_issue(repo, issue, allowed):

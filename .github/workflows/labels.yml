@@ -31,16 +31,26 @@ jobs:
           jnews-failed|b60205|Tin Nhật: máy gặp lỗi
           jnews-busy|5319e7|Tin Nhật: Claude đang làm phiếu này
           Chủ kênh đã xác nhận kênh|0e8a16|Chủ kênh đã nói video này đúng kênh, dù câu mở đầu nhắc người của kênh khác
-          1. Hoàng gia Nhật|b60205|Kênh 1: Hoàng gia Nhật: các Thiên hoàng đời trước, Shōwa và thời chiến trước hết
-          3. Người nổi tiếng A|e99695|Kênh 3: Ngôi sao: sao mất N năm, gia đình còn sống giờ ra sao
-          4. Người nổi tiếng B|f9d0c4|Kênh 4: Ngôi sao: một khoảnh khắc cảm động của danh hài, ông lớn truyền hình
-          5. Lịch sử A|8b4513|Kênh 5: Lịch sử: trận đánh 'làm thế nào', chỉ tên lớn, khung jidai
-          6. Lịch sử B|c5a572|Kênh 6: Lịch sử: chuyện thật thời chiến và sau chiến tranh của lính, dân thường
-          7. Hoàng gia 2|0e8a16|Kênh 7: Hoàng gia Nhật: gia đình Reiwa (Masako, Aiko) bị chê trách và câu trả lời thật
-          8. Lịch sử C|3a3a3a|Kênh 8: Lịch sử: số phận bi thảm của một người, không máu me
-          9. Lịch sử D|fbca04|Kênh 9: Lịch sử: 日本に実在した…3選, điều có thật ít người biết, khung showa
-          10. Người nổi tiếng C|0052cc|Kênh 10: Ngôi sao: sao, vận động viên còn sống, N năm sau biến cố giờ ra sao
-          11. Người nổi tiếng D|5319e7|Kênh 11: Ngôi sao: …な芸能人3人, 3 nghệ sĩ chung một điểm
-          13. Hoàng gia 3|d11f1f|Kênh 13: Hoàng gia Nhật: người đã rời hoàng gia, N năm sau giờ ra sao
-          14. Hoàng gia 4|4b0082|Kênh 14: Hoàng gia Nhật: 皇室の…3選, luật lệ và chuyện ít người biết
           LABELS
+
+          existing=$(gh api --paginate "repos/$GH_REPO/labels?per_page=100" --jq '.[].name')
+          while IFS='|' read -r old name color desc; do
+            if grep -Fxq "$old" <<< "$existing" && ! grep -Fxq "$name" <<< "$existing"; then
+              gh label edit "$old" --name "$name" --color "$color" --description "$desc"
+            else
+              gh label create "$name" --color "$color" --description "$desc" --force
+            fi
+          done <<'CHANNELS'
+          1. Hoàng gia Nhật|1. Hoàng gia Nhật trước Reiwa|b60205|Hoàng gia Nhật: Chiêu Hòa, Heisei và các đời trước — khí phách và giai thoại
+          3. Người nổi tiếng A|3. Chuyện đời sao Nhật|e99695|Ngôi sao giải trí: gia đình sao đã mất & sao còn sống vượt biến cố (家族の物語 / あの人の今)
+          4. Người nổi tiếng B|4. Khoảnh khắc đẹp của sao Nhật|f9d0c4|Ngôi sao: khoảnh khắc cảm động / 神対応 từ radar YouTube 2 tuần gần nhất (人物伝)
+          5. Lịch sử A|5. Đấu trí thời Sengoku|8b4513|Lịch sử: giai thoại đấu trí / đối đáp chúa công & võ tướng, khung sengoku tràn viền
+          6. Lịch sử B|6. Ký ức Shōwa|c5a572|Ký ức đời thường thời Shōwa (今ならありえない昭和の〇〇4選, tranh AI hoài niệm khung dagashi)
+          7. Hoàng gia 2|7. Hậu trường Hoàng gia Nhật|0e8a16|Hoàng gia Nhật: hậu trường cung đình, đối lập và màn giải vây (皇室秘話)
+          8. Lịch sử C|8. Bí ẩn khoa học và khảo cổ|3a3a3a|Hồ sơ khoa học · kỹ thuật · khảo cổ & bí ẩn chưa giải mã (深淵のアーカイブ: …3選 & 1 chủ đề sâu, khung shinen
+          9. Lịch sử D|9. Nhật Bản bị lãng quên|fbca04|Lịch sử: sự thật ẩn giấu / làng biến mất / cấm địa có thật ở Nhật …3選, khung showa
+          10. Người nổi tiếng C|10. Bóng chày và thể thao Nhật|0052cc|Bóng chày & thể thao Nhật: 1 trận / 1 khoảnh khắc từ radar YouTube 2 tuần (球界秘話 / 伝説の瞬間)
+          11. Người nổi tiếng D|11. Lòng tốt của người Nhật|5319e7|Người thường Nhật tử tế qua mắt khách nước ngoài (知られざる日本の輝き, khung omotenashi)
+          13. Hoàng gia 3|13. Gia đình Thiên hoàng Reiwa|d11f1f|Hoàng gia Nhật: gia đình Thiên hoàng Reiwa — 神対応 và tình cảm ấm áp
+          14. Hoàng gia 4|14. Người hùng giữa lằn sinh tử|4b0082|Quyết định sinh tử & người hùng đời thực (もちもちラボ: 1 người cứu sống tập thể, khung trắng mochi)
+          CHANNELS
