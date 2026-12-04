@@ -248,6 +248,18 @@ own channel's block only** (common rule 4), and `DA-LAM.md` before a story is pr
     `WRONG CHANNEL?` when the story's seal (`kicker`), its frame (`showa` is 9, 11 and 14's) or its table of
     `DA-LAM.md` (each heading says `kênh <N>`) belongs to another channel. Then the issue was opened under the wrong
     number (open a new one under the right channel and write its number in the story) or the story is wrong (fix it);
+  - **channels that share one look are told apart by what the first line names** (owner, 04/12/2026, told that the
+    machine could not tell two such channels apart: "ko thể sửa đc à"). The list channels 9, 11 and 14 share the `showa`
+    frame and carry no seal, so for a story dated from 4/12/2026 the tool reads its first line (the title read aloud):
+    皇室, 天皇, 皇族, 皇后, 陛下, 宮中 is channel 14's, 芸能人, 芸能界, 3人, 俳優, 歌手 channel 11's, neither channel 9's. A first
+    line of another channel's kind stops on `WRONG CHANNEL?` (channels 2 and 12 of `japan-remix-video-factory` are told
+    apart the same way, by the people the first line names; the word lists are `ALIKE` in the tool, tried by `python
+    tools/video_issue_test.py`). When the story is right all the same, ask the owner in the chat which channel it is,
+    then `python tools/video_issue.py --confirm stories/<name>.json "<the owner's words>"` (a label and a comment on the
+    issue; never without the owner's word);
+  - **the workflow runs the same check itself** before it searches or renders a story whose issue carries a channel
+    number: a mismatch is not made, the issue gets `jnews-failed` and the reason in Vietnamese. So a wrong channel
+    cannot reach a finished video even when a chat forgets `--story`;
   - **the delivery**: `python tools/video_issue.py --deliver stories/<name>.json <folder>` takes the finished video and
     its caption from `renders` after the same check and names them `kenh<N>-<name>.mp4` and `kenh<N>-<name>-caption.txt`;
     only that file is sent to the owner, and the message starts with `Kênh <N> · <channel name>`;

@@ -1,0 +1,75 @@
+"""The channel check of tools/video_issue.py on made-up stories: no network, no GitHub.
+
+    python tools/video_issue_test.py
+
+Channels that share one look (2 and 12; 9, 11 and 14) are told apart by what the first line of the story names. A
+story opened under the wrong number of such a pair must stop, a right one must pass, a story made before the formats
+were split (4/12/2026) is left alone, and a first line that names both sides is counted over the whole script.
+"""
+import sys
+
+import video_issue as tool
+
+
+def story(first, *more, title="", **keys):
+    return {"title": title or first, "scenes": [{"lines": [{"text": first, "quote": True}, *more]}], **keys}
+
+
+def stops(made, name, number):
+    problems, _ = tool.alike(made, name, number)
+    return bool(problems)
+
+
+def main():
+    new, old = "k10-2026-12-05-x", "k10-2026-12-01-x"
+    queen = story("13歳で恋した人と73年連れ添ったエリザベス女王は、その人の葬儀で、たった一人で座っていました。", channel="k10")
+    diana = story("ダイアナ妃が亡くなる数時間前、15歳と12歳の息子たちは、母からの電話を急いで切っていました。", channel="k10")
+    kate = story("「病める時も」と誓い合ってから13年。がんと闘うキャサリン妃のそばには、いつもウィリアム皇太子がいました。",
+                 channel="k10")
+    mother = story("空襲で家を焼かれたロンドンの人々の怒りは、エリザベス女王の母に向けられました。", channel="k10")
+    nobody = story("愛する女性と結婚するため、イギリス国王は、即位からわずか1年足らずで王冠を捨てました。", channel="k10")
+    titled = story("15歳と12歳の兄弟は、母の棺の後ろを、黙って歩きました。", title="母の棺を追って ダイアナ妃と二人の息子",
+                   channel="k10")
+    both = story("ダイアナ妃が亡くなったとき、イギリス国民の怒りは、エリザベス女王に向けられました。",
+                 "女王はバルモラル城にいました。", "女王は孫たちのそばを離れませんでした。", "女王は半旗を掲げさせます。",
+                 "女王は棺に頭を下げました。", channel="k10")
+    checks = [
+        # the two British-royal channels
+        (not stops(queen, new, 2), "an Elizabeth story passes as channel 2"),
+        (stops(queen, new, 12), "an Elizabeth story stops as channel 12"),
+        (not stops(diana, new, 12), "a Diana story passes as channel 12"),
+        (stops(diana, new, 2), "a Diana story stops as channel 2"),
+        (not stops(kate, new, 12) and stops(kate, new, 2), "William and Catherine are channel 12's"),
+        (not stops(mother, new, 2) and stops(mother, new, 12), "the Queen's mother is channel 2's"),
+        (stops(nobody, new, 2) and stops(nobody, new, 12), "a first line and title that name nobody stop"),
+        (not stops(titled, new, 12) and stops(titled, new, 2), "the title is read when the first line names nobody"),
+        (not stops(both, new, 2), "a first line with both sides passes on the side the script names more"),
+        (bool(tool.alike(both, new, 2)[1]), "… with a LOOK note"),
+        (stops(both, new, 12), "… and stops on the side it names far less"),
+        (not stops(diana, old, 2), "a story made before the split is left alone"),
+        (not stops(diana, new, 5), "a channel outside the pair is not judged by it"),
+        # the three list channels in the showa frame
+        (not stops(story("日本に実在した、幻の民族3選。", style="showa"), "2026-12-05-x", 9), "a hidden-Japan list is 9's"),
+        (stops(story("日本に実在した、幻の民族3選。", style="showa"), "2026-12-05-x", 14), "… and not 14's"),
+        (stops(story("日本に実在した、幻の民族3選。", style="showa"), "2026-12-05-x", 11), "… and not 11's"),
+        (not stops(story("天皇陛下が持っていないもの3選。", style="showa"), "2026-12-05-x", 14), "an imperial list is 14's"),
+        (stops(story("天皇陛下が持っていないもの3選。", style="showa"), "2026-12-05-x", 9), "… and not 9's"),
+        (not stops(story("芸能界を離れて、別の道で成功した芸能人3人。", style="showa"), "2026-12-05-x", 11), "a star list is 11's"),
+        (stops(story("芸能界を離れて、別の道で成功した芸能人3人。", style="showa"), "2026-12-05-x", 9), "… and not 9's"),
+        (not stops(story("今より、昭和の方が恵まれていたこと3選。", style="showa"), "2026-12-03-x", 14), "old lists are left alone"),
+        (not stops(story("昭和天皇は、涙を流しました。", style="story"), "2026-12-05-x", 9), "another frame is not judged"),
+        # every word list belongs to a channel of the 14, and no word stands on two sides of one pair
+        (all(channel in tool.CHANNELS for _, _, words in tool.ALIKE for channel in words), "the channels of ALIKE exist"),
+        (all(len(set(sum(map(list, words.values()), []))) == sum(map(len, words.values())) for _, _, words in tool.ALIKE),
+         "no word on two sides"),
+    ]
+    failed = [what for passed, what in checks if not passed]
+    for what in failed:
+        print(f"FAILED: {what}")
+    if failed:
+        sys.exit(1)
+    print(f"video_issue_test: {len(checks)} checks ok")
+
+
+if __name__ == "__main__":
+    main()

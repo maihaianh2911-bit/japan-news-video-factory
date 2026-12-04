@@ -221,6 +221,15 @@ jobs:
             ISSUE=$(python tools/story_issue.py "stories/$STORY.json")
             echo "ISSUE=$ISSUE" >> "$GITHUB_ENV"
           fi
+          # the channel of the 14 from the title of the story's issue ("[13. Hoàng gia 3] …" → 13); empty for an issue
+          # opened before 30/11/2026 (its title has no number) and for a story without an issue
+          KENH=
+          if [[ -n "${ISSUE:-}" ]]; then
+            TITLE=$(gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE" --jq .title 2>/dev/null || true)
+            re='^\[([0-9]+)\. '
+            if [[ $TITLE =~ $re ]]; then KENH=${BASH_REMATCH[1]}; fi
+          fi
+          echo "KENH=$KENH" >> "$GITHUB_ENV"
           if [[ "$MODE" == "story" ]]; then
             if [[ ! "$STORY" =~ ^[A-Za-z0-9._-]+$ ]]; then
               echo "::error::Story file name 'stories/$STORY.json': use only ASCII letters, digits, '.', '_' and '-' (no spaces, no Japanese or Vietnamese characters)"; exit 1
@@ -231,6 +240,19 @@ jobs:
               echo "WHY=file kịch bản stories/$STORY.json có lỗi (sai cú pháp hoặc thiếu mục)" >> "$GITHUB_ENV"
               echo "::error::stories/$STORY.json has problems (listed above): fix the story file and push again"; exit 1; }
             STAGE=$(python -c "import json,sys; print(json.load(open(sys.argv[1], encoding='utf-8')).get('stage', 'find'))" "stories/$STORY.json")
+            # The channel gate (owner, 04/12/2026: "cái này mà nhầm là đăng nhầm kênh đấy"): a story whose issue
+            # carries a channel number is checked against what the story itself says (its seal, its frame, its table
+            # of DA-LAM.md, and for the list channels 9, 11 and 14, which share the showa frame, what its first line
+            # names). A mismatch (exit code 3) is neither searched nor rendered and the issue says why (the tool
+            # writes WHY); any other failure of the check (GitHub not answering) does not stop the story.
+            if [[ -n "$KENH" ]]; then
+              status=0; python tools/video_issue.py --story "stories/$STORY.json" || status=$?
+              if [[ $status == 3 ]]; then
+                echo "::error::stories/$STORY.json: the channel of its issue (kênh $KENH) does not match the story (above): not made, so that it is not posted on the wrong channel"; exit 1
+              elif [[ $status != 0 ]]; then
+                echo "::warning::the channel of stories/$STORY.json could not be checked (exit $status)"
+              fi
+            fi
             # a search with a wish ("… => what the picture must show") is ranked: only then is the ranking installed
             if [[ "$STAGE" == "find" ]] && grep -q ' => ' "stories/$STORY.json"; then echo "rank=yes" >> "$GITHUB_OUTPUT"; fi
             # a story with picture effects ("fx") gets their libraries, the depth model and the display typeface for its render
@@ -347,6 +369,8 @@ jobs:
           for caption in captions/*.txt; do [[ -e "$caption" ]] && python -m news.captions "$caption"; done
           # the picture search on made-up answers (no network, no torch): syntax, order, ranking, 429, index.json
           python tools/find_test.py
+          # the channel check of a story against its issue (tools/video_issue.py), on made-up stories
+          python tools/video_issue_test.py
           [[ -f pictures/index.json ]] || { echo "::error::renders/mau-boj/find is missing: the sample stills need its pictures"; exit 1; }
           python -m news.custom stories/mau-boj.json pictures
           python -m news --story stories/mau-boj.json --pictures pictures --stills dist/stills
