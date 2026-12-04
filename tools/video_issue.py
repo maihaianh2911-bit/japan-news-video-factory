@@ -52,10 +52,10 @@ NEWS, REMIX = "maihaianh2911-bit/japan-news-video-factory", "maihaianh2911-bit/j
 # (docs/KENH-NHAT.md; CLAUDE.md, "The 14 channels after 4/12/2026"). Channels 6 and 8–14 changed their format that day,
 # and 10–14 their name: the issues opened before keep their old titles and labels.
 CHANNELS = {
-    1: ("Hoàng gia Nhật", NEWS, "b60205", "Hoàng gia Nhật: các Thiên hoàng đời trước, Shōwa và thời chiến trước hết"),
-    7: ("Hoàng gia 2", NEWS, "0e8a16", "Hoàng gia Nhật: gia đình Reiwa (Masako, Aiko) bị chê trách và câu trả lời thật"),
-    13: ("Hoàng gia 3", NEWS, "d11f1f", "Hoàng gia Nhật: người đã rời hoàng gia, N năm sau giờ ra sao"),
-    14: ("Hoàng gia 4", NEWS, "4b0082", "Hoàng gia Nhật: 皇室の…3選, luật lệ và chuyện ít người biết"),
+    1: ("Hoàng gia Nhật", NEWS, "b60205", "Hoàng gia Nhật: Chiêu Hòa, Heisei và các đời trước — khí phách và giai thoại"),
+    7: ("Hoàng gia 2", NEWS, "0e8a16", "Hoàng gia Nhật: hậu trường cung đình, đối lập và màn giải vây (皇室秘話)"),
+    13: ("Hoàng gia 3", NEWS, "d11f1f", "Hoàng gia Nhật: gia đình Thiên hoàng Reiwa — 神対応 và tình cảm ấm áp"),
+    14: ("Hoàng gia 4", NEWS, "4b0082", "Đang tạm dừng chờ gán chủ đề mới (đã bỏ 皇室の…3選 từ 4/12/2026)"),
     3: ("Người nổi tiếng A", NEWS, "e99695", "Ngôi sao: sao mất N năm, gia đình còn sống giờ ra sao"),
     4: ("Người nổi tiếng B", NEWS, "f9d0c4", "Ngôi sao: một khoảnh khắc cảm động của danh hài, ông lớn truyền hình"),
     10: ("Người nổi tiếng C", NEWS, "0052cc", "Ngôi sao: sao, vận động viên còn sống, N năm sau biến cố giờ ra sao"),
@@ -70,9 +70,10 @@ CHANNELS = {
 # The seal (kicker) of a story and the channels it is the seal of (CLAUDE.md of japan-news-video-factory, the table of
 # "The rules of each kind of video"); the list frame showa (no seal) is channels 9, 11 and 14's; a k10 story is
 # channel 2's or 12's. A story whose issue is of another channel was opened under the wrong number.
-SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {7}, "皇室を離れて": {13}, "夫婦の物語": {3}, "家族の物語": {3},
-         "昭和のスター": {3}, "人物伝": {4}, "あの人の今": {10}, "戦国の物語": {5}, "江戸の物語": {5}, "明治の物語": {5},
-         "幕末の物語": {5}, "平安の物語": {5}, "鎌倉の物語": {5}, "日本の歴史": {5}, "戦争の記憶": {6}, "悲運の人": {8}}
+SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {7}, "令和の皇室": {13}, "皇室の絆": {13}, "皇室を離れて": {13},
+         "夫婦の物語": {3}, "家族の物語": {3}, "昭和のスター": {3}, "人物伝": {4}, "あの人の今": {10}, "戦国の物語": {5},
+         "江戸の物語": {5}, "明治の物語": {5}, "幕末の物語": {5}, "平安の物語": {5}, "鎌倉の物語": {5}, "日本の歴史": {5},
+         "戦争の記憶": {6}, "悲運の人": {8}}
 SEALED_CHANNELS = {n for group in SEALS.values() for n in group}
 FRAMES = {"showa": {9, 11, 14}}
 ENGINES = {"k10": {2, 12}}

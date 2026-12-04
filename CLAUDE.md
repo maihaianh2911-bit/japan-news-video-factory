@@ -166,9 +166,9 @@ pushes, setup, find folders and lengths still hold.
 | Topic and chat | # | Channel (issue label) | The one format of the channel | Its rules | State on 4/12/2026 | Evidence (TikTok views, 4/12/2026) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Japanese imperial family | 1 | Hoàng gia Nhật | the imperial family before Reiwa (Shōwa & Kōjun, the Heisei couple Akihito & Michiko, Empress Teimei, the princely brothers; select Meiji/Taishō moments): (a) courage, protecting a spouse or loyal retainer under pressure, and (b) surprising human episodes from chamberlains' memoirs | block 1 (updated 4/12) | runs | 127K 「良宮でよい」, 75K MacArthur; market Shorts: 6.9M Shōwa episode, 5.9M MacArthur, 4.24M defending a retainer, 3.31M fugu episode |
-| | 7 | Hoàng gia 2 | palace winds, contrasts & `スカッと` defences (`皇室秘話`): court/宮内庁 pressure, contrasts between branches (Akishino/Kiko vs the Emperor's household), and poised defences by Kikuko, Hisako, Hanako, Sayako, Masako — from the owner's long videos + weekly press | block 7H (updated 4/12) | runs since 3/12 | 105K 「僕は、皇太子である前に、君の夫だ」; market Shorts: 1.83M & 1.28M 違和感, 1.76M Sayako defending Masako, 135K–323K スカッと/ベール事件 |
-| | 13 | Hoàng gia 3 | 「皇室を離れて〈N〉年、今」: those who left the family or stepped back (清子さん, 眞子さん, 三笠宮家, the former princes), only what is public; Mako and Kei Komuro are private citizens | block "Hoàng gia 3" (basic, 4/12) | **new**: a trial script first; a small pool (20–40), 2–3 videos a week | market: a short on 清子さん's life now, 7.1M |
-| | 14 | Hoàng gia 4 | 「皇室の…3選」: court rules, customs and little-known facts | block "Hoàng gia 4" (basic, 4/12) | **new**: a trial script first, then 5 videos before judging | no evidence found: the least certain of the four |
+| | 7 | Hoàng gia 2 | palace winds, contrasts & `スカッと` defences (`皇室秘話`): court/宮内庁 pressure, contrasts between branches (Akishino/Kiko vs the Emperor's household), and poised defences by Kikuko, Hisako, Hanako, Sayako, Masako — autonomous from high-view topics + press photos (owner video optional) | block 7H (updated 4/12) | runs since 3/12 | 105K 「僕は、皇太子である前に、君の夫だ」; market Shorts: 1.83M & 1.28M 違和感, 1.76M Sayako defending Masako, 135K–323K スカッと/ベール事件 |
+| | 13 | Hoàng gia 3 | the Reiwa household's `神対応` & warm family moments (`令和の皇室`): Naruhito, Masako & Aiko handling unexpected moments at duties/diplomacy/streets + warm bonds (with Sayako, Hanako, Hisako); owner sends long source videos (`<= 5s` non-adjacent cuts + press photos) | block "Hoàng gia 3" (updated 4/12) | **locked in 4/12** | market Shorts: **1M–12.39M views** (12.39M Aiko guide moment, 6.25M Aiko 神対応, 4.58M motorcade yielding to ambulance, 3.57M–3.36M Masako) |
+| (slot open) | 14 | Hoàng gia 4 *(paused)* | **paused 4/12/2026** (`皇室の…3選` dropped: YouTube ceiling only 3K–64K after 1–2 years; imperial topic consolidated to 3 channels: 1, 7, 13; channel 14 awaits reassignment) | paused | **paused** | `皇室 3選` topped out at 3K–64K on YouTube |
 | Japanese stars | 3 | Người nổi tiếng A | 「〈name〉が亡くなって〈N〉年。」 a star who died and the spouse or children living now | block 2 (its series of 1/12, for deaths only) | runs | 60K 團十郎・麻央, 18K 中尾彬, 11K 西城秀樹, 2,382 中山美穂; 356–560 when both of the couple are dead |
 | | 4 | Người nổi tiếng B | one moving moment of a **comedian or TV legend** (志村けん, 明石家さんま, タモリ, ドリフ, 桂歌丸…) toward another person | block 6 (its writing of 2/12; the comedians' basic rules of 4/12) | runs, narrowed: a trial script on a comedian first | own: 114–120 (an actor, a film star, a manga artist); market: shorts of 4–9.8M, all about comedians |
 | | 10 | Người nổi tiếng C | 「〈event〉から〈N〉年、〈name〉の今」: a **living** star or athlete after an arrest, an illness, a retirement, a fall; only what they or their family said publicly | block "Người nổi tiếng C" (block 2's series of 1/12 and its model 清原和博) | **new**: first video the Kiyohara story `2026-12-01-kiyohara-10nen` if the owner has not posted it yet | market: 「〈name〉 衝撃の現在」 shorts of about 3M |
@@ -360,8 +360,8 @@ deleted (common rule 18).
 | --- | --- | --- | --- | --- |
 | 1 (block 1) | `[1. Hoàng gia Nhật]` | `皇室の物語` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
 | 7 (block 7H) | `[7. Hoàng gia 2]` | `皇室秘話` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
-| 13 (Hoàng gia 3) | `[13. Hoàng gia 3]` | `皇室を離れて` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
-| 14 (Hoàng gia 4) | `[14. Hoàng gia 4]` | none on screen (`showa`) | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
+| 13 (Hoàng gia 3) | `[13. Hoàng gia 3]` | `令和の皇室`, `皇室の絆` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
+| 14 (paused) | `[14. Hoàng gia 4]` | *(paused — awaiting new topic)* | 1.25, 0.05, 0.15 | — |
 | 3 (block 2) | `[3. Người nổi tiếng A]` | `夫婦の物語`, `家族の物語`, `昭和のスター` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
 | 4 (block 6) | `[4. Người nổi tiếng B]` | `人物伝` | 1.3, 0.05, 0.15 | gentle piano, 0.7 |
 | 10 (Người nổi tiếng C) | `[10. Người nổi tiếng C]` | `あの人の今` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
@@ -929,10 +929,13 @@ contrasts between imperial branches, and poised `スカッと` defences/rescues*
 contrasts in conduct at ceremonies/press conferences (Akishino/Kiko vs the Emperor's household), and quiet, dignified
 interventions by Princesses Kikuko, Hisako, Hanako, Sayako or Empress Masako. (Pre-Reiwa historical episodes belong to
 channel 1; pure Reiwa `神対応` and warm family moments belong to channel 13.)
-- **Two parallel material sources** (so the channel never stalls):
-  1. **Long videos sent by the owner** (one 20–25 min video yields several separate scripts, one incident per video).
-  2. **Press conference transcripts and Japanese weeklies/memoirs** (`宮内庁` transcripts, `週刊文春`, `女性自身`, `婦人公論`,
-     chamberlains' memoirs) when no source video is sent.
+- **Autonomous operation (owner, 4/12/2026: "ổn, chốt 3 kênh này")**: channel 7 **does not require the owner to download
+  and send videos** (since 90% of rival 20-min palace-drama channels on YouTube only slide static photos behind huge
+  text). Instead:
+  1. Scan high-view topics from the reference channels (`それいけ皇室`, `皇室の輝き`, `みんなの皇室`, `日本を愛で包む`, `皇室栄華`)
+     and cross-check facts in `宮内庁` press transcripts, `週刊文春`, `女性自身`, `婦人公論` and chamberlains' memoirs, building
+     with crisp original press photographs (16–22 photos per 64 s).
+  2. When the owner chooses to send a video with real ceremonial footage, cut `<= 5s` non-adjacent clips as below.
 - **Must — the script (4-beat structure, approved 4/12/2026)**:
   1. **Hook (≤ 56 characters, 4 rows max)**: name the royal figure immediately + a concrete, visible anomaly or moment of
      pressure at a ceremony or press conference (the too-short mourning veil, a pointed reporter question, an out-of-place
@@ -1145,49 +1148,63 @@ the lists of millions on Japanese YouTube lean on gossip. Five videos, then judg
 - **The issue**: `python tools/video_issue.py 11 …` (title `[11. Người nổi tiếng D] …`); its table "Kênh 11 — Người nổi
   tiếng D (từ 4/12/2026)" in `DA-LAM.md`.
 
-### Hoàng gia 3: 「皇室を離れて〈N〉年、今」 — CHANNEL 13 (basic rules of 4/12/2026)
-Claude's basic rules (4/12/2026, as above). A small pool (20–40 stories): two or three videos a week.
-- **The subject**: those who left the imperial family, and their life since: 黒田清子さん (2005; 伊勢神宮の祭主 since 2017),
-  小室眞子さん (2021), 千家典子さん (2014), 守谷絢子さん (2018), the daughters of the Shōwa emperor, the eleven princely houses
-  that left in 1947. The Reiwa family under pressure is channel 7's, an emperor of the past channel 1's.
-- **They are private citizens now**: only what is public (their words when they left, their public duties since,
-  official announcements, what they said or wrote themselves); no rumour about their present life (a marriage, money,
-  health, a child): a ※ note cannot undo harm to a private person; their children are never named or shown; no
-  picture taken of them in private. Mako and Kei Komuro: what was reported at the time is told as reported, and their
-  own words at the press conference of 26/10/2021.
-- **The writing**: the eight points of "What the videos with views share", with the first line in the shape that
-  drew on channel 3: 「〈name〉さんが皇室を離れて〈N〉年。」 and one line saying what the video shows (「紀宮さまと呼ばれた方の、その後の
-  歩みです。」). Then the day she left (her own words), the life since in order, the end a public scene of the last years.
-- **The pictures**: real photographs only: the farewell press conference, the wedding, public duties (宮内庁 and press
-  photographs).
-- **To start from**: `full` when the photographs are tall and sharp, `album` when they are old or small (channel 1
-  turns among `story`, `album` and `magazine`, channel 7 is `band`); `"kicker": "皇室を離れて"`; pace 1.25 / 0.05 / 0.15,
-  `"voice": 2.4`, the owner's flute at 0.7.
-- **Its tools**: the library first (`sayako`, `sayako-kuroda`, `michiko-sayako`, `mako-komuro`, `kako-mako`);
-  `tools/mask_faces.py` for a private person's child or a stranger caught in a photograph.
-- **The issue**: `python tools/video_issue.py 13 …` (title `[13. Hoàng gia 3] …`); its table "Kênh 13 — Hoàng gia 3 (từ
-  4/12/2026)" in `DA-LAM.md`.
+### Hoàng gia 3: Reiwa imperial household — `神対応` & warm family moments (`令和の皇室`) — CHANNEL 13
+**Approved 4/12/2026 (owner: "ổn, chốt 3 kênh này cho chủ đề này")**: replaces the narrow "those who left the family"
+draft. Channel 13 covers **the biggest Imperial Shorts subgenre on Japanese YouTube (1M–12.39M views)**:
+1. **`神対応` (poised, heartwarming handling of unexpected moments)** by **Emperor Naruhito, Empress Masako and Princess
+   Aiko** at duties, diplomacy or on the street (the imperial motorcade pulling over for an ambulance, Aiko easing a
+   flustered guide or police officer, Masako speaking directly in French/English to a nervous guest or child, standing in
+   pouring rain…).
+2. **`家族の絆` (warm family & human gestures)** of the Reiwa family and close supportive relatives (Kuroda Sayako,
+   Princesses Hanako and Hisako; thanking drivers, guards, disaster volunteers).
+*(Palace conflicts/Akishino contrasts belong to channel 7; pre-Reiwa Shōwa/Heisei history belongs to channel 1.)*
 
-### Hoàng gia 4: 「皇室の…3選」 — CHANNEL 14 (basic rules of 4/12/2026)
-Claude's basic rules (4/12/2026, as above). No evidence was found for this kind: five videos, then judge.
-- **The subject**: the rules, customs and little-known facts of the imperial family, three in a video: what the emperor
-  does not have (a surname, a family register), the お印 of each member (愛子さま: ゴヨウツツジ), the words of the court, the
-  meals of the palace, the rites of a wedding, the rites of the year, the treasures. A story of one person is another
-  channel's.
-- **Facts only**: from 宮内庁's own pages, official records and the books of former staff; what one book alone tells
-  goes in a ※ note. No mockery; no side taken on the succession debate (a woman on the throne) or on any politics; no
-  criticism of a member (channel 7 tells criticisms, with the answer).
-- **The writing: the four points of the 「…3選」 list** in "What the videos with views share": the title read aloud
-  (「天皇陛下が持っていないもの3選。」), a card for each item (「1つ目。」), then the fact, one scene or person that shows it, why
-  it is so (its history), against an ordinary family's life; the answer held to the last line of the item when it
-  surprises; the strongest item last; the end that item's last line.
-- **The pictures**: real photographs of the family at the rites and of the palace and the objects (宮内庁, the press,
-  Commons), old photographs and prints for the history; an AI picture only for a custom of the past with no picture,
-  never standing for a member of the family, with its ※ note.
-- **To start from**: `showa` (the list frame, as channel 11), `"fx": {"motion": true, "text": true, "enhance": true}`;
-  pace 1.25 / 0.05 / 0.15, `"voice": 2.4`, the owner's flute at 0.7.
-- **The issue**: `python tools/video_issue.py 14 …` (title `[14. Hoàng gia 4] …`); its table "Kênh 14 — Hoàng gia 4 (từ
-  4/12/2026)" in `DA-LAM.md`.
+- **Material & source videos (owner sends long videos for cutting)**:
+  - Narrative `神対応` long channels (7–25 min): `日本の雑学` (`@nihon_zatsugaku`), `皇室の華 〜讃美の物語〜` (`@kousitunohana`),
+    `令和の光` (`@japan3693`), `日本一新` (`@日本一新`), `皇室CHRONICLES`, `五葉つつじ物語` (`@tutuji-r4s`).
+  - Clean 1080p/4K field-footage channels (`現地映像 / ノーカット`, best for cutting clean `<= 5s` moving clips):
+    `boardnews / official` (`@boardnewsjp`), `テレ東BIZ` (`【皇室ちょっといい話】`), `日テレNEWS` (`【たっぷり愛子さま映像】`),
+    `ANNnewsCH`. (If no video is sent, stories may also be built from verified press reports + high-res press photos.)
+
+- **Must — the script (4-beat `神対応` structure, approved 4/12/2026)**:
+  1. **Hook (≤ 56 characters, 4 rows max)**: open right at **the instant the unexpected incident happens** (「天皇ご夫妻の
+     車列の真後ろから救急車が迫った瞬間、先導のパトカーが予想外の動きを見せました。」). Never open with generic praise
+     (「愛子さまはとても優しい方です…」).
+  2. **The normal protocol / tension in sentences 2–3**: 1–2 sentences showing why security or diplomatic protocol made
+     the moment tense or unusual.
+  3. **The `神対応` act in crisp visual detail + one deeper backstory layer**: show the exact gesture or spoken line, then
+     connect it to a standing wish, quiet preparation or principle of the family so the 64 s story has emotional weight
+     beyond a 15 s news clip.
+  4. **End on the real reaction at the scene** (the paramedic bowing from the ambulance window, the relieved staffer's
+     smile, the guests' applause) — never generic narrator praise.
+  5. **11–15 sentences, `pace`: `1.25 / 0.05 / 0.15`, measured at `63–64 s`** (`tools/readings.py`, rendered `61–65 s`).
+
+- **Must — pictures, source-video cuts & pacing**:
+  1. **Crisp modern visuals, no picture held too long**: hook ≤ **5 s** (2 visuals if scene 1 > 5 s); body visuals
+     **3–4.5 s each** (16–22 visuals per 64 s; ≥ 2 visuals for any scene > 6 s, 3–4 visuals if > 10 s).
+  2. **Source-video cuts ≤ 5 s each, never two adjacent cuts back-to-back**: crop away any burnt-in captions/banners;
+     never place two consecutive 5 s cuts from adjacent timestamps of the source video (break them up with high-res press
+     photos `wiki:` / `web:` / `page:` or jump timestamps; reusing one cut in a later scene is allowed).
+  3. **Look, seal, voice, music**: `"full"` first (modern tall sharp photos/clips), alternating with `"magazine"` and
+     `"album"`; seal **`令和の皇室`** (or `皇室の絆`); voice `青山龍星` (`"voice": 2.4`); owner's flute (`0.7`).
+  4. **The issue**: `python tools/video_issue.py 13 …` (`[13. Hoàng gia 3] …`); table `Kênh 13 — Hoàng gia 3` in `DA-LAM.md`.
+
+- **Approved model script of 4/12/2026** (the Emperor and Empress's motorcade pulling over completely for an emergency
+  vehicle — 4.58M + 1.68M views on YouTube; 11 sentences, 657 kana, 63.8 s at 1.25):
+  天皇ご夫妻の車列の真後ろから救急車が迫った瞬間、先導のパトカーが予想外の動きを見せました。2023年、地方公務へ向かわれてい
+  た両陛下の車列が、混雑する片側二車線の道路を走っていたときのことです。本来、天皇皇后両陛下の車列は最高レベルの警備で守ら
+  れ、一般の車が追い越すことは許されません。ところが後方からサイレンが響いた途端、先導の警察車両がハザードを点滅させ、左の
+  車線へすっと寄りました。それに続いて、菊の紋章をつけた両陛下の御料車までもが左端へ寄り、完全に停車して道を空けたのです。
+  その姿を見た前方の車も次々と端へ寄り、渋滞していた道路にまっすぐな一本の道が開かれました。実はこの対応には、両陛下が日頃
+  から警察に伝え続けてこられた、強いご意向がありました。「わたしたちの移動よりも、国民の命と暮らしを何より優先してほしい」。
+  被災地へ向かう際にも優先通行を控えさせ、一般の車と同じように信号で止まられることも少なくありません。空けられた車線を、救
+  急車両は迷うことなく一気に駆け抜けていきました。通り過ぎる助手席から隊員が深く頭を下げたとき、止まった御料車の窓の奥では、
+  両陛下がその背中を静かに見送られていました。
+
+### Channel 14 — PAUSED ON 4/12/2026 (awaiting new topic assignment)
+The Japanese imperial family topic was consolidated from 4 channels down to **3 channels (1, 7, 13)** on 4/12/2026
+(`皇室の…3選` dropped after YouTube research showed a 3K–64K view ceiling). Do not build new imperial list videos on
+channel 14; this slot is held open for reassignment after reviewing the Stars and History channel groups.
 
 ### The stopped kinds (4/12/2026)
 Their rules were taken out of this file on 4/12/2026 (owner: "các kênh cũ k hiệu quả thì xoá đi"): everyday life in

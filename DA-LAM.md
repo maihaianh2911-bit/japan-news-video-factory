@@ -287,16 +287,16 @@ Luật: block "Người nổi tiếng D … — CHANNEL 11".
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-## Kênh 13 — Hoàng gia 3 (từ 4/12/2026: người đã rời hoàng gia, N năm sau) (0 video)
+## Kênh 13 — Hoàng gia 3 (từ 4/12/2026: gia đình Thiên hoàng Reiwa — 神対応 và tình cảm ấm áp) (0 video)
 
 Luật: block "Hoàng gia 3 … — CHANNEL 13". Bảng "Vụ án chấn động" là dạng cũ (đã dừng).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-## Kênh 14 — Hoàng gia 4 (từ 4/12/2026: 皇室の…3選) (0 video)
+## Kênh 14 — Tạm dừng chờ gán chủ đề mới (đã bỏ 皇室の…3選 ngày 4/12/2026) (0 video)
 
-Luật: block "Hoàng gia 4 … — CHANNEL 14". Bảng "Kênh 14: tâm lý học" là dạng cũ (đã dừng).
+Đã rút chủ đề Hoàng gia Nhật xuống 3 kênh (1, 7, 13); kênh 14 để trống chờ gán chủ đề mới. Bảng "Tâm lý học / truyện kinh dị" là dạng cũ (đã dừng).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
