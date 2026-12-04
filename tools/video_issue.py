@@ -62,7 +62,7 @@ CHANNELS = {
     11: ("Người nổi tiếng D", NEWS, "5319e7", "Đang tạm dừng chờ gán chủ đề mới (đã bỏ …な芸能人3人 từ 4/12/2026)"),
     5: ("Lịch sử A", NEWS, "8b4513", "Lịch sử: giai thoại đấu trí / đối đáp chúa công & võ tướng, khung sengoku tràn viền"),
     6: ("Lịch sử B", NEWS, "c5a572", "Đang tạm dừng chờ gán chủ đề mới (đã dừng Lịch sử Thế chiến 2 từ 4/12/2026)"),
-    8: ("Lịch sử C", NEWS, "3a3a3a", "Đang tạm dừng chờ gán chủ đề mới (đã dừng Bi kịch cá nhân từ 4/12/2026)"),
+    8: ("Lịch sử C", NEWS, "3a3a3a", "Hồ sơ khoa học · kỹ thuật · khảo cổ & bí ẩn chưa giải mã (深淵のアーカイブ: …3選 & 1 chủ đề sâu, khung shinen)"),
     9: ("Lịch sử D", NEWS, "fbca04", "Lịch sử: sự thật ẩn giấu / làng biến mất / cấm địa có thật ở Nhật …3選, khung showa"),
     2: ("Hoàng gia Anh", REMIX, "1d76db", "Hoàng gia Anh (k10): Elizabeth II và thế hệ của bà"),
     12: ("Hoàng gia Anh 2", REMIX, "006b75", "Hoàng gia Anh (k10): Diana và hai con, tới William, Catherine và các cháu"),
@@ -74,9 +74,10 @@ SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {7}, "�
          "夫婦の物語": {3}, "家族の物語": {3}, "昭和のスター": {3}, "あの人の今": {3}, "人物伝": {4},
          "球界秘話": {10}, "伝説の瞬間": {10}, "戦国の物語": {5},
          "江戸の物語": {5}, "明治の物語": {5}, "幕末の物語": {5}, "平安の物語": {5}, "鎌倉の物語": {5}, "日本の歴史": {5},
-         "戦争の記憶": {6}, "悲運の人": {8}}
+         "戦争の記憶": {6}}
 SEALED_CHANNELS = {n for group in SEALS.values() for n in group}
-FRAMES = {"showa": {9, 11, 14}, "sengoku": {5}}
+FRAMES = {"showa": {9, 11, 14}, "sengoku": {5}, "shinen": {8}}
+REQUIRED_FRAMES = {8: "shinen"}
 ENGINES = {"k10": {2, 12}}
 # Channels that share one look (2 and 12: the same engine channel, frame, voice and music; 9, 11 and 14: the list
 # frame showa) are told apart by what the first line of the story names: the hook names the main person, and a list
@@ -231,6 +232,19 @@ def seal_problems(story, name, number):
     return []
 
 
+def frame_problems(story, name, number):
+    """Hard frame check for channels locked to one dedicated style from SPLIT onwards."""
+    dated = re.search(r"\d{4}-\d{2}-\d{2}", name)
+    if (dated and dated[0] < SPLIT) or number not in REQUIRED_FRAMES or story.get("trial"):
+        return []
+    expected = REQUIRED_FRAMES[number]
+    frame = (story.get("style") or "").strip() if isinstance(story.get("style"), str) else ""
+    if frame != expected:
+        return [(f'its style is {frame or "news"!r}, whereas channel {number} ({CHANNELS[number][0]}) uses {expected!r}',
+                 f'khung hình đang để {frame or "news"!r}, trong khi kênh {number} ({CHANNELS[number][0]}) dùng khung {expected!r}')]
+    return []
+
+
 def look(path):
     """A story against its issue: a dict with the issue, its channel (number, name, title), the mismatches of its
     seal, frame, engine channel and table ("hard") and of the people its first line names ("named"), each a pair
@@ -263,6 +277,7 @@ def look(path):
             channels = ", ".join(f"{n}. {CHANNELS[n][0]}" for n in sorted(table[value]))
             hard.append((f"its {what} {value} is that of {channels}", f"{viet} {value} là của kênh {channels}"))
     hard.extend(seal_problems(story, path.stem, number))
+    hard.extend(frame_problems(story, path.stem, number))
     listed, stopped = table_info(path.stem)
     if listed is not None and listed != number:
         hard.append((f"DA-LAM.md lists it in the table of channel {listed}",

@@ -51,6 +51,7 @@ class Style:
     square: bool = False           # "square": the "band" frame with the picture in a 1:1 square and a long title on top
     retro: bool = False            # "showa": the "nazo" frame with plain pictures, gothic captions, a picture chapter card
     drama: bool = False            # "sengoku": full-bleed plain picture, centered gothic hook (red keywords) & yellow-keyword captions
+    shinen: bool = False           # "shinen": full-bleed archive frame (3選 & single-mystery hook + ① card on bright picture)
 
 
 STYLES = {
@@ -171,6 +172,10 @@ STYLES["showa"] = replace(STYLES["nazo"], family="Sans", value="#ffe14d", accent
 # "sengoku" (owner, 4/12/2026, from ほんまかいな日本史 1.04M views): full-bleed 1080x1920 period picture, zero bars/tags/boxes,
 # centered bold gothic hook with red keywords, and short centered 74px white gothic captions with yellow keywords.
 STYLES["sengoku"] = replace(STYLES["showa"], drama=True)
+# "shinen" (owner, 4/12/2026, from 深淵のアーカイブ @mystery_shinen 3.4M views): full-bleed 1080x1920 cinematic picture,
+# stacked white/red hook with big golden 「3選」 (or bold red-keyword hook on single-mystery stories), 「① + Name」
+# chapter card directly over the bright opening picture with a deep hit, and centered 74px white gothic captions.
+STYLES["shinen"] = replace(STYLES["showa"], shinen=True)
 style = STYLES["news"]
 KEYWORDS = ()   # "nazo": the words printed in colour in the captions and the hook (the story's "keywords")
 
@@ -1259,6 +1264,8 @@ def nazo_layout(beat, release, has_photo, demo):
             parts.append(piece("row", name, 1))
         return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), [part for part in parts if part]
     image = Image.new("RGB", (W, H), style.background)
+    if style.shinen and beat.value:
+        return shinen_card(beat, image)
     if style.retro and beat.value:
         return showa_card(beat, image)
     if beat.value:
@@ -1303,6 +1310,45 @@ def showa_card(beat, image):
         for row_index, row in enumerate(words.splitlines()):
             d.text((W // 2, 890 + row_index * (size + 24)), row, font=face_of("Sans", size, True),
                    fill=SHOWA_YELLOW, anchor="mt", stroke_width=12, stroke_fill="#000000")
+    parts.append(piece("fixed", head))
+    if beat.headline:
+        parts.append(piece("fixed", name))
+    return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), [part for part in parts if part]
+
+
+CIRCLE_NUMS = {"1": "①", "2": "②", "3": "③", "4": "④", "5": "⑤", "１": "①", "２": "②", "３": "③"}
+
+
+@lru_cache(maxsize=1)
+def shinen_card_shade():
+    """Soft lower-middle band so the main object in the upper/middle AI picture stays vivid while ① + Name pop."""
+    small = Image.new("L", (108, 192), 0)
+    pixels = small.load()
+    for y in range(192):
+        band = math.exp(-((y - 116) / 28) ** 2)
+        for x in range(108):
+            pixels[x, y] = round(115 * band)
+    shade = Image.new("RGBA", (W, H), (0, 0, 0, 255))
+    shade.putalpha(small.resize((W, H), Image.Resampling.BICUBIC).filter(ImageFilter.GaussianBlur(18)))
+    return shade
+
+
+def shinen_card(beat, image):
+    """"shinen": ① / ② / ③ and the item's name in crisp bold white gothic with heavy black outline, placed directly
+    on the bright opening picture of the item (lower-middle, y ≈ 55-63%) with a deep hit sound."""
+    raw = beat.value.strip()
+    chapter = CIRCLE_NUMS.get(raw, raw)
+    parts = [("fixed", shinen_card_shade(), (0, 0), 0)]
+
+    def head(d):
+        d.text((W // 2, 1020), chapter, font=face_of("Sans", 104, True), fill="#ffffff", anchor="mt",
+               stroke_width=10, stroke_fill="#000000")
+
+    def name(d):
+        words, size = fit(beat.headline, 960, 96, 2, smallest=64)
+        for row_index, row in enumerate(words.splitlines()):
+            d.text((W // 2, 1148 + row_index * (size + 20)), row, font=face_of("Sans", size, True),
+                   fill="#ffffff", anchor="mt", stroke_width=11, stroke_fill="#000000")
     parts.append(piece("fixed", head))
     if beat.headline:
         parts.append(piece("fixed", name))
@@ -2666,6 +2712,8 @@ def draw_nazo_quote(image, line, age, hook):
     the first frame). Any other quote line draws nothing: it is the line of a chapter card, whose own text says it."""
     if not hook:
         return
+    if style.shinen:
+        return draw_shinen_hook(image, line)
     if style.retro and not style.drama:
         return draw_showa_hook(image, line)
     words, size = fit(line, 1000, 112, 4, smallest=64)
@@ -2682,6 +2730,48 @@ def draw_nazo_quote(image, line, age, hook):
     soft = ImageChops.offset(layer.getchannel("A"), 0, 6).filter(ImageFilter.GaussianBlur(9))
     shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     shadow.putalpha(soft.point(lambda level: round(level * 0.6)))
+    image.paste(shadow, (0, 0), shadow)
+    image.paste(layer, (0, 0), layer)
+
+
+def draw_shinen_hook(image, line):
+    """"shinen": for a 「…3選」 list, white gothic rows with red keywords over a big golden 「3選」; for a single-mystery
+    story without 「…選」, bold centered white gothic rows with red keywords."""
+    words = line.strip().rstrip("。").strip()
+    found = re.search(r"([0-9０-９]+選)$", words)
+    if not found:
+        body, size = fit(line, 1000, 112, 4, smallest=64)
+        rows = body.splitlines()
+        step = size + 26
+        y = round(H * 0.46 - step * len(rows) / 2)
+        face = face_of("Sans", size, True)
+        layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        draw = ImageDraw.Draw(layer)
+        for index, row in enumerate(rows):
+            draw_marked_row(draw, y + index * step, row, face, "#ffffff", SHOWA_RED, 10, "#000000")
+        soft = ImageChops.offset(layer.getchannel("A"), 0, 7).filter(ImageFilter.GaussianBlur(10))
+        shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        shadow.putalpha(soft.point(lambda level: round(level * 0.65)))
+        image.paste(shadow, (0, 0), shadow)
+        image.paste(layer, (0, 0), layer)
+        return
+    count = found.group(1)
+    head = words[:found.start()].rstrip("、").replace("、", "")
+    wrapped, size = showa_rows(head, width=1000, largest=124) if head else ([], 100)
+    heights = [*(size + 26 for _ in wrapped), 240]
+    y = round(H * 0.43 - sum(heights) / 2)
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    face = face_of("Sans", size, True)
+    stroke_w = max(10, size // 10)
+    for row in wrapped:
+        draw_marked_row(draw, y, row, face, "#ffffff", SHOWA_RED, stroke_w, "#000000")
+        y += size + 26
+    draw.text((W // 2, y), count, font=face_of("Sans", 216, True), fill=SHOWA_YELLOW, anchor="mt",
+              stroke_width=16, stroke_fill="#000000")
+    soft = ImageChops.offset(layer.getchannel("A"), 0, 8).filter(ImageFilter.GaussianBlur(12))
+    shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    shadow.putalpha(soft.point(lambda level: round(level * 0.7)))
     image.paste(shadow, (0, 0), shadow)
     image.paste(layer, (0, 0), layer)
 

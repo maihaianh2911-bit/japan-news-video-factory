@@ -268,9 +268,9 @@ Kênh 7 từ 3/12/2026 (`CLAUDE.md` block 7H): hoàng gia Nhật, kể lại t�
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-## Kênh 8 — ĐÃ DỪNG / Tạm dừng chờ gán chủ đề mới (đã dừng Lịch sử C ngày 4/12/2026) (0 video)
+## Kênh 8 — Lịch sử C (từ 4/12/2026: hồ sơ khoa học · kỹ thuật · khảo cổ & bí ẩn chưa giải mã — 深淵のアーカイブ) (0 video)
 
-Đã rút chủ đề Lịch sử Nhật xuống 2 kênh (5, 9); kênh 8 để trống chờ gán chủ đề mới (không ghi video mới vào đây). Bảng "Bí ẩn Nhật Bản top 3" là dạng cũ (đã dừng).
+Luật: `CLAUDE.md`, block "Lịch sử C … — CHANNEL 8" (làm cả dạng `…3選` lẫn bài 1 câu chuyện sâu trong khung tràn viền `shinen`, bộ ảnh AI dọc `9:16` điện ảnh). Bảng "Bí ẩn Nhật Bản top 3" phía trên là dạng cũ trước 4/12/2026 (không làm trùng lại các đề tài đã đăng ở đó).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |

@@ -174,8 +174,8 @@ pushes, setup, find folders and lengths still hold.
 | | 10 | Người nổi tiếng C | **Japanese baseball & national athletes (`球界秘話` / `伝説の瞬間`)**: **one match / one single incident** (never a 20-year biography flashback), picked from **hits in the last 2 weeks** on rival baseball Shorts channels, prioritizing active icons (大谷翔平, 山本由伸, イチロー, ダルビッシュ, 羽生結弦…); clean sports photos, `speed: 1.3`, piano | block "Người nổi tiếng C" (updated 4/12) | **locked in 4/12** | market Shorts in last 2w: **12.78M** Ohtani, **4.11M & 3.97M** Ichiro, **3.75M & 3.20M** Yamamoto, **1.14M** Ohtani booing (10d), **575K** Ichiro bow (3d), **125K** Ichiro (1d) |
 | (slot open) | 11 | Người nổi tiếng D *(paused)* | **paused 4/12/2026** (`…な芸能人3人` dropped: clean non-gossip lists cap at 1.6K–5K views while 1M+ lists carry defamation risk; consolidated to 3 channels: 3, 4, 10; channel 11 awaits reassignment) | paused | **paused** | own: 245–247; clean market lists: 1.6K–5.2K |
 | Japanese history | 5 | Lịch sử A | **warlord wit, confrontation & dialogue drama (`戦国逸話ドラマ`)** around S-tier names (家康, 秀吉, 信長, 政宗, 信玄…), modeled on `ほんまかいな日本史`: `"style": "sengoku"` (100% full-bleed `1080×1920` photorealistic live-action period AI/taiga stills, zero bars/boxes, centered short keyword-colored captions) | block 3 (rebuilt 4/12) | **locked in 4/12** | own: 14K 小田原 (6 `jidai` videos fell to 155–267); model `ほんまかいな日本史` (15.9K subs): **1.04M, 190K, 180K, 164K, 158K, 147K** |
-| (slot open) | 6 | Lịch sử B *(paused)* | **paused 4/12/2026** (WWII stories dropped: small-channel static-photo Shorts get only 256–3.5K views + TikTok war-keyword reach suppression; history consolidated to 2 channels: 5, 9) | paused | **paused** | Edo life 114–516; small WWII Shorts 256–3.5K |
-| (slot open) | 8 | Lịch sử C *(paused)* | **paused 4/12/2026** (tragic historical biographies dropped: recent Shorts get only 778–2.3K views due to whole-life trap & Sengoku overlap; history consolidated to 2 channels: 5, 9) | paused | **paused** | mysteries 127–177; tragic princess Shorts 778–2.3K |
+| (slot open) | 6 | Lịch sử B *(paused)* | **paused 4/12/2026** (WWII stories dropped: small-channel static-photo Shorts get only 256–3.5K views + TikTok war-keyword reach suppression; slot awaits reassignment) | paused | **paused** | Edo life 114–516; small WWII Shorts 256–3.5K |
+| Science, engineering & historical mysteries | 8 | Lịch sử C | **uncharted technical, geological, archaeological & historical mysteries — both `…3選` and deep single-mystery stories (`"style": "shinen"`)**, modeled on `@mystery_shinen` (`深淵のアーカイブ`): Japanese lost tech/National Treasures/genome, deep-earth/permafrost/megastructures, and documented ancient/archaeological enigmas (`諸説` noted in `※`); 16–20 photorealistic vertical `9:16` AI cinema stills, `だ・である` voice | block "Lịch sử C" (rebuilt 4/12) | **locked in 4/12** | model `深淵のアーカイブ` (33.2K subs): **3.4M** 規格外日本人3選, **1.2M** 永久凍土3選, **1.0M** 異様な存在3選, **942K**, **853K** 地図の嘘, **777K** 地球掘削3選, **728K** 日本人の謎3選, **712K** 大和 |
 | | 9 | Lịch sử D | **hidden & forgotten real Japan `…3選`** (`"style": "showa"`): 4 proven pillars — (1) hidden peoples/roles, (2) vanished villages & forbidden places (`禁足地`), (3) harsh old customs / dangerous items once normal, (4) history erased from textbooks; **search real archival photos first**, AI only for scenes with no surviving photo | block 9 (updated 4/12) | **locked in 4/12** | own: **4,046** 幻の民族 in 1 day (vs 83–198 bubble/Shōwa nostalgia); market: 4.05M 恐ろしい風習, 1.4M 幻の民族, 1.32M 立入禁止, 1.17M 教科書から消えた, 84K (2d, 804 subs) |
 | British royal family (`japan-remix-video-factory`) | 2 | Hoàng gia Anh | Elizabeth II and her generation (Philip, Margaret, her parents) | remix `CLAUDE.md`, k10 | runs | 101K Philip and Elizabeth, 4,871 Margaret (on account 12), 993, 871, 673, 632 |
 | | 12 | Hoàng gia Anh 2 | Diana and her two sons, through to William, Catherine and their children | remix `CLAUDE.md`, k10 (basic rules of 4/12) | **new** (health stopped): a trial script first | own: Diana 169, 399 (not love or family stories); market: shorts of 510K–1.4M |
@@ -184,7 +184,9 @@ pushes, setup, find folders and lengths still hold.
   pre-Reiwa emperors/royals to 1, palace contrasts & `スカッと` defences to 7, Reiwa `神対応` & warm bonds to 13 (14 paused);
   entertainment stars' bereaved families & living stars overcoming life crises to 3, one backstage/`神対応` moment of a
   comedian or star toward another person to 4, baseball & national athletes to 10 (11 paused); warlord confrontation/wit
-  drama (`sengoku`) to 5, hidden & forgotten real Japan `…3選` (`showa`) to 9 (6 and 8 paused); Elizabeth's generation to 2,
+  drama (`sengoku`) to 5, science/engineering/earth/archaeological mysteries in cinematic `9:16` AI (`shinen`, both `…3選`
+  and single deep mysteries) to 8, hidden & forgotten real Japan `…3選` in archival photos (`showa`: vanished villages,
+  forbidden places, peoples, old customs) to 9 (6 paused); Elizabeth's generation to 2,
   Diana and the Wales family to 12. Before writing, read the tables of **every channel of the topic** in `DA-LAM.md`.
 - **Stopped on 4/12/2026**: Edo life, Japan's mysteries with AI pictures, crimes, psychology, the goods rankings and
   the Shōwa and bubble lists, and in `japan-remix-video-factory` sports news and society news (`tin-tuc/`) and health
@@ -902,11 +904,93 @@ small-channel static-photo Shorts (`256–3,570` views on Sugihara Chiune & sold
 war/military keywords (`戦争`, `特攻`, `自決`). Japanese History is consolidated into **2 channels (5, 9)**, and channel 6
 awaits reassignment alongside channels 8, 11 and 14. Do not open new `[6. …]` issues until reassigned.
 
-### Lịch sử C — CHANNEL 8 *(PAUSED 4/12/2026 — open slot awaiting reassignment)*
-**Paused on 4/12/2026 (owner: "ok vậy thì làm 2 kênh thôi")**: tragic historical fates (princesses, fallen clans) were
-dropped after live YouTube Shorts checks showed `778–2,324` views on 60 s biographies and heavy overlap with channel 5.
-Japanese History is consolidated into **2 channels (5, 9)**, and channel 8 awaits reassignment alongside channels 6, 11 and
-14. Do not open new `[8. …]` issues until reassigned.
+### Lịch sử C: science, engineering, earth & historical mysteries (`shinen`) — CHANNEL 8
+**Rebuilt 4/12/2026 (owner: "ok chốt chủ đề này cho kênh 8" → "có, chốt, đẩy luật mới lên đi")**: channel 8 adopts the
+content, writing voice and visual formula of **`深淵のアーカイブ` (`@mystery_shinen`, `UCY7uzrS5F7JptQ8pTPV3Beg` — 33.2K
+subscribers hitting `3.4M`, `1.2M`, `1.0M`, `942K`, `927K`, `855K`, `853K`, `777K`, `728K`, `712K` views)**, widened across
+both `…3選` and single deep-mystery formats plus archaeological/chronicle hypotheses (`400–600+` video pool).
+
+- **Must — topic scope, two formats & YouTube radar**:
+  1. **Run BOTH formats in the same `"style": "shinen"` look** so the channel never burns through its topic pool too fast:
+     - **`…3選` list videos (~60%)**: 3 extraordinary documented facts, artifacts or anomalies on one tight theme
+       (`現代でも再現できない日本の超絶技術3選`, `地球を掘り続けたら見つかったまさかの〇〇3選`, `専門家も解明できない日本人の謎3選`…).
+     - **Single deep-mystery videos (~40%, 1 story = 1 video)**: one engineering feat, geological obstacle, historical vessel/
+       megastructure or ancient chronicle enigma told in full depth (`黒部ダムを7カ月止めたわずか80mの正体` 240K–950K,
+       `日本が小さな島国なのは地図に隠された嘘` 853K, `戦艦大和が2時間で沈んだ本当の理由` 712K, `今の日本人では不可能・江戸時代の馬鹿パワー` 280K…).
+  2. **Three core topic pillars** (never textbook trivia every Japanese schoolchild already knows):
+     - **Pillar 1 — Japanese lost technology, National Treasures, engineering feats & unsolved Japanese origins**:
+       unreproducible crafts (`曜変天目`, `玉鋼`, `万年時計`, `和時計`), megastructures & tunnels (`黒部ダム破砕帯`, underground
+       flood cathedrals, hidden foundations), Japanese language isolate / 3-ancestry genome / `YAP` gene, recorded Edo
+       physical feats.
+     - **Pillar 2 — Deep earth, permafrost, deep ocean & extreme planetary phenomena**: deep drilling (`ちきゅう`, Mponeng,
+       Kola Superdeep Borehole), radiation-fed subterranean microbes, permafrost discoveries, megatsunamis, volcanic/island
+       resurrection mysteries.
+     - **Pillar 3 — Megastructures, ancient artifacts (`オーパーツ`), chronicle enigmas & overturned world myths**:
+       archaeological sites, `日本書紀` / ancient records and myth-geology links, map distortions and common-sense myths.
+  3. **Source radar & `※` rule (common rules 9 & 10)**: scan proven `100K–3.4M` Shorts on `深淵のアーカイブ`
+     (`UCY7uzrS5F7JptQ8pTPV3Beg`), `サクトシ` (`UCbemdIKbFIOIbBfXM2X3Xuw`), `ノア【人類と地球の記録】`
+     (`UCtwM593h51kB0HktuEgNK0A`), `ヒロの都市伝説` (`UCiYX_8_T7vdcIQ80ABxrlCA`) and `ワールド雑学総研`
+     (`UCFwq-a5vIHm9CPNnWVDnwXw`), plus breakout Japanese engineering/geology/history-mystery Shorts. **Do NOT choke the
+     pool by requiring 100% settled science**: documented archaeological/historical hypotheses and ancient chronicle accounts
+     (`諸説`) are welcome (add `※ 諸説あります` or scholarly context in the caption; if a famous urban legend is fake, debunk it
+     in one crisp sentence and pivot to the weirder real discovery). Drop cheap fabricated internet ghost horror.
+  4. **Zero-overlap boundary**: vanished Japanese villages, `禁足地` forbidden zones, hidden peoples and old social customs in
+     archival B&W photos belong to **channel 9 (`showa`)**; Sengoku warlord interpersonal dialogue drama belongs to
+     **channel 5 (`sengoku`)**.
+
+- **Must — the script (`63–64 s` at `1.25`, crisp `だ・である` archive voice)**:
+  1. **Tone**: crisp declarative **`だ・である`** sentences (`〜たった3つだけだ。`, `〜解明できていない。`, `〜戻らないものもあるのだ。`) —
+     never `です・ます`, never dry textbook definitions.
+  2. **Opening (0–5.5 s)**:
+     - **`…3選` format**: Line 1 (`"quote": true`, ≤ 56 chars) reads the `…3選` title straight; Line 2 immediately plants a
+       high-curiosity teaser for item #3 (`「最後は、一流技術者100人がかりでも敵わなかった男の話。」`) so viewers stay to the end.
+     - **Single-mystery format**: Line 1 (`"quote": true`, ≤ 56 chars) states the concrete paradox or scale shock upfront,
+       putting 2–3 key words in `"keywords"` so they highlight in vivid red.
+  3. **Body — cognitive flip + visceral physical comparison in every beat**:
+     - On `…3選`, open each item upfront with **`「その1、〇〇。」` · `「その2、〇〇。」` · `「その3、〇〇。」`** on its own chapter-card
+       scene (`"value": "①"` / `"②"` / `"③"`, `"headline": "<Name>"`, `"quote": true` on the callout line — do NOT hide the
+       name till the end like channel 9). Follow with 3 crisp sentences delivering **verified numbers + a cognitive flip or
+       physical scale image** (*"upside-down Mt. Everest plus 3 km still doesn't pierce the apple's skin"*, *"modern CT scans
+       still cannot reproduce an 800-year-old blade"*, *"100 engineers worked a full year and couldn't match the brass
+       baseplate made by one man in 1851"*). Put the strongest item at `その3`.
+     - On single-mystery stories, build straight from the opening anomaly → physical obstacle / measurement → surprising
+       scientific or historical truth.
+  4. **Ending**: one cold, lingering philosophical sentence; never moralize, never ask for likes/follows in speech.
+  5. **Pacing**: `"pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}`, measured with `tools/readings.py` at
+     **`63–64 s`** (rendered `61–65 s`), with explicit `"say"` readings on technical/historical kanji (`玉鋼 → タマハガネ`,
+     `心柱 → シンバシラ`, `曜変天目 → ヨーヘンテンモク`, `田中久重 → タナカヒサシゲ`).
+
+- **Must — editing & AI visuals (`"style": "shinen"` in `news/render.py`)**:
+  1. **100% full-bleed vertical frame (`"style": "shinen"`) — ZERO bars, boxes or corner seals**:
+     - Hook (`0–3 s`): on `…3選`, bold white Gothic rows with red `"keywords"` above a huge golden **`3選`** (`SHOWA_YELLOW`);
+       when Line 2's retention teaser plays (`3–5.5 s`), the big title clears so the zooming visual + centered teaser take
+       over. On single-mystery videos, bold centered white Gothic rows with red `"keywords"`.
+     - Chapter cards (`…3選`): **`①` / `②` / `③` + Item Name** in bold white Gothic with heavy black stroke directly over
+       the bright opening picture of each item (with a deep `hit` sound), keeping the artifact/scene clearly visible above.
+     - Body captions: centered `74px` bold white Gothic (`y ≈ 67%`) with heavy black stroke and `"keywords"` in **yellow**.
+  2. **16–20 photorealistic vertical `9:16` AI cinema stills — generated directly after script approval (skip futile web
+     searches)**: right after the owner approves the script, generate a coherent set of **16–20 vertical `9:16`
+     photorealistic dark-cinematic AI images** (`high-contrast dramatic lighting, crisp material textures, main subject
+     large in the upper-middle frame clear of lower-center text, darkened edges`) matched phrase-by-phrase to each spoken
+     sentence (`3–4 s` per image, slow `push-in` / `pull-back`, never > 5 s on one image; never use tiny landscape web
+     photos, cluttered diagrams or text-covered pages). Always include `※ 一部の画像はAIで生成したイメージです` in the caption
+     (common rule 14).
+  3. **Voice, music, fx**: voice `青山龍星` (`"voice": 2.4`); mysterious/somber piano (`music:Satie Gnossienne piano`,
+     `music:Gymnopédie Satie piano`, `music:Chopin Nocturne piano` at `"volume": 0.7`); `"fx": {"motion": true, "text":
+     true, "enhance": true}`.
+
+- **Approved model script (4/12/2026 — 3 Japanese technologies modern science still cannot reproduce: Yōhen Tenmoku,
+  Tamahagane sword steel, Tanaka Hisashige's 1851 Myriad-Year Clock; 15 lines, 628 kana, 63.9 s at 1.25)**:
+  現代でも再現できない、日本の超絶技術3選。最後は、一流技術者100人がかりでも敵わなかった男の話。その1、曜変天目。800年前に焼かれ
+  た茶碗で、完全な形で残るのは世界にたった3つだけだ。焼かれた本場の中国には一つも残らず、3つすべてが日本の国宝になっている。器の
+  中に浮かぶ青い光は角度で宇宙のように色を変え、何千回試しても誰も再現できていない。その2、日本刀の玉鋼。砂鉄と木炭を三日三晩燃
+  やし続ける、古来のたたら製鉄でしか生まれない特別な鋼だ。戦後、最新の金属学で代わりの鉄が試みられたが、同じ品質はついに作れな
+  かった。鎌倉時代の名刀は、最新のCTスキャンで解析しても、その鍛え方を再現できていない。その3、万年時計。1851年、職人の田中久重
+  が、ゼンマイ一回で一年動く時計をひとりで作り上げた。千個を超える手作り部品が、太陽と月の動きから旧暦の変化まで自動で表示する。
+  2005年、100人以上の技術者が復元に挑んだが、丸一年かけても土台の真鍮の板さえ同じ品質で作れなかった。技術は進化すると思われがち
+  だが、一度途絶えれば二度と戻らないものもあるのだ。
+  (Sources: 静嘉堂文庫美術館 / 藤田美術館 / 大徳寺龍光院 国宝『曜変天目』, 日刀保たたら・日本鉄鋼協会『玉鋼と日本刀の科学』, 国立科学博物館・東芝『万年時計復元プロジェクト』2005.)
+- Its issues: `python tools/video_issue.py 8 …` (title `[8. Lịch sử C] …`); its table "Kênh 8 — Lịch sử C" in `DA-LAM.md`.
 
 ### Người nổi tiếng C: Japanese baseball & athlete single-moment stories (`球界秘話`) — CHANNEL 10
 **Rebuilt 4/12/2026 (owner: "phương án A" → "ok chốt")**: to achieve **0% overlap** with channels 3 and 4, living
