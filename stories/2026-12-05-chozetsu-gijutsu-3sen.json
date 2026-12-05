@@ -4,7 +4,7 @@
  "style": "shinen",
  "source": "静嘉堂文庫美術館・藤田美術館・大徳寺龍光院 国宝『曜変天目』、日刀保たたら・日本鉄鋼協会『玉鋼と日本刀の科学』、国立科学博物館・東芝『万年時計復元プロジェクト』（2005年）ほか",
  "date": "2026-12-05",
- "stage": "find",
+ "stage": "render",
  "voice": 2.4,
  "pace": {
   "speed": 1.28,
@@ -66,6 +66,25 @@
      "text": "最後は、一流技術者100人がかりでも敵わなかった男の話。",
      "say": "最後は、一流技術者ヒャクニンがかりでもかなわなかった男の話。"
     }
+   ],
+   "why": "Chiếc chén và chiếc đồng hồ báo trước hai vật sẽ xuất hiện.",
+   "photo": [
+    {
+     "pick": "3-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.36
+     ]
+    },
+    {
+     "pick": "11-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.36
+     ]
+    }
    ]
   },
   {
@@ -78,6 +97,19 @@
      "say": "そのイチ、ヨウヘンテンモク。",
      "quote": true
     }
+   ],
+   "why": "Giữ trên bề mặt men phản sáng.",
+   "cut": "hard",
+   "photo": [
+    {
+     "pick": "6-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    }
    ]
   },
   {
@@ -87,6 +119,28 @@
     "800年前に焼かれた茶碗で、完全な形で残るのは世界にたった3つだけだ。",
     "焼かれた本場の中国には一つも残らず、3つすべてが日本の国宝になっている。",
     "器の中に浮かぶ青い光は角度で宇宙のように色を変え、何千回試しても誰も再現できていない。"
+   ],
+   "why": "Lòng chén và các đốm men dưới hai góc sáng.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "3-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    },
+    {
+     "pick": "6-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    }
    ]
   },
   {
@@ -98,6 +152,19 @@
      "text": "その2、日本刀の玉鋼。",
      "say": "そのニ、ニホントウのタマハガネ。",
      "quote": true
+    }
+   ],
+   "why": "Đưa người xem vào xưởng rèn.",
+   "cut": "hard",
+   "photo": [
+    {
+     "pick": "8-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
     }
    ]
   },
@@ -111,6 +178,37 @@
     },
     "戦後、最新の金属学で代わりの鉄が試みられたが、同じ品質はついに作れなかった。",
     "鎌倉時代の名刀は、最新のCTスキャンで解析しても、その鍛え方を再現できていない。"
+   ],
+   "why": "Từ lò luyện đến thân kiếm rồi thiết bị quan sát.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "4-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    },
+    {
+     "pick": "7-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    },
+    {
+     "pick": "10-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    }
    ]
   },
   {
@@ -122,6 +220,19 @@
      "text": "その3、万年時計。",
      "say": "そのサン、マンネンドケイ。",
      "quote": true
+    }
+   ],
+   "why": "Lần đầu thấy toàn bộ chiếc đồng hồ.",
+   "cut": "hard",
+   "photo": [
+    {
+     "pick": "11-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
     }
    ]
   },
@@ -141,6 +252,46 @@
      "text": "2005年、100人以上の技術者が復元に挑んだが、丸一年かけても土台の真鍮の板さえ同じ品質で作れなかった。",
      "say": "2005年、ヒャクニン以上の技術者が復元に挑んだが、丸一年かけても土台のシンチュウの板さえ同じ品質で作れなかった。"
     }
+   ],
+   "why": "Từ bàn của người thợ tới bánh răng, nhóm phục dựng, tấm kim loại.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "12-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    },
+    {
+     "pick": "13-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    },
+    {
+     "pick": "14-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    },
+    {
+     "pick": "15-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    }
    ]
   },
   {
@@ -148,7 +299,24 @@
    "headline": "二度と戻らない技術",
    "lines": [
     "技術は進化すると思われがちだが、一度途絶えれば二度と戻らないものもあるのだ。"
+   ],
+   "why": "Lùi khỏi bánh răng ở lời kết.",
+   "cut": "dip",
+   "photo": [
+    {
+     "pick": "16-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    }
    ]
   }
- ]
+ ],
+ "music": {
+  "pick": "17-1",
+  "volume": 0.7
+ }
 }

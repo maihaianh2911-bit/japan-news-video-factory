@@ -5,7 +5,7 @@
  "kicker": "球界秘話",
  "source": "Full-Count、J SPORTS、スポニチ（2024年4月27日 ドジャース対ブルージェイズ戦報道）ほか",
  "date": "2026-12-05",
- "stage": "find",
+ "stage": "render",
  "voice": 2.4,
  "pace": {
   "speed": 1.3,
@@ -45,6 +45,26 @@
      "say": "敵地のヨンマンニンから激しいブーイングを浴びたオオタニショウヘイが、直後に見せた振る舞いにアメリカジュウが静まり返りました。",
      "quote": true
     }
+   ],
+   "why": "Ảnh bài tường thuật trận Toronto ngày 26/4 nối sang khán đài.",
+   "photo": [
+    {
+     "pick": "5-2",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.36
+     ]
+    },
+    {
+     "pick": "5-14",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    }
    ]
   },
   {
@@ -54,6 +74,28 @@
    "lines": [
     "移籍騒動のさなかにトロント行きの誤報が出たことで、ブルージェイズのファンは大谷の加入をすっかり信じ込んでいました。",
     "そのためドジャースの一員として初めて敵地に立った瞬間、裏切られたと感じた客席から、地鳴りのようなブーイングが降り注ぎます。"
+   ],
+   "why": "Toàn cảnh Rogers Centre rồi tới đám đông trên khán đài.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "3-3",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "10-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    }
    ]
   },
   {
@@ -66,6 +108,27 @@
      "say": "しかしダイイチダセキに入った大谷は、表情ひとつ変えません。"
     },
     "内角へ食い込む変化球を完璧に振り抜くと、打球はそのままライトスタンドへ突き刺さる先制ホームランになったのです。"
+   ],
+   "why": "Hai góc trong các bài tường thuật đúng trận đánh home run.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "5-4",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.36
+     ]
+    },
+    {
+     "pick": "5-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    }
    ]
   },
   {
@@ -75,6 +138,28 @@
    "lines": [
     "騒然としていた球場が一瞬で静まり返り、ベンチへ戻った大谷は、わざとブーイングする仲間たちと無邪気に笑い合いました。",
     "ロバーツ監督も、「彼はブーイングを聞いた。そして打席に立てば、ただ打つだけだ」と舌を巻きます。"
+   ],
+   "why": "Băng ghế Dodgers và chân dung HLV Dave Roberts.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "7-5",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "2-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "fit": "contain"
+    }
    ]
   },
   {
@@ -88,6 +173,28 @@
      "text": "「自分のチームが好きだからこそ、相手の選手にブーイングをするんだと思います」。",
      "quote": true
     }
+   ],
+   "why": "Hai tư liệu về Ohtani trước micro.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "9-7",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "9-9",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    }
    ]
   },
   {
@@ -100,7 +207,33 @@
      "text": "自分を叩いた4万人さえ称えてみせた器の大きさに、翌日の地元メディアやファンからも最大級の賛辞が送られました。",
      "say": "自分を叩いたヨンマンニンさえ称えてみせた器の大きさに、翌日の地元メディアやファンからも、最大級の賛辞が送られました。"
     }
+   ],
+   "why": "Khán đài Toronto và nụ cười của Ohtani để khép câu đáp.",
+   "cut": "dip",
+   "photo": [
+    {
+     "pick": "10-3",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "7-3",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    }
    ]
   }
- ]
+ ],
+ "music": {
+  "pick": "13-1",
+  "volume": 0.7
+ }
 }

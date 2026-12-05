@@ -182,7 +182,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 24/11/2026 | 史上最悪の大災害 第10位 タイタニック号の沈没 | Titanic và người Nhật duy nhất sống sót | #67 | — |
 | 24/11/2026 | 史上最悪の大災害 第9位 ニオス湖の悲劇 | Hồ Nyos: khí độc giết hơn 1.700 người trong một đêm | #76 | — |
 
-## Nhật Bản bị lãng quên (từ 4/12/2026; trước là Đồ dùng) — kênh 9 (17 video)
+## Nhật Bản bị lãng quên (từ 4/12/2026; trước là Đồ dùng) — kênh 9 (18 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -203,6 +203,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 3/12/2026 | バブル時代には当たり前だった、今では信じられないこと3選 | Kênh đồ dùng, dạng mới (khung `showa`): 3 chuyện thời bong bóng (sinh viên được mời đi Hawaii, アッシー・メッシー・ミツグくん, lãi tiết kiệm 6,08%) | #156 | `2026-12-03-bubble-shinjirarenai` |
 | 3/12/2026 | 日本に実在した、幻の民族3選 | Kênh đồ dùng, dạng mới (khung `showa`): 3 dân tộc 'biến mất' ở Nhật (Sanka, Ainu, Lưu Cầu) | #157 | `2026-12-03-maboroshi-minzoku` |
 | 4/12/2026 | 想像の5倍便利 100円なのに凄いSeria神商品8選（1〜4） | Kênh đồ dùng, video tự làm mỗi sáng từ hộp video mẫu: 4 món Seria (túi エンボスキッチンパック, thanh chặn khe cửa, khăn microfiber, nắp silicone) | #161 | `2026-12-04-seria-souzou-1-4` |
+| 05/12/2026 | 日本に実在した、地図から人が消えた場所3選 | Matsuki, Tokuyama và đảo Hashima sau khi người dân rời đi | #178 | `2026-12-05-chizu-kieta-3sen` |
 
 ## Kinh tế: giải thích chuyện tiền (1 video)
 
@@ -256,7 +257,7 @@ nằm ở `doodle/stories/<tên>/story.json` và `doodle/remotion/src/` của `j
 | 2/12/2026 | 人の目が気になる人に起きている3つの錯覚 | Vì sao mình sợ ánh mắt người khác: hiệu ứng ánh đèn sân khấu, ảo giác trong suốt, sợ bị đánh giá thấp, kể qua một lần vấp lời trong cuộc họp | #143 | `2026-12-02-hitonome-sakkaku` (remix: `doodle/stories/hitonome-sakkaku`) |
 | 3/12/2026 | 嘘をつく人に、自分でボロを出させる6つの方法 | 6 cách khiến người nói dối tự lộ sơ hở khi không có bằng chứng, quanh một tình huống: người yêu nói "hôm nay tăng ca" (rút từ video tiếng Việt chủ kênh gửi, 123 s) | #153 | `2026-12-03-uso-boro` (remix: `doodle/stories/uso-boro`) |
 
-## Hậu trường Hoàng gia Nhật (từ 3/12/2026; trước là Doanh nghiệp) — kênh 7 (1 video)
+## Hậu trường Hoàng gia Nhật (từ 3/12/2026; trước là Doanh nghiệp) — kênh 7 (2 video)
 
 Kênh 7 từ 3/12/2026 (`CLAUDE.md` block 7H): hoàng gia Nhật, kể lại từ video dài chủ kênh gửi. Chuyện đã làm ở bảng
 "Hoàng gia Nhật" (kênh 1) thì không làm lại ở đây, và ngược lại.
@@ -264,27 +265,31 @@ Kênh 7 từ 3/12/2026 (`CLAUDE.md` block 7H): hoàng gia Nhật, kể lại t�
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 03/12/2026 | 短すぎるベールの雅子さまを救った喜久子さま | Vụ khăn voan ngắn của bà Masako ở tang lễ Hoàng thái hậu Kōjun năm 2000; bà Kikuko (88 tuổi) thay khăn cho bà, rồi viết bênh bà khi Aiko ra đời (từ video 24 phút chủ kênh gửi) | #160 | `2026-12-03-veil-kikuko` |
+| 05/12/2026 | 批判の渦中で雅子さまを守り抜いた紀宮さまの会見 | Sayako lên tiếng về Masako trong thời gian dưỡng bệnh | #176 | `2026-12-05-sayako-2004-kaiken` |
 
-## Kênh 6 — Ký ức Shōwa (từ 4/12/2026: ký ức đời thường thời Shōwa — 今ならありえない昭和の〇〇4選) (0 video)
+## Kênh 6 — Ký ức Shōwa (từ 4/12/2026: ký ức đời thường thời Shōwa — 今ならありえない昭和の〇〇4選) (1 video)
 
 Luật: `CLAUDE.md`, block "Lịch sử B … — CHANNEL 6" (ký ức trường lớp, tiệm kẹo, gia đình, tàu xe thời Shōwa `1955–1989` đối chiếu thời nay, dựng bộ tranh AI hoạt hình hoài niệm khung `dagashi`). Bảng "Đời sống thời Edo" phía trên là dạng cũ (đã dừng).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 05/12/2026 | 今なら一発アウトな、昭和の冬の学校4選 | Bốn ký ức mùa đông ở trường học thời Shōwa | #175 | `2026-12-05-showa-fuyu-gakko` |
 
-## Kênh 8 — Bí ẩn khoa học và khảo cổ (từ 4/12/2026: hồ sơ khoa học · kỹ thuật · khảo cổ & bí ẩn chưa giải mã — 深淵のアーカイブ) (0 video)
+## Kênh 8 — Bí ẩn khoa học và khảo cổ (từ 4/12/2026: hồ sơ khoa học · kỹ thuật · khảo cổ & bí ẩn chưa giải mã — 深淵のアーカイブ) (1 video)
 
 Luật: `CLAUDE.md`, block "Lịch sử C … — CHANNEL 8" (làm cả dạng `…3選` lẫn bài 1 câu chuyện sâu trong khung tràn viền `shinen`, bộ ảnh AI dọc `9:16` điện ảnh). Bảng "Bí ẩn Nhật Bản top 3" phía trên là dạng cũ trước 4/12/2026 (không làm trùng lại các đề tài đã đăng ở đó).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 05/12/2026 | 現代でも再現できない、日本の超絶技術3選 | Chén Yōhen Tenmoku, thép tamahagane và đồng hồ vạn niên | #177 | `2026-12-05-chozetsu-gijutsu-3sen` |
 
-## Kênh 10 — Bóng chày và thể thao Nhật (từ 4/12/2026: huyền thoại bóng chày & thể thao Nhật — 球界秘話 / 伝説の瞬間) (0 video)
+## Kênh 10 — Bóng chày và thể thao Nhật (từ 4/12/2026: huyền thoại bóng chày & thể thao Nhật — 球界秘話 / 伝説の瞬間) (1 video)
 
 Luật: block "Người nổi tiếng C … — CHANNEL 10" (1 trận / 1 khoảnh khắc duy nhất từ radar YouTube 2 tuần, không lùi kể tiểu sử cũ). Bài `rikuryu` (#65) và `kiyohara-10nen` (#133) đã đăng ở bảng kênh 3 trước khi chia kênh, không làm lại.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 05/12/2026 | 敵地4万人の大ブーイングを一瞬で黙らせた大谷翔平の振る舞い | Ohtani đáp trả tiếng la ó tại Toronto bằng cú home run | #179 | `2026-12-05-ohtani-booing` |
 
 ## Kênh 11 — Lòng tốt của người Nhật (từ 5/12/2026: người thường Nhật tử tế qua mắt khách nước ngoài — 知られざる日本の輝き) (0 video)
 
@@ -294,19 +299,21 @@ Luật: `CLAUDE.md`, block "Người nổi tiếng D … — CHANNEL 11" (1 kho�
 | --- | --- | --- | --- | --- |
 | 05/12/2026 | 「これが本当の先進国なんだよ」日本の路線バスでイタリア人男性が見た光景 | Du khách Ý lặng người trên chuyến xe buýt thường ở Nhật: tài xế bước xuống đặt dốc, dìu và cố định xe lăn cho hành khách, xe đứng yên khoảng 3 phút mà không một hành khách nào thở dài hay sốt ruột; anh viết "sự trưởng thành và giàu có thật sự của xã hội hiện ra trong vài phút bình thường như thế" | #180 | `2026-12-05-italia-rosen-bus` |
 
-## Kênh 13 — Gia đình Thiên hoàng Reiwa (từ 4/12/2026: gia đình Thiên hoàng Reiwa — 神対応 và tình cảm ấm áp) (0 video)
+## Kênh 13 — Gia đình Thiên hoàng Reiwa (từ 4/12/2026: gia đình Thiên hoàng Reiwa — 神対応 và tình cảm ấm áp) (1 video)
 
 Luật: block "Hoàng gia 3 … — CHANNEL 13". Bảng "Vụ án chấn động" là dạng cũ (đã dừng).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 05/12/2026 | 救急車が迫った瞬間、天皇ご夫妻の車列が見せた予想外の対応 | Giai thoại ngự xa nhường đường cho xe cứu thương | #181 | `2026-12-05-heika-kyukyusha` |
 
-## Kênh 14 — Người hùng giữa lằn sinh tử (từ 5/12/2026: quyết định sinh tử & người hùng đời thực — もちもちラボ) (0 video)
+## Kênh 14 — Người hùng giữa lằn sinh tử (từ 5/12/2026: quyết định sinh tử & người hùng đời thực — もちもちラボ) (1 video)
 
 Luật: `CLAUDE.md`, block "Hoàng gia 4 … — CHANNEL 14" (chuyện thật 1 người dám đi ngược đám đông / đánh đổi tất cả để cứu mạng người, khung trang trắng ô vuông `mochi`). Bảng "Tâm lý học / truyện kinh dị" phía trên là dạng cũ (đã dừng).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 05/12/2026 | 「税金の無駄だ」と批判されながら15メートルの壁を造り抜いた村長 | Cống Fudai và quyết định của trưởng làng Wamura Kōtoku | #182 | `2026-12-05-fudai-15m-suimon` |
 
 ## Phim, truyện (0 video)
 
