@@ -1,0 +1,149 @@
+{
+ "title": "日本に実在した、地図から人が消えた場所3選",
+ "issue": 178,
+ "style": "showa",
+ "source": "日光市公式記録（旧松木村・足尾銅山）、水資源機構（徳山ダム・旧徳山村）、長崎市世界遺産『端島（軍艦島）』公式資料ほか",
+ "date": "2026-12-05",
+ "stage": "find",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.06,
+  "scene_pause": 0.16
+ },
+ "fx": {
+  "motion": true,
+  "text": true,
+  "enhance": true
+ },
+ "keywords": [
+  "9倍",
+  "人口密度",
+  "有毒な煙",
+  "400年",
+  "墓石",
+  "松木村",
+  "3倍",
+  "1500人",
+  "水の底",
+  "徳山村",
+  "5200人",
+  "日本初",
+  "無人島",
+  "端島",
+  "軍艦島"
+ ],
+ "searches": [
+  "wiki:松木村",
+  "wiki:足尾銅山",
+  "wiki:徳山ダム",
+  "wiki:徳山村",
+  "wiki:端島 (長崎県)",
+  "jps:足尾銅山",
+  "jps:端島",
+  "web:足尾銅山 煙害 はげ山 古写真 明治 => old black and white photograph of barren mountains and smokestacks at Ashio Copper Mine",
+  "web:旧松木村 墓石 渓谷 栃木 足尾 => desolate rocky valley and old stone graves at former Matsuki village in Ashio Tochigi",
+  "web:旧徳山村 ダム 沈む前 集落 古写真 岐阜 => old photograph of houses and school in former Tokuyama village Gifu before dam submersion",
+  "web:徳山ダム 渇水 水没 橋 石垣 現れる => submerged stone bridge or ruins emerging from low water in Tokuyama Dam lake",
+  "web:端島 軍艦島 昭和 当時 人々 暮らし 古写真 => old black and white photo of crowded families and children living on Hashima Gunkanjima in Showa era",
+  "web:端島 日本初 鉄筋コンクリート アパート 30号棟 => towering concrete apartment buildings on Hashima Battleship Island Nagasaki",
+  "web:軍艦島 無人島 外観 海 写真 => Hashima Battleship Island floating in the Nagasaki sea",
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "消えた場所3選",
+   "headline": "地図から人が消えた場所3選",
+   "lines": [
+    {
+     "text": "日本に実在した、地図から人が消えた場所3選。",
+     "say": "日本に実在した、地図から人が消えた場所、サンセン。",
+     "quote": true
+    },
+    "特に3つ目は、かつて東京の9倍もの人口密度がありました。"
+   ]
+  },
+  {
+   "label": "1",
+   "headline": "煙で枯れ果てた村",
+   "value": "1",
+   "lines": [
+    {
+     "text": "1つ目。",
+     "say": "ひとつめ。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "1つ目・松木村",
+   "headline": "墓石だけが残る渓谷",
+   "lines": [
+    "明治時代、日本一の銅山から流れ出た有毒な煙で、周りの山の木が1本残らず枯れ果てた村がありました。",
+    "田んぼも畑も作れなくなり、400年続いた村は1902年にすべて買い上げられて地図から姿を消します。",
+    {
+     "text": "いまも岩肌がむき出しの渓谷に墓石だけが残るその村は、栃木の松木村。",
+     "say": "いまも岩肌がむき出しの渓谷にボセキだけが残るその村は、栃木のマツキムラ。"
+    }
+   ]
+  },
+  {
+   "label": "2",
+   "headline": "水の底へ沈んだ村",
+   "value": "2",
+   "lines": [
+    {
+     "text": "2つ目。",
+     "say": "ふたつめ。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "2つ目・徳山村",
+   "headline": "渇水の夏に現れる橋",
+   "lines": [
+    {
+     "text": "浜名湖の3倍もの水をためる日本最大のダムを造るため、1500人の住民が1000年受け継いだ土地を離れた岐阜の山奥の村です。",
+     "say": "ハマナコの3倍もの水をためる日本最大のダムを造るため、1500人の住民が1000年受け継いだ土地を離れた、岐阜の山奥の村です。"
+    },
+    "1987年に学校も神社も深い水の底へ沈みましたが、渇水の夏だけ、昔の橋や石垣が湖の底から姿を現します。",
+    {
+     "text": "その村の名前は、徳山村。",
+     "say": "その村の名前は、トクヤマムラ。"
+    }
+   ]
+  },
+  {
+   "label": "3",
+   "headline": "海に浮かぶ小さな岩島",
+   "value": "3",
+   "lines": [
+    {
+     "text": "3つ目。",
+     "say": "みっつめ。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "3つ目・端島",
+   "headline": "5200人が暮らした島",
+   "lines": [
+    "長崎の海に浮かぶ小さな岩の島に、かつて5200人もの炭鉱の家族が肩を寄せ合って暮らしていました。",
+    "日本初の鉄筋アパートや映画館、学校まで並びましたが、1974年の閉山で全員が島を去り、無人島になりました。"
+   ]
+  },
+  {
+   "label": "端島の記憶",
+   "headline": "確かにあった温かい暮らし",
+   "lines": [
+    {
+     "text": "その島の名前は、端島、通称・軍艦島。",
+     "say": "その島の名前は、ハシマ、通称・グンカンジマ。"
+    },
+    "かつてそこには、確かに人々の温かい暮らしがありました。"
+   ]
+  }
+ ]
+}

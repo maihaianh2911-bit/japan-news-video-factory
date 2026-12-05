@@ -1,0 +1,106 @@
+{
+ "title": "敵地4万人の大ブーイングを一瞬で黙らせた大谷翔平の振る舞い",
+ "issue": 179,
+ "style": "full",
+ "kicker": "球界秘話",
+ "source": "Full-Count、J SPORTS、スポニチ（2024年4月27日 ドジャース対ブルージェイズ戦報道）ほか",
+ "date": "2026-12-05",
+ "stage": "find",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.3,
+  "line_pause": 0.08,
+  "scene_pause": 0.18
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "wiki:大谷翔平",
+  "wiki:デーブ・ロバーツ",
+  "wiki:ロジャーズ・センター",
+  "web:大谷翔平 ドジャース 打席 真剣 写真 => Shohei Ohtani in Los Angeles Dodgers uniform batting or standing at home plate, clean sports photo",
+  "web:大谷翔平 トロント ブルージェイズ ホームラン 2024年4月 => Shohei Ohtani hitting a home run against Toronto Blue Jays in Dodgers grey road jersey, clean photo",
+  "web:大谷翔平 ホームラン スイング ドジャース 写真 => Shohei Ohtani swinging bat for a home run in Dodgers uniform, clean high-res photo",
+  "web:大谷翔平 ベンチ 笑顔 ドジャース 写真 => Shohei Ohtani laughing happily with teammates in the Dodgers dugout, clean photo",
+  "web:デーブ・ロバーツ 監督 ドジャース 写真 => Los Angeles Dodgers manager Dave Roberts smiling in Dodgers cap and uniform, clean photo",
+  "web:大谷翔平 試合後 インタビュー 笑顔 ドジャース => Shohei Ohtani smiling warmly during a postgame interview in Dodgers gear, clean photo",
+  "web:トロント ブルージェイズ ロジャーズセンター 満員 観客 => packed stadium crowd at Rogers Centre Toronto Blue Jays game",
+  "web:大谷翔平 ベース一周 ホームラン ドジャース 写真 => Shohei Ohtani rounding the bases after hitting a home run for the Dodgers, clean photo",
+  "web:大谷翔平 ポートレート 笑顔 ドジャース => vertical portrait of Shohei Ohtani smiling in Dodgers uniform, clean photo",
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "4万人のブーイング",
+   "era": "2024年 トロント",
+   "headline": "敵地4万人のブーイングと\n直後の振る舞い",
+   "lines": [
+    {
+     "text": "敵地の4万人から激しいブーイングを浴びた大谷翔平が、直後に見せた振る舞いにアメリカ中が静まり返りました。",
+     "say": "敵地のヨンマンニンから激しいブーイングを浴びたオオタニショウヘイが、直後に見せた振る舞いにアメリカジュウが静まり返りました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "誤報と怒号",
+   "era": "移籍騒動の余波",
+   "headline": "裏切られたと感じた\n満員の客席",
+   "lines": [
+    "移籍騒動のさなかにトロント行きの誤報が出たことで、ブルージェイズのファンは大谷の加入をすっかり信じ込んでいました。",
+    "そのためドジャースの一員として初めて敵地に立った瞬間、裏切られたと感じた客席から、地鳴りのようなブーイングが降り注ぎます。"
+   ]
+  },
+  {
+   "label": "第1打席の一撃",
+   "era": "第1打席",
+   "headline": "ライトスタンドへ突き刺す\n先制ホームラン",
+   "lines": [
+    {
+     "text": "しかし第1打席に入った大谷は、表情ひとつ変えません。",
+     "say": "しかしダイイチダセキに入った大谷は、表情ひとつ変えません。"
+    },
+    "内角へ食い込む変化球を完璧に振り抜くと、打球はそのままライトスタンドへ突き刺さる先制ホームランになったのです。"
+   ]
+  },
+  {
+   "label": "静まり返る球場",
+   "era": "ベンチの笑顔",
+   "headline": "ただ打つだけだと\n舌を巻いた監督",
+   "lines": [
+    "騒然としていた球場が一瞬で静まり返り、ベンチへ戻った大谷は、わざとブーイングする仲間たちと無邪気に笑い合いました。",
+    "ロバーツ監督も、「彼はブーイングを聞いた。そして打席に立てば、ただ打つだけだ」と舌を巻きます。"
+   ]
+  },
+  {
+   "label": "試合後の言葉",
+   "era": "試合後の取材",
+   "headline": "ブーイングへの\n予想外の答え",
+   "lines": [
+    "さらに現地メディアを心から驚かせたのは、試合後のインタビューでした。",
+    "記者から容赦ないブーイングについて聞かれると、大谷は穏やかな笑顔でこう答えたのです。",
+    {
+     "text": "「自分のチームが好きだからこそ、相手の選手にブーイングをするんだと思います」。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "器の大きさ",
+   "era": "最大級の賛辞",
+   "headline": "4万人さえ称えた\n器の大きさ",
+   "lines": [
+    "「その熱量に、野球が好きなんだというリスペクトを逆に感じましたし、ファンが楽しいのが一番です」。",
+    {
+     "text": "自分を叩いた4万人さえ称えてみせた器の大きさに、翌日の地元メディアやファンからも最大級の賛辞が送られました。",
+     "say": "自分を叩いたヨンマンニンさえ称えてみせた器の大きさに、翌日の地元メディアやファンからも、最大級の賛辞が送られました。"
+    }
+   ]
+  }
+ ]
+}

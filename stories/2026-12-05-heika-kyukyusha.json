@@ -1,0 +1,112 @@
+{
+ "title": "救急車が迫った瞬間、天皇ご夫妻の車列が見せた予想外の対応",
+ "issue": 181,
+ "style": "full",
+ "kicker": "令和の皇室",
+ "source": "地方公務ご訪問時の報道・現地映像記録、宮内庁発表資料ほか",
+ "date": "2026-12-05",
+ "stage": "find",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "file:stories/media/library/naruhito-masako/2019-official-portrait-standing.jpg",
+  "file:stories/media/library/naruhito-masako/window-waving-close.jpg",
+  "file:stories/media/library/naruhito-masako/2024-noto-shelter-crouch-a.jpg",
+  "file:stories/media/library/naruhito-masako/2024-noto-shelter-crouch-b.jpg",
+  "file:stories/media/library/naruhito/2019-formal-portrait.jpg",
+  "wiki:御料車",
+  "wiki:センチュリーロイヤル",
+  "wiki:日本の救急車",
+  "web:天皇皇后両陛下 御料車 車窓 手を振る 写真 => Emperor Naruhito and Empress Masako waving warmly from the window of the black imperial car, clean press photo",
+  "web:天皇陛下 車列 パトカー 先導 道路 写真 => Japanese imperial motorcade with black Century Royal limousine and police escort car on road",
+  "web:御料車 菊の紋章 センチュリーロイヤル 写真 => black Japanese imperial limousine Century Royal with gold chrysanthemum crest",
+  "web:日本 救急車 緊急走行 道路 写真 => Japanese white ambulance with red stripe driving on a city road",
+  "web:パトカー 先導 警護車列 日本 警察 => Japanese police patrol car escorting a motorcade on a two-lane road",
+  "web:天皇皇后両陛下 地方公務 笑顔 写真 => Emperor Naruhito and Empress Masako smiling gently during regional official duties, press photo",
+  "music:file:stories/media/music/owner-flute-1-long.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "迫る救急車",
+   "era": "令和の皇室",
+   "headline": "救急車が迫った瞬間\n予想外の動き",
+   "lines": [
+    {
+     "text": "天皇ご夫妻の車列の真後ろから救急車が迫った瞬間、先導のパトカーが予想外の動きを見せました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "最高レベルの警備",
+   "era": "2023年 地方公務",
+   "headline": "追い越しが許されない\n最高警備の車列",
+   "lines": [
+    "2023年、地方公務へ向かわれていた両陛下の車列が、混雑する片側二車線の道路を走っていたときのことです。",
+    "本来、天皇皇后両陛下の車列は最高レベルの警備で守られ、一般の車が追い越すことは許されません。"
+   ]
+  },
+  {
+   "label": "道を空けた御料車",
+   "era": "緊迫の瞬間",
+   "headline": "左端へ完全停車した\n菊の御料車",
+   "lines": [
+    "ところが後方からサイレンが響いた途端、先導の警察車両がハザードを点滅させ、左の車線へすっと寄りました。",
+    {
+     "text": "それに続いて、菊の紋章をつけた両陛下の御料車までもが左端へ寄り、完全に停車して道を空けたのです。",
+     "say": "それに続いて、菊の紋章をつけた両陛下のゴリョウシャまでもがヒダリハシへ寄り、完全に停車して道を空けたのです。"
+    }
+   ]
+  },
+  {
+   "label": "開かれた一本の道",
+   "era": "渋滞の道路",
+   "headline": "渋滞の道路に開かれた\nまっすぐな道",
+   "lines": [
+    {
+     "text": "その姿を見た前方の車も次々と端へ寄り、渋滞していた道路にまっすぐな一本の道が開かれました。",
+     "say": "その姿を見た前方の車も次々とハシへ寄り、渋滞していた道路にまっすぐな一本の道が開かれました。"
+    }
+   ]
+  },
+  {
+   "label": "両陛下のご意向",
+   "era": "日頃の思い",
+   "headline": "国民の命と暮らしを\n何より優先に",
+   "lines": [
+    "実はこの対応には、両陛下が日頃から警察に伝え続けてこられた、強いご意向がありました。",
+    {
+     "text": "「わたしたちの移動よりも、国民の命と暮らしを何より優先してほしい」。",
+     "quote": true
+    },
+    {
+     "text": "被災地へ向かう際にも優先通行を控えさせ、一般の車と同じように信号で止まられることも少なくありません。",
+     "say": "被災地へ向かう際にも優先通行を控えさせ、一般の車と同じように信号でとまられることも少なくありません。"
+    }
+   ]
+  },
+  {
+   "label": "深い一礼",
+   "era": "静かな見送り",
+   "headline": "隊員の深い一礼と\n窓の奥のまなざし",
+   "lines": [
+    "空けられた車線を、救急車両は迷うことなく一気に駆け抜けていきました。",
+    {
+     "text": "通り過ぎる助手席から隊員が深く頭を下げたとき、止まった御料車の窓の奥では、両陛下がその背中を静かに見送られていました。",
+     "say": "通り過ぎる助手席から隊員が深く頭を下げたとき、止まったゴリョウシャの窓の奥では、両陛下がその背中を静かに見送られていました。"
+    }
+   ]
+  }
+ ]
+}

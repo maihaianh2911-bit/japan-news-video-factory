@@ -1,0 +1,137 @@
+{
+ "title": "批判の渦中で雅子さまを守り抜いた紀宮さまの会見",
+ "issue": 176,
+ "style": "magazine",
+ "kicker": "皇室秘話",
+ "source": "宮内庁公式記録（紀宮清子内親王殿下お誕生日に際してのご会見 2004年4月）、朝日新聞、毎日新聞ほか",
+ "date": "2026-12-05",
+ "stage": "find",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "file:stories/media/library/sayako/2005-expo-aichi-waving.jpg",
+  "file:stories/media/library/sayako-kuroda/2005-wedding-press-conference.jpg",
+  "file:stories/media/library/masako/car-window-tired.jpg",
+  "file:stories/media/library/masako/teal-suit-desk.jpg",
+  "file:stories/media/library/akishino/birthday-press-conference-vertical.jpg",
+  "file:stories/media/library/naruhito-masako/2004-car-with-baby-aiko.jpg",
+  "file:stories/media/library/masako-aiko/child-aiko-laughing-mother.jpg",
+  "file:stories/media/library/naruhito-masako/window-waving-close.jpg",
+  "file:stories/media/library/ise-jingu/ujibashi-torii-sunrise.jpg",
+  "wiki:黒田清子",
+  "wiki:皇后雅子",
+  "wiki:伊勢神宮",
+  "web:紀宮さま 記者会見 2004 誕生日 写真 => Japanese Princess Sayako seated calmly at a press conference table, clean photo",
+  "web:紀宮さま 雅子さま 笑顔 並ぶ 写真 => Japanese Princess Sayako and Crown Princess Masako smiling together, press photo",
+  "web:黒田清子 伊勢神宮 祭主 白い装束 写真 => Sayako Kuroda in white Shinto priestess robes walking at Ise Grand Shrine, press photo",
+  "web:黒田清子 伊勢神宮 参拝 十二単 白装束 => Sayako Kuroda serving as supreme priestess at Ise Grand Shrine in white ceremonial attire",
+  "web:紀宮さま 愛子さま 幼少期 写真 => Princess Sayako smiling near young Princess Aiko or the Crown Prince family",
+  "web:天皇皇后両陛下 黒田清子 笑顔 写真 => Emperor Naruhito, Empress Masako, and Sayako Kuroda smiling warmly",
+  "music:file:stories/media/music/owner-flute-1-long.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "空気を変えた会見",
+   "era": "2004年",
+   "headline": "空気を一変させた\n義理の妹の答え",
+   "lines": [
+    {
+     "text": "療養中の雅子さまに批判が集まっていた2004年、義理の妹・紀宮さまが会見で返した答えが空気を一変させました。",
+     "say": "療養中のマサコさまに批判が集まっていた2004年、義理の妹・ノリノミヤさまが会見で返した答えが空気を一変させました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "重圧と批判の渦",
+   "era": "2004年",
+   "headline": "世継ぎの重圧と\n厳しい報道",
+   "lines": [
+    {
+     "text": "世継ぎの重圧の中で雅子さまが公務を離れると、週刊誌は連日のように厳しい記事を書き立てます。",
+     "say": "世継ぎの重圧の中でマサコさまが公務を離れると、週刊誌は連日のように厳しい記事を書き立てます。"
+    },
+    {
+     "text": "さらに秋篠宮さままでが会見で東宮家のあり方に苦言を呈し、皇室の中の溝までが公の場で取り沙汰されました。",
+     "say": "さらにアキシノノミヤさままでが会見でトウグウケのあり方に苦言を呈し、皇室の中の溝までが公の場で取り沙汰されました。"
+    }
+   ]
+  },
+  {
+   "label": "誕生日会見の質問",
+   "era": "2004年4月",
+   "headline": "記者がぶつけた\n厳しい質問",
+   "lines": [
+    {
+     "text": "そんな渦中で開かれた、たった一人の義理の妹、紀宮さまの誕生日会見。",
+     "say": "そんな渦中で開かれた、たった一人の義理の妹、ノリノミヤさまの誕生日会見。"
+    },
+    {
+     "text": "記者たちは、小姑にあたる内親王からも厳しい言葉が出るのではないかと、質問をぶつけます。",
+     "say": "記者たちは、コジュウトメにあたる内親王からも厳しい言葉が出るのではないかと、質問をぶつけます。"
+    }
+   ]
+  },
+  {
+   "label": "紀宮さまの答え",
+   "era": "静かな覚悟",
+   "headline": "計り知れない\nお立場とご苦労",
+   "lines": [
+    {
+     "text": "しかし紀宮さまは、静かな声でこう答えました。",
+     "say": "しかしノリノミヤさまは、静かな声でこう答えました。"
+    },
+    {
+     "text": "「東宮妃殿下のお立場やご苦労は、私などには計り知れない重さがあると思います」。",
+     "say": "「トウグウヒデンカのお立場やご苦労は、わたくしなどには計り知れない重さがあると思います」。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "真っすぐな擁護",
+   "era": "姉への思い",
+   "headline": "何もお気になさらず\nゆっくり休んで",
+   "lines": [
+    "さらに公務を休んでいることにも、「何もお気になさらず、ゆっくり休んでいただきたい」と、真っすぐにかばい続けたのです。",
+    {
+     "text": "実際、紀宮さまは報道陣の目を避けて東宮御所へ足を運び、幼い愛子さまの遊び相手になって雅子さまを支えていました。",
+     "say": "実際、ノリノミヤさまは報道陣の目を避けてトウグウゴショへ足を運び、幼いアイコさまの遊び相手になってマサコさまを支えていました。"
+    }
+   ]
+  },
+  {
+   "label": "変わらぬ絆",
+   "era": "結婚後も",
+   "headline": "結婚後も続く\n家族の夕食",
+   "lines": [
+    {
+     "text": "翌年に結婚して黒田清子さんとなった後も、両陛下は彼女のマンションを笑顔で訪ね、一緒に夕食を囲んでいます。",
+     "say": "翌年に結婚してクロダサヤコさんとなった後も、両陛下は彼女のマンションを笑顔で訪ね、一緒に夕食を囲んでいます。"
+    }
+   ]
+  },
+  {
+   "label": "伊勢の祈り",
+   "era": "令和の即位礼",
+   "headline": "白い装束で捧げた\n深い祈り",
+   "lines": [
+    {
+     "text": "令和の即位礼の日、伊勢神宮の祭主として白い装束で誰よりも深く祈りを捧げていたのは、あの日、姉を守り抜いた義理の妹でした。",
+     "say": "レイワの即位礼の日、伊勢神宮のサイシュとして白い装束で誰よりも深く祈りを捧げていたのは、あの日、姉を守り抜いた義理の妹でした。"
+    }
+   ]
+  }
+ ]
+}
