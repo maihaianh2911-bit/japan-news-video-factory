@@ -1,0 +1,110 @@
+{
+ "title": "大御所・志村けんが浜田雅功にだけ頭を叩かせた本当の理由",
+ "issue": 173,
+ "style": "full",
+ "source": "ORICON NEWS、マイナビニュース、デイリースポーツ（『ダウンタウンなう』『志村友達大集合SP』報道）ほか",
+ "date": "2026-12-05",
+ "stage": "find",
+ "kicker": "人物伝",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.3,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "wiki:志村けん",
+  "wiki:浜田雅功",
+  "wiki:松本人志",
+  "wiki:ザ・ドリフターズ",
+  "web:志村けん 笑顔 ポートレート 舞台 写真 => portrait of Japanese comedian Ken Shimura smiling warmly, no TV text",
+  "web:志村けん インタビュー 写真 スーツ => Japanese comedian Ken Shimura speaking in an interview, clean photograph",
+  "web:浜田雅功 笑顔 イベント 記者会見 写真 => Japanese comedian Masatoshi Hamada smiling at a press event, clean photograph",
+  "web:浜田雅功 スーツ 記者会見 写真 => Masatoshi Hamada in a suit at a press conference, clean photo without TV subtitles",
+  "web:ダウンタウン 浜田雅功 松本人志 会見 写真 => Japanese comedy duo Downtown Masatoshi Hamada and Hitoshi Matsumoto at a press event",
+  "web:松本人志 記者会見 インタビュー 写真 => Japanese comedian Hitoshi Matsumoto speaking at a press event, clean photo",
+  "web:志村けん 舞台 志村魂 公演 写真 => Ken Shimura performing on a theater stage, press photograph",
+  "web:テレビ局 楽屋 廊下 控え室 => a quiet backstage dressing room hallway in a Japanese theater or studio",
+  "web:志村けん 晩年 穏やか 笑顔 写真 => elderly Ken Shimura smiling gently, clean press portrait",
+  "web:東村山 志村けん 銅像 献花台 2020 => flowers or memorial statue for Ken Shimura in Higashimurayama",
+  "web:浜田雅功 真剣 表情 会見 写真 => Masatoshi Hamada with a serious earnest expression at an event, clean photo",
+  "music:Gymnopédie Satie piano"
+ ],
+ "scenes": [
+  {
+   "label": "頭を叩けるただ一人",
+   "era": "お笑い界の伝説",
+   "headline": "志村けんの頭を\n叩けたただ一人",
+   "lines": [
+    {
+     "text": "誰もが遠慮する大御所・志村けんの頭を、思いっきり叩けた後輩がただ一人だけいました。",
+     "say": "だれもがえんりょするおおごしょ・しむらけんのあたまを、おもいっきりたたけたこうはいがただひとりだけいました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "松本人志の問い",
+   "era": "番組での本音",
+   "headline": "正直どう思って\nいるのか",
+   "lines": [
+    "相手はダウンタウンの浜田雅功です。初共演のころから容赦なくツッコミを入れる姿に、周囲はいつも凍りついていました。",
+    "あるとき相方の松本人志が、「おれには怖くて一生できないけれど、正直どう思っているのか」と本人に尋ねます。"
+   ]
+  },
+  {
+   "label": "志村けんの答え",
+   "era": "志村の笑顔",
+   "headline": "俺を叩けるのは\n浜ちゃんだけ",
+   "lines": [
+    "すると志村は少しも怒るどころか、うれしそうに目を細めてこう答えました。",
+    {
+     "text": "「いま業界で、俺の頭を本気で叩けるのは浜ちゃんだけだよ。あれが本当にうれしいんだ」。",
+     "say": "「いまぎょうかいで、おれのあたまをほんきでたたけるのはハマちゃんだけだよ。あれがほんとうにうれしいんだ」。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "楽屋での礼儀",
+   "era": "舞台裏の顔",
+   "headline": "本番前に必ず訪れた\n先輩の楽屋",
+   "lines": [
+    "志村がそこまで浜田を信頼していたのには、カメラに映らない舞台裏の理由がありました。",
+    "どれほど大スターになっても、浜田は収録の前に必ず一人で志村の楽屋を訪ねていたのです。"
+   ]
+  },
+  {
+   "label": "たわいない世間話",
+   "era": "礼儀と覚悟",
+   "headline": "礼を尽くしてから\n全力でぶつかる",
+   "lines": [
+    "扉の前で深く頭を下げ、「お疲れ様です」と丁寧に挨拶をしてから、静かに世間話をして去っていく。",
+    {
+     "text": "志村はのちに、「あの細やかな気配りと礼儀があるから、本番で何をされても気持ちがいいんだ」と語っています。",
+     "say": "しむらはのちに、「あのこまやかなきくばりとれいぎがあるから、ほんばんでなにをされてもきもちがいいんだ」とかたっています。"
+    }
+   ]
+  },
+  {
+   "label": "別れと追悼",
+   "era": "2020年",
+   "headline": "絶対に忘れては\nいけない人",
+   "lines": [
+    {
+     "text": "2020年の春、志村が突然この世を去ったあと、追悼番組に立った浜田は、かつての映像を見つめて静かに言葉を残しました。",
+     "say": "にせんにじゅうねんのはる、しむらがとつぜんこのよをさったあと、ついとうばんぐみにたったハマダは、かつてのえいぞうをみつめてしずかにことばをのこしました。"
+    },
+    "「あの人は、絶対に忘れてはいけない人間やから」。",
+    "カメラが止まったあとも、いつも全力で頭を叩いていたその手で目元を押さえ、浜田は画面の中の師匠をいつまでも見つめていました。"
+   ]
+  }
+ ]
+}
