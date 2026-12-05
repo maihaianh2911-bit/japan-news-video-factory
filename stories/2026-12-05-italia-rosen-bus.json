@@ -1,0 +1,121 @@
+{
+ "title": "「これが本当の先進国なんだよ」日本の路線バスでイタリア人男性が見た光景",
+ "issue": 180,
+ "style": "omotenashi",
+ "source": "訪日外国人旅行者のSNS投稿記録・海外メディア反応まとめほか",
+ "date": "2026-12-05",
+ "stage": "find",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.26,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "text": true,
+  "enhance": true
+ },
+ "keywords": [
+  "本当の先進国",
+  "路線バス",
+  "イタリア人男性",
+  "車椅子",
+  "運転手",
+  "スロープ",
+  "およそ3分",
+  "誰一人",
+  "静かに待って",
+  "普通のバス",
+  "本当の豊かさ",
+  "思いやり"
+ ],
+ "searches": [
+  "file:stories/media/2026-12-05-italia-rosen-bus/01.jpg",
+  "file:stories/media/2026-12-05-italia-rosen-bus/02.jpg",
+  "file:stories/media/2026-12-05-italia-rosen-bus/03.jpg",
+  "file:stories/media/2026-12-05-italia-rosen-bus/04.jpg",
+  "file:stories/media/2026-12-05-italia-rosen-bus/05.jpg",
+  "file:stories/media/2026-12-05-italia-rosen-bus/06.jpg",
+  "file:stories/media/2026-12-05-italia-rosen-bus/07.jpg",
+  "file:stories/media/2026-12-05-italia-rosen-bus/08.jpg",
+  "file:stories/media/2026-12-05-italia-rosen-bus/09.jpg",
+  "file:stories/media/2026-12-05-italia-rosen-bus/10.jpg",
+  "file:stories/media/2026-12-05-italia-rosen-bus/11.jpg",
+  "file:stories/media/2026-12-05-italia-rosen-bus/12.jpg",
+  "file:stories/media/2026-12-05-italia-rosen-bus/13.jpg",
+  "file:stories/media/2026-12-05-italia-rosen-bus/14.jpg",
+  "file:stories/media/2026-12-05-italia-rosen-bus/15.jpg",
+  "file:stories/media/2026-12-05-italia-rosen-bus/16.jpg",
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "路線バスの光景",
+   "headline": "これが本当の先進国なんだよ",
+   "lines": [
+    {
+     "text": "「これが本当の先進国なんだよ」。日本の路線バスでイタリア人男性が目撃した光景に、世界が感動しました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "普通のバス停",
+   "headline": "駆け寄った運転手",
+   "lines": [
+    {
+     "text": "日本の街中にあるごく普通のバス停に、一台の路線バスが止まったときのことです。",
+     "say": "日本のまちなかにあるごく普通のバス停に、一台の路線バスが止まったときのことです。"
+    },
+    "車椅子の乗客が乗り込もうとすると、運転手は迷わず席を立ち、外へ駆け寄りました。"
+   ]
+  },
+  {
+   "label": "およそ3分の時間",
+   "headline": "丁寧な固定と3分間",
+   "lines": [
+    "運転手は慣れた手つきでスロープを歩道に渡し、付き添いの人と一緒にゆっくり車内へ案内します。",
+    "座席のベルトをしっかり固定し終えるまで、バスが止まったままおよそ3分の時間が流れました。"
+   ]
+  },
+  {
+   "label": "乗客たちの姿",
+   "headline": "誰一人ため息をつかない車内",
+   "lines": [
+    "しかし撮影していた男性が本当に息をのんだのは、運転手の丁寧さ以上に、周りの乗客たちの姿でした。",
+    {
+     "text": "バスが止まっている間、車内の誰一人として不満そうにため息をつく人がいません。",
+     "say": "バスが止まっている間、車内のダレヒトリとして不満そうにため息をつく人がいません。"
+    }
+   ]
+  },
+  {
+   "label": "当たり前の静けさ",
+   "headline": "静かに待つ普通のバス",
+   "lines": [
+    "イライラして腕時計やスマホを気にする素振りさえ見せず、全員が当たり前のように静かに待っていたのです。",
+    "特別な予約が必要な福祉車両ではなく、誰もが毎日乗る普通のバスでの出来事でした。"
+   ]
+  },
+  {
+   "label": "男性の言葉",
+   "headline": "何気ない数分間に現れる豊かさ",
+   "lines": [
+    "イタリアから訪れた男性は、胸を打たれた様子で動画にこう言葉を添えました。",
+    {
+     "text": "「社会の成熟や本当の豊かさは、こうした何気ない数分間にこそ現れる」。",
+     "say": "「社会の成熟や本当の豊かさは、こうした何気ないスウフンカンにこそ現れる」。"
+    },
+    "「自分の母国で、これほど自然で穏やかな光景を見たことがあっただろうか」。"
+   ]
+  },
+  {
+   "label": "静かな思いやり",
+   "headline": "海を越えた思いやり",
+   "lines": [
+    "名もなき運転手と乗客たちの静かな思いやりが、海を越えて多くの人の胸を打ちました。"
+   ]
+  }
+ ]
+}

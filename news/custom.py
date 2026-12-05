@@ -223,9 +223,9 @@ def validate(data, name=None):
             problems.append(f'"host": "poses" is one pose per scene, each one of {", ".join(HOST_POSES)}, got {poses!r}')
         if data.get("style") != "band":
             problems.append('"host" works with "style": "band" only')
-    if data.get("style") == "square":   # a real line of the story, up to 3 rows on top of the square
+    if data.get("style") in ("square", "mochi"):   # a real line of the story, up to 3 rows on top of the square
         if isinstance(data.get("masthead"), str) and len(data["masthead"]) > 45:
-            problems.append(f'"masthead": the title on top of the "square" frame, 45 characters at most, got '
+            problems.append(f'"masthead": the title on top of the "{data.get("style")}" frame, 45 characters at most, got '
                             f'{len(data["masthead"])}')
     elif isinstance(data.get("masthead"), str) and len(data["masthead"]) > 12:
         problems.append(f'"masthead": the big title at the top of the "band" frame, 12 characters at most (9 keep '

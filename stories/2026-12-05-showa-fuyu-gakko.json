@@ -1,0 +1,127 @@
+{
+ "title": "今なら一発アウトな、昭和の冬の学校4選",
+ "issue": 175,
+ "style": "dagashi",
+ "source": "文部科学省『公立学校施設の空調（冷房）設備設置状況調査』『公立学校施設のトイレの状況調査』、学校給食衛生管理基準ほか",
+ "date": "2026-12-05",
+ "stage": "find",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.26,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "text": true,
+  "enhance": true
+ },
+ "keywords": [
+  "ストーブ",
+  "隙間風",
+  "やかん",
+  "給食のパン",
+  "99%以上",
+  "エアコン",
+  "真っ白に曇り",
+  "和式トイレ",
+  "氷のように",
+  "7割以上",
+  "洋式",
+  "コッペパン",
+  "禁止"
+ ],
+ "searches": [
+  "file:stories/media/2026-12-05-showa-fuyu-gakko/01.jpg",
+  "file:stories/media/2026-12-05-showa-fuyu-gakko/02.jpg",
+  "file:stories/media/2026-12-05-showa-fuyu-gakko/03.jpg",
+  "file:stories/media/2026-12-05-showa-fuyu-gakko/04.jpg",
+  "file:stories/media/2026-12-05-showa-fuyu-gakko/05.jpg",
+  "file:stories/media/2026-12-05-showa-fuyu-gakko/06.jpg",
+  "file:stories/media/2026-12-05-showa-fuyu-gakko/07.jpg",
+  "file:stories/media/2026-12-05-showa-fuyu-gakko/08.jpg",
+  "file:stories/media/2026-12-05-showa-fuyu-gakko/09.jpg",
+  "file:stories/media/2026-12-05-showa-fuyu-gakko/10.jpg",
+  "file:stories/media/2026-12-05-showa-fuyu-gakko/11.jpg",
+  "file:stories/media/2026-12-05-showa-fuyu-gakko/12.jpg",
+  "file:stories/media/2026-12-05-showa-fuyu-gakko/13.jpg",
+  "file:stories/media/2026-12-05-showa-fuyu-gakko/14.jpg",
+  "file:stories/media/2026-12-05-showa-fuyu-gakko/15.jpg",
+  "file:stories/media/2026-12-05-showa-fuyu-gakko/16.jpg",
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "昭和の冬の学校4選",
+   "headline": "昭和の冬の学校4選",
+   "lines": [
+    {
+     "text": "今なら一発アウトな、昭和の冬の学校4選。",
+     "say": "今なら一発アウトな、昭和の冬の学校、ヨンセン。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "1つ目・教室のストーブ",
+   "headline": "教室の真ん中のストーブ",
+   "lines": [
+    {
+     "text": "1つ目は、教室の真ん中に置かれた一台だけのストーブです。",
+     "say": "ひとつめは、教室の真ん中に置かれた一台だけのストーブです。"
+    },
+    {
+     "text": "ストーブのすぐ横は顔が火照るほど熱いのに、隙間風の吹く窓際の席はコートを着たいほど震えていました。",
+     "say": "ストーブのすぐ横は顔が火照るほど熱いのに、隙間風の吹く窓際の席はコートをきたいほど震えていました。"
+    },
+    {
+     "text": "上に乗せた大きなやかんでお湯を沸かし、給食のパンを温める子もいましたが、いまは公立校の99%以上にエアコンがあります。",
+     "say": "上に乗せた大きなやかんでお湯を沸かし、給食のパンを温める子もいましたが、いまは公立校の99パーセント以上にエアコンがあります。"
+    }
+   ]
+  },
+  {
+   "label": "2つ目・真っ白に曇る窓",
+   "headline": "真っ白に曇った窓ガラス",
+   "lines": [
+    {
+     "text": "2つ目は、ストーブをつけたまま窓を閉め切ることです。",
+     "say": "ふたつめは、ストーブをつけたまま窓を閉め切ることです。"
+    },
+    "当時の教室は窓ガラスがいつも真っ白に曇り、休み時間になると指で絵や文字を書いて遊んでいました。",
+    "いまでは国の厳しい基準があり、冬でも空気を入れ替えるためこまめに窓を開ける決まりになっています。"
+   ]
+  },
+  {
+   "label": "3つ目・凍える和式トイレ",
+   "headline": "暗くて寒い和式トイレ",
+   "lines": [
+    {
+     "text": "3つ目は、凍えるほど暗くて寒い和式トイレです。",
+     "say": "みっつめは、凍えるほど暗くて寒い和式トイレです。"
+    },
+    "タイル張りのトイレは行くのが怖く、水道の水も氷のように冷たかったので、家まで我慢する子も珍しくありませんでした。",
+    "いまでは学校のトイレも、7割以上が温かい洋式に変わっています。"
+   ]
+  },
+  {
+   "label": "4つ目・休んだ友達へのパン",
+   "headline": "玄関へ届けたコッペパン",
+   "lines": [
+    {
+     "text": "4つ目は、風邪で休んだ友達の家へ給食のパンを届けることです。",
+     "say": "よっつめは、風邪で休んだ友達の家へ給食のパンを届けることです。"
+    },
+    "放課後になると、近所の子がプリントと一緒に、袋に入れたコッペパンやみかんを玄関まで届けていました。",
+    "いまでは食中毒を防ぐため、休んだ子の給食を持ち帰るのは禁止されています。"
+   ]
+  },
+  {
+   "label": "思い出の学校",
+   "headline": "いくつ当てはまりましたか",
+   "lines": [
+    "あなたが通っていた昭和の学校は、いくつ当てはまりましたか。"
+   ]
+  }
+ ]
+}

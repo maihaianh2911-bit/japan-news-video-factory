@@ -1,0 +1,129 @@
+{
+ "title": "「税金の無駄だ」と批判されながら15メートルの壁を造り抜いた村長",
+ "issue": 182,
+ "style": "mochi",
+ "masthead": "「高すぎる」と笑われた壁が\nあの日、村を救った",
+ "source": "岩手県普代村公式記録『普代水門・太田名部防潮堤と和村幸得村長』、国土交通省東北地方整備局震災伝承記録ほか",
+ "date": "2026-12-05",
+ "stage": "find",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "text": true,
+  "enhance": true
+ },
+ "keywords": [
+  "税金の無駄",
+  "15メートル",
+  "439人",
+  "15.5メートル",
+  "35億円",
+  "高すぎる",
+  "無駄遣い",
+  "必ず来る",
+  "命を守る仕事",
+  "20メートル",
+  "3000人",
+  "一人もいません"
+ ],
+ "searches": [
+  "file:stories/media/2026-12-05-fudai-15m-suimon/01.jpg",
+  "file:stories/media/2026-12-05-fudai-15m-suimon/02.jpg",
+  "file:stories/media/2026-12-05-fudai-15m-suimon/03.jpg",
+  "file:stories/media/2026-12-05-fudai-15m-suimon/04.jpg",
+  "file:stories/media/2026-12-05-fudai-15m-suimon/05.jpg",
+  "file:stories/media/2026-12-05-fudai-15m-suimon/06.jpg",
+  "file:stories/media/2026-12-05-fudai-15m-suimon/07.jpg",
+  "file:stories/media/2026-12-05-fudai-15m-suimon/08.jpg",
+  "file:stories/media/2026-12-05-fudai-15m-suimon/09.jpg",
+  "file:stories/media/2026-12-05-fudai-15m-suimon/10.jpg",
+  "wiki:普代水門",
+  "wiki:普代村",
+  "web:普代水門 津波 2011 食い止めた 写真 => Fudai floodgate stopping the 2011 tsunami wave in Iwate Japan",
+  "web:普代水門 津波 直後 村 無事 写真 => untouched Fudai village houses and school safe behind the giant Fudai floodgate",
+  "web:普代村 太田名部防潮堤 写真 => Otanabe seawall and Fudai floodgate in Fudai village Iwate",
+  "web:普代村 和村幸得 顕彰碑 花 写真 => stone memorial monument for Mayor Kotoku Wamura with fresh flowers in Fudai village",
+  "web:普代水門 岩手県 外観 写真 => massive 15.5m concrete Fudai floodgate standing across the valley in Iwate",
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "批判された15mの壁",
+   "headline": "批判されながら造った壁",
+   "lines": [
+    {
+     "text": "「税金の無駄だ」と激しく批判されながら、高さ15メートルの壁を造り抜いた村長がいました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "二度の大津波",
+   "headline": "439人を失った普代村",
+   "lines": [
+    {
+     "text": "岩手県の海辺にある小さな普代村は、明治と昭和の二度の大津波で、439人もの命を失った村です。",
+     "say": "岩手県の海辺にある小さなフダイムラは、明治と昭和の二度の大津波で、439人もの命を失った村です。"
+    },
+    {
+     "text": "若き日に泥の中の遺体を見つめた和村幸得は、村長になると巨大な防潮堤と水門の建設を訴えました。",
+     "say": "若き日に泥の中の遺体を見つめたワムラコウトクは、村長になると巨大なボウチョウテイと水門の建設を訴えました。"
+    }
+   ]
+  },
+  {
+   "label": "強い反対の声",
+   "headline": "高すぎると反対された計画",
+   "lines": [
+    {
+     "text": "しかし計画された高さは15.5メートル、費用は35億円を超えます。",
+     "say": "しかし計画された高さはジュウゴテンゴメートル、費用は35億円を超えます。"
+    },
+    "県の計画でも10メートルまでとされ、周囲からは「高すぎる」「お金の無駄遣いだ」と強い反対の声が上がりました。"
+   ]
+  },
+  {
+   "label": "一歩も譲らぬ信念",
+   "headline": "また必ず来る",
+   "lines": [
+    {
+     "text": "それでも10期40年も村長を務めた和村は、「明治に15メートルの波が来たなら、また必ず来る」と一歩も譲りません。",
+     "say": "それでもジュッキ40年も村長を務めたワムラは、「明治に15メートルの波が来たなら、また必ず来る」と一歩も譲りません。"
+    },
+    "「人が反対しても、命を守る仕事は最後までやり抜け」と言い残し、村長は2007年にこの世を去りました。"
+   ]
+  },
+  {
+   "label": "2011年3月11日",
+   "headline": "押し寄せた黒い大津波",
+   "lines": [
+    {
+     "text": "それから4年後の2011年3月11日、20メートルに迫る黒い大津波が三陸の海から押し寄せました。",
+     "say": "それから4年後の2011年3月11日、20メートルに迫る黒い大津波がサンリクの海から押し寄せました。"
+    }
+   ]
+  },
+  {
+   "label": "守られた3000人",
+   "headline": "犠牲者ゼロの奇跡",
+   "lines": [
+    "周りの町が次々と波に飲まれるなか、巨大な水門が濁流を食い止め、壁の内側にいた村民3000人のうち亡くなった人は一人もいませんでした。"
+   ]
+  },
+  {
+   "label": "墓前の花",
+   "headline": "いまも続く深い感謝",
+   "lines": [
+    {
+     "text": "小学校も家々もそのまま残った村で、救われた人々は亡き村長の墓前に花を供え、いまも深く頭を下げ続けています。",
+     "say": "小学校もイエイエもそのまま残った村で、救われた人々は亡き村長のボゼンに花を供え、いまも深く頭を下げ続けています。"
+    }
+   ]
+  }
+ ]
+}
