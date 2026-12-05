@@ -1,0 +1,124 @@
+{
+ "title": "神田沙也加さんを亡くした松田聖子が62歳で果たした静かな一歩",
+ "issue": 172,
+ "style": "album",
+ "source": "スポニチ、日刊スポーツ、ORICON NEWS、NHK紅白歌合戦公式記録ほか",
+ "date": "2026-12-05",
+ "stage": "find",
+ "kicker": "家族の物語",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "wiki:松田聖子",
+  "wiki:神田沙也加",
+  "wiki:神田正輝",
+  "wiki:中央大学",
+  "web:松田聖子 神田沙也加 親子 笑顔 写真 => Japanese singer Seiko Matsuda and her daughter Sayaka Kanda smiling together",
+  "web:神田沙也加 ミュージカル 舞台 写真 => Japanese actress Sayaka Kanda performing or smiling on stage, clear face",
+  "web:神田沙也加 ポートレート 写真 => portrait of Japanese actress and singer Sayaka Kanda smiling, clear face",
+  "web:松田聖子 神田正輝 会見 札幌 2021年12月 骨壺 => Seiko Matsuda and Masaki Kanda bowing deeply in black mourning clothes in the snow",
+  "web:松田聖子 黒いドレス ディナーショー コンサート 2022 => Japanese singer Seiko Matsuda in a black dress holding a microphone on stage",
+  "web:松田聖子 コンサート 涙 ステージ 写真 => Seiko Matsuda singing emotionally with a microphone on stage",
+  "web:中央大学 法学部 通信教育 キャンパス 校舎 => Chuo University building or campus in Tokyo",
+  "web:六法全書 法律 勉強 机 ノート 夜 => law books and notebooks open on a wooden desk under a warm lamp at night",
+  "web:松田聖子 中央大学 卒業 62歳 2024 => Japanese singer Seiko Matsuda smiling in recent years, clear portrait",
+  "web:松田聖子 紅白歌合戦 復帰 ステージ 歌う => Seiko Matsuda singing into a microphone on a bright concert stage",
+  "web:松田聖子 ライブ マイク 空を見上げる 歌う => Seiko Matsuda holding a microphone and singing warmly under stage lights",
+  "web:神田沙也加 ever since 歌う 写真 => young Sayaka Kanda singing with a microphone",
+  "music:file:stories/media/music/owner-flute-1-long.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "六十二歳の一歩",
+   "era": "2024年",
+   "headline": "六十二歳で明かした\n静かな一歩",
+   "lines": [
+    {
+     "text": "一人娘の神田沙也加さんを亡くした松田聖子が、六十二歳で明かした静かな一歩に、多くの人が涙しました。",
+     "say": "ひとりむすめのかんださやかさんをなくしたまつだせいこが、ろくじゅうにさいであかしたしずかないっぽに、おおくのひとがなみだしました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "札幌の冬",
+   "era": "2021年12月",
+   "headline": "雪の札幌での\n突然の別れ",
+   "lines": [
+    {
+     "text": "2021年12月、舞台で主演を務めていた三十五歳の沙也加さんが、公演当日の札幌で突然この世を去ります。",
+     "say": "にせんにじゅういちねんじゅうにがつ、ぶたいでしゅえんをつとめていたさんじゅうごさいのさやかさんが、こうえんとうじつのさっぽろでとつぜんこのよをさります。"
+    }
+   ]
+  },
+  {
+   "label": "斎場の前",
+   "era": "2021年12月",
+   "headline": "小さな骨壺を\n抱えた母と父",
+   "lines": [
+    {
+     "text": "雪の降る斎場の前で、父の神田正輝と並んで小さな骨壺を抱えた松田聖子は、深々と頭を下げたまま言葉を失っていました。",
+     "say": "ゆきのふるさいじょうのまえで、ちちのかんだまさきとならんでちいさなこつつぼをかかえたまつだせいこは、ふかぶかとあたまをさげたままことばをうしなっていました。"
+    },
+    "「しばらくの間、そっとしておいていただけたらありがたいです」。",
+    "その言葉を残して紅白歌合戦も辞退し、彼女は表舞台から姿を消します。"
+   ]
+  },
+  {
+   "label": "黒いドレスの復帰",
+   "era": "2022年",
+   "headline": "わたしの中で\n生き続けている",
+   "lines": [
+    "数か月後、黒いドレスでステージに戻った彼女は、涙をこらえながら客席へこう語りかけました。",
+    {
+     "text": "「沙也加の歌声は、いまもわたしの中でずっと生き続けています」。",
+     "say": "「さやかのうたごえは、いまもわたしのなかでずっといきつづけています」。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "夜の机",
+   "era": "4年間の学び",
+   "headline": "誰にも言わずに\n続けた勉強",
+   "lines": [
+    "そんな深い悲しみの中で、彼女が誰にも言わずに続けていたことがありました。",
+    "毎晩のように一人で机に向かい、通信教育で中央大学法学部の勉強をやり遂げていたのです。",
+    "法律の本を開き、レポートを書き続けた四年間でした。"
+   ]
+  },
+  {
+   "label": "六十二歳の卒業",
+   "era": "2024年 春",
+   "headline": "学ぶことがくれた\n前を向く力",
+   "lines": [
+    {
+     "text": "2024年の春、六十二歳で卒業を果たした彼女は、「学ぶことが前を向く力をくれた」と明かしました。",
+     "say": "にせんにじゅうよねんのはる、ろくじゅうにさいでそつぎょうをはたしたかのじょは、「まなぶことがまえをむくちからをくれた」とあかしました。"
+    }
+   ]
+  },
+  {
+   "label": "娘の歌",
+   "era": "現在",
+   "headline": "空を見上げて歌う\n娘のデビュー曲",
+   "lines": [
+    {
+     "text": "昨年末には紅白の舞台へ戻り、いまもコンサートではマイクを握りしめ、空を見上げて娘のデビュー曲『ever since』を歌い続けています。",
+     "say": "さくねんまつにはこうはくのぶたいへもどり、いまもコンサートではマイクをにぎりしめ、そらをみあげてむすめのデビューきょく『エヴァーシンス』をうたいつづけています。"
+    }
+   ]
+  }
+ ]
+}
