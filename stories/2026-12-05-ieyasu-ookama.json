@@ -5,7 +5,7 @@
  "kicker": "戦国の物語",
  "source": "新井白石『藩翰譜』、名将言行録ほか",
  "date": "2026-12-05",
- "stage": "find",
+ "stage": "render",
  "voice": 2.4,
  "pace": {
   "speed": 1.25,
@@ -58,7 +58,26 @@
      "text": "敵が残した処刑道具を喜んで持ち帰ろうとした徳川家康は、たった一人の家臣に一喝されました。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "1-1",
+     "focus": [
+      0.45,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "2-1",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "punch-in"
+    }
+   ],
+   "why": "Mở đầu: Ieyasu hớn hở bên hai cái vạc sắt, rồi cắt cứng sang gương mặt người gia thần quát lên."
   },
   {
    "label": "安倍川の大釜",
@@ -69,7 +88,27 @@
      "say": "武田けが滅びたあと、新たに手に入れた駿河の地を家康が巡回していたときのことです。"
     },
     "安倍川の河原に、見たこともないほど大きな鉄の釜が二つ置かれているのを見つけました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "3-1",
+     "focus": [
+      0.6,
+      0.25
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "4-1",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "slide",
+   "why": "Ieyasu cưỡi ngựa đi tuần vùng Suruga, rồi hai cái vạc sắt khổng lồ trên bãi sông Abe."
   },
   {
    "label": "処刑道具の正体",
@@ -80,7 +119,27 @@
      "text": "実はその大釜、武田の時代から罪人を釜ゆでにするために使われていた恐ろしい処刑道具でした。",
      "say": "実はそのオオガマ、武田の時代から罪人を釜ゆでにするために使われていた、恐ろしい処刑道具でした。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "5-1",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "6-1",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "move": "close-up"
+    }
+   ],
+   "cut": "fade",
+   "why": "Ieyasu vui vẻ ra lệnh mang về, rồi cận cảnh cái vạc tối tăm — sự thật đáng sợ."
   },
   {
    "label": "鬼作左・本多重次",
@@ -90,7 +149,27 @@
      "text": "まわりの家臣たちが家康の機嫌を損ねるのを恐れて黙り込むなか、鬼作左と呼ばれた本多重次だけが立ちはだかります。",
      "say": "まわりの家臣たちが家康の機嫌を損ねるのを恐れて黙り込むなか、オニサクザと呼ばれたホンダシゲツグだけが立ちはだかります。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "7-1",
+     "focus": [
+      0.51,
+      0.39
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "8-1",
+     "focus": [
+      0.5,
+      0.25
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "flash",
+   "why": "Các gia thần cúi đầu im lặng, rồi Honda Shigetsugu 'Oni Sakuza' đứng chắn."
   },
   {
    "label": "今すぐ叩き割れ",
@@ -104,7 +183,35 @@
      "text": "重たい槌が振り下ろされ、家康お気に入りの大釜はその場で木っ端みじんに砕け散ります。",
      "say": "重たいツチが振り下ろされ、家康お気に入りのオオガマは、その場で木っ端みじんに砕け散ります。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "9-1",
+     "focus": [
+      0.6,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "10-1",
+     "focus": [
+      0.86,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "11-1",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "hard",
+   "why": "Shigetsugu ra lệnh, búa giáng xuống, vạc vỡ tan tành."
   },
   {
    "label": "天下を治める者",
@@ -119,7 +226,43 @@
      "text": "「武田が滅びたのも、こうしたむごい仕置きで民の心が離れたからでございます」。",
      "say": "「武田が滅びたのも、こうしたむごい仕置きでタミの心が離れたからでございます」。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "12-1",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "13-1",
+     "focus": [
+      0.5,
+      0.25
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "2-1",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "14-1",
+     "focus": [
+      0.85,
+      0.4
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "slide",
+   "why": "Ieyasu đến trước Shigetsugu, người gia thần nói thẳng; cảnh dân chúng cho câu 'lòng dân rời bỏ'."
   },
   {
    "label": "頭を下げた家康",
@@ -129,7 +272,27 @@
      "text": "真っすぐな言葉にハッとした家康は、自分の浅はかさを深く恥じてその場で重次に頭を下げ、二度と残酷な刑具を近づけませんでした。",
      "say": "真っすぐな言葉にハッとした家康は、自分の浅はかさを深く恥じてその場でシゲツグに頭を下げ、二度と残酷な刑具を近づけませんでした。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "15-1",
+     "focus": [
+      0.5,
+      0.25
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "16-1",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "dip",
+   "why": "Ieyasu lặng người tự thẹn, rồi cúi đầu trước Shigetsugu — kết thúc."
   }
  ]
 }

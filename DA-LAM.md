@@ -137,6 +137,7 @@ Từ 4/12/2026: giới nghệ sĩ giải trí (ca sĩ, diễn viên, idol — kh
 | 02/12/2026 | 16人で稲葉山城を乗っ取った竹中半兵衛 | Takenaka Hanbei chiếm thành Inabayama chỉ với 16 người, rồi trả thành và vào núi ở ẩn | #138 | `2026-12-02-hanbei-inabayama` |
 | 02/12/2026 | 「敵に塩を送る」謙信と信玄 | Câu "gửi muối cho kẻ thù" sinh ra từ chuyện Kenshin bán muối cho nước của kẻ thù Shingen khi Kai bị cắt muối; Shingen dặn con dựa vào Kenshin, Kenshin khóc khi Shingen mất; Matsumoto nay vẫn có chợ あめ市 | #147 | `2026-12-02-kenshin-shio` |
 | 03/12/2026 | 明治5年、12月が2日で終わった年 | Video lịch sử thuần đầu tiên (Minh Trị): năm Minh Trị 5 — Thiên hoàng ăn thịt bò, 10 người áo trắng xông vào Hoàng cung, Ginza cháy thành phố gạch, ai cũng phải đi học, tàu hỏa 53 phút; rồi chính phủ đột ngột đổi lịch, tháng 12 chỉ có 2 ngày (bớt 2 tháng lương quan chức) | #158 | `2026-12-03-meiji5-koyomi` |
+| 05/12/2026 | 敵の処刑道具を持ち帰ろうとした徳川家康を一喝した家臣 | Ieyasu định mang hai cái vạc sắt dùng luộc tội nhân của nhà Takeda về thành, gia thần "Oni Sakuza" Honda Shigetsugu ra lệnh đập vỡ ngay tại bãi sông Abe và can gián thẳng mặt; Ieyasu cúi đầu nhận lỗi | #174 | `2026-12-05-ieyasu-ookama` |
 
 ## Luật ngầm (1 video)
 
