@@ -1,6 +1,6 @@
 # Cách edit từng cảnh
 
-- Cảnh 1 · 家康を一喝した家臣 · ảnh 1: push-in · ảnh 2: punch-in · vì: Mở đầu: Ieyasu hớn hở bên hai cái vạc sắt, rồi cắt cứng sang gương mặt người gia thần quát lên.
+- Cảnh 1 · 家康を一喝した家臣 · ảnh 1: push-in · ảnh 2: punch-in · vì: Mở đầu: Ieyasu hớn hở bên hai cái vạc sắt, rồi cắt cứng sang người gia thần chỉ tay quát lên (mặt ở trên cao, không bị chữ hook che).
 - Cảnh 2 · 河原の大きな鉄の釜 · ảnh 1: pull-back · ảnh 2: push-in · vào cảnh: slide · vì: Ieyasu cưỡi ngựa đi tuần vùng Suruga, rồi hai cái vạc sắt khổng lồ trên bãi sông Abe.
 - Cảnh 3 · 罪人を煮る処刑道具 · ảnh 1: push-in · ảnh 2: close-up · vào cảnh: fade · vì: Ieyasu vui vẻ ra lệnh mang về, rồi cận cảnh cái vạc tối tăm — sự thật đáng sợ.
 - Cảnh 4 · 立ちはだかった鬼作左 · ảnh 1: push-in · ảnh 2: pull-back · vào cảnh: flash · vì: Các gia thần cúi đầu im lặng, rồi Honda Shigetsugu 'Oni Sakuza' đứng chắn.
