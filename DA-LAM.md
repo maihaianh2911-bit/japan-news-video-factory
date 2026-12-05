@@ -107,6 +107,7 @@ Từ 4/12/2026: giới nghệ sĩ giải trí (ca sĩ, diễn viên, idol — kh
 | 01/12/2026 | 清原和博、逮捕から10年後の今 | Series mới: cuộc sống của Kiyohara 10 năm sau khi bị bắt — trầm cảm, con trai bỏ bóng chày rồi cầm lại gậy vì bố, home run trước mặt bố, Tokyo Dome gọi tên ông 2025 | #133 | `2026-12-01-kiyohara-10nen` |
 | 02/12/2026 | 西城秀樹が亡くなって8年、妻と3人の子どもの今 | Series kênh 3: gia đình Saijo Hideki 8 năm sau khi ông mất — đột quỵ 2003, chống gậy hát YOUNG MAN, con trai 14 tuổi khiêng quan tài, 2025 mặc đồ của cha hát Blue Sky Blue | #141 | `2026-12-02-saijo-hideki-8nen` |
 | 02/12/2026 | 中山美穂が亡くなって2年、妹と一人息子の今 | Series kênh 3: em gái Shinobu và con trai của Nakayama Miho 2 năm sau khi chị mất — con ở lại Paris năm 2014, Shinobu đưa chị về nhà và gọi cháu về sau 10 năm, cháu gọi dì "Bu-chan?" và nắm tay mẹ, dì gói onigiri cho cháu mang về, Obon 2026 nướng bánh táo của chị, cháu nhắn "ありがとう！" | #145 | `2026-12-02-nakayama-miho-2nen` |
+| 05/12/2026 | 神田沙也加さんを亡くした松田聖子が62歳で果たした静かな一歩 | Matsuda Seiko mất con gái duy nhất Kanda Sayaka ở Sapporo (12/2021), rút Kōhaku rồi âm thầm học luật hàm thụ Đại học Chuo mỗi đêm suốt 4 năm, tốt nghiệp cử nhân luật ở tuổi 62 (2024) và hát tiếp ever since | #172 | `2026-12-05-seiko-sayaka` |
 
 ## Lịch sử — kênh 5, Đấu trí thời Sengoku (24 video)
 
@@ -159,6 +160,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 01/12/2026 | 顔を食べさせるヒーローを描き続けた、やなせたかし | Yanase Takashi: từ cái đói thời chiến và người em tử trận đến Anpanman cho người đói ăn chính khuôn mặt mình | #131 | `2026-12-01-yanase-anpanman` |
 | 02/12/2026 | あなたに褒められたくて 高倉健と母 | Takakura Ken cả đời đóng phim chỉ để được mẹ khen, mẹ chưa từng khen; không kịp đưa tang, cắn xương mẹ; cuối sách gọi mẹ | #140 | `2026-12-02-takakura-haha` |
 | 02/12/2026 | 「売名ですか？」と聞かれた杉良太郎の答え | Sugi Ryotaro bị phóng viên hỏi có phải làm từ thiện để nổi tiếng không: "Tất nhiên là để nổi tiếng"; chuyện năm 15 tuổi các cụ chắp tay; 79 tuổi vẫn nấu cà ri ở Noto | #150 | `2026-12-02-sugi-baimei` |
+| 05/12/2026 | 大御所・志村けんが浜田雅功にだけ頭を叩かせた本当の理由 | Huyền thoại hài Shimura Ken chỉ cho phép một mình đàn em Hamada Masatoshi (Downtown) đánh đầu mình: vì trước mọi buổi quay Hamada luôn một mình tới phòng nghỉ cúi đầu chào lễ phép | #173 | `2026-12-05-shimura-hamada` |
 
 ## Doanh nhân, chính trị gia (ĐÃ DỪNG 3/12/2026 — trước là kênh 7, không ghi video mới vào đây) (7 video)
 

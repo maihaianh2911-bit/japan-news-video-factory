@@ -41,6 +41,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [danjuro-mao](danjuro-mao/README.md) | 3 |
 | [digital](digital/README.md) | 2 |
 | [diogenes](diogenes/README.md) | 7 |
+| [downtown](downtown/README.md) | 1 |
 | [edo-dougu](edo-dougu/README.md) | 1 |
 | [edo-furiuri](edo-furiuri/README.md) | 4 |
 | [edo-ishi](edo-ishi/README.md) | 1 |
@@ -60,6 +61,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [gifu-castle](gifu-castle/README.md) | 4 |
 | [gyoja](gyoja/README.md) | 2 |
 | [gyukaku](gyukaku/README.md) | 6 |
+| [hamada-masatoshi](hamada-masatoshi/README.md) | 4 |
 | [hamaie-ryuichi](hamaie-ryuichi/README.md) | 2 |
 | [hanae-mori](hanae-mori/README.md) | 1 |
 | [hasshaku](hasshaku/README.md) | 2 |
@@ -93,6 +95,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [kako](kako/README.md) | 2 |
 | [kako-mako](kako-mako/README.md) | 4 |
 | [kamaitachi-hamaie](kamaitachi-hamaie/README.md) | 4 |
+| [kanda-sayaka](kanda-sayaka/README.md) | 3 |
 | [kanda-uno](kanda-uno/README.md) | 1 |
 | [kanegasaki-1570](kanegasaki-1570/README.md) | 1 |
 | [kanie-keizo](kanie-keizo/README.md) | 1 |
@@ -127,8 +130,10 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [masakadozuka](masakadozuka/README.md) | 5 |
 | [masako](masako/README.md) | 26 |
 | [masako-aiko](masako-aiko/README.md) | 14 |
+| [matsuda-seiko](matsuda-seiko/README.md) | 7 |
 | [matsudaira-nobuyasu](matsudaira-nobuyasu/README.md) | 1 |
 | [matsumoto-ameichi](matsumoto-ameichi/README.md) | 3 |
+| [matsumoto-hitoshi](matsumoto-hitoshi/README.md) | 1 |
 | [matsushita-konosuke](matsushita-konosuke/README.md) | 9 |
 | [meiji-bunmei-kaika](meiji-bunmei-kaika/README.md) | 5 |
 | [meiji-gun](meiji-gun/README.md) | 1 |
@@ -194,6 +199,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [sengoku-tami](sengoku-tami/README.md) | 1 |
 | [seria](seria/README.md) | 8 |
 | [shiga-2018](shiga-2018/README.md) | 5 |
+| [shimura-ken](shimura-ken/README.md) | 6 |
 | [shinkansen](shinkansen/README.md) | 9 |
 | [shio](shio/README.md) | 4 |
 | [showa-ice](showa-ice/README.md) | 14 |

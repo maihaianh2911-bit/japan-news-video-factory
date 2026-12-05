@@ -4,7 +4,7 @@
  "style": "album",
  "source": "スポニチ、日刊スポーツ、ORICON NEWS、NHK紅白歌合戦公式記録ほか",
  "date": "2026-12-05",
- "stage": "find",
+ "stage": "render",
  "kicker": "家族の物語",
  "voice": 2.4,
  "pace": {
@@ -49,7 +49,20 @@
      "say": "ひとりむすめのかんださやかさんをなくしたまつだせいこが、ろくじゅうにさいであかしたしずかないっぽに、おおくのひとがなみだしました。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "5-1",
+     "focus": [0.5, 0.24],
+     "move": "push-in"
+    },
+    {
+     "pick": "13-12",
+     "focus": [0.5, 0.28],
+     "move": "pull-back"
+    }
+   ],
+   "why": "Mở đầu: hai mẹ con Matsuda Seiko và Kanda Sayaka nắm tay rạng rỡ, tiếp nối bằng chân dung điềm tĩnh của Seiko ở tuổi 62."
   },
   {
    "label": "札幌の冬",
@@ -60,7 +73,21 @@
      "text": "2021年12月、舞台で主演を務めていた三十五歳の沙也加さんが、公演当日の札幌で突然この世を去ります。",
      "say": "にせんにじゅういちねんじゅうにがつ、ぶたいでしゅえんをつとめていたさんじゅうごさいのさやかさんが、こうえんとうじつのさっぽろでとつぜんこのよをさります。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "6-6",
+     "focus": [0.38, 0.25],
+     "move": "push-in"
+    },
+    {
+     "pick": "7-15",
+     "focus": [0.5, 0.22],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "fade",
+   "why": "Kanda Sayaka rạng rỡ hát trên sân khấu nhạc kịch và nụ cười tươi tắn của cô ở tuổi 35."
   },
   {
    "label": "斎場の前",
@@ -73,7 +100,26 @@
     },
     "「しばらくの間、そっとしておいていただけたらありがたいです」。",
     "その言葉を残して紅白歌合戦も辞退し、彼女は表舞台から姿を消します。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "8-3",
+     "focus": [0.5, 0.28],
+     "move": "push-in"
+    },
+    {
+     "pick": "8-10",
+     "focus": [1.0, 0.0],
+     "move": "pull-back"
+    },
+    {
+     "pick": "8-12",
+     "focus": [0.46, 0.28],
+     "move": "push-in"
+    }
+   ],
+   "cut": "dip",
+   "why": "Matsuda Seiko và Kanda Masaki ôm bài vị cùng hũ cốt con gái, cúi đầu sâu trước báo giới ở Sapporo rồi lặng lẽ lui về ở ẩn."
   },
   {
    "label": "黒いドレスの復帰",
@@ -86,7 +132,26 @@
      "say": "「さやかのうたごえは、いまもわたしのなかでずっといきつづけています」。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "9-11",
+     "focus": [0.5, 0.35],
+     "move": "push-in"
+    },
+    {
+     "pick": "14-2",
+     "focus": [0.44, 0.0],
+     "move": "pull-back"
+    },
+    {
+     "pick": "5-7",
+     "focus": [0.5, 0.28],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Seiko nén nước mắt trong trang phục đen ngày trở lại sân khấu và ánh mắt ấm áp của hai mẹ con khi giọng hát Sayaka luôn sống mãi trong bà."
   },
   {
    "label": "夜の机",
@@ -94,9 +159,28 @@
    "headline": "誰にも言わずに\n続けた勉強",
    "lines": [
     "そんな深い悲しみの中で、彼女が誰にも言わずに続けていたことがありました。",
-    "毎晩のように一人で机に向かい、通信教育で中央大学法学部の勉強をやり遂げていたのです。",
+    "毎晩一人で机に向かい、通信教育で中央大学法学部の勉強をやり遂げていたのです。",
     "法律の本を開き、レポートを書き続けた四年間でした。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "12-3",
+     "focus": [0.55, 0.45],
+     "move": "pan-left"
+    },
+    {
+     "pick": "11-4",
+     "focus": [0.5, 0.45],
+     "move": "rise"
+    },
+    {
+     "pick": "12-6",
+     "focus": [0.5, 0.48],
+     "move": "push-in"
+    }
+   ],
+   "cut": "slide",
+   "why": "Bàn học tĩnh lặng ban đêm, tòa nhà Khoa Luật Đại học Chuo và cuốn sách luật mở ra suốt bốn năm bà âm thầm học tập."
   },
   {
    "label": "六十二歳の卒業",
@@ -107,7 +191,21 @@
      "text": "2024年の春、六十二歳で卒業を果たした彼女は、「学ぶことが前を向く力をくれた」と明かしました。",
      "say": "にせんにじゅうよねんのはる、ろくじゅうにさいでそつぎょうをはたしたかのじょは、「まなぶことがまえをむくちからをくれた」とあかしました。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "11-6",
+     "focus": [0.5, 0.45],
+     "move": "pull-back"
+    },
+    {
+     "pick": "9-18",
+     "focus": [0.65, 0.12],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Cổng trường Đại học Chuo nở hoa anh đào mùa xuân và nụ cười hướng về phía trước của Matsuda Seiko khi tốt nghiệp ở tuổi 62."
   },
   {
    "label": "娘の歌",
@@ -118,7 +216,30 @@
      "text": "昨年末には紅白の舞台へ戻り、いまもコンサートではマイクを握りしめ、空を見上げて娘のデビュー曲『ever since』を歌い続けています。",
      "say": "さくねんまつにはこうはくのぶたいへもどり、いまもコンサートではマイクをにぎりしめ、そらをみあげてむすめのデビューきょく『エヴァーシンス』をうたいつづけています。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "14-6",
+     "focus": [0.46, 0.18],
+     "move": "pull-back"
+    },
+    {
+     "pick": "10-1",
+     "focus": [0.5, 0.28],
+     "move": "push-in"
+    },
+    {
+     "pick": "16-9",
+     "focus": [0.5, 0.3],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "dip",
+   "why": "Seiko trở lại sân khấu Kōhaku, nắm chặt micro hát ca khúc đầu tay ever since và hình ảnh con gái Sayaka ngước nhìn ánh sáng."
   }
- ]
+ ],
+ "music": {
+  "pick": "17-1",
+  "volume": 0.7
+ }
 }

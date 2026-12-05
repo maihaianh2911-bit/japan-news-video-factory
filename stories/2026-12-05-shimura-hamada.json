@@ -4,7 +4,7 @@
  "style": "full",
  "source": "ORICON NEWS、マイナビニュース、デイリースポーツ（『ダウンタウンなう』『志村友達大集合SP』報道）ほか",
  "date": "2026-12-05",
- "stage": "find",
+ "stage": "render",
  "kicker": "人物伝",
  "voice": 2.4,
  "pace": {
@@ -48,7 +48,20 @@
      "say": "だれもがえんりょするおおごしょ・しむらけんのあたまを、おもいっきりたたけたこうはいがただひとりだけいました。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "5-5",
+     "focus": [0.48, 0.28],
+     "move": "push-in"
+    },
+    {
+     "pick": "2-4",
+     "focus": [0.55, 0.26],
+     "move": "pull-back"
+    }
+   ],
+   "why": "Mở đầu: chân dung rạng rỡ của huyền thoại hài Shimura Ken ở nửa trên khung hình và đàn em duy nhất dám đánh đầu ông — Hamada Masatoshi."
   },
   {
    "label": "松本人志の問い",
@@ -57,7 +70,26 @@
    "lines": [
     "相手はダウンタウンの浜田雅功です。初共演のころから容赦なくツッコミを入れる姿に、周囲はいつも凍りついていました。",
     "あるとき相方の松本人志が、「おれには怖くて一生できないけれど、正直どう思っているのか」と本人に尋ねます。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "2-5",
+     "focus": [0.52, 0.28],
+     "move": "push-in"
+    },
+    {
+     "pick": "9-18",
+     "focus": [0.5, 0.22],
+     "move": "pull-back"
+    },
+    {
+     "pick": "10-8",
+     "focus": [0.5, 0.26],
+     "move": "push-in"
+    }
+   ],
+   "cut": "slide",
+   "why": "Hamada Masatoshi đầy năng lượng, ảnh dọc bộ đôi Downtown khoác vai nhau và người bạn diễn Matsumoto Hitoshi thẳng thắn đặt câu hỏi."
   },
   {
    "label": "志村けんの答え",
@@ -70,7 +102,26 @@
      "say": "「いまぎょうかいで、おれのあたまをほんきでたたけるのはハマちゃんだけだよ。あれがほんとうにうれしいんだ」。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "5-4",
+     "focus": [0.5, 0.35],
+     "move": "push-in"
+    },
+    {
+     "pick": "11-5",
+     "focus": [0.5, 0.35],
+     "move": "pull-back"
+    },
+    {
+     "pick": "8-5",
+     "focus": [0.5, 0.26],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Shimura Ken nheo mắt cười hiền hậu khi nhắc tới đàn em và nụ cười ấm áp của Hamada Masatoshi."
   },
   {
    "label": "楽屋での礼儀",
@@ -79,7 +130,26 @@
    "lines": [
     "志村がそこまで浜田を信頼していたのには、カメラに映らない舞台裏の理由がありました。",
     "どれほど大スターになっても、浜田は収録の前に必ず一人で志村の楽屋を訪ねていたのです。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "12-5",
+     "focus": [0.5, 0.45],
+     "move": "rise"
+    },
+    {
+     "pick": "8-1",
+     "focus": [0.5, 0.22],
+     "move": "push-in"
+    },
+    {
+     "pick": "12-2",
+     "focus": [0.5, 0.45],
+     "move": "pan-right"
+    }
+   ],
+   "cut": "slide",
+   "why": "Hành lang hậu trường đài truyền hình, dáng đứng nghiêm trang lễ phép của Hamada và căn phòng nghỉ tatami của bậc tiền bối."
   },
   {
    "label": "たわいない世間話",
@@ -91,7 +161,26 @@
      "text": "志村はのちに、「あの細やかな気配りと礼儀があるから、本番で何をされても気持ちがいいんだ」と語っています。",
      "say": "しむらはのちに、「あのこまやかなきくばりとれいぎがあるから、ほんばんでなにをされてもきもちがいいんだ」とかたっています。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "12-10",
+     "focus": [0.5, 0.45],
+     "move": "push-in"
+    },
+    {
+     "pick": "15-6",
+     "focus": [0.55, 0.28],
+     "move": "pull-back"
+    },
+    {
+     "pick": "11-16",
+     "focus": [0.52, 0.24],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Dãy cửa phòng chờ tĩnh lặng, Hamada trò chuyện điềm đạm và nụ cười bao dung của Shimura Ken trong trang phục yukata."
   },
   {
    "label": "別れと追悼",
@@ -104,7 +193,35 @@
     },
     "「あの人は、絶対に忘れてはいけない人間やから」。",
     "カメラが止まったあとも、いつも全力で頭を叩いていたその手で目元を押さえ、浜田は画面の中の師匠をいつまでも見つめていました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "14-6",
+     "focus": [0.5, 0.45],
+     "move": "rise"
+    },
+    {
+     "pick": "8-4",
+     "focus": [0.52, 0.6],
+     "move": "push-in"
+    },
+    {
+     "pick": "13-6",
+     "focus": [0.48, 0.32],
+     "move": "pull-back"
+    },
+    {
+     "pick": "14-14",
+     "focus": [0.5, 0.35],
+     "move": "push-in"
+    }
+   ],
+   "cut": "dip",
+   "why": "Đài tưởng niệm đầy hoa mùa xuân 2020, gương mặt trầm mặc của Hamada trong bộ vest đen, nụ cười hiền của người thầy và bức tượng đồng Shimura Ken."
   }
- ]
+ ],
+ "music": {
+  "pick": "16-1",
+  "volume": 0.7
+ }
 }
