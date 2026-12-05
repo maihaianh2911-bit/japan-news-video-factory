@@ -292,6 +292,7 @@ Luật: `CLAUDE.md`, block "Người nổi tiếng D … — CHANNEL 11" (1 kho�
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 05/12/2026 | 「これが本当の先進国なんだよ」日本の路線バスでイタリア人男性が見た光景 | Du khách Ý lặng người trên chuyến xe buýt thường ở Nhật: tài xế bước xuống đặt dốc, dìu và cố định xe lăn cho hành khách, xe đứng yên khoảng 3 phút mà không một hành khách nào thở dài hay sốt ruột; anh viết "sự trưởng thành và giàu có thật sự của xã hội hiện ra trong vài phút bình thường như thế" | #180 | `2026-12-05-italia-rosen-bus` |
 
 ## Kênh 13 — Gia đình Thiên hoàng Reiwa (từ 4/12/2026: gia đình Thiên hoàng Reiwa — 神対応 và tình cảm ấm áp) (0 video)
 

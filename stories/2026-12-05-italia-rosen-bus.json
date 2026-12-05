@@ -4,7 +4,7 @@
  "style": "omotenashi",
  "source": "訪日外国人旅行者のSNS投稿記録・海外メディア反応まとめほか",
  "date": "2026-12-05",
- "stage": "find",
+ "stage": "render",
  "voice": 2.4,
  "pace": {
   "speed": 1.26,
@@ -58,7 +58,26 @@
      "text": "「これが本当の先進国なんだよ」。日本の路線バスでイタリア人男性が目撃した光景に、世界が感動しました。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "16-1",
+     "focus": [
+      0.5,
+      0.2
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "8-1",
+     "focus": [
+      0.4,
+      0.62
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "why": "Mở đầu: chiếc xe buýt thành phố Nhật trong nắng vàng (để chữ hook không đè lên mặt ai), rồi gương mặt người đàn ông Ý lặng người nhìn cảnh tượng trong xe."
   },
   {
    "label": "普通のバス停",
@@ -69,7 +88,27 @@
      "say": "日本のまちなかにあるごく普通のバス停に、一台の路線バスが止まったときのことです。"
     },
     "車椅子の乗客が乗り込もうとすると、運転手は迷わず席を立ち、外へ駆け寄りました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "2-1",
+     "focus": [
+      0.6,
+      0.55
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "3-1",
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "slide",
+   "why": "Một bến xe buýt bình thường giữa phố, rồi người tài xế bước xuống chạy tới chỗ hành khách ngồi xe lăn."
   },
   {
    "label": "およそ3分の時間",
@@ -77,7 +116,35 @@
    "lines": [
     "運転手は慣れた手つきでスロープを歩道に渡し、付き添いの人と一緒にゆっくり車内へ案内します。",
     "座席のベルトをしっかり固定し終えるまで、バスが止まったままおよそ3分の時間が流れました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "4-1",
+     "focus": [
+      0.6,
+      0.6
+     ],
+     "move": "close-up"
+    },
+    {
+     "pick": "5-1",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "6-1",
+     "focus": [
+      0.58,
+      0.45
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "fade",
+   "why": "Cận cảnh tấm dốc được đặt xuống vỉa hè, tài xế cùng người đi kèm dìu vào xe, rồi cúi xuống thắt dây cố định."
   },
   {
    "label": "乗客たちの姿",
@@ -88,7 +155,35 @@
      "text": "バスが止まっている間、車内の誰一人として不満そうにため息をつく人がいません。",
      "say": "バスが止まっている間、車内のダレヒトリとして不満そうにため息をつく人がいません。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "8-1",
+     "focus": [
+      0.4,
+      0.62
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "11-1",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "9-1",
+     "focus": [
+      0.52,
+      0.47
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "zoom",
+   "why": "Bước ngoặt: người đàn ông sững sờ không phải vì tài xế mà vì hành khách — cả khoang xe ngồi yên, không ai thở dài."
   },
   {
    "label": "当たり前の静けさ",
@@ -96,7 +191,35 @@
    "lines": [
     "イライラして腕時計やスマホを気にする素振りさえ見せず、全員が当たり前のように静かに待っていたのです。",
     "特別な予約が必要な福祉車両ではなく、誰もが毎日乗る普通のバスでの出来事でした。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "10-1",
+     "focus": [
+      0.52,
+      0.42
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "7-1",
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "12-1",
+     "focus": [
+      0.62,
+      0.6
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Hành khách đứng bình thản không nhìn đồng hồ, tài xế làm nốt phần cố định, rồi chiếc xe buýt bình thường trên con phố mỗi ngày."
   },
   {
    "label": "男性の言葉",
@@ -108,14 +231,62 @@
      "say": "「社会の成熟や本当の豊かさは、こうした何気ないスウフンカンにこそ現れる」。"
     },
     "「自分の母国で、これほど自然で穏やかな光景を見たことがあっただろうか」。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "13-1",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "14-1",
+     "focus": [
+      0.6,
+      0.43
+     ],
+     "move": "close-up"
+    },
+    {
+     "pick": "15-1",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "slide",
+   "why": "Người đàn ông Ý mỉm cười xúc động khi viết lời bình, cụ ông ngồi xe lăn nhẹ nhõm, rồi anh đứng lặng trên phố lá vàng."
   },
   {
    "label": "静かな思いやり",
    "headline": "海を越えた思いやり",
    "lines": [
     "名もなき運転手と乗客たちの静かな思いやりが、海を越えて多くの人の胸を打ちました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "11-1",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "16-1",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "dip",
+   "why": "Kết: người tài xế không tên và các hành khách trong khoang xe, rồi chiếc xe buýt lăn bánh trong nắng chiều."
   }
  ]
 }
