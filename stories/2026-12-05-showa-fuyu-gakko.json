@@ -4,7 +4,7 @@
  "style": "dagashi",
  "source": "文部科学省『公立学校施設の空調（冷房）設備設置状況調査』『公立学校施設のトイレの状況調査』、学校給食衛生管理基準ほか",
  "date": "2026-12-05",
- "stage": "find",
+ "stage": "render",
  "voice": 2.4,
  "pace": {
   "speed": 1.26,
@@ -60,6 +60,17 @@
      "say": "今なら一発アウトな、昭和の冬の学校、ヨンセン。",
      "quote": true
     }
+   ],
+   "why": "Mở ở lớp học với bếp ở giữa các dãy bàn.",
+   "photo": [
+    {
+     "pick": "2-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.36
+     ]
+    }
    ]
   },
   {
@@ -78,6 +89,37 @@
      "text": "上に乗せた大きなやかんでお湯を沸かし、給食のパンを温める子もいましたが、いまは公立校の99%以上にエアコンがあります。",
      "say": "上に乗せた大きなやかんでお湯を沸かし、給食のパンを温める子もいましたが、いまは公立校の99パーセント以上にエアコンがあります。"
     }
+   ],
+   "why": "Từ ấm nước đến chỗ ngồi sát bếp, rồi tới ổ bánh mì được hơ nóng.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "1-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    },
+    {
+     "pick": "3-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    },
+    {
+     "pick": "5-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    }
    ]
   },
   {
@@ -90,6 +132,37 @@
     },
     "当時の教室は窓ガラスがいつも真っ白に曇り、休み時間になると指で絵や文字を書いて遊んでいました。",
     "いまでは国の厳しい基準があり、冬でも空気を入れ替えるためこまめに窓を開ける決まりになっています。"
+   ],
+   "why": "Lớp học, cửa kính mờ và nét vẽ bằng ngón tay.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "7-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    },
+    {
+     "pick": "8-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    },
+    {
+     "pick": "9-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    }
    ]
   },
   {
@@ -102,6 +175,28 @@
     },
     "タイル張りのトイレは行くのが怖く、水道の水も氷のように冷たかったので、家まで我慢する子も珍しくありませんでした。",
     "いまでは学校のトイレも、7割以上が温かい洋式に変わっています。"
+   ],
+   "why": "Dãy vệ sinh lát gạch tối, rồi đến vòi nước lạnh.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "10-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    },
+    {
+     "pick": "11-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    }
    ]
   },
   {
@@ -114,6 +209,37 @@
     },
     "放課後になると、近所の子がプリントと一緒に、袋に入れたコッペパンやみかんを玄関まで届けていました。",
     "いまでは食中毒を防ぐため、休んだ子の給食を持ち帰るのは禁止されています。"
+   ],
+   "why": "Theo chân học trò cầm túi bánh đến tận cửa nhà bạn.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "12-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    },
+    {
+     "pick": "14-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    },
+    {
+     "pick": "15-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    }
    ]
   },
   {
@@ -121,7 +247,24 @@
    "headline": "いくつ当てはまりましたか",
    "lines": [
     "あなたが通っていた昭和の学校は、いくつ当てはまりましたか。"
+   ],
+   "why": "Sân trường mùa đông khép lại câu hỏi gợi nhớ.",
+   "cut": "dip",
+   "photo": [
+    {
+     "pick": "16-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "depth": false
+    }
    ]
   }
- ]
+ ],
+ "music": {
+  "pick": "17-1",
+  "volume": 0.7
+ }
 }

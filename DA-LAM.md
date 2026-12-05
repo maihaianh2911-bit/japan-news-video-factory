@@ -265,12 +265,13 @@ Kênh 7 từ 3/12/2026 (`CLAUDE.md` block 7H): hoàng gia Nhật, kể lại t�
 | --- | --- | --- | --- | --- |
 | 03/12/2026 | 短すぎるベールの雅子さまを救った喜久子さま | Vụ khăn voan ngắn của bà Masako ở tang lễ Hoàng thái hậu Kōjun năm 2000; bà Kikuko (88 tuổi) thay khăn cho bà, rồi viết bênh bà khi Aiko ra đời (từ video 24 phút chủ kênh gửi) | #160 | `2026-12-03-veil-kikuko` |
 
-## Kênh 6 — Ký ức Shōwa (từ 4/12/2026: ký ức đời thường thời Shōwa — 今ならありえない昭和の〇〇4選) (0 video)
+## Kênh 6 — Ký ức Shōwa (từ 4/12/2026: ký ức đời thường thời Shōwa — 今ならありえない昭和の〇〇4選) (1 video)
 
 Luật: `CLAUDE.md`, block "Lịch sử B … — CHANNEL 6" (ký ức trường lớp, tiệm kẹo, gia đình, tàu xe thời Shōwa `1955–1989` đối chiếu thời nay, dựng bộ tranh AI hoạt hình hoài niệm khung `dagashi`). Bảng "Đời sống thời Edo" phía trên là dạng cũ (đã dừng).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 05/12/2026 | 今なら一発アウトな、昭和の冬の学校4選 | Bốn ký ức mùa đông ở trường học thời Shōwa | #175 | `2026-12-05-showa-fuyu-gakko` |
 
 ## Kênh 8 — Bí ẩn khoa học và khảo cổ (từ 4/12/2026: hồ sơ khoa học · kỹ thuật · khảo cổ & bí ẩn chưa giải mã — 深淵のアーカイブ) (0 video)
 
