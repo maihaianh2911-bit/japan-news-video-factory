@@ -5,7 +5,7 @@
  "kicker": "皇室秘話",
  "source": "宮内庁公式記録（紀宮清子内親王殿下お誕生日に際してのご会見 2004年4月）、朝日新聞、毎日新聞ほか",
  "date": "2026-12-05",
- "stage": "find",
+ "stage": "render",
  "voice": 2.4,
  "pace": {
   "speed": 1.25,
@@ -51,6 +51,27 @@
      "say": "療養中のマサコさまに批判が集まっていた2004年、義理の妹・ノリノミヤさまが会見で返した答えが空気を一変させました。",
      "quote": true
     }
+   ],
+   "why": "Dùng chân dung Sayako và Masako để giới thiệu hai người.",
+   "photo": [
+    {
+     "pick": "1-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "3-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    }
    ]
   },
   {
@@ -66,6 +87,28 @@
      "text": "さらに秋篠宮さままでが会見で東宮家のあり方に苦言を呈し、皇室の中の溝までが公の場で取り沙汰されました。",
      "say": "さらにアキシノノミヤさままでが会見でトウグウケのあり方に苦言を呈し、皇室の中の溝までが公の場で取り沙汰されました。"
     }
+   ],
+   "why": "Từ Masako sang Akishino khi lời đọc đổi người.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "4-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "5-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "fit": "contain"
+    }
    ]
   },
   {
@@ -80,6 +123,28 @@
     {
      "text": "記者たちは、小姑にあたる内親王からも厳しい言葉が出るのではないかと、質問をぶつけます。",
      "say": "記者たちは、コジュウトメにあたる内親王からも厳しい言葉が出るのではないかと、質問をぶつけます。"
+    }
+   ],
+   "why": "Chân dung Sayako, tiếp đến hình tư liệu buổi tiếp xúc báo chí.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "1-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "13-4",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "fit": "contain"
     }
    ]
   },
@@ -97,6 +162,28 @@
      "say": "「トウグウヒデンカのお立場やご苦労は、わたくしなどには計り知れない重さがあると思います」。",
      "quote": true
     }
+   ],
+   "why": "Giữ trên Sayako khi dẫn lời, rồi chuyển sang Masako.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "18-7",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "3-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    }
    ]
   },
   {
@@ -109,6 +196,28 @@
      "text": "実際、紀宮さまは報道陣の目を避けて東宮御所へ足を運び、幼い愛子さまの遊び相手になって雅子さまを支えていました。",
      "say": "実際、ノリノミヤさまは報道陣の目を避けてトウグウゴショへ足を運び、幼いアイコさまの遊び相手になってマサコさまを支えていました。"
     }
+   ],
+   "why": "Từ người em đến ảnh mẹ con Masako và Aiko.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "1-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "7-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    }
    ]
   },
   {
@@ -119,6 +228,28 @@
     {
      "text": "翌年に結婚して黒田清子さんとなった後も、両陛下は彼女のマンションを笑顔で訪ね、一緒に夕食を囲んでいます。",
      "say": "翌年に結婚してクロダサヤコさんとなった後も、両陛下は彼女のマンションを笑顔で訪ね、一緒に夕食を囲んでいます。"
+    }
+   ],
+   "why": "Ảnh cưới của Sayako nối sang vợ chồng Thiên hoàng.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "2-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "8-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
     }
    ]
   },
@@ -131,7 +262,33 @@
      "text": "令和の即位礼の日、伊勢神宮の祭主として白い装束で誰よりも深く祈りを捧げていたのは、あの日、姉を守り抜いた義理の妹でした。",
      "say": "レイワの即位礼の日、伊勢神宮のサイシュとして白い装束で誰よりも深く祈りを捧げていたのは、あの日、姉を守り抜いた義理の妹でした。"
     }
+   ],
+   "why": "Từ cổng Ise đến lễ phục thật của Sayako.",
+   "cut": "dip",
+   "photo": [
+    {
+     "pick": "9-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "15-12",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "fit": "contain"
+    }
    ]
   }
- ]
+ ],
+ "music": {
+  "pick": "19-1",
+  "volume": 0.7
+ }
 }
