@@ -305,6 +305,7 @@ Luật: block "Hoàng gia 3 … — CHANNEL 13". Bảng "Vụ án chấn động
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 05/12/2026 | 救急車が迫った瞬間、天皇ご夫妻の車列が見せた予想外の対応 | Năm 2023, xe cứu thương hú còi phía sau đoàn xe hộ tống Thiên hoàng Naruhito và Hoàng hậu Masako: xe cảnh sát dẫn đầu rồi cả xe Ngự dụng gắn huy hiệu hoa cúc tấp vào lề dừng hẳn nhường đường; ý nguyện "ưu tiên tính mạng người dân hơn việc đi lại của chúng tôi" | #181 | `2026-12-05-heika-kyukyusha` |
 
 ## Kênh 14 — Người hùng giữa lằn sinh tử (từ 5/12/2026: quyết định sinh tử & người hùng đời thực — もちもちラボ) (0 video)
 

@@ -5,7 +5,7 @@
  "kicker": "令和の皇室",
  "source": "地方公務ご訪問時の報道・現地映像記録、宮内庁発表資料ほか",
  "date": "2026-12-05",
- "stage": "find",
+ "stage": "render",
  "voice": 2.4,
  "pace": {
   "speed": 1.25,
@@ -46,7 +46,26 @@
      "text": "天皇ご夫妻の車列の真後ろから救急車が迫った瞬間、先導のパトカーが予想外の動きを見せました。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "9-3",
+     "focus": [
+      0.5,
+      0.95
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "12-4",
+     "focus": [
+      0.15,
+      0.45
+     ],
+     "move": "punch-in"
+    }
+   ],
+   "why": "Mở đầu bằng khuôn mặt hai vợ chồng Thiên hoàng vẫy tay trên xe, rồi cắt mạnh sang chiếc xe cấp cứu lao tới giữa dòng xe."
   },
   {
    "label": "最高レベルの警備",
@@ -55,7 +74,35 @@
    "lines": [
     "2023年、地方公務へ向かわれていた両陛下の車列が、混雑する片側二車線の道路を走っていたときのことです。",
     "本来、天皇皇后両陛下の車列は最高レベルの警備で守られ、一般の車が追い越すことは許されません。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "6-20",
+     "focus": [
+      0.3,
+      0.5
+     ],
+     "move": "pan-right"
+    },
+    {
+     "pick": "10-4",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "6-17",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "slide",
+   "why": "Chiếc xe hoàng gia giữa hàng cờ chào đón, đoàn xe trên con đường hai làn, rồi toàn cảnh đoàn hộ tống dày đặc — mức bảo vệ cao nhất."
   },
   {
    "label": "道を空けた御料車",
@@ -67,7 +114,35 @@
      "text": "それに続いて、菊の紋章をつけた両陛下の御料車までもが左端へ寄り、完全に停車して道を空けたのです。",
      "say": "それに続いて、菊の紋章をつけた両陛下のゴリョウシャまでもがヒダリハシへ寄り、完全に停車して道を空けたのです。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "10-14",
+     "focus": [
+      0.28,
+      0.45
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "11-4",
+     "focus": [
+      0.5,
+      0.7
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "6-1",
+     "focus": [
+      0.3,
+      0.55
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "flash",
+   "why": "Bước ngoặt: xe cảnh sát dẫn đầu tấp vào, cận cảnh huy hiệu hoa cúc trên xe Ngự dụng, rồi chiếc xe dừng hẳn bên lề."
   },
   {
    "label": "開かれた一本の道",
@@ -78,7 +153,27 @@
      "text": "その姿を見た前方の車も次々と端へ寄り、渋滞していた道路にまっすぐな一本の道が開かれました。",
      "say": "その姿を見た前方の車も次々とハシへ寄り、渋滞していた道路にまっすぐな一本の道が開かれました。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "12-16",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "rise"
+    },
+    {
+     "pick": "12-2",
+     "focus": [
+      0.55,
+      0.5
+     ],
+     "move": "pan-right"
+    }
+   ],
+   "cut": "fade",
+   "why": "Các xe phía trước dạt sang hai bên mở một làn thẳng, xe cấp cứu lao qua con đường thông thoáng."
   },
   {
    "label": "両陛下のご意向",
@@ -94,7 +189,43 @@
      "text": "被災地へ向かう際にも優先通行を控えさせ、一般の車と同じように信号で止まられることも少なくありません。",
      "say": "被災地へ向かう際にも優先通行を控えさせ、一般の車と同じように信号でとまられることも少なくありません。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "1-1",
+     "focus": [
+      0.5,
+      0.22
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "5-1",
+     "focus": [
+      0.5,
+      0.25
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "3-1",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "4-1",
+     "focus": [
+      0.46,
+      0.1
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "dip",
+   "why": "Chân dung chính thức của hai vợ chồng và Thiên hoàng cho mong muốn của họ, rồi cảnh hai người quỳ trong nhà lánh nạn Noto cho câu nói về vùng thiên tai."
   },
   {
    "label": "深い一礼",
@@ -106,7 +237,40 @@
      "text": "通り過ぎる助手席から隊員が深く頭を下げたとき、止まった御料車の窓の奥では、両陛下がその背中を静かに見送られていました。",
      "say": "通り過ぎる助手席から隊員が深く頭を下げたとき、止まったゴリョウシャの窓の奥では、両陛下がその背中を静かに見送られていました。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "12-11",
+     "focus": [
+      0.4,
+      0.55
+     ],
+     "move": "pan-right"
+    },
+    {
+     "pick": "12-3",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "9-10",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "push-in",
+     "fit": "contain"
+    }
+   ],
+   "cut": "slide",
+   "why": "Xe cấp cứu lao qua làn đường được nhường, người lái trong ca bin, kết thúc bằng hai vợ chồng Thiên hoàng sau ô cửa xe Ngự dụng."
   }
- ]
+ ],
+ "music": {
+  "pick": "15-1",
+  "volume": 0.7
+ }
 }
