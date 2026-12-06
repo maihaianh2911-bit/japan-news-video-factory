@@ -274,12 +274,13 @@ Luật: `CLAUDE.md`, block "Lịch sử B … — CHANNEL 6" (ký ức trường
 | --- | --- | --- | --- | --- |
 | 05/12/2026 | 今なら一発アウトな、昭和の冬の学校4選 | Bốn ký ức mùa đông ở trường học thời Shōwa | #175 | `2026-12-05-showa-fuyu-gakko` |
 
-## Kênh 8 — Bí ẩn khoa học và khảo cổ (từ 4/12/2026: hồ sơ khoa học · kỹ thuật · khảo cổ & bí ẩn chưa giải mã — 深淵のアーカイブ) (0 video)
+## Kênh 8 — Bí ẩn khoa học và khảo cổ (từ 4/12/2026: hồ sơ khoa học · kỹ thuật · khảo cổ & bí ẩn chưa giải mã — 深淵のアーカイブ) (1 video)
 
 Luật: `CLAUDE.md`, block "Lịch sử C … — CHANNEL 8" (làm cả dạng `…3選` lẫn bài 1 câu chuyện sâu trong khung tràn viền `shinen`, bộ ảnh AI dọc `9:16` điện ảnh). Bảng "Bí ẩn Nhật Bản top 3" phía trên là dạng cũ trước 4/12/2026 (không làm trùng lại các đề tài đã đăng ở đó).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 05/12/2026 | 現代でも再現できない、日本の超絶技術3選 | Chén Yōhen Tenmoku, thép tamahagane và đồng hồ vạn niên | #177 | `2026-12-05-chozetsu-gijutsu-3sen` |
 
 ## Kênh 10 — Bóng chày và thể thao Nhật (từ 4/12/2026: huyền thoại bóng chày & thể thao Nhật — 球界秘話 / 伝説の瞬間) (0 video)
 
