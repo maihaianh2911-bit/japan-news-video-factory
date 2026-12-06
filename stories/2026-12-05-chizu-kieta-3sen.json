@@ -4,7 +4,7 @@
  "style": "showa",
  "source": "日光市公式記録（旧松木村・足尾銅山）、水資源機構（徳山ダム・旧徳山村）、長崎市世界遺産『端島（軍艦島）』公式資料ほか",
  "date": "2026-12-05",
- "stage": "find",
+ "stage": "render",
  "voice": 2.4,
  "pace": {
   "speed": 1.25,
@@ -14,7 +14,8 @@
  "fx": {
   "motion": true,
   "text": true,
-  "enhance": true
+  "enhance": true,
+  "face": true
  },
  "keywords": [
   "9倍",
@@ -61,6 +62,25 @@
      "quote": true
     },
     "特に3つ目は、かつて東京の9倍もの人口密度がありました。"
+   ],
+   "why": "Toàn đảo Hashima, rồi ảnh cũ của khu dân cư.",
+   "photo": [
+    {
+     "pick": "5-2",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.49
+     ]
+    },
+    {
+     "pick": "13-14",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.36
+     ]
+    }
    ]
   },
   {
@@ -72,6 +92,19 @@
      "text": "1つ目。",
      "say": "ひとつめ。",
      "quote": true
+    }
+   ],
+   "why": "Tư liệu vùng mỏ mở mục đầu tiên.",
+   "cut": "hard",
+   "photo": [
+    {
+     "pick": "8-2",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
     }
    ]
   },
@@ -85,6 +118,37 @@
      "text": "いまも岩肌がむき出しの渓谷に墓石だけが残るその村は、栃木の松木村。",
      "say": "いまも岩肌がむき出しの渓谷にボセキだけが残るその村は、栃木のマツキムラ。"
     }
+   ],
+   "why": "Từ mỏ đồng qua núi trọc, kết ở bia đá của chính làng Matsuki.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "8-11",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "8-15",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "9-2",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    }
    ]
   },
   {
@@ -97,6 +161,19 @@
      "say": "ふたつめ。",
      "quote": true
     }
+   ],
+   "why": "Mặt hồ Tokuyama giới thiệu địa danh thứ hai.",
+   "cut": "hard",
+   "photo": [
+    {
+     "pick": "3-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    }
    ]
   },
   {
@@ -107,10 +184,42 @@
      "text": "浜名湖の3倍もの水をためる日本最大のダムを造るため、1500人の住民が1000年受け継いだ土地を離れた岐阜の山奥の村です。",
      "say": "ハマナコの3倍もの水をためる日本最大のダムを造るため、1500人の住民が1000年受け継いだ土地を離れた、岐阜の山奥の村です。"
     },
-    "1987年に学校も神社も深い水の底へ沈みましたが、渇水の夏だけ、昔の橋や石垣が湖の底から姿を現します。",
+    {
+     "text": "1987年に村は合併。ダムが水をため始めたのは2006年。渇水の夏だけ、昔の橋や石垣が湖の底から姿を現します。"
+    },
     {
      "text": "その村の名前は、徳山村。",
      "say": "その村の名前は、トクヤマムラ。"
+    }
+   ],
+   "why": "Người dân làng cũ, đập và cây cầu ở địa phận Tokuyama trước khi tích nước.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "10-8",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "3-2",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.36
+     ]
+    },
+    {
+     "pick": "10-19",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
     }
    ]
   },
@@ -124,6 +233,19 @@
      "say": "みっつめ。",
      "quote": true
     }
+   ],
+   "why": "Dáng đảo Hashima giữa biển mở mục thứ ba.",
+   "cut": "hard",
+   "photo": [
+    {
+     "pick": "5-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    }
    ]
   },
   {
@@ -132,6 +254,35 @@
    "lines": [
     "長崎の海に浮かぶ小さな岩の島に、かつて5200人もの炭鉱の家族が肩を寄せ合って暮らしていました。",
     "日本初の鉄筋アパートや映画館、学校まで並びましたが、1974年の閉山で全員が島を去り、無人島になりました。"
+   ],
+   "why": "Đời sống cư dân, khu chung cư và hành lang bỏ trống.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "12-5",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.36
+     ]
+    },
+    {
+     "pick": "13-14",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.36
+     ]
+    },
+    {
+     "pick": "5-6",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    }
    ]
   },
   {
@@ -143,7 +294,33 @@
      "say": "その島の名前は、ハシマ、通称・グンカンジマ。"
     },
     "かつてそこには、確かに人々の温かい暮らしがありました。"
+   ],
+   "why": "Nối ảnh đời thường với toàn đảo nhìn từ biển.",
+   "cut": "dip",
+   "photo": [
+    {
+     "pick": "12-3",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "14-6",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.49
+     ],
+     "fit": "contain"
+    }
    ]
   }
- ]
+ ],
+ "music": {
+  "pick": "15-1",
+  "volume": 0.7
+ }
 }
