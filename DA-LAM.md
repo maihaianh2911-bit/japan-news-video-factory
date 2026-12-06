@@ -283,12 +283,13 @@ Luật: `CLAUDE.md`, block "Lịch sử C … — CHANNEL 8" (làm cả dạng `
 | --- | --- | --- | --- | --- |
 | 05/12/2026 | 現代でも再現できない、日本の超絶技術3選 | Chén Yōhen Tenmoku, thép tamahagane và đồng hồ vạn niên | #177 | `2026-12-05-chozetsu-gijutsu-3sen` |
 
-## Kênh 10 — Bóng chày và thể thao Nhật (từ 4/12/2026: huyền thoại bóng chày & thể thao Nhật — 球界秘話 / 伝説の瞬間) (0 video)
+## Kênh 10 — Bóng chày và thể thao Nhật (từ 4/12/2026: huyền thoại bóng chày & thể thao Nhật — 球界秘話 / 伝説の瞬間) (1 video)
 
 Luật: block "Người nổi tiếng C … — CHANNEL 10" (1 trận / 1 khoảnh khắc duy nhất từ radar YouTube 2 tuần, không lùi kể tiểu sử cũ). Bài `rikuryu` (#65) và `kiyohara-10nen` (#133) đã đăng ở bảng kênh 3 trước khi chia kênh, không làm lại.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 05/12/2026 | 敵地4万人の大ブーイングを一瞬で黙らせた大谷翔平の振る舞い | Ohtani đáp trả tiếng la ó tại Toronto bằng cú home run | #179 | `2026-12-05-ohtani-booing` |
 
 ## Kênh 11 — Lòng tốt của người Nhật (từ 5/12/2026: người thường Nhật tử tế qua mắt khách nước ngoài — 知られざる日本の輝き) (0 video)
 
