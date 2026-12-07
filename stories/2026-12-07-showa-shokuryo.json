@@ -4,7 +4,7 @@
  "style": "story",
  "source": "藤田尚徳『侍従長の回想』、入江相政『入江相政日記』、1946年5月食糧メーデーおよびラジオ放送記録ほか",
  "date": "2026-12-07",
- "stage": "find",
+ "stage": "render",
  "kicker": "皇室の物語",
  "voice": 2.4,
  "pace": {
@@ -54,7 +54,27 @@
      "text": "敗戦の翌年、昭和天皇は「自分だけ腹いっぱい食っている」と怒号を上げる二十五万人に皇居を囲まれました。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "14-1",
+     "focus": [
+      0.5,
+      0.25
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "15-6",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "pan-right"
+    }
+   ],
+   "cut": "fade",
+   "why": "Mở bằng gương mặt Thiên hoàng năm 1946, rồi biển người vây hoàng cung."
   },
   {
    "label": "食糧メーデー",
@@ -63,7 +83,35 @@
    "lines": [
     "1946年5月、食糧難の東京で「自分はたらふく食っているぞ、人民は飢えて死ね」と書かれた看板まで掲げられます。",
     "群衆の一部は宮中の門へ押し寄せ、「皇室の台所を見せろ」と詰め寄りました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "9-3",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "15-5",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "pan-left"
+    },
+    {
+     "pick": "9-4",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "dip",
+   "why": "Trẻ em và biểu ngữ đói, rồi đám đông dồn tới cổng cung."
   },
   {
    "label": "雑炊と黒パン",
@@ -72,7 +120,35 @@
    "lines": [
     "ところが当時の皇室の献立は、芋の茎や野草を混ぜた雑炊と、配給の硬い黒パンだけでした。",
     "側近が健康を案じて闇市の白米を勧めても、天皇は首を振っていたのです。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "18-6",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "21-2",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "rise"
+    },
+    {
+     "pick": "19-1",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "pan-right"
+    }
+   ],
+   "cut": "page",
+   "why": "Bát cháo loãng, gạo bánh phân phối, rồi chợ đen có gạo trắng."
   },
   {
    "label": "闇の物を拒む",
@@ -81,7 +157,35 @@
    "lines": [
     "「国民が飢えているときに、わたしだけ闇の物を口にできるはずがない」。",
     "真冬の執務室でも暖房を止めさせ、献上された食料まで孤児たちへ回させていました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "13-4",
+     "focus": [
+      0.68,
+      0.35
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "14-11",
+     "focus": [
+      0.55,
+      0.35
+     ],
+     "move": "pan-left"
+    },
+    {
+     "pick": "13-17",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "hard",
+   "why": "Câu nói của Thiên hoàng trên gương mặt ông, rồi ông giữa đám trẻ mồ côi."
   },
   {
    "label": "五日後のラジオ",
@@ -90,7 +194,27 @@
    "lines": [
     "質素な台所を見せられた代表者たちは言葉を失い、静かに引き揚げていきます。",
     "それでも天皇は群衆を一切責めず、五日後、自らラジオのマイクの前に立ちました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "15-1",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "1-1",
+     "focus": [
+      0.45,
+      0.25
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Đại diện đoàn biểu tình ở cổng cung lặng lẽ rút, rồi Thiên hoàng đứng trước micro."
   },
   {
    "label": "家族のように",
@@ -103,7 +227,32 @@
      "quote": true
     },
     "その直後、占領軍も緊急食糧を大量に放出し、東京は餓死の危機を免れました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "20-1",
+     "fit": "contain",
+     "move": "push-in"
+    },
+    {
+     "pick": "21-1",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "pan-right"
+    },
+    {
+     "pick": "5-1",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "dip",
+   "why": "Gia đình quây quần bên radio nghe lời kêu gọi, rồi lương thực được phát xuống."
   },
   {
    "label": "半年後の広場",
@@ -114,7 +263,31 @@
      "text": "半年後、怒号と赤旗に埋まっていた皇居前広場を埋め尽くしたのは、馬車の天皇に歓声を送る十万人の人波でした。",
      "say": "はんとしご、どごうとあかはたにうまっていたこうきょまえひろばをうめつくしたのは、ばしゃのてんのうにかんせいをおくるじゅうまんにんのひとなみでした。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "15-4",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "pan-left"
+    },
+    {
+     "pick": "22-1",
+     "focus": [
+      0.35,
+      0.35
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "flash",
+   "why": "Quảng trường từng đầy cờ đỏ, giờ là biển người tung hô Thiên hoàng."
   }
- ]
+ ],
+ "music": {
+  "pick": "23-1",
+  "volume": 0.7
+ }
 }
