@@ -1,0 +1,160 @@
+{
+  "demo": false,
+  "duration_seconds": 20.83,
+  "release": {
+    "url": "",
+    "published": "2026-11-30",
+    "publisher": "",
+    "title": "八尺様（怪談の枠・試作20秒）"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "hook-warai.mp4",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "onna-ushiro.mp4",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "onna-sora.mp4",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "jiisan-kao.mp4",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "jiisan.mp4",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "Satie - Gnossienne 1.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:Satie_-_Gnossienne_1.ogg",
+    "creator": "Composer: Erik Satie Performer: La Pianista",
+    "license": "Public domain"
+  },
+  "scenes": [
+    {
+      "label": "フック",
+      "headline": "それは\n笑っていた",
+      "lines": [
+        "あはは……"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "Mở bằng cảnh rợn nhất của phim: mặt người đàn bà hiện ra cười, giữ tiếng gốc.",
+      "era": "八尺様",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [
+        "stories/media/2026-11-30-thu-kaidan-hasshaku/hook-warai.mp4"
+      ],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "八尺様",
+      "headline": "身長\n2メートル40センチ",
+      "lines": [
+        "身長は八尺、およそ2メートル40センチ。",
+        "帽子をかぶり、「ぽぽぽ」と笑う女。",
+        "それが、八尺様です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "身長は、はっしゃく、およそ2メートル40センチ。",
+        "帽子をかぶり、「ぽぽぽ」と笑う女。",
+        "それが、はっしゃくさまです。"
+      ],
+      "cut": "dip",
+      "why": "Người đàn bà tóc dài nhìn từ sau lưng, rồi bóng bà ta in lên nền trời: giới thiệu Hasshaku-sama.",
+      "era": "2008年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "祖父",
+      "headline": "祖父の顔が\nこわばる",
+      "lines": [
+        "その話を聞いた祖父の顔が、こわばります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Mặt người ông cứng lại khi nghe kể.",
+      "era": "祖父の家",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "祖父の言葉",
+      "headline": "八尺様に\n見入られた",
+      "lines": [
+        "お前は、八尺様に見入られちまったみたいだで"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "Tiếng người ông trong phim, hình là gương mặt sợ hãi của cô cháu.",
+      "era": "祖父の家",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [
+        "stories/media/2026-11-30-thu-kaidan-hasshaku/jiisan.mp4"
+      ],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    }
+  ]
+}

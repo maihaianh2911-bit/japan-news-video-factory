@@ -1,0 +1,501 @@
+{
+  "demo": false,
+  "duration_seconds": 63.44,
+  "release": {
+    "url": "",
+    "published": "2026-12-02",
+    "publisher": "",
+    "title": "嫁をもらえなかった江戸の男たち"
+  },
+  "photos": [
+    {
+      "page": "https://www.harashobo.com/ukiyoe/ukiyoe_detail.php?print_id=34317",
+      "title": "国貞 俳優見立夏商人 水売 | 浮世絵 | 原書房 神田神保町",
+      "creator": "harashobo.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://brutus.jp/post-206358/",
+      "title": "江戸時代に花開いた日本人の魚食文化を、『江戸前魚食大全』の ...",
+      "creator": "brutus.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Meireki_fire.JPG",
+      "title": "Meireki fire.JPG",
+      "creator": "田代幸春",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://ja.ukiyo-e.org/image/metro/086-006-27",
+      "title": "歌川国輝による浮世絵「「衣喰住之内家職幼絵解之図」 「第十 ...",
+      "creator": "ja.ukiyo-e.org",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "echigoya-misemae.jpg",
+      "creator": "mitsui-bunko.or.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://ja.ukiyo-e.org/image/waseda/016-0204",
+      "title": "よし国による浮世絵「「中村友三年回ニ付 丁稚長吉 忰中村友三」」",
+      "creator": "ja.ukiyo-e.org",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://daruma3.jp/ukiyoe/287",
+      "title": "新たな美人画を確立した清長風美人の特徴や進化とは - だるま3 ...",
+      "creator": "daruma3.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://countrystorecatering.com/?good/details/Y08702741565.html",
+      "title": "古書、古文書 （8−8）珍品 江戸時代（慶応二年）離縁状 三行半 ...",
+      "creator": "countrystorecatering.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.yamada-shoten.com/onlinestore/detail.php?item_id=67795",
+      "title": "清長「風俗東之錦 武家の娘と侍女二人【復刻版】」 | 山田書店 ...",
+      "creator": "yamada-shoten.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://mico-stage-dance.wixsite.com/mi-no-suzu/single-post/2019/05/31/%E6%B1%9F%E6%88%B8%E6%99%82%E4%BB%A3%E3%81%AE%E5%A9%9A%E7%A4%BC",
+      "title": "江戸時代の婚礼 Wedding in the Edo period",
+      "creator": "mico-stage-dance.wixsite.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.osaka-angenet.jp/konjyakukan/collection/collection_architecture/230000143",
+      "title": "裏長屋（再現） | 大阪くらしの今昔館",
+      "creator": "osaka-angenet.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://vam-yamaguchi.com/item5_21/",
+      "title": "やまぐちバーチャルアートミュージアム",
+      "creator": "vam-yamaguchi.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "soba-yatai-carrier.jpg",
+      "creator": "otakinen-museum.note.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://shinryourimonogatari.com/the-dining-out-culture-at-edo-era-3/",
+      "title": "江戸の外食文化3｜江戸の料理といや〜「天ぷら」だぁ！｜新料理物語",
+      "creator": "shinryourimonogatari.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://onodera-group.com/news-media/8007/",
+      "title": "ミシュラン獲得ブランド「銀座おのでら」が初のエキナカ進出 ...",
+      "creator": "onodera-group.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.ozmall.co.jp/restaurant/6587/plan/428958/",
+      "title": "江戸前寿司やオリーブ油で揚げる天ぷら＆デザート全6皿＜流星＞+ ...",
+      "creator": "ozmall.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "yuya-otoko.jpg",
+      "creator": "jk-tokyo.tv",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://kokushu-museum.com/ukiyoe/ukiyoe-4/",
+      "title": "隅田川志ろ酒 | 國酒デジタルミュージアム",
+      "creator": "kokushu-museum.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://nol-share.com/331",
+      "title": "江戸庶民は超ミニマリスト？ふんどしまでレンタルする“損料屋 ...",
+      "creator": "nol-share.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://kanazawabunko.net/works/3792",
+      "title": "東海道五十三次、街道沿いでの大変なお仕事ベスト5 | 浮世絵 ...",
+      "creator": "kanazawabunko.net",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "utamaro-nuno.jpg",
+      "creator": "ja.ukiyo-e.org",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%94%B0%E5%8E%9F%E5%B8%82%E6%B0%91%E4%BF%97%E8%B3%87%E6%96%99%E9%A4%A8_-_%E7%81%AB%E7%86%A8%E6%96%97.jpg",
+      "title": "田原市民俗資料館 - 火熨斗.jpg",
+      "creator": "Yanajin33",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "Satie Gymnopedie No 3 performed by Michael Laucke.flac",
+    "page": "https://commons.wikimedia.org/wiki/File:Satie_Gymnopedie_No_3_performed_by_Michael_Laucke.flac",
+    "creator": "Mlaucke",
+    "license": "Public domain"
+  },
+  "scenes": [
+    {
+      "label": "男が多い町",
+      "headline": "男32万人に\n女18万人",
+      "lines": [
+        "300年前の江戸は、男32万人に女18万人という町で、多くの男が一生、嫁をもらえませんでした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Mở đầu: một anh bán nước một mình (Kunisada), rồi cầu Nihonbashi đông nghịt người.",
+      "era": "江戸の町",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.harashobo.com/ukiyoe/ukiyoe_detail.php?print_id=34317",
+      "image_urls": [
+        "https://www.harashobo.com/ukiyoe/ukiyoe_detail.php?print_id=34317",
+        "https://brutus.jp/post-206358/"
+      ]
+    },
+    {
+      "label": "大火のあと",
+      "headline": "全国から\n男が集まる",
+      "lines": [
+        "明暦の大火で焼け野原になった江戸には、町を建て直すため、全国から若い男たちが一人でやって来ます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "めいれきの大火で焼け野原になった江戸には、町を建て直すため、全国から若い男たちが一人でやって来ます。"
+      ],
+      "cut": "dip",
+      "why": "Tranh cuộn đại hỏa Meireki, rồi đám thợ đàn ông dựng nhà lại.",
+      "era": "明暦の大火",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Meireki_fire.JPG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Meireki_fire.JPG",
+        "https://ja.ukiyo-e.org/image/metro/086-006-27"
+      ]
+    },
+    {
+      "label": "奉公人",
+      "headline": "番頭になるまで\n嫁は持てない",
+      "lines": [
+        "商家に住み込んだ奉公人は、番頭になるまで、嫁をもらうことを許されません。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "商家に住み込んだ奉公人は、ばんとうになるまで、嫁をもらうことを許されません。"
+      ],
+      "cut": "slide",
+      "why": "Cửa hiệu Echigoya đầy người làm công ở trọ.",
+      "era": "商家",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "一握り",
+      "headline": "番頭は\nほんの一握り",
+      "lines": [
+        "その番頭になれるのは、ほんの一握りでした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そのばんとうになれるのは、ほんの一握りでした。"
+      ],
+      "cut": "fade",
+      "why": "Cậu học việc (丁稚長吉) ôm gói đồ: đa số không bao giờ lên được chức quản lý.",
+      "era": "商家",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://ja.ukiyo-e.org/image/waseda/016-0204",
+      "image_urls": [
+        "https://ja.ukiyo-e.org/image/waseda/016-0204"
+      ]
+    },
+    {
+      "label": "女が選ぶ",
+      "headline": "女が\n相手を選ぶ",
+      "lines": [
+        "数の少ない女たちは、相手を選ぶことができました。",
+        "夫に愛想をつかせば離縁状を書かせ、さっさと次の男と再婚する女も、珍しくありませんでした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "flash",
+      "why": "Bước ngoặt: phụ nữ được chọn chồng; giấy ly hôn thật; rồi các cô gái đi phố.",
+      "era": "江戸の女",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://daruma3.jp/ukiyoe/287",
+      "image_urls": [
+        "https://daruma3.jp/ukiyoe/287",
+        "https://countrystorecatering.com/?good/details/Y08702741565.html",
+        "https://www.yamada-shoten.com/onlinestore/detail.php?item_id=67795"
+      ]
+    },
+    {
+      "label": "再婚",
+      "headline": "三度、四度と\n嫁ぐ女",
+      "lines": [
+        "三度、四度と嫁いでいく女もいました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Cô dâu áo trắng: có người lấy chồng ba, bốn lần.",
+      "era": "江戸の女",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://mico-stage-dance.wixsite.com/mi-no-suzu/single-post/2019/05/31/%E6%B1%9F%E6%88%B8%E6%99%82%E4%BB%A3%E3%81%AE%E5%A9%9A%E7%A4%BC",
+      "image_urls": [
+        "https://mico-stage-dance.wixsite.com/mi-no-suzu/single-post/2019/05/31/%E6%B1%9F%E6%88%B8%E6%99%82%E4%BB%A3%E3%81%AE%E5%A9%9A%E7%A4%BC"
+      ]
+    },
+    {
+      "label": "長屋",
+      "headline": "四畳半の\n一人暮らし",
+      "lines": [
+        "嫁のいない大工や日雇いの男たちは、長屋の四畳半で、一人で暮らします。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "dip",
+      "why": "Căn phòng chật của dãy nhà thuê, nơi đàn ông sống một mình.",
+      "era": "長屋",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.osaka-angenet.jp/konjyakukan/collection/collection_architecture/230000143",
+      "image_urls": [
+        "https://www.osaka-angenet.jp/konjyakukan/collection/collection_architecture/230000143"
+      ]
+    },
+    {
+      "label": "屋台",
+      "headline": "屋台で\n立ち食い",
+      "lines": [
+        "料理をしてくれる人はいないので、仕事帰りには屋台に寄り、立ったまま、そばをすすり、すしをつまみ、天ぷらをほおばりました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "Bãi quán vỉa hè Takanawa (có cả quán sushi), rồi quán soba, rồi quán tempura theo đúng từng món được đọc.",
+      "era": "仕事帰り",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://vam-yamaguchi.com/item5_21/",
+      "image_urls": [
+        "https://vam-yamaguchi.com/item5_21/",
+        "",
+        "https://shinryourimonogatari.com/the-dining-out-culture-at-edo-era-3/"
+      ]
+    },
+    {
+      "label": "屋台の味",
+      "headline": "すしも天ぷらも\n屋台の味",
+      "lines": [
+        "いま日本中で食べられているすしも天ぷらも、もとは、こうした独り者の腹を満たす屋台の味でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "zoom",
+      "why": "Nhảy sang ngày nay: sushi và tempura bây giờ.",
+      "era": "いま",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://onodera-group.com/news-media/8007/",
+      "image_urls": [
+        "https://onodera-group.com/news-media/8007/",
+        "https://www.ozmall.co.jp/restaurant/6587/plan/428958/"
+      ]
+    },
+    {
+      "label": "湯屋",
+      "headline": "毎日の湯と\n一杯",
+      "lines": [
+        "湯屋へは毎日のように通い、帰りには屋台で一杯ひっかけます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "slide",
+      "why": "Người đàn ông bước vào nhà tắm, rồi quán rượu.",
+      "era": "湯屋",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://kokushu-museum.com/ukiyoe/ukiyoe-4/"
+      ]
+    },
+    {
+      "label": "損料屋",
+      "headline": "買わずに\n借りる",
+      "lines": [
+        "鍋も布団も買わず、損料屋という店から借りるのが当たり前でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "page",
+      "why": "Tiệm cho thuê đồ: không mua mà thuê.",
+      "era": "損料屋",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://nol-share.com/331",
+      "image_urls": [
+        "https://nol-share.com/331"
+      ]
+    },
+    {
+      "label": "ふんどし",
+      "headline": "ふんどしまで\n借りる",
+      "lines": [
+        "借りられるものの中には、ふんどしまでありました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "Những người đàn ông đóng khố khiêng kiệu qua sông (Hiroshige).",
+      "era": "損料屋",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://kanazawabunko.net/works/3792",
+      "image_urls": [
+        "https://kanazawabunko.net/works/3792"
+      ]
+    },
+    {
+      "label": "火のし",
+      "headline": "洗って\n火のしをかけて",
+      "lines": [
+        "汚れたら店に返して、洗って火のしをかけたものと取り替えてもらうのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Giặt và trải vải, rồi cái bàn là than (火のし) thật để khép lại.",
+      "era": "損料屋",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:%E7%94%B0%E5%8E%9F%E5%B8%82%E6%B0%91%E4%BF%97%E8%B3%87%E6%96%99%E9%A4%A8_-_%E7%81%AB%E7%86%A8%E6%96%97.jpg"
+      ]
+    }
+  ]
+}

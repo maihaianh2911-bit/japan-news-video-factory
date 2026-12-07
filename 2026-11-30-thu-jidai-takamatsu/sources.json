@@ -1,0 +1,119 @@
+{
+  "demo": false,
+  "duration_seconds": 17.08,
+  "release": {
+    "url": "",
+    "published": "2026-11-30",
+    "publisher": "",
+    "title": "備中高松城の水攻め（新しい歴史の枠・試作15秒）"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "drama-toyotomi-ikematsu-yamazaki.jpg",
+      "creator": "iza.ne.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Flooded_Takamatsu_Castle_and_Shimizu_Muneharu_committed_Seppuku_by_Toyonobu_(cropped).jpg",
+      "title": "Flooded Takamatsu Castle and Shimizu Muneharu committed Seppuku by Toyonobu (cropped).jpg",
+      "creator": "Utagawa Toyonobu",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://russianvoyage.ru/news/e6vcswjg8gjt6t0",
+      "title": "◎新春特価（1/E迄） 浮世絵本物 □歌川芳虎 真作 □秀吉の備中 ...",
+      "creator": "russianvoyage.ru",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://ukiyoe.yamabosi.jp/?p=75605",
+      "title": "水攻防戦之図（高松城） （歴史 武者絵） 三枚続 - 山星書店 ...",
+      "creator": "ukiyoe.yamabosi.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "Chopin, Nocturne op 32 no 1.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chopin,_Nocturne_op_32_no_1.ogg",
+    "creator": "Constantin Stephan, piano",
+    "license": "CC BY-SA 4.0"
+  },
+  "scenes": [
+    {
+      "label": "フック",
+      "headline": "12日で\n城を湖に",
+      "lines": [
+        "豊臣秀吉が、12日で築いた堤防で、岡山の高松城を水攻めにすると、城主は、小舟の上で腹を切りました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "Cận mặt Hideyoshi (豊臣兄弟!), rồi tranh Muneharu trên thuyền giữa hồ.",
+      "era": "1582年",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Flooded_Takamatsu_Castle_and_Shimizu_Muneharu_committed_Seppuku_by_Toyonobu_(cropped).jpg"
+      ]
+    },
+    {
+      "label": "高松城",
+      "headline": "毛利方の\n備中高松城",
+      "lines": [
+        "1582年、織田信長の命令で、秀吉は毛利方の備中高松城を攻めます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "slide",
+      "why": "Tranh khắc thành Takamatsu bị vây.",
+      "era": "1582年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "image_url": "https://russianvoyage.ru/news/e6vcswjg8gjt6t0",
+      "image_urls": [
+        "https://russianvoyage.ru/news/e6vcswjg8gjt6t0"
+      ]
+    },
+    {
+      "label": "沼の城",
+      "headline": "兵も馬も\n近づけない",
+      "lines": [
+        "城のまわりは深い沼で、兵も馬も近づけず、ひと月攻めても落ちません。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Tranh thành Takamatsu giữa nước, máy quay lướt ngang.",
+      "era": "備中",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "image_url": "https://ukiyoe.yamabosi.jp/?p=75605",
+      "image_urls": [
+        "https://ukiyoe.yamabosi.jp/?p=75605"
+      ]
+    }
+  ]
+}

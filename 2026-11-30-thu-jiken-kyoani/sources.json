@@ -1,0 +1,123 @@
+{
+  "demo": false,
+  "duration_seconds": 12.72,
+  "release": {
+    "url": "",
+    "published": "2026-11-30",
+    "publisher": "",
+    "title": "京アニ放火殺人事件（新しい事件の枠・試作10秒）"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "hook-aoba-studio.jpg",
+      "creator": "産経新聞（sankei.com）の写真2枚を合成",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.kyoto-np.co.jp/articles/-/305001",
+      "title": "あの日、京アニ第1スタジオで何が起きたのか 放火から犠牲者搬出 ...",
+      "creator": "kyoto-np.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.buzzfeed.com/jp/kotahatachi/kyoto-anime4",
+      "title": "京アニ火災、消防庁が被害を発表。死者1人、12人が心肺停止で ...",
+      "creator": "buzzfeed.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.kyoto-np.co.jp/articles/-/1104188",
+      "title": "冬にパンツ1枚、水かけられ「父から逃げたい」 兄弟一緒に ...",
+      "creator": "kyoto-np.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "Ivan Ilić-Chopin - Prelude no. 14 in E flat minor.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ivan_Ili%C4%87-Chopin_-_Prelude_no._14_in_E_flat_minor.ogg",
+    "creator": "Wikimedia Commons",
+    "license": "CC BY 3.0"
+  },
+  "scenes": [
+    {
+      "label": "フック",
+      "headline": "ガソリンで\n36人を殺害",
+      "lines": [
+        "2019年、青葉真司は、京都アニメーションのスタジオにガソリンをまいて火をつけ、36人を殺しました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "2019年、あおばしんじは、京都アニメーションのスタジオにガソリンをまいて火をつけ、36人を殺しました。"
+      ],
+      "cut": "hard",
+      "why": "Mở bằng ảnh ghép: Aoba tách nền đặt trên xưởng phim đang bốc khói (chủ kênh muốn hình hung thủ ở hook), rồi khói đen trùm tòa nhà.",
+      "era": "2019年7月18日",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://www.kyoto-np.co.jp/articles/-/305001"
+      ]
+    },
+    {
+      "label": "被害",
+      "headline": "32人が\n重軽傷",
+      "lines": [
+        "32人が重軽傷を負いました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Xe cứu hỏa trước tòa nhà cháy đen: con số người bị thương.",
+      "era": "京都市伏見区",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "image_url": "https://www.buzzfeed.com/jp/kotahatachi/kyoto-anime4",
+      "image_urls": [
+        "https://www.buzzfeed.com/jp/kotahatachi/kyoto-anime4"
+      ]
+    },
+    {
+      "label": "動機",
+      "headline": "理由は\n「盗まれた」",
+      "lines": [
+        "理由は、自分の小説を、京アニに盗まれたという思い込みでした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "理由は、自分の小説を、きょうアニに盗まれたという思い込みでした。"
+      ],
+      "cut": "flash",
+      "why": "Cận mặt Aoba khi nói ra lý do.",
+      "era": "動機",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "image_url": "https://www.kyoto-np.co.jp/articles/-/1104188",
+      "image_urls": [
+        "https://www.kyoto-np.co.jp/articles/-/1104188"
+      ]
+    }
+  ]
+}
