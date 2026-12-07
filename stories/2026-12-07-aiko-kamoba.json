@@ -1,0 +1,106 @@
+{
+ "title": "16か国の大使が見守る鴨場接待で起きたハプニングと愛子さまの神対応",
+ "issue": 187,
+ "style": "magazine",
+ "source": "宮内庁発表、週刊女性PRIME（2025年12月23日）、女性自身（2025年12月19日）、デイリー新潮（2026年2月13日）ほか",
+ "date": "2026-12-07",
+ "stage": "find",
+ "kicker": "令和の皇室",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "file:stories/media/library/aiko/2026-25th-birthday-garden.jpg",
+  "file:stories/media/library/aiko/smile-closeup-navy.jpg",
+  "file:stories/media/library/aiko/smile-waving-vertical.jpg",
+  "file:stories/media/library/aiko/2024-red-cross-smile-vertical.jpg",
+  "wiki:愛子内親王",
+  "wiki:鴨場",
+  "web:愛子さま 埼玉鴨場 2025年12月17日 ブラウン 写真 => Princess Aiko in a brown jacket smiling outdoors at Saitama Kamoba diplomatic duck reception, clean press photo without TV text",
+  "web:愛子さま 埼玉鴨場 外交団 大使 握手 英語 写真 => Princess Aiko shaking hands warmly with foreign ambassadors at Saitama Kamoba in December 2025, clean press photo",
+  "web:愛子さま 鴨場 カモ 両手 放鳥 写真 => Princess Aiko gently holding or releasing a wild duck with both hands on the grass at Kamoba, clean press photo",
+  "web:愛子さま 鴨場 笑顔 コート ブーツ 2025 写真 => full or upper-body press portrait of Princess Aiko in brown outfit at Saitama Kamoba, clean photo",
+  "web:愛子さま 左手首 白い糸 ラオス 鴨場 写真 => press photo showing the white Laotian blessing thread on Princess Aiko's left wrist",
+  "web:愛子さま ラオス公式訪問 バーシー 儀式 白い糸 2025年11月 写真 => Princess Aiko in Laos having white blessing threads tied around her wrist during traditional Baci ceremony, clean press photo",
+  "web:宮内庁 埼玉鴨場 越谷 池 カモ 写真 => tranquil pond and trees of the Imperial Household Agency Saitama Kamoba duck preserve in winter",
+  "web:野生 カモ 飛び立つ 羽ばたく 冬 空 写真 => a wild duck spreading its wings and flying up into a clear winter sky",
+  "web:愛子さま 国際親善 笑顔 拍手 写真 => Princess Aiko smiling gracefully surrounded by smiling diplomats or guests, clean press photo",
+  "music:file:stories/media/music/owner-flute-1-long.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "思わぬハプニング",
+   "era": "令和の国際親善",
+   "headline": "16か国の大使の前で\n飛び立たないカモ",
+   "lines": [
+    {
+     "text": "16か国の大使が見守る初めての単独公務で、愛子さまが放したカモが飛び立たないハプニングが起きました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "初の単独鴨場接待",
+   "era": "2025年12月 埼玉鴨場",
+   "headline": "通訳なしの英語で迎えた\n初めての単独接待",
+   "lines": [
+    {
+     "text": "2025年12月、埼玉鴨場で開かれた外交団の接待に、愛子さまは茶色の装いで初めてお一人で案内役として臨まれました。",
+     "say": "にせんにじゅうごねんじゅうにがつ、さいたまかもばでひらかれたがいこうだんのせったいに、あいこさまはちゃいろのよそおいで、はじめておひとりであんないやくとしてのぞまれました。"
+    },
+    "通訳を介さず、流暢な英語で一人ひとりと握手を交わされる姿に、会場は和やかな空気に包まれます。"
+   ]
+  },
+  {
+   "label": "芝生での気遣い",
+   "era": "放鳥の瞬間",
+   "headline": "カモに手を添えて尋ねた\n「大丈夫ですか？」",
+   "lines": [
+    "ところが放鳥の瞬間、両手からそっと放された野生のカモは空へ飛ばず、そのまま芝生に座り込んでしまいました。",
+    "張りつめた空気が流れる中、愛子さまはカモのそばに優しく手を添え、職員に「大丈夫ですか？」と静かに尋ねられたのです。"
+   ]
+  },
+  {
+   "label": "大使の温かな言葉",
+   "era": "ほどけた緊張",
+   "headline": "愛子さまが大好きだから\nそばにいたいのです",
+   "lines": [
+    "その温かな気遣いに場の緊張は一気にほどけ、そばにいた大使から思わずこんな声が上がりました。",
+    {
+     "text": "「カモは愛子さまが大好きだから、そばにいたいのですよ」。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "左手首の白い糸",
+   "era": "ラオスからの祈り",
+   "headline": "左手首に守られていた\nラオスの白い糸",
+   "lines": [
+    "実はこの日、カモを包んだ愛子さまの左手首には、1か月前のラオス訪問で現地の人々に結ばれた祈りの白い糸が、大切に守られたまま光っていました。"
+   ]
+  },
+  {
+   "label": "冬の空への羽ばたき",
+   "era": "温かい拍手",
+   "headline": "冬の空へ羽ばたいたカモと\n大使たちの拍手",
+   "lines": [
+    "改めて別のカモを両手で優しく送り出されると、今度は冬の空へ勢いよく羽ばたき、最初のカモも無事に飛び立っていきました。",
+    {
+     "text": "各国の大使たちから温かい拍手が湧き起こる中、ほっと胸をなでおろした愛子さまの笑顔が、冬の鴨場を優しく照らしていました。",
+     "say": "かっこくのたいしたちからあたたかいはくしゅがわきおこるなか、ほっとむねをなでおろしたあいこさまのえがおが、ふゆのかもばをやさしくてらしていました。"
+    }
+   ]
+  }
+ ]
+}

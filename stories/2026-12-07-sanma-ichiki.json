@@ -1,0 +1,106 @@
+{
+ "title": "会社を辞めようと悩む新人アナを救った明石家さんまの意外なひと言",
+ "issue": 185,
+ "style": "full",
+ "source": "ORICON NEWS（2026年12月5日『ライターズ！』市來玲奈アナ取材記事）、吉川圭三『人間・明石家さんま』（新潮社）ほか",
+ "date": "2026-12-07",
+ "stage": "find",
+ "kicker": "人物伝",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.3,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "wiki:明石家さんま",
+  "wiki:市來玲奈",
+  "wiki:日本テレビ放送網",
+  "web:明石家さんま 笑顔 スーツ 記者会見 写真 => portrait of Japanese comedian Sanma Akashiya smiling warmly in a suit at a press event, clean photo without TV subtitles",
+  "web:明石家さんま インタビュー 語る 表情 写真 => Sanma Akashiya speaking earnestly in an interview or stage event, clean press photograph",
+  "web:明石家さんま 舞台 イベント 全身 笑顔 写真 => vertical press photograph of Sanma Akashiya smiling on stage at an event, no TV telops",
+  "web:市來玲奈 アナウンサー 日本テレビ 会見 写真 => Nippon TV announcer Rena Ichiki in formal attire at a press conference, clean portrait",
+  "web:市來玲奈 アナウンサー 笑顔 イベント 取材 写真 => Rena Ichiki smiling warmly during an interview or press event, clean photograph",
+  "web:市來玲奈 行列のできる法律相談所 アシスタント 会見 写真 => Rena Ichiki as young announcer at a Nippon TV press photo session, clean photo",
+  "web:明石家さんま 後輩 芸人 共演 笑顔 イベント 写真 => Sanma Akashiya laughing together with fellow performers at a press event, clean photo",
+  "web:テレビ局 スタジオ 収録 カメラ 照明 写真 => clean photograph of a Japanese television studio floor with cameras and stage lights",
+  "web:日本テレビ 汐留 社屋 外観 写真 => exterior of Nippon TV headquarters building in Shiodome Tokyo",
+  "web:明石家さんま 70代 近影 笑顔 写真 => recent press photograph of Sanma Akashiya smiling energetically in his 70s, clean photo",
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3",
+  "music:Gymnopédie Satie piano"
+ ],
+ "scenes": [
+  {
+   "label": "新人を救ったひと言",
+   "era": "お笑い界の太陽",
+   "headline": "新人アナを救った\n意外なひと言",
+   "lines": [
+    {
+     "text": "失敗続きで会社を辞めようと悩んでいた新人アナウンサーを、明石家さんまは意外なひと言で救いました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "入社1年目の苦悩",
+   "era": "2018年 入社1年目",
+   "headline": "毎日辞めることばかり\n考えていた新人時代",
+   "lines": [
+    {
+     "text": "相手は日本テレビの市來玲奈アナウンサーです。入社1年目で人気番組『行列のできる法律相談所』を任されたものの、力不足に悩み、毎日辞めることばかり考えていました。",
+     "say": "あいてはにほんてれびのいちきれなアナウンサーです。にゅうしゃいちねんめでにんきばんぐみ『ぎょうれつのできるほうりつそうだんじょ』をまかされたものの、ちからぶそくになやみ、まいにちやめることばかりかんがえていました。"
+    },
+    "そんな落ち込む新人の目をまっすぐ見て、さんまは笑顔でこう声をかけたのです。"
+   ]
+  },
+  {
+   "label": "過大評価しているだけ",
+   "era": "肩の力を抜く言葉",
+   "headline": "自分のことを\n過大評価しているからや",
+   "lines": [
+    {
+     "text": "「落ち込むということは、自分のことを過大評価しているからや。そこまで達してない自分に落ち込んでるだけやで」。",
+     "quote": true
+    },
+    "無理に慰めるのではなく、肩の力をふっと抜かせるその言葉に救われ、彼女は二度と辞めたいと思わなくなりました。"
+   ]
+  },
+  {
+   "label": "決して怒らない理由",
+   "era": "さんまの流儀",
+   "headline": "怒る人は他人に\n期待し過ぎやねん",
+   "lines": [
+    "実はさんま自身、どれほど大きなミスをしたスタッフに対しても、決して怒らないことで知られています。",
+    "「俺は人に腹を立てるような器じゃあらへんし、そんなに偉くもない。怒る人は他人に期待し過ぎやねん」。"
+   ]
+  },
+  {
+   "label": "8年後に数えた回数",
+   "era": "2026年 特番収録",
+   "headline": "司会席に戻ったのは\n片手で数えるほど",
+   "lines": [
+    {
+     "text": "「あの言葉はずっと心に生きています」と語る市來は、8年後、71歳になったさんまの隣で特番の司会を務め、ある数をそっと数えていました。",
+     "say": "「あのことばはずっとこころにいきています」とかたるいちきは、はちねんご、ななじゅういっさいになったさんまのとなりでとくばんのしかいをつとめ、あるかずをそっとかぞえていました。"
+    },
+    "3時間の収録で、さんまが自分の司会席に戻ってきた回数は、なんと片手で数えられるほどだったのです。"
+   ]
+  },
+  {
+   "label": "変わらない背中",
+   "era": "トークはキャッチボール",
+   "headline": "自分から歩み寄る\n変わらない背中",
+   "lines": [
+    "どんなゲストにも同じ熱量で、いつも自分からどんどん近づいていってしまう。",
+    "「トークはキャッチボールやで」と笑いながら相手の目を見て話すその背中は、あの日から少しも変わっていませんでした。"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "title": "「自分だけ腹いっぱい食っている」と25万人に囲まれた昭和天皇の食卓",
+ "issue": 184,
+ "style": "story",
+ "source": "藤田尚徳『侍従長の回想』、入江相政『入江相政日記』、1946年5月食糧メーデーおよびラジオ放送記録ほか",
+ "date": "2026-12-07",
+ "stage": "find",
+ "kicker": "皇室の物語",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "file:stories/media/library/showa-tenno/postwar-reading-microphone.jpg",
+  "file:stories/media/library/showa-tenno/visiting-repatriates-ward.jpg",
+  "file:stories/media/library/showa-tenno/junko-women-children.jpg",
+  "file:stories/media/library/showa-tenno/junko-young-men.jpg",
+  "file:stories/media/library/postwar-1945/ration-rice-line.jpg",
+  "file:stories/media/library/postwar-1945/woman-pumpkin-harvest.jpg",
+  "file:stories/media/library/tokyo-postwar/nihonbashi-shirokiya-ruins.jpg",
+  "file:stories/media/library/kokyo/nijubashi-old-photo.jpg",
+  "wiki:飯米獲得人民大会",
+  "wiki:昭和天皇",
+  "wiki:藤田尚徳",
+  "wiki:日本国憲法",
+  "web:昭和天皇 1946 背広 帽子 巡幸 肖像 写真 => Emperor Showa Hirohito in a civilian suit in 1946, face clear in upper half, clean archival photograph",
+  "web:昭和天皇 戦後 肖像 カラー化 写真 => colorized postwar portrait of Emperor Showa Hirohito in a suit, face clear",
+  "web:食糧メーデー 1946年5月19日 皇居前広場 25万人 写真 => huge crowd of protesters with banners in front of the Imperial Palace Plaza in Tokyo in May 1946",
+  "web:朕はタラフク食ってるぞ 汝人民飢えて死ね プラカード 1946 写真 => famous 1946 Tokyo food protest placard in archival black-and-white photograph",
+  "web:食糧メーデー 坂下門 皇居 群衆 1946 写真 => protesters gathered at a gate of the Imperial Palace in Tokyo in 1946",
+  "web:終戦直後 食糧難 雑炊 代用食 黒パン 配給 1946 写真 => austere postwar Japanese ration meal of gruel or bread in 1946",
+  "web:終戦直後 闇市 白米 東京 1946 写真 => busy postwar black market stalls in Tokyo in 1946, archival black-and-white photo",
+  "web:昭和天皇 ラジオ放送 1946年5月24日 マイク 食糧危機 => Emperor Showa standing before a radio microphone in 1946, archival photograph",
+  "web:GHQ 放出食糧 小麦粉 缶詰 配給 1946 写真 => Allied occupation emergency food release sacks of flour or cans distributed in Tokyo in 1946",
+  "web:日本国憲法公布記念祝賀都民大会 1946年11月3日 皇居前広場 馬車 10万人 写真 => cheering crowd of 100,000 welcoming Emperor Showa's horse-drawn carriage at the Imperial Palace Plaza on November 3 1946",
+  "music:file:stories/media/music/owner-flute-1-long.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "二十五万人の包囲",
+   "era": "1946年5月",
+   "headline": "二十五万人に\n囲まれた皇居",
+   "lines": [
+    {
+     "text": "敗戦の翌年、昭和天皇は「自分だけ腹いっぱい食っている」と怒号を上げる二十五万人に皇居を囲まれました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "食糧メーデー",
+   "era": "1946年5月19日",
+   "headline": "皇室の台所を\n見せろという怒号",
+   "lines": [
+    "1946年5月、食糧難の東京で「自分はたらふく食っているぞ、人民は飢えて死ね」と書かれた看板まで掲げられます。",
+    "群衆の一部は宮中の門へ押し寄せ、「皇室の台所を見せろ」と詰め寄りました。"
+   ]
+  },
+  {
+   "label": "雑炊と黒パン",
+   "era": "宮中の献立",
+   "headline": "野草の雑炊と\n配給の黒パン",
+   "lines": [
+    "ところが当時の皇室の献立は、芋の茎や野草を混ぜた雑炊と、配給の硬い黒パンだけでした。",
+    "側近が健康を案じて闇市の白米を勧めても、天皇は首を振っていたのです。"
+   ]
+  },
+  {
+   "label": "闇の物を拒む",
+   "era": "冬の執務室",
+   "headline": "わたしだけ闇の物を\n口にはできない",
+   "lines": [
+    "「国民が飢えているときに、わたしだけ闇の物を口にできるはずがない」。",
+    "真冬の執務室でも暖房を止めさせ、献上された食料まで孤児たちへ回させていました。"
+   ]
+  },
+  {
+   "label": "五日後のラジオ",
+   "era": "1946年5月24日",
+   "headline": "群衆を責めず立った\nラジオのマイク",
+   "lines": [
+    "質素な台所を見せられた代表者たちは言葉を失い、静かに引き揚げていきます。",
+    "それでも天皇は群衆を一切責めず、五日後、自らラジオのマイクの前に立ちました。"
+   ]
+  },
+  {
+   "label": "家族のように",
+   "era": "食糧危機の打開",
+   "headline": "家族のように\n分け合ってほしい",
+   "lines": [
+    {
+     "text": "「飢えた人々を救うため、国中が家族のように食べ物を分け合ってほしい」。",
+     "say": "「うえたひとびとをすくうため、くにじゅうがかぞくのようにたべものをわけあってほしい」。",
+     "quote": true
+    },
+    "その直後、占領軍も緊急食糧を大量に放出し、東京は餓死の危機を免れました。"
+   ]
+  },
+  {
+   "label": "半年後の広場",
+   "era": "1946年11月",
+   "headline": "怒号の広場を埋めた\n十万人の歓声",
+   "lines": [
+    {
+     "text": "半年後、怒号と赤旗に埋まっていた皇居前広場を埋め尽くしたのは、馬車の天皇に歓声を送る十万人の人波でした。",
+     "say": "はんとしご、どごうとあかはたにうまっていたこうきょまえひろばをうめつくしたのは、ばしゃのてんのうにかんせいをおくるじゅうまんにんのひとなみでした。"
+    }
+   ]
+  }
+ ]
+}

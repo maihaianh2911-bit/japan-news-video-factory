@@ -1,0 +1,106 @@
+{
+ "title": "前日に96球を投げた山本由伸がワールドシリーズ最終戦で見せた中0日の覚悟",
+ "issue": 186,
+ "style": "full",
+ "source": "Full-Count、スポニチ、MLB公式（2025年11月2日 ワールドシリーズ第7戦 ドジャース対ブルージェイズ報道）ほか",
+ "date": "2026-12-07",
+ "stage": "find",
+ "kicker": "球界秘話",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.3,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "wiki:山本由伸",
+  "wiki:デーブ・ロバーツ",
+  "wiki:大谷翔平",
+  "wiki:ロジャーズ・センター",
+  "web:山本由伸 ドジャース マウンド 投球 真剣 写真 => Yoshinobu Yamamoto pitching fiercely on the mound in Los Angeles Dodgers uniform, clean sports press photograph without TV scorebug",
+  "web:山本由伸 ワールドシリーズ 2025 第7戦 投球 写真 => Yoshinobu Yamamoto pitching in Game 7 of the 2025 World Series in Dodgers road grey jersey, clean press photo",
+  "web:山本由伸 ガッツポーズ 咆哮 ドジャース 写真 => Yoshinobu Yamamoto pumping his fist in celebration on the mound for the Dodgers, clean high-res photo",
+  "web:山本由伸 ロバーツ監督 抱擁 ワールドシリーズ 写真 => Dodgers manager Dave Roberts hugging Yoshinobu Yamamoto on the field, clean Reuters or AP press photo",
+  "web:デーブ・ロバーツ 監督 ドジャース 会見 笑顔 写真 => Los Angeles Dodgers manager Dave Roberts speaking at a press conference or in dugout, clean photo",
+  "web:山本由伸 ワールドシリーズ MVP トロフィー 笑顔 写真 => Yoshinobu Yamamoto smiling with the World Series MVP trophy in Dodgers championship gear, clean press photo",
+  "web:大谷翔平 山本由伸 ドジャース ワールドシリーズ 祝福 写真 => Shohei Ohtani and Yoshinobu Yamamoto celebrating together in Dodgers uniform, clean press photo",
+  "web:大谷翔平 ドジャース インタビュー 笑顔 写真 => Shohei Ohtani smiling during an interview in Dodgers uniform, clean press photo",
+  "web:ロジャーズ・センター トロント 満員 観客 球場 写真 => packed baseball stadium crowd at Rogers Centre in Toronto",
+  "web:山本由伸 ドジャース ポートレート 帽子 写真 => clean vertical sports portrait of Yoshinobu Yamamoto in Dodgers cap and uniform",
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "中0日の覚悟",
+   "era": "2025年 ワールドシリーズ",
+   "headline": "前日96球から見せた\n最終戦の覚悟",
+   "lines": [
+    {
+     "text": "前日に96球を投げたばかりの山本由伸が、ワールドシリーズ最終戦で見せた覚悟にアメリカ中が震えました。",
+     "say": "ぜんじつにきゅうじゅうろっきゅうをなげたばかりのやまもとよしのぶが、ワールドシリーズさいしゅうせんでみせたかくごにアメリカじゅうがふるえました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "9回裏の緊急登板",
+   "era": "第7戦 9回裏",
+   "headline": "サヨナラ負け寸前の\nマウンドへ",
+   "lines": [
+    {
+     "text": "ブルージェイズとの第7戦、9回裏1アウト一・二塁というサヨナラ負け寸前の場面で、ドジャースは中0日の山本をマウンドへ送ります。",
+     "say": "ブルージェイズとのだいななせん、きゅうかいうらいちアウトいちにるいというサヨナラまけすんぜんのばめんで、ドジャースはなかゼロにちのやまもとをマウンドへおくります。"
+    },
+    "直後に満塁の危機を背負いながらも気迫で断ち切ると、続く延長10回もわずか3人で完璧に抑え込みました。"
+   ]
+  },
+  {
+   "label": "たったひと言の返答",
+   "era": "延長11回へ",
+   "headline": "異例の3イニング目へ\n迷わぬ「大丈夫」",
+   "lines": [
+    "しかし勝負はまだ決まりません。疲労を案じたロバーツ監督が声をかけると、山本は迷わず日本語でたったひと言こう返しました。",
+    {
+     "text": "「大丈夫」。異例の3イニング目へ向かうその言葉に、監督はすべてを託します。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "胴上げ投手とMVP",
+   "era": "延長11回裏の決着",
+   "headline": "シリーズ3勝で掴んだ\n世界一とMVP",
+   "lines": [
+    {
+     "text": "11回に味方が勝ち越すと、その裏、再び1アウト一・三塁のピンチを招きながら、最後の打者をダブルプレーに仕留めて世界一を決めました。",
+     "say": "じゅういっかいにみかたがかちこすと、そのうら、ふたたびいちアウトいちさんるいのピンチをまねきながら、さいごのだしゃをダブルプレーにしとめてせかいいちをきめました。"
+    },
+    "シリーズ3登板で3勝、防御率1.02という圧倒的な投球で、日本人として16年ぶりとなるシリーズMVPに選ばれます。"
+   ]
+  },
+  {
+   "label": "指揮官の絶賛",
+   "era": "歓喜のグラウンド",
+   "headline": "監督が抱きしめて称えた\n史上最高の投手",
+   "lines": [
+    "歓喜のグラウンドで彼を抱きしめたロバーツ監督は、「これほど信念と投球を兼ね備えた選手は見たことがない。史上最高の投手だ」と絶賛しました。"
+   ]
+  },
+  {
+   "label": "大谷翔平の賛辞",
+   "era": "敵地からの拍手",
+   "headline": "世界一の投手へ送られた\n惜しみない拍手",
+   "lines": [
+    "大谷翔平も、「世界一の投手だとみんなが思っている」と最大級の賛辞を送ります。",
+    "96球を投げた翌日に最後のマウンドまで立ち続けた右腕に、敵地のスタンドからも惜しみない拍手が送られていました。"
+   ]
+  }
+ ]
+}

@@ -69,6 +69,7 @@ của **mọi kênh cùng nội dung**: Hoàng gia Nhật (kênh 1, 7, 13, 14), 
 | 02/12/2026 | 戦争孤児の寺で涙を流した昭和天皇 | Thiên hoàng Chiêu Hòa thăm chùa Intsū-ji nuôi trẻ mồ côi ở Saga (1949): bé gái cầm hai bài vị nói "con là con của Phật" khiến ông rơi nước mắt; dưới dốc, người đàn ông giấu dao gục khóc | #136 | `2026-12-02-showa-insuji` |
 | 02/12/2026 | 終戦の声を奪おうとした反乱軍（宮城事件） | Đêm 14–15/8/1945 (sự kiện Kyūjō): sĩ quan trẻ giết sư đoàn trưởng, chiếm Hoàng cung để cướp đĩa ghi âm lời tuyên bố đầu hàng của Thiên hoàng Chiêu Hòa; thị thần Tokugawa giấu đĩa trong két giữa đống giấy tờ, bị một trung sĩ đánh ngất để cứu mạng; trưa 15/8 giọng nói vang khắp Nhật | #144 | `2026-12-02-kyujo-jiken` |
 | 05/12/2026 | 二・二六事件「自ら近衛師団を率いる」と言った昭和天皇 | Biến cố 2.26 (1936): lần duy nhất Thiên hoàng Chiêu Hòa nổi giận bảo vệ Thị tùng trưởng Suzuki Kantarō, đòi tự dẫn Sư đoàn Cận vệ dẹp loạn; 9 năm sau cùng Thủ tướng Suzuki kết thúc chiến tranh | #171 | `2026-12-04-showa-226` |
+| 07/12/2026 | 「自分だけ腹いっぱい食っている」と25万人に囲まれた昭和天皇の食卓 | Tháng 5/1946 (食糧メーデー), 25 vạn người đói vây Hoàng cung đòi xem bếp ăn của Thiên hoàng Chiêu Hòa: mâm cháo rau dại và bánh mì đen, lời từ chối gạo chợ đen, buổi phát thanh chưa từng có và 10 vạn người reo hò nửa năm sau | #184 | `2026-12-07-showa-shokuryo` |
 
 ## Sao, người nổi tiếng — kênh 3, Chuyện đời sao Nhật (30 video)
 
@@ -162,6 +163,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 02/12/2026 | あなたに褒められたくて 高倉健と母 | Takakura Ken cả đời đóng phim chỉ để được mẹ khen, mẹ chưa từng khen; không kịp đưa tang, cắn xương mẹ; cuối sách gọi mẹ | #140 | `2026-12-02-takakura-haha` |
 | 02/12/2026 | 「売名ですか？」と聞かれた杉良太郎の答え | Sugi Ryotaro bị phóng viên hỏi có phải làm từ thiện để nổi tiếng không: "Tất nhiên là để nổi tiếng"; chuyện năm 15 tuổi các cụ chắp tay; 79 tuổi vẫn nấu cà ri ở Noto | #150 | `2026-12-02-sugi-baimei` |
 | 05/12/2026 | 大御所・志村けんが浜田雅功にだけ頭を叩かせた本当の理由 | Huyền thoại hài Shimura Ken chỉ cho phép một mình đàn em Hamada Masatoshi (Downtown) đánh đầu mình: vì trước mọi buổi quay Hamada luôn một mình tới phòng nghỉ cúi đầu chào lễ phép | #173 | `2026-12-05-shimura-hamada` |
+| 07/12/2026 | 会社を辞めようと悩む新人アナを救った明石家さんまの意外なひと言 | Nữ phát thanh viên tân binh Ichiki Rena định bỏ nghề năm đầu vì áp lực được Akashiya Sanma cứu bằng một câu nói bất ngờ; 8 năm sau dẫn cạnh Sanma tuổi 71 và đếm số lần ông quay về bục MC | #185 | `2026-12-07-sanma-ichiki` |
 
 ## Doanh nhân, chính trị gia (ĐÃ DỪNG 3/12/2026 — trước là kênh 7, không ghi video mới vào đây) (7 video)
 
@@ -290,6 +292,7 @@ Luật: block "Người nổi tiếng C … — CHANNEL 10" (1 trận / 1 khoả
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 05/12/2026 | 敵地4万人の大ブーイングを一瞬で黙らせた大谷翔平の振る舞い | Ohtani đáp trả tiếng la ó tại Toronto bằng cú home run | #179 | `2026-12-05-ohtani-booing` |
+| 07/12/2026 | 前日に96球を投げた山本由伸がワールドシリーズ最終戦で見せた中0日の覚悟 | Yamamoto Yoshinobu vừa ném 96 quả hôm trước vẫn lên gò nghỉ 0 ngày ở ván 7 World Series 2025, đáp một chữ "Daijobu" với HLV Roberts rồi ném hết hiệp 11 đưa Dodgers vô địch và giành MVP | #186 | `2026-12-07-yamamoto-ws-rento` |
 
 ## Kênh 11 — Lòng tốt của người Nhật (từ 5/12/2026: người thường Nhật tử tế qua mắt khách nước ngoài — 知られざる日本の輝き) (0 video)
 
@@ -306,6 +309,7 @@ Luật: block "Hoàng gia 3 … — CHANNEL 13". Bảng "Vụ án chấn động
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 05/12/2026 | 救急車が迫った瞬間、天皇ご夫妻の車列が見せた予想外の対応 | Năm 2023, xe cứu thương hú còi phía sau đoàn xe hộ tống Thiên hoàng Naruhito và Hoàng hậu Masako: xe cảnh sát dẫn đầu rồi cả xe Ngự dụng gắn huy hiệu hoa cúc tấp vào lề dừng hẳn nhường đường; ý nguyện "ưu tiên tính mạng người dân hơn việc đi lại của chúng tôi" | #181 | `2026-12-05-heika-kyukyusha` |
+| 07/12/2026 | 16か国の大使が見守る鴨場接待で起きたハプニングと愛子さまの神対応 | Tháng 12/2025 tại Saitama Kamoba, lần đầu Công chúa Aiko một mình đón đoàn ngoại giao 16 nước bằng tiếng Anh không cần phiên dịch: chú vịt trời không chịu bay, câu hỏi "Có sao không ạ?" hóa giải căng thẳng và sợi chỉ trắng cầu phúc từ Lào trên cổ tay trái | #187 | `2026-12-07-aiko-kamoba` |
 
 ## Kênh 14 — Người hùng giữa lằn sinh tử (từ 5/12/2026: quyết định sinh tử & người hùng đời thực — もちもちラボ) (1 video)
 
