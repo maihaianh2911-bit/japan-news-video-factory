@@ -2535,5 +2535,22 @@
     "seconds": 168.2
    }
   ]
+ },
+ {
+  "k": 16,
+  "query": "file:stories/media/2026-12-07-michiko-masako-2016/s-10-1.jpg",
+  "results": [
+   {
+    "title": "s-10-1.jpg",
+    "page": "",
+    "width": 1152,
+    "height": 1712,
+    "license": "",
+    "license_url": "",
+    "artist": "朝日新聞（asahi.com）",
+    "description": "composed from other pictures: stories/media/2026-12-07-michiko-masako-2016/s-10-1.jpg",
+    "file": "16-1.jpg"
+   }
+  ]
  }
 ]
