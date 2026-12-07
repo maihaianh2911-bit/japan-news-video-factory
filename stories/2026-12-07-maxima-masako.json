@@ -1,119 +1,291 @@
 {
- "title": "11年間も海外公務から離れていた雅子さまを動かしたマキシマ王妃の電話",
- "issue": 189,
- "style": "magazine",
- "kicker": "皇室秘話",
- "source": "宮内庁発表、女性自身（2026年1月27日・6月9日）、週刊女性PRIME（2026年6月21日）、毎日新聞（2026年6月10日）ほか",
- "date": "2026-12-07",
- "stage": "find",
- "voice": 2.4,
- "pace": {
-  "speed": 1.25,
-  "line_pause": 0.05,
-  "scene_pause": 0.15
- },
- "fx": {
-  "motion": true,
-  "depth": true,
-  "text": true,
-  "face": true,
-  "enhance": true
- },
- "searches": [
-  "file:stories/media/library/masako/car-window-tired.jpg",
-  "file:stories/media/library/masako/teal-suit-desk.jpg",
-  "file:stories/media/library/masako-aiko/child-aiko-laughing-mother.jpg",
-  "file:stories/media/library/naruhito-masako/2019-official-portrait-standing.jpg",
-  "file:stories/media/library/masako/2019-parade-smile-waving-flags.jpg",
-  "wiki:マクシマ・ソレギエタ",
-  "wiki:皇后雅子",
-  "wiki:ヘット・ロー宮殿",
-  "web:雅子さま マキシマ王妃 笑顔 並ぶ 写真 => Empress Masako and Queen Maxima of the Netherlands smiling warmly side by side, clean press photo without TV text",
-  "web:雅子さま 2006 オランダ 静養 愛子さま マキシマ 写真 => Crown Princess Masako and young Princess Aiko welcomed by Dutch royals in the Netherlands in August 2006, clean press photo",
-  "web:雅子さま 2013 オランダ 国王即位式 笑顔 手を振る 写真 => Crown Princess Masako smiling and waving brightly in Amsterdam at the 2013 Dutch inauguration, clean press photo",
-  "web:雅子さま 2014 オランダ国王夫妻 宮中晩餐会 笑顔 写真 => Crown Princess Masako smiling in formal gown welcoming the Dutch King and Queen Maxima in Tokyo 2014, clean press photo",
-  "web:マキシマ王妃 雅子さま ハグ チークキス 2019 即位礼 写真 => Queen Maxima of the Netherlands warmly embracing Empress Masako at the 2019 Tokyo enthronement, clean press photo",
-  "web:雅子さま 2026年6月 オランダ訪問 ロイヤルブルー スーツ 写真 => Empress Masako in a royal blue suit with white piping arriving in the Netherlands in June 2026, clean press photo",
-  "web:天皇皇后両陛下 オランダ国王夫妻 マキシマ王妃 2026 記念撮影 写真 => Emperor Naruhito and Empress Masako smiling together with King Willem-Alexander and Queen Maxima in June 2026, clean press photo",
-  "music:file:stories/media/music/owner-flute-1-long.mp3"
- ],
- "scenes": [
-  {
-   "label": "オランダからの電話",
-   "era": "2013年",
-   "headline": "11年ぶりの一歩を支えた\n王妃からの直接の電話",
-   "lines": [
-    {
-     "text": "11年間も海外公務から離れていた雅子さまの背中を押したのは、オランダ王妃からの直接の電話でした。",
-     "say": "11年間も海外公務から離れていたマサコさまの背中を押したのは、オランダ王妃からの直接の電話でした。",
-     "quote": true
-    }
-   ]
+  "title": "11年間も海外公務から離れていた雅子さまを動かしたマキシマ王妃の電話",
+  "issue": 189,
+  "style": "magazine",
+  "kicker": "皇室秘話",
+  "source": "宮内庁発表、女性自身（2026年1月27日・6月9日）、週刊女性PRIME（2026年6月21日）、毎日新聞（2026年6月10日）ほか",
+  "date": "2026-12-07",
+  "stage": "render",
+  "voice": 2.4,
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
   },
-  {
-   "label": "2006年の静養",
-   "era": "重圧からの避難",
-   "headline": "厳しい報道の中で招かれた\nオランダ王室の離宮",
-   "lines": [
-    {
-     "text": "適応障害の療養で厳しい報道が続いていた2006年、オランダ王室は雅子さまと幼い愛子さまを王室の離宮へ静養に招きます。",
-     "say": "適応障害の療養で厳しい報道が続いていた2006年、オランダ王室はマサコさまと幼いアイコさまを王室の離宮へ静養に招きます。"
-    },
-    "現地で温かく寄り添ったのが、同じ民間出身として結婚時に批判を経験していたマキシマ妃でした。"
-   ]
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
   },
-  {
-   "label": "11年目の迷い",
-   "era": "2013年春",
-   "headline": "体調の不安と視線の中で\n揺れていた参列への迷い",
-   "lines": [
+  "searches": [
+    "file:stories/media/library/masako/car-window-tired.jpg",
+    "file:stories/media/library/masako/teal-suit-desk.jpg",
+    "file:stories/media/library/masako-aiko/child-aiko-laughing-mother.jpg",
+    "file:stories/media/library/naruhito-masako/2019-official-portrait-standing.jpg",
+    "file:stories/media/library/masako/2019-parade-smile-waving-flags.jpg",
+    "wiki:マクシマ・ソレギエタ",
+    "wiki:皇后雅子",
+    "wiki:ヘット・ロー宮殿",
+    "web:雅子さま マキシマ王妃 笑顔 並ぶ 写真 => Empress Masako and Queen Maxima of the Netherlands smiling warmly side by side, clean press photo without TV text",
+    "web:雅子さま 2006 オランダ 静養 愛子さま マキシマ 写真 => Crown Princess Masako and young Princess Aiko welcomed by Dutch royals in the Netherlands in August 2006, clean press photo",
+    "web:雅子さま 2013 オランダ 国王即位式 笑顔 手を振る 写真 => Crown Princess Masako smiling and waving brightly in Amsterdam at the 2013 Dutch inauguration, clean press photo",
+    "web:雅子さま 2014 オランダ国王夫妻 宮中晩餐会 笑顔 写真 => Crown Princess Masako smiling in formal gown welcoming the Dutch King and Queen Maxima in Tokyo 2014, clean press photo",
+    "web:マキシマ王妃 雅子さま ハグ チークキス 2019 即位礼 写真 => Queen Maxima of the Netherlands warmly embracing Empress Masako at the 2019 Tokyo enthronement, clean press photo",
+    "web:雅子さま 2026年6月 オランダ訪問 ロイヤルブルー スーツ 写真 => Empress Masako in a royal blue suit with white piping arriving in the Netherlands in June 2026, clean press photo",
+    "web:天皇皇后両陛下 オランダ国王夫妻 マキシマ王妃 2026 記念撮影 写真 => Emperor Naruhito and Empress Masako smiling together with King Willem-Alexander and Queen Maxima in June 2026, clean press photo",
+    "music:file:stories/media/music/owner-flute-1-long.mp3"
+  ],
+  "scenes": [
     {
-     "text": "それから7年後の2013年、実に11年も公式の海外訪問から遠ざかっていた雅子さまは、オランダ国王の即位式への招待に体調への不安と厳しい視線の中で深く迷われます。",
-     "say": "それから7年後の2013年、実に11年も公式の海外訪問から遠ざかっていたマサコさまは、オランダ国王の即位式への招待に体調への不安と厳しい視線の中で深く迷われます。"
-    }
-   ]
-  },
-  {
-   "label": "直接の電話",
-   "era": "親友の言葉",
-   "headline": "ぜひオランダに\nいらしてください",
-   "lines": [
-    {
-     "text": "その時、マキシマ妃が慣例を超えて雅子さまへ直接電話をかけ、「ぜひオランダにいらしてください」と語りかけたといわれます。",
-     "say": "その時、マキシマ妃が慣例を超えてマサコさまへ直接電話をかけ、「ぜひオランダにいらしてください」と語りかけたといわれます。",
-     "quote": true
+      "label": "オランダからの電話",
+      "era": "2013年",
+      "headline": "11年ぶりの一歩を支えた\n王妃からの直接の電話",
+      "lines": [
+        {
+          "text": "11年間も海外公務から離れていた雅子さまの背中を押したのは、オランダ王妃からの直接の電話でした。",
+          "say": "11年間も海外公務から離れていたマサコさまの背中を押したのは、オランダ王妃からの直接の電話でした。",
+          "quote": true
+        }
+      ],
+      "photo": [
+        {
+          "pick": "11-15",
+          "focus": [
+            0.5,
+            0.25
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "6-1",
+          "focus": [
+            0.5,
+            0.25
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Mở bằng gương mặt rạng rỡ của bà Masako, rồi chân dung Hoàng hậu Máxima, người gọi điện."
     },
     {
-     "text": "その一言に勇気を得て海を渡った雅子さまは、11年ぶりの海外公務で輝くような笑顔を取り戻されました。",
-     "say": "その一言に勇気を得て海を渡ったマサコさまは、11年ぶりの海外公務で輝くような笑顔を取り戻されました。"
-    }
-   ]
-  },
-  {
-   "label": "晩餐会と即位礼",
-   "era": "2014年・2019年",
-   "headline": "11年ぶりの晩餐会と\n即位礼での温かい抱擁",
-   "lines": [
-    {
-     "text": "翌年に王妃が来日した際も、雅子さまは11年ぶりに宮中晩餐会へ出席してその思いに応えられます。",
-     "say": "翌年に王妃が来日した際も、マサコさまは11年ぶりに宮中バンサンカイへ出席してその思いに応えられます。"
+      "label": "2006年の静養",
+      "era": "重圧からの避難",
+      "headline": "厳しい報道の中で招かれた\nオランダ王室の離宮",
+      "lines": [
+        {
+          "text": "適応障害の療養で厳しい報道が続いていた2006年、オランダ王室は雅子さまと幼い愛子さまを王室の離宮へ静養に招きます。",
+          "say": "適応障害の療養で厳しい報道が続いていた2006年、オランダ王室はマサコさまと幼いアイコさまを王室の離宮へ静養に招きます。"
+        },
+        "現地で温かく寄り添ったのが、同じ民間出身として結婚時に批判を経験していたマキシマ妃でした。"
+      ],
+      "photo": [
+        {
+          "pick": "10-3",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "10-8",
+          "focus": [
+            0.72,
+            0.37
+          ],
+          "move": "close-up"
+        },
+        {
+          "pick": "6-13",
+          "focus": [
+            0.5,
+            0.25
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "dip",
+      "why": "Năm 2006: gia đình Thái tử và bé Aiko ở Hà Lan, rồi bà Máxima cười thân thiện."
     },
     {
-     "text": "2019年の令和の即位礼では、来日したマキシマ王妃が皇后となられた雅子さまを強く抱きしめ、頬を寄せて祝福しました。",
-     "say": "2019年のレイワの即位礼では、来日したマキシマ王妃が皇后となられたマサコさまを強く抱きしめ、ほおを寄せて祝福しました。"
-    }
-   ]
-  },
-  {
-   "label": "12年ぶりの再会",
-   "era": "2026年6月",
-   "headline": "鮮やかな青の装いで果たした\n親友との笑顔の再会",
-   "lines": [
+      "label": "11年目の迷い",
+      "era": "2013年春",
+      "headline": "体調の不安と視線の中で\n揺れていた参列への迷い",
+      "lines": [
+        {
+          "text": "それから7年後の2013年、実に11年も公式の海外訪問から遠ざかっていた雅子さまは、オランダ国王の即位式への招待に体調への不安と厳しい視線の中で深く迷われます。",
+          "say": "それから7年後の2013年、実に11年も公式の海外訪問から遠ざかっていたマサコさまは、オランダ国王の即位式への招待に体調への不安と厳しい視線の中で深く迷われます。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "2-1",
+          "focus": [
+            0.5,
+            0.2
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "6-2",
+          "focus": [
+            0.59,
+            0.42
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "1-1",
+          "focus": [
+            0.45,
+            0.4
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Năm 2013: bà Masako lặng lẽ, vợ chồng Vua Hà Lan trên ban công, rồi bà Masako mệt mỏi trong xe."
+    },
     {
-     "text": "そして2026年6月、オランダを再訪された雅子さまは鮮やかな青い装いで王妃と12年ぶりに対面し、苦しい時代を救った親友と笑顔で語り合われました。",
-     "say": "そして2026年6月、オランダを再訪されたマサコさまは鮮やかな青い装いで王妃と12年ぶりに対面し、苦しい時代を救った親友と笑顔で語り合われました。"
+      "label": "直接の電話",
+      "era": "親友の言葉",
+      "headline": "ぜひオランダに\nいらしてください",
+      "lines": [
+        {
+          "text": "その時、マキシマ妃が慣例を超えて雅子さまへ直接電話をかけ、「ぜひオランダにいらしてください」と語りかけたといわれます。",
+          "say": "その時、マキシマ妃が慣例を超えてマサコさまへ直接電話をかけ、「ぜひオランダにいらしてください」と語りかけたといわれます。",
+          "quote": true
+        },
+        {
+          "text": "その一言に勇気を得て海を渡った雅子さまは、11年ぶりの海外公務で輝くような笑顔を取り戻されました。",
+          "say": "その一言に勇気を得て海を渡ったマサコさまは、11年ぶりの海外公務で輝くような笑顔を取り戻されました。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "6-21",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "6-17",
+          "focus": [
+            0.5,
+            0.25
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "11-1",
+          "focus": [
+            0.5,
+            0.15
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "11-2",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Cú điện thoại của bà Máxima, rồi bà Masako tươi cười ở lễ đăng quang Amsterdam 2013."
+    },
+    {
+      "label": "晩餐会と即位礼",
+      "era": "2014年・2019年",
+      "headline": "11年ぶりの晩餐会と\n即位礼での温かい抱擁",
+      "lines": [
+        {
+          "text": "翌年に王妃が来日した際も、雅子さまは11年ぶりに宮中晩餐会へ出席してその思いに応えられます。",
+          "say": "翌年に王妃が来日した際も、マサコさまは11年ぶりに宮中バンサンカイへ出席してその思いに応えられます。"
+        },
+        {
+          "text": "2019年の令和の即位礼では、来日したマキシマ王妃が皇后となられた雅子さまを強く抱きしめ、頬を寄せて祝福しました。",
+          "say": "2019年のレイワの即位礼では、来日したマキシマ王妃が皇后となられたマサコさまを強く抱きしめ、ほおを寄せて祝福しました。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "12-1",
+          "focus": [
+            0.6,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "13-1",
+          "focus": [
+            0.6,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "9-14",
+          "focus": [
+            0.5,
+            0.25
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Tiệc cung đình có bà Masako đeo huân chương Hà Lan, rồi cái ôm của bà Máxima năm 2019."
+    },
+    {
+      "label": "12年ぶりの再会",
+      "era": "2026年6月",
+      "headline": "鮮やかな青の装いで果たした\n親友との笑顔の再会",
+      "lines": [
+        {
+          "text": "そして2026年6月、オランダを再訪された雅子さまは鮮やかな青い装いで王妃と12年ぶりに対面し、苦しい時代を救った親友と笑顔で語り合われました。",
+          "say": "そして2026年6月、オランダを再訪されたマサコさまは鮮やかな青い装いで王妃と12年ぶりに対面し、苦しい時代を救った親友と笑顔で語り合われました。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "14-12",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "punch-in"
+        },
+        {
+          "pick": "15-4",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "9-13",
+          "focus": [
+            0.95,
+            0.3
+          ],
+          "move": "fall"
+        }
+      ],
+      "cut": "fade",
+      "why": "Kết: tháng 6/2026 bà Masako áo xanh sang Hà Lan, gặp lại vợ chồng Vua và bà Máxima."
     }
-   ]
+  ],
+  "music": {
+    "pick": "16-1",
+    "volume": 0.7
   }
- ]
 }
