@@ -1,0 +1,127 @@
+{
+ "title": "批判の渦中にいた雅子さまを支えたエリザベス女王の招待",
+ "issue": 188,
+ "style": "magazine",
+ "kicker": "皇室秘話",
+ "source": "宮内庁公表文書（令和4年皇后陛下お誕生日に際してのご感想、令和6年英国ご訪問前記者会見）、女性自身（2024年7月9日号）、毎日新聞（2024年6月28日）、nippon.com ほか",
+ "date": "2026-12-07",
+ "stage": "find",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "file:stories/media/library/masako/car-window-tired.jpg",
+  "file:stories/media/library/masako/teal-suit-desk.jpg",
+  "file:stories/media/library/masako/1987-mofa-black-white.jpg",
+  "file:stories/media/library/masako/1989-oxford-trench-coat.jpg",
+  "file:stories/media/library/naruhito/1984-oxford-library-smile.jpg",
+  "file:stories/media/library/naruhito-masako/2019-official-portrait-standing.jpg",
+  "file:stories/media/library/masako/2022-london-funeral-veil.jpg",
+  "file:stories/media/library/naruhito-masako/2024-oxford-close-smile.jpg",
+  "wiki:エリザベス2世",
+  "wiki:皇后雅子",
+  "wiki:バッキンガム宮殿",
+  "wiki:聖ジョージ礼拝堂",
+  "web:エリザベス女王 優しい笑顔 ポートレート 写真 => Queen Elizabeth II smiling warmly in formal attire, clean press portrait without text",
+  "web:天皇皇后両陛下 エリザベス女王 国葬 2022 ウェストミンスター寺院 写真 => Emperor Naruhito and Empress Masako in black mourning attire at Queen Elizabeth II's state funeral in London 2022, clean press photo",
+  "web:雅子さま 英国訪問 馬車パレード 白いドレス 2024 ロンドン 写真 => Empress Masako in a white lace dress and hat smiling in a royal horse-drawn carriage in London June 2024, clean press photo",
+  "web:天皇皇后両陛下 バッキンガム宮殿 晩餐会 チャールズ国王 2024 写真 => Emperor Naruhito and Empress Masako in white evening dress and tiara at Buckingham Palace State Banquet June 2024, clean press photo",
+  "web:天皇陛下 ウィンザー城 聖ジョージ礼拝堂 エリザベス女王 供花 2024 写真 => Emperor Naruhito arriving at St George's Chapel Windsor Castle in June 2024 to lay flowers at Queen Elizabeth II's tomb, clean press photo",
+  "web:ウィンザー城 聖ジョージ礼拝堂 外観 内観 写真 => St George's Chapel at Windsor Castle exterior or solemn stone interior, clean architectural photo",
+  "music:file:stories/media/music/owner-flute-1-long.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "海の向こうの招待",
+   "era": "2000年代半ば",
+   "headline": "批判の渦中に届いた\n英国女王からの招待",
+   "lines": [
+    {
+     "text": "療養中の雅子さまに批判が集まっていた頃、英国のエリザベス女王から密かに一通の招待が届いていました。",
+     "say": "療養中のマサコさまに批判が集まっていた頃、英国のエリザベス女王から密かに一通の招待が届いていました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "重圧と批判の渦",
+   "era": "2004年",
+   "headline": "適応障害の公表と\n連日の厳しい報道",
+   "lines": [
+    "2004年に適応障害が公表され公務を離れると、週刊誌は連日のように厳しい記事を書き立てます。",
+    {
+     "text": "かつて外交官として活躍した雅子さまは、出口の見えない重圧に苦しんでいました。",
+     "say": "かつて外交官として活躍したマサコさまは、出口の見えない重圧に苦しんでいました。"
+    }
+   ]
+  },
+  {
+   "label": "英国からの手紙",
+   "era": "2006年ごろ",
+   "headline": "しばらくこちらで\n療養されては",
+   "lines": [
+    "そんな苦境を気にかけていたのが、お二人が留学した英国のエリザベス女王です。",
+    {
+     "text": "女王は2006年ごろ、「しばらくこちらで療養されては」と、手紙で静養に招かれたといわれます。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "令和最初の招待状",
+   "era": "2019年",
+   "headline": "どの国よりも早かった\n国賓としての招待",
+   "lines": [
+    {
+     "text": "さらに令和が始まった2019年、どの国よりも早く両陛下を国賓に招いたのも女王でした。",
+     "say": "さらにレイワが始まった2019年、どの国よりも早く両陛下をコクヒンに招いたのも女王でした。"
+    },
+    {
+     "text": "長い療養を越えて皇后となられた雅子さまに、世界が温かく迎えるという後ろ盾を示したのです。",
+     "say": "長い療養を越えて皇后となられたマサコさまに、世界が温かく迎えるといううしろだてを示したのです。"
+    }
+   ]
+  },
+  {
+   "label": "異例の国葬参列",
+   "era": "2022年9月",
+   "headline": "慣例を超えて向かった\nロンドンの国葬",
+   "lines": [
+    "2022年に女王が亡くなると、両陛下は慣例を超えてロンドンの国葬へ参列されます。",
+    {
+     "text": "雅子さまも文書で、「お心の深さや知性を改めて感じ、心からの敬意と哀悼の気持ちを抱きました」と偲ばれました。",
+     "say": "マサコさまも文書で、「お心の深さや知性を改めて感じ、心からの敬意と哀悼の気持ちを抱きました」としのばれました。"
+    }
+   ]
+  },
+  {
+   "label": "悲願の英国訪問",
+   "era": "2024年6月",
+   "headline": "白いドレスで臨まれた\n悲願の馬車パレード",
+   "lines": [
+    {
+     "text": "そして2024年6月、引き継がれた招待で英国訪問が実現し、白いドレスの雅子さまは笑顔で馬車パレードに臨まれました。",
+     "say": "そして2024年6月、引き継がれた招待で英国訪問が実現し、白いドレスのマサコさまは笑顔で馬車パレードに臨まれました。"
+    }
+   ]
+  },
+  {
+   "label": "ウィンザー城の祈り",
+   "era": "感謝の供花",
+   "headline": "女王の眠る礼拝堂へ\n捧げた感謝の花",
+   "lines": [
+    "行事の後、陛下はウィンザー城の礼拝堂を訪れ、苦しい時代から二人を支え続けた女王の墓前に感謝の花を手向けられています。"
+   ]
+  }
+ ]
+}

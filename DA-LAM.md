@@ -259,7 +259,7 @@ nằm ở `doodle/stories/<tên>/story.json` và `doodle/remotion/src/` của `j
 | 2/12/2026 | 人の目が気になる人に起きている3つの錯覚 | Vì sao mình sợ ánh mắt người khác: hiệu ứng ánh đèn sân khấu, ảo giác trong suốt, sợ bị đánh giá thấp, kể qua một lần vấp lời trong cuộc họp | #143 | `2026-12-02-hitonome-sakkaku` (remix: `doodle/stories/hitonome-sakkaku`) |
 | 3/12/2026 | 嘘をつく人に、自分でボロを出させる6つの方法 | 6 cách khiến người nói dối tự lộ sơ hở khi không có bằng chứng, quanh một tình huống: người yêu nói "hôm nay tăng ca" (rút từ video tiếng Việt chủ kênh gửi, 123 s) | #153 | `2026-12-03-uso-boro` (remix: `doodle/stories/uso-boro`) |
 
-## Hậu trường Hoàng gia Nhật (từ 3/12/2026; trước là Doanh nghiệp) — kênh 7 (2 video)
+## Hậu trường Hoàng gia Nhật (từ 3/12/2026; trước là Doanh nghiệp) — kênh 7 (3 video)
 
 Kênh 7 từ 3/12/2026 (`CLAUDE.md` block 7H): hoàng gia Nhật, kể lại từ video dài chủ kênh gửi. Chuyện đã làm ở bảng
 "Hoàng gia Nhật" (kênh 1) thì không làm lại ở đây, và ngược lại.
@@ -268,6 +268,7 @@ Kênh 7 từ 3/12/2026 (`CLAUDE.md` block 7H): hoàng gia Nhật, kể lại t�
 | --- | --- | --- | --- | --- |
 | 03/12/2026 | 短すぎるベールの雅子さまを救った喜久子さま | Vụ khăn voan ngắn của bà Masako ở tang lễ Hoàng thái hậu Kōjun năm 2000; bà Kikuko (88 tuổi) thay khăn cho bà, rồi viết bênh bà khi Aiko ra đời (từ video 24 phút chủ kênh gửi) | #160 | `2026-12-03-veil-kikuko` |
 | 05/12/2026 | 批判の渦中で雅子さまを守り抜いた紀宮さまの会見 | Sayako lên tiếng về Masako trong thời gian dưỡng bệnh | #176 | `2026-12-05-sayako-2004-kaiken` |
+| 07/12/2026 | 批判の渦中にいた雅子さまを支えたエリザベス女王の招待 | Giữa tâm bão chỉ trích thời gian dưỡng bệnh, Nữ hoàng Anh Elizabeth II gửi thư mời bà Masako sang tĩnh dưỡng và là nguyên thủ đầu tiên gửi quốc thư mời thăm cấp Nhà nước thời Reiwa; lễ quốc tang 2022, chuyến thăm Anh 6/2024 và bó hoa cảm tạ tại nhà nguyện Windsor | #188 | `2026-12-07-elizabeth-masako` |
 
 ## Kênh 6 — Ký ức Shōwa (từ 4/12/2026: ký ức đời thường thời Shōwa — 今ならありえない昭和の〇〇4選) (1 video)
 
