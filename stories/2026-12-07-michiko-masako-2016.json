@@ -34,7 +34,8 @@
   "web:皇太子ご夫妻 雅子さま 2016 笑顔 車 写真 => Crown Prince Naruhito and Crown Princess Masako smiling warmly together around 2016, clean press photo",
   "web:宮内庁 庁舎 外観 皇居 写真 => Imperial Household Agency building inside Tokyo Imperial Palace grounds, clean press photo",
   "web:天皇皇后両陛下 上皇ご夫妻 笑顔 挨拶 写真 => Emperor Naruhito and Empress Masako smiling warmly with Emperor Emeritus Akihito and Empress Emerita Michiko, clean press photo",
-  "music:file:stories/media/music/owner-flute-1-long.mp3"
+  "music:file:stories/media/music/owner-flute-1-long.mp3",
+  "file:stories/media/2026-12-07-michiko-masako-2016/s-10-1.jpg"
  ],
  "scenes": [
   {
@@ -47,7 +48,28 @@
      "say": "「ミチコさまがマサコさまを別室で叱った」という週刊誌の記事に、宮内庁が異例の抗議文を公表しました。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "16-1",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "push-in",
+     "enhance": false
+    },
+    {
+     "pick": "13-5",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Mở bằng tấm ảnh bà Michiko và bà Masako cười bên nhau, rồi tòa nhà Cơ quan Nội chính Hoàng gia ra văn bản phản đối."
   },
   {
    "label": "祝宴をめぐる報道",
@@ -62,7 +84,43 @@
      "text": "少しずつ公務へ戻られていた雅子さまにとって、家族の不和を煽るような見出しはあまりに心ないものでした。",
      "say": "少しずつ公務へ戻られていたマサコさまにとって、家族の不和をあおるような見出しはあまりに心ないものでした。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "11-4",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "pan-right"
+    },
+    {
+     "pick": "3-1",
+     "focus": [
+      0.6,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "1-1",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "12-4",
+     "focus": [
+      0.55,
+      0.35
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "dip",
+   "why": "Tiệc mừng sinh nhật Thiên hoàng ở Hoàng cung, bà Michiko, rồi bà Masako đang dưỡng bệnh, dần trở lại công vụ."
   },
   {
    "label": "破られた沈黙",
@@ -77,7 +135,43 @@
      "text": "しかし今回ばかりは、懸命に療養を続ける雅子さまが傷つくことを深く案じ、宮内庁が異例の公表に踏み切ります。",
      "say": "しかし今回ばかりは、懸命に療養を続けるマサコさまが傷つくことを深く案じ、宮内庁が異例の公表に踏み切ります。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "8-23",
+     "focus": [
+      0.4,
+      0.35
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "8-6",
+     "focus": [
+      0.62,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "2-1",
+     "focus": [
+      0.5,
+      0.25
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "9-1",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "pan-left"
+    }
+   ],
+   "cut": "fade",
+   "why": "Bà Michiko lặng lẽ nhiều năm không phản bác, rồi lo cho bà Masako, Cơ quan Nội chính công bố."
   },
   {
    "label": "家族全員の証言",
@@ -88,7 +182,35 @@
      "text": "報道が出た直後、当時の皇太子さまだけでなく秋篠宮さまからも宮内庁長官へ、「お祝いの後も一度も席を立たずお居間で団らんし、帰り際も皆で一緒にお見送りした」と証言が寄せられました。",
      "say": "報道が出た直後、当時の皇太子さまだけでなくアキシノノミヤさまからも宮内庁長官へ、「お祝いの後も一度も席を立たずおいまで団らんし、帰り際も皆で一緒にお見送りした」と証言が寄せられました。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "10-2",
+     "focus": [
+      0.6,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "4-1",
+     "focus": [
+      0.5,
+      0.25
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "8-22",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "slide",
+   "why": "Lời xác nhận của Thái tử và Hoàng tử Akishino, cả gia đình quây quần đêm hôm đó."
   },
   {
    "label": "二本の公式文書",
@@ -103,7 +225,35 @@
      "text": "文書には、両陛下が日頃から雅子さまを温かく見守られていることへの感謝も記されていました。",
      "say": "文書には、両陛下が日頃からマサコさまを温かく見守られていることへの感謝も記されていました。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "13-20",
+     "focus": [
+      0.45,
+      0.45
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "9-6",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "10-1",
+     "focus": [
+      0.45,
+      0.3
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "flash",
+   "why": "Hai văn bản trên trang chủ Cơ quan Nội chính đòi rút bài, và lời cảm ơn vì đã luôn ân cần với bà Masako."
   },
   {
    "label": "守られた絆",
@@ -114,7 +264,31 @@
      "text": "家族全員が声を揃えて心ない報道から雅子さまを守り抜いたあの日から時が流れ、皇后となられた雅子さまは今も温かな絆の中で歩まれています。",
      "say": "家族全員が声を揃えて心ない報道からマサコさまを守り抜いたあの日から時が流れ、皇后となられたマサコさまは今も温かな絆の中で歩まれています。"
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "12-3",
+     "focus": [
+      0.55,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "10-11",
+     "focus": [
+      0.5,
+      0.25
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Kết: bà Masako nay là Hoàng hậu, trong vòng tay ấm áp của gia đình."
   }
- ]
+ ],
+ "music": {
+  "pick": "15-1",
+  "volume": 0.7
+ }
 }
