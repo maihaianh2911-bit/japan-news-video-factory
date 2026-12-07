@@ -4,7 +4,7 @@
  "style": "full",
  "source": "Full-Count、スポニチ、MLB公式（2025年11月2日 ワールドシリーズ第7戦 ドジャース対ブルージェイズ報道）ほか",
  "date": "2026-12-07",
- "stage": "find",
+ "stage": "render",
  "kicker": "球界秘話",
  "voice": 2.4,
  "pace": {
@@ -47,7 +47,27 @@
      "say": "ぜんじつにきゅうじゅうろっきゅうをなげたばかりのやまもとよしのぶが、ワールドシリーズさいしゅうせんでみせたかくごにアメリカじゅうがふるえました。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "14-6",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "6-7",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "move": "pan-right"
+    }
+   ],
+   "cut": "fade",
+   "why": "Mở bằng gương mặt Yamamoto áo xám World Series, rồi cú ném dồn hết sức."
   },
   {
    "label": "9回裏の緊急登板",
@@ -59,7 +79,43 @@
      "say": "ブルージェイズとのだいななせん、きゅうかいうらいちアウトいちにるいというサヨナラまけすんぜんのばめんで、ドジャースはなかゼロにちのやまもとをマウンドへおくります。"
     },
     "直後に満塁の危機を背負いながらも気迫で断ち切ると、続く延長10回もわずか3人で完璧に抑え込みました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "13-2",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "pan-left"
+    },
+    {
+     "pick": "5-9",
+     "focus": [
+      0.72,
+      0
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "6-14",
+     "focus": [
+      0.75,
+      0.4
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "6-18",
+     "focus": [
+      0.7,
+      0.3
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "hard",
+   "why": "Sân khách Toronto chật kín, Yamamoto bước lên gò, ném, rồi đập tay thoát hiểm."
   },
   {
    "label": "たったひと言の返答",
@@ -71,7 +127,35 @@
      "text": "「大丈夫」。異例の3イニング目へ向かうその言葉に、監督はすべてを託します。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "9-3",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "14-8",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "7-11",
+     "focus": [
+      0.5,
+      0.25
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "dip",
+   "why": "HLV Roberts lo lắng hỏi, Yamamoto đáp một câu rồi lại ra gò."
   },
   {
    "label": "胴上げ投手とMVP",
@@ -83,7 +167,43 @@
      "say": "じゅういっかいにみかたがかちこすと、そのうら、ふたたびいちアウトいちさんるいのピンチをまねきながら、さいごのだしゃをダブルプレーにしとめてせかいいちをきめました。"
     },
     "シリーズ3登板で3勝、防御率1.02という圧倒的な投球で、日本人として16年ぶりとなるシリーズMVPに選ばれます。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "6-1",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "6-9",
+     "focus": [
+      0.45,
+      0.3
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "10-19",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "10-4",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "flash",
+   "why": "Cú ném cuối, cú nhảy ăn mừng chức vô địch, rồi cúp MVP."
   },
   {
    "label": "指揮官の絶賛",
@@ -91,7 +211,27 @@
    "headline": "監督が抱きしめて称えた\n史上最高の投手",
    "lines": [
     "歓喜のグラウンドで彼を抱きしめたロバーツ監督は、「これほど信念と投球を兼ね備えた選手は見たことがない。史上最高の投手だ」と絶賛しました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "8-7",
+     "focus": [
+      0.7,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "8-5",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "fade",
+   "why": "Roberts ôm Yamamoto và khen hết lời."
   },
   {
    "label": "大谷翔平の賛辞",
@@ -100,7 +240,39 @@
    "lines": [
     "大谷翔平も、「世界一の投手だとみんなが思っている」と最大級の賛辞を送ります。",
     "96球を投げた翌日に最後のマウンドまで立ち続けた右腕に、敵地のスタンドからも惜しみない拍手が送られていました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "11-11",
+     "focus": [
+      0.6,
+      0.3
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "13-8",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "rise"
+    },
+    {
+     "pick": "10-18",
+     "focus": [
+      0.4,
+      0.3
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "dip",
+   "why": "Ohtani khen, khán đài sân khách vỗ tay, khép lại bằng Yamamoto giơ tay ăn mừng."
   }
- ]
+ ],
+ "music": {
+  "pick": "15-1",
+  "volume": 0.7
+ }
 }
