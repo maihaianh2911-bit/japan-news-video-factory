@@ -1,0 +1,118 @@
+{
+ "title": "批判の矢面に立ち続けて雅子さまの盾となった側近と遺された最後の手記",
+ "issue": 191,
+ "style": "magazine",
+ "kicker": "皇室秘話",
+ "source": "毎日新聞（2026年6月10日 小町恭士氏手記）、週刊女性PRIME（2026年7月12日）、宮内庁東宮大夫定例会見記録 ほか",
+ "date": "2026-12-07",
+ "stage": "find",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "file:stories/media/library/masako/car-window-tired.jpg",
+  "file:stories/media/library/masako/1987-mofa-black-white.jpg",
+  "file:stories/media/library/masako/teal-suit-desk.jpg",
+  "file:stories/media/library/naruhito-masako/2019-official-portrait-standing.jpg",
+  "file:stories/media/library/masako/pink-suit-smiling.jpg",
+  "file:stories/media/library/naruhito-masako/window-waving-close.jpg",
+  "wiki:小町恭士",
+  "wiki:皇后雅子",
+  "wiki:東宮御所",
+  "web:小町恭士 東宮大夫 会見 写真 => Kyoji Komachi former Grand Master of the Crown Prince's Household speaking calmly at a press briefing, clean press photo without TV text",
+  "web:雅子さま 2006 オランダ 静養 家族 笑顔 写真 => Crown Princess Masako smiling peacefully with her family during the 2006 recuperation stay in the Netherlands, clean press photo",
+  "web:赤坂御用地 東宮御所 緑 外観 写真 => lush green trees and tranquil gates of the Akasaka Estate in Tokyo, clean press photo",
+  "web:雅子さま 宮中晩餐会 笑顔 ドレス 復帰 写真 => Empress Masako smiling gracefully in formal gown, clean press photo",
+  "web:雅子さま 2026年6月 オランダ訪問 笑顔 手を振る 写真 => Empress Masako smiling warmly and waving during her June 2026 visit to the Netherlands, clean press photo",
+  "music:file:stories/media/music/owner-flute-1-long.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "遺された最後の手記",
+   "era": "2026年6月",
+   "headline": "雅子さまの「盾」となった\n元側近の最後の手記",
+   "lines": [
+    {
+     "text": "批判にさらされる雅子さまの「盾」となり続けた元側近が、亡くなる直前に一通の手記を遺していました。",
+     "say": "批判にさらされるマサコさまの「たて」となり続けた元側近が、亡くなる直前に一通の手記をのこしていました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "オランダでの出会い",
+   "era": "2006年の静養",
+   "headline": "オランダでの静養を陰で守った\n外務省の先輩",
+   "lines": [
+    {
+     "text": "外務省の先輩でもある小町恭士氏は、2006年に雅子さまがオランダで静養された際、現地の大使として静かな環境を守り抜いた人物です。",
+     "say": "外務省の先輩でもあるコマチキョウジ氏は、2006年にマサコさまがオランダで静養された際、現地の大使として静かな環境を守り抜いた人物です。"
+    },
+    {
+     "text": "適応障害の公表から2年後、ご家族が報道を離れて穏やかな時間を過ごせるよう、陰で奔走を続けました。",
+     "say": "適応障害の公表から2年後、ご家族が報道を離れて穏やかな時間を過ごせるよう、陰でほんそうを続けました。"
+    }
+   ]
+  },
+  {
+   "label": "会見での盾",
+   "era": "2011年 東宮大夫",
+   "headline": "毎週の記者会見で\n矢面に立ち続けた5年間",
+   "lines": [
+    {
+     "text": "その後、2011年に東宮大夫に就くと、週刊誌の厳しい報道が続く中で毎週のように記者会見の矢面に立ち続けます。",
+     "say": "その後、2011年にトウグウダイブにつくと、週刊誌の厳しい報道が続く中で毎週のように記者会見のやおもてに立ち続けます。"
+    },
+    {
+     "text": "公務への出欠を事前に追及されても、雅子さまに重圧がかからぬようぎりぎりまで盾となり、心ない記事には名指しで撤回を求めました。",
+     "say": "公務への出欠を事前に追及されても、マサコさまに重圧がかからぬようぎりぎりまでたてとなり、心ない記事には名指しで撤回を求めました。"
+    }
+   ]
+  },
+  {
+   "label": "静かな見守り",
+   "era": "2026年2月 逝去",
+   "headline": "退任後も遠くから見守った\n皇后としての歩み",
+   "lines": [
+    {
+     "text": "その支えの中で雅子さまは少しずつ公務へ戻られ、小町氏は退任後も皇后としての歩みを遠くから見守りながら、2026年2月に80歳でこの世を去りました。",
+     "say": "その支えの中でマサコさまは少しずつ公務へ戻られ、コマチ氏は退任後も皇后としての歩みを遠くから見守りながら、2026年2月に80歳でこの世を去りました。"
+    }
+   ]
+  },
+  {
+   "label": "4か月後の遺稿",
+   "era": "オランダ再訪の直前",
+   "headline": "旅立ちの直前に掲載された\n恩人からの手記",
+   "lines": [
+    {
+     "text": "4か月後の6月、雅子さまがオランダへ旅立たれる直前に、生前に託されていた手記が毎日新聞に掲載されます。",
+     "say": "4か月後の6月、マサコさまがオランダへ旅立たれる直前に、生前に託されていた手記が毎日新聞に掲載されます。"
+    },
+    "そこには、今も温かな交流が続いていることに、「大変心を動かされている」と万感の思いが綴られていました。"
+   ]
+  },
+  {
+   "label": "恩人への笑顔",
+   "era": "受け継がれた思い",
+   "headline": "心よりお喜び申し上げます\n恩人に届けた笑顔",
+   "lines": [
+    {
+     "text": "「オランダへのご訪問を心よりお喜び申し上げます」。恩人の最後の言葉に包まれるように、雅子さまは現地で輝くような笑顔を見せられました。",
+     "say": "「オランダへのご訪問を心よりお喜び申し上げます」。恩人の最後の言葉に包まれるように、マサコさまは現地で輝くような笑顔を見せられました。",
+     "quote": true
+    }
+   ]
+  }
+ ]
+}

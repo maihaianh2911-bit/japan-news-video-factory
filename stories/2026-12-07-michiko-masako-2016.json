@@ -1,0 +1,120 @@
+{
+ "title": "「美智子さまが雅子さまを叱った」という報道に宮内庁が出した異例の抗議文",
+ "issue": 190,
+ "style": "magazine",
+ "kicker": "皇室秘話",
+ "source": "宮内庁公式発表「『週刊文春』（平成28年1月21日号）の記事について（1）・（2）」（2016年1月15日）、朝日新聞、毎日新聞 ほか",
+ "date": "2026-12-07",
+ "stage": "find",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "file:stories/media/library/masako/car-window-tired.jpg",
+  "file:stories/media/library/masako/teal-suit-desk.jpg",
+  "file:stories/media/library/akihito-michiko/2009-waving-hat.jpg",
+  "file:stories/media/library/akishino/birthday-press-conference-vertical.jpg",
+  "file:stories/media/library/naruhito-masako/2019-official-portrait-standing.jpg",
+  "file:stories/media/library/masako/pink-suit-smiling.jpg",
+  "wiki:皇后雅子",
+  "wiki:上皇后美智子",
+  "wiki:宮内庁",
+  "web:雅子さま 美智子さま 笑顔 寄り添う 写真 => Empress Masako and Empress Emerita Michiko smiling warmly together, clean press photo without TV text",
+  "web:皇居 宮殿 外観 祝宴 写真 => Tokyo Imperial Palace formal entrance, clean press photo",
+  "web:皇太子ご夫妻 雅子さま 2016 笑顔 車 写真 => Crown Prince Naruhito and Crown Princess Masako smiling warmly together around 2016, clean press photo",
+  "web:宮内庁 庁舎 外観 皇居 写真 => Imperial Household Agency building inside Tokyo Imperial Palace grounds, clean press photo",
+  "web:天皇皇后両陛下 上皇ご夫妻 笑顔 挨拶 写真 => Emperor Naruhito and Empress Masako smiling warmly with Emperor Emeritus Akihito and Empress Emerita Michiko, clean press photo",
+  "music:file:stories/media/music/owner-flute-1-long.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "異例の公式抗議",
+   "era": "2016年1月",
+   "headline": "週刊誌の「叱責」報道に\n宮内庁が出した抗議文",
+   "lines": [
+    {
+     "text": "「美智子さまが雅子さまを別室で叱った」という週刊誌の記事に、宮内庁が異例の抗議文を公表しました。",
+     "say": "「ミチコさまがマサコさまを別室で叱った」という週刊誌の記事に、宮内庁が異例の抗議文を公表しました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "祝宴をめぐる報道",
+   "era": "事実無根の見出し",
+   "headline": "誕生日の祝宴の夜に\n別室へ呼び出したという記事",
+   "lines": [
+    {
+     "text": "発端は2016年1月、天皇誕生日の祝宴の後に、美智子さまが療養中の雅子さまを別室へ呼び出して叱責したと週刊誌が報じたことでした。",
+     "say": "発端は2016年1月、天皇誕生日の祝宴の後に、ミチコさまが療養中のマサコさまを別室へ呼び出して叱責したと週刊誌が報じたことでした。"
+    },
+    {
+     "text": "少しずつ公務へ戻られていた雅子さまにとって、家族の不和を煽るような見出しはあまりに心ないものでした。",
+     "say": "少しずつ公務へ戻られていたマサコさまにとって、家族の不和をあおるような見出しはあまりに心ないものでした。"
+    }
+   ]
+  },
+  {
+   "label": "破られた沈黙",
+   "era": "雅子さまへの配慮",
+   "headline": "長年守ってきた沈黙と\n療養中の雅子さまへの思い",
+   "lines": [
+    {
+     "text": "美智子さまは長年、ご自身への誤解を招く記事が出ても一切反論せず、静かに沈黙を守り続けてこられました。",
+     "say": "ミチコさまは長年、ご自身への誤解を招く記事が出ても一切反論せず、静かに沈黙を守り続けてこられました。"
+    },
+    {
+     "text": "しかし今回ばかりは、懸命に療養を続ける雅子さまが傷つくことを深く案じ、宮内庁が異例の公表に踏み切ります。",
+     "say": "しかし今回ばかりは、懸命に療養を続けるマサコさまが傷つくことを深く案じ、宮内庁が異例の公表に踏み切ります。"
+    }
+   ]
+  },
+  {
+   "label": "家族全員の証言",
+   "era": "当夜の真実",
+   "headline": "一度も席を立たず\n皆でお見送りした夜",
+   "lines": [
+    {
+     "text": "報道が出た直後、当時の皇太子さまだけでなく秋篠宮さまからも宮内庁長官へ、「お祝いの後も一度も席を立たずお居間で団らんし、帰り際も皆で一緒にお見送りした」と証言が寄せられました。",
+     "say": "報道が出た直後、当時の皇太子さまだけでなくアキシノノミヤさまからも宮内庁長官へ、「お祝いの後も一度も席を立たずおいまで団らんし、帰り際も皆で一緒にお見送りした」と証言が寄せられました。"
+    }
+   ]
+  },
+  {
+   "label": "二本の公式文書",
+   "era": "2016年1月15日",
+   "headline": "全くの事実無根として\n求められた即時撤回",
+   "lines": [
+    {
+     "text": "宮内庁はホームページに二本の文書を並べ、「別室で話した事実は一切なく、全くの事実無根」と記事の即時撤回を強く求めます。",
+     "quote": true
+    },
+    {
+     "text": "文書には、両陛下が日頃から雅子さまを温かく見守られていることへの感謝も記されていました。",
+     "say": "文書には、両陛下が日頃からマサコさまを温かく見守られていることへの感謝も記されていました。"
+    }
+   ]
+  },
+  {
+   "label": "守られた絆",
+   "era": "令和の今へ",
+   "headline": "家族全員で退けた報道と\n受け継がれた温かな絆",
+   "lines": [
+    {
+     "text": "家族全員が声を揃えて心ない報道から雅子さまを守り抜いたあの日から時が流れ、皇后となられた雅子さまは今も温かな絆の中で歩まれています。",
+     "say": "家族全員が声を揃えて心ない報道からマサコさまを守り抜いたあの日から時が流れ、皇后となられたマサコさまは今も温かな絆の中で歩まれています。"
+    }
+   ]
+  }
+ ]
+}
