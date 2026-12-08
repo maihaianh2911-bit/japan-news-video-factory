@@ -5,7 +5,7 @@
   "kicker": "皇室秘話",
   "source": "宮内庁公式記録（平成20年2月皇太子殿下お誕生日に際しての記者会見）、PRESIDENT Online（2026年5月6日）、朝日新聞、毎日新聞 ほか",
   "date": "2026-12-07",
-  "stage": "find",
+  "stage": "render",
   "voice": 2.4,
   "pace": {
     "speed": 1.25,
@@ -141,13 +141,14 @@
       ],
       "photo": [
         {
-          "pick": "13-17",
+          "pick": "16-1",
           "move": "push-in",
           "focus": [
             0.5,
             0.15
           ],
-          "fit": "contain"
+          "fit": "contain",
+          "enhance": false
         },
         {
           "pick": "5-1",
@@ -252,13 +253,14 @@
           "fit": "contain"
         },
         {
-          "pick": "13-3",
+          "pick": "17-1",
           "move": "push-in",
           "focus": [
             0.5,
             0.2
           ],
-          "fit": "contain"
+          "fit": "contain",
+          "enhance": false
         },
         {
           "pick": "14-8",
