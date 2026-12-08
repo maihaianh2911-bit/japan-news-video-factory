@@ -287,14 +287,16 @@ def deliver(path, folder):
     """The finished video and its caption from the renders branch, named by the story's channel."""
     number, name, title = story_channel(path)
     story = story_name(path)
+    # a drawn video (channel 8, doodle/stories/<name>/story.json) is published as ve-<name>/ on the renders branch
+    published = f"ve-{story}" if Path(path).name == "story.json" else story
     folder = Path(folder)
     folder.mkdir(parents=True, exist_ok=True)
     saved = []
     for file, target in (("video.mp4", f"kenh{number}-{story}.mp4"), ("caption.txt", f"kenh{number}-{story}-caption.txt")):
-        run = subprocess.run(["gh", "api", f"repos/{this_repo()}/contents/{story}/{file}?ref=renders",
+        run = subprocess.run(["gh", "api", f"repos/{this_repo()}/contents/{published}/{file}?ref=renders",
                               "-H", "Accept: application/vnd.github.raw"], capture_output=True)
         if run.returncode != 0 or not run.stdout:
-            sys.exit(f"could not take {story}/{file} from the renders branch: {run.stderr.decode(errors='replace')}")
+            sys.exit(f"could not take {published}/{file} from the renders branch: {run.stderr.decode(errors='replace')}")
         (folder / target).write_bytes(run.stdout)
         saved.append(folder / target)
     print(f"Kênh {number} · {name}\n{title}")
