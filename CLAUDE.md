@@ -143,7 +143,11 @@ as a card with a round mark and a name plate in the speaker's colour.
 - **`"text"` is what the speaker says, without the name and without the outer 「」** (the card shows the name; a name
   in the text would be read aloud). A line without `"who"` is the narrator's (the opening, the ending).
 - A scene may carry pictures (an illustration in a window between the title and the board); then every scene shows
-  one. Without pictures the board takes the whole page.
+  one. Without pictures the board takes the whole page. Supplied illustrations are wide (about 16:9, at least 1280
+  across), in `stories/media/<name>/` on `main` as `01.jpg`, `02.jpg`… in the order of the story. The window starts
+  under the title whatever its rows and ends at y 920; the board under it holds one or two cards at a time, and the
+  opening sentence is set in the largest type that stands inside it (both put right on 8/12/2026: with a two-row
+  title the picture lay over the title, and the opening sentence ran out of the small board).
 
 **`countdown` — channel 14.** The picture fills the screen; a clock at the top counts down to zero at the last word;
 the hook big in the middle (keywords red); white captions with yellow keywords.
@@ -167,7 +171,11 @@ the hook big in the middle (keywords red); white captions with yellow keywords.
 - A scene with a `"value"` is a card over its picture (`value` in white, `headline` big in yellow, a hit on the
   sound): a rule, a step, a choice. Its line is the quote that reads it.
 - The pictures (drawn or photographed, tall, at least 1080×1920) go to `stories/media/<name>/` on `main` when someone
-  supplies them; otherwise Claude searches.
+  supplies them, as `01.jpg`, `02.jpg`… in the order of the story; otherwise Claude searches. A 64-second video takes
+  about 16–20 of them (3–4 seconds each, the trial had 9 in 30 s). **Pictures made for the story are the main way of
+  this channel**: its stories are made-up situations, so a web search only finds pictures that fit loosely (on the
+  trial: stock photographs and two illustrations of different styles, and a station building for the first second
+  of a line about a man).
 - **Where a face may stand in this frame** (measured on the trial): the clock covers the top of the picture (to about
   0.18 of the height), the hook stands at 0.37–0.57 and the captions at 0.62–0.71. A face is kept between about 0.19
   and 0.61 of the height, on the first picture between 0.19 and 0.36 (over the hook); a supplied picture is drawn or

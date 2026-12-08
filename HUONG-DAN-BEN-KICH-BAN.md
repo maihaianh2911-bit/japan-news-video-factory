@@ -118,6 +118,11 @@ Phần chung của mọi file ở repo news:
   vào `text` thì máy sẽ đọc cả tên).
 - Dòng không có `"who"` là lời người kể (câu mở đầu, câu kết).
 - `kicker`: nhãn đỏ; `masthead`: tiêu đề, tối đa 45 chữ.
+- **Tranh minh họa (không bắt buộc).** Có tranh (vẽ hoặc AI) thì đẩy vào `stories/media/<tên>/` trên `main`, đặt tên
+  `01.jpg`, `02.jpg`… theo thứ tự truyện, ghi trong phiếu tranh nào cho cảnh nào. Tranh **ngang** (khoảng 16:9, rộng
+  ít nhất 1280), hiện trong ô giữa tiêu đề và bảng; bảng khi đó thấp hơn, chứa 1–2 lời thoại một lúc. Đã có tranh thì
+  **cảnh nào cũng phải có** (cảnh đọc trên 6 giây: 2 tranh), không tranh nào dùng 2 lần, cùng một nhân vật thì giữ
+  cùng một dáng vẻ ở mọi tranh. Không có tranh thì bảng chiếm cả trang như bản thử ngày 8/12.
 
 ### 3.3 Kênh 14 — `countdown` (tình huống 60 giây)
 
@@ -143,9 +148,13 @@ Phần chung của mọi file ở repo news:
 - Cảnh có `"value"` là một **thẻ** đè lên ảnh (chữ `value` trắng, `headline` vàng to, có tiếng nhấn): dùng cho
   "Luật 1", "Bước 2", một lựa chọn. Dòng của cảnh đó là câu `quote` đọc thẻ.
 - `keywords`: chữ in vàng trong phụ đề, đỏ trong hook.
-- Ảnh nếu bên mày tự làm (vẽ hoặc AI): ảnh dọc ít nhất 1080×1920, đẩy vào `stories/media/<tên>/` trên `main`, ghi
-  trong phiếu ảnh nào cho cảnh nào. **Mặt nhân vật nên nằm ở khoảng 1/5 đến 3/5 chiều cao ảnh**: phía trên là đồng
-  hồ, phía dưới là phụ đề. Không đưa ảnh thì Claude tự tìm.
+- Ảnh nếu bên mày tự làm (vẽ hoặc AI): ảnh **dọc** ít nhất 1080×1920, đẩy vào `stories/media/<tên>/` trên `main`,
+  đặt tên `01.jpg`, `02.jpg`… theo thứ tự truyện, ghi trong phiếu ảnh nào cho cảnh nào. **Một video 64 giây cần
+  khoảng 16–20 ảnh**: mỗi ảnh hiện 3–4 giây, cảnh đọc trên 6 giây cần 2 ảnh, không ảnh nào dùng 2 lần, ảnh đầu rõ
+  mặt nhân vật chính và khớp câu mở đầu, cùng một nhân vật thì giữ cùng một dáng vẻ ở mọi ảnh, trong ảnh không có
+  chữ. **Mặt nhân vật nên nằm ở khoảng 1/5 đến 3/5 chiều cao ảnh**: phía trên là đồng hồ, phía dưới là phụ đề.
+  Không đưa ảnh thì Claude tự tìm trên mạng: ảnh tìm được chỉ khớp lỏng với truyện (truyện là tình huống tự kể,
+  không có ảnh thật của nó), nên ảnh làm riêng cho truyện là cách chính của kênh này.
 
 ### 3.4 Kênh 2, 3, 4, 5, 6, 10, 11 — cắt từ video chủ kênh gửi (`band`, nguồn dọc thì `full`)
 

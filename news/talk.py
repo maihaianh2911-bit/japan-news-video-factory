@@ -127,10 +127,14 @@ def setup(release, pictures):
     kind = R.style.talk
     BOARD = Board(kind=kind, pictures=bool(pictures) and kind == "2ch")
     title_foot = title_block(release)[1]
+    window = PICTURE
+    if BOARD.pictures:   # the window starts under the title, however many rows it has; its foot and the board stay
+        start = max(PICTURE[0], title_foot + 20)
+        window = (start, PICTURE[0] + PICTURE[1] - start)
     top = (PICTURE[0] + PICTURE[1] + 20) if BOARD.pictures else title_foot + 24
     head = 86 if kind == "bbs" else 0   # the green bar of the board
     BOARD.area = (X + 14, top + head + 12, PANEL_W - 28, FOOT - top - head - 24)
-    R.BOXES["talk"] = PICTURE
+    R.BOXES["talk"] = window
     page.cache_clear()
     card.cache_clear()
 
@@ -406,7 +410,10 @@ def draw_hook(frame, line, age, moment=1.0):
     """Before the first post: the narrator's line big on the empty board. The line that opens the video is there
     from the very first frame (common rule 13); a later one comes in."""
     left, top, width, height = BOARD.area
-    rows, size = fit(line, width - 80, 84, 7, 54)
+    for size in range(84, 43, -2):   # the largest type whose rows stand inside the board (a small one under a picture)
+        rows = R.wrap_lines(line, width - 80, face(size))
+        if len(rows) <= 7 and (size + 26) * len(rows) <= height - 40:
+            break
     step = size + 26
     y = top + (height - step * len(rows)) // 2
     layer = Image.new("RGBA", (R.W, R.H), (0, 0, 0, 0))
