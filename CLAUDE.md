@@ -180,8 +180,10 @@ The issue says which video of the box the story is cut from (the file's name).
   its story is made.
 
 **Channel 9** (`showa`) and **channel 1**: as their blocks below say (block 9; blocks 1 and 7H). **Channel 8** is made
-in `japan-remix-video-factory` (its `CLAUDE.md`): the script side pushes `doodle/stories/<name>/story.json` (`title`,
-`lines`) and `doodle/stories/<name>/caption.txt` there, and opens the issue in that repo with the same tool.
+in `japan-remix-video-factory` (the first section of its `CLAUDE.md`): the script side pushes
+`doodle/stories/<name>/story.json` (`title`, `issue`, `pace`, `lines`: each `{"text": …}` with an optional `"say"` and
+`"end": true` on the last line of a part) and `doodle/stories/<name>/caption.txt` there, opens the issue in that repo
+with the same tool, and measures with `python tools/readings.py doodle/stories/<name>` (aim at 64–65 s there).
 
 ### What Claude could not do on 8/12/2026
 - **The boxes of channels 1, 2, 4, 6, 10 and 11 do not exist yet, and the boxes of 3, 5 and 9 are published** (anyone

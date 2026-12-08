@@ -1,72 +1,164 @@
 {
-  "title": "［thử khung countdown］終電の電車で見知らぬ男性に怒鳴られた",
-  "date": "2026-12-08",
-  "stage": "find",
-  "trial": true,
-  "style": "countdown",
-  "clock": 30,
-  "kicker": "60秒の状況",
-  "keywords": [
-    "終電",
-    "怒鳴りつけ",
-    "無人駅",
-    "今すぐ降りろ",
-    "手首"
-  ],
-  "pace": {
-    "speed": 1.25,
-    "line_pause": 0.05,
-    "scene_pause": 0.15
-  },
-  "voice": 2.4,
-  "fx": {
-    "motion": true,
-    "text": true,
-    "enhance": true
-  },
-  "searches": [
-    "web:終電 車内 ガラガラ 夜 => an almost empty train car at night",
-    "web:電車 車内 夜 男性 座席 向かい => a middle-aged man sitting on a train seat at night",
-    "web:電車 居眠り イヤホン => a person dozing on a train seat with earphones",
-    "web:無人駅 夜 ホーム 電車 => a small empty station platform at night with a train",
-    "web:作業着 男性 立つ => a large man in work clothes standing",
-    "web:手首を掴む 腕 => a hand gripping another person's wrist",
-    "web:電車 ドア 閉まる 夜 ホーム => train doors closing at a dark platform at night",
-    "music:Satie Gnossienne piano"
-  ],
-  "scenes": [
+ "title": "［thử khung countdown］終電の電車で見知らぬ男性に怒鳴られた",
+ "date": "2026-12-08",
+ "stage": "render",
+ "trial": true,
+ "style": "countdown",
+ "clock": 30,
+ "kicker": "60秒の状況",
+ "keywords": [
+  "終電",
+  "怒鳴りつけ",
+  "無人駅",
+  "今すぐ降りろ",
+  "手首"
+ ],
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "voice": 2.4,
+ "fx": {
+  "motion": true,
+  "text": true,
+  "enhance": true
+ },
+ "searches": [
+  "web:終電 車内 ガラガラ 夜 => an almost empty train car at night",
+  "web:電車 車内 夜 男性 座席 向かい => a middle-aged man sitting on a train seat at night",
+  "web:電車 居眠り イヤホン => a person dozing on a train seat with earphones",
+  "web:無人駅 夜 ホーム 電車 => a small empty station platform at night with a train",
+  "web:作業着 男性 立つ => a large man in work clothes standing",
+  "web:手首を掴む 腕 => a hand gripping another person's wrist",
+  "web:電車 ドア 閉まる 夜 ホーム => train doors closing at a dark platform at night",
+  "music:Satie Gnossienne piano"
+ ],
+ "music": {
+  "pick": "8-1",
+  "volume": 0.7
+ },
+ "scenes": [
+  {
+   "label": "終電",
+   "headline": "終電の電車で",
+   "lines": [
     {
-      "label": "終電",
-      "headline": "終電の電車で",
-      "lines": [
-        {
-          "text": "終電間際のガラガラの電車で、向かいに座っていた見知らぬ中年男性が突然私を怒鳴りつけ、",
-          "quote": true
-        },
-        "人生最大の恐怖を味わいました。"
-      ]
+     "text": "終電間際のガラガラの電車で、向かいに座っていた見知らぬ中年男性が突然私を怒鳴りつけ、",
+     "quote": true
+    },
+    "人生最大の恐怖を味わいました。"
+   ],
+   "photo": [
+    {
+     "pick": "2-7",
+     "focus": [
+      0.2,
+      0.6
+     ],
+     "move": "punch-in"
     },
     {
-      "label": "うたた寝",
-      "headline": "端の席で",
-      "lines": [
-        "残業帰りで疲れ切っていた私は、車両の一番端の席でイヤホンをつけたまま目を閉じてうたた寝をしていたのです。"
-      ]
-    },
-    {
-      "label": "無人駅",
-      "headline": "今すぐ降りろ",
-      "lines": [
-        "すると次の小さな無人駅に停車した瞬間、向かいにいた作業着姿の大柄な男性が急に立ち上がり、",
-        "「おい！いい加減にしろ、今すぐ降りろ！」と私の手首を強く掴んで外へ無理やり引っ張りました。"
-      ]
-    },
-    {
-      "label": "ホーム",
-      "headline": "閉まるドア",
-      "lines": [
-        "突然の恐怖で声も出せないまま暗いホームへ引きずり出され、すぐ後ろで電車のドアが無情にも閉まってしまいます。"
-      ]
+     "pick": "1-5",
+     "focus": [
+      0.7,
+      0.5
+     ],
+     "move": "pan-left"
     }
-  ]
+   ],
+   "cut": "hard",
+   "why": "Mở bằng người đàn ông đang quát trên tàu, rồi sang toa tàu vắng tanh"
+  },
+  {
+   "label": "うたた寝",
+   "headline": "端の席で",
+   "lines": [
+    "残業帰りで疲れ切っていた私は、車両の一番端の席でイヤホンをつけたまま目を閉じてうたた寝をしていたのです。"
+   ],
+   "photo": [
+    {
+     "pick": "7-5",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "3-4",
+     "focus": [
+      0.34,
+      0.0
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Góc cuối toa tàu, rồi người đeo tai nghe nhắm mắt ngủ gật"
+  },
+  {
+   "label": "無人駅",
+   "headline": "今すぐ降りろ",
+   "lines": [
+    "すると次の小さな無人駅に停車した瞬間、向かいにいた作業着姿の大柄な男性が急に立ち上がり、",
+    "「おい！いい加減にしろ、今すぐ降りろ！」と私の手首を強く掴んで外へ無理やり引っ張りました。"
+   ],
+   "photo": [
+    {
+     "pick": "4-11",
+     "focus": [
+      0.42,
+      0.55
+     ],
+     "move": "pan-right"
+    },
+    {
+     "pick": "4-15",
+     "focus": [
+      0.43,
+      0.55
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "6-8",
+     "focus": [
+      0.62,
+      0.72
+     ],
+     "move": "punch-in"
+    }
+   ],
+   "cut": "flash",
+   "why": "Ga nhỏ không người, bóng người ở cửa tàu, rồi bàn tay nắm chặt cổ tay"
+  },
+  {
+   "label": "ホーム",
+   "headline": "閉まるドア",
+   "lines": [
+    "突然の恐怖で声も出せないまま暗いホームへ引きずり出され、すぐ後ろで電車のドアが無情にも閉まってしまいます。"
+   ],
+   "photo": [
+    {
+     "pick": "4-1",
+     "focus": [
+      0.25,
+      0.6
+     ],
+     "move": "pull-back"
+    },
+    {
+     "pick": "4-8",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "dip",
+   "why": "Sân ga tối, rồi đoàn tàu rời đi trong đêm"
+  }
+ ]
 }
