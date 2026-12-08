@@ -77,6 +77,9 @@ writes a script, how an issue is opened and how a picture may be used. Channel 1
 - **The picture library `stories/media/library/` stays** as it is.
 
 ### What the script side pushes: the story file of each frame
+(**The same in Vietnamese, for the script side to read: `HUONG-DAN-BEN-KICH-BAN.md` at the root of this repo.** A
+change of what a frame's story carries is written in both, in the same push.)
+
 Every story (the keys of "Story format, pictures and preview" hold): `title` (Japanese, not shown), `date`, `"stage":
 "script"`, `issue`, `style`, `"pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}`, `"voice": 2.4`, `fx`,
 `scenes` (each with `lines`: a sentence, or `{"text": …, "say": "<kana>"}`). No `searches`, no `photo`, no `music`:
