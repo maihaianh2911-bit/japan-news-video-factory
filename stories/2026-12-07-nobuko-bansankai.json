@@ -52,11 +52,12 @@
       "photo": [
         {
           "pick": "9-7",
-          "move": "punch-in",
+          "move": "push-in",
           "focus": [
             0.55,
             0.3
-          ]
+          ],
+          "fit": "contain"
         },
         {
           "pick": "10-5",
@@ -64,7 +65,8 @@
           "focus": [
             0.5,
             0.35
-          ]
+          ],
+          "fit": "contain"
         }
       ],
       "cut": "hard",
@@ -87,11 +89,12 @@
       "photo": [
         {
           "pick": "11-4",
-          "move": "pan-right",
+          "move": "push-in",
           "focus": [
             0.5,
             0.35
-          ]
+          ],
+          "fit": "contain"
         },
         {
           "pick": "10-8",
@@ -99,7 +102,8 @@
           "focus": [
             0.5,
             0.45
-          ]
+          ],
+          "fit": "contain"
         },
         {
           "pick": "11-5",
@@ -107,7 +111,8 @@
           "focus": [
             0.5,
             0.2
-          ]
+          ],
+          "fit": "contain"
         },
         {
           "pick": "9-14",
@@ -115,7 +120,8 @@
           "focus": [
             0.5,
             0.35
-          ]
+          ],
+          "fit": "contain"
         }
       ],
       "cut": "fade",
@@ -138,35 +144,39 @@
       "photo": [
         {
           "pick": "10-2",
-          "move": "fall",
+          "move": "push-in",
           "focus": [
             0.65,
             0.4
-          ]
+          ],
+          "fit": "contain"
         },
         {
           "pick": "13-2",
-          "move": "push-in",
+          "move": "pull-back",
           "focus": [
             0.75,
             0.3
-          ]
+          ],
+          "fit": "contain"
         },
         {
           "pick": "9-16",
-          "move": "punch-in",
-          "focus": [
-            0.5,
-            0.3
-          ]
-        },
-        {
-          "pick": "1-1",
           "move": "push-in",
           "focus": [
             0.5,
             0.3
-          ]
+          ],
+          "fit": "contain"
+        },
+        {
+          "pick": "1-1",
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "fit": "contain"
         }
       ],
       "cut": "dip",
@@ -193,15 +203,17 @@
           "focus": [
             0.5,
             0.25
-          ]
+          ],
+          "fit": "contain"
         },
         {
           "pick": "3-1",
-          "move": "push-in",
+          "move": "pull-back",
           "focus": [
             0.5,
             0.4
-          ]
+          ],
+          "fit": "contain"
         },
         {
           "pick": "12-8",
@@ -209,15 +221,17 @@
           "focus": [
             0.6,
             0.35
-          ]
+          ],
+          "fit": "contain"
         },
         {
           "pick": "13-14",
-          "move": "push-in",
+          "move": "pull-back",
           "focus": [
             0.5,
             0.35
-          ]
+          ],
+          "fit": "contain"
         }
       ],
       "cut": "fade",
@@ -245,15 +259,17 @@
             0.5,
             0.3
           ],
-          "enhance": false
+          "enhance": false,
+          "fit": "contain"
         },
         {
           "pick": "14-2",
-          "move": "push-in",
+          "move": "pull-back",
           "focus": [
             0.5,
             0.3
-          ]
+          ],
+          "fit": "contain"
         },
         {
           "pick": "14-7",
@@ -261,7 +277,8 @@
           "focus": [
             0.65,
             0.35
-          ]
+          ],
+          "fit": "contain"
         },
         {
           "pick": "14-4",
@@ -269,7 +286,8 @@
           "focus": [
             0.25,
             0.3
-          ]
+          ],
+          "fit": "contain"
         }
       ],
       "cut": "dip",
