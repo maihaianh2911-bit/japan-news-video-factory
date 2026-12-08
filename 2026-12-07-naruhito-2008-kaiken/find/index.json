@@ -1851,5 +1851,39 @@
     "seconds": 168.2
    }
   ]
+ },
+ {
+  "k": 16,
+  "query": "file:stories/media/2026-12-07-naruhito-2008-kaiken/s-2008-masako-aiko-walk.jpg",
+  "results": [
+   {
+    "title": "s-2008-masako-aiko-walk.jpg",
+    "page": "",
+    "width": 1194,
+    "height": 1712,
+    "license": "",
+    "license_url": "",
+    "artist": "女性自身 (j7p.jp)",
+    "description": "composed from other pictures: stories/media/2026-12-07-naruhito-2008-kaiken/s-2008-masako-aiko-walk.jpg",
+    "file": "16-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 17,
+  "query": "file:stories/media/2026-12-07-naruhito-2008-kaiken/s-2008-nyugakushiki.jpg",
+  "results": [
+   {
+    "title": "s-2008-nyugakushiki.jpg",
+    "page": "",
+    "width": 1366,
+    "height": 1712,
+    "license": "",
+    "license_url": "",
+    "artist": "女性自身 (j7p.jp)",
+    "description": "composed from other pictures: stories/media/2026-12-07-naruhito-2008-kaiken/s-2008-nyugakushiki.jpg",
+    "file": "17-1.jpg"
+   }
+  ]
  }
 ]
