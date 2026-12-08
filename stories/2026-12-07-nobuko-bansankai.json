@@ -1,113 +1,283 @@
 {
- "title": "宮中晩餐会の張りつめた席次で雅子さまと愛子さまを支えた信子さまの振る舞い",
- "issue": 192,
- "style": "magazine",
- "kicker": "皇室秘話",
- "source": "宮内庁公表（令和4年歌会始お歌解説）、女性自身（2025年3月27日・2026年1月5日・2月19日）、デイリー新潮 ほか",
- "date": "2026-12-07",
- "stage": "find",
- "voice": 2.4,
- "pace": {
-  "speed": 1.25,
-  "line_pause": 0.05,
-  "scene_pause": 0.15
- },
- "fx": {
-  "motion": true,
-  "depth": true,
-  "text": true,
-  "face": true,
-  "enhance": true
- },
- "searches": [
-  "file:stories/media/library/masako/pink-suit-smiling.jpg",
-  "file:stories/media/library/aiko/smile-closeup-navy.jpg",
-  "file:stories/media/library/masako/car-window-tired.jpg",
-  "file:stories/media/library/imperial-family/naruhito-aiko-masako-laughing.jpg",
-  "wiki:寛仁親王妃信子",
-  "wiki:皇后雅子",
-  "wiki:愛子内親王",
-  "wiki:彬子女王",
-  "web:寛仁親王妃信子 笑顔 ドレス 写真 => Princess Nobuko of Tomohito smiling warmly in formal attire, clean press photo without TV text",
-  "web:愛子さま 信子さま 宮中晩餐会 2025年3月 隣 笑顔 写真 => Princess Aiko and Princess Nobuko seated side by side smiling and talking warmly at the March 2025 Imperial Palace State Banquet, clean press photo",
-  "web:彬子さま 瑶子さま 宮中晩餐会 2025 写真 => Princess Akiko and Princess Yoko at an Imperial Palace ceremony or banquet, clean press photo",
-  "web:雅子さま 信子さま 歌会始 2020 並ぶ 写真 => Empress Masako and Princess Nobuko seated next to each other in formal gowns at the Utakai Hajime New Year Poetry Reading, clean press photo",
-  "web:信子さま 一般参賀 愛子さま 笑顔 手を振る 2026 写真 => Princess Nobuko and Princess Aiko smiling together on the Imperial Palace balcony at New Year greeting, clean press photo",
-  "web:天皇ご一家 信子さま 国風盆栽展 2026年2月 笑顔 写真 => Emperor Naruhito, Empress Masako, and Princess Aiko smiling warmly with Princess Nobuko at the Kokufu Bonsai Exhibition in February 2026, clean press photo",
-  "music:file:stories/media/music/owner-flute-1-long.mp3"
- ],
- "scenes": [
-  {
-   "label": "晩餐会の席次",
-   "era": "2025年3月 宮中晩餐会",
-   "headline": "張りつめた席次の中で\n会場を和ませた振る舞い",
-   "lines": [
-    {
-     "text": "実の娘たちと距離を置かれていた信子さまが、雅子さまの娘・愛子さまの隣で見せた振る舞いが注目を集めました。",
-     "say": "じつの娘たちと距離を置かれていたノブコさまが、マサコさまの娘・アイコさまの隣で見せた振る舞いが注目を集めました。",
-     "quote": true
-    }
-   ]
+  "title": "宮中晩餐会の張りつめた席次で雅子さまと愛子さまを支えた信子さまの振る舞い",
+  "issue": 192,
+  "style": "magazine",
+  "kicker": "皇室秘話",
+  "source": "宮内庁公表（令和4年歌会始お歌解説）、女性自身（2025年3月27日・2026年1月5日・2月19日）、デイリー新潮 ほか",
+  "date": "2026-12-07",
+  "stage": "find",
+  "voice": 2.4,
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
   },
-  {
-   "label": "母娘の深い溝",
-   "era": "宮中の緊張",
-   "headline": "実の娘たちとは離れた席と\n張りつめた空気",
-   "lines": [
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "file:stories/media/library/masako/pink-suit-smiling.jpg",
+    "file:stories/media/library/aiko/smile-closeup-navy.jpg",
+    "file:stories/media/library/masako/car-window-tired.jpg",
+    "file:stories/media/library/imperial-family/naruhito-aiko-masako-laughing.jpg",
+    "wiki:寛仁親王妃信子",
+    "wiki:皇后雅子",
+    "wiki:愛子内親王",
+    "wiki:彬子女王",
+    "web:寛仁親王妃信子 笑顔 ドレス 写真 => Princess Nobuko of Tomohito smiling warmly in formal attire, clean press photo without TV text",
+    "web:愛子さま 信子さま 宮中晩餐会 2025年3月 隣 笑顔 写真 => Princess Aiko and Princess Nobuko seated side by side smiling and talking warmly at the March 2025 Imperial Palace State Banquet, clean press photo",
+    "web:彬子さま 瑶子さま 宮中晩餐会 2025 写真 => Princess Akiko and Princess Yoko at an Imperial Palace ceremony or banquet, clean press photo",
+    "web:雅子さま 信子さま 歌会始 2020 並ぶ 写真 => Empress Masako and Princess Nobuko seated next to each other in formal gowns at the Utakai Hajime New Year Poetry Reading, clean press photo",
+    "web:信子さま 一般参賀 愛子さま 笑顔 手を振る 2026 写真 => Princess Nobuko and Princess Aiko smiling together on the Imperial Palace balcony at New Year greeting, clean press photo",
+    "web:天皇ご一家 信子さま 国風盆栽展 2026年2月 笑顔 写真 => Emperor Naruhito, Empress Masako, and Princess Aiko smiling warmly with Princess Nobuko at the Kokufu Bonsai Exhibition in February 2026, clean press photo",
+    "music:file:stories/media/music/owner-flute-1-long.mp3",
+    "file:stories/media/2026-12-07-nobuko-bansankai/s-bonsai-nobuko-aiko.jpg"
+  ],
+  "scenes": [
     {
-     "text": "6年ぶりに開かれた2025年3月の宮中晩餐会は、雅子さまが見守る中で愛子さまが初めて臨まれる大舞台でした。",
-     "say": "6年ぶりに開かれた2025年3月の宮中バンサンカイは、マサコさまが見守る中でアイコさまが初めて臨まれるおおぶたいでした。"
+      "label": "晩餐会の席次",
+      "era": "2025年3月 宮中晩餐会",
+      "headline": "張りつめた席次の中で\n会場を和ませた振る舞い",
+      "lines": [
+        {
+          "text": "実の娘たちと距離を置かれていた信子さまが、雅子さまの娘・愛子さまの隣で見せた振る舞いが注目を集めました。",
+          "say": "じつの娘たちと距離を置かれていたノブコさまが、マサコさまの娘・アイコさまの隣で見せた振る舞いが注目を集めました。",
+          "quote": true
+        }
+      ],
+      "photo": [
+        {
+          "pick": "9-7",
+          "move": "punch-in",
+          "focus": [
+            0.55,
+            0.3
+          ]
+        },
+        {
+          "pick": "10-5",
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "cut": "hard",
+      "why": "Mở đầu bằng ảnh rõ nhất của Nobuko đứng cạnh Aiko, ảnh động ngay từ khung đầu."
     },
     {
-     "text": "その会場には、長年続く確執から実の娘の彬子さまや瑶子さまと席を離され、一度も視線を合わせない信子さまの姿もありました。",
-     "say": "その会場には、長年続く確執からじつの娘のアキコさまやヨウコさまと席を離され、一度も視線を合わせないノブコさまの姿もありました。"
-    }
-   ]
-  },
-  {
-   "label": "隣の席からの一言",
-   "era": "初出席の緊張",
-   "headline": "緊張する愛子さまへ\n真っ先にかけた優しい声",
-   "lines": [
-    {
-     "text": "張りつめた空気が漂う中、着席したばかりの愛子さまが緊張で表情を硬くされた瞬間、左隣に座っていた信子さまが動きます。",
-     "say": "張りつめた空気が漂う中、着席したばかりのアイコさまが緊張で表情を硬くされた瞬間、ひだりどなりに座っていたノブコさまが動きます。"
+      "label": "母娘の深い溝",
+      "era": "宮中の緊張",
+      "headline": "実の娘たちとは離れた席と\n張りつめた空気",
+      "lines": [
+        {
+          "text": "6年ぶりに開かれた2025年3月の宮中晩餐会は、雅子さまが見守る中で愛子さまが初めて臨まれる大舞台でした。",
+          "say": "6年ぶりに開かれた2025年3月の宮中バンサンカイは、マサコさまが見守る中でアイコさまが初めて臨まれるおおぶたいでした。"
+        },
+        {
+          "text": "その会場には、長年続く確執から実の娘の彬子さまや瑶子さまと席を離され、一度も視線を合わせない信子さまの姿もありました。",
+          "say": "その会場には、長年続く確執からじつの娘のアキコさまやヨウコさまと席を離され、一度も視線を合わせないノブコさまの姿もありました。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "11-4",
+          "move": "pan-right",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        },
+        {
+          "pick": "10-8",
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        },
+        {
+          "pick": "11-5",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.2
+          ]
+        },
+        {
+          "pick": "9-14",
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Kể bối cảnh tiệc chiêu đãi rồi chuyển sang hai con gái và vẻ mặt lạnh của Nobuko."
     },
     {
-     "text": "信子さまは自ら優しく身を乗り出して話しかけ、愛子さまから満面の笑みを引き出して、中央で見守られていた雅子さまをも安心させたのです。",
-     "say": "ノブコさまは自ら優しく身を乗り出して話しかけ、アイコさまから満面の笑みを引き出して、中央で見守られていたマサコさまをも安心させたのです。"
-    }
-   ]
-  },
-  {
-   "label": "重なる境遇",
-   "era": "療養の痛みを知る妃",
-   "headline": "同じ療養の苦しみを越え\n母娘に寄り添う思い",
-   "lines": [
-    {
-     "text": "実は信子さまもかつて宮中での孤立から体調を崩して長い療養を経験し、誰よりも雅子さまの苦しみを理解されてきた方でした。",
-     "say": "実はノブコさまもかつて宮中での孤立から体調を崩して長い療養を経験し、誰よりもマサコさまの苦しみを理解されてきたかたでした。"
+      "label": "隣の席からの一言",
+      "era": "初出席の緊張",
+      "headline": "緊張する愛子さまへ\n真っ先にかけた優しい声",
+      "lines": [
+        {
+          "text": "張りつめた空気が漂う中、着席したばかりの愛子さまが緊張で表情を硬くされた瞬間、左隣に座っていた信子さまが動きます。",
+          "say": "張りつめた空気が漂う中、着席したばかりのアイコさまが緊張で表情を硬くされた瞬間、ひだりどなりに座っていたノブコさまが動きます。"
+        },
+        {
+          "text": "信子さまは自ら優しく身を乗り出して話しかけ、愛子さまから満面の笑みを引き出して、中央で見守られていた雅子さまをも安心させたのです。",
+          "say": "ノブコさまは自ら優しく身を乗り出して話しかけ、アイコさまから満面の笑みを引き出して、中央で見守られていたマサコさまをも安心させたのです。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "10-2",
+          "move": "fall",
+          "focus": [
+            0.65,
+            0.4
+          ]
+        },
+        {
+          "pick": "13-2",
+          "move": "push-in",
+          "focus": [
+            0.75,
+            0.3
+          ]
+        },
+        {
+          "pick": "9-16",
+          "move": "punch-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "pick": "1-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "cut": "dip",
+      "why": "Khoảnh khắc Nobuko quay sang nói chuyện, Aiko cười tươi, Masako yên lòng."
     },
     {
-     "text": "歌会始でも他家の皇族としては異例となる、愛子さまの成長を祝う和歌を詠み、ずっと母娘の味方であり続けたのです。",
-     "say": "ウタカイハジメでも他家の皇族としては異例となる、アイコさまの成長を祝う和歌を詠み、ずっとおやこの味方であり続けたのです。"
-    }
-   ]
-  },
-  {
-   "label": "ご一家の返礼",
-   "era": "2026年2月",
-   "headline": "色合いを揃えた装いで\nご一家が届けた感謝",
-   "lines": [
-    {
-     "text": "2026年2月、信子さまが名誉総裁に就かれた盆栽展には、当初は陛下お一人の予定を変え、雅子さまと愛子さまも揃って足を運ばれました。",
-     "say": "2026年2月、ノブコさまが名誉総裁につかれた盆栽展には、当初は陛下お一人の予定を変え、マサコさまとアイコさまも揃って足を運ばれました。"
+      "label": "重なる境遇",
+      "era": "療養の痛みを知る妃",
+      "headline": "同じ療養の苦しみを越え\n母娘に寄り添う思い",
+      "lines": [
+        {
+          "text": "実は信子さまもかつて宮中での孤立から体調を崩して長い療養を経験し、誰よりも雅子さまの苦しみを理解されてきた方でした。",
+          "say": "実はノブコさまもかつて宮中での孤立から体調を崩して長い療養を経験し、誰よりもマサコさまの苦しみを理解されてきたかたでした。"
+        },
+        {
+          "text": "歌会始でも他家の皇族としては異例となる、愛子さまの成長を祝う和歌を詠み、ずっと母娘の味方であり続けたのです。",
+          "say": "ウタカイハジメでも他家の皇族としては異例となる、アイコさまの成長を祝う和歌を詠み、ずっとおやこの味方であり続けたのです。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "9-9",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.25
+          ]
+        },
+        {
+          "pick": "3-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.4
+          ]
+        },
+        {
+          "pick": "12-8",
+          "move": "push-in",
+          "focus": [
+            0.6,
+            0.35
+          ]
+        },
+        {
+          "pick": "13-14",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Quá khứ dưỡng bệnh của Nobuko nối với nỗi khổ của Masako, rồi bài thơ mừng Aiko."
     },
     {
-     "text": "信子さまと色合いを揃えた装いで歩み寄られた雅子さまの温かな笑顔が、苦しい時代から支え合う静かな絆を物語っていました。",
-     "say": "ノブコさまと色合いを揃えた装いで歩み寄られたマサコさまの温かな笑顔が、苦しい時代から支え合う静かな絆を物語っていました。"
+      "label": "ご一家の返礼",
+      "era": "2026年2月",
+      "headline": "色合いを揃えた装いで\nご一家が届けた感謝",
+      "lines": [
+        {
+          "text": "2026年2月、信子さまが名誉総裁に就かれた盆栽展には、当初は陛下お一人の予定を変え、雅子さまと愛子さまも揃って足を運ばれました。",
+          "say": "2026年2月、ノブコさまが名誉総裁につかれた盆栽展には、当初は陛下お一人の予定を変え、マサコさまとアイコさまも揃って足を運ばれました。"
+        },
+        {
+          "text": "信子さまと色合いを揃えた装いで歩み寄られた雅子さまの温かな笑顔が、苦しい時代から支え合う静かな絆を物語っていました。",
+          "say": "ノブコさまと色合いを揃えた装いで歩み寄られたマサコさまの温かな笑顔が、苦しい時代から支え合う静かな絆を物語っていました。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "16-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "enhance": false
+        },
+        {
+          "pick": "14-2",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "pick": "14-7",
+          "move": "push-in",
+          "focus": [
+            0.65,
+            0.35
+          ]
+        },
+        {
+          "pick": "14-4",
+          "move": "pull-back",
+          "focus": [
+            0.25,
+            0.3
+          ]
+        }
+      ],
+      "cut": "dip",
+      "why": "Triển lãm bonsai 2/2026: cả nhà đến, Masako cười ấm áp bên Nobuko."
     }
-   ]
+  ],
+  "music": {
+    "pick": "15-1",
+    "volume": 0.7
   }
- ]
 }
