@@ -149,7 +149,48 @@ Delivery:
 30. **Once a week, for each channel**, the owner sends the numbers of 3–5 videos (views, viewed against swiped
     away, average % viewed); Claude writes what got views into that channel's own rules.
 
+## 8/12/2026: only channel 1 matters, and it is not held to one kind (read this first)
+On 8/12/2026 the owner showed in a chat a plan another assistant had drawn up from the owner's RPM table of the 14
+TikTok accounts (as that plan quotes the table, which Claude did not see: account 1 has a high RPM; accounts 2, 3, 5, 11
+and 12 a low one; the others none yet), and corrected the picture: "bây giờ chỉ có kênh 1 là cần giữ , còn lại 12 kênh
+đều ko quan trọng , chủ đề kênh 1 bây giờ đang làm là hoàng hậu v...v , mấy video gần đây đều đăng ở đó chứ k phải đăng
+ở kênh 7". Asked whether channel 1 now makes only the Empress's stories or the Shōwa emperor's too: "ko ép nữa , chỉ cần
+hay là dc , t nghĩ kênh 1 có thể làm về tranh cãi hoàng gia , và cả vài nội dung cũ nổ view rồi". **This section wins
+over every older line of this file about what channel 1 makes and about where a video of the block-7H kind is posted.**
+
+- **Account 1 is the one to keep.** Nothing is tried on it: a trial of a new format, frame or voice goes on one of the
+  other accounts, never on account 1.
+- **The videos of the palace-controversy kind were posted on account 1, not on account 7**: the recent videos of the
+  table "kênh 7" of `DA-LAM.md` (#176, #188–#194: Empress Masako under criticism and who stood by her, seal `皇室秘話`;
+  the owner did not list them one by one). Their issues keep the title `[7. Hậu trường Hoàng gia Nhật]` and their files
+  the name `kenh7-…`: on them the 7 is the kind, not the account.
+- **From 8/12/2026 a video made for account 1 is opened as channel 1, whatever its kind**: `python tools/video_issue.py
+  1 …`, so that its file comes out as `kenh1-…`, and its line goes into the table "kênh 1" of `DA-LAM.md`. The tool takes
+  the seal `皇室秘話` under channel 1 since that day, beside `皇室の物語` and `皇室の話題`. The channel's name in the issue
+  title stays `1. Hoàng gia Nhật trước Reiwa`: it is the account's label, and "trước Reiwa" no longer limits what the
+  account carries.
+- **Channel 1 is not held to one kind** ("ko ép nữa, chỉ cần hay là đc"). What the owner named:
+  1. **the imperial family's controversies** ("tranh cãi hoàng gia"): the kind of block 7H, a member of the family under
+     pressure or criticism and the answer to it. Written by block 7H (seal `皇室秘話`, `magazine` or `band`) and edited as
+     #176 was: every picture shown whole (`"fit": "contain"`) over its own blurred copy, `push-in` and `pull-back` in
+     turn (#192–#194 were rendered again that way on 8/12/2026);
+  2. **the old kinds that drew views** ("vài nội dung cũ nổ view rồi"): the videos of block 1 with views
+     (`2026-11-18-showa-sokushitsu` 127K, `2026-12-01-showa-macarthur` 75K) and the couple's love in a hard spot
+     (`2026-11-17-masako-rikon` 105K), written by block 1 (seal `皇室の物語`).
+  A story is chosen because it is good, not because it is of one of the two; the block of its kind gives its writing
+  rules, and the common rules hold as before.
+- **Claude's reading, not the owner's words**: "nội dung cũ nổ view" is taken as the kinds that drew views. Whether a
+  story already told may be told a second time was not said, so the rule of `DA-LAM.md` stands: ask the owner before a
+  story of the list is made again. Before a story is proposed for channel 1, read the tables "kênh 1" and "kênh 7" both.
+- **The other accounts are not important to the owner now.** What is made on them was not decided on 8/12/2026 (the
+  other assistant's plan was not taken: 2ch-style stories on accounts 2, 3 and 12, Shōwa legends on 4, the war years on
+  6, the rest kept in reserve; its 34-second 2ch sample in 16:9 is on the branch `video-thu-6-kenh` of
+  `japan-remix-video-factory`). Their blocks below stay as what was locked in on 4–5/12/2026; a chat makes a video for
+  one of them when the owner asks for it.
+
 ## The 14 channels after 4/12/2026: 4 topics, 4 chats (start here)
+**8/12/2026: for what channel 1 makes, and for the account the block-7H videos are posted on, the section above wins.**
+
 On 4/12/2026 the owner sent the TikTok numbers of all 14 accounts and had them reviewed ("hôm nay tổng kết 14 kênh, xem
 nội dung nào hiệu quả thì làm tiếp, nội dung nào k ổn thì dừng, thay đổi"). Of the eight videos over 10K views, all eight
 were on four topics (the Japanese imperial family, Japanese stars, the British royal family, Japanese history), and the
@@ -364,7 +405,7 @@ deleted (common rule 18).
 
 | Channel (block) | Issue title (label) | Seal (`kicker`) | `pace`: speed, line pause, scene pause | Music |
 | --- | --- | --- | --- | --- |
-| 1 (block 1) | `[1. Hoàng gia Nhật trước Reiwa]` | `皇室の物語` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
+| 1 (block 1; block 7H's kind too since 8/12/2026) | `[1. Hoàng gia Nhật trước Reiwa]` | `皇室の物語`, `皇室秘話` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
 | 7 (block 7H) | `[7. Hậu trường Hoàng gia Nhật]` | `皇室秘話` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
 | 13 (Gia đình Thiên hoàng Reiwa) | `[13. Gia đình Thiên hoàng Reiwa]` | `令和の皇室`, `皇室の絆` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
 | 14 (paused) | `[14. Người hùng giữa lằn sinh tử]` | *(paused — awaiting new topic)* | 1.25, 0.05, 0.15 | — |
@@ -440,6 +481,9 @@ on it is written into that channel's block.
    subscribe.
 
 ### 1. The Japanese imperial family — CHANNEL 1
+**8/12/2026 — channel 1 is no longer held to this kind alone** (owner: "ko ép nữa, chỉ cần hay là đc"): it also takes the
+imperial family's controversies, written by block 7H ("8/12/2026: only channel 1 matters", near the top of this file).
+The rules below are the writing rules of the pre-Reiwa kind, one of the old kinds that drew views.
 **Updated 4/12/2026 (approved by owner with trial script)**: channel 1 covers **the imperial family before Reiwa** —
 the Shōwa emperor and Empress Kōjun, the Heisei couple (Akihito and Michiko), Empress Teimei and the three princely
 brothers (Chichibu, Takamatsu, Mikasa), plus select iconic Meiji/Taishō episodes. (The current Reiwa household's
@@ -791,6 +835,10 @@ disaster victims). Never a whole-life biography (`生涯`).
   (`2026-12-01-yanase-anpanman` #131, `2026-12-02-takakura-haha` #140) are retired.
 
 ### 7H. Hậu trường Hoàng gia Nhật: palace winds, contrasts & poised defences (`皇室秘話`) — CHANNEL 7
+**8/12/2026 — the videos of this kind are posted on account 1** (owner: "mấy video gần đây đều đăng ở đó chứ k phải đăng ở
+kênh 7"), and from that day one made for account 1 is opened as channel 1 (`python tools/video_issue.py 1 …`, seal
+`皇室秘話`, the table "kênh 1" of `DA-LAM.md`); see "8/12/2026: only channel 1 matters", near the top of this file. The
+rules below are the writing rules of the kind, whichever account it is posted on.
 **Updated 4/12/2026 (approved by owner with trial script)**: channel 7 tells **behind-the-scenes palace pressure,
 contrasts between imperial branches, and poised `スカッと` defences/rescues** — pressure from 宮内庁 or weekly press,
 contrasts in conduct at ceremonies/press conferences (Akishino/Kiko vs the Emperor's household), and quiet, dignified

@@ -16,6 +16,10 @@ của **mọi kênh cùng nội dung**: Hoàng gia Nhật (kênh 1, 7, 13, 14), 
 
 ## Hoàng gia Nhật trước Reiwa — kênh 1 (51 video)
 
+**Từ 8/12/2026** (chủ kênh: "ko ép nữa, chỉ cần hay là đc"): kênh 1 không ép một loại. Chuyện tranh cãi, hậu trường Hoàng
+gia (dấu 皇室秘話) làm cho kênh 1 thì mở phiếu kênh 1 và ghi vào bảng này. Trước khi nhận một chuyện, đọc cả bảng
+"Hậu trường Hoàng gia Nhật" ở dưới: các video gần đây ở bảng đó chủ kênh đã đăng ở kênh 1.
+
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 14/11/2026 | 三笠宮家の三親王 壮絶なる生き様 | Cuộc đời ba hoàng tử nhà Mikasa | #2 | `2026-11-14-mikasa-sanshinno` |
@@ -263,6 +267,9 @@ nằm ở `doodle/stories/<tên>/story.json` và `doodle/remotion/src/` của `j
 
 Kênh 7 từ 3/12/2026 (`CLAUDE.md` block 7H): hoàng gia Nhật, kể lại từ video dài chủ kênh gửi. Chuyện đã làm ở bảng
 "Hoàng gia Nhật" (kênh 1) thì không làm lại ở đây, và ngược lại.
+
+**8/12/2026**: chủ kênh cho biết các video gần đây của bảng này (#176, #188–#194) đã đăng ở **kênh 1**, không phải kênh 7.
+Từ ngày đó, video loại này làm cho kênh 1 thì mở phiếu kênh 1 và ghi vào bảng kênh 1 ở trên, không ghi thêm vào đây.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |

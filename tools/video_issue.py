@@ -51,7 +51,7 @@ NEWS, REMIX = "maihaianh2911-bit/japan-news-video-factory", "maihaianh2911-bit/j
 # (docs/KENH-NHAT.md; CLAUDE.md, "The 14 channels after 4/12/2026"). Channels 6 and 8–14 changed their format that day,
 # and 10–14 their name: the issues opened before keep their old titles and labels.
 CHANNELS = {
-    1: ("Hoàng gia Nhật trước Reiwa", NEWS, "b60205", "Hoàng gia Nhật: Chiêu Hòa, Heisei và các đời trước — khí phách và giai thoại"),
+    1: ("Hoàng gia Nhật trước Reiwa", NEWS, "b60205", "Hoàng gia Nhật: không ép một loại — tranh cãi, hậu trường (皇室秘話) và loại cũ đã có view (皇室の物語)"),
     7: ("Hậu trường Hoàng gia Nhật", NEWS, "0e8a16", "Hoàng gia Nhật: hậu trường cung đình, đối lập và màn giải vây (皇室秘話)"),
     13: ("Gia đình Thiên hoàng Reiwa", NEWS, "d11f1f", "Hoàng gia Nhật: gia đình Thiên hoàng Reiwa — 神対応 và tình cảm ấm áp"),
     14: ("Người hùng giữa lằn sinh tử", NEWS, "4b0082", "Quyết định sinh tử & người hùng đời thực (もちもちラボ: 1 người cứu sống tập thể, khung trắng mochi)"),
@@ -87,7 +87,9 @@ PREVIOUS_NAMES = {
 # The seal (kicker) of a story and the channels it is the seal of (CLAUDE.md of japan-news-video-factory, the table of
 # "The rules of each kind of video"); the list frame showa (no seal) is channels 9, 11 and 14's; a k10 story is
 # channel 2's or 12's. A story whose issue is of another channel was opened under the wrong number.
-SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {7}, "令和の皇室": {13}, "皇室の絆": {13}, "皇室を離れて": {13},
+# 皇室秘話 is channel 1's too since 8/12/2026: the owner posts the palace-controversy videos on account 1 and no longer
+# holds channel 1 to one kind ("ko ép nữa, chỉ cần hay là đc"; CLAUDE.md, "8/12/2026: only channel 1 matters").
+SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1, 7}, "令和の皇室": {13}, "皇室の絆": {13}, "皇室を離れて": {13},
          "夫婦の物語": {3}, "家族の物語": {3}, "昭和のスター": {3}, "あの人の今": {3}, "人物伝": {4},
          "球界秘話": {10}, "伝説の瞬間": {10}, "戦国の物語": {5},
          "江戸の物語": {5}, "明治の物語": {5}, "幕末の物語": {5}, "平安の物語": {5}, "鎌倉の物語": {5}, "日本の歴史": {5}}
