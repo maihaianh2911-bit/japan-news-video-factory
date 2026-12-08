@@ -27,6 +27,8 @@ CROWD = ("スレ民", "名無し", "名無しさん", "住民", "コメント") 
 PALETTE = ("#c62828", "#2e7d32", "#6a1b9a", "#ef6c00", "#00838f", "#5d4037", "#ad1457")
 LEAD_BLUE, CROWD_GREY = "#1565c0", "#546e7a"
 SLIDE, FADE = 0.35, 0.22        # seconds: the board moving up for a new post, the post coming in
+EDGE = 84                       # pixels: the older posts fade into the board at its top once it has moved up
+OPENING = 0.12                  # seconds: what starts before this opens the video and is drawn whole at once
 X, PANEL_W, FOOT = 40, 1000, 1500    # the board: its left edge, its width, its foot
 CAPTION_Y, CAPTION_SIZE = 1616, 66   # the narrator's rows under the board
 PICTURE = (360, 560)                 # "2ch" with pictures: top and height of the picture window
@@ -349,7 +351,9 @@ def fill(beats, release, times):
             if not info:
                 continue
             for words, at in words_of(line, info)[0]:
-                post = Post(len(posts) + 1, info[0], words, times(scene, index, at), info[2], info[3], info[4],
+                start = times(scene, index, at)
+                start = 0.0 if start <= OPENING else start   # the post that opens the video: there from frame 0
+                post = Post(len(posts) + 1, info[0], words, start, info[2], info[3], info[4],
                             colour_of(info[0], cast, seen))
                 post.top, post.height = y, measure(post)
                 y += post.height + 14
@@ -363,6 +367,14 @@ def offset(count):
         return 0
     newest = BOARD.posts[count - 1]
     return max(0, newest.top + newest.height + 8 - BOARD.area[3])
+
+
+@lru_cache(maxsize=64)
+def veil(width, amount):
+    """The mask of the board's top edge: a row of text that leaves the board fades out, it is not cut in half."""
+    column = Image.new("L", (1, EDGE))
+    column.putdata([round(255 * amount * (1 - y / EDGE) ** 1.5) for y in range(EDGE)])
+    return column.resize((width, EDGE))
 
 
 def draw_board(frame, moment):
@@ -381,15 +393,18 @@ def draw_board(frame, moment):
         if y + post.height < 0 or y > height:
             continue
         picture = card(post.number, post is newest)
-        if post is newest and age < FADE:
+        if post is newest and age < FADE and post.start > 0:   # the post that opens the video is there at once
             picture = R.faded(picture, R.ease(age / FADE))
         layer.paste(picture, (0, y), picture)
+    if moved > 0:
+        layer.paste(look()["board"], (0, 0), veil(width, min(1.0, round(moved / EDGE, 2))))
     frame.paste(layer, (left, top))
     return len(shown)
 
 
-def draw_hook(frame, line, age):
-    """Before the first post: the narrator's line big on the empty board."""
+def draw_hook(frame, line, age, moment=1.0):
+    """Before the first post: the narrator's line big on the empty board. The line that opens the video is there
+    from the very first frame (common rule 13); a later one comes in."""
     left, top, width, height = BOARD.area
     rows, size = fit(line, width - 80, 84, 7, 54)
     step = size + 26
@@ -400,7 +415,7 @@ def draw_hook(frame, line, age):
         font = face(size)
         marked_row(draw, R.W / 2 - font.getlength(row) / 2, y, row, font, look()["ink"], "#d8262c")
         y += step
-    amount = R.ease(age / 0.3) if age < 0.3 else 1.0
+    amount = R.ease(age / 0.3) if age < 0.3 and moment - age > OPENING else 1.0
     layer = R.faded(layer, amount) if amount < 1 else layer
     frame.paste(layer, (0, 0), layer)
 
@@ -427,7 +442,7 @@ def draw(frame, moment, caption=None, age=1.0, line="", whole=False):
     if whole or not caption:
         return
     if not count and line:
-        draw_hook(frame, line, age)
+        draw_hook(frame, line, age, moment)
     else:
         draw_caption(frame, caption, age)
 

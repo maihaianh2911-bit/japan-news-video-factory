@@ -82,6 +82,11 @@ Every story (the keys of "Story format, pictures and preview" hold): `title` (Ja
 `scenes` (each with `lines`: a sentence, or `{"text": …, "say": "<kana>"}`). No `searches`, no `photo`, no `music`:
 Claude adds them. One voice reads everything, 青山龍星 (common rule 21): the speakers of a story are told apart by what
 is seen, not heard.
+- **The caption** is `captions/<name>.txt` ("Posting caption" below; `python -m news.captions captions/<name>.txt`): a
+  title line, 2–4 short sentences, a ※ note where something is unconfirmed, a blank line, one line of 5–8 hashtags, a
+  blank line, and the credit line. The script side does not know the pictures yet, so the credit line is written
+  `画像出典: 詳しくは credits.txt` (a video channel: `画像出典: 元動画 ほか（詳しくは credits.txt）`), and Claude leaves the
+  caption as it is.
 
 **`bbs` — channel 7.** The thread's title on top, a green board that fills post by post, the narrator's words under it.
 ```json
@@ -109,6 +114,8 @@ is seen, not heard.
 - `"reply": 3` prints 「＞＞3」 over the post; `"tag": "続報"` a small mark beside the name (8 characters); `"strong":
   true` the whole post in red (the turn of the story). A post holds 96 characters at most.
 - `headline` and `label` are not needed. Scenes only group the lines (a short pause between scenes).
+- The board holds about four posts at a time: it moves up for the newest one, and the older ones fade out at its top
+  edge (`EDGE` in `news/talk.py`), so that a row of text is never cut in half there.
 
 **`2ch` — channels 12 and 13.** A navy page: a red tag and the title, a cream board on which each speaker's words come
 as a card with a round mark and a name plate in the speaker's colour.
@@ -158,6 +165,10 @@ the hook big in the middle (keywords red); white captions with yellow keywords.
   sound): a rule, a step, a choice. Its line is the quote that reads it.
 - The pictures (drawn or photographed, tall, at least 1080×1920) go to `stories/media/<name>/` on `main` when someone
   supplies them; otherwise Claude searches.
+- **Where a face may stand in this frame** (measured on the trial): the clock covers the top of the picture (to about
+  0.18 of the height), the hook stands at 0.37–0.57 and the captions at 0.62–0.71. A face is kept between about 0.19
+  and 0.61 of the height, on the first picture between 0.19 and 0.36 (over the hook); a supplied picture is drawn or
+  taken with the face at a fifth to three fifths of its height.
 
 **The video channels — 2, 3, 4, 5, 6, 10, 11.** The usual story file with `"style": "band"` (`"full"` when the source
 video is vertical), the five effects (`"fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance":
@@ -183,7 +194,7 @@ The issue says which video of the box the story is cut from (the file's name).
 in `japan-remix-video-factory` (the first section of its `CLAUDE.md`): the script side pushes
 `doodle/stories/<name>/story.json` (`title`, `issue`, `pace`, `lines`: each `{"text": …}` with an optional `"say"` and
 `"end": true` on the last line of a part) and `doodle/stories/<name>/caption.txt` there, opens the issue in that repo
-with the same tool, and measures with `python tools/readings.py doodle/stories/<name>` (aim at 64–65 s there).
+with the same tool, and measures with `python tools/readings.py doodle/stories/<name>` (63–64 s, as everywhere).
 
 ### What Claude could not do on 8/12/2026
 - **The boxes of channels 1, 2, 4, 6, 10 and 11 do not exist yet, and the boxes of 3, 5 and 9 are published** (anyone
@@ -318,6 +329,16 @@ Before the render (no render is spent):
     videos the estimate is now 0.6 s off on average, 1.9 s at most; a video estimated over 64 s can come out over
     65 s. The lengths written beside the model scripts in the blocks below were measured before this change:
     measure a script again before the build.
+    **Measured again on 8/12/2026, against the voice engine itself** (the two board trials had come out 1.0 and
+    1.8 s longer than estimated): the tool now counts the sounds as the engine does (a small ャ ュ ョ is no sound of
+    its own) and every stop of the voice inside a line once (a run of marks between two spoken stretches: 、 。 ！？
+    … 「」 ・ 〜 → 【】 or a space; ！？ is one stop, 」「 is one, … is one — it counted ！？ twice and … not at all).
+    On the 977 lines of 70 stories the estimate is 0.3 s off on average for a whole story, 1.2 s at most (the
+    formula before: 0.9 and 3.4 on the same stories). **With a voice engine in the session the length is measured,
+    not estimated**: `bash tools/voicevox_session.sh` starts one (1.9 GB, about a minute), and the tool then
+    prints `measured with the voice engine: … s`: on five finished videos (62.7–65.8 s) that was 0.13 s from the
+    real length at most. A script that was measured at 63–64 s with the tool before 8/12/2026 can read differently
+    now: the number of today counts.
 24. **The pictures.** Rule 19 on the preview (the stills of every scene and `tools/review_picks.py`), and every
     `warning:` of the preview settled (a cut face, text over a face); and no face that is very small.
 25. **The caption** is written and checked (`python -m news.captions`) before the render, and pushed with it.
@@ -462,7 +483,8 @@ own channel's block only** (common rule 4), and `DA-LAM.md` before a story is pr
   before every push; a push that is refused is pulled and pushed again, never forced. Touch only the files of your own
   video (its story, its caption, its `stories/media/<story>/`, your own table of `DA-LAM.md`, your own block of this
   file, your pictures in the library): then two chats never meet in one file. The machine takes several stories at once.
-- **The length**: `tools/readings.py`, aim at 63–64 s (common rule 23, calibrated on 30/11/2026).
+- **The length**: `tools/readings.py`, aim at 63–64 s (common rule 23; calibrated against the voice engine on
+  8/12/2026, and measured by the engine itself after `bash tools/voicevox_session.sh`).
 - **The files of a find folder, one by one** (never the whole `renders` branch, which holds every video):
   `tools/get_find.sh <story> <dir>` takes `index.json`, `status.json` and the sheets; `tools/get_find.sh <story> <dir>
   3-2.jpg …` the named files; `tools/get_find.sh --picks stories/<story>.json <dir>` every file the story picks. The

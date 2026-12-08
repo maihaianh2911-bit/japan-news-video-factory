@@ -9,55 +9,100 @@ Common rules 22 and 23 (`CLAUDE.md`, owner 26/11/2026: check before the render, 
    VOICEVOX engine reads with. Look at names, numbers, counters and kanji with several readings (名, 方, 一言, 間,
    月日 …); a wrong one is written `{"text": "<caption>", "say": "<reading in kana>"}` in the story, and this is
    run again. The engine has a few words of its own on top of the dictionary, so a rare line can still differ.
-2. The length: measured on the finished videos of 20–26/11/2026 (34 videos in 青山龍星, speeds 1.08–1.3: 0.5 s off
-   on average, 1.8 s at most; a guess from the written characters was 5 s off on average):
-       seconds = (0.0975 × kana + 0.425 × commas + 0.59 × lines) ÷ speed × voice
+2. The length. **Measured again on 8/12/2026 against the voice engine itself** (the 977 lines of 70 stories, asked
+   of VOICEVOX 0.26.1 in a session: 0.3 s off on average for a whole story, 1.2 s at most; the formula before it was
+   0.9 s off on average and 3.4 s at most on the same stories):
+       seconds = (0.107 × moras + 0.43 × pauses + 0.15 × questions + 0.32 × lines) ÷ speed
                  + line_pause × lines + scene_pause × scenes
-   `commas`: every 、 and every 。？！ inside a line (each is a pause of the voice; a `say` written with a comma
-   after every word reads much slower). `voice`: 1 for 青山龍星, the one voice of every video since 27/11/2026 (a
-   "speaker" key is not read); the factors of the voices tried before (もち子さん 1.08, 剣崎雌雄 0.99, 玄野武宏
-   0.94) stay in VOICES for the record only.
-   **Since 30/11/2026 the quote marks and the middle dot count too**: the voice also pauses at a 「 『 （ that does
-   not open the line, at a 」 』 ） that does not close it (0.425 each, like a comma) and at every ・ (0.33). Found
-   on the videos of 28–30/11/2026: three of four came out 2 to 2.5 s longer than estimated and were rendered again
-   (「ジャスト・イン・タイム」, 能の『誓願寺』, 主君・信長). On 17 videos the estimate was then 0.6 s off on average,
-   1.9 s at most, with no lean to either side (before: 0.7 s too short on average, 2.8 s at most). **The warning
-   "over" now starts at 64 s**: a video estimated at 64–65 s came out over 65 s four times in those 17.
+   `moras`: the kana of the reading, a small ャ ュ ョ ァ ィ ゥ ェ ォ not counted (キャ is one sound: counting it as two
+   was the larger half of the old error). `pauses`: every place inside a line where the voice stops — a run of
+   marks between two spoken stretches counts once, whatever it holds: 、 。 ！？ … 「」 ・ 〜 ― → 【】 ： or a space
+   (！？ is one pause, 」「 is one, …… is one; the count is the engine's own on all 977 lines). A mark that opens or
+   closes the line adds nothing. A `say` written with a comma after every word reads much slower. `questions`:
+   every ？ (the voice ends a question on one more sound, rising).
+   The formula of 20–30/11/2026 (0.0975 a kana, 0.425 a comma or quote mark, 0.33 a middle dot, 0.59 a line) counted
+   ！？ twice and … not at all: the board stories of 8/12/2026, full of both, came out 1.0 and 1.8 s longer.
+3. **With a voice engine in the session the length is measured, not estimated** (`bash tools/voicevox_session.sh`
+   starts one on 127.0.0.1:50021; `VOICEVOX_URL` names another): the tool asks it for the length of every sound of
+   every line, as the voice step does, and prints `measured with the voice engine`; on five finished videos
+   (62.7–65.8 s) that was 0.13 s from the real length at most. Without an engine it prints the estimate.
+   Aim at 63–64 s: the tool warns under 63 s and over 64 s (every video is 61–65 s, common rule 3).
 """
 import json
+import os
 import re
 import subprocess
 import sys
+import urllib.parse
+import urllib.request
 from pathlib import Path
 
-PER_KANA, PER_COMMA, PER_LINE = 0.0975, 0.425, 0.59
-VOICES = {"青山龍星": 1.0, "もち子さん": 1.08, "剣崎雌雄": 0.99, "玄野武宏": 0.94}
+PER_MORA, PER_PAUSE, PER_LINE = 0.107, 0.43, 0.32
+QUESTIONS = re.compile(r"[？?]+")
+VOICES = {"青山龍星": 1.0, "もち子さん": 1.08, "剣崎雌雄": 0.99, "玄野武宏": 0.94}   # the record of the voices tried
 DEFAULT_VOICE = "青山龍星"
 DEFAULT_SPEED = 0.96          # news/custom.py: the speed of a story without "pace"
 MINIMUM, MARGIN = 61.0, 2.0   # common rule 2, and the margin of common rule 23
 LOUD = 2.4                    # "voice" of every new story (CLAUDE.md, "The rules of each kind of video")
 MAXIMUM = 65.0                # common rule 3 (owner, 26/11/2026: every video 61–65 s, the film channel excepted)
 OVER = 64.0                   # the estimate warns from here: the real voice can come out a second longer
-PER_BRACKET, PER_DOT = 0.425, 0.33   # a quote mark inside a line, a middle dot: pauses of the voice (30/11/2026)
-MARKS = "、，,。！？!?"
-OPENING, CLOSING = "「『（(", "」』）)"
-
-
-def inner_pauses(text):
-    """(quote marks, middle dots) the voice pauses at inside a line: a mark that opens the line, closes it or
-    stands beside a comma or a full stop adds nothing of its own."""
-    text = text.rstrip(LINE_END)
-    opening = sum(1 for at, char in enumerate(text) if char in OPENING and at > 0 and text[at - 1] not in MARKS)
-    closing = sum(1 for at, char in enumerate(text)
-                  if char in CLOSING and at < len(text) - 1 and text[at + 1] not in MARKS)
-    return opening + closing, text.count("・")
 KANA = re.compile(r"[ァ-ヺー]")
-PAUSES = re.compile(r"[、，,。！？!?]")
-LINE_END = "。．.！？!?」』）) 　"
+SMALL = "ャュョァィゥェォヮ"
+# what the voice says: kana, kanji, digits, letters and the few signs it reads aloud; anything else is a break
+SPOKEN = r"0-9０-９A-Za-zＡ-Ｚａ-ｚぁ-ゖァ-ヺー々〆ヶ一-鿿㐀-䶿%％&＆+＋"
+BREAKS = re.compile(rf"(?<=[{SPOKEN}])[^{SPOKEN}]+(?=[{SPOKEN}])")
+NO_BREAK = re.compile(r"(?<=[0-9０-９])[.．,，](?=[0-9０-９])|(?<=[A-Za-z])\.")   # 1.5, 1,000, No.1: read through
+ENGINE = os.environ.get("VOICEVOX_URL", "http://127.0.0.1:50021")
+PRE, POST, PAUSE_SCALE = 0.07, 0.12, 0.72   # as the voice step sets them (news/voice.py)
+UPSPEAK = 0.15   # a question ends on one more sound, rising (the engine adds it when it makes the sound)
+
+
+def pauses_in(text):
+    """How often the voice stops inside a line: once at every run of marks between two spoken stretches."""
+    return len(BREAKS.findall(NO_BREAK.sub("0", text)))
+
+
+def moras_of(reading):
+    return len(KANA.findall(reading)) - sum(reading.count(small) for small in SMALL)
 
 
 def spoken(line):
     return line if isinstance(line, str) else line.get("say") or line["text"]
+
+
+def engine_speaker():
+    """The id of 青山龍星 (ノーマル) in the voice engine of the session, or None when no engine answers."""
+    try:
+        with urllib.request.urlopen(ENGINE + "/speakers", timeout=3) as answer:
+            voices = json.load(answer)
+    except (OSError, ValueError):
+        return None
+    for voice in voices:
+        if voice.get("name") == DEFAULT_VOICE:
+            for style in voice.get("styles") or []:
+                if style.get("name") == "ノーマル":
+                    return style["id"]
+    return None
+
+
+def engine_seconds(text, speaker, speed):
+    """The real length of one line: the lengths the engine gives for every sound and pause, as the voice step
+    sets them (no sound is made). None when the engine does not answer for this line."""
+    address = ENGINE + "/audio_query?" + urllib.parse.urlencode({"text": text, "speaker": speaker})
+    try:
+        with urllib.request.urlopen(urllib.request.Request(address, data=b"", method="POST"), timeout=60) as answer:
+            query = json.load(answer)
+    except (OSError, ValueError):
+        return None
+    total = PRE + POST
+    for phrase in query.get("accent_phrases") or []:
+        total += sum((mora.get("consonant_length") or 0.0) + (mora.get("vowel_length") or 0.0)
+                     for mora in phrase.get("moras") or [])
+        total += ((phrase.get("pause_mora") or {}).get("vowel_length") or 0.0) * PAUSE_SCALE
+        moras = phrase.get("moras") or []
+        if phrase.get("is_interrogative") and moras and (moras[-1].get("pitch") or 0.0) > 0:
+            total += UPSPEAK
+    return total / speed
 
 
 def main(path):
@@ -70,9 +115,10 @@ def main(path):
     speed = float(pace.get("speed", DEFAULT_SPEED))
     line_pause, scene_pause = float(pace.get("line_pause", 0.0)), float(pace.get("scene_pause", 0.0))
     scenes = story.get("scenes") or []
-    seconds = kana = commas = lines = 0
+    speaker = engine_speaker()
+    seconds = measured = 0.0
+    moras = pauses = lines = 0
     for number, scene in enumerate(scenes, 1):
-        name = DEFAULT_VOICE   # the one voice: a "speaker" key is not read (news/voice.py, owner 27/11/2026)
         print(f"\n{number}. {scene.get('label', '')}")
         for line in scene.get("lines") or []:
             if isinstance(line, dict) and line.get("sound"):   # the source's own sound: its real length
@@ -80,32 +126,50 @@ def main(path):
                                                "csv=p=0", line["sound"]], capture_output=True, text=True,
                                               check=True).stdout.strip())
                 seconds += length + line_pause
+                measured += length + line_pause
                 lines += 1
                 print(f"   {line['text']}")
                 print(f"   → (the source's own sound, {length:.1f} s: {line['sound']})")
                 continue
             text = spoken(line)
             reading = pyopenjtalk.g2p(text, kana=True)
-            k, c = len(KANA.findall(reading)), len(PAUSES.findall(text.rstrip(LINE_END)))
-            kana, commas, lines = kana + k, commas + c, lines + 1
-            brackets, dots = inner_pauses(text)
-            seconds += ((PER_KANA * k + PER_COMMA * c + PER_BRACKET * brackets + PER_DOT * dots + PER_LINE) / speed
-                        * VOICES.get(name, 1.0) + line_pause)
+            m, c = moras_of(reading), pauses_in(text)
+            moras, pauses, lines = moras + m, pauses + c, lines + 1
+            estimate = (PER_MORA * m + PER_PAUSE * c + UPSPEAK * len(QUESTIONS.findall(text)) + PER_LINE) / speed
+            seconds += estimate + line_pause
+            real = engine_seconds(text, speaker, speed) if speaker is not None else None
+            if real is None:
+                speaker = None   # no engine, or it stopped answering: the estimate from here on
+            measured += (estimate if real is None else real) + line_pause
             shown = line if isinstance(line, str) else line["text"]
             print(f"   {shown}")
             print(f"   → {reading}" + ("   (say)" if not isinstance(line, str) and line.get("say") else ""))
         seconds += scene_pause
-    voice = DEFAULT_VOICE
-    print(f"\n{kana} kana, {commas} pauses, {lines} lines, {len(scenes)} scenes; {voice} at speed {speed:g}"
+        measured += scene_pause
+    print(f"\n{moras} moras, {pauses} pauses, {lines} lines, {len(scenes)} scenes; {DEFAULT_VOICE} at speed {speed:g}"
           f" (pauses {line_pause:g} / {scene_pause:g})")
     print(f"estimated voice: {seconds:.1f} s")
+    if speaker is not None:
+        print(f"measured with the voice engine: {measured:.1f} s   (the length the video will have)")
+        seconds = measured
+    else:
+        print("(no voice engine in this session: `bash tools/voicevox_session.sh` starts one, and the length is "
+              "then measured instead of estimated)")
     if '"speaker"' in Path(path).read_text(encoding="utf-8"):
         print(f'note: "speaker" is not read: every video is read by {DEFAULT_VOICE} (owner, 27/11/2026); leave the key out')
-    if seconds < MINIMUM + MARGIN:
+    if speaker is not None:   # measured: the length is known to a few tenths of a second
+        if seconds < MINIMUM + 0.5:
+            print(f"warning: under {MINIMUM:g} s, or too near it: the machine refuses a voice under {MINIMUM:g} s "
+                  f"(common rule 2): add true details of the same story before the render (a trial or sample video "
+                  f"is the exception)")
+        elif seconds > MAXIMUM:
+            print(f"warning: over {MAXIMUM:g} s: every video is {MINIMUM:g}–{MAXIMUM:g} s (common rule 3): cut it to "
+                  f"the main thread before the render (only the film channel, 2–3 minutes, is longer)")
+    elif seconds < MINIMUM + MARGIN:
         print(f"warning: under {MINIMUM + MARGIN:g} s: the video must pass {MINIMUM:g} s (common rule 2) with a "
               f"margin of {MARGIN:g} s (common rule 23): add true details of the same story before the render "
               f"(a trial or sample video is the exception)")
-    if seconds > MAXIMUM:
+    elif seconds > MAXIMUM:
         print(f"warning: over {MAXIMUM:g} s: every video is {MINIMUM:g}–{MAXIMUM:g} s (common rule 3): cut it to the main "
               f"thread before the render (only the film channel, 2–3 minutes, is longer)")
     elif seconds > OVER:
