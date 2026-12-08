@@ -2193,5 +2193,22 @@
     "seconds": 168.2
    }
   ]
+ },
+ {
+  "k": 15,
+  "query": "file:stories/media/2026-12-07-sekijuji-baton/s-2017-michiko-sekijuji.jpg",
+  "results": [
+   {
+    "title": "s-2017-michiko-sekijuji.jpg",
+    "page": "",
+    "width": 1712,
+    "height": 1484,
+    "license": "",
+    "license_url": "",
+    "artist": "日テレNEWS (news.ntv.co.jp)",
+    "description": "composed from other pictures: stories/media/2026-12-07-sekijuji-baton/s-2017-michiko-sekijuji.jpg",
+    "file": "15-1.jpg"
+   }
+  ]
  }
 ]
