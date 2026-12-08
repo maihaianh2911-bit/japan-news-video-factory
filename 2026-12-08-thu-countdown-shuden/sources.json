@@ -1,0 +1,194 @@
+{
+  "demo": false,
+  "duration_seconds": 30.64,
+  "release": {
+    "url": "",
+    "published": "2026-12-08",
+    "publisher": "",
+    "title": "［thử khung countdown］終電の電車で見知らぬ男性に怒鳴られた"
+  },
+  "photos": [
+    {
+      "page": "https://article.auone.jp/9d2b3f5f-dfc5-4f3b-8cfb-b3a5985e0195",
+      "title": "ここはオレの席だ」と4人席を独占する男性。だが、混み始めた ...",
+      "creator": "article.auone.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://note.com/serene_yeti9594/n/ndde224354d7b",
+      "title": "アラサー女子、終電後の東京を散歩してみた｜おろし大根",
+      "creator": "note.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://dosanko-style.com/archives/713",
+      "title": "ドアが閉まっているJR、どうやって乗る？ | DOSANKO-STYLE",
+      "creator": "dosanko-style.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://note.com/mji8621/n/n7df3d3b9f0d8",
+      "title": "外国人のマナー。電車での爆音イヤホン。あなたは注意しますか ...",
+      "creator": "note.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.pakutaso.com/20160926256post-8996.html",
+      "title": "夕暮れのローカル線が通る無人駅の木造駅舎の写真素材 - フリー ...",
+      "creator": "pakutaso.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://tomophotos.exblog.jp/24164829/",
+      "title": "夜の無人駅で : 気まぐれ撮影記",
+      "creator": "tomophotos.exblog.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.jet-kravmaga.com/joho/5270/",
+      "title": "護身術「手首を掴まれたら」 | 【護身術】JET KRAVMAGA",
+      "creator": "jet-kravmaga.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://ganref.jp/m/n-mura/portfolios/photo_detail/3525697",
+      "title": "夜の無人駅 | GANREF",
+      "creator": "ganref.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://igasirokage.blog.fc2.com/blog-entry-745.html",
+      "title": "夜の無人駅 | 「白影鉄道写真館」",
+      "creator": "igasirokage.blog.fc2.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "Satie - Gnossienne 1.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:Satie_-_Gnossienne_1.ogg",
+    "creator": "Composer: Erik Satie Performer: La Pianista",
+    "license": "Public domain"
+  },
+  "scenes": [
+    {
+      "label": "終電",
+      "headline": "終電の電車で",
+      "lines": [
+        "終電間際のガラガラの電車で、向かいに座っていた見知らぬ中年男性が突然私を怒鳴りつけ、",
+        "人生最大の恐怖を味わいました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "Mở bằng người đàn ông đang quát trên tàu, rồi sang toa tàu vắng tanh",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://article.auone.jp/9d2b3f5f-dfc5-4f3b-8cfb-b3a5985e0195",
+      "image_urls": [
+        "https://article.auone.jp/9d2b3f5f-dfc5-4f3b-8cfb-b3a5985e0195",
+        "https://note.com/serene_yeti9594/n/ndde224354d7b"
+      ]
+    },
+    {
+      "label": "うたた寝",
+      "headline": "端の席で",
+      "lines": [
+        "残業帰りで疲れ切っていた私は、車両の一番端の席でイヤホンをつけたまま目を閉じてうたた寝をしていたのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Góc cuối toa tàu, rồi người đeo tai nghe nhắm mắt ngủ gật",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://dosanko-style.com/archives/713",
+      "image_urls": [
+        "https://dosanko-style.com/archives/713",
+        "https://note.com/mji8621/n/n7df3d3b9f0d8"
+      ]
+    },
+    {
+      "label": "無人駅",
+      "headline": "今すぐ降りろ",
+      "lines": [
+        "すると次の小さな無人駅に停車した瞬間、向かいにいた作業着姿の大柄な男性が急に立ち上がり、",
+        "「おい！いい加減にしろ、今すぐ降りろ！」と私の手首を強く掴んで外へ無理やり引っ張りました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "flash",
+      "why": "Ga nhỏ không người, bóng người ở cửa tàu, rồi bàn tay nắm chặt cổ tay",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://www.pakutaso.com/20160926256post-8996.html",
+      "image_urls": [
+        "https://www.pakutaso.com/20160926256post-8996.html",
+        "https://tomophotos.exblog.jp/24164829/",
+        "https://www.jet-kravmaga.com/joho/5270/"
+      ]
+    },
+    {
+      "label": "ホーム",
+      "headline": "閉まるドア",
+      "lines": [
+        "突然の恐怖で声も出せないまま暗いホームへ引きずり出され、すぐ後ろで電車のドアが無情にも閉まってしまいます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "dip",
+      "why": "Sân ga tối, rồi đoàn tàu rời đi trong đêm",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://ganref.jp/m/n-mura/portfolios/photo_detail/3525697",
+      "image_urls": [
+        "https://ganref.jp/m/n-mura/portfolios/photo_detail/3525697",
+        "https://igasirokage.blog.fc2.com/blog-entry-745.html"
+      ]
+    }
+  ]
+}
