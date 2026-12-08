@@ -1,0 +1,176 @@
+{
+  "demo": false,
+  "duration_seconds": 64.75,
+  "release": {
+    "url": "",
+    "published": "2026-12-08",
+    "publisher": "",
+    "title": "［thử khung bbs］妻に毎月3万円も渡しているのに出て行かれた"
+  },
+  "photos": [],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "Erik Satie - gymnopedies - la 1 ere. lent et douloureux.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg",
+    "creator": "Robin Alciatore",
+    "license": "Public domain"
+  },
+  "scenes": [
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "「専業主婦の妻に毎月3万円も渡しているのに出て行かれた。俺が悪いですか？」。",
+        "深夜の掲示板への投稿が、一夜で大炎上しました。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [
+        [
+          "スレ主",
+          null,
+          null,
+          "",
+          false
+        ],
+        null
+      ],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "投稿した40代の夫は、食費も日用品もすべてその3万円で賄わせながら、「昼間は家で遊んでいるくせに贅沢だ」と毎週レシートを1円単位で詰問していたと得意げに語ります。",
+        "さらに妻が高熱で寝込んだ日も「俺の夕飯はどうなるんだ」と怒鳴りつけ、翌朝起きると妻の荷物と結婚指輪が消えていました。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [
+        [
+          "スレ主",
+          null,
+          null,
+          "",
+          false
+        ],
+        [
+          "スレ主",
+          null,
+          null,
+          "",
+          false
+        ]
+      ],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "同情を求めた夫に対し、掲示板の住民からは「それは生活費ではなく奴隷扱いだ」「今すぐ弁護士から通知が来るぞ」と批判が殺到します。",
+        "それでも夫は「金も職もない女が一人で暮らせるわけがない、3日もすれば泣いて謝りに戻る」と余裕を見せていました。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [
+        [
+          "名無しさん",
+          null,
+          null,
+          "",
+          false
+        ],
+        [
+          "スレ主",
+          null,
+          null,
+          "",
+          false
+        ]
+      ],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "しかし3日後に届いたのは妻の謝罪ではなく、弁護士からの離婚通知と、妻が在宅デザイン会社を経営して夫の倍以上を稼いでいたという事実でした。",
+        "しかも自宅マンションの頭金も名義もすべて妻のもので、威張り散らしていた夫の方が1週間以内に退去を迫られることになります。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "数日後、夫が最後に書き込んだ「今日、鍵を返して実家に戻ります。すべて失いました」という一行に、同情する声は一つもありませんでした。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [
+        [
+          "スレ主",
+          null,
+          null,
+          "数日後",
+          true
+        ]
+      ],
+      "image_url": null,
+      "image_urls": []
+    }
+  ]
+}
