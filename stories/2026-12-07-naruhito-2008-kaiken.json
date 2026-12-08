@@ -5,7 +5,7 @@
   "kicker": "皇室秘話",
   "source": "宮内庁公式記録（平成20年2月皇太子殿下お誕生日に際しての記者会見）、PRESIDENT Online（2026年5月6日）、朝日新聞、毎日新聞 ほか",
   "date": "2026-12-07",
-  "stage": "find",
+  "stage": "render",
   "voice": 2.4,
   "pace": {
     "speed": 1.25,
@@ -47,7 +47,27 @@
           "say": "療養中のマサコさまを抱えるご一家に宮内庁トップが公然と苦言を呈した直後、会見での一言が記者を黙らせました。",
           "quote": true
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "13-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "pick": "12-5",
+          "move": "punch-in",
+          "focus": [
+            0.3,
+            0.35
+          ]
+        }
+      ],
+      "cut": "hard",
+      "why": "Mở đầu bằng gương mặt Thái tử trong buổi họp báo, rồi Masako mệt mỏi."
     },
     {
       "label": "追い打ちの会見",
@@ -62,7 +82,43 @@
           "text": "幼い愛子さまを連れて皇居を訪れる回数が年に数回しか増えていないと公然と苦言を呈し、週刊誌の批判に火をつけたのです。",
           "say": "幼いアイコさまを連れて皇居を訪れる回数がねんに数回しか増えていないと公然と苦言を呈し、週刊誌の批判に火をつけたのです。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "11-5",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.3
+          ]
+        },
+        {
+          "pick": "11-2",
+          "move": "push-in",
+          "focus": [
+            0.55,
+            0.3
+          ]
+        },
+        {
+          "pick": "12-13",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        },
+        {
+          "pick": "3-1",
+          "move": "close-up",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Trưởng Cục Hoàng gia Haketa lên tiếng chê, kéo theo báo lá cải nhắm vào Masako và Aiko."
     },
     {
       "label": "8日後の誕生日会見",
@@ -74,7 +130,35 @@
           "say": "当時はアイコさまの初等科入学を2か月後に控えた大切な時期でした。"
         },
         "わずか8日後に開かれた誕生日会見で、記者たちは待っていたかのように、皇居へ行けない家庭内の理由を国民へ説明するよう迫ります。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "13-17",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.15
+          ]
+        },
+        {
+          "pick": "5-1",
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.4
+          ]
+        },
+        {
+          "pick": "12-1",
+          "move": "pan-left",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "cut": "dip",
+      "why": "Aiko sắp vào tiểu học, rồi phòng họp báo nơi phóng viên dồn ép."
     },
     {
       "label": "毅然とした一線",
@@ -90,7 +174,43 @@
           "quote": true
         },
         "記者が食い下がっても、「家族の内の事柄ですので、こういった場所での発言は差し控えたい」と一歩も引かず、妻と娘を守り抜いたのです。"
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "12-5",
+          "move": "pull-back",
+          "focus": [
+            0.3,
+            0.35
+          ]
+        },
+        {
+          "pick": "12-2",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        },
+        {
+          "pick": "2-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "pick": "4-1",
+          "move": "push-in",
+          "focus": [
+            0.55,
+            0.35
+          ]
+        }
+      ],
+      "cut": "flash",
+      "why": "Thái tử bình tĩnh từ chối nói chuyện gia đình, bảo vệ vợ con."
     },
     {
       "label": "守り抜いた笑顔",
@@ -105,7 +225,39 @@
           "text": "あの会見で守られた少女は立派に成長し、今も皇后となられた雅子さまの隣で笑顔を輝かせています。",
           "say": "あの会見で守られた少女は立派に成長し、今も皇后となられたマサコさまの隣で笑顔を輝かせています。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "13-2",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "pick": "13-3",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.2
+          ]
+        },
+        {
+          "pick": "14-8",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.25
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Lễ nhập học mùa xuân 2008, rồi nụ cười cả nhà hôm nay."
     }
-  ]
+  ],
+  "music": {
+    "pick": "15-1",
+    "volume": 0.7
+  }
 }
