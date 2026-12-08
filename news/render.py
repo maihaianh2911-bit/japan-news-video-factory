@@ -55,6 +55,8 @@ class Style:
     dagashi: bool = False          # "dagashi": warm 1970s Showa anime illustration frame (yellow/white hook + ordinal highlights)
     omotenashi: bool = False       # "omotenashi": full-bleed Japan street-photo frame (red 「…」 quote hook + yellow-keyword captions)
     mochi: bool = False            # "mochi": pure white page, bold black masthead, 920x920 rounded 1:1 square & dark captions
+    talk: str = ""                 # "bbs" / "2ch": a board that fills post by post (news/talk.py)
+    countdown: bool = False        # "countdown": the "sengoku" frame with a clock counting down at the top
 
 
 STYLES = {
@@ -192,6 +194,17 @@ STYLES["mochi"] = Style(family="Sans", background="#ffffff", text="#111111", mut
                         photo_tag_text="#111111", value="#d11f1f", card="#f5f5f5", card_ink="#111111",
                         card_muted="#555555", rule="#e0e0e0", caption_box="", caption_text="#111111", grain=False,
                         layout="band", square=True, mochi=True)
+# The frames of 8/12/2026 (owner: "thiết kế khung dọc 1080x1920 chữ to rõ cho người trung niên đọc trên điện thoại").
+# "bbs" (channel 7, a thread board) and "2ch" (channels 12 and 13, a family story told by its speakers): the title of
+# the thread on top, a board that fills post by post, the narrator's words under it (news/talk.py).
+STYLES["bbs"] = Style(family="Sans", background="#fff3d4", text="#141414", muted="#6b6b6b", accent="#2f9e52",
+                      caption_box="", caption_text="#141414", layout="talk", talk="bbs", retro=True)
+STYLES["2ch"] = Style(family="Sans", background="#0c1526", text="#ffffff", muted="#9aa6ba", accent="#c62828",
+                      caption_box="", caption_text="#ffffff", layout="talk", talk="2ch", retro=True)
+# "countdown" (channel 14, a situation in 60 seconds): the "sengoku" frame (the picture fills the screen, the hook
+# big in the middle with red keywords, white gothic captions with yellow keywords, a chapter card for a scene with a
+# "value" such as 「ルール1」) under a clock that counts the story's "clock" seconds down to zero at the end.
+STYLES["countdown"] = replace(STYLES["sengoku"], countdown=True)
 style = STYLES["news"]
 KEYWORDS = ()   # "nazo": the words printed in colour in the captions and the hook (the story's "keywords")
 
@@ -432,7 +445,7 @@ def balanced(parts, fits, size):
 def caption_chunks(line):
     """Split a spoken line into captions of one or two lines, broken only between Japanese phrases."""
     face = face_of(style.family, CAPTION_SIZE, True)   # not the display face: the split stays the same with it
-    width = SHOWA_CHUNK if style.retro else CAPTION_WIDTH   # "showa": shorter captions, printed larger
+    width = SHOWA_CHUNK if style.retro else CAPTION_WIDTH   # "showa" (and the board frames): shorter captions, printed larger
     line = re.sub(r"([0-9０-９])パーセント", r"\g<1>％", line)
     pieces = [piece for part in phrases(line) for piece in split_wide(part, width, face)]
     if not pieces:
@@ -522,7 +535,8 @@ SHOWA_CHUNK = 690   # the width a caption row may take at CAPTION_SIZE: about 13
 BOXES = {"story": (STORY_TOP, STORY_HEIGHT), "ink": (INK_TOP, INK_HEIGHT), "full": (0, H),
          "band": (BAND_TOP, BAND_HEIGHT), "album": (ALBUM_TOP, ALBUM_HEIGHT), "magazine": (0, MAG_HEIGHT),
          "slide": (0, SLIDE_HEIGHT), "jidai": (JIDAI_TOP, JIDAI_HEIGHT),
-         "goods": (GOODS_CARD[1], round(GOODS_CARD[3] * W / GOODS_CARD[2])), "kami": (0, H), "nazo": (0, H)}
+         "goods": (GOODS_CARD[1], round(GOODS_CARD[3] * W / GOODS_CARD[2])), "kami": (0, H), "nazo": (0, H),
+         "talk": (360, 560)}
 ON_PICTURE = ("story", "ink", "full")   # frames whose headline and quote are printed on the picture
 
 
@@ -540,7 +554,7 @@ def page_area():
     """The part of the frame that turns like a page, goes dark in a dip (the rest stays)."""
     if style.layout == "band":   # the title at the top stays while the scene changes under it
         return (0, BAND_TOP - (16 if style.square else 90), W, H)
-    if style.layout in ("full", "magazine", "slide", "goods", "kami", "nazo"):
+    if style.layout in ("full", "magazine", "slide", "goods", "kami", "nazo", "talk"):
         return (0, 0, W, H)
     if style.layout == "jidai":   # the title bar stays while the scene changes under it
         return (0, JIDAI_TOP, W, H)
@@ -1971,6 +1985,9 @@ def layout(beat, release, has_photo, demo):
         return kami_layout(beat, release, has_photo, demo)
     if style.layout == "nazo":
         return nazo_layout(beat, release, has_photo, demo)
+    if style.layout == "talk":
+        from . import talk
+        return talk.layout(beat, release, has_photo, demo)
     return (*plain_layout(beat, release, has_photo, demo), [])
 
 
@@ -2196,9 +2213,16 @@ class Scene:
                     draw.rectangle((0, y, W, y + 1), fill=BAND_GOLD)
             else:
                 frame.paste(picture, (0, self.top))
+                if style.talk:
+                    from . import talk
+                    talk.keep_picture(picture)
             if style.layout in ("story", "ink"):   # "full": nothing dark over the picture (owner, 21/11/2026)
                 shade = ink_shade(self.height) if style.layout == "ink" else story_shade(self.height)
                 frame.paste(shade, (0, self.top), shade)
+        if style.talk and not self.photos:   # "2ch": a scene without a picture keeps the last one in the window
+            from . import talk
+            if talk.last_picture() is not None:
+                frame.paste(talk.last_picture(), (0, self.top))
         for kind, part, at, _ in self.parts:   # what never moves: the seal and the year of the "history" page
             if kind == "fixed":
                 frame.paste(part, at, part)
@@ -2212,7 +2236,7 @@ class Scene:
             layer = faded(self.text, amount) if amount < 1 else self.text
             frame.paste(layer, (self.text_at[0], self.text_at[1] + round(36 * (1 - amount))), layer)
             self.draw_parts(frame, age)
-        if photo and style.layout not in ("full", "band", "album", "magazine", "slide", "jidai", "kami", "nazo"):   # credits.txt only
+        if photo and style.layout not in ("full", "band", "album", "magazine", "slide", "jidai", "kami", "nazo", "talk"):   # credits.txt only
             draw = ImageDraw.Draw(frame)
             creator = photo.creator if len(photo.creator) <= 36 else photo.creator[:34] + "…"   # the full credit is in credits.txt
             credit = ("映像  " if photo.footage else "写真  ") + creator + (f" / {photo.license}" if photo.license else "")
@@ -2799,6 +2823,8 @@ def draw_nazo_quote(image, line, age, hook):
         return draw_shinen_hook(image, line)
     if style.retro and not style.drama:
         return draw_showa_hook(image, line)
+    if style.countdown:   # a hook that is the first part of a sentence does not end on its comma
+        line = line.rstrip("、")
     words, size = fit(line, 1000, 112, 4, smallest=64)
     rows = words.splitlines()
     step = size + 26
@@ -3233,19 +3259,84 @@ def music_args(music, duration, hits=()):
     return [*skip, "-stream_loop", "-1", "-i", music.path], ["-filter_complex", graph, "-map", "0:v", "-map", "[mix]"]
 
 
+CLOCK_RED, CLOCK_LAST = "#ff3b30", 10.0   # the clock turns red for its last seconds
+
+
+def clock_plan(release, beats, captions, intervals):
+    """"countdown": (when the clock starts, when it reaches zero, the seconds it counts). It waits while the hook
+    (the first line) is read, then runs to the end of the video: the seconds shown are the story's "clock", spread
+    over what is left of the video, so the last word falls on zero."""
+    total = int((getattr(release, "extra", None) or {}).get("clock") or 60)
+    first = len(caption_chunks(beats[0].lines[0])) if beats and beats[0].lines else 1
+    start = captions[first].start if first < len(captions) else 0.0
+    end = intervals[-1][1] - 0.4
+    return (start, max(end, start + 1.0), total)
+
+
+def clock_left(plan, moment):
+    start, end, total = plan
+    return total * (1 - clamp((moment - start) / (end - start), 0.0, 1.0))
+
+
+@lru_cache(maxsize=2)
+def clock_plate(last):
+    """The dark plate of the clock (its rim red for the last seconds)."""
+    plate = Image.new("RGBA", (W, 240), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(plate)
+    draw.rounded_rectangle((250, 10, 830, 170), radius=40, fill=(8, 8, 10, 215),
+                           outline=CLOCK_RED if last else "#ffffff", width=6)
+    draw.rounded_rectangle((250, 190, 830, 206), radius=8, fill=(8, 8, 10, 215))
+    return plate
+
+
+def draw_clock(frame, left, total):
+    """The clock at the top of the "countdown" frame: 「残り 47.3 秒」 on a dark plate and a bar that empties under it.
+    Every digit stands in its own cell, so the number does not shake as it runs."""
+    last = left <= CLOCK_LAST
+    plate = clock_plate(last)
+    frame.paste(plate, (0, 150), plate)
+    draw = ImageDraw.Draw(frame)
+    colour = CLOCK_RED if last else "#ffffff"
+    draw.text((290, 240), "残り", font=face_of("Sans", 44, True), fill="#ffe14d", anchor="lm")
+    digits = face_of("Sans", 112, True)
+    cell = round(digits.getlength("0"))
+    value = f"{max(0.0, left):.1f}"
+    x = 700 - cell * (len(value) - 1) - round(digits.getlength("."))
+    for char in value:
+        width = round(digits.getlength(".")) if char == "." else cell
+        draw.text((x + width / 2, 236), char, font=digits, fill=colour, anchor="mm")
+        x += width
+    draw.text((716, 250), "秒", font=face_of("Sans", 52, True), fill=colour, anchor="lm")
+    share = clamp(left / max(1, total), 0.0, 1.0)
+    if share > 0:
+        draw.rounded_rectangle((254, 343, 254 + round(572 * share), 353), radius=5, fill=CLOCK_RED if last else "#ffe14d")
+
+
 def encode(beats, release, photos, demo, intervals, captions, wav, out):
     global QUOTE_ON
+    board = None
+    if style.talk:   # the board frames: where the board stands, before the scenes are laid out
+        from . import talk as board
+        board.setup(release, photos)
     scenes = scenes_for(beats, release, photos, demo, intervals)
     grain = Grain() if style.grain else None
     quotes = quote_lines(beats, captions)
+    clock = clock_plan(release, beats, captions, intervals) if style.countdown else None
+    if board:   # every line is a post or the narrator's caption: no quote is printed over the page
+        board.prepare(beats, release, captions, intervals)
+        quotes = [None] * len(captions)
     QUOTE_ON = bool(quotes[0])
     cover = scenes[0].render(min(1.5, intervals[0][1] * 0.3))
     QUOTE_ON = False
     scenes[0].__dict__.pop("quiet_until", None)   # the cover must not hold back the first scene's text
-    if quotes[0]:
+    if board:
+        board.draw(cover, min(1.5, intervals[0][1] * 0.3), captions[0].text, 1.0, *board.BOARD.cues[0])
+    elif quotes[0]:
         draw_quote(cover, quotes[0][0], 1.0, hook=True)
     else:
         draw_captions(cover, captions[0].text)
+    if clock:
+        draw_clock(cover, clock[2], clock[2])
     cover.save(out / "cover.jpg", quality=92)
 
     duration = intervals[-1][1]
@@ -3279,15 +3370,22 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
                                   speaking[frame_index] if frame_index < len(speaking) else False, frame_index)
                     # the opening line of the video (scene 1's quote) is there from the first frame
                     opening = quotes[0][0] if quotes[0] and number == 0 else None
-                    if kept:
+                    if board:
+                        board.draw(frame, moment, captions[shown].text, moment - captions[shown].start,
+                                   *board.BOARD.cues[shown])
+                    elif kept:
                         draw_quote(frame, kept[0], moment - kept[1], hook=kept[0] is opening)
-                    if quotes[shown]:
+                    if board:
+                        pass
+                    elif quotes[shown]:
                         draw_quote(frame, quotes[shown][0], moment - quotes[shown][1],
                                    hook=quotes[shown][0] is opening)
                     else:
                         draw_captions(frame, captions[shown].text, moment - captions[shown].start,
                                       captions[shown].end - captions[shown].start,
                                       getattr(captions[shown], "marks", ()))
+                    if clock:
+                        draw_clock(frame, clock_left(clock, moment), clock[2])
                     if grain:
                         frame = grain.apply(frame, frame_index)
                     if style.layout in ("ink", "band", "jidai"):   # the video comes out of the dark and goes back into it
@@ -3310,22 +3408,39 @@ def stills(beats, release, photos, out):
     grain = Grain() if style.grain else None
     tiles = []
     CLIP_WARN[0] = False   # a still's scene lasts a made-up 10 seconds: no warning about the length of a clip
+    board, order = None, {}
+    if style.talk:
+        from . import talk as board
+        board.setup(release, photos)
+        order = board.prepare_stills(beats, release)
+    total = int((getattr(release, "extra", None) or {}).get("clock") or 60)
     for index, beat in enumerate(beats):
         scene = Scene(index, beat, release, photos.get(index), False, 0.0, 10.0)   # a 10-second scene
         count = max(1, len(scene.photos))
+        if board:   # one still for every line of the scene: the board as it stands when the line has been read
+            count = len(beat.lines)
         held = style.layout == "full" and 0 in beat.quotes   # "full": the scene's quote stays over its pictures
         for number in range(count):
-            QUOTE_ON = 0 in beat.quotes and (number == 0 or held)
+            QUOTE_ON = 0 in beat.quotes and (number == 0 or held) and not board
             frame = scene.render(10 * (number + 0.5) / count)
             QUOTE_ON = False
             if HOST and style.layout == "band":
                 draw_host(frame, index, 0.5 if number == 0 else 9.0, number % 2 == 1, 0)
-            if 0 in beat.quotes and (number == 0 or held):
+            if board:
+                line = beat.lines[number]
+                info = beat.posts[number] if beat.posts else None
+                board.draw(frame, order[index, number] + 0.99, caption_chunks(line)[0], 1.0, line,
+                           bool(info) and board.words_of(line, info)[1])
+            elif 0 in beat.quotes and (number == 0 or held):
                 draw_quote(frame, beat.lines[0], 3.0, hook=index == 0)
-            if held and number and len(beat.lines) > 1:   # under the quote, a line spoken while this picture is on
+            if board:
+                pass
+            elif held and number and len(beat.lines) > 1:   # under the quote, a line spoken while this picture is on
                 draw_captions(frame, caption_chunks(beat.lines[min(number, len(beat.lines) - 1)])[0])
             elif not (0 in beat.quotes and (number == 0 or held)):
                 draw_captions(frame, caption_chunks(beat.lines[0])[0])
+            if style.countdown:
+                draw_clock(frame, total * (1 - index / max(1, len(beats))), total)
             if grain:
                 frame = grain.apply(frame, index * 10 + number)
             name = f"scene-{index + 1:02}" + (f"-{number + 1}" if count > 1 else "")

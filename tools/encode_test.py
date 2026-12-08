@@ -25,12 +25,12 @@ def main():
     intervals = [(index * half, (index + 1) * half) for index in range(len(beats))]
     captions = [Caption(start, end, caption_chunks(beat.lines[0])[0]) for beat, (start, end) in zip(beats, intervals)]
     use_keywords(release.keywords)
-    for name in ("news", "paper", "story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history"):
+    for name in ("news", "paper", "story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "countdown"):
         folder = out / name
         folder.mkdir(parents=True, exist_ok=True)
         scene_beats, scene_release = beats, release
         if name in ("story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa",
-                    "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history"):   # the first line printed big as a quote, a test tone as the music
+                    "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "countdown"):   # the first line printed big as a quote, a test tone as the music
             tone = folder / "tone.ogg"
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "sine=frequency=330:duration=2",
                             "-c:a", "libvorbis", str(tone)], check=True)
@@ -38,6 +38,13 @@ def main():
             scene_release = replace(release, music=Music(str(tone), "Test tone.ogg", "", "", ""))
             if name in ("showa", "shinen"):   # the second scene a chapter card on its picture, with the hit on the sound
                 scene_beats = [scene_beats[0], replace(scene_beats[1], value="1", headline="暮らしのお金"), *scene_beats[2:]]
+            if name in ("bbs", "2ch"):   # the board: the first line a post, the second scene the narrator
+                scene_beats = [replace(beats[0], posts=(("スレ主", None, None, "続報", True),) + (None,) * (len(beats[0].lines) - 1)),
+                               *beats[1:]]
+                scene_release = replace(scene_release, masthead="もし私がアレクサンドロスでなかったら", kicker="深夜の掲示板",
+                                        extra={"cast": {"スレ主": "#1565c0"}, "clock": None})
+            if name == "countdown":   # the clock over the full-screen frame
+                scene_release = replace(scene_release, extra={"cast": {}, "clock": 60})
             if name in ("square", "mochi"):   # its title: a real line of the story, up to 3 rows
                 scene_release = replace(scene_release, masthead="もし私がアレクサンドロスでなかったら、ディオゲネスになりたかった")
         wav = folder / "silence.wav"

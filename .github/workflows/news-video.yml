@@ -91,6 +91,7 @@ jobs:
           || contains(github.event.issue.labels.*.name, 'jnews-busy')
           || contains(github.event.issue.labels.*.name, 'jnews-fix')
           || startsWith(github.event.issue.title, '[1. ')
+          || startsWith(github.event.issue.title, '[2. ')
           || startsWith(github.event.issue.title, '[3. ')
           || startsWith(github.event.issue.title, '[4. ')
           || startsWith(github.event.issue.title, '[5. ')
@@ -100,6 +101,7 @@ jobs:
           || startsWith(github.event.issue.title, '[9. ')
           || startsWith(github.event.issue.title, '[10. ')
           || startsWith(github.event.issue.title, '[11. ')
+          || startsWith(github.event.issue.title, '[12. ')
           || startsWith(github.event.issue.title, '[13. ')
           || startsWith(github.event.issue.title, '[14. '))
       && github.event.comment.user.login == github.repository_owner
@@ -148,6 +150,7 @@ jobs:
           || contains(github.event.issue.labels.*.name, 'jnews-busy')
           || contains(github.event.issue.labels.*.name, 'jnews-fix')
           || startsWith(github.event.issue.title, '[1. ')
+          || startsWith(github.event.issue.title, '[2. ')
           || startsWith(github.event.issue.title, '[3. ')
           || startsWith(github.event.issue.title, '[4. ')
           || startsWith(github.event.issue.title, '[5. ')
@@ -157,6 +160,7 @@ jobs:
           || startsWith(github.event.issue.title, '[9. ')
           || startsWith(github.event.issue.title, '[10. ')
           || startsWith(github.event.issue.title, '[11. ')
+          || startsWith(github.event.issue.title, '[12. ')
           || startsWith(github.event.issue.title, '[13. ')
           || startsWith(github.event.issue.title, '[14. '))
       && github.event.comment.user.login == github.repository_owner
@@ -323,8 +327,18 @@ jobs:
           else
             echo "Caption: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/renders/$STORY/caption.txt" >> "$GITHUB_STEP_SUMMARY"
           fi
+      - name: 'Phiếu: đã nhận kịch bản'
+        # "stage": "script" (8/12/2026): the script side pushed the story and its caption and opened the issue. The
+        # story was checked above (its format, its channel); nothing is searched or rendered until Claude builds it.
+        if: steps.plan.outputs.stage == 'script' && env.ISSUE != ''
+        env:
+          STORY: ${{ matrix.story }}
+        run: |
+          gh issue edit "$ISSUE" --add-label jnews-plan || true
+          for l in jnews-find jnews-pick jnews-render jnews-check jnews-done jnews-failed; do gh issue edit "$ISSUE" --remove-label "$l" || true; done
+          gh issue comment "$ISSUE" --body "🤖 Máy đã nhận kịch bản \`stories/$STORY.json\` (đúng mẫu, đúng kênh${KENH:+ $KENH}). Chờ Claude dựng: tìm ảnh hoặc cắt video, chọn hình, xuất video." || true
       - name: Install video dependencies
-        if: matrix.mode != 'caption'
+        if: matrix.mode != 'caption' && steps.plan.outputs.stage != 'script'
         run: |
           [[ "${{ matrix.mode }}" == "story" ]] || python -m pip install -q -r requirements.txt
           # ffmpeg and the Noto CJK fonts: one short apt try, else the same from GitHub (on 18/11/2026 the package
@@ -376,7 +390,7 @@ jobs:
               || { rm -f "$FONT.part"; echo "::warning::không tải được phông chữ Shippori Mincho B1: dùng phông chữ thường"; }
           fi
       - name: Get the pictures already found for the story
-        if: matrix.mode == 'story' || matrix.mode == 'check'
+        if: (matrix.mode == 'story' && steps.plan.outputs.stage != 'script') || matrix.mode == 'check'
         env:
           STORY: ${{ matrix.story }}
         run: |

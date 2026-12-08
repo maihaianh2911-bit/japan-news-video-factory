@@ -20,12 +20,22 @@ from .story import Beat
 from .visuals import Footage, Photo
 
 STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "scenes", "issue", "style", "kicker",
-              "music", "pace", "fx", "voice", "masthead", "speaker", "host", "keywords", "trial"}
+              "music", "pace", "fx", "voice", "masthead", "speaker", "host", "keywords", "trial", "cast", "clock"}
 STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide", "album", "magazine", "jidai", "goods",
-          "kami", "nazo", "jiken", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi")
+          "kami", "nazo", "jiken", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "bbs", "2ch",
+          "countdown")
+# The frames of 8/12/2026. "bbs" (channel 7, a thread board) and "2ch" (channels 12 and 13, a family story told by its
+# speakers) put posts on a board: a line carries "who" (and "post", "reply", "tag", "strong"). "countdown" (channel
+# 14, a 60-second situation) is the full-screen frame with a clock: the story carries "clock".
+TALK_STYLES = ("bbs", "2ch")
+# The stages of a story. "script" (8/12/2026): the script side pushed the story with its caption and its issue; the
+# machine only checks it. Claude then adds the searches (stage "find") and the picks (stage "render").
+STAGES = ("script", "find", "render")
+NEW_RULES = "2026-12-09"   # stories dated from this day: no picture or cut twice in a video, source cuts apart
+COLOUR = re.compile(r"^#[0-9a-fA-F]{6}$")
 SCENE_KEYS = {"label", "headline", "lines", "value", "evidence", "photo", "cut", "why", "era", "speaker", "points",
               "product"}
-LINE_KEYS = {"text", "say", "quote", "sound"}
+LINE_KEYS = {"text", "say", "quote", "sound", "who", "post", "reply", "tag", "strong"}
 QUOTE_MOST = 56   # characters of a quote line: 4 rows (owner, 21/11/2026: 3 rows, 42; 25/11/2026: "Cho phép kể hết ý chứ k ép xuống 3 dòng")
 PHOTO_KEYS = {"pick", "focus", "fit", "move", "tone", "depth", "start", "seconds", "enhance"}
 FX_KEYS = {"motion", "depth", "text", "face", "enhance", "gentle"}
@@ -195,8 +205,8 @@ def validate(data, name=None):
         date.fromisoformat(data.get("date"))
     except (TypeError, ValueError):
         problems.append(f'"date" must be YYYY-MM-DD, got {data.get("date")!r}')
-    if data.get("stage", "find") not in ("find", "render"):
-        problems.append(f'"stage" must be "find" or "render", got {data.get("stage")!r}')
+    if data.get("stage", "find") not in STAGES:
+        problems.append(f'"stage" must be "script", "find" or "render", got {data.get("stage")!r}')
     issue = data.get("issue")
     if issue is not None and (not isinstance(issue, int) or isinstance(issue, bool) or issue < 1):
         problems.append(f'"issue" must be the issue number (a whole number), got {issue!r}')
@@ -223,7 +233,21 @@ def validate(data, name=None):
             problems.append(f'"host": "poses" is one pose per scene, each one of {", ".join(HOST_POSES)}, got {poses!r}')
         if data.get("style") != "band":
             problems.append('"host" works with "style": "band" only')
-    if data.get("style") in ("square", "mochi"):   # a real line of the story, up to 3 rows on top of the square
+    talk = data.get("style") in TALK_STYLES
+    cast = data.get("cast")
+    if cast is not None:
+        if not talk:
+            problems.append('"cast" (the colour of each speaker) belongs to the "bbs" and "2ch" styles')
+        if not isinstance(cast, dict) or not all(isinstance(name, str) and 0 < len(name) <= 12 and isinstance(colour, str)
+                                                 and COLOUR.match(colour) for name, colour in cast.items()):
+            problems.append(f'"cast": {{"<name, 12 characters at most>": "#rrggbb", …}}, got {cast!r}')
+    clock = data.get("clock")
+    if clock is not None:
+        if data.get("style") != "countdown":
+            problems.append('"clock" (the seconds the clock counts down from) belongs to the "countdown" style')
+        if not isinstance(clock, int) or isinstance(clock, bool) or not 10 <= clock <= 180:
+            problems.append(f'"clock": the seconds the clock counts down from, a whole number from 10 to 180, got {clock!r}')
+    if data.get("style") in ("square", "mochi", "bbs", "2ch"):   # a real line of the story, up to 3 rows on top
         if isinstance(data.get("masthead"), str) and len(data["masthead"]) > 45:
             problems.append(f'"masthead": the title on top of the "{data.get("style")}" frame, 45 characters at most, got '
                             f'{len(data["masthead"])}')
@@ -295,7 +319,7 @@ def validate(data, name=None):
         if points is not None and (not isinstance(points, list) or not 1 <= len(points) <= 3 or not all(
                 isinstance(point, str) and 1 <= len(point) <= 16 for point in points)):
             problems.append(f'{where}: "points" is a list of 1 to 3 short texts (16 characters at most), got {points!r}')
-        problems += text_problem(scene.get("headline"), f'{where}: "headline"')
+        problems += text_problem(scene.get("headline"), f'{where}: "headline"', required=not talk)
         for key in ("label", "value", "evidence", "era"):
             problems += text_problem(scene.get(key), f'{where}: "{key}"', required=False)
         lines = scene.get("lines")
@@ -310,6 +334,7 @@ def validate(data, name=None):
                     problems += text_problem(line.get("say"), f'{at}: "say"', required=False)
                     if "quote" in line and not isinstance(line["quote"], bool):
                         problems.append(f'{at}: "quote" must be true or false, got {line["quote"]!r}')
+                    problems += post_problems(line, at, talk)
                     if "sound" in line:   # the ghost-story channel: a line heard in the source's own sound
                         sound = line["sound"]
                         if (not isinstance(sound, str) or not sound.startswith("stories/media/")
@@ -328,6 +353,87 @@ def validate(data, name=None):
                 problems.append(f'{where}: "product" (the card of the product) belongs to the "goods" style')
             problems += check_photo(scene["product"], f"{where}, product", searches)
         problems += cut_problems(scene, where)
+    if isinstance(data.get("date"), str) and data["date"] >= NEW_RULES:
+        problems += reuse_problems(scenes, searches)
+    return problems
+
+
+def post_problems(line, at, talk):
+    """The keys of a line that put a post on the board of the "bbs" and "2ch" frames."""
+    problems = []
+    named = [key for key in ("who", "post", "reply", "tag", "strong") if key in line]
+    if named and not talk:
+        return [f'{at}: {", ".join(named)} belong to the "bbs" and "2ch" styles']
+    who = line.get("who")
+    if "who" in line and (not isinstance(who, str) or not 0 < len(who.strip()) <= 12):
+        problems.append(f'{at}: "who" is the name of the one who posts or speaks (12 characters at most), got {who!r}')
+    if named and "who" not in line:
+        problems.append(f'{at}: {", ".join(named)} need "who" (a line without "who" is the narrator\'s)')
+    post = line.get("post")
+    if "post" in line:
+        posts = [post] if isinstance(post, str) else post
+        if not isinstance(posts, list) or not posts or not all(isinstance(words, str) and 0 < len(words.strip()) <= POST_MOST
+                                                               for words in posts):
+            problems.append(f'{at}: "post" is the words shown on the board, a text or a list of texts of at most '
+                            f'{POST_MOST} characters each, got {post!r}')
+    reply = line.get("reply")
+    if "reply" in line and (not isinstance(reply, int) or isinstance(reply, bool) or reply < 1):
+        problems.append(f'{at}: "reply" is the number of the post answered (＞＞3 → 3), got {reply!r}')
+    tag = line.get("tag")
+    if "tag" in line and (not isinstance(tag, str) or not 0 < len(tag.strip()) <= 8):
+        problems.append(f'{at}: "tag" is a short mark beside the name (続報, 3日後; 8 characters at most), got {tag!r}')
+    if "strong" in line and not isinstance(line["strong"], bool):
+        problems.append(f'{at}: "strong" must be true or false (true: the post is printed in red), got {line["strong"]!r}')
+    return problems
+
+
+POST_MOST = 96   # characters of one post on the board: 6 rows of 16 at the size a phone shows clearly
+SOURCE_CUT = re.compile(r"^file:(stories/media/[^ ]+/)?(?P<source>[a-z0-9]+)_(?P<start>[0-9]{4,6})_(?P<length>[0-9]{2,3})\.mp4$")
+CUT_MOST, CUT_APART = 5.0, 5.0   # seconds: the longest cut of a source video; how far apart two cuts shown one after the other are
+
+
+def source_cut(search):
+    """(source, start, length in seconds) of a cut made by tools/source_clips.py (its file name says where it was
+    taken: <source>_<start in tenths of a second>_<length in tenths>.mp4), else None."""
+    found = SOURCE_CUT.match(search.strip())
+    return (found["source"], int(found["start"]) / 10, int(found["length"]) / 10) if found else None
+
+
+def reuse_problems(scenes, searches):
+    """The owner's picture rules of 8/12/2026: no picture and no cut is used twice in one video; a cut of a source
+    video lasts 5 seconds at most; two cuts shown one after the other are not taken from the same stretch of the
+    source (5 seconds apart at least), which would play the source on for 10 seconds."""
+    problems, seen, before = [], {}, None
+    for number, scene in enumerate(scenes, 1):
+        if not isinstance(scene, dict):
+            continue
+        try:
+            picks = picks_of(scene)
+        except (TypeError, AttributeError, KeyError):
+            continue
+        for pick in picks:
+            name = pick.get("pick") if isinstance(pick, dict) else None
+            found = PICK.match(name) if isinstance(name, str) else None
+            if not found:
+                continue
+            search = searches[int(found[1]) - 1] if int(found[1]) <= len(searches) else ""
+            cut = source_cut(search)
+            key = (name, pick.get("start", 0)) if cut is None and search.endswith(".mp4") else name
+            if key in seen:
+                problems.append(f"scene {number}: picture {name} is already used in scene {seen[key]}: no picture and no "
+                                f"cut twice in one video (owner, 8/12/2026)")
+            seen.setdefault(key, number)
+            if cut:
+                source, start, length = cut
+                if length > CUT_MOST:
+                    problems.append(f"scene {number}: cut {name} lasts {length:g} s: a cut of a source video lasts "
+                                    f"{CUT_MOST:g} s at most")
+                if before and before[0] == source and start < before[1] + before[2] + CUT_APART and before[1] < start + length + CUT_APART:
+                    problems.append(f"scene {number}: cut {name} follows a cut of the same stretch of the source video "
+                                    f"({before[1]:g} s and {start:g} s): put a picture or a cut from elsewhere between them")
+                before = cut
+            else:
+                before = None
     return problems
 
 
@@ -358,6 +464,8 @@ def hook_warnings(data):
     0.15 s a character). Warnings, not problems: stories finished before the rule still validate."""
     scenes = data.get("scenes")
     if not data.get("fx") or not isinstance(scenes, list) or not scenes or not isinstance(scenes[0], dict):
+        return []
+    if data.get("style") in TALK_STYLES:   # the board frames print no quote over a picture
         return []
     warnings = []
     for number, scene in enumerate(scenes, 1):
@@ -441,6 +549,9 @@ def without_picture(data):
 
 def report_without_picture(data):
     missing = without_picture(data)
+    if data.get("style") in TALK_STYLES and len(missing) == len(data["scenes"]):
+        print("No pictures: the board of the frame is drawn by the machine.")
+        return
     if not missing:
         print("Every scene has a picture.")
         return
@@ -485,7 +596,8 @@ def load_story(path, pictures=None):
                       float(pace.get("speed", 0.96)), float(pace.get("line_pause", 0.0)),
                       float(pace.get("scene_pause", 0.0)), data.get("fx"), float(data.get("voice", 1.0)),
                       data.get("masthead", ""), data.get("speaker", ""), data.get("host"),
-                      tuple(data.get("keywords") or ()), is_trial(data, path))
+                      tuple(data.get("keywords") or ()), is_trial(data, path),
+                      {"cast": dict(data.get("cast") or {}), "clock": data.get("clock")})
     report_without_picture(data)
     beats, photos = [], {}
     for index, scene in enumerate(data["scenes"]):
@@ -493,14 +605,18 @@ def load_story(path, pictures=None):
         say = [line if isinstance(line, str) else line.get("say", line["text"]) for line in scene["lines"]]
         picks = picks_of(scene)
         visual = "photo" if picks else "data" if scene.get("value") else "document"
-        beats.append(Beat(scene.get("label", "ニュース"), scene["headline"], tuple(lines), visual,
+        posts = tuple((line["who"].strip(), line.get("post"), line.get("reply"), line.get("tag", ""),
+                       bool(line.get("strong"))) if isinstance(line, dict) and line.get("who") else None
+                      for line in scene["lines"])
+        beats.append(Beat(scene.get("label", "ニュース"), scene.get("headline", ""), tuple(lines), visual,
                           scene.get("value", ""), scene.get("evidence", ""), tuple(say) if say != lines else (),
                           scene.get("cut", ""), scene.get("why", ""), scene.get("era", ""),
                           tuple(number for number, line in enumerate(scene["lines"])
                                 if isinstance(line, dict) and line.get("quote")), scene.get("speaker", ""),
                           tuple(scene.get("points") or ()),
                           tuple(line.get("sound", "") if isinstance(line, dict) else "" for line in scene["lines"])
-                          if any(isinstance(line, dict) and line.get("sound") for line in scene["lines"]) else ()))
+                          if any(isinstance(line, dict) and line.get("sound") for line in scene["lines"]) else (),
+                          posts if any(posts) else ()))
         if picks:
             if found is None:
                 raise StoryError(f"Scene {index + 1} picks picture {picks[0]['pick']}, but no find folder with "

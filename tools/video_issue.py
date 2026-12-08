@@ -8,34 +8,42 @@ tool**, before its story is pushed:
 
 It prints the issue's number (write it as the story's "issue") and its address. The title is
     [<number>. <channel name>] <Japanese title> — <the idea in Vietnamese>
-with the channel's name exactly as in the list of the 14 channels (`docs/KENH-NHAT.md` of japan-video-factory; names updated on 5/12/2026); the issue carries the channel's own label (same words, made the first time) and the
-busy label of this repo (channels 2 and 12 also `remix`, `k10`, `remix-plan`, which the steps of AGENT_REMIX.md read). The tool refuses a channel this repo does
-not make (it names the repo that does), a number that is not a channel, and a GitHub account that is not the owner's:
-the issues must stand in the owner's "Created by me".
+with the channel's name exactly as in the table of the 14 channels of 8/12/2026 (CHANNELS below; CLAUDE.md, "The 14
+channels since 8/12/2026"; docs/KENH-NHAT.md of japan-video-factory); the issue carries the channel's own label (the
+same words, made the first time) and the busy label of this repo. The tool refuses a channel this repo does not make
+(it names the repo that does), a number that is not a channel, and a GitHub account that is not the owner's: the issues
+must stand in the owner's "Created by me". Since 8/12/2026 the script side (the assistant that writes the scripts)
+opens the issues with this tool; Claude builds the video of an issue that already has its story and caption on main.
 
-    python tools/video_issue.py --list        the 14 channels, their repo and their label
+    python tools/video_issue.py --list        the 14 channels: the repo of each (news or remix), its frame and its material
     python tools/video_issue.py --labels      make the labels of this repo's channels (the tool also makes one when needed)
     python tools/video_issue.py --check <issue> <channel>[,<channel>]   says whether the issue is one of that channel
     python tools/video_issue.py --story stories/<name>.json     the channel of a story, from its issue's title, and
-                                                                whether its seal or frame, its table of DA-LAM.md
-                                                                and the people its first line names say the same
-                                                                (it stops on a mismatch, exit code 3)
+                                                                whether its seal, its frame and its table of DA-LAM.md
+                                                                say the same (it stops on a mismatch, exit code 3);
+                                                                channel 8: doodle/stories/<name>/story.json
     python tools/video_issue.py --deliver stories/<name>.json <folder>   the same check, then the finished video and its
                                                                 caption from the renders branch, saved as
                                                                 kenh<N>-<name>.mp4 and kenh<N>-<name>-caption.txt
-    python tools/video_issue.py --confirm stories/<name>.json "<the owner's words>"   only when --story stopped on
-                                                                what the first line names and the owner, asked in the
-                                                                chat, said which channel the video is: recorded on the
-                                                                issue (a label and a comment), --story then passes
 
 The channel number of a video comes from one place, the title of its issue (owner, 04/12/2026: "cái này mà nhầm là đăng
 nhầm kênh đấy"): --story is run before the push that sets "stage": "render", and the video is sent to the owner only as
 the file --deliver names, its message starting with "Kênh <N> · <name>". The workflow runs --story too before it
-renders a story whose issue carries a channel number, and does not render on a mismatch (owner, 04/12/2026, told that
-channels 2 and 12 could only be told apart by their table: "ko thể sửa đc à").
+searches or renders a story whose issue carries a channel number, and does not make it on a mismatch.
 
-The workflows start their own opening steps only for the old titles (`[Tin Nhật]`, `[K…`); in a chat that does not
-matter: the chat does every step, the workflow still moves the step labels by the story's "issue".
+What the check reads since 8/12/2026 (owner: "gỡ bỏ các khóa SEALS, REQUIRED_FRAMES và từ khóa ALIKE cũ của ngày 4–5/12
+trên các kênh đã đổi nội dung … để khi bên kịch bản mở phiếu mới không bị máy chặn lỗi WRONG CHANNEL"):
+  - the seal of channel 1 (unchanged): a channel-1 story carries 皇室の物語, 皇室の話題 or 皇室秘話, and those seals are
+    channel 1's alone;
+  - the frames that belong to one kind: showa is channel 9's, bbs channel 7's, 2ch channels 12 and 13's, countdown
+    channel 14's (a story in one of them under another channel's issue was opened under the wrong number);
+  - the table of DA-LAM.md that lists the story (each heading says "kênh <N>"), and a new story is not listed in a
+    table of a stopped kind (its heading says ĐÃ DỪNG);
+  - the repo: a channel's issue and story stand in the repo that makes it.
+The pairs that make the same kind on two accounts (2 and 11, 3 and 4, 5 and 10, 12 and 13) cannot be told apart by
+their content, and are not: the number in the issue's title decides. An issue whose title carries an older name of its
+channel ("[7. Hậu trường Hoàng gia Nhật]", "[14. Người hùng giữa lằn sinh tử]") is a video of the kind that channel
+made then: only its table of DA-LAM.md is compared, so the old videos still pass.
 """
 import json
 import os
@@ -47,79 +55,58 @@ import time
 from urllib.parse import quote
 
 NEWS, REMIX = "maihaianh2911-bit/japan-news-video-factory", "maihaianh2911-bit/japan-remix-video-factory"
-# number: (name, repo, colour of its label, what it makes) — the list of 4/12/2026: 4 topics, one format a channel
-# (docs/KENH-NHAT.md; CLAUDE.md, "The 14 channels after 4/12/2026"). Channels 6 and 8–14 changed their format that day,
-# and 10–14 their name: the issues opened before keep their old titles and labels.
+# number: (name, repo, colour of its label, what it makes) — the table the owner locked in on 8/12/2026 (CLAUDE.md,
+# "The 14 channels since 8/12/2026"). Channel 1 is as it was. The issues opened before keep their old titles and labels.
 CHANNELS = {
     1: ("Hoàng gia Nhật trước Reiwa", NEWS, "b60205", "Hoàng gia Nhật: không ép một loại — tranh cãi, hậu trường (皇室秘話) và loại cũ đã có view (皇室の物語)"),
-    7: ("Hậu trường Hoàng gia Nhật", NEWS, "0e8a16", "Hoàng gia Nhật: hậu trường cung đình, đối lập và màn giải vây (皇室秘話)"),
-    13: ("Gia đình Thiên hoàng Reiwa", NEWS, "d11f1f", "Hoàng gia Nhật: gia đình Thiên hoàng Reiwa — 神対応 và tình cảm ấm áp"),
-    14: ("Người hùng giữa lằn sinh tử", NEWS, "4b0082", "Quyết định sinh tử & người hùng đời thực (もちもちラボ: 1 người cứu sống tập thể, khung trắng mochi)"),
-    3: ("Chuyện đời sao Nhật", NEWS, "e99695", "Ngôi sao giải trí: gia đình sao đã mất & sao còn sống vượt biến cố (家族の物語 / あの人の今)"),
-    4: ("Khoảnh khắc đẹp của sao Nhật", NEWS, "f9d0c4", "Ngôi sao: khoảnh khắc cảm động / 神対応 từ radar YouTube 2 tuần gần nhất (人物伝)"),
-    10: ("Bóng chày và thể thao Nhật", NEWS, "0052cc", "Bóng chày & thể thao Nhật: 1 trận / 1 khoảnh khắc từ radar YouTube 2 tuần (球界秘話 / 伝説の瞬間)"),
-    11: ("Lòng tốt của người Nhật", NEWS, "5319e7", "Người thường Nhật tử tế qua mắt khách nước ngoài (知られざる日本の輝き, khung omotenashi)"),
-    5: ("Đấu trí thời Sengoku", NEWS, "8b4513", "Lịch sử: giai thoại đấu trí / đối đáp chúa công & võ tướng, khung sengoku tràn viền"),
-    6: ("Ký ức Shōwa", NEWS, "c5a572", "Ký ức đời thường thời Shōwa (今ならありえない昭和の〇〇4選, tranh AI hoài niệm khung dagashi)"),
-    8: ("Bí ẩn khoa học và khảo cổ", NEWS, "3a3a3a", "Hồ sơ khoa học · kỹ thuật · khảo cổ & bí ẩn chưa giải mã (深淵のアーカイブ: …3選 & 1 chủ đề sâu, khung shinen)"),
-    9: ("Nhật Bản bị lãng quên", NEWS, "fbca04", "Lịch sử: sự thật ẩn giấu / làng biến mất / cấm địa có thật ở Nhật …3選, khung showa"),
-    2: ("Nét đẹp Hoàng gia Anh", REMIX, "1d76db", "Hoàng gia Anh (k10): 神対応, hóm hỉnh kiểu Anh & tình cảm gia đình ấm áp (英国王室の物語)"),
-    12: ("Bí mật Hoàng gia Anh", REMIX, "006b75", "Hoàng gia Anh (k10): sóng gió cung đình, đối đầu スカッと & bí mật hậu trường (英国王室秘話)"),
+    2: ("Review phim A", NEWS, "1d76db", "Review phim tình cảm, phim truyền hình — cắt từ video chủ kênh gửi"),
+    3: ("Sao Nhật A", NEWS, "e99695", "Sao Nhật: cắt video YouTube (kênh đã ra khỏi beta) — từ video chủ kênh gửi"),
+    4: ("Sao Nhật B", NEWS, "f9d0c4", "Sao Nhật: cắt video YouTube (so với kênh 3) — từ video chủ kênh gửi"),
+    5: ("Review hoạt hình A", NEWS, "8b4513", "Review hoạt hình — cắt từ video chủ kênh gửi"),
+    6: ("Thế chiến 2", NEWS, "c5a572", "Thế chiến 2: cảnh quay YouTube xen ảnh tư liệu — từ video chủ kênh gửi"),
+    7: ("Truyện bảng tin", NEWS, "0e8a16", "Truyện bảng tin: từng bài viết hiện lần lượt — tự dựng, khung bbs"),
+    8: ("Tâm lý hoạt hình 2D", REMIX, "3a3a3a", "Tâm lý học, hoạt hình 2D — tự dựng bằng bộ vẽ doodle"),
+    9: ("Chuyện thật ít người biết 3選", NEWS, "fbca04", "Chuyện thật ít người biết ở Nhật …3選 — tự dựng, khung showa, ảnh thật"),
+    10: ("Review hoạt hình B", NEWS, "0052cc", "Review hoạt hình (so với kênh 5) — cắt từ video chủ kênh gửi"),
+    11: ("Review phim B", NEWS, "5319e7", "Review phim hình sự, chuyện thật — cắt từ video chủ kênh gửi"),
+    12: ("Truyện 2ch gia đình A", NEWS, "006b75", "Truyện 2ch gia đình (kênh ở lại beta) — tự dựng, khung 2ch"),
+    13: ("Truyện 2ch gia đình B", NEWS, "d11f1f", "Truyện 2ch gia đình (so với kênh 12) — tự dựng, khung 2ch"),
+    14: ("Tình huống 60 giây", NEWS, "4b0082", "Tình huống 60 giây có đồng hồ đếm ngược — tự dựng, khung countdown"),
 }
-# Issue titles already in use before the channel rename on 5 December.
-PREVIOUS_NAMES = {
-    1: "Hoàng gia Nhật",
-    2: "Hoàng gia Anh",
-    3: "Người nổi tiếng A",
-    4: "Người nổi tiếng B",
-    5: "Lịch sử A",
-    6: "Lịch sử B",
-    7: "Hoàng gia 2",
-    8: "Lịch sử C",
-    9: "Lịch sử D",
-    10: "Người nổi tiếng C",
-    11: "Người nổi tiếng D",
-    12: "Hoàng gia Anh 2",
-    13: "Hoàng gia 3",
-    14: "Hoàng gia 4",
+# number: (the frame a story of the channel carries as "style", what its pictures are made of) — for --list and for
+# the script side; only FRAMES below is checked
+MAKES = {
+    1: ("story · album · magazine · band", "ảnh thật máy tìm; video chủ kênh gửi nếu có"),
+    2: ("band (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
+    3: ("band · magazine (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
+    4: ("band · magazine (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
+    5: ("band (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
+    6: ("band · story", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi, xen ảnh tư liệu thật"),
+    7: ("bbs", "không cần ảnh: các bài viết vẽ bằng máy"),
+    8: ("doodle (doodle/stories/<tên>/story.json)", "Claude vẽ 2D bằng máy"),
+    9: ("showa", "ảnh thật máy tìm"),
+    10: ("band (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
+    11: ("band (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
+    12: ("2ch", "thẻ thoại vẽ bằng máy; tranh minh hoạ nếu có (stories/media/<tên>/)"),
+    13: ("2ch", "thẻ thoại vẽ bằng máy; tranh minh hoạ nếu có (stories/media/<tên>/)"),
+    14: ("countdown", "tranh/ảnh tràn màn hình (stories/media/<tên>/ hoặc máy tìm)"),
 }
 
-# The seal (kicker) of a story and the channels it is the seal of (CLAUDE.md of japan-news-video-factory, the table of
-# "The rules of each kind of video"); the list frame showa (no seal) is channels 9, 11 and 14's; a k10 story is
-# channel 2's or 12's. A story whose issue is of another channel was opened under the wrong number.
-# 皇室秘話 is channel 1's too since 8/12/2026: the owner posts the palace-controversy videos on account 1 and no longer
-# holds channel 1 to one kind ("ko ép nữa, chỉ cần hay là đc"; CLAUDE.md, "8/12/2026: only channel 1 matters").
-SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1, 7}, "令和の皇室": {13}, "皇室の絆": {13}, "皇室を離れて": {13},
-         "夫婦の物語": {3}, "家族の物語": {3}, "昭和のスター": {3}, "あの人の今": {3}, "人物伝": {4},
-         "球界秘話": {10}, "伝説の瞬間": {10}, "戦国の物語": {5},
-         "江戸の物語": {5}, "明治の物語": {5}, "幕末の物語": {5}, "平安の物語": {5}, "鎌倉の物語": {5}, "日本の歴史": {5}}
-SEALED_CHANNELS = {n for group in SEALS.values() for n in group}
-FRAMES = {"showa": {9}, "sengoku": {5}, "shinen": {8}, "dagashi": {6}, "omotenashi": {11}, "mochi": {14}}
-REQUIRED_FRAMES = {6: "dagashi", 8: "shinen", 11: "omotenashi", 14: "mochi"}
-ENGINES = {"k10": {2, 12}}
-# Channels that share one look (2 and 12: the same engine channel, frame, voice and music; 9, 11 and 14: the list
-# frame showa) are told apart by what the first line of the story names: the hook names the main person, and a list
-# opens on its title read aloud (the channels' rules in CLAUDE.md). For the stories dated from SPLIT, the day the
-# formats were split: a first line that names only another channel's people or words, or a first line and a title that
-# name nothing of the issue's own channel, means the issue was opened under the wrong number. A first line that names
-# both sides is left to the eye (the main person decides): the tool says so and counts the whole script.
-SPLIT = "2026-12-04"
-ALIKE = (
-    ("channel", "k10", {
-        2: ("エリザベス", "女王", "フィリップ", "マーガレット", "ジョージ6世", "ジョージ六世", "皇太后"),
-        12: ("ダイアナ", "ウィリアム", "キャサリン", "ケイト", "ハリー", "ヘンリー王子", "ジョージ王子", "シャーロット",
-             "ルイ王子", "メーガン")}),
-    ("style", "showa", {
-        9: (),
-        11: ("芸能人", "芸能界", "俳優", "女優", "歌手", "タレント", "芸人", "アイドル", "スター", "司会者", "アナウンサー"),
-        14: ("皇室", "天皇", "皇族", "皇后", "陛下", "宮中", "宮内庁", "皇居", "上皇", "皇太子", "秋篠宮",
-             "愛子さま", "雅子さま", "美智子さま", "紀子さま", "佳子さま", "悠仁さま", "内親王", "親王", "宮家", "御所")}),
-)
+# The seals (kicker) that belong to one channel. Channel 1 is as it was on 8/12/2026 ("giữ nguyên tuyệt đối Kênh 1"):
+# its story carries one of its three seals. The seals of the star kinds are channels 3 and 4's together (the two make
+# the same kind) and are not required. The seals of the kinds that stopped on 8/12/2026 (令和の皇室, 球界秘話, 戦国の物語,
+# 英国王室の物語 …) are no longer read.
+SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1},
+         "夫婦の物語": {3, 4}, "家族の物語": {3, 4}, "昭和のスター": {3, 4}, "あの人の今": {3, 4}, "人物伝": {3, 4}}
+SEALED_CHANNELS = {1}   # the channels whose story must carry one of their seals
+# The frames made for one kind (news/render.py). The frames of the kinds that stopped on 8/12/2026 (sengoku, shinen,
+# dagashi, omotenashi, mochi) stay in the engine and belong to no channel: any channel may use them.
+FRAMES = {"showa": {9}, "bbs": {7}, "2ch": {12, 13}, "countdown": {14}}
+SPLIT = "2026-12-04"    # the seal of channel 1 is asked for since that day
 BUSY = {NEWS: "jnews-busy", REMIX: "remix-busy"}
-SURE = "Chủ kênh đã xác nhận kênh"   # the label --confirm puts on an issue: the owner said which channel it is
-EXTRA = {**{n: ["jnews"] for n, (_, repo, _, _) in CHANNELS.items() if repo == NEWS},
-         **{n: ["remix", "k10", "remix-plan"] for n in (2, 12)}}
+EXTRA = {NEWS: ["jnews"], REMIX: ["remix"]}   # the kind label of each repo's issues
 FOOTER = "\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+TITLE = re.compile(r"^\[(\d{1,2})\. ([^\]]*)\]")
 
 
 def gh(*args, data=None):
@@ -148,12 +135,15 @@ def title_of(number, japanese, vietnamese):
 
 
 def channel_of(title):
-    """The channel number whose exact prefix "[<n>. <name>]" starts an issue title, or None."""
-    title = (title or "").strip()
-    for number in CHANNELS:
-        if title.startswith(f"[{label_of(number)}]"):
-            return number
-    return next((n for n, name in PREVIOUS_NAMES.items() if title.startswith(f"[{n}. {name}]")), None)
+    """The channel number that starts an issue title, "[<n>. <name>] …" (the name may be an older one of the channel:
+    the number is the account), or None."""
+    found = TITLE.match((title or "").strip())
+    return int(found[1]) if found and int(found[1]) in CHANNELS else None
+
+
+def named_now(title, number):
+    """Whether the title carries the channel's name of today (else it is an issue of the kind the channel made before)."""
+    return (title or "").strip().startswith(f"[{label_of(number)}]")
 
 
 def check_issue(repo, issue, allowed):
@@ -167,6 +157,12 @@ def check_issue(repo, issue, allowed):
         names = " or ".join(f"[{label_of(n)}]" for n in allowed)
         sys.exit(f"issue {issue} is not a video of {names}: its title is {title!r}")
     return found, title
+
+
+def story_name(path):
+    """The name of a story from its file: stories/<name>.json, or doodle/stories/<name>/story.json (channel 8)."""
+    path = Path(path)
+    return path.parent.name if path.name == "story.json" else path.stem
 
 
 def table_info(name):
@@ -187,59 +183,8 @@ def table_channel(name):
     return table_info(name)[0]
 
 
-def spoken(line):
-    return str(line.get("text", "")) if isinstance(line, dict) else str(line)
-
-
-def alike(story, name, number):
-    """What the first line of a story says of its channel, for the channels that share one look (ALIKE):
-    (problems, notes), a problem a pair (English, Vietnamese)."""
-    dated = re.search(r"\d{4}-\d{2}-\d{2}", name)
-    if dated and dated[0] < SPLIT:   # made before the formats were split: its channel made every such story then
-        return [], []
-    group = next((words for key, value, words in ALIKE if story.get(key) == value and number in words), None)
-    if not group:
-        return [], []
-    scenes = [scene for scene in story.get("scenes") or [] if isinstance(scene, dict)]
-    lines = [spoken(line) for scene in scenes for line in scene.get("lines") or []]
-    title = str(story.get("title") or "")
-    found, where = {}, ""
-    for where, text in (("first line", lines[0] if lines else ""), ("title", title)):
-        found = {channel: [word for word in words if word in text] for channel, words in group.items()}
-        if any(found.values()):
-            break
-    sides = [channel for channel in sorted(found) if found[channel]]
-    own = "、".join(group[number][:5])
-    if not sides:
-        if not group[number]:
-            return [], []
-        return [(f"neither its first line nor its title names anyone or anything of channel {number} ({own}…)",
-                 f"câu mở đầu và tên video không nhắc ai, điều gì của kênh {number} ({own}…)")], []
-    if number not in sides:
-        other = sides[0]
-        named = "、".join(found[other])
-        return [(f"its {where} names {named} (channel {other}, {CHANNELS[other][0]}) and nothing of channel {number}"
-                 + (f" ({own}…)" if own else ""),
-                 f"câu mở đầu chỉ nhắc {named}, là nội dung của kênh {other} ({CHANNELS[other][0]}), không nhắc gì "
-                 f"của kênh {number}")], []
-    if len(sides) > 1:
-        whole = title + "".join(lines)
-        count = {channel: sum(whole.count(word) for word in group[channel]) for channel in sides}
-        both = " and ".join(f"{'、'.join(found[channel])} (channel {channel})" for channel in sides)
-        counts = ", ".join(f"channel {channel} ×{count[channel]}" for channel in sides)
-        other = max((channel for channel in sides if channel != number), key=lambda channel: count[channel])
-        if count[other] >= 4 and count[other] >= 2 * count[number]:
-            return [(f"its {where} names {both}, and the whole script names channel {other}'s side far more often "
-                     f"({counts}): the main person looks like channel {other}'s ({CHANNELS[other][0]})",
-                     f"câu mở đầu nhắc cả hai bên, nhưng cả kịch bản nhắc người của kênh {other} "
-                     f"({CHANNELS[other][0]}) nhiều hơn hẳn ({count[other]} lần so với {count[number]} lần)")], []
-        return [], [f"LOOK: its {where} names {both}; the main person of the story decides the channel. In the whole "
-                    f"script: {counts}. Say in the delivery message, in one line, why it is channel {number}."]
-    return [], []
-
-
 def seal_problems(story, name, number):
-    """Hard seal checks for non-list NEWS channels on stories made from SPLIT onwards."""
+    """A story of a sealed channel (channel 1) made from SPLIT onwards carries one of the channel's seals."""
     dated = re.search(r"\d{4}-\d{2}-\d{2}", name)
     if (dated and dated[0] < SPLIT) or number not in SEALED_CHANNELS or story.get("trial"):
         return []
@@ -254,75 +199,73 @@ def seal_problems(story, name, number):
     return []
 
 
-def frame_problems(story, name, number):
-    """Hard frame check for channels locked to one dedicated style from SPLIT onwards."""
-    dated = re.search(r"\d{4}-\d{2}-\d{2}", name)
-    if (dated and dated[0] < SPLIT) or number not in REQUIRED_FRAMES or story.get("trial"):
-        return []
-    expected = REQUIRED_FRAMES[number]
-    frame = (story.get("style") or "").strip() if isinstance(story.get("style"), str) else ""
-    if frame != expected:
-        return [(f'its style is {frame or "news"!r}, whereas channel {number} ({CHANNELS[number][0]}) uses {expected!r}',
-                 f'khung hình đang để {frame or "news"!r}, trong khi kênh {number} ({CHANNELS[number][0]}) dùng khung {expected!r}')]
-    return []
+def kind_problems(story, name, number, repo):
+    """What a story says of its channel, against the channel <number> of its issue (an issue that carries the
+    channel's name of today): its repo, its seal, its frame, the stopped British-royal engine. Pairs (English,
+    Vietnamese). No network."""
+    hard = []
+    home = CHANNELS[number][1]
+    if repo and repo.lower() != home.lower():
+        hard.append((f"channel {number} ({CHANNELS[number][0]}) is made in {home}, not in {repo}",
+                     f"kênh {number} ({CHANNELS[number][0]}) dựng ở repo {home.split('/')[1]}, không phải ở repo này"))
+    for what, viet, value, table in (("seal", "con dấu", story.get("kicker"), SEALS),
+                                     ("frame", "khung hình", story.get("style"), FRAMES)):
+        if isinstance(value, str) and value in table and number not in table[value]:
+            channels = ", ".join(f"{n}. {CHANNELS[n][0]}" for n in sorted(table[value]))
+            hard.append((f"its {what} {value} is that of {channels}", f"{viet} {value} là của kênh {channels}"))
+    if story.get("channel") == "k10":
+        hard.append(("it is a story of the British-royal engine (k10), a kind that stopped on 8/12/2026",
+                     "đây là kịch bản của máy dựng Hoàng gia Anh (k10), dạng đã dừng ngày 8/12/2026"))
+    hard.extend(seal_problems(story, name, number))
+    return hard
 
 
 def look(path):
-    """A story against its issue: a dict with the issue, its channel (number, name, title), the mismatches of its
-    seal, frame, engine channel and table ("hard") and of the people its first line names ("named"), each a pair
-    (English, Vietnamese), the notes, and whether the owner confirmed the channel on the issue (the label SURE)."""
+    """A story against its issue: a dict with the issue, its channel (number, name, title), the mismatches ("hard",
+    each a pair English, Vietnamese) and the notes."""
     path = Path(path)
+    name = story_name(path)
     try:
         story = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, ValueError) as error:
         sys.exit(f"could not read {path}: {error}")
     issue = story.get("issue")
     if not isinstance(issue, int):
-        sys.exit(f'{path.name} has no "issue": open it with python tools/video_issue.py <channel> … and write its number')
-    code, out = gh(f"repos/{this_repo()}/issues/{issue}")
+        sys.exit(f'{path} has no "issue": open it with python tools/video_issue.py <channel> … and write its number')
+    repo = this_repo()
+    code, out = gh(f"repos/{repo}/issues/{issue}")
     if code != 0:
         sys.exit(f"could not read issue {issue}: {out}")
     data = json.loads(out)
     title = data["title"]
-    number, old_name = channel_of(title), ""
-    if number is None:   # an issue opened before 4/12/2026 keeps the old name of its channel: the number is the account
-        found = re.match(r"\[(\d{1,2})\. ([^\]]*)\]", title.strip())
-        if not found or int(found[1]) not in CHANNELS:
-            sys.exit(f"issue {issue} has no channel in its title ({title!r}): a video's issue is opened with "
-                     "python tools/video_issue.py <channel> …, its title starting with [<N>. <channel name>]")
-        number, old_name = int(found[1]), found[2]
-    hard = []
-    seal, frame, engine = story.get("kicker"), story.get("style"), story.get("channel")
-    for what, viet, value, table in (("seal", "con dấu", seal, SEALS), ("frame", "khung hình", frame, FRAMES),
-                                     ("engine channel", "máy dựng", engine, ENGINES)):
-        if isinstance(value, str) and value in table and number not in table[value]:
-            channels = ", ".join(f"{n}. {CHANNELS[n][0]}" for n in sorted(table[value]))
-            hard.append((f"its {what} {value} is that of {channels}", f"{viet} {value} là của kênh {channels}"))
-    hard.extend(seal_problems(story, path.stem, number))
-    hard.extend(frame_problems(story, path.stem, number))
-    listed, stopped = table_info(path.stem)
+    number = channel_of(title)
+    if number is None:
+        sys.exit(f"issue {issue} has no channel in its title ({title!r}): a video's issue is opened with "
+                 "python tools/video_issue.py <channel> …, its title starting with [<N>. <channel name>]")
+    now = named_now(title, number)
+    old_name = "" if now else TITLE.match(title.strip())[2]
+    hard = kind_problems(story, name, number, repo) if now else []
+    listed, stopped = table_info(name)
     if listed is not None and listed != number:
         hard.append((f"DA-LAM.md lists it in the table of channel {listed}",
                      f"bảng video đã làm (DA-LAM.md) ghi nó ở kênh {listed}"))
-    dated = re.search(r"\d{4}-\d{2}-\d{2}", path.stem)
-    if stopped and (not dated or dated[0] >= SPLIT) and story.get("style") != "kami":
-        hard.append((f"DA-LAM.md lists it under a stopped format's table instead of the active table of channel {number}",
+    dated = re.search(r"\d{4}-\d{2}-\d{2}", name)
+    if now and stopped and (not dated or dated[0] >= SPLIT) and story.get("style") != "kami":
+        hard.append((f"DA-LAM.md lists it under a stopped kind's table instead of the table of channel {number} of today",
                      f"DA-LAM.md đang ghi video mới vào bảng dạng cũ đã dừng thay vì bảng mới của kênh {number}"))
-    named, notes = alike(story, path.stem, number)
+    notes = []
     if listed is None and story.get("stage") == "render" and not story.get("trial"):
-        notes.append(f"note: {path.stem} is in no table of DA-LAM.md yet: add its line to the table of channel {number}")
-    return {"story": path.stem, "issue": issue, "number": number, "title": title, "hard": hard, "named": named,
-            "notes": notes, "sure": SURE in {label.get("name") for label in data.get("labels") or []},
-            "name": CHANNELS[number][0] + (f" (phiếu mở trước 4/12/2026 ghi tên cũ: {old_name})" if old_name else "")}
+        notes.append(f"note: {name} is in no table of DA-LAM.md yet: add its line to the table of channel {number}")
+    return {"story": name, "issue": issue, "number": number, "title": title, "hard": hard, "notes": notes,
+            "name": CHANNELS[number][0] + (f" (phiếu mở trước 8/12/2026 ghi tên cũ: {old_name})" if old_name else "")}
 
 
 def story_channel(path):
-    """The channel of a story from its issue's title, after checking its seal, frame, table and the people its first
-    line names: (number, name, title); stops with a message (exit code 3) when they do not agree. What the first line
-    names is passed when the owner confirmed the channel (--confirm): the main person is the owner's to say."""
+    """The channel of a story from its issue's title, after checking its repo, seal, frame and table: (number, name,
+    title); stops with a message (exit code 3) when they do not agree."""
     seen = look(path)
     issue, number, title = seen["issue"], seen["number"], seen["title"]
-    problems = seen["hard"] + ([] if seen["sure"] else seen["named"])
+    problems = seen["hard"]
     if problems:
         if env_path := os.environ.get("GITHUB_ENV"):   # on GitHub the issue's failure comment gives this reason
             with Path(env_path).open("a", encoding="utf-8") as output:
@@ -332,53 +275,18 @@ def story_channel(path):
                              "thì sửa kịch bản\n")
         print(f"WRONG CHANNEL? issue {issue} is channel {number} ({CHANNELS[number][0]}), but "
               + "; ".join(english for english, _ in problems) + f".\nIssue: {title}\nIf the issue is wrong, open a new "
-              "one under the right channel and write its number in the story; if the story is wrong, fix it."
-              + ("\nIf the story is right all the same (its main person is this channel's), ask the owner which "
-                 "channel it is, in the chat, then: python tools/video_issue.py --confirm "
-                 f"stories/{seen['story']}.json \"<the owner's words>\"" if seen["named"] and not seen["hard"] else ""),
+              "one under the right channel and write its number in the story; if the story is wrong, fix it.",
               file=sys.stderr)
         sys.exit(3)
-    if seen["sure"] and seen["named"]:
-        print(f"note: the owner confirmed channel {number} on the issue (label {SURE!r}); the check had said: "
-              + "; ".join(english for english, _ in seen["named"]))
     for note in seen["notes"]:
         print(note)
     return number, seen["name"], title
 
 
-def confirm(path, words):
-    """The owner said in the chat which channel the story is: recorded on its issue (the label SURE and a comment with
-    the owner's words), after which --story passes what the first line names. Never without the owner's word."""
-    seen = look(path)
-    if not words.strip():
-        sys.exit("give the owner's words from the chat")
-    if seen["hard"]:
-        sys.exit("the owner's word does not settle this: " + "; ".join(english for english, _ in seen["hard"])
-                 + ". Fix the story or open the issue under the right channel.")
-    if not seen["named"]:
-        sys.exit(f"nothing to confirm: the check passes (kênh {seen['number']} · {seen['name']})")
-    repo, issue, number = this_repo(), seen["issue"], seen["number"]
-    owner_check(repo)
-    code, _ = gh(f"repos/{repo}/labels/{quote(SURE, safe='')}")
-    if code != 0:
-        code, out = gh(f"repos/{repo}/labels", "--input", "-", data={
-            "name": SURE, "color": "0e8a16",
-            "description": "Chủ kênh đã nói video này đúng kênh, dù câu mở đầu nhắc người của kênh khác"})
-        if code != 0:
-            sys.exit(f"could not make the label {SURE!r}: {out}")
-    code, out = gh(f"repos/{repo}/issues/{issue}/labels", "--input", "-", data={"labels": [SURE]})
-    if code != 0:
-        sys.exit(f"could not put the label on issue {issue}: {out}")
-    gh(f"repos/{repo}/issues/{issue}/comments", "--input", "-", data={"body": (
-        f"🤖 Chủ kênh xác nhận video này là của kênh {number} · {CHANNELS[number][0]}: “{words.strip()}”\n\n"
-        "Máy đã hỏi lại vì " + "; ".join(viet for _, viet in seen["named"]) + "." + FOOTER)})
-    print(f"confirmed: kênh {number} · {seen['name']} — issue {issue}")
-
-
 def deliver(path, folder):
     """The finished video and its caption from the renders branch, named by the story's channel."""
     number, name, title = story_channel(path)
-    story = Path(path).stem
+    story = story_name(path)
     folder = Path(folder)
     folder.mkdir(parents=True, exist_ok=True)
     saved = []
@@ -431,12 +339,12 @@ def main(argv):
     if argv[:1] == ["--deliver"] and len(argv) == 3:
         deliver(argv[1], argv[2])
         return
-    if argv[:1] == ["--confirm"] and len(argv) == 3:
-        confirm(argv[1], argv[2])
-        return
     if argv[:1] == ["--list"]:
         for number, (name, repo, _, about) in sorted(CHANNELS.items()):
-            print(f"{number:2d}. {name:22s} {repo.split('/')[1]:28s} {about}")
+            frame, material = MAKES[number]
+            where = "repo news " if repo == NEWS else "repo remix"
+            print(f"{number:2d}. {name}\n      {where} ({repo.split('/')[1]}) · khung: {frame}\n      {about}\n"
+                  f"      hình: {material}")
         return
     note = ""
     if "--note" in argv:
@@ -459,7 +367,7 @@ def main(argv):
             + (f"\n\n{note.strip()}" if note.strip() else "") + FOOTER)
     code, out = gh(f"repos/{repo}/issues", "--input", "-",
                    data={"title": title_of(number, japanese, vietnamese), "body": body,
-                         "labels": [label_of(number), BUSY[repo], *EXTRA.get(number, [])]})
+                         "labels": [label_of(number), BUSY[repo], *EXTRA.get(repo, [])]})
     if code != 0:
         sys.exit(f"could not open the issue: {out}")
     issue = json.loads(out)

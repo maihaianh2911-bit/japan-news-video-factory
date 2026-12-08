@@ -1,5 +1,196 @@
 # japan-news-video-factory — notes for Claude
 
+## 8/12/2026, the fixed division of labour and the 14 channels of today — read this first, it wins over everything below
+On 8/12/2026 the owner fixed who does what and what each of the 14 accounts makes ("Bây giờ phân công cố định như sau:
+phần kịch bản, đo độ dài 63–64 giây, sửa phát âm tiếng Nhật, viết caption và mở phiếu trên GitHub sẽ do bên viết kịch
+bản làm sẵn và đẩy lên main. Mày phụ trách toàn bộ phần kỹ thuật kho mã nguồn, xây khung hiển thị, cắt đoạn video nguồn,
+chọn ảnh và xuất video."). **This section wins over every older line of this file** about what a channel makes, who
+writes a script, how an issue is opened and how a picture may be used. Channel 1 alone is as it was ("giữ nguyên tuyệt
+đối"): the next section, blocks 1 and 7H and the common rules are its rules.
+
+### Who does what
+- **The script side** (another assistant working with the owner) writes the script, measures it at 63–64 s
+  (`python tools/readings.py stories/<name>.json`), sets the readings (`"say"`), writes the posting caption and opens the
+  issue (`python tools/video_issue.py <channel> "<Japanese title>" "<the idea in Vietnamese>"`), and **pushes it all to
+  `main`**: `stories/<name>.json` at `"stage": "script"` with the issue's number in `"issue"`, and `captions/<name>.txt`.
+- **Claude** (every chat of this repo) does the engineering of the repositories, the frames, the cuts of the source
+  videos, the pictures and the video. **Claude writes no script and proposes none** (owner, 8/12/2026: "m sẽ chỉ phụ
+  trách dựng, m đéo biết viết kịch bản"): every older line of this file that has Claude write, improve or lengthen a
+  script (common rules 5–12, "When the owner pastes a script", the script rules of the blocks) is now the script side's
+  business. They stay below as the record of what the owner asked of a script.
+- **`"stage": "script"`** is the hand-over. A push of such a story only checks it (`python -m news.custom`, and the
+  channel of its issue), puts `jnews-plan` on the issue and says so there: nothing is searched or rendered. Claude
+  then adds the searches and sets `"stage": "find"`, picks, reviews, sets `"stage": "render"`, checks the video and
+  delivers it, as `AGENT_JNEWS.md` and "Story format, pictures and preview" say.
+
+### The coordination rules (owner, 8/12/2026: "để mọi chat sau đều tuân thủ")
+1. **An issue whose script and caption are on `main` is built as written.** Claude does not rewrite, shorten, lengthen
+   or reword the approved script or its caption. The one thing Claude may add is a `"say"` (the reading in kana) where
+   the voice reads a word wrongly. The words on screen are the script's too (`headline`, `masthead`, `kicker`,
+   `keywords`, the posts). A long first sentence may still be cut into two lines of the story where the frame needs it
+   (a big quote takes 56 characters), the words unchanged. A fault of the script itself (a wrong name, a wrong
+   character, a length outside 61–65 s) is said on the issue for the script side to fix; it is not fixed silently.
+2. **The picture rules, all four mandatory:**
+   - **(a) The first picture or cut, at second 0.0,** shows the face of the main person clearly, or the most striking
+     scene of the story, and fits the opening line.
+   - **(b) No picture and no cut is used twice in one video.** This replaces the line of 19/11/2026 "a picture may be
+     used again where it fits" and the same allowance in block 7H. `python -m news.custom` refuses it for a story dated
+     from 2026-12-09.
+   - **(c) No empty building, gate or street while the voice speaks of a person**: the picture shows the people the
+     words are about.
+   - **(d) After the render, the frames of every second are looked at** (common rule 26): no half face of a stranger
+     cut by the edge of the frame. Such a picture is framed again (`focus`), cropped, masked (`tools/mask_faces.py`)
+     or changed, and the video rendered again.
+
+### The 14 channels (owner, 8/12/2026) — `python tools/video_issue.py --list` prints this table
+| # | Issue title | Repo | Frame (`style`) | What it is made of |
+| --- | --- | --- | --- | --- |
+| 1 | `[1. Hoàng gia Nhật trước Reiwa]` | news | `story` · `album` · `magazine` · `band`; seal `皇室の物語`, `皇室の話題` or `皇室秘話` | real photographs Claude searches; a video the owner sends when there is one. **Unchanged.** |
+| 2 | `[2. Review phim A]` romance films, TV drama | news | `band` (a 16:9 source whole in the wide band), `full` for a vertical source | cuts of the video the owner sends |
+| 3 | `[3. Sao Nhật A]` Japanese stars, cut from YouTube videos (the account out of beta) | news | `band` · `magazine`, `full` for a vertical source | cuts of the video the owner sends |
+| 4 | `[4. Sao Nhật B]` the same, to compare with 3 | news | as 3 | cuts of the video the owner sends |
+| 5 | `[5. Review hoạt hình A]` anime reviews | news | `band`, `full` | cuts of the video the owner sends |
+| 6 | `[6. Thế chiến 2]` the Second World War | news | `band` · `story` | cuts of the video the owner sends, with real archive photographs between them (`wiki:`, `jps:`, `web:`) |
+| 7 | `[7. Truyện bảng tin]` a story told on a thread board | news | **`bbs`** (new) | nothing: the board is drawn by the machine |
+| 8 | `[8. Tâm lý hoạt hình 2D]` psychology, drawn in 2D | **remix** | the `doodle` kit (`doodle/stories/<name>/story.json`) | Claude draws it |
+| 9 | `[9. Chuyện thật ít người biết 3選]` | news | `showa` (block 9) | real photographs Claude searches |
+| 10 | `[10. Review hoạt hình B]` to compare with 5 | news | as 5 | cuts of the video the owner sends |
+| 11 | `[11. Review phim B]` crime films, true stories | news | as 2 | cuts of the video the owner sends |
+| 12 | `[12. Truyện 2ch gia đình A]` (the account stays in beta) | news | **`2ch`** (new) | the board is drawn; illustrations when someone supplies them |
+| 13 | `[13. Truyện 2ch gia đình B]` to compare with 12 | news | **`2ch`** | as 12 |
+| 14 | `[14. Tình huống 60 giây]` a situation in 60 seconds | news | **`countdown`** (new) | pictures that fill the screen: supplied, or searched |
+
+- **The three new frames were shown to the owner as trials on 8/12/2026** (`2026-12-08-thu-bbs-3man`,
+  `2026-12-08-thu-2ch-gibo`, `2026-12-08-thu-countdown-shuden`, made from the script side's own sample scripts) and wait
+  for the owner's word ("dựng bản thử ngắn cho tao duyệt khung trước"). What the owner changes on them is written here.
+- **The channel check** (`tools/video_issue.py`): the issue's title gives the channel. The seals, frames and first-line
+  words that told the kinds of 4–5/12/2026 apart were taken out on 8/12/2026 (the owner: "khi bên kịch bản mở phiếu mới
+  không bị máy chặn lỗi WRONG CHANNEL"). What is still held: channel 1 carries one of its three seals; `bbs` is 7's,
+  `2ch` 12's and 13's, `countdown` 14's, `showa` 9's; a story of channel 8 is a `doodle` story of the remix repo; a
+  story stands in the table of its own channel in `DA-LAM.md`. The pairs (3 and 4, 5 and 10, 2 and 11, 12 and 13) make
+  the same kind and are not told apart by the machine: the number in the issue's title is the account. An issue opened
+  under an older name of its channel (`[7. Hậu trường Hoàng gia Nhật]`) is of the old kind: only its table is compared.
+  `--confirm` and the label `Chủ kênh đã xác nhận kênh` went with the first-line check.
+- **`DA-LAM.md` keeps every video ever made** (the script side reads it so that no story is told twice): the tables of
+  the kinds stopped on 8/12/2026 are marked `ĐÃ DỪNG`, and each channel has a new table for its kind of today. Claude
+  adds the story's line in the push that sets `"stage": "render"`, as before.
+- **The picture library `stories/media/library/` stays** as it is.
+
+### What the script side pushes: the story file of each frame
+Every story (the keys of "Story format, pictures and preview" hold): `title` (Japanese, not shown), `date`, `"stage":
+"script"`, `issue`, `style`, `"pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}`, `"voice": 2.4`, `fx`,
+`scenes` (each with `lines`: a sentence, or `{"text": …, "say": "<kana>"}`). No `searches`, no `photo`, no `music`:
+Claude adds them. One voice reads everything, 青山龍星 (common rule 21): the speakers of a story are told apart by what
+is seen, not heard.
+
+**`bbs` — channel 7.** The thread's title on top, a green board that fills post by post, the narrator's words under it.
+```json
+{"title": "…", "date": "2026-12-09", "stage": "script", "issue": 201, "style": "bbs",
+ "kicker": "深夜の掲示板",
+ "masthead": "妻に毎月3万円も渡しているのに出て行かれた",
+ "keywords": ["3万円", "離婚通知"],
+ "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}, "voice": 2.4,
+ "fx": {"motion": true, "text": true, "enhance": true},
+ "scenes": [
+  {"lines": [
+    {"text": "「専業主婦の妻に毎月3万円も渡しているのに出て行かれた。俺が悪いですか？」。", "who": "スレ主"},
+    "深夜の掲示板への投稿が、一夜で大炎上しました。",
+    {"text": "掲示板の住民からは「それは奴隷扱いだ」「今すぐ弁護士から通知が来るぞ」と批判が殺到します。", "who": "名無しさん"},
+    {"text": "数日後、夫が最後に書き込んだ「すべて失いました」という一行に…", "who": "スレ主", "tag": "数日後", "strong": true}]}]}
+```
+- `kicker`: the name of the board (in its green bar). `masthead`: the title of the thread, 45 characters at most, big
+  at the top from the first frame. `keywords`: printed in red.
+- **A line with `"who"` puts a post on the board** at the moment the voice reaches it: each 「…」 of the line is one
+  post of `who`; a line that has no 「」, or is nothing but its 「」, is one post as a whole (and gets no caption).
+  `"post": "<words>"` (or a list) gives the words of the board when they are not the 「…」 of the line. The posts are
+  numbered in order (`3：名無しさん`); the thread starter (`スレ主`, `イッチ`, `投稿者`) is red, the others green.
+- **A line without `"who"` is the narrator's**: read as a caption under the board; before the first post it stands big
+  on the empty board.
+- `"reply": 3` prints 「＞＞3」 over the post; `"tag": "続報"` a small mark beside the name (8 characters); `"strong":
+  true` the whole post in red (the turn of the story). A post holds 96 characters at most.
+- `headline` and `label` are not needed. Scenes only group the lines (a short pause between scenes).
+
+**`2ch` — channels 12 and 13.** A navy page: a red tag and the title, a cream board on which each speaker's words come
+as a card with a round mark and a name plate in the speaker's colour.
+```json
+{"title": "…", "date": "2026-12-09", "stage": "script", "issue": 202, "style": "2ch",
+ "kicker": "2chスカッと",
+ "masthead": "回復した義母が放った一言で家族の運命がひっくり返りました",
+ "keywords": ["3000万円", "父の名義"],
+ "cast": {"イッチ": "#1565c0", "義母": "#c62828", "夫": "#2e7d32", "スレ民": "#546e7a"},
+ "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}, "voice": 2.4,
+ "fx": {"motion": true, "text": true, "enhance": true},
+ "scenes": [
+  {"lines": ["8年間も寝たきりの義母を一人で介護し続けた私に、回復した義母が放った一言で家族の運命がひっくり返りました。"]},
+  {"lines": [
+    {"text": "私の預金3000万円は全部、実の娘の義姉子に譲るわ。", "who": "義母"},
+    {"text": "8年も丸投げしておいて用済み宣言！？", "who": "スレ民"},
+    {"text": "でもこの一軒家、私の父の名義ですけど大丈夫ですか？", "who": "イッチ", "strong": true}]},
+  {"lines": ["3日後、二人が泣きながら謝罪の電話をかけてきましたが、着信拒否にしました。"]}]}
+```
+- The keys of `bbs`, plus `"cast"`: the colour of each speaker (`"#rrggbb"`); a name without one gets a colour of its
+  own (`イッチ` blue, `スレ民` and `名無し` grey). `kicker`: the red tag; `masthead`: the title, 45 characters at most.
+- **`"text"` is what the speaker says, without the name and without the outer 「」** (the card shows the name; a name
+  in the text would be read aloud). A line without `"who"` is the narrator's (the opening, the ending).
+- A scene may carry pictures (an illustration in a window between the title and the board); then every scene shows
+  one. Without pictures the board takes the whole page.
+
+**`countdown` — channel 14.** The picture fills the screen; a clock at the top counts down to zero at the last word;
+the hook big in the middle (keywords red); white captions with yellow keywords.
+```json
+{"title": "…", "date": "2026-12-09", "stage": "script", "issue": 203, "style": "countdown",
+ "clock": 60, "kicker": "60秒の状況",
+ "keywords": ["終電", "今すぐ降りろ"],
+ "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}, "voice": 2.4,
+ "fx": {"motion": true, "text": true, "enhance": true},
+ "scenes": [
+  {"label": "終電", "headline": "終電の電車で", "lines": [
+    {"text": "終電間際のガラガラの電車で、見知らぬ中年男性が突然私を怒鳴りつけ、", "quote": true},
+    "人生最大の恐怖を味わいました。"]},
+  {"label": "ルール", "value": "ルール1", "headline": "声を出さない", "lines": [{"text": "ルール1。", "quote": true}]},
+  {"label": "無人駅", "headline": "今すぐ降りろ", "lines": ["すると次の小さな無人駅に停車した瞬間、…"]}]}
+```
+- `"clock"`: the seconds the clock starts from (10–180, 60 when left out). It waits while the first line is read,
+  then runs to the end of the video and turns red for its last 10 seconds.
+- The first line is the hook: `"quote": true`, 56 characters at most (a longer first sentence: its first part the
+  quote, the rest the next line). Each scene has a `headline` (not shown in this frame, kept for the lists).
+- A scene with a `"value"` is a card over its picture (`value` in white, `headline` big in yellow, a hit on the
+  sound): a rule, a step, a choice. Its line is the quote that reads it.
+- The pictures (drawn or photographed, tall, at least 1080×1920) go to `stories/media/<name>/` on `main` when someone
+  supplies them; otherwise Claude searches.
+
+**The video channels — 2, 3, 4, 5, 6, 10, 11.** The usual story file with `"style": "band"` (`"full"` when the source
+video is vertical), the five effects (`"fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance":
+true}`), a `kicker` (a short seal of the kind, free), a `masthead` of 12 characters at most (the name of the film, the
+star), and for every scene `label`, `headline` (2 rows at most) and `lines`; the first line a `"quote": true` hook.
+The issue says which video of the box the story is cut from (the file's name).
+- **The video itself is not pushed.** The owner drops it into the channel's box, a draft release `nguon-kenh-<NN>`
+  (GitHub → Releases; a draft is seen by the owner alone; "Save draft", never "Publish"). `python
+  tools/source_clips.py boxes` lists the boxes, `… get <channel> <file> <folder>` takes a video out.
+- **The cuts** (owner, 8/12/2026): moving, **5 seconds at most**, **without the sound of the source**, clean of
+  burnt-in words and logos (`--crop`), **never two neighbours in a row** (two cuts shown one after the other are taken
+  5 seconds apart at least in the source), none twice. `python tools/video_frames.py <video> <story>` lays out the
+  shots with their times; `python tools/source_clips.py cut <video> <story> 75.4-79.6,1:32-1:36 [--crop x,y,w,h]`
+  cuts them into `stories/media/<story>/a_00754_042.mp4` (source, start and length in tenths of a second) and prints
+  the `file:` searches; `python -m news.custom` holds a story dated from 2026-12-09 to these rules.
+- Channel 6 puts real archive photographs between the cuts. The reviews (2, 5, 10, 11) do not tell the ending of the
+  film: that is the script's rule, and Claude does not show the last scenes of the source either.
+- The risk the owner knows: footage of films, anime and TV is recognised by the platforms, and a whole film kept in a
+  public repository can be taken down by its owner: the boxes stay drafts and a video is deleted from its box once
+  its story is made.
+
+**Channel 9** (`showa`) and **channel 1**: as their blocks below say (block 9; blocks 1 and 7H). **Channel 8** is made
+in `japan-remix-video-factory` (its `CLAUDE.md`): the script side pushes `doodle/stories/<name>/story.json` (`title`,
+`lines`) and `doodle/stories/<name>/caption.txt` there, and opens the issue in that repo with the same tool.
+
+### What Claude could not do on 8/12/2026
+- **The boxes of channels 1, 2, 4, 6, 10 and 11 do not exist yet, and the boxes of 3, 5 and 9 are published** (anyone
+  can download their videos): a cloud session may not create or edit a release ("Creating, editing, or deleting
+  releases is not permitted for this session type"), and Claude did not go round that. The owner makes a box in a
+  minute: Releases → "Draft a new release" → tag `nguon-kenh-02` (two digits) → title `Kênh 02 · Review phim A — Hộp
+  thả video nguồn` → "Save draft". A published box is public: the owner deletes the videos in it that are no longer
+  needed, or deletes the release and makes a new draft with the same tag.
+
 ## The common rules — every channel of this repo (owner, 26/11/2026)
 The owner asked for one list of the rules that hold for every channel, went through it in a chat and said "đẩy bản
 quy tắc chung của mày thay cho bản cũ đi" (26/11/2026). It replaces the "Iron rules" of 16/11/2026 and "The owner's
@@ -182,90 +373,17 @@ over every older line of this file about what channel 1 makes and about where a 
 - **Claude's reading, not the owner's words**: "nội dung cũ nổ view" is taken as the kinds that drew views. Whether a
   story already told may be told a second time was not said, so the rule of `DA-LAM.md` stands: ask the owner before a
   story of the list is made again. Before a story is proposed for channel 1, read the tables "kênh 1" and "kênh 7" both.
-- **The other accounts are not important to the owner now.** What is made on them was not decided on 8/12/2026 (the
-  other assistant's plan was not taken: 2ch-style stories on accounts 2, 3 and 12, Shōwa legends on 4, the war years on
-  6, the rest kept in reserve; its 34-second 2ch sample in 16:9 is on the branch `video-thu-6-kenh` of
-  `japan-remix-video-factory`). Their blocks below stay as what was locked in on 4–5/12/2026; a chat makes a video for
-  one of them when the owner asks for it.
+- **The other accounts**: later the same day the owner gave each of them a kind and fixed who does what: the first
+  section of this file (the other assistant's first plan, 2ch-style stories on accounts 2, 3 and 12 and its 34-second
+  2ch sample in 16:9 on the branch `video-thu-6-kenh` of `japan-remix-video-factory`, was the starting point of it).
 
-## The 14 channels after 4/12/2026: 4 topics, 4 chats (start here)
-**8/12/2026: for what channel 1 makes, and for the account the block-7H videos are posted on, the section above wins.**
-
-On 4/12/2026 the owner sent the TikTok numbers of all 14 accounts and had them reviewed ("hôm nay tổng kết 14 kênh, xem
-nội dung nào hiệu quả thì làm tiếp, nội dung nào k ổn thì dừng, thay đổi"). Of the eight videos over 10K views, all eight
-were on four topics (the Japanese imperial family, Japanese stars, the British royal family, Japanese history), and the
-explainers (health, psychology, business), the AI-picture videos and the stories of people few know stayed at 40–300.
-The owner then decided: "Giảm 14 kênh xuống còn 4 nội dung thôi đc k", and, when Claude proposed running only 8
-channels, "ko, 4 nội dung cho đủ 14 kênh, dĩ nhiên là làm mỗi kênh 1 dạng nội dung, nghiên cứu xem". Claude looked at
-what draws views in Japan for each topic (Japanese YouTube and TikTok, read through search results: the figures of the
-market below are from search summaries, not opened pages, and are a hint, not proof) and proposed one format a
-channel; then, asked whether 14 chats are needed, proposed 4; the owner: "bây giờ m chỉnh sửa lại 2 repo trên github đi,
-như những gì m vừa nói". **This section wins over every older line of this file about which channel makes what** (the
-table of 30/11 below, the plan of 29/11, the headings of the blocks); the bullets of the 30/11 section about issues,
-pushes, setup, find folders and lengths still hold.
-
-| Topic and chat | # | Channel (issue label) | The one format of the channel | Its rules | State on 4/12/2026 | Evidence (TikTok views, 4/12/2026) |
-| --- | --- | --- | --- | --- | --- | --- |
-| Japanese imperial family | 1 | Hoàng gia Nhật trước Reiwa | the imperial family before Reiwa (Shōwa & Kōjun, the Heisei couple Akihito & Michiko, Empress Teimei, the princely brothers; select Meiji/Taishō moments): (a) courage, protecting a spouse or loyal retainer under pressure, and (b) surprising human episodes from chamberlains' memoirs | block 1 (updated 4/12) | runs | 127K 「良宮でよい」, 75K MacArthur; market Shorts: 6.9M Shōwa episode, 5.9M MacArthur, 4.24M defending a retainer, 3.31M fugu episode |
-| | 7 | Hậu trường Hoàng gia Nhật | palace winds, contrasts & `スカッと` defences (`皇室秘話`): court/宮内庁 pressure, contrasts between branches (Akishino/Kiko vs the Emperor's household), and poised defences by Kikuko, Hisako, Hanako, Sayako, Masako — autonomous from high-view topics + press photos (owner video optional) | block 7H (updated 4/12) | runs since 3/12 | 105K 「僕は、皇太子である前に、君の夫だ」; market Shorts: 1.83M & 1.28M 違和感, 1.76M Sayako defending Masako, 135K–323K スカッと/ベール事件 |
-| | 13 | Gia đình Thiên hoàng Reiwa | the Reiwa household's `神対応` & warm family moments (`令和の皇室`): Naruhito, Masako & Aiko handling unexpected moments at duties/diplomacy/streets + warm bonds (with Sayako, Hanako, Hisako); owner sends long source videos (`<= 5s` non-adjacent cuts + press photos) | block "Gia đình Thiên hoàng Reiwa" (updated 4/12) | **locked in 4/12** | market Shorts: **1M–12.39M views** (12.39M Aiko guide moment, 6.25M Aiko 神対応, 4.58M motorcade yielding to ambulance, 3.57M–3.36M Masako) |
-| True life-or-death decisions & unsung heroes | 14 | Người hùng giữa lằn sinh tử | **true stories of one real person making a life-or-death rescue decision or standing against public criticism to save lives (`"style": "mochi"`)**, modeled on `もちもちラボ`: pure white `#ffffff` page, bold black 2-row `masthead`, `920×920` rounded `1:1` silhouette-comic AI illustrations, black captions with red keywords | block "Người hùng giữa lằn sinh tử" (rebuilt 5/12) | **locked in 5/12** | model `もちもちラボ` (12.2K subs, zero flops): **190K** 普代村15.5m水門, **93K** エベレスト400m引き返し, **46K** 関東大震災・大川署長 |
-| Japanese stars & athletes | 3 | Chuyện đời sao Nhật | **entertainment stars** (singers, actors, idols — never athletes): **(a)** a star who died & the living spouse/children now, AND **(b)** a **living** star overcoming a major crisis/illness/retirement (`家族の物語` / `夫婦の物語` / `あの人の今`); emotion-matched photos | block 2 (updated 4/12) | **locked in 4/12** | 60K 團十郎・麻央, 18K 中尾彬, 11K 西城秀樹; market: 1.56M, 1.07M 中森明菜, 520K 石橋貴明 |
-| | 4 | Khoảnh khắc đẹp của sao Nhật | one moving / `神対応` moment of a **comedian, TV legend or national star** (`人物伝`): topics picked from **hits uploaded in the last 2 weeks** on rival Shorts channels, fact-checked & rewritten in our own words + emotion-matched clean photos (no source video needed) | block 6 (updated 4/12) | **locked in 4/12** | market Shorts in last days: 2.02M Shimura×Hamada (6d), 730K Shimura×Yuki (2d), 460K Sugi (2d), 260K Matayoshi (2d), 120K Udo (21h) |
-| | 10 | Bóng chày và thể thao Nhật | **Japanese baseball & national athletes (`球界秘話` / `伝説の瞬間`)**: **one match / one single incident** (never a 20-year biography flashback), picked from **hits in the last 2 weeks** on rival baseball Shorts channels, prioritizing active icons (大谷翔平, 山本由伸, イチロー, ダルビッシュ, 羽生結弦…); clean sports photos, `speed: 1.3`, piano | block "Bóng chày và thể thao Nhật" (updated 4/12) | **locked in 4/12** | market Shorts in last 2w: **12.78M** Ohtani, **4.11M & 3.97M** Ichiro, **3.75M & 3.20M** Yamamoto, **1.14M** Ohtani booing (10d), **575K** Ichiro bow (3d), **125K** Ichiro (1d) |
-| Everyday Japanese kindness through foreign eyes | 11 | Lòng tốt của người Nhật | **one quiet everyday moment of ordinary Japanese people (bus drivers, station staff, passengers, shopkeepers, children) moving foreign visitors/residents (`"style": "omotenashi"`)**, modeled on `知られざる日本の輝き`: 16–18 full-bleed candid Japan street AI photos, red `「…」` exclamation hook | block "Lòng tốt của người Nhật" (rebuilt 5/12) | **locked in 5/12** | model `知られざる日本の輝き` (109K subs): **1.24M** peak, **170K** McDonald's (9d), **100K** 路線バス (1d!), **92K** & **91K** last week |
-| Japanese history | 5 | Đấu trí thời Sengoku | **warlord wit, confrontation & dialogue drama (`戦国逸話ドラマ`)** around S-tier names (家康, 秀吉, 信長, 政宗, 信玄…), modeled on `ほんまかいな日本史`: `"style": "sengoku"` (100% full-bleed `1080×1920` photorealistic live-action period AI/taiga stills, zero bars/boxes, centered short keyword-colored captions) | block 3 (rebuilt 4/12) | **locked in 4/12** | own: 14K 小田原 (6 `jidai` videos fell to 155–267); model `ほんまかいな日本史` (15.9K subs): **1.04M, 190K, 180K, 164K, 158K, 147K** |
-| Shōwa everyday memories | 6 | Ký ức Shōwa | **relatable Shōwa everyday & school/childhood life that would be banned today (`今ならありえない / 今なら一発アウト！昭和の〇〇4選`, `"style": "dagashi"`)**, modeled on `昭和ルーティン`: classroom stoves, school lunches, `駄菓子屋`, winter holidays, night trains, offices (`1955–1989`) contrasted with modern figures + comment question, rendered in 16–20 warm 1970s Ghibli/Shōwa anime AI illustrations | block "Ký ức Shōwa" (rebuilt 4/12) | **locked in 4/12** | model `昭和ルーティン` (23.5K subs, zero flops): **100K** 駄菓子屋4選, **96K** 冬の学校4選, **58K** 小学校 (3d), **57K** 給食/Xmas, **47K** 大掃除 (1d); new 146-sub clone hit **25K** |
-| Science, engineering & historical mysteries | 8 | Bí ẩn khoa học và khảo cổ | **uncharted technical, geological, archaeological & historical mysteries — both `…3選` and deep single-mystery stories (`"style": "shinen"`)**, modeled on `@mystery_shinen` (`深淵のアーカイブ`): Japanese lost tech/National Treasures/genome, deep-earth/permafrost/megastructures, and documented ancient/archaeological enigmas (`諸説` noted in `※`); 16–20 photorealistic vertical `9:16` AI cinema stills, `だ・である` voice | block "Bí ẩn khoa học và khảo cổ" (rebuilt 4/12) | **locked in 4/12** | model `深淵のアーカイブ` (33.2K subs): **3.4M** 規格外日本人3選, **1.2M** 永久凍土3選, **1.0M** 異様な存在3選, **942K**, **853K** 地図の嘘, **777K** 地球掘削3選, **728K** 日本人の謎3選, **712K** 大和 |
-| | 9 | Nhật Bản bị lãng quên | **hidden & forgotten real Japan `…3選`** (`"style": "showa"`): 4 proven pillars — (1) hidden peoples/roles, (2) vanished villages & forbidden places (`禁足地`), (3) harsh old customs / dangerous items once normal, (4) history erased from textbooks; **search real archival photos first**, AI only for scenes with no surviving photo | block 9 (updated 4/12) | **locked in 4/12** | own: **4,046** 幻の民族 in 1 day (vs 83–198 bubble/Shōwa nostalgia); market: 4.05M 恐ろしい風習, 1.4M 幻の民族, 1.32M 立入禁止, 1.17M 教科書から消えた, 84K (2d, 804 subs) |
-| British royal family (`japan-remix-video-factory`) | 2 | Nét đẹp Hoàng gia Anh | British wit, warm family moments and gracious public gestures | remix `CLAUDE.md`, k10 | runs | 101K Philip and Elizabeth, 4,871 Margaret (on account 12), 993, 871, 673, 632 |
-| | 12 | Bí mật Hoàng gia Anh | Palace tensions, royal protocols and behind-the-scenes incidents | remix `CLAUDE.md`, k10 | locked in 5/12 | own: Diana 169, 399 (not love or family stories); market: shorts of 510K–1.4M |
-
-- **One story on one channel only.** All 12 channels of this repo now hold distinct, non-overlapping formats:
-  pre-Reiwa emperors/royals to 1, palace contrasts & `スカッと` defences to 7, Reiwa `神対応` & warm bonds to 13;
-  entertainment stars' bereaved families & living stars overcoming life crises to 3, one backstage/`神対応` moment of a
-  comedian or star toward another person to 4, baseball & national athletes to 10; ordinary Japanese citizens' quiet
-  everyday kindness through foreign visitors' eyes (`omotenashi`) to 11; warlord confrontation/wit drama (`sengoku`) to 5,
-  relatable Shōwa childhood/school/family/workplace memories (`1955–1989`, `今ならありえない昭和の〇〇4選`, `dagashi`) to 6,
-  science/engineering/earth/archaeological mysteries in dark cinematic `9:16` AI (`shinen`, `…3選` & single deep mysteries) to 8,
-  hidden & forgotten real Japan `…3選` in archival B&W photos (`showa`: vanished villages, forbidden places, hidden peoples,
-  harsh village customs, textbook-erased history) to 9; true life-or-death rescue decisions & unsung heroes on a pure white
-  `1:1` page (`mochi`) to 14; Elizabeth's generation to 2, Diana and the Wales family to 12. Before writing, read the tables
-  of **every channel of the topic** in `DA-LAM.md`.
-- **Stopped on 4/12/2026**: Edo life, Japan's mysteries with AI pictures, crimes, psychology, the goods rankings and
-  the Shōwa and bubble lists, and in `japan-remix-video-factory` sports news and society news (`tin-tuc/`) and health
-  (`health-sign5/`). Their rules were taken out of the notes the same day (owner: "các kênh cũ k hiệu quả thì xoá đi";
-  the block "The stopped kinds" says where they can still be read); their videos stay in `DA-LAM.md`. What the owner was
-  told is lost: the society news had two videos of 3,106 and 2,490; the sports news ran steadily at 300–800.
-- **The new formats have basic rules since 4/12/2026** (owner: "m tự học cách viết, thêm luật cơ bản vào các kênh mới
-  (các kênh cũ đã hiệu quả thì để nguyên luật), các kênh cũ k hiệu quả thì xoá đi"): Claude wrote them from what the
-  videos with views share (the block of that name, before block 1): the blocks of channels 6, 8, 10, 11, 13 and 14, the
-  comedians of channel 4, and channel 12 in the remix repo. They are where to start: the first script of each is shown to
-  the owner (common rule 5), and what the owner corrects is written into that channel's block. The rules of the
-  channels that work (1, 3, 5, 7, 9 here; 2 in the remix repo) were left as they were.
-- **The numbers of 4/12/2026** (all 14 accounts) are in the first section of `docs/KENH-NHAT.md` of
-  `maihaianh2911-bit/japan-video-factory`. Videos less than two days old were not judged. Some videos stood on another
-  channel's account (幻の民族 of channel 9 on account 05, the Shōwa list on 06; the Sakai fire on both 10 and 11): the
-  owner was asked whether that was on purpose.
-
-**Four chats, not fourteen** (Claude's proposal of 4/12/2026, taken by the owner with the table): one chat a topic,
-**opened anew every day** (a chat that makes three or four videos grows long and slow), plus one chat a week that reviews
-the numbers of all 14 channels (common rule 30).
-
-| Chat | Channels | Repo |
-| --- | --- | --- |
-| Hoàng gia Nhật | 1, 7, 13, 14 | `japan-news-video-factory` |
-| Ngôi sao Nhật | 3, 4, 10, 11 | `japan-news-video-factory` |
-| Lịch sử Nhật | 5, 6, 8, 9 | `japan-news-video-factory` |
-| Hoàng gia Anh | 2, 12 | `japan-remix-video-factory` |
-
-- **Each channel keeps its own block**, whose heading names the channel; a chat that makes four channels never moves a
-  rule from one of them to another (common rule 4: the owner was angry each time a rule of one kind was taken for
-  another). What a chat learns is written into the block of the channel it concerns and pushed, so the next day's chat
-  starts with it.
-- The videos of one chat are made one after another; when a day needs speed, one topic may run in two chats.
-- Every video still has its own issue, opened with `python tools/video_issue.py <channel> …` (the names of the table
-  above; channels 10–14 were renamed on 4/12/2026, their old issues keep their old titles and labels).
+## The 14 channels of 4/12/2026 — replaced on 8/12/2026 (history)
+On 4/12/2026 the owner had the TikTok numbers of all 14 accounts reviewed and put the 14 channels on four topics (the
+Japanese imperial family, Japanese stars, Japanese history, the British royal family), one format a channel, made in
+four chats. On 8/12/2026 the owner kept channel 1 and gave every other channel a new kind (the first section of this
+file). The table of 4/12, its evidence and the four chats: `git show 548dab8:CLAUDE.md`; the numbers of every account
+on 4/12/2026: `docs/KENH-NHAT.md` of `maihaianh2911-bit/japan-video-factory`. A chat now makes whatever issue the
+owner names, by the table of 8/12/2026.
 
 ## How every chat works (30/11/2026; still holds)
 A chat reads the common rules above, the lines "The same for every kind", "What the videos with views share" and **its
@@ -291,33 +409,20 @@ own channel's block only** (common rule 4), and `DA-LAM.md` before a story is pr
   whether an issue is one of that channel.
 - **The channel number of a video comes from one place: the title of its issue** (owner, 04/12/2026: "cái này mà nhầm là
   đăng nhầm kênh đấy"). The video file and its folder carry no channel, so a wrong number is a video posted on the wrong
-  account. Three checks, all from the issue's title:
-  - **before the push that sets `stage: "render"`** (with the story's line already in its active table of `DA-LAM.md`):
-    `python tools/video_issue.py --story stories/<name>.json`. It prints `ok: kênh <N> · <name>`, or stops on
-    `WRONG CHANNEL?` when the story's seal (`kicker`, required from 4/12/2026 on every non-list channel), its frame
-    (`showa` is 9, 11 and 14's) or its table of `DA-LAM.md` (each heading says `kênh <N>`, and a new story placed in a
-    `ĐÃ DỪNG` table is refused) belongs to another channel. Then the issue was opened under the wrong
-    number (open a new one under the right channel and write its number in the story) or the story is wrong (fix it);
-  - **channels that share one look are told apart by what the first line names** (owner, 04/12/2026, told that the
-    machine could not tell two such channels apart: "ko thể sửa đc à"). The list channels 9, 11 and 14 share the `showa`
-    frame and carry no seal, so for a story dated from 4/12/2026 the tool reads its first line (the title read aloud):
-    imperial words and royals (皇室, 天皇, 皇族, 皇后, 陛下, 宮中, 上皇, 愛子さま, 雅子さま…) are channel 14's, star words
-    (芸能人, 芸能界, 俳優, 女優, 歌手, タレント, 芸人…) channel 11's, neither channel 9's (`3人` alone is not counted as 11's). A first
-    line of another channel's kind stops on `WRONG CHANNEL?` (channels 2 and 12 of `japan-remix-video-factory` are told
-    apart the same way, by the people the first line names; the word lists are `ALIKE` in the tool, tried by `python
-    tools/video_issue_test.py`). When the story is right all the same, ask the owner in the chat which channel it is,
-    then `python tools/video_issue.py --confirm stories/<name>.json "<the owner's words>"` (a label and a comment on the
-    issue; never without the owner's word);
-  - **the workflow runs the same check itself** before it searches or renders a story whose issue carries a channel
-    number: a mismatch is not made, the issue gets `jnews-failed` and the reason in Vietnamese. So a wrong channel
-    cannot reach a finished video even when a chat forgets `--story`. Tried on GitHub on 04/12/2026: a trial list
-    「天皇陛下が持っていないもの3選。」 under a channel-9 issue was refused at the step "Check the story" (nothing searched,
-    nothing rendered, the reason on the issue), and every story since 30/11/2026 passes the check;
+  account. Three checks, all from the issue's title (what the tool compares since 8/12/2026: the first section of
+  this file, "The channel check"):
+  - **before the push that sets `stage: "render"`** (with the story's line already in its channel's table of
+    `DA-LAM.md`): `python tools/video_issue.py --story stories/<name>.json`. It prints `ok: kênh <N> · <name>`, or
+    stops on `WRONG CHANNEL?` when the story's frame, its seal (channel 1) or its table belongs to another channel, or
+    when the story stands in a `ĐÃ DỪNG` table. Then the issue was opened under the wrong number (open a new one under
+    the right channel and write its number in the story) or the story is wrong (the script side fixes it);
+  - **the workflow runs the same check itself** before it takes, searches or renders a story whose issue carries a
+    channel number: a mismatch is not made, the issue gets `jnews-failed` and the reason in Vietnamese;
   - **the delivery**: `python tools/video_issue.py --deliver stories/<name>.json <folder>` takes the finished video and
     its caption from `renders` after the same check and names them `kenh<N>-<name>.mp4` and `kenh<N>-<name>-caption.txt`;
     only that file is sent to the owner, and the message starts with `Kênh <N> · <channel name>`;
-  - an issue opened before 4/12/2026 keeps the old name of its channel (`[9. Đồ dùng]`): the number is the account, and
-    the tool says so.
+  - an issue opened under an older name of its channel keeps it (`[9. Đồ dùng]`, `[7. Hậu trường Hoàng gia Nhật]`): the
+    number is the account, and the tool says so.
 - **The tools of every channel** (owner, 04/12/2026: "gán các công cụ edit, tìm ảnh, làm nét v..v..v cho tất cả các
   kênh"), in the order of a video; each channel's block says which of them it leans on:
   - the source video (channels 1, 7 and any video the owner sends): `tools/video_frames.py` (a numbered sheet of its
@@ -405,18 +510,11 @@ deleted (common rule 18).
 
 | Channel (block) | Issue title (label) | Seal (`kicker`) | `pace`: speed, line pause, scene pause | Music |
 | --- | --- | --- | --- | --- |
-| 1 (block 1; block 7H's kind too since 8/12/2026) | `[1. Hoàng gia Nhật trước Reiwa]` | `皇室の物語`, `皇室秘話` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
-| 7 (block 7H) | `[7. Hậu trường Hoàng gia Nhật]` | `皇室秘話` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
-| 13 (Gia đình Thiên hoàng Reiwa) | `[13. Gia đình Thiên hoàng Reiwa]` | `令和の皇室`, `皇室の絆` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
-| 14 (paused) | `[14. Người hùng giữa lằn sinh tử]` | *(paused — awaiting new topic)* | 1.25, 0.05, 0.15 | — |
-| 3 (block 2) | `[3. Chuyện đời sao Nhật]` | `夫婦の物語`, `家族の物語`, `昭和のスター` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
-| 4 (block 6) | `[4. Khoảnh khắc đẹp của sao Nhật]` | `人物伝` | 1.3, 0.05, 0.15 | gentle piano, 0.7 |
-| 10 (Bóng chày và thể thao Nhật) | `[10. Bóng chày và thể thao Nhật]` | `あの人の今` | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
-| 11 (Lòng tốt của người Nhật) | `[11. Lòng tốt của người Nhật]` | none on screen (`showa`) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
-| 5 (block 3) | `[5. Đấu trí thời Sengoku]` | `戦国の物語`, `江戸の物語` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
-| 6 (Ký ức Shōwa) | `[6. Ký ức Shōwa]` | `戦争の記憶` | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
-| 8 (Bí ẩn khoa học và khảo cổ) | `[8. Bí ẩn khoa học và khảo cổ]` | `悲運の人` (the vermilion seal of `history`) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
-| 9 (block 9) | `[9. Nhật Bản bị lãng quên]` | none on screen (`showa`) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 1 (blocks 1 and 7H) | `[1. Hoàng gia Nhật trước Reiwa]` | `皇室の物語`, `皇室の話題`, `皇室秘話` (one of them, held by the machine) | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
+| 9 (block 9) | `[9. Chuyện thật ít người biết 3選]` | none on screen (`showa`) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 7 (`bbs`), 12 and 13 (`2ch`) | `[7. Truyện bảng tin]`, `[12. Truyện 2ch gia đình A]`, `[13. Truyện 2ch gia đình B]` | the board's name or tag, the script's | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 14 (`countdown`) | `[14. Tình huống 60 giây]` | not shown | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 2, 3, 4, 5, 6, 10, 11 (the video channels) | `[2. Review phim A]` … `[11. Review phim B]` | free, the script's | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 
 - The speed 1.25 is one speed for every kind since 26/11/2026 (the history videos read at 1.08–1.15 before); `ts`
   keeps the owner's 1.3.
@@ -620,220 +718,6 @@ Two proven pillars on Japanese YouTube (650K–6.9M views):
   the owner's model script of 24/11/2026 ("When the owner sends an original video").
 - The seal: `皇室の物語` (`皇室の話題` for news of the day).
 
-### 2 and 6. Famous people: the writing of both branches (owner, 30/11/2026) — CHANNELS 3 AND 4
-The famous-people topic has two branches: A, a couple or a family round one moment (block 2), and B, a whole life
-(block 6). Their writing was set together on 30/11/2026 (owner, after the list below was shown: "đc, đẩy 2 luật lên
-đi"). How it came: four drafts of a life of 志村けん were turned down ("vẫn ko ra gì", "nghe nó đéo liên quan gì đến
-nhau mà nó cũng đéo hay"); the owner then showed the three videos of the topic that drew views ("đây là 3 video có
-view": `2026-11-24-nakao-ikenami`, `2026-11-26-danjuro-mao`, `2026-11-24-rikuryu`); a script forced into their shape
-was turned down too ("nó phải phù hợp với câu chuyện chứ, k thể cứ kể gượng ép như thế đc"); and of a hook: "nếu m là
-ng nhật, m đọc hook m có hiểu ko, m có ở lại k hay lướt đi". These points win over any older line of blocks 2 and 6:
-1. **The telling follows the story's own shape.** Before writing, say in one sentence what this story is and what
-   question its first line asks. Never press the shape of another video onto it: the 志村けん and 松井秀喜 drafts
-   that copied the shape of a hit ("N years since …, a promise revealed") promised what the story could not give
-   and jumped back and forth in time.
-2. **Real words first, writing after.** The heart of the script is three or four real lines of the people of the
-   story themselves (the wife, the husband, the child, the master, the pupil), found in press or book sources
-   before a sentence is written. A story without such lines is not written: choose another (the 志村けん drafts had
-   none).
-3. **The first line is one concrete moment or one real line** that a Japanese viewer understands at once and whose
-   answer they cannot guess. A vague line (「…には、最後まで言えなかった願いがありました。」) or a riddle whose
-   answer everyone knows (Nagashima's wish that Matsui manage the Giants, in every paper for years) is scrolled
-   past. Before a script is shown, ask as a Japanese viewer: do I understand it, would I stay, do I already know the
-   answer.
-4. **After the first line, the story is told in the order it happened**, never back and forth.
-5. **Few moments, each told as a scene** in two or three sentences; never one sentence a year.
-6. **The end is a small, concrete, private detail or a real line that answers the first line**: the twisted scarf
-   she dressed him in (`nakao-ikenami`), the blog title 「ママと結婚式したところだよ」 (`danjuro-mao`), the ring
-   stuck at the knuckle (`rikuryu`), 「『遅いよ』じゃないですかね」, 「頼むから、仕事をさせてくれ」. Never a
-   narrator's conclusion; never the first line again.
-7. **A fresh angle helps**: what the people said recently (an interview, a book, a press conference), with the time
-   since the event in the first line (「中尾彬が亡くなって2年半。」, 「…旅立って9年。」).
-8. **The subject is free**: a death and a loss draw views as a love story does (`nakao-ikenami` and `danjuro-mao`
-   are both about a death).
-
-### 2. Stars: bereaved family & living entertainment stars after a life turn — CHANNEL 3
-**Updated 4/12/2026 (owner: "ok chốt, cả việc gộp kênh 3 nữa")**: channel 3 covers **all Shōwa and Heisei entertainment
-stars (singers, actors, idols, TV personalities — never athletes, who belong exclusively to channel 10)** across **both**
-life-turn branches so its S-tier star pool stays deep (~150+ household names) with zero artificial split:
-1. **A deceased star (or deceased spouse/child of a star) and the living family today** (`danjuro-mao` 60K,
-   `nakao-ikenami` 18K, `saijo-hideki-8nen` 11K). **Never make a video where both people of the couple are dead**
-   (`nomura-sachiyo` 555, `kiki-uchida` 442, `sakamoto-kyu` 345).
-2. **A living entertainment star overcoming a major life turn or crisis** — severe illness, peak retirement into an
-   unexpected path, or rebuilding life after a fall/debt (`中森明菜`, `山口百恵`, `石橋貴明`, `見栄晴`…). **Fairness rule for
-   living people**: only facts confirmed publicly by the person, their family, the courts or major press; never mock age or
-   appearance, and never touch unjudged accusations or open scandals. *(One short backstage/`神対応` interaction toward
-   another person belongs to channel 4.)*
-
-- **Must — the script (approved 4/12/2026)**:
-  1. **Hook (≤ 56 characters, 4 rows max)**: name the household-name star immediately + **plant the striking present-day
-     step, turn or contrast that moves viewers** (the quiet step Matsuda Seiko revealed at 62, the 12-year-old daughter's
-     answer on her father remarrying, the star's unexpected life years after retiring). **Drop the mechanical suffix
-     `「…その後の暮らしです。」`** unless completely natural, so hooks never sound repetitive.
-  2. **Chronological 3-beat body (never jump back and forth)**:
-     - Beat 1 (the loss or crisis): one concrete visual detail of the parting, illness or turning point.
-     - Beat 2 (the quiet struggle after): told in our own storytelling words using press as raw material — never a dry list
-       of dates or career records.
-     - Beat 3 (the step forward in recent years — the heart of the video): a concrete act or 1–2 real spoken lines in `「」`
-       from the last few years, with family as the emotional thread.
-  3. **End on a concrete, hopeful present-day scene** (on stage, at home, with a keepsake) — never end on the death, the
-     fall, or a narrator's conclusion.
-  4. **11–15 sentences, `pace`: `1.25 / 0.05 / 0.15`, measured at `63–64 s`** (`tools/readings.py`, rendered `61–65 s`).
-
-- **Must — pictures & pacing (owner, 4/12/2026: "chỉ cần hình ảnh phù hợp với ý nghĩa câu nói là đc")**:
-  1. **Every picture matches the exact meaning and emotion of the line being spoken**: a sorrowful or crisis line takes a
-     quiet, somber photograph; a warm memory or hopeful step forward takes a bright, smiling or expressive stage/family
-     photograph; switch immediately to the person named by the line (mask any unpublicised minor's face with
-     `tools/mask_faces.py`).
-  2. **No picture held too long**: hook ≤ **5 s** (2 pictures if scene 1 > 5 s); body pictures **3–4.5 s each** (16–22
-     pictures per 64 s; ≥ 2 pictures for any scene > 6 s, 3–4 pictures if > 10 s).
-  3. **Look, seal, voice, music**: turn among `"album"`, `"band"`, `"full"` and `"magazine"` by the pictures (never >2
-     in a row in the same frame); seal `家族の物語`, `夫婦の物語` or `あの人の今`; voice `青山龍星` (`"voice": 2.4`); owner's flute
-     (`0.7`). Autonomous from press + library (no owner source video required).
-
-- **Approved model scripts**:
-  - **4/12/2026 — Bereaved family branch** (Matsuda Seiko after losing her only daughter Kanda Sayaka — earning a law degree
-    at 62 in silence; 12 sentences, 634 kana, 63.8 s at 1.25):
-    一人娘の神田沙也加さんを亡くした松田聖子が、六十二歳で明かした静かな一歩に、多くの人が涙しました。2021年12月、舞台で主
-    演を務めていた三十五歳の沙也加さんが、公演当日の札幌で突然この世を去ります。雪の降る斎場の前で、父の神田正輝と並んで小
-    さな骨壺を抱えた松田聖子は、深々と頭を下げたまま言葉を失っていました。「しばらくの間、そっとしておいていただけたらあり
-    がたいです」。その言葉を残して紅白歌合戦も辞退し、彼女は表舞台から姿を消します。数か月後、黒いドレスでステージに戻った
-    彼女は、涙をこらえながら客席へこう語りかけました。「沙也加の歌声は、いまもわたしの中でずっと生き続けています」。そんな
-    深い悲しみの中で、彼女が誰にも言わずに続けていたことがありました。毎晩のように一人で机に向かい、通信教育で中央大学法学
-    部の勉強をやり遂げていたのです。法律の本を開き、レポートを書き続けた四年間でした。2024年の春、六十二歳で卒業を果たした
-    彼女は、「学ぶことが前を向く力をくれた」と明かしました。昨年末には紅白の舞台へ戻り、いまもコンサートではマイクを握りし
-    め、空を見上げて娘のデビュー曲『ever since』を歌い続けています。
-  - **1/12/2026 — Living comeback pacing reference** (`2026-12-01-kiyohara-10nen`, #133, 63.6 s at 1.25; already posted on
-    channel 3 — note: from 4/12/2026 athletes go to channel 10, entertainment stars stay here).
-  - **Earlier hits in `stories/`**: `2026-11-26-danjuro-mao` (60K), `2026-11-24-nakao-ikenami` (18K),
-    `2026-12-02-saijo-hideki-8nen` (11K).
-- Its issues: `python tools/video_issue.py 3 …` (title `[3. Chuyện đời sao Nhật] …`).
-
-### 3. History: warlord wit, confrontation & dialogue drama (`sengoku`) — CHANNEL 5
-**Rebuilt 4/12/2026 (owner: "ok chốt phương án cho kênh 5")**: after checking our own results (all 6 videos forced into the
-heavy `jidai` frame drew only 155–267 views) and visually inspecting the storyboards of active Japanese History Shorts
-channels, channel 5 drops dry battle-map lectures and the cluttered `jidai` frame, adopting the exact content + visual
-formula of **`ほんまかいな日本史`** (`UCTgDJtLGfD2Xfw4dRgxQo5g` — only 15.9K subscribers yet hitting **`1.04M`, `190K`, `180K`,
-`164K`, `158K`, `147K`** views across its 2026 Shorts).
-
-- **Must — topic & content (`戦国逸話ドラマ`)**:
-  1. **One dramatic interpersonal scene — confrontation, bluff, rebuke or unexpected kindness — between a Tier-S warlord
-     everyone knows (`徳川家康`, `豊臣秀吉`, `織田信長`, `伊達政宗`, `武田信玄`, `上杉謙信`, `前田利家`…) and a retainer or rival**,
-     told like a **60-second short film with direct spoken dialogue in `「」`**. Never dry troop-map lectures, never
-     whole-life biographies, never unknown warlords in line 1.
-  2. **Source radar**: scan proven `100K–1M+` anecdotes on `ほんまかいな日本史` (`UCTgDJtLGfD2Xfw4dRgxQo5g`), `深掘りJAPAN`
-     (`UCrrk65x1q3gnnvIZTnTy-iQ`) and `日本史雑学チャンネル` (`UC52yH5u1rjeERpz71pFtuEQ`), cross-check the historical chronicle
-     (`藩翰譜`, `信長公記`, `名将言行録`…; note scholarly disputes in `※` in the caption), and **rewrite completely in our own
-     words**.
-
-- **Must — the script**:
-  1. **Hook (≤ 56 characters, 0–4 s)**: one crisp, ironic or tense sentence naming the Tier-S warlord + the surprising
-     predicament (`敵が残した処刑道具を喜んで持ち帰ろうとした徳川家康は、たった一人の家臣に一喝されました。`). Put 2–3 key words in
-     `"keywords"` so the hook highlights them in vivid red.
-  2. **Body told straight as a live scene**: enter the scene immediately → the warlord's move or mistake → **1–2 sharp
-     spoken lines in `「」`** that turn the tables → crisp resolution.
-  3. **`pace`: `1.25 / 0.05 / 0.15`, measured at `63–64 s`** (`tools/readings.py`, rendered `61–65 s`).
-
-- **Must — editing & AI visuals (`"style": "sengoku"` in `news/render.py`)**:
-  1. **100% full-bleed vertical frame (`"style": "sengoku"`) — ZERO bars, tags or boxes**: picture fills `1080×1920`
-     edge-to-edge; no top `masthead` bar, no `era` badge, no `headline` sub-banner, no bottom black box (`kicker` stays in
-     JSON metadata for `video_issue.py` channel verification without cluttering the screen).
-  2. **Single centered text focal point (`y ≈ 50–60%`)**:
-     - Hook (`0–4 s`): bold white Gothic rows in the center with heavy black stroke and `"keywords"` in **red**.
-     - Body (`4–64 s`): short 1–2 line phrases (`~8–13 chars/row`) in **74px bold white Gothic** with heavy black stroke
-       near center, `"keywords"` in **yellow**.
-  3. **15–18 static photorealistic live-action period AI images + slow `push-in` zoom — generated directly after script
-     approval (skip futile web searches)**: because Sengoku interpersonal scenes have no real photographs, do not waste a
-     `find` pass on generic web searches or mix actors with AI faces; right after script approval, generate (directly via
-     Antigravity's image tool, or via prompt batch when running in Claude Code) a coherent set of **15–18 vertical `9:16`
-     photorealistic Japanese live-action cinema stills** (`35mm film, natural lighting, weathered Sengoku armor/kimono,
-     consistent character face & outfit across all scenes`) matched directly to each spoken sentence (3.5–4.5 s per image;
-     ≥ 2 images if scene > 6 s). Always include `※ 一部の画像はAIで生成したイメージです` in the caption (common rule 14).
-  4. **Seal, voice, music**: `"kicker": "戦国の物語"` (or period seal in JSON); voice `青山龍星` (`"voice": 2.4`); gentle piano
-     (`0.7`); `"fx": {"motion": true, "text": true, "enhance": true}`.
-
-- **Approved model script (4/12/2026 — Tokugawa Ieyasu scolded by Honda Shigetsugu over Takeda's execution cauldron, from
-  `藩翰譜`; 11 sentences, 632 kana, 63.5 s at 1.25)**:
-  敵が残した処刑道具を喜んで持ち帰ろうとした徳川家康は、たった一人の家臣に一喝されました。武田家が滅びたあと、新たに手に入れた駿
-  河の地を家康が巡回していたときのことです。安倍川の河原に、見たこともないほど大きな鉄の釜が二つ置かれているのを見つけました。物
-  を無駄にしない家康は、「これは珍しい、城へ運んで大切に使おう」と上機嫌で命じます。実はその大釜、武田の時代から罪人を釜ゆでにす
-  るために使われていた恐ろしい処刑道具でした。まわりの家臣たちが家康の機嫌を損ねるのを恐れて黙り込むなか、鬼作左と呼ばれた本多重
-  次だけが立ちはだかります。重次は釜を運ぶ人夫たちを呼び止めると、「殿のお許しなどいらぬ、今すぐここで叩き割れ！」と命じました。
-  重たい槌が振り下ろされ、家康お気に入りの大釜はその場で木っ端みじんに砕け散ります。知らせを聞いて駆けつけた家康の前へ進み出ると、
-  重次は一歩も引かずにこう言い放ちました。「天下を治めるお方が、人を煮殺すようなむごい道具を城に置いてどうなさいますか！」。「武
-  田が滅びたのも、こうしたむごい仕置きで民の心が離れたからでございます」。真っすぐな言葉にハッとした家康は、自分の浅はかさを深く
-  恥じてその場で重次に頭を下げ、二度と残酷な刑具を近づけませんでした。
-- Its issues: `python tools/video_issue.py 5 …` (title `[5. Đấu trí thời Sengoku] …`).
-
-### 6. Famous people's moving moments & `神対応` (`人物伝`) — CHANNEL 4
-**Updated 4/12/2026 (approved by owner)**: channel 4 tells **one moving, generous or `神対応` moment — one spoken line or
-one act — of a famous comedian, TV legend or national star toward another person** (a junior, a staffer, a fan, a parent,
-disaster victims). Never a whole-life biography (`生涯`).
-
-- **Must — topic selection from the 2-week YouTube radar (owner, 4/12/2026: "lấy những nội dung mà các kênh youtube đã
-  dựng gần đây (tạm lấy mốc 2 tuần), xem nội dung nào có view thì mình viết lại kịch bản và dựng lại")**:
-  1. **Do NOT brainstorm random old stories from memory** (overexposed stories everyone already knows flop at ~3K views).
-     Instead, scan Shorts uploaded within the **last 2 weeks (`直近2週間`)** on the top Japanese channels in this niche:
-     - `ハリーの芸人感動雑学` (`UC9-nV3PkE-D6z34n7_mxVaw`)
-     - `ピヨの芸能感動話` (`UCUt4iOxXyQeU2wf_0yuTtEQ`)
-     - `芸能界ほっこりFile` (`UCuSjP0j-Iz0sYjg1oyoynwA`)
-     - `蘇る芸能人感動エピソード` (`UCJzoogtjN98wVXoUao-1N4g`)
-     - `芸能人の感動エピソード集` (`UCUH6vxlW5gJxlFoZwXm0TTw`)
-     - `感動エピソード【感動図書館】` (`UCGe1sZLQtIr7PnXLgBUCoVw`)
-  2. Pick stories from that 2-week window that **already broke out in views** (tens of thousands to millions) and are not
-     yet in `DA-LAM.md`.
-  3. **Cross-check the primary source** (interview, radio, book, press article) to verify every quote, name and date, then
-     **rewrite the script completely in our own storytelling words** (never copy the rival channel's script).
-  4. **Autonomous — no owner source video needed**: never cut TV broadcast clips (Fuji TV/NTV/TBS/TV Asahi strikes + burnt-in
-     variety telops/logos); build with clean press, stage and event photographs.
-
-- **Who (viewers 35–65+ know at once, never a royal)**:
-  - **Core (~70%) — Comedians & TV legends**: 志村けん, 加藤茶 & ドリフ, 明石家さんま, タモリ, ビートたけし, とんねるず,
-    ダウンタウン浜田, ナインティナイン, 千鳥大悟, サンドウィッチマン, 江頭2:50, ウド鈴木, ピース又吉, 笑福亭鶴瓶, 桂歌丸…
-  - **Also (~30%) — National actors & singers** when a sharp `神対応` or generosity episode breaks out on the 2-week radar
-    (杉良太郎, 高倉健, 天海祐希, 由紀さおり, 木村拓哉, 大泉洋…).
-  - **Excluded**: anyone in an open scandal or unjudged accusation; deceased star's bereaved family now → channel 3; living
-    star's own comeback from illness/retirement/crisis → channel 10.
-
-- **Must — the script (approved 4/12/2026)**:
-  1. **Hook (≤ 56 characters, 4 rows max)**: open right at **the contrast (`ギャップ`), pointed question or puzzling act
-     while holding back the answer/payoff** so viewers stay for sentence 2 (never spoil the whole resolution in sentence 1,
-     and never pad with biographical setup after the hook).
-  2. **The person's own real words carry the story**: **2–4 verbatim lines in `「」`** checked against interviews, books or
-     broadcasts (self-deprecating jokes or gruff kindness are welcome — they feel human, never preachy).
-  3. **4-beat flow**: (1) tension/curiosity hook → (2) the act and real spoken comeback → (3) one earlier scene or creed
-     explaining *why* they act that way → (4) a concrete recent/final image echoing the opening (never a moralizing conclusion).
-  4. **Read fast**: `"pace": {"speed": 1.3, "line_pause": 0.05, "scene_pause": 0.15}`, measured at **`63–64 s`**
-     (`tools/readings.py`, rendered `61–65 s`).
-
-- **Must — pictures & pacing**:
-  1. **Every picture matches the exact meaning and emotion of the spoken line**: comedic stage/smiling photos for lighthearted
-     or self-deprecating lines; quiet, earnest photos for serious or emotional lines; **switch immediately to the other
-     person's face** when the narration names them.
-  2. **Clean photographs only**: press, stage and event photographs — **no TV screenshots carrying channel logos, variety
-     telops or corner wipes**.
-  3. **No picture held too long**: hook ≤ **5 s** (2 pictures if > 5 s); body **3–4.5 s each** (16–22 pictures per 64 s;
-     ≥ 2 pictures for any scene > 6 s).
-  4. **Look, seal, voice, music**: `"full"` first when tall, sharp pictures are available (`"band"` or `"magazine"` when
-     landscape); seal **`人物伝`**; voice `青山龍星` (`"voice": 2.4`); gentle piano (`0.7`).
-
-- **Approved pacing & writing models** (at `speed: 1.3`):
-  - **2/12/2026** (`2026-12-02-sugi-baimei`, #150, 63.7 s at 1.3, 13 sentences; BuzzFeed Japan 2020/01/01, 日刊ゲンダイ
-    2024/01/24):
-    震災の避難所でカレーを配っていた杉良太郎に、テレビの記者が聞きました。「それってやっぱり、売名ですか？」杉は、すぐに言い返し
-    ました。「もちろん売名だよ。売名に決まってるじゃないか」。のちに杉は、こう振り返っています。「本当は相手にしない方がいいんだ
-    けど、売り言葉に買い言葉で。まあ、修行が足りないね」。外務省の高官に聞かれたときも、「もちろん売名です」と答えて、こう続けま
-    した。「でも、ひとつ付け加えていいですか」。「あなた、私がやってきたこと全部やってから、もういっぺん同じ質問をしてくれます
-    か」。杉が初めて人のために動いたのは、15歳のときでした。当時は高価だったテレビの、一番安い白黒を買って、家族に捨てられた人
-    も多い養老院へ届けます。すると、お年寄りたちがベッドの上に正座して、15歳の少年に手を合わせたのです。「手を合わせるっていうの
-    は、普通は神や仏だけでしょ。人間に手を合わせるところなんて、見たことがなかったわけです」。その日から60年あまり、杉は刑務所を
-    回り、ベトナムの孤児たちの里親になり、つぎ込んだお金は40億円を超えます。2024年の元日、能登半島を大きな地震が襲いました。避
-    難先で包丁を握り、自分の畑で採れた野菜でカレーを作っていたのは、79歳の杉良太郎でした。
-  - **4/12/2026** (Egashira 2:50 pacing reference, 63.5 s at 1.3, 12 sentences; note: live stories are chosen from the
-    2-week YouTube radar above rather than overexposed classics).
-- Its issues: `python tools/video_issue.py 4 …` (title `[4. Khoảnh khắc đẹp của sao Nhật] …`). The earlier whole-life videos
-  (`2026-12-01-yanase-anpanman` #131, `2026-12-02-takakura-haha` #140) are retired.
-
 ### 7H. Hậu trường Hoàng gia Nhật: palace winds, contrasts & poised defences (`皇室秘話`) — CHANNEL 7
 **8/12/2026 — the videos of this kind are posted on account 1** (owner: "mấy video gần đây đều đăng ở đó chứ k phải đăng ở
 kênh 7"), and from that day one made for account 1 is opened as channel 1 (`python tools/video_issue.py 1 …`, seal
@@ -950,381 +834,20 @@ views in 1 day**; market Shorts hit `459K–4.05M`).
   - **3/12/2026** (`stories/2026-12-03-maboroshi-minzoku.json`, #157, 63.2 s — 4,046 views in 1 day).
 - Its issues: `python tools/video_issue.py 9 …` (title `[9. Nhật Bản bị lãng quên] …`). The pre-4/12 goods rankings are stopped.
 
-### Ký ức Shōwa: Shōwa everyday & childhood memories (`今ならありえない昭和` · `dagashi`) — CHANNEL 6
-**Rebuilt 4/12/2026 (owner: "đc, chốt kênh 6 làm thời showa" → "ok dựng đi")**: after seeing why dry macro-economic Shōwa
-lists (`消費税0%, 郵便貯金`, generic B&W bank photos) stalled at `198` views while **`昭和ルーティン`** (`UC0ft-GjtHiul2fO1wamK0cA`,
-23.5K subscribers) hits **`40K–100K` views on every single upload without a flop** (`100K` 駄菓子屋4選, `96K` 冬の学校4選,
-`58K` 小学校4選 in 3 days, `47K` 大掃除4選 in 1 day — and even a 146-subscriber copycat `UCfIpJCfHdl58O_9b2KqS49Q` hit `25K`),
-channel 6 adopts that exact relatable-memory + warm 1970s anime AI visual formula (`300–500+` video pool).
-
-- **Must — topic & zero-overlap boundary (`今ならありえない / 今なら一発アウト！昭和の〇〇4選`)**:
-  1. **Concrete sensory memories of postwar Shōwa (`1955–1989`) that every Japanese viewer aged 45–75 lived through, yet would
-     be banned or unthinkable under Reiwa rules** (never dry macro-economic tax/pension lectures):
-     - **School & childhood**: winter classrooms, school lunches (`給食`), `駄菓子屋`, dangerous toys & stationery, summer/winter
-       vacations, sports days, school checkups.
-     - **Home, seasons & neighborhood**: New Year (`年末年始`), year-end cleaning (`大掃除`), living-room CRT TVs, home medicine
-       boxes (`赤チン`…), public baths, retro vending machines, vanished snacks/drinks.
-     - **Transit & workplace**: sleeper/local trains (`夜行列車`), buses, Shōwa `OL` & office habits, cash paydays, company trips.
-  2. **Source radar**: scan breakout Shorts on `昭和ルーティン` (`UC0ft-GjtHiul2fO1wamK0cA`), `昭和タイムカプセル`
-     (`UCA8u6KOOROpPS80DgMQtcsg`), `昭和のありえない日常` (`UC7uxYnQTi1BbgE8DRfj8xJw`), `昭和の一生、再現しました。`
-     (`UCfIpJCfHdl58O_9b2KqS49Q`) and the Shōwa food/daily-life hits of `@不思議な探究者` (`UCvflSID4rcFXiS5CnQCJcDQ`); verify
-     every modern comparison figure against official surveys (`文部科学省`, `厚生労働省`…) and rewrite 100% in our own words.
-  3. **Hard boundary with channel 9 (`showa`)**: vanished villages, `禁足地` forbidden zones, hidden peoples (`サンカ`, `アイヌ`),
-     harsh feudal village customs and textbook-erased dark history belong strictly to **channel 9** (archival B&W photos).
-     Channel 6 covers warm/humorous postwar everyday, school, snack, household and commuter memories in nostalgic anime art.
-
-- **Must — the script (`63–64 s` at `1.25`, warm `です・ます` narration)**:
-  1. **Hook (≤ 56 characters, 0–3.5 s)**: read the title straight (`「今なら一発アウトな、昭和の冬の学校4選。」` or
-     `「今ならありえない、昭和の〇〇4選。」`), no preamble.
-  2. **4 items (`1つ目は…` · `2つ目は…` · `3つ目は…` · `4つ目は…`, or `3選` when details run richer)** — flow straight from item
-     to item without dead dark chapter cards:
-     - **(a)** Name the familiar Shōwa habit or object;
-     - **(b)** Paint **one vivid sensory detail** viewers immediately feel (`bread toasted on the classroom stove`, `drawing
-       with fingers on white-fogged windowpanes`, `holding it in till home because the tiled squat toilet was freezing`);
-     - **(c)** Contrast directly with **one concrete Reiwa statistic or rule** (`99%+ of public schools now have A/C`,
-       `70%+ of school toilets are warm Western seats`, `hygiene rules ban taking an absent child's school bread home`).
-  3. **Comment-driving closing question**: end on one warm personal question (`「あなたが通っていた昭和の学校は、いくつ当てはま
-     りましたか。」`) so 45–75+ viewers flood the comments with their own memories.
-  4. **Pacing**: `"pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}`, measured with `tools/readings.py` at
-     **`63–64 s`** (rendered `61–65 s`).
-
-- **Must — editing & warm 1970s anime AI visuals (`"style": "dagashi"` in `news/render.py`)**:
-  1. **100% full-bleed warm frame (`"style": "dagashi"`) — ZERO bars, boxes or corner seals**:
-     - Hook (`0–3.5 s`): lead stamp (`今なら一発アウト` / `今ならありえない`) in **vivid warm yellow** above the theme + count
-       (`昭和の冬の学校4選`) in **crisp white**, both with heavy black stroke.
-     - Body captions: centered `74px` bold white Gothic with heavy black stroke, automatically highlighting `1つ目は`..`4つ目は`
-       and `"keywords"` in **warm yellow**.
-  2. **16–20 vertical `9:16` nostalgic 1970s Japanese anime/watercolor AI illustrations — generated directly after script
-     approval (skip futile web searches)**: right after script approval, generate a coherent set of **16–20 vertical `9:16`
-     warm hand-drawn 1970s Shōwa anime illustrations** (`Ghibli / Chibi Maruko nostalgic 1970s Japan aesthetic, warm golden
-     sunset & classroom wood tones, expressive everyday action matching every spoken phrase`, `3–4 s` per illustration, slow
-     `push-in` / `pan`, never > 5 s on one image; never mix B&W archival photos or modern photos). Always include
-     `※ イラストはAIで生成した昭和のイメージです` in the caption (common rule 14).
-  3. **Voice, music, fx**: voice `青山龍星` (`"voice": 2.4`); gentle nostalgic piano (`music:Gymnopédie Satie piano` at `0.7`);
-     `"fx": {"motion": true, "text": true, "enhance": true}`.
-
-- **Approved model script (5/12/2026 — 4 Shōwa winter-school memories unthinkable today; 14 lines, 634 kana, 63.3 s at 1.25;
-  modern figures checked against 文部科学省 公立学校施設調査)**:
-  今なら一発アウトな、昭和の冬の学校4選。1つ目は、教室の真ん中に置かれた一台だけのストーブです。ストーブのすぐ横は顔が火照るほど
-  熱いのに、隙間風の吹く窓際の席はコートを着たいほど震えていました。上に乗せた大きなやかんでお湯を沸かし、給食のパンを温める子も
-  いましたが、いまは公立校の99%以上にエアコンがあります。2つ目は、ストーブをつけたまま窓を閉め切ることです。当時の教室は窓ガラス
-  がいつも真っ白に曇り、休み時間になると指で絵や文字を書いて遊んでいました。いまでは国の厳しい基準があり、冬でも空気を入れ替える
-  ためこまめに窓を開ける決まりになっています。3つ目は、凍えるほど暗くて寒い和式トイレです。タイル張りのトイレは行くのが怖く、水道
-  の水も氷のように冷たかったので、家まで我慢する子も珍しくありませんでした。いまでは学校のトイレも、7割以上が温かい洋式に変わって
-  います。4つ目は、風邪で休んだ友達の家へ給食のパンを届けることです。放課後になると、近所の子がプリントと一緒に、袋に入れたコッペ
-  パンやみかんを玄関まで届けていました。いまでは食中毒を防ぐため、休んだ子の給食を持ち帰るのは禁止されています。あなたが通ってい
-  た昭和の学校は、いくつ当てはまりましたか。
-- Its issues: `python tools/video_issue.py 6 …` (title `[6. Ký ức Shōwa] …`); its table "Kênh 6 — Ký ức Shōwa" in `DA-LAM.md`.
-
-### Bí ẩn khoa học và khảo cổ: science, engineering, earth & historical mysteries (`shinen`) — CHANNEL 8
-**Rebuilt 4/12/2026 (owner: "ok chốt chủ đề này cho kênh 8" → "có, chốt, đẩy luật mới lên đi")**: channel 8 adopts the
-content, writing voice and visual formula of **`深淵のアーカイブ` (`@mystery_shinen`, `UCY7uzrS5F7JptQ8pTPV3Beg` — 33.2K
-subscribers hitting `3.4M`, `1.2M`, `1.0M`, `942K`, `927K`, `855K`, `853K`, `777K`, `728K`, `712K` views)**, widened across
-both `…3選` and single deep-mystery formats plus archaeological/chronicle hypotheses (`400–600+` video pool).
-
-- **Must — topic scope, two formats & YouTube radar**:
-  1. **Run BOTH formats in the same `"style": "shinen"` look** so the channel never burns through its topic pool too fast:
-     - **`…3選` list videos (~60%)**: 3 extraordinary documented facts, artifacts or anomalies on one tight theme
-       (`現代でも再現できない日本の超絶技術3選`, `地球を掘り続けたら見つかったまさかの〇〇3選`, `専門家も解明できない日本人の謎3選`…).
-     - **Single deep-mystery videos (~40%, 1 story = 1 video)**: one engineering feat, geological obstacle, historical vessel/
-       megastructure or ancient chronicle enigma told in full depth (`黒部ダムを7カ月止めたわずか80mの正体` 240K–950K,
-       `日本が小さな島国なのは地図に隠された嘘` 853K, `戦艦大和が2時間で沈んだ本当の理由` 712K, `今の日本人では不可能・江戸時代の馬鹿パワー` 280K…).
-  2. **Three core topic pillars** (never textbook trivia every Japanese schoolchild already knows):
-     - **Pillar 1 — Japanese lost technology, National Treasures, engineering feats & unsolved Japanese origins**:
-       unreproducible crafts (`曜変天目`, `玉鋼`, `万年時計`, `和時計`), megastructures & tunnels (`黒部ダム破砕帯`, underground
-       flood cathedrals, hidden foundations), Japanese language isolate / 3-ancestry genome / `YAP` gene, recorded Edo
-       physical feats.
-     - **Pillar 2 — Deep earth, permafrost, deep ocean & extreme planetary phenomena**: deep drilling (`ちきゅう`, Mponeng,
-       Kola Superdeep Borehole), radiation-fed subterranean microbes, permafrost discoveries, megatsunamis, volcanic/island
-       resurrection mysteries.
-     - **Pillar 3 — Megastructures, ancient artifacts (`オーパーツ`), chronicle enigmas & overturned world myths**:
-       archaeological sites, `日本書紀` / ancient records and myth-geology links, map distortions and common-sense myths.
-  3. **Source radar & `※` rule (common rules 9 & 10)**: scan proven `100K–3.4M` Shorts on `深淵のアーカイブ`
-     (`UCY7uzrS5F7JptQ8pTPV3Beg`), `サクトシ` (`UCbemdIKbFIOIbBfXM2X3Xuw`), `ノア【人類と地球の記録】`
-     (`UCtwM593h51kB0HktuEgNK0A`), `ヒロの都市伝説` (`UCiYX_8_T7vdcIQ80ABxrlCA`) and `ワールド雑学総研`
-     (`UCFwq-a5vIHm9CPNnWVDnwXw`), plus breakout Japanese engineering/geology/history-mystery Shorts. **Do NOT choke the
-     pool by requiring 100% settled science**: documented archaeological/historical hypotheses and ancient chronicle accounts
-     (`諸説`) are welcome (add `※ 諸説あります` or scholarly context in the caption; if a famous urban legend is fake, debunk it
-     in one crisp sentence and pivot to the weirder real discovery). Drop cheap fabricated internet ghost horror.
-  4. **Zero-overlap boundary**: vanished Japanese villages, `禁足地` forbidden zones, hidden peoples and old social customs in
-     archival B&W photos belong to **channel 9 (`showa`)**; Sengoku warlord interpersonal dialogue drama belongs to
-     **channel 5 (`sengoku`)**.
-
-- **Must — the script (`63–64 s` at `1.25`, crisp `だ・である` archive voice)**:
-  1. **Tone**: crisp declarative **`だ・である`** sentences (`〜たった3つだけだ。`, `〜解明できていない。`, `〜戻らないものもあるのだ。`) —
-     never `です・ます`, never dry textbook definitions.
-  2. **Opening (0–5.5 s)**:
-     - **`…3選` format**: Line 1 (`"quote": true`, ≤ 56 chars) reads the `…3選` title straight; Line 2 immediately plants a
-       high-curiosity teaser for item #3 (`「最後は、一流技術者100人がかりでも敵わなかった男の話。」`) so viewers stay to the end.
-     - **Single-mystery format**: Line 1 (`"quote": true`, ≤ 56 chars) states the concrete paradox or scale shock upfront,
-       putting 2–3 key words in `"keywords"` so they highlight in vivid red.
-  3. **Body — cognitive flip + visceral physical comparison in every beat**:
-     - On `…3選`, open each item upfront with **`「その1、〇〇。」` · `「その2、〇〇。」` · `「その3、〇〇。」`** on its own chapter-card
-       scene (`"value": "①"` / `"②"` / `"③"`, `"headline": "<Name>"`, `"quote": true` on the callout line — do NOT hide the
-       name till the end like channel 9). Follow with 3 crisp sentences delivering **verified numbers + a cognitive flip or
-       physical scale image** (*"upside-down Mt. Everest plus 3 km still doesn't pierce the apple's skin"*, *"modern CT scans
-       still cannot reproduce an 800-year-old blade"*, *"100 engineers worked a full year and couldn't match the brass
-       baseplate made by one man in 1851"*). Put the strongest item at `その3`.
-     - On single-mystery stories, build straight from the opening anomaly → physical obstacle / measurement → surprising
-       scientific or historical truth.
-  4. **Ending**: one cold, lingering philosophical sentence; never moralize, never ask for likes/follows in speech.
-  5. **Pacing**: `"pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}`, measured with `tools/readings.py` at
-     **`63–64 s`** (rendered `61–65 s`), with explicit `"say"` readings on technical/historical kanji (`玉鋼 → タマハガネ`,
-     `心柱 → シンバシラ`, `曜変天目 → ヨーヘンテンモク`, `田中久重 → タナカヒサシゲ`).
-
-- **Must — editing & AI visuals (`"style": "shinen"` in `news/render.py`)**:
-  1. **100% full-bleed vertical frame (`"style": "shinen"`) — ZERO bars, boxes or corner seals**:
-     - Hook (`0–3 s`): on `…3選`, bold white Gothic rows with red `"keywords"` above a huge golden **`3選`** (`SHOWA_YELLOW`);
-       when Line 2's retention teaser plays (`3–5.5 s`), the big title clears so the zooming visual + centered teaser take
-       over. On single-mystery videos, bold centered white Gothic rows with red `"keywords"`.
-     - Chapter cards (`…3選`): **`①` / `②` / `③` + Item Name** in bold white Gothic with heavy black stroke directly over
-       the bright opening picture of each item (with a deep `hit` sound), keeping the artifact/scene clearly visible above.
-     - Body captions: centered `74px` bold white Gothic (`y ≈ 67%`) with heavy black stroke and `"keywords"` in **yellow**.
-  2. **16–20 photorealistic vertical `9:16` AI cinema stills — generated directly after script approval (skip futile web
-     searches)**: right after the owner approves the script, generate a coherent set of **16–20 vertical `9:16`
-     photorealistic dark-cinematic AI images** (`high-contrast dramatic lighting, crisp material textures, main subject
-     large in the upper-middle frame clear of lower-center text, darkened edges`) matched phrase-by-phrase to each spoken
-     sentence (`3–4 s` per image, slow `push-in` / `pull-back`, never > 5 s on one image; never use tiny landscape web
-     photos, cluttered diagrams or text-covered pages). Always include `※ 一部の画像はAIで生成したイメージです` in the caption
-     (common rule 14).
-  3. **Voice, music, fx**: voice `青山龍星` (`"voice": 2.4`); mysterious/somber piano (`music:Satie Gnossienne piano`,
-     `music:Gymnopédie Satie piano`, `music:Chopin Nocturne piano` at `"volume": 0.7`); `"fx": {"motion": true, "text":
-     true, "enhance": true}`.
-
-- **Approved model script (4/12/2026 — 3 Japanese technologies modern science still cannot reproduce: Yōhen Tenmoku,
-  Tamahagane sword steel, Tanaka Hisashige's 1851 Myriad-Year Clock; 15 lines, 628 kana, 63.9 s at 1.25)**:
-  現代でも再現できない、日本の超絶技術3選。最後は、一流技術者100人がかりでも敵わなかった男の話。その1、曜変天目。800年前に焼かれ
-  た茶碗で、完全な形で残るのは世界にたった3つだけだ。焼かれた本場の中国には一つも残らず、3つすべてが日本の国宝になっている。器の
-  中に浮かぶ青い光は角度で宇宙のように色を変え、何千回試しても誰も再現できていない。その2、日本刀の玉鋼。砂鉄と木炭を三日三晩燃
-  やし続ける、古来のたたら製鉄でしか生まれない特別な鋼だ。戦後、最新の金属学で代わりの鉄が試みられたが、同じ品質はついに作れな
-  かった。鎌倉時代の名刀は、最新のCTスキャンで解析しても、その鍛え方を再現できていない。その3、万年時計。1851年、職人の田中久重
-  が、ゼンマイ一回で一年動く時計をひとりで作り上げた。千個を超える手作り部品が、太陽と月の動きから旧暦の変化まで自動で表示する。
-  2005年、100人以上の技術者が復元に挑んだが、丸一年かけても土台の真鍮の板さえ同じ品質で作れなかった。技術は進化すると思われがち
-  だが、一度途絶えれば二度と戻らないものもあるのだ。
-  (Sources: 静嘉堂文庫美術館 / 藤田美術館 / 大徳寺龍光院 国宝『曜変天目』, 日刀保たたら・日本鉄鋼協会『玉鋼と日本刀の科学』, 国立科学博物館・東芝『万年時計復元プロジェクト』2005.)
-- Its issues: `python tools/video_issue.py 8 …` (title `[8. Bí ẩn khoa học và khảo cổ] …`); its table "Kênh 8 — Bí ẩn khoa học và khảo cổ" in `DA-LAM.md`.
-
-### Bóng chày và thể thao Nhật: Japanese baseball & athlete single-moment stories (`球界秘話`) — CHANNEL 10
-**Rebuilt 4/12/2026 (owner: "phương án A" → "ok chốt")**: to achieve **0% overlap** with channels 3 and 4, living
-entertainment stars returned to channel 3 and channel 10 moved exclusively to **Japanese Pro Baseball / MLB (`プロ野球` ~80%)
-and iconic national athletes (~20%: figure skating, Olympics, Sumo)** — one of the largest Shorts niches in Japan
-(`12.78M` Ohtani, `4.11M & 3.97M` Ichiro, `3.75M & 3.20M` Yamamoto, `1.14M` Ohtani booing in 10 days, `575K` Ichiro bow in
-3 days). Never dry daily game-score news.
-
-- **Must — topic selection from the 2-week YouTube radar (autonomous, no owner source video needed)**:
-  1. Scan Shorts uploaded within the **last 2 weeks (`直近2週間`)** on top Japanese baseball/athlete story channels:
-     - `なんでジャパン` (`UCn6eoiDrocx1a-nudjFSNDg`)
-     - `人生送りバント` (`UCshB0aLPfJb_XBrSvSt_2Dw`)
-     - `9回裏の野球雑学` (`UCjhUR4JEP3GM550A6kgsWIw`)
-     - `代打の神様` (`UCVQnQcXGx-wOpnAPIgCFmbw`), `ノノたまTV` (`UC4DfUTbVd0dlIsVj3tmIYxA`), `鳥肌ベースボール` (`UCJfHT4b37eP-1B1fFYSwA2A`)
-  2. **Prioritize active, currently hot icons first** (大谷翔平, 山本由伸, イチロー, ダルビッシュ有, 佐々木朗希, 今永昇太, WBC侍ジャパン,
-     羽生結弦, りくりゅう…) whose recent Shorts broke out in views and are not yet in `DA-LAM.md`.
-  3. Cross-check facts & verbatim quotes in sports press (`Full-Count`, `Number Web`, `Sponichi`, `J SPORTS`, `The Answer`),
-     then **rewrite completely in our own words** and build with clean sports press photographs (never cut copyrighted
-     NPB/MLB/WBC broadcast footage).
-
-- **Must — the script (single-incident rule, approved 4/12/2026)**:
-  1. **NEVER jump back 10–20 years to tell biography (`1999年、18歳で…`) in sentence 2** (owner, 4/12/2026: "kể chuyện từ
-     năm 1999 thế này có ổn ko" — biographical flashbacks kill Shorts retention). The entire 63 s video **stays locked onto
-     ONE single match or ONE single incident from start to finish**!
-  2. **Hook (≤ 56 characters, 4 rows max)**: name the star athlete + the high-tension stadium/game moment while holding back
-     what they did or said next.
-  3. **Straight-line 4-beat flow**: (1) high-tension game/stadium moment → (2) immediate context of *that* match in 1–2
-     sentences → (3) the play or act on the field → (4) **1–2 verbatim spoken lines in `「」`** (from the athlete, manager
-     or rival) that command respect from fans and media.
-  4. **Read fast**: `"pace": {"speed": 1.3, "line_pause": 0.05, "scene_pause": 0.15}`, measured at **`63–64 s`**
-     (`tools/readings.py`, rendered `61–65 s`).
-
-- **Must — pictures & pacing**:
-  1. **Every picture matches the exact meaning and emotion of the spoken line**: tense crowd/at-bat photos for boos or
-     pressure; full-swing/celebration photos for the decisive play; warm smiling interview/dugout photos for the post-game
-     quote; switch immediately to the manager/teammate/rival when named.
-  2. **Clean sports photographs only**: no TV broadcast screenshots carrying scorebugs, tickers or channel logos. Hook ≤
-     **5 s**; body **3–4.5 s each** (16–22 pictures per 64 s; ≥ 2 pictures if scene > 6 s).
-  3. **Look, seal, voice, music**: `"full"` or `"band"` (with `masthead` ≤ 9 chars for wide stadium photos); seal
-     **`球界秘話`** (baseball) or **`伝説の瞬間`** (other sports/Olympics); voice `青山龍星` (`"voice": 2.4`); **gentle piano
-     (`0.7`)** so its sound differs from channel 3's flute.
-
-- **Approved model script (4/12/2026 — Ohtani Shōhei silencing 40,000 booing Blue Jays fans & praising their passion; 12
-  sentences, 661 kana, 63.3 s at 1.3; sources: Full-Count & J SPORTS 2024/04/27)**:
-  敵地の4万人から激しいブーイングを浴びた大谷翔平が、直後に見せた振る舞いにアメリカ中が静まり返りました。移籍騒動のさなかにトロ
-  ント行きの誤報が出たことで、ブルージェイズのファンは大谷の加入をすっかり信じ込んでいました。そのためドジャースの一員として初
-  めて敵地に立った瞬間、裏切られたと感じた客席から、地鳴りのようなブーイングが降り注ぎます。しかし第1打席に入った大谷は、表情
-  ひとつ変えません。内角へ食い込む変化球を完璧に振り抜くと、打球はそのままライトスタンドへ突き刺さる先制ホームランになったの
-  です。騒然としていた球場が一瞬で静まり返り、ベンチへ戻った大谷は、わざとブーイングする仲間たちと無邪気に笑い合いました。ロ
-  バーツ監督も、「彼はブーイングを聞いた。そして打席に立てば、ただ打つだけだ」と舌を巻きます。さらに現地メディアを心から驚かせ
-  たのは、試合後のインタビューでした。記者から容赦ないブーイングについて聞かれると、大谷は穏やかな笑顔でこう答えたのです。
-  「自分のチームが好きだからこそ、相手の選手にブーイングをするんだと思います」。「その熱量に、野球が好きなんだというリスペクト
-  を逆に感じましたし、ファンが楽しいのが一番です」。自分を叩いた4万人さえ称えてみせた器の大きさに、翌日の地元メディアやファンか
-  らも最大級の賛辞が送られました。
-- Its issues: `python tools/video_issue.py 10 …` (title `[10. Bóng chày và thể thao Nhật] …`); its table "Kênh 10 — Bóng chày và thể thao Nhật"
-  in `DA-LAM.md`.
-
-### Lòng tốt của người Nhật: everyday Japanese kindness through foreign eyes (`omotenashi`) — CHANNEL 11
-**Rebuilt 5/12/2026 (owner: "1 và 2" → "ok chốt")**: channel 11 adopts the active, fast-moving formula of
-**`知られざる日本の輝き`** (`UC3epIVVRArb_m-65JYHXJag` — 109K subscribers, hitting **`100K` in 1 day on 3/12/2026**, `170K`,
-`92K`, `91K` in the past week, peak `1.24M`), telling **one real, quiet everyday scene of ordinary Japanese people** that
-deeply moved a foreign visitor or resident.
-
-- **Must — topic & zero-overlap boundary**:
-  1. **Ordinary Japanese citizens only** — bus drivers, train/airport staff, shopkeepers, police officers at neighborhood
-     `交番`, schoolchildren, fellow commuters — witnessed by a foreign visitor or foreign parent living in Japan. **Never**
-     imperial family members (channels 1, 7, 13) and **never** celebrities or pro athletes (channels 3, 4, 10).
-  2. **2–4 week YouTube radar**: scan recent breakout Shorts on `知られざる日本の輝き` (`UC3epIVVRArb_m-65JYHXJag`),
-     `海外バズり紹介` and active `海外の反応 日本 感動` Shorts channels; rewrite 100% in our own storytelling words (never copy
-     rival scripts and never rip watermarked/copyrighted TikTok videos).
-
-- **Must — the script (`63–64 s` at `1.25`, warm `です・ます` narration)**:
-  1. **Hook (≤ 56 characters)**: open immediately with **the foreigner's astonished spoken exclamation inside `「…」`** +
-     the ordinary Japanese setting (`「これが本当の先進国なんだよ」。日本の路線バスでイタリア人男性が目撃した光景に、世界が感動し
-     ました。`).
-  2. **Single-scene 3-beat body (never generic praise)**:
-     - **Beat 1**: the concrete helpful act (e.g., the bus driver stepping out to lay a wheelchair ramp for 3 minutes).
-     - **Beat 2 *(the emotional core)***: the quiet, unforced reaction of **everyone around them** (not one passenger sighing
-       or glancing impatiently at their watch).
-     - **Beat 3**: **1–2 reflective lines in `「…」`** from the visitor comparing it to home → warm closing image.
-  3. **Pacing**: `"pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}`, measured with `tools/readings.py` at
-     **`63–64 s`** (rendered `61–65 s`).
-
-- **Must — editing & candid street AI visuals (`"style": "omotenashi"` in `news/render.py`)**:
-  1. **100% full-bleed natural-daylight frame (`"style": "omotenashi"`)**:
-     - Hook (`0–4 s`): automatically highlights the `「…」` exclamation and `"keywords"` in **vivid red** over bold white
-       Gothic text with heavy black stroke.
-     - Body captions: centered `74px` bold white Gothic with heavy black stroke and `"keywords"` in **yellow**.
-  2. **16–18 vertical `9:16` photorealistic candid Japan street AI photographs — generated directly after script approval
-     (skip futile web searches and never rip foreign TikTok clips)**: generate a coherent set of **16–18 vertical `9:16`
-     natural-daylight 35mm documentary-style Japanese street stills** matching every spoken sentence (`3.5–4 s` per image,
-     slow `push-in` / `pan`, consistent faces & uniforms across the story). Always include `※ 一部の画像はAIで生成したイメージです`
-     in the caption (common rule 14).
-  3. **Voice, music, fx**: voice `青山龍星` (`"voice": 2.4`); warm gentle piano (`0.7`); `"fx": {"motion": true, "text": true,
-     "enhance": true}`.
-
-- **Approved model script (5/12/2026 — An Italian visitor moved to silence by 3 ordinary minutes on a Japanese city bus; 13
-  lines, 647 kana, 63.3 s at 1.25)**:
-  「これが本当の先進国なんだよ」。日本の路線バスでイタリア人男性が目撃した光景に、世界が感動しました。日本の街中にあるごく普通
-  のバス停に、一台の路線バスが止まったときのことです。車椅子の乗客が乗り込もうとすると、運転手は迷わず席を立ち、外へ駆け寄り
-  ました。運転手は慣れた手つきでスロープを歩道に渡し、付き添いの人と一緒にゆっくり車内へ案内します。座席のベルトをしっかり固
-  定し終えるまで、バスが止まったままおよそ3分の時間が流れました。しかし撮影していた男性が本当に息をのんだのは、運転手の丁寧さ
-  以上に、周りの乗客たちの姿でした。バスが止まっている間、車内の誰一人として不満そうにため息をつく人がいません。イライラして
-  腕時計やスマホを気にする素振りさえ見せず、全員が当たり前のように静かに待っていたのです。特別な予約が必要な福祉車両ではなく、
-  誰もが毎日乗る普通のバスでの出来事でした。イタリアから訪れた男性は、胸を打たれた様子で動画にこう言葉を添えました。「社会の
-  成熟や本当の豊かさは、こうした何気ない数分間にこそ現れる」。「自分の母国で、これほど自然で穏やかな光景を見たことがあっただ
-  ろうか」。名もなき運転手と乗客たちの静かな思いやりが、海を越えて多くの人の胸を打ちました。
-- Its issues: `python tools/video_issue.py 11 …` (title `[11. Lòng tốt của người Nhật] …`); its table "Kênh 11 — Lòng tốt của người Nhật"
-  in `DA-LAM.md`.
-
-### Gia đình Thiên hoàng Reiwa: Reiwa imperial household — `神対応` & warm family moments (`令和の皇室`) — CHANNEL 13
-**Approved 4/12/2026 (owner: "ổn, chốt 3 kênh này cho chủ đề này")**: replaces the narrow "those who left the family"
-draft. Channel 13 covers **the biggest Imperial Shorts subgenre on Japanese YouTube (1M–12.39M views)**:
-1. **`神対応` (poised, heartwarming handling of unexpected moments)** by **Emperor Naruhito, Empress Masako and Princess
-   Aiko** at duties, diplomacy or on the street (the imperial motorcade pulling over for an ambulance, Aiko easing a
-   flustered guide or police officer, Masako speaking directly in French/English to a nervous guest or child, standing in
-   pouring rain…).
-2. **`家族の絆` (warm family & human gestures)** of the Reiwa family and close supportive relatives (Kuroda Sayako,
-   Princesses Hanako and Hisako; thanking drivers, guards, disaster volunteers).
-*(Palace conflicts/Akishino contrasts belong to channel 7; pre-Reiwa Shōwa/Heisei history belongs to channel 1.)*
-
-- **Material & source videos (owner sends long videos for cutting)**:
-  - Narrative `神対応` long channels (7–25 min): `日本の雑学` (`@nihon_zatsugaku`), `皇室の華 〜讃美の物語〜` (`@kousitunohana`),
-    `令和の光` (`@japan3693`), `日本一新` (`@日本一新`), `皇室CHRONICLES`, `五葉つつじ物語` (`@tutuji-r4s`).
-  - Clean 1080p/4K field-footage channels (`現地映像 / ノーカット`, best for cutting clean `<= 5s` moving clips):
-    `boardnews / official` (`@boardnewsjp`), `テレ東BIZ` (`【皇室ちょっといい話】`), `日テレNEWS` (`【たっぷり愛子さま映像】`),
-    `ANNnewsCH`. (If no video is sent, stories may also be built from verified press reports + high-res press photos.)
-
-- **Must — the script (4-beat `神対応` structure, approved 4/12/2026)**:
-  1. **Hook (≤ 56 characters, 4 rows max)**: open right at **the instant the unexpected incident happens** (「天皇ご夫妻の
-     車列の真後ろから救急車が迫った瞬間、先導のパトカーが予想外の動きを見せました。」). Never open with generic praise
-     (「愛子さまはとても優しい方です…」).
-  2. **The normal protocol / tension in sentences 2–3**: 1–2 sentences showing why security or diplomatic protocol made
-     the moment tense or unusual.
-  3. **The `神対応` act in crisp visual detail + one deeper backstory layer**: show the exact gesture or spoken line, then
-     connect it to a standing wish, quiet preparation or principle of the family so the 64 s story has emotional weight
-     beyond a 15 s news clip.
-  4. **End on the real reaction at the scene** (the paramedic bowing from the ambulance window, the relieved staffer's
-     smile, the guests' applause) — never generic narrator praise.
-  5. **11–15 sentences, `pace`: `1.25 / 0.05 / 0.15`, measured at `63–64 s`** (`tools/readings.py`, rendered `61–65 s`).
-
-- **Must — pictures, source-video cuts & pacing**:
-  1. **Crisp modern visuals, no picture held too long**: hook ≤ **5 s** (2 visuals if scene 1 > 5 s); body visuals
-     **3–4.5 s each** (16–22 visuals per 64 s; ≥ 2 visuals for any scene > 6 s, 3–4 visuals if > 10 s).
-  2. **Source-video cuts ≤ 5 s each, never two adjacent cuts back-to-back**: crop away any burnt-in captions/banners;
-     never place two consecutive 5 s cuts from adjacent timestamps of the source video (break them up with high-res press
-     photos `wiki:` / `web:` / `page:` or jump timestamps; reusing one cut in a later scene is allowed).
-  3. **Look, seal, voice, music**: `"full"` first (modern tall sharp photos/clips), alternating with `"magazine"` and
-     `"album"`; seal **`令和の皇室`** (or `皇室の絆`); voice `青山龍星` (`"voice": 2.4`); owner's flute (`0.7`).
-  4. **The issue**: `python tools/video_issue.py 13 …` (`[13. Gia đình Thiên hoàng Reiwa] …`); table `Kênh 13 — Gia đình Thiên hoàng Reiwa` in `DA-LAM.md`.
-
-- **Approved model script of 4/12/2026** (the Emperor and Empress's motorcade pulling over completely for an emergency
-  vehicle — 4.58M + 1.68M views on YouTube; 11 sentences, 657 kana, 63.8 s at 1.25):
-  天皇ご夫妻の車列の真後ろから救急車が迫った瞬間、先導のパトカーが予想外の動きを見せました。2023年、地方公務へ向かわれてい
-  た両陛下の車列が、混雑する片側二車線の道路を走っていたときのことです。本来、天皇皇后両陛下の車列は最高レベルの警備で守ら
-  れ、一般の車が追い越すことは許されません。ところが後方からサイレンが響いた途端、先導の警察車両がハザードを点滅させ、左の
-  車線へすっと寄りました。それに続いて、菊の紋章をつけた両陛下の御料車までもが左端へ寄り、完全に停車して道を空けたのです。
-  その姿を見た前方の車も次々と端へ寄り、渋滞していた道路にまっすぐな一本の道が開かれました。実はこの対応には、両陛下が日頃
-  から警察に伝え続けてこられた、強いご意向がありました。「わたしたちの移動よりも、国民の命と暮らしを何より優先してほしい」。
-  被災地へ向かう際にも優先通行を控えさせ、一般の車と同じように信号で止まられることも少なくありません。空けられた車線を、救
-  急車両は迷うことなく一気に駆け抜けていきました。通り過ぎる助手席から隊員が深く頭を下げたとき、止まった御料車の窓の奥では、
-  両陛下がその背中を静かに見送られていました。
-
-### Người hùng giữa lằn sinh tử: true life-or-death decisions & unsung heroes (`mochi`) — CHANNEL 14
-**Rebuilt 5/12/2026 (owner: "1 và 2" → "ok chốt")**: channel 14 adopts the gripping real-incident + pure-white `1:1`
-illustration formula of **`もちもちラボ`** (`UC8rKqrCRIn71ZuzvvZFd1og` — 12.2K subscribers with zero flops: **`190K`** Mayor
-Wamura's 15.5 m Fudai floodgate, **`93K`** turning back 400 m below Everest's summit to save a stranger, **`46K`** Police
-Chief Ōkawa Tsukekichi protecting 300 lives in the Great Kantō Earthquake).
-
-- **Must — topic & zero-overlap boundary**:
-  1. **One real person in Japan or the world who faced a life-or-death crisis or stood firm against fierce public criticism
-     to save human lives** — mountain/sea/air/mine rescues, disaster mayors/engineers/police chiefs/doctors/captains
-     (`300–500+` documented stories worldwide). Never royals, entertainment stars, Sengoku warlords (channel 5) or pure
-     material/geological trivia without a human decision (channel 8).
-  2. **Source radar & fact check**: scan `もちもちラボ` (`UC8rKqrCRIn71ZuzvvZFd1og`) and documented rescue/disaster archives
-     in Japanese & international press; verify exact names, dates, heights/distances and survival counts in at least two
-     sources, rewriting completely in our own words.
-
-- **Must — the script (`63–64 s` at `1.25`, taut `です・ます` storytelling)**:
-  1. **Permanent `masthead` (2 short rows at top) + Hook (≤ 56 characters)**: set a punchy 2-row `"masthead"` (`「高すぎる」
-     と笑われた壁が\nあの日、村を救った`), and open Line 1 directly on the harsh criticism or agonizing sacrifice the person
-     faced (`「税金の無駄だ」と激しく批判されながら、高さ15メートルの壁を造り抜いた村長がいました。`).
-  2. **4-beat dramatic arc**: (1) the past tragedy or lethal danger → (2) public opposition or the lifelong dream on the line
-     → (3) **one resolute real quote in `「…」`** locking in the choice → (4) the day disaster strikes & the exact number of
-     lives saved, ending on a concrete image that endures today (villagers laying flowers at the mayor's grave).
-  3. **Pacing**: `"pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}`, measured with `tools/readings.py` at
-     **`63–64 s`** (rendered `61–65 s`).
-
-- **Must — editing & white-page `1:1` silhouette-comic visuals (`"style": "mochi"` in `news/render.py`)**:
-  1. **Pure white page (`"style": "mochi"`, `#ffffff`) — visually distinct from all 13 other channels**:
-     - Top: fixed 2-row bold `#111111` black Gothic `"masthead"` directly on the white page.
-     - Center: **`920×920` rounded-corner (`32px`) `1:1` square window** with smooth `push-in` / `pan` motion.
-     - Bottom (`y ≈ 1545`): crisp 2-row bold `#111111` black Gothic captions with `"keywords"` and numbers in **vivid red**.
-  2. **15–18 square `1:1` clean graphic-novel / silhouette-character AI illustrations — generated directly after script
-     approval (skip futile web searches)**: generate a coherent set of **15–18 square `1:1` crisp black-ink-outlined color
-     illustrations with expressive dark silhouette figures against detailed dramatic environments** (the towering black
-     tsunami wave halted by the 15.5 m concrete gate, a headlamp beam cutting across Everest's dark snow ridge at 8,450 m;
-     `3.5–4 s` per illustration). Always include `※ イラストはAIで生成したイメージです` in the caption (common rule 14).
-  3. **Voice, music, fx**: voice `青山龍星` (`"voice": 2.4`); somber piano (`music:Chopin Nocturne piano` or `Satie
-     Gnossienne piano` at `0.7`); `"fx": {"motion": true, "text": true, "enhance": true}`.
-
-- **Approved model script (5/12/2026 — Fudai Village Mayor Wamura Kōtoku's ridiculed 15.5 m floodgate saving all 3,000
-  villagers on 11/3/2011; 10 lines, 641 kana, 63.3 s at 1.25; sources: 岩手県普代村公式記録『普代水門・太田名部防潮堤』)**:
-  「税金の無駄だ」と激しく批判されながら、高さ15メートルの壁を造り抜いた村長がいました。岩手県の海辺にある小さな普代村は、明
-  治と昭和の二度の大津波で、439人もの命を失った村です。若き日に泥の中の遺体を見つめた和村幸得は、村長になると巨大な防潮堤と水
-  門の建設を訴えました。しかし計画された高さは15.5メートル、費用は35億円を超えます。県の計画でも10メートルまでとされ、周囲か
-  らは「高すぎる」「お金の無駄遣いだ」と強い反対の声が上がりました。それでも10期40年も村長を務めた和村は、「明治に15メートル
-  の波が来たなら、また必ず来る」と一歩も譲りません。「人が反対しても、命を守る仕事は最後までやり抜け」と言い残し、村長は2007
-  年にこの世を去りました。それから4年後の2011年3月11日、20メートルに迫る黒い大津波が三陸の海から押し寄せました。周りの町が次々
-  と波に飲まれるなか、巨大な水門が濁流を食い止め、壁の内側にいた村民3000人のうち亡くなった人は一人もいませんでした。小学校も
-  家々もそのまま残った村で、救われた人々は亡き村長の墓前に花を供え、いまも深く頭を下げ続けています。
-- Its issues: `python tools/video_issue.py 14 …` (title `[14. Người hùng giữa lằn sinh tử] …`); its table "Kênh 14 — Người hùng giữa lằn sinh tử" in
-  `DA-LAM.md`.
-
-### The stopped kinds (4/12/2026)
-Their rules were taken out of this file on 4/12/2026 (owner: "các kênh cũ k hiệu quả thì xoá đi"): everyday life in
-Edo (was channel 6), business people and empires (was channel 7, dropped 3/12), Japan's mysteries with AI pictures (was
-8), the goods rankings (was 9), crimes (was 13), ghost stories and psychology (was 14), and the kinds that were never
-a channel (hidden rules, places, films, the economy explainer). Their videos stay in `DA-LAM.md` (so that no story is
-told twice) and their stories in `stories/`; their frames stay in the engine (`nazo`, `jiken`, `kami`, `goods`,
-`slide`, `square`). Their rules, models and lessons are in the version of this file before that day: `git show
-9bc918d:CLAUDE.md`. None of them is made unless the owner brings it back.
+### The stopped kinds (4/12/2026 and 8/12/2026)
+Their rules were taken out of this file (owner, 4/12/2026: "các kênh cũ k hiệu quả thì xoá đi"), and none of them is
+made unless the owner brings it back. Their videos stay in `DA-LAM.md` (so that no story is told twice), their stories
+in `stories/`, their frames in the engine.
+- **Stopped on 8/12/2026**, when the owner gave channels 2–14 new kinds (the first section of this file): the stars'
+  families and life turns (was channel 3), the stars' moving moments (4), the Sengoku dialogue drama in the `sengoku`
+  frame (5), the Shōwa memories in `dagashi` (6), the palace stories of block 7H as a channel of their own (7; the kind
+  goes on under channel 1), the science and archaeology mysteries in `shinen` (8), baseball and athletes (10), everyday
+  kindness in `omotenashi` (11), the Reiwa household (13), the life-or-death heroes in `mochi` (14). Their blocks, model
+  scripts and lessons: `git show 548dab8:CLAUDE.md`.
+- **Stopped on 4/12/2026**: everyday life in Edo (was channel 6), business people and empires (was 7, dropped 3/12),
+  Japan's mysteries with AI pictures (was 8), the goods rankings (was 9), crimes (was 13), ghost stories and psychology
+  (was 14), and the kinds that were never a channel (hidden rules, places, films, the economy explainer); frames
+  `nazo`, `jiken`, `kami`, `goods`, `slide`, `square`. Their rules: `git show 9bc918d:CLAUDE.md`.
 
 ## Frame and voice by content (owner, 25/11/2026) — for every channel of this repo
 Asked whether one frame for every video makes TikTok see "mass-produced content", the owner decided: "M tự đổi
@@ -1390,7 +913,8 @@ longer than that needs a second picture). `python -m news.custom` prints a `warn
 
 The owner turned down two more that were proposed, so they are **not** rules: "a picture is used only once in a
 video, and two near-identical pictures are not put side by side", and "the last picture must be a fine one too".
-A picture may be used again where it fits.
+A picture may be used again where it fits — **until 8/12/2026**: the owner's rule (b) of the first section of this
+file now forbids a picture or a cut twice in one video.
 
 **What the machine watches** (the preview `python -m news --story … --stills …` prints a `warning:` for each; settle
 every one before the render): the first picture under 900 px on one side (under 640 px when `"fx": enhance`
@@ -1435,6 +959,11 @@ videos by their frame and by the name in the seal:
   TikTok's own buttons and text. No text lies on the picture.
 - `"style": "kami"` and `"style": "nazo"` (30/11/2026; their kinds stopped on 4/12/2026): the frames of the goods
   rankings and of Japan's mysteries, drawn after the shorts the owner sent; `tools/encode_test.py` encodes both.
+- `"style": "bbs"`, `"2ch"` and `"countdown"` (8/12/2026; the first section of this file says what a story of each
+  carries): the two board frames are drawn by `news/talk.py` (the page, the posts as cards, the board moving up for the
+  newest post, the narrator's rows under it; `news/render.py` calls it where it draws the captions of the other frames),
+  and `countdown` is the `sengoku` frame with a clock (`draw_clock`, `clock_plan` in `news/render.py`).
+  `tools/encode_test.py` encodes all three.
 - `"style": "jidai"` — **the frame of every history video since 30/11/2026** (block 3, "Must — the frame and the
   pictures"; trial `2026-11-30-thu-jidai-takamatsu`, issue #112, owner: "ổn"): the title bar, the picture across the
   whole width, the headline and the hook on its darkened foot, big captions on the black under it. `tools/encode_test.py`

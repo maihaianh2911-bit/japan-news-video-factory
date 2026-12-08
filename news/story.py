@@ -30,6 +30,8 @@ class Beat:
     speaker: str = ""           # the VOICEVOX voice of this scene when it differs from the story's ("speaker")
     points: tuple[str, ...] = ()   # "slide" frame: the numbered boxes (01, 02, 03) beside the picture
     sounds: tuple[str, ...] = ()   # per line: a sound file of the repository heard instead of the voice ("" = voice)
+    posts: tuple = ()           # "bbs" and "2ch" frames, per line: None (the narrator) or the post it puts on the
+    #                             board: (who, words shown or None, the post answered or None, tag, strong)
 
 
 def japanese_date(release):

@@ -9,9 +9,91 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 
 Tiêu đề mỗi bảng ghi số kênh của nó: `python tools/video_issue.py --story stories/<tên>.json` so số kênh trong tên phiếu với bảng chứa kịch bản, và dừng lại nếu khác (đăng nhầm kênh).
 
-**Từ 4/12/2026: 14 kênh, 4 nội dung** (`CLAUDE.md`, "The 14 channels after 4/12/2026"). Trước khi viết, đọc bảng
-của **mọi kênh cùng nội dung**: Hoàng gia Nhật (kênh 1, 7, 13, 14), Ngôi sao Nhật (3, 4, 10, 11), Lịch sử Nhật (5, 6, 8,
-9). Kênh 2 và 12 (hoàng gia Anh) ghi ở `DA-LAM.md` của `japan-remix-video-factory`. Bảng của các kênh mới (6, 8, 10, 11, 13, 14) có sẵn từ 4/12/2026, ở cuối trang; bảng cũ của dạng đã dừng (đời sống Edo, bí ẩn, vụ án, tâm lý, đồ dùng) giữ lại để khỏi làm trùng.
+**Từ 8/12/2026: bảng 14 kênh mới** (`CLAUDE.md`, phần đầu). Bên viết kịch bản đọc trang này trước khi viết để không
+kể lại một chuyện đã làm; Claude thêm dòng của video vào bảng của kênh nó lúc đẩy đi dựng. Kênh 1 giữ nguyên bảng của
+nó. Kênh 9 giữ bảng cũ (vẫn là dạng 3選, khung showa). Các kênh 2–7 và 10–14 đổi dạng nội dung: bảng của dạng cũ được
+giữ lại, tiêu đề ghi **ĐÃ DỪNG 8/12/2026** (không ghi video mới vào đó), và mỗi kênh có **bảng mới** ngay dưới đây.
+Kênh 8 (tâm lý, hoạt hình 2D) ghi ở `DA-LAM.md` của `japan-remix-video-factory`. Hoàng gia Anh (trước là kênh 2 và 12)
+đã dừng: danh sách cũ cũng ở repo đó.
+
+## Các bảng mới từ 8/12/2026
+
+### Kênh 2 — Review phim A (từ 8/12/2026) (0 video)
+
+Phim tình cảm, phim truyền hình; cắt từ video chủ kênh gửi. Ghi tên phim ở cột Chuyện: một phim chỉ review một lần trên cả kênh 2 và 11.
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
+### Kênh 3 — Sao Nhật A (từ 8/12/2026) (0 video)
+
+Cắt video YouTube về sao Nhật, từ video chủ kênh gửi. Đọc cả bảng kênh 4 và bảng "Chuyện đời sao Nhật" đã dừng.
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
+### Kênh 4 — Sao Nhật B (từ 8/12/2026) (0 video)
+
+Như kênh 3, để so sánh. Đọc cả bảng kênh 3.
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
+### Kênh 5 — Review hoạt hình A (từ 8/12/2026) (0 video)
+
+Review hoạt hình, cắt từ video chủ kênh gửi. Một bộ chỉ review một lần trên cả kênh 5 và 10.
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
+### Kênh 6 — Thế chiến 2 (từ 8/12/2026) (0 video)
+
+Cảnh quay YouTube xen ảnh tư liệu thật, từ video chủ kênh gửi.
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
+### Kênh 7 — Truyện bảng tin (từ 8/12/2026) (0 video)
+
+Tự dựng, khung `bbs`.
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
+### Kênh 10 — Review hoạt hình B (từ 8/12/2026) (0 video)
+
+Như kênh 5, để so sánh. Đọc cả bảng kênh 5.
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
+### Kênh 11 — Review phim B (từ 8/12/2026) (0 video)
+
+Phim hình sự, chuyện thật; cắt từ video chủ kênh gửi. Đọc cả bảng kênh 2.
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
+### Kênh 12 — Truyện 2ch gia đình A (từ 8/12/2026) (0 video)
+
+Tự dựng, khung `2ch` (kênh ở lại beta). Đọc cả bảng kênh 13.
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
+### Kênh 13 — Truyện 2ch gia đình B (từ 8/12/2026) (0 video)
+
+Như kênh 12, để so sánh. Đọc cả bảng kênh 12.
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
+### Kênh 14 — Tình huống 60 giây (từ 8/12/2026) (0 video)
+
+Tự dựng, khung `countdown`.
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
 
 
 ## Hoàng gia Nhật trước Reiwa — kênh 1 (51 video)
@@ -75,7 +157,7 @@ gia (dấu 皇室秘話) làm cho kênh 1 thì mở phiếu kênh 1 và ghi vào
 | 05/12/2026 | 二・二六事件「自ら近衛師団を率いる」と言った昭和天皇 | Biến cố 2.26 (1936): lần duy nhất Thiên hoàng Chiêu Hòa nổi giận bảo vệ Thị tùng trưởng Suzuki Kantarō, đòi tự dẫn Sư đoàn Cận vệ dẹp loạn; 9 năm sau cùng Thủ tướng Suzuki kết thúc chiến tranh | #171 | `2026-12-04-showa-226` |
 | 07/12/2026 | 「自分だけ腹いっぱい食っている」と25万人に囲まれた昭和天皇の食卓 | Tháng 5/1946 (食糧メーデー), 25 vạn người đói vây Hoàng cung đòi xem bếp ăn của Thiên hoàng Chiêu Hòa: mâm cháo rau dại và bánh mì đen, lời từ chối gạo chợ đen, buổi phát thanh chưa từng có và 10 vạn người reo hò nửa năm sau | #184 | `2026-12-07-showa-shokuryo` |
 
-## Sao, người nổi tiếng — kênh 3, Chuyện đời sao Nhật (30 video)
+## Chuyện đời sao Nhật: gia đình sao đã mất, sao vượt biến cố (ĐÃ DỪNG 8/12/2026 — trước là kênh 3, không ghi video mới vào đây) (30 video)
 
 Từ 4/12/2026: giới nghệ sĩ giải trí (ca sĩ, diễn viên, idol — không làm vận động viên): (a) ngôi sao đã mất & gia đình còn sống hiện nay, và (b) ngôi sao còn sống vượt biến cố lớn (`家族の物語` / `夫婦の物語` / `あの人の今`). Vận động viên thuộc kênh 10.
 
@@ -114,7 +196,7 @@ Từ 4/12/2026: giới nghệ sĩ giải trí (ca sĩ, diễn viên, idol — kh
 | 02/12/2026 | 中山美穂が亡くなって2年、妹と一人息子の今 | Series kênh 3: em gái Shinobu và con trai của Nakayama Miho 2 năm sau khi chị mất — con ở lại Paris năm 2014, Shinobu đưa chị về nhà và gọi cháu về sau 10 năm, cháu gọi dì "Bu-chan?" và nắm tay mẹ, dì gói onigiri cho cháu mang về, Obon 2026 nướng bánh táo của chị, cháu nhắn "ありがとう！" | #145 | `2026-12-02-nakayama-miho-2nen` |
 | 05/12/2026 | 神田沙也加さんを亡くした松田聖子が62歳で果たした静かな一歩 | Matsuda Seiko mất con gái duy nhất Kanda Sayaka ở Sapporo (12/2021), rút Kōhaku rồi âm thầm học luật hàm thụ Đại học Chuo mỗi đêm suốt 4 năm, tốt nghiệp cử nhân luật ở tuổi 62 (2024) và hát tiếp ever since | #172 | `2026-12-05-seiko-sayaka` |
 
-## Lịch sử — kênh 5, Đấu trí thời Sengoku (24 video)
+## Lịch sử, đấu trí thời Sengoku (ĐÃ DỪNG 8/12/2026 — trước là kênh 5, không ghi video mới vào đây) (24 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -156,7 +238,7 @@ Từ 4/12/2026: giới nghệ sĩ giải trí (ca sĩ, diễn viên, idol — kh
 | --- | --- | --- | --- | --- |
 | 21/11/2026 | 人より人形が多い村 徳島・名頃 | Làng Nagoro: 20 người sống giữa hơn 300 con búp bê | #50 | `2026-11-21-nagoro-kakashi` |
 
-## Khoảnh khắc cảm động (từ 02/12/2026; trước là tiểu sử, ts) — kênh 4, Khoảnh khắc đẹp của sao Nhật (3 video)
+## Khoảnh khắc đẹp của sao Nhật, trước nữa là tiểu sử (ĐÃ DỪNG 8/12/2026 — trước là kênh 4, không ghi video mới vào đây) (3 video)
 
 Chỉ người nổi tiếng, không làm hoàng gia (chủ kênh, 01/12/2026). Video Thiên hoàng Naruhito (#66, 24/11/2026) làm trước
 khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
@@ -188,7 +270,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 24/11/2026 | 史上最悪の大災害 第10位 タイタニック号の沈没 | Titanic và người Nhật duy nhất sống sót | #67 | — |
 | 24/11/2026 | 史上最悪の大災害 第9位 ニオス湖の悲劇 | Hồ Nyos: khí độc giết hơn 1.700 người trong một đêm | #76 | — |
 
-## Nhật Bản bị lãng quên (từ 4/12/2026; trước là Đồ dùng) — kênh 9 (18 video)
+## Chuyện thật ít người biết 3選 (tên từ 8/12/2026; trước là Nhật Bản bị lãng quên, Đồ dùng) — kênh 9 (18 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -263,7 +345,7 @@ nằm ở `doodle/stories/<tên>/story.json` và `doodle/remotion/src/` của `j
 | 2/12/2026 | 人の目が気になる人に起きている3つの錯覚 | Vì sao mình sợ ánh mắt người khác: hiệu ứng ánh đèn sân khấu, ảo giác trong suốt, sợ bị đánh giá thấp, kể qua một lần vấp lời trong cuộc họp | #143 | `2026-12-02-hitonome-sakkaku` (remix: `doodle/stories/hitonome-sakkaku`) |
 | 3/12/2026 | 嘘をつく人に、自分でボロを出させる6つの方法 | 6 cách khiến người nói dối tự lộ sơ hở khi không có bằng chứng, quanh một tình huống: người yêu nói "hôm nay tăng ca" (rút từ video tiếng Việt chủ kênh gửi, 123 s) | #153 | `2026-12-03-uso-boro` (remix: `doodle/stories/uso-boro`) |
 
-## Hậu trường Hoàng gia Nhật (từ 3/12/2026; trước là Doanh nghiệp) — kênh 7 (9 video)
+## Hậu trường Hoàng gia Nhật (ĐÃ DỪNG 8/12/2026 — trước là kênh 7, không ghi video mới vào đây; loại này làm tiếp ở kênh 1, ghi vào bảng kênh 1) (9 video)
 
 Kênh 7 từ 3/12/2026 (`CLAUDE.md` block 7H): hoàng gia Nhật, kể lại từ video dài chủ kênh gửi. Chuyện đã làm ở bảng
 "Hoàng gia Nhật" (kênh 1) thì không làm lại ở đây, và ngược lại.
@@ -283,7 +365,7 @@ Từ ngày đó, video loại này làm cho kênh 1 thì mở phiếu kênh 1 v�
 | 07/12/2026 | 15年ぶりの赤十字大会で雅子さまを救った退場直前の予定外の行動 | Tháng 5/2018 bà Masako trở lại Đại hội Chữ thập đỏ toàn quốc sau 15 năm giữa ánh mắt hoài nghi của báo tuần; ngay trước lúc rời sân khấu bà Michiko bất ngờ dừng lại gọi bà Masako lên cạnh mình, đặt tay lên cánh tay giới thiệu Hoàng hậu kế tiếp trước hàng nghìn người; nay bà Masako đứng giữa sân khấu còn Công chúa Aiko làm nhân viên hỗ trợ phía hậu trường | #193 | `2026-12-07-sekijuji-baton` |
 | 07/12/2026 | 療養中の雅子さまを抱えるご一家への宮内庁トップの苦言と記者を黙らせた会見の一言 | Tháng 2/2008 Chánh văn phòng Cung Nội Sảnh Haketa mở họp báo công khai trách gia đình Thái tử ít đưa Aiko vào cung giữa lúc bà Masako đang dưỡng bệnh; 8 ngày sau tại họp báo sinh nhật, Thái tử hai lần chặn đứng câu hỏi xoáy bằng câu nói "Đó là chuyện riêng trong gia đình" để bảo vệ bà Masako và bé Aiko 6 tuổi trước ngày nhập học | #194 | `2026-12-07-naruhito-2008-kaiken` |
 
-## Kênh 6 — Ký ức Shōwa (từ 4/12/2026: ký ức đời thường thời Shōwa — 今ならありえない昭和の〇〇4選) (1 video)
+## Ký ức Shōwa, 今ならありえない昭和の〇〇4選 (ĐÃ DỪNG 8/12/2026 — trước là kênh 6, không ghi video mới vào đây) (1 video)
 
 Luật: `CLAUDE.md`, block "Lịch sử B … — CHANNEL 6" (ký ức trường lớp, tiệm kẹo, gia đình, tàu xe thời Shōwa `1955–1989` đối chiếu thời nay, dựng bộ tranh AI hoạt hình hoài niệm khung `dagashi`). Bảng "Đời sống thời Edo" phía trên là dạng cũ (đã dừng).
 
@@ -291,7 +373,7 @@ Luật: `CLAUDE.md`, block "Lịch sử B … — CHANNEL 6" (ký ức trường
 | --- | --- | --- | --- | --- |
 | 05/12/2026 | 今なら一発アウトな、昭和の冬の学校4選 | Bốn ký ức mùa đông ở trường học thời Shōwa | #175 | `2026-12-05-showa-fuyu-gakko` |
 
-## Kênh 8 — Bí ẩn khoa học và khảo cổ (từ 4/12/2026: hồ sơ khoa học · kỹ thuật · khảo cổ & bí ẩn chưa giải mã — 深淵のアーカイブ) (1 video)
+## Bí ẩn khoa học và khảo cổ, 深淵のアーカイブ (ĐÃ DỪNG 8/12/2026 — trước là kênh 8, không ghi video mới vào đây) (1 video)
 
 Luật: `CLAUDE.md`, block "Lịch sử C … — CHANNEL 8" (làm cả dạng `…3選` lẫn bài 1 câu chuyện sâu trong khung tràn viền `shinen`, bộ ảnh AI dọc `9:16` điện ảnh). Bảng "Bí ẩn Nhật Bản top 3" phía trên là dạng cũ trước 4/12/2026 (không làm trùng lại các đề tài đã đăng ở đó).
 
@@ -299,7 +381,7 @@ Luật: `CLAUDE.md`, block "Lịch sử C … — CHANNEL 8" (làm cả dạng `
 | --- | --- | --- | --- | --- |
 | 05/12/2026 | 現代でも再現できない、日本の超絶技術3選 | Chén Yōhen Tenmoku, thép tamahagane và đồng hồ vạn niên | #177 | `2026-12-05-chozetsu-gijutsu-3sen` |
 
-## Kênh 10 — Bóng chày và thể thao Nhật (từ 4/12/2026: huyền thoại bóng chày & thể thao Nhật — 球界秘話 / 伝説の瞬間) (1 video)
+## Bóng chày và thể thao Nhật (ĐÃ DỪNG 8/12/2026 — trước là kênh 10, không ghi video mới vào đây) (1 video)
 
 Luật: block "Người nổi tiếng C … — CHANNEL 10" (1 trận / 1 khoảnh khắc duy nhất từ radar YouTube 2 tuần, không lùi kể tiểu sử cũ). Bài `rikuryu` (#65) và `kiyohara-10nen` (#133) đã đăng ở bảng kênh 3 trước khi chia kênh, không làm lại.
 
@@ -308,7 +390,7 @@ Luật: block "Người nổi tiếng C … — CHANNEL 10" (1 trận / 1 khoả
 | 05/12/2026 | 敵地4万人の大ブーイングを一瞬で黙らせた大谷翔平の振る舞い | Ohtani đáp trả tiếng la ó tại Toronto bằng cú home run | #179 | `2026-12-05-ohtani-booing` |
 | 07/12/2026 | 前日に96球を投げた山本由伸がワールドシリーズ最終戦で見せた中0日の覚悟 | Yamamoto Yoshinobu vừa ném 96 quả hôm trước vẫn lên gò nghỉ 0 ngày ở ván 7 World Series 2025, đáp một chữ "Daijobu" với HLV Roberts rồi ném hết hiệp 11 đưa Dodgers vô địch và giành MVP | #186 | `2026-12-07-yamamoto-ws-rento` |
 
-## Kênh 11 — Lòng tốt của người Nhật (từ 5/12/2026: người thường Nhật tử tế qua mắt khách nước ngoài — 知られざる日本の輝き) (0 video)
+## Lòng tốt của người Nhật (ĐÃ DỪNG 8/12/2026 — trước là kênh 11, không ghi video mới vào đây) (0 video)
 
 Luật: `CLAUDE.md`, block "Người nổi tiếng D … — CHANNEL 11" (1 khoảnh khắc đời thường thật của người dân Nhật làm khách nước ngoài xúc động, bộ ảnh AI đường phố Nhật khung `omotenashi`).
 
@@ -316,7 +398,7 @@ Luật: `CLAUDE.md`, block "Người nổi tiếng D … — CHANNEL 11" (1 kho�
 | --- | --- | --- | --- | --- |
 | 05/12/2026 | 「これが本当の先進国なんだよ」日本の路線バスでイタリア人男性が見た光景 | Du khách Ý lặng người trên chuyến xe buýt thường ở Nhật: tài xế bước xuống đặt dốc, dìu và cố định xe lăn cho hành khách, xe đứng yên khoảng 3 phút mà không một hành khách nào thở dài hay sốt ruột; anh viết "sự trưởng thành và giàu có thật sự của xã hội hiện ra trong vài phút bình thường như thế" | #180 | `2026-12-05-italia-rosen-bus` |
 
-## Kênh 13 — Gia đình Thiên hoàng Reiwa (từ 4/12/2026: gia đình Thiên hoàng Reiwa — 神対応 và tình cảm ấm áp) (0 video)
+## Gia đình Thiên hoàng Reiwa (ĐÃ DỪNG 8/12/2026 — trước là kênh 13, không ghi video mới vào đây) (0 video)
 
 Luật: block "Hoàng gia 3 … — CHANNEL 13". Bảng "Vụ án chấn động" là dạng cũ (đã dừng).
 
@@ -325,7 +407,7 @@ Luật: block "Hoàng gia 3 … — CHANNEL 13". Bảng "Vụ án chấn động
 | 05/12/2026 | 救急車が迫った瞬間、天皇ご夫妻の車列が見せた予想外の対応 | Năm 2023, xe cứu thương hú còi phía sau đoàn xe hộ tống Thiên hoàng Naruhito và Hoàng hậu Masako: xe cảnh sát dẫn đầu rồi cả xe Ngự dụng gắn huy hiệu hoa cúc tấp vào lề dừng hẳn nhường đường; ý nguyện "ưu tiên tính mạng người dân hơn việc đi lại của chúng tôi" | #181 | `2026-12-05-heika-kyukyusha` |
 | 07/12/2026 | 16か国の大使が見守る鴨場接待で起きたハプニングと愛子さまの神対応 | Tháng 12/2025 tại Saitama Kamoba, lần đầu Công chúa Aiko một mình đón đoàn ngoại giao 16 nước bằng tiếng Anh không cần phiên dịch: chú vịt trời không chịu bay, câu hỏi "Có sao không ạ?" hóa giải căng thẳng và sợi chỉ trắng cầu phúc từ Lào trên cổ tay trái | #187 | `2026-12-07-aiko-kamoba` |
 
-## Kênh 14 — Người hùng giữa lằn sinh tử (từ 5/12/2026: quyết định sinh tử & người hùng đời thực — もちもちラボ) (1 video)
+## Người hùng giữa lằn sinh tử (ĐÃ DỪNG 8/12/2026 — trước là kênh 14, không ghi video mới vào đây) (1 video)
 
 Luật: `CLAUDE.md`, block "Hoàng gia 4 … — CHANNEL 14" (chuyện thật 1 người dám đi ngược đám đông / đánh đổi tất cả để cứu mạng người, khung trang trắng ô vuông `mochi`). Bảng "Tâm lý học / truyện kinh dị" phía trên là dạng cũ (đã dừng).
 
@@ -340,4 +422,4 @@ _Chưa có video nào._
 
 ## Bản thử, bản mẫu (không tính là video)
 
-#1 日銀が利上げ, `2026-11-25-test-voice-himari`, `2026-11-25-test-voice-no7`, `2026-11-25-test-voice-samples`, `mau-boj`
+`2026-12-08-thu-bbs-3man`, `2026-12-08-thu-2ch-gibo`, `2026-12-08-thu-countdown-shuden` (bản thử 3 khung mới, 8/12/2026), #1 日銀が利上げ, `2026-11-25-test-voice-himari`, `2026-11-25-test-voice-no7`, `2026-11-25-test-voice-samples`, `mau-boj`
