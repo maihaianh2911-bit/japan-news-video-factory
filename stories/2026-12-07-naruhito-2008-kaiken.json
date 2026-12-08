@@ -1,0 +1,111 @@
+{
+  "title": "療養中の雅子さまを抱えるご一家への宮内庁トップの苦言と記者を黙らせた会見の一言",
+  "issue": 194,
+  "style": "magazine",
+  "kicker": "皇室秘話",
+  "source": "宮内庁公式記録（平成20年2月皇太子殿下お誕生日に際しての記者会見）、PRESIDENT Online（2026年5月6日）、朝日新聞、毎日新聞 ほか",
+  "date": "2026-12-07",
+  "stage": "find",
+  "voice": 2.4,
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "file:stories/media/library/masako/car-window-tired.jpg",
+    "file:stories/media/library/naruhito/2004-press-conference.jpg",
+    "file:stories/media/library/masako/teal-suit-desk.jpg",
+    "file:stories/media/library/masako-aiko/child-aiko-pink-coat-garden.jpg",
+    "file:stories/media/library/naruhito/2004-press-conference-wide.jpg",
+    "file:stories/media/library/imperial-family/naruhito-aiko-masako-laughing.jpg",
+    "file:stories/media/library/masako/2019-parade-smile-waving-flags.jpg",
+    "wiki:徳仁",
+    "wiki:皇后雅子",
+    "wiki:羽毛田信吾",
+    "web:羽毛田信吾 宮内庁長官 記者会見 写真 => Shingo Haketa Grand Steward of the Imperial Household Agency speaking at a press conference, clean press photo without TV text",
+    "web:皇太子さま 2008年2月 誕生日 記者会見 写真 => Crown Prince Naruhito seated calmly at his February 2008 birthday press conference, clean press photo",
+    "web:雅子さま 愛子さま 2008 学習院 初等科 入学式 笑顔 写真 => Crown Princess Masako and Crown Prince Naruhito smiling with 6-year-old Princess Aiko in school uniform in April 2008, clean press photo",
+    "web:天皇ご一家 雅子さま 愛子さま 笑顔 3人 並ぶ 写真 => Emperor Naruhito, Empress Masako, and adult Princess Aiko smiling brightly together, clean press photo",
+    "music:file:stories/media/music/owner-flute-1-long.mp3"
+  ],
+  "scenes": [
+    {
+      "label": "異例の長官苦言",
+      "era": "2008年2月",
+      "headline": "宮内庁トップの苦言と\n記者を黙らせた一言",
+      "lines": [
+        {
+          "text": "療養中の雅子さまを抱えるご一家に宮内庁トップが公然と苦言を呈した直後、会見での一言が記者を黙らせました。",
+          "say": "療養中のマサコさまを抱えるご一家に宮内庁トップが公然と苦言を呈した直後、会見での一言が記者を黙らせました。",
+          "quote": true
+        }
+      ]
+    },
+    {
+      "label": "追い打ちの会見",
+      "era": "2008年2月13日",
+      "headline": "支えるはずの宮内庁長官が\n公の場で突きつけた批判",
+      "lines": [
+        {
+          "text": "適応障害の療養が4年目に入っていた2008年2月、本来ならご一家を支える立場の羽毛田宮内庁長官が、定例会見で異例の発言を行います。",
+          "say": "適応障害の療養が4年目に入っていた2008年2月、本来ならご一家を支える立場のハケタ宮内庁長官が、定例会見で異例の発言を行います。"
+        },
+        {
+          "text": "幼い愛子さまを連れて皇居を訪れる回数が年に数回しか増えていないと公然と苦言を呈し、週刊誌の批判に火をつけたのです。",
+          "say": "幼いアイコさまを連れて皇居を訪れる回数がねんに数回しか増えていないと公然と苦言を呈し、週刊誌の批判に火をつけたのです。"
+        }
+      ]
+    },
+    {
+      "label": "8日後の誕生日会見",
+      "era": "2008年2月21日",
+      "headline": "全国が見守る会見で\n記者が迫った厳しい追及",
+      "lines": [
+        {
+          "text": "当時は愛子さまの初等科入学を2か月後に控えた大切な時期でした。",
+          "say": "当時はアイコさまの初等科入学を2か月後に控えた大切な時期でした。"
+        },
+        "わずか8日後に開かれた誕生日会見で、記者たちは待っていたかのように、皇居へ行けない家庭内の理由を国民へ説明するよう迫ります。"
+      ]
+    },
+    {
+      "label": "毅然とした一線",
+      "era": "静かな盾",
+      "headline": "家族の内の事柄ですので\n発言は差し控えたい",
+      "lines": [
+        {
+          "text": "しかし当時の皇太子さまは、雅子さまの体調を言い訳にすることなく、両陛下への感謝を述べた上で静かにこう言い切られました。",
+          "say": "しかし当時の皇太子さまは、マサコさまの体調を言い訳にすることなく、両陛下への感謝を述べた上で静かにこう言い切られました。"
+        },
+        {
+          "text": "「家族のプライベートな事柄ですので、これ以上立ち入ってお話しするのは差し控えたいと思います」。",
+          "quote": true
+        },
+        "記者が食い下がっても、「家族の内の事柄ですので、こういった場所での発言は差し控えたい」と一歩も引かず、妻と娘を守り抜いたのです。"
+      ]
+    },
+    {
+      "label": "守り抜いた笑顔",
+      "era": "春の入学式、そして今",
+      "headline": "守り抜いた春の入学式と\n令和に輝く三人の笑顔",
+      "lines": [
+        {
+          "text": "その春、重圧から守られた雅子さまは穏やかな笑顔で愛子さまの入学式に寄り添われました。",
+          "say": "その春、重圧から守られたマサコさまは穏やかな笑顔でアイコさまの入学式に寄り添われました。"
+        },
+        {
+          "text": "あの会見で守られた少女は立派に成長し、今も皇后となられた雅子さまの隣で笑顔を輝かせています。",
+          "say": "あの会見で守られた少女は立派に成長し、今も皇后となられたマサコさまの隣で笑顔を輝かせています。"
+        }
+      ]
+    }
+  ]
+}

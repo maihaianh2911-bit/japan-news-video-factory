@@ -259,7 +259,7 @@ nằm ở `doodle/stories/<tên>/story.json` và `doodle/remotion/src/` của `j
 | 2/12/2026 | 人の目が気になる人に起きている3つの錯覚 | Vì sao mình sợ ánh mắt người khác: hiệu ứng ánh đèn sân khấu, ảo giác trong suốt, sợ bị đánh giá thấp, kể qua một lần vấp lời trong cuộc họp | #143 | `2026-12-02-hitonome-sakkaku` (remix: `doodle/stories/hitonome-sakkaku`) |
 | 3/12/2026 | 嘘をつく人に、自分でボロを出させる6つの方法 | 6 cách khiến người nói dối tự lộ sơ hở khi không có bằng chứng, quanh một tình huống: người yêu nói "hôm nay tăng ca" (rút từ video tiếng Việt chủ kênh gửi, 123 s) | #153 | `2026-12-03-uso-boro` (remix: `doodle/stories/uso-boro`) |
 
-## Hậu trường Hoàng gia Nhật (từ 3/12/2026; trước là Doanh nghiệp) — kênh 7 (6 video)
+## Hậu trường Hoàng gia Nhật (từ 3/12/2026; trước là Doanh nghiệp) — kênh 7 (9 video)
 
 Kênh 7 từ 3/12/2026 (`CLAUDE.md` block 7H): hoàng gia Nhật, kể lại từ video dài chủ kênh gửi. Chuyện đã làm ở bảng
 "Hoàng gia Nhật" (kênh 1) thì không làm lại ở đây, và ngược lại.
@@ -272,6 +272,9 @@ Kênh 7 từ 3/12/2026 (`CLAUDE.md` block 7H): hoàng gia Nhật, kể lại t�
 | 07/12/2026 | 11年間も海外公務から離れていた雅子さまを動かしたマキシマ王妃の電話 | Hoàng hậu Hà Lan Máxima đón bà Masako sang tĩnh dưỡng năm 2006, gọi điện thoại trực tiếp năm 2013 giúp bà trở lại công vụ quốc tế sau 11 năm, ôm chúc mừng ở lễ đăng quang 2019 và tái ngộ tại Hà Lan tháng 6/2026 | #189 | `2026-12-07-maxima-masako` |
 | 07/12/2026 | 「美智子さまが雅子さまを叱った」という報道に宮内庁が出した異例の抗議文 | Tháng 1/2016 báo tuần bịa chuyện tối sinh nhật Thiên hoàng bà Michiko gọi riêng bà Masako sang phòng khác quở trách; bà Michiko phá vỡ sự im lặng nhiều năm, cả gia đình làm chứng và Cung Nội Sảnh đăng hai văn bản chính thức yêu cầu thu hồi bài báo để bảo vệ bà Masako | #190 | `2026-12-07-michiko-masako-2016` |
 | 07/12/2026 | 批判の矢面に立ち続けて雅子さまの盾となった側近と遺された最後の手記 | Cựu Đại sứ Hà Lan, Đông cung Đại phu Komachi Kyōji đứng làm tấm khiên ở họp báo hằng tuần suốt 5 năm bảo vệ bà Masako trước báo tuần; mất tháng 2/2026 ở tuổi 80, để lại di bút đăng báo Mainichi ngay trước chuyến thăm Hà Lan tháng 6/2026 của bà Masako | #191 | `2026-12-07-komachi-masako` |
+| 07/12/2026 | 宮中晩餐会の張りつめた席次で雅子さまと愛子さまを支えた信子さまの振る舞い | Tại Quốc yến tháng 3/2025, giữa bầu không khí căng thẳng không nhìn mặt hai con gái ruột ở bàn xa, Công nương Nobuko chủ động trò chuyện ấm áp xóa tan căng thẳng cho Công chúa Aiko ngay lần đầu dự tiệc trước ánh mắt an tâm của Hoàng hậu Masako; tháng 2/2026 cả gia đình Thiên hoàng mặc đồ đồng điệu tới triển lãm bonsai đáp lễ | #192 | `2026-12-07-nobuko-bansankai` |
+| 07/12/2026 | 15年ぶりの赤十字大会で雅子さまを救った退場直前の予定外の行動 | Tháng 5/2018 bà Masako trở lại Đại hội Chữ thập đỏ toàn quốc sau 15 năm giữa ánh mắt hoài nghi của báo tuần; ngay trước lúc rời sân khấu bà Michiko bất ngờ dừng lại gọi bà Masako lên cạnh mình, đặt tay lên cánh tay giới thiệu Hoàng hậu kế tiếp trước hàng nghìn người; nay bà Masako đứng giữa sân khấu còn Công chúa Aiko làm nhân viên hỗ trợ phía hậu trường | #193 | `2026-12-07-sekijuji-baton` |
+| 07/12/2026 | 療養中の雅子さまを抱えるご一家への宮内庁トップの苦言と記者を黙らせた会見の一言 | Tháng 2/2008 Chánh văn phòng Cung Nội Sảnh Haketa mở họp báo công khai trách gia đình Thái tử ít đưa Aiko vào cung giữa lúc bà Masako đang dưỡng bệnh; 8 ngày sau tại họp báo sinh nhật, Thái tử hai lần chặn đứng câu hỏi xoáy bằng câu nói "Đó là chuyện riêng trong gia đình" để bảo vệ bà Masako và bé Aiko 6 tuổi trước ngày nhập học | #194 | `2026-12-07-naruhito-2008-kaiken` |
 
 ## Kênh 6 — Ký ức Shōwa (từ 4/12/2026: ký ức đời thường thời Shōwa — 今ならありえない昭和の〇〇4選) (1 video)
 
