@@ -1,113 +1,267 @@
 {
- "title": "15年ぶりの赤十字大会で雅子さまを救った退場直前の予定外の行動",
- "issue": 193,
- "style": "magazine",
- "kicker": "皇室秘話",
- "source": "日本赤十字社公式記録、NEWSポストセブン（2025年4月30日）、女性セブンプラス（2024年5月20日）、FNN皇室ご一家記録（2018年5月）ほか",
- "date": "2026-12-07",
- "stage": "find",
- "voice": 2.4,
- "pace": {
-  "speed": 1.25,
-  "line_pause": 0.05,
-  "scene_pause": 0.15
- },
- "fx": {
-  "motion": true,
-  "depth": true,
-  "text": true,
-  "face": true,
-  "enhance": true
- },
- "searches": [
-  "file:stories/media/library/masako/teal-suit-desk.jpg",
-  "file:stories/media/library/masako/car-window-tired.jpg",
-  "file:stories/media/library/akihito-michiko/2009-waving-hat.jpg",
-  "file:stories/media/library/masako/pink-suit-smiling.jpg",
-  "file:stories/media/library/aiko/2024-red-cross-entrance.jpg",
-  "file:stories/media/library/aiko/2024-red-cross-smile-vertical.jpg",
-  "wiki:皇后雅子",
-  "wiki:上皇后美智子",
-  "wiki:日本赤十字社",
-  "web:2018年5月16日 全国赤十字大会 美智子さま 雅子さま 腕 手を添える 写真 => Empress Michiko gently placing her hand on Crown Princess Masako's arm on stage at the May 2018 National Red Cross Convention, clean press photo without TV text",
-  "web:全国赤十字大会 女性皇族 紀子さま 華子さま 久子さま 舞台 並ぶ 写真 => Japanese Imperial princesses seated in a formal row on stage at the National Red Cross Convention in Meiji Jingu Kaikan, clean press photo",
-  "web:皇后雅子さま 全国赤十字大会 名誉総裁 ネイビー 白 スーツ 写真 => Empress Masako in a navy and white suit presiding as Honorary President on stage at the National Red Cross Convention, clean press photo",
-  "web:雅子さま 全国赤十字大会 拍手 笑顔 お辞儀 写真 => Empress Masako bowing gracefully on stage to warm applause at the National Red Cross Convention, clean press photo",
-  "music:file:stories/media/music/owner-flute-1-long.mp3"
- ],
- "scenes": [
-  {
-   "label": "予定外の行動",
-   "era": "2018年5月 全国赤十字大会",
-   "headline": "15年ぶりの舞台で起きた\n退場直前の予定外の行動",
-   "lines": [
-    {
-     "text": "15年ぶりに赤十字大会へ戻られた雅子さまに、退場直前の美智子さまが取った予定外の行動が会場を包みました。",
-     "say": "15年ぶりに赤十字大会へ戻られたマサコさまに、退場直前のミチコさまが取った予定外の行動が会場を包みました。",
-     "quote": true
-    }
-   ]
+  "title": "15年ぶりの赤十字大会で雅子さまを救った退場直前の予定外の行動",
+  "issue": 193,
+  "style": "magazine",
+  "kicker": "皇室秘話",
+  "source": "日本赤十字社公式記録、NEWSポストセブン（2025年4月30日）、女性セブンプラス（2024年5月20日）、FNN皇室ご一家記録（2018年5月）ほか",
+  "date": "2026-12-07",
+  "stage": "find",
+  "voice": 2.4,
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
   },
-  {
-   "label": "厳しい視線の舞台",
-   "era": "代替わりの1年前",
-   "headline": "女性皇族が並ぶ壇上と\n週刊誌の厳しい視線",
-   "lines": [
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "file:stories/media/library/masako/teal-suit-desk.jpg",
+    "file:stories/media/library/masako/car-window-tired.jpg",
+    "file:stories/media/library/akihito-michiko/2009-waving-hat.jpg",
+    "file:stories/media/library/masako/pink-suit-smiling.jpg",
+    "file:stories/media/library/aiko/2024-red-cross-entrance.jpg",
+    "file:stories/media/library/aiko/2024-red-cross-smile-vertical.jpg",
+    "wiki:皇后雅子",
+    "wiki:上皇后美智子",
+    "wiki:日本赤十字社",
+    "web:2018年5月16日 全国赤十字大会 美智子さま 雅子さま 腕 手を添える 写真 => Empress Michiko gently placing her hand on Crown Princess Masako's arm on stage at the May 2018 National Red Cross Convention, clean press photo without TV text",
+    "web:全国赤十字大会 女性皇族 紀子さま 華子さま 久子さま 舞台 並ぶ 写真 => Japanese Imperial princesses seated in a formal row on stage at the National Red Cross Convention in Meiji Jingu Kaikan, clean press photo",
+    "web:皇后雅子さま 全国赤十字大会 名誉総裁 ネイビー 白 スーツ 写真 => Empress Masako in a navy and white suit presiding as Honorary President on stage at the National Red Cross Convention, clean press photo",
+    "web:雅子さま 全国赤十字大会 拍手 笑顔 お辞儀 写真 => Empress Masako bowing gracefully on stage to warm applause at the National Red Cross Convention, clean press photo",
+    "music:file:stories/media/music/owner-flute-1-long.mp3",
+    "file:stories/media/2026-12-07-sekijuji-baton/s-2017-michiko-sekijuji.jpg"
+  ],
+  "scenes": [
     {
-     "text": "代替わりを1年後に控えた2018年5月、明治神宮会館には紀子さまや華子さま、久子さまら女性皇族がずらりと並ばれます。",
-     "say": "代替わりを1年後に控えた2018年5月、明治神宮会館にはキコさまやハナコさま、ヒサコさまら女性皇族がずらりと並ばれます。"
+      "label": "予定外の行動",
+      "era": "2018年5月 全国赤十字大会",
+      "headline": "15年ぶりの舞台で起きた\n退場直前の予定外の行動",
+      "lines": [
+        {
+          "text": "15年ぶりに赤十字大会へ戻られた雅子さまに、退場直前の美智子さまが取った予定外の行動が会場を包みました。",
+          "say": "15年ぶりに赤十字大会へ戻られたマサコさまに、退場直前のミチコさまが取った予定外の行動が会場を包みました。",
+          "quote": true
+        }
+      ],
+      "photo": [
+        {
+          "pick": "10-4",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "pick": "10-2",
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "cut": "hard",
+      "why": "Mở đầu bằng khoảnh khắc Michiko đặt tay lên tay Masako năm 2018, ảnh động ngay từ khung đầu."
     },
     {
-     "text": "長期療養で15年も欠席が続いていた雅子さまに対し、一部の週刊誌は「次の名誉総裁が務まるのか」と厳しい目を向けていました。",
-     "say": "長期療養で15年も欠席が続いていたマサコさまに対し、一部の週刊誌は「次の名誉総裁が務まるのか」と厳しい目を向けていました。"
-    }
-   ]
-  },
-  {
-   "label": "退場の瞬間",
-   "era": "式典の終わり",
-   "headline": "舞台を去る直前に\n振り返った美智子さま",
-   "lines": [
-    {
-     "text": "緊張の中で式典が終わり、30年間名誉総裁を務めてきた美智子さまが、客席へ一礼して退場口へ向かわれたその瞬間でした。",
-     "say": "緊張の中で式典が終わり、30年間名誉総裁を務めてきたミチコさまが、客席へ一礼してたいじょうぐちへ向かわれたその瞬間でした。"
+      "label": "厳しい視線の舞台",
+      "era": "代替わりの1年前",
+      "headline": "女性皇族が並ぶ壇上と\n週刊誌の厳しい視線",
+      "lines": [
+        {
+          "text": "代替わりを1年後に控えた2018年5月、明治神宮会館には紀子さまや華子さま、久子さまら女性皇族がずらりと並ばれます。",
+          "say": "代替わりを1年後に控えた2018年5月、明治神宮会館にはキコさまやハナコさま、ヒサコさまら女性皇族がずらりと並ばれます。"
+        },
+        {
+          "text": "長期療養で15年も欠席が続いていた雅子さまに対し、一部の週刊誌は「次の名誉総裁が務まるのか」と厳しい目を向けていました。",
+          "say": "長期療養で15年も欠席が続いていたマサコさまに対し、一部の週刊誌は「次の名誉総裁が務まるのか」と厳しい目を向けていました。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "11-11",
+          "move": "pan-right",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        },
+        {
+          "pick": "11-6",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.25
+          ]
+        },
+        {
+          "pick": "2-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.4
+          ]
+        },
+        {
+          "pick": "1-1",
+          "move": "close-up",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Các nữ hoàng tộc xếp hàng trên sân khấu, rồi Masako mệt mỏi giữa lời chê của báo."
     },
     {
-     "text": "美智子さまは突然足を止めて振り返り、数歩後ろに控えていた雅子さまを自分の隣へと招き寄せられたのです。",
-     "say": "ミチコさまは突然足を止めて振り返り、数歩後ろに控えていたマサコさまを自分の隣へと招き寄せられたのです。"
-    }
-   ]
-  },
-  {
-   "label": "腕に添えられた手",
-   "era": "無言の後ろ盾",
-   "headline": "右腕にそっと手を添え\n全国へ示した次の皇后",
-   "lines": [
-    {
-     "text": "そして「次はこの方です」と会場中へ紹介するように、雅子さまの右腕にそっと左手を添え、二人並んで深く頭を下げられました。",
-     "say": "そして「次はこのかたです」とかいじょうじゅうへ紹介するように、マサコさまのみぎうでにそっと左手を添え、二人並んで深く頭を下げられました。",
-     "quote": true
+      "label": "退場の瞬間",
+      "era": "式典の終わり",
+      "headline": "舞台を去る直前に\n振り返った美智子さま",
+      "lines": [
+        {
+          "text": "緊張の中で式典が終わり、30年間名誉総裁を務めてきた美智子さまが、客席へ一礼して退場口へ向かわれたその瞬間でした。",
+          "say": "緊張の中で式典が終わり、30年間名誉総裁を務めてきたミチコさまが、客席へ一礼してたいじょうぐちへ向かわれたその瞬間でした。"
+        },
+        {
+          "text": "美智子さまは突然足を止めて振り返り、数歩後ろに控えていた雅子さまを自分の隣へと招き寄せられたのです。",
+          "say": "ミチコさまは突然足を止めて振り返り、数歩後ろに控えていたマサコさまを自分の隣へと招き寄せられたのです。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "9-5",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.15
+          ]
+        },
+        {
+          "pick": "15-1",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.5
+          ],
+          "enhance": false
+        },
+        {
+          "pick": "10-2",
+          "move": "punch-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "cut": "dip",
+      "why": "Michiko chào khán giả rồi quay lại gọi Masako đứng cạnh mình."
     },
     {
-     "text": "段取りになかったその振る舞いに数千人の会場からは割れんばかりの拍手が湧き起こり、心ない雑音を一瞬で打ち消したのです。",
-     "say": "段取りになかったその振る舞いに数千人の会場からは割れんばかりの拍手が湧き起こり、心ない雑音を一瞬で打ち消したのです。"
-    }
-   ]
-  },
-  {
-   "label": "受け継がれた舞台",
-   "era": "令和の赤十字大会",
-   "headline": "名誉総裁の雅子さまと\n会場を支える愛子さま",
-   "lines": [
-    {
-     "text": "あの日から時が流れ、現在の全国赤十字大会では、名誉総裁となられた雅子さまが揺るぎない笑顔で壇上の真ん中に立たれています。",
-     "say": "あの日から時が流れ、現在の全国赤十字大会では、名誉総裁となられたマサコさまが揺るぎない笑顔で壇上の真ん中に立たれています。"
+      "label": "腕に添えられた手",
+      "era": "無言の後ろ盾",
+      "headline": "右腕にそっと手を添え\n全国へ示した次の皇后",
+      "lines": [
+        {
+          "text": "そして「次はこの方です」と会場中へ紹介するように、雅子さまの右腕にそっと左手を添え、二人並んで深く頭を下げられました。",
+          "say": "そして「次はこのかたです」とかいじょうじゅうへ紹介するように、マサコさまのみぎうでにそっと左手を添え、二人並んで深く頭を下げられました。",
+          "quote": true
+        },
+        {
+          "text": "段取りになかったその振る舞いに数千人の会場からは割れんばかりの拍手が湧き起こり、心ない雑音を一瞬で打ち消したのです。",
+          "say": "段取りになかったその振る舞いに数千人の会場からは割れんばかりの拍手が湧き起こり、心ない雑音を一瞬で打ち消したのです。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "10-4",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "pick": "11-4",
+          "move": "pull-back",
+          "focus": [
+            0.65,
+            0.4
+          ]
+        },
+        {
+          "pick": "13-11",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "cut": "flash",
+      "why": "Bàn tay đặt lên cánh tay, cả hội trường vỗ tay, Masako mỉm cười."
     },
     {
-     "text": "そして同じ会場の舞台裏では、赤十字の職員となった愛子さまが朝早くから母の公務を支え、受け継がれた思いを守り続けています。",
-     "say": "そして同じ会場の舞台裏では、赤十字の職員となったアイコさまが朝早くから母の公務を支え、受け継がれた思いを守り続けています。"
+      "label": "受け継がれた舞台",
+      "era": "令和の赤十字大会",
+      "headline": "名誉総裁の雅子さまと\n会場を支える愛子さま",
+      "lines": [
+        {
+          "text": "あの日から時が流れ、現在の全国赤十字大会では、名誉総裁となられた雅子さまが揺るぎない笑顔で壇上の真ん中に立たれています。",
+          "say": "あの日から時が流れ、現在の全国赤十字大会では、名誉総裁となられたマサコさまが揺るぎない笑顔で壇上の真ん中に立たれています。"
+        },
+        {
+          "text": "そして同じ会場の舞台裏では、赤十字の職員となった愛子さまが朝早くから母の公務を支え、受け継がれた思いを守り続けています。",
+          "say": "そして同じ会場の舞台裏では、赤十字の職員となったアイコさまが朝早くから母の公務を支え、受け継がれた思いを守り続けています。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "12-4",
+          "move": "push-in",
+          "focus": [
+            0.4,
+            0.3
+          ]
+        },
+        {
+          "pick": "12-1",
+          "move": "pan-right",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "pick": "5-1",
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        },
+        {
+          "pick": "6-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.25
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Hôm nay Masako là chủ tịch danh dự, Aiko là nhân viên Hội Chữ thập đỏ."
     }
-   ]
+  ],
+  "music": {
+    "pick": "14-1",
+    "volume": 0.7
   }
- ]
 }
