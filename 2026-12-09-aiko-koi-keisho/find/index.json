@@ -8996,5 +8996,22 @@
     "seconds": 168.2
    }
   ]
+ },
+ {
+  "k": 47,
+  "query": "file:stories/media/2026-12-09-aiko-koi-keisho/hook-aiko-tiara.jpg",
+  "results": [
+   {
+    "title": "hook-aiko-tiara.jpg",
+    "page": "",
+    "width": 1318,
+    "height": 2000,
+    "license": "",
+    "license_url": "",
+    "artist": "mainichi.jp",
+    "description": "composed from other pictures: stories/media/2026-12-09-aiko-koi-keisho/hook-aiko-tiara.jpg",
+    "file": "47-1.jpg"
+   }
+  ]
  }
 ]
