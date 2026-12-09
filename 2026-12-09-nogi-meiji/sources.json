@@ -1,0 +1,462 @@
+{
+  "demo": false,
+  "duration_seconds": 72.85,
+  "release": {
+    "url": "",
+    "published": "2026-12-09",
+    "publisher": "河合敦『神社で読み解く日本史の謎』、山路弥吉『乃木大将』ほか",
+    "title": "日露戦争の英雄・乃木希典が明治天皇の前で泣き崩れた日と、6年後の約束"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "hook-nogi.jpg",
+      "creator": "ToMuCo - Tokyo Museum Collection（故陸軍大将伯爵 乃木希典君）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Black_and_white_portrait_of_emperor_Meiji_of_Japan.jpg",
+      "title": "Black and white portrait of emperor Meiji of Japan.jpg",
+      "creator": "Takagi Haisui",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_Infantry_Preparing_the_Attack_during_the_Siege_of_Port_Arther_2.jpg",
+      "title": "Japanese Infantry Preparing the Attack during the Siege of Port Arther 2.jpg",
+      "creator": "P. F. Collier &amp; Son",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_11_inch_siege_gun_shells_Port_Stanley_1904.jpg",
+      "title": "Japanese 11 inch siege gun shells Port Stanley 1904.jpg",
+      "creator": "Image credit is \"Copyright 1905 by Underwood &amp; Underwood N.Y.\"",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "nogi-sons.jpg",
+      "creator": "Wikimedia Commons / Public domain",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.ndl.go.jp/portrait/datas/160",
+      "title": "乃木希典｜近代日本人の肖像 | 国立国会図書館",
+      "creator": "ndl.go.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.sankei.com/article/20210207-R7QVZR4QUJODRJKPFE3HWE2I2U/",
+      "title": "孤高の国母】（52）名将・乃木希典、皇太子妃の恩師を学習院 ...",
+      "creator": "sankei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nogi.jpg",
+      "title": "Nogi.jpg",
+      "creator": "loki11",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "meiji-profile.jpg",
+      "creator": "ToMuCo - Tokyo Museum Collection（明治天皇御像）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "meiji-1873.jpg",
+      "creator": "Uchida Kuichi / Public domain",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.kokorohurihure.com/2023/12/06/51-%E4%B9%83%E6%9C%A8%E5%A4%A7%E5%B0%86/",
+      "title": "51、乃木大将 - j6666noguchi ページ！",
+      "creator": "kokorohurihure.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.sankei.com/article/20210206-EOODQUGSCFNS3CBUG7ZN2E62HM/",
+      "title": "孤高の国母】（51）名将・乃木希典も起用 昭和天皇の教育担当 ...",
+      "creator": "sankei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "nogi-1906-chofu.jpg",
+      "creator": "『乃木院長記念写真帖』（学習院輔仁会、1913年）より / jp.mercari.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://museumcollection.tokyo/works/6526319/",
+      "title": "明治天皇の御平癒を祈る]宮城前に於ける忠烈なる国民 | ToMuCo ...",
+      "creator": "museumcollection.tokyo",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.edohakuarchives.jp/detail-42977.html",
+      "title": "Materials Related to the Death of Emperor Meiji | EDO-TOKYO ...",
+      "creator": "edohakuarchives.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "nogi-1912-morning.jpg",
+      "creator": "Wikimedia Commons / Public domain",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shizuko-1912-morning.jpg",
+      "creator": "国立国会図書館「近代日本人の肖像」",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://jp.mercari.com/item/m94800518957",
+      "title": "非売品 1912年大正元年 明治天皇大葬儀 公式写真 内務省 アート ...",
+      "creator": "jp.mercari.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.sankei.com/article/20200501-FVBZLQP3JZKJRJ46SGWIMOIVDE/2/",
+      "title": "100年の森 明治神宮物語】記憶（1）「お別れの場所」（2/2 ...",
+      "creator": "sankei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nogi_Shrine_at_Akasaka.jpg",
+      "title": "Nogi Shrine at Akasaka.jpg",
+      "creator": "青海堂",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://minne.com/items/29700447",
+      "title": "乃木希典の名言「うつし世を神去りましゝ大君の、みあと志たひて ...",
+      "creator": "minne.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "nogi-couple-1912.jpg",
+      "creator": "iza-machi.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "英雄の涙",
+      "headline": "凱旋した英雄が\n泣き崩れた日",
+      "lines": [
+        "日露戦争の英雄として帰国した乃木希典大将は、明治天皇の前で、声を上げて泣き崩れました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Mở bằng ảnh rõ mặt Nogi (đúng câu hook), rồi Thiên hoàng Minh Trị, người ông khóc trước mặt.",
+      "era": "1906年",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Black_and_white_portrait_of_emperor_Meiji_of_Japan.jpg"
+      ]
+    },
+    {
+      "label": "旅順の戦い",
+      "headline": "5万人を超える\n将兵が倒れた",
+      "lines": [
+        "半年に及んだ旅順の戦いで、5万人を超える将兵が傷つき、倒れたのです。",
+        "その中には、乃木の2人の息子も含まれていました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Lính Nhật ở chiến hào và pháo công thành Lữ Thuận, rồi hai con trai của Nogi khi lời đọc nói đến họ.",
+      "era": "1904年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Japanese_Infantry_Preparing_the_Attack_during_the_Siege_of_Port_Arther_2.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Japanese_Infantry_Preparing_the_Attack_during_the_Siege_of_Port_Arther_2.jpg",
+        "https://commons.wikimedia.org/wiki/File:Japanese_11_inch_siege_gun_shells_Port_Stanley_1904.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "宮中の報告",
+      "headline": "声をつまらせた\n戦況の報告",
+      "lines": [
+        "1906年1月、宮中で戦況の報告を読み上げていた乃木は、途中で声をつまらせ、涙が止まらなくなります。",
+        "そして深く頭を垂れ、こう願い出ました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "1906年1月、宮中で戦況の報告を読み上げていた乃木は、途中で声をつまらせ、涙が止まらなくなります。",
+        "そして深くこうべを垂れ、こう願い出ました。"
+      ],
+      "cut": "fade",
+      "why": "Hai chân dung Nogi thời chiến khi lời đọc kể ông nghẹn giọng, rơi nước mắt.",
+      "era": "1906年1月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://www.ndl.go.jp/portrait/datas/160",
+      "image_urls": [
+        "https://www.ndl.go.jp/portrait/datas/160",
+        "https://www.sankei.com/article/20210207-R7QVZR4QUJODRJKPFE3HWE2I2U/"
+      ]
+    },
+    {
+      "label": "乃木の願い",
+      "headline": "この身をもって\n罪を償わせて",
+      "lines": [
+        "「どうか、この身をもって、罪を償わせてください」。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Tranh Nogi giữa trận địa Lữ Thuận khi ông xin lấy thân tạ tội cho những người đã ngã xuống.",
+      "era": "1906年1月",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Nogi.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Nogi.jpg"
+      ]
+    },
+    {
+      "label": "天皇の言葉",
+      "headline": "今は、その時\nではない",
+      "lines": [
+        "しかし、明治天皇は乃木を責めることなく、こう諭しました。",
+        "「今は、その時ではない。どうしてもと願うなら、朕が世を去ったあとにせよ」。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Hai chân dung Thiên hoàng Minh Trị khi lời đọc chuyển sang lời ngài.",
+      "era": "明治天皇",
+      "quotes": [
+        1
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "学習院長",
+      "headline": "幼い孫の教育を\n託された将軍",
+      "lines": [
+        "天皇は乃木を学習院長に任じ、のちの昭和天皇となる幼い孫の教育を託します。",
+        "世間が英雄と称えるなか、乃木はただ黙って、その務めを果たし続けました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Nogi ở cổng trường Gakushuin, các hoàng tôn nhỏ (có Thiên hoàng Chiêu Hòa tương lai) trong đồng phục, rồi Nogi trong ảnh của sách kỷ niệm viện trưởng.",
+      "era": "1907年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://www.kokorohurihure.com/2023/12/06/51-%E4%B9%83%E6%9C%A8%E5%A4%A7%E5%B0%86/",
+      "image_urls": [
+        "https://www.kokorohurihure.com/2023/12/06/51-%E4%B9%83%E6%9C%A8%E5%A4%A7%E5%B0%86/",
+        "https://www.sankei.com/article/20210206-EOODQUGSCFNS3CBUG7ZN2E62HM/",
+        ""
+      ]
+    },
+    {
+      "label": "明治の終わり",
+      "headline": "明治天皇\n崩御",
+      "lines": [
+        "それから6年後の1912年7月、明治天皇が崩御されます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "dip",
+      "why": "Người dân cầu nguyện trước hoàng cung và quỳ bên cầu Nijubashi trong đêm khi Thiên hoàng băng hà.",
+      "era": "1912年7月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://museumcollection.tokyo/works/6526319/",
+      "image_urls": [
+        "https://museumcollection.tokyo/works/6526319/",
+        "https://www.edohakuarchives.jp/detail-42977.html"
+      ]
+    },
+    {
+      "label": "大葬の夜",
+      "headline": "6年前の\n言葉どおりに",
+      "lines": [
+        "大葬の朝、乃木は妻の静子と並び、一枚の記念写真を撮りました。",
+        "そしてその夜、霊柩が出発する号砲が東京の空に鳴り響いたとき、夫妻は6年前の言葉どおり、静かに天皇の後を追ったのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "大葬の朝、乃木は妻の静子と並び、一枚の記念写真を撮りました。",
+        "そしてその夜、霊柩が出発する号砲が東京の空に鳴り響いたとき、夫妻は6年前の言葉どおり、静かに天皇のあとを追ったのです。"
+      ],
+      "cut": "fade",
+      "why": "Ảnh Nogi và bà Shizuko chụp sáng ngày quốc tang, rồi linh xa và đám đông đưa tang ở Tokyo trong đêm.",
+      "era": "1912年9月13日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://jp.mercari.com/item/m94800518957",
+        "https://www.sankei.com/article/20200501-FVBZLQP3JZKJRJ46SGWIMOIVDE/2/"
+      ]
+    },
+    {
+      "label": "辞世の歌",
+      "headline": "みあとしたひて\n我はゆくなり",
+      "lines": [
+        "残された歌には、こう綴られていました。",
+        "「うつし世を、神さりましし大君の、みあとしたひて、我はゆくなり」。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "残された歌には、こう綴られていました。",
+        "「うつしよを、かむさりましし、おおきみの、みあとしたいて、われはゆくなり」。"
+      ],
+      "cut": "fade",
+      "why": "Đền Nogi ở Akasaka, rồi bài thơ từ biệt khi lời đọc đọc thơ.",
+      "era": "辞世",
+      "quotes": [
+        1
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Nogi_Shrine_at_Akasaka.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Nogi_Shrine_at_Akasaka.jpg",
+        "https://minne.com/items/29700447"
+      ]
+    },
+    {
+      "label": "最後の写真",
+      "headline": "静かに並ぶ\n老将軍と妻",
+      "lines": [
+        "あの日の朝の写真には、いまも、穏やかな面持ちの老将軍と妻の姿が、静かに並んで残っています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "dip",
+      "why": "Kết bằng tấm ảnh hai vợ chồng ngồi cạnh nhau sáng hôm ấy, đúng câu cuối.",
+      "era": "大葬の朝",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    }
+  ]
+}
