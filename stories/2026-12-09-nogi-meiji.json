@@ -348,11 +348,11 @@
     }
    ],
    "cut": "fade",
-   "why": "Lùi ra cho thấy đền Nogi; lia từ phải sang trái theo các cột chữ của bài thơ đúng lúc thơ được đọc.",
+   "why": "Giữ lặng trên cổng đền thờ Nogi khi nói đến bài thơ ông để lại; rồi hiện trọn bài thơ từ thế và đến gần dần trong lúc đọc, không cắt mất chữ nào.",
    "photo": [
     {
      "pick": "43-1",
-     "move": "pull-back",
+     "move": "hold",
      "focus": [
       0.5,
       0.45
@@ -360,11 +360,12 @@
     },
     {
      "pick": "44-1",
-     "move": "pan-left",
+     "move": "push-in",
      "focus": [
       0.5,
       0.5
      ],
+     "fit": "contain",
      "depth": false
     }
    ]
