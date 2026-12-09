@@ -113,16 +113,16 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://museumcollection.tokyo/works/6526319/",
-      "title": "明治天皇の御平癒を祈る]宮城前に於ける忠烈なる国民 | ToMuCo ...",
+      "page": "",
+      "title": "1912-praying-crowd.jpg",
       "creator": "museumcollection.tokyo",
       "license": "",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://www.edohakuarchives.jp/detail-42977.html",
-      "title": "Materials Related to the Death of Emperor Meiji | EDO-TOKYO ...",
+      "page": "",
+      "title": "1912-night-nijubashi.jpg",
       "creator": "edohakuarchives.jp",
       "license": "",
       "license_url": "",
@@ -161,17 +161,17 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Nogi_Shrine_at_Akasaka.jpg",
-      "title": "Nogi Shrine at Akasaka.jpg",
-      "creator": "青海堂",
-      "license": "Public domain",
+      "page": "",
+      "title": "nogi-shrine-old.jpg",
+      "creator": "Wikimedia Commons / Public domain",
+      "license": "",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://minne.com/items/29700447",
-      "title": "乃木希典の名言「うつし世を神去りましゝ大君の、みあと志たひて ...",
-      "creator": "minne.com",
+      "page": "",
+      "title": "jisei-poem.jpg",
+      "creator": "minne.com（現代の書家による作品）",
       "license": "",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
@@ -204,7 +204,7 @@
       "evidence": "",
       "say": [],
       "cut": "",
-      "why": "Mở bằng ảnh rõ mặt Nogi (đúng câu hook), rồi Thiên hoàng Minh Trị, người ông khóc trước mặt.",
+      "why": "Đẩy chậm vào mặt Nogi ngay từ khung đầu (câu hook nói về ông), rồi từ mặt Thiên hoàng Minh Trị lùi ra, người ông khóc trước mặt.",
       "era": "1906年",
       "quotes": [
         0
@@ -231,7 +231,7 @@
       "evidence": "",
       "say": [],
       "cut": "fade",
-      "why": "Lính Nhật ở chiến hào và pháo công thành Lữ Thuận, rồi hai con trai của Nogi khi lời đọc nói đến họ.",
+      "why": "Lia sang phải theo hàng lính đang lao lên; trượt từ cột khói pháo xuống mặt đất khi nói 'ngã xuống'; đẩy vào mặt hai con trai.",
       "era": "1904年",
       "quotes": [],
       "speaker": "",
@@ -260,7 +260,7 @@
         "そして深くこうべを垂れ、こう願い出ました。"
       ],
       "cut": "fade",
-      "why": "Hai chân dung Nogi thời chiến khi lời đọc kể ông nghẹn giọng, rơi nước mắt.",
+      "why": "Trôi rất chậm trên chân dung Nogi khi ông đọc báo cáo; rồi áp sát mặt ông lúc nước mắt không ngừng rơi và ông cúi đầu xin.",
       "era": "1906年1月",
       "quotes": [],
       "speaker": "",
@@ -284,7 +284,7 @@
       "evidence": "",
       "say": [],
       "cut": "fade",
-      "why": "Tranh Nogi giữa trận địa Lữ Thuận khi ông xin lấy thân tạ tội cho những người đã ngã xuống.",
+      "why": "Từ mặt Nogi lùi dần ra cả trận địa đầy pháo và xác ngổn ngang, đúng lúc ông xin lấy thân tạ tội cho những người đã ngã xuống.",
       "era": "1906年1月",
       "quotes": [
         0
@@ -310,7 +310,7 @@
       "evidence": "",
       "say": [],
       "cut": "fade",
-      "why": "Hai chân dung Thiên hoàng Minh Trị khi lời đọc chuyển sang lời ngài.",
+      "why": "Giữ lặng trên dáng nghiêng của Thiên hoàng khi ngài không trách Nogi; rồi áp sát mặt ngài khi đọc lời ngài khuyên.",
       "era": "明治天皇",
       "quotes": [
         1
@@ -337,7 +337,7 @@
       "evidence": "",
       "say": [],
       "cut": "fade",
-      "why": "Nogi ở cổng trường Gakushuin, các hoàng tôn nhỏ (có Thiên hoàng Chiêu Hòa tương lai) trong đồng phục, rồi Nogi trong ảnh của sách kỷ niệm viện trưởng.",
+      "why": "Bức tranh cổng trường Gakushuin hiện cả rồi lùi dần; giữ yên cả ba hoàng tôn nhỏ (không cắt mặt em nào) khi nói đến Thiên hoàng Chiêu Hòa tương lai; rồi đẩy chậm vào Nogi ở sân trường khi nói ông lặng lẽ làm tròn bổn phận.",
       "era": "1907年",
       "quotes": [],
       "speaker": "",
@@ -362,17 +362,17 @@
       "evidence": "",
       "say": [],
       "cut": "dip",
-      "why": "Người dân cầu nguyện trước hoàng cung và quỳ bên cầu Nijubashi trong đêm khi Thiên hoàng băng hà.",
+      "why": "Lia theo hướng đám đông nhìn về hoàng cung; đẩy vào người quỳ khóc bên cầu Nijubashi khi Thiên hoàng băng hà.",
       "era": "1912年7月",
       "quotes": [],
       "speaker": "",
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://museumcollection.tokyo/works/6526319/",
+      "image_url": "",
       "image_urls": [
-        "https://museumcollection.tokyo/works/6526319/",
-        "https://www.edohakuarchives.jp/detail-42977.html"
+        "",
+        ""
       ]
     },
     {
@@ -390,7 +390,7 @@
         "そしてその夜、霊柩が出発する号砲が東京の空に鳴り響いたとき、夫妻は6年前の言葉どおり、静かに天皇のあとを追ったのです。"
       ],
       "cut": "fade",
-      "why": "Ảnh Nogi và bà Shizuko chụp sáng ngày quốc tang, rồi linh xa và đám đông đưa tang ở Tokyo trong đêm.",
+      "why": "Áp sát mặt Nogi sáng hôm ấy; lùi ra từ mặt bà Shizuko để thấy cả tấm ảnh; giật mạnh vào linh xa đúng lúc pháo hiệu nổ; lia chậm theo đoàn đưa tang.",
       "era": "1912年9月13日",
       "quotes": [],
       "speaker": "",
@@ -420,7 +420,7 @@
         "「うつしよを、かむさりましし、おおきみの、みあとしたいて、われはゆくなり」。"
       ],
       "cut": "fade",
-      "why": "Đền Nogi ở Akasaka, rồi bài thơ từ biệt khi lời đọc đọc thơ.",
+      "why": "Lùi ra cho thấy đền Nogi; lia từ phải sang trái theo các cột chữ của bài thơ đúng lúc thơ được đọc.",
       "era": "辞世",
       "quotes": [
         1
@@ -429,10 +429,10 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Nogi_Shrine_at_Akasaka.jpg",
+      "image_url": "",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Nogi_Shrine_at_Akasaka.jpg",
-        "https://minne.com/items/29700447"
+        "",
+        ""
       ]
     },
     {
@@ -446,7 +446,7 @@
       "evidence": "",
       "say": [],
       "cut": "dip",
-      "why": "Kết bằng tấm ảnh hai vợ chồng ngồi cạnh nhau sáng hôm ấy, đúng câu cuối.",
+      "why": "Kết: cả tấm ảnh hai vợ chồng ngồi cạnh nhau sáng hôm ấy, lùi dần ra như khép lại câu chuyện.",
       "era": "大葬の朝",
       "quotes": [],
       "speaker": "",
