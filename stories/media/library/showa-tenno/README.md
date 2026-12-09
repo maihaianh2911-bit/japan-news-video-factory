@@ -19,3 +19,4 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `visiting-repatriates-ward.jpg` | Thiên hoàng Chiêu Hòa thăm người hồi hương nằm giường trong trại (Showakan) | 1488×1200 | search.showakan.go.jp | 2026-12-02-showa-insuji |
 | `junko-women-children.jpg` | Thiên hoàng Chiêu Hòa đứng trước hàng phụ nữ và trẻ em trước nhà gỗ (tuần du 1946) | 798×573 | mainichi.jp | 2026-12-02-showa-insuji |
 | `1930s-uniform-portrait-close.jpg` | Chân dung Thiên hoàng Chiêu Hòa trẻ, quân phục, mặt to rõ (ảnh hook video 宮城事件) | 1280×853 | jp.wsj.com | 2026-12-02-kyujo-jiken |
+| `1906-princes-uniform.jpg` | Các hoàng tôn nhỏ (có Hirohito) trong đồng phục, khoảng 1906 | 843×1200 | sankei.com | 2026-12-09-nogi-meiji |

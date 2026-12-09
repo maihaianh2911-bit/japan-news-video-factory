@@ -145,7 +145,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [meiji-gun](meiji-gun/README.md) | 1 |
 | [meiji-kaireki](meiji-kaireki/README.md) | 3 |
 | [meiji-okane](meiji-okane/README.md) | 1 |
-| [meiji-tenno](meiji-tenno/README.md) | 2 |
+| [meiji-tenno](meiji-tenno/README.md) | 8 |
 | [meiji-tetsudo](meiji-tetsudo/README.md) | 2 |
 | [michiko](michiko/README.md) | 10 |
 | [michiko-sayako](michiko-sayako/README.md) | 5 |
@@ -169,6 +169,8 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [naruhito-masako](naruhito-masako/README.md) | 33 |
 | [natsu-tabemono](natsu-tabemono/README.md) | 3 |
 | [ni-ni-roku-1936](ni-ni-roku-1936/README.md) | 1 |
+| [nichiro-sensou](nichiro-sensou/README.md) | 2 |
+| [nogi-maresuke](nogi-maresuke/README.md) | 11 |
 | [nomura-sachiyo](nomura-sachiyo/README.md) | 11 |
 | [noto-2024](noto-2024/README.md) | 1 |
 | [oda-nobunaga](oda-nobunaga/README.md) | 18 |
@@ -213,7 +215,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [showa-kurashi](showa-kurashi/README.md) | 13 |
 | [showa-macarthur-1945](showa-macarthur-1945/README.md) | 3 |
 | [showa-okashi](showa-okashi/README.md) | 14 |
-| [showa-tenno](showa-tenno/README.md) | 13 |
+| [showa-tenno](showa-tenno/README.md) | 14 |
 | [showa-yoroin](showa-yoroin/README.md) | 2 |
 | [sogo-shinji](sogo-shinji/README.md) | 8 |
 | [sony](sony/README.md) | 9 |
