@@ -66,7 +66,7 @@ CHANNELS = {
     5: ("Review hoạt hình A", NEWS, "8b4513", "Review hoạt hình — cắt từ video chủ kênh gửi"),
     6: ("Thế chiến 2", NEWS, "c5a572", "Thế chiến 2: cảnh quay YouTube xen ảnh tư liệu — từ video chủ kênh gửi"),
     7: ("Truyện bảng tin", NEWS, "0e8a16", "Truyện bảng tin: từng bài viết hiện lần lượt — tự dựng, khung bbs"),
-    8: ("Tâm lý hoạt hình 2D", REMIX, "3a3a3a", "Tâm lý học, hoạt hình 2D — tự dựng bằng bộ vẽ doodle"),
+    8: ("Tâm lý hoạt hình 2D", REMIX, "3a3a3a", "Tâm lý học, bài học cuộc sống, tư duy tiền bạc (深い言葉; video mẫu: doodle/nguon/ của repo remix), hoạt hình 2D — tự dựng bằng bộ vẽ doodle"),
     9: ("Chuyện thật ít người biết 3選", NEWS, "fbca04", "Chuyện thật ít người biết ở Nhật …3選 — tự dựng, khung showa, ảnh thật"),
     10: ("Review hoạt hình B", NEWS, "0052cc", "Review hoạt hình (so với kênh 5) — cắt từ video chủ kênh gửi"),
     11: ("Review phim B", NEWS, "5319e7", "Review phim hình sự, chuyện thật — cắt từ video chủ kênh gửi"),

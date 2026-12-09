@@ -18,12 +18,17 @@ in the list of one account, so the numbers are sure.
 | --- | --- | --- | --- |
 | 4 | スターの心に残る瞬間 `@koshitsu_kioku` | DAIGO 382, 佐々木希 370, 安室奈美恵 276, 杉良太郎 175, 北斗晶 173 | Sao Nhật B: cuts of the owner's YouTube videos (`band` · `magazine`); box `nguon-kenh-04` |
 | 6 | あの日の昭和 `@anohi_showa12` | 江戸の男 779, 昭和の方が恵まれていた3選 556, Seria 475, 消えたチェーン店 396 | Thế chiến 2: cuts and archive photographs (`band` · `story`); box `nguon-kenh-06` |
-| 8 | `user5522168588157` | 厳島 362, 関ヶ原 269, 本能寺 260, 明智光秀 248, the three 「…てはいけない」3選 158–205 | Tâm lý hoạt hình 2D, drawn in `japan-remix-video-factory` |
+| 8 | `user5522168588157` | 厳島 362, 関ヶ原 269, 本能寺 260, 明智光秀 248, the three 「…てはいけない」3選 158–205 | Tâm lý hoạt hình 2D, drawn in `japan-remix-video-factory`; since 9/12/2026 also life lessons, 「深い言葉」 and money mindset (below the table) |
 | 12 | 家族の健康ノート `@kazoku_kenko_1` | キャサリン妃とメーガン妃 673, 地下鉄 602, 点字ブロック 508, Victoria, Margaret | Truyện 2ch gia đình A (`2ch`) |
 | 13 | (name hidden on the page) | 眞子さん・佳子さま 625, 秋篠宮プロポーズ 524, テニスコート 369, 医学部9浪 360 | Truyện 2ch gia đình B (`2ch`) |
 | 14 | 命を救った決断 `@inochi_no_ketsudan` | 第3子1000万円 260, 新幹線 168, 嘘6つの方法 144, 3つの錯覚 144 | Tình huống 60 giây (`countdown`) |
 
 - The pages still show the kinds of before 8/12/2026: none of the six has a video of its kind of today yet.
+- **Channel 8 also takes the content of three videos the owner sent the same day** ("chọn 1 trong 6 kênh đó làm nội
+  dung này"; Claude chose 8): 「日本一冷酷な金貸しが言った心に刺さる深い言葉」, 「人生どん底の時ほど実は上手くいってる深すぎる
+  理由」, 「スイス人が子供に教える…お金の3原則」 — deep words, life lessons, money mindset, all in drawn pictures. Their
+  words (from the captions on the pictures), how they are made and what the script side must mind: `doodle/nguon/` of
+  `japan-remix-video-factory`. The videos themselves are not in a repository.
 - `python tools/video_issue.py --list` marks the six with ★ (both repos).
 - **Claude's reading, not the owner's words**: an issue of one of the six is taken first. Channel 1 was not named; the
   owner called it the account to keep on 8/12/2026, so its issues are built as before. An issue of another channel that
@@ -81,7 +86,7 @@ in the list of one account, so the numbers are sure.
 | 5 | `[5. Review hoạt hình A]` anime reviews | news | `band`, `full` | cuts of the video the owner sends |
 | 6 | `[6. Thế chiến 2]` the Second World War | news | `band` · `story` | cuts of the video the owner sends, with real archive photographs between them (`wiki:`, `jps:`, `web:`) |
 | 7 | `[7. Truyện bảng tin]` a story told on a thread board | news | **`bbs`** (new) | nothing: the board is drawn by the machine |
-| 8 | `[8. Tâm lý hoạt hình 2D]` psychology, drawn in 2D | **remix** | the `doodle` kit (`doodle/stories/<name>/story.json`) | Claude draws it |
+| 8 | `[8. Tâm lý hoạt hình 2D]` psychology, drawn in 2D; since 9/12/2026 also life lessons, 「深い言葉」 and money mindset | **remix** | the `doodle` kit (`doodle/stories/<name>/story.json`) | Claude draws it |
 | 9 | `[9. Chuyện thật ít người biết 3選]` | news | `showa` (block 9) | real photographs Claude searches |
 | 10 | `[10. Review hoạt hình B]` to compare with 5 | news | as 5 | cuts of the video the owner sends |
 | 11 | `[11. Review phim B]` crime films, true stories | news | as 2 | cuts of the video the owner sends |

@@ -16,7 +16,7 @@ khoản theo các video trên trang (`python tools/video_issue.py --list` đánh
 | --- | --- | --- | --- |
 | 4 | スターの心に残る瞬間 `@koshitsu_kioku` | Sao Nhật B — cắt từ video YouTube chủ kênh gửi | chủ kênh thả video vào hộp `nguon-kenh-04` (đã có, đang trống) |
 | 6 | あの日の昭和 `@anohi_showa12` | Thế chiến 2 — đoạn cắt xen ảnh tư liệu | chủ kênh thả video vào hộp `nguon-kenh-06` (đã có, đang trống) |
-| 8 | `user5522168588157` | Tâm lý hoạt hình 2D — repo `japan-remix-video-factory` (mục 3.6) | không cần gì: có kịch bản là dựng |
+| 8 | `user5522168588157` | Tâm lý hoạt hình 2D, và từ 9/12/2026 cả bài học cuộc sống, 「深い言葉」, tư duy tiền bạc — repo `japan-remix-video-factory` (mục 3.6) | không cần gì: có kịch bản là dựng |
 | 12 | 家族の健康ノート `@kazoku_kenko_1` | Truyện 2ch gia đình A — khung `2ch` (mục 3.2) | không cần gì |
 | 13 | (tên bị che trên ảnh) | Truyện 2ch gia đình B — khung `2ch` (mục 3.2) | không cần gì |
 | 14 | 命を救った決断 `@inochi_no_ketsudan` | Tình huống 60 giây — khung `countdown` (mục 3.3) | tốt nhất 16–20 tranh vẽ riêng cho bài; không có thì Claude tìm ảnh |
@@ -220,6 +220,11 @@ Kênh 1 (giữ nguyên như trước): file như phần chung, mỗi cảnh có 
 (`motion`, `depth`, `text`, `face`, `enhance`).
 
 ### 3.6 Kênh 8 — repo `japan-remix-video-factory` (tâm lý, vẽ 2D)
+
+**Từ 9/12/2026 kênh 8 làm cả nội dung của 3 video mẫu chủ kênh gửi**: lời sâu sắc (「深い言葉」), bài học cuộc sống,
+tư duy tiền bạc (chủ kênh: *"chọn 1 trong 6 kênh đó làm nội dung này"*; Claude chọn kênh 8). Lời của 3 video, cách
+chúng được làm và các điều cần lưu ý nằm ở `doodle/nguon/` của repo remix (`README.md` và 3 file lời). Kể lại bằng
+lời của mình, không chép câu; vẫn 63–64 giây; hình là tranh 2D Claude vẽ, không phải tranh AI như video mẫu.
 
 File: `doodle/stories/<tên>/story.json` và `doodle/stories/<tên>/caption.txt`. Mở phiếu **ở repo remix**:
 `python tools/video_issue.py 8 "<tên tiếng Nhật>" "<ý chính tiếng Việt>"`.
