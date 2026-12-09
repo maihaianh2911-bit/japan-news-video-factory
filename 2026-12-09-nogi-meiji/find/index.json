@@ -6530,5 +6530,73 @@
   "ranked": true,
   "candidates": 25,
   "left_out": 10
+ },
+ {
+  "k": 41,
+  "query": "file:stories/media/2026-12-09-nogi-meiji/1912-praying-crowd.jpg",
+  "results": [
+   {
+    "title": "1912-praying-crowd.jpg",
+    "page": "",
+    "width": 917,
+    "height": 545,
+    "license": "",
+    "license_url": "",
+    "artist": "museumcollection.tokyo",
+    "description": "composed from other pictures: stories/media/2026-12-09-nogi-meiji/1912-praying-crowd.jpg",
+    "file": "41-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 42,
+  "query": "file:stories/media/2026-12-09-nogi-meiji/1912-night-nijubashi.jpg",
+  "results": [
+   {
+    "title": "1912-night-nijubashi.jpg",
+    "page": "",
+    "width": 940,
+    "height": 548,
+    "license": "",
+    "license_url": "",
+    "artist": "edohakuarchives.jp",
+    "description": "composed from other pictures: stories/media/2026-12-09-nogi-meiji/1912-night-nijubashi.jpg",
+    "file": "42-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 43,
+  "query": "file:stories/media/2026-12-09-nogi-meiji/nogi-shrine-old.jpg",
+  "results": [
+   {
+    "title": "nogi-shrine-old.jpg",
+    "page": "",
+    "width": 826,
+    "height": 503,
+    "license": "",
+    "license_url": "",
+    "artist": "Wikimedia Commons / Public domain",
+    "description": "composed from other pictures: stories/media/2026-12-09-nogi-meiji/nogi-shrine-old.jpg",
+    "file": "43-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 44,
+  "query": "file:stories/media/2026-12-09-nogi-meiji/jisei-poem.jpg",
+  "results": [
+   {
+    "title": "jisei-poem.jpg",
+    "page": "",
+    "width": 880,
+    "height": 910,
+    "license": "",
+    "license_url": "",
+    "artist": "minne.com（現代の書家による作品）",
+    "description": "composed from other pictures: stories/media/2026-12-09-nogi-meiji/jisei-poem.jpg",
+    "file": "44-1.jpg"
+   }
+  ]
  }
 ]
