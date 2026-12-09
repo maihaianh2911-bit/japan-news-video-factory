@@ -55,7 +55,7 @@ Mọi video đọc bằng một giọng nam 青山龍星; các nhân vật đư�
 | 1 | Hoàng gia Nhật trước Reiwa | news | `story` / `album` / `magazine` / `band` + con dấu `kicker` | ảnh thật Claude tìm |
 | 2 | Review phim A | news | `band` (video nguồn dọc: `full`) | đoạn cắt từ video chủ kênh gửi |
 | 3 | Sao Nhật A | news | `band` hoặc `magazine` (nguồn dọc: `full`) | đoạn cắt từ video chủ kênh gửi |
-| 4 | Sao Nhật B (tên tài khoản; từ 9/12/2026 làm khoa học vũ trụ) | news | `uchu` (mục 3.8) | ảnh NASA/ESA, ảnh thật Claude tìm; ảnh so sánh Claude ghép |
+| 4 | Sao Nhật B (tên tài khoản; từ 9/12/2026 làm khoa học vũ trụ) | news | `uchu` (mục 3.8, chốt 9/12/2026) | ảnh NASA/ESA, ảnh thật Claude tìm; ảnh so sánh và hoạt hình Claude làm bằng code |
 | 5 | Review hoạt hình A | news | `band` (nguồn dọc: `full`) | đoạn cắt từ video chủ kênh gửi |
 | 6 | Thế chiến 2 (tên tài khoản; từ 9/12/2026 làm tài liệu lịch sử) | news | `kiroku` (mục 3.7) | ảnh tư liệu thật Claude tìm |
 | 7 | Truyện bảng tin | news | `bbs` | máy tự vẽ bảng tin |
@@ -260,7 +260,7 @@ giây** đo bằng máy ở tốc độ 1.25 (máy chặn trên 102 giây). Vide
   trận được nhắc tới; khoảng 20 ảnh cho 93 giây, không ảnh nào dùng hai lần), tên
   ảnh in nhỏ ở góc trái (`"note"`, ví dụ `熊本城（1874年）`) và nhạc piano nhẹ.
 
-### 3.8 Kênh 4 — `uchu` (khoa học vũ trụ, từ 9/12/2026)
+### 3.8 Kênh 4 — `uchu` (khoa học vũ trụ, chốt ngày 9/12/2026)
 
 Chủ kênh gửi 2 video mẫu 「ピンク色の惑星わたあめ惑星」 và 「地球の台風と木星の嵐」 (nền sao đen, hành tinh nằm giữa màn
 hình, đặt cạnh Trái Đất hay sao Mộc để so, chữ trắng lớn ở trên, phụ đề chữ mincho trắng) cùng kịch bản HD 189733b và
@@ -268,6 +268,10 @@ hỏi: *"dạng này dựng đc ko, nếu đc thì làm cho kênh 4"*. Kênh 4 b
 hành tinh / mặt trăng / cơn bão, kể bằng con số, **mỗi con số đặt cạnh một thứ người xem biết** (Trái Đất, sao Mộc,
 cơn bão mạnh nhất Nhật Bản, tốc độ âm thanh), một cú lật (thật ra nó là gì), và cuối là điều khoa học còn chưa biết.
 Luật chung vẫn giữ: **61–65 giây**, đo bằng `python tools/readings.py` ở tốc độ 1.25, nhắm **63–64 giây**.
+
+**Khung đã chốt ngày 9/12/2026** trên bản thử 10 giây `stories/2026-12-09-thu-uchu-hd189733b.json` (tranh hành tinh
+của ESA, ảnh thật biển Trái Đất, đoạn hoạt hình quỹ đạo Claude vẽ bằng code; chủ kênh: *"Đc, quá ổn, chốt kênh trc,
+đẩy luật mới lên cho kênh này đi"*). Luật đầy đủ bằng tiếng Anh: khối "`uchu` — channel 4" trong `CLAUDE.md`.
 
 **Đừng ước độ dài bằng số chữ.** Kịch bản HD 189733b ước "~65 giây (~348 chữ)" nhưng đo ra **46 giây** (428 mora) ở
 giọng của mình; chính video mẫu 1 cũng chỉ 50 giây nếu đọc bằng giọng mình. Một video 63–64 giây cần khoảng
@@ -289,6 +293,8 @@ giọng của mình; chính video mẫu 1 cũng chỉ 50 giây nếu đọc bằ
 - `kicker`: nhãn tím nhỏ ở góc trên trái, suốt video (tối đa khoảng 8 chữ; video mẫu ghi 「1本目」).
 - **Câu đầu là hook** `{"text": "…", "quote": true}` (tối đa 56 chữ): in to giữa màn hình, từ nào có trong `keywords`
   thì tô đỏ.
+- `keywords` (tô đỏ): các con số và từ mạnh. **Đừng ghi tên hành tinh vào đó**: tên có trong `keywords` thì cả dòng
+  chữ lớn ở trên (tên hành tinh) đỏ hết.
 - **`value` của cảnh = chữ trắng lớn ở trên màn hình** suốt cảnh đó: tên hành tinh, khoảng cách, con số
   (`HD 189733b`, `約64光年`, `約1000℃`); tối đa 2 dòng, khoảng 12 chữ một dòng. Không cần cảnh nào cũng có. Cảnh có hai
   con số nối nhau (「約1000度」 rồi 「秒速2000m」) thì Claude tách thành tên trên từng ảnh, lấy đúng chữ trong câu.
@@ -297,8 +303,10 @@ giọng của mình; chính video mẫu 1 cũng chỉ 50 giây nếu đọc bằ
   「ジューハチマンキューセン…」; đọc đúng: `エイチディー・イチハチキューナナサンサン・ビー`.
 - Claude thêm phần còn lại: ảnh (ảnh vẽ và ảnh chụp của NASA, ESA, JAXA trước: hành tinh của ngôi sao khác chưa có ảnh
   chụp, chỉ có ảnh vẽ của các cơ quan đó; ảnh thật cho những thứ trên Trái Đất đem ra so; ảnh so sánh hai hành tinh
-  Claude tự ghép; ảnh AI chỉ khi không có gì khác, và caption ghi ※), mỗi ảnh **tối đa 5 giây**, không ảnh nào dùng
-  hai lần, nhạc piano nhẹ.
+  Claude tự ghép; **3–4 đoạn hoạt hình Claude vẽ bằng code** ở chỗ kể một chuyển động hay một con số: quỹ đạo, so
+  kích thước, con số chạy lên, gió hay mưa quét ngang; ảnh AI chỉ khi không có gì khác, và caption ghi ※), chữ lớn
+  trên từng ảnh (tên, con số lấy đúng chữ trong câu), mỗi ảnh **tối đa 5 giây**, không ảnh nào dùng hai lần, nhạc
+  piano nhẹ. Bên kịch bản không cần gửi ảnh, không cần ghi chỗ nào có hoạt hình.
 - Caption: như mục 4; điều khoa học chưa chắc (ví dụ "mưa thủy tinh" là suy ra từ quan sát, chưa ai thấy tận mắt)
   ghi trong dòng ※.
 
