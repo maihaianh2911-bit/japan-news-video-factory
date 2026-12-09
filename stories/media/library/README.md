@@ -6,7 +6,10 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 
 | Chủ đề | Số ảnh |
 |---|---|
-| [aiko](aiko/README.md) | 13 |
+| [2026-12-05-chizu-kieta-3sen](2026-12-05-chizu-kieta-3sen/README.md) | 15 |
+| [2026-12-05-ohtani-booing](2026-12-05-ohtani-booing/README.md) | 12 |
+| [2026-12-05-sayako-2004-kaiken](2026-12-05-sayako-2004-kaiken/README.md) | 3 |
+| [aiko](aiko/README.md) | 15 |
 | [ainu](ainu/README.md) | 8 |
 | [akechi-mitsuhide](akechi-mitsuhide/README.md) | 14 |
 | [akihabara-2008](akihabara-2008/README.md) | 14 |
@@ -26,6 +29,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [bangkok](bangkok/README.md) | 3 |
 | [bhumibol](bhumibol/README.md) | 1 |
 | [boj](boj/README.md) | 2 |
+| [british-royals](british-royals/README.md) | 2 |
 | [bubble](bubble/README.md) | 10 |
 | [buddhist](buddhist/README.md) | 2 |
 | [butsudan](butsudan/README.md) | 1 |
@@ -51,6 +55,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [edo-onna](edo-onna/README.md) | 5 |
 | [edo-tabemono](edo-tabemono/README.md) | 24 |
 | [edo-zeni](edo-zeni/README.md) | 3 |
+| [elizabeth-ii](elizabeth-ii/README.md) | 3 |
 | [energy](energy/README.md) | 3 |
 | [enthronement-parade-2019](enthronement-parade-2019/README.md) | 2 |
 | [eto-jun](eto-jun/README.md) | 1 |
@@ -69,7 +74,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [hikiage](hikiage/README.md) | 4 |
 | [hiraga-gennai](hiraga-gennai/README.md) | 1 |
 | [hirata-atsutane](hirata-atsutane/README.md) | 2 |
-| [hisahito](hisahito/README.md) | 8 |
+| [hisahito](hisahito/README.md) | 9 |
 | [hisai-omimai](hisai-omimai/README.md) | 18 |
 | [hojo-ujiyasu](hojo-ujiyasu/README.md) | 1 |
 | [hokuto-kensuke](hokuto-kensuke/README.md) | 10 |
@@ -91,6 +96,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [izumo-taisha](izumo-taisha/README.md) | 5 |
 | [jal123-1985](jal123-1985/README.md) | 2 |
 | [jizo](jizo/README.md) | 2 |
+| [josei-tenno](josei-tenno/README.md) | 1 |
 | [kaidan](kaidan/README.md) | 6 |
 | [kako](kako/README.md) | 2 |
 | [kako-mako](kako-mako/README.md) | 4 |
@@ -115,8 +121,8 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [kiyohara-shogo](kiyohara-shogo/README.md) | 3 |
 | [kobayakawa-hideaki](kobayakawa-hideaki/README.md) | 3 |
 | [kobayashi-mao](kobayashi-mao/README.md) | 3 |
-| [kokkai](kokkai/README.md) | 3 |
-| [kokyo](kokyo/README.md) | 2 |
+| [kokkai](kokkai/README.md) | 4 |
+| [kokyo](kokyo/README.md) | 3 |
 | [korea-history](korea-history/README.md) | 5 |
 | [kudaka](kudaka/README.md) | 7 |
 | [kudo-shizuka](kudo-shizuka/README.md) | 2 |
@@ -129,7 +135,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [manyoshu](manyoshu/README.md) | 1 |
 | [masakadozuka](masakadozuka/README.md) | 5 |
 | [masako](masako/README.md) | 26 |
-| [masako-aiko](masako-aiko/README.md) | 14 |
+| [masako-aiko](masako-aiko/README.md) | 15 |
 | [matsuda-seiko](matsuda-seiko/README.md) | 7 |
 | [matsudaira-nobuyasu](matsudaira-nobuyasu/README.md) | 1 |
 | [matsumoto-ameichi](matsumoto-ameichi/README.md) | 3 |
@@ -139,7 +145,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [meiji-gun](meiji-gun/README.md) | 1 |
 | [meiji-kaireki](meiji-kaireki/README.md) | 3 |
 | [meiji-okane](meiji-okane/README.md) | 1 |
-| [meiji-tenno](meiji-tenno/README.md) | 1 |
+| [meiji-tenno](meiji-tenno/README.md) | 2 |
 | [meiji-tetsudo](meiji-tetsudo/README.md) | 2 |
 | [michiko](michiko/README.md) | 10 |
 | [michiko-sayako](michiko-sayako/README.md) | 5 |
@@ -158,7 +164,8 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [nakayama-miho](nakayama-miho/README.md) | 6 |
 | [nakayama-shinobu](nakayama-shinobu/README.md) | 3 |
 | [nakayama-sisters](nakayama-sisters/README.md) | 3 |
-| [naruhito](naruhito/README.md) | 22 |
+| [naruhito](naruhito/README.md) | 24 |
+| [naruhito-aiko](naruhito-aiko/README.md) | 1 |
 | [naruhito-masako](naruhito-masako/README.md) | 33 |
 | [natsu-tabemono](natsu-tabemono/README.md) | 3 |
 | [ni-ni-roku-1936](ni-ni-roku-1936/README.md) | 1 |

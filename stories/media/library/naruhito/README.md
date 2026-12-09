@@ -28,3 +28,5 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `1980s-oxford-pub-beer.jpg` | Naruhito nâng cốc bia ở quán rượu Oxford (dùng contain) | 799×616 | mainichi.jp | 2026-11-24-naruhito-oyamoto |
 | `1984-oxford-library-smile.jpg` | Naruhito cười trong thư viện Oxford, áo len xanh (ảnh nhỏ) | 640×422 | asahi.com | 2026-11-26-oxford-futari |
 | `2023-book-thames-tomoni-cover.jpg` | Bìa sách テムズとともに tái bản 4/2023 (ảnh phẳng: depth false, contain) | 684×1000 | amazon.co.jp | 2026-11-26-oxford-futari |
+| `2024-uk-carriage-king-charles.jpg` | Thiên hoàng ngồi xe ngựa trò chuyện với Vua Charles, thăm Anh 6/2024 | 2204×1822 | ellegirl.jp | 2026-12-09-aiko-koi-keisho |
+| `young-with-queen-elizabeth-philip.jpg` | Thiên hoàng thời trẻ bên Nữ hoàng Elizabeth và Hoàng thân Philip, cùng xem hiện vật | 1000×779 | yomiuri.co.jp | 2026-12-09-aiko-koi-keisho |

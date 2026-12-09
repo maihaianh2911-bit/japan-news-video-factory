@@ -14,3 +14,4 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `garden-photographing-insects.jpg` | Hisahito bò sát mặt đất chụp ảnh côn trùng trong vườn | 1024×683 | jisin.jp | 2026-11-27-hisahito-tombo |
 | `garden-stream-looking-down.jpg` | Hisahito đứng bên mương nước nhìn xuống, khổ dọc | 533×800 | mainichi.jp | 2026-11-27-hisahito-tombo |
 | `toddler-wooden-blocks-vertical.jpg` | Hisahito hồi nhỏ chơi khối gỗ, khổ dọc lớn | 1280×1980 | news.line.me | 2026-11-27-hisahito-tombo |
+| `2025-kakan-no-gi.jpg` | Hisahito được đội mũ trong lễ 加冠の儀, 9/2025 | 1200×800 | sankei.com | 2026-12-09-aiko-koi-keisho |

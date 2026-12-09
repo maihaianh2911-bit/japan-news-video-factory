@@ -20,3 +20,4 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `2002-holding-baby-vertical.jpg` | Bà Masako cười bế bé Aiko, khổ dọc | 500×817 | huffingtonpost.jp | 2026-11-24-arigatou |
 | `child-aiko-laughing-mother.jpg` | Bà Masako cười, Aiko khoảng 4 tuổi áo xanh (dùng contain) | 1200×727 | dot.asahi.com | 2026-11-24-arigatou |
 | `child-aiko-pink-coat-garden.jpg` | Hai mẹ con ngồi trong vườn, Aiko nhỏ áo hồng (dùng contain) | 630×478 | 25ans.jp | 2026-11-24-arigatou |
+| `garden-side-by-side-smiling.jpg` | Masako và Aiko đứng cạnh nhau cười, nền cây xanh | 1200×800 | jisin.jp | 2026-12-09-aiko-koi-keisho |
