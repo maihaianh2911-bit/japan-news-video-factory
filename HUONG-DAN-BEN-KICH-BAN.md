@@ -16,7 +16,7 @@ khoản theo các video trên trang (`python tools/video_issue.py --list` đánh
 | --- | --- | --- | --- |
 | 4 | スターの心に残る瞬間 `@koshitsu_kioku` | Sao Nhật B — cắt từ video YouTube chủ kênh gửi | chủ kênh thả video vào hộp `nguon-kenh-04` (đã có, đang trống) |
 | 6 | あの日の昭和 `@anohi_showa12` | Thế chiến 2 — đoạn cắt xen ảnh tư liệu | chủ kênh thả video vào hộp `nguon-kenh-06` (đã có, đang trống) |
-| 8 | `user5522168588157` | Tâm lý hoạt hình 2D, và từ 9/12/2026 cả bài học cuộc sống, 「深い言葉」, tư duy tiền bạc — repo `japan-remix-video-factory` (mục 3.6) | không cần gì: có kịch bản là dựng |
+| 8 | `user5522168588157` | Từ 9/12/2026: một nghề ở Nhật, người làm nghề tự kể (xưng 私) — lời sâu sắc, bài học, tiền bạc; ảnh tìm được — repo `japan-remix-video-factory` (mục 3.6) | không cần gì: có kịch bản là dựng (video mẫu #58) |
 | 12 | 家族の健康ノート `@kazoku_kenko_1` | Truyện 2ch gia đình A — khung `2ch` (mục 3.2) | không cần gì |
 | 13 | (tên bị che trên ảnh) | Truyện 2ch gia đình B — khung `2ch` (mục 3.2) | không cần gì |
 | 14 | 命を救った決断 `@inochi_no_ketsudan` | Tình huống 60 giây — khung `countdown` (mục 3.3) | tốt nhất 16–20 tranh vẽ riêng cho bài; không có thì Claude tìm ảnh |
@@ -58,7 +58,7 @@ Mọi video đọc bằng một giọng nam 青山龍星; các nhân vật đư�
 | 5 | Review hoạt hình A | news | `band` (nguồn dọc: `full`) | đoạn cắt từ video chủ kênh gửi |
 | 6 | Thế chiến 2 | news | `band` hoặc `story` | đoạn cắt + ảnh tư liệu thật Claude tìm |
 | 7 | Truyện bảng tin | news | `bbs` | máy tự vẽ bảng tin |
-| 8 | Tâm lý hoạt hình 2D | **remix** | (file riêng, mục 3.6) | Claude vẽ 2D |
+| 8 | Tâm lý hoạt hình 2D (tên tài khoản; từ 9/12/2026 làm "một nghề ở Nhật") | **remix** | (file riêng, mục 3.6) | ảnh Claude tìm |
 | 9 | Chuyện thật ít người biết 3選 | news | `showa` | ảnh thật Claude tìm |
 | 10 | Review hoạt hình B | news | như kênh 5 | như kênh 5 |
 | 11 | Review phim B | news | như kênh 2 | như kênh 2 |
@@ -219,30 +219,56 @@ Kênh 1 (giữ nguyên như trước): file như phần chung, mỗi cảnh có 
 `"kicker": "皇室の物語"` hoặc `"皇室の話題"` hoặc `"皇室秘話"`, và `fx` đủ 5 mục
 (`motion`, `depth`, `text`, `face`, `enhance`).
 
-### 3.6 Kênh 8 — repo `japan-remix-video-factory` (tâm lý, vẽ 2D)
+### 3.6 Kênh 8 — repo `japan-remix-video-factory` (một nghề ở Nhật, người làm nghề tự kể)
 
-**Từ 9/12/2026 kênh 8 làm cả nội dung của 3 video mẫu chủ kênh gửi**: lời sâu sắc (「深い言葉」), bài học cuộc sống,
-tư duy tiền bạc (chủ kênh: *"chọn 1 trong 6 kênh đó làm nội dung này"*; Claude chọn kênh 8). Lời của 3 video, cách
-chúng được làm và các điều cần lưu ý nằm ở `doodle/nguon/` của repo remix (`README.md` và 3 file lời). Kể lại bằng
-lời của mình, không chép câu; vẫn 63–64 giây; hình là tranh 2D Claude vẽ, không phải tranh AI như video mẫu.
+**Từ 9/12/2026 kênh 8 làm dạng này** (chủ kênh: *"Làm về chủ đề công việc ở nhật đi, ví dụ cho vay nặng lãi, làm gái,
+dọn xác v...vv, những công việc mà dễ viết thành kịch bản ấy"*, rồi *"viết luật cho kênh m chọn đi, kênh đó sẽ làm dạng
+này"*): một người làm một nghề ở Nhật tự kể, xưng 私, nghề đó cho họ thấy gì về con người, tiền bạc, cuộc đời — tức là
+"lời sâu sắc", bài học cuộc sống, tư duy tiền bạc của 3 video mẫu (`doodle/nguon/` của repo remix), nhưng kể từ bên
+trong một nghề. Hình là **ảnh tìm được** phủ kín màn hình, chữ to ở giữa; không vẽ nữa. Tên phiếu vẫn là
+`[8. Tâm lý hoạt hình 2D]` (đó là nhãn của tài khoản). **Video mẫu: `doodle/stories/kodokushi-genba`** (phiếu #58,
+người dọn phòng người chết cô độc, 64,3 giây giọng đọc). Luật bằng tiếng Anh cho Claude: mục đầu `CLAUDE.md` của repo
+remix.
+
+**Kịch bản** (rút từ lời chủ kênh trên 3 kịch bản đầu):
+1. **Một nghề, một người kể, một video.** Nghề ở Nhật người xem từng nghe mà chưa thấy từ bên trong, dễ thành chuyện
+   (ví dụ của chủ kênh: cho vay nặng lãi, nghề đêm, dọn xác; 3 bài đầu: 特殊清掃, quán đêm Kabukichō, thám tử ngoại tình).
+2. **Xưng 私, nói です/ます, lời chau chuốt** (chủ kênh: *"dùng từ tôi thôi thôi, kiểu: tôi làm nghề …"*, *"chau chuốt
+   lại từ ngữ"*). Không giọng thô, không kể lại lời người khác (「…が言った深い言葉」).
+3. **Không đọc tên video làm câu mở** (chủ kênh, về câu 「孤独死の部屋を片付けてきた特殊清掃員が言った、「心に刺さる」深い言
+   葉。」: *"bỏ cái hook vớ vẩn đấy đi, m thử tự đọc xm có chấp nhận đc k"*). Câu 1: tôi là ai — nghề, có số thì thêm
+   số (「私は、孤独死の現場を片付ける仕事をしています。」, 「私は探偵として、3000件の浮気調査を手がけてきました。」). Câu 2:
+   điều đắt nhất nghề cho thấy — một câu nghe đi nghe lại, hoặc một sự trái ngược (「ご遺族から一番多く聞く言葉は、「関わりた
+   くない」です。」).
+4. **Rồi theo thứ tự**: 3–4 thứ cụ thể người kể thấy, nghe, chạm (mùi qua tường, thư chưa bóc, lịch dừng ở tháng mất,
+   tiền mặt trong tủ) → cú xoay (「けれど、亡くなった人が、冷たい人間だったわけではありません。」) → 1–2 bài học ngắn, lời
+   thường, hay theo kiểu 「AではなくBです」 → một lời với người xem (「今日、電話してください。」) → câu cuối quay về nghề, có
+   điều mới (「「明日でいい」と思っていた人の部屋を、私は何度も片付けてきました。」).
+5. **Người kể là nhân vật dựng** (gộp từ lời người làm nghề đó trên báo, sách): kể điều nghề đó thật sự cho thấy; không
+   bịa sự việc hay lời nói của một người thật có tên. Caption có dòng ※ nói rõ (「語り手の「私」は、…の仕事をもとにした人
+   物で、実在の特定の人ではありません。」); con số trong kịch bản phải đúng, nguồn ghi trong cùng dòng ※.
+6. **63–64 giây, đo bằng máy**, 14–17 câu; đọc lại như người xem lướt qua trước khi gửi.
 
 File: `doodle/stories/<tên>/story.json` và `doodle/stories/<tên>/caption.txt`. Mở phiếu **ở repo remix**:
 `python tools/video_issue.py 8 "<tên tiếng Nhật>" "<ý chính tiếng Việt>"`.
 
 ```json
-{"title": "人の目が気になる人に起きている3つの錯覚", "issue": 61,
+{"title": "孤独死の現場を片付ける私が、遺族から一番多く聞く言葉", "issue": 58,
  "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15},
  "lines": [
-   {"text": "会議で、一言だけ、言葉に詰まった。"},
-   {"text": "その夜、布団に入っても、そのときの沈黙が、頭の中で何度もよみがえる。", "end": true},
-   {"text": "1つ目は、スポットライト効果です。", "say": "ひとつめは、スポットライトこうかです。"}]}
+   {"text": "私は、孤独死の現場を片付ける仕事をしています。"},
+   {"text": "ご遺族から一番多く聞く言葉は、「関わりたくない」です。", "end": true},
+   {"text": "この国では毎年2万人以上が、…", "say": "このくにではまいねん…"}]}
 ```
 
-- Mỗi dòng là `{"text": …}`, thêm `"say"` khi cần, `"end": true` ở câu cuối của một phần (máy nghỉ một nhịp).
+- Mỗi dòng là `{"text": …}`, thêm `"say"` khi cần, `"end": true` ở câu cuối của một phần (máy nghỉ một nhịp). Không cần
+  ghi ảnh, nhạc: Claude tìm ảnh (chủ kênh duyệt bảng ảnh trước khi dựng) và thêm nhạc.
 - Đo: `python tools/readings.py doodle/stories/<tên>` — nhắm **63–64 giây** như mọi kênh (máy từ chối video dưới
   61 giây).
-- Caption theo mẫu `doodle/stories/tenji-block/caption.txt`; dòng cuối:
-  `声：VOICEVOX:青山龍星　絵：すべて描きおろしのイラスト（写真は使っていません）`.
+- Caption theo mẫu `doodle/stories/kodokushi-genba/caption.txt`: dòng tiêu đề, 2–4 câu, các dòng ※ (người kể là nhân
+  vật dựng, nguồn con số), dòng hashtag có `#shorts`, dòng cuối:
+  `声：VOICEVOX:青山龍星　画像：ウェブ上の写真（出典は credits.txt）`. Dòng 「※一部の画像はAIで生成したイメージです。」
+  do Claude thêm sau khi chọn ảnh (bên kịch bản chưa biết ảnh).
 
 ## 4. Caption (repo news): `captions/<tên>.txt`
 

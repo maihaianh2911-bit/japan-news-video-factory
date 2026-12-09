@@ -18,7 +18,7 @@ in the list of one account, so the numbers are sure.
 | --- | --- | --- | --- |
 | 4 | スターの心に残る瞬間 `@koshitsu_kioku` | DAIGO 382, 佐々木希 370, 安室奈美恵 276, 杉良太郎 175, 北斗晶 173 | Sao Nhật B: cuts of the owner's YouTube videos (`band` · `magazine`); box `nguon-kenh-04` |
 | 6 | あの日の昭和 `@anohi_showa12` | 江戸の男 779, 昭和の方が恵まれていた3選 556, Seria 475, 消えたチェーン店 396 | Thế chiến 2: cuts and archive photographs (`band` · `story`); box `nguon-kenh-06` |
-| 8 | `user5522168588157` | 厳島 362, 関ヶ原 269, 本能寺 260, 明智光秀 248, the three 「…てはいけない」3選 158–205 | Tâm lý hoạt hình 2D, drawn in `japan-remix-video-factory`; since 9/12/2026 also life lessons, 「深い言葉」 and money mindset (below the table) |
+| 8 | `user5522168588157` | 厳島 362, 関ヶ原 269, 本能寺 260, 明智光秀 248, the three 「…てはいけない」3選 158–205 | since 9/12/2026: a job in Japan told by the one who does it (私), over searched photographs, made in `japan-remix-video-factory` (below the table) |
 | 12 | 家族の健康ノート `@kazoku_kenko_1` | キャサリン妃とメーガン妃 673, 地下鉄 602, 点字ブロック 508, Victoria, Margaret | Truyện 2ch gia đình A (`2ch`) |
 | 13 | (name hidden on the page) | 眞子さん・佳子さま 625, 秋篠宮プロポーズ 524, テニスコート 369, 医学部9浪 360 | Truyện 2ch gia đình B (`2ch`) |
 | 14 | 命を救った決断 `@inochi_no_ketsudan` | 第3子1000万円 260, 新幹線 168, 嘘6つの方法 144, 3つの錯覚 144 | Tình huống 60 giây (`countdown`) |
@@ -29,12 +29,19 @@ in the list of one account, so the numbers are sure.
   理由」, 「スイス人が子供に教える…お金の3原則」 — deep words, life lessons, money mindset, all in drawn pictures. Their
   words (from the captions on the pictures), how they are made and what the script side must mind: `doodle/nguon/` of
   `japan-remix-video-factory`. The videos themselves are not in a repository.
+- **Later the same day the owner gave channel 8 its form: a job in Japan, told by the one who does it** ("Làm về chủ đề
+  công việc ở nhật đi, ví dụ cho vay nặng lãi, làm gái, dọn xác v...vv", then "viết luật cho kênh m chọn đi, kênh đó sẽ
+  làm dạng này"): a narrator who says 私 tells what the job has shown about people, money and life, over searched
+  photographs that fill the screen, the words in the middle; no drawing. The first video is
+  `doodle/stories/kodokushi-genba` (#58 of the remix repo, the cleaner of lonely deaths' rooms); the rules of the
+  script, the pictures and the build are the first section of `CLAUDE.md` of `japan-remix-video-factory`, in Vietnamese
+  in §3.6 of `HUONG-DAN-BEN-KICH-BAN.md`. The issue title stays `[8. Tâm lý hoạt hình 2D]` (the account's label).
 - `python tools/video_issue.py --list` marks the six with ★ (both repos).
 - **Claude's reading, not the owner's words**: an issue of one of the six is taken first. Channel 1 was not named; the
   owner called it the account to keep on 8/12/2026, so its issues are built as before. An issue of another channel that
   the script side opens is still built (coordination rule 1), after those of the six.
 - **What each of the six needs before its first video** (9/12/2026): 4 and 6, a source video in their box (both boxes
-  stand as empty drafts); 8, nothing (the kit of `doodle/`); 12, 13 and 14, nothing in the machine — their frames work,
+  stand as empty drafts); 8, nothing (the photo frame of `doodle/`, first video #58 of the remix repo); 12, 13 and 14, nothing in the machine — their frames work,
   and their trials of 8/12/2026 still wait for the owner's word, so the first video is built as the trial looks; 14 is
   best with 16–20 pictures made for the story (`stories/media/<name>/01.jpg`…), else Claude searches.
 
@@ -86,7 +93,7 @@ in the list of one account, so the numbers are sure.
 | 5 | `[5. Review hoạt hình A]` anime reviews | news | `band`, `full` | cuts of the video the owner sends |
 | 6 | `[6. Thế chiến 2]` the Second World War | news | `band` · `story` | cuts of the video the owner sends, with real archive photographs between them (`wiki:`, `jps:`, `web:`) |
 | 7 | `[7. Truyện bảng tin]` a story told on a thread board | news | **`bbs`** (new) | nothing: the board is drawn by the machine |
-| 8 | `[8. Tâm lý hoạt hình 2D]` psychology, drawn in 2D; since 9/12/2026 also life lessons, 「深い言葉」 and money mindset | **remix** | the `doodle` kit (`doodle/stories/<name>/story.json`) | Claude draws it |
+| 8 | `[8. Tâm lý hoạt hình 2D]` since 9/12/2026: a job in Japan told by the one who does it (私) — deep words, life lessons, money | **remix** | the photo frame of the `doodle` kit (`doodle/stories/<name>/story.json`) | photographs Claude searches |
 | 9 | `[9. Chuyện thật ít người biết 3選]` | news | `showa` (block 9) | real photographs Claude searches |
 | 10 | `[10. Review hoạt hình B]` to compare with 5 | news | as 5 | cuts of the video the owner sends |
 | 11 | `[11. Review phim B]` crime films, true stories | news | as 2 | cuts of the video the owner sends |
@@ -239,7 +246,9 @@ The issue says which video of the box the story is cut from (the file's name).
 in `japan-remix-video-factory` (the first section of its `CLAUDE.md`): the script side pushes
 `doodle/stories/<name>/story.json` (`title`, `issue`, `pace`, `lines`: each `{"text": …}` with an optional `"say"` and
 `"end": true` on the last line of a part) and `doodle/stories/<name>/caption.txt` there, opens the issue in that repo
-with the same tool, and measures with `python tools/readings.py doodle/stories/<name>` (63–64 s, as everywhere).
+with the same tool, and measures with `python tools/readings.py doodle/stories/<name>` (63–64 s, as everywhere). What
+a channel-8 script must be since 9/12/2026 (one job, a narrator who says 私, no title read as the hook, the model
+`kodokushi-genba`): the section "The script of a channel-8 video" of that file.
 
 ### What Claude could not do on 8/12/2026
 - **The boxes of channels 1, 2, 4, 6, 10 and 11 do not exist yet, and the boxes of 3, 5 and 9 are published** (anyone
