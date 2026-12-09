@@ -22,6 +22,9 @@ DEMO_URL = "https://www.boj.or.jp/mopo/mpmdeci/state_2025/k250124a.htm"
 # A trial or sample video ("trial": true, or thu, mau, test or demo in the story's name) is the exception.
 MINIMUM = 61.0
 MAXIMUM = 67.0
+# "uchu" (channel 4's space explainer; owner, 9/12/2026: "Bỏ luật thời gian, chỉ cần tối thiểu 60s, còn lại cứ làm theo
+# kịch bản t đưa là đc"): at least 60 s and no ceiling: the video is as long as the owner's script.
+UCHU_MINIMUM = 60.0
 
 
 def refuse(why, message):
@@ -125,13 +128,17 @@ def main():
             duration = intervals[-1][1]
         if duration > 90 and not args.story:
             raise RuntimeError(f"Grounded narration exceeds the 90-second format: {duration:.1f}s")
-        if args.story and duration < MINIMUM and not getattr(release, "trial", False):
-            refuse(f"lời đọc chỉ dài {duration:.1f} giây, dưới 61 giây (luật chung số 2): cần viết kịch bản dài hơn "
-                   "rồi dựng lại", f"the narration is {duration:.1f} s, under {MINIMUM:.0f} s (common rule 2): write "
+        least = UCHU_MINIMUM if release.style == "uchu" else MINIMUM
+        if args.story and duration < least and not getattr(release, "trial", False):
+            refuse(f"lời đọc chỉ dài {duration:.1f} giây, dưới {least:.0f} giây (luật chung số 2): cần viết kịch bản dài "
+                   "hơn rồi dựng lại", f"the narration is {duration:.1f} s, under {least:.0f} s (common rule 2): write "
                    'the story longer (a trial or sample video carries "trial": true)')
-        # "kiroku" (channel 6's documentary, owner 9/12/2026: "bỏ luật dựng cũ") runs to about 100 s, 2 s of allowance
+        # "kiroku" (channel 6's documentary, owner 9/12/2026: "bỏ luật dựng cũ") runs to about 100 s, 2 s of allowance;
+        # "uchu" (channel 4) has no ceiling since 9/12/2026
         longest = KIROKU_LONGEST + 2.0 if release.style == "kiroku" else MAXIMUM
         ceiling = float((getattr(release, "extra", None) or {}).get("max_seconds") or longest)
+        if release.style == "uchu":
+            ceiling = float("inf")
         if args.story and duration > ceiling and not getattr(release, "trial", False):
             refuse(f"lời đọc dài {duration:.1f} giây, vượt trần {ceiling:.0f} giây (luật chung số 3; kênh 6 kiroku: 100 giây): "
                    "cần cắt gọn kịch bản rồi dựng lại", f"the narration is {duration:.1f} s, over {ceiling:.0f} s "

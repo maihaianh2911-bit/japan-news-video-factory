@@ -54,7 +54,8 @@ in the list of one account, so the numbers are sure.
   about HD 189733b: "dạng này dựng đc ko, nếu đc thì làm cho kênh 4, phần hình ảnh nên làm như nào nhỉ?"): one
   planet, moon or storm told with its figures, each figure set against something known (the Earth, Jupiter, the
   strongest typhoon, the speed of sound), a turn (what it really is), and what is still not known at the end; the
-  common rules hold (61–65 s at 1.25, measured). The frame `uchu` is the samples' look (what a story carries: "What
+  common rules hold, but **the length is at least 60 s with no ceiling** (owner, 9/12/2026: "Bỏ luật thời gian, chỉ
+  cần tối thiểu 60s, còn lại cứ làm theo kịch bản t đưa là đc"; first 61–65 s at 1.25, measured). The frame `uchu` is the samples' look (what a story carries: "What
   the script side pushes", below; in Vietnamese §3.8 of `HUONG-DAN-BEN-KICH-BAN.md`). **The pictures** (the owner's
   question, Claude's answer): the agencies' drawings and photographs, real photographs of the Earth, and comparisons
   and animations Claude makes in code (owner, the same day: "có thể kết hợp giữa tìm ảnh/video thật và vẽ code bằng
@@ -90,7 +91,7 @@ in the list of one account, so the numbers are sure.
   owner called it the account to keep on 8/12/2026, so its issues are built as before. An issue of another channel that
   the script side opens is still built (coordination rule 1), after those of the six.
 - **What each of the six needs before its first video** (9/12/2026): 4, nothing (NASA/ESA pictures Claude searches, the
-  `uchu` frame fixed on 9/12/2026; its first video, #199, waits for a script of 61–65 s);
+  `uchu` frame fixed on 9/12/2026; its first video, #199, built on the owner's own script of 9/12/2026, 82 s);
   6, nothing (archive pictures Claude searches, the `kiroku` frame); 8, nothing (the frame `PersonFrame.tsx` of the remix repo; the owner looks at the sheet of pictures before the render); 13, nothing (the `xpost` frame,
   fixed on 9/12/2026, illustrations Claude searches); 12, nothing in the machine — its frame works, and its trial
   of 8/12/2026 still waits for the owner's word, so the first video is built as the trial looks; 14, nothing in the
@@ -141,7 +142,7 @@ in the list of one account, so the numbers are sure.
 | 1 | `[1. Hoàng gia Nhật trước Reiwa]` | news | `story` · `album` · `magazine` · `band`; seal `皇室の物語`, `皇室の話題` or `皇室秘話` | real photographs Claude searches; a video the owner sends when there is one. **Unchanged.** |
 | 2 | `[2. Review phim A]` romance films, TV drama | news | `band` (a 16:9 source whole in the wide band), `full` for a vertical source | cuts of the video the owner sends |
 | 3 | `[3. Sao Nhật A]` Japanese stars, cut from YouTube videos (the account out of beta) | news | `band` · `magazine`, `full` for a vertical source | cuts of the video the owner sends |
-| 4 | `[4. Sao Nhật B]` (the account's label) since 9/12/2026: a space explainer, 61–65 s | news | **`uchu`** (fixed 9/12/2026) | NASA/ESA/JAXA drawings and photographs, real photographs Claude searches; comparisons and animations Claude makes in code (`tools/space_pair.py`, `tools/uchu_anim/`) |
+| 4 | `[4. Sao Nhật B]` (the account's label) since 9/12/2026: a space explainer, at least 60 s, no ceiling | news | **`uchu`** (fixed 9/12/2026) | NASA/ESA/JAXA drawings and photographs, real photographs Claude searches; comparisons and animations Claude makes in code (`tools/space_pair.py`, `tools/uchu_anim/`) |
 | 5 | `[5. Review hoạt hình A]` anime reviews | news | `band`, `full` | cuts of the video the owner sends |
 | 6 | `[6. Thế chiến 2]` (the account's label) since 9/12/2026: a calm documentary of history, 90–100 s | news | **`kiroku`** (9/12/2026) | real archive pictures Claude searches (`wiki:`, `jps:`, `web:`), each at most 5 s, fitting the words read |
 | 7 | `[7. Truyện bảng tin]` a story told on a thread board | news | **`bbs`** (new) | nothing: the board is drawn by the machine |
@@ -359,9 +360,15 @@ common rules hold beside them. What the script side pushes (no searches, picture
   star, a storm — told with its figures, **each figure set against something the viewer knows** (the Earth, Jupiter,
   the strongest typhoon of Japan, the speed of sound, a jet); a turn (what it really is, why it looks so); at the end
   what science still does not know. The hook names the striking thing (「地球そっくりの美しい青い惑星が見つかりました。」).
-- **The length**: 61–65 s at 1.25, measured at 63–64 s with `python tools/readings.py`, never guessed from the
-  characters: the script of #199 ("~65 s, ~348 characters") measured 46 s, and the first sample itself reads 50 s in
-  our voice. 63–64 s takes about 590–620 moras, 18–20 short sentences.
+- **The length: at least 60 s, no ceiling** (owner, 9/12/2026, of the script of #199: "Bỏ luật thời gian, chỉ cần
+  tối thiểu 60s, còn lại cứ làm theo kịch bản t đưa là đc"; until then 61–65 s, common rule 3). `python -m news`
+  refuses an `uchu` voice under 60 s and has no ceiling for it; `python tools/readings.py` warns only under 60 s.
+  Measured with the tool, never guessed from the characters: the first script of #199 ("~65 s, ~348 characters")
+  measured 46 s, and the first sample itself reads 50 s in our voice; 60 s takes about 560 moras.
+- **The owner's own script is built as given** (the same words: "cứ làm theo kịch bản t đưa"): a script the owner
+  pastes in Vietnamese is put into Japanese faithfully (common rule 1), every sentence and idea kept, nothing cut or
+  added; a sentence may become two lines of the story, and a scene may be cut where its pictures need it. #199 is the
+  first: the owner's script, 19 sentences, measured at 82.5 s.
 - **The words on screen** (the script's): `kicker` (「宇宙の不思議」, the purple tag all through); `keywords` in red, the
   figures and the strong words, **not the planet's name** (a name in it turns its whole label red); the hook
   `"quote": true`, 56 characters at most; a scene's `value` (its one figure, 2 rows of about 12 characters) stands at
@@ -401,7 +408,7 @@ common rules hold beside them. What the script side pushes (no searches, picture
 - **The caption** (the script side's): as every channel's; what science infers and nobody has seen (the glass rain) in
   a ※ line.
 - **The model**: the trial `stories/2026-12-09-thu-uchu-hd189733b.json` (the look and the pictures); the first video
-  is issue #199 (`stories/2026-12-09-hd189733b.json`), waiting for a script of 61–65 s.
+  is issue #199 (`stories/2026-12-09-hd189733b.json`), the owner's script of 9/12/2026 (82.5 s).
 
 **`xpost` — channel 13 (fixed on 9/12/2026).** A white page: the title of the post big and black on top, there from
 the first frame; under it the story as a long post, its words flowing in as the voice reads them; under the post the
@@ -522,7 +529,8 @@ it stands in that channel's own section.
    unless `"trial": true` or a trial name. **A video the owner allows to run longer** carries `"max_seconds": <n>`
    (67 < n ≤ 90): the ceiling of that one video becomes n (owner, 9/12/2026, of the Nogi script of issue #197 measured
    at 72.6 s: "Cho dài 72 giây lần này"; `2026-12-09-nogi-meiji` carries 75). Only on the owner's word, for one video.
-   **Channel 6's `kiroku` documentary is 90–100 s** (owner, 9/12/2026: "bỏ luật dựng cũ"; first section): `python -m
+   **Channel 4's `uchu` videos are at least 60 s with no ceiling** (owner, 9/12/2026: "Bỏ luật thời gian, chỉ cần
+   tối thiểu 60s"; the block of `uchu`). **Channel 6's `kiroku` documentary is 90–100 s** (owner, 9/12/2026: "bỏ luật dựng cũ"; first section): `python -m
    news` refuses a `kiroku` voice over 102 s, and `tools/readings.py` warns over 98 s for it.
 4. **A channel's own rules are for that channel only** (owner, 26/11/2026: "Đừng dùng luật của kênh phim vào
    đây"). A new channel that has no rules of its own yet follows these common rules and nothing else; ask the

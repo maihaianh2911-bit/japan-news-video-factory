@@ -161,24 +161,28 @@ def main(path):
     kiroku = story.get("style") == "kiroku"
     top, near = (100.0, 98.0) if kiroku else (MAXIMUM, OVER)
     rule = "; the kiroku frame of channel 6: up to 100 s" if kiroku else ""
+    # "uchu" (channel 4; owner, 9/12/2026: "Bỏ luật thời gian, chỉ cần tối thiểu 60s"): at least 60 s, no ceiling
+    least = 60.0 if story.get("style") == "uchu" else MINIMUM
+    if story.get("style") == "uchu":
+        top = near = float("inf")
     if speaker is not None:   # measured: the length is known to a few tenths of a second
-        if seconds < MINIMUM + 0.5:
-            print(f"warning: under {MINIMUM:g} s, or too near it: the machine refuses a voice under {MINIMUM:g} s "
+        if seconds < least + 0.5:
+            print(f"warning: under {least:g} s, or too near it: the machine refuses a voice under {least:g} s "
                   f"(common rule 2): add true details of the same story before the render (a trial or sample video "
                   f"is the exception)")
         elif seconds > top:
-            print(f"warning: over {top:g} s: every video is {MINIMUM:g}–{top:g} s (common rule 3{rule}): cut it to "
+            print(f"warning: over {top:g} s: every video is {least:g}–{top:g} s (common rule 3{rule}): cut it to "
                   f"the main thread before the render (only the film channel, 2–3 minutes, is longer)")
-    elif seconds < MINIMUM + MARGIN:
-        print(f"warning: under {MINIMUM + MARGIN:g} s: the video must pass {MINIMUM:g} s (common rule 2) with a "
+    elif seconds < least + MARGIN:
+        print(f"warning: under {least + MARGIN:g} s: the video must pass {least:g} s (common rule 2) with a "
               f"margin of {MARGIN:g} s (common rule 23): add true details of the same story before the render "
               f"(a trial or sample video is the exception)")
     elif seconds > top:
-        print(f"warning: over {top:g} s: every video is {MINIMUM:g}–{top:g} s (common rule 3{rule}): cut it to the main "
+        print(f"warning: over {top:g} s: every video is {least:g}–{top:g} s (common rule 3{rule}): cut it to the main "
               f"thread before the render (only the film channel, 2–3 minutes, is longer)")
     elif seconds > near:
         print(f"warning: over {near:g} s: the real voice can come out a second longer than this estimate, and the "
-              f"video must stay under {top:g} s (common rule 3{rule}): aim at {MINIMUM + MARGIN:g}–{near:g} s, cut a "
+              f"video must stay under {top:g} s (common rule 3{rule}): aim at {least + MARGIN:g}–{near:g} s, cut a "
               f"few words before the render")
     if float(story.get("voice", 1.0)) < LOUD:
         print(f'warning: the sound is at {float(story.get("voice", 1.0)):g}: every new story carries "voice": {LOUD:g} '

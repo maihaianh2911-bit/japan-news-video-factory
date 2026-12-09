@@ -15,7 +15,7 @@ khoản theo các video trên trang (`python tools/video_issue.py --list` đánh
 
 | Kênh | Tài khoản TikTok | Làm gì (từ 8/12/2026) | Cần gì trước video đầu |
 | --- | --- | --- | --- |
-| 4 | スターの心に残る瞬間 `@koshitsu_kioku` | Từ 9/12/2026: khoa học vũ trụ (hành tinh, bão, con số so với Trái Đất), 61–65 giây — khung `uchu` (mục 3.8) | không cần gì: ảnh NASA/ESA Claude tìm (video mẫu #199, HD 189733b) |
+| 4 | スターの心に残る瞬間 `@koshitsu_kioku` | Từ 9/12/2026: khoa học vũ trụ (hành tinh, bão, con số so với Trái Đất), tối thiểu 60 giây, không giới hạn trên — khung `uchu` (mục 3.8) | không cần gì: ảnh NASA/ESA Claude tìm (video mẫu #199, HD 189733b) |
 | 6 | あの日の昭和 `@anohi_showa12` | Từ 9/12/2026: tài liệu lịch sử trầm tĩnh, nhiều số liệu, có cú chốt ngược, **90–100 giây** — khung `kiroku` (mục 3.7) | không cần gì: ảnh tư liệu Claude tìm (video mẫu #198, chiến tranh Tây Nam) |
 | 8 | `user5522168588157` | Từ 9/12/2026: **Chuyện người nổi tiếng thế giới** — chuyện thật của một người nổi tiếng thế giới, kể ở ngôi thứ ba, trên ảnh thật của người đó — repo `japan-remix-video-factory` (mục 3.6) | không cần gì: có kịch bản là dựng (khung `PersonFrame`) |
 | 12 | 家族の健康ノート `@kazoku_kenko_1` | Truyện 2ch gia đình A — khung `2ch` (mục 3.2) | không cần gì |
@@ -282,15 +282,20 @@ hình, đặt cạnh Trái Đất hay sao Mộc để so, chữ trắng lớn �
 hỏi: *"dạng này dựng đc ko, nếu đc thì làm cho kênh 4"*. Kênh 4 bỏ dạng cũ (cắt video sao Nhật). Mỗi video: **một**
 hành tinh / mặt trăng / cơn bão, kể bằng con số, **mỗi con số đặt cạnh một thứ người xem biết** (Trái Đất, sao Mộc,
 cơn bão mạnh nhất Nhật Bản, tốc độ âm thanh), một cú lật (thật ra nó là gì), và cuối là điều khoa học còn chưa biết.
-Luật chung vẫn giữ: **61–65 giây**, đo bằng `python tools/readings.py` ở tốc độ 1.25, nhắm **63–64 giây**.
+Luật chung về độ dài không áp cho kênh này: **tối thiểu 60 giây, không giới hạn trên** (xem đoạn dưới), đo bằng `python tools/readings.py` ở tốc độ 1.25.
 
 **Khung đã chốt ngày 9/12/2026** trên bản thử 10 giây `stories/2026-12-09-thu-uchu-hd189733b.json` (tranh hành tinh
 của ESA, ảnh thật biển Trái Đất, đoạn hoạt hình quỹ đạo Claude vẽ bằng code; chủ kênh: *"Đc, quá ổn, chốt kênh trc,
 đẩy luật mới lên cho kênh này đi"*). Luật đầy đủ bằng tiếng Anh: khối "`uchu` — channel 4" trong `CLAUDE.md`.
 
-**Đừng ước độ dài bằng số chữ.** Kịch bản HD 189733b ước "~65 giây (~348 chữ)" nhưng đo ra **46 giây** (428 mora) ở
-giọng của mình; chính video mẫu 1 cũng chỉ 50 giây nếu đọc bằng giọng mình. Một video 63–64 giây cần khoảng
-**590–620 mora**, tức **khoảng 18–20 câu ngắn** như trong kịch bản đó.
+**Độ dài: tối thiểu 60 giây, không giới hạn trên** (chủ kênh, 9/12/2026: *"Bỏ luật thời gian, chỉ cần tối thiểu 60s,
+còn lại cứ làm theo kịch bản t đưa là đc"*; trước đó là 61–65 giây). Máy từ chối video kênh 4 dưới 60 giây, không chặn
+video dài. Kịch bản chủ kênh tự đưa thì Claude dịch sang tiếng Nhật đúng từng câu, từng ý, không cắt, không thêm
+(#199: 19 câu, đo ra 82,5 giây).
+
+**Đừng ước độ dài bằng số chữ.** Kịch bản HD 189733b đầu tiên ước "~65 giây (~348 chữ)" nhưng đo ra **46 giây** (428
+mora) ở giọng của mình; chính video mẫu 1 cũng chỉ 50 giây nếu đọc bằng giọng mình. 60 giây cần khoảng **560 mora**.
+Đo bằng `python tools/readings.py stories/<tên>.json`.
 
 ```json
 {"title": "…", "date": "2026-12-10", "stage": "script", "issue": 206, "style": "uchu",
