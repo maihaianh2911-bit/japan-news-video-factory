@@ -61,6 +61,7 @@ def main():
         # the frames made for one kind
         (tool.FRAMES == {"showa": {9}, "bbs": {7}, "2ch": {12, 13}, "countdown": {14}, "kiroku": {6}, "uchu": {4}},
          "six frames belong to a kind"),
+        (not stops(story("x", style="kiroku"), 6) and stops(story("x", style="kiroku"), 9), "kiroku is channel 6's"),
         (not stops(showa, 9) and stops(showa, 6) and stops(showa, 14), "showa is channel 9's"),
         (not stops(board, 7) and stops(board, 12), "bbs is channel 7's"),
         (not stops(family, 12) and not stops(family, 13) and stops(family, 7), "2ch is channels 12 and 13's"),
