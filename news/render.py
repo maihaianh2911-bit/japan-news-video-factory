@@ -55,7 +55,8 @@ class Style:
     dagashi: bool = False          # "dagashi": warm 1970s Showa anime illustration frame (yellow/white hook + ordinal highlights)
     omotenashi: bool = False       # "omotenashi": full-bleed Japan street-photo frame (red 「…」 quote hook + yellow-keyword captions)
     mochi: bool = False            # "mochi": pure white page, bold black masthead, 920x920 rounded 1:1 square & dark captions
-    talk: str = ""                 # "bbs" / "2ch": a board that fills post by post (news/talk.py)
+    talk: str = ""                 # "bbs" / "2ch": a board that fills post by post (news/talk.py); "xpost": a long
+    #                                post that fills sentence by sentence (news/xpost.py)
     countdown: bool = False        # "countdown": the "sengoku" frame with a clock counting down at the top
 
 
@@ -205,8 +206,22 @@ STYLES["2ch"] = Style(family="Sans", background="#0c1526", text="#ffffff", muted
 # big in the middle with red keywords, white gothic captions with yellow keywords, a chapter card for a scene with a
 # "value" such as 「ルール1」) under a clock that counts the story's "clock" seconds down to zero at the end.
 STYLES["countdown"] = replace(STYLES["sengoku"], countdown=True)
+# "xpost" (channel 13 since 9/12/2026, from the owner's sample 「亡くなった同級生を41人目の卒業生にした話」): a white page,
+# the title of the post big and black on top, the story under it sentence by sentence, the row of counts under the
+# post; a scene is one post of the thread (news/xpost.py).
+STYLES["xpost"] = Style(family="Sans", background="#ffffff", text="#0f1419", muted="#536471", accent="#d8262c",
+                        caption_box="", caption_text="#0f1419", layout="talk", talk="xpost", retro=True)
 style = STYLES["news"]
 KEYWORDS = ()   # "nazo": the words printed in colour in the captions and the hook (the story's "keywords")
+
+
+def board_frame():
+    """The module that draws the frames without pictures: news/xpost.py for "xpost", news/talk.py for the boards."""
+    if style.talk == "xpost":
+        from . import xpost
+        return xpost
+    from . import talk
+    return talk
 
 
 def use_keywords(words):
@@ -1986,8 +2001,7 @@ def layout(beat, release, has_photo, demo):
     if style.layout == "nazo":
         return nazo_layout(beat, release, has_photo, demo)
     if style.layout == "talk":
-        from . import talk
-        return talk.layout(beat, release, has_photo, demo)
+        return board_frame().layout(beat, release, has_photo, demo)
     return (*plain_layout(beat, release, has_photo, demo), [])
 
 
@@ -2214,15 +2228,14 @@ class Scene:
             else:
                 frame.paste(picture, (0, self.top))
                 if style.talk:
-                    from . import talk
-                    talk.keep_picture(picture)
+                    board_frame().keep_picture(picture)
             if style.layout in ("story", "ink"):   # "full": nothing dark over the picture (owner, 21/11/2026)
                 shade = ink_shade(self.height) if style.layout == "ink" else story_shade(self.height)
                 frame.paste(shade, (0, self.top), shade)
         if style.talk and not self.photos:   # "2ch": a scene without a picture keeps the last one in the window
-            from . import talk
-            if talk.last_picture() is not None:
-                frame.paste(talk.last_picture(), (0, self.top))
+            kept = board_frame().last_picture()
+            if kept is not None:
+                frame.paste(kept, (0, self.top))
         for kind, part, at, _ in self.parts:   # what never moves: the seal and the year of the "history" page
             if kind == "fixed":
                 frame.paste(part, at, part)
@@ -3316,7 +3329,8 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
     global QUOTE_ON
     board = None
     if style.talk:   # the board frames: where the board stands, before the scenes are laid out
-        from . import talk as board
+        photos = {} if style.talk == "xpost" else photos   # the post is the whole screen: no picture is drawn
+        board = board_frame()
         board.setup(release, photos)
     scenes = scenes_for(beats, release, photos, demo, intervals)
     grain = Grain() if style.grain else None
@@ -3410,7 +3424,8 @@ def stills(beats, release, photos, out):
     CLIP_WARN[0] = False   # a still's scene lasts a made-up 10 seconds: no warning about the length of a clip
     board, order = None, {}
     if style.talk:
-        from . import talk as board
+        photos = {} if style.talk == "xpost" else photos
+        board = board_frame()
         board.setup(release, photos)
         order = board.prepare_stills(beats, release)
     total = int((getattr(release, "extra", None) or {}).get("clock") or 60)

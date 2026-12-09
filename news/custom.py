@@ -24,11 +24,14 @@ STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "sce
               "max_seconds"}
 STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide", "album", "magazine", "jidai", "goods",
           "kami", "nazo", "jiken", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "bbs", "2ch",
-          "countdown")
+          "countdown", "xpost")
 # The frames of 8/12/2026. "bbs" (channel 7, a thread board) and "2ch" (channels 12 and 13, a family story told by its
 # speakers) put posts on a board: a line carries "who" (and "post", "reply", "tag", "strong"). "countdown" (channel
 # 14, a 60-second situation) is the full-screen frame with a clock: the story carries "clock".
 TALK_STYLES = ("bbs", "2ch")
+# "xpost" (channel 13 since 9/12/2026): a long post on a white page, no pictures and no speakers' names: every line is
+# a paragraph of the post, read by the one voice.
+TEXT_STYLES = TALK_STYLES + ("xpost",)   # the frames drawn by the machine: no headline needed, no quote over a picture
 # The stages of a story. "script" (8/12/2026): the script side pushed the story with its caption and its issue; the
 # machine only checks it. Claude then adds the searches (stage "find") and the picks (stage "render").
 STAGES = ("script", "find", "render")
@@ -235,6 +238,7 @@ def validate(data, name=None):
         if data.get("style") != "band":
             problems.append('"host" works with "style": "band" only')
     talk = data.get("style") in TALK_STYLES
+    drawn = data.get("style") in TEXT_STYLES
     cast = data.get("cast")
     if cast is not None:
         if not talk:
@@ -248,7 +252,7 @@ def validate(data, name=None):
             problems.append('"clock" (the seconds the clock counts down from) belongs to the "countdown" style')
         if not isinstance(clock, int) or isinstance(clock, bool) or not 10 <= clock <= 180:
             problems.append(f'"clock": the seconds the clock counts down from, a whole number from 10 to 180, got {clock!r}')
-    if data.get("style") in ("square", "mochi", "bbs", "2ch"):   # a real line of the story, up to 3 rows on top
+    if data.get("style") in ("square", "mochi", "bbs", "2ch", "xpost"):   # a real line of the story, up to 3 rows on top
         if isinstance(data.get("masthead"), str) and len(data["masthead"]) > 45:
             problems.append(f'"masthead": the title on top of the "{data.get("style")}" frame, 45 characters at most, got '
                             f'{len(data["masthead"])}')
@@ -327,7 +331,7 @@ def validate(data, name=None):
         if points is not None and (not isinstance(points, list) or not 1 <= len(points) <= 3 or not all(
                 isinstance(point, str) and 1 <= len(point) <= 16 for point in points)):
             problems.append(f'{where}: "points" is a list of 1 to 3 short texts (16 characters at most), got {points!r}')
-        problems += text_problem(scene.get("headline"), f'{where}: "headline"', required=not talk)
+        problems += text_problem(scene.get("headline"), f'{where}: "headline"', required=not drawn)
         for key in ("label", "value", "evidence", "era"):
             problems += text_problem(scene.get(key), f'{where}: "{key}"', required=False)
         lines = scene.get("lines")
@@ -354,7 +358,9 @@ def validate(data, name=None):
 
                 else:
                     problems += text_problem(line, at)
-        if "photo" in scene:
+        if "photo" in scene and data.get("style") == "xpost":
+            problems.append(f'{where}: the "xpost" frame shows no pictures (the post is the whole screen)')
+        elif "photo" in scene:
             problems += check_photos(scene["photo"], where, searches)
         if "product" in scene:
             if data.get("style") != "goods":
@@ -473,7 +479,7 @@ def hook_warnings(data):
     scenes = data.get("scenes")
     if not data.get("fx") or not isinstance(scenes, list) or not scenes or not isinstance(scenes[0], dict):
         return []
-    if data.get("style") in TALK_STYLES:   # the board frames print no quote over a picture
+    if data.get("style") in TEXT_STYLES:   # the board frames and the post print no quote over a picture
         return []
     warnings = []
     for number, scene in enumerate(scenes, 1):
@@ -557,8 +563,8 @@ def without_picture(data):
 
 def report_without_picture(data):
     missing = without_picture(data)
-    if data.get("style") in TALK_STYLES and len(missing) == len(data["scenes"]):
-        print("No pictures: the board of the frame is drawn by the machine.")
+    if data.get("style") in TEXT_STYLES and len(missing) == len(data["scenes"]):
+        print("No pictures: the board or the post of the frame is drawn by the machine.")
         return
     if not missing:
         print("Every scene has a picture.")

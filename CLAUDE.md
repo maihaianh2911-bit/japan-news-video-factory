@@ -20,7 +20,7 @@ in the list of one account, so the numbers are sure.
 | 6 | あの日の昭和 `@anohi_showa12` | 江戸の男 779, 昭和の方が恵まれていた3選 556, Seria 475, 消えたチェーン店 396 | Thế chiến 2: cuts and archive photographs (`band` · `story`); box `nguon-kenh-06` |
 | 8 | `user5522168588157` | 厳島 362, 関ヶ原 269, 本能寺 260, 明智光秀 248, the three 「…てはいけない」3選 158–205 | since 9/12/2026: a job in Japan told by the one who does it (私), over searched photographs, made in `japan-remix-video-factory` (below the table) |
 | 12 | 家族の健康ノート `@kazoku_kenko_1` | キャサリン妃とメーガン妃 673, 地下鉄 602, 点字ブロック 508, Victoria, Margaret | Truyện 2ch gia đình A (`2ch`) |
-| 13 | (name hidden on the page) | 眞子さん・佳子さま 625, 秋篠宮プロポーズ 524, テニスコート 369, 医学部9浪 360 | Truyện 2ch gia đình B (`2ch`) |
+| 13 | (name hidden on the page) | 眞子さん・佳子さま 625, 秋篠宮プロポーズ 524, テニスコート 369, 医学部9浪 360 | since 9/12/2026: a story told in the first person as a long post (`xpost`, below the table) |
 | 14 | 命を救った決断 `@inochi_no_ketsudan` | 第3子1000万円 260, 新幹線 168, 嘘6つの方法 144, 3つの錯覚 144 | Tình huống 60 giây (`countdown`) |
 
 - The pages still show the kinds of before 8/12/2026: none of the six has a video of its kind of today yet.
@@ -36,13 +36,22 @@ in the list of one account, so the numbers are sure.
   `doodle/stories/kodokushi-genba` (#58 of the remix repo, the cleaner of lonely deaths' rooms); the rules of the
   script, the pictures and the build are the first section of `CLAUDE.md` of `japan-remix-video-factory`, in Vietnamese
   in §3.6 of `HUONG-DAN-BEN-KICH-BAN.md`. The issue title stays `[8. Tâm lý hoạt hình 2D]` (the account's label).
+- **Channel 13 takes the form of a sample the owner sent the same day** (「亡くなった同級生を41人目の卒業生にした話」, 197 s:
+  black words on a white page like a long post on X, a bold title on top, the row of counts under each post of the
+  thread, piano and no voice; "dạng này dựng đc ko. chọn 1 trong 2 kênh 4 và 13", then "làm cho kênh 4 hay kênh 13";
+  Claude chose 13: 4 is the account of cuts of the stars' YouTube videos, 13 had no video of its `2ch` kind yet, and 12
+  keeps `2ch`). The new frame is `xpost` (`news/xpost.py`; its story file below, "`xpost` — channel 13"); the voice
+  reads it as every video (common rule 21). The kind is the sample's: a story of ordinary people told in the first
+  person (私) as a post; the owner said nothing more of the content. The issue title stays `[13. Truyện 2ch gia đình
+  B]` (the account's label). The trial `2026-12-09-thu-xpost-41nin` (36.7 s, the first three pages of the sample's own
+  words, only to show the frame) waits for the owner's word.
 - `python tools/video_issue.py --list` marks the six with ★ (both repos).
 - **Claude's reading, not the owner's words**: an issue of one of the six is taken first. Channel 1 was not named; the
   owner called it the account to keep on 8/12/2026, so its issues are built as before. An issue of another channel that
   the script side opens is still built (coordination rule 1), after those of the six.
 - **What each of the six needs before its first video** (9/12/2026): 4 and 6, a source video in their box (both boxes
   stand as empty drafts); 8, nothing (the photo frame of `doodle/`, first video #58 of the remix repo); 12, 13 and 14, nothing in the machine — their frames work,
-  and their trials of 8/12/2026 still wait for the owner's word, so the first video is built as the trial looks; 14 is
+  and their trials (8/12/2026; 13's of 9/12/2026) still wait for the owner's word, so the first video is built as the trial looks; 14 is
   best with 16–20 pictures made for the story (`stories/media/<name>/01.jpg`…), else Claude searches.
 
 ### Who does what
@@ -98,17 +107,18 @@ in the list of one account, so the numbers are sure.
 | 10 | `[10. Review hoạt hình B]` to compare with 5 | news | as 5 | cuts of the video the owner sends |
 | 11 | `[11. Review phim B]` crime films, true stories | news | as 2 | cuts of the video the owner sends |
 | 12 | `[12. Truyện 2ch gia đình A]` (the account stays in beta) | news | **`2ch`** (new) | the board is drawn; illustrations when someone supplies them |
-| 13 | `[13. Truyện 2ch gia đình B]` to compare with 12 | news | **`2ch`** | as 12 |
+| 13 | `[13. Truyện 2ch gia đình B]` since 9/12/2026: a story told in the first person as a long post | news | **`xpost`** (9/12/2026) | nothing: the post is drawn by the machine |
 | 14 | `[14. Tình huống 60 giây]` a situation in 60 seconds | news | **`countdown`** (new) | pictures that fill the screen: supplied, or searched |
 
 - **The three new frames were shown to the owner as trials on 8/12/2026** (`2026-12-08-thu-bbs-3man`,
   `2026-12-08-thu-2ch-gibo`, `2026-12-08-thu-countdown-shuden`, made from the script side's own sample scripts) and wait
   for the owner's word ("dựng bản thử ngắn cho tao duyệt khung trước"). What the owner changes on them is written here.
+  The `xpost` frame of channel 13 was shown the same way on 9/12/2026 (`2026-12-09-thu-xpost-41nin`).
 - **The channel check** (`tools/video_issue.py`): the issue's title gives the channel. The seals, frames and first-line
   words that told the kinds of 4–5/12/2026 apart were taken out on 8/12/2026 (the owner: "khi bên kịch bản mở phiếu mới
   không bị máy chặn lỗi WRONG CHANNEL"). What is still held: channel 1 carries one of its three seals; `bbs` is 7's,
-  `2ch` 12's and 13's, `countdown` 14's, `showa` 9's; a story of channel 8 is a `doodle` story of the remix repo; a
-  story stands in the table of its own channel in `DA-LAM.md`. The pairs (3 and 4, 5 and 10, 2 and 11, 12 and 13) make
+  `2ch` 12's (12's and 13's until 9/12/2026), `xpost` 13's, `countdown` 14's, `showa` 9's; a story of channel 8 is a `doodle` story of the remix repo; a
+  story stands in the table of its own channel in `DA-LAM.md`. The pairs (3 and 4, 5 and 10, 2 and 11) make
   the same kind and are not told apart by the machine: the number in the issue's title is the account. An issue opened
   under an older name of its channel (`[7. Hậu trường Hoàng gia Nhật]`) is of the old kind: only its table is compared.
   `--confirm` and the label `Chủ kênh đã xác nhận kênh` went with the first-line check.
@@ -161,7 +171,7 @@ is seen, not heard.
 - The board holds about four posts at a time: it moves up for the newest one, and the older ones fade out at its top
   edge (`EDGE` in `news/talk.py`), so that a row of text is never cut in half there.
 
-**`2ch` — channels 12 and 13.** A navy page: a red tag and the title, a cream board on which each speaker's words come
+**`2ch` — channel 12 (and 13 until 9/12/2026).** A navy page: a red tag and the title, a cream board on which each speaker's words come
 as a card with a round mark and a name plate in the speaker's colour.
 ```json
 {"title": "…", "date": "2026-12-09", "stage": "script", "issue": 202, "style": "2ch",
@@ -221,6 +231,38 @@ the hook big in the middle (keywords red); white captions with yellow keywords.
   0.18 of the height), the hook stands at 0.37–0.57 and the captions at 0.62–0.71. A face is kept between about 0.19
   and 0.61 of the height, on the first picture between 0.19 and 0.36 (over the hook); a supplied picture is drawn or
   taken with the face at a fifth to three fifths of its height.
+
+**`xpost` — channel 13 (since 9/12/2026).** A white page: the title of the post big and black on top, there from the
+first frame; under it the story as a long post, sentence by sentence as the voice reaches each one; under the post the
+row of counts (replies, reposts, likes, bookmarks). Made after the owner's sample (the first section, 9/12/2026).
+```json
+{"title": "…", "date": "2026-12-10", "stage": "script", "issue": 205, "style": "xpost",
+ "masthead": "亡くなった同級生を41人目の卒業生にした話",
+ "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}, "voice": 2.4,
+ "fx": {"motion": true, "text": true, "enhance": true},
+ "scenes": [
+  {"lines": [
+    "修学旅行の帰りのバスで、先生が突然こう言った。",
+    "「この中に卒業できない人がいます」",
+    "高3の10月。沖縄への修学旅行、その最終日だった。空港へ向かう高速道路の上。"]},
+  {"lines": ["バスが静まり返った。全員の眠気が一瞬で消えた。", "「え、誰？」", "「俺か？」"]}]}
+```
+- `masthead`: the title of the post, 45 characters at most (the sample's 「…した話」), at 84 px on two rows (about 11
+  characters a row), smaller on three when longer. **It is not read**: the voice starts at the first line, which is
+  still the hook (common rule 12).
+- **Every line is a paragraph** (a blank between two lines); **every sentence of a line** (cut after 。！？ and what
+  closes on them, never inside 「」) stands on a row of its own and comes in (a quick fade and rise) when the voice
+  reaches it; a sentence wider than a row (900 px, about 19 characters at 46 px) is cut after a 、 where that takes no
+  more rows, else between BudouX phrases. So sentences that belong together share a line, a spoken 「…」 has a line of
+  its own, as in the sample.
+- **A scene is one post of the thread**: a new scene clears the page and brings new counts. A page holds about 10
+  rows; a scene that does not fit goes on to a new page by itself, at a line. The counts are drawn for the look of the
+  frame (seeded by the story's title: the same story always gets the same numbers), as the sample has them; no name,
+  no handle, no logo of a network.
+- No pictures (`python -m news.custom` refuses a `photo`; the engine draws none), no `who`, no `kicker`, `headline`,
+  `label`. `keywords` optional, in red (the sample has none). Gentle piano, as the sample.
+- The layout, measured on the trial: the title from y 300; the post from 64 px under it to y 1406, left 84, 900 wide
+  (the app's buttons stand on the right); the counts at y 1462; under 1500 the page stays empty for the app's own text.
 
 **The video channels — 2, 3, 4, 5, 6, 10, 11.** The usual story file with `"style": "band"` (`"full"` when the source
 video is vertical), the five effects (`"fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance":
@@ -595,7 +637,7 @@ deleted (common rule 18).
 | --- | --- | --- | --- | --- |
 | 1 (blocks 1 and 7H) | `[1. Hoàng gia Nhật trước Reiwa]` | `皇室の物語`, `皇室の話題`, `皇室秘話` (one of them, held by the machine) | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
 | 9 (block 9) | `[9. Chuyện thật ít người biết 3選]` | none on screen (`showa`) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
-| 7 (`bbs`), 12 and 13 (`2ch`) | `[7. Truyện bảng tin]`, `[12. Truyện 2ch gia đình A]`, `[13. Truyện 2ch gia đình B]` | the board's name or tag, the script's | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 7 (`bbs`), 12 (`2ch`), 13 (`xpost`) | `[7. Truyện bảng tin]`, `[12. Truyện 2ch gia đình A]`, `[13. Truyện 2ch gia đình B]` | the board's name or tag, the script's (none in `xpost`) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 14 (`countdown`) | `[14. Tình huống 60 giây]` | not shown | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 2, 3, 4, 5, 6, 10, 11 (the video channels) | `[2. Review phim A]` … `[11. Review phim B]` | free, the script's | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 
@@ -1046,7 +1088,8 @@ videos by their frame and by the name in the seal:
   carries): the two board frames are drawn by `news/talk.py` (the page, the posts as cards, the board moving up for the
   newest post, the narrator's rows under it; `news/render.py` calls it where it draws the captions of the other frames),
   and `countdown` is the `sengoku` frame with a clock (`draw_clock`, `clock_plan` in `news/render.py`).
-  `tools/encode_test.py` encodes all three.
+  `tools/encode_test.py` encodes all three. `"style": "xpost"` (9/12/2026, channel 13) is drawn by `news/xpost.py`,
+  which answers the same calls as `news/talk.py` (`board_frame()` in `news/render.py` picks the module); encoded too.
 - `"style": "jidai"` — **the frame of every history video since 30/11/2026** (block 3, "Must — the frame and the
   pictures"; trial `2026-11-30-thu-jidai-takamatsu`, issue #112, owner: "ổn"): the title bar, the picture across the
   whole width, the headline and the hook on its darkened foot, big captions on the black under it. `tools/encode_test.py`
