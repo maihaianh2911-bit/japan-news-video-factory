@@ -64,7 +64,8 @@
   "web:憲法発布式 錦絵 明治22年 => a Meiji-era colour print of the constitution promulgation ceremony of 1889 with the Emperor and officials",
   "web:伊藤博文 肖像 写真 明治 => portrait photograph of Ito Hirobumi",
   "web:推古天皇 肖像 絵 女性天皇 => portrait painting of Empress Suiko",
-  "music:file:stories/media/music/owner-flute-1-long.mp3"
+  "music:file:stories/media/music/owner-flute-1-long.mp3",
+  "file:stories/media/2026-12-09-aiko-koi-keisho/hook-aiko-tiara.jpg"
  ],
  "scenes": [
   {
@@ -76,6 +77,28 @@
      "text": "天皇陛下の直系の長子でありながら、明治以来の決まりによって、愛子さまには皇位を継ぐ資格すら認められていません。",
      "quote": true
     }
+   ],
+   "why": "Mở bằng gương mặt Aiko đội vương miện, rồi sang ảnh Thiên hoàng đứng cạnh con gái.",
+   "photo": [
+    {
+     "pick": "47-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.33
+     ],
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "25-6",
+     "move": "pull-back",
+     "focus": [
+      0.55,
+      0.2
+     ],
+     "fit": "contain"
+    }
    ]
   },
   {
@@ -84,6 +107,37 @@
    "headline": "約9割が\n女性天皇に賛成",
    "lines": [
     "公務での気品あふれるお姿や雅子さま譲りの語学力に国民の信頼が集まり、近年の世論調査では約9割が女性天皇に賛成しています。"
+   ],
+   "why": "Aiko phát biểu khi làm việc công, hai mẹ con Masako và Aiko, rồi biển người vẫy cờ.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "2-1",
+     "move": "push-in",
+     "focus": [
+      0.48,
+      0.45
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "27-1",
+     "move": "pull-back",
+     "focus": [
+      0.45,
+      0.25
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "29-7",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "fit": "contain"
+    }
    ]
   },
   {
@@ -92,6 +146,37 @@
    "headline": "過去に8人の女性天皇\n明治が閉ざした道",
    "lines": [
     "日本の歴史には過去に8人の女性天皇が存在しましたが、明治時代につくられた皇室典範が継承を男系男子だけに限定し、130年以上も女性の道を閉ざしてきたのです。"
+   ],
+   "why": "Nữ thiên hoàng Suiko, rồi Thiên hoàng Minh Trị và cuộc họp soạn luật thời Minh Trị.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "16-12",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.22
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "13-1",
+     "move": "push-in",
+     "focus": [
+      0.52,
+      0.18
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "19-17",
+     "move": "pull-back",
+     "focus": [
+      0.62,
+      0.45
+     ],
+     "fit": "contain"
+    }
    ]
   },
   {
@@ -100,6 +185,28 @@
    "headline": "イギリス王室の\nまったく異なる決断",
    "lines": [
     "一方で、日本の皇室とも深い親交を持つイギリス王室は、時代に合わせてまったく異なる決断を下してきました。"
+   ],
+   "why": "Thiên hoàng ngồi xe ngựa với Vua Charles, rồi thời trẻ bên Nữ hoàng Elizabeth.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "30-14",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "31-14",
+     "move": "pull-back",
+     "focus": [
+      0.45,
+      0.35
+     ],
+     "fit": "contain"
+    }
    ]
   },
   {
@@ -108,6 +215,37 @@
    "headline": "25歳で即位\n70年の象徴",
    "lines": [
     "男子のいなかった国王の長女として25歳で即位したエリザベス女王は、70年にわたって国民を一つに結びつける象徴となりました。"
+   ],
+   "why": "Vua George VI với con gái cả, lễ đăng quang, rồi Nữ hoàng năm thứ 70 trị vì.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "32-5",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.22
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "23-2",
+     "move": "pull-back",
+     "focus": [
+      0.6,
+      0.43
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "34-3",
+     "move": "push-in",
+     "focus": [
+      0.52,
+      0.28
+     ],
+     "fit": "contain"
+    }
    ]
   },
   {
@@ -116,6 +254,28 @@
    "headline": "男子優先のルールを\n完全に廃止",
    "lines": [
     "さらにイギリスは2013年に法律を改正して男子優先のルールを完全に廃止し、長女も弟より先に王位を継げる仕組みへと踏み切ったのです。"
+   ],
+   "why": "Năm 2013 William và Kate bế con đầu lòng, rồi Charlotte đứng cạnh em trai Louis.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "36-3",
+     "move": "pull-back",
+     "focus": [
+      0.45,
+      0.17
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "35-14",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.48
+     ],
+     "fit": "contain"
+    }
    ]
   },
   {
@@ -124,6 +284,28 @@
    "headline": "ご結婚と同時に\n皇室を離れる決まり",
    "lines": [
     "対照的に日本では国会の議論が今も平行線をたどり、現行のままでは愛子さまはご結婚と同時に皇室を離れなければなりません。"
+   ],
+   "why": "Các nghị sĩ bàn chuyện kế vị, rồi Aiko vẫy tay từ trong xe.",
+   "cut": "fade",
+   "photo": [
+    {
+     "pick": "38-16",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "28-6",
+     "move": "push-in",
+     "focus": [
+      0.47,
+      0.5
+     ],
+     "fit": "contain"
+    }
    ]
   },
   {
@@ -135,7 +317,42 @@
      "text": "次世代の男性皇族が悠仁さまお一人となる中、明治からの前例を守るのか、それとも両陛下の背中を見て育った愛子さまに未来を託すのか、日本は歴史的な岐路に立っています。",
      "say": "次世代の男性皇族がヒサヒトさまお一人となる中、明治からの前例を守るのか、それとも両陛下の背中を見て育った愛子さまに未来を託すのか、日本は歴史的な岐路に立っています。"
     }
+   ],
+   "why": "Hisahito trong lễ thành niên, cả nhà Thiên hoàng bước đi, khép lại bằng nụ cười của Aiko.",
+   "cut": "dip",
+   "photo": [
+    {
+     "pick": "40-7",
+     "move": "pull-back",
+     "focus": [
+      0.55,
+      0.5
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "9-1",
+     "move": "push-in",
+     "focus": [
+      0.52,
+      0.42
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "1-1",
+     "move": "pull-back",
+     "focus": [
+      0.42,
+      0.35
+     ],
+     "fit": "contain"
+    }
    ]
   }
- ]
+ ],
+ "music": {
+  "pick": "46-1",
+  "volume": 0.7
+ }
 }
