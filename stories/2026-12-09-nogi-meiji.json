@@ -5,7 +5,7 @@
  "kicker": "皇室秘話",
  "source": "河合敦『神社で読み解く日本史の謎』、山路弥吉『乃木大将』ほか",
  "date": "2026-12-09",
- "stage": "render",
+ "stage": "find",
  "max_seconds": 75,
  "voice": 2.4,
  "pace": {
@@ -60,7 +60,11 @@
   "file:stories/media/2026-12-09-nogi-meiji/nogi-1912-morning.jpg",
   "file:stories/media/2026-12-09-nogi-meiji/shizuko-1912-morning.jpg",
   "file:stories/media/2026-12-09-nogi-meiji/nogi-couple-1912.jpg",
-  "web:乃木希典 辞世 直筆 => Nogi Maresuke's original handwritten farewell poem on paper"
+  "web:乃木希典 辞世 直筆 => Nogi Maresuke's original handwritten farewell poem on paper",
+  "file:stories/media/2026-12-09-nogi-meiji/1912-praying-crowd.jpg",
+  "file:stories/media/2026-12-09-nogi-meiji/1912-night-nijubashi.jpg",
+  "file:stories/media/2026-12-09-nogi-meiji/nogi-shrine-old.jpg",
+  "file:stories/media/2026-12-09-nogi-meiji/jisei-poem.jpg"
  ],
  "scenes": [
   {
@@ -73,7 +77,7 @@
      "quote": true
     }
    ],
-   "why": "Mở bằng ảnh rõ mặt Nogi (đúng câu hook), rồi Thiên hoàng Minh Trị, người ông khóc trước mặt.",
+   "why": "Đẩy chậm vào mặt Nogi ngay từ khung đầu (câu hook nói về ông), rồi từ mặt Thiên hoàng Minh Trị lùi ra, người ông khóc trước mặt.",
    "photo": [
     {
      "pick": "32-1",
@@ -81,17 +85,15 @@
      "focus": [
       0.5,
       0.3
-     ],
-     "fit": "contain"
+     ]
     },
     {
      "pick": "5-11",
      "move": "pull-back",
      "focus": [
-      0.5,
-      0.35
-     ],
-     "fit": "contain"
+      0.47,
+      0.01
+     ]
     }
    ]
   },
@@ -104,34 +106,31 @@
     "その中には、乃木の2人の息子も含まれていました。"
    ],
    "cut": "fade",
-   "why": "Lính Nhật ở chiến hào và pháo công thành Lữ Thuận, rồi hai con trai của Nogi khi lời đọc nói đến họ.",
+   "why": "Lia sang phải theo hàng lính đang lao lên; trượt từ cột khói pháo xuống mặt đất khi nói 'ngã xuống'; đẩy vào mặt hai con trai.",
    "photo": [
     {
      "pick": "6-11",
-     "move": "push-in",
+     "move": "pan-right",
      "focus": [
       0.5,
-      0.5
-     ],
-     "fit": "contain"
+      0.55
+     ]
     },
     {
      "pick": "6-10",
-     "move": "pull-back",
+     "move": "fall",
      "focus": [
       0.5,
-      0.4
-     ],
-     "fit": "contain"
+      0.5
+     ]
     },
     {
      "pick": "33-1",
      "move": "push-in",
      "focus": [
       0.5,
-      0.3
-     ],
-     "fit": "contain"
+      0.2
+     ]
     }
    ]
   },
@@ -147,25 +146,23 @@
     }
    ],
    "cut": "fade",
-   "why": "Hai chân dung Nogi thời chiến khi lời đọc kể ông nghẹn giọng, rơi nước mắt.",
+   "why": "Trôi rất chậm trên chân dung Nogi khi ông đọc báo cáo; rồi áp sát mặt ông lúc nước mắt không ngừng rơi và ông cúi đầu xin.",
    "photo": [
     {
      "pick": "10-1",
-     "move": "pull-back",
+     "move": "hold",
      "focus": [
-      0.5,
-      0.3
-     ],
-     "fit": "contain"
+      0.48,
+      0.28
+     ]
     },
     {
      "pick": "20-11",
-     "move": "push-in",
+     "move": "close-up",
      "focus": [
-      0.5,
-      0.35
-     ],
-     "fit": "contain"
+      0.51,
+      0.27
+     ]
     }
    ]
   },
@@ -180,16 +177,15 @@
     }
    ],
    "cut": "fade",
-   "why": "Tranh Nogi giữa trận địa Lữ Thuận khi ông xin lấy thân tạ tội cho những người đã ngã xuống.",
+   "why": "Từ mặt Nogi lùi dần ra cả trận địa đầy pháo và xác ngổn ngang, đúng lúc ông xin lấy thân tạ tội cho những người đã ngã xuống.",
    "photo": [
     {
      "pick": "3-13",
-     "move": "push-in",
+     "move": "pull-back",
      "focus": [
       0.5,
-      0.25
-     ],
-     "fit": "contain"
+      0.13
+     ]
     }
    ]
   },
@@ -205,25 +201,23 @@
     }
    ],
    "cut": "fade",
-   "why": "Hai chân dung Thiên hoàng Minh Trị khi lời đọc chuyển sang lời ngài.",
+   "why": "Giữ lặng trên dáng nghiêng của Thiên hoàng khi ngài không trách Nogi; rồi áp sát mặt ngài khi đọc lời ngài khuyên.",
    "photo": [
     {
      "pick": "34-1",
-     "move": "pull-back",
+     "move": "hold",
      "focus": [
-      0.5,
-      0.35
-     ],
-     "fit": "contain"
+      0.42,
+      0.5
+     ]
     },
     {
      "pick": "35-1",
-     "move": "push-in",
+     "move": "close-up",
      "focus": [
-      0.5,
-      0.3
-     ],
-     "fit": "contain"
+      0.6,
+      0.22
+     ]
     }
    ]
   },
@@ -236,7 +230,7 @@
     "世間が英雄と称えるなか、乃木はただ黙って、その務めを果たし続けました。"
    ],
    "cut": "fade",
-   "why": "Nogi ở cổng trường Gakushuin, các hoàng tôn nhỏ (có Thiên hoàng Chiêu Hòa tương lai) trong đồng phục, rồi Nogi trong ảnh của sách kỷ niệm viện trưởng.",
+   "why": "Bức tranh cổng trường Gakushuin hiện cả rồi lùi dần; giữ yên cả ba hoàng tôn nhỏ (không cắt mặt em nào) khi nói đến Thiên hoàng Chiêu Hòa tương lai; rồi đẩy chậm vào Nogi ở sân trường khi nói ông lặng lẽ làm tròn bổn phận.",
    "photo": [
     {
      "pick": "20-9",
@@ -249,21 +243,19 @@
     },
     {
      "pick": "21-3",
-     "move": "push-in",
+     "move": "hold",
      "focus": [
       0.5,
       0.3
-     ],
-     "fit": "contain"
+     ]
     },
     {
      "pick": "36-1",
-     "move": "pull-back",
+     "move": "push-in",
      "focus": [
-      0.5,
+      0.42,
       0.25
-     ],
-     "fit": "contain"
+     ]
     }
    ]
   },
@@ -275,25 +267,23 @@
     "それから6年後の1912年7月、明治天皇が崩御されます。"
    ],
    "cut": "dip",
-   "why": "Người dân cầu nguyện trước hoàng cung và quỳ bên cầu Nijubashi trong đêm khi Thiên hoàng băng hà.",
+   "why": "Lia theo hướng đám đông nhìn về hoàng cung; đẩy vào người quỳ khóc bên cầu Nijubashi khi Thiên hoàng băng hà.",
    "photo": [
     {
-     "pick": "23-1",
-     "move": "push-in",
+     "pick": "41-1",
+     "move": "pan-right",
      "focus": [
-      0.5,
+      0.4,
       0.5
-     ],
-     "fit": "contain"
+     ]
     },
     {
-     "pick": "23-2",
-     "move": "pull-back",
+     "pick": "42-1",
+     "move": "push-in",
      "focus": [
-      0.5,
+      0.3,
       0.5
-     ],
-     "fit": "contain"
+     ]
     }
    ]
   },
@@ -309,43 +299,39 @@
     }
    ],
    "cut": "fade",
-   "why": "Ảnh Nogi và bà Shizuko chụp sáng ngày quốc tang, rồi linh xa và đám đông đưa tang ở Tokyo trong đêm.",
+   "why": "Áp sát mặt Nogi sáng hôm ấy; lùi ra từ mặt bà Shizuko để thấy cả tấm ảnh; giật mạnh vào linh xa đúng lúc pháo hiệu nổ; lia chậm theo đoàn đưa tang.",
    "photo": [
     {
      "pick": "37-1",
-     "move": "push-in",
+     "move": "close-up",
      "focus": [
       0.5,
-      0.2
-     ],
-     "fit": "contain"
+      0.17
+     ]
     },
     {
      "pick": "38-1",
      "move": "pull-back",
      "focus": [
       0.5,
-      0.25
-     ],
-     "fit": "contain"
+      0.2
+     ]
     },
     {
      "pick": "24-6",
-     "move": "push-in",
+     "move": "punch-in",
      "focus": [
-      0.5,
-      0.5
-     ],
-     "fit": "contain"
+      0.62,
+      0.35
+     ]
     },
     {
      "pick": "24-12",
-     "move": "pull-back",
+     "move": "pan-right",
      "focus": [
       0.5,
-      0.5
-     ],
-     "fit": "contain"
+      0.55
+     ]
     }
    ]
   },
@@ -362,25 +348,24 @@
     }
    ],
    "cut": "fade",
-   "why": "Đền Nogi ở Akasaka, rồi bài thơ từ biệt khi lời đọc đọc thơ.",
+   "why": "Lùi ra cho thấy đền Nogi; lia từ phải sang trái theo các cột chữ của bài thơ đúng lúc thơ được đọc.",
    "photo": [
     {
-     "pick": "4-9",
-     "move": "push-in",
-     "focus": [
-      0.5,
-      0.5
-     ],
-     "fit": "contain"
-    },
-    {
-     "pick": "26-1",
+     "pick": "43-1",
      "move": "pull-back",
      "focus": [
       0.5,
+      0.45
+     ]
+    },
+    {
+     "pick": "44-1",
+     "move": "pan-left",
+     "focus": [
+      0.5,
       0.5
      ],
-     "fit": "contain"
+     "depth": false
     }
    ]
   },
@@ -392,14 +377,14 @@
     "あの日の朝の写真には、いまも、穏やかな面持ちの老将軍と妻の姿が、静かに並んで残っています。"
    ],
    "cut": "dip",
-   "why": "Kết bằng tấm ảnh hai vợ chồng ngồi cạnh nhau sáng hôm ấy, đúng câu cuối.",
+   "why": "Kết: cả tấm ảnh hai vợ chồng ngồi cạnh nhau sáng hôm ấy, lùi dần ra như khép lại câu chuyện.",
    "photo": [
     {
      "pick": "39-1",
-     "move": "push-in",
+     "move": "pull-back",
      "focus": [
       0.5,
-      0.35
+      0.4
      ],
      "fit": "contain"
     }
