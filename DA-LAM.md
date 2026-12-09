@@ -32,13 +32,14 @@ Cắt video YouTube về sao Nhật, từ video chủ kênh gửi. Đọc cả b
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-### Kênh 4 — Sao Nhật B (từ 8/12/2026) (0 video)
+### Kênh 4 — Sao Nhật B (từ 8/12/2026) (1 video)
 
 Từ 9/12/2026: khoa học vũ trụ (một hành tinh, mặt trăng hay cơn bão; con số so với Trái Đất), khung `uchu`, ảnh
 NASA/ESA (trước đó: cắt video sao Nhật, chưa làm video nào). Một thiên thể chỉ kể một lần.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 09/12/2026 | 地球そっくりの青い惑星に降る、溶けたガラスの雨（HD 189733b） | Hành tinh HD 189733b: xanh như Trái Đất nhìn từ xa, cách 64 năm ánh sáng, một năm hơn 2 ngày; một mặt khoảng 1000 độ, mặt kia tối mãi, gió 2000 m/giây, mưa thủy tinh nóng chảy bay ngang, khí trứng thối (kịch bản của chủ kênh, khung uchu, 83 giây) | #199 | `2026-12-09-hd189733b` |
 
 ### Kênh 5 — Review hoạt hình A (từ 8/12/2026) (0 video)
 

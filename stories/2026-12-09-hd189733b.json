@@ -1,7 +1,7 @@
 {
  "title": "地球そっくりの青い惑星に降る、溶けたガラスの雨（HD 189733b）",
  "date": "2026-12-09",
- "stage": "find",
+ "stage": "render",
  "issue": 199,
  "style": "uchu",
  "kicker": "宇宙の不思議",
@@ -208,7 +208,7 @@
     "反対側は、永遠の闇に沈んでいます。"
    ],
    "photo": {
-    "pick": "9-8",
+    "pick": "1-24",
     "note": "永遠の闇",
     "fit": "contain",
     "move": "push-in"
@@ -222,7 +222,7 @@
    ],
    "photo": {
     "pick": "41-1",
-    "note": "秒速2000メートル以上",
+    "note": "秒速2000m以上",
     "move": "hold"
    },
    "cut": "zoom"
@@ -308,7 +308,7 @@
     },
     {
      "pick": "42-1",
-     "note": "横殴りのガラスの雨",
+     "note": "横殴りの\nガラスの雨",
      "move": "hold"
     }
    ],
@@ -356,7 +356,7 @@
    "photo": [
     {
      "pick": "33-1",
-     "note": "ジェームズ・ウェッブ宇宙望遠鏡",
+     "note": "ウェッブ望遠鏡",
      "fit": "contain",
      "move": "push-in"
     },
@@ -416,13 +416,10 @@
      ]
     },
     {
-     "pick": "1-24",
+     "pick": "8-9",
      "note": "なぜ生まれたのか",
-     "move": "pull-back",
-     "focus": [
-      0.55,
-      0.45
-     ]
+     "fit": "contain",
+     "move": "pull-back"
     }
    ],
    "cut": "dip"
