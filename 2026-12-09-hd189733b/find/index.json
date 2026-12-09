@@ -5415,5 +5415,134 @@
     "seconds": 236.2
    }
   ]
+ },
+ {
+  "k": 26,
+  "query": "file:stories/media/2026-12-09-hd189733b/pair-kyori.jpg",
+  "results": [
+   {
+    "title": "pair-kyori.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "Harrison Schmitt / Apollo 17 (NASA, public domain); NASA, ESA, M. Kornmesser (CC BY 4.0)",
+    "description": "composed from other pictures: stories/media/2026-12-09-hd189733b/pair-kyori.jpg",
+    "file": "26-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 27,
+  "query": "file:stories/media/2026-12-09-hd189733b/pair-ookisa.jpg",
+  "results": [
+   {
+    "title": "pair-ookisa.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "Kevin M. Gill (CC BY 2.0); NASA, ESA, M. Kornmesser (CC BY 4.0)",
+    "description": "composed from other pictures: stories/media/2026-12-09-hd189733b/pair-ookisa.jpg",
+    "file": "27-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 28,
+  "query": "video:HD 189733b",
+  "results": [
+   {
+    "title": "File:The atmosphere of HD 189733b (artist's impression).webm",
+    "page": "https://commons.wikimedia.org/wiki/File:The_atmosphere_of_HD_189733b_(artist%27s_impression).webm",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "ESA/Hubble (M. Kornmesser &amp; L. L. Christensen)",
+    "description": "This animation shows the atmosphere of the extrasolar planet HD 189733b. Credit:ESA/Hubble (M. Kornmesser &amp; L. L. Christensen)",
+    "file": "28-1.mp4",
+    "seconds": 15.9,
+    "width": 1706,
+    "height": 960,
+    "kind": "video"
+   },
+   {
+    "title": "File:HD 189733b orbiting the star HD 189733 (artist's impression).webm",
+    "page": "https://commons.wikimedia.org/wiki/File:HD_189733b_orbiting_the_star_HD_189733_(artist%27s_impression).webm",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "ESA/Hubble (M. Kornmesser &amp; L. L. Christensen)",
+    "description": "The planet itself (here seen in an artist's impression), orbiting close to its parent star, is a ?hot-Jupiter? type of gas giant slightly larger than Jupiter. Measurements of the way light varies as the planet passes in front of its parent star indicates that HD 189733b has neither Earth-sized moons",
+    "file": "28-2.mp4",
+    "seconds": 23.7,
+    "width": 1706,
+    "height": 960,
+    "kind": "video"
+   },
+   {
+    "title": "File:HD 189733b transiting its parent star (artist's impression).webm",
+    "page": "https://commons.wikimedia.org/wiki/File:HD_189733b_transiting_its_parent_star_(artist%27s_impression).webm",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "ESA/Hubble (M. Kornmesser &amp; L. L. Christensen)",
+    "description": "The extrasolar planet HD 189733b transiting its parent star (artist's impression).",
+    "file": "28-3.mp4",
+    "seconds": 22.1,
+    "width": 1706,
+    "height": 960,
+    "kind": "video"
+   }
+  ]
+ },
+ {
+  "k": 29,
+  "query": "video:typhoon satellite animation Himawari",
+  "results": [
+   {
+    "title": "File:Typhoon Mawar Barrels Across the North Pacific (NESDIS 2023-06-01 2023 06 01 TyphoonMawar).webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Typhoon_Mawar_Barrels_Across_the_North_Pacific_(NESDIS_2023-06-01_2023_06_01_TyphoonMawar).webm",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NOAA",
+    "description": "As Typhoon Mawar (also called Betty in the Philippines) has been making its way across the North Pacific, NOAA satellites, along with satellites operated by our international partners, have been carefully tracking the storm. So far, Mawar is one of the strongest tropical cyclones in the Northern Hem",
+    "file": "29-1.mp4",
+    "seconds": 30.0,
+    "width": 1706,
+    "height": 960,
+    "kind": "video"
+   },
+   {
+    "title": "File:Typhoon Mawar Barrels Across the North Pacific (NESDIS 2023-06-01 2023 06 01 TyphoonMawar NO TEXT).webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Typhoon_Mawar_Barrels_Across_the_North_Pacific_(NESDIS_2023-06-01_2023_06_01_TyphoonMawar_NO_TEXT).webm",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NOAA",
+    "description": "As Typhoon Mawar (also called Betty in the Philippines) has been making its way across the North Pacific, NOAA satellites, along with satellites operated by our international partners, have been carefully tracking the storm. So far, Mawar is one of the strongest tropical cyclones in the Northern Hem",
+    "file": "29-2.mp4",
+    "seconds": 30.0,
+    "width": 1706,
+    "height": 960,
+    "kind": "video"
+   },
+   {
+    "title": "File:Lifetime Journey of Typhoon Dolphin (CIRA 2026-08-10 - labels).webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Lifetime_Journey_of_Typhoon_Dolphin_(CIRA_2026-08-10_-_labels).webm",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Himawari imagery: CSU/CIRA &amp; JMA/JAXA",
+    "description": "A two week lifetime satellite animation of Typhoon Dolphin as it cruised across the Western Pacific.",
+    "file": "29-3.mp4",
+    "seconds": 30.0,
+    "width": 1706,
+    "height": 960,
+    "kind": "video"
+   }
+  ]
+ },
+ {
+  "k": 30,
+  "query": "video:jet sonic boom vapor cone",
+  "results": []
  }
 ]
