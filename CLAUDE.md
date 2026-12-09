@@ -40,7 +40,9 @@ in the list of one account, so the numbers are sure.
   side about the Satsuma Rebellion, asked which of 4, 6, 8, 13 should make it — Claude said 6 —, then sent the
   10-minute documentary 「10分でわかる満州国」 with "dựng kiểu này nhưng nhanh hơn, thế này lâu quá, bỏ luật dựng cũ"):
   one event told calmly, rich in figures, with a turn at the end; real archive pictures (photographs, woodblock
-  prints, maps) changing about every 3 seconds (the model holds one 8–24 s); the voice at 1.25; **90–100 seconds**
+  prints, maps), **each at most 5 seconds and fitting the words read while it is on screen** (the model holds one
+  8–24 s; Claude first wrote "about every 3 seconds", and the owner: "k cần 3s 1 ảnh, luật của mình là 5s cơ mà, với
+  lại ảnh phù hợp với ý, nhớ k"); the voice at 1.25; **90–100 seconds**
   (the machine refuses over 102 s for a `kiroku` story; common rule 3 does not hold for it). The frame `kiroku` is
   that video's look in the vertical frame (what a story carries: "What the script side pushes", below; in Vietnamese
   §3.7 of `HUONG-DAN-BEN-KICH-BAN.md`). The cuts of a source video are no longer channel 6's (its box
@@ -102,7 +104,7 @@ in the list of one account, so the numbers are sure.
 | 3 | `[3. Sao Nhật A]` Japanese stars, cut from YouTube videos (the account out of beta) | news | `band` · `magazine`, `full` for a vertical source | cuts of the video the owner sends |
 | 4 | `[4. Sao Nhật B]` the same, to compare with 3 | news | as 3 | cuts of the video the owner sends |
 | 5 | `[5. Review hoạt hình A]` anime reviews | news | `band`, `full` | cuts of the video the owner sends |
-| 6 | `[6. Thế chiến 2]` (the account's label) since 9/12/2026: a calm documentary of history, 90–100 s | news | **`kiroku`** (9/12/2026) | real archive pictures Claude searches (`wiki:`, `jps:`, `web:`), about every 3 seconds |
+| 6 | `[6. Thế chiến 2]` (the account's label) since 9/12/2026: a calm documentary of history, 90–100 s | news | **`kiroku`** (9/12/2026) | real archive pictures Claude searches (`wiki:`, `jps:`, `web:`), each at most 5 s, fitting the words read |
 | 7 | `[7. Truyện bảng tin]` a story told on a thread board | news | **`bbs`** (new) | nothing: the board is drawn by the machine |
 | 8 | `[8. Tâm lý hoạt hình 2D]` since 9/12/2026: a job in Japan told by the one who does it (私) — deep words, life lessons, money | **remix** | the photo frame of the `doodle` kit (`doodle/stories/<name>/story.json`) | photographs Claude searches |
 | 9 | `[9. Chuyện thật ít người biết 3選]` | news | `showa` (block 9) | real photographs Claude searches |
@@ -245,7 +247,9 @@ darkened picture for its first 3 seconds, with the hit on the sound: the `value`
 ivory when it is a name), the `evidence` spaced in gold under a red rule; its year and its label come after it. A
 line `"quote": true` is printed big in the middle instead of the caption (not in a scene with a value). A face stays
 above 0.36 of the height on the first picture (the title starts at y 700) and above 0.54 on the others (the label):
-the preview warns. Scenes of 1–3 lines, a picture about every 3 seconds; the video goes back into black at its end.
+the preview warns. Scenes of 1–3 lines; **every picture at most 5 seconds** (a scene read longer has two or more) **and
+showing what its words say** (the person, the place, the event named while it is on screen: owner, 9/12/2026, "ảnh phù
+hợp với ý"); the video goes back into black at its end.
 ```json
 {"title": "…", "date": "2026-12-10", "stage": "script", "issue": 205, "style": "kiroku",
  "kicker": "日本で最後の内戦", "masthead": "西南戦争", "keywords": ["西郷隆盛", "賊軍", "32万発"],

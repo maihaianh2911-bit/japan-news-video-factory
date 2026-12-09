@@ -85,7 +85,7 @@ MAKES = {
     3: ("band · magazine (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
     4: ("band · magazine (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
     5: ("band (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
-    6: ("kiroku", "ảnh tư liệu thật máy tìm (ảnh, tranh khắc gỗ, bản đồ), mỗi ảnh khoảng 3 giây; 90–100 giây"),
+    6: ("kiroku", "ảnh tư liệu thật máy tìm (ảnh, tranh khắc gỗ, bản đồ), mỗi ảnh tối đa 5 giây, khớp với ý câu đọc; 90–100 giây"),
     7: ("bbs", "không cần ảnh: các bài viết vẽ bằng máy"),
     8: ("doodle (doodle/stories/<tên>/story.json)", "Claude vẽ 2D bằng máy"),
     9: ("showa", "ảnh thật máy tìm"),

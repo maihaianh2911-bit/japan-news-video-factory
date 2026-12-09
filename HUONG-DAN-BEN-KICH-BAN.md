@@ -255,7 +255,8 @@ giây** đo bằng máy ở tốc độ 1.25 (máy chặn trên 102 giây). Vide
 - Chữ trên màn hình (`kicker`, `masthead`, `headline`, `value`, `evidence`, `keywords`) lấy đúng lời của kịch bản.
 - Một câu nói thật của nhân vật có thể đứng riêng thành một dòng `{"text": "…", "quote": true}`: nó được in to giữa
   màn hình thay cho phụ đề. Không đặt câu đó trong cảnh có `value`.
-- Claude thêm phần còn lại: ảnh (mỗi ảnh khoảng 3 giây, khoảng 30 ảnh cho 93 giây, không ảnh nào dùng hai lần), tên
+- Claude thêm phần còn lại: ảnh (mỗi ảnh **tối đa 5 giây** và **khớp với ý câu đang đọc**: đúng người, đúng nơi, đúng
+  trận được nhắc tới; khoảng 20 ảnh cho 93 giây, không ảnh nào dùng hai lần), tên
   ảnh in nhỏ ở góc trái (`"note"`, ví dụ `熊本城（1874年）`) và nhạc piano nhẹ.
 
 ### 3.6 Kênh 8 — repo `japan-remix-video-factory` (một nghề ở Nhật, người làm nghề tự kể)
