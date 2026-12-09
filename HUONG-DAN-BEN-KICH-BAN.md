@@ -16,7 +16,7 @@ khoản theo các video trên trang (`python tools/video_issue.py --list` đánh
 | --- | --- | --- | --- |
 | 4 | スターの心に残る瞬間 `@koshitsu_kioku` | Từ 9/12/2026: khoa học vũ trụ (hành tinh, bão, con số so với Trái Đất), 61–65 giây — khung `uchu` (mục 3.8) | không cần gì: ảnh NASA/ESA Claude tìm (video mẫu #199, HD 189733b) |
 | 6 | あの日の昭和 `@anohi_showa12` | Từ 9/12/2026: tài liệu lịch sử trầm tĩnh, nhiều số liệu, có cú chốt ngược, **90–100 giây** — khung `kiroku` (mục 3.7) | không cần gì: ảnh tư liệu Claude tìm (video mẫu #198, chiến tranh Tây Nam) |
-| 8 | `user5522168588157` | Từ 9/12/2026: một nghề ở Nhật, người làm nghề tự kể (xưng 私) — lời sâu sắc, bài học, tiền bạc; ảnh tìm được — repo `japan-remix-video-factory` (mục 3.6) | không cần gì: có kịch bản là dựng (video mẫu #58) |
+| 8 | `user5522168588157` | Từ 9/12/2026: **Chuyện người nổi tiếng thế giới** — chuyện thật của một người nổi tiếng thế giới, kể ở ngôi thứ ba, trên ảnh thật của người đó — repo `japan-remix-video-factory` (mục 3.6) | không cần gì: có kịch bản là dựng (khung `PersonFrame`) |
 | 12 | 家族の健康ノート `@kazoku_kenko_1` | Truyện 2ch gia đình A — khung `2ch` (mục 3.2) | không cần gì |
 | 13 | (tên bị che trên ảnh) | Từ 9/12/2026: truyện tự kể (私) như một bài đăng dài trên mạng xã hội — khung `xpost` (mục 3.9) | không cần gì: có kịch bản là dựng |
 | 14 | 命を救った決断 `@inochi_no_ketsudan` | Tình huống 60 giây — khung `countdown` (mục 3.3) | tốt nhất 16–20 tranh vẽ riêng cho bài; không có thì Claude tìm ảnh |
@@ -59,7 +59,7 @@ Mọi video đọc bằng một giọng nam 青山龍星; các nhân vật đư�
 | 5 | Review hoạt hình A | news | `band` (nguồn dọc: `full`) | đoạn cắt từ video chủ kênh gửi |
 | 6 | Thế chiến 2 (tên tài khoản; từ 9/12/2026 làm tài liệu lịch sử) | news | `kiroku` (mục 3.7) | ảnh tư liệu thật Claude tìm |
 | 7 | Truyện bảng tin | news | `bbs` | máy tự vẽ bảng tin |
-| 8 | Tâm lý hoạt hình 2D (tên tài khoản; từ 9/12/2026 làm "một nghề ở Nhật") | **remix** | (file riêng, mục 3.6) | ảnh Claude tìm |
+| 8 | Chuyện người nổi tiếng thế giới (từ 9/12/2026) | **remix** | (file riêng, mục 3.6) | ảnh thật của người đó, Claude tìm |
 | 9 | Chuyện thật ít người biết 3選 | news | `showa` | ảnh thật Claude tìm |
 | 10 | Review hoạt hình B | news | như kênh 5 | như kênh 5 |
 | 11 | Review phim B | news | như kênh 2 | như kênh 2 |
@@ -310,56 +310,60 @@ giọng của mình; chính video mẫu 1 cũng chỉ 50 giây nếu đọc bằ
 - Caption: như mục 4; điều khoa học chưa chắc (ví dụ "mưa thủy tinh" là suy ra từ quan sát, chưa ai thấy tận mắt)
   ghi trong dòng ※.
 
-### 3.6 Kênh 8 — repo `japan-remix-video-factory` (một nghề ở Nhật, người làm nghề tự kể)
+### 3.6 Kênh 8 — repo `japan-remix-video-factory` (Chuyện người nổi tiếng thế giới)
 
-**Từ 9/12/2026 kênh 8 làm dạng này** (chủ kênh: *"Làm về chủ đề công việc ở nhật đi, ví dụ cho vay nặng lãi, làm gái,
-dọn xác v...vv, những công việc mà dễ viết thành kịch bản ấy"*, rồi *"viết luật cho kênh m chọn đi, kênh đó sẽ làm dạng
-này"*): một người làm một nghề ở Nhật tự kể, xưng 私, nghề đó cho họ thấy gì về con người, tiền bạc, cuộc đời — tức là
-"lời sâu sắc", bài học cuộc sống, tư duy tiền bạc của 3 video mẫu (`doodle/nguon/` của repo remix), nhưng kể từ bên
-trong một nghề. Hình là **ảnh tìm được** phủ kín màn hình, chữ to ở giữa; không vẽ nữa. Tên phiếu vẫn là
-`[8. Tâm lý hoạt hình 2D]` (đó là nhãn của tài khoản). **Video mẫu: `doodle/stories/kodokushi-genba`** (phiếu #58,
-người dọn phòng người chết cô độc, 64,3 giây giọng đọc). Luật bằng tiếng Anh cho Claude: mục đầu `CLAUDE.md` của repo
-remix.
+**Từ 9/12/2026 kênh 8 chỉ làm chuyện người thật** (chủ kênh gửi video mẫu José Mujica 「一国の大統領が給料を受け取らない
+「深すぎる」理由」 cùng kịch bản Chuck Feeney, chốt kênh 8, rồi: *"Chỉ chuyện người thật"*, đổi tên kênh thành *"Chuyện Ng
+nổi tiếng thế giới"* và bảo xoá luật cũ). Một người thật nổi tiếng thế giới, một chuyện có thật, kể ở ngôi thứ ba, trên
+ảnh thật của người đó. Tên phiếu: `[8. Chuyện người nổi tiếng thế giới]`. Dạng "một nghề ở Nhật, người làm nghề tự kể
+(私)", 3 video mẫu "lời sâu sắc" và dạng tâm lý vẽ 2D đã bỏ cùng luật của chúng; video #58 (`kodokushi-genba`) chỉ còn
+là bản ghi trong `DA-LAM.md` của repo remix. Luật bằng tiếng Anh cho Claude: mục đầu `CLAUDE.md` của repo remix.
 
-**Kịch bản** (rút từ lời chủ kênh trên 3 kịch bản đầu):
-1. **Một nghề, một người kể, một video.** Nghề ở Nhật người xem từng nghe mà chưa thấy từ bên trong, dễ thành chuyện
-   (ví dụ của chủ kênh: cho vay nặng lãi, nghề đêm, dọn xác; 3 bài đầu: 特殊清掃, quán đêm Kabukichō, thám tử ngoại tình).
-2. **Xưng 私, nói です/ます, lời chau chuốt** (chủ kênh: *"dùng từ tôi thôi thôi, kiểu: tôi làm nghề …"*, *"chau chuốt
-   lại từ ngữ"*). Không giọng thô, không kể lại lời người khác (「…が言った深い言葉」).
-3. **Không đọc tên video làm câu mở** (chủ kênh, về câu 「孤独死の部屋を片付けてきた特殊清掃員が言った、「心に刺さる」深い言
-   葉。」: *"bỏ cái hook vớ vẩn đấy đi, m thử tự đọc xm có chấp nhận đc k"*). Câu 1: tôi là ai — nghề, có số thì thêm
-   số (「私は、孤独死の現場を片付ける仕事をしています。」, 「私は探偵として、3000件の浮気調査を手がけてきました。」). Câu 2:
-   điều đắt nhất nghề cho thấy — một câu nghe đi nghe lại, hoặc một sự trái ngược (「ご遺族から一番多く聞く言葉は、「関わりた
-   くない」です。」).
-4. **Rồi theo thứ tự**: 3–4 thứ cụ thể người kể thấy, nghe, chạm (mùi qua tường, thư chưa bóc, lịch dừng ở tháng mất,
-   tiền mặt trong tủ) → cú xoay (「けれど、亡くなった人が、冷たい人間だったわけではありません。」) → 1–2 bài học ngắn, lời
-   thường, hay theo kiểu 「AではなくBです」 → một lời với người xem (「今日、電話してください。」) → câu cuối quay về nghề, có
-   điều mới (「「明日でいい」と思っていた人の部屋を、私は何度も片付けてきました。」).
-5. **Người kể là nhân vật dựng** (gộp từ lời người làm nghề đó trên báo, sách): kể điều nghề đó thật sự cho thấy; không
-   bịa sự việc hay lời nói của một người thật có tên. Caption có dòng ※ nói rõ (「語り手の「私」は、…の仕事をもとにした人
-   物で、実在の特定の人ではありません。」); con số trong kịch bản phải đúng, nguồn ghi trong cùng dòng ※.
-6. **63–64 giây, đo bằng máy**, 14–17 câu; đọc lại như người xem lướt qua trước khi gửi.
+**Kịch bản**:
+1. **Một người thật nổi tiếng thế giới, một chuyện có thật**: người xem từng nghe tên, hoặc việc người đó làm gây bất
+   ngờ ngay (tổng thống không nhận lương, tỉ phú không có nhà, không có xe). Tiếng Nhật, đo **63–64 giây** như mọi kênh.
+2. **Câu đầu là tiêu đề, đọc lên trong lúc khung tiêu đề nền trắng hiện giữa màn hình**: một câu có sự trái ngược, kiểu
+   「深すぎる」理由 (「一国の大統領が給料を受け取らない「深すぎる」理由。」, 「1兆円の大富豪が、家も車も持たない「深すぎる」
+   理由。」), có `"end": true`. Các dòng của khung tiêu đề ghi vào `"card"`: 2–4 dòng, mỗi dòng khoảng 10 chữ, chữ in nhỏ
+   (trợ từ) đặt trong `{}` (「1兆円{の}大富豪{が}」).
+3. **Rồi kể ở ngôi thứ ba** (この老人, 彼): trước hết một điều nhỏ người xem nhìn thấy được (chiếc đồng hồ rẻ, chuyến
+   tàu), rồi cú xoay (thật ra ông là ai), việc ông làm, lý do bằng lời thật của chính ông, kết bằng một cảnh hoặc một câu
+   nói thật.
+4. **Chữ đỏ**: ghi vào `"keys"` 2–6 cụm ngắn, chép đúng từng chữ trong câu (số tiền, cái tên, câu nói thật trong 「」).
+5. **Đúng sự thật**: không bịa, không kể sai sự việc hay lời nói của người có tên. Bản thử từng sai ở đây: Feeney mất
+   ngày 9/10/2023 chứ không phải năm 2020; ông giữ bí mật việc cho tiền đến năm 1997, không phải suốt 38 năm; chiếc
+   đồng hồ là Casio khoảng 15 đô. Điều chưa chắc ghi ở dòng ※ của caption.
+6. **Người ít ảnh** (như Feeney): nên ghi vào phiếu những cảnh mình hình dung cho từng câu; câu nào không thể có ảnh
+   đúng thì nên viết lại trước khi gửi.
+
+**Ảnh** (Claude lo; bên kịch bản biết để viết cho dễ có ảnh). Bản thử `feeney-thu` chưa được duyệt (*"Video tao gửi cho
+m đâu có chuyện chữ che mất mặt nhân vật như vậy, hơn nữa ảnh và cảnh cũng k đúng"*), nên: mặt nhân vật ở nửa trên màn
+hình, ảnh nửa người hoặc cả người như video mẫu, không dùng ảnh cận mặt to kín màn hình; chữ đứng cùng một độ cao trên
+mọi ảnh; câu nào cũng có ảnh đúng điều câu đó nói (nói đồng hồ 1.500 yên thì thấy đồng hồ rẻ trên cổ tay, nói đi tàu thì
+thấy ông lão trên tàu); câu nào không có ảnh đúng thì Claude báo chủ kênh trước khi dựng. Chủ kênh duyệt bảng ảnh
+trước khi dựng.
 
 File: `doodle/stories/<tên>/story.json` và `doodle/stories/<tên>/caption.txt`. Mở phiếu **ở repo remix**:
 `python tools/video_issue.py 8 "<tên tiếng Nhật>" "<ý chính tiếng Việt>"`.
 
 ```json
-{"title": "孤独死の現場を片付ける私が、遺族から一番多く聞く言葉", "issue": 58,
+{"title": "1兆円の大富豪が、家も車も持たない「深すぎる」理由", "issue": 0,
  "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15},
+ "card": ["1兆円{の}大富豪{が}", "家も車も持たない", "「深すぎる」理由"],
+ "keys": ["1兆円を超える資産", "チャック・フィーニー"],
  "lines": [
-   {"text": "私は、孤独死の現場を片付ける仕事をしています。"},
-   {"text": "ご遺族から一番多く聞く言葉は、「関わりたくない」です。", "end": true},
-   {"text": "この国では毎年2万人以上が、…", "say": "このくにではまいねん…"}]}
+   {"text": "1兆円の大富豪が、家も車も持たない「深すぎる」理由。", "end": true},
+   {"text": "1500円の腕時計をつけ、電車で移動するこの老人。"},
+   {"text": "実は、1兆円を超える資産を持つ大富豪でした。", "end": true},
+   {"text": "彼の名は、チャック・フィーニー。"}]}
 ```
 
-- Mỗi dòng là `{"text": …}`, thêm `"say"` khi cần, `"end": true` ở câu cuối của một phần (máy nghỉ một nhịp). Không cần
-  ghi ảnh, nhạc: Claude tìm ảnh (chủ kênh duyệt bảng ảnh trước khi dựng) và thêm nhạc.
+- `"issue"`: số phiếu công cụ in ra. Mỗi dòng là `{"text": …}`, thêm `"say"` khi cần, `"end": true` ở câu cuối của
+  một phần (máy nghỉ một nhịp). Không cần ghi ảnh, nhạc: Claude tìm ảnh và thêm nhạc.
 - Đo: `python tools/readings.py doodle/stories/<tên>` — nhắm **63–64 giây** như mọi kênh (máy từ chối video dưới
   61 giây).
-- Caption theo mẫu `doodle/stories/kodokushi-genba/caption.txt`: dòng tiêu đề, 2–4 câu, các dòng ※ (người kể là nhân
-  vật dựng, nguồn con số), dòng hashtag có `#shorts`, dòng cuối:
-  `声：VOICEVOX:青山龍星　画像：ウェブ上の写真（出典は credits.txt）`. Dòng 「※一部の画像はAIで生成したイメージです。」
-  do Claude thêm sau khi chọn ảnh (bên kịch bản chưa biết ảnh).
+- Caption: dòng tiêu đề, 2–4 câu, các dòng ※ (điều chưa chắc), dòng hashtag có `#shorts`, dòng cuối:
+  `声：VOICEVOX:青山龍星　画像：ウェブ上の写真（出典は credits.txt）`.
 
 ### 3.9 Kênh 13 — `xpost` (truyện tự kể như một bài đăng dài, chốt ngày 9/12/2026)
 

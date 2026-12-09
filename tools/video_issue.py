@@ -44,7 +44,7 @@ trên các kênh đã đổi nội dung … để khi bên kịch bản mở phi
   - the repo: a channel's issue and story stand in the repo that makes it.
 The pairs that make the same kind on two accounts (2 and 11, 3 and 4, 5 and 10) cannot be told apart by
 their content, and are not: the number in the issue's title decides. An issue whose title carries an older name of its
-channel ("[7. Hậu trường Hoàng gia Nhật]", "[14. Người hùng giữa lằn sinh tử]") is a video of the kind that channel
+channel ("[7. Hậu trường Hoàng gia Nhật]", "[14. Người hùng giữa lằn sinh tử]", "[8. Tâm lý hoạt hình 2D]") is a video of the kind that channel
 made then: only its table of DA-LAM.md is compared, so the old videos still pass.
 """
 import json
@@ -67,7 +67,7 @@ CHANNELS = {
     5: ("Review hoạt hình A", NEWS, "8b4513", "Review hoạt hình — cắt từ video chủ kênh gửi"),
     6: ("Thế chiến 2", NEWS, "c5a572", "Tài liệu lịch sử trầm tĩnh, nhiều số liệu, 90–100 giây — khung kiroku, ảnh tư liệu thật (từ 9/12/2026)"),
     7: ("Truyện bảng tin", NEWS, "0e8a16", "Truyện bảng tin: từng bài viết hiện lần lượt — tự dựng, khung bbs"),
-    8: ("Tâm lý hoạt hình 2D", REMIX, "3a3a3a", "Một nghề ở Nhật, người làm nghề tự kể (私): lời sâu sắc, bài học cuộc sống, tiền bạc — ảnh tìm được tràn màn hình (từ 9/12/2026)"),
+    8: ("Chuyện người nổi tiếng thế giới", REMIX, "3a3a3a", "Chuyện thật của một người nổi tiếng thế giới, kể ở ngôi thứ ba, trên ảnh thật của người đó — khung PersonFrame (từ 9/12/2026)"),
     9: ("Chuyện thật ít người biết 3選", NEWS, "fbca04", "Chuyện thật ít người biết ở Nhật …3選 — tự dựng, khung showa, ảnh thật"),
     10: ("Review hoạt hình B", NEWS, "0052cc", "Review hoạt hình (so với kênh 5) — cắt từ video chủ kênh gửi"),
     11: ("Review phim B", NEWS, "5319e7", "Review phim hình sự, chuyện thật — cắt từ video chủ kênh gửi"),
@@ -88,7 +88,7 @@ MAKES = {
     5: ("band (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
     6: ("kiroku", "ảnh tư liệu thật máy tìm (ảnh, tranh khắc gỗ, bản đồ), mỗi ảnh tối đa 5 giây, khớp với ý câu đọc; 90–100 giây"),
     7: ("bbs", "không cần ảnh: các bài viết vẽ bằng máy"),
-    8: ("doodle (doodle/stories/<tên>/story.json)", "Claude vẽ 2D bằng máy"),
+    8: ("PersonFrame của doodle/ (doodle/stories/<tên>/story.json)", "ảnh thật của người đó máy tìm: nửa người hoặc cả người, mặt ở nửa trên màn hình; mỗi câu một ảnh đúng điều câu nói"),
     9: ("showa", "ảnh thật máy tìm"),
     10: ("band (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
     11: ("band (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
@@ -264,7 +264,7 @@ def look(path):
     if listed is None and story.get("stage") == "render" and not story.get("trial"):
         notes.append(f"note: {name} is in no table of DA-LAM.md yet: add its line to the table of channel {number}")
     return {"story": name, "issue": issue, "number": number, "title": title, "hard": hard, "notes": notes,
-            "name": CHANNELS[number][0] + (f" (phiếu mở trước 8/12/2026 ghi tên cũ: {old_name})" if old_name else "")}
+            "name": CHANNELS[number][0] + (f" (phiếu mở khi kênh còn tên cũ: {old_name})" if old_name else "")}
 
 
 def story_channel(path):

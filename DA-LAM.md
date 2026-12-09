@@ -13,7 +13,7 @@ Tiêu đề mỗi bảng ghi số kênh của nó: `python tools/video_issue.py 
 kể lại một chuyện đã làm; Claude thêm dòng của video vào bảng của kênh nó lúc đẩy đi dựng. Kênh 1 giữ nguyên bảng của
 nó. Kênh 9 giữ bảng cũ (vẫn là dạng 3選, khung showa). Các kênh 2–7 và 10–14 đổi dạng nội dung: bảng của dạng cũ được
 giữ lại, tiêu đề ghi **ĐÃ DỪNG 8/12/2026** (không ghi video mới vào đó), và mỗi kênh có **bảng mới** ngay dưới đây.
-Kênh 8 (tâm lý, hoạt hình 2D) ghi ở `DA-LAM.md` của `japan-remix-video-factory`. Hoàng gia Anh (trước là kênh 2 và 12)
+Kênh 8 (Chuyện người nổi tiếng thế giới, từ 9/12/2026) ghi ở `DA-LAM.md` của `japan-remix-video-factory`. Hoàng gia Anh (trước là kênh 2 và 12)
 đã dừng: danh sách cũ cũng ở repo đó.
 
 ## Các bảng mới từ 8/12/2026

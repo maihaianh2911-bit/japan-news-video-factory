@@ -18,24 +18,23 @@ in the list of one account, so the numbers are sure.
 | --- | --- | --- | --- |
 | 4 | スターの心に残る瞬間 `@koshitsu_kioku` | DAIGO 382, 佐々木希 370, 安室奈美恵 276, 杉良太郎 175, 北斗晶 173 | since 9/12/2026: a space explainer (a planet, a storm, its figures against the Earth's), in the `uchu` frame (fixed on 9/12/2026; below the table) |
 | 6 | あの日の昭和 `@anohi_showa12` | 江戸の男 779, 昭和の方が恵まれていた3選 556, Seria 475, 消えたチェーン店 396 | since 9/12/2026: a calm documentary of an event of history, 90–100 s, in the `kiroku` frame (below the table) |
-| 8 | `user5522168588157` | 厳島 362, 関ヶ原 269, 本能寺 260, 明智光秀 248, the three 「…てはいけない」3選 158–205 | since 9/12/2026: a job in Japan told by the one who does it (私), over searched photographs, made in `japan-remix-video-factory` (below the table) |
+| 8 | `user5522168588157` | 厳島 362, 関ヶ原 269, 本能寺 260, 明智光秀 248, the three 「…てはいけない」3選 158–205 | since 9/12/2026: **Chuyện người nổi tiếng thế giới**, the true story of a real person known around the world, told in the third person over real photographs, made in `japan-remix-video-factory` (below the table) |
 | 12 | 家族の健康ノート `@kazoku_kenko_1` | キャサリン妃とメーガン妃 673, 地下鉄 602, 点字ブロック 508, Victoria, Margaret | Truyện 2ch gia đình A (`2ch`) |
 | 13 | (name hidden on the page) | 眞子さん・佳子さま 625, 秋篠宮プロポーズ 524, テニスコート 369, 医学部9浪 360 | since 9/12/2026: a story told in the first person as a long post (`xpost`, below the table) |
 | 14 | 命を救った決断 `@inochi_no_ketsudan` | 第3子1000万円 260, 新幹線 168, 嘘6つの方法 144, 3つの錯覚 144 | Tình huống 60 giây (`countdown`) |
 
 - The pages still show the kinds of before 8/12/2026: none of the six has a video of its kind of today yet.
-- **Channel 8 also takes the content of three videos the owner sent the same day** ("chọn 1 trong 6 kênh đó làm nội
-  dung này"; Claude chose 8): 「日本一冷酷な金貸しが言った心に刺さる深い言葉」, 「人生どん底の時ほど実は上手くいってる深すぎる
-  理由」, 「スイス人が子供に教える…お金の3原則」 — deep words, life lessons, money mindset, all in drawn pictures. Their
-  words (from the captions on the pictures), how they are made and what the script side must mind: `doodle/nguon/` of
-  `japan-remix-video-factory`. The videos themselves are not in a repository.
-- **Later the same day the owner gave channel 8 its form: a job in Japan, told by the one who does it** ("Làm về chủ đề
-  công việc ở nhật đi, ví dụ cho vay nặng lãi, làm gái, dọn xác v...vv", then "viết luật cho kênh m chọn đi, kênh đó sẽ
-  làm dạng này"): a narrator who says 私 tells what the job has shown about people, money and life, over searched
-  photographs that fill the screen, the words in the middle; no drawing. The first video is
-  `doodle/stories/kodokushi-genba` (#58 of the remix repo, the cleaner of lonely deaths' rooms); the rules of the
-  script, the pictures and the build are the first section of `CLAUDE.md` of `japan-remix-video-factory`, in Vietnamese
-  in §3.6 of `HUONG-DAN-BEN-KICH-BAN.md`. The issue title stays `[8. Tâm lý hoạt hình 2D]` (the account's label).
+- **Channel 8 is "Chuyện người nổi tiếng thế giới" since 9/12/2026, and makes nothing else** (owner, asked what channel
+  8 makes: "Chỉ chuyện người thật"; its new name "Chuyện Ng nổi tiếng thế giới", written in full in the issue title
+  `[8. Chuyện người nổi tiếng thế giới]` and its label): the true story of a real person known around the world, told in
+  the third person over real photographs of that person, after the owner's sample video (José Mujica,
+  「一国の大統領が給料を受け取らない「深すぎる」理由」). It is made in `japan-remix-video-factory` with the frame
+  `doodle/remotion/src/PersonFrame.tsx`; its rules are the first section of `CLAUDE.md` there, in Vietnamese §3.6 of
+  `HUONG-DAN-BEN-KICH-BAN.md`. Its trial `feeney-thu` was not approved for its pictures (words over faces, pictures that
+  did not show what the words said). What channel 8 was given earlier the same day was taken off with its rules: the
+  content of three sample videos of deep words and money mindset, then a job in Japan told by the one who does it (私).
+  Its one video, #58 `kodokushi-genba` of the remix repo, stays as the record under its old title
+  `[8. Tâm lý hoạt hình 2D]`.
 - **Channel 6 became a documentary of history on the same day** (the owner pasted a 95–100-second script of the script
   side about the Satsuma Rebellion, asked which of 4, 6, 8, 13 should make it — Claude said 6 —, then sent the
   10-minute documentary 「10分でわかる満州国」 with "dựng kiểu này nhưng nhanh hơn, thế này lâu quá, bỏ luật dựng cũ"):
@@ -82,7 +81,7 @@ in the list of one account, so the numbers are sure.
   the script side opens is still built (coordination rule 1), after those of the six.
 - **What each of the six needs before its first video** (9/12/2026): 4, nothing (NASA/ESA pictures Claude searches, the
   `uchu` frame fixed on 9/12/2026; its first video, #199, waits for a script of 61–65 s);
-  6, nothing (archive pictures Claude searches, the `kiroku` frame); 8, nothing (the photo frame of `doodle/`, first video #58 of the remix repo); 13, nothing (the `xpost` frame,
+  6, nothing (archive pictures Claude searches, the `kiroku` frame); 8, nothing (the frame `PersonFrame.tsx` of the remix repo; the owner looks at the sheet of pictures before the render); 13, nothing (the `xpost` frame,
   fixed on 9/12/2026, illustrations Claude searches); 12 and 14, nothing in the machine — their frames work,
   and their trials of 8/12/2026 still wait for the owner's word, so the first video is built as the trial looks; 14 is
   best with 16–20 pictures made for the story (`stories/media/<name>/01.jpg`…), else Claude searches.
@@ -135,7 +134,7 @@ in the list of one account, so the numbers are sure.
 | 5 | `[5. Review hoạt hình A]` anime reviews | news | `band`, `full` | cuts of the video the owner sends |
 | 6 | `[6. Thế chiến 2]` (the account's label) since 9/12/2026: a calm documentary of history, 90–100 s | news | **`kiroku`** (9/12/2026) | real archive pictures Claude searches (`wiki:`, `jps:`, `web:`), each at most 5 s, fitting the words read |
 | 7 | `[7. Truyện bảng tin]` a story told on a thread board | news | **`bbs`** (new) | nothing: the board is drawn by the machine |
-| 8 | `[8. Tâm lý hoạt hình 2D]` since 9/12/2026: a job in Japan told by the one who does it (私) — deep words, life lessons, money | **remix** | the photo frame of the `doodle` kit (`doodle/stories/<name>/story.json`) | photographs Claude searches |
+| 8 | `[8. Chuyện người nổi tiếng thế giới]` since 9/12/2026: the true story of a real person known around the world, told in the third person | **remix** | `PersonFrame.tsx` of the `doodle` kit (`doodle/stories/<name>/story.json`) | real photographs of the person, Claude searches |
 | 9 | `[9. Chuyện thật ít người biết 3選]` | news | `showa` (block 9) | real photographs Claude searches |
 | 10 | `[10. Review hoạt hình B]` to compare with 5 | news | as 5 | cuts of the video the owner sends |
 | 11 | `[11. Review phim B]` crime films, true stories | news | as 2 | cuts of the video the owner sends |
@@ -436,11 +435,12 @@ The issue says which video of the box the story is cut from (the file's name).
 
 **Channel 9** (`showa`) and **channel 1**: as their blocks below say (block 9; blocks 1 and 7H). **Channel 8** is made
 in `japan-remix-video-factory` (the first section of its `CLAUDE.md`): the script side pushes
-`doodle/stories/<name>/story.json` (`title`, `issue`, `pace`, `lines`: each `{"text": …}` with an optional `"say"` and
-`"end": true` on the last line of a part) and `doodle/stories/<name>/caption.txt` there, opens the issue in that repo
-with the same tool, and measures with `python tools/readings.py doodle/stories/<name>` (63–64 s, as everywhere). What
-a channel-8 script must be since 9/12/2026 (one job, a narrator who says 私, no title read as the hook, the model
-`kodokushi-genba`): the section "The script of a channel-8 video" of that file.
+`doodle/stories/<name>/story.json` (`title`, `issue`, `pace`, `card`: the rows of the white title card, `keys`: the
+words in red, `lines`: each `{"text": …}` with an optional `"say"` and `"end": true` on the last line of a part) and
+`doodle/stories/<name>/caption.txt` there, opens the issue in that repo with the same tool, and measures with `python
+tools/readings.py doodle/stories/<name>` (63–64 s, as everywhere). What a channel-8 script must be since 9/12/2026 (a
+real person known around the world, told in the third person, the first line the title read over the white card,
+nothing of a named person made up or told wrong): the section "The script of a channel-8 video" of that file.
 
 ### What Claude could not do on 8/12/2026
 - **The boxes of channels 1, 2, 4, 6, 10 and 11 do not exist yet, and the boxes of 3, 5 and 9 are published** (anyone
