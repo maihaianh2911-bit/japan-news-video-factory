@@ -25,12 +25,12 @@ def main():
     intervals = [(index * half, (index + 1) * half) for index in range(len(beats))]
     captions = [Caption(start, end, caption_chunks(beat.lines[0])[0]) for beat, (start, end) in zip(beats, intervals)]
     use_keywords(release.keywords)
-    for name in ("news", "paper", "story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "countdown", "kiroku", "uchu"):
+    for name in ("news", "paper", "story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "countdown", "kiroku", "uchu", "xpost"):
         folder = out / name
         folder.mkdir(parents=True, exist_ok=True)
         scene_beats, scene_release = beats, release
         if name in ("story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa",
-                    "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "countdown", "kiroku", "uchu"):   # the first line printed big as a quote, a test tone as the music
+                    "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "countdown", "kiroku", "uchu", "xpost"):   # the first line printed big as a quote, a test tone as the music
             tone = folder / "tone.ogg"
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "sine=frequency=330:duration=2",
                             "-c:a", "libvorbis", str(tone)], check=True)
@@ -51,6 +51,9 @@ def main():
             if name == "uchu":   # the purple tag, the hook in the middle, then a scene with its big label at the top
                 scene_beats = [scene_beats[0], replace(scene_beats[1], value="約64光年"), *scene_beats[2:]]
                 scene_release = replace(scene_release, kicker="宇宙の不思議")
+            if name == "xpost":   # the long post: its title on top, every line a paragraph, no picture
+                scene_release = replace(scene_release, masthead="亡くなった同級生を41人目の卒業生にした話",
+                                        extra={"cast": {}, "clock": None})
             if name == "countdown":   # the clock over the full-screen frame
                 scene_release = replace(scene_release, extra={"cast": {}, "clock": 60})
             if name in ("square", "mochi"):   # its title: a real line of the story, up to 3 rows

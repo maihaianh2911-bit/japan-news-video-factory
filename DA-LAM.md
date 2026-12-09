@@ -78,14 +78,15 @@ Phim hình sự, chuyện thật; cắt từ video chủ kênh gửi. Đọc c�
 
 ### Kênh 12 — Truyện 2ch gia đình A (từ 8/12/2026) (0 video)
 
-Tự dựng, khung `2ch` (kênh ở lại beta). Đọc cả bảng kênh 13.
+Tự dựng, khung `2ch` (kênh ở lại beta). Đọc cả bảng kênh 13 (ngày 8/12/2026 kênh 13 cũng làm `2ch`).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-### Kênh 13 — Truyện 2ch gia đình B (từ 8/12/2026) (0 video)
+### Kênh 13 — Truyện 2ch gia đình B (tên tài khoản; từ 9/12/2026: truyện tự kể như một bài đăng dài) (0 video)
 
-Như kênh 12, để so sánh. Đọc cả bảng kênh 12.
+Từ 9/12/2026 (chủ kênh gửi video mẫu 「亡くなった同級生を41人目の卒業生にした話」, Claude chọn kênh 13): người trong chuyện
+tự kể (私), chữ đen trên nền trắng như một bài đăng, khung `xpost`. Đọc cả bảng kênh 12.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -426,4 +427,5 @@ _Chưa có video nào._
 
 ## Bản thử, bản mẫu (không tính là video)
 
-`2026-12-08-thu-bbs-3man`, `2026-12-08-thu-2ch-gibo`, `2026-12-08-thu-countdown-shuden` (bản thử 3 khung mới, 8/12/2026), #1 日銀が利上げ, `2026-11-25-test-voice-himari`, `2026-11-25-test-voice-no7`, `2026-11-25-test-voice-samples`, `mau-boj`
+`2026-12-08-thu-bbs-3man`, `2026-12-08-thu-2ch-gibo`, `2026-12-08-thu-countdown-shuden` (bản thử 3 khung mới, 8/12/2026),
+`2026-12-09-thu-xpost-41nin` (bản thử khung `xpost` của kênh 13, 9/12/2026, chữ của video mẫu chủ kênh gửi), `2026-12-09-thu-xpost-anh` (bản thử thứ hai, được chủ kênh chốt: chữ hiện theo giọng, mỗi câu một tranh nhảy ra), #1 日銀が利上げ, `2026-11-25-test-voice-himari`, `2026-11-25-test-voice-no7`, `2026-11-25-test-voice-samples`, `mau-boj`

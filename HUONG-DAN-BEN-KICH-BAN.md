@@ -5,7 +5,7 @@ File này nằm ở gốc repo `japan-news-video-factory` (`HUONG-DAN-BEN-KICH-B
 `CLAUDE.md` của repo `japan-remix-video-factory`. Khi một khung đổi cách ghi, Claude sửa cả hai nơi.
 
 Ba khung mới (`bbs`, `2ch`, `countdown`) đang chờ chủ kênh duyệt trên ba bản thử ngày 8/12/2026; chủ kênh đổi gì thì
-file này được sửa theo.
+file này được sửa theo. Khung `xpost` của kênh 13 đã được chủ kênh chốt ngày 9/12/2026 (mục 3.9).
 
 ## 0. Từ 9/12/2026: tập trung sản xuất 6 kênh — 4, 6, 8, 12, 13, 14
 
@@ -18,7 +18,7 @@ khoản theo các video trên trang (`python tools/video_issue.py --list` đánh
 | 6 | あの日の昭和 `@anohi_showa12` | Từ 9/12/2026: tài liệu lịch sử trầm tĩnh, nhiều số liệu, có cú chốt ngược, **90–100 giây** — khung `kiroku` (mục 3.7) | không cần gì: ảnh tư liệu Claude tìm (video mẫu #198, chiến tranh Tây Nam) |
 | 8 | `user5522168588157` | Từ 9/12/2026: một nghề ở Nhật, người làm nghề tự kể (xưng 私) — lời sâu sắc, bài học, tiền bạc; ảnh tìm được — repo `japan-remix-video-factory` (mục 3.6) | không cần gì: có kịch bản là dựng (video mẫu #58) |
 | 12 | 家族の健康ノート `@kazoku_kenko_1` | Truyện 2ch gia đình A — khung `2ch` (mục 3.2) | không cần gì |
-| 13 | (tên bị che trên ảnh) | Truyện 2ch gia đình B — khung `2ch` (mục 3.2) | không cần gì |
+| 13 | (tên bị che trên ảnh) | Từ 9/12/2026: truyện tự kể (私) như một bài đăng dài trên mạng xã hội — khung `xpost` (mục 3.9) | không cần gì: có kịch bản là dựng |
 | 14 | 命を救った決断 `@inochi_no_ketsudan` | Tình huống 60 giây — khung `countdown` (mục 3.3) | tốt nhất 16–20 tranh vẽ riêng cho bài; không có thì Claude tìm ảnh |
 
 Trang của 6 tài khoản vẫn là nội dung cũ (trước 8/12/2026): chưa kênh nào có video loại mới. Phiếu của 6 kênh này được
@@ -64,12 +64,13 @@ Mọi video đọc bằng một giọng nam 青山龍星; các nhân vật đư�
 | 10 | Review hoạt hình B | news | như kênh 5 | như kênh 5 |
 | 11 | Review phim B | news | như kênh 2 | như kênh 2 |
 | 12 | Truyện 2ch gia đình A | news | `2ch` | máy tự vẽ bảng thoại |
-| 13 | Truyện 2ch gia đình B | news | `2ch` | máy tự vẽ bảng thoại |
+| 13 | Truyện 2ch gia đình B (tên tài khoản; từ 9/12/2026 làm dạng bài đăng) | news | `xpost` (mục 3.9) | chữ đen trên nền trắng, tranh minh hoạ nhảy ra theo câu (Claude tìm) |
 | 14 | Tình huống 60 giây | news | `countdown` | ảnh phủ kín màn hình (có người đưa, hoặc Claude tìm) |
 
-Máy chặn (báo `WRONG CHANNEL?`) khi: `bbs` không nằm ở phiếu kênh 7; `2ch` không ở kênh 12/13; `countdown` không ở
-kênh 14; `showa` không ở kênh 9; `kiroku` không ở kênh 6; `uchu` không ở kênh 4; kênh 1 thiếu một trong ba con dấu `皇室の物語` / `皇室の話題` / `皇室秘話`; kịch bản
-kênh 8 đẩy nhầm sang repo news. Các cặp kênh giống nhau (3–4, 5–10, 2–11, 12–13) máy không phân biệt: số kênh trên
+Máy chặn (báo `WRONG CHANNEL?`) khi: `bbs` không nằm ở phiếu kênh 7; `2ch` không ở kênh 12; `xpost` không ở kênh
+13; `countdown` không ở kênh 14; `showa` không ở kênh 9; `kiroku` không ở kênh 6; `uchu` không ở kênh 4; kênh 1 thiếu
+một trong ba con dấu `皇室の物語` / `皇室の話題` / `皇室秘話`; kịch bản kênh 8 đẩy nhầm sang repo news. Các cặp kênh giống nhau
+(3–4, 5–10, 2–11) máy không phân biệt: số kênh trên
 phiếu chính là tài khoản đăng.
 
 ## 3. Mẫu file kịch bản của từng khung
@@ -111,7 +112,7 @@ Phần chung của mọi file ở repo news:
   `"strong": true` (cả bài in đỏ — dùng cho cú lật của chuyện).
 - Người mở thread (`スレ主`, `イッチ`, `投稿者`) tự in màu đỏ, người khác màu xanh. Không cần `headline`, `label`.
 
-### 3.2 Kênh 12, 13 — `2ch` (truyện 2ch gia đình)
+### 3.2 Kênh 12 — `2ch` (truyện 2ch gia đình)
 
 ```json
 {"title": "…", "date": "2026-12-09", "stage": "script", "issue": 202, "style": "2ch",
@@ -351,6 +352,53 @@ File: `doodle/stories/<tên>/story.json` và `doodle/stories/<tên>/caption.txt`
   vật dựng, nguồn con số), dòng hashtag có `#shorts`, dòng cuối:
   `声：VOICEVOX:青山龍星　画像：ウェブ上の写真（出典は credits.txt）`. Dòng 「※一部の画像はAIで生成したイメージです。」
   do Claude thêm sau khi chọn ảnh (bên kịch bản chưa biết ảnh).
+
+### 3.9 Kênh 13 — `xpost` (truyện tự kể như một bài đăng dài, chốt ngày 9/12/2026)
+
+Ngày 9/12/2026 chủ kênh gửi video mẫu 「亡くなった同級生を41人目の卒業生にした話」 (197 giây, chữ đen trên nền trắng như
+một bài đăng dài trên X, chỉ có nhạc piano) và bảo chọn kênh 4 hoặc 13; Claude chọn 13. Khung được chốt cùng ngày sau
+hai bản thử (chủ kênh: *"Chốt, cho ảnh chuyển động nhẹ, kiểu phóng to ấy"*). **Mục này là toàn bộ luật riêng của kênh
+13**; luật của khung `2ch` (mục 3.2) chỉ là của kênh 12. Tên phiếu vẫn là `[13. Truyện 2ch gia đình B]` (tên tài khoản).
+
+```json
+{"title": "…", "date": "2026-12-10", "stage": "script", "issue": 205, "style": "xpost",
+ "masthead": "亡くなった同級生を41人目の卒業生にした話",
+ "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}, "voice": 2.4,
+ "fx": {"motion": true, "text": true, "enhance": true},
+ "scenes": [
+  {"lines": [
+    "修学旅行の帰りのバスで、先生が突然こう言った。",
+    "「この中に卒業できない人がいます」",
+    "高3の10月。沖縄への修学旅行、その最終日だった。空港へ向かう高速道路の上。"]},
+  {"lines": [
+    "バスが静まり返った。全員の眠気が一瞬で消えた。",
+    "「え、誰？」",
+    "「俺か？」"]}]}
+```
+
+- **Nội dung**: một chuyện của người thường, người trong chuyện tự kể (xưng 私), viết như một bài đăng — như video mẫu.
+- `masthead`: tiêu đề bài đăng, **tối đa 45 chữ**, kiểu 「…した話」. Hiện to, chữ đen đậm ở trên cùng ngay từ khung hình
+  đầu (cỡ 72, 2 hàng; dài hơn thì chữ nhỏ lại thành 3 hàng). **Máy không đọc tiêu đề**: giọng bắt đầu từ dòng đầu của
+  `lines`, nên dòng đầu vẫn phải là câu hook (luật chung 12).
+- **Mỗi dòng của `lines` là một đoạn** (giữa hai đoạn có khoảng trống). Trong một dòng, **mỗi câu (hết ở 。！？) nằm trên
+  một hàng riêng**; câu dài hơn một hàng (khoảng 19 chữ) thì máy xuống hàng sau dấu 、 (nếu không tốn thêm hàng), không
+  thì giữa hai cụm từ. Vậy: các câu đi liền nhau thì để chung một dòng (như 「高3の10月。沖縄への…。空港へ…。」 ở trên),
+  câu thoại 「…」 để một dòng riêng — đúng như video mẫu.
+- **Chữ chảy ra theo giọng đọc** (chủ kênh: *"đọc đến đâu chữ hiện đến đây"*): đọc tới chữ nào hiện chữ đó, từ trái
+  sang phải, mép chữ mờ dần; giọng ngừng thì chữ ngừng.
+- **Mỗi cảnh là một bài đăng**: sang cảnh mới thì trang được xoá, hiện bài mới với số bình luận / chia sẻ / thích / lưu
+  mới (máy tự vẽ cho giống bài đăng; không có tên, tài khoản hay logo mạng xã hội nào). Một trang chứa khoảng 6 hàng
+  (phần dưới là tranh); cảnh dài hơn thì máy tự sang trang mới ở chỗ giữa hai dòng. Một video 64 giây nên có khoảng
+  4–6 cảnh, mỗi cảnh một nhịp của chuyện.
+- **Tranh minh hoạ, video nào cũng có**: tranh nhảy ra trong khung bo góc dưới bài đăng đúng lúc giọng đọc tới câu đó,
+  rồi phóng to dần cho tới khi tranh sau thay; khoảng 3–5 giây một tranh (16–20 tranh cho video 64 giây, tối đa 10 tranh
+  một cảnh, không tranh nào dùng hai lần). **Claude tìm và thêm tranh, bên kịch bản không cần ghi gì.** Chuyện là của
+  người thường nên dùng tranh vẽ hoặc ảnh đồ vật, nơi chốn, không dùng ảnh thật của người thường (nhất là học sinh).
+- Không có `who`, `kicker`, `headline`, `label` (máy báo lỗi nếu có `who`). `keywords` không bắt buộc: có thì in đỏ
+  (video mẫu không có).
+- Một giọng 青山龍星 đọc hết, cả câu thoại; nhạc piano nhẹ. Độ dài vẫn 61–65 giây, đo bằng `tools/readings.py`.
+- Bản thử khung (chỉ để xem khung, không đăng): `stories/2026-12-09-thu-xpost-41nin.json` (36,7 giây, nguyên chữ 3 trang
+  đầu của video mẫu) và `stories/2026-12-09-thu-xpost-anh.json` (8,4 giây, 4 câu đầu, mỗi câu một tranh — bản được chốt).
 
 ## 4. Caption (repo news): `captions/<tên>.txt`
 

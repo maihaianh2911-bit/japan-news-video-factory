@@ -24,7 +24,7 @@ STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "sce
               "max_seconds"}
 STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide", "album", "magazine", "jidai", "goods",
           "kami", "nazo", "jiken", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "bbs", "2ch",
-          "countdown", "kiroku", "uchu")
+          "countdown", "kiroku", "uchu", "xpost")
 # "uchu" (channel 4, owner 9/12/2026, sending two space shorts: "dạng này dựng đc ko, nếu đc thì làm cho kênh 4"): the
 # planet over a starfield; a picture's "note" (or a scene's "value") stands big at the top: a name, a figure.
 # "kiroku" (channel 6, owner 9/12/2026: "dựng kiểu này nhưng nhanh hơn, thế này lâu quá, bỏ luật dựng cũ"): the calm
@@ -36,6 +36,9 @@ NOTE_MOST = 24   # characters of a picture's note
 # speakers) put posts on a board: a line carries "who" (and "post", "reply", "tag", "strong"). "countdown" (channel
 # 14, a 60-second situation) is the full-screen frame with a clock: the story carries "clock".
 TALK_STYLES = ("bbs", "2ch")
+# "xpost" (channel 13 since 9/12/2026): a long post on a white page, no speakers' names: every line is a paragraph of
+# the post, read by the one voice. Its pictures pop in a card under the post, each with the line it goes with ("line").
+TEXT_STYLES = TALK_STYLES + ("xpost",)   # the frames drawn by the machine: no headline needed, no quote over a picture
 # The stages of a story. "script" (8/12/2026): the script side pushed the story with its caption and its issue; the
 # machine only checks it. Claude then adds the searches (stage "find") and the picks (stage "render").
 STAGES = ("script", "find", "render")
@@ -45,7 +48,7 @@ SCENE_KEYS = {"label", "headline", "lines", "value", "evidence", "photo", "cut",
               "product"}
 LINE_KEYS = {"text", "say", "quote", "sound", "who", "post", "reply", "tag", "strong"}
 QUOTE_MOST = 56   # characters of a quote line: 4 rows (owner, 21/11/2026: 3 rows, 42; 25/11/2026: "Cho phép kể hết ý chứ k ép xuống 3 dòng")
-PHOTO_KEYS = {"pick", "focus", "fit", "move", "tone", "depth", "start", "seconds", "enhance", "note"}
+PHOTO_KEYS = {"pick", "focus", "fit", "move", "tone", "depth", "start", "seconds", "enhance", "note", "line"}
 FX_KEYS = {"motion", "depth", "text", "face", "enhance", "gentle"}
 TONES = ("sepia", "mono", "color")
 MUSIC_KEYS = {"pick", "volume", "start"}
@@ -150,10 +153,10 @@ def picks_of(scene):
     return picks
 
 
-def check_photos(photo, where, searches):
+def check_photos(photo, where, searches, most=4):
     if isinstance(photo, list):
-        if not 1 <= len(photo) <= 4:
-            return [f'{where}: "photo" as a list must have 1 to 4 pictures, got {len(photo)}']
+        if not 1 <= len(photo) <= most:
+            return [f'{where}: "photo" as a list must have 1 to {most} pictures, got {len(photo)}']
         return [problem for number, item in enumerate(photo, 1)
                 for problem in check_photo(item, f"{where}, picture {number}", searches)]
     return check_photo(photo, where, searches)
@@ -183,6 +186,9 @@ def check_photo(photo, where, searches):
     if "note" in photo and (not isinstance(photo["note"], str) or not 0 < len(photo["note"].strip()) <= NOTE_MOST):
         problems.append(f'{where}: "note" is what the picture shows, printed small at its left in the "kiroku" frame '
                         f'and big at the top in the "uchu" frame ({NOTE_MOST} characters at most), got {photo["note"]!r}')
+    if "line" in photo and (not isinstance(photo["line"], int) or isinstance(photo["line"], bool) or photo["line"] < 0):
+        problems.append(f'{where}: "line" (the line of the scene, from 0, the picture pops in with) must be a whole '
+                        f'number from 0, got {photo["line"]!r}')
     if "enhance" in photo and not isinstance(photo["enhance"], bool):
         problems.append(f'{where}: "enhance" must be true or false (false: this picture is left as it is, not lit '
                         f'and not enlarged), got {photo["enhance"]!r}')
@@ -199,6 +205,25 @@ def check_photo(photo, where, searches):
                              or not 0 <= photo[key] <= most or (key == "seconds" and photo[key] < 1)):
             problems.append(f'{where}: "{key}" must be a number of seconds (of a clip), got {photo[key]!r}')
     problems += move_problems(photo, where)
+    return problems
+
+
+def line_problems(picks, scene, frame, where):
+    """"line" says which line of the scene an "xpost" picture pops in with: only in that frame, a line the scene has,
+    one picture a line."""
+    lines = [pick["line"] for pick in picks if isinstance(pick, dict) and isinstance(pick.get("line"), int)
+             and not isinstance(pick.get("line"), bool)]
+    if not lines:
+        return []
+    if frame != "xpost":
+        return [f'{where}: "line" (the line a picture pops in with) is for the "xpost" frame only']
+    problems = []
+    count = len(scene.get("lines") or [])
+    for line in lines:
+        if line >= count:
+            problems.append(f'{where}: a picture pops in with line {line}, but the scene has {count} lines (from 0)')
+    if len(set(lines)) < len(lines):
+        problems.append(f'{where}: two pictures pop in with the same line')
     return problems
 
 
@@ -245,6 +270,7 @@ def validate(data, name=None):
         if data.get("style") != "band":
             problems.append('"host" works with "style": "band" only')
     talk = data.get("style") in TALK_STYLES
+    drawn = data.get("style") in TEXT_STYLES
     cast = data.get("cast")
     if cast is not None:
         if not talk:
@@ -258,7 +284,7 @@ def validate(data, name=None):
             problems.append('"clock" (the seconds the clock counts down from) belongs to the "countdown" style')
         if not isinstance(clock, int) or isinstance(clock, bool) or not 10 <= clock <= 180:
             problems.append(f'"clock": the seconds the clock counts down from, a whole number from 10 to 180, got {clock!r}')
-    if data.get("style") in ("square", "mochi", "bbs", "2ch"):   # a real line of the story, up to 3 rows on top
+    if data.get("style") in ("square", "mochi", "bbs", "2ch", "xpost"):   # a real line of the story, up to 3 rows on top
         if isinstance(data.get("masthead"), str) and len(data["masthead"]) > 45:
             problems.append(f'"masthead": the title on top of the "{data.get("style")}" frame, 45 characters at most, got '
                             f'{len(data["masthead"])}')
@@ -337,7 +363,7 @@ def validate(data, name=None):
         if points is not None and (not isinstance(points, list) or not 1 <= len(points) <= 3 or not all(
                 isinstance(point, str) and 1 <= len(point) <= 16 for point in points)):
             problems.append(f'{where}: "points" is a list of 1 to 3 short texts (16 characters at most), got {points!r}')
-        problems += text_problem(scene.get("headline"), f'{where}: "headline"', required=not talk)
+        problems += text_problem(scene.get("headline"), f'{where}: "headline"', required=not drawn)
         for key in ("label", "value", "evidence", "era"):
             problems += text_problem(scene.get(key), f'{where}: "{key}"', required=False)
         lines = scene.get("lines")
@@ -365,7 +391,9 @@ def validate(data, name=None):
                 else:
                     problems += text_problem(line, at)
         if "photo" in scene:
-            problems += check_photos(scene["photo"], where, searches)
+            problems += check_photos(scene["photo"], where, searches,   # "xpost": a picture a line or so
+                                     10 if data.get("style") == "xpost" else 4)
+            problems += line_problems(picks_of(scene), scene, data.get("style"), where)
             if data.get("style") == "uchu" and scene.get("value"):   # both stand big at the top of the frame
                 shown = scene["photo"] if isinstance(scene["photo"], list) else [scene["photo"]]
                 if any(isinstance(photo, dict) and photo.get("note") for photo in shown):
@@ -488,7 +516,7 @@ def hook_warnings(data):
     scenes = data.get("scenes")
     if not data.get("fx") or not isinstance(scenes, list) or not scenes or not isinstance(scenes[0], dict):
         return []
-    if data.get("style") in TALK_STYLES:   # the board frames print no quote over a picture
+    if data.get("style") in TEXT_STYLES:   # the board frames and the post print no quote over a picture
         return []
     warnings = []
     for number, scene in enumerate(scenes, 1):
@@ -572,8 +600,8 @@ def without_picture(data):
 
 def report_without_picture(data):
     missing = without_picture(data)
-    if data.get("style") in TALK_STYLES and len(missing) == len(data["scenes"]):
-        print("No pictures: the board of the frame is drawn by the machine.")
+    if data.get("style") in TEXT_STYLES and len(missing) == len(data["scenes"]):
+        print("No pictures: the board or the post of the frame is drawn by the machine.")
         return
     if not missing:
         print("Every scene has a picture.")
@@ -646,8 +674,9 @@ def load_story(path, pictures=None):
                 raise StoryError(f"Scene {index + 1} picks picture {picks[0]['pick']}, but no find folder with "
                                  "index.json was given (--pictures)")
             photos[index] = []
-            for pick in picks:
+            for order, pick in enumerate(picks):
                 entry = found[pick["pick"]]
+                line = pick.get("line", order * len(lines) // len(picks))   # "xpost": the line it pops in with
                 tone = pick.get("tone", "color")
                 if entry.get("clip"):   # a clip of the repository (file:…mp4, news/clips.py)
                     clip = Clip(Path(pictures) / entry["clip"], pick.get("start", 0.0))
@@ -656,7 +685,7 @@ def load_story(path, pictures=None):
                                                entry.get("artist") or "Wikimedia Commons", entry.get("license", ""),
                                                entry.get("license_url", ""), tuple(pick.get("focus", (0.5, 0.5))),
                                                pick.get("fit", "cover"), pick.get("move", ""), False,
-                                               clip=clip, tone=tone, role=pick.get("role", "")))
+                                               clip=clip, tone=tone, role=pick.get("role", ""), line=line))
                     continue
                 if entry["file"].endswith(".mp4"):   # a clip: cut to the picture box of the frame, around its focus
                     from .render import W, box_height
@@ -668,7 +697,7 @@ def load_story(path, pictures=None):
                                                entry["title"].removeprefix("File:"),
                                                entry.get("artist") or "Wikimedia Commons", entry.get("license", ""),
                                                entry.get("license_url", ""), (0.5, 0.5), "cover", "hold", False,
-                                               footage, role=pick.get("role", "")))
+                                               footage, role=pick.get("role", ""), line=line))
                     continue
                 with Image.open(Path(pictures) / entry["file"]) as original:
                     image = ImageOps.exif_transpose(original).convert("RGB")
@@ -681,7 +710,8 @@ def load_story(path, pictures=None):
                                            entry.get("artist") or "Wikimedia Commons", entry.get("license", ""),
                                            entry.get("license_url", ""), tuple(pick.get("focus", (0.5, 0.5))),
                                            pick.get("fit", "cover"), pick.get("move", ""), pick.get("depth", True),
-                                           source=source, role=pick.get("role", ""), note=pick.get("note", "")))
+                                           source=source, role=pick.get("role", ""), note=pick.get("note", ""),
+                                           line=line))
     return release, beats, photos
 
 
