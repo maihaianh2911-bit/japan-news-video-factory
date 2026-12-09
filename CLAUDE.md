@@ -393,11 +393,17 @@ common rules hold beside them. What the script side pushes (no searches, picture
   5. **animations drawn in code** (`tools/uchu_anim/`, Remotion), where a motion or a figure is told: an orbit (`kidou`,
      the trial), a size or a distance growing, a figure counting up, wind or rain across a planet. **3–4 a video**, each
      at most 5 s, drawn on the frame's own sky from the story's own agency picture (`python tools/uchu_anim/prep.py
-     <picture>`, then `bash tools/uchu_anim/render.sh <composition> stories/media/<story>/<name>.mp4`, about 20 s a
-     clip; `npm install` in the folder once). A clip is asked for as `file:…mp4`, picked with its `note` and `"move":
-     "hold"` (it moves by itself), and credited in `<name>.credit.txt` (the picture it is drawn from, then
-     「コードで描画（Remotion）」). A new animation is a new composition in `tools/uchu_anim/src/` (`Root.tsx`). The real
-     pictures stay the most of the video;
+     <picture>`, then `bash tools/uchu_anim/render.sh <composition> stories/media/<story>/<name>.mp4
+     --props='{"seconds": 3.6}'`, about 20 s a clip; `npm install` in the folder once). `seconds` is the clip's length
+     (4.5 by default, 5 at most): the time its picture has on screen and a little more, since a clip shorter than its
+     place is slowed down. The compositions so far: `kidou` (the camera draws back from the planet to its star and the
+     orbit; the trial, then #199 for 「1年は2日あまり」), `katagawa` (one face always to the star: the day side glows
+     with heat, the other stays black), `kaze` (wind streaks racing across the planet from the day side to the night
+     side), `ame` (molten glass driving sideways through a stormy blue sky, no planet). A clip is asked for as
+     `file:…mp4`, picked with its `note` and `"move": "hold"` (it moves by itself), and credited in
+     `<name>.credit.txt` (the picture it is drawn from, then 「コードで描画（Remotion）」). A new animation is a new
+     composition in `tools/uchu_anim/src/` (`Root.tsx`; `common.tsx` holds the sky, the planet disc and a seeded
+     random). The real pictures stay the most of the video;
   6. **an AI picture** only for what none of these shows (common rule 14, the ※ line in the caption).
 - **Each picture at most 5 seconds, fitting the words read while it is on screen, none twice** (rule (b)). The
   pictures of a scene share its time equally (`Scene.lengths`): one picture a line when the lines are of about the same

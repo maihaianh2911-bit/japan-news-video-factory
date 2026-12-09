@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 
 // "kidou" (orbit): the camera starts close on the planet (public/planet.png) and draws back until its orange star
 // and its orbit are seen; the planet runs round the star very close to it and passes in front of it (a transit, the
@@ -124,11 +124,12 @@ const Planet: React.FC<{theta: number}> = ({theta}) => {
 
 export const Kidou: React.FC = () => {
   const frame = useCurrentFrame();
-  const theta = rad(interpolate(frame, [0, 135], [-30, 200]));
+  const {durationInFrames: last} = useVideoConfig();   // the whole orbit runs over the clip, however long it is
+  const theta = rad(interpolate(frame, [0, last], [-30, 200]));
   const pulled = interpolate(frame, [3, 60], [0, 1], {
     extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic),
   });
-  const scale = Math.pow(7, 1 - pulled) * Math.pow(1.3, pulled) * interpolate(frame, [60, 135], [1, 1.06], {
+  const scale = Math.pow(7, 1 - pulled) * Math.pow(1.3, pulled) * interpolate(frame, [60, Math.max(61, last)], [1, 1.06], {
     extrapolateLeft: 'clamp', extrapolateRight: 'clamp',
   });
   const planet = place(theta);
