@@ -7376,5 +7376,22 @@
     "seconds": 3.3
    }
   ]
+ },
+ {
+  "k": 43,
+  "query": "file:stories/media/2026-12-09-hd189733b/chandra.jpg",
+  "results": [
+   {
+    "title": "chandra.jpg",
+    "page": "",
+    "width": 1180,
+    "height": 1830,
+    "license": "",
+    "license_url": "",
+    "artist": "X-ray: NASA/CXC/SAO/K. Poppenhaeger et al; Illustration: NASA/CXC/M. Weiss (Public domain)",
+    "description": "composed from other pictures: stories/media/2026-12-09-hd189733b/chandra.jpg",
+    "file": "43-1.jpg"
+   }
+  ]
  }
 ]
