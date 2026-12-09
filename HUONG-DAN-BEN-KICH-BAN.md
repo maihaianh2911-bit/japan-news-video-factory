@@ -352,6 +352,23 @@ File: `doodle/stories/<tên>/story.json` và `doodle/stories/<tên>/caption.txt`
   `声：VOICEVOX:青山龍星　画像：ウェブ上の写真（出典は credits.txt）`. Dòng 「※一部の画像はAIで生成したイメージです。」
   do Claude thêm sau khi chọn ảnh (bên kịch bản chưa biết ảnh).
 
+**Từ 9/12/2026 kênh 8 nhận thêm dạng "chuyện người thật", kể ở ngôi thứ ba** (chủ kênh gửi video mẫu José Mujica
+「一国の大統領が給料を受け取らない「深すぎる」理由」 cùng kịch bản Chuck Feeney, rồi: *"tạm thời chốt kênh, kịch bản sau
+sẽ cải thiện phần hình ảnh hơn"*). Khung `doodle/remotion/src/PersonFrame.tsx` của repo remix: khung tiêu đề nền trắng
+chữ Mincho đen ở câu đầu, ảnh phủ kín màn hình, phụ đề Mincho trắng, chữ quan trọng màu đỏ viền trắng. Bên kịch bản gửi
+thêm:
+- **Câu tiêu đề cho khung mở đầu**, chữ nào in nhỏ thì đặt trong `{}` (ví dụ 「一国{の}大統領{が}」).
+- **Những cụm tô đỏ** (mặc định: câu trích trong 「」).
+- **Sự thật đúng về người thật**: không bịa hay kể sai sự việc, lời nói của người có tên (ví dụ Feeney mất ngày
+  9/10/2023 chứ không phải năm 2020; ông giữ bí mật việc cho tiền đến năm 1997, không phải suốt 38 năm).
+- Tiếng Nhật, 63–64 giây như mọi kênh.
+
+Bản thử `feeney-thu` chưa được duyệt (*"Video tao gửi cho m đâu có chuyện chữ che mất mặt nhân vật như vậy, hơn nữa ảnh
+và cảnh cũng k đúng"*). Vì vậy ảnh của dạng này phải: mặt nhân vật ở nửa trên màn hình, ảnh nửa người hoặc cả người
+như video mẫu, không dùng ảnh cận mặt to kín màn hình; câu nào cũng có ảnh đúng điều câu đó nói (nói đồng hồ 1.500 yên
+thì thấy đồng hồ rẻ trên cổ tay, nói đi tàu thì thấy ông lão trên tàu). Câu nào khó tìm ảnh (người ít ảnh như Feeney),
+bên kịch bản nên ghi gợi ý cảnh vào phiếu.
+
 ## 4. Caption (repo news): `captions/<tên>.txt`
 
 ```
