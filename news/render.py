@@ -58,6 +58,7 @@ class Style:
     talk: str = ""                 # "bbs" / "2ch": a board that fills post by post (news/talk.py)
     countdown: bool = False        # "countdown": the "sengoku" frame with a clock counting down at the top
     kiroku: bool = False           # "kiroku": channel 6's calm documentary (a year tag, a red label, a dark caption box)
+    uchu: bool = False             # "uchu": channel 4's space explainer (a starfield, the planet whole, a big label on top)
 
 
 STYLES = {
@@ -214,6 +215,13 @@ STYLES["countdown"] = replace(STYLES["sengoku"], countdown=True)
 # scene opens on a title card (its headline the question, the kicker small in gold, the masthead big, its era spaced
 # in gold); a scene with a "value" opens on a card over its darkened picture (an event and its date, or a figure).
 STYLES["kiroku"] = replace(STYLES["nazo"], kiroku=True, value="#e2c27a", accent="#c62f2b", tag="#c62f2b")
+# "uchu" (channel 4, owner, 9/12/2026, sending two space shorts, 「ピンク色の惑星わたあめ惑星」 and 「地球の台風と木星の嵐」:
+# "dạng này dựng đc ko, nếu đc thì làm cho kênh 4"): their look in our frame. The picture as it is (no grade): a picture
+# that fills the frame, or a planet shown whole ("fit": "contain") over a black starfield, its edges melting into it;
+# what the picture shows (its "note": the name of the planet, a figure) big in white mincho at the top, the story's
+# keywords in red; the story's kicker in a purple tag at the top left; the hook big in the middle (white, keywords
+# red); the captions white mincho with a dark outline under the middle, short. The "nazo" frame underneath.
+STYLES["uchu"] = replace(STYLES["nazo"], uchu=True, value="#ffffff", accent="#e3262c", tag="#5b2a86", tag_text="#ffffff")
 style = STYLES["news"]
 KEYWORDS = ()   # "nazo": the words printed in colour in the captions and the hook (the story's "keywords")
 

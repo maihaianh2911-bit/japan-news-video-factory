@@ -62,7 +62,7 @@ CHANNELS = {
     1: ("Hoàng gia Nhật trước Reiwa", NEWS, "b60205", "Hoàng gia Nhật: không ép một loại — tranh cãi, hậu trường (皇室秘話) và loại cũ đã có view (皇室の物語)"),
     2: ("Review phim A", NEWS, "1d76db", "Review phim tình cảm, phim truyền hình — cắt từ video chủ kênh gửi"),
     3: ("Sao Nhật A", NEWS, "e99695", "Sao Nhật: cắt video YouTube (kênh đã ra khỏi beta) — từ video chủ kênh gửi"),
-    4: ("Sao Nhật B", NEWS, "f9d0c4", "Sao Nhật: cắt video YouTube (so với kênh 3) — từ video chủ kênh gửi"),
+    4: ("Sao Nhật B", NEWS, "f9d0c4", "Khoa học vũ trụ: hành tinh, bão, con số so với Trái Đất — khung uchu, ảnh NASA/ESA máy tìm (từ 9/12/2026)"),
     5: ("Review hoạt hình A", NEWS, "8b4513", "Review hoạt hình — cắt từ video chủ kênh gửi"),
     6: ("Thế chiến 2", NEWS, "c5a572", "Tài liệu lịch sử trầm tĩnh, nhiều số liệu, 90–100 giây — khung kiroku, ảnh tư liệu thật (từ 9/12/2026)"),
     7: ("Truyện bảng tin", NEWS, "0e8a16", "Truyện bảng tin: từng bài viết hiện lần lượt — tự dựng, khung bbs"),
@@ -83,7 +83,7 @@ MAKES = {
     1: ("story · album · magazine · band", "ảnh thật máy tìm; video chủ kênh gửi nếu có"),
     2: ("band (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
     3: ("band · magazine (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
-    4: ("band · magazine (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
+    4: ("uchu", "ảnh NASA/ESA và ảnh thật máy tìm, hành tinh đặt trên nền sao, ảnh so sánh Claude ghép; mỗi ảnh tối đa 5 giây"),
     5: ("band (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
     6: ("kiroku", "ảnh tư liệu thật máy tìm (ảnh, tranh khắc gỗ, bản đồ), mỗi ảnh tối đa 5 giây, khớp với ý câu đọc; 90–100 giây"),
     7: ("bbs", "không cần ảnh: các bài viết vẽ bằng máy"),
@@ -105,7 +105,7 @@ SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1},
 SEALED_CHANNELS = {1}   # the channels whose story must carry one of their seals
 # The frames made for one kind (news/render.py). The frames of the kinds that stopped on 8/12/2026 (sengoku, shinen,
 # dagashi, omotenashi, mochi) stay in the engine and belong to no channel: any channel may use them.
-FRAMES = {"showa": {9}, "bbs": {7}, "2ch": {12, 13}, "countdown": {14}, "kiroku": {6}}
+FRAMES = {"showa": {9}, "bbs": {7}, "2ch": {12, 13}, "countdown": {14}, "kiroku": {6}, "uchu": {4}}
 SPLIT = "2026-12-04"    # the seal of channel 1 is asked for since that day
 BUSY = {NEWS: "jnews-busy", REMIX: "remix-busy"}
 EXTRA = {NEWS: ["jnews"], REMIX: ["remix"]}   # the kind label of each repo's issues

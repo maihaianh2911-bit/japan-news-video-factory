@@ -1,0 +1,60 @@
+{
+ "title": "地球そっくりの青い惑星に降る、溶けたガラスの雨（HD 189733b）",
+ "date": "2026-12-09",
+ "stage": "find",
+ "issue": 199,
+ "style": "uchu",
+ "kicker": "宇宙の不思議",
+ "keywords": ["青い惑星", "HD 189733b", "約64光年", "地獄", "約1000度", "秒速2000メートル", "音速の約7倍", "20倍以上", "ガラスの原料", "溶けたガラスの雨", "横殴り", "切り刻まれて"],
+ "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15},
+ "voice": 2.4,
+ "fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance": true},
+ "searches": [
+  "wiki:HD 189733 b",
+  "web:HD 189733b 想像図",
+  "web:HD 189733b 青い惑星 ガラスの雨",
+  "url:https://esahubble.org/media/archives/images/large/heic1312a.jpg https://esahubble.org/images/heic1312a/",
+  "page:https://science.nasa.gov/exoplanet-catalog/hd-189733-b/",
+  "web:HD 189733b artist impression NASA => a deep blue gas giant planet in space",
+  "web:HD 189733b glass rain sideways => a blue planet with storms and glass rain",
+  "web:HD 189733b Webb 2024 illustration",
+  "web:ホットジュピター 想像図 灼熱 => a glowing hot gas giant planet near its star",
+  "wiki:木星",
+  "Jupiter Hubble OPAL => the whole planet Jupiter on a black background",
+  "wiki:The Blue Marble",
+  "Earth from space full disk => the whole Earth seen from space with blue oceans",
+  "web:南国 エメラルドグリーン 海 空撮 楽園 => a tropical turquoise sea seen from above",
+  "web:HD 189733b Spitzer temperature map",
+  "F/A-18 Hornet breaking sound barrier vapor cone",
+  "web:猛烈な台風 衛星画像 ひまわり 目 => a huge typhoon with a clear eye seen from space",
+  "wiki:令和元年東日本台風",
+  "web:溶けたガラス 炉 オレンジ => glowing orange molten glass",
+  "web:ケイ砂 ガラス 原料 石英 => white quartz sand",
+  "web:ガラス 破片 飛び散る 黒背景 => shards of broken glass flying on a dark background",
+  "web:系外惑星 嵐 想像図 => a stormy alien planet atmosphere with violent winds",
+  "web:HD 189733 主星 惑星 想像図 => a planet orbiting close to a bright orange star",
+  "web:宇宙 孤独な惑星 星空 => a lone planet in dark space with stars",
+  "music:Debussy Clair de lune piano"
+ ],
+ "scenes": [
+  {"label": "青い惑星", "headline": "地球そっくりの青い惑星", "lines": [
+    {"text": "地球そっくりの美しい青い惑星が見つかりました。", "quote": true},
+    "一見すると、海が広がる楽園のように見えますよね。"]},
+  {"label": "HD 189733b", "headline": "その名はHD 189733b", "lines": [
+    {"text": "その天体は「HD 189733b」。", "say": "その天体は、エイチディー・イチハチキューナナサンサン・ビー。"},
+    "地球から約64光年と、宇宙ではかなりのご近所にあります。",
+    "大きさは木星より少し大きい巨大ガス惑星です。"]},
+  {"label": "地獄", "headline": "中身はまさに地獄", "lines": [
+    "ですが、中身はまさに地獄。",
+    "表面温度は約1000度で、風速は秒速2000メートル超え。",
+    "音速の約7倍、日本で一番強かった台風の20倍以上の暴風です。"]},
+  {"label": "ガラスの雨", "headline": "青い理由は海ではない", "lines": [
+    "しかも、青く見える理由は海ではありません。",
+    "大気の中に、ガラスの原料が大量に含まれているからです。",
+    "そのためこの星では、溶けたガラスの雨が横殴りに降り続けています。"]},
+  {"label": "過酷な世界", "headline": "美しく過酷な世界", "lines": [
+    "もし降り立ったら、一瞬で切り刻まれてしまいますよね。",
+    "美しい見た目とは裏腹に、あまりにも過酷な世界。",
+    "なぜこれほど極端な星が生まれたのか、その詳細は今も完全には解明されていません。"]}
+ ]
+}
