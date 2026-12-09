@@ -63,7 +63,7 @@ Mọi video đọc bằng một giọng nam 青山龍星; các nhân vật đư�
 | 10 | Review hoạt hình B | news | như kênh 5 | như kênh 5 |
 | 11 | Review phim B | news | như kênh 2 | như kênh 2 |
 | 12 | Truyện 2ch gia đình A | news | `2ch` | máy tự vẽ bảng thoại |
-| 13 | Truyện 2ch gia đình B (tên tài khoản; từ 9/12/2026 làm dạng bài đăng) | news | `xpost` | không cần ảnh: chữ đen trên nền trắng |
+| 13 | Truyện 2ch gia đình B (tên tài khoản; từ 9/12/2026 làm dạng bài đăng) | news | `xpost` | chữ đen trên nền trắng, tranh minh hoạ nhảy ra theo câu (Claude tìm) |
 | 14 | Tình huống 60 giây | news | `countdown` | ảnh phủ kín màn hình (có người đưa, hoặc Claude tìm) |
 
 Máy chặn (báo `WRONG CHANNEL?`) khi: `bbs` không nằm ở phiếu kênh 7; `2ch` không ở kênh 12; `xpost` không ở kênh
@@ -297,15 +297,16 @@ chuyện tự kể (xưng 私)**, viết như một bài đăng; chủ kênh ch�
   từ khung hình đầu; dài khoảng 22 chữ thì nằm gọn 2 dòng, dài hơn thì chữ nhỏ lại thành 3 dòng. **Máy không đọc
   tiêu đề**: giọng bắt đầu từ dòng đầu của `lines`, nên dòng đầu vẫn phải là câu hook (luật chung 12).
 - **Mỗi dòng của `lines` là một đoạn** (giữa hai đoạn có khoảng trống). Trong một dòng, **mỗi câu (hết ở 。！？) nằm trên
-  một hàng riêng**, và **chữ hiện dần theo giọng đọc**, đọc tới cụm nào hiện cụm đó (chủ kênh, 9/12/2026: "đọc đến đâu
-  chữ hiện đến đây"); câu dài hơn một hàng thì máy xuống hàng sau dấu 、.
+  một hàng riêng**, và **chữ chảy ra dần theo giọng đọc**, đọc tới chữ nào hiện chữ đó, giọng ngừng thì chữ ngừng (chủ
+  kênh, 9/12/2026: "đọc đến đâu chữ hiện đến đây"); câu dài hơn một hàng thì máy xuống hàng sau dấu 、.
   Vậy: các câu đi liền nhau thì để chung một dòng (như 「高3の10月。沖縄への…。空港へ…。」 ở trên), câu thoại 「…」 để
   một dòng riêng — đúng như video mẫu.
 - **Mỗi cảnh là một bài đăng**: sang cảnh mới thì trang được xoá, hiện bài mới với số bình luận / chia sẻ / thích / lưu
   mới. Chữ to (khoảng 19 chữ một hàng) nên một trang chứa khoảng 10 hàng; cảnh dài hơn thì máy tự sang trang mới ở
   chỗ giữa hai dòng. Một video 64 giây nên có khoảng 4–6 cảnh, mỗi cảnh một nhịp của chuyện.
-- **Ảnh minh hoạ (đang thử, chờ chủ kênh duyệt)**: chủ kênh hỏi "cho 1 hình ảnh phù hợp với câu nói nhảy ra đc k";
-  bản thử `2026-12-09-thu-xpost-anh` có mỗi câu một tranh nhảy ra trong khung bo góc dưới bài đăng. Ảnh do Claude
+- **Ảnh minh hoạ (chủ kênh chốt ngày 9/12/2026: "Chốt, cho ảnh chuyển động nhẹ, kiểu phóng to ấy")**: mọi video kênh
+  13 có tranh nhảy ra trong khung bo góc dưới bài đăng, đúng lúc giọng đọc tới câu đó, rồi phóng to dần; khoảng 3–5
+  giây một tranh (16–20 tranh cho video 64 giây, không tranh nào dùng hai lần). Ảnh do Claude tìm và
   thêm (`"photo"` với `"line"`: câu thứ mấy của cảnh, đếm từ 0), bên kịch bản không cần ghi gì. Chuyện là của người
   thường nên dùng tranh vẽ hoặc ảnh đồ vật, nơi chốn, không dùng ảnh thật của người thường (nhất là học sinh).
 - Không có `who`, `kicker`, `headline`, `label` (máy báo lỗi nếu có `who`). `keywords` không bắt buộc: có thì in đỏ

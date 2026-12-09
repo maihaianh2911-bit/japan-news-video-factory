@@ -46,10 +46,11 @@ in the list of one account, so the numbers are sure.
   B]` (the account's label). The trial `2026-12-09-thu-xpost-41nin` (36.7 s, the first three pages of the sample's own
   words, only to show the frame) waits for the owner's word. Of it the owner said: "ko giống, của họ là đọc đến đâu chữ
   hiện đến đây cơ mà. với lại m có thể cho 1 hình ảnh phù hợp với câu nói nhảy ra đc k", then "nếu đc dựng thử 10s đầu
-  hoặc câu đầu": the words now come in phrase by phrase as the voice reads them, and a scene may carry pictures that
+  hoặc câu đầu": the words now flow in character by character as the voice reads them, and a scene may carry pictures that
   pop in with their line. The second trial `2026-12-09-thu-xpost-anh` (8.4 s, the first four lines, four illustrations
-  of いらすとや on a white ground) waits for the owner's word too; whether the videos of channel 13 carry pictures is
-  the owner's to say.
+  of いらすとや on a white ground) was approved after one more correction (owner: "Ko có công cụ nào để chữ nhảy ra
+  chuẩn chỉ hơn à, trông giật cục quá": the words now flow in smoothly), then "Chốt, cho ảnh chuyển động nhẹ, kiểu
+  phóng to ấy": **the frame of channel 13 is fixed, with pictures in every video**, each closing in as it stands.
 - `python tools/video_issue.py --list` marks the six with ★ (both repos).
 - **Claude's reading, not the owner's words**: an issue of one of the six is taken first. Channel 1 was not named; the
   owner called it the account to keep on 8/12/2026, so its issues are built as before. An issue of another channel that
@@ -112,7 +113,7 @@ in the list of one account, so the numbers are sure.
 | 10 | `[10. Review hoạt hình B]` to compare with 5 | news | as 5 | cuts of the video the owner sends |
 | 11 | `[11. Review phim B]` crime films, true stories | news | as 2 | cuts of the video the owner sends |
 | 12 | `[12. Truyện 2ch gia đình A]` (the account stays in beta) | news | **`2ch`** (new) | the board is drawn; illustrations when someone supplies them |
-| 13 | `[13. Truyện 2ch gia đình B]` since 9/12/2026: a story told in the first person as a long post | news | **`xpost`** (9/12/2026) | nothing: the post is drawn by the machine; pictures that pop in with their line when the owner wants them (trial) |
+| 13 | `[13. Truyện 2ch gia đình B]` since 9/12/2026: a story told in the first person as a long post | news | **`xpost`** (9/12/2026) | the post drawn by the machine, and pictures that pop in with their line (illustrations Claude searches) |
 | 14 | `[14. Tình huống 60 giây]` a situation in 60 seconds | news | **`countdown`** (new) | pictures that fill the screen: supplied, or searched |
 
 - **The three new frames were shown to the owner as trials on 8/12/2026** (`2026-12-08-thu-bbs-3man`,
@@ -238,7 +239,7 @@ the hook big in the middle (keywords red); white captions with yellow keywords.
   taken with the face at a fifth to three fifths of its height.
 
 **`xpost` — channel 13 (since 9/12/2026).** A white page: the title of the post big and black on top, there from the
-first frame; under it the story as a long post, its words coming in phrase by phrase as the voice reads them; under
+first frame; under it the story as a long post, its words flowing in as the voice reads them; under
 the post the row of counts (replies, reposts, likes, bookmarks). Made after the owner's sample (the first section,
 9/12/2026).
 ```json
@@ -260,20 +261,24 @@ the post the row of counts (replies, reposts, likes, bookmarks). Made after the 
   closes on them, never inside 「」) stands on a row of its own; a sentence wider than a row (900 px, about 19
   characters at 46 px) is cut after a 、 where that takes no more rows, else between BudouX phrases. So sentences that
   belong together share a line, a spoken 「…」 has a line of its own, as in the sample. **The words come in as they are
-  read** (owner, of the first trial: "đọc đến đâu chữ hiện đến đây"): each BudouX phrase of a row with a quick fade and
-  rise at the moment the voice reaches its first character (the marks of the captions, `reached` in `news/xpost.py`).
+  read** (owner, of the first trial: "đọc đến đâu chữ hiện đến đây"): they flow in from left to right at the very pace
+  of the voice (the marks of the captions; where the voice pauses they wait) under a soft edge about a character wide
+  (`wipe` in `news/xpost.py`), the first line too. A phrase at a time with a little rise, tried first, looked jerky
+  (owner: "Ko có công cụ nào để chữ nhảy ra chuẩn chỉ hơn à, trông giật cục quá").
 - **A scene is one post of the thread**: a new scene clears the page and brings new counts. A page holds about 10
   rows; a scene that does not fit goes on to a new page by itself, at a line. The counts are drawn for the look of the
   frame (seeded by the story's title: the same story always gets the same numbers), as the sample has them; no name,
   no handle, no logo of a network.
-- **Pictures, if the owner wants them** (owner, 9/12/2026: "m có thể cho 1 hình ảnh phù hợp với câu nói nhảy ra đc
-  k"; the trial `2026-12-09-thu-xpost-anh` waits for the word): Claude adds them, as everywhere. Each picture of a
-  scene names the line it goes with, `{"pick": "1-1", "line": 0, "fit": "contain"}` (lines counted from 0, one
+- **Pictures, in every video** (owner, 9/12/2026: "m có thể cho 1 hình ảnh phù hợp với câu nói nhảy ra đc k", then of
+  the trial `2026-12-09-thu-xpost-anh`: "Chốt, cho ảnh chuyển động nhẹ, kiểu phóng to ấy"): Claude adds them, as
+  everywhere, a new one every 3–5 seconds or so, on a line that brings a new moment, person or feeling (about 16–20 in
+  a 64-second video, up to 10 a scene, none twice). Each picture of a scene names the line it goes with, `{"pick": "1-1", "line": 0, "fit": "contain"}` (lines counted from 0, one
   picture a line at most; without `line` the pictures of a scene share its lines in order). It stands in a card with
   rounded corners and a thin grey border on the counts (at most 900×440, `"fit": "contain"` the whole picture, the
   default cuts it around its `focus`), pops in (scale from 0.55 with a little overshoot, 0.38 s) when the voice
-  reaches its line and slowly closes in until the next one replaces it; the picture of the first line is there from
-  the first frame. The picture rules hold (none twice, people where people are spoken of). The stories are of
+  reaches its line, the one before fading out under it, and closes in at an even pace (4 % a second, 6–15 % over its
+  time, around its `focus`: give one that keeps the faces) until the next one replaces it; the picture of the first
+  line is there from the first frame. The picture rules hold (none twice, people where people are spoken of). The stories are of
   ordinary people: no photograph of a real private person, least of all a pupil; illustrations (the trial: いらすとや,
   their black ground made white with `tools/white_ground.py`) or pictures of things and places.
 - No `who`, no `kicker`, `headline`, `label`. `keywords` optional, in red (the sample has none). Gentle piano, as the

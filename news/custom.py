@@ -146,10 +146,10 @@ def picks_of(scene):
     return picks
 
 
-def check_photos(photo, where, searches):
+def check_photos(photo, where, searches, most=4):
     if isinstance(photo, list):
-        if not 1 <= len(photo) <= 4:
-            return [f'{where}: "photo" as a list must have 1 to 4 pictures, got {len(photo)}']
+        if not 1 <= len(photo) <= most:
+            return [f'{where}: "photo" as a list must have 1 to {most} pictures, got {len(photo)}']
         return [problem for number, item in enumerate(photo, 1)
                 for problem in check_photo(item, f"{where}, picture {number}", searches)]
     return check_photo(photo, where, searches)
@@ -381,7 +381,8 @@ def validate(data, name=None):
                 else:
                     problems += text_problem(line, at)
         if "photo" in scene:
-            problems += check_photos(scene["photo"], where, searches)
+            problems += check_photos(scene["photo"], where, searches,   # "xpost": a picture a line or so
+                                     10 if data.get("style") == "xpost" else 4)
             problems += line_problems(picks_of(scene), scene, data.get("style"), where)
         if "product" in scene:
             if data.get("style") != "goods":

@@ -23,9 +23,9 @@
     {"text": "「は？ 最悪なんだけど」", "say": "「ハ？ さいあくなんだけど」"},
     "「これ、ひどすぎない？」"],
    "photo": [
-    {"pick": "1-1", "line": 0, "fit": "contain", "enhance": false},
-    {"pick": "2-1", "line": 1, "fit": "contain", "enhance": false},
-    {"pick": "3-1", "line": 2, "fit": "contain", "enhance": false},
-    {"pick": "4-1", "line": 3, "fit": "contain", "enhance": false}]}
+    {"pick": "1-1", "focus": [0.5, 0.25], "line": 0, "fit": "contain", "enhance": false},
+    {"pick": "2-1", "focus": [0.55, 0.4], "line": 1, "fit": "contain", "enhance": false},
+    {"pick": "3-1", "focus": [0.5, 0.3], "line": 2, "fit": "contain", "enhance": false},
+    {"pick": "4-1", "focus": [0.5, 0.3], "line": 3, "fit": "contain", "enhance": false}]}
  ]
 }

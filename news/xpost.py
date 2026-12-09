@@ -5,7 +5,9 @@ A white page. The title of the post (the story's "masthead") big and black at th
 Under it the post: every line of the story is a paragraph, every sentence of a line on a row of its own (wrapped when
 it is long), a blank between paragraphs; the words come in as the voice reads them, phrase by phrase (owner, of the
 first trial, where a whole sentence came at once: "của họ là đọc đến đâu chữ hiện đến đây cơ mà"). Under the post the
-row of counts (replies, reposts, likes, bookmarks). A scene is one post of the thread: a new scene clears the page and
+row of counts (replies, reposts, likes, bookmarks). The words flow in from left to right at the very pace of the voice
+(the marks of the captions: where it pauses they wait) under a soft edge about a character wide; the first try, a
+phrase at a time with a little rise, looked jerky (owner: "trông giật cục quá"). A scene is one post of the thread: a new scene clears the page and
 brings new counts, and a scene that does not fit on one page goes on to the next one. No names: one voice reads
 everything (common rule 21). The counts are drawn for the look of the frame, a different set for every page (the same
 for the same story), as the sample has them.
@@ -13,7 +15,8 @@ for the same story), as the sample has them.
 Pictures (owner, the same day: "m có thể cho 1 hình ảnh phù hợp với câu nói nhảy ra đc k"): a scene may carry them,
 each with the line it goes with (`"line": n`, counted from 0 in the scene). The picture stands in a card with rounded
 corners between the post and the counts, as a picture of a post does; it pops in (a quick scale with a little
-overshoot) when the voice reaches its line, and stays, slowly closing in, until the next one replaces it. A picture of
+overshoot) when the voice reaches its line, and stays, closing in at an even pace (around its "focus"), until the
+next one replaces it. A picture of
 the first line of the story is there from the first frame, without the pop. With pictures the title is smaller and
 higher, and a page holds fewer rows.
 
@@ -24,7 +27,7 @@ from functools import lru_cache
 import random
 import re
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageChops, ImageDraw
 
 from . import render as R
 
@@ -34,12 +37,15 @@ BODY, STEP, GAP = 46, 68, 34     # the type of the post, one row, the blank betw
 TITLE_TOP, TITLE_WIDTH = 300, 940
 TITLE_TOP_PICTURES = 230         # with pictures: the title higher, and at most 72 px
 BAR_Y = 1462                     # the middle of the row of counts; the post ends above it
-FADE, RISE = 0.16, 8             # a phrase coming in: seconds, pixels it rises
+BEHIND, AHEAD = 40, 8            # the soft edge of the words coming in: pixels from full ink to none, around the voice
+LEAD = 0.04                      # seconds the words are ahead of the voice
 OPENING = 0.12                   # seconds: what starts before this is there from the first frame
 CARD_W, CARD_H = 900, 440        # the largest picture card; it stands on the counts, the post above it
 CARD_LINE = "#cfd9de"
-POP, ZOOM = 0.38, 0.06           # a picture popping in: seconds; how much it closes in over ZOOM_SECONDS
-ZOOM_SECONDS = 8.0
+POP = 0.38                       # a picture popping in: seconds
+# Every picture closes in at an even pace for as long as it stands (owner, approving the frame: "cho ảnh chuyển động
+# nhẹ, kiểu phóng to ấy"): 4 % a second, at least 6 % and at most 15 % over its time.
+ZOOM_RATE, ZOOM_LEAST, ZOOM_MOST = 0.04, 0.06, 0.15
 ENDS = "。！？!?"
 OPEN, CLOSE = "「『（(", "」』）)"
 TRAILING = "」』）)。、！？!?…"
@@ -51,7 +57,8 @@ class Sentence:
     top: int          # from the top of the post
     start: float
     page: int
-    pieces: list = field(default_factory=list)   # (row, left, right, when): each phrase and when the voice reaches it
+    spans: list = field(default_factory=list)    # per row: (its first character in the line, x of every character edge)
+    line: tuple = ()                             # (scene, line) of the story
 
 
 @dataclass
@@ -61,8 +68,10 @@ class Post:
     sentences: list = field(default_factory=list)
     pages: list = field(default_factory=list)   # per page: (when it opens, its counts)
     cues: list = field(default_factory=list)    # per caption, as news/talk.py: (line, whole)
+    reads: dict = field(default_factory=dict)   # (scene, line): how many characters of it are read at a moment
     photos: list = field(default_factory=list)  # (scene, line, Photo), in the order of the story
-    shown: list = field(default_factory=list)   # (when it pops in, Photo)
+    shown: list = field(default_factory=list)   # (when it pops in, when the next one does, Photo)
+    end: float = 0.0                            # the end of the video
     title_top: int = TITLE_TOP
     biggest: int = 84                           # the largest type of the title
 
@@ -161,28 +170,21 @@ def counts(release, number):
     return (pick.randint(140, 900), pick.randint(2400, 19000), pick.randint(11000, 48000), pick.randint(800, 3100))
 
 
-def pieces_of(words, at, rows, line, face, when):
-    """The phrases of one sentence as they stand on its rows: (row, left, right, when the voice reaches it). `at`:
-    where the sentence starts in its line; `when(character)`: the moment the voice reaches that character."""
+def spans_of(words, at, rows, line, face):
+    """Where the rows of one sentence stand in its line: per row, its first character in the line and the x of every
+    edge between its characters (so that the words can come in character by character, smoothly)."""
     found, cursor = [], max(0, line.find(words, at))
-    for number, row in enumerate(rows):
+    for row in rows:
         start = line.find(row, cursor)
         start = cursor if start < 0 else start
-        inside, phrases = 0, R.phrases(row)
-        for order, phrase in enumerate(phrases):
-            begin = row.find(phrase, inside)
-            begin = inside if begin < 0 else begin
-            left = round(face.getlength(row[:begin]))
-            right = WIDTH + 40 if order == len(phrases) - 1 else round(face.getlength(row[:begin + len(phrase)]))
-            found.append((number, left, right, when(start + begin)))
-            inside = begin + len(phrase)
+        found.append((start, [face.getlength(row[:count]) for count in range(len(row) + 1)]))
         cursor = start + len(row)
     return found
 
 
-def fill(beats, release, times):
+def fill(beats, release, times, reads):
     """Lay out every sentence of the story on its page. `times(scene, line, character)` says when the voice reaches
-    that character of that line."""
+    that character of that line; `reads[scene, line](moment)` how many characters of it the voice has read."""
     face = body_face()
     BOARD.sentences, BOARD.pages = [], []
     sentence_layer.cache_clear()
@@ -204,12 +206,15 @@ def fill(beats, release, times):
             elif y:
                 y += GAP
             for words, rows, at in parts:
-                pieces = pieces_of(words, at, rows, line, face, lambda character: moment(scene, index, character))
-                start = min([when for *_, when in pieces] or [moment(scene, index, at)])
-                BOARD.sentences.append(Sentence(rows, y, start, number, pieces))
+                spans = spans_of(words, at, rows, line, face)
+                start = moment(scene, index, spans[0][0] if spans else at)
+                BOARD.sentences.append(Sentence(rows, y, start, number, spans, (scene, index)))
                 y += len(rows) * STEP
-    BOARD.shown = sorted((moment(scene, min(line, len(beats[scene].lines) - 1), 0), photo)
-                         for scene, line, photo in BOARD.photos)
+    BOARD.reads = reads
+    starts = sorted(((moment(scene, min(line, len(beats[scene].lines) - 1), 0), order, photo)
+                     for order, (scene, line, photo) in enumerate(BOARD.photos)), key=lambda item: item[:2])
+    BOARD.shown = [(start, starts[number + 1][0] if number + 1 < len(starts) else None, photo)
+                   for number, (start, _, photo) in enumerate(starts)]
 
 
 def reached(marks, share):
@@ -250,7 +255,27 @@ def prepare(beats, release, captions, intervals):
                 return cue.start + (cue.end - cue.start) * reached(cue.marks, share)
             passed += length
 
-    fill(beats, release, times)
+    def reading(scene, index):
+        chunks, cues = lines[scene, index]
+        if not matched or not cues:   # the whole line at once, when its share of the scene begins
+            start = times(scene, index, 0)
+            return lambda moment: 1e9 if moment >= start else 0.0
+
+        def read(moment):
+            passed = 0.0
+            for chunk, cue in zip(chunks, cues):
+                length = len(chunk.replace("\n", ""))
+                if moment < cue.start:
+                    return passed
+                if moment < cue.end:
+                    share = (moment - cue.start) / max(1e-6, cue.end - cue.start)
+                    return passed + length * (R.read_share(cue.marks, share) if cue.marks else share)
+                passed += length
+            return 1e9   # read to its end
+        return read
+
+    BOARD.end = intervals[-1][1]
+    fill(beats, release, times, {key: reading(*key) for key in lines})
     BOARD.cues = [("", True)] * len(captions)   # every word is on the post: no caption is printed
 
 
@@ -260,7 +285,13 @@ def prepare_stills(beats, release):
     for scene, beat in enumerate(beats):
         for index in range(len(beat.lines)):
             order[scene, index] = len(order)
-    fill(beats, release, lambda scene, index, at: order[scene, index] + 0.5 * at / max(1, len(beats[scene].lines[index])))
+    def reading(key):
+        length = len(beats[key[0]].lines[key[1]])
+        return lambda moment: 1e9 if moment >= order[key] + 0.5 else max(0.0, (moment - order[key]) * 2 * length)
+
+    BOARD.end = float(len(order))
+    fill(beats, release, lambda scene, index, at: order[scene, index] + 0.5 * at / max(1, len(beats[scene].lines[index])),
+         {key: reading(key) for key in order})
     return order
 
 
@@ -400,29 +431,58 @@ def pop(amount):
     return 0.55 + 0.45 * (1 + (lift + 1) * t ** 3 + lift * t ** 2)
 
 
-def draw_picture(frame, moment):
-    current = [(start, photo) for start, photo in BOARD.shown if start <= moment]
-    if not current:
-        return
-    start, photo = current[-1]
-    age = moment - start
+def card_at(item, moment):
+    """The card of one picture at `moment`: the picture closed in as far as it has come by then (it stops where its
+    time ends), its rounded corners and its border."""
+    start, until, photo = item
+    life = max(0.5, (until if until is not None else max(BOARD.end, start + 1.0)) - start)
+    grow = min(ZOOM_MOST, max(ZOOM_LEAST, ZOOM_RATE * life)) * min(1.0, max(0.0, moment - start) / life)
+    close = 1 / (1 + grow)   # the part shown shrinks: the picture closes in, around its focus
     size, (left, top, right, bottom) = fitted(photo)
-    close = 1 - ZOOM * min(1.0, age / ZOOM_SECONDS)   # the part shown shrinks: the picture closes in
-    fx = left + (right - left) * (photo.focus[0] if photo.fit != "contain" else 0.5)
-    fy = top + (bottom - top) * (photo.focus[1] if photo.fit != "contain" else 0.5)
+    fx = left + (right - left) * photo.focus[0]
+    fy = top + (bottom - top) * photo.focus[1]
     box = (fx - (fx - left) * close, fy - (fy - top) * close, fx + (right - fx) * close, fy + (bottom - fy) * close)
     picture = photo.image.resize(size, Image.Resampling.BICUBIC, box=box).convert("RGBA")
     mask, border = card(size)
     picture.putalpha(mask)
     picture.alpha_composite(border)
+    return picture
+
+
+def draw_picture(frame, moment):
+    current = [item for item in BOARD.shown if item[0] <= moment]
+    if not current:
+        return
+    start = current[-1][0]
+    age = moment - start
     centre = (LEFT + CARD_W // 2, BAR_Y - 56 - CARD_H // 2)
-    if 0 < start and age < POP:   # popping in
+    picture = card_at(current[-1], moment)
+    if 0 < start and age < POP:   # popping in, over the one before it fading out
+        if len(current) > 1 and age < POP * 0.6:
+            before = R.faded(card_at(current[-2], moment), 1 - age / (POP * 0.6))
+            frame.paste(before, (centre[0] - before.width // 2, centre[1] - before.height // 2), before)
         scale = pop(age / POP)
-        shown = (max(1, round(size[0] * scale)), max(1, round(size[1] * scale)))
-        picture = picture.resize(shown, Image.Resampling.BICUBIC)
+        picture = picture.resize((max(1, round(picture.width * scale)), max(1, round(picture.height * scale))),
+                                 Image.Resampling.BICUBIC)
         if age < POP * 0.4:
             picture = R.faded(picture, age / (POP * 0.4))
     frame.paste(picture, (centre[0] - picture.width // 2, centre[1] - picture.height // 2), picture)
+
+
+@lru_cache(maxsize=4)
+def ramp(height):
+    """Full ink on its left, none on its right: the soft edge of the words coming in."""
+    return Image.linear_gradient("L").rotate(-90, expand=True).resize((BEHIND + AHEAD, height))
+
+
+def wipe(size, edge):
+    """The mask of a row read up to `edge`: full before it, a soft edge across it, nothing after it."""
+    mask = Image.new("L", size, 0)
+    left = round(edge) - BEHIND
+    if left > 0:
+        mask.paste(255, (0, 0, left, size[1]))
+    mask.paste(ramp(size[1]), (left, 0))
+    return mask
 
 
 def draw(frame, moment, caption=None, age=1.0, line="", whole=False):
@@ -434,15 +494,17 @@ def draw(frame, moment, caption=None, age=1.0, line="", whole=False):
         if sentence.page != current or sentence.start > moment:
             continue
         layer = sentence_layer(number)
-        for row, left, right, when in sentence.pieces:
-            if when > moment:
+        read = BOARD.reads[sentence.line](moment + LEAD)   # the first line too: the title is there from the first frame
+        for row, (first, edges) in enumerate(sentence.spans):
+            count = read - first
+            if count <= 0:
                 continue
-            piece = layer.crop((left, row * STEP, min(layer.width, right), (row + 1) * STEP + 4))
-            lift, since = 0, moment - when
-            if when > 0 and since < FADE:
-                piece = R.faded(piece, R.ease(since / FADE))
-                lift = round(RISE * (1 - R.ease(since / FADE)))
-            frame.paste(piece, (LEFT + left, BOARD.top + sentence.top + row * STEP + lift), piece)
+            piece = layer.crop((0, row * STEP, layer.width, (row + 1) * STEP + 4))
+            if count < len(edges) - 1:   # the voice is in this row: the words up to it, under a soft edge
+                whole = int(count)
+                edge = edges[whole] + (edges[whole + 1] - edges[whole]) * (count - whole)
+                piece.putalpha(ImageChops.multiply(piece.getchannel("A"), wipe(piece.size, edge)))
+            frame.paste(piece, (LEFT, BOARD.top + sentence.top + row * STEP), piece)
     draw_picture(frame, moment)
     counted = bar(BOARD.pages[current][1])
     frame.paste(counted, (0, BAR_Y - 30), counted)
