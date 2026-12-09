@@ -17,3 +17,4 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `1912-09-13-couple.jpg` | Vợ chồng Nogi ngồi bên bàn sáng 13/9/1912 | 1120×796 | iza-machi.com | 2026-12-09-nogi-meiji |
 | `sons-katsusuke-yasusuke.jpg` | Hai con trai Katsusuke và Yasusuke | 1280×1152 | Wikimedia Commons / Public domain | 2026-12-09-nogi-meiji |
 | `nogi-shrine-akasaka-old.jpg` | Đền Nogi ở Akasaka, bưu thiếp cũ | 826×559 | 青海堂 / Public domain | 2026-12-09-nogi-meiji |
+| `jisei-poem.jpg` | Bài thơ từ thế của Nogi (thư pháp của một thư pháp gia ngày nay, không phải bút tích của ông) | 880×910 | minne.com（現代の書家による作品） | 2026-12-09-nogi-meiji |

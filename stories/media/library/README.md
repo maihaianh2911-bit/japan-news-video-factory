@@ -170,7 +170,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [natsu-tabemono](natsu-tabemono/README.md) | 3 |
 | [ni-ni-roku-1936](ni-ni-roku-1936/README.md) | 1 |
 | [nichiro-sensou](nichiro-sensou/README.md) | 2 |
-| [nogi-maresuke](nogi-maresuke/README.md) | 11 |
+| [nogi-maresuke](nogi-maresuke/README.md) | 12 |
 | [nomura-sachiyo](nomura-sachiyo/README.md) | 11 |
 | [noto-2024](noto-2024/README.md) | 1 |
 | [oda-nobunaga](oda-nobunaga/README.md) | 18 |
