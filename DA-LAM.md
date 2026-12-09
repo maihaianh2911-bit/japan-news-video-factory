@@ -34,7 +34,8 @@ Cắt video YouTube về sao Nhật, từ video chủ kênh gửi. Đọc cả b
 
 ### Kênh 4 — Sao Nhật B (từ 8/12/2026) (0 video)
 
-Như kênh 3, để so sánh. Đọc cả bảng kênh 3.
+Từ 9/12/2026: khoa học vũ trụ (một hành tinh, mặt trăng hay cơn bão; con số so với Trái Đất), khung `uchu`, ảnh
+NASA/ESA (trước đó: cắt video sao Nhật, chưa làm video nào). Một thiên thể chỉ kể một lần.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |

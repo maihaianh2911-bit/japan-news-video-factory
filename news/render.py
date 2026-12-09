@@ -463,7 +463,7 @@ def caption_chunks(line):
     """Split a spoken line into captions of one or two lines, broken only between Japanese phrases."""
     face = face_of(style.family, CAPTION_SIZE, True)   # not the display face: the split stays the same with it
     # "showa", "kiroku" (and the board frames): shorter captions, printed larger
-    width = SHOWA_CHUNK if style.retro or style.kiroku else CAPTION_WIDTH
+    width = SHOWA_CHUNK if style.retro or style.kiroku or style.uchu else CAPTION_WIDTH
     line = re.sub(r"([0-9０-９])パーセント", r"\g<1>％", line)
     pieces = [piece for part in phrases(line) for piece in split_wide(part, width, face)]
     if not pieces:
@@ -558,6 +558,10 @@ KIROKU_ERA = (W - 54, 196)
 KIROKU_LABEL_Y, KIROKU_NOTE_Y, KIROKU_CAPTION_Y, KIROKU_CAPTION = 1088, 1196, 1396, 62
 KIROKU_CARD_SECONDS = 3.0
 KIROKU_HOOK_LINE, KIROKU_LINE = 0.36, 0.54
+# "uchu": the purple tag of the kicker (its top), the top of the big label (a picture's note, a scene's value), the
+# middle of the hook (share of the height), the size of the captions, the red of the keywords
+UCHU_TAG_Y, UCHU_LABEL_Y, UCHU_HOOK, UCHU_CAPTION, UCHU_RED = 196, 318, 0.62, 64, "#ff3b3b"
+UCHU_WHOLE = 0.44   # the middle of a whole picture (a planet), as a share of the height
 SHOWA_CHUNK = 690   # the width a caption row may take at CAPTION_SIZE: about 13 characters, 980 px once printed   # the hook runs from the foot of the picture onto the black under it: it covers less of the face
 BOXES = {"story": (STORY_TOP, STORY_HEIGHT), "ink": (INK_TOP, INK_HEIGHT), "full": (0, H),
          "band": (BAND_TOP, BAND_HEIGHT), "album": (ALBUM_TOP, ALBUM_HEIGHT), "magazine": (0, MAG_HEIGHT),
@@ -630,6 +634,8 @@ BACKDROPS = {}
 
 def whole_photo(image, position, height):
     """Show the whole picture (portraits, charts, documents) over a blurred copy of itself; it grows slowly."""
+    if style.uchu:
+        return uchu_whole(image, position, height)
     if image.info.get("clip"):   # a frame of a clip: its own backdrop each time (the id of a frame is reused)
         soft = crop_photo(image, height).resize((W // 8, height // 8)).filter(ImageFilter.GaussianBlur(6))
         frame = Image.eval(soft.resize((W, height), Image.Resampling.BICUBIC), lambda level: level * 0.45)
@@ -1273,6 +1279,8 @@ def showa_vignette():
 
 
 def nazo_grade(picture):
+    if style.uchu:   # "uchu": the space pictures as they are, a touch more contrast
+        return ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.03)
     if style.dagashi or style.omotenashi:   # keep warm sunlight / natural street daylight bright, light corner soften
         graded = ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.04).convert("RGBA")
         soft_vig = faded(showa_vignette(), 0.4)
@@ -1305,6 +1313,8 @@ def nazo_layout(beat, release, has_photo, demo):
     rules, its headline (the name of the secret) under it. A picture scene with a value shows the figure big in gold
     over the picture, its headline small above it; otherwise nothing but the captions lies on the picture."""
     parts = []
+    if style.uchu:
+        return uchu_layout(beat, release, has_photo)
     if not has_photo:
         image = nazo_card_page().copy()
         chapter = beat.value or beat.label
@@ -1345,6 +1355,126 @@ def nazo_layout(beat, release, has_photo, demo):
         parts.append(piece("row", lambda d: d.text((W // 2, 950), value, font=face_of("Serif", value_size, True),
                                                    fill=NAZO_GOLD, anchor="mt", stroke_width=5,
                                                    stroke_fill="#050505"), order))
+    return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), [part for part in parts if part]
+
+
+# --- "uchu": channel 4's space explainer (STYLES["uchu"]).
+
+@lru_cache(maxsize=4)
+def starfield(height=H):
+    """The black sky of "uchu": many faint stars, a few bright ones with a soft glow, a faint blue haze across it.
+    The same sky every time (a fixed seed), so that it stays still while the pictures move over it."""
+    import random
+    rng = random.Random(4)
+    sky = Image.new("RGB", (W, height), (3, 4, 10))
+    haze = Image.new("L", (W // 8, height // 8), 0)
+    pixels = haze.load()
+    for y in range(haze.height):
+        for x in range(haze.width):
+            band = math.exp(-(((x - 0.85 * y * W / height) / (W / 8)) ** 2) / 0.9)   # a soft diagonal band
+            pixels[x, y] = round(26 * band * (0.6 + 0.4 * rng.random()))
+    haze = haze.resize((W, height), Image.Resampling.BICUBIC).filter(ImageFilter.GaussianBlur(30))
+    sky = Image.composite(Image.new("RGB", (W, height), (40, 52, 92)), sky, haze)
+    glow = Image.new("RGB", (W, height), (0, 0, 0))
+    draw, glow_draw = ImageDraw.Draw(sky), ImageDraw.Draw(glow)
+    for _ in range(round(2200 * height / H)):
+        x, y = rng.uniform(0, W), rng.uniform(0, height)
+        level = rng.random() ** 4
+        tint = rng.choice(((255, 255, 255), (210, 225, 255), (255, 236, 205)))
+        colour = tuple(round(c * (0.18 + 0.82 * level)) for c in tint)
+        radius = 0.5 + 1.4 * level
+        draw.ellipse((x - radius, y - radius, x + radius, y + radius), fill=colour)
+        if level > 0.7:
+            glow_draw.ellipse((x - 5, y - 5, x + 5, y + 5), fill=tuple(round(c * 0.45) for c in tint))
+    return ImageChops.lighter(sky, glow.filter(ImageFilter.GaussianBlur(5)))
+
+
+@lru_cache(maxsize=16)
+def feather(size, edge):
+    """A mask that fades a picture of `size` into what lies under it over `edge` pixels at each side."""
+    mask = Image.new("L", size, 0)
+    ImageDraw.Draw(mask).rectangle((edge, edge, size[0] - edge, size[1] - edge), fill=255)
+    return mask.filter(ImageFilter.GaussianBlur(edge / 2))
+
+
+def uchu_whole(image, position, height):
+    """"uchu": the whole picture (a planet, a drawing of it) over the starfield. Its dark parts let the stars
+    through (the lighter of the two) and its edges melt into the sky, so that a planet on black seems to float."""
+    frame = starfield(height).copy()
+    scale = min(W / image.width, height / image.height) * (0.86 + 0.14 * position)
+    size = (max(1, round(image.width * scale)), max(1, round(image.height * scale)))
+    # a little above the middle: the hook and the captions stand under it, the label over it
+    at = ((W - size[0]) // 2, clamp(round(height * UCHU_WHOLE - size[1] / 2), 0, height - size[1]))
+    shown = image.convert("RGB").resize(size, Image.Resampling.BICUBIC)
+    under = frame.crop((at[0], at[1], at[0] + size[0], at[1] + size[1]))
+    frame.paste(ImageChops.lighter(shown, under), at, feather(size, max(8, min(size) // 14)))
+    return frame
+
+
+@lru_cache(maxsize=4)
+def uchu_tag(words):
+    """The kicker in a purple tag at the top left (「1本目」 in the samples)."""
+    face = face_of("Serif", 50, True)
+    width = round(face.getlength(words)) + 64
+    layer = Image.new("RGBA", (width, 84), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    draw.rectangle((0, 0, width, 83), fill=style.tag)
+    draw.text((32, 42), words, font=face, fill=style.tag_text, anchor="lm")
+    return layer
+
+
+@lru_cache(maxsize=64)
+def uchu_label(words):
+    """What the picture shows (its "note") or the scene's value, big in white mincho at the top, the keywords in red,
+    a dark outline and a soft shadow; 1 or 2 rows ("\n"). Returns the layer, cut to what it holds, and where it goes."""
+    layer = Image.new("RGBA", (W, 420), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    rows, size = fit(words, 980, 112, 2, smallest=64)
+    face = face_of("Serif", size, True)
+    y = 24
+    for row in rows.splitlines():
+        draw_marked_row(draw, y, row, face, "#ffffff", UCHU_RED, 6, "#050505")
+        y += size + 22
+    soft = ImageChops.offset(layer.getchannel("A"), 0, 6).filter(ImageFilter.GaussianBlur(9))
+    shadow = Image.new("RGBA", layer.size, (0, 0, 0, 0))
+    shadow.putalpha(soft.point(lambda level: round(level * 0.6)))
+    layer = Image.alpha_composite(shadow, layer)
+    box = layer.getbbox() or (0, 0, 1, 1)
+    return layer.crop(box), (box[0], UCHU_LABEL_Y - 24 + box[1])
+
+
+def uchu_layout(beat, release, has_photo):
+    """The "uchu" frame. Fixed (there from the first frame): the kicker's purple tag at the top left. A picture
+    scene shows its value big at the top (each picture's note does the same, drawn by Scene.render); a scene without
+    a picture shows its value or label big in the middle of the starfield, its headline under it."""
+    parts = []
+    if release.kicker:
+        parts.append(("fixed", uchu_tag(release.kicker), (0, UCHU_TAG_Y), 0))
+    if not has_photo:
+        image = starfield(H).copy()
+        chapter = beat.value or beat.label
+
+        def head(d):
+            words, size = fit(chapter, 980, 140, 2, smallest=72)
+            face = face_of("Serif", size, True)
+            rows = words.splitlines()
+            for index, row in enumerate(rows):
+                draw_marked_row(d, 760 + index * (size + 24) - (len(rows) - 1) * (size + 24) // 2, row, face,
+                                "#ffffff", UCHU_RED, 7, "#050505")
+
+        def name(d):
+            words, size = fit(beat.headline, 940, 60, 2, smallest=42)
+            for index, row in enumerate(words.splitlines()):
+                draw_marked_row(d, 960 + index * (size + 20), row, face_of("Serif", size, True), "#ffffff",
+                                UCHU_RED, 5, "#050505")
+        parts.append(piece("row", head, 0))
+        if beat.headline and beat.value:
+            parts.append(piece("row", name, 1))
+        return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), [part for part in parts if part]
+    image = Image.new("RGB", (W, H), "#03040a")
+    if beat.value:
+        art, at = uchu_label(beat.value)
+        parts.append(("row", art, at, 0))
     return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), [part for part in parts if part]
 
 
@@ -2449,6 +2579,12 @@ class Scene:
                         frame.paste(art, (40, KIROKU_NOTE_Y - 10 + round(10 * (1 - shown))), art)
             elif style.layout == "nazo":   # the cinematic grade and the dark corners over every picture
                 frame.paste(nazo_grade(picture), (0, self.top))
+                if style.uchu and photo.note:   # "uchu": what the picture shows, big at the top, with the picture
+                    art, at = uchu_label(photo.note)
+                    shown = ease((self.shown[1] - 0.2) / 0.35)
+                    if shown > 0:
+                        art = faded(art, shown) if shown < 1 else art
+                        frame.paste(art, (at[0], at[1] + round(18 * (1 - shown))), art)
             elif style.layout == "jidai":   # the picture under the title bar, its foot darkened for the headline
                 frame.paste(picture, (0, self.top))
                 frame.paste(jidai_shade(), (0, self.top + self.height - JIDAI_SHADE), jidai_shade())
@@ -2866,6 +3002,8 @@ def draw_plain_caption(image, caption, age=1.0):
         face, step, stroke, mark = face_of("Serif", KAMI_CAPTION, True), KAMI_CAPTION + 20, 7, "#ffffff"
     elif style.retro:   # "showa": white gothic, a heavy black outline, the keywords in yellow
         face, step, stroke, mark = face_of("Sans", SHOWA_CAPTION, True), SHOWA_CAPTION + 22, 9, SHOWA_YELLOW
+    elif style.uchu:   # "uchu": white mincho, a dark outline, the keywords in red
+        face, step, stroke, mark = face_of("Serif", UCHU_CAPTION, True), UCHU_CAPTION + 22, 6, UCHU_RED
     else:
         face, step, stroke, mark = face_of("Serif", NAZO_CAPTION, True), NAZO_CAPTION + 22, 5, NAZO_ORANGE
     height = step * len(rows) + 20
@@ -3090,7 +3228,7 @@ def draw_kami_quote(image, line, age, hook):
 def draw_nazo_quote(image, line, age, hook):
     """"nazo": the hook in big white serif rows in the middle of the frame, its keywords in red (every row there from
     the first frame). Any other quote line draws nothing: it is the line of a chapter card, whose own text says it."""
-    if not hook:
+    if not hook and not style.uchu:   # "uchu": any quote line stands big in the middle, as the hook does
         return
     if style.omotenashi:
         return draw_omotenashi_hook(image, line)
@@ -3105,11 +3243,11 @@ def draw_nazo_quote(image, line, age, hook):
     words, size = fit(line, 1000, 112, 4, smallest=64)
     rows = words.splitlines()
     step = size + 26
-    y = round(H * 0.47 - step * len(rows) / 2)
+    y = round(H * (UCHU_HOOK if style.uchu else 0.47) - step * len(rows) / 2)
     face = face_of("Sans" if style.drama else "Serif", size, True)
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
-    mark_colour = SHOWA_RED if style.drama else NAZO_RED
+    mark_colour = SHOWA_RED if style.drama else UCHU_RED if style.uchu else NAZO_RED
     stroke_w = 9 if style.drama else 8
     for index, row in enumerate(rows):
         draw_marked_row(draw, y + index * step, row, face, "#ffffff", mark_colour, stroke_w, "#050505")

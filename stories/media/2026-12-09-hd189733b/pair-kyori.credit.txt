@@ -1,0 +1,4 @@
+Harrison Schmitt / Apollo 17 (NASA, public domain); NASA, ESA, M. Kornmesser (CC BY 4.0)
+https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg
+https://commons.wikimedia.org/wiki/File:HD_189733_b.png
+地球と HD 189733b を並べた比較画像（tools/space_pair.py で合成）

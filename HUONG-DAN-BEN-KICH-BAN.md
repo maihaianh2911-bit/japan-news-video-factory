@@ -14,7 +14,7 @@ khoản theo các video trên trang (`python tools/video_issue.py --list` đánh
 
 | Kênh | Tài khoản TikTok | Làm gì (từ 8/12/2026) | Cần gì trước video đầu |
 | --- | --- | --- | --- |
-| 4 | スターの心に残る瞬間 `@koshitsu_kioku` | Sao Nhật B — cắt từ video YouTube chủ kênh gửi | chủ kênh thả video vào hộp `nguon-kenh-04` (đã có, đang trống) |
+| 4 | スターの心に残る瞬間 `@koshitsu_kioku` | Từ 9/12/2026: khoa học vũ trụ (hành tinh, bão, con số so với Trái Đất), 61–65 giây — khung `uchu` (mục 3.8) | không cần gì: ảnh NASA/ESA Claude tìm (video mẫu #199, HD 189733b) |
 | 6 | あの日の昭和 `@anohi_showa12` | Từ 9/12/2026: tài liệu lịch sử trầm tĩnh, nhiều số liệu, có cú chốt ngược, **90–100 giây** — khung `kiroku` (mục 3.7) | không cần gì: ảnh tư liệu Claude tìm (video mẫu #198, chiến tranh Tây Nam) |
 | 8 | `user5522168588157` | Từ 9/12/2026: một nghề ở Nhật, người làm nghề tự kể (xưng 私) — lời sâu sắc, bài học, tiền bạc; ảnh tìm được — repo `japan-remix-video-factory` (mục 3.6) | không cần gì: có kịch bản là dựng (video mẫu #58) |
 | 12 | 家族の健康ノート `@kazoku_kenko_1` | Truyện 2ch gia đình A — khung `2ch` (mục 3.2) | không cần gì |
@@ -55,7 +55,7 @@ Mọi video đọc bằng một giọng nam 青山龍星; các nhân vật đư�
 | 1 | Hoàng gia Nhật trước Reiwa | news | `story` / `album` / `magazine` / `band` + con dấu `kicker` | ảnh thật Claude tìm |
 | 2 | Review phim A | news | `band` (video nguồn dọc: `full`) | đoạn cắt từ video chủ kênh gửi |
 | 3 | Sao Nhật A | news | `band` hoặc `magazine` (nguồn dọc: `full`) | đoạn cắt từ video chủ kênh gửi |
-| 4 | Sao Nhật B | news | như kênh 3 | như kênh 3 |
+| 4 | Sao Nhật B (tên tài khoản; từ 9/12/2026 làm khoa học vũ trụ) | news | `uchu` (mục 3.8) | ảnh NASA/ESA, ảnh thật Claude tìm; ảnh so sánh Claude ghép |
 | 5 | Review hoạt hình A | news | `band` (nguồn dọc: `full`) | đoạn cắt từ video chủ kênh gửi |
 | 6 | Thế chiến 2 (tên tài khoản; từ 9/12/2026 làm tài liệu lịch sử) | news | `kiroku` (mục 3.7) | ảnh tư liệu thật Claude tìm |
 | 7 | Truyện bảng tin | news | `bbs` | máy tự vẽ bảng tin |
@@ -68,7 +68,7 @@ Mọi video đọc bằng một giọng nam 青山龍星; các nhân vật đư�
 | 14 | Tình huống 60 giây | news | `countdown` | ảnh phủ kín màn hình (có người đưa, hoặc Claude tìm) |
 
 Máy chặn (báo `WRONG CHANNEL?`) khi: `bbs` không nằm ở phiếu kênh 7; `2ch` không ở kênh 12/13; `countdown` không ở
-kênh 14; `showa` không ở kênh 9; `kiroku` không ở kênh 6; kênh 1 thiếu một trong ba con dấu `皇室の物語` / `皇室の話題` / `皇室秘話`; kịch bản
+kênh 14; `showa` không ở kênh 9; `kiroku` không ở kênh 6; `uchu` không ở kênh 4; kênh 1 thiếu một trong ba con dấu `皇室の物語` / `皇室の話題` / `皇室秘話`; kịch bản
 kênh 8 đẩy nhầm sang repo news. Các cặp kênh giống nhau (3–4, 5–10, 2–11, 12–13) máy không phân biệt: số kênh trên
 phiếu chính là tài khoản đăng.
 
@@ -174,9 +174,9 @@ Phần chung của mọi file ở repo news:
   Không đưa ảnh thì Claude tự tìm trên mạng: ảnh tìm được chỉ khớp lỏng với truyện (truyện là tình huống tự kể,
   không có ảnh thật của nó), nên ảnh làm riêng cho truyện là cách chính của kênh này.
 
-### 3.4 Kênh 2, 3, 4, 5, 10, 11 — cắt từ video chủ kênh gửi (`band`, nguồn dọc thì `full`)
+### 3.4 Kênh 2, 3, 5, 10, 11 — cắt từ video chủ kênh gửi (`band`, nguồn dọc thì `full`)
 
-(Kênh 6 thôi làm dạng này từ 9/12/2026: mục 3.7.)
+(Kênh 6 thôi làm dạng này từ 9/12/2026: mục 3.7. Kênh 4 cũng vậy: mục 3.8.)
 
 ```json
 {"title": "…", "date": "2026-12-09", "stage": "script", "issue": 204, "style": "band",
@@ -258,6 +258,48 @@ giây** đo bằng máy ở tốc độ 1.25 (máy chặn trên 102 giây). Vide
 - Claude thêm phần còn lại: ảnh (mỗi ảnh **tối đa 5 giây** và **khớp với ý câu đang đọc**: đúng người, đúng nơi, đúng
   trận được nhắc tới; khoảng 20 ảnh cho 93 giây, không ảnh nào dùng hai lần), tên
   ảnh in nhỏ ở góc trái (`"note"`, ví dụ `熊本城（1874年）`) và nhạc piano nhẹ.
+
+### 3.8 Kênh 4 — `uchu` (khoa học vũ trụ, từ 9/12/2026)
+
+Chủ kênh gửi 2 video mẫu 「ピンク色の惑星わたあめ惑星」 và 「地球の台風と木星の嵐」 (nền sao đen, hành tinh nằm giữa màn
+hình, đặt cạnh Trái Đất hay sao Mộc để so, chữ trắng lớn ở trên, phụ đề chữ mincho trắng) cùng kịch bản HD 189733b và
+hỏi: *"dạng này dựng đc ko, nếu đc thì làm cho kênh 4"*. Kênh 4 bỏ dạng cũ (cắt video sao Nhật). Mỗi video: **một**
+hành tinh / mặt trăng / cơn bão, kể bằng con số, **mỗi con số đặt cạnh một thứ người xem biết** (Trái Đất, sao Mộc,
+cơn bão mạnh nhất Nhật Bản, tốc độ âm thanh), một cú lật (thật ra nó là gì), và cuối là điều khoa học còn chưa biết.
+Luật chung vẫn giữ: **61–65 giây**, đo bằng `python tools/readings.py` ở tốc độ 1.25, nhắm **63–64 giây**.
+
+**Đừng ước độ dài bằng số chữ.** Kịch bản HD 189733b ước "~65 giây (~348 chữ)" nhưng đo ra **46 giây** (428 mora) ở
+giọng của mình; chính video mẫu 1 cũng chỉ 50 giây nếu đọc bằng giọng mình. Một video 63–64 giây cần khoảng
+**590–620 mora**, tức **khoảng 18–20 câu ngắn** như trong kịch bản đó.
+
+```json
+{"title": "…", "date": "2026-12-10", "stage": "script", "issue": 206, "style": "uchu",
+ "kicker": "宇宙の不思議",
+ "keywords": ["青い惑星", "約64光年", "ガラスの雨"],
+ "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}, "voice": 2.4,
+ "fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance": true},
+ "scenes": [
+  {"label": "青い惑星", "headline": "地球そっくりの青い惑星", "lines": [
+    {"text": "地球そっくりの美しい青い惑星が見つかりました。", "quote": true}]},
+  {"label": "距離", "value": "約64光年", "headline": "宇宙ではご近所", "lines": [
+    "地球から約64光年と、宇宙ではかなりのご近所にあります。"]}]}
+```
+
+- `kicker`: nhãn tím nhỏ ở góc trên trái, suốt video (tối đa khoảng 8 chữ; video mẫu ghi 「1本目」).
+- **Câu đầu là hook** `{"text": "…", "quote": true}` (tối đa 56 chữ): in to giữa màn hình, từ nào có trong `keywords`
+  thì tô đỏ.
+- **`value` của cảnh = chữ trắng lớn ở trên màn hình** suốt cảnh đó: tên hành tinh, khoảng cách, con số
+  (`HD 189733b`, `約64光年`, `約1000℃`); tối đa 2 dòng, khoảng 12 chữ một dòng. Không cần cảnh nào cũng có. Cảnh có hai
+  con số nối nhau (「約1000度」 rồi 「秒速2000m」) thì Claude tách thành tên trên từng ảnh, lấy đúng chữ trong câu.
+- `headline`, `label`: không hiện trong khung này, vẫn ghi (để liệt kê). Cảnh 1–3 câu.
+- Tên riêng và số đọc khó (`HD 189733b`, `TOI-791 b`) phải có `say`: máy đọc 「HD 189733b」 thành
+  「ジューハチマンキューセン…」; đọc đúng: `エイチディー・イチハチキューナナサンサン・ビー`.
+- Claude thêm phần còn lại: ảnh (ảnh vẽ và ảnh chụp của NASA, ESA, JAXA trước: hành tinh của ngôi sao khác chưa có ảnh
+  chụp, chỉ có ảnh vẽ của các cơ quan đó; ảnh thật cho những thứ trên Trái Đất đem ra so; ảnh so sánh hai hành tinh
+  Claude tự ghép; ảnh AI chỉ khi không có gì khác, và caption ghi ※), mỗi ảnh **tối đa 5 giây**, không ảnh nào dùng
+  hai lần, nhạc piano nhẹ.
+- Caption: như mục 4; điều khoa học chưa chắc (ví dụ "mưa thủy tinh" là suy ra từ quan sát, chưa ai thấy tận mắt)
+  ghi trong dòng ※.
 
 ### 3.6 Kênh 8 — repo `japan-remix-video-factory` (một nghề ở Nhật, người làm nghề tự kể)
 

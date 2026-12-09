@@ -1,0 +1,4 @@
+Kevin M. Gill (CC BY 2.0); NASA, ESA, M. Kornmesser (CC BY 4.0)
+https://commons.wikimedia.org/wiki/File:Jupiter_-_December_10_2000_(49128253132).png
+https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_deep_blue_planet_HD_189733b_(cropped).jpg
+木星と HD 189733b を並べた比較画像（tools/space_pair.py で合成）

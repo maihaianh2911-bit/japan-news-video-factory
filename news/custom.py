@@ -25,6 +25,8 @@ STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "sce
 STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide", "album", "magazine", "jidai", "goods",
           "kami", "nazo", "jiken", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "bbs", "2ch",
           "countdown", "kiroku", "uchu")
+# "uchu" (channel 4, owner 9/12/2026, sending two space shorts: "dạng này dựng đc ko, nếu đc thì làm cho kênh 4"): the
+# planet over a starfield; a picture's "note" (or a scene's "value") stands big at the top: a name, a figure.
 # "kiroku" (channel 6, owner 9/12/2026: "dựng kiểu này nhưng nhanh hơn, thế này lâu quá, bỏ luật dựng cũ"): the calm
 # documentary of an event of history, rich in figures, about 90–100 s (KIROKU_LONGEST); each picture may carry a
 # "note", what it shows, printed small at its left.
@@ -180,7 +182,7 @@ def check_photo(photo, where, searches):
         problems.append(f'{where}: "fit" must be "cover" or "contain", got {photo["fit"]!r}')
     if "note" in photo and (not isinstance(photo["note"], str) or not 0 < len(photo["note"].strip()) <= NOTE_MOST):
         problems.append(f'{where}: "note" is what the picture shows, printed small at its left in the "kiroku" frame '
-                        f'({NOTE_MOST} characters at most), got {photo["note"]!r}')
+                        f'and big at the top in the "uchu" frame ({NOTE_MOST} characters at most), got {photo["note"]!r}')
     if "enhance" in photo and not isinstance(photo["enhance"], bool):
         problems.append(f'{where}: "enhance" must be true or false (false: this picture is left as it is, not lit '
                         f'and not enlarged), got {photo["enhance"]!r}')
@@ -364,6 +366,11 @@ def validate(data, name=None):
                     problems += text_problem(line, at)
         if "photo" in scene:
             problems += check_photos(scene["photo"], where, searches)
+            if data.get("style") == "uchu" and scene.get("value"):   # both stand big at the top of the frame
+                shown = scene["photo"] if isinstance(scene["photo"], list) else [scene["photo"]]
+                if any(isinstance(photo, dict) and photo.get("note") for photo in shown):
+                    problems.append(f'{where}: in the "uchu" frame the scene\'s "value" and a picture\'s "note" both '
+                                    f'stand big at the top: keep one of them')
         if "product" in scene:
             if data.get("style") != "goods":
                 problems.append(f'{where}: "product" (the card of the product) belongs to the "goods" style')

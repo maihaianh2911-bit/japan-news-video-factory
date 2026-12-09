@@ -16,7 +16,7 @@ in the list of one account, so the numbers are sure.
 
 | # | TikTok account (page of 9/12/2026) | Videos on its page (views) | What it makes since 8/12/2026 |
 | --- | --- | --- | --- |
-| 4 | スターの心に残る瞬間 `@koshitsu_kioku` | DAIGO 382, 佐々木希 370, 安室奈美恵 276, 杉良太郎 175, 北斗晶 173 | Sao Nhật B: cuts of the owner's YouTube videos (`band` · `magazine`); box `nguon-kenh-04` |
+| 4 | スターの心に残る瞬間 `@koshitsu_kioku` | DAIGO 382, 佐々木希 370, 安室奈美恵 276, 杉良太郎 175, 北斗晶 173 | since 9/12/2026: a space explainer (a planet, a storm, its figures against the Earth's), in the `uchu` frame (below the table) |
 | 6 | あの日の昭和 `@anohi_showa12` | 江戸の男 779, 昭和の方が恵まれていた3選 556, Seria 475, 消えたチェーン店 396 | since 9/12/2026: a calm documentary of an event of history, 90–100 s, in the `kiroku` frame (below the table) |
 | 8 | `user5522168588157` | 厳島 362, 関ヶ原 269, 本能寺 260, 明智光秀 248, the three 「…てはいけない」3選 158–205 | since 9/12/2026: a job in Japan told by the one who does it (私), over searched photographs, made in `japan-remix-video-factory` (below the table) |
 | 12 | 家族の健康ノート `@kazoku_kenko_1` | キャサリン妃とメーガン妃 673, 地下鉄 602, 点字ブロック 508, Victoria, Margaret | Truyện 2ch gia đình A (`2ch`) |
@@ -49,11 +49,29 @@ in the list of one account, so the numbers are sure.
   `nguon-kenh-06` stays, unused). First video: issue #198, `stories/2026-12-09-seinan-senso.json`. **Claude's
   reading**: "bỏ luật dựng cũ" is taken as dropping channel 6's old rules (the cuts, the `band`/`story` frames, the
   61–65 s), not the common rules of every channel (Japanese, vertical, the voice, the picture rules).
+- **Channel 4 became a space explainer later the same day** (the owner sent two Japanese space shorts,
+  「ピンク色の惑星わたあめ惑星」 and 「地球の台風と木星の嵐」 (a black starfield, the planet whole in the middle, the
+  Earth or Jupiter beside it, a big white label at the top, white mincho captions), with a script of the script side
+  about HD 189733b: "dạng này dựng đc ko, nếu đc thì làm cho kênh 4, phần hình ảnh nên làm như nào nhỉ?"): one
+  planet, moon or storm told with its figures, each figure set against something known (the Earth, Jupiter, the
+  strongest typhoon, the speed of sound), a turn (what it really is), and what is still not known at the end; the
+  common rules hold (61–65 s at 1.25, measured). The frame `uchu` is the samples' look (what a story carries: "What
+  the script side pushes", below; in Vietnamese §3.8 of `HUONG-DAN-BEN-KICH-BAN.md`). **The pictures** (the owner's
+  question, Claude's answer): the drawings and photographs of NASA, ESA and JAXA first (free to use, credited: the
+  planets of other stars have no photograph, only their agencies' drawings), real photographs for the comparisons on
+  Earth (a typhoon from space, a jet at the speed of sound, molten glass), the comparisons themselves composed by
+  Claude (`tools/space_pair.py`: two planets on the frame's sky, a line or 「＜」 between them); an AI picture only for
+  what none of them shows (common rule 14, a ※ note in the caption). Each picture at most 5 seconds, none twice.
+  The cuts of a source video are no longer channel 4's (its box `nguon-kenh-04` stays, unused). First video: issue
+  #199, `stories/2026-12-09-hd189733b.json` (its script measured 46 s: sent back to the script side). **Claude's
+  reading**: "làm cho kênh 4" is taken as channel 4 making this kind from now on (as channels 6 and 8 changed that
+  day), not one video only; the issue title keeps `[4. Sao Nhật B]`, the account's label.
 - `python tools/video_issue.py --list` marks the six with ★ (both repos).
 - **Claude's reading, not the owner's words**: an issue of one of the six is taken first. Channel 1 was not named; the
   owner called it the account to keep on 8/12/2026, so its issues are built as before. An issue of another channel that
   the script side opens is still built (coordination rule 1), after those of the six.
-- **What each of the six needs before its first video** (9/12/2026): 4, a source video in its box (an empty draft);
+- **What each of the six needs before its first video** (9/12/2026): 4, nothing (NASA/ESA pictures Claude searches, the
+  `uchu` frame);
   6, nothing (archive pictures Claude searches, the `kiroku` frame); 8, nothing (the photo frame of `doodle/`, first video #58 of the remix repo); 12, 13 and 14, nothing in the machine — their frames work,
   and their trials of 8/12/2026 still wait for the owner's word, so the first video is built as the trial looks; 14 is
   best with 16–20 pictures made for the story (`stories/media/<name>/01.jpg`…), else Claude searches.
@@ -102,7 +120,7 @@ in the list of one account, so the numbers are sure.
 | 1 | `[1. Hoàng gia Nhật trước Reiwa]` | news | `story` · `album` · `magazine` · `band`; seal `皇室の物語`, `皇室の話題` or `皇室秘話` | real photographs Claude searches; a video the owner sends when there is one. **Unchanged.** |
 | 2 | `[2. Review phim A]` romance films, TV drama | news | `band` (a 16:9 source whole in the wide band), `full` for a vertical source | cuts of the video the owner sends |
 | 3 | `[3. Sao Nhật A]` Japanese stars, cut from YouTube videos (the account out of beta) | news | `band` · `magazine`, `full` for a vertical source | cuts of the video the owner sends |
-| 4 | `[4. Sao Nhật B]` the same, to compare with 3 | news | as 3 | cuts of the video the owner sends |
+| 4 | `[4. Sao Nhật B]` (the account's label) since 9/12/2026: a space explainer, 61–65 s | news | **`uchu`** (9/12/2026) | NASA/ESA/JAXA drawings and photographs, real photographs Claude searches; comparisons Claude composes (`tools/space_pair.py`) |
 | 5 | `[5. Review hoạt hình A]` anime reviews | news | `band`, `full` | cuts of the video the owner sends |
 | 6 | `[6. Thế chiến 2]` (the account's label) since 9/12/2026: a calm documentary of history, 90–100 s | news | **`kiroku`** (9/12/2026) | real archive pictures Claude searches (`wiki:`, `jps:`, `web:`), each at most 5 s, fitting the words read |
 | 7 | `[7. Truyện bảng tin]` a story told on a thread board | news | **`bbs`** (new) | nothing: the board is drawn by the machine |
@@ -120,7 +138,7 @@ in the list of one account, so the numbers are sure.
 - **The channel check** (`tools/video_issue.py`): the issue's title gives the channel. The seals, frames and first-line
   words that told the kinds of 4–5/12/2026 apart were taken out on 8/12/2026 (the owner: "khi bên kịch bản mở phiếu mới
   không bị máy chặn lỗi WRONG CHANNEL"). What is still held: channel 1 carries one of its three seals; `bbs` is 7's,
-  `2ch` 12's and 13's, `countdown` 14's, `showa` 9's; a story of channel 8 is a `doodle` story of the remix repo; a
+  `2ch` 12's and 13's, `countdown` 14's, `showa` 9's, `kiroku` 6's, `uchu` 4's; a story of channel 8 is a `doodle` story of the remix repo; a
   story stands in the table of its own channel in `DA-LAM.md`. The pairs (3 and 4, 5 and 10, 2 and 11, 12 and 13) make
   the same kind and are not told apart by the machine: the number in the issue's title is the account. An issue opened
   under an older name of its channel (`[7. Hậu trường Hoàng gia Nhật]`) is of the old kind: only its table is compared.
@@ -262,7 +280,30 @@ hợp với ý"); the video goes back into black at its end.
    "headline": "17昼夜の激戦", "lines": ["政府軍が1日に撃った弾は、およそ32万発。"]}]}
 ```
 
-**The video channels — 2, 3, 4, 5, 10, 11** (channel 6 left them on 9/12/2026: `kiroku` above). The usual story file with `"style": "band"` (`"full"` when the source
+**`uchu` — channel 4 (9/12/2026).** The look of the two space shorts the owner sent: a black starfield; a picture
+that fills the frame, or a planet shown whole (`"fit": "contain"`) floating on the sky, its edges melting into it;
+the story's `kicker` in a purple tag at the top left (「宇宙の不思議」; the samples' 「1本目」); **a big white label at
+the top** (about y 320, mincho, 2 rows at most, the `keywords` red): the scene's `value`, or the `"note"` of the
+picture on screen (24 characters at most), which changes with the picture: the name of the planet, a distance, a
+figure (「HD 189733b」, 「約64光年」, 「秒速2000m超え」); the captions short, white mincho with a dark outline, a little
+under the middle (y 1290), the `keywords` red; the hook (a line `"quote": true`, 56 characters at most) big in the
+middle (y 0.62 of the height), white with the keywords red, and any other line `"quote": true` the same. A scene
+has a `value` or pictures with notes, not both (`python -m news.custom` refuses it). A scene without a picture
+shows its `value` (else its `label`) big on the sky. Scenes of 1–3 lines; every picture at most 5 seconds, fitting
+the words read while it is on screen.
+```json
+{"title": "…", "date": "2026-12-10", "stage": "script", "issue": 206, "style": "uchu",
+ "kicker": "宇宙の不思議", "keywords": ["青い惑星", "約64光年", "ガラスの雨"],
+ "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}, "voice": 2.4,
+ "fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance": true},
+ "scenes": [
+  {"label": "青い惑星", "headline": "地球そっくりの青い惑星", "lines": [
+    {"text": "地球そっくりの美しい青い惑星が見つかりました。", "quote": true}]},
+  {"label": "距離", "value": "約64光年", "headline": "宇宙ではご近所", "lines": ["地球から約64光年と、宇宙ではかなりのご近所にあります。"]}]}
+```
+
+**The video channels — 2, 3, 5, 10, 11** (channel 6 left them on 9/12/2026: `kiroku` above; channel 4 the same day:
+`uchu` above). The usual story file with `"style": "band"` (`"full"` when the source
 video is vertical), the five effects (`"fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance":
 true}`), a `kicker` (a short seal of the kind, free), a `masthead` of 12 characters at most (the name of the film, the
 star), and for every scene `label`, `headline` (2 rows at most) and `lines`; the first line a `"quote": true` hook.
@@ -640,7 +681,8 @@ deleted (common rule 18).
 | 7 (`bbs`), 12 and 13 (`2ch`) | `[7. Truyện bảng tin]`, `[12. Truyện 2ch gia đình A]`, `[13. Truyện 2ch gia đình B]` | the board's name or tag, the script's | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 14 (`countdown`) | `[14. Tình huống 60 giây]` | not shown | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 6 (`kiroku`) | `[6. Thế chiến 2]` | the script's `kicker`, small in gold on the title card | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
-| 2, 3, 4, 5, 10, 11 (the video channels) | `[2. Review phim A]` … `[11. Review phim B]` | free, the script's | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 4 (`uchu`) | `[4. Sao Nhật B]` | the script's `kicker`, in a purple tag at the top left | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 2, 3, 5, 10, 11 (the video channels) | `[2. Review phim A]` … `[11. Review phim B]` | free, the script's | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 
 - The speed 1.25 is one speed for every kind since 26/11/2026 (the history videos read at 1.08–1.15 before); `ts`
   keeps the owner's 1.3.
@@ -1094,6 +1136,11 @@ videos by their frame and by the name in the seal:
   frame underneath (`layout` "nazo", flag `kiroku`); `kiroku_layout`, `kiroku_title`, `kiroku_card`, `kiroku_grade`,
   `draw_kiroku_caption`, `draw_kiroku_quote` in `news/render.py`; a picture's `"note"` (`Photo.note`) is drawn by
   `Scene.render`, the card of a scene with a value too (`Scene.card`). `tools/encode_test.py` encodes it.
+- `"style": "uchu"` (9/12/2026, channel 4; "What the script side pushes" says what a story carries): the `nazo` frame
+  underneath (`layout` "nazo", flag `uchu`), no colour grade; `starfield`, `uchu_whole` (a whole picture over the sky,
+  the lighter of the two, its edges feathered), `uchu_tag`, `uchu_label`, `uchu_layout` in `news/render.py`; a
+  picture's `"note"` is drawn big at the top by `Scene.render`. `tools/space_pair.py` composes two planets on the same
+  sky (cut out as discs). `tools/encode_test.py` encodes it.
 - `"style": "jidai"` — **the frame of every history video since 30/11/2026** (block 3, "Must — the frame and the
   pictures"; trial `2026-11-30-thu-jidai-takamatsu`, issue #112, owner: "ổn"): the title bar, the picture across the
   whole width, the headline and the hook on its darkened foot, big captions on the black under it. `tools/encode_test.py`
