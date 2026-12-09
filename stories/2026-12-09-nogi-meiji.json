@@ -5,7 +5,7 @@
  "kicker": "皇室秘話",
  "source": "河合敦『神社で読み解く日本史の謎』、山路弥吉『乃木大将』ほか",
  "date": "2026-12-09",
- "stage": "find",
+ "stage": "render",
  "max_seconds": 75,
  "voice": 2.4,
  "pace": {
