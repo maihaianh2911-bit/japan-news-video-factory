@@ -37,8 +37,9 @@ trên các kênh đã đổi nội dung … để khi bên kịch bản mở phi
   - the seal of channel 1 (unchanged): a channel-1 story carries 皇室の物語, 皇室の話題 or 皇室秘話, and those seals are
     channel 1's alone;
   - the frames that belong to one kind: showa is channel 9's, bbs channel 7's, 2ch channel 12's, xpost channel 13's
-    (since 9/12/2026; 2ch was 12's and 13's until then), countdown channel 14's (a story in one of them under another
-    channel's issue was opened under the wrong number);
+    (since 9/12/2026; 2ch was 12's and 13's until then), kiroku channel 6's, uchu channel 4's, fushi channel 14's
+    (since 9/12/2026; countdown, its kind of 8/12/2026, stopped) (a story in one of them under another channel's issue
+    was opened under the wrong number);
   - the table of DA-LAM.md that lists the story (each heading says "kênh <N>"), and a new story is not listed in a
     table of a stopped kind (its heading says ĐÃ DỪNG);
   - the repo: a channel's issue and story stand in the repo that makes it.
@@ -73,7 +74,7 @@ CHANNELS = {
     11: ("Review phim B", NEWS, "5319e7", "Review phim hình sự, chuyện thật — cắt từ video chủ kênh gửi"),
     12: ("Truyện 2ch gia đình A", NEWS, "006b75", "Truyện 2ch gia đình (kênh ở lại beta) — tự dựng, khung 2ch"),
     13: ("Truyện 2ch gia đình B", NEWS, "d11f1f", "Từ 9/12/2026: truyện tự kể (私) như một bài đăng dài trên mạng xã hội — chữ trên nền trắng, khung xpost"),
-    14: ("Tình huống 60 giây", NEWS, "4b0082", "Tình huống 60 giây có đồng hồ đếm ngược — tự dựng, khung countdown"),
+    14: ("Tình huống 60 giây", NEWS, "4b0082", "Sự thật tàn nhẫn về tiền và đời người …3選, tranh biếm hoạ Shōwa — khung fushi (từ 9/12/2026)"),
 }
 # The six accounts production focuses on (owner, 9/12/2026, sending their TikTok pages: "bọn mình sx tập trung làm 6
 # kênh này"; CLAUDE.md, "9/12/2026: production focuses on six accounts"): marked ★ by --list, nothing else.
@@ -94,7 +95,7 @@ MAKES = {
     11: ("band (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
     12: ("2ch", "thẻ thoại vẽ bằng máy; tranh minh hoạ nếu có (stories/media/<tên>/)"),
     13: ("xpost", "bài đăng chữ đen trên nền trắng máy tự vẽ, tranh minh hoạ nhảy ra theo câu (Claude tìm)"),
-    14: ("countdown", "tranh/ảnh tràn màn hình (stories/media/<tên>/ hoặc máy tìm)"),
+    14: ("fushi", "tranh biếm hoạ kiểu Shōwa vẽ riêng cho từng câu chuyện (ChatGPT, prompt cố định; stories/media/<tên>/), bìa trắng; mỗi ảnh 3–4 giây"),
 }
 
 # The seals (kicker) that belong to one channel. Channel 1 is as it was on 8/12/2026 ("giữ nguyên tuyệt đối Kênh 1"):
@@ -104,11 +105,13 @@ MAKES = {
 SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1},
          "夫婦の物語": {3, 4}, "家族の物語": {3, 4}, "昭和のスター": {3, 4}, "あの人の今": {3, 4}, "人物伝": {3, 4}}
 SEALED_CHANNELS = {1}   # the channels whose story must carry one of their seals
-# The frames made for one kind (news/render.py). The frames of the kinds that stopped on 8/12/2026 (sengoku, shinen,
-# dagashi, omotenashi, mochi) stay in the engine and belong to no channel: any channel may use them.
+# The frames made for one kind (news/render.py). The frames of the kinds that stopped (sengoku, shinen, dagashi,
+# omotenashi, mochi on 8/12/2026; countdown, channel 14's until 9/12/2026) stay in the engine and belong to no channel.
 # Channel 13 (owner, 9/12/2026, sending the sample 「亡くなった同級生を41人目の卒業生にした話」: "chọn 1 trong 2 kênh 4 và
-# 13"; Claude chose 13): xpost from that day, the account keeps its name; 2ch is channel 12's alone.
-FRAMES = {"showa": {9}, "bbs": {7}, "2ch": {12}, "xpost": {13}, "countdown": {14}, "kiroku": {6}, "uchu": {4}}
+# 13"; Claude chose 13): xpost from that day, the account keeps its name; 2ch is channel 12's alone. Channel 14 (owner,
+# 9/12/2026: "chốt kênh này vào kênh 14", "đẩy lên nhánh main thay cho luật cũ"): fushi from that day, the account
+# keeps its name.
+FRAMES = {"showa": {9}, "bbs": {7}, "2ch": {12}, "xpost": {13}, "fushi": {14}, "kiroku": {6}, "uchu": {4}}
 SPLIT = "2026-12-04"    # the seal of channel 1 is asked for since that day
 BUSY = {NEWS: "jnews-busy", REMIX: "remix-busy"}
 EXTRA = {NEWS: ["jnews"], REMIX: ["remix"]}   # the kind label of each repo's issues

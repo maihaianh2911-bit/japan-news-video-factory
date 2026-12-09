@@ -2,7 +2,8 @@
 # What a chat session needs before its first preview, in one go (run it once when the chat starts):
 #
 #   bash tools/setup_session.sh            the fonts and ffmpeg, the Python packages of the preview and of the picture
-#                                          effects, the reading dictionary of tools/readings.py, the display typeface
+#                                          effects, the reading dictionary of tools/readings.py, the display typefaces
+#                                          (Shippori Mincho B1; Noto Serif JP for the "fushi" frame of channel 14)
 #   bash tools/setup_session.sh listen     … and the speech-to-text of tools/listen.py (a source video's words)
 #   bash tools/setup_session.sh cut        … and rembg (cutting a person out of a photograph)
 #
@@ -25,6 +26,15 @@ if [[ ! -s $FONT ]]; then
     && mv "$FONT.part" "$FONT"; } || rm -f "$FONT.part"
 fi
 if [[ -s $FONT ]]; then say "display typeface" ok; else say "display typeface" MISSING; fi
+
+FONT=fonts/NotoSerifJP-wght.ttf   # the typeface of the "fushi" frame (channel 14)
+if [[ ! -s $FONT ]]; then
+  mkdir -p fonts
+  { curl -fsSL --retry 3 --max-time 180 -o "$FONT.part" \
+      "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserifjp/NotoSerifJP%5Bwght%5D.ttf" \
+    && mv "$FONT.part" "$FONT"; } || rm -f "$FONT.part"
+fi
+if [[ -s $FONT ]]; then say "fushi typeface" ok; else say "fushi typeface" MISSING; fi
 
 if python3 -c "from news import depth; depth.session()" >/dev/null 2>&1
 then say "depth model" ok; else say "depth model" MISSING; fi

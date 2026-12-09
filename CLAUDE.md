@@ -21,7 +21,7 @@ in the list of one account, so the numbers are sure.
 | 8 | `user5522168588157` | 厳島 362, 関ヶ原 269, 本能寺 260, 明智光秀 248, the three 「…てはいけない」3選 158–205 | since 9/12/2026: **Chuyện người nổi tiếng thế giới**, the true story of a real person known around the world, told in the third person over real photographs, made in `japan-remix-video-factory` (below the table) |
 | 12 | 家族の健康ノート `@kazoku_kenko_1` | キャサリン妃とメーガン妃 673, 地下鉄 602, 点字ブロック 508, Victoria, Margaret | Truyện 2ch gia đình A (`2ch`) |
 | 13 | (name hidden on the page) | 眞子さん・佳子さま 625, 秋篠宮プロポーズ 524, テニスコート 369, 医学部9浪 360 | since 9/12/2026: a story told in the first person as a long post (`xpost`, below the table) |
-| 14 | 命を救った決断 `@inochi_no_ketsudan` | 第3子1000万円 260, 新幹線 168, 嘘6つの方法 144, 3つの錯覚 144 | Tình huống 60 giây (`countdown`) |
+| 14 | 命を救った決断 `@inochi_no_ketsudan` | 第3子1000万円 260, 新幹線 168, 嘘6つの方法 144, 3つの錯覚 144 | since 9/12/2026: harsh truths about money and people, 「…残酷な理由3選」, over drawn Shōwa caricatures (`fushi`, below the table) |
 
 - The pages still show the kinds of before 8/12/2026: none of the six has a video of its kind of today yet.
 - **Channel 8 is "Chuyện người nổi tiếng thế giới" since 9/12/2026, and makes nothing else** (owner, asked what channel
@@ -75,6 +75,16 @@ in the list of one account, so the numbers are sure.
   reads them, and pictures pop in with their lines. **Its rules are the block "`xpost` — channel 13" below and nothing
   else** (in Vietnamese §3.9 of `HUONG-DAN-BEN-KICH-BAN.md`); the `2ch` rules are channel 12's alone. The issue title
   stays `[13. Truyện 2ch gia đình B]` (the account's label).
+- **Channel 14 became harsh truths over Shōwa caricatures the same day** (the owner pasted a script of the script side,
+  「優しい人ほど一生貧乏な残酷な理由3選」, asked which of 4, 6, 8, 12, 13, 14 fits it, then sent the Japanese short
+  「なぜ低学歴ほど金持ちになるのか残酷すぎる理由」 with "làm dạng này đc ko, hình ảnh này là kiểu gì, mà ng nhật rất thích",
+  and: "chốt kênh này vào kênh 14"). Claude built a trial of the first 12 seconds with the pictures the owner had
+  ChatGPT draw from Claude's prompts; the owner: "Ok chốt, đẩy lên nhánh main thay cho luật cũ, xoá luật cũ đi đừng để
+  chồng chéo". The frame `fushi` is that trial's look; **its rules are the block "`fushi` — channel 14" below and
+  nothing else** (in Vietnamese §3.3 of `HUONG-DAN-BEN-KICH-BAN.md`). The rules of the 60-second situations
+  (`countdown`, 8/12/2026) were taken out, not kept beside them: their block is `git show fa15c68:CLAUDE.md`; the
+  `countdown` frame stays in the engine for its trial (`2026-12-08-thu-countdown-shuden`) and belongs to no channel. The
+  issue title stays `[14. Tình huống 60 giây]` (the account's label, as channels 4, 6 and 13 kept theirs).
 - `python tools/video_issue.py --list` marks the six with ★ (both repos).
 - **Claude's reading, not the owner's words**: an issue of one of the six is taken first. Channel 1 was not named; the
   owner called it the account to keep on 8/12/2026, so its issues are built as before. An issue of another channel that
@@ -82,9 +92,10 @@ in the list of one account, so the numbers are sure.
 - **What each of the six needs before its first video** (9/12/2026): 4, nothing (NASA/ESA pictures Claude searches, the
   `uchu` frame fixed on 9/12/2026; its first video, #199, waits for a script of 61–65 s);
   6, nothing (archive pictures Claude searches, the `kiroku` frame); 8, nothing (the frame `PersonFrame.tsx` of the remix repo; the owner looks at the sheet of pictures before the render); 13, nothing (the `xpost` frame,
-  fixed on 9/12/2026, illustrations Claude searches); 12 and 14, nothing in the machine — their frames work,
-  and their trials of 8/12/2026 still wait for the owner's word, so the first video is built as the trial looks; 14 is
-  best with 16–20 pictures made for the story (`stories/media/<name>/01.jpg`…), else Claude searches.
+  fixed on 9/12/2026, illustrations Claude searches); 12, nothing in the machine — its frame works, and its trial
+  of 8/12/2026 still waits for the owner's word, so the first video is built as the trial looks; 14, nothing in the
+  machine (the `fushi` frame, fixed on 9/12/2026), but its pictures are drawn for each story: Claude writes their
+  prompts from the approved script, the owner has ChatGPT draw them (the block "`fushi` — channel 14").
 
 ### Who does what
 - **The script side** (another assistant working with the owner) writes the script, measures it at 63–64 s
@@ -140,16 +151,17 @@ in the list of one account, so the numbers are sure.
 | 11 | `[11. Review phim B]` crime films, true stories | news | as 2 | cuts of the video the owner sends |
 | 12 | `[12. Truyện 2ch gia đình A]` (the account stays in beta) | news | **`2ch`** (new) | the board is drawn; illustrations when someone supplies them |
 | 13 | `[13. Truyện 2ch gia đình B]` since 9/12/2026: a story told in the first person as a long post | news | **`xpost`** (9/12/2026) | the post drawn by the machine, and pictures that pop in with their line (illustrations Claude searches) |
-| 14 | `[14. Tình huống 60 giây]` a situation in 60 seconds | news | **`countdown`** (new) | pictures that fill the screen: supplied, or searched |
+| 14 | `[14. Tình huống 60 giây]` (the account's label) since 9/12/2026: harsh truths about money and people, 「…残酷な理由3選」 | news | **`fushi`** (fixed 9/12/2026) | pictures drawn for the story in the style of a 1970s Shōwa caricature (ChatGPT, from Claude's prompts), a white cover |
 
 - **The three new frames were shown to the owner as trials on 8/12/2026** (`2026-12-08-thu-bbs-3man`,
   `2026-12-08-thu-2ch-gibo`, `2026-12-08-thu-countdown-shuden`, made from the script side's own sample scripts) and wait
   for the owner's word ("dựng bản thử ngắn cho tao duyệt khung trước"). What the owner changes on them is written here.
-  The `xpost` frame of channel 13 was shown the same way on 9/12/2026, and fixed the same day.
+  The `xpost` frame of channel 13 and the `fushi` frame of channel 14 were shown the same way on 9/12/2026, and fixed
+  the same day; `countdown` went with channel 14's old kind.
 - **The channel check** (`tools/video_issue.py`): the issue's title gives the channel. The seals, frames and first-line
   words that told the kinds of 4–5/12/2026 apart were taken out on 8/12/2026 (the owner: "khi bên kịch bản mở phiếu mới
   không bị máy chặn lỗi WRONG CHANNEL"). What is still held: channel 1 carries one of its three seals; `bbs` is 7's,
-  `2ch` 12's, `xpost` 13's, `countdown` 14's, `showa` 9's, `kiroku` 6's, `uchu` 4's; a story of channel 8 is a `doodle` story of the remix repo; a
+  `2ch` 12's, `xpost` 13's, `fushi` 14's, `showa` 9's, `kiroku` 6's, `uchu` 4's; a story of channel 8 is a `doodle` story of the remix repo; a
   story stands in the table of its own channel in `DA-LAM.md`. The pairs (3 and 4, 5 and 10, 2 and 11) make
   the same kind and are not told apart by the machine: the number in the issue's title is the account. An issue opened
   under an older name of its channel (`[7. Hậu trường Hoàng gia Nhật]`) is of the old kind: only its table is compared.
@@ -232,37 +244,66 @@ as a card with a round mark and a name plate in the speaker's colour.
   opening sentence is set in the largest type that stands inside it (both put right on 8/12/2026: with a two-row
   title the picture lay over the title, and the opening sentence ran out of the small board).
 
-**`countdown` — channel 14.** The picture fills the screen; a clock at the top counts down to zero at the last word;
-the hook big in the middle (keywords red); white captions with yellow keywords.
+**`fushi` — channel 14 (9/12/2026).** The look of the Japanese short the owner sent (「なぜ低学歴ほど金持ちになるのか
+残酷すぎる理由」), approved on a trial of its first 12 seconds ("Ok chốt"): harsh truths about money, work and people,
+told as 「…残酷な理由3選」 over pictures drawn in the style of a 1970s Shōwa satirical caricature. **The first scene is
+the cover**, there from the first frame and held while its line (the title read aloud) is spoken: a white page, the
+`masthead` (the title, a question, 28 characters at most, 2 rows; a `\n` chooses where it breaks) in black in a grey
+box, the `kicker` (「残酷な理由3選」, 12 characters at most) big in black under it, the cover's picture in a band under
+them (1080×920 from y 790); no caption under the cover; it goes white at its end and the next scene comes in at once.
+**Then every picture fills the screen** and moves slowly; the captions stand a little under the middle (about y 1210),
+white heavy mincho (Noto Serif JP Black) with a soft dark glow, no hard outline, 2 rows of about 13 characters, the
+`keywords` in orange. **A scene with a `value`** is a card over its darkened picture for the whole scene: the `value`
+big in white between 「」 (14 characters at most, about y 900), the `evidence` small in orange over it (「1つ目」), a
+white flash, a red and a blue light drifting over it, a hit on the sound; it comes in by a hard cut (the flash is the
+cut), and its captions run under it as usual. No line is printed as a quote (`"quote"` is not needed). 61–65 s at 1.25
+(common rules 2 and 3).
 ```json
-{"title": "…", "date": "2026-12-09", "stage": "script", "issue": 203, "style": "countdown",
- "clock": 60, "kicker": "60秒の状況",
- "keywords": ["終電", "今すぐ降りろ"],
+{"title": "…", "date": "2026-12-10", "stage": "script", "issue": 207, "style": "fushi",
+ "kicker": "残酷な理由3選", "masthead": "なぜ「優しい人」ほど\n一生貧乏なのか？",
+ "keywords": ["冷たい人", "貧乏", "残酷な理由"],
  "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}, "voice": 2.4,
  "fx": {"motion": true, "text": true, "enhance": true},
  "scenes": [
-  {"label": "終電", "headline": "終電の電車で", "lines": [
-    {"text": "終電間際のガラガラの電車で、見知らぬ中年男性が突然私を怒鳴りつけ、", "quote": true},
-    "人生最大の恐怖を味わいました。"]},
-  {"label": "ルール", "value": "ルール1", "headline": "声を出さない", "lines": [{"text": "ルール1。", "quote": true}]},
-  {"label": "無人駅", "headline": "今すぐ降りろ", "lines": ["すると次の小さな無人駅に停車した瞬間、…"]}]}
+  {"label": "表紙", "headline": "優しい人ほど貧乏", "lines": ["なぜ「優しい人」ほど一生貧乏なのか。残酷な理由3選。"]},
+  {"label": "成功者", "headline": "成功者は冷たい", "lines": ["実は、世の中の成功者のほとんどは、"]},
+  {"label": "冷たい人", "headline": "冷たい人", "lines": ["他人から見れば「冷たい人」です。"]},
+  {"label": "理由", "value": "残酷な理由", "evidence": "3つ", "headline": "残酷な理由", "lines": ["優しい人ほど貧乏になる、残酷な理由を3つ言います。"]},
+  {"label": "理由1", "value": "…", "evidence": "1つ目", "headline": "…", "lines": ["1つ目は、…"]}]}
 ```
-- `"clock"`: the seconds the clock starts from (10–180, 60 when left out). It waits while the first line is read,
-  then runs to the end of the video and turns red for its last 10 seconds.
-- The first line is the hook: `"quote": true`, 56 characters at most (a longer first sentence: its first part the
-  quote, the rest the next line). Each scene has a `headline` (not shown in this frame, kept for the lists).
-- A scene with a `"value"` is a card over its picture (`value` in white, `headline` big in yellow, a hit on the
-  sound): a rule, a step, a choice. Its line is the quote that reads it.
-- The pictures (drawn or photographed, tall, at least 1080×1920) go to `stories/media/<name>/` on `main` when someone
-  supplies them, as `01.jpg`, `02.jpg`… in the order of the story; otherwise Claude searches. A 64-second video takes
-  about 16–20 of them (3–4 seconds each, the trial had 9 in 30 s). **Pictures made for the story are the main way of
-  this channel**: its stories are made-up situations, so a web search only finds pictures that fit loosely (on the
-  trial: stock photographs and two illustrations of different styles, and a station building for the first second
-  of a line about a man).
-- **Where a face may stand in this frame** (measured on the trial): the clock covers the top of the picture (to about
-  0.18 of the height), the hook stands at 0.37–0.57 and the captions at 0.62–0.71. A face is kept between about 0.19
-  and 0.61 of the height, on the first picture between 0.19 and 0.36 (over the hook); a supplied picture is drawn or
-  taken with the face at a fifth to three fifths of its height.
+- **A new picture every 3–4 seconds** (at most 5, none twice), each showing what its words say, as on the trial
+  (pictures of 1.5–3.8 s): a scene read longer gets two or more (Claude lays them out); a 64-second video takes about
+  16–20. Each scene has a `headline` (not shown in this frame, kept for the lists).
+- **The shape of the model video and of the trial** (Claude's reading of them; the words are the script side's): the
+  title read on the cover; the turn that makes the viewer stay (「実は、世の中の成功者のほとんどは、他人から見れば
+  『冷たい人』です」); the card 「残酷な理由」 with 「…3つ言います」; each reason opened by its card (`value` the reason in a
+  few words, `evidence` 「1つ目」, 「2つ目」, 「3つ目」), then told in two to four scenes; the strongest reason last.
+- **The pictures are drawn for each story** (owner, 9/12/2026: "Giờ t nhắn gì cho chatgpt, nó là ng tạo ảnh đấy"):
+  Claude writes one prompt for every scene from the approved script, the owner has ChatGPT draw them (the character
+  sheet sent with every prompt, as the reference) and sends them back; Claude looks at each one against its words
+  (common rule 19), puts them in `stories/media/<name>/` on `main` as `00.jpg` (the cover), `01.jpg`, `02.jpg`… in the
+  order of the story, and asks for them with `file:` searches. They are AI pictures (common rule 14): the caption
+  carries 「※画像はAIで生成したイメージです」 in its ※ note, and the characters are made up — no real person is drawn.
+  Every prompt starts with the same style line, word for word:
+  `Vintage Japanese Showa-era editorial illustration, 1970s satirical caricature style, exaggerated long faces and big
+  noses, extremely exaggerated facial expressions, detailed ink linework with gouache coloring, rich saturated mustard,
+  olive and dark brown tones, dramatic golden-hour backlight, deep warm shadows, cinematic lighting, medium close-up with
+  the main character filling the frame, richly detailed retro Japanese background, vertical 9:16 composition, no text`;
+  then the character, word for word: **A, the nice guy** (いい人): `a short round-faced Japanese office worker with
+  droopy eyebrows, a forced apologetic smile and sweat drops, beige knit cardigan, white shirt, loose brown tie`;
+  **B, the cold successful man** (成功者): `a tall Japanese man with a sharp jaw, slicked-back hair, narrow cold eyes
+  and a faint smirk, charcoal three-piece suit, gold watch`; then what the scene shows. The cover is square (1024×1024;
+  shown 1080×920, its top and bottom 8 % cut), every other picture tall (1024×1536; shown 1080×1920, about a tenth cut
+  at each side): the main character in the middle 60 % of the width, the face above 0.56 of the height (the captions
+  stand from 0.57 to 0.70; the preview warns), the lower middle plain, no text in the picture. The pictures of the
+  trial are kept in `stories/media/fushi-mau/` (its `README.md` says what each is): the character sheet, and the
+  cover and two scenes of 「優しい人ほど一生貧乏」, which that story's video may use (`file:` searches); the picture of
+  「他人から見れば冷たい人」 (B walking through a crowd that reaches for him) was sent in the chat but not kept: ask for it.
+- **The typeface**: Noto Serif JP (the variable font of Google Fonts, SIL Open Font License) at its heaviest weight,
+  `fonts/NotoSerifJP-wght.ttf`, fetched by the workflow and by `tools/setup_session.sh` (`NEWS_FUSHI_FONT=<file>`
+  names another); without it the usual typeface is used and the run says `warning: fushi font … not found`.
+- The pictures move gently (`push-in`, `pull-back`, a slow `pan`), never `hold`; `"depth"` is left out (the depth
+  effect bends a drawing), as on the trial.
 
 **`kiroku` — channel 6 (9/12/2026).** The look of 「10分でわかる満州国」 in the vertical frame, quicker: the archive
 picture fills the screen, a little darker, its corners and its foot in dark navy; the scene's `era` in a small
@@ -790,7 +831,7 @@ deleted (common rule 18).
 | 1 (blocks 1 and 7H) | `[1. Hoàng gia Nhật trước Reiwa]` | `皇室の物語`, `皇室の話題`, `皇室秘話` (one of them, held by the machine) | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
 | 9 (block 9) | `[9. Chuyện thật ít người biết 3選]` | none on screen (`showa`) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 7 (`bbs`), 12 (`2ch`), 13 (`xpost`) | `[7. Truyện bảng tin]`, `[12. Truyện 2ch gia đình A]`, `[13. Truyện 2ch gia đình B]` | the board's name or tag, the script's (none in `xpost`) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
-| 14 (`countdown`) | `[14. Tình huống 60 giây]` | not shown | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 14 (`fushi`) | `[14. Tình huống 60 giây]` | the script's `kicker` (「残酷な理由3選」), big under the title on the cover | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 6 (`kiroku`) | `[6. Thế chiến 2]` | the script's `kicker`, small in gold on the title card | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 4 (`uchu`) | `[4. Sao Nhật B]` | the script's `kicker`, in a purple tag at the top left | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 2, 3, 5, 10, 11 (the video channels) | `[2. Review phim A]` … `[11. Review phim B]` | free, the script's | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
@@ -1113,10 +1154,13 @@ views in 1 day**; market Shorts hit `459K–4.05M`).
   - **3/12/2026** (`stories/2026-12-03-maboroshi-minzoku.json`, #157, 63.2 s — 4,046 views in 1 day).
 - Its issues: `python tools/video_issue.py 9 …` (title `[9. Nhật Bản bị lãng quên] …`). The pre-4/12 goods rankings are stopped.
 
-### The stopped kinds (4/12/2026 and 8/12/2026)
+### The stopped kinds (4/12/2026, 8/12/2026 and 9/12/2026)
 Their rules were taken out of this file (owner, 4/12/2026: "các kênh cũ k hiệu quả thì xoá đi"), and none of them is
 made unless the owner brings it back. Their videos stay in `DA-LAM.md` (so that no story is told twice), their stories
 in `stories/`, their frames in the engine.
+- **Stopped on 9/12/2026**: channel 14's 60-second situations under a clock, in the `countdown` frame (owner: "đẩy lên
+  nhánh main thay cho luật cũ, xoá luật cũ đi đừng để chồng chéo"; channel 14 makes `fushi` since). No video of it was
+  made, only the trial `2026-12-08-thu-countdown-shuden`. Its block: `git show fa15c68:CLAUDE.md`.
 - **Stopped on 8/12/2026**, when the owner gave channels 2–14 new kinds (the first section of this file): the stars'
   families and life turns (was channel 3), the stars' moving moments (4), the Sengoku dialogue drama in the `sengoku`
   frame (5), the Shōwa memories in `dagashi` (6), the palace stories of block 7H as a channel of their own (7; the kind
@@ -1241,8 +1285,8 @@ videos by their frame and by the name in the seal:
 - `"style": "bbs"`, `"2ch"` and `"countdown"` (8/12/2026; the first section of this file says what a story of each
   carries): the two board frames are drawn by `news/talk.py` (the page, the posts as cards, the board moving up for the
   newest post, the narrator's rows under it; `news/render.py` calls it where it draws the captions of the other frames),
-  and `countdown` is the `sengoku` frame with a clock (`draw_clock`, `clock_plan` in `news/render.py`).
-  `tools/encode_test.py` encodes all three. `"style": "xpost"` (9/12/2026, channel 13) is drawn by `news/xpost.py`,
+  and `countdown` (its kind stopped on 9/12/2026) is the `sengoku` frame with a clock (`draw_clock`, `clock_plan` in
+  `news/render.py`). `tools/encode_test.py` encodes all three. `"style": "xpost"` (9/12/2026, channel 13) is drawn by `news/xpost.py`,
   which answers the same calls as `news/talk.py` (`board_frame()` in `news/render.py` picks the module); encoded too.
 - `"style": "kiroku"` (9/12/2026, channel 6; "What the script side pushes" says what a story carries): the `nazo`
   frame underneath (`layout` "nazo", flag `kiroku`); `kiroku_layout`, `kiroku_title`, `kiroku_card`, `kiroku_grade`,
@@ -1253,6 +1297,12 @@ videos by their frame and by the name in the seal:
   the lighter of the two, its edges feathered), `uchu_tag`, `uchu_label`, `uchu_layout` in `news/render.py`; a
   picture's `"note"` is drawn big at the top by `Scene.render`. `tools/space_pair.py` composes two planets on the same
   sky (cut out as discs), `tools/uchu_anim/` (Remotion) draws its animations. `tools/encode_test.py` encodes it.
+- `"style": "fushi"` (9/12/2026, channel 14; "What the script side pushes" says what a story carries): the `nazo` frame
+  underneath (`layout` "nazo", flag `fushi`), its own typeface (`fushi_face`, used by `font()` whatever the story's
+  `fx`); `fushi_layout` and `fushi_cover` (the white page of the first scene, its picture in the band from
+  `FUSHI_COVER_TOP`), `fushi_card`, `fushi_leak` and `draw_fushi_card` (a scene with a value: `Scene.fushi_card`),
+  `draw_fushi_caption` in `news/render.py`; `encode` and `stills` draw no quote and no caption under the cover, and a
+  value scene has the hit on the sound. `tools/encode_test.py` encodes it.
 - `"style": "jidai"` — **the frame of every history video since 30/11/2026** (block 3, "Must — the frame and the
   pictures"; trial `2026-11-30-thu-jidai-takamatsu`, issue #112, owner: "ổn"): the title bar, the picture across the
   whole width, the headline and the hook on its darkened foot, big captions on the black under it. `tools/encode_test.py`

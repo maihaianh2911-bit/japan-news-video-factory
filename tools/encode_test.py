@@ -25,12 +25,12 @@ def main():
     intervals = [(index * half, (index + 1) * half) for index in range(len(beats))]
     captions = [Caption(start, end, caption_chunks(beat.lines[0])[0]) for beat, (start, end) in zip(beats, intervals)]
     use_keywords(release.keywords)
-    for name in ("news", "paper", "story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "countdown", "kiroku", "uchu", "xpost"):
+    for name in ("news", "paper", "story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "countdown", "kiroku", "uchu", "xpost", "fushi"):
         folder = out / name
         folder.mkdir(parents=True, exist_ok=True)
         scene_beats, scene_release = beats, release
         if name in ("story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa",
-                    "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "countdown", "kiroku", "uchu", "xpost"):   # the first line printed big as a quote, a test tone as the music
+                    "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "countdown", "kiroku", "uchu", "xpost", "fushi"):   # the first line printed big as a quote, a test tone as the music
             tone = folder / "tone.ogg"
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "sine=frequency=330:duration=2",
                             "-c:a", "libvorbis", str(tone)], check=True)
@@ -54,6 +54,10 @@ def main():
             if name == "xpost":   # the long post: its title on top, every line a paragraph, no picture
                 scene_release = replace(scene_release, masthead="亡くなった同級生を41人目の卒業生にした話",
                                         extra={"cast": {}, "clock": None})
+            if name == "fushi":   # the white cover (no quote, no caption), then a scene with its card and the hit
+                scene_beats = [replace(beats[0], quotes=()), replace(beats[1], value="残酷な理由", evidence="1つ目"),
+                               *beats[2:]]
+                scene_release = replace(scene_release, kicker="残酷な理由3選", masthead="なぜ「優しい人」ほど\n一生貧乏なのか？")
             if name == "countdown":   # the clock over the full-screen frame
                 scene_release = replace(scene_release, extra={"cast": {}, "clock": 60})
             if name in ("square", "mochi"):   # its title: a real line of the story, up to 3 rows

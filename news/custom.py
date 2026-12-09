@@ -24,7 +24,12 @@ STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "sce
               "max_seconds"}
 STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide", "album", "magazine", "jidai", "goods",
           "kami", "nazo", "jiken", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "bbs", "2ch",
-          "countdown", "kiroku", "uchu", "xpost")
+          "countdown", "kiroku", "uchu", "xpost", "fushi")
+# "fushi" (channel 14, owner 9/12/2026: "chốt kênh này vào kênh 14", then "Ok chốt, đẩy lên nhánh main thay cho luật
+# cũ"): harsh truths about money and life over drawn Showa caricatures. The first scene is the cover: the "masthead"
+# (the title, FUSHI_TITLE characters at most) in a grey box, the "kicker" (「残酷な理由3選」) under it; a scene's "value"
+# is the card of its turn (「1つ目」 as its "evidence"), FUSHI_VALUE characters at most.
+FUSHI_TITLE, FUSHI_KICKER, FUSHI_VALUE = 28, 12, 14
 # "uchu" (channel 4, owner 9/12/2026, sending two space shorts: "dạng này dựng đc ko, nếu đc thì làm cho kênh 4"): the
 # planet over a starfield; a picture's "note" (or a scene's "value") stands big at the top: a name, a figure.
 # "kiroku" (channel 6, owner 9/12/2026: "dựng kiểu này nhưng nhanh hơn, thế này lâu quá, bỏ luật dựng cũ"): the calm
@@ -34,7 +39,7 @@ KIROKU_LONGEST = 100
 NOTE_MOST = 24   # characters of a picture's note
 # The frames of 8/12/2026. "bbs" (channel 7, a thread board) and "2ch" (channels 12 and 13, a family story told by its
 # speakers) put posts on a board: a line carries "who" (and "post", "reply", "tag", "strong"). "countdown" (channel
-# 14, a 60-second situation) is the full-screen frame with a clock: the story carries "clock".
+# 14's 60-second situations until 9/12/2026, now no channel's) is the full-screen frame with a clock: "clock".
 TALK_STYLES = ("bbs", "2ch")
 # "xpost" (channel 13 since 9/12/2026): a long post on a white page, no speakers' names: every line is a paragraph of
 # the post, read by the one voice. Its pictures pop in a card under the post, each with the line it goes with ("line").
@@ -288,6 +293,19 @@ def validate(data, name=None):
         if isinstance(data.get("masthead"), str) and len(data["masthead"]) > 45:
             problems.append(f'"masthead": the title on top of the "{data.get("style")}" frame, 45 characters at most, got '
                             f'{len(data["masthead"])}')
+    elif data.get("style") == "fushi":   # the cover: the title in a grey box (2 rows), the kicker big under it
+        masthead, kicker = data.get("masthead"), data.get("kicker")
+        if not isinstance(masthead, str) or not masthead.strip() or len(masthead) > FUSHI_TITLE:
+            problems.append(f'"masthead": the title on the cover of the "fushi" frame, 1–{FUSHI_TITLE} characters '
+                            f'(two rows), got {masthead!r}')
+        if not isinstance(kicker, str) or not kicker.strip() or len(kicker) > FUSHI_KICKER:
+            problems.append(f'"kicker": the line under the title on the cover of the "fushi" frame (「残酷な理由3選」), '
+                            f'1–{FUSHI_KICKER} characters, got {kicker!r}')
+        for number, scene in enumerate(data.get("scenes") or [], 1):
+            value = scene.get("value") if isinstance(scene, dict) else None
+            if isinstance(value, str) and len(value) > FUSHI_VALUE:
+                problems.append(f'scene {number}: "value" is the big word of the card in the "fushi" frame, '
+                                f'{FUSHI_VALUE} characters at most, got {len(value)}')
     elif isinstance(data.get("masthead"), str) and len(data["masthead"]) > 12:
         problems.append(f'"masthead": the big title at the top of the "band" frame, 12 characters at most (9 keep '
                         f'it at its full size, a longer one is drawn smaller), got {len(data["masthead"])}')

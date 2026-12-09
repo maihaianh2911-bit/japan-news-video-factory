@@ -365,12 +365,13 @@ jobs:
           path: ~/.cache/news-depth
           key: depth-anything-v2-vits-onnx
       - name: Phông chữ của hiệu ứng hình
-        # the display typeface Shippori Mincho B1 ExtraBold (SIL Open Font License), kept between runs
+        # the display typeface Shippori Mincho B1 ExtraBold and the typeface of the "fushi" frame (channel 14), Noto
+        # Serif JP (both SIL Open Font License), kept between runs
         if: steps.plan.outputs.fx == 'yes'
         uses: actions/cache@v4
         with:
           path: fonts
-          key: font-shippori-mincho-b1-extrabold
+          key: fonts-shippori-mincho-b1-extrabold-noto-serif-jp
       - name: Hiệu ứng hình (không bắt buộc)
         # Optional, nothing here stops the run: without the libraries or the model the pictures stay flat, without
         # the typeface the usual one is used (news/render.py warns), and the video is made all the same. Only the
@@ -388,6 +389,13 @@ jobs:
                 https://raw.githubusercontent.com/google/fonts/main/ofl/shipporiminchob1/ShipporiMinchoB1-ExtraBold.ttf \
               && mv "$FONT.part" "$FONT"; } \
               || { rm -f "$FONT.part"; echo "::warning::không tải được phông chữ Shippori Mincho B1: dùng phông chữ thường"; }
+          fi
+          FONT=fonts/NotoSerifJP-wght.ttf   # the "fushi" frame of channel 14 (news/render.py, FUSHI_FONT)
+          if [[ ! -s "$FONT" ]]; then
+            { curl -fsSL --retry 3 --max-time 180 -o "$FONT.part" \
+                "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserifjp/NotoSerifJP%5Bwght%5D.ttf" \
+              && mv "$FONT.part" "$FONT"; } \
+              || { rm -f "$FONT.part"; echo "::warning::không tải được phông chữ Noto Serif JP (khung fushi): dùng phông chữ thường"; }
           fi
       - name: Get the pictures already found for the story
         if: (matrix.mode == 'story' && steps.plan.outputs.stage != 'script') || matrix.mode == 'check'

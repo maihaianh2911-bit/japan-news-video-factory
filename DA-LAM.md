@@ -92,9 +92,11 @@ tự kể (私), chữ đen trên nền trắng như một bài đăng, khung `x
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-### Kênh 14 — Tình huống 60 giây (từ 8/12/2026) (0 video)
+### Kênh 14 — Tình huống 60 giây (tên tài khoản; từ 9/12/2026: sự thật tàn nhẫn 「…残酷な理由3選」) (0 video)
 
-Tự dựng, khung `countdown`.
+Từ 9/12/2026 (chủ kênh gửi video mẫu 「なぜ低学歴ほど金持ちになるのか残酷すぎる理由」: "chốt kênh này vào kênh 14"): một
+câu hỏi về tiền, công việc, con người, trả lời bằng 3 lý do tàn nhẫn, tranh biếm hoạ kiểu Shōwa vẽ riêng cho bài,
+khung `fushi`. Dạng "tình huống 60 giây" (`countdown`) của 8/12/2026 đã bỏ, chưa có video nào.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
