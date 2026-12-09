@@ -16,6 +16,7 @@ must stand in the owner's "Created by me". Since 8/12/2026 the script side (the 
 opens the issues with this tool; Claude builds the video of an issue that already has its story and caption on main.
 
     python tools/video_issue.py --list        the 14 channels: the repo of each (news or remix), its frame and its material
+                                              (★ the six accounts production focuses on since 9/12/2026: FOCUS)
     python tools/video_issue.py --labels      make the labels of this repo's channels (the tool also makes one when needed)
     python tools/video_issue.py --check <issue> <channel>[,<channel>]   says whether the issue is one of that channel
     python tools/video_issue.py --story stories/<name>.json     the channel of a story, from its issue's title, and
@@ -73,6 +74,9 @@ CHANNELS = {
     13: ("Truyện 2ch gia đình B", NEWS, "d11f1f", "Truyện 2ch gia đình (so với kênh 12) — tự dựng, khung 2ch"),
     14: ("Tình huống 60 giây", NEWS, "4b0082", "Tình huống 60 giây có đồng hồ đếm ngược — tự dựng, khung countdown"),
 }
+# The six accounts production focuses on (owner, 9/12/2026, sending their TikTok pages: "bọn mình sx tập trung làm 6
+# kênh này"; CLAUDE.md, "9/12/2026: production focuses on six accounts"): marked ★ by --list, nothing else.
+FOCUS = {4, 6, 8, 12, 13, 14}
 # number: (the frame a story of the channel carries as "style", what its pictures are made of) — for --list and for
 # the script side; only FRAMES below is checked
 MAKES = {
@@ -342,10 +346,11 @@ def main(argv):
         deliver(argv[1], argv[2])
         return
     if argv[:1] == ["--list"]:
+        print("★ = 6 kênh tập trung sản xuất (chủ kênh, 9/12/2026): " + ", ".join(map(str, sorted(FOCUS))) + "\n")
         for number, (name, repo, _, about) in sorted(CHANNELS.items()):
             frame, material = MAKES[number]
             where = "repo news " if repo == NEWS else "repo remix"
-            print(f"{number:2d}. {name}\n      {where} ({repo.split('/')[1]}) · khung: {frame}\n      {about}\n"
+            print(f"{'★' if number in FOCUS else ' '}{number:2d}. {name}\n      {where} ({repo.split('/')[1]}) · khung: {frame}\n      {about}\n"
                   f"      hình: {material}")
         return
     note = ""

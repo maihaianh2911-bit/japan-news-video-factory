@@ -33,6 +33,7 @@ def main():
         # the table: 14 channels, one of them in the remix repo, every one with its frame for --list
         (sorted(tool.CHANNELS) == list(range(1, 15)), "the table has channels 1 to 14"),
         (sorted(tool.MAKES) == list(range(1, 15)), "every channel has its frame and material for --list"),
+        (len(tool.FOCUS) == 6 and tool.FOCUS <= set(tool.CHANNELS), "the six focus accounts of 9/12/2026 are channels"),
         ([n for n, entry in tool.CHANNELS.items() if entry[1] == REMIX] == [8], "channel 8 alone is made in the remix repo"),
         (tool.CHANNELS[1][0] == "Hoàng gia Nhật trước Reiwa", "channel 1 keeps its name"),
         (len({entry[0] for entry in tool.CHANNELS.values()}) == 14, "no two channels share a name"),

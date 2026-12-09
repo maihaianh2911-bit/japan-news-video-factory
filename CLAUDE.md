@@ -8,6 +8,31 @@ chọn ảnh và xuất video."). **This section wins over every older line of t
 writes a script, how an issue is opened and how a picture may be used. Channel 1 alone is as it was ("giữ nguyên tuyệt
 đối"): the next section, blocks 1 and 7H and the common rules are its rules.
 
+### 9/12/2026: production focuses on six accounts — 4, 6, 8, 12, 13, 14
+The owner sent the TikTok pages of six accounts with "bọn mình sx tập trung làm 6 kênh này" (our production focuses on
+these six). The pages carry no channel number: Claude matched each one by the videos on it, against the list of every
+account's videos of 4/12/2026 (`docs/KENH-NHAT.md` of `japan-video-factory`) and the issues. Every video on each page is
+in the list of one account, so the numbers are sure.
+
+| # | TikTok account (page of 9/12/2026) | Videos on its page (views) | What it makes since 8/12/2026 |
+| --- | --- | --- | --- |
+| 4 | スターの心に残る瞬間 `@koshitsu_kioku` | DAIGO 382, 佐々木希 370, 安室奈美恵 276, 杉良太郎 175, 北斗晶 173 | Sao Nhật B: cuts of the owner's YouTube videos (`band` · `magazine`); box `nguon-kenh-04` |
+| 6 | あの日の昭和 `@anohi_showa12` | 江戸の男 779, 昭和の方が恵まれていた3選 556, Seria 475, 消えたチェーン店 396 | Thế chiến 2: cuts and archive photographs (`band` · `story`); box `nguon-kenh-06` |
+| 8 | `user5522168588157` | 厳島 362, 関ヶ原 269, 本能寺 260, 明智光秀 248, the three 「…てはいけない」3選 158–205 | Tâm lý hoạt hình 2D, drawn in `japan-remix-video-factory` |
+| 12 | 家族の健康ノート `@kazoku_kenko_1` | キャサリン妃とメーガン妃 673, 地下鉄 602, 点字ブロック 508, Victoria, Margaret | Truyện 2ch gia đình A (`2ch`) |
+| 13 | (name hidden on the page) | 眞子さん・佳子さま 625, 秋篠宮プロポーズ 524, テニスコート 369, 医学部9浪 360 | Truyện 2ch gia đình B (`2ch`) |
+| 14 | 命を救った決断 `@inochi_no_ketsudan` | 第3子1000万円 260, 新幹線 168, 嘘6つの方法 144, 3つの錯覚 144 | Tình huống 60 giây (`countdown`) |
+
+- The pages still show the kinds of before 8/12/2026: none of the six has a video of its kind of today yet.
+- `python tools/video_issue.py --list` marks the six with ★ (both repos).
+- **Claude's reading, not the owner's words**: an issue of one of the six is taken first. Channel 1 was not named; the
+  owner called it the account to keep on 8/12/2026, so its issues are built as before. An issue of another channel that
+  the script side opens is still built (coordination rule 1), after those of the six.
+- **What each of the six needs before its first video** (9/12/2026): 4 and 6, a source video in their box (both boxes
+  stand as empty drafts); 8, nothing (the kit of `doodle/`); 12, 13 and 14, nothing in the machine — their frames work,
+  and their trials of 8/12/2026 still wait for the owner's word, so the first video is built as the trial looks; 14 is
+  best with 16–20 pictures made for the story (`stories/media/<name>/01.jpg`…), else Claude searches.
+
 ### Who does what
 - **The script side** (another assistant working with the owner) writes the script, measures it at 63–64 s
   (`python tools/readings.py stories/<name>.json`), sets the readings (`"say"`), writes the posting caption and opens the
@@ -218,6 +243,9 @@ with the same tool, and measures with `python tools/readings.py doodle/stories/<
   minute: Releases → "Draft a new release" → tag `nguon-kenh-02` (two digits) → title `Kênh 02 · Review phim A — Hộp
   thả video nguồn` → "Save draft". A published box is public: the owner deletes the videos in it that are no longer
   needed, or deletes the release and makes a new draft with the same tag.
+- **On 9/12/2026 the boxes 02, 03, 04, 05, 06, 10 and 11 stand as drafts, all empty** (`gh api
+  repos/maihaianh2911-bit/japan-news-video-factory/releases`): the owner made them. There is no `nguon-kenh-01` (channel
+  1 searches its pictures) and no `nguon-kenh-09` (the draft `kenh9-mau` keeps 3 sample videos).
 
 ## The common rules — every channel of this repo (owner, 26/11/2026)
 The owner asked for one list of the rules that hold for every channel, went through it in a chat and said "đẩy bản

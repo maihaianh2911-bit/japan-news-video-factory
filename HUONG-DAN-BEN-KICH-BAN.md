@@ -7,6 +7,23 @@ File này nằm ở gốc repo `japan-news-video-factory` (`HUONG-DAN-BEN-KICH-B
 Ba khung mới (`bbs`, `2ch`, `countdown`) đang chờ chủ kênh duyệt trên ba bản thử ngày 8/12/2026; chủ kênh đổi gì thì
 file này được sửa theo.
 
+## 0. Từ 9/12/2026: tập trung sản xuất 6 kênh — 4, 6, 8, 12, 13, 14
+
+Chủ kênh gửi trang TikTok của 6 tài khoản: *"bọn mình sx tập trung làm 6 kênh này"*. Claude dò số kênh của từng tài
+khoản theo các video trên trang (`python tools/video_issue.py --list` đánh dấu ★ sáu kênh này):
+
+| Kênh | Tài khoản TikTok | Làm gì (từ 8/12/2026) | Cần gì trước video đầu |
+| --- | --- | --- | --- |
+| 4 | スターの心に残る瞬間 `@koshitsu_kioku` | Sao Nhật B — cắt từ video YouTube chủ kênh gửi | chủ kênh thả video vào hộp `nguon-kenh-04` (đã có, đang trống) |
+| 6 | あの日の昭和 `@anohi_showa12` | Thế chiến 2 — đoạn cắt xen ảnh tư liệu | chủ kênh thả video vào hộp `nguon-kenh-06` (đã có, đang trống) |
+| 8 | `user5522168588157` | Tâm lý hoạt hình 2D — repo `japan-remix-video-factory` (mục 3.6) | không cần gì: có kịch bản là dựng |
+| 12 | 家族の健康ノート `@kazoku_kenko_1` | Truyện 2ch gia đình A — khung `2ch` (mục 3.2) | không cần gì |
+| 13 | (tên bị che trên ảnh) | Truyện 2ch gia đình B — khung `2ch` (mục 3.2) | không cần gì |
+| 14 | 命を救った決断 `@inochi_no_ketsudan` | Tình huống 60 giây — khung `countdown` (mục 3.3) | tốt nhất 16–20 tranh vẽ riêng cho bài; không có thì Claude tìm ảnh |
+
+Trang của 6 tài khoản vẫn là nội dung cũ (trước 8/12/2026): chưa kênh nào có video loại mới. Phiếu của 6 kênh này được
+Claude dựng trước; kênh 1 vẫn dựng như cũ; phiếu kênh khác vẫn dựng, sau 6 kênh này.
+
 ## 1. Mỗi video, bên kịch bản làm 5 việc rồi đẩy lên `main`
 
 1. Đọc `DA-LAM.md` của repo để không viết trùng chuyện đã làm.
