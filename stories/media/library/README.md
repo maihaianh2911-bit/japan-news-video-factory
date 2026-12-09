@@ -46,6 +46,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [digital](digital/README.md) | 2 |
 | [diogenes](diogenes/README.md) | 7 |
 | [downtown](downtown/README.md) | 1 |
+| [earth](earth/README.md) | 3 |
 | [edo-dougu](edo-dougu/README.md) | 1 |
 | [edo-furiuri](edo-furiuri/README.md) | 4 |
 | [edo-ishi](edo-ishi/README.md) | 1 |
@@ -70,6 +71,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [hamaie-ryuichi](hamaie-ryuichi/README.md) | 2 |
 | [hanae-mori](hanae-mori/README.md) | 1 |
 | [hasshaku](hasshaku/README.md) | 2 |
+| [hd189733b](hd189733b/README.md) | 8 |
 | [hieizan](hieizan/README.md) | 2 |
 | [hikiage](hikiage/README.md) | 4 |
 | [hiraga-gennai](hiraga-gennai/README.md) | 1 |
@@ -222,6 +224,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [showa-yoroin](showa-yoroin/README.md) | 2 |
 | [sogo-shinji](sogo-shinji/README.md) | 8 |
 | [sony](sony/README.md) | 9 |
+| [space-telescopes](space-telescopes/README.md) | 1 |
 | [stock-market](stock-market/README.md) | 2 |
 | [sugi-ryotaro](sugi-ryotaro/README.md) | 14 |
 | [supermarket](supermarket/README.md) | 3 |
