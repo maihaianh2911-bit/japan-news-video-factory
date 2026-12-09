@@ -25,12 +25,12 @@ def main():
     intervals = [(index * half, (index + 1) * half) for index in range(len(beats))]
     captions = [Caption(start, end, caption_chunks(beat.lines[0])[0]) for beat, (start, end) in zip(beats, intervals)]
     use_keywords(release.keywords)
-    for name in ("news", "paper", "story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "countdown"):
+    for name in ("news", "paper", "story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "countdown", "kiroku"):
         folder = out / name
         folder.mkdir(parents=True, exist_ok=True)
         scene_beats, scene_release = beats, release
         if name in ("story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa",
-                    "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "countdown"):   # the first line printed big as a quote, a test tone as the music
+                    "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "countdown", "kiroku"):   # the first line printed big as a quote, a test tone as the music
             tone = folder / "tone.ogg"
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "sine=frequency=330:duration=2",
                             "-c:a", "libvorbis", str(tone)], check=True)
@@ -38,6 +38,11 @@ def main():
             scene_release = replace(release, music=Music(str(tone), "Test tone.ogg", "", "", ""))
             if name in ("showa", "shinen"):   # the second scene a chapter card on its picture, with the hit on the sound
                 scene_beats = [scene_beats[0], replace(scene_beats[1], value="1", headline="暮らしのお金"), *scene_beats[2:]]
+            if name == "kiroku":   # the title card (no quote), then a scene with its card, its year and its red label
+                scene_beats = [replace(beats[0], quotes=(), era="1877", headline="なぜ英雄は、\n賊軍の将となったのか"),
+                               replace(beats[1], value="約32万発", evidence="1日に撃った弾", era="1877年3月",
+                                       headline="17昼夜の激戦"), *beats[2:]]
+                scene_release = replace(scene_release, kicker="日本最後の内戦", masthead="西南戦争")
             if name in ("bbs", "2ch"):   # the board: the first line a post, the second scene the narrator
                 scene_beats = [replace(beats[0], posts=(("スレ主", None, None, "続報", True),) + (None,) * (len(beats[0].lines) - 1)),
                                *beats[1:]]

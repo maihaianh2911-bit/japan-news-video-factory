@@ -57,6 +57,7 @@ class Style:
     mochi: bool = False            # "mochi": pure white page, bold black masthead, 920x920 rounded 1:1 square & dark captions
     talk: str = ""                 # "bbs" / "2ch": a board that fills post by post (news/talk.py)
     countdown: bool = False        # "countdown": the "sengoku" frame with a clock counting down at the top
+    kiroku: bool = False           # "kiroku": channel 6's calm documentary (a year tag, a red label, a dark caption box)
 
 
 STYLES = {
@@ -205,6 +206,14 @@ STYLES["2ch"] = Style(family="Sans", background="#0c1526", text="#ffffff", muted
 # big in the middle with red keywords, white gothic captions with yellow keywords, a chapter card for a scene with a
 # "value" such as 「ルール1」) under a clock that counts the story's "clock" seconds down to zero at the end.
 STYLES["countdown"] = replace(STYLES["sengoku"], countdown=True)
+# "kiroku" (channel 6, owner, 9/12/2026, sending the 10-minute documentary 「10分でわかる満州国」: "dựng kiểu này nhưng
+# nhanh hơn, thế này lâu quá, bỏ luật dựng cũ"): that video's look in the vertical frame, its pace quicker. The archive
+# picture fills the frame, a little darker, the corners and the foot in dark navy; the year of the scene in a small
+# gold-ruled tag at the top right; the scene's headline in a red label; what the picture shows (the picture's "note")
+# small at the left after a gold bar; the captions in a dark box, bold mincho, the story's keywords in gold. The first
+# scene opens on a title card (its headline the question, the kicker small in gold, the masthead big, its era spaced
+# in gold); a scene with a "value" opens on a card over its darkened picture (an event and its date, or a figure).
+STYLES["kiroku"] = replace(STYLES["nazo"], kiroku=True, value="#e2c27a", accent="#c62f2b", tag="#c62f2b")
 style = STYLES["news"]
 KEYWORDS = ()   # "nazo": the words printed in colour in the captions and the hook (the story's "keywords")
 
@@ -445,7 +454,8 @@ def balanced(parts, fits, size):
 def caption_chunks(line):
     """Split a spoken line into captions of one or two lines, broken only between Japanese phrases."""
     face = face_of(style.family, CAPTION_SIZE, True)   # not the display face: the split stays the same with it
-    width = SHOWA_CHUNK if style.retro else CAPTION_WIDTH   # "showa" (and the board frames): shorter captions, printed larger
+    # "showa", "kiroku" (and the board frames): shorter captions, printed larger
+    width = SHOWA_CHUNK if style.retro or style.kiroku else CAPTION_WIDTH
     line = re.sub(r"([0-9０-９])パーセント", r"\g<1>％", line)
     pieces = [piece for part in phrases(line) for piece in split_wide(part, width, face)]
     if not pieces:
@@ -531,6 +541,15 @@ NAZO_CAPTION_Y, NAZO_CAPTION = 1290, 60
 NAZO_ORANGE, NAZO_GOLD, NAZO_RED = "#ffa035", "#f3c66b", "#e3262c"
 # "showa": the yellow and red of the hook and the chapter card, the size of the captions
 SHOWA_YELLOW, SHOWA_RED, SHOWA_CAPTION = "#ffe14d", "#ff3b30", 74
+# "kiroku": the gold, the red of the label, the ivory, the navy of the caption box; the top right of the year tag; the
+# middle of the red label, the top of the picture's note, the middle of the captions and their size; how long the card
+# of a scene with a value stays; the line (share of the frame's height) a face stays above, on the first picture (the
+# title card) and on the others (the red label)
+KIROKU_GOLD, KIROKU_RED, KIROKU_IVORY, KIROKU_NAVY = "#dcb86c", "#c62f2b", "#f4eddd", (8, 13, 23)
+KIROKU_ERA = (W - 54, 196)
+KIROKU_LABEL_Y, KIROKU_NOTE_Y, KIROKU_CAPTION_Y, KIROKU_CAPTION = 1088, 1196, 1396, 62
+KIROKU_CARD_SECONDS = 3.0
+KIROKU_HOOK_LINE, KIROKU_LINE = 0.36, 0.54
 SHOWA_CHUNK = 690   # the width a caption row may take at CAPTION_SIZE: about 13 characters, 980 px once printed   # the hook runs from the foot of the picture onto the black under it: it covers less of the face
 BOXES = {"story": (STORY_TOP, STORY_HEIGHT), "ink": (INK_TOP, INK_HEIGHT), "full": (0, H),
          "band": (BAND_TOP, BAND_HEIGHT), "album": (ALBUM_TOP, ALBUM_HEIGHT), "magazine": (0, MAG_HEIGHT),
@@ -837,7 +856,8 @@ def face_warnings(photo, hook=False, seconds=5.0, height=PHOTO_HEIGHT):
     kept = [box for box in main if all(inside(box, window) for window in windows)]
     under = bool(zone) and any(place(box, window) > 1 - zone for box in kept for window in windows)
     if style.layout in ("full", "kami", "nazo"):   # the text stands in the middle of the picture: the whole face stays above it
-        under = any(place(box, window, 1.0) > FULL_LINE for box in kept for window in windows)
+        line = (KIROKU_HOOK_LINE if hook else KIROKU_LINE) if style.kiroku else FULL_LINE
+        under = any(place(box, window, 1.0) > line for box in kept for window in windows)
     low = hook and any(place(box, windows[0]) > 0.5 for box in kept)
     advice = 'another move, the whole picture ("fit": "contain") or another picture'
     if cut and photo.move not in ("pan-right", "pan-left", "rise", "fall"):
@@ -1318,6 +1338,230 @@ def nazo_layout(beat, release, has_photo, demo):
                                                    fill=NAZO_GOLD, anchor="mt", stroke_width=5,
                                                    stroke_fill="#050505"), order))
     return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), [part for part in parts if part]
+
+
+# --- "kiroku": channel 6's documentary frame (STYLES["kiroku"]).
+
+@lru_cache(maxsize=1)
+def kiroku_shade():
+    """What lies over every picture of "kiroku": the corners in dark navy, a darker band at the top (the year tag)
+    and a deep one from the middle down (the label, the note and the captions stand there)."""
+    small = Image.new("L", (108, 192), 0)
+    pixels = small.load()
+    for y in range(192):
+        for x in range(108):
+            r = math.hypot((x - 54) / 54, (y - 80) / 104)
+            level = 140 * clamp((r - 0.62) / 0.6, 0.0, 1.0) ** 1.5
+            level += 90 * clamp((34 - y) / 34, 0.0, 1.0) ** 1.6            # the top, under the year tag
+            level += 150 * clamp((y - 100) / 60, 0.0, 1.0) ** 1.2          # from the middle down, the picture still seen
+            pixels[x, y] = round(clamp(level, 0, 200))
+    alpha = small.resize((W, H), Image.Resampling.BICUBIC).filter(ImageFilter.GaussianBlur(18))
+    shade = Image.new("RGBA", (W, H), (*KIROKU_NAVY, 255))
+    shade.putalpha(alpha)
+    return shade
+
+
+@lru_cache(maxsize=1)
+def kiroku_title_shade():
+    """The title card of the first scene: the picture a little darker still from its upper third down."""
+    small = Image.new("L", (108, 192), 0)
+    pixels = small.load()
+    for y in range(192):
+        level = 150 * clamp((y - 58) / 30, 0.0, 1.0)
+        for x in range(108):
+            pixels[x, y] = round(level)
+    alpha = small.resize((W, H), Image.Resampling.BICUBIC).filter(ImageFilter.GaussianBlur(14))
+    shade = Image.new("RGBA", (W, H), (*KIROKU_NAVY, 255))
+    shade.putalpha(alpha)
+    return shade
+
+
+def kiroku_grade(picture):
+    graded = ImageEnhance.Brightness(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.05)).enhance(0.88)
+    graded = graded.convert("RGBA")
+    graded.alpha_composite(kiroku_shade())
+    return graded.convert("RGB")
+
+
+@lru_cache(maxsize=1)
+def kiroku_page():
+    """The page of a scene without a picture: dark navy, a faint light in the middle."""
+    small = Image.new("RGB", (108, 192), KIROKU_NAVY)
+    pixels = small.load()
+    for y in range(192):
+        for x in range(108):
+            glow = clamp(1 - math.hypot((x - 54) / 64, (y - 88) / 76), 0.0, 1.0) ** 2
+            pixels[x, y] = (round(8 + 26 * glow), round(13 + 30 * glow), round(23 + 40 * glow))
+    return small.resize((W, H), Image.Resampling.BICUBIC).filter(ImageFilter.GaussianBlur(8))
+
+
+def spaced(draw, cx, y, value, face, fill, tracking):
+    """One row centred on cx with `tracking` pixels between its characters (the small gold rows of the title)."""
+    widths = [face.getlength(char) for char in value]
+    x = cx - (sum(widths) + tracking * (len(value) - 1)) / 2
+    for char, width in zip(value, widths):
+        draw.text((x, y), char, font=face, fill=fill, anchor="lt")
+        x += width + tracking
+
+
+def shadowed(layer, spread=8, strength=0.65, drop=5):
+    """A layer of text with its soft dark shadow under it."""
+    soft = ImageChops.offset(layer.getchannel("A"), 0, drop).filter(ImageFilter.GaussianBlur(spread))
+    shadow = Image.new("RGBA", layer.size, (*KIROKU_NAVY, 0))
+    shadow.putalpha(soft.point(lambda level: round(level * strength)))
+    return Image.alpha_composite(shadow, layer)
+
+
+def kiroku_era(draw, era):
+    """The year of the scene in a small dark tag ruled in gold, at the top right."""
+    face = face_of("Serif", 38, True)
+    width = face.getlength(era)
+    right, top = KIROKU_ERA
+    box = (right - width - 44, top, right, top + 66)
+    draw.rectangle(box, fill=(*KIROKU_NAVY, 215), outline=KIROKU_GOLD, width=2)
+    draw.text(((box[0] + box[2]) / 2, top + 33), era, font=face, fill=KIROKU_GOLD, anchor="mm")
+
+
+def kiroku_label(draw, words, size):
+    """The scene's headline in a red label in the middle of the lower half."""
+    rows = words.splitlines()
+    face = font(size)
+    step = size + 16
+    width = max(face.getlength(row) for row in rows)
+    height = step * len(rows) - 16 + 40
+    top = KIROKU_LABEL_Y - height // 2
+    draw.rectangle((W / 2 - width / 2 - 34, top, W / 2 + width / 2 + 34, top + height), fill=KIROKU_RED)
+    draw.rectangle((W / 2 - width / 2 - 34, top, W / 2 + width / 2 + 34, top + height), outline="#e8a59a", width=2)
+    for index, row in enumerate(rows):
+        draw.text((W / 2, top + 20 + index * step), row, font=face, fill="#ffffff", anchor="mt")
+
+
+@lru_cache(maxsize=64)
+def kiroku_note(note):
+    """What the picture shows, small at the left after a gold bar (「｜熊本城（1874年）」)."""
+    face = face_of("Serif", 34, True)
+    layer = Image.new("RGBA", (round(face.getlength(note)) + 80, 80), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    draw.rectangle((22, 18, 26, 62), fill=KIROKU_GOLD)
+    draw.text((42, 40), note, font=face, fill=KIROKU_IVORY, anchor="lm")
+    return shadowed(layer, spread=6, strength=0.8, drop=2)
+
+
+def kiroku_title(beat, release):
+    """The title card of the first scene, there from the first frame: the question (the scene's headline, its
+    keywords in red), the kicker small and spaced in gold, the masthead big, a gold rule, the era spaced in gold."""
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    y = 700
+    if beat.headline:
+        words, size = fit(beat.headline, 980, 84, 2, smallest=56)
+        face = font(size)
+        for row in words.splitlines():
+            draw_marked_row(draw, y, row, face, "#ffffff", "#ff4b3e", 2, KIROKU_NAVY)
+            y += size + 22
+        y += 12
+    if release.kicker:
+        spaced(draw, W / 2, y, release.kicker, face_of("Serif", 40, True), KIROKU_GOLD, 14)
+        y += 62
+    if release.masthead:
+        words, size = fit(release.masthead, 1000, 180, 1, smallest=110)
+        draw.text((W / 2, y), words.replace("\n", ""), font=font(size), fill="#fbf7ee", anchor="mt")
+        y += size + 34
+        draw.rectangle((W / 2 - 90, y, W / 2 + 90, y + 2), fill=KIROKU_GOLD)
+        y += 20
+    if beat.era:
+        spaced(draw, W / 2, y, beat.era, face_of("Serif", 46, True), KIROKU_GOLD, 18)
+    return shadowed(layer, spread=10, strength=0.75, drop=6)
+
+
+def kiroku_card(beat):
+    """The card of a scene with a value, over its darkened picture: the value big (gold when it is a figure, ivory
+    when it is a name), and under a red rule the evidence spaced in gold (the date of an event, what a figure counts)."""
+    layer = Image.new("RGBA", (W, H), (*KIROKU_NAVY, 150))
+    text_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(text_layer)
+    words, size = fit(beat.value, 980, 150, 2, smallest=90)
+    figure = bool(re.search(r"[0-9０-９]", beat.value))
+    rows = words.splitlines()
+    y = 760 - (len(rows) - 1) * (size + 20) // 2
+    for row in rows:
+        draw.text((W / 2, y), row, font=font(size), fill=KIROKU_GOLD if figure else "#fbf7ee", anchor="mt")
+        y += size + 20
+    if beat.evidence:
+        y += 14
+        draw.rectangle((W / 2 - 120, y, W / 2 + 120, y + 3), fill=KIROKU_RED)
+        evidence, small = fit(beat.evidence, 960, 48, 2, smallest=36)
+        for row in evidence.splitlines():
+            spaced(draw, W / 2, y + 28, row, face_of("Serif", small, True), KIROKU_GOLD, 8)
+            y += small + 18
+    layer.alpha_composite(shadowed(text_layer, spread=10, strength=0.8, drop=6))
+    return layer
+
+
+def kiroku_layout(beat, release, has_photo, first):
+    """The "kiroku" frame. Fixed parts (there from the first frame): the title card of the first scene. Then the year
+    tag (wiped in) and the red label (rising in); a scene with a value first shows its card (a part of its own, drawn
+    by Scene.render for its first seconds), and its year and label come after it."""
+    image = kiroku_page().copy() if not has_photo else Image.new("RGB", (W, H), KIROKU_NAVY)
+    parts = []
+    if first:
+        parts.append(("fixed", kiroku_title_shade(), (0, 0), 0))
+        parts.append(("fixed", kiroku_title(beat, release), (0, 0), 0))
+    if beat.value:
+        parts.append(("card", kiroku_card(beat), (0, 0), 0))
+    if beat.era and not first:
+        parts.append(piece("tag", lambda d: kiroku_era(d, beat.era), 0))
+    if beat.era and first:
+        parts.append(piece("fixed", lambda d: kiroku_era(d, beat.era), 0))
+    if beat.headline and not first:
+        words, size = fit(beat.headline, 880, 60, 2, smallest=44)
+        parts.append(piece("row", lambda d: kiroku_label(d, words, size), 1))
+    return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), [part for part in parts if part]
+
+
+def draw_kiroku_caption(image, caption, age=1.0):
+    """"kiroku": the caption whole at once in a dark navy box, bold mincho, the story's keywords in gold."""
+    rows = caption.splitlines()
+    face = font(KIROKU_CAPTION)
+    step = KIROKU_CAPTION + 22
+    width = max(face.getlength(row) for row in rows)
+    height = step * len(rows) - 22 + 44
+    layer = Image.new("RGBA", (W, height), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    draw.rectangle((W / 2 - width / 2 - 36, 0, W / 2 + width / 2 + 36, height - 1), fill=(*KIROKU_NAVY, 205))
+    for index, row in enumerate(rows):
+        draw_marked_row(draw, 22 + index * step, row, face, "#ffffff", "#f0c766", 0, "#ffffff")
+    amount = ease(age / 0.15) if age < 0.15 else 1.0
+    layer = faded(layer, amount) if amount < 1 else layer
+    image.paste(layer, (0, KIROKU_CAPTION_Y - height // 2), layer)
+
+
+def draw_kiroku_quote(image, line, age):
+    """"kiroku": a line marked "quote" (a real line of a person) big in ivory in the middle of the frame, between
+    two short gold rules, over a soft dark band; its keywords in red."""
+    size = next((size for size in (84, 76, 70) if font(size).getlength(line) <= 960), None)   # one row if it can
+    words, size = (line, size) if size else fit(line, 940, 80, QUOTE_ROWS, smallest=56)
+    rows = words.splitlines()
+    step = size + 24
+    amount = ease(age / QUOTE_IN) if age < QUOTE_IN else 1.0
+    if amount <= 0:
+        return
+    block = step * len(rows) - 24
+    top = 1010 - block // 2
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    band = Image.new("RGBA", (W, block + 220), (*KIROKU_NAVY, 170))
+    layer.paste(band, (0, top - 110))
+    draw = ImageDraw.Draw(layer)
+    draw.rectangle((W / 2 - 70, top - 50, W / 2 + 70, top - 47), fill=KIROKU_GOLD)
+    draw.rectangle((W / 2 - 70, top + block + 47, W / 2 + 70, top + block + 50), fill=KIROKU_GOLD)
+    text_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    text_draw = ImageDraw.Draw(text_layer)
+    for index, row in enumerate(rows):
+        draw_marked_row(text_draw, top + index * step, row, font(size), KIROKU_IVORY, "#ff4b3e", 2, KIROKU_NAVY)
+    layer.alpha_composite(shadowed(text_layer))
+    layer = faded(layer, amount) if amount < 1 else layer
+    image.paste(layer, (0, 0), layer)
+
 
 
 @lru_cache(maxsize=1)
@@ -2074,7 +2318,11 @@ class Scene:
         # how long the scene takes to arrive: a punch-in on its first picture waits for it
         self.arrival = 0.0 if not index else CUT_SECONDS[beat.cut] if beat.cut else TRANSITION
         self.release = release
-        self.background, text_layer, self.parts = layout(beat, release, bool(self.photos), demo)
+        if style.kiroku:   # the first scene opens on the title card
+            self.background, text_layer, self.parts = kiroku_layout(beat, release, bool(self.photos), index == 0)
+        else:
+            self.background, text_layer, self.parts = layout(beat, release, bool(self.photos), demo)
+        self.card = next((part for part in self.parts if part[0] == "card"), None)
         self.top, self.height = photo_box()
         # the text layer is pasted over the picture each frame: keep only the part that holds text
         box = text_layer.getbbox() or (0, 0, 1, 1)
@@ -2095,6 +2343,7 @@ class Scene:
         number = max([0] + [n for n, start in enumerate(starts) if moment >= start])
         length = lengths[number]
         local = (moment - starts[number]) / length
+        self.shown = (number, moment - starts[number])
         picture = self.shot(number, local, length)
         # the previous picture fades into this one; a punch-in arrives by a hard cut, or its hit would be hidden
         if number and local * length < PHOTO_FADE and self.photos[number].move != "punch-in":
@@ -2182,6 +2431,14 @@ class Scene:
                 frame.paste(slide_card(), (0, 0), slide_card())
                 frame.paste(slide_window(picture), (SLIDE_PX - 6, SLIDE_PY - 40))
                 self.draw_slide_extras(frame, moment)
+            elif style.kiroku:   # a little darker, the corners and the foot in navy, what the picture shows
+                frame.paste(kiroku_grade(picture), (0, self.top))
+                if photo.note and not (self.index == 0 and self.parts and self.parts[0][0] == "fixed"):
+                    art = kiroku_note(photo.note)   # (not under the title card of the first scene)
+                    shown = ease((self.shown[1] - 0.15) / 0.4)
+                    if shown > 0:
+                        art = faded(art, shown) if shown < 1 else art
+                        frame.paste(art, (40, KIROKU_NOTE_Y - 10 + round(10 * (1 - shown))), art)
             elif style.layout == "nazo":   # the cinematic grade and the dark corners over every picture
                 frame.paste(nazo_grade(picture), (0, self.top))
             elif style.layout == "jidai":   # the picture under the title bar, its foot darkened for the headline
@@ -2226,15 +2483,23 @@ class Scene:
         for kind, part, at, _ in self.parts:   # what never moves: the seal and the year of the "history" page
             if kind == "fixed":
                 frame.paste(part, at, part)
-        if QUOTE_ON and style.layout not in ("slide", "nazo"):   # a quote stands on the picture: the headline comes in after it
+        if self.card:   # "kiroku": the card of the scene first (its year and its label come after it)
+            _, card, at, _ = self.card
+            shown = min(ease(age / 0.25), ease((KIROKU_CARD_SECONDS - age) / 0.4))
+            if shown > 0:
+                card = faded(card, shown) if shown < 1 else card
+                frame.paste(card, at, card)
+        if QUOTE_ON and (style.layout not in ("slide", "nazo") or style.kiroku):   # a quote stands on the picture: the headline comes in after it
             self.quiet_until = moment
-            if style.layout in ("full", "band", "album", "magazine", "slide", "jidai", "kami"):   # the tag (the era, the rank) comes in all the same
+            if style.layout in ("full", "band", "album", "magazine", "slide", "jidai", "kami") or style.kiroku:   # the tag (the era, the rank) comes in all the same
                 self.draw_parts(frame, age, only="tag")
         else:
             age = moment - max(self.start, getattr(self, "quiet_until", self.start))
             amount = ease(age / TEXT_IN) if age < TEXT_IN else 1.0
             layer = faded(self.text, amount) if amount < 1 else self.text
             frame.paste(layer, (self.text_at[0], self.text_at[1] + round(36 * (1 - amount))), layer)
+            if self.card:   # "kiroku": the year and the label come once the card has gone
+                age = moment - self.start - (KIROKU_CARD_SECONDS - 0.35)
             self.draw_parts(frame, age)
         if photo and style.layout not in ("full", "band", "album", "magazine", "slide", "jidai", "kami", "nazo", "talk"):   # credits.txt only
             draw = ImageDraw.Draw(frame)
@@ -2285,7 +2550,7 @@ class Scene:
         if style.layout == "full":   # the picture is seen alone a moment first, then the text comes (owner, 21/11/2026)
             start += 0.15
         for kind, picture, (x, y), order in self.parts:
-            if kind in ("fixed", "point") or only and kind != only:
+            if kind in ("fixed", "point", "card") or only and kind != only:
                 continue
             if kind in ("tag", "rule"):
                 amount = ease((age - start - (0.0 if kind == "tag" else 0.12)) / (0.3 if kind == "tag" else 0.4))
@@ -2627,6 +2892,8 @@ def draw_captions(image, caption, age=1.0, span=None, marks=()):
         return draw_mochi_text(image, caption, size=58, age=age)
     if style.layout == "goods":
         return draw_goods_caption(image, caption, age)
+    if style.kiroku:
+        return draw_kiroku_caption(image, caption, age)
     if style.layout in ("kami", "nazo"):
         return draw_plain_caption(image, caption, age)
     if span and FX.get("text"):
@@ -2704,6 +2971,8 @@ def draw_quote(image, line, age, hook=False):
         return draw_mochi_text(image, words, size=size, age=age)
     if style.layout == "kami":
         return draw_kami_quote(image, line, age, hook)
+    if style.kiroku:
+        return draw_kiroku_quote(image, line, age)
     if style.layout == "nazo":
         return draw_nazo_quote(image, line, age, hook)
     # break where the captions break (after a comma, between phrases), each piece on its own line if it fits
@@ -3341,7 +3610,7 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
 
     duration = intervals[-1][1]
     music = getattr(release, "music", None)
-    hits = [scene.start for scene, beat in zip(scenes, beats) if style.retro and beat.value]
+    hits = [scene.start for scene, beat in zip(scenes, beats) if (style.retro or style.kiroku) and beat.value]
     inputs, mapping = music_args(music, duration, hits) if music else ([], [])
     cmd = [
         "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
@@ -3388,9 +3657,9 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
                         draw_clock(frame, clock_left(clock, moment), clock[2])
                     if grain:
                         frame = grain.apply(frame, frame_index)
-                    if style.layout in ("ink", "band", "jidai"):   # the video comes out of the dark and goes back into it
-                        # ("band": the hook is seen at once, the video only goes back into the dark at its end)
-                        edge = (duration - moment) / 0.8 if style.layout in ("band", "jidai") else min(moment / 0.5, (duration - moment) / 0.8)
+                    if style.layout in ("ink", "band", "jidai") or style.kiroku:   # out of the dark and back into it
+                        # ("band", "kiroku": the hook is seen at once, the video only goes back into the dark at its end)
+                        edge = (duration - moment) / 0.8 if style.layout in ("band", "jidai") or style.kiroku else min(moment / 0.5, (duration - moment) / 0.8)
                         if edge < 1:
                             frame = Image.blend(Image.new("RGB", (W, H), "#000000"), frame, ease(max(0.0, edge)))
                     process.stdin.write(frame.tobytes())
@@ -3422,7 +3691,10 @@ def stills(beats, release, photos, out):
         held = style.layout == "full" and 0 in beat.quotes   # "full": the scene's quote stays over its pictures
         for number in range(count):
             QUOTE_ON = 0 in beat.quotes and (number == 0 or held) and not board
-            frame = scene.render(10 * (number + 0.5) / count)
+            moment = 10 * (number + 0.5) / count
+            if scene.card and number == 0:   # "kiroku": the card of the scene, seen on its first picture
+                moment = min(moment, KIROKU_CARD_SECONDS / 2)
+            frame = scene.render(moment)
             QUOTE_ON = False
             if HOST and style.layout == "band":
                 draw_host(frame, index, 0.5 if number == 0 else 9.0, number % 2 == 1, 0)

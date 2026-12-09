@@ -17,7 +17,7 @@ in the list of one account, so the numbers are sure.
 | # | TikTok account (page of 9/12/2026) | Videos on its page (views) | What it makes since 8/12/2026 |
 | --- | --- | --- | --- |
 | 4 | スターの心に残る瞬間 `@koshitsu_kioku` | DAIGO 382, 佐々木希 370, 安室奈美恵 276, 杉良太郎 175, 北斗晶 173 | Sao Nhật B: cuts of the owner's YouTube videos (`band` · `magazine`); box `nguon-kenh-04` |
-| 6 | あの日の昭和 `@anohi_showa12` | 江戸の男 779, 昭和の方が恵まれていた3選 556, Seria 475, 消えたチェーン店 396 | Thế chiến 2: cuts and archive photographs (`band` · `story`); box `nguon-kenh-06` |
+| 6 | あの日の昭和 `@anohi_showa12` | 江戸の男 779, 昭和の方が恵まれていた3選 556, Seria 475, 消えたチェーン店 396 | since 9/12/2026: a calm documentary of an event of history, 90–100 s, in the `kiroku` frame (below the table) |
 | 8 | `user5522168588157` | 厳島 362, 関ヶ原 269, 本能寺 260, 明智光秀 248, the three 「…てはいけない」3選 158–205 | since 9/12/2026: a job in Japan told by the one who does it (私), over searched photographs, made in `japan-remix-video-factory` (below the table) |
 | 12 | 家族の健康ノート `@kazoku_kenko_1` | キャサリン妃とメーガン妃 673, 地下鉄 602, 点字ブロック 508, Victoria, Margaret | Truyện 2ch gia đình A (`2ch`) |
 | 13 | (name hidden on the page) | 眞子さん・佳子さま 625, 秋篠宮プロポーズ 524, テニスコート 369, 医学部9浪 360 | Truyện 2ch gia đình B (`2ch`) |
@@ -36,12 +36,23 @@ in the list of one account, so the numbers are sure.
   `doodle/stories/kodokushi-genba` (#58 of the remix repo, the cleaner of lonely deaths' rooms); the rules of the
   script, the pictures and the build are the first section of `CLAUDE.md` of `japan-remix-video-factory`, in Vietnamese
   in §3.6 of `HUONG-DAN-BEN-KICH-BAN.md`. The issue title stays `[8. Tâm lý hoạt hình 2D]` (the account's label).
+- **Channel 6 became a documentary of history on the same day** (the owner pasted a 95–100-second script of the script
+  side about the Satsuma Rebellion, asked which of 4, 6, 8, 13 should make it — Claude said 6 —, then sent the
+  10-minute documentary 「10分でわかる満州国」 with "dựng kiểu này nhưng nhanh hơn, thế này lâu quá, bỏ luật dựng cũ"):
+  one event told calmly, rich in figures, with a turn at the end; real archive pictures (photographs, woodblock
+  prints, maps) changing about every 3 seconds (the model holds one 8–24 s); the voice at 1.25; **90–100 seconds**
+  (the machine refuses over 102 s for a `kiroku` story; common rule 3 does not hold for it). The frame `kiroku` is
+  that video's look in the vertical frame (what a story carries: "What the script side pushes", below; in Vietnamese
+  §3.7 of `HUONG-DAN-BEN-KICH-BAN.md`). The cuts of a source video are no longer channel 6's (its box
+  `nguon-kenh-06` stays, unused). First video: issue #198, `stories/2026-12-09-seinan-senso.json`. **Claude's
+  reading**: "bỏ luật dựng cũ" is taken as dropping channel 6's old rules (the cuts, the `band`/`story` frames, the
+  61–65 s), not the common rules of every channel (Japanese, vertical, the voice, the picture rules).
 - `python tools/video_issue.py --list` marks the six with ★ (both repos).
 - **Claude's reading, not the owner's words**: an issue of one of the six is taken first. Channel 1 was not named; the
   owner called it the account to keep on 8/12/2026, so its issues are built as before. An issue of another channel that
   the script side opens is still built (coordination rule 1), after those of the six.
-- **What each of the six needs before its first video** (9/12/2026): 4 and 6, a source video in their box (both boxes
-  stand as empty drafts); 8, nothing (the photo frame of `doodle/`, first video #58 of the remix repo); 12, 13 and 14, nothing in the machine — their frames work,
+- **What each of the six needs before its first video** (9/12/2026): 4, a source video in its box (an empty draft);
+  6, nothing (archive pictures Claude searches, the `kiroku` frame); 8, nothing (the photo frame of `doodle/`, first video #58 of the remix repo); 12, 13 and 14, nothing in the machine — their frames work,
   and their trials of 8/12/2026 still wait for the owner's word, so the first video is built as the trial looks; 14 is
   best with 16–20 pictures made for the story (`stories/media/<name>/01.jpg`…), else Claude searches.
 
@@ -91,7 +102,7 @@ in the list of one account, so the numbers are sure.
 | 3 | `[3. Sao Nhật A]` Japanese stars, cut from YouTube videos (the account out of beta) | news | `band` · `magazine`, `full` for a vertical source | cuts of the video the owner sends |
 | 4 | `[4. Sao Nhật B]` the same, to compare with 3 | news | as 3 | cuts of the video the owner sends |
 | 5 | `[5. Review hoạt hình A]` anime reviews | news | `band`, `full` | cuts of the video the owner sends |
-| 6 | `[6. Thế chiến 2]` the Second World War | news | `band` · `story` | cuts of the video the owner sends, with real archive photographs between them (`wiki:`, `jps:`, `web:`) |
+| 6 | `[6. Thế chiến 2]` (the account's label) since 9/12/2026: a calm documentary of history, 90–100 s | news | **`kiroku`** (9/12/2026) | real archive pictures Claude searches (`wiki:`, `jps:`, `web:`), about every 3 seconds |
 | 7 | `[7. Truyện bảng tin]` a story told on a thread board | news | **`bbs`** (new) | nothing: the board is drawn by the machine |
 | 8 | `[8. Tâm lý hoạt hình 2D]` since 9/12/2026: a job in Japan told by the one who does it (私) — deep words, life lessons, money | **remix** | the photo frame of the `doodle` kit (`doodle/stories/<name>/story.json`) | photographs Claude searches |
 | 9 | `[9. Chuyện thật ít người biết 3選]` | news | `showa` (block 9) | real photographs Claude searches |
@@ -222,7 +233,32 @@ the hook big in the middle (keywords red); white captions with yellow keywords.
   and 0.61 of the height, on the first picture between 0.19 and 0.36 (over the hook); a supplied picture is drawn or
   taken with the face at a fifth to three fifths of its height.
 
-**The video channels — 2, 3, 4, 5, 6, 10, 11.** The usual story file with `"style": "band"` (`"full"` when the source
+**`kiroku` — channel 6 (9/12/2026).** The look of 「10分でわかる満州国」 in the vertical frame, quicker: the archive
+picture fills the screen, a little darker, its corners and its foot in dark navy; the scene's `era` in a small
+gold-ruled tag at the top right; the scene's `headline` in a red label (about y 1090); what the picture shows, the
+picture's `"note"` (24 characters at most, Claude writes it with the picks: `熊本城（1874年）`), small at the left after
+a gold bar; the captions whole in a dark navy box, bold mincho, the `keywords` in gold (about y 1400, clear of the app's
+text at the foot). **The first scene is the title card**, there from the first frame: its `headline` the question (2
+rows, `\n`; its keywords red), the `kicker` small and spaced in gold, the `masthead` very big, a gold rule, the
+scene's `era` spaced in gold under it; no `"quote"` needed. **A scene with a `value`** opens on a card over its
+darkened picture for its first 3 seconds, with the hit on the sound: the `value` big (gold when it holds a figure,
+ivory when it is a name), the `evidence` spaced in gold under a red rule; its year and its label come after it. A
+line `"quote": true` is printed big in the middle instead of the caption (not in a scene with a value). A face stays
+above 0.36 of the height on the first picture (the title starts at y 700) and above 0.54 on the others (the label):
+the preview warns. Scenes of 1–3 lines, a picture about every 3 seconds; the video goes back into black at its end.
+```json
+{"title": "…", "date": "2026-12-10", "stage": "script", "issue": 205, "style": "kiroku",
+ "kicker": "日本で最後の内戦", "masthead": "西南戦争", "keywords": ["西郷隆盛", "賊軍", "32万発"],
+ "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}, "voice": 2.4,
+ "fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance": true},
+ "scenes": [
+  {"label": "西南戦争", "era": "1877", "headline": "なぜ英雄は、\n賊軍の将となったのか",
+   "lines": ["1877年、日本で最後の内戦が起こりました。", "西南戦争。"]},
+  {"label": "田原坂", "era": "1877年3月", "value": "約32万発", "evidence": "政府軍が1日に撃った弾",
+   "headline": "17昼夜の激戦", "lines": ["政府軍が1日に撃った弾は、およそ32万発。"]}]}
+```
+
+**The video channels — 2, 3, 4, 5, 10, 11** (channel 6 left them on 9/12/2026: `kiroku` above). The usual story file with `"style": "band"` (`"full"` when the source
 video is vertical), the five effects (`"fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance":
 true}`), a `kicker` (a short seal of the kind, free), a `masthead` of 12 characters at most (the name of the film, the
 star), and for every scene `label`, `headline` (2 rows at most) and `lines`; the first line a `"quote": true` hook.
@@ -236,7 +272,7 @@ The issue says which video of the box the story is cut from (the file's name).
   shots with their times; `python tools/source_clips.py cut <video> <story> 75.4-79.6,1:32-1:36 [--crop x,y,w,h]`
   cuts them into `stories/media/<story>/a_00754_042.mp4` (source, start and length in tenths of a second) and prints
   the `file:` searches; `python -m news.custom` holds a story dated from 2026-12-09 to these rules.
-- Channel 6 puts real archive photographs between the cuts. The reviews (2, 5, 10, 11) do not tell the ending of the
+- The reviews (2, 5, 10, 11) do not tell the ending of the
   film: that is the script's rule, and Claude does not show the last scenes of the source either.
 - The risk the owner knows: footage of films, anime and TV is recognised by the platforms, and a whole film kept in a
   public repository can be taken down by its owner: the boxes stay drafts and a video is deleted from its box once
@@ -289,6 +325,8 @@ it stands in that channel's own section.
    unless `"trial": true` or a trial name. **A video the owner allows to run longer** carries `"max_seconds": <n>`
    (67 < n ≤ 90): the ceiling of that one video becomes n (owner, 9/12/2026, of the Nogi script of issue #197 measured
    at 72.6 s: "Cho dài 72 giây lần này"; `2026-12-09-nogi-meiji` carries 75). Only on the owner's word, for one video.
+   **Channel 6's `kiroku` documentary is 90–100 s** (owner, 9/12/2026: "bỏ luật dựng cũ"; first section): `python -m
+   news` refuses a `kiroku` voice over 102 s, and `tools/readings.py` warns over 98 s for it.
 4. **A channel's own rules are for that channel only** (owner, 26/11/2026: "Đừng dùng luật của kênh phim vào
    đây"). A new channel that has no rules of its own yet follows these common rules and nothing else; ask the
    owner for the rest, never borrow another channel's rule.
@@ -597,7 +635,8 @@ deleted (common rule 18).
 | 9 (block 9) | `[9. Chuyện thật ít người biết 3選]` | none on screen (`showa`) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 7 (`bbs`), 12 and 13 (`2ch`) | `[7. Truyện bảng tin]`, `[12. Truyện 2ch gia đình A]`, `[13. Truyện 2ch gia đình B]` | the board's name or tag, the script's | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 14 (`countdown`) | `[14. Tình huống 60 giây]` | not shown | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
-| 2, 3, 4, 5, 6, 10, 11 (the video channels) | `[2. Review phim A]` … `[11. Review phim B]` | free, the script's | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 6 (`kiroku`) | `[6. Thế chiến 2]` | the script's `kicker`, small in gold on the title card | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 2, 3, 4, 5, 10, 11 (the video channels) | `[2. Review phim A]` … `[11. Review phim B]` | free, the script's | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 
 - The speed 1.25 is one speed for every kind since 26/11/2026 (the history videos read at 1.08–1.15 before); `ts`
   keeps the owner's 1.3.
@@ -1047,6 +1086,10 @@ videos by their frame and by the name in the seal:
   newest post, the narrator's rows under it; `news/render.py` calls it where it draws the captions of the other frames),
   and `countdown` is the `sengoku` frame with a clock (`draw_clock`, `clock_plan` in `news/render.py`).
   `tools/encode_test.py` encodes all three.
+- `"style": "kiroku"` (9/12/2026, channel 6; "What the script side pushes" says what a story carries): the `nazo`
+  frame underneath (`layout` "nazo", flag `kiroku`); `kiroku_layout`, `kiroku_title`, `kiroku_card`, `kiroku_grade`,
+  `draw_kiroku_caption`, `draw_kiroku_quote` in `news/render.py`; a picture's `"note"` (`Photo.note`) is drawn by
+  `Scene.render`, the card of a scene with a value too (`Scene.card`). `tools/encode_test.py` encodes it.
 - `"style": "jidai"` — **the frame of every history video since 30/11/2026** (block 3, "Must — the frame and the
   pictures"; trial `2026-11-30-thu-jidai-takamatsu`, issue #112, owner: "ổn"): the title bar, the picture across the
   whole width, the headline and the hook on its darkened foot, big captions on the black under it. `tools/encode_test.py`

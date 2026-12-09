@@ -37,6 +37,7 @@ class Photo:
     tone: str = "color"                       # the tone given to each frame of a clip ("sepia", "mono")
     role: str = ""                            # "product": the card of the product in the "goods" frame
     source: tuple = ()                        # the size of the file when "fx": enhance enlarged it (news/enhance.py)
+    note: str = ""                            # "kiroku": what the picture shows, printed small at its left (熊本城（1874年）)
 
     def credit(self):
         record = {key: getattr(self, key)

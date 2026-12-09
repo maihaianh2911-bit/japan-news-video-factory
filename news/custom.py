@@ -24,7 +24,12 @@ STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "sce
               "max_seconds"}
 STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide", "album", "magazine", "jidai", "goods",
           "kami", "nazo", "jiken", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "bbs", "2ch",
-          "countdown")
+          "countdown", "kiroku")
+# "kiroku" (channel 6, owner 9/12/2026: "dựng kiểu này nhưng nhanh hơn, thế này lâu quá, bỏ luật dựng cũ"): the calm
+# documentary of an event of history, rich in figures, about 90–100 s (KIROKU_LONGEST); each picture may carry a
+# "note", what it shows, printed small at its left.
+KIROKU_LONGEST = 100
+NOTE_MOST = 24   # characters of a picture's note
 # The frames of 8/12/2026. "bbs" (channel 7, a thread board) and "2ch" (channels 12 and 13, a family story told by its
 # speakers) put posts on a board: a line carries "who" (and "post", "reply", "tag", "strong"). "countdown" (channel
 # 14, a 60-second situation) is the full-screen frame with a clock: the story carries "clock".
@@ -38,7 +43,7 @@ SCENE_KEYS = {"label", "headline", "lines", "value", "evidence", "photo", "cut",
               "product"}
 LINE_KEYS = {"text", "say", "quote", "sound", "who", "post", "reply", "tag", "strong"}
 QUOTE_MOST = 56   # characters of a quote line: 4 rows (owner, 21/11/2026: 3 rows, 42; 25/11/2026: "Cho phép kể hết ý chứ k ép xuống 3 dòng")
-PHOTO_KEYS = {"pick", "focus", "fit", "move", "tone", "depth", "start", "seconds", "enhance"}
+PHOTO_KEYS = {"pick", "focus", "fit", "move", "tone", "depth", "start", "seconds", "enhance", "note"}
 FX_KEYS = {"motion", "depth", "text", "face", "enhance", "gentle"}
 TONES = ("sepia", "mono", "color")
 MUSIC_KEYS = {"pick", "volume", "start"}
@@ -173,6 +178,9 @@ def check_photo(photo, where, searches):
             problems.append(f'{where}: "focus" must be [x, y] with numbers from 0 to 1, got {focus!r}')
     if "fit" in photo and photo["fit"] not in ("cover", "contain"):
         problems.append(f'{where}: "fit" must be "cover" or "contain", got {photo["fit"]!r}')
+    if "note" in photo and (not isinstance(photo["note"], str) or not 0 < len(photo["note"].strip()) <= NOTE_MOST):
+        problems.append(f'{where}: "note" is what the picture shows, printed small at its left in the "kiroku" frame '
+                        f'({NOTE_MOST} characters at most), got {photo["note"]!r}')
     if "enhance" in photo and not isinstance(photo["enhance"], bool):
         problems.append(f'{where}: "enhance" must be true or false (false: this picture is left as it is, not lit '
                         f'and not enlarged), got {photo["enhance"]!r}')
@@ -666,7 +674,7 @@ def load_story(path, pictures=None):
                                            entry.get("artist") or "Wikimedia Commons", entry.get("license", ""),
                                            entry.get("license_url", ""), tuple(pick.get("focus", (0.5, 0.5))),
                                            pick.get("fit", "cover"), pick.get("move", ""), pick.get("depth", True),
-                                           source=source, role=pick.get("role", "")))
+                                           source=source, role=pick.get("role", ""), note=pick.get("note", "")))
     return release, beats, photos
 
 

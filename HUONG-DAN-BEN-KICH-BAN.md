@@ -15,7 +15,7 @@ khoản theo các video trên trang (`python tools/video_issue.py --list` đánh
 | Kênh | Tài khoản TikTok | Làm gì (từ 8/12/2026) | Cần gì trước video đầu |
 | --- | --- | --- | --- |
 | 4 | スターの心に残る瞬間 `@koshitsu_kioku` | Sao Nhật B — cắt từ video YouTube chủ kênh gửi | chủ kênh thả video vào hộp `nguon-kenh-04` (đã có, đang trống) |
-| 6 | あの日の昭和 `@anohi_showa12` | Thế chiến 2 — đoạn cắt xen ảnh tư liệu | chủ kênh thả video vào hộp `nguon-kenh-06` (đã có, đang trống) |
+| 6 | あの日の昭和 `@anohi_showa12` | Từ 9/12/2026: tài liệu lịch sử trầm tĩnh, nhiều số liệu, có cú chốt ngược, **90–100 giây** — khung `kiroku` (mục 3.7) | không cần gì: ảnh tư liệu Claude tìm (video mẫu #198, chiến tranh Tây Nam) |
 | 8 | `user5522168588157` | Từ 9/12/2026: một nghề ở Nhật, người làm nghề tự kể (xưng 私) — lời sâu sắc, bài học, tiền bạc; ảnh tìm được — repo `japan-remix-video-factory` (mục 3.6) | không cần gì: có kịch bản là dựng (video mẫu #58) |
 | 12 | 家族の健康ノート `@kazoku_kenko_1` | Truyện 2ch gia đình A — khung `2ch` (mục 3.2) | không cần gì |
 | 13 | (tên bị che trên ảnh) | Truyện 2ch gia đình B — khung `2ch` (mục 3.2) | không cần gì |
@@ -30,7 +30,8 @@ Claude dựng trước; kênh 1 vẫn dựng như cũ; phiếu kênh khác vẫn
 2. Mở phiếu: `python tools/video_issue.py <số kênh> "<tên tiếng Nhật>" "<ý chính tiếng Việt>"` → lệnh in ra số phiếu.
    Không gõ tên phiếu bằng tay. `python tools/video_issue.py --list` in bảng 14 kênh.
 3. Viết file kịch bản (mẫu ở mục 3) với `"stage": "script"` và `"issue": <số phiếu>`.
-4. Đo và sửa cách đọc: `python tools/readings.py stories/<tên>.json` → nhắm **63–64 giây**; chữ nào máy đọc sai thì
+4. Đo và sửa cách đọc: `python tools/readings.py stories/<tên>.json` → nhắm **63–64 giây** (kênh 6 khung
+   `kiroku`: **90–100 giây**, mục 3.7); chữ nào máy đọc sai thì
    đổi dòng đó thành `{"text": "…", "say": "<cách đọc bằng kana>"}` rồi đo lại. Kiểm tra file:
    `python -m news.custom stories/<tên>.json` (phải in `OK`).
    **Công cụ đo đã được chỉnh lại ngày 8/12/2026** (lấy bản mới trên `main` trước khi đo): nó đếm đúng mọi chỗ
@@ -56,7 +57,7 @@ Mọi video đọc bằng một giọng nam 青山龍星; các nhân vật đư�
 | 3 | Sao Nhật A | news | `band` hoặc `magazine` (nguồn dọc: `full`) | đoạn cắt từ video chủ kênh gửi |
 | 4 | Sao Nhật B | news | như kênh 3 | như kênh 3 |
 | 5 | Review hoạt hình A | news | `band` (nguồn dọc: `full`) | đoạn cắt từ video chủ kênh gửi |
-| 6 | Thế chiến 2 | news | `band` hoặc `story` | đoạn cắt + ảnh tư liệu thật Claude tìm |
+| 6 | Thế chiến 2 (tên tài khoản; từ 9/12/2026 làm tài liệu lịch sử) | news | `kiroku` (mục 3.7) | ảnh tư liệu thật Claude tìm |
 | 7 | Truyện bảng tin | news | `bbs` | máy tự vẽ bảng tin |
 | 8 | Tâm lý hoạt hình 2D (tên tài khoản; từ 9/12/2026 làm "một nghề ở Nhật") | **remix** | (file riêng, mục 3.6) | ảnh Claude tìm |
 | 9 | Chuyện thật ít người biết 3選 | news | `showa` | ảnh thật Claude tìm |
@@ -67,7 +68,7 @@ Mọi video đọc bằng một giọng nam 青山龍星; các nhân vật đư�
 | 14 | Tình huống 60 giây | news | `countdown` | ảnh phủ kín màn hình (có người đưa, hoặc Claude tìm) |
 
 Máy chặn (báo `WRONG CHANNEL?`) khi: `bbs` không nằm ở phiếu kênh 7; `2ch` không ở kênh 12/13; `countdown` không ở
-kênh 14; `showa` không ở kênh 9; kênh 1 thiếu một trong ba con dấu `皇室の物語` / `皇室の話題` / `皇室秘話`; kịch bản
+kênh 14; `showa` không ở kênh 9; `kiroku` không ở kênh 6; kênh 1 thiếu một trong ba con dấu `皇室の物語` / `皇室の話題` / `皇室秘話`; kịch bản
 kênh 8 đẩy nhầm sang repo news. Các cặp kênh giống nhau (3–4, 5–10, 2–11, 12–13) máy không phân biệt: số kênh trên
 phiếu chính là tài khoản đăng.
 
@@ -173,7 +174,9 @@ Phần chung của mọi file ở repo news:
   Không đưa ảnh thì Claude tự tìm trên mạng: ảnh tìm được chỉ khớp lỏng với truyện (truyện là tình huống tự kể,
   không có ảnh thật của nó), nên ảnh làm riêng cho truyện là cách chính của kênh này.
 
-### 3.4 Kênh 2, 3, 4, 5, 6, 10, 11 — cắt từ video chủ kênh gửi (`band`, nguồn dọc thì `full`)
+### 3.4 Kênh 2, 3, 4, 5, 10, 11 — cắt từ video chủ kênh gửi (`band`, nguồn dọc thì `full`)
+
+(Kênh 6 thôi làm dạng này từ 9/12/2026: mục 3.7.)
 
 ```json
 {"title": "…", "date": "2026-12-09", "stage": "script", "issue": 204, "style": "band",
@@ -193,7 +196,7 @@ Phần chung của mọi file ở repo news:
   `nguon-kenh-<hai chữ số>` (ví dụ `nguon-kenh-02`), bấm "Save draft". Trong phiếu ghi rõ **tên file video** và nếu
   được thì **mốc thời gian** của từng cảnh trong video nguồn (ví dụ "cảnh 3: 12:40–13:10").
 - Claude cắt: đoạn chuyển động tối đa 5 giây, tắt tiếng gốc, sạch chữ và logo, không đặt hai đoạn liền kề cạnh
-  nhau, không dùng lại một đoạn. Kênh 6 xen ảnh tư liệu thật. Kênh review (2, 5, 10, 11): kịch bản **không kể hết
+  nhau, không dùng lại một đoạn. Kênh review (2, 5, 10, 11): kịch bản **không kể hết
   kết phim**.
 
 ### 3.5 Kênh 9 — `showa` (「…3選」) và kênh 1
@@ -218,6 +221,42 @@ Kênh 1 (giữ nguyên như trước): file như phần chung, mỗi cảnh có 
 `style` là `story` / `album` / `magazine` (loại `皇室秘話`: `magazine` hoặc `band`), bắt buộc
 `"kicker": "皇室の物語"` hoặc `"皇室の話題"` hoặc `"皇室秘話"`, và `fx` đủ 5 mục
 (`motion`, `depth`, `text`, `face`, `enhance`).
+
+### 3.7 Kênh 6 — `kiroku` (tài liệu lịch sử trầm tĩnh, từ 9/12/2026)
+
+Chủ kênh gửi video mẫu 「10分でわかる満州国」 (10 phút, giọng trầm, ảnh tư liệu, ô năm ở góc, nhãn đỏ, phụ đề trong hộp
+tối) và nói: *"dựng kiểu này nhưng nhanh hơn, thế này lâu quá, bỏ luật dựng cũ"*. Kênh 6 bỏ dạng cũ (đoạn cắt từ
+video nguồn) và luật 61–65 giây: một sự kiện lịch sử kể trầm tĩnh, nhiều số liệu, có cú chốt ngược ở cuối, **90–100
+giây** đo bằng máy ở tốc độ 1.25 (máy chặn trên 102 giây). Video mẫu đầu tiên: phiếu #198, `stories/2026-12-09-seinan-senso.json`
+(chiến tranh Tây Nam, 22 câu, khoảng 93 giây).
+
+```json
+{"title": "…", "date": "2026-12-10", "stage": "script", "issue": 205, "style": "kiroku",
+ "kicker": "日本で最後の内戦", "masthead": "西南戦争",
+ "keywords": ["西郷隆盛", "賊軍", "32万発"],
+ "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}, "voice": 2.4,
+ "fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance": true},
+ "scenes": [
+  {"label": "西南戦争", "era": "1877", "headline": "なぜ英雄は、\n賊軍の将となったのか", "lines": [
+    "1877年、日本で最後の内戦が起こりました。", "西南戦争。"]},
+  {"label": "改革", "era": "1873年〜1876年", "headline": "徴兵令・廃刀令・秩禄処分", "lines": ["…", "…"]},
+  {"label": "田原坂", "era": "1877年3月", "value": "約32万発", "evidence": "政府軍が1日に撃った弾",
+   "headline": "17昼夜の激戦", "lines": ["政府軍が1日に撃った弾は、およそ32万発。"]}]}
+```
+
+- **Cảnh 1 là thẻ tiêu đề**, hiện ngay từ khung hình đầu: `headline` là câu hỏi của video (2 dòng, xuống dòng bằng
+  `\n`; từ nào có trong `keywords` thì tô đỏ), `kicker` là dòng vàng nhỏ (tối đa khoảng 10 chữ), `masthead` là tên
+  sự kiện viết rất to (tối đa 12 chữ), `era` là năm, viết giãn chữ màu vàng dưới tên. Cảnh 1 không cần `"quote"`.
+- **Mỗi cảnh sau**: `era` (năm hoặc tháng, hiện trong ô viền vàng ở góc phải trên), `headline` (nhãn đỏ giữa màn
+  hình, ngắn: khoảng 14 chữ một dòng, tối đa 2 dòng), `lines` (1–3 câu: cảnh ngắn thì ảnh đổi nhanh).
+- **Cảnh có `value`** mở bằng một thẻ lớn trong 3 giây đầu (có tiếng "dằn"): `value` là con số (in vàng: `約32万発`)
+  hoặc tên sự kiện (in trắng: `城山総攻撃`), `evidence` là dòng vàng nhỏ dưới vạch đỏ (ngày giờ, hoặc con số đó đếm
+  cái gì). Sau thẻ thì hiện ô năm và nhãn đỏ. Mỗi video nên có 3–5 cảnh như vậy, đặt ở chỗ có số liệu hoặc mốc lớn.
+- Chữ trên màn hình (`kicker`, `masthead`, `headline`, `value`, `evidence`, `keywords`) lấy đúng lời của kịch bản.
+- Một câu nói thật của nhân vật có thể đứng riêng thành một dòng `{"text": "…", "quote": true}`: nó được in to giữa
+  màn hình thay cho phụ đề. Không đặt câu đó trong cảnh có `value`.
+- Claude thêm phần còn lại: ảnh (mỗi ảnh khoảng 3 giây, khoảng 30 ảnh cho 93 giây, không ảnh nào dùng hai lần), tên
+  ảnh in nhỏ ở góc trái (`"note"`, ví dụ `熊本城（1874年）`) và nhạc piano nhẹ.
 
 ### 3.6 Kênh 8 — repo `japan-remix-video-factory` (một nghề ở Nhật, người làm nghề tự kể)
 

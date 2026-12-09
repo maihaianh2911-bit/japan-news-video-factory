@@ -48,7 +48,8 @@ Review hoạt hình, cắt từ video chủ kênh gửi. Một bộ chỉ review
 
 ### Kênh 6 — Thế chiến 2 (từ 8/12/2026) (0 video)
 
-Cảnh quay YouTube xen ảnh tư liệu thật, từ video chủ kênh gửi.
+Từ 9/12/2026: tài liệu lịch sử trầm tĩnh, nhiều số liệu, 90–100 giây, khung `kiroku`, ảnh tư liệu thật (trước đó:
+cảnh quay YouTube xen ảnh tư liệu, chưa làm video nào). Một sự kiện chỉ kể một lần.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |

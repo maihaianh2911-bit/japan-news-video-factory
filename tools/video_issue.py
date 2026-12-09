@@ -64,7 +64,7 @@ CHANNELS = {
     3: ("Sao Nhật A", NEWS, "e99695", "Sao Nhật: cắt video YouTube (kênh đã ra khỏi beta) — từ video chủ kênh gửi"),
     4: ("Sao Nhật B", NEWS, "f9d0c4", "Sao Nhật: cắt video YouTube (so với kênh 3) — từ video chủ kênh gửi"),
     5: ("Review hoạt hình A", NEWS, "8b4513", "Review hoạt hình — cắt từ video chủ kênh gửi"),
-    6: ("Thế chiến 2", NEWS, "c5a572", "Thế chiến 2: cảnh quay YouTube xen ảnh tư liệu — từ video chủ kênh gửi"),
+    6: ("Thế chiến 2", NEWS, "c5a572", "Tài liệu lịch sử trầm tĩnh, nhiều số liệu, 90–100 giây — khung kiroku, ảnh tư liệu thật (từ 9/12/2026)"),
     7: ("Truyện bảng tin", NEWS, "0e8a16", "Truyện bảng tin: từng bài viết hiện lần lượt — tự dựng, khung bbs"),
     8: ("Tâm lý hoạt hình 2D", REMIX, "3a3a3a", "Một nghề ở Nhật, người làm nghề tự kể (私): lời sâu sắc, bài học cuộc sống, tiền bạc — ảnh tìm được tràn màn hình (từ 9/12/2026)"),
     9: ("Chuyện thật ít người biết 3選", NEWS, "fbca04", "Chuyện thật ít người biết ở Nhật …3選 — tự dựng, khung showa, ảnh thật"),
@@ -85,7 +85,7 @@ MAKES = {
     3: ("band · magazine (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
     4: ("band · magazine (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
     5: ("band (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
-    6: ("band · story", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi, xen ảnh tư liệu thật"),
+    6: ("kiroku", "ảnh tư liệu thật máy tìm (ảnh, tranh khắc gỗ, bản đồ), mỗi ảnh khoảng 3 giây; 90–100 giây"),
     7: ("bbs", "không cần ảnh: các bài viết vẽ bằng máy"),
     8: ("doodle (doodle/stories/<tên>/story.json)", "Claude vẽ 2D bằng máy"),
     9: ("showa", "ảnh thật máy tìm"),
@@ -105,7 +105,7 @@ SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1},
 SEALED_CHANNELS = {1}   # the channels whose story must carry one of their seals
 # The frames made for one kind (news/render.py). The frames of the kinds that stopped on 8/12/2026 (sengoku, shinen,
 # dagashi, omotenashi, mochi) stay in the engine and belong to no channel: any channel may use them.
-FRAMES = {"showa": {9}, "bbs": {7}, "2ch": {12, 13}, "countdown": {14}}
+FRAMES = {"showa": {9}, "bbs": {7}, "2ch": {12, 13}, "countdown": {14}, "kiroku": {6}}
 SPLIT = "2026-12-04"    # the seal of channel 1 is asked for since that day
 BUSY = {NEWS: "jnews-busy", REMIX: "remix-busy"}
 EXTRA = {NEWS: ["jnews"], REMIX: ["remix"]}   # the kind label of each repo's issues
