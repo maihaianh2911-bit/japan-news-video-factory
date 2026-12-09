@@ -129,9 +129,10 @@ def main():
             refuse(f"lời đọc chỉ dài {duration:.1f} giây, dưới 61 giây (luật chung số 2): cần viết kịch bản dài hơn "
                    "rồi dựng lại", f"the narration is {duration:.1f} s, under {MINIMUM:.0f} s (common rule 2): write "
                    'the story longer (a trial or sample video carries "trial": true)')
-        if args.story and duration > MAXIMUM and not getattr(release, "trial", False):
-            refuse(f"lời đọc dài {duration:.1f} giây, vượt mức 61–65 giây (luật chung số 3, trần {MAXIMUM:.0f} giây): "
-                   "cần cắt gọn kịch bản rồi dựng lại", f"the narration is {duration:.1f} s, over {MAXIMUM:.0f} s "
+        ceiling = float((getattr(release, "extra", None) or {}).get("max_seconds") or MAXIMUM)
+        if args.story and duration > ceiling and not getattr(release, "trial", False):
+            refuse(f"lời đọc dài {duration:.1f} giây, vượt mức 61–65 giây (luật chung số 3, trần {ceiling:.0f} giây): "
+                   "cần cắt gọn kịch bản rồi dựng lại", f"the narration is {duration:.1f} s, over {ceiling:.0f} s "
                    '(common rule 3, 61–65 s): cut the story shorter (a trial or sample video carries "trial": true)')
         with wave.open(str(wav)) as voice:
             if voice.getnframes() == 0:

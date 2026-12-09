@@ -20,7 +20,8 @@ from .story import Beat
 from .visuals import Footage, Photo
 
 STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "scenes", "issue", "style", "kicker",
-              "music", "pace", "fx", "voice", "masthead", "speaker", "host", "keywords", "trial", "cast", "clock"}
+              "music", "pace", "fx", "voice", "masthead", "speaker", "host", "keywords", "trial", "cast", "clock",
+              "max_seconds"}
 STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide", "album", "magazine", "jidai", "goods",
           "kami", "nazo", "jiken", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "bbs", "2ch",
           "countdown")
@@ -293,6 +294,13 @@ def validate(data, name=None):
     voice = data.get("voice", 1.0)
     if not isinstance(voice, (int, float)) or isinstance(voice, bool) or not 0.5 <= voice <= 2.5:
         problems.append(f'"voice" must be a number from 0.5 to 2.5 (1.7 = 70 % louder), got {voice!r}')
+    # "max_seconds": the owner let this one video run longer than 61–65 s (common rule 3); the render's ceiling of 67 s
+    # becomes this number (owner, 9/12/2026, of the Nogi script measured at 72 s: "Cho dài 72 giây lần này").
+    ceiling = data.get("max_seconds")
+    if ceiling is not None and (not isinstance(ceiling, (int, float)) or isinstance(ceiling, bool)
+                                or not 67 < ceiling <= 90):
+        problems.append(f'"max_seconds" must be a number over 67 and at most 90 (only for a video the owner allowed to '
+                        f'run longer than 61–65 s), got {ceiling!r}')
     if "trial" in data and not isinstance(data["trial"], bool):
         problems.append(f'"trial" must be true or false (true: a trial or sample video, the 61-second rule does not '
                         f'stop its render), got {data["trial"]!r}')
@@ -597,7 +605,8 @@ def load_story(path, pictures=None):
                       float(pace.get("scene_pause", 0.0)), data.get("fx"), float(data.get("voice", 1.0)),
                       data.get("masthead", ""), data.get("speaker", ""), data.get("host"),
                       tuple(data.get("keywords") or ()), is_trial(data, path),
-                      {"cast": dict(data.get("cast") or {}), "clock": data.get("clock")})
+                      {"cast": dict(data.get("cast") or {}), "clock": data.get("clock"),
+                       "max_seconds": data.get("max_seconds")})
     report_without_picture(data)
     beats, photos = [], {}
     for index, scene in enumerate(data["scenes"]):

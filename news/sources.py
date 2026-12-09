@@ -56,7 +56,8 @@ class Release:
     host: object = None          # "band" frame: a narrator character at the foot ({"name": …, "poses": [...]}), or None
     keywords: tuple = ()         # "nazo" frame: words printed in colour in the captions and the hook
     trial: bool = False          # a trial or sample video: the 61-second rule (common rule 2) does not stop its render
-    extra: object = None         # what the new frames read: {"cast": {name: colour}, "clock": seconds}, or None
+    extra: object = None         # what the new frames read: {"cast": {name: colour}, "clock": seconds,
+                                 # "max_seconds": the ceiling of one video the owner let run longer}, or None
 
 
 def compact(value):

@@ -286,7 +286,9 @@ it stands in that channel's own section.
    ra, còn lại cho về hết 61-65s"; before, each channel had its own length: `ts` up to 80 s, history up to 138 s).
    A script that runs longer is cut to its main thread and its most gripping details, never delivered long. `python -m
    news` refuses a voice over 67 s before encoding (2 s allowance for VOICEVOX pause variance over a 65 s estimate),
-   unless `"trial": true` or a trial name.
+   unless `"trial": true` or a trial name. **A video the owner allows to run longer** carries `"max_seconds": <n>`
+   (67 < n ≤ 90): the ceiling of that one video becomes n (owner, 9/12/2026, of the Nogi script of issue #197 measured
+   at 72.6 s: "Cho dài 72 giây lần này"; `2026-12-09-nogi-meiji` carries 75). Only on the owner's word, for one video.
 4. **A channel's own rules are for that channel only** (owner, 26/11/2026: "Đừng dùng luật của kênh phim vào
    đây"). A new channel that has no rules of its own yet follows these common rules and nothing else; ask the
    owner for the rest, never borrow another channel's rule.

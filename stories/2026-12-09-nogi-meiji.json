@@ -1,0 +1,163 @@
+{
+ "title": "日露戦争の英雄・乃木希典が明治天皇の前で泣き崩れた日と、6年後の約束",
+ "issue": 197,
+ "style": "magazine",
+ "kicker": "皇室秘話",
+ "source": "河合敦『神社で読み解く日本史の謎』、山路弥吉『乃木大将』ほか",
+ "date": "2026-12-09",
+ "stage": "find",
+ "max_seconds": 75,
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "file:stories/media/library/meiji-tenno/1873-uniform-uchida.jpg",
+  "file:stories/media/library/showa-tenno/child-rocking-horse.jpg",
+  "wiki:乃木希典",
+  "wiki:乃木静子",
+  "wiki:明治天皇",
+  "wiki:旅順攻囲戦",
+  "wiki:203高地",
+  "wiki:水師営の会見",
+  "wiki:昭和天皇",
+  "web:乃木希典 肖像 写真 => a portrait photograph of General Nogi Maresuke in army uniform with medals, his face clear",
+  "web:乃木希典 カラー化 写真 => a colorized photograph of General Nogi Maresuke in uniform",
+  "web:乃木希典 静子 夫妻 写真 => General Nogi Maresuke and his wife Shizuko photographed together",
+  "web:乃木希典 大正元年9月13日 朝 写真 => General Nogi seated in uniform on the morning of September 13, 1912",
+  "web:乃木静子 写真 => a portrait photograph of Nogi Shizuko in kimono",
+  "web:乃木勝典 乃木保典 写真 => portrait photographs of young Japanese army officers, General Nogi's two sons",
+  "web:旅順攻囲戦 日本兵 写真 1904 => Japanese soldiers at the siege of Port Arthur in 1904",
+  "web:二〇三高地 激戦 写真 => soldiers on the battlefield of 203 Meter Hill in 1904",
+  "web:旅順 28cm榴弾砲 砲撃 写真 => a large Japanese siege howitzer firing at Port Arthur",
+  "web:乃木希典 凱旋 1906 東京 歓迎 写真 => crowds welcoming General Nogi back in Tokyo in 1906",
+  "web:乃木希典 学習院 院長 生徒 写真 => General Nogi Maresuke with Gakushuin schoolboys",
+  "web:裕仁親王 学習院初等科 幼少期 写真 => young Prince Hirohito as a schoolboy in uniform",
+  "web:明治天皇 肖像 御真影 => the official portrait of Emperor Meiji in military uniform with a beard",
+  "web:明治天皇 平癒祈願 二重橋 1912 写真 => crowds kneeling in prayer before the Imperial Palace bridge in 1912",
+  "web:明治天皇 大喪 葬列 1912 写真 => the funeral procession of Emperor Meiji in Tokyo in 1912",
+  "web:明治天皇 大喪儀 青山葬場殿 写真 => the funeral hall of Emperor Meiji at Aoyama in 1912",
+  "web:乃木希典 辞世 うつし世を 書 => handwritten calligraphy of Nogi Maresuke's farewell poem",
+  "web:水師営の会見 乃木 ステッセル 写真 => a group photograph of General Nogi and General Stessel at Suishiying in 1905",
+  "web:乃木希典 復命 明治天皇 絵 => a painting of General Nogi bowing before Emperor Meiji",
+  "web:乃木希典 静子 最後の写真 => the last photograph of General Nogi and his wife Shizuko in 1912",
+  "jps:明治天皇御大葬",
+  "music:file:stories/media/music/owner-flute-1-long.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "英雄の涙",
+   "era": "1906年",
+   "headline": "凱旋した英雄が\n泣き崩れた日",
+   "lines": [
+    {
+     "text": "日露戦争の英雄として帰国した乃木希典大将は、明治天皇の前で、声を上げて泣き崩れました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "旅順の戦い",
+   "era": "1904年",
+   "headline": "5万人を超える\n将兵が倒れた",
+   "lines": [
+    "半年に及んだ旅順の戦いで、5万人を超える将兵が傷つき、倒れたのです。",
+    "その中には、乃木の2人の息子も含まれていました。"
+   ]
+  },
+  {
+   "label": "宮中の報告",
+   "era": "1906年1月",
+   "headline": "声をつまらせた\n戦況の報告",
+   "lines": [
+    "1906年1月、宮中で戦況の報告を読み上げていた乃木は、途中で声をつまらせ、涙が止まらなくなります。",
+    {
+     "text": "そして深く頭を垂れ、こう願い出ました。",
+     "say": "そして深くこうべを垂れ、こう願い出ました。"
+    }
+   ]
+  },
+  {
+   "label": "乃木の願い",
+   "era": "1906年1月",
+   "headline": "この身をもって\n罪を償わせて",
+   "lines": [
+    {
+     "text": "「どうか、この身をもって、罪を償わせてください」。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "天皇の言葉",
+   "era": "明治天皇",
+   "headline": "今は、その時\nではない",
+   "lines": [
+    "しかし、明治天皇は乃木を責めることなく、こう諭しました。",
+    {
+     "text": "「今は、その時ではない。どうしてもと願うなら、朕が世を去ったあとにせよ」。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "学習院長",
+   "era": "1907年",
+   "headline": "幼い孫の教育を\n託された将軍",
+   "lines": [
+    "天皇は乃木を学習院長に任じ、のちの昭和天皇となる幼い孫の教育を託します。",
+    "世間が英雄と称えるなか、乃木はただ黙って、その務めを果たし続けました。"
+   ]
+  },
+  {
+   "label": "明治の終わり",
+   "era": "1912年7月",
+   "headline": "明治天皇\n崩御",
+   "lines": [
+    "それから6年後の1912年7月、明治天皇が崩御されます。"
+   ]
+  },
+  {
+   "label": "大葬の夜",
+   "era": "1912年9月13日",
+   "headline": "6年前の\n言葉どおりに",
+   "lines": [
+    "大葬の朝、乃木は妻の静子と並び、一枚の記念写真を撮りました。",
+    {
+     "text": "そしてその夜、霊柩が出発する号砲が東京の空に鳴り響いたとき、夫妻は6年前の言葉どおり、静かに天皇の後を追ったのです。",
+     "say": "そしてその夜、霊柩が出発する号砲が東京の空に鳴り響いたとき、夫妻は6年前の言葉どおり、静かに天皇のあとを追ったのです。"
+    }
+   ]
+  },
+  {
+   "label": "辞世の歌",
+   "era": "辞世",
+   "headline": "みあとしたひて\n我はゆくなり",
+   "lines": [
+    "残された歌には、こう綴られていました。",
+    {
+     "text": "「うつし世を、神さりましし大君の、みあとしたひて、我はゆくなり」。",
+     "quote": true,
+     "say": "「うつしよを、かむさりましし、おおきみの、みあとしたいて、われはゆくなり」。"
+    }
+   ]
+  },
+  {
+   "label": "最後の写真",
+   "era": "大葬の朝",
+   "headline": "静かに並ぶ\n老将軍と妻",
+   "lines": [
+    "あの日の朝の写真には、いまも、穏やかな面持ちの老将軍と妻の姿が、静かに並んで残っています。"
+   ]
+  }
+ ]
+}
