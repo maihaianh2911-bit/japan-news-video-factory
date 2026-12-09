@@ -1,0 +1,80 @@
+{
+  "title": "（試作10秒）地球そっくりの青い惑星 HD 189733b — 実写とコード描画の組み合わせ",
+  "date": "2026-12-09",
+  "stage": "find",
+  "trial": true,
+  "style": "uchu",
+  "kicker": "宇宙の不思議",
+  "keywords": [
+    "青い惑星"
+  ],
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "file:stories/media/2026-12-09-thu-uchu-hd189733b/planet.jpg",
+    "file:stories/media/2026-12-09-thu-uchu-hd189733b/umi.jpg",
+    "file:stories/media/2026-12-09-thu-uchu-hd189733b/kidou.mp4",
+    "music:file:stories/media/music/satie-gymnopedie-3.mp3"
+  ],
+  "music": {
+    "pick": "4-1",
+    "volume": 0.7
+  },
+  "scenes": [
+    {
+      "label": "青い惑星",
+      "headline": "地球そっくりの青い惑星",
+      "lines": [
+        {
+          "text": "地球そっくりの美しい青い惑星が見つかりました。",
+          "quote": true
+        },
+        "一見すると、海が広がる楽園のように見えますよね。"
+      ],
+      "photo": [
+        {
+          "pick": "1-1",
+          "fit": "contain",
+          "move": "push-in",
+          "note": "青い惑星"
+        },
+        {
+          "pick": "2-1",
+          "move": "pan-right",
+          "note": "地球の海（与論島）"
+        }
+      ],
+      "why": "Hook: tranh ESA hành tinh xanh nguyên hình trên nền sao; câu 2: ảnh thật biển Trái Đất."
+    },
+    {
+      "label": "HD 189733b",
+      "headline": "その名はHD 189733b",
+      "lines": [
+        {
+          "text": "その天体は「HD 189733b」。",
+          "say": "その天体は、エイチディー・イチハチキューナナサンサン・ビー。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "3-1",
+          "move": "hold",
+          "note": "HD 189733b"
+        }
+      ],
+      "why": "Đoạn hoạt hình vẽ bằng code: lùi ra thấy ngôi sao cam, hành tinh bay sát và đi ngang qua mặt sao.",
+      "cut": "zoom"
+    }
+  ]
+}

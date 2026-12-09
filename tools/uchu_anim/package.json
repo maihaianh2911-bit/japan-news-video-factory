@@ -1,0 +1,14 @@
+{
+  "name": "uchu-anim",
+  "private": true,
+  "description": "Short animations drawn in code (Remotion) for channel 4's space videos: each one a clip of at most 5 seconds, used beside the real pictures (file: searches)",
+  "scripts": {
+    "render": "remotion render"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.549"
+  }
+}

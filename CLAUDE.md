@@ -62,6 +62,14 @@ in the list of one account, so the numbers are sure.
   Earth (a typhoon from space, a jet at the speed of sound, molten glass), the comparisons themselves composed by
   Claude (`tools/space_pair.py`: two planets on the frame's sky, a line or 「＜」 between them); an AI picture only for
   what none of them shows (common rule 14, a ※ note in the caption). Each picture at most 5 seconds, none twice.
+  **Animations drawn in code beside them** (owner, the same day: "có thể kết hợp giữa tìm ảnh/video thật và vẽ code bằng
+  remotion của m ko", then "Dựng thử 10s"): `tools/uchu_anim/` (Remotion) draws a clip of at most 5 seconds on the
+  frame's own sky, from the story's own NASA/ESA picture (the planet cut out by `prep.py`): an orbit, a size or a
+  distance growing, a figure counting up. `bash tools/uchu_anim/render.sh <composition> stories/media/<story>/<name>.mp4`
+  makes it; it is asked for as `file:…mp4` and picked like a picture with its `note` (`"move": "hold"`: it moves by
+  itself). A few a video, where a figure or a motion is told; the real pictures stay the most of it. The trial of
+  9/12/2026: `stories/2026-12-09-thu-uchu-hd189733b.json` (9.3 s: the ESA planet, a real photograph of the sea, the
+  orbit `kidou`), waiting for the owner's word.
   The cuts of a source video are no longer channel 4's (its box `nguon-kenh-04` stays, unused). First video: issue
   #199, `stories/2026-12-09-hd189733b.json` (its script measured 46 s: sent back to the script side). **Claude's
   reading**: "làm cho kênh 4" is taken as channel 4 making this kind from now on (as channels 6 and 8 changed that
