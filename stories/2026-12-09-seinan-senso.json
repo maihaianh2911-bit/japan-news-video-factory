@@ -1,7 +1,7 @@
 {
  "title": "西南戦争：なぜ英雄・西郷隆盛は賊軍の将となったのか",
  "date": "2026-12-09",
- "stage": "find",
+ "stage": "render",
  "issue": 198,
  "style": "kiroku",
  "kicker": "日本で最後の内戦",
@@ -174,6 +174,12 @@
    ],
    "photo": [
     {
+     "pick": "32-11",
+     "move": "push-in",
+     "fit": "contain",
+     "note": "『士族の商法』（錦絵）"
+    },
+    {
      "pick": "32-1",
      "move": "pan-left",
      "focus": [
@@ -253,24 +259,23 @@
    ],
    "photo": [
     {
-     "pick": "2-2",
-     "move": "pan-right",
+     "pick": "36-6",
+     "move": "push-in",
      "focus": [
-      0.5,
+      0.62,
       0.5
      ],
-     "depth": false,
-     "note": "鹿児島へ向かう政府軍"
+     "note": "草牟田の陸軍火薬庫跡"
     },
     {
      "pick": "13-16",
      "move": "push-in",
      "focus": [
-      0.4,
-      0.3
+      0.38,
+      0.25
      ],
      "depth": false,
-     "note": "篠原国幹（月岡芳年画）"
+     "note": "私学校の幹部・篠原国幹（錦絵）"
     },
     {
      "pick": "1-5",
@@ -302,6 +307,16 @@
      ],
      "depth": false,
      "note": "鹿児島暴徒出陣の図（錦絵）"
+    },
+    {
+     "pick": "2-1",
+     "move": "push-in",
+     "focus": [
+      0.57,
+      0.35
+     ],
+     "depth": false,
+     "note": "大雪の中の出陣（月岡芳年画）"
     }
    ]
   },

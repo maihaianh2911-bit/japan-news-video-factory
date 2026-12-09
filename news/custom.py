@@ -685,7 +685,7 @@ def load_story(path, pictures=None):
                                                entry.get("artist") or "Wikimedia Commons", entry.get("license", ""),
                                                entry.get("license_url", ""), tuple(pick.get("focus", (0.5, 0.5))),
                                                pick.get("fit", "cover"), pick.get("move", ""), False,
-                                               clip=clip, tone=tone, role=pick.get("role", ""), line=line))
+                                               clip=clip, tone=tone, role=pick.get("role", ""), line=line, note=pick.get("note", "")))
                     continue
                 if entry["file"].endswith(".mp4"):   # a clip: cut to the picture box of the frame, around its focus
                     from .render import W, box_height
@@ -697,7 +697,7 @@ def load_story(path, pictures=None):
                                                entry["title"].removeprefix("File:"),
                                                entry.get("artist") or "Wikimedia Commons", entry.get("license", ""),
                                                entry.get("license_url", ""), (0.5, 0.5), "cover", "hold", False,
-                                               footage, role=pick.get("role", ""), line=line))
+                                               footage, role=pick.get("role", ""), line=line, note=pick.get("note", "")))
                     continue
                 with Image.open(Path(pictures) / entry["file"]) as original:
                     image = ImageOps.exif_transpose(original).convert("RGB")

@@ -63,7 +63,7 @@ CHANNELS = {
     1: ("Hoàng gia Nhật trước Reiwa", NEWS, "b60205", "Hoàng gia Nhật: không ép một loại — tranh cãi, hậu trường (皇室秘話) và loại cũ đã có view (皇室の物語)"),
     2: ("Review phim A", NEWS, "1d76db", "Review phim tình cảm, phim truyền hình — cắt từ video chủ kênh gửi"),
     3: ("Sao Nhật A", NEWS, "e99695", "Sao Nhật: cắt video YouTube (kênh đã ra khỏi beta) — từ video chủ kênh gửi"),
-    4: ("Sao Nhật B", NEWS, "f9d0c4", "Khoa học vũ trụ: hành tinh, bão, con số so với Trái Đất — khung uchu, ảnh NASA/ESA máy tìm (từ 9/12/2026)"),
+    4: ("Sao Nhật B", NEWS, "f9d0c4", "Khoa học vũ trụ: hành tinh, bão, con số so với Trái Đất — khung uchu (chốt 9/12/2026), ảnh NASA/ESA và ảnh thật máy tìm, hoạt hình Claude vẽ bằng code"),
     5: ("Review hoạt hình A", NEWS, "8b4513", "Review hoạt hình — cắt từ video chủ kênh gửi"),
     6: ("Thế chiến 2", NEWS, "c5a572", "Tài liệu lịch sử trầm tĩnh, nhiều số liệu, 90–100 giây — khung kiroku, ảnh tư liệu thật (từ 9/12/2026)"),
     7: ("Truyện bảng tin", NEWS, "0e8a16", "Truyện bảng tin: từng bài viết hiện lần lượt — tự dựng, khung bbs"),
