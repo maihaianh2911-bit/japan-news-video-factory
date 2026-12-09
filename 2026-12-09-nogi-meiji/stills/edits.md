@@ -8,7 +8,7 @@
 - Cảnh 6 · 幼い孫の教育を 託された将軍 · ảnh 1: pull-back, hiện cả ảnh · ảnh 2: hold · ảnh 3: push-in · vào cảnh: fade · vì: Bức tranh cổng trường Gakushuin hiện cả rồi lùi dần; giữ yên cả ba hoàng tôn nhỏ (không cắt mặt em nào) khi nói đến Thiên hoàng Chiêu Hòa tương lai; rồi đẩy chậm vào Nogi ở sân trường khi nói ông lặng lẽ làm tròn bổn phận.
 - Cảnh 7 · 明治天皇 崩御 · ảnh 1: pan-right · ảnh 2: push-in · vào cảnh: dip · vì: Lia theo hướng đám đông nhìn về hoàng cung; đẩy vào người quỳ khóc bên cầu Nijubashi khi Thiên hoàng băng hà.
 - Cảnh 8 · 6年前の 言葉どおりに · ảnh 1: close-up · ảnh 2: pull-back · ảnh 3: punch-in · ảnh 4: pan-right · vào cảnh: fade · vì: Áp sát mặt Nogi sáng hôm ấy; lùi ra từ mặt bà Shizuko để thấy cả tấm ảnh; giật mạnh vào linh xa đúng lúc pháo hiệu nổ; lia chậm theo đoàn đưa tang.
-- Cảnh 9 · みあとしたひて 我はゆくなり · ảnh 1: pull-back · ảnh 2: pan-left · vào cảnh: fade · vì: Lùi ra cho thấy đền Nogi; lia từ phải sang trái theo các cột chữ của bài thơ đúng lúc thơ được đọc.
+- Cảnh 9 · みあとしたひて 我はゆくなり · ảnh 1: hold · ảnh 2: push-in, hiện cả ảnh · vào cảnh: fade · vì: Giữ lặng trên cổng đền thờ Nogi khi nói đến bài thơ ông để lại; rồi hiện trọn bài thơ từ thế và đến gần dần trong lúc đọc, không cắt mất chữ nào.
 - Cảnh 10 · 静かに並ぶ 老将軍と妻 · ảnh 1: pull-back, hiện cả ảnh · vào cảnh: dip · vì: Kết: cả tấm ảnh hai vợ chồng ngồi cạnh nhau sáng hôm ấy, lùi dần ra như khép lại câu chuyện.
 
 Các kiểu chuyển động của ảnh: push-in, pull-back, pan-right, pan-left, rise, fall, close-up, reveal, punch-in, hold.
