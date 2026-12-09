@@ -4,7 +4,7 @@
  "style": "magazine",
  "kicker": "皇室秘話",
  "date": "2026-12-09",
- "stage": "find",
+ "stage": "render",
  "voice": 2.4,
  "pace": {
   "speed": 1.25,

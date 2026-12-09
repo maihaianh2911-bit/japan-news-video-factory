@@ -30,6 +30,10 @@ writes a script, how an issue is opened and how a picture may be used. Channel 1
    `keywords`, the posts). A long first sentence may still be cut into two lines of the story where the frame needs it
    (a big quote takes 56 characters), the words unchanged. A fault of the script itself (a wrong name, a wrong
    character, a length outside 61–65 s) is said on the issue for the script side to fix; it is not fixed silently.
+   **And the video is built all the same, without waiting for an answer** (owner, 9/12/2026, when Claude held the
+   render of #196 for a sentence the law had overtaken: "Cứ dựng, lần sau đừng tự ý dừng"): the fault is written on
+   the issue and said in the delivery message, and the video is made as written. (Claude's reading: this is about a
+   fault of the script; the refusals of the machine, such as a voice under 61 s, still stop a render.)
 2. **The picture rules, all four mandatory:**
    - **(a) The first picture or cut, at second 0.0,** shows the face of the main person clearly, or the most striking
      scene of the story, and fits the opening line.
