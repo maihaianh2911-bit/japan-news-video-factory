@@ -1,0 +1,141 @@
+{
+ "title": "明治の決まりで皇位を継げない愛子さまと、男子優先を廃止したイギリス王室の決断",
+ "issue": 196,
+ "style": "magazine",
+ "kicker": "皇室秘話",
+ "date": "2026-12-09",
+ "stage": "find",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "file:stories/media/library/aiko/smile-closeup-navy.jpg",
+  "file:stories/media/library/aiko/2026-semiconductor-conference-speech.jpg",
+  "file:stories/media/library/aiko/2024-red-cross-smile-vertical.jpg",
+  "file:stories/media/library/aiko/2024-red-cross-entrance.jpg",
+  "file:stories/media/library/aiko/2026-25th-birthday-garden.jpg",
+  "file:stories/media/library/aiko/smile-waving-vertical.jpg",
+  "file:stories/media/library/aiko/2022-adult-press-conference-official.jpg",
+  "file:stories/media/library/imperial-family/naruhito-aiko-masako-laughing.jpg",
+  "file:stories/media/library/imperial-family/2025-okinawa-walking-vertical.jpg",
+  "file:stories/media/library/imperial-family/nasu-dog-yuri.jpg",
+  "file:stories/media/library/hisahito/2025-press-conference-vertical.jpg",
+  "file:stories/media/library/hisahito/2025-19th-birthday-vertical.jpg",
+  "file:stories/media/library/meiji-tenno/1873-uniform-uchida.jpg",
+  "file:stories/media/library/kokkai/lower-house-chamber.jpg",
+  "file:stories/media/library/naruhito-masako/2019-official-portrait-standing.jpg",
+  "wiki:推古天皇",
+  "wiki:後桜町天皇",
+  "wiki:持統天皇",
+  "wiki:明治天皇",
+  "wiki:大日本帝国憲法",
+  "wiki:エリザベス2世",
+  "wiki:ジョージ6世 (イギリス王)",
+  "wiki:エリザベス2世の戴冠式",
+  "web:愛子さま ティアラ ローブデコルテ 成年行事 2021 写真 => Princess Aiko in a white gown and tiara, her face clear and close",
+  "web:天皇陛下 愛子さま お二人 笑顔 写真 => Emperor Naruhito with his daughter Princess Aiko side by side, both faces clear",
+  "web:愛子さま ラオス 公式訪問 2025 写真 => Princess Aiko on an official visit abroad greeted by people",
+  "web:愛子さま 雅子さま お二人 公務 笑顔 写真 => Empress Masako and Princess Aiko together smiling at an official event",
+  "web:愛子さま 沿道 歓迎 人々 手を振る 写真 => Princess Aiko waving to a welcoming crowd of people",
+  "web:新年一般参賀 皇居 国民 日の丸 小旗 写真 => a large crowd waving small Japanese flags at the Imperial Palace New Year greeting",
+  "web:天皇皇后両陛下 チャールズ国王 バッキンガム宮殿 国賓 2024 写真 => Emperor Naruhito and King Charles III together during the 2024 state visit to Britain",
+  "web:天皇陛下 エリザベス女王 握手 写真 => the Emperor of Japan meeting Queen Elizabeth II",
+  "web:ジョージ6世 エリザベス王女 親子 写真 => King George VI with his young daughter Princess Elizabeth",
+  "web:エリザベス女王 戴冠式 1953 写真 カラー => young Queen Elizabeth II wearing the crown at her coronation in 1953",
+  "web:エリザベス女王 プラチナジュビリー バルコニー 2022 写真 => Queen Elizabeth II on the Buckingham Palace balcony at the Platinum Jubilee with the crowd",
+  "web:シャーロット王女 ルイ王子 姉弟 写真 => Princess Charlotte with her younger brother Prince Louis",
+  "web:ウィリアム王子 キャサリン妃 ジョージ王子 誕生 2013 病院前 写真 => Prince William and Kate holding newborn Prince George outside the hospital in 2013",
+  "web:ウィリアム皇太子一家 5人 家族写真 => Prince William and Kate with their three children",
+  "web:皇位継承 与野党協議 全体会議 国会 写真 => Japanese lawmakers seated at a meeting on imperial succession",
+  "web:衆議院 本会議 議員 起立 採決 写真 => the Japanese Diet chamber full of lawmakers",
+  "web:悠仁さま 成年式 加冠の儀 2025 写真 => Prince Hisahito at his coming-of-age ceremony in traditional court dress",
+  "web:愛子さま 新年一般参賀 ローブモンタント 2026 写真 => Princess Aiko in a formal long dress waving at the New Year greeting",
+  "web:天皇ご一家 3人 新年 写真 => Emperor Naruhito, Empress Masako and Princess Aiko family portrait",
+  "web:憲法発布式 錦絵 明治22年 => a Meiji-era colour print of the constitution promulgation ceremony of 1889 with the Emperor and officials",
+  "web:伊藤博文 肖像 写真 明治 => portrait photograph of Ito Hirobumi",
+  "web:推古天皇 肖像 絵 女性天皇 => portrait painting of Empress Suiko",
+  "music:file:stories/media/music/owner-flute-1-long.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "皇位継承",
+   "era": "令和の皇室",
+   "headline": "直系の長子でも\n継げない皇位",
+   "lines": [
+    {
+     "text": "天皇陛下の直系の長子でありながら、明治以来の決まりによって、愛子さまには皇位を継ぐ資格すら認められていません。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "国民の声",
+   "era": "近年の世論調査",
+   "headline": "約9割が\n女性天皇に賛成",
+   "lines": [
+    "公務での気品あふれるお姿や雅子さま譲りの語学力に国民の信頼が集まり、近年の世論調査では約9割が女性天皇に賛成しています。"
+   ]
+  },
+  {
+   "label": "皇室典範",
+   "era": "明治時代",
+   "headline": "過去に8人の女性天皇\n明治が閉ざした道",
+   "lines": [
+    "日本の歴史には過去に8人の女性天皇が存在しましたが、明治時代につくられた皇室典範が継承を男系男子だけに限定し、130年以上も女性の道を閉ざしてきたのです。"
+   ]
+  },
+  {
+   "label": "イギリス王室",
+   "era": "英国",
+   "headline": "イギリス王室の\nまったく異なる決断",
+   "lines": [
+    "一方で、日本の皇室とも深い親交を持つイギリス王室は、時代に合わせてまったく異なる決断を下してきました。"
+   ]
+  },
+  {
+   "label": "エリザベス女王",
+   "era": "1952年 即位",
+   "headline": "25歳で即位\n70年の象徴",
+   "lines": [
+    "男子のいなかった国王の長女として25歳で即位したエリザベス女王は、70年にわたって国民を一つに結びつける象徴となりました。"
+   ]
+  },
+  {
+   "label": "2013年の法改正",
+   "era": "2013年",
+   "headline": "男子優先のルールを\n完全に廃止",
+   "lines": [
+    "さらにイギリスは2013年に法律を改正して男子優先のルールを完全に廃止し、長女も弟より先に王位を継げる仕組みへと踏み切ったのです。"
+   ]
+  },
+  {
+   "label": "平行線の議論",
+   "era": "現在の日本",
+   "headline": "ご結婚と同時に\n皇室を離れる決まり",
+   "lines": [
+    "対照的に日本では国会の議論が今も平行線をたどり、現行のままでは愛子さまはご結婚と同時に皇室を離れなければなりません。"
+   ]
+  },
+  {
+   "label": "歴史的な岐路",
+   "era": "これからの皇室",
+   "headline": "前例を守るのか\n未来を託すのか",
+   "lines": [
+    {
+     "text": "次世代の男性皇族が悠仁さまお一人となる中、明治からの前例を守るのか、それとも両陛下の背中を見て育った愛子さまに未来を託すのか、日本は歴史的な岐路に立っています。",
+     "say": "次世代の男性皇族がヒサヒトさまお一人となる中、明治からの前例を守るのか、それとも両陛下の背中を見て育った愛子さまに未来を託すのか、日本は歴史的な岐路に立っています。"
+    }
+   ]
+  }
+ ]
+}
