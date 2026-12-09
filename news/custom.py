@@ -29,8 +29,8 @@ STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide"
 # speakers) put posts on a board: a line carries "who" (and "post", "reply", "tag", "strong"). "countdown" (channel
 # 14, a 60-second situation) is the full-screen frame with a clock: the story carries "clock".
 TALK_STYLES = ("bbs", "2ch")
-# "xpost" (channel 13 since 9/12/2026): a long post on a white page, no pictures and no speakers' names: every line is
-# a paragraph of the post, read by the one voice.
+# "xpost" (channel 13 since 9/12/2026): a long post on a white page, no speakers' names: every line is a paragraph of
+# the post, read by the one voice. Its pictures pop in a card under the post, each with the line it goes with ("line").
 TEXT_STYLES = TALK_STYLES + ("xpost",)   # the frames drawn by the machine: no headline needed, no quote over a picture
 # The stages of a story. "script" (8/12/2026): the script side pushed the story with its caption and its issue; the
 # machine only checks it. Claude then adds the searches (stage "find") and the picks (stage "render").
@@ -41,7 +41,7 @@ SCENE_KEYS = {"label", "headline", "lines", "value", "evidence", "photo", "cut",
               "product"}
 LINE_KEYS = {"text", "say", "quote", "sound", "who", "post", "reply", "tag", "strong"}
 QUOTE_MOST = 56   # characters of a quote line: 4 rows (owner, 21/11/2026: 3 rows, 42; 25/11/2026: "Cho phép kể hết ý chứ k ép xuống 3 dòng")
-PHOTO_KEYS = {"pick", "focus", "fit", "move", "tone", "depth", "start", "seconds", "enhance"}
+PHOTO_KEYS = {"pick", "focus", "fit", "move", "tone", "depth", "start", "seconds", "enhance", "line"}
 FX_KEYS = {"motion", "depth", "text", "face", "enhance", "gentle"}
 TONES = ("sepia", "mono", "color")
 MUSIC_KEYS = {"pick", "volume", "start"}
@@ -176,6 +176,9 @@ def check_photo(photo, where, searches):
             problems.append(f'{where}: "focus" must be [x, y] with numbers from 0 to 1, got {focus!r}')
     if "fit" in photo and photo["fit"] not in ("cover", "contain"):
         problems.append(f'{where}: "fit" must be "cover" or "contain", got {photo["fit"]!r}')
+    if "line" in photo and (not isinstance(photo["line"], int) or isinstance(photo["line"], bool) or photo["line"] < 0):
+        problems.append(f'{where}: "line" (the line of the scene, from 0, the picture pops in with) must be a whole '
+                        f'number from 0, got {photo["line"]!r}')
     if "enhance" in photo and not isinstance(photo["enhance"], bool):
         problems.append(f'{where}: "enhance" must be true or false (false: this picture is left as it is, not lit '
                         f'and not enlarged), got {photo["enhance"]!r}')
@@ -192,6 +195,25 @@ def check_photo(photo, where, searches):
                              or not 0 <= photo[key] <= most or (key == "seconds" and photo[key] < 1)):
             problems.append(f'{where}: "{key}" must be a number of seconds (of a clip), got {photo[key]!r}')
     problems += move_problems(photo, where)
+    return problems
+
+
+def line_problems(picks, scene, frame, where):
+    """"line" says which line of the scene an "xpost" picture pops in with: only in that frame, a line the scene has,
+    one picture a line."""
+    lines = [pick["line"] for pick in picks if isinstance(pick, dict) and isinstance(pick.get("line"), int)
+             and not isinstance(pick.get("line"), bool)]
+    if not lines:
+        return []
+    if frame != "xpost":
+        return [f'{where}: "line" (the line a picture pops in with) is for the "xpost" frame only']
+    problems = []
+    count = len(scene.get("lines") or [])
+    for line in lines:
+        if line >= count:
+            problems.append(f'{where}: a picture pops in with line {line}, but the scene has {count} lines (from 0)')
+    if len(set(lines)) < len(lines):
+        problems.append(f'{where}: two pictures pop in with the same line')
     return problems
 
 
@@ -358,10 +380,9 @@ def validate(data, name=None):
 
                 else:
                     problems += text_problem(line, at)
-        if "photo" in scene and data.get("style") == "xpost":
-            problems.append(f'{where}: the "xpost" frame shows no pictures (the post is the whole screen)')
-        elif "photo" in scene:
+        if "photo" in scene:
             problems += check_photos(scene["photo"], where, searches)
+            problems += line_problems(picks_of(scene), scene, data.get("style"), where)
         if "product" in scene:
             if data.get("style") != "goods":
                 problems.append(f'{where}: "product" (the card of the product) belongs to the "goods" style')
@@ -637,8 +658,9 @@ def load_story(path, pictures=None):
                 raise StoryError(f"Scene {index + 1} picks picture {picks[0]['pick']}, but no find folder with "
                                  "index.json was given (--pictures)")
             photos[index] = []
-            for pick in picks:
+            for order, pick in enumerate(picks):
                 entry = found[pick["pick"]]
+                line = pick.get("line", order * len(lines) // len(picks))   # "xpost": the line it pops in with
                 tone = pick.get("tone", "color")
                 if entry.get("clip"):   # a clip of the repository (file:…mp4, news/clips.py)
                     clip = Clip(Path(pictures) / entry["clip"], pick.get("start", 0.0))
@@ -647,7 +669,7 @@ def load_story(path, pictures=None):
                                                entry.get("artist") or "Wikimedia Commons", entry.get("license", ""),
                                                entry.get("license_url", ""), tuple(pick.get("focus", (0.5, 0.5))),
                                                pick.get("fit", "cover"), pick.get("move", ""), False,
-                                               clip=clip, tone=tone, role=pick.get("role", "")))
+                                               clip=clip, tone=tone, role=pick.get("role", ""), line=line))
                     continue
                 if entry["file"].endswith(".mp4"):   # a clip: cut to the picture box of the frame, around its focus
                     from .render import W, box_height
@@ -659,7 +681,7 @@ def load_story(path, pictures=None):
                                                entry["title"].removeprefix("File:"),
                                                entry.get("artist") or "Wikimedia Commons", entry.get("license", ""),
                                                entry.get("license_url", ""), (0.5, 0.5), "cover", "hold", False,
-                                               footage, role=pick.get("role", "")))
+                                               footage, role=pick.get("role", ""), line=line))
                     continue
                 with Image.open(Path(pictures) / entry["file"]) as original:
                     image = ImageOps.exif_transpose(original).convert("RGB")
@@ -672,7 +694,7 @@ def load_story(path, pictures=None):
                                            entry.get("artist") or "Wikimedia Commons", entry.get("license", ""),
                                            entry.get("license_url", ""), tuple(pick.get("focus", (0.5, 0.5))),
                                            pick.get("fit", "cover"), pick.get("move", ""), pick.get("depth", True),
-                                           source=source, role=pick.get("role", "")))
+                                           source=source, role=pick.get("role", ""), line=line))
     return release, beats, photos
 
 

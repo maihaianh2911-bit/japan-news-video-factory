@@ -297,18 +297,24 @@ chuyện tự kể (xưng 私)**, viết như một bài đăng; chủ kênh ch�
   từ khung hình đầu; dài khoảng 22 chữ thì nằm gọn 2 dòng, dài hơn thì chữ nhỏ lại thành 3 dòng. **Máy không đọc
   tiêu đề**: giọng bắt đầu từ dòng đầu của `lines`, nên dòng đầu vẫn phải là câu hook (luật chung 12).
 - **Mỗi dòng của `lines` là một đoạn** (giữa hai đoạn có khoảng trống). Trong một dòng, **mỗi câu (hết ở 。！？) nằm trên
-  một hàng riêng** và hiện lên đúng lúc giọng đọc tới câu đó; câu dài hơn một hàng thì máy xuống hàng sau dấu 、.
+  một hàng riêng**, và **chữ hiện dần theo giọng đọc**, đọc tới cụm nào hiện cụm đó (chủ kênh, 9/12/2026: "đọc đến đâu
+  chữ hiện đến đây"); câu dài hơn một hàng thì máy xuống hàng sau dấu 、.
   Vậy: các câu đi liền nhau thì để chung một dòng (như 「高3の10月。沖縄への…。空港へ…。」 ở trên), câu thoại 「…」 để
   một dòng riêng — đúng như video mẫu.
 - **Mỗi cảnh là một bài đăng**: sang cảnh mới thì trang được xoá, hiện bài mới với số bình luận / chia sẻ / thích / lưu
   mới. Chữ to (khoảng 19 chữ một hàng) nên một trang chứa khoảng 10 hàng; cảnh dài hơn thì máy tự sang trang mới ở
   chỗ giữa hai dòng. Một video 64 giây nên có khoảng 4–6 cảnh, mỗi cảnh một nhịp của chuyện.
-- **Không** có ảnh, không có `who`, `kicker`, `headline`, `label` (máy báo lỗi nếu có ảnh hoặc `who`). `keywords` không
-  bắt buộc: có thì in đỏ (video mẫu không có).
+- **Ảnh minh hoạ (đang thử, chờ chủ kênh duyệt)**: chủ kênh hỏi "cho 1 hình ảnh phù hợp với câu nói nhảy ra đc k";
+  bản thử `2026-12-09-thu-xpost-anh` có mỗi câu một tranh nhảy ra trong khung bo góc dưới bài đăng. Ảnh do Claude
+  thêm (`"photo"` với `"line"`: câu thứ mấy của cảnh, đếm từ 0), bên kịch bản không cần ghi gì. Chuyện là của người
+  thường nên dùng tranh vẽ hoặc ảnh đồ vật, nơi chốn, không dùng ảnh thật của người thường (nhất là học sinh).
+- Không có `who`, `kicker`, `headline`, `label` (máy báo lỗi nếu có `who`). `keywords` không bắt buộc: có thì in đỏ
+  (video mẫu không có).
 - Số bình luận, chia sẻ, thích, lưu dưới bài là máy tự vẽ cho giống bài đăng, mỗi trang một bộ số khác nhau.
 - Một giọng 青山龍星 đọc hết, cả câu thoại; nhạc piano nhẹ. Độ dài vẫn 61–65 giây, đo bằng `tools/readings.py`.
 - Bản thử khung: `stories/2026-12-09-thu-xpost-41nin.json` (36,7 giây, lấy nguyên chữ 3 trang đầu của video mẫu, chỉ
-  để xem khung, không đăng).
+  để xem khung, không đăng) và `stories/2026-12-09-thu-xpost-anh.json` (8,4 giây, 4 câu đầu, chữ hiện theo giọng, mỗi
+  câu một tranh nhảy ra).
 
 ## 4. Caption (repo news): `captions/<tên>.txt`
 

@@ -1,0 +1,31 @@
+{
+ "title": "亡くなった同級生を41人目の卒業生にした話（試作・ことばに合わせて絵が出る版）",
+ "date": "2026-12-09",
+ "stage": "find",
+ "trial": true,
+ "style": "xpost",
+ "masthead": "亡くなった同級生を41人目の卒業生にした話",
+ "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15},
+ "voice": 2.4,
+ "fx": {"motion": true, "text": true, "enhance": true},
+ "searches": [
+  "file:stories/media/2026-12-09-thu-xpost-anh/01.jpg",
+  "file:stories/media/2026-12-09-thu-xpost-anh/02.jpg",
+  "file:stories/media/2026-12-09-thu-xpost-anh/03.jpg",
+  "file:stories/media/2026-12-09-thu-xpost-anh/04.jpg",
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3"
+ ],
+ "music": {"pick": "5-1", "volume": 0.7},
+ "scenes": [
+  {"lines": [
+    "修学旅行の帰りのバスで、先生が突然こう言った。",
+    "「この中に卒業できない人がいます」",
+    {"text": "「は？ 最悪なんだけど」", "say": "「ハ？ さいあくなんだけど」"},
+    "「これ、ひどすぎない？」"],
+   "photo": [
+    {"pick": "1-1", "line": 0, "fit": "contain", "enhance": false},
+    {"pick": "2-1", "line": 1, "fit": "contain", "enhance": false},
+    {"pick": "3-1", "line": 2, "fit": "contain", "enhance": false},
+    {"pick": "4-1", "line": 3, "fit": "contain", "enhance": false}]}
+ ]
+}

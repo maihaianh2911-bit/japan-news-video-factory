@@ -93,7 +93,7 @@ MAKES = {
     10: ("band (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
     11: ("band (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
     12: ("2ch", "thẻ thoại vẽ bằng máy; tranh minh hoạ nếu có (stories/media/<tên>/)"),
-    13: ("xpost", "không cần ảnh: bài đăng chữ đen trên nền trắng, máy tự vẽ"),
+    13: ("xpost", "không cần ảnh: bài đăng chữ đen trên nền trắng, máy tự vẽ (có thể kèm tranh nhảy ra theo câu, đang thử)"),
     14: ("countdown", "tranh/ảnh tràn màn hình (stories/media/<tên>/ hoặc máy tìm)"),
 }
 

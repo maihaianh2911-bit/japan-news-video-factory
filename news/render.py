@@ -3329,9 +3329,9 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
     global QUOTE_ON
     board = None
     if style.talk:   # the board frames: where the board stands, before the scenes are laid out
-        photos = {} if style.talk == "xpost" else photos   # the post is the whole screen: no picture is drawn
         board = board_frame()
         board.setup(release, photos)
+        photos = {} if style.talk == "xpost" else photos   # "xpost" draws its pictures itself, in its card
     scenes = scenes_for(beats, release, photos, demo, intervals)
     grain = Grain() if style.grain else None
     quotes = quote_lines(beats, captions)
@@ -3424,9 +3424,9 @@ def stills(beats, release, photos, out):
     CLIP_WARN[0] = False   # a still's scene lasts a made-up 10 seconds: no warning about the length of a clip
     board, order = None, {}
     if style.talk:
-        photos = {} if style.talk == "xpost" else photos
         board = board_frame()
         board.setup(release, photos)
+        photos = {} if style.talk == "xpost" else photos   # "xpost" draws its pictures itself, in its card
         order = board.prepare_stills(beats, release)
     total = int((getattr(release, "extra", None) or {}).get("clock") or 60)
     for index, beat in enumerate(beats):
