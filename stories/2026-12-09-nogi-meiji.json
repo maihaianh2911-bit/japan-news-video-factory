@@ -5,7 +5,7 @@
  "kicker": "皇室秘話",
  "source": "河合敦『神社で読み解く日本史の謎』、山路弥吉『乃木大将』ほか",
  "date": "2026-12-09",
- "stage": "find",
+ "stage": "render",
  "max_seconds": 75,
  "voice": 2.4,
  "pace": {
@@ -236,7 +236,7 @@
     "世間が英雄と称えるなか、乃木はただ黙って、その務めを果たし続けました。"
    ],
    "cut": "fade",
-   "why": "Nogi ở cổng trường Gakushuin, cậu bé Hirohito đi học, rồi Nogi trong ảnh của sách kỷ niệm viện trưởng.",
+   "why": "Nogi ở cổng trường Gakushuin, các hoàng tôn nhỏ (có Thiên hoàng Chiêu Hòa tương lai) trong đồng phục, rồi Nogi trong ảnh của sách kỷ niệm viện trưởng.",
    "photo": [
     {
      "pick": "20-9",
@@ -248,7 +248,7 @@
      "fit": "contain"
     },
     {
-     "pick": "21-2",
+     "pick": "21-3",
      "move": "push-in",
      "focus": [
       0.5,
@@ -309,7 +309,7 @@
     }
    ],
    "cut": "fade",
-   "why": "Ảnh Nogi và bà Shizuko chụp sáng ngày quốc tang, rồi linh xa và đoàn đưa tang trong đêm.",
+   "why": "Ảnh Nogi và bà Shizuko chụp sáng ngày quốc tang, rồi linh xa và đám đông đưa tang ở Tokyo trong đêm.",
    "photo": [
     {
      "pick": "37-1",
@@ -339,7 +339,7 @@
      "fit": "contain"
     },
     {
-     "pick": "24-11",
+     "pick": "24-12",
      "move": "pull-back",
      "focus": [
       0.5,
