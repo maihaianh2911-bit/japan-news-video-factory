@@ -179,6 +179,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [okinawa](okinawa/README.md) | 10 |
 | [okinawa-1945](okinawa-1945/README.md) | 2 |
 | [okinawa-1975](okinawa-1975/README.md) | 9 |
+| [okubo-toshimichi](okubo-toshimichi/README.md) | 1 |
 | [okunoshima](okunoshima/README.md) | 5 |
 | [ominesan](ominesan/README.md) | 5 |
 | [omiwa-jinja](omiwa-jinja/README.md) | 1 |
@@ -194,6 +195,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [postwar-1945](postwar-1945/README.md) | 6 |
 | [prison](prison/README.md) | 1 |
 | [ryukyu](ryukyu/README.md) | 8 |
+| [saigo-takamori](saigo-takamori/README.md) | 5 |
 | [saijo-hideki](saijo-hideki/README.md) | 11 |
 | [saito-tatsuoki](saito-tatsuoki/README.md) | 3 |
 | [sakamoto-kyu](sakamoto-kyu/README.md) | 8 |
@@ -204,6 +206,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [sasaki-watabe](sasaki-watabe/README.md) | 2 |
 | [sayako](sayako/README.md) | 4 |
 | [sayako-kuroda](sayako-kuroda/README.md) | 3 |
+| [seinan-senso](seinan-senso/README.md) | 7 |
 | [sekigahara-1600](sekigahara-1600/README.md) | 5 |
 | [sengoku-tami](sengoku-tami/README.md) | 1 |
 | [seria](seria/README.md) | 8 |
