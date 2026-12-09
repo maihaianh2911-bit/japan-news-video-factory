@@ -10116,5 +10116,22 @@
     "sharp": 42
    }
   ]
+ },
+ {
+  "k": 44,
+  "query": "file:stories/media/2026-12-09-seinan-senso/saigo-ishikawa.jpg",
+  "results": [
+   {
+    "title": "saigo-ishikawa.jpg",
+    "page": "",
+    "width": 784,
+    "height": 1394,
+    "license": "",
+    "license_url": "",
+    "artist": "Wikimedia Commons (Ishikawa Shizumasa, public domain)",
+    "description": "composed from other pictures: stories/media/2026-12-09-seinan-senso/saigo-ishikawa.jpg",
+    "file": "44-1.jpg"
+   }
+  ]
  }
 ]
