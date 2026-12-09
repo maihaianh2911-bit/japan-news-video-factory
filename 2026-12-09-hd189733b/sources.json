@@ -177,10 +177,10 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Exoplanet_HD_189733_b.jpg",
-      "title": "Exoplanet HD 189733 b.jpg",
-      "creator": "X-ray: NASA/CXC/SAO/K. Poppenhaeger et al; Illustration: NASA/CXC/M. Weiss",
-      "license": "Public domain",
+      "page": "",
+      "title": "chandra.jpg",
+      "creator": "X-ray: NASA/CXC/SAO/K. Poppenhaeger et al; Illustration: NASA/CXC/M. Weiss (Public domain)",
+      "license": "",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
@@ -617,9 +617,9 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Exoplanet_HD_189733_b.jpg",
+      "image_url": "",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Exoplanet_HD_189733_b.jpg",
+        "",
         "https://commons.wikimedia.org/wiki/File:Exotic_Atmospheres.jpg"
       ]
     },
