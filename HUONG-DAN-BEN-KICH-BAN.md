@@ -161,16 +161,20 @@ lời bằng 3 lý do tàn nhẫn, kể thẳng, có cú lật. **61–65 giây*
  "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}, "voice": 2.4,
  "fx": {"motion": true, "text": true, "enhance": true},
  "scenes": [
-  {"label": "表紙", "headline": "優しい人ほど貧乏", "lines": ["なぜ「優しい人」ほど一生貧乏なのか。残酷な理由3選。"]},
+  {"label": "表紙", "headline": "いい人は金持ちになれない", "lines": ["「いい人」でいる限り、あなたは一生お金持ちになれません。"]},
   {"label": "成功者", "headline": "成功者は冷たい", "lines": ["実は、世の中の成功者のほとんどは、"]},
   {"label": "冷たい人", "headline": "冷たい人", "lines": ["他人から見れば「冷たい人」です。"]},
-  {"label": "理由", "value": "残酷な理由", "evidence": "3つ", "headline": "残酷な理由", "lines": ["優しい人ほど貧乏になる、残酷な理由を3つ言います。"]},
-  {"label": "理由1", "value": "…", "evidence": "1つ目", "headline": "…", "lines": ["1つ目は、…"]}]}
+  {"label": "貧乏", "headline": "優しい人ほど貧乏", "lines": ["優しい人ほど貧乏になる、"]},
+  {"label": "理由", "value": "残酷な理由", "headline": "残酷な理由", "lines": ["残酷な理由を3つ言います。"]},
+  {"label": "理由1", "value": "断る勇気", "evidence": "1つ目", "headline": "断る勇気がない", "lines": ["1つ目、「断る勇気」がないから。"]}]}
 ```
+(Đây đúng là đoạn mở đầu của bản thử chủ kênh đã duyệt, từng dòng một: một câu được cắt làm hai cảnh, giữ nguyên chữ,
+để tranh đổi theo lời.)
 
 - **Cảnh đầu là bìa**: trang trắng, `masthead` (tiêu đề, một câu hỏi, **tối đa 28 chữ, 2 dòng**; muốn ngắt dòng chỗ
   nào thì đặt `\n` ở đó) chữ đen trong hộp xám, `kicker` (「残酷な理由3選」, **tối đa 12 chữ**) chữ đen to bên dưới,
-  tranh bìa nằm dưới nữa. Câu của cảnh đầu là **tiêu đề đọc thành tiếng**; bìa đứng yên suốt lúc đọc, không có phụ
+  tranh bìa nằm dưới nữa. Câu của cảnh đầu là **câu hook** (câu đầu kịch bản, bản thử là 「「いい人」でいる限り、
+  あなたは一生お金持ちになれません。」; tiêu đề chỉ hiện trên bìa, không đọc); bìa đứng yên suốt lúc đọc, không có phụ
   đề, hết câu thì trắng xoá rồi vào cảnh 2.
 - **Sau bìa**: tranh phủ kín màn hình, phụ đề chữ trắng đậm (kiểu chữ Mincho) ở hơi dưới giữa màn hình, mỗi dòng
   khoảng 13 chữ, tối đa 2 dòng; chữ trong `keywords` in **màu cam**.
@@ -180,7 +184,7 @@ lời bằng 3 lý do tàn nhẫn, kể thẳng, có cú lật. **61–65 giây*
 - Không cần `"quote"` (khung này không in câu to giữa màn hình). Mỗi cảnh có `label` và `headline` (không hiện, để
   tra). Một cảnh = một ý ngắn: **cứ 3–4 giây một tranh** (tối đa 5 giây), cảnh đọc lâu hơn thì Claude đặt 2 tranh;
   video 64 giây cần khoảng **16–20 tranh**. Cảnh ngắn thì tranh đổi nhanh, giống bản thử (mỗi cảnh 1,5–3,8 giây).
-- **Dáng bài của video mẫu và bản thử** (Claude đọc từ video mẫu, lời là của bên kịch bản): đọc tiêu đề trên bìa →
+- **Dáng bài của video mẫu và bản thử** (Claude đọc từ video mẫu, lời là của bên kịch bản): đọc câu hook trên bìa →
   một câu lật khiến người xem ở lại (「実は、世の中の成功者のほとんどは、他人から見れば『冷たい人』です」) → thẻ
   「残酷な理由」 với 「…3つ言います」 → mỗi lý do mở bằng thẻ của nó rồi kể trong 2–4 cảnh → lý do mạnh nhất để cuối.
 - **Tranh vẽ riêng cho từng bài**: kịch bản được duyệt thì Claude viết prompt cho từng cảnh (câu phong cách cố định và

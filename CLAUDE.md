@@ -248,7 +248,8 @@ as a card with a round mark and a name plate in the speaker's colour.
 **`fushi` — channel 14 (9/12/2026).** The look of the Japanese short the owner sent (「なぜ低学歴ほど金持ちになるのか
 残酷すぎる理由」), approved on a trial of its first 12 seconds ("Ok chốt"): harsh truths about money, work and people,
 told as 「…残酷な理由3選」 over pictures drawn in the style of a 1970s Shōwa satirical caricature. **The first scene is
-the cover**, there from the first frame and held while its line (the title read aloud) is spoken: a white page, the
+the cover**, there from the first frame and held while its line (the hook, the script's first sentence: on the trial
+「「いい人」でいる限り、あなたは一生お金持ちになれません。」) is spoken: a white page, the
 `masthead` (the title, a question, 28 characters at most, 2 rows; a `\n` chooses where it breaks) in black in a grey
 box, the `kicker` (「残酷な理由3選」, 12 characters at most) big in black under it, the cover's picture in a band under
 them (1080×920 from y 790); no caption under the cover; it goes white at its end and the next scene comes in at once.
@@ -266,19 +267,23 @@ cut), and its captions run under it as usual. No line is printed as a quote (`"q
  "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}, "voice": 2.4,
  "fx": {"motion": true, "text": true, "enhance": true},
  "scenes": [
-  {"label": "表紙", "headline": "優しい人ほど貧乏", "lines": ["なぜ「優しい人」ほど一生貧乏なのか。残酷な理由3選。"]},
+  {"label": "表紙", "headline": "いい人は金持ちになれない", "lines": ["「いい人」でいる限り、あなたは一生お金持ちになれません。"]},
   {"label": "成功者", "headline": "成功者は冷たい", "lines": ["実は、世の中の成功者のほとんどは、"]},
   {"label": "冷たい人", "headline": "冷たい人", "lines": ["他人から見れば「冷たい人」です。"]},
-  {"label": "理由", "value": "残酷な理由", "evidence": "3つ", "headline": "残酷な理由", "lines": ["優しい人ほど貧乏になる、残酷な理由を3つ言います。"]},
-  {"label": "理由1", "value": "…", "evidence": "1つ目", "headline": "…", "lines": ["1つ目は、…"]}]}
+  {"label": "貧乏", "headline": "優しい人ほど貧乏", "lines": ["優しい人ほど貧乏になる、"]},
+  {"label": "理由", "value": "残酷な理由", "headline": "残酷な理由", "lines": ["残酷な理由を3つ言います。"]},
+  {"label": "理由1", "value": "断る勇気", "evidence": "1つ目", "headline": "断る勇気がない", "lines": ["1つ目、「断る勇気」がないから。"]}]}
 ```
+(The opening of the trial the owner approved, line by line; a sentence may be cut into two scenes, its words
+unchanged, so that the picture changes with it.)
 - **A new picture every 3–4 seconds** (at most 5, none twice), each showing what its words say, as on the trial
   (pictures of 1.5–3.8 s): a scene read longer gets two or more (Claude lays them out); a 64-second video takes about
   16–20. Each scene has a `headline` (not shown in this frame, kept for the lists).
 - **The shape of the model video and of the trial** (Claude's reading of them; the words are the script side's): the
-  title read on the cover; the turn that makes the viewer stay (「実は、世の中の成功者のほとんどは、他人から見れば
-  『冷たい人』です」); the card 「残酷な理由」 with 「…3つ言います」; each reason opened by its card (`value` the reason in a
-  few words, `evidence` 「1つ目」, 「2つ目」, 「3つ目」), then told in two to four scenes; the strongest reason last.
+  hook read over the cover (the title stands on it, not read); the turn that makes the viewer stay (「実は、世の中の
+  成功者のほとんどは、他人から見れば『冷たい人』です」); the card 「残酷な理由」 with 「…3つ言います」; each reason opened
+  by its card (`value` the reason in a few words, `evidence` 「1つ目」, 「2つ目」, 「3つ目」), then told in two to four
+  scenes; the strongest reason last.
 - **The pictures are drawn for each story** (owner, 9/12/2026: "Giờ t nhắn gì cho chatgpt, nó là ng tạo ảnh đấy"):
   Claude writes one prompt for every scene from the approved script, the owner has ChatGPT draw them (the character
   sheet sent with every prompt, as the reference) and sends them back; Claude looks at each one against its words
@@ -296,10 +301,13 @@ cut), and its captions run under it as usual. No line is printed as a quote (`"q
   and a faint smirk, charcoal three-piece suit, gold watch`; then what the scene shows. The cover is square (1024×1024;
   shown 1080×920, its top and bottom 8 % cut), every other picture tall (1024×1536; shown 1080×1920, about a tenth cut
   at each side): the main character in the middle 60 % of the width, the face above 0.56 of the height (the captions
-  stand from 0.57 to 0.70; the preview warns), the lower middle plain, no text in the picture. The pictures of the
+  stand from 0.57 to 0.70; the preview warns), the lower middle plain, no text in the picture. Every tall picture's
+  prompt ends with `keep every face fully inside the central 80% of the width, nobody cut off at the left or right
+  edge` (on the trial's picture of B in a crowd the people at both edges lost half their faces once the sides were
+  cut, common rule 26 and coordination rule 2d). A card scene has its own picture too (rule 2b: none twice); the
+  12-second opening rendered on 9/12/2026 with the real voice (12.5 s) showed its card on the dark sky without one. The pictures of the
   trial are kept in `stories/media/fushi-mau/` (its `README.md` says what each is): the character sheet, and the
-  cover and two scenes of 「優しい人ほど一生貧乏」, which that story's video may use (`file:` searches); the picture of
-  「他人から見れば冷たい人」 (B walking through a crowd that reaches for him) was sent in the chat but not kept: ask for it.
+  cover and the three scenes of the opening of 「優しい人ほど一生貧乏」, which that story's video uses (`file:` searches).
 - **The typeface**: Noto Serif JP (the variable font of Google Fonts, SIL Open Font License) at its heaviest weight,
   `fonts/NotoSerifJP-wght.ttf`, fetched by the workflow and by `tools/setup_session.sh` (`NEWS_FUSHI_FONT=<file>`
   names another); without it the usual typeface is used and the run says `warning: fushi font … not found`.
