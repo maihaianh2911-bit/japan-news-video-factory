@@ -212,7 +212,8 @@ def fill(beats, release, times, reads):
                 y += len(rows) * STEP
     BOARD.reads = reads
     starts = sorted(((moment(scene, min(line, len(beats[scene].lines) - 1), 0), order, photo)
-                     for order, (scene, line, photo) in enumerate(BOARD.photos)), key=lambda item: item[:2])
+                     for order, (scene, line, photo) in enumerate(BOARD.photos) if scene < len(beats)),
+                    key=lambda item: item[:2])
     BOARD.shown = [(start, starts[number + 1][0] if number + 1 < len(starts) else None, photo)
                    for number, (start, _, photo) in enumerate(starts)]
 
@@ -407,9 +408,9 @@ def fitted(photo):
     scale = max(CARD_W / width, CARD_H / height)   # the card filled, cut around the focus
     shown_w, shown_h = CARD_W / scale, CARD_H / scale
     fx, fy = photo.focus
-    left = min(max(0.0, fx * width - shown_w / 2), width - shown_w)
-    top = min(max(0.0, fy * height - shown_h / 2), height - shown_h)
-    return (CARD_W, CARD_H), (left, top, left + shown_w, top + shown_h)
+    left = max(0.0, min(fx * width - shown_w / 2, width - shown_w))   # max last: rounding can make width - shown_w
+    top = max(0.0, min(fy * height - shown_h / 2, height - shown_h))   # a hair under 0, and PIL refuses a negative box
+    return (CARD_W, CARD_H), (left, top, min(float(width), left + shown_w), min(float(height), top + shown_h))
 
 
 @lru_cache(maxsize=4)
