@@ -1,0 +1,386 @@
+{
+  "demo": false,
+  "duration_seconds": 64.55,
+  "release": {
+    "url": "",
+    "published": "2026-12-10",
+    "publisher": "当時の報道（2010〜2011年）",
+    "title": "愛子さまの欠席をめぐり宮内庁と学習院の主張が食い違った2010年"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "2010-school-walk-navy-coat.jpg",
+      "creator": "mi-mollet.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "child-portrait-blue-dress.jpg",
+      "creator": "elle.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.nikkei.com/article/DGXZQOCD2747B0X20C21A8000000/",
+      "title": "故・野村一成さん（元宮内庁東宮大夫） 皇室と沖縄をつないで ...",
+      "creator": "nikkei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://kositumatome-1.blog.jp/archives/378330.html",
+      "title": "🥗敬宮さまを襲った虐めが明らかに🔥 : ☆ガールズ訪問／皇室 ...",
+      "creator": "kositumatome-1.blog.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "primary-school-gate.jpg",
+      "creator": "glifeweb.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://p-prince.seesaa.net/article/201003article_4.html",
+      "title": "愛子さま＞不登校問題について: p_prince ブログ",
+      "creator": "p-prince.seesaa.net",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "2010-park-path-hand-in-hand.jpg",
+      "creator": "bunshun.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "2010-school-dark-suit-vertical.jpg",
+      "creator": "mi-mollet.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "magazine-monster-mother.jpg",
+      "creator": "alek2emperessofjapan.blog.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "car-window-tired.jpg",
+      "creator": "kaigo-postseven.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "2010-school-walk-hand-in-hand.jpg",
+      "creator": "j7p.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "2010-winter-school-pink-coat.jpg",
+      "creator": "bunshun.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.jprime.jp/articles/-/7692?display=b",
+      "title": "愛子さま“急成長”のきっかけは学習院中「男性担任」の指導力 ...",
+      "creator": "jprime.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "2011-walk-with-guards.jpg",
+      "creator": "news-postseven.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "child-alone-umbrella-winter.jpg",
+      "creator": "bunshun.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "garden-side-by-side-smiling.jpg",
+      "creator": "jisin.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "2024-red-cross-entrance.jpg",
+      "creator": "sankei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "2024-red-cross-smile-vertical.jpg",
+      "creator": "sankei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "あの1年",
+      "headline": "愛子さまと雅子さま\n消耗した1年",
+      "lines": [
+        "2010年、愛子さまにとっても雅子さまにとっても、あまりに消耗したあの1年を覚えていますか。",
+        "小学2年生の欠席という出来事の裏では、皇室と学校側の主張が真っ向から食い違う異例の事態が起きていました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Hook: đẩy chậm vào hai mẹ con trên đường đi học năm 2010; rồi áp sát gương mặt Aiko hồi tiểu học khi nhắc chuyện cô bé lớp 2 nghỉ học.",
+      "era": "2010年",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "宮内庁の発表",
+      "headline": "宮内庁の発表",
+      "lines": [
+        "同年3月、宮内庁は一部の男子児童の乱暴な振る舞いが原因で、愛子さまが腹痛や強い不安から欠席していると発表します。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Giữ yên trên ông Nomura, Đông cung Đại phu, người đã công bố; rồi khung tin TV năm 2010 (dòng chữ 'bị các bạn nam cùng khối đối xử thô bạo') hiện trọn và đến gần.",
+      "era": "2010年3月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://www.nikkei.com/article/DGXZQOCD2747B0X20C21A8000000/",
+      "image_urls": [
+        "https://www.nikkei.com/article/DGXZQOCD2747B0X20C21A8000000/",
+        "https://kositumatome-1.blog.jp/archives/378330.html"
+      ]
+    },
+    {
+      "label": "学習院の反論",
+      "headline": "学習院は\n「いじめではない」",
+      "lines": [
+        "ところが学習院初等科は会見を開き、いじめではなく廊下での行き違いだったと事実上否定したのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Lia ngang qua cổng trường Gakushuin khi nói trường mở họp báo; rồi giữ yên trang báo tuần 'Gakushuin sụp đổ' để thấy hai bên nói ngược nhau.",
+      "era": "2010年3月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://p-prince.seesaa.net/article/201003article_4.html"
+      ]
+    },
+    {
+      "label": "付き添い登校",
+      "headline": "毎日の付き添い\n1年7か月",
+      "lines": [
+        "双方の溝が連日報じられる中、療養中だった雅子さまは毎日学校へ付き添い、別室で待つ選択をします。",
+        "その期間は実に1年7か月。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Đẩy vào hai mẹ con nắm tay đi học khi nói bà Masako ngày nào cũng đi cùng; rồi lùi dần ra trên một buổi đi học khác khi nói kéo dài 1 năm 7 tháng.",
+      "era": "2010年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "週刊誌の批判",
+      "headline": "「過保護すぎる」",
+      "lines": [
+        "週刊誌は「過保護すぎる」「公務は休むのに登校はできるのか」と厳しく追及しました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Trang báo 'Masako là bà mẹ quái vật' hiện trọn và tiến lại như lời chỉ trích dồn tới; rồi giữ lặng trên gương mặt mệt mỏi của bà sau cửa kính xe.",
+      "era": "2010年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "静かに待つ",
+      "headline": "反論せず\n静かに待つ",
+      "lines": [
+        "それでも東宮家は表立って反論せず、愛子さまが一人で通える日まで静かに待ち続けます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Lùi ra trên hai mẹ con vẫn cười nắm tay nhau (không đôi co); rồi đẩy chậm vào một buổi đi học mùa đông khi nói lặng lẽ chờ.",
+      "era": "2010年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "山中湖",
+      "headline": "山中湖の\n校外学習",
+      "lines": [
+        "2011年9月、山中湖への2泊3日の校外学習にも、雅子さまは一行から少し離れて、そっとついて行きました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Giữ yên bà Masako đeo khẩu trang đi phía sau Aiko (lặng lẽ theo sau); rồi cả đoàn có vệ sĩ hiện trọn và đến gần: bà đi cách đoàn một chút.",
+      "era": "2011年9月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://www.jprime.jp/articles/-/7692?display=b",
+      "image_urls": [
+        "https://www.jprime.jp/articles/-/7692?display=b",
+        ""
+      ]
+    },
+    {
+      "label": "ひとりで校門へ",
+      "headline": "ひとりで\n校門へ",
+      "lines": [
+        "そしてその秋、愛子さまはついに、母の付き添いなしで校門をくぐれるようになったのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Đẩy vào gương mặt Aiko đứng một mình khi nói cô bé tự đi qua cổng trường.",
+      "era": "2011年秋",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "今の愛子さま",
+      "headline": "あの1年への\n静かな答え",
+      "lines": [
+        "あれから十数年。",
+        "大学を卒業し、日本赤十字社で働きながら公務に向き合う今の落ち着いた姿が、あの1年への静かな答えとなっています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "dip",
+      "why": "Giữ yên hai mẹ con hôm nay cùng cười (hơn mười năm sau); đẩy vào Aiko bước ra cửa trụ sở Chữ thập đỏ; kết bằng nụ cười điềm tĩnh lùi dần ra.",
+      "era": "いま",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    }
+  ]
+}
