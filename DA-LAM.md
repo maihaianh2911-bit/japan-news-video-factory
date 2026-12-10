@@ -103,7 +103,7 @@ khung `fushi`. Dạng "tình huống 60 giây" (`countdown`) của 8/12/2026 đ�
 | --- | --- | --- | --- | --- |
 
 
-## Hoàng gia Nhật trước Reiwa — kênh 1 (54 video)
+## Hoàng gia Nhật trước Reiwa — kênh 1 (55 video)
 
 **Từ 8/12/2026** (chủ kênh: "ko ép nữa, chỉ cần hay là đc"): kênh 1 không ép một loại. Chuyện tranh cãi, hậu trường Hoàng
 gia (dấu 皇室秘話) làm cho kênh 1 thì mở phiếu kênh 1 và ghi vào bảng này. Trước khi nhận một chuyện, đọc cả bảng
@@ -165,6 +165,7 @@ gia (dấu 皇室秘話) làm cho kênh 1 thì mở phiếu kênh 1 và ghi vào
 | 07/12/2026 | 「自分だけ腹いっぱい食っている」と25万人に囲まれた昭和天皇の食卓 | Tháng 5/1946 (食糧メーデー), 25 vạn người đói vây Hoàng cung đòi xem bếp ăn của Thiên hoàng Chiêu Hòa: mâm cháo rau dại và bánh mì đen, lời từ chối gạo chợ đen, buổi phát thanh chưa từng có và 10 vạn người reo hò nửa năm sau | #184 | `2026-12-07-showa-shokuryo` |
 | 09/12/2026 | 明治の決まりで皇位を継げない愛子さまと、男子優先を廃止したイギリス王室の決断 | Công chúa Aiko là con trưởng trực hệ của Thiên hoàng nhưng luật từ thời Minh Trị không cho kế vị; khoảng 9/10 người dân ủng hộ nữ Thiên hoàng; Anh có Nữ hoàng Elizabeth và năm 2013 bỏ hẳn luật ưu tiên con trai (kiểu tranh cãi hoàng gia, dấu 皇室秘話; dựng như #176) | #196 | `2026-12-09-aiko-koi-keisho` |
 | 09/12/2026 | 日露戦争の英雄・乃木希典が明治天皇の前で泣き崩れた日 | Đại tướng Nogi Maresuke khóc trước Thiên hoàng Minh Trị sau trận Lữ Thuận (mất cả hai con trai), xin lấy thân tạ tội; Thiên hoàng bảo đợi đến khi trẫm mất, giao ông dạy cháu nội (Thiên hoàng Chiêu Hòa tương lai); 6 năm sau, đêm quốc tang 1912, vợ chồng Nogi đi theo Thiên hoàng (kịch bản chủ kênh gửi, dấu 皇室秘話; dựng như #176; chủ kênh cho dài 72 giây) | #197 | `2026-12-09-nogi-meiji` |
+| 10/12/2026 | 愛子さまの欠席をめぐり宮内庁と学習院の主張が食い違った2010年 | Năm 2010 Aiko lớp 2 nghỉ học: Cung Nội Sảnh nói do bạn nam thô bạo, trường Gakushuin họp báo phủ nhận là bắt nạt; bà Masako đi học cùng con 1 năm 7 tháng giữa chỉ trích của báo tuần, gia đình Đông cung không phản bác; nay Aiko làm ở Chữ thập đỏ (kịch bản chủ kênh gửi, dấu 皇室秘話; dựng như #176; chuyện đã làm ở #73, chủ kênh cho làm lại với góc mới) | #200 | `2026-12-10-aiko-2010` |
 
 ## Chuyện đời sao Nhật: gia đình sao đã mất, sao vượt biến cố (ĐÃ DỪNG 8/12/2026 — trước là kênh 3, không ghi video mới vào đây) (30 video)
 

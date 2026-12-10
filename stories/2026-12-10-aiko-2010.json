@@ -5,7 +5,7 @@
  "kicker": "皇室秘話",
  "source": "当時の報道（2010〜2011年）",
  "date": "2026-12-10",
- "stage": "find",
+ "stage": "render",
  "voice": 2.4,
  "pace": {
   "speed": 1.25,
@@ -42,8 +42,8 @@
      "pick": "1-1",
      "move": "push-in",
      "focus": [
-      0.6,
-      0.2
+      0.5,
+      0.0
      ]
     },
     {
@@ -55,7 +55,8 @@
      ]
     }
    ],
-   "cut": "fade"
+   "cut": "fade",
+   "why": "Hook: đẩy chậm vào hai mẹ con trên đường đi học năm 2010; rồi áp sát gương mặt Aiko hồi tiểu học khi nhắc chuyện cô bé lớp 2 nghỉ học."
   },
   {
    "label": "宮内庁の発表",
@@ -68,15 +69,26 @@
    ],
    "photo": [
     {
-     "pick": "3-1",
-     "move": "pan-right",
+     "pick": "4-2",
+     "move": "hold",
+     "focus": [
+      0.5,
+      0.3
+     ]
+    },
+    {
+     "pick": "6-14",
+     "move": "push-in",
      "focus": [
       0.5,
       0.5
-     ]
+     ],
+     "fit": "contain",
+     "depth": false
     }
    ],
-   "cut": "fade"
+   "cut": "fade",
+   "why": "Giữ yên trên ông Nomura, Đông cung Đại phu, người đã công bố; rồi khung tin TV năm 2010 (dòng chữ 'bị các bạn nam cùng khối đối xử thô bạo') hiện trọn và đến gần."
   },
   {
    "label": "学習院の反論",
@@ -90,14 +102,25 @@
    "photo": [
     {
      "pick": "5-1",
-     "move": "pan-left",
+     "move": "pan-right",
      "focus": [
       0.5,
       0.5
      ]
+    },
+    {
+     "pick": "6-5",
+     "move": "hold",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "fit": "contain",
+     "depth": false
     }
    ],
-   "cut": "fade"
+   "cut": "fade",
+   "why": "Lia ngang qua cổng trường Gakushuin khi nói trường mở họp báo; rồi giữ yên trang báo tuần 'Gakushuin sụp đổ' để thấy hai bên nói ngược nhau."
   },
   {
    "label": "付き添い登校",
@@ -114,10 +137,10 @@
    "photo": [
     {
      "pick": "7-1",
-     "move": "pan-right",
+     "move": "push-in",
      "focus": [
-      0.5,
-      0.4
+      0.62,
+      0.3
      ]
     },
     {
@@ -129,7 +152,8 @@
      ]
     }
    ],
-   "cut": "fade"
+   "cut": "fade",
+   "why": "Đẩy vào hai mẹ con nắm tay đi học khi nói bà Masako ngày nào cũng đi cùng; rồi lùi dần ra trên một buổi đi học khác khi nói kéo dài 1 năm 7 tháng."
   },
   {
    "label": "週刊誌の批判",
@@ -153,14 +177,15 @@
     },
     {
      "pick": "10-1",
-     "move": "close-up",
+     "move": "hold",
      "focus": [
-      0.5,
-      0.35
+      0.45,
+      0.4
      ]
     }
    ],
-   "cut": "fade"
+   "cut": "fade",
+   "why": "Trang báo 'Masako là bà mẹ quái vật' hiện trọn và tiến lại như lời chỉ trích dồn tới; rồi giữ lặng trên gương mặt mệt mỏi của bà sau cửa kính xe."
   },
   {
    "label": "静かに待つ",
@@ -173,15 +198,25 @@
    ],
    "photo": [
     {
-     "pick": "11-1",
-     "move": "rise",
+     "pick": "19-1",
+     "move": "pull-back",
      "focus": [
       0.5,
-      0.25
+      0.4
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "11-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.05
      ]
     }
    ],
-   "cut": "fade"
+   "cut": "fade",
+   "why": "Lùi ra trên hai mẹ con vẫn cười nắm tay nhau (không đôi co); rồi đẩy chậm vào một buổi đi học mùa đông khi nói lặng lẽ chờ."
   },
   {
    "label": "山中湖",
@@ -194,15 +229,25 @@
    ],
    "photo": [
     {
+     "pick": "6-15",
+     "move": "hold",
+     "focus": [
+      0.3,
+      0.0
+     ]
+    },
+    {
      "pick": "20-1",
-     "move": "pan-right",
+     "move": "push-in",
      "focus": [
       0.5,
       0.4
-     ]
+     ],
+     "fit": "contain"
     }
    ],
-   "cut": "fade"
+   "cut": "fade",
+   "why": "Giữ yên bà Masako đeo khẩu trang đi phía sau Aiko (lặng lẽ theo sau); rồi cả đoàn có vệ sĩ hiện trọn và đến gần: bà đi cách đoàn một chút."
   },
   {
    "label": "ひとりで校門へ",
@@ -216,14 +261,15 @@
    "photo": [
     {
      "pick": "14-1",
-     "move": "rise",
+     "move": "push-in",
      "focus": [
       0.5,
-      0.2
+      0.1
      ]
     }
    ],
-   "cut": "fade"
+   "cut": "fade",
+   "why": "Đẩy vào gương mặt Aiko đứng một mình khi nói cô bé tự đi qua cổng trường."
   },
   {
    "label": "今の愛子さま",
@@ -240,15 +286,15 @@
    "photo": [
     {
      "pick": "15-1",
-     "move": "push-in",
+     "move": "hold",
      "focus": [
-      0.5,
+      0.4,
       0.3
      ]
     },
     {
      "pick": "16-1",
-     "move": "pull-back",
+     "move": "push-in",
      "focus": [
       0.5,
       0.3
@@ -256,14 +302,15 @@
     },
     {
      "pick": "17-1",
-     "move": "push-in",
+     "move": "pull-back",
      "focus": [
       0.5,
       0.2
      ]
     }
    ],
-   "cut": "fade"
+   "cut": "dip",
+   "why": "Giữ yên hai mẹ con hôm nay cùng cười (hơn mười năm sau); đẩy vào Aiko bước ra cửa trụ sở Chữ thập đỏ; kết bằng nụ cười điềm tĩnh lùi dần ra."
   }
  ],
  "searches": [
