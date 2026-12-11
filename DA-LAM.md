@@ -95,14 +95,16 @@ tự kể (私), chữ đen trên nền trắng như một bài đăng, khung `x
 | --- | --- | --- | --- | --- |
 | 11/12/2026 | 毎週月曜、僕から500円を奪い続けた鬼教師の話 | Thầy giáo bị ghét nhất trường thu của cậu học trò nhà nghèo 500 yên mỗi thứ Hai để "giữ bí mật" chuyện làm thêm; ngày tốt nghiệp thầy nghỉ việc, để lại cuốn sổ tiết kiệm: mỗi tuần 500 yên của cậu cộng thêm 5.000 yên của thầy, đủ tiền nhập học trường nghề (158 giây) | #204 | `2026-12-11-sensei-500en` |
 
-### Kênh 14 — Tình huống 60 giây (tên tài khoản; từ 9/12/2026: sự thật tàn nhẫn 「…残酷な理由3選」) (0 video)
+### Kênh 14 — Tình huống 60 giây (tên tài khoản; từ 9/12/2026: sự thật tàn nhẫn 「…残酷な理由3選」) (1 video)
 
 Từ 9/12/2026 (chủ kênh gửi video mẫu 「なぜ低学歴ほど金持ちになるのか残酷すぎる理由」: "chốt kênh này vào kênh 14"): một
 câu hỏi về tiền, công việc, con người, trả lời bằng 3 lý do tàn nhẫn, tranh biếm hoạ kiểu Shōwa vẽ riêng cho bài,
 khung `fushi`. Dạng "tình huống 60 giây" (`countdown`) của 8/12/2026 đã bỏ, chưa có video nào.
+Từ 11/12/2026 không giới hạn trên về độ dài: dựng đúng kịch bản chủ kênh gửi.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 11/12/2026 | 優しい人ほど一生貧乏な残酷な理由3選 | Người tốt mãi nghèo vì 3 lý do tàn nhẫn: không dám từ chối (thời gian bị lấy không), là bên bị bóc lột (lương rẻ, quân cờ rẻ của công ty), sợ bị ghét (không ai nhớ); người tốt thật là người đủ mạnh để chỉ bảo vệ người mình thương (kịch bản của chủ kênh, khung fushi, tranh ChatGPT vẽ, 76 giây) | #202 | `2026-12-11-yasashii-binbou` |
 
 
 ## 昭和の物語 — kênh 1 (từ 11/12/2026; trước là Hoàng gia Nhật trước Reiwa) (56 video)
