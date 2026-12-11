@@ -17,7 +17,7 @@ in the list of one account, so the numbers are sure.
 | # | TikTok account (page of 9/12/2026) | Videos on its page (views) | What it makes since 8/12/2026 |
 | --- | --- | --- | --- |
 | 4 | スターの心に残る瞬間 `@koshitsu_kioku` | DAIGO 382, 佐々木希 370, 安室奈美恵 276, 杉良太郎 175, 北斗晶 173 | since 9/12/2026: a space explainer (a planet, a storm, its figures against the Earth's), in the `uchu` frame (fixed on 9/12/2026; below the table) |
-| 6 | あの日の昭和 `@anohi_showa12` | 江戸の男 779, 昭和の方が恵まれていた3選 556, Seria 475, 消えたチェーン店 396 | since 9/12/2026: a calm documentary of an event of history, 90–100 s, in the `kiroku` frame (below the table) |
+| 6 | あの日の昭和 `@anohi_showa12` | 江戸の男 779, 昭和の方が恵まれていた3選 556, Seria 475, 消えたチェーン店 396 | since 9/12/2026: a calm documentary of an event of history, at least 60 s (11/12/2026), in the `kiroku` frame (below the table) |
 | 8 | `user5522168588157` | 厳島 362, 関ヶ原 269, 本能寺 260, 明智光秀 248, the three 「…てはいけない」3選 158–205 | since 9/12/2026: **Chuyện người nổi tiếng thế giới**, the true story of a real person known around the world, told in the third person over real photographs, made in `japan-remix-video-factory` (below the table) |
 | 12 | 家族の健康ノート `@kazoku_kenko_1` | キャサリン妃とメーガン妃 673, 地下鉄 602, 点字ブロック 508, Victoria, Margaret | Truyện 2ch gia đình A (`2ch`) |
 | 13 | (name hidden on the page) | 眞子さん・佳子さま 625, 秋篠宮プロポーズ 524, テニスコート 369, 医学部9浪 360 | since 9/12/2026: a story told in the first person as a long post (`xpost`, below the table) |
@@ -41,8 +41,8 @@ in the list of one account, so the numbers are sure.
   one event told calmly, rich in figures, with a turn at the end; real archive pictures (photographs, woodblock
   prints, maps), **each at most 5 seconds and fitting the words read while it is on screen** (the model holds one
   8–24 s; Claude first wrote "about every 3 seconds", and the owner: "k cần 3s 1 ảnh, luật của mình là 5s cơ mà, với
-  lại ảnh phù hợp với ý, nhớ k"); the voice at 1.25; **90–100 seconds**
-  (the machine refuses over 102 s for a `kiroku` story; common rule 3 does not hold for it). The frame `kiroku` is
+  lại ảnh phù hợp với ý, nhớ k"); the voice at 1.25; **at least 60 seconds, no ceiling** since 11/12/2026 (owner, of
+  the Yamato script of #203 measured at 84 s: "Trên 60s là đc"; 90–100 s until then; common rule 3 does not hold for it). The frame `kiroku` is
   that video's look in the vertical frame (what a story carries: "What the script side pushes", below; in Vietnamese
   §3.7 of `HUONG-DAN-BEN-KICH-BAN.md`). The cuts of a source video are no longer channel 6's (its box
   `nguon-kenh-06` stays, unused). First video: issue #198, `stories/2026-12-09-seinan-senso.json`. **Claude's
@@ -207,7 +207,7 @@ hai, làm 昭和の物語 đi".
 | 3 | `[3. Sao Nhật A]` Japanese stars, cut from YouTube videos (the account out of beta) | news | `band` · `magazine`, `full` for a vertical source | cuts of the video the owner sends |
 | 4 | `[4. Sao Nhật B]` (the account's label) since 9/12/2026: a space explainer, at least 60 s, no ceiling | news | **`uchu`** (fixed 9/12/2026) | NASA/ESA/JAXA drawings and photographs, real photographs Claude searches; comparisons and animations Claude makes in code (`tools/space_pair.py`, `tools/uchu_anim/`) |
 | 5 | `[5. Review hoạt hình A]` anime reviews | news | `band`, `full` | cuts of the video the owner sends |
-| 6 | `[6. Thế chiến 2]` (the account's label) since 9/12/2026: a calm documentary of history, 90–100 s | news | **`kiroku`** (9/12/2026) | real archive pictures Claude searches (`wiki:`, `jps:`, `web:`), each at most 5 s, fitting the words read |
+| 6 | `[6. Thế chiến 2]` (the account's label) since 9/12/2026: a calm documentary of history, at least 60 s | news | **`kiroku`** (9/12/2026) | real archive pictures Claude searches (`wiki:`, `jps:`, `web:`), each at most 5 s, fitting the words read |
 | 7 | `[7. Truyện bảng tin]` a story told on a thread board | news | **`bbs`** (new) | nothing: the board is drawn by the machine |
 | 8 | `[8. Chuyện người nổi tiếng thế giới]` since 9/12/2026: the true story of a real person known around the world, told in the third person | **remix** | `PersonFrame.tsx` of the `doodle` kit (`doodle/stories/<name>/story.json`) | real photographs of the person, Claude searches |
 | 9 | `[9. Chuyện thật ít người biết 3選]` | news | `showa` (block 9) | real photographs Claude searches |
@@ -628,8 +628,8 @@ it stands in that channel's own section.
    tối thiểu 60s"; the block of `uchu`). **Channel 14's `fushi` videos have no ceiling either** (owner, 11/12/2026:
    "Đổi luật, cứ làm đúng như kịch bản t gửi, đừng quan tâm đến thời gian"; the block of `fushi`). **Nor
    channel 13's `xpost` videos** (owner, 11/12/2026, of a script of 158 s: "Giữ nguyên, dựng đi"; the block of
-   `xpost`). **Channel 6's `kiroku` documentary is 90–100 s** (owner, 9/12/2026: "bỏ luật dựng cũ"; first section): `python -m
-   news` refuses a `kiroku` voice over 102 s, and `tools/readings.py` warns over 98 s for it.
+   `xpost`). **Channel 6's `kiroku` documentary is at least 60 s, with no ceiling** (owner, 11/12/2026: "Trên 60s là đc";
+   90–100 s from 9/12/2026): `python -m news` refuses a `kiroku` voice under 60 s, as channel 4's.
 4. **A channel's own rules are for that channel only** (owner, 26/11/2026: "Đừng dùng luật của kênh phim vào
    đây"). A new channel that has no rules of its own yet follows these common rules and nothing else; ask the
    owner for the rest, never borrow another channel's rule.

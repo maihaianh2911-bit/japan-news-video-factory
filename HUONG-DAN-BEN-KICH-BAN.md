@@ -16,7 +16,7 @@ khoản theo các video trên trang (`python tools/video_issue.py --list` đánh
 | Kênh | Tài khoản TikTok | Làm gì (từ 8/12/2026) | Cần gì trước video đầu |
 | --- | --- | --- | --- |
 | 4 | スターの心に残る瞬間 `@koshitsu_kioku` | Từ 9/12/2026: khoa học vũ trụ (hành tinh, bão, con số so với Trái Đất), tối thiểu 60 giây, không giới hạn trên — khung `uchu` (mục 3.8) | không cần gì: ảnh NASA/ESA Claude tìm (video mẫu #199, HD 189733b) |
-| 6 | あの日の昭和 `@anohi_showa12` | Từ 9/12/2026: tài liệu lịch sử trầm tĩnh, nhiều số liệu, có cú chốt ngược, **90–100 giây** — khung `kiroku` (mục 3.7) | không cần gì: ảnh tư liệu Claude tìm (video mẫu #198, chiến tranh Tây Nam) |
+| 6 | あの日の昭和 `@anohi_showa12` | Từ 9/12/2026: tài liệu lịch sử trầm tĩnh, nhiều số liệu, có cú chốt ngược, **từ 60 giây trở lên** (11/12/2026) — khung `kiroku` (mục 3.7) | không cần gì: ảnh tư liệu Claude tìm (video mẫu #198, chiến tranh Tây Nam) |
 | 8 | `user5522168588157` | Từ 9/12/2026: **Chuyện người nổi tiếng thế giới** — chuyện thật của một người nổi tiếng thế giới, kể ở ngôi thứ ba, trên ảnh thật của người đó — repo `japan-remix-video-factory` (mục 3.6) | không cần gì: có kịch bản là dựng (khung `PersonFrame`) |
 | 12 | 家族の健康ノート `@kazoku_kenko_1` | Truyện 2ch gia đình A — khung `2ch` (mục 3.2) | không cần gì |
 | 13 | (tên bị che trên ảnh) | Từ 9/12/2026: truyện tự kể (私) như một bài đăng dài trên mạng xã hội, không giới hạn độ dài (từ 11/12/2026) — khung `xpost` (mục 3.9) | không cần gì: có kịch bản là dựng |
@@ -32,7 +32,7 @@ Claude dựng trước; kênh 1 vẫn dựng như cũ; phiếu kênh khác vẫn
    Không gõ tên phiếu bằng tay. `python tools/video_issue.py --list` in bảng 14 kênh.
 3. Viết file kịch bản (mẫu ở mục 3) với `"stage": "script"` và `"issue": <số phiếu>`.
 4. Đo và sửa cách đọc: `python tools/readings.py stories/<tên>.json` → nhắm **63–64 giây** (kênh 6 khung
-   `kiroku`: **90–100 giây**, mục 3.7; kênh 4, kênh 13 và kênh 14 không giới hạn trên, mục 3.8, 3.9 và 3.3); chữ nào máy đọc sai thì
+   `kiroku`: **từ 60 giây**, không giới hạn trên, mục 3.7; kênh 4, kênh 13 và kênh 14 cũng không giới hạn trên, mục 3.8, 3.9 và 3.3); chữ nào máy đọc sai thì
    đổi dòng đó thành `{"text": "…", "say": "<cách đọc bằng kana>"}` rồi đo lại. Kiểm tra file:
    `python -m news.custom stories/<tên>.json` (phải in `OK`).
    **Công cụ đo đã được chỉnh lại ngày 8/12/2026** (lấy bản mới trên `main` trước khi đo): nó đếm đúng mọi chỗ
@@ -252,8 +252,8 @@ Kênh 1 (giữ nguyên như trước): file như phần chung, mỗi cảnh có 
 
 Chủ kênh gửi video mẫu 「10分でわかる満州国」 (10 phút, giọng trầm, ảnh tư liệu, ô năm ở góc, nhãn đỏ, phụ đề trong hộp
 tối) và nói: *"dựng kiểu này nhưng nhanh hơn, thế này lâu quá, bỏ luật dựng cũ"*. Kênh 6 bỏ dạng cũ (đoạn cắt từ
-video nguồn) và luật 61–65 giây: một sự kiện lịch sử kể trầm tĩnh, nhiều số liệu, có cú chốt ngược ở cuối, **90–100
-giây** đo bằng máy ở tốc độ 1.25 (máy chặn trên 102 giây). Video mẫu đầu tiên: phiếu #198, `stories/2026-12-09-seinan-senso.json`
+video nguồn) và luật 61–65 giây: một sự kiện lịch sử kể trầm tĩnh, nhiều số liệu, có cú chốt ngược ở cuối, **từ 60
+giây trở lên, không giới hạn trên** (chủ kênh, 11/12/2026: *"Trên 60s là đc"*; trước đó 90–100 giây), đo bằng máy ở tốc độ 1.25. Video mẫu đầu tiên: phiếu #198, `stories/2026-12-09-seinan-senso.json`
 (chiến tranh Tây Nam, 22 câu, khoảng 93 giây).
 
 ```json

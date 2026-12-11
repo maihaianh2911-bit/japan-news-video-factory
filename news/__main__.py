@@ -29,7 +29,10 @@ UCHU_MINIMUM = 60.0
 # gửi, đừng quan tâm đến thời gian"): no ceiling either; the floor of 61 s (common rule 2) stays.
 # "xpost" (channel 13's long post; owner, 11/12/2026, asked whether a script of 158 s is cut to 61–65 s or channel 13
 # makes long videos like its 197-second sample: "Giữ nguyên, dựng đi"): no ceiling, the floor of 61 s stays.
-NO_CEILING = ("uchu", "fushi", "xpost")
+# "kiroku" (channel 6's documentary; owner, 11/12/2026, of the Yamato script of #203 measured at 84 s: "Trên 60s là
+# đc"): at least 60 s, as channel 4, and no ceiling (until then 90–100 s, the machine refusing over 102 s).
+NO_CEILING = ("uchu", "fushi", "xpost", "kiroku")
+SIXTY = ("uchu", "kiroku")   # the styles whose floor is 60 s
 
 
 def refuse(why, message):
@@ -133,7 +136,7 @@ def main():
             duration = intervals[-1][1]
         if duration > 90 and not args.story:
             raise RuntimeError(f"Grounded narration exceeds the 90-second format: {duration:.1f}s")
-        least = UCHU_MINIMUM if release.style == "uchu" else MINIMUM
+        least = UCHU_MINIMUM if release.style in SIXTY else MINIMUM
         if args.story and duration < least and not getattr(release, "trial", False):
             refuse(f"lời đọc chỉ dài {duration:.1f} giây, dưới {least:.0f} giây (luật chung số 2): cần viết kịch bản dài "
                    "hơn rồi dựng lại", f"the narration is {duration:.1f} s, under {least:.0f} s (common rule 2): write "
