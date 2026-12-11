@@ -55,8 +55,13 @@
   "web:いらすとや ボロボロ スーツ 貧乏 サラリーマン",
   "web:いらすとや 卒業証書",
   "web:いらすとや 夕焼け 帰り道 学生",
-  "music:file:stories/media/music/satie-gymnopedie-3.mp3"
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3",
+  "url:https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgc4T1zhVTROIMnzKCGW3InAWG6TSDc2B5HzfTju-M4PYA-S-6ITdqvIq1bHX52wvkhP6llqa_e6fl7aI_xXEc7zUksTRODOYc8oOkJ_-F22MGdokGzspj-qFRcvy3zZZ9jNuDFo8qSQHkK/s800/gake_tasukeru.png https://www.irasutoya.com/2017/01/blog-post_82.html"
  ],
+ "music": {
+  "pick": "39-1",
+  "volume": 0.7
+ },
  "scenes": [
   {
    "lines": [
@@ -66,6 +71,28 @@
     },
     "高校2年の春から、毎週月曜日の朝。",
     "担任の佐藤先生は、僕を廊下に呼び出してそう言った。"
+   ],
+   "photo": [
+    {
+     "pick": "1-1",
+     "focus": [
+      0.6,
+      0.35
+     ],
+     "line": 0,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "1-18",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "line": 2,
+     "fit": "contain",
+     "enhance": false
+    }
    ]
   },
   {
@@ -74,6 +101,48 @@
     "校則で禁止されていたコンビニのバイトを、隠れてやっていた。",
     "ある日、それが佐藤先生にバレた。",
     "「退学になりたくなければ、毎週月曜に500円払え。口止め料だ」"
+   ],
+   "photo": [
+    {
+     "pick": "5-19",
+     "focus": [
+      0.45,
+      0.45
+     ],
+     "line": 0,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "6-11",
+     "focus": [
+      0.6,
+      0.35
+     ],
+     "line": 1,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "1-17",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "line": 2,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "8-1",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "line": 3,
+     "fit": "contain",
+     "enhance": false
+    }
    ]
   },
   {
@@ -83,6 +152,38 @@
     "「わかりました……」",
     "僕が500円玉を差し出すと、先生は無言でポケットにしまい、立ち去る。",
     "それが、毎週続いた。"
+   ],
+   "photo": [
+    {
+     "pick": "10-2",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "line": 0,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "10-4",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "line": 1,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "11-1",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "line": 3,
+     "fit": "contain",
+     "enhance": false
+    }
    ]
   },
   {
@@ -93,6 +194,28 @@
      "text": "「約束は約束だ。出せ」",
      "say": "「約束は約束だ。だせ」"
     }
+   ],
+   "photo": [
+    {
+     "pick": "14-2",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "line": 0,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "9-20",
+     "focus": [
+      0.4,
+      0.35
+     ],
+     "line": 1,
+     "fit": "contain",
+     "enhance": false
+    }
    ]
   },
   {
@@ -101,6 +224,38 @@
     "教育者としてクズだと思った。",
     "でも、母に心配をかけたくなくて、誰にも言えなかった。",
     "そうして、地獄のような2年間が過ぎた。"
+   ],
+   "photo": [
+    {
+     "pick": "15-13",
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "line": 0,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "16-1",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "line": 2,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "16-6",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "line": 3,
+     "fit": "contain",
+     "enhance": false
+    }
    ]
   },
   {
@@ -110,6 +265,48 @@
     "「佐藤先生、昨日付で退職したらしいぞ」",
     "クラスメイトの噂を聞いて、僕は心の中でガッツポーズをした。",
     "やっと解放された。あのクズ教師と、二度と会わずに済む。"
+   ],
+   "photo": [
+    {
+     "pick": "18-6",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "line": 0,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "19-2",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "line": 2,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "20-11",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "line": 3,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "12-3",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "line": 4,
+     "fit": "contain",
+     "enhance": false
+    }
    ]
   },
   {
@@ -119,6 +316,48 @@
     "手には、見覚えのない茶封筒。",
     "「これ……佐藤先生が、ポストに入れていったの……」",
     "封筒の中には、僕の名前が書かれた「通帳」と、一枚の手紙が入っていた。"
+   ],
+   "photo": [
+    {
+     "pick": "21-19",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "line": 0,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "22-10",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "line": 2,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "22-1",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "line": 3,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "23-18",
+     "focus": [
+      0.45,
+      0.45
+     ],
+     "line": 4,
+     "fit": "contain",
+     "enhance": false
+    }
    ]
   },
   {
@@ -127,6 +366,38 @@
     "そこには、毎週月曜日の日付で「500円」と記帳されていた。",
     "僕が払い続けた、あの500円だ。",
     "でも、それだけじゃなかった。"
+   ],
+   "photo": [
+    {
+     "pick": "24-3",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "line": 0,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "23-1",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "line": 1,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "11-19",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "line": 2,
+     "fit": "contain",
+     "enhance": false
+    }
    ]
   },
   {
@@ -139,6 +410,48 @@
     "合計金額は、約55万円。",
     "僕がずっと諦めていた、専門学校の入学金と、ちょうど同じ金額だった。",
     "震える手で、手紙を開いた。"
+   ],
+   "photo": [
+    {
+     "pick": "25-6",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "line": 0,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "26-14",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "line": 1,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "27-1",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "line": 3,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "28-1",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "line": 4,
+     "fit": "contain",
+     "enhance": false
+    }
    ]
   },
   {
@@ -151,6 +464,58 @@
     },
     "学校に報告すれば、お前の将来が潰れる。",
     "だから、俺が悪役になるしかなかった。"
+   ],
+   "photo": [
+    {
+     "pick": "37-12",
+     "focus": [
+      0.55,
+      0.5
+     ],
+     "line": 0,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "6-9",
+     "focus": [
+      0.6,
+      0.3
+     ],
+     "line": 1,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "22-8",
+     "focus": [
+      0.6,
+      0.35
+     ],
+     "line": 2,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "8-2",
+     "focus": [
+      0.4,
+      0.35
+     ],
+     "line": 3,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "10-10",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "line": 4,
+     "fit": "contain",
+     "enhance": false
+    }
    ]
   },
   {
@@ -163,6 +528,58 @@
     "手紙の最後に、小さくこう書いてあった。",
     "『実は、俺も昔、同じように誰かに助けられたんだ。",
     "いつか余裕ができたら、次の誰かに返してやってくれ』"
+   ],
+   "photo": [
+    {
+     "pick": "11-14",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "line": 0,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "20-6",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "line": 1,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "22-5",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "line": 2,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "40-1",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "line": 3,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "30-11",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "line": 4,
+     "fit": "contain",
+     "enhance": false
+    }
    ]
   },
   {
@@ -173,6 +590,68 @@
     "自分の生活を削って、僕のために毎週5,000円を積み立ててくれていたんだ。",
     "僕は急いで学校へ走った。",
     "でも、職員室に先生の机は、もうなかった。"
+   ],
+   "photo": [
+    {
+     "pick": "31-5",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "line": 0,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "36-5",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "line": 1,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "32-9",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "line": 2,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "36-12",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "line": 3,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "33-7",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "line": 4,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "34-3",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "line": 5,
+     "fit": "contain",
+     "enhance": false
+    }
    ]
   },
   {
@@ -182,6 +661,47 @@
     "あの頃の先生と同じ、少しヨレヨレのスーツを着て。",
     "もし、昔の僕みたいに一人で抱え込んでいる生徒がいたら。",
     "今度は僕が、嫌われ役になってやろうと思う。"
+   ],
+   "photo": [
+    {
+     "pick": "35-6",
+     "focus": [
+      0.6,
+      0.35
+     ],
+     "line": 0,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "10-20",
+     "focus": [
+      0.5,
+      0.25
+     ],
+     "line": 2,
+     "fit": "contain",
+     "enhance": false
+    },
+    {
+     "pick": "12-5",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "line": 3,
+     "enhance": false
+    },
+    {
+     "pick": "4-2",
+     "focus": [
+      0.55,
+      0.35
+     ],
+     "line": 4,
+     "fit": "contain",
+     "enhance": false
+    }
    ]
   }
  ]
