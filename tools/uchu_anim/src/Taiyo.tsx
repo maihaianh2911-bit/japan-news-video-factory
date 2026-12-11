@@ -6,6 +6,14 @@ import {HALO, Look, Maps, clamp, drawEarth, ease, loadMaps, mix, seg} from './ea
 // "What if the Earth lost the Sun" (trial of 11/12/2026): the clips of one story, one `shot` each. The frame draws
 // its own tag (y 196), label (y 318) and captions (y 1290) over a clip, and the hook in the middle (y 970-1410), so
 // what matters of a clip stays between y 430 and y 1200 (the two clips under a hook: above y 960).
+//
+// The time of a clip (`seconds`) is the time its picture has on screen plus the half second in which the next picture
+// fades in over it (news/render.py, PHOTO_FADE): a shorter clip is slowed down, and its end is seen only under that
+// fade. So what a clip tells is over half a second before its end (`T - TAIL`), and its figures fade out there, or
+// they show through the next picture. The first half second of a clip fades in over the picture before it.
+const TAIL = 0.5;
+// words and figures drawn in a clip: in after the fade from the picture before, out before the next one shows
+const shown = (t: number, T: number, late = 0.2) => ease(seg(t, late, late + 0.3)) * (1 - ease(seg(t, T - TAIL - 0.02, T - 0.18)));
 
 const RED = '#ff3b3b';
 const glow = '0 0 14px rgba(0,0,12,0.95), 0 0 30px rgba(0,0,12,0.85), 0 4px 6px rgba(0,0,0,0.9)';
@@ -30,10 +38,10 @@ const Stars: React.FC<{bright?: number; dx?: number; scale?: number}> = ({bright
   <div style={{position: 'absolute', inset: 0, filter: `brightness(${bright})`, transform: `translateX(${dx}px)`}}><Sky scale={scale} /></div>
 );
 
-const Temp: React.FC<{v: number}> = ({v}) => {
+const Temp: React.FC<{v: number; opacity?: number}> = ({v, opacity = 1}) => {
   const n = Math.round(v);
   return (
-    <div style={{...FACE, position: 'absolute', left: 0, width: W, top: 452, display: 'flex', justifyContent: 'center', alignItems: 'baseline', gap: 22}}>
+    <div style={{...FACE, position: 'absolute', left: 0, width: W, top: 452, display: 'flex', justifyContent: 'center', alignItems: 'baseline', gap: 22, opacity}}>
       <span style={{fontSize: 62}}>平均気温</span>
       <span style={{fontSize: 150, lineHeight: 1, color: n < 0 ? RED : '#fff', minWidth: 370, textAlign: 'right'}}>{n < 0 ? '−' : ''}{Math.abs(n)}</span>
       <span style={{fontSize: 84}}>度</span>
@@ -46,23 +54,36 @@ const turn = (t: number, from: number) => from - t * 2.2;      // the globe turn
 const DAY: Omit<Look, 'lon'> = {sun: 1, fill: 0, lights: 0.9, ice: 0, clouds: 1, atmo: 1};
 const ICE: Omit<Look, 'lon'> = {sun: 0, fill: 0.92, lights: 0, ice: 1.12, clouds: 0, atmo: 0};
 
-// 1. the hook: the Earth in sunlight, slipping away from the Sun
+// 1. the hook: from the first frames the Earth comes off its orbit. The view stays with the Earth; the Sun and the
+// orbit fall away behind it (towards the point V), a trail marks the way it has come, and the sunlight on it fades
 const Hajime: React.FC<P> = ({t, T, maps}) => {
-  const p = ease(t / T);
+  const go = 1 - Math.pow(1 - seg(t, 0.08, 2.5), 3), drift = ease(t / T);
+  const s = mix(1, 0.24, go), V = [96, 548], S0 = [26, 410], E0 = [548, 726];
+  const at = (p: number[]) => [V[0] + s * (p[0] - V[0]), V[1] + s * (p[1] - V[1])];
+  const sun = at(S0), from = at(E0), orbit = Math.hypot(E0[0] - S0[0], E0[1] - S0[1]) * s;
+  const ex = mix(E0[0], 612, drift), ey = mix(E0[1], 716, drift);
+  const snap = seg(t, 0.08, 0.6);
   return (<>
-    <Stars bright={0.6} />
-    <Sun x={mix(-10, -130, p)} y={mix(330, 250, p)} size={mix(1300, 1050, p)} />
-    <Earth maps={maps} cx={mix(520, 585, p)} cy={mix(690, 700, p)} R={mix(262, 246, p)} look={{...DAY, lon: turn(t, 152)}} />
+    <Stars bright={mix(0.5, 1.05, go)} dx={-go * 96} scale={1.22} />
+    <Sun x={sun[0]} y={sun[1]} size={1300 * mix(1, 0.3, go)} />
+    <svg width={W} height={H} style={{position: 'absolute'}}>
+      <circle cx={sun[0]} cy={sun[1]} r={orbit} fill="none" stroke="rgba(170,200,255,0.75)" strokeWidth={4} strokeDasharray="14 14" />
+      <line x1={from[0]} y1={from[1]} x2={ex} y2={ey} stroke={RED} strokeWidth={16} opacity={0.42 * go} strokeLinecap="round" />
+      <line x1={from[0]} y1={from[1]} x2={ex} y2={ey} stroke="rgba(255,255,255,0.95)" strokeWidth={4} opacity={Math.min(1, go * 3)} strokeLinecap="round" />
+      <circle cx={from[0]} cy={from[1]} r={mix(10, 20, go)} fill={RED} stroke="#fff" strokeWidth={4} opacity={Math.min(1, go * 4)} />
+      <circle cx={E0[0]} cy={E0[1]} r={mix(226, 400, snap)} fill="none" stroke="#fff" strokeWidth={mix(10, 1, snap)} opacity={0.8 * Math.sin(Math.PI * snap)} />
+    </svg>
+    <Earth maps={maps} cx={ex} cy={ey} R={mix(228, 218, drift)} look={{...DAY, sun: mix(1, 0.5, go), lights: mix(0.9, 1.15, go), lon: turn(t, 152)}} />
   </>);
 };
 
 // 2. the hook: the Earth leaves its orbit along a straight line; the view draws back as it flies off
 const Tobidasu: React.FC<P> = ({t, T, maps}) => {
-  const sx = 370, sy = 700, rx = 300, ry = 128, leave = 0.95;
+  const sx = 370, sy = 700, rx = 300, ry = 128, leave = 0.6;
   const a0 = 205 * Math.PI / 180, a1 = 270 * Math.PI / 180;
   const a = mix(a0, a1, clamp(t / leave));
   const speed = (a1 - a0) / leave * rx;                           // pixels a second at the top of the orbit
-  const out = Math.max(0, t - leave), far = ease(seg(t, leave, T));
+  const out = Math.max(0, t - leave), far = ease(seg(t, leave, T - TAIL));
   const ex = t < leave ? sx + rx * Math.cos(a) : sx + speed * out, ey = t < leave ? sy + ry * Math.sin(a) : sy - ry - out * 26;
   const scale = mix(1, 0.52, far);
   return (<>
@@ -79,10 +100,11 @@ const Tobidasu: React.FC<P> = ({t, T, maps}) => {
   </>);
 };
 
-// 3. sunlight needs 8 minutes 19 seconds to reach the Earth
+// 3. sunlight needs 8 minutes 19 seconds to reach the Earth (a hard cut follows: its tail is not seen)
 const Hikari: React.FC<P> = ({t, T, maps}) => {
-  const y = 820, x0 = 240, x1 = 872, go = seg(t, 0.25, T - 0.55);
-  const px = mix(x0, x1, go), secs = Math.round(499 * go), hit = seg(t, T - 0.55, T - 0.25) * (1 - seg(t, T - 0.25, T));
+  const y = 820, x0 = 240, x1 = 872, end = T - TAIL, go = seg(t, 0.35, end - 0.75);
+  const px = mix(x0, x1, go), secs = Math.round(499 * go), hit = seg(t, end - 0.75, end - 0.5) * (1 - seg(t, end - 0.5, end - 0.2));
+  const words = ease(seg(t, 0.2, 0.5));
   return (<>
     <Stars bright={0.8} />
     <Sun x={110} y={y} size={620} />
@@ -95,16 +117,16 @@ const Hikari: React.FC<P> = ({t, T, maps}) => {
       <circle cx={950} cy={y} r={mix(70, 120, hit)} fill="rgba(255,240,190,0.5)" opacity={hit} />
     </svg>
     <Earth maps={maps} cx={950} cy={y} R={62} look={{...DAY, lon: 140, atmo: 1.3}} />
-    <div style={{...FACE, position: 'absolute', left: 0, width: W, top: 520, textAlign: 'center', fontSize: 170, lineHeight: 1, letterSpacing: 4}}>
+    <div style={{...FACE, position: 'absolute', left: 0, width: W, top: 520, textAlign: 'center', fontSize: 170, lineHeight: 1, letterSpacing: 4, opacity: words}}>
       {Math.floor(secs / 60)}<span style={{fontSize: 80}}>分</span><span style={{color: RED}}>{String(secs % 60).padStart(2, '0')}</span><span style={{fontSize: 80}}>秒</span>
     </div>
-    <div style={{...FACE, position: 'absolute', left: 0, width: W, top: 905, textAlign: 'center', fontSize: 52, color: '#cfdcff'}}>太陽から地球まで 約1億5000万km</div>
+    <div style={{...FACE, position: 'absolute', left: 0, width: W, top: 905, textAlign: 'center', fontSize: 52, color: '#cfdcff', opacity: words}}>太陽から地球まで 約1億5000万km</div>
   </>);
 };
 
 // 4. eight minutes later: the sunlight stops, the cities glow on a black Earth, the stars come out
 const Kieru: React.FC<P> = ({t, maps}) => {
-  const snap = 1.5, off = ease(seg(t, snap, snap + 0.14));
+  const snap = 1.62, off = ease(seg(t, snap, snap + 0.14));
   return (<>
     <Stars bright={mix(0.5, 1.4, off)} scale={1 + t * 0.006} />
     <Sun x={130} y={390} size={1300} opacity={1 - off} />
@@ -115,11 +137,11 @@ const Kieru: React.FC<P> = ({t, maps}) => {
 // 5. the countdown: the dark Earth and the four steps of the story
 const Countdown: React.FC<P> = ({t, T, maps}) => {
   const steps = ['8分', '1週間', '1年', '数百年'], x0 = 150, x1 = 930, y = 1085;
-  const go = seg(t, 0.25, T - 0.5);
+  const go = seg(t, 0.3, T - TAIL - 0.3), words = shown(t, T, 0.1);
   return (<>
     <Stars bright={1.3} />
-    <Earth maps={maps} cx={540} cy={700} R={262} look={{lon: turn(t, 142), sun: 0, fill: 0.2, lights: 1.5, ice: 0, clouds: 1, atmo: 0.55}} />
-    <svg width={W} height={H} style={{position: 'absolute'}}>
+    <Earth maps={maps} cx={540} cy={720} R={250} look={{lon: turn(t, 142), sun: 0, fill: 0.2, lights: 1.5, ice: 0, clouds: 1, atmo: 0.55, cold: 1}} />
+    <svg width={W} height={H} style={{position: 'absolute', opacity: words}}>
       <line x1={x0} y1={y} x2={x1} y2={y} stroke="rgba(255,255,255,0.3)" strokeWidth={6} strokeLinecap="round" />
       <line x1={x0} y1={y} x2={mix(x0, x1, go)} y2={y} stroke={RED} strokeWidth={8} strokeLinecap="round" />
       {steps.map((_, i) => {
@@ -130,7 +152,7 @@ const Countdown: React.FC<P> = ({t, T, maps}) => {
     {steps.map((s, i) => {
       const on = ease(seg(go, i / 3 - 0.04, i / 3 + 0.04));
       return <div key={s} style={{...FACE, position: 'absolute', left: mix(x0, x1, i / 3) - 150, width: 300, top: 992, textAlign: 'center', fontSize: mix(46, 58, on),
-        color: on > 0.5 ? '#fff' : '#8a8fa3'}}>{s}</div>;
+        color: on > 0.5 ? '#fff' : '#8a8fa3', opacity: words}}>{s}</div>;
     })}
   </>);
 };
@@ -139,20 +161,21 @@ const Countdown: React.FC<P> = ({t, T, maps}) => {
 const Kooru: React.FC<P & {step: 1 | 2 | 3}> = ({t, T, maps, step}) => {
   const from = step === 1 ? 138 : step === 2 ? 131 : 124;
   let temp: number, look: Omit<Look, 'lon'>;
+  // no sunlight any more: the land and the open sea stay dim and blue (`cold`), the ice is what shows as it spreads
   if (step === 1) {
-    temp = mix(15, -1, ease(seg(t, 0.25, 2.15)));
-    look = {sun: 0, fill: mix(0.45, 0.86, ease(seg(t, 0, 1.4))), lights: mix(1.25, 0.55, ease(seg(t, 0.6, T))), ice: 0.36 * ease(seg(t, 0.2, T)), clouds: mix(1, 0.7, t / T), atmo: 0.6};
+    temp = mix(15, -1, ease(seg(t, 0.4, 2.4)));
+    look = {sun: 0, fill: mix(0.3, 0.84, ease(seg(t, 0, 1.6))), lights: mix(1.5, 0.7, ease(seg(t, 0.6, T))), ice: 0.36 * ease(seg(t, 0.3, T - TAIL)), clouds: mix(1, 0.7, t / T), atmo: 0.6, cold: 1};
   } else if (step === 2) {
-    temp = mix(-1, -70, ease(seg(t, 0.15, 1.75)));
-    look = {sun: 0, fill: 0.88, lights: 0.55 * (1 - ease(seg(t, 0, 1.6))), ice: mix(0.36, 0.82, ease(seg(t, 0, T))), clouds: mix(0.7, 0.3, t / T), atmo: 0.6};
+    temp = mix(-1, -70, ease(seg(t, 0.3, 1.75)));
+    look = {sun: 0, fill: 0.86, lights: 0.7 * (1 - ease(seg(t, 0, 1.8))), ice: mix(0.36, 0.82, ease(seg(t, 0, T - TAIL))), clouds: mix(0.7, 0.3, t / T), atmo: 0.6, cold: 1};
   } else {
-    temp = mix(-70, -200, ease(seg(t, 1.5, 3.5)));
-    look = {sun: 0, fill: 0.92, lights: 0, ice: mix(0.82, 1.12, ease(seg(t, 0.2, 3.3))), clouds: 0.3 * (1 - ease(seg(t, 0, 2.5))), atmo: 0.6};
+    temp = mix(-70, -200, ease(seg(t, 1.6, 3.3)));
+    look = {sun: 0, fill: mix(0.86, 0.92, t / T), lights: 0, ice: mix(0.82, 1.12, ease(seg(t, 0.2, 3.3))), clouds: 0.3 * (1 - ease(seg(t, 0, 2.5))), atmo: 0.6, cold: 1};
   }
   return (<>
     <Stars bright={1.3} />
     <Earth maps={maps} cx={540} cy={905} R={285} look={{...look, lon: turn(t, from)}} />
-    <Temp v={temp} />
+    <Temp v={temp} opacity={shown(t, T)} />
   </>);
 };
 
@@ -193,17 +216,22 @@ const Ten: React.FC<P> = ({t, T}) => {
 
 // 10. the air itself freezes: the blue rim sinks onto the ice as fine white dust
 const Taiki: React.FC<P> = ({t, T, maps}) => {
-  const rnd = random(7), cx = 540, cy = 850, R = 318, gone = ease(seg(t, 0.2, T - 0.2));
-  const dust = Array.from({length: 190}, () => ({a: rnd() * Math.PI * 2, far: 1.03 + rnd() * 0.15, at: rnd() * (T - 1.3), size: 2 + rnd() * 3.5}));
+  const rnd = random(7), cx = 540, cy = 1690, R = 940, end = T - TAIL, gone = ease(seg(t, 0.3, end - 0.1));
+  const up = -Math.PI / 2, wide = 0.66;                          // the part of the edge that is in the frame
+  const dust = Array.from({length: 230}, () => ({a: up + (rnd() * 2 - 1) * wide, far: 1.012 + rnd() * 0.075, at: rnd() * (end - 1.2), size: 2.5 + rnd() * 4.5}));
   return (<>
     <Stars bright={1.3} />
-    <Earth maps={maps} cx={cx} cy={cy} R={R} look={{...ICE, lon: turn(t, 118), ice: 1.12, atmo: 1.7 * (1 - gone), haze: 0.62}} />
+    <Earth maps={maps} cx={cx} cy={cy} R={R} look={{...ICE, lon: turn(t, 118), ice: 1.12, fill: 0.8, atmo: 2.6 * (1 - gone), haze: 0.7}} />
     <svg width={W} height={H} style={{position: 'absolute'}}>
-      {dust.map((d, i) => {
-        const p = seg(t, d.at, d.at + 1.25), rr = R * mix(d.far, 0.992, p * p);
-        return <circle key={i} cx={cx + rr * Math.cos(d.a)} cy={cy + rr * Math.sin(d.a)} r={d.size} fill="#eaf4ff" opacity={Math.sin(Math.PI * p) * 0.9} />;
-      })}
+      <defs><filter id="fine"><feGaussianBlur stdDeviation="1.2" /></filter></defs>
+      <g filter="url(#fine)">
+        {dust.map((d, i) => {
+          const p = seg(t, d.at, d.at + 1.15), rr = R * mix(d.far, 0.997, p * p);
+          return <circle key={i} cx={cx + rr * Math.cos(d.a)} cy={cy + rr * Math.sin(d.a)} r={d.size} fill="#eaf4ff" opacity={Math.sin(Math.PI * p) * 0.95} />;
+        })}
+      </g>
     </svg>
+    <div style={{position: 'absolute', left: 0, width: W, top: 790, height: H - 790, background: 'linear-gradient(to bottom, rgba(2,4,10,0), rgba(2,4,10,0.2) 14%, rgba(2,4,10,0.52) 34%, rgba(2,4,10,0.8) 68%, rgba(2,4,10,0.88))'}} />
   </>);
 };
 
@@ -228,14 +256,17 @@ const Yuki: React.FC<P> = ({t}) => {
 };
 
 // 12. a ball of ice without air
-const Koori: React.FC<P> = ({t, T, maps}) => (<>
-  <Stars bright={1.3} scale={1 + t * 0.004} />
-  <Earth maps={maps} cx={540} cy={835} R={mix(330, 300, ease(t / T))} look={{...ICE, lon: turn(t, 112)}} />
-</>);
+const Koori: React.FC<P> = ({t, T, maps}) => {
+  const back = 1 - Math.pow(1 - seg(t, 0, T - TAIL), 2.6);
+  return (<>
+    <Stars bright={1.3} scale={mix(1.16, 1, back)} />
+    <Earth maps={maps} cx={mix(430, 540, back)} cy={mix(1010, 800, back)} R={mix(640, 236, back)} look={{...ICE, lon: 122 - t * 9}} />
+  </>);
+};
 
 // 13. the frozen Earth cut open: under the ice and the sea its centre is still hot
 const Naka: React.FC<P> = ({t, T, maps}) => {
-  const cx = 540, cy = 712, R = 292, a0 = -28 * Math.PI / 180, a1 = 78 * Math.PI / 180, open = ease(seg(t, 0.1, 0.9));
+  const cx = 540, cy = 800, R = 292, a0 = -28 * Math.PI / 180, a1 = 78 * Math.PI / 180, open = ease(seg(t, 0.1, 0.9));
   const b = mix(a0, a1, open);
   const wedge = `M ${cx} ${cy} L ${cx + R * Math.cos(a0)} ${cy + R * Math.sin(a0)} A ${R} ${R} 0 0 1 ${cx + R * Math.cos(b)} ${cy + R * Math.sin(b)} Z`;
   const beat = 0.5 + 0.5 * Math.sin(t * 5.2);
@@ -309,8 +340,8 @@ const Netsu: React.FC<P> = ({t}) => {
 const Samayou: React.FC<P> = ({t, T, maps}) => {
   const p = t / T;
   return (<>
-    <Stars bright={1.3} dx={-p * 46} scale={1.1} />
-    <Earth maps={maps} cx={mix(500, 590, p)} cy={mix(820, 790, p)} R={mix(205, 150, ease(p))} look={{...ICE, lon: turn(t, 104)}} />
+    <Stars bright={1.3} dx={-p * 90} scale={1.2} />
+    <Earth maps={maps} cx={mix(330, 690, p)} cy={mix(930, 730, p)} R={mix(168, 96, ease(p))} look={{...ICE, lon: turn(t, 104)}} />
   </>);
 };
 
@@ -321,8 +352,8 @@ const Ginga: React.FC<P & {photo: boolean}> = ({t, T, maps, photo}) => {
     {photo
       ? <Img src={staticFile('ginga.jpg')} style={{position: 'absolute', width: W, height: H, objectFit: 'cover', transform: `scale(${mix(1.16, 1.04, p)})`, filter: 'brightness(0.74) contrast(1.08)'}} />
       : <Stars bright={1.3} scale={mix(1.16, 1.04, p)} />}
-    <Earth maps={maps} cx={mix(430, 640, p)} cy={mix(880, 760, p)} R={mix(34, 13, ease(p))} look={{...ICE, lon: 100, fill: 1.0}} />
-    <AbsoluteFill style={{backgroundColor: '#000', opacity: ease(seg(t, T - 0.7, T - 0.05))}} />
+    <Earth maps={maps} cx={mix(450, 660, p)} cy={mix(860, 740, p)} R={mix(30, 12, ease(p))} look={{...ICE, lon: 100, fill: 1.0}} />
+    <AbsoluteFill style={{backgroundColor: '#000', opacity: ease(seg(t, T - TAIL - 1.0, T - TAIL - 0.12))}} />
   </>);
 };
 

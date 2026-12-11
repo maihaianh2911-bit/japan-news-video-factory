@@ -4,8 +4,9 @@
 #
 #   bash tools/uchu_anim/render.sh <composition id> stories/media/<story>/<name>.mp4 [--props='{"seconds": 3.6}']
 #
-# "seconds" sets the length of the clip (default 4.5; at most 5): give it the time the picture has on screen, a
-# little more (a clip shorter than its place is slowed down, a longer one is cut).
+# "seconds" sets the length of the clip (default 4.5; at most 5): give it the time the picture has on screen plus
+# half a second, the time in which the next picture fades in over it (a shorter clip is slowed down, a longer one
+# is cut). What the clip tells should be over half a second before its end.
 #
 # Run `npm install` here once, and `python tools/uchu_anim/prep.py <planet picture>` before it. No sound, H.264.
 set -e

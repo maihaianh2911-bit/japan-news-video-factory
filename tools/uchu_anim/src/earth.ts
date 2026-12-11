@@ -15,6 +15,7 @@ export type Look = {
   clouds: number;
   atmo: number;     // the blue rim of air
   haze?: number;    // how much of the rim the cold light shows (0.16)
+  cold?: number;    // 1: the land and the open sea as starlight shows them, dim, blue, almost without colour (the ice stays pale)
 };
 
 const loadMap = (name: string) => new Promise<Map>((ok, no) => {
@@ -69,7 +70,7 @@ export const drawEarth = (cv: HTMLCanvasElement, maps: Maps, R: number, k: Look)
   const g = cv.getContext('2d')!;
   const img = g.createImageData(S, S), out = img.data;
   const cl = Math.cos(LAT), sl = Math.sin(LAT), ct = Math.cos(TILT), st = Math.sin(TILT);
-  const lon0 = k.lon * Math.PI / 180, front = 90 - k.ice * 104, haze = k.haze ?? 0.16;
+  const lon0 = k.lon * Math.PI / 180, front = 90 - k.ice * 104, haze = k.haze ?? 0.16, cold = k.cold ?? 0;
   for (let py = 0; py < S; py++) {
     const y = -(py + 0.5 - S / 2) / R;
     for (let px = 0; px < S; px++) {
@@ -108,15 +109,20 @@ export const drawEarth = (cv: HTMLCanvasElement, maps: Maps, R: number, k: Look)
       const deg = Math.abs(lat) * 180 / Math.PI + (noise - 0.3) * 26 + land * 9;
       const ice = k.ice <= 0 ? 0 : smooth(front - 7, front + 7, deg);
       const grain = 0.80 + 0.20 * noise + 0.06 * (cr + cg + cb);
+      if (cold > 0) {
+        const grey = 0.30 * cr + 0.50 * cg + 0.20 * cb;
+        cr = mix(cr, grey * 0.30 + 0.004, cold); cg = mix(cg, grey * 0.44 + 0.008, cold); cb = mix(cb, grey * 0.80 + 0.034, cold);
+      }
       cr = mix(cr, mix(0.60, 0.93, land) * grain, ice);
       cg = mix(cg, mix(0.77, 0.95, land) * grain, ice);
       cb = mix(cb, mix(0.93, 0.98, land) * grain, ice);
 
       const lr = 0.012 + lamS * 1.12 + lamF * 0.90, lg = 0.012 + lamS * 1.12 + lamF * 0.98, lb = 0.014 + lamS * 1.12 + lamF * 1.10;
       let R_ = cr * lr, G_ = cg * lg, B_ = cb * lb;
-      R_ = mix(R_, 0.03 + lamS * 1.1 + lamF * 0.8, cloud);
-      G_ = mix(G_, 0.03 + lamS * 1.1 + lamF * 0.9, cloud);
-      B_ = mix(B_, 0.03 + lamS * 1.1 + lamF * 1.0, cloud);
+      const dim = 1 - 0.55 * cold;
+      R_ = mix(R_, 0.03 + lamS * 1.1 + lamF * 0.8 * dim, cloud);
+      G_ = mix(G_, 0.03 + lamS * 1.1 + lamF * 0.9 * dim, cloud);
+      B_ = mix(B_, 0.03 + lamS * 1.1 + lamF * 1.0 * dim, cloud);
       // the cities, on the night side, and everywhere once the Sun is out
       const night = (1 - k.sun * smooth(-0.05, 0.14, ndl)) * k.lights * (1 - ice * 0.85) * (1 - cloud * 0.5);
       if (night > 0.001) {
