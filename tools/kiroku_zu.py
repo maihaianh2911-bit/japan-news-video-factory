@@ -1,0 +1,605 @@
+"""Maps and figures drawn in code for channel 6's documentary frame ("kiroku"): short clips (5 seconds at most) used
+beside the archive pictures, where a place, a route or a figure of the script is told. Python and Pillow only, as the
+engine; ffmpeg writes the clip.
+
+    python tools/kiroku_zu.py <spec.json> <out.mp4>            the clip
+    python tools/kiroku_zu.py <spec.json> <out.jpg> --at 2.5   one frame of it (to look at before the clip is made)
+    python tools/kiroku_zu.py land <out.json> --box 98,8,160,56 <ne_10m_land.geojson> [<ne_10m_minor_islands.geojson>]
+                                                               the coastlines of a region, from Natural Earth
+
+The spec says what is drawn ("kind") and is kept beside the clip (stories/media/<story>/<name>.zu.json), so that the
+clip can be made again at another length. The clip is asked for like a picture (a search "file:stories/media/<story>/
+<name>.mp4"), picked with "move": "hold" and a "note", and credited in <name>.credit.txt (the data or the drawing it
+is made from, then 「コードで描画」). Its content stands in the upper half of the frame (y 250-1020): the frame's
+label, the picture's note and the captions lie under that. "seconds" is the time the picture has on screen and a
+little more (a clip shorter than its place is slowed down).
+
+"kind": "chizu" (a map: a route sailed or marched, the way never made, the places named)
+    {"kind": "chizu", "seconds": 4.6, "land": "higashi-ajia",
+     "centre": [130.0, 30.3], "at": [540, 640], "km": 1500,          the point of the map at `at` (pixels), the
+                                                                      kilometres across the frame's width
+     "regions": [{"at": [131.0, 32.6], "name": "九州"}],              names printed faintly on the land or the sea
+     "places": [{"at": [131.8, 34.0], "name": "徳山沖", "sub": "4月6日 出撃", "side": "right"}],
+     "route": [[131.8, 34.0], [132.0, 33.3], ...],                    drawn in red from its first point to its last
+     "end": {"at": [128.07, 30.72], "name": "4月7日 沈没"},           a red cross where the route stops
+     "dash": [[128.07, 30.72], [127.8, 26.5]],                        the way never made, in gold dashes
+     "goal": {"at": [127.8, 26.5], "name": "沖縄", "side": "left"}}   a gold ring that beats from the first frame
+
+"kind": "sunpou" (a size, then a distance at the same scale: the ship shrinks to its true size beside its range)
+    {"kind": "sunpou", "seconds": 3.8, "picture": "stories/media/<story>/<profile>.png",   cut out, bow to the right
+     "length": {"label": "全長", "value": 263, "unit": "m"},
+     "range": {"label": "主砲の射程", "value": 40, "unit": "km", "tail": "超", "from": 1.6}}   seconds it starts at
+
+"kind": "kazu" (a count against another: 380 planes against none)
+    {"kind": "kazu", "seconds": 4.2, "rows": [{"label": "アメリカ軍機", "count": 380, "text": "約380機", "icon":
+     "plane", "colour": "#e2463a"}, {"label": "味方の戦闘機", "count": 0, "text": "0機"}]}
+
+The coastlines are Natural Earth's (public domain, naturalearthdata.com; 1:10m land and minor islands), cut to a
+region and thinned by the "land" command: tools/kiroku_zu/higashi-ajia.json holds East Asia and the western Pacific
+(98-160°E, 8-56°N: Japan, Korea, Manchuria, eastern China, Taiwan, the Philippines, the Marianas). Another region is
+made the same way from https://github.com/nvkelso/natural-earth-vector (geojson/ne_10m_land.geojson).
+"""
+import json
+import math
+import subprocess
+import sys
+from pathlib import Path
+
+from PIL import Image, ImageChops, ImageDraw, ImageFilter
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from news import render   # noqa: E402  (the faces of the frame)
+
+W, H, FPS = 1080, 1920, 30
+HERE = Path(__file__).resolve().parent / "kiroku_zu"
+NAVY, GOLD, RED, IVORY = (8, 13, 23), (220, 184, 108), (226, 70, 58), (244, 237, 221)
+SEA_TOP, SEA_FOOT = (28, 58, 92), (12, 26, 46)
+LAND, COAST = (214, 203, 170), (247, 240, 216)
+S = 2   # the lines are drawn twice as large and brought down: smooth edges
+
+
+def clamp(value, low=0.0, high=1.0):
+    return max(low, min(high, value))
+
+
+def ease(value):
+    value = clamp(value)
+    return value * value * (3 - 2 * value)
+
+
+def out_cubic(value):
+    return 1 - (1 - clamp(value)) ** 3
+
+
+def overshoot(value):
+    """0 to 1, a little past 1 on the way (a thing that pops in)."""
+    value = clamp(value)
+    return 1 + 1.6 * (value - 1) ** 3 + 0.6 * (value - 1) ** 2
+
+
+def serif(size):
+    return render.face_of("Serif", size, True)
+
+
+def display(size):
+    path = ROOT / "fonts" / "ShipporiMinchoB1-ExtraBold.ttf"
+    from PIL import ImageFont
+    return ImageFont.truetype(str(path), size) if path.exists() else serif(size)
+
+
+def gradient(top, foot, height=H, width=W):
+    column = Image.new("RGB", (1, height))
+    pixels = column.load()
+    for y in range(height):
+        share = y / max(1, height - 1)
+        pixels[0, y] = tuple(round(a + (b - a) * share) for a, b in zip(top, foot))
+    return column.resize((width, height))
+
+
+def label(draw, at, words, face, fill, anchor="lm", stroke=4, scale=S):
+    """A row of text with a dark navy outline, on a layer drawn `scale` times as large."""
+    draw.text((at[0] * scale, at[1] * scale), words, font=face, fill=fill, anchor=anchor,
+              stroke_width=stroke * scale, stroke_fill=NAVY)
+
+
+# ---------------------------------------------------------------- the coastlines of a region (Natural Earth)
+
+def clip_ring(ring, box):
+    """Sutherland-Hodgman: the ring cut to the box (west, south, east, north)."""
+    west, south, east, north = box
+
+    def cut(points, inside, cross):
+        out = []
+        for index, point in enumerate(points):
+            before = points[index - 1]
+            if inside(point):
+                if not inside(before):
+                    out.append(cross(before, point))
+                out.append(point)
+            elif inside(before):
+                out.append(cross(before, point))
+        return out
+
+    def at_x(x):
+        return lambda a, b: (x, a[1] + (b[1] - a[1]) * (x - a[0]) / (b[0] - a[0]))
+
+    def at_y(y):
+        return lambda a, b: (a[0] + (b[0] - a[0]) * (y - a[1]) / (b[1] - a[1]), y)
+
+    points = [tuple(point[:2]) for point in ring]
+    for inside, cross in ((lambda p: p[0] >= west, at_x(west)), (lambda p: p[0] <= east, at_x(east)),
+                          (lambda p: p[1] >= south, at_y(south)), (lambda p: p[1] <= north, at_y(north))):
+        points = cut(points, inside, cross)
+        if len(points) < 3:
+            return []
+    return points
+
+
+def thin(points, tolerance):
+    """Douglas-Peucker: the ring with the points that move it less than `tolerance` degrees taken out."""
+    if len(points) < 5:
+        return points
+    keep = [False] * len(points)
+    keep[0] = keep[-1] = True
+    stack = [(0, len(points) - 1)]
+    while stack:
+        first, last = stack.pop()
+        (ax, ay), (bx, by) = points[first], points[last]
+        dx, dy = bx - ax, by - ay
+        length = math.hypot(dx, dy) or 1e-12
+        far, where = 0.0, None
+        for index in range(first + 1, last):
+            px, py = points[index]
+            distance = abs(dy * (px - ax) - dx * (py - ay)) / length if length > 1e-9 else math.hypot(px - ax, py - ay)
+            if distance > far:
+                far, where = distance, index
+        if where is not None and far > tolerance:
+            keep[where] = True
+            stack += [(first, where), (where, last)]
+    return [point for point, kept in zip(points, keep) if kept]
+
+
+def land(out, box, sources, tolerance=0.004):
+    rings = []
+    for source in sources:
+        for feature in json.loads(Path(source).read_text(encoding="utf-8"))["features"]:
+            shape = feature["geometry"]
+            polygons = shape["coordinates"] if shape["type"] == "MultiPolygon" else [shape["coordinates"]]
+            for polygon in polygons:
+                ring = polygon[0]   # the outline; the few inland seas of the land layer are left filled
+                if (max(p[0] for p in ring) < box[0] or min(p[0] for p in ring) > box[2]
+                        or max(p[1] for p in ring) < box[1] or min(p[1] for p in ring) > box[3]):
+                    continue
+                ring = thin(clip_ring(ring, box), tolerance)
+                if len(ring) >= 3:
+                    rings.append([[round(x, 3), round(y, 3)] for x, y in ring])
+    rings.sort(key=len, reverse=True)
+    Path(out).write_text(json.dumps({"source": "Natural Earth 1:10m land and minor islands (public domain)",
+                                     "box": list(box), "rings": rings}, separators=(",", ":")), encoding="utf-8")
+    print(f"{out}: {len(rings)} outlines, {sum(len(ring) for ring in rings)} points")
+
+
+# ---------------------------------------------------------------- "chizu": a map
+
+class Map:
+    def __init__(self, spec):
+        self.lon, self.lat = spec["centre"]
+        self.cx, self.cy = spec.get("at", (W / 2, 640))
+        self.kmpp = spec["km"] / W   # kilometres a pixel
+        self.wide = math.cos(math.radians(self.lat)) * 111.32 / self.kmpp
+        self.tall = 110.57 / self.kmpp
+
+    def at(self, point):
+        return (self.cx + (point[0] - self.lon) * self.wide, self.cy - (point[1] - self.lat) * self.tall)
+
+    def base(self, spec):
+        """The sea, the lines of the globe, the land with its pale shore: drawn once."""
+        rings = json.loads((HERE / f"{spec.get('land', 'higashi-ajia')}.json").read_text(encoding="utf-8"))["rings"]
+        page = gradient(SEA_TOP, SEA_FOOT, H * S, W * S)
+        draw = ImageDraw.Draw(page, "RGBA")
+        west, east = self.lon - (self.cx + 40) / self.wide, self.lon + (W - self.cx + 40) / self.wide
+        north, south = self.lat + (self.cy + 40) / self.tall, self.lat - (H - self.cy + 40) / self.tall
+        step = 2 if spec["km"] < 2500 else 5 if spec["km"] < 6000 else 10
+        for lon in range(math.floor(west / step) * step, math.ceil(east) + 1, step):
+            x = self.at((lon, 0))[0] * S
+            draw.line((x, 0, x, H * S), fill=(255, 255, 255, 20), width=2)
+        for lat in range(math.floor(south / step) * step, math.ceil(north) + 1, step):
+            y = self.at((0, lat))[1] * S
+            draw.line((0, y, W * S, y), fill=(255, 255, 255, 20), width=2)
+        mask = Image.new("L", (W * S, H * S), 0)
+        pen = ImageDraw.Draw(mask)
+        shown = []
+        for ring in rings:
+            if (max(p[0] for p in ring) < west or min(p[0] for p in ring) > east
+                    or max(p[1] for p in ring) < south or min(p[1] for p in ring) > north):
+                continue
+            points = [(x * S, y * S) for x, y in map(self.at, ring)]
+            pen.polygon(points, fill=255)
+            shown.append(points)
+        # the shallow water along the shore: a pale halo round the land
+        halo = mask.filter(ImageFilter.GaussianBlur(26 * S // 2)).point(lambda level: round(min(255, level * 1.5) * 0.42))
+        page.paste(Image.new("RGB", page.size, (96, 150, 196)), (0, 0), halo)
+        ground = gradient(LAND, tuple(round(value * 0.86) for value in LAND), H * S, W * S)
+        page.paste(ground, (0, 0), mask)
+        # a soft shade inside the shore gives the land a little body
+        inner = ImageChops.subtract(mask, mask.filter(ImageFilter.GaussianBlur(9 * S // 2)))
+        page.paste(Image.new("RGB", page.size, (120, 108, 78)), (0, 0), inner.point(lambda level: round(level * 0.55)))
+        draw = ImageDraw.Draw(page, "RGBA")
+        for points in shown:
+            draw.line(points + points[:1], fill=(*COAST, 255), width=3, joint="curve")
+        face = serif(40 * S)
+        for region in spec.get("regions", ()):
+            x, y = self.at(region["at"])
+            colour = (104, 92, 62, 235) if region.get("on", "land") == "land" else (150, 184, 216, 200)
+            words, size = region["name"], region.get("size", 40)
+            face = serif(size * S)
+            tracking = region.get("tracking", 10) * S
+            width = sum(face.getlength(char) for char in words) + tracking * (len(words) - 1)
+            left = x * S - width / 2
+            for char in words:
+                draw.text((left, y * S), char, font=face, fill=colour, anchor="lm")
+                left += face.getlength(char) + tracking
+        return page.resize((W, H), Image.Resampling.LANCZOS)
+
+
+def along(points, share):
+    """The polyline up to `share` of its length, and its last point."""
+    lengths = [math.dist(a, b) for a, b in zip(points, points[1:])]
+    left = sum(lengths) * clamp(share)
+    out = [points[0]]
+    for (a, b), length in zip(zip(points, points[1:]), lengths):
+        if left >= length:
+            out.append(b)
+            left -= length
+            continue
+        if length > 0 and left > 0:
+            part = left / length
+            out.append((a[0] + (b[0] - a[0]) * part, a[1] + (b[1] - a[1]) * part))
+        break
+    return out
+
+
+def smooth(points, steps=10):
+    """A Catmull-Rom curve through the points: a route sailed, not a row of straight legs."""
+    if len(points) < 3:
+        return list(points)
+    padded = [points[0]] + list(points) + [points[-1]]
+    out = []
+    for p0, p1, p2, p3 in zip(padded, padded[1:], padded[2:], padded[3:]):
+        for step in range(steps):
+            t = step / steps
+            out.append(tuple(0.5 * ((2 * b) + (-a + c) * t + (2 * a - 5 * b + 4 * c - d) * t * t
+                                    + (-a + 3 * b - 3 * c + d) * t ** 3) for a, b, c, d in zip(p0, p1, p2, p3)))
+    return out + [points[-1]]
+
+
+def stroke(draw, points, fill, width):
+    if len(points) < 2:
+        return
+    scaled = [(x * S, y * S) for x, y in points]
+    draw.line(scaled, fill=fill, width=width * S, joint="curve")
+    radius = width * S / 2
+    for x, y in (scaled[0], scaled[-1]):
+        draw.ellipse((x - radius, y - radius, x + radius, y + radius), fill=fill)
+
+
+def dashes(draw, points, share, fill, width, dash=20, gap=15):
+    total = sum(math.dist(a, b) for a, b in zip(points, points[1:]))
+    done, shown = 0.0, total * clamp(share)
+    while done < shown:
+        start, end = done / total, min(done + dash, shown) / total
+        first = along(points, start)[-1]
+        piece = [first] + [point for point in along(points, end)[len(along(points, start)) - 1:]]
+        stroke(draw, piece if len(piece) > 1 else [first, along(points, end)[-1]], fill, width)
+        done += dash + gap
+
+
+def place_label(draw, at, entry, colour=IVORY, size=44, gap=22):
+    side = entry.get("side", "right")
+    name, sub = entry.get("name", ""), entry.get("sub", "")
+    x, y = at
+    anchor = {"right": "lm", "left": "rm", "above": "mb", "below": "mt"}[side]
+    dx, dy = {"right": (gap, 0), "left": (-gap, 0), "above": (0, -gap), "below": (0, gap)}[side]
+    if sub and side in ("right", "left"):
+        label(draw, (x + dx, y - 26), name, serif(size * S), colour, anchor)
+        label(draw, (x + dx, y + 24), sub, serif(30 * S), GOLD, anchor, stroke=3)
+    elif sub and side == "above":   # the name over its small row, both over the point
+        label(draw, (x, y - gap - 40), name, serif(size * S), colour, anchor)
+        label(draw, (x, y - gap), sub, serif(30 * S), GOLD, anchor, stroke=3)
+    elif sub:
+        label(draw, (x, y + gap), name, serif(size * S), colour, anchor)
+        label(draw, (x, y + gap + size + 12), sub, serif(30 * S), GOLD, anchor, stroke=3)
+    else:
+        label(draw, (x + dx, y + dy), name, serif(size * S), colour, anchor)
+
+
+def chizu(spec):
+    world = Map(spec)
+    base = world.base(spec)
+    seconds = spec["seconds"]
+    route = smooth([world.at(point) for point in spec.get("route", ())])
+    dash = [world.at(point) for point in spec.get("dash", ())]
+    sail = spec.get("sail", (0.35, min(seconds - 1.6, seconds * 0.62)))   # when the route starts and ends
+    reach = sail[1] if route else 0.3
+    top, foot = 0, min(H, int(spec.get("foot", 1240)))   # what moves stands above this line
+
+    def frame(moment):
+        layer = Image.new("RGBA", (W * S, (foot - top) * S), (0, 0, 0, 0))
+        draw = ImageDraw.Draw(layer)
+        for index, entry in enumerate(spec.get("places", ())):
+            shown = overshoot((moment - 0.05 - 0.12 * index) / 0.35)
+            if moment < 0.05 + 0.12 * index:
+                continue
+            x, y = world.at(entry["at"])
+            radius = 10 * shown
+            draw.ellipse(((x - radius - 4) * S, (y - radius - 4) * S, (x + radius + 4) * S, (y + radius + 4) * S),
+                         fill=NAVY)
+            draw.ellipse(((x - radius) * S, (y - radius) * S, (x + radius) * S, (y + radius) * S), fill=IVORY)
+            place_label(draw, (x, y), entry)
+        goal = spec.get("goal")
+        if goal:   # a gold ring that beats: where the route was meant to end
+            x, y = world.at(goal["at"])
+            beat = (moment % 1.2) / 1.2
+            for wave in (beat, (beat + 0.5) % 1.0):
+                radius = 16 + 44 * wave
+                draw.ellipse(((x - radius) * S, (y - radius) * S, (x + radius) * S, (y + radius) * S),
+                             outline=(*GOLD, round(220 * (1 - wave))), width=4 * S)
+            draw.ellipse(((x - 13) * S, (y - 13) * S, (x + 13) * S, (y + 13) * S), fill=NAVY)
+            draw.ellipse(((x - 9) * S, (y - 9) * S, (x + 9) * S, (y + 9) * S), fill=GOLD)
+            place_label(draw, (x, y), goal, colour=(255, 226, 150), size=52, gap=34)
+        if dash:
+            dashes(draw, dash, ease((moment - reach - 0.25) / 0.8), (255, 214, 120, 255), 7, dash=24, gap=15)
+        if route:
+            share = ease((moment - sail[0]) / max(0.1, sail[1] - sail[0]))
+            done = along(route, share)
+            stroke(draw, done, (*NAVY, 255), 15)
+            stroke(draw, done, (*RED, 255), 8)
+            x, y = done[-1]
+            if 0 < share < 1:   # the head of the route, while it is under way
+                draw.ellipse(((x - 15) * S, (y - 15) * S, (x + 15) * S, (y + 15) * S), fill=NAVY)
+                draw.ellipse(((x - 11) * S, (y - 11) * S, (x + 11) * S, (y + 11) * S), fill=(255, 255, 255))
+        end = spec.get("end")
+        if end and moment >= reach - 0.05:   # the red cross where it stops, its rings going out
+            x, y = world.at(end["at"])
+            age = moment - reach
+            for wave in (age / 1.1 % 1.0, (age / 1.1 + 0.5) % 1.0):
+                radius = 20 + 70 * wave
+                draw.ellipse(((x - radius) * S, (y - radius) * S, (x + radius) * S, (y + radius) * S),
+                             outline=(*RED, round(230 * (1 - wave) * clamp(age / 0.2))), width=5 * S)
+            arm = 26 * overshoot((age + 0.05) / 0.3)
+            for width, colour in ((17, NAVY), (9, (255, 92, 78))):
+                for sign in (1, -1):
+                    draw.line(((x - arm) * S, (y - arm * sign) * S, (x + arm) * S, (y + arm * sign) * S),
+                              fill=colour, width=width * S)
+            if age > 0.12:
+                place_label(draw, (x, y), {"side": "left", **end}, colour=(255, 120, 104), size=48, gap=46)
+        layer = layer.resize((W, foot - top), Image.Resampling.LANCZOS)
+        page = base.copy()
+        page.paste(layer, (0, top), layer)
+        return page
+
+    return frame
+
+
+# ---------------------------------------------------------------- "sunpou": a size, then a distance at its scale
+
+def count_text(value, shown):
+    number = value * shown
+    return f"{number:.0f}" if float(value).is_integer() else f"{number:.1f}"
+
+
+def big_figure(draw, cx, y, small, number, unit, tail="", fill=IVORY):
+    """「全長」 small in gold, then the figure big with its unit: centred on cx, its top at y (drawn S times)."""
+    label(draw, (cx, y), small, serif(50 * S), GOLD, "mt", stroke=3)
+    face, unit_face = display(168 * S), display(84 * S)
+    width = face.getlength(number) + unit_face.getlength(unit + tail) + 10 * S
+    left = cx * S - width / 2
+    base = (y + 76 + 150) * S
+    draw.text((left, base), number, font=face, fill=fill, anchor="ls", stroke_width=5 * S, stroke_fill=NAVY)
+    draw.text((left + face.getlength(number) + 10 * S, base), unit + tail, font=unit_face, fill=fill, anchor="ls",
+              stroke_width=4 * S, stroke_fill=NAVY)
+
+
+def sunpou(spec):
+    seconds = spec["seconds"]
+    art = Image.open(ROOT / spec["picture"]).convert("RGBA")
+    length, reach = spec["length"], spec.get("range")
+    turn = reach.get("from", seconds * 0.45) if reach else seconds + 1   # when the distance starts
+    waterline, left, right = 700, 60, 1020
+    sky = gradient((30, 52, 82), (58, 92, 128), waterline)
+    sea = gradient((20, 44, 72), SEA_FOOT, H - waterline)
+    base = Image.new("RGB", (W, H))
+    base.paste(sky, (0, 0))
+    base.paste(sea, (0, waterline))
+    glow = Image.new("L", (W, H), 0)   # a pale light low on the sky, over the horizon
+    ImageDraw.Draw(glow).ellipse((-200, waterline - 170, W + 200, waterline + 170), fill=120)
+    base.paste(Image.new("RGB", (W, H), (150, 178, 204)), (0, 0), glow.filter(ImageFilter.GaussianBlur(90)).crop((0, 0, W, H)))
+    base.paste(sea, (0, waterline))
+    ImageDraw.Draw(base).line((0, waterline, W, waterline), fill=(170, 196, 220), width=2)
+    full = right - left   # the ship across the frame at first
+    true = full   # its width once the distance is on the same scale
+    if reach:
+        metres = reach["value"] * (1000 if reach["unit"] == "km" else 1)
+        true = max(8.0, (right - left - 30) * length["value"] / metres)
+
+    def frame(moment):
+        page = base.copy()
+        out = ease((moment - turn) / 0.7)   # 0: the ship large; 1: the ship at the scale of its range
+        width = full * (true / full) ** out   # shrinking evenly to the eye
+        height = max(2, round(art.height * width / art.width))
+        ship = art.resize((max(2, round(width)), height), Image.Resampling.LANCZOS)
+        page.paste(ship, (left, waterline - height + max(1, round(height * 0.012))), ship)
+        layer = Image.new("RGBA", (W * S, 1240 * S), (0, 0, 0, 0))
+        draw = ImageDraw.Draw(layer)
+        if out < 1:   # the rule under the ship and its figure
+            grown = out_cubic((moment - 0.15) / 0.9)
+            fade = round(255 * (1 - ease((moment - turn) / 0.35)))
+            y = waterline + 64
+            end = left + width * grown
+            if grown > 0 and fade > 0:
+                draw.line((left * S, y * S, end * S, y * S), fill=(*GOLD, fade), width=5 * S)
+                for x in (left, end):
+                    draw.line((x * S, (y - 20) * S, x * S, (y + 20) * S), fill=(*GOLD, fade), width=5 * S)
+                text_layer = Image.new("RGBA", layer.size, (0, 0, 0, 0))
+                big_figure(ImageDraw.Draw(text_layer), W / 2, 262, length["label"],
+                           count_text(length["value"], grown), length["unit"], length.get("tail", ""))
+                if fade < 255:
+                    text_layer.putalpha(text_layer.getchannel("A").point(lambda level: level * fade // 255))
+                layer.alpha_composite(text_layer)
+        if reach and moment > turn + 0.3:   # the shell's way to the end of its range
+            flown = ease((moment - turn - 0.45) / 1.0)
+            start, target = left + true * 0.72, right - 30
+            peak = 120
+            points = [(start + (target - start) * step / 60, waterline - 8 - peak * 4 * (step / 60) * (1 - step / 60))
+                      for step in range(61)]
+            done = along(points, flown)
+            dashes(draw, done, 1.0, (*IVORY, 235), 5, dash=16, gap=12) if len(done) > 1 else None
+            x, y = done[-1]
+            if flown < 1:
+                draw.ellipse(((x - 11) * S, (y - 11) * S, (x + 11) * S, (y + 11) * S), fill=(255, 226, 150))
+            else:   # where it falls: rings on the water
+                age = moment - turn - 1.45
+                for wave in (age / 1.0 % 1.0, (age / 1.0 + 0.5) % 1.0):
+                    radius = 12 + 46 * wave
+                    draw.ellipse(((target - radius) * S, (waterline - radius * 0.45) * S, (target + radius) * S,
+                                  (waterline + radius * 0.45) * S), outline=(*RED, round(235 * (1 - wave))),
+                                 width=5 * S)
+            shown = ease((moment - turn - 0.3) / 0.25)
+            text_layer = Image.new("RGBA", layer.size, (0, 0, 0, 0))
+            pen = ImageDraw.Draw(text_layer)
+            big_figure(pen, W / 2, 262, reach["label"], count_text(reach["value"], out_cubic((moment - turn - 0.45) / 1.0)),
+                       reach["unit"], reach.get("tail", ""), fill=(255, 226, 150))
+            # the ship at its true size, named, a small gold mark pointing at it
+            mark = left + true / 2
+            pen.polygon([((mark - 12) * S, (waterline + 34) * S), ((mark + 12) * S, (waterline + 34) * S),
+                         (mark * S, (waterline + 14) * S)], fill=GOLD)
+            label(pen, (mark + 22, waterline + 26), spec.get("name", ""), serif(38 * S), IVORY, "lm", stroke=3)
+            # the rule of the distance under the water line
+            y = waterline + 96
+            pen.line(((left + true * 0.72) * S, y * S, (left + true * 0.72 + (target - start) * flown) * S, y * S),
+                     fill=(*GOLD, 255), width=5 * S)
+            for x in (start, start + (target - start) * flown):
+                pen.line((x * S, (y - 20) * S, x * S, (y + 20) * S), fill=(*GOLD, 255), width=5 * S)
+            if shown < 1:
+                text_layer.putalpha(text_layer.getchannel("A").point(lambda level: round(level * shown)))
+            layer.alpha_composite(text_layer)
+        layer = layer.resize((W, 1240), Image.Resampling.LANCZOS)
+        page.paste(layer, (0, 0), layer)
+        return page
+
+    return frame
+
+
+# ---------------------------------------------------------------- "kazu": a count against another
+
+def plane(draw, x, y, size, fill):
+    """A small aircraft seen from above, its nose down (coming at the ship)."""
+    s = size / 2
+    draw.polygon([(x, y + s), (x + s * 0.16, y + s * 0.35), (x + s, y + s * 0.02), (x + s, y - s * 0.2),
+                  (x + s * 0.16, y - s * 0.08), (x + s * 0.12, y - s * 0.72), (x + s * 0.42, y - s * 0.86),
+                  (x + s * 0.42, y - s), (x - s * 0.42, y - s), (x - s * 0.42, y - s * 0.86),
+                  (x - s * 0.12, y - s * 0.72), (x - s * 0.16, y - s * 0.08), (x - s, y - s * 0.2),
+                  (x - s, y + s * 0.02), (x - s * 0.16, y + s * 0.35)], fill=fill)
+
+
+def kazu(spec):
+    seconds = spec["seconds"]
+    rows = spec["rows"]
+    base = gradient((22, 40, 66), (10, 20, 36))
+    first = rows[0]
+    top = 430
+    room = 420 if len(rows) > 1 else 580              # the second row stands under the grid, above y 1020
+    columns = spec.get("columns")
+    if columns:
+        pitch = min(40, 990 // columns)
+    else:                                             # the largest icons whose grid stands in the room
+        pitch = next((size for size in range(40, 11, -1)
+                      if math.ceil(first["count"] / (990 // size)) * size <= room), 12)
+        columns = 990 // pitch
+    lines = math.ceil(first["count"] / columns)
+    grid_left = (W - columns * pitch) / 2 + pitch / 2
+    foot = top + lines * pitch
+    second = rows[1] if len(rows) > 1 else None
+    fill_time = spec.get("fill", min(2.2, seconds * 0.5))
+    colour = tuple(int(first.get("colour", "#e2463a")[i:i + 2], 16) for i in (1, 3, 5))
+
+    def frame(moment):
+        page = base.copy()
+        layer = Image.new("RGBA", (W * S, 1240 * S), (0, 0, 0, 0))
+        draw = ImageDraw.Draw(layer)
+        grown = out_cubic((moment - 0.1) / fill_time)
+        shown = round(first["count"] * grown)
+        for index in range(shown):
+            x = grid_left + (index % columns) * pitch
+            y = top + (index // columns) * pitch + pitch / 2
+            plane(draw, x * S, y * S, pitch * 0.78 * S, (*colour, 255))
+        label(draw, (60, 300), first["label"], serif(48 * S), IVORY, "lm", stroke=3)
+        text = first.get("text", "")
+        digits = "".join(char for char in text if char.isdigit())
+        counted = text.replace(digits, str(shown)) if digits else text
+        draw.text(((W - 60) * S, 330 * S), counted, font=display(120 * S), fill=(255, 120, 104), anchor="rs",
+                  stroke_width=5 * S, stroke_fill=NAVY)
+        if second:
+            arrive = ease((moment - 0.1 - fill_time - 0.15) / 0.4)
+            if arrive > 0:
+                band = Image.new("RGBA", layer.size, (0, 0, 0, 0))
+                pen = ImageDraw.Draw(band)
+                y = foot + 70
+                pen.line((60 * S, y * S, (W - 60) * S, y * S), fill=(*GOLD, 200), width=3 * S)
+                label(pen, (60, y + 80), second["label"], serif(48 * S), IVORY, "lm", stroke=3)
+                pen.text(((W - 60) * S, (y + 112) * S), second.get("text", str(second["count"])), font=display(120 * S),
+                         fill=IVORY, anchor="rs", stroke_width=5 * S, stroke_fill=NAVY)
+                if arrive < 1:
+                    band.putalpha(band.getchannel("A").point(lambda level: round(level * arrive)))
+                layer.alpha_composite(band)
+        layer = layer.resize((W, 1240), Image.Resampling.LANCZOS)
+        page.paste(layer, (0, 0), layer)
+        return page
+
+    return frame
+
+
+KINDS = {"chizu": chizu, "sunpou": sunpou, "kazu": kazu}
+
+
+def main(argv):
+    if argv and argv[0] == "land":
+        box = (98, 8, 160, 56)
+        rest = argv[1:]
+        if "--box" in rest:
+            where = rest.index("--box")
+            box = tuple(float(value) for value in rest[where + 1].split(","))
+            rest = rest[:where] + rest[where + 2:]
+        return land(rest[0], box, rest[1:])
+    at = None
+    if "--at" in argv:
+        where = argv.index("--at")
+        at = float(argv[where + 1])
+        argv = argv[:where] + argv[where + 2:]
+    if len(argv) != 2:
+        raise SystemExit(__doc__)
+    spec = json.loads(Path(argv[0]).read_text(encoding="utf-8"))
+    if spec.get("kind") not in KINDS:
+        raise SystemExit(f'{argv[0]}: "kind" is one of {", ".join(KINDS)}')
+    spec["seconds"] = min(5.0, float(spec.get("seconds", 4.5)))   # every picture at most 5 seconds on screen
+    frame = KINDS[spec["kind"]](spec)
+    out = Path(argv[1])
+    out.parent.mkdir(parents=True, exist_ok=True)
+    if at is not None:
+        frame(at).save(out, quality=92)
+        return print(out)
+    process = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
+                                "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-an", "-c:v", "libx264", "-crf", "18",
+                                "-preset", "slow", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(out)],
+                               stdin=subprocess.PIPE)
+    for number in range(round(spec["seconds"] * FPS)):
+        process.stdin.write(frame(number / FPS).convert("RGB").tobytes())
+    process.stdin.close()
+    if process.wait():
+        raise SystemExit("ffmpeg failed")
+    print(f"{out}: {spec['seconds']} s")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

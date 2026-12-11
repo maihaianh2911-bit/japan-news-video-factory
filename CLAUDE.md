@@ -213,7 +213,7 @@ hai, làm 昭和の物語 đi".
 | 3 | `[3. Sao Nhật A]` Japanese stars, cut from YouTube videos (the account out of beta) | news | `band` · `magazine`, `full` for a vertical source | cuts of the video the owner sends |
 | 4 | `[4. Sao Nhật B]` (the account's label) since 9/12/2026: a space explainer, at least 60 s, no ceiling | news | **`uchu`** (fixed 9/12/2026) | NASA/ESA/JAXA drawings and photographs, real photographs Claude searches; comparisons and animations Claude makes in code (`tools/space_pair.py`, `tools/uchu_anim/`); a script no photograph can show is drawn in code for the most part (the model video of 11/12/2026) |
 | 5 | `[5. Review hoạt hình A]` anime reviews | news | `band`, `full` | cuts of the video the owner sends |
-| 6 | `[6. Thế chiến 2]` (the account's label) since 9/12/2026: a calm documentary of history, at least 60 s | news | **`kiroku`** (9/12/2026) | real archive pictures Claude searches (`wiki:`, `jps:`, `web:`), each at most 5 s, fitting the words read |
+| 6 | `[6. Thế chiến 2]` (the account's label) since 9/12/2026: a calm documentary of history, at least 60 s | news | **`kiroku`** (9/12/2026) | real archive pictures Claude searches (`wiki:`, `jps:`, `web:`), each at most 5 s, fitting the words read; maps and figures Claude draws in code (`tools/kiroku_zu.py`, trial of 11/12/2026) |
 | 7 | `[7. Truyện bảng tin]` a story told on a thread board | news | **`bbs`** (new) | nothing: the board is drawn by the machine |
 | 8 | `[8. Chuyện người nổi tiếng thế giới]` since 9/12/2026: the true story of a real person known around the world, told in the third person | **remix** | `PersonFrame.tsx` of the `doodle` kit (`doodle/stories/<name>/story.json`) | real photographs of the person, Claude searches |
 | 9 | `[9. Chuyện thật ít người biết 3選]` | news | `showa` (block 9) | real photographs Claude searches |
@@ -401,19 +401,21 @@ picture fills the screen, a little darker, its corners and its foot in dark navy
 gold-ruled tag at the top right; the scene's `headline` in a red label (about y 1090); what the picture shows, the
 picture's `"note"` (24 characters at most, Claude writes it with the picks: `熊本城（1874年）`), small at the left after
 a gold bar; the captions whole in a dark navy box, bold mincho, the `keywords` in gold (about y 1400, clear of the app's
-text at the foot). **The first scene is the title card**, there from the first frame: its `headline` the question (2
+text at the foot). **The first scene is the title card**, there from the first frame (for about 5 seconds since the
+trial of 11/12/2026: under the example): its `headline` the question (2
 rows, `\n`; its keywords red), the `kicker` small and spaced in gold, the `masthead` very big, a gold rule, the
 scene's `era` spaced in gold under it; no `"quote"` needed. **A scene with a `value`** opens on a card over its
 darkened picture for its first 3 seconds, with the hit on the sound: the `value` big (gold when it holds a figure,
 ivory when it is a name), the `evidence` spaced in gold under a red rule; its year and its label come after it. A
 line `"quote": true` is printed big in the middle instead of the caption (not in a scene with a value). A face stays
-above 0.36 of the height on the first picture (the title starts at y 700) and above 0.54 on the others (the label):
+above 0.36 of the height on the first two pictures (the title starts at y 700) and above 0.54 on the others (the label):
 the preview warns. **Since 11/12/2026** (owner, with the Yamato script of issue #203 and the sample again: "phần hình
 ảnh làm cho đẹp hơn, sáng hơn, nhanh hơn"): the pictures are no longer darkened (only the navy of the corners and the
 foot stays, lighter), a picture every 2.5–3 seconds or so; a scene after the title card may have no `headline` (no red
 label, as many shots of the sample); and **a scene with `"points"` is the summary** of the sample
-(「満州国が13年で終わった3つの理由」): its picture out of focus and dark, its `headline` in gold on top, 1–3 cards side by
-side (`"<title>｜<small text>"`, the title 12 characters at most, `\n` breaks it, the small text 24), each coming in
+(「満州国が13年で終わった3つの理由」): its picture out of focus behind them, its `headline` in gold on top, 1–3 cards
+(`"<title>｜<small text>"`, the title 12 characters at most, the small text 24; side by side until the trial of
+11/12/2026, rows one under the other since: under the example), each coming in
 as the voice reaches its line (the last lines of the scene, one a card). Scenes of 1–3 lines; **every picture at most 5 seconds** (a scene read longer has two or more; up to 8 a scene in this frame, so that the title card, which holds the hook, can change its picture every 2.5–3 s: `python -m news.custom`) **and
 showing what its words say** (the person, the place, the event named while it is on screen: owner, 9/12/2026, "ảnh phù
 hợp với ý"); the video goes back into black at its end.
@@ -428,6 +430,50 @@ hợp với ý"); the video goes back into black at its end.
   {"label": "田原坂", "era": "1877年3月", "value": "約32万発", "evidence": "政府軍が1日に撃った弾",
    "headline": "17昼夜の激戦", "lines": ["政府軍が1日に撃った弾は、およそ32万発。"]}]}
 ```
+- **The trial of 11/12/2026, `2026-12-11-thu-kiroku-yamato`** (owner, asked what could be better on #203, of Claude's
+  four points: "Cả 4, sau đó làm thử 15s"; the trial is about 23 s, as the three sentences of the summary alone take
+  10). The changes are in the engine since that day and **wait for the owner's word on the trial**; what the owner
+  changes on it is written here.
+  1. **The title card stays about 5 seconds**, not the whole first scene (17 s on #203): it goes as the voice reaches
+     a new line, when one starts within a second and a half of second 5 (`KIROKU_TITLE_SECONDS`), and the first scene
+     goes on in the usual frame: the year tag, the pictures with their notes, the captions, no red label (its
+     `headline` was the question on the card). An opening scene under 7 seconds keeps the card to its end (#198). The
+     first two pictures stand under the card: their faces stay above 0.36 of the height.
+  2. **Maps and figures drawn in code, 3–4 a video**, where a place, a route or a figure of the script is told (as
+     channel 4's animations): `python tools/kiroku_zu.py <spec.json> <out.mp4>` (`--at <seconds>` writes one frame to
+     look at; about 20 s a clip; Python and Pillow, nothing to install). Three kinds: `chizu`, a map (the coast of
+     Natural Earth, a route drawn in red as it was made, a red cross where it stops, the way never made in gold
+     dashes, the places named); `sunpou`, a size and then a distance at the same scale (the ship's profile under a
+     rule that counts to 263 m, then shrunk to its true size beside the 40 km of its guns); `kazu`, a count against
+     another (380 planes against none; written, not yet shown to the owner). Each clip at most 5 s, kept as
+     `stories/media/<story>/<name>.mp4` with its spec (`<name>.zu.json`) and `<name>.credit.txt` (the data or the
+     drawing it is made from, then 「コードで描いた…」), asked for as `file:…mp4`, picked with `"move": "hold"` and a
+     `note`. Its content stands in the upper half (y 250–1020), clear of the label, the note and the captions. **The
+     words on a map are places and dates that are true and checked** (the Yamato sailed from 徳山沖 on 6 April 1945,
+     not from 呉; she sank at 30°43′N 128°04′E), a route is drawn roughly and its credit says so (航路は概略), and a
+     figure shows the script's own numbers: no comparison the script does not make. The archive pictures stay the
+     most of the video. Another region of the world: `python tools/kiroku_zu.py land <out.json> --box w,s,e,n
+     <ne_10m_land.geojson>` (Natural Earth, from GitHub); `tools/kiroku_zu/higashi-ajia.json` holds East Asia and the
+     western Pacific.
+  3. **A picture comes in with its line**: `"line": <n>` in a pick (the lines of the scene counted from 0) starts that
+     picture as the voice reaches that line; the pictures between two such share the time between them, and a scene
+     without any shares its time equally, as before. For every clip drawn in code (it starts with the words it
+     shows) and for the pictures of the summary; the lines named rise with the pictures (`python -m news.custom`).
+  4. **The summary is larger and lighter**: its 1–3 cards are rows across the frame, one under the other (1000×204
+     each; until then side by side, 311 px wide, their small text at 24 px), each with the picture of its reason at
+     its head, its number on a gold tab, its title at up to 72 px on one row (the `\n` of the story is no longer
+     needed and does no harm) and its small text at up to 42 px; the picture behind them is out of focus, no longer
+     dark. **The last pictures of the scene are the heads of the rows, one a row, in their order** (four lines and
+     four pictures: the first picture stands behind the opening line; fewer pictures than rows: the rows carry their
+     number in a gold ring and no picture). Pick for each row a wide picture that shows its reason, and give it the
+     `"line"` of its sentence.
+  5. **The tools**: `python tools/kiroku_high.py <in.jpg> stories/media/<story>/<name>.jpg` sets a wide photograph
+     high across the frame over a ground made of itself (`--ground mirror`: a ship on the sea under the title card),
+     so that it fills the frame clear of the label and the captions, and prints the search and the pick (the fourteen
+     compositions of #203 were made this way by hand). And a story may carry `"review": "<passed>/<pictures>"`, the
+     record of the picture review: `python -m news.custom` refused the key that "The tools of every channel" tells
+     Claude to write (the first render of #203 failed on it); it now takes it and warns when it does not count every
+     pick.
 
 **`uchu` — channel 4 (fixed on 9/12/2026; the video drawn in code on 11/12/2026).** The look of the two space shorts the owner sent: a black starfield; a picture
 that fills the frame, or a planet shown whole (`"fit": "contain"`) floating on the sky, its edges melting into it;
@@ -952,7 +998,8 @@ own channel's block only** (common rule 4), and `DA-LAM.md` before a story is pr
   - faces: the preview's warnings (`news/faces.py`), `tools/mask_faces.py` to cover a face that must not be seen (a
     private person's child, a stranger in the front), `bash tools/setup_session.sh cut` and rembg to cut a person out of
     a photograph;
-  - the review: `tools/review_picks.py`, then `"review": "<n>/<n>"`; after the render, one look at a frame a second
+  - the review: `tools/review_picks.py`, then `"review": "<n>/<n>"` (pictures passed / pictures picked; `python -m
+    news.custom` takes the key since 11/12/2026 and warns when it does not count every pick); after the render, one look at a frame a second
     (common rule 26);
   - the caption: `python -m news.captions captions/<name>.txt`; the story: `python -m news.custom stories/<name>.json`;
   - the issue: `tools/video_issue.py <channel> …`; the channel before the render and at the delivery:
@@ -1487,7 +1534,11 @@ videos by their frame and by the name in the seal:
 - `"style": "kiroku"` (9/12/2026, channel 6; "What the script side pushes" says what a story carries): the `nazo`
   frame underneath (`layout` "nazo", flag `kiroku`); `kiroku_layout`, `kiroku_title`, `kiroku_card`, `kiroku_grade`,
   `draw_kiroku_caption`, `draw_kiroku_quote` in `news/render.py`; a picture's `"note"` (`Photo.note`) is drawn by
-  `Scene.render`, the card of a scene with a value too (`Scene.card`). `tools/encode_test.py` encodes it.
+  `Scene.render`, the card of a scene with a value too (`Scene.card`). `tools/encode_test.py` encodes it. Since the
+  trial of 11/12/2026: the title card is two "title" parts that `Scene.render` takes off after `Scene.title_amount`
+  says so; `Scene.lengths` starts a picture with the line its pick names (`Photo.line`, `Scene.line_moment`); the
+  summary's rows are `kiroku_point_card` (their pictures: `kiroku_point_photos`) over `kiroku_backdrop`;
+  `tools/kiroku_zu.py` draws the maps and figures, `tools/kiroku_high.py` sets a wide picture high in the frame.
 - `"style": "uchu"` (9/12/2026, channel 4; "What the script side pushes" says what a story carries): the `nazo` frame
   underneath (`layout` "nazo", flag `uchu`), no colour grade; `starfield`, `uchu_whole` (a whole picture over the sky,
   the lighter of the two, its edges feathered), `uchu_tag`, `uchu_label`, `uchu_layout` in `news/render.py`; a

@@ -1,0 +1,4 @@
+{"kind": "sunpou", "seconds": 3.9,
+ "picture": "stories/media/2026-12-11-thu-kiroku-yamato/yamato-sokumen.png", "name": "大和",
+ "length": {"label": "全長", "value": 263, "unit": "m"},
+ "range": {"label": "主砲の射程", "value": 40, "unit": "km", "tail": "超", "from": 1.6}}

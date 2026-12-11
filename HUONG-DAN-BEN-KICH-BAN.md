@@ -273,6 +273,8 @@ giây trở lên, không giới hạn trên** (chủ kênh, 11/12/2026: *"Trên 
 - **Cảnh 1 là thẻ tiêu đề**, hiện ngay từ khung hình đầu: `headline` là câu hỏi của video (2 dòng, xuống dòng bằng
   `\n`; từ nào có trong `keywords` thì tô đỏ), `kicker` là dòng vàng nhỏ (tối đa khoảng 10 chữ), `masthead` là tên
   sự kiện viết rất to (tối đa 12 chữ), `era` là năm, viết giãn chữ màu vàng dưới tên. Cảnh 1 không cần `"quote"`.
+  **Từ bản thử 11/12/2026** thẻ tiêu đề chỉ đứng khoảng 5 giây đầu rồi nhường chỗ cho khung thường (ô năm, ảnh, phụ
+  đề), dù cảnh 1 dài bao nhiêu câu; cảnh 1 ngắn dưới 7 giây thì thẻ đứng đến hết cảnh. Bên kịch bản không phải đổi gì.
 - **Mỗi cảnh sau**: `era` (năm hoặc tháng, hiện trong ô viền vàng ở góc phải trên), `headline` (nhãn đỏ giữa màn
   hình, ngắn: khoảng 14 chữ một dòng, tối đa 2 dòng), `lines` (1–3 câu: cảnh ngắn thì ảnh đổi nhanh).
 - **Cảnh có `value`** mở bằng một thẻ lớn trong 3 giây đầu (có tiếng "dằn"): `value` là con số (in vàng: `約32万発`)
@@ -286,8 +288,11 @@ giây trở lên, không giới hạn trên** (chủ kênh, 11/12/2026: *"Trên 
 - **Cảnh tổng kết "3 lý do"** (từ 11/12/2026, như cuối video mẫu 「満州国が13年で終わった3つの理由」): thêm `"points"`
   vào cảnh, 1–3 thẻ, mỗi thẻ viết `"<tên lý do>｜<dòng nhỏ>"` (tên tối đa 12 chữ, có thể tự xuống dòng bằng `\n`;
   dòng nhỏ tối đa 24 chữ, có thể bỏ). `headline` của cảnh là tiêu đề vàng ở trên (`戦艦大和が沈んだ3つの理由`). Thẻ hiện
-  song song, lần lượt từng thẻ đúng lúc giọng đọc tới câu của nó: các câu cuối của cảnh, mỗi câu một thẻ (câu đầu là
-  câu hỏi). Ví dụ (phiếu #203):
+  lần lượt, từng thẻ đúng lúc giọng đọc tới câu của nó: các câu cuối của cảnh, mỗi câu một thẻ (câu đầu là
+  câu hỏi). **Từ bản thử 11/12/2026** các thẻ là những hàng ngang xếp chồng từ trên xuống (trước đó đứng song song,
+  chữ quá nhỏ): mỗi hàng có ảnh của lý do đó ở đầu, số thứ tự trên nền vàng, tên lý do in to trên một dòng (không cần
+  `\n` nữa, có cũng không sao) và dòng nhỏ bên dưới; ảnh nền phía sau chỉ mờ đi, không còn tối. Ảnh của từng hàng do
+  Claude chọn. Ví dụ (phiếu #203):
   ```json
   {"label": "3つの理由", "era": "まとめ", "headline": "戦艦大和が沈んだ3つの理由",
    "points": ["時代遅れの\n戦術｜大艦巨砲の時代は終わっていた", "護衛ゼロの\n出撃｜味方の戦闘機が一機もなかった",
@@ -299,6 +304,18 @@ giây trở lên, không giới hạn trên** (chủ kênh, 11/12/2026: *"Trên 
 - Claude thêm phần còn lại: ảnh (mỗi ảnh **tối đa 5 giây** và **khớp với ý câu đang đọc**: đúng người, đúng nơi, đúng
   trận được nhắc tới; khoảng 30 ảnh cho 90 giây, không ảnh nào dùng hai lần), tên
   ảnh in nhỏ ở góc trái (`"note"`, ví dụ `熊本城（1874年）`) và nhạc piano nhẹ.
+- **Bản thử 11/12/2026, `stories/2026-12-11-thu-kiroku-yamato.json`** (chủ kênh, khi Claude nêu 4 điểm có thể làm tốt
+  hơn ở video #203: *"Cả 4, sau đó làm thử 15s"*). Bốn thay đổi đã có trong máy và **đang chờ chủ kênh duyệt trên bản
+  thử**; bên kịch bản không phải viết thêm gì cho chúng:
+  1. thẻ tiêu đề chỉ đứng khoảng 5 giây (ở trên);
+  2. **bản đồ và hình so sánh do Claude vẽ bằng code**, 3–4 đoạn một video, mỗi đoạn tối đa 5 giây, ở chỗ kịch bản
+     nói về một nơi, một đường đi hay một con số: bản đồ có đường đi vẽ dần (`chizu`), kích thước rồi khoảng cách cùng
+     tỉ lệ (`sunpou`: con tàu 263 mét bên cạnh tầm bắn 40 km), số lượng bên này so với bên kia (`kazu`). Hình chỉ dùng
+     **đúng con số và địa danh có trong kịch bản**, không tự thêm phép so sánh nào; địa danh và ngày tháng ghi trên bản
+     đồ được Claude kiểm tra lại; đường đi vẽ ước lượng và ghi rõ như vậy trong `credits.txt`. Ảnh tư liệu vẫn là phần
+     chính của video. Kịch bản càng có số liệu và địa danh cụ thể thì càng có chỗ để vẽ;
+  3. ảnh vào đúng lúc giọng đọc tới câu của nó (Claude ghi `"line"` trong phần chọn ảnh);
+  4. cảnh tổng kết to hơn, sáng hơn (ở trên).
 
 ### 3.8 Kênh 4 — `uchu` (khoa học vũ trụ, chốt ngày 9/12/2026; cách dựng "vẽ bằng code" chốt ngày 11/12/2026)
 

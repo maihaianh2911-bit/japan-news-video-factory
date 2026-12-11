@@ -586,7 +586,13 @@ KIROKU_GOLD, KIROKU_RED, KIROKU_IVORY, KIROKU_NAVY = "#dcb86c", "#c62f2b", "#f4e
 KIROKU_ERA = (W - 54, 196)
 KIROKU_LABEL_Y, KIROKU_NOTE_Y, KIROKU_CAPTION_Y, KIROKU_CAPTION = 1088, 1196, 1396, 62
 KIROKU_CARD_SECONDS = 3.0
-KIROKU_SUMMARY_Y, KIROKU_POINT_Y, KIROKU_POINT_H, KIROKU_POINT_GAP = 650, 710, 420, 24   # the summary (11/12/2026)
+# the summary (11/12/2026): the foot of its headline; its cards, rows one under the other since the trial of
+# 11/12/2026 (their top, their size, the gap between two, the width of the picture at the head of a row)
+KIROKU_SUMMARY_Y, KIROKU_POINT_Y, KIROKU_POINT_W, KIROKU_POINT_H, KIROKU_POINT_GAP = 566, 612, 1000, 204, 22
+KIROKU_POINT_PICTURE = 300
+# the title card of the first scene: about how long it stays, how long it takes to go (trial of 11/12/2026: on the
+# first two videos it stayed for the whole first scene, 17 seconds on the Yamato video)
+KIROKU_TITLE_SECONDS, KIROKU_TITLE_OUT = 5.0, 0.4
 KIROKU_HOOK_LINE, KIROKU_LINE = 0.36, 0.54
 # "uchu": the purple tag of the kicker (its top), the top of the big label (a picture's note, a scene's value), the
 # middle of the hook (share of the height), the size of the captions, the red of the keywords
@@ -1683,14 +1689,24 @@ def kiroku_card(beat):
 
 @lru_cache(maxsize=8)
 def kiroku_backdrop_shade(size):
-    shade = Image.new("RGBA", size, (*KIROKU_NAVY, 120))
+    """A light navy veil over the summary's picture, deeper behind its headline and its rows."""
+    width, height = size
+    column = Image.new("L", (1, height), 0)
+    pixels = column.load()
+    top, foot = KIROKU_SUMMARY_Y - 170, KIROKU_POINT_Y + 3 * (KIROKU_POINT_H + KIROKU_POINT_GAP) + 40
+    for y in range(height):
+        inside = clamp((y - top) / 140, 0.0, 1.0) * clamp((foot - y) / 140, 0.0, 1.0)
+        pixels[0, y] = round(40 + 70 * ease(inside))
+    shade = Image.new("RGBA", size, (*KIROKU_NAVY, 255))
+    shade.putalpha(column.resize(size, Image.Resampling.BILINEAR))
     return shade
 
 
 def kiroku_backdrop(picture):
-    """The summary's page: its picture out of focus and dark, as the sample's (the cards stand over it)."""
-    small = picture.convert("RGB").resize((picture.width // 6, picture.height // 6), Image.Resampling.BILINEAR)
-    small = ImageEnhance.Brightness(small.filter(ImageFilter.GaussianBlur(7))).enhance(0.55)
+    """The summary's page: its picture out of focus behind the rows. (Until the trial of 11/12/2026 it was darkened
+    to 0.55 under a navy veil of 120: nearly black on the Yamato video.)"""
+    small = picture.convert("RGB").resize((picture.width // 5, picture.height // 5), Image.Resampling.BILINEAR)
+    small = ImageEnhance.Brightness(small.filter(ImageFilter.GaussianBlur(5))).enhance(0.92)
     page = small.resize(picture.size, Image.Resampling.BICUBIC).convert("RGBA")
     page.alpha_composite(kiroku_backdrop_shade(picture.size))
     return page.convert("RGB")
@@ -1702,67 +1718,104 @@ def kiroku_summary_title(draw, words, size):
     step = size + 18
     y = KIROKU_SUMMARY_Y - step * len(rows)
     for index, row in enumerate(rows):
-        draw.text((W / 2, y + index * step), row, font=font(size), fill=KIROKU_GOLD, anchor="mt")
+        draw.text((W / 2, y + index * step), row, font=font(size), fill="#f2d48a", anchor="mt",
+                  stroke_width=3, stroke_fill=KIROKU_NAVY)
     draw.rectangle((W / 2 - 80, KIROKU_SUMMARY_Y + 4, W / 2 + 80, KIROKU_SUMMARY_Y + 7), fill=KIROKU_RED)
 
 
-def kiroku_point_card(number, point, width):
-    """One card of the summary: its number in a gold ring, its title in white, its small text in pale gold."""
+def cover(image, width, height, x=0.5, y=0.5):
+    """The picture filling a box of width x height, placed by x and y (0 to 1) within the room left."""
+    iw, ih = image.size
+    scale = max(width / iw, height / ih)
+    cw, ch = min(iw, width / scale), min(ih, height / scale)
+    left, top = max(0.0, (iw - cw) * clamp(x, 0, 1)), max(0.0, (ih - ch) * clamp(y, 0, 1))
+    return image.resize((width, height), Image.Resampling.LANCZOS, box=(left, top, left + cw, top + ch))
+
+
+def kiroku_point_card(number, point, photo=None):
+    """One card of the summary, a row across the frame: at its head the picture of its reason with its number on a
+    gold tab (without a picture, the number in a gold ring), then its title big in white, a short red rule and its
+    small text in pale gold. (Until the trial of 11/12/2026 the cards stood side by side, 311 px wide each: their
+    small text came out at 24 px, hard to read on a phone.)"""
     title, _, note = (value.strip() for value in point.partition("｜"))
-    layer = Image.new("RGBA", (width + 60, KIROKU_POINT_H + 60), (0, 0, 0, 0))
+    width, height = KIROKU_POINT_W, KIROKU_POINT_H
+    layer = Image.new("RGBA", (width + 60, height + 60), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
-    box = (30, 30, 30 + width - 1, 30 + KIROKU_POINT_H - 1)
-    draw.rectangle(box, fill=(16, 26, 44, 236), outline=(220, 184, 108, 140), width=2)
-    soft = layer.getchannel("A").filter(ImageFilter.GaussianBlur(12)).point(lambda level: round(level * 0.55))
+    box = (30, 30, 30 + width - 1, 30 + height - 1)
+    draw.rectangle(box, fill=(14, 23, 40, 242))
+    soft = layer.getchannel("A").filter(ImageFilter.GaussianBlur(12)).point(lambda level: round(level * 0.6))
     shadow = Image.new("RGBA", layer.size, (0, 0, 0, 0))
     shadow.putalpha(ImageChops.offset(soft, 0, 8))
     layer = Image.alpha_composite(shadow, layer)
     draw = ImageDraw.Draw(layer)
-    draw.rectangle(box, fill=(16, 26, 44, 236), outline=(220, 184, 108, 140), width=2)
-    cx, y = 30 + width / 2, 30 + 30
-    draw.ellipse((cx - 34, y, cx + 34, y + 68), outline=KIROKU_GOLD, width=3)
-    draw.text((cx, y + 35), str(number), font=face_of("Serif", 40, True), fill=KIROKU_GOLD, anchor="mm")
-    y += 68 + 34
-    if "\n" in title:   # the rows as the story breaks them (「時代遅れの\n戦術」)
-        size = next((size for size in range(54, 35, -2)
-                     if max(font(size).getlength(row) for row in title.splitlines()) <= width - 40), 36)
-        words = title
+    if photo is not None:
+        art = cover(photo.image.convert("RGB"), KIROKU_POINT_PICTURE, height, *photo.focus)
+        layer.paste(ImageEnhance.Contrast(art).enhance(1.05), (30, 30))
+        draw.rectangle((30, 30, 30 + 64, 30 + 64), fill=KIROKU_GOLD)
+        draw.text((30 + 32, 30 + 31), str(number), font=face_of("Serif", 44, True), fill=KIROKU_NAVY, anchor="mm")
+        left = 30 + KIROKU_POINT_PICTURE + 36
     else:
-        words, size = fit(title, width - 44, 54, 3, smallest=36)
-    for row in words.splitlines():
-        draw.text((cx, y), row, font=font(size), fill="#ffffff", anchor="mt")
-        y += size + 14
+        cx, cy = 30 + 92, 30 + height / 2
+        draw.ellipse((cx - 42, cy - 42, cx + 42, cy + 42), outline=KIROKU_GOLD, width=3)
+        draw.text((cx, cy - 1), str(number), font=face_of("Serif", 48, True), fill=KIROKU_GOLD, anchor="mm")
+        left = 30 + 184
+    draw.rectangle(box, outline=(220, 184, 108, 190), width=2)
+    room = 30 + width - 30 - left
+    # the title on one row when it stands there at 48 px or more (the story's own break is for narrow cards), else
+    # on two
+    words, size = fit(title.replace("\n", ""), room, 72, 1, smallest=48)
+    if "\n" in words:
+        words, size = fit(title.replace("\n", ""), room, 56, 2, smallest=40)
+    rows = words.splitlines()
+    small_rows, small = [], 0
     if note:
-        y += 10
-        draw.rectangle((cx - 36, y, cx + 36, y + 2), fill=KIROKU_RED)
-        y += 24
-        words, size = fit(note, width - 50, 32, 4, smallest=24)
-        face = face_of("Serif", size, True)
-        for row in words.splitlines():
-            draw.text((cx, y), row, font=face, fill="#dccb9e", anchor="mt")
-            y += size + 10
+        small_words, small = fit(note, room, 42, 2, smallest=28)
+        small_rows = small_words.splitlines()
+    block = len(rows) * (size + 10) - 10
+    if small_rows:
+        block += 18 + 3 + 18 + len(small_rows) * (small + 10) - 10
+    y = 30 + (height - block) / 2 - 4
+    for row in rows:
+        draw.text((left, y), row, font=font(size), fill="#ffffff", anchor="lt")
+        y += size + 10
+    if small_rows:
+        y += 8
+        draw.rectangle((left + 2, y, left + 74, y + 3), fill=KIROKU_RED)
+        y += 3 + 18
+        face = face_of("Serif", small, True)
+        for row in small_rows:
+            draw.text((left, y), row, font=face, fill="#e6d3a0", anchor="lt")
+            y += small + 10
     return layer
 
 
-def kiroku_points(points):
-    """The cards of the summary side by side under its title: (card, where) for each."""
-    count = len(points)
-    width = min(330, (980 - (count - 1) * KIROKU_POINT_GAP) // count)
-    left = (W - (count * width + (count - 1) * KIROKU_POINT_GAP)) // 2
-    return [(kiroku_point_card(number, point, width), (left + (number - 1) * (width + KIROKU_POINT_GAP) - 30,
-                                                       KIROKU_POINT_Y - 30))
+def kiroku_point_photos(points, photos):
+    """The pictures at the head of the summary's rows: the last pictures of the scene, one a row, in their order
+    (the scene's first picture then stands behind its opening line); none when the scene has fewer pictures than
+    rows."""
+    count = len(points or ())
+    return list(photos[len(photos) - count:]) if count and len(photos) >= count else [None] * count
+
+
+def kiroku_points(points, photos=()):
+    """The cards of the summary, rows one under the other below its title: (card, where) for each."""
+    photos = list(photos) + [None] * len(points)
+    left = (W - KIROKU_POINT_W) // 2
+    return [(kiroku_point_card(number, point, photos[number - 1]),
+             (left - 30, KIROKU_POINT_Y - 30 + (number - 1) * (KIROKU_POINT_H + KIROKU_POINT_GAP)))
             for number, point in enumerate(points, 1)]
 
 
-def kiroku_layout(beat, release, has_photo, first):
-    """The "kiroku" frame. Fixed parts (there from the first frame): the title card of the first scene. Then the year
-    tag (wiped in) and the red label (rising in); a scene with a value first shows its card (a part of its own, drawn
-    by Scene.render for its first seconds), and its year and label come after it."""
+def kiroku_layout(beat, release, has_photo, first, photos=()):
+    """The "kiroku" frame. The title card of the first scene, there from the first frame ("title" parts:
+    Scene.render takes them off after about KIROKU_TITLE_SECONDS). Then the year tag (wiped in) and the red label
+    (rising in); a scene with a value first shows its card (a part of its own, drawn by Scene.render for its first
+    seconds), and its year and label come after it. `photos`: the scene's pictures (the heads of a summary's rows)."""
     image = kiroku_page().copy() if not has_photo else Image.new("RGB", (W, H), KIROKU_NAVY)
     parts = []
     if first:
-        parts.append(("fixed", kiroku_title_shade(), (0, 0), 0))
-        parts.append(("fixed", kiroku_title(beat, release), (0, 0), 0))
+        parts.append(("title", kiroku_title_shade(), (0, 0), 0))
+        parts.append(("title", kiroku_title(beat, release), (0, 0), 0))
     if beat.value:
         parts.append(("card", kiroku_card(beat), (0, 0), 0))
     if beat.era and not first:
@@ -1773,7 +1826,8 @@ def kiroku_layout(beat, release, has_photo, first):
         if beat.headline:
             words, size = fit(beat.headline, 960, 64, 2, smallest=46)
             parts.append(piece("row", lambda d: kiroku_summary_title(d, words, size), 1))
-        parts += [("point", card, at, order) for order, (card, at) in enumerate(kiroku_points(beat.points))]
+        heads = kiroku_point_photos(beat.points, list(photos))
+        parts += [("point", card, at, order) for order, (card, at) in enumerate(kiroku_points(beat.points, heads))]
     elif beat.headline and not first:
         words, size = fit(beat.headline, 880, 60, 2, smallest=44)
         parts.append(piece("row", lambda d: kiroku_label(d, words, size), 1))
@@ -2754,12 +2808,14 @@ class Scene:
         self.arrival = 0.0 if not index else CUT_SECONDS[beat.cut] if beat.cut else TRANSITION
         self.release = release
         if style.kiroku:   # the first scene opens on the title card
-            self.background, text_layer, self.parts = kiroku_layout(beat, release, bool(self.photos), index == 0)
+            self.background, text_layer, self.parts = kiroku_layout(beat, release, bool(self.photos), index == 0,
+                                                                    self.photos)
         elif style.fushi:   # the first scene is the cover
             self.background, text_layer, self.parts = fushi_layout(beat, release, bool(self.photos), index == 0)
         else:
             self.background, text_layer, self.parts = layout(beat, release, bool(self.photos), demo)
         self.card = next((part for part in self.parts if part[0] == "card"), None)
+        self.titled = any(part[0] == "title" for part in self.parts)   # "kiroku": the title card of the first scene
         # "kiroku": a scene with points is the summary; its cards come in with its last lines (encode() gives the
         # moment each line starts; the stills spread them over the scene)
         self.summary = style.kiroku and bool(beat.points) and index > 0
@@ -2783,9 +2839,41 @@ class Scene:
         of the video stays at most HOOK_SECONDS and the others share the rest (owner, 21/11/2026: "ảnh hook đầu
         không quá 5s")."""
         count, total = len(self.photos), self.end - self.start
+        if style.kiroku and any(photo.line > 0 for photo in self.photos[1:]):
+            # "kiroku": a picture that names its line ("line") comes in as the voice reaches that line (a map, a
+            # figure drawn in code starts with the words it shows); the pictures between two such share the time
+            marks = [(0, 0.0)]
+            for number, photo in enumerate(self.photos):
+                moment = self.line_moment(photo.line) - 0.1 if number and photo.line > 0 else -1.0
+                if marks[-1][1] + 0.3 < moment < total - 0.3:
+                    marks.append((number, moment))
+            marks.append((count, total))
+            return [(end - start) / (last - first) for (first, start), (last, end) in zip(marks, marks[1:])
+                    for _ in range(last - first)]
         if self.index == 0 and FX and count > 1 and total / count > HOOK_SECONDS:
             return [HOOK_SECONDS] + [(total - HOOK_SECONDS) / (count - 1)] * (count - 1)
         return [total / count] * count
+
+    def line_moment(self, line):
+        """Seconds into the scene at which the voice reaches its line `line` (encode() gives the moment each line
+        starts; the stills spread the lines over the scene)."""
+        if self.line_starts and line < len(self.line_starts):
+            return self.line_starts[line] - self.start
+        return (self.end - self.start) * line / max(1, self.line_count)
+
+    def title_amount(self, moment):
+        """"kiroku": how much of the first scene's title card is seen at `moment` (1 whole, 0 gone; always 0 in a
+        scene without one). It stays about KIROKU_TITLE_SECONDS and goes as the voice reaches a new line, when one
+        starts within a second and a half of that (encode() gives the moment each line starts); an opening scene
+        shorter than two seconds more keeps it to its end."""
+        if not self.titled:
+            return 0.0
+        if self.end - self.start < KIROKU_TITLE_SECONDS + 2.0:
+            return 1.0
+        near = [start - self.start for start in self.line_starts or ()
+                if start > self.start and abs(start - self.start - KIROKU_TITLE_SECONDS) <= 1.5]
+        until = min(near, key=lambda start: abs(start - KIROKU_TITLE_SECONDS)) if near else KIROKU_TITLE_SECONDS
+        return ease((self.start + until - moment) / KIROKU_TITLE_OUT)
 
     def picture(self, moment):
         lengths = self.lengths()
@@ -2870,6 +2958,7 @@ class Scene:
         age = moment - self.start
         frame = self.background.copy()
         photo = None
+        title = self.title_amount(moment)
         if self.photos:
             picture, photo = self.picture(moment)
             if style.layout == "ink":
@@ -2885,9 +2974,9 @@ class Scene:
                 frame.paste(kiroku_backdrop(picture), (0, self.top))
             elif style.kiroku:   # the corners and the foot in navy, what the picture shows
                 frame.paste(kiroku_grade(picture), (0, self.top))
-                if photo.note and not (self.index == 0 and self.parts and self.parts[0][0] == "fixed"):
+                if photo.note and title < 1:
                     art = kiroku_note(photo.note)   # (not under the title card of the first scene)
-                    shown = ease((self.shown[1] - 0.15) / 0.4)
+                    shown = min(ease((self.shown[1] - 0.15) / 0.4), 1 - title)
                     if shown > 0:
                         art = faded(art, shown) if shown < 1 else art
                         frame.paste(art, (40, KIROKU_NOTE_Y - 10 + round(10 * (1 - shown))), art)
@@ -2942,6 +3031,9 @@ class Scene:
         for kind, part, at, _ in self.parts:   # what never moves: the seal and the year of the "history" page
             if kind == "fixed":
                 frame.paste(part, at, part)
+            elif kind == "title" and title > 0:   # "kiroku": the title card, going after its seconds
+                part = faded(part, title) if title < 1 else part
+                frame.paste(part, at, part)
         if self.fushi_card:   # "fushi": the card of a scene with a value
             frame = draw_fushi_card(frame, self.fushi_card, age)
         if style.fushi and self.index == 0:   # "fushi": the cover goes white at its end
@@ -2983,7 +3075,7 @@ class Scene:
 
 
     def draw_kiroku_points(self, frame, moment):
-        """"kiroku": the summary's cards, each coming in (rising a little out of nothing) as the voice reaches its
+        """"kiroku": the summary's cards, each coming in (from the left, out of nothing) as the voice reaches its
         line: the last lines of the scene, one a card (「一つ目は…」); they stay to the end of the scene."""
         points = [part for part in self.parts if part[0] == "point"]
         first = max(0, self.line_count - len(points))
@@ -2997,7 +3089,7 @@ class Scene:
             if amount <= 0:
                 continue
             shown = faded(card, amount) if amount < 1 else card
-            frame.paste(shown, (x, y + round(40 * (1 - amount))), shown)
+            frame.paste(shown, (x - round(70 * (1 - amount)), y), shown)
 
     def draw_slide_extras(self, frame, moment):
         """The "slide" frame: the title in yellow at the top (not while a quote stands there), the numbered boxes
@@ -3034,7 +3126,7 @@ class Scene:
         if style.layout == "full":   # the picture is seen alone a moment first, then the text comes (owner, 21/11/2026)
             start += 0.15
         for kind, picture, (x, y), order in self.parts:
-            if kind in ("fixed", "point", "card") or only and kind != only:
+            if kind in ("fixed", "point", "card", "title") or only and kind != only:
                 continue
             if kind in ("tag", "rule"):
                 amount = ease((age - start - (0.0 if kind == "tag" else 0.12)) / (0.3 if kind == "tag" else 0.4))
@@ -4241,8 +4333,10 @@ def stills(beats, release, photos, out):
         for number, photo in enumerate(photos[index], 1):
             hook = index == first and number == 1
             height = FUSHI_COVER_HEIGHT if style.fushi and index == 0 else photo_box()[1]   # "fushi": the cover's band
+            # "kiroku": the title card stays about 5 seconds, over the first two pictures at a picture every 2.5-3 s
+            titled = style.kiroku and index == first == 0 and number <= 2
             for warning in [move_warning(photo, height=height), *(hook_warnings(photo) if hook else []),
-                            *face_warnings(photo, hook, height=height)]:
+                            *face_warnings(photo, hook or titled, height=height)]:
                 if warning:
                     print(f"warning: scene {index + 1}, picture {number}: {warning}")
     if photos and faces.find(Image.new("RGB", (64, 64))) is None:
