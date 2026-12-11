@@ -169,6 +169,11 @@
   "wiki:スノーボールアース",
   "wiki:太陽系家族写真",
   "wiki:液体窒素",
-  "music:file:stories/media/music/satie-gymnopedie-3.mp3"
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3",
+  "url:https://eoimages.gsfc.nasa.gov/images/imagerecords/73000/73909/world.topo.bathy.200412.3x5400x2700.jpg https://visibleearth.nasa.gov/images/73909/december-blue-marble-next-generation-w-topography-and-bathymetry",
+  "url:https://eoimages.gsfc.nasa.gov/images/imagerecords/144000/144898/BlackMarble_2016_01deg.jpg https://earthobservatory.nasa.gov/features/NightLights",
+  "url:https://eoimages.gsfc.nasa.gov/images/imagerecords/57000/57747/cloud_combined_2048.jpg https://visibleearth.nasa.gov/images/57747/blue-marble-clouds",
+  "Blue Marble Next Generation topography bathymetry equirectangular",
+  "Black Marble 2016 Earth at night equirectangular map"
  ]
 }
