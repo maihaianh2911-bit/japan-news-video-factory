@@ -38,7 +38,8 @@ class Photo:
     role: str = ""                            # "product": the card of the product in the "goods" frame
     source: tuple = ()                        # the size of the file when "fx": enhance enlarged it (news/enhance.py)
     note: str = ""                            # "kiroku": what the picture shows, printed small at its left (熊本城（1874年）)
-    line: int = 0                             # "xpost": the line of its scene the picture pops in with
+    line: int = 0                             # "xpost": the line of its scene the picture pops in with; "kiroku":
+                                              # the line it comes in with when the pick names one (else -1)
 
     def credit(self):
         record = {key: getattr(self, key)

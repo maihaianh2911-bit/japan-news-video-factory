@@ -1,0 +1,3 @@
+Alexpl (CC BY-SA 3.0) の側面図をもとにコードで描いた図（全長と主砲の射程を同じ縮尺で）
+https://commons.wikimedia.org/wiki/File:Yamato1945.png
+tools/kiroku_zu.py (sunpou)

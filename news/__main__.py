@@ -32,6 +32,9 @@ UCHU_MINIMUM = 60.0
 # "kiroku" (channel 6's documentary; owner, 11/12/2026, of the Yamato script of #203 measured at 84 s: "Trên 60s là
 # đc"): at least 60 s, as channel 4, and no ceiling (until then 90–100 s, the machine refusing over 102 s).
 NO_CEILING = ("uchu", "fushi", "xpost", "kiroku")
+# Every video since 11/12/2026 (owner, asked whether the 聖断 script of #205, 82 s, was kept or cut to 64 s: "đã bỏ luật
+# cũ rồi cơ mà, giờ chỉ cần trên 60s là đc"): no ceiling for any style; the floors above stay.
+ANY_CEILING = False
 SIXTY = ("uchu", "kiroku")   # the styles whose floor is 60 s
 
 
@@ -145,7 +148,7 @@ def main():
         # "uchu" (channel 4) has no ceiling since 9/12/2026, "fushi" (channel 14) and "xpost" (13) since 11/12/2026
         longest = KIROKU_LONGEST + 2.0 if release.style == "kiroku" else MAXIMUM
         ceiling = float((getattr(release, "extra", None) or {}).get("max_seconds") or longest)
-        if release.style in NO_CEILING:
+        if release.style in NO_CEILING or not ANY_CEILING:
             ceiling = float("inf")
         if args.story and duration > ceiling and not getattr(release, "trial", False):
             refuse(f"lời đọc dài {duration:.1f} giây, vượt trần {ceiling:.0f} giây (luật chung số 3; kênh 6 kiroku: 100 giây): "

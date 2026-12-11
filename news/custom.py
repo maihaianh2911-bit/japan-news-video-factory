@@ -21,7 +21,7 @@ from .visuals import Footage, Photo
 
 STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "scenes", "issue", "style", "kicker",
               "music", "pace", "fx", "voice", "masthead", "speaker", "host", "keywords", "trial", "cast", "clock",
-              "max_seconds"}
+              "max_seconds", "review"}
 STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide", "album", "magazine", "jidai", "goods",
           "kami", "nazo", "jiken", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "bbs", "2ch",
           "countdown", "kiroku", "uchu", "xpost", "fushi")
@@ -217,19 +217,24 @@ def check_photo(photo, where, searches):
 
 
 def line_problems(picks, scene, frame, where):
-    """"line" says which line of the scene an "xpost" picture pops in with: only in that frame, a line the scene has,
-    one picture a line."""
+    """"line" says which line of the scene an "xpost" picture pops in with: a line the scene has, one picture a line.
+    In the "kiroku" frame it says which line a picture comes in with (a map or a figure drawn in code starts with
+    the words it shows); the pictures without one share the time between two that have."""
     lines = [pick["line"] for pick in picks if isinstance(pick, dict) and isinstance(pick.get("line"), int)
              and not isinstance(pick.get("line"), bool)]
     if not lines:
         return []
-    if frame != "xpost":
-        return [f'{where}: "line" (the line a picture pops in with) is for the "xpost" frame only']
+    if frame not in ("xpost", "kiroku"):
+        return [f'{where}: "line" (the line a picture comes in with) is for the "xpost" and "kiroku" frames only']
     problems = []
     count = len(scene.get("lines") or [])
     for line in lines:
         if line >= count:
             problems.append(f'{where}: a picture pops in with line {line}, but the scene has {count} lines (from 0)')
+    if frame == "kiroku":   # the pictures keep their order: the lines named rise with them
+        if lines != sorted(lines):
+            problems.append(f'{where}: the lines the pictures come in with ("line") must rise with the pictures, '
+                            f'got {lines}')
     if len(set(lines)) < len(lines):
         problems.append(f'{where}: two pictures pop in with the same line')
     return problems
@@ -358,6 +363,11 @@ def validate(data, name=None):
                                 or not 67 < ceiling <= 90):
         problems.append(f'"max_seconds" must be a number over 67 and at most 90 (only for a video the owner allowed to '
                         f'run longer than 61–65 s), got {ceiling!r}')
+    # "review": the record that every pick was looked at beside its words (tools/review_picks.py), "<passed>/<pictures>";
+    # nothing reads it but this check (CLAUDE.md, "The tools of every channel": until 11/12/2026 the key was refused)
+    if "review" in data and not (isinstance(data["review"], str) and re.fullmatch(r"\d+/\d+", data["review"])):
+        problems.append(f'"review" is the record of the picture review, "<pictures passed>/<pictures>" '
+                        f'(e.g. "31/31"), got {data["review"]!r}')
     if "trial" in data and not isinstance(data["trial"], bool):
         problems.append(f'"trial" must be true or false (true: a trial or sample video, the 61-second rule does not '
                         f'stop its render), got {data["trial"]!r}')
@@ -709,7 +719,8 @@ def load_story(path, pictures=None):
             photos[index] = []
             for order, pick in enumerate(picks):
                 entry = found[pick["pick"]]
-                line = pick.get("line", order * len(lines) // len(picks))   # "xpost": the line it pops in with
+                # "xpost": the line it pops in with; "kiroku": the line it comes in with, only when the pick names one
+                line = pick.get("line", -1 if data.get("style") == "kiroku" else order * len(lines) // len(picks))
                 tone = pick.get("tone", "color")
                 if entry.get("clip"):   # a clip of the repository (file:…mp4, news/clips.py)
                     clip = Clip(Path(pictures) / entry["clip"], pick.get("start", 0.0))
@@ -768,6 +779,23 @@ def done_warnings(path):
                               f"to its kind's table in this push, so that no story is told twice"]
 
 
+def review_warnings(data):
+    """"review": "<passed>/<pictures>" is the record of the picture review (tools/review_picks.py): it counts every
+    pick of the story, all of them passed."""
+    review = data.get("review")
+    if not isinstance(review, str) or not re.fullmatch(r"\d+/\d+", review):
+        return []
+    passed, counted = (int(value) for value in review.split("/"))
+    picked = sum(len(picks_of(scene)) for scene in data.get("scenes", []) if isinstance(scene, dict))
+    said = []
+    if counted != picked:
+        said.append(f'"review" counts {counted} pictures, the story picks {picked}: review the picks again '
+                    f'(tools/review_picks.py)')
+    if passed != counted:
+        said.append(f'"review" says {passed} of {counted} pictures passed: every pick passes before the render')
+    return said
+
+
 def main():
     if len(sys.argv) not in (2, 3):
         sys.exit("usage: python -m news.custom stories/<name>.json [<find folder>]")
@@ -779,7 +807,7 @@ def main():
     except StoryError as error:
         sys.exit(f"error: {error}")
     report_without_picture(data)
-    for warning in voice_warnings(data) + hook_warnings(data) + done_warnings(sys.argv[1]):
+    for warning in voice_warnings(data) + hook_warnings(data) + done_warnings(sys.argv[1]) + review_warnings(data):
         print(f"warning: {warning}")
     caption = caption_path(sys.argv[1])
     if caption.exists():

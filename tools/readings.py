@@ -26,7 +26,8 @@ Common rules 22 and 23 (`CLAUDE.md`, owner 26/11/2026: check before the render, 
    starts one on 127.0.0.1:50021; `VOICEVOX_URL` names another): the tool asks it for the length of every sound of
    every line, as the voice step does, and prints `measured with the voice engine`; on five finished videos
    (62.7–65.8 s) that was 0.13 s from the real length at most. Without an engine it prints the estimate.
-   Aim at 63–64 s: the tool warns under 63 s and over 64 s (every video is 61–65 s, common rule 3).
+   The tool warns under 63 s (rule 2 and its margin). Since 11/12/2026 a video has no ceiling (owner: "giờ chỉ cần
+   trên 60s là đc", common rule 3): it no longer warns of a long script.
 """
 import json
 import os
@@ -167,8 +168,8 @@ def main(path):
     # "kiroku" (channel 6; owner, 11/12/2026: "Trên 60s là đc"): at least 60 s, no ceiling (until then 90–100 s)
     least = 60.0 if story.get("style") in ("uchu", "kiroku") else MINIMUM
     # "xpost" (channel 13; owner, 11/12/2026, of a script of 158 s: "Giữ nguyên, dựng đi"): no ceiling either
-    if story.get("style") in ("uchu", "fushi", "xpost", "kiroku"):
-        top = near = float("inf")
+    # every video since 11/12/2026 (owner: "đã bỏ luật cũ rồi cơ mà, giờ chỉ cần trên 60s là đc"): no ceiling at all
+    top = near = float("inf")
     if speaker is not None:   # measured: the length is known to a few tenths of a second
         if seconds < least + 0.5:
             print(f"warning: under {least:g} s, or too near it: the machine refuses a voice under {least:g} s "
