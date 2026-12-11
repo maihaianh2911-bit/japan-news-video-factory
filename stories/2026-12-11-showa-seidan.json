@@ -1,0 +1,148 @@
+{
+  "title": "昭和天皇の聖断「私自身はいかになろうと」",
+  "issue": 205,
+  "style": "magazine",
+  "kicker": "昭和の物語",
+  "source": "当時の記録（迫水久常・下村宏ほかの手記）",
+  "date": "2026-12-11",
+  "stage": "find",
+  "voice": 2.4,
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "scenes": [
+    {
+      "label": "聖断",
+      "era": "1945年8月",
+      "headline": "「国民の生命を\n助けたい」",
+      "lines": [
+        {
+          "text": "「私自身はいかになろうと、国民の生命を助けたい」——1945年8月、皇居の地下防空壕で、",
+          "quote": true
+        },
+        {
+          "text": "昭和天皇は白い手袋のまま何度も頬の涙を拭いながら、そう語られました。"
+        },
+        {
+          "text": "その一言が、本土決戦へと突き進んでいた日本の運命を、一夜にして変えたのです。"
+        }
+      ]
+    },
+    {
+      "label": "限界",
+      "era": "1945年8月",
+      "headline": "最高会議は\n「3対3」",
+      "lines": [
+        {
+          "text": "広島・長崎への原爆投下、そしてソ連の参戦。"
+        },
+        {
+          "text": "日本はすでに限界を迎えていました。"
+        },
+        {
+          "text": "それでも終戦をめぐる最高会議は、軍部と政府で「3対3」に真っ二つ。"
+        },
+        {
+          "text": "「天皇の地位が守られないなら、最後まで戦うべきだ」と徹底抗戦を叫ぶ軍部に、議論は完全に暗礁に乗り上げます。"
+        }
+      ]
+    },
+    {
+      "label": "判断を仰ぐ",
+      "era": "1945年8月10日",
+      "headline": "異例中の\n異例",
+      "lines": [
+        {
+          "text": "本来、天皇が会議で自ら結論を下すことは異例中の異例でした。"
+        },
+        {
+          "text": "しかし鈴木貫太郎首相が最後の望みを託し、昭和天皇に判断を仰ぎます。"
+        },
+        {
+          "text": "8月10日、そして再び議論が紛糾した14日。"
+        },
+        {
+          "text": "陸軍の一部でクーデターの動きさえささやかれる緊迫の中、天皇は迷わず「終戦」を選ばれました。"
+        }
+      ]
+    },
+    {
+      "label": "涙",
+      "era": "1945年8月14日",
+      "headline": "「屍を越えて\nいけ」",
+      "lines": [
+        {
+          "text": "蒸し暑い地下壕で、白い手袋で涙を拭いながら「必要なら自分自らマイクの前に立ってもよい」と訴えた昭和天皇。"
+        },
+        {
+          "text": "その姿に、居合わせた大臣も軍人も全員が声を上げて泣き崩れたといいます。"
+        },
+        {
+          "text": "徹底抗戦を唱えていた阿南陸軍大臣すら、部下に「聖断は下った。不服な者は自分の屍を越えていけ」と言い残しました。"
+        }
+      ]
+    },
+    {
+      "label": "玉音放送",
+      "era": "1945年8月15日",
+      "headline": "天皇の\n肉声",
+      "lines": [
+        {
+          "text": "そして翌8月15日正午、史上初めてラジオから流れた天皇の肉声によって、戦争は終わりを迎えます。"
+        },
+        {
+          "text": "自らの立場より国民の命を優先した、あの日の一言。"
+        },
+        {
+          "text": "あなたは、この決断をどう感じますか。"
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "wiki:昭和天皇",
+    "wiki:御前会議",
+    "wiki:阿南惟幾",
+    "wiki:鈴木貫太郎",
+    "wiki:最高戦争指導会議",
+    "wiki:玉音放送",
+    "web:最後の御前会議 白川一郎 絵画 => a painting of the Japanese emperor presiding over a war council in an underground bunker",
+    "web:御前会議 御文庫附属室 1945 宮内庁 公開 写真 => the underground conference room of the Tokyo imperial palace bunker",
+    "web:昭和天皇 1945 軍服 肖像 => portrait of Emperor Hirohito in military uniform in the 1940s, face clear",
+    "web:昭和天皇 白い手袋 軍服 => the Japanese emperor in uniform wearing white gloves",
+    "web:阿南惟幾 陸軍大臣 写真 => portrait of the Japanese army minister Anami Korechika in uniform",
+    "web:鈴木貫太郎 首相 1945 写真 => portrait of the elderly Japanese prime minister Suzuki Kantaro",
+    "web:本土決戦 竹槍訓練 写真 => Japanese women training with bamboo spears in 1945",
+    "web:原爆 きのこ雲 広島 長崎 1945 写真 => the atomic bomb mushroom cloud over a Japanese city in 1945",
+    "web:ソ連 対日参戦 満州 1945 写真 => Soviet tanks and soldiers advancing in Manchuria in August 1945",
+    "web:東郷茂徳 米内光政 梅津美治郎 豊田副武 写真 => portraits of Japanese ministers and generals in 1945",
+    "web:玉音放送 ラジオ 聞く 人々 1945 写真 => Japanese people gathered around a radio listening in 1945",
+    "web:玉音放送 皇居前 1945年8月15日 写真 => Japanese people bowing in front of the imperial palace on 15 August 1945",
+    "web:終戦の詔書 原本 写真 => the original 1945 Japanese imperial rescript document ending the war",
+    "web:宮城事件 将校 1945 写真 => Japanese army officers in 1945 uniforms",
+    "file:stories/media/library/kyujo-jiken-1945/1945-0815-kokyo-mae-bowing.jpg",
+    "file:stories/media/library/kyujo-jiken-1945/obunko-fuzokushitsu-door.jpg",
+    "file:stories/media/library/kyujo-jiken-1945/gyokuon-ban-nhk.jpg",
+    "file:stories/media/library/kyujo-jiken-1945/hatanaka-kenji.jpg",
+    "file:stories/media/library/suzuki-kantaro/1945-pm-conference-table.jpg",
+    "file:stories/media/library/suzuki-kantaro/1945-pm-car-tophat.jpg",
+    "file:stories/media/library/showa-tenno/dress-uniform-portrait.jpg",
+    "file:stories/media/library/showa-tenno/1930s-uniform-portrait-close.jpg",
+    "file:stories/media/library/showa-tenno/postwar-reading-microphone.jpg",
+    "file:stories/media/library/showa-macarthur-1945/1945-emperor-cut.jpg",
+    "music:file:stories/media/music/owner-flute-1-long.mp3"
+  ],
+  "music": {
+    "pick": "31-1",
+    "volume": 0.7
+  }
+}
