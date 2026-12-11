@@ -46,6 +46,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [digital](digital/README.md) | 2 |
 | [diogenes](diogenes/README.md) | 7 |
 | [downtown](downtown/README.md) | 1 |
+| [earth](earth/README.md) | 3 |
 | [edo-dougu](edo-dougu/README.md) | 1 |
 | [edo-furiuri](edo-furiuri/README.md) | 4 |
 | [edo-ishi](edo-ishi/README.md) | 1 |
@@ -70,6 +71,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [hamaie-ryuichi](hamaie-ryuichi/README.md) | 2 |
 | [hanae-mori](hanae-mori/README.md) | 1 |
 | [hasshaku](hasshaku/README.md) | 2 |
+| [hd189733b](hd189733b/README.md) | 8 |
 | [hieizan](hieizan/README.md) | 2 |
 | [hikiage](hikiage/README.md) | 4 |
 | [hiraga-gennai](hiraga-gennai/README.md) | 1 |
@@ -179,6 +181,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [okinawa](okinawa/README.md) | 10 |
 | [okinawa-1945](okinawa-1945/README.md) | 2 |
 | [okinawa-1975](okinawa-1975/README.md) | 9 |
+| [okubo-toshimichi](okubo-toshimichi/README.md) | 1 |
 | [okunoshima](okunoshima/README.md) | 5 |
 | [ominesan](ominesan/README.md) | 5 |
 | [omiwa-jinja](omiwa-jinja/README.md) | 1 |
@@ -194,6 +197,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [postwar-1945](postwar-1945/README.md) | 6 |
 | [prison](prison/README.md) | 1 |
 | [ryukyu](ryukyu/README.md) | 8 |
+| [saigo-takamori](saigo-takamori/README.md) | 5 |
 | [saijo-hideki](saijo-hideki/README.md) | 11 |
 | [saito-tatsuoki](saito-tatsuoki/README.md) | 3 |
 | [sakamoto-kyu](sakamoto-kyu/README.md) | 8 |
@@ -204,6 +208,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [sasaki-watabe](sasaki-watabe/README.md) | 2 |
 | [sayako](sayako/README.md) | 4 |
 | [sayako-kuroda](sayako-kuroda/README.md) | 3 |
+| [seinan-senso](seinan-senso/README.md) | 7 |
 | [sekigahara-1600](sekigahara-1600/README.md) | 5 |
 | [sengoku-tami](sengoku-tami/README.md) | 1 |
 | [seria](seria/README.md) | 8 |
@@ -219,6 +224,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [showa-yoroin](showa-yoroin/README.md) | 2 |
 | [sogo-shinji](sogo-shinji/README.md) | 8 |
 | [sony](sony/README.md) | 9 |
+| [space-telescopes](space-telescopes/README.md) | 1 |
 | [stock-market](stock-market/README.md) | 2 |
 | [sugi-ryotaro](sugi-ryotaro/README.md) | 14 |
 | [supermarket](supermarket/README.md) | 3 |

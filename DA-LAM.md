@@ -13,7 +13,7 @@ Tiêu đề mỗi bảng ghi số kênh của nó: `python tools/video_issue.py 
 kể lại một chuyện đã làm; Claude thêm dòng của video vào bảng của kênh nó lúc đẩy đi dựng. Kênh 1 giữ nguyên bảng của
 nó. Kênh 9 giữ bảng cũ (vẫn là dạng 3選, khung showa). Các kênh 2–7 và 10–14 đổi dạng nội dung: bảng của dạng cũ được
 giữ lại, tiêu đề ghi **ĐÃ DỪNG 8/12/2026** (không ghi video mới vào đó), và mỗi kênh có **bảng mới** ngay dưới đây.
-Kênh 8 (tâm lý, hoạt hình 2D) ghi ở `DA-LAM.md` của `japan-remix-video-factory`. Hoàng gia Anh (trước là kênh 2 và 12)
+Kênh 8 (Chuyện người nổi tiếng thế giới, từ 9/12/2026) ghi ở `DA-LAM.md` của `japan-remix-video-factory`. Hoàng gia Anh (trước là kênh 2 và 12)
 đã dừng: danh sách cũ cũng ở repo đó.
 
 ## Các bảng mới từ 8/12/2026
@@ -32,13 +32,14 @@ Cắt video YouTube về sao Nhật, từ video chủ kênh gửi. Đọc cả b
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-### Kênh 4 — Sao Nhật B (từ 8/12/2026) (0 video)
+### Kênh 4 — Sao Nhật B (từ 8/12/2026) (1 video)
 
 Từ 9/12/2026: khoa học vũ trụ (một hành tinh, mặt trăng hay cơn bão; con số so với Trái Đất), khung `uchu`, ảnh
 NASA/ESA (trước đó: cắt video sao Nhật, chưa làm video nào). Một thiên thể chỉ kể một lần.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 09/12/2026 | 地球そっくりの青い惑星に降る、溶けたガラスの雨（HD 189733b） | Hành tinh HD 189733b: xanh như Trái Đất nhìn từ xa, cách 64 năm ánh sáng, một năm hơn 2 ngày; một mặt khoảng 1000 độ, mặt kia tối mãi, gió 2000 m/giây, mưa thủy tinh nóng chảy bay ngang, khí trứng thối (kịch bản của chủ kênh, khung uchu, 83 giây) | #199 | `2026-12-09-hd189733b` |
 
 ### Kênh 5 — Review hoạt hình A (từ 8/12/2026) (0 video)
 
@@ -47,14 +48,15 @@ Review hoạt hình, cắt từ video chủ kênh gửi. Một bộ chỉ review
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-### Kênh 6 — Thế chiến 2 (từ 8/12/2026) (1 video)
+### Kênh 6 — Thế chiến 2 (từ 8/12/2026) (2 video)
 
-Từ 9/12/2026: tài liệu lịch sử trầm tĩnh, nhiều số liệu, 90–100 giây, khung `kiroku`, ảnh tư liệu thật (trước đó:
+Từ 9/12/2026: tài liệu lịch sử trầm tĩnh, nhiều số liệu, khung `kiroku` (90–100 giây; từ 11/12/2026 tối thiểu 60 giây, không trần), ảnh tư liệu thật (trước đó:
 cảnh quay YouTube xen ảnh tư liệu, chưa làm video nào). Một sự kiện chỉ kể một lần.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 09/12/2026 | 西南戦争：なぜ英雄・西郷隆盛は賊軍の将となったのか | Chiến tranh Tây Nam 1877: Saigō Takamori, công thần lớn nhất Minh Trị, cầm quân chống chính phủ do chính mình lập; Kumamoto, Tabaruzaka, Shiroyama; ông chết, rồi được ân xá năm 1889 và dựng tượng ở Ueno (tài liệu lịch sử 90–100 giây, khung kiroku) | #198 | `2026-12-09-seinan-senso` |
+| 11/12/2026 | 世界最大の戦艦は、なぜわずか2時間で沈んだのか | Thiết giáp hạm Yamato: đóng bí mật ở Kure, xong năm 1941 khi máy bay đã thay chiến hạm; 'khách sạn Yamato' nằm ở căn cứ; 7/4/1945 ra trận một chiều không máy bay yểm trợ, 380 máy bay Mỹ đánh chìm trong 2 giờ, hơn 3000 người chết; tổng kết 3 lý do (tài liệu lịch sử, khung kiroku) | #203 | `2026-12-11-senkan-yamato` |
 
 ### Kênh 7 — Truyện bảng tin (từ 8/12/2026) (0 video)
 
@@ -84,23 +86,31 @@ Tự dựng, khung `2ch` (kênh ở lại beta). Đọc cả bảng kênh 13 (ng
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-### Kênh 13 — Truyện 2ch gia đình B (tên tài khoản; từ 9/12/2026: truyện tự kể như một bài đăng dài) (0 video)
+### Kênh 13 — Truyện 2ch gia đình B (tên tài khoản; từ 9/12/2026: truyện tự kể như một bài đăng dài) (1 video)
 
 Từ 9/12/2026 (chủ kênh gửi video mẫu 「亡くなった同級生を41人目の卒業生にした話」, Claude chọn kênh 13): người trong chuyện
 tự kể (私), chữ đen trên nền trắng như một bài đăng, khung `xpost`. Đọc cả bảng kênh 12.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 11/12/2026 | 毎週月曜、僕から500円を奪い続けた鬼教師の話 | Thầy giáo bị ghét nhất trường thu của cậu học trò nhà nghèo 500 yên mỗi thứ Hai để "giữ bí mật" chuyện làm thêm; ngày tốt nghiệp thầy nghỉ việc, để lại cuốn sổ tiết kiệm: mỗi tuần 500 yên của cậu cộng thêm 5.000 yên của thầy, đủ tiền nhập học trường nghề (158 giây) | #204 | `2026-12-11-sensei-500en` |
 
-### Kênh 14 — Tình huống 60 giây (từ 8/12/2026) (0 video)
+### Kênh 14 — Tình huống 60 giây (tên tài khoản; từ 9/12/2026: sự thật tàn nhẫn 「…残酷な理由3選」) (0 video)
 
-Tự dựng, khung `countdown`.
+Từ 9/12/2026 (chủ kênh gửi video mẫu 「なぜ低学歴ほど金持ちになるのか残酷すぎる理由」: "chốt kênh này vào kênh 14"): một
+câu hỏi về tiền, công việc, con người, trả lời bằng 3 lý do tàn nhẫn, tranh biếm hoạ kiểu Shōwa vẽ riêng cho bài,
+khung `fushi`. Dạng "tình huống 60 giây" (`countdown`) của 8/12/2026 đã bỏ, chưa có video nào.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
 
-## Hoàng gia Nhật trước Reiwa — kênh 1 (54 video)
+## 昭和の物語 — kênh 1 (từ 11/12/2026; trước là Hoàng gia Nhật trước Reiwa) (56 video)
+
+**Từ 11/12/2026** (chủ kênh: "gộp cả hai, làm 昭和の物語 đi"): kênh 1 là 昭和の物語. Gồm chuyện vợ chồng, gia đình của sao
+Shōwa; chuyện thật của người Nhật nổi tiếng thời Minh Trị–Shōwa (kiểu 「プロジェクトX」); thỉnh thoảng vẫn có hoàng gia.
+Dấu 昭和の物語. Luật ở mục "11/12/2026" đầu `CLAUDE.md`. Trước khi nhận một chuyện, đọc bảng này, bảng "Chuyện đời sao Nhật"
+và bảng "Kênh 3".
 
 **Từ 8/12/2026** (chủ kênh: "ko ép nữa, chỉ cần hay là đc"): kênh 1 không ép một loại. Chuyện tranh cãi, hậu trường Hoàng
 gia (dấu 皇室秘話) làm cho kênh 1 thì mở phiếu kênh 1 và ghi vào bảng này. Trước khi nhận một chuyện, đọc cả bảng
@@ -162,6 +172,8 @@ gia (dấu 皇室秘話) làm cho kênh 1 thì mở phiếu kênh 1 và ghi vào
 | 07/12/2026 | 「自分だけ腹いっぱい食っている」と25万人に囲まれた昭和天皇の食卓 | Tháng 5/1946 (食糧メーデー), 25 vạn người đói vây Hoàng cung đòi xem bếp ăn của Thiên hoàng Chiêu Hòa: mâm cháo rau dại và bánh mì đen, lời từ chối gạo chợ đen, buổi phát thanh chưa từng có và 10 vạn người reo hò nửa năm sau | #184 | `2026-12-07-showa-shokuryo` |
 | 09/12/2026 | 明治の決まりで皇位を継げない愛子さまと、男子優先を廃止したイギリス王室の決断 | Công chúa Aiko là con trưởng trực hệ của Thiên hoàng nhưng luật từ thời Minh Trị không cho kế vị; khoảng 9/10 người dân ủng hộ nữ Thiên hoàng; Anh có Nữ hoàng Elizabeth và năm 2013 bỏ hẳn luật ưu tiên con trai (kiểu tranh cãi hoàng gia, dấu 皇室秘話; dựng như #176) | #196 | `2026-12-09-aiko-koi-keisho` |
 | 09/12/2026 | 日露戦争の英雄・乃木希典が明治天皇の前で泣き崩れた日 | Đại tướng Nogi Maresuke khóc trước Thiên hoàng Minh Trị sau trận Lữ Thuận (mất cả hai con trai), xin lấy thân tạ tội; Thiên hoàng bảo đợi đến khi trẫm mất, giao ông dạy cháu nội (Thiên hoàng Chiêu Hòa tương lai); 6 năm sau, đêm quốc tang 1912, vợ chồng Nogi đi theo Thiên hoàng (kịch bản chủ kênh gửi, dấu 皇室秘話; dựng như #176; chủ kênh cho dài 72 giây) | #197 | `2026-12-09-nogi-meiji` |
+| 10/12/2026 | 愛子さまの欠席をめぐり宮内庁と学習院の主張が食い違った2010年 | Năm 2010 Aiko lớp 2 nghỉ học: Cung Nội Sảnh nói do bạn nam thô bạo, trường Gakushuin họp báo phủ nhận là bắt nạt; bà Masako đi học cùng con 1 năm 7 tháng giữa chỉ trích của báo tuần, gia đình Đông cung không phản bác; nay Aiko làm ở Chữ thập đỏ (kịch bản chủ kênh gửi, dấu 皇室秘話; dựng như #176; chuyện đã làm ở #73, chủ kênh cho làm lại với góc mới) | #200 | `2026-12-10-aiko-2010` |
+| 11/12/2026 | 石原裕次郎の妻・まき子が最期まで隠し通した病名 | Ishihara Yujiro sống sót ca mổ phình động mạch năm 1981 (tỷ lệ sống 3%); 1984 bị ung thư gan, vợ Makiko giấu đến cuối, ông cũng hiểu mà tin theo; ngày 5/5/1987 bà xin chồng nhập viện, ông mặc pyjama ra đi không ngoảnh lại; 17/7/1987 mất ở tuổi 52 sau khi gật đầu 2 lần với lời vợ (kịch bản bên kịch bản gửi, video đầu tiên của 昭和の物語; chủ kênh cho dài 83 giây) | #201 | `2026-12-11-yujiro-makiko` |
 
 ## Chuyện đời sao Nhật: gia đình sao đã mất, sao vượt biến cố (ĐÃ DỪNG 8/12/2026 — trước là kênh 3, không ghi video mới vào đây) (30 video)
 

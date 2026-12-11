@@ -1,0 +1,340 @@
+{
+ "title": "愛子さまの欠席をめぐり宮内庁と学習院の主張が食い違った2010年",
+ "issue": 200,
+ "style": "magazine",
+ "kicker": "皇室秘話",
+ "source": "当時の報道（2010〜2011年）",
+ "date": "2026-12-10",
+ "stage": "render",
+ "voice": 2.4,
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "music": {
+  "pick": "18-1",
+  "volume": 0.7
+ },
+ "scenes": [
+  {
+   "label": "あの1年",
+   "era": "2010年",
+   "headline": "愛子さまと雅子さま\n消耗した1年",
+   "lines": [
+    {
+     "text": "2010年、愛子さまにとっても雅子さまにとっても、あまりに消耗したあの1年を覚えていますか。",
+     "quote": true
+    },
+    {
+     "text": "小学2年生の欠席という出来事の裏では、皇室と学校側の主張が真っ向から食い違う異例の事態が起きていました。"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "1-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.0
+     ]
+    },
+    {
+     "pick": "2-1",
+     "move": "close-up",
+     "focus": [
+      0.5,
+      0.2
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Hook: đẩy chậm vào hai mẹ con trên đường đi học năm 2010; rồi áp sát gương mặt Aiko hồi tiểu học khi nhắc chuyện cô bé lớp 2 nghỉ học."
+  },
+  {
+   "label": "宮内庁の発表",
+   "era": "2010年3月",
+   "headline": "宮内庁の発表",
+   "lines": [
+    {
+     "text": "同年3月、宮内庁は一部の男子児童の乱暴な振る舞いが原因で、愛子さまが腹痛や強い不安から欠席していると発表します。"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "4-2",
+     "move": "hold",
+     "focus": [
+      0.5,
+      0.3
+     ]
+    },
+    {
+     "pick": "6-14",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "fit": "contain",
+     "depth": false
+    }
+   ],
+   "cut": "fade",
+   "why": "Giữ yên trên ông Nomura, Đông cung Đại phu, người đã công bố; rồi khung tin TV năm 2010 (dòng chữ 'bị các bạn nam cùng khối đối xử thô bạo') hiện trọn và đến gần."
+  },
+  {
+   "label": "学習院の反論",
+   "era": "2010年3月",
+   "headline": "学習院は\n「いじめではない」",
+   "lines": [
+    {
+     "text": "ところが学習院初等科は会見を開き、いじめではなく廊下での行き違いだったと事実上否定したのです。"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "5-1",
+     "move": "pan-right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "6-5",
+     "move": "hold",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "fit": "contain",
+     "depth": false
+    }
+   ],
+   "cut": "fade",
+   "why": "Lia ngang qua cổng trường Gakushuin khi nói trường mở họp báo; rồi giữ yên trang báo tuần 'Gakushuin sụp đổ' để thấy hai bên nói ngược nhau."
+  },
+  {
+   "label": "付き添い登校",
+   "era": "2010年",
+   "headline": "毎日の付き添い\n1年7か月",
+   "lines": [
+    {
+     "text": "双方の溝が連日報じられる中、療養中だった雅子さまは毎日学校へ付き添い、別室で待つ選択をします。"
+    },
+    {
+     "text": "その期間は実に1年7か月。"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "7-1",
+     "move": "push-in",
+     "focus": [
+      0.62,
+      0.3
+     ]
+    },
+    {
+     "pick": "8-1",
+     "move": "pull-back",
+     "focus": [
+      0.6,
+      0.15
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Đẩy vào hai mẹ con nắm tay đi học khi nói bà Masako ngày nào cũng đi cùng; rồi lùi dần ra trên một buổi đi học khác khi nói kéo dài 1 năm 7 tháng."
+  },
+  {
+   "label": "週刊誌の批判",
+   "era": "2010年",
+   "headline": "「過保護すぎる」",
+   "lines": [
+    {
+     "text": "週刊誌は「過保護すぎる」「公務は休むのに登校はできるのか」と厳しく追及しました。"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "9-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "fit": "contain",
+     "depth": false
+    },
+    {
+     "pick": "10-1",
+     "move": "hold",
+     "focus": [
+      0.45,
+      0.4
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Trang báo 'Masako là bà mẹ quái vật' hiện trọn và tiến lại như lời chỉ trích dồn tới; rồi giữ lặng trên gương mặt mệt mỏi của bà sau cửa kính xe."
+  },
+  {
+   "label": "静かに待つ",
+   "era": "2010年",
+   "headline": "反論せず\n静かに待つ",
+   "lines": [
+    {
+     "text": "それでも東宮家は表立って反論せず、愛子さまが一人で通える日まで静かに待ち続けます。"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "19-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "fit": "contain"
+    },
+    {
+     "pick": "11-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.05
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Lùi ra trên hai mẹ con vẫn cười nắm tay nhau (không đôi co); rồi đẩy chậm vào một buổi đi học mùa đông khi nói lặng lẽ chờ."
+  },
+  {
+   "label": "山中湖",
+   "era": "2011年9月",
+   "headline": "山中湖の\n校外学習",
+   "lines": [
+    {
+     "text": "2011年9月、山中湖への2泊3日の校外学習にも、雅子さまは一行から少し離れて、そっとついて行きました。"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "6-15",
+     "move": "hold",
+     "focus": [
+      0.3,
+      0.0
+     ]
+    },
+    {
+     "pick": "20-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "fit": "contain"
+    }
+   ],
+   "cut": "fade",
+   "why": "Giữ yên bà Masako đeo khẩu trang đi phía sau Aiko (lặng lẽ theo sau); rồi cả đoàn có vệ sĩ hiện trọn và đến gần: bà đi cách đoàn một chút."
+  },
+  {
+   "label": "ひとりで校門へ",
+   "era": "2011年秋",
+   "headline": "ひとりで\n校門へ",
+   "lines": [
+    {
+     "text": "そしてその秋、愛子さまはついに、母の付き添いなしで校門をくぐれるようになったのです。"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "14-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.1
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Đẩy vào gương mặt Aiko đứng một mình khi nói cô bé tự đi qua cổng trường."
+  },
+  {
+   "label": "今の愛子さま",
+   "era": "いま",
+   "headline": "あの1年への\n静かな答え",
+   "lines": [
+    {
+     "text": "あれから十数年。"
+    },
+    {
+     "text": "大学を卒業し、日本赤十字社で働きながら公務に向き合う今の落ち着いた姿が、あの1年への静かな答えとなっています。"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "15-1",
+     "move": "hold",
+     "focus": [
+      0.4,
+      0.3
+     ]
+    },
+    {
+     "pick": "16-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.3
+     ]
+    },
+    {
+     "pick": "17-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.2
+     ]
+    }
+   ],
+   "cut": "dip",
+   "why": "Giữ yên hai mẹ con hôm nay cùng cười (hơn mười năm sau); đẩy vào Aiko bước ra cửa trụ sở Chữ thập đỏ; kết bằng nụ cười điềm tĩnh lùi dần ra."
+  }
+ ],
+ "searches": [
+  "file:stories/media/library/masako-aiko/2010-school-walk-navy-coat.jpg",
+  "file:stories/media/library/aiko/child-portrait-blue-dress.jpg",
+  "file:stories/media/library/kunaicho/agency-building-aerial.jpg",
+  "web:野村一成 東宮大夫 会見 2010 => a Japanese official in a suit speaking at a press conference",
+  "file:stories/media/library/gakushuin/primary-school-gate.jpg",
+  "web:学習院 会見 2010 愛子さま いじめ => Japanese school officials at a press conference",
+  "file:stories/media/library/masako-aiko/2010-park-path-hand-in-hand.jpg",
+  "file:stories/media/library/masako-aiko/2010-school-dark-suit-vertical.jpg",
+  "file:stories/media/library/masako-aiko/magazine-monster-mother.jpg",
+  "file:stories/media/library/masako/car-window-tired.jpg",
+  "file:stories/media/library/masako-aiko/2010-winter-school-pink-coat.jpg",
+  "web:雅子さま 山中湖 校外学習 2011 => a Japanese princess walking near a lake with officials",
+  "web:雅子さま 愛子さま 山中湖 2011年9月 => a Japanese woman walking with officials in a lakeside town",
+  "file:stories/media/library/aiko/child-alone-umbrella-winter.jpg",
+  "file:stories/media/library/masako-aiko/garden-side-by-side-smiling.jpg",
+  "file:stories/media/library/aiko/2024-red-cross-entrance.jpg",
+  "file:stories/media/library/aiko/2024-red-cross-smile-vertical.jpg",
+  "music:file:stories/media/music/owner-flute-1-long.mp3",
+  "file:stories/media/library/masako-aiko/2010-school-walk-hand-in-hand.jpg",
+  "file:stories/media/library/masako-aiko/2011-walk-with-guards.jpg",
+  "web:野村一成 東宮大夫 => a portrait of an elderly Japanese official in a suit",
+  "web:愛子さま 欠席 2010年3月 会見 => a Japanese official reading a statement to reporters"
+ ]
+}

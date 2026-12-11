@@ -24,7 +24,12 @@ STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "sce
               "max_seconds"}
 STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide", "album", "magazine", "jidai", "goods",
           "kami", "nazo", "jiken", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "bbs", "2ch",
-          "countdown", "kiroku", "uchu", "xpost")
+          "countdown", "kiroku", "uchu", "xpost", "fushi")
+# "fushi" (channel 14, owner 9/12/2026: "chốt kênh này vào kênh 14", then "Ok chốt, đẩy lên nhánh main thay cho luật
+# cũ"): harsh truths about money and life over drawn Showa caricatures. The first scene is the cover: the "masthead"
+# (the title, FUSHI_TITLE characters at most) in a grey box, the "kicker" (「残酷な理由3選」) under it; a scene's "value"
+# is the card of its turn (「1つ目」 as its "evidence"), FUSHI_VALUE characters at most.
+FUSHI_TITLE, FUSHI_KICKER, FUSHI_VALUE = 28, 12, 14
 # "uchu" (channel 4, owner 9/12/2026, sending two space shorts: "dạng này dựng đc ko, nếu đc thì làm cho kênh 4"): the
 # planet over a starfield; a picture's "note" (or a scene's "value") stands big at the top: a name, a figure.
 # "kiroku" (channel 6, owner 9/12/2026: "dựng kiểu này nhưng nhanh hơn, thế này lâu quá, bỏ luật dựng cũ"): the calm
@@ -32,9 +37,12 @@ STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide"
 # "note", what it shows, printed small at its left.
 KIROKU_LONGEST = 100
 NOTE_MOST = 24   # characters of a picture's note
+# A "kiroku" scene with "points" is the summary of the sample (「満州国が13年で終わった3つの理由」, 11/12/2026): its
+# headline in gold on top, a card for each point under it, side by side, each coming in with its line.
+KIROKU_POINT, KIROKU_POINT_NOTE = 12, 24
 # The frames of 8/12/2026. "bbs" (channel 7, a thread board) and "2ch" (channels 12 and 13, a family story told by its
 # speakers) put posts on a board: a line carries "who" (and "post", "reply", "tag", "strong"). "countdown" (channel
-# 14, a 60-second situation) is the full-screen frame with a clock: the story carries "clock".
+# 14's 60-second situations until 9/12/2026, now no channel's) is the full-screen frame with a clock: "clock".
 TALK_STYLES = ("bbs", "2ch")
 # "xpost" (channel 13 since 9/12/2026): a long post on a white page, no speakers' names: every line is a paragraph of
 # the post, read by the one voice. Its pictures pop in a card under the post, each with the line it goes with ("line").
@@ -288,6 +296,19 @@ def validate(data, name=None):
         if isinstance(data.get("masthead"), str) and len(data["masthead"]) > 45:
             problems.append(f'"masthead": the title on top of the "{data.get("style")}" frame, 45 characters at most, got '
                             f'{len(data["masthead"])}')
+    elif data.get("style") == "fushi":   # the cover: the title in a grey box (2 rows), the kicker big under it
+        masthead, kicker = data.get("masthead"), data.get("kicker")
+        if not isinstance(masthead, str) or not masthead.strip() or len(masthead) > FUSHI_TITLE:
+            problems.append(f'"masthead": the title on the cover of the "fushi" frame, 1–{FUSHI_TITLE} characters '
+                            f'(two rows), got {masthead!r}')
+        if not isinstance(kicker, str) or not kicker.strip() or len(kicker) > FUSHI_KICKER:
+            problems.append(f'"kicker": the line under the title on the cover of the "fushi" frame (「残酷な理由3選」), '
+                            f'1–{FUSHI_KICKER} characters, got {kicker!r}')
+        for number, scene in enumerate(data.get("scenes") or [], 1):
+            value = scene.get("value") if isinstance(scene, dict) else None
+            if isinstance(value, str) and len(value) > FUSHI_VALUE:
+                problems.append(f'scene {number}: "value" is the big word of the card in the "fushi" frame, '
+                                f'{FUSHI_VALUE} characters at most, got {len(value)}')
     elif isinstance(data.get("masthead"), str) and len(data["masthead"]) > 12:
         problems.append(f'"masthead": the big title at the top of the "band" frame, 12 characters at most (9 keep '
                         f'it at its full size, a longer one is drawn smaller), got {len(data["masthead"])}')
@@ -360,10 +381,20 @@ def validate(data, name=None):
             continue
         problems += unknown(scene, SCENE_KEYS, where)
         points = scene.get("points")
-        if points is not None and (not isinstance(points, list) or not 1 <= len(points) <= 3 or not all(
+        if data.get("style") == "kiroku" and points is not None:   # the summary's cards: 「時代遅れの戦術｜大艦巨砲の…」
+            if not isinstance(points, list) or not 1 <= len(points) <= 3 or not all(
+                    isinstance(point, str) and point.count("｜") <= 1
+                    and 1 <= len(point.partition("｜")[0].strip()) <= KIROKU_POINT
+                    and len(point.partition("｜")[2].strip()) <= KIROKU_POINT_NOTE for point in points):
+                problems.append(f'{where}: "points" of the "kiroku" frame are the summary\'s cards, 1 to 3, each '
+                                f'"<title>｜<small text>" (the title {KIROKU_POINT} characters at most, the small text '
+                                f'{KIROKU_POINT_NOTE}, it may be left out), got {points!r}')
+        elif points is not None and (not isinstance(points, list) or not 1 <= len(points) <= 3 or not all(
                 isinstance(point, str) and 1 <= len(point) <= 16 for point in points)):
             problems.append(f'{where}: "points" is a list of 1 to 3 short texts (16 characters at most), got {points!r}')
-        problems += text_problem(scene.get("headline"), f'{where}: "headline"', required=not drawn)
+        # "kiroku": a scene after the title card may go without its red label, as many shots of the sample do
+        problems += text_problem(scene.get("headline"), f'{where}: "headline"',
+                                 required=not drawn and not (data.get("style") == "kiroku" and number > 1))
         for key in ("label", "value", "evidence", "era"):
             problems += text_problem(scene.get(key), f'{where}: "{key}"', required=False)
         lines = scene.get("lines")
@@ -391,8 +422,10 @@ def validate(data, name=None):
                 else:
                     problems += text_problem(line, at)
         if "photo" in scene:
-            problems += check_photos(scene["photo"], where, searches,   # "xpost": a picture a line or so
-                                     10 if data.get("style") == "xpost" else 4)
+            # "xpost": a picture a line or so; "kiroku": a picture every 2.5–3 s, so a long scene (the title card
+            # that holds the hook) takes more than four (owner, 11/12/2026: "sáng hơn, nhanh hơn")
+            problems += check_photos(scene["photo"], where, searches,
+                                     {"xpost": 10, "kiroku": 8}.get(data.get("style"), 4))
             problems += line_problems(picks_of(scene), scene, data.get("style"), where)
             if data.get("style") == "uchu" and scene.get("value"):   # both stand big at the top of the frame
                 shown = scene["photo"] if isinstance(scene["photo"], list) else [scene["photo"]]

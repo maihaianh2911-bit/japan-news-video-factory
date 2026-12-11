@@ -1,0 +1,3 @@
+NASA, ESA, M. Kornmesser (CC BY 4.0) の惑星画像をもとにコードで描いた動き（Remotion）
+https://commons.wikimedia.org/wiki/File:HD_189733_b.png
+tools/uchu_anim (katagawa)

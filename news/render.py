@@ -60,6 +60,7 @@ class Style:
     countdown: bool = False        # "countdown": the "sengoku" frame with a clock counting down at the top
     kiroku: bool = False           # "kiroku": channel 6's calm documentary (a year tag, a red label, a dark caption box)
     uchu: bool = False             # "uchu": channel 4's space explainer (a starfield, the planet whole, a big label on top)
+    fushi: bool = False            # "fushi": channel 14's harsh truths over drawn Showa caricatures (a white cover, glowing captions)
 
 
 STYLES = {
@@ -204,7 +205,8 @@ STYLES["bbs"] = Style(family="Sans", background="#fff3d4", text="#141414", muted
                       caption_box="", caption_text="#141414", layout="talk", talk="bbs", retro=True)
 STYLES["2ch"] = Style(family="Sans", background="#0c1526", text="#ffffff", muted="#9aa6ba", accent="#c62828",
                       caption_box="", caption_text="#ffffff", layout="talk", talk="2ch", retro=True)
-# "countdown" (channel 14, a situation in 60 seconds): the "sengoku" frame (the picture fills the screen, the hook
+# "countdown" (channel 14's 60-second situations of 8/12/2026; the kind stopped on 9/12/2026, the frame kept for its
+# trial and belonging to no channel): the "sengoku" frame (the picture fills the screen, the hook
 # big in the middle with red keywords, white gothic captions with yellow keywords, a chapter card for a scene with a
 # "value" such as 「ルール1」) under a clock that counts the story's "clock" seconds down to zero at the end.
 STYLES["countdown"] = replace(STYLES["sengoku"], countdown=True)
@@ -228,6 +230,15 @@ STYLES["uchu"] = replace(STYLES["nazo"], uchu=True, value="#ffffff", accent="#e3
 # post; a scene is one post of the thread (news/xpost.py).
 STYLES["xpost"] = Style(family="Sans", background="#ffffff", text="#0f1419", muted="#536471", accent="#d8262c",
                         caption_box="", caption_text="#0f1419", layout="talk", talk="xpost", retro=True)
+# "fushi" (channel 14, owner, 9/12/2026, sending a Japanese short of harsh truths about money told over drawn pictures,
+# 「なぜ低学歴ほど金持ちになるのか残酷すぎる理由」: "làm dạng này đc ko", then "chốt kênh này vào kênh 14" and, of a trial of
+# its first 12 seconds, "Ok chốt, đẩy lên nhánh main thay cho luật cũ"): its look. The first scene is a cover on a white
+# page (the title in black in a grey box, the kicker big under it, the picture in a band under them), held while the
+# hook is read, with no captions; then every picture fills the frame (drawn in the style of a 1970s Showa satirical
+# caricature) and the captions stand a little under the middle, white heavy mincho with a soft dark glow, the story's
+# keywords in orange; a scene with a "value" is a card over its darkened picture, the value big between 「」, a light
+# leak and a hit on the sound. The "nazo" frame underneath; Noto Serif JP Black is its typeface.
+STYLES["fushi"] = replace(STYLES["nazo"], fushi=True, value="#ffffff", accent="#f77a1c", tag="#f77a1c", tag_text="#ffffff")
 style = STYLES["news"]
 KEYWORDS = ()   # "nazo": the words printed in colour in the captions and the hook (the story's "keywords")
 
@@ -361,7 +372,10 @@ PHRASES = budoux.load_default_japanese_parser()
 
 
 def font(size, bold=True):
-    """The typeface of the frame; large bold text is set in the display face when the story has one."""
+    """The typeface of the frame; large bold text is set in the display face when the story has one ("fushi": its
+    own face, whatever the story's "fx" says)."""
+    if style.fushi and bold and size >= 40 and fushi_font_path():
+        return fushi_face(fushi_font_path(), size)
     if DISPLAY_FONT and bold and size >= 40:
         return display_face(DISPLAY_FONT, size)
     return face_of(style.family, size, bold)
@@ -478,7 +492,7 @@ def caption_chunks(line):
     """Split a spoken line into captions of one or two lines, broken only between Japanese phrases."""
     face = face_of(style.family, CAPTION_SIZE, True)   # not the display face: the split stays the same with it
     # "showa", "kiroku" (and the board frames): shorter captions, printed larger
-    width = SHOWA_CHUNK if style.retro or style.kiroku or style.uchu else CAPTION_WIDTH
+    width = SHOWA_CHUNK if style.retro or style.kiroku or style.uchu or style.fushi else CAPTION_WIDTH
     line = re.sub(r"([0-9０-９])パーセント", r"\g<1>％", line)
     pieces = [piece for part in phrases(line) for piece in split_wide(part, width, face)]
     if not pieces:
@@ -572,11 +586,21 @@ KIROKU_GOLD, KIROKU_RED, KIROKU_IVORY, KIROKU_NAVY = "#dcb86c", "#c62f2b", "#f4e
 KIROKU_ERA = (W - 54, 196)
 KIROKU_LABEL_Y, KIROKU_NOTE_Y, KIROKU_CAPTION_Y, KIROKU_CAPTION = 1088, 1196, 1396, 62
 KIROKU_CARD_SECONDS = 3.0
+KIROKU_SUMMARY_Y, KIROKU_POINT_Y, KIROKU_POINT_H, KIROKU_POINT_GAP = 650, 710, 420, 24   # the summary (11/12/2026)
 KIROKU_HOOK_LINE, KIROKU_LINE = 0.36, 0.54
 # "uchu": the purple tag of the kicker (its top), the top of the big label (a picture's note, a scene's value), the
 # middle of the hook (share of the height), the size of the captions, the red of the keywords
 UCHU_TAG_Y, UCHU_LABEL_Y, UCHU_HOOK, UCHU_CAPTION, UCHU_RED = 196, 318, 0.62, 64, "#ff3b3b"
 UCHU_WHOLE = 0.44   # the middle of a whole picture (a planet), as a share of the height
+# "fushi": the orange of the keywords, the white page and the grey box of the cover; the band of the cover's picture
+# (its top and height); the middle of the captions and their size; the middle of a card's words; the seconds the cover
+# takes to go white at its end; the typeface (Noto Serif JP, the variable font, set at its heaviest weight)
+FUSHI_ORANGE, FUSHI_PAGE, FUSHI_BOX = "#f77a1c", "#fdfdfd", "#d2d2d2"
+FUSHI_COVER_TOP, FUSHI_COVER_HEIGHT = 790, 920
+FUSHI_CAPTION_Y, FUSHI_CAPTION, FUSHI_CARD_Y = 1210, 66, 900
+FUSHI_WHITE_OUT = 0.3
+FUSHI_LINE = 0.56   # the line (share of the frame's height) a face stays above on a picture under the captions
+FUSHI_FONT = "fonts/NotoSerifJP-wght.ttf"
 SHOWA_CHUNK = 690   # the width a caption row may take at CAPTION_SIZE: about 13 characters, 980 px once printed   # the hook runs from the foot of the picture onto the black under it: it covers less of the face
 BOXES = {"story": (STORY_TOP, STORY_HEIGHT), "ink": (INK_TOP, INK_HEIGHT), "full": (0, H),
          "band": (BAND_TOP, BAND_HEIGHT), "album": (ALBUM_TOP, ALBUM_HEIGHT), "magazine": (0, MAG_HEIGHT),
@@ -886,6 +910,8 @@ def face_warnings(photo, hook=False, seconds=5.0, height=PHOTO_HEIGHT):
     under = bool(zone) and any(place(box, window) > 1 - zone for box in kept for window in windows)
     if style.layout in ("full", "kami", "nazo"):   # the text stands in the middle of the picture: the whole face stays above it
         line = (KIROKU_HOOK_LINE if hook else KIROKU_LINE) if style.kiroku else FULL_LINE
+        if style.fushi:   # nothing lies on the cover's picture; on the others the captions stand from about 0.57
+            line = 1.01 if hook else FUSHI_LINE
         under = any(place(box, window, 1.0) > line for box in kept for window in windows)
     low = hook and any(place(box, windows[0]) > 0.5 for box in kept)
     advice = 'another move, the whole picture ("fit": "contain") or another picture'
@@ -906,7 +932,8 @@ def face_warnings(photo, hook=False, seconds=5.0, height=PHOTO_HEIGHT):
         said.append("a face is cut by the frame or leaves it during the move (the whole face stays in the frame): "
                     + advice)
     if under:
-        said.append("a face lies under the " + ("hook line" if hook else "headline") + " printed on the "
+        said.append("a face lies under the " + ("captions" if style.fushi else "hook line" if hook else "headline")
+                    + " printed on the "
                     + ("middle" if style.layout == "full" else "foot") + " of the picture: a picture or a framing "
                     "with the face higher")
     elif low:
@@ -1504,9 +1531,10 @@ def kiroku_shade():
     for y in range(192):
         for x in range(108):
             r = math.hypot((x - 54) / 54, (y - 80) / 104)
-            level = 140 * clamp((r - 0.62) / 0.6, 0.0, 1.0) ** 1.5
-            level += 90 * clamp((34 - y) / 34, 0.0, 1.0) ** 1.6            # the top, under the year tag
-            level += 150 * clamp((y - 100) / 60, 0.0, 1.0) ** 1.2          # from the middle down, the picture still seen
+            # (lighter since 11/12/2026, owner: "phần hình ảnh làm cho đẹp hơn, sáng hơn, nhanh hơn": 140, 90, 150)
+            level = 100 * clamp((r - 0.66) / 0.6, 0.0, 1.0) ** 1.5
+            level += 70 * clamp((34 - y) / 34, 0.0, 1.0) ** 1.6            # the top, under the year tag
+            level += 110 * clamp((y - 104) / 64, 0.0, 1.0) ** 1.3          # from the middle down, the picture still seen
             pixels[x, y] = round(clamp(level, 0, 200))
     alpha = small.resize((W, H), Image.Resampling.BICUBIC).filter(ImageFilter.GaussianBlur(18))
     shade = Image.new("RGBA", (W, H), (*KIROKU_NAVY, 255))
@@ -1530,7 +1558,9 @@ def kiroku_title_shade():
 
 
 def kiroku_grade(picture):
-    graded = ImageEnhance.Brightness(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.05)).enhance(0.88)
+    """The picture as it is, a little crisper and livelier (until 11/12/2026 it was darkened to 0.88: owner, "phần
+    hình ảnh làm cho đẹp hơn, sáng hơn, nhanh hơn"), under the shade of the frame."""
+    graded = ImageEnhance.Color(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.06)).enhance(1.06)
     graded = graded.convert("RGBA")
     graded.alpha_composite(kiroku_shade())
     return graded.convert("RGB")
@@ -1651,6 +1681,79 @@ def kiroku_card(beat):
     return layer
 
 
+@lru_cache(maxsize=8)
+def kiroku_backdrop_shade(size):
+    shade = Image.new("RGBA", size, (*KIROKU_NAVY, 120))
+    return shade
+
+
+def kiroku_backdrop(picture):
+    """The summary's page: its picture out of focus and dark, as the sample's (the cards stand over it)."""
+    small = picture.convert("RGB").resize((picture.width // 6, picture.height // 6), Image.Resampling.BILINEAR)
+    small = ImageEnhance.Brightness(small.filter(ImageFilter.GaussianBlur(7))).enhance(0.55)
+    page = small.resize(picture.size, Image.Resampling.BICUBIC).convert("RGBA")
+    page.alpha_composite(kiroku_backdrop_shade(picture.size))
+    return page.convert("RGB")
+
+
+def kiroku_summary_title(draw, words, size):
+    """The summary's headline in gold over its cards (「戦艦大和が沈んだ3つの理由」), a short red rule under it."""
+    rows = words.splitlines()
+    step = size + 18
+    y = KIROKU_SUMMARY_Y - step * len(rows)
+    for index, row in enumerate(rows):
+        draw.text((W / 2, y + index * step), row, font=font(size), fill=KIROKU_GOLD, anchor="mt")
+    draw.rectangle((W / 2 - 80, KIROKU_SUMMARY_Y + 4, W / 2 + 80, KIROKU_SUMMARY_Y + 7), fill=KIROKU_RED)
+
+
+def kiroku_point_card(number, point, width):
+    """One card of the summary: its number in a gold ring, its title in white, its small text in pale gold."""
+    title, _, note = (value.strip() for value in point.partition("｜"))
+    layer = Image.new("RGBA", (width + 60, KIROKU_POINT_H + 60), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    box = (30, 30, 30 + width - 1, 30 + KIROKU_POINT_H - 1)
+    draw.rectangle(box, fill=(16, 26, 44, 236), outline=(220, 184, 108, 140), width=2)
+    soft = layer.getchannel("A").filter(ImageFilter.GaussianBlur(12)).point(lambda level: round(level * 0.55))
+    shadow = Image.new("RGBA", layer.size, (0, 0, 0, 0))
+    shadow.putalpha(ImageChops.offset(soft, 0, 8))
+    layer = Image.alpha_composite(shadow, layer)
+    draw = ImageDraw.Draw(layer)
+    draw.rectangle(box, fill=(16, 26, 44, 236), outline=(220, 184, 108, 140), width=2)
+    cx, y = 30 + width / 2, 30 + 30
+    draw.ellipse((cx - 34, y, cx + 34, y + 68), outline=KIROKU_GOLD, width=3)
+    draw.text((cx, y + 35), str(number), font=face_of("Serif", 40, True), fill=KIROKU_GOLD, anchor="mm")
+    y += 68 + 34
+    if "\n" in title:   # the rows as the story breaks them (「時代遅れの\n戦術」)
+        size = next((size for size in range(54, 35, -2)
+                     if max(font(size).getlength(row) for row in title.splitlines()) <= width - 40), 36)
+        words = title
+    else:
+        words, size = fit(title, width - 44, 54, 3, smallest=36)
+    for row in words.splitlines():
+        draw.text((cx, y), row, font=font(size), fill="#ffffff", anchor="mt")
+        y += size + 14
+    if note:
+        y += 10
+        draw.rectangle((cx - 36, y, cx + 36, y + 2), fill=KIROKU_RED)
+        y += 24
+        words, size = fit(note, width - 50, 32, 4, smallest=24)
+        face = face_of("Serif", size, True)
+        for row in words.splitlines():
+            draw.text((cx, y), row, font=face, fill="#dccb9e", anchor="mt")
+            y += size + 10
+    return layer
+
+
+def kiroku_points(points):
+    """The cards of the summary side by side under its title: (card, where) for each."""
+    count = len(points)
+    width = min(330, (980 - (count - 1) * KIROKU_POINT_GAP) // count)
+    left = (W - (count * width + (count - 1) * KIROKU_POINT_GAP)) // 2
+    return [(kiroku_point_card(number, point, width), (left + (number - 1) * (width + KIROKU_POINT_GAP) - 30,
+                                                       KIROKU_POINT_Y - 30))
+            for number, point in enumerate(points, 1)]
+
+
 def kiroku_layout(beat, release, has_photo, first):
     """The "kiroku" frame. Fixed parts (there from the first frame): the title card of the first scene. Then the year
     tag (wiped in) and the red label (rising in); a scene with a value first shows its card (a part of its own, drawn
@@ -1666,7 +1769,12 @@ def kiroku_layout(beat, release, has_photo, first):
         parts.append(piece("tag", lambda d: kiroku_era(d, beat.era), 0))
     if beat.era and first:
         parts.append(piece("fixed", lambda d: kiroku_era(d, beat.era), 0))
-    if beat.headline and not first:
+    if beat.points and not first:   # the summary: the headline in gold on top, the cards come in with their lines
+        if beat.headline:
+            words, size = fit(beat.headline, 960, 64, 2, smallest=46)
+            parts.append(piece("row", lambda d: kiroku_summary_title(d, words, size), 1))
+        parts += [("point", card, at, order) for order, (card, at) in enumerate(kiroku_points(beat.points))]
+    elif beat.headline and not first:
         words, size = fit(beat.headline, 880, 60, 2, smallest=44)
         parts.append(piece("row", lambda d: kiroku_label(d, words, size), 1))
     return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), [part for part in parts if part]
@@ -1715,6 +1823,181 @@ def draw_kiroku_quote(image, line, age):
     layer = faded(layer, amount) if amount < 1 else layer
     image.paste(layer, (0, 0), layer)
 
+
+# --- "fushi": channel 14's harsh truths about money and life, told over drawn pictures in the look of a 1970s Showa
+# satirical caricature (STYLES["fushi"]; owner, 9/12/2026, of a trial of its first 12 seconds: "Ok chốt").
+
+@lru_cache(maxsize=1)
+def fushi_font_path():
+    """The typeface of "fushi": Noto Serif JP at its heaviest weight (the variable font of Google Fonts, SIL Open Font
+    License; fetched into fonts/ by the workflow and tools/setup_session.sh). Empty when it is not there."""
+    path = os.environ.get("NEWS_FUSHI_FONT") or FUSHI_FONT
+    if Path(path).exists():
+        return path
+    print(f"warning: fushi font {path!r} not found, the usual typeface is used")
+    return ""
+
+
+@lru_cache(maxsize=64)
+def fushi_face(path, size):
+    face = ImageFont.truetype(path, size)
+    try:   # the variable font: its heaviest weight (Black, 900)
+        face.set_variation_by_axes([900])
+    except (OSError, ValueError, AttributeError):
+        pass
+    return face
+
+
+def fushi_grade(picture):
+    """The drawn picture as it is, a touch more contrast."""
+    return ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.03)
+
+
+def fushi_cover(release):
+    """The cover of the first scene, there from the first frame: on the white page the title (the story's masthead,
+    1–2 rows) in black in a grey box, under it the kicker (「残酷な理由3選」) big in black; the picture comes under them
+    in its band (Scene.render)."""
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    bottom = FUSHI_COVER_TOP - 70   # the kicker's foot
+    kicker_size = 0
+    if release.kicker:
+        kicker, kicker_size = fit(release.kicker, 960, 76, 1, smallest=52)
+        kicker = kicker.replace("\n", "")
+    if release.masthead:
+        words, size = fit(release.masthead, 900, 64, 2, smallest=46)
+        rows = words.splitlines()
+        face = font(size)
+        step = round(size * 1.38)
+        width = max(face.getlength(row) for row in rows)
+        height = step * len(rows) - (step - size) + 2 * 30
+        top = bottom - (kicker_size + 48 if kicker_size else 0) - height
+        draw.rectangle((W / 2 - width / 2 - 46, top, W / 2 + width / 2 + 46, top + height), fill=FUSHI_BOX)
+        for index, row in enumerate(rows):
+            draw.text((W / 2, top + 30 + index * step), row, font=face, fill="#111111", anchor="mt")
+    if kicker_size:
+        draw.text((W / 2, bottom), kicker, font=font(kicker_size), fill="#111111", anchor="mb")
+    return layer
+
+
+def fushi_card(beat):
+    """The card of a scene with a value (the word the scene turns on: 「残酷な理由」, 「断る勇気」): over the darkened
+    picture, the value big in white between 「」, a soft dark glow round it; the evidence (「1つ目」) small in orange
+    above it. Returns the dark veil and the words apart: the words pop in."""
+    veil = Image.new("RGBA", (W, H), (0, 0, 0, 150))
+    words = beat.value if beat.value.startswith("「") else f"「{beat.value}」"
+    # one row while it stands at 100 px or more (「搾取される側」 at 134 px left 「側」」 alone on a second row);
+    # two rows of phrases only for a longer value (「嫌われることを / 恐れている」)
+    one = next((size for size in range(134, 99, -2) if font(size).getlength(words) <= 1000), None)
+    rows, size = (words, one) if one else fit(words, 1000, 134, 2, smallest=80)
+    layer = Image.new("RGBA", (W, 700), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    y = 60
+    if beat.evidence:
+        small, small_size = fit(beat.evidence, 900, 60, 1, smallest=40)
+        draw_marked_row(draw, y, small.replace("\n", ""), font(small_size), FUSHI_ORANGE, FUSHI_ORANGE, 0, "#000000")
+        y += small_size + 34
+    for row in rows.splitlines():   # the value white as on the trial the owner approved, the glow round it
+        draw_marked_row(draw, y, row, font(size), "#ffffff", "#ffffff", 0, "#ffffff")
+        y += size + 24
+    layer = fushi_glow(layer)
+    words = layer.crop(layer.getbbox() or (0, 0, 1, 1))
+    return veil, words, (W // 2 - words.width // 2, FUSHI_CARD_Y - words.height // 2)
+
+
+def fushi_glow(layer):
+    """White words with a soft dark glow round them (no hard outline), as the captions of the sample have."""
+    alpha = layer.getchannel("A")
+    wide = alpha.filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(16))
+    near = alpha.filter(ImageFilter.GaussianBlur(4))
+    glow = ImageChops.lighter(wide.point(lambda level: round(level * 0.8)), near.point(lambda level: min(255, level * 2)))
+    shadow = Image.new("RGBA", layer.size, (0, 0, 0, 0))
+    shadow.putalpha(glow.point(lambda level: round(level * 0.92)))
+    return Image.alpha_composite(shadow, layer)
+
+
+@lru_cache(maxsize=2)
+def fushi_leak_blob(colour):
+    """A soft round light (red or blue) for the light leak of the card."""
+    small = Image.new("RGB", (110, 140), (0, 0, 0))
+    pixels = small.load()
+    for y in range(140):
+        for x in range(110):
+            level = clamp(1 - math.hypot((x - 55) / 55, (y - 70) / 70), 0.0, 1.0) ** 1.6
+            pixels[x, y] = tuple(round(c * level) for c in colour)
+    return small.resize((1100, 1400), Image.Resampling.BICUBIC).filter(ImageFilter.GaussianBlur(30))
+
+
+def fushi_leak(frame, age):
+    """The light leak over the card: a red light at the left and a blue one at the right, drifting slowly."""
+    light = Image.new("RGB", (W, H), (0, 0, 0))
+    dx, dy = round(220 * math.sin(age * 1.6)), round(120 * math.cos(age * 1.1))
+    light.paste(fushi_leak_blob((255, 60, 40)), (-370 + dx, dy))
+    blue = Image.new("RGB", (W, H), (0, 0, 0))
+    blue.paste(fushi_leak_blob((60, 110, 255)), (350 - dx, 450 - dy))
+    light = ImageChops.add(light, blue)
+    return ImageChops.screen(frame, Image.eval(light, lambda level: round(level * 0.62)))
+
+
+def fushi_layout(beat, release, has_photo, first):
+    """The "fushi" frame. The first scene is the cover (a part there from the first frame); nothing else lies on the
+    picture but the captions and, in a scene with a value, its card (Scene.fushi_card)."""
+    parts = []
+    if first:
+        image = Image.new("RGB", (W, H), FUSHI_PAGE)
+        parts.append(("fixed", fushi_cover(release), (0, 0), 0))
+    else:
+        image = Image.new("RGB", (W, H), "#0b0907")
+    return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), parts
+
+
+def draw_fushi_card(frame, card, age):
+    """The card of a scene with a value at `age`: the picture goes dark, the words shrink into place from a little
+    larger, a white flash and the light leak over them; it stays to the end of the scene."""
+    veil, words, (x, y) = card
+    shown = ease(age / 0.18)
+    frame = frame.convert("RGBA")
+    frame.alpha_composite(faded(veil, shown) if shown < 1 else veil)
+    frame = frame.convert("RGB")
+    if shown < 1:
+        lit = fushi_leak(frame, age)
+        frame = Image.blend(frame, lit, shown)
+    else:
+        frame = fushi_leak(frame, age)
+    scale = 1.28 - 0.28 * shown
+    if scale > 1.001:
+        size = (max(1, round(words.width * scale)), max(1, round(words.height * scale)))
+        big = words.resize(size, Image.Resampling.BICUBIC)
+        x, y = x + (words.width - size[0]) // 2, y + (words.height - size[1]) // 2
+        words = big
+    words = faded(words, shown) if shown < 1 else words
+    frame.paste(words, (x, y), words)
+    flash = 0.55 * (1 - age / 0.14)
+    if flash > 0:
+        frame = Image.blend(frame, Image.new("RGB", (W, H), "#ffffff"), flash)
+    return frame
+
+
+@lru_cache(maxsize=32)
+def fushi_caption_art(caption):
+    rows = caption.splitlines()
+    face = font(FUSHI_CAPTION)
+    step = round(FUSHI_CAPTION * 1.34)
+    height = step * len(rows) - (step - FUSHI_CAPTION) + 120
+    layer = Image.new("RGBA", (W, height), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    for index, row in enumerate(rows):
+        draw_marked_row(draw, 60 + index * step, row, face, "#ffffff", FUSHI_ORANGE, 0, "#ffffff")
+    return fushi_glow(layer)
+
+
+def draw_fushi_caption(image, caption, age=1.0):
+    """"fushi": the caption whole at once, white heavy mincho with a soft dark glow, the story's keywords in orange,
+    a little under the middle of the frame."""
+    layer = fushi_caption_art(caption)
+    amount = ease(age / 0.12) if age < 0.12 else 1.0
+    layer = faded(layer, amount) if amount < 1 else layer
+    image.paste(layer, (0, FUSHI_CAPTION_Y - layer.height // 2), layer)
 
 
 @lru_cache(maxsize=1)
@@ -2472,10 +2755,25 @@ class Scene:
         self.release = release
         if style.kiroku:   # the first scene opens on the title card
             self.background, text_layer, self.parts = kiroku_layout(beat, release, bool(self.photos), index == 0)
+        elif style.fushi:   # the first scene is the cover
+            self.background, text_layer, self.parts = fushi_layout(beat, release, bool(self.photos), index == 0)
         else:
             self.background, text_layer, self.parts = layout(beat, release, bool(self.photos), demo)
         self.card = next((part for part in self.parts if part[0] == "card"), None)
+        # "kiroku": a scene with points is the summary; its cards come in with its last lines (encode() gives the
+        # moment each line starts; the stills spread them over the scene)
+        self.summary = style.kiroku and bool(beat.points) and index > 0
+        self.line_count, self.line_starts = len(beat.lines), None
         self.top, self.height = photo_box()
+        self.fushi_card = None
+        if style.fushi:
+            if index == 0:   # the cover's picture in its band on the white page
+                self.top, self.height = FUSHI_COVER_TOP, FUSHI_COVER_HEIGHT
+            elif beat.value:
+                self.fushi_card = fushi_card(beat)
+            # out of the cover's white at once, and into a card at once (its flash is the cut), as on the trial
+            if (index == 1 or beat.value) and index and not beat.cut:
+                self.cut, self.arrival = "hard", 0.0
         # the text layer is pasted over the picture each frame: keep only the part that holds text
         box = text_layer.getbbox() or (0, 0, 1, 1)
         self.text, self.text_at = text_layer.crop(box), box[:2]
@@ -2583,7 +2881,9 @@ class Scene:
                 frame.paste(slide_card(), (0, 0), slide_card())
                 frame.paste(slide_window(picture), (SLIDE_PX - 6, SLIDE_PY - 40))
                 self.draw_slide_extras(frame, moment)
-            elif style.kiroku:   # a little darker, the corners and the foot in navy, what the picture shows
+            elif style.kiroku and self.summary:   # the summary: the picture out of focus behind the cards
+                frame.paste(kiroku_backdrop(picture), (0, self.top))
+            elif style.kiroku:   # the corners and the foot in navy, what the picture shows
                 frame.paste(kiroku_grade(picture), (0, self.top))
                 if photo.note and not (self.index == 0 and self.parts and self.parts[0][0] == "fixed"):
                     art = kiroku_note(photo.note)   # (not under the title card of the first scene)
@@ -2591,6 +2891,8 @@ class Scene:
                     if shown > 0:
                         art = faded(art, shown) if shown < 1 else art
                         frame.paste(art, (40, KIROKU_NOTE_Y - 10 + round(10 * (1 - shown))), art)
+            elif style.fushi:   # the drawn picture as it is (the cover's in its band)
+                frame.paste(fushi_grade(picture), (0, self.top))
             elif style.layout == "nazo":   # the cinematic grade and the dark corners over every picture
                 frame.paste(nazo_grade(picture), (0, self.top))
                 if style.uchu and photo.note:   # "uchu": what the picture shows, big at the top, with the picture
@@ -2640,6 +2942,12 @@ class Scene:
         for kind, part, at, _ in self.parts:   # what never moves: the seal and the year of the "history" page
             if kind == "fixed":
                 frame.paste(part, at, part)
+        if self.fushi_card:   # "fushi": the card of a scene with a value
+            frame = draw_fushi_card(frame, self.fushi_card, age)
+        if style.fushi and self.index == 0:   # "fushi": the cover goes white at its end
+            white = (moment - (self.end - FUSHI_WHITE_OUT)) / (FUSHI_WHITE_OUT - 0.05)
+            if white > 0:
+                frame = Image.blend(frame, Image.new("RGB", (W, H), "#ffffff"), clamp(white, 0.0, 1.0))
         if self.card:   # "kiroku": the card of the scene first (its year and its label come after it)
             _, card, at, _ = self.card
             shown = min(ease(age / 0.25), ease((KIROKU_CARD_SECONDS - age) / 0.4))
@@ -2658,6 +2966,8 @@ class Scene:
             if self.card:   # "kiroku": the year and the label come once the card has gone
                 age = moment - self.start - (KIROKU_CARD_SECONDS - 0.35)
             self.draw_parts(frame, age)
+        if self.summary:
+            self.draw_kiroku_points(frame, moment)
         if photo and style.layout not in ("full", "band", "album", "magazine", "slide", "jidai", "kami", "nazo", "talk"):   # credits.txt only
             draw = ImageDraw.Draw(frame)
             creator = photo.creator if len(photo.creator) <= 36 else photo.creator[:34] + "…"   # the full credit is in credits.txt
@@ -2671,6 +2981,23 @@ class Scene:
                 text(draw, 70, 1806, credit, credit_size, style.muted, bold=False)
         return frame
 
+
+    def draw_kiroku_points(self, frame, moment):
+        """"kiroku": the summary's cards, each coming in (rising a little out of nothing) as the voice reaches its
+        line: the last lines of the scene, one a card (「一つ目は…」); they stay to the end of the scene."""
+        points = [part for part in self.parts if part[0] == "point"]
+        first = max(0, self.line_count - len(points))
+        for kind, card, (x, y), order in points:
+            line = min(first + order, self.line_count - 1)
+            if self.line_starts and line < len(self.line_starts):
+                arrive = self.line_starts[line] - 0.1
+            else:
+                arrive = self.start + (self.end - self.start) * line / max(1, self.line_count)
+            amount = ease((moment - arrive) / 0.4)
+            if amount <= 0:
+                continue
+            shown = faded(card, amount) if amount < 1 else card
+            frame.paste(shown, (x, y + round(40 * (1 - amount))), shown)
 
     def draw_slide_extras(self, frame, moment):
         """The "slide" frame: the title in yellow at the top (not while a quote stands there), the numbered boxes
@@ -3053,6 +3380,8 @@ def draw_captions(image, caption, age=1.0, span=None, marks=()):
         return draw_goods_caption(image, caption, age)
     if style.kiroku:
         return draw_kiroku_caption(image, caption, age)
+    if style.fushi:
+        return draw_fushi_caption(image, caption, age)
     if style.layout in ("kami", "nazo"):
         return draw_plain_caption(image, caption, age)
     if span and FX.get("text"):
@@ -3748,11 +4077,20 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
         board.setup(release, photos)
         photos = {} if style.talk == "xpost" else photos   # "xpost" draws its pictures itself, in its card
     scenes = scenes_for(beats, release, photos, demo, intervals)
+    if style.kiroku and sum(len(caption_chunks(line)) for beat in beats for line in beat.lines) == len(captions):
+        number = 0   # the summary's cards come in with their lines: when each line starts
+        for scene, beat in zip(scenes, beats):
+            scene.line_starts = []
+            for line in beat.lines:
+                scene.line_starts.append(captions[number].start)
+                number += len(caption_chunks(line))
     grain = Grain() if style.grain else None
     quotes = quote_lines(beats, captions)
     clock = clock_plan(release, beats, captions, intervals) if style.countdown else None
     if board:   # every line is a post or the narrator's caption: no quote is printed over the page
         board.prepare(beats, release, captions, intervals)
+        quotes = [None] * len(captions)
+    if style.fushi:   # "fushi": the cover tells the hook; no line is printed as a quote
         quotes = [None] * len(captions)
     QUOTE_ON = bool(quotes[0])
     cover = scenes[0].render(min(1.5, intervals[0][1] * 0.3))
@@ -3762,7 +4100,7 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
         board.draw(cover, min(1.5, intervals[0][1] * 0.3), captions[0].text, 1.0, *board.BOARD.cues[0])
     elif quotes[0]:
         draw_quote(cover, quotes[0][0], 1.0, hook=True)
-    else:
+    elif not style.fushi:   # "fushi": the cover has no caption
         draw_captions(cover, captions[0].text)
     if clock:
         draw_clock(cover, clock[2], clock[2])
@@ -3770,7 +4108,8 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
 
     duration = intervals[-1][1]
     music = getattr(release, "music", None)
-    hits = [scene.start for scene, beat in zip(scenes, beats) if (style.retro or style.kiroku) and beat.value]
+    hits = [scene.start for scene, beat in zip(scenes, beats)
+            if (style.retro or style.kiroku or (style.fushi and scene.index)) and beat.value]
     inputs, mapping = music_args(music, duration, hits) if music else ([], [])
     cmd = [
         "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
@@ -3809,7 +4148,7 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
                     elif quotes[shown]:
                         draw_quote(frame, quotes[shown][0], moment - quotes[shown][1],
                                    hook=quotes[shown][0] is opening)
-                    else:
+                    elif not (style.fushi and number == 0):   # "fushi": no caption under the cover
                         draw_captions(frame, captions[shown].text, moment - captions[shown].start,
                                       captions[shown].end - captions[shown].start,
                                       getattr(captions[shown], "marks", ()))
@@ -3849,9 +4188,10 @@ def stills(beats, release, photos, out):
         count = max(1, len(scene.photos))
         if board:   # one still for every line of the scene: the board as it stands when the line has been read
             count = len(beat.lines)
-        held = style.layout == "full" and 0 in beat.quotes   # "full": the scene's quote stays over its pictures
+        quoted = 0 in beat.quotes and not style.fushi   # "fushi": no line is printed as a quote
+        held = style.layout == "full" and quoted   # "full": the scene's quote stays over its pictures
         for number in range(count):
-            QUOTE_ON = 0 in beat.quotes and (number == 0 or held) and not board
+            QUOTE_ON = quoted and (number == 0 or held) and not board
             moment = 10 * (number + 0.5) / count
             if scene.card and number == 0:   # "kiroku": the card of the scene, seen on its first picture
                 moment = min(moment, KIROKU_CARD_SECONDS / 2)
@@ -3864,13 +4204,13 @@ def stills(beats, release, photos, out):
                 info = beat.posts[number] if beat.posts else None
                 board.draw(frame, order[index, number] + 0.99, caption_chunks(line)[0], 1.0, line,
                            bool(info) and board.words_of(line, info)[1])
-            elif 0 in beat.quotes and (number == 0 or held):
+            elif quoted and (number == 0 or held):
                 draw_quote(frame, beat.lines[0], 3.0, hook=index == 0)
-            if board:
+            if board or (style.fushi and index == 0):   # "fushi": no caption under the cover
                 pass
             elif held and number and len(beat.lines) > 1:   # under the quote, a line spoken while this picture is on
                 draw_captions(frame, caption_chunks(beat.lines[min(number, len(beat.lines) - 1)])[0])
-            elif not (0 in beat.quotes and (number == 0 or held)):
+            elif not (quoted and (number == 0 or held)):
                 draw_captions(frame, caption_chunks(beat.lines[0])[0])
             if style.countdown:
                 draw_clock(frame, total * (1 - index / max(1, len(beats))), total)
@@ -3900,8 +4240,9 @@ def stills(beats, release, photos, out):
     for index in sorted(photos):
         for number, photo in enumerate(photos[index], 1):
             hook = index == first and number == 1
-            for warning in [move_warning(photo, height=photo_box()[1]), *(hook_warnings(photo) if hook else []),
-                            *face_warnings(photo, hook, height=photo_box()[1])]:
+            height = FUSHI_COVER_HEIGHT if style.fushi and index == 0 else photo_box()[1]   # "fushi": the cover's band
+            for warning in [move_warning(photo, height=height), *(hook_warnings(photo) if hook else []),
+                            *face_warnings(photo, hook, height=height)]:
                 if warning:
                     print(f"warning: scene {index + 1}, picture {number}: {warning}")
     if photos and faces.find(Image.new("RGB", (64, 64))) is None:

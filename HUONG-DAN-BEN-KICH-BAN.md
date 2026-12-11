@@ -4,8 +4,9 @@ File này nằm ở gốc repo `japan-news-video-factory` (`HUONG-DAN-BEN-KICH-B
 đầu file `CLAUDE.md` của cùng repo, mục "What the script side pushes: the story file of each frame"; kênh 8 xem đầu
 `CLAUDE.md` của repo `japan-remix-video-factory`. Khi một khung đổi cách ghi, Claude sửa cả hai nơi.
 
-Ba khung mới (`bbs`, `2ch`, `countdown`) đang chờ chủ kênh duyệt trên ba bản thử ngày 8/12/2026; chủ kênh đổi gì thì
-file này được sửa theo. Khung `xpost` của kênh 13 đã được chủ kênh chốt ngày 9/12/2026 (mục 3.9).
+Hai khung mới (`bbs`, `2ch`) đang chờ chủ kênh duyệt trên bản thử ngày 8/12/2026; chủ kênh đổi gì thì file này được
+sửa theo. Khung `xpost` của kênh 13 (mục 3.9) và khung `fushi` của kênh 14 (mục 3.3) đã được chủ kênh chốt ngày
+9/12/2026. Khung `countdown` (tình huống 60 giây) đã bỏ cùng loại cũ của kênh 14.
 
 ## 0. Từ 9/12/2026: tập trung sản xuất 6 kênh — 4, 6, 8, 12, 13, 14
 
@@ -14,12 +15,12 @@ khoản theo các video trên trang (`python tools/video_issue.py --list` đánh
 
 | Kênh | Tài khoản TikTok | Làm gì (từ 8/12/2026) | Cần gì trước video đầu |
 | --- | --- | --- | --- |
-| 4 | スターの心に残る瞬間 `@koshitsu_kioku` | Từ 9/12/2026: khoa học vũ trụ (hành tinh, bão, con số so với Trái Đất), 61–65 giây — khung `uchu` (mục 3.8) | không cần gì: ảnh NASA/ESA Claude tìm (video mẫu #199, HD 189733b) |
-| 6 | あの日の昭和 `@anohi_showa12` | Từ 9/12/2026: tài liệu lịch sử trầm tĩnh, nhiều số liệu, có cú chốt ngược, **90–100 giây** — khung `kiroku` (mục 3.7) | không cần gì: ảnh tư liệu Claude tìm (video mẫu #198, chiến tranh Tây Nam) |
-| 8 | `user5522168588157` | Từ 9/12/2026: một nghề ở Nhật, người làm nghề tự kể (xưng 私) — lời sâu sắc, bài học, tiền bạc; ảnh tìm được — repo `japan-remix-video-factory` (mục 3.6) | không cần gì: có kịch bản là dựng (video mẫu #58) |
+| 4 | スターの心に残る瞬間 `@koshitsu_kioku` | Từ 9/12/2026: khoa học vũ trụ (hành tinh, bão, con số so với Trái Đất), tối thiểu 60 giây, không giới hạn trên — khung `uchu` (mục 3.8) | không cần gì: ảnh NASA/ESA Claude tìm (video mẫu #199, HD 189733b) |
+| 6 | あの日の昭和 `@anohi_showa12` | Từ 9/12/2026: tài liệu lịch sử trầm tĩnh, nhiều số liệu, có cú chốt ngược, **từ 60 giây trở lên** (11/12/2026) — khung `kiroku` (mục 3.7) | không cần gì: ảnh tư liệu Claude tìm (video mẫu #198, chiến tranh Tây Nam) |
+| 8 | `user5522168588157` | Từ 9/12/2026: **Chuyện người nổi tiếng thế giới** — chuyện thật của một người nổi tiếng thế giới, kể ở ngôi thứ ba, trên ảnh thật của người đó — repo `japan-remix-video-factory` (mục 3.6) | không cần gì: có kịch bản là dựng (khung `PersonFrame`) |
 | 12 | 家族の健康ノート `@kazoku_kenko_1` | Truyện 2ch gia đình A — khung `2ch` (mục 3.2) | không cần gì |
-| 13 | (tên bị che trên ảnh) | Từ 9/12/2026: truyện tự kể (私) như một bài đăng dài trên mạng xã hội — khung `xpost` (mục 3.9) | không cần gì: có kịch bản là dựng |
-| 14 | 命を救った決断 `@inochi_no_ketsudan` | Tình huống 60 giây — khung `countdown` (mục 3.3) | tốt nhất 16–20 tranh vẽ riêng cho bài; không có thì Claude tìm ảnh |
+| 13 | (tên bị che trên ảnh) | Từ 9/12/2026: truyện tự kể (私) như một bài đăng dài trên mạng xã hội, không giới hạn độ dài (từ 11/12/2026) — khung `xpost` (mục 3.9) | không cần gì: có kịch bản là dựng |
+| 14 | 命を救った決断 `@inochi_no_ketsudan` | Từ 9/12/2026: sự thật tàn nhẫn về tiền và con người 「…残酷な理由3選」, tranh biếm hoạ kiểu Shōwa — khung `fushi` (mục 3.3) | tranh vẽ riêng cho từng bài: Claude viết prompt theo kịch bản đã duyệt, chủ kênh nhờ ChatGPT vẽ |
 
 Trang của 6 tài khoản vẫn là nội dung cũ (trước 8/12/2026): chưa kênh nào có video loại mới. Phiếu của 6 kênh này được
 Claude dựng trước; kênh 1 vẫn dựng như cũ; phiếu kênh khác vẫn dựng, sau 6 kênh này.
@@ -31,7 +32,7 @@ Claude dựng trước; kênh 1 vẫn dựng như cũ; phiếu kênh khác vẫn
    Không gõ tên phiếu bằng tay. `python tools/video_issue.py --list` in bảng 14 kênh.
 3. Viết file kịch bản (mẫu ở mục 3) với `"stage": "script"` và `"issue": <số phiếu>`.
 4. Đo và sửa cách đọc: `python tools/readings.py stories/<tên>.json` → nhắm **63–64 giây** (kênh 6 khung
-   `kiroku`: **90–100 giây**, mục 3.7); chữ nào máy đọc sai thì
+   `kiroku`: **từ 60 giây**, không giới hạn trên, mục 3.7; kênh 4, kênh 13 và kênh 14 cũng không giới hạn trên, mục 3.8, 3.9 và 3.3); chữ nào máy đọc sai thì
    đổi dòng đó thành `{"text": "…", "say": "<cách đọc bằng kana>"}` rồi đo lại. Kiểm tra file:
    `python -m news.custom stories/<tên>.json` (phải in `OK`).
    **Công cụ đo đã được chỉnh lại ngày 8/12/2026** (lấy bản mới trên `main` trước khi đo): nó đếm đúng mọi chỗ
@@ -59,16 +60,16 @@ Mọi video đọc bằng một giọng nam 青山龍星; các nhân vật đư�
 | 5 | Review hoạt hình A | news | `band` (nguồn dọc: `full`) | đoạn cắt từ video chủ kênh gửi |
 | 6 | Thế chiến 2 (tên tài khoản; từ 9/12/2026 làm tài liệu lịch sử) | news | `kiroku` (mục 3.7) | ảnh tư liệu thật Claude tìm |
 | 7 | Truyện bảng tin | news | `bbs` | máy tự vẽ bảng tin |
-| 8 | Tâm lý hoạt hình 2D (tên tài khoản; từ 9/12/2026 làm "một nghề ở Nhật") | **remix** | (file riêng, mục 3.6) | ảnh Claude tìm |
+| 8 | Chuyện người nổi tiếng thế giới (từ 9/12/2026) | **remix** | (file riêng, mục 3.6) | ảnh thật của người đó, Claude tìm |
 | 9 | Chuyện thật ít người biết 3選 | news | `showa` | ảnh thật Claude tìm |
 | 10 | Review hoạt hình B | news | như kênh 5 | như kênh 5 |
 | 11 | Review phim B | news | như kênh 2 | như kênh 2 |
 | 12 | Truyện 2ch gia đình A | news | `2ch` | máy tự vẽ bảng thoại |
 | 13 | Truyện 2ch gia đình B (tên tài khoản; từ 9/12/2026 làm dạng bài đăng) | news | `xpost` (mục 3.9) | chữ đen trên nền trắng, tranh minh hoạ nhảy ra theo câu (Claude tìm) |
-| 14 | Tình huống 60 giây | news | `countdown` | ảnh phủ kín màn hình (có người đưa, hoặc Claude tìm) |
+| 14 | Tình huống 60 giây (tên tài khoản; từ 9/12/2026 làm 「…残酷な理由3選」) | news | `fushi` (mục 3.3) | tranh biếm hoạ kiểu Shōwa vẽ riêng cho bài (ChatGPT), bìa trắng |
 
 Máy chặn (báo `WRONG CHANNEL?`) khi: `bbs` không nằm ở phiếu kênh 7; `2ch` không ở kênh 12; `xpost` không ở kênh
-13; `countdown` không ở kênh 14; `showa` không ở kênh 9; `kiroku` không ở kênh 6; `uchu` không ở kênh 4; kênh 1 thiếu
+13; `fushi` không ở kênh 14; `showa` không ở kênh 9; `kiroku` không ở kênh 6; `uchu` không ở kênh 4; kênh 1 thiếu
 một trong ba con dấu `皇室の物語` / `皇室の話題` / `皇室秘話`; kịch bản kênh 8 đẩy nhầm sang repo news. Các cặp kênh giống nhau
 (3–4, 5–10, 2–11) máy không phân biệt: số kênh trên
 phiếu chính là tài khoản đăng.
@@ -143,37 +144,61 @@ Phần chung của mọi file ở repo news:
   **cảnh nào cũng phải có** (cảnh đọc trên 6 giây: 2 tranh), không tranh nào dùng 2 lần, cùng một nhân vật thì giữ
   cùng một dáng vẻ ở mọi tranh. Không có tranh thì bảng chiếm cả trang như bản thử ngày 8/12.
 
-### 3.3 Kênh 14 — `countdown` (tình huống 60 giây)
+### 3.3 Kênh 14 — `fushi` (sự thật tàn nhẫn 「…残酷な理由3選」, chốt ngày 9/12/2026)
+
+Chủ kênh gửi video Nhật 「なぜ低学歴ほど金持ちになるのか残酷すぎる理由」: *"làm dạng này đc ko … mà ng nhật rất thích"*,
+rồi *"chốt kênh này vào kênh 14"*; xem bản thử 12 giây đầu xong: *"Ok chốt, đẩy lên nhánh main thay cho luật cũ, xoá
+luật cũ đi đừng để chồng chéo"*. Luật "tình huống 60 giây" (`countdown`) cũ của kênh 14 đã xoá; tên phiếu vẫn là
+`[14. Tình huống 60 giây]` (tên tài khoản).
+
+**Nội dung**: một câu hỏi về tiền, công việc, con người (vì sao người tốt nghèo, vì sao người lạnh lùng giàu…), trả
+lời bằng 3 lý do tàn nhẫn, kể thẳng, có cú lật. Tốc độ 1.25.
+
+**Độ dài: không giới hạn trên, dựng đúng nguyên văn kịch bản chủ kênh gửi** (chủ kênh, 11/12/2026, khi kịch bản
+「優しい人ほど一生貧乏」 đo ra 75,9 giây: *"Đổi luật, cứ làm đúng như kịch bản t gửi, đừng quan tâm đến thời gian"*;
+trước đó là 61–65 giây). Máy không chặn video kênh 14 vì dài nữa; mức tối thiểu 61 giây (luật chung số 2) vẫn giữ
+(Claude hiểu vậy, chủ kênh chưa nói về mức dưới). Kịch bản chủ kênh dán thẳng vào chat thì Claude dựng nguyên văn,
+tự chia cảnh (không đổi chữ), mở phiếu và viết caption từ chính lời kịch bản, như video #199 của kênh 4.
 
 ```json
-{"title": "…", "date": "2026-12-09", "stage": "script", "issue": 203, "style": "countdown",
- "clock": 60, "kicker": "60秒の状況",
- "keywords": ["終電", "今すぐ降りろ"],
+{"title": "…", "date": "2026-12-10", "stage": "script", "issue": 207, "style": "fushi",
+ "kicker": "残酷な理由3選", "masthead": "なぜ「優しい人」ほど\n一生貧乏なのか？",
+ "keywords": ["冷たい人", "貧乏", "残酷な理由"],
  "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}, "voice": 2.4,
  "fx": {"motion": true, "text": true, "enhance": true},
  "scenes": [
-  {"label": "終電", "headline": "終電の電車で", "lines": [
-    {"text": "終電間際のガラガラの電車で、見知らぬ中年男性が突然私を怒鳴りつけ、", "quote": true},
-    "人生最大の恐怖を味わいました。"]},
-  {"label": "ルール", "value": "ルール1", "headline": "声を出さない", "lines": [{"text": "ルール1。", "quote": true}]},
-  {"label": "無人駅", "headline": "今すぐ降りろ", "lines": ["すると次の小さな無人駅に停車した瞬間、…"]}]}
+  {"label": "表紙", "headline": "いい人は金持ちになれない", "lines": ["「いい人」でいる限り、あなたは一生お金持ちになれません。"]},
+  {"label": "成功者", "headline": "成功者は冷たい", "lines": ["実は、世の中の成功者のほとんどは、"]},
+  {"label": "冷たい人", "headline": "冷たい人", "lines": ["他人から見れば「冷たい人」です。"]},
+  {"label": "貧乏", "headline": "優しい人ほど貧乏", "lines": ["優しい人ほど貧乏になる、"]},
+  {"label": "理由", "value": "残酷な理由", "headline": "残酷な理由", "lines": ["残酷な理由を3つ言います。"]},
+  {"label": "理由1", "value": "断る勇気", "evidence": "1つ目", "headline": "断る勇気がない", "lines": ["1つ目、「断る勇気」がないから。"]}]}
 ```
+(Đây đúng là đoạn mở đầu của bản thử chủ kênh đã duyệt, từng dòng một: một câu được cắt làm hai cảnh, giữ nguyên chữ,
+để tranh đổi theo lời.)
 
-- `"clock"`: số giây đồng hồ bắt đầu đếm (10–180, bỏ trống = 60). Đồng hồ chờ câu đầu đọc xong rồi chạy tới 0 đúng
-  chữ cuối, 10 giây cuối chuyển đỏ.
-- Câu đầu là hook: `"quote": true`, **tối đa 56 chữ**. Câu đầu dài hơn thì tách làm hai dòng (phần đầu là `quote`,
-  phần sau là dòng thường), không đổi chữ.
-- Mỗi cảnh có `label` và `headline` (không hiện trong khung này, dùng để tra). Một cảnh = một ý, 1–3 câu.
-- Cảnh có `"value"` là một **thẻ** đè lên ảnh (chữ `value` trắng, `headline` vàng to, có tiếng nhấn): dùng cho
-  "Luật 1", "Bước 2", một lựa chọn. Dòng của cảnh đó là câu `quote` đọc thẻ.
-- `keywords`: chữ in vàng trong phụ đề, đỏ trong hook.
-- Ảnh nếu bên mày tự làm (vẽ hoặc AI): ảnh **dọc** ít nhất 1080×1920, đẩy vào `stories/media/<tên>/` trên `main`,
-  đặt tên `01.jpg`, `02.jpg`… theo thứ tự truyện, ghi trong phiếu ảnh nào cho cảnh nào. **Một video 64 giây cần
-  khoảng 16–20 ảnh**: mỗi ảnh hiện 3–4 giây, cảnh đọc trên 6 giây cần 2 ảnh, không ảnh nào dùng 2 lần, ảnh đầu rõ
-  mặt nhân vật chính và khớp câu mở đầu, cùng một nhân vật thì giữ cùng một dáng vẻ ở mọi ảnh, trong ảnh không có
-  chữ. **Mặt nhân vật nên nằm ở khoảng 1/5 đến 3/5 chiều cao ảnh**: phía trên là đồng hồ, phía dưới là phụ đề.
-  Không đưa ảnh thì Claude tự tìm trên mạng: ảnh tìm được chỉ khớp lỏng với truyện (truyện là tình huống tự kể,
-  không có ảnh thật của nó), nên ảnh làm riêng cho truyện là cách chính của kênh này.
+- **Cảnh đầu là bìa**: trang trắng, `masthead` (tiêu đề, một câu hỏi, **tối đa 28 chữ, 2 dòng**; muốn ngắt dòng chỗ
+  nào thì đặt `\n` ở đó) chữ đen trong hộp xám, `kicker` (「残酷な理由3選」, **tối đa 12 chữ**) chữ đen to bên dưới,
+  tranh bìa nằm dưới nữa. Câu của cảnh đầu là **câu hook** (câu đầu kịch bản, bản thử là 「「いい人」でいる限り、
+  あなたは一生お金持ちになれません。」; tiêu đề chỉ hiện trên bìa, không đọc); bìa đứng yên suốt lúc đọc, không có phụ
+  đề, hết câu thì trắng xoá rồi vào cảnh 2.
+- **Sau bìa**: tranh phủ kín màn hình, phụ đề chữ trắng đậm (kiểu chữ Mincho) ở hơi dưới giữa màn hình, mỗi dòng
+  khoảng 13 chữ, tối đa 2 dòng; chữ trong `keywords` in **màu cam**.
+- **Cảnh có `"value"` là một thẻ**: tranh tối lại, `value` hiện to màu trắng trong 「」 (**tối đa 14 chữ**),
+  `evidence` nhỏ màu cam phía trên (「1つ目」「2つ目」「3つ目」), chớp trắng, có tiếng nhấn; thẻ đứng hết cảnh, phụ đề vẫn
+  chạy bên dưới. Dùng cho câu 「残酷な理由を3つ言います」 và cho mở đầu từng lý do (`value` = lý do gói trong vài chữ).
+- Không cần `"quote"` (khung này không in câu to giữa màn hình). Mỗi cảnh có `label` và `headline` (không hiện, để
+  tra). Một cảnh = một ý ngắn: **cứ 3–4 giây một tranh** (tối đa 5 giây), cảnh đọc lâu hơn thì Claude đặt 2 tranh;
+  video 64 giây cần khoảng **16–20 tranh**, video 76 giây khoảng 23. Cảnh ngắn thì tranh đổi nhanh, giống bản thử (mỗi cảnh 1,5–3,8 giây).
+- **Dáng bài của video mẫu và bản thử** (Claude đọc từ video mẫu, lời là của bên kịch bản): đọc câu hook trên bìa →
+  một câu lật khiến người xem ở lại (「実は、世の中の成功者のほとんどは、他人から見れば『冷たい人』です」) → thẻ
+  「残酷な理由」 với 「…3つ言います」 → mỗi lý do mở bằng thẻ của nó rồi kể trong 2–4 cảnh → lý do mạnh nhất để cuối.
+- **Tranh vẽ riêng cho từng bài**: kịch bản được duyệt thì Claude viết prompt cho từng cảnh (câu phong cách cố định và
+  hai nhân vật cố định ở `CLAUDE.md`, khối "`fushi` — channel 14"), chủ kênh gửi cho ChatGPT vẽ kèm tờ nhân vật
+  (`stories/media/fushi-mau/nhan-vat.jpg`), rồi gửi tranh lại. Nhân vật là người bịa (A người tốt bụng áo len be, B
+  người thành công lạnh lùng vest xám than), **không vẽ người thật**. Tranh do AI vẽ nên caption ghi thêm dòng
+  ※「※画像はAIで生成したイメージです」.
+- `keywords`: chữ in màu cam trong phụ đề.
 
 ### 3.4 Kênh 2, 3, 5, 10, 11 — cắt từ video chủ kênh gửi (`band`, nguồn dọc thì `full`)
 
@@ -227,8 +252,8 @@ Kênh 1 (giữ nguyên như trước): file như phần chung, mỗi cảnh có 
 
 Chủ kênh gửi video mẫu 「10分でわかる満州国」 (10 phút, giọng trầm, ảnh tư liệu, ô năm ở góc, nhãn đỏ, phụ đề trong hộp
 tối) và nói: *"dựng kiểu này nhưng nhanh hơn, thế này lâu quá, bỏ luật dựng cũ"*. Kênh 6 bỏ dạng cũ (đoạn cắt từ
-video nguồn) và luật 61–65 giây: một sự kiện lịch sử kể trầm tĩnh, nhiều số liệu, có cú chốt ngược ở cuối, **90–100
-giây** đo bằng máy ở tốc độ 1.25 (máy chặn trên 102 giây). Video mẫu đầu tiên: phiếu #198, `stories/2026-12-09-seinan-senso.json`
+video nguồn) và luật 61–65 giây: một sự kiện lịch sử kể trầm tĩnh, nhiều số liệu, có cú chốt ngược ở cuối, **từ 60
+giây trở lên, không giới hạn trên** (chủ kênh, 11/12/2026: *"Trên 60s là đc"*; trước đó 90–100 giây), đo bằng máy ở tốc độ 1.25. Video mẫu đầu tiên: phiếu #198, `stories/2026-12-09-seinan-senso.json`
 (chiến tranh Tây Nam, 22 câu, khoảng 93 giây).
 
 ```json
@@ -256,8 +281,23 @@ giây** đo bằng máy ở tốc độ 1.25 (máy chặn trên 102 giây). Vide
 - Chữ trên màn hình (`kicker`, `masthead`, `headline`, `value`, `evidence`, `keywords`) lấy đúng lời của kịch bản.
 - Một câu nói thật của nhân vật có thể đứng riêng thành một dòng `{"text": "…", "quote": true}`: nó được in to giữa
   màn hình thay cho phụ đề. Không đặt câu đó trong cảnh có `value`.
+- **Cảnh sau thẻ tiêu đề có thể không có `headline`** (từ 11/12/2026): khi đó cảnh không có nhãn đỏ, như nhiều đoạn của
+  video mẫu (ví dụ đoạn kết chỉ có ảnh và phụ đề).
+- **Cảnh tổng kết "3 lý do"** (từ 11/12/2026, như cuối video mẫu 「満州国が13年で終わった3つの理由」): thêm `"points"`
+  vào cảnh, 1–3 thẻ, mỗi thẻ viết `"<tên lý do>｜<dòng nhỏ>"` (tên tối đa 12 chữ, có thể tự xuống dòng bằng `\n`;
+  dòng nhỏ tối đa 24 chữ, có thể bỏ). `headline` của cảnh là tiêu đề vàng ở trên (`戦艦大和が沈んだ3つの理由`). Thẻ hiện
+  song song, lần lượt từng thẻ đúng lúc giọng đọc tới câu của nó: các câu cuối của cảnh, mỗi câu một thẻ (câu đầu là
+  câu hỏi). Ví dụ (phiếu #203):
+  ```json
+  {"label": "3つの理由", "era": "まとめ", "headline": "戦艦大和が沈んだ3つの理由",
+   "points": ["時代遅れの\n戦術｜大艦巨砲の時代は終わっていた", "護衛ゼロの\n出撃｜味方の戦闘機が一機もなかった",
+              "勝算のない\n特攻｜海軍の意地で送られた"],
+   "lines": ["世界最大の戦艦は、なぜ沈んだのか。", "一つ目は、…", "二つ目は、…", "三つ目は、…"]}
+  ```
+- **Ảnh sáng hơn, đổi nhanh hơn** (chủ kênh, 11/12/2026: *"phần hình ảnh làm cho đẹp hơn, sáng hơn, nhanh hơn"*): khung
+  không còn làm tối ảnh, chỉ giữ lớp xanh đậm ở góc và dưới chân cho chữ dễ đọc; mỗi ảnh khoảng 2,5–3 giây.
 - Claude thêm phần còn lại: ảnh (mỗi ảnh **tối đa 5 giây** và **khớp với ý câu đang đọc**: đúng người, đúng nơi, đúng
-  trận được nhắc tới; khoảng 20 ảnh cho 93 giây, không ảnh nào dùng hai lần), tên
+  trận được nhắc tới; khoảng 30 ảnh cho 90 giây, không ảnh nào dùng hai lần), tên
   ảnh in nhỏ ở góc trái (`"note"`, ví dụ `熊本城（1874年）`) và nhạc piano nhẹ.
 
 ### 3.8 Kênh 4 — `uchu` (khoa học vũ trụ, chốt ngày 9/12/2026)
@@ -267,15 +307,20 @@ hình, đặt cạnh Trái Đất hay sao Mộc để so, chữ trắng lớn �
 hỏi: *"dạng này dựng đc ko, nếu đc thì làm cho kênh 4"*. Kênh 4 bỏ dạng cũ (cắt video sao Nhật). Mỗi video: **một**
 hành tinh / mặt trăng / cơn bão, kể bằng con số, **mỗi con số đặt cạnh một thứ người xem biết** (Trái Đất, sao Mộc,
 cơn bão mạnh nhất Nhật Bản, tốc độ âm thanh), một cú lật (thật ra nó là gì), và cuối là điều khoa học còn chưa biết.
-Luật chung vẫn giữ: **61–65 giây**, đo bằng `python tools/readings.py` ở tốc độ 1.25, nhắm **63–64 giây**.
+Luật chung về độ dài không áp cho kênh này: **tối thiểu 60 giây, không giới hạn trên** (xem đoạn dưới), đo bằng `python tools/readings.py` ở tốc độ 1.25.
 
 **Khung đã chốt ngày 9/12/2026** trên bản thử 10 giây `stories/2026-12-09-thu-uchu-hd189733b.json` (tranh hành tinh
 của ESA, ảnh thật biển Trái Đất, đoạn hoạt hình quỹ đạo Claude vẽ bằng code; chủ kênh: *"Đc, quá ổn, chốt kênh trc,
 đẩy luật mới lên cho kênh này đi"*). Luật đầy đủ bằng tiếng Anh: khối "`uchu` — channel 4" trong `CLAUDE.md`.
 
-**Đừng ước độ dài bằng số chữ.** Kịch bản HD 189733b ước "~65 giây (~348 chữ)" nhưng đo ra **46 giây** (428 mora) ở
-giọng của mình; chính video mẫu 1 cũng chỉ 50 giây nếu đọc bằng giọng mình. Một video 63–64 giây cần khoảng
-**590–620 mora**, tức **khoảng 18–20 câu ngắn** như trong kịch bản đó.
+**Độ dài: tối thiểu 60 giây, không giới hạn trên** (chủ kênh, 9/12/2026: *"Bỏ luật thời gian, chỉ cần tối thiểu 60s,
+còn lại cứ làm theo kịch bản t đưa là đc"*; trước đó là 61–65 giây). Máy từ chối video kênh 4 dưới 60 giây, không chặn
+video dài. Kịch bản chủ kênh tự đưa thì Claude dịch sang tiếng Nhật đúng từng câu, từng ý, không cắt, không thêm
+(#199: 19 câu, đo ra 82,5 giây).
+
+**Đừng ước độ dài bằng số chữ.** Kịch bản HD 189733b đầu tiên ước "~65 giây (~348 chữ)" nhưng đo ra **46 giây** (428
+mora) ở giọng của mình; chính video mẫu 1 cũng chỉ 50 giây nếu đọc bằng giọng mình. 60 giây cần khoảng **560 mora**.
+Đo bằng `python tools/readings.py stories/<tên>.json`.
 
 ```json
 {"title": "…", "date": "2026-12-10", "stage": "script", "issue": 206, "style": "uchu",
@@ -310,56 +355,67 @@ giọng của mình; chính video mẫu 1 cũng chỉ 50 giây nếu đọc bằ
 - Caption: như mục 4; điều khoa học chưa chắc (ví dụ "mưa thủy tinh" là suy ra từ quan sát, chưa ai thấy tận mắt)
   ghi trong dòng ※.
 
-### 3.6 Kênh 8 — repo `japan-remix-video-factory` (một nghề ở Nhật, người làm nghề tự kể)
+### 3.6 Kênh 8 — repo `japan-remix-video-factory` (Chuyện người nổi tiếng thế giới)
 
-**Từ 9/12/2026 kênh 8 làm dạng này** (chủ kênh: *"Làm về chủ đề công việc ở nhật đi, ví dụ cho vay nặng lãi, làm gái,
-dọn xác v...vv, những công việc mà dễ viết thành kịch bản ấy"*, rồi *"viết luật cho kênh m chọn đi, kênh đó sẽ làm dạng
-này"*): một người làm một nghề ở Nhật tự kể, xưng 私, nghề đó cho họ thấy gì về con người, tiền bạc, cuộc đời — tức là
-"lời sâu sắc", bài học cuộc sống, tư duy tiền bạc của 3 video mẫu (`doodle/nguon/` của repo remix), nhưng kể từ bên
-trong một nghề. Hình là **ảnh tìm được** phủ kín màn hình, chữ to ở giữa; không vẽ nữa. Tên phiếu vẫn là
-`[8. Tâm lý hoạt hình 2D]` (đó là nhãn của tài khoản). **Video mẫu: `doodle/stories/kodokushi-genba`** (phiếu #58,
-người dọn phòng người chết cô độc, 64,3 giây giọng đọc). Luật bằng tiếng Anh cho Claude: mục đầu `CLAUDE.md` của repo
-remix.
+**Từ 9/12/2026 kênh 8 chỉ làm chuyện người thật** (chủ kênh gửi video mẫu José Mujica 「一国の大統領が給料を受け取らない
+「深すぎる」理由」 cùng kịch bản Chuck Feeney, chốt kênh 8, rồi: *"Chỉ chuyện người thật"*, đổi tên kênh thành *"Chuyện Ng
+nổi tiếng thế giới"* và bảo xoá luật cũ). Một người thật nổi tiếng thế giới, một chuyện có thật, kể ở ngôi thứ ba, trên
+ảnh thật của người đó. Tên phiếu: `[8. Chuyện người nổi tiếng thế giới]`. Dạng "một nghề ở Nhật, người làm nghề tự kể
+(私)", 3 video mẫu "lời sâu sắc" và dạng tâm lý vẽ 2D đã bỏ cùng luật của chúng; video #58 (`kodokushi-genba`) chỉ còn
+là bản ghi trong `DA-LAM.md` của repo remix. Luật bằng tiếng Anh cho Claude: mục đầu `CLAUDE.md` của repo remix.
 
-**Kịch bản** (rút từ lời chủ kênh trên 3 kịch bản đầu):
-1. **Một nghề, một người kể, một video.** Nghề ở Nhật người xem từng nghe mà chưa thấy từ bên trong, dễ thành chuyện
-   (ví dụ của chủ kênh: cho vay nặng lãi, nghề đêm, dọn xác; 3 bài đầu: 特殊清掃, quán đêm Kabukichō, thám tử ngoại tình).
-2. **Xưng 私, nói です/ます, lời chau chuốt** (chủ kênh: *"dùng từ tôi thôi thôi, kiểu: tôi làm nghề …"*, *"chau chuốt
-   lại từ ngữ"*). Không giọng thô, không kể lại lời người khác (「…が言った深い言葉」).
-3. **Không đọc tên video làm câu mở** (chủ kênh, về câu 「孤独死の部屋を片付けてきた特殊清掃員が言った、「心に刺さる」深い言
-   葉。」: *"bỏ cái hook vớ vẩn đấy đi, m thử tự đọc xm có chấp nhận đc k"*). Câu 1: tôi là ai — nghề, có số thì thêm
-   số (「私は、孤独死の現場を片付ける仕事をしています。」, 「私は探偵として、3000件の浮気調査を手がけてきました。」). Câu 2:
-   điều đắt nhất nghề cho thấy — một câu nghe đi nghe lại, hoặc một sự trái ngược (「ご遺族から一番多く聞く言葉は、「関わりた
-   くない」です。」).
-4. **Rồi theo thứ tự**: 3–4 thứ cụ thể người kể thấy, nghe, chạm (mùi qua tường, thư chưa bóc, lịch dừng ở tháng mất,
-   tiền mặt trong tủ) → cú xoay (「けれど、亡くなった人が、冷たい人間だったわけではありません。」) → 1–2 bài học ngắn, lời
-   thường, hay theo kiểu 「AではなくBです」 → một lời với người xem (「今日、電話してください。」) → câu cuối quay về nghề, có
-   điều mới (「「明日でいい」と思っていた人の部屋を、私は何度も片付けてきました。」).
-5. **Người kể là nhân vật dựng** (gộp từ lời người làm nghề đó trên báo, sách): kể điều nghề đó thật sự cho thấy; không
-   bịa sự việc hay lời nói của một người thật có tên. Caption có dòng ※ nói rõ (「語り手の「私」は、…の仕事をもとにした人
-   物で、実在の特定の人ではありません。」); con số trong kịch bản phải đúng, nguồn ghi trong cùng dòng ※.
-6. **63–64 giây, đo bằng máy**, 14–17 câu; đọc lại như người xem lướt qua trước khi gửi.
+**Kịch bản**:
+1. **Một người thật nổi tiếng thế giới, một chuyện có thật**: người xem từng nghe tên, hoặc việc người đó làm gây bất
+   ngờ ngay (tổng thống không nhận lương, tỉ phú không có nhà, không có xe). Tiếng Nhật. **Dài bao nhiêu cũng được,
+   tối thiểu 60 giây** (chủ kênh 11/12/2026: *"kịch bản bao nhiêu thì dựng bấy nhiêu, tối thiểu 60s là đc"*; video mẫu
+   Mujica dài 93 giây). Kịch bản dài được dựng nguyên, không cắt.
+2. **Câu đầu là tiêu đề, đọc lên trong lúc khung tiêu đề nền trắng hiện giữa màn hình**: một câu có sự trái ngược, kiểu
+   「深すぎる」理由 (「一国の大統領が給料を受け取らない「深すぎる」理由。」, 「1兆円の大富豪が、家も車も持たない「深すぎる」
+   理由。」), có `"end": true`. Các dòng của khung tiêu đề ghi vào `"card"`: 2–4 dòng, mỗi dòng khoảng 10 chữ, chữ in nhỏ
+   (trợ từ) đặt trong `{}` (「1兆円{の}大富豪{が}」).
+3. **Rồi kể ở ngôi thứ ba** (この老人, 彼): trước hết một điều nhỏ người xem nhìn thấy được (chiếc đồng hồ rẻ, chuyến
+   tàu), rồi cú xoay (thật ra ông là ai), việc ông làm, lý do bằng lời thật của chính ông, kết bằng một cảnh hoặc một câu
+   nói thật.
+4. **Chữ đỏ**: ghi vào `"keys"` 2–6 cụm ngắn, chép đúng từng chữ trong câu (số tiền, cái tên, câu nói thật trong 「」).
+5. **Đúng sự thật**: không bịa, không kể sai sự việc hay lời nói của người có tên. Câu nào Claude không tìm được
+   nguồn (hoặc nguồn nói ngược lại) thì **vẫn giữ nguyên, caption ghi dòng ※** là chưa được xác nhận (chủ kênh
+   11/12/2026, về câu 「あの時、本当に正しかったのか分からない」 trong kịch bản Edward VIII: *"Giữ nguyên, ghi ※"*); Claude
+   ghi lên phiếu những câu đó. Ngày tháng, con số sai rõ ràng thì sửa. Bản thử từng sai ở đây: Feeney mất
+   ngày 9/10/2023 chứ không phải năm 2020; ông giữ bí mật việc cho tiền đến năm 1997, không phải suốt 38 năm; chiếc
+   đồng hồ là Casio khoảng 15 đô. Điều chưa chắc ghi ở dòng ※ của caption.
+6. **Người ít ảnh** (như Feeney): nên ghi vào phiếu những cảnh mình hình dung cho từng câu; câu nào không thể có ảnh
+   đúng thì nên viết lại trước khi gửi.
+
+**Ảnh** (Claude lo; bên kịch bản biết để viết cho dễ có ảnh). Bản thử `feeney-thu` chưa được duyệt (*"Video tao gửi cho
+m đâu có chuyện chữ che mất mặt nhân vật như vậy, hơn nữa ảnh và cảnh cũng k đúng"*), nên: mặt nhân vật ở nửa trên màn
+hình, ảnh nửa người hoặc cả người như video mẫu, không dùng ảnh cận mặt to kín màn hình; chữ đứng cùng một độ cao trên
+mọi ảnh; câu nào cũng có ảnh đúng điều câu đó nói (nói đồng hồ 1.500 yên thì thấy đồng hồ rẻ trên cổ tay, nói đi tàu thì
+thấy ông lão trên tàu); câu nào không có ảnh đúng thì Claude báo chủ kênh trước khi dựng. Chủ kênh duyệt bảng ảnh
+trước khi dựng.
 
 File: `doodle/stories/<tên>/story.json` và `doodle/stories/<tên>/caption.txt`. Mở phiếu **ở repo remix**:
 `python tools/video_issue.py 8 "<tên tiếng Nhật>" "<ý chính tiếng Việt>"`.
 
 ```json
-{"title": "孤独死の現場を片付ける私が、遺族から一番多く聞く言葉", "issue": 58,
+{"title": "1兆円の大富豪が、家も車も持たない「深すぎる」理由", "issue": 0,
  "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15},
+ "card": ["1兆円{の}大富豪{が}", "家も車も持たない", "「深すぎる」理由"],
+ "keys": ["1兆円を超える資産", "チャック・フィーニー"],
  "lines": [
-   {"text": "私は、孤独死の現場を片付ける仕事をしています。"},
-   {"text": "ご遺族から一番多く聞く言葉は、「関わりたくない」です。", "end": true},
-   {"text": "この国では毎年2万人以上が、…", "say": "このくにではまいねん…"}]}
+   {"text": "1兆円の大富豪が、家も車も持たない「深すぎる」理由。", "end": true},
+   {"text": "1500円の腕時計をつけ、電車で移動するこの老人。"},
+   {"text": "実は、1兆円を超える資産を持つ大富豪でした。", "end": true},
+   {"text": "彼の名は、チャック・フィーニー。"}]}
 ```
 
-- Mỗi dòng là `{"text": …}`, thêm `"say"` khi cần, `"end": true` ở câu cuối của một phần (máy nghỉ một nhịp). Không cần
-  ghi ảnh, nhạc: Claude tìm ảnh (chủ kênh duyệt bảng ảnh trước khi dựng) và thêm nhạc.
-- Đo: `python tools/readings.py doodle/stories/<tên>` — nhắm **63–64 giây** như mọi kênh (máy từ chối video dưới
-  61 giây).
-- Caption theo mẫu `doodle/stories/kodokushi-genba/caption.txt`: dòng tiêu đề, 2–4 câu, các dòng ※ (người kể là nhân
-  vật dựng, nguồn con số), dòng hashtag có `#shorts`, dòng cuối:
-  `声：VOICEVOX:青山龍星　画像：ウェブ上の写真（出典は credits.txt）`. Dòng 「※一部の画像はAIで生成したイメージです。」
-  do Claude thêm sau khi chọn ảnh (bên kịch bản chưa biết ảnh).
+- `"issue"`: số phiếu công cụ in ra. Mỗi dòng là `{"text": …}`, thêm `"say"` khi cần, `"end": true` ở câu cuối của
+  một phần (máy nghỉ một nhịp). Không cần ghi ảnh, nhạc: Claude tìm ảnh và thêm nhạc.
+- Đo: `python tools/readings.py doodle/stories/<tên>` (chạy ở repo remix) — **tối thiểu 60 giây**, không có mức
+  trên (máy từ chối video dưới 60 giây).
+- **Chuyện đã làm rồi thì đừng gửi**: đọc `DA-LAM.md` của repo remix, cả hai bảng Hoàng gia Anh cũ. Edward VIII và
+  Wallis đã làm ngày 24/11/2026; chủ kênh 11/12/2026: *"Đổi người khác"*.
+- Caption: dòng tiêu đề, 2–4 câu, các dòng ※ (điều chưa chắc), dòng hashtag có `#shorts`, dòng cuối:
+  `声：VOICEVOX:青山龍星　画像：ウェブ上の写真（出典は credits.txt）`.
 
 ### 3.9 Kênh 13 — `xpost` (truyện tự kể như một bài đăng dài, chốt ngày 9/12/2026)
 
@@ -404,7 +460,11 @@ hai bản thử (chủ kênh: *"Chốt, cho ảnh chuyển động nhẹ, kiểu
   người thường nên dùng tranh vẽ hoặc ảnh đồ vật, nơi chốn, không dùng ảnh thật của người thường (nhất là học sinh).
 - Không có `who`, `kicker`, `headline`, `label` (máy báo lỗi nếu có `who`). `keywords` không bắt buộc: có thì in đỏ
   (video mẫu không có).
-- Một giọng 青山龍星 đọc hết, cả câu thoại; nhạc piano nhẹ. Độ dài vẫn 61–65 giây, đo bằng `tools/readings.py`.
+- Một giọng 青山龍星 đọc hết, cả câu thoại; nhạc piano nhẹ.
+- **Độ dài: không giới hạn trên, dựng đúng nguyên văn kịch bản** (chủ kênh, 11/12/2026: Claude đo kịch bản
+  「毎週月曜、僕から500円を奪い続けた鬼教師の話」 ra 158 giây, hỏi cắt còn 61–65 giây hay cho kênh 13 làm video dài như video
+  mẫu 197 giây; chủ kênh: *"Giữ nguyên, dựng đi"*). Tối thiểu vẫn 61 giây. Vẫn đo bằng `tools/readings.py` để biết
+  video dài bao nhiêu. Video đầu tiên dài: phiếu #204.
 - Bản thử khung (chỉ để xem khung, không đăng): `stories/2026-12-09-thu-xpost-41nin.json` (36,7 giây, nguyên chữ 3 trang
   đầu của video mẫu) và `stories/2026-12-09-thu-xpost-anh.json` (8,4 giây, 4 câu đầu, mỗi câu một tranh — bản được chốt).
 
@@ -427,4 +487,5 @@ hai bản thử (chủ kênh: *"Chốt, cho ảnh chuyển động nhẹ, kiểu
 ## 5. Claude sẽ không làm gì
 
 - Không viết lại, không rút gọn, không thêm câu vào kịch bản và caption đã đẩy. Chỉ thêm `"say"` khi nghe thấy máy
-  đọc sai âm. Kịch bản có lỗi (sai tên, sai chữ, độ dài ngoài 61–65 giây) thì Claude ghi ở phiếu để bên mày sửa.
+  đọc sai âm. Kịch bản có lỗi (sai tên, sai chữ, độ dài ngoài 61–65 giây; kênh 4 và 14 không có trần) thì Claude ghi ở phiếu để
+  bên mày sửa.
