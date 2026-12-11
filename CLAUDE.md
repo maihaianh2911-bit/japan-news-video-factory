@@ -109,13 +109,15 @@ hai, làm 昭和の物語 đi".
   owner says the audience is 80 % over 35. Two kinds are merged:
   1. **The love and family of the stars of Shōwa.** A singer, an actor or an entertainer the audience knows at once: a
      couple, or a parent and a child, in a hard spot (an illness, a death, a separation, the public against them), and the
-     one real moment that answers it. Possible people (not yet checked against the record): 山口百恵と三浦友和,
-     石原裕次郎とまき子夫人, 坂本九と柏木由紀子 (日航機事故), 夏目雅子と伊集院静, 美空ひばりと息子, 高倉健. Why this kind: the
+     one real moment that answers it. Not yet in the record on 11/12/2026: 石原裕次郎とまき子夫人, 松田優作と家族,
+     渥美清, 植木等と父, 加山雄三と妻, 向田邦子, 吉永小百合. Already made (not again without asking): 山口百恵と三浦友和,
+     夏目雅子と伊集院静, 坂本九と柏木由紀子, 美空ひばり (six videos), 高倉健 (two), 樹木希林, 松田聖子. Why this kind: the
      stopped table "Chuyện đời sao Nhật" drew 60K (`danjuro-mao`), 18K (`nakao-ikenami`) and 11K (`saijo-hideki-8nen`),
      and channel 1's most-viewed couple story was `masako-rikon` (105K).
   2. **The true stories of famous Japanese from Meiji to Shōwa**, in the manner of NHK's 「プロジェクトX」: a hard spot and
-     how the person answered it. This covers founders and makers (松下幸之助, 本田宗一郎, 安藤百福), the country's great
-     works (東海道新幹線, the 1964 東京オリンピック, 黒部ダム) and statesmen (吉田茂, 田中角栄). The imperial stories that
+     how the person answered it. This covers founders and makers (安藤百福, 手塚治虫), the country's great works and
+     moments (南極のタロとジロ, 黒部ダム, the 1964 東京オリンピック), statesmen (吉田茂, 白洲次郎, 田中角栄) and ハチ公. Already
+     made: 松下幸之助, 本田宗一郎, ソニー, 十河信二 and the 新幹線 (also a drawn video in the remix repo). The imperial stories that
      drew views were of this era (`showa-sokushitsu` 127K, `showa-macarthur` 75K), and `nogi-meiji` (#197) is of this
      kind.
   3. **Now and then an imperial story**, when there is a good one: written by block 1 or block 7H, with their seals.
