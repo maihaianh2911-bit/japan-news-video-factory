@@ -211,6 +211,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [seinan-senso](seinan-senso/README.md) | 7 |
 | [sekigahara-1600](sekigahara-1600/README.md) | 5 |
 | [sengoku-tami](sengoku-tami/README.md) | 1 |
+| [senkan-yamato](senkan-yamato/README.md) | 13 |
 | [seria](seria/README.md) | 8 |
 | [shiga-2018](shiga-2018/README.md) | 5 |
 | [shimura-ken](shimura-ken/README.md) | 6 |
