@@ -1,0 +1,2 @@
+コードで描画（Remotion）：凍った空気が雪になって降るイメージ
+tools/uchu_anim (taiyo: yuki)

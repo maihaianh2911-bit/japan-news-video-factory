@@ -23,6 +23,7 @@ For every entry of "searches" not searched before:
 - "file:stories/media/<story>/<name>.jpg": a picture kept in the repository (e.g. cut out of the owner's source
   video, owner 16/11/2026), credited as 元動画 (the source video). "file:stories/media/<story>/<name>.mp4" is a moving
   picture, a clip of the source video (news/clips.py): copied as <k>-1.mp4 beside a still of its middle, <k>-1.jpg.
+  A picture or a clip made here (composed, or drawn in code) is credited by the first line of <name>.credit.txt.
 - "music:file:stories/media/<…>.mp3": a piece kept in the repository (the owner's own, 25/11/2026), credited by
   the first line of <name>.credit.txt beside it.
 - "music:<words>": recordings on Wikimedia Commons (public domain, CC0, CC BY, CC BY-SA), up to 4 files of at most
@@ -952,8 +953,13 @@ def file_find(path, k, out):
         width, height, seconds = probe(source)
         shutil.copyfile(source, out / f"{k}-1{source.suffix.lower()}")
         still(source, seconds / 2, out / f"{k}-1.jpg")
+        # a clip drawn here in code (tools/uchu_anim) names what it is drawn from in <name>.credit.txt, as a picture does
+        credit = source.with_suffix(".credit.txt")
+        drawn = credit.is_file()
+        artist = credit.read_text(encoding="utf-8").strip().splitlines()[0] if drawn else "元動画"
         return [{"title": source.name, "page": "", "width": width, "height": height, "license": "",
-                 "license_url": "", "artist": "元動画", "description": f"clip from the source video: {path}",
+                 "license_url": "", "artist": artist,
+                 "description": f"clip drawn in code: {path}" if drawn else f"clip from the source video: {path}",
                  "file": f"{k}-1.jpg", "clip": f"{k}-1{source.suffix.lower()}", "seconds": round(seconds, 2)}]
     with Image.open(source) as original:
         picture = flat(original)
