@@ -14,6 +14,6 @@ HERE=$(cd "$(dirname "$0")" && pwd)
 OUT=$(realpath -m "$2")
 BROWSER=${REMOTION_BROWSER:-$(ls /opt/pw-browsers/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell 2>/dev/null | head -1)}
 cd "$HERE"
-npx remotion render src/index.ts "$1" "$OUT" --codec=h264 --crf=18 --muted --log=warn "${@:3}" \
+npx remotion render src/index.ts "$1" "$OUT" --codec=h264 --crf=${CRF:-18} --muted --log=warn "${@:3}" \
   ${BROWSER:+--browser-executable="$BROWSER"}
 echo "$OUT"
