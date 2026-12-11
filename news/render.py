@@ -1804,7 +1804,10 @@ def fushi_card(beat):
     above it. Returns the dark veil and the words apart: the words pop in."""
     veil = Image.new("RGBA", (W, H), (0, 0, 0, 150))
     words = beat.value if beat.value.startswith("「") else f"「{beat.value}」"
-    rows, size = fit(words, 1000, 134, 2, smallest=80)
+    # one row while it stands at 100 px or more (「搾取される側」 at 134 px left 「側」」 alone on a second row);
+    # two rows of phrases only for a longer value (「嫌われることを / 恐れている」)
+    one = next((size for size in range(134, 99, -2) if font(size).getlength(words) <= 1000), None)
+    rows, size = (words, one) if one else fit(words, 1000, 134, 2, smallest=80)
     layer = Image.new("RGBA", (W, 700), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
     y = 60

@@ -85,7 +85,9 @@ in the list of one account, so the numbers are sure.
   nothing else** (in Vietnamese §3.3 of `HUONG-DAN-BEN-KICH-BAN.md`). The rules of the 60-second situations
   (`countdown`, 8/12/2026) were taken out, not kept beside them: their block is `git show fa15c68:CLAUDE.md`; the
   `countdown` frame stays in the engine for its trial (`2026-12-08-thu-countdown-shuden`) and belongs to no channel. The
-  issue title stays `[14. Tình huống 60 giây]` (the account's label, as channels 4, 6 and 13 kept theirs).
+  issue title stays `[14. Tình huống 60 giây]` (the account's label, as channels 4, 6 and 13 kept theirs). **Since
+  11/12/2026 a channel-14 video has no ceiling of length** (owner, of that script at 75.9 s: "Đổi luật, cứ làm đúng như
+  kịch bản t gửi, đừng quan tâm đến thời gian"; the block of `fushi`).
 - `python tools/video_issue.py --list` marks the six with ★ (both repos).
 - **Claude's reading, not the owner's words**: an issue of one of the six is taken first. Channel 1 was not named; the
   owner called it the account to keep on 8/12/2026, so its issues are built as before. An issue of another channel that
@@ -317,8 +319,13 @@ white heavy mincho (Noto Serif JP Black) with a soft dark glow, no hard outline,
 `keywords` in orange. **A scene with a `value`** is a card over its darkened picture for the whole scene: the `value`
 big in white between 「」 (14 characters at most, about y 900), the `evidence` small in orange over it (「1つ目」), a
 white flash, a red and a blue light drifting over it, a hit on the sound; it comes in by a hard cut (the flash is the
-cut), and its captions run under it as usual. No line is printed as a quote (`"quote"` is not needed). 61–65 s at 1.25
-(common rules 2 and 3).
+cut), and its captions run under it as usual. No line is printed as a quote (`"quote"` is not needed). Speed 1.25. **The
+length: no ceiling, the owner's script built word for word** (owner, 11/12/2026, when the script of 「優しい人ほど一生貧乏」
+measured 75.9 s: "Đổi luật, cứ làm đúng như kịch bản t gửi, đừng quan tâm đến thời gian"; until then 61–65 s): `python -m
+news` and `tools/readings.py` hold no ceiling for a `fushi` story. **Claude's reading**: the floor of 61 s (common rule
+2) stays, as the owner spoke of a script too long; a script the owner pastes in the chat, with nothing on `main`, is
+laid out by Claude (the words unchanged, the scenes cut where the pictures need it), its issue opened and its caption
+written from the script's own words, as #199 of channel 4 was.
 ```json
 {"title": "…", "date": "2026-12-10", "stage": "script", "issue": 207, "style": "fushi",
  "kicker": "残酷な理由3選", "masthead": "なぜ「優しい人」ほど\n一生貧乏なのか？",
@@ -337,7 +344,7 @@ cut), and its captions run under it as usual. No line is printed as a quote (`"q
 unchanged, so that the picture changes with it.)
 - **A new picture every 3–4 seconds** (at most 5, none twice), each showing what its words say, as on the trial
   (pictures of 1.5–3.8 s): a scene read longer gets two or more (Claude lays them out); a 64-second video takes about
-  16–20. Each scene has a `headline` (not shown in this frame, kept for the lists).
+  16–20, a 76-second one about 23. Each scene has a `headline` (not shown in this frame, kept for the lists).
 - **The shape of the model video and of the trial** (Claude's reading of them; the words are the script side's): the
   hook read over the cover (the title stands on it, not read); the turn that makes the viewer stay (「実は、世の中の
   成功者のほとんどは、他人から見れば『冷たい人』です」); the card 「残酷な理由」 with 「…3つ言います」; each reason opened
@@ -357,7 +364,7 @@ unchanged, so that the picture changes with it.)
   then the character, word for word: **A, the nice guy** (いい人): `a short round-faced Japanese office worker with
   droopy eyebrows, a forced apologetic smile and sweat drops, beige knit cardigan, white shirt, loose brown tie`;
   **B, the cold successful man** (成功者): `a tall Japanese man with a sharp jaw, slicked-back hair, narrow cold eyes
-  and a faint smirk, charcoal three-piece suit, gold watch`; then what the scene shows. The cover is square (1024×1024;
+  and a faint smirk, charcoal three-piece suit, gold watch`; a third character a story needs is described once and used word for word in each of its prompts, and drawn first on a sheet of its own (the boss C of #202: `stories/media/2026-12-11-yasashii-binbou/PROMPT.md`, the model of a story's prompts); then what the scene shows. The cover is square (1024×1024;
   shown 1080×920, its top and bottom 8 % cut), every other picture tall (1024×1536; shown 1080×1920, about a tenth cut
   at each side): the main character in the middle 60 % of the width, the face above 0.56 of the height (the captions
   stand from 0.57 to 0.70; the preview warns), the lower middle plain, no text in the picture. Every tall picture's
@@ -603,7 +610,8 @@ it stands in that channel's own section.
    (67 < n ≤ 90): the ceiling of that one video becomes n (owner, 9/12/2026, of the Nogi script of issue #197 measured
    at 72.6 s: "Cho dài 72 giây lần này"; `2026-12-09-nogi-meiji` carries 75). Only on the owner's word, for one video.
    **Channel 4's `uchu` videos are at least 60 s with no ceiling** (owner, 9/12/2026: "Bỏ luật thời gian, chỉ cần
-   tối thiểu 60s"; the block of `uchu`). **Channel 6's `kiroku` documentary is 90–100 s** (owner, 9/12/2026: "bỏ luật dựng cũ"; first section): `python -m
+   tối thiểu 60s"; the block of `uchu`). **Channel 14's `fushi` videos have no ceiling either** (owner, 11/12/2026:
+   "Đổi luật, cứ làm đúng như kịch bản t gửi, đừng quan tâm đến thời gian"; the block of `fushi`). **Channel 6's `kiroku` documentary is 90–100 s** (owner, 9/12/2026: "bỏ luật dựng cũ"; first section): `python -m
    news` refuses a `kiroku` voice over 102 s, and `tools/readings.py` warns over 98 s for it.
 4. **A channel's own rules are for that channel only** (owner, 26/11/2026: "Đừng dùng luật của kênh phim vào
    đây"). A new channel that has no rules of its own yet follows these common rules and nothing else; ask the

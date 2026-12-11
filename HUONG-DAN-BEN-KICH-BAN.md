@@ -32,7 +32,7 @@ Claude dựng trước; kênh 1 vẫn dựng như cũ; phiếu kênh khác vẫn
    Không gõ tên phiếu bằng tay. `python tools/video_issue.py --list` in bảng 14 kênh.
 3. Viết file kịch bản (mẫu ở mục 3) với `"stage": "script"` và `"issue": <số phiếu>`.
 4. Đo và sửa cách đọc: `python tools/readings.py stories/<tên>.json` → nhắm **63–64 giây** (kênh 6 khung
-   `kiroku`: **90–100 giây**, mục 3.7); chữ nào máy đọc sai thì
+   `kiroku`: **90–100 giây**, mục 3.7; kênh 4 và kênh 14 không giới hạn trên, mục 3.8 và 3.3); chữ nào máy đọc sai thì
    đổi dòng đó thành `{"text": "…", "say": "<cách đọc bằng kana>"}` rồi đo lại. Kiểm tra file:
    `python -m news.custom stories/<tên>.json` (phải in `OK`).
    **Công cụ đo đã được chỉnh lại ngày 8/12/2026** (lấy bản mới trên `main` trước khi đo): nó đếm đúng mọi chỗ
@@ -152,7 +152,13 @@ luật cũ đi đừng để chồng chéo"*. Luật "tình huống 60 giây" (`
 `[14. Tình huống 60 giây]` (tên tài khoản).
 
 **Nội dung**: một câu hỏi về tiền, công việc, con người (vì sao người tốt nghèo, vì sao người lạnh lùng giàu…), trả
-lời bằng 3 lý do tàn nhẫn, kể thẳng, có cú lật. **61–65 giây** ở tốc độ 1.25, đo bằng máy (63–64 giây).
+lời bằng 3 lý do tàn nhẫn, kể thẳng, có cú lật. Tốc độ 1.25.
+
+**Độ dài: không giới hạn trên, dựng đúng nguyên văn kịch bản chủ kênh gửi** (chủ kênh, 11/12/2026, khi kịch bản
+「優しい人ほど一生貧乏」 đo ra 75,9 giây: *"Đổi luật, cứ làm đúng như kịch bản t gửi, đừng quan tâm đến thời gian"*;
+trước đó là 61–65 giây). Máy không chặn video kênh 14 vì dài nữa; mức tối thiểu 61 giây (luật chung số 2) vẫn giữ
+(Claude hiểu vậy, chủ kênh chưa nói về mức dưới). Kịch bản chủ kênh dán thẳng vào chat thì Claude dựng nguyên văn,
+tự chia cảnh (không đổi chữ), mở phiếu và viết caption từ chính lời kịch bản, như video #199 của kênh 4.
 
 ```json
 {"title": "…", "date": "2026-12-10", "stage": "script", "issue": 207, "style": "fushi",
@@ -183,7 +189,7 @@ lời bằng 3 lý do tàn nhẫn, kể thẳng, có cú lật. **61–65 giây*
   chạy bên dưới. Dùng cho câu 「残酷な理由を3つ言います」 và cho mở đầu từng lý do (`value` = lý do gói trong vài chữ).
 - Không cần `"quote"` (khung này không in câu to giữa màn hình). Mỗi cảnh có `label` và `headline` (không hiện, để
   tra). Một cảnh = một ý ngắn: **cứ 3–4 giây một tranh** (tối đa 5 giây), cảnh đọc lâu hơn thì Claude đặt 2 tranh;
-  video 64 giây cần khoảng **16–20 tranh**. Cảnh ngắn thì tranh đổi nhanh, giống bản thử (mỗi cảnh 1,5–3,8 giây).
+  video 64 giây cần khoảng **16–20 tranh**, video 76 giây khoảng 23. Cảnh ngắn thì tranh đổi nhanh, giống bản thử (mỗi cảnh 1,5–3,8 giây).
 - **Dáng bài của video mẫu và bản thử** (Claude đọc từ video mẫu, lời là của bên kịch bản): đọc câu hook trên bìa →
   một câu lật khiến người xem ở lại (「実は、世の中の成功者のほとんどは、他人から見れば『冷たい人』です」) → thẻ
   「残酷な理由」 với 「…3つ言います」 → mỗi lý do mở bằng thẻ của nó rồi kể trong 2–4 cảnh → lý do mạnh nhất để cuối.
@@ -455,4 +461,5 @@ hai bản thử (chủ kênh: *"Chốt, cho ảnh chuyển động nhẹ, kiểu
 ## 5. Claude sẽ không làm gì
 
 - Không viết lại, không rút gọn, không thêm câu vào kịch bản và caption đã đẩy. Chỉ thêm `"say"` khi nghe thấy máy
-  đọc sai âm. Kịch bản có lỗi (sai tên, sai chữ, độ dài ngoài 61–65 giây) thì Claude ghi ở phiếu để bên mày sửa.
+  đọc sai âm. Kịch bản có lỗi (sai tên, sai chữ, độ dài ngoài 61–65 giây; kênh 4 và 14 không có trần) thì Claude ghi ở phiếu để
+  bên mày sửa.

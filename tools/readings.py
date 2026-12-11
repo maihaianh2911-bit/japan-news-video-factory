@@ -161,9 +161,11 @@ def main(path):
     kiroku = story.get("style") == "kiroku"
     top, near = (100.0, 98.0) if kiroku else (MAXIMUM, OVER)
     rule = "; the kiroku frame of channel 6: up to 100 s" if kiroku else ""
-    # "uchu" (channel 4; owner, 9/12/2026: "Bỏ luật thời gian, chỉ cần tối thiểu 60s"): at least 60 s, no ceiling
+    # "uchu" (channel 4; owner, 9/12/2026: "Bỏ luật thời gian, chỉ cần tối thiểu 60s"): at least 60 s, no ceiling;
+    # "fushi" (channel 14; owner, 11/12/2026: "cứ làm đúng như kịch bản t gửi, đừng quan tâm đến thời gian"): no
+    # ceiling, at least 61 s (common rule 2)
     least = 60.0 if story.get("style") == "uchu" else MINIMUM
-    if story.get("style") == "uchu":
+    if story.get("style") in ("uchu", "fushi"):
         top = near = float("inf")
     if speaker is not None:   # measured: the length is known to a few tenths of a second
         if seconds < least + 0.5:
