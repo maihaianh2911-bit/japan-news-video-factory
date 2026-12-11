@@ -1,0 +1,141 @@
+[
+ {
+  "k": 1,
+  "query": "file:stories/media/2026-12-11-senkan-yamato/hook-yamato-1941.jpg",
+  "results": [
+   {
+    "title": "hook-yamato-1941.jpg",
+    "page": "",
+    "width": 1350,
+    "height": 2400,
+    "license": "",
+    "license_url": "",
+    "artist": "reddit.com (r/WorldOfWarships, colourised by the poster)",
+    "description": "composed from other pictures: stories/media/2026-12-11-senkan-yamato/hook-yamato-1941.jpg",
+    "file": "1-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "file:stories/media/2026-12-11-senkan-yamato/yamato-koshi-1941.jpg",
+  "results": [
+   {
+    "title": "yamato-koshi-1941.jpg",
+    "page": "",
+    "width": 1350,
+    "height": 2400,
+    "license": "",
+    "license_url": "",
+    "artist": "x.com (むぎねこ提督 @muginekosikikan, colourised)",
+    "description": "composed from other pictures: stories/media/2026-12-11-senkan-yamato/yamato-koshi-1941.jpg",
+    "file": "2-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "file:stories/media/2026-12-11-thu-kiroku-yamato/sunpou-263m.mp4",
+  "results": [
+   {
+    "title": "sunpou-263m.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "Alexpl (CC BY-SA 3.0) の側面図をもとにコードで描いた図（全長と主砲の射程を同じ縮尺で）",
+    "description": "clip drawn in code: stories/media/2026-12-11-thu-kiroku-yamato/sunpou-263m.mp4",
+    "file": "3-1.jpg",
+    "clip": "3-1.mp4",
+    "seconds": 3.9
+   }
+  ]
+ },
+ {
+  "k": 4,
+  "query": "file:stories/media/2026-12-11-thu-kiroku-yamato/chizu-kouro.mp4",
+  "results": [
+   {
+    "title": "chizu-kouro.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "Natural Earth（パブリックドメイン）の海岸線をもとにコードで描いた地図：大和の航路は概略",
+    "description": "clip drawn in code: stories/media/2026-12-11-thu-kiroku-yamato/chizu-kouro.mp4",
+    "file": "4-1.jpg",
+    "clip": "4-1.mp4",
+    "seconds": 4.6
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "file:stories/media/library/senkan-yamato/46cm-hou-houdan.jpg",
+  "results": [
+   {
+    "title": "46cm-hou-houdan.jpg",
+    "page": "",
+    "width": 1200,
+    "height": 764,
+    "license": "",
+    "license_url": "",
+    "artist": "whiteorder.net",
+    "description": "composed from other pictures: stories/media/library/senkan-yamato/46cm-hou-houdan.jpg",
+    "file": "5-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "file:stories/media/2026-12-11-thu-kiroku-yamato/yamato-kaihi-0407.jpg",
+  "results": [
+   {
+    "title": "yamato-kaihi-0407.jpg",
+    "page": "",
+    "width": 1920,
+    "height": 1522,
+    "license": "",
+    "license_url": "",
+    "artist": "Wikimedia Commons (U.S. Navy NH 62581, public domain)",
+    "description": "composed from other pictures: stories/media/2026-12-11-thu-kiroku-yamato/yamato-kaihi-0407.jpg",
+    "file": "6-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 7,
+  "query": "file:stories/media/library/senkan-yamato/1945-0407-daibakuhatsu.jpg",
+  "results": [
+   {
+    "title": "1945-0407-daibakuhatsu.jpg",
+    "page": "",
+    "width": 1920,
+    "height": 1852,
+    "license": "",
+    "license_url": "",
+    "artist": "unknown / Public domain",
+    "description": "composed from other pictures: stories/media/library/senkan-yamato/1945-0407-daibakuhatsu.jpg",
+    "file": "7-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 8,
+  "query": "music:file:stories/media/music/satie-gymnopedie-3.mp3",
+  "results": [
+   {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Erik Satie / Public domain",
+    "description": "kept in the repository: stories/media/music/satie-gymnopedie-3.mp3",
+    "file": "8-1.mp3",
+    "seconds": 91.1
+   }
+  ]
+ }
+]
