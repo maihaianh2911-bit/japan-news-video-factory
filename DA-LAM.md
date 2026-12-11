@@ -103,7 +103,12 @@ khung `fushi`. Dạng "tình huống 60 giây" (`countdown`) của 8/12/2026 đ�
 | --- | --- | --- | --- | --- |
 
 
-## Hoàng gia Nhật trước Reiwa — kênh 1 (55 video)
+## 昭和の物語 — kênh 1 (từ 11/12/2026; trước là Hoàng gia Nhật trước Reiwa) (55 video)
+
+**Từ 11/12/2026** (chủ kênh: "gộp cả hai, làm 昭和の物語 đi"): kênh 1 là 昭和の物語. Gồm chuyện vợ chồng, gia đình của sao
+Shōwa; chuyện thật của người Nhật nổi tiếng thời Minh Trị–Shōwa (kiểu 「プロジェクトX」); thỉnh thoảng vẫn có hoàng gia.
+Dấu 昭和の物語. Luật ở mục "11/12/2026" đầu `CLAUDE.md`. Trước khi nhận một chuyện, đọc bảng này, bảng "Chuyện đời sao Nhật"
+và bảng "Kênh 3".
 
 **Từ 8/12/2026** (chủ kênh: "ko ép nữa, chỉ cần hay là đc"): kênh 1 không ép một loại. Chuyện tranh cãi, hậu trường Hoàng
 gia (dấu 皇室秘話) làm cho kênh 1 thì mở phiếu kênh 1 và ghi vào bảng này. Trước khi nhận một chuyện, đọc cả bảng

@@ -45,7 +45,7 @@ trên các kênh đã đổi nội dung … để khi bên kịch bản mở phi
   - the repo: a channel's issue and story stand in the repo that makes it.
 The pairs that make the same kind on two accounts (2 and 11, 3 and 4, 5 and 10) cannot be told apart by
 their content, and are not: the number in the issue's title decides. An issue whose title carries an older name of its
-channel ("[7. Hậu trường Hoàng gia Nhật]", "[14. Người hùng giữa lằn sinh tử]", "[8. Tâm lý hoạt hình 2D]") is a video of the kind that channel
+channel ("[1. Hoàng gia Nhật trước Reiwa]", "[7. Hậu trường Hoàng gia Nhật]", "[14. Người hùng giữa lằn sinh tử]", "[8. Tâm lý hoạt hình 2D]") is a video of the kind that channel
 made then: only its table of DA-LAM.md is compared, so the old videos still pass.
 """
 import json
@@ -59,9 +59,10 @@ from urllib.parse import quote
 
 NEWS, REMIX = "maihaianh2911-bit/japan-news-video-factory", "maihaianh2911-bit/japan-remix-video-factory"
 # number: (name, repo, colour of its label, what it makes) — the table the owner locked in on 8/12/2026 (CLAUDE.md,
-# "The 14 channels since 8/12/2026"). Channel 1 is as it was. The issues opened before keep their old titles and labels.
+# "The 14 channels since 8/12/2026"). Channel 1 was "Hoàng gia Nhật trước Reiwa" until 11/12/2026, when the owner made it
+# 昭和の物語 ("gộp cả hai, làm 昭和の物語 đi"). The issues opened before keep their old titles and labels.
 CHANNELS = {
-    1: ("Hoàng gia Nhật trước Reiwa", NEWS, "b60205", "Hoàng gia Nhật: không ép một loại — tranh cãi, hậu trường (皇室秘話) và loại cũ đã có view (皇室の物語)"),
+    1: ("昭和の物語", NEWS, "b60205", "Chuyện Shōwa (từ 11/12/2026): vợ chồng, gia đình của sao Shōwa và chuyện thật của người Nhật nổi tiếng thời Minh Trị–Shōwa; thỉnh thoảng hoàng gia (皇室の物語, 皇室秘話)"),
     2: ("Review phim A", NEWS, "1d76db", "Review phim tình cảm, phim truyền hình — cắt từ video chủ kênh gửi"),
     3: ("Sao Nhật A", NEWS, "e99695", "Sao Nhật: cắt video YouTube (kênh đã ra khỏi beta) — từ video chủ kênh gửi"),
     4: ("Sao Nhật B", NEWS, "f9d0c4", "Khoa học vũ trụ: hành tinh, bão, con số so với Trái Đất — khung uchu (chốt 9/12/2026), ảnh NASA/ESA và ảnh thật máy tìm, hoạt hình Claude vẽ bằng code"),
@@ -82,7 +83,7 @@ FOCUS = {4, 6, 8, 12, 13, 14}
 # number: (the frame a story of the channel carries as "style", what its pictures are made of) — for --list and for
 # the script side; only FRAMES below is checked
 MAKES = {
-    1: ("story · album · magazine · band", "ảnh thật máy tìm; video chủ kênh gửi nếu có"),
+    1: ("magazine (hoặc story · album · band)", "ảnh thật máy tìm; video chủ kênh gửi nếu có"),
     2: ("band (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
     3: ("band · magazine (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
     4: ("uchu", "ảnh NASA/ESA và ảnh thật máy tìm, hành tinh đặt trên nền sao, ảnh so sánh Claude ghép; mỗi ảnh tối đa 5 giây"),
@@ -98,11 +99,11 @@ MAKES = {
     14: ("fushi", "tranh biếm hoạ kiểu Shōwa vẽ riêng cho từng câu chuyện (ChatGPT, prompt cố định; stories/media/<tên>/), bìa trắng; mỗi ảnh 3–4 giây"),
 }
 
-# The seals (kicker) that belong to one channel. Channel 1 is as it was on 8/12/2026 ("giữ nguyên tuyệt đối Kênh 1"):
-# its story carries one of its three seals. The seals of the star kinds are channels 3 and 4's together (the two make
+# The seals (kicker) that belong to one channel. Channel 1's story carries one of its seals: 昭和の物語 since
+# 11/12/2026, or one of the three imperial seals of before for an imperial story. The seals of the star kinds are channels 3 and 4's together (the two make
 # the same kind) and are not required. The seals of the kinds that stopped on 8/12/2026 (令和の皇室, 球界秘話, 戦国の物語,
 # 英国王室の物語 …) are no longer read.
-SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1},
+SEALS = {"昭和の物語": {1}, "皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1},
          "夫婦の物語": {3, 4}, "家族の物語": {3, 4}, "昭和のスター": {3, 4}, "あの人の今": {3, 4}, "人物伝": {3, 4}}
 SEALED_CHANNELS = {1}   # the channels whose story must carry one of their seals
 # The frames made for one kind (news/render.py). The frames of the kinds that stopped (sengoku, shinen, dagashi,

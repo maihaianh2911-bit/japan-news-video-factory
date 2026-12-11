@@ -38,7 +38,7 @@ def main():
         (sorted(tool.MAKES) == list(range(1, 15)), "every channel has its frame and material for --list"),
         (len(tool.FOCUS) == 6 and tool.FOCUS <= set(tool.CHANNELS), "the six focus accounts of 9/12/2026 are channels"),
         ([n for n, entry in tool.CHANNELS.items() if entry[1] == REMIX] == [8], "channel 8 alone is made in the remix repo"),
-        (tool.CHANNELS[1][0] == "Hoàng gia Nhật trước Reiwa", "channel 1 keeps its name"),
+        (tool.CHANNELS[1][0] == "昭和の物語", "channel 1 is 昭和の物語 since 11/12/2026"),
         (len({entry[0] for entry in tool.CHANNELS.values()}) == 14, "no two channels share a name"),
         (all(len(f"Kênh {n}: {entry[3]}"[:100]) > 20 for n, entry in tool.CHANNELS.items()), "every channel says what it makes"),
         # issue titles: the name of today, and an older name of the same account
@@ -54,7 +54,7 @@ def main():
         (tool.title_of(12, "題", "ý") == "[12. Truyện 2ch gia đình A] 題 — ý", "the tool writes the title of today"),
         (tool.story_name("stories/2026-12-09-x.json") == "2026-12-09-x", "a story's name is its file's"),
         (tool.story_name("doodle/stories/kokoro-x/story.json") == "kokoro-x", "a drawn story's name is its folder's"),
-        # channel 1 is as it was
+        # channel 1: 昭和の物語 since 11/12/2026, its imperial seals of before still pass
         (tool.SEALS["皇室の物語"] == {1} and tool.SEALS["皇室の話題"] == {1} and tool.SEALS["皇室秘話"] == {1},
          "the three imperial seals are channel 1's alone"),
         (stops(story("昭和天皇は涙を流しました。", style="story"), 1), "a channel-1 story without a seal stops"),
@@ -62,6 +62,11 @@ def main():
         (not stops(story("昭和天皇は涙を流しました。", style="story", kicker="皇室の物語"), 1), "皇室の物語 passes on channel 1"),
         (not stops(story("療養中の雅子さまに批判が集まっていました。", style="magazine", kicker="皇室秘話"), 1),
          "皇室秘話 passes on channel 1"),
+        (tool.SEALS["昭和の物語"] == {1}, "the seal 昭和の物語 is channel 1's alone (11/12/2026)"),
+        (not stops(story("山口百恵は、マイクをステージに置きました。", style="magazine", kicker="昭和の物語"), 1),
+         "昭和の物語 passes on channel 1"),
+        (stops(story("山口百恵は、マイクをステージに置きました。", style="magazine", kicker="昭和の物語"), 3),
+         "昭和の物語 stops under another channel"),
         (not stops(story("昭和天皇は涙を流しました。", style="story"), 1, name="2026-12-03-x"), "channel-1 stories before 4/12 are left alone"),
         (not stops(story("昭和天皇は涙を流しました。", style="story", trial=True), 1), "a trial needs no seal"),
         (stops(story("雅子さまは静かに答えました。", style="magazine", kicker="皇室秘話"), 7), "an imperial seal stops under another channel"),

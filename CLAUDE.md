@@ -98,6 +98,63 @@ in the list of one account, so the numbers are sure.
   machine (the `fushi` frame, fixed on 9/12/2026), but its pictures are drawn for each story: Claude writes their
   prompts from the approved script, the owner has ChatGPT draw them (the block "`fushi` — channel 14").
 
+### 11/12/2026: channel 1 becomes 昭和の物語 — this wins over every older line of this file about what channel 1 makes
+The owner, 11/12/2026: "Chủ đề hoàng gia k còn nội dung để làm nữa rồi, với tệp khán giả 80% 35+ thế này, có thể tiếp
+nối chủ đề nào vào kênh này". Claude proposed two kinds from the videos that drew views, and the owner chose: "gộp cả
+hai, làm 昭和の物語 đi".
+
+- **The name**: `1. 昭和の物語`, which `python tools/video_issue.py 1 …` writes. The issues opened before keep
+  `[1. Hoàng gia Nhật trước Reiwa]` and still pass the checks. The table in `DA-LAM.md` is "昭和の物語 — kênh 1".
+- **What a video is**: one true story of the Shōwa years (1926–1989), or of a person famous since Meiji or Taishō. The
+  owner says the audience is 80 % over 35. Two kinds are merged:
+  1. **The love and family of the stars of Shōwa.** A singer, an actor or an entertainer the audience knows at once: a
+     couple, or a parent and a child, in a hard spot (an illness, a death, a separation, the public against them), and the
+     one real moment that answers it. Possible people (not yet checked against the record): 山口百恵と三浦友和,
+     石原裕次郎とまき子夫人, 坂本九と柏木由紀子 (日航機事故), 夏目雅子と伊集院静, 美空ひばりと息子, 高倉健. Why this kind: the
+     stopped table "Chuyện đời sao Nhật" drew 60K (`danjuro-mao`), 18K (`nakao-ikenami`) and 11K (`saijo-hideki-8nen`),
+     and channel 1's most-viewed couple story was `masako-rikon` (105K).
+  2. **The true stories of famous Japanese from Meiji to Shōwa**, in the manner of NHK's 「プロジェクトX」: a hard spot and
+     how the person answered it. This covers founders and makers (松下幸之助, 本田宗一郎, 安藤百福), the country's great
+     works (東海道新幹線, the 1964 東京オリンピック, 黒部ダム) and statesmen (吉田茂, 田中角栄). The imperial stories that
+     drew views were of this era (`showa-sokushitsu` 127K, `showa-macarthur` 75K), and `nogi-meiji` (#197) is of this
+     kind.
+  3. **Now and then an imperial story**, when there is a good one: written by block 1 or block 7H, with their seals.
+- **What it is not**:
+  - the war itself (battles, 特攻, the front): that is channel 6's `kiroku`;
+  - a list of three: that is the 「…3選」 of channels 9 and 14;
+  - a star of Heisei or Reiwa: channel 3 makes Japanese stars from the owner's videos;
+  - a crime or a scandal told against a private person.
+
+  A star already told in the stopped table "Chuyện đời sao Nhật" (30 videos, posted on account 3) or by channel 3 is not
+  told again without asking the owner. Before a story is proposed, read the tables "kênh 1", "Chuyện đời sao Nhật" and
+  "Kênh 3" of `DA-LAM.md`.
+- **The writing** follows block 1's script rules (approved 4/12/2026) and the section "What the videos with views
+  share":
+  - the hook (at most 56 characters) names the person the audience knows in its first half and reaches the hard spot or
+    the contrast by second 3;
+  - one thread only;
+  - 2–3 real lines of the people; an old written line is put into spoken Japanese, with its wording in a ※ note;
+  - a rumour is framed as told and noted in the caption;
+  - the end is a concrete picture or "X years later";
+  - 12–15 sentences, measured at 63–64 s with `tools/readings.py`.
+- **The video**:
+  - frame `magazine`, as in #176, #197 and #200;
+  - seal (`kicker`) `昭和の物語`; an imperial story keeps `皇室の物語` or `皇室秘話`;
+  - the owner's flute (`music:file:stories/media/music/owner-flute-1-long.mp3`, volume 0.7) and `"voice": 2.4`;
+  - real photographs; a colourised copy of an old black-and-white photograph is welcome.
+- **The move of each picture fits that picture and its line** (owner, 9/12/2026, of #197 when it was first rendered with
+  push-in and pull-back in turn: "ko phải cứ phóng ra xong thu vào như thế, nó phải phù hợp với từng ảnh chứ"). This
+  replaces "every picture shown whole … push-in and pull-back in turn" in the section of 8/12/2026 below.
+  - Pan along a row of people or a walk.
+  - Rise or fall on a tall picture.
+  - Close-up on a face when the line turns to it.
+  - Punch-in on a shock.
+  - Hold on a quiet line.
+
+  Most pictures fill the frame. `"fit": "contain"` is only for a document, a magazine page, a TV frame, or a picture
+  whose faces a move would cut. #197 (as rendered again) and #200 were edited this way.
+- **The caption** is written as on every channel: its hashtags carry `#昭和 #昭和の物語 #shorts` and the person's name.
+
 ### Who does what
 - **The script side** (another assistant working with the owner) writes the script, measures it at 63–64 s
   (`python tools/readings.py stories/<name>.json`), sets the readings (`"say"`), writes the posting caption and opens the
@@ -139,7 +196,7 @@ in the list of one account, so the numbers are sure.
 ### The 14 channels (owner, 8/12/2026) — `python tools/video_issue.py --list` prints this table
 | # | Issue title | Repo | Frame (`style`) | What it is made of |
 | --- | --- | --- | --- | --- |
-| 1 | `[1. Hoàng gia Nhật trước Reiwa]` | news | `story` · `album` · `magazine` · `band`; seal `皇室の物語`, `皇室の話題` or `皇室秘話` | real photographs Claude searches; a video the owner sends when there is one. **Unchanged.** |
+| 1 | `[1. 昭和の物語]` since 11/12/2026 (before, `[1. Hoàng gia Nhật trước Reiwa]`): Shōwa stars' love and family, famous Japanese of Meiji–Shōwa, now and then the imperial family | news | `magazine` (or `story` · `album` · `band`); seal `昭和の物語`, or `皇室の物語` / `皇室の話題` / `皇室秘話` for an imperial story | real photographs Claude searches; a video the owner sends when there is one; the move of each picture fits it (section "11/12/2026") |
 | 2 | `[2. Review phim A]` romance films, TV drama | news | `band` (a 16:9 source whole in the wide band), `full` for a vertical source | cuts of the video the owner sends |
 | 3 | `[3. Sao Nhật A]` Japanese stars, cut from YouTube videos (the account out of beta) | news | `band` · `magazine`, `full` for a vertical source | cuts of the video the owner sends |
 | 4 | `[4. Sao Nhật B]` (the account's label) since 9/12/2026: a space explainer, at least 60 s, no ceiling | news | **`uchu`** (fixed 9/12/2026) | NASA/ESA/JAXA drawings and photographs, real photographs Claude searches; comparisons and animations Claude makes in code (`tools/space_pair.py`, `tools/uchu_anim/`) |
@@ -680,6 +737,9 @@ Delivery:
     away, average % viewed); Claude writes what got views into that channel's own rules.
 
 ## 8/12/2026: only channel 1 matters, and it is not held to one kind (read this first)
+**Changed on 11/12/2026**: channel 1 is now 昭和の物語 (section "11/12/2026: channel 1 becomes 昭和の物語" near the top),
+and the moves of #176 ("push-in and pull-back in turn") were replaced on 9/12/2026 by a move that fits each picture. The
+rest of this section is the record of 8/12/2026.
 On 8/12/2026 the owner showed in a chat a plan another assistant had drawn up from the owner's RPM table of the 14
 TikTok accounts (as that plan quotes the table, which Claude did not see: account 1 has a high RPM; accounts 2, 3, 5, 11
 and 12 a low one; the others none yet), and corrected the picture: "bây giờ chỉ có kênh 1 là cần giữ , còn lại 12 kênh
@@ -921,6 +981,8 @@ on it is written into that channel's block.
    subscribe.
 
 ### 1. The Japanese imperial family — CHANNEL 1
+**11/12/2026 — channel 1 is 昭和の物語** (section "11/12/2026" near the top): an imperial story is now one of its kinds
+among others, written by the rules below.
 **8/12/2026 — channel 1 is no longer held to this kind alone** (owner: "ko ép nữa, chỉ cần hay là đc"): it also takes the
 imperial family's controversies, written by block 7H ("8/12/2026: only channel 1 matters", near the top of this file).
 The rules below are the writing rules of the pre-Reiwa kind, one of the old kinds that drew views.
