@@ -1,7 +1,7 @@
 {
  "title": "世界最大の戦艦は、なぜわずか2時間で沈んだのか",
  "date": "2026-12-11",
- "stage": "find",
+ "stage": "render",
  "issue": 203,
  "style": "kiroku",
  "kicker": "太平洋戦争",
@@ -484,5 +484,6 @@
  "music": {
   "pick": "38-3",
   "volume": 0.7
- }
+ },
+ "review": "31/31"
 }
