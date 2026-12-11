@@ -13,7 +13,7 @@
 - Cảnh 11 · 屍を越えて いけ · ảnh 1: pull-back · ảnh 2: push-in · ảnh 3: close-up · vào cảnh: fade · vì: Lùi ra từ Lục quân Đại thần Anami; đẩy vào hai sĩ quan trẻ (cấp dưới) khi nói "nói với cấp dưới"; rồi cận cảnh tít báo "聖断下る" khi đọc câu "Thánh đoán đã ban xuống".
 - Cảnh 12 · 天皇の 肉声 · ảnh 1: push-in, hiện cả ảnh · ảnh 2: hold · ảnh 3: pan-left · vào cảnh: fade · vì: Đẩy vào tờ báo "trưa nay có phát thanh quan trọng"; giữ yên đĩa ghi âm "終戦の詔勅" khi nói giọng Thiên hoàng lần đầu phát trên radio; rồi lia ngang người dân quỳ trước radio giữa đổ nát khi nói chiến tranh kết thúc.
 - Cảnh 13 · 国民の命を 優先した · ảnh 1: pull-back · vào cảnh: fade · vì: Lùi ra cho thấy người dân quỳ trước Hoàng cung ngày 15/8 khi nói "lời nói ngày hôm ấy".
-- Cảnh 14 · この決断を どう感じますか · ảnh 1: push-in · vào cảnh: fade · vì: Kết: đẩy chậm vào Thiên hoàng đi giữa người dân Yokohama năm 1946 khi hỏi người xem cảm thấy thế nào về quyết định ấy.
+- Cảnh 14 · この決断を どう感じますか · ảnh 1: push-in, hiện cả ảnh · vào cảnh: fade · vì: Kết: hiện trọn bức ảnh Thiên hoàng đi giữa người dân Yokohama năm 1946 (để không cắt nửa mặt người trong đám đông ở mép khung) và đẩy chậm vào, khi hỏi người xem cảm thấy thế nào về quyết định ấy.
 
 Các kiểu chuyển động của ảnh: push-in, pull-back, pan-right, pan-left, rise, fall, close-up, reveal, punch-in, hold.
 Các kiểu vào cảnh: fade, page, hard, dip, flash, flip, slide, zoom.
