@@ -85,13 +85,14 @@ Tự dựng, khung `2ch` (kênh ở lại beta). Đọc cả bảng kênh 13 (ng
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-### Kênh 13 — Truyện 2ch gia đình B (tên tài khoản; từ 9/12/2026: truyện tự kể như một bài đăng dài) (0 video)
+### Kênh 13 — Truyện 2ch gia đình B (tên tài khoản; từ 9/12/2026: truyện tự kể như một bài đăng dài) (1 video)
 
 Từ 9/12/2026 (chủ kênh gửi video mẫu 「亡くなった同級生を41人目の卒業生にした話」, Claude chọn kênh 13): người trong chuyện
 tự kể (私), chữ đen trên nền trắng như một bài đăng, khung `xpost`. Đọc cả bảng kênh 12.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 11/12/2026 | 毎週月曜、僕から500円を奪い続けた鬼教師の話 | Thầy giáo bị ghét nhất trường thu của cậu học trò nhà nghèo 500 yên mỗi thứ Hai để "giữ bí mật" chuyện làm thêm; ngày tốt nghiệp thầy nghỉ việc, để lại cuốn sổ tiết kiệm: mỗi tuần 500 yên của cậu cộng thêm 5.000 yên của thầy, đủ tiền nhập học trường nghề (158 giây) | #204 | `2026-12-11-sensei-500en` |
 
 ### Kênh 14 — Tình huống 60 giây (tên tài khoản; từ 9/12/2026: sự thật tàn nhẫn 「…残酷な理由3選」) (0 video)
 
