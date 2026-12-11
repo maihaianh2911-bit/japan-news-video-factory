@@ -586,6 +586,7 @@ KIROKU_GOLD, KIROKU_RED, KIROKU_IVORY, KIROKU_NAVY = "#dcb86c", "#c62f2b", "#f4e
 KIROKU_ERA = (W - 54, 196)
 KIROKU_LABEL_Y, KIROKU_NOTE_Y, KIROKU_CAPTION_Y, KIROKU_CAPTION = 1088, 1196, 1396, 62
 KIROKU_CARD_SECONDS = 3.0
+KIROKU_SUMMARY_Y, KIROKU_POINT_Y, KIROKU_POINT_H, KIROKU_POINT_GAP = 650, 710, 420, 24   # the summary (11/12/2026)
 KIROKU_HOOK_LINE, KIROKU_LINE = 0.36, 0.54
 # "uchu": the purple tag of the kicker (its top), the top of the big label (a picture's note, a scene's value), the
 # middle of the hook (share of the height), the size of the captions, the red of the keywords
@@ -1530,9 +1531,10 @@ def kiroku_shade():
     for y in range(192):
         for x in range(108):
             r = math.hypot((x - 54) / 54, (y - 80) / 104)
-            level = 140 * clamp((r - 0.62) / 0.6, 0.0, 1.0) ** 1.5
-            level += 90 * clamp((34 - y) / 34, 0.0, 1.0) ** 1.6            # the top, under the year tag
-            level += 150 * clamp((y - 100) / 60, 0.0, 1.0) ** 1.2          # from the middle down, the picture still seen
+            # (lighter since 11/12/2026, owner: "phần hình ảnh làm cho đẹp hơn, sáng hơn, nhanh hơn": 140, 90, 150)
+            level = 100 * clamp((r - 0.66) / 0.6, 0.0, 1.0) ** 1.5
+            level += 70 * clamp((34 - y) / 34, 0.0, 1.0) ** 1.6            # the top, under the year tag
+            level += 110 * clamp((y - 104) / 64, 0.0, 1.0) ** 1.3          # from the middle down, the picture still seen
             pixels[x, y] = round(clamp(level, 0, 200))
     alpha = small.resize((W, H), Image.Resampling.BICUBIC).filter(ImageFilter.GaussianBlur(18))
     shade = Image.new("RGBA", (W, H), (*KIROKU_NAVY, 255))
@@ -1556,7 +1558,9 @@ def kiroku_title_shade():
 
 
 def kiroku_grade(picture):
-    graded = ImageEnhance.Brightness(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.05)).enhance(0.88)
+    """The picture as it is, a little crisper and livelier (until 11/12/2026 it was darkened to 0.88: owner, "phần
+    hình ảnh làm cho đẹp hơn, sáng hơn, nhanh hơn"), under the shade of the frame."""
+    graded = ImageEnhance.Color(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.06)).enhance(1.06)
     graded = graded.convert("RGBA")
     graded.alpha_composite(kiroku_shade())
     return graded.convert("RGB")
@@ -1677,6 +1681,79 @@ def kiroku_card(beat):
     return layer
 
 
+@lru_cache(maxsize=8)
+def kiroku_backdrop_shade(size):
+    shade = Image.new("RGBA", size, (*KIROKU_NAVY, 120))
+    return shade
+
+
+def kiroku_backdrop(picture):
+    """The summary's page: its picture out of focus and dark, as the sample's (the cards stand over it)."""
+    small = picture.convert("RGB").resize((picture.width // 6, picture.height // 6), Image.Resampling.BILINEAR)
+    small = ImageEnhance.Brightness(small.filter(ImageFilter.GaussianBlur(7))).enhance(0.55)
+    page = small.resize(picture.size, Image.Resampling.BICUBIC).convert("RGBA")
+    page.alpha_composite(kiroku_backdrop_shade(picture.size))
+    return page.convert("RGB")
+
+
+def kiroku_summary_title(draw, words, size):
+    """The summary's headline in gold over its cards (「戦艦大和が沈んだ3つの理由」), a short red rule under it."""
+    rows = words.splitlines()
+    step = size + 18
+    y = KIROKU_SUMMARY_Y - step * len(rows)
+    for index, row in enumerate(rows):
+        draw.text((W / 2, y + index * step), row, font=font(size), fill=KIROKU_GOLD, anchor="mt")
+    draw.rectangle((W / 2 - 80, KIROKU_SUMMARY_Y + 4, W / 2 + 80, KIROKU_SUMMARY_Y + 7), fill=KIROKU_RED)
+
+
+def kiroku_point_card(number, point, width):
+    """One card of the summary: its number in a gold ring, its title in white, its small text in pale gold."""
+    title, _, note = (value.strip() for value in point.partition("｜"))
+    layer = Image.new("RGBA", (width + 60, KIROKU_POINT_H + 60), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    box = (30, 30, 30 + width - 1, 30 + KIROKU_POINT_H - 1)
+    draw.rectangle(box, fill=(16, 26, 44, 236), outline=(220, 184, 108, 140), width=2)
+    soft = layer.getchannel("A").filter(ImageFilter.GaussianBlur(12)).point(lambda level: round(level * 0.55))
+    shadow = Image.new("RGBA", layer.size, (0, 0, 0, 0))
+    shadow.putalpha(ImageChops.offset(soft, 0, 8))
+    layer = Image.alpha_composite(shadow, layer)
+    draw = ImageDraw.Draw(layer)
+    draw.rectangle(box, fill=(16, 26, 44, 236), outline=(220, 184, 108, 140), width=2)
+    cx, y = 30 + width / 2, 30 + 30
+    draw.ellipse((cx - 34, y, cx + 34, y + 68), outline=KIROKU_GOLD, width=3)
+    draw.text((cx, y + 35), str(number), font=face_of("Serif", 40, True), fill=KIROKU_GOLD, anchor="mm")
+    y += 68 + 34
+    if "\n" in title:   # the rows as the story breaks them (「時代遅れの\n戦術」)
+        size = next((size for size in range(54, 35, -2)
+                     if max(font(size).getlength(row) for row in title.splitlines()) <= width - 40), 36)
+        words = title
+    else:
+        words, size = fit(title, width - 44, 54, 3, smallest=36)
+    for row in words.splitlines():
+        draw.text((cx, y), row, font=font(size), fill="#ffffff", anchor="mt")
+        y += size + 14
+    if note:
+        y += 10
+        draw.rectangle((cx - 36, y, cx + 36, y + 2), fill=KIROKU_RED)
+        y += 24
+        words, size = fit(note, width - 50, 32, 4, smallest=24)
+        face = face_of("Serif", size, True)
+        for row in words.splitlines():
+            draw.text((cx, y), row, font=face, fill="#dccb9e", anchor="mt")
+            y += size + 10
+    return layer
+
+
+def kiroku_points(points):
+    """The cards of the summary side by side under its title: (card, where) for each."""
+    count = len(points)
+    width = min(330, (980 - (count - 1) * KIROKU_POINT_GAP) // count)
+    left = (W - (count * width + (count - 1) * KIROKU_POINT_GAP)) // 2
+    return [(kiroku_point_card(number, point, width), (left + (number - 1) * (width + KIROKU_POINT_GAP) - 30,
+                                                       KIROKU_POINT_Y - 30))
+            for number, point in enumerate(points, 1)]
+
+
 def kiroku_layout(beat, release, has_photo, first):
     """The "kiroku" frame. Fixed parts (there from the first frame): the title card of the first scene. Then the year
     tag (wiped in) and the red label (rising in); a scene with a value first shows its card (a part of its own, drawn
@@ -1692,7 +1769,12 @@ def kiroku_layout(beat, release, has_photo, first):
         parts.append(piece("tag", lambda d: kiroku_era(d, beat.era), 0))
     if beat.era and first:
         parts.append(piece("fixed", lambda d: kiroku_era(d, beat.era), 0))
-    if beat.headline and not first:
+    if beat.points and not first:   # the summary: the headline in gold on top, the cards come in with their lines
+        if beat.headline:
+            words, size = fit(beat.headline, 960, 64, 2, smallest=46)
+            parts.append(piece("row", lambda d: kiroku_summary_title(d, words, size), 1))
+        parts += [("point", card, at, order) for order, (card, at) in enumerate(kiroku_points(beat.points))]
+    elif beat.headline and not first:
         words, size = fit(beat.headline, 880, 60, 2, smallest=44)
         parts.append(piece("row", lambda d: kiroku_label(d, words, size), 1))
     return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), [part for part in parts if part]
@@ -2678,6 +2760,10 @@ class Scene:
         else:
             self.background, text_layer, self.parts = layout(beat, release, bool(self.photos), demo)
         self.card = next((part for part in self.parts if part[0] == "card"), None)
+        # "kiroku": a scene with points is the summary; its cards come in with its last lines (encode() gives the
+        # moment each line starts; the stills spread them over the scene)
+        self.summary = style.kiroku and bool(beat.points) and index > 0
+        self.line_count, self.line_starts = len(beat.lines), None
         self.top, self.height = photo_box()
         self.fushi_card = None
         if style.fushi:
@@ -2795,7 +2881,9 @@ class Scene:
                 frame.paste(slide_card(), (0, 0), slide_card())
                 frame.paste(slide_window(picture), (SLIDE_PX - 6, SLIDE_PY - 40))
                 self.draw_slide_extras(frame, moment)
-            elif style.kiroku:   # a little darker, the corners and the foot in navy, what the picture shows
+            elif style.kiroku and self.summary:   # the summary: the picture out of focus behind the cards
+                frame.paste(kiroku_backdrop(picture), (0, self.top))
+            elif style.kiroku:   # the corners and the foot in navy, what the picture shows
                 frame.paste(kiroku_grade(picture), (0, self.top))
                 if photo.note and not (self.index == 0 and self.parts and self.parts[0][0] == "fixed"):
                     art = kiroku_note(photo.note)   # (not under the title card of the first scene)
@@ -2878,6 +2966,8 @@ class Scene:
             if self.card:   # "kiroku": the year and the label come once the card has gone
                 age = moment - self.start - (KIROKU_CARD_SECONDS - 0.35)
             self.draw_parts(frame, age)
+        if self.summary:
+            self.draw_kiroku_points(frame, moment)
         if photo and style.layout not in ("full", "band", "album", "magazine", "slide", "jidai", "kami", "nazo", "talk"):   # credits.txt only
             draw = ImageDraw.Draw(frame)
             creator = photo.creator if len(photo.creator) <= 36 else photo.creator[:34] + "…"   # the full credit is in credits.txt
@@ -2891,6 +2981,23 @@ class Scene:
                 text(draw, 70, 1806, credit, credit_size, style.muted, bold=False)
         return frame
 
+
+    def draw_kiroku_points(self, frame, moment):
+        """"kiroku": the summary's cards, each coming in (rising a little out of nothing) as the voice reaches its
+        line: the last lines of the scene, one a card (「一つ目は…」); they stay to the end of the scene."""
+        points = [part for part in self.parts if part[0] == "point"]
+        first = max(0, self.line_count - len(points))
+        for kind, card, (x, y), order in points:
+            line = min(first + order, self.line_count - 1)
+            if self.line_starts and line < len(self.line_starts):
+                arrive = self.line_starts[line] - 0.1
+            else:
+                arrive = self.start + (self.end - self.start) * line / max(1, self.line_count)
+            amount = ease((moment - arrive) / 0.4)
+            if amount <= 0:
+                continue
+            shown = faded(card, amount) if amount < 1 else card
+            frame.paste(shown, (x, y + round(40 * (1 - amount))), shown)
 
     def draw_slide_extras(self, frame, moment):
         """The "slide" frame: the title in yellow at the top (not while a quote stands there), the numbered boxes
@@ -3970,6 +4077,13 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
         board.setup(release, photos)
         photos = {} if style.talk == "xpost" else photos   # "xpost" draws its pictures itself, in its card
     scenes = scenes_for(beats, release, photos, demo, intervals)
+    if style.kiroku:   # the summary's cards come in with their lines: when each line starts
+        number = 0
+        for scene, beat in zip(scenes, beats):
+            scene.line_starts = []
+            for line in beat.lines:
+                scene.line_starts.append(captions[number].start if number < len(captions) else scene.start)
+                number += len(caption_chunks(line))
     grain = Grain() if style.grain else None
     quotes = quote_lines(beats, captions)
     clock = clock_plan(release, beats, captions, intervals) if style.countdown else None

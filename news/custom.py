@@ -37,6 +37,9 @@ FUSHI_TITLE, FUSHI_KICKER, FUSHI_VALUE = 28, 12, 14
 # "note", what it shows, printed small at its left.
 KIROKU_LONGEST = 100
 NOTE_MOST = 24   # characters of a picture's note
+# A "kiroku" scene with "points" is the summary of the sample (「満州国が13年で終わった3つの理由」, 11/12/2026): its
+# headline in gold on top, a card for each point under it, side by side, each coming in with its line.
+KIROKU_POINT, KIROKU_POINT_NOTE = 12, 24
 # The frames of 8/12/2026. "bbs" (channel 7, a thread board) and "2ch" (channels 12 and 13, a family story told by its
 # speakers) put posts on a board: a line carries "who" (and "post", "reply", "tag", "strong"). "countdown" (channel
 # 14's 60-second situations until 9/12/2026, now no channel's) is the full-screen frame with a clock: "clock".
@@ -378,10 +381,20 @@ def validate(data, name=None):
             continue
         problems += unknown(scene, SCENE_KEYS, where)
         points = scene.get("points")
-        if points is not None and (not isinstance(points, list) or not 1 <= len(points) <= 3 or not all(
+        if data.get("style") == "kiroku" and points is not None:   # the summary's cards: 「時代遅れの戦術｜大艦巨砲の…」
+            if not isinstance(points, list) or not 1 <= len(points) <= 3 or not all(
+                    isinstance(point, str) and point.count("｜") <= 1
+                    and 1 <= len(point.partition("｜")[0].strip()) <= KIROKU_POINT
+                    and len(point.partition("｜")[2].strip()) <= KIROKU_POINT_NOTE for point in points):
+                problems.append(f'{where}: "points" of the "kiroku" frame are the summary\'s cards, 1 to 3, each '
+                                f'"<title>｜<small text>" (the title {KIROKU_POINT} characters at most, the small text '
+                                f'{KIROKU_POINT_NOTE}, it may be left out), got {points!r}')
+        elif points is not None and (not isinstance(points, list) or not 1 <= len(points) <= 3 or not all(
                 isinstance(point, str) and 1 <= len(point) <= 16 for point in points)):
             problems.append(f'{where}: "points" is a list of 1 to 3 short texts (16 characters at most), got {points!r}')
-        problems += text_problem(scene.get("headline"), f'{where}: "headline"', required=not drawn)
+        # "kiroku": a scene after the title card may go without its red label, as many shots of the sample do
+        problems += text_problem(scene.get("headline"), f'{where}: "headline"',
+                                 required=not drawn and not (data.get("style") == "kiroku" and number > 1))
         for key in ("label", "value", "evidence", "era"):
             problems += text_problem(scene.get(key), f'{where}: "{key}"', required=False)
         lines = scene.get("lines")
