@@ -1,0 +1,174 @@
+{
+ "title": "（試作）もし今、地球が太陽の引力から外れて宇宙へ放り出されたら",
+ "date": "2026-12-11",
+ "stage": "find",
+ "trial": true,
+ "style": "uchu",
+ "kicker": "もしもの宇宙",
+ "keywords": [
+  "8分",
+  "真っ暗",
+  "満天の星",
+  "カウントダウン",
+  "1週間",
+  "0度",
+  "マイナス70度",
+  "光の点",
+  "光合成",
+  "数百年",
+  "マイナス200度",
+  "「雪」",
+  "氷の塊",
+  "生命",
+  "熱水噴出孔",
+  "何十億年",
+  "永遠"
+ ],
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "voice": 2.4,
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "scenes": [
+  {
+   "label": "もしも",
+   "headline": "地球が太陽から\n放り出されたら",
+   "lines": [
+    {
+     "text": "もし今この瞬間、地球が太陽の引力から外れて、宇宙へ放り出されたら、何が起こると思いますか？",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "最初の8分",
+   "headline": "最初の8分間",
+   "lines": [
+    "最初の8分間、私たちは何も気づきません。",
+    "太陽の光が地球に届くまで、8分かかるからです。"
+   ]
+  },
+  {
+   "label": "8分後",
+   "headline": "空が真っ暗に",
+   "lines": [
+    "しかし8分後、空は一瞬で真っ暗になり、真昼の空に満天の星が現れます。"
+   ]
+  },
+  {
+   "label": "カウントダウン",
+   "headline": "終末へのカウントダウン",
+   "lines": [
+    "そこから、終末へのカウントダウンが始まります。"
+   ]
+  },
+  {
+   "label": "1週間後",
+   "headline": "海が凍り始める",
+   "lines": [
+    {
+     "text": "わずか1週間で、地球の平均気温は0度を下回り、世界中の海が凍り始めます。",
+     "say": "わずか1週間で、地球の平均気温はれいどを下回り、世界中の海が凍り始めます。"
+    }
+   ]
+  },
+  {
+   "label": "1年後",
+   "headline": "マイナス70度",
+   "lines": [
+    "1年後には、マイナス70度。",
+    "このころ太陽は、もう小さな光の点にしか見えません。"
+   ]
+  },
+  {
+   "label": "氷の下",
+   "headline": "森も都市も氷の下",
+   "lines": [
+    "光合成は完全に止まり、森も都市も、分厚い氷の下に沈んでいきます。"
+   ]
+  },
+  {
+   "label": "数百年後",
+   "headline": "マイナス200度以下",
+   "lines": [
+    "さらに数百年が過ぎると、気温はマイナス200度以下まで急降下します。"
+   ]
+  },
+  {
+   "label": "空気の雪",
+   "headline": "空気が雪になる",
+   "lines": [
+    "ここまで冷えると、私たちが吸っている空気そのものが凍りつき、窒素と酸素の「雪」になって、空から降ってきます。"
+   ]
+  },
+  {
+   "label": "氷の塊",
+   "headline": "大気のない氷の塊",
+   "lines": [
+    "こうして地球は、大気すら残らない、完全な氷の塊になります。"
+   ]
+  },
+  {
+   "label": "それでも",
+   "headline": "生命は消えない",
+   "lines": [
+    {
+     "text": "それでも、すべての生命が消えるわけではありません。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "海の底",
+   "headline": "熱水噴出孔の微生物",
+   "lines": [
+    {
+     "text": "凍った海の底、熱水噴出孔のまわりでは、地球の中心から届く熱だけを頼りに、微生物が何十億年も生き延びると考えられています。",
+     "say": "凍った海の底、ねっすいふんしゅつこうのまわりでは、地球の中心から届く熱だけを頼りに、微生物が何十億年も生き延びると考えられています。"
+    }
+   ]
+  },
+  {
+   "label": "さまよう地球",
+   "headline": "暗い銀河をさまよう",
+   "lines": [
+    "太陽を失った地球は、その小さな命の芽を乗せたまま、暗い銀河を永遠にさまよい続けるのです。"
+   ]
+  }
+ ],
+ "searches": [
+  "wiki:渋谷スクランブル交差点",
+  "web:渋谷 スクランブル交差点 昼 晴れ 人混み => a crowded city street crossing on a bright sunny day",
+  "web:東京 街並み 快晴 青空 太陽 => a city skyline under a bright blue sky with the sun shining",
+  "web:満天の星 天の川 夜空 風景 => a night sky full of stars with the Milky Way above a dark landscape",
+  "wiki:流氷",
+  "web:オホーツク海 流氷 空撮 => a sea covered with white drift ice seen from above",
+  "wiki:樹氷",
+  "web:樹氷 蔵王 スノーモンスター => trees completely covered in thick white ice and snow",
+  "web:凍った街 氷に覆われた建物 寒波 => buildings and cars completely covered in thick ice",
+  "web:氷に閉ざされた都市 凍結 ビル群 冬 => a frozen city skyline covered in ice and snow",
+  "wiki:ボストーク基地",
+  "wiki:冥王星",
+  "wiki:スプートニク平原",
+  "web:冥王星 窒素の氷 スプートニク平原 ニューホライズンズ => the icy plains and mountains of Pluto seen from a spacecraft",
+  "wiki:エウロパ (衛星)",
+  "wiki:熱水噴出孔",
+  "web:熱水噴出孔 ブラックスモーカー 深海 => a black smoker hydrothermal vent on the deep sea floor",
+  "web:熱水噴出孔 微生物 バクテリアマット 深海 => white mats of microbes around a deep sea vent",
+  "wiki:古細菌",
+  "wiki:銀河系",
+  "web:天の川銀河 パノラマ 全天 ESO => a wide panorama of the Milky Way galaxy full of stars",
+  "wiki:スノーボールアース",
+  "wiki:太陽系家族写真",
+  "wiki:液体窒素",
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3"
+ ]
+}
