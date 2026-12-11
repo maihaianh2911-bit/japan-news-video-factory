@@ -351,7 +351,9 @@ là bản ghi trong `DA-LAM.md` của repo remix. Luật bằng tiếng Anh cho 
 
 **Kịch bản**:
 1. **Một người thật nổi tiếng thế giới, một chuyện có thật**: người xem từng nghe tên, hoặc việc người đó làm gây bất
-   ngờ ngay (tổng thống không nhận lương, tỉ phú không có nhà, không có xe). Tiếng Nhật, đo **63–64 giây** như mọi kênh.
+   ngờ ngay (tổng thống không nhận lương, tỉ phú không có nhà, không có xe). Tiếng Nhật. **Dài bao nhiêu cũng được,
+   tối thiểu 60 giây** (chủ kênh 11/12/2026: *"kịch bản bao nhiêu thì dựng bấy nhiêu, tối thiểu 60s là đc"*; video mẫu
+   Mujica dài 93 giây). Kịch bản dài được dựng nguyên, không cắt.
 2. **Câu đầu là tiêu đề, đọc lên trong lúc khung tiêu đề nền trắng hiện giữa màn hình**: một câu có sự trái ngược, kiểu
    「深すぎる」理由 (「一国の大統領が給料を受け取らない「深すぎる」理由。」, 「1兆円の大富豪が、家も車も持たない「深すぎる」
    理由。」), có `"end": true`. Các dòng của khung tiêu đề ghi vào `"card"`: 2–4 dòng, mỗi dòng khoảng 10 chữ, chữ in nhỏ
@@ -360,7 +362,10 @@ là bản ghi trong `DA-LAM.md` của repo remix. Luật bằng tiếng Anh cho 
    tàu), rồi cú xoay (thật ra ông là ai), việc ông làm, lý do bằng lời thật của chính ông, kết bằng một cảnh hoặc một câu
    nói thật.
 4. **Chữ đỏ**: ghi vào `"keys"` 2–6 cụm ngắn, chép đúng từng chữ trong câu (số tiền, cái tên, câu nói thật trong 「」).
-5. **Đúng sự thật**: không bịa, không kể sai sự việc hay lời nói của người có tên. Bản thử từng sai ở đây: Feeney mất
+5. **Đúng sự thật**: không bịa, không kể sai sự việc hay lời nói của người có tên. Câu nào Claude không tìm được
+   nguồn (hoặc nguồn nói ngược lại) thì **vẫn giữ nguyên, caption ghi dòng ※** là chưa được xác nhận (chủ kênh
+   11/12/2026, về câu 「あの時、本当に正しかったのか分からない」 trong kịch bản Edward VIII: *"Giữ nguyên, ghi ※"*); Claude
+   ghi lên phiếu những câu đó. Ngày tháng, con số sai rõ ràng thì sửa. Bản thử từng sai ở đây: Feeney mất
    ngày 9/10/2023 chứ không phải năm 2020; ông giữ bí mật việc cho tiền đến năm 1997, không phải suốt 38 năm; chiếc
    đồng hồ là Casio khoảng 15 đô. Điều chưa chắc ghi ở dòng ※ của caption.
 6. **Người ít ảnh** (như Feeney): nên ghi vào phiếu những cảnh mình hình dung cho từng câu; câu nào không thể có ảnh
@@ -390,8 +395,10 @@ File: `doodle/stories/<tên>/story.json` và `doodle/stories/<tên>/caption.txt`
 
 - `"issue"`: số phiếu công cụ in ra. Mỗi dòng là `{"text": …}`, thêm `"say"` khi cần, `"end": true` ở câu cuối của
   một phần (máy nghỉ một nhịp). Không cần ghi ảnh, nhạc: Claude tìm ảnh và thêm nhạc.
-- Đo: `python tools/readings.py doodle/stories/<tên>` — nhắm **63–64 giây** như mọi kênh (máy từ chối video dưới
-  61 giây).
+- Đo: `python tools/readings.py doodle/stories/<tên>` (chạy ở repo remix) — **tối thiểu 60 giây**, không có mức
+  trên (máy từ chối video dưới 60 giây).
+- **Chuyện đã làm rồi thì đừng gửi**: đọc `DA-LAM.md` của repo remix, cả hai bảng Hoàng gia Anh cũ. Edward VIII và
+  Wallis đã làm ngày 24/11/2026; chủ kênh 11/12/2026: *"Đổi người khác"*.
 - Caption: dòng tiêu đề, 2–4 câu, các dòng ※ (điều chưa chắc), dòng hashtag có `#shorts`, dòng cuối:
   `声：VOICEVOX:青山龍星　画像：ウェブ上の写真（出典は credits.txt）`.
 

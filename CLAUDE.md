@@ -566,7 +566,8 @@ in `japan-remix-video-factory` (the first section of its `CLAUDE.md`): the scrip
 `doodle/stories/<name>/story.json` (`title`, `issue`, `pace`, `card`: the rows of the white title card, `keys`: the
 words in red, `lines`: each `{"text": …}` with an optional `"say"` and `"end": true` on the last line of a part) and
 `doodle/stories/<name>/caption.txt` there, opens the issue in that repo with the same tool, and measures with `python
-tools/readings.py doodle/stories/<name>` (63–64 s, as everywhere). What a channel-8 script must be since 9/12/2026 (a
+tools/readings.py doodle/stories/<name>` there (at least 60 s, no upper limit: owner, 11/12/2026, "kịch bản bao nhiêu
+thì dựng bấy nhiêu, tối thiểu 60s là đc"; a line Claude finds no source for stays, with a ※ note in the caption). What a channel-8 script must be since 9/12/2026 (a
 real person known around the world, told in the third person, the first line the title read over the white card,
 nothing of a named person made up or told wrong): the section "The script of a channel-8 video" of that file.
 
