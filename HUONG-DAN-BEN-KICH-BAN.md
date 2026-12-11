@@ -19,7 +19,7 @@ khoản theo các video trên trang (`python tools/video_issue.py --list` đánh
 | 6 | あの日の昭和 `@anohi_showa12` | Từ 9/12/2026: tài liệu lịch sử trầm tĩnh, nhiều số liệu, có cú chốt ngược, **90–100 giây** — khung `kiroku` (mục 3.7) | không cần gì: ảnh tư liệu Claude tìm (video mẫu #198, chiến tranh Tây Nam) |
 | 8 | `user5522168588157` | Từ 9/12/2026: **Chuyện người nổi tiếng thế giới** — chuyện thật của một người nổi tiếng thế giới, kể ở ngôi thứ ba, trên ảnh thật của người đó — repo `japan-remix-video-factory` (mục 3.6) | không cần gì: có kịch bản là dựng (khung `PersonFrame`) |
 | 12 | 家族の健康ノート `@kazoku_kenko_1` | Truyện 2ch gia đình A — khung `2ch` (mục 3.2) | không cần gì |
-| 13 | (tên bị che trên ảnh) | Từ 9/12/2026: truyện tự kể (私) như một bài đăng dài trên mạng xã hội — khung `xpost` (mục 3.9) | không cần gì: có kịch bản là dựng |
+| 13 | (tên bị che trên ảnh) | Từ 9/12/2026: truyện tự kể (私) như một bài đăng dài trên mạng xã hội, không giới hạn độ dài (từ 11/12/2026) — khung `xpost` (mục 3.9) | không cần gì: có kịch bản là dựng |
 | 14 | 命を救った決断 `@inochi_no_ketsudan` | Từ 9/12/2026: sự thật tàn nhẫn về tiền và con người 「…残酷な理由3選」, tranh biếm hoạ kiểu Shōwa — khung `fushi` (mục 3.3) | tranh vẽ riêng cho từng bài: Claude viết prompt theo kịch bản đã duyệt, chủ kênh nhờ ChatGPT vẽ |
 
 Trang của 6 tài khoản vẫn là nội dung cũ (trước 8/12/2026): chưa kênh nào có video loại mới. Phiếu của 6 kênh này được
@@ -32,7 +32,7 @@ Claude dựng trước; kênh 1 vẫn dựng như cũ; phiếu kênh khác vẫn
    Không gõ tên phiếu bằng tay. `python tools/video_issue.py --list` in bảng 14 kênh.
 3. Viết file kịch bản (mẫu ở mục 3) với `"stage": "script"` và `"issue": <số phiếu>`.
 4. Đo và sửa cách đọc: `python tools/readings.py stories/<tên>.json` → nhắm **63–64 giây** (kênh 6 khung
-   `kiroku`: **90–100 giây**, mục 3.7; kênh 4 và kênh 14 không giới hạn trên, mục 3.8 và 3.3); chữ nào máy đọc sai thì
+   `kiroku`: **90–100 giây**, mục 3.7; kênh 4, kênh 13 và kênh 14 không giới hạn trên, mục 3.8, 3.9 và 3.3); chữ nào máy đọc sai thì
    đổi dòng đó thành `{"text": "…", "say": "<cách đọc bằng kana>"}` rồi đo lại. Kiểm tra file:
    `python -m news.custom stories/<tên>.json` (phải in `OK`).
    **Công cụ đo đã được chỉnh lại ngày 8/12/2026** (lấy bản mới trên `main` trước khi đo): nó đếm đúng mọi chỗ
@@ -460,7 +460,11 @@ hai bản thử (chủ kênh: *"Chốt, cho ảnh chuyển động nhẹ, kiểu
   người thường nên dùng tranh vẽ hoặc ảnh đồ vật, nơi chốn, không dùng ảnh thật của người thường (nhất là học sinh).
 - Không có `who`, `kicker`, `headline`, `label` (máy báo lỗi nếu có `who`). `keywords` không bắt buộc: có thì in đỏ
   (video mẫu không có).
-- Một giọng 青山龍星 đọc hết, cả câu thoại; nhạc piano nhẹ. Độ dài vẫn 61–65 giây, đo bằng `tools/readings.py`.
+- Một giọng 青山龍星 đọc hết, cả câu thoại; nhạc piano nhẹ.
+- **Độ dài: không giới hạn trên, dựng đúng nguyên văn kịch bản** (chủ kênh, 11/12/2026: Claude đo kịch bản
+  「毎週月曜、僕から500円を奪い続けた鬼教師の話」 ra 158 giây, hỏi cắt còn 61–65 giây hay cho kênh 13 làm video dài như video
+  mẫu 197 giây; chủ kênh: *"Giữ nguyên, dựng đi"*). Tối thiểu vẫn 61 giây. Vẫn đo bằng `tools/readings.py` để biết
+  video dài bao nhiêu. Video đầu tiên dài: phiếu #204.
 - Bản thử khung (chỉ để xem khung, không đăng): `stories/2026-12-09-thu-xpost-41nin.json` (36,7 giây, nguyên chữ 3 trang
   đầu của video mẫu) và `stories/2026-12-09-thu-xpost-anh.json` (8,4 giây, 4 câu đầu, mỗi câu một tranh — bản được chốt).
 

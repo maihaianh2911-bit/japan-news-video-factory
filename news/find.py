@@ -322,6 +322,16 @@ def upright(original):
         return original
 
 
+def flat(original):
+    """The picture in RGB, its see-through parts white (an illustration of いらすとや is a PNG with a see-through
+    ground, which a plain conversion turns black: 11/12/2026)."""
+    if original.mode in ("RGBA", "LA", "PA") or (original.mode == "P" and "transparency" in original.info):
+        ground = Image.new("RGBA", original.size, "white")
+        ground.alpha_composite(original.convert("RGBA"))
+        return ground.convert("RGB")
+    return original.convert("RGB")
+
+
 def web_picture(address, referer=None):
     """The picture at a web address. Raises Unusable when the address can never give one (the site refuses it or
     has no such file, the file is not a picture), and the error itself when the site only did not answer (a
@@ -337,7 +347,7 @@ def web_picture(address, referer=None):
     try:
         with Image.open(BytesIO(data)) as original:
             original.draft("RGB", (LARGEST, LARGEST))
-            return upright(original).convert("RGB")
+            return flat(upright(original))
     except Exception as error:   # the address answered, with something that is not a readable picture
         raise Unusable(f"{type(error).__name__}: {error}") from None
 
@@ -946,7 +956,7 @@ def file_find(path, k, out):
                  "license_url": "", "artist": "元動画", "description": f"clip from the source video: {path}",
                  "file": f"{k}-1.jpg", "clip": f"{k}-1{source.suffix.lower()}", "seconds": round(seconds, 2)}]
     with Image.open(source) as original:
-        picture = original.convert("RGB")
+        picture = flat(original)
     picture.thumbnail((LARGEST, LARGEST))
     # a picture made here from others (a hook composed of two pictures) names its sources in <name>.credit.txt
     credit = source.with_suffix(".credit.txt")

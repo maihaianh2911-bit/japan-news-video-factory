@@ -75,7 +75,9 @@ in the list of one account, so the numbers are sure.
   `2026-12-09-thu-xpost-anh`; owner: "Chốt, cho ảnh chuyển động nhẹ, kiểu phóng to ấy"): the words flow in as the voice
   reads them, and pictures pop in with their lines. **Its rules are the block "`xpost` — channel 13" below and nothing
   else** (in Vietnamese §3.9 of `HUONG-DAN-BEN-KICH-BAN.md`); the `2ch` rules are channel 12's alone. The issue title
-  stays `[13. Truyện 2ch gia đình B]` (the account's label).
+  stays `[13. Truyện 2ch gia đình B]` (the account's label). **Since 11/12/2026 a channel-13 video has no ceiling of
+  length** (owner, asked whether a script of 158 s is cut to 61–65 s or channel 13 makes long videos like its 197-second
+  sample: "Giữ nguyên, dựng đi"; the block of `xpost`).
 - **Channel 14 became harsh truths over Shōwa caricatures the same day** (the owner pasted a script of the script side,
   「優しい人ほど一生貧乏な残酷な理由3選」, asked which of 4, 6, 8, 12, 13, 14 fits it, then sent the Japanese short
   「なぜ低学歴ほど金持ちになるのか残酷すぎる理由」 with "làm dạng này đc ko, hình ảnh này là kiểu gì, mà ng nhật rất thích",
@@ -212,7 +214,7 @@ hai, làm 昭和の物語 đi".
 | 10 | `[10. Review hoạt hình B]` to compare with 5 | news | as 5 | cuts of the video the owner sends |
 | 11 | `[11. Review phim B]` crime films, true stories | news | as 2 | cuts of the video the owner sends |
 | 12 | `[12. Truyện 2ch gia đình A]` (the account stays in beta) | news | **`2ch`** (new) | the board is drawn; illustrations when someone supplies them |
-| 13 | `[13. Truyện 2ch gia đình B]` since 9/12/2026: a story told in the first person as a long post | news | **`xpost`** (9/12/2026) | the post drawn by the machine, and pictures that pop in with their line (illustrations Claude searches) |
+| 13 | `[13. Truyện 2ch gia đình B]` since 9/12/2026: a story told in the first person as a long post, no ceiling of length (11/12/2026) | news | **`xpost`** (9/12/2026) | the post drawn by the machine, and pictures that pop in with their line (illustrations Claude searches) |
 | 14 | `[14. Tình huống 60 giây]` (the account's label) since 9/12/2026: harsh truths about money and people, 「…残酷な理由3選」 | news | **`fushi`** (fixed 9/12/2026) | pictures drawn for the story in the style of a 1970s Shōwa caricature (ChatGPT, from Claude's prompts), a white cover |
 
 - **The three new frames were shown to the owner as trials on 8/12/2026** (`2026-12-08-thu-bbs-3man`,
@@ -542,6 +544,12 @@ hold beside them. What the script side pushes (no searches, no pictures, no musi
   even pace (4 % a second, 6–15 % over its time) around its `focus` (give one that keeps the faces) until the next one
   replaces it. The picture of the first line is there from the first frame. The card is at most 900×440, centred on
   the post: `"fit": "contain"` shows the whole picture, the default cuts it around its `focus`.
+- **The length: no ceiling, the script built word for word** (owner, 11/12/2026: Claude measured the script of
+  「毎週月曜、僕から500円を奪い続けた鬼教師の話」 at 158 s and asked whether the script side cuts it to 61–65 s or channel
+  13 makes long videos like its sample of 197 s; the owner: "Giữ nguyên, dựng đi"). `python -m news` and
+  `tools/readings.py` hold no ceiling for an `xpost` story; the floor of 61 s (common rule 2) stays. A long video takes
+  as many pictures as its length asks (a new one every 3–5 s: about 40 for 158 s). First long video: issue #204,
+  `stories/2026-12-11-sensei-500en.json`.
 - No `who`, no `kicker`, `headline`, `label`. `keywords` optional, in red. Gentle piano at 0.7, as the sample.
 - The layout: the title from y 230; the post from 48 px under it, left 84, 900 wide (the app's buttons stand on the
   right); the card from y 966 to 1406; the counts at y 1462; under 1500 the page stays empty for the app's own text.
@@ -618,7 +626,9 @@ it stands in that channel's own section.
    at 72.6 s: "Cho dài 72 giây lần này"; `2026-12-09-nogi-meiji` carries 75). Only on the owner's word, for one video.
    **Channel 4's `uchu` videos are at least 60 s with no ceiling** (owner, 9/12/2026: "Bỏ luật thời gian, chỉ cần
    tối thiểu 60s"; the block of `uchu`). **Channel 14's `fushi` videos have no ceiling either** (owner, 11/12/2026:
-   "Đổi luật, cứ làm đúng như kịch bản t gửi, đừng quan tâm đến thời gian"; the block of `fushi`). **Channel 6's `kiroku` documentary is 90–100 s** (owner, 9/12/2026: "bỏ luật dựng cũ"; first section): `python -m
+   "Đổi luật, cứ làm đúng như kịch bản t gửi, đừng quan tâm đến thời gian"; the block of `fushi`). **Nor
+   channel 13's `xpost` videos** (owner, 11/12/2026, of a script of 158 s: "Giữ nguyên, dựng đi"; the block of
+   `xpost`). **Channel 6's `kiroku` documentary is 90–100 s** (owner, 9/12/2026: "bỏ luật dựng cũ"; first section): `python -m
    news` refuses a `kiroku` voice over 102 s, and `tools/readings.py` warns over 98 s for it.
 4. **A channel's own rules are for that channel only** (owner, 26/11/2026: "Đừng dùng luật của kênh phim vào
    đây"). A new channel that has no rules of its own yet follows these common rules and nothing else; ask the

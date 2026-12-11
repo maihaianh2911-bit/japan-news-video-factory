@@ -165,7 +165,8 @@ def main(path):
     # "fushi" (channel 14; owner, 11/12/2026: "cứ làm đúng như kịch bản t gửi, đừng quan tâm đến thời gian"): no
     # ceiling, at least 61 s (common rule 2)
     least = 60.0 if story.get("style") == "uchu" else MINIMUM
-    if story.get("style") in ("uchu", "fushi"):
+    # "xpost" (channel 13; owner, 11/12/2026, of a script of 158 s: "Giữ nguyên, dựng đi"): no ceiling either
+    if story.get("style") in ("uchu", "fushi", "xpost"):
         top = near = float("inf")
     if speaker is not None:   # measured: the length is known to a few tenths of a second
         if seconds < least + 0.5:
