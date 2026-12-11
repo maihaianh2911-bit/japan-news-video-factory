@@ -356,7 +356,8 @@ unchanged, so that the picture changes with it.)
   Claude writes one prompt for every scene from the approved script, the owner has ChatGPT draw them (the character
   sheet sent with every prompt, as the reference) and sends them back; Claude looks at each one against its words
   (common rule 19), puts them in `stories/media/<name>/` on `main` as `00.jpg` (the cover), `01.jpg`, `02.jpg`… in the
-  order of the story, and asks for them with `file:` searches. They are AI pictures (common rule 14): the caption
+  order of the story, and asks for them with `file:` searches, each with a `<name>.credit.txt` beside it whose one line is
+  `AI生成イメージ（ChatGPT）` (without it `credits.txt` names a `file:` picture 元動画, the source video: #202 went out so). They are AI pictures (common rule 14): the caption
   carries 「※画像はAIで生成したイメージです」 in its ※ note, and the characters are made up — no real person is drawn.
   Every prompt starts with the same style line, word for word:
   `Vintage Japanese Showa-era editorial illustration, 1970s satirical caricature style, exaggerated long faces and big
