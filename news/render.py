@@ -4077,12 +4077,12 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
         board.setup(release, photos)
         photos = {} if style.talk == "xpost" else photos   # "xpost" draws its pictures itself, in its card
     scenes = scenes_for(beats, release, photos, demo, intervals)
-    if style.kiroku:   # the summary's cards come in with their lines: when each line starts
-        number = 0
+    if style.kiroku and sum(len(caption_chunks(line)) for beat in beats for line in beat.lines) == len(captions):
+        number = 0   # the summary's cards come in with their lines: when each line starts
         for scene, beat in zip(scenes, beats):
             scene.line_starts = []
             for line in beat.lines:
-                scene.line_starts.append(captions[number].start if number < len(captions) else scene.start)
+                scene.line_starts.append(captions[number].start)
                 number += len(caption_chunks(line))
     grain = Grain() if style.grain else None
     quotes = quote_lines(beats, captions)
