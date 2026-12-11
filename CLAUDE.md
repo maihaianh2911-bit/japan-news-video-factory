@@ -381,6 +381,13 @@ unchanged, so that the picture changes with it.)
   names another); without it the usual typeface is used and the run says `warning: fushi font … not found`.
 - The pictures move gently (`push-in`, `pull-back`, a slow `pan`), never `hold`; `"depth"` is left out (the depth
   effect bends a drawing), as on the trial.
+- **A drawing with a face near its side** (ChatGPT does not always keep the edge rule: 7 of the 18 drawings of #202) is
+  padded, not sent back: `python tools/fushi_pad.py <NN.jpg> <NN-pad.jpg>` puts it whole across the frame, above and
+  below it a blurred, darkened copy of itself feathered into it, and the story is asked for `NN-pad.jpg` (the drawing
+  as sent stays beside it); `--at 0` puts the drawing at the top, which lifts its faces out of the captions (picture 08
+  of #202). The story then carries `"fx": {… "gentle": true}` (a move of about a tenth): the usual quarter cuts the
+  sides again. Tried on #202: the whole picture (`"fit": "contain"`) is far smaller and floats on a blur, and was not
+  kept. A face the drawing itself cuts at its edge stays cut: that one is drawn again.
 
 **`kiroku` — channel 6 (9/12/2026).** The look of 「10分でわかる満州国」 in the vertical frame, quicker: the archive
 picture fills the screen, a little darker, its corners and its foot in dark navy; the scene's `era` in a small
