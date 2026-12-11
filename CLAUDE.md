@@ -448,7 +448,7 @@ hợp với ý"); the video goes back into black at its end.
      another (380 planes against none; written, not yet shown to the owner). Each clip at most 5 s, kept as
      `stories/media/<story>/<name>.mp4` with its spec (`<name>.zu.txt`, JSON inside; not named `.json`: the workflow takes every `.json` under `stories/` for a story and fails on it) and `<name>.credit.txt` (the data or the
      drawing it is made from, then 「コードで描いた…」), asked for as `file:…mp4`, picked with `"move": "hold"` and a
-     `note`. Its content stands in the upper half (y 250–1020), clear of the label, the note and the captions. **The
+     `note`. Its content stands in the upper half (y 250–1020), clear of the label, the note and the captions. (On the trial's first render the name 徳山沖 stood at y 190 beside the year tag: the map was moved down. The tool does not check it: look at a frame with `--at`.) **The
      words on a map are places and dates that are true and checked** (the Yamato sailed from 徳山沖 on 6 April 1945,
      not from 呉; she sank at 30°43′N 128°04′E), a route is drawn roughly and its credit says so (航路は概略), and a
      figure shows the script's own numbers: no comparison the script does not make. The archive pictures stay the
