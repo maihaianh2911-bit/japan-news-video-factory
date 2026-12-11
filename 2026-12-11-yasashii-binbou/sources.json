@@ -1,0 +1,734 @@
+{
+  "demo": false,
+  "duration_seconds": 76.33,
+  "release": {
+    "url": "",
+    "published": "2026-12-11",
+    "publisher": "",
+    "title": "優しい人ほど一生貧乏な残酷な理由3選"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "00-bia.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "01-thanh-cong.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "02-pad.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "03-nguoi-tot.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "04.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "05.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "06-pad.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "07.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "08-pad.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "09-pad.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "10.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "11.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "12.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "13.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "14.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "15-pad.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "16-pad.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "17-pad.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "18.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "19.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "20-pad.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "21.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "22.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "表紙",
+      "headline": "いい人は金持ちになれない",
+      "lines": [
+        "「いい人」でいる限り、あなたは一生お金持ちになれません。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "成功者",
+      "headline": "成功者は冷たい",
+      "lines": [
+        "実は、世の中の成功者のほとんどは、"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "冷たい人",
+      "headline": "冷たい人",
+      "lines": [
+        "他人から見れば「冷たい人」です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "貧乏",
+      "headline": "優しい人ほど貧乏",
+      "lines": [
+        "優しい人ほど貧乏になる、"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "理由",
+      "headline": "残酷な理由",
+      "lines": [
+        "残酷な理由を3つ言います。"
+      ],
+      "visual": "photo",
+      "value": "残酷な理由",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "理由1",
+      "headline": "断る勇気がない",
+      "lines": [
+        "1つ目、「断る勇気」がないから。"
+      ],
+      "visual": "photo",
+      "value": "断る勇気",
+      "evidence": "1つ目",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "断れない",
+      "headline": "頼まれたら断れない",
+      "lines": [
+        "頼まれたら断れない。行きたくない飲み会にも顔を出す。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "他人の都合",
+      "headline": "他人の都合に合わせる",
+      "lines": [
+        "そうやって他人の都合に合わせているうちに、"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "奪われる",
+      "headline": "時間とお金がタダで奪われる",
+      "lines": [
+        "あなたの人生で一番貴重な「時間」と「お金」が、タダで奪われていきます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "即座に断る",
+      "headline": "成功者は即座に断る",
+      "lines": [
+        "本当に成功する人は、自分の目的以外の誘いは、嫌われても即座に断ります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "理由2",
+      "headline": "いい人は搾取される側",
+      "lines": [
+        "2つ目、「いい人」は搾取される側だから。"
+      ],
+      "visual": "photo",
+      "value": "搾取される側",
+      "evidence": "2つ目",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "都合のいい人",
+      "headline": "都合のいい人から利用される",
+      "lines": [
+        "残酷ですが、資本主義の世界では「都合のいい人」から順に利用されます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "残業",
+      "headline": "安い給料で残業",
+      "lines": [
+        "文句を言わず、安い給料で残業を引き受ける。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "駒",
+      "headline": "コスパのいい駒",
+      "lines": [
+        "会社にとってあなたは「優秀な社員」ではなく、「コスパのいい駒」にすぎません。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "理由3",
+      "headline": "嫌われることを恐れている",
+      "lines": [
+        "3つ目、嫌われることを恐れているから。"
+      ],
+      "visual": "photo",
+      "value": "嫌われることを恐れている",
+      "evidence": "3つ目",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "記憶に残らない",
+      "headline": "誰の記憶にも残らない",
+      "lines": [
+        "全員に好かれようとする人は、結局誰の記憶にも残りません。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "感謝の対価",
+      "headline": "お金は感謝の対価",
+      "lines": [
+        "お金は「感謝の対価」と言われますが、"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "覚悟",
+      "headline": "不満を引き受ける覚悟",
+      "lines": [
+        "それは同時に「誰かの不満を引き受ける覚悟」の対価でもあります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "安売り",
+      "headline": "機嫌を取る必要はない",
+      "lines": [
+        "自分の価値を安売りしてまで、他人の機嫌を取る必要はないんです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "最後に",
+      "headline": "最後に一つだけ",
+      "lines": [
+        "最後に一つだけ覚えておいてください。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "ニコニコ",
+      "headline": "本当に優しい人とは",
+      "lines": [
+        "本当に優しい人とは、誰にでもニコニコする人ではありません。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "守れる強さ",
+      "headline": "大切な人を守れる強さ",
+      "lines": [
+        "まずは自分を豊かにして、本当に大切な人だけを守れる強さを持った人です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "誰のために",
+      "headline": "誰のために生きるか",
+      "lines": [
+        "あなたは今日から、誰のために生きますか？"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    }
+  ]
+}
