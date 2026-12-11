@@ -392,7 +392,13 @@ darkened picture for its first 3 seconds, with the hit on the sound: the `value`
 ivory when it is a name), the `evidence` spaced in gold under a red rule; its year and its label come after it. A
 line `"quote": true` is printed big in the middle instead of the caption (not in a scene with a value). A face stays
 above 0.36 of the height on the first picture (the title starts at y 700) and above 0.54 on the others (the label):
-the preview warns. Scenes of 1–3 lines; **every picture at most 5 seconds** (a scene read longer has two or more) **and
+the preview warns. **Since 11/12/2026** (owner, with the Yamato script of issue #203 and the sample again: "phần hình
+ảnh làm cho đẹp hơn, sáng hơn, nhanh hơn"): the pictures are no longer darkened (only the navy of the corners and the
+foot stays, lighter), a picture every 2.5–3 seconds or so; a scene after the title card may have no `headline` (no red
+label, as many shots of the sample); and **a scene with `"points"` is the summary** of the sample
+(「満州国が13年で終わった3つの理由」): its picture out of focus and dark, its `headline` in gold on top, 1–3 cards side by
+side (`"<title>｜<small text>"`, the title 12 characters at most, `\n` breaks it, the small text 24), each coming in
+as the voice reaches its line (the last lines of the scene, one a card). Scenes of 1–3 lines; **every picture at most 5 seconds** (a scene read longer has two or more) **and
 showing what its words say** (the person, the place, the event named while it is on screen: owner, 9/12/2026, "ảnh phù
 hợp với ý"); the video goes back into black at its end.
 ```json

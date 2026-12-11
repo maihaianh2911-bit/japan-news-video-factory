@@ -281,8 +281,23 @@ giây** đo bằng máy ở tốc độ 1.25 (máy chặn trên 102 giây). Vide
 - Chữ trên màn hình (`kicker`, `masthead`, `headline`, `value`, `evidence`, `keywords`) lấy đúng lời của kịch bản.
 - Một câu nói thật của nhân vật có thể đứng riêng thành một dòng `{"text": "…", "quote": true}`: nó được in to giữa
   màn hình thay cho phụ đề. Không đặt câu đó trong cảnh có `value`.
+- **Cảnh sau thẻ tiêu đề có thể không có `headline`** (từ 11/12/2026): khi đó cảnh không có nhãn đỏ, như nhiều đoạn của
+  video mẫu (ví dụ đoạn kết chỉ có ảnh và phụ đề).
+- **Cảnh tổng kết "3 lý do"** (từ 11/12/2026, như cuối video mẫu 「満州国が13年で終わった3つの理由」): thêm `"points"`
+  vào cảnh, 1–3 thẻ, mỗi thẻ viết `"<tên lý do>｜<dòng nhỏ>"` (tên tối đa 12 chữ, có thể tự xuống dòng bằng `\n`;
+  dòng nhỏ tối đa 24 chữ, có thể bỏ). `headline` của cảnh là tiêu đề vàng ở trên (`戦艦大和が沈んだ3つの理由`). Thẻ hiện
+  song song, lần lượt từng thẻ đúng lúc giọng đọc tới câu của nó: các câu cuối của cảnh, mỗi câu một thẻ (câu đầu là
+  câu hỏi). Ví dụ (phiếu #203):
+  ```json
+  {"label": "3つの理由", "era": "まとめ", "headline": "戦艦大和が沈んだ3つの理由",
+   "points": ["時代遅れの\n戦術｜大艦巨砲の時代は終わっていた", "護衛ゼロの\n出撃｜味方の戦闘機が一機もなかった",
+              "勝算のない\n特攻｜海軍の意地で送られた"],
+   "lines": ["世界最大の戦艦は、なぜ沈んだのか。", "一つ目は、…", "二つ目は、…", "三つ目は、…"]}
+  ```
+- **Ảnh sáng hơn, đổi nhanh hơn** (chủ kênh, 11/12/2026: *"phần hình ảnh làm cho đẹp hơn, sáng hơn, nhanh hơn"*): khung
+  không còn làm tối ảnh, chỉ giữ lớp xanh đậm ở góc và dưới chân cho chữ dễ đọc; mỗi ảnh khoảng 2,5–3 giây.
 - Claude thêm phần còn lại: ảnh (mỗi ảnh **tối đa 5 giây** và **khớp với ý câu đang đọc**: đúng người, đúng nơi, đúng
-  trận được nhắc tới; khoảng 20 ảnh cho 93 giây, không ảnh nào dùng hai lần), tên
+  trận được nhắc tới; khoảng 30 ảnh cho 90 giây, không ảnh nào dùng hai lần), tên
   ảnh in nhỏ ở góc trái (`"note"`, ví dụ `熊本城（1874年）`) và nhạc piano nhẹ.
 
 ### 3.8 Kênh 4 — `uchu` (khoa học vũ trụ, chốt ngày 9/12/2026)
