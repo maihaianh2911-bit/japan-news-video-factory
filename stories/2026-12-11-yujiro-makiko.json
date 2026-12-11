@@ -1,158 +1,164 @@
 {
- "title": "石原裕次郎の妻・まき子が最期まで隠し通した病名",
- "issue": 201,
- "style": "magazine",
- "kicker": "昭和の物語",
- "source": "石原まき子の証言、当時の報道",
- "date": "2026-12-11",
- "stage": "find",
- "max_seconds": 85,
- "voice": 2.4,
- "pace": {
-  "speed": 1.25,
-  "line_pause": 0.05,
-  "scene_pause": 0.15
- },
- "fx": {
-  "motion": true,
-  "depth": true,
-  "text": true,
-  "face": true,
-  "enhance": true
- },
- "music": {
-  "pick": "17-1",
-  "volume": 0.7
- },
- "scenes": [
-  {
-   "label": "あの日",
-   "era": "1987年",
-   "headline": "パジャマ姿で\n家を出た日",
-   "lines": [
-    {
-     "text": "「もう、この家には帰ってこないだろうな」——あれほどお洒落だった昭和の大スター・石原裕次郎が、",
-     "quote": true
-    },
-    {
-     "text": "パジャマ姿のまま裏口から家を出た日。"
-    },
-    {
-     "text": "妻・まき子は、たった一つの真実を最期まで口にしませんでした。"
-    }
-   ],
-   "cut": "fade"
+  "title": "石原裕次郎の妻・まき子が最期まで隠し通した病名",
+  "issue": 201,
+  "style": "magazine",
+  "kicker": "昭和の物語",
+  "source": "石原まき子の証言、当時の報道",
+  "date": "2026-12-11",
+  "stage": "find",
+  "max_seconds": 85,
+  "voice": 2.4,
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
   },
-  {
-   "label": "奇跡の生還",
-   "era": "1981年",
-   "headline": "生還率3％からの\n奇跡",
-   "lines": [
-    {
-     "text": "時計の針を6年戻した1981年。"
-    },
-    {
-     "text": "ドラマ撮影中に倒れた裕次郎は、生還率わずか3％と言われた解離性大動脈瘤の大手術から奇跡の生還を果たします。"
-    },
-    {
-     "text": "病院の屋上から笑顔で手を振る姿に、日本中が沸きました。",
-     "say": "びょういんのおくじょうからえがおでてをふるすがたに、にほんじゅうがわきました。"
-    },
-    {
-     "text": "しかしそのわずか3年後、1984年に襲いかかったのが「肝臓がん」でした。"
-    }
-   ],
-   "cut": "fade"
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
   },
-  {
-   "label": "告知せず",
-   "era": "1984年",
-   "headline": "妻は\n告げなかった",
-   "lines": [
-    {
-     "text": "もう一度あの壮絶な苦しみを味わわせたくない。"
-    },
-    {
-     "text": "まき子は本人へ一切告知せず、「良性のがんだと信じ切れば、嘘にはならない」と自分に言い聞かせ、気丈に支え続けます。"
-    },
-    {
-     "text": "すると裕次郎も、すべてを察したように静かに言いました。"
-    },
-    {
-     "text": "「お前がそう言うなら俺も信じる。もう何も言わん」。"
-    }
-   ],
-   "cut": "fade"
+  "music": {
+    "pick": "17-1",
+    "volume": 0.7
   },
-  {
-   "label": "1987年5月5日",
-   "era": "1987年5月5日",
-   "headline": "「お前のために\n入院するんだ」",
-   "lines": [
+  "scenes": [
     {
-     "text": "そして迎えた1987年5月5日。"
+      "label": "あの日",
+      "era": "1987年",
+      "headline": "パジャマ姿で\n家を出た日",
+      "lines": [
+        {
+          "text": "「もう、この家には帰ってこないだろうな」——あれほどお洒落だった昭和の大スター・石原裕次郎が、",
+          "quote": true
+        },
+        {
+          "text": "パジャマ姿のまま裏口から家を出た日。"
+        },
+        {
+          "text": "妻・まき子は、たった一つの真実を最期まで口にしませんでした。"
+        }
+      ],
+      "cut": "fade"
     },
     {
-     "text": "入院を頑なに拒む夫に、まき子は涙をこらえて頼み込みます。"
+      "label": "奇跡の生還",
+      "era": "1981年",
+      "headline": "生還率3％からの\n奇跡",
+      "lines": [
+        {
+          "text": "時計の針を6年戻した1981年。"
+        },
+        {
+          "text": "ドラマ撮影中に倒れた裕次郎は、生還率わずか3％と言われた解離性大動脈瘤の大手術から奇跡の生還を果たします。"
+        },
+        {
+          "text": "病院の屋上から笑顔で手を振る姿に、日本中が沸きました。",
+          "say": "びょういんのおくじょうからえがおでてをふるすがたに、にほんじゅうがわきました。"
+        },
+        {
+          "text": "しかしそのわずか3年後、1984年に襲いかかったのが「肝臓がん」でした。"
+        }
+      ],
+      "cut": "fade"
     },
     {
-     "text": "「あなたが家にいると私が眠れないの。お願いだから入院して」。"
+      "label": "告知せず",
+      "era": "1984年",
+      "headline": "妻は\n告げなかった",
+      "lines": [
+        {
+          "text": "もう一度あの壮絶な苦しみを味わわせたくない。"
+        },
+        {
+          "text": "まき子は本人へ一切告知せず、「良性のがんだと信じ切れば、嘘にはならない」と自分に言い聞かせ、気丈に支え続けます。"
+        },
+        {
+          "text": "すると裕次郎も、すべてを察したように静かに言いました。"
+        },
+        {
+          "text": "「お前がそう言うなら俺も信じる。もう何も言わん」。"
+        }
+      ],
+      "cut": "fade"
     },
     {
-     "text": "しばらく黙り込んだ裕次郎は、「お前のために入院するんだからな」とポツリ。"
+      "label": "1987年5月5日",
+      "era": "1987年5月5日",
+      "headline": "「お前のために\n入院するんだ」",
+      "lines": [
+        {
+          "text": "そして迎えた1987年5月5日。"
+        },
+        {
+          "text": "入院を頑なに拒む夫に、まき子は涙をこらえて頼み込みます。"
+        },
+        {
+          "text": "「あなたが家にいると私が眠れないの。お願いだから入院して」。"
+        },
+        {
+          "text": "しばらく黙り込んだ裕次郎は、「お前のために入院するんだからな」とポツリ。"
+        },
+        {
+          "text": "あの日、パジャマのまま振り返らずに出ていった夫を見送り、まき子は一人残された家で声を上げて泣き崩れたと言います。"
+        }
+      ],
+      "cut": "fade"
     },
     {
-     "text": "あの日、パジャマのまま振り返らずに出ていった夫を見送り、まき子は一人残された家で声を上げて泣き崩れたと言います。"
+      "label": "旅立ち",
+      "era": "1987年7月17日",
+      "headline": "52歳の\n旅立ち",
+      "lines": [
+        {
+          "text": "それから2か月後の7月17日、52歳で永眠。"
+        },
+        {
+          "text": "最期に「頑張るんですよ」と語りかけた妻に、裕次郎は静かに2回うなずいて旅立ちました。"
+        }
+      ],
+      "cut": "fade"
+    },
+    {
+      "label": "問い",
+      "era": "いま",
+      "headline": "真実を\n伝えますか",
+      "lines": [
+        {
+          "text": "病名を隠し通した妻と、気づきながら信じ抜いた夫。"
+        },
+        {
+          "text": "もしあなたが同じ立場だったら、大切な人に真実を伝えますか。"
+        }
+      ],
+      "cut": "fade"
     }
-   ],
-   "cut": "fade"
-  },
-  {
-   "label": "旅立ち",
-   "era": "1987年7月17日",
-   "headline": "52歳の\n旅立ち",
-   "lines": [
-    {
-     "text": "それから2か月後の7月17日、52歳で永眠。"
-    },
-    {
-     "text": "最期に「頑張るんですよ」と語りかけた妻に、裕次郎は静かに2回うなずいて旅立ちました。"
-    }
-   ],
-   "cut": "fade"
-  },
-  {
-   "label": "問い",
-   "era": "いま",
-   "headline": "真実を\n伝えますか",
-   "lines": [
-    {
-     "text": "病名を隠し通した妻と、気づきながら信じ抜いた夫。"
-    },
-    {
-     "text": "もしあなたが同じ立場だったら、大切な人に真実を伝えますか。"
-    }
-   ],
-   "cut": "fade"
-  }
- ],
- "searches": [
-  "wiki:石原裕次郎",
-  "wiki:北原三枝",
-  "web:石原裕次郎 若い頃 => a handsome young Japanese movie star smiling",
-  "web:石原裕次郎 北原三枝 結婚 1960 => a Japanese movie star couple at their wedding",
-  "web:石原裕次郎 まき子 夫婦 => a Japanese husband and wife smiling together",
-  "web:石原裕次郎 退院 屋上 手を振る 1981 => a man waving to fans from a hospital rooftop",
-  "web:石原裕次郎 太陽にほえろ ボス => a Japanese actor in a suit in a TV police drama",
-  "web:石原裕次郎 晩年 1987 => an older Japanese man with a gentle face",
-  "web:石原裕次郎 慶應病院 1987 入院 => reporters outside a Japanese hospital",
-  "web:石原裕次郎 葬儀 1987 => a Japanese funeral with a large portrait and a crowd",
-  "web:石原まき子 会見 裕次郎 => an elderly Japanese woman speaking at a press conference",
-  "web:石原裕次郎 ハワイ 療養 => a Japanese man relaxing in Hawaii",
-  "web:石原裕次郎 カラー 写真 昭和 => a colour photograph of a Japanese movie star",
-  "web:石原裕次郎 成城 自宅 => a Japanese house with a gate",
-  "web:石原まき子 北原三枝 若い頃 => a beautiful young Japanese actress",
-  "web:石原裕次郎 墓 => a Japanese grave with flowers",
-  "music:file:stories/media/music/owner-flute-1-long.mp3"
- ]
+  ],
+  "searches": [
+    "wiki:石原裕次郎",
+    "wiki:北原三枝",
+    "web:石原裕次郎 若い頃 => a handsome young Japanese movie star smiling",
+    "web:石原裕次郎 北原三枝 結婚 1960 => a Japanese movie star couple at their wedding",
+    "web:石原裕次郎 まき子 夫婦 => a Japanese husband and wife smiling together",
+    "web:石原裕次郎 退院 屋上 手を振る 1981 => a man waving to fans from a hospital rooftop",
+    "web:石原裕次郎 太陽にほえろ ボス => a Japanese actor in a suit in a TV police drama",
+    "web:石原裕次郎 晩年 1987 => an older Japanese man with a gentle face",
+    "web:石原裕次郎 慶應病院 1987 入院 => reporters outside a Japanese hospital",
+    "web:石原裕次郎 葬儀 1987 => a Japanese funeral with a large portrait and a crowd",
+    "web:石原まき子 会見 裕次郎 => an elderly Japanese woman speaking at a press conference",
+    "web:石原裕次郎 ハワイ 療養 => a Japanese man relaxing in Hawaii",
+    "web:石原裕次郎 カラー 写真 昭和 => a colour photograph of a Japanese movie star",
+    "web:石原裕次郎 成城 自宅 => a Japanese house with a gate",
+    "web:石原まき子 北原三枝 若い頃 => a beautiful young Japanese actress",
+    "web:石原裕次郎 墓 => a Japanese grave with flowers",
+    "music:file:stories/media/music/owner-flute-1-long.mp3",
+    "web:石原裕次郎 まき子 晩年 ツーショット => a middle-aged Japanese husband and wife together in the 1980s",
+    "web:石原まき子 喪主 1987 => a Japanese widow in black mourning clothes",
+    "web:石原裕次郎 1987 入院 慶應病院 => a Japanese man arriving at a hospital in 1987",
+    "web:石原まき子 涙 裕次郎 => a Japanese woman in tears",
+    "web:石原裕次郎 西部警察 1981 => a Japanese actor in a 1980s TV police drama",
+    "web:石原まき子 1980年代"
+  ]
 }
