@@ -7716,5 +7716,360 @@
     "sharp": 33
    }
   ]
+ },
+ {
+  "k": 37,
+  "query": "file:stories/media/2026-12-11-thu-uchu-taiyo-nashi/hajime.mp4",
+  "results": [
+   {
+    "title": "hajime.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+    "description": "clip drawn in code: stories/media/2026-12-11-thu-uchu-taiyo-nashi/hajime.mp4",
+    "file": "37-1.jpg",
+    "clip": "37-1.mp4",
+    "seconds": 3.67
+   }
+  ]
+ },
+ {
+  "k": 38,
+  "query": "file:stories/media/2026-12-11-thu-uchu-taiyo-nashi/tobidasu.mp4",
+  "results": [
+   {
+    "title": "tobidasu.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+    "description": "clip drawn in code: stories/media/2026-12-11-thu-uchu-taiyo-nashi/tobidasu.mp4",
+    "file": "38-1.jpg",
+    "clip": "38-1.mp4",
+    "seconds": 3.67
+   }
+  ]
+ },
+ {
+  "k": 39,
+  "query": "file:stories/media/2026-12-11-thu-uchu-taiyo-nashi/hikari.mp4",
+  "results": [
+   {
+    "title": "hikari.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+    "description": "clip drawn in code: stories/media/2026-12-11-thu-uchu-taiyo-nashi/hikari.mp4",
+    "file": "39-1.jpg",
+    "clip": "39-1.mp4",
+    "seconds": 3.57
+   }
+  ]
+ },
+ {
+  "k": 40,
+  "query": "file:stories/media/2026-12-11-thu-uchu-taiyo-nashi/kieru.mp4",
+  "results": [
+   {
+    "title": "kieru.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+    "description": "clip drawn in code: stories/media/2026-12-11-thu-uchu-taiyo-nashi/kieru.mp4",
+    "file": "40-1.jpg",
+    "clip": "40-1.mp4",
+    "seconds": 2.97
+   }
+  ]
+ },
+ {
+  "k": 41,
+  "query": "file:stories/media/2026-12-11-thu-uchu-taiyo-nashi/countdown.mp4",
+  "results": [
+   {
+    "title": "countdown.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+    "description": "clip drawn in code: stories/media/2026-12-11-thu-uchu-taiyo-nashi/countdown.mp4",
+    "file": "41-1.jpg",
+    "clip": "41-1.mp4",
+    "seconds": 3.5
+   }
+  ]
+ },
+ {
+  "k": 42,
+  "query": "file:stories/media/2026-12-11-thu-uchu-taiyo-nashi/kooru1.mp4",
+  "results": [
+   {
+    "title": "kooru1.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+    "description": "clip drawn in code: stories/media/2026-12-11-thu-uchu-taiyo-nashi/kooru1.mp4",
+    "file": "42-1.jpg",
+    "clip": "42-1.mp4",
+    "seconds": 3.07
+   }
+  ]
+ },
+ {
+  "k": 43,
+  "query": "file:stories/media/2026-12-11-thu-uchu-taiyo-nashi/kooru2.mp4",
+  "results": [
+   {
+    "title": "kooru2.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+    "description": "clip drawn in code: stories/media/2026-12-11-thu-uchu-taiyo-nashi/kooru2.mp4",
+    "file": "43-1.jpg",
+    "clip": "43-1.mp4",
+    "seconds": 3.13
+   }
+  ]
+ },
+ {
+  "k": 44,
+  "query": "file:stories/media/2026-12-11-thu-uchu-taiyo-nashi/ten.mp4",
+  "results": [
+   {
+    "title": "ten.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "コードで描画（Remotion）：遠ざかって光の点になった太陽と、凍った地平線のイメージ",
+    "description": "clip drawn in code: stories/media/2026-12-11-thu-uchu-taiyo-nashi/ten.mp4",
+    "file": "44-1.jpg",
+    "clip": "44-1.mp4",
+    "seconds": 3.13
+   }
+  ]
+ },
+ {
+  "k": 45,
+  "query": "file:stories/media/2026-12-11-thu-uchu-taiyo-nashi/kooru3.mp4",
+  "results": [
+   {
+    "title": "kooru3.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+    "description": "clip drawn in code: stories/media/2026-12-11-thu-uchu-taiyo-nashi/kooru3.mp4",
+    "file": "45-1.jpg",
+    "clip": "45-1.mp4",
+    "seconds": 4.77
+   }
+  ]
+ },
+ {
+  "k": 46,
+  "query": "file:stories/media/2026-12-11-thu-uchu-taiyo-nashi/taiki.mp4",
+  "results": [
+   {
+    "title": "taiki.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+    "description": "clip drawn in code: stories/media/2026-12-11-thu-uchu-taiyo-nashi/taiki.mp4",
+    "file": "46-1.jpg",
+    "clip": "46-1.mp4",
+    "seconds": 2.83
+   }
+  ]
+ },
+ {
+  "k": 47,
+  "query": "file:stories/media/2026-12-11-thu-uchu-taiyo-nashi/yuki.mp4",
+  "results": [
+   {
+    "title": "yuki.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "コードで描画（Remotion）：凍った空気が雪になって降るイメージ",
+    "description": "clip drawn in code: stories/media/2026-12-11-thu-uchu-taiyo-nashi/yuki.mp4",
+    "file": "47-1.jpg",
+    "clip": "47-1.mp4",
+    "seconds": 2.83
+   }
+  ]
+ },
+ {
+  "k": 48,
+  "query": "file:stories/media/2026-12-11-thu-uchu-taiyo-nashi/koori.mp4",
+  "results": [
+   {
+    "title": "koori.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+    "description": "clip drawn in code: stories/media/2026-12-11-thu-uchu-taiyo-nashi/koori.mp4",
+    "file": "48-1.jpg",
+    "clip": "48-1.mp4",
+    "seconds": 2.57
+   }
+  ]
+ },
+ {
+  "k": 49,
+  "query": "file:stories/media/2026-12-11-thu-uchu-taiyo-nashi/naka.mp4",
+  "results": [
+   {
+    "title": "naka.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+    "description": "clip drawn in code: stories/media/2026-12-11-thu-uchu-taiyo-nashi/naka.mp4",
+    "file": "49-1.jpg",
+    "clip": "49-1.mp4",
+    "seconds": 3.5
+   }
+  ]
+ },
+ {
+  "k": 50,
+  "query": "file:stories/media/2026-12-11-thu-uchu-taiyo-nashi/netsu.mp4",
+  "results": [
+   {
+    "title": "netsu.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "コードで描画（Remotion）：氷の下の海と熱水噴出孔のイメージ",
+    "description": "clip drawn in code: stories/media/2026-12-11-thu-uchu-taiyo-nashi/netsu.mp4",
+    "file": "50-1.jpg",
+    "clip": "50-1.mp4",
+    "seconds": 3.2
+   }
+  ]
+ },
+ {
+  "k": 51,
+  "query": "file:stories/media/2026-12-11-thu-uchu-taiyo-nashi/samayou.mp4",
+  "results": [
+   {
+    "title": "samayou.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+    "description": "clip drawn in code: stories/media/2026-12-11-thu-uchu-taiyo-nashi/samayou.mp4",
+    "file": "51-1.jpg",
+    "clip": "51-1.mp4",
+    "seconds": 3.4
+   }
+  ]
+ },
+ {
+  "k": 52,
+  "query": "file:stories/media/2026-12-11-thu-uchu-taiyo-nashi/ginga.mp4",
+  "results": [
+   {
+    "title": "ginga.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "天の川の写真（2MASS/G. Kopan, R. Hurt, Public domain）と NASA Earth Observatory の地図（Blue Marble: Next Generation, Public domain）をもとにコードで描いた動き（Remotion）",
+    "description": "clip drawn in code: stories/media/2026-12-11-thu-uchu-taiyo-nashi/ginga.mp4",
+    "file": "52-1.jpg",
+    "clip": "52-1.mp4",
+    "seconds": 3.4
+   }
+  ]
+ },
+ {
+  "k": 53,
+  "query": "file:stories/media/2026-12-11-thu-uchu-taiyo-nashi/thermococcus.jpg",
+  "results": [
+   {
+    "title": "thermococcus.jpg",
+    "page": "",
+    "width": 960,
+    "height": 960,
+    "license": "",
+    "license_url": "",
+    "artist": "Angels Tapias（顕微鏡撮影: Jeril）(CC BY 3.0)",
+    "description": "composed from other pictures: stories/media/2026-12-11-thu-uchu-taiyo-nashi/thermococcus.jpg",
+    "file": "53-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 54,
+  "query": "file:stories/media/2026-12-11-thu-uchu-taiyo-nashi/thermococcus-dark.jpg",
+  "results": [
+   {
+    "title": "thermococcus-dark.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "Angels Tapias（顕微鏡撮影: Jeril）(CC BY 3.0)、明暗を反転して暗い背景に変換 — https://commons.wikimedia.org/wiki/File:Thermococcus_gammatolerans.jpg",
+    "description": "composed from other pictures: stories/media/2026-12-11-thu-uchu-taiyo-nashi/thermococcus-dark.jpg",
+    "file": "54-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 55,
+  "query": "file:stories/media/2026-12-11-thu-uchu-taiyo-nashi/shibuya-ue.jpg",
+  "results": [
+   {
+    "title": "shibuya-ue.jpg",
+    "page": "",
+    "width": 1920,
+    "height": 1577,
+    "license": "",
+    "license_url": "",
+    "artist": "Sei F（CC BY-SA 2.0）、文字の後ろを暗く調整 — https://commons.wikimedia.org/wiki/File:Scramble_from_above,_SHIBUYA_SKY_(49367160502)_(cropped).jpg",
+    "description": "composed from other pictures: stories/media/2026-12-11-thu-uchu-taiyo-nashi/shibuya-ue.jpg",
+    "file": "55-1.jpg"
+   }
+  ]
  }
 ]
