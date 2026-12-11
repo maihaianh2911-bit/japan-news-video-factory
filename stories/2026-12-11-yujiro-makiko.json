@@ -5,7 +5,7 @@
   "kicker": "昭和の物語",
   "source": "石原まき子の証言、当時の報道",
   "date": "2026-12-11",
-  "stage": "find",
+  "stage": "render",
   "max_seconds": 85,
   "voice": 2.4,
   "pace": {
@@ -41,7 +41,34 @@
           "text": "妻・まき子は、たった一つの真実を最期まで口にしませんでした。"
         }
       ],
-      "cut": "fade"
+      "cut": "fade",
+      "photo": [
+        {
+          "pick": "13-1",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.25
+          ]
+        },
+        {
+          "pick": "9-8",
+          "move": "close-up",
+          "focus": [
+            0.78,
+            0.0
+          ]
+        },
+        {
+          "pick": "5-11",
+          "move": "push-in",
+          "focus": [
+            0.6,
+            0.25
+          ]
+        }
+      ],
+      "why": "Hook: đẩy chậm vào ảnh màu nổi tiếng nhất của Yujiro (ngôi sao 'お洒落'); rồi áp sát ảnh ông ngồi xe lăn mặc đồ bệnh nhân (bài báo nhắc パジャマ) khi nói ông mặc pyjama ra khỏi nhà; rồi đến gần ảnh cưới hai người nhìn nhau khi nhắc vợ Makiko."
     },
     {
       "label": "奇跡の生還",
@@ -62,7 +89,44 @@
           "text": "しかしそのわずか3年後、1984年に襲いかかったのが「肝臓がん」でした。"
         }
       ],
-      "cut": "fade"
+      "cut": "fade",
+      "photo": [
+        {
+          "pick": "7-1",
+          "move": "pull-back",
+          "focus": [
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "pick": "9-3",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "fit": "contain",
+          "depth": false
+        },
+        {
+          "pick": "6-1",
+          "move": "hold",
+          "focus": [
+            1.0,
+            0.5
+          ]
+        },
+        {
+          "pick": "7-19",
+          "move": "push-in",
+          "focus": [
+            0.83,
+            0.69
+          ]
+        }
+      ],
+      "why": "Lùi ra từ mặt 'Boss' trong phim truyền hình đến cái bàn khi nói ông ngã lúc quay phim; trang báo 'phẫu thuật thành công' hiện trọn và đến gần; giữ yên cảnh vẫy tay trên sân thượng bệnh viện (Yujiro và Makiko); rồi đẩy vào gương mặt nghiêm khi nói đến ung thư gan."
     },
     {
       "label": "告知せず",
@@ -82,12 +146,47 @@
           "text": "「お前がそう言うなら俺も信じる。もう何も言わん」。"
         }
       ],
-      "cut": "fade"
+      "cut": "fade",
+      "photo": [
+        {
+          "pick": "8-2",
+          "move": "hold",
+          "focus": [
+            0.6,
+            0.4
+          ]
+        },
+        {
+          "pick": "5-10",
+          "move": "push-in",
+          "focus": [
+            0.53,
+            0.4
+          ]
+        },
+        {
+          "pick": "5-14",
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.2
+          ]
+        },
+        {
+          "pick": "8-5",
+          "move": "push-in",
+          "focus": [
+            0.24,
+            0.0
+          ]
+        }
+      ],
+      "why": "Giữ yên gương mặt mệt mỏi của Yujiro khi Makiko không muốn chồng khổ lần nữa; đẩy vào hai vợ chồng bên bàn (bà nhìn ông) khi bà quyết giấu bệnh; lùi ra ảnh hai người ôm nhau khiêu vũ khi bà 'kiên cường đỡ chồng'; đẩy vào nụ cười hiền của ông khi ông nói 'anh cũng tin'."
     },
     {
-      "label": "1987年5月5日",
+      "label": "5月5日",
       "era": "1987年5月5日",
-      "headline": "「お前のために\n入院するんだ」",
+      "headline": "「お願いだから\n入院して」",
       "lines": [
         {
           "text": "そして迎えた1987年5月5日。"
@@ -97,7 +196,34 @@
         },
         {
           "text": "「あなたが家にいると私が眠れないの。お願いだから入院して」。"
+        }
+      ],
+      "cut": "fade",
+      "photo": [
+        {
+          "pick": "20-6",
+          "move": "pull-back",
+          "focus": [
+            0.45,
+            0.25
+          ]
         },
+        {
+          "pick": "2-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.2
+          ]
+        }
+      ],
+      "why": "Lùi ra từ gương mặt nghiêm của Yujiro những năm 80 khi nói ông nhất quyết không chịu nhập viện; rồi đẩy vào gương mặt Makiko khi bà nài xin."
+    },
+    {
+      "label": "見送り",
+      "era": "1987年5月5日",
+      "headline": "「お前のために\n入院するんだ」",
+      "lines": [
         {
           "text": "しばらく黙り込んだ裕次郎は、「お前のために入院するんだからな」とポツリ。"
         },
@@ -105,7 +231,26 @@
           "text": "あの日、パジャマのまま振り返らずに出ていった夫を見送り、まき子は一人残された家で声を上げて泣き崩れたと言います。"
         }
       ],
-      "cut": "fade"
+      "cut": "fade",
+      "photo": [
+        {
+          "pick": "2-5",
+          "move": "pull-back",
+          "focus": [
+            0.6,
+            0.4
+          ]
+        },
+        {
+          "pick": "15-1",
+          "move": "hold",
+          "focus": [
+            0.57,
+            0.47
+          ]
+        }
+      ],
+      "why": "Lùi ra từ ảnh Makiko ôm chồng, ông cúi mặt im lặng khi ông nói 'anh vào viện vì em'; rồi giữ yên gương mặt Makiko một mình khi bà khóc trong nhà vắng."
     },
     {
       "label": "旅立ち",
@@ -119,7 +264,28 @@
           "text": "最期に「頑張るんですよ」と語りかけた妻に、裕次郎は静かに2回うなずいて旅立ちました。"
         }
       ],
-      "cut": "fade"
+      "cut": "fade",
+      "photo": [
+        {
+          "pick": "10-7",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.35
+          ]
+        },
+        {
+          "pick": "9-1",
+          "move": "hold",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "fit": "contain",
+          "depth": false
+        }
+      ],
+      "why": "Đẩy chậm vào di ảnh giữa hoa trắng khi nói ông mất ở tuổi 52; rồi giữ yên trang báo 'gật đầu 2 lần trước lời động viên của phu nhân rồi về trời' hiện trọn."
     },
     {
       "label": "問い",
@@ -133,7 +299,26 @@
           "text": "もしあなたが同じ立場だったら、大切な人に真実を伝えますか。"
         }
       ],
-      "cut": "fade"
+      "cut": "fade",
+      "photo": [
+        {
+          "pick": "4-14",
+          "move": "push-in",
+          "focus": [
+            0.6,
+            0.4
+          ]
+        },
+        {
+          "pick": "11-1",
+          "move": "hold",
+          "focus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "why": "Đẩy vào ảnh hai vợ chồng áp má cười khi nói người vợ giấu và người chồng tin; kết bằng ảnh Makiko lúc già trước di ảnh chồng, giữ yên khi hỏi người xem."
     }
   ],
   "searches": [

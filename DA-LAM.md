@@ -103,7 +103,7 @@ khung `fushi`. Dạng "tình huống 60 giây" (`countdown`) của 8/12/2026 đ�
 | --- | --- | --- | --- | --- |
 
 
-## 昭和の物語 — kênh 1 (từ 11/12/2026; trước là Hoàng gia Nhật trước Reiwa) (55 video)
+## 昭和の物語 — kênh 1 (từ 11/12/2026; trước là Hoàng gia Nhật trước Reiwa) (56 video)
 
 **Từ 11/12/2026** (chủ kênh: "gộp cả hai, làm 昭和の物語 đi"): kênh 1 là 昭和の物語. Gồm chuyện vợ chồng, gia đình của sao
 Shōwa; chuyện thật của người Nhật nổi tiếng thời Minh Trị–Shōwa (kiểu 「プロジェクトX」); thỉnh thoảng vẫn có hoàng gia.
@@ -171,6 +171,7 @@ gia (dấu 皇室秘話) làm cho kênh 1 thì mở phiếu kênh 1 và ghi vào
 | 09/12/2026 | 明治の決まりで皇位を継げない愛子さまと、男子優先を廃止したイギリス王室の決断 | Công chúa Aiko là con trưởng trực hệ của Thiên hoàng nhưng luật từ thời Minh Trị không cho kế vị; khoảng 9/10 người dân ủng hộ nữ Thiên hoàng; Anh có Nữ hoàng Elizabeth và năm 2013 bỏ hẳn luật ưu tiên con trai (kiểu tranh cãi hoàng gia, dấu 皇室秘話; dựng như #176) | #196 | `2026-12-09-aiko-koi-keisho` |
 | 09/12/2026 | 日露戦争の英雄・乃木希典が明治天皇の前で泣き崩れた日 | Đại tướng Nogi Maresuke khóc trước Thiên hoàng Minh Trị sau trận Lữ Thuận (mất cả hai con trai), xin lấy thân tạ tội; Thiên hoàng bảo đợi đến khi trẫm mất, giao ông dạy cháu nội (Thiên hoàng Chiêu Hòa tương lai); 6 năm sau, đêm quốc tang 1912, vợ chồng Nogi đi theo Thiên hoàng (kịch bản chủ kênh gửi, dấu 皇室秘話; dựng như #176; chủ kênh cho dài 72 giây) | #197 | `2026-12-09-nogi-meiji` |
 | 10/12/2026 | 愛子さまの欠席をめぐり宮内庁と学習院の主張が食い違った2010年 | Năm 2010 Aiko lớp 2 nghỉ học: Cung Nội Sảnh nói do bạn nam thô bạo, trường Gakushuin họp báo phủ nhận là bắt nạt; bà Masako đi học cùng con 1 năm 7 tháng giữa chỉ trích của báo tuần, gia đình Đông cung không phản bác; nay Aiko làm ở Chữ thập đỏ (kịch bản chủ kênh gửi, dấu 皇室秘話; dựng như #176; chuyện đã làm ở #73, chủ kênh cho làm lại với góc mới) | #200 | `2026-12-10-aiko-2010` |
+| 11/12/2026 | 石原裕次郎の妻・まき子が最期まで隠し通した病名 | Ishihara Yujiro sống sót ca mổ phình động mạch năm 1981 (tỷ lệ sống 3%); 1984 bị ung thư gan, vợ Makiko giấu đến cuối, ông cũng hiểu mà tin theo; ngày 5/5/1987 bà xin chồng nhập viện, ông mặc pyjama ra đi không ngoảnh lại; 17/7/1987 mất ở tuổi 52 sau khi gật đầu 2 lần với lời vợ (kịch bản bên kịch bản gửi, video đầu tiên của 昭和の物語; chủ kênh cho dài 83 giây) | #201 | `2026-12-11-yujiro-makiko` |
 
 ## Chuyện đời sao Nhật: gia đình sao đã mất, sao vượt biến cố (ĐÃ DỪNG 8/12/2026 — trước là kênh 3, không ghi video mới vào đây) (30 video)
 
