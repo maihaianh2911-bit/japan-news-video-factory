@@ -37,6 +37,10 @@ Cắt video YouTube về sao Nhật, từ video chủ kênh gửi. Đọc cả b
 Từ 9/12/2026: khoa học vũ trụ (một hành tinh, mặt trăng hay cơn bão; con số so với Trái Đất), khung `uchu`, ảnh
 NASA/ESA (trước đó: cắt video sao Nhật, chưa làm video nào). Một thiên thể chỉ kể một lần.
 
+Bản thử dài đủ một video, không ghi trong bảng (bản thử không có phiếu) nhưng **chuyện đã kể rồi, đừng viết lại**:
+「もし今、地球が太陽の引力から外れて宇宙へ放り出されたら」 — nếu Trái Đất văng khỏi lực hút Mặt Trời (11/12/2026,
+kịch bản của chủ kênh, 67,6 giây, video mẫu của cách dựng "vẽ bằng code"), `2026-12-11-thu-uchu-taiyo-nashi`.
+
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 09/12/2026 | 地球そっくりの青い惑星に降る、溶けたガラスの雨（HD 189733b） | Hành tinh HD 189733b: xanh như Trái Đất nhìn từ xa, cách 64 năm ánh sáng, một năm hơn 2 ngày; một mặt khoảng 1000 độ, mặt kia tối mãi, gió 2000 m/giây, mưa thủy tinh nóng chảy bay ngang, khí trứng thối (kịch bản của chủ kênh, khung uchu, 83 giây) | #199 | `2026-12-09-hd189733b` |

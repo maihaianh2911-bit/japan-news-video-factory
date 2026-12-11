@@ -15,7 +15,7 @@ khoản theo các video trên trang (`python tools/video_issue.py --list` đánh
 
 | Kênh | Tài khoản TikTok | Làm gì (từ 8/12/2026) | Cần gì trước video đầu |
 | --- | --- | --- | --- |
-| 4 | スターの心に残る瞬間 `@koshitsu_kioku` | Từ 9/12/2026: khoa học vũ trụ (hành tinh, bão, con số so với Trái Đất), tối thiểu 60 giây, không giới hạn trên — khung `uchu` (mục 3.8) | không cần gì: ảnh NASA/ESA Claude tìm (video mẫu #199, HD 189733b) |
+| 4 | スターの心に残る瞬間 `@koshitsu_kioku` | Từ 9/12/2026: khoa học vũ trụ (hành tinh, bão, con số so với Trái Đất), tối thiểu 60 giây, không giới hạn trên — khung `uchu` (mục 3.8) | không cần gì: ảnh NASA/ESA Claude tìm (video mẫu #199, HD 189733b); kịch bản "nếu… thì sao" thì Claude vẽ bằng code là chính (video mẫu 11/12/2026, mục 3.8) |
 | 6 | あの日の昭和 `@anohi_showa12` | Từ 9/12/2026: tài liệu lịch sử trầm tĩnh, nhiều số liệu, có cú chốt ngược, **từ 60 giây trở lên** (11/12/2026) — khung `kiroku` (mục 3.7) | không cần gì: ảnh tư liệu Claude tìm (video mẫu #198, chiến tranh Tây Nam) |
 | 8 | `user5522168588157` | Từ 9/12/2026: **Chuyện người nổi tiếng thế giới** — chuyện thật của một người nổi tiếng thế giới, kể ở ngôi thứ ba, trên ảnh thật của người đó — repo `japan-remix-video-factory` (mục 3.6) | không cần gì: có kịch bản là dựng (khung `PersonFrame`) |
 | 12 | 家族の健康ノート `@kazoku_kenko_1` | Truyện 2ch gia đình A — khung `2ch` (mục 3.2) | không cần gì |
@@ -56,7 +56,7 @@ Mọi video đọc bằng một giọng nam 青山龍星; các nhân vật đư�
 | 1 | Hoàng gia Nhật trước Reiwa | news | `story` / `album` / `magazine` / `band` + con dấu `kicker` | ảnh thật Claude tìm |
 | 2 | Review phim A | news | `band` (video nguồn dọc: `full`) | đoạn cắt từ video chủ kênh gửi |
 | 3 | Sao Nhật A | news | `band` hoặc `magazine` (nguồn dọc: `full`) | đoạn cắt từ video chủ kênh gửi |
-| 4 | Sao Nhật B (tên tài khoản; từ 9/12/2026 làm khoa học vũ trụ) | news | `uchu` (mục 3.8, chốt 9/12/2026) | ảnh NASA/ESA, ảnh thật Claude tìm; ảnh so sánh và hoạt hình Claude làm bằng code |
+| 4 | Sao Nhật B (tên tài khoản; từ 9/12/2026 làm khoa học vũ trụ) | news | `uchu` (mục 3.8, chốt 9/12/2026) | ảnh NASA/ESA, ảnh thật Claude tìm; ảnh so sánh và hoạt hình Claude làm bằng code (kịch bản "nếu… thì sao": vẽ bằng code là chính) |
 | 5 | Review hoạt hình A | news | `band` (nguồn dọc: `full`) | đoạn cắt từ video chủ kênh gửi |
 | 6 | Thế chiến 2 (tên tài khoản; từ 9/12/2026 làm tài liệu lịch sử) | news | `kiroku` (mục 3.7) | ảnh tư liệu thật Claude tìm |
 | 7 | Truyện bảng tin | news | `bbs` | máy tự vẽ bảng tin |
@@ -300,7 +300,7 @@ giây trở lên, không giới hạn trên** (chủ kênh, 11/12/2026: *"Trên 
   trận được nhắc tới; khoảng 30 ảnh cho 90 giây, không ảnh nào dùng hai lần), tên
   ảnh in nhỏ ở góc trái (`"note"`, ví dụ `熊本城（1874年）`) và nhạc piano nhẹ.
 
-### 3.8 Kênh 4 — `uchu` (khoa học vũ trụ, chốt ngày 9/12/2026)
+### 3.8 Kênh 4 — `uchu` (khoa học vũ trụ, chốt ngày 9/12/2026; cách dựng "vẽ bằng code" chốt ngày 11/12/2026)
 
 Chủ kênh gửi 2 video mẫu 「ピンク色の惑星わたあめ惑星」 và 「地球の台風と木星の嵐」 (nền sao đen, hành tinh nằm giữa màn
 hình, đặt cạnh Trái Đất hay sao Mộc để so, chữ trắng lớn ở trên, phụ đề chữ mincho trắng) cùng kịch bản HD 189733b và
@@ -348,12 +348,44 @@ mora) ở giọng của mình; chính video mẫu 1 cũng chỉ 50 giây nếu �
   「ジューハチマンキューセン…」; đọc đúng: `エイチディー・イチハチキューナナサンサン・ビー`.
 - Claude thêm phần còn lại: ảnh (ảnh vẽ và ảnh chụp của NASA, ESA, JAXA trước: hành tinh của ngôi sao khác chưa có ảnh
   chụp, chỉ có ảnh vẽ của các cơ quan đó; ảnh thật cho những thứ trên Trái Đất đem ra so; ảnh so sánh hai hành tinh
-  Claude tự ghép; **3–4 đoạn hoạt hình Claude vẽ bằng code** ở chỗ kể một chuyển động hay một con số: quỹ đạo, so
-  kích thước, con số chạy lên, gió hay mưa quét ngang; ảnh AI chỉ khi không có gì khác, và caption ghi ※), chữ lớn
+  Claude tự ghép; **các đoạn hoạt hình Claude vẽ bằng code** ở chỗ kể một chuyển động hay một con số: quỹ đạo, so
+  kích thước, con số chạy lên, gió hay mưa quét ngang — **cần bao nhiêu đoạn thì vẽ bấy nhiêu** (từ 11/12/2026;
+  trước đó là 3–4 đoạn một video); ảnh AI chỉ khi không có gì khác, và caption ghi ※), chữ lớn
   trên từng ảnh (tên, con số lấy đúng chữ trong câu), mỗi ảnh **tối đa 5 giây**, không ảnh nào dùng hai lần, nhạc
   piano nhẹ. Bên kịch bản không cần gửi ảnh, không cần ghi chỗ nào có hoạt hình.
 - Caption: như mục 4; điều khoa học chưa chắc (ví dụ "mưa thủy tinh" là suy ra từ quan sát, chưa ai thấy tận mắt)
   ghi trong dòng ※.
+
+**Dạng "nếu… thì sao" (もし…) — video vẽ bằng code là chính (chốt ngày 11/12/2026).** Chủ kênh đưa kịch bản 13 câu
+「もし今この瞬間、地球が太陽の引力から外れて、宇宙へ放り出されたら…」 (Trái Đất văng khỏi lực hút Mặt Trời: 8 phút đầu
+chưa ai biết, rồi trời tối giữa trưa, 1 tuần biển bắt đầu đóng băng, 1 năm âm 70 độ, vài trăm năm âm 200 độ và "tuyết"
+ni-tơ, vi sinh vật vẫn sống quanh miệng phun đáy biển), Claude dựng bản thử, tự soi ra 11 lỗi rồi làm bản 2; chủ kênh:
+*"Có , đẩy lên cho kênh 4 , lấy vidoe vừa làm làm video mẫu"*. **Video mẫu**: `stories/2026-12-11-thu-uchu-taiyo-nashi.json`
+(67,6 giây; video nằm trên nhánh `renders`, thư mục cùng tên). Kịch bản loại này không ảnh thật nào chụp được, nên
+Claude vẽ bằng code là chính (video mẫu: 16 đoạn vẽ, 9 ảnh thật chen giữa). File kịch bản vẫn là khung `uchu` như
+trên, không cần ghi gì thêm. Viết thế này thì dựng đẹp và nhanh:
+
+- **Một vật xuyên suốt, đổi dần theo chuyện** (video mẫu: Trái Đất sáng → tối, chỉ còn đèn thành phố → băng lan từ hai
+  cực → trắng xoá → mất khí quyển → bổ ra thấy lõi nóng).
+- **Chia thành các mốc rõ ràng, mỗi mốc một con số**: 「8分後」, 「1週間後」, 「1年後」, 「数百年後」; 0 độ, âm 70 độ, âm 200
+  độ. Mốc thành chữ lớn ở trên màn hình, con số chạy ngay trong hình đúng lúc giọng đọc tới.
+- **Câu nào cũng nói một thứ nhìn thấy được.** Chỗ nào nhắc tới thứ có thật (băng trôi, rừng đóng băng, sao Diêm
+  Vương, miệng phun đáy biển, vi sinh vật) thì Claude chen ảnh thật vào: kịch bản có vài chỗ như vậy thì video không
+  bị thành một đoạn vẽ dài.
+- **Câu mở nói luôn sự việc** (「もし今この瞬間、地球が…」): hình cho xảy ra ngay trong giây đầu. Câu mở dài quá 3 giây
+  thì Claude tách làm hai dòng chữ to tại dấu phẩy, lời không đổi; các câu dài khác cũng được tách dòng tại dấu phẩy
+  như vậy.
+- `kicker` của video mẫu: 「もしもの宇宙」.
+- **Dựng nhanh hay chậm tuỳ vật được vẽ**: chuyện về **Trái Đất** thì Claude đã có sẵn quả Trái Đất vẽ bằng code (ngày,
+  đêm, đóng băng, bổ đôi), Mặt Trời, quỹ đạo, ánh sáng đi 8 phút, số nhiệt độ chạy, tuyết rơi, Trái Đất trôi giữa dải
+  Ngân Hà: dùng lại được ngay. Chuyện về một thiên thể khác (Mặt Trăng, sao Hoả, lỗ đen…) thì Claude phải vẽ mới
+  thiên thể đó trước, lâu hơn.
+- **Sai khoa học trong kịch bản**: Claude báo trên phiếu, vẫn dựng đúng lời, và caption ghi dòng ※. Video mẫu trộn hai
+  giả thuyết: "Trái Đất bị hất văng" và "Mặt Trời tắt hẳn" (chuyện 8 phút sau trời tối, 1 tuần xuống dưới 0 độ chỉ
+  đúng với giả thuyết sau); chủ kênh bảo *"giữ nguyên"*.
+- 5 đề xuất Claude nêu cùng ngày từ 3 video mẫu khác (mỗi video 2 tin ngắn 「1本目」「2本目」, câu mở dạng tin mới, phụ
+  đề ngắn hơn, cho dùng lại ảnh thiên thể chính, mỗi video một tin vũ trụ mới) **chủ kênh chưa trả lời: chưa phải
+  luật**.
 
 ### 3.6 Kênh 8 — repo `japan-remix-video-factory` (Chuyện người nổi tiếng thế giới)
 

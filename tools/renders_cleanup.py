@@ -7,8 +7,9 @@ A story folder <name>/ is deleted when
   KEEP_DAYS days; or
 - it has no issue (no story file on main any more, or a story without "issue") and was last published more than
   KEEP_DAYS days ago (status.json).
-Always kept: mau-boj (the code check draws its stills from mau-boj/find), a folder whose issue or date cannot be
-read, and files at the top level. Prints what it did; the last line is "removed=<count>".
+Always kept: mau-boj (the code check draws its stills from mau-boj/find), the model video of channel 4
+(2026-12-11-thu-uchu-taiyo-nashi; owner, 11/12/2026: "lấy video vừa làm làm video mẫu"), a folder whose issue or date
+cannot be read, and files at the top level. Prints what it did; the last line is "removed=<count>".
 """
 from datetime import datetime, timedelta, timezone
 import json
@@ -18,7 +19,7 @@ import shutil
 import subprocess
 import sys
 
-ALWAYS = {"mau-boj"}
+ALWAYS = {"mau-boj", "2026-12-11-thu-uchu-taiyo-nashi"}
 CLOSED_GRACE = timedelta(days=2)
 
 

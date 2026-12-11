@@ -1,0 +1,18 @@
+{
+ "hajime": {"composition": "taiyo", "props": {"shot": "hajime"}},
+ "tobidasu": {"composition": "taiyo", "props": {"shot": "tobidasu"}},
+ "hikari": {"composition": "taiyo", "props": {"shot": "hikari"}},
+ "kieru": {"composition": "taiyo", "props": {"shot": "kieru"}},
+ "countdown": {"composition": "taiyo", "props": {"shot": "countdown"}},
+ "kooru1": {"composition": "taiyo", "props": {"shot": "kooru1"}},
+ "kooru2": {"composition": "taiyo", "props": {"shot": "kooru2"}},
+ "ten": {"composition": "taiyo", "props": {"shot": "ten"}},
+ "kooru3": {"composition": "taiyo", "props": {"shot": "kooru3"}},
+ "taiki": {"composition": "taiyo", "props": {"shot": "taiki"}},
+ "yuki": {"composition": "taiyo", "props": {"shot": "yuki"}},
+ "koori": {"composition": "taiyo", "props": {"shot": "koori"}},
+ "naka": {"composition": "taiyo", "props": {"shot": "naka"}},
+ "netsu": {"composition": "taiyo", "props": {"shot": "netsu"}},
+ "samayou": {"composition": "taiyo", "props": {"shot": "samayou"}},
+ "ginga": {"composition": "taiyo", "props": {"shot": "ginga", "photo": true}, "crf": 24}
+}

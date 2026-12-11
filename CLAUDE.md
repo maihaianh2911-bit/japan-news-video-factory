@@ -67,6 +67,12 @@ in the list of one account, so the numbers are sure.
   #199, `stories/2026-12-09-hd189733b.json` (its script measured 46 s: sent back to the script side). **Claude's
   reading**: "làm cho kênh 4" is taken as channel 4 making this kind from now on (as channels 6 and 8 changed that
   day), not one video only; the issue title keeps `[4. Sao Nhật B]`, the account's label.
+  **On 11/12/2026 the owner fixed a second way of building a channel-4 video: drawn in code for the most part**,
+  for a script no photograph can show (the owner's script 「もし今この瞬間、地球が太陽の引力から外れて、宇宙へ放り出された
+  ら…」; of its trial `2026-12-11-thu-uchu-taiyo-nashi`, 16 clips drawn in code and 9 real photographs, asked whether
+  this way of building is fixed for channel 4 and the "3–4 clips a video" of the rule lifted: "Có , đẩy lên cho kênh
+  4 , lấy vidoe vừa làm làm video mẫu"). The block's bullet "A script no photograph can show" says how; the how-to
+  is `tools/uchu_anim/README.md`.
 - **Channel 13 became a story told as a long post the same day** (the owner sent the sample
   「亡くなった同級生を41人目の卒業生にした話」, 197 s: black words on a white page like a long post on X, a bold title on top,
   the row of counts under each post of the thread, piano and no voice, with "dạng này dựng đc ko. chọn 1 trong 2 kênh 4
@@ -205,7 +211,7 @@ hai, làm 昭和の物語 đi".
 | 1 | `[1. 昭和の物語]` since 11/12/2026 (before, `[1. Hoàng gia Nhật trước Reiwa]`): Shōwa stars' love and family, famous Japanese of Meiji–Shōwa, now and then the imperial family | news | `magazine` (or `story` · `album` · `band`); seal `昭和の物語`, or `皇室の物語` / `皇室の話題` / `皇室秘話` for an imperial story | real photographs Claude searches; a video the owner sends when there is one; the move of each picture fits it (section "11/12/2026") |
 | 2 | `[2. Review phim A]` romance films, TV drama | news | `band` (a 16:9 source whole in the wide band), `full` for a vertical source | cuts of the video the owner sends |
 | 3 | `[3. Sao Nhật A]` Japanese stars, cut from YouTube videos (the account out of beta) | news | `band` · `magazine`, `full` for a vertical source | cuts of the video the owner sends |
-| 4 | `[4. Sao Nhật B]` (the account's label) since 9/12/2026: a space explainer, at least 60 s, no ceiling | news | **`uchu`** (fixed 9/12/2026) | NASA/ESA/JAXA drawings and photographs, real photographs Claude searches; comparisons and animations Claude makes in code (`tools/space_pair.py`, `tools/uchu_anim/`) |
+| 4 | `[4. Sao Nhật B]` (the account's label) since 9/12/2026: a space explainer, at least 60 s, no ceiling | news | **`uchu`** (fixed 9/12/2026) | NASA/ESA/JAXA drawings and photographs, real photographs Claude searches; comparisons and animations Claude makes in code (`tools/space_pair.py`, `tools/uchu_anim/`); a script no photograph can show is drawn in code for the most part (the model video of 11/12/2026) |
 | 5 | `[5. Review hoạt hình A]` anime reviews | news | `band`, `full` | cuts of the video the owner sends |
 | 6 | `[6. Thế chiến 2]` (the account's label) since 9/12/2026: a calm documentary of history, at least 60 s | news | **`kiroku`** (9/12/2026) | real archive pictures Claude searches (`wiki:`, `jps:`, `web:`), each at most 5 s, fitting the words read |
 | 7 | `[7. Truyện bảng tin]` a story told on a thread board | news | **`bbs`** (new) | nothing: the board is drawn by the machine |
@@ -423,7 +429,7 @@ hợp với ý"); the video goes back into black at its end.
    "headline": "17昼夜の激戦", "lines": ["政府軍が1日に撃った弾は、およそ32万発。"]}]}
 ```
 
-**`uchu` — channel 4 (fixed on 9/12/2026).** The look of the two space shorts the owner sent: a black starfield; a picture
+**`uchu` — channel 4 (fixed on 9/12/2026; the video drawn in code on 11/12/2026).** The look of the two space shorts the owner sent: a black starfield; a picture
 that fills the frame, or a planet shown whole (`"fit": "contain"`) floating on the sky, its edges melting into it;
 the story's `kicker` in a purple tag at the top left (「宇宙の不思議」; the samples' 「1本目」); **a big white label at
 the top** (about y 320, mincho, 2 rows at most, the `keywords` red): the scene's `value`, or the `"note"` of the
@@ -480,21 +486,83 @@ common rules hold beside them. What the script side pushes (no searches, picture
      strip (the trial: a sea to the horizon, not a sky of clouds over a strip of sea);
   4. **comparisons composed by Claude**: `tools/space_pair.py` (two planets on the frame's sky, a line for a distance,
      「＜」 for a size);
-  5. **animations drawn in code** (`tools/uchu_anim/`, Remotion), where a motion or a figure is told: an orbit (`kidou`,
-     the trial), a size or a distance growing, a figure counting up, wind or rain across a planet. **3–4 a video**, each
-     at most 5 s, drawn on the frame's own sky from the story's own agency picture (`python tools/uchu_anim/prep.py
-     <picture>`, then `bash tools/uchu_anim/render.sh <composition> stories/media/<story>/<name>.mp4
-     --props='{"seconds": 3.6}'`, about 20 s a clip; `npm install` in the folder once). `seconds` is the clip's length
-     (4.5 by default, 5 at most): the time its picture has on screen and a little more, since a clip shorter than its
-     place is slowed down. The compositions so far: `kidou` (the camera draws back from the planet to its star and the
-     orbit; the trial, then #199 for 「1年は2日あまり」), `katagawa` (one face always to the star: the day side glows
-     with heat, the other stays black), `kaze` (wind streaks racing across the planet from the day side to the night
-     side), `ame` (molten glass driving sideways through a stormy blue sky, no planet). A clip is asked for as
-     `file:…mp4`, picked with its `note` and `"move": "hold"` (it moves by itself), and credited in
-     `<name>.credit.txt` (the picture it is drawn from, then 「コードで描画（Remotion）」). A new animation is a new
-     composition in `tools/uchu_anim/src/` (`Root.tsx`; `common.tsx` holds the sky, the planet disc and a seeded
-     random). The real pictures stay the most of the video;
+  5. **animations drawn in code** (`tools/uchu_anim/`, Remotion; its `README.md` is the how-to), where a motion or a
+     figure is told: an orbit (`kidou`, the trial), a size or a distance growing, a figure counting up, wind or rain
+     across a planet, the Earth changing. **As many as the script needs** (owner, 11/12/2026; "3–4 a video" until
+     then): three or four in a video about a thing the agencies have pictures of, where the real pictures stay the
+     most of the video (#199); the most of the video where no photograph can show what is told (the next bullet).
+     Each at most 5 s, on the frame's own sky. **A clip is as long as its picture's time on screen plus half a
+     second** (the next picture fades in over it for that long; a shorter clip is slowed down by the frame, which
+     the first version of the model showed: every clip about a tenth too slow): `python tools/uchu_anim/clips.py
+     stories/<story>.json` reads the story with the real voice and prints that length for every clip, `… --stills`
+     draws three moments of each to look at, `… --render` renders them into `stories/media/<story>/` (about 40 s a
+     clip; `npm install` in the folder once; the recipe of each clip in `tools/uchu_anim/clips/<story>.json`). When
+     a line of the story changes, the times change: the tool says which clips to render again. The compositions:
+     `kidou` (the camera draws back from the planet to its star and the orbit; the trial, then #199 for 「1年は2日
+     あまり」), `katagawa` (one face always to the star: the day side glows with heat, the other stays black), `kaze`
+     (wind streaks racing across the planet from the day side to the night side), `ame` (molten glass driving
+     sideways through a stormy blue sky, no planet), all four drawn from the story's own agency picture (`python
+     tools/uchu_anim/prep.py <picture>`); and `taiyo`, the sixteen shots of the model video, drawn from NASA's maps
+     of the Earth kept in the folder (`python tools/uchu_anim/prep_earth.py`; the table of the shots is in the
+     README). A clip is asked for as `file:…mp4`, picked with its `note` and `"move": "hold"` (it moves by itself),
+     and credited in `<name>.credit.txt` (the picture it is drawn from and its licence, then 「コードで描いた動き
+     （Remotion）」: the find stage credits the clip by that file's first line). A new animation is a new shot or a
+     new composition in `tools/uchu_anim/src/` (`Root.tsx`; `earth.ts` draws the Earth, `common.tsx` holds the sky,
+     the planet disc and a seeded random);
   6. **an AI picture** only for what none of these shows (common rule 14, the ※ line in the caption).
+- **A script no photograph can show — the video drawn in code (owner, 11/12/2026).** The owner pasted a script of
+  13 sentences in Vietnamese (the Earth thrown out of the Sun's pull: for 8 minutes nobody notices, then the sky goes
+  black at noon; the sea starts to freeze in a week; −70 度 in a year; under −200 度 in a few centuries, the air
+  itself falling as a snow of nitrogen and oxygen; microbes living on at the vents of the sea floor; the Earth
+  drifting through the galaxy for ever) with "nếu kịch bản kiểu này thì m nghĩ nên dựng thế nào", then "giữ nguyên ,
+  dựng thư kịch bản t gửi". Claude built the trial `2026-12-11-thu-uchu-taiyo-nashi` (67.6 s) and was asked "M tự
+  xem lại video vừa làm xem đã ổn chưa , có chỗ nào cần cải thiện ko": it found eleven faults in its own pictures
+  and made a second version; asked whether this way of building is fixed for channel 4, the owner: "Có , đẩy lên cho
+  kênh 4 , lấy vidoe vừa làm làm video mẫu , lần sau dựng có nhanb hơn ko". **The second version is the model
+  video**: its story `stories/2026-12-11-thu-uchu-taiyo-nashi.json`, its clips in `stories/media/` under the same
+  name, their recipe `tools/uchu_anim/clips/2026-12-11-thu-uchu-taiyo-nashi.json`, the video itself on `renders`
+  (the weekly cleanup keeps that folder: `tools/renders_cleanup.py`). A video of this kind is built as the model is:
+  - **One thing drawn in code runs through the video and changes with the story.** The model: the Earth, a lit
+    sphere drawn from NASA's maps — in sunlight, then black with its city lights, freezing from the poles, white,
+    without its rim of air, cut open to its hot centre, a point among the stars. 25 pictures of 2–4.3 s: 16 clips
+    and 9 real photographs.
+  - **A real photograph between the clips wherever the words name something of the real world** (the model: the
+    crowd of the Shibuya crossing for 「私たちは何も気づきません」, a sky full of stars, drift ice of the Sea of
+    Okhotsk, the frozen trees of Zao, a Siberian town in winter, Pluto's nitrogen ice, Europa, a vent on the sea
+    floor, a microbe under the microscope). The video must not look like one long drawing.
+  - **The label at the top names the step or the thing on screen** (the picture's `note`: 「8分後」, 「1週間後」,
+    「1年後」, 「数百年後」, 「冥王星の窒素の氷」; a row holds 8 characters). **A figure the voice says runs inside the
+    clip and reaches its value as the voice says it** (the temperature 15 → −1 → −70 → −200 度, the 8分19秒 of the
+    sunlight): its place in the clip is timed from `clips.py`.
+  - **The hook: the event itself inside the first second** (the Earth comes off its orbit), and a hook read for more
+    than about 3 seconds is cut in two `"quote"` lines at a comma, each with its own clip, so that the big words
+    change with the voice. **A long line is cut at its commas the same way** (the words unchanged; coordination rule
+    1 allows it; `tools/readings.py` again after it, since each line is voiced on its own): a caption then never
+    breaks inside a phrase and each part has its own picture.
+  - **What the look at the first version found — looked for on every video of this kind before it is sent**:
+    (1) nothing happened in the first 3 seconds and the hook's words stood unchanged for 6; (2) the Earth was still
+    lit like day after the Sun had gone: after an event everything is drawn as it left things (`cold` in
+    `earth.ts`); (3) the frozen globe stood in the middle of the frame five times: the same thing is not shown twice
+    from the same place (its limb from close, the view drawing back, cut open, small among the stars); (4) a
+    photograph whose subject was not the thing named (the Shibuya crossing under billboards: changed for the crowd
+    seen from above); (5) a photograph whose colours fought the black page (a lime-green micrograph: turned to a
+    dark field, which its credit and the caption's ※ line say); (6) a label lying on the drawing: what matters of a
+    clip stays between y 430 and y 1200; (7) captions broken inside a phrase; (8) a running figure showing through
+    the next picture: words and figures of a clip are gone half a second before its end; (9) the pale light of a
+    `flash` cut glaring between two dark pictures: `hard` there; (10) the video ending before its last clip had gone
+    to black; (11) every clip slowed down, being shorter than its place (item 5).
+  - **A fault of the script is built as written** (coordination rule 1): the model's script mixes two cases, the
+    Earth thrown away and the Sun gone out (the sky black after 8 minutes and the sea frozen in a week hold for the
+    second only). Claude said so before building, the owner: "giữ nguyên"; the caption says it in a ※ line.
+  - **How fast** (the owner's question): the next video about the Earth takes its clips from the sixteen shots, as
+    they are or with other figures, and its Earth from the kept maps, with no search to wait for; a video about
+    another body needs that body drawn first (a new shot or composition), which is the long part.
+  - **Claude's reading**: the owner fixed the way of building and named the model. What a channel-4 script is about
+    stays the owner's and the script side's: the kind of 9/12/2026 (one planet, moon or storm with its figures) and
+    this 「もし…」 are both channel 4's, and a video about a thing the agencies have pictures of is still built on
+    them (the list above). The five changes Claude proposed the same day from three other samples of the owner (two
+    short news items a video under 「1本目」 and 「2本目」, a hook that is a piece of news, shorter captions, a picture
+    of the main body used again, a fresh piece of space news in every video) were not answered: they are not rules.
 - **Each picture at most 5 seconds, fitting the words read while it is on screen, none twice** (rule (b)). The
   pictures of a scene share its time equally (`Scene.lengths`): one picture a line when the lines are of about the same
   length, two for a line over 5 s. **Claude's reading**: a composite or an animation drawn from a picture is a new
@@ -504,7 +572,9 @@ common rules hold beside them. What the script side pushes (no searches, picture
 - **The caption** (the script side's): as every channel's; what science infers and nobody has seen (the glass rain) in
   a ※ line.
 - **The model**: the trial `stories/2026-12-09-thu-uchu-hd189733b.json` (the look and the pictures); the first video
-  is issue #199 (`stories/2026-12-09-hd189733b.json`), the owner's script of 9/12/2026 (82.5 s).
+  is issue #199 (`stories/2026-12-09-hd189733b.json`), the owner's script of 9/12/2026 (82.5 s); for a video drawn
+  in code, **the model video of 11/12/2026**, `stories/2026-12-11-thu-uchu-taiyo-nashi.json` (67.6 s; kicker
+  「もしもの宇宙」; Satie's Gymnopédie No.3 at 0.7).
 
 **`xpost` — channel 13 (fixed on 9/12/2026).** A white page: the title of the post big and black on top, there from
 the first frame; under it the story as a long post, its words flowing in as the voice reads them; under the post the
@@ -1422,7 +1492,9 @@ videos by their frame and by the name in the seal:
   underneath (`layout` "nazo", flag `uchu`), no colour grade; `starfield`, `uchu_whole` (a whole picture over the sky,
   the lighter of the two, its edges feathered), `uchu_tag`, `uchu_label`, `uchu_layout` in `news/render.py`; a
   picture's `"note"` is drawn big at the top by `Scene.render`. `tools/space_pair.py` composes two planets on the same
-  sky (cut out as discs), `tools/uchu_anim/` (Remotion) draws its animations. `tools/encode_test.py` encodes it.
+  sky (cut out as discs), `tools/uchu_anim/` (Remotion) draws its animations (`README.md` there: `clips.py` gives
+  every clip its length from the voice and renders it, `prep_earth.py` and `src/earth.ts` draw the Earth from the
+  maps kept in the folder). `tools/encode_test.py` encodes it.
 - `"style": "fushi"` (9/12/2026, channel 14; "What the script side pushes" says what a story carries): the `nazo` frame
   underneath (`layout` "nazo", flag `fushi`), its own typeface (`fushi_face`, used by `font()` whatever the story's
   `fx`); `fushi_layout` and `fushi_cover` (the white page of the first scene, its picture in the band from

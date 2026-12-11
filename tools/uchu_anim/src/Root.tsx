@@ -4,6 +4,7 @@ import {Ame} from './Ame';
 import {Kaze} from './Kaze';
 import {Katagawa} from './Katagawa';
 import {Kidou} from './Kidou';
+import {Taiyo, TaiyoProps} from './Taiyo';
 
 // Every animation is 1080 x 1920 at 30 frames a second, as the videos are, and lasts at most 5 seconds (owner: every
 // picture at most 5 seconds on screen): its length is given as {"seconds": …} (render.sh --props), 4.5 by default.
@@ -22,5 +23,10 @@ export const Root: React.FC = () => (
     <Composition id="kaze" component={Kaze} {...common} />
     {/* molten glass driving sideways through a blue sky */}
     <Composition id="ame" component={Ame} {...common} />
+    {/* "what if the Earth lost the Sun" (trial of 11/12/2026): the Earth drawn as a lit sphere from NASA's maps
+        (prep_earth.py), one clip a `shot`: --props='{"shot": "kieru", "seconds": 2.7}' */}
+    <Composition id="taiyo" component={Taiyo} fps={30} width={1080} height={1920} durationInFrames={90}
+      defaultProps={{shot: 'kieru', seconds: 3, photo: false} as TaiyoProps}
+      calculateMetadata={({props}) => ({durationInFrames: Math.round(Math.min(5, props.seconds) * 30)})} />
   </>
 );

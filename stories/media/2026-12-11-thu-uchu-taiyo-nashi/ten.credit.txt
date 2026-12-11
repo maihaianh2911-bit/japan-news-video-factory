@@ -1,0 +1,2 @@
+コードで描画（Remotion）：遠ざかって光の点になった太陽と、凍った地平線のイメージ
+tools/uchu_anim (taiyo: ten)
