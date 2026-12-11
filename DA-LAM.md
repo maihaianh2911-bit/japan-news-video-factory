@@ -107,7 +107,7 @@ Từ 11/12/2026 không giới hạn trên về độ dài: dựng đúng kịch 
 | 11/12/2026 | 優しい人ほど一生貧乏な残酷な理由3選 | Người tốt mãi nghèo vì 3 lý do tàn nhẫn: không dám từ chối (thời gian bị lấy không), là bên bị bóc lột (lương rẻ, quân cờ rẻ của công ty), sợ bị ghét (không ai nhớ); người tốt thật là người đủ mạnh để chỉ bảo vệ người mình thương (kịch bản của chủ kênh, khung fushi, tranh ChatGPT vẽ, 76 giây) | #202 | `2026-12-11-yasashii-binbou` |
 
 
-## 昭和の物語 — kênh 1 (từ 11/12/2026; trước là Hoàng gia Nhật trước Reiwa) (56 video)
+## 昭和の物語 — kênh 1 (từ 11/12/2026; trước là Hoàng gia Nhật trước Reiwa) (57 video)
 
 **Từ 11/12/2026** (chủ kênh: "gộp cả hai, làm 昭和の物語 đi"): kênh 1 là 昭和の物語. Gồm chuyện vợ chồng, gia đình của sao
 Shōwa; chuyện thật của người Nhật nổi tiếng thời Minh Trị–Shōwa (kiểu 「プロジェクトX」); thỉnh thoảng vẫn có hoàng gia.
@@ -176,6 +176,7 @@ gia (dấu 皇室秘話) làm cho kênh 1 thì mở phiếu kênh 1 và ghi vào
 | 09/12/2026 | 日露戦争の英雄・乃木希典が明治天皇の前で泣き崩れた日 | Đại tướng Nogi Maresuke khóc trước Thiên hoàng Minh Trị sau trận Lữ Thuận (mất cả hai con trai), xin lấy thân tạ tội; Thiên hoàng bảo đợi đến khi trẫm mất, giao ông dạy cháu nội (Thiên hoàng Chiêu Hòa tương lai); 6 năm sau, đêm quốc tang 1912, vợ chồng Nogi đi theo Thiên hoàng (kịch bản chủ kênh gửi, dấu 皇室秘話; dựng như #176; chủ kênh cho dài 72 giây) | #197 | `2026-12-09-nogi-meiji` |
 | 10/12/2026 | 愛子さまの欠席をめぐり宮内庁と学習院の主張が食い違った2010年 | Năm 2010 Aiko lớp 2 nghỉ học: Cung Nội Sảnh nói do bạn nam thô bạo, trường Gakushuin họp báo phủ nhận là bắt nạt; bà Masako đi học cùng con 1 năm 7 tháng giữa chỉ trích của báo tuần, gia đình Đông cung không phản bác; nay Aiko làm ở Chữ thập đỏ (kịch bản chủ kênh gửi, dấu 皇室秘話; dựng như #176; chuyện đã làm ở #73, chủ kênh cho làm lại với góc mới) | #200 | `2026-12-10-aiko-2010` |
 | 11/12/2026 | 石原裕次郎の妻・まき子が最期まで隠し通した病名 | Ishihara Yujiro sống sót ca mổ phình động mạch năm 1981 (tỷ lệ sống 3%); 1984 bị ung thư gan, vợ Makiko giấu đến cuối, ông cũng hiểu mà tin theo; ngày 5/5/1987 bà xin chồng nhập viện, ông mặc pyjama ra đi không ngoảnh lại; 17/7/1987 mất ở tuổi 52 sau khi gật đầu 2 lần với lời vợ (kịch bản bên kịch bản gửi, video đầu tiên của 昭和の物語; chủ kênh cho dài 83 giây) | #201 | `2026-12-11-yujiro-makiko` |
+| 11/12/2026 | 昭和天皇の聖断「私自身はいかになろうと、国民の生命を助けたい」 | Tháng 8/1945 trong hầm trú ẩn dưới Hoàng cung, hội nghị tối cao chia đôi 3–3; Thủ tướng Suzuki xin Thiên hoàng Chiêu Hòa phán quyết, ông lau nước mắt bằng găng tay trắng chọn kết thúc chiến tranh (10 và 14/8); tướng Anami: "kẻ nào không phục hãy bước qua xác ta"; trưa 15/8 lần đầu giọng Thiên hoàng vang trên radio (kịch bản bên viết kịch bản; khác #144 宮城事件; 82 giây, từ hôm nay không còn mức trần) | #205 | `2026-12-11-showa-seidan` |
 
 ## Chuyện đời sao Nhật: gia đình sao đã mất, sao vượt biến cố (ĐÃ DỪNG 8/12/2026 — trước là kênh 3, không ghi video mới vào đây) (30 video)
 

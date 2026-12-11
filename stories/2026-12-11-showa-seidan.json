@@ -5,7 +5,7 @@
   "kicker": "昭和の物語",
   "source": "当時の記録（迫水久常・下村宏ほかの手記）",
   "date": "2026-12-11",
-  "stage": "find",
+  "stage": "render",
   "voice": 2.4,
   "pace": {
     "speed": 1.25,
@@ -35,7 +35,35 @@
         {
           "text": "その一言が、本土決戦へと突き進んでいた日本の運命を、一夜にして変えたのです。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "28-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "pick": "10-1",
+          "move": "hold",
+          "focus": [
+            0.5,
+            0.2
+          ]
+        },
+        {
+          "pick": "13-6",
+          "move": "push-in",
+          "focus": [
+            0.75,
+            0.55
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Hook: đẩy chậm vào chân dung Thiên hoàng Chiêu Hòa thời chiến; rồi giữ yên ảnh ông mặc lễ phục, găng tay trắng khi nói ông lau nước mắt bằng găng tay; rồi đẩy vào đoàn phụ nữ cầm giáo tre khi nói Nhật đang lao tới trận quyết chiến trên đất mẹ."
     },
     {
       "label": "限界",
@@ -54,7 +82,43 @@
         {
           "text": "「天皇の地位が守られないなら、最後まで戦うべきだ」と徹底抗戦を叫ぶ軍部に、議論は完全に暗礁に乗り上げます。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "14-2",
+          "move": "rise",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "15-1",
+          "move": "hold",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "8-2",
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        },
+        {
+          "pick": "3-14",
+          "move": "push-in",
+          "focus": [
+            0.65,
+            0.02
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Nâng dần theo cột nấm nguyên tử; giữ yên cảnh lính Liên Xô và xe tăng tràn vào Mãn Châu; lùi ra từ Thiên hoàng giữa phòng họp đến hai dãy bàn đối nhau (tranh 白川一郎) khi nói hội nghị chia đôi 3–3; đẩy vào gương mặt tướng 阿南 khi nói quân đội đòi đánh đến cùng."
     },
     {
       "label": "判断を仰ぐ",
@@ -66,14 +130,69 @@
         },
         {
           "text": "しかし鈴木貫太郎首相が最後の望みを託し、昭和天皇に判断を仰ぎます。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "9-16",
+          "move": "hold",
+          "focus": [
+            0.46,
+            0.0
+          ]
         },
+        {
+          "pick": "12-2",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.3
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Giữ yên Thiên hoàng sau bàn khi nói Thiên hoàng tự quyết là chuyện chưa từng có; đẩy vào gương mặt Thủ tướng 鈴木貫太郎 khi ông xin Thiên hoàng phán quyết."
+    },
+    {
+      "label": "終戦を選ぶ",
+      "era": "1945年8月",
+      "headline": "迷わず\n「終戦」",
+      "lines": [
         {
           "text": "8月10日、そして再び議論が紛糾した14日。"
         },
         {
           "text": "陸軍の一部でクーデターの動きさえささやかれる緊迫の中、天皇は迷わず「終戦」を選ばれました。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "22-1",
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "24-1",
+          "move": "push-in",
+          "focus": [
+            0.59,
+            0.0
+          ]
+        },
+        {
+          "pick": "6-6",
+          "move": "hold",
+          "focus": [
+            0.65,
+            0.3
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Lùi ra từ cánh cửa sắt của hầm 御文庫 khi nhắc ngày 10 và 14/8; đẩy vào sĩ quan 畑中健二 khi nói có tin đảo chính; giữ yên Thiên hoàng bước đi khi nói ông không do dự chọn kết thúc chiến tranh."
     },
     {
       "label": "涙",
@@ -89,7 +208,43 @@
         {
           "text": "徹底抗戦を唱えていた阿南陸軍大臣すら、部下に「聖断は下った。不服な者は自分の屍を越えていけ」と言い残しました。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "10-3",
+          "move": "push-in",
+          "focus": [
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "pick": "7-3",
+          "move": "pan-left",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "12-20",
+          "move": "hold",
+          "focus": [
+            0.47,
+            0.3
+          ]
+        },
+        {
+          "pick": "3-1",
+          "move": "pull-back",
+          "focus": [
+            0.51,
+            0.0
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Đẩy vào Thiên hoàng giơ tay găng trắng khi nói ông lau nước mắt; lia từ Thiên hoàng sang các hàng ghế bộ trưởng trong tranh 「最後の御前会議」 ngày 14/8; giữ yên nội các 鈴木 khi nói tất cả bật khóc; lùi ra từ gương mặt tướng 阿南 khi ông nói 'hãy bước qua xác ta'."
     },
     {
       "label": "玉音放送",
@@ -104,6 +259,46 @@
         },
         {
           "text": "あなたは、この決断をどう感じますか。"
+        }
+      ],
+      "cut": "fade",
+      "why": "Trang báo 'trưa nay có phát thanh quan trọng' hiện trọn và đến gần; giữ yên ảnh người dân quanh chiếc radio; đẩy vào chân dung Thiên hoàng khi nói 'lời nói ngày ấy'; lùi ra đám đông quỳ trước Hoàng cung khi hỏi người xem.",
+      "photo": [
+        {
+          "pick": "1-7",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "fit": "contain",
+          "depth": false
+        },
+        {
+          "pick": "17-1",
+          "move": "hold",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "fit": "contain",
+          "depth": false
+        },
+        {
+          "pick": "27-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.2
+          ]
+        },
+        {
+          "pick": "18-4",
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.5
+          ]
         }
       ]
     }
