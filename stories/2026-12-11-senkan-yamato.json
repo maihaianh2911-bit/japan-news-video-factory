@@ -38,6 +38,56 @@
     "全長263メートル、主砲の射程は40キロ超え。",
     "しかしこの巨大な戦艦は、ほとんど活躍できぬまま、わずか2時間で海に沈みます。",
     "なぜ世界最強のはずの戦艦は、あっけなく終わったのか。"
+   ],
+   "photo": [
+    {
+     "pick": "45-1",
+     "move": "push-in",
+     "focus": [
+      0.6,
+      0.21
+     ]
+    },
+    {
+     "pick": "46-1",
+     "move": "pan-right",
+     "focus": [
+      0.45,
+      0.2
+     ]
+    },
+    {
+     "pick": "1-24",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.2
+     ]
+    },
+    {
+     "pick": "47-1",
+     "move": "pull-back",
+     "focus": [
+      0.55,
+      0.22
+     ]
+    },
+    {
+     "pick": "48-1",
+     "move": "punch-in",
+     "focus": [
+      0.45,
+      0.2
+     ]
+    },
+    {
+     "pick": "1-6",
+     "move": "push-in",
+     "focus": [
+      0.6,
+      0.28
+     ]
+    }
    ]
   },
   {
@@ -47,6 +97,26 @@
    "lines": [
     "大和は広島の呉で、徹底した秘密のもと建造されました。",
     "狙いは、アメリカの数に「圧倒的な火力」で勝つこと。"
+   ],
+   "photo": [
+    {
+     "pick": "1-15",
+     "move": "pan-left",
+     "focus": [
+      0.6,
+      0.45
+     ],
+     "note": "呉で艤装中の大和（1941年9月）"
+    },
+    {
+     "pick": "14-20",
+     "move": "push-in",
+     "focus": [
+      0.4,
+      0.5
+     ],
+     "note": "46センチ砲の砲弾"
+    }
    ]
   },
   {
@@ -55,6 +125,26 @@
    "headline": "主役はすでに飛行機へ",
    "lines": [
     "しかし完成した1941年、海戦の主役はすでに戦艦から、空母と飛行機へと変わっていたのです。"
+   ],
+   "photo": [
+    {
+     "pick": "15-7",
+     "move": "pan-right",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "note": "空母の甲板に並ぶ艦上機"
+    },
+    {
+     "pick": "5-14",
+     "move": "push-in",
+     "focus": [
+      0.72,
+      0.3
+     ],
+     "note": "真珠湾攻撃（1941年12月）"
+    }
    ]
   },
   {
@@ -64,6 +154,36 @@
    "lines": [
     "莫大な燃料を食う大和は前線に出られず、基地にとどまり続けました。",
     "設備の良さから、兵士の間でついたあだ名は「大和ホテル」。"
+   ],
+   "photo": [
+    {
+     "pick": "49-1",
+     "move": "push-in",
+     "focus": [
+      0.55,
+      0.3
+     ],
+     "note": "トラック泊地の大和（カラー化）"
+    },
+    {
+     "pick": "54-1",
+     "move": "push-in",
+     "focus": [
+      0.55,
+      0.28
+     ],
+     "note": "停泊する大和（右）と武蔵（左）"
+    },
+    {
+     "pick": "53-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.29
+     ],
+     "note": "大和艦上の連合艦隊司令部",
+     "fit": "contain"
+    }
    ]
   },
   {
@@ -75,6 +195,26 @@
      "text": "その間にも日本の空母は次々と沈み、制空権は完全に失われていきます。",
      "say": "そのあいだにも日本の空母は次々と沈み、制空権は完全に失われていきます。"
     }
+   ],
+   "photo": [
+    {
+     "pick": "6-19",
+     "move": "push-in",
+     "focus": [
+      0.45,
+      0.45
+     ],
+     "note": "炎上する空母「飛龍」（1942年）"
+    },
+    {
+     "pick": "6-12",
+     "move": "pan-left",
+     "focus": [
+      0.45,
+      0.35
+     ],
+     "note": "ミッドウェー海戦の米軍爆撃機"
+    }
    ]
   },
   {
@@ -85,6 +225,35 @@
     "1945年4月、沖縄戦。",
     "大和に下ったのは、片道分の燃料での「海上特攻」でした。",
     "味方の戦闘機は一機もなし。"
+   ],
+   "photo": [
+    {
+     "pick": "4-13",
+     "move": "pull-back",
+     "focus": [
+      0.35,
+      0.15
+     ],
+     "note": "沖縄を攻撃する米軍機（1945年）"
+    },
+    {
+     "pick": "57-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.2
+     ],
+     "note": "沖縄へ向かう大和の艦隊（4月7日）"
+    },
+    {
+     "pick": "58-1",
+     "move": "push-in",
+     "focus": [
+      0.55,
+      0.2
+     ],
+     "note": "大和と駆逐艦（4月7日）"
+    }
    ]
   },
   {
@@ -94,6 +263,44 @@
    "lines": [
     "4月7日、鹿児島沖で約380機のアメリカ軍機が襲いかかります。",
     "魚雷と爆弾を次々と受け、大和はわずか2時間で横転、大爆発。"
+   ],
+   "photo": [
+    {
+     "pick": "55-1",
+     "move": "push-in",
+     "focus": [
+      0.45,
+      0.3
+     ],
+     "note": "米軍の急降下爆撃機"
+    },
+    {
+     "pick": "56-1",
+     "move": "push-in",
+     "focus": [
+      0.45,
+      0.28
+     ],
+     "note": "大和を襲う米軍機（4月7日）"
+    },
+    {
+     "pick": "50-1",
+     "move": "push-in",
+     "focus": [
+      0.55,
+      0.5
+     ],
+     "note": "爆弾を受ける大和（カラー化）"
+    },
+    {
+     "pick": "1-5",
+     "move": "push-in",
+     "focus": [
+      0.6,
+      0.35
+     ],
+     "note": "大和の大爆発（4月7日）"
+    }
    ]
   },
   {
@@ -102,6 +309,28 @@
    "headline": "3000人以上が戦死",
    "lines": [
     "乗組員およそ3300人のうち、3000人以上が命を落としました。"
+   ],
+   "photo": [
+    {
+     "pick": "51-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.27
+     ],
+     "note": "大和の乗組員たち",
+     "fit": "contain"
+    },
+    {
+     "pick": "52-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.29
+     ],
+     "note": "大和の士官たち",
+     "fit": "contain"
+    }
    ]
   },
   {
@@ -118,6 +347,40 @@
     "一つ目は、大艦巨砲という発想そのものが時代遅れだったこと。",
     "二つ目は、空を守る戦闘機が一機もなかったこと。",
     "三つ目は、勝算のないまま海軍の意地で出撃させられたことです。"
+   ],
+   "photo": [
+    {
+     "pick": "1-20",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "1-19",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "27-8",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "27-6",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
    ]
   },
   {
@@ -126,6 +389,35 @@
    "lines": [
     "日本の技術のすべてを注ぎ込んだ戦艦大和。",
     "その最期は、「時代の変化を見誤った組織」がどうなるのかを、今も問いかけています。"
+   ],
+   "photo": [
+    {
+     "pick": "24-17",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "note": "大和ミュージアムの10分の1大和"
+    },
+    {
+     "pick": "1-14",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "note": "大和の最期（1945年4月7日）"
+    },
+    {
+     "pick": "25-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "note": "戦艦大和慰霊塔（徳之島）"
+    }
    ]
   }
  ],
@@ -173,6 +465,24 @@
   "web:アメリカ 空母 艦隊 1944 写真",
   "web:アメリカ 造船所 軍艦 建造 1943",
   "web:戦艦大和 武蔵 トラック泊地 写真",
-  "web:戦艦大和 主砲 斉射 写真"
- ]
+  "web:戦艦大和 主砲 斉射 写真",
+  "file:stories/media/2026-12-11-senkan-yamato/hook-yamato-1941.jpg",
+  "file:stories/media/2026-12-11-senkan-yamato/yamato-koshi-1941.jpg",
+  "file:stories/media/2026-12-11-senkan-yamato/yamato-teihaku.jpg",
+  "file:stories/media/2026-12-11-senkan-yamato/yamato-kogeki.jpg",
+  "file:stories/media/2026-12-11-senkan-yamato/truk-yamato-musashi-1943.jpg",
+  "file:stories/media/2026-12-11-senkan-yamato/yamato-kogeki-color.jpg",
+  "file:stories/media/2026-12-11-senkan-yamato/yamato-norikumiin.jpg",
+  "file:stories/media/2026-12-11-senkan-yamato/yamato-shikan.jpg",
+  "file:stories/media/2026-12-11-senkan-yamato/yamato-kanjo-shireibu.jpg",
+  "file:stories/media/2026-12-11-senkan-yamato/yamato-musashi-teihaku.jpg",
+  "file:stories/media/2026-12-11-senkan-yamato/helldiver.jpg",
+  "file:stories/media/2026-12-11-senkan-yamato/yamato-kogeki-joku.jpg",
+  "file:stories/media/2026-12-11-senkan-yamato/yamato-kantai-0407.jpg",
+  "file:stories/media/2026-12-11-senkan-yamato/yamato-kuchikukan-0407.jpg"
+ ],
+ "music": {
+  "pick": "38-3",
+  "volume": 0.7
+ }
 }

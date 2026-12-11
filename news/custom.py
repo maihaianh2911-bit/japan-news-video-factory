@@ -422,8 +422,10 @@ def validate(data, name=None):
                 else:
                     problems += text_problem(line, at)
         if "photo" in scene:
-            problems += check_photos(scene["photo"], where, searches,   # "xpost": a picture a line or so
-                                     10 if data.get("style") == "xpost" else 4)
+            # "xpost": a picture a line or so; "kiroku": a picture every 2.5–3 s, so a long scene (the title card
+            # that holds the hook) takes more than four (owner, 11/12/2026: "sáng hơn, nhanh hơn")
+            problems += check_photos(scene["photo"], where, searches,
+                                     {"xpost": 10, "kiroku": 8}.get(data.get("style"), 4))
             problems += line_problems(picks_of(scene), scene, data.get("style"), where)
             if data.get("style") == "uchu" and scene.get("value"):   # both stand big at the top of the frame
                 shown = scene["photo"] if isinstance(scene["photo"], list) else [scene["photo"]]

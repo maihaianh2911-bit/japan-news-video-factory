@@ -407,7 +407,7 @@ foot stays, lighter), a picture every 2.5–3 seconds or so; a scene after the t
 label, as many shots of the sample); and **a scene with `"points"` is the summary** of the sample
 (「満州国が13年で終わった3つの理由」): its picture out of focus and dark, its `headline` in gold on top, 1–3 cards side by
 side (`"<title>｜<small text>"`, the title 12 characters at most, `\n` breaks it, the small text 24), each coming in
-as the voice reaches its line (the last lines of the scene, one a card). Scenes of 1–3 lines; **every picture at most 5 seconds** (a scene read longer has two or more) **and
+as the voice reaches its line (the last lines of the scene, one a card). Scenes of 1–3 lines; **every picture at most 5 seconds** (a scene read longer has two or more; up to 8 a scene in this frame, so that the title card, which holds the hook, can change its picture every 2.5–3 s: `python -m news.custom`) **and
 showing what its words say** (the person, the place, the event named while it is on screen: owner, 9/12/2026, "ảnh phù
 hợp với ý"); the video goes back into black at its end.
 ```json
