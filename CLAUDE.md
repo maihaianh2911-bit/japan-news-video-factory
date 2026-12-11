@@ -182,7 +182,7 @@ hai, làm 昭和の物語 đi".
    the voice reads a word wrongly. The words on screen are the script's too (`headline`, `masthead`, `kicker`,
    `keywords`, the posts). A long first sentence may still be cut into two lines of the story where the frame needs it
    (a big quote takes 56 characters), the words unchanged. A fault of the script itself (a wrong name, a wrong
-   character, a length outside 61–65 s) is said on the issue for the script side to fix; it is not fixed silently.
+   character, a length under 61 s) is said on the issue for the script side to fix; it is not fixed silently.
    **And the video is built all the same, without waiting for an answer** (owner, 9/12/2026, when Claude held the
    render of #196 for a sentence the law had overtaken: "Cứ dựng, lần sau đừng tự ý dừng"): the fault is written on
    the issue and said in the delivery message, and the video is made as written. (Claude's reading: this is about a
@@ -625,10 +625,17 @@ it stands in that channel's own section.
    `japan-remix-video-factory`): `python -m news` refuses a voice under 61 s before the video is made (the run fails
    and the issue says why), unless the story carries `"trial": true` or its name has `thu`, `mau`, `test` or `demo`
    (`2026-11-30-thu-jidai-takamatsu`). A real video is measured with `tools/readings.py` first, so it never gets there.
-3. **Every video is 61–65 seconds; only the film channel is longer, 2–3 minutes** (owner, 26/11/2026: "trừ phim
+3. **Every video is over 60 seconds, with no ceiling** (owner, 11/12/2026, when Claude asked whether the 聖断 script
+   of issue #205, measured at 82 s, was kept or cut to 64 s: "đã bỏ luật cũ rồi cơ mà, giờ chỉ cần trên 60s là đc").
+   The video is as long as its script: Claude does not ask about the length of a long script and does not cut it;
+   the 61–65 s and 63–64 s of the lines below and of the blocks are the old aims, no longer a limit. The floor stays
+   (rule 2: `python -m news` refuses a voice under 61 s, under 60 s for `uchu` and `kiroku`). `python -m news` has no
+   ceiling for any video since 11/12/2026, and `tools/readings.py` no longer warns of a long script; `"max_seconds"`
+   is still read in the older stories and does nothing. The record of the old rule: **until 11/12/2026, every video
+   was 61–65 seconds; only the film channel was longer, 2–3 minutes** (owner, 26/11/2026: "trừ phim
    ra, còn lại cho về hết 61-65s"; before, each channel had its own length: `ts` up to 80 s, history up to 138 s).
-   A script that runs longer is cut to its main thread and its most gripping details, never delivered long. `python -m
-   news` refuses a voice over 67 s before encoding (2 s allowance for VOICEVOX pause variance over a 65 s estimate),
+   A script that ran longer was cut to its main thread and its most gripping details, never delivered long. `python -m
+   news` refused a voice over 67 s before encoding (2 s allowance for VOICEVOX pause variance over a 65 s estimate),
    unless `"trial": true` or a trial name. **A video the owner allows to run longer** carries `"max_seconds": <n>`
    (67 < n ≤ 90): the ceiling of that one video becomes n (owner, 9/12/2026, of the Nogi script of issue #197 measured
    at 72.6 s: "Cho dài 72 giây lần này"; `2026-12-09-nogi-meiji` carries 75). Only on the owner's word, for one video.
@@ -927,7 +934,7 @@ were taken off again. Each channel is done on its own. (On 4/12/2026 the owner h
 the new channels without these steps: "m tự học cách viết, thêm luật cơ bản vào các kênh mới". Their first scripts
 go through steps 5–8.)
 
-**The same for every kind**, so that no block repeats it: Japanese; 61–65 seconds; the voice 青山龍星 (no `"speaker"` key); **loud: every new story carries `"voice": 2.4`** (owner,
+**The same for every kind**, so that no block repeats it: Japanese; over 60 seconds, no ceiling (common rule 3, 11/12/2026); the voice 青山龍星 (no `"speaker"` key); **loud: every new story carries `"voice": 2.4`** (owner,
 26/11/2026, asked whether the imperial-family and star videos, until then at 1, should come up to the other
 kinds: "có, tăng tiếng của mọi video"); the five effects `fx`; the script approved before anything is built; the
 checks before the render; the caption. **A story already told is not told again, on any kind** (the same person
