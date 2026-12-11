@@ -7188,5 +7188,533 @@
   "k": 30,
   "query": "Black Marble 2016 Earth at night equirectangular map",
   "results": []
+ },
+ {
+  "k": 31,
+  "query": "Earth's City Lights by DMSP",
+  "results": [
+   {
+    "title": "File:Earth's City Lights by DMSP, 1994-1995 (large).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Earth%27s_City_Lights_by_DMSP,_1994-1995_(large).jpg",
+    "width": 4800,
+    "height": 2400,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Data: Marc Imhoff/NASA GSFC, Christopher Elvidge/NOAA NGDC; Image: Craig Mayhew and Robert Simmon/NASA GSFC",
+    "description": "This image of Earth’s city lights was created with data from the Defense Meteorological Satellite Program (DMSP) Operational Linescan System (OLS). Originally designed to view clouds by moonlight, the OLS is also used to map the locations of permanent lights on the Earth’s surface. The brightest are",
+    "file": "31-1.jpg",
+    "sharp": 34
+   },
+   {
+    "title": "File:Human Light Pollution.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Human_Light_Pollution.jpg",
+    "width": 5400,
+    "height": 2700,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Data collected by U.S. Air Force Weathor Agency; images and data processed by NOAA's National Geophysical Data Center",
+    "description": "(Presumably) en:Mollweide projection, based upon 2003-01-01 to 2003-12-31 satellite images of the Earth at night. Images were selected to exclude non-human sources of light, including moonlight and aurora lights. Exact details here. Image and data processing by NOAA's National Geophysical Data Cente",
+    "file": "31-2.jpg",
+    "sharp": 22
+   },
+   {
+    "title": "File:Earthlights dmsp cropped to Europe and Africa.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Earthlights_dmsp_cropped_to_Europe_and_Africa.jpg",
+    "width": 419,
+    "height": 496,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Data courtesy Marc Imhoff of NASA GSFC and Christopher Elvidge of NOAA NGDC. Image by Craig Mayhew and Robert Simmon, NA",
+    "description": "Satellite image at night of Europe and Africa",
+    "file": "31-3.jpg",
+    "sharp": 42
+   },
+   {
+    "title": "File:World Lights 36wide.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:World_Lights_36wide.jpg",
+    "width": 925,
+    "height": 515,
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "artist": "http://www.terraprints.com",
+    "description": "The raw satellite imagery shown in these images was obtain from NASA and/or the US Geological Survey. Post-processing and production by http://www.terraprints.com",
+    "file": "31-4.jpg",
+    "sharp": 22
+   },
+   {
+    "title": "File:The Lights of London (7646842224).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Lights_of_London_(7646842224).jpg",
+    "width": 720,
+    "height": 480,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "NASA's Earth Observatory",
+    "description": "To download the full resolution (including a wider view) go to: earthobservatory.nasa.gov/IOTD/view.php?id=78674&amp;src=... Billions of people will see London through many different filters and lenses during the 2012 Olympic Games and Paralympic Games. None of those views will look quite like this ",
+    "file": "31-5.jpg",
+    "sharp": 31
+   },
+   {
+    "title": "File:Earth at Night 2001.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Earth_at_Night_2001.jpg",
+    "width": 2560,
+    "height": 1920,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "Collection: NASA Scientific Visualization Studio Collection Title: Earth at Night 2001 Instrument: DMSP/OLS Description: Human-made lights highlight particularly developed or populated areas of the Earths surface, including the seaboards of Europe, the eastern United States, and Japan. Abstract: Thi",
+    "file": "31-6.jpg",
+    "sharp": 30
+   },
+   {
+    "title": "File:Africa at night (Cropped From Entire Earth Image).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Africa_at_night_(Cropped_From_Entire_Earth_Image).jpg",
+    "width": 3907,
+    "height": 4089,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Data courtesy Marc Imhoff of NASA GSFC and Christopher Elvidge of NOAA NGDC. Image by Craig Mayhew and Robert Simmon, NA",
+    "description": "Africa at night",
+    "file": "31-7.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:Earth night.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Earth_night.jpg",
+    "width": 720,
+    "height": 486,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "",
+    "description": "",
+    "file": "31-8.jpg",
+    "sharp": 13
+   }
+  ]
+ },
+ {
+  "k": 32,
+  "query": "BlackMarble 2016",
+  "results": [
+   {
+    "title": "File:Chapel of the Crucifix Santi Giovanni e Paolo (Venice) - Altar and altarpiece, in black marble, by Alessandro Vittoria.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chapel_of_the_Crucifix_Santi_Giovanni_e_Paolo_(Venice)_-_Altar_and_altarpiece,_in_black_marble,_by_Alessandro_Vittoria.jpg",
+    "width": 5088,
+    "height": 7794,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Didier Descouens",
+    "description": "Santi Giovanni e Paolo in Venice. Chapel of the Crucifix - Altar and altarpiece, in black marble, by Alessandro Vittoria. Crucifix, in Carrara marble, by Francesco Caprioli.",
+    "file": "32-1.jpg",
+    "sharp": 41
+   },
+   {
+    "title": "File:The Black Walnut Tree Of Marble Hill Park, London. (4621674542).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Black_Walnut_Tree_Of_Marble_Hill_Park,_London._(4621674542).jpg",
+    "width": 3000,
+    "height": 4000,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Jim Linwood from London",
+    "description": "Probably the oldest Black Walnut (Juglans nigra) remaining in the UK, thought to have been planted in the early 18th century.",
+    "file": "32-2.jpg",
+    "sharp": 65
+   },
+   {
+    "title": "File:MANNapoli 6705 creation of the man sarcophagus.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MANNapoli_6705_creation_of_the_man_sarcophagus.jpg",
+    "width": 4460,
+    "height": 1992,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Jebulon",
+    "description": "\"Creation of the Man\" by Prometheus, 4th-c.CE roman sarcophagus. Marble.",
+    "file": "32-3.jpg",
+    "sharp": 37
+   },
+   {
+    "title": "File:The Mable Hill Park Black Walnut Tree - London. (4621671958).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Mable_Hill_Park_Black_Walnut_Tree_-_London._(4621671958).jpg",
+    "width": 3000,
+    "height": 4000,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Jim Linwood from London",
+    "description": "This is probably the oldest and definitely the largest Black Walnut in the country. Planted sometime in the early eighteenth century, this magnificent tree is a perfect example of this cultivar, first introduced from North America around this time. The Marble Hill Gardens suffered severe tree losses",
+    "file": "32-4.jpg",
+    "sharp": 69
+   },
+   {
+    "title": "File:Chapel of the Crucifix Santi Giovanni e Paolo (Venice) - Crucifix by Francesco Caprioli.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chapel_of_the_Crucifix_Santi_Giovanni_e_Paolo_(Venice)_-_Crucifix_by_Francesco_Caprioli.jpg",
+    "width": 4912,
+    "height": 6832,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Didier Descouens",
+    "description": "Santi Giovanni e Paolo in Venice. Chapel of the Crucifix - Altar and altarpiece, in black marble, by Alessandro Vittoria. Crucifix, in Carrara marble, by Francesco Caprioli.",
+    "file": "32-5.jpg",
+    "sharp": 32
+   },
+   {
+    "title": "File:Zinciferous marble (Franklin Marble, Mesoproterozoic, 1.03-1.08 Ga; Sterling Hill Mine, northern New Jersey, USA) 1 (30070280826).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Zinciferous_marble_(Franklin_Marble,_Mesoproterozoic,_1.03-1.08_Ga;_Sterling_Hill_Mine,_northern_New_Jersey,_USA)_1_(30070280826).jpg",
+    "width": 3385,
+    "height": 2216,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "James St. John",
+    "description": "Zinciferous marble (= zincite-franklinite-calcite rock) from the Precambrian of New Jersey, USA. (~9.2 cm across at its widest) Red = zincite Black = franklinite Whitish-gray = calcite Significant zinc ore bodies in the Franklin Marble of Mesoproterozoic age have been mined in northern New Jersey, U",
+    "file": "32-6.jpg",
+    "sharp": 50
+   },
+   {
+    "title": "File:Church of St Mary Magdalen Laver Essex England - George Kindleton 1667 marble tablet chancel east wall.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_St_Mary_Magdalen_Laver_Essex_England_-_George_Kindleton_1667_marble_tablet_chancel_east_wall.jpg",
+    "width": 2400,
+    "height": 3000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Acabashi",
+    "description": "Chancel east wall tablet memorial plaque in white and black marble to Rev George Kindleton (d.1667), rector of Magdalen Laver parish, in the Church of St Mary Magdalen at Magdalen Laver, Essex, England.Camera: Canon EOS 6D with Canon EF 24-105mm F4L IS USM lens.Software: large RAW file lens-correcte",
+    "file": "32-7.jpg",
+    "sharp": 26
+   },
+   {
+    "title": "File:Black Marble - City Lights 2012 (hd animation) (8246896057).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Black_Marble_-_City_Lights_2012_(hd_animation)_(8246896057).jpg",
+    "width": 1280,
+    "height": 720,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+    "description": "The night side of Earth twinkles with light, and the first thing to stand out is the cities. “Nothing tells us more about the spread of humans across the Earth than city lights,” asserts Chris Elvidge, a NOAA scientist who has studied them for 20 years. This new global view and animation of Earth’s ",
+    "file": "32-8.jpg",
+    "sharp": 15
+   }
+  ]
+ },
+ {
+  "k": 33,
+  "query": "Black Marble Earth at night 2012",
+  "results": [
+   {
+    "title": "File:Black Marble Americas.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Black_Marble_Americas.jpg",
+    "width": 8192,
+    "height": 8192,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA Earth Observatory",
+    "description": "This image of North and South America at night is a composite assembled from data acquired by the Suomi NPP satellite in April and October 2012. The new data was mapped over existing Blue Marble imagery of Earth to provide a realistic view of the planet. The nighttime view was made possible by the n",
+    "file": "33-1.jpg",
+    "sharp": 17
+   },
+   {
+    "title": "File:Black Marble - City Lights 2012 (8246892319).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Black_Marble_-_City_Lights_2012_(8246892319).jpg",
+    "width": 1920,
+    "height": 1080,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+    "description": "The night side of Earth twinkles with light, and the first thing to stand out is the cities. “Nothing tells us more about the spread of humans across the Earth than city lights,” asserts Chris Elvidge, a NOAA scientist who has studied them for 20 years. This new global view and animation of Earth’s ",
+    "file": "33-2.jpg",
+    "sharp": 17
+   },
+   {
+    "title": "File:Black Marble - Asia and Australia (8246893143).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Black_Marble_-_Asia_and_Australia_(8246893143).jpg",
+    "width": 8192,
+    "height": 8192,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+    "description": "NASA image acquired April 18 - October 23, 2012 This image of Asia and Australia at night is a composite assembled from data acquired by the Suomi NPP satellite in April and October 2012. The new data was mapped over existing Blue Marble imagery of Earth to provide a realistic view of the planet. Th",
+    "file": "33-3.jpg",
+    "sharp": 21
+   },
+   {
+    "title": "File:Black Marble - Africa, Europe, and the Middle East (8247962102).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Black_Marble_-_Africa,_Europe,_and_the_Middle_East_(8247962102).jpg",
+    "width": 8192,
+    "height": 8192,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA Earth Observatory",
+    "description": "NASA image acquired April 18 - October 23, 2012 This new image of Europe, Africa, and the Middle East at night is a composite assembled from data acquired by the Suomi NPP satellite in April and October 2012. The new data was mapped over existing Blue Marble imagery of Earth to provide a realistic v",
+    "file": "33-4.jpg",
+    "sharp": 21
+   },
+   {
+    "title": "File:Change in Night Lights between 2012 and 2023 (SVS5276 - nightlights flat series stills only lights 2023 web).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Change_in_Night_Lights_between_2012_and_2023_(SVS5276_-_nightlights_flat_series_stills_only_lights_2023_web).jpg",
+    "width": 2048,
+    "height": 1152,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA's Scientific Visualization Studio - USRA/Kel Elkins, University of Maryland/Zhuosen Wang, Leidos/Miguel Román, SSAI",
+    "description": "Time series view (2012-2023) of night lights on a black background.",
+    "file": "33-5.jpg",
+    "sharp": 17
+   },
+   {
+    "title": "File:SOS - Change in Night Lights between 2012 and 2023 (SVS5475 - KSC SOS stills 00281).png",
+    "page": "https://commons.wikimedia.org/wiki/File:SOS_-_Change_in_Night_Lights_between_2012_and_2023_(SVS5475_-_KSC_SOS_stills_00281).png",
+    "width": 3840,
+    "height": 2160,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA's Scientific Visualization Studio - USRA/Kel Elkins, University of Maryland/Zhuosen Wang, Leidos/Miguel Román, SSAI",
+    "description": "A view of NASA’s Black Marble data on a 3D Earth, showing annual the 2023 averages of nighttime lights.",
+    "file": "33-6.jpg",
+    "sharp": 17
+   },
+   {
+    "title": "File:Change in Night Lights between 2012 and 2023 (SVS5276 - nightlights flat series stills ukraine 8k change).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Change_in_Night_Lights_between_2012_and_2023_(SVS5276_-_nightlights_flat_series_stills_ukraine_8k_change).jpg",
+    "width": 7680,
+    "height": 4320,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA's Scientific Visualization Studio - USRA/Kel Elkins, University of Maryland/Zhuosen Wang, Leidos/Miguel Román, SSAI",
+    "description": "8k resolution (7680 × 4320) still image - A view of night light changes between 2012 and 2023. Areas with more light are purple and areas with less light are orange. View is centered on Ukraine.",
+    "file": "33-7.jpg",
+    "sharp": 27
+   },
+   {
+    "title": "File:Change in Night Lights between 2012 and 2023 (SVS5276 - nightlights flat change cb still 8k 00700).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Change_in_Night_Lights_between_2012_and_2023_(SVS5276_-_nightlights_flat_change_cb_still_8k_00700).jpg",
+    "width": 7680,
+    "height": 4320,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA's Scientific Visualization Studio - USRA/Kel Elkins, University of Maryland/Zhuosen Wang, Leidos/Miguel Román, SSAI",
+    "description": "8k resolution (7680 × 4320) still image - Global flat map view of night light changes between 2012 and 2023. Areas with more light are purple and areas with less light are orange. Color bar included in image.",
+    "file": "33-8.jpg",
+    "sharp": 20
+   }
+  ]
+ },
+ {
+  "k": 34,
+  "query": "Earthlights",
+  "results": [
+   {
+    "title": "File:Total Solar Eclipse 8-21-17.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Total_Solar_Eclipse_8-21-17.jpg",
+    "width": 4236,
+    "height": 5648,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Michael S Adler",
+    "description": "Total solar eclipse image taken through Takahashi FS152 with a f6 focal reducer and a Canon 5D MarkIV, exposure bracketing was used in seven steps from 1/2 sec to 1/8000 sec. Image was processed in Photomatix 6 and Photoshop CC 2017. In this image there is a huge range of luminosities between the co",
+    "file": "34-1.jpg",
+    "sharp": 9
+   },
+   {
+    "title": "File:Jurvetson - Earthshine (by).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jurvetson_-_Earthshine_(by).jpg",
+    "width": 663,
+    "height": 683,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Steve Jurvetson from Menlo Park, USA",
+    "description": "500 years ago, Leonardo da Vinci explained the phenomenon when he realized that both Earth and the Moon reflect sunlight. The dim light is reflected from the Earth to the Moon and back to the Earth as Earthshine. The bright crescent is plain ole moonshine. As seen this evening",
+    "file": "34-2.jpg",
+    "sharp": 12
+   },
+   {
+    "title": "File:Earthshine Moon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Earthshine_Moon.jpg",
+    "width": 1805,
+    "height": 1920,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "阿爾特斯",
+    "description": "Earthshine reflecting off the Moon. Photo taken in Longjing Township, Taichung County, Taiwan on 20 April 2010, 19:15 (UTC+8) by 阿爾特斯. At that time, the Moon was moving near by Gemini.",
+    "file": "34-3.jpg",
+    "sharp": 13
+   },
+   {
+    "title": "File:Moon Earthshine Mercury 2017.03.30.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Moon_Earthshine_Mercury_2017.03.30.jpg",
+    "width": 2048,
+    "height": 1364,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Radoslaw Ziomber",
+    "description": "Moon and Mercury (right bottom)",
+    "file": "34-4.jpg",
+    "sharp": 11
+   },
+   {
+    "title": "File:Earthshine-1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Earthshine-1.jpg",
+    "width": 1492,
+    "height": 1260,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Jessie Eastland",
+    "description": "The dark side of the crescent moon is revealed in this 10 second exposure on 07-05-2019 at 9:19pm. This phenomena is called earthshine.",
+    "file": "34-5.jpg",
+    "sharp": 11
+   },
+   {
+    "title": "File:The crescent Moon and earthshine.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_crescent_Moon_and_earthshine.jpg",
+    "width": 3000,
+    "height": 1839,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "ESO/B. Tafreshi/TWAN (twanight.org)",
+    "description": "This view shows the thin crescent Moon setting over ESO’s Paranal Observatory in Chile. As well as the bright crescent the rest of the disc of the Moon can be faintly seen. This phenomenon is called earthshine. It is due to sunlight reflecting off the Earth and illuminating the lunar surface. By obs",
+    "file": "34-6.jpg",
+    "sharp": 11
+   },
+   {
+    "title": "File:Earthshine simulation.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Earthshine_simulation.png",
+    "width": 2449,
+    "height": 1606,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Taavi Niittee",
+    "description": "Composite image of full moon and young moon illustrates the earthshine of the moon.",
+    "file": "34-7.jpg",
+    "sharp": 17
+   },
+   {
+    "title": "File:Earthshine, clear view in bright sky.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Earthshine,_clear_view_in_bright_sky.jpg",
+    "width": 939,
+    "height": 768,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Brian Josephson",
+    "description": "Photograph taken with IXUS 750 camera mounted on a tripod, exposure 1/2 sec. Location: Cambridge.",
+    "file": "34-8.jpg",
+    "sharp": 14
+   }
+  ]
+ },
+ {
+  "k": 35,
+  "query": "Blue Marble clouds",
+  "results": [
+   {
+    "title": "File:Blue Marble Western Hemisphere.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Blue_Marble_Western_Hemisphere.jpg",
+    "width": 3718,
+    "height": 3718,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA images by Reto Stöckli, based on data from NASA and NOAA. Instrument: Terra - MODIS",
+    "description": "RELEASE DATE: OCTOBER 9, 2007 Credit: NASA/Goddard Space Flight Center/Reto Stöckli A day’s clouds. The shape and texture of the land. The living ocean. City lights as a beacon of human presence across the globe. This amazingly beautiful view of Earth from space is a fusion of science and art, a sho",
+    "file": "35-1.jpg",
+    "sharp": 33
+   },
+   {
+    "title": "File:2018 - Christiansborg from the Marble Bridge.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2018_-_Christiansborg_from_the_Marble_Bridge.jpg",
+    "width": 4545,
+    "height": 3000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Moahim",
+    "description": "in the Heritage Agency of Denmark database for Listed Buildings.",
+    "file": "35-2.jpg",
+    "sharp": 27
+   },
+   {
+    "title": "File:The Blue Marble 4463x4163.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble_4463x4163.jpg",
+    "width": 4463,
+    "height": 4163,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA. Photo taken by either Harrison Schmitt or Ron Evans (of the Apollo 17 crew).",
+    "description": "\"The Blue Marble\" is a famous photograph of the Earth taken on December 7, 1972 by the crew of the Apollo 17 spacecraft en route to the Moon at a distance of about 29,400 kilometres (18,300 mi). It shows Africa, Antarctica, and the Arabian Peninsula.",
+    "file": "35-3.jpg",
+    "sharp": 42
+   },
+   {
+    "title": "File:Apollo 17 Blue Marble original orientation (AS17-148-22727).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_17_Blue_Marble_original_orientation_(AS17-148-22727).jpg",
+    "width": 2400,
+    "height": 2400,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "NASA original caption: View of the Earth as seen by the Apollo 17 crew on December 7, 1972, traveling toward the moon. This translunar coast photograph extends from the Mediterranean Sea area to the Antarctica south polar ice cap. This is the first time the Apollo trajectory made it possible to phot",
+    "file": "35-4.jpg",
+    "sharp": 21
+   },
+   {
+    "title": "File:Blue Marble Animation (4401845574).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Blue_Marble_Animation_(4401845574).jpg",
+    "width": 640,
+    "height": 480,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA/Goddard Space Flight Center",
+    "description": "Animation of NASA's Blue Marble. Credit NASA Goddard Space Flight Center Image by Reto Stöckli (land surface, shallow water, clouds). Enhancements by Robert Simmon (ocean color, compositing, 3D globes, animation). Data and technical support: MODIS Land Group; MODIS Science Data Support Team; MODIS A",
+    "file": "35-5.jpg",
+    "sharp": 13
+   },
+   {
+    "title": "File:Egypt Libya blue marble with state borders.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Egypt_Libya_blue_marble_with_state_borders.png",
+    "width": 3480,
+    "height": 1740,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Meow, STyx, E L Yekutiel. Blue Marble credit: NASA’s Terra satellite for the MODIS imageries, combined by Meow. Credit: ",
+    "description": "A physical map of Egypt and Libya, with national borders and shading of the surrounding countries",
+    "file": "35-6.jpg",
+    "sharp": 16
+   },
+   {
+    "title": "File:Blue Marble - 2005 (animation still) (8245591938).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Blue_Marble_-_2005_(animation_still)_(8245591938).jpg",
+    "width": 800,
+    "height": 600,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+    "description": "Using data from the Moderate Resolution Imaging Spectroradiometer (MODIS) aboard NASA’s Terra satellite, scientists and data visualizers stitched together a full year’s worth of monthly observations of the land surface, coastal oceans, sea ice, and clouds into a seamless, photo-like mosaic of every ",
+    "file": "35-7.jpg",
+    "sharp": 17
+   },
+   {
+    "title": "File:Scotland locator map - equidistant cylindrical blue marble stretched 150percent vertically.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Scotland_locator_map_-_equidistant_cylindrical_blue_marble_stretched_150percent_vertically.png",
+    "width": 905,
+    "height": 1098,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA Goddard Space Flight Center Image by Reto Stöckli (land surface, shallow water, clouds). Enhancements by Robert Sim",
+    "description": "Cropped version of \"Visible Earth: The Blue Marble: Land Surface, Ocean Color and Sea Ice\", then stretched 150% vertically by me User:Anameofmyveryown, creating a stretched equidistant cylindrical projection map of Scotland from -8W to 0E, 54.5N to 61N, suitable for use as a locator map of Scotland.",
+    "file": "35-8.jpg",
+    "sharp": 9
+   }
+  ]
+ },
+ {
+  "k": 36,
+  "query": "Earth clouds map equirectangular",
+  "results": [
+   {
+    "title": "File:Terraplan4.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Terraplan4.png",
+    "width": 8000,
+    "height": 6000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Merikanto",
+    "description": "Fictional habitable planet. It has polar cap and lagre continent.",
+    "file": "36-1.jpg",
+    "sharp": 33
+   }
+  ]
  }
 ]
