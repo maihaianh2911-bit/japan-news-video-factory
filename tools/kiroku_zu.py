@@ -2,12 +2,12 @@
 beside the archive pictures, where a place, a route or a figure of the script is told. Python and Pillow only, as the
 engine; ffmpeg writes the clip.
 
-    python tools/kiroku_zu.py <spec.json> <out.mp4>            the clip
-    python tools/kiroku_zu.py <spec.json> <out.jpg> --at 2.5   one frame of it (to look at before the clip is made)
+    python tools/kiroku_zu.py <spec> <out.mp4>            the clip
+    python tools/kiroku_zu.py <spec> <out.jpg> --at 2.5   one frame of it (to look at before the clip is made)
     python tools/kiroku_zu.py land <out.json> --box 98,8,160,56 <ne_10m_land.geojson> [<ne_10m_minor_islands.geojson>]
                                                                the coastlines of a region, from Natural Earth
 
-The spec says what is drawn ("kind") and is kept beside the clip (stories/media/<story>/<name>.zu.json), so that the
+The spec says what is drawn ("kind") and is kept beside the clip (stories/media/<story>/<name>.zu.txt, JSON inside: a .json under stories/ is taken for a story by the workflow), so that the
 clip can be made again at another length. The clip is asked for like a picture (a search "file:stories/media/<story>/
 <name>.mp4"), picked with "move": "hold" and a "note", and credited in <name>.credit.txt (the data or the drawing it
 is made from, then 「コードで描画」). Its content stands in the upper half of the frame (y 250-1020): the frame's

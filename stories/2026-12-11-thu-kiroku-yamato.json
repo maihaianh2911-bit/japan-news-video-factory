@@ -1,7 +1,7 @@
 {
  "title": "（試作）戦艦大和 — 記録フレームの改良：題字5秒・コードで描く図と地図・大きいまとめ",
  "date": "2026-12-11",
- "stage": "find",
+ "stage": "render",
  "trial": true,
  "style": "kiroku",
  "kicker": "太平洋戦争",

@@ -440,13 +440,13 @@ hợp với ý"); the video goes back into black at its end.
      `headline` was the question on the card). An opening scene under 7 seconds keeps the card to its end (#198). The
      first two pictures stand under the card: their faces stay above 0.36 of the height.
   2. **Maps and figures drawn in code, 3–4 a video**, where a place, a route or a figure of the script is told (as
-     channel 4's animations): `python tools/kiroku_zu.py <spec.json> <out.mp4>` (`--at <seconds>` writes one frame to
+     channel 4's animations): `python tools/kiroku_zu.py <spec> <out.mp4>` (`--at <seconds>` writes one frame to
      look at; about 20 s a clip; Python and Pillow, nothing to install). Three kinds: `chizu`, a map (the coast of
      Natural Earth, a route drawn in red as it was made, a red cross where it stops, the way never made in gold
      dashes, the places named); `sunpou`, a size and then a distance at the same scale (the ship's profile under a
      rule that counts to 263 m, then shrunk to its true size beside the 40 km of its guns); `kazu`, a count against
      another (380 planes against none; written, not yet shown to the owner). Each clip at most 5 s, kept as
-     `stories/media/<story>/<name>.mp4` with its spec (`<name>.zu.json`) and `<name>.credit.txt` (the data or the
+     `stories/media/<story>/<name>.mp4` with its spec (`<name>.zu.txt`, JSON inside; not named `.json`: the workflow takes every `.json` under `stories/` for a story and fails on it) and `<name>.credit.txt` (the data or the
      drawing it is made from, then 「コードで描いた…」), asked for as `file:…mp4`, picked with `"move": "hold"` and a
      `note`. Its content stands in the upper half (y 250–1020), clear of the label, the note and the captions. **The
      words on a map are places and dates that are true and checked** (the Yamato sailed from 徳山沖 on 6 April 1945,
