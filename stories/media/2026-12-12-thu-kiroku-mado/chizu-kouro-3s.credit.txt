@@ -1,0 +1,3 @@
+Natural Earth（パブリックドメイン）の海岸線をもとにコードで描いた地図：大和の航路は概略
+https://www.naturalearthdata.com/
+tools/kiroku_zu.py (chizu)
