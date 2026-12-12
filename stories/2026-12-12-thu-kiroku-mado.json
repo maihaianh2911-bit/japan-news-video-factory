@@ -1,0 +1,43 @@
+{
+ "title": "（試作）戦艦大和 — 記録フレームの1:1の窓：ワイドな記録写真を切らずに大きく、背景はその写真のぼかし",
+ "date": "2026-12-12",
+ "stage": "render",
+ "trial": true,
+ "style": "kiroku",
+ "kicker": "太平洋戦争",
+ "masthead": "戦艦大和",
+ "keywords": ["2時間", "約380機", "3000人以上"],
+ "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15},
+ "voice": 2.4,
+ "fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance": true, "gentle": true, "window": true},
+ "searches": [
+  "file:stories/media/2026-12-11-senkan-yamato/hook-yamato-1941.jpg",
+  "file:stories/media/2026-12-11-senkan-yamato/yamato-koshi-1941.jpg",
+  "file:stories/media/2026-12-12-thu-kiroku-mado/chizu-kouro-3s.mp4",
+  "file:stories/media/2026-12-12-thu-kiroku-mado/yamato-kougeki-0407.jpg",
+  "file:stories/media/2026-12-11-senkan-yamato/yamato-kogeki-color.jpg",
+  "file:stories/media/library/senkan-yamato/1945-0407-daibakuhatsu.jpg",
+  "file:stories/media/2026-12-12-thu-kiroku-mado/yamato-norikumiin-1.jpg",
+  "file:stories/media/2026-12-12-thu-kiroku-mado/yamato-norikumiin-2.jpg",
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3"
+ ],
+ "music": {"pick": "9-1", "volume": 0.7},
+ "scenes": [
+  {"label": "戦艦大和", "era": "1941", "headline": "世界最大の戦艦は\nなぜわずか2時間で沈んだのか",
+   "lines": ["1941年、日本は世界最大の戦艦を完成させました。",
+             "戦艦大和です。"],
+   "photo": [{"pick": "1-1", "move": "push-in", "focus": [0.6, 0.21]},
+             {"pick": "2-1", "move": "pan-right", "focus": [0.45, 0.2]}]},
+  {"label": "米軍機", "era": "1945年4月7日", "headline": "米軍機 約380機",
+   "lines": ["4月7日、鹿児島沖で約380機のアメリカ軍機が襲いかかります。",
+             "魚雷と爆弾を次々と受け、大和はわずか2時間で横転、大爆発。"],
+   "photo": [{"pick": "3-1", "move": "hold", "focus": [0.5, 0.12], "note": "大和の航路（4月6日〜7日）"},
+             {"pick": "4-1", "move": "push-in", "focus": [0.5, 0.45], "note": "大和を襲う米軍機（4月7日）"},
+             {"pick": "5-1", "move": "pan-right", "focus": [0.5, 0.5], "line": 1, "note": "爆弾を受ける大和（カラー化）"},
+             {"pick": "6-1", "move": "punch-in", "focus": [0.5, 0.42], "note": "大和の大爆発（4月7日）"}]},
+  {"label": "戦死", "era": "1945年4月7日", "headline": "3000人以上が戦死",
+   "lines": ["乗組員およそ3300人のうち、3000人以上が命を落としました。"],
+   "photo": [{"pick": "7-1", "move": "push-in", "focus": [0.5, 0.35], "note": "大和の乗組員たち"},
+             {"pick": "8-1", "move": "push-in", "fit": "contain", "focus": [0.5, 0.4], "note": "大和の若い乗組員たち"}]}
+ ]
+}

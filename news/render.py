@@ -354,6 +354,10 @@ def voice_levels(wav, frames):
 #             it goes into the frame (news/enhance.py; done where the story is read, news/custom.py)
 #   "gentle": the moves keep nearly the whole picture: a push-in or pull-back of about a tenth, a short pan
 #             (owner, 3/12/2026, channel 6: "mất ảnh nhiều quá … cắt khung xong còn zoom vào")
+#   "window": "kiroku" only: every picture in a 1:1 window over its own blurred copy, the label, the note and the
+#             captions under it (owner, 12/12/2026, of wide archive pictures cut to the middle by the tall frame:
+#             "cho to lên nhưng k cho tràn viền, kiểu khung 1 1 ấy, xong có tí nền"); the title card and the summary
+#             still fill the frame
 FX = {}
 DISPLAY_FONT = ""
 
@@ -594,6 +598,12 @@ KIROKU_POINT_PICTURE = 300
 # first two videos it stayed for the whole first scene, 17 seconds on the Yamato video)
 KIROKU_TITLE_SECONDS, KIROKU_TITLE_OUT = 5.0, 0.4
 KIROKU_HOOK_LINE, KIROKU_LINE = 0.36, 0.54
+# "kiroku" with "fx": window (12/12/2026): the window (left, top, side), the middle of the label (on the window's
+# foot), the top of the note and the middle of the captions under it; the line a face stays above in the window (the
+# label lies over its foot)
+KIROKU_WINDOW = (40, 170, 1000)
+KIROKU_WINDOW_LABEL_Y, KIROKU_WINDOW_NOTE_Y, KIROKU_WINDOW_CAPTION_Y = 1170, 1250, 1430
+KIROKU_WINDOW_LINE = 0.93
 # "uchu": the purple tag of the kicker (its top), the top of the big label (a picture's note, a scene's value), the
 # middle of the hook (share of the height), the size of the captions, the red of the keywords
 UCHU_TAG_Y, UCHU_LABEL_Y, UCHU_HOOK, UCHU_CAPTION, UCHU_RED = 196, 318, 0.62, 64, "#ff3b3b"
@@ -893,7 +903,7 @@ def inside(box, window, slack=0.006):
             and box[2] <= window[2] + slack and box[3] <= window[3] + slack)
 
 
-def face_warnings(photo, hook=False, seconds=5.0, height=PHOTO_HEIGHT):
+def face_warnings(photo, hook=False, seconds=5.0, height=PHOTO_HEIGHT, line=None):
     """Which of the owner's picture rules this picture breaks as it is framed (CLAUDE.md, "The picture rules of the
     edit"): the whole face stays inside the frame from the start of its move to the end, the text printed on the
     picture does not lie over it, and on the first picture (`hook`) the face is in the upper half. The faces are
@@ -915,7 +925,7 @@ def face_warnings(photo, hook=False, seconds=5.0, height=PHOTO_HEIGHT):
     kept = [box for box in main if all(inside(box, window) for window in windows)]
     under = bool(zone) and any(place(box, window) > 1 - zone for box in kept for window in windows)
     if style.layout in ("full", "kami", "nazo"):   # the text stands in the middle of the picture: the whole face stays above it
-        line = (KIROKU_HOOK_LINE if hook else KIROKU_LINE) if style.kiroku else FULL_LINE
+        line = line or ((KIROKU_HOOK_LINE if hook else KIROKU_LINE) if style.kiroku else FULL_LINE)
         if style.fushi:   # nothing lies on the cover's picture; on the others the captions stand from about 0.57
             line = 1.01 if hook else FUSHI_LINE
         under = any(place(box, window, 1.0) > line for box in kept for window in windows)
@@ -1572,6 +1582,39 @@ def kiroku_grade(picture):
     return graded.convert("RGB")
 
 
+def kiroku_window():
+    """"kiroku" with "fx": window: the pictures in the 1:1 window (owner, 12/12/2026)."""
+    return style.kiroku and bool(FX.get("window"))
+
+
+@lru_cache(maxsize=1)
+def kiroku_window_shadow():
+    """The soft shadow under the window and its gold rule, drawn once."""
+    x, top, side = KIROKU_WINDOW
+    shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).rectangle((x + 6, top + 14, x + side + 6, top + side + 18), fill=(0, 0, 0, 190))
+    return shadow.filter(ImageFilter.GaussianBlur(18))
+
+
+def kiroku_window_plate(square):
+    """The whole frame of a picture in the window: `square` (the picture as it moves, W x W) a little crisper in
+    the window, ruled in gold, over a blurred, darkened copy of itself that fills the frame."""
+    x, top, side = KIROKU_WINDOW
+    square = square.convert("RGB")
+    small = square.resize((W // 8, W // 8), Image.Resampling.BILINEAR)
+    wide = round(small.width * W / H)
+    small = small.crop(((small.width - wide) // 2, 0, (small.width - wide) // 2 + wide, small.height))
+    ground = ImageEnhance.Brightness(small.filter(ImageFilter.GaussianBlur(4))).enhance(0.55)
+    plate = ground.resize((W, H), Image.Resampling.BICUBIC).convert("RGBA")
+    plate.alpha_composite(Image.new("RGBA", (W, H), (*KIROKU_NAVY, 120)))
+    plate.alpha_composite(kiroku_window_shadow())
+    shown = square.resize((side, side), Image.Resampling.LANCZOS)
+    shown = ImageEnhance.Color(ImageEnhance.Contrast(shown).enhance(1.06)).enhance(1.06)
+    plate.paste(shown, (x, top))
+    ImageDraw.Draw(plate).rectangle((x, top, x + side - 1, top + side - 1), outline=(220, 184, 108), width=3)
+    return plate.convert("RGB")
+
+
 @lru_cache(maxsize=1)
 def kiroku_page():
     """The page of a scene without a picture: dark navy, a faint light in the middle."""
@@ -1618,7 +1661,7 @@ def kiroku_label(draw, words, size):
     step = size + 16
     width = max(face.getlength(row) for row in rows)
     height = step * len(rows) - 16 + 40
-    top = KIROKU_LABEL_Y - height // 2
+    top = (KIROKU_WINDOW_LABEL_Y if kiroku_window() else KIROKU_LABEL_Y) - height // 2
     draw.rectangle((W / 2 - width / 2 - 34, top, W / 2 + width / 2 + 34, top + height), fill=KIROKU_RED)
     draw.rectangle((W / 2 - width / 2 - 34, top, W / 2 + width / 2 + 34, top + height), outline="#e8a59a", width=2)
     for index, row in enumerate(rows):
@@ -1848,7 +1891,7 @@ def draw_kiroku_caption(image, caption, age=1.0):
         draw_marked_row(draw, 22 + index * step, row, face, "#ffffff", "#f0c766", 0, "#ffffff")
     amount = ease(age / 0.15) if age < 0.15 else 1.0
     layer = faded(layer, amount) if amount < 1 else layer
-    image.paste(layer, (0, KIROKU_CAPTION_Y - height // 2), layer)
+    image.paste(layer, (0, (KIROKU_WINDOW_CAPTION_Y if kiroku_window() else KIROKU_CAPTION_Y) - height // 2), layer)
 
 
 def draw_kiroku_quote(image, line, age):
@@ -2821,6 +2864,8 @@ class Scene:
         self.summary = style.kiroku and bool(beat.points) and index > 0
         self.line_count, self.line_starts = len(beat.lines), None
         self.top, self.height = photo_box()
+        # "kiroku" with "fx": window: the pictures in the 1:1 window, but under the title card and in the summary
+        self.window = kiroku_window() and not self.summary
         self.fushi_card = None
         if style.fushi:
             if index == 0:   # the cover's picture in its band on the white page
@@ -2882,26 +2927,43 @@ class Scene:
         length = lengths[number]
         local = (moment - starts[number]) / length
         self.shown = (number, moment - starts[number])
-        picture = self.shot(number, local, length)
+        picture = self.framed(number, local, length, moment)
         # the previous picture fades into this one; a punch-in arrives by a hard cut, or its hit would be hidden
         if number and local * length < PHOTO_FADE and self.photos[number].move != "punch-in":
-            previous = self.shot(number - 1, (moment - starts[number - 1]) / lengths[number - 1], lengths[number - 1])
+            previous = self.framed(number - 1, (moment - starts[number - 1]) / lengths[number - 1],
+                                   lengths[number - 1], moment)
             picture = Image.blend(previous, picture, ease(local * length / PHOTO_FADE))
         return picture, self.photos[number]
 
-    def shot(self, number, local, length):
-        """Picture `number` at its time `local`: the move chosen for it, else the four old moves in turn."""
+    def framed(self, number, local, length, moment):
+        """Picture `number` as the frame shows it. "kiroku" with "fx": window: the whole frame, the picture filling
+        it (graded) under the title card, else in the 1:1 window; as the title card goes, the picture moves from
+        the one into the other."""
+        if not self.window:
+            return self.shot(number, local, length)
+        title = self.title_amount(moment)
+        if title >= 1:
+            return kiroku_grade(self.shot(number, local, length))
+        plate = kiroku_window_plate(self.shot(number, local, length, W))
+        if title > 0:
+            plate = Image.blend(plate, kiroku_grade(self.shot(number, local, length)), title)
+        return plate
+
+    def shot(self, number, local, length, height=None):
+        """Picture `number` at its time `local`: the move chosen for it, else the four old moves in turn. `height`:
+        of the box it fills, the scene's by default (W: the 1:1 window of "kiroku")."""
         photo = self.photos[number]
+        height = height or self.height
         if photo.footage:   # a clip plays at its own speed (slowed when it is shorter than its place), closing in a little
             frame = photo.footage.at(local * length, length + PHOTO_FADE)
-            return view(frame, self.height, 1.0 + 0.05 * clamp(local, 0.0, 1.25), 0.5, 0.5)
+            return view(frame, height, 1.0 + 0.05 * clamp(local, 0.0, 1.25), 0.5, 0.5)
         if photo.clip:   # a moving picture: its frame at this moment, then the move over it; a clip shorter than
             # its place plays a little slower so that it lasts (the goods channel shows one clip a product)
             rate = min(1.0, photo.clip.length() / max(0.1, length + PHOTO_FADE))
             photo = replace(photo, image=clip_frame(photo, local * length * rate), depth=False)
         if photo.move:
-            return named_photo(photo, local, photo.move, length, self.height, delay=0.0 if number else self.arrival)
-        return moving_photo(photo, local, MOTIONS[(self.index + number) % len(MOTIONS)], self.height)
+            return named_photo(photo, local, photo.move, length, height, delay=0.0 if number else self.arrival)
+        return moving_photo(photo, local, MOTIONS[(self.index + number) % len(MOTIONS)], height)
 
     def product_card(self, age):
         """The product's card of the "goods" frame at `age`: it pops in, then comes slowly closer."""
@@ -2972,14 +3034,15 @@ class Scene:
                 self.draw_slide_extras(frame, moment)
             elif style.kiroku and self.summary:   # the summary: the picture out of focus behind the cards
                 frame.paste(kiroku_backdrop(picture), (0, self.top))
-            elif style.kiroku:   # the corners and the foot in navy, what the picture shows
-                frame.paste(kiroku_grade(picture), (0, self.top))
+            elif style.kiroku:   # the corners and the foot in navy (or the window: framed()), what the picture shows
+                frame.paste(picture if self.window else kiroku_grade(picture), (0, self.top))
                 if photo.note and title < 1:
                     art = kiroku_note(photo.note)   # (not under the title card of the first scene)
                     shown = min(ease((self.shown[1] - 0.15) / 0.4), 1 - title)
                     if shown > 0:
                         art = faded(art, shown) if shown < 1 else art
-                        frame.paste(art, (40, KIROKU_NOTE_Y - 10 + round(10 * (1 - shown))), art)
+                        note_y = KIROKU_WINDOW_NOTE_Y if self.window else KIROKU_NOTE_Y
+                        frame.paste(art, (40, note_y - 10 + round(10 * (1 - shown))), art)
             elif style.fushi:   # the drawn picture as it is (the cover's in its band)
                 frame.paste(fushi_grade(picture), (0, self.top))
             elif style.layout == "nazo":   # the cinematic grade and the dark corners over every picture
@@ -4335,8 +4398,11 @@ def stills(beats, release, photos, out):
             height = FUSHI_COVER_HEIGHT if style.fushi and index == 0 else photo_box()[1]   # "fushi": the cover's band
             # "kiroku": the title card stays about 5 seconds, over the first two pictures at a picture every 2.5-3 s
             titled = style.kiroku and index == first == 0 and number <= 2
+            line = None
+            if kiroku_window() and not titled and not (beats[index].points and index):   # in the 1:1 window
+                height, line = W, KIROKU_WINDOW_LINE
             for warning in [move_warning(photo, height=height), *(hook_warnings(photo) if hook else []),
-                            *face_warnings(photo, hook or titled, height=height)]:
+                            *face_warnings(photo, hook or titled, height=height, line=line)]:
                 if warning:
                     print(f"warning: scene {index + 1}, picture {number}: {warning}")
     if photos and faces.find(Image.new("RGB", (64, 64))) is None:
