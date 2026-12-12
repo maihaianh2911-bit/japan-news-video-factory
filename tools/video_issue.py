@@ -36,8 +36,8 @@ What the check reads since 8/12/2026 (owner: "gỡ bỏ các khóa SEALS, REQUIR
 trên các kênh đã đổi nội dung … để khi bên kịch bản mở phiếu mới không bị máy chặn lỗi WRONG CHANNEL"):
   - the seal of channel 1 (unchanged): a channel-1 story carries 皇室の物語, 皇室の話題 or 皇室秘話, and those seals are
     channel 1's alone;
-  - the frames that belong to one kind: showa is channel 9's, bbs channel 7's, 2ch channel 12's, xpost channel 13's
-    (since 9/12/2026; 2ch was 12's and 13's until then), kiroku channel 6's, uchu channel 4's, fushi channel 14's
+  - the frames that belong to one kind: showa is channel 9's, bbs channel 7's, 2ch channel 12's, ikimono channel 13's
+    (since 12/12/2026; xpost from 9/12/2026, still taken for its issues; 2ch was 12's and 13's until then), kiroku channel 6's, uchu channel 4's, fushi channel 14's
     (since 9/12/2026; countdown, its kind of 8/12/2026, stopped) (a story in one of them under another channel's issue
     was opened under the wrong number);
   - the table of DA-LAM.md that lists the story (each heading says "kênh <N>"), and a new story is not listed in a
@@ -74,7 +74,7 @@ CHANNELS = {
     10: ("Review hoạt hình B", NEWS, "0052cc", "Review hoạt hình (so với kênh 5) — cắt từ video chủ kênh gửi"),
     11: ("Review phim B", NEWS, "5319e7", "Review phim hình sự, chuyện thật — cắt từ video chủ kênh gửi"),
     12: ("Truyện 2ch gia đình A", NEWS, "006b75", "Truyện 2ch gia đình (kênh ở lại beta) — tự dựng, khung 2ch"),
-    13: ("Truyện 2ch gia đình B", NEWS, "d11f1f", "Từ 9/12/2026: truyện tự kể (私) như một bài đăng dài trên mạng xã hội — chữ trên nền trắng, khung xpost"),
+    13: ("Truyện 2ch gia đình B", NEWS, "d11f1f", "Từ 12/12/2026: sinh vật kỳ lạ (生き物の不思議) — ảnh và video thật trong khung ngang giữa màn hình, khung ikimono"),
     14: ("Tình huống 60 giây", NEWS, "4b0082", "Sự thật tàn nhẫn về tiền và đời người …3選, tranh biếm hoạ Shōwa — khung fushi (từ 9/12/2026)"),
 }
 # The six accounts production focuses on (owner, 9/12/2026, sending their TikTok pages: "bọn mình sx tập trung làm 6
@@ -95,7 +95,7 @@ MAKES = {
     10: ("band (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
     11: ("band (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
     12: ("2ch", "thẻ thoại vẽ bằng máy; tranh minh hoạ nếu có (stories/media/<tên>/)"),
-    13: ("xpost", "bài đăng chữ đen trên nền trắng máy tự vẽ, tranh minh hoạ nhảy ra theo câu (Claude tìm)"),
+    13: ("ikimono", "ảnh và video thật của con vật (Claude tìm: Commons, NOAA, thủy cung), so sánh kích thước Claude vẽ bằng code; không ảnh AI; mỗi ảnh tối đa 5 giây"),
     14: ("fushi", "tranh biếm hoạ kiểu Shōwa vẽ riêng cho từng câu chuyện (ChatGPT, prompt cố định; stories/media/<tên>/), bìa trắng; mỗi ảnh 3–4 giây"),
 }
 
@@ -112,7 +112,10 @@ SEALED_CHANNELS = {1}   # the channels whose story must carry one of their seals
 # 13"; Claude chose 13): xpost from that day, the account keeps its name; 2ch is channel 12's alone. Channel 14 (owner,
 # 9/12/2026: "chốt kênh này vào kênh 14", "đẩy lên nhánh main thay cho luật cũ"): fushi from that day, the account
 # keeps its name.
-FRAMES = {"showa": {9}, "bbs": {7}, "2ch": {12}, "xpost": {13}, "fushi": {14}, "kiroku": {6}, "uchu": {4}}
+# Channel 13 again on 12/12/2026 (owner: "đổi nội dung cho kênh này ( k dùng ảnh AI nữa )", then of the trial "chốt kênh
+# 13"): the strange creatures, ikimono; xpost stays 13's for the issues opened before.
+FRAMES = {"showa": {9}, "bbs": {7}, "2ch": {12}, "xpost": {13}, "ikimono": {13}, "fushi": {14}, "kiroku": {6},
+          "uchu": {4}}
 SPLIT = "2026-12-04"    # the seal of channel 1 is asked for since that day
 BUSY = {NEWS: "jnews-busy", REMIX: "remix-busy"}
 EXTRA = {NEWS: ["jnews"], REMIX: ["remix"]}   # the kind label of each repo's issues

@@ -71,8 +71,10 @@ def main():
         (not stops(story("昭和天皇は涙を流しました。", style="story", trial=True), 1), "a trial needs no seal"),
         (stops(story("雅子さまは静かに答えました。", style="magazine", kicker="皇室秘話"), 7), "an imperial seal stops under another channel"),
         # the frames made for one kind
-        (tool.FRAMES == {"showa": {9}, "bbs": {7}, "2ch": {12}, "xpost": {13}, "fushi": {14}, "kiroku": {6}, "uchu": {4}},
-         "seven frames belong to a kind"),
+        (tool.FRAMES == {"showa": {9}, "bbs": {7}, "2ch": {12}, "xpost": {13}, "ikimono": {13}, "fushi": {14},
+                         "kiroku": {6}, "uchu": {4}}, "eight frames belong to a kind"),
+        (not stops(story("x", style="ikimono"), 13) and stops(story("x", style="ikimono"), 4),
+         "ikimono is channel 13's (since 12/12/2026)"),
         (not stops(story("x", style="kiroku"), 6) and stops(story("x", style="kiroku"), 9), "kiroku is channel 6's"),
         (not stops(showa, 9) and stops(showa, 6) and stops(showa, 14), "showa is channel 9's"),
         (not stops(board, 7) and stops(board, 12), "bbs is channel 7's"),

@@ -61,6 +61,8 @@ class Style:
     kiroku: bool = False           # "kiroku": channel 6's calm documentary (a year tag, a red label, a dark caption box)
     uchu: bool = False             # "uchu": channel 4's space explainer (a starfield, the planet whole, a big label on top)
     fushi: bool = False            # "fushi": channel 14's harsh truths over drawn Showa caricatures (a white cover, glowing captions)
+    ikimono: bool = False          # "ikimono": channel 13's strange creatures (the "uchu" frame with the picture in a 3:2
+    #                                window over its own blurred copy, the keywords in yellow)
 
 
 STYLES = {
@@ -239,6 +241,11 @@ STYLES["xpost"] = Style(family="Sans", background="#ffffff", text="#0f1419", mut
 # keywords in orange; a scene with a "value" is a card over its darkened picture, the value big between 「」, a light
 # leak and a hit on the sound. The "nazo" frame underneath; Noto Serif JP Black is its typeface.
 STYLES["fushi"] = replace(STYLES["nazo"], fushi=True, value="#ffffff", accent="#f77a1c", tag="#f77a1c", tag_text="#ffffff")
+# "ikimono" (channel 13, owner, 12/12/2026: strange creatures, real photographs and footage, no AI picture): the
+# "uchu" frame (the kicker's tag at the top left, what the picture shows big at the top, white mincho captions with a
+# dark outline, the hook big under the picture) with the picture in a 3:2 window in the middle, rounded, over its own
+# blurred copy, the tag green and the keywords yellow (a nature documentary, not the space of channel 4).
+STYLES["ikimono"] = replace(STYLES["uchu"], ikimono=True, tag="#1d7a46", tag_text="#ffffff")
 style = STYLES["news"]
 KEYWORDS = ()   # "nazo": the words printed in colour in the captions and the hook (the story's "keywords")
 
@@ -611,6 +618,13 @@ KIROKU_TOP = ""   # the question of the title card (the first scene's headline):
 # middle of the hook (share of the height), the size of the captions, the red of the keywords
 UCHU_TAG_Y, UCHU_LABEL_Y, UCHU_HOOK, UCHU_CAPTION, UCHU_RED = 196, 318, 0.62, 64, "#ff3b3b"
 UCHU_WHOLE = 0.44   # the middle of a whole picture (a planet), as a share of the height
+# "ikimono": the window (left, top, width, height: 3:2), the height the picture is shot at (W wide), the top of the
+# big label, the middle of the captions and of the hook, the largest size of the label and of the hook, the yellow of
+# the keywords, the radius of the window's corners
+IKIMONO_WINDOW = (60, 540, 960, 640)
+IKIMONO_SHOT = 720
+IKIMONO_LABEL_Y, IKIMONO_CAPTION_Y, IKIMONO_HOOK_Y = 318, 1310, 1360
+IKIMONO_LABEL, IKIMONO_HOOK, IKIMONO_YELLOW, IKIMONO_RADIUS = 92, 76, "#ffd43b", 28
 # "fushi": the orange of the keywords, the white page and the grey box of the cover; the band of the cover's picture
 # (its top and height); the middle of the captions and their size; the middle of a card's words; the seconds the cover
 # takes to go white at its end; the typeface (Noto Serif JP, the variable font, set at its heaviest weight)
@@ -657,6 +671,8 @@ def caption_centre():
         return HOST_CAPTION_CENTRE
     if style.square:
         return SQUARE_CAPTION_CENTRE
+    if style.ikimono:
+        return IKIMONO_CAPTION_Y
     return {"story": 1590, "ink": 1614, "full": 1560, "band": 1590, "album": 1652, "magazine": 1622,
             "slide": 1392, "jidai": JIDAI_CAPTION_CENTRE, "goods": GOODS_CAPTION_Y, "kami": KAMI_CAPTION_Y,
             "nazo": NAZO_CAPTION_Y}.get(style.layout, 1598)
@@ -692,7 +708,7 @@ BACKDROPS = {}
 
 def whole_photo(image, position, height):
     """Show the whole picture (portraits, charts, documents) over a blurred copy of itself; it grows slowly."""
-    if style.uchu:
+    if style.uchu and not style.ikimono:
         return uchu_whole(image, position, height)
     if image.info.get("clip"):   # a frame of a clip: its own backdrop each time (the id of a frame is reused)
         soft = crop_photo(image, height).resize((W // 8, height // 8)).filter(ImageFilter.GaussianBlur(6))
@@ -1490,18 +1506,70 @@ def uchu_label(words):
     a dark outline and a soft shadow; 1 or 2 rows ("\n"). Returns the layer, cut to what it holds, and where it goes."""
     layer = Image.new("RGBA", (W, 420), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
-    rows, size = fit(words, 980, 112, 2, smallest=64)
+    rows, size = fit(words, 980, IKIMONO_LABEL if style.ikimono else 112, 2, smallest=64)
     face = face_of("Serif", size, True)
     y = 24
     for row in rows.splitlines():
-        draw_marked_row(draw, y, row, face, "#ffffff", UCHU_RED, 6, "#050505")
+        draw_marked_row(draw, y, row, face, "#ffffff", uchu_mark(), 6, "#050505")
         y += size + 22
     soft = ImageChops.offset(layer.getchannel("A"), 0, 6).filter(ImageFilter.GaussianBlur(9))
     shadow = Image.new("RGBA", layer.size, (0, 0, 0, 0))
     shadow.putalpha(soft.point(lambda level: round(level * 0.6)))
     layer = Image.alpha_composite(shadow, layer)
     box = layer.getbbox() or (0, 0, 1, 1)
-    return layer.crop(box), (box[0], UCHU_LABEL_Y - 24 + box[1])
+    return layer.crop(box), (box[0], (IKIMONO_LABEL_Y if style.ikimono else UCHU_LABEL_Y) - 24 + box[1])
+
+
+def uchu_mark():
+    """The colour of the keywords: red in space ("uchu"), yellow among the creatures ("ikimono")."""
+    return IKIMONO_YELLOW if style.ikimono else UCHU_RED
+
+
+@lru_cache(maxsize=1)
+def ikimono_page():
+    """"ikimono": the page of a scene without a picture, near black with a faint green light in the middle."""
+    small = Image.new("RGB", (108, 192), "#050806")
+    pixels = small.load()
+    for y in range(192):
+        for x in range(108):
+            glow = clamp(1 - math.hypot((x - 54) / 64, (y - 88) / 76), 0.0, 1.0) ** 2
+            pixels[x, y] = (round(5 + 14 * glow), round(8 + 34 * glow), round(6 + 20 * glow))
+    return small.resize((W, H), Image.Resampling.BICUBIC).filter(ImageFilter.GaussianBlur(8))
+
+
+@lru_cache(maxsize=1)
+def ikimono_window_parts():
+    """The shadow under the window, the mask of its rounded corners and its thin light rule, drawn once."""
+    x, top, width, height = IKIMONO_WINDOW
+    shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).rounded_rectangle((x + 4, top + 16, x + width + 4, top + height + 22), IKIMONO_RADIUS,
+                                             fill=(0, 0, 0, 200))
+    shadow = shadow.filter(ImageFilter.GaussianBlur(20))
+    mask = Image.new("L", (width, height), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, width - 1, height - 1), IKIMONO_RADIUS, fill=255)
+    rule = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(rule).rounded_rectangle((x - 1, top - 1, x + width, top + height), IKIMONO_RADIUS + 1,
+                                           outline=(255, 255, 255, 120), width=2)
+    return shadow, mask, rule
+
+
+def ikimono_plate(shot):
+    """The whole frame of a picture of "ikimono": `shot` (the picture as it moves, W x IKIMONO_SHOT) in the rounded
+    3:2 window, over a blurred, darkened copy of itself that fills the frame."""
+    x, top, width, height = IKIMONO_WINDOW
+    shot = shot.convert("RGB")
+    small = shot.resize((W // 8, IKIMONO_SHOT // 8), Image.Resampling.BILINEAR)
+    wide = round(small.height * W / H)
+    small = small.crop(((small.width - wide) // 2, 0, (small.width - wide) // 2 + wide, small.height))
+    ground = ImageEnhance.Brightness(small.filter(ImageFilter.GaussianBlur(3))).enhance(0.5)
+    plate = ground.resize((W, H), Image.Resampling.BICUBIC).convert("RGBA")
+    plate.alpha_composite(Image.new("RGBA", (W, H), (4, 10, 6, 110)))
+    shadow, mask, rule = ikimono_window_parts()
+    plate.alpha_composite(shadow)
+    shown = ImageEnhance.Contrast(shot.resize((width, height), Image.Resampling.LANCZOS)).enhance(1.04)
+    plate.paste(shown, (x, top), mask)
+    plate.alpha_composite(rule)
+    return plate.convert("RGB")
 
 
 def uchu_layout(beat, release, has_photo):
@@ -1512,7 +1580,7 @@ def uchu_layout(beat, release, has_photo):
     if release.kicker:
         parts.append(("fixed", uchu_tag(release.kicker), (0, UCHU_TAG_Y), 0))
     if not has_photo:
-        image = starfield(H).copy()
+        image = (ikimono_page() if style.ikimono else starfield(H)).copy()
         chapter = beat.value or beat.label
 
         def head(d):
@@ -1521,13 +1589,13 @@ def uchu_layout(beat, release, has_photo):
             rows = words.splitlines()
             for index, row in enumerate(rows):
                 draw_marked_row(d, 760 + index * (size + 24) - (len(rows) - 1) * (size + 24) // 2, row, face,
-                                "#ffffff", UCHU_RED, 7, "#050505")
+                                "#ffffff", uchu_mark(), 7, "#050505")
 
         def name(d):
             words, size = fit(beat.headline, 940, 60, 2, smallest=42)
             for index, row in enumerate(words.splitlines()):
                 draw_marked_row(d, 960 + index * (size + 20), row, face_of("Serif", size, True), "#ffffff",
-                                UCHU_RED, 5, "#050505")
+                                uchu_mark(), 5, "#050505")
         parts.append(piece("row", head, 0))
         if beat.headline and beat.value:
             parts.append(piece("row", name, 1))
@@ -2904,7 +2972,7 @@ class Scene:
         self.line_count, self.line_starts = len(beat.lines), None
         self.top, self.height = photo_box()
         # "kiroku" with "fx": window: the pictures in the 1:1 window, but under the title card and in the summary
-        self.window = kiroku_window() and not self.summary
+        self.window = (kiroku_window() and not self.summary) or style.ikimono
         self.fushi_card = None
         if style.fushi:
             if index == 0:   # the cover's picture in its band on the white page
@@ -2980,6 +3048,8 @@ class Scene:
         the one into the other."""
         if not self.window:
             return self.shot(number, local, length)
+        if style.ikimono:   # "ikimono": the picture in its 3:2 window over its blurred copy
+            return ikimono_plate(self.shot(number, local, length, IKIMONO_SHOT))
         title = self.title_amount(moment)
         if title >= 1:
             return kiroku_grade(self.shot(number, local, length))
@@ -3540,8 +3610,8 @@ def draw_plain_caption(image, caption, age=1.0):
         face, step, stroke, mark = face_of("Serif", KAMI_CAPTION, True), KAMI_CAPTION + 20, 7, "#ffffff"
     elif style.retro:   # "showa": white gothic, a heavy black outline, the keywords in yellow
         face, step, stroke, mark = face_of("Sans", SHOWA_CAPTION, True), SHOWA_CAPTION + 22, 9, SHOWA_YELLOW
-    elif style.uchu:   # "uchu": white mincho, a dark outline, the keywords in red
-        face, step, stroke, mark = face_of("Serif", UCHU_CAPTION, True), UCHU_CAPTION + 22, 6, UCHU_RED
+    elif style.uchu:   # "uchu": white mincho, a dark outline, the keywords in red ("ikimono": yellow)
+        face, step, stroke, mark = face_of("Serif", UCHU_CAPTION, True), UCHU_CAPTION + 22, 6, uchu_mark()
     else:
         face, step, stroke, mark = face_of("Serif", NAZO_CAPTION, True), NAZO_CAPTION + 22, 5, NAZO_ORANGE
     height = step * len(rows) + 20
@@ -3780,14 +3850,15 @@ def draw_nazo_quote(image, line, age, hook):
         return draw_showa_hook(image, line)
     if style.countdown:   # a hook that is the first part of a sentence does not end on its comma
         line = line.rstrip("、")
-    words, size = fit(line, 1000, 112, 4, smallest=64)
+    words, size = fit(line, 1000, IKIMONO_HOOK if style.ikimono else 112, 3 if style.ikimono else 4, smallest=60)
     rows = words.splitlines()
     step = size + 26
-    y = round(H * (UCHU_HOOK if style.uchu else 0.47) - step * len(rows) / 2)
+    middle = IKIMONO_HOOK_Y if style.ikimono else H * (UCHU_HOOK if style.uchu else 0.47)
+    y = round(middle - step * len(rows) / 2)
     face = face_of("Sans" if style.drama else "Serif", size, True)
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
-    mark_colour = SHOWA_RED if style.drama else UCHU_RED if style.uchu else NAZO_RED
+    mark_colour = SHOWA_RED if style.drama else uchu_mark() if style.uchu else NAZO_RED
     stroke_w = 9 if style.drama else 8
     for index, row in enumerate(rows):
         draw_marked_row(draw, y + index * step, row, face, "#ffffff", mark_colour, stroke_w, "#050505")
@@ -4446,6 +4517,8 @@ def stills(beats, release, photos, out):
             line = None
             if kiroku_window() and not titled and not (beats[index].points and index):   # in the 1:1 window
                 height, line = W, KIROKU_WINDOW_LINE
+            elif style.ikimono:   # in the 3:2 window
+                height, line = IKIMONO_SHOT, 1.0
             for warning in [move_warning(photo, height=height), *(hook_warnings(photo) if hook else []),
                             *face_warnings(photo, hook or titled, height=height, line=line)]:
                 if warning:

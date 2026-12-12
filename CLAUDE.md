@@ -20,7 +20,7 @@ in the list of one account, so the numbers are sure.
 | 6 | あの日の昭和 `@anohi_showa12` | 江戸の男 779, 昭和の方が恵まれていた3選 556, Seria 475, 消えたチェーン店 396 | since 9/12/2026: a calm documentary of an event of history, at least 60 s (11/12/2026), in the `kiroku` frame (below the table) |
 | 8 | `user5522168588157` | 厳島 362, 関ヶ原 269, 本能寺 260, 明智光秀 248, the three 「…てはいけない」3選 158–205 | since 9/12/2026: **Chuyện người nổi tiếng thế giới**, the true story of a real person known around the world, told in the third person over real photographs, made in `japan-remix-video-factory` (below the table) |
 | 12 | 家族の健康ノート `@kazoku_kenko_1` | キャサリン妃とメーガン妃 673, 地下鉄 602, 点字ブロック 508, Victoria, Margaret | Truyện 2ch gia đình A (`2ch`) |
-| 13 | (name hidden on the page) | 眞子さん・佳子さま 625, 秋篠宮プロポーズ 524, テニスコート 369, 医学部9浪 360 | since 9/12/2026: a story told in the first person as a long post (`xpost`, below the table) |
+| 13 | (name hidden on the page) | 眞子さん・佳子さま 625, 秋篠宮プロポーズ 524, テニスコート 369, 医学部9浪 360 | since 12/12/2026: strange creatures (生き物の不思議) over real photographs and footage, no AI picture, in the `ikimono` frame (below the table); a story told as a long post (`xpost`) from 9/12 to 12/12/2026 |
 | 14 | 命を救った決断 `@inochi_no_ketsudan` | 第3子1000万円 260, 新幹線 168, 嘘6つの方法 144, 3つの錯覚 144 | since 9/12/2026: harsh truths about money and people, 「…残酷な理由3選」, over drawn Shōwa caricatures (`fushi`, below the table) |
 
 - The pages still show the kinds of before 8/12/2026: none of the six has a video of its kind of today yet.
@@ -73,17 +73,13 @@ in the list of one account, so the numbers are sure.
   this way of building is fixed for channel 4 and the "3–4 clips a video" of the rule lifted: "Có , đẩy lên cho kênh
   4 , lấy vidoe vừa làm làm video mẫu"). The block's bullet "A script no photograph can show" says how; the how-to
   is `tools/uchu_anim/README.md`.
-- **Channel 13 became a story told as a long post the same day** (the owner sent the sample
-  「亡くなった同級生を41人目の卒業生にした話」, 197 s: black words on a white page like a long post on X, a bold title on top,
-  the row of counts under each post of the thread, piano and no voice, with "dạng này dựng đc ko. chọn 1 trong 2 kênh 4
-  và 13"; Claude chose 13): a story of ordinary people told in the first person (私) as a post. The frame `xpost`
-  (`news/xpost.py`) was fixed the same day after two trials (`2026-12-09-thu-xpost-41nin`, then
-  `2026-12-09-thu-xpost-anh`; owner: "Chốt, cho ảnh chuyển động nhẹ, kiểu phóng to ấy"): the words flow in as the voice
-  reads them, and pictures pop in with their lines. **Its rules are the block "`xpost` — channel 13" below and nothing
-  else** (in Vietnamese §3.9 of `HUONG-DAN-BEN-KICH-BAN.md`); the `2ch` rules are channel 12's alone. The issue title
-  stays `[13. Truyện 2ch gia đình B]` (the account's label). **Since 11/12/2026 a channel-13 video has no ceiling of
-  length** (owner, asked whether a script of 158 s is cut to 61–65 s or channel 13 makes long videos like its 197-second
-  sample: "Giữ nguyên, dựng đi"; the block of `xpost`).
+- **Channel 13 makes strange creatures since 12/12/2026** (生き物の不思議, real photographs and footage, no AI picture;
+  owner, of the trial `2026-12-12-thu-ikimono-guso`: "chốt kênh 13"). **Its rules are the block "`ikimono` — channel
+  13" below and nothing else** (in Vietnamese §3.9 of `HUONG-DAN-BEN-KICH-BAN.md`). From 9/12 to 12/12/2026 it made a
+  story told in the first person as a long post, in the `xpost` frame (one video, #204 `2026-12-11-sensei-500en`);
+  that kind stopped when the owner saw its trial with pictures ChatGPT drew: "đổi nội dung cho kênh này ( k dùng ảnh
+  AI nữa )". Its block: `git show c28bf82:CLAUDE.md`; the `xpost` frame stays in the engine. The issue title stays
+  `[13. Truyện 2ch gia đình B]` (the account's label).
 - **Channel 14 became harsh truths over Shōwa caricatures the same day** (the owner pasted a script of the script side,
   「優しい人ほど一生貧乏な残酷な理由3選」, asked which of 4, 6, 8, 12, 13, 14 fits it, then sent the Japanese short
   「なぜ低学歴ほど金持ちになるのか残酷すぎる理由」 with "làm dạng này đc ko, hình ảnh này là kiểu gì, mà ng nhật rất thích",
@@ -102,8 +98,8 @@ in the list of one account, so the numbers are sure.
   the script side opens is still built (coordination rule 1), after those of the six.
 - **What each of the six needs before its first video** (9/12/2026): 4, nothing (NASA/ESA pictures Claude searches, the
   `uchu` frame fixed on 9/12/2026; its first video, #199, built on the owner's own script of 9/12/2026, 82 s);
-  6, nothing (archive pictures Claude searches, the `kiroku` frame); 8, nothing (the frame `PersonFrame.tsx` of the remix repo; no sheet of pictures waits for the owner since 11/12/2026, and the five picture rules of 12/12/2026 in the first section of `CLAUDE.md` there); 13, nothing (the `xpost` frame,
-  fixed on 9/12/2026, illustrations Claude searches); 12, nothing in the machine — its frame works, and its trial
+  6, nothing (archive pictures Claude searches, the `kiroku` frame); 8, nothing (the frame `PersonFrame.tsx` of the remix repo; no sheet of pictures waits for the owner since 11/12/2026, and the five picture rules of 12/12/2026 in the first section of `CLAUDE.md` there); 13, nothing (the `ikimono` frame,
+  fixed on 12/12/2026, real photographs and footage Claude searches); 12, nothing in the machine — its frame works, and its trial
   of 8/12/2026 still waits for the owner's word, so the first video is built as the trial looks; 14, nothing in the
   machine (the `fushi` frame, fixed on 9/12/2026), but its pictures are drawn for each story: Claude writes their
   prompts from the approved script, the owner has ChatGPT draw them (the block "`fushi` — channel 14").
@@ -220,18 +216,19 @@ hai, làm 昭和の物語 đi".
 | 10 | `[10. Review hoạt hình B]` to compare with 5 | news | as 5 | cuts of the video the owner sends |
 | 11 | `[11. Review phim B]` crime films, true stories | news | as 2 | cuts of the video the owner sends |
 | 12 | `[12. Truyện 2ch gia đình A]` (the account stays in beta) | news | **`2ch`** (new) | the board is drawn; illustrations when someone supplies them |
-| 13 | `[13. Truyện 2ch gia đình B]` since 9/12/2026: a story told in the first person as a long post, no ceiling of length (11/12/2026) | news | **`xpost`** (9/12/2026) | the post drawn by the machine, and pictures that pop in with their line (illustrations Claude searches) |
+| 13 | `[13. Truyện 2ch gia đình B]` (the account's label) since 12/12/2026: strange creatures (生き物の不思議) | news | **`ikimono`** (fixed 12/12/2026) | real photographs and real footage Claude searches (Commons, NOAA, the aquariums), comparisons Claude draws in code (`tools/ikimono_thuoc.py`); no AI picture |
 | 14 | `[14. Tình huống 60 giây]` (the account's label) since 9/12/2026: harsh truths about money and people, 「…残酷な理由3選」 | news | **`fushi`** (fixed 9/12/2026) | pictures drawn for the story in the style of a 1970s Shōwa caricature (ChatGPT, from Claude's prompts), a white cover |
 
 - **The three new frames were shown to the owner as trials on 8/12/2026** (`2026-12-08-thu-bbs-3man`,
   `2026-12-08-thu-2ch-gibo`, `2026-12-08-thu-countdown-shuden`, made from the script side's own sample scripts) and wait
   for the owner's word ("dựng bản thử ngắn cho tao duyệt khung trước"). What the owner changes on them is written here.
   The `xpost` frame of channel 13 and the `fushi` frame of channel 14 were shown the same way on 9/12/2026, and fixed
-  the same day; `countdown` went with channel 14's old kind.
+  the same day; `countdown` went with channel 14's old kind. The `ikimono` frame of channel 13 was shown on a
+  16-second trial on 12/12/2026 and fixed the same day; `xpost` went with channel 13's old kind.
 - **The channel check** (`tools/video_issue.py`): the issue's title gives the channel. The seals, frames and first-line
   words that told the kinds of 4–5/12/2026 apart were taken out on 8/12/2026 (the owner: "khi bên kịch bản mở phiếu mới
   không bị máy chặn lỗi WRONG CHANNEL"). What is still held: channel 1 carries one of its three seals; `bbs` is 7's,
-  `2ch` 12's, `xpost` 13's, `fushi` 14's, `showa` 9's, `kiroku` 6's, `uchu` 4's; a story of channel 8 is a `doodle` story of the remix repo; a
+  `2ch` 12's, `ikimono` 13's (and `xpost`, for the issues opened before 12/12/2026), `fushi` 14's, `showa` 9's, `kiroku` 6's, `uchu` 4's; a story of channel 8 is a `doodle` story of the remix repo; a
   story stands in the table of its own channel in `DA-LAM.md`. The pairs (3 and 4, 5 and 10, 2 and 11) make
   the same kind and are not told apart by the machine: the number in the issue's title is the account. An issue opened
   under an older name of its channel (`[7. Hậu trường Hoàng gia Nhật]`) is of the old kind: only its table is compared.
@@ -658,61 +655,77 @@ common rules hold beside them. What the script side pushes (no searches, picture
   in code, **the model video of 11/12/2026**, `stories/2026-12-11-thu-uchu-taiyo-nashi.json` (67.6 s; kicker
   「もしもの宇宙」; Satie's Gymnopédie No.3 at 0.7).
 
-**`xpost` — channel 13 (fixed on 9/12/2026).** A white page: the title of the post big and black on top, there from
-the first frame; under it the story as a long post, its words flowing in as the voice reads them; under the post the
-picture of the line being read, in a card with rounded corners; under the card the row of counts (replies, reposts,
-likes, bookmarks). Made after the owner's sample and fixed on the trial `2026-12-09-thu-xpost-anh` (owner: "Chốt, cho
-ảnh chuyển động nhẹ, kiểu phóng to ấy"). **These lines are the whole of channel 13's own rules**; the common rules
-hold beside them. What the script side pushes (no searches, no pictures, no music: Claude adds them):
+**`ikimono` — channel 13 (fixed on 12/12/2026).** Strange creatures of the real world (生き物の不思議), told over real
+photographs and real footage: **no AI picture on this channel** (owner, 12/12/2026, after a trial of `xpost` with
+pictures ChatGPT drew: "đổi nội dung cho kênh này ( k dùng ảnh AI nữa )"; then "ko đc trùng với các kênh khác" and
+"chọn chủ đề thì phải nghĩ xem hình ảnh lam fnhuw nào mới đc chứ"; asked which topic suits the Japanese, Claude proposed
+strange creatures for their pictures, the owner: "ok chốt , bây giờ nghiên cứu xem phần hình ảnh nên làm như nào"; of
+Claude's four points on the pictures, "có , chốt , dựng thử 15s cho kênh 13"; of the trial, "chốt kênh 13"). **These
+lines are the whole of channel 13's own rules**; the common rules hold beside them, but common rule 14 (AI pictures
+allowed) does not. The issue title stays `[13. Truyện 2ch gia đình B]` (the account's label). The model is the trial
+`stories/2026-12-12-thu-ikimono-guso.json` (16 s; its five lines are a placeholder Claude wrote for the trial only,
+the script side writes the real scripts).
+- **The look** (`news/render.py`, `STYLES["ikimono"]`: the `uchu` frame underneath): the story's `kicker` in a green
+  tag at the top left (「生き物の不思議」); **a big white label at the top** (from y 318, mincho, 2 rows at most, the
+  `keywords` in yellow): the `"note"` of the picture on screen (24 characters at most; about 10 a row at the largest
+  size), which changes with the picture: the creature's name, a figure, a place (「ダイオウグソクムシ」, 「体長 約50cm」,
+  「水深816m」, 「鳥羽水族館（三重）」), or the scene's `value`; **the picture or the clip in a 3:2 window in the middle**
+  (960×640 at (60, 540), rounded, a thin light rule and a shadow) **over its own copy blurred and darkened**, which
+  fills the frame; the captions under the window (about y 1310), white mincho with a dark outline, the `keywords` in
+  yellow; the hook (`"quote": true`) big under the window instead of its caption (about y 1360, 3 rows at most);
+  under y 1500 nothing (the app's own text). A scene without a picture shows its `value` (else its `label`) big on a
+  dark green page.
+- What the script side pushes (no searches, pictures, notes or music: Claude adds them):
 ```json
-{"title": "…", "date": "2026-12-10", "stage": "script", "issue": 205, "style": "xpost",
- "masthead": "亡くなった同級生を41人目の卒業生にした話",
+{"title": "…", "date": "2026-12-13", "stage": "script", "issue": 210, "style": "ikimono",
+ "kicker": "生き物の不思議", "keywords": ["5年以上", "50センチ", "一度もエサを"],
  "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}, "voice": 2.4,
  "fx": {"motion": true, "text": true, "enhance": true},
  "scenes": [
-  {"lines": [
-    "修学旅行の帰りのバスで、先生が突然こう言った。",
-    "「この中に卒業できない人がいます」",
-    "高3の10月。沖縄への修学旅行、その最終日だった。空港へ向かう高速道路の上。"]},
-  {"lines": ["バスが静まり返った。全員の眠気が一瞬で消えた。", "「え、誰？」", "「俺か？」"]}]}
+  {"label": "絶食", "headline": "何も食べない生き物", "lines": [
+    {"text": "5年以上、何も食べずに生き続けた生き物がいます。", "quote": true}]},
+  {"label": "深海", "headline": "深海に暮らす", "lines": ["深海に暮らす、ダイオウグソクムシです。"]},
+  {"label": "大きさ", "value": "体長 約50cm", "headline": "体長50センチ", "lines": ["体長は、なんと50センチ近くにもなります。"]}]}
 ```
-- **The kind**: a story of ordinary people told in the first person (私) as a post, as the sample.
-- `masthead`: the title of the post, 45 characters at most (the sample's 「…した話」), at 72 px on two rows (smaller on
-  three when longer). **It is not read**: the voice starts at the first line, which is still the hook (common rule 12).
-- **Every line is a paragraph** (a blank between two lines); **every sentence of a line** (cut after 。！？ and what
-  closes on them, never inside 「」) stands on a row of its own; a sentence wider than a row (900 px, about 19
-  characters at 46 px) is cut after a 、 where that takes no more rows, else between BudouX phrases. So sentences that
-  belong together share a line, a spoken 「…」 has a line of its own, as in the sample.
-- **The words come in as they are read** (owner: "đọc đến đâu chữ hiện đến đây"): they flow in from left to right at
-  the very pace of the voice (the marks of the captions; where the voice pauses they wait) under a soft edge about a
-  character wide (`wipe` in `news/xpost.py`), the first line too. Not a phrase at a time: that looked jerky (owner:
-  "trông giật cục quá").
-- **A scene is one post of the thread**: a new scene clears the page and brings new counts. A page holds about 6 rows
-  (the card takes the rest); a scene that does not fit goes on to a new page by itself, at a line. The counts are
-  drawn for the look of the frame (seeded by the story's title: the same story always gets the same numbers); no
-  name, no handle, no logo of a network.
-- **The pictures, in every video** (owner: "m có thể cho 1 hình ảnh phù hợp với câu nói nhảy ra đc k"): Claude adds
-  them, a new one every 3–5 seconds or so, on a line that brings a new moment, person or feeling (about 16–20 in a
-  64-second video, up to 10 a scene, none twice; the picture rules of the first section hold). Each names the line of
-  its scene it goes with, `{"pick": "1-1", "line": 0, "fit": "contain", "focus": [0.5, 0.3]}` (lines counted from 0,
-  one picture a line at most; without `line` the pictures of a scene share its lines in order). **What they are**: the
-  stories are of ordinary people, so no photograph of a real private person, least of all a pupil: illustrations
-  (the trial: いらすとや, whose copies come on a black ground: `tools/white_ground.py` makes it white) or photographs
-  of things and places.
-- **How a picture moves** (owner: "cho ảnh chuyển động nhẹ, kiểu phóng to ấy"): it pops in (scale from 0.55 with a
-  little overshoot, 0.38 s) when the voice reaches its line, the one before fading out under it, then closes in at an
-  even pace (4 % a second, 6–15 % over its time) around its `focus` (give one that keeps the faces) until the next one
-  replaces it. The picture of the first line is there from the first frame. The card is at most 900×440, centred on
-  the post: `"fit": "contain"` shows the whole picture, the default cuts it around its `focus`.
-- **The length: no ceiling, the script built word for word** (owner, 11/12/2026: Claude measured the script of
-  「毎週月曜、僕から500円を奪い続けた鬼教師の話」 at 158 s and asked whether the script side cuts it to 61–65 s or channel
-  13 makes long videos like its sample of 197 s; the owner: "Giữ nguyên, dựng đi"). `python -m news` and
-  `tools/readings.py` hold no ceiling for an `xpost` story; the floor of 61 s (common rule 2) stays. A long video takes
-  as many pictures as its length asks (a new one every 3–5 s: about 40 for 158 s). First long video: issue #204,
-  `stories/2026-12-11-sensei-500en.json`.
-- No `who`, no `kicker`, `headline`, `label`. `keywords` optional, in red. Gentle piano at 0.7, as the sample.
-- The layout: the title from y 230; the post from 48 px under it, left 84, 900 wide (the app's buttons stand on the
-  right); the card from y 966 to 1406; the counts at y 1462; under 1500 the page stays empty for the app's own text.
+- **The kind** (Claude's proposal, chosen by the owner; the writing is the script side's): one real creature a video —
+  an animal, a deep-sea creature, an insect, a microbe — whose body or life is strange, told with its true figures;
+  **only a creature that has real photographs and real footage** (the owner: the topic is chosen with its pictures in
+  mind): the deep sea has NOAA's footage, which is in the public domain; a creature of Japan's aquariums has their
+  photographs. Not channel 4's space, not channel 9's 「…3選」 of hidden Japan, not channel 6's history.
+- **The length**: at least 61 s (common rule 2), no ceiling (common rule 3).
+- **The words on screen** (the script's): `kicker`; `keywords` (yellow), the figures and the strong words, **not the
+  creature's name** (a name in it turns its whole label yellow); the hook `"quote": true`; a scene's `value` (its one
+  figure) stands at the top for the whole scene, and its pictures then carry no `note` (`python -m news.custom`
+  refuses both in one scene, as in `uchu`). `headline` and `label` are not shown (kept for the lists). Names the
+  voice reads wrongly get a `say`.
+- **The pictures** (Claude's four points, approved by the owner on 12/12/2026):
+  1. **Real photographs, 15–20 in a 64-second video, each at most 5 seconds and showing what its words say, none twice;
+     and 2–4 real clips** (NOAA's ROV footage of the deep sea, the `video:` search of Commons, the aquariums' own
+     footage), cut with ffmpeg to the moment that fits (`ffmpeg -ss <start> -i <clip> -t <seconds> -an`), kept as
+     `stories/media/<story>/<name>.mp4` and picked as `file:` with `"move": "hold"` (they move by themselves). Two
+     clips of Commons can be the same footage under two names (the trial: `Bathynomus giganteus.webm` and the ROV clip
+     at 816 m): one of them only.
+  2. **Comparisons drawn in code** where a size or a figure is told: `python tools/ikimono_thuoc.py <picture> <out.mp4>
+     --cm 50 --seconds <time on screen + 0.5>` lays the creature, cut out of a dark ground (a museum specimen on black),
+     on a dark green page and draws a yellow ruler under it counting to the figure (the trial's 「体長 約50cm」). Kept
+     and picked as a clip, with `<name>.credit.txt` 「コードで描いた比較（写真: <its credit>）」.
+  3. **The right species, checked on the page of every pick** (common rule 19): the `wiki:` search of a creature mixes
+     in others (the trial's: a crab, a fish), and a web picture of the same look can be another species (the trial: a
+     photograph of 「エノスイグソクムシ」, a new species of the same genus, was found for the giant isopod and left out).
+  4. **Live animals before specimens**; a museum specimen where it shows best (a face in close-up, the ruler); **no
+     words, logo or watermark in the picture** (an aquarium's 「©TOBA AQUARIUM」 in a corner is cut off:
+     `05-toba.jpg` of the trial lost its foot); **no gore, no animal killed or eaten, no dead animal shown as such**
+     (the TikTok feed, as channel 6's rule); a person in a picture (a keeper, a scientist holding the animal) only
+     with the face away or out of the window (`tools/mask_faces.py` else).
+  The first picture, at 0.0 s, is the creature itself, sharp, its face or its whole body (coordination rule 2a).
+  Every picture moves (`push-in`, `pan-right`, `pull-back`, a `focus` on the creature) except the clips.
+- **The searches**, for each creature: `wiki:<its Japanese name>`, `video:<its Latin name>`, `web:<Japanese name> 水族館
+  => <wish>`, `web:<English name> => <wish>`; the find-only story `stories/2026-12-12-thu-ikimono-anh.json` tried them
+  on three creatures (the giant isopod: about 15 good photographs, some of 4288×2848, and NOAA clips of 854×480; the
+  tardigrade: micrographs and two clips of 1706×960; the naked mole-rat: few free photographs, Japanese zoos' on the
+  web). Each pick is credited in `<name>.credit.txt` when it is kept as `file:` (the author or agency and the licence).
+- **Music**: Satie's Gymnopédie No.3 at 0.7, as the trial (`music:file:stories/media/music/satie-gymnopedie-3.mp3`).
+- **The caption** (the script side's): as every channel's; hashtags with `#生き物 #深海` or the like and `#shorts`.
 
 **The video channels — 2, 3, 5, 10, 11** (channel 6 left them on 9/12/2026: `kiroku` above; channel 4 the same day:
 `uchu` above). The usual story file with `"style": "band"` (`"full"` when the source
@@ -1107,7 +1120,8 @@ deleted (common rule 18).
 | --- | --- | --- | --- | --- |
 | 1 (blocks 1 and 7H) | `[1. Hoàng gia Nhật trước Reiwa]` | `皇室の物語`, `皇室の話題`, `皇室秘話` (one of them, held by the machine) | 1.25, 0.05, 0.15 | the owner's flute, 0.7 |
 | 9 (block 9) | `[9. Chuyện thật ít người biết 3選]` | none on screen (`showa`) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
-| 7 (`bbs`), 12 (`2ch`), 13 (`xpost`) | `[7. Truyện bảng tin]`, `[12. Truyện 2ch gia đình A]`, `[13. Truyện 2ch gia đình B]` | the board's name or tag, the script's (none in `xpost`) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 7 (`bbs`), 12 (`2ch`) | `[7. Truyện bảng tin]`, `[12. Truyện 2ch gia đình A]` | the board's name or tag, the script's | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 13 (`ikimono`) | `[13. Truyện 2ch gia đình B]` | the script's `kicker` (「生き物の不思議」), in a green tag at the top left | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 14 (`fushi`) | `[14. Tình huống 60 giây]` | the script's `kicker` (「残酷な理由3選」), big under the title on the cover | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 6 (`kiroku`) | `[6. Thế chiến 2]` | the script's `kicker`, small in gold on the title card | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 4 (`uchu`) | `[4. Sao Nhật B]` | the script's `kicker`, in a purple tag at the top left | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
@@ -1433,10 +1447,14 @@ views in 1 day**; market Shorts hit `459K–4.05M`).
   - **3/12/2026** (`stories/2026-12-03-maboroshi-minzoku.json`, #157, 63.2 s — 4,046 views in 1 day).
 - Its issues: `python tools/video_issue.py 9 …` (title `[9. Nhật Bản bị lãng quên] …`). The pre-4/12 goods rankings are stopped.
 
-### The stopped kinds (4/12/2026, 8/12/2026 and 9/12/2026)
+### The stopped kinds (4/12/2026, 8/12/2026, 9/12/2026 and 12/12/2026)
 Their rules were taken out of this file (owner, 4/12/2026: "các kênh cũ k hiệu quả thì xoá đi"), and none of them is
 made unless the owner brings it back. Their videos stay in `DA-LAM.md` (so that no story is told twice), their stories
 in `stories/`, their frames in the engine.
+- **Stopped on 12/12/2026**: channel 13's stories told in the first person as a long post, in the `xpost` frame
+  (owner: "đổi nội dung cho kênh này ( k dùng ảnh AI nữa )"; channel 13 makes `ikimono` since). One video, #204
+  `2026-12-11-sensei-500en`, and the trials `2026-12-09-thu-xpost-41nin`, `2026-12-09-thu-xpost-anh`. Its block:
+  `git show c28bf82:CLAUDE.md`.
 - **Stopped on 9/12/2026**: channel 14's 60-second situations under a clock, in the `countdown` frame (owner: "đẩy lên
   nhánh main thay cho luật cũ, xoá luật cũ đi đừng để chồng chéo"; channel 14 makes `fushi` since). No video of it was
   made, only the trial `2026-12-08-thu-countdown-shuden`. Its block: `git show fa15c68:CLAUDE.md`.
@@ -1565,7 +1583,7 @@ videos by their frame and by the name in the seal:
   carries): the two board frames are drawn by `news/talk.py` (the page, the posts as cards, the board moving up for the
   newest post, the narrator's rows under it; `news/render.py` calls it where it draws the captions of the other frames),
   and `countdown` (its kind stopped on 9/12/2026) is the `sengoku` frame with a clock (`draw_clock`, `clock_plan` in
-  `news/render.py`). `tools/encode_test.py` encodes all three. `"style": "xpost"` (9/12/2026, channel 13) is drawn by `news/xpost.py`,
+  `news/render.py`). `tools/encode_test.py` encodes all three. `"style": "xpost"` (9/12/2026, channel 13 until 12/12/2026) is drawn by `news/xpost.py`,
   which answers the same calls as `news/talk.py` (`board_frame()` in `news/render.py` picks the module); encoded too.
 - `"style": "kiroku"` (9/12/2026, channel 6; "What the script side pushes" says what a story carries): the `nazo`
   frame underneath (`layout` "nazo", flag `kiroku`); `kiroku_layout`, `kiroku_title`, `kiroku_card`, `kiroku_grade`,
@@ -1587,6 +1605,12 @@ videos by their frame and by the name in the seal:
   sky (cut out as discs), `tools/uchu_anim/` (Remotion) draws its animations (`README.md` there: `clips.py` gives
   every clip its length from the voice and renders it, `prep_earth.py` and `src/earth.ts` draw the Earth from the
   maps kept in the folder). `tools/encode_test.py` encodes it.
+- `"style": "ikimono"` (12/12/2026, channel 13; its block in the first section says what a story carries): the `uchu`
+  frame underneath (`layout` "nazo", flags `uchu` and `ikimono`): the tag, the big label of a picture's note, the
+  captions and the hook of `uchu`, in green and yellow (`uchu_mark`), placed by `IKIMONO_*` in `news/render.py`;
+  `Scene.framed` shoots every picture at 1080×720 (`IKIMONO_SHOT`) and `ikimono_plate` sets it in the rounded window
+  over its blurred copy; `ikimono_page` is the page of a scene without a picture. `tools/ikimono_thuoc.py` draws the
+  ruler. `tools/encode_test.py` encodes it.
 - `"style": "fushi"` (9/12/2026, channel 14; "What the script side pushes" says what a story carries): the `nazo` frame
   underneath (`layout` "nazo", flag `fushi`), its own typeface (`fushi_face`, used by `font()` whatever the story's
   `fx`); `fushi_layout` and `fushi_cover` (the white page of the first scene, its picture in the band from

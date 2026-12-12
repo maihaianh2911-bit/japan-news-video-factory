@@ -90,10 +90,11 @@ Tự dựng, khung `2ch` (kênh ở lại beta). Đọc cả bảng kênh 13 (ng
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-### Kênh 13 — Truyện 2ch gia đình B (tên tài khoản; từ 9/12/2026: truyện tự kể như một bài đăng dài) (1 video)
+### Kênh 13 — Truyện 2ch gia đình B (tên tài khoản; từ 12/12/2026: sinh vật kỳ lạ 生き物の不思議) (1 video)
 
-Từ 9/12/2026 (chủ kênh gửi video mẫu 「亡くなった同級生を41人目の卒業生にした話」, Claude chọn kênh 13): người trong chuyện
-tự kể (私), chữ đen trên nền trắng như một bài đăng, khung `xpost`. Đọc cả bảng kênh 12.
+Từ 12/12/2026: mỗi video một con vật có thật, ảnh và video thật, khung `ikimono` (chủ kênh: "chốt kênh 13"). Con vật đã
+kể thì không kể lại. Từ 9/12 đến 12/12/2026 kênh làm truyện tự kể (私) như một bài đăng dài, khung `xpost` (đã dừng):
+video của dạng đó vẫn ghi dưới đây.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -448,4 +449,4 @@ _Chưa có video nào._
 ## Bản thử, bản mẫu (không tính là video)
 
 `2026-12-08-thu-bbs-3man`, `2026-12-08-thu-2ch-gibo`, `2026-12-08-thu-countdown-shuden` (bản thử 3 khung mới, 8/12/2026),
-`2026-12-09-thu-xpost-41nin` (bản thử khung `xpost` của kênh 13, 9/12/2026, chữ của video mẫu chủ kênh gửi), `2026-12-09-thu-xpost-anh` (bản thử thứ hai, được chủ kênh chốt: chữ hiện theo giọng, mỗi câu một tranh nhảy ra), #1 日銀が利上げ, `2026-11-25-test-voice-himari`, `2026-11-25-test-voice-no7`, `2026-11-25-test-voice-samples`, `mau-boj`
+`2026-12-09-thu-xpost-41nin` (bản thử khung `xpost` của kênh 13, 9/12/2026, chữ của video mẫu chủ kênh gửi), `2026-12-09-thu-xpost-anh` (bản thử thứ hai, được chủ kênh chốt: chữ hiện theo giọng, mỗi câu một tranh nhảy ra), `2026-12-12-thu-ikimono-anh` (kênh 13, chỉ tìm ảnh 3 con vật, không dựng), `2026-12-12-thu-ikimono-guso` (bản thử khung `ikimono` của kênh 13, 16 giây, con ダイオウグソクムシ, được chủ kênh chốt), #1 日銀が利上げ, `2026-11-25-test-voice-himari`, `2026-11-25-test-voice-no7`, `2026-11-25-test-voice-samples`, `mau-boj`
