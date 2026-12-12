@@ -1,0 +1,59 @@
+{
+ "title": "生き物チャンネルの画像テスト（クマムシ・ハダカデバネズミ・ダイオウグソクムシ）",
+ "date": "2026-12-12",
+ "stage": "find",
+ "trial": true,
+ "style": "full",
+ "kicker": "生き物の不思議",
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "voice": 2.4,
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "wiki:クマムシ",
+  "video:Tardigrade",
+  "web:クマムシ 顕微鏡 写真 => a tardigrade under a microscope",
+  "web:tardigrade electron microscope => a tardigrade seen under an electron microscope",
+  "wiki:ハダカデバネズミ",
+  "video:Naked mole-rat",
+  "web:ハダカデバネズミ 動物園 => naked mole rats in a zoo tunnel",
+  "web:naked mole rat colony => a group of naked mole rats in a burrow",
+  "wiki:ダイオウグソクムシ",
+  "video:Bathynomus",
+  "web:ダイオウグソクムシ 水族館 => a giant isopod in an aquarium",
+  "web:giant isopod deep sea => a giant isopod on the deep sea floor",
+  "video:NOAA Okeanos Explorer deep sea"
+ ],
+ "scenes": [
+  {
+   "label": "クマムシ",
+   "headline": "クマムシ",
+   "lines": [
+    "クマムシは、宇宙空間でも生き延びた生き物です。"
+   ]
+  },
+  {
+   "label": "ハダカデバネズミ",
+   "headline": "ハダカデバネズミ",
+   "lines": [
+    "ハダカデバネズミは、ほとんど年をとらないネズミです。"
+   ]
+  },
+  {
+   "label": "ダイオウグソクムシ",
+   "headline": "ダイオウグソクムシ",
+   "lines": [
+    "ダイオウグソクムシは、5年間何も食べずに生きた深海の生き物です。"
+   ]
+  }
+ ]
+}
