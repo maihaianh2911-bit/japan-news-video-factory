@@ -58,7 +58,7 @@ Mọi video đọc bằng một giọng nam 青山龍星; các nhân vật đư�
 | 3 | Sao Nhật A | news | `band` hoặc `magazine` (nguồn dọc: `full`) | đoạn cắt từ video chủ kênh gửi |
 | 4 | Sao Nhật B (tên tài khoản; từ 9/12/2026 làm khoa học vũ trụ) | news | `uchu` (mục 3.8, chốt 9/12/2026) | ảnh NASA/ESA, ảnh thật Claude tìm; ảnh so sánh và hoạt hình Claude làm bằng code (kịch bản "nếu… thì sao": vẽ bằng code là chính) |
 | 5 | Review hoạt hình A | news | `band` (nguồn dọc: `full`) | đoạn cắt từ video chủ kênh gửi |
-| 6 | Thế chiến 2 (tên tài khoản; từ 9/12/2026 làm tài liệu lịch sử) | news | `kiroku` (mục 3.7) | ảnh tư liệu thật Claude tìm |
+| 6 | Thế chiến 2 (tên tài khoản; từ 9/12/2026 làm tài liệu lịch sử) | news | `kiroku` (mục 3.7; ảnh trong ô vuông 1:1, tiêu đề trên đầu từ 12/12/2026) | ảnh tư liệu thật Claude tìm |
 | 7 | Truyện bảng tin | news | `bbs` | máy tự vẽ bảng tin |
 | 8 | Chuyện người nổi tiếng thế giới (từ 9/12/2026) | **remix** | (file riêng, mục 3.6) | ảnh thật của người đó, Claude tìm |
 | 9 | Chuyện thật ít người biết 3選 | news | `showa` | ảnh thật Claude tìm |
@@ -248,7 +248,7 @@ Kênh 1 (giữ nguyên như trước): file như phần chung, mỗi cảnh có 
 `"kicker": "皇室の物語"` hoặc `"皇室の話題"` hoặc `"皇室秘話"`, và `fx` đủ 5 mục
 (`motion`, `depth`, `text`, `face`, `enhance`).
 
-### 3.7 Kênh 6 — `kiroku` (tài liệu lịch sử trầm tĩnh, từ 9/12/2026)
+### 3.7 Kênh 6 — `kiroku` (tài liệu lịch sử trầm tĩnh, từ 9/12/2026; ảnh trong ô vuông 1:1 và tiêu đề trên đầu từ 12/12/2026)
 
 Chủ kênh gửi video mẫu 「10分でわかる満州国」 (10 phút, giọng trầm, ảnh tư liệu, ô năm ở góc, nhãn đỏ, phụ đề trong hộp
 tối) và nói: *"dựng kiểu này nhưng nhanh hơn, thế này lâu quá, bỏ luật dựng cũ"*. Kênh 6 bỏ dạng cũ (đoạn cắt từ
@@ -261,7 +261,7 @@ giây trở lên, không giới hạn trên** (chủ kênh, 11/12/2026: *"Trên 
  "kicker": "日本で最後の内戦", "masthead": "西南戦争",
  "keywords": ["西郷隆盛", "賊軍", "32万発"],
  "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}, "voice": 2.4,
- "fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance": true},
+ "fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance": true, "gentle": true, "window": true},
  "scenes": [
   {"label": "西南戦争", "era": "1877", "headline": "なぜ英雄は、\n賊軍の将となったのか", "lines": [
     "1877年、日本で最後の内戦が起こりました。", "西南戦争。"]},
@@ -270,13 +270,23 @@ giây trở lên, không giới hạn trên** (chủ kênh, 11/12/2026: *"Trên 
    "headline": "17昼夜の激戦", "lines": ["政府軍が1日に撃った弾は、およそ32万発。"]}]}
 ```
 
+- **Từ 12/12/2026 mọi ảnh nằm trong một ô vuông 1:1, dưới tiêu đề của video** (chủ kênh, khi ảnh tư liệu ngang bị
+  khung dọc cắt mất hai bên: *"Hay cho to lên nhưng k cho tràn viền, kiểu khung 1 1 ấy, xong có tí nền"*, rồi *"có thể
+  làm 1 cái tiêu đề trên đầu video đc k"* và *"ổn, đưa lên đi"*; video mẫu: bản thử
+  `stories/2026-12-12-thu-kiroku-mado.json`). Bên kịch bản chỉ cần hai việc:
+  1. **`fx` có thêm `"gentle": true, "window": true`** như ví dụ trên (quên thì Claude thêm);
+  2. **`headline` của cảnh 1 (câu hỏi trên thẻ tiêu đề) cũng là tiêu đề đứng trên đầu video suốt cả video**, sau khi thẻ
+     tiêu đề đi: nên viết **tối đa 2 dòng, mỗi dòng khoảng 15 chữ** (`\n` để xuống dòng; từ có trong `keywords` tô đỏ).
+  Phần còn lại Claude lo: ảnh được đặt trong ô vuông viền vàng giữa màn hình, nền phía sau là chính ảnh đó làm mờ và
+  tối; ô năm ở góc trên bên phải của ô vuông; nhãn đỏ, tên ảnh và phụ đề nằm dưới ô vuông. Thẻ tiêu đề (khoảng 5 giây
+  đầu) và cảnh tổng kết "3 lý do" vẫn tràn cả màn hình như trước. Các video làm trước ngày 12/12/2026 giữ nguyên.
 - **Cảnh 1 là thẻ tiêu đề**, hiện ngay từ khung hình đầu: `headline` là câu hỏi của video (2 dòng, xuống dòng bằng
   `\n`; từ nào có trong `keywords` thì tô đỏ), `kicker` là dòng vàng nhỏ (tối đa khoảng 10 chữ), `masthead` là tên
   sự kiện viết rất to (tối đa 12 chữ), `era` là năm, viết giãn chữ màu vàng dưới tên. Cảnh 1 không cần `"quote"`.
   **Từ bản thử 11/12/2026** thẻ tiêu đề chỉ đứng khoảng 5 giây đầu rồi nhường chỗ cho khung thường (ô năm, ảnh, phụ
   đề), dù cảnh 1 dài bao nhiêu câu; cảnh 1 ngắn dưới 7 giây thì thẻ đứng đến hết cảnh. Bên kịch bản không phải đổi gì.
-- **Mỗi cảnh sau**: `era` (năm hoặc tháng, hiện trong ô viền vàng ở góc phải trên), `headline` (nhãn đỏ giữa màn
-  hình, ngắn: khoảng 14 chữ một dòng, tối đa 2 dòng), `lines` (1–3 câu: cảnh ngắn thì ảnh đổi nhanh).
+- **Mỗi cảnh sau**: `era` (năm hoặc tháng, hiện trong ô viền vàng ở góc phải trên; từ 12/12/2026 ở góc ô vuông),
+  `headline` (nhãn đỏ giữa màn hình, từ 12/12/2026 ở mép dưới ô vuông; ngắn: khoảng 14 chữ một dòng, tối đa 2 dòng), `lines` (1–3 câu: cảnh ngắn thì ảnh đổi nhanh).
 - **Cảnh có `value`** mở bằng một thẻ lớn trong 3 giây đầu (có tiếng "dằn"): `value` là con số (in vàng: `約32万発`)
   hoặc tên sự kiện (in trắng: `城山総攻撃`), `evidence` là dòng vàng nhỏ dưới vạch đỏ (ngày giờ, hoặc con số đó đếm
   cái gì). Sau thẻ thì hiện ô năm và nhãn đỏ. Mỗi video nên có 3–5 cảnh như vậy, đặt ở chỗ có số liệu hoặc mốc lớn.
