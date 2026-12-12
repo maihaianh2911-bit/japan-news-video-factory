@@ -305,8 +305,9 @@ giây trở lên, không giới hạn trên** (chủ kênh, 11/12/2026: *"Trên 
   trận được nhắc tới; khoảng 30 ảnh cho 90 giây, không ảnh nào dùng hai lần), tên
   ảnh in nhỏ ở góc trái (`"note"`, ví dụ `熊本城（1874年）`) và nhạc piano nhẹ.
 - **Bản thử 11/12/2026, `stories/2026-12-11-thu-kiroku-yamato.json`** (chủ kênh, khi Claude nêu 4 điểm có thể làm tốt
-  hơn ở video #203: *"Cả 4, sau đó làm thử 15s"*). Bốn thay đổi đã có trong máy và **đang chờ chủ kênh duyệt trên bản
-  thử**; bên kịch bản không phải viết thêm gì cho chúng:
+  hơn ở video #203: *"Cả 4, sau đó làm thử 15s"*). Bốn thay đổi đã có trong máy và **chủ kênh đã chốt cả
+  bốn ngày 12/12/2026** (*"Chốt cả 4 thay đổi này"*): từ nay là luật của kênh 6; bên kịch bản không phải viết thêm gì
+  cho chúng:
   1. thẻ tiêu đề chỉ đứng khoảng 5 giây (ở trên);
   2. **bản đồ và hình so sánh do Claude vẽ bằng code**, 3–4 đoạn một video, mỗi đoạn tối đa 5 giây, ở chỗ kịch bản
      nói về một nơi, một đường đi hay một con số: bản đồ có đường đi vẽ dần (`chizu`), kích thước rồi khoảng cách cùng
