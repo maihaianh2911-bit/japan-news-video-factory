@@ -213,7 +213,7 @@ hai, làm 昭和の物語 đi".
 | 3 | `[3. Sao Nhật A]` Japanese stars, cut from YouTube videos (the account out of beta) | news | `band` · `magazine`, `full` for a vertical source | cuts of the video the owner sends |
 | 4 | `[4. Sao Nhật B]` (the account's label) since 9/12/2026: a space explainer, at least 60 s, no ceiling | news | **`uchu`** (fixed 9/12/2026) | NASA/ESA/JAXA drawings and photographs, real photographs Claude searches; comparisons and animations Claude makes in code (`tools/space_pair.py`, `tools/uchu_anim/`); a script no photograph can show is drawn in code for the most part (the model video of 11/12/2026) |
 | 5 | `[5. Review hoạt hình A]` anime reviews | news | `band`, `full` | cuts of the video the owner sends |
-| 6 | `[6. Thế chiến 2]` (the account's label) since 9/12/2026: a calm documentary of history, at least 60 s | news | **`kiroku`** (9/12/2026) | real archive pictures Claude searches (`wiki:`, `jps:`, `web:`), each at most 5 s, fitting the words read; maps and figures Claude draws in code (`tools/kiroku_zu.py`, trial of 11/12/2026) |
+| 6 | `[6. Thế chiến 2]` (the account's label) since 9/12/2026: a calm documentary of history, at least 60 s | news | **`kiroku`** (9/12/2026) | real archive pictures Claude searches (`wiki:`, `jps:`, `web:`), each at most 5 s, fitting the words read; maps and figures Claude draws in code (`tools/kiroku_zu.py`, approved 12/12/2026) |
 | 7 | `[7. Truyện bảng tin]` a story told on a thread board | news | **`bbs`** (new) | nothing: the board is drawn by the machine |
 | 8 | `[8. Chuyện người nổi tiếng thế giới]` since 9/12/2026: the true story of a real person known around the world, told in the third person | **remix** | `PersonFrame.tsx` of the `doodle` kit (`doodle/stories/<name>/story.json`) | real photographs of the person, Claude searches |
 | 9 | `[9. Chuyện thật ít người biết 3選]` | news | `showa` (block 9) | real photographs Claude searches |
@@ -396,8 +396,8 @@ unchanged, so that the picture changes with it.)
   sides again. Tried on #202: the whole picture (`"fit": "contain"`) is far smaller and floats on a blur, and was not
   kept. A face the drawing itself cuts at its edge stays cut: that one is drawn again.
 
-**`kiroku` — channel 6 (9/12/2026).** The look of 「10分でわかる満州国」 in the vertical frame, quicker: the archive
-picture fills the screen, a little darker, its corners and its foot in dark navy; the scene's `era` in a small
+**`kiroku` — channel 6 (9/12/2026; the four changes of the trial of 11/12/2026 approved on 12/12/2026).** The look
+of 「10分でわかる満州国」 in the vertical frame, quicker: the archive picture fills the screen, a little darker, its corners and its foot in dark navy; the scene's `era` in a small
 gold-ruled tag at the top right; the scene's `headline` in a red label (about y 1090); what the picture shows, the
 picture's `"note"` (24 characters at most, Claude writes it with the picks: `熊本城（1874年）`), small at the left after
 a gold bar; the captions whole in a dark navy box, bold mincho, the `keywords` in gold (about y 1400, clear of the app's
@@ -432,23 +432,23 @@ hợp với ý"); the video goes back into black at its end.
 ```
 - **The trial of 11/12/2026, `2026-12-11-thu-kiroku-yamato`** (owner, asked what could be better on #203, of Claude's
   four points: "Cả 4, sau đó làm thử 15s"; the trial is about 23 s, as the three sentences of the summary alone take
-  10). The changes are in the engine since that day and **wait for the owner's word on the trial**; what the owner
-  changes on it is written here.
+  10). The changes are in the engine since that day and **were approved on the trial on 12/12/2026** (owner: "Chốt cả
+  4 thay đổi này"): they are channel 6's rules; what the owner changes on them later is written here.
   1. **The title card stays about 5 seconds**, not the whole first scene (17 s on #203): it goes as the voice reaches
      a new line, when one starts within a second and a half of second 5 (`KIROKU_TITLE_SECONDS`), and the first scene
      goes on in the usual frame: the year tag, the pictures with their notes, the captions, no red label (its
      `headline` was the question on the card). An opening scene under 7 seconds keeps the card to its end (#198). The
      first two pictures stand under the card: their faces stay above 0.36 of the height.
   2. **Maps and figures drawn in code, 3–4 a video**, where a place, a route or a figure of the script is told (as
-     channel 4's animations): `python tools/kiroku_zu.py <spec.json> <out.mp4>` (`--at <seconds>` writes one frame to
+     channel 4's animations): `python tools/kiroku_zu.py <spec> <out.mp4>` (`--at <seconds>` writes one frame to
      look at; about 20 s a clip; Python and Pillow, nothing to install). Three kinds: `chizu`, a map (the coast of
      Natural Earth, a route drawn in red as it was made, a red cross where it stops, the way never made in gold
      dashes, the places named); `sunpou`, a size and then a distance at the same scale (the ship's profile under a
      rule that counts to 263 m, then shrunk to its true size beside the 40 km of its guns); `kazu`, a count against
      another (380 planes against none; written, not yet shown to the owner). Each clip at most 5 s, kept as
-     `stories/media/<story>/<name>.mp4` with its spec (`<name>.zu.json`) and `<name>.credit.txt` (the data or the
+     `stories/media/<story>/<name>.mp4` with its spec (`<name>.zu.txt`, JSON inside; not named `.json`: the workflow takes every `.json` under `stories/` for a story and fails on it) and `<name>.credit.txt` (the data or the
      drawing it is made from, then 「コードで描いた…」), asked for as `file:…mp4`, picked with `"move": "hold"` and a
-     `note`. Its content stands in the upper half (y 250–1020), clear of the label, the note and the captions. **The
+     `note`. Its content stands in the upper half (y 250–1020), clear of the label, the note and the captions. (On the trial's first render the name 徳山沖 stood at y 190 beside the year tag: the map was moved down. The tool does not check it: look at a frame with `--at`.) **The
      words on a map are places and dates that are true and checked** (the Yamato sailed from 徳山沖 on 6 April 1945,
      not from 呉; she sank at 30°43′N 128°04′E), a route is drawn roughly and its credit says so (航路は概略), and a
      figure shows the script's own numbers: no comparison the script does not make. The archive pictures stay the

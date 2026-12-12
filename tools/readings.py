@@ -106,6 +106,39 @@ def engine_seconds(text, speaker, speed):
     return total / speed
 
 
+def picture_lengths(scenes, starts, end, real):
+    """"xpost" (channel 13): how long every picture stays, from the line it pops in with to the next picture; a
+    picture over 5 s is named before the render (owner, 12/12/2026, of #204, where three stood 5.4–6.1 s: every
+    picture at most 5 s). The same rule as the frame (news/xpost.py): a picture comes in as the voice reaches its
+    line ("line", or the lines of the scene shared in order), and stays until the next one comes."""
+    which = 1 if real else 0
+    shown = []
+    for number, scene in enumerate(scenes):
+        picks = scene.get("photo") or []
+        picks = [picks] if isinstance(picks, (str, dict)) else picks
+        count = len(scene.get("lines") or [])
+        for order, pick in enumerate(picks):
+            pick = {"pick": pick} if isinstance(pick, str) else pick
+            line = pick.get("line", order * count // max(1, len(picks)))
+            line = min(line, count - 1)
+            start = starts[number, line][which] if (number, line) in starts else None
+            if start is not None:
+                shown.append((0.0 if start <= 0.12 else start, number + 1, pick.get("pick", "?")))
+    if not shown:
+        return
+    shown.sort()
+    longest = 5.0 if real else 4.7   # an estimate can come out a few tenths longer
+    over = []
+    for (start, scene, pick), after in zip(shown, shown[1:] + [(end[which], 0, "")]):
+        if after[0] - start > longest:
+            over.append(f"{pick} (scene {scene}, {start:.1f}–{after[0]:.1f} s: {after[0] - start:.1f} s)")
+    print(f"{len(shown)} pictures, {sum(after[0] - start for (start, _, _), after in zip(shown, shown[1:] + [(end[which], 0, '')])) / len(shown):.1f} s each on average")
+    if over:
+        print(f"warning: {len(over)} picture(s) {'over 5 s' if real else 'near or over 5 s'} (every picture at most "
+              f"5 s): give the line a picture of its own, or move a picture to an earlier or later line: "
+              + "; ".join(over))
+
+
 def main(path):
     try:
         import pyopenjtalk
@@ -119,9 +152,11 @@ def main(path):
     speaker = engine_speaker()
     seconds = measured = 0.0
     moras = pauses = lines = 0
+    starts = {}   # (scene, line) → when the voice reaches it: the estimate, and the engine's measure when there is one
     for number, scene in enumerate(scenes, 1):
         print(f"\n{number}. {scene.get('label', '')}")
-        for line in scene.get("lines") or []:
+        for index, line in enumerate(scene.get("lines") or []):
+            starts[number - 1, index] = (seconds, measured)
             if isinstance(line, dict) and line.get("sound"):   # the source's own sound: its real length
                 length = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of",
                                                "csv=p=0", line["sound"]], capture_output=True, text=True,
@@ -156,6 +191,8 @@ def main(path):
     else:
         print("(no voice engine in this session: `bash tools/voicevox_session.sh` starts one, and the length is "
               "then measured instead of estimated)")
+    if story.get("style") == "xpost":
+        picture_lengths(scenes, starts, (seconds, measured), speaker is not None)
     if '"speaker"' in Path(path).read_text(encoding="utf-8"):
         print(f'note: "speaker" is not read: every video is read by {DEFAULT_VOICE} (owner, 27/11/2026); leave the key out')
     # "kiroku" (channel 6's documentary, owner 9/12/2026: "bỏ luật dựng cũ"): about 90–100 s instead of 61–65 s
