@@ -1,5 +1,5 @@
 {"title": "5年以上、何も食べずに生きたダイオウグソクムシ（枠の試作・仮のナレーション）", "date": "2026-12-12",
- "stage": "find", "trial": true, "style": "ikimono",
+ "stage": "render", "trial": true, "style": "ikimono",
  "kicker": "生き物の不思議", "keywords": ["5年以上", "50センチ", "一度もエサを"],
  "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}, "voice": 2.4,
  "fx": {"motion": true, "text": true, "enhance": true},
