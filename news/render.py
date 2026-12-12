@@ -598,12 +598,15 @@ KIROKU_POINT_PICTURE = 300
 # first two videos it stayed for the whole first scene, 17 seconds on the Yamato video)
 KIROKU_TITLE_SECONDS, KIROKU_TITLE_OUT = 5.0, 0.4
 KIROKU_HOOK_LINE, KIROKU_LINE = 0.36, 0.54
-# "kiroku" with "fx": window (12/12/2026): the window (left, top, side), the middle of the label (on the window's
-# foot), the top of the note and the middle of the captions under it; the line a face stays above in the window (the
-# label lies over its foot)
-KIROKU_WINDOW = (40, 170, 1000)
-KIROKU_WINDOW_LABEL_Y, KIROKU_WINDOW_NOTE_Y, KIROKU_WINDOW_CAPTION_Y = 1170, 1250, 1430
+# "kiroku" with "fx": window (12/12/2026): the top of the video's title (the question of the title card, there
+# all through once the card has gone: owner, of the first trial, "có thể làm 1 cái tiêu đề trên đầu video đc k"); the
+# window (left, top, side), the middle of the label (on the window's foot), the top of the note and the middle of the
+# captions under it; the line a face stays above in the window (the label lies over its foot)
+KIROKU_TOP_Y = 190
+KIROKU_WINDOW = (100, 380, 880)
+KIROKU_WINDOW_LABEL_Y, KIROKU_WINDOW_NOTE_Y, KIROKU_WINDOW_CAPTION_Y = 1260, 1320, 1480
 KIROKU_WINDOW_LINE = 0.93
+KIROKU_TOP = ""   # the question of the title card (the first scene's headline): scenes_for() and stills() set it
 # "uchu": the purple tag of the kicker (its top), the top of the big label (a picture's note, a scene's value), the
 # middle of the hook (share of the height), the size of the captions, the red of the keywords
 UCHU_TAG_Y, UCHU_LABEL_Y, UCHU_HOOK, UCHU_CAPTION, UCHU_RED = 196, 318, 0.62, 64, "#ff3b3b"
@@ -1587,6 +1590,38 @@ def kiroku_window():
     return style.kiroku and bool(FX.get("window"))
 
 
+def kiroku_era_top(draw, era):
+    """The year of the first scene at the top right, as without the window (it goes with the title card)."""
+    face = face_of("Serif", 38, True)
+    width = face.getlength(era)
+    right, top = KIROKU_ERA
+    box = (right - width - 44, top, right, top + 66)
+    draw.rectangle(box, fill=(*KIROKU_NAVY, 215), outline=KIROKU_GOLD, width=2)
+    draw.text(((box[0] + box[2]) / 2, top + 33), era, font=face, fill=KIROKU_GOLD, anchor="mm")
+
+
+def use_kiroku_top(beats):
+    """"kiroku" with "fx": window: the video's title at the top is the question of its title card."""
+    global KIROKU_TOP
+    KIROKU_TOP = (beats[0].headline or "") if beats and kiroku_window() else ""
+
+
+@lru_cache(maxsize=4)
+def kiroku_top_title(words, keywords):
+    """The video's title at the top, over the window: the question of the title card in white, its keywords in red,
+    a short gold rule under it."""
+    layer = Image.new("RGBA", (W, KIROKU_WINDOW[1] - 6), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    words, size = fit(words, 980, 62, 2, smallest=44)
+    face = font(size)
+    y = KIROKU_TOP_Y
+    for row in words.splitlines():
+        draw_marked_row(draw, y, row, face, "#ffffff", "#ff4b3e", 2, KIROKU_NAVY)
+        y += size + 14
+    draw.rectangle((W / 2 - 70, y + 2, W / 2 + 70, y + 4), fill=KIROKU_GOLD)
+    return shadowed(layer, spread=8, strength=0.8, drop=4)
+
+
 @lru_cache(maxsize=1)
 def kiroku_window_shadow():
     """The soft shadow under the window and its gold rule, drawn once."""
@@ -1649,6 +1684,8 @@ def kiroku_era(draw, era):
     face = face_of("Serif", 38, True)
     width = face.getlength(era)
     right, top = KIROKU_ERA
+    if kiroku_window():   # in the window's top right corner (the video's title stands over the window)
+        right, top = KIROKU_WINDOW[0] + KIROKU_WINDOW[2] - 18, KIROKU_WINDOW[1] + 18
     box = (right - width - 44, top, right, top + 66)
     draw.rectangle(box, fill=(*KIROKU_NAVY, 215), outline=KIROKU_GOLD, width=2)
     draw.text(((box[0] + box[2]) / 2, top + 33), era, font=face, fill=KIROKU_GOLD, anchor="mm")
@@ -1863,7 +1900,9 @@ def kiroku_layout(beat, release, has_photo, first, photos=()):
         parts.append(("card", kiroku_card(beat), (0, 0), 0))
     if beat.era and not first:
         parts.append(piece("tag", lambda d: kiroku_era(d, beat.era), 0))
-    if beat.era and first:
+    if beat.era and first and kiroku_window():   # with the title card only: the video's title takes its place after
+        parts.append(piece("title", lambda d: kiroku_era_top(d, beat.era), 0))
+    elif beat.era and first:
         parts.append(piece("fixed", lambda d: kiroku_era(d, beat.era), 0))
     if beat.points and not first:   # the summary: the headline in gold on top, the cards come in with their lines
         if beat.headline:
@@ -3123,6 +3162,10 @@ class Scene:
             self.draw_parts(frame, age)
         if self.summary:
             self.draw_kiroku_points(frame, moment)
+        if KIROKU_TOP and title < 1:   # "kiroku" with "fx": window: the video's title at the top, after the card
+            top = kiroku_top_title(KIROKU_TOP, KEYWORDS)
+            top = faded(top, 1 - title) if title > 0 else top
+            frame.paste(top, (0, 0), top)
         if photo and style.layout not in ("full", "band", "album", "magazine", "slide", "jidai", "kami", "nazo", "talk"):   # credits.txt only
             draw = ImageDraw.Draw(frame)
             creator = photo.creator if len(photo.creator) <= 36 else photo.creator[:34] + "…"   # the full credit is in credits.txt
@@ -4069,6 +4112,7 @@ class Grain:
 
 
 def scenes_for(beats, release, photos, demo, intervals):
+    use_kiroku_top(beats)
     scenes, start = [], 0.0
     for index, (beat, (_, end)) in enumerate(zip(beats, intervals, strict=True)):
         scenes.append(Scene(index, beat, release, photos.get(index), demo, start, end))
@@ -4338,6 +4382,7 @@ def stills(beats, release, photos, out):
         photos = {} if style.talk == "xpost" else photos   # "xpost" draws its pictures itself, in its card
         order = board.prepare_stills(beats, release)
     total = int((getattr(release, "extra", None) or {}).get("clock") or 60)
+    use_kiroku_top(beats)
     for index, beat in enumerate(beats):
         scene = Scene(index, beat, release, photos.get(index), False, 0.0, 10.0)   # a 10-second scene
         count = max(1, len(scene.photos))
