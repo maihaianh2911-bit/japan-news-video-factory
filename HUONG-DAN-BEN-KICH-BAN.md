@@ -455,8 +455,20 @@ là bản ghi trong `DA-LAM.md` của repo remix. Luật bằng tiếng Anh cho 
 m đâu có chuyện chữ che mất mặt nhân vật như vậy, hơn nữa ảnh và cảnh cũng k đúng"*), nên: mặt nhân vật ở nửa trên màn
 hình, ảnh nửa người hoặc cả người như video mẫu, không dùng ảnh cận mặt to kín màn hình; chữ đứng cùng một độ cao trên
 mọi ảnh; câu nào cũng có ảnh đúng điều câu đó nói (nói đồng hồ 1.500 yên thì thấy đồng hồ rẻ trên cổ tay, nói đi tàu thì
-thấy ông lão trên tàu); câu nào không có ảnh đúng thì Claude báo chủ kênh trước khi dựng. Chủ kênh duyệt bảng ảnh
-trước khi dựng.
+thấy ông lão trên tàu). Từ 11/12/2026 Claude không hỏi duyệt ảnh trước khi dựng (*"lần sau đừng hỏi lại, làm đi"*):
+câu nào không có ảnh đúng, ảnh nào Claude chưa chắc, Claude ghi trong tin nhắn giao video.
+
+**5 luật ảnh từ 12/12/2026** (chủ kênh: *"m k cần xem kịch bản , chỉ cần cải thiện phần hình ảnh thôi"*; Claude rút
+từ các lỗi ảnh của video #59 Marie Curie, đề xuất 6 luật, chủ kênh: *"bỏ luật 4"* — luật "ảnh trông như AI" không phải
+luật):
+1. **Câu nói về nhân vật thì ảnh là chính nhân vật.** Ảnh người khác chỉ hiện ở câu có nhắc tới người đó.
+2. **Ảnh một nhóm người thật chỉ dùng khi đúng là những người câu đang nói tới**, không lấy nhóm người khác đóng vai.
+3. **Ảnh đồ vật đúng thứ, đúng nước, đúng thời** (không lấy tiền vàng Thụy Sĩ cho một nhà khoa học Pháp).
+4. **Người thời xưa thì ưu tiên ảnh tô màu**, ít nhất ảnh mở đầu và ảnh kết là ảnh màu.
+5. **Chuyển động hợp với từng ảnh**: lia theo hàng người hay người đang đi, lùi ra để thấy nơi chốn, cận vào mặt ở câu
+   nói thật, chớp trắng và cận nhanh ở cú xoay, gần như đứng yên ở câu lặng; không phải ảnh nào cũng phóng vào chậm.
+
+Bên kịch bản giúp được ở luật 1 và 2: câu nào nói về một nhóm người hay một người khác thì nên nêu rõ đó là ai.
 
 File: `doodle/stories/<tên>/story.json` và `doodle/stories/<tên>/caption.txt`. Mở phiếu **ở repo remix**:
 `python tools/video_issue.py 8 "<tên tiếng Nhật>" "<ý chính tiếng Việt>"`.

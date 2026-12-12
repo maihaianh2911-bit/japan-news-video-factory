@@ -102,7 +102,7 @@ in the list of one account, so the numbers are sure.
   the script side opens is still built (coordination rule 1), after those of the six.
 - **What each of the six needs before its first video** (9/12/2026): 4, nothing (NASA/ESA pictures Claude searches, the
   `uchu` frame fixed on 9/12/2026; its first video, #199, built on the owner's own script of 9/12/2026, 82 s);
-  6, nothing (archive pictures Claude searches, the `kiroku` frame); 8, nothing (the frame `PersonFrame.tsx` of the remix repo; the owner looks at the sheet of pictures before the render); 13, nothing (the `xpost` frame,
+  6, nothing (archive pictures Claude searches, the `kiroku` frame); 8, nothing (the frame `PersonFrame.tsx` of the remix repo; no sheet of pictures waits for the owner since 11/12/2026, and the five picture rules of 12/12/2026 in the first section of `CLAUDE.md` there); 13, nothing (the `xpost` frame,
   fixed on 9/12/2026, illustrations Claude searches); 12, nothing in the machine — its frame works, and its trial
   of 8/12/2026 still waits for the owner's word, so the first video is built as the trial looks; 14, nothing in the
   machine (the `fushi` frame, fixed on 9/12/2026), but its pictures are drawn for each story: Claude writes their
