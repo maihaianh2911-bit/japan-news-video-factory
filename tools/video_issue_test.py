@@ -3,8 +3,8 @@
     python tools/video_issue_test.py
 
 The table of the 14 channels of 8/12/2026: channel 1 is as it was (its three seals, asked for); the frames made for one
-kind belong to that kind's channels (showa 9, bbs 7, 2ch 12, xpost 13, fushi 14 — countdown, 14's kind of
-8/12/2026, stopped on 9/12/2026); the seals, frames and first-line
+kind belong to that kind's channels (showa 9, bbs 7, 2ch 12, xpost and ikimono 13, fushi and meiga 14 — countdown,
+14's kind of 8/12/2026, stopped on 9/12/2026); the seals, frames and first-line
 words of the kinds that stopped on 8/12/2026 are gone, so a new story of a changed channel (2, 5, 6, 7, 8, 10, 11, 12,
 13, 14) is not stopped for them; the pairs that make the same kind (2 and 11, 3 and 4, 5 and 10) are not
 told apart by content (12 and 13 made the same kind until 9/12/2026).
@@ -72,7 +72,9 @@ def main():
         (stops(story("雅子さまは静かに答えました。", style="magazine", kicker="皇室秘話"), 7), "an imperial seal stops under another channel"),
         # the frames made for one kind
         (tool.FRAMES == {"showa": {9}, "bbs": {7}, "2ch": {12}, "xpost": {13}, "ikimono": {13}, "fushi": {14},
-                         "kiroku": {6}, "uchu": {4}}, "eight frames belong to a kind"),
+                         "meiga": {14}, "kiroku": {6}, "uchu": {4}}, "nine frames belong to a kind"),
+        (not stops(story("x", style="meiga"), 14) and stops(story("x", style="meiga"), 4)
+         and stops(story("x", style="meiga"), 6), "meiga is channel 14's (since 12/12/2026)"),
         (not stops(story("x", style="ikimono"), 13) and stops(story("x", style="ikimono"), 4),
          "ikimono is channel 13's (since 12/12/2026)"),
         (not stops(story("x", style="kiroku"), 6) and stops(story("x", style="kiroku"), 9), "kiroku is channel 6's"),

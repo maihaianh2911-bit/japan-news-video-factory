@@ -24,7 +24,7 @@ STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "sce
               "max_seconds", "review"}
 STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide", "album", "magazine", "jidai", "goods",
           "kami", "nazo", "jiken", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "bbs", "2ch",
-          "countdown", "kiroku", "uchu", "xpost", "fushi", "ikimono")
+          "countdown", "kiroku", "uchu", "xpost", "fushi", "ikimono", "meiga")
 # "fushi" (channel 14, owner 9/12/2026: "chốt kênh này vào kênh 14", then "Ok chốt, đẩy lên nhánh main thay cho luật
 # cũ"): harsh truths about money and life over drawn Showa caricatures. The first scene is the cover: the "masthead"
 # (the title, FUSHI_TITLE characters at most) in a grey box, the "kicker" (「残酷な理由3選」) under it; a scene's "value"
@@ -437,7 +437,7 @@ def validate(data, name=None):
             problems += check_photos(scene["photo"], where, searches,
                                      {"xpost": 10, "kiroku": 8}.get(data.get("style"), 4))
             problems += line_problems(picks_of(scene), scene, data.get("style"), where)
-            if data.get("style") in ("uchu", "ikimono") and scene.get("value"):   # both stand big at the top of the frame
+            if data.get("style") in ("uchu", "ikimono", "meiga") and scene.get("value"):   # both stand big at the top of the frame
                 shown = scene["photo"] if isinstance(scene["photo"], list) else [scene["photo"]]
                 if any(isinstance(photo, dict) and photo.get("note") for photo in shown):
                     problems.append(f'{where}: in the "{data.get("style")}" frame the scene\'s "value" and a '

@@ -25,12 +25,12 @@ def main():
     intervals = [(index * half, (index + 1) * half) for index in range(len(beats))]
     captions = [Caption(start, end, caption_chunks(beat.lines[0])[0]) for beat, (start, end) in zip(beats, intervals)]
     use_keywords(release.keywords)
-    for name in ("news", "paper", "story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "countdown", "kiroku", "uchu", "xpost", "fushi", "ikimono"):
+    for name in ("news", "paper", "story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "countdown", "kiroku", "uchu", "xpost", "fushi", "ikimono", "meiga"):
         folder = out / name
         folder.mkdir(parents=True, exist_ok=True)
         scene_beats, scene_release = beats, release
         if name in ("story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa",
-                    "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "countdown", "kiroku", "uchu", "xpost", "fushi", "ikimono"):   # the first line printed big as a quote, a test tone as the music
+                    "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "countdown", "kiroku", "uchu", "xpost", "fushi", "ikimono", "meiga"):   # the first line printed big as a quote, a test tone as the music
             tone = folder / "tone.ogg"
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "sine=frequency=330:duration=2",
                             "-c:a", "libvorbis", str(tone)], check=True)
@@ -54,6 +54,9 @@ def main():
             if name == "ikimono":   # the green tag, the hook under the window, then a scene with its big label on top
                 scene_beats = [scene_beats[0], replace(scene_beats[1], value="体長 約50cm"), *scene_beats[2:]]
                 scene_release = replace(scene_release, kicker="生き物の不思議")
+            if name == "meiga":   # the crimson tag, the hook under the painting, then a scene with its big label on top
+                scene_beats = [scene_beats[0], replace(scene_beats[1], value="1859年"), *scene_beats[2:]]
+                scene_release = replace(scene_release, kicker="名画の秘密")
             if name == "xpost":   # the long post: its title on top, every line a paragraph, no picture
                 scene_release = replace(scene_release, masthead="亡くなった同級生を41人目の卒業生にした話",
                                         extra={"cast": {}, "clock": None})

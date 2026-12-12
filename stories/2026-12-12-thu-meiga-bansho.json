@@ -1,0 +1,89 @@
+{
+ "title": "ミレー「晩鐘」の秘密（チャンネル14 試作）",
+ "date": "2026-12-12",
+ "stage": "find",
+ "trial": true,
+ "style": "meiga",
+ "kicker": "名画の秘密",
+ "keywords": [
+  "ある秘密",
+  "1859年",
+  "思いもよらないもの"
+ ],
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "voice": 2.4,
+ "fx": {
+  "motion": true,
+  "text": true,
+  "enhance": true
+ },
+ "searches": [
+  "file:stories/media/2026-12-12-thu-meiga-bansho/01-fuufu.mp4",
+  "file:stories/media/2026-12-12-thu-meiga-bansho/02-millet.mp4",
+  "file:stories/media/2026-12-12-thu-meiga-bansho/03-inori.mp4",
+  "file:stories/media/2026-12-12-thu-meiga-bansho/04-kago.mp4",
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "晩鐘",
+   "headline": "晩鐘の秘密",
+   "lines": [
+    "ミレーの「晩鐘」で祈る夫婦の足元には、ある秘密が隠されていました。"
+   ],
+   "photo": {
+    "pick": "1-1",
+    "move": "hold"
+   },
+   "cut": "hard",
+   "why": "Cả bức tranh trên nền đen, máy tiến vào hai vợ chồng đang cầu nguyện."
+  },
+  {
+   "label": "ミレー",
+   "headline": "ミレー 1859年",
+   "lines": [
+    "描いたのは、農民の画家ミレー。1859年のことです。"
+   ],
+   "photo": {
+    "pick": "2-1",
+    "move": "hold"
+   },
+   "cut": "fade",
+   "why": "Ảnh Millet trong khung gỗ cổ, nhãn năm 1859, như video mẫu."
+  },
+  {
+   "label": "祈り",
+   "headline": "祈る二人",
+   "lines": [
+    "夫は帽子を握りしめ、妻は手を合わせて、うつむいています。"
+   ],
+   "photo": {
+    "pick": "3-1",
+    "move": "hold"
+   },
+   "cut": "fade",
+   "why": "Máy đi từ bàn tay người chồng cầm mũ sang người vợ chắp tay."
+  },
+  {
+   "label": "かご",
+   "headline": "かごの下",
+   "lines": [
+    "ところが、足元のかごの下から、のちに思いもよらないものが見つかったのです。"
+   ],
+   "photo": {
+    "pick": "4-1",
+    "move": "hold"
+   },
+   "cut": "fade",
+   "why": "Máy hạ xuống cái giỏ dưới chân hai người, xung quanh tối dần."
+  }
+ ],
+ "music": {
+  "pick": "5-1",
+  "volume": 0.7
+ }
+}

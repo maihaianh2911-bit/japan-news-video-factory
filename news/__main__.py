@@ -31,7 +31,8 @@ UCHU_MINIMUM = 60.0
 # makes long videos like its 197-second sample: "Giữ nguyên, dựng đi"): no ceiling, the floor of 61 s stays.
 # "kiroku" (channel 6's documentary; owner, 11/12/2026, of the Yamato script of #203 measured at 84 s: "Trên 60s là
 # đc"): at least 60 s, as channel 4, and no ceiling (until then 90–100 s, the machine refusing over 102 s).
-NO_CEILING = ("uchu", "fushi", "xpost", "kiroku")
+# "meiga" (channel 14's secrets of famous paintings since 12/12/2026): as "fushi" was, no ceiling, the floor of 61 s.
+NO_CEILING = ("uchu", "fushi", "xpost", "kiroku", "meiga")
 # Every video since 11/12/2026 (owner, asked whether the 聖断 script of #205, 82 s, was kept or cut to 64 s: "đã bỏ luật
 # cũ rồi cơ mà, giờ chỉ cần trên 60s là đc"): no ceiling for any style; the floors above stay.
 ANY_CEILING = False

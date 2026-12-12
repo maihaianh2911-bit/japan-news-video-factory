@@ -61,6 +61,8 @@ class Style:
     kiroku: bool = False           # "kiroku": channel 6's calm documentary (a year tag, a red label, a dark caption box)
     uchu: bool = False             # "uchu": channel 4's space explainer (a starfield, the planet whole, a big label on top)
     fushi: bool = False            # "fushi": channel 14's harsh truths over drawn Showa caricatures (a white cover, glowing captions)
+    meiga: bool = False            # "meiga": channel 14's secrets of famous paintings (the "uchu" frame: the painting's
+    #                                details full screen, moved over by clips of tools/meiga_zoom.py, the keywords in gold)
     ikimono: bool = False          # "ikimono": channel 13's strange creatures (the "uchu" frame with the picture in a 3:2
     #                                window over its own blurred copy, the keywords in yellow)
 
@@ -246,6 +248,13 @@ STYLES["fushi"] = replace(STYLES["nazo"], fushi=True, value="#ffffff", accent="#
 # dark outline, the hook big under the picture) with the picture in a 3:2 window in the middle, rounded, over its own
 # blurred copy, the tag green and the keywords yellow (a nature documentary, not the space of channel 4).
 STYLES["ikimono"] = replace(STYLES["uchu"], ikimono=True, tag="#1d7a46", tag_text="#ffffff")
+# "meiga" (channel 14, owner, 12/12/2026, choosing 名画の秘密 among the topics that need no AI picture: "ok chọn cái 4";
+# the story told from the painting after the owner's two samples; of the trial 「晩鐘」: "ổn r, đẩy lên đi"): the "uchu"
+# frame over a painting. Its pictures are clips of tools/meiga_zoom.py (the camera moving over the painting) and
+# tools/meiga_card.py (the painter's photograph in a wooden frame, a paper label with the year); a picture shown whole
+# ("fit": "contain") stands across the width on black. A picture's note, when one is given, stands big at the top, a
+# second part after 「｜」 small in gold under it; the kicker in a crimson tag, the keywords in gold.
+STYLES["meiga"] = replace(STYLES["uchu"], meiga=True, tag="#7a1c22", tag_text="#f3d68e")
 style = STYLES["news"]
 KEYWORDS = ()   # "nazo": the words printed in colour in the captions and the hook (the story's "keywords")
 
@@ -625,6 +634,9 @@ IKIMONO_WINDOW = (60, 540, 960, 640)
 IKIMONO_SHOT = 720
 IKIMONO_LABEL_Y, IKIMONO_CAPTION_Y, IKIMONO_HOOK_Y = 318, 1310, 1360
 IKIMONO_LABEL, IKIMONO_HOOK, IKIMONO_YELLOW, IKIMONO_RADIUS = 92, 76, "#ffd43b", 28
+# "meiga": the top of the label, the middle of the captions and of the hook, the gold of the keywords
+MEIGA_LABEL_Y, MEIGA_CAPTION_Y, MEIGA_HOOK_Y = 300, 1410, 1405
+MEIGA_GOLD = "#f2c14e"
 # "fushi": the orange of the keywords, the white page and the grey box of the cover; the band of the cover's picture
 # (its top and height); the middle of the captions and their size; the middle of a card's words; the seconds the cover
 # takes to go white at its end; the typeface (Noto Serif JP, the variable font, set at its heaviest weight)
@@ -673,6 +685,8 @@ def caption_centre():
         return SQUARE_CAPTION_CENTRE
     if style.ikimono:
         return IKIMONO_CAPTION_Y
+    if style.meiga:
+        return MEIGA_CAPTION_Y
     return {"story": 1590, "ink": 1614, "full": 1560, "band": 1590, "album": 1652, "magazine": 1622,
             "slide": 1392, "jidai": JIDAI_CAPTION_CENTRE, "goods": GOODS_CAPTION_Y, "kami": KAMI_CAPTION_Y,
             "nazo": NAZO_CAPTION_Y}.get(style.layout, 1598)
@@ -708,6 +722,8 @@ BACKDROPS = {}
 
 def whole_photo(image, position, height):
     """Show the whole picture (portraits, charts, documents) over a blurred copy of itself; it grows slowly."""
+    if style.meiga:
+        return meiga_whole(image, position, height)
     if style.uchu and not style.ikimono:
         return uchu_whole(image, position, height)
     if image.info.get("clip"):   # a frame of a clip: its own backdrop each time (the id of a frame is reused)
@@ -1356,6 +1372,10 @@ def showa_vignette():
 
 
 def nazo_grade(picture):
+    if style.meiga:   # "meiga": the painting as it is, the top and the foot a little darker for the words
+        graded = ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.03).convert("RGBA")
+        graded.alpha_composite(meiga_shade())
+        return graded.convert("RGB")
     if style.uchu:   # "uchu": the space pictures as they are, a touch more contrast
         return ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.03)
     if style.dagashi or style.omotenashi:   # keep warm sunlight / natural street daylight bright, light corner soften
@@ -1500,8 +1520,77 @@ def uchu_tag(words):
     return layer
 
 
-@lru_cache(maxsize=64)
 def uchu_label(words):
+    if style.meiga:
+        return meiga_label(words)
+    return uchu_label_rows(words)
+
+
+@lru_cache(maxsize=64)
+def meiga_label(words):
+    """"meiga": the label at the top: what is before 「｜」 big in white mincho (1 or 2 rows, the keywords in gold), what is
+    after it small in gold under it (the painter and the year). Returns the layer, cut to what it holds, and where."""
+    big, _, small = words.partition("｜")
+    layer = Image.new("RGBA", (W, 460), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    rows, size = fit(big.strip(), 980, 96, 2, smallest=60)
+    face = face_of("Serif", size, True)
+    y = 24
+    for row in rows.splitlines():
+        draw_marked_row(draw, y, row, face, "#ffffff", MEIGA_GOLD, 6, "#050505")
+        y += size + 20
+    if small.strip():
+        words_small, small_size = fit(small.strip(), 940, 44, 1, smallest=30)
+        draw_marked_row(draw, y + 6, words_small, face_of("Serif", small_size, True), "#f3d68e", "#f3d68e", 4,
+                        "#050505")
+    soft = ImageChops.offset(layer.getchannel("A"), 0, 6).filter(ImageFilter.GaussianBlur(9))
+    shadow = Image.new("RGBA", layer.size, (0, 0, 0, 0))
+    shadow.putalpha(soft.point(lambda level: round(level * 0.6)))
+    layer = Image.alpha_composite(shadow, layer)
+    box = layer.getbbox() or (0, 0, 1, 1)
+    return layer.crop(box), (box[0], MEIGA_LABEL_Y - 24 + box[1])
+
+
+@lru_cache(maxsize=1)
+def meiga_wall():
+    """"meiga": the page of a scene without a picture, a deep warm charcoal lit from above, a faint grain."""
+    small = Image.new("RGB", (108, 192))
+    pixels = small.load()
+    for y in range(192):
+        for x in range(108):
+            light = clamp(1 - math.hypot((x - 54) / 70, (y - 78) / 96), 0.0, 1.0) ** 1.6
+            pixels[x, y] = (round(16 + 46 * light), round(13 + 36 * light), round(11 + 27 * light))
+    wall = small.resize((W, H), Image.Resampling.BICUBIC).filter(ImageFilter.GaussianBlur(10))
+    grain = Image.effect_noise((W // 2, H // 2), 9).resize((W, H), Image.Resampling.BICUBIC)
+    return Image.blend(wall, Image.merge("RGB", (grain, grain, grain)).point(lambda level: level // 6), 0.08)
+
+
+@lru_cache(maxsize=1)
+def meiga_shade():
+    """"meiga": over a detail that fills the frame, a soft dark at the top (the label) and at the foot (the captions)."""
+    shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(shade)
+    for y in range(H):
+        top = clamp((470 - y) / 470, 0.0, 1.0) ** 1.4 * 115
+        foot = clamp((y - 1250) / 670, 0.0, 1.0) ** 1.2 * 125
+        draw.line((0, y, W, y), fill=(8, 6, 5, round(top + foot)))
+    return shade
+
+
+def meiga_whole(image, position, height):
+    """"meiga": the whole painting across the width on black (the opening of the owner's samples); it comes a little
+    closer."""
+    frame = Image.new("RGB", (W, H), (0, 0, 0))
+    scale = min(W / image.width, H / image.height) * (0.96 + 0.04 * clamp(position, 0.0, 1.0))
+    size = (max(1, round(image.width * scale)), max(1, round(image.height * scale)))
+    frame.paste(image.convert("RGB").resize(size, Image.Resampling.LANCZOS), ((W - size[0]) // 2, (H - size[1]) // 2))
+    if height != H:
+        frame = frame.resize((W, height), Image.Resampling.BICUBIC)
+    return frame
+
+
+@lru_cache(maxsize=64)
+def uchu_label_rows(words):
     """What the picture shows (its "note") or the scene's value, big in white mincho at the top, the keywords in red,
     a dark outline and a soft shadow; 1 or 2 rows ("\n"). Returns the layer, cut to what it holds, and where it goes."""
     layer = Image.new("RGBA", (W, 420), (0, 0, 0, 0))
@@ -1522,7 +1611,7 @@ def uchu_label(words):
 
 def uchu_mark():
     """The colour of the keywords: red in space ("uchu"), yellow among the creatures ("ikimono")."""
-    return IKIMONO_YELLOW if style.ikimono else UCHU_RED
+    return IKIMONO_YELLOW if style.ikimono else MEIGA_GOLD if style.meiga else UCHU_RED
 
 
 @lru_cache(maxsize=1)
@@ -1580,7 +1669,7 @@ def uchu_layout(beat, release, has_photo):
     if release.kicker:
         parts.append(("fixed", uchu_tag(release.kicker), (0, UCHU_TAG_Y), 0))
     if not has_photo:
-        image = (ikimono_page() if style.ikimono else starfield(H)).copy()
+        image = (ikimono_page() if style.ikimono else meiga_wall() if style.meiga else starfield(H)).copy()
         chapter = beat.value or beat.label
 
         def head(d):
@@ -3850,10 +3939,12 @@ def draw_nazo_quote(image, line, age, hook):
         return draw_showa_hook(image, line)
     if style.countdown:   # a hook that is the first part of a sentence does not end on its comma
         line = line.rstrip("、")
-    words, size = fit(line, 1000, IKIMONO_HOOK if style.ikimono else 112, 3 if style.ikimono else 4, smallest=60)
+    framed = style.ikimono or style.meiga   # the hook under the window or the painting, at most 3 rows
+    words, size = fit(line, 1000, IKIMONO_HOOK if framed else 112, 3 if framed else 4, smallest=60)
     rows = words.splitlines()
     step = size + 26
-    middle = IKIMONO_HOOK_Y if style.ikimono else H * (UCHU_HOOK if style.uchu else 0.47)
+    middle = (IKIMONO_HOOK_Y if style.ikimono else MEIGA_HOOK_Y if style.meiga
+              else H * (UCHU_HOOK if style.uchu else 0.47))
     y = round(middle - step * len(rows) / 2)
     face = face_of("Sans" if style.drama else "Serif", size, True)
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))

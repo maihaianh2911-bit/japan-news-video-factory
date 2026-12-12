@@ -21,7 +21,7 @@ in the list of one account, so the numbers are sure.
 | 8 | `user5522168588157` | 厳島 362, 関ヶ原 269, 本能寺 260, 明智光秀 248, the three 「…てはいけない」3選 158–205 | since 9/12/2026: **Chuyện người nổi tiếng thế giới**, the true story of a real person known around the world, told in the third person over real photographs, made in `japan-remix-video-factory` (below the table) |
 | 12 | 家族の健康ノート `@kazoku_kenko_1` | キャサリン妃とメーガン妃 673, 地下鉄 602, 点字ブロック 508, Victoria, Margaret | Truyện 2ch gia đình A (`2ch`) |
 | 13 | (name hidden on the page) | 眞子さん・佳子さま 625, 秋篠宮プロポーズ 524, テニスコート 369, 医学部9浪 360 | since 12/12/2026: strange creatures (生き物の不思議) over real photographs and footage, no AI picture, in the `ikimono` frame (below the table); a story told as a long post (`xpost`) from 9/12 to 12/12/2026 |
-| 14 | 命を救った決断 `@inochi_no_ketsudan` | 第3子1000万円 260, 新幹線 168, 嘘6つの方法 144, 3つの錯覚 144 | since 9/12/2026: harsh truths about money and people, 「…残酷な理由3選」, over drawn Shōwa caricatures (`fushi`, below the table) |
+| 14 | 命を救った決断 `@inochi_no_ketsudan` | 第3子1000万円 260, 新幹線 168, 嘘6つの方法 144, 3つの錯覚 144 | since 12/12/2026: the secrets of famous paintings (名画の秘密), a story told from a real painting with the camera moving over it, in the `meiga` frame (below the table); harsh truths over drawn Shōwa caricatures (`fushi`) from 9/12 to 12/12/2026 |
 
 - The pages still show the kinds of before 8/12/2026: none of the six has a video of its kind of today yet.
 - **Channel 8 is "Chuyện người nổi tiếng thế giới" since 9/12/2026, and makes nothing else** (owner, asked what channel
@@ -80,18 +80,19 @@ in the list of one account, so the numbers are sure.
   that kind stopped when the owner saw its trial with pictures ChatGPT drew: "đổi nội dung cho kênh này ( k dùng ảnh
   AI nữa )". Its block: `git show c28bf82:CLAUDE.md`; the `xpost` frame stays in the engine. The issue title stays
   `[13. Truyện 2ch gia đình B]` (the account's label).
-- **Channel 14 became harsh truths over Shōwa caricatures the same day** (the owner pasted a script of the script side,
-  「優しい人ほど一生貧乏な残酷な理由3選」, asked which of 4, 6, 8, 12, 13, 14 fits it, then sent the Japanese short
-  「なぜ低学歴ほど金持ちになるのか残酷すぎる理由」 with "làm dạng này đc ko, hình ảnh này là kiểu gì, mà ng nhật rất thích",
-  and: "chốt kênh này vào kênh 14"). Claude built a trial of the first 12 seconds with the pictures the owner had
-  ChatGPT draw from Claude's prompts; the owner: "Ok chốt, đẩy lên nhánh main thay cho luật cũ, xoá luật cũ đi đừng để
-  chồng chéo". The frame `fushi` is that trial's look; **its rules are the block "`fushi` — channel 14" below and
-  nothing else** (in Vietnamese §3.3 of `HUONG-DAN-BEN-KICH-BAN.md`). The rules of the 60-second situations
-  (`countdown`, 8/12/2026) were taken out, not kept beside them: their block is `git show fa15c68:CLAUDE.md`; the
-  `countdown` frame stays in the engine for its trial (`2026-12-08-thu-countdown-shuden`) and belongs to no channel. The
-  issue title stays `[14. Tình huống 60 giây]` (the account's label, as channels 4, 6 and 13 kept theirs). **Since
-  11/12/2026 a channel-14 video has no ceiling of length** (owner, of that script at 75.9 s: "Đổi luật, cứ làm đúng như
-  kịch bản t gửi, đừng quan tâm đến thời gian"; the block of `fushi`).
+- **Channel 14 makes the secrets of famous paintings since 12/12/2026** (名画の秘密: one real painting a video and the
+  true story it holds, told detail by detail over the painting itself, no AI picture). The owner turned from the
+  pictures ChatGPT drew for `fushi` ("đây cũng là tranh AI, chuyển sang chủ đề nào k cần tranh AI đc k"), chose this
+  among Claude's topics ("ok chọn cái 4"), sent two sample shorts (「最後の晩餐」 of an Arabic channel: "làm dạng này đc k
+  nhỉ"; Norman Rockwell's 「Breaking Home Ties」 told detail by detail: "phải kể 1 câu chuyện từ bức tranh"), and
+  approved the 17-second trial on Millet's 「晩鐘」: "ổn r, đẩy lên đi". **Its rules are the block "`meiga` — channel 14"
+  below and nothing else** (in Vietnamese §3.3 of `HUONG-DAN-BEN-KICH-BAN.md`). From 9/12 to 12/12/2026 it made harsh
+  truths about money and people, 「…残酷な理由3選」, over Shōwa caricatures drawn by ChatGPT, in the `fushi` frame (one
+  video, #202 `2026-12-11-yasashii-binbou`); that kind stopped with the owner's words above, its block taken out:
+  `git show a842780:CLAUDE.md` (and the 60-second situations of 8/12/2026 before it, `countdown`: `git show
+  fa15c68:CLAUDE.md`). The `fushi` frame and `tools/fushi_pad.py` stay in the engine. The issue title stays
+  `[14. Tình huống 60 giây]` (the account's label, as channels 4, 6 and 13 kept theirs). A channel-14 video has no
+  ceiling of length (owner, 11/12/2026: "Đổi luật, cứ làm đúng như kịch bản t gửi, đừng quan tâm đến thời gian").
 - `python tools/video_issue.py --list` marks the six with ★ (both repos).
 - **Claude's reading, not the owner's words**: an issue of one of the six is taken first. Channel 1 was not named; the
   owner called it the account to keep on 8/12/2026, so its issues are built as before. An issue of another channel that
@@ -100,9 +101,9 @@ in the list of one account, so the numbers are sure.
   `uchu` frame fixed on 9/12/2026; its first video, #199, built on the owner's own script of 9/12/2026, 82 s);
   6, nothing (archive pictures Claude searches, the `kiroku` frame); 8, nothing (the frame `PersonFrame.tsx` of the remix repo; no sheet of pictures waits for the owner since 11/12/2026, and the five picture rules of 12/12/2026 in the first section of `CLAUDE.md` there); 13, nothing (the `ikimono` frame,
   fixed on 12/12/2026, real photographs and footage Claude searches); 12, nothing in the machine — its frame works, and its trial
-  of 8/12/2026 still waits for the owner's word, so the first video is built as the trial looks; 14, nothing in the
-  machine (the `fushi` frame, fixed on 9/12/2026), but its pictures are drawn for each story: Claude writes their
-  prompts from the approved script, the owner has ChatGPT draw them (the block "`fushi` — channel 14").
+  of 8/12/2026 still waits for the owner's word, so the first video is built as the trial looks; 14, nothing (the `meiga`
+  frame, fixed on 12/12/2026: paintings out of copyright and the painter's photograph Claude searches, the camera over
+  them drawn in code with `tools/meiga_zoom.py`).
 
 ### 11/12/2026: channel 1 becomes 昭和の物語 — this wins over every older line of this file about what channel 1 makes
 The owner, 11/12/2026: "Chủ đề hoàng gia k còn nội dung để làm nữa rồi, với tệp khán giả 80% 35+ thế này, có thể tiếp
@@ -217,18 +218,20 @@ hai, làm 昭和の物語 đi".
 | 11 | `[11. Review phim B]` crime films, true stories | news | as 2 | cuts of the video the owner sends |
 | 12 | `[12. Truyện 2ch gia đình A]` (the account stays in beta) | news | **`2ch`** (new) | the board is drawn; illustrations when someone supplies them |
 | 13 | `[13. Truyện 2ch gia đình B]` (the account's label) since 12/12/2026: strange creatures (生き物の不思議) | news | **`ikimono`** (fixed 12/12/2026) | real photographs and real footage Claude searches (Commons, NOAA, the aquariums), comparisons Claude draws in code (`tools/ikimono_thuoc.py`); no AI picture |
-| 14 | `[14. Tình huống 60 giây]` (the account's label) since 9/12/2026: harsh truths about money and people, 「…残酷な理由3選」 | news | **`fushi`** (fixed 9/12/2026) | pictures drawn for the story in the style of a 1970s Shōwa caricature (ChatGPT, from Claude's prompts), a white cover |
+| 14 | `[14. Tình huống 60 giây]` (the account's label) since 12/12/2026: the secrets of famous paintings (名画の秘密), a story told from one real painting | news | **`meiga`** (fixed 12/12/2026) | paintings out of copyright and the painter's photograph Claude searches (Commons, the museums); the camera over the painting drawn in code (`tools/meiga_zoom.py`), the painter's card (`tools/meiga_card.py`); no AI picture |
 
 - **The three new frames were shown to the owner as trials on 8/12/2026** (`2026-12-08-thu-bbs-3man`,
   `2026-12-08-thu-2ch-gibo`, `2026-12-08-thu-countdown-shuden`, made from the script side's own sample scripts) and wait
   for the owner's word ("dựng bản thử ngắn cho tao duyệt khung trước"). What the owner changes on them is written here.
   The `xpost` frame of channel 13 and the `fushi` frame of channel 14 were shown the same way on 9/12/2026, and fixed
   the same day; `countdown` went with channel 14's old kind. The `ikimono` frame of channel 13 was shown on a
-  16-second trial on 12/12/2026 and fixed the same day; `xpost` went with channel 13's old kind.
+  16-second trial on 12/12/2026 and fixed the same day; `xpost` went with channel 13's old kind. The `meiga` frame
+  of channel 14 was shown on a 17-second trial on 12/12/2026 and fixed the same day; `fushi` went with channel 14's
+  old kind.
 - **The channel check** (`tools/video_issue.py`): the issue's title gives the channel. The seals, frames and first-line
   words that told the kinds of 4–5/12/2026 apart were taken out on 8/12/2026 (the owner: "khi bên kịch bản mở phiếu mới
   không bị máy chặn lỗi WRONG CHANNEL"). What is still held: channel 1 carries one of its three seals; `bbs` is 7's,
-  `2ch` 12's, `ikimono` 13's (and `xpost`, for the issues opened before 12/12/2026), `fushi` 14's, `showa` 9's, `kiroku` 6's, `uchu` 4's; a story of channel 8 is a `doodle` story of the remix repo; a
+  `2ch` 12's, `ikimono` 13's (and `xpost`, for the issues opened before 12/12/2026), `meiga` 14's (and `fushi`, for the issues opened before 12/12/2026), `showa` 9's, `kiroku` 6's, `uchu` 4's; a story of channel 8 is a `doodle` story of the remix repo; a
   story stands in the table of its own channel in `DA-LAM.md`. The pairs (3 and 4, 5 and 10, 2 and 11) make
   the same kind and are not told apart by the machine: the number in the issue's title is the account. An issue opened
   under an older name of its channel (`[7. Hậu trường Hoàng gia Nhật]`) is of the old kind: only its table is compared.
@@ -311,87 +314,86 @@ as a card with a round mark and a name plate in the speaker's colour.
   opening sentence is set in the largest type that stands inside it (both put right on 8/12/2026: with a two-row
   title the picture lay over the title, and the opening sentence ran out of the small board).
 
-**`fushi` — channel 14 (9/12/2026).** The look of the Japanese short the owner sent (「なぜ低学歴ほど金持ちになるのか
-残酷すぎる理由」), approved on a trial of its first 12 seconds ("Ok chốt"): harsh truths about money, work and people,
-told as 「…残酷な理由3選」 over pictures drawn in the style of a 1970s Shōwa satirical caricature. **The first scene is
-the cover**, there from the first frame and held while its line (the hook, the script's first sentence: on the trial
-「「いい人」でいる限り、あなたは一生お金持ちになれません。」) is spoken: a white page, the
-`masthead` (the title, a question, 28 characters at most, 2 rows; a `\n` chooses where it breaks) in black in a grey
-box, the `kicker` (「残酷な理由3選」, 12 characters at most) big in black under it, the cover's picture in a band under
-them (1080×920 from y 790); no caption under the cover; it goes white at its end and the next scene comes in at once.
-**Then every picture fills the screen** and moves slowly; the captions stand a little under the middle (about y 1210),
-white heavy mincho (Noto Serif JP Black) with a soft dark glow, no hard outline, 2 rows of about 13 characters, the
-`keywords` in orange. **A scene with a `value`** is a card over its darkened picture for the whole scene: the `value`
-big in white between 「」 (14 characters at most, about y 900), the `evidence` small in orange over it (「1つ目」), a
-white flash, a red and a blue light drifting over it, a hit on the sound; it comes in by a hard cut (the flash is the
-cut), and its captions run under it as usual. No line is printed as a quote (`"quote"` is not needed). Speed 1.25. **The
-length: no ceiling, the owner's script built word for word** (owner, 11/12/2026, when the script of 「優しい人ほど一生貧乏」
-measured 75.9 s: "Đổi luật, cứ làm đúng như kịch bản t gửi, đừng quan tâm đến thời gian"; until then 61–65 s): `python -m
-news` and `tools/readings.py` hold no ceiling for a `fushi` story. **Claude's reading**: the floor of 61 s (common rule
-2) stays, as the owner spoke of a script too long; a script the owner pastes in the chat, with nothing on `main`, is
-laid out by Claude (the words unchanged, the scenes cut where the pictures need it), its issue opened and its caption
-written from the script's own words, as #199 of channel 4 was.
+**`meiga` — channel 14 (fixed on 12/12/2026).** The secrets of famous paintings (名画の秘密): one real painting a
+video and the true story it holds, told from the painting itself, detail by detail, with the camera moving over it
+(owner, 12/12/2026, of the caricatures ChatGPT drew for `fushi`: "đây cũng là tranh AI, chuyển sang chủ đề nào k cần
+tranh AI đc k", then of Claude's topics "ok chọn cái 4"; of a first trial on 「叫び」 hung small in a gilt frame on a
+dark wall: "ko ổn, m xem lại phần hình ảnh, nếu là t khả năng cao tao sẽ bỏ đi"; sending an Arabic short on 「最後の
+晩餐」: "làm dạng này đc k nhỉ", then Norman Rockwell's 「Breaking Home Ties」 read detail by detail: "phải kể 1 câu
+chuyện từ bức tranh, chứ cái bức m chọn thì có ý nghĩa đ gì đâu"; of the 17-second trial on Millet's 「晩鐘」: "ổn r,
+đẩy lên đi"). **These lines are the whole of channel 14's own rules**; the common rules hold beside them, but common
+rule 14 (AI pictures allowed) does not: **no AI picture on this channel**. The issue title stays `[14. Tình huống 60
+giây]` (the account's label). The model is the trial `stories/2026-12-12-thu-meiga-bansho.json` (16.9 s; its four
+lines are a placeholder Claude wrote for the trial only, the script side writes the real scripts; its clips, their
+recipes and its pictures are in `stories/media/2026-12-12-thu-meiga-bansho/`, whose `README.md` says what each is).
+- **The kind** (the script side writes it): one painting the Japanese audience knows at once (「晩鐘」, 「落穂拾い」,
+  「叫び」, 「真珠の耳飾りの少女」, 「最後の晩餐」, 「星月夜」, 「モナ・リザ」, 北斎, 広重 …) and a story it holds: who is in
+  it and what each one does, read for its meaning (a hand, a look, an object); the painter and the year; and a secret
+  or a turn (what an X-ray found under the paint, what became of the people, why it was painted, what it was sold
+  for). A story, not a lesson of art history. One painting a video; another painting or a photograph only where the
+  story names it.
+- **Only paintings out of copyright** (Claude's reading, said to the owner of Rockwell's painting of 1954, the second
+  sample, whose painter died in 1978): the painter died more than 70 years ago, or the file's page (Commons, the
+  museum's open access) says the work is in the public domain.
+- **True** (common rule 9): what the painting shows and its history are checked on their sources; a reading that is
+  disputed (the child's coffin under the basket of 「晩鐘」: the Louvre's X-ray of 1963 shows a dark box there, and Dalí
+  read it as a coffin) is told as what was found or what is said, and the caption's ※ note says what is known.
+- **The length**: at least 61 s (common rule 2), no ceiling (common rule 3).
+- **The look** (`news/render.py`, `STYLES["meiga"]`: the `uchu` frame underneath): the painting fills the screen and
+  the camera moves over it, as in the samples; the `kicker` in a crimson tag at the top left (「名画の秘密」); the
+  captions a little under the middle (about y 1410, 2 rows), white mincho with a dark outline, the `keywords` in gold;
+  a line `"quote": true` stands bigger at the same place (3 rows at most). **Nothing is written or drawn on the
+  painting**: no ring, arrow or label (a second trial with gold rings drawn round the hands was passed over for the
+  samples' look). A scene's `value` or a picture's `"note"` stands big at the top when one is given (a year, a figure:
+  「1963年」; a second part after 「｜」 small in gold under it); the trial has none, and none stands over the
+  painter's card. A scene without a picture shows its value (else its label) on a dark warm page.
+- What the script side pushes (no searches, pictures, notes or music: Claude adds them):
 ```json
-{"title": "…", "date": "2026-12-10", "stage": "script", "issue": 207, "style": "fushi",
- "kicker": "残酷な理由3選", "masthead": "なぜ「優しい人」ほど\n一生貧乏なのか？",
- "keywords": ["冷たい人", "貧乏", "残酷な理由"],
+{"title": "…", "date": "2026-12-13", "stage": "script", "issue": 211, "style": "meiga",
+ "kicker": "名画の秘密", "keywords": ["ある秘密", "1859年", "思いもよらないもの"],
  "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}, "voice": 2.4,
  "fx": {"motion": true, "text": true, "enhance": true},
  "scenes": [
-  {"label": "表紙", "headline": "いい人は金持ちになれない", "lines": ["「いい人」でいる限り、あなたは一生お金持ちになれません。"]},
-  {"label": "成功者", "headline": "成功者は冷たい", "lines": ["実は、世の中の成功者のほとんどは、"]},
-  {"label": "冷たい人", "headline": "冷たい人", "lines": ["他人から見れば「冷たい人」です。"]},
-  {"label": "貧乏", "headline": "優しい人ほど貧乏", "lines": ["優しい人ほど貧乏になる、"]},
-  {"label": "理由", "value": "残酷な理由", "headline": "残酷な理由", "lines": ["残酷な理由を3つ言います。"]},
-  {"label": "理由1", "value": "断る勇気", "evidence": "1つ目", "headline": "断る勇気がない", "lines": ["1つ目、「断る勇気」がないから。"]}]}
+  {"label": "晩鐘", "headline": "晩鐘の秘密", "lines": ["ミレーの「晩鐘」で祈る夫婦の足元には、ある秘密が隠されていました。"]},
+  {"label": "ミレー", "headline": "ミレー 1859年", "lines": ["描いたのは、農民の画家ミレー。1859年のことです。"]},
+  {"label": "祈り", "headline": "祈る二人", "lines": ["夫は帽子を握りしめ、妻は手を合わせて、うつむいています。"]},
+  {"label": "かご", "headline": "かごの下", "lines": ["ところが、足元のかごの下から、のちに思いもよらないものが見つかったのです。"]}]}
 ```
-(The opening of the trial the owner approved, line by line; a sentence may be cut into two scenes, its words
-unchanged, so that the picture changes with it.)
-- **A new picture every 3–4 seconds** (at most 5, none twice), each showing what its words say, as on the trial
-  (pictures of 1.5–3.8 s): a scene read longer gets two or more (Claude lays them out); a 64-second video takes about
-  16–20, a 76-second one about 23. Each scene has a `headline` (not shown in this frame, kept for the lists).
-- **The shape of the model video and of the trial** (Claude's reading of them; the words are the script side's): the
-  hook read over the cover (the title stands on it, not read); the turn that makes the viewer stay (「実は、世の中の
-  成功者のほとんどは、他人から見れば『冷たい人』です」); the card 「残酷な理由」 with 「…3つ言います」; each reason opened
-  by its card (`value` the reason in a few words, `evidence` 「1つ目」, 「2つ目」, 「3つ目」), then told in two to four
-  scenes; the strongest reason last.
-- **The pictures are drawn for each story** (owner, 9/12/2026: "Giờ t nhắn gì cho chatgpt, nó là ng tạo ảnh đấy"):
-  Claude writes one prompt for every scene from the approved script, the owner has ChatGPT draw them (the character
-  sheet sent with every prompt, as the reference) and sends them back; Claude looks at each one against its words
-  (common rule 19), puts them in `stories/media/<name>/` on `main` as `00.jpg` (the cover), `01.jpg`, `02.jpg`… in the
-  order of the story, and asks for them with `file:` searches, each with a `<name>.credit.txt` beside it whose one line is
-  `AI生成イメージ（ChatGPT）` (without it `credits.txt` names a `file:` picture 元動画, the source video: #202 went out so). They are AI pictures (common rule 14): the caption
-  carries 「※画像はAIで生成したイメージです」 in its ※ note, and the characters are made up — no real person is drawn.
-  Every prompt starts with the same style line, word for word:
-  `Vintage Japanese Showa-era editorial illustration, 1970s satirical caricature style, exaggerated long faces and big
-  noses, extremely exaggerated facial expressions, detailed ink linework with gouache coloring, rich saturated mustard,
-  olive and dark brown tones, dramatic golden-hour backlight, deep warm shadows, cinematic lighting, medium close-up with
-  the main character filling the frame, richly detailed retro Japanese background, vertical 9:16 composition, no text`;
-  then the character, word for word: **A, the nice guy** (いい人): `a short round-faced Japanese office worker with
-  droopy eyebrows, a forced apologetic smile and sweat drops, beige knit cardigan, white shirt, loose brown tie`;
-  **B, the cold successful man** (成功者): `a tall Japanese man with a sharp jaw, slicked-back hair, narrow cold eyes
-  and a faint smirk, charcoal three-piece suit, gold watch`; a third character a story needs is described once and used word for word in each of its prompts, and drawn first on a sheet of its own (the boss C of #202: `stories/media/2026-12-11-yasashii-binbou/PROMPT.md`, the model of a story's prompts); then what the scene shows. The cover is square (1024×1024;
-  shown 1080×920, its top and bottom 8 % cut), every other picture tall (1024×1536; shown 1080×1920, about a tenth cut
-  at each side): the main character in the middle 60 % of the width, the face above 0.56 of the height (the captions
-  stand from 0.57 to 0.70; the preview warns), the lower middle plain, no text in the picture. Every tall picture's
-  prompt ends with `keep every face fully inside the central 80% of the width, nobody cut off at the left or right
-  edge` (on the trial's picture of B in a crowd the people at both edges lost half their faces once the sides were
-  cut, common rule 26 and coordination rule 2d). A card scene has its own picture too (rule 2b: none twice); the
-  12-second opening rendered on 9/12/2026 with the real voice (12.5 s) showed its card on the dark sky without one. The pictures of the
-  trial are kept in `stories/media/fushi-mau/` (its `README.md` says what each is): the character sheet, and the
-  cover and the three scenes of the opening of 「優しい人ほど一生貧乏」, which that story's video uses (`file:` searches).
-- **The typeface**: Noto Serif JP (the variable font of Google Fonts, SIL Open Font License) at its heaviest weight,
-  `fonts/NotoSerifJP-wght.ttf`, fetched by the workflow and by `tools/setup_session.sh` (`NEWS_FUSHI_FONT=<file>`
-  names another); without it the usual typeface is used and the run says `warning: fushi font … not found`.
-- The pictures move gently (`push-in`, `pull-back`, a slow `pan`), never `hold`; `"depth"` is left out (the depth
-  effect bends a drawing), as on the trial.
-- **A drawing with a face near its side** (ChatGPT does not always keep the edge rule: 7 of the 18 drawings of #202) is
-  padded, not sent back: `python tools/fushi_pad.py <NN.jpg> <NN-pad.jpg>` puts it whole across the frame, above and
-  below it a blurred, darkened copy of itself feathered into it, and the story is asked for `NN-pad.jpg` (the drawing
-  as sent stays beside it); `--at 0` puts the drawing at the top, which lifts its faces out of the captions (picture 08
-  of #202). The story then carries `"fx": {… "gentle": true}` (a move of about a tenth): the usual quarter cuts the
-  sides again. Tried on #202: the whole picture (`"fit": "contain"`) is far smaller and floats on a blur, and was not
-  kept. A face the drawing itself cuts at its edge stays cut: that one is drawn again.
+  (The trial's opening, Claude's placeholder.) The first line names the painting and what it hides or asks (common
+  rule 12). `headline` and `label` are not shown (kept for the lists). Scenes of 1–3 lines, one detail a scene where
+  the words allow it; Claude may cut a scene in two where the camera needs it, the words unchanged. A painter's name
+  or a title the voice reads wrongly gets a `say`.
+- **The pictures** (Claude's):
+  1. **The painting at full size**: `wiki:<its Japanese title>`, `wiki:<its English title> (painting)`, or the
+     museum's open-access file, the largest copy (the trial's Commons file is 7050 px wide; the find keeps 1920),
+     sharpened with `python3 -I tools/upscale.py <in> <out> --long 5400`, so that a tenth of its width still fills the
+     frame. The colours as the museum shows them; no copy with a frame, a wall, a watermark or words on it.
+  2. **Every picture of the painting is a clip of the camera over it**: `python tools/meiga_zoom.py <spec> <out.mp4>`
+     (its docstring says how; `--at <seconds> <still.jpg>` writes one frame to look at). **The first picture, at
+     0.0 s, is the whole painting across the width on black, coming in on its figures within 2 seconds** (as both
+     samples open; rule 2a); then, line by line, the detail the voice speaks of, full screen (the face, the hands,
+     the object), and a slow pan from one figure to the next when the line goes from one to the other; a detail
+     painted in the dark (the basket of 「晩鐘」) is lit (`lift`) while the rest goes a little darker (`dim`). What the
+     line speaks of stays between y 300 and y 1300 of the frame (the tag above it, the captions under it). Each clip
+     at most 5 s and as long as its time on screen plus half a second: `python tools/uchu_anim/clips.py
+     stories/<story>.json` prints those times from the real voice (the voice engine running: `bash
+     tools/voicevox_session.sh`; it also says the clips have no entry in its recipe file, which is for channel 4's
+     animations: leave it). Kept as `stories/media/<story>/<NN-name>.mp4` beside its recipe `<NN-name>.zoom.txt` (not
+     `.json`) and `<NN-name>.credit.txt` (the painting, its painter, years, museum and licence, then 「…をコードで拡大」),
+     picked as `file:` with `"move": "hold"`. A second clip over the same painting is a new picture (rule 2b; Claude's
+     reading, as on channel 4); the same view twice is not.
+  3. **The painter's card** where the voice names the painter (the insert of 「Breaking Home Ties」): `python
+     tools/meiga_card.py <painting> <photo> <year> <out.jpg>` sets a real photograph of the painter (or a
+     self-portrait) in an old wooden frame over the painting blurred, a torn paper label with the year under it; a
+     clip of it then moves it a little (two views from 1.0 to 0.95 of its width, the tool's docstring).
+  4. **Other pictures the story names** (another painting of the painter, the X-ray, the museum, a photograph of the
+     time) full screen too, as clips over them or picked with a gentle `push-in`; each the right thing, checked on its
+     page (common rule 19).
+  5. The searches run on GitHub (`wiki:` for the painting and the painter, `web:<title> X線 => <wish>` and the like);
+     `tools/get_find.sh` takes the files one by one.
+- **Music**: Satie's Gymnopédie No.3 at 0.7 (`music:file:stories/media/music/satie-gymnopedie-3.mp3`), as the trial.
+- **The caption** (the script side's): as every channel's; hashtags such as `#名画 #絵画 #アート #shorts` and the
+  painter's name; the ※ note for a disputed reading; the credit line names the museum.
 
 **`kiroku` — channel 6 (9/12/2026; the four changes of the trial of 11/12/2026 approved on 12/12/2026; the 1:1 window and the title at the top since 12/12/2026: the first bullet under the example wins over the lines here where they differ).** The look
 of 「10分でわかる満州国」 in the vertical frame, quicker: the archive picture fills the screen, a little darker, its corners and its foot in dark navy; the scene's `era` in a small
@@ -805,8 +807,8 @@ it stands in that channel's own section.
    (67 < n ≤ 90): the ceiling of that one video becomes n (owner, 9/12/2026, of the Nogi script of issue #197 measured
    at 72.6 s: "Cho dài 72 giây lần này"; `2026-12-09-nogi-meiji` carries 75). Only on the owner's word, for one video.
    **Channel 4's `uchu` videos are at least 60 s with no ceiling** (owner, 9/12/2026: "Bỏ luật thời gian, chỉ cần
-   tối thiểu 60s"; the block of `uchu`). **Channel 14's `fushi` videos have no ceiling either** (owner, 11/12/2026:
-   "Đổi luật, cứ làm đúng như kịch bản t gửi, đừng quan tâm đến thời gian"; the block of `fushi`). **Nor
+   tối thiểu 60s"; the block of `uchu`). **Channel 14's videos have no ceiling either** (owner, 11/12/2026, of a
+   `fushi` script: "Đổi luật, cứ làm đúng như kịch bản t gửi, đừng quan tâm đến thời gian"; `meiga` since 12/12/2026). **Nor
    channel 13's `xpost` videos** (owner, 11/12/2026, of a script of 158 s: "Giữ nguyên, dựng đi"; the block of
    `xpost`). **Channel 6's `kiroku` documentary is at least 60 s, with no ceiling** (owner, 11/12/2026: "Trên 60s là đc";
    90–100 s from 9/12/2026): `python -m news` refuses a `kiroku` voice under 60 s, as channel 4's.
@@ -1122,7 +1124,7 @@ deleted (common rule 18).
 | 9 (block 9) | `[9. Chuyện thật ít người biết 3選]` | none on screen (`showa`) | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 7 (`bbs`), 12 (`2ch`) | `[7. Truyện bảng tin]`, `[12. Truyện 2ch gia đình A]` | the board's name or tag, the script's | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 13 (`ikimono`) | `[13. Truyện 2ch gia đình B]` | the script's `kicker` (「生き物の不思議」), in a green tag at the top left | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
-| 14 (`fushi`) | `[14. Tình huống 60 giây]` | the script's `kicker` (「残酷な理由3選」), big under the title on the cover | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
+| 14 (`meiga`) | `[14. Tình huống 60 giây]` | the script's `kicker` (「名画の秘密」), in a crimson tag at the top left | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 6 (`kiroku`) | `[6. Thế chiến 2]` | the script's `kicker`, small in gold on the title card | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 4 (`uchu`) | `[4. Sao Nhật B]` | the script's `kicker`, in a purple tag at the top left | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
 | 2, 3, 5, 10, 11 (the video channels) | `[2. Review phim A]` … `[11. Review phim B]` | free, the script's | 1.25, 0.05, 0.15 | gentle piano, 0.7 |
@@ -1455,6 +1457,10 @@ in `stories/`, their frames in the engine.
   (owner: "đổi nội dung cho kênh này ( k dùng ảnh AI nữa )"; channel 13 makes `ikimono` since). One video, #204
   `2026-12-11-sensei-500en`, and the trials `2026-12-09-thu-xpost-41nin`, `2026-12-09-thu-xpost-anh`. Its block:
   `git show c28bf82:CLAUDE.md`.
+- **Stopped on 12/12/2026**: channel 14's harsh truths about money and people, 「…残酷な理由3選」, over Shōwa
+  caricatures drawn by ChatGPT, in the `fushi` frame (owner, of those pictures: "đây cũng là tranh AI, chuyển sang chủ
+  đề nào k cần tranh AI đc k"; channel 14 makes `meiga` since). One video, #202 `2026-12-11-yasashii-binbou`; the
+  trial's pictures in `stories/media/fushi-mau/`. Its block: `git show a842780:CLAUDE.md`.
 - **Stopped on 9/12/2026**: channel 14's 60-second situations under a clock, in the `countdown` frame (owner: "đẩy lên
   nhánh main thay cho luật cũ, xoá luật cũ đi đừng để chồng chéo"; channel 14 makes `fushi` since). No video of it was
   made, only the trial `2026-12-08-thu-countdown-shuden`. Its block: `git show fa15c68:CLAUDE.md`.
@@ -1611,12 +1617,19 @@ videos by their frame and by the name in the seal:
   `Scene.framed` shoots every picture at 1080×720 (`IKIMONO_SHOT`) and `ikimono_plate` sets it in the rounded window
   over its blurred copy; `ikimono_page` is the page of a scene without a picture. `tools/ikimono_thuoc.py` draws the
   ruler. `tools/encode_test.py` encodes it.
-- `"style": "fushi"` (9/12/2026, channel 14; "What the script side pushes" says what a story carries): the `nazo` frame
+- `"style": "fushi"` (9/12/2026, channel 14 until 12/12/2026; what a story carried: `git show a842780:CLAUDE.md`): the `nazo` frame
   underneath (`layout` "nazo", flag `fushi`), its own typeface (`fushi_face`, used by `font()` whatever the story's
   `fx`); `fushi_layout` and `fushi_cover` (the white page of the first scene, its picture in the band from
   `FUSHI_COVER_TOP`), `fushi_card`, `fushi_leak` and `draw_fushi_card` (a scene with a value: `Scene.fushi_card`),
   `draw_fushi_caption` in `news/render.py`; `encode` and `stills` draw no quote and no caption under the cover, and a
-  value scene has the hit on the sound. `tools/encode_test.py` encodes it.
+  value scene has the hit on the sound. `tools/encode_test.py` encodes it. Its kind stopped on 12/12/2026.
+- `"style": "meiga"` (12/12/2026, channel 14; its block in the first section says what a story carries): the `uchu`
+  frame underneath (`layout` "nazo", flags `uchu` and `meiga`): the tag, the captions and the hook of `uchu` in
+  crimson and gold (`uchu_mark`), placed by `MEIGA_*` in `news/render.py`; `meiga_shade` darkens the top and the foot
+  of a picture a little for the words, `meiga_label` is the big label of a note (a second part after 「｜」),
+  `meiga_whole` a picture shown whole across the width on black, `meiga_wall` the page of a scene without a picture.
+  Its pictures are clips of `tools/meiga_zoom.py` (the camera over the painting) and `tools/meiga_card.py` (the
+  painter's card). `tools/encode_test.py` encodes it.
 - `"style": "jidai"` — **the frame of every history video since 30/11/2026** (block 3, "Must — the frame and the
   pictures"; trial `2026-11-30-thu-jidai-takamatsu`, issue #112, owner: "ổn"): the title bar, the picture across the
   whole width, the headline and the hook on its darkened foot, big captions on the black under it. `tools/encode_test.py`

@@ -5,9 +5,9 @@ File này nằm ở gốc repo `japan-news-video-factory` (`HUONG-DAN-BEN-KICH-B
 `CLAUDE.md` của repo `japan-remix-video-factory`. Khi một khung đổi cách ghi, Claude sửa cả hai nơi.
 
 Hai khung mới (`bbs`, `2ch`) đang chờ chủ kênh duyệt trên bản thử ngày 8/12/2026; chủ kênh đổi gì thì file này được
-sửa theo. Khung `fushi` của kênh 14 (mục 3.3) đã được chủ kênh chốt ngày 9/12/2026, khung `ikimono` của kênh 13 (mục
-3.9) ngày 12/12/2026. Khung `countdown` (tình huống 60 giây) đã bỏ cùng loại cũ của kênh 14; khung `xpost` (bài đăng
-dài) đã bỏ cùng loại cũ của kênh 13.
+sửa theo. Khung `ikimono` của kênh 13 (mục 3.9) và khung `meiga` của kênh 14 (mục 3.3) đã được chủ kênh chốt ngày
+12/12/2026. Khung `countdown` (tình huống 60 giây, 8/12) và khung `fushi` (「…残酷な理由3選」, 9–12/12) đã bỏ cùng các
+loại cũ của kênh 14; khung `xpost` (bài đăng dài) đã bỏ cùng loại cũ của kênh 13.
 
 ## 0. Từ 9/12/2026: tập trung sản xuất 6 kênh — 4, 6, 8, 12, 13, 14
 
@@ -21,7 +21,7 @@ khoản theo các video trên trang (`python tools/video_issue.py --list` đánh
 | 8 | `user5522168588157` | Từ 9/12/2026: **Chuyện người nổi tiếng thế giới** — chuyện thật của một người nổi tiếng thế giới, kể ở ngôi thứ ba, trên ảnh thật của người đó — repo `japan-remix-video-factory` (mục 3.6) | không cần gì: có kịch bản là dựng (khung `PersonFrame`) |
 | 12 | 家族の健康ノート `@kazoku_kenko_1` | Truyện 2ch gia đình A — khung `2ch` (mục 3.2) | không cần gì |
 | 13 | (tên bị che trên ảnh) | Từ 12/12/2026: **sinh vật kỳ lạ** (生き物の不思議) — ảnh và video thật, **không dùng ảnh AI** — khung `ikimono` (mục 3.9) | không cần gì: có kịch bản là dựng (ảnh, video Claude tìm) |
-| 14 | 命を救った決断 `@inochi_no_ketsudan` | Từ 9/12/2026: sự thật tàn nhẫn về tiền và con người 「…残酷な理由3選」, tranh biếm hoạ kiểu Shōwa — khung `fushi` (mục 3.3) | tranh vẽ riêng cho từng bài: Claude viết prompt theo kịch bản đã duyệt, chủ kênh nhờ ChatGPT vẽ |
+| 14 | 命を救った決断 `@inochi_no_ketsudan` | Từ 12/12/2026: **bí mật của danh hoạ** (名画の秘密) — kể một câu chuyện từ một bức tranh thật, máy quay lướt trên tranh, **không dùng ảnh AI** — khung `meiga` (mục 3.3) | không cần gì: có kịch bản là dựng (tranh, ảnh hoạ sĩ Claude tìm) |
 
 Trang của 6 tài khoản vẫn là nội dung cũ (trước 8/12/2026): chưa kênh nào có video loại mới. Phiếu của 6 kênh này được
 Claude dựng trước; kênh 1 vẫn dựng như cũ; phiếu kênh khác vẫn dựng, sau 6 kênh này.
@@ -67,10 +67,10 @@ Mọi video đọc bằng một giọng nam 青山龍星; các nhân vật đư�
 | 11 | Review phim B | news | như kênh 2 | như kênh 2 |
 | 12 | Truyện 2ch gia đình A | news | `2ch` | máy tự vẽ bảng thoại |
 | 13 | Truyện 2ch gia đình B (tên tài khoản; từ 12/12/2026 làm sinh vật kỳ lạ) | news | `ikimono` (mục 3.9) | ảnh và video thật của con vật (Claude tìm), thước so kích thước Claude vẽ bằng code; không ảnh AI |
-| 14 | Tình huống 60 giây (tên tài khoản; từ 9/12/2026 làm 「…残酷な理由3選」) | news | `fushi` (mục 3.3) | tranh biếm hoạ kiểu Shōwa vẽ riêng cho bài (ChatGPT), bìa trắng |
+| 14 | Tình huống 60 giây (tên tài khoản; từ 12/12/2026 làm bí mật của danh hoạ 名画の秘密) | news | `meiga` (mục 3.3) | tranh thật đã hết bản quyền và ảnh thật của hoạ sĩ (Claude tìm); máy quay lướt trên tranh vẽ bằng code; không ảnh AI |
 
 Máy chặn (báo `WRONG CHANNEL?`) khi: `bbs` không nằm ở phiếu kênh 7; `2ch` không ở kênh 12; `ikimono` không ở kênh
-13; `fushi` không ở kênh 14; `showa` không ở kênh 9; `kiroku` không ở kênh 6; `uchu` không ở kênh 4; kênh 1 thiếu
+13; `meiga` không ở kênh 14; `showa` không ở kênh 9; `kiroku` không ở kênh 6; `uchu` không ở kênh 4; kênh 1 thiếu
 một trong ba con dấu `皇室の物語` / `皇室の話題` / `皇室秘話`; kịch bản kênh 8 đẩy nhầm sang repo news. Các cặp kênh giống nhau
 (3–4, 5–10, 2–11) máy không phân biệt: số kênh trên
 phiếu chính là tài khoản đăng.
@@ -145,61 +145,65 @@ Phần chung của mọi file ở repo news:
   **cảnh nào cũng phải có** (cảnh đọc trên 6 giây: 2 tranh), không tranh nào dùng 2 lần, cùng một nhân vật thì giữ
   cùng một dáng vẻ ở mọi tranh. Không có tranh thì bảng chiếm cả trang như bản thử ngày 8/12.
 
-### 3.3 Kênh 14 — `fushi` (sự thật tàn nhẫn 「…残酷な理由3選」, chốt ngày 9/12/2026)
+### 3.3 Kênh 14 — `meiga` (bí mật của danh hoạ 名画の秘密, chốt ngày 12/12/2026)
 
-Chủ kênh gửi video Nhật 「なぜ低学歴ほど金持ちになるのか残酷すぎる理由」: *"làm dạng này đc ko … mà ng nhật rất thích"*,
-rồi *"chốt kênh này vào kênh 14"*; xem bản thử 12 giây đầu xong: *"Ok chốt, đẩy lên nhánh main thay cho luật cũ, xoá
-luật cũ đi đừng để chồng chéo"*. Luật "tình huống 60 giây" (`countdown`) cũ của kênh 14 đã xoá; tên phiếu vẫn là
-`[14. Tình huống 60 giây]` (tên tài khoản).
+Ngày 12/12/2026 chủ kênh thấy tranh biếm hoạ ChatGPT vẽ cho kênh 14 và nói: *"đây cũng là tranh AI, chuyển sang chủ đề
+nào k cần tranh AI đc k"*, chọn chủ đề số 4 Claude đề xuất (*"ok chọn cái 4"*: bí mật của danh hoạ), gửi hai video mẫu
+(「最後の晩餐」 của một kênh Ả Rập: *"làm dạng này đc k nhỉ"*; tranh 「Breaking Home Ties」 của Norman Rockwell kể từng chi
+tiết: *"phải kể 1 câu chuyện từ bức tranh"*), rồi xem bản thử 17 giây về 「晩鐘」 của Millet: *"ổn r, đẩy lên đi"*.
+**Mục này là toàn bộ luật riêng của kênh 14.** Kênh 14 **không dùng ảnh AI** (luật chung 14 cho phép ảnh AI không áp
+cho kênh này). Dạng 「…残酷な理由3選」 (`fushi`, 9–12/12/2026) đã bỏ, luật cũ đã xoá; video #202 vẫn nằm trong danh sách.
+Tên phiếu vẫn là `[14. Tình huống 60 giây]` (tên tài khoản).
 
-**Nội dung**: một câu hỏi về tiền, công việc, con người (vì sao người tốt nghèo, vì sao người lạnh lùng giàu…), trả
-lời bằng 3 lý do tàn nhẫn, kể thẳng, có cú lật. Tốc độ 1.25.
-
-**Độ dài: không giới hạn trên, dựng đúng nguyên văn kịch bản chủ kênh gửi** (chủ kênh, 11/12/2026, khi kịch bản
-「優しい人ほど一生貧乏」 đo ra 75,9 giây: *"Đổi luật, cứ làm đúng như kịch bản t gửi, đừng quan tâm đến thời gian"*;
-trước đó là 61–65 giây). Máy không chặn video kênh 14 vì dài nữa; mức tối thiểu 61 giây (luật chung số 2) vẫn giữ
-(Claude hiểu vậy, chủ kênh chưa nói về mức dưới). Kịch bản chủ kênh dán thẳng vào chat thì Claude dựng nguyên văn,
-tự chia cảnh (không đổi chữ), mở phiếu và viết caption từ chính lời kịch bản, như video #199 của kênh 4.
+**Mỗi video: một bức tranh thật nổi tiếng và câu chuyện thật nằm trong nó**, kể từ chính bức tranh, từng chi tiết một:
+- Chọn tranh người Nhật nhìn là biết ngay (「晩鐘」, 「落穂拾い」, 「叫び」, 「真珠の耳飾りの少女」, 「最後の晩餐」, 「星月夜」,
+  「モナ・リザ」, tranh của 北斎, 広重…).
+- Kể ai có trong tranh, mỗi người đang làm gì và điều đó có nghĩa gì (bàn tay, ánh mắt, một đồ vật); hoạ sĩ là ai, năm nào.
+- Rồi một bí mật hay một cú lật: X-quang thấy gì dưới lớp sơn, những người trong tranh sau này ra sao, vì sao vẽ, bán
+  được bao nhiêu.
+- Là **câu chuyện**, không phải bài giảng lịch sử mỹ thuật. Một video một bức tranh; tranh khác hay ảnh chỉ đưa vào khi
+  câu chuyện nhắc tới.
+- **Chỉ tranh đã hết bản quyền**: hoạ sĩ mất hơn 70 năm (Rockwell mất năm 1978 nên tranh của ông chưa dùng được).
+- **Đúng sự thật**: chuyện nào còn tranh cãi (như cái hộp giống quan tài trẻ em dưới giỏ trong 「晩鐘」: ảnh X-quang năm 1963
+  thấy một hình hộp, Dalí cho rằng đó là quan tài) thì kể là "người ta tìm thấy / người ta nói", và caption ghi ※ điều đã
+  biết chắc.
+- Độ dài: **tối thiểu 61 giây, không giới hạn trên**; đo bằng `python tools/readings.py`.
 
 ```json
-{"title": "…", "date": "2026-12-10", "stage": "script", "issue": 207, "style": "fushi",
- "kicker": "残酷な理由3選", "masthead": "なぜ「優しい人」ほど\n一生貧乏なのか？",
- "keywords": ["冷たい人", "貧乏", "残酷な理由"],
+{"title": "…", "date": "2026-12-13", "stage": "script", "issue": 211, "style": "meiga",
+ "kicker": "名画の秘密", "keywords": ["ある秘密", "1859年", "思いもよらないもの"],
  "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}, "voice": 2.4,
  "fx": {"motion": true, "text": true, "enhance": true},
  "scenes": [
-  {"label": "表紙", "headline": "いい人は金持ちになれない", "lines": ["「いい人」でいる限り、あなたは一生お金持ちになれません。"]},
-  {"label": "成功者", "headline": "成功者は冷たい", "lines": ["実は、世の中の成功者のほとんどは、"]},
-  {"label": "冷たい人", "headline": "冷たい人", "lines": ["他人から見れば「冷たい人」です。"]},
-  {"label": "貧乏", "headline": "優しい人ほど貧乏", "lines": ["優しい人ほど貧乏になる、"]},
-  {"label": "理由", "value": "残酷な理由", "headline": "残酷な理由", "lines": ["残酷な理由を3つ言います。"]},
-  {"label": "理由1", "value": "断る勇気", "evidence": "1つ目", "headline": "断る勇気がない", "lines": ["1つ目、「断る勇気」がないから。"]}]}
+  {"label": "晩鐘", "headline": "晩鐘の秘密", "lines": ["ミレーの「晩鐘」で祈る夫婦の足元には、ある秘密が隠されていました。"]},
+  {"label": "ミレー", "headline": "ミレー 1859年", "lines": ["描いたのは、農民の画家ミレー。1859年のことです。"]},
+  {"label": "祈り", "headline": "祈る二人", "lines": ["夫は帽子を握りしめ、妻は手を合わせて、うつむいています。"]},
+  {"label": "かご", "headline": "かごの下", "lines": ["ところが、足元のかごの下から、のちに思いもよらないものが見つかったのです。"]}]}
 ```
-(Đây đúng là đoạn mở đầu của bản thử chủ kênh đã duyệt, từng dòng một: một câu được cắt làm hai cảnh, giữ nguyên chữ,
-để tranh đổi theo lời.)
 
-- **Cảnh đầu là bìa**: trang trắng, `masthead` (tiêu đề, một câu hỏi, **tối đa 28 chữ, 2 dòng**; muốn ngắt dòng chỗ
-  nào thì đặt `\n` ở đó) chữ đen trong hộp xám, `kicker` (「残酷な理由3選」, **tối đa 12 chữ**) chữ đen to bên dưới,
-  tranh bìa nằm dưới nữa. Câu của cảnh đầu là **câu hook** (câu đầu kịch bản, bản thử là 「「いい人」でいる限り、
-  あなたは一生お金持ちになれません。」; tiêu đề chỉ hiện trên bìa, không đọc); bìa đứng yên suốt lúc đọc, không có phụ
-  đề, hết câu thì trắng xoá rồi vào cảnh 2.
-- **Sau bìa**: tranh phủ kín màn hình, phụ đề chữ trắng đậm (kiểu chữ Mincho) ở hơi dưới giữa màn hình, mỗi dòng
-  khoảng 13 chữ, tối đa 2 dòng; chữ trong `keywords` in **màu cam**.
-- **Cảnh có `"value"` là một thẻ**: tranh tối lại, `value` hiện to màu trắng trong 「」 (**tối đa 14 chữ**),
-  `evidence` nhỏ màu cam phía trên (「1つ目」「2つ目」「3つ目」), chớp trắng, có tiếng nhấn; thẻ đứng hết cảnh, phụ đề vẫn
-  chạy bên dưới. Dùng cho câu 「残酷な理由を3つ言います」 và cho mở đầu từng lý do (`value` = lý do gói trong vài chữ).
-- Không cần `"quote"` (khung này không in câu to giữa màn hình). Mỗi cảnh có `label` và `headline` (không hiện, để
-  tra). Một cảnh = một ý ngắn: **cứ 3–4 giây một tranh** (tối đa 5 giây), cảnh đọc lâu hơn thì Claude đặt 2 tranh;
-  video 64 giây cần khoảng **16–20 tranh**, video 76 giây khoảng 23. Cảnh ngắn thì tranh đổi nhanh, giống bản thử (mỗi cảnh 1,5–3,8 giây).
-- **Dáng bài của video mẫu và bản thử** (Claude đọc từ video mẫu, lời là của bên kịch bản): đọc câu hook trên bìa →
-  một câu lật khiến người xem ở lại (「実は、世の中の成功者のほとんどは、他人から見れば『冷たい人』です」) → thẻ
-  「残酷な理由」 với 「…3つ言います」 → mỗi lý do mở bằng thẻ của nó rồi kể trong 2–4 cảnh → lý do mạnh nhất để cuối.
-- **Tranh vẽ riêng cho từng bài**: kịch bản được duyệt thì Claude viết prompt cho từng cảnh (câu phong cách cố định và
-  hai nhân vật cố định ở `CLAUDE.md`, khối "`fushi` — channel 14"), chủ kênh gửi cho ChatGPT vẽ kèm tờ nhân vật
-  (`stories/media/fushi-mau/nhan-vat.jpg`), rồi gửi tranh lại. Nhân vật là người bịa (A người tốt bụng áo len be, B
-  người thành công lạnh lùng vest xám than), **không vẽ người thật**. Tranh do AI vẽ nên caption ghi thêm dòng
-  ※「※画像はAIで生成したイメージです」.
-- `keywords`: chữ in màu cam trong phụ đề.
+- **Khung**: tranh phủ kín màn hình, máy quay lướt trên tranh như video mẫu. Nhãn đỏ sẫm `kicker` ở góc trên trái
+  (「名画の秘密」); phụ đề trắng ngay dưới giữa màn hình, từ trong `keywords` tô **vàng kim**. **Không viết hay vẽ gì lên
+  tranh** (không vòng tròn, mũi tên, nhãn chữ).
+- **Câu đầu** nêu tên bức tranh và điều nó giấu hay câu hỏi của nó (như câu đầu bản thử ở trên).
+- `keywords` (vàng kim): con số và từ mạnh.
+- `value` của cảnh (một năm, một con số: 「1963年」) sẽ hiện chữ lớn ở trên suốt cảnh; không bắt buộc, bản thử không có.
+- `headline`, `label`: không hiện, vẫn ghi (để liệt kê). Cảnh 1–3 câu, mỗi cảnh một chi tiết nếu được; Claude có thể
+  tách cảnh để máy quay đổi chi tiết, chữ giữ nguyên. Tên hoạ sĩ, tên tranh đọc sai thì thêm `say`.
+- Bên kịch bản **không** ghi `searches`, ảnh, nhạc: Claude thêm.
+- **Claude làm phần hình**:
+  - tìm bản tranh lớn nhất của bảo tàng và làm nét;
+  - giây 0.0 hiện cả bức tranh trên nền đen rồi máy tiến vào các nhân vật trong 2 giây;
+  - mỗi câu một chi tiết phủ kín màn hình (khuôn mặt, bàn tay, đồ vật), lia chậm từ người này sang người kia;
+  - chi tiết nằm trong bóng tối thì làm sáng lên;
+  - ảnh thật của hoạ sĩ trong khung gỗ cũ, nhãn giấy ghi năm;
+  - tranh khác hay ảnh X-quang khi câu chuyện nhắc tới;
+  - mỗi đoạn tối đa 5 giây.
+- **Viết câu nào cũng chỉ vào một chi tiết nhìn thấy được thì Claude dễ dựng nhất**: 「夫は帽子を握りしめ」, 「足元のかご」,
+  「左の女性の手」.
+- Nhạc: Satie Gymnopédie số 3, nhỏ (0.7).
+- Caption: như mọi kênh; hashtag kiểu `#名画 #絵画 #アート #shorts` và tên hoạ sĩ; dòng ※ cho chuyện còn tranh cãi.
+- Bản thử khung (chỉ để xem khung, không đăng): `stories/2026-12-12-thu-meiga-bansho.json` (17 giây, 「晩鐘」 của Millet; 4
+  câu trong đó là Claude viết tạm cho bản thử, kịch bản thật do bên kịch bản viết).
 
 ### 3.4 Kênh 2, 3, 5, 10, 11 — cắt từ video chủ kênh gửi (`band`, nguồn dọc thì `full`)
 
