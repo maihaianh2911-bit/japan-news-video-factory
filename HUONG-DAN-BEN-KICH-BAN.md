@@ -280,6 +280,11 @@ giây trở lên, không giới hạn trên** (chủ kênh, 11/12/2026: *"Trên 
   Phần còn lại Claude lo: ảnh được đặt trong ô vuông viền vàng giữa màn hình, nền phía sau là chính ảnh đó làm mờ và
   tối; ô năm ở góc trên bên phải của ô vuông; nhãn đỏ, tên ảnh và phụ đề nằm dưới ô vuông. Thẻ tiêu đề (khoảng 5 giây
   đầu) và cảnh tổng kết "3 lý do" vẫn tràn cả màn hình như trước. Các video làm trước ngày 12/12/2026 giữ nguyên.
+- **Không dùng ảnh người chết, vết thương, cảnh hành quyết** (chủ kênh, 12/12/2026: *"có, thêm cái 2 vào"*; TikTok
+  gắn cảnh báo, không đẩy lên trang đề xuất hoặc gỡ video có những ảnh này, kể cả ảnh tư liệu): không xác người, vết
+  thương, máu, lúc hành quyết hay lúc chết, người chết đói hay bị bỏng, kể cả ở góc ảnh hay trong tranh vẽ. **Kịch bản
+  vẫn kể được cái chết và con số thương vong như thường**: chỉ phần ảnh bị giới hạn, và Claude lo phần đó (câu nói về
+  người chết thì ảnh là người lúc còn sống, nơi xảy ra, đài tưởng niệm, hoặc hình con số vẽ bằng code).
 - **Cảnh 1 là thẻ tiêu đề**, hiện ngay từ khung hình đầu: `headline` là câu hỏi của video (2 dòng, xuống dòng bằng
   `\n`; từ nào có trong `keywords` thì tô đỏ), `kicker` là dòng vàng nhỏ (tối đa khoảng 10 chữ), `masthead` là tên
   sự kiện viết rất to (tối đa 12 chữ), `era` là năm, viết giãn chữ màu vàng dưới tên. Cảnh 1 không cần `"quote"`.
