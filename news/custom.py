@@ -580,6 +580,32 @@ def hook_warnings(data):
     return warnings
 
 
+KIROKU_WINDOW_FROM = "2026-12-12"   # channel 6's pictures in the 1:1 window (owner, 12/12/2026: "ổn, đưa lên đi")
+
+
+def kiroku_warnings(data):
+    """Channel 6 (the "kiroku" frame) shows its pictures in a 1:1 window with the video's title at the top since
+    12/12/2026 (owner, of the trial `2026-12-12-thu-kiroku-mado`: "ổn, đưa lên đi"): a story dated from that day
+    carries "gentle" and "window" in its "fx" (Claude adds them when the script side did not). The first scene's
+    headline is that title for the whole video: 2 rows at most. Warnings, not problems: the videos made before keep
+    the full frame."""
+    if data.get("style") != "kiroku" or str(data.get("date") or "") < KIROKU_WINDOW_FROM:
+        return []
+    warnings = []
+    fx = data.get("fx") if isinstance(data.get("fx"), dict) else {}
+    missing = [key for key in ("gentle", "window") if not fx.get(key)]
+    if missing:
+        warnings.append(f'"fx" has no {" and no ".join(repr(key) for key in missing)}: channel 6 shows every picture '
+                        f'in the 1:1 window since 12/12/2026; add "gentle": true, "window": true')
+    scenes = data.get("scenes")
+    first = scenes[0] if isinstance(scenes, list) and scenes and isinstance(scenes[0], dict) else {}
+    headline = first.get("headline") if isinstance(first.get("headline"), str) else ""
+    if fx.get("window") and (len(headline.split("\n")) > 2 or len(headline.replace("\n", "")) > 30):
+        warnings.append("scene 1: its headline is the video's title at the top for the whole video: 2 rows of "
+                        "about 15 characters at most")
+    return warnings
+
+
 def read(path):
     """Read and check a story; raises StoryError listing every problem."""
     path = Path(path)
@@ -807,7 +833,7 @@ def main():
     except StoryError as error:
         sys.exit(f"error: {error}")
     report_without_picture(data)
-    for warning in voice_warnings(data) + hook_warnings(data) + done_warnings(sys.argv[1]) + review_warnings(data):
+    for warning in voice_warnings(data) + hook_warnings(data) + kiroku_warnings(data) + done_warnings(sys.argv[1]) + review_warnings(data):
         print(f"warning: {warning}")
     caption = caption_path(sys.argv[1])
     if caption.exists():

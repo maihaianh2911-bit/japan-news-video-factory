@@ -213,7 +213,7 @@ hai, làm 昭和の物語 đi".
 | 3 | `[3. Sao Nhật A]` Japanese stars, cut from YouTube videos (the account out of beta) | news | `band` · `magazine`, `full` for a vertical source | cuts of the video the owner sends |
 | 4 | `[4. Sao Nhật B]` (the account's label) since 9/12/2026: a space explainer, at least 60 s, no ceiling | news | **`uchu`** (fixed 9/12/2026) | NASA/ESA/JAXA drawings and photographs, real photographs Claude searches; comparisons and animations Claude makes in code (`tools/space_pair.py`, `tools/uchu_anim/`); a script no photograph can show is drawn in code for the most part (the model video of 11/12/2026) |
 | 5 | `[5. Review hoạt hình A]` anime reviews | news | `band`, `full` | cuts of the video the owner sends |
-| 6 | `[6. Thế chiến 2]` (the account's label) since 9/12/2026: a calm documentary of history, at least 60 s | news | **`kiroku`** (9/12/2026) | real archive pictures Claude searches (`wiki:`, `jps:`, `web:`), each at most 5 s, fitting the words read; maps and figures Claude draws in code (`tools/kiroku_zu.py`, approved 12/12/2026) |
+| 6 | `[6. Thế chiến 2]` (the account's label) since 9/12/2026: a calm documentary of history, at least 60 s | news | **`kiroku`** (9/12/2026; the pictures in a 1:1 window under the video's title since 12/12/2026) | real archive pictures Claude searches (`wiki:`, `jps:`, `web:`), each at most 5 s, fitting the words read; maps and figures Claude draws in code (`tools/kiroku_zu.py`, approved 12/12/2026) |
 | 7 | `[7. Truyện bảng tin]` a story told on a thread board | news | **`bbs`** (new) | nothing: the board is drawn by the machine |
 | 8 | `[8. Chuyện người nổi tiếng thế giới]` since 9/12/2026: the true story of a real person known around the world, told in the third person | **remix** | `PersonFrame.tsx` of the `doodle` kit (`doodle/stories/<name>/story.json`) | real photographs of the person, Claude searches |
 | 9 | `[9. Chuyện thật ít người biết 3選]` | news | `showa` (block 9) | real photographs Claude searches |
@@ -396,7 +396,7 @@ unchanged, so that the picture changes with it.)
   sides again. Tried on #202: the whole picture (`"fit": "contain"`) is far smaller and floats on a blur, and was not
   kept. A face the drawing itself cuts at its edge stays cut: that one is drawn again.
 
-**`kiroku` — channel 6 (9/12/2026; the four changes of the trial of 11/12/2026 approved on 12/12/2026).** The look
+**`kiroku` — channel 6 (9/12/2026; the four changes of the trial of 11/12/2026 approved on 12/12/2026; the 1:1 window and the title at the top since 12/12/2026: the first bullet under the example wins over the lines here where they differ).** The look
 of 「10分でわかる満州国」 in the vertical frame, quicker: the archive picture fills the screen, a little darker, its corners and its foot in dark navy; the scene's `era` in a small
 gold-ruled tag at the top right; the scene's `headline` in a red label (about y 1090); what the picture shows, the
 picture's `"note"` (24 characters at most, Claude writes it with the picks: `熊本城（1874年）`), small at the left after
@@ -423,13 +423,37 @@ hợp với ý"); the video goes back into black at its end.
 {"title": "…", "date": "2026-12-10", "stage": "script", "issue": 205, "style": "kiroku",
  "kicker": "日本で最後の内戦", "masthead": "西南戦争", "keywords": ["西郷隆盛", "賊軍", "32万発"],
  "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15}, "voice": 2.4,
- "fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance": true},
+ "fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance": true, "gentle": true, "window": true},
  "scenes": [
   {"label": "西南戦争", "era": "1877", "headline": "なぜ英雄は、\n賊軍の将となったのか",
    "lines": ["1877年、日本で最後の内戦が起こりました。", "西南戦争。"]},
   {"label": "田原坂", "era": "1877年3月", "value": "約32万発", "evidence": "政府軍が1日に撃った弾",
    "headline": "17昼夜の激戦", "lines": ["政府軍が1日に撃った弾は、およそ32万発。"]}]}
 ```
+- **Since 12/12/2026 every picture stands in a 1:1 window, under the video's title** (owner, of the wide archive
+  pictures the tall frame cut to their middle: "Nhưng làm đầy khung 16:9 thế này thì video sẽ mất nội dung, cả ảnh cũng
+  thế", then "Hay cho to lên nhưng k cho tràn viền, kiểu khung 1 1 ấy, xong có tí nền"; of the trial "ok đc làm thử
+  đi", "có thể làm 1 cái tiêu đề trên đầu video đc k", and of its second version "ổn, đưa lên đi"). The model is the
+  trial `stories/2026-12-12-thu-kiroku-mado.json` (18.9 s, the Yamato). **Every channel-6 story carries `"fx": {…
+  "gentle": true, "window": true}`**: the script side writes it (`HUONG-DAN-BEN-KICH-BAN.md` §3.7), and Claude adds it
+  when it is missing (`python -m news.custom` warns of a `kiroku` story dated from 2026-12-12 without it). The videos
+  made before keep the full frame. What it does (`news/render.py`):
+  - **the title card** (the first ~5 s) and **the summary** (`points`) still fill the frame; as the card goes, its
+    picture fades into the window;
+  - **every other picture is shot square and set in a window 880×880 at (100, 380)**, a thin gold outline and a
+    shadow under it, over its own copy blurred, darkened and laid with navy (the "tí nền");
+  - **the first scene's `headline`** (the question of the title card) **stays at the top for the whole video** once
+    the card is gone (from y 190: white, its `keywords` red, up to 62 px, 2 rows, a short gold rule under it), so it is
+    **2 rows of about 15 characters at most** (`python -m news.custom` warns of a longer one);
+  - the year tag in the window's top-right corner (on the first scene at the top right while the card stands, then
+    gone with it), the red label straddling the window's foot (y 1260), the picture's note under it (y 1320), the
+    captions in their navy box at y 1480; a quote and the card of a `value` as before;
+  - **the moves are gentle** (about a tenth), so that the window keeps what the picture shows; a face stays above 0.93
+    of the window's height (the preview warns); a wide group photograph whose side people would be cut by the window
+    is shown whole (`"fit": "contain"`; rule 2d: on the trial a pan cut a sailor's face in half at the window's edge);
+  - a map or a figure drawn in code (`tools/kiroku_zu.py`, its content at y 250–1020 of the tall clip) is picked with
+    `"focus": [0.5, 0.12]`, so that the window shows the top square of the clip, where the map stands;
+  - `tools/kiroku_high.py` is for the full frame only: the pictures under the title card.
 - **The trial of 11/12/2026, `2026-12-11-thu-kiroku-yamato`** (owner, asked what could be better on #203, of Claude's
   four points: "Cả 4, sau đó làm thử 15s"; the trial is about 23 s, as the three sentences of the summary alone take
   10). The changes are in the engine since that day and **were approved on the trial on 12/12/2026** (owner: "Chốt cả
@@ -1539,6 +1563,11 @@ videos by their frame and by the name in the seal:
   says so; `Scene.lengths` starts a picture with the line its pick names (`Photo.line`, `Scene.line_moment`); the
   summary's rows are `kiroku_point_card` (their pictures: `kiroku_point_photos`) over `kiroku_backdrop`;
   `tools/kiroku_zu.py` draws the maps and figures, `tools/kiroku_high.py` sets a wide picture high in the frame.
+  Since 12/12/2026 `"fx": {"window": true}` (kiroku only, with `"gentle"`): `Scene.framed` shoots each picture square
+  and sets it in the window (`kiroku_window_plate`, the ground its own blurred copy; blended out of the full frame as
+  the title card goes), `kiroku_top_title` draws the video's title at the top (the first scene's headline, set by
+  `use_kiroku_top` in `scenes_for()` and `stills()`); the summary keeps `kiroku_backdrop`; `KIROKU_WINDOW*` hold the
+  window and the heights of the label, the note and the captions. A story without `window` renders as before.
 - `"style": "uchu"` (9/12/2026, channel 4; "What the script side pushes" says what a story carries): the `nazo` frame
   underneath (`layout` "nazo", flag `uchu`), no colour grade; `starfield`, `uchu_whole` (a whole picture over the sky,
   the lighter of the two, its edges feathered), `uchu_tag`, `uchu_label`, `uchu_layout` in `news/render.py`; a
