@@ -454,6 +454,18 @@ hợp với ý"); the video goes back into black at its end.
   - a map or a figure drawn in code (`tools/kiroku_zu.py`, its content at y 250–1020 of the tall clip) is picked with
     `"focus": [0.5, 0.12]`, so that the window shows the top square of the clip, where the map stands;
   - `tools/kiroku_high.py` is for the full frame only: the pictures under the title card.
+- **No picture of the dead, of a wound or of an execution** (12/12/2026; Claude pointed out that TikTok puts a
+  warning on such pictures, keeps the video off the feed or takes it down, archive photographs too, and that the stories
+  of Okinawa, Hiroshima or Iwo Jima will bring them; the owner: "có, thêm cái 2 vào"):
+  - not in any picture or clip of a channel-6 video: a body or a part of one, an open wound, blood, an execution or the
+    moment of a death, a starved or burnt person. Not even small in a corner, and not in a drawing, a woodblock print or
+    a film still that shows it plainly;
+  - a battle print of fighting men is fine, and so are wounded men carried by others with no wound seen (the print of
+    #198);
+  - where the words tell of deaths (「3000人以上が命を落としました」), the picture shows the people alive (the crew, a
+    portrait), the place, a memorial, or the figure drawn in code (`kazu`);
+  - the script still tells the deaths and their numbers: only the pictures are held. Claude checks every pick for it at
+    the review (common rule 19) and leaves out a picture that crosses it, whatever its search found.
 - **The trial of 11/12/2026, `2026-12-11-thu-kiroku-yamato`** (owner, asked what could be better on #203, of Claude's
   four points: "Cả 4, sau đó làm thử 15s"; the trial is about 23 s, as the three sentences of the summary alone take
   10). The changes are in the engine since that day and **were approved on the trial on 12/12/2026** (owner: "Chốt cả
