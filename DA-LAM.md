@@ -25,12 +25,13 @@ Phim tình cảm, phim truyền hình; cắt từ video chủ kênh gửi. Ghi t
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-### Kênh 3 — Sao Nhật A (từ 8/12/2026) (0 video)
+### Kênh 3 — Sao Nhật A (từ 8/12/2026) (1 video)
 
 Cắt video YouTube về sao Nhật, từ video chủ kênh gửi. Đọc cả bảng kênh 4 và bảng "Chuyện đời sao Nhật" đã dừng.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 13/12/2026 | 梅宮辰夫と娘アンナ、父の墓前の結婚報告 | Umemiya Tatsuo cả đời phản đối người yêu của con gái ("Haga là cây cầu mục"), mất năm 2019 khi hai bố con chưa làm hòa; 2024 Anna ung thư vú giai đoạn 3, ra mộ bố ngày giỗ; 2025 cưới người chồng sau 10 ngày quen và dẫn anh ra mộ bố báo hỷ (kịch bản chủ kênh viết, ảnh tự tìm) | #211 | `2026-12-13-umemiya-anna` |
 
 ### Kênh 4 — Sao Nhật B (từ 8/12/2026) (2 video)
 
