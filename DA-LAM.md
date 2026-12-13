@@ -100,7 +100,7 @@ video của dạng đó vẫn ghi dưới đây.
 | --- | --- | --- | --- | --- |
 | 11/12/2026 | 毎週月曜、僕から500円を奪い続けた鬼教師の話 | Thầy giáo bị ghét nhất trường thu của cậu học trò nhà nghèo 500 yên mỗi thứ Hai để "giữ bí mật" chuyện làm thêm; ngày tốt nghiệp thầy nghỉ việc, để lại cuốn sổ tiết kiệm: mỗi tuần 500 yên của cậu cộng thêm 5.000 yên của thầy, đủ tiền nhập học trường nghề (158 giây) | #204 | `2026-12-11-sensei-500en` |
 
-### Kênh 14 — Tình huống 60 giây (tên tài khoản; từ 12/12/2026: bí mật của danh hoạ 名画の秘密) (1 video)
+### Kênh 14 — Tình huống 60 giây (tên tài khoản; từ 12/12/2026: bí mật của danh hoạ 名画の秘密) (2 video)
 
 Từ 12/12/2026: mỗi video một bức tranh thật nổi tiếng và câu chuyện nằm trong nó, máy quay lướt trên tranh, khung
 `meiga`, không ảnh AI (chủ kênh, xem bản thử 「晩鐘」: "ổn r, đẩy lên đi"). Bức tranh đã kể thì không kể lại. Từ 9/12 đến
@@ -110,6 +110,7 @@ dạng đó vẫn ghi dưới đây. Dạng "tình huống 60 giây" (`countdown
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 11/12/2026 | 優しい人ほど一生貧乏な残酷な理由3選 | Người tốt mãi nghèo vì 3 lý do tàn nhẫn: không dám từ chối (thời gian bị lấy không), là bên bị bóc lột (lương rẻ, quân cờ rẻ của công ty), sợ bị ghét (không ai nhớ); người tốt thật là người đủ mạnh để chỉ bảo vệ người mình thương (kịch bản của chủ kênh, khung fushi, tranh ChatGPT vẽ, 76 giây) | #202 | `2026-12-11-yasashii-binbou` |
+| 13/12/2026 | ダ・ヴィンチ「最後の晩餐」から、イエスの足が消えた理由 | Vì sao Chúa Giêsu trong 「Bữa tiệc ly」 của Leonardo (khoảng 1498) không còn chân: khoảnh khắc 「một người trong các con sẽ phản thầy」, Giuđa nắm túi bạc trong bóng tối, Phêrô cầm dao, lỗ đinh ở thái dương Chúa nơi mọi đường phối cảnh dồn về; tranh bong từ sớm vì vẽ trên tường khô; năm 1652 tu sĩ khoét cửa, mất chân Chúa; bom tháng 8/1943, bức tường có bao cát che vẫn đứng; trùng tu 21 năm từ 1978 (Claude tự viết kịch bản theo lời chủ kênh: "tự viết đi, xong dựng luôn"; 25 đoạn máy quay trên tranh, 87 giây) | #209 | `2026-12-13-saigo-no-bansan` |
 
 
 ## 昭和の物語 — kênh 1 (từ 11/12/2026; trước là Hoàng gia Nhật trước Reiwa) (58 video)

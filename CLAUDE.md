@@ -341,6 +341,15 @@ recipes and its pictures are in `stories/media/2026-12-12-thu-meiga-bansho/`, wh
   disputed (the child's coffin under the basket of 「晩鐘」: the Louvre's X-ray of 1963 shows a dark box there, and Dalí
   read it as a coffin) is told as what was found or what is said, and the caption's ※ note says what is known.
 - **The length**: at least 61 s (common rule 2), no ceiling (common rule 3).
+- **Claude wrote the script of #209 itself and built it at once** (owner, 13/12/2026, in channel 14's chat, after
+  Claude had reported the rules of `meiga`, by which the script side writes: "tự viết đi, xong dựng luôn"). For
+  that video this won over "Claude writes no script" of the first section and over common rule 5 (nothing built
+  before the owner approves the script): the script was checked on its sources, measured with the voice engine
+  (86.6 s), built, and shown in the delivery message (common rule 6). **Claude's reading**: the words were said of
+  one video; whether every channel-14 script is now Claude's, and built without waiting, was not said and was asked
+  of the owner in the delivery. Until the owner answers, a script the script side pushes is built as given.
+  The video is `2026-12-13-saigo-no-bansan` (「最後の晩餐」, 26 clips: over the painting, Leonardo's card, two
+  photographs of the refectory today and three of 1943; its folder's `README.md` says what each shows).
 - **The look** (`news/render.py`, `STYLES["meiga"]`: the `uchu` frame underneath): the painting fills the screen and
   the camera moves over it, as in the samples; the `kicker` in a crimson tag at the top left (「名画の秘密」); the
   captions a little under the middle (about y 1410, 2 rows), white mincho with a dark outline, the `keywords` in gold;

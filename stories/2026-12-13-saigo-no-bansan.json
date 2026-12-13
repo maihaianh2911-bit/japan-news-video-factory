@@ -1,7 +1,7 @@
 {
  "title": "ダ・ヴィンチ「最後の晩餐」から、イエスの足が消えた理由",
  "date": "2026-12-13",
- "stage": "find",
+ "stage": "render",
  "issue": 209,
  "style": "meiga",
  "kicker": "名画の秘密",
@@ -300,5 +300,6 @@
  "music": {
   "pick": "27-1",
   "volume": 0.7
- }
+ },
+ "review": "26/26"
 }
