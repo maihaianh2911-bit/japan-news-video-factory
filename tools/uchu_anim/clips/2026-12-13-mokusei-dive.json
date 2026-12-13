@@ -53,12 +53,6 @@
    "shot": "gyakuten"
   }
  },
- "ondo": {
-  "composition": "mokusei",
-  "props": {
-   "shot": "ondo"
-  }
- },
  "atsuryoku": {
   "composition": "mokusei",
   "props": {
@@ -89,12 +83,6 @@
    "shot": "kyokugen"
   }
  },
- "oshitsubusu": {
-  "composition": "mokusei",
-  "props": {
-   "shot": "oshitsubusu"
-  }
- },
  "kinzoku": {
   "composition": "mokusei",
   "props": {
@@ -117,6 +105,18 @@
   "composition": "mokusei",
   "props": {
    "shot": "kyojin"
+  }
+ },
+ "ondo2": {
+  "composition": "mokusei",
+  "props": {
+   "shot": "ondo"
+  }
+ },
+ "oshitsubusu2": {
+  "composition": "mokusei",
+  "props": {
+   "shot": "oshitsubusu"
   }
  }
 }

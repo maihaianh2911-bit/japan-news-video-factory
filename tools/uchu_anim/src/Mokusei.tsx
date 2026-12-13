@@ -252,7 +252,7 @@ const Gyakuten: React.FC<P> = ({t, T}) => {
 // 10. the temperature: from the cold of the cloud tops (−150 度) it shoots up
 const Ondo: React.FC<P> = ({t, T}) => {
   const rise = ease(seg(t, 1.35, 2.75)), words = shown(t, T, 0.15);
-  const top = 500, low = 1000, bulb = 1105, level = mix(low, top - 30, rise);
+  const top = 580, low = 1010, bulb = 1105, level = mix(low, top - 30, rise);
   const col = `rgb(${mix(80, 255, rise)},${mix(150, 70, rise)},${mix(255, 40, rise)})`;
   return (<>
     <AbsoluteFill style={{background: '#05070d'}} />
@@ -269,7 +269,7 @@ const Ondo: React.FC<P> = ({t, T}) => {
         return <path key={i} d={`M ${770} ${mix(980, 560, a) + 40} l 40 -46 l 40 46`} fill="none" stroke={RED} strokeWidth={14} strokeLinecap="round" strokeLinejoin="round" opacity={rise * Math.sin(Math.PI * a)} />;
       })}
     </svg>
-    <div style={{...FACE, position: 'absolute', left: 140, width: 330, top: low - 40, textAlign: 'right', fontSize: 66, color: '#bcd4ff', opacity: words * (1 - rise * 0.85)}}>−150度</div>
+    <div style={{...FACE, position: 'absolute', left: 140, width: 330, top: low - 50, textAlign: 'right', fontSize: 66, color: '#bcd4ff', opacity: words * (1 - rise * 0.85)}}>−150度</div>
   </>);
 };
 
@@ -391,7 +391,7 @@ const Molecules: React.FC<{t: number; bw: number; bh: number; size: number; jitt
 
 // 16. crushed by that pressure
 const Oshitsubusu: React.FC<P> = ({t, T}) => {
-  const p = ease(seg(t, 0.15, T - TAIL - 0.1)), bw = mix(900, 520, p), bh = mix(700, 430, p), words = shown(t, T, 0.1);
+  const p = ease(seg(t, 0.15, T - TAIL - 0.1)), bw = mix(860, 520, p), bh = mix(520, 400, p), words = shown(t, T, 0.1);
   const arrows = [[-1, 0], [1, 0], [0, -1], [0, 1]];
   return (<>
     <AbsoluteFill style={{background: 'radial-gradient(ellipse 70% 50% at 50% 43%, #3a1408, #120402 80%)'}} />
@@ -399,7 +399,7 @@ const Oshitsubusu: React.FC<P> = ({t, T}) => {
     <svg width={W} height={H} style={{position: 'absolute', opacity: words}}>
       <rect x={540 - bw / 2} y={820 - bh / 2} width={bw} height={bh} fill="none" stroke="rgba(255,255,255,0.75)" strokeWidth={5} />
       {arrows.map(([ax, ay], i) => {
-        const ex = 540 + ax * (bw / 2 + 30), ey = 820 + ay * (bh / 2 + 30), sx = ex + ax * 120, sy = ey + ay * 120;
+        const ex = 540 + ax * (bw / 2 + 30), ey = 820 + ay * (bh / 2 + 30), sx = ex + ax * 85, sy = ey + ay * 85;
         return (<g key={i}>
           <line x1={sx} y1={sy} x2={ex} y2={ey} stroke={RED} strokeWidth={16} strokeLinecap="round" />
           <path d={`M ${ex + ax * 34 - ay * 34} ${ey + ay * 34 - ax * 34} L ${ex} ${ey} L ${ex + ax * 34 + ay * 34} ${ey + ay * 34 + ax * 34}`} fill="none" stroke={RED} strokeWidth={16} strokeLinecap="round" strokeLinejoin="round" />
