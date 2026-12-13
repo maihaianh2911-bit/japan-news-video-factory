@@ -1,7 +1,7 @@
 {
  "title": "30年以上凍ったまま眠っていたクマムシが目を覚ました",
  "date": "2026-12-13",
- "stage": "find",
+ "stage": "render",
  "issue": 208,
  "style": "ikimono",
  "kicker": "生き物の不思議",
@@ -135,11 +135,11 @@
     },
     {
      "pick": "9-5",
-     "move": "push-in",
+     "move": "pull-back",
      "note": "日本の南極観測隊",
      "focus": [
       0.45,
-      0.3
+      0.22
      ]
     },
     {
@@ -405,7 +405,7 @@
     {
      "pick": "24-7",
      "move": "push-in",
-     "note": "町の道ばたのコケ",
+     "note": "道ばたのコケ",
      "focus": [
       0.45,
       0.45
@@ -420,5 +420,6 @@
  "music": {
   "pick": "26-1",
   "volume": 0.7
- }
+ },
+ "review": "25/25"
 }
