@@ -1,0 +1,173 @@
+{
+  "title": "終戦2日後、11歳の皇太子を連れ去ろうとした陸軍参謀",
+  "issue": 206,
+  "style": "magazine",
+  "kicker": "昭和の物語",
+  "source": "当時の関係者の証言・回想",
+  "date": "2026-12-13",
+  "stage": "find",
+  "voice": 2.4,
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "music": {
+    "pick": "26-1",
+    "volume": 0.7
+  },
+  "scenes": [
+    {
+      "label": "皇太子を渡せ",
+      "era": "1945年8月17日",
+      "headline": "「皇太子を\n渡せ」",
+      "lines": [
+        {
+          "text": "「皇太子を渡せ。新しい天皇に立てて、本土決戦を続ける」——終戦からわずか2日後、",
+          "quote": true
+        },
+        {
+          "text": "当時11歳の上皇さまが疎開していた山奥のホテルに、陸軍の参謀2人が押し寄せた事件をご存じでしょうか。"
+        }
+      ]
+    },
+    {
+      "label": "分岐点",
+      "era": "1945年8月17日",
+      "headline": "知られざる\n緊迫の一日",
+      "lines": [
+        {
+          "text": "一歩間違えば、戦後の日本も平成の時代も消えていたかもしれない、知られざる緊迫の一日がありました。"
+        }
+      ]
+    },
+    {
+      "label": "疎開",
+      "era": "1945年7月",
+      "headline": "奥日光・\n南間ホテル",
+      "lines": [
+        {
+          "text": "1945年7月、空襲の危険が迫り、11歳の明仁皇太子は奥日光・湯元温泉の「南間ホテル」へ極秘に疎開されます。",
+          "say": "1945年7月、空襲の危険が迫り、11歳の明仁皇太子は奥日光・湯元温泉の「なんまホテル」へ極秘に疎開されます。"
+        }
+      ]
+    },
+    {
+      "label": "玉音放送",
+      "era": "1945年8月15日",
+      "headline": "「戦争は\n終わった」",
+      "lines": [
+        {
+          "text": "そして8月15日、この部屋で父・昭和天皇の玉音放送を聴き、誰もが「戦争は終わった」と安堵していました。"
+        }
+      ]
+    },
+    {
+      "label": "急変",
+      "era": "1945年8月17日",
+      "headline": "参謀中佐\n2人",
+      "lines": [
+        {
+          "text": "ところが2日後の8月17日、事態は急変します。"
+        },
+        {
+          "text": "降伏を受け入れない陸軍の参謀中佐2人が、極秘の疎開先を突き止めて現れたのです。"
+        }
+      ]
+    },
+    {
+      "label": "狙い",
+      "era": "1945年8月17日",
+      "headline": "新たな\n天皇に",
+      "lines": [
+        {
+          "text": "狙いは、11歳の皇太子を連れ去り、新たな天皇に据えて戦争を続けることでした。"
+        }
+      ]
+    },
+    {
+      "label": "少佐",
+      "era": "1945年8月17日",
+      "headline": "一人の\n少佐",
+      "lines": [
+        {
+          "text": "その前に立ちはだかったのが、近衛師団長から「皇太子を守り抜け」と密命を受けていた一人の少佐です。"
+        },
+        {
+          "text": "階級では格上の参謀2人を前に、少佐は一歩も引かず、こう言い放ちました。"
+        }
+      ]
+    },
+    {
+      "label": "逆賊の長",
+      "era": "1945年8月17日",
+      "headline": "「逆賊の長」",
+      "lines": [
+        {
+          "text": "「もし負ければ、皇太子は父である天皇に弓を引いた『逆賊の長』となる。そうなれば、二度と天皇には即位できなくなるのだぞ」。"
+        }
+      ]
+    },
+    {
+      "label": "引き下がる",
+      "era": "1945年8月17日",
+      "headline": "ついに\n引き下がった",
+      "lines": [
+        {
+          "text": "その一言に、血気盛んだった2人は言葉を失います。"
+        },
+        {
+          "text": "自らの手で皇太子を「反逆者」にしてしまう——その現実に気づいた将校たちは、ついに引き下がったのです。"
+        }
+      ]
+    },
+    {
+      "label": "もしあの日",
+      "era": "1945年8月17日",
+      "headline": "歴史の\n分岐点",
+      "lines": [
+        {
+          "text": "終戦の2日後、山奥の小さなホテルで起きていた歴史の分岐点。"
+        },
+        {
+          "text": "もしあの日、一人の少佐が怯んでいたら、今の日本はどうなっていたのでしょうか。"
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "wiki:明仁",
+    "wiki:南間ホテル",
+    "wiki:日光湯元温泉",
+    "wiki:湯ノ湖",
+    "wiki:近衛師団",
+    "web:明仁皇太子 少年 1945 疎開 写真 => the young Japanese crown prince Akihito as a boy of about eleven in the 1940s",
+    "web:継宮明仁親王 学習院 制服 昭和 写真 => a Japanese boy prince in a school uniform in the 1940s",
+    "web:Crown Prince Akihito 1946 boy photo => the young crown prince Akihito of Japan as a schoolboy",
+    "web:南間ホテル 奥日光 湯元 皇太子 疎開 => an old wooden mountain hotel at Yumoto in Oku-Nikko",
+    "web:南間ホテル別館 玉音放送 部屋 => the old room where the crown prince heard the surrender broadcast in 1945",
+    "web:奥日光 湯元温泉 湯ノ湖 風景 => a quiet mountain lake and hot spring village deep in the mountains of Nikko",
+    "web:空襲 1945 B29 焼夷弾 写真 => American B-29 bombers over Japan in 1945",
+    "web:玉音放送 ラジオ 聞く 人々 終戦 => Japanese people listening to the emperor's surrender broadcast on the radio in August 1945",
+    "web:陸軍 将校 軍刀 軍靴 1945 => a Japanese army officer's sword and boots in 1945",
+    "web:参謀 飾緒 陸軍 => the braided aiguillette worn by Japanese army staff officers",
+    "web:近衛師団 近衛兵 1945 皇居 => Japanese Imperial Guard soldiers in 1945",
+    "web:日光 山道 昭和20年 軍用車 => an old military car on a mountain road in Japan in the 1940s",
+    "web:昭和天皇 皇太子 明仁 親子 写真 => Emperor Hirohito together with his young son Akihito",
+    "web:即位の礼 1990 天皇陛下 明仁 => Emperor Akihito at his enthronement ceremony in 1990",
+    "web:平成 新元号 1989 小渕 発表 => the new Japanese era name Heisei announced in January 1989",
+    "web:上皇さま 上皇后さま 近影 => the elderly former emperor Akihito of Japan smiling",
+    "web:皇太子明仁 日光 疎開 学友 => the young crown prince Akihito with classmates during wartime evacuation in Nikko",
+    "web:日本兵 後ろ姿 1945 復員 => Japanese soldiers seen from behind walking away in 1945",
+    "web:皇太子明仁を奪取せよ 南間ホテル => the old Nanma hotel in Nikko",
+    "file:stories/media/library/akihito/child-kimono-hakama.jpg",
+    "music:file:stories/media/music/owner-flute-1-long.mp3"
+  ]
+}
