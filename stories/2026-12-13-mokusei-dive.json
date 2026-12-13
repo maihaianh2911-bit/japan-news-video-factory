@@ -28,23 +28,104 @@
   "Bruce McCandless II during EVA in 1984",
   "Jupiter Hubble OPAL",
   "web:木星 雷 ジュノー 稲妻 => lightning flashing in the clouds of Jupiter",
-  "music:file:stories/media/music/satie-gymnopedie-3.mp3"
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3",
+  "file:stories/media/2026-12-13-mokusei-dive/tobikomu.mp4",
+  "file:stories/media/2026-12-13-mokusei-dive/jikan.mp4",
+  "file:stories/media/2026-12-13-mokusei-dive/eien.mp4",
+  "file:stories/media/2026-12-13-mokusei-dive/kumo.mp4",
+  "file:stories/media/2026-12-13-mokusei-dive/kurayami.mp4",
+  "file:stories/media/2026-12-13-mokusei-dive/sumi.mp4",
+  "file:stories/media/2026-12-13-mokusei-dive/inazuma.mp4",
+  "file:stories/media/2026-12-13-mokusei-dive/kyodai.mp4",
+  "file:stories/media/2026-12-13-mokusei-dive/gyakuten.mp4",
+  "file:stories/media/2026-12-13-mokusei-dive/ondo.mp4",
+  "file:stories/media/2026-12-13-mokusei-dive/atsuryoku.mp4",
+  "file:stories/media/2026-12-13-mokusei-dive/sakaime.mp4",
+  "file:stories/media/2026-12-13-mokusei-dive/kiri.mp4",
+  "file:stories/media/2026-12-13-mokusei-dive/nimankm.mp4",
+  "file:stories/media/2026-12-13-mokusei-dive/kyokugen.mp4",
+  "file:stories/media/2026-12-13-mokusei-dive/oshitsubusu.mp4",
+  "file:stories/media/2026-12-13-mokusei-dive/kinzoku.mp4",
+  "file:stories/media/2026-12-13-mokusei-dive/oshikaesu.mp4",
+  "file:stories/media/2026-12-13-mokusei-dive/tadayou.mp4",
+  "file:stories/media/2026-12-13-mokusei-dive/kyojin.mp4"
  ],
  "music": {"pick": "19-1", "volume": 0.7},
  "scenes": [
-  {"label": "もしも", "headline": "木星に飛び込んだら", "lines": [
+  {"label": "もしも", "headline": "木星に飛び込んだら", "cut": "hard", "photo": [
+    {"pick": "20-1", "note": "木星", "move": "hold"},
+    {"pick": "21-1", "note": "地面まで何分？", "move": "hold"}],
+   "lines": [
     {"text": "もし宇宙服を着て、木星にまっすぐ飛び込んだら、", "quote": true},
     {"text": "地面に着くまで、何分かかると思いますか？", "quote": true}]},
-  {"label": "答え", "headline": "地面がない", "lines": ["答えは、「永遠にたどり着かない」。", "そもそも木星には、地面がないからです。"]},
-  {"label": "雲と嵐", "headline": "アンモニアの雲と暴風", "lines": ["落ち始めてすぐ、あなたを襲うのは、マイナス150度のアンモニアの雲と、", "時速500キロを超える暴風です。"]},
-  {"label": "暗闇", "headline": "真っ暗闇", "lines": ["さらに深く落ちていくと、太陽の光は完全に消え、", "あたりは墨を流したような真っ暗闇になります。"]},
-  {"label": "稲妻", "headline": "巨大な稲妻", "lines": ["その中で一瞬だけ光るのは、", "地球の雷の数百倍ものエネルギーを持つ、巨大な稲妻です。"]},
-  {"label": "逆転", "headline": "すべてが逆転", "lines": ["ところが、ここからすべてが逆転します。"]},
-  {"label": "熱と圧力", "headline": "温度と圧力", "lines": ["深く落ちるほど、凍えるようだった温度は急上昇し、", "すさまじい圧力が、あなたの体を締めつけ始めます。"]},
-  {"label": "水素の霧", "headline": "灼熱の水素の霧", "lines": ["深さ数千キロになると、気体と液体の境目が消え、", "灼熱の水素の霧の中を泳いでいるような感覚になります。"]},
-  {"label": "2万キロ", "headline": "深さ2万キロ", "lines": ["そして深さ2万キロ。", "圧力は地球の200万倍を超え、温度は1万度。", "太陽の表面よりも熱い世界です。"]},
-  {"label": "液体の金属", "headline": "液体の金属", "lines": ["その極限の圧力に押しつぶされ、", "水素は、電気を通す「液体の金属」に姿を変えます。"]},
-  {"label": "押し返され", "headline": "液体金属の海", "lines": ["たとえ不死身の宇宙服を着ていても、", "あなたはこの液体金属の海に押し返され、そこで止まってしまいます。"]},
-  {"label": "永遠に", "headline": "永遠に漂う", "lines": ["地面のない巨人の奥深くで、", "あなたは惑星の一部となり、永遠に漂い続けるのです。"]}
+  {"label": "答え", "headline": "地面がない", "cut": "hard", "photo": [
+    {"pick": "22-1", "note": "永遠にたどり着かない", "move": "hold"},
+    {"pick": "17-4", "note": "地面がない木星", "fit": "contain", "move": "push-in"}],
+   "lines": [
+    "答えは、「永遠にたどり着かない」。",
+    "そもそも木星には、地面がないからです。"]},
+  {"label": "雲と嵐", "headline": "アンモニアの雲と暴風", "cut": "fade", "photo": [
+    {"pick": "23-1", "note": "落ち始めてすぐ", "move": "hold"},
+    {"pick": "5-3", "note": "−150度 アンモニアの雲", "move": "pan-right"},
+    {"pick": "3-21", "note": "時速500km超の暴風", "focus": [0.5, 0.38], "move": "push-in"}],
+   "lines": [
+    "落ち始めてすぐ、あなたを襲うのは、マイナス150度のアンモニアの雲と、",
+    "時速500キロを超える暴風です。"]},
+  {"label": "暗闇", "headline": "真っ暗闇", "cut": "fade", "photo": [
+    {"pick": "24-1", "note": "さらに深く", "move": "hold"},
+    {"pick": "25-1", "note": "真っ暗闇", "move": "hold"}],
+   "lines": [
+    "さらに深く落ちていくと、太陽の光は完全に消え、",
+    "あたりは墨を流したような真っ暗闇になります。"]},
+  {"label": "稲妻", "headline": "巨大な稲妻", "cut": "hard", "photo": [
+    {"pick": "26-1", "note": "一瞬だけ光る", "move": "hold"},
+    {"pick": "6-2", "note": "地球の雷", "focus": [0.5, 0.32], "move": "push-in"},
+    {"pick": "27-1", "note": "数百倍のエネルギー", "move": "hold"}],
+   "lines": [
+    "その中で一瞬だけ光るのは、",
+    "地球の雷の数百倍ものエネルギーを持つ、巨大な稲妻です。"]},
+  {"label": "逆転", "headline": "すべてが逆転", "cut": "hard", "photo": [
+    {"pick": "28-1", "note": "ここから逆転", "move": "hold"}],
+   "lines": [
+    "ところが、ここからすべてが逆転します。"]},
+  {"label": "熱と圧力", "headline": "温度と圧力", "cut": "fade", "photo": [
+    {"pick": "29-1", "note": "温度は急上昇", "move": "hold"},
+    {"pick": "30-1", "note": "すさまじい圧力", "move": "hold"}],
+   "lines": [
+    "深く落ちるほど、凍えるようだった温度は急上昇し、",
+    "すさまじい圧力が、あなたの体を締めつけ始めます。"]},
+  {"label": "水素の霧", "headline": "灼熱の水素の霧", "cut": "fade", "photo": [
+    {"pick": "31-1", "note": "深さ数千km", "move": "hold"},
+    {"pick": "32-1", "note": "灼熱の水素の霧", "move": "hold"}],
+   "lines": [
+    "深さ数千キロになると、気体と液体の境目が消え、",
+    "灼熱の水素の霧の中を泳いでいるような感覚になります。"]},
+  {"label": "2万キロ", "headline": "深さ2万キロ", "cut": "hard", "photo": [
+    {"pick": "33-1", "note": "深さ2万km", "move": "hold"},
+    {"pick": "34-1", "note": "圧力と温度", "move": "hold"},
+    {"pick": "8-18", "note": "太陽の表面より熱い", "move": "pull-back"}],
+   "lines": [
+    "そして深さ2万キロ。",
+    "圧力は地球の200万倍を超え、温度は1万度。",
+    "太陽の表面よりも熱い世界です。"]},
+  {"label": "液体の金属", "headline": "液体の金属", "cut": "fade", "photo": [
+    {"pick": "35-1", "note": "極限の圧力", "move": "hold"},
+    {"pick": "36-1", "note": "水素が液体の金属に", "move": "hold"},
+    {"pick": "10-1", "note": "液体金属の例：水銀", "focus": [0.58, 0.6], "move": "pan-left"}],
+   "lines": [
+    "その極限の圧力に押しつぶされ、",
+    "水素は、電気を通す「液体の金属」に姿を変えます。"]},
+  {"label": "押し返され", "headline": "液体金属の海", "cut": "fade", "photo": [
+    {"pick": "12-7", "note": "不死身の宇宙服でも", "focus": [0.5, 0.3], "move": "push-in"},
+    {"pick": "37-1", "note": "液体金属の海", "move": "hold"}],
+   "lines": [
+    "たとえ不死身の宇宙服を着ていても、",
+    "あなたはこの液体金属の海に押し返され、そこで止まってしまいます。"]},
+  {"label": "永遠に", "headline": "永遠に漂う", "cut": "fade", "photo": [
+    {"pick": "38-1", "note": "巨人の奥深く", "move": "hold"},
+    {"pick": "39-1", "note": "永遠に漂い続ける", "move": "hold"}],
+   "lines": [
+    "地面のない巨人の奥深くで、",
+    "あなたは惑星の一部となり、永遠に漂い続けるのです。"]}
  ]
 }

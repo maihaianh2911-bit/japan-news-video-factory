@@ -4,6 +4,7 @@ import {Ame} from './Ame';
 import {Kaze} from './Kaze';
 import {Katagawa} from './Katagawa';
 import {Kidou} from './Kidou';
+import {Mokusei, MokuseiProps} from './Mokusei';
 import {Taiyo, TaiyoProps} from './Taiyo';
 
 // Every animation is 1080 x 1920 at 30 frames a second, as the videos are, and lasts at most 5 seconds (owner: every
@@ -27,6 +28,11 @@ export const Root: React.FC = () => (
         (prep_earth.py), one clip a `shot`: --props='{"shot": "kieru", "seconds": 2.7}' */}
     <Composition id="taiyo" component={Taiyo} fps={30} width={1080} height={1920} durationInFrames={90}
       defaultProps={{shot: 'kieru', seconds: 3, photo: false} as TaiyoProps}
+      calculateMetadata={({props}) => ({durationInFrames: Math.round(Math.min(5, props.seconds) * 30)})} />
+    {/* "what if you jumped into Jupiter" (issue #207, 13/12/2026): Jupiter drawn from the Cassini map and an astronaut
+        cut out of NASA's photograph (prep_jupiter.py), one clip a `shot`: --props='{"shot": "kumo", "seconds": 2.6}' */}
+    <Composition id="mokusei" component={Mokusei} fps={30} width={1080} height={1920} durationInFrames={90}
+      defaultProps={{shot: 'tobikomu', seconds: 3} as MokuseiProps}
       calculateMetadata={({props}) => ({durationInFrames: Math.round(Math.min(5, props.seconds) * 30)})} />
   </>
 );

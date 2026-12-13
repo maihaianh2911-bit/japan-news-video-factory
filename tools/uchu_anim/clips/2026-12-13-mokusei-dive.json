@@ -1,0 +1,122 @@
+{
+ "tobikomu": {
+  "composition": "mokusei",
+  "props": {
+   "shot": "tobikomu"
+  }
+ },
+ "jikan": {
+  "composition": "mokusei",
+  "props": {
+   "shot": "jikan"
+  }
+ },
+ "eien": {
+  "composition": "mokusei",
+  "props": {
+   "shot": "eien"
+  }
+ },
+ "kumo": {
+  "composition": "mokusei",
+  "props": {
+   "shot": "kumo"
+  }
+ },
+ "kurayami": {
+  "composition": "mokusei",
+  "props": {
+   "shot": "kurayami"
+  }
+ },
+ "sumi": {
+  "composition": "mokusei",
+  "props": {
+   "shot": "sumi"
+  }
+ },
+ "inazuma": {
+  "composition": "mokusei",
+  "props": {
+   "shot": "inazuma"
+  }
+ },
+ "kyodai": {
+  "composition": "mokusei",
+  "props": {
+   "shot": "kyodai"
+  }
+ },
+ "gyakuten": {
+  "composition": "mokusei",
+  "props": {
+   "shot": "gyakuten"
+  }
+ },
+ "ondo": {
+  "composition": "mokusei",
+  "props": {
+   "shot": "ondo"
+  }
+ },
+ "atsuryoku": {
+  "composition": "mokusei",
+  "props": {
+   "shot": "atsuryoku"
+  }
+ },
+ "sakaime": {
+  "composition": "mokusei",
+  "props": {
+   "shot": "sakaime"
+  }
+ },
+ "kiri": {
+  "composition": "mokusei",
+  "props": {
+   "shot": "kiri"
+  }
+ },
+ "nimankm": {
+  "composition": "mokusei",
+  "props": {
+   "shot": "nimankm"
+  }
+ },
+ "kyokugen": {
+  "composition": "mokusei",
+  "props": {
+   "shot": "kyokugen"
+  }
+ },
+ "oshitsubusu": {
+  "composition": "mokusei",
+  "props": {
+   "shot": "oshitsubusu"
+  }
+ },
+ "kinzoku": {
+  "composition": "mokusei",
+  "props": {
+   "shot": "kinzoku"
+  }
+ },
+ "oshikaesu": {
+  "composition": "mokusei",
+  "props": {
+   "shot": "oshikaesu"
+  }
+ },
+ "tadayou": {
+  "composition": "mokusei",
+  "props": {
+   "shot": "tadayou"
+  }
+ },
+ "kyojin": {
+  "composition": "mokusei",
+  "props": {
+   "shot": "kyojin"
+  }
+ }
+}

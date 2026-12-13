@@ -98,6 +98,25 @@ Commons, 1920 × 960; `earth_clouds.jpg` (the sample texture of three.js, MIT Li
 the Milky Way, 2MASS/G. Kopan, R. Hurt, public domain, from Commons). The credit of a clip drawn from them: the
 model's `hajime.credit.txt` and `ginga.credit.txt`.
 
+## The composition `mokusei` (issue #207, 13/12/2026: "What if you jumped into Jupiter in a spacesuit")
+
+Twenty shots in `src/Mokusei.tsx`, one thing running through them as the Earth runs through `taiyo`: **an astronaut
+falling into Jupiter**, cut out of NASA's photograph of Bruce McCandless II (1984), through a planet drawn from the
+Cassini map (`src/jupiter.ts`: `drawJupiter` with a `JLook`, as `earth.ts` draws the Earth). Run
+`python tools/uchu_anim/prep_jupiter.py` once (no argument: the map and the cut-out kept in this folder,
+`jupiter_map.jpg` and `astronaut.png`; it also makes the two clouds of noise `fog1.png`, `fog2.png`). The shots, in
+the order of the story: `tobikomu` (the dive at the planet), `jikan` (a stopwatch that ends on 「？分」), `eien` (∞
+over an endless fall), `kumo` (into the cloud tops of the map), `kurayami` (the light from above going out), `sumi`
+(ink poured over everything), `inazuma` and `kyodai` (one flash; then the whole deck lit, stroke after stroke),
+`gyakuten` (blue cold turned to a red heat, the astronaut turning over), `ondo` (a thermometer from −150度),
+`atsuryoku` (arrows closing in), `sakaime` (気体／液体, the line melting), `kiri` (a fog of hot hydrogen), `nimankm`
+(the planet cut open to 2万km), `kyokugen` (counters to 200万倍 and 1万度), `oshitsubusu` and `kinzoku` (hydrogen
+molecules crushed, then a pool of liquid metal with sparks), `oshikaesu` (pushed back by the sea of metal),
+`tadayou` (floating deep inside), `kyojin` (the planet seen from close, drawing back, into black). Reusable for any
+fall into a gas giant or a star: `Astro` (the cut-out at a place, size and angle; its head points up at `rot` −40),
+`Fog`, `Glow`, `Bolt` (lightning), `Streaks`, `Molecules`, `Sea`. The clip credits: `stories/media/2026-12-13-
+mokusei-dive/*.credit.txt`.
+
 ## The older compositions (issue #199, a planet of another star)
 
 `kidou` (the camera draws back from the planet to its star and the orbit), `katagawa` (one face always to the star),
