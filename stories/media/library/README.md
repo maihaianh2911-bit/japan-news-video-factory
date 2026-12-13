@@ -68,6 +68,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [gifu-castle](gifu-castle/README.md) | 4 |
 | [gyoja](gyoja/README.md) | 2 |
 | [gyukaku](gyukaku/README.md) | 6 |
+| [hakkoda-1902](hakkoda-1902/README.md) | 19 |
 | [hamada-masatoshi](hamada-masatoshi/README.md) | 4 |
 | [hamaie-ryuichi](hamaie-ryuichi/README.md) | 2 |
 | [hanae-mori](hanae-mori/README.md) | 1 |
@@ -148,7 +149,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [meiji-bunmei-kaika](meiji-bunmei-kaika/README.md) | 5 |
 | [meiji-gun](meiji-gun/README.md) | 1 |
 | [meiji-kaireki](meiji-kaireki/README.md) | 3 |
-| [meiji-okane](meiji-okane/README.md) | 1 |
+| [meiji-okane](meiji-okane/README.md) | 2 |
 | [meiji-tenno](meiji-tenno/README.md) | 8 |
 | [meiji-tetsudo](meiji-tetsudo/README.md) | 2 |
 | [michiko](michiko/README.md) | 10 |

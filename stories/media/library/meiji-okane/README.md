@@ -7,3 +7,4 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | File | Nội dung | Cỡ | Nguồn | Video |
 |---|---|---|---|---|
 | `meiji-tsuho-1yen.jpg` | Tờ tiền giấy Meiji Tsūhō 1 yên (1872), hoa văn rồng phượng (giấy tờ, depth false) | 1200×1800 | auction-world.co | 2026-12-03-meiji5-koyomi |
+| `meiji-1yen-1878.jpg` | Tờ 1 yên giấy năm Minh Trị 11 (1878), viền trắng (giấy tờ, depth false) | 1925×1209 | mr-coins.com | 2026-12-13-hakkoda-setchu |
