@@ -338,11 +338,9 @@
         },
         {
           "pick": "23-1",
-          "move": "hold",
-          "focus": [
-            0.68,
-            0.5
-          ]
+          "move": "pull-back",
+          "fit": "contain",
+          "depth": false
         }
       ],
       "cut": "fade",
