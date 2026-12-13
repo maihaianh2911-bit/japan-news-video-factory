@@ -7,7 +7,8 @@ File này nằm ở gốc repo `japan-news-video-factory` (`HUONG-DAN-BEN-KICH-B
 Hai khung mới (`bbs`, `2ch`) đang chờ chủ kênh duyệt trên bản thử ngày 8/12/2026; chủ kênh đổi gì thì file này được
 sửa theo. Khung `ikimono` của kênh 13 (mục 3.9) và khung `meiga` của kênh 14 (mục 3.3) đã được chủ kênh chốt ngày
 12/12/2026. Khung `countdown` (tình huống 60 giây, 8/12) và khung `fushi` (「…残酷な理由3選」, 9–12/12) đã bỏ cùng các
-loại cũ của kênh 14; khung `xpost` (bài đăng dài) đã bỏ cùng loại cũ của kênh 13.
+loại cũ của kênh 14; khung `xpost` (bài đăng dài) đã bỏ cùng loại cũ của kênh 13. Kênh 2 (`band`): bản thử ngày
+13/12/2026 đã được duyệt, luật riêng ở mục 3.4.
 
 ## 0. Từ 9/12/2026: tập trung sản xuất 6 kênh — 4, 6, 8, 12, 13, 14
 
@@ -55,7 +56,7 @@ Mọi video đọc bằng một giọng nam 青山龍星; các nhân vật đư�
 | Kênh | Tên (đầu tên phiếu) | Repo | `style` | Hình |
 | --- | --- | --- | --- | --- |
 | 1 | Hoàng gia Nhật trước Reiwa | news | `story` / `album` / `magazine` / `band` + con dấu `kicker` | ảnh thật Claude tìm |
-| 2 | Review phim A | news | `band` (video nguồn dọc: `full`) | đoạn cắt từ video chủ kênh gửi |
+| 2 | Review phim A | news | `band` (video nguồn dọc: `full`); từ 13/12/2026 hook là cảnh sốc nhất phim, mọi câu `"quote": true` (mục 3.4) | đoạn cắt từ video chủ kênh gửi |
 | 3 | Sao Nhật A | news | `band` hoặc `magazine` (nguồn dọc: `full`) | đoạn cắt từ video chủ kênh gửi |
 | 4 | Sao Nhật B (tên tài khoản; từ 9/12/2026 làm khoa học vũ trụ) | news | `uchu` (mục 3.8, chốt 9/12/2026) | ảnh NASA/ESA, ảnh thật Claude tìm; ảnh so sánh và hoạt hình Claude làm bằng code (kịch bản "nếu… thì sao": vẽ bằng code là chính) |
 | 5 | Review hoạt hình A | news | `band` (nguồn dọc: `full`) | đoạn cắt từ video chủ kênh gửi |
@@ -229,6 +230,21 @@ Tên phiếu vẫn là `[14. Tình huống 60 giây]` (tên tài khoản).
 - Claude cắt: đoạn chuyển động tối đa 5 giây, tắt tiếng gốc, sạch chữ và logo, không đặt hai đoạn liền kề cạnh
   nhau, không dùng lại một đoạn. Kênh review (2, 5, 10, 11): kịch bản **không kể hết
   kết phim**.
+
+**Riêng kênh 2 (bản thử 13/12/2026 đã duyệt).** Chủ kênh gửi video review tiếng Việt của phim kinh dị Nhật
+「不安の種」 (2013). Bản thử thứ nhất mở bằng cảnh đầu phim (hạt mắt bò trên đường, gia đình chuyển đến), kể đều đều,
+và bị chê: "hook như thế thì đ ai xem". Bản thứ hai, `stories/2026-12-13-thu-kenh2-fuan.json` (15,8 giây; 3 câu
+trong đó là Claude dịch tạm từ lời người review, chỉ để thử khung), được duyệt: "Duyệt". Luật riêng của kênh 2:
+- **Hook là cảnh sốc nhất của phim, không phải cảnh mở đầu phim**: câu đầu nói thẳng cái sốc, khoảng giây 3–4 là
+  người xem biết chuyện gì xảy ra (「生け垣で「助けて」と叫ぶ男を引っ張り出すと、その体は、半分しかありませんでした。」).
+  Câu sau quay lại lúc mọi chuyện bắt đầu (「…声を聞いたのが、始まりでした。」), rồi kể theo thứ tự. Vẫn không kể kết phim.
+- **Mọi câu đều `"quote": true`** (cả câu hiện chữ to dưới khung hình; bản thử đầu chữ phụ đề nhỏ quá). Vì vậy mỗi
+  câu **tối đa 56 chữ**; câu dài hơn thì tách làm hai câu, giữ nguyên chữ. `headline` vẫn ghi (để danh sách) nhưng
+  không hiện. Khung `band` không tô màu `keywords`: không cần ghi.
+- **Video review bằng tiếng khác** (tiếng Việt…) cũng là nguồn: bên kịch bản kể lại câu chuyện bằng tiếng Nhật;
+  Claude cắt hình phim trong đó, bỏ hết chữ, logo, phụ đề của người review. Nguồn 1080p không chữ thì đẹp hơn.
+- Trong phiếu ghi **mốc thời gian của cảnh sốc nhất** trong video nguồn (ví dụ "hook: 1:26–2:02"), để Claude cắt
+  đúng cảnh đó cho giây đầu.
 
 ### 3.5 Kênh 9 — `showa` (「…3選」) và kênh 1
 

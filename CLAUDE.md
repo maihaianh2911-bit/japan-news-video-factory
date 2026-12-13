@@ -206,7 +206,7 @@ hai, làm 昭和の物語 đi".
 | # | Issue title | Repo | Frame (`style`) | What it is made of |
 | --- | --- | --- | --- | --- |
 | 1 | `[1. 昭和の物語]` since 11/12/2026 (before, `[1. Hoàng gia Nhật trước Reiwa]`): Shōwa stars' love and family, famous Japanese of Meiji–Shōwa, now and then the imperial family | news | `magazine` (or `story` · `album` · `band`); seal `昭和の物語`, or `皇室の物語` / `皇室の話題` / `皇室秘話` for an imperial story | real photographs Claude searches; a video the owner sends when there is one; the move of each picture fits it (section "11/12/2026") |
-| 2 | `[2. Review phim A]` romance films, TV drama | news | `band` (a 16:9 source whole in the wide band), `full` for a vertical source | cuts of the video the owner sends |
+| 2 | `[2. Review phim A]` romance films, TV drama (the trial of 13/12/2026, approved, was a horror film the owner sent: "Channel 2" below) | news | `band` (a 16:9 source in the wide band), `full` for a vertical source; since 13/12/2026 the hook the film's most shocking moment and every line `"quote": true` | cuts of the video the owner sends |
 | 3 | `[3. Sao Nhật A]` Japanese stars, cut from YouTube videos (the account out of beta) | news | `band` · `magazine`, `full` for a vertical source | cuts of the video the owner sends |
 | 4 | `[4. Sao Nhật B]` (the account's label) since 9/12/2026: a space explainer, at least 60 s, no ceiling | news | **`uchu`** (fixed 9/12/2026) | NASA/ESA/JAXA drawings and photographs, real photographs Claude searches; comparisons and animations Claude makes in code (`tools/space_pair.py`, `tools/uchu_anim/`); a script no photograph can show is drawn in code for the most part (the model video of 11/12/2026) |
 | 5 | `[5. Review hoạt hình A]` anime reviews | news | `band`, `full` | cuts of the video the owner sends |
@@ -227,7 +227,8 @@ hai, làm 昭和の物語 đi".
   the same day; `countdown` went with channel 14's old kind. The `ikimono` frame of channel 13 was shown on a
   16-second trial on 12/12/2026 and fixed the same day; `xpost` went with channel 13's old kind. The `meiga` frame
   of channel 14 was shown on a 17-second trial on 12/12/2026 and fixed the same day; `fushi` went with channel 14's
-  old kind.
+  old kind. Channel 2's `band` was shown on a 16-second trial on 13/12/2026 (a horror film) and approved ("Channel 2"
+  under the block of the video channels).
 - **The channel check** (`tools/video_issue.py`): the issue's title gives the channel. The seals, frames and first-line
   words that told the kinds of 4–5/12/2026 apart were taken out on 8/12/2026 (the owner: "khi bên kịch bản mở phiếu mới
   không bị máy chặn lỗi WRONG CHANNEL"). What is still held: channel 1 carries one of its three seals; `bbs` is 7's,
@@ -749,6 +750,38 @@ The issue says which video of the box the story is cut from (the file's name).
 - The risk the owner knows: footage of films, anime and TV is recognised by the platforms, and a whole film kept in a
   public repository can be taken down by its owner: the boxes stay drafts and a video is deleted from its box once
   its story is made.
+
+**Channel 2 (the trial of 13/12/2026, approved).** The owner sent a Vietnamese review of the Japanese horror film
+「不安の種」 (2013; 20 minutes, 854×480) with "làm thử kênh 2, m nghĩ nên làm như nào", then "bản dựng thử ngắn thôi
+nhé". The first trial opened on the film's own opening (eye-like seeds crawling on a road, a family moving in, told
+flatly) and was turned down: "hook như thế thì đ ai xem". The second, `stories/2026-12-13-thu-kenh2-fuan.json`
+(15.8 s; its three lines are a placeholder Claude translated from the reviewer's words, for the trial only; the
+script side writes the real scripts), was approved: "Duyệt". Its cuts and what each shows:
+`stories/media/2026-12-13-thu-kenh2-fuan/README.md`. **These lines are channel 2's own rules beside the block above**
+(not 3, 5, 10, 11: common rule 4).
+- **The hook is the most shocking moment of the film, not its opening**: the first line says it in plain words, the
+  shock said by about second 3–4 (「生け垣で「助けて」と叫ぶ男を引っ張り出すと、その体は、半分しかありませんでした。」), and
+  the next line goes back to how it began (「…声を聞いたのが、始まりでした。」); then the story in its order. The ending of
+  the film is still not told (the block above).
+- **The hook's cuts follow its words**: two or three cuts in the first scene, each the moment its words speak of (the
+  man in the hedge at 0.0 s, the hand parting the branches, the fall), about 2 seconds each. A cut may hold the
+  shots of one moment (the fall: three shots in 3.4 s).
+- **Every line is `"quote": true`**: the whole line big under the band, no headline under it (on the first trial
+  the captions under the band were small and grey). Each line is then 56 characters at most (common rule 12b): a
+  longer one is two lines of the story, the words unchanged. The script side writes it; Claude adds it where it is
+  missing. The `band` frame prints no `keywords` in colour: a story needs none.
+- **A review video in another language is a source like the film itself**: the script side retells its story in
+  Japanese; the cuts are taken from the film's footage inside it, cropped clean of everything the reviewer laid on
+  it (its title bar, logo, watermark, subtitles, subscribe buttons: the trial's crop `--crop
+  0.151,0.24,0.598,0.76`, found on a sheet of frames of that video; another video needs its own). A source of
+  1080p without words is better: the trial's 480p is enlarged in the band.
+- **No blood and no wound in a cut** (Claude's choice on the trial, not the owner's word: TikTok, as channels 6 and
+  13): the frames with blood of the source (113–117.5 s) were left out.
+- **Music**: the trial used Satie's Gnossienne No.1 at 0.7
+  (`music:file:stories/media/music/satie-gnossienne-1.ogg`), darker than the gentle piano, for a horror film.
+- **Claude's reading, not the owner's words**: the table of 8/12/2026 gives channel 2 romance films and TV drama,
+  and the owner sent a horror film for it and approved its trial; so channel 2 reviews the films the owner sends to
+  it, of whatever kind. The label and the issue title stay `[2. Review phim A]`.
 
 **Channel 9** (`showa`) and **channel 1**: as their blocks below say (block 9; blocks 1 and 7H). **Channel 8** is made
 in `japan-remix-video-factory` (the first section of its `CLAUDE.md`): the script side pushes
