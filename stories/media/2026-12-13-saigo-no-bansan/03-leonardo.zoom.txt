@@ -1,0 +1,1 @@
+{"picture": "stories/media/2026-12-13-saigo-no-bansan/leonardo-card.jpg", "seconds": 4.05, "views": [[0, 0.5, 0.4, 1.0], [4.05, 0.5, 0.4, 0.95]]}

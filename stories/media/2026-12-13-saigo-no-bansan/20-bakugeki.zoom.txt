@@ -1,0 +1,1 @@
+{"picture": "stories/media/2026-12-13-saigo-no-bansan/bakugeki-1943-big.jpg", "seconds": 3.24, "views": [[0, 0.4, 0.5, 0.414], [3.24, 0.48, 0.5, 0.37]]}

@@ -1,0 +1,1 @@
+{"picture": "stories/media/2026-12-13-saigo-no-bansan/zanpeki-1943-big.jpg", "seconds": 3.24, "views": [[0, 0.62, 0.5, 0.368], [3.24, 0.66, 0.45, 0.3]]}

@@ -1,0 +1,1 @@
+{"picture": "stories/media/2026-12-13-saigo-no-bansan/bansan-big.jpg", "light": [1.04, 1.1], "seconds": 4.4, "views": [[0, 0.305, 0.53, 0.13], [1.0, 0.305, 0.53, 0.13], [4.4, 0.31, 0.63, 0.13]]}

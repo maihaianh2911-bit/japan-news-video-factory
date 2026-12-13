@@ -28,15 +28,32 @@
   "enhance": true
  },
  "searches": [
-  "wiki:最後の晩餐 (レオナルド)",
-  "Leonardo da Vinci The Last Supper 1498 Santa Maria delle Grazie",
-  "wiki:レオナルド・ダ・ヴィンチ",
-  "Leonardo da Vinci self-portrait red chalk Turin",
-  "Santa Maria delle Grazie refectory bombing 1943",
-  "web:最後の晩餐 1943年 爆撃 食堂 写真 => the refectory of Santa Maria delle Grazie in ruins after the bombing of August 1943, the wall of the Last Supper still standing behind sandbags",
-  "Santa Maria delle Grazie 1943",
-  "web:Santa Maria delle Grazie bombardamento 1943 refettorio Cenacolo foto => the refectory of Santa Maria delle Grazie in ruins in August 1943, the roof gone, the wall of the Last Supper protected by sandbags",
-  "web:Last Supper refectory bombed 1943 sandbags photo => the bombed refectory of Santa Maria delle Grazie, Milan, 1943, with the Last Supper wall standing behind sandbags and scaffolding",
+  "file:stories/media/2026-12-13-saigo-no-bansan/01-zentai.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/02-ashi.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/03-leonardo.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/04-shokudo.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/05-iesu.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/06-hanno.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/07-hidari.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/08-migi.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/09-yuda.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/10-te.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/11-fukuro.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/12-naifu.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/13-petero.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/14-kugi.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/15-sen.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/16-hagare.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/17-kabe.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/18-tobira.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/19-ana.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/20-bakugeki.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/21-sunabukuro.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/21-zanpeki.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/22-firippo.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/23-tomasu.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/24-ryote.mp4",
+  "file:stories/media/2026-12-13-saigo-no-bansan/25-owari.mp4",
   "music:file:stories/media/music/satie-gymnopedie-3.mp3"
  ],
  "scenes": [
@@ -45,28 +62,73 @@
    "headline": "イエスの足が消えた",
    "lines": [
     "ダ・ヴィンチの「最後の晩餐」で、真ん中に座るイエスの足は、なぜか消えてしまっています。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "1-1",
+     "move": "hold"
+    },
+    {
+     "pick": "2-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Cả bức tranh trên nền đen, máy tiến vào giữa; rồi hạ xuống chỗ chân Chúa, nơi vòm cửa cắt mất.",
+   "cut": "hard"
   },
   {
    "label": "レオナルド",
    "headline": "レオナルド 1498年",
    "lines": [
     "レオナルド・ダ・ヴィンチが、ミラノの修道院の食堂の壁にこの絵を描き上げたのは、1498年ごろのことです。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "3-1",
+     "move": "hold"
+    },
+    {
+     "pick": "4-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Khung chân dung Leonardo năm 1498; rồi nhà ăn tu viện với bức tranh trên tường."
   },
   {
    "label": "告げる",
    "headline": "裏切りの予告",
    "lines": [
     "描かれているのは、イエスが「この中の一人が、私を裏切る」と告げた、その瞬間です。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "5-1",
+     "move": "hold"
+    },
+    {
+     "pick": "6-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Mặt Chúa khi nói câu phản bội; rồi lia qua các môn đồ đang sửng sốt."
   },
   {
    "label": "弟子たち",
    "headline": "十二人の弟子",
    "lines": [
     "十二人の弟子たちは、三人ずつ固まって、驚き、立ち上がり、イエスに問いかけています。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "7-1",
+     "move": "hold"
+    },
+    {
+     "pick": "8-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Nhóm môn đồ bên trái đứng bật dậy; rồi nhóm bên phải đang hỏi nhau."
   },
   {
    "label": "ユダ",
@@ -74,14 +136,30 @@
    "lines": [
     "その中でただ一人、身を引いて、顔を影に沈めている男がいます。",
     "裏切り者のユダです。その手は、小さな袋を握りしめています。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "9-1",
+     "move": "hold"
+    },
+    {
+     "pick": "10-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Mặt Giuđa chìm trong bóng tối; rồi bàn tay nắm cái túi."
   },
   {
    "label": "袋",
    "headline": "銀貨の袋",
    "lines": [
     "袋の中身は、イエスを売り渡した銀貨だと言われています。"
-   ]
+   ],
+   "photo": {
+    "pick": "11-1",
+    "move": "hold"
+   },
+   "why": "Cái túi bạc, sáng lên, xung quanh tối đi."
   },
   {
    "label": "ペテロ",
@@ -89,7 +167,18 @@
    "lines": [
     "すぐ後ろのペテロは、手にナイフを握っています。",
     "この夜、イエスが捕らえられたとき、剣を抜いて斬りかかるのが、このペテロです。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "12-1",
+     "move": "hold"
+    },
+    {
+     "pick": "13-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Con dao trong tay Phêrô; rồi mặt Phêrô."
   },
   {
    "label": "釘の穴",
@@ -97,7 +186,18 @@
    "lines": [
     "そしてイエスのこめかみには、小さな釘の穴が残っています。",
     "レオナルドはここに釘を打って糸を張り、天井や壁の線を、すべてイエスの顔へ集めたのです。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "14-1",
+     "move": "hold"
+    },
+    {
+     "pick": "15-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Thái dương Chúa, chỗ lỗ đinh; rồi kéo ra cho thấy các đường trần, tường dồn về mặt Chúa."
   },
   {
    "label": "傷み",
@@ -105,7 +205,18 @@
    "lines": [
     "ところが、この名画は、完成して間もなく、はがれ始めます。",
     "乾いた壁に絵の具を重ねる、レオナルドの新しい描き方が、壁になじまなかったのです。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "16-1",
+     "move": "hold"
+    },
+    {
+     "pick": "17-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Lớp màu bong tróc trên áo; rồi mảng tường hỏng dưới bàn."
   },
   {
    "label": "扉",
@@ -113,7 +224,18 @@
    "lines": [
     "1652年には、修道士たちが食堂に扉をつけるため、壁ごと絵を切り取ってしまいました。",
     "このとき消えたのが、イエスの足だったのです。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "18-1",
+     "move": "hold"
+    },
+    {
+     "pick": "19-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Vòm cửa khoét năm 1652, xung quanh tối đi; rồi lại gần chỗ chân Chúa bị mất."
   },
   {
    "label": "爆撃",
@@ -121,21 +243,62 @@
    "lines": [
     "1943年8月には、爆撃で食堂の屋根が崩れ落ちます。",
     "それでも、砂袋で守られていたこの壁だけは、崩れずに残りました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "20-1",
+     "move": "hold"
+    },
+    {
+     "pick": "21-1",
+     "move": "hold"
+    },
+    {
+     "pick": "22-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Nhà ăn đổ nát sau trận bom tháng 8/1943; bức tường có giàn giáo và bao cát che; bức tường ấy còn đứng giữa đống đổ nát."
   },
   {
    "label": "修復",
    "headline": "21年の修復",
    "lines": [
     "最後の大修復には、1978年から、21年もの歳月がかかりました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "23-1",
+     "move": "hold"
+    },
+    {
+     "pick": "24-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Mặt Philípphê sau đợt trùng tu; rồi Tôma giơ ngón tay."
   },
   {
    "label": "いま",
    "headline": "足のないイエス",
    "lines": [
     "500年以上たった今も、イエスは足のないまま、弟子たちの真ん中で、静かに両手を広げています。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "25-1",
+     "move": "hold"
+    },
+    {
+     "pick": "26-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Hai bàn tay Chúa dang ra, vòm cửa bên dưới; rồi kéo ra cả bức tranh trên nền đen."
   }
- ]
+ ],
+ "music": {
+  "pick": "27-1",
+  "volume": 0.7
+ }
 }

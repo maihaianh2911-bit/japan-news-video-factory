@@ -1,0 +1,1 @@
+{"picture": "stories/media/2026-12-13-saigo-no-bansan/kabe-2024-big.jpg", "seconds": 4.61, "views": [[0, 0.57, 0.6, 0.3], [4.61, 0.575, 0.77, 0.2]]}

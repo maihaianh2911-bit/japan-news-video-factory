@@ -1,0 +1,1 @@
+{"picture": "stories/media/2026-12-13-saigo-no-bansan/sunabukuro-1943-big.jpg", "seconds": 3.24, "views": [[0, 0.5, 0.5, 0.836], [3.24, 0.5, 0.68, 0.6]]}

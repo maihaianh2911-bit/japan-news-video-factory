@@ -1,0 +1,1 @@
+{"picture": "stories/media/2026-12-13-saigo-no-bansan/shokudo-big.jpg", "seconds": 4.05, "views": [[0, 0.56, 0.5, 0.375], [4.05, 0.565, 0.56, 0.24]]}
