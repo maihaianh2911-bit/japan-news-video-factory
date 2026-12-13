@@ -67,7 +67,11 @@
   "music:file:stories/media/music/satie-gymnopedie-3.mp3",
   "file:stories/media/2026-12-13-hakkoda-setchu/tomikura-1.jpg",
   "file:stories/media/2026-12-13-hakkoda-setchu/tomikura-2.jpg",
-  "file:stories/media/2026-12-13-hakkoda-setchu/hakaba-ehagaki.jpg"
+  "file:stories/media/2026-12-13-hakkoda-setchu/hakaba-ehagaki.jpg",
+  "file:stories/media/2026-12-13-hakkoda-setchu/s-11-1.jpg",
+  "file:stories/media/2026-12-13-hakkoda-setchu/chizu-sounan-2.mp4",
+  "file:stories/media/2026-12-13-hakkoda-setchu/chizu-hirosaki-2.mp4",
+  "file:stories/media/2026-12-13-hakkoda-setchu/ninzu-210-38.jpg"
  ],
  "scenes": [
   {
@@ -84,12 +88,13 @@
    ],
    "photo": [
     {
-     "pick": "11-1",
+     "pick": "39-1",
      "move": "push-in",
      "focus": [
       0.5,
       0.3
-     ]
+     ],
+     "enhance": false
     },
     {
      "pick": "1-8",
@@ -249,8 +254,8 @@
   {
    "label": "猛吹雪",
    "era": "1月24日",
-   "value": "氷点下20度以下",
-   "evidence": "風速 約29メートル（推定）",
+   "value": "氷点下20度",
+   "evidence": "風速 約29mの猛吹雪（推定）",
    "headline": "引き返す決断",
    "lines": [
     "翌日の未明、部隊は引き返すことを決めます。",
@@ -267,14 +272,14 @@
      "note": "冬の八甲田"
     },
     {
-     "pick": "15-2",
+     "pick": "15-1",
      "line": 1,
      "move": "pan-right",
      "focus": [
-      0.5,
-      0.5
+      0.68,
+      0.6
      ],
-     "note": "八甲田山の猛吹雪"
+     "note": "猛吹雪の雪原（イメージ）"
     }
    ],
    "cut": "flash"
@@ -292,16 +297,16 @@
    ],
    "photo": [
     {
-     "pick": "15-18",
+     "pick": "16-3",
      "move": "push-in",
      "focus": [
       0.5,
       0.5
      ],
-     "note": "吹雪で白一色の山"
+     "note": "霧と雪の八甲田"
     },
     {
-     "pick": "32-1",
+     "pick": "40-1",
      "line": 1,
      "move": "hold",
      "focus": [
@@ -342,7 +347,7 @@
      "move": "push-in",
      "focus": [
       0.5,
-      0.4
+      0.3
      ],
      "note": "神成文吉 大尉"
     }
@@ -467,7 +472,7 @@
    ],
    "photo": [
     {
-     "pick": "34-1",
+     "pick": "41-1",
      "move": "hold",
      "focus": [
       0.5,
@@ -494,7 +499,7 @@
    ],
    "photo": [
     {
-     "pick": "26-1",
+     "pick": "5-6",
      "move": "push-in",
      "focus": [
       0.5,
@@ -520,13 +525,14 @@
      ]
     },
     {
-     "pick": "11-12",
+     "pick": "42-1",
      "line": 3,
      "move": "push-in",
      "focus": [
       0.5,
       0.5
-     ]
+     ],
+     "depth": false
     }
    ]
   },
