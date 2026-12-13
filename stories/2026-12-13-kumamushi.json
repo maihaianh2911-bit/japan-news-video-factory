@@ -1,0 +1,148 @@
+{
+ "title": "30年以上凍ったまま眠っていたクマムシが目を覚ました",
+ "date": "2026-12-13",
+ "stage": "find",
+ "issue": 208,
+ "style": "ikimono",
+ "kicker": "生き物の不思議",
+ "keywords": [
+  "30年以上",
+  "1ミリ",
+  "2週間",
+  "19個",
+  "マイナス273度",
+  "7万5000気圧",
+  "10日間",
+  "およそ半分"
+ ],
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "voice": 2.4,
+ "fx": {
+  "motion": true,
+  "text": true,
+  "enhance": true
+ },
+ "searches": [
+  "wiki:クマムシ",
+  "video:Tardigrade",
+  "web:クマムシ 顕微鏡 => a tardigrade under a microscope",
+  "web:tardigrade electron microscope => a tardigrade seen under a scanning electron microscope",
+  "Tardigrade scanning electron micrograph => a tardigrade on a dark background",
+  "wiki:昭和基地",
+  "web:昭和基地 南極 観測隊 => a research station in the snow of Antarctica",
+  "Antarctic moss => green moss growing on rocks in Antarctica",
+  "web:南極 コケ 昭和基地 => green moss on bare rocks in Antarctica",
+  "web:研究所 冷凍庫 サンプル => a laboratory freezer with frozen samples",
+  "web:クマムシ 卵 顕微鏡 => tardigrade eggs under a microscope",
+  "Tardigrade egg => a tardigrade egg under a microscope",
+  "web:クマムシ 乾眠 => a dried tardigrade curled into a barrel shape",
+  "Tardigrade tun => a tardigrade in its dried tun state",
+  "Liquid helium => liquid helium in a glass container",
+  "web:高圧 実験装置 プレス => a high pressure press machine in a laboratory",
+  "wiki:Foton-M3",
+  "Earth from the International Space Station => the Earth seen from orbit",
+  "wiki:ヨコヅナクマムシ",
+  "Ramazzottius varieornatus => a tardigrade seen under a microscope",
+  "web:研究者 顕微鏡 研究室 => a scientist looking into a microscope in a laboratory",
+  "DNA double helix => a model of the DNA double helix",
+  "Human cells fluorescence microscopy => human cells glowing under a fluorescence microscope",
+  "web:道ばた コケ 都会 => moss growing on a concrete wall by a city street",
+  "Moss on concrete => green moss growing on concrete or a stone wall",
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "目覚め",
+   "headline": "30年眠った生き物",
+   "lines": [
+    {
+     "text": "30年以上凍ったまま眠っていた生き物が、目を覚まして卵を産みました。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "クマムシ",
+   "headline": "クマムシ",
+   "lines": [
+    "その名は、クマムシ。",
+    "体長は1ミリにも満たず、8本の短い足でのそのそ歩く姿がクマに似ていることから、この名がつきました。"
+   ]
+  },
+  {
+   "label": "南極",
+   "headline": "南極のコケ",
+   "lines": [
+    {
+     "text": "1983年11月、南極の昭和基地の近くで、日本の観測隊がコケを採りました。",
+     "say": "センキュウヒャクハチジュウサンネンジュウイチガツ、ナンキョクノショウワキチノチカクデ、ニホンノカンソクタイガ、コケヲトリマシタ。"
+    },
+    "コケはマイナス20度の冷凍庫に入れられ、そのまま30年以上眠り続けます。"
+   ]
+  },
+  {
+   "label": "解凍",
+   "headline": "2匹と1個の卵",
+   "lines": [
+    {
+     "text": "2014年5月、研究者がこのコケを解かして水に浸すと、中から2匹のクマムシと、1個の卵が見つかりました。",
+     "say": "ニセンジュウヨネンゴガツ、ケンキュウシャガコノコケヲトカシテミズニヒタスト、ナカカラニヒキノクマムシト、イッコノタマゴガミツカリマシタ。"
+    },
+    "1匹は、這ってエサを食べられるようになるまでに、2週間かかりました。"
+   ]
+  },
+  {
+   "label": "産卵",
+   "headline": "19個の卵",
+   "lines": [
+    "そしてこのクマムシは19個の卵を産み、そのうち14個から子どもが生まれたのです。",
+    "一緒に見つかった卵もかえり、その子どももまた、卵を産みました。",
+    "それまでのクマムシの記録は、およそ9年でした。"
+   ]
+  },
+  {
+   "label": "乾眠",
+   "headline": "乾眠",
+   "lines": [
+    {
+     "text": "秘密は、「乾眠」と呼ばれる眠りです。",
+     "say": "ヒミツワ、カンミント、ヨバレル、ネムリデス。"
+    },
+    "まわりが乾くと、体の水分をほとんど抜き、たるのように丸まって、命の動きをほぼ止めてしまいます。"
+   ]
+  },
+  {
+   "label": "耐える",
+   "headline": "極限に耐える",
+   "lines": [
+    {
+     "text": "この姿なら、マイナス273度の寒さにも、7万5000気圧の圧力にも耐えます。",
+     "say": "コノスガタナラ、マイナスニヒャクナナジュウサンドノサムサニモ、ナナマンゴセンキアツノアツリョクニモタエマス。"
+    },
+    "2007年には宇宙へ運ばれ、10日間、宇宙空間にさらされても、生き残ったクマムシがいました。"
+   ]
+  },
+  {
+   "label": "人の細胞",
+   "headline": "DNAを守る",
+   "lines": [
+    "2016年、東京大学の研究チームは、ヨコヅナクマムシという種類の遺伝子から、DNAを守る新しいたんぱく質を見つけます。",
+    {
+     "text": "これを人の細胞に入れてX線を当てると、DNAの傷は、およそ半分に減りました。",
+     "say": "コレヲ、ヒトノサイボウニイレテ、エックスセンヲアテルト、ディーエヌエーノキズワ、オヨソハンブンニヘリマシタ。"
+    }
+   ]
+  },
+  {
+   "label": "道ばた",
+   "headline": "すぐそばに",
+   "lines": [
+    "地球最強とも呼ばれるこの生き物は、町の道ばたのコケの中にも、ひっそりと暮らしています。"
+   ]
+  }
+ ]
+}
