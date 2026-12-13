@@ -24,6 +24,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [ancient-ship](ancient-ship/README.md) | 1 |
 | [anpanman](anpanman/README.md) | 9 |
 | [arimura-kasumi](arimura-kasumi/README.md) | 5 |
+| [astronaut](astronaut/README.md) | 1 |
 | [atsuta-jingu](atsuta-jingu/README.md) | 2 |
 | [azai-nagamasa](azai-nagamasa/README.md) | 1 |
 | [bangkok](bangkok/README.md) | 3 |
@@ -99,6 +100,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [jal123-1985](jal123-1985/README.md) | 2 |
 | [jizo](jizo/README.md) | 2 |
 | [josei-tenno](josei-tenno/README.md) | 1 |
+| [jupiter](jupiter/README.md) | 3 |
 | [kaidan](kaidan/README.md) | 6 |
 | [kako](kako/README.md) | 2 |
 | [kako-mako](kako-mako/README.md) | 4 |
@@ -225,6 +227,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [showa-yoroin](showa-yoroin/README.md) | 2 |
 | [sogo-shinji](sogo-shinji/README.md) | 8 |
 | [sony](sony/README.md) | 9 |
+| [space-earth](space-earth/README.md) | 3 |
 | [space-telescopes](space-telescopes/README.md) | 1 |
 | [stock-market](stock-market/README.md) | 2 |
 | [sugi-ryotaro](sugi-ryotaro/README.md) | 14 |
