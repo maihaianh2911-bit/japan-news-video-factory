@@ -1,0 +1,3 @@
+Natural Earth（パブリックドメイン）の海岸線をもとにコードで描いた地図：歩兵第5連隊の予定の道筋は概略、地点の位置は日本語版ウィキペディア「八甲田雪中行軍遭難事件」による
+https://www.naturalearthdata.com/
+tools/kiroku_zu.py (chizu)

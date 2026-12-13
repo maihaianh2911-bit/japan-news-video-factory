@@ -1,0 +1,3 @@
+{"kind": "kazu", "seconds": 4.31, "most": 48, "fill": 1.15, "fade": [1.55, 2.75], "seed": 11,
+ "rows": [{"label": "雪中行軍に出た兵士", "count": 210, "text": "210人", "icon": "person", "colour": "#f4eddd",
+           "keep": 11, "keep_label": "生きて帰れた兵士", "keep_colour": "#ffd27a"}]}

@@ -33,6 +33,12 @@ little more (a clip shorter than its place is slowed down).
 "kind": "kazu" (a count against another: 380 planes against none)
     {"kind": "kazu", "seconds": 4.2, "rows": [{"label": "アメリカ軍機", "count": 380, "text": "約380機", "icon":
      "plane", "colour": "#e2463a"}, {"label": "味方の戦闘機", "count": 0, "text": "0機"}]}
+    or a count that falls to the few left (210 men set out, 11 came back): "icon": "person", "keep": 11,
+    "keep_label": "生きて帰れた兵士", "keep_colour": "#dcb86c" in the row, and "fade": [1.6, 2.8] (seconds) and
+    "most": 48 (the largest icon pitch, 40 by default) in the spec.
+
+A map's route is red; "route_colour": "#dcb86c" draws it in another colour (a march that came home). A map with
+"dash" and no "route" (a plan: the way meant to be made) draws its dashes in "dash_span" seconds (0.8 by default).
 
 The coastlines are Natural Earth's (public domain, naturalearthdata.com; 1:10m land and minor islands), cut to a
 region and thinned by the "land" command: tools/kiroku_zu/higashi-ajia.json holds East Asia and the western Pacific
@@ -323,6 +329,7 @@ def chizu(spec):
     sail = spec.get("sail", (0.35, min(seconds - 1.6, seconds * 0.62)))   # when the route starts and ends
     reach = sail[1] if route else 0.3
     top, foot = 0, min(H, int(spec.get("foot", 1240)))   # what moves stands above this line
+    route_colour = hex_colour(spec.get("route_colour", "#e2463a"))   # red; gold for a march that came home
 
     def frame(moment):
         layer = Image.new("RGBA", (W * S, (foot - top) * S), (0, 0, 0, 0))
@@ -349,12 +356,13 @@ def chizu(spec):
             draw.ellipse(((x - 9) * S, (y - 9) * S, (x + 9) * S, (y + 9) * S), fill=GOLD)
             place_label(draw, (x, y), goal, colour=(255, 226, 150), size=52, gap=34)
         if dash:
-            dashes(draw, dash, ease((moment - reach - 0.25) / 0.8), (255, 214, 120, 255), 7, dash=24, gap=15)
+            dashes(draw, dash, ease((moment - reach - 0.25) / spec.get("dash_span", 0.8)), (255, 214, 120, 255), 7,
+                   dash=24, gap=15)
         if route:
             share = ease((moment - sail[0]) / max(0.1, sail[1] - sail[0]))
             done = along(route, share)
             stroke(draw, done, (*NAVY, 255), 15)
-            stroke(draw, done, (*RED, 255), 8)
+            stroke(draw, done, (*route_colour, 255), 8)
             x, y = done[-1]
             if 0 < share < 1:   # the head of the route, while it is under way
                 draw.ellipse(((x - 15) * S, (y - 15) * S, (x + 15) * S, (y + 15) * S), fill=NAVY)
@@ -503,6 +511,23 @@ def plane(draw, x, y, size, fill):
                   (x - s, y + s * 0.02), (x - s * 0.16, y + s * 0.35)], fill=fill)
 
 
+def person(draw, x, y, size, fill):
+    """A small standing figure: a head over the shoulders and a long coat."""
+    s = size / 2
+    head = s * 0.32
+    draw.ellipse((x - head, y - s, x + head, y - s * 0.36), fill=fill)
+    draw.rounded_rectangle((x - s * 0.6, y - s * 0.28, x + s * 0.6, y + s * 0.6), radius=s * 0.3, fill=fill)
+    draw.rectangle((x - s * 0.46, y + s * 0.4, x - s * 0.08, y + s), fill=fill)
+    draw.rectangle((x + s * 0.08, y + s * 0.4, x + s * 0.46, y + s), fill=fill)
+
+
+def hex_colour(value):
+    return tuple(int(value[i:i + 2], 16) for i in (1, 3, 5))
+
+
+ICONS = {"plane": plane, "person": person}
+
+
 def kazu(spec):
     seconds = spec["seconds"]
     rows = spec["rows"]
@@ -511,10 +536,11 @@ def kazu(spec):
     top = 430
     room = 420 if len(rows) > 1 else 580              # the second row stands under the grid, above y 1020
     columns = spec.get("columns")
+    most = int(spec.get("most", 40))                  # the largest icon pitch allowed
     if columns:
-        pitch = min(40, 990 // columns)
+        pitch = min(most, 990 // columns)
     else:                                             # the largest icons whose grid stands in the room
-        pitch = next((size for size in range(40, 11, -1)
+        pitch = next((size for size in range(most, 11, -1)
                       if math.ceil(first["count"] / (990 // size)) * size <= room), 12)
         columns = 990 // pitch
     lines = math.ceil(first["count"] / columns)
@@ -522,7 +548,19 @@ def kazu(spec):
     foot = top + lines * pitch
     second = rows[1] if len(rows) > 1 else None
     fill_time = spec.get("fill", min(2.2, seconds * 0.5))
-    colour = tuple(int(first.get("colour", "#e2463a")[i:i + 2], 16) for i in (1, 3, 5))
+    colour = hex_colour(first.get("colour", "#e2463a"))
+    icon = ICONS[first.get("icon", "plane")]
+    # "keep": the count falls to the few that are left (210 men, 11 came back): the others fade in a seeded order,
+    # the counter runs down with them, the ones kept turn to "keep_colour", and the label becomes "keep_label"
+    keep = first.get("keep")
+    if keep is not None:
+        import random
+        order = list(range(first["count"]))
+        random.Random(spec.get("seed", 7)).shuffle(order)
+        kept = set(order[:keep])
+        fading = order[keep:]
+        fade_at = spec.get("fade", (fill_time + 0.4, fill_time + 1.6))   # when the fall starts and ends
+        kept_colour = hex_colour(first.get("keep_colour", "#dcb86c"))
 
     def frame(moment):
         page = base.copy()
@@ -530,15 +568,30 @@ def kazu(spec):
         draw = ImageDraw.Draw(layer)
         grown = out_cubic((moment - 0.1) / fill_time)
         shown = round(first["count"] * grown)
+        gone, fall = set(), 0.0
+        if keep is not None:
+            fall = ease((moment - fade_at[0]) / max(0.1, fade_at[1] - fade_at[0]))
+            gone = set(fading[:round(len(fading) * fall)])
         for index in range(shown):
             x = grid_left + (index % columns) * pitch
             y = top + (index // columns) * pitch + pitch / 2
-            plane(draw, x * S, y * S, pitch * 0.78 * S, (*colour, 255))
-        label(draw, (60, 300), first["label"], serif(48 * S), IVORY, "lm", stroke=3)
+            fill = (*colour, 255)
+            if index in gone:
+                fill = (*colour, 46)
+            elif keep is not None and index in kept and fall > 0:
+                fill = tuple(round(a + (b - a) * min(1.0, fall * 1.6)) for a, b in zip(colour, kept_colour)) + (255,)
+            icon(draw, x * S, y * S, pitch * 0.78 * S, fill)
+        title = first["label"]
         text = first.get("text", "")
+        if keep is not None and fall > 0:
+            shown = first["count"] - len(gone)
+            if fall > 0.5:
+                title = first.get("keep_label", title)
         digits = "".join(char for char in text if char.isdigit())
         counted = text.replace(digits, str(shown)) if digits else text
-        draw.text(((W - 60) * S, 330 * S), counted, font=display(120 * S), fill=(255, 120, 104), anchor="rs",
+        label(draw, (60, 300), title, serif(48 * S), IVORY, "lm", stroke=3)
+        figure = (255, 226, 150) if keep is not None and fall > 0.5 else (255, 120, 104)
+        draw.text(((W - 60) * S, 330 * S), counted, font=display(120 * S), fill=figure, anchor="rs",
                   stroke_width=5 * S, stroke_fill=NAVY)
         if second:
             arrive = ease((moment - 0.1 - fill_time - 0.15) / 0.4)

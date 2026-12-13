@@ -1,0 +1,243 @@
+{
+ "title": "八甲田山雪中行軍：なぜ199人が死に、もう一隊は全員生還したのか",
+ "date": "2026-12-13",
+ "stage": "find",
+ "issue": 210,
+ "style": "kiroku",
+ "kicker": "世界最大の山岳遭難",
+ "masthead": "八甲田雪中行軍",
+ "keywords": [
+  "199人",
+  "全員生還",
+  "600メートル",
+  "11人",
+  "38人",
+  "2円"
+ ],
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "voice": 2.4,
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true,
+  "gentle": true,
+  "window": true
+ },
+ "searches": [
+  "wiki:八甲田雪中行軍遭難事件",
+  "wiki:後藤房之助",
+  "wiki:神成文吉",
+  "wiki:福島泰蔵",
+  "wiki:八甲田山",
+  "wiki:歩兵第5連隊",
+  "wiki:歩兵第31連隊",
+  "wiki:八甲田山雪中行軍遭難資料館",
+  "jps:雪中行軍",
+  "jps:八甲田山",
+  "web:八甲田山雪中行軍 明治35年 写真 => soldiers in deep snow, old black and white photograph",
+  "web:雪中行軍遭難 捜索隊 写真 明治 => a search party of soldiers in deep snow, old photograph",
+  "web:後藤伍長銅像 馬立場 => bronze statue of a soldier standing on a snowy hill",
+  "web:八甲田 七勇士 碑 => a stone monument with carved Japanese characters",
+  "web:八甲田山 吹雪 ホワイトアウト => blizzard whiteout in snowy mountains",
+  "web:八甲田 樹氷 猛吹雪 => snow covered trees in a heavy blizzard",
+  "web:雪洞 ビバーク 雪山 穴 => a shelter dug into deep snow",
+  "web:明治 陸軍 冬 外套 兵士 写真 => Meiji era Japanese soldier wearing a long winter overcoat, old photograph",
+  "web:歩兵第三十一連隊 雪中行軍 福島大尉 写真 => soldiers walking in a line through snow, old photograph",
+  "web:唐辛子 赤 干し => red chili peppers",
+  "web:藁沓 雪国 => straw snow boots",
+  "web:明治 紙幣 円 => an old Japanese banknote",
+  "web:田代平 冬 八甲田 => a wide snowy plain under mountains",
+  "web:幸畑陸軍墓地 => rows of old grave stones in a cemetery",
+  "web:マタギ 古写真 雪山 => traditional Japanese hunters in snow, old photograph",
+  "web:八甲田山 冬 夕日 => snowy mountains at sunset",
+  "web:明治 雪国 村 古写真 => a snowy Japanese village, old photograph",
+  "web:八甲田山雪中行軍遭難資料館 展示 => museum exhibit of old soldiers' uniforms",
+  "web:八甲田山 雪中行軍 慰霊碑 => a memorial monument in the snow",
+  "web:Hakkoda mountains winter blizzard => snowy mountain in a blizzard",
+  "file:stories/media/2026-12-13-hakkoda-setchu/chizu-keikaku.mp4",
+  "file:stories/media/2026-12-13-hakkoda-setchu/chizu-sounan.mp4",
+  "file:stories/media/2026-12-13-hakkoda-setchu/kazu-seikan.mp4",
+  "file:stories/media/2026-12-13-hakkoda-setchu/chizu-hirosaki.mp4",
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "八甲田山",
+   "era": "1902",
+   "headline": "なぜ199人が死に、\nもう一隊は全員生還したのか",
+   "lines": [
+    {
+     "text": "1902年1月、雪の八甲田山へ向かった陸軍の兵士199人が、命を落としました。",
+     "say": "1902年1月、雪のはっこうださんへ向かった陸軍の兵士199人が、命を落としました。"
+    },
+    "近代の登山の歴史で、世界最大の山岳遭難です。",
+    "ところが同じころ、同じ山を越えた別の部隊は、一人も死にませんでした。"
+   ]
+  },
+  {
+   "label": "目的",
+   "era": "1902年1月",
+   "headline": "ロシアとの戦争に備えて",
+   "lines": [
+    "青森の歩兵第5連隊は、ロシアとの戦争に備えて、雪の中を進む訓練に出ます。",
+    "目指すのは20キロ先、田代の温泉。1泊2日の予定でした。"
+   ]
+  },
+  {
+   "label": "出発",
+   "era": "1月23日",
+   "headline": "210人が出発",
+   "lines": [
+    "1月23日の朝、出発したのは210人。",
+    {
+     "text": "兵士の防寒具は、毛糸の外套を2枚重ねただけでした。",
+     "say": "兵士の防寒具は、毛糸のがいとうを2枚重ねただけでした。"
+    },
+    "しかも部隊は、途中の村で道案内を断っています。"
+   ]
+  },
+  {
+   "label": "急変",
+   "era": "1月23日",
+   "headline": "天候が急変",
+   "lines": [
+    "昼前に天気が急変し、弁当のご飯は凍りつきました。"
+   ]
+  },
+  {
+   "label": "露営",
+   "era": "1月23日夜",
+   "headline": "雪の穴で一夜",
+   "lines": [
+    "夜は雪に穴を掘って身を寄せ合い、眠れば凍えるため、軍歌を歌って足踏みを続けます。"
+   ]
+  },
+  {
+   "label": "猛吹雪",
+   "era": "1月24日",
+   "value": "氷点下20度以下",
+   "evidence": "風速 約29メートル（推定）",
+   "headline": "引き返す決断",
+   "lines": [
+    "翌日の未明、部隊は引き返すことを決めます。",
+    "しかし外は、氷点下20度を下回る猛吹雪でした。"
+   ]
+  },
+  {
+   "label": "彷徨",
+   "era": "1月24日",
+   "value": "わずか600m",
+   "evidence": "丸1日さまよった末の距離",
+   "headline": "道を失う",
+   "lines": [
+    "道を失い、一日さまよった末に、",
+    "たどり着いたのは、前の晩の場所から、わずか600メートル先でした。",
+    "この夜までに、4人に1人が倒れています。"
+   ]
+  },
+  {
+   "label": "神成大尉",
+   "era": "1月25日",
+   "headline": "中隊長の叫び",
+   "lines": [
+    {
+     "text": "3日目、中隊長の神成大尉は叫びました。",
+     "say": "3日目、中隊長のかんなり大尉は叫びました。"
+    },
+    {
+     "text": "「天は我らを見捨てたらしい」",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "後藤伍長",
+   "era": "1月27日",
+   "headline": "立ったままの兵士",
+   "lines": [
+    "5日目、救助隊は、雪の中に立ったまま動かない兵士を見つけます。",
+    {
+     "text": "目を開けたまま気を失っていた、後藤房之助伍長でした。",
+     "say": "目を開けたまま気を失っていた、ごとうふさのすけ伍長でした。"
+    }
+   ]
+  },
+  {
+   "label": "生還者",
+   "era": "1902年",
+   "headline": "生還したのは11人",
+   "lines": [
+    "210人のうち、生きて帰れたのは、わずか11人でした。"
+   ]
+  },
+  {
+   "label": "弘前隊",
+   "era": "1902年1月",
+   "value": "38人",
+   "evidence": "福島大尉の弘前隊（新聞記者1人を含む）",
+   "headline": "弘前の第31連隊",
+   "lines": [
+    {
+     "text": "同じころ、弘前の第31連隊も、八甲田山を越えていました。",
+     "say": "同じころ、弘前の第31連隊も、はっこうださんを越えていました。"
+    },
+    {
+     "text": "福島泰蔵大尉が率いるのは、新聞記者を入れても、わずか38人。",
+     "say": "ふくしまたいぞう大尉が率いるのは、新聞記者を入れても、わずか38人。"
+    },
+    "行く先の村に道案内を頼み、靴下は3枚重ねて、唐辛子をまぶしていました。"
+   ]
+  },
+  {
+   "label": "224キロ",
+   "era": "1月20日〜31日",
+   "headline": "11泊12日の雪中行軍",
+   "lines": [
+    "11泊12日、224キロの雪の道で、死者は一人も出ませんでした。"
+   ]
+  },
+  {
+   "label": "3つの違い",
+   "era": "まとめ",
+   "headline": "2つの部隊を分けた3つの違い",
+   "points": [
+    "道案内｜雪山を知る村人を雇った",
+    "寒さへの備え｜靴下3枚に唐辛子",
+    "隊の大きさ｜210人と38人"
+   ],
+   "lines": [
+    "2つの部隊を分けた違いは、3つです。",
+    "雪山を知る、地元の道案内。",
+    "寒さへの、細かな備え。",
+    "そして、210人と38人という、隊の大きさでした。"
+   ]
+  },
+  {
+   "label": "案内人",
+   "era": "1902年1月",
+   "headline": "置き去りの案内人",
+   "lines": [
+    "ただ、その道案内をした村人7人は、重い凍傷を負ったまま、峠の近くに置き去りにされていました。",
+    "受け取ったのは、1人2円の案内料だけ。",
+    "この事実が明らかになったのは、28年後のことでした。"
+   ]
+  },
+  {
+   "label": "七勇士",
+   "era": "1931",
+   "headline": "七勇士",
+   "lines": [
+    {
+     "text": "地元の人々は7人を「七勇士」と呼び、石碑を建ててその功績を称えました。",
+     "say": "地元の人々は7人を「しちゆうし」と呼び、石碑を建ててその功績を称えました。"
+    }
+   ]
+  }
+ ]
+}
