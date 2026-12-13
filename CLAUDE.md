@@ -732,7 +732,9 @@ the script side writes the real scripts).
   2. **Comparisons drawn in code** where a size or a figure is told: `python tools/ikimono_thuoc.py <picture> <out.mp4>
      --cm 50 --seconds <time on screen + 0.5>` lays the creature, cut out of a dark ground (a museum specimen on black),
      on a dark green page and draws a yellow ruler under it counting to the figure (the trial's 「体長 約50cm」). Kept
-     and picked as a clip, with `<name>.credit.txt` 「コードで描いた比較（写真: <its credit>）」.
+     and picked as a clip, with `<name>.credit.txt` 「コードで描いた比較（写真: <its credit>）」. A creature under a
+     millimetre: `--cm 1 --unit mm`, and `--span 0.6` draws it shorter than the ruler for a line that says it is under
+     the figure (#208, 「体長は1ミリにも満たず」).
   3. **The right species, checked on the page of every pick** (common rule 19): the `wiki:` search of a creature mixes
      in others (the trial's: a crab, a fish), and a web picture of the same look can be another species (the trial: a
      photograph of 「エノスイグソクムシ」, a new species of the same genus, was found for the giant isopod and left out).

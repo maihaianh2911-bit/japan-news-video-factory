@@ -52,12 +52,30 @@
   "Human cells fluorescence microscopy => human cells glowing under a fluorescence microscope",
   "web:道ばた コケ 都会 => moss growing on a concrete wall by a city street",
   "Moss on concrete => green moss growing on concrete or a stone wall",
-  "music:file:stories/media/music/satie-gymnopedie-3.mp3"
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3",
+  "file:stories/media/2026-12-13-kumamushi/03-1mm.mp4",
+  "file:stories/media/2026-12-13-kumamushi/04-aruku.mp4",
+  "file:stories/media/2026-12-13-kumamushi/08-mezame.mp4",
+  "file:stories/media/2026-12-13-kumamushi/17-foton.jpg",
+  "file:stories/media/2026-12-13-kumamushi/20-yokozuna.jpg"
  ],
  "scenes": [
   {
    "label": "目覚め",
    "headline": "30年眠った生き物",
+   "cut": "hard",
+   "why": "Mở bằng mặt con クマムシ nhìn thẳng, rõ nét.",
+   "photo": [
+    {
+     "pick": "4-1",
+     "move": "push-in",
+     "note": "凍ったまま30年以上",
+     "focus": [
+      0.4,
+      0.42
+     ]
+    }
+   ],
    "lines": [
     {
      "text": "30年以上凍ったまま眠っていた生き物が、目を覚まして卵を産みました。",
@@ -68,6 +86,33 @@
   {
    "label": "クマムシ",
    "headline": "クマムシ",
+   "cut": "fade",
+   "why": "Tên con vật, thước 1 mm vẽ bằng code, clip thật nó bò trên lá rêu.",
+   "photo": [
+    {
+     "pick": "3-11",
+     "move": "push-in",
+     "note": "クマムシ",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "pick": "27-1",
+     "move": "hold",
+     "note": "体長 1ミリ未満"
+    },
+    {
+     "pick": "28-1",
+     "move": "hold",
+     "note": "8本の短い足",
+     "focus": [
+      0.55,
+      0.4
+     ]
+    }
+   ],
    "lines": [
     "その名は、クマムシ。",
     "体長は1ミリにも満たず、8本の短い足でのそのそ歩く姿がクマに似ていることから、この名がつきました。"
@@ -76,6 +121,37 @@
   {
    "label": "南極",
    "headline": "南極のコケ",
+   "cut": "fade",
+   "why": "Trạm Showa, người của đoàn quan sát bên rêu, tủ đông.",
+   "photo": [
+    {
+     "pick": "7-5",
+     "move": "pan-right",
+     "note": "南極・昭和基地",
+     "focus": [
+      0.5,
+      0.62
+     ]
+    },
+    {
+     "pick": "9-5",
+     "move": "push-in",
+     "note": "日本の南極観測隊",
+     "focus": [
+      0.45,
+      0.3
+     ]
+    },
+    {
+     "pick": "10-5",
+     "move": "push-in",
+     "note": "マイナス20度で保存",
+     "focus": [
+      0.4,
+      0.5
+     ]
+    }
+   ],
    "lines": [
     {
      "text": "1983年11月、南極の昭和基地の近くで、日本の観測隊がコケを採りました。",
@@ -87,6 +163,37 @@
   {
    "label": "解凍",
    "headline": "2匹と1個の卵",
+   "cut": "fade",
+   "why": "Tay nhà nghiên cứu ở kính hiển vi, con クマムシ trong rêu, clip thật nó tỉnh lại.",
+   "photo": [
+    {
+     "pick": "21-18",
+     "move": "push-in",
+     "note": "2014年5月 解凍",
+     "focus": [
+      0.55,
+      0.5
+     ]
+    },
+    {
+     "pick": "1-4",
+     "move": "push-in",
+     "note": "クマムシ2匹と卵1個",
+     "focus": [
+      0.3,
+      0.35
+     ]
+    },
+    {
+     "pick": "29-1",
+     "move": "hold",
+     "note": "動き出すまで2週間",
+     "focus": [
+      0.55,
+      0.42
+     ]
+    }
+   ],
    "lines": [
     {
      "text": "2014年5月、研究者がこのコケを解かして水に浸すと、中から2匹のクマムシと、1個の卵が見つかりました。",
@@ -98,6 +205,37 @@
   {
    "label": "産卵",
    "headline": "19個の卵",
+   "cut": "fade",
+   "why": "Trứng trong lớp vỏ lột, con mang trứng, kỷ lục cũ.",
+   "photo": [
+    {
+     "pick": "11-3",
+     "move": "push-in",
+     "note": "19個の卵を産む",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "11-15",
+     "move": "pan-right",
+     "note": "その子どもも産卵",
+     "focus": [
+      0.45,
+      0.5
+     ]
+    },
+    {
+     "pick": "3-5",
+     "move": "push-in",
+     "note": "それまでの記録 約9年",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
    "lines": [
     "そしてこのクマムシは19個の卵を産み、そのうち14個から子どもが生まれたのです。",
     "一緒に見つかった卵もかえり、その子どももまた、卵を産みました。",
@@ -107,6 +245,28 @@
   {
    "label": "乾眠",
    "headline": "乾眠",
+   "cut": "hard",
+   "why": "Bí mật: con sống, rồi dạng thùng khi khô.",
+   "photo": [
+    {
+     "pick": "13-5",
+     "move": "push-in",
+     "note": "乾眠",
+     "focus": [
+      0.4,
+      0.35
+     ]
+    },
+    {
+     "pick": "14-1",
+     "move": "pull-back",
+     "note": "たるのように丸まる",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
    "lines": [
     {
      "text": "秘密は、「乾眠」と呼ばれる眠りです。",
@@ -118,6 +278,46 @@
   {
    "label": "耐える",
    "headline": "極限に耐える",
+   "cut": "fade",
+   "why": "Heli lỏng, máy ép, khoang Foton, Trái Đất nhìn từ vũ trụ.",
+   "photo": [
+    {
+     "pick": "15-6",
+     "move": "push-in",
+     "note": "マイナス273度",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    },
+    {
+     "pick": "16-1",
+     "move": "push-in",
+     "note": "7万5000気圧",
+     "focus": [
+      0.45,
+      0.5
+     ]
+    },
+    {
+     "pick": "30-1",
+     "move": "push-in",
+     "note": "2007年 宇宙へ",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    },
+    {
+     "pick": "18-2",
+     "move": "pan-right",
+     "note": "宇宙空間に10日間",
+     "focus": [
+      0.4,
+      0.65
+     ]
+    }
+   ],
    "lines": [
     {
      "text": "この姿なら、マイナス273度の寒さにも、7万5000気圧の圧力にも耐えます。",
@@ -127,10 +327,60 @@
    ]
   },
   {
-   "label": "人の細胞",
-   "headline": "DNAを守る",
+   "label": "ヨコヅナ",
+   "headline": "DNAを守るたんぱく質",
+   "cut": "fade",
+   "why": "Đúng loài ヨコヅナクマムシ, rồi chuỗi DNA.",
+   "photo": [
+    {
+     "pick": "31-1",
+     "move": "push-in",
+     "note": "ヨコヅナクマムシ",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "22-2",
+     "move": "pan-right",
+     "note": "DNAを守るたんぱく質",
+     "focus": [
+      0.6,
+      0.5
+     ]
+    }
+   ],
    "lines": [
-    "2016年、東京大学の研究チームは、ヨコヅナクマムシという種類の遺伝子から、DNAを守る新しいたんぱく質を見つけます。",
+    "2016年、東京大学の研究チームは、ヨコヅナクマムシという種類の遺伝子から、DNAを守る新しいたんぱく質を見つけます。"
+   ]
+  },
+  {
+   "label": "人の細胞",
+   "headline": "DNAの傷が半分に",
+   "cut": "fade",
+   "why": "Tế bào người dưới kính hiển vi, con số và nửa.",
+   "photo": [
+    {
+     "pick": "23-1",
+     "move": "push-in",
+     "note": "人の細胞",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "23-5",
+     "move": "pull-back",
+     "note": "DNAの傷 およそ半分",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "lines": [
     {
      "text": "これを人の細胞に入れてX線を当てると、DNAの傷は、およそ半分に減りました。",
      "say": "コレヲ、ヒトノサイボウニイレテ、エックスセンヲアテルト、ディーエヌエーノキズワ、オヨソハンブンニヘリマシタ。"
@@ -140,9 +390,35 @@
   {
    "label": "道ばた",
    "headline": "すぐそばに",
+   "cut": "dip",
+   "why": "Con クマムシ giữa rêu, rồi rêu bên đường phố: hình cuối cụ thể.",
+   "photo": [
+    {
+     "pick": "4-12",
+     "move": "push-in",
+     "note": "地球最強の生き物",
+     "focus": [
+      0.6,
+      0.5
+     ]
+    },
+    {
+     "pick": "24-7",
+     "move": "push-in",
+     "note": "町の道ばたのコケ",
+     "focus": [
+      0.45,
+      0.45
+     ]
+    }
+   ],
    "lines": [
     "地球最強とも呼ばれるこの生き物は、町の道ばたのコケの中にも、ひっそりと暮らしています。"
    ]
   }
- ]
+ ],
+ "music": {
+  "pick": "26-1",
+  "volume": 0.7
+ }
 }
