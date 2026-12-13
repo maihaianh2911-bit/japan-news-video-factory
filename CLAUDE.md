@@ -393,6 +393,14 @@ recipes and its pictures are in `stories/media/2026-12-12-thu-meiga-bansho/`, wh
      `.json`) and `<NN-name>.credit.txt` (the painting, its painter, years, museum and licence, then 「…をコードで拡大」),
      picked as `file:` with `"move": "hold"`. A second clip over the same painting is a new picture (rule 2b; Claude's
      reading, as on channel 4); the same view twice is not.
+     **A clip that goes on from the one before** (the camera keeps moving over the same part of the painting, as
+     #209's Judas → his hand → the bag) starts at the view where the other one ends **and wider by the frame's own
+     zoom**: the frame zooms every `hold` picture 8–15 % over its time (`news/render.py`, `named_photo`: 1 + g·p,
+     g = 0.03 × its seconds on screen, kept within 0.08–0.15), so the clip fading out is that much closer than its
+     recipe says, and two clips of nearly the same view at two sizes fade into a ghost: a ring like a halo round a
+     head (#209's first two renders, 1:16). The first width of the next clip = the last width of the one before ×
+     (1 + g₂·1.15·0.25/t₂) / (1 + g₁·(1 + 0.21/t₁)), t₁ and t₂ their seconds on screen; a view kept in the picture
+     at an edge zooms round the middle of what is seen, not round the recipe's centre (`README.md` of #209).
   3. **The painter's card** where the voice names the painter (the insert of 「Breaking Home Ties」): `python
      tools/meiga_card.py <painting> <photo> <year> <out.jpg>` sets a real photograph of the painter (or a
      self-portrait) in an old wooden frame over the painting blurred, a torn paper label with the year under it; a
