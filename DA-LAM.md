@@ -91,7 +91,7 @@ Tự dựng, khung `2ch` (kênh ở lại beta). Đọc cả bảng kênh 13 (ng
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-### Kênh 13 — Truyện 2ch gia đình B (tên tài khoản; từ 12/12/2026: sinh vật kỳ lạ 生き物の不思議) (1 video)
+### Kênh 13 — Truyện 2ch gia đình B (tên tài khoản; từ 12/12/2026: sinh vật kỳ lạ 生き物の不思議) (2 video)
 
 Từ 12/12/2026: mỗi video một con vật có thật, ảnh và video thật, khung `ikimono` (chủ kênh: "chốt kênh 13"). Con vật đã
 kể thì không kể lại. Từ 9/12 đến 12/12/2026 kênh làm truyện tự kể (私) như một bài đăng dài, khung `xpost` (đã dừng):
@@ -100,6 +100,7 @@ video của dạng đó vẫn ghi dưới đây.
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 11/12/2026 | 毎週月曜、僕から500円を奪い続けた鬼教師の話 | Thầy giáo bị ghét nhất trường thu của cậu học trò nhà nghèo 500 yên mỗi thứ Hai để "giữ bí mật" chuyện làm thêm; ngày tốt nghiệp thầy nghỉ việc, để lại cuốn sổ tiết kiệm: mỗi tuần 500 yên của cậu cộng thêm 5.000 yên của thầy, đủ tiền nhập học trường nghề (158 giây) | #204 | `2026-12-11-sensei-500en` |
+| 13/12/2026 | 30年以上凍っていた生き物が、目を覚まして卵を産んだ | クマムシ (tardigrade): rêu lấy gần trạm Showa năm 1983, để đông lạnh −20 độ hơn 30 năm, rã đông năm 2014 thì 2 con sống lại, một con đẻ 19 trứng; bí mật là ngủ khô 乾眠 (chịu −273 độ, 75.000 atm, 10 ngày ngoài vũ trụ), protein bảo vệ DNA giảm một nửa tổn thương ở tế bào người; sống cả trong rêu bên đường phố (82 giây, kịch bản Claude viết, chủ kênh duyệt) | #208 | `2026-12-13-kumamushi` |
 
 ### Kênh 14 — Tình huống 60 giây (tên tài khoản; từ 12/12/2026: bí mật của danh hoạ 名画の秘密) (2 video)
 
