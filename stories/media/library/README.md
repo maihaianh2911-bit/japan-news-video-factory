@@ -252,6 +252,10 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [ueda-1600](ueda-1600/README.md) | 1 |
 | [ueda-castle](ueda-castle/README.md) | 4 |
 | [uesugi-kenshin](uesugi-kenshin/README.md) | 7 |
+| [umemiya-anna](umemiya-anna/README.md) | 8 |
+| [umemiya-anna-yotsugi](umemiya-anna-yotsugi/README.md) | 6 |
+| [umemiya-tatsuo](umemiya-tatsuo/README.md) | 5 |
+| [umemiya-tatsuo-anna](umemiya-tatsuo-anna/README.md) | 2 |
 | [unagi](unagi/README.md) | 5 |
 | [unzen-1991](unzen-1991/README.md) | 1 |
 | [us-auto](us-auto/README.md) | 2 |
