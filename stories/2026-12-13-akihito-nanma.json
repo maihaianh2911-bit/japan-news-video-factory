@@ -5,7 +5,7 @@
   "kicker": "昭和の物語",
   "source": "当時の関係者の証言・回想",
   "date": "2026-12-13",
-  "stage": "find",
+  "stage": "render",
   "voice": 2.4,
   "pace": {
     "speed": 1.25,
@@ -36,17 +36,71 @@
         {
           "text": "当時11歳の上皇さまが疎開していた山奥のホテルに、陸軍の参謀2人が押し寄せた事件をご存じでしょうか。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "8-6",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.0
+          ]
+        },
+        {
+          "pick": "6-1",
+          "move": "hold",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "pick": "3-1",
+          "move": "pan-right"
+        },
+        {
+          "pick": "15-1",
+          "move": "close-up",
+          "focus": [
+            0.4,
+            0.5
+          ],
+          "depth": false
+        }
+      ],
+      "cut": "fade",
+      "why": "Hook: đẩy chậm vào chân dung Thái tử Akihito thời niên thiếu khi đọc câu \"giao Thái tử ra đây\"; giữ yên ảnh Thái tử tháng 12/1945 khi nói \"Thượng hoàng khi ấy 11 tuổi\"; lia ngang làng suối nước nóng Yumoto giữa núi khi nói \"khách sạn sâu trong núi\"; rồi cận cảnh dây tua vai của sĩ quan tham mưu khi nói \"hai sĩ quan tham mưu Lục quân ập tới\"."
     },
     {
       "label": "分岐点",
-      "era": "1945年8月17日",
+      "era": "戦後・平成",
       "headline": "知られざる\n緊迫の一日",
       "lines": [
         {
           "text": "一歩間違えば、戦後の日本も平成の時代も消えていたかもしれない、知られざる緊迫の一日がありました。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "1-9",
+          "move": "hold",
+          "focus": [
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "pick": "20-12",
+          "move": "push-in",
+          "focus": [
+            0.12,
+            0.5
+          ],
+          "depth": false
+        }
+      ],
+      "cut": "fade",
+      "why": "Giữ yên ảnh gia đình Hoàng gia thời hậu chiến (Thiên hoàng Chiêu Hoà, Thái tử Akihito, Thái tử phi Michiko) khi nói \"nước Nhật hậu chiến\"; rồi đẩy vào bức thư pháp \"平成\" gốc khi nói \"cả thời Heisei có lẽ đã không tồn tại\"."
     },
     {
       "label": "疎開",
@@ -57,7 +111,35 @@
           "text": "1945年7月、空襲の危険が迫り、11歳の明仁皇太子は奥日光・湯元温泉の「南間ホテル」へ極秘に疎開されます。",
           "say": "1945年7月、空襲の危険が迫り、11歳の明仁皇太子は奥日光・湯元温泉の「なんまホテル」へ極秘に疎開されます。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "12-6",
+          "move": "fall"
+        },
+        {
+          "pick": "8-9",
+          "move": "pan-right",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        },
+        {
+          "pick": "3-12",
+          "move": "pull-back"
+        },
+        {
+          "pick": "9-6",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Lia từ trên xuống theo bom rơi từ máy bay B-29 khi nói nguy cơ không kích; lia theo cậu bé Thái tử đeo cặp; lùi ra cho thấy nguồn suối nóng bốc hơi ở Yumoto; rồi đẩy vào toà nhà khách sạn Nanma (phần nhà phụ nay được giữ lại) khi nói \"bí mật sơ tán tới khách sạn Nanma\"."
     },
     {
       "label": "玉音放送",
@@ -67,7 +149,28 @@
         {
           "text": "そして8月15日、この部屋で父・昭和天皇の玉音放送を聴き、誰もが「戦争は終わった」と安堵していました。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "10-5",
+          "move": "pan-left"
+        },
+        {
+          "pick": "13-11",
+          "move": "push-in",
+          "fit": "contain"
+        },
+        {
+          "pick": "13-6",
+          "move": "hold",
+          "focus": [
+            0.85,
+            0.4
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Lia ngang căn phòng (nay vẫn giữ lại) khi nói \"trong căn phòng này\"; đẩy vào trọn ảnh công nhân đứng nghe radio khi nói \"nghe Ngọc âm phóng tống\"; rồi giữ yên gương mặt cô gái cúi đầu khi nói \"ai nấy đều thở phào\"."
     },
     {
       "label": "急変",
@@ -80,7 +183,27 @@
         {
           "text": "降伏を受け入れない陸軍の参謀中佐2人が、極秘の疎開先を突き止めて現れたのです。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "11-2",
+          "move": "pull-back"
+        },
+        {
+          "pick": "14-7",
+          "move": "rise",
+          "focus": [
+            0.6,
+            0.5
+          ]
+        },
+        {
+          "pick": "3-23",
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Lùi ra cho thấy hồ núi chìm trong sương khi nói \"tình thế đột ngột thay đổi\"; lia từ dưới lên thanh kiếm và găng tay trắng của sĩ quan khi nói hai trung tá tham mưu; rồi đẩy vào con đường rừng khi nói \"lần ra nơi sơ tán tuyệt mật\"."
     },
     {
       "label": "狙い",
@@ -90,7 +213,23 @@
         {
           "text": "狙いは、11歳の皇太子を連れ去り、新たな天皇に据えて戦争を続けることでした。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "22-1",
+          "move": "hold",
+          "focus": [
+            0.75,
+            0.0
+          ]
+        },
+        {
+          "pick": "12-17",
+          "move": "rise"
+        }
+      ],
+      "cut": "fade",
+      "why": "Giữ yên ảnh Thái tử Akihito đứng chào cùng bạn học khi nói \"bắt đi vị Thái tử 11 tuổi\"; rồi lia lên cột khói chiến tranh khi nói \"để tiếp tục chiến tranh\"."
     },
     {
       "label": "少佐",
@@ -103,7 +242,44 @@
         {
           "text": "階級では格上の参謀2人を前に、少佐は一歩も引かず、こう言い放ちました。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "5-20",
+          "move": "hold",
+          "focus": [
+            0.6,
+            0.45
+          ]
+        },
+        {
+          "pick": "25-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.25
+          ]
+        },
+        {
+          "pick": "15-9",
+          "move": "hold",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "depth": false
+        },
+        {
+          "pick": "14-1",
+          "move": "fall",
+          "focus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Giữ yên hàng lính Cận vệ khi nói \"Tư lệnh Sư đoàn Cận vệ\"; đẩy vào ảnh Thái tử hồi nhỏ khi nói \"bảo vệ Thái tử bằng mọi giá\"; giữ yên bộ lễ phục có dây tua tham mưu khi nói \"hai sĩ quan tham mưu cấp trên\"; rồi lia xuống đôi ủng khi nói \"không lùi nửa bước\"."
     },
     {
       "label": "逆賊の長",
@@ -113,7 +289,27 @@
         {
           "text": "「もし負ければ、皇太子は父である天皇に弓を引いた『逆賊の長』となる。そうなれば、二度と天皇には即位できなくなるのだぞ」。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "1-23",
+          "move": "push-in",
+          "focus": [
+            0.57,
+            0.13
+          ]
+        },
+        {
+          "pick": "1-14",
+          "move": "hold",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Đẩy vào ảnh Thiên hoàng Chiêu Hoà và con trai khi nói \"giương cung chống lại cha mình là Thiên hoàng\"; rồi giữ yên ảnh Thiên hoàng Akihito trong lễ phục đăng quang năm 1990 khi nói \"không bao giờ lên ngôi được\"."
     },
     {
       "label": "引き下がる",
@@ -126,20 +322,79 @@
         {
           "text": "自らの手で皇太子を「反逆者」にしてしまう——その現実に気づいた将校たちは、ついに引き下がったのです。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "11-6",
+          "move": "pan-right"
+        },
+        {
+          "pick": "22-6",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        },
+        {
+          "pick": "23-1",
+          "move": "hold",
+          "focus": [
+            0.68,
+            0.5
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Lia ngang mặt hồ lặng khi nói \"hai người chết lặng\"; đẩy vào Thái tử ngồi viết bên bàn khi nói \"biến Thái tử thành kẻ phản nghịch\"; rồi giữ yên đoàn lính đi xa khi nói \"cuối cùng họ rút lui\"."
     },
     {
-      "label": "もしあの日",
+      "label": "分岐点",
       "era": "1945年8月17日",
       "headline": "歴史の\n分岐点",
       "lines": [
         {
           "text": "終戦の2日後、山奥の小さなホテルで起きていた歴史の分岐点。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "9-12",
+          "move": "push-in"
         },
+        {
+          "pick": "6-2",
+          "move": "hold",
+          "focus": [
+            0.45,
+            0.0
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Đẩy vào toà nhà khách sạn Nanma (nay được giữ lại) lúc chạng vạng khi nói \"khách sạn nhỏ giữa núi\"; rồi giữ yên ảnh cậu bé Thái tử khi nói \"bước ngoặt lịch sử\"."
+    },
+    {
+      "label": "今の日本",
+      "era": "令和",
+      "headline": "もしあの日\n怯んでいたら",
+      "lines": [
         {
           "text": "もしあの日、一人の少佐が怯んでいたら、今の日本はどうなっていたのでしょうか。"
         }
-      ]
+      ],
+      "photo": [
+        {
+          "pick": "22-10",
+          "move": "pull-back",
+          "focus": [
+            0.4,
+            0.45
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Kết: lùi ra từ Thượng hoàng và Thượng hoàng hậu thăm lại Nikkō, nơi ông từng sơ tán, khi hỏi \"nước Nhật hôm nay sẽ ra sao\"."
     }
   ],
   "searches": [
