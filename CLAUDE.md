@@ -174,6 +174,7 @@ hai, làm 昭和の物語 đi".
   trách dựng, m đéo biết viết kịch bản"): every older line of this file that has Claude write, improve or lengthen a
   script (common rules 5–12, "When the owner pastes a script", the script rules of the blocks) is now the script side's
   business. They stay below as the record of what the owner asked of a script.
+  **Channel 4 since 13/12/2026: Claude writes its scripts itself** (owner, in channel 4's chat; the block of `uchu`).
 - **`"stage": "script"`** is the hand-over. A push of such a story only checks it (`python -m news.custom`, and the
   channel of its issue), puts `jnews-plan` on the issue and says so there: nothing is searched or rendered. Claude
   then adds the searches and sets `"stage": "find"`, picks, reviews, sets `"stage": "render"`, checks the video and
@@ -543,6 +544,25 @@ common rules hold beside them. What the script side pushes (no searches, picture
   refuses an `uchu` voice under 60 s and has no ceiling for it; `python tools/readings.py` warns only under 60 s.
   Measured with the tool, never guessed from the characters: the first script of #199 ("~65 s, ~348 characters")
   measured 46 s, and the first sample itself reads 50 s in our voice; 60 s takes about 560 moras.
+- **Claude writes channel 4's scripts itself since 13/12/2026** (owner, in channel 4's chat, after Claude had said
+  that it writes no script and that the script side would write the light-speed video: "cập nhật luật mới", then "tự
+  viết kịch bản"). For channel 4 this wins over "Claude writes no script and proposes none" of the first section.
+  **Claude's reading**: said in channel 4's chat, it is taken for channel 4 alone; the other channels keep the script
+  side until the owner says otherwise.
+  - The script is shown in the chat as one text, the Japanese and then its meaning in Vietnamese, measured with the
+    voice engine (`bash tools/voicevox_session.sh`, then `python tools/readings.py`). Nothing is built before the
+    owner's clear yes (common rules 5 and 6). Then Claude opens the issue (`python tools/video_issue.py 4 …`), writes
+    the story, the caption and the searches, and builds.
+  - A script the owner or the script side sends is still built as given (the next bullet).
+  - **What the owner turned down** (11/12/2026, two drafts on light speed):
+    - a row of figures, each set against something known (the Shinkansen, a year of mankind's energy, a pebble as
+      nine Hiroshima bombs, the clocks of GPS): "cảm thấy câu chuyện rất rời rạc";
+    - the same figures told as one journey to the nearest star and back: "Ko hay tí nào".
+  - **What the owner's own model script does instead** (`2026-12-11-thu-uchu-taiyo-nashi`, Claude's reading):
+    - a 「もし…」 question as the hook;
+    - then steps, each with its marker (8分後, 1週間, 1年後, 数百年), each changing what one would see (the sky black at
+      noon, the sea freezing, the air falling as snow);
+    - few figures, and a last image.
 - **The owner's own script is built as given** (the same words: "cứ làm theo kịch bản t đưa"): a script the owner
   pastes in Vietnamese is put into Japanese faithfully (common rule 1), every sentence and idea kept, nothing cut or
   added; a sentence may become two lines of the story, and a scene may be cut where its pictures need it. #199 is the

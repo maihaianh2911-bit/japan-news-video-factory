@@ -367,6 +367,10 @@ Luật chung về độ dài không áp cho kênh này: **tối thiểu 60 giây
 của ESA, ảnh thật biển Trái Đất, đoạn hoạt hình quỹ đạo Claude vẽ bằng code; chủ kênh: *"Đc, quá ổn, chốt kênh trc,
 đẩy luật mới lên cho kênh này đi"*). Luật đầy đủ bằng tiếng Anh: khối "`uchu` — channel 4" trong `CLAUDE.md`.
 
+**Từ 13/12/2026, kịch bản kênh 4 do Claude tự viết** (chủ kênh, trong chat kênh 4: *"cập nhật luật mới"*, rồi *"tự
+viết kịch bản"*). Bên kịch bản không cần viết cho kênh 4. Claude đưa kịch bản vào chat cho chủ kênh duyệt, rồi mới mở
+phiếu và dựng. Kịch bản chủ kênh hoặc bên kịch bản tự gửi thì vẫn dựng đúng như gửi.
+
 **Độ dài: tối thiểu 60 giây, không giới hạn trên** (chủ kênh, 9/12/2026: *"Bỏ luật thời gian, chỉ cần tối thiểu 60s,
 còn lại cứ làm theo kịch bản t đưa là đc"*; trước đó là 61–65 giây). Máy từ chối video kênh 4 dưới 60 giây, không chặn
 video dài. Kịch bản chủ kênh tự đưa thì Claude dịch sang tiếng Nhật đúng từng câu, từng ý, không cắt, không thêm
