@@ -48,7 +48,8 @@
   "file:stories/media/2026-12-13-mokusei-dive/kinzoku.mp4",
   "file:stories/media/2026-12-13-mokusei-dive/oshikaesu.mp4",
   "file:stories/media/2026-12-13-mokusei-dive/tadayou.mp4",
-  "file:stories/media/2026-12-13-mokusei-dive/kyojin.mp4"
+  "file:stories/media/2026-12-13-mokusei-dive/kyojin.mp4",
+  "file:stories/media/2026-12-13-mokusei-dive/suigin.jpg"
  ],
  "music": {"pick": "19-1", "volume": 0.7},
  "scenes": [
@@ -111,12 +112,12 @@
   {"label": "液体の金属", "headline": "液体の金属", "cut": "fade", "photo": [
     {"pick": "35-1", "note": "極限の圧力", "move": "hold"},
     {"pick": "36-1", "note": "水素が液体の金属に", "move": "hold"},
-    {"pick": "10-1", "note": "液体金属の例：水銀", "focus": [0.58, 0.6], "move": "pan-left"}],
+    {"pick": "40-1", "note": "液体金属の例：水銀", "focus": [0.7, 0.45], "move": "push-in"}],
    "lines": [
     "その極限の圧力に押しつぶされ、",
     "水素は、電気を通す「液体の金属」に姿を変えます。"]},
   {"label": "押し返され", "headline": "液体金属の海", "cut": "fade", "photo": [
-    {"pick": "12-7", "note": "不死身の宇宙服でも", "focus": [0.5, 0.3], "move": "push-in"},
+    {"pick": "12-7", "note": "不死身の宇宙服でも", "fit": "contain", "move": "push-in"},
     {"pick": "37-1", "note": "液体金属の海", "move": "hold"}],
    "lines": [
     "たとえ不死身の宇宙服を着ていても、",
