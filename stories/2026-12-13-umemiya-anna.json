@@ -5,9 +5,19 @@
  "kicker": "家族の物語",
  "masthead": "梅宮辰夫とアンナ",
  "source": "婦人公論、スポーツ報知、東京スポーツ、文春オンライン、STORY",
- "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15},
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
  "voice": 2.4,
- "fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance": true},
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
  "stage": "find",
  "issue": 211,
  "searches": [
@@ -37,30 +47,337 @@
   "page:https://storyweb.jp/lifestyle/688014/",
   "page:https://www.daily.co.jp/gossip/2019/12/13/0012955938.shtml",
   "page:https://fujinkoron.jp/articles/-/1771",
-  "music:file:stories/media/music/owner-flute-1-long.mp3"
+  "music:file:stories/media/music/owner-flute-1-long.mp3",
+  "file:stories/media/2026-12-13-umemiya-anna/grave-greeting.jpg"
  ],
  "scenes": [
-  {"label": "父と娘", "era": "1938 ― 2019", "headline": "娘の恋人に\n猛反対した父", "lines": [
-    {"text": "梅宮辰夫は生涯、娘のアンナが選ぶ男性に、ことごとく猛反対してきました。", "quote": true}]},
-  {"label": "腐った橋", "era": "1990年代", "headline": "「羽賀クンは\n腐った橋だ」", "lines": [
-    "羽賀研二との交際中には、「羽賀クンは腐った橋だ。アンナが渡ろうとすれば、止めるのは当然のこと」とまで言い切ります。"]},
-  {"label": "別れ", "era": "2019年12月", "headline": "仲直りできない\nままの別れ", "lines": [
-    "2019年12月、父は81歳でこの世を去ります。",
-    "何より悔やまれるのは、そのわずか3日前、二人がささいなことで言い合いになり、仲直りできないまま別れたことでした。"]},
-  {"label": "乳がん", "era": "2024年", "headline": "ステージ3の\n乳がん", "lines": [
-    "5年後、再び試練が襲います。アンナに、ステージ3の乳がんが見つかったのです。",
+  {
+   "label": "父と娘",
+   "era": "1938 ― 2019",
+   "headline": "娘の恋人に\n猛反対した父",
+   "lines": [
+    {
+     "text": "梅宮辰夫は生涯、娘のアンナが選ぶ男性に、ことごとく猛反対してきました。",
+     "quote": true
+    }
+   ],
+   "photo": [
+    {
+     "pick": "10-18",
+     "focus": [
+      0.45,
+      0.3
+     ],
+     "move": "push-in"
+    }
+   ],
+   "why": "Mở đầu: ông Tatsuo và Anna đứng sát nhau — hai bố con của câu chuyện."
+  },
+  {
+   "label": "腐った橋",
+   "era": "1990年代",
+   "headline": "「羽賀クンは\n腐った橋だ」",
+   "lines": [
+    "羽賀研二との交際中には、「羽賀クンは腐った橋だ。アンナが渡ろうとすれば、止めるのは当然のこと」とまで言い切ります。"
+   ],
+   "photo": [
+    {
+     "pick": "6-1",
+     "focus": [
+      0.5,
+      0.2
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "9-5",
+     "focus": [
+      0.45,
+      0.25
+     ],
+     "move": "punch-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Anna và Haga Kenji thời yêu nhau, rồi ông Tatsuo chỉ tay đúng lúc nói câu \"cây cầu mục\"."
+  },
+  {
+   "label": "死去",
+   "era": "2019年12月",
+   "headline": "81歳で\nこの世を去る",
+   "lines": [
+    "2019年12月、父は81歳でこの世を去ります。"
+   ],
+   "photo": [
+    {
+     "pick": "9-4",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "dip",
+   "why": "Ông mất tháng 12/2019: gương mặt ông những năm cuối đời."
+  },
+  {
+   "label": "言い合い",
+   "era": "2019年12月",
+   "headline": "仲直り\nできないまま",
+   "lines": [
+    "何より悔やまれるのは、そのわずか3日前、二人がささいなことで言い合いになり、仲直りできないまま別れたことでした。"
+   ],
+   "photo": [
+    {
+     "pick": "14-9",
+     "focus": [
+      0.45,
+      0.45
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "11-1",
+     "focus": [
+      0.55,
+      0.5
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Bố trên giường bệnh, con gái đứng bên; rồi xe tang rời đi khi hai bố con chưa kịp làm hòa."
+  },
+  {
+   "label": "乳がん",
+   "era": "2024年",
+   "headline": "ステージ3の\n乳がん",
+   "lines": [
+    "5年後、再び試練が襲います。アンナに、ステージ3の乳がんが見つかったのです。"
+   ],
+   "photo": [
+    {
+     "pick": "12-3",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "dip",
+   "why": "5 năm sau, Anna công bố ung thư vú giai đoạn 3."
+  },
+  {
+   "label": "命日の報告",
+   "era": "2024年12月12日",
+   "headline": "父と同じく\nがんに",
+   "lines": [
     "右胸をすべて取ったアンナは、その年の命日、父の墓前で報告しました。",
-    "「私もパパと同じく、がんになっちゃったよ」。"]},
-  {"label": "出会い", "era": "2025年5月", "headline": "出会って\n10日で結婚", "lines": [
-    "どん底かと思われた翌年の5月、治療を終えたばかりのアンナは、一人の男性と出会います。",
-    "脳梗塞の後遺症で、手や口元に麻痺が残る、アートディレクターでした。",
+    "「私もパパと同じく、がんになっちゃったよ」。"
+   ],
+   "photo": [
+    {
+     "pick": "12-20",
+     "focus": [
+      0.5,
+      0.25
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "11-4",
+     "focus": [
+      0.6,
+      0.3
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Anna trên giường bệnh sau ca mổ cắt ngực phải, rồi đứng trước mộ bố đúng ngày giỗ."
+  },
+  {
+   "label": "出会い",
+   "era": "2025年5月",
+   "headline": "治療を終えた\nアンナ",
+   "lines": [
+    "どん底かと思われた翌年の5月、治療を終えたばかりのアンナは、一人の男性と出会います。"
+   ],
+   "photo": [
+    {
+     "pick": "17-9",
+     "focus": [
+      0.45,
+      0.35
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "dip",
+   "why": "Điều trị xong, Anna tươi cười trở lại (cài nơ hồng của người bệnh ung thư vú)."
+  },
+  {
+   "label": "夫",
+   "era": "2025年",
+   "headline": "手と口元に\n麻痺が残る夫",
+   "lines": [
+    "脳梗塞の後遺症で、手や口元に麻痺が残る、アートディレクターでした。"
+   ],
+   "photo": [
+    {
+     "pick": "15-5",
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Người đàn ông cô gặp: anh Yotsugi, giám đốc mỹ thuật, mặt rõ cạnh Anna."
+  },
+  {
+   "label": "プロポーズ",
+   "era": "2025年5月",
+   "headline": "「じゃあ、\n結婚しよう」",
+   "lines": [
     "マスコミに撮られることを心配するアンナに、彼は平然と言いました。",
-    "「じゃあ、結婚しよう。そしたら撮られても大丈夫でしょ」。",
-    "出会ってわずか10日で、二人は結婚します。"]},
-  {"label": "墓前", "era": "2025年夏", "headline": "父の墓前で\n結婚報告", "lines": [
-    "その夏、アンナは夫を連れて、父の墓へ結婚の報告に行きました。",
-    "娘の相手に誰よりも厳しかった義父の墓前で、夫は手を合わせたまま、いつまでも語りかけます。",
-    "アンナは嬉しそうに振り返ります。「よっちゃんの挨拶は、日傘を持ってくるべきだったと思うほど長かった」。",
-    "あの厳しかった父も、ようやく安心して眠れているのかもしれません。"]}
- ]
+    "「じゃあ、結婚しよう。そしたら撮られても大丈夫でしょ」。"
+   ],
+   "photo": [
+    {
+     "pick": "17-5",
+     "focus": [
+      0.45,
+      0.35
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "16-15",
+     "focus": [
+      0.5,
+      0.2
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Anna lo lắng chuyện báo chí, rồi hai người nhìn nhau khi anh nói \"cưới nhau đi\"."
+  },
+  {
+   "label": "結婚",
+   "era": "2025年5月23日",
+   "headline": "出会って\n10日で結婚",
+   "lines": [
+    "出会ってわずか10日で、二人は結婚します。"
+   ],
+   "photo": [
+    {
+     "pick": "18-12",
+     "focus": [
+      0.55,
+      0.35
+     ],
+     "move": "punch-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Ảnh cưới của hai người, mới quen 10 ngày."
+  },
+  {
+   "label": "墓へ",
+   "era": "2025年夏",
+   "headline": "父の墓へ\n結婚の報告",
+   "lines": [
+    "その夏、アンナは夫を連れて、父の墓へ結婚の報告に行きました。"
+   ],
+   "photo": [
+    {
+     "pick": "22-2",
+     "focus": [
+      0.45,
+      0.45
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "dip",
+   "why": "Mộ ông Tatsuo mùa hè 2025, hoa và lon bia hai vợ chồng mang tới."
+  },
+  {
+   "label": "長い挨拶",
+   "era": "2025年夏",
+   "headline": "いつまでも\n語りかける夫",
+   "lines": [
+    "娘の相手に誰よりも厳しかった義父の墓前で、夫は手を合わせたまま、いつまでも語りかけます。"
+   ],
+   "photo": [
+    {
+     "pick": "28-1",
+     "focus": [
+      0.55,
+      0.5
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Người chồng đứng trước mộ bố vợ (ảnh Anna đăng hôm đó, cắt bỏ chữ)."
+  },
+  {
+   "label": "日傘",
+   "era": "2025年夏",
+   "headline": "「日傘を持って\nくるべきだった」",
+   "lines": [
+    "アンナは嬉しそうに振り返ります。「よっちゃんの挨拶は、日傘を持ってくるべきだったと思うほど長かった」。"
+   ],
+   "photo": [
+    {
+     "pick": "17-15",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "move": "push-in"
+    },
+    {
+     "pick": "16-6",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "push-in"
+    }
+   ],
+   "cut": "fade",
+   "why": "Anna cười khi kể lại, rồi hai vợ chồng ôm nhau."
+  },
+  {
+   "label": "眠る父",
+   "era": "1938 ― 2019",
+   "headline": "厳しかった\nあの父も",
+   "lines": [
+    "あの厳しかった父も、ようやく安心して眠れているのかもしれません。"
+   ],
+   "photo": [
+    {
+     "pick": "9-10",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "move": "pull-back"
+    }
+   ],
+   "cut": "dip",
+   "why": "Kết: ông Tatsuo cười hiền những năm cuối đời."
+  }
+ ],
+ "music": {
+  "pick": "27-1",
+  "volume": 0.7
+ }
 }
