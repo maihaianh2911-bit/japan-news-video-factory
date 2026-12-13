@@ -335,16 +335,10 @@
             0.5,
             0.35
           ]
-        },
-        {
-          "pick": "23-1",
-          "move": "pull-back",
-          "fit": "contain",
-          "depth": false
         }
       ],
       "cut": "fade",
-      "why": "Lia ngang mặt hồ lặng khi nói \"hai người chết lặng\"; đẩy vào Thái tử ngồi viết bên bàn khi nói \"biến Thái tử thành kẻ phản nghịch\"; rồi giữ yên đoàn lính đi xa khi nói \"cuối cùng họ rút lui\"."
+      "why": "Lia ngang mặt hồ lặng khi nói \"hai người chết lặng\"; đẩy vào Thái tử ngồi viết bên bàn khi nói \"biến Thái tử thành kẻ phản nghịch\" và \"cuối cùng họ rút lui\"."
     },
     {
       "label": "分岐点",
@@ -358,7 +352,7 @@
       "photo": [
         {
           "pick": "9-12",
-          "move": "push-in"
+          "move": "pull-back"
         },
         {
           "pick": "6-2",
