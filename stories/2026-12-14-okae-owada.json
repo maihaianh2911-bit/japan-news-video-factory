@@ -30,7 +30,26 @@
      "text": "岡江久美子さんがコロナで亡くなって6年。遺骨を抱いて妻を迎えた夫・大和田獏さんの、その後です。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "16-3",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.0
+     ]
+    },
+    {
+     "pick": "10-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.1
+     ]
+    }
+   ],
+   "why": "Hook: ảnh hai vợ chồng cười rõ mặt, rồi ông Baku ôm tro cốt vợ đúng câu 遺骨を抱いて."
   },
   {
    "label": "発熱",
@@ -39,7 +58,32 @@
    "lines": [
     "2020年4月、集中治療室に入る直前、妻から獏さんに届いた最後のLINEは、「非常に不安だ」。",
     "いつも明るい妻には珍しい、弱気なひと言でした。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "11-20",
+     "move": "push-in",
+     "fit": "contain"
+    },
+    {
+     "pick": "8-9",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.1
+     ]
+    },
+    {
+     "pick": "6-18",
+     "move": "push-in",
+     "focus": [
+      0.45,
+      0.2
+     ]
+    }
+   ],
+   "cut": "fade",
+   "why": "Phòng ICU, rồi gương mặt trầm của bà Okae khi nói tin nhắn cuối 非常に不安だ, sang nụ cười quen thuộc ở câu いつも明るい妻."
   },
   {
    "label": "電話",
@@ -48,7 +92,24 @@
    "lines": [
     "入院中は面会もできず、夕方に一度、医師からかかってくる電話だけが、妻の様子を知るすべでした。",
     "17日後、病院から電話が入ります。「先ほど亡くなりました」。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "11-3",
+     "move": "pull-back",
+     "fit": "contain"
+    },
+    {
+     "pick": "12-2",
+     "move": "push-in",
+     "focus": [
+      0.37,
+      0.19
+     ]
+    }
+   ],
+   "cut": "dip",
+   "why": "Chờ cuộc gọi của bác sĩ trong ICU, tối lại khi báo tin bà mất, ảnh chân dung tĩnh."
   },
   {
    "label": "対面",
@@ -57,7 +118,24 @@
    "lines": [
     "対面を許されたのは、家族でただ一人。袋に包まれた妻の、顔のところだけが透明でした。",
     "その顔を見て、獏さんは思いました。「お前は、死んでもきれいだな」。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "7-19",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.3
+     ]
+    },
+    {
+     "pick": "8-6",
+     "move": "push-in",
+     "fit": "contain"
+    }
+   ],
+   "cut": "fade",
+   "why": "Không dùng ảnh túi xác: chỉ gương mặt bà Okae, câu お前は死んでもきれいだな trên ảnh bà đẹp nhất."
   },
   {
    "label": "帰宅",
@@ -66,7 +144,27 @@
    "lines": [
     "翌日、自宅の前で妻の遺骨を抱いた獏さんは、こう言いました。",
     "「久美子が帰って参りました。こんな形の帰宅は、本当に残念で、悔しくて、悲しいです」。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "9-1",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.2
+     ]
+    },
+    {
+     "pick": "10-3",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.15
+     ]
+    }
+   ],
+   "cut": "hard",
+   "why": "Cắt thẳng sang buổi sáng tro cốt về nhà: ông Baku ôm hộp trước cửa nhà, đúng lúc nói câu 久美子が帰って参りました."
   },
   {
    "label": "娘と孫",
@@ -74,7 +172,21 @@
    "headline": "娘と孫のために",
    "lines": [
     "通夜も葬儀もできないなか、獏さんは「悲しんでるのは僕だけじゃない。娘と孫のために、元気に頑張らなきゃ」と思い直します。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "12-1",
+     "move": "push-in",
+     "fit": "contain"
+    },
+    {
+     "pick": "19-7",
+     "move": "push-in",
+     "fit": "contain"
+    }
+   ],
+   "cut": "fade",
+   "why": "Không tang lễ được, rồi lễ tưởng niệm bằng nhạc với con gái; sang ảnh ông với con gái và cháu ở câu 娘と孫のために."
   },
   {
    "label": "3年半",
@@ -83,7 +195,35 @@
    "lines": [
     "3年半後、獏さんはテレビでこう語っています。「深い穴がぽーんと空いてしまって、どうやっても埋めようがない」。",
     "悔やんでいるのは、ひとつだけ。「あの人の、もっと老けたおばあちゃんを、見たかった」。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "10-11",
+     "move": "push-in",
+     "focus": [
+      0.22,
+      0.0
+     ]
+    },
+    {
+     "pick": "13-7",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.13
+     ]
+    },
+    {
+     "pick": "8-4",
+     "move": "push-in",
+     "focus": [
+      0.77,
+      0.07
+     ]
+    }
+   ],
+   "cut": "dip",
+   "why": "Nhảy 3 năm rưỡi: ông nói trên Tetsuko no Heya, bàn thờ ảnh vợ ở câu 深い穴, rồi bà Okae cười ở câu もっと老けたおばあちゃん."
   },
   {
    "label": "今",
@@ -92,7 +232,38 @@
    "lines": [
     "いま75歳の獏さんは、娘に勧められて、手料理をインスタグラムに載せています。",
     "どんなに忙しくても3食を必ず手作りしていた妻に代わって、今度は夫が、台所に立っているのです。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "14-2",
+     "move": "push-in",
+     "fit": "contain"
+    },
+    {
+     "pick": "17-7",
+     "move": "push-in",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "pick": "6-8",
+     "move": "push-in",
+     "fit": "contain"
+    },
+    {
+     "pick": "32-1",
+     "move": "pull-back",
+     "focus": [
+      0.5,
+      0.18
+     ],
+     "enhance": false
+    }
+   ],
+   "cut": "slide",
+   "why": "Hiện tại: ông 75 tuổi bên con gái, hộp cơm ông tự làm, bà Okae ngày xưa nấu ăn, kết bằng ông đứng bếp."
   }
  ],
  "searches": [
@@ -126,6 +297,11 @@
   "page:https://onlineshop.boutique-sha.co.jp/blogs/magazine/251127",
   "page:https://prtimes.jp/main/html/rd/p/000000021.000125303.html",
   "web:大和田獏 エプロン 料理 => an older Japanese man with glasses wearing an apron cooking in a kitchen",
-  "web:大和田獏 キッチン 料理中"
- ]
+  "web:大和田獏 キッチン 料理中",
+  "file:stories/media/2026-12-14-okae-owada/baku-daidokoro.jpg"
+ ],
+ "music": {
+  "pick": "27-1",
+  "volume": 0.7
+ }
 }
