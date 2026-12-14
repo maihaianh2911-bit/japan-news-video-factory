@@ -4,37 +4,357 @@
   "style": "magazine",
   "kicker": "昭和の物語",
   "date": "2026-12-14",
-  "stage": "find",
+  "stage": "render",
   "voice": 2.4,
-  "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15},
-  "fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance": true},
-  "music": {"pick": "25-1", "volume": 0.7},
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "music": {
+    "pick": "25-1",
+    "volume": 0.7
+  },
   "scenes": [
-    {"label": "スーダラ節", "era": "1961年", "headline": "「スーダラ節」と\n僧侶の父",
-     "lines": [
-       {"text": "植木等さんが「スーダラ節」を歌うのを嫌がったとき、背中を押したのは、戦争中に投獄された僧侶の父でした。", "quote": true}]},
-    {"label": "ふざけた歌詞", "era": "1961年", "headline": "「わかっちゃいるけど\nやめられない」",
-     "lines": [
-       "1961年、植木さんに渡されたのは、青島幸男さんが詞を書いた一曲でした。",
-       "「わかっちゃいるけどやめられない」。あまりにふざけた歌詞に、真面目な植木さんは「この歌を歌ったら、自分の人生が変わってしまう」と本気で悩んだといいます。"]},
-    {"label": "父・徹誠", "era": "戦時中", "headline": "「生きて\n帰ってこい」",
-     "lines": [
-       {"text": "相談したのは、お寺の住職だった父・徹誠さんです。", "say": "相談したのは、お寺の住職だった父・てつじょうさんです。"},
-       "戦争中、この父は出征する兵士たちに「卑怯と言われても生きて帰ってこい」「鉄砲は人に当たらないように撃て」と説き、治安維持法で捕まって、およそ4年を獄中で過ごしました。",
-       {"text": "長男に「等」と名付けたのも、「平等」の「等」からだったといいます。", "say": "長男に「ひとし」と名付けたのも、「びょうどう」の「とう」からだったといいます。"}]},
-    {"label": "父の答え", "era": "1961年", "headline": "親鸞の教えに\n通じる",
-     "lines": [
-       "叱られるのを覚悟して歌詞を見せると、父は怒るどころか、「すばらしい」と感動したといいます。",
-       {"text": "「わかっちゃいるけどやめられない。これは親鸞聖人の教えに通じる、人間の真理だ」。", "say": "「わかっちゃいるけどやめられない。これは親鸞しょうにんの教えに通じる、人間の真理だ」。"},
-       "そして最後に、「この歌は必ずヒットするぞ」。"]},
-    {"label": "無責任男", "era": "1960年代", "headline": "無責任男の\n素顔",
-     "lines": [
-       "腹を決めた植木さんの「スーダラ節」は日本中で大ヒットし、「無責任男」は一躍、時代のスターになりました。",
-       "けれど素顔の植木さんは、酒も飲まず、浮いた噂ひとつない、真面目な人だったといいます。"]},
-    {"label": "父の教え", "era": "2007年", "headline": "父の教え",
-     "lines": [
-       "2007年、植木さんは80歳で旅立ちました。",
-       "あの陽気な歌の奥には、「生きて帰ってこい」と言い続けた父の教えが、静かに流れていたのです。"]}
+    {
+      "label": "スーダラ節",
+      "era": "1961年",
+      "headline": "「スーダラ節」と\n僧侶の父",
+      "lines": [
+        {
+          "text": "植木等さんが「スーダラ節」を歌うのを嫌がったとき、背中を押したのは、戦争中に投獄された僧侶の父でした。",
+          "quote": true
+        }
+      ],
+      "photo": [
+        {
+          "pick": "1-2",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.25
+          ]
+        },
+        {
+          "pick": "10-7",
+          "move": "hold",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Hook: đẩy chậm vào gương mặt trầm ngâm của Ueki năm 1963 khi đọc tên ông; giữ yên chân dung người cha, nhà sư Tetsujō thập niên 1930, khi nói \"người cha nhà sư từng bị bỏ tù\"."
+    },
+    {
+      "label": "一曲",
+      "era": "1961年",
+      "headline": "青島幸男の\n一曲",
+      "lines": [
+        "1961年、植木さんに渡されたのは、青島幸男さんが詞を書いた一曲でした。"
+      ],
+      "photo": [
+        {
+          "pick": "14-1",
+          "move": "push-in",
+          "focus": [
+            0.45,
+            0.5
+          ]
+        },
+        {
+          "pick": "4-1",
+          "move": "hold",
+          "focus": [
+            0.5,
+            0.2
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Đẩy vào bìa đĩa \"Sudara-bushi\" 1961 khi nói bài hát được trao cho Ueki; giữ yên ảnh Aoshima Yukio năm 1963 khi nhắc người viết lời."
+    },
+    {
+      "label": "ふざけた歌詞",
+      "era": "1961年",
+      "headline": "「わかっちゃいるけど\nやめられない」",
+      "lines": [
+        "「わかっちゃいるけどやめられない」。あまりにふざけた歌詞に、真面目な植木さんは「この歌を歌ったら、自分の人生が変わってしまう」と本気で悩んだといいます。"
+      ],
+      "photo": [
+        {
+          "pick": "14-18",
+          "move": "pan-left"
+        },
+        {
+          "pick": "8-2",
+          "move": "hold",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Lia ngang nhãn đĩa khi đọc câu hát; giữ yên ảnh Ueki chống cằm khi nói ông nghiêm túc và trăn trở thật sự."
+    },
+    {
+      "label": "父・徹誠",
+      "era": "1961年",
+      "headline": "住職だった\n父",
+      "lines": [
+        {
+          "text": "相談したのは、お寺の住職だった父・徹誠さんです。",
+          "say": "相談したのは、お寺の住職だった父・てつじょうさんです。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "9-8",
+          "move": "push-in",
+          "fit": "contain",
+          "depth": false
+        }
+      ],
+      "cut": "fade",
+      "why": "Đẩy chậm vào ảnh hai cha con đặt cạnh nhau khi nói Ueki tìm đến cha, sư trụ trì Tetsujō."
+    },
+    {
+      "label": "出征兵士",
+      "era": "戦時中",
+      "headline": "「生きて\n帰ってこい」",
+      "lines": [
+        "戦争中、この父は出征する兵士たちに「卑怯と言われても生きて帰ってこい」「鉄砲は人に当たらないように撃て」と説き、治安維持法で捕まって、およそ4年を獄中で過ごしました。"
+      ],
+      "photo": [
+        {
+          "pick": "11-1",
+          "move": "hold",
+          "fit": "contain",
+          "depth": false
+        },
+        {
+          "pick": "12-4",
+          "move": "push-in",
+          "fit": "contain",
+          "depth": false
+        },
+        {
+          "pick": "9-10",
+          "move": "hold",
+          "fit": "contain",
+          "depth": false
+        }
+      ],
+      "cut": "fade",
+      "why": "Giữ yên ảnh tiễn lính ra trận, đẩy chậm vào đám đông giơ tay tiễn ở ga (hiện cả ảnh) khi nhắc lời dặn \"hãy sống mà trở về\"; giữ yên bài báo \"chiến tranh là giết người tập thể\" khi nói ông bị bắt, ngồi tù gần 4 năm."
+    },
+    {
+      "label": "名前",
+      "era": "昭和初期",
+      "headline": "「平等」の\n「等」",
+      "lines": [
+        {
+          "text": "長男に「等」と名付けたのも、「平等」の「等」からだったといいます。",
+          "say": "長男に「ひとし」と名付けたのも、「びょうどう」の「とう」からだったといいます。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "10-5",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.75
+          ],
+          "depth": false
+        },
+        {
+          "pick": "8-4",
+          "move": "hold",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Đẩy vào bìa sách có dòng \"bình đẳng\" khi nói nguồn gốc cái tên; giữ yên ảnh Ueki khi nhắc tên \"Hitoshi\"."
+    },
+    {
+      "label": "歌詞を見せる",
+      "era": "1961年",
+      "headline": "「すばらしい」",
+      "lines": [
+        "叱られるのを覚悟して歌詞を見せると、父は怒るどころか、「すばらしい」と感動したといいます。"
+      ],
+      "photo": [
+        {
+          "pick": "14-7",
+          "move": "push-in"
+        },
+        {
+          "pick": "9-9",
+          "move": "pull-back",
+          "fit": "contain",
+          "depth": false
+        }
+      ],
+      "cut": "fade",
+      "why": "Đẩy vào tờ lời bài hát khi Ueki đưa cho cha xem; lùi ra trang sách có ảnh người cha khi ông xúc động khen \"tuyệt lắm\"."
+    },
+    {
+      "label": "親鸞",
+      "era": "1961年",
+      "headline": "親鸞の教えに\n通じる",
+      "lines": [
+        {
+          "text": "「わかっちゃいるけどやめられない。これは親鸞聖人の教えに通じる、人間の真理だ」。",
+          "say": "「わかっちゃいるけどやめられない。これは親鸞しょうにんの教えに通じる、人間の真理だ」。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "5-8",
+          "move": "rise"
+        },
+        {
+          "pick": "5-10",
+          "move": "pan-right"
+        }
+      ],
+      "cut": "fade",
+      "why": "Lia dọc chân dung Thân Loan rồi lia ngang chính điện một ngôi chùa Tịnh Độ Chân Tông khi người cha nói câu hát thông với lời dạy của Thân Loan."
+    },
+    {
+      "label": "必ずヒット",
+      "era": "1961年",
+      "headline": "「必ず\nヒットするぞ」",
+      "lines": [
+        "そして最後に、「この歌は必ずヒットするぞ」。"
+      ],
+      "photo": [
+        {
+          "pick": "14-17",
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Đẩy vào đĩa than đỏ \"Sudara-bushi\" khi người cha bảo \"chắc chắn sẽ nổi\"."
+    },
+    {
+      "label": "大ヒット",
+      "era": "1960年代",
+      "headline": "時代の\nスターに",
+      "lines": [
+        "腹を決めた植木さんの「スーダラ節」は日本中で大ヒットし、「無責任男」は一躍、時代のスターになりました。"
+      ],
+      "photo": [
+        {
+          "pick": "6-9",
+          "move": "punch-in",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        },
+        {
+          "pick": "1-3",
+          "move": "hold",
+          "fit": "contain",
+          "depth": false
+        },
+        {
+          "pick": "1-1",
+          "move": "pull-back",
+          "fit": "contain",
+          "depth": false
+        }
+      ],
+      "cut": "fade",
+      "why": "Đẩy mạnh vào cú nhảy nổi tiếng của Ueki khi nói bài hát nổi khắp nước; giữ yên ảnh cả nhóm Crazy Cats năm 1964, rồi lùi ra gương mặt tươi cười của Ueki năm 1963 khi nói ông thành ngôi sao."
+    },
+    {
+      "label": "素顔",
+      "era": "1960年代",
+      "headline": "無責任男の\n素顔",
+      "lines": [
+        "けれど素顔の植木さんは、酒も飲まず、浮いた噂ひとつない、真面目な人だったといいます。"
+      ],
+      "photo": [
+        {
+          "pick": "6-15",
+          "move": "hold",
+          "focus": [
+            0.47,
+            0.41
+          ]
+        },
+        {
+          "pick": "8-3",
+          "move": "close-up",
+          "focus": [
+            0.42,
+            0.3
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Giữ yên chân dung Ueki trầm tĩnh rồi cận vào gương mặt ông đội mũ lưỡi trai đời thường khi nói con người thật nghiêm túc của ông."
+    },
+    {
+      "label": "旅立ち",
+      "era": "2007年",
+      "headline": "80歳で\n旅立つ",
+      "lines": [
+        "2007年、植木さんは80歳で旅立ちました。"
+      ],
+      "photo": [
+        {
+          "pick": "21-2",
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "cut": "fade",
+      "why": "Lùi ra lễ tiễn biệt Ueki năm 2007, ảnh ông trên bàn thờ hoa, khi nói ông ra đi ở tuổi 80."
+    },
+    {
+      "label": "父の教え",
+      "headline": "父の教え",
+      "lines": [
+        "あの陽気な歌の奥には、「生きて帰ってこい」と言い続けた父の教えが、静かに流れていたのです。"
+      ],
+      "photo": [
+        {
+          "pick": "20-3",
+          "move": "hold",
+          "focus": [
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "pick": "22-1",
+          "move": "pull-back",
+          "fit": "contain",
+          "depth": false
+        }
+      ],
+      "cut": "fade",
+      "why": "Giữ yên ảnh Ueki lúc về già dang tay; kết bằng bìa cuốn sách ông viết về người cha khi nói lời dạy của cha vẫn lặng lẽ chảy trong bài hát."
+    }
   ],
   "searches": [
     "wiki:植木等",

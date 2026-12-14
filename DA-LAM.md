@@ -117,7 +117,7 @@ dạng đó vẫn ghi dưới đây. Dạng "tình huống 60 giây" (`countdown
 | 13/12/2026 | ダ・ヴィンチ「最後の晩餐」から、イエスの足が消えた理由 | Vì sao Chúa Giêsu trong 「Bữa tiệc ly」 của Leonardo (khoảng 1498) không còn chân: khoảnh khắc 「một người trong các con sẽ phản thầy」, Giuđa nắm túi bạc trong bóng tối, Phêrô cầm dao, lỗ đinh ở thái dương Chúa nơi mọi đường phối cảnh dồn về; tranh bong từ sớm vì vẽ trên tường khô; năm 1652 tu sĩ khoét cửa, mất chân Chúa; bom tháng 8/1943, bức tường có bao cát che vẫn đứng; trùng tu 21 năm từ 1978 (Claude tự viết kịch bản theo lời chủ kênh: "tự viết đi, xong dựng luôn"; 26 đoạn: 20 đoạn máy quay trên tranh, thẻ Leonardo, 2 ảnh phòng ăn hôm nay, 3 ảnh năm 1943; 87 giây) | #209 | `2026-12-13-saigo-no-bansan` |
 
 
-## 昭和の物語 — kênh 1 (từ 11/12/2026; trước là Hoàng gia Nhật trước Reiwa) (58 video)
+## 昭和の物語 — kênh 1 (từ 11/12/2026; trước là Hoàng gia Nhật trước Reiwa) (59 video)
 
 **Từ 11/12/2026** (chủ kênh: "gộp cả hai, làm 昭和の物語 đi"): kênh 1 là 昭和の物語. Gồm chuyện vợ chồng, gia đình của sao
 Shōwa; chuyện thật của người Nhật nổi tiếng thời Minh Trị–Shōwa (kiểu 「プロジェクトX」); thỉnh thoảng vẫn có hoàng gia.
@@ -188,6 +188,7 @@ gia (dấu 皇室秘話) làm cho kênh 1 thì mở phiếu kênh 1 và ghi vào
 | 11/12/2026 | 石原裕次郎の妻・まき子が最期まで隠し通した病名 | Ishihara Yujiro sống sót ca mổ phình động mạch năm 1981 (tỷ lệ sống 3%); 1984 bị ung thư gan, vợ Makiko giấu đến cuối, ông cũng hiểu mà tin theo; ngày 5/5/1987 bà xin chồng nhập viện, ông mặc pyjama ra đi không ngoảnh lại; 17/7/1987 mất ở tuổi 52 sau khi gật đầu 2 lần với lời vợ (kịch bản bên kịch bản gửi, video đầu tiên của 昭和の物語; chủ kênh cho dài 83 giây) | #201 | `2026-12-11-yujiro-makiko` |
 | 11/12/2026 | 昭和天皇の聖断「私自身はいかになろうと、国民の生命を助けたい」 | Tháng 8/1945 trong hầm trú ẩn dưới Hoàng cung, hội nghị tối cao chia đôi 3–3; Thủ tướng Suzuki xin Thiên hoàng Chiêu Hòa phán quyết, ông lau nước mắt bằng găng tay trắng chọn kết thúc chiến tranh (10 và 14/8); tướng Anami: "kẻ nào không phục hãy bước qua xác ta"; trưa 15/8 lần đầu giọng Thiên hoàng vang trên radio (kịch bản bên viết kịch bản; khác #144 宮城事件; 82 giây, từ hôm nay không còn mức trần) | #205 | `2026-12-11-showa-seidan` |
 | 13/12/2026 | 終戦2日後、11歳の皇太子を連れ去ろうとした陸軍参謀 | Ngày 17/8/1945, hai ngày sau khi Nhật đầu hàng, hai trung tá tham mưu lục quân đến khách sạn Nanma ở Okunikkō, nơi Thái tử Akihito 11 tuổi sơ tán, đòi đưa Thái tử đi lập làm Thiên hoàng mới để đánh tiếp; một thiếu tá Sư đoàn Cận vệ đứng chắn: nếu thua, Thái tử sẽ thành "kẻ cầm đầu phản nghịch" và không bao giờ lên ngôi được; họ rút lui (kịch bản bên viết kịch bản; khác #144 宮城事件 và #205 聖断; 84 giây) | #206 | `2026-12-13-akihito-nanma` |
+| 14/12/2026 | 植木等の「スーダラ節」と、戦争中に投獄された僧侶の父 | Năm 1961 Ueki Hitoshi ngại hát "Sudara-bushi" ("biết vậy mà chẳng bỏ được"); người cha là sư Tetsujō, thời chiến dặn lính "hãy sống mà trở về", bị bắt theo Luật Trị an và ngồi tù gần 4 năm, khen câu hát thông với lời dạy của Thân Loan và bảo "chắc chắn sẽ nổi"; bài hát nổi khắp Nhật, Ueki mất năm 2007 ở tuổi 80 (kịch bản Claude viết theo lời chủ kênh, chủ kênh duyệt; 73 giây) | #214 | `2026-12-14-ueki-sudara` |
 
 ## Chuyện đời sao Nhật: gia đình sao đã mất, sao vượt biến cố (ĐÃ DỪNG 8/12/2026 — trước là kênh 3, không ghi video mới vào đây) (30 video)
 
