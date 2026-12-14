@@ -4,7 +4,7 @@
   "style": "mukashi",
   "kicker": "昔ばなし裏録",
   "date": "2026-12-14",
-  "stage": "script",
+  "stage": "find",
   "voice": 2.4,
   "keywords": [
     "首をチョンと切るぞ",
@@ -28,10 +28,16 @@
   },
   "searches": [
     "file:stories/media/2026-12-14-teruteru-bozu-3ban/washi_teruteru.jpg",
+    "file:stories/media/2026-12-14-teruteru-bozu-3ban/washi_suzu_sake.jpg",
+    "file:stories/media/2026-12-14-teruteru-bozu-3ban/washi_hasami_kage.jpg",
     "file:stories/media/2026-12-14-teruteru-bozu-3ban/washi_monk.jpg",
+    "file:stories/media/2026-12-14-teruteru-bozu-3ban/washi_tonosama_hare.jpg",
+    "file:stories/media/2026-12-14-teruteru-bozu-3ban/washi_fude_kao.jpg",
+    "file:stories/media/2026-12-14-teruteru-bozu-3ban/washi_kawa_nagashi.jpg",
     "wiki:てるてる坊主",
     "jps:てるてる坊主",
     "jps:雨乞い 浮世絵",
+    "てるてる坊主",
     "music:file:stories/media/music/owner-flute-1-long.mp3"
   ],
   "scenes": [

@@ -4,7 +4,7 @@
   "style": "kagaku",
   "kicker": "宇宙の衝撃科学",
   "date": "2026-12-14",
-  "stage": "script",
+  "stage": "find",
   "voice": 2.4,
   "keywords": [
     "ボイジャー1号",
@@ -31,9 +31,12 @@
     "video:nasa:Voyager 1",
     "nasa:Pale Blue Dot Voyager",
     "nasa:Deep Space Network antenna",
+    "video:nasa:Deep Space Network",
     "nasa:Voyager Golden Record",
-    "video:nasa:solar system interstellar",
-    "music:ambient space piano"
+    "video:nasa:interstellar Voyager",
+    "wiki:ボイジャー1号",
+    "wiki:ボイジャーのゴールデンレコード",
+    "music:file:stories/media/music/satie-gnossienne-1.ogg"
   ],
   "scenes": [
     {

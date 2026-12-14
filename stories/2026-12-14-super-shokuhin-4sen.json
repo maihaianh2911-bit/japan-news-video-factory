@@ -4,7 +4,7 @@
   "style": "shoku",
   "kicker": "食と健康の裏知識",
   "date": "2026-12-14",
-  "stage": "script",
+  "stage": "find",
   "voice": 2.4,
   "keywords": [
     "油と添加物",
@@ -27,12 +27,20 @@
     "enhance": true
   },
   "searches": [
+    "video:https://assets.mixkit.co/videos/25438/25438-720.mp4",
+    "web:スーパーマーケット 食品売り場 日本",
     "wiki:コーヒーフレッシュ",
+    "video:https://assets.mixkit.co/videos/236/236-720.mp4",
+    "video:https://assets.mixkit.co/videos/8425/8425-720.mp4",
     "wiki:カニカマ",
+    "wiki:かまぼこ",
+    "video:https://assets.mixkit.co/videos/41117/41117-720.mp4",
+    "video:https://assets.mixkit.co/videos/40797/40797-720.mp4",
     "wiki:チョコレート",
     "wiki:みりん",
-    "web:スーパー 食品コーナー 原材料名 ラベル",
-    "music:acoustic guitar morning"
+    "wiki:米麹",
+    "web:本みりん みりん風調味料 料理",
+    "music:file:stories/media/music/satie-gymnopedie-3.mp3"
   ],
   "scenes": [
     {

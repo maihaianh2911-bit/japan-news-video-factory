@@ -4,7 +4,7 @@
   "style": "jinja",
   "kicker": "神社の作法",
   "date": "2026-12-14",
-  "stage": "script",
+  "stage": "find",
   "voice": 2.4,
   "keywords": [
     "神様に失礼",
@@ -28,10 +28,17 @@
   },
   "searches": [
     "wiki:鳥居",
+    "video:Tabata Hachiman-jinja shrine",
     "wiki:参道",
+    "video:Fushimi Inari-taisha Senbon torii",
     "wiki:賽銭",
+    "五円硬貨",
     "wiki:手水舎",
+    "video:Tukizihonganzi tyouzuya",
     "wiki:伊勢神宮",
+    "video:Kinomiya jinja",
+    "wiki:明治神宮",
+    "wiki:二礼二拍手一礼",
     "music:file:stories/media/music/owner-flute-1-long.mp3"
   ],
   "scenes": [

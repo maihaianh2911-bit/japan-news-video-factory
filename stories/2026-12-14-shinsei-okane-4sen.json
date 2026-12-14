@@ -4,7 +4,7 @@
   "style": "okane",
   "kicker": "損しないお金",
   "date": "2026-12-14",
-  "stage": "script",
+  "stage": "find",
   "voice": 2.4,
   "keywords": [
     "1円ももらえない",
@@ -28,12 +28,17 @@
   },
   "searches": [
     "wiki:一万円紙幣",
+    "video:https://assets.mixkit.co/videos/39855/39855-720.mp4",
+    "wiki:ハローワーク",
     "wiki:年金手帳",
     "wiki:マイナンバーカード",
-    "wiki:ハローワーク",
-    "web:高年齢求職者給付金 ハローワーク 窓口",
-    "web:介護保険 住宅改修 手すり 段差",
-    "music:calm piano Erik Satie"
+    "web:市役所 窓口 手続き 日本",
+    "video:https://assets.mixkit.co/videos/48790/48790-720.mp4",
+    "web:介護 住宅改修 手すり 玄関 段差",
+    "video:https://assets.mixkit.co/videos/33681/33681-720.mp4",
+    "web:医療費 領収書 電卓 通帳 日本",
+    "wiki:健康保険証",
+    "music:file:stories/media/music/satie-gymnopedie-3.mp3"
   ],
   "scenes": [
     {
