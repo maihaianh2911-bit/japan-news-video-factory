@@ -1,0 +1,3 @@
+Wikimedia Commons（鳳翔の艦上機から撮影, NH 73064, public domain）
+https://commons.wikimedia.org/wiki/File:Japanese_aircraft_carrier_Hiryu_burning_on_5_June_1942_(NH_73064).jpg
+The burning carrier Hiryu, photographed from a plane of the carrier Hosho on the morning after the battle; set high across the frame over a blurred copy of itself (tools/kiroku_high.py)

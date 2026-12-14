@@ -92,7 +92,8 @@
   "file:stories/media/2026-12-14-midway/chizu-kogeki.mp4",
   "file:stories/media/2026-12-14-midway/kazu-senshi.mp4",
   "file:stories/media/2026-12-14-midway/kazu-happyo.mp4",
-  "file:stories/media/2026-12-14-midway/kaidoku-han.jpg"
+  "file:stories/media/2026-12-14-midway/kaidoku-han.jpg",
+  "file:stories/media/2026-12-14-midway/hook-hiryu.jpg"
  ],
  "music": {
   "pick": "58-1",
@@ -110,18 +111,18 @@
    ],
    "photo": [
     {
-     "pick": "1-8",
+     "pick": "64-1",
      "move": "push-in",
      "focus": [
       0.5,
-      0.5
+      0.18
      ]
     },
     {
-     "pick": "7-3",
-     "move": "pan-right",
+     "pick": "6-15",
+     "move": "push-in",
      "focus": [
-      0.45,
+      0.55,
       0.5
      ]
     },
@@ -161,7 +162,7 @@
       0.5,
       0.45
      ],
-     "note": "山本五十六（中央）"
+     "note": "山本五十六（左）"
     },
     {
      "pick": "59-1",
@@ -184,9 +185,9 @@
    "photo": [
     {
      "pick": "63-1",
-     "move": "pan-right",
+     "move": "push-in",
      "focus": [
-      0.45,
+      0.42,
       0.55
      ],
      "note": "真珠湾の暗号解読班"
@@ -447,13 +448,13 @@
    ],
    "photo": [
     {
-     "pick": "6-15",
+     "pick": "7-3",
      "move": "push-in",
      "focus": [
-      0.5,
-      0.45
+      0.3,
+      0.6
      ],
-     "note": "加賀と赤城への攻撃（絵）"
+     "note": "攻撃をかわす蒼龍"
     },
     {
      "pick": "7-19",
