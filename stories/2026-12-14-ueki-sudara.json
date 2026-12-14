@@ -1,0 +1,66 @@
+{
+  "title": "植木等の「スーダラ節」と、戦争中に投獄された僧侶の父",
+  "issue": 214,
+  "style": "magazine",
+  "kicker": "昭和の物語",
+  "date": "2026-12-14",
+  "stage": "find",
+  "voice": 2.4,
+  "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.15},
+  "fx": {"motion": true, "depth": true, "text": true, "face": true, "enhance": true},
+  "music": {"pick": "25-1", "volume": 0.7},
+  "scenes": [
+    {"label": "スーダラ節", "era": "1961年", "headline": "「スーダラ節」と\n僧侶の父",
+     "lines": [
+       {"text": "植木等さんが「スーダラ節」を歌うのを嫌がったとき、背中を押したのは、戦争中に投獄された僧侶の父でした。", "quote": true}]},
+    {"label": "ふざけた歌詞", "era": "1961年", "headline": "「わかっちゃいるけど\nやめられない」",
+     "lines": [
+       "1961年、植木さんに渡されたのは、青島幸男さんが詞を書いた一曲でした。",
+       "「わかっちゃいるけどやめられない」。あまりにふざけた歌詞に、真面目な植木さんは「この歌を歌ったら、自分の人生が変わってしまう」と本気で悩んだといいます。"]},
+    {"label": "父・徹誠", "era": "戦時中", "headline": "「生きて\n帰ってこい」",
+     "lines": [
+       {"text": "相談したのは、お寺の住職だった父・徹誠さんです。", "say": "相談したのは、お寺の住職だった父・てつじょうさんです。"},
+       "戦争中、この父は出征する兵士たちに「卑怯と言われても生きて帰ってこい」「鉄砲は人に当たらないように撃て」と説き、治安維持法で捕まって、およそ4年を獄中で過ごしました。",
+       {"text": "長男に「等」と名付けたのも、「平等」の「等」からだったといいます。", "say": "長男に「ひとし」と名付けたのも、「びょうどう」の「とう」からだったといいます。"}]},
+    {"label": "父の答え", "era": "1961年", "headline": "親鸞の教えに\n通じる",
+     "lines": [
+       "叱られるのを覚悟して歌詞を見せると、父は怒るどころか、「すばらしい」と感動したといいます。",
+       {"text": "「わかっちゃいるけどやめられない。これは親鸞聖人の教えに通じる、人間の真理だ」。", "say": "「わかっちゃいるけどやめられない。これは親鸞しょうにんの教えに通じる、人間の真理だ」。"},
+       "そして最後に、「この歌は必ずヒットするぞ」。"]},
+    {"label": "無責任男", "era": "1960年代", "headline": "無責任男の\n素顔",
+     "lines": [
+       "腹を決めた植木さんの「スーダラ節」は日本中で大ヒットし、「無責任男」は一躍、時代のスターになりました。",
+       "けれど素顔の植木さんは、酒も飲まず、浮いた噂ひとつない、真面目な人だったといいます。"]},
+    {"label": "父の教え", "era": "2007年", "headline": "父の教え",
+     "lines": [
+       "2007年、植木さんは80歳で旅立ちました。",
+       "あの陽気な歌の奥には、「生きて帰ってこい」と言い続けた父の教えが、静かに流れていたのです。"]}
+  ],
+  "searches": [
+    "wiki:植木等",
+    "wiki:ハナ肇とクレージーキャッツ",
+    "wiki:スーダラ節",
+    "wiki:青島幸男",
+    "wiki:親鸞",
+    "web:植木等 1960年代 写真 => the Japanese comedian and singer Ueki Hitoshi in the 1960s",
+    "web:植木等 スーダラ節 歌う => Ueki Hitoshi singing on stage in a suit",
+    "web:植木等 若い頃 => the young Japanese comedian Ueki Hitoshi smiling",
+    "web:植木徹誠 => an old Japanese Buddhist priest",
+    "web:植木徹誠 常念寺 => a small Buddhist temple in Japan",
+    "web:出征兵士 見送り 昭和 写真 => Japanese villagers seeing off a young soldier going to war",
+    "web:出征 万歳 見送り 駅 昭和 => a crowd waving flags at a station for soldiers leaving for war",
+    "web:治安維持法 特高 検挙 昭和 => Japanese police arresting someone in the 1930s",
+    "web:スーダラ節 レコード ジャケット => the record sleeve of the 1961 Japanese song Sudara-bushi",
+    "web:青島幸男 若い頃 作詞家 => the Japanese lyricist Aoshima Yukio as a young man",
+    "web:クレージーキャッツ 1960年代 写真 => the Japanese comedy band Crazy Cats in the 1960s",
+    "web:ニッポン無責任時代 植木等 => Ueki Hitoshi in the 1962 comedy film Nippon Irresponsible Age",
+    "web:親鸞聖人 御影 => a portrait painting of the Japanese Buddhist monk Shinran",
+    "web:浄土真宗 本堂 読経 僧侶 => a Buddhist priest chanting sutras in a temple hall",
+    "web:植木等 晩年 => the elderly Japanese comedian Ueki Hitoshi smiling",
+    "web:植木等 死去 2007 => news photo of Ueki Hitoshi's death in 2007",
+    "web:植木等 父 徹誠 写真 => Ueki Hitoshi with his father",
+    "web:昭和36年 レコード 蓄音機 => an old record player playing a vinyl record",
+    "web:夢を食いつづけた男 植木等 => the book cover of Ueki Hitoshi's book about his father",
+    "music:file:stories/media/music/owner-flute-1-long.mp3"
+  ]
+}
