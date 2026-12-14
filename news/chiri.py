@@ -674,7 +674,7 @@ def _audio_cmd(wav: Path, release, duration: float, out_mp4: Path) -> list[str]:
         skip = ["-ss", f"{music.start:.2f}"] if getattr(music, "start", 0) else []
         af = (
             "[1:a]aformat=sample_rates=44100:channel_layouts=mono,"
-            "loudnorm=I=-14.0:TP=-1.2:LRA=8[v];"
+            f"loudnorm=I=-14.0:TP=-1.2:LRA=8,apad=whole_dur={duration:.2f},atrim=0:{duration:.2f}[v];"
             f"[2:a]aformat=sample_rates=44100:channel_layouts=mono,volume=0.09,"
             f"afade=t=in:st=0:d=1.2,afade=t=out:st={fade_out:.2f}:d=2.2,atrim=0:{duration:.2f}[m];"
             "[v][m]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.93[a]"
@@ -685,16 +685,16 @@ def _audio_cmd(wav: Path, release, duration: float, out_mp4: Path) -> list[str]:
             "-i", str(wav), *skip, "-stream_loop", "-1", "-i", music.path,
             "-filter_complex", af, "-map", "0:v", "-map", "[a]",
             "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", f"{kbps}k", "-bufsize", f"{2 * kbps}k",
-            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest",
+            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
             str(out_mp4),
         ]
     return [
         "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
         "-f", "rawvideo", "-pixel_format", "rgb24", "-video_size", f"{W}x{H}", "-framerate", str(FPS), "-i", "-",
         "-i", str(wav),
-        "-af", "loudnorm=I=-14.0:TP=-1.2:LRA=8,alimiter=limit=0.93",
+        "-af", f"loudnorm=I=-14.0:TP=-1.2:LRA=8,apad=whole_dur={duration:.2f},atrim=0:{duration:.2f},alimiter=limit=0.93",
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", f"{kbps}k", "-bufsize", f"{2 * kbps}k",
-        "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest",
+        "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
         str(out_mp4),
     ]
 
