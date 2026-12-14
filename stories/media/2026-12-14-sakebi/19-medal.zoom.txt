@@ -1,0 +1,1 @@
+{"picture": "stories/media/2026-12-14-sakebi/medal-1994-big.jpg", "seconds": 4.89, "views": [[0, 0.45, 0.5, 0.6], [4.89, 0.3, 0.66, 0.42]]}

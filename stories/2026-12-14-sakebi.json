@@ -27,23 +27,36 @@
   "enhance": true
  },
  "searches": [
-  "Edvard Munch photograph 1889",
-  "Edvard Munch portrait photograph young 1890s",
-  "wiki:Self-Portrait with Cigarette",
-  "wiki:The Sick Child (Munch)",
-  "wiki:Death in the Sickroom",
-  "wiki:Nasjonalgalleriet",
-  "Ekeberg Oslo view fjord The Scream viewpoint",
-  "The Scream lithograph 1895 Munch",
-  "web:ムンク 叫び 1994年 盗難 国立美術館 => the old National Gallery building in Oslo where The Scream was stolen in 1994",
-  "music:file:stories/media/music/satie-gymnopedie-3.mp3",
-  "View from Ekeberg over Oslo and the Oslofjord",
-  "Ekebergskrenten utsikt Oslofjorden",
-  "Lysgårdsbakken Lillehammer ski jump",
-  "Lillehammer 1994 Winter Olympics",
-  "Nasjonalmuseet Oslo The Scream visitors",
-  "Åsgårdstrand hotell"
+  "file:stories/media/2026-12-14-sakebi/01-zentai.mp4",
+  "file:stories/media/2026-12-14-sakebi/02-kuchi.mp4",
+  "file:stories/media/2026-12-14-sakebi/03-munch.mp4",
+  "file:stories/media/2026-12-14-sakebi/04-michi.mp4",
+  "file:stories/media/2026-12-14-sakebi/05-sora.mp4",
+  "file:stories/media/2026-12-14-sakebi/06-yujin.mp4",
+  "file:stories/media/2026-12-14-sakebi/07-nikki.mp4",
+  "file:stories/media/2026-12-14-sakebi/08-mimi.mp4",
+  "file:stories/media/2026-12-14-sakebi/09-byoki.mp4",
+  "file:stories/media/2026-12-14-sakebi/10-shi.mp4",
+  "file:stories/media/2026-12-14-sakebi/11-hidariue.mp4",
+  "file:stories/media/2026-12-14-sakebi/12-moji.mp4",
+  "file:stories/media/2026-12-14-sakebi/13-kyaku.mp4",
+  "file:stories/media/2026-12-14-sakebi/14-sekigai.mp4",
+  "file:stories/media/2026-12-14-sakebi/15-sain.mp4",
+  "file:stories/media/2026-12-14-sakebi/16-jigazo.mp4",
+  "file:stories/media/2026-12-14-sakebi/17-jigazo-kao.mp4",
+  "file:stories/media/2026-12-14-sakebi/18-kakikomi.mp4",
+  "file:stories/media/2026-12-14-sakebi/19-medal.mp4",
+  "file:stories/media/2026-12-14-sakebi/20-nusumu.mp4",
+  "file:stories/media/2026-12-14-sakebi/21-bijutsukan.mp4",
+  "file:stories/media/2026-12-14-sakebi/22-mukizu.mp4",
+  "file:stories/media/2026-12-14-sakebi/23-owari.mp4",
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3"
  ],
+ "music": {
+  "pick": "24-1",
+  "volume": 0.7
+ },
+ "review": "23/23",
  "scenes": [
   {
    "label": "叫び",
@@ -53,22 +66,61 @@
      "text": "ムンクの「叫び」で、両手で顔をはさみ、口を開けたこの人は、実は、叫んでいません。",
      "quote": true
     }
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "1-1",
+     "move": "hold"
+    },
+    {
+     "pick": "2-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Cả bức tranh trên nền đen, trong 2 giây tiến vào người đang áp tay lên mặt; rồi sát khuôn mặt và cái miệng há.",
+   "cut": "hard"
   },
   {
    "label": "ムンク",
    "headline": "ムンク 1893年",
    "lines": [
     "描いたのは、ノルウェーの画家エドヴァルド・ムンク。1893年のことです。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "3-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Ảnh thật của Munch (khoảng 1889) trong khung gỗ cũ trên nền bức tranh mờ, nhãn 1893."
   },
   {
    "label": "夕暮れ",
+   "headline": "丘の道",
+   "lines": [
+    "ある夕暮れ、ムンクは二人の友人と、フィヨルドを見下ろす丘の道を歩いていました。"
+   ],
+   "photo": [
+    {
+     "pick": "4-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Từ chân cầu có lan can, máy đi lên con đường tới vịnh hẹp và hai người bạn."
+  },
+  {
+   "label": "赤い空",
    "headline": "赤い空",
    "lines": [
-    "ある夕暮れ、ムンクは二人の友人と、フィヨルドを見下ろす丘の道を歩いていました。",
     "突然、空が、血のように赤く染まります。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "5-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Bầu trời đỏ cuộn sóng, lia ngang."
   },
   {
    "label": "友人",
@@ -76,14 +128,32 @@
    "lines": [
     "友人たちはそのまま歩いていき、ムンクだけが、不安に震えて立ちつくしました。",
     "そのとき、自然をつらぬく、果てしない叫びを聞いたと、彼は日記に書いています。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "6-1",
+     "move": "hold"
+    },
+    {
+     "pick": "7-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Hai người bạn đi xa trên cầu, máy theo lan can xuống người đứng một mình. Bản in đá 1895: từ khuôn mặt xuống dòng chữ tay của Munch dưới tranh, 「Ich fühlte das grosse Geschrei durch die Natur」 (tôi cảm thấy tiếng thét lớn xuyên qua thiên nhiên)."
   },
   {
    "label": "耳",
    "headline": "耳をふさぐ",
    "lines": [
     "この人は、その叫びに、思わず両手で耳をふさいでいるのです。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "8-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Hai bàn tay ép vào hai bên đầu, quanh đầu sáng lên, xung quanh tối đi."
   },
   {
    "label": "家族",
@@ -91,25 +161,101 @@
    "lines": [
     "ムンクは子どものころ、母と姉を、同じ結核で亡くしています。",
     "「病と狂気と死が、私のゆりかごを見守る黒い天使だった」。のちに、彼はそう書き残しました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "9-1",
+     "move": "hold"
+    },
+    {
+     "pick": "10-1",
+     "move": "hold"
+    }
+   ],
+   "why": "「Đứa trẻ ốm」 (1885–86): Munch vẽ chị Sophie, mất vì lao năm 15 tuổi, và người ngồi cúi đầu bên giường. 「Cái chết trong phòng bệnh」 (1893): cả nhà quanh giường Sophie."
   },
   {
    "label": "文字",
    "headline": "鉛筆の文字",
    "lines": [
     "そしてこの絵の左上、赤い空の中には、肉眼ではほとんど見えない、鉛筆の小さな文字があります。",
-    "「狂人にしか描けない」。",
+    "「狂人にしか描けない」。"
+   ],
+   "photo": [
+    {
+     "pick": "11-1",
+     "move": "hold"
+    },
+    {
+     "pick": "12-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Từ cả bức tranh, máy đi lên góc trái trên của bầu trời đỏ. Sát góc ấy, chỗ dòng chữ bút chì, góc sáng lên, xung quanh tối đi."
+  },
+  {
+   "label": "いたずら書き",
+   "headline": "客のいたずら",
+   "lines": [
     "長いあいだ、怒った客のいたずら書きだと思われてきました。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "13-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Từ góc trời kéo xuống, thấy lại người trong tranh."
   },
   {
    "label": "筆跡",
    "headline": "本人の筆跡",
    "lines": [
-    "ところが2021年、赤外線で調べた結果、ムンク本人の筆跡だとわかったのです。",
-    "1895年、この絵がオスロで初めて飾られたとき、ある医学生が、「この画家は心を病んでいる」と言い放ちました。",
+    "ところが2021年、赤外線で調べた結果、ムンク本人の筆跡だとわかったのです。"
+   ],
+   "photo": [
+    {
+     "pick": "14-1",
+     "move": "hold"
+    },
+    {
+     "pick": "15-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Kéo ra cả bức tranh, tối dần, chỉ góc trái trên còn sáng (chỗ ảnh hồng ngoại soi). Chữ ký 「E. Munch 1893」 ở góc trái dưới: nét chữ của chính Munch."
+  },
+  {
+   "label": "1895年",
+   "headline": "心を病んでいる",
+   "lines": [
+    "1895年、この絵がオスロで初めて飾られたとき、ある医学生が、「この画家は心を病んでいる」と言い放ちました。"
+   ],
+   "photo": [
+    {
+     "pick": "16-1",
+     "move": "hold"
+    },
+    {
+     "pick": "17-1",
+     "move": "hold"
+    }
+   ],
+   "why": "「Chân dung tự hoạ với điếu thuốc」 năm 1895: chính Munch, năm bức tranh được treo ở Oslo. Máy tiến sát khuôn mặt ông."
+  },
+  {
+   "label": "書きこむ",
+   "headline": "自分の手で",
+   "lines": [
     "傷ついたムンクは、自分の手で、この一文を書きこんだのです。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "18-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Từ khuôn mặt Munch trong bức tự hoạ hạ xuống bàn tay ông (「自分の手で」)."
   },
   {
    "label": "盗難",
@@ -119,14 +265,40 @@
     "二人の男が、はしごで美術館の窓を破り、わずか50秒で、この絵を盗み出しました。",
     "残されていたのは、「手薄な警備に感謝する」と書かれた、一枚のメモでした。",
     "絵は3か月後、オスロの南のホテルで、無傷のまま見つかります。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "19-1",
+     "move": "hold"
+    },
+    {
+     "pick": "20-1",
+     "move": "hold"
+    },
+    {
+     "pick": "21-1",
+     "move": "hold"
+    },
+    {
+     "pick": "22-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Huy chương Thế vận hội mùa đông Lillehammer 1994. Bức tranh rời xa vào bóng tối (bị lấy đi). Toà nhà cũ của Bảo tàng Quốc gia ở Oslo, nơi bức tranh bị lấy. Từ thân người trong tranh kéo ra cả bức tranh, nguyên vẹn."
   },
   {
    "label": "今",
    "headline": "今も",
    "lines": [
     "130年以上たった今も、この人は赤い空の下で、耳をふさぎ続けています。"
-   ]
+   ],
+   "photo": [
+    {
+     "pick": "23-1",
+     "move": "hold"
+    }
+   ],
+   "why": "Kéo ra cả bức tranh trên nền đen."
   }
  ]
 }

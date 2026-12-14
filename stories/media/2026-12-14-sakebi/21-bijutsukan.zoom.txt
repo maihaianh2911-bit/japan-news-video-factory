@@ -1,0 +1,1 @@
+{"picture": "stories/media/2026-12-14-sakebi/bijutsukan-big.jpg", "seconds": 4.89, "views": [[0, 0.235, 0.45, 0.37], [4.89, 0.29, 0.48, 0.3]]}

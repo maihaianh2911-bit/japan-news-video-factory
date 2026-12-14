@@ -1,0 +1,1 @@
+{"picture": "stories/media/2026-12-14-sakebi/byoshitsu-big.jpg", "seconds": 5.0, "views": [[0, 0.28, 0.5, 0.5], [5.0, 0.42, 0.42, 0.44]]}
