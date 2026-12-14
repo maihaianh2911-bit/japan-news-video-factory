@@ -29,6 +29,19 @@
   {
    "label": "再生",
    "headline": "骨ごと生えてくる",
+   "cut": "hard",
+   "why": "Mở bằng mặt ウーパールーパー hồng, mang đỏ, nhìn thẳng.",
+   "photo": [
+    {
+     "pick": "4-1",
+     "move": "push-in",
+     "note": "ウーパールーパー",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
    "lines": [
     {
      "text": "ウーパールーパーは、足をなくしても、骨ごと元どおりに生えてくる生き物です。",
@@ -39,45 +52,322 @@
   {
    "label": "ブーム",
    "headline": "1985年の大ブーム",
+   "cut": "fade",
+   "why": "Khuôn mặt 'cười' quen thuộc, rồi bể đầy ウーパールーパー nhiều màu.",
+   "photo": [
+    {
+     "pick": "31-14",
+     "move": "push-in",
+     "note": "1985年 CMに登場",
+     "focus": [
+      0.5,
+      0.42
+     ]
+    },
+    {
+     "pick": "1-8",
+     "move": "pan-right",
+     "note": "日本中で大ブーム",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    }
+   ],
    "lines": [
     {
      "text": "1985年、カップ焼きそばのCMに登場して、日本中で大ブームになりました。",
      "say": "センキューヒャクハチジューゴネン、カップヤキソバノシーエムニトージョーシテ、ニホンジューデダイブームニナリマシタ。"
+    }
+   ]
+  },
+  {
+   "label": "名前",
+   "headline": "本当の名前",
+   "cut": "fade",
+   "why": "Bể ở thủy cung Nhật, rồi con màu tự nhiên đúng tên thật.",
+   "photo": [
+    {
+     "pick": "8-2",
+     "move": "push-in",
+     "note": "名前は日本生まれ",
+     "focus": [
+      0.4,
+      0.55
+     ]
     },
-    "ウーパールーパーという名前はそのとき日本で作られたもので、本当の名前はメキシコサンショウウオ。",
+    {
+     "pick": "1-4",
+     "move": "push-in",
+     "note": "メキシコサンショウウオ",
+     "focus": [
+      0.62,
+      0.5
+     ]
+    }
+   ],
+   "lines": [
+    "ウーパールーパーという名前はそのとき日本で作られたもので、本当の名前はメキシコサンショウウオ。"
+   ]
+  },
+  {
+   "label": "湖",
+   "headline": "体長25センチ",
+   "cut": "fade",
+   "why": "Kênh nước Xochimilco, rồi thước 25 cm vẽ bằng code.",
+   "photo": [
+    {
+     "pick": "9-10",
+     "move": "pan-right",
+     "note": "メキシコ ソチミルコ湖",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    },
+    {
+     "pick": "34-1",
+     "move": "hold",
+     "note": "体長 約25cm"
+    }
+   ],
+   "lines": [
     "メキシコの湖にだけ暮らす、体長25センチほどのサンショウウオの仲間です。"
    ]
   },
   {
-   "label": "再生",
-   "headline": "傷あとも残らない",
+   "label": "足",
+   "headline": "足が生えてくる",
+   "cut": "fade",
+   "why": "Ảnh thật chân mọc lại từng bước, lia theo chiều mọc.",
+   "photo": [
+    {
+     "pick": "11-14",
+     "move": "pan-right",
+     "note": "数週間〜数か月で再生",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
    "lines": [
-    "切られた足は、数週間から数か月で、骨も筋肉も元どおりに生えてきます。",
-    "目や心臓の傷も、脳の一部まで作り直し、治ったあとには傷あとひとつ残りません。",
+    "切られた足は、数週間から数か月で、骨も筋肉も元どおりに生えてきます。"
+   ]
+  },
+  {
+   "label": "傷あと",
+   "headline": "傷あとが残らない",
+   "cut": "fade",
+   "why": "Cận mắt, rồi cận đầu: da lành không sẹo.",
+   "photo": [
+    {
+     "pick": "15-10",
+     "move": "push-in",
+     "note": "目・心臓・脳まで",
+     "focus": [
+      0.42,
+      0.42
+     ]
+    },
+    {
+     "pick": "1-12",
+     "move": "push-in",
+     "note": "傷あとひとつ残らない",
+     "focus": [
+      0.35,
+      0.5
+     ]
+    }
+   ],
+   "lines": [
+    "目や心臓の傷も、脳の一部まで作り直し、治ったあとには傷あとひとつ残りません。"
+   ]
+  },
+  {
+   "label": "移植",
+   "headline": "移植された目",
+   "cut": "fade",
+   "why": "Mặt nhìn thẳng, đôi mắt rõ.",
+   "photo": [
+    {
+     "pick": "29-16",
+     "move": "close-up",
+     "note": "移植された目も働く",
+     "focus": [
+      0.5,
+      0.33
+     ]
+    }
+   ],
+   "lines": [
     "ほかの個体の目を移植されても、自分の目として働かせてしまうほどです。"
    ]
   },
   {
    "label": "子ども",
-   "headline": "一生子どものまま",
+   "headline": "一生子どもの姿",
+   "cut": "hard",
+   "why": "Clip thật con non, mang đỏ phập phồng.",
+   "photo": [
+    {
+     "pick": "35-1",
+     "move": "hold",
+     "note": "一生 子どもの姿"
+    }
+   ],
    "lines": [
-    "ところがこの生き物、一生、子どもの姿のままなのです。",
-    "首の横のふさふさしたエラは、ふつうなら大人になると消えてしまうもの。",
+    "ところがこの生き物、一生、子どもの姿のままなのです。"
+   ]
+  },
+  {
+   "label": "エラ",
+   "headline": "首の横のエラ",
+   "cut": "fade",
+   "why": "Cận bộ mang ngoài ở cổ.",
+   "photo": [
+    {
+     "pick": "1-11",
+     "move": "push-in",
+     "note": "ふさふさの外エラ",
+     "focus": [
+      0.55,
+      0.5
+     ]
+    }
+   ],
+   "lines": [
+    "首の横のふさふさしたエラは、ふつうなら大人になると消えてしまうもの。"
+   ]
+  },
+  {
+   "label": "卵",
+   "headline": "卵を産む",
+   "cut": "fade",
+   "why": "Clip thật trứng phân chia, rồi con trưởng thành.",
+   "photo": [
+    {
+     "pick": "36-1",
+     "move": "hold",
+     "note": "子どもの姿で卵を産む"
+    },
+    {
+     "pick": "6-5",
+     "move": "push-in",
+     "note": "寿命 10〜15年",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    }
+   ],
+   "lines": [
     "そのエラをつけた子どもの姿のまま卵を産み、10年から15年生きます。"
    ]
   },
   {
    "label": "パリ",
-   "headline": "パリの水槽で",
+   "headline": "1865年のパリ",
+   "cut": "dip",
+   "why": "Tranh khắc vườn thú của Bảo tàng Paris 1861, rồi nhà động vật học Duméril.",
+   "photo": [
+    {
+     "pick": "24-8",
+     "move": "pan-right",
+     "note": "1865年 パリの博物館",
+     "focus": [
+      0.5,
+      0.58
+     ]
+    },
+    {
+     "pick": "37-1",
+     "move": "push-in",
+     "note": "動物学者 デュメリル",
+     "focus": [
+      0.5,
+      0.35
+     ]
+    }
+   ],
    "lines": [
-    "1865年の秋、メキシコからパリの博物館に運ばれたウーパールーパーの水槽で、研究者は目を疑いました。",
-    "そこにいたのは、エラのない、見たこともないサンショウウオだったのです。",
+    "1865年の秋、メキシコからパリの博物館に運ばれたウーパールーパーの水槽で、研究者は目を疑いました。"
+   ]
+  },
+  {
+   "label": "変身",
+   "headline": "エラのない姿",
+   "cut": "flash",
+   "why": "Cú lật: con biến hình, không còn mang, màu đen.",
+   "photo": [
+    {
+     "pick": "1-7",
+     "move": "push-in",
+     "note": "エラのない姿",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    }
+   ],
+   "lines": [
+    "そこにいたのは、エラのない、見たこともないサンショウウオだったのです。"
+   ]
+  },
+  {
+   "label": "大人",
+   "headline": "陸を歩く大人",
+   "cut": "fade",
+   "why": "Ấu trùng trong trứng, rồi con biến hình bò trên đất.",
+   "photo": [
+    {
+     "pick": "20-6",
+     "move": "push-in",
+     "note": "水槽で生まれた子ども",
+     "focus": [
+      0.4,
+      0.55
+     ]
+    },
+    {
+     "pick": "25-7",
+     "move": "push-in",
+     "note": "陸を歩く大人の姿",
+     "focus": [
+      0.45,
+      0.72
+     ]
+    }
+   ],
+   "lines": [
     "水槽で生まれた子どもの何匹かが、突然、陸を歩く大人の姿に変わっていました。"
    ]
   },
   {
-   "label": "研究室",
-   "headline": "世界中の研究室へ",
+   "label": "研究",
+   "headline": "世界中の研究室",
+   "cut": "fade",
+   "why": "Tay đeo găng trong phòng thí nghiệm, rồi bể nuôi ở viện nghiên cứu.",
+   "photo": [
+    {
+     "pick": "28-4",
+     "move": "push-in",
+     "note": "ヨーロッパ中の研究室へ",
+     "focus": [
+      0.62,
+      0.5
+     ]
+    },
+    {
+     "pick": "28-8",
+     "move": "push-in",
+     "note": "いまも世界中で研究",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    }
+   ],
    "lines": [
     {
      "text": "パリの群れの子孫は、やがてヨーロッパ中の研究室に広がり、いまも世界中で再生の秘密が調べられています。",
@@ -86,11 +376,71 @@
    ]
   },
   {
-   "label": "ふるさと",
-   "headline": "ふるさとの湖",
+   "label": "減少",
+   "headline": "6000匹から100匹",
+   "cut": "dip",
+   "why": "Kênh quê nhà, rồi một con hoang dã cô độc trên nền tối.",
+   "photo": [
+    {
+     "pick": "9-6",
+     "move": "pan-right",
+     "note": "1998年 6000匹",
+     "focus": [
+      0.5,
+      0.6
+     ]
+    },
+    {
+     "pick": "31-15",
+     "move": "push-in",
+     "note": "10年後 100匹",
+     "focus": [
+      0.5,
+      0.32
+     ]
+    }
+   ],
    "lines": [
-    "ところが、ふるさとの湖では、1998年に1平方キロメートルあたり6000匹いた野生の数が、10年後には100匹にまで減りました。",
-    "2013年には、4か月探し続けても、1匹も見つかりませんでした。",
+    "ところが、ふるさとの湖では、1998年に1平方キロメートルあたり6000匹いた野生の数が、10年後には100匹にまで減りました。"
+   ]
+  },
+  {
+   "label": "捜索",
+   "headline": "4か月探して",
+   "cut": "fade",
+   "why": "Người chèo thuyền trên kênh (quay lưng).",
+   "photo": [
+    {
+     "pick": "9-20",
+     "move": "push-in",
+     "note": "2013年 4か月で0匹",
+     "focus": [
+      0.6,
+      0.35
+     ]
+    }
+   ],
+   "lines": [
+    "2013年には、4か月探し続けても、1匹も見つかりませんでした。"
+   ]
+  },
+  {
+   "label": "2匹",
+   "headline": "たった2匹",
+   "cut": "fade",
+   "why": "Bàn tay quanh một con hoang dã dưới nước.",
+   "photo": [
+    {
+     "pick": "31-1",
+     "move": "push-in",
+     "note": "たった2匹",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "lines": [
     "その1か月後、運河の奥でようやく姿を見せたのは、たった2匹だったのです。"
    ]
   }
@@ -129,6 +479,14 @@
   "web:Xochimilco canal water => a quiet canal of Xochimilco with green water and plants",
   "web:Xochimilco axolotl search net => people searching for axolotls with a net in a canal",
   "web:ソチミルコ 運河 => a canal of Xochimilco in Mexico",
-  "music:file:stories/media/music/satie-gymnopedie-3.mp3"
- ]
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3",
+  "file:stories/media/2026-12-14-uupa-ruupa/04-25cm.mp4",
+  "file:stories/media/2026-12-14-uupa-ruupa/08-kodomo.mp4",
+  "file:stories/media/2026-12-14-uupa-ruupa/10-tamago.mp4",
+  "file:stories/media/2026-12-14-uupa-ruupa/11-dumeril.jpg"
+ ],
+ "music": {
+  "pick": "33-1",
+  "volume": 0.7
+ }
 }
