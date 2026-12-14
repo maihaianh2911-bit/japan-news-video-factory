@@ -350,6 +350,11 @@ recipes and its pictures are in `stories/media/2026-12-12-thu-meiga-bansho/`, wh
   of the owner in the delivery. Until the owner answers, a script the script side pushes is built as given.
   The video is `2026-12-13-saigo-no-bansan` (「最後の晩餐」, 26 clips: over the painting, Leonardo's card, two
   photographs of the refectory today and three of 1943; its folder's `README.md` says what each shows).
+  **#217 「叫び」 (14/12/2026)**: the owner asked for a script ("viets 1 kich ban"); Claude wrote one, checked on its
+  sources and measured with the voice engine (89.4 s), showed it (common rule 6), and built it on the owner's "ok dung
+  di" (common rule 5). The question of #209 is still unanswered. The video is `2026-12-14-sakebi` (23 clips over the
+  painting, the lithograph of 1895 with Munch's handwriting, three other paintings of his, his card, a medal of
+  Lillehammer 1994 and the old National Gallery; its folder's `README.md` says what each shows).
 - **The look** (`news/render.py`, `STYLES["meiga"]`: the `uchu` frame underneath): the painting fills the screen and
   the camera moves over it, as in the samples; the `kicker` in a crimson tag at the top left (「名画の秘密」); the
   captions a little under the middle (about y 1410, 2 rows), white mincho with a dark outline, the `keywords` in gold;
@@ -394,8 +399,8 @@ recipes and its pictures are in `stories/media/2026-12-12-thu-meiga-bansho/`, wh
      picked as `file:` with `"move": "hold"`. A second clip over the same painting is a new picture (rule 2b; Claude's
      reading, as on channel 4); the same view twice is not.
      **A clip that goes on from the one before** (the camera keeps moving over the same part of the painting, as
-     #209's Judas → his hand → the bag) starts at the view where the other one ends **and wider by the frame's own
-     zoom**: the frame zooms every `hold` picture 8–15 % over its time (`news/render.py`, `named_photo`: 1 + g·p,
+     #209's Judas → his hand → the bag) starts at the view where the other one ends **and closer (narrower) by the
+     frame's own zoom** ("wider" until 14/12/2026 was wrong; the formula below was right): the frame zooms every `hold` picture 8–15 % over its time (`news/render.py`, `named_photo`: 1 + g·p,
      g = 0.03 × its seconds on screen, kept within 0.08–0.15), so the clip fading out is that much closer than its
      recipe says, and two clips of nearly the same view at two sizes fade into a ghost: a ring like a halo round a
      head (#209's first two renders, 1:16). The first width of the next clip = the last width of the one before ×

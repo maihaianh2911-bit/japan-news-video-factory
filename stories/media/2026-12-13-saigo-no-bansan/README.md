@@ -53,7 +53,7 @@ y 0.735.
 Mỗi đoạn bắt đầu đúng ở khung hình đoạn trước dừng khi hai đoạn quay cùng một chỗ trên tranh (09→10→11→12→13, 14→15,
 22→23, 24→25, 01→02): khi đoạn sau hiện dần lên đoạn trước (0,5 giây), hai khung hình lệch cỡ nhau thì hiện bóng đôi,
 lần dựng đầu thấy một vòng sáng như hào quang quanh đầu Chúa (1:16) và hình đôi ở bàn tay Giuđa (0:32). Khung hình còn tự
-phóng to 8–15 % mỗi ảnh "hold" theo thời gian nó đứng (`news/render.py`, `named_photo`), nên đoạn sau bắt đầu rộng hơn
-đúng chừng ấy (đuôi `-b`): bề rộng đầu = bề rộng cuối đoạn trước × (1 + 0,03·t₂·1,15·0,25/t₂) / (1 + 0,03·t₁·(1 + 0,21/t₁)),
+phóng to 8–15 % mỗi ảnh "hold" theo thời gian nó đứng (`news/render.py`, `named_photo`), nên đoạn sau bắt đầu gần hơn
+(hẹp hơn) đúng chừng ấy (đuôi `-b`): bề rộng đầu = bề rộng cuối đoạn trước × (1 + 0,03·t₂·1,15·0,25/t₂) / (1 + 0,03·t₁·(1 + 0,21/t₁)),
 t₁, t₂ là thời gian trên màn hình của hai ảnh (hệ số 0,03·t kẹp trong 0,08–0,15). Bản dựng lần hai, chỉ khớp khung hình mà
 chưa tính phần phóng to này, vẫn còn vòng sáng.
