@@ -6,10 +6,10 @@ Hệ thống sản xuất video dọc `1080 × 1920` bằng tiếng Nhật vận
 
 | Kênh | Nhãn Phiếu | Khung (`style`) | Định hướng nội dung & hình ảnh (Tệp Nhật 35–75+, 0% trùng lặp) |
 | :---: | :--- | :---: | :--- |
-| **1** | `1. 昭和の物語` | `magazine` | Vợ chồng, gia đình sao Shōwa & danh nhân Minh Trị–Shōwa; thỉnh thoảng Hoàng gia (`昭和の物語`, `皇室の物語`, `皇室秘話`). Nhạc sáo chủ kênh. |
+| **1** | `1. Hoàng gia Nhật & Thiên hoàng` | `magazine` | Hoàng gia Nhật (Shōwa & Reiwa) + Đối đầu/quyết định lịch sử xoay quanh Thiên hoàng thời Thế chiến 2 (ưu tiên xoay quanh Thiên hoàng trước, xung đột gắt). Nhạc sáo chủ kênh. |
 | **2** | `2. Khoa học Vũ trụ & Trái Đất` | `kagaku` | Vũ trụ, Hành tinh & Thiên văn kỳ thú (`宇宙と地球の衝撃科学`) — video `.mp4` & ảnh 4K Public Domain NASA/ESO không khung che + dải thông số mảnh. |
 | ~~3~~ | `3. Sao Nhật A (ĐÃ NGHỈ)` | — | **ĐÃ NGHỈ 14/12/2026** (ngoài Beta) — giữ bảng lịch sử trong `DA-LAM.md` để tra chống trùng. |
-| **4** | `4. Hoàng gia Nhật Reiwa` | `magazine` · `full` · `band` | Hoàng gia Nhật hiện đại (`Masako`, `Aiko`, `Akishino`) — cắt đoạn `≤ 5s` tắt tiếng từ `nguon-kenh-04` xen ảnh báo chí thật (hoặc ảnh thật máy tìm). |
+| **4** | `4. 昭和の物語` | `magazine` | Tình nghĩa vợ chồng, gia đình Sao giải trí Shōwa & Danh nhân dân sự Minh Trị – Shōwa (`昭和の物語`). Ảnh tư liệu/báo chí thật + nhạc sáo chủ kênh. |
 | **5** | `5. Cổ tích & Truyền thuyết` | `mukashi` | Góc khuất Đồng dao, Cổ tích bản gốc & Quái đàm dân gian (`昔ばなし裏録`) — ~70% tranh màu nước mực Tàu giấy Washi + ~30% tranh khắc/sách cổ bảo tàng không khung che. |
 | **6** | `6. Thế chiến 2` | `kiroku` | Hồ sơ Thế chiến 2 & Thời Shōwa (`1930–1975`) — phim tư liệu Public Domain + bản đồ chiến sự `tools/kiroku_zu.py` + ảnh tư liệu mở sáng ngay từ `0.0s`. |
 | **7** | `7. Tiền bạc & Chế độ` | `okane` | Lương hưu `年金`, Trợ cấp nhà nước không tự nộp là mất & Luật giấy tờ (`損しないお金と制度`) — ảnh giấy tờ/tiền yên thật + B-roll lộ 100% không khung che + dải tóm tắt mảnh. |

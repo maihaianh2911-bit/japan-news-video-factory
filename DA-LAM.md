@@ -30,13 +30,13 @@ Chỉ giữ lại để tra chống trùng cho Kênh 1 (`昭和の物語`).
 | 13/12/2026 | 梅宮辰夫と娘アンナ、父の墓前の結婚報告 | Umemiya Tatsuo cả đời phản đối người yêu của con gái ("Haga là cây cầu mục"), mất năm 2019 khi hai bố con chưa làm hòa; 2024 Anna ung thư vú giai đoạn 3, ra mộ bố ngày giỗ; 2025 cưới người chồng sau 10 ngày quen và dẫn anh ra mộ bố báo hỷ (kịch bản chủ kênh viết, ảnh tự tìm) | #211 | `2026-12-13-umemiya-anna` |
 | 14/12/2026 | 岡江久美子さんが亡くなって6年、夫・大和田獏の今 | 6 năm sau khi Okae Kumiko mất vì Covid (4/2020): tin nhắn cuối "非常に不安だ", Owada Baku chỉ được nhìn mặt vợ qua lớp nhựa trong ("お前は、死んでもきれいだな"), ôm tro cốt vợ về nhà; 2023 nói "深い穴"; nay 75 tuổi đứng bếp thay vợ, đăng món ăn lên Instagram (kịch bản Claude viết, chủ kênh duyệt, ảnh tự tìm) | #215 | `2026-12-14-okae-owada` |
 
-### Kênh 4 — Hoàng gia Nhật Reiwa (từ 14/12/2026) (1 video)
+### Kênh 4 — 昭和の物語 (từ tối 14/12/2026 — chuyển mảng Sao & Danh nhân Shōwa từ Kênh 1 sang) (1 video)
 
-Hoàng gia Nhật thời hiện đại (`Masako`, `Aiko`, `Akishino`), cắt đoạn `≤ 5s` tắt tiếng từ hộp `nguon-kenh-04` xen ảnh báo chí thật (hoặc tự dựng từ ảnh thật), khung `magazine` / `full` / `band`, dấu `皇室秘話` / `令和の皇室`. Trước khi viết, đọc cả bảng `昭和の物語 — kênh 1` và bảng `Gia đình Thiên hoàng Reiwa (ĐÃ DỪNG)` để không trùng chuyện.
+Tình nghĩa vợ chồng, gia đình của Sao giải trí Shōwa và chuyện thật của Danh nhân dân sự Minh Trị – Shōwa (`昭和の物語`), khung `magazine`, nhạc sáo chủ kênh. Trước khi viết, đọc cả bảng `Kênh 3 (ĐÃ DỪNG)`, `Chuyện đời sao Nhật (ĐÃ DỪNG)`, `Người nổi tiếng B (ĐÃ DỪNG)`, `Doanh nhân (ĐÃ DỪNG)` và 2 bài sao Shōwa đã làm ở bảng Kênh 1 (#201 Ishihara Yujiro, #214 Ueki Hitoshi) để không trùng chuyện.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
-| 14/12/2026 | 150年の前例を破り約3000万円のティアラ新調を辞退した愛子さまの決断 | Công chúa Aiko phá tiền lệ 150 năm, từ chối làm vương miện mới ~2.800 vạn yên tiền thuế giữa dịch Covid để mượn vương miện của cô ruột Kuroda Sayako | #219 | `2026-12-14-aiko-tiara-jitai` |
+| 14/12/2026 | 「骨にしてから世間に知らせろ」寅さん・渥美清が妻に託した最後の願い | Atsumi Kiyoshi (Tora-san) giấu bệnh ung thư đóng trọn tập 48, dặn vợ Masako hỏa táng thành tro cốt rồi mới báo tin sau 3 ngày, bia mộ ở Shinjuku chỉ khắc tên thật Tadokoro Yasuo | #218 | `2026-12-14-atsumi-kiyoshi` |
 
 #### Khoa học vũ trụ — trước là Kênh 4 (ĐÃ DỪNG 14/12/2026, không ghi video mới vào đây) (3 video)
 
@@ -146,16 +146,9 @@ Bí ẩn bản đồ & địa lý Nhật Bản / Châu Á (vùng đất bay `飛
 | 14/12/2026 | ムンク「叫び」の人は、実は叫んでいない | Tiếng thét của Munch: người bịt tai trước tiếng thét thiên nhiên, dòng bút chì 2021, vụ trộm 1994 | #217 | `2026-12-14-sakebi` |
 
 
-## 昭和の物語 — kênh 1 (từ 11/12/2026; trước là Hoàng gia Nhật trước Reiwa) (59 video)
+## Hoàng gia Nhật & Thiên hoàng — kênh 1 (cập nhật tối 14/12/2026; trước là Hoàng gia Nhật / 昭和の物語) (59 video)
 
-**Từ 11/12/2026** (chủ kênh: "gộp cả hai, làm 昭和の物語 đi"): kênh 1 là 昭和の物語. Gồm chuyện vợ chồng, gia đình của sao
-Shōwa; chuyện thật của người Nhật nổi tiếng thời Minh Trị–Shōwa (kiểu 「プロジェクトX」); thỉnh thoảng vẫn có hoàng gia.
-Dấu 昭和の物語. Luật ở mục "11/12/2026" đầu `CLAUDE.md`. Trước khi nhận một chuyện, đọc bảng này, bảng "Chuyện đời sao Nhật"
-và bảng "Kênh 3".
-
-**Từ 8/12/2026** (chủ kênh: "ko ép nữa, chỉ cần hay là đc"): kênh 1 không ép một loại. Chuyện tranh cãi, hậu trường Hoàng
-gia (dấu 皇室秘話) làm cho kênh 1 thì mở phiếu kênh 1 và ghi vào bảng này. Trước khi nhận một chuyện, đọc cả bảng
-"Hậu trường Hoàng gia Nhật" ở dưới: các video gần đây ở bảng đó chủ kênh đã đăng ở kênh 1.
+**Từ tối 14/12/2026**: Kênh 1 là kênh chủ lực RPM cao làm thuần **Hoàng gia Nhật (`Shōwa & Reiwa`) + Những cuộc đối đầu & quyết định lịch sử xoay quanh Thiên hoàng thời Thế chiến 2** (trước mắt **ưu tiên viết xoay quanh Thiên hoàng & Hoàng thất trước**, chỉ chọn chuyện có xung đột gắt / phản đòn / tình người mạnh; mảng Sao giải trí & Danh nhân dân sự `昭和の物語` đã chuyển hẳn sang **Kênh 4**). Dấu `皇室の物語`, `皇室秘話`, `令和の皇室`, `皇室の話題`. Trước khi viết, đọc bảng này, bảng `Hậu trường Hoàng gia Nhật (ĐÃ DỪNG)` và bảng `Gia đình Thiên hoàng Reiwa (ĐÃ DỪNG)` bên dưới.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -217,8 +210,8 @@ gia (dấu 皇室秘話) làm cho kênh 1 thì mở phiếu kênh 1 và ghi vào
 | 11/12/2026 | 石原裕次郎の妻・まき子が最期まで隠し通した病名 | Ishihara Yujiro sống sót ca mổ phình động mạch năm 1981 (tỷ lệ sống 3%); 1984 bị ung thư gan, vợ Makiko giấu đến cuối, ông cũng hiểu mà tin theo; ngày 5/5/1987 bà xin chồng nhập viện, ông mặc pyjama ra đi không ngoảnh lại; 17/7/1987 mất ở tuổi 52 sau khi gật đầu 2 lần với lời vợ (kịch bản bên kịch bản gửi, video đầu tiên của 昭和の物語; chủ kênh cho dài 83 giây) | #201 | `2026-12-11-yujiro-makiko` |
 | 11/12/2026 | 昭和天皇の聖断「私自身はいかになろうと、国民の生命を助けたい」 | Tháng 8/1945 trong hầm trú ẩn dưới Hoàng cung, hội nghị tối cao chia đôi 3–3; Thủ tướng Suzuki xin Thiên hoàng Chiêu Hòa phán quyết, ông lau nước mắt bằng găng tay trắng chọn kết thúc chiến tranh (10 và 14/8); tướng Anami: "kẻ nào không phục hãy bước qua xác ta"; trưa 15/8 lần đầu giọng Thiên hoàng vang trên radio (kịch bản bên viết kịch bản; khác #144 宮城事件; 82 giây, từ hôm nay không còn mức trần) | #205 | `2026-12-11-showa-seidan` |
 | 13/12/2026 | 終戦2日後、11歳の皇太子を連れ去ろうとした陸軍参謀 | Ngày 17/8/1945, hai ngày sau khi Nhật đầu hàng, hai trung tá tham mưu lục quân đến khách sạn Nanma ở Okunikkō, nơi Thái tử Akihito 11 tuổi sơ tán, đòi đưa Thái tử đi lập làm Thiên hoàng mới để đánh tiếp; một thiếu tá Sư đoàn Cận vệ đứng chắn: nếu thua, Thái tử sẽ thành "kẻ cầm đầu phản nghịch" và không bao giờ lên ngôi được; họ rút lui (kịch bản bên viết kịch bản; khác #144 宮城事件 và #205 聖断; 84 giây) | #206 | `2026-12-13-akihito-nanma` |
-| 14/12/2026 | 植木等の「スーダラ節」と、戦争中に投獄された僧侶の父 | Năm 1961 Ueki Hitoshi ngại hát "Sudara-bushi" ("biết vậy mà chẳng bỏ được"); người cha là sư Tetsujō, thời chiến dặn lính "hãy sống mà trở về", bị bắt theo Luật Trị an và ngồi tù gần 4 năm, khen câu hát thông với lời dạy của Thân Loan và bảo "chắc chắn sẽ nổi"; bài hát nổi khắp Nhật, Ueki mất năm 2007 ở tuổi 80 (kịch bản Claude viết theo lời chủ kênh, chủ kênh duyệt; 73 giây) | #214 | `2026-12-14-ueki-sudara` |
-| 14/12/2026 | 「骨にしてから世間に知らせろ」寅さん・渥美清が妻に託した最後の願い | Atsumi Kiyoshi (Tora-san) giấu bệnh ung thư đóng trọn tập 48, dặn vợ Masako hỏa táng thành tro cốt rồi mới báo tin sau 3 ngày, bia mộ ở Shinjuku chỉ khắc tên thật Tadokoro Yasuo | #218 | `2026-12-14-atsumi-kiyoshi` |
+| 14/12/2026 | 植木等の「スーダラ節」と、戦争中に投獄された僧侶の父 | Năm 1961 Ueki Hitoshi ngại hát "Sudara-bushi" ("biết vậy mà chẳng bỏ được"); người cha là sư Tetsujō, thời chiến dặn lính "hãy sống mà trở về", bị bắt theo Luật Trị an và ngồi tù gần 4 năm, khen câu hát thông với lời dạy của Thân Loan và bảo "chắc chắn sẽ nổi"; bài hát nổi khắp Nhật, Ueki mất năm 2007 ở tuổi 80 (làm trước khi chuyển `昭和の物語` sang Kênh 4) | #214 | `2026-12-14-ueki-sudara` |
+| 14/12/2026 | 150年の前例を破り約3000万円のティアラ新調を辞退した愛子さまの決断 | Công chúa Aiko phá tiền lệ 150 năm, từ chối làm vương miện mới ~3.000 vạn yên tiền thuế giữa dịch Covid để đội lại vương miện của cô ruột Kuroda Sayako | #219 | `2026-12-14-aiko-tiara-jitai` |
 
 ## Chuyện đời sao Nhật: gia đình sao đã mất, sao vượt biến cố (ĐÃ DỪNG 8/12/2026 — trước là kênh 3, không ghi video mới vào đây) (30 video)
 
