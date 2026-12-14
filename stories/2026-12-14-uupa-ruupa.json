@@ -1,7 +1,7 @@
 {
  "title": "足をなくしても骨ごと生えてくるウーパールーパーの秘密",
  "date": "2026-12-14",
- "stage": "find",
+ "stage": "render",
  "style": "ikimono",
  "kicker": "生き物の不思議",
  "keywords": [
@@ -30,15 +30,15 @@
    "label": "再生",
    "headline": "骨ごと生えてくる",
    "cut": "hard",
-   "why": "Mở bằng mặt ウーパールーパー hồng, mang đỏ, nhìn thẳng.",
+   "why": "Mở bằng ウーパールーパー hồng, mang đỏ, nét, nhìn vào khung.",
    "photo": [
     {
-     "pick": "4-1",
+     "pick": "31-6",
      "move": "push-in",
      "note": "ウーパールーパー",
      "focus": [
-      0.5,
-      0.5
+      0.42,
+      0.48
      ]
     }
    ],
@@ -99,7 +99,7 @@
     {
      "pick": "1-4",
      "move": "push-in",
-     "note": "メキシコサンショウウオ",
+     "note": "メキシコ サンショウウオ",
      "focus": [
       0.62,
       0.5
@@ -488,5 +488,6 @@
  "music": {
   "pick": "33-1",
   "volume": 0.7
- }
+ },
+ "review": "26/26"
 }

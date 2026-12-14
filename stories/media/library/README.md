@@ -26,6 +26,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [arimura-kasumi](arimura-kasumi/README.md) | 5 |
 | [astronaut](astronaut/README.md) | 1 |
 | [atsuta-jingu](atsuta-jingu/README.md) | 2 |
+| [axolotl](axolotl/README.md) | 6 |
 | [azai-nagamasa](azai-nagamasa/README.md) | 1 |
 | [bangkok](bangkok/README.md) | 3 |
 | [bhumibol](bhumibol/README.md) | 1 |
@@ -269,6 +270,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [utsuro-bune](utsuro-bune/README.md) | 4 |
 | [warehouse](warehouse/README.md) | 1 |
 | [watabe-ken](watabe-ken/README.md) | 5 |
+| [xochimilco](xochimilco/README.md) | 3 |
 | [yamanakako](yamanakako/README.md) | 1 |
 | [yamazaki-1582](yamazaki-1582/README.md) | 2 |
 | [yanase-takashi](yanase-takashi/README.md) | 5 |
