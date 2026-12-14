@@ -1,0 +1,126 @@
+{
+ "title": "ムンク「叫び」の人は、実は叫んでいない",
+ "date": "2026-12-14",
+ "stage": "find",
+ "issue": 217,
+ "style": "meiga",
+ "kicker": "名画の秘密",
+ "keywords": [
+  "叫んでいません",
+  "血のように赤く",
+  "耳をふさいで",
+  "黒い天使",
+  "狂人にしか描けない",
+  "2021年",
+  "1994年2月",
+  "50秒"
+ ],
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "voice": 2.4,
+ "fx": {
+  "motion": true,
+  "text": true,
+  "enhance": true
+ },
+ "searches": [
+  "Edvard Munch photograph 1889",
+  "Edvard Munch portrait photograph young 1890s",
+  "wiki:Self-Portrait with Cigarette",
+  "wiki:The Sick Child (Munch)",
+  "wiki:Death in the Sickroom",
+  "wiki:Nasjonalgalleriet",
+  "Ekeberg Oslo view fjord The Scream viewpoint",
+  "The Scream lithograph 1895 Munch",
+  "web:ムンク 叫び 1994年 盗難 国立美術館 => the old National Gallery building in Oslo where The Scream was stolen in 1994",
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3"
+ ],
+ "scenes": [
+  {
+   "label": "叫び",
+   "headline": "叫んでいない",
+   "lines": [
+    {
+     "text": "ムンクの「叫び」で、両手で顔をはさみ、口を開けたこの人は、実は、叫んでいません。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "ムンク",
+   "headline": "ムンク 1893年",
+   "lines": [
+    "描いたのは、ノルウェーの画家エドヴァルド・ムンク。1893年のことです。"
+   ]
+  },
+  {
+   "label": "夕暮れ",
+   "headline": "赤い空",
+   "lines": [
+    "ある夕暮れ、ムンクは二人の友人と、フィヨルドを見下ろす丘の道を歩いていました。",
+    "突然、空が、血のように赤く染まります。"
+   ]
+  },
+  {
+   "label": "友人",
+   "headline": "立ちつくす",
+   "lines": [
+    "友人たちはそのまま歩いていき、ムンクだけが、不安に震えて立ちつくしました。",
+    "そのとき、自然をつらぬく、果てしない叫びを聞いたと、彼は日記に書いています。"
+   ]
+  },
+  {
+   "label": "耳",
+   "headline": "耳をふさぐ",
+   "lines": [
+    "この人は、その叫びに、思わず両手で耳をふさいでいるのです。"
+   ]
+  },
+  {
+   "label": "家族",
+   "headline": "黒い天使",
+   "lines": [
+    "ムンクは子どものころ、母と姉を、同じ結核で亡くしています。",
+    "「病と狂気と死が、私のゆりかごを見守る黒い天使だった」。のちに、彼はそう書き残しました。"
+   ]
+  },
+  {
+   "label": "文字",
+   "headline": "鉛筆の文字",
+   "lines": [
+    "そしてこの絵の左上、赤い空の中には、肉眼ではほとんど見えない、鉛筆の小さな文字があります。",
+    "「狂人にしか描けない」。",
+    "長いあいだ、怒った客のいたずら書きだと思われてきました。"
+   ]
+  },
+  {
+   "label": "筆跡",
+   "headline": "本人の筆跡",
+   "lines": [
+    "ところが2021年、赤外線で調べた結果、ムンク本人の筆跡だとわかったのです。",
+    "1895年、この絵がオスロで初めて飾られたとき、ある医学生が、「この画家は心を病んでいる」と言い放ちました。",
+    "傷ついたムンクは、自分の手で、この一文を書きこんだのです。"
+   ]
+  },
+  {
+   "label": "盗難",
+   "headline": "1994年",
+   "lines": [
+    "1994年2月、リレハンメル冬季オリンピックの開会式の日。",
+    "二人の男が、はしごで美術館の窓を破り、わずか50秒で、この絵を盗み出しました。",
+    "残されていたのは、「手薄な警備に感謝する」と書かれた、一枚のメモでした。",
+    "絵は3か月後、オスロの南のホテルで、無傷のまま見つかります。"
+   ]
+  },
+  {
+   "label": "今",
+   "headline": "今も",
+   "lines": [
+    "130年以上たった今も、この人は赤い空の下で、耳をふさぎ続けています。"
+   ]
+  }
+ ]
+}
