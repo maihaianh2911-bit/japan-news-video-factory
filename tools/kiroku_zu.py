@@ -35,15 +35,19 @@ little more (a clip shorter than its place is slowed down).
      "plane", "colour": "#e2463a"}, {"label": "味方の戦闘機", "count": 0, "text": "0機"}]}
     or a count that falls to the few left (210 men set out, 11 came back): "icon": "person", "keep": 11,
     "keep_label": "生きて帰れた兵士", "keep_colour": "#dcb86c" in the row, and "fade": [1.6, 2.8] (seconds) and
-    "most": 48 (the largest icon pitch, 40 by default) in the spec.
+    "most": 48 (the largest icon pitch, 40 by default) in the spec. The icons: "plane", "person", "carrier" (an
+    aircraft carrier from the side: 4 carriers with "most": 240 stand in one row).
 
 A map's route is red; "route_colour": "#dcb86c" draws it in another colour (a march that came home). A map with
 "dash" and no "route" (a plan: the way meant to be made) draws its dashes in "dash_span" seconds (0.8 by default).
 
 The coastlines are Natural Earth's (public domain, naturalearthdata.com; 1:10m land and minor islands), cut to a
 region and thinned by the "land" command: tools/kiroku_zu/higashi-ajia.json holds East Asia and the western Pacific
-(98-160°E, 8-56°N: Japan, Korea, Manchuria, eastern China, Taiwan, the Philippines, the Marianas). Another region is
-made the same way from https://github.com/nvkelso/natural-earth-vector (geojson/ne_10m_land.geojson).
+(98-160°E, 8-56°N: Japan, Korea, Manchuria, eastern China, Taiwan, the Philippines, the Marianas);
+tools/kiroku_zu/taiheiyo.json the North Pacific across the date line (118-215°E, 5-72°N: Japan, Midway, Hawaii,
+the Aleutians), where a longitude east of 180° is written past 180 (Midway 182.63, Pearl Harbor 202.05: the rings of
+the western hemisphere were moved by 360° before the "land" command). Another region is made the same way from
+https://github.com/nvkelso/natural-earth-vector (geojson/ne_10m_land.geojson).
 """
 import json
 import math
@@ -521,11 +525,21 @@ def person(draw, x, y, size, fill):
     draw.rectangle((x + s * 0.08, y + s * 0.4, x + s * 0.46, y + s), fill=fill)
 
 
+def carrier(draw, x, y, size, fill):
+    """An aircraft carrier seen from the side, its bow to the right: the hull, the long flat deck, the island."""
+    s = size / 2
+    draw.polygon([(x - s, y - s * 0.06), (x + s, y - s * 0.06), (x + s * 0.86, y + s * 0.2),
+                  (x - s * 0.8, y + s * 0.2)], fill=fill)                                    # the hull
+    draw.rectangle((x - s * 1.02, y - s * 0.14, x + s * 1.04, y - s * 0.06), fill=fill)      # the flight deck
+    draw.rectangle((x + s * 0.28, y - s * 0.4, x + s * 0.46, y - s * 0.14), fill=fill)      # the island
+    draw.rectangle((x + s * 0.34, y - s * 0.56, x + s * 0.4, y - s * 0.4), fill=fill)       # its mast
+
+
 def hex_colour(value):
     return tuple(int(value[i:i + 2], 16) for i in (1, 3, 5))
 
 
-ICONS = {"plane": plane, "person": person}
+ICONS = {"plane": plane, "person": person, "carrier": carrier}
 
 
 def kazu(spec):

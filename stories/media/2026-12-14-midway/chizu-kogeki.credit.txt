@@ -1,0 +1,2 @@
+コードで描いた地図：6月5日未明のミッドウェー島攻撃（両艦隊の位置は概略。海岸線: Natural Earth, public domain）
+tools/kiroku_zu.py (chizu)

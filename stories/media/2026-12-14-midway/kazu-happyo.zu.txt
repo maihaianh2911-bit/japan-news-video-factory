@@ -1,0 +1,1 @@
+{"kind": "kazu", "seconds": 5.0, "most": 240, "fill": 1.4, "rows": [{"label": "本当に沈んだ日本の空母", "count": 4, "text": "4隻", "icon": "carrier", "colour": "#e2463a"}, {"label": "大本営の発表", "count": 1, "text": "1隻"}]}

@@ -1,0 +1,1 @@
+{"kind": "kazu", "seconds": 4.63, "fill": 2.0, "rows": [{"label": "日本の戦死者", "count": 3057, "text": "3057人", "icon": "person", "colour": "#e2463a"}, {"label": "アメリカの戦死者", "count": 307, "text": "約300人"}]}
