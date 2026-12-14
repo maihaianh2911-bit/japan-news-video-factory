@@ -34,7 +34,7 @@ Cắt video YouTube về sao Nhật, từ video chủ kênh gửi. Đọc cả b
 | 13/12/2026 | 梅宮辰夫と娘アンナ、父の墓前の結婚報告 | Umemiya Tatsuo cả đời phản đối người yêu của con gái ("Haga là cây cầu mục"), mất năm 2019 khi hai bố con chưa làm hòa; 2024 Anna ung thư vú giai đoạn 3, ra mộ bố ngày giỗ; 2025 cưới người chồng sau 10 ngày quen và dẫn anh ra mộ bố báo hỷ (kịch bản chủ kênh viết, ảnh tự tìm) | #211 | `2026-12-13-umemiya-anna` |
 | 14/12/2026 | 岡江久美子さんが亡くなって6年、夫・大和田獏の今 | 6 năm sau khi Okae Kumiko mất vì Covid (4/2020): tin nhắn cuối "非常に不安だ", Owada Baku chỉ được nhìn mặt vợ qua lớp nhựa trong ("お前は、死んでもきれいだな"), ôm tro cốt vợ về nhà; 2023 nói "深い穴"; nay 75 tuổi đứng bếp thay vợ, đăng món ăn lên Instagram (kịch bản Claude viết, chủ kênh duyệt, ảnh tự tìm) | #215 | `2026-12-14-okae-owada` |
 
-### Kênh 4 — Sao Nhật B (từ 8/12/2026) (2 video)
+### Kênh 4 — Sao Nhật B (từ 8/12/2026) (3 video)
 
 Từ 9/12/2026: khoa học vũ trụ (một hành tinh, mặt trăng hay cơn bão; con số so với Trái Đất), khung `uchu`, ảnh
 NASA/ESA (trước đó: cắt video sao Nhật, chưa làm video nào). Một thiên thể chỉ kể một lần.
@@ -47,6 +47,7 @@ kịch bản của chủ kênh, 67,6 giây, video mẫu của cách dựng "vẽ
 | --- | --- | --- | --- | --- |
 | 09/12/2026 | 地球そっくりの青い惑星に降る、溶けたガラスの雨（HD 189733b） | Hành tinh HD 189733b: xanh như Trái Đất nhìn từ xa, cách 64 năm ánh sáng, một năm hơn 2 ngày; một mặt khoảng 1000 độ, mặt kia tối mãi, gió 2000 m/giây, mưa thủy tinh nóng chảy bay ngang, khí trứng thối (kịch bản của chủ kênh, khung uchu, 83 giây) | #199 | `2026-12-09-hd189733b` |
 | 13/12/2026 | もし宇宙服を着て木星に飛び込んだら | Nhảy vào sao Mộc trong bộ đồ phi hành gia: không bao giờ chạm đất vì sao Mộc không có mặt đất; mây amoniac −150 độ, gió hơn 500 km/giờ, rồi tối đen, sét mạnh gấp hàng trăm lần Trái Đất; sau đó nóng dần, áp suất siết lại, ranh giới khí–lỏng biến mất; ở độ sâu 2 vạn km áp suất gấp 2 triệu lần, 1 vạn độ, hydro thành kim loại lỏng đẩy người lên, trôi mãi trong lòng hành tinh (kịch bản của chủ kênh, khung uchu, 20 đoạn vẽ bằng code, 67 giây) | #207 | `2026-12-13-mokusei-dive` |
+| 14/12/2026 | もし地球の回転が止まったら | Nếu Trái Đất ngừng quay: Tokyo đang quay hơn 1300 km/giờ, nhanh hơn âm thanh; khi mặt đất dừng, người, xe, nhà bị hất về phía đông, gió mạnh hơn mọi cơn bão, sóng thần khổng lồ; 1 ngày dài bằng 1 năm, Mặt Trời mọc ở phía tây và mất nửa năm để lặn ở phía đông; nước biển dồn về hai cực, quanh xích đạo lộ ra một lục địa khổng lồ bao quanh Trái Đất (Claude viết kịch bản, chủ kênh duyệt, khung uchu, 16 đoạn vẽ bằng code, mô hình biển của Esri 2010) | #216 | `2026-12-14-jiten-teishi` |
 
 ### Kênh 5 — Review hoạt hình A (từ 8/12/2026) (0 video)
 

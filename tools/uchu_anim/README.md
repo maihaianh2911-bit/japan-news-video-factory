@@ -119,7 +119,7 @@ mokusei-dive/*.credit.txt`.
 
 ## The composition `jiten` (issue #216, 14/12/2026: "What if the Earth stopped turning")
 
-Sixteen shots in `src/Jiten.tsx`, the Earth drawn by `src/world.ts`: the lit sphere of `earth.ts`, seen from any
+Sixteen shots of the Earth (and a seventeenth of a photograph) in `src/Jiten.tsx`, the Earth drawn by `src/world.ts`: the lit sphere of `earth.ts`, seen from any
 latitude (`WLook`: `lat`, `tilt`, `sunDir`), with two things more. **`cloudShift`** slides the clouds east over the
 ground (the air that goes on when the ground has stopped), and **`level`** (0 to 1) moves the sea from today's to
 where it settles without the spin: an equatorial continent all the way round between two polar oceans. Run
@@ -140,6 +140,11 @@ large), `fukurami2` and `nagareru1` (the Earth cut pole to pole, out of scale: t
 turning stops and the sea goes round, the rock standing out of it at the equator), `nagareru2` (on the globe, the sea
 leaving the equator for the poles), `tairiku` (the continent, a gold ring round it), `futatsu` (the view from over the
 north to under the south: the two seas), `saigo` (night on the plain, the Sun peeping up in the west, into black).
+A seventeenth, `nagedasu`, is a real photograph thrown east: it stands still (a slow push-in) until `nage.from`
+seconds, shakes, then is smeared and flung to the right faster and faster, white streaks racing across (`nage.iw`,
+`ih`, `ox`, `oy` place the photograph; a foot above the frame's is faded to black). #216 uses a street of houses and a
+car (`stories/media/2026-12-14-jiten-teishi/nagedasu-street.jpg`, enlarged with `python3 tools/upscale.py <it>
+tools/uchu_anim/public/jiten_street.jpg --long 3600`), thrown as the voice reaches 「すべてが音より速く」.
 Reusable: `Globe` (a `WLook` at a place and size), `pt`, `parallel`, `runs` and `Head` (a parallel or a meridian on the
 globe as a line with an arrowhead, its hidden part left out), `Section` (the cut Earth), `Plain` (a plain in perspective,
 drawn row by row from a map), `SkyGrad`, `SunDisc`, `Compass` (東 and 西 on the horizon). The clip credits:

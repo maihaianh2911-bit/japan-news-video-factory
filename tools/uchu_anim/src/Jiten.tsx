@@ -538,28 +538,40 @@ const Saigo: React.FC<P> = ({t, T, w}) => {
 
 // 5. everything is thrown east faster than sound: a photograph of a street (public/<photo>, kept beside the clip as its
 // source) shakes, then tears away to the right, smeared ever more along its way, white streaks racing over it
-const Nagedasu: React.FC<P & {photo: string}> = ({t, T, photo}) => {
-  const go = seg(t, 0.32, T - TAIL), x = 2300 * go * go, smear = mix(0, 70, Math.min(1, go * 2.2));
-  const shake = t < 0.4 ? 9 * Math.sin(t * 70) * seg(t, 0.05, 0.3) : 0;
+// The street thrown east: the photo stands still (a slow push-in) until `from`, shakes, then is smeared and flung to
+// the right (east) faster and faster, white streaks racing across. iw/ih: the photo's size on screen, ox/oy: its top
+// left corner before the throw (so that what matters sits between y 430 and 1200).
+type NageProps = {photo: string; from?: number; iw?: number; ih?: number; ox?: number; oy?: number};
+const Nagedasu: React.FC<P & NageProps> = ({t, T, photo, from = 0.32, iw = W * 2.2, ih = H, ox = -W * 0.9, oy = 0}) => {
+  const go = seg(t, from, T - TAIL), x = 2300 * go * go, smear = mix(0, 70, Math.min(1, go * 2.2));
+  const shake = t > from - 0.08 && t < from + 0.35 ? 9 * Math.sin(t * 70) * seg(t, from - 0.08, from + 0.1) * (1 - seg(t, from + 0.1, from + 0.35)) : 0;
+  const push = 1 + 0.05 * seg(t, 0, from);
   const rnd = random(31);
   const lines = Array.from({length: 26}, () => ({y: 300 + rnd() * 1000, len: 160 + rnd() * 420, ph: rnd(), w: 2 + rnd() * 5}));
+  const cx = W / 2, cy = H * 0.42;
   return (<>
     <svg width={W} height={H} style={{position: 'absolute'}}>
       <defs><filter id="mb" x="-50%" y="0" width="200%" height="100%"><feGaussianBlur stdDeviation={`${smear} 0`} /></filter></defs>
-      <image href={staticFile(photo)} x={-W * 0.9 + x + shake} y={shake * 0.6} width={W * 2.2} height={H} preserveAspectRatio="xMidYMid slice"
-        filter={smear > 0.5 ? 'url(#mb)' : undefined} />
+      <g transform={`translate(${cx} ${cy}) scale(${push}) translate(${-cx} ${-cy})`}>
+        <image href={staticFile(photo)} x={ox + x + shake} y={oy + shake * 0.6} width={iw} height={ih} preserveAspectRatio="none"
+          filter={smear > 0.5 ? 'url(#mb)' : undefined} />
+      </g>
+      <defs><linearGradient id="nfoot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#000" stopOpacity="0" />
+        <stop offset="1" stopColor="#000" stopOpacity="1" /></linearGradient></defs>
+      {oy + ih < H + 2 && <rect x={0} y={oy + ih - 300} width={W} height={300} fill="url(#nfoot)" />}
+      {oy + ih < H + 2 && <rect x={0} y={oy + ih - 1} width={W} height={H} fill="#000" />}
       {lines.map((l, i) => {
         const lx = ((l.ph * 1600 + t * 2600 * mix(0.8, 1.3, l.ph)) % 1800) - 400;
         return <line key={i} x1={lx} y1={l.y} x2={lx + l.len} y2={l.y} stroke="#fff" strokeWidth={l.w} strokeLinecap="round"
-          opacity={0.75 * ease(seg(t, 0.35, 0.7)) * (1 - ease(seg(t, T - TAIL - 0.02, T - 0.18)))} />;
+          opacity={0.75 * ease(seg(t, from + 0.03, from + 0.38)) * (1 - ease(seg(t, T - TAIL - 0.02, T - 0.18)))} />;
       })}
     </svg>
     <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.55) 100%)'}} />
   </>);
 };
 
-export type JitenProps = {shot: string; seconds: number; photo?: string};
-export const Jiten: React.FC<JitenProps> = ({shot, photo}) => {
+export type JitenProps = {shot: string; seconds: number; photo?: string; nage?: Omit<NageProps, 'photo'>};
+export const Jiten: React.FC<JitenProps> = ({shot, photo, nage}) => {
   const frame = useCurrentFrame();
   const {fps, durationInFrames} = useVideoConfig();
   const [w, setW] = useState<World | null>(null);
@@ -571,7 +583,7 @@ export const Jiten: React.FC<JitenProps> = ({shot, photo}) => {
     nagareru2: Nagareru2, tairiku: Tairiku, futatsu: Futatsu, saigo: Saigo};
   const Shot = shots[shot] ?? Kaiten;
   if (shot === 'nagedasu') return (
-    <AbsoluteFill style={{backgroundColor: '#000'}}>{p && <Nagedasu {...p} photo={photo ?? 'jiten_street.jpg'} />}</AbsoluteFill>
+    <AbsoluteFill style={{backgroundColor: '#000'}}>{p && <Nagedasu {...p} {...nage} photo={photo ?? 'jiten_street.jpg'} />}</AbsoluteFill>
   );
   return (
     <AbsoluteFill style={{backgroundColor: '#000'}}>
