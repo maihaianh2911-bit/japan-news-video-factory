@@ -1,0 +1,215 @@
+{
+ "title": "ミッドウェー海戦：日本海軍はなぜ1日で空母4隻を失ったのか",
+ "date": "2026-12-14",
+ "stage": "find",
+ "issue": 212,
+ "style": "kiroku",
+ "kicker": "太平洋戦争の転換点",
+ "masthead": "ミッドウェー海戦",
+ "keywords": [
+  "空母4隻",
+  "嘘の電報",
+  "72時間",
+  "15機",
+  "6分",
+  "3000人"
+ ],
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "voice": 2.4,
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true,
+  "gentle": true,
+  "window": true
+ },
+ "searches": [
+  "wiki:ミッドウェー海戦",
+  "wiki:山本五十六",
+  "wiki:南雲忠一",
+  "wiki:山口多聞",
+  "wiki:赤城 (空母)",
+  "wiki:加賀 (空母)",
+  "wiki:蒼龍 (空母)",
+  "wiki:飛龍 (空母)",
+  "wiki:ヨークタウン (CV-5)",
+  "wiki:真珠湾攻撃",
+  "wiki:ミッドウェー島",
+  "wiki:Joseph Rochefort",
+  "wiki:Station HYPO",
+  "wiki:SBD (航空機)",
+  "wiki:TBD (航空機)",
+  "wiki:零式艦上戦闘機",
+  "wiki:George H. Gay Jr.",
+  "wiki:友永丈市",
+  "wiki:大本営発表",
+  "wiki:九七式艦上攻撃機",
+  "wiki:珊瑚海海戦",
+  "wiki:エンタープライズ (CV-6)",
+  "wiki:ホーネット (CV-8)",
+  "wiki:VT-8",
+  "wiki:利根 (重巡洋艦)",
+  "web:ミッドウェー海戦 飛龍 炎上 写真 => a burning aircraft carrier at sea seen from above, old photograph",
+  "web:ミッドウェー島 1942 燃料タンク 炎上 => black smoke rising from burning fuel tanks on a flat island, 1942 photograph",
+  "web:ヨークタウン 乾ドック 1942 修理 => an aircraft carrier in a dry dock under repair, 1942 photograph",
+  "web:Battle of Midway Yorktown hit listing => an aircraft carrier listing with smoke after being hit, 1942 photograph",
+  "web:VT-8 Devastator Hornet June 1942 => torpedo bombers on the deck of an aircraft carrier, 1942 photograph",
+  "web:蒼龍 B-17 爆撃 回避 ミッドウェー => a Japanese aircraft carrier turning in circles under bombing, seen from high above",
+  "web:将棋盤 駒 対局 古い => a wooden shogi board with pieces on it",
+  "web:大本営発表 ミッドウェー 新聞 1942 => an old Japanese newspaper front page with large headlines",
+  "web:戦時中 ラジオ 聞く 家族 昭和 => a Japanese family listening to a radio, old photograph",
+  "web:空母赤城 写真 => a Japanese aircraft carrier at sea, old black and white photograph",
+  "web:日本海軍 通信兵 無線 昭和 => a Japanese navy radio operator with headphones, old photograph",
+  "web:Rochefort Station Hypo codebreakers 1942 => men working at desks with papers in a basement office, old photograph",
+  "web:Midway atoll 1941 aerial photograph => aerial view of a small atoll island with an airfield",
+  "web:Midway Sand Island 1942 base => buildings and water tanks on a sandy island, 1942 photograph",
+  "web:真珠湾攻撃 零戦 発艦 1941 => a fighter plane taking off from an aircraft carrier deck, 1941 photograph",
+  "web:Kaga wreck 2019 Petrel seabed => an underwater wreck of a ship on the deep sea floor",
+  "web:南雲忠一 中将 写真 => portrait of a Japanese admiral in uniform, old photograph",
+  "web:山本五十六 写真 軍服 => portrait of a Japanese admiral in white uniform, old photograph",
+  "web:山口多聞 少将 写真 => portrait of a Japanese naval officer, old photograph",
+  "web:Dauntless dive bombers Midway 1942 => dive bomber planes flying over the sea, 1942 photograph",
+  "web:零戦 飛行 写真 1942 => a Japanese Zero fighter plane flying, old photograph",
+  "web:九一式航空魚雷 展示 => an aerial torpedo on display in a museum",
+  "web:250キロ爆弾 海軍 展示 => an old aerial bomb on display in a museum",
+  "web:George Gay Midway survivor 1942 => portrait of a young American navy pilot, old photograph",
+  "web:Battle of Midway torpedo plane attack 1942 => a torpedo bomber plane flying low over the sea toward a ship",
+  "web:零式水上偵察機 写真 => a Japanese seaplane with floats flying, old photograph",
+  "web:珊瑚海海戦 ヨークタウン 被弾 => an aircraft carrier under attack at sea, 1942 photograph",
+  "web:Yorktown repair Pearl Harbor May 1942 workers => workers repairing a warship in a dry dock, 1942 photograph",
+  "web:Midway memorial Japanese carriers sunk => a memorial monument by the sea",
+  "web:旗艦大和 1942 柱島 => a large battleship at anchor in a bay, old photograph",
+  "web:ミッドウェー海戦 飛龍 反撃 ヨークタウン 魚雷 => an aircraft carrier hit by a torpedo with a tall plume of water, 1942 photograph",
+  "web:空母 格納庫 艦上攻撃機 日本海軍 => planes parked inside the hangar of an aircraft carrier, old photograph",
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3"
+ ],
+ "music": {
+  "pick": "58-1",
+  "volume": 0.7
+ },
+ "scenes": [
+  {
+   "label": "空母4隻",
+   "era": "1942",
+   "headline": "なぜ無敵の機動部隊は、\n1日で消えたのか",
+   "lines": [
+    "1942年6月、日本海軍は、たった1日で、空母4隻を失いました。",
+    "真珠湾を攻撃した6隻のうちの、4隻です。",
+    "その始まりは、アメリカが流した、1本の嘘の電報でした。"
+   ]
+  },
+  {
+   "label": "作戦",
+   "era": "1942年5月",
+   "lines": [
+    "連合艦隊司令長官の山本五十六は、ハワイの北西にある小さな島、ミッドウェーを攻めて、アメリカの空母をおびき出すつもりでした。"
+   ]
+  },
+  {
+   "label": "暗号",
+   "era": "1942年5月",
+   "lines": [
+    "ところがアメリカは、日本の暗号を、すでに少しずつ読み解いていました。",
+    "次の攻撃目標は「AF」。けれど、AFがどこを指すのかが分かりません。"
+   ]
+  },
+  {
+   "label": "偽の電報",
+   "era": "1942年5月",
+   "lines": [
+    "そこでミッドウェーの基地に、「真水を作る装置が壊れた」という電報を、暗号を使わずに打たせます。",
+    "まもなく日本側の暗号電報に、「AFは真水が不足」という一文が現れました。"
+   ]
+  },
+  {
+   "label": "ヨークタウン",
+   "era": "1942年5月",
+   "lines": [
+    "待ち伏せが決まりました。",
+    "珊瑚海の戦いで傷ついた空母ヨークタウンも、72時間、不眠不休の修理で、出撃に間に合います。",
+    "艦には、修理工が乗ったままでした。"
+   ],
+   "value": "72時間",
+   "evidence": "ヨークタウンの修理"
+  },
+  {
+   "label": "6月5日",
+   "era": "1942年6月5日",
+   "lines": [
+    "6月5日の未明、日本の108機が、ミッドウェー島を攻撃します。",
+    "隊長の打電は、「第二次攻撃の要あり」。"
+   ]
+  },
+  {
+   "label": "積み替え",
+   "era": "6月5日",
+   "lines": [
+    {
+     "text": "南雲忠一中将は、艦に残していた攻撃機の魚雷を、島を攻める爆弾に積み替えさせました。",
+     "say": "なぐもちゅういちちゅうじょうは、かんにのこしていたこうげききのぎょらいを、しまをせめるばくだんにつみかえさせました。"
+    },
+    "その最中、偵察機から、敵の艦隊を見つけたという知らせが届きます。",
+    "南雲は、ふたたび魚雷への積み替えを命じました。"
+   ]
+  },
+  {
+   "label": "雷撃機",
+   "era": "6月5日",
+   "lines": [
+    "アメリカの空母から最初に飛んできたのは、雷撃機でした。",
+    "ある部隊は15機すべてが撃ち落とされ、生き残ったのは、たった1人です。"
+   ]
+  },
+  {
+   "label": "急降下爆撃",
+   "era": "6月5日",
+   "lines": [
+    "しかし、零戦が低く飛ぶ雷撃機に引きつけられている間に、はるか上空から、急降下爆撃機が現れます。",
+    {
+     "text": "わずか6分ほどで、赤城、加賀、蒼龍の3隻が、炎に包まれました。",
+     "say": "わずかろっぷんほどで、あかぎ、かが、そうりゅうのさんせきが、ほのおにつつまれました。"
+    }
+   ],
+   "value": "約6分",
+   "evidence": "3隻が炎に包まれるまで"
+  },
+  {
+   "label": "将棋",
+   "era": "6月5日",
+   "lines": [
+    "報告を受けた山本五十六は、将棋を指しながら、「ほう、またやられたか」とつぶやき、そのまま将棋を続けました。"
+   ]
+  },
+  {
+   "label": "飛龍",
+   "era": "6月5日",
+   "lines": [
+    "残る飛龍は反撃し、ヨークタウンを戦えなくしますが、その日の午後、飛龍も爆弾4発を浴びました。",
+    "司令官の山口多聞は、艦と運命を共にします。"
+   ]
+  },
+  {
+   "label": "損害",
+   "era": "1942年6月",
+   "lines": [
+    "日本が失ったのは、空母4隻、航空機248機、そして3000人を超える命。",
+    "アメリカの戦死者は、およそ300人でした。"
+   ]
+  },
+  {
+   "label": "大本営発表",
+   "era": "1942年6月10日",
+   "lines": [
+    "5日後、大本営は国民に発表します。",
+    "「敵の空母2隻を撃沈。わが方が失った空母は、1隻」。",
+    "4隻すべてが沈んだことを国民が知ったのは、戦争が終わってからのことでした。"
+   ]
+  }
+ ]
+}
