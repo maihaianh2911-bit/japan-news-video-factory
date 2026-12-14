@@ -155,6 +155,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [meiji-tetsudo](meiji-tetsudo/README.md) | 2 |
 | [michiko](michiko/README.md) | 10 |
 | [michiko-sayako](michiko-sayako/README.md) | 5 |
+| [midway-1942](midway-1942/README.md) | 33 |
 | [miura-kihara](miura-kihara/README.md) | 9 |
 | [miwayama](miwayama/README.md) | 3 |
 | [miyajima](miyajima/README.md) | 5 |
