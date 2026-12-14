@@ -4,6 +4,7 @@ import {Ame} from './Ame';
 import {Kaze} from './Kaze';
 import {Katagawa} from './Katagawa';
 import {Kidou} from './Kidou';
+import {Jiten, JitenProps} from './Jiten';
 import {Mokusei, MokuseiProps} from './Mokusei';
 import {Taiyo, TaiyoProps} from './Taiyo';
 
@@ -33,6 +34,11 @@ export const Root: React.FC = () => (
         cut out of NASA's photograph (prep_jupiter.py), one clip a `shot`: --props='{"shot": "kumo", "seconds": 2.6}' */}
     <Composition id="mokusei" component={Mokusei} fps={30} width={1080} height={1920} durationInFrames={90}
       defaultProps={{shot: 'tobikomu', seconds: 3} as MokuseiProps}
+      calculateMetadata={({props}) => ({durationInFrames: Math.round(Math.min(5, props.seconds) * 30)})} />
+    {/* "what if the Earth stopped turning" (issue #216, 14/12/2026): the Earth of earth.ts seen from any latitude, its
+        clouds sliding over a stopped ground and its sea settling into two polar oceans (world.ts, prep_jiten.py) */}
+    <Composition id="jiten" component={Jiten} fps={30} width={1080} height={1920} durationInFrames={90}
+      defaultProps={{shot: 'kaiten', seconds: 3} as JitenProps}
       calculateMetadata={({props}) => ({durationInFrames: Math.round(Math.min(5, props.seconds) * 30)})} />
   </>
 );

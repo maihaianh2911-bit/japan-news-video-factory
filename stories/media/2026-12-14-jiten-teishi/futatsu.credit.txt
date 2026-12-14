@@ -1,0 +1,9 @@
+NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）と地形データをもとにコードで描いた動き（Remotion）
+https://commons.wikimedia.org/wiki/File:Blue_Marble_Next_Generation_%2B_topography_%2B_bathymetry.jpg
+https://commons.wikimedia.org/wiki/File:Earth%27s_City_Lights_by_DMSP,_1994-1995_(large).jpg
+雲の模様: three.js examples/textures/planets/earth_clouds_1024.png（mrdoob/three.js, MIT License）
+地形データ: Terrain Tiles（Mapzen／AWS Open Data。海底は ETOPO1: NOAA NCEI、陸は SRTM: NASA ほか）
+https://registry.opendata.aws/terrain-tiles/
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+海の移り方は Esri のモデル（2010年、Witold Fraczek「Mean Sea Level, GPS, and the Geoid」）をもとにした概略: 赤道のふくらみ（約21km）は岩盤に残り、海面だけが球に戻ると仮定（tools/uchu_anim/prep_jiten.py）
+tools/uchu_anim (jiten: futatsu)

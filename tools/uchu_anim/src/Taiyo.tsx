@@ -11,13 +11,13 @@ import {HALO, Look, Maps, clamp, drawEarth, ease, loadMaps, mix, seg} from './ea
 // fades in over it (news/render.py, PHOTO_FADE): a shorter clip is slowed down, and its end is seen only under that
 // fade. So what a clip tells is over half a second before its end (`T - TAIL`), and its figures fade out there, or
 // they show through the next picture. The first half second of a clip fades in over the picture before it.
-const TAIL = 0.5;
+export const TAIL = 0.5;
 // words and figures drawn in a clip: in after the fade from the picture before, out before the next one shows
-const shown = (t: number, T: number, late = 0.2) => ease(seg(t, late, late + 0.3)) * (1 - ease(seg(t, T - TAIL - 0.02, T - 0.18)));
+export const shown = (t: number, T: number, late = 0.2) => ease(seg(t, late, late + 0.3)) * (1 - ease(seg(t, T - TAIL - 0.02, T - 0.18)));
 
-const RED = '#ff3b3b';
-const glow = '0 0 14px rgba(0,0,12,0.95), 0 0 30px rgba(0,0,12,0.85), 0 4px 6px rgba(0,0,0,0.9)';
-const FACE: React.CSSProperties = {fontFamily: 'Mincho', fontWeight: 800, color: '#fff', textShadow: glow};
+export const RED = '#ff3b3b';
+export const glow = '0 0 14px rgba(0,0,12,0.95), 0 0 30px rgba(0,0,12,0.85), 0 4px 6px rgba(0,0,0,0.9)';
+export const FACE: React.CSSProperties = {fontFamily: 'Mincho', fontWeight: 800, color: '#fff', textShadow: glow};
 
 const Earth: React.FC<{maps: Maps; cx: number; cy: number; R: number; look: Look; opacity?: number}> =
   ({maps, cx, cy, R, look, opacity = 1}) => {
@@ -29,12 +29,12 @@ const Earth: React.FC<{maps: Maps; cx: number; cy: number; R: number; look: Look
   };
 
 // the Sun as a glow around (x, y); `size` is the width of the whole glow
-const Sun: React.FC<{x: number; y: number; size: number; opacity?: number}> = ({x, y, size, opacity = 1}) => (
+export const Sun: React.FC<{x: number; y: number; size: number; opacity?: number}> = ({x, y, size, opacity = 1}) => (
   <div style={{position: 'absolute', left: x - size / 2, top: y - size / 2, width: size, height: size, opacity,
     background: 'radial-gradient(circle closest-side, rgba(255,250,235,1) 0%, rgba(255,226,160,0.9) 12%, rgba(255,170,70,0.42) 33%, rgba(255,120,40,0.12) 64%, rgba(255,120,40,0) 96%)'}} />
 );
 
-const Stars: React.FC<{bright?: number; dx?: number; scale?: number}> = ({bright = 1, dx = 0, scale = 1}) => (
+export const Stars: React.FC<{bright?: number; dx?: number; scale?: number}> = ({bright = 1, dx = 0, scale = 1}) => (
   <div style={{position: 'absolute', inset: 0, filter: `brightness(${bright})`, transform: `translateX(${dx}px)`}}><Sky scale={scale} /></div>
 );
 

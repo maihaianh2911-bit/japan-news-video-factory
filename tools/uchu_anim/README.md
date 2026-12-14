@@ -117,6 +117,34 @@ fall into a gas giant or a star: `Astro` (the cut-out at a place, size and angle
 `Fog`, `Glow`, `Bolt` (lightning), `Streaks`, `Molecules`, `Sea`. The clip credits: `stories/media/2026-12-13-
 mokusei-dive/*.credit.txt`.
 
+## The composition `jiten` (issue #216, 14/12/2026: "What if the Earth stopped turning")
+
+Sixteen shots in `src/Jiten.tsx`, the Earth drawn by `src/world.ts`: the lit sphere of `earth.ts`, seen from any
+latitude (`WLook`: `lat`, `tilt`, `sunDir`), with two things more. **`cloudShift`** slides the clouds east over the
+ground (the air that goes on when the ground has stopped), and **`level`** (0 to 1) moves the sea from today's to
+where it settles without the spin: an equatorial continent all the way round between two polar oceans. Run
+`python3 -I tools/uchu_anim/prep_jiten.py <folder>` once: it downloads the Terrain Tiles of Mapzen (AWS Open Data, zoom
+3, 64 tiles, 5 MB, into `<folder>`), and writes `earth_elev.png` (the height of the ground and of the sea floor,
+metres + 11000 in the red and green bytes), `earth_seabed.jpg` (the bare sea floor, hillshaded sand) and
+`earth_tomaru.jpg` (the end state, only to look at), here and in `public/`. The sea of the model is Esri's (2010,
+Witold Fraczek): the rock keeps its bulge of 21.4 km and the sea becomes a sphere of the same volume, −9.7 km at the
+equator, +11.7 km at the poles (the docstring of `prep_jiten.py` says why this and not the stricter 11 km).
+
+The shots: `kaiten` and `tomaru` (the hook: the Earth turning fast in a ring of arrows; ピタリ, 0.62 s into `tomaru`, it
+stops dead, jolts, a ring of shock runs out, the arrows turn red; both above y 960), `tokyo` (close on Japan, Tokyo
+carried east on its parallel), `kansei` (the ground stops, the clouds race on, 「地面は停止」), `kuuki` (winds round the
+still Earth), `shizuka` (the storm thinning, the day line fixed), `ichinen` (the Earth once round the Sun, a marked
+place in daylight once: 「1日＝24時間」 struck out for 「1年」), `nishi` and `yokogiru` (a dry plain facing south: the Sun up
+in the west, then over the sky to the east as 1–6か月 counts), `fukurami1` (the globe spinning, its bulge drawn far too
+large), `fukurami2` and `nagareru1` (the Earth cut pole to pole, out of scale: the sea gathers at the equator; the
+turning stops and the sea goes round, the rock standing out of it at the equator), `nagareru2` (on the globe, the sea
+leaving the equator for the poles), `tairiku` (the continent, a gold ring round it), `futatsu` (the view from over the
+north to under the south: the two seas), `saigo` (night on the plain, the Sun peeping up in the west, into black).
+Reusable: `Globe` (a `WLook` at a place and size), `pt`, `parallel`, `runs` and `Head` (a parallel or a meridian on the
+globe as a line with an arrowhead, its hidden part left out), `Section` (the cut Earth), `Plain` (a plain in perspective,
+drawn row by row from a map), `SkyGrad`, `SunDisc`, `Compass` (東 and 西 on the horizon). The clip credits:
+`stories/media/2026-12-14-jiten-teishi/*.credit.txt`.
+
 ## The older compositions (issue #199, a planet of another star)
 
 `kidou` (the camera draws back from the planet to its star and the orbit), `katagawa` (one face always to the star),

@@ -1,0 +1,382 @@
+{
+ "title": "もし地球の回転が止まったら",
+ "date": "2026-12-14",
+ "stage": "find",
+ "issue": 216,
+ "style": "uchu",
+ "kicker": "もしもの宇宙",
+ "keywords": [
+  "ピタリと止まったら",
+  "猛スピード",
+  "時速1300キロ以上",
+  "音よりも速い",
+  "東へ投げ出され",
+  "どんな台風よりも",
+  "巨大な津波",
+  "1年",
+  "西からのぼり",
+  "焼けつく",
+  "凍りつき",
+  "北と南の極",
+  "巨大な大陸",
+  "二つの大きな海",
+  "たった一度だけ"
+ ],
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "voice": 2.4,
+ "fx": {
+  "motion": true,
+  "depth": true,
+  "text": true,
+  "face": true,
+  "enhance": true
+ },
+ "searches": [
+  "file:stories/media/library/earth/jet-vapor-cone.jpg",
+  "file:stories/media/library/earth/2004-cyclone-catarina-iss.jpg",
+  "file:stories/media/library/earth/blue-marble-1972.jpg",
+  "wiki:渋谷スクランブル交差点",
+  "web:渋谷 スクランブル交差点 俯瞰 人混み => a huge crowd of people crossing a street seen from above",
+  "web:星の軌跡 日周運動 長時間露光 => circular star trails around the pole star over a landscape at night",
+  "Star trails over landscape long exposure",
+  "wiki:竜巻",
+  "web:巨大竜巻 平原 => a huge tornado touching down over open farmland",
+  "web:荒れた海 大しけ 巨大なうねり => huge stormy ocean waves on the open sea",
+  "web:巨大な波 防波堤 嵐 => a huge storm wave crashing over a coastal seawall",
+  "wiki:デスバレー国立公園",
+  "web:ひび割れた大地 砂漠 灼熱 => cracked dry desert ground under a blazing sun",
+  "web:南極 極夜 星空 雪原 => a frozen snowy landscape at night under a starry sky",
+  "wiki:極夜",
+  "wiki:アラル海",
+  "web:アラル海 船の墓場 干上がった => rusting ships stranded on the dry bed of the Aral Sea",
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3",
+  "file:stories/media/2026-12-14-jiten-teishi/kaiten.mp4",
+  "file:stories/media/2026-12-14-jiten-teishi/tomaru.mp4",
+  "file:stories/media/2026-12-14-jiten-teishi/tokyo.mp4",
+  "file:stories/media/2026-12-14-jiten-teishi/kansei.mp4",
+  "file:stories/media/2026-12-14-jiten-teishi/kuuki.mp4",
+  "file:stories/media/2026-12-14-jiten-teishi/shizuka.mp4",
+  "file:stories/media/2026-12-14-jiten-teishi/ichinen.mp4",
+  "file:stories/media/2026-12-14-jiten-teishi/nishi.mp4",
+  "file:stories/media/2026-12-14-jiten-teishi/yokogiru.mp4",
+  "file:stories/media/2026-12-14-jiten-teishi/fukurami1.mp4",
+  "file:stories/media/2026-12-14-jiten-teishi/fukurami2.mp4",
+  "file:stories/media/2026-12-14-jiten-teishi/nagareru1.mp4",
+  "file:stories/media/2026-12-14-jiten-teishi/nagareru2.mp4",
+  "file:stories/media/2026-12-14-jiten-teishi/tairiku.mp4",
+  "file:stories/media/2026-12-14-jiten-teishi/futatsu.mp4",
+  "file:stories/media/2026-12-14-jiten-teishi/saigo.mp4",
+  "web:東京 住宅街 通り 人 車 => a Japanese residential street with houses, parked cars and people walking",
+  "Tornado NOAA photo library",
+  "Aral Sea ship cemetery Moynaq",
+  "Death Valley mud cracks",
+  "South Pole station winter night stars",
+  "Storm waves crashing seawall",
+  "web:東京 下町 商店街 人 自転車 車 => a busy Tokyo shopping street with people, bicycles and cars"
+ ],
+ "music": {
+  "pick": "18-1",
+  "volume": 0.7
+ },
+ "scenes": [
+  {
+   "label": "停止",
+   "headline": "地球の回転が止まったら",
+   "lines": [
+    {
+     "text": "もし今この瞬間、地球の回転が、",
+     "quote": true
+    },
+    {
+     "text": "ピタリと止まったら…。",
+     "quote": true
+    }
+   ],
+   "photo": [
+    {
+     "pick": "19-1",
+     "note": "地球の自転",
+     "move": "hold"
+    },
+    {
+     "pick": "20-1",
+     "note": "ピタリと停止",
+     "move": "hold"
+    }
+   ]
+  },
+  {
+   "label": "気づかない",
+   "headline": "猛スピードで回る地球",
+   "lines": [
+    "私たちは気づいていませんが、",
+    "地球は猛スピードで回っています。"
+   ],
+   "photo": [
+    {
+     "pick": "5-1",
+     "note": "気づかない私たち",
+     "move": "push-in"
+    },
+    {
+     "pick": "7-1",
+     "note": "回り続ける地球",
+     "move": "push-in"
+    }
+   ]
+  },
+  {
+   "label": "東京",
+   "headline": "東京でも時速1300キロ",
+   "lines": [
+    "東京でも、時速1300キロ以上。",
+    "音よりも速いスピードです。"
+   ],
+   "photo": [
+    {
+     "pick": "21-1",
+     "note": "東京 時速1300km超",
+     "move": "hold"
+    },
+    {
+     "pick": "1-1",
+     "note": "音速を超える速さ",
+     "move": "push-in"
+    }
+   ]
+  },
+  {
+   "label": "慣性",
+   "headline": "上にあるものは止まらない",
+   "cut": "hard",
+   "lines": [
+    "地面が止まっても、",
+    "その上にあるものは止まりません。"
+   ],
+   "photo": [
+    {
+     "pick": "22-1",
+     "note": "止まらないもの",
+     "move": "hold"
+    }
+   ]
+  },
+  {
+   "label": "投げ出される",
+   "headline": "東へ投げ出される",
+   "lines": [
+    "人も、車も、家も、",
+    "すべてが音より速く、東へ投げ出されます。"
+   ],
+   "photo": [
+    {
+     "pick": "35-1",
+     "note": "人も車も家も",
+     "move": "push-in"
+    }
+   ]
+  },
+  {
+   "label": "風",
+   "headline": "台風よりも強い風",
+   "lines": [
+    "空気も同じです。",
+    "地球じゅうを、どんな台風よりもはるかに強い風が吹き荒れ、",
+    "森も街も削り取っていきます。"
+   ],
+   "photo": [
+    {
+     "pick": "23-1",
+     "note": "空気も止まらない",
+     "move": "hold"
+    },
+    {
+     "pick": "2-1",
+     "note": "どんな台風よりも強い風",
+     "move": "push-in"
+    },
+    {
+     "pick": "9-1",
+     "note": "森も街も削られる",
+     "move": "push-in"
+    }
+   ]
+  },
+  {
+   "label": "津波",
+   "headline": "巨大な津波",
+   "lines": [
+    "海の水は東へなだれ込み、",
+    "陸をのみ込む巨大な津波になります。"
+   ],
+   "photo": [
+    {
+     "pick": "10-1",
+     "note": "東へなだれ込む海",
+     "move": "push-in"
+    },
+    {
+     "pick": "11-1",
+     "note": "巨大な津波",
+     "move": "push-in"
+    }
+   ]
+  },
+  {
+   "label": "1日",
+   "headline": "1日が1年に",
+   "cut": "fade",
+   "lines": [
+    "やがて嵐がおさまっても、空はもう元には戻りません。",
+    {
+     "text": "1日の長さが、1年になるのです。",
+     "say": "いちにちのながさが、いちねんになるのです。"
+    }
+   ],
+   "photo": [
+    {
+     "pick": "24-1",
+     "note": "嵐のあと",
+     "move": "hold"
+    },
+    {
+     "pick": "25-1",
+     "note": "1日の長さ",
+     "move": "hold"
+    }
+   ]
+  },
+  {
+   "label": "西",
+   "headline": "太陽は西から",
+   "lines": [
+    "太陽は西からのぼり、",
+    "半年かけて空を横切って、東へ沈みます。"
+   ],
+   "photo": [
+    {
+     "pick": "26-1",
+     "note": "西からのぼる太陽",
+     "move": "hold"
+    },
+    {
+     "pick": "27-1",
+     "note": "半年かけて東へ",
+     "move": "hold"
+    }
+   ]
+  },
+  {
+   "label": "昼夜",
+   "headline": "半年の昼と夜",
+   "lines": [
+    "昼の半年、地面は焼けつくように熱くなり、",
+    "夜の半年、すべてが凍りつきます。"
+   ],
+   "photo": [
+    {
+     "pick": "13-1",
+     "note": "半年続く昼",
+     "move": "push-in"
+    },
+    {
+     "pick": "14-1",
+     "note": "半年続く夜",
+     "move": "push-in"
+    }
+   ]
+  },
+  {
+   "label": "海",
+   "headline": "海が動き出す",
+   "cut": "hard",
+   "lines": [
+    "そして、海そのものが動き出します。",
+    "今の地球は、回転の勢いで赤道がふくらみ、",
+    "海の水もそこに集まっています。"
+   ],
+   "photo": [
+    {
+     "pick": "3-1",
+     "note": "地球の海",
+     "move": "push-in",
+     "fit": "contain"
+    },
+    {
+     "pick": "28-1",
+     "note": "赤道のふくらみ",
+     "move": "hold"
+    },
+    {
+     "pick": "29-1",
+     "note": "赤道に集まる海",
+     "move": "hold"
+    }
+   ]
+  },
+  {
+   "label": "極へ",
+   "headline": "水は極へ",
+   "lines": [
+    "回転が止まると、",
+    "その水は、北と南の極へ流れていくのです。"
+   ],
+   "photo": [
+    {
+     "pick": "30-1",
+     "note": "回転が止まると",
+     "move": "hold"
+    },
+    {
+     "pick": "31-1",
+     "note": "海は北と南の極へ",
+     "move": "hold"
+    }
+   ]
+  },
+  {
+   "label": "大陸",
+   "headline": "赤道の巨大大陸",
+   "lines": [
+    "赤道には、地球をぐるりと一周する巨大な大陸が現れ、",
+    "北と南には、二つの大きな海が広がります。"
+   ],
+   "photo": [
+    {
+     "pick": "32-1",
+     "note": "赤道の巨大大陸",
+     "move": "hold"
+    },
+    {
+     "pick": "33-1",
+     "note": "北と南の二つの海",
+     "move": "hold"
+    }
+   ]
+  },
+  {
+   "label": "夜明け",
+   "headline": "1年に一度の夜明け",
+   "lines": [
+    "その新しい大陸の上で、",
+    "太陽は1年にたった一度だけ、西の空からのぼってきます。"
+   ],
+   "photo": [
+    {
+     "pick": "17-1",
+     "note": "干上がった海の底",
+     "move": "push-in"
+    },
+    {
+     "pick": "34-1",
+     "note": "1年に一度の日の出",
+     "move": "hold"
+    }
+   ]
+  }
+ ]
+}

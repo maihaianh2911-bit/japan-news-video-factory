@@ -1,0 +1,50 @@
+{
+ "kaiten": {"composition": "jiten",
+  "props": { "shot": "kaiten"
+  } },
+ "tomaru": {"composition": "jiten",
+  "props": { "shot": "tomaru"
+  } },
+ "tokyo": {"composition": "jiten",
+  "props": { "shot": "tokyo"
+  } },
+ "kansei": {"composition": "jiten",
+  "props": { "shot": "kansei"
+  } },
+ "kuuki": {"composition": "jiten",
+  "props": { "shot": "kuuki"
+  } },
+ "shizuka": {"composition": "jiten",
+  "props": { "shot": "shizuka"
+  } },
+ "ichinen": {"composition": "jiten",
+  "props": { "shot": "ichinen"
+  } },
+ "nishi": {"composition": "jiten",
+  "props": { "shot": "nishi"
+  } },
+ "yokogiru": {"composition": "jiten",
+  "props": { "shot": "yokogiru"
+  } },
+ "fukurami1": {"composition": "jiten",
+  "props": { "shot": "fukurami1"
+  } },
+ "fukurami2": {"composition": "jiten",
+  "props": { "shot": "fukurami2"
+  } },
+ "nagareru1": {"composition": "jiten",
+  "props": { "shot": "nagareru1"
+  } },
+ "nagareru2": {"composition": "jiten",
+  "props": { "shot": "nagareru2"
+  } },
+ "tairiku": {"composition": "jiten",
+  "props": { "shot": "tairiku"
+  } },
+ "futatsu": {"composition": "jiten",
+  "props": { "shot": "futatsu"
+  } },
+ "saigo": {"composition": "jiten",
+  "props": { "shot": "saigo"
+  } }
+}

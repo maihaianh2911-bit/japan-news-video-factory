@@ -624,7 +624,7 @@ common rules hold beside them. What the script side pushes (no searches, picture
      tools/uchu_anim/prep.py <picture>`); and `taiyo`, the sixteen shots of the model video, drawn from NASA's maps
      of the Earth kept in the folder (`python tools/uchu_anim/prep_earth.py`; the table of the shots is in the
      README); and `mokusei`, the twenty shots of issue #207 (an astronaut falling into Jupiter, drawn from
-     the Cassini map and NASA's photograph of 1984 kept in the folder: `python tools/uchu_anim/prep_jupiter.py`). A clip is asked for as `file:…mp4`, picked with its `note` and `"move": "hold"` (it moves by itself),
+     the Cassini map and NASA's photograph of 1984 kept in the folder: `python tools/uchu_anim/prep_jupiter.py`); and `jiten`, the sixteen shots of issue #216 (the Earth's turning stopped: the Earth seen from any latitude, its clouds sliding over a stopped ground and its sea moving to two polar oceans, `src/world.ts`, from the Terrain Tiles: `python3 -I tools/uchu_anim/prep_jiten.py <folder>`). A clip is asked for as `file:…mp4`, picked with its `note` and `"move": "hold"` (it moves by itself),
      and credited in `<name>.credit.txt` (the picture it is drawn from and its licence, then 「コードで描いた動き
      （Remotion）」: the find stage credits the clip by that file's first line). A new animation is a new shot or a
      new composition in `tools/uchu_anim/src/` (`Root.tsx`; `earth.ts` draws the Earth, `common.tsx` holds the sky,

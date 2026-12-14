@@ -1,0 +1,5 @@
+地形データ（Terrain Tiles: Mapzen／AWS Open Data、ETOPO1: NOAA NCEI ほか）の海底の起伏をもとにコードで描いた干上がった大地と太陽の動き（Remotion）
+地形データ: Terrain Tiles（Mapzen／AWS Open Data。海底は ETOPO1: NOAA NCEI、陸は SRTM: NASA ほか）
+https://registry.opendata.aws/terrain-tiles/
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+tools/uchu_anim (jiten: saigo)
