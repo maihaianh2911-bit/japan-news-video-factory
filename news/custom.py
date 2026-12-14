@@ -647,11 +647,14 @@ def found_pictures(data, pictures):
             elif n > len(group["results"]):
                 problems.append(f"scene {number}: picture {pick} is not among the {len(group['results'])} "
                                 f"pictures found by search {k}")
-            elif "start" in item and not group["results"][n - 1].get("clip"):
-                problems.append(f'scene {number}: picture {pick} has "start", but it is a still picture, not a clip')
-            elif group["results"][n - 1].get("clip") and item.get("start", 0) >= group["results"][n - 1]["seconds"]:
-                problems.append(f'scene {number}: picture {pick}: "start" {item["start"]} is past the end of the '
-                                f'clip ({group["results"][n - 1]["seconds"]} s)')
+            else:
+                res = group["results"][n - 1]
+                is_clip = bool(res.get("clip") or res.get("kind") == "video" or str(res.get("file", "")).endswith(".mp4"))
+                if "start" in item and not is_clip:
+                    problems.append(f'scene {number}: picture {pick} has "start", but it is a still picture, not a clip')
+                elif is_clip and item.get("start", 0) >= res.get("seconds", 999):
+                    problems.append(f'scene {number}: picture {pick}: "start" {item["start"]} is past the end of the '
+                                    f'clip ({res["seconds"]} s)')
     if isinstance(data.get("music"), dict):
         k, n = map(int, PICK.match(data["music"]["pick"]).groups())
         group = groups.get(k)
