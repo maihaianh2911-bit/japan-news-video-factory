@@ -632,7 +632,7 @@ class ChiriEngine:
             slot = min(len(sphotos) - 1, int(u * len(sphotos)))
             sub_u = clamp(u * len(sphotos) - slot)
             p = sphotos[slot]
-            credit = f"写真：{p.artist} ({p.license or 'CC'}) / {voice_cr}"
+            credit = f"写真：{p.creator} ({p.license or 'CC'}) / {voice_cr}"
             return _render_ground_photo(p, sub_u), credit
 
         map_credit = f"地図・航空写真：国土地理院 / {voice_cr}"
@@ -652,7 +652,7 @@ class ChiriEngine:
                 pu = clamp((local_t - p_start) / max(0.4, p_end - p_start))
                 p_img = _render_ground_photo(active_photo, pu)
                 fade = ease_in_out((local_t - (p_start - 0.15)) / 0.30)
-                credit = f"写真：{active_photo.artist} ({active_photo.license or 'CC'}) / {voice_cr}"
+                credit = f"写真：{active_photo.creator} ({active_photo.license or 'CC'}) / {voice_cr}"
                 if fade < 0.99:
                     return Image.blend(base_map, p_img, fade), credit
                 return p_img, credit
@@ -702,6 +702,8 @@ def _audio_cmd(wav: Path, release, duration: float, out_mp4: Path) -> list[str]:
 def encode_chiri(beats, release, photos, demo, intervals, captions, wav, out):
     from . import render as R
     from .clips import close_all as close_clips
+    out = Path(out)
+    out.mkdir(parents=True, exist_ok=True)
 
     offline = bool(demo) or not bool(((getattr(release, "extra", None) or {}).get("chiri") or {}).get("canvases"))
     engine = ChiriEngine(beats, release, photos, offline=offline)
@@ -767,6 +769,8 @@ def encode_chiri(beats, release, photos, demo, intervals, captions, wav, out):
 def stills_chiri(beats, release, photos, out):
     from . import render as R
     from .clips import close_all as close_clips
+    out = Path(out)
+    out.mkdir(parents=True, exist_ok=True)
 
     offline = not bool(((getattr(release, "extra", None) or {}).get("chiri") or {}).get("canvases"))
     engine = ChiriEngine(beats, release, photos, offline=offline)

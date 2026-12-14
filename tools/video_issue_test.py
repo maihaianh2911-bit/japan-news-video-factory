@@ -18,43 +18,57 @@ def stops(made, number, name="2026-12-14-x", repo=None):
 
 
 def main():
+    kagaku = story("昭和52年に旅立ったボイジャー1号が、ついに1光日の彼方に到達しました。", style="kagaku")
+    mukashi = story("童謡『てるてる坊主』には、消された3番の歌詞があります。", style="mukashi", kicker="昔ばなし裏録")
+    okane = story("申請しないと1円ももらえない国のお金4選。", style="okane")
+    shoku = story("実はほぼ油と添加物で出来ているスーパーの食品4選。", style="shoku")
+    jinja = story("実は神様に失礼になる神社のNG作法4選。", style="jinja")
     showa = story("日本に実在した、地図から人が消えた場所3選。", style="showa")
     board = story("付き合って4年の彼氏が、私の誕生日を毎年1日ずつ早めて祝う。", style="bbs")
     family = story("寝たきりの義母の介護を10年続けた私に、夫が離婚届を差し出した。", style="2ch")
     neon_psych = story("夫婦で、言ってはいけない6つの言葉。", style="neon")
     chiri_map = story("日本の地図をよく見ると、和歌山県なのに繋がっていない村があります。", style="chiri")
-    edo_hist = story("江戸時代には、罪人たちが泣いて震えた刑罰がありました。", style="edo")
-    film = story("無実の罪で終身刑になった銀行員は、刑務所で静かに穴を掘り始めました。", style="band")
+    edo_hist = story("江戸時代には、罪人たちが泣いて震えた刑罰がありました。", style="edo", kicker="江戸秘録")
+    film = story("愛子さまは静かに微笑まれました。", style="band")
     checks = [
-        # the table: 14 channels, all 14 consolidated in the news repo since 14/12/2026
+        # the table: 14 entries (12 active + 2 retired), all consolidated in the news repo since 14/12/2026
         (sorted(tool.CHANNELS) == list(range(1, 15)), "the table has channels 1 to 14"),
         (sorted(tool.MAKES) == list(range(1, 15)), "every channel has its frame and material for --list"),
-        (tool.FOCUS == {4, 6, 8, 12, 13, 14}, "the six focus accounts are 4, 6, 8, 12, 13, 14"),
-        (all(entry[1] == NEWS for entry in tool.CHANNELS.values()), "all 14 channels are consolidated in the news repo"),
+        (tool.RETIRED == {3, 11}, "channels 3 and 11 are retired since 14/12/2026"),
+        (tool.FOCUS == {1, 2, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14}, "the 12 active accounts are locked"),
+        (tool.FOCUS & tool.RETIRED == set() and len(tool.FOCUS) == 12, "12 active + 2 retired = 14"),
+        (all(entry[1] == NEWS for entry in tool.CHANNELS.values()), "all channels are consolidated in the news repo"),
         (tool.CHANNELS[1][0] == "昭和の物語", "channel 1 is 昭和の物語 (untouched)"),
         (len({entry[0] for entry in tool.CHANNELS.values()}) == 14, "no two channels share a name"),
         (all(len(f"Kênh {n}: {entry[3]}"[:100]) > 20 for n, entry in tool.CHANNELS.items()), "every channel says what it makes"),
         (tool.FOOTER == "", "Claude footer is removed"),
         # issue titles: the name of today, and older names of the same account
-        (tool.channel_of("[7. Truyện bảng tin] x — y") == 7, "a title of today gives its channel"),
-        (tool.channel_of("[7. Hậu trường Hoàng gia Nhật] x — y") == 7, "an older name of the account gives the same number"),
+        (tool.channel_of("[7. Tiền bạc & Chế độ] x — y") == 7, "a title of today gives its channel"),
+        (tool.channel_of("[7. Truyện bảng tin] x — y") == 7, "an older name of channel 7 gives the same number"),
+        (tool.channel_of("[7. Hậu trường Hoàng gia Nhật] x — y") == 7, "an even older name of channel 7 gives 7"),
         (tool.channel_of("[Tin Nhật] x") is None and tool.channel_of("[15. x] y") is None, "no channel in other titles"),
-        (tool.named_now("[7. Truyện bảng tin] x — y", 7), "the name of today is known as such"),
-        (not tool.named_now("[7. Hậu trường Hoàng gia Nhật] x — y", 7), "an older name is known as older"),
+        (tool.named_now("[7. Tiền bạc & Chế độ] x — y", 7), "the name of today is known as such"),
+        (not tool.named_now("[7. Truyện bảng tin] x — y", 7), "an older name is known as older"),
+        (tool.title_of(2, "題", "ý") == "[2. Khoa học Vũ trụ & Trái Đất] 題 — ý", "channel 2 writes its space & Earth science title"),
         (tool.title_of(4, "題", "ý") == "[4. Hoàng gia Nhật Reiwa] 題 — ý", "channel 4 writes its modern imperial title"),
+        (tool.title_of(5, "題", "ý") == "[5. Cổ tích & Truyền thuyết] 題 — ý", "channel 5 writes its folklore title"),
         (tool.title_of(8, "題", "ý") == "[8. Giai thoại Edo – Chiến Quốc] 題 — ý", "channel 8 writes its Edo–Sengoku title"),
         (tool.channel_of("[8. Chuyện người nổi tiếng thế giới] x — y") == 8
          and not tool.named_now("[8. Chuyện người nổi tiếng thế giới] x — y", 8),
          "older channel-8 issues are recognized as older"),
+        (tool.title_of(9, "題", "ý") == "[9. Thực phẩm & Sức khỏe] 題 — ý", "channel 9 writes its food & health title"),
+        (tool.title_of(10, "題", "ý") == "[10. Đền chùa & Lễ nghi Nhật] 題 — ý", "channel 10 writes its Shinto shrine title"),
+        (tool.title_of(12, "題", "ý") == "[12. Truyện 2ch gia đình A] 題 — ý", "channel 12 keeps its 2ch title"),
         (tool.title_of(13, "題", "ý") == "[13. Tâm lý người trưởng thành] 題 — ý", "channel 13 writes its adult psychology title"),
         (tool.title_of(14, "題", "ý") == "[14. Bí ẩn Bản đồ & Địa lý] 題 — ý", "channel 14 writes its geography mystery title"),
-        (tool.title_of(12, "題", "ý") == "[12. Truyện 2ch gia đình A] 題 — ý", "channel 12 keeps its 2ch title"),
         (tool.story_name("stories/2026-12-14-x.json") == "2026-12-14-x", "a story's name is its file's"),
-        # channel 1 remains strictly sealed & untouched; channel 4 shares 皇室秘話 and 令和の皇室
+        # channel 1 remains strictly sealed & untouched; channel 4 shares 皇室秘話 and 令和の皇室; K5 & K8 have their seals
         (tool.SEALS["昭和の物語"] == {1} and tool.SEALS["皇室の物語"] == {1} and tool.SEALS["皇室の話題"] == {1},
          "昭和の物語, 皇室の物語, 皇室の話題 remain channel 1's alone"),
         (tool.SEALS["皇室秘話"] == {1, 4} and tool.SEALS["令和の皇室"] == {4},
          "皇室秘話 is allowed on 1 and 4; 令和の皇室 on 4"),
+        (tool.SEALS["昔ばなし裏録"] == {5} and tool.SEALS["江戸秘録"] == {8},
+         "昔ばなし裏録 guards channel 5 and 江戸秘録 guards channel 8"),
         (stops(story("昭和天皇は涙を流しました。", style="story"), 1), "a channel-1 story without a seal stops"),
         (stops(story("昭和天皇は涙を流しました。", style="story", kicker="皇室の物語り"), 1), "a mistyped seal stops"),
         (not stops(story("昭和天皇は涙を流しました。", style="story", kicker="皇室の物語"), 1), "皇室の物語 passes on channel 1"),
@@ -75,18 +89,23 @@ def main():
         (not stops(story("昭和天皇は涙を流しました。", style="story", trial=True), 1), "a trial needs no seal"),
         (stops(story("雅子さまは静かに答えました。", style="magazine", kicker="皇室秘話"), 7),
          "an imperial seal stops under other channels"),
-        # the frames made for one kind
-        (tool.FRAMES == {"showa": {9}, "bbs": {7}, "2ch": {12}, "neon": {13}, "chiri": {14}, "kiroku": {6}, "edo": {8}},
-         "seven dedicated frames guard their channels"),
+        # the frames made for dedicated channels
+        (tool.FRAMES == {"kagaku": {2}, "mukashi": {5}, "kiroku": {6}, "okane": {7}, "bbs": {7}, "edo": {8},
+                         "shoku": {9}, "showa": {9}, "jinja": {10}, "2ch": {12}, "neon": {13}, "chiri": {14}},
+         "dedicated frames guard all specialized channels"),
+        (not stops(kagaku, 2) and stops(kagaku, 6) and stops(kagaku, 14), "kagaku is channel 2's"),
+        (not stops(mukashi, 5) and stops(mukashi, 8) and stops(mukashi, 10), "mukashi and 昔ばなし裏録 are channel 5's"),
+        (not stops(okane, 7) and stops(okane, 9) and stops(okane, 12), "okane is channel 7's"),
+        (not stops(shoku, 9) and stops(shoku, 7) and stops(shoku, 2), "shoku is channel 9's"),
+        (not stops(jinja, 10) and stops(jinja, 5) and stops(jinja, 8), "jinja is channel 10's"),
         (not stops(chiri_map, 14) and stops(chiri_map, 4) and stops(chiri_map, 6), "chiri is channel 14's"),
         (not stops(neon_psych, 13) and stops(neon_psych, 12) and stops(neon_psych, 4), "neon is channel 13's"),
-        (not stops(edo_hist, 8) and stops(edo_hist, 6) and stops(edo_hist, 9), "edo is channel 8's"),
+        (not stops(edo_hist, 8) and stops(edo_hist, 6) and stops(edo_hist, 9), "edo and 江戸秘録 are channel 8's"),
         (not stops(story("x", style="kiroku"), 6) and stops(story("x", style="kiroku"), 9), "kiroku is channel 6's"),
-        (not stops(showa, 9) and stops(showa, 6) and stops(showa, 14), "showa is channel 9's"),
-        (not stops(board, 7) and stops(board, 12), "bbs is channel 7's"),
+        (not stops(showa, 9) and stops(showa, 6) and stops(showa, 14), "legacy showa frame stays channel 9's"),
+        (not stops(board, 7) and stops(board, 12), "legacy bbs frame stays channel 7's"),
         (not stops(family, 12) and stops(family, 13) and stops(family, 7), "2ch is channel 12's"),
-        # untouched channels 2, 3, 5, 10, 11 still work as before
-        (all(not stops(film, n) for n in (2, 3, 4, 5, 10, 11)), "a clip story in the band frame passes on video channels"),
+        (not stops(film, 4), "a clip/band story passes on channel 4"),
         (stops(family, 12, repo=REMIX), "a channel-12 story stops in the remix repo"),
         (stops(edo_hist, 8, repo=REMIX), "a new channel-8 story stops in the remix repo (moved to news)"),
         (stops(story("エリザベス女王は微笑みました。", channel="k10"), 2, repo=NEWS), "a k10 story is a stopped kind"),

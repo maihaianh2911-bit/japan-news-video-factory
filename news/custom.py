@@ -24,7 +24,9 @@ STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "sce
               "max_seconds", "review", "chiri"}
 STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide", "album", "magazine", "jidai", "goods",
           "kami", "nazo", "jiken", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "bbs", "2ch",
-          "countdown", "kiroku", "uchu", "xpost", "fushi", "ikimono", "meiga", "chiri", "neon", "edo")
+          "countdown", "kiroku", "uchu", "xpost", "fushi", "ikimono", "meiga", "chiri", "neon", "edo",
+          "kagaku", "mukashi", "okane", "shoku", "jinja")
+UNCOVERED_STYLES = ("edo", "kagaku", "mukashi", "okane", "shoku", "jinja")
 # "fushi" (channel 14, owner 9/12/2026: "chốt kênh này vào kênh 14", then "Ok chốt, đẩy lên nhánh main thay cho luật
 # cũ"): harsh truths about money and life over drawn Showa caricatures. The first scene is the cover: the "masthead"
 # (the title, FUSHI_TITLE characters at most) in a grey box, the "kicker" (「残酷な理由3選」) under it; a scene's "value"
@@ -79,7 +81,7 @@ class Music:
 PICK = re.compile(r"^([1-9][0-9]*)-([1-9][0-9]*)$")
 NAME = re.compile(r"^[A-Za-z0-9._-]+$")
 # prefixes of a search; without one: Commons words
-SEARCH_KINDS = ("file", "music", "video", "web", "url", "page", "jps", "wiki", "geo")
+SEARCH_KINDS = ("file", "music", "video", "web", "url", "page", "jps", "nasa", "wiki", "geo")
 WISH = "=>"                                                     # "<search> => <what the picture must show>"
 GEO = re.compile(r"^(-?\d+(?:\.\d+)?)\s*[,; ]\s*(-?\d+(?:\.\d+)?)(?:\s+(\d+)\s*m?)?$")
 NOT_LATIN = re.compile(r"[^\x00-\u024f\u2000-\u206f]")          # Japanese, Chinese, Cyrillic …: the ranking reads English
@@ -217,20 +219,20 @@ def check_photo(photo, where, searches):
 
 def line_problems(picks, scene, frame, where):
     """"line" says which line of the scene an "xpost" picture pops in with: a line the scene has, one picture a line.
-    In the "kiroku", "chiri" and "edo" frames it says which line a picture comes in with (a map, a ground photo or a
+    In the "kiroku", "chiri" and UNCOVERED_STYLES frames it says which line a picture comes in with (a map, a ground photo or a
     figure drawn in code starts with the words it shows); the pictures without one share the time between two that have."""
     lines = [pick["line"] for pick in picks if isinstance(pick, dict) and isinstance(pick.get("line"), int)
              and not isinstance(pick.get("line"), bool)]
     if not lines:
         return []
-    if frame not in ("xpost", "kiroku", "chiri", "edo"):
-        return [f'{where}: "line" (the line a picture comes in with) is for the "xpost", "kiroku", "chiri" and "edo" frames only']
+    if frame not in ("xpost", "kiroku", "chiri", *UNCOVERED_STYLES):
+        return [f'{where}: "line" (the line a picture comes in with) is for the "xpost", "kiroku", "chiri" and uncovered channel frames only']
     problems = []
     count = len(scene.get("lines") or [])
     for line in lines:
         if line >= count:
             problems.append(f'{where}: a picture pops in with line {line}, but the scene has {count} lines (from 0)')
-    if frame in ("kiroku", "chiri", "edo"):   # the pictures keep their order: the lines named rise with them
+    if frame in ("kiroku", "chiri", *UNCOVERED_STYLES):   # the pictures keep their order: the lines named rise with them
         if lines != sorted(lines):
             problems.append(f'{where}: the lines the pictures come in with ("line") must rise with the pictures, '
                             f'got {lines}')
@@ -299,7 +301,7 @@ def validate(data, name=None):
             problems.append('"clock" (the seconds the clock counts down from) belongs to the "countdown" style')
         if not isinstance(clock, int) or isinstance(clock, bool) or not 10 <= clock <= 180:
             problems.append(f'"clock": the seconds the clock counts down from, a whole number from 10 to 180, got {clock!r}')
-    if data.get("style") in ("square", "mochi", "bbs", "2ch", "xpost", "chiri", "neon", "edo"):   # a real line / question on top
+    if data.get("style") in ("square", "mochi", "bbs", "2ch", "xpost", "chiri", "neon", *UNCOVERED_STYLES):   # a real line / question on top
         if isinstance(data.get("masthead"), str) and len(data["masthead"]) > 45:
             problems.append(f'"masthead": the title on top of the "{data.get("style")}" frame, 45 characters at most, got '
                             f'{len(data["masthead"])}')
@@ -407,7 +409,7 @@ def validate(data, name=None):
         # "kiroku": a scene after the title card may go without its red label, as many shots of the sample do
         problems += text_problem(scene.get("headline"), f'{where}: "headline"',
                                  required=not drawn and data.get("style") != "chiri"
-                                 and not (data.get("style") in ("kiroku", "edo") and number > 1))
+                                 and not (data.get("style") in ("kiroku", *UNCOVERED_STYLES) and number > 1))
         if "map" in scene and scene["map"] is not None:
             if data.get("style") != "chiri" or not isinstance(scene["map"], dict):
                 problems.append(f'{where}: "map" must be an object on a "style": "chiri" scene')
@@ -444,10 +446,10 @@ def validate(data, name=None):
                 else:
                     problems += text_problem(line, at)
         if "photo" in scene:
-            problems += check_photos(scene["photo"], where, searches,
-                                     {"xpost": 10, "kiroku": 8, "chiri": 8, "edo": 8}.get(data.get("style"), 4))
+            most_picks = 8 if data.get("style") in ("kiroku", "chiri", *UNCOVERED_STYLES) else (10 if data.get("style") == "xpost" else 4)
+            problems += check_photos(scene["photo"], where, searches, most_picks)
             problems += line_problems(picks_of(scene), scene, data.get("style"), where)
-            if data.get("style") in ("uchu", "ikimono", "meiga", "edo") and scene.get("value"):
+            if data.get("style") in ("uchu", "ikimono", "meiga", *UNCOVERED_STYLES) and scene.get("value"):
                 shown = scene["photo"] if isinstance(scene["photo"], list) else [scene["photo"]]
                 if any(isinstance(photo, dict) and photo.get("note") for photo in shown):
                     problems.append(f'{where}: in the "{data.get("style")}" frame the scene\'s "value" and a '
@@ -749,8 +751,8 @@ def load_story(path, pictures=None):
             photos[index] = []
             for order, pick in enumerate(picks):
                 entry = found[pick["pick"]]
-                # "xpost": the line it pops in with; "kiroku"/"chiri"/"edo": only when the pick names one
-                line = pick.get("line", -1 if data.get("style") in ("kiroku", "chiri", "edo") else order * len(lines) // len(picks))
+                # "xpost": the line it pops in with; "kiroku"/"chiri"/UNCOVERED_STYLES: only when the pick names one
+                line = pick.get("line", -1 if data.get("style") in ("kiroku", "chiri", *UNCOVERED_STYLES) else order * len(lines) // len(picks))
                 tone = pick.get("tone", "color")
                 if entry.get("clip"):   # a clip of the repository (file:…mp4, news/clips.py)
                     clip = Clip(Path(pictures) / entry["clip"], pick.get("start", 0.0))

@@ -1,10 +1,29 @@
-# Japan News Video Factory
+# Japan News Video Factory (Kho Trung Tâm 12 Kênh Nhật — Chốt 14/12/2026)
 
-Hệ thống sản xuất video dọc `1080 × 1920` bằng tiếng Nhật cho hệ thống 14 kênh (tập trung 6 kênh chủ lực `4, 6, 8, 12, 13, 14` + kênh `1` `昭和の物語`): giọng đọc `VOICEVOX:青山龍星`, âm lượng chuẩn phát sóng (`~ -15.4 dB`), phụ đề canh khớp từng chữ theo giọng đọc, bản đồ vệ tinh `国土地理院` (`news/chiri.py`), sân khấu ẩn dụ Neon (`news/neon.py`), bảng tin `2ch` (`news/talk.py`) và kho tư liệu `stories/media/library/`.
+Hệ thống sản xuất video dọc `1080 × 1920` bằng tiếng Nhật vận hành tập trung toàn bộ **12 kênh chính thức** (`1, 2, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14`; hai kênh `3` và `11` đã nghỉ hẳn từ `14/12/2026`). Toàn bộ khâu nghiên cứu đề tài cho khán giả Nhật `35–75+`, viết kịch bản, đo phát âm `VOICEVOX:青山龍星`, tìm ảnh/video (`wiki:`, `jps:`, `nasa:`, `video:`, `web:`), vẽ bản đồ vệ tinh `国土地理院` (`news/chiri.py`), sân khấu ẩn dụ Neon (`news/neon.py`), bảng tin `2ch` (`news/talk.py`) và xuất video âm lượng chuẩn phát sóng (`-14.0 LUFS` / `~ -15.4 dB`) đều chạy thống nhất tại kho này.
+
+## Bảng 12 Kênh Đang Chạy & 2 Kênh Đã Nghỉ (`python tools/video_issue.py --list`)
+
+| Kênh | Nhãn Phiếu | Khung (`style`) | Định hướng nội dung & hình ảnh (Tệp Nhật 35–75+, 0% trùng lặp) |
+| :---: | :--- | :---: | :--- |
+| **1** | `1. 昭和の物語` | `magazine` | Vợ chồng, gia đình sao Shōwa & danh nhân Minh Trị–Shōwa; thỉnh thoảng Hoàng gia (`昭和の物語`, `皇室の物語`, `皇室秘話`). Nhạc sáo chủ kênh. |
+| **2** | `2. Khoa học Vũ trụ & Trái Đất` | `kagaku` | Vũ trụ, Hành tinh & Thiên văn kỳ thú (`宇宙と地球の衝撃科学`) — video `.mp4` & ảnh 4K Public Domain NASA/ESO không khung che + dải thông số mảnh. |
+| ~~3~~ | `3. Sao Nhật A (ĐÃ NGHỈ)` | — | **ĐÃ NGHỈ 14/12/2026** (ngoài Beta) — giữ bảng lịch sử trong `DA-LAM.md` để tra chống trùng. |
+| **4** | `4. Hoàng gia Nhật Reiwa` | `magazine` · `full` · `band` | Hoàng gia Nhật hiện đại (`Masako`, `Aiko`, `Akishino`) — cắt đoạn `≤ 5s` tắt tiếng từ `nguon-kenh-04` xen ảnh báo chí thật (hoặc ảnh thật máy tìm). |
+| **5** | `5. Cổ tích & Truyền thuyết` | `mukashi` | Góc khuất Đồng dao, Cổ tích bản gốc & Quái đàm dân gian (`昔ばなし裏録`) — ~70% tranh màu nước mực Tàu giấy Washi + ~30% tranh khắc/sách cổ bảo tàng không khung che. |
+| **6** | `6. Thế chiến 2` | `kiroku` | Hồ sơ Thế chiến 2 & Thời Shōwa (`1930–1975`) — phim tư liệu Public Domain + bản đồ chiến sự `tools/kiroku_zu.py` + ảnh tư liệu mở sáng ngay từ `0.0s`. |
+| **7** | `7. Tiền bạc & Chế độ` | `okane` | Lương hưu `年金`, Trợ cấp nhà nước không tự nộp là mất & Luật giấy tờ (`損しないお金と制度`) — ảnh giấy tờ/tiền yên thật + B-roll lộ 100% không khung che + dải tóm tắt mảnh. |
+| **8** | `8. Giai thoại Edo – Chiến Quốc` | `edo` | Sự thật & luật lệ thời Edo – Chiến Quốc (`江戸秘録`) — tranh khắc gỗ `浮世絵・絵巻` thật, ảnh di tích/bảo tàng, bản đồ `kiroku_zu` & tranh AI cùng nét bù cảnh thiếu. |
+| **9** | `9. Thực phẩm & Sức khỏe` | `shoku` | Soi nhãn Thực phẩm Siêu thị, Phụ gia & Sống thọ tuổi 40+ (`食と健康の裏知識`) — ~50% Video B-roll thực phẩm + ~50% ảnh hàng Nhật thật + dải `原材料チェック`. |
+| **10** | `10. Đền chùa & Lễ nghi Nhật` | `jinja` | Bí ẩn Đền chùa, Tâm linh Thần đạo & Phép tắc truyền thống (`神社・風習と日本の禁忌`) — ảnh 4K & B-roll đền Thần đạo không khung che + chữ Mincho sơn son thếp vàng. |
+| ~~11~~ | `11. Review phim B (ĐÃ NGHỈ)` | — | **ĐÃ NGHỈ 14/12/2026** — giữ bảng lịch sử trong `DA-LAM.md` để tra chống trùng. |
+| **12** | `12. Truyện 2ch gia đình A` | `2ch` | Truyện bảng tin `2ch` gia đình – điều dưỡng cha mẹ già – thừa kế lật kèo (`news/talk.py`). |
+| **13** | `13. Tâm lý người trưởng thành` | `neon` | Tâm lý & câu nói cấm kỵ tuổi `35–75+` — sân khấu bầu trời sao + người que phát sáng Neon `2x` + phụ đề trượt từng chữ (`news/neon.py`). |
+| **14** | `14. Bí ẩn Bản đồ & Địa lý` | `chiri` | Bí ẩn bản đồ & địa lý Nhật Bản — bản đồ vệ tinh `国土地理院` + polygon phát sáng + mũi tên động xen ảnh thực địa thật (`news/chiri.py`). |
 
 ## Quy trình dựng video chuẩn
 
-1. **Mở phiếu đúng kênh (`python tools/video_issue.py --list` xem bảng 14 kênh):**
+1. **Mở phiếu đúng kênh (`python tools/video_issue.py --list` xem bảng 12 kênh đang chạy):**
    ```sh
    python tools/video_issue.py <số kênh> "<tiêu đề tiếng Nhật>" "<ý chính tiếng Việt>"
    ```

@@ -797,6 +797,8 @@ def encode_neon(beats, release, photos, demo, intervals, captions, wav, out):
 def stills_neon(beats, release, photos, out):
     from . import render as R
     from .clips import close_all as close_clips
+    out = Path(out)
+    out.mkdir(parents=True, exist_ok=True)
 
     masthead = release.masthead or (beats[0].lines[0].rstrip("。") if beats and beats[0].lines else release.title)
     keywords = tuple(sorted({w for w in (release.keywords or ()) if w}, key=len, reverse=True))

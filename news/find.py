@@ -881,6 +881,8 @@ def video_find(words, k, out):
             raise Unusable(f"video: unsupported address {words}")
         candidates = [({"title": Path(parts.path).name, "page": words, "url": words, "license": "",
                         "license_url": "", "artist": site(words), "description": ""}, BROWSER)]
+    elif words.startswith("nasa:"):
+        candidates = [(entry, USER_AGENT) for entry in nasa_video_search(words[5:].strip())]
     else:
         candidates = [(entry, USER_AGENT) for entry in video_search(words)]
     kept = []
@@ -1113,6 +1115,75 @@ def page_pictures(address):
     return found[:PAGE_DEEP]
 
 
+NASA_SEARCH = "https://images-api.nasa.gov/search"
+NASA_KEEP, NASA_DEEP = 12, 36
+
+
+def nasa_search(words):
+    """NASA Image & Video Library (images-api.nasa.gov, nasa:): Public Domain space & Earth science photographs."""
+    raw = web_get(NASA_SEARCH + "?" + urlencode({"q": words, "media_type": "image", "page_size": NASA_DEEP}), timeout=30)
+    items = (json.loads(raw).get("collection") or {}).get("items") or []
+    found, seen = [], set()
+    for item in items:
+        meta = (item.get("data") or [{}])[0]
+        nasa_id = meta.get("nasa_id") or ""
+        links = [lnk for lnk in (item.get("links") or []) if lnk.get("render") == "image" and lnk.get("href")]
+        if not nasa_id or not links:
+            continue
+        by_rel = {lnk.get("rel"): lnk["href"] for lnk in links}
+        large = next((lnk["href"] for lnk in links if "~large." in lnk["href"]), None)
+        medium = next((lnk["href"] for lnk in links if "~medium." in lnk["href"]), None)
+        image = (large or by_rel.get("canonical") or medium or links[0]["href"]).replace("http://", "https://", 1)
+        if image in seen:
+            continue
+        seen.add(image)
+        mirror = (medium or links[0]["href"]).replace("http://", "https://", 1)
+        page = f"https://images.nasa.gov/details/{quote(nasa_id)}"
+        center = plain(meta.get("secondary_creator") or meta.get("photographer") or meta.get("center") or "NASA")
+        artist = center if "NASA" in center.upper() else f"NASA / {center}"
+        found.append((image, page, plain(meta.get("title") or nasa_id),
+                      {"mirror": mirror if mirror != image else None, "license": "Public domain", "artist": artist[:100]}))
+    return found[:NASA_DEEP]
+
+
+def nasa_video_search(words):
+    """NASA Image & Video Library (video:nasa:<words>): Public Domain space & Earth science .mp4 footage."""
+    raw = web_get(NASA_SEARCH + "?" + urlencode({"q": words, "media_type": "video", "page_size": 12}), timeout=30)
+    items = (json.loads(raw).get("collection") or {}).get("items") or []
+    entries = []
+    for item in items:
+        meta = (item.get("data") or [{}])[0]
+        nasa_id, manifest = meta.get("nasa_id") or "", item.get("href") or ""
+        if not nasa_id or not manifest:
+            continue
+        try:
+            assets = json.loads(web_get(manifest.replace("http://", "https://", 1), timeout=20))
+        except Exception:
+            continue
+        mp4s = [str(a).replace("http://", "https://", 1) for a in (assets if isinstance(assets, list) else [])
+                if isinstance(a, str) and a.lower().endswith(".mp4")]
+        if not mp4s:
+            continue
+        picked = (next((u for u in mp4s if "~large.mp4" in u), None)
+                  or next((u for u in mp4s if "~medium.mp4" in u), None)
+                  or next((u for u in mp4s if "~orig.mp4" in u), None)
+                  or mp4s[0])
+        center = plain(meta.get("secondary_creator") or meta.get("center") or "NASA")
+        artist = center if "NASA" in center.upper() else f"NASA / {center}"
+        entries.append({
+            "title": plain(meta.get("title") or nasa_id)[:140],
+            "page": f"https://images.nasa.gov/details/{quote(nasa_id)}",
+            "url": picked,
+            "license": "Public domain",
+            "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+            "artist": artist[:100],
+            "description": plain(meta.get("description") or "")[:240],
+        })
+        if len(entries) >= VIDEO_KEEP * 2:
+            break
+    return entries
+
+
 def find(query, k, out, seen):
     """The pictures of one search, saved as <k>-<n>.jpg: (their records, more keys for the search's group in
     index.json — the wish and whether it ranked, the Wikidata item of a wiki: search)."""
@@ -1136,11 +1207,13 @@ def find(query, k, out, seen):
     rank = bool(wish) and Clip.ready()
     notes = {"want": wish, "ranked": rank} if wish else {}
     left_out = 0
-    if kind in ("web", "page", "jps"):
+    if kind in ("web", "page", "jps", "nasa"):
         if kind == "web":
             entries, limit = web_entries(web_search(words, out)), WEB_KEEP
         elif kind == "page":
             entries, limit = web_entries(page_pictures(words)), PAGE_KEEP
+        elif kind == "nasa":
+            entries, limit = web_entries(nasa_search(words)), NASA_KEEP
         else:
             entries, limit = web_entries(japan_search(words)), JPS_KEEP
         if rank:   # a web picture has no small version: the candidates are loaded, then scored

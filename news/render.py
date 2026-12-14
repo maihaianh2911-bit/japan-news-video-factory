@@ -66,6 +66,11 @@ class Style:
     chiri: bool = False            # "chiri": channel 14's satellite & geographic map mystery frame (news/chiri.py)
     neon: bool = False             # "neon": channel 13's starry stage & neon stickman psychology frame (news/neon.py)
     edo: bool = False              # "edo": channel 8's full-bleed Edo & Sengoku woodblock / archive frame
+    kagaku: bool = False           # "kagaku": channel 2's uncovered space & Earth science frame
+    mukashi: bool = False          # "mukashi": channel 5's uncovered Washi ink-watercolor & folklore frame
+    okane: bool = False            # "okane": channel 7's uncovered money, pension & subsidy frame
+    shoku: bool = False            # "shoku": channel 9's uncovered supermarket food & ingredient check frame
+    jinja: bool = False            # "jinja": channel 10's uncovered 4K Shinto shrine & etiquette frame
 
 
 STYLES = {
@@ -259,6 +264,11 @@ STYLES["meiga"] = replace(STYLES["uchu"], meiga=True, tag="#7a1c22", tag_text="#
 STYLES["chiri"] = replace(STYLES["nazo"], chiri=True)
 STYLES["neon"] = replace(STYLES["nazo"], neon=True)
 STYLES["edo"] = replace(STYLES["meiga"], edo=True, tag="#9e1b1b", tag_text="#fff3d1")
+STYLES["kagaku"] = replace(STYLES["uchu"], family="Sans", kagaku=True, tag="#0a3d62", tag_text="#7ef9ff")
+STYLES["mukashi"] = replace(STYLES["meiga"], family="Serif", mukashi=True, tag="#7c1d18", tag_text="#f9ebd2")
+STYLES["okane"] = replace(STYLES["meiga"], family="Sans", okane=True, tag="#0b6e3b", tag_text="#fff7d6")
+STYLES["shoku"] = replace(STYLES["meiga"], family="Sans", shoku=True, tag="#b91c1c", tag_text="#fffbeb")
+STYLES["jinja"] = replace(STYLES["meiga"], family="Serif", jinja=True, tag="#b81d13", tag_text="#fff3c4")
 style = STYLES["news"]
 KEYWORDS = ()   # "nazo": the words printed in colour in the captions and the hook (the story's "keywords")
 
@@ -272,9 +282,15 @@ def board_frame():
     return talk
 
 
+def clear_uchu_caches():
+    for fn in (uchu_tag, meiga_label, uchu_label_rows, uchu_edge_ribbon):
+        fn.cache_clear()
+
+
 def use_keywords(words):
     global KEYWORDS
     KEYWORDS = tuple(sorted({word for word in (words or ()) if word}, key=len, reverse=True))
+    clear_uchu_caches()
 
 
 def use_style(name):
@@ -284,6 +300,7 @@ def use_style(name):
     JIDAI_TOP, JIDAI_HEIGHT = (JIKEN_TOP, JIDAI_FOOT - JIKEN_TOP) if style.series else (290, 1180)
     BOXES["jidai"] = (JIDAI_TOP, JIDAI_HEIGHT)
     band_geometry()
+    clear_uchu_caches()
 
 
 # --- "host": a narrator character in the lower part of the "band" frame (owner, 26/11/2026, from a short he liked:
@@ -711,7 +728,7 @@ def caption_centre():
         return SQUARE_CAPTION_CENTRE
     if style.ikimono:
         return IKIMONO_CAPTION_Y
-    if style.meiga:
+    if style.meiga or style.kagaku:
         return MEIGA_CAPTION_Y
     return {"story": 1590, "ink": 1614, "full": 1560, "band": 1590, "album": 1652, "magazine": 1622,
             "slide": 1392, "jidai": JIDAI_CAPTION_CENTRE, "goods": GOODS_CAPTION_Y, "kami": KAMI_CAPTION_Y,
@@ -1398,9 +1415,18 @@ def showa_vignette():
 
 
 def nazo_grade(picture):
-    if style.meiga:   # "meiga": the painting as it is, the top and the foot a little darker for the words
+    if style.shoku:   # "shoku": keep food & supermarket labels bright and appetizing, soft top/bottom readability shade
+        bright = ImageEnhance.Brightness(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.05)).enhance(1.03)
+        graded = bright.convert("RGBA")
+        graded.alpha_composite(faded(meiga_shade(), 0.72))
+        return graded.convert("RGB")
+    if style.meiga:   # "meiga" / "edo" / "mukashi" / "okane" / "jinja": full-bleed center uncovered, top/foot soft shade
         graded = ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.03).convert("RGBA")
         graded.alpha_composite(meiga_shade())
+        return graded.convert("RGB")
+    if style.kagaku:   # "kagaku": NASA/Earth visuals crisp, subtle top/foot shade for white/gold Gothic labels
+        graded = ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.04).convert("RGBA")
+        graded.alpha_composite(faded(meiga_shade(), 0.68))
         return graded.convert("RGB")
     if style.uchu:   # "uchu": the space pictures as they are, a touch more contrast
         return ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.03)
@@ -1534,40 +1560,45 @@ def uchu_whole(image, position, height):
     return frame
 
 
-@lru_cache(maxsize=4)
+@lru_cache(maxsize=8)
 def uchu_tag(words):
-    """The kicker in a purple tag at the top left (「1本目」 in the samples)."""
-    face = face_of("Serif", 50, True)
+    """The kicker in a channel-coloured seal at the top left."""
+    face = face_of(style.family, 48 if style.family == "Sans" else 50, True)
     width = round(face.getlength(words)) + 64
     layer = Image.new("RGBA", (width, 84), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
     draw.rectangle((0, 0, width, 83), fill=style.tag)
-    draw.text((32, 42), words, font=face, fill=style.tag_text, anchor="lm")
+    if style.kagaku or style.mukashi or style.okane or style.shoku or style.jinja or style.edo:
+        draw.rectangle((width - 7, 0, width, 83), fill=style.tag_text)
+    draw.text((30, 42), words, font=face, fill=style.tag_text, anchor="lm")
     return layer
 
 
 def uchu_label(words):
-    if style.meiga:
+    if style.meiga or style.kagaku:
         return meiga_label(words)
     return uchu_label_rows(words)
 
 
 @lru_cache(maxsize=64)
 def meiga_label(words):
-    """"meiga": the label at the top: what is before 「｜」 big in white mincho (1 or 2 rows, the keywords in gold), what is
-    after it small in gold under it (the painter and the year). Returns the layer, cut to what it holds, and where."""
+    """"meiga" & specialized uncovered frames: what is before 「｜」 big at the top (1 or 2 rows, keywords highlighted),
+    what is after it small under it. Leaves the center of the photo 100% uncovered."""
     big, _, small = words.partition("｜")
     layer = Image.new("RGBA", (W, 460), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
-    rows, size = fit(big.strip(), 980, 96, 2, smallest=60)
-    face = face_of("Serif", size, True)
+    family = style.family if (style.kagaku or style.okane or style.shoku) else "Serif"
+    mark = uchu_mark()
+    rows, size = fit(big.strip(), 980, 92 if family == "Sans" else 96, 2, smallest=56)
+    face = face_of(family, size, True)
     y = 24
     for row in rows.splitlines():
-        draw_marked_row(draw, y, row, face, "#ffffff", MEIGA_GOLD, 6, "#050505")
+        draw_marked_row(draw, y, row, face, "#ffffff", mark, 7 if family == "Sans" else 6, "#050505")
         y += size + 20
     if small.strip():
         words_small, small_size = fit(small.strip(), 940, 44, 1, smallest=30)
-        draw_marked_row(draw, y + 6, words_small, face_of("Serif", small_size, True), "#f3d68e", "#f3d68e", 4,
+        sub_colour = "#7ef9ff" if style.kagaku else "#ffe8a3" if (style.okane or style.shoku) else "#f3d68e"
+        draw_marked_row(draw, y + 6, words_small, face_of(family, small_size, True), sub_colour, sub_colour, 5,
                         "#050505")
     soft = ImageChops.offset(layer.getchannel("A"), 0, 6).filter(ImageFilter.GaussianBlur(9))
     shadow = Image.new("RGBA", layer.size, (0, 0, 0, 0))
@@ -1617,12 +1648,13 @@ def meiga_whole(image, position, height):
 
 @lru_cache(maxsize=64)
 def uchu_label_rows(words):
-    """What the picture shows (its "note") or the scene's value, big in white mincho at the top, the keywords in red,
+    """What the picture shows (its "note") or the scene's value, big at the top, keywords highlighted,
     a dark outline and a soft shadow; 1 or 2 rows ("\n"). Returns the layer, cut to what it holds, and where it goes."""
     layer = Image.new("RGBA", (W, 420), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
+    family = style.family if (style.kagaku or style.okane or style.shoku) else "Serif"
     rows, size = fit(words, 980, IKIMONO_LABEL if style.ikimono else 112, 2, smallest=64)
-    face = face_of("Serif", size, True)
+    face = face_of(family, size, True)
     y = 24
     for row in rows.splitlines():
         draw_marked_row(draw, y, row, face, "#ffffff", uchu_mark(), 6, "#050505")
@@ -1636,8 +1668,38 @@ def uchu_label_rows(words):
 
 
 def uchu_mark():
-    """The colour of the keywords: red in space ("uchu"), yellow among the creatures ("ikimono")."""
-    return IKIMONO_YELLOW if style.ikimono else MEIGA_GOLD if style.meiga else UCHU_RED
+    """The keyword accent colour of each uncovered channel frame."""
+    if style.ikimono:
+        return IKIMONO_YELLOW
+    if style.kagaku or style.shoku:
+        return "#ffe14d"
+    if style.okane:
+        return "#ffd54f"
+    if style.jinja:
+        return "#ffd97d"
+    if style.mukashi:
+        return "#f3c969"
+    return MEIGA_GOLD if style.meiga else UCHU_RED
+
+
+@lru_cache(maxsize=32)
+def uchu_edge_ribbon(words):
+    """Slim non-blocking bottom-edge summary/rule/ingredient ribbon (y=1726) for kagaku, mukashi, okane, shoku, jinja."""
+    clean = " ".join(words.splitlines()).strip()
+    family = style.family if (style.kagaku or style.okane or style.shoku) else "Serif"
+    fitted, size = fit(clean, 910, 36, 1, smallest=26)
+    fitted = fitted.replace("\n", " ")
+    face = face_of(family, size, True)
+    text_w = min(920, round(face.getlength(fitted)))
+    pill_w = min(1000, text_w + 68)
+    pill_h = 66
+    layer = Image.new("RGBA", (pill_w, pill_h), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    draw.rounded_rectangle((0, 0, pill_w - 1, pill_h - 1), 14, fill=(10, 14, 20, 204),
+                           outline=ImageColor.getrgb(uchu_mark()) + (190,), width=2)
+    draw.rounded_rectangle((0, 0, 12, pill_h - 1), 6, fill=ImageColor.getrgb(style.tag) + (255,))
+    draw.text((pill_w // 2 + 4, pill_h // 2), fitted, font=face, fill=style.tag_text, anchor="mm")
+    return layer, ((W - pill_w) // 2, 1726)
 
 
 @lru_cache(maxsize=1)
@@ -1688,19 +1750,19 @@ def ikimono_plate(shot):
 
 
 def uchu_layout(beat, release, has_photo):
-    """The "uchu" frame. Fixed (there from the first frame): the kicker's purple tag at the top left. A picture
-    scene shows its value big at the top (each picture's note does the same, drawn by Scene.render); a scene without
-    a picture shows its value or label big in the middle of the starfield, its headline under it."""
+    """The "uchu" frame & specialized uncovered channel frames (kagaku, mukashi, okane, shoku, jinja, edo, meiga)."""
     parts = []
+    specialized = style.kagaku or style.mukashi or style.okane or style.shoku or style.jinja
     if release.kicker:
         parts.append(("fixed", uchu_tag(release.kicker), (0, UCHU_TAG_Y), 0))
     if not has_photo:
         image = (ikimono_page() if style.ikimono else meiga_wall() if style.meiga else starfield(H)).copy()
         chapter = beat.value or beat.label
+        family = style.family if (style.kagaku or style.okane or style.shoku) else "Serif"
 
         def head(d):
             words, size = fit(chapter, 980, 140, 2, smallest=72)
-            face = face_of("Serif", size, True)
+            face = face_of(family, size, True)
             rows = words.splitlines()
             for index, row in enumerate(rows):
                 draw_marked_row(d, 760 + index * (size + 24) - (len(rows) - 1) * (size + 24) // 2, row, face,
@@ -1709,7 +1771,7 @@ def uchu_layout(beat, release, has_photo):
         def name(d):
             words, size = fit(beat.headline, 940, 60, 2, smallest=42)
             for index, row in enumerate(words.splitlines()):
-                draw_marked_row(d, 960 + index * (size + 20), row, face_of("Serif", size, True), "#ffffff",
+                draw_marked_row(d, 960 + index * (size + 20), row, face_of(family, size, True), "#ffffff",
                                 uchu_mark(), 5, "#050505")
         parts.append(piece("row", head, 0))
         if beat.headline and beat.value:
@@ -1717,8 +1779,16 @@ def uchu_layout(beat, release, has_photo):
         return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), [part for part in parts if part]
     image = Image.new("RGB", (W, H), "#03040a")
     if beat.value:
-        art, at = uchu_label(beat.value)
+        top_text = beat.value
+        if specialized and beat.headline and "｜" not in top_text:
+            clean_head = beat.headline.replace("\n", "")
+            if clean_head and clean_head not in top_text:
+                top_text = f"【{top_text}】{clean_head}" if len(top_text) <= 4 else f"{top_text}｜{clean_head}"
+        art, at = uchu_label(top_text)
         parts.append(("row", art, at, 0))
+    if specialized and beat.evidence:
+        ribbon, ribbon_at = uchu_edge_ribbon(beat.evidence)
+        parts.append(("row", ribbon, ribbon_at, 1))
     return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), [part for part in parts if part]
 
 
@@ -3731,8 +3801,9 @@ def draw_plain_caption(image, caption, age=1.0):
         face, step, stroke, mark = face_of("Serif", KAMI_CAPTION, True), KAMI_CAPTION + 20, 7, "#ffffff"
     elif style.retro:   # "showa": white gothic, a heavy black outline, the keywords in yellow
         face, step, stroke, mark = face_of("Sans", SHOWA_CAPTION, True), SHOWA_CAPTION + 22, 9, SHOWA_YELLOW
-    elif style.uchu:   # "uchu": white mincho, a dark outline, the keywords in red ("ikimono": yellow)
-        face, step, stroke, mark = face_of("Serif", UCHU_CAPTION, True), UCHU_CAPTION + 22, 6, uchu_mark()
+    elif style.uchu:   # "uchu" & specialized uncovered frames: Sans for kagaku/okane/shoku, Serif for mukashi/jinja/edo
+        fam = style.family if (style.kagaku or style.okane or style.shoku) else "Serif"
+        face, step, stroke, mark = face_of(fam, UCHU_CAPTION, True), UCHU_CAPTION + 22, (7 if fam == "Sans" else 6), uchu_mark()
     else:
         face, step, stroke, mark = face_of("Serif", NAZO_CAPTION, True), NAZO_CAPTION + 22, 5, NAZO_ORANGE
     height = step * len(rows) + 20
@@ -3971,18 +4042,19 @@ def draw_nazo_quote(image, line, age, hook):
         return draw_showa_hook(image, line)
     if style.countdown:   # a hook that is the first part of a sentence does not end on its comma
         line = line.rstrip("、")
-    framed = style.ikimono or style.meiga   # the hook under the window or the painting, at most 3 rows
+    framed = style.ikimono or style.meiga or style.kagaku   # the hook sits low (y=1405), leaving the center uncovered
     words, size = fit(line, 1000, IKIMONO_HOOK if framed else 112, 3 if framed else 4, smallest=60)
     rows = words.splitlines()
     step = size + 26
-    middle = (IKIMONO_HOOK_Y if style.ikimono else MEIGA_HOOK_Y if style.meiga
+    middle = (IKIMONO_HOOK_Y if style.ikimono else MEIGA_HOOK_Y if (style.meiga or style.kagaku)
               else H * (UCHU_HOOK if style.uchu else 0.47))
     y = round(middle - step * len(rows) / 2)
-    face = face_of("Sans" if style.drama else "Serif", size, True)
+    sans_hook = style.drama or style.kagaku or style.okane or style.shoku
+    face = face_of("Sans" if sans_hook else "Serif", size, True)
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
     mark_colour = SHOWA_RED if style.drama else uchu_mark() if style.uchu else NAZO_RED
-    stroke_w = 9 if style.drama else 8
+    stroke_w = 9 if sans_hook else 8
     for index, row in enumerate(rows):
         draw_marked_row(draw, y + index * step, row, face, "#ffffff", mark_colour, stroke_w, "#050505")
     soft = ImageChops.offset(layer.getchannel("A"), 0, 6).filter(ImageFilter.GaussianBlur(9))

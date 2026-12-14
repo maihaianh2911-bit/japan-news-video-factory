@@ -62,35 +62,36 @@ NEWS, REMIX = "maihaianh2911-bit/japan-news-video-factory", "maihaianh2911-bit/j
 # "The 14 channels since 8/12/2026"). Channel 1 was "Hoàng gia Nhật trước Reiwa" until 11/12/2026, when the owner made it
 # 昭和の物語 ("gộp cả hai, làm 昭和の物語 đi"). The issues opened before keep their old titles and labels.
 CHANNELS = {
-    1: ("昭和の物語", NEWS, "b60205", "Chuyện Shōwa (từ 11/12/2026): vợ chồng, gia đình của sao Shōwa và chuyện thật của người Nhật nổi tiếng thời Minh Trị–Shōwa; thỉnh thoảng hoàng gia (皇室の物語, 皇室秘話)"),
-    2: ("Review phim A", NEWS, "1d76db", "Review phim tình cảm, phim truyền hình — cắt từ video chủ kênh gửi"),
-    3: ("Sao Nhật A", NEWS, "e99695", "Sao Nhật: cắt video YouTube (kênh đã ra khỏi beta) — từ video chủ kênh gửi"),
+    1: ("昭和の物語", NEWS, "b60205", "Chuyện Shōwa: vợ chồng, gia đình của sao Shōwa và chuyện thật của người Nhật nổi tiếng thời Minh Trị–Shōwa; thỉnh thoảng hoàng gia (皇室の物語, 皇室秘話)"),
+    2: ("Khoa học Vũ trụ & Trái Đất", NEWS, "1d76db", "Vũ trụ, Hành tinh & Thiên văn kỳ thú (宇宙と地球の衝撃科学) — video .mp4 & ảnh 4K Public Domain NASA/ESO + vòng tâm điểm & thước đo mảnh không che ảnh; khung kagaku"),
+    3: ("Sao Nhật A (ĐÃ NGHỈ)", NEWS, "e99695", "ĐÃ NGHỈ từ 14/12/2026 (kênh ngoài Beta) — giữ bảng lịch sử cũ để tra chống trùng"),
     4: ("Hoàng gia Nhật Reiwa", NEWS, "f9d0c4", "Hoàng gia Nhật thời hiện đại (Masako, Aiko, Akishino) — cắt đoạn ≤ 5s tắt tiếng từ hộp nguon-kenh-04 xen ảnh báo chí thật, hoặc tự dựng từ ảnh thật; dấu 皇室秘話 / 令和の皇室"),
-    5: ("Review hoạt hình A", NEWS, "8b4513", "Review hoạt hình — cắt từ video chủ kênh gửi"),
+    5: ("Cổ tích & Truyền thuyết", NEWS, "8b4513", "Góc khuất Đồng dao, Cổ tích Nhật/Grimm bản gốc & Quái đàm dân gian (昔ばなし裏録) — ~70% tranh màu nước mực Tàu giấy Washi cổ + ~30% tranh khắc/sách cổ bảo tàng không khung che; khung mukashi"),
     6: ("Thế chiến 2", NEWS, "c5a572", "Hồ sơ góc khuất Thế chiến 2 & Thời Shōwa (1930–1975) — phim tư liệu Public Domain (Commons/NARA) xen bản đồ chiến sự kiroku_zu và ảnh tư liệu thật mở ngay từ 0.0s, khung kiroku"),
-    7: ("Truyện bảng tin", NEWS, "0e8a16", "Truyện bảng tin: từng bài viết hiện lần lượt — tự dựng, khung bbs"),
+    7: ("Tiền bạc & Chế độ", NEWS, "0e8a16", "Lương hưu 年金, Trợ cấp nhà nước không tự nộp là mất & Luật giấy tờ Nhật (損しないお金と制度) — ảnh giấy tờ/tiền yên thật + Video B-roll không khung che + 2 dải tóm tắt mảnh; khung okane"),
     8: ("Giai thoại Edo – Chiến Quốc", NEWS, "3a3a3a", "Sự thật rùng mình & luật lệ thời Edo – Chiến Quốc — tranh khắc gỗ ukiyo-e thật, ảnh di tích/bảo tàng, bản đồ kiroku_zu và tranh AI cùng nét ukiyo-e bù cảnh thiếu; khung edo"),
-    9: ("Chuyện thật ít người biết 3選", NEWS, "fbca04", "Chuyện thật ít người biết ở Nhật …3選 — tự dựng, khung showa, ảnh thật"),
-    10: ("Review hoạt hình B", NEWS, "0052cc", "Review hoạt hình (so với kênh 5) — cắt từ video chủ kênh gửi"),
-    11: ("Review phim B", NEWS, "5319e7", "Review phim hình sự, chuyện thật — cắt từ video chủ kênh gửi"),
+    9: ("Thực phẩm & Sức khỏe", NEWS, "fbca04", "Soi nhãn Thực phẩm Siêu thị, Phụ gia & Ăn đúng sống thọ tuổi 40+ (食と健康の裏知識) — ~50% Video B-roll thực phẩm + ~50% ảnh hàng Nhật thật + thẻ soi nhãn 原材料チェック; khung shoku"),
+    10: ("Đền chùa & Lễ nghi Nhật", NEWS, "0052cc", "Bí ẩn Đền chùa, Tâm linh Thần đạo & Phép tắc truyền thống (神社・風習と日本の禁忌) — ảnh 4K & Video B-roll đền Thần đạo Nhật lộ 100% không khung che + chữ Mincho sơn son thếp vàng; khung jinja"),
+    11: ("Review phim B (ĐÃ NGHỈ)", NEWS, "5319e7", "ĐÃ NGHỈ từ 14/12/2026 — giữ bảng lịch sử cũ để tra chống trùng"),
     12: ("Truyện 2ch gia đình A", NEWS, "006b75", "Truyện bảng tin 2ch gia đình – điều dưỡng cha mẹ già – thừa kế lật kèo (kênh ở lại beta) — tự dựng, khung 2ch"),
     13: ("Tâm lý người trưởng thành", NEWS, "d11f1f", "Tâm lý & câu nói cấm kỵ tuổi 35–75+ — sân khấu bầu trời sao & ẩn dụ người que phát sáng Neon, phụ đề trượt theo từng chữ đọc; khung neon"),
-    14: ("Bí ẩn Bản đồ & Địa lý", NEWS, "4b0082", "Bí ẩn bản đồ & địa lý Nhật Bản / Châu Á — bản đồ vệ tinh 国土地理院 + vùng sáng ranh giới tỉnh/vùng lõm + mũi tên động xen ảnh thực địa thật; khung chiri"),
+    14: ("Bí ẩn Bản đồ & Địa lý", NEWS, "4b0082", "Bí ẩn bản đồ & địa lý Nhật Bản — bản đồ vệ tinh 国土地理院 + vùng sáng ranh giới tỉnh/vùng lõm + mũi tên động xen ảnh thực địa thật; khung chiri"),
 }
-# The six accounts production focuses on: marked ★ by --list.
-FOCUS = {4, 6, 8, 12, 13, 14}
+# The 12 active production accounts locked on 14/12/2026 (channels 3 and 11 are retired).
+RETIRED = {3, 11}
+FOCUS = {1, 2, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14}
 MAKES = {
-    1: ("magazine (hoặc story · album · band)", "ảnh thật máy tìm; video chủ kênh gửi nếu có"),
-    2: ("band (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
-    3: ("band · magazine (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
+    1: ("magazine (hoặc story · album · band)", "ảnh thật máy tìm; nhạc sáo chủ kênh owner-flute-1-long.mp3"),
+    2: ("kagaku", "video .mp4 & ảnh 4K Public Domain NASA/ESO + vòng khoanh tâm điểm & thước đo mảnh không che ảnh"),
+    3: ("(đã nghỉ)", "không mở phiếu mới"),
     4: ("magazine · full · band", "đoạn cắt ≤ 5 giây tắt tiếng từ hộp nguon-kenh-04 xen ảnh báo chí thật (hoặc ảnh thật máy tìm)"),
-    5: ("band (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
-    6: ("kiroku", "phim tư liệu Public Domain (video: Commons/NARA) + bản đồ chiến sự (tools/kiroku_zu.py) + ảnh tư liệu thật mở ngay từ 0.0s; 62–66 giây"),
-    7: ("bbs", "không cần ảnh: các bài viết vẽ bằng máy"),
+    5: ("mukashi", "~70% tranh màu nước mực Tàu giấy Washi cổ (depth 3D) + ~30% tranh khắc/sách cổ bảo tàng không khung che"),
+    6: ("kiroku", "phim tư liệu Public Domain (video: Commons/NARA) + bản đồ chiến sự (tools/kiroku_zu.py) + ảnh tư liệu thật mở ngay từ 0.0s"),
+    7: ("okane", "ảnh giấy tờ/sổ hưu trí/tiền yên thật + Video B-roll không khung che + 2 dải tóm tắt số tiền/hạn chót"),
     8: ("edo", "tranh khắc gỗ ukiyo-e / emaki thật (jps:, wiki:) + ảnh di tích/bảo tàng + bản đồ kiroku_zu + tranh AI cùng phong cách bù cảnh thiếu"),
-    9: ("showa", "ảnh thật máy tìm"),
-    10: ("band (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
-    11: ("band (hoặc full)", "đoạn cắt ≤ 5 giây từ video chủ kênh gửi"),
+    9: ("shoku", "~50% Video B-roll thực phẩm thật + ~50% ảnh hàng Nhật thật + thẻ soi nhãn mặt sau 原材料チェック"),
+    10: ("jinja", "ảnh 4K & Video B-roll đền Thần đạo Nhật lộ 100% không khung che + chữ Shippori Mincho sơn son thếp vàng"),
+    11: ("(đã nghỉ)", "không mở phiếu mới"),
     12: ("2ch", "thẻ thoại bảng tin vẽ bằng máy (news/talk.py); tranh minh hoạ nếu có"),
     13: ("neon", "sân khấu sao + người que phát sáng Neon 2x + phụ đề trượt theo từng chữ đọc (news/neon.py)"),
     14: ("chiri", "bản đồ vệ tinh 国土地理院 + polygon phát sáng + mũi tên động + ảnh thực địa thật (news/chiri.py)"),
@@ -98,9 +99,11 @@ MAKES = {
 
 # Channel 1 stays strictly sealed (昭和の物語, 皇室の物語, 皇室の話題, 皇室秘話); Channel 4 shares 皇室秘話 and 令和の皇室.
 SEALS = {"昭和の物語": {1}, "皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1, 4}, "令和の皇室": {4},
+         "昔ばなし裏録": {5}, "江戸秘録": {8},
          "夫婦の物語": {3, 4}, "家族の物語": {3, 4}, "昭和のスター": {3, 4}, "あの人の今": {3, 4}, "人物伝": {3, 4}}
 SEALED_CHANNELS = {1}   # the channels whose story must carry one of their seals
-FRAMES = {"showa": {9}, "bbs": {7}, "2ch": {12}, "neon": {13}, "chiri": {14}, "kiroku": {6}, "edo": {8}}
+FRAMES = {"kagaku": {2}, "mukashi": {5}, "kiroku": {6}, "okane": {7}, "bbs": {7}, "edo": {8},
+          "shoku": {9}, "showa": {9}, "jinja": {10}, "2ch": {12}, "neon": {13}, "chiri": {14}}
 SPLIT = "2026-12-04"    # the seal of channel 1 is asked for since that day
 BUSY = {NEWS: "jnews-busy", REMIX: "remix-busy"}
 EXTRA = {NEWS: ["jnews"], REMIX: ["remix"]}   # the kind label of each repo's issues
@@ -341,11 +344,12 @@ def main(argv):
         deliver(argv[1], argv[2])
         return
     if argv[:1] == ["--list"]:
-        print("★ = 6 kênh tập trung sản xuất (chủ kênh, 9/12/2026): " + ", ".join(map(str, sorted(FOCUS))) + "\n")
+        print("★ = 12 kênh vận hành chính thức (chốt 14/12/2026; kênh 3 & 11 đã nghỉ): " + ", ".join(map(str, sorted(FOCUS))) + "\n")
         for number, (name, repo, _, about) in sorted(CHANNELS.items()):
             frame, material = MAKES[number]
             where = "repo news " if repo == NEWS else "repo remix"
-            print(f"{'★' if number in FOCUS else ' '}{number:2d}. {name}\n      {where} ({repo.split('/')[1]}) · khung: {frame}\n      {about}\n"
+            mark = "✕" if number in RETIRED else ("★" if number in FOCUS else " ")
+            print(f"{mark}{number:2d}. {name}\n      {where} ({repo.split('/')[1]}) · khung: {frame}\n      {about}\n"
                   f"      hình: {material}")
         return
     note = ""
@@ -357,6 +361,8 @@ def main(argv):
     number, japanese, vietnamese = int(argv[0]), argv[1], argv[2]
     if number not in CHANNELS:
         sys.exit(f"there is no channel {number}: the channels are 1–14 (python tools/video_issue.py --list)")
+    if number in RETIRED:
+        sys.exit(f"channel {number} ({CHANNELS[number][0]}) is retired since 14/12/2026: only the 12 active channels {sorted(FOCUS)} open new issues")
     if not japanese.strip() or not vietnamese.strip():
         sys.exit("give the Japanese title and the idea in Vietnamese")
     name, repo, _, _ = CHANNELS[number]

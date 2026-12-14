@@ -9,25 +9,21 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 
 Tiêu đề mỗi bảng ghi số kênh của nó: `python tools/video_issue.py --story stories/<tên>.json` so số kênh trong tên phiếu với bảng chứa kịch bản, và dừng lại nếu khác (đăng nhầm kênh).
 
-**Từ 8/12/2026: bảng 14 kênh mới** (`CLAUDE.md`, phần đầu). Bên viết kịch bản đọc trang này trước khi viết để không
-kể lại một chuyện đã làm; Claude thêm dòng của video vào bảng của kênh nó lúc đẩy đi dựng. Kênh 1 giữ nguyên bảng của
-nó. Kênh 9 giữ bảng cũ (vẫn là dạng 3選, khung showa). Các kênh 2–7 và 10–14 đổi dạng nội dung: bảng của dạng cũ được
-giữ lại, tiêu đề ghi **ĐÃ DỪNG 8/12/2026** (không ghi video mới vào đó), và mỗi kênh có **bảng mới** ngay dưới đây.
-Kênh 8 (Chuyện người nổi tiếng thế giới, từ 9/12/2026) ghi ở `DA-LAM.md` của `japan-remix-video-factory`. Hoàng gia Anh (trước là kênh 2 và 12)
-đã dừng: danh sách cũ cũng ở repo đó.
+**Từ 14/12/2026: Chốt chính thức 12 kênh vận hành tại kho này** (`1, 2, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14`; `CLAUDE.md` phần đầu & `docs/KENH-NHAT.md` của `japan-video-factory`). Hai kênh **`3`** và **`11`** đã nghỉ hẳn (**ĐÃ DỪNG / ĐÃ NGHỈ 14/12/2026**). Toàn bộ bảng lịch sử cũ (kể cả `DA-LAM.md` bên kho lưu trữ `japan-remix-video-factory`) đều được giữ nguyên để tra cứu chống trùng đề tài trước khi lên kịch bản mới.
 
-## Các bảng mới từ 8/12/2026
+## Các bảng kênh vận hành (chốt 14/12/2026)
 
-### Kênh 2 — Review phim A (từ 8/12/2026) (0 video)
+### Kênh 2 — Khoa học Vũ trụ & Trái Đất (từ 14/12/2026) (1 video)
 
-Phim tình cảm, phim truyền hình; cắt từ video chủ kênh gửi. Ghi tên phim ở cột Chuyện: một phim chỉ review một lần trên cả kênh 2 và 11.
+Vũ trụ, tàu thăm dò, hành tinh & thiên văn kỳ thú (`宇宙と地球の衝撃科学`), khung `kagaku`: video `.mp4` (`video:nasa:...`) & ảnh 4K Public Domain (`nasa:...`, ESO) lộ 100% không khung che + dải thông số mảnh sát đáy. Đọc thêm bảng `Khoa học vũ trụ — trước là Kênh 4 (ĐÃ DỪNG)` bên dưới để không lặp đề tài.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 14/12/2026 | 昭和52年に旅立った「ボイジャー1号」が人類初の“1光日”の彼方で起こした奇跡 | Tàu Voyager 1 phóng năm Shōwa 52 chạm cột mốc 1 ngày ánh sáng (25,9 tỷ km), phục hồi tín hiệu kỳ diệu tháng 12/2026 và mang đĩa vàng ghi tiếng sáo Shakuhachi cùng lời chào tiếng Nhật bay mãi giữa vũ trụ | #225 | `2026-12-14-voyager-1koujitsu` |
 
-### Kênh 3 — Sao Nhật A (từ 8/12/2026) (2 video)
+### Kênh 3 — Sao Nhật A (ĐÃ DỪNG 14/12/2026 — kênh đã nghỉ hẳn, ngoài Beta, không ghi video mới vào đây) (2 video)
 
-Cắt video YouTube về sao Nhật, từ video chủ kênh gửi. Đọc cả bảng kênh 4 và bảng "Chuyện đời sao Nhật" đã dừng.
+Chỉ giữ lại để tra chống trùng cho Kênh 1 (`昭和の物語`).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -52,12 +48,13 @@ Bản thử đã làm (không lặp lại): `2026-12-11-thu-uchu-taiyo-nashi` (T
 | 13/12/2026 | もし宇宙服を着て木星に飛び込んだら | Nhảy vào sao Mộc trong bộ đồ phi hành gia: mây amoniac, sét, hydro kim loại lỏng | #207 | `2026-12-13-mokusei-dive` |
 | 14/12/2026 | もし地球の回転が止まったら | Nếu Trái Đất ngừng quay: gió vượt tốc độ âm thanh, một ngày dài một năm, biển dồn về hai cực | #216 | `2026-12-14-jiten-teishi` |
 
-### Kênh 5 — Review hoạt hình A (từ 8/12/2026) (0 video)
+### Kênh 5 — Cổ tích & Truyền thuyết (từ 14/12/2026) (1 video)
 
-Review hoạt hình, cắt từ video chủ kênh gửi. Một bộ chỉ review một lần trên cả kênh 5 và 10.
+Góc khuất đồng dao Nhật, cổ tích bản gốc & truyền thuyết dân gian (`昔ばなし・童謡と奇談の裏の顔`), khung `mukashi`, dấu `昔ばなし裏録`: ~70% tranh màu nước mực Tàu giấy Washi cổ (bật `depth` 3D) + ~30% tranh khắc/sách cổ bảo tàng không khung che.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 14/12/2026 | 「そなたの首をチョンと切るぞ」童謡『てるてる坊主』から消された3番の歌詞と本当の由来 | Lời 3 bị xóa khỏi sách giáo khoa của đồng dao Teru Teru Bōzu (1921), truyền thuyết nhà sư cầu nắng và lý do không được vẽ mặt búp bê cầu nắng từ đầu | #226 | `2026-12-14-teruteru-bozu-3ban` |
 
 ### Kênh 6 — Thế chiến 2 (từ 8/12/2026; nâng cấp 14/12/2026) (5 video)
 
@@ -71,12 +68,13 @@ Hồ sơ góc khuất Thế chiến 2 & Thời Shōwa (`1930–1975`), nhịp nh
 | 14/12/2026 | ミッドウェー海戦：日本海軍はなぜ1日で空母4隻を失ったのか | Trận Midway 6/1942: bức điện giả 'AF thiếu nước ngọt', Nhật mất 4 tàu sân bay trong một ngày | #212 | `2026-12-14-midway` |
 | 14/12/2026 | 原爆投下の第一候補だった「京都」を、土壇場でリストから消させた男の正体 | Bộ trưởng Chiến tranh Mỹ Henry Stimson 3 lần bác bỏ danh sách mục tiêu và thuyết phục Tổng thống Truman gạch tên Kyoto khỏi mục tiêu ném bom nguyên tử số 1 chỉ 12 ngày trước Hiroshima | #220 | `2026-12-14-kyoto-genbaku-kaihi` |
 
-### Kênh 7 — Truyện bảng tin (từ 8/12/2026) (0 video)
+### Kênh 7 — Tiền bạc & Chế độ (từ 14/12/2026) (1 video)
 
-Tự dựng, khung `bbs`.
+Lương hưu `年金`, trợ cấp nhà nước không tự nộp đơn là mất & luật giấy tờ Nhật (`損しないお金と制度`), khung `okane`: ảnh tiền yên / sổ hưu trí / giấy tờ thật + Video B-roll lộ 100% không khung che + dải tóm tắt mảnh sát đáy.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 14/12/2026 | 役所は教えてくれない…申請しないと1円ももらえない国のお金4選 | 4 khoản tiền nhà nước không tự đi nộp đơn là mất trắng 0 yên: 高年齢求職者給付金 (tối đa ~37 vạn), 葬祭費・埋葬料 (3–7 vạn), 介護住宅改修費助成 (tối đa 18 vạn, bắt buộc nộp trước khi thi công), 高額介護合算療養費 | #227 | `2026-12-14-shinsei-okane-4sen` |
 
 ### Kênh 8 — Giai thoại Edo – Chiến Quốc (từ 14/12/2026, chuyển về repo news) (1 video)
 
@@ -86,16 +84,23 @@ Sự thật rùng mình, hình phạt, luật ngầm & đời sống thời Edo 
 | --- | --- | --- | --- | --- |
 | 14/12/2026 | 死刑を免れたはずの罪人が泣いて震えた、江戸の「島流し」の過酷すぎる真実 | Sự thật tàn khốc của hình phạt lưu đày ra đảo (島流し) thời Edo khiến tội nhân khóc xin xử tử: cắt đứt hộ tịch, không cấp lương thực, hải lưu Kuroshio giam cầm hơn 20 năm và những bia mộ tròn hướng về Edo trên đảo Hachijō-jima | #221 | `2026-12-14-edo-shimanagashi` |
 
-### Kênh 10 — Review hoạt hình B (từ 8/12/2026) (0 video)
+### Kênh 9 — Thực phẩm & Sức khỏe (từ 14/12/2026) (1 video)
 
-Như kênh 5, để so sánh. Đọc cả bảng kênh 5.
+Soi nhãn thực phẩm siêu thị, phụ gia & ăn đúng sống thọ tuổi 40+ (`食と健康の裏知識`), khung `shoku`: ~50% Video B-roll thực phẩm tươi sáng + ~50% ảnh hàng Nhật thật + dải `原材料チェック` sát đáy (nêu danh mục chung, không bêu tên thương hiệu).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 14/12/2026 | 健康にいいと思って買いがち…実はほぼ油と添加物で出来ているスーパーの食品4選 | 4 thực phẩm siêu thị tưởng lành mạnh nhưng chủ yếu là dầu thực vật/đường/phụ gia & cách đọc nhãn mặt sau: コーヒーフレッシュ (0% sữa), カニカマ giá rẻ, 準チョコレート, みりん風調味料 | #228 | `2026-12-14-super-shokuhin-4sen` |
 
-### Kênh 11 — Review phim B (từ 8/12/2026) (0 video)
+### Kênh 10 — Đền chùa & Lễ nghi Nhật (từ 14/12/2026) (1 video)
 
-Phim hình sự, chuyện thật; cắt từ video chủ kênh gửi. Đọc cả bảng kênh 2.
+Phép tắc đi lễ đền Thần đạo, tâm linh & phong tục truyền thống Nhật (`神社・風習と日本の禁忌`), khung `jinja`: ảnh 4K & Video B-roll đền chùa Nhật lộ 100% không khung che + chữ Mincho sơn son thếp vàng + dải quy tắc mảnh sát đáy.
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+| 14/12/2026 | 良かれと思ってやりがち…実は神様に失礼になる神社参拝のNG行動4選 | 4 điều kiêng kỵ khi đi lễ đền Thần đạo: đi giữa lối 正中, ném đồng xu お賽銭 từ xa, ngậm trực tiếp gáo nước 手水舎 và chỉ cầu xin cá nhân mà không xưng tên cảm tạ trước | #229 | `2026-12-14-jinja-ng-sahou` |
+
+### Kênh 11 — Review phim B (ĐÃ DỪNG 14/12/2026 — kênh đã nghỉ hẳn, không ghi video mới vào đây) (0 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -328,7 +333,7 @@ khi chia kênh, nay nằm ở bảng Hoàng gia Nhật.
 | 24/11/2026 | 史上最悪の大災害 第10位 タイタニック号の沈没 | Titanic và người Nhật duy nhất sống sót | #67 | — |
 | 24/11/2026 | 史上最悪の大災害 第9位 ニオス湖の悲劇 | Hồ Nyos: khí độc giết hơn 1.700 người trong một đêm | #76 | — |
 
-## Chuyện thật ít người biết 3選 (tên từ 8/12/2026; trước là Nhật Bản bị lãng quên, Đồ dùng) — kênh 9 (18 video)
+## Chuyện thật ít người biết 3選 & Đồ dùng (ĐÃ DỪNG 14/12/2026 — trước là kênh 9, không ghi video mới vào đây) (18 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
