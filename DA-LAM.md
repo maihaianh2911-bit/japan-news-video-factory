@@ -54,7 +54,7 @@ Review hoạt hình, cắt từ video chủ kênh gửi. Một bộ chỉ review
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-### Kênh 6 — Thế chiến 2 (từ 8/12/2026) (3 video)
+### Kênh 6 — Thế chiến 2 (từ 8/12/2026) (4 video)
 
 Từ 9/12/2026: tài liệu lịch sử trầm tĩnh, nhiều số liệu, khung `kiroku` (90–100 giây; từ 11/12/2026 tối thiểu 60 giây, không trần), ảnh tư liệu thật (trước đó:
 cảnh quay YouTube xen ảnh tư liệu, chưa làm video nào). Một sự kiện chỉ kể một lần.
@@ -64,6 +64,7 @@ cảnh quay YouTube xen ảnh tư liệu, chưa làm video nào). Một sự ki�
 | 09/12/2026 | 西南戦争：なぜ英雄・西郷隆盛は賊軍の将となったのか | Chiến tranh Tây Nam 1877: Saigō Takamori, công thần lớn nhất Minh Trị, cầm quân chống chính phủ do chính mình lập; Kumamoto, Tabaruzaka, Shiroyama; ông chết, rồi được ân xá năm 1889 và dựng tượng ở Ueno (tài liệu lịch sử 90–100 giây, khung kiroku) | #198 | `2026-12-09-seinan-senso` |
 | 11/12/2026 | 世界最大の戦艦は、なぜわずか2時間で沈んだのか | Thiết giáp hạm Yamato: đóng bí mật ở Kure, xong năm 1941 khi máy bay đã thay chiến hạm; 'khách sạn Yamato' nằm ở căn cứ; 7/4/1945 ra trận một chiều không máy bay yểm trợ, 380 máy bay Mỹ đánh chìm trong 2 giờ, hơn 3000 người chết; tổng kết 3 lý do (tài liệu lịch sử, khung kiroku) | #203 | `2026-12-11-senkan-yamato` |
 | 13/12/2026 | 八甲田雪中行軍：なぜ199人が死に、もう一隊は全員生還したのか | Hành quân trên tuyết Hakkōda 1/1902: 210 lính trung đoàn 5 Aomori gặp bão tuyết, 199 người chết (vụ nạn leo núi lớn nhất thế giới thời cận đại); cùng lúc đội Hirosaki 38 người của đại úy Fukushima vượt cùng núi, 224 km không ai chết; 3 khác biệt (người dẫn đường, đồ chống rét, quân số); 7 người dẫn đường bị bỏ lại, 28 năm sau mới được biết, dựng bia 'thất dũng sĩ' (Claude tự viết theo lời chủ kênh 'tự viết đi, xong dựng luôn'; khung kiroku cửa sổ 1:1, 116 giây) | #210 | `2026-12-13-hakkoda-setchu` |
+| 14/12/2026 | ミッドウェー海戦：日本海軍はなぜ1日で空母4隻を失ったのか | Trận Midway 6/1942: Mỹ đọc được mật mã Nhật, dùng một bức điện giả ('máy lọc nước ở Midway hỏng') để biết mục tiêu 'AF' là Midway rồi phục kích; tàu Yorktown sửa 72 giờ kịp ra trận; Nagumo đổi ngư lôi sang bom rồi lại đổi lại; đội máy bay phóng lôi VT-8 mất cả 15 chiếc, 1 người sống; bom bổ nhào làm cháy 3 tàu sân bay trong khoảng 6 phút; Yamamoto vừa đánh cờ shōgi vừa nghe báo; Hiryū chìm, Yamaguchi chết theo tàu; Nhật mất 4 tàu sân bay, hơn 3000 người; Đại bản doanh báo chỉ mất 1 chiếc (Claude tự viết theo lời chủ kênh 'viết 1 kịch bản', duyệt 'ok dung di'; khung kiroku cửa sổ 1:1, 122 giây) | #212 | `2026-12-14-midway` |
 
 ### Kênh 7 — Truyện bảng tin (từ 8/12/2026) (0 video)
 

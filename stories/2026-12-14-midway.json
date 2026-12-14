@@ -93,7 +93,8 @@
   "file:stories/media/2026-12-14-midway/kazu-senshi.mp4",
   "file:stories/media/2026-12-14-midway/kazu-happyo.mp4",
   "file:stories/media/2026-12-14-midway/kaidoku-han.jpg",
-  "file:stories/media/2026-12-14-midway/hook-hiryu.jpg"
+  "file:stories/media/2026-12-14-midway/hook-hiryu.jpg",
+  "file:stories/media/2026-12-14-midway/kaidoku-han-2.jpg"
  ],
  "music": {
   "pick": "58-1",
@@ -184,10 +185,10 @@
    ],
    "photo": [
     {
-     "pick": "63-1",
+     "pick": "65-1",
      "move": "push-in",
      "focus": [
-      0.42,
+      0.45,
       0.55
      ],
      "note": "真珠湾の暗号解読班"
@@ -362,14 +363,14 @@
      "note": "零式水上偵察機"
     },
     {
-     "pick": "3-6",
+     "pick": "3-2",
      "move": "push-in",
-     "line": 2,
      "focus": [
       0.5,
-      0.45
+      0.3
      ],
-     "note": "赤城の艦橋の南雲（中央）"
+     "line": 2,
+     "note": "機動部隊司令長官 南雲"
     }
    ]
   },
