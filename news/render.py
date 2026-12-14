@@ -435,11 +435,29 @@ def phrases(value):
             if not piece:
                 continue
             if parts and (piece[0] in NO_START or parts[-1][-1] in NO_END or piece.isspace()
-                          or (NUMBER_END.search(parts[-1]) and NUMBER_TAIL.match(piece))):
+                          or (NUMBER_END.search(parts[-1]) and NUMBER_TAIL.match(piece))
+                          or (MONTHS.search(parts[-1]) and piece.startswith("月"))):
                 parts[-1] += piece
             else:
                 parts.append(piece)
     return parts
+
+
+DIGIT = re.compile(r"[0-9０-９]")
+MONTHS = re.compile(r"[0-9０-９数何幾][かヶカヵケ箇]$")   # "4か" + "月探し…": the counter "か月" stays whole
+
+
+def script(letter):
+    """The kind of a letter, for a cut inside a piece: kanji, hiragana, katakana, digit or other."""
+    if DIGIT.match(letter):
+        return "digit"
+    if "ぁ" <= letter <= "ゟ":
+        return "hiragana"
+    if "゠" <= letter <= "ヿ":
+        return "katakana"
+    if "一" <= letter <= "鿿" or letter in "々〆ヶ":
+        return "kanji"
+    return "other"
 
 
 def split_wide(piece, width, face):
@@ -447,9 +465,13 @@ def split_wide(piece, width, face):
     out = []
     while face.getlength(piece) > width and len(piece) > 1:
         fits = max(1, max((i for i in range(1, len(piece)) if face.getlength(piece[:i]) <= width), default=1))
-        allowed = [i for i in range(1, fits + 1) if piece[i] not in NO_START and piece[i - 1] not in NO_END]
+        allowed = [i for i in range(1, fits + 1) if piece[i] not in NO_START and piece[i - 1] not in NO_END
+                   and not (DIGIT.match(piece[i - 1]) and DIGIT.match(piece[i]))]   # never "600" / "0匹"
         natural = [i for i in allowed if piece[i - 1] in " 、。）」』)]〕】"]   # after a space, comma or bracket
-        cut = (natural or allowed or [fits])[-1]
+        # else where the kind of letters changes ("サンショウウオ" / "だったのです。", "あたり" / "6000匹"), not
+        # wherever the width runs out ("だったので" / "す。")
+        turns = [i for i in allowed if script(piece[i - 1]) != script(piece[i]) and len(piece) - i > 2]
+        cut = (natural or turns or allowed or [fits])[-1]
         out.append(piece[:cut].rstrip())
         piece = piece[cut:]
     out.append(piece)
@@ -3681,14 +3703,19 @@ def draw_marked_row(draw, y, row, face, fill, mark_fill, stroke, stroke_fill):
         KEYWORDS = saved
     else:
         spans = marked_spans(row)
+    # Every piece stands on the row's own line: `y` is the top of the whole row (as anchor "lt" puts it), and each
+    # piece is drawn from the font's ascender line below it. Drawn with "lt" on its own, a piece that is only a
+    # comma or a full stop after a keyword (「2021年」+「、」) would put its own small top at `y` and float up
+    # like a ` or a °.
+    top = y - face.getbbox(row, anchor="la")[1]
     place = []
     for words, keyword in spans:
         place.append((x, words, keyword))
         x += face.getlength(words)
     for x, words, _ in place:
-        draw.text((x, y), words, font=face, fill=stroke_fill, anchor="lt", stroke_width=stroke, stroke_fill=stroke_fill)
+        draw.text((x, top), words, font=face, fill=stroke_fill, anchor="la", stroke_width=stroke, stroke_fill=stroke_fill)
     for x, words, keyword in place:
-        draw.text((x, y), words, font=face, fill=mark_fill if keyword else fill, anchor="lt")
+        draw.text((x, top), words, font=face, fill=mark_fill if keyword else fill, anchor="la")
 
 
 def draw_plain_caption(image, caption, age=1.0):
