@@ -193,11 +193,66 @@ def source_sound(path, rate):
                           check=True, capture_output=True).stdout
 
 
-def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, exact=False, speaker_choice=""):
+def fallback_spoken_times(text, query, duration):
+    """Mora-and-pause-aware character timestamps when quotes/say cause `spoken_times` stretch counts to differ."""
+    from .render import reading_weight
+    phrases = query.get("accent_phrases") or []
+    mora_spans = []
+    clock = query.get("prePhonemeLength") or 0.0
+    pause_scale = query.get("pauseLengthScale") or 1.0
+    for idx, phr in enumerate(phrases):
+        for m in phr.get("moras") or ():
+            ml = (m.get("consonant_length") or 0.0) + (m.get("vowel_length") or 0.0)
+            mora_spans.append((clock, clock + ml))
+            clock += ml
+        pm = phr.get("pause_mora")
+        if pm and idx < len(phrases) - 1:
+            clock += (pm.get("vowel_length") or 0.0) * pause_scale
+    total = clock + (query.get("postPhonemeLength") or 0.0)
+    if not mora_spans or total <= 0 or duration <= 0:
+        return None
+    scale = duration / total
+    mora_spans = [(a * scale, b * scale) for a, b in mora_spans]
+    weights = [max(0.0, reading_weight(ch)) for ch in text]
+    w_sum = sum(weights)
+    if w_sum <= 0:
+        return None
+    n_m = len(mora_spans)
+
+    def time_at_mora(pos: float, is_end: bool) -> float:
+        pos = max(0.0, min(float(n_m), pos))
+        if pos >= n_m:
+            return mora_spans[-1][1]
+        idx = int(pos)
+        frac = pos - idx
+        if frac <= 1e-6 and idx > 0 and is_end:
+            return mora_spans[idx - 1][1]
+        a, b = mora_spans[idx]
+        return a + (b - a) * frac
+
+    times = []
+    acc = 0.0
+    last_t = mora_spans[0][0]
+    for w in weights:
+        if w <= 0:
+            times.append((last_t, last_t))
+        else:
+            m0 = (acc / w_sum) * n_m
+            acc += w
+            m1 = (acc / w_sum) * n_m
+            t0 = max(last_t, time_at_mora(m0, False))
+            t1 = max(t0, time_at_mora(m1, True))
+            times.append((t0, t1))
+            last_t = t1
+    return times
+
+
+def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, exact=False, speaker_choice="",
+              warm=False):
     """The voice of every line, one after the other, with `line_pause` seconds of silence after each line (a quote
     also gets one before it and a longer one after it) and `scene_pause` more at the end of each scene.
     `exact` ("fx": text): a caption starts when the voice reaches it, not at its share of the characters.
-    `speaker_choice` and a scene's "speaker" are not read: every line is read by 青山龍星 (`voice_name`)."""
+    `warm` ("neon" style): slightly deeper, calmer late-night baritone warmth (`pitchScale=-0.015`)."""
     ids = {}
 
     def voice_of(beat):   # the one voice for every scene, asked of the engine once
@@ -235,18 +290,29 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
                     spoken = beat.say[index] if beat.say else line
                     query = json.loads(request("/audio_query", params={"text": spoken, "speaker": speaker},
                                                data=b""))
-                    query.update(speedScale=speed, prePhonemeLength=0.07, postPhonemeLength=0.12,
-                                 pauseLengthScale=0.72, outputSamplingRate=rate, outputStereo=False)
+                    if warm:
+                        query.update(speedScale=speed, pitchScale=-0.015, intonationScale=1.08,
+                                     prePhonemeLength=0.07, postPhonemeLength=0.12,
+                                     pauseLengthScale=0.80, outputSamplingRate=rate, outputStereo=False)
+                    else:
+                        query.update(speedScale=speed, prePhonemeLength=0.07, postPhonemeLength=0.12,
+                                     pauseLengthScale=0.72, outputSamplingRate=rate, outputStereo=False)
                     wav = request("/synthesis", params={"speaker": speaker}, data=json.dumps(query).encode())
                     with wave.open(BytesIO(wav)) as segment:
                         if (segment.getnchannels(), segment.getsampwidth(), segment.getframerate()) != (1, 2, rate):
                             raise ValueError("Unexpected VOICEVOX audio format")
                         duration = segment.getnframes() / rate
                         output.writeframesraw(segment.readframes(segment.getnframes()))
+                    plain_text = "".join(chunk.replace("\n", "") for chunk in chunks)
                     try:   # the real moment of every character; any surprise in the answer: the estimate, as before
-                        times = spoken_times("".join(chunk.replace("\n", "") for chunk in chunks), query, duration)
+                        times = spoken_times(plain_text, query, duration)
                     except (AttributeError, KeyError, TypeError, ValueError):
                         times = None
+                    if times is None and warm:
+                        try:
+                            times = fallback_spoken_times(plain_text, query, duration)
+                        except (AttributeError, KeyError, TypeError, ValueError):
+                            times = None
                 captions += line_captions(chunks, position, duration, times, exact)
                 position += duration
                 silence(line_pause * (1.6 if index in beat.quotes else 1.0))

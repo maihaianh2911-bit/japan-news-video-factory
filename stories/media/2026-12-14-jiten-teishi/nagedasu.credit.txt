@@ -1,3 +1,0 @@
-写真: carshares.jp（住宅街の写真）をもとにコードで描いた動き（Remotion）
-元の写真: https://www.carshares.jp/blog/21475/ （ライセンス不明、出典として表示）
-nagedasu-street.jpg はこのクリップの元の写真（tools/upscale.py で 3600 px に拡大し public/jiten_street.jpg として使用）

@@ -1,28 +1,19 @@
 # Japan News Video Factory
 
-Máy dựng video dọc `1080 × 1920` bằng tiếng Nhật cho 12 kênh thuộc repo này (trong hệ thống 14 kênh từ 04/12/2026): ảnh thật/kho ảnh `stories/media/library/`, giọng đọc `VOICEVOX:青山龍星`, phụ đề canh khớp từng chữ theo giọng đọc, thời lượng chuẩn `61–65 giây`. Lịch tự chạy mỗi sáng đã tắt; mỗi video gắn với một GitHub Issue riêng mang đúng số và tên kênh.
+Hệ thống sản xuất video dọc `1080 × 1920` bằng tiếng Nhật cho hệ thống 14 kênh (tập trung 6 kênh chủ lực `4, 6, 8, 12, 13, 14` + kênh `1` `昭和の物語`): giọng đọc `VOICEVOX:青山龍星`, âm lượng chuẩn phát sóng (`~ -15.4 dB`), phụ đề canh khớp từng chữ theo giọng đọc, bản đồ vệ tinh `国土地理院` (`news/chiri.py`), sân khấu ẩn dụ Neon (`news/neon.py`), bảng tin `2ch` (`news/talk.py`) và kho tư liệu `stories/media/library/`.
 
-## Dựng từ kịch bản (cách dùng chính)
+## Quy trình dựng video chuẩn
 
-1. **Mở phiếu đúng kênh:**
-   - Sau khi chủ kênh duyệt kịch bản trong chat, mở phiếu bằng công cụ chuẩn để gắn đúng số kênh và hiện trong mục *Created by me*:
-     ```sh
-     python tools/video_issue.py <số kênh> "<tiêu đề tiếng Nhật>" "<ý chính tiếng Việt>"
-     ```
-     (Tiêu đề phiếu có dạng `[<số>. <tên kênh>] …`, kèm nhãn kênh, `jnews` và `jnews-busy`. Vẫn hỗ trợ mẫu phiếu cũ **📰 Video tin Nhật (ảnh thật)** `[Tin Nhật] …`.)
-2. **Tìm ảnh, chọn ảnh và dựng video:**
-   - Claude tạo `stories/<tên>.json` (gắn `"issue": N`, kiểm tra phát âm và độ dài bằng `tools/readings.py`), đẩy lên `main` để GitHub Actions tìm ảnh (`Wikimedia Commons`, `wiki:`, `geo:`, `web:`, `page:`, `jps:` và kho ảnh `library/`).
-   - Claude duyệt ảnh (`tools/review_picks.py`), ghi dòng video vào đúng bảng kênh đang chạy trong `DA-LAM.md`, kiểm tra khớp kênh bằng `python tools/video_issue.py --story stories/<tên>.json`, viết `captions/<tên>.txt` rồi đặt `stage: "render"`.
-   - Workflow tự kiểm tra lại kênh trước khi tìm ảnh/dựng video (lệch kênh sẽ dừng ngay để không đăng nhầm tài khoản), tạo giọng `VOICEVOX:青山龍星`, chặn video lệch chuẩn thời lượng (`< 61s` hoặc `> 67s`, trừ video `"trial": true`) rồi xuất MP4.
-   - Khi giao video, `python tools/video_issue.py --deliver stories/<tên>.json <thư mục>` tải thành phẩm từ nhánh `renders` và đặt tên rõ kênh: `kenh<N>-<tên>.mp4` và `kenh<N>-<tên>-caption.txt`.
-3. **Yêu cầu chỉnh sửa:**
-   - Bình luận trực tiếp trong phiếu (mở hoặc đã đóng đều được workflow nhận diện cho cả phiếu kênh mới `[1. …]`..`[14. …]` lẫn phiếu `[Tin Nhật]` cũ).
+1. **Mở phiếu đúng kênh (`python tools/video_issue.py --list` xem bảng 14 kênh):**
+   ```sh
+   python tools/video_issue.py <số kênh> "<tiêu đề tiếng Nhật>" "<ý chính tiếng Việt>"
+   ```
+2. **Tìm tư liệu, kiểm tra và xuất video:**
+   - Kiểm tra phát âm & thời lượng thực tế với `VOICEVOX`: `python tools/readings.py stories/<tên>.json` và kiểm tra cú pháp/kênh: `python -m news.custom stories/<tên>.json` + `python tools/video_issue.py --story stories/<tên>.json`.
+   - Đẩy lên `main` để GitHub Actions chạy song song (tìm ảnh/tư liệu ở `stage: "find"`, tạo giọng & xuất `.mp4` ở `stage: "render"`), hoặc dựng trực tiếp kèm kiểm tra từng khung hình.
+   - Tải và đặt tên file chuẩn theo kênh khi giao: `python tools/video_issue.py --deliver stories/<tên>.json <thư mục>` (`kenh<N>-<tên>.mp4` và `kenh<N>-<tên>-caption.txt`).
 
-Kết quả nằm ở nhánh `renders`, thư mục `<tên>/`: `video.mp4`, `subtitles.srt`, `credits.txt` (nguồn ảnh/nhạc để dán vào mô tả video), `caption.txt` (bài đăng kèm hashtag và ghi chú `※`), ảnh tĩnh `stills/` và `status.json`; ảnh tìm được ở `<tên>/find/`. Chi tiết quy tắc từng kênh: `CLAUDE.md`, `AGENT_JNEWS.md`, danh sách chống trùng: `DA-LAM.md`.
-
-**Tải video về máy:** mỗi tuần workflow **Dọn video cũ (nhánh renders)** xóa video của phiếu đã đóng quá 2 ngày hoặc không có hoạt động trong 14 ngày, khi đó link video hết hiệu lực. Video luôn nhẹ hơn 100 MB (giới hạn của GitHub); video dài hơn khoảng 1 phút 50 giây được nén nhiều hơn một chút.
-
-**Cấu hình tự động gọi Claude (tùy chọn):** nếu muốn GitHub tự gọi Claude sau mỗi bước mà không làm trực tiếp trong phiên chat, cài hai secret `CLAUDE_TASK_URL` và `CLAUDE_TASK_TOKEN` (hoặc bấm tay tại **Actions → Gọi Claude ngay → Run workflow**). Nhãn bước chạy và 12 nhãn kênh được tạo/cập nhật bằng workflow **Tạo nhãn** (`.github/workflows/labels.yml`) hoặc `python tools/video_issue.py --labels`.
+Kết quả xuất lên nhánh `renders`, thư mục `<tên>/`: `video.mp4`, `subtitles.srt`, `credits.txt`, `caption.txt`, ảnh tĩnh `stills/` và `status.json`. Quy tắc từng kênh: `CLAUDE.md`, danh sách chống trùng: `DA-LAM.md`. Nhãn kênh trên GitHub được đồng bộ bằng `python tools/video_issue.py --labels`.
 
 ## Ghi chú 17/11/2026: tìm ảnh tốt hơn (đã vào bản chính)
 

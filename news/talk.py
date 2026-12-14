@@ -189,7 +189,7 @@ def title_rows(release):
     title = (release.masthead or "").strip()
     if not title:
         return [], 0
-    largest = 92 if BOARD.kind == "bbs" else 70
+    largest = 92 if BOARD.kind == "bbs" else 76
     return fit(title, 980, largest, 3 if BOARD.kind == "bbs" else 2, 50)
 
 

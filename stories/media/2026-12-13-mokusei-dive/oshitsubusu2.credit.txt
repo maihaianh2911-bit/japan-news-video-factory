@@ -1,2 +1,0 @@
-コードで描いた動き（Remotion）
-tools/uchu_anim (mokusei: oshitsubusu)

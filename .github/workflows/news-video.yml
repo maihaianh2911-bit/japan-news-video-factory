@@ -1,14 +1,8 @@
 name: Japan News Video
 
-# One issue "[Tin Nhật] …" = one video (like the owner's other channels). The owner opens the issue → Claude writes
-# stories/<name>.json with "issue": N → this workflow finds pictures → Claude picks them → this workflow makes the
-# voice and the video → Claude checks every scene → done. An owner comment → Claude fixes. Claude's side:
-# AGENT_JNEWS.md. GitHub calls Claude after every step (secrets CLAUDE_TASK_URL / CLAUDE_TASK_TOKEN); no hourly run.
+# Parallel 4-core GitHub Actions search & render engine for Japan News Video Factory.
+# Triggered on pushes to main (stories/, captions/, news/, tools/) or manual workflow_dispatch.
 on:
-  issues:
-    types: [opened]
-  issue_comment:
-    types: [created]
   workflow_dispatch:
     inputs:
       mode:
@@ -32,149 +26,10 @@ on:
       - 'requirements.txt'
       - '.github/workflows/news-video.yml'
 
-# Each job asks for what it needs (the video job alone may write to the renders branch).
 permissions:
   contents: read
 
-# No concurrency group for the whole workflow: a group keeps only one pending run and cancels the others, which
-# silently dropped the pushes of other stories. The video job has one group per story instead (below): two runs
-# of the same story never work at the same time, and of several waiting runs only the newest is kept, which is
-# the one with the newest story file. Different stories may overlap; tools/publish.sh rebuilds on the newest
-# renders tip, so none is lost.
-
 jobs:
-  # 1) The owner opens a [Tin Nhật] issue → labels, a comment, and Claude is called to write the story
-  start:
-    if: >-
-      github.event_name == 'issues' && startsWith(github.event.issue.title, '[Tin Nhật]')
-      && github.event.issue.user.login == github.repository_owner
-    runs-on: ubuntu-24.04
-    timeout-minutes: 5
-    permissions: { contents: read, issues: write }
-    env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}', N: '${{ github.event.issue.number }}' }
-    steps:
-      - uses: actions/checkout@v4
-        with: { persist-credentials: false, sparse-checkout: tools }
-      - name: Gắn nhãn
-        run: gh issue edit "$N" --add-label jnews,jnews-plan
-      - name: Gọi Claude
-        id: wake
-        env:
-          CLAUDE_TASK_URL: ${{ secrets.CLAUDE_TASK_URL }}
-          CLAUDE_TASK_TOKEN: ${{ secrets.CLAUDE_TASK_TOKEN }}
-          WAKE_COMMENT: 'no'   # the next step writes the one comment
-        run: bash tools/wake_claude.sh "Phiếu tin Nhật mới số $N." "$N"
-      - name: Nhận phiếu
-        env:
-          WAKE: ${{ steps.wake.outputs.wake }}
-          NOTE: ${{ steps.wake.outputs.note }}
-        run: |
-          # promise the next steps only when Claude was really called (or is already on it in a chat: busy)
-          if [[ "$WAKE" == ok || "$WAKE" == busy ]]; then
-            gh issue comment "$N" --body "🤖 Đã nhận kịch bản. Claude sẽ dịch sát sang tiếng Nhật và chia cảnh, máy tìm ảnh, Claude chọn ảnh cho từng cảnh, máy tạo giọng và dựng video, Claude kiểm tra lại từng cảnh. Mỗi bước xong sẽ báo ở đây."
-          else
-            gh issue comment "$N" --body "🤖 Đã nhận kịch bản, nhưng Claude chưa bắt đầu làm. ${NOTE#🤖 }"
-          fi
-
-  # 2) The owner comments on a video issue → Claude reads it and fixes
-  fix:
-    if: >-
-      github.event_name == 'issue_comment' && github.event.issue.state == 'open'
-      && !github.event.issue.pull_request
-      && (contains(github.event.issue.labels.*.name, 'jnews')
-          || contains(github.event.issue.labels.*.name, 'jnews-done')
-          || contains(github.event.issue.labels.*.name, 'jnews-check')
-          || contains(github.event.issue.labels.*.name, 'jnews-pick')
-          || contains(github.event.issue.labels.*.name, 'jnews-find')
-          || contains(github.event.issue.labels.*.name, 'jnews-render')
-          || contains(github.event.issue.labels.*.name, 'jnews-failed')
-          || contains(github.event.issue.labels.*.name, 'jnews-busy')
-          || contains(github.event.issue.labels.*.name, 'jnews-fix')
-          || startsWith(github.event.issue.title, '[1. ')
-          || startsWith(github.event.issue.title, '[2. ')
-          || startsWith(github.event.issue.title, '[3. ')
-          || startsWith(github.event.issue.title, '[4. ')
-          || startsWith(github.event.issue.title, '[5. ')
-          || startsWith(github.event.issue.title, '[6. ')
-          || startsWith(github.event.issue.title, '[7. ')
-          || startsWith(github.event.issue.title, '[8. ')
-          || startsWith(github.event.issue.title, '[9. ')
-          || startsWith(github.event.issue.title, '[10. ')
-          || startsWith(github.event.issue.title, '[11. ')
-          || startsWith(github.event.issue.title, '[12. ')
-          || startsWith(github.event.issue.title, '[13. ')
-          || startsWith(github.event.issue.title, '[14. '))
-      && github.event.comment.user.login == github.repository_owner
-      && !startsWith(github.event.comment.body, '🤖')
-    runs-on: ubuntu-24.04
-    timeout-minutes: 5
-    permissions: { contents: read, issues: write }
-    env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}', N: '${{ github.event.issue.number }}' }
-    steps:
-      - uses: actions/checkout@v4
-        with: { persist-credentials: false, sparse-checkout: tools }
-      - name: Gắn nhãn
-        run: |
-          gh issue edit "$N" --add-label jnews-fix || true
-          gh issue edit "$N" --remove-label jnews-done || true
-      - name: Gọi Claude
-        id: wake
-        env:
-          CLAUDE_TASK_URL: ${{ secrets.CLAUDE_TASK_URL }}
-          CLAUDE_TASK_TOKEN: ${{ secrets.CLAUDE_TASK_TOKEN }}
-          WAKE_COMMENT: 'no'   # the next step writes the one comment
-        run: bash tools/wake_claude.sh "Chủ kênh yêu cầu sửa phiếu tin Nhật số $N." "$N"
-      - name: Nhận yêu cầu sửa
-        env:
-          WAKE: ${{ steps.wake.outputs.wake }}
-          NOTE: ${{ steps.wake.outputs.note }}
-        run: |
-          if [[ "$WAKE" == ok || "$WAKE" == busy ]]; then
-            gh issue comment "$N" --body "🤖 Đã nhận yêu cầu. Claude sẽ sửa và máy dựng lại."
-          else
-            gh issue comment "$N" --body "🤖 Đã nhận yêu cầu sửa, nhưng Claude chưa bắt đầu làm. ${NOTE#🤖 }"
-          fi
-
-  # 2b) The owner comments on a closed video issue → a short note instead of silence
-  closed:
-    if: >-
-      github.event_name == 'issue_comment' && github.event.issue.state == 'closed'
-      && !github.event.issue.pull_request
-      && (contains(github.event.issue.labels.*.name, 'jnews')
-          || contains(github.event.issue.labels.*.name, 'jnews-done')
-          || contains(github.event.issue.labels.*.name, 'jnews-check')
-          || contains(github.event.issue.labels.*.name, 'jnews-pick')
-          || contains(github.event.issue.labels.*.name, 'jnews-find')
-          || contains(github.event.issue.labels.*.name, 'jnews-render')
-          || contains(github.event.issue.labels.*.name, 'jnews-failed')
-          || contains(github.event.issue.labels.*.name, 'jnews-busy')
-          || contains(github.event.issue.labels.*.name, 'jnews-fix')
-          || startsWith(github.event.issue.title, '[1. ')
-          || startsWith(github.event.issue.title, '[2. ')
-          || startsWith(github.event.issue.title, '[3. ')
-          || startsWith(github.event.issue.title, '[4. ')
-          || startsWith(github.event.issue.title, '[5. ')
-          || startsWith(github.event.issue.title, '[6. ')
-          || startsWith(github.event.issue.title, '[7. ')
-          || startsWith(github.event.issue.title, '[8. ')
-          || startsWith(github.event.issue.title, '[9. ')
-          || startsWith(github.event.issue.title, '[10. ')
-          || startsWith(github.event.issue.title, '[11. ')
-          || startsWith(github.event.issue.title, '[12. ')
-          || startsWith(github.event.issue.title, '[13. ')
-          || startsWith(github.event.issue.title, '[14. '))
-      && github.event.comment.user.login == github.repository_owner
-      && !startsWith(github.event.comment.body, '🤖')
-    runs-on: ubuntu-24.04
-    timeout-minutes: 5
-    permissions: { issues: write }
-    steps:
-      - name: Báo phiếu đã đóng
-        env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}', N: '${{ github.event.issue.number }}' }
-        run: |
-          gh issue comment "$N" --body "🤖 Phiếu này đã đóng nên Claude không nhận yêu cầu ở đây. Muốn sửa video này: bấm nút Reopen issue (mở lại phiếu) ở cuối trang, rồi viết lại yêu cầu trong một bình luận mới."
-
-  # 3) A pushed story (or a manual run) → pictures, or the voice and the video
   plan:
     if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
@@ -195,11 +50,6 @@ jobs:
           EVENT_NAME: ${{ github.event_name }}
           BEFORE: ${{ github.event.before }}
         run: |
-          # A push makes every story file it adds, changes or renames (one job each); a push that only
-          # deletes stories makes nothing; a push that changes code also runs the offline check (stills and a
-          # short encode of the sample), next to the stories of the same push. A posting caption
-          # (captions/<name>.txt) changed without its story only publishes the caption beside the finished video:
-          # no voice, no search, no render.
           if [[ "$EVENT_NAME" == "push" ]]; then
             git cat-file -e "$BEFORE^{commit}" 2>/dev/null || git fetch -q --deepen=20 origin main 2>/dev/null || true
             git cat-file -e "$BEFORE^{commit}" 2>/dev/null || BEFORE=HEAD~1
@@ -241,8 +91,6 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
-      CLAUDE_TASK_URL: ${{ secrets.CLAUDE_TASK_URL }}
-      CLAUDE_TASK_TOKEN: ${{ secrets.CLAUDE_TASK_TOKEN }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -300,8 +148,9 @@ jobs:
             fi
             # a search with a wish ("… => what the picture must show") is ranked: only then is the ranking installed
             if [[ "$STAGE" == "find" ]] && grep -q ' => ' "stories/$STORY.json"; then echo "rank=yes" >> "$GITHUB_OUTPUT"; fi
-            # a story with picture effects ("fx") gets their libraries, the depth model and the display typeface for its render
-            if [[ "$STAGE" == "render" ]] && python -c "import json,sys; sys.exit(0 if any((json.load(open(sys.argv[1], encoding='utf-8')).get('fx') or {}).values()) else 1)" "stories/$STORY.json"; then echo "fx=yes" >> "$GITHUB_OUTPUT"; fi
+            # a story with picture effects ("fx") or display-font frames (neon, chiri, edo) gets libraries and display fonts
+            if [[ "$STAGE" == "render" ]] && python -c "import json,sys; d=json.load(open(sys.argv[1], encoding='utf-8')); sys.exit(0 if any((d.get('fx') or {}).values()) or d.get('style') in ('neon','chiri','edo') else 1)" "stories/$STORY.json"; then echo "fx=yes" >> "$GITHUB_OUTPUT"; fi
+            if [[ "$STAGE" == "render" ]] && python -c "import json,sys; sys.exit(0 if json.load(open(sys.argv[1], encoding='utf-8')).get('style') == 'chiri' else 1)" "stories/$STORY.json"; then echo "chiri=yes" >> "$GITHUB_OUTPUT"; fi
           fi
           # the offline check draws the sample with every effect on (tools/fx_test.py)
           if [[ "$MODE" == "check" ]]; then echo "fx=yes" >> "$GITHUB_OUTPUT"; fi
@@ -313,7 +162,6 @@ jobs:
           echo "stage=$STAGE" >> "$GITHUB_OUTPUT"
           echo "mode=$MODE story=$STORY stage=$STAGE"
       - name: Publish the posting caption
-        # only the caption changed: it is added beside the finished video, nothing else on renders changes
         if: matrix.mode == 'caption'
         env:
           STORY: ${{ matrix.story }}
@@ -328,45 +176,44 @@ jobs:
             echo "Caption: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/renders/$STORY/caption.txt" >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: 'Phiếu: đã nhận kịch bản'
-        # "stage": "script" (8/12/2026): the script side pushed the story and its caption and opened the issue. The
-        # story was checked above (its format, its channel); nothing is searched or rendered until Claude builds it.
         if: steps.plan.outputs.stage == 'script' && env.ISSUE != ''
         env:
           STORY: ${{ matrix.story }}
         run: |
           gh issue edit "$ISSUE" --add-label jnews-plan || true
           for l in jnews-find jnews-pick jnews-render jnews-check jnews-done jnews-failed; do gh issue edit "$ISSUE" --remove-label "$l" || true; done
-          gh issue comment "$ISSUE" --body "🤖 Máy đã nhận kịch bản \`stories/$STORY.json\` (đúng mẫu, đúng kênh${KENH:+ $KENH}). Chờ Claude dựng: tìm ảnh hoặc cắt video, chọn hình, xuất video." || true
+          gh issue comment "$ISSUE" --body "🤖 Máy đã kiểm tra kịch bản \`stories/$STORY.json\` (đúng mẫu, đúng kênh${KENH:+ $KENH})." || true
       - name: Install video dependencies
         if: matrix.mode != 'caption' && steps.plan.outputs.stage != 'script'
         run: |
           [[ "${{ matrix.mode }}" == "story" ]] || python -m pip install -q -r requirements.txt
-          # ffmpeg and the Noto CJK fonts: one short apt try, else the same from GitHub (on 18/11/2026 the package
-          # mirror held this step for 21 minutes, three apt tries, and the runs of the new channels failed)
           bash tools/install_deps.sh
+      - name: Bộ nhớ đệm bản đồ vệ tinh (chiri)
+        if: steps.plan.outputs.chiri == 'yes'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/news-chiri-tiles
+          key: chiri-gsi-tiles-v1-${{ matrix.story }}
+          restore-keys: |
+            chiri-gsi-tiles-v1-
       - name: Mô hình chấm điểm ảnh
-        # the CLIP weights (600 MB) of the picture ranking, kept between runs
         if: steps.plan.outputs.rank == 'yes'
         uses: actions/cache@v4
         with:
           path: ~/.cache/find-images
           key: clip-vit-b-32-quickgelu-laion400m-e32
       - name: Bộ chấm điểm ảnh (không bắt buộc)
-        # optional: without it the search works as before and ignores the wishes ("ranked": false in index.json)
         if: steps.plan.outputs.rank == 'yes'
         run: |
           { python -m pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu && python -m pip install -q open_clip_torch; } \
             || echo "::warning::không cài được bộ chấm điểm ảnh: tìm ảnh chạy không xếp hạng"
       - name: Mô hình chiều sâu của hiệu ứng hình
-        # the depth model (99 MB; news/depth.py downloads it from its GitHub release), kept between runs
         if: steps.plan.outputs.fx == 'yes'
         uses: actions/cache@v4
         with:
           path: ~/.cache/news-depth
           key: depth-anything-v2-vits-onnx
       - name: Phông chữ của hiệu ứng hình
-        # the display typeface Shippori Mincho B1 ExtraBold and the typeface of the "fushi" frame (channel 14), Noto
-        # Serif JP (both SIL Open Font License), kept between runs
         if: steps.plan.outputs.fx == 'yes'
         uses: actions/cache@v4
         with:
@@ -503,9 +350,8 @@ jobs:
           gh issue edit "$ISSUE" --add-label jnews-pick || true
           gh issue edit "$ISSUE" --remove-label jnews-find || true
           COUNT=$(python -c "import json; print(sum(len(q.get('results', [])) for q in json.load(open('pictures/index.json', encoding='utf-8'))))" 2>/dev/null || echo "?")
-          NOTE=""; [[ -n "${UNUSABLE:-}" ]] && NOTE=" Có nguồn ảnh không dùng được (số $UNUSABLE, lý do ghi trong index.json): máy không thử lại, Claude sẽ tìm nguồn khác nếu cảnh đó thiếu ảnh."
-          gh issue comment "$ISSUE" --body "🤖 Ảnh đã tìm xong ($COUNT ảnh). Claude sẽ chọn ảnh cho từng cảnh.$NOTE" || true
-          bash tools/wake_claude.sh "Phiếu tin Nhật số $ISSUE: ảnh đã tìm xong, chờ chọn ảnh." "$ISSUE" || true
+          NOTE=""; [[ -n "${UNUSABLE:-}" ]] && NOTE=" Nguồn ảnh không dùng được: số $UNUSABLE (xem index.json)."
+          gh issue comment "$ISSUE" --body "🤖 Đã tìm xong ảnh ($COUNT ảnh).$NOTE" || true
       - name: 'Phiếu: đang dựng video'
         if: steps.plan.outputs.stage == 'render' && env.ISSUE != ''
         run: |
@@ -514,7 +360,6 @@ jobs:
       - name: Start Japanese voice engine
         if: steps.plan.outputs.stage == 'render' || matrix.mode == 'demo' || matrix.mode == 'source' || matrix.mode == 'daily'
         run: |
-          # Pinned (cpu-latest was this version on 14/11/2026): a new engine can change the voice or its timing.
           IMAGE=voicevox/voicevox_engine:cpu-0.26.1
           for attempt in 1 2 3; do docker pull --quiet "$IMAGE" && break; echo "docker pull failed (attempt $attempt)"; sleep $((attempt * 15)); done
           docker run --detach --name voicevox --publish 127.0.0.1:50021:50021 "$IMAGE"
@@ -562,7 +407,6 @@ jobs:
           limit = 600 if os.environ['MODE'] == 'story' else 91
           assert 10 < float(probe['format']['duration']) <= limit
           print(probe)
-          # GitHub refuses a file over 100 MB on the renders branch (news/render.py aims at 88 MB at most)
           size = Path('dist/video.mp4').stat().st_size / 1e6
           print(f'video.mp4: {size:.1f} MB')
           if size > 98:
@@ -576,9 +420,7 @@ jobs:
         env:
           STORY: ${{ matrix.story }}
         run: |
-          # Replaces renders/<story>/ as a whole (old video, stills, subtitles), keeping the pictures in find/.
           python tools/credits.py dist/sources.json dist/credits.txt
-          # The posting caption, as it is on main now (a caption pushed while this video was made is not lost)
           URL="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           if git fetch -q --depth 1 "$URL" "+refs/heads/main:refs/remotes/origin/main" \
               && git cat-file -e "origin/main:captions/$STORY.txt" 2>/dev/null; then
@@ -597,12 +439,11 @@ jobs:
           gh issue edit "$ISSUE" --remove-label jnews-render || true
           LEN=$(python -c "import json; d = round(json.load(open('dist/sources.json', encoding='utf-8'))['duration_seconds']); print(f'{d // 60} phút {d % 60:02d} giây')" 2>/dev/null || echo "?")
           B="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/renders/$STORY"
-          gh issue comment "$ISSUE" --body "🤖 Đã dựng xong bản video ($LEN). Claude đang kiểm tra lại từng cảnh trước khi giao.
+          gh issue comment "$ISSUE" --body "🤖 Đã dựng xong bản video ($LEN).
 
           - Video: $B/video.mp4
           - Ảnh các cảnh: $B/stills/sheet.jpg
           - Cách edit từng cảnh: $B/stills/edits.md$([[ -f dist/caption.txt ]] && printf '\n- Caption để đăng: %s/caption.txt' "$B")" || true
-          bash tools/wake_claude.sh "Phiếu tin Nhật số $ISSUE: video đã dựng, chờ kiểm tra." "$ISSUE" || true
       - name: Upload the video and sources
         if: steps.render.outputs.ready == 'true'
         uses: actions/upload-artifact@v4
@@ -612,12 +453,10 @@ jobs:
           if-no-files-found: error
           retention-days: 14
       - name: 'Phiếu: báo lỗi'
-        # any failure or cancel of a story run is reported on its issue, so it never waits silently
         if: (failure() || cancelled()) && env.ISSUE != ''
         env:
           STORY: ${{ matrix.story }}
         run: |
           gh issue edit "$ISSUE" --add-label jnews-failed || true
           for l in jnews-find jnews-render; do gh issue edit "$ISSUE" --remove-label "$l" || true; done
-          gh issue comment "$ISSUE" --body "🤖 Máy gặp lỗi khi làm \`$STORY\`${WHY:+: $WHY} — xem nhật ký: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID . Claude sẽ xem và sửa." || true
-          bash tools/wake_claude.sh "Phiếu tin Nhật số $ISSUE bị lỗi." "$ISSUE" || true
+          gh issue comment "$ISSUE" --body "🤖 Máy gặp lỗi khi làm \`$STORY\`${WHY:+: $WHY} — xem nhật ký: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" || true

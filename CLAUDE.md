@@ -1,109 +1,22 @@
-# japan-news-video-factory — notes for Claude
+# japan-news-video-factory — Production Specs
 
-## 8/12/2026, the fixed division of labour and the 14 channels of today — read this first, it wins over everything below
-On 8/12/2026 the owner fixed who does what and what each of the 14 accounts makes ("Bây giờ phân công cố định như sau:
-phần kịch bản, đo độ dài 63–64 giây, sửa phát âm tiếng Nhật, viết caption và mở phiếu trên GitHub sẽ do bên viết kịch
-bản làm sẵn và đẩy lên main. Mày phụ trách toàn bộ phần kỹ thuật kho mã nguồn, xây khung hiển thị, cắt đoạn video nguồn,
-chọn ảnh và xuất video."). **This section wins over every older line of this file** about what a channel makes, who
-writes a script, how an issue is opened and how a picture may be used. Channel 1 alone is as it was ("giữ nguyên tuyệt
-đối"): the next section, blocks 1 and 7H and the common rules are its rules.
+## 14/12/2026: Unified End-to-End Pipeline & Rebuilt 6 Focus Channels (`4, 6, 8, 12, 13, 14`)
+Since 14/12/2026, **Antigravity** handles 100% of end-to-end production (topic research, scriptwriting for Japanese viewers aged `35–75+`, `VOICEVOX:青山龍星` reading verification via `tools/readings.py`, visual asset search/clipping/maps/neon, parallel 4-core rendering on GitHub Actions or local scripts, frame-by-frame QA, and delivery). All Claude wake hooks (`wake.yml`, `wake_claude.sh`) and dropped experimental engines (`uchu`, `meiga`, `fushi`, `ikimono`, `xpost`, `countdown`) are retired.
 
-### 9/12/2026: production focuses on six accounts — 4, 6, 8, 12, 13, 14
-The owner sent the TikTok pages of six accounts with "bọn mình sx tập trung làm 6 kênh này" (our production focuses on
-these six). The pages carry no channel number: Claude matched each one by the videos on it, against the list of every
-account's videos of 4/12/2026 (`docs/KENH-NHAT.md` of `japan-video-factory`) and the issues. Every video on each page is
-in the list of one account, so the numbers are sure.
+**Scope Rule**: Channel `1` (`昭和の物語`, high RPM) and Channels `2, 3, 5, 7, 9, 10, 11` keep their locked rules below untouched. All 14 channels are now unified in `japan-news-video-factory` (`python tools/video_issue.py --list`).
 
-| # | TikTok account (page of 9/12/2026) | Videos on its page (views) | What it makes since 8/12/2026 |
-| --- | --- | --- | --- |
-| 4 | スターの心に残る瞬間 `@koshitsu_kioku` | DAIGO 382, 佐々木希 370, 安室奈美恵 276, 杉良太郎 175, 北斗晶 173 | since 9/12/2026: a space explainer (a planet, a storm, its figures against the Earth's), in the `uchu` frame (fixed on 9/12/2026; below the table) |
-| 6 | あの日の昭和 `@anohi_showa12` | 江戸の男 779, 昭和の方が恵まれていた3選 556, Seria 475, 消えたチェーン店 396 | since 9/12/2026: a calm documentary of an event of history, at least 60 s (11/12/2026), in the `kiroku` frame (below the table) |
-| 8 | `user5522168588157` | 厳島 362, 関ヶ原 269, 本能寺 260, 明智光秀 248, the three 「…てはいけない」3選 158–205 | since 9/12/2026: **Chuyện người nổi tiếng thế giới**, the true story of a real person known around the world, told in the third person over real photographs, made in `japan-remix-video-factory` (below the table) |
-| 12 | 家族の健康ノート `@kazoku_kenko_1` | キャサリン妃とメーガン妃 673, 地下鉄 602, 点字ブロック 508, Victoria, Margaret | Truyện 2ch gia đình A (`2ch`) |
-| 13 | (name hidden on the page) | 眞子さん・佳子さま 625, 秋篠宮プロポーズ 524, テニスコート 369, 医学部9浪 360 | since 12/12/2026: strange creatures (生き物の不思議) over real photographs and footage, no AI picture, in the `ikimono` frame (below the table); a story told as a long post (`xpost`) from 9/12 to 12/12/2026 |
-| 14 | 命を救った決断 `@inochi_no_ketsudan` | 第3子1000万円 260, 新幹線 168, 嘘6つの方法 144, 3つの錯覚 144 | since 12/12/2026: the secrets of famous paintings (名画の秘密), a story told from a real painting with the camera moving over it, in the `meiga` frame (below the table); harsh truths over drawn Shōwa caricatures (`fushi`) from 9/12 to 12/12/2026 |
+### The 6 Focus Channels (`FOCUS = {4, 6, 8, 12, 13, 14}`)
 
-- The pages still show the kinds of before 8/12/2026: none of the six has a video of its kind of today yet.
-- **Channel 8 is "Chuyện người nổi tiếng thế giới" since 9/12/2026, and makes nothing else** (owner, asked what channel
-  8 makes: "Chỉ chuyện người thật"; its new name "Chuyện Ng nổi tiếng thế giới", written in full in the issue title
-  `[8. Chuyện người nổi tiếng thế giới]` and its label): the true story of a real person known around the world, told in
-  the third person over real photographs of that person, after the owner's sample video (José Mujica,
-  「一国の大統領が給料を受け取らない「深すぎる」理由」). It is made in `japan-remix-video-factory` with the frame
-  `doodle/remotion/src/PersonFrame.tsx`; its rules are the first section of `CLAUDE.md` there, in Vietnamese §3.6 of
-  `HUONG-DAN-BEN-KICH-BAN.md`. Its trial `feeney-thu` was not approved for its pictures (words over faces, pictures that
-  did not show what the words said). What channel 8 was given earlier the same day was taken off with its rules: the
-  content of three sample videos of deep words and money mindset, then a job in Japan told by the one who does it (私).
-  Its one video, #58 `kodokushi-genba` of the remix repo, stays as the record under its old title
-  `[8. Tâm lý hoạt hình 2D]`.
-- **Channel 6 became a documentary of history on the same day** (the owner pasted a 95–100-second script of the script
-  side about the Satsuma Rebellion, asked which of 4, 6, 8, 13 should make it — Claude said 6 —, then sent the
-  10-minute documentary 「10分でわかる満州国」 with "dựng kiểu này nhưng nhanh hơn, thế này lâu quá, bỏ luật dựng cũ"):
-  one event told calmly, rich in figures, with a turn at the end; real archive pictures (photographs, woodblock
-  prints, maps), **each at most 5 seconds and fitting the words read while it is on screen** (the model holds one
-  8–24 s; Claude first wrote "about every 3 seconds", and the owner: "k cần 3s 1 ảnh, luật của mình là 5s cơ mà, với
-  lại ảnh phù hợp với ý, nhớ k"); the voice at 1.25; **at least 60 seconds, no ceiling** since 11/12/2026 (owner, of
-  the Yamato script of #203 measured at 84 s: "Trên 60s là đc"; 90–100 s until then; common rule 3 does not hold for it). The frame `kiroku` is
-  that video's look in the vertical frame (what a story carries: "What the script side pushes", below; in Vietnamese
-  §3.7 of `HUONG-DAN-BEN-KICH-BAN.md`). The cuts of a source video are no longer channel 6's (its box
-  `nguon-kenh-06` stays, unused). First video: issue #198, `stories/2026-12-09-seinan-senso.json`. **Claude's
-  reading**: "bỏ luật dựng cũ" is taken as dropping channel 6's old rules (the cuts, the `band`/`story` frames, the
-  61–65 s), not the common rules of every channel (Japanese, vertical, the voice, the picture rules).
-- **Channel 4 became a space explainer later the same day** (the owner sent two Japanese space shorts,
-  「ピンク色の惑星わたあめ惑星」 and 「地球の台風と木星の嵐」 (a black starfield, the planet whole in the middle, the
-  Earth or Jupiter beside it, a big white label at the top, white mincho captions), with a script of the script side
-  about HD 189733b: "dạng này dựng đc ko, nếu đc thì làm cho kênh 4, phần hình ảnh nên làm như nào nhỉ?"): one
-  planet, moon or storm told with its figures, each figure set against something known (the Earth, Jupiter, the
-  strongest typhoon, the speed of sound), a turn (what it really is), and what is still not known at the end; the
-  common rules hold, but **the length is at least 60 s with no ceiling** (owner, 9/12/2026: "Bỏ luật thời gian, chỉ
-  cần tối thiểu 60s, còn lại cứ làm theo kịch bản t đưa là đc"; first 61–65 s at 1.25, measured). The frame `uchu` is the samples' look (what a story carries: "What
-  the script side pushes", below; in Vietnamese §3.8 of `HUONG-DAN-BEN-KICH-BAN.md`). **The pictures** (the owner's
-  question, Claude's answer): the agencies' drawings and photographs, real photographs of the Earth, and comparisons
-  and animations Claude makes in code (owner, the same day: "có thể kết hợp giữa tìm ảnh/video thật và vẽ code bằng
-  remotion của m ko", then "Dựng thử 10s"). **The channel was fixed on 9/12/2026 on the 10-second trial
-  `2026-12-09-thu-uchu-hd189733b`** (the ESA planet, a real photograph of the sea, an orbit drawn in code; owner: "Đc,
-  quá ổn, chốt kênh trc, đẩy luật mới lên cho kênh này đi"): **channel 4's rules are the block "`uchu` — channel 4"
-  below and nothing else** (in Vietnamese §3.8 of `HUONG-DAN-BEN-KICH-BAN.md`).
-  The cuts of a source video are no longer channel 4's (its box `nguon-kenh-04` stays, unused). First video: issue
-  #199, `stories/2026-12-09-hd189733b.json` (its script measured 46 s: sent back to the script side). **Claude's
-  reading**: "làm cho kênh 4" is taken as channel 4 making this kind from now on (as channels 6 and 8 changed that
-  day), not one video only; the issue title keeps `[4. Sao Nhật B]`, the account's label.
-  **On 11/12/2026 the owner fixed a second way of building a channel-4 video: drawn in code for the most part**,
-  for a script no photograph can show (the owner's script 「もし今この瞬間、地球が太陽の引力から外れて、宇宙へ放り出された
-  ら…」; of its trial `2026-12-11-thu-uchu-taiyo-nashi`, 16 clips drawn in code and 9 real photographs, asked whether
-  this way of building is fixed for channel 4 and the "3–4 clips a video" of the rule lifted: "Có , đẩy lên cho kênh
-  4 , lấy vidoe vừa làm làm video mẫu"). The block's bullet "A script no photograph can show" says how; the how-to
-  is `tools/uchu_anim/README.md`.
-- **Channel 13 makes strange creatures since 12/12/2026** (生き物の不思議, real photographs and footage, no AI picture;
-  owner, of the trial `2026-12-12-thu-ikimono-guso`: "chốt kênh 13"). **Its rules are the block "`ikimono` — channel
-  13" below and nothing else** (in Vietnamese §3.9 of `HUONG-DAN-BEN-KICH-BAN.md`). From 9/12 to 12/12/2026 it made a
-  story told in the first person as a long post, in the `xpost` frame (one video, #204 `2026-12-11-sensei-500en`);
-  that kind stopped when the owner saw its trial with pictures ChatGPT drew: "đổi nội dung cho kênh này ( k dùng ảnh
-  AI nữa )". Its block: `git show c28bf82:CLAUDE.md`; the `xpost` frame stays in the engine. The issue title stays
-  `[13. Truyện 2ch gia đình B]` (the account's label).
-- **Channel 14 makes the secrets of famous paintings since 12/12/2026** (名画の秘密: one real painting a video and the
-  true story it holds, told detail by detail over the painting itself, no AI picture). The owner turned from the
-  pictures ChatGPT drew for `fushi` ("đây cũng là tranh AI, chuyển sang chủ đề nào k cần tranh AI đc k"), chose this
-  among Claude's topics ("ok chọn cái 4"), sent two sample shorts (「最後の晩餐」 of an Arabic channel: "làm dạng này đc k
-  nhỉ"; Norman Rockwell's 「Breaking Home Ties」 told detail by detail: "phải kể 1 câu chuyện từ bức tranh"), and
-  approved the 17-second trial on Millet's 「晩鐘」: "ổn r, đẩy lên đi". **Its rules are the block "`meiga` — channel 14"
-  below and nothing else** (in Vietnamese §3.3 of `HUONG-DAN-BEN-KICH-BAN.md`). From 9/12 to 12/12/2026 it made harsh
-  truths about money and people, 「…残酷な理由3選」, over Shōwa caricatures drawn by ChatGPT, in the `fushi` frame (one
-  video, #202 `2026-12-11-yasashii-binbou`); that kind stopped with the owner's words above, its block taken out:
-  `git show a842780:CLAUDE.md` (and the 60-second situations of 8/12/2026 before it, `countdown`: `git show
-  fa15c68:CLAUDE.md`). The `fushi` frame and `tools/fushi_pad.py` stay in the engine. The issue title stays
-  `[14. Tình huống 60 giây]` (the account's label, as channels 4, 6 and 13 kept theirs). A channel-14 video has no
-  ceiling of length (owner, 11/12/2026: "Đổi luật, cứ làm đúng như kịch bản t gửi, đừng quan tâm đến thời gian").
-- `python tools/video_issue.py --list` marks the six with ★ (both repos).
-- **Claude's reading, not the owner's words**: an issue of one of the six is taken first. Channel 1 was not named; the
-  owner called it the account to keep on 8/12/2026, so its issues are built as before. An issue of another channel that
-  the script side opens is still built (coordination rule 1), after those of the six.
-- **What each of the six needs before its first video** (9/12/2026): 4, nothing (NASA/ESA pictures Claude searches, the
-  `uchu` frame fixed on 9/12/2026; its first video, #199, built on the owner's own script of 9/12/2026, 82 s);
-  6, nothing (archive pictures Claude searches, the `kiroku` frame); 8, nothing (the frame `PersonFrame.tsx` of the remix repo; no sheet of pictures waits for the owner since 11/12/2026, and the five picture rules of 12/12/2026 in the first section of `CLAUDE.md` there); 13, nothing (the `ikimono` frame,
-  fixed on 12/12/2026, real photographs and footage Claude searches); 12, nothing in the machine — its frame works, and its trial
-  of 8/12/2026 still waits for the owner's word, so the first video is built as the trial looks; 14, nothing (the `meiga`
-  frame, fixed on 12/12/2026: paintings out of copyright and the painter's photograph Claude searches, the camera over
-  them drawn in code with `tools/meiga_zoom.py`).
+| # | Account | Issue Label (`tools/video_issue.py`) | Style (`news/`) | Visual & Script Architecture (Target: 35–75+ Japanese Audience) |
+| --- | --- | --- | --- | --- |
+| **4** | `@koshitsu_kioku` (53.2K) | `4. Hoàng gia Nhật Reiwa` | `magazine` · `full` · `band` | **令和の皇室・皇室秘話** (Masako, Aiko, Akishino): `≤ 5 s` muted cropped clips from draft release box `nguon-kenh-04` (`tools/source_clips.py`, `≥ 5 s` apart, no reuse) mixed with real press photos; or built directly from real press photos when no clip is sent. Seals: `皇室秘話` or `令和の皇室`. `62–65 s`. |
+| **6** | `@anohi_showa12` (25.9K) | `6. Thế chiến 2` | `kiroku` | **昭和・大戦の歴史秘話** (`1930–1975`): Tight `62–66 s` documentary opening bright & uncovered at `0.0 s` (omit `masthead` so `scenes[0].headline` stands at the top immediately): 4–6 Public Domain WWII/Shōwa film clips (`video:` Commons / US National Archives, zero modern JP TV broadcasters) + 3–4 code-drawn military maps (`tools/kiroku_zu.py`) + 7–9 archival portraits. |
+| **8** | `user5522168588157` (11.3K) | `8. Giai thoại Edo – Chiến Quốc` | `edo` | **江戸・戦国の衝撃雑学**: Shocking Edo/Sengoku laws, punishments & survival truths (`62–65 s`). Full-bleed `9:16` authentic woodblock prints (`浮世絵・絵巻` via `jps:`, `wiki:`), museum/historic site photos, `tools/kiroku_zu.py` maps, and style-matched Edo woodblock/washi AI illustrations for 2–3 gap transitions (`※一部イメージ画像を含みます` in caption). |
+| **12** | `@kazoku_kenko_1` (10.7K) | `12. Truyện 2ch gia đình A` | `2ch` | **2ch家族・相続スカッと** (stays in beta): Caregiving (`介護`), inheritance (`遺産相続`), in-law karma reversals (`62–65 s`), rendered via `news/talk.py`. |
+| **13** | (11K psych/royal) | `13. Tâm lý người trưởng thành` | `neon` | **大人の人間心理・言葉** (`news/neon.py`): `68–76 s` at `speed: 1.06` (`line_pause: 0.28, scene_pause: 0.45`), warm baritone (`pitchScale=-0.015`). Borderless starry stage + `2x` neon stickmen (`10` acts) + `2–6` char `Shippori Mincho` neon keyword with translucent strikethrough + **progressive character-by-character subtitle reveal** synced to `Caption.marks`. Real spoken quotes `「…」` + short antithesis, zero bait sentence after title, loop ending. |
+| **14** | `@inochi_no_ketsudan` (11.8K) | `14. Bí ẩn Bản đồ & Địa lý` | `chiri` | **地理・地図の謎** (`news/chiri.py`): Enclaves (`飛び地`), strange borders, isolated towns/islands (`62–66 s`). Stitches official `国土地理院 seamlessphoto` / Esri aerial tiles + `news/data/japan_prefs.json.gz` glowing polygons + pulsing radar rings + curved dashed arrows/rivers + ~35% real ground photos. |
+
+- **Broadcast Audio Standard**: Loud, clear voice (`~ -15.4 dB` mean / `-14.0 LUFS`, `amix=normalize=0` so background music never halves voice loudness).
 
 ### 11/12/2026: channel 1 becomes 昭和の物語 — this wins over every older line of this file about what channel 1 makes
 The owner, 11/12/2026: "Chủ đề hoàng gia k còn nội dung để làm nữa rồi, với tệp khán giả 80% 35+ thế này, có thể tiếp

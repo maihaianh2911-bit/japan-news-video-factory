@@ -34,20 +34,22 @@ Cắt video YouTube về sao Nhật, từ video chủ kênh gửi. Đọc cả b
 | 13/12/2026 | 梅宮辰夫と娘アンナ、父の墓前の結婚報告 | Umemiya Tatsuo cả đời phản đối người yêu của con gái ("Haga là cây cầu mục"), mất năm 2019 khi hai bố con chưa làm hòa; 2024 Anna ung thư vú giai đoạn 3, ra mộ bố ngày giỗ; 2025 cưới người chồng sau 10 ngày quen và dẫn anh ra mộ bố báo hỷ (kịch bản chủ kênh viết, ảnh tự tìm) | #211 | `2026-12-13-umemiya-anna` |
 | 14/12/2026 | 岡江久美子さんが亡くなって6年、夫・大和田獏の今 | 6 năm sau khi Okae Kumiko mất vì Covid (4/2020): tin nhắn cuối "非常に不安だ", Owada Baku chỉ được nhìn mặt vợ qua lớp nhựa trong ("お前は、死んでもきれいだな"), ôm tro cốt vợ về nhà; 2023 nói "深い穴"; nay 75 tuổi đứng bếp thay vợ, đăng món ăn lên Instagram (kịch bản Claude viết, chủ kênh duyệt, ảnh tự tìm) | #215 | `2026-12-14-okae-owada` |
 
-### Kênh 4 — Sao Nhật B (từ 8/12/2026) (3 video)
+### Kênh 4 — Hoàng gia Nhật Reiwa (từ 14/12/2026) (0 video)
 
-Từ 9/12/2026: khoa học vũ trụ (một hành tinh, mặt trăng hay cơn bão; con số so với Trái Đất), khung `uchu`, ảnh
-NASA/ESA (trước đó: cắt video sao Nhật, chưa làm video nào). Một thiên thể chỉ kể một lần.
-
-Bản thử dài đủ một video, không ghi trong bảng (bản thử không có phiếu) nhưng **chuyện đã kể rồi, đừng viết lại**:
-「もし今、地球が太陽の引力から外れて宇宙へ放り出されたら」 — nếu Trái Đất văng khỏi lực hút Mặt Trời (11/12/2026,
-kịch bản của chủ kênh, 67,6 giây, video mẫu của cách dựng "vẽ bằng code"), `2026-12-11-thu-uchu-taiyo-nashi`.
+Hoàng gia Nhật thời hiện đại (`Masako`, `Aiko`, `Akishino`), cắt đoạn `≤ 5s` tắt tiếng từ hộp `nguon-kenh-04` xen ảnh báo chí thật (hoặc tự dựng từ ảnh thật), khung `magazine` / `full` / `band`, dấu `皇室秘話` / `令和の皇室`. Trước khi viết, đọc cả bảng `昭和の物語 — kênh 1` và bảng `Gia đình Thiên hoàng Reiwa (ĐÃ DỪNG)` để không trùng chuyện.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
-| 09/12/2026 | 地球そっくりの青い惑星に降る、溶けたガラスの雨（HD 189733b） | Hành tinh HD 189733b: xanh như Trái Đất nhìn từ xa, cách 64 năm ánh sáng, một năm hơn 2 ngày; một mặt khoảng 1000 độ, mặt kia tối mãi, gió 2000 m/giây, mưa thủy tinh nóng chảy bay ngang, khí trứng thối (kịch bản của chủ kênh, khung uchu, 83 giây) | #199 | `2026-12-09-hd189733b` |
-| 13/12/2026 | もし宇宙服を着て木星に飛び込んだら | Nhảy vào sao Mộc trong bộ đồ phi hành gia: không bao giờ chạm đất vì sao Mộc không có mặt đất; mây amoniac −150 độ, gió hơn 500 km/giờ, rồi tối đen, sét mạnh gấp hàng trăm lần Trái Đất; sau đó nóng dần, áp suất siết lại, ranh giới khí–lỏng biến mất; ở độ sâu 2 vạn km áp suất gấp 2 triệu lần, 1 vạn độ, hydro thành kim loại lỏng đẩy người lên, trôi mãi trong lòng hành tinh (kịch bản của chủ kênh, khung uchu, 20 đoạn vẽ bằng code, 67 giây) | #207 | `2026-12-13-mokusei-dive` |
-| 14/12/2026 | もし地球の回転が止まったら | Nếu Trái Đất ngừng quay: Tokyo đang quay hơn 1300 km/giờ, nhanh hơn âm thanh; khi mặt đất dừng, người, xe, nhà bị hất về phía đông, gió mạnh hơn mọi cơn bão, sóng thần khổng lồ; 1 ngày dài bằng 1 năm, Mặt Trời mọc ở phía tây và mất nửa năm để lặn ở phía đông; nước biển dồn về hai cực, quanh xích đạo lộ ra một lục địa khổng lồ bao quanh Trái Đất (Claude viết kịch bản, chủ kênh duyệt, khung uchu, 16 đoạn vẽ bằng code, mô hình biển của Esri 2010) | #216 | `2026-12-14-jiten-teishi` |
+
+#### Khoa học vũ trụ — trước là Kênh 4 (ĐÃ DỪNG 14/12/2026, không ghi video mới vào đây) (3 video)
+
+Bản thử đã làm (không lặp lại): `2026-12-11-thu-uchu-taiyo-nashi` (Trái Đất văng khỏi lực hút Mặt Trời).
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+| 09/12/2026 | 地球そっくりの青い惑星に降る、溶けたガラスの雨（HD 189733b） | Hành tinh HD 189733b: xanh như Trái Đất nhìn từ xa, cách 64 năm ánh sáng, mưa thủy tinh nóng chảy bay ngang | #199 | `2026-12-09-hd189733b` |
+| 13/12/2026 | もし宇宙服を着て木星に飛び込んだら | Nhảy vào sao Mộc trong bộ đồ phi hành gia: mây amoniac, sét, hydro kim loại lỏng | #207 | `2026-12-13-mokusei-dive` |
+| 14/12/2026 | もし地球の回転が止まったら | Nếu Trái Đất ngừng quay: gió vượt tốc độ âm thanh, một ngày dài một năm, biển dồn về hai cực | #216 | `2026-12-14-jiten-teishi` |
 
 ### Kênh 5 — Review hoạt hình A (từ 8/12/2026) (0 video)
 
@@ -56,21 +58,27 @@ Review hoạt hình, cắt từ video chủ kênh gửi. Một bộ chỉ review
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-### Kênh 6 — Thế chiến 2 (từ 8/12/2026) (4 video)
+### Kênh 6 — Thế chiến 2 (từ 8/12/2026; nâng cấp 14/12/2026) (4 video)
 
-Từ 9/12/2026: tài liệu lịch sử trầm tĩnh, nhiều số liệu, khung `kiroku` (90–100 giây; từ 11/12/2026 tối thiểu 60 giây, không trần), ảnh tư liệu thật (trước đó:
-cảnh quay YouTube xen ảnh tư liệu, chưa làm video nào). Một sự kiện chỉ kể một lần.
+Hồ sơ góc khuất Thế chiến 2 & Thời Shōwa (`1930–1975`), nhịp nhanh gọn `62–66 giây`, mở hình tư liệu ngay từ `0.0s` (không để bìa đen tĩnh 5 giây): phim tư liệu Public Domain (`video:` Commons / US National Archives) + bản đồ chiến sự (`tools/kiroku_zu.py`) + ảnh tư liệu thật, khung `kiroku`. Một sự kiện chỉ kể một lần.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
-| 09/12/2026 | 西南戦争：なぜ英雄・西郷隆盛は賊軍の将となったのか | Chiến tranh Tây Nam 1877: Saigō Takamori, công thần lớn nhất Minh Trị, cầm quân chống chính phủ do chính mình lập; Kumamoto, Tabaruzaka, Shiroyama; ông chết, rồi được ân xá năm 1889 và dựng tượng ở Ueno (tài liệu lịch sử 90–100 giây, khung kiroku) | #198 | `2026-12-09-seinan-senso` |
-| 11/12/2026 | 世界最大の戦艦は、なぜわずか2時間で沈んだのか | Thiết giáp hạm Yamato: đóng bí mật ở Kure, xong năm 1941 khi máy bay đã thay chiến hạm; 'khách sạn Yamato' nằm ở căn cứ; 7/4/1945 ra trận một chiều không máy bay yểm trợ, 380 máy bay Mỹ đánh chìm trong 2 giờ, hơn 3000 người chết; tổng kết 3 lý do (tài liệu lịch sử, khung kiroku) | #203 | `2026-12-11-senkan-yamato` |
-| 13/12/2026 | 八甲田雪中行軍：なぜ199人が死に、もう一隊は全員生還したのか | Hành quân trên tuyết Hakkōda 1/1902: 210 lính trung đoàn 5 Aomori gặp bão tuyết, 199 người chết (vụ nạn leo núi lớn nhất thế giới thời cận đại); cùng lúc đội Hirosaki 38 người của đại úy Fukushima vượt cùng núi, 224 km không ai chết; 3 khác biệt (người dẫn đường, đồ chống rét, quân số); 7 người dẫn đường bị bỏ lại, 28 năm sau mới được biết, dựng bia 'thất dũng sĩ' (Claude tự viết theo lời chủ kênh 'tự viết đi, xong dựng luôn'; khung kiroku cửa sổ 1:1, 116 giây) | #210 | `2026-12-13-hakkoda-setchu` |
-| 14/12/2026 | ミッドウェー海戦：日本海軍はなぜ1日で空母4隻を失ったのか | Trận Midway 6/1942: Mỹ đọc được mật mã Nhật, dùng một bức điện giả ('máy lọc nước ở Midway hỏng') để biết mục tiêu 'AF' là Midway rồi phục kích; tàu Yorktown sửa 72 giờ kịp ra trận; Nagumo đổi ngư lôi sang bom rồi lại đổi lại; đội máy bay phóng lôi VT-8 mất cả 15 chiếc, 1 người sống; bom bổ nhào làm cháy 3 tàu sân bay trong khoảng 6 phút; Yamamoto vừa đánh cờ shōgi vừa nghe báo; Hiryū chìm, Yamaguchi chết theo tàu; Nhật mất 4 tàu sân bay, hơn 3000 người; Đại bản doanh báo chỉ mất 1 chiếc (Claude tự viết theo lời chủ kênh 'viết 1 kịch bản', duyệt 'ok dung di'; khung kiroku cửa sổ 1:1, 122 giây) | #212 | `2026-12-14-midway` |
+| 09/12/2026 | 西南戦争：なぜ英雄・西郷隆盛は賊軍の将となったのか | Chiến tranh Tây Nam 1877: Saigō Takamori cầm quân chống chính phủ Minh Trị | #198 | `2026-12-09-seinan-senso` |
+| 11/12/2026 | 世界最大の戦艦は、なぜわずか2時間で沈んだのか | Thiết giáp hạm Yamato: đóng bí mật ở Kure, 7/4/1945 bị 380 máy bay Mỹ đánh chìm trong 2 giờ | #203 | `2026-12-11-senkan-yamato` |
+| 13/12/2026 | 八甲田雪中行軍：なぜ199人が死に、もう一隊は全員生還したのか | Hành quân trên tuyết Hakkōda 1/1902: 199 người chết ở đội Aomori, đội Hirosaki về đủ cả | #210 | `2026-12-13-hakkoda-setchu` |
+| 14/12/2026 | ミッドウェー海戦：日本海軍はなぜ1日で空母4隻を失ったのか | Trận Midway 6/1942: bức điện giả 'AF thiếu nước ngọt', Nhật mất 4 tàu sân bay trong một ngày | #212 | `2026-12-14-midway` |
 
 ### Kênh 7 — Truyện bảng tin (từ 8/12/2026) (0 video)
 
 Tự dựng, khung `bbs`.
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
+### Kênh 8 — Giai thoại Edo – Chiến Quốc (từ 14/12/2026, chuyển về repo news) (0 video)
+
+Sự thật rùng mình, hình phạt, luật ngầm & đời sống thời Edo – Chiến Quốc: tranh khắc gỗ `浮世絵・絵巻` thật (`jps:`, `wiki:`), ảnh bảo tàng/di tích, bản đồ `tools/kiroku_zu.py`, và tranh AI cùng nét khắc gỗ/giấy washi bù cảnh thiếu; khung `edo`. Đọc thêm bảng `Đấu trí thời Sengoku (ĐÃ DỪNG)` và `Đời sống thời Edo (ĐÃ DỪNG)` bên dưới để không trùng đề tài. (Trước 14/12/2026 kênh 8 ở repo remix đã làm: `curie-tokkyo` #59, `hepburn-unicef` #60, `kodokushi-genba` #58 — đã dừng).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -91,35 +99,40 @@ Phim hình sự, chuyện thật; cắt từ video chủ kênh gửi. Đọc c�
 
 ### Kênh 12 — Truyện 2ch gia đình A (từ 8/12/2026) (0 video)
 
-Tự dựng, khung `2ch` (kênh ở lại beta). Đọc cả bảng kênh 13 (ngày 8/12/2026 kênh 13 cũng làm `2ch`).
+Truyện bảng tin `2ch` gia đình – điều dưỡng cha mẹ già – thừa kế lật kèo (kênh ở lại beta), tự dựng khung `2ch` (`news/talk.py`).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-### Kênh 13 — Truyện 2ch gia đình B (tên tài khoản; từ 12/12/2026: sinh vật kỳ lạ 生き物の不思議) (3 video)
+### Kênh 13 — Tâm lý người trưởng thành (từ 14/12/2026) (0 video)
 
-Từ 12/12/2026: mỗi video một con vật có thật, ảnh và video thật, khung `ikimono` (chủ kênh: "chốt kênh 13"). Con vật đã
-kể thì không kể lại. Từ 9/12 đến 12/12/2026 kênh làm truyện tự kể (私) như một bài đăng dài, khung `xpost` (đã dừng):
-video của dạng đó vẫn ghi dưới đây.
+Tâm lý & câu nói cấm kỵ tuổi `35–75+` (vợ chồng, cha mẹ – con cái trưởng thành, bạn bè, tuổi trung niên): sân khấu bầu trời sao + ẩn dụ người que phát sáng Neon `2x`, phụ đề trượt theo từng chữ đọc (`news/neon.py`), không câu mồi sau tiêu đề. (Hai bài tâm lý vẽ cũ không làm lại: `hitonome-sakkaku`, `uso-boro`).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
-| 11/12/2026 | 毎週月曜、僕から500円を奪い続けた鬼教師の話 | Thầy giáo bị ghét nhất trường thu của cậu học trò nhà nghèo 500 yên mỗi thứ Hai để "giữ bí mật" chuyện làm thêm; ngày tốt nghiệp thầy nghỉ việc, để lại cuốn sổ tiết kiệm: mỗi tuần 500 yên của cậu cộng thêm 5.000 yên của thầy, đủ tiền nhập học trường nghề (158 giây) | #204 | `2026-12-11-sensei-500en` |
-| 13/12/2026 | 30年以上凍っていた生き物が、目を覚まして卵を産んだ | クマムシ (tardigrade): rêu lấy gần trạm Showa năm 1983, để đông lạnh −20 độ hơn 30 năm, rã đông năm 2014 thì 2 con sống lại, một con đẻ 19 trứng; bí mật là ngủ khô 乾眠 (chịu −273 độ, 75.000 atm, 10 ngày ngoài vũ trụ), protein bảo vệ DNA giảm một nửa tổn thương ở tế bào người; sống cả trong rêu bên đường phố (82 giây, kịch bản Claude viết, chủ kênh duyệt) | #208 | `2026-12-13-kumamushi` |
-| 14/12/2026 | 足をなくしても骨ごと生えてくるウーパールーパーの秘密 | ウーパールーパー (axolotl, メキシコサンショウウオ): nổi khắp Nhật năm 1985 nhờ quảng cáo mì xào, cái tên đặt ở Nhật; mất chân mọc lại cả xương, mắt, tim, một phần não không để sẹo, mắt ghép của con khác cũng dùng được; cả đời giữ dáng con non (mang ngoài) mà vẫn đẻ trứng; năm 1865 ở bảo tàng Paris vài con sinh trong bể bỗng hóa con trưởng thành bò trên cạn; ngoài tự nhiên ở hồ Xochimilco giảm từ 6000 con/km² (1998) xuống 100 (2008), năm 2013 tìm 4 tháng không thấy, tháng sau thấy đúng 2 con (83 giây, kịch bản Claude viết, chủ kênh duyệt) | #213 | `2026-12-14-uupa-ruupa` |
 
-### Kênh 14 — Tình huống 60 giây (tên tài khoản; từ 12/12/2026: bí mật của danh hoạ 名画の秘密) (3 video)
-
-Từ 12/12/2026: mỗi video một bức tranh thật nổi tiếng và câu chuyện nằm trong nó, máy quay lướt trên tranh, khung
-`meiga`, không ảnh AI (chủ kênh, xem bản thử 「晩鐘」: "ổn r, đẩy lên đi"). Bức tranh đã kể thì không kể lại. Từ 9/12 đến
-12/12/2026 kênh làm sự thật tàn nhẫn 「…残酷な理由3選」 trên tranh biếm hoạ ChatGPT vẽ, khung `fushi` (đã dừng): video của
-dạng đó vẫn ghi dưới đây. Dạng "tình huống 60 giây" (`countdown`) của 8/12/2026 đã bỏ, chưa có video nào.
+#### Sinh vật kỳ lạ & bài đăng dài — trước là Kênh 13 (ĐÃ DỪNG 14/12/2026, không ghi video mới vào đây) (3 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
-| 11/12/2026 | 優しい人ほど一生貧乏な残酷な理由3選 | Người tốt mãi nghèo vì 3 lý do tàn nhẫn: không dám từ chối (thời gian bị lấy không), là bên bị bóc lột (lương rẻ, quân cờ rẻ của công ty), sợ bị ghét (không ai nhớ); người tốt thật là người đủ mạnh để chỉ bảo vệ người mình thương (kịch bản của chủ kênh, khung fushi, tranh ChatGPT vẽ, 76 giây) | #202 | `2026-12-11-yasashii-binbou` |
-| 13/12/2026 | ダ・ヴィンチ「最後の晩餐」から、イエスの足が消えた理由 | Vì sao Chúa Giêsu trong 「Bữa tiệc ly」 của Leonardo (khoảng 1498) không còn chân: khoảnh khắc 「một người trong các con sẽ phản thầy」, Giuđa nắm túi bạc trong bóng tối, Phêrô cầm dao, lỗ đinh ở thái dương Chúa nơi mọi đường phối cảnh dồn về; tranh bong từ sớm vì vẽ trên tường khô; năm 1652 tu sĩ khoét cửa, mất chân Chúa; bom tháng 8/1943, bức tường có bao cát che vẫn đứng; trùng tu 21 năm từ 1978 (Claude tự viết kịch bản theo lời chủ kênh: "tự viết đi, xong dựng luôn"; 26 đoạn: 20 đoạn máy quay trên tranh, thẻ Leonardo, 2 ảnh phòng ăn hôm nay, 3 ảnh năm 1943; 87 giây) | #209 | `2026-12-13-saigo-no-bansan` |
-| 14/12/2026 | ムンク「叫び」の人は、実は叫んでいない | Người trong 「Tiếng thét」 của Munch (1893) không thét: Munch kể trong nhật ký, lúc hoàng hôn trên đồi nhìn xuống vịnh hẹp, trời đỏ như máu, hai người bạn đi tiếp, ông nghe tiếng thét xuyên qua thiên nhiên, người trong tranh bịt tai; mẹ và chị mất vì lao (「thiên thần đen」); dòng bút chì 「chỉ kẻ điên mới vẽ được」 ở góc trời, năm 2021 ảnh hồng ngoại xác định là chữ của chính Munch, viết sau khi một sinh viên y nói ông bị bệnh tâm thần (1895); bị lấy trong 50 giây ngày khai mạc Thế vận hội Lillehammer 1994, để lại mảnh giấy 「cảm ơn vì bảo vệ lỏng lẻo」, tìm lại nguyên vẹn sau 3 tháng (Claude viết kịch bản khi chủ kênh bảo "viets 1 kich ban", chủ kênh duyệt "ok dung di"; 23 đoạn máy quay: trên tranh, bản in đá 1895, 3 bức khác của Munch, thẻ Munch, huy chương 1994, toà bảo tàng cũ; 90 giây) | #217 | `2026-12-14-sakebi` |
+| 11/12/2026 | 毎週月曜、僕から500円を奪い続けた鬼教師の話 | Thầy giáo thu 500 yên mỗi thứ Hai, lén gửi tiết kiệm 5.000 yên/tuần cho trò nghèo | #204 | `2026-12-11-sensei-500en` |
+| 13/12/2026 | 30年以上凍っていた生き物が、目を覚まして卵を産んだ | Gấu nước クマムシ đông lạnh hơn 30 năm ở Nam Cực tỉnh lại đẻ trứng | #208 | `2026-12-13-kumamushi` |
+| 14/12/2026 | 足をなくしても骨ごと生えてくるウーパールーパーの秘密 | Kỳ giông Mexico ウーパールーパー mọc lại chân, tim, mắt | #213 | `2026-12-14-uupa-ruupa` |
+
+### Kênh 14 — Bí ẩn Bản đồ & Địa lý (từ 14/12/2026) (0 video)
+
+Bí ẩn bản đồ & địa lý Nhật Bản / Châu Á (vùng đất bay `飛び地`, biên giới kỳ lạ, đảo/làng biệt lập): bản đồ vệ tinh `国土地理院 seamlessphoto` + vùng phát sáng ranh giới tỉnh + vòng radar + mũi tên động xen ~35% ảnh thực địa thật (`news/chiri.py`).
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
+#### Danh hoạ & sự thật tàn nhẫn — trước là Kênh 14 (ĐÃ DỪNG 14/12/2026, không ghi video mới vào đây) (3 video)
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+| 11/12/2026 | 優しい人ほど一生貧乏な残酷な理由3選 | 3 lý do tàn nhẫn khiến người tốt mãi nghèo | #202 | `2026-12-11-yasashii-binbou` |
+| 13/12/2026 | ダ・ヴィンチ「最後の晩餐」から、イエスの足が消えた理由 | Bữa tiệc ly của Leonardo: đôi chân Chúa mất năm 1652 khi tu sĩ khoét cửa | #209 | `2026-12-13-saigo-no-bansan` |
+| 14/12/2026 | ムンク「叫び」の人は、実は叫んでいない | Tiếng thét của Munch: người bịt tai trước tiếng thét thiên nhiên, dòng bút chì 2021, vụ trộm 1994 | #217 | `2026-12-14-sakebi` |
 
 
 ## 昭和の物語 — kênh 1 (từ 11/12/2026; trước là Hoàng gia Nhật trước Reiwa) (59 video)

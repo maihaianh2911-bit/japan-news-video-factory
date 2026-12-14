@@ -1,1 +1,0 @@
-{"picture": "stories/media/2026-12-14-sakebi/sakebi-big.jpg", "light": [1.02, 1.04], "seconds": 5.0, "views": [[0, 0.11, 0.42, 0.22], [0.6, 0.11, 0.42, 0.22], [5.0, 0.53, 0.68, 0.4]]}

@@ -1,3 +1,0 @@
-コードで描いた地球の断面の模式図（ふくらみと海の厚さは誇張）、動き（Remotion）
-海の移り方は Esri のモデル（2010年、Witold Fraczek「Mean Sea Level, GPS, and the Geoid」）をもとにした概略: 赤道のふくらみ（約21km）は岩盤に残り、海面だけが球に戻ると仮定（tools/uchu_anim/prep_jiten.py）
-tools/uchu_anim (jiten: nagareru1)

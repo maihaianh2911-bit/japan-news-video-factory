@@ -1,1 +1,0 @@
-{"picture": "stories/media/2026-12-14-sakebi/sakebi-pad-big.jpg", "seconds": 3.21, "views": [[0, 0.11, 0.77, 0.24], [3.21, 0.1, 0.775, 0.19]], "light": [1.02, 1.04]}

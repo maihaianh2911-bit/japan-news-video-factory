@@ -25,12 +25,12 @@ def main():
     intervals = [(index * half, (index + 1) * half) for index in range(len(beats))]
     captions = [Caption(start, end, caption_chunks(beat.lines[0])[0]) for beat, (start, end) in zip(beats, intervals)]
     use_keywords(release.keywords)
-    for name in ("news", "paper", "story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "countdown", "kiroku", "uchu", "xpost", "fushi", "ikimono", "meiga"):
+    for name in ("news", "paper", "story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "kiroku", "chiri", "neon", "edo"):
         folder = out / name
         folder.mkdir(parents=True, exist_ok=True)
         scene_beats, scene_release = beats, release
         if name in ("story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa",
-                    "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "countdown", "kiroku", "uchu", "xpost", "fushi", "ikimono", "meiga"):   # the first line printed big as a quote, a test tone as the music
+                    "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "kiroku", "chiri", "neon", "edo"):   # the first line printed big as a quote, a test tone as the music
             tone = folder / "tone.ogg"
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "sine=frequency=330:duration=2",
                             "-c:a", "libvorbis", str(tone)], check=True)
@@ -48,24 +48,20 @@ def main():
                                *beats[1:]]
                 scene_release = replace(scene_release, masthead="もし私がアレクサンドロスでなかったら", kicker="深夜の掲示板",
                                         extra={"cast": {"スレ主": "#1565c0"}, "clock": None})
-            if name == "uchu":   # the purple tag, the hook in the middle, then a scene with its big label at the top
-                scene_beats = [scene_beats[0], replace(scene_beats[1], value="約64光年"), *scene_beats[2:]]
-                scene_release = replace(scene_release, kicker="宇宙の不思議")
-            if name == "ikimono":   # the green tag, the hook under the window, then a scene with its big label on top
-                scene_beats = [scene_beats[0], replace(scene_beats[1], value="体長 約50cm"), *scene_beats[2:]]
-                scene_release = replace(scene_release, kicker="生き物の不思議")
-            if name == "meiga":   # the crimson tag, the hook under the painting, then a scene with its big label on top
-                scene_beats = [scene_beats[0], replace(scene_beats[1], value="1859年"), *scene_beats[2:]]
-                scene_release = replace(scene_release, kicker="名画の秘密")
-            if name == "xpost":   # the long post: its title on top, every line a paragraph, no picture
-                scene_release = replace(scene_release, masthead="亡くなった同級生を41人目の卒業生にした話",
-                                        extra={"cast": {}, "clock": None})
-            if name == "fushi":   # the white cover (no quote, no caption), then a scene with its card and the hit
-                scene_beats = [replace(beats[0], quotes=()), replace(beats[1], value="残酷な理由", evidence="1つ目"),
-                               *beats[2:]]
-                scene_release = replace(scene_release, kicker="残酷な理由3選", masthead="なぜ「優しい人」ほど\n一生貧乏なのか？")
-            if name == "countdown":   # the clock over the full-screen frame
-                scene_release = replace(scene_release, extra={"cast": {}, "clock": 60})
+            if name == "chiri":
+                scene_release = replace(scene_release, kicker="日本の地図ミステリー",
+                                        masthead="和歌山県なのに\nなぜ他県に囲まれている？",
+                                        extra={"chiri": None, "scene_maps": [None, None]})
+            if name == "neon":
+                scene_release = replace(scene_release, kicker="人間心理",
+                                        masthead="夫婦で、\n言ってはいけない6つの言葉",
+                                        extra={"scene_neons": [
+                                            {"act": "crossed_bubble", "keyword": "夫婦"},
+                                            {"act": "wall_drift", "keyword": "言わなくても", "pill": "わかるでしょ"},
+                                        ]})
+            if name == "edo":
+                scene_beats = [scene_beats[0], replace(scene_beats[1], value="平均20年以上"), *scene_beats[2:]]
+                scene_release = replace(scene_release, kicker="江戸の衝撃雑学")
             if name in ("square", "mochi"):   # its title: a real line of the story, up to 3 rows
                 scene_release = replace(scene_release, masthead="もし私がアレクサンドロスでなかったら、ディオゲネスになりたかった")
         wav = folder / "silence.wav"

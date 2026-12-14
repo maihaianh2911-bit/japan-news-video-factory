@@ -61,10 +61,11 @@ class Style:
     kiroku: bool = False           # "kiroku": channel 6's calm documentary (a year tag, a red label, a dark caption box)
     uchu: bool = False             # "uchu": channel 4's space explainer (a starfield, the planet whole, a big label on top)
     fushi: bool = False            # "fushi": channel 14's harsh truths over drawn Showa caricatures (a white cover, glowing captions)
-    meiga: bool = False            # "meiga": channel 14's secrets of famous paintings (the "uchu" frame: the painting's
-    #                                details full screen, moved over by clips of tools/meiga_zoom.py, the keywords in gold)
-    ikimono: bool = False          # "ikimono": channel 13's strange creatures (the "uchu" frame with the picture in a 3:2
-    #                                window over its own blurred copy, the keywords in yellow)
+    meiga: bool = False            # "meiga": channel 14's historical painting frame
+    ikimono: bool = False          # "ikimono": channel 13's historical creature window frame
+    chiri: bool = False            # "chiri": channel 14's satellite & geographic map mystery frame (news/chiri.py)
+    neon: bool = False             # "neon": channel 13's starry stage & neon stickman psychology frame (news/neon.py)
+    edo: bool = False              # "edo": channel 8's full-bleed Edo & Sengoku woodblock / archive frame
 
 
 STYLES = {
@@ -255,6 +256,9 @@ STYLES["ikimono"] = replace(STYLES["uchu"], ikimono=True, tag="#1d7a46", tag_tex
 # ("fit": "contain") stands across the width on black. A picture's note, when one is given, stands big at the top, a
 # second part after 「｜」 small in gold under it; the kicker in a crimson tag, the keywords in gold.
 STYLES["meiga"] = replace(STYLES["uchu"], meiga=True, tag="#7a1c22", tag_text="#f3d68e")
+STYLES["chiri"] = replace(STYLES["nazo"], chiri=True)
+STYLES["neon"] = replace(STYLES["nazo"], neon=True)
+STYLES["edo"] = replace(STYLES["meiga"], edo=True, tag="#9e1b1b", tag_text="#fff3d1")
 style = STYLES["news"]
 KEYWORDS = ()   # "nazo": the words printed in colour in the captions and the hook (the story's "keywords")
 
@@ -1779,10 +1783,11 @@ def kiroku_era_top(draw, era):
     draw.text(((box[0] + box[2]) / 2, top + 33), era, font=face, fill=KIROKU_GOLD, anchor="mm")
 
 
-def use_kiroku_top(beats):
-    """"kiroku" with "fx": window: the video's title at the top is the question of its title card."""
+def use_kiroku_top(beats, release=None):
+    """"kiroku" with "fx": window (or fast 60s full-bleed kiroku without legacy masthead cover): persistent top question."""
     global KIROKU_TOP
-    KIROKU_TOP = (beats[0].headline or "") if beats and kiroku_window() else ""
+    has_legacy_cover = bool(release and getattr(release, "masthead", ""))
+    KIROKU_TOP = (beats[0].headline or "") if beats and (kiroku_window() or (style.kiroku and not has_legacy_cover)) else ""
 
 
 @lru_cache(maxsize=4)
@@ -2072,14 +2077,14 @@ def kiroku_layout(beat, release, has_photo, first, photos=()):
     seconds), and its year and label come after it. `photos`: the scene's pictures (the heads of a summary's rows)."""
     image = kiroku_page().copy() if not has_photo else Image.new("RGB", (W, H), KIROKU_NAVY)
     parts = []
-    if first:
+    if first and release.masthead:
         parts.append(("title", kiroku_title_shade(), (0, 0), 0))
         parts.append(("title", kiroku_title(beat, release), (0, 0), 0))
     if beat.value:
         parts.append(("card", kiroku_card(beat), (0, 0), 0))
     if beat.era and not first:
         parts.append(piece("tag", lambda d: kiroku_era(d, beat.era), 0))
-    if beat.era and first and kiroku_window():   # with the title card only: the video's title takes its place after
+    if beat.era and first and kiroku_window() and release.masthead:
         parts.append(piece("title", lambda d: kiroku_era_top(d, beat.era), 0))
     elif beat.era and first:
         parts.append(piece("fixed", lambda d: kiroku_era(d, beat.era), 0))
@@ -4301,7 +4306,7 @@ class Grain:
 
 
 def scenes_for(beats, release, photos, demo, intervals):
-    use_kiroku_top(beats)
+    use_kiroku_top(beats, release)
     scenes, start = [], 0.0
     for index, (beat, (_, end)) in enumerate(zip(beats, intervals, strict=True)):
         scenes.append(Scene(index, beat, release, photos.get(index), demo, start, end))
@@ -4458,6 +4463,12 @@ def draw_clock(frame, left, total):
 
 
 def encode(beats, release, photos, demo, intervals, captions, wav, out):
+    if style.chiri:
+        from . import chiri
+        return chiri.encode_chiri(beats, release, photos, demo, intervals, captions, wav, out)
+    if style.neon:
+        from . import neon
+        return neon.encode_neon(beats, release, photos, demo, intervals, captions, wav, out)
     global QUOTE_ON
     board = None
     if style.talk:   # the board frames: where the board stands, before the scenes are laid out
@@ -4560,6 +4571,12 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
 
 def stills(beats, release, photos, out):
     """One frame per picture, without the voice, to check pictures and text before rendering."""
+    if style.chiri:
+        from . import chiri
+        return chiri.stills_chiri(beats, release, photos, out)
+    if style.neon:
+        from . import neon
+        return neon.stills_neon(beats, release, photos, out)
     global QUOTE_ON
     grain = Grain() if style.grain else None
     tiles = []
@@ -4571,7 +4588,7 @@ def stills(beats, release, photos, out):
         photos = {} if style.talk == "xpost" else photos   # "xpost" draws its pictures itself, in its card
         order = board.prepare_stills(beats, release)
     total = int((getattr(release, "extra", None) or {}).get("clock") or 60)
-    use_kiroku_top(beats)
+    use_kiroku_top(beats, release)
     for index, beat in enumerate(beats):
         scene = Scene(index, beat, release, photos.get(index), False, 0.0, 10.0)   # a 10-second scene
         count = max(1, len(scene.photos))

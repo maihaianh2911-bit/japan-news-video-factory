@@ -1,4 +1,0 @@
-木星の地図（Cassini, NASA/JPL/Space Science Institute, PIA07782, Public domain）と宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion）
-https://commons.wikimedia.org/wiki/File:Jupiter_Cylindrical_Map_-_Dec_2000_PIA07782.jpg
-https://commons.wikimedia.org/wiki/File:Bruce_McCandless_II_during_EVA_in_1984.jpg
-tools/uchu_anim (mokusei: tobikomu)

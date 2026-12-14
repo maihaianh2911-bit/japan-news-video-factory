@@ -21,10 +21,10 @@ from .visuals import Footage, Photo
 
 STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "scenes", "issue", "style", "kicker",
               "music", "pace", "fx", "voice", "masthead", "speaker", "host", "keywords", "trial", "cast", "clock",
-              "max_seconds", "review"}
+              "max_seconds", "review", "chiri"}
 STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide", "album", "magazine", "jidai", "goods",
           "kami", "nazo", "jiken", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "bbs", "2ch",
-          "countdown", "kiroku", "uchu", "xpost", "fushi", "ikimono", "meiga")
+          "countdown", "kiroku", "uchu", "xpost", "fushi", "ikimono", "meiga", "chiri", "neon", "edo")
 # "fushi" (channel 14, owner 9/12/2026: "chốt kênh này vào kênh 14", then "Ok chốt, đẩy lên nhánh main thay cho luật
 # cũ"): harsh truths about money and life over drawn Showa caricatures. The first scene is the cover: the "masthead"
 # (the title, FUSHI_TITLE characters at most) in a grey box, the "kicker" (「残酷な理由3選」) under it; a scene's "value"
@@ -44,16 +44,15 @@ KIROKU_POINT, KIROKU_POINT_NOTE = 12, 24
 # speakers) put posts on a board: a line carries "who" (and "post", "reply", "tag", "strong"). "countdown" (channel
 # 14's 60-second situations until 9/12/2026, now no channel's) is the full-screen frame with a clock: "clock".
 TALK_STYLES = ("bbs", "2ch")
-# "xpost" (channel 13 since 9/12/2026): a long post on a white page, no speakers' names: every line is a paragraph of
-# the post, read by the one voice. Its pictures pop in a card under the post, each with the line it goes with ("line").
-TEXT_STYLES = TALK_STYLES + ("xpost",)   # the frames drawn by the machine: no headline needed, no quote over a picture
+# "xpost" and "neon" (channel 13 starry stage + neon stickmen): drawn in code, no headline or photo required.
+TEXT_STYLES = TALK_STYLES + ("xpost", "neon")
 # The stages of a story. "script" (8/12/2026): the script side pushed the story with its caption and its issue; the
 # machine only checks it. Claude then adds the searches (stage "find") and the picks (stage "render").
 STAGES = ("script", "find", "render")
 NEW_RULES = "2026-12-09"   # stories dated from this day: no picture or cut twice in a video, source cuts apart
 COLOUR = re.compile(r"^#[0-9a-fA-F]{6}$")
 SCENE_KEYS = {"label", "headline", "lines", "value", "evidence", "photo", "cut", "why", "era", "speaker", "points",
-              "product"}
+              "product", "map", "neon"}
 LINE_KEYS = {"text", "say", "quote", "sound", "who", "post", "reply", "tag", "strong"}
 QUOTE_MOST = 56   # characters of a quote line: 4 rows (owner, 21/11/2026: 3 rows, 42; 25/11/2026: "Cho phép kể hết ý chứ k ép xuống 3 dòng")
 PHOTO_KEYS = {"pick", "focus", "fit", "move", "tone", "depth", "start", "seconds", "enhance", "note", "line"}
@@ -218,20 +217,20 @@ def check_photo(photo, where, searches):
 
 def line_problems(picks, scene, frame, where):
     """"line" says which line of the scene an "xpost" picture pops in with: a line the scene has, one picture a line.
-    In the "kiroku" frame it says which line a picture comes in with (a map or a figure drawn in code starts with
-    the words it shows); the pictures without one share the time between two that have."""
+    In the "kiroku", "chiri" and "edo" frames it says which line a picture comes in with (a map, a ground photo or a
+    figure drawn in code starts with the words it shows); the pictures without one share the time between two that have."""
     lines = [pick["line"] for pick in picks if isinstance(pick, dict) and isinstance(pick.get("line"), int)
              and not isinstance(pick.get("line"), bool)]
     if not lines:
         return []
-    if frame not in ("xpost", "kiroku"):
-        return [f'{where}: "line" (the line a picture comes in with) is for the "xpost" and "kiroku" frames only']
+    if frame not in ("xpost", "kiroku", "chiri", "edo"):
+        return [f'{where}: "line" (the line a picture comes in with) is for the "xpost", "kiroku", "chiri" and "edo" frames only']
     problems = []
     count = len(scene.get("lines") or [])
     for line in lines:
         if line >= count:
             problems.append(f'{where}: a picture pops in with line {line}, but the scene has {count} lines (from 0)')
-    if frame == "kiroku":   # the pictures keep their order: the lines named rise with them
+    if frame in ("kiroku", "chiri", "edo"):   # the pictures keep their order: the lines named rise with them
         if lines != sorted(lines):
             problems.append(f'{where}: the lines the pictures come in with ("line") must rise with the pictures, '
                             f'got {lines}')
@@ -268,6 +267,9 @@ def validate(data, name=None):
         problems.append('"keywords": a list of short words (16 characters at most) printed in colour in the captions '
                         'of the "nazo" frame')
     problems += text_problem(data.get("masthead"), '"masthead"', required=False)
+    if "chiri" in data and data["chiri"] is not None:
+        if data.get("style") != "chiri" or not isinstance(data["chiri"], dict):
+            problems.append('"chiri" (satellite map canvases & polygons) must be an object on a "style": "chiri" story')
     host = data.get("host")
     if host is not None:
         from .render import HOST_POSES
@@ -297,7 +299,7 @@ def validate(data, name=None):
             problems.append('"clock" (the seconds the clock counts down from) belongs to the "countdown" style')
         if not isinstance(clock, int) or isinstance(clock, bool) or not 10 <= clock <= 180:
             problems.append(f'"clock": the seconds the clock counts down from, a whole number from 10 to 180, got {clock!r}')
-    if data.get("style") in ("square", "mochi", "bbs", "2ch", "xpost"):   # a real line of the story, up to 3 rows on top
+    if data.get("style") in ("square", "mochi", "bbs", "2ch", "xpost", "chiri", "neon", "edo"):   # a real line / question on top
         if isinstance(data.get("masthead"), str) and len(data["masthead"]) > 45:
             problems.append(f'"masthead": the title on top of the "{data.get("style")}" frame, 45 characters at most, got '
                             f'{len(data["masthead"])}')
@@ -404,7 +406,17 @@ def validate(data, name=None):
             problems.append(f'{where}: "points" is a list of 1 to 3 short texts (16 characters at most), got {points!r}')
         # "kiroku": a scene after the title card may go without its red label, as many shots of the sample do
         problems += text_problem(scene.get("headline"), f'{where}: "headline"',
-                                 required=not drawn and not (data.get("style") == "kiroku" and number > 1))
+                                 required=not drawn and data.get("style") != "chiri"
+                                 and not (data.get("style") in ("kiroku", "edo") and number > 1))
+        if "map" in scene and scene["map"] is not None:
+            if data.get("style") != "chiri" or not isinstance(scene["map"], dict):
+                problems.append(f'{where}: "map" must be an object on a "style": "chiri" scene')
+        if "neon" in scene and scene["neon"] is not None:
+            ns = scene["neon"]
+            if data.get("style") != "neon" or not (
+                isinstance(ns, dict) or (isinstance(ns, list) and ns and all(isinstance(x, dict) for x in ns))
+            ):
+                problems.append(f'{where}: "neon" must be a stage object (or list of stage objects) on a "style": "neon" scene')
         for key in ("label", "value", "evidence", "era"):
             problems += text_problem(scene.get(key), f'{where}: "{key}"', required=False)
         lines = scene.get("lines")
@@ -432,12 +444,10 @@ def validate(data, name=None):
                 else:
                     problems += text_problem(line, at)
         if "photo" in scene:
-            # "xpost": a picture a line or so; "kiroku": a picture every 2.5–3 s, so a long scene (the title card
-            # that holds the hook) takes more than four (owner, 11/12/2026: "sáng hơn, nhanh hơn")
             problems += check_photos(scene["photo"], where, searches,
-                                     {"xpost": 10, "kiroku": 8}.get(data.get("style"), 4))
+                                     {"xpost": 10, "kiroku": 8, "chiri": 8, "edo": 8}.get(data.get("style"), 4))
             problems += line_problems(picks_of(scene), scene, data.get("style"), where)
-            if data.get("style") in ("uchu", "ikimono", "meiga") and scene.get("value"):   # both stand big at the top of the frame
+            if data.get("style") in ("uchu", "ikimono", "meiga", "edo") and scene.get("value"):
                 shown = scene["photo"] if isinstance(scene["photo"], list) else [scene["photo"]]
                 if any(isinstance(photo, dict) and photo.get("note") for photo in shown):
                     problems.append(f'{where}: in the "{data.get("style")}" frame the scene\'s "value" and a '
@@ -584,26 +594,15 @@ KIROKU_WINDOW_FROM = "2026-12-12"   # channel 6's pictures in the 1:1 window (ow
 
 
 def kiroku_warnings(data):
-    """Channel 6 (the "kiroku" frame) shows its pictures in a 1:1 window with the video's title at the top since
-    12/12/2026 (owner, of the trial `2026-12-12-thu-kiroku-mado`: "ổn, đưa lên đi"): a story dated from that day
-    carries "gentle" and "window" in its "fx" (Claude adds them when the script side did not). The first scene's
-    headline is that title for the whole video: 2 rows at most. Warnings, not problems: the videos made before keep
-    the full frame."""
-    if data.get("style") != "kiroku" or str(data.get("date") or "") < KIROKU_WINDOW_FROM:
+    """Check top title length on kiroku stories."""
+    if data.get("style") != "kiroku":
         return []
-    warnings = []
-    fx = data.get("fx") if isinstance(data.get("fx"), dict) else {}
-    missing = [key for key in ("gentle", "window") if not fx.get(key)]
-    if missing:
-        warnings.append(f'"fx" has no {" and no ".join(repr(key) for key in missing)}: channel 6 shows every picture '
-                        f'in the 1:1 window since 12/12/2026; add "gentle": true, "window": true')
     scenes = data.get("scenes")
     first = scenes[0] if isinstance(scenes, list) and scenes and isinstance(scenes[0], dict) else {}
     headline = first.get("headline") if isinstance(first.get("headline"), str) else ""
-    if fx.get("window") and (len(headline.split("\n")) > 2 or len(headline.replace("\n", "")) > 30):
-        warnings.append("scene 1: its headline is the video's title at the top for the whole video: 2 rows of "
-                        "about 15 characters at most")
-    return warnings
+    if not data.get("masthead") and (len(headline.split("\n")) > 2 or len(headline.replace("\n", "")) > 32):
+        return ["scene 1: its headline is the video's title at the top for the whole video: 2 rows of about 16 characters at most"]
+    return []
 
 
 def read(path):
@@ -663,17 +662,19 @@ def found_pictures(data, pictures):
 
 
 def without_picture(data):
+    is_chiri = data.get("style") == "chiri"
     return [(number, scene.get("label", ""), "value" in scene)
-            for number, scene in enumerate(data["scenes"], 1) if "photo" not in scene]
+            for number, scene in enumerate(data["scenes"], 1)
+            if "photo" not in scene and not (is_chiri and scene.get("map"))]
 
 
 def report_without_picture(data):
     missing = without_picture(data)
     if data.get("style") in TEXT_STYLES and len(missing) == len(data["scenes"]):
-        print("No pictures: the board or the post of the frame is drawn by the machine.")
+        print("No pictures: the board or the stage of the frame is drawn by the machine.")
         return
     if not missing:
-        print("Every scene has a picture.")
+        print("Every scene has a picture (or satellite map).")
         return
     print(f"{len(missing)} scene(s) without a picture (text card) — tell the owner which and why:")
     for number, label, has_value in missing:
@@ -718,7 +719,10 @@ def load_story(path, pictures=None):
                       data.get("masthead", ""), data.get("speaker", ""), data.get("host"),
                       tuple(data.get("keywords") or ()), is_trial(data, path),
                       {"cast": dict(data.get("cast") or {}), "clock": data.get("clock"),
-                       "max_seconds": data.get("max_seconds")})
+                       "max_seconds": data.get("max_seconds"),
+                       "chiri": data.get("chiri"),
+                       "scene_maps": [s.get("map") for s in data["scenes"]],
+                       "scene_neons": [s.get("neon") for s in data["scenes"]]})
     report_without_picture(data)
     beats, photos = [], {}
     for index, scene in enumerate(data["scenes"]):
@@ -745,8 +749,8 @@ def load_story(path, pictures=None):
             photos[index] = []
             for order, pick in enumerate(picks):
                 entry = found[pick["pick"]]
-                # "xpost": the line it pops in with; "kiroku": the line it comes in with, only when the pick names one
-                line = pick.get("line", -1 if data.get("style") == "kiroku" else order * len(lines) // len(picks))
+                # "xpost": the line it pops in with; "kiroku"/"chiri"/"edo": only when the pick names one
+                line = pick.get("line", -1 if data.get("style") in ("kiroku", "chiri", "edo") else order * len(lines) // len(picks))
                 tone = pick.get("tone", "color")
                 if entry.get("clip"):   # a clip of the repository (file:…mp4, news/clips.py)
                     clip = Clip(Path(pictures) / entry["clip"], pick.get("start", 0.0))

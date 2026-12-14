@@ -1,1 +1,0 @@
-{"picture": "stories/media/2026-12-12-thu-meiga-bansho/bansho-big.jpg", "light": [1.14, 1.08], "seconds": 5.0, "views": [[0, 0.5, 0.5, 1.0], [1.8, 0.5, 0.5, 0.62], [5.0, 0.51, 0.48, 0.55]]}

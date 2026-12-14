@@ -32,11 +32,11 @@ UCHU_MINIMUM = 60.0
 # "kiroku" (channel 6's documentary; owner, 11/12/2026, of the Yamato script of #203 measured at 84 s: "Trên 60s là
 # đc"): at least 60 s, as channel 4, and no ceiling (until then 90–100 s, the machine refusing over 102 s).
 # "meiga" (channel 14's secrets of famous paintings since 12/12/2026): as "fushi" was, no ceiling, the floor of 61 s.
-NO_CEILING = ("uchu", "fushi", "xpost", "kiroku", "meiga")
+NO_CEILING = ("uchu", "fushi", "xpost", "kiroku", "meiga", "chiri", "neon", "edo")
 # Every video since 11/12/2026 (owner, asked whether the 聖断 script of #205, 82 s, was kept or cut to 64 s: "đã bỏ luật
 # cũ rồi cơ mà, giờ chỉ cần trên 60s là đc"): no ceiling for any style; the floors above stay.
 ANY_CEILING = False
-SIXTY = ("uchu", "kiroku")   # the styles whose floor is 60 s
+SIXTY = ("uchu", "kiroku", "chiri", "edo")   # the styles whose floor is 60 s
 
 
 def refuse(why, message):
@@ -130,10 +130,13 @@ def main():
     args.out.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix="news-") as scratch:
         wav = Path(scratch) / "voice.wav"
-        intervals, captions = narration(beats, wav, speed=release.speed, line_pause=release.line_pause,
-                                        exact=bool((getattr(release, "fx", None) or {}).get("text")),
-                                        scene_pause=release.scene_pause,
-                                        speaker_choice=getattr(release, "speaker", ""))
+        intervals, captions = narration(
+            beats, wav, speed=release.speed, line_pause=release.line_pause,
+            exact=bool((getattr(release, "fx", None) or {}).get("text")) or release.style == "neon",
+            scene_pause=release.scene_pause,
+            speaker_choice=getattr(release, "speaker", ""),
+            warm=(release.style == "neon"),
+        )
         duration = intervals[-1][1]
         if duration > 90 and not args.story:
             intervals, captions = narration(beats, wav, speed=min(1.25, 0.96 * duration / 87))
