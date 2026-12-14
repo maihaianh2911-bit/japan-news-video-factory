@@ -1,0 +1,2 @@
+コードで描いた地図：1945年5月 原爆目標選定委員会の最終候補4都市（海岸線: Natural Earth, public domain）
+tools/kiroku_zu.py (chizu)

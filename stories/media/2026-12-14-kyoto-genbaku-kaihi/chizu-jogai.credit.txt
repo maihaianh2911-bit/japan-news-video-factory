@@ -1,0 +1,2 @@
+コードで描いた地図：投下12日前の京都目標除外（海岸線: Natural Earth, public domain）
+tools/kiroku_zu.py (chizu)

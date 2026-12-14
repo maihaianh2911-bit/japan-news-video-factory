@@ -1,0 +1,143 @@
+{
+  "title": "死刑を免れたはずの罪人が泣いて震えた、江戸の「島流し」の過酷すぎる真実",
+  "date": "2026-12-14",
+  "stage": "find",
+  "issue": 221,
+  "style": "edo",
+  "kicker": "江戸秘録",
+  "keywords": [
+    "いっそ死刑に",
+    "島流し",
+    "食料はゼロ",
+    "黒潮",
+    "平均20年以上"
+  ],
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "wiki:遠島",
+    "wiki:八丈島",
+    "wiki:三宅島",
+    "wiki:英一蝶",
+    "wiki:伝馬町牢屋敷",
+    "jps:伝馬町 牢",
+    "jps:流人 八丈島",
+    "jps:英一蝶",
+    "jps:奉行所 白洲",
+    "jps:八丈島 絵図",
+    "web:八丈島 流人の墓 丸い墓石 玉石 => rounded stone graves of Edo exiles on Hachijojima island",
+    "web:八丈島 玉石垣 石垣 集落 => traditional rounded cobblestone walls tamaisigaki on Hachijojima",
+    "web:八丈島 断崖 海岸 荒波 黒潮 => dramatic volcanic black rock cliffs and ocean waves of Hachijojima island",
+    "web:三宅島 火山 断崖 海岸 写真 => volcanic rocky coastline of Miyakejima island",
+    "web:伝馬町牢屋敷 浮世絵 絵図 => Edo period woodblock print or illustration of Kodemmacho prison",
+    "web:英一蝶 八丈島 絵画 屏風 作品 => traditional Edo Japanese painting by Hanabusa Itcho",
+    "file:stories/media/2026-12-14-edo-shimanagashi/edo-shirasu.jpg",
+    "file:stories/media/2026-12-14-edo-shimanagashi/edo-funade.jpg",
+    "file:stories/media/2026-12-14-edo-shimanagashi/edo-kuroshio.jpg",
+    "file:stories/media/2026-12-14-edo-shimanagashi/chizu-shimanagashi.mp4",
+    "file:stories/media/2026-12-14-edo-shimanagashi/chizu-kuroshio.mp4",
+    "music:file:stories/media/music/satie-gnossienne-1.ogg"
+  ],
+  "music": {
+    "pick": "22-1",
+    "volume": 0.65
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "死刑より恐れられた刑罰",
+      "lines": [
+        {
+          "text": "江戸時代には、罪人たちが「いっそ死刑にしてくれ」と泣いて震えた刑罰がありました。",
+          "say": "えどじだいには、ざいにんたちが「いっそしけいにしてくれ」とないてふるえたけいばつがありました。",
+          "quote": true
+        },
+        {
+          "text": "命だけは助けられるはずの、島流しです。",
+          "say": "いのちだけはたすけられるはずの、しまながしです。"
+        }
+      ]
+    },
+    {
+      "label": "出航待ち",
+      "headline": "家族との強制離縁と牢獄",
+      "lines": [
+        {
+          "text": "判決が出た瞬間、財産はすべて没収され、江戸に残す家族とも強制的に縁を切られます。",
+          "say": "はんけつがでたしゅんかん、ざいさんはすべてぼっしゅうされ、えどにのこすかぞくともきょうせいてきにえんをきられます。"
+        },
+        {
+          "text": "しかも年に数回しか出ない船を暗い牢屋で何ヶ月も待たされ、出航の日には、川岸に駆けつけた家族が今生の別れだと泣き崩れました。",
+          "say": "しかもねんに数回しかでないふねをくらいろうやでなんかげつもまたされ、しゅっこうのひには、かわぎしにかけつけたかぞくがこんじょうのわかれだと泣きくずれました。"
+        }
+      ]
+    },
+    {
+      "label": "現地",
+      "headline": "食料も田畑も与えられない",
+      "lines": [
+        {
+          "text": "八丈島や三宅島に置き去りにされた瞬間から、さらなる地獄が始まります。",
+          "say": "はちじょうじまやみやけじまにおきざりにされたしゅんかんから、さらなるじごくがはじまります。"
+        },
+        {
+          "text": "幕府から食料はほとんど支給されず、自分の田畑を持つことさえ許されなかったのです。",
+          "say": "ばくふからしょくりょうはほとんどしきゅうされず、じぶんのたはたをもつことさえゆるされなかったのです。"
+        }
+      ]
+    },
+    {
+      "label": "生死の差",
+      "headline": "生き残れる者と餓死する者",
+      "lines": [
+        {
+          "text": "医者や大工、あるいは貝殻や岩を砕いて絵を描き続けた絵師の英一蝶のように、技術がある者は島民に重宝されて生き延びました。",
+          "say": "いしゃやだいく、あるいはかいがらやいわをくだいてえをかきつづけたえしのはなぶさいっちょうのように、ぎじゅつがあるものはとうみんにちょうほうされていきのびました。"
+        },
+        {
+          "text": "しかし何の技もない者は水汲みや薪拾いでわずかな雑穀をもらうしかなく、飢饉が来れば真っ先に餓死していきました。",
+          "say": "しかしなんのわざもないものはみずくみやまきひろいでわずかなざっこくをもらうしかなく、ききんがくればまっさきにがししていきました。"
+        }
+      ]
+    },
+    {
+      "label": "脱出不能",
+      "headline": "黒潮という天然の牢獄",
+      "lines": [
+        {
+          "text": "夜に浜辺で火を焚くことや、漁船に近づくことすら固く禁じられていました。",
+          "say": "よるにはまべでひをたくことや、ぎょせんにちかづくことすらかたくきんじられていました。"
+        },
+        {
+          "text": "小舟で逃げようにも、島の周りは激しい黒潮が渦巻いており、万が一捕まれば死罪となります。",
+          "say": "こぶねでにげようにも、しまのまわりははげしいくろしおがうずまいており、まんがいちつかまればしざいとなります。"
+        }
+      ]
+    },
+    {
+      "label": "結末",
+      "headline": "江戸の方角を向いた墓石",
+      "lines": [
+        {
+          "text": "許されて江戸に戻れるまで平均20年以上。",
+          "say": "ゆるされてえどにもどれるまでへいきんにじゅうねんいじょう。"
+        },
+        {
+          "text": "半数以上が故郷の土を踏めぬまま息を引き取り、八丈島には今も、江戸の方角を向いて建てられた流人たちの丸い墓石が静かに並んでいます。",
+          "say": "はんすういじょうがこきょうのつちをふめぬままいきをひきとり、はちじょうじまにはいまも、えどのほうがくをむいてたてられたるにんたちのまるいぼせきがしずかにならんでいます。"
+        }
+      ]
+    }
+  ]
+}

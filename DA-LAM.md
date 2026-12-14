@@ -34,12 +34,13 @@ Cắt video YouTube về sao Nhật, từ video chủ kênh gửi. Đọc cả b
 | 13/12/2026 | 梅宮辰夫と娘アンナ、父の墓前の結婚報告 | Umemiya Tatsuo cả đời phản đối người yêu của con gái ("Haga là cây cầu mục"), mất năm 2019 khi hai bố con chưa làm hòa; 2024 Anna ung thư vú giai đoạn 3, ra mộ bố ngày giỗ; 2025 cưới người chồng sau 10 ngày quen và dẫn anh ra mộ bố báo hỷ (kịch bản chủ kênh viết, ảnh tự tìm) | #211 | `2026-12-13-umemiya-anna` |
 | 14/12/2026 | 岡江久美子さんが亡くなって6年、夫・大和田獏の今 | 6 năm sau khi Okae Kumiko mất vì Covid (4/2020): tin nhắn cuối "非常に不安だ", Owada Baku chỉ được nhìn mặt vợ qua lớp nhựa trong ("お前は、死んでもきれいだな"), ôm tro cốt vợ về nhà; 2023 nói "深い穴"; nay 75 tuổi đứng bếp thay vợ, đăng món ăn lên Instagram (kịch bản Claude viết, chủ kênh duyệt, ảnh tự tìm) | #215 | `2026-12-14-okae-owada` |
 
-### Kênh 4 — Hoàng gia Nhật Reiwa (từ 14/12/2026) (0 video)
+### Kênh 4 — Hoàng gia Nhật Reiwa (từ 14/12/2026) (1 video)
 
 Hoàng gia Nhật thời hiện đại (`Masako`, `Aiko`, `Akishino`), cắt đoạn `≤ 5s` tắt tiếng từ hộp `nguon-kenh-04` xen ảnh báo chí thật (hoặc tự dựng từ ảnh thật), khung `magazine` / `full` / `band`, dấu `皇室秘話` / `令和の皇室`. Trước khi viết, đọc cả bảng `昭和の物語 — kênh 1` và bảng `Gia đình Thiên hoàng Reiwa (ĐÃ DỪNG)` để không trùng chuyện.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 14/12/2026 | 150年の前例を破り約3000万円のティアラ新調を辞退した愛子さまの決断 | Công chúa Aiko phá tiền lệ 150 năm, từ chối làm vương miện mới ~2.800 vạn yên tiền thuế giữa dịch Covid để mượn vương miện của cô ruột Kuroda Sayako | #219 | `2026-12-14-aiko-tiara-jitai` |
 
 #### Khoa học vũ trụ — trước là Kênh 4 (ĐÃ DỪNG 14/12/2026, không ghi video mới vào đây) (3 video)
 
@@ -58,7 +59,7 @@ Review hoạt hình, cắt từ video chủ kênh gửi. Một bộ chỉ review
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-### Kênh 6 — Thế chiến 2 (từ 8/12/2026; nâng cấp 14/12/2026) (4 video)
+### Kênh 6 — Thế chiến 2 (từ 8/12/2026; nâng cấp 14/12/2026) (5 video)
 
 Hồ sơ góc khuất Thế chiến 2 & Thời Shōwa (`1930–1975`), nhịp nhanh gọn `62–66 giây`, mở hình tư liệu ngay từ `0.0s` (không để bìa đen tĩnh 5 giây): phim tư liệu Public Domain (`video:` Commons / US National Archives) + bản đồ chiến sự (`tools/kiroku_zu.py`) + ảnh tư liệu thật, khung `kiroku`. Một sự kiện chỉ kể một lần.
 
@@ -68,6 +69,7 @@ Hồ sơ góc khuất Thế chiến 2 & Thời Shōwa (`1930–1975`), nhịp nh
 | 11/12/2026 | 世界最大の戦艦は、なぜわずか2時間で沈んだのか | Thiết giáp hạm Yamato: đóng bí mật ở Kure, 7/4/1945 bị 380 máy bay Mỹ đánh chìm trong 2 giờ | #203 | `2026-12-11-senkan-yamato` |
 | 13/12/2026 | 八甲田雪中行軍：なぜ199人が死に、もう一隊は全員生還したのか | Hành quân trên tuyết Hakkōda 1/1902: 199 người chết ở đội Aomori, đội Hirosaki về đủ cả | #210 | `2026-12-13-hakkoda-setchu` |
 | 14/12/2026 | ミッドウェー海戦：日本海軍はなぜ1日で空母4隻を失ったのか | Trận Midway 6/1942: bức điện giả 'AF thiếu nước ngọt', Nhật mất 4 tàu sân bay trong một ngày | #212 | `2026-12-14-midway` |
+| 14/12/2026 | 原爆投下の第一候補だった「京都」を、土壇場でリストから消させた男の正体 | Bộ trưởng Chiến tranh Mỹ Henry Stimson 3 lần bác bỏ danh sách mục tiêu và thuyết phục Tổng thống Truman gạch tên Kyoto khỏi mục tiêu ném bom nguyên tử số 1 chỉ 12 ngày trước Hiroshima | #220 | `2026-12-14-kyoto-genbaku-kaihi` |
 
 ### Kênh 7 — Truyện bảng tin (từ 8/12/2026) (0 video)
 
@@ -76,12 +78,13 @@ Tự dựng, khung `bbs`.
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-### Kênh 8 — Giai thoại Edo – Chiến Quốc (từ 14/12/2026, chuyển về repo news) (0 video)
+### Kênh 8 — Giai thoại Edo – Chiến Quốc (từ 14/12/2026, chuyển về repo news) (1 video)
 
 Sự thật rùng mình, hình phạt, luật ngầm & đời sống thời Edo – Chiến Quốc: tranh khắc gỗ `浮世絵・絵巻` thật (`jps:`, `wiki:`), ảnh bảo tàng/di tích, bản đồ `tools/kiroku_zu.py`, và tranh AI cùng nét khắc gỗ/giấy washi bù cảnh thiếu; khung `edo`. Đọc thêm bảng `Đấu trí thời Sengoku (ĐÃ DỪNG)` và `Đời sống thời Edo (ĐÃ DỪNG)` bên dưới để không trùng đề tài. (Trước 14/12/2026 kênh 8 ở repo remix đã làm: `curie-tokkyo` #59, `hepburn-unicef` #60, `kodokushi-genba` #58 — đã dừng).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 14/12/2026 | 死刑を免れたはずの罪人が泣いて震えた、江戸の「島流し」の過酷すぎる真実 | Sự thật tàn khốc của hình phạt lưu đày ra đảo (島流し) thời Edo khiến tội nhân khóc xin xử tử: cắt đứt hộ tịch, không cấp lương thực, hải lưu Kuroshio giam cầm hơn 20 năm và những bia mộ tròn hướng về Edo trên đảo Hachijō-jima | #221 | `2026-12-14-edo-shimanagashi` |
 
 ### Kênh 10 — Review hoạt hình B (từ 8/12/2026) (0 video)
 
@@ -97,19 +100,21 @@ Phim hình sự, chuyện thật; cắt từ video chủ kênh gửi. Đọc c�
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-### Kênh 12 — Truyện 2ch gia đình A (từ 8/12/2026) (0 video)
+### Kênh 12 — Truyện 2ch gia đình A (từ 8/12/2026) (1 video)
 
 Truyện bảng tin `2ch` gia đình – điều dưỡng cha mẹ già – thừa kế lật kèo (kênh ở lại beta), tự dựng khung `2ch` (`news/talk.py`).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 14/12/2026 | 回復した義母が放った一言で家族の運命がひっくり返りました | Nàng dâu một mình chăm mẹ chồng liệt giường 8 năm bị mẹ chồng và chồng phủi ơn đuổi ra khỏi nhà, lật kèo vì căn nhà đang ở đứng tên bố đẻ nàng dâu | #222 | `2026-12-14-2ch-gibo-meigi` |
 
-### Kênh 13 — Tâm lý người trưởng thành (từ 14/12/2026) (0 video)
+### Kênh 13 — Tâm lý người trưởng thành (từ 14/12/2026) (1 video)
 
 Tâm lý & câu nói cấm kỵ tuổi `35–75+` (vợ chồng, cha mẹ – con cái trưởng thành, bạn bè, tuổi trung niên): sân khấu bầu trời sao + ẩn dụ người que phát sáng Neon `2x`, phụ đề trượt theo từng chữ đọc (`news/neon.py`), không câu mồi sau tiêu đề. (Hai bài tâm lý vẽ cũ không làm lại: `hitonome-sakkaku`, `uso-boro`).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 14/12/2026 | 夫婦で、言ってはいけない6つの言葉 | 6 câu nói cấm kỵ giữa vợ chồng tuổi trung niên & cao niên, bước ngoặt 気づいただろうか và vòng lặp kết về câu ありがとう | #223 | `2026-12-14-fuufu-6kotoba` |
 
 #### Sinh vật kỳ lạ & bài đăng dài — trước là Kênh 13 (ĐÃ DỪNG 14/12/2026, không ghi video mới vào đây) (3 video)
 
@@ -119,12 +124,13 @@ Tâm lý & câu nói cấm kỵ tuổi `35–75+` (vợ chồng, cha mẹ – co
 | 13/12/2026 | 30年以上凍っていた生き物が、目を覚まして卵を産んだ | Gấu nước クマムシ đông lạnh hơn 30 năm ở Nam Cực tỉnh lại đẻ trứng | #208 | `2026-12-13-kumamushi` |
 | 14/12/2026 | 足をなくしても骨ごと生えてくるウーパールーパーの秘密 | Kỳ giông Mexico ウーパールーパー mọc lại chân, tim, mắt | #213 | `2026-12-14-uupa-ruupa` |
 
-### Kênh 14 — Bí ẩn Bản đồ & Địa lý (từ 14/12/2026) (0 video)
+### Kênh 14 — Bí ẩn Bản đồ & Địa lý (từ 14/12/2026) (1 video)
 
 Bí ẩn bản đồ & địa lý Nhật Bản / Châu Á (vùng đất bay `飛び地`, biên giới kỳ lạ, đảo/làng biệt lập): bản đồ vệ tinh `国土地理院 seamlessphoto` + vùng phát sáng ranh giới tỉnh + vòng radar + mũi tên động xen ~35% ảnh thực địa thật (`news/chiri.py`).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 14/12/2026 | 和歌山県なのに和歌山と1ミリも接していない「日本唯一の飛び地の村」の謎 | Bí ẩn làng Kitayama (~400 dân) thuộc tỉnh Wakayama nhưng bị Mie và Nara bao vây 360° không chạm đất mẹ 1mm nào, chọn theo dòng sông Kumano thả bè gỗ suốt hơn 150 năm | #224 | `2026-12-14-kitayama-tobichi` |
 
 #### Danh hoạ & sự thật tàn nhẫn — trước là Kênh 14 (ĐÃ DỪNG 14/12/2026, không ghi video mới vào đây) (3 video)
 
@@ -207,6 +213,7 @@ gia (dấu 皇室秘話) làm cho kênh 1 thì mở phiếu kênh 1 và ghi vào
 | 11/12/2026 | 昭和天皇の聖断「私自身はいかになろうと、国民の生命を助けたい」 | Tháng 8/1945 trong hầm trú ẩn dưới Hoàng cung, hội nghị tối cao chia đôi 3–3; Thủ tướng Suzuki xin Thiên hoàng Chiêu Hòa phán quyết, ông lau nước mắt bằng găng tay trắng chọn kết thúc chiến tranh (10 và 14/8); tướng Anami: "kẻ nào không phục hãy bước qua xác ta"; trưa 15/8 lần đầu giọng Thiên hoàng vang trên radio (kịch bản bên viết kịch bản; khác #144 宮城事件; 82 giây, từ hôm nay không còn mức trần) | #205 | `2026-12-11-showa-seidan` |
 | 13/12/2026 | 終戦2日後、11歳の皇太子を連れ去ろうとした陸軍参謀 | Ngày 17/8/1945, hai ngày sau khi Nhật đầu hàng, hai trung tá tham mưu lục quân đến khách sạn Nanma ở Okunikkō, nơi Thái tử Akihito 11 tuổi sơ tán, đòi đưa Thái tử đi lập làm Thiên hoàng mới để đánh tiếp; một thiếu tá Sư đoàn Cận vệ đứng chắn: nếu thua, Thái tử sẽ thành "kẻ cầm đầu phản nghịch" và không bao giờ lên ngôi được; họ rút lui (kịch bản bên viết kịch bản; khác #144 宮城事件 và #205 聖断; 84 giây) | #206 | `2026-12-13-akihito-nanma` |
 | 14/12/2026 | 植木等の「スーダラ節」と、戦争中に投獄された僧侶の父 | Năm 1961 Ueki Hitoshi ngại hát "Sudara-bushi" ("biết vậy mà chẳng bỏ được"); người cha là sư Tetsujō, thời chiến dặn lính "hãy sống mà trở về", bị bắt theo Luật Trị an và ngồi tù gần 4 năm, khen câu hát thông với lời dạy của Thân Loan và bảo "chắc chắn sẽ nổi"; bài hát nổi khắp Nhật, Ueki mất năm 2007 ở tuổi 80 (kịch bản Claude viết theo lời chủ kênh, chủ kênh duyệt; 73 giây) | #214 | `2026-12-14-ueki-sudara` |
+| 14/12/2026 | 「骨にしてから世間に知らせろ」寅さん・渥美清が妻に託した最後の願い | Atsumi Kiyoshi (Tora-san) giấu bệnh ung thư đóng trọn tập 48, dặn vợ Masako hỏa táng thành tro cốt rồi mới báo tin sau 3 ngày, bia mộ ở Shinjuku chỉ khắc tên thật Tadokoro Yasuo | #218 | `2026-12-14-atsumi-kiyoshi` |
 
 ## Chuyện đời sao Nhật: gia đình sao đã mất, sao vượt biến cố (ĐÃ DỪNG 8/12/2026 — trước là kênh 3, không ghi video mới vào đây) (30 video)
 

@@ -1,0 +1,4 @@
+{"kind": "chizu", "seconds": 4.5, "land": "higashi-ajia", "centre": [135.55, 34.78], "at": [540, 640], "km": 320,
+ "places": [{"at": [135.50, 34.69], "name": "大阪", "sub": "通常空襲で焼失", "side": "right"},
+            {"at": [135.19, 34.69], "name": "神戸", "sub": "通常空襲で焼失", "side": "left"}],
+ "goal": {"at": [135.77, 35.01], "name": "京都盆地", "sub": "100万人超・空襲禁止", "side": "above"}}

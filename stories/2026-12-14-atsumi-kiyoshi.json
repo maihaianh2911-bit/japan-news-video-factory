@@ -1,0 +1,132 @@
+{
+  "title": "「骨にしてから世間に知らせろ」寅さん・渥美清が妻に託した最後の願い",
+  "issue": 218,
+  "style": "magazine",
+  "kicker": "昭和の物語",
+  "source": "正子夫人の証言、関係者の回想、当時の報道",
+  "date": "2026-12-14",
+  "stage": "find",
+  "voice": 2.4,
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "wiki:渥美清",
+    "wiki:男はつらいよ",
+    "wiki:車寅次郎",
+    "wiki:山田洋次",
+    "wiki:黒柳徹子",
+    "wiki:柴又駅",
+    "web:渥美清 寅さん 笑顔 正面 写真 => close-up portrait of Japanese actor Atsumi Kiyoshi as Tora-san wearing a beige hat",
+    "web:渥美清 素顔 ポートレート 写真 => portrait photograph of Japanese actor Atsumi Kiyoshi without hat",
+    "web:男はつらいよ 寅さん トランク 映画 スチル => Tora-san holding a leather suitcase in a Japanese film scene",
+    "web:男はつらいよ 山田洋次 渥美清 撮影現場 => film director Yamada Yoji talking with actor Atsumi Kiyoshi on set",
+    "web:山田洋次 監督 写真 => portrait of Japanese film director Yamada Yoji",
+    "web:黒柳徹子 渥美清 若い頃 写真 => young Kuroyanagi Tetsuko and Atsumi Kiyoshi together",
+    "web:男はつらいよ 紅の花 第48作 寅さん => Tora-san in the 1995 Japanese film Otoko wa Tsurai yo",
+    "web:寅さん 腹巻き ダボシャツ 衣装 展示 => Tora-san costume display with haramaki belly band hat and suitcase",
+    "web:柴又駅 フーテンの寅像 銅像 トランク => bronze statue of Tora-san with suitcase outside Shibamata station",
+    "web:柴又駅 見送るさくら像 寅さん銅像 => bronze statue of Tora-san looking back at Shibamata station",
+    "web:渥美清 国民栄誉賞 1996 => Atsumi Kiyoshi National Honor Award 1996",
+    "web:渥美清 墓 田所康雄 新宿 源慶寺 => Japanese gravestone carved with family name Tadokoro at a Buddhist temple",
+    "web:葛飾柴又 帝釈天参道 昭和 風景 => traditional wooden shops along Shibamata Taishakuten approach street",
+    "music:file:stories/media/music/owner-flute-1-long.mp3"
+  ],
+  "music": {
+    "pick": "20-1",
+    "volume": 0.7
+  },
+  "scenes": [
+    {
+      "label": "最後の願い",
+      "era": "1996年8月",
+      "headline": "「骨にしてから\n世間に知らせろ」",
+      "lines": [
+        {
+          "text": "「俺の痩せ細った死に顔を他人に見せるな。骨にしてから世間に知らせてくれ」——",
+          "say": "「おれのやせほそったしにがおをたにんにみせるな。ほねにしてからせけんにしらせてくれ」——",
+          "quote": true
+        },
+        {
+          "text": "映画『男はつらいよ』で寅さんを演じ続けた昭和の名優・渥美清さんが、妻・正子さんに託した最後の願いでした。",
+          "say": "えいが『おとこはつらいよ』でとらさんを演じ続けた昭和の名優・あつみきよしさんが、妻・まさこさんに託した最後の願いでした。"
+        }
+      ]
+    },
+    {
+      "label": "秘密の私生活",
+      "era": "1969〜1995年",
+      "headline": "自宅さえ隠した\n27年間",
+      "lines": [
+        {
+          "text": "27年間、全48作にわたって日本中に笑いと涙を届けた「フーテンの寅さん」。",
+          "say": "にじゅうななねんかん、ぜんよんじゅうはっさくにわたってにほんじゅうに笑いと涙を届けた「フーテンのとらさん」。"
+        },
+        {
+          "text": "「日本のどこかで寅さんが本当に旅をしていると思ってほしい」と、渥美さんは私生活を一切表に出しませんでした。",
+          "say": "「にほんのどこかでとらさんがほんとうに旅をしていると思ってほしい」と、あつみさんは私生活をいっさいおもてにだしませんでした。"
+        },
+        {
+          "text": "長年ともに映画を作った山田洋次監督や親友の黒柳徹子さんにさえ、自宅の住所を知らせなかったといいます。",
+          "say": "長年ともに映画を作ったやまだようじ監督や親友のくろやなぎてつこさんにさえ、自宅の住所を知らせなかったといいます。"
+        }
+      ]
+    },
+    {
+      "label": "腹巻きの薬",
+      "era": "1991〜1995年",
+      "headline": "腹巻きに薬を\n忍ばせて",
+      "lines": [
+        {
+          "text": "若い頃に結核で右の肺を摘出していた渥美さんを、1991年に肝臓がんが襲い、3年後には残る肺へ転移します。"
+        },
+        {
+          "text": "それでも病名を隠し通し、衣装の腹巻きに薬を忍ばせ、撮影の合間は寅さんのトランクに座って息を整えながら最後の第48作を演じ切りました。",
+          "say": "それでも病名を隠し通し、衣装のはらまきに薬をしのばせ、撮影の合間はとらさんのトランクにすわって息を整えながら最後のだいよんじゅうはっさくを演じ切りました。"
+        }
+      ]
+    },
+    {
+      "label": "3日間の沈黙",
+      "era": "1996年8月4日",
+      "headline": "家族だけで守った\n3日間",
+      "lines": [
+        {
+          "text": "1996年8月4日、家族に見守られながら68歳で静かに旅立った渥美さん。"
+        },
+        {
+          "text": "「死んでいくのは本名の田所康雄であって、寅さんじゃない」。",
+          "say": "「死んでいくのは本名のたどころやすおであって、とらさんじゃない」。"
+        },
+        {
+          "text": "正子夫人と子どもたちはその約束を守り、家族だけで火葬までを済ませた3日後、ようやく訃報を公表しました。",
+          "say": "まさこふじんと子どもたちはその約束を守り、家族だけでかそうまでを済ませたみっかご、ようやくふほうを公表しました。"
+        }
+      ]
+    },
+    {
+      "label": "永遠の寅さん",
+      "era": "没後30年",
+      "headline": "墓石に刻まれた\n本名だけ",
+      "lines": [
+        {
+          "text": "のちに国民栄誉賞が贈られましたが、30年が過ぎた今も、新宿のお寺にある墓石には本名の「田所康雄」だけが刻まれています。",
+          "say": "のちに国民栄誉賞がおくられましたが、さんじゅうねんが過ぎたいまも、新宿のお寺にあるぼせきには本名の「たどころやすお」だけが刻まれています。"
+        },
+        {
+          "text": "誰にも死に顔を見せなかったからこそ、寅さんは今も日本のどこかの空の下で、古いトランクを提げて旅を続けているのです。",
+          "say": "誰にもしにがおを見せなかったからこそ、とらさんはいまもにほんのどこかの空の下で、古いトランクをさげて旅を続けているのです。"
+        }
+      ]
+    }
+  ]
+}

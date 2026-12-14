@@ -1,0 +1,133 @@
+{
+  "title": "原爆投下の第一候補だった「京都」を、土壇場でリストから消させた男の正体",
+  "date": "2026-12-14",
+  "stage": "find",
+  "issue": 220,
+  "style": "kiroku",
+  "kicker": "昭和の歴史秘話",
+  "keywords": [
+    "第一候補",
+    "京都",
+    "空襲まで禁止",
+    "スチムソン",
+    "12日前"
+  ],
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true,
+    "gentle": true
+  },
+  "searches": [
+    "wiki:Henry L. Stimson",
+    "wiki:Harry S. Truman",
+    "wiki:Leslie Groves",
+    "wiki:Potsdam Conference",
+    "wiki:Atomic bombings of Hiroshima and Nagasaki",
+    "wiki:ウェスティン都ホテル京都",
+    "wiki:清水寺",
+    "wiki:B-29 (航空機)",
+    "video:B-29 Superfortress 1945",
+    "video:Atomic bombings of Hiroshima",
+    "video:Potsdam Conference 1945",
+    "video:World War II Pacific 1945 bomber",
+    "video:Harry Truman 1945",
+    "web:Henry L. Stimson Secretary of War 1945 portrait => portrait photograph of US Secretary of War Henry L. Stimson",
+    "web:Henry Stimson Harry Truman 1945 Pentagon White House => black and white 1945 photograph of Henry Stimson with President Harry Truman",
+    "web:General Leslie Groves Manhattan Project 1945 => portrait photograph of US General Leslie Groves in uniform",
+    "web:Target Committee Los Alamos May 1945 memorandum Kyoto => declassified 1945 US military typewritten document memorandum",
+    "web:Kyoto 1920s 1930s historic photograph Kiyomizu pagoda => prewar vintage photograph of historic Kyoto temples and wooden streets",
+    "web:Miyako Hotel Kyoto prewar 1930s postcard => vintage prewar photograph or postcard of Miyako Hotel in Kyoto",
+    "web:ウェスティン都ホテル京都 外観 歴史 => historic Miyako Hotel Kyoto building on hillside",
+    "web:Potsdam Conference July 1945 Truman => 1945 photograph at Potsdam Conference with Harry Truman",
+    "file:stories/media/2026-12-14-kyoto-genbaku-kaihi/chizu-kohochi.mp4",
+    "file:stories/media/2026-12-14-kyoto-genbaku-kaihi/chizu-kansai.mp4",
+    "file:stories/media/2026-12-14-kyoto-genbaku-kaihi/chizu-jogai.mp4",
+    "music:file:stories/media/music/satie-gymnopedie-3.mp3"
+  ],
+  "music": {
+    "pick": "25-1",
+    "volume": 0.7
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "era": "1945年",
+      "headline": "原爆の第一候補は京都だった",
+      "lines": [
+        {
+          "text": "実は太平洋戦争の末期、アメリカ軍が原爆を落とす第一候補に選んでいたのは、広島ではなく京都でした。",
+          "say": "じつはたいへいようせんそうのまっき、アメリカぐんがげんばくをおとすだいいちこうほにえらんでいたのは、ひろしまではなくきょうとでした。"
+        }
+      ]
+    },
+    {
+      "label": "選定",
+      "era": "1945年5月",
+      "headline": "破壊力を測るための空襲禁止",
+      "lines": [
+        {
+          "text": "1945年5月、軍の委員会は京都・広島・横浜・小倉という4つの都市を最終リストに選びます。",
+          "say": "せんきゅうひゃくよんじゅうごねんごがつ、ぐんのいいんかいはきょうと・ひろしま・よこはま・こくらというよっつのとしをさいしゅうリストにえらびます。"
+        },
+        {
+          "text": "盆地に100万人以上が暮らす京都なら新型爆弾の威力を正確に測れると考え、あえて通常の空襲まで厳しく禁止して、街を無傷のまま残していたのです。",
+          "say": "ぼんちにひゃくまんにんいじょうがくらすきょうとならしんがたばくだんのいりょくをせいかくにはかれるとかんがえ、あえてつうじょうのくうしゅうまできびしくきんしして、まちをむきずのままのこしていたのです。"
+        }
+      ]
+    },
+    {
+      "label": "反対",
+      "era": "1945年6月",
+      "headline": "たった一人の猛反対",
+      "lines": [
+        {
+          "text": "軍の幹部たちが満場一致で京都への投下を決めたその時、たった一人で立ちはだかった男がいました。",
+          "say": "ぐんのかんぶたちがまんじょういっちできょうとへのとうかをきめたそのとき、たったひとりでたちはだかったおとこがいました。"
+        },
+        {
+          "text": "アメリカの陸軍長官、ヘンリー・スチムソンです。",
+          "say": "アメリカのりくぐんちょうかん、ヘンリー・スチムソンです。"
+        }
+      ]
+    },
+    {
+      "label": "直談判",
+      "era": "1926〜1945年",
+      "headline": "3度戻されたリストと直談判",
+      "lines": [
+        {
+          "text": "戦争の19年前に妻と何度も京都を訪れ、千年の文化に感銘を受けていた彼は、計画の責任者が3度もリストに京都を戻すたび、頑として首を縦に振りませんでした。",
+          "say": "せんそうのじゅうきゅうねんまえにつまとなんどもきょうとをおとずれ、せんねんのぶんかにかんめいをうけていた彼は、けいかくのせきにんしゃがさんどもリストにきょうとをもどすたび、がんとしてくびをたてにふりませんでした。"
+        },
+        {
+          "text": "さらにトルーマン大統領へ直談判し、「心の故郷である京都を焼けば日本人は永遠にアメリカを許さず、戦後の統治は不可能になる」と訴え続けます。",
+          "say": "さらにトルーマンだいとうりょうへじかだんぱんし、「こころのふるさとであるきょうとをやけばにほんじんはえいえんにアメリカをゆるさず、せんごのとうちはふかのうになる」とうったえつづけます。"
+        }
+      ]
+    },
+    {
+      "label": "結末",
+      "era": "1945年7月",
+      "headline": "投下12日前の除外決定",
+      "lines": [
+        {
+          "text": "そして原爆投下のわずか12日前、ポツダムの地でついに京都は目標から完全に外されました。",
+          "say": "そしてげんばくとうかのわずかじゅうににちまえ、ポツダムのちでついにきょうとはもくひょうからかんぜんにはずされました。"
+        },
+        {
+          "text": "彼がかつて愛し宿泊した京都の都ホテルには今もその記憶が刻まれ、千年の古都を救った決断として語り継がれています。",
+          "say": "かれがかつてあいししゅくはくしたきょうとのみやこホテルにはいまもそのきおくがきざまれ、せんねんのことをすくったけつだんとしてかたりつがれています。"
+        }
+      ]
+    }
+  ]
+}

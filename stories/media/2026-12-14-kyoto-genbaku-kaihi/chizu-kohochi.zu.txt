@@ -1,0 +1,7 @@
+{"kind": "chizu", "seconds": 4.5, "land": "higashi-ajia", "centre": [135.2, 34.8], "at": [540, 640], "km": 1180,
+ "regions": [{"at": [135.2, 31.8], "name": "太平洋", "on": "sea", "tracking": 20, "size": 42},
+             {"at": [134.5, 38.0], "name": "日本海", "on": "sea", "tracking": 20, "size": 42}],
+ "places": [{"at": [132.46, 34.39], "name": "広島", "side": "above"},
+            {"at": [130.88, 33.88], "name": "小倉", "side": "below"},
+            {"at": [139.64, 35.44], "name": "横浜", "side": "right"}],
+ "goal": {"at": [135.77, 35.01], "name": "京都", "sub": "第一候補", "side": "above"}}

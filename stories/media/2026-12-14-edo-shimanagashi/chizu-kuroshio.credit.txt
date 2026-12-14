@@ -1,0 +1,2 @@
+コードで描いた地図：八丈島を隔てる黒潮と江戸の方角（海岸線: Natural Earth, public domain）
+tools/kiroku_zu.py (chizu)

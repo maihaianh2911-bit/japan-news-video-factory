@@ -1,0 +1,115 @@
+{
+  "title": "150年の前例を破り約3000万円のティアラ新調を辞退した愛子さまの決断",
+  "date": "2026-12-14",
+  "stage": "find",
+  "issue": 219,
+  "style": "magazine",
+  "kicker": "皇室秘話",
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "wiki:敬宮愛子内親王",
+    "wiki:黒田清子",
+    "wiki:徳仁",
+    "wiki:皇后雅子",
+    "wiki:佳子内親王",
+    "web:愛子さま 成年行事 ティアラ ローブデコルテ 2021 => Princess Aiko of Japan smiling wearing a diamond tiara and white formal gown",
+    "web:愛子さま ティアラ アップ 笑顔 皇居 => close-up portrait of Princess Aiko wearing a diamond tiara",
+    "web:佳子さま 成年 ティアラ 2014 => Princess Kako of Japan wearing a diamond tiara and white formal dress",
+    "web:眞子さん 成年 ティアラ 2011 => Mako of Akishino wearing a tiara and formal white gown",
+    "web:天皇皇后両陛下 愛子さま ご一家 写真 2021 => Emperor Naruhito Empress Masako and Princess Aiko standing together",
+    "web:天皇皇后両陛下 マスク コロナ禍 2021 => Emperor Naruhito and Empress Masako wearing white face masks",
+    "web:黒田清子さん 紀宮さま ティアラ 正装 => former Princess Sayako wearing a diamond tiara and formal white gown",
+    "web:雅子さま 紀宮さま 清子さん 笑顔 写真 => Princess Masako and Princess Sayako smiling together",
+    "web:黒田清子さん 伊勢神宮 祭主 => Kuroda Sayako in formal attire",
+    "web:愛子さま 新年祝賀の儀 ティアラ 2025 2024 => Princess Aiko wearing a tiara and white formal gown at Imperial Palace New Year ceremony",
+    "web:愛子さま 園遊会 笑顔 公務 => Princess Aiko smiling warmly during an outdoor imperial event",
+    "music:file:stories/media/music/owner-flute-1-long.mp3"
+  ],
+  "music": {
+    "pick": "17-1",
+    "volume": 0.7
+  },
+  "scenes": [
+    {
+      "label": "150年ぶりの決断",
+      "era": "2021年12月",
+      "headline": "150年の前例を覆した\n愛子さま20歳の決断",
+      "lines": [
+        {
+          "text": "成年を迎えた愛子さまが、明治以来150年続いた前例を破って下された決断に、日本中から称賛が集まりました。",
+          "say": "成年を迎えたアイコさまが、明治以来百五十年続いた前例を破って下された決断に、にほんじゅうから称賛が集まりました。",
+          "quote": true
+        }
+      ]
+    },
+    {
+      "label": "約2800万円の慣例",
+      "era": "明治以来の慣例",
+      "headline": "税金から約2800万円で作る\n女性皇族のティアラ",
+      "lines": [
+        {
+          "text": "皇室では女性皇族が20歳になると、国の予算から費用を出して新しいティアラを作るのが長年の慣わしでした。",
+          "say": "皇室では女性皇族がはたちになると、国の予算から費用を出して新しいティアラを作るのが長年の慣わしでした。"
+        },
+        {
+          "text": "実際に秋篠宮家の眞子さんや佳子さまの成年の際にも、それぞれ約2800万円の公費をかけて専用のティアラが新調されています。",
+          "say": "実際に、あきしののみやけのマコさんやカコさまの成年の際にも、それぞれ約二千八百万円の公費をかけて専用のティアラが新調されています。"
+        }
+      ]
+    },
+    {
+      "label": "国民への思い",
+      "era": "2021年 コロナ禍",
+      "headline": "苦しむ国民を思いやった\n両陛下と愛子さまの辞退",
+      "lines": [
+        {
+          "text": "しかし愛子さまが成年を迎えられた2021年は、コロナ禍で多くの国民が苦しい生活を強いられていた時期でした。",
+          "say": "しかしアイコさまが成年を迎えられた2021年は、コロナ禍で多くの国民が苦しい生活を強いられていた時期でした。"
+        },
+        {
+          "text": "「国民の暮らしが大変な時に税金を使うわけにはいかない」。両陛下と相談された愛子さまは、150年の歴史で初めてティアラの新調を辞退されたのです。",
+          "say": "「国民の暮らしが大変な時に税金を使うわけにはいかない」。両陛下と相談されたアイコさまは、百五十年の歴史で初めてティアラの新調を辞退されたのです。"
+        }
+      ]
+    },
+    {
+      "label": "叔母から姪へ",
+      "era": "受け継がれる絆",
+      "headline": "黒田清子さんから借り受けた\n絆のティアラ",
+      "lines": [
+        {
+          "text": "その時、快く自らのティアラのサイズを直して貸し出したのが、かつて苦しい時代の雅子さまを支え抜いた叔母の黒田清子さんでした。",
+          "say": "その時、快く自らのティアラのサイズを直して貸し出したのが、かつて苦しい時代のマサコさまを支え抜いた叔母の黒田サヤコさんでした。"
+        },
+        {
+          "text": "清子さんのティアラは国の予算ではなくご一家の私費で作られていたため、結婚して皇室を離れた後も手元に大切に保管されていたのです。",
+          "say": "サヤコさんのティアラは国の予算ではなくご一家の私費で作られていたため、結婚して皇室を離れた後も手元に大切に保管されていたのです。"
+        }
+      ]
+    },
+    {
+      "label": "受け継がれる気品",
+      "era": "令和の現在",
+      "headline": "物価高の今も新調を見送り\n輝き続ける借り物の冠",
+      "lines": [
+        {
+          "text": "その後の物価高や震災の中でも愛子さまは5年連続で新調を見送り、今も笑顔で叔母のティアラを身につけられています。",
+          "say": "その後の物価高や震災の中でもアイコさまは5年連続で新調を見送り、今も笑顔で叔母のティアラを身につけられています。"
+        },
+        "一円の税金も使わずに受け継がれたその静かな輝きは、どんな豪華な宝石よりも気高く国民の心を照らし続けています。"
+      ]
+    }
+  ]
+}

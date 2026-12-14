@@ -1,0 +1,2 @@
+コードで描いた地図：通常空襲が禁じられた京都盆地と周辺都市（海岸線: Natural Earth, public domain）
+tools/kiroku_zu.py (chizu)
