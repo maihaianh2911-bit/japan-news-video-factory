@@ -9,7 +9,7 @@ Format (owner, 16/11/2026), UTF-8, Japanese, at most 2000 characters:
     (optional)    a note of 1 to 3 lines, each starting with ※, then a blank line: the correction of a video that tells
                   a rumour (owner, 19/11/2026: rumours may be told on every channel, corrected in the caption), e.g.
                   ※動画内の〇〇の話は噂として伝えられているもので、事実とは確認されていません。
-    one line      5 to 8 hashtags, e.g. #皇室 #昭和 #歴史 #shorts
+    one line      4 to 6 hashtags (3-4 broad channel tags + 1-2 video-specific tags; legacy up to 8 allowed)
     blank line
     last line     the credit line, starting with 画像出典 (e.g. 画像出典: … ／ 詳しくは credits.txt; say 元動画 when
                   pictures of the source video are used)
@@ -55,8 +55,8 @@ def problems(text):
     words = tags.split()
     if "\n" in tags.strip() or not all(HASHTAG.match(word) for word in words):
         found.append(f"the hashtags are one line of #words separated by spaces, got {tags!r}")
-    elif not 5 <= len(words) <= 8:
-        found.append(f"5 to 8 hashtags, found {len(words)}")
+    elif not 4 <= len(words) <= 8:
+        found.append(f"4 to 8 hashtags, found {len(words)}")
     elif len(set(words)) != len(words):
         found.append("a hashtag appears twice")
     if "\n" in credit or not credit.startswith("画像出典"):

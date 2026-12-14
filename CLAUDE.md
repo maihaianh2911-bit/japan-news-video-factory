@@ -35,6 +35,22 @@ Từ ngày **14/12/2026** (ưu tiên cao nhất, thắng mọi dòng lịch sử
   2. **Từ vựng sạch chuẩn đài NHK (Cấm từ khóa đỏ dễ ăn gậy/tắt kiếm tiền)**: Tuyệt đối không dùng các từ `暗殺`, `銃撃`, `虐殺`, `殺戮`, `死体`, `血まみれ`, `焼けただれた`, `処刑`, `自決`, `自殺`, `洗脳` trong cả lời đọc, chữ trên hình lẫn caption. Thay bằng cách diễn đạt trang trọng: `命を落とした` / `犠牲になった人々`, `焼け野原となった街`, `傷を負った人々`, `長い抑留生活`.
   3. **Cấm kích động thù hằn quốc gia (`Hate Speech`) & cấm cổ súy chiến tranh**: Không dùng lời lẽ mạt sát/quy kết ác ý theo quốc tịch (Mỹ, Nga/Liên Xô, Trung Quốc...); nêu dự đoán của GHQ hay bối cảnh lịch sử bằng giọng sử liệu trung lập điềm tĩnh (như bài `MacArthur 87,5K`), và luôn đặt Thiên hoàng ở góc nhìn **phản đối chiến tranh – xót thương dân chúng – cầu nguyện hòa bình (`平和への祈り`)**.
   4. **Hình ảnh sạch 100%**: Cấm tuyệt đối ảnh thi thể, vết bỏng/thương tích nặng, cảnh hành quyết, súng chĩa vào người, hoặc biểu tượng phát xít (`ハーケンクロイツ`). Chỉ dùng ảnh chân dung lịch sử trang nghiêm, phòng họp Hoàng cung, tàu cập cảng, người dân vẫy chào.
+- **Quy chuẩn Hashtag Chuẩn TikTok Nhật (Chốt tối 14/12/2026 — Cấm bịa tag hẹp, cấm `#shorts`)**:
+  - Mỗi video chỉ dùng **`5–6` hashtag**: gồm **`4` hashtag chung lưu lượng lớn cố định theo kênh** (huấn luyện tệp đề xuất của kênh) + **`1–2` hashtag riêng thật ngắn gọn của bài đó** (tên nhân vật chính hoặc từ khóa lõi phổ biến).
+  - **Cấm tuyệt đối** nhét tên con dấu khung hình (`#皇室の物語`, `#皇室秘話`, `#昭和の物語`, `#昔ばなし裏録`, `#原材料チェック`), cụm từ tự chế không ai tìm (`#地図ミステリー`, `#大人の学び`, `#家族の物語`, `#全国巡幸`, `#昭和52年`) và `#shorts`.
+  - **Bộ 4 Hashtag Chung Cố Định của 12 Kênh**:
+    - **Kênh 1** (`Hoàng gia & Thiên hoàng`): `#皇室 #天皇 #歴史 #日本` (+ 1–2 tag riêng, vd `#昭和天皇 #広島` / `#愛子さま #雅子さま`)
+    - **Kênh 2** (`Vũ trụ & Trái Đất`): `#宇宙 #科学 #雑学 #地球` (+ 1–2 tag riêng, vd `#NASA #ボイジャー`)
+    - **Kênh 4** (`昭和の物語` — Sao & Danh nhân): `#昭和 #芸能人 #感動 #歴史` (+ 1–2 tag riêng, vd `#渥美清 #寅さん`)
+    - **Kênh 5** (`Cổ tích & Truyền thuyết`): `#雑学 #都市伝説 #昔話 #日本` (+ 1–2 tag riêng, vd `#童謡 #てるてる坊主`)
+    - **Kênh 6** (`Thế chiến 2`): `#歴史 #日本史 #昭和 #雑学` (+ 1–2 tag riêng, vd `#太平洋戦争 #京都`)
+    - **Kênh 7** (`Tiền bạc & Chế độ`): `#お金 #節約 #雑学 #暮らし` (+ 1–2 tag riêng, vd `#年金 #給付金`)
+    - **Kênh 8** (`Edo – Chiến Quốc`): `#歴史 #日本史 #雑学 #江戸時代` (+ 1–2 tag riêng, vd `#島流し`)
+    - **Kênh 9** (`Thực phẩm & Sức khỏe`): `#健康 #食事 #雑学 #暮らし` (+ 1–2 tag riêng, vd `#スーパー #添加物`)
+    - **Kênh 10** (`Đền chùa & Lễ nghi`): `#神社 #開運 #雑学 #日本` (+ 1–2 tag riêng, vd `#参拝 #初詣`)
+    - **Kênh 12** (`2ch gia đình`): `#2ch #スカッと #家族 #人間関係` (+ 1–2 tag riêng, vd `#義母 #介護`)
+    - **Kênh 13** (`Tâm lý trưởng thành`): `#心理学 #人間関係 #言葉 #名言` (+ 1–2 tag riêng, vd `#夫婦`)
+    - **Kênh 14** (`Bản đồ & Địa lý`): `#地理 #地図 #雑学 #日本` (+ 1–2 tag riêng, vd `#和歌山 #飛び地`)
 
 ### 11/12/2026: channel 1 becomes 昭和の物語 — this wins over every older line of this file about what channel 1 makes
 The owner, 11/12/2026: "Chủ đề hoàng gia k còn nội dung để làm nữa rồi, với tệp khán giả 80% 35+ thế này, có thể tiếp
