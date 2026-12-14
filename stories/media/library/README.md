@@ -180,6 +180,8 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [noto-2024](noto-2024/README.md) | 1 |
 | [oda-nobunaga](oda-nobunaga/README.md) | 18 |
 | [oichi](oichi/README.md) | 1 |
+| [okae-kumiko](okae-kumiko/README.md) | 7 |
+| [okae-owada](okae-owada/README.md) | 1 |
 | [okehazama-1560](okehazama-1560/README.md) | 5 |
 | [okinawa](okinawa/README.md) | 10 |
 | [okinawa-1945](okinawa-1945/README.md) | 2 |
@@ -195,6 +197,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [osaka-courts](osaka-courts/README.md) | 1 |
 | [otani-yoshitsugu](otani-yoshitsugu/README.md) | 1 |
 | [otomo-no-yakamochi](otomo-no-yakamochi/README.md) | 1 |
+| [owada-baku](owada-baku/README.md) | 10 |
 | [oxford](oxford/README.md) | 1 |
 | [panasonic](panasonic/README.md) | 5 |
 | [postwar-1945](postwar-1945/README.md) | 6 |

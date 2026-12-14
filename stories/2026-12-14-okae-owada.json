@@ -18,7 +18,7 @@
   "face": true,
   "enhance": true
  },
- "stage": "find",
+ "stage": "render",
  "issue": 215,
  "scenes": [
   {
@@ -303,5 +303,6 @@
  "music": {
   "pick": "27-1",
   "volume": 0.7
- }
+ },
+ "review": "20/20"
 }
