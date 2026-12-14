@@ -1,7 +1,7 @@
 {
   "title": "「太平洋はもっと広いではないか」開戦前の御前会議で50年の沈黙を破った昭和天皇",
   "date": "2026-12-14",
-  "stage": "find",
+  "stage": "render",
   "issue": 232,
   "style": "magazine",
   "kicker": "皇室秘話",
@@ -41,6 +41,10 @@
     "file:stories/media/library/showa-tenno/dress-uniform-portrait.jpg",
     "music:file:stories/media/music/owner-flute-1-long.mp3"
   ],
+  "music": {
+    "pick": "20-1",
+    "volume": 0.7
+  },
   "scenes": [
     {
       "label": "開戦3か月前",
@@ -53,6 +57,19 @@
           "quote": true
         }
       ],
+      "photo": [
+        {
+          "pick": "9-5",
+          "move": "push-in",
+          "focus": [0.37, 0.0]
+        },
+        {
+          "pick": "3-15",
+          "move": "punch-in",
+          "focus": [0.63, 0.03]
+        }
+      ],
+      "why": "Hook mở thẳng vào chân dung sắc nét (1813x2396) của Thiên hoàng Chiêu Hòa năm 1941; giật cận vào Tổng tham mưu trưởng Lục quân Sugiyama Hajime khi nói ông chết lặng.",
       "cut": "fade"
     },
     {
@@ -69,6 +86,24 @@
           "say": "杉山が「南方の作戦は三か月くらいで片付けるつもりです」と答えた瞬間、天皇は厳しい声でこう言い放たれます。"
         }
       ],
+      "photo": [
+        {
+          "pick": "17-4",
+          "move": "pan-right",
+          "focus": [0.5, 0.36]
+        },
+        {
+          "pick": "18-1",
+          "move": "push-in",
+          "focus": [0.5, 0.35]
+        },
+        {
+          "pick": "3-1",
+          "move": "hold",
+          "focus": [0.5, 0.15]
+        }
+      ],
+      "why": "Lia ngang các bộ trưởng và tướng lĩnh nội các Konoe lần 3 năm 1941; đẩy cận Thiên hoàng Chiêu Hòa 40 tuổi truy vấn; giữ tĩnh chân dung Sugiyama Hajime khi ông đáp sẽ giải quyết trong 3 tháng.",
       "cut": "fade"
     },
     {
@@ -85,6 +120,24 @@
           "say": "杉山が「中国は奥地が広くて」と弁解すると、「中国が広いなら太平洋はもっと広い。どんな確信があって三か月と言うのか」としっせきし、杉山はこうべをたれて黙り込みました。"
         }
       ],
+      "photo": [
+        {
+          "pick": "9-8",
+          "move": "push-in",
+          "focus": [0.2, 0.0]
+        },
+        {
+          "pick": "3-13",
+          "move": "hold",
+          "focus": [0.46, 0.34]
+        },
+        {
+          "pick": "11-6",
+          "move": "pull-back",
+          "focus": [0.58, 0.0]
+        }
+      ],
+      "why": "Đẩy vào Thiên hoàng bước đi nghiêm nghị; giữ trọn khung Sugiyama Hajime đứng trước các bộ trưởng; lùi ra chân dung Sugiyama ngồi trầm mặc cúi đầu không đáp được lời nào.",
       "cut": "fade"
     },
     {
@@ -101,6 +154,24 @@
           "say": "突然立ち上がってふところから一枚の紙を取り出すと、祖父・明治天皇が平和を願って詠んだ歌を二度、ろうろうと読み上げられたのです。"
         }
       ],
+      "photo": [
+        {
+          "pick": "2-4",
+          "move": "hold",
+          "focus": [0.48, 0.36]
+        },
+        {
+          "pick": "4-4",
+          "move": "push-in",
+          "focus": [0.64, 0.32]
+        },
+        {
+          "pick": "5-11",
+          "move": "push-in",
+          "focus": [0.46, 0.0]
+        }
+      ],
+      "why": "Giữ trọn ảnh thật Ngự tiền hội nghị tại Minh Trị cung điện; cảnh Thiên hoàng đứng cầm tờ giấy đọc vang giữa phòng trang nghiêm; đẩy vào chân dung Thiên hoàng Minh Trị.",
       "cut": "fade"
     },
     {
@@ -117,6 +188,24 @@
           "say": "世界中の人々はみな兄弟だと思うのに、なぜ争いの波風が立つのか——なぜ外交を尽くさないのかという痛切な訴えでした。"
         }
       ],
+      "photo": [
+        {
+          "pick": "14-1",
+          "fit": "contain",
+          "move": "hold"
+        },
+        {
+          "pick": "5-17",
+          "move": "pull-back",
+          "focus": [0.5, 0.45]
+        },
+        {
+          "pick": "4-1",
+          "move": "push-in",
+          "focus": [0.18, 0.15]
+        }
+      ],
+      "why": "Hiện trọn bản thư pháp bài ngự chế Yomo no Umi của Thiên hoàng Minh Trị; lùi rộng bức họa Ngự tiền hội nghị thời Minh Trị; đẩy vào Thủ tướng Konoe Fumimaro người ghi lại lời kêu gọi ngoại giao của Thiên hoàng.",
       "cut": "fade"
     },
     {
@@ -133,7 +222,26 @@
           "say": "りっけんくんしゅの枠組みの中で開戦の流れを止めることは叶いませんでしたが、最後まで戦争を回避しようとしたその孤高の叫びは、今も歴史に刻まれています。"
         }
       ],
+      "photo": [
+        {
+          "pick": "2-5",
+          "move": "hold",
+          "focus": [0.46, 0.38]
+        },
+        {
+          "pick": "7-2",
+          "move": "push-in",
+          "focus": [0.5, 0.15]
+        },
+        {
+          "pick": "1-13",
+          "move": "pull-back",
+          "focus": [0.54, 0.0]
+        }
+      ],
+      "why": "Giữ tĩnh góc nhìn từ sau lưng hàng đại thần cúi đầu im phăng phắc trước Thiên hoàng ngồi một mình trước bình phong vàng; đẩy vào Nội đại thần Kido Kōichi người chép nhật ký cung đình; kết bằng cảnh lùi rộng chân dung trang nghiêm đơn độc của Thiên hoàng Chiêu Hòa.",
       "cut": "fade"
     }
-  ]
+  ],
+  "review": "17/17"
 }

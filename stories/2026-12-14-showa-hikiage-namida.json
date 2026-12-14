@@ -1,7 +1,7 @@
 {
   "title": "「天皇には二度と頭を下げない」と誓ったシベリア帰還兵が、昭和天皇の前で涙した日",
   "date": "2026-12-14",
-  "stage": "find",
+  "stage": "render",
   "issue": 230,
   "style": "magazine",
   "kicker": "皇室の物語",
@@ -42,6 +42,10 @@
     "file:stories/media/library/showa-tenno/postwar-reading-microphone.jpg",
     "music:file:stories/media/music/owner-flute-1-long.mp3"
   ],
+  "music": {
+    "pick": "21-1",
+    "volume": 0.7
+  },
   "scenes": [
     {
       "label": "帰還兵の誓い",
@@ -54,6 +58,19 @@
           "quote": true
         }
       ],
+      "photo": [
+        {
+          "pick": "16-7",
+          "move": "push-in",
+          "focus": [0.45, 0.36]
+        },
+        {
+          "pick": "9-8",
+          "move": "pan-right",
+          "focus": [0.5, 0.38]
+        }
+      ],
+      "why": "Hook mở sắc nét (1485x1200 Showakan) cảnh Thiên hoàng Chiêu Hòa đứng đối diện hàng cựu binh/người hồi hương đứng nghiêm; rồi lia ngang đoàn lính hồi hương vác ba lô bước lên bờ cảng.",
       "cut": "fade"
     },
     {
@@ -70,6 +87,29 @@
           "say": "収容所では激しい反皇室教育が行われ、まいづるこうへ降り立った帰還兵の中には、祖国を「てんのうじま」と呼んで憤りをぶつける人々もいたのです。"
         }
       ],
+      "photo": [
+        {
+          "pick": "11-7",
+          "move": "pan-right",
+          "focus": [0.5, 0.45]
+        },
+        {
+          "pick": "11-1",
+          "move": "push-in",
+          "focus": [0.5, 0.4]
+        },
+        {
+          "pick": "10-1",
+          "move": "hold",
+          "focus": [0.46, 0.48]
+        },
+        {
+          "pick": "2-1",
+          "move": "push-in",
+          "focus": [0.5, 0.45]
+        }
+      ],
+      "why": "Lia ngang cảnh tù binh Nhật đặt đường ray ở Siberia; đẩy vào hàng lính ngồi tập trung trong trại; giữ khung con tàu Takasago-maru cập cảng Maizuru; đẩy vào những người lính mặc áo bông dày đặc trên boong tàu trở về.",
       "cut": "fade"
     },
     {
@@ -86,6 +126,24 @@
           "say": "しかし昭和天皇は、使い古した背広姿のまま護衛の壁も作らず、厳しい視線が向けられるひきあげしゃたちの前へと自ら歩み寄られたのです。"
         }
       ],
+      "photo": [
+        {
+          "pick": "12-10",
+          "move": "push-in",
+          "focus": [0.48, 0.5]
+        },
+        {
+          "pick": "8-8",
+          "move": "push-in",
+          "focus": [0.78, 0.34]
+        },
+        {
+          "pick": "1-18",
+          "move": "pan-left",
+          "focus": [0.55, 0.38]
+        }
+      ],
+      "why": "Đẩy vào khu trại tạm đông nghịt người hồi hương mất hết tài sản; đẩy cận vào Thiên hoàng bỏ mũ phớt cầm tay bước giữa người dân (2400x1594); lia theo bước chân Thiên hoàng đi thẳng vào giữa đám đông không rào chắn.",
       "cut": "fade"
     },
     {
@@ -102,6 +160,24 @@
           "say": "「長い間、遠い外国で本当に苦労をかけた。私の胸は痛むばかりではなく、深く苦しみを共にするものであります」。"
         }
       ],
+      "photo": [
+        {
+          "pick": "18-1",
+          "move": "pan-right",
+          "focus": [0.45, 0.34]
+        },
+        {
+          "pick": "5-11",
+          "move": "push-in",
+          "focus": [0.48, 0.32]
+        },
+        {
+          "pick": "17-1",
+          "move": "push-in",
+          "focus": [0.42, 0.38]
+        }
+      ],
+      "why": "Lia ngang hàng thanh niên mặc đồ lao động đứng nghiêm trước mặt Thiên hoàng; đẩy cận cảnh Thiên hoàng cúi đầu thật sâu; rồi cảnh Thiên hoàng bỏ mũ cầm tay ân cần thăm hỏi người hồi hương trong phòng bệnh.",
       "cut": "fade"
     },
     {
@@ -118,6 +194,24 @@
           "say": "「苦しんでいたのは自分たちだけではなかった」。そう気づいた元兵士たちはこぶしを下ろし、その場で声を上げて泣き崩れました。"
         }
       ],
+      "photo": [
+        {
+          "pick": "13-8",
+          "move": "hold",
+          "focus": [0.44, 0.34]
+        },
+        {
+          "pick": "9-17",
+          "move": "push-in",
+          "focus": [0.5, 0.36]
+        },
+        {
+          "pick": "15-4",
+          "move": "pan-right",
+          "focus": [0.52, 0.34]
+        }
+      ],
+      "why": "Giữ trọn nét mặt Thiên hoàng cầm mũ phớt bên tay khi người dân cúi rạp bên đường; đẩy vào người lính hồi hương bật khóc ôm con; lia ngang những người trở về nghẹn ngào rơi nước mắt tại cảng Maizuru.",
       "cut": "fade"
     },
     {
@@ -134,7 +228,26 @@
           "say": "八年半で三万三千キロに及んだその歩みは、傷ついた六百六十万人のひきあげしゃと国民が再び立ち上がる大きな支えとなったのです。"
         }
       ],
+      "photo": [
+        {
+          "pick": "5-9",
+          "move": "hold",
+          "focus": [0.52, 0.35]
+        },
+        {
+          "pick": "19-1",
+          "move": "push-in",
+          "focus": [0.35, 0.0]
+        },
+        {
+          "pick": "13-11",
+          "move": "pull-back",
+          "focus": [0.42, 0.34]
+        }
+      ],
+      "why": "Giữ tĩnh Thiên hoàng bỏ mũ đứng lặng lắng nghe giữa đất trống khi thị tùng đứng chờ phía sau; đẩy nhẹ vào Thiên hoàng bên khung cửa sổ toa tàu tuần du 33.000 km (rõ trọn khuôn mặt); kết bằng cảnh lùi rộng Thiên hoàng giơ cao mũ phớt giữa rừng người dân vẫy cờ.",
       "cut": "fade"
     }
-  ]
+  ],
+  "review": "18/18"
 }

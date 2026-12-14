@@ -1,7 +1,7 @@
 {
   "title": "「石を投げられる」と予想された原爆2年後の広島に、丸腰で入った昭和天皇",
   "date": "2026-12-14",
-  "stage": "find",
+  "stage": "render",
   "issue": 231,
   "style": "magazine",
   "kicker": "皇室の物語",
@@ -41,6 +41,10 @@
     "file:stories/media/library/showa-tenno/junko-women-children.jpg",
     "music:file:stories/media/music/owner-flute-1-long.mp3"
   ],
+  "music": {
+    "pick": "20-1",
+    "volume": 0.7
+  },
   "scenes": [
     {
       "label": "広島への行幸",
@@ -53,6 +57,19 @@
           "quote": true
         }
       ],
+      "photo": [
+        {
+          "pick": "2-1",
+          "move": "push-in",
+          "focus": [0.5, 0.35]
+        },
+        {
+          "pick": "6-13",
+          "move": "push-in",
+          "focus": [0.42, 0.16]
+        }
+      ],
+      "why": "Hook mở bằng bức ảnh lịch sử 2000x1527 ngày 7/12/1947: Thiên hoàng Chiêu Hòa đứng trên bục gỗ giơ mũ chào 5 vạn người dân Hiroshima trước Mái vòm nguyên tử; rồi cảnh Thiên hoàng mặc thường phục đi bộ không vũ khí ngay trước Mái vòm nguyên tử.",
       "cut": "fade"
     },
     {
@@ -69,6 +86,24 @@
           "say": "十数名の外国人記者も見守る緊迫の中、昭和天皇は1947年十二月七日、丸腰の背広姿で広島の街へと入られます。"
         }
       ],
+      "photo": [
+        {
+          "pick": "13-2",
+          "move": "push-in",
+          "focus": [0.5, 0.45]
+        },
+        {
+          "pick": "11-2",
+          "move": "hold",
+          "focus": [0.5, 0.45]
+        },
+        {
+          "pick": "6-11",
+          "move": "pan-left",
+          "focus": [0.64, 0.25]
+        }
+      ],
+      "why": "Đẩy vào tòa nhà Tổng tư lệnh GHQ ở Tokyo; giữ tĩnh kiến trúc Mái vòm nguyên tử thời hậu chiến; lia theo bước chân Thiên hoàng mặc com-lê bỏ mũ đi bộ vào phố giữa người dân.",
       "cut": "fade"
     },
     {
@@ -85,6 +120,24 @@
           "say": "広場を埋めた五万人、沿道と合わせて十数万もの市民が車を取り囲み、涙を流しながら「万歳」の声を響かせたのです。"
         }
       ],
+      "photo": [
+        {
+          "pick": "2-6",
+          "move": "pan-right",
+          "focus": [0.48, 0.5]
+        },
+        {
+          "pick": "2-7",
+          "move": "push-in",
+          "focus": [0.5, 0.5]
+        },
+        {
+          "pick": "7-6",
+          "move": "pull-back",
+          "focus": [0.5, 0.4]
+        }
+      ],
+      "why": "Lia ngang chiếc xe hoàng gia màu đỏ sẫm qua cầu giữa rừng cánh tay vẫy chào; đẩy vào biển người cầm cờ vây kín hai bên đường đón xe; lùi rộng đám đông giơ cao mũ tung hô vạn tuế.",
       "cut": "fade"
     },
     {
@@ -101,6 +154,24 @@
           "say": "そして広場では慣例を破って自らマイクの前に立ち、巡幸の中で最も長いお言葉を市民へ語りかけられます。"
         }
       ],
+      "photo": [
+        {
+          "pick": "2-5",
+          "move": "push-in",
+          "focus": [0.45, 0.35]
+        },
+        {
+          "pick": "10-1",
+          "move": "pan-right",
+          "focus": [0.5, 0.48]
+        },
+        {
+          "pick": "17-1",
+          "move": "push-in",
+          "focus": [0.52, 0.05]
+        }
+      ],
+      "why": "Đẩy vào ảnh thật Thiên hoàng đứng trên sân thượng Tòa thị chính Hiroshima cùng Thị trưởng Hamai Shinzō nhìn xuống thành phố; lia ngang những mái nhà gỗ mới dựng lên trên bình địa Hiroshima 1947; đẩy vào Thiên hoàng mặc thường phục đứng đọc lời phát biểu trước micro.",
       "cut": "fade"
     },
     {
@@ -117,6 +188,24 @@
           "say": "広場に鳴り響いた平和の鐘に耳を澄ませ、陛下は「たちなおるみえ うれしかりけり」と広島の再生を願う歌を詠まれました。"
         }
       ],
+      "photo": [
+        {
+          "pick": "7-4",
+          "move": "pull-back",
+          "focus": [0.55, 0.4]
+        },
+        {
+          "pick": "11-4",
+          "move": "rise",
+          "focus": [0.5, 0.45]
+        },
+        {
+          "pick": "15-1",
+          "move": "push-in",
+          "focus": [0.55, 0.25]
+        }
+      ],
+      "why": "Lùi rộng ảnh màu hóa Thiên hoàng phát biểu trước biển người 5 vạn dân đối diện Mái vòm nguyên tử; nâng dọc Tháp Hòa Bình và Mái vòm nguyên tử năm 1947 nơi tiếng chuông hòa bình vang lên; đẩy vào Thiên hoàng ân cần trò chuyện cùng trẻ em Hiroshima.",
       "cut": "fade"
     },
     {
@@ -133,7 +222,26 @@
           "say": "あの日、がれきの街に響いた昭和天皇の平和への祈りは、今も復興を遂げた広島の空に静かに息づいています。"
         }
       ],
+      "photo": [
+        {
+          "pick": "6-7",
+          "move": "pull-back",
+          "focus": [0.46, 0.42]
+        },
+        {
+          "pick": "16-11",
+          "move": "push-in",
+          "focus": [0.5, 0.48]
+        },
+        {
+          "pick": "3-15",
+          "move": "pan-right",
+          "focus": [0.5, 0.48]
+        }
+      ],
+      "why": "Lùi rộng rừng người dân vây quanh Thiên hoàng giơ cao mũ phớt khiến GHQ chấn động; đẩy vào Chuông Hòa Bình giữa màu xanh Hiroshima ngày nay; lia ngang toàn cảnh Công viên Tưởng niệm Hòa bình và thành phố Hiroshima hồi sinh rực rỡ.",
       "cut": "fade"
     }
-  ]
+  ],
+  "review": "17/17"
 }
