@@ -1,0 +1,139 @@
+{
+  "title": "「太平洋はもっと広いではないか」開戦前の御前会議で50年の沈黙を破った昭和天皇",
+  "date": "2026-12-14",
+  "stage": "find",
+  "issue": 232,
+  "style": "magazine",
+  "kicker": "皇室秘話",
+  "source": "『昭和天皇実録』、近衛文麿手記、『木戸幸一日記』ほか",
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "wiki:昭和天皇",
+    "wiki:御前会議",
+    "wiki:杉山元",
+    "wiki:近衛文麿",
+    "wiki:明治天皇",
+    "wiki:永野修身",
+    "wiki:木戸幸一",
+    "wiki:明治宮殿",
+    "web:昭和天皇 軍服 1940年代 肖像 => clear portrait of Emperor Hirohito in military uniform around 1941",
+    "web:御前会議 明治宮殿 東一の間 写真 => historical photograph of an Imperial Conference Gozen Kaigi in the Imperial Palace Tokyo",
+    "web:杉山元 参謀総長 陸軍大将 肖像 => portrait of Japanese Army Chief of Staff General Sugiyama Hajime",
+    "web:近衛文麿 首相 第3次近衛内閣 写真 1941 => Prime Minister Konoe Fumimaro in 1941",
+    "web:明治天皇 肖像 写真 御製 => formal portrait of Emperor Meiji of Japan",
+    "web:よもの海 みなはらからと 明治天皇 御製 和歌 書 => calligraphy or printed text of Emperor Meiji waka poem Yomo no Umi",
+    "web:皇居 二重橋 戦前 昭和16年 1941 => prewar archival photograph of Nijubashi bridge and Tokyo Imperial Palace",
+    "web:大本営 陸軍部 参謀本部 三宅坂 戦前 => prewar Imperial Japanese Army General Staff headquarters building in Tokyo",
+    "web:第3次近衛内閣 閣僚 記念写真 1941 => group photograph of the Third Konoe Cabinet ministers in 1941",
+    "file:stories/media/library/showa-tenno/1930s-uniform-portrait-close.jpg",
+    "file:stories/media/library/showa-tenno/dress-uniform-portrait.jpg",
+    "music:file:stories/media/music/owner-flute-1-long.mp3"
+  ],
+  "scenes": [
+    {
+      "label": "開戦3か月前",
+      "era": "1941年9月5日",
+      "headline": "「太平洋はもっと\n広いではないか」",
+      "lines": [
+        {
+          "text": "「太平洋はもっと広いではないか」——開戦3か月前、昭和天皇の叱責に陸軍トップが言葉を失いました。",
+          "say": "「太平洋はもっと広いではないか」——開戦三か月前、昭和天皇のしっせきに陸軍トップが言葉を失いました。",
+          "quote": true
+        }
+      ],
+      "cut": "fade"
+    },
+    {
+      "label": "3か月の見通し",
+      "era": "皇居での奏上",
+      "headline": "「3か月で片付ける」と\n答えた杉山参謀総長",
+      "lines": [
+        {
+          "text": "1941年9月、軍部が外交よりも開戦準備を優先する方針を上奏すると、40歳の昭和天皇は陸軍の杉山元参謀総長を問い詰めました。",
+          "say": "1941年九月、軍部が外交よりも開戦準備を優先する方針をじょうそうすると、四十歳の昭和天皇は陸軍のすぎやまはじめ参謀総長を問い詰めました。"
+        },
+        {
+          "text": "杉山が「南方の作戦は3か月くらいで片付けるつもりです」と答えた瞬間、天皇は厳しい声でこう言い放たれます。",
+          "say": "杉山が「南方の作戦は三か月くらいで片付けるつもりです」と答えた瞬間、天皇は厳しい声でこう言い放たれます。"
+        }
+      ],
+      "cut": "fade"
+    },
+    {
+      "label": "痛烈な叱責",
+      "era": "1941年9月5日",
+      "headline": "「どんな確信があって\n3か月と言うのか」",
+      "lines": [
+        {
+          "text": "「日中戦争が始まったとき『1か月で片付く』と言ったが、4年たってもまだ終わっていないではないか」。",
+          "say": "「にっちゅうせんそうが始まったとき『一か月で片付く』と言ったが、四年たってもまだ終わっていないではないか」。"
+        },
+        {
+          "text": "杉山が「中国は奥地が広くて」と弁解すると、「中国が広いなら太平洋はもっと広い。どんな確信があって3か月と言うのか」と叱責し、杉山は頭を垂れて黙り込みました。",
+          "say": "杉山が「中国は奥地が広くて」と弁解すると、「中国が広いなら太平洋はもっと広い。どんな確信があって三か月と言うのか」としっせきし、杉山はこうべをたれて黙り込みました。"
+        }
+      ],
+      "cut": "fade"
+    },
+    {
+      "label": "50年の沈黙を破る",
+      "era": "9月6日 御前会議",
+      "headline": "発言せぬ慣例を破り\n懐から取り出した紙",
+      "lines": [
+        {
+          "text": "翌9月6日の御前会議でも、昭和天皇は明治以来50年続いた「天皇は会議で発言しない」という慣例を自ら破られます。",
+          "say": "翌九月六日のごぜんかいぎでも、昭和天皇は明治以来五十年続いた「天皇は会議で発言しない」という慣例を自ら破られます。"
+        },
+        {
+          "text": "突然立ち上がって懐から一枚の紙を取り出すと、祖父・明治天皇が平和を願って詠んだ歌を二度、朗々と読み上げられたのです。",
+          "say": "突然立ち上がってふところから一枚の紙を取り出すと、祖父・明治天皇が平和を願って詠んだ歌を二度、ろうろうと読み上げられたのです。"
+        }
+      ],
+      "cut": "fade"
+    },
+    {
+      "label": "明治天皇の御製",
+      "era": "平和への歌",
+      "headline": "「よもの海 みなはらからと\n思ふ世に…」",
+      "lines": [
+        {
+          "text": "「よもの海 みなはらからと 思ふ世に など波風の 立ちさわぐらむ」。",
+          "say": "「よものうみ みなはらからと おもうよに などなみかぜの たちさわぐらん」。"
+        },
+        {
+          "text": "世界中の人々は皆兄弟だと思うのに、なぜ争いの波風が立つのか——なぜ外交を尽くさないのかという痛切な訴えでした。",
+          "say": "世界中の人々はみな兄弟だと思うのに、なぜ争いの波風が立つのか——なぜ外交を尽くさないのかという痛切な訴えでした。"
+        }
+      ],
+      "cut": "fade"
+    },
+    {
+      "label": "凍りついた会議室",
+      "era": "歴史の記録",
+      "headline": "水を打ったように\n静まり返った軍首脳",
+      "lines": [
+        {
+          "text": "異例の発言に、並み居る軍首脳と大臣たちは水を打ったように静まり返り、誰ひとり顔を上げることができませんでした。",
+          "say": "異例の発言に、並み居る軍首脳と大臣たちは水を打ったように静まり返り、だれひとり、かおをあげる事ができませんでした。"
+        },
+        {
+          "text": "立憲君主の枠組みの中で開戦の流れを止めることは叶いませんでしたが、最後まで戦争を回避しようとしたその孤高の叫びは、今も歴史に刻まれています。",
+          "say": "りっけんくんしゅの枠組みの中で開戦の流れを止めることは叶いませんでしたが、最後まで戦争を回避しようとしたその孤高の叫びは、今も歴史に刻まれています。"
+        }
+      ],
+      "cut": "fade"
+    }
+  ]
+}

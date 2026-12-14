@@ -1,0 +1,139 @@
+{
+  "title": "「石を投げられる」と予想された原爆2年後の広島に、丸腰で入った昭和天皇",
+  "date": "2026-12-14",
+  "stage": "find",
+  "issue": 231,
+  "style": "magazine",
+  "kicker": "皇室の物語",
+  "source": "『昭和天皇実録』、浜井信三『原爆市長』、当時の中国新聞・読売新聞記録ほか",
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "wiki:昭和天皇",
+    "wiki:昭和天皇の戦後巡幸",
+    "wiki:原爆ドーム",
+    "wiki:浜井信三",
+    "wiki:広島市",
+    "web:昭和天皇 広島巡幸 1947年12月7日 奉迎 写真 => Emperor Hirohito visiting Hiroshima on December 7 1947 surrounded by welcoming citizens",
+    "web:昭和天皇 広島 護国神社跡 奉迎場 マイク お言葉 1947 => Emperor Hirohito speaking at a microphone on a podium before a huge crowd in Hiroshima in 1947",
+    "web:昭和天皇 広島 市役所 屋上 浜井信三 1947 => Emperor Hirohito standing on Hiroshima City Hall rooftop overlooking the city with Mayor Hamai in 1947",
+    "web:昭和天皇 御料車 メルセデス 小豆色 群衆 巡幸 1947 => Emperor Hirohito maroon car surrounded by cheering Japanese crowds during 1947 postwar tour",
+    "web:広島 復興 バラック 1947 昭和22年 街並み => wooden houses and reconstruction streets in Hiroshima around 1947",
+    "web:原爆ドーム 1947 昭和20年代 相生橋 戦後 写真 => archival black and white photograph of the Atomic Bomb Dome and Aioi Bridge in late 1940s Hiroshima",
+    "web:広島 平和の鐘 平和塔 1947 昭和22年 => archival photo of the Peace Bell tower in postwar Hiroshima in 1947",
+    "web:GHQ 総司令部 第一生命ビル 東京 1946 1947 => GHQ headquarters Dai-Ichi Seimei Building in occupied Tokyo 1946",
+    "web:昭和天皇 戦後巡幸 背広 帽子 笑顔 1947 => portrait of Emperor Hirohito in a suit holding his hat during 1947 tour, face clear",
+    "web:昭和天皇 広島 戦災児育成所 子どもたち 1947 => Emperor Hirohito visiting children in Hiroshima in December 1947",
+    "web:広島平和記念公園 原爆ドーム 現在 平和の鐘 => modern scenic view of Hiroshima Peace Memorial Park and Atomic Bomb Dome",
+    "file:stories/media/library/showa-tenno/postwar-reading-microphone.jpg",
+    "file:stories/media/library/showa-tenno/postwar-train-window.jpg",
+    "file:stories/media/library/showa-tenno/junko-women-children.jpg",
+    "music:file:stories/media/music/owner-flute-1-long.mp3"
+  ],
+  "scenes": [
+    {
+      "label": "広島への行幸",
+      "era": "1947年12月7日",
+      "headline": "「石を投げられる」と\n予想された広島訪問",
+      "lines": [
+        {
+          "text": "原爆から2年後の広島に入れば石を投げられる——GHQの予想を覆した、昭和天皇の一日がありました。",
+          "say": "原爆から二年後の広島に入れば石を投げられる——ジーエイチキューの予想を覆した、昭和天皇の一日がありました。",
+          "quote": true
+        }
+      ],
+      "cut": "fade"
+    },
+    {
+      "label": "占領軍の思惑",
+      "era": "昭和22年12月",
+      "headline": "外国記者も同行した\n緊迫の広島入り",
+      "lines": [
+        {
+          "text": "当時GHQの一部には、最も深い傷を負った広島へ行けば市民の反発が起き、皇室の権威が揺らぐだろうという見方がありました。",
+          "say": "当時ジーエイチキューの一部には、最も深い傷を負った広島へ行けば市民の反発が起き、皇室の権威が揺らぐだろうという見方がありました。"
+        },
+        {
+          "text": "十数名の外国人記者も見守る緊迫の中、昭和天皇は1947年12月7日、丸腰の背広姿で広島の街へと入られます。",
+          "say": "十数名の外国人記者も見守る緊迫の中、昭和天皇は1947年十二月七日、丸腰の背広姿で広島の街へと入られます。"
+        }
+      ],
+      "cut": "fade"
+    },
+    {
+      "label": "予想外の光景",
+      "era": "原爆ドーム前",
+      "headline": "御料車を埋め尽くした\n5万人の涙と歓声",
+      "lines": [
+        {
+          "text": "ところが小豆色の御料車が相生橋を渡り、原爆ドームのそばに差しかかると、予想とは正反対の光景が広がりました。",
+          "say": "ところが小豆色の御料車があいおいばしを渡り、原爆ドームのそばに差しかかると、予想とは正反対の光景が広がりました。"
+        },
+        {
+          "text": "広場を埋めた5万人、沿道と合わせて十数万もの市民が車を取り囲み、涙を流しながら「万歳」の声を響かせたのです。",
+          "say": "広場を埋めた五万人、沿道と合わせて十数万もの市民が車を取り囲み、涙を流しながら「万歳」の声を響かせたのです。"
+        }
+      ],
+      "cut": "fade"
+    },
+    {
+      "label": "市役所屋上で",
+      "era": "浜井市長の案内",
+      "headline": "焼け野原の木造家屋へ\n漏らされた一言",
+      "lines": [
+        {
+          "text": "市役所の屋上に立たれた天皇は、焼け野原に少しずつ立ち並ぶ木造の家々をじっと見つめ、「家が建ったね」と静かにつぶやかれました。",
+          "say": "市役所の屋上に立たれた天皇は、焼け野原に少しずつ立ち並ぶ木造の家々をじっと見つめ、「家が建ったね」と静かにつぶやかれました。"
+        },
+        {
+          "text": "そして広場では慣例を破って自らマイクの前に立ち、巡幸の中で最も長いお言葉を市民へ語りかけられます。",
+          "say": "そして広場では慣例を破って自らマイクの前に立ち、巡幸の中で最も長いお言葉を市民へ語りかけられます。"
+        }
+      ],
+      "cut": "fade"
+    },
+    {
+      "label": "平和への誓い",
+      "era": "護国神社跡の広場",
+      "headline": "「この犠牲を無駄にせず\n世界の平和に貢献を」",
+      "lines": [
+        {
+          "text": "「広島市の受けた災禍に対しては同情にたえない。われわれはこの犠牲を無駄にすることなく、世界の平和に貢献しなければならない」。",
+          "say": "「広島市の受けたさいかに対しては同情にたえない。われわれはこの犠牲を無駄にすることなく、世界の平和に貢献しなければならない」。"
+        },
+        {
+          "text": "広場に鳴り響いた平和の鐘に耳を澄ませ、陛下は「たちなほる見え うれしかりけり」と広島の再生を願う歌を詠まれました。",
+          "say": "広場に鳴り響いた平和の鐘に耳を澄ませ、陛下は「たちなおるみえ うれしかりけり」と広島の再生を願う歌を詠まれました。"
+        }
+      ],
+      "cut": "fade"
+    },
+    {
+      "label": "GHQの衝撃",
+      "era": "その後の巡幸",
+      "headline": "GHQを驚愕させた\n壊れぬ国民との絆",
+      "lines": [
+        {
+          "text": "恨みどころか深い信頼で結ばれたその光景にGHQは衝撃を受け、翌年の全国巡幸を一時中断させたほどでした。",
+          "say": "恨みどころか深い信頼で結ばれたその光景にジーエイチキューは衝撃を受け、翌年の全国巡幸を一時中断させたほどでした。"
+        },
+        {
+          "text": "あの日、瓦礫の街に響いた昭和天皇の平和への祈りは、今も復興を遂げた広島の空に静かに息づいています。",
+          "say": "あの日、がれきの街に響いた昭和天皇の平和への祈りは、今も復興を遂げた広島の空に静かに息づいています。"
+        }
+      ],
+      "cut": "fade"
+    }
+  ]
+}

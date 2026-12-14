@@ -1,0 +1,140 @@
+{
+  "title": "「天皇には二度と頭を下げない」と誓ったシベリア帰還兵が、昭和天皇の前で涙した日",
+  "date": "2026-12-14",
+  "stage": "find",
+  "issue": 230,
+  "style": "magazine",
+  "kicker": "皇室の物語",
+  "source": "『昭和天皇実録』、調寛雅『天皇さまが泣いてござった』、舞鶴引揚記念館資料ほか",
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "wiki:昭和天皇",
+    "wiki:シベリア抑留",
+    "wiki:引揚者",
+    "wiki:舞鶴引揚記念館",
+    "wiki:昭和天皇の戦後巡幸",
+    "jps:舞鶴 引揚船",
+    "jps:復員 引揚者",
+    "web:昭和天皇 戦後巡幸 背広 ソフト帽 肖像 => portrait of Emperor Hirohito in a suit and soft hat after the war, face clear",
+    "web:シベリア抑留 帰還兵 舞鶴港 上陸 1949 => repatriated Japanese soldiers from Siberia disembarking at Maizuru port after WWII",
+    "web:舞鶴港 引揚船 高砂丸 入港 岸壁 => Japanese repatriation ship Takasago Maru arriving at Maizuru port crowded with returnees",
+    "web:シベリア抑留 厳冬 労働 収容所 資料写真 => historical archival photo of Japanese detainees working in snowy Siberia",
+    "web:戦後 復員兵 引揚者 リュック 駅 品川 上野 => postwar Japanese demobilized soldiers and repatriates carrying packs at a train station",
+    "web:昭和天皇 戦後巡幸 帽子を脱ぐ お辞儀 国民 => Emperor Hirohito taking off his hat and bowing respectfully to Japanese citizens during postwar tour",
+    "web:昭和天皇 引揚者 慰問 療養所 病院 巡幸 => Emperor Hirohito in a suit visiting repatriates and former soldiers in a ward after WWII",
+    "web:舞鶴 引揚者 家族 再会 涙 岸壁 戦後 => emotional reunion of Japanese repatriates and waiting families at Maizuru port after WWII",
+    "web:昭和天皇 全国巡幸 群衆 歓迎 帽子を振る => Emperor Hirohito waving his soft hat to cheering crowds during postwar tour of Japan",
+    "file:stories/media/library/showa-tenno/visiting-repatriates-ward.jpg",
+    "file:stories/media/library/showa-tenno/junko-young-men.jpg",
+    "file:stories/media/library/showa-tenno/postwar-train-window.jpg",
+    "file:stories/media/library/showa-tenno/postwar-reading-microphone.jpg",
+    "music:file:stories/media/music/owner-flute-1-long.mp3"
+  ],
+  "scenes": [
+    {
+      "label": "帰還兵の誓い",
+      "era": "昭和20年代前半",
+      "headline": "「天皇には二度と\n頭を下げない」",
+      "lines": [
+        {
+          "text": "「天皇には二度と頭を下げない」——そう誓った帰還兵たちが、昭和天皇の前で涙を流した日がありました。",
+          "say": "「天皇には二度と頭を下げない」——そう誓った帰還兵たちが、昭和天皇の前で涙を流した日がありました。",
+          "quote": true
+        }
+      ],
+      "cut": "fade"
+    },
+    {
+      "label": "極寒の抑留",
+      "era": "1945年〜1949年",
+      "headline": "氷点下のシベリアと\n激しい反皇室教育",
+      "lines": [
+        {
+          "text": "終戦後、約60万人の日本兵が氷点下のシベリアへ送られ、何年もの過酷な労働と長い抑留生活を強いられました。",
+          "say": "終戦後、約六十万人のにほんへいが氷点下のシベリアへ送られ、何年もの過酷な労働と長い抑留生活を強いられました。"
+        },
+        {
+          "text": "収容所では激しい反皇室教育が行われ、舞鶴港へ降り立った帰還兵の中には、祖国を「天皇島」と呼んで憤りをぶつける人々もいたのです。",
+          "say": "収容所では激しい反皇室教育が行われ、まいづるこうへ降り立った帰還兵の中には、祖国を「てんのうじま」と呼んで憤りをぶつける人々もいたのです。"
+        }
+      ],
+      "cut": "fade"
+    },
+    {
+      "label": "周囲の反対",
+      "era": "全国巡幸",
+      "headline": "「危険すぎる」と\n止めた側近たち",
+      "lines": [
+        {
+          "text": "外地で財産も家族も失った引揚者や復員兵が集まる施設への訪問を、側近たちは「何が起きるか分からない」と危ぶみました。",
+          "say": "外地で財産も家族も失ったひきあげしゃや復員兵が集まる施設への訪問を、側近たちは「何が起きるか分からない」と危ぶみました。"
+        },
+        {
+          "text": "しかし昭和天皇は、使い古した背広姿のまま護衛の壁も作らず、厳しい視線が向けられる引揚者たちの前へと自ら歩み寄られたのです。",
+          "say": "しかし昭和天皇は、使い古した背広姿のまま護衛の壁も作らず、厳しい視線が向けられるひきあげしゃたちの前へと自ら歩み寄られたのです。"
+        }
+      ],
+      "cut": "fade"
+    },
+    {
+      "label": "深々とした一礼",
+      "era": "帽子を脱いだ陛下",
+      "headline": "頭を下げぬ男たちに\n陛下が先にした一礼",
+      "lines": [
+        {
+          "text": "腕を組んで立ち尽くす男たちの前で、昭和天皇はソフト帽を脱ぎ、自ら先に深々と頭を下げられました。",
+          "say": "腕を組んで立ち尽くす男たちの前で、昭和天皇はソフト帽を脱ぎ、自ら先に深々と頭を下げられました。"
+        },
+        {
+          "text": "「長い間、遠い外国で本当に苦労をかけた。私の胸は痛むばかりではなく、深く苦しみを共にするものであります」。",
+          "say": "「長い間、遠い外国で本当に苦労をかけた。私の胸は痛むばかりではなく、深く苦しみを共にするものであります」。"
+        }
+      ],
+      "cut": "fade"
+    },
+    {
+      "label": "崩れた怒り",
+      "era": "平和への誓い",
+      "headline": "「二度と戦争のない\n平和な国を築きたい」",
+      "lines": [
+        {
+          "text": "さらに陛下が「皆さんと共に手を携えて、二度と戦争のない平和な国を築き上げたい」と語りかけると、張り詰めていた空気が一変します。",
+          "say": "さらに陛下が「皆さんと共に手を携えて、二度と戦争のない平和な国を築き上げたい」と語りかけると、張り詰めていた空気が一変します。"
+        },
+        {
+          "text": "「苦しんでいたのは自分たちだけではなかった」。そう気づいた元兵士たちはこぶしを下ろし、その場で声を上げて泣き崩れました。",
+          "say": "「苦しんでいたのは自分たちだけではなかった」。そう気づいた元兵士たちはこぶしを下ろし、その場で声を上げて泣き崩れました。"
+        }
+      ],
+      "cut": "fade"
+    },
+    {
+      "label": "3万3千キロの旅",
+      "era": "8年半の巡幸",
+      "headline": "総行程3万3千キロ\n復興を支えた静かな祈り",
+      "lines": [
+        {
+          "text": "侍従に促されるまでその場を動こうとせず、一人ひとりの労苦に耳を傾け続けた昭和天皇。",
+          "say": "侍従に促されるまでその場を動こうとせず、一人ひとりの労苦に耳を傾け続けた昭和天皇。"
+        },
+        {
+          "text": "8年半で3万3千キロに及んだその歩みは、傷ついた660万人の引揚者と国民が再び立ち上がる大きな支えとなったのです。",
+          "say": "八年半で三万三千キロに及んだその歩みは、傷ついた六百六十万人のひきあげしゃと国民が再び立ち上がる大きな支えとなったのです。"
+        }
+      ],
+      "cut": "fade"
+    }
+  ]
+}

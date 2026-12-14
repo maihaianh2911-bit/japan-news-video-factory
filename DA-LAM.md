@@ -146,7 +146,7 @@ Bí ẩn bản đồ & địa lý Nhật Bản / Châu Á (vùng đất bay `飛
 | 14/12/2026 | ムンク「叫び」の人は、実は叫んでいない | Tiếng thét của Munch: người bịt tai trước tiếng thét thiên nhiên, dòng bút chì 2021, vụ trộm 1994 | #217 | `2026-12-14-sakebi` |
 
 
-## Hoàng gia Nhật & Thiên hoàng — kênh 1 (cập nhật tối 14/12/2026; trước là Hoàng gia Nhật / 昭和の物語) (59 video)
+## Hoàng gia Nhật & Thiên hoàng — kênh 1 (cập nhật tối 14/12/2026; trước là Hoàng gia Nhật / 昭和の物語) (62 video)
 
 **Từ tối 14/12/2026**: Kênh 1 là kênh chủ lực RPM cao làm thuần **Hoàng gia Nhật (`Shōwa & Reiwa`) + Những cuộc đối đầu & quyết định lịch sử xoay quanh Thiên hoàng thời Thế chiến 2** (trước mắt **ưu tiên viết xoay quanh Thiên hoàng & Hoàng thất trước**, chỉ chọn chuyện có xung đột gắt / phản đòn / tình người mạnh; mảng Sao giải trí & Danh nhân dân sự `昭和の物語` đã chuyển hẳn sang **Kênh 4**). Dấu `皇室の物語`, `皇室秘話`, `令和の皇室`, `皇室の話題`. Trước khi viết, đọc bảng này, bảng `Hậu trường Hoàng gia Nhật (ĐÃ DỪNG)` và bảng `Gia đình Thiên hoàng Reiwa (ĐÃ DỪNG)` bên dưới.
 
@@ -212,6 +212,9 @@ Bí ẩn bản đồ & địa lý Nhật Bản / Châu Á (vùng đất bay `飛
 | 13/12/2026 | 終戦2日後、11歳の皇太子を連れ去ろうとした陸軍参謀 | Ngày 17/8/1945, hai ngày sau khi Nhật đầu hàng, hai trung tá tham mưu lục quân đến khách sạn Nanma ở Okunikkō, nơi Thái tử Akihito 11 tuổi sơ tán, đòi đưa Thái tử đi lập làm Thiên hoàng mới để đánh tiếp; một thiếu tá Sư đoàn Cận vệ đứng chắn: nếu thua, Thái tử sẽ thành "kẻ cầm đầu phản nghịch" và không bao giờ lên ngôi được; họ rút lui (kịch bản bên viết kịch bản; khác #144 宮城事件 và #205 聖断; 84 giây) | #206 | `2026-12-13-akihito-nanma` |
 | 14/12/2026 | 植木等の「スーダラ節」と、戦争中に投獄された僧侶の父 | Năm 1961 Ueki Hitoshi ngại hát "Sudara-bushi" ("biết vậy mà chẳng bỏ được"); người cha là sư Tetsujō, thời chiến dặn lính "hãy sống mà trở về", bị bắt theo Luật Trị an và ngồi tù gần 4 năm, khen câu hát thông với lời dạy của Thân Loan và bảo "chắc chắn sẽ nổi"; bài hát nổi khắp Nhật, Ueki mất năm 2007 ở tuổi 80 (làm trước khi chuyển `昭和の物語` sang Kênh 4) | #214 | `2026-12-14-ueki-sudara` |
 | 14/12/2026 | 150年の前例を破り約3000万円のティアラ新調を辞退した愛子さまの決断 | Công chúa Aiko phá tiền lệ 150 năm, từ chối làm vương miện mới ~3.000 vạn yên tiền thuế giữa dịch Covid để đội lại vương miện của cô ruột Kuroda Sayako | #219 | `2026-12-14-aiko-tiara-jitai` |
+| 14/12/2026 | 「天皇には二度と頭を下げない」と誓ったシベリア帰還兵が、昭和天皇の前で涙した日 | Lính và dân hồi hương từ Siberia trở về cảng Maizuru với lời thề không bao giờ cúi đầu trước Thiên hoàng, bật khóc khi Thiên hoàng Chiêu Hòa bỏ mũ cúi rạp đầu trước và chia sẻ nỗi đau cùng họ | #230 | `2026-12-14-showa-hikiage-namida` |
+| 14/12/2026 | 「石を投げられる」と予想された原爆2年後の広島に、丸腰で入った昭和天皇 | Ngày 7/12/1947 (2 năm sau bom nguyên tử), trái với dự đoán của GHQ rằng dân Hiroshima sẽ phản đối, hơn 5 vạn người vây kín xe reo hò rơi nước mắt khi Thiên hoàng Chiêu Hòa vào thành phố không vũ khí bảo vệ và phát biểu cầu nguyện hòa bình | #231 | `2026-12-14-showa-hiroshima-junko` |
+| 14/12/2026 | 「太平洋はもっと広いではないか」開戦前の御前会議で50年の沈黙を破った昭和天皇 | Tháng 9/1941 trước Thế chiến Thái Bình Dương, Thiên hoàng Chiêu Hòa nghiêm khắc chất vấn Tổng tham mưu trưởng Sugiyama Hajime rồi hôm sau phá lệ im lặng 50 năm tại Ngự tiền hội nghị ngâm thơ hòa bình của Thiên hoàng Minh Trị | #232 | `2026-12-14-showa-gozen-yomonoumi` |
 
 ## Chuyện đời sao Nhật: gia đình sao đã mất, sao vượt biến cố (ĐÃ DỪNG 8/12/2026 — trước là kênh 3, không ghi video mới vào đây) (30 video)
 
