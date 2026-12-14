@@ -1,0 +1,134 @@
+{
+ "title": "足をなくしても骨ごと生えてくるウーパールーパーの秘密",
+ "date": "2026-12-14",
+ "stage": "find",
+ "style": "ikimono",
+ "kicker": "生き物の不思議",
+ "keywords": [
+  "骨ごと",
+  "1985年",
+  "傷あと",
+  "一生",
+  "子どもの姿",
+  "1865年",
+  "6000匹",
+  "たった2匹"
+ ],
+ "pace": {
+  "speed": 1.25,
+  "line_pause": 0.05,
+  "scene_pause": 0.15
+ },
+ "voice": 2.4,
+ "fx": {
+  "motion": true,
+  "text": true,
+  "enhance": true
+ },
+ "scenes": [
+  {
+   "label": "再生",
+   "headline": "骨ごと生えてくる",
+   "lines": [
+    {
+     "text": "ウーパールーパーは、足をなくしても、骨ごと元どおりに生えてくる生き物です。",
+     "quote": true
+    }
+   ]
+  },
+  {
+   "label": "ブーム",
+   "headline": "1985年の大ブーム",
+   "lines": [
+    {
+     "text": "1985年、カップ焼きそばのCMに登場して、日本中で大ブームになりました。",
+     "say": "センキューヒャクハチジューゴネン、カップヤキソバノシーエムニトージョーシテ、ニホンジューデダイブームニナリマシタ。"
+    },
+    "ウーパールーパーという名前はそのとき日本で作られたもので、本当の名前はメキシコサンショウウオ。",
+    "メキシコの湖にだけ暮らす、体長25センチほどのサンショウウオの仲間です。"
+   ]
+  },
+  {
+   "label": "再生",
+   "headline": "傷あとも残らない",
+   "lines": [
+    "切られた足は、数週間から数か月で、骨も筋肉も元どおりに生えてきます。",
+    "目や心臓の傷も、脳の一部まで作り直し、治ったあとには傷あとひとつ残りません。",
+    "ほかの個体の目を移植されても、自分の目として働かせてしまうほどです。"
+   ]
+  },
+  {
+   "label": "子ども",
+   "headline": "一生子どものまま",
+   "lines": [
+    "ところがこの生き物、一生、子どもの姿のままなのです。",
+    "首の横のふさふさしたエラは、ふつうなら大人になると消えてしまうもの。",
+    "そのエラをつけた子どもの姿のまま卵を産み、10年から15年生きます。"
+   ]
+  },
+  {
+   "label": "パリ",
+   "headline": "パリの水槽で",
+   "lines": [
+    "1865年の秋、メキシコからパリの博物館に運ばれたウーパールーパーの水槽で、研究者は目を疑いました。",
+    "そこにいたのは、エラのない、見たこともないサンショウウオだったのです。",
+    "水槽で生まれた子どもの何匹かが、突然、陸を歩く大人の姿に変わっていました。"
+   ]
+  },
+  {
+   "label": "研究室",
+   "headline": "世界中の研究室へ",
+   "lines": [
+    {
+     "text": "パリの群れの子孫は、やがてヨーロッパ中の研究室に広がり、いまも世界中で再生の秘密が調べられています。",
+     "say": "パリノムレノシソンワ、ヤガテヨーロッパジューノケンキューシツニヒロガリ、イマモセカイジューデサイセーノヒミツガシラベラレテイマス。"
+    }
+   ]
+  },
+  {
+   "label": "ふるさと",
+   "headline": "ふるさとの湖",
+   "lines": [
+    "ところが、ふるさとの湖では、1998年に1平方キロメートルあたり6000匹いた野生の数が、10年後には100匹にまで減りました。",
+    "2013年には、4か月探し続けても、1匹も見つかりませんでした。",
+    "その1か月後、運河の奥でようやく姿を見せたのは、たった2匹だったのです。"
+   ]
+  }
+ ],
+ "issue": 213,
+ "searches": [
+  "wiki:メキシコサンショウウオ",
+  "video:Axolotl",
+  "video:Ambystoma mexicanum",
+  "web:ウーパールーパー 顔 アップ => a close-up of the face of a pink axolotl with feathery gills",
+  "web:axolotl face close up => a close-up of a pink axolotl face with red feathery gills",
+  "Ambystoma mexicanum => an axolotl underwater",
+  "web:ウーパールーパー 水槽 たくさん => many white and pink axolotls together in an aquarium tank",
+  "web:ウーパールーパー 水族館 => an axolotl in a Japanese aquarium tank",
+  "wiki:ソチミルコ",
+  "web:Xochimilco canals => colourful boats on the green canals of Xochimilco in Mexico City",
+  "web:axolotl limb regeneration => an axolotl leg regrowing after amputation",
+  "web:ウーパールーパー 再生 足 => an axolotl regrowing its leg",
+  "Axolotl regeneration => an axolotl limb regrowing",
+  "web:axolotl front leg toes close up => a close-up of the small front leg and toes of an axolotl",
+  "web:axolotl eye close up => a close-up of the eye of an axolotl",
+  "web:axolotl transparent heart => the beating heart seen through the skin of an axolotl",
+  "web:axolotl gills close up => the feathery red gills of an axolotl in close-up",
+  "Axolotl gills => the feathery gills of an axolotl",
+  "web:ウーパールーパー 卵 => axolotl eggs on a water plant",
+  "Axolotl eggs => axolotl eggs or embryos",
+  "web:axolotl baby larvae => tiny young axolotl larvae",
+  "wiki:Jardin des plantes",
+  "wiki:Auguste Duméril",
+  "web:Jardin des plantes Paris 19th century engraving => a 19th century engraving of the Jardin des Plantes in Paris",
+  "web:metamorphosed axolotl => an adult axolotl that turned into a land salamander without gills",
+  "Ambystoma mexicanum metamorphosed => a metamorphosed axolotl on land",
+  "web:axolotl laboratory research tanks => many axolotls in small tanks in a research laboratory",
+  "web:axolotl scientist laboratory => a scientist holding an axolotl in a laboratory",
+  "web:wild axolotl dark => a dark brown wild-type axolotl",
+  "web:Xochimilco canal water => a quiet canal of Xochimilco with green water and plants",
+  "web:Xochimilco axolotl search net => people searching for axolotls with a net in a canal",
+  "web:ソチミルコ 運河 => a canal of Xochimilco in Mexico",
+  "music:file:stories/media/music/satie-gymnopedie-3.mp3"
+ ]
+}
