@@ -233,7 +233,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [showa-yoroin](showa-yoroin/README.md) | 2 |
 | [sogo-shinji](sogo-shinji/README.md) | 8 |
 | [sony](sony/README.md) | 9 |
-| [space-earth](space-earth/README.md) | 3 |
+| [space-earth](space-earth/README.md) | 4 |
 | [space-telescopes](space-telescopes/README.md) | 1 |
 | [stock-market](stock-market/README.md) | 2 |
 | [sugi-ryotaro](sugi-ryotaro/README.md) | 14 |
@@ -251,6 +251,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [tokugawa-hidetada](tokugawa-hidetada/README.md) | 5 |
 | [tokugawa-iemochi](tokugawa-iemochi/README.md) | 3 |
 | [tokugawa-ieyasu](tokugawa-ieyasu/README.md) | 18 |
+| [tokyo](tokyo/README.md) | 1 |
 | [tokyo-courts](tokyo-courts/README.md) | 5 |
 | [tokyo-dome](tokyo-dome/README.md) | 1 |
 | [tokyo-postwar](tokyo-postwar/README.md) | 1 |
@@ -271,6 +272,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [utsuro-bune](utsuro-bune/README.md) | 4 |
 | [warehouse](warehouse/README.md) | 1 |
 | [watabe-ken](watabe-ken/README.md) | 5 |
+| [weather-extremes](weather-extremes/README.md) | 8 |
 | [xochimilco](xochimilco/README.md) | 3 |
 | [yamanakako](yamanakako/README.md) | 1 |
 | [yamazaki-1582](yamazaki-1582/README.md) | 2 |

@@ -1,8 +1,9 @@
 {
  "title": "もし地球の回転が止まったら",
  "date": "2026-12-14",
- "stage": "find",
+ "stage": "render",
  "issue": 216,
+ "review": "28/28",
  "style": "uchu",
  "kicker": "もしもの宇宙",
  "keywords": [
@@ -240,7 +241,7 @@
      ]
     },
     {
-     "pick": "11-6",
+     "pick": "45-2",
      "note": "巨大な津波",
      "move": "push-in",
      "focus": [
