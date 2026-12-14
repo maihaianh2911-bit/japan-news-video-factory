@@ -182,7 +182,7 @@ list` và `python tools/library.py sheet <chủ đề>` trước khi viết tìm
 | [noto-2024](noto-2024/README.md) | 1 |
 | [oda-nobunaga](oda-nobunaga/README.md) | 18 |
 | [oichi](oichi/README.md) | 1 |
-| [okae-kumiko](okae-kumiko/README.md) | 7 |
+| [okae-kumiko](okae-kumiko/README.md) | 8 |
 | [okae-owada](okae-owada/README.md) | 1 |
 | [okehazama-1560](okehazama-1560/README.md) | 5 |
 | [okinawa](okinawa/README.md) | 10 |

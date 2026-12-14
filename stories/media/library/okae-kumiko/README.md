@@ -13,3 +13,4 @@ video và credits.txt, dòng sau là trang gốc). Ảnh web thuộc bản quy�
 | `portrait-smile.jpg` | Okae Kumiko áo đỏ vòng ngọc trai, cười | 1028×1200 | hochi.news | 2026-12-14-okae-owada |
 | `portrait-laugh.jpg` | Okae Kumiko áo ren trắng, cười | 800×551 | mainichi.jp | 2026-12-14-okae-owada |
 | `kitchen.jpg` | Okae Kumiko áo đỏ cười, nền dụng cụ bếp | 615×751 | thetv.jp | 2026-12-14-okae-owada |
+| `young-smile-bw.jpg` | Okae Kumiko thời trẻ, ảnh trắng đen, cười, tay chống cằm (con gái Miho đăng nhân giỗ 6 năm) | 1220×985 | nishispo.nishinippon.co.jp | 2026-12-14-okae-owada |
