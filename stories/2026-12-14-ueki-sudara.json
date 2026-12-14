@@ -321,14 +321,12 @@
         {
           "pick": "21-2",
           "move": "pull-back",
-          "focus": [
-            0.5,
-            0.3
-          ]
+          "fit": "contain",
+          "depth": false
         }
       ],
       "cut": "fade",
-      "why": "Lùi ra lễ tiễn biệt Ueki năm 2007, ảnh ông trên bàn thờ hoa, khi nói ông ra đi ở tuổi 80."
+      "why": "Lùi ra toàn cảnh lễ tiễn biệt Ueki năm 2007, di ảnh ông trên bàn thờ hoa, khi nói ông ra đi ở tuổi 80."
     },
     {
       "label": "父の教え",
