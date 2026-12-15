@@ -225,8 +225,8 @@ def line_problems(picks, scene, frame, where):
              and not isinstance(pick.get("line"), bool)]
     if not lines:
         return []
-    if frame not in ("xpost", "kiroku", "chiri", *UNCOVERED_STYLES):
-        return [f'{where}: "line" (the line a picture comes in with) is for the "xpost", "kiroku", "chiri" and uncovered channel frames only']
+    if frame not in ("xpost", "2ch", "kiroku", "chiri", *UNCOVERED_STYLES):
+        return [f'{where}: "line" (the line a picture comes in with) is for the "xpost", "2ch", "kiroku", "chiri" and uncovered channel frames only']
     problems = []
     count = len(scene.get("lines") or [])
     for line in lines:
@@ -461,6 +461,12 @@ def validate(data, name=None):
         problems += cut_problems(scene, where)
     if isinstance(data.get("date"), str) and data["date"] >= NEW_RULES:
         problems += reuse_problems(scenes, searches)
+    if (data.get("style") == "2ch" and data.get("stage") == "render"
+            and isinstance(data.get("date"), str) and data["date"] >= "2026-12-15"):
+        missing_2ch = [idx for idx, sc in enumerate(scenes, 1) if isinstance(sc, dict) and not sc.get("photo")]
+        if missing_2ch:
+            problems.append(f'"style": "2ch" requires Irasutoya/scene illustrations ("photo") on every scene '
+                            f'(wall-of-text banned; missing on scene(s) {missing_2ch})')
     return problems
 
 

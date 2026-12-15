@@ -1,0 +1,211 @@
+{
+  "stage": "render",
+  "issue": 235,
+  "review": "11/11",
+  "title": "「行きはよいよい帰りは怖い」童謡『通りゃんせ』に隠された江戸の関所と7歳の子どもの真実",
+  "date": "2026-12-15",
+  "max_seconds": 80,
+  "style": "mukashi",
+  "kicker": "昔ばなし裏録",
+  "masthead": "童謡『通りゃんせ』\n帰りが怖い本当の理由",
+  "keywords": [
+    "通りゃんせ",
+    "帰りは怖い",
+    "川越城",
+    "七つのお祝い",
+    "奉公"
+  ],
+  "pace": {
+    "speed": 1.22,
+    "line_pause": 0.08,
+    "scene_pause": 0.2
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": false,
+    "text": true,
+    "enhance": false
+  },
+  "searches": [
+    "music:file:stories/media/music/satie-gnossienne-1.ogg",
+    "file:stories/media/2026-12-15-tooryanse-ura/washi_warabe_torii.jpg",
+    "file:stories/media/2026-12-15-tooryanse-ura/washi_oyako_shiro.jpg",
+    "file:stories/media/2026-12-15-tooryanse-ura/washi_monban_shirabe.jpg",
+    "file:stories/media/2026-12-15-tooryanse-ura/washi_nanatsu_inori.jpg",
+    "file:stories/media/2026-12-15-tooryanse-ura/washi_houkou_wakare.jpg",
+    "file:stories/media/2026-12-15-tooryanse-ura/washi_haha_hitori.jpg",
+    "Miyoshino Shrine Kawagoe",
+    "三芳野神社",
+    "Kawagoe Castle Honmaru Goten",
+    "Shichi-Go-San ukiyo-e",
+    "川越城 本丸御殿",
+    "file:stories/media/2026-12-15-tooryanse-ura/washi_hook_tooryanse.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.52
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "「行きはよいよい帰りは怖い」\n童謡『通りゃんせ』の謎",
+      "evidence": "伝承童謡：江戸時代から歌い継がれるわらべうた『通りゃんせ』",
+      "lines": [
+        "誰もが子どもの頃に口ずさんだ童謡『通りゃんせ』。お参りに行く歌なのに、なぜ「行きはよいよい、帰りは怖い」と歌われているのでしょうか。"
+      ],
+      "photo": [
+        {
+          "pick": "13-1",
+          "line": 0,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "11-4",
+          "focus": [
+            0.5,
+            0.42
+          ],
+          "move": "push-in"
+        }
+      ]
+    },
+    {
+      "label": "城の中の社",
+      "headline": "お城の敷地の中にあった\n川越の「三芳野神社」",
+      "evidence": "発祥の地とされる神社：埼玉県川越市・川越城内の三芳野神社",
+      "lines": [
+        {
+          "text": "歌詞にある「この子の七つのお祝いに、お札を納めに参ります」は、現在の埼玉県川越市にある三芳野神社への参拝が舞台だと言われています。",
+          "say": "歌詞にある「この子のななつのお祝いに、おふだを納めに参ります」は、現在の埼玉県川越市にあるみよしのじんじゃへの参拝が舞台だと言われています。"
+        },
+        {
+          "text": "実は江戸時代、この神社は「川越城」というお城の敷地の中にあり、町人がお参りするには厳しい警備の門を通らなければなりませんでした。",
+          "say": "実は江戸時代、この神社は「かわごえじょう」というお城の敷地の中にあり、町人がお参りするには厳しい警備の門を通らなければなりませんでした。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "9-6",
+          "line": 0,
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "12-3",
+          "line": 1,
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pan-left"
+        },
+        {
+          "pick": "3-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in"
+        }
+      ]
+    },
+    {
+      "label": "帰りの取調べ",
+      "headline": "入るのは簡単でも\n帰りは城の密偵を疑われた",
+      "evidence": "城門の警備：城内の機密持ち出しを防ぐため帰路を厳重に検問",
+      "lines": [
+        "お参りに入る時は通してもらえても、帰り道ではお城の秘密を探った密偵ではないかと、門番に持ち物から身元まで厳しく調べられたのです。",
+        "少しでも怪しまれればその場で捕らえられ、二度と家へ帰れなくなる恐怖がありました。"
+      ],
+      "photo": [
+        {
+          "pick": "4-1",
+          "line": 0,
+          "focus": [
+            0.5,
+            0.42
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "9-1",
+          "line": 1,
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pull-back"
+        }
+      ]
+    },
+    {
+      "label": "悲しい裏説",
+      "headline": "もう一つの悲しい民俗説\n「7歳までは神のうち」と奉公",
+      "evidence": "民俗伝承：飢饉の時代における「七つまでは神のうち」と口減らし",
+      "lines": [
+        {
+          "text": "さらに民俗学では、もう一つ切ない背景も語られています。医療の乏しい昔は「七つまでは神のうち」と言われ、7歳まで生き延びること自体が奇跡でした。",
+          "say": "さらに民俗学では、もう一つ切ない背景も語られています。医療の乏しい昔は「ななつまでは神のうち」と言われ、7歳まで生き延びること自体が奇跡でした。"
+        },
+        "また飢饉で貧しい村では、7歳のお祝いで晴れ着を着せて神社へ向かい、そのまま子どもを奉公へ出して別れる親もいたと伝えられています。"
+      ],
+      "photo": [
+        {
+          "pick": "5-1",
+          "line": 0,
+          "focus": [
+            0.5,
+            0.42
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "6-1",
+          "line": 1,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pull-back"
+        }
+      ]
+    },
+    {
+      "label": "帰り道",
+      "headline": "行きは親子で手を繋ぎ\n帰りは親ひとりきりの道",
+      "evidence": "現在：川越・三芳野神社の参道には『通りゃんせ』発祥の碑が残る",
+      "lines": [
+        "行きは我が子と手を繋いで歩けても、帰りは親がたった一人で涙をこらえて帰らなければならないから「帰りは怖い」。",
+        "何気なく遊んでいた歌の裏には、我が子の無事を祈り続けた昔の親たちの深い愛情と悲しみが刻まれています。"
+      ],
+      "photo": [
+        {
+          "pick": "7-1",
+          "line": 0,
+          "focus": [
+            0.5,
+            0.48
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "9-7",
+          "line": 1,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in"
+        }
+      ]
+    }
+  ]
+}

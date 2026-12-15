@@ -196,9 +196,27 @@ class StageNeon:
     def composite_onto(self, stage: Image.Image, wide_blur=15, tight_blur=4.5) -> Image.Image:
         if self.alpha <= 0.01:
             return stage
-        stage = Image.alpha_composite(stage, fast_bloom_stage(self.aura, wide_blur, tight_blur))
-        core1x = self.core2x.resize((W, SH), Image.Resampling.BILINEAR)
-        return Image.alpha_composite(stage, core1x)
+        bb = self.aura.getbbox()
+        if not bb:
+            return stage
+        pad = 42
+        x0 = max(0, (bb[0] - pad) & ~1)
+        y0 = max(0, (bb[1] - pad) & ~1)
+        x1 = min(W, ((bb[2] + pad + 1) & ~1))
+        y1 = min(SH, ((bb[3] + pad + 1) & ~1))
+        bw, bh = x1 - x0, y1 - y0
+        if bw <= 4 or bh <= 4:
+            return stage
+        sub_aura = self.aura.crop((x0, y0, x1, y1))
+        sw, sh = max(2, bw // 3), max(2, bh // 3)
+        small = sub_aura.resize((sw, sh), Image.Resampling.BILINEAR)
+        w_im = small.filter(ImageFilter.GaussianBlur(radius=max(1.0, wide_blur / 3.0))).resize((bw, bh), Image.Resampling.BILINEAR)
+        t_im = small.filter(ImageFilter.GaussianBlur(radius=max(0.7, tight_blur / 3.0))).resize((bw, bh), Image.Resampling.BILINEAR)
+        bloom = Image.alpha_composite(w_im, t_im)
+        core1x = self.core2x.crop((x0 * 2, y0 * 2, x1 * 2, y1 * 2)).resize((bw, bh), Image.Resampling.BILINEAR)
+        patch = Image.alpha_composite(bloom, core1x)
+        stage.alpha_composite(patch, (x0, y0))
+        return stage
 
 
 def draw_speech_pill(stage: Image.Image, cx: float, cy: float, text: str,
@@ -611,22 +629,19 @@ def _char_colors(row: str, keywords: tuple) -> list[tuple[int, int, int]]:
     return cols
 
 
-def assemble_neon_frame(stage: Image.Image, masthead: str, caption_text: str, keywords: tuple,
-                        reveal_share: float = 1.0) -> Image.Image:
+@lru_cache(maxsize=4)
+def _base_full_rgb(masthead: str) -> Image.Image:
     full = Image.new("RGBA", (W, H), (0, 0, 0, 255))
-    full.paste(stage, (0, STAGE_TOP))
-    top_layer = _top_title_layer(masthead)
-    full.alpha_composite(top_layer, (0, 0))
+    full.alpha_composite(_top_title_layer(masthead), (0, 0))
+    return full.convert("RGB")
 
-    rows = _wrap_neon_subtitle(caption_text)
-    if not rows:
-        return full.convert("RGB")
 
+def _paint_sub_rgb(rows: tuple[str, ...], keywords: tuple, reveal_share: float) -> Image.Image:
     total_chars = sum(len(r) for r in rows)
     revealed = clamp(reveal_share) * total_chars if reveal_share < 0.999 else float(total_chars + 4)
 
-    sub_layer = Image.new("RGBA", (W, H - STAGE_BOT), (0, 0, 0, 0))
-    d = ImageDraw.Draw(sub_layer, "RGBA")
+    sub_layer = Image.new("RGB", (W, H - STAGE_BOT), (0, 0, 0))
+    d = ImageDraw.Draw(sub_layer)
     size = 48
     while size > 36 and max(d.textlength(r, font=font_sans_reg(size)) for r in rows) > 980:
         size -= 2
@@ -646,15 +661,36 @@ def assemble_neon_frame(stage: Image.Image, masthead: str, caption_text: str, ke
             if alpha > 0.01:
                 ez = ease(alpha)
                 dy = round(4.0 * (1.0 - ez))
-                a_int = int(255 * ez)
-                s_int = int(130 * ez)
-                d.text((cx + cw / 2, y + dy), ch, font=fs, fill=(*rgb, a_int), anchor="mm",
-                       stroke_width=1, stroke_fill=(*rgb, s_int))
+                cr = int(rgb[0] * ez)
+                cg = int(rgb[1] * ez)
+                cb = int(rgb[2] * ez)
+                sr = int(rgb[0] * 0.51 * ez)
+                sg = int(rgb[1] * 0.51 * ez)
+                sb = int(rgb[2] * 0.51 * ez)
+                d.text((cx + cw / 2, y + dy), ch, font=fs, fill=(cr, cg, cb), anchor="mm",
+                       stroke_width=1, stroke_fill=(sr, sg, sb))
             cx += cw
             g_idx += 1
+    return sub_layer
 
-    full.alpha_composite(sub_layer, (0, STAGE_BOT))
-    return full.convert("RGB")
+
+@lru_cache(maxsize=64)
+def _cached_full_sub_rgb(rows: tuple[str, ...], keywords: tuple) -> Image.Image:
+    return _paint_sub_rgb(rows, keywords, 1.0)
+
+
+def assemble_neon_frame(stage: Image.Image, masthead: str, caption_text: str, keywords: tuple,
+                        reveal_share: float = 1.0) -> Image.Image:
+    full = _base_full_rgb(masthead).copy()
+    full.paste(stage.convert("RGB") if stage.mode != "RGB" else stage, (0, STAGE_TOP))
+
+    rows = tuple(_wrap_neon_subtitle(caption_text))
+    if not rows:
+        return full
+
+    sub_rgb = _cached_full_sub_rgb(rows, keywords) if reveal_share >= 0.999 else _paint_sub_rgb(rows, keywords, reveal_share)
+    full.paste(sub_rgb, (0, STAGE_BOT))
+    return full
 
 
 def _build_stage_segments(beats, release, intervals, captions) -> list[dict]:

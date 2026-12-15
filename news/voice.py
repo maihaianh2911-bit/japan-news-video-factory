@@ -147,34 +147,66 @@ def request(path, *, params=None, data=None):
 SPEAKER, STYLE = "青山龍星", "ノーマル"   # the one voice of every channel; a story's "speaker" is ignored
 
 
+ROLE_FEMALE_LEAD = ("イッチ", "スレ主", "投稿者", "主", "嫁", "妹", "妻", "娘", "私")
+ROLE_FEMALE_SHARP = ("義母", "姑", "トメ", "兄嫁", "義姉", "義妹", "姉", "母", "ママ友")
+ROLE_MALE_REL = ("兄", "長男", "夫", "旦那", "義父", "弟", "父", "上司", "社長")
+ROLE_CROWD = ("スレ民", "名無し", "名無しさん", "住民", "コメント")
+
+
+def role_voice(who: str = "") -> tuple[str, str]:
+    """Distinct Japanese VOICEVOX voices per speaker role on Channel 12 ('2ch')."""
+    w = (who or "").strip()
+    if not w:
+        return SPEAKER, STYLE
+    if any(k in w for k in ROLE_FEMALE_SHARP):
+        return "四国めたん", "ツンツン"
+    if any(k in w for k in ROLE_MALE_REL):
+        return "玄野武宏", "ノーマル"
+    if any(k in w for k in ROLE_CROWD):
+        return "剣崎雌雄", "ノーマル"
+    if any(k in w for k in ROLE_FEMALE_LEAD):
+        return "No.7", "アナウンス"
+    return "冥鳴ひまり", "ノーマル"
+
+
 def voice_name(choice=""):
-    """(name, style) of the voice: always 青山龍星/ノーマル, whatever the story or a scene names. The owner, 27/11/2026:
-    "Ép tất cả các kênh quay về giọng nhật cũ, k đổi lung tung nữa, giọng nam cũ của kênh hoàng gia nhật ấy" (the
-    voices tried on 25–26/11/2026 were turned down one after the other): a `"speaker"` key left in a story is not
-    read, so no video can come out in another voice (`python -m news.custom` warns of the key)."""
+    """(name, style) of the voice: always 青山龍星/ノーマル on single-narrator channels."""
     return SPEAKER, STYLE
 
 
-def voice_credit(choice="", others=()):
+def voice_credit(choice="", others=(), beats=(), multi_voice=False):
     """The credit VOICEVOX asks for, on screen and in credits.txt: "VOICEVOX:<name>" (each voice once)."""
     names = []
     for one in (choice, *others):
         name = voice_name(one)[0]
         if name not in names:
             names.append(name)
+    if multi_voice and beats:
+        for beat in beats:
+            for idx in range(len(beat.lines)):
+                info = beat.posts[idx] if getattr(beat, "posts", ()) and idx < len(beat.posts) else None
+                rname = role_voice(info[0] if info else "")[0]
+                if rname not in names:
+                    names.append(rname)
     return "、".join(f"VOICEVOX:{name}" for name in names)
+
+
+def speaker_id_for(name: str, wanted: str, speakers_cache=None) -> int:
+    speakers = speakers_cache if speakers_cache is not None else json.loads(request("/speakers"))
+    found = next((style["id"] for speaker in speakers if speaker["name"] == name
+                  for style in speaker["styles"] if style["name"] == wanted), None)
+    if found is None:
+        found = next((speaker["styles"][0]["id"] for speaker in speakers if speaker["name"] == name and speaker.get("styles")), None)
+    if found is None:
+        available = ", ".join(f"{speaker['name']}/{style['name']}" for speaker in speakers for style in speaker["styles"])
+        raise RuntimeError(f"VOICEVOX voice {name}/{wanted} not found in this engine. Available: {available}")
+    return found
 
 
 def speaker_id(choice=""):
     """The engine's id of the one voice (`voice_name`: `choice` is not read)."""
     name, wanted = voice_name(choice)
-    speakers = json.loads(request("/speakers"))
-    found = next((style["id"] for speaker in speakers if speaker["name"] == name
-                  for style in speaker["styles"] if style["name"] == wanted), None)
-    if found is None:
-        available = ", ".join(f"{speaker['name']}/{style['name']}" for speaker in speakers for style in speaker["styles"])
-        raise RuntimeError(f"VOICEVOX voice {name}/{wanted} not found in this engine. Available: {available}")
-    return found
+    return speaker_id_for(name, wanted)
 
 
 SOURCE_LOUDNESS = -17   # LUFS: a line of the source's own sound stands as loud as the voice (about -16 before the mix)
@@ -248,17 +280,28 @@ def fallback_spoken_times(text, query, duration):
 
 
 def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, exact=False, speaker_choice="",
-              warm=False):
+              warm=False, multi_voice=False):
     """The voice of every line, one after the other, with `line_pause` seconds of silence after each line (a quote
     also gets one before it and a longer one after it) and `scene_pause` more at the end of each scene.
     `exact` ("fx": text): a caption starts when the voice reaches it, not at its share of the characters.
-    `warm` ("neon" style): slightly deeper, calmer late-night baritone warmth (`pitchScale=-0.015`)."""
+    `warm` ("neon" style): slightly deeper, calmer late-night baritone warmth (`pitchScale=-0.015`).
+    `multi_voice` ("2ch" style): distinct male/female VOICEVOX voices per character `who`."""
     ids = {}
+    speakers_list = None
 
-    def voice_of(beat):   # the one voice for every scene, asked of the engine once
-        if "id" not in ids:
-            ids["id"] = speaker_id()
-        return ids["id"]
+    def line_voice_id(beat, index: int) -> int:
+        nonlocal speakers_list
+        if not multi_voice:
+            if "default" not in ids:
+                ids["default"] = speaker_id()
+            return ids["default"]
+        info = beat.posts[index] if getattr(beat, "posts", ()) and index < len(beat.posts) else None
+        v_key = role_voice(info[0] if info else "")
+        if v_key not in ids:
+            if speakers_list is None:
+                speakers_list = json.loads(request("/speakers"))
+            ids[v_key] = speaker_id_for(v_key[0], v_key[1], speakers_list)
+        return ids[v_key]
 
     captions = []
     intervals = []
@@ -275,8 +318,8 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
 
         for beat in beats:
             start = position
-            speaker = voice_of(beat)
             for index, line in enumerate(beat.lines):
+                speaker = line_voice_id(beat, index)
                 if index in beat.quotes and index:
                     silence(line_pause)
                 chunks = caption_chunks(line)

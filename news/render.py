@@ -3179,7 +3179,7 @@ class Scene:
         of the video stays at most HOOK_SECONDS and the others share the rest (owner, 21/11/2026: "ảnh hook đầu
         không quá 5s")."""
         count, total = len(self.photos), self.end - self.start
-        if style.kiroku and any(photo.line > 0 for photo in self.photos[1:]):
+        if (style.kiroku or style.talk == "2ch" or style.meiga) and any(photo.line > 0 for photo in self.photos[1:]):
             # "kiroku": a picture that names its line ("line") comes in as the voice reaches that line (a map, a
             # figure drawn in code starts with the words it shows); the pictures between two such share the time
             marks = [(0, 0.0)]
@@ -4550,7 +4550,7 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
         board.setup(release, photos)
         photos = {} if style.talk == "xpost" else photos   # "xpost" draws its pictures itself, in its card
     scenes = scenes_for(beats, release, photos, demo, intervals)
-    if style.kiroku and sum(len(caption_chunks(line)) for beat in beats for line in beat.lines) == len(captions):
+    if (style.kiroku or style.talk == "2ch" or style.meiga) and sum(len(caption_chunks(line)) for beat in beats for line in beat.lines) == len(captions):
         number = 0   # the summary's cards come in with their lines: when each line starts
         for scene, beat in zip(scenes, beats):
             scene.line_starts = []

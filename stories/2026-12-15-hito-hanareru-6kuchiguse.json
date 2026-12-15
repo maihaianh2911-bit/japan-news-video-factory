@@ -1,0 +1,174 @@
+{
+  "stage": "script",
+  "issue": 242,
+  "title": "歳を重ねるほど、周りから人が離れていく6つの口癖",
+  "date": "2026-12-15",
+  "max_seconds": 80,
+  "style": "neon",
+  "kicker": "人間心理",
+  "masthead": "歳を重ねるほど、\n人が離れていく6つの口癖",
+  "keywords": [
+    "口癖",
+    "本音",
+    "押しつけ",
+    "信頼",
+    "否定",
+    "そうだったんだね"
+  ],
+  "pace": {
+    "speed": 1.06,
+    "line_pause": 0.26,
+    "scene_pause": 0.42
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/satie-gymnopedie-3.mp3"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.48
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "neon": {
+        "act": "crossed_bubble",
+        "bg": "#1a0a16",
+        "keyword": "口癖",
+        "strike": false
+      },
+      "lines": [
+        "歳を重ねるほど、周りから人が離れていく6つの口癖。"
+      ]
+    },
+    {
+      "label": "1と2",
+      "neon": [
+        {
+          "from_line": 0,
+          "split_line": 1,
+          "act": "house_compare",
+          "bg": "#151226",
+          "keyword": "昔自慢",
+          "pill": "昔はもっと大変だ",
+          "strike": true
+        },
+        {
+          "from_line": 2,
+          "split_line": 3,
+          "act": "blocks_shatter",
+          "bg": "#1b140d",
+          "keyword": "押しつけ",
+          "pill": "あなたのためよ",
+          "strike": true
+        }
+      ],
+      "lines": [
+        "「昔はもっと大変だった」は、言わないでおこう。",
+        "苦労を比べられた瞬間、相手は二度と本音を話さなくなる。",
+        "「あなたのためを思って言ってるの」は、言わないでおこう。",
+        "優しさの形をした押しつけほど、人を息苦しくさせるものはない。"
+      ]
+    },
+    {
+      "label": "3と4",
+      "neon": [
+        {
+          "from_line": 0,
+          "split_line": 1,
+          "act": "closed_door",
+          "bg": "#0a1622",
+          "keyword": "もう歳だ",
+          "pill": "どうせ歳だから",
+          "strike": true
+        },
+        {
+          "from_line": 2,
+          "split_line": 3,
+          "act": "wall_drift",
+          "bg": "#1a1109",
+          "keyword": "追い打ち",
+          "pill": "だから言ったでしょ",
+          "strike": true
+        }
+      ],
+      "lines": [
+        "「どうせもう歳だから」は、言わないでおこう。",
+        "人が老いるのは年齢じゃない。素直さを止めた瞬間からだ。",
+        "「だから言ったじゃない」は、言わないでおこう。",
+        "落ち込んでいる人に正論をぶつけても、信頼が消えていくだけだ。"
+      ]
+    },
+    {
+      "label": "5と6",
+      "neon": [
+        {
+          "from_line": 0,
+          "split_line": 1,
+          "act": "locked_chest",
+          "bg": "#1e0d14",
+          "keyword": "でも・だって",
+          "pill": "でもさ…",
+          "strike": true
+        },
+        {
+          "from_line": 2,
+          "split_line": 4,
+          "act": "silent_rain",
+          "bg": "#081420",
+          "keyword": "どうせ私",
+          "pill": "どうせ私なんて",
+          "strike": true
+        }
+      ],
+      "lines": [
+        "「でも」「だって」から話し始めるのは、やめておこう。",
+        "最初の一言で否定された会話は、話し合いではなく戦いになる。",
+        "そして、最後にひとつ。",
+        "「私なんて、どうせ誰も気にしてない」は、言わないでおこう。",
+        "試すような言葉は、一番近くにいる人の優しさを削り取ってしまう。"
+      ]
+    },
+    {
+      "label": "結末",
+      "neon": [
+        {
+          "from_line": 0,
+          "split_line": 1,
+          "act": "spotlight_others",
+          "bg": "#120c20",
+          "keyword": "心の裏返し",
+          "strike": false
+        },
+        {
+          "from_line": 2,
+          "split_line": 2,
+          "act": "thaw_bridge",
+          "bg": "#0b1c18",
+          "keyword": "受け止める",
+          "strike": false
+        },
+        {
+          "from_line": 3,
+          "split_line": 3,
+          "act": "warm_thankyou",
+          "bg": "#1c1308",
+          "keyword": "うなずく",
+          "pill": "そうだったんだね",
+          "strike": false
+        }
+      ],
+      "lines": [
+        "気づいただろうか。",
+        "6つとも、本当は「寂しい」「認めてほしい」という心の裏返しから出る言葉だ。",
+        "人が集まる人は、話が上手い人じゃない。相手の言葉をそのまま受け止められる人だ。",
+        "だから今日は、「でも」と言いそうになったら、「そうだったんだね」と一度だけうなずいてみよう。"
+      ]
+    }
+  ]
+}

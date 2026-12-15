@@ -13,13 +13,14 @@ Tiêu đề mỗi bảng ghi số kênh của nó: `python tools/video_issue.py 
 
 ## Các bảng kênh vận hành (chốt 14/12/2026)
 
-### Kênh 2 — Khoa học Vũ trụ & Trái Đất (từ 14/12/2026) (1 video)
+### Kênh 2 — Khoa học Vũ trụ & Trái Đất (từ 14/12/2026) (2 video)
 
 Vũ trụ, tàu thăm dò, hành tinh & thiên văn kỳ thú (`宇宙と地球の衝撃科学`), khung `kagaku`: video `.mp4` (`video:nasa:...`) & ảnh 4K Public Domain (`nasa:...`, ESO) lộ 100% không khung che + dải thông số mảnh sát đáy. Đọc thêm bảng `Khoa học vũ trụ — trước là Kênh 4 (ĐÃ DỪNG)` bên dưới để không lặp đề tài.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 14/12/2026 | 昭和52年に旅立った「ボイジャー1号」が人類初の“1光日”の彼方で起こした奇跡 | Tàu Voyager 1 phóng năm Shōwa 52 chạm cột mốc 1 ngày ánh sáng (25,9 tỷ km), phục hồi tín hiệu kỳ diệu tháng 12/2026 và mang đĩa vàng ghi tiếng sáo Shakuhachi cùng lời chào tiếng Nhật bay mãi giữa vũ trụ | #225 | `2026-12-14-voyager-1koujitsu` |
+| 15/12/2026 | 土星の氷の衛星「エンケラドゥス」から宇宙へ噴き出す“巨大な海の柱”と生命の証拠 | Vệ tinh băng Enceladus của Sao Thổ phun cột nước biển khổng lồ vào vũ trụ, nhóm ĐH Tokyo chứng minh mạch nước nóng >90°C dưới đáy biển và phát hiện phốt-pho nồng độ cao cho sự sống | #233 | `2026-12-15-enceladus-umi` |
 
 ### Kênh 3 — Sao Nhật A (ĐÃ DỪNG 14/12/2026 — kênh đã nghỉ hẳn, ngoài Beta, không ghi video mới vào đây) (2 video)
 
@@ -30,13 +31,14 @@ Chỉ giữ lại để tra chống trùng cho Kênh 1 (`昭和の物語`).
 | 13/12/2026 | 梅宮辰夫と娘アンナ、父の墓前の結婚報告 | Umemiya Tatsuo cả đời phản đối người yêu của con gái ("Haga là cây cầu mục"), mất năm 2019 khi hai bố con chưa làm hòa; 2024 Anna ung thư vú giai đoạn 3, ra mộ bố ngày giỗ; 2025 cưới người chồng sau 10 ngày quen và dẫn anh ra mộ bố báo hỷ (kịch bản chủ kênh viết, ảnh tự tìm) | #211 | `2026-12-13-umemiya-anna` |
 | 14/12/2026 | 岡江久美子さんが亡くなって6年、夫・大和田獏の今 | 6 năm sau khi Okae Kumiko mất vì Covid (4/2020): tin nhắn cuối "非常に不安だ", Owada Baku chỉ được nhìn mặt vợ qua lớp nhựa trong ("お前は、死んでもきれいだな"), ôm tro cốt vợ về nhà; 2023 nói "深い穴"; nay 75 tuổi đứng bếp thay vợ, đăng món ăn lên Instagram (kịch bản Claude viết, chủ kênh duyệt, ảnh tự tìm) | #215 | `2026-12-14-okae-owada` |
 
-### Kênh 4 — 昭和の物語 (từ tối 14/12/2026 — chuyển mảng Sao & Danh nhân Shōwa từ Kênh 1 sang) (1 video)
+### Kênh 4 — 昭和の物語 (từ tối 14/12/2026 — chuyển mảng Sao & Danh nhân Shōwa từ Kênh 1 sang) (2 video)
 
 Tình nghĩa vợ chồng, gia đình của Sao giải trí Shōwa và chuyện thật của Danh nhân dân sự Minh Trị – Shōwa (`昭和の物語`), khung `magazine`, nhạc sáo chủ kênh. Trước khi viết, đọc cả bảng `Kênh 3 (ĐÃ DỪNG)`, `Chuyện đời sao Nhật (ĐÃ DỪNG)`, `Người nổi tiếng B (ĐÃ DỪNG)`, `Doanh nhân (ĐÃ DỪNG)` và 2 bài sao Shōwa đã làm ở bảng Kênh 1 (#201 Ishihara Yujiro, #214 Ueki Hitoshi) để không trùng chuyện.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 14/12/2026 | 「骨にしてから世間に知らせろ」寅さん・渥美清が妻に託した最後の願い | Atsumi Kiyoshi (Tora-san) giấu bệnh ung thư đóng trọn tập 48, dặn vợ Masako hỏa táng thành tro cốt rồi mới báo tin sau 3 ngày, bia mộ ở Shinjuku chỉ khắc tên thật Tadokoro Yasuo | #218 | `2026-12-14-atsumi-kiyoshi` |
+| 15/12/2026 | 48歳で全財産を失い、裏庭の小屋から世界中の食卓を変えた安藤百福の執念 | Andō Momofuku trắng tay ở tuổi 48, dựng căn chòi gỗ 3 tsubo sau vườn nhà ở Ikeda thức trắng 1 năm phát minh mì ăn liền Chicken Ramen từ chảo tempura của vợ, 61 tuổi tạo Cup Noodles và 95 tuổi làm mì vũ trụ | #234 | `2026-12-15-ando-momofuku` |
 
 #### Khoa học vũ trụ — trước là Kênh 4 (ĐÃ DỪNG 14/12/2026, không ghi video mới vào đây) (3 video)
 
@@ -48,15 +50,16 @@ Bản thử đã làm (không lặp lại): `2026-12-11-thu-uchu-taiyo-nashi` (T
 | 13/12/2026 | もし宇宙服を着て木星に飛び込んだら | Nhảy vào sao Mộc trong bộ đồ phi hành gia: mây amoniac, sét, hydro kim loại lỏng | #207 | `2026-12-13-mokusei-dive` |
 | 14/12/2026 | もし地球の回転が止まったら | Nếu Trái Đất ngừng quay: gió vượt tốc độ âm thanh, một ngày dài một năm, biển dồn về hai cực | #216 | `2026-12-14-jiten-teishi` |
 
-### Kênh 5 — Cổ tích & Truyền thuyết (từ 14/12/2026) (1 video)
+### Kênh 5 — Cổ tích & Truyền thuyết (từ 14/12/2026) (2 video)
 
 Góc khuất đồng dao Nhật, cổ tích bản gốc & truyền thuyết dân gian (`昔ばなし・童謡と奇談の裏の顔`), khung `mukashi`, dấu `昔ばなし裏録`: ~70% tranh màu nước mực Tàu giấy Washi cổ (bật `depth` 3D) + ~30% tranh khắc/sách cổ bảo tàng không khung che.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 14/12/2026 | 「そなたの首をチョンと切るぞ」童謡『てるてる坊主』から消された3番の歌詞と本当の由来 | Lời 3 bị xóa khỏi sách giáo khoa của đồng dao Teru Teru Bōzu (1921), truyền thuyết nhà sư cầu nắng và lý do không được vẽ mặt búp bê cầu nắng từ đầu | #226 | `2026-12-14-teruteru-bozu-3ban` |
+| 15/12/2026 | 「行きはよいよい帰りは怖い」童謡『通りゃんせ』に隠された江戸の関所と7歳の子どもの真実 | Bí ẩn câu hát 'Lúc đi dễ dàng, lúc về đáng sợ' trong đồng dao Tōryanse: đền Miyoshino nằm trong thành Kawagoe bị lính gác xét hỏi mật thám lượt về và nỗi đau cha mẹ nghèo gửi con 7 tuổi đi ở đợ | #235 | `2026-12-15-tooryanse-ura` |
 
-### Kênh 6 — Thế chiến 2 (từ 8/12/2026; nâng cấp 14/12/2026) (5 video)
+### Kênh 6 — Thế chiến 2 (từ 8/12/2026; nâng cấp 14/12/2026) (6 video)
 
 Hồ sơ góc khuất Thế chiến 2 & Thời Shōwa (`1930–1975`), nhịp nhanh gọn `62–66 giây`, mở hình tư liệu ngay từ `0.0s` (không để bìa đen tĩnh 5 giây): phim tư liệu Public Domain (`video:` Commons / US National Archives) + bản đồ chiến sự (`tools/kiroku_zu.py`) + ảnh tư liệu thật, khung `kiroku`. Một sự kiện chỉ kể một lần.
 
@@ -67,59 +70,66 @@ Hồ sơ góc khuất Thế chiến 2 & Thời Shōwa (`1930–1975`), nhịp nh
 | 13/12/2026 | 八甲田雪中行軍：なぜ199人が死に、もう一隊は全員生還したのか | Hành quân trên tuyết Hakkōda 1/1902: 199 người chết ở đội Aomori, đội Hirosaki về đủ cả | #210 | `2026-12-13-hakkoda-setchu` |
 | 14/12/2026 | ミッドウェー海戦：日本海軍はなぜ1日で空母4隻を失ったのか | Trận Midway 6/1942: bức điện giả 'AF thiếu nước ngọt', Nhật mất 4 tàu sân bay trong một ngày | #212 | `2026-12-14-midway` |
 | 14/12/2026 | 原爆投下の第一候補だった「京都」を、土壇場でリストから消させた男の正体 | Bộ trưởng Chiến tranh Mỹ Henry Stimson 3 lần bác bỏ danh sách mục tiêu và thuyết phục Tổng thống Truman gạch tên Kyoto khỏi mục tiêu ném bom nguyên tử số 1 chỉ 12 ngày trước Hiroshima | #220 | `2026-12-14-kyoto-genbaku-kaihi` |
+| 15/12/2026 | 5200人を1人も死なせずに救出した太平洋戦争の奇跡「キスカ島撤退作戦」と木村昌福の決断 | Chiến dịch rút quân kỳ diệu khỏi đảo Kiska (7/1943): Chuẩn đô đốc Kimura Masatomi dám quay đầu chờ sương mù, cho lính vứt súng xuống biển đón trọn 5.183 người trong 55 phút không tốn 1 mạng trước 34.000 quân Đồng minh | #236 | `2026-12-15-kiska-kiseki` |
 
-### Kênh 7 — Tiền bạc & Chế độ (từ 14/12/2026) (1 video)
+### Kênh 7 — Tiền bạc & Chế độ (từ 14/12/2026) (2 video)
 
 Lương hưu `年金`, trợ cấp nhà nước không tự nộp đơn là mất & luật giấy tờ Nhật (`損しないお金と制度`), khung `okane`: ảnh tiền yên / sổ hưu trí / giấy tờ thật + Video B-roll lộ 100% không khung che + dải tóm tắt mảnh sát đáy.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 14/12/2026 | 役所は教えてくれない…申請しないと1円ももらえない国のお金4選 | 4 khoản tiền nhà nước không tự đi nộp đơn là mất trắng 0 yên: 高年齢求職者給付金 (tối đa ~37 vạn), 葬祭費・埋葬料 (3–7 vạn), 介護住宅改修費助成 (tối đa 18 vạn, bắt buộc nộp trước khi thi công), 高額介護合算療養費 | #227 | `2026-12-14-shinsei-okane-4sen` |
+| 15/12/2026 | 良かれと思ってやると大損…親が亡くなった直後に絶対やってはいけないNG手続き4選 | 4 thủ tục cấm kỵ ngay sau khi cha mẹ qua đời dễ mất tiền oan hoặc gánh nợ: tự rút tiền tài khoản bị tính là 単純承認 mất quyền từ chối thừa kế, bỏ quên 未支給年金 ở 年金事務所, vứt sớm giấy tờ bảo hiểm và quên hủy thẻ/thuê bao | #237 | `2026-12-15-oya-souzoku-ng4sen` |
 
-### Kênh 8 — Giai thoại Edo – Chiến Quốc (từ 14/12/2026, chuyển về repo news) (1 video)
+### Kênh 8 — Giai thoại Edo – Chiến Quốc (từ 14/12/2026, chuyển về repo news) (2 video)
 
 Sự thật rùng mình, hình phạt, luật ngầm & đời sống thời Edo – Chiến Quốc: tranh khắc gỗ `浮世絵・絵巻` thật (`jps:`, `wiki:`), ảnh bảo tàng/di tích, bản đồ `tools/kiroku_zu.py`, và tranh AI cùng nét khắc gỗ/giấy washi bù cảnh thiếu; khung `edo`. Đọc thêm bảng `Đấu trí thời Sengoku (ĐÃ DỪNG)` và `Đời sống thời Edo (ĐÃ DỪNG)` bên dưới để không trùng đề tài. (Trước 14/12/2026 kênh 8 ở repo remix đã làm: `curie-tokkyo` #59, `hepburn-unicef` #60, `kodokushi-genba` #58 — đã dừng).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 14/12/2026 | 死刑を免れたはずの罪人が泣いて震えた、江戸の「島流し」の過酷すぎる真実 | Sự thật tàn khốc của hình phạt lưu đày ra đảo (島流し) thời Edo khiến tội nhân khóc xin xử tử: cắt đứt hộ tịch, không cấp lương thực, hải lưu Kuroshio giam cầm hơn 20 năm và những bia mộ tròn hướng về Edo trên đảo Hachijō-jima | #221 | `2026-12-14-edo-shimanagashi` |
+| 15/12/2026 | なぜ男ではなく「江戸から出る女性」ばかりが髪の中まで調べられたのか？箱根関所の恐るべき真実 | Sự thật trạm kiểm soát Hakone thời Edo ('Nhập súng, xuất nữ'): chế độ con tin vợ con lãnh chúa, giấy thông hành 女手形 ghi từng nốt ruồi và bà giám thị 人見女 bắt xõa tóc xét hỏi phụ nữ rời Edo | #238 | `2026-12-15-edo-sekisho-deonna` |
 
-### Kênh 9 — Thực phẩm & Sức khỏe (từ 14/12/2026) (1 video)
+### Kênh 9 — Thực phẩm & Sức khỏe (từ 14/12/2026) (2 video)
 
 Soi nhãn thực phẩm siêu thị, phụ gia & ăn đúng sống thọ tuổi 40+ (`食と健康の裏知識`), khung `shoku`: ~50% Video B-roll thực phẩm tươi sáng + ~50% ảnh hàng Nhật thật + dải `原材料チェック` sát đáy (nêu danh mục chung, không bêu tên thương hiệu).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 14/12/2026 | 健康にいいと思って買いがち…実はほぼ油と添加物で出来ているスーパーの食品4選 | 4 thực phẩm siêu thị tưởng lành mạnh nhưng chủ yếu là dầu thực vật/đường/phụ gia & cách đọc nhãn mặt sau: コーヒーフレッシュ (0% sữa), カニカマ giá rẻ, 準チョコレート, みりん風調味料 | #228 | `2026-12-14-super-shokuhin-4sen` |
+| 15/12/2026 | 健康のために毎朝食べているのに…実は“糖分・塩分・添加物”が多すぎる要注意な朝食4選 | 4 món ăn sáng tưởng lành mạnh nhưng nhiều đường, muối và phụ gia cần lưu ý: granola tẩm đường/dầu thực vật, sữa chua uống có đường, xúc xích/giăm bông giá rẻ (nên chọn 無塩せき hoặc chần nước sôi) và ăn độc 1 chiếc bánh ngọt 菓子パン | #239 | `2026-12-15-choushoku-ng-4sen` |
 
-### Kênh 10 — Đền chùa & Lễ nghi Nhật (từ 14/12/2026) (1 video)
+### Kênh 10 — Đền chùa & Lễ nghi Nhật (từ 14/12/2026) (2 video)
 
 Phép tắc đi lễ đền Thần đạo, tâm linh & phong tục truyền thống Nhật (`神社・風習と日本の禁忌`), khung `jinja`: ảnh 4K & Video B-roll đền chùa Nhật lộ 100% không khung che + chữ Mincho sơn son thếp vàng + dải quy tắc mảnh sát đáy.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 14/12/2026 | 良かれと思ってやりがち…実は神様に失礼になる神社参拝のNG行動4選 | 4 điều kiêng kỵ khi đi lễ đền Thần đạo: đi giữa lối 正中, ném đồng xu お賽銭 từ xa, ngậm trực tiếp gáo nước 手水舎 và chỉ cầu xin cá nhân mà không xưng tên cảm tạ trước | #229 | `2026-12-14-jinja-ng-sahou` |
+| 15/12/2026 | 古いお守りをそのままにしていませんか？実は神様に失礼になる「お守り・御札」のNGな扱い方4選 | 4 điều kiêng kỵ thất lễ với Thần Phật khi giữ bùa hộ mệnh お守り và thẻ gỗ 御札 dịp cuối năm: vứt vào thùng rác thay vì nộp 古札納所, mở túi xem 御神体 bên trong, trả nhầm bùa đền Thần đạo sang chùa Phật giáo và đặt 御札 quay hướng Bắc hoặc thấp hơn tầm mắt | #240 | `2026-12-15-omamori-ng-4sen` |
 
 ### Kênh 11 — Review phim B (ĐÃ DỪNG 14/12/2026 — kênh đã nghỉ hẳn, không ghi video mới vào đây) (0 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-### Kênh 12 — Truyện 2ch gia đình A (từ 8/12/2026) (1 video)
+### Kênh 12 — Truyện 2ch gia đình A (từ 8/12/2026) (2 video)
 
 Truyện bảng tin `2ch` gia đình – điều dưỡng cha mẹ già – thừa kế lật kèo (kênh ở lại beta), tự dựng khung `2ch` (`news/talk.py`).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 14/12/2026 | 回復した義母が放った一言で家族の運命がひっくり返りました | Nàng dâu một mình chăm mẹ chồng liệt giường 8 năm bị mẹ chồng và chồng phủi ơn đuổi ra khỏi nhà, lật kèo vì căn nhà đang ở đứng tên bố đẻ nàng dâu | #222 | `2026-12-14-2ch-gibo-meigi` |
+| 15/12/2026 | 父の葬儀直後に「長男の俺が実家と土地を全部継ぐ！介護した妹には仏壇だけやるｗ」と奪った兄の末路 | Truyện 2ch Kiểu 1 có tranh nhân vật & lồng tiếng nam nữ: vợ chồng anh cả bỏ mặc bố già 10 năm nhưng đòi chiếm trọn căn nhà cũ ở quê, em gái vui vẻ sang tên nhường luôn phí phá dỡ 350 vạn yên cùng thuế đất trống tăng gấp 6 lần còn mình nhận tiền bảo hiểm | #241 | `2026-12-15-2ch-ani-furusato-souzoku` |
 
-### Kênh 13 — Tâm lý người trưởng thành (từ 14/12/2026) (1 video)
+### Kênh 13 — Tâm lý người trưởng thành (từ 14/12/2026) (2 video)
 
 Tâm lý & câu nói cấm kỵ tuổi `35–75+` (vợ chồng, cha mẹ – con cái trưởng thành, bạn bè, tuổi trung niên): sân khấu bầu trời sao + ẩn dụ người que phát sáng Neon `2x`, phụ đề trượt theo từng chữ đọc (`news/neon.py`), không câu mồi sau tiêu đề. (Hai bài tâm lý vẽ cũ không làm lại: `hitonome-sakkaku`, `uso-boro`).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 14/12/2026 | 夫婦で、言ってはいけない6つの言葉 | 6 câu nói cấm kỵ giữa vợ chồng tuổi trung niên & cao niên, bước ngoặt 気づいただろうか và vòng lặp kết về câu ありがとう | #223 | `2026-12-14-fuufu-6kotoba` |
+| 15/12/2026 | 歳を重ねるほど、周りから人が離れていく6つの口癖 | 6 câu cửa miệng khiến người xung quanh âm thầm rời xa khi càng lớn tuổi (khoe khổ ngày xưa, nhân danh 'vì tốt cho con/em', than 'già rồi', đay nghiến 'đã bảo mà', mở lời bằng 'nhưng mà' và tự ti thử lòng), cùng cách lắng nghe bằng một cái gật đầu | #242 | `2026-12-15-hito-hanareru-6kuchiguse` |
 
 #### Sinh vật kỳ lạ & bài đăng dài — trước là Kênh 13 (ĐÃ DỪNG 14/12/2026, không ghi video mới vào đây) (3 video)
 
@@ -129,13 +139,14 @@ Tâm lý & câu nói cấm kỵ tuổi `35–75+` (vợ chồng, cha mẹ – co
 | 13/12/2026 | 30年以上凍っていた生き物が、目を覚まして卵を産んだ | Gấu nước クマムシ đông lạnh hơn 30 năm ở Nam Cực tỉnh lại đẻ trứng | #208 | `2026-12-13-kumamushi` |
 | 14/12/2026 | 足をなくしても骨ごと生えてくるウーパールーパーの秘密 | Kỳ giông Mexico ウーパールーパー mọc lại chân, tim, mắt | #213 | `2026-12-14-uupa-ruupa` |
 
-### Kênh 14 — Bí ẩn Bản đồ & Địa lý (từ 14/12/2026) (1 video)
+### Kênh 14 — Bí ẩn Bản đồ & Địa lý (từ 14/12/2026) (2 video)
 
 Bí ẩn bản đồ & địa lý Nhật Bản / Châu Á (vùng đất bay `飛び地`, biên giới kỳ lạ, đảo/làng biệt lập): bản đồ vệ tinh `国土地理院 seamlessphoto` + vùng phát sáng ranh giới tỉnh + vòng radar + mũi tên động xen ~35% ảnh thực địa thật (`news/chiri.py`).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 14/12/2026 | 和歌山県なのに和歌山と1ミリも接していない「日本唯一の飛び地の村」の謎 | Bí ẩn làng Kitayama (~400 dân) thuộc tỉnh Wakayama nhưng bị Mie và Nara bao vây 360° không chạm đất mẹ 1mm nào, chọn theo dòng sông Kumano thả bè gỗ suốt hơn 150 năm | #224 | `2026-12-14-kitayama-tobichi` |
+| 15/12/2026 | すぐ目の前は四国なのに…なぜ「淡路島」は徳島県ではなく兵庫県になったのか？ | Bí ẩn bản đồ Nhật Bản: đảo Awaji cách Shikoku (Tokushima) chỉ 1,3 km và thuộc phiên Tokushima suốt thời Edo, nhưng vì xung đột đẫm máu Kōgo Jihen (1870) tại thành Sumoto nên năm 1876 chính phủ Minh Trị cắt sang tỉnh Hyōgo cách 3,6 km biển | #243 | `2026-12-15-awajishima-hyogo-naze` |
 
 #### Danh hoạ & sự thật tàn nhẫn — trước là Kênh 14 (ĐÃ DỪNG 14/12/2026, không ghi video mới vào đây) (3 video)
 

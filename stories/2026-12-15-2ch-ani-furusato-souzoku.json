@@ -1,0 +1,216 @@
+{
+  "stage": "script",
+  "issue": 241,
+  "review": "10/10",
+  "title": "父の葬儀直後に「長男の俺が実家と土地を全部継ぐ！介護した妹には仏壇だけやるｗ」と奪った兄の末路",
+  "date": "2026-12-15",
+  "max_seconds": 80,
+  "style": "2ch",
+  "kicker": "2chスカッと",
+  "masthead": "「妹には仏壇だけやるｗ」と実家を奪った兄の末路",
+  "keywords": [
+    "長男",
+    "生命保険",
+    "2000万円",
+    "解体費用450万円",
+    "特定空家",
+    "固定資産税6倍"
+  ],
+  "cast": {
+    "イッチ": "#1565c0",
+    "兄": "#c62828",
+    "兄嫁": "#6a1b9a",
+    "スレ民": "#546e7a"
+  },
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": false
+  },
+  "searches": [
+    "music:file:stories/media/music/satie-gymnopedie-3.mp3",
+    "file:stories/media/2026-12-15-2ch-ani-furusato-souzoku/s1_kaigo.jpg",
+    "file:stories/media/2026-12-15-2ch-ani-furusato-souzoku/s2_ani_ibaru.jpg",
+    "file:stories/media/2026-12-15-2ch-ani-furusato-souzoku/s2_aniyome.jpg",
+    "file:stories/media/2026-12-15-2ch-ani-furusato-souzoku/s2_suremin.jpg",
+    "file:stories/media/2026-12-15-2ch-ani-furusato-souzoku/s3_imouto_hoken.jpg",
+    "file:stories/media/2026-12-15-2ch-ani-furusato-souzoku/s3_ani_odoroki.jpg",
+    "file:stories/media/2026-12-15-2ch-ani-furusato-souzoku/s3_imouto_fuka.jpg",
+    "file:stories/media/2026-12-15-2ch-ani-furusato-souzoku/s4_akiya_kaitai.jpg",
+    "file:stories/media/2026-12-15-2ch-ani-furusato-souzoku/s4_imouto_zei6bai.jpg",
+    "file:stories/media/2026-12-15-2ch-ani-furusato-souzoku/s5_butsudan_egao.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.6
+  },
+  "scenes": [
+    {
+      "lines": [
+        "6年間も田舎で父を一人で介護した私に、葬儀の翌日、一度も見舞いに来なかった兄夫婦が言い放った一言で立場が完全に逆転しました。"
+      ],
+      "photo": [
+        {
+          "pick": "2-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "text": "俺は長男だぞ！父さんの広い屋敷と山の土地は全部俺が相続する！お前には古い仏壇だけやるから、さっさと書類に実印を押せ！",
+          "who": "兄"
+        },
+        {
+          "text": "介護なんて近所に住んでたあんたが勝手にやったことでしょ？東京の私たちは忙しいんだから、1円も要求しないでよね！",
+          "who": "兄嫁"
+        },
+        {
+          "text": "6年も親の介護を丸投げして屋敷を独り占めとか、強欲すぎて血も涙もないな…",
+          "who": "スレ民",
+          "say": "6年も親の介護を丸投げして屋敷を独り占めとか、強欲すぎてちもなみだもないな…"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "3-1",
+          "focus": [
+            0.5,
+            0.42
+          ],
+          "move": "hold",
+          "line": 0
+        },
+        {
+          "pick": "4-1",
+          "focus": [
+            0.5,
+            0.42
+          ],
+          "move": "hold",
+          "line": 1
+        },
+        {
+          "pick": "5-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "text": "分かりました、言われた通りお兄ちゃんが屋敷と土地を全部継いでね。私はお仏壇と、父さんが私を受取人に残してくれた生命保険だけで十分です",
+          "who": "イッチ",
+          "strong": true,
+          "say": "分かりました、言われた通りお兄ちゃんが屋敷と土地を全部ついでね。私はお仏壇と、父さんが私をうけとりにんに残してくれた生命保険だけで十分です"
+        },
+        {
+          "text": "はあ！？生命保険が2000万円もあるのか！？ずるいぞ、それも長男の俺と半分に分けろ！",
+          "who": "兄"
+        },
+        {
+          "text": "死亡保険金は法律で受取人固有の財産なので、遺産分割の対象外ですよ。それよりあのお屋敷、再建築不可で買い手ゼロなの知ってますよね？",
+          "who": "イッチ",
+          "say": "死亡保険金は法律でうけとりにん固有の財産なので、遺産分割の対象外ですよ。それよりあのお屋敷、再建築不可で買い手ゼロなの知ってますよね？"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "6-1",
+          "focus": [
+            0.5,
+            0.42
+          ],
+          "move": "hold",
+          "line": 0
+        },
+        {
+          "pick": "7-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "punch-in",
+          "line": 1
+        },
+        {
+          "pick": "8-1",
+          "focus": [
+            0.5,
+            0.42
+          ],
+          "move": "hold",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "text": "えっ…不動産屋に聞いたら売値ゼロどころか、傾いた母屋の解体費用に450万円かかるって言われたんだけど！？",
+          "who": "兄",
+          "say": "えっ…不動産屋に聞いたら売値ゼロどころか、傾いたおもやの解体費用に450万円かかるって言われたんだけど！？"
+        },
+        {
+          "text": "放置して特定空家に指定されたら、毎年の固定資産税も最大6倍になりますよ。実印の登記はもう完了してるので、長男としてしっかり管理してね",
+          "who": "イッチ",
+          "say": "放置してとくていあきやに指定されたら、毎年の固定資産税も最大6倍になりますよ。実印の登記はもう完了してるので、長男としてしっかり管理してね"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "9-1",
+          "focus": [
+            0.5,
+            0.48
+          ],
+          "move": "punch-in",
+          "line": 0
+        },
+        {
+          "pick": "10-1",
+          "focus": [
+            0.5,
+            0.42
+          ],
+          "move": "hold",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "text": "半年後、解体費用のローンで兄嫁と離婚寸前になった兄が泣きながら電話をしてきましたが、きっちり着信拒否にして仏壇の父に笑顔で報告しました。",
+          "say": "半年後、解体費用のローンであによめと離婚寸前になった兄が泣きながら電話をしてきましたが、きっちり着信拒否にして仏壇の父に笑顔で報告しました。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "11-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "hold"
+        }
+      ]
+    }
+  ]
+}

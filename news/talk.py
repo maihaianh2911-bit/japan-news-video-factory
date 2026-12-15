@@ -29,9 +29,9 @@ LEAD_BLUE, CROWD_GREY = "#1565c0", "#546e7a"
 SLIDE, FADE = 0.35, 0.22        # seconds: the board moving up for a new post, the post coming in
 EDGE = 84                       # pixels: the older posts fade into the board at its top once it has moved up
 OPENING = 0.12                  # seconds: what starts before this opens the video and is drawn whole at once
-X, PANEL_W, FOOT = 40, 1000, 1500    # the board: its left edge, its width, its foot
-CAPTION_Y, CAPTION_SIZE = 1616, 66   # the narrator's rows under the board
-PICTURE = (360, 560)                 # "2ch" with pictures: top and height of the picture window
+X, PANEL_W, FOOT = 40, 1000, 1535    # the board: its left edge, its width, its foot
+CAPTION_Y, CAPTION_SIZE = 1628, 62   # the narrator's rows under the board
+PICTURE = (355, 695)                 # "2ch" Kieu 1 with pictures: large upper Irasutoya stage (top, height)
 
 LOOKS = {
     "bbs": dict(page=("#fff3d4", "#ffdce8", "#d9ecff"), title="#141414", title_edge="#ffffff", mark="#e0262c",
@@ -389,6 +389,16 @@ def draw_board(frame, moment):
     left, top, width, height = BOARD.area
     newest = shown[-1]
     age = moment - newest.start
+    if BOARD.kind == "2ch" and BOARD.pictures:
+        # Kieu 1: ONE large, crystal-clear card for the active speaker only (never a cramped scrolling wall of text!)
+        layer = Image.new("RGB", (width, height), look()["board"])
+        picture = card(newest.number, True)
+        if age < FADE and newest.start > 0:
+            picture = R.faded(picture, R.ease(age / FADE))
+        y = max(4, (height - picture.height) // 2)
+        layer.paste(picture, (0, y), picture)
+        frame.paste(layer, (left, top))
+        return len(shown)
     slide = R.ease(age / SLIDE) if age < SLIDE else 1.0
     moved = offset(len(shown) - 1) + (offset(len(shown)) - offset(len(shown) - 1)) * slide
     layer = Image.new("RGB", (width, height), look()["board"])
@@ -407,14 +417,13 @@ def draw_board(frame, moment):
 
 
 def draw_hook(frame, line, age, moment=1.0):
-    """Before the first post: the narrator's line big on the empty board. The line that opens the video is there
-    from the very first frame (common rule 13); a later one comes in."""
+    """Before the first post (or narrator closing card on Kieu 1 2ch): the narrator's line big on the empty board."""
     left, top, width, height = BOARD.area
-    for size in range(84, 43, -2):   # the largest type whose rows stand inside the board (a small one under a picture)
-        rows = R.wrap_lines(line, width - 80, face(size))
-        if len(rows) <= 7 and (size + 26) * len(rows) <= height - 40:
+    for size in range(74, 41, -2):   # the largest type whose rows stand inside the board
+        rows = R.wrap_lines(line, width - 72, face(size))
+        if len(rows) <= 6 and (size + 22) * len(rows) <= height - 32:
             break
-    step = size + 26
+    step = size + 22
     y = top + (height - step * len(rows)) // 2
     layer = Image.new("RGBA", (R.W, R.H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
@@ -422,7 +431,7 @@ def draw_hook(frame, line, age, moment=1.0):
         font = face(size)
         marked_row(draw, R.W / 2 - font.getlength(row) / 2, y, row, font, look()["ink"], "#d8262c")
         y += step
-    amount = R.ease(age / 0.3) if age < 0.3 and moment - age > OPENING else 1.0
+    amount = R.ease(age / 0.25) if age < 0.25 and moment - age > OPENING else 1.0
     layer = R.faded(layer, amount) if amount < 1 else layer
     frame.paste(layer, (0, 0), layer)
 
@@ -445,6 +454,12 @@ def draw_caption(frame, caption, age):
 
 def draw(frame, moment, caption=None, age=1.0, line="", whole=False):
     """The board at `moment`, and the caption being read when its line is the narrator's."""
+    if BOARD.kind == "2ch" and BOARD.pictures and not whole and caption:
+        # Kieu 1 narrator line (intro or ending): clear the dialogue box and show the narrator's big card cleanly!
+        left, top, width, height = BOARD.area
+        frame.paste(Image.new("RGB", (width, height), look()["board"]), (left, top))
+        draw_hook(frame, line or caption.replace("\n", ""), age, moment)
+        return
     count = draw_board(frame, moment)
     if whole or not caption:
         return
