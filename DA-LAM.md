@@ -84,9 +84,9 @@ Hồ sơ góc khuất Thế chiến 2 & Thời Shōwa (`1930–1975`), nhịp nh
 | 14/12/2026 | 原爆投下の第一候補だった「京都」を、土壇場でリストから消させた男の正体 | Bộ trưởng Chiến tranh Mỹ Henry Stimson 3 lần bác bỏ danh sách mục tiêu và thuyết phục Tổng thống Truman gạch tên Kyoto khỏi mục tiêu ném bom nguyên tử số 1 chỉ 12 ngày trước Hiroshima | #220 | `2026-12-14-kyoto-genbaku-kaihi` |
 | 15/12/2026 | 5200人を1人も死なせずに救出した太平洋戦争の奇跡「キスカ島撤退作戦」と木村昌福の決断 | Chiến dịch rút quân kỳ diệu khỏi đảo Kiska (7/1943): Chuẩn đô đốc Kimura Masatomi dám quay đầu chờ sương mù, cho lính vứt súng xuống biển đón trọn 5.183 người trong 55 phút không tốn 1 mạng trước 34.000 quân Đồng minh | #236 | `2026-12-15-kiska-kiseki` |
 
-### Kênh 7 — Tiền bạc & Chế độ (từ 14/12/2026) (2 video)
+### Kênh 7 — Tiền bạc & Chế độ (từ 14/12/2026; nâng cấp 15/12/2026 chuẩn `@ensutoking`) (2 video)
 
-Lương hưu `年金`, trợ cấp nhà nước không tự nộp đơn là mất & luật giấy tờ Nhật (`損しないお金と制度`), khung `okane`: ảnh tiền yên / sổ hưu trí / giấy tờ thật + Video B-roll lộ 100% không khung che + dải tóm tắt mảnh sát đáy.
+Mẹo Ô tô / Bằng lái xe (`中型車8t`, số bằng lái, nút `A/C`, xe cảnh sát chìm, `ETC`), Tiền điện gia dụng & Luật mới / Cảnh báo lừa đảo sát sườn người Nhật (`news/okane.py`, khung `okane`): `0.0–4.9s` vật thật full `1080×1920` + vòng/mũi tên đỏ + chữ `MPLUS1p-Black` Đỏ/Vàng nổ xếp tầng → **nhảy thẳng vào `第3位` ở giây `4.9` (0 giây câu mồi)**; thân bài `1080×1350` đáy đen, `17–22` cảnh nhanh + phụ đề 3 màu Đỏ–Vàng–Trắng.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -125,18 +125,18 @@ Phép tắc đi lễ đền Thần đạo, tâm linh & phong tục truyền th�
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-### Kênh 12 — Truyện 2ch gia đình A (từ 8/12/2026) (2 video)
+### Kênh 12 — Truyện 2ch gia đình A (từ 8/12/2026; nâng cấp Kiểu 1 ngày 15/12/2026) (2 video)
 
-Truyện bảng tin `2ch` gia đình – điều dưỡng cha mẹ già – thừa kế lật kèo (kênh ở lại beta), tự dựng khung `2ch` (`news/talk.py`).
+Truyện bảng tin `2ch` gia đình – điều dưỡng cha mẹ già – thừa kế lật kèo (kênh ở lại beta), khung `2ch` (`news/talk.py`): **Kiểu 1 bắt buộc có nhân vật `いらすとや` ghép cảnh nhà Nhật đổi biểu cảm ở nửa trên + 1 hộp thoại chữ to ở nửa dưới + phân giọng nam/nữ `VOICEVOX` theo vai** (cấm dựng bảng toàn chữ cũ).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 14/12/2026 | 回復した義母が放った一言で家族の運命がひっくり返りました | Nàng dâu một mình chăm mẹ chồng liệt giường 8 năm bị mẹ chồng và chồng phủi ơn đuổi ra khỏi nhà, lật kèo vì căn nhà đang ở đứng tên bố đẻ nàng dâu | #222 | `2026-12-14-2ch-gibo-meigi` |
 | 15/12/2026 | 父の葬儀直後に「長男の俺が実家と土地を全部継ぐ！介護した妹には仏壇だけやるｗ」と奪った兄の末路 | Truyện 2ch Kiểu 1 có tranh nhân vật & lồng tiếng nam nữ: vợ chồng anh cả bỏ mặc bố già 10 năm nhưng đòi chiếm trọn căn nhà cũ ở quê, em gái vui vẻ sang tên nhường luôn phí phá dỡ 350 vạn yên cùng thuế đất trống tăng gấp 6 lần còn mình nhận tiền bảo hiểm | #241 | `2026-12-15-2ch-ani-furusato-souzoku` |
 
-### Kênh 13 — Tâm lý người trưởng thành (từ 14/12/2026) (2 video)
+### Kênh 13 — Tâm lý người trưởng thành (từ 14/12/2026; nâng cấp chuẩn `@tosi_hitomote` ngày 15/12/2026) (2 video)
 
-Tâm lý & câu nói cấm kỵ tuổi `35–75+` (vợ chồng, cha mẹ – con cái trưởng thành, bạn bè, tuổi trung niên): sân khấu bầu trời sao + ẩn dụ người que phát sáng Neon `2x`, phụ đề trượt theo từng chữ đọc (`news/neon.py`), không câu mồi sau tiêu đề. (Hai bài tâm lý vẽ cũ không làm lại: `hitonome-sakkaku`, `uso-boro`).
+Tâm lý & câu nói cấm kỵ tuổi `35–75+` (vợ chồng, cha mẹ – con cái trưởng thành, bạn bè, tuổi trung niên): **bố cục 3 tầng thẻ trắng chữ Mincho + sân khấu `16:9` hoạt hình cắt giấy 2D trên vân giấy Washi với 25 ẩn dụ thị giác đổi liên tục theo từng câu + phụ đề trượt sáng** (`news/neon.py`), không câu mồi sau tiêu đề. (Hai bài tâm lý vẽ cũ không làm lại: `hitonome-sakkaku`, `uso-boro`).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -151,9 +151,9 @@ Tâm lý & câu nói cấm kỵ tuổi `35–75+` (vợ chồng, cha mẹ – co
 | 13/12/2026 | 30年以上凍っていた生き物が、目を覚まして卵を産んだ | Gấu nước クマムシ đông lạnh hơn 30 năm ở Nam Cực tỉnh lại đẻ trứng | #208 | `2026-12-13-kumamushi` |
 | 14/12/2026 | 足をなくしても骨ごと生えてくるウーパールーパーの秘密 | Kỳ giông Mexico ウーパールーパー mọc lại chân, tim, mắt | #213 | `2026-12-14-uupa-ruupa` |
 
-### Kênh 14 — Bí ẩn Bản đồ & Địa lý (từ 14/12/2026) (2 video)
+### Kênh 14 — Bí ẩn Bản đồ & Địa lý (từ 14/12/2026; nâng cấp Hướng 1 ngày 15/12/2026) (2 video)
 
-Bí ẩn bản đồ & địa lý Nhật Bản / Châu Á (vùng đất bay `飛び地`, biên giới kỳ lạ, đảo/làng biệt lập): bản đồ vệ tinh `国土地理院 seamlessphoto` + vùng phát sáng ranh giới tỉnh + vòng radar + mũi tên động xen ~35% ảnh thực địa thật (`news/chiri.py`).
+Bản đồ sốc / sinh tồn thiên tai / nghịch lý địa lý Nhật Bản (`news/chiri.py`, khung `chiri`): **mở `0.0s` bắt buộc bằng bản đồ tô mảng màu tương phản rực viền trắng trên biển xanh cô-ban + vòng tâm chấn đỏ/con số lớn + cú `slam-zoom` `1.6s` đầu** (cấm mở `0.0s` bằng ảnh vệ tinh xám mờ, cấm câu mở *「日本の地図をよく見ると…」*).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -171,7 +171,7 @@ Bí ẩn bản đồ & địa lý Nhật Bản / Châu Á (vùng đất bay `飛
 
 ## Hoàng gia Nhật & Thiên hoàng — kênh 1 (cập nhật tối 14/12/2026; trước là Hoàng gia Nhật / 昭和の物語) (62 video)
 
-**Từ tối 14/12/2026**: Kênh 1 là kênh chủ lực RPM cao làm thuần **Hoàng gia Nhật (`Shōwa & Reiwa`) + Những cuộc đối đầu & quyết định lịch sử xoay quanh Thiên hoàng thời Thế chiến 2** (trước mắt **ưu tiên viết xoay quanh Thiên hoàng & Hoàng thất trước**, chỉ chọn chuyện có xung đột gắt / phản đòn / tình người mạnh; mảng Sao giải trí & Danh nhân dân sự `昭和の物語` đã chuyển hẳn sang **Kênh 4**). Dấu `皇室の物語`, `皇室秘話`, `令和の皇室`, `皇室の話題`. Trước khi viết, đọc bảng này, bảng `Hậu trường Hoàng gia Nhật (ĐÃ DỪNG)` và bảng `Gia đình Thiên hoàng Reiwa (ĐÃ DỪNG)` bên dưới.
+**Từ tối 14/12/2026**: Kênh 1 là kênh chủ lực RPM cao làm thuần **Hoàng gia Nhật (`Shōwa & Reiwa`) + Những cuộc đối đầu & quyết định lịch sử xoay quanh Thiên hoàng thời Thế chiến 2** (trước mắt **ưu tiên viết xoay quanh Thiên hoàng & Hoàng thất trước**, chỉ chọn chuyện có xung đột gắt / phản đòn / tình người mạnh; mảng `昭和の物語` dân sự đã bỏ hẳn để không trùng). Dấu `皇室の物語`, `皇室秘話`, `令和の皇室`, `皇室の話題`. Trước khi viết, đọc bảng này, bảng `Hậu trường Hoàng gia Nhật (ĐÃ DỪNG)` và bảng `Gia đình Thiên hoàng Reiwa (ĐÃ DỪNG)` bên dưới.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |

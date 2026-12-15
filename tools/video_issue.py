@@ -92,7 +92,7 @@ MAKES = {
     9: ("shoku", "~50% Video B-roll thực phẩm thật + ~50% ảnh hàng Nhật thật + thẻ soi nhãn mặt sau 原材料チェック"),
     10: ("jinja", "ảnh 4K & Video B-roll đền Thần đạo Nhật lộ 100% không khung che + chữ Shippori Mincho sơn son thếp vàng"),
     11: ("(đã nghỉ)", "không mở phiếu mới"),
-    12: ("2ch", "thẻ thoại bảng tin vẽ bằng máy (news/talk.py); tranh minh hoạ nếu có"),
+    12: ("2ch", "Kiểu 1 bắt buộc có nhân vật Irasutoya ghép nền nhà Nhật đổi biểu cảm ở nửa trên + 1 hộp thoại chữ to ở nửa dưới + phân giọng nam/nữ VOICEVOX (news/talk.py)"),
     13: ("neon", "3 tầng thẻ trắng Mincho + sân khấu 16:9 hoạt hình cắt giấy 2D 25 ẩn dụ + phụ đề trượt (news/neon.py)"),
     14: ("chiri", "bản đồ 0.0s tô mảng màu tương phản cao viền trắng + vòng tâm chấn/con số lớn + slam-zoom + phụ đề trượt không hộp (news/chiri.py)"),
 }

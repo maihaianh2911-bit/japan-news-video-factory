@@ -59,7 +59,7 @@ Từ ngày **14/12/2026** (ưu tiên cao nhất, thắng mọi dòng lịch sử
     - **Kênh 4** (`Động vật & Sinh vật Biển sâu`): `#生き物 #動物 #深海 #雑学` (+ 1–2 tag riêng, vd `#ヒグマ #タコ` / `#シャチ`)
     - **Kênh 5** (`Quy luật ngầm Xã hội & Tiền bạc`): `#お金 #社会 #雑学 #働き方` (+ 1–2 tag riêng, vd `#税金 #人生`)
     - **Kênh 6** (`Thế chiến 2`): `#歴史 #日本史 #昭和 #雑学` (+ 1–2 tag riêng, vd `#太平洋戦争 #京都`)
-    - **Kênh 7** (`Tiền bạc & Chế độ`): `#お金 #節約 #雑学 #暮らし` (+ 1–2 tag riêng, vd `#年金 #給付金`)
+    - **Kênh 7** (`Mẹo Ô tô/Bằng lái, Tiền điện & Luật Đời sống`): `#雑学 #ライフハック #知らないと損 #暮らし` (+ 1–2 tag riêng, vd `#車 #運転免許証` / `#電気代`)
     - **Kênh 8** (`Edo – Chiến Quốc`): `#歴史 #日本史 #雑学 #江戸時代` (+ 1–2 tag riêng, vd `#島流し`)
     - **Kênh 9** (`Thực phẩm & Sức khỏe`): `#健康 #食事 #雑学 #暮らし` (+ 1–2 tag riêng, vd `#スーパー #添加物`)
     - **Kênh 10** (`Đền chùa & Lễ nghi`): `#神社 #開運 #雑学 #日本` (+ 1–2 tag riêng, vd `#参拝 #初詣`)
