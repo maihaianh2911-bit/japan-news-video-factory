@@ -1,9 +1,16 @@
-"""Channel 14 ("chiri"): Satellite & Geographic Map Mystery renderer.
+"""Channel 14 ("chiri"): High-Impact Viral Japanese Map & Survival/Paradox Geography Renderer.
 
-Stitches official GSI Japan (`国土地理院 seamlessphoto`) or Esri World Imagery aerial tiles, masks ocean water cleanly
-against the compressed 47-prefecture polygon dataset (`news/data/japan_prefs.json.gz`), animates smooth sub-pixel camera
-zooms/pans, draws glowing prefecture/enclave boundaries, pulsing radar rings, curved dashed arrows/river paths, clamped
-callout badges, persistent 2-row bold top question banner, gold-keyword captions, and seamless ground-photo cuts.
+Upgraded (15/12/2026 — Direction 1) to eliminate 0–5s viewer drop-off and match top 150K–1M+ view Japanese map TikToks:
+- Deep royal cobalt-sapphire ocean (`#073666`) with glowing cyan coastal rim (`#38bdf8`) so islands & straits pop in 0.1s.
+- Vivid candy-saturated prefecture/zone fills (`fill_alpha=178`) + crisp white inner boundary (`#ffffff`) + outer glow.
+- Instant `0.0s` visual hook primitives:
+  * `impact`: `"danger_circle"` (e.g. giant pulsing red `1分` tsunami zone), `"counter_circle"` (giant `7つの県` badge),
+    or `"alert_banner"`.
+  * `marks`: bold red `❌` (`"x"`), giant bouncing `？` (`"question"`), or `！` (`"bang"`) right on the map at `0.0s`.
+  * Fast `0.0s -> 1.6s` `"hook_slam"` zoom curve on Scene 1 + hard guardrail preventing uncolored ground photos from
+    hiding the opening `0.0s–3.5s` map hook.
+- Giant 2-row TV-variety Gothic top headline (`74–78px`, automatic red/yellow pop on numbers, `「…」`, `なぜ`, keywords)
+  + unboxed heavy-stroke progressive bottom subtitle synced to VOICEVOX mora timing.
 """
 import concurrent.futures
 from functools import lru_cache
@@ -12,6 +19,7 @@ import json
 import math
 import os
 from pathlib import Path
+import re
 import subprocess
 from urllib.request import Request, urlopen
 
@@ -38,7 +46,7 @@ def _jp_bold_index() -> int:
     return 0
 
 
-@lru_cache(maxsize=32)
+@lru_cache(maxsize=48)
 def font_bold(size: int):
     if Path(TTC_BOLD).exists():
         return ImageFont.truetype(TTC_BOLD, size, index=_jp_bold_index())
@@ -55,12 +63,31 @@ def ease_in_out(t: float) -> float:
     return t * t * (3.0 - 2.0 * t)
 
 
+def ease_out_cubic(t: float) -> float:
+    t = clamp(t)
+    return 1.0 - (1.0 - t) ** 3
+
+
 def hex_rgb(color: str, default=(255, 56, 56)):
     if isinstance(color, (list, tuple)) and len(color) >= 3:
         return (int(color[0]), int(color[1]), int(color[2]))
     if isinstance(color, str) and color.startswith("#") and len(color) == 7:
         return (int(color[1:3], 16), int(color[3:5], 16), int(color[5:7], 16))
     return default
+
+
+def _read_share(marks: tuple, u: float) -> float:
+    if not marks:
+        return clamp(u)
+    before = marks[0]
+    if u <= before[1]:
+        return before[0]
+    for mark in marks[1:]:
+        if u < mark[1]:
+            denom = max(1e-5, mark[1] - before[1])
+            return before[0] + (mark[0] - before[0]) * (u - before[1]) / denom
+        before = mark
+    return before[0]
 
 
 @lru_cache(maxsize=1)
@@ -116,7 +143,7 @@ def fetch_aerial_tile(z: int, tx: int, ty: int, source: str = "gsi") -> Image.Im
         im = parent.crop((sx, sy, sx + sub_sz, sy + sub_sz)).resize((256, 256), Image.Resampling.BICUBIC)
         im.save(cache, quality=92)
         return im
-    ocean = Image.new("RGB", (256, 256), (11, 38, 72))
+    ocean = Image.new("RGB", (256, 256), (9, 46, 92))
     ocean.save(cache, quality=90)
     return ocean
 
@@ -143,8 +170,8 @@ def resolve_polygons(poly_specs: dict) -> dict:
             out[key] = {"rings": spec["rings"], "color": color}
             continue
         pref_names = spec.get("prefs") or ([spec["pref"]] if spec.get("pref") else [])
-        bbox = spec.get("bbox")            # [west, south, east, north]
-        ex_bbox = spec.get("exclude_bbox") # [west, south, east, north]
+        bbox = spec.get("bbox")
+        ex_bbox = spec.get("exclude_bbox")
         min_pts = int(spec.get("min_points", 4))
         rings = []
         for pname in pref_names:
@@ -164,7 +191,7 @@ def resolve_polygons(poly_specs: dict) -> dict:
 
 
 class SatelliteCanvas:
-    """Pre-stitched satellite or offline vector map canvas over a geographic bounding box."""
+    """Pre-stitched satellite or offline vector map canvas with deep royal-cobalt ocean & bright coastal shelf glow."""
 
     def __init__(self, west: float, south: float, east: float, north: float, z: int,
                  local_rings: list, source: str = "gsi", offline: bool = False):
@@ -177,24 +204,24 @@ class SatelliteCanvas:
         rows = max(1, self.ty1 - self.ty0 + 1)
 
         if offline:
-            canvas = Image.new("RGB", (cols * 256, rows * 256), (14, 52, 96))
+            canvas = Image.new("RGB", (cols * 256, rows * 256), (9, 48, 96))
             cdraw = ImageDraw.Draw(canvas)
             for ring in local_rings:
                 pts = [self.lonlat_to_px(pt[0], pt[1]) for pt in ring]
                 if len(pts) >= 3:
-                    cdraw.polygon(pts, fill=(44, 78, 52), outline=(74, 112, 82))
+                    cdraw.polygon(pts, fill=(48, 94, 58), outline=(120, 180, 132))
             self.base = canvas
             return
 
-        canvas = Image.new("RGB", (cols * 256, rows * 256), (11, 38, 72))
+        canvas = Image.new("RGB", (cols * 256, rows * 256), (9, 48, 96))
         coords = [(tx, ty) for ty in range(self.ty0, self.ty1 + 1) for tx in range(self.tx0, self.tx1 + 1)]
         with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex:
             tiles = list(ex.map(lambda c: fetch_aerial_tile(z, c[0], c[1], source=source), coords))
         for (tx, ty), im in zip(coords, tiles):
             canvas.paste(im, ((tx - self.tx0) * 256, (ty - self.ty0) * 256))
 
-        canvas = ImageEnhance.Color(canvas).enhance(1.26)
-        canvas = ImageEnhance.Contrast(canvas).enhance(1.08)
+        canvas = ImageEnhance.Color(canvas).enhance(1.38)
+        canvas = ImageEnhance.Contrast(canvas).enhance(1.12)
 
         if local_rings and source != "esri":
             land_mask = Image.new("L", canvas.size, 0)
@@ -203,12 +230,18 @@ class SatelliteCanvas:
                 pts = [self.lonlat_to_px(pt[0], pt[1]) for pt in ring]
                 if len(pts) >= 3:
                     ldraw.polygon(pts, fill=255)
-            land_mask_blur = land_mask.filter(ImageFilter.GaussianBlur(radius=2.5))
+            land_smooth = land_mask.filter(ImageFilter.GaussianBlur(radius=1.8))
+            coast_shelf = land_mask.filter(ImageFilter.GaussianBlur(radius=9.0))
             arr = np.asarray(canvas, dtype=np.float32)
-            m = np.asarray(land_mask_blur, dtype=np.float32)[..., None] / 255.0
-            sea_color = np.array([14.0, 52.0, 96.0], dtype=np.float32)
-            sea_tinted = arr * 0.28 + sea_color * 0.72
-            comp = arr * m + sea_tinted * (1.0 - m)
+            m = np.asarray(land_smooth, dtype=np.float32)[..., None] / 255.0
+            shelf = np.clip(np.asarray(coast_shelf, dtype=np.float32)[..., None] / 255.0 * 1.45, 0.0, 1.0)
+            deep_sea = np.array([8.0, 44.0, 92.0], dtype=np.float32)
+            shallow_sea = np.array([24.0, 108.0, 172.0], dtype=np.float32)
+            sea_base = deep_sea * (1.0 - shelf) + shallow_sea * shelf
+            sea_tinted = arr * 0.10 + sea_base * 0.90
+            # Boost land brightness slightly so coastlines contrast sharply against cobalt sea
+            land_bright = np.clip(arr * 1.08 + 6.0, 0.0, 255.0)
+            comp = land_bright * m + sea_tinted * (1.0 - m)
             self.base = Image.fromarray(np.clip(comp, 0, 255).astype(np.uint8))
         else:
             self.base = canvas
@@ -229,7 +262,7 @@ class SatelliteCanvas:
 
         ix0, iy0 = int(math.floor(x0)) - 2, int(math.floor(y0)) - 2
         ix1, iy1 = int(math.ceil(x1)) + 2, int(math.ceil(y1)) + 2
-        patch = Image.new("RGB", (max(4, ix1 - ix0), max(4, iy1 - iy0)), (14, 52, 96))
+        patch = Image.new("RGB", (max(4, ix1 - ix0), max(4, iy1 - iy0)), (8, 44, 92))
         sx0, sy0 = max(0, ix0), max(0, iy0)
         sx1, sy1 = min(self.base.width, ix1), min(self.base.height, iy1)
         if sx1 > sx0 and sy1 > sy0:
@@ -249,13 +282,16 @@ class SatelliteCanvas:
 
 
 def draw_glowing_polygons(frame: Image.Image, rings_lonlat, to_screen, color_rgb,
-                          fill_alpha=95, border_alpha=245, border_w=5, glow_r=9):
+                          fill_alpha=172, border_alpha=252, border_w=6, glow_r=11, white_rim=True):
+    """Render high-contrast candy-vivid prefecture/zone blocks with crisp white inner border & glowing halo."""
     if (fill_alpha <= 0 and border_alpha <= 0) or not rings_lonlat:
         return frame
     fill_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     stroke_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    white_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     fdraw = ImageDraw.Draw(fill_layer, "RGBA")
     sdraw = ImageDraw.Draw(stroke_layer, "RGBA")
+    wdraw = ImageDraw.Draw(white_layer, "RGBA")
 
     drawn = False
     for ring in rings_lonlat:
@@ -269,21 +305,26 @@ def draw_glowing_polygons(frame: Image.Image, rings_lonlat, to_screen, color_rgb
             fdraw.polygon(pts, fill=(*color_rgb, int(fill_alpha)))
         if border_alpha > 0:
             sdraw.line(pts + [pts[0]], fill=(*color_rgb, int(border_alpha)), width=border_w, joint="curve")
+            if white_rim:
+                wdraw.line(pts + [pts[0]], fill=(255, 255, 255, min(245, int(border_alpha * 0.94))),
+                           width=max(2, border_w // 2), joint="curve")
 
     if not drawn:
         return frame
     if glow_r > 0:
         sw, sh = W // 3, H // 3
         glow = stroke_layer.resize((sw, sh), Image.Resampling.BILINEAR).filter(
-            ImageFilter.GaussianBlur(radius=max(1.0, glow_r / 3.0))
+            ImageFilter.GaussianBlur(radius=max(1.2, glow_r / 2.8))
         ).resize((W, H), Image.Resampling.BILINEAR)
         frame = Image.alpha_composite(frame, glow)
     frame = Image.alpha_composite(frame, fill_layer)
     frame = Image.alpha_composite(frame, stroke_layer)
+    if white_rim:
+        frame = Image.alpha_composite(frame, white_layer)
     return frame
 
 
-def draw_map_badge(frame: Image.Image, xy, text: str, border_rgb, size=38, alpha_mul=1.0,
+def draw_map_badge(frame: Image.Image, xy, text: str, border_rgb, size=40, alpha_mul=1.0,
                    placed_boxes: list | None = None):
     if alpha_mul <= 0.02 or not text:
         return frame
@@ -292,13 +333,13 @@ def draw_map_badge(frame: Image.Image, xy, text: str, border_rgb, size=38, alpha
     f = font_bold(size)
     bbox = d.textbbox((0, 0), text, font=f)
     tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
-    pad_x, pad_y = 22, 12
+    pad_x, pad_y = 24, 13
     half_w, half_h = tw / 2 + pad_x, th / 2 + pad_y
     cx = max(half_w + 20, min(W - half_w - 20, xy[0]))
-    cy = max(345, min(1310, xy[1]))
+    cy = max(325, min(1315, xy[1]))
 
     if placed_boxes is not None:
-        margin = 10
+        margin = 12
         for _ in range(6):
             conflict = next(
                 (pb for pb in placed_boxes
@@ -309,22 +350,117 @@ def draw_map_badge(frame: Image.Image, xy, text: str, border_rgb, size=38, alpha
             if conflict is None:
                 break
             p_mid_y = (conflict[1] + conflict[3]) / 2.0
-            if cy >= p_mid_y and conflict[3] + margin + half_h <= 1310:
+            if cy >= p_mid_y and conflict[3] + margin + half_h <= 1315:
                 cy = conflict[3] + margin + half_h
-            elif conflict[1] - margin - half_h >= 345:
+            elif conflict[1] - margin - half_h >= 325:
                 cy = conflict[1] - margin - half_h
             else:
-                cy = min(1310, conflict[3] + margin + half_h)
+                cy = min(1315, conflict[3] + margin + half_h)
 
     x0, y0 = cx - half_w, cy - half_h
     x1, y1 = cx + half_w, cy + half_h
     if placed_boxes is not None:
         placed_boxes.append((x0, y0, x1, y1))
+    # Shadow + crisp white outer rim + colored inner badge for maximum legibility over bright colors
+    d.rounded_rectangle((x0 + 3, y0 + 5, x1 + 3, y1 + 5), radius=16, fill=(0, 0, 0, int(155 * alpha_mul)))
+    d.rounded_rectangle((x0 - 2, y0 - 2, x1 + 2, y1 + 2), radius=18, fill=(255, 255, 255, int(245 * alpha_mul)))
     d.rounded_rectangle((x0, y0, x1, y1), radius=16,
-                        fill=(10, 16, 28, int(218 * alpha_mul)),
+                        fill=(12, 20, 36, int(236 * alpha_mul)),
                         outline=(*border_rgb, int(255 * alpha_mul)), width=4)
     d.text((cx, cy - 2), text, font=f, fill=(255, 255, 255, int(255 * alpha_mul)), anchor="mm",
-           stroke_width=3, stroke_fill=(0, 0, 0, int(220 * alpha_mul)))
+           stroke_width=3, stroke_fill=(0, 0, 0, int(230 * alpha_mul)))
+    return Image.alpha_composite(frame, layer)
+
+
+def draw_map_marks(frame: Image.Image, marks: list, to_screen, t_sec: float) -> Image.Image:
+    """Draw bold viral map symbols (`❌` roadblocks, bouncing `？` / `！`) directly at geographic coordinates."""
+    if not marks:
+        return frame
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer, "RGBA")
+    for idx, mk in enumerate(marks):
+        xy = to_screen(*mk["at"]) if "at" in mk else tuple(mk.get("xy", (540, 860)))
+        cx, cy = xy[0], xy[1]
+        kind = mk.get("kind", "x")
+        sz = float(mk.get("size", 42))
+        pulse = 1.0 + 0.08 * math.sin(t_sec * 6.0 + idx * 1.3)
+        r = sz * pulse
+        if kind == "x":
+            for w_line, col in ((18, (0, 0, 0, 215)), (14, (255, 255, 255, 250)), (9, (245, 34, 28, 255))):
+                d.line((cx - r, cy - r, cx + r, cy + r), fill=col, width=w_line)
+                d.line((cx - r, cy + r, cx + r, cy - r), fill=col, width=w_line)
+        else:
+            txt = mk.get("text") or ("？" if kind == "question" else "！")
+            col = hex_rgb(mk.get("color", "#ffe600" if kind == "question" else "#ff2e1f"))
+            f = font_bold(max(28, round(r * 1.7)))
+            dy = math.sin(t_sec * 5.5 + idx) * 6.0
+            d.text((cx, cy + dy + 4), txt, font=f, fill=(0, 0, 0, 210), anchor="mm",
+                   stroke_width=11, stroke_fill=(0, 0, 0, 210))
+            d.text((cx, cy + dy), txt, font=f, fill=(*col, 255), anchor="mm",
+                   stroke_width=5, stroke_fill=(255, 255, 255, 250))
+    return Image.alpha_composite(frame, layer)
+
+
+def draw_impact_overlay(frame: Image.Image, impact: dict, to_screen, t_sec: float) -> Image.Image:
+    """Draw 0.0s viral focal overlays: giant pulsing red danger zone (`1分`), circular counter (`7つの県`), or alert."""
+    if not impact or not isinstance(impact, dict):
+        return frame
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer, "RGBA")
+    kind = impact.get("kind", "danger_circle")
+    big = str(impact.get("big", ""))
+    sub = str(impact.get("sub", ""))
+
+    if kind == "danger_circle":
+        cx, cy = to_screen(*impact["at"]) if "at" in impact else tuple(impact.get("xy", (540, 860)))
+        base_r = float(impact.get("radius", 122))
+        col = hex_rgb(impact.get("color", "#ff261b"))
+        # Expanding shockwave rings
+        for off in (0.0, 0.5):
+            ph = (t_sec * 0.95 + off) % 1.0
+            rr = base_r * (0.92 + 0.68 * ph)
+            al = int(225 * (1.0 - ph) ** 1.35)
+            d.ellipse((cx - rr, cy - rr, cx + rr, cy + rr), outline=(*col, al), width=6)
+        # Translucent glowing red danger zone + crisp white/red rim
+        pulse_r = base_r * (1.0 + 0.035 * math.sin(t_sec * 5.5))
+        d.ellipse((cx - pulse_r, cy - pulse_r, cx + pulse_r, cy + pulse_r),
+                  fill=(*col, 136), outline=(255, 255, 255, 235), width=5)
+        if big:
+            fb = font_bold(int(impact.get("size", 76)))
+            ty = cy - 14 if sub else cy - 2
+            d.text((cx, ty), big, font=fb, fill=(255, 255, 255, 255), anchor="mm",
+                   stroke_width=8, stroke_fill=(150, 12, 10, 250))
+        if sub:
+            fs = font_bold(30)
+            d.text((cx, cy + 44), sub, font=fs, fill=(255, 238, 85, 255), anchor="mm",
+                   stroke_width=5, stroke_fill=(0, 0, 0, 240))
+
+    elif kind == "counter_circle":
+        cx, cy = tuple(impact.get("xy", (186, 1145)))
+        r = float(impact.get("radius", 104))
+        bg_col = hex_rgb(impact.get("color", "#0b2e59"))
+        d.ellipse((cx - r + 4, cy - r + 6, cx + r + 4, cy + r + 6), fill=(0, 0, 0, 170))
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(*bg_col, 242), outline=(255, 255, 255, 250), width=7)
+        if big:
+            fb = font_bold(int(impact.get("size", 94)))
+            d.text((cx, cy - 22 if sub else cy), big, font=fb, fill=(255, 234, 45, 255), anchor="mm",
+                   stroke_width=6, stroke_fill=(0, 0, 0, 235))
+        if sub:
+            fs = font_bold(32)
+            d.text((cx, cy + 46), sub, font=fs, fill=(255, 255, 255, 255), anchor="mm",
+                   stroke_width=4, stroke_fill=(0, 0, 0, 220))
+
+    elif kind == "alert_banner" and big:
+        cx, cy = tuple(impact.get("xy", (540, 385)))
+        fb = font_bold(42)
+        bb = d.textbbox((0, 0), big, font=fb)
+        hw = (bb[2] - bb[0]) / 2 + 34
+        hh = 38
+        d.rounded_rectangle((cx - hw, cy - hh, cx + hw, cy + hh), radius=18,
+                            fill=(220, 24, 20, 242), outline=(255, 235, 59, 250), width=5)
+        d.text((cx, cy - 2), big, font=fb, fill=(255, 255, 255, 255), anchor="mm",
+               stroke_width=4, stroke_fill=(0, 0, 0, 230))
+
     return Image.alpha_composite(frame, layer)
 
 
@@ -332,10 +468,11 @@ def draw_pulsing_ring(frame: Image.Image, xy, t_sec: float, color_rgb=(255, 230,
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer, "RGBA")
     for offset in (0.0, 0.5):
-        phase = (t_sec * 1.15 + offset) % 1.0
-        r = 18 + phase * 64
-        alpha = int(245 * (1.0 - phase) ** 1.3)
-        d.ellipse((xy[0] - r, xy[1] - r, xy[0] + r, xy[1] + r), outline=(*color_rgb, alpha), width=5)
+        phase = (t_sec * 1.25 + offset) % 1.0
+        r = 22 + phase * 76
+        alpha = int(250 * (1.0 - phase) ** 1.25)
+        d.ellipse((xy[0] - r, xy[1] - r, xy[0] + r, xy[1] + r), outline=(*color_rgb, alpha), width=6)
+    d.ellipse((xy[0] - 11, xy[1] - 11, xy[0] + 11, xy[1] + 11), fill=(*color_rgb, 250), outline=(255, 255, 255, 255), width=3)
     return Image.alpha_composite(frame, layer)
 
 
@@ -359,21 +496,21 @@ def draw_dashed_curve(frame: Image.Image, p0, p1, progress: float, color_rgb=(25
         pts.append((x, y))
 
     for i in range(0, len(pts) - 1, 2):
-        d.line([pts[i], pts[min(i + 1, len(pts) - 1)]], fill=(0, 0, 0, 205), width=11)
-        d.line([pts[i], pts[min(i + 1, len(pts) - 1)]], fill=(*color_rgb, 250), width=6)
+        d.line([pts[i], pts[min(i + 1, len(pts) - 1)]], fill=(0, 0, 0, 215), width=13)
+        d.line([pts[i], pts[min(i + 1, len(pts) - 1)]], fill=(*color_rgb, 255), width=7)
 
     if len(pts) >= 2:
         tx, ty = pts[-1]
         px, py = pts[-2]
         ang = math.atan2(ty - py, tx - px)
-        ah = 22
+        ah = 26
         a1 = (tx - ah * math.cos(ang - 0.55), ty - ah * math.sin(ang - 0.55))
         a2 = (tx - ah * math.cos(ang + 0.55), ty - ah * math.sin(ang + 0.55))
-        d.polygon([(tx, ty), a1, a2], fill=(*color_rgb, 255), outline=(0, 0, 0, 220))
+        d.polygon([(tx, ty), a1, a2], fill=(*color_rgb, 255), outline=(0, 0, 0, 230))
     return Image.alpha_composite(frame, layer)
 
 
-def draw_polyline_route(frame: Image.Image, screen_pts: list, progress: float, color_rgb=(56, 189, 248), width=8):
+def draw_polyline_route(frame: Image.Image, screen_pts: list, progress: float, color_rgb=(56, 189, 248), width=9):
     if progress <= 0.02 or len(screen_pts) < 2:
         return frame
     segs = []
@@ -399,53 +536,89 @@ def draw_polyline_route(frame: Image.Image, screen_pts: list, progress: float, c
         return frame
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer, "RGBA")
-    d.line(pts, fill=(0, 0, 0, 195), width=width + 6, joint="curve")
-    d.line(pts, fill=(*color_rgb, 250), width=width, joint="curve")
+    d.line(pts, fill=(0, 0, 0, 205), width=width + 6, joint="curve")
+    d.line(pts, fill=(*color_rgb, 252), width=width, joint="curve")
     tx, ty = pts[-1]
     px, py = pts[-2]
     ang = math.atan2(ty - py, tx - px)
-    ah = 20
+    ah = 22
     a1 = (tx - ah * math.cos(ang - 0.55), ty - ah * math.sin(ang - 0.55))
     a2 = (tx - ah * math.cos(ang + 0.55), ty - ah * math.sin(ang + 0.55))
-    d.polygon([(tx, ty), a1, a2], fill=(*color_rgb, 255), outline=(0, 0, 0, 220))
+    d.polygon([(tx, ty), a1, a2], fill=(*color_rgb, 255), outline=(0, 0, 0, 225))
     return Image.alpha_composite(frame, layer)
 
 
-@lru_cache(maxsize=4)
-def _top_header_layer(kicker: str, masthead: str) -> Image.Image:
+def _headline_char_colors(row: str, row_idx: int, keywords: tuple) -> list[tuple[int, int, int]]:
+    """Assign high-impact Japanese TV-variety colors (Vermilion Red on numbers/brackets, Electric Yellow on punch row)."""
+    base = (255, 255, 255) if row_idx == 0 else (255, 230, 28)
+    red = (255, 44, 30)
+    yellow = (255, 232, 24)
+    cols = [base] * len(row)
+
+    # Highlight keywords in yellow (on row 0) or vermilion-red (on row 1)
+    for kw in keywords:
+        if not kw or len(kw) < 2:
+            continue
+        pos = 0
+        while True:
+            idx = row.find(kw, pos)
+            if idx == -1:
+                break
+            c_use = yellow if row_idx == 0 else red
+            for k in range(idx, idx + len(kw)):
+                cols[k] = c_use
+            pos = idx + len(kw)
+
+    # Pop numbers + counter units (1分, 7つ, 0本, 1ミリ, 2つの国, 300m, etc.) and 「…」 in vivid Vermilion-Red!
+    for m in re.finditer(r"(\d+[.,]?\d*(?:分|秒|時間|つ|本|ミリ|キロ|km|m|%|倍|県|国|人)?|「[^」]+」)", row):
+        for k in range(m.start(), m.end()):
+            cols[k] = red
+    return cols
+
+
+@lru_cache(maxsize=8)
+def _top_header_layer(kicker: str, masthead: str, keywords: tuple = ()) -> Image.Image:
+    """Giant 2-row ultra-bold Japanese TV-variety headline across the top without wasting space on tiny pills."""
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer, "RGBA")
-    for y in range(365):
-        a = int(178 * (1.0 - y / 365.0) ** 1.5)
-        d.line((0, y, W, y), fill=(6, 12, 24, a))
-
-    ktext = (kicker or "日本の地図ミステリー").strip()
-    fk = font_bold(28)
-    kb = d.textbbox((0, 0), ktext, font=fk)
-    kw = kb[2] - kb[0]
-    d.rounded_rectangle((W / 2 - kw / 2 - 22, 66, W / 2 + kw / 2 + 22, 114),
-                        radius=24, fill=(210, 38, 38, 235), outline=(255, 255, 255, 210), width=2)
-    d.text((W / 2, 90), ktext, font=fk, fill=(255, 255, 255, 255), anchor="mm")
+    for y in range(340):
+        a = int(196 * (1.0 - y / 340.0) ** 1.45)
+        d.line((0, y, W, y), fill=(4, 10, 22, a))
 
     rows = [r.strip() for r in (masthead or "").splitlines() if r.strip()]
     if not rows:
         return layer
-    if len(rows) == 1 and len(rows[0]) > 14:
+    if len(rows) == 1 and len(rows[0]) > 12:
         mid = len(rows[0]) // 2
         rows = [rows[0][:mid], rows[0][mid:]]
     rows = rows[:2]
 
     for idx, row in enumerate(rows):
-        size = 66 if idx == 0 else 62
-        while size > 42 and d.textlength(row, font=font_bold(size)) > 990:
+        size = 76 if idx == 0 else 74
+        while size > 44 and d.textlength(row, font=font_bold(size)) > 996:
             size -= 2
         f = font_bold(size)
-        y = 170 if idx == 0 else 256
-        fill = (255, 255, 255, 255) if idx == 0 else (255, 230, 35, 255)
-        d.text((W / 2, y + 5), row, font=f, fill=(0, 0, 0, 180), anchor="mm",
-               stroke_width=10, stroke_fill=(0, 0, 0, 180))
-        d.text((W / 2, y), row, font=f, fill=fill, anchor="mm",
-               stroke_width=9, stroke_fill=(10, 14, 24, 255))
+        y = 132 if len(rows) == 2 and idx == 0 else (234 if len(rows) == 2 else 178)
+        char_cols = _headline_char_colors(row, idx, keywords)
+        total_w = sum(d.textlength(ch, font=f) for ch in row)
+
+        # Pass 1: heavy outer black drop-shadow + thick black outline across the whole joined row
+        d.text((W / 2, y + 6), row, font=f, fill=(0, 0, 0, 210), anchor="mm",
+               stroke_width=14, stroke_fill=(0, 0, 0, 210))
+        d.text((W / 2, y), row, font=f, fill=(0, 0, 0, 255), anchor="mm",
+               stroke_width=12, stroke_fill=(6, 10, 20, 255))
+
+        # Pass 2: crisp white inner rim on red characters + vivid foreground fill
+        cx = W / 2 - total_w / 2
+        for ch, rgb in zip(row, char_cols):
+            cw = d.textlength(ch, font=f)
+            if rgb == (255, 44, 30):
+                d.text((cx + cw / 2, y), ch, font=f, fill=(*rgb, 255), anchor="mm",
+                       stroke_width=4, stroke_fill=(255, 255, 255, 250))
+                d.text((cx + cw / 2, y), ch, font=f, fill=(*rgb, 255), anchor="mm")
+            else:
+                d.text((cx + cw / 2, y), ch, font=f, fill=(*rgb, 255), anchor="mm")
+            cx += cw
     return layer
 
 
@@ -453,10 +626,10 @@ def _top_header_layer(kicker: str, masthead: str) -> Image.Image:
 def _bottom_shade() -> Image.Image:
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer, "RGBA")
-    for y in range(1320, H):
-        share = (y - 1320) / (H - 1320)
-        a = int(178 * (share ** 1.2))
-        d.line((0, y, W, y), fill=(6, 12, 22, a))
+    for y in range(1310, H):
+        share = (y - 1310) / (H - 1310)
+        a = int(205 * (share ** 1.15))
+        d.line((0, y, W, y), fill=(4, 10, 20, a))
     return layer
 
 
@@ -466,12 +639,12 @@ def _wrap_caption(text: str) -> list[str]:
         ln = ln.strip()
         if not ln:
             continue
-        if len(ln) > 18:
+        if len(ln) > 17:
             mid = len(ln) // 2
             best = mid
             for off in range(7):
                 for cand in (mid + off, mid - off):
-                    if 3 < cand < len(ln) - 3 and ln[cand - 1] in "、はがをにでとのも":
+                    if 3 < cand < len(ln) - 3 and ln[cand - 1] in "、。はがをにでとのも":
                         best = cand
                         break
                 if best != mid:
@@ -482,27 +655,27 @@ def _wrap_caption(text: str) -> list[str]:
     return wrapped[:3]
 
 
-def draw_caption_and_credit(frame: Image.Image, text: str, keywords: tuple, credit: str) -> Image.Image:
+def draw_caption_and_credit(frame: Image.Image, text: str, keywords: tuple, credit: str,
+                            reveal_share: float = 1.0) -> Image.Image:
+    """Large unboxed TV-broadcast Gothic Bold bottom subtitle with progressive mora reveal & yellow/red pops."""
     frame = Image.alpha_composite(frame, _bottom_shade())
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer, "RGBA")
     wrapped = _wrap_caption(text)
     if wrapped:
-        size = 50
-        while size > 38 and max(d.textlength(ln, font=font_bold(size)) for ln in wrapped) > 970:
+        size = 54
+        while size > 38 and max(d.textlength(ln, font=font_bold(size)) for ln in wrapped) > 984:
             size -= 2
         fc = font_bold(size)
         line_h = round(size * 1.44)
         base_y = 1485 - (len(wrapped) - 1) * (line_h // 2)
-        max_w = max(d.textbbox((0, 0), ln, font=fc)[2] for ln in wrapped)
-        top_box = base_y - 46
-        bot_box = base_y + (len(wrapped) - 1) * line_h + 46
-        d.rounded_rectangle((W / 2 - max_w / 2 - 28, top_box, W / 2 + max_w / 2 + 28, bot_box),
-                            radius=22, fill=(8, 14, 26, 198), outline=(255, 255, 255, 58), width=2)
+        total_chars = max(1, sum(len(ln) for ln in wrapped))
+        revealed = clamp(reveal_share) * total_chars
+        g_idx = 0
 
         for idx, ln in enumerate(wrapped):
             y = base_y + idx * line_h
-            hl_mask = [False] * len(ln)
+            hl_mask = [0] * len(ln)  # 0=white, 1=yellow, 2=red
             for kw in keywords:
                 if not kw:
                     continue
@@ -512,21 +685,33 @@ def draw_caption_and_credit(frame: Image.Image, text: str, keywords: tuple, cred
                     if found == -1:
                         break
                     for k in range(found, found + len(kw)):
-                        hl_mask[k] = True
+                        hl_mask[k] = 1
                     pos = found + len(kw)
-            total_w = d.textlength(ln, font=fc)
+            for m in re.finditer(r"\d+[.,]?\d*(?:分|秒|時間|つ|本|ミリ|キロ|km|m|%|倍|人)?", ln):
+                for k in range(m.start(), m.end()):
+                    hl_mask[k] = 1
+
+            total_w = sum(d.textlength(ch, font=fc) for ch in ln)
             cur_x = W / 2 - total_w / 2
-            d.text((W / 2, y), ln, font=fc, fill=(0, 0, 0, 255), anchor="mm",
-                   stroke_width=7, stroke_fill=(0, 0, 0, 255))
-            for ch, is_hl in zip(ln, hl_mask):
+            for ch, hl in zip(ln, hl_mask):
                 cw = d.textlength(ch, font=fc)
-                color = (255, 224, 32, 255) if is_hl else (255, 255, 255, 255)
-                d.text((cur_x + cw / 2, y), ch, font=fc, fill=color, anchor="mm")
+                alpha = 1.0 if reveal_share >= 0.999 else clamp((revealed - g_idx) / 1.2)
+                if alpha > 0.01:
+                    ez = ease_in_out(alpha)
+                    dy = round(4.0 * (1.0 - ez))
+                    a_fg = int(255 * ez)
+                    a_st = int(248 * ez)
+                    fg = (255, 230, 24, a_fg) if hl else (255, 255, 255, a_fg)
+                    d.text((cur_x + cw / 2, y + dy + 4), ch, font=fc, fill=(0, 0, 0, int(190 * ez)), anchor="mm",
+                           stroke_width=10, stroke_fill=(0, 0, 0, int(190 * ez)))
+                    d.text((cur_x + cw / 2, y + dy), ch, font=fc, fill=fg, anchor="mm",
+                           stroke_width=8, stroke_fill=(8, 12, 22, a_st))
                 cur_x += cw
+                g_idx += 1
 
     if credit:
         fcr = font_bold(22)
-        d.text((38, 1655), credit, font=fcr, fill=(230, 236, 245, 190), anchor="lm",
+        d.text((38, 1662), credit, font=fcr, fill=(230, 236, 245, 185), anchor="lm",
                stroke_width=3, stroke_fill=(0, 0, 0, 210))
     return Image.alpha_composite(frame, layer)
 
@@ -541,7 +726,7 @@ def _render_ground_photo(photo, progress: float) -> Image.Image:
     else:
         src = photo.image.convert("RGB")
     fx, fy = getattr(photo, "focus", (0.5, 0.48))
-    zoom = 1.0 + 0.065 * clamp(progress)
+    zoom = 1.0 + 0.075 * clamp(progress)
     scale = max(W / src.width, H / src.height) * zoom
     sw, sh = max(W, round(src.width * scale)), max(H, round(src.height * scale))
     resized = src.resize((sw, sh), Image.Resampling.BICUBIC)
@@ -550,7 +735,7 @@ def _render_ground_photo(photo, progress: float) -> Image.Image:
     cropped = resized.crop((ox, oy, ox + W, oy + H))
     if getattr(photo, "note", ""):
         rgba = cropped.convert("RGBA")
-        return draw_map_badge(rgba, (W / 2, 1285), photo.note, (255, 214, 50), size=36)
+        return draw_map_badge(rgba, (W / 2, 1285), photo.note, (255, 214, 50), size=38)
     return cropped.convert("RGBA")
 
 
@@ -583,15 +768,24 @@ class ChiriEngine:
         self.default_canvas = next(iter(self.canvases))
         self.polygons = resolve_polygons(spec.get("polygons") or {})
 
-    def render_map_view(self, mspec: dict, u: float, t_abs: float) -> Image.Image:
+    def render_map_view(self, mspec: dict, u: float, t_abs: float, is_hook_scene: bool = False) -> Image.Image:
         cname = mspec.get("canvas") or self.default_canvas
         canvas = self.canvases.get(cname) or self.canvases[self.default_canvas]
         p_from = mspec.get("from") or [135.75, 34.0, 180.0]
         p_to = mspec.get("to") or p_from
-        ez = ease_in_out(u)
+
+        curve = mspec.get("zoom_curve") or ("hook_slam" if is_hook_scene else "smooth")
+        if curve == "hook_slam":
+            # Rocket 78% of the zoom travel in the first 34% (~1.6s) of Scene 1 to grab eyeballs immediately!
+            if u < 0.34:
+                ez = 0.78 * ease_out_cubic(u / 0.34)
+            else:
+                ez = 0.78 + 0.22 * ease_in_out((u - 0.34) / 0.66)
+        else:
+            ez = ease_in_out(u)
+
         lon = p_from[0] + (p_to[0] - p_from[0]) * ez
         lat = p_from[1] + (p_to[1] - p_from[1]) * ez
-        # Logarithmic interpolation of km_wide gives natural constant-speed camera zoom!
         km0, km1 = max(1.0, float(p_from[2])), max(1.0, float(p_to[2]))
         km = math.exp(math.log(km0) + (math.log(km1) - math.log(km0)) * ez)
 
@@ -602,26 +796,37 @@ class ChiriEngine:
             if not pinfo:
                 continue
             fin = layer.get("fade_in")
-            mul = ease_in_out((u - fin[0]) / max(0.05, fin[1] - fin[0])) if isinstance(fin, list) and len(fin) == 2 else 1.0
+            # On Scene 1 hook, never leave polygons hidden at t=0.0s!
+            if is_hook_scene and fin:
+                mul = 1.0
+            else:
+                mul = ease_in_out((u - fin[0]) / max(0.05, fin[1] - fin[0])) if isinstance(fin, list) and len(fin) == 2 else 1.0
             color = hex_rgb(layer["color"]) if "color" in layer else pinfo["color"]
+            # Lift legacy timid fill alphas (e.g. 95) into vivid TV-map saturation (168+) unless explicitly tiny (<40)
+            raw_fill = int(layer.get("fill", 172))
+            if 45 <= raw_fill <= 130:
+                raw_fill = min(190, int(raw_fill * 1.65))
             frame = draw_glowing_polygons(
                 frame, pinfo["rings"], to_screen, color,
-                fill_alpha=int(layer.get("fill", 95) * mul),
-                border_alpha=int(layer.get("border", 245) * mul),
-                border_w=int(layer.get("width", 5)),
-                glow_r=int(layer.get("glow", 9)),
+                fill_alpha=int(raw_fill * mul),
+                border_alpha=int(layer.get("border", 252) * mul),
+                border_w=int(layer.get("width", 6)),
+                glow_r=int(layer.get("glow", 11)),
+                white_rim=bool(layer.get("white_rim", True)),
             )
 
         for route in mspec.get("routes") or ():
-            span = route.get("span") or [0.1, 0.85]
+            span = route.get("span") or [0.05, 0.80]
             prog = clamp((u - span[0]) / max(0.05, span[1] - span[0]))
             spts = [to_screen(pt[0], pt[1]) for pt in route.get("path") or ()]
             frame = draw_polyline_route(frame, spts, prog, hex_rgb(route.get("color", "#38bdf8")),
-                                        width=int(route.get("width", 8)))
+                                        width=int(route.get("width", 9)))
 
         for arr in mspec.get("arrows") or ():
-            span = arr.get("span") or [0.15, 0.80]
-            prog = ease_in_out((u - span[0]) / max(0.05, span[1] - span[0]))
+            span = arr.get("span") or ([0.0, 0.35] if is_hook_scene else [0.10, 0.75])
+            prog = 1.0 if (is_hook_scene and u >= span[1]) else ease_in_out((u - span[0]) / max(0.05, span[1] - span[0]))
+            if is_hook_scene:
+                prog = max(0.35, prog)  # visible arrow direction right from 0.0s on hook!
             p0 = to_screen(*arr["from"])
             p1 = to_screen(*arr["to"])
             frame = draw_dashed_curve(frame, p0, p1, prog, hex_rgb(arr.get("color", "#ffe63b")),
@@ -633,14 +838,20 @@ class ChiriEngine:
             col = hex_rgb(pulse.get("color", "#ffe600")) if isinstance(pulse, dict) else (255, 230, 0)
             frame = draw_pulsing_ring(frame, to_screen(pt[0], pt[1]), t_abs, color_rgb=col)
 
+        if mspec.get("marks"):
+            frame = draw_map_marks(frame, mspec["marks"], to_screen, t_abs)
+
+        if mspec.get("impact"):
+            frame = draw_impact_overlay(frame, mspec["impact"], to_screen, t_abs)
+
         placed_boxes = []
         for badge in mspec.get("badges") or ():
-            fin = float(badge.get("fade_in", 0.0))
+            fin = 0.0 if is_hook_scene else float(badge.get("fade_in", 0.0))
             alpha = ease_in_out((u - fin) / 0.18) if fin > 0 else 1.0
             frame = draw_map_badge(
                 frame, to_screen(*badge["at"]), badge["text"],
                 hex_rgb(badge.get("color", "#ff3c3c")),
-                size=int(badge.get("size", 38)),
+                size=int(badge.get("size", 40)),
                 alpha_mul=alpha,
                 placed_boxes=placed_boxes,
             )
@@ -653,31 +864,40 @@ class ChiriEngine:
         sphotos = self.photos.get(index) or []
         voice_cr = "VOICEVOX:青山龍星"
 
-        # Pure photo scene (no map spec)
-        if not mspec and sphotos:
+        # Pure photo scene ( ONLY allowed after Scene 0 — Scene 0 MUST open on the colored map hook! )
+        if not mspec and sphotos and index > 0:
             slot = min(len(sphotos) - 1, int(u * len(sphotos)))
             sub_u = clamp(u * len(sphotos) - slot)
             p = sphotos[slot]
             credit = f"写真：{p.creator} ({p.license or 'CC'}) / {voice_cr}"
             return _render_ground_photo(p, sub_u), credit
 
-        map_credit = f"地図・航空写真：国土地理院 / {voice_cr}"
-        base_map = self.render_map_view(mspec or {}, u, t_abs)
+        # If Scene 0 omitted `map`, fall back to next scene's map so `0.0s` NEVER shows an uncolored gray photo!
+        effective_mspec = mspec
+        if index == 0 and not effective_mspec:
+            effective_mspec = next((m for m in self.scene_maps if isinstance(m, dict)), {})
 
-        # Mixed map + ground photo cut inside the same scene (photo pops in at its `line`!)
-        if sphotos and line_starts:
+        map_credit = f"地図・航空写真：国土地理院 / {voice_cr}"
+        base_map = self.render_map_view(effective_mspec or {}, u, t_abs, is_hook_scene=(index == 0))
+
+        # Mixed map + ground photo cut inside the same scene (blocked during 0.0s..3.5s of Scene 0!)
+        if sphotos and line_starts and not (index == 0 and local_t < 3.5):
             active_photo = None
             p_start, p_end = 0.0, scene_dur
             for k, p in enumerate(sphotos):
+                if index == 0 and p.line <= 0:
+                    continue
                 ln = p.line if p.line >= 0 else len(line_starts) - 1
                 st = line_starts[min(ln, len(line_starts) - 1)]
+                if index == 0:
+                    st = max(3.5, st)
                 en = scene_dur if k + 1 >= len(sphotos) else line_starts[min(max(ln + 1, sphotos[k + 1].line), len(line_starts) - 1)]
                 if st - 0.15 <= local_t <= en + 0.15:
                     active_photo, p_start, p_end = p, st, max(st + 0.5, en)
             if active_photo is not None:
                 pu = clamp((local_t - p_start) / max(0.4, p_end - p_start))
                 p_img = _render_ground_photo(active_photo, pu)
-                fade = ease_in_out((local_t - (p_start - 0.15)) / 0.30)
+                fade = ease_in_out((local_t - (p_start - 0.15)) / 0.25)
                 credit = f"写真：{active_photo.creator} ({active_photo.license or 'CC'}) / {voice_cr}"
                 if fade < 0.99:
                     return Image.blend(base_map, p_img, fade), credit
@@ -685,9 +905,9 @@ class ChiriEngine:
 
         return base_map, map_credit
 
-    def compose(self, visual: Image.Image, caption_text: str, credit: str) -> Image.Image:
-        frame = Image.alpha_composite(visual, _top_header_layer(self.kicker, self.masthead))
-        frame = draw_caption_and_credit(frame, caption_text, self.keywords, credit)
+    def compose(self, visual: Image.Image, caption_text: str, credit: str, reveal_share: float = 1.0) -> Image.Image:
+        frame = Image.alpha_composite(visual, _top_header_layer(self.kicker, self.masthead, self.keywords))
+        frame = draw_caption_and_credit(frame, caption_text, self.keywords, credit, reveal_share=reveal_share)
         return frame.convert("RGB")
 
 
@@ -713,7 +933,6 @@ def encode_chiri(beats, release, photos, demo, intervals, captions, wav, out):
     offline = bool(demo) or not bool(((getattr(release, "extra", None) or {}).get("chiri") or {}).get("canvases"))
     engine = ChiriEngine(beats, release, photos, offline=offline)
 
-    # Compute local line start offsets per scene for mixed map+photo transitions
     scene_line_starts = []
     cap_cursor = 0
     total_chunks = sum(len(R.caption_chunks(ln)) for b in beats for ln in b.lines)
@@ -728,15 +947,15 @@ def encode_chiri(beats, release, photos, demo, intervals, captions, wav, out):
             starts = [dur * k / max(1, len(beat.lines)) for k in range(len(beat.lines))]
         scene_line_starts.append(starts)
 
-    vis0, cr0 = engine.render_scene_visual(0, min(1.0, intervals[0][1] * 0.3), intervals[0][1], 0.5, scene_line_starts[0])
-    cover = engine.compose(vis0, captions[0].text if captions else "", cr0)
+    vis0, cr0 = engine.render_scene_visual(0, min(0.8, intervals[0][1] * 0.25), intervals[0][1], 0.4, scene_line_starts[0])
+    cover = engine.compose(vis0, captions[0].text if captions else "", cr0, reveal_share=1.0)
     cover.save(out / "cover.jpg", quality=92)
 
     duration = intervals[-1][1]
     cmd = _audio_cmd(wav, release, duration, out / "video.mp4")
     cue = 0
     frame_index = 0
-    fade_sec = 0.28
+    fade_sec = 0.22
 
     with subprocess.Popen(cmd, stdin=subprocess.PIPE) as process:
         try:
@@ -746,8 +965,22 @@ def encode_chiri(beats, release, photos, demo, intervals, captions, wav, out):
                     moment = frame_index / FPS
                     while cue + 1 < len(captions) and moment >= captions[cue].end:
                         cue += 1
-                    shown = cue - 1 if cue and moment < captions[cue].start else cue
-                    cap_txt = captions[shown].text if captions else ""
+
+                    cap_txt, share = "", 1.0
+                    if captions:
+                        if cue and moment < captions[cue].start:
+                            shown = cue - 1
+                            cap_txt = captions[shown].text
+                            share = 1.0
+                        else:
+                            cap = captions[cue]
+                            if moment < cap.start - 0.02:
+                                cap_txt, share = "", 0.0
+                            else:
+                                cap_txt = cap.text
+                                span = max(0.08, cap.end - cap.start)
+                                u_cap = clamp((moment - cap.start + 0.05) / span)
+                                share = _read_share(getattr(cap, "marks", ()), u_cap) if moment < cap.end else 1.0
 
                     vis, cr = engine.render_scene_visual(s_idx, moment - s_start, s_dur, moment, scene_line_starts[s_idx])
                     if s_idx > 0 and (moment - s_start) < fade_sec:
@@ -758,9 +991,9 @@ def encode_chiri(beats, release, photos, demo, intervals, captions, wav, out):
                         )
                         vis = Image.blend(p_vis, vis, ease_in_out((moment - s_start) / fade_sec))
 
-                    frame = engine.compose(vis, cap_txt, cr)
-                    if duration - moment < 0.7:
-                        edge = ease_in_out(max(0.0, (duration - moment) / 0.7))
+                    frame = engine.compose(vis, cap_txt, cr, reveal_share=share)
+                    if duration - moment < 0.65:
+                        edge = ease_in_out(max(0.0, (duration - moment) / 0.65))
                         frame = Image.blend(Image.new("RGB", (W, H), "#000000"), frame, edge)
                     process.stdin.write(frame.tobytes())
                     frame_index += 1
@@ -783,12 +1016,12 @@ def stills_chiri(beats, release, photos, out):
     for idx, beat in enumerate(beats):
         sphotos = (photos or {}).get(idx) or []
         mspec = engine.scene_maps[idx] if idx < len(engine.scene_maps) else None
-        moments = [2.5, 7.5] if (mspec and sphotos) else [5.0]
+        moments = [1.5, 7.5] if (mspec and sphotos) else [1.8 if idx == 0 else 5.0]
         lstarts = [10.0 * k / max(1, len(beat.lines)) for k in range(len(beat.lines))]
         for sub_i, m in enumerate(moments, 1):
             vis, cr = engine.render_scene_visual(idx, m, 10.0, idx * 10.0 + m, lstarts)
             cap = R.caption_chunks(beat.lines[min(len(beat.lines) - 1, sub_i - 1)])[0]
-            frame = engine.compose(vis, cap, cr)
+            frame = engine.compose(vis, cap, cr, reveal_share=1.0)
             name = f"scene-{idx + 1:02}" + (f"-{sub_i}" if len(moments) > 1 else "")
             frame.save(out / f"{name}.jpg", quality=88)
             tiles.append(frame.resize((405, 720), Image.Resampling.BICUBIC))
@@ -799,5 +1032,5 @@ def stills_chiri(beats, release, photos, out):
     for idx, tile in enumerate(tiles):
         sheet.paste(tile, (10 + idx % columns * 415, 10 + idx // columns * 730))
     close_clips()
-    sheet.save(out / "sheet.jpg", quality=85)
-    (out / "edits.md").write_text("# Bản đồ vệ tinh & ảnh thực địa (khung chiri — Kênh 14)\n", encoding="utf-8")
+    sheet.save(out / "sheet.jpg", quality=86)
+    (out / "edits.md").write_text("# Bản đồ vệ tinh tương phản cao + con số xung kích 0.0s (khung chiri — Kênh 14)\n", encoding="utf-8")

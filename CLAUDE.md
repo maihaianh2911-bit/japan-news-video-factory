@@ -23,7 +23,7 @@ Từ ngày **14/12/2026** (ưu tiên cao nhất, thắng mọi dòng lịch sử
 | ~~11~~ | *(RPM thấp)* | `11. Review phim B (ĐÃ NGHỈ)` | — | **ĐÃ NGHỈ 14/12/2026** — không mở phiếu mới. |
 | **12** | `@kazoku_kenko_1` (`10.7K`, ở lại Beta) | `12. Truyện 2ch gia đình A` | `2ch` | **2ch家族・相続スカッと** (Chốt **Kiểu 1** sáng 15/12/2026): Điều dưỡng cha mẹ già (`介護`), thừa kế (`遺産相続`), mẹ chồng/anh em lật kèo (`62–66 s`). **Nửa trên (`55–60%`) bắt buộc là nhân vật `いらすとや` (Irasutoya) ghép trên nền phòng khách/nhà cửa Nhật đổi biểu cảm theo từng câu thoại** + **nửa dưới chỉ hiện GỌN 1 hộp thoại chữ to của người đang nói** + **phân giọng nam/nữ `VOICEVOX` theo từng vai** (**CẤM** dựng bảng toàn chữ cũ). |
 | **13** | (`11K` psych/royal, chưa nhảy RPM) | `13. Tâm lý người trưởng thành` | `neon` | **大人の人間心理・言葉** (`news/neon.py`, nâng cấp 15/12/2026 theo hướng `@tosi_hitomote`): `66–76 s` ở `speed: 1.10`, giọng trầm ấm (`pitchScale=-0.015`). **Bố cục 3 tầng trên nền `#090c15`**: thẻ trắng bo góc chữ Mincho đen + đỏ đất nung `#a23a1c` ở trên & dải tóm tắt trắng dưới đáy + **sân khấu `16:9` hoạt hình cắt giấy 2D thủ công (`25` ẩn dụ thị giác đổi liên tục ~3–4s theo từng câu đọc, vân giấy Washi & đèn spotlight sàn)** + **phụ đề trượt sáng theo từng chữ đọc** trong mép dưới sân khấu. |
-| **14** | `@inochi_no_ketsudan` (`11.8K`, chưa nhảy RPM) | `14. Bí ẩn Bản đồ & Địa lý` | `chiri` | **地理・地図の謎** (`news/chiri.py`): Vùng đất bay (`飛び地`), ranh giới tỉnh kỳ lạ, làng/đảo biệt lập (`62–66 s`). Bản đồ vệ tinh `国土地理院 seamlessphoto` + polygon tỉnh phát sáng + vòng radar + mũi tên động xen ~35% ảnh thực địa thật. |
+| **14** | `@inochi_no_ketsudan` (`11.8K`, chưa nhảy RPM) | `14. Bí ẩn Bản đồ & Địa lý` | `chiri` | **衝撃地図・生存と境界の謎** (`news/chiri.py`, nâng cấp Hướng 1 ngày 15/12/2026): Đề tài bản đồ **Sốc / Sinh tồn – Thiên tai / Nghịch lý ai cũng biết** (`speed: 1.18–1.22`, cấm câu mở *「日本の地図をよく見ると…」*). **Ngay `0.0 s` bắt buộc hiện bản đồ tô mảng màu kẹo tương phản cực rực + viền trắng sắc nét trên biển xanh cô-ban + vòng tâm chấn đỏ khổng lồ (`1分` / `7つの県` / `❌`) + cú slam-zoom `1.6 s` đầu** (cấm mở `0.0 s` bằng ảnh vệ tinh xám trơn). |
 
 ### Quy chuẩn Hình ảnh & Âm thanh Bắt buộc trên Toàn bộ 12 Kênh
 - **Âm thanh chuẩn phát sóng đồng nhất `-9.3 dB` trên cả 12 kênh**: Giọng `VOICEVOX:青山龍星` to, dày, rõ (`"voice": 2.4`, `mean_volume ~ -9.2 đến -9.6 dB`, `amix=normalize=0` để nhạc nền không bao giờ dìm tiếng đọc). Cả `news/render.py`, `news/talk.py`, `news/chiri.py`, `news/neon.py` và `news/ura.py` đều dùng chung bộ khuếch đại + `alimiter` của `render.loudness()`.
@@ -44,7 +44,7 @@ Từ ngày **14/12/2026** (ưu tiên cao nhất, thắng mọi dòng lịch sử
   5. **Soi khung hình từng giây trên bản `.mp4` (Đầu – Giữa – Cuối mỗi cảnh)**:
      - Với ảnh chân dung dọc có vương miện (`ティアラ`), mũ quân phục hoặc đầu người cao: bắt buộc đặt `"focus": [0.5, 0.0]`–`[0.5, 0.12]` (hoặc `"fit": "contain"`) để không bao giờ xén mất đỉnh vương miện/đỉnh đầu; cấm đặt `push-in` vào khe giữa 2 người làm xén nửa mặt cả hai bên mép trái/phải.
      - Với mọi đoạn cắt `video:`: bắt buộc trích xuất kiểm tra đủ **3 mốc Đầu – Giữa – Cuối** của khoảng `[start, start + seconds]` để không bao giờ lọt cú chuyển cảnh (`scene cut`) sẵn có trong video gốc nhảy sang cảnh phi hành gia chụp selfie hoặc MC trường quay.
-     - Bố cục chữ & bản đồ không chồng đè: thẻ năm `era` của `kiroku` nằm dưới tiêu đề `KIROKU_TOP` (`y=344`); nhãn địa danh của `tools/kiroku_zu.py` và `news/chiri.py` luôn giữ trong vùng an toàn `y = 375–1310` và tự tách chống đè hộp chữ (`placed_boxes`).
+     - Bố cục chữ & bản đồ không chồng đè: thẻ năm `era` của `kiroku` nằm dưới tiêu đề `KIROKU_TOP` (`y=344`); nhãn địa danh của `tools/kiroku_zu.py` và `news/chiri.py` luôn giữ trong vùng an toàn `y = 325–1315` và tự tách chống đè hộp chữ (`placed_boxes`).
 - **Bộ lọc Chống Gậy & Bảo Vệ RPM Tuyệt Đối cho Kênh 1 (Tài khoản chủ lực RPM cao)** — áp dụng bắt buộc cho mọi bài Thiên hoàng / Thế chiến 2 / Hoàng실:
   1. **Loại bỏ hẳn đề tài nổ súng ám sát / máu me**: Không làm các vụ nổ súng, ném bom ám sát trực diện nguyên thủ (như `虎ノ門事件`, `桜田門事件`) vì rất nhạy cảm với AI quét bạo lực cực đoan tại Nhật.
   2. **Từ vựng sạch chuẩn đài NHK (Cấm từ khóa đỏ dễ ăn gậy/tắt kiếm tiền)**: Tuyệt đối không dùng các từ `暗殺`, `銃撃`, `虐殺`, `殺戮`, `死体`, `血まみれ`, `焼けただれた`, `処刑`, `自決`, `自殺`, `洗脳` trong cả lời đọc, chữ trên hình lẫn caption. Thay bằng cách diễn đạt trang trọng: `命を落とした` / `犠牲になった人々`, `焼け野原となった街`, `傷を負った人々`, `長い抑留生活`.
@@ -65,7 +65,7 @@ Từ ngày **14/12/2026** (ưu tiên cao nhất, thắng mọi dòng lịch sử
     - **Kênh 10** (`Đền chùa & Lễ nghi`): `#神社 #開運 #雑学 #日本` (+ 1–2 tag riêng, vd `#参拝 #初詣`)
     - **Kênh 12** (`2ch gia đình`): `#2ch #スカッと #家族 #人間関係` (+ 1–2 tag riêng, vd `#義母 #介護`)
     - **Kênh 13** (`Tâm lý trưởng thành`): `#心理学 #人間関係 #言葉 #名言` (+ 1–2 tag riêng, vd `#夫婦`)
-    - **Kênh 14** (`Bản đồ & Địa lý`): `#地理 #地図 #雑学 #日本` (+ 1–2 tag riêng, vd `#和歌山 #飛び地`)
+    - **Kênh 14** (`Bản đồ & Địa lý`): `#地理 #地図 #雑学 #日本` (+ 1–2 tag riêng, vd `#九州 #南海トラフ`)
 
 ### Luật Riêng Kênh 5 (`style: "ura"` — `5. Quy luật ngầm Xã hội & Tiền bạc` / `社会の裏ルール`, chốt 15/12/2026)
 1. **Định vị Nội dung & Cấu trúc Kịch bản (`65–80 s`, `18–22 câu`, `speed: 1.18–1.24`, `line_pause: 0.08–0.10`)**:
@@ -78,6 +78,18 @@ Từ ngày **14/12/2026** (ưu tiên cao nhất, thắng mọi dòng lịch sử
 3. **Luật Dựng & Phụ đề Mincho Giữa Ngực (`news/ura.py`)**:
    - Đổi tranh liên tục theo từng câu đọc (`~3.2–4.0 s/tranh`) kèm chuyển động camera (`push`, `pull`, `pan`) mượt + hạt giấy mịn.
    - Phụ đề `ShipporiMinchoB1-ExtraBold` (`52–54 px`) đặt giữa ngực (`y ~ 1140`) trượt sáng từ trái sang phải khớp từng âm `VOICEVOX:青山龍星` theo **5 chế độ**: `"normal"` (trắng viền đen), `"red"` (đỏ tươi cho câu hook `0.0 s` & câu chốt), `"gold_box"` (dải đen mờ ôm chữ + chữ kem viền sáng vàng kim cho quy luật tài sản), `"red_box"` (dải đen mờ + chữ đỏ cho luật ngầm công sở), và `"bw_red"` (nền tranh giật sang đen trắng tương phản cao + rung nhẹ + chữ đỏ ở câu lật giữa bài).
+
+### Luật Riêng Kênh 14 (`style: "chiri"` — `14. Bí ẩn Bản đồ & Địa lý` — Nâng cấp Hướng 1 ngày 15/12/2026)
+1. **Đổi Ngách Đề Tài Bản Đồ Gây Sốc / Sinh Tồn / Nghịch Lý Quen Thuộc (Khớp cả tệp follower `@inochi_no_ketsudan`)**:
+   - **Bỏ đề tài lịch sử hành chính khô khan**; chỉ chọn 3 mỏ đề tài bản đồ nổ view cao tại Nhật:
+     1. **Bản đồ Sinh tồn & Thiên tai cực đoan**: Thị trấn sóng thần `南海トラフ` ập tới chỉ sau **`1分`** (`串本町`...), nơi duy nhất không giáp biển/nằm dưới mực nước biển, đường bay hạ cánh thấp `300m` sát mặt biển...
+     2. **Nghịch lý Tên gọi & Ranh giới ai ở Nhật cũng biết**: *Chỉ có `7` tỉnh sao lại gọi là `九州` (9 châu)?*, *Cùng 1 tỉnh `愛知県` mà `尾張` và `三河` như 2 quốc gia khác nhau*, *Rộng ngang 23 quận Tokyo nhưng không có lấy `1` tuyến tàu điện*.
+     3. **Địa điểm Cô lập & Biên giới sát vách**: *Di sản thế giới ở Nhật không có nổi `1` con đường đi vào (`知床岬`)*, *Hòn đảo Nga nằm sát vách Hokkaido mắt thường nhìn thấy*.
+2. **Luật Kịch Bản & Nhịp Đọc Nhanh (`speed: 1.18–1.22`, `line_pause: 0.10–0.14`, `62–70 s`)**:
+   - **CẤM TUYỆT ĐỐI** mở đầu bằng câu rề rà *「日本の地図をよく見ると…」* hay đọc lặp lại nguyên văn tiêu đề trên đầu. Câu đầu tiên ở `0.0 s` phải đập thẳng con số / nghịch lý gây sốc ngay trong `2.5 giây` đầu!
+3. **Luật Hình Ảnh `3 Giây Đầu` (`news/chiri.py`) — Cấm Ảnh Vệ Tinh Xám Trơn**:
+   - **Scene 1 (`0.0 s`) BẮT BUỘC mở thẳng bằng Bản đồ tô mảng màu tương phản cực mạnh (`fill: 175–190`) + đường viền trắng sắc nét (`white_rim: true`) trên nền biển xanh cô-ban đậm** (code `ChiriEngine` đã khóa cứng không cho ảnh thực địa/vệ tinh xám che mất `3.5 s` đầu).
+   - **Bắt buộc gắn tối thiểu 1 dấu tiêu điểm khổng lồ ngay tại `0.0 s`**: `"impact": {"kind": "danger_circle", "big": "1分", ...}` (vòng tâm chấn đỏ phát sóng xung kích), `"impact": {"kind": "counter_circle", "big": "7", "sub": "つの県"}` (huy hiệu đếm to), hoặc `"marks": [{"kind": "x", ...}]` (dấu `❌` đỏ to), kết hợp cú **`"hook_slam"` zoom nhanh trong `1.6 s` đầu** + tiêu đề Gothic 2 dòng cỡ lớn `74–76 px` tô đỏ viền trắng vào con số và phụ đề không hộp trượt theo giọng đọc.
 
 ### 11/12/2026: channel 1 becomes 昭和の物語 — this wins over every older line of this file about what channel 1 makes
 The owner, 11/12/2026: "Chủ đề hoàng gia k còn nội dung để làm nữa rồi, với tệp khán giả 80% 35+ thế này, có thể tiếp

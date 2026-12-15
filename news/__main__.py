@@ -133,7 +133,7 @@ def main():
         wav = Path(scratch) / "voice.wav"
         intervals, captions = narration(
             beats, wav, speed=release.speed, line_pause=release.line_pause,
-            exact=bool((getattr(release, "fx", None) or {}).get("text")) or release.style in ("neon", "ura"),
+            exact=bool((getattr(release, "fx", None) or {}).get("text")) or release.style in ("neon", "ura", "chiri"),
             scene_pause=release.scene_pause,
             speaker_choice=getattr(release, "speaker", ""),
             warm=(release.style == "neon"),

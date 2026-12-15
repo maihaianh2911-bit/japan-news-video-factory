@@ -75,7 +75,7 @@ CHANNELS = {
     11: ("Review phim B (ĐÃ NGHỈ)", NEWS, "5319e7", "ĐÃ NGHỈ từ 14/12/2026 — giữ bảng lịch sử cũ để tra chống trùng"),
     12: ("Truyện 2ch gia đình A", NEWS, "006b75", "Truyện bảng tin 2ch gia đình – điều dưỡng cha mẹ già – thừa kế lật kèo (kênh ở lại beta) — tự dựng, khung 2ch"),
     13: ("Tâm lý người trưởng thành", NEWS, "d11f1f", "Tâm lý & mối quan hệ tuổi 35–75+ — bố cục 3 tầng thẻ trắng Mincho + sân khấu 16:9 hoạt hình cắt giấy 2D ẩn dụ theo từng câu + phụ đề trượt theo từng chữ đọc; khung neon"),
-    14: ("Bí ẩn Bản đồ & Địa lý", NEWS, "4b0082", "Bí ẩn bản đồ & địa lý Nhật Bản — bản đồ vệ tinh 国土地理院 + vùng sáng ranh giới tỉnh/vùng lõm + mũi tên động xen ảnh thực địa thật; khung chiri"),
+    14: ("Bí ẩn Bản đồ & Địa lý", NEWS, "4b0082", "Bản đồ sốc / sinh tồn thiên tai / nghịch lý địa lý Nhật — mở 0.0s bằng mảng màu tỉnh tương phản cao viền trắng trên biển xanh cô-ban + vòng tâm chấn/con số to + slam-zoom; khung chiri"),
 }
 # The 12 active production accounts locked on 14/12/2026 (channels 3 and 11 are retired).
 RETIRED = {3, 11}
@@ -94,7 +94,7 @@ MAKES = {
     11: ("(đã nghỉ)", "không mở phiếu mới"),
     12: ("2ch", "thẻ thoại bảng tin vẽ bằng máy (news/talk.py); tranh minh hoạ nếu có"),
     13: ("neon", "3 tầng thẻ trắng Mincho + sân khấu 16:9 hoạt hình cắt giấy 2D 25 ẩn dụ + phụ đề trượt (news/neon.py)"),
-    14: ("chiri", "bản đồ vệ tinh 国土地理院 + polygon phát sáng + mũi tên động + ảnh thực địa thật (news/chiri.py)"),
+    14: ("chiri", "bản đồ 0.0s tô mảng màu tương phản cao viền trắng + vòng tâm chấn/con số lớn + slam-zoom + phụ đề trượt không hộp (news/chiri.py)"),
 }
 
 # Channel 1 is pure Imperial & Shōwa Emperor decisions (皇室の物語, 皇室の話題, 皇室秘話, 令和の皇室); Channel 4 is 昭和の物語 (Shōwa stars & figures).
