@@ -74,7 +74,7 @@ CHANNELS = {
     10: ("Đền chùa & Lễ nghi Nhật", NEWS, "0052cc", "Bí ẩn Đền chùa, Tâm linh Thần đạo & Phép tắc truyền thống (神社・風習と日本の禁忌) — ảnh 4K & Video B-roll đền Thần đạo Nhật lộ 100% không khung che + chữ Mincho sơn son thếp vàng; khung jinja"),
     11: ("Review phim B (ĐÃ NGHỈ)", NEWS, "5319e7", "ĐÃ NGHỈ từ 14/12/2026 — giữ bảng lịch sử cũ để tra chống trùng"),
     12: ("Truyện 2ch gia đình A", NEWS, "006b75", "Truyện bảng tin 2ch gia đình – điều dưỡng cha mẹ già – thừa kế lật kèo (kênh ở lại beta) — tự dựng, khung 2ch"),
-    13: ("Tâm lý người trưởng thành", NEWS, "d11f1f", "Tâm lý & câu nói cấm kỵ tuổi 35–75+ — sân khấu bầu trời sao & ẩn dụ người que phát sáng Neon, phụ đề trượt theo từng chữ đọc; khung neon"),
+    13: ("Tâm lý người trưởng thành", NEWS, "d11f1f", "Tâm lý & mối quan hệ tuổi 35–75+ — bố cục 3 tầng thẻ trắng Mincho + sân khấu 16:9 hoạt hình cắt giấy 2D ẩn dụ theo từng câu + phụ đề trượt theo từng chữ đọc; khung neon"),
     14: ("Bí ẩn Bản đồ & Địa lý", NEWS, "4b0082", "Bí ẩn bản đồ & địa lý Nhật Bản — bản đồ vệ tinh 国土地理院 + vùng sáng ranh giới tỉnh/vùng lõm + mũi tên động xen ảnh thực địa thật; khung chiri"),
 }
 # The 12 active production accounts locked on 14/12/2026 (channels 3 and 11 are retired).
@@ -93,7 +93,7 @@ MAKES = {
     10: ("jinja", "ảnh 4K & Video B-roll đền Thần đạo Nhật lộ 100% không khung che + chữ Shippori Mincho sơn son thếp vàng"),
     11: ("(đã nghỉ)", "không mở phiếu mới"),
     12: ("2ch", "thẻ thoại bảng tin vẽ bằng máy (news/talk.py); tranh minh hoạ nếu có"),
-    13: ("neon", "sân khấu sao + người que phát sáng Neon 2x + phụ đề trượt theo từng chữ đọc (news/neon.py)"),
+    13: ("neon", "3 tầng thẻ trắng Mincho + sân khấu 16:9 hoạt hình cắt giấy 2D 25 ẩn dụ + phụ đề trượt (news/neon.py)"),
     14: ("chiri", "bản đồ vệ tinh 国土地理院 + polygon phát sáng + mũi tên động + ảnh thực địa thật (news/chiri.py)"),
 }
 

@@ -5,20 +5,20 @@
   "date": "2026-12-15",
   "max_seconds": 80,
   "style": "neon",
-  "kicker": "人間心理",
+  "kicker": "口癖の裏にある「認めてほしい」心理",
   "masthead": "歳を重ねるほど、\n人が離れていく6つの口癖",
   "keywords": [
-    "口癖",
+    "人が離れていく",
+    "認めてほしい",
     "本音",
     "押しつけ",
     "信頼",
-    "否定",
     "そうだったんだね"
   ],
   "pace": {
-    "speed": 1.06,
-    "line_pause": 0.26,
-    "scene_pause": 0.42
+    "speed": 1.1,
+    "line_pause": 0.18,
+    "scene_pause": 0.28
   },
   "voice": 2.4,
   "fx": {
@@ -36,12 +36,13 @@
   "scenes": [
     {
       "label": "導入",
-      "neon": {
-        "act": "crossed_bubble",
-        "bg": "#1a0a16",
-        "keyword": "口癖",
-        "strike": false
-      },
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "cafe_drift",
+          "bg": "#3e322c"
+        }
+      ],
       "lines": [
         "歳を重ねるほど、周りから人が離れていく6つの口癖。"
       ]
@@ -51,21 +52,25 @@
       "neon": [
         {
           "from_line": 0,
-          "split_line": 1,
-          "act": "house_compare",
-          "bg": "#151226",
-          "keyword": "昔自慢",
-          "pill": "昔はもっと大変だ",
-          "strike": true
+          "act": "height_pushdown",
+          "bg": "#3a2c36",
+          "pill": "昔はもっと大変"
+        },
+        {
+          "from_line": 1,
+          "act": "mailbox_empty",
+          "bg": "#242e3c"
         },
         {
           "from_line": 2,
-          "split_line": 3,
-          "act": "blocks_shatter",
-          "bg": "#1b140d",
-          "keyword": "押しつけ",
-          "pill": "あなたのためよ",
-          "strike": true
+          "act": "halo_preach",
+          "bg": "#42382c",
+          "pill": "あなたのため"
+        },
+        {
+          "from_line": 3,
+          "act": "overwater_plant",
+          "bg": "#263630"
         }
       ],
       "lines": [
@@ -80,21 +85,25 @@
       "neon": [
         {
           "from_line": 0,
-          "split_line": 1,
-          "act": "closed_door",
-          "bg": "#0a1622",
-          "keyword": "もう歳だ",
-          "pill": "どうせ歳だから",
-          "strike": true
+          "act": "conveyor_loop",
+          "bg": "#382c34",
+          "pill": "どうせ歳だから"
+        },
+        {
+          "from_line": 1,
+          "act": "spotlight_shadow",
+          "bg": "#403428"
         },
         {
           "from_line": 2,
-          "split_line": 3,
-          "act": "wall_drift",
-          "bg": "#1a1109",
-          "keyword": "追い打ち",
-          "pill": "だから言ったでしょ",
-          "strike": true
+          "act": "loudspeaker_wall",
+          "bg": "#3e2c2a",
+          "pill": "だから言った"
+        },
+        {
+          "from_line": 3,
+          "act": "taxi_leave",
+          "bg": "#22303a"
         }
       ],
       "lines": [
@@ -109,21 +118,30 @@
       "neon": [
         {
           "from_line": 0,
-          "split_line": 1,
-          "act": "locked_chest",
-          "bg": "#1e0d14",
-          "keyword": "でも・だって",
-          "pill": "でもさ…",
-          "strike": true
+          "act": "pingpong_hijack",
+          "bg": "#283834",
+          "pill": "でも・だって"
+        },
+        {
+          "from_line": 1,
+          "act": "ball_to_thorn",
+          "bg": "#3c2a30"
         },
         {
           "from_line": 2,
-          "split_line": 4,
-          "act": "silent_rain",
-          "bg": "#081420",
-          "keyword": "どうせ私",
-          "pill": "どうせ私なんて",
-          "strike": true
+          "act": "bench_wall",
+          "bg": "#242c38"
+        },
+        {
+          "from_line": 3,
+          "act": "phone_kidoku",
+          "bg": "#202c3a",
+          "pill": "どうせ私なんて"
+        },
+        {
+          "from_line": 4,
+          "act": "battery_drain",
+          "bg": "#2a3630"
         }
       ],
       "lines": [
@@ -139,28 +157,24 @@
       "neon": [
         {
           "from_line": 0,
-          "split_line": 1,
-          "act": "spotlight_others",
-          "bg": "#120c20",
-          "keyword": "心の裏返し",
-          "strike": false
+          "act": "mirror_pause",
+          "bg": "#3a3038"
+        },
+        {
+          "from_line": 1,
+          "act": "warm_house_heart",
+          "bg": "#423428"
         },
         {
           "from_line": 2,
-          "split_line": 2,
-          "act": "thaw_bridge",
-          "bg": "#0b1c18",
-          "keyword": "受け止める",
-          "strike": false
+          "act": "cafe_harmony",
+          "bg": "#3e322c"
         },
         {
           "from_line": 3,
-          "split_line": 3,
-          "act": "warm_thankyou",
-          "bg": "#1c1308",
-          "keyword": "うなずく",
-          "pill": "そうだったんだね",
-          "strike": false
+          "act": "moon_share",
+          "bg": "#243240",
+          "pill": "そうだったんだね"
         }
       ],
       "lines": [
