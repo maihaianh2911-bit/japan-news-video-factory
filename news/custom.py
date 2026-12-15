@@ -545,8 +545,8 @@ def reuse_problems(scenes, searches):
                 problems.append(f"scene {number}: picture {name} is already used in scene {seen[key]}: no picture and no "
                                 f"cut twice in one video (owner, 8/12/2026)")
             elif is_vid:
-                overlap = next((sc for ( prev_name, prev_start), sc in seen.items()
-                                if isinstance(prev_start, float) and prev_name == name and abs(cur_start - prev_start) < 6.0), None)
+                overlap = next((sc for k, sc in seen.items()
+                                if isinstance(k, tuple) and k[0] == name and abs(cur_start - k[1]) < 6.0), None)
                 if overlap is not None:
                     problems.append(f"scene {number}: video {name} at {cur_start:g}s overlaps scene {overlap}: "
                                     f"choose another clip or a moment at least 6s apart")

@@ -33,9 +33,10 @@ ROUNDED_FONT_PATH = Path(__file__).resolve().parent.parent / "fonts" / "MPLUSRou
 MOVES = ("push", "pan_right", "pull", "pan_left", "push", "pan_up", "pan_down", "pull")
 
 AUTO_YELLOW_HINTS = (
-    "気持ちえぇ", "やろな", "せえへん", "やん", "美容室", "反則やわ", "動けないように",
-    "されるがまま", "意外とキレイ", "たまらん", "エグすぎ", "無理ゲー", "草",
+    "気持ちえぇ", "やろな", "せえへん", "美容室", "反則やわ", "動けないように",
+    "されるがまま", "意外とキレイ", "たまらん", "エグすぎ", "無理ゲー",
 )
+NO_HEAD_CHARS = set("んンっッー〜！？、。」』）ゃゅょャュョぁぃぅぇぉァィゥェォ")
 
 
 def clamp(v: float, lo=0.0, hi=1.0) -> float:
@@ -59,44 +60,50 @@ def font_rounded(size: int):
     return R.face_of("Sans", size, True)
 
 
-def _wrap_two_rows(text: str, max_chars_one: int = 12) -> tuple[str, ...]:
-    """Wrap a short spoken phrase chunk into 1 or 2 balanced rows (~10–15 chars per row)."""
-    clean = (text or "").strip()
+def _clean_display_text(text: str) -> str:
+    """Strip trailing Japanese period 。 (variety/TikTok style keeps ？/！/〜 but never trailing 。)."""
+    lines = [r.strip().rstrip("。") for r in (text or "").strip().splitlines() if r.strip().rstrip("。")]
+    return "\n".join(lines)
+
+
+def _wrap_two_rows(text: str, max_chars_one: int = 10) -> tuple[str, ...]:
+    """Wrap a short spoken phrase chunk into 1 or 2 punchy balanced rows without splitting before ん/っ/ー."""
+    clean = _clean_display_text(text)
     if not clean:
         return ()
-    if "\n" in clean:
-        rows = [r.strip() for r in clean.splitlines() if r.strip()]
-        if len(rows) <= 2:
-            return tuple(rows)
-        clean = "".join(rows)
-    n = len(clean)
+    flat = clean.replace("\n", "")
+    n = len(flat)
     if n <= max_chars_one:
-        return (clean,)
-    breaks = "、。」』）！？〜ーはがをにでとのもへや"
+        return (flat,)
+    breaks = "、」』）！？〜はがをにでとのもへや"
     mid = n // 2
-    best = mid
-    for off in range(min(6, mid)):
+    best = None
+    for off in range(min(7, mid)):
         for cand in (mid + off, mid - off):
-            if 3 <= cand <= n - 3 and clean[cand - 1] in breaks:
+            if 3 <= cand <= n - 3 and flat[cand] not in NO_HEAD_CHARS and flat[cand - 1] in breaks:
                 best = cand
                 break
-        else:
-            continue
-        break
-    return (clean[:best].strip(), clean[best:].strip())
+        if best is not None:
+            break
+    if best is None:
+        best = mid
+        while best < n - 2 and flat[best] in NO_HEAD_CHARS:
+            best += 1
+    r1, r2 = flat[:best].strip().rstrip("、"), flat[best:].strip()
+    return (r1, r2) if r1 and r2 else (flat,)
 
 
 @lru_cache(maxsize=256)
 def _text_block(rows: tuple[str, ...], colour: str) -> Image.Image:
-    """Pre-render a crisp 1- or 2-row MPLUSRounded1c-ExtraBold caption block on transparent RGBA."""
+    """Pre-render a big, punchy 1- or 2-row MPLUSRounded1c-ExtraBold caption block matching reference TV scale."""
     max_len = max((len(r) for r in rows), default=1)
-    size = 62 if max_len <= 11 else (58 if max_len <= 14 else (52 if max_len <= 16 else 46))
+    size = 72 if max_len <= 10 else (68 if max_len <= 12 else (62 if max_len <= 14 else (56 if max_len <= 16 else 50)))
     font = font_rounded(size)
-    while size > 38 and any(font.getlength(r) > 980 for r in rows):
+    while size > 40 and any(font.getlength(r) > 990 for r in rows):
         size -= 2
         font = font_rounded(size)
 
-    line_step = size + 18
+    line_step = size + 16
     block_h = line_step * len(rows) + 28
     layer = Image.new("RGBA", (W, block_h), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
@@ -188,9 +195,11 @@ def _render_yasei_frame(sh: dict, t_local: float, s_dur: float) -> Image.Image:
     return canvas
 
 
-def _is_yellow_line(text: str, explicit_flag: bool) -> bool:
+def _is_yellow_line(text: str, explicit_flag: bool, allow_auto: bool = True) -> bool:
     if explicit_flag:
         return True
+    if not allow_auto:
+        return False
     t = text or ""
     return any(h in t for h in AUTO_YELLOW_HINTS)
 
@@ -202,6 +211,9 @@ def _build_yasei_timeline(beats, release, photos, intervals, captions):
     extra = getattr(release, "extra", None) or {}
     raw_yasei = extra.get("scene_yaseis") or [None] * len(beats)
     line_yellows = extra.get("line_yellows") or []
+    has_any_explicit = any(any(row) for row in line_yellows) or any(
+        isinstance(sp, dict) and sp.get("modes") for sp in raw_yasei
+    )
 
     cap_cursor = 0
     total_chunks = sum(len(R.caption_chunks(ln)) for b in beats for ln in b.lines)
@@ -219,7 +231,7 @@ def _build_yasei_timeline(beats, release, photos, intervals, captions):
                 (l_idx < len(b_yel) and bool(b_yel[l_idx]))
                 or (l_idx < len(modes) and modes[l_idx] == "yellow")
             )
-            is_yel = _is_yellow_line(ln, explicit_y)
+            is_yel = _is_yellow_line(ln, explicit_y, allow_auto=not has_any_explicit)
             n_ch = len(R.caption_chunks(ln))
             if total_chunks == len(captions) and total_chunks > 0:
                 st = captions[cap_cursor].start

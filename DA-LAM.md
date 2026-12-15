@@ -31,12 +31,13 @@ Chỉ giữ lại để tra chống trùng cho Kênh 1 (`昭和の物語`).
 | 13/12/2026 | 梅宮辰夫と娘アンナ、父の墓前の結婚報告 | Umemiya Tatsuo cả đời phản đối người yêu của con gái ("Haga là cây cầu mục"), mất năm 2019 khi hai bố con chưa làm hòa; 2024 Anna ung thư vú giai đoạn 3, ra mộ bố ngày giỗ; 2025 cưới người chồng sau 10 ngày quen và dẫn anh ra mộ bố báo hỷ (kịch bản chủ kênh viết, ảnh tự tìm) | #211 | `2026-12-13-umemiya-anna` |
 | 14/12/2026 | 岡江久美子さんが亡くなって6年、夫・大和田獏の今 | 6 năm sau khi Okae Kumiko mất vì Covid (4/2020): tin nhắn cuối "非常に不安だ", Owada Baku chỉ được nhìn mặt vợ qua lớp nhựa trong ("お前は、死んでもきれいだな"), ôm tro cốt vợ về nhà; 2023 nói "深い穴"; nay 75 tuổi đứng bếp thay vợ, đăng món ăn lên Instagram (kịch bản Claude viết, chủ kênh duyệt, ảnh tự tìm) | #215 | `2026-12-14-okae-owada` |
 
-### Kênh 4 — Động vật & Sinh vật Biển sâu (từ 15/12/2026) (0 video)
+### Kênh 4 — Động vật & Sinh vật Biển sâu (từ 15/12/2026) (1 video)
 
-Tập tính sinh tồn không tưởng, kỷ lục sinh học & bí ẩn tiến hóa của Động vật hoang dã & Sinh vật biển sâu (`野生と深海の謎` / `生き物の衝撃科学`), khung `yasei` (xanh rừng sâu `#0f5132` – vàng hổ phách `#ffd43b`): **Video-first (`80–95%` Video `.mp4` quay thật từ `video:noaa:...` & `video:` Commons, Hook `0.0 s` bắt buộc 100% là Video chuyển động, chỉ chỗ nào không có video mới dùng ảnh 4K)** lộ 100% không khung che + dải thông số sinh học sát đáy. Đọc thêm bảng `Sinh vật kỳ lạ — trước là Kênh 13 (ĐÃ DỪNG)` bên dưới để không lặp 2 loài đã dựng (`クマムシ` #208, `ウーパールーパー` #213).
+Giải mã sự thật hài hước & sinh tồn của Động vật hoang dã & Sinh vật biển (`おもしろ動物・深海の裏生態`), giọng trầm `青山龍星` đọc văn nói bình dân (`実はコイツら…`) + câu cà khịa Kansai chữ Vàng, khung `yasei` (`news/yasei.py`): nền đen `#000000` + khung Video `1080×876` ở giữa (`85–95%+` Video `.mp4` từ Commons/NOAA, Hook `0.0 s` 100% Video) + chữ tròn Trắng trên / Vàng dưới. Đọc thêm bảng `Sinh vật kỳ lạ — trước là Kênh 13 (ĐÃ DỪNG)` bên dưới để không lặp 2 loài đã dựng (`クマムシ` #208, `ウーパールーパー` #213).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 15/12/2026 | なんでラッコは寝る時わざわざ手を繋いで浮いてるん？あざと可愛い裏の必死すぎる生態 | Giải mã sự thật sinh tồn hài hước của rái cá biển (ラッコ): nắm tay và quấn rong biển để khỏi trôi mất, xoa má ép khí chống chết cóng với 800 triệu sợi lông, túi dưới nách cất đá riêng, ăn 25% cơ thể mỗi ngày và chỉ còn 2 cá thể ở thủy cung Toba | #245 | `2026-12-15-rakko-ura-seitai` |
 
 #### 昭和の物語 — trước là Kênh 4 (ĐÃ DỪNG 15/12/2026, không ghi video mới vào đây) (2 video)
 
