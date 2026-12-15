@@ -65,7 +65,7 @@ CHANNELS = {
     1: ("Hoàng gia Nhật & Thiên hoàng", NEWS, "b60205", "Hoàng gia Nhật (Shōwa & Reiwa) & những cuộc đối đầu/quyết định lịch sử xoay quanh Thiên hoàng thời Thế chiến 2 (ưu tiên xoay quanh Thiên hoàng & Hoàng thất, xung đột gắt); dấu 皇室の物語 / 皇室秘話 / 令和の皇室"),
     2: ("Khoa học Vũ trụ & Trái Đất", NEWS, "1d76db", "Vũ trụ, Hành tinh & Thiên văn kỳ thú (宇宙と地球の衝撃科学) — video .mp4 & ảnh 4K Public Domain NASA/ESO + vòng tâm điểm & thước đo mảnh không che ảnh; khung kagaku"),
     3: ("Sao Nhật A (ĐÃ NGHỈ)", NEWS, "e99695", "ĐÃ NGHỈ từ 14/12/2026 (kênh ngoài Beta) — giữ bảng lịch sử cũ để tra chống trùng"),
-    4: ("昭和の物語", NEWS, "f9d0c4", "Chuyện đời Sao giải trí & Danh nhân dân sự Minh Trị – Shōwa (tình nghĩa vợ chồng, gia đình, vượt nghịch cảnh — 昭和の物語)"),
+    4: ("Động vật & Sinh vật Biển sâu", NEWS, "0f5132", "Tập tính sinh tồn không tưởng của Động vật hoang dã & Sinh vật biển sâu (野生と深海の謎) — ~50-60% video .mp4 quay thật Public Domain/CC (NOAA/Commons) + ảnh thiên nhiên 4K cận mặt không khung che + dải thông số sinh học sát đáy; khung yasei"),
     5: ("Quy luật ngầm Xã hội & Tiền bạc", NEWS, "b8860b", "Châm biếm phân hóa giàu nghèo, tư duy tài sản & quy luật ngầm xã hội Nhật (社会の裏ルール) — tranh manga châm biếm 2D Nhật Bản full 9:16 khóa nhân vật + chữ Mincho trắng/đỏ/hộp đen phát sáng giữa ngực; khung ura"),
     6: ("Thế chiến 2", NEWS, "c5a572", "Hồ sơ góc khuất Thế chiến 2 & Thời Shōwa (1930–1975) — phim tư liệu Public Domain (Commons/NARA) xen bản đồ chiến sự kiroku_zu và ảnh tư liệu thật mở ngay từ 0.0s, khung kiroku"),
     7: ("Tiền bạc & Chế độ", NEWS, "0e8a16", "Lương hưu 年金, Trợ cấp nhà nước không tự nộp là mất & Luật giấy tờ Nhật (損しないお金と制度) — ảnh giấy tờ/tiền yên thật + Video B-roll không khung che + 2 dải tóm tắt mảnh; khung okane"),
@@ -84,7 +84,7 @@ MAKES = {
     1: ("magazine (hoặc story · album · band)", "ảnh tư liệu/báo chí thật máy tìm (hoặc cắt ≤ 4-5s tắt tiếng từ hộp nguon-kenh-01 xen ≥ 60% ảnh thật); nhạc sáo owner-flute-1-long.mp3"),
     2: ("kagaku", "video .mp4 & ảnh 4K Public Domain NASA/ESO + vòng khoanh tâm điểm & thước đo mảnh không che ảnh"),
     3: ("(đã nghỉ)", "không mở phiếu mới"),
-    4: ("magazine (hoặc band · full)", "ảnh tư liệu/báo chí thật máy tìm; nhạc sáo chủ kênh owner-flute-1-long.mp3"),
+    4: ("yasei", "~50-60% video .mp4 thiên nhiên & tàu lặn biển sâu (video:noaa:..., video: Commons) + ảnh động vật 4K cận mặt lộ 100% không khung che + dải thông số sinh học sát đáy"),
     5: ("ura", "tranh manga châm biếm 2D Nhật Bản full 9:16 khóa nhân vật (stories/media/library/ura-style/) + chữ Mincho trắng/đỏ/hộp đen phát sáng giữa màn hình (news/ura.py)"),
     6: ("kiroku", "phim tư liệu Public Domain (video: Commons/NARA) + bản đồ chiến sự (tools/kiroku_zu.py) + ảnh tư liệu thật mở ngay từ 0.0s"),
     7: ("okane", "ảnh giấy tờ/sổ hưu trí/tiền yên thật + Video B-roll không khung che + 2 dải tóm tắt số tiền/hạn chót"),
@@ -97,13 +97,13 @@ MAKES = {
     14: ("chiri", "bản đồ 0.0s tô mảng màu tương phản cao viền trắng + vòng tâm chấn/con số lớn + slam-zoom + phụ đề trượt không hộp (news/chiri.py)"),
 }
 
-# Channel 1 is pure Imperial & Shōwa Emperor decisions (皇室の物語, 皇室の話題, 皇室秘話, 令和の皇室); Channel 4 is 昭和の物語 (Shōwa stars & figures).
+# Channel 1 is pure Imperial & Shōwa Emperor decisions; Channel 4 is 4K wildlife & deep-sea creatures (yasei).
 SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1}, "令和の皇室": {1},
-         "昭和の物語": {4},
+         "野生と深海の謎": {4}, "生き物の衝撃科学": {4}, "昭和の物語": {4},
          "社会の裏ルール": {5}, "昔ばなし裏録": {5}, "江戸秘録": {8},
          "夫婦の物語": {3, 4}, "家族の物語": {3, 4}, "昭和のスター": {3, 4}, "あの人の今": {3, 4}, "人物伝": {3, 4}}
-SEALED_CHANNELS = {1, 4}   # the channels whose story must carry one of their seals
-FRAMES = {"kagaku": {2}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "okane": {7}, "bbs": {7}, "edo": {8},
+SEALED_CHANNELS = {1}   # channel 1 requires an Imperial seal; channels 2,4,5,6,7,8,9,10,12,13,14 each have dedicated FRAMES
+FRAMES = {"kagaku": {2}, "yasei": {4}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "okane": {7}, "bbs": {7}, "edo": {8},
           "shoku": {9}, "showa": {9}, "jinja": {10}, "2ch": {12}, "neon": {13}, "chiri": {14}}
 SPLIT = "2026-12-04"    # the seal of channel 1 is asked for since that day
 BUSY = {NEWS: "jnews-busy", REMIX: "remix-busy"}

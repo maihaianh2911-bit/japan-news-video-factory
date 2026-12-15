@@ -25,8 +25,8 @@ STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "sce
 STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide", "album", "magazine", "jidai", "goods",
           "kami", "nazo", "jiken", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "bbs", "2ch",
           "countdown", "kiroku", "uchu", "xpost", "fushi", "ikimono", "meiga", "chiri", "neon", "edo",
-          "kagaku", "mukashi", "okane", "shoku", "jinja", "ura")
-UNCOVERED_STYLES = ("edo", "kagaku", "mukashi", "okane", "shoku", "jinja", "ura")
+          "kagaku", "mukashi", "okane", "shoku", "jinja", "ura", "yasei")
+UNCOVERED_STYLES = ("edo", "kagaku", "mukashi", "okane", "shoku", "jinja", "ura", "yasei")
 # "fushi" (channel 14, owner 9/12/2026: "chốt kênh này vào kênh 14", then "Ok chốt, đẩy lên nhánh main thay cho luật
 # cũ"): harsh truths about money and life over drawn Showa caricatures. The first scene is the cover: the "masthead"
 # (the title, FUSHI_TITLE characters at most) in a grey box, the "kicker" (「残酷な理由3選」) under it; a scene's "value"

@@ -31,9 +31,14 @@ Chỉ giữ lại để tra chống trùng cho Kênh 1 (`昭和の物語`).
 | 13/12/2026 | 梅宮辰夫と娘アンナ、父の墓前の結婚報告 | Umemiya Tatsuo cả đời phản đối người yêu của con gái ("Haga là cây cầu mục"), mất năm 2019 khi hai bố con chưa làm hòa; 2024 Anna ung thư vú giai đoạn 3, ra mộ bố ngày giỗ; 2025 cưới người chồng sau 10 ngày quen và dẫn anh ra mộ bố báo hỷ (kịch bản chủ kênh viết, ảnh tự tìm) | #211 | `2026-12-13-umemiya-anna` |
 | 14/12/2026 | 岡江久美子さんが亡くなって6年、夫・大和田獏の今 | 6 năm sau khi Okae Kumiko mất vì Covid (4/2020): tin nhắn cuối "非常に不安だ", Owada Baku chỉ được nhìn mặt vợ qua lớp nhựa trong ("お前は、死んでもきれいだな"), ôm tro cốt vợ về nhà; 2023 nói "深い穴"; nay 75 tuổi đứng bếp thay vợ, đăng món ăn lên Instagram (kịch bản Claude viết, chủ kênh duyệt, ảnh tự tìm) | #215 | `2026-12-14-okae-owada` |
 
-### Kênh 4 — 昭和の物語 (từ tối 14/12/2026 — chuyển mảng Sao & Danh nhân Shōwa từ Kênh 1 sang) (2 video)
+### Kênh 4 — Động vật & Sinh vật Biển sâu (từ 15/12/2026) (0 video)
 
-Tình nghĩa vợ chồng, gia đình của Sao giải trí Shōwa và chuyện thật của Danh nhân dân sự Minh Trị – Shōwa (`昭和の物語`), khung `magazine`, nhạc sáo chủ kênh. Trước khi viết, đọc cả bảng `Kênh 3 (ĐÃ DỪNG)`, `Chuyện đời sao Nhật (ĐÃ DỪNG)`, `Người nổi tiếng B (ĐÃ DỪNG)`, `Doanh nhân (ĐÃ DỪNG)` và 2 bài sao Shōwa đã làm ở bảng Kênh 1 (#201 Ishihara Yujiro, #214 Ueki Hitoshi) để không trùng chuyện.
+Tập tính sinh tồn không tưởng, kỷ lục sinh học & bí ẩn tiến hóa của Động vật hoang dã & Sinh vật biển sâu (`野生と深海の謎` / `生き物の衝撃科学`), khung `yasei` (xanh rừng sâu `#0f5132` – vàng hổ phách `#ffd43b`): `~50–60%` Video `.mp4` quay thật Public Domain/CC (`video:noaa:...`, `video:` Commons) + `~40–50%` ảnh thiên nhiên 4K cận mặt lộ 100% không khung che + dải thông số sinh học sát đáy. Đọc thêm bảng `Sinh vật kỳ lạ — trước là Kênh 13 (ĐÃ DỪNG)` bên dưới để không lặp 2 loài đã dựng (`クマムシ` #208, `ウーパールーパー` #213).
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
+#### 昭和の物語 — trước là Kênh 4 (ĐÃ DỪNG 15/12/2026, không ghi video mới vào đây) (2 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |

@@ -25,12 +25,12 @@ def main():
     intervals = [(index * half, (index + 1) * half) for index in range(len(beats))]
     captions = [Caption(start, end, caption_chunks(beat.lines[0])[0]) for beat, (start, end) in zip(beats, intervals)]
     use_keywords(release.keywords)
-    for name in ("news", "paper", "story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "kiroku", "chiri", "neon", "edo", "kagaku", "mukashi", "okane", "shoku", "jinja", "ura"):
+    for name in ("news", "paper", "story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "kiroku", "chiri", "neon", "edo", "kagaku", "yasei", "mukashi", "okane", "shoku", "jinja", "ura"):
         folder = out / name
         folder.mkdir(parents=True, exist_ok=True)
         scene_beats, scene_release = beats, release
         if name in ("story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa",
-                    "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "kiroku", "chiri", "neon", "edo", "kagaku", "mukashi", "okane", "shoku", "jinja", "ura"):   # the first line printed big as a quote, a test tone as the music
+                    "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "kiroku", "chiri", "neon", "edo", "kagaku", "yasei", "mukashi", "okane", "shoku", "jinja", "ura"):   # the first line printed big as a quote, a test tone as the music
             tone = folder / "tone.ogg"
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "sine=frequency=330:duration=2",
                             "-c:a", "libvorbis", str(tone)], check=True)
@@ -62,7 +62,7 @@ def main():
             if name == "ura":
                 scene_release = replace(scene_release, kicker="社会の裏ルール",
                                         extra={"scene_uras": [{"modes": ["red"]}, {"modes": ["gold_box"]}]})
-            if name in ("edo", "kagaku", "mukashi", "okane", "shoku", "jinja"):
+            if name in ("edo", "kagaku", "yasei", "mukashi", "okane", "shoku", "jinja"):
                 scene_beats = [scene_beats[0], replace(scene_beats[1], value="1つ目", evidence="要点チェック：重要データ"), *scene_beats[2:]]
                 scene_release = replace(scene_release, kicker="特集アーカイブ")
             if name in ("square", "mochi"):   # its title: a real line of the story, up to 3 rows

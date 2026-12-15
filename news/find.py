@@ -871,6 +871,17 @@ def video_cut(address, path, agent):
     return probe(path)
 
 
+def noaa_video_search(words):
+    """NOAA Ocean Exploration & Marine Sanctuaries Public Domain footage on Commons (video:noaa:<words>)."""
+    seen = set()
+    for prefix in ("NOAA", "Okeanos Explorer"):
+        for entry in video_search(f"{prefix} {words}".strip()):
+            if entry["title"] in seen:
+                continue
+            seen.add(entry["title"])
+            yield entry
+
+
 def video_find(words, k, out):
     """The clips of a video: search — Commons videos by words, or one video file by its address — saved as
     <k>-<n>.mp4 (no sound). Moving pictures for a scene: a picture entry picks one with "start" and "seconds"."""
@@ -883,6 +894,8 @@ def video_find(words, k, out):
                         "license_url": "", "artist": site(words), "description": ""}, BROWSER)]
     elif words.startswith("nasa:"):
         candidates = [(entry, USER_AGENT) for entry in nasa_video_search(words[5:].strip())]
+    elif words.startswith("noaa:"):
+        candidates = [(entry, USER_AGENT) for entry in noaa_video_search(words[5:].strip())]
     else:
         candidates = [(entry, USER_AGENT) for entry in video_search(words)]
     kept = []

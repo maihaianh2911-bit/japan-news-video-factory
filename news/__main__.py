@@ -33,11 +33,11 @@ UCHU_MINIMUM = 60.0
 # đc"): at least 60 s, as channel 4, and no ceiling (until then 90–100 s, the machine refusing over 102 s).
 # "meiga" (channel 14's secrets of famous paintings since 12/12/2026): as "fushi" was, no ceiling, the floor of 61 s.
 NO_CEILING = ("uchu", "fushi", "xpost", "kiroku", "meiga", "chiri", "neon", "edo",
-              "kagaku", "mukashi", "okane", "shoku", "jinja", "ura")
+              "kagaku", "mukashi", "okane", "shoku", "jinja", "ura", "yasei")
 # Every video since 11/12/2026 (owner, asked whether the 聖断 script of #205, 82 s, was kept or cut to 64 s: "đã bỏ luật
 # cũ rồi cơ mà, giờ chỉ cần trên 60s là đc"): no ceiling for any style; the floors above stay.
 ANY_CEILING = False
-SIXTY = ("uchu", "kiroku", "chiri", "edo", "kagaku", "mukashi", "okane", "shoku", "jinja", "ura")   # floor is 60 s
+SIXTY = ("uchu", "kiroku", "chiri", "edo", "kagaku", "mukashi", "okane", "shoku", "jinja", "ura", "yasei")   # floor is 60 s
 
 
 def refuse(why, message):
