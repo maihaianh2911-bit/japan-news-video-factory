@@ -71,6 +71,7 @@ class Style:
     okane: bool = False            # "okane": channel 7's uncovered money, pension & subsidy frame
     shoku: bool = False            # "shoku": channel 9's uncovered supermarket food & ingredient check frame
     jinja: bool = False            # "jinja": channel 10's uncovered 4K Shinto shrine & etiquette frame
+    ura: bool = False              # "ura": channel 5's full-bleed 9:16 satirical graphic-novel frame (news/ura.py)
 
 
 STYLES = {
@@ -269,6 +270,7 @@ STYLES["mukashi"] = replace(STYLES["meiga"], family="Serif", mukashi=True, tag="
 STYLES["okane"] = replace(STYLES["meiga"], family="Sans", okane=True, tag="#0b6e3b", tag_text="#fff7d6")
 STYLES["shoku"] = replace(STYLES["meiga"], family="Sans", shoku=True, tag="#b91c1c", tag_text="#fffbeb")
 STYLES["jinja"] = replace(STYLES["meiga"], family="Serif", jinja=True, tag="#b81d13", tag_text="#fff3c4")
+STYLES["ura"] = replace(STYLES["nazo"], ura=True)
 style = STYLES["news"]
 KEYWORDS = ()   # "nazo": the words printed in colour in the captions and the hook (the story's "keywords")
 
@@ -4543,6 +4545,9 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
     if style.neon:
         from . import neon
         return neon.encode_neon(beats, release, photos, demo, intervals, captions, wav, out)
+    if style.ura:
+        from . import ura
+        return ura.encode_ura(beats, release, photos, demo, intervals, captions, wav, out)
     global QUOTE_ON
     board = None
     if style.talk:   # the board frames: where the board stands, before the scenes are laid out
@@ -4651,6 +4656,9 @@ def stills(beats, release, photos, out):
     if style.neon:
         from . import neon
         return neon.stills_neon(beats, release, photos, out)
+    if style.ura:
+        from . import ura
+        return ura.stills_ura(beats, release, photos, out)
     global QUOTE_ON
     grain = Grain() if style.grain else None
     tiles = []

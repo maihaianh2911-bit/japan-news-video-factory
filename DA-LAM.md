@@ -50,14 +50,20 @@ Bản thử đã làm (không lặp lại): `2026-12-11-thu-uchu-taiyo-nashi` (T
 | 13/12/2026 | もし宇宙服を着て木星に飛び込んだら | Nhảy vào sao Mộc trong bộ đồ phi hành gia: mây amoniac, sét, hydro kim loại lỏng | #207 | `2026-12-13-mokusei-dive` |
 | 14/12/2026 | もし地球の回転が止まったら | Nếu Trái Đất ngừng quay: gió vượt tốc độ âm thanh, một ngày dài một năm, biển dồn về hai cực | #216 | `2026-12-14-jiten-teishi` |
 
-### Kênh 5 — Cổ tích & Truyền thuyết (từ 14/12/2026) (2 video)
+### Kênh 5 — Quy luật ngầm Xã hội & Tiền bạc (từ 15/12/2026) (0 video)
 
-Góc khuất đồng dao Nhật, cổ tích bản gốc & truyền thuyết dân gian (`昔ばなし・童謡と奇談の裏の顔`), khung `mukashi`, dấu `昔ばなし裏録`: ~70% tranh màu nước mực Tàu giấy Washi cổ (bật `depth` 3D) + ~30% tranh khắc/sách cổ bảo tàng không khung che.
+Châm biếm phân hóa giàu nghèo, cơ chế thuế/tài sản & quy luật ngầm công sở Nhật (`社会の裏ルール`, theo mẫu `makotosan1.2`, bỏ đoạn bán khóa học cuối bài): tranh manga châm biếm 2D Nhật Bản (`日本風刺漫画・アニメ塗り`, bối cảnh & nhân vật Nhật 100%, khóa mẫu `stories/media/library/ura-style/`, cấm nét biếm họa phương Tây) full `9:16` + chữ Mincho trắng/đỏ/hộp đen phát sáng giữa ngực (`news/ura.py`, khung `ura`).
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
+#### Cổ tích & Truyền thuyết — trước là Kênh 5 (ĐÃ DỪNG 15/12/2026, không ghi video mới vào đây) (2 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 14/12/2026 | 「そなたの首をチョンと切るぞ」童謡『てるてる坊主』から消された3番の歌詞と本当の由来 | Lời 3 bị xóa khỏi sách giáo khoa của đồng dao Teru Teru Bōzu (1921), truyền thuyết nhà sư cầu nắng và lý do không được vẽ mặt búp bê cầu nắng từ đầu | #226 | `2026-12-14-teruteru-bozu-3ban` |
 | 15/12/2026 | 「行きはよいよい帰りは怖い」童謡『通りゃんせ』に隠された江戸の関所と7歳の子どもの真実 | Bí ẩn câu hát 'Lúc đi dễ dàng, lúc về đáng sợ' trong đồng dao Tōryanse: đền Miyoshino nằm trong thành Kawagoe bị lính gác xét hỏi mật thám lượt về và nỗi đau cha mẹ nghèo gửi con 7 tuổi đi ở đợ | #235 | `2026-12-15-tooryanse-ura` |
+
 
 ### Kênh 6 — Thế chiến 2 (từ 8/12/2026; nâng cấp 14/12/2026) (6 video)
 

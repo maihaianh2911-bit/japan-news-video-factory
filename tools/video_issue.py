@@ -66,7 +66,7 @@ CHANNELS = {
     2: ("Khoa học Vũ trụ & Trái Đất", NEWS, "1d76db", "Vũ trụ, Hành tinh & Thiên văn kỳ thú (宇宙と地球の衝撃科学) — video .mp4 & ảnh 4K Public Domain NASA/ESO + vòng tâm điểm & thước đo mảnh không che ảnh; khung kagaku"),
     3: ("Sao Nhật A (ĐÃ NGHỈ)", NEWS, "e99695", "ĐÃ NGHỈ từ 14/12/2026 (kênh ngoài Beta) — giữ bảng lịch sử cũ để tra chống trùng"),
     4: ("昭和の物語", NEWS, "f9d0c4", "Chuyện đời Sao giải trí & Danh nhân dân sự Minh Trị – Shōwa (tình nghĩa vợ chồng, gia đình, vượt nghịch cảnh — 昭和の物語)"),
-    5: ("Cổ tích & Truyền thuyết", NEWS, "8b4513", "Góc khuất Đồng dao, Cổ tích Nhật/Grimm bản gốc & Quái đàm dân gian (昔ばなし裏録) — ~70% tranh màu nước mực Tàu giấy Washi cổ + ~30% tranh khắc/sách cổ bảo tàng không khung che; khung mukashi"),
+    5: ("Quy luật ngầm Xã hội & Tiền bạc", NEWS, "b8860b", "Châm biếm phân hóa giàu nghèo, tư duy tài sản & quy luật ngầm xã hội Nhật (社会の裏ルール) — tranh manga châm biếm 2D Nhật Bản full 9:16 khóa nhân vật + chữ Mincho trắng/đỏ/hộp đen phát sáng giữa ngực; khung ura"),
     6: ("Thế chiến 2", NEWS, "c5a572", "Hồ sơ góc khuất Thế chiến 2 & Thời Shōwa (1930–1975) — phim tư liệu Public Domain (Commons/NARA) xen bản đồ chiến sự kiroku_zu và ảnh tư liệu thật mở ngay từ 0.0s, khung kiroku"),
     7: ("Tiền bạc & Chế độ", NEWS, "0e8a16", "Lương hưu 年金, Trợ cấp nhà nước không tự nộp là mất & Luật giấy tờ Nhật (損しないお金と制度) — ảnh giấy tờ/tiền yên thật + Video B-roll không khung che + 2 dải tóm tắt mảnh; khung okane"),
     8: ("Giai thoại Edo – Chiến Quốc", NEWS, "3a3a3a", "Sự thật rùng mình & luật lệ thời Edo – Chiến Quốc — tranh khắc gỗ ukiyo-e thật, ảnh di tích/bảo tàng, bản đồ kiroku_zu và tranh AI cùng nét ukiyo-e bù cảnh thiếu; khung edo"),
@@ -85,7 +85,7 @@ MAKES = {
     2: ("kagaku", "video .mp4 & ảnh 4K Public Domain NASA/ESO + vòng khoanh tâm điểm & thước đo mảnh không che ảnh"),
     3: ("(đã nghỉ)", "không mở phiếu mới"),
     4: ("magazine (hoặc band · full)", "ảnh tư liệu/báo chí thật máy tìm; nhạc sáo chủ kênh owner-flute-1-long.mp3"),
-    5: ("mukashi", "~70% tranh màu nước mực Tàu giấy Washi cổ (depth 3D) + ~30% tranh khắc/sách cổ bảo tàng không khung che"),
+    5: ("ura", "tranh manga châm biếm 2D Nhật Bản full 9:16 khóa nhân vật (stories/media/library/ura-style/) + chữ Mincho trắng/đỏ/hộp đen phát sáng giữa màn hình (news/ura.py)"),
     6: ("kiroku", "phim tư liệu Public Domain (video: Commons/NARA) + bản đồ chiến sự (tools/kiroku_zu.py) + ảnh tư liệu thật mở ngay từ 0.0s"),
     7: ("okane", "ảnh giấy tờ/sổ hưu trí/tiền yên thật + Video B-roll không khung che + 2 dải tóm tắt số tiền/hạn chót"),
     8: ("edo", "tranh khắc gỗ ukiyo-e / emaki thật (jps:, wiki:) + ảnh di tích/bảo tàng + bản đồ kiroku_zu + tranh AI cùng phong cách bù cảnh thiếu"),
@@ -100,10 +100,10 @@ MAKES = {
 # Channel 1 is pure Imperial & Shōwa Emperor decisions (皇室の物語, 皇室の話題, 皇室秘話, 令和の皇室); Channel 4 is 昭和の物語 (Shōwa stars & figures).
 SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1}, "令和の皇室": {1},
          "昭和の物語": {4},
-         "昔ばなし裏録": {5}, "江戸秘録": {8},
+         "社会の裏ルール": {5}, "昔ばなし裏録": {5}, "江戸秘録": {8},
          "夫婦の物語": {3, 4}, "家族の物語": {3, 4}, "昭和のスター": {3, 4}, "あの人の今": {3, 4}, "人物伝": {3, 4}}
 SEALED_CHANNELS = {1, 4}   # the channels whose story must carry one of their seals
-FRAMES = {"kagaku": {2}, "mukashi": {5}, "kiroku": {6}, "okane": {7}, "bbs": {7}, "edo": {8},
+FRAMES = {"kagaku": {2}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "okane": {7}, "bbs": {7}, "edo": {8},
           "shoku": {9}, "showa": {9}, "jinja": {10}, "2ch": {12}, "neon": {13}, "chiri": {14}}
 SPLIT = "2026-12-04"    # the seal of channel 1 is asked for since that day
 BUSY = {NEWS: "jnews-busy", REMIX: "remix-busy"}

@@ -25,8 +25,8 @@ STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "sce
 STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide", "album", "magazine", "jidai", "goods",
           "kami", "nazo", "jiken", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "bbs", "2ch",
           "countdown", "kiroku", "uchu", "xpost", "fushi", "ikimono", "meiga", "chiri", "neon", "edo",
-          "kagaku", "mukashi", "okane", "shoku", "jinja")
-UNCOVERED_STYLES = ("edo", "kagaku", "mukashi", "okane", "shoku", "jinja")
+          "kagaku", "mukashi", "okane", "shoku", "jinja", "ura")
+UNCOVERED_STYLES = ("edo", "kagaku", "mukashi", "okane", "shoku", "jinja", "ura")
 # "fushi" (channel 14, owner 9/12/2026: "chốt kênh này vào kênh 14", then "Ok chốt, đẩy lên nhánh main thay cho luật
 # cũ"): harsh truths about money and life over drawn Showa caricatures. The first scene is the cover: the "masthead"
 # (the title, FUSHI_TITLE characters at most) in a grey box, the "kicker" (「残酷な理由3選」) under it; a scene's "value"
@@ -54,7 +54,7 @@ STAGES = ("script", "find", "render")
 NEW_RULES = "2026-12-09"   # stories dated from this day: no picture or cut twice in a video, source cuts apart
 COLOUR = re.compile(r"^#[0-9a-fA-F]{6}$")
 SCENE_KEYS = {"label", "headline", "lines", "value", "evidence", "photo", "cut", "why", "era", "speaker", "points",
-              "product", "map", "neon"}
+              "product", "map", "neon", "ura"}
 LINE_KEYS = {"text", "say", "quote", "sound", "who", "post", "reply", "tag", "strong"}
 QUOTE_MOST = 56   # characters of a quote line: 4 rows (owner, 21/11/2026: 3 rows, 42; 25/11/2026: "Cho phép kể hết ý chứ k ép xuống 3 dòng")
 PHOTO_KEYS = {"pick", "focus", "fit", "move", "tone", "depth", "start", "seconds", "enhance", "note", "line"}
@@ -408,7 +408,7 @@ def validate(data, name=None):
             problems.append(f'{where}: "points" is a list of 1 to 3 short texts (16 characters at most), got {points!r}')
         # "kiroku": a scene after the title card may go without its red label, as many shots of the sample do
         problems += text_problem(scene.get("headline"), f'{where}: "headline"',
-                                 required=not drawn and data.get("style") != "chiri"
+                                 required=not drawn and data.get("style") not in ("chiri", "ura")
                                  and not (data.get("style") in ("kiroku", *UNCOVERED_STYLES) and number > 1))
         if "map" in scene and scene["map"] is not None:
             if data.get("style") != "chiri" or not isinstance(scene["map"], dict):
@@ -419,6 +419,9 @@ def validate(data, name=None):
                 isinstance(ns, dict) or (isinstance(ns, list) and ns and all(isinstance(x, dict) for x in ns))
             ):
                 problems.append(f'{where}: "neon" must be a stage object (or list of stage objects) on a "style": "neon" scene')
+        if "ura" in scene and scene["ura"] is not None:
+            if data.get("style") != "ura" or not isinstance(scene["ura"], dict):
+                problems.append(f'{where}: "ura" must be an object on a "style": "ura" scene')
         for key in ("label", "value", "evidence", "era"):
             problems += text_problem(scene.get(key), f'{where}: "{key}"', required=False)
         lines = scene.get("lines")
@@ -733,7 +736,8 @@ def load_story(path, pictures=None):
                        "max_seconds": data.get("max_seconds"),
                        "chiri": data.get("chiri"),
                        "scene_maps": [s.get("map") for s in data["scenes"]],
-                       "scene_neons": [s.get("neon") for s in data["scenes"]]})
+                       "scene_neons": [s.get("neon") for s in data["scenes"]],
+                       "scene_uras": [s.get("ura") for s in data["scenes"]]})
     report_without_picture(data)
     beats, photos = [], {}
     for index, scene in enumerate(data["scenes"]):
