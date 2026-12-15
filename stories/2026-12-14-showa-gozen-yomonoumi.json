@@ -39,7 +39,8 @@
     "web:第3次近衛内閣 閣僚 記念写真 1941 => group photograph of the Third Konoe Cabinet ministers in 1941",
     "file:stories/media/library/showa-tenno/1930s-uniform-portrait-close.jpg",
     "file:stories/media/library/showa-tenno/dress-uniform-portrait.jpg",
-    "music:file:stories/media/music/owner-flute-1-long.mp3"
+    "music:file:stories/media/music/owner-flute-1-long.mp3",
+    "file:stories/media/2026-12-14-showa-gozen-yomonoumi/meiji-gyosei-yomonoumi.jpg"
   ],
   "music": {
     "pick": "20-1",
@@ -59,17 +60,17 @@
       ],
       "photo": [
         {
-          "pick": "9-5",
+          "pick": "18-1",
           "move": "push-in",
-          "focus": [0.37, 0.0]
+          "focus": [0.5, 0.26]
         },
         {
-          "pick": "3-15",
+          "pick": "3-14",
           "move": "punch-in",
-          "focus": [0.63, 0.03]
+          "focus": [0.48, 0.08]
         }
       ],
-      "why": "Hook mở thẳng vào chân dung sắc nét (1813x2396) của Thiên hoàng Chiêu Hòa năm 1941; giật cận vào Tổng tham mưu trưởng Lục quân Sugiyama Hajime khi nói ông chết lặng.",
+      "why": "Hook 0.0s mở thẳng vào chân dung cận mặt sắc nét của chính Thiên hoàng Chiêu Hòa trong quân phục; giật cận vào Tổng tham mưu trưởng Lục quân Sugiyama Hajime khi nói ông chết lặng.",
       "cut": "fade"
     },
     {
@@ -88,22 +89,22 @@
       ],
       "photo": [
         {
-          "pick": "17-4",
+          "pick": "3-3",
           "move": "pan-right",
-          "focus": [0.5, 0.36]
+          "focus": [0.58, 0.26]
         },
         {
-          "pick": "18-1",
+          "pick": "1-21",
           "move": "push-in",
-          "focus": [0.5, 0.35]
+          "focus": [0.54, 0.05]
         },
         {
-          "pick": "3-1",
-          "move": "hold",
-          "focus": [0.5, 0.15]
+          "pick": "3-6",
+          "move": "pan-left",
+          "focus": [0.42, 0.46]
         }
       ],
-      "why": "Lia ngang các bộ trưởng và tướng lĩnh nội các Konoe lần 3 năm 1941; đẩy cận Thiên hoàng Chiêu Hòa 40 tuổi truy vấn; giữ tĩnh chân dung Sugiyama Hajime khi ông đáp sẽ giải quyết trong 3 tháng.",
+      "why": "Lia ngang ảnh chất lượng cao Thủ tướng Konoe Fumimaro đứng cạnh tướng Sugiyama Hajime trong đại lễ phục; đẩy vào chân dung Thiên hoàng Chiêu Hòa nghiêm nghị truy vấn; lia qua Sugiyama thị sát các sĩ quan ngoài sân bay chiến trường khi ông tuyên bố giải quyết chiến dịch phương Nam trong 3 tháng.",
       "cut": "fade"
     },
     {
@@ -122,22 +123,22 @@
       ],
       "photo": [
         {
-          "pick": "9-8",
+          "pick": "3-5",
+          "move": "pan-right",
+          "focus": [0.48, 0.28]
+        },
+        {
+          "pick": "1-1",
           "move": "push-in",
-          "focus": [0.2, 0.0]
+          "focus": [0.54, 0.12]
         },
         {
-          "pick": "3-13",
-          "move": "hold",
-          "focus": [0.46, 0.34]
-        },
-        {
-          "pick": "11-6",
+          "pick": "3-15",
           "move": "pull-back",
-          "focus": [0.58, 0.0]
+          "focus": [0.58, 0.06]
         }
       ],
-      "why": "Đẩy vào Thiên hoàng bước đi nghiêm nghị; giữ trọn khung Sugiyama Hajime đứng trước các bộ trưởng; lùi ra chân dung Sugiyama ngồi trầm mặc cúi đầu không đáp được lời nào.",
+      "why": "Lia ngang ảnh tư liệu Sugiyama Hajime cùng các sĩ quan cầm bản đồ tại chiến trường Trung Quốc; đẩy vào chân dung Thiên hoàng Chiêu Hòa nghiêm khắc quở trách; lùi ra chân dung cận mặt trầm mặc của Sugiyama khi ông cúi đầu im lặng.",
       "cut": "fade"
     },
     {
@@ -156,14 +157,14 @@
       ],
       "photo": [
         {
-          "pick": "2-4",
+          "pick": "2-1",
           "move": "hold",
-          "focus": [0.48, 0.36]
+          "focus": [0.44, 0.42]
         },
         {
-          "pick": "4-4",
+          "pick": "8-8",
           "move": "push-in",
-          "focus": [0.64, 0.32]
+          "focus": [0.5, 0.52]
         },
         {
           "pick": "5-11",
@@ -171,7 +172,7 @@
           "focus": [0.46, 0.0]
         }
       ],
-      "why": "Giữ trọn ảnh thật Ngự tiền hội nghị tại Minh Trị cung điện; cảnh Thiên hoàng đứng cầm tờ giấy đọc vang giữa phòng trang nghiêm; đẩy vào chân dung Thiên hoàng Minh Trị.",
+      "why": "Giữ trọn ảnh thật sắc nét Ngự tiền hội nghị tại Minh Trị cung điện với Thiên hoàng trước bình phong vàng và Sugiyama bên bàn họp; đẩy vào chính điện trang nghiêm của Minh Trị cung điện; đẩy vào chân dung Thiên hoàng Minh Trị.",
       "cut": "fade"
     },
     {
@@ -190,22 +191,22 @@
       ],
       "photo": [
         {
-          "pick": "14-1",
-          "fit": "contain",
-          "move": "hold"
+          "pick": "21-1",
+          "move": "push-in",
+          "focus": [0.5, 0.5]
         },
         {
           "pick": "5-17",
           "move": "pull-back",
-          "focus": [0.5, 0.45]
+          "focus": [0.56, 0.48]
         },
         {
-          "pick": "4-1",
+          "pick": "4-15",
           "move": "push-in",
-          "focus": [0.18, 0.15]
+          "focus": [0.5, 0.08]
         }
       ],
-      "why": "Hiện trọn bản thư pháp bài ngự chế Yomo no Umi của Thiên hoàng Minh Trị; lùi rộng bức họa Ngự tiền hội nghị thời Minh Trị; đẩy vào Thủ tướng Konoe Fumimaro người ghi lại lời kêu gọi ngoại giao của Thiên hoàng.",
+      "why": "Đẩy nhẹ vào bức trục giấy washi rắc vàng khắc bút tích bài ngự chế Yomo no Umi của Thiên hoàng Minh Trị; lùi rộng bức họa Thiên hoàng Minh Trị chủ tọa hội nghị trước bình phong vàng; đẩy vào chân dung Thủ tướng Konoe Fumimaro người ghi lại lời kêu gọi ngoại giao của Thiên hoàng.",
       "cut": "fade"
     },
     {
@@ -226,20 +227,20 @@
         {
           "pick": "2-5",
           "move": "hold",
-          "focus": [0.46, 0.38]
+          "focus": [0.46, 0.44]
         },
         {
           "pick": "7-2",
           "move": "push-in",
-          "focus": [0.5, 0.15]
+          "focus": [0.48, 0.1]
         },
         {
-          "pick": "1-13",
-          "move": "pull-back",
-          "focus": [0.54, 0.0]
+          "pick": "15-16",
+          "move": "pan-right",
+          "focus": [0.5, 0.42]
         }
       ],
-      "why": "Giữ tĩnh góc nhìn từ sau lưng hàng đại thần cúi đầu im phăng phắc trước Thiên hoàng ngồi một mình trước bình phong vàng; đẩy vào Nội đại thần Kido Kōichi người chép nhật ký cung đình; kết bằng cảnh lùi rộng chân dung trang nghiêm đơn độc của Thiên hoàng Chiêu Hòa.",
+      "why": "Giữ tĩnh góc nhìn từ sau lưng hàng đại thần cúi đầu im phăng phắc trước Thiên hoàng ngồi một mình trước bình phong vàng; đẩy vào Nội đại thần Kido Kōichi người chép nhật ký cung đình; kết bằng cảnh lia ngang cầu Nijūbashi Hoàng cung trầm mặc soi bóng xuống hào nước ngày nay.",
       "cut": "fade"
     }
   ],

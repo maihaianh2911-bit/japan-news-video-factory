@@ -39,7 +39,8 @@
     "file:stories/media/library/showa-tenno/postwar-reading-microphone.jpg",
     "file:stories/media/library/showa-tenno/postwar-train-window.jpg",
     "file:stories/media/library/showa-tenno/junko-women-children.jpg",
-    "music:file:stories/media/music/owner-flute-1-long.mp3"
+    "music:file:stories/media/music/owner-flute-1-long.mp3",
+    "file:stories/media/2026-12-14-showa-hiroshima-junko/genbaku-dome-1947.jpg"
   ],
   "music": {
     "pick": "20-1",
@@ -59,17 +60,17 @@
       ],
       "photo": [
         {
-          "pick": "2-1",
+          "pick": "6-11",
           "move": "push-in",
-          "focus": [0.5, 0.35]
+          "focus": [0.6, 0.24]
         },
         {
-          "pick": "6-13",
-          "move": "push-in",
-          "focus": [0.42, 0.16]
+          "pick": "2-1",
+          "move": "pull-back",
+          "focus": [0.46, 0.36]
         }
       ],
-      "why": "Hook mở bằng bức ảnh lịch sử 2000x1527 ngày 7/12/1947: Thiên hoàng Chiêu Hòa đứng trên bục gỗ giơ mũ chào 5 vạn người dân Hiroshima trước Mái vòm nguyên tử; rồi cảnh Thiên hoàng mặc thường phục đi bộ không vũ khí ngay trước Mái vòm nguyên tử.",
+      "why": "Hook 0.0s mở thẳng vào gương mặt rõ nét của Thiên hoàng Chiêu Hòa mặc áo khoác thường phục giơ cao mũ phớt chào người dân và trẻ em thời tuần du hậu chiến; rồi lùi rộng bức ảnh lịch sử ngày 7/12/1947 trước 5 vạn người dân Hiroshima và Mái vòm nguyên tử.",
       "cut": "fade"
     },
     {
@@ -90,20 +91,20 @@
         {
           "pick": "13-2",
           "move": "push-in",
-          "focus": [0.5, 0.45]
+          "focus": [0.52, 0.45]
         },
         {
-          "pick": "11-2",
-          "move": "hold",
-          "focus": [0.5, 0.45]
+          "pick": "21-1",
+          "move": "pan-right",
+          "focus": [0.38, 0.38]
         },
         {
-          "pick": "6-11",
-          "move": "pan-left",
-          "focus": [0.64, 0.25]
+          "pick": "1-18",
+          "move": "push-in",
+          "focus": [0.55, 0.36]
         }
       ],
-      "why": "Đẩy vào tòa nhà Tổng tư lệnh GHQ ở Tokyo; giữ tĩnh kiến trúc Mái vòm nguyên tử thời hậu chiến; lia theo bước chân Thiên hoàng mặc com-lê bỏ mũ đi bộ vào phố giữa người dân.",
+      "why": "Đẩy vào tòa nhà Tổng tư lệnh GHQ ở Tokyo; lia ngang ảnh tư liệu sắc nét Mái vòm nguyên tử giữa bình địa Hiroshima năm 1947; đẩy vào Thiên hoàng mặc thường phục không vũ khí giơ mũ đi bộ giữa dãy nhà gỗ tạm và người dân cúi chào.",
       "cut": "fade"
     },
     {
@@ -122,22 +123,22 @@
       ],
       "photo": [
         {
-          "pick": "2-6",
+          "pick": "9-1",
           "move": "pan-right",
-          "focus": [0.48, 0.5]
+          "focus": [0.64, 0.48]
         },
         {
           "pick": "2-7",
           "move": "push-in",
-          "focus": [0.5, 0.5]
+          "focus": [0.5, 0.52]
         },
         {
           "pick": "7-6",
           "move": "pull-back",
-          "focus": [0.5, 0.4]
+          "focus": [0.48, 0.36]
         }
       ],
-      "why": "Lia ngang chiếc xe hoàng gia màu đỏ sẫm qua cầu giữa rừng cánh tay vẫy chào; đẩy vào biển người cầm cờ vây kín hai bên đường đón xe; lùi rộng đám đông giơ cao mũ tung hô vạn tuế.",
+      "why": "Lia ngang chiếc xe ngự dụng Mercedes 770 tiến qua đoàn người đón rước dưới quốc kỳ; đẩy vào biển người cầm cờ vây kín hai bên đường đón xe; lùi rộng đám đông giơ cao mũ tung hô vạn tuế trước Thiên hoàng.",
       "cut": "fade"
     },
     {
@@ -156,14 +157,14 @@
       ],
       "photo": [
         {
-          "pick": "2-5",
+          "pick": "2-9",
           "move": "push-in",
-          "focus": [0.45, 0.35]
+          "focus": [0.52, 0.3]
         },
         {
-          "pick": "10-1",
+          "pick": "10-5",
           "move": "pan-right",
-          "focus": [0.5, 0.48]
+          "focus": [0.52, 0.42]
         },
         {
           "pick": "17-1",
@@ -171,7 +172,7 @@
           "focus": [0.52, 0.05]
         }
       ],
-      "why": "Đẩy vào ảnh thật Thiên hoàng đứng trên sân thượng Tòa thị chính Hiroshima cùng Thị trưởng Hamai Shinzō nhìn xuống thành phố; lia ngang những mái nhà gỗ mới dựng lên trên bình địa Hiroshima 1947; đẩy vào Thiên hoàng mặc thường phục đứng đọc lời phát biểu trước micro.",
+      "why": "Đẩy vào ảnh rõ mặt Thiên hoàng cầm mũ đứng quan sát cùng quan chức địa phương; lia ngang góc nhìn từ sân thượng tòa nhà Hiroshima xuống những mái nhà gỗ mới dựng lên trên bình địa; đẩy vào Thiên hoàng mặc thường phục đứng đọc lời phát biểu trước micro.",
       "cut": "fade"
     },
     {
@@ -190,22 +191,22 @@
       ],
       "photo": [
         {
-          "pick": "7-4",
-          "move": "pull-back",
-          "focus": [0.55, 0.4]
+          "pick": "6-3",
+          "move": "pan-right",
+          "focus": [0.56, 0.36]
         },
         {
-          "pick": "11-4",
+          "pick": "12-8",
           "move": "rise",
-          "focus": [0.5, 0.45]
+          "focus": [0.36, 0.26]
         },
         {
           "pick": "15-1",
           "move": "push-in",
-          "focus": [0.55, 0.25]
+          "focus": [0.54, 0.14]
         }
       ],
-      "why": "Lùi rộng ảnh màu hóa Thiên hoàng phát biểu trước biển người 5 vạn dân đối diện Mái vòm nguyên tử; nâng dọc Tháp Hòa Bình và Mái vòm nguyên tử năm 1947 nơi tiếng chuông hòa bình vang lên; đẩy vào Thiên hoàng ân cần trò chuyện cùng trẻ em Hiroshima.",
+      "why": "Đẩy vào góc chụp nghiêng rõ mặt Thiên hoàng đứng sau micro trên bục gỗ đối diện Mái vòm nguyên tử và 5 vạn người dân Hiroshima; nâng dọc tháp Chuông Hòa Bình lịch sử ở Hiroshima; đẩy vào Thiên hoàng ân cần cúi xuống trò chuyện cùng học sinh.",
       "cut": "fade"
     },
     {
@@ -224,22 +225,22 @@
       ],
       "photo": [
         {
-          "pick": "6-7",
-          "move": "pull-back",
-          "focus": [0.46, 0.42]
-        },
-        {
-          "pick": "16-11",
+          "pick": "6-14",
           "move": "push-in",
-          "focus": [0.5, 0.48]
+          "focus": [0.34, 0.32]
         },
         {
-          "pick": "3-15",
+          "pick": "16-4",
+          "move": "push-in",
+          "focus": [0.44, 0.52]
+        },
+        {
+          "pick": "5-1",
           "move": "pan-right",
-          "focus": [0.5, 0.48]
+          "focus": [0.48, 0.48]
         }
       ],
-      "why": "Lùi rộng rừng người dân vây quanh Thiên hoàng giơ cao mũ phớt khiến GHQ chấn động; đẩy vào Chuông Hòa Bình giữa màu xanh Hiroshima ngày nay; lia ngang toàn cảnh Công viên Tưởng niệm Hòa bình và thành phố Hiroshima hồi sinh rực rỡ.",
+      "why": "Đẩy vào ảnh sắc nét Thiên hoàng cầm mũ ân cần thăm hỏi người dân bị thương nằm trên giường bệnh với nụ cười tin cậy; đẩy vào Chuông Hòa Bình dưới bầu trời xanh Hiroshima hôm nay; lia ngang toàn cảnh Mái vòm nguyên tử bên dòng sông Motoyasu và thành phố Hiroshima hồi sinh.",
       "cut": "fade"
     }
   ],
