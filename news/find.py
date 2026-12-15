@@ -97,7 +97,7 @@ STANDARD = (960, 1280, 1920)           # widths Commons serves freely (https://w
 SMALL = 330                            # the small version looked at for the ranking (a standard width too)
 MATCH_MIN, UNFIT_MIN = 0.18, 0.21      # CLIP: under MATCH_MIN the picture does not show the wish; see Clip.UNFIT
 MUSIC_KEEP, MUSIC_LIMIT = 4, 12_000_000
-VIDEO_KEEP, VIDEO_SECONDS, VIDEO_HEIGHT = 3, 30, 960   # clips kept by a video: search, their length and height
+VIDEO_KEEP, VIDEO_SECONDS, VIDEO_HEIGHT = 4, 42, 960   # clips kept by a video: search, their length and height
 AUDIO = {"application/ogg": "ogg", "audio/ogg": "ogg", "audio/mpeg": "mp3", "audio/webm": "webm",
          "audio/x-flac": "flac", "audio/flac": "flac", "audio/wav": "wav", "audio/x-wav": "wav"}
 BROWSER = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"

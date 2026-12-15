@@ -533,10 +533,18 @@ def reuse_problems(scenes, searches):
                 continue
             search = searches[int(found[1]) - 1] if int(found[1]) <= len(searches) else ""
             cut = source_cut(search)
-            key = (name, pick.get("start", 0)) if cut is None and search.endswith(".mp4") else name
+            is_vid = cut is None and (search.endswith(".mp4") or search.strip().startswith("video:"))
+            cur_start = float(pick.get("start", 0.0)) if is_vid else None
+            key = (name, round(cur_start, 1)) if is_vid else name
             if key in seen:
                 problems.append(f"scene {number}: picture {name} is already used in scene {seen[key]}: no picture and no "
                                 f"cut twice in one video (owner, 8/12/2026)")
+            elif is_vid:
+                overlap = next((sc for ( prev_name, prev_start), sc in seen.items()
+                                if isinstance(prev_start, float) and prev_name == name and abs(cur_start - prev_start) < 6.0), None)
+                if overlap is not None:
+                    problems.append(f"scene {number}: video {name} at {cur_start:g}s overlaps scene {overlap}: "
+                                    f"choose another clip or a moment at least 6s apart")
             seen.setdefault(key, number)
             if cut:
                 source, start, length = cut

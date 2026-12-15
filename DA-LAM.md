@@ -33,7 +33,7 @@ Chỉ giữ lại để tra chống trùng cho Kênh 1 (`昭和の物語`).
 
 ### Kênh 4 — Động vật & Sinh vật Biển sâu (từ 15/12/2026) (0 video)
 
-Tập tính sinh tồn không tưởng, kỷ lục sinh học & bí ẩn tiến hóa của Động vật hoang dã & Sinh vật biển sâu (`野生と深海の謎` / `生き物の衝撃科学`), khung `yasei` (xanh rừng sâu `#0f5132` – vàng hổ phách `#ffd43b`): `~50–60%` Video `.mp4` quay thật Public Domain/CC (`video:noaa:...`, `video:` Commons) + `~40–50%` ảnh thiên nhiên 4K cận mặt lộ 100% không khung che + dải thông số sinh học sát đáy. Đọc thêm bảng `Sinh vật kỳ lạ — trước là Kênh 13 (ĐÃ DỪNG)` bên dưới để không lặp 2 loài đã dựng (`クマムシ` #208, `ウーパールーパー` #213).
+Tập tính sinh tồn không tưởng, kỷ lục sinh học & bí ẩn tiến hóa của Động vật hoang dã & Sinh vật biển sâu (`野生と深海の謎` / `生き物の衝撃科学`), khung `yasei` (xanh rừng sâu `#0f5132` – vàng hổ phách `#ffd43b`): **Video-first (`80–95%` Video `.mp4` quay thật từ `video:noaa:...` & `video:` Commons, Hook `0.0 s` bắt buộc 100% là Video chuyển động, chỉ chỗ nào không có video mới dùng ảnh 4K)** lộ 100% không khung che + dải thông số sinh học sát đáy. Đọc thêm bảng `Sinh vật kỳ lạ — trước là Kênh 13 (ĐÃ DỪNG)` bên dưới để không lặp 2 loài đã dựng (`クマムシ` #208, `ウーパールーパー` #213).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
