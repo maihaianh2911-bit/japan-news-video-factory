@@ -62,7 +62,10 @@ def main():
             if name == "ura":
                 scene_release = replace(scene_release, kicker="社会の裏ルール",
                                         extra={"scene_uras": [{"modes": ["red"]}, {"modes": ["gold_box"]}]})
-            if name in ("edo", "kagaku", "yasei", "mukashi", "okane", "shoku", "jinja"):
+            if name == "yasei":
+                scene_release = replace(scene_release, kicker="野生と深海の謎",
+                                        extra={"scene_yaseis": [None, None], "line_yellows": [(False,), (True,)]})
+            if name in ("edo", "kagaku", "mukashi", "okane", "shoku", "jinja"):
                 scene_beats = [scene_beats[0], replace(scene_beats[1], value="1つ目", evidence="要点チェック：重要データ"), *scene_beats[2:]]
                 scene_release = replace(scene_release, kicker="特集アーカイブ")
             if name in ("square", "mochi"):   # its title: a real line of the story, up to 3 rows

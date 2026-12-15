@@ -272,7 +272,7 @@ STYLES["okane"] = replace(STYLES["meiga"], family="Sans", okane=True, tag="#0b6e
 STYLES["shoku"] = replace(STYLES["meiga"], family="Sans", shoku=True, tag="#b91c1c", tag_text="#fffbeb")
 STYLES["jinja"] = replace(STYLES["meiga"], family="Serif", jinja=True, tag="#b81d13", tag_text="#fff3c4")
 STYLES["ura"] = replace(STYLES["nazo"], ura=True)
-STYLES["yasei"] = replace(STYLES["meiga"], family="Sans", yasei=True, tag="#0f5132", tag_text="#ffd43b")
+STYLES["yasei"] = replace(STYLES["nazo"], yasei=True)
 style = STYLES["news"]
 KEYWORDS = ()   # "nazo": the words printed in colour in the captions and the hook (the story's "keywords")
 
@@ -704,6 +704,8 @@ ON_PICTURE = ("story", "ink", "full")   # frames whose headline and quote are pr
 
 def box_height(name):
     """Height of the picture in the frame of the style `name` (for what is cut to fit it: a clip)."""
+    if name == "yasei":
+        return 876
     return BOXES.get(STYLES[name].layout, (PHOTO_TOP, PHOTO_HEIGHT))[1]
 
 
@@ -4558,6 +4560,9 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
     if style.ura:
         from . import ura
         return ura.encode_ura(beats, release, photos, demo, intervals, captions, wav, out)
+    if style.yasei:
+        from . import yasei
+        return yasei.encode_yasei(beats, release, photos, demo, intervals, captions, wav, out)
     global QUOTE_ON
     board = None
     if style.talk:   # the board frames: where the board stands, before the scenes are laid out
@@ -4669,6 +4674,9 @@ def stills(beats, release, photos, out):
     if style.ura:
         from . import ura
         return ura.stills_ura(beats, release, photos, out)
+    if style.yasei:
+        from . import yasei
+        return yasei.stills_yasei(beats, release, photos, out)
     global QUOTE_ON
     grain = Grain() if style.grain else None
     tiles = []
