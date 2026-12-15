@@ -283,7 +283,8 @@ def draw_glowing_polygons(frame: Image.Image, rings_lonlat, to_screen, color_rgb
     return frame
 
 
-def draw_map_badge(frame: Image.Image, xy, text: str, border_rgb, size=38, alpha_mul=1.0):
+def draw_map_badge(frame: Image.Image, xy, text: str, border_rgb, size=38, alpha_mul=1.0,
+                   placed_boxes: list | None = None):
     if alpha_mul <= 0.02 or not text:
         return frame
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -292,10 +293,33 @@ def draw_map_badge(frame: Image.Image, xy, text: str, border_rgb, size=38, alpha
     bbox = d.textbbox((0, 0), text, font=f)
     tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
     pad_x, pad_y = 22, 12
-    cx = max(tw / 2 + pad_x + 20, min(W - tw / 2 - pad_x - 20, xy[0]))
-    cy = max(320, min(1320, xy[1]))
-    x0, y0 = cx - tw / 2 - pad_x, cy - th / 2 - pad_y
-    x1, y1 = cx + tw / 2 + pad_x, cy + th / 2 + pad_y
+    half_w, half_h = tw / 2 + pad_x, th / 2 + pad_y
+    cx = max(half_w + 20, min(W - half_w - 20, xy[0]))
+    cy = max(345, min(1310, xy[1]))
+
+    if placed_boxes is not None:
+        margin = 10
+        for _ in range(6):
+            conflict = next(
+                (pb for pb in placed_boxes
+                 if cx - half_w - margin < pb[2] and cx + half_w + margin > pb[0]
+                 and cy - half_h - margin < pb[3] and cy + half_h + margin > pb[1]),
+                None,
+            )
+            if conflict is None:
+                break
+            p_mid_y = (conflict[1] + conflict[3]) / 2.0
+            if cy >= p_mid_y and conflict[3] + margin + half_h <= 1310:
+                cy = conflict[3] + margin + half_h
+            elif conflict[1] - margin - half_h >= 345:
+                cy = conflict[1] - margin - half_h
+            else:
+                cy = min(1310, conflict[3] + margin + half_h)
+
+    x0, y0 = cx - half_w, cy - half_h
+    x1, y1 = cx + half_w, cy + half_h
+    if placed_boxes is not None:
+        placed_boxes.append((x0, y0, x1, y1))
     d.rounded_rectangle((x0, y0, x1, y1), radius=16,
                         fill=(10, 16, 28, int(218 * alpha_mul)),
                         outline=(*border_rgb, int(255 * alpha_mul)), width=4)
@@ -609,6 +633,7 @@ class ChiriEngine:
             col = hex_rgb(pulse.get("color", "#ffe600")) if isinstance(pulse, dict) else (255, 230, 0)
             frame = draw_pulsing_ring(frame, to_screen(pt[0], pt[1]), t_abs, color_rgb=col)
 
+        placed_boxes = []
         for badge in mspec.get("badges") or ():
             fin = float(badge.get("fade_in", 0.0))
             alpha = ease_in_out((u - fin) / 0.18) if fin > 0 else 1.0
@@ -617,6 +642,7 @@ class ChiriEngine:
                 hex_rgb(badge.get("color", "#ff3c3c")),
                 size=int(badge.get("size", 38)),
                 alpha_mul=alpha,
+                placed_boxes=placed_boxes,
             )
         return frame
 
@@ -667,34 +693,13 @@ class ChiriEngine:
 
 def _audio_cmd(wav: Path, release, duration: float, out_mp4: Path) -> list[str]:
     from . import render as R
-    kbps = R.video_kbps(duration)
+    R.use_voice(getattr(release, "voice", 2.4) or 2.4)
     music = getattr(release, "music", None)
-    if music:
-        fade_out = max(0.0, duration - 2.5)
-        skip = ["-ss", f"{music.start:.2f}"] if getattr(music, "start", 0) else []
-        af = (
-            "[1:a]aformat=sample_rates=44100:channel_layouts=mono,"
-            f"loudnorm=I=-14.0:TP=-1.2:LRA=8,apad=whole_dur={duration:.2f},atrim=0:{duration:.2f}[v];"
-            f"[2:a]aformat=sample_rates=44100:channel_layouts=mono,volume=0.09,"
-            f"afade=t=in:st=0:d=1.2,afade=t=out:st={fade_out:.2f}:d=2.2,atrim=0:{duration:.2f}[m];"
-            "[v][m]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.93[a]"
-        )
-        return [
-            "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
-            "-f", "rawvideo", "-pixel_format", "rgb24", "-video_size", f"{W}x{H}", "-framerate", str(FPS), "-i", "-",
-            "-i", str(wav), *skip, "-stream_loop", "-1", "-i", music.path,
-            "-filter_complex", af, "-map", "0:v", "-map", "[a]",
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", f"{kbps}k", "-bufsize", f"{2 * kbps}k",
-            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
-            str(out_mp4),
-        ]
+    inputs, mapping = R.music_args(music, duration) if music else ([], [])
     return [
         "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
         "-f", "rawvideo", "-pixel_format", "rgb24", "-video_size", f"{W}x{H}", "-framerate", str(FPS), "-i", "-",
-        "-i", str(wav),
-        "-af", f"loudnorm=I=-14.0:TP=-1.2:LRA=8,apad=whole_dur={duration:.2f},atrim=0:{duration:.2f},alimiter=limit=0.93",
-        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", f"{kbps}k", "-bufsize", f"{2 * kbps}k",
-        "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
+        "-i", str(wav), *inputs, *mapping, *R.codec_args(duration, mixed=bool(music)),
         str(out_mp4),
     ]
 

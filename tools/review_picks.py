@@ -96,27 +96,37 @@ def main():
             top = row_index * ROW
             if still.exists():
                 sheet.paste(fitted(Image.open(still), STILL_W, ROW - 20), (10, top + 10))
+            warnings = []
             if whole.exists():
                 picture = Image.open(whole)
                 size = f"{picture.width}x{picture.height}"
+                if min(picture.width, picture.height) < 480 or max(picture.width, picture.height) < 640:
+                    warnings.append(f"⚠ LOW-RES ({size}): dễ vỡ hạt khi phóng 1080x1920!")
                 sheet.paste(fitted(picture, WHOLE_W, ROW - 20), (STILL_W + 30, top + 10))
             else:
-                size = "missing"
+                size = "missing (or video clip — check start/mid/end frames!)"
+            src_blob = f"{source.get('title', '')} {source.get('page', '')}".lower()
+            for wm in ("pixta", "shutterstock", "istock", "getty", "123rf", "alamy", "depositphotos"):
+                if wm in src_blob:
+                    warnings.append(f"⚠ STOCK WATERMARK RISK ({wm})")
             x, y = STILL_W + WHOLE_W + 60, top + 14
             scene = data["scenes"][index]
             draw.text((x, y), f"Cảnh {index + 1} · ảnh {number + 1} · {entry['pick']} ({size}) · {entry.get('move', '')}"
                       f"{' · ' + entry['tone'] if entry.get('tone') else ''}", font=small, fill="#555")
-            y += 38
+            y += 36
+            if warnings:
+                draw.text((x, y), "  ".join(warnings), font=small, fill="#d00000")
+                y += 34
             draw.text((x, y), f"{scene.get('era', '')}  {scene.get('headline', '').replace(chr(10), ' ')}",
                       font=small, fill="#a33")
-            y += 40
-            for text_row in wrapped(f"「{share}」", big, WIDTH - x - 20)[:7]:
+            y += 38
+            for text_row in wrapped(f"「{share}」", big, WIDTH - x - 20)[:6]:
                 draw.text((x, y), text_row, font=big, fill="black")
                 y += 42
-            y += 10
+            y += 8
             for text_row in wrapped(f"{source.get('title', '')}  —  {source.get('page', '')}", small, WIDTH - x - 20)[:3]:
                 draw.text((x, y), text_row, font=small, fill="#246")
-                y += 30
+                y += 28
             draw.line((0, top + ROW - 1, WIDTH, top + ROW - 1), fill="#ccc", width=2)
         sheet.save(out / f"review-{page_number}.jpg", quality=85)
     (out / "review.md").write_text("\n".join(notes) + "\n", encoding="utf-8")

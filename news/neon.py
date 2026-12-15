@@ -205,22 +205,22 @@ def draw_speech_pill(stage: Image.Image, cx: float, cy: float, text: str,
                      border_rgb=SOFT_WHITE, alpha=1.0) -> Image.Image:
     if alpha <= 0.02 or not text:
         return stage
-    f = font_sans_reg(28)
+    f = font_sans_reg(34)
     dummy = ImageDraw.Draw(stage)
     bb = dummy.textbbox((0, 0), text, font=f)
     tw, th = bb[2] - bb[0], bb[3] - bb[1]
-    px, py = 20, 11
+    px, py = 24, 13
     cx = max(tw / 2 + px + 24, min(W - tw / 2 - px - 24, cx))
     box = (cx - tw / 2 - px, cy - th / 2 - py, cx + tw / 2 + px, cy + th / 2 + py)
 
     sn = StageNeon(border_rgb, alpha=alpha * 0.92)
-    sn.round_rect(box, radius=9, w=2.8, fill_rgba=(10, 14, 24, int(225 * alpha)))
+    sn.round_rect(box, radius=11, w=2.8, fill_rgba=(10, 14, 24, int(228 * alpha)))
     stage = sn.composite_onto(stage, wide_blur=9, tight_blur=2.5)
 
     txt_layer = Image.new("RGBA", (W, SH), (0, 0, 0, 0))
     dt = ImageDraw.Draw(txt_layer, "RGBA")
     dt.text((cx, cy - 1), text, font=f, fill=(248, 250, 255, int(255 * alpha)), anchor="mm",
-            stroke_width=1, stroke_fill=(248, 250, 255, int(120 * alpha)))
+            stroke_width=1, stroke_fill=(248, 250, 255, int(135 * alpha)))
     return Image.alpha_composite(stage, txt_layer)
 
 

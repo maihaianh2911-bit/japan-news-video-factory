@@ -309,11 +309,14 @@ def place_label(draw, at, entry, colour=IVORY, size=44, gap=22):
     side = entry.get("side", "right")
     name, sub = entry.get("name", ""), entry.get("sub", "")
     x, y = at
+    if y < 420 and side == "above":
+        side = "below"
+    y_safe = max(375, min(1340, y)) if side in ("right", "left") else y
     anchor = {"right": "lm", "left": "rm", "above": "mb", "below": "mt"}[side]
     dx, dy = {"right": (gap, 0), "left": (-gap, 0), "above": (0, -gap), "below": (0, gap)}[side]
     if sub and side in ("right", "left"):
-        label(draw, (x + dx, y - 26), name, serif(size * S), colour, anchor)
-        label(draw, (x + dx, y + 24), sub, serif(30 * S), GOLD, anchor, stroke=3)
+        label(draw, (x + dx, max(385, y_safe) - 26), name, serif(size * S), colour, anchor)
+        label(draw, (x + dx, max(385, y_safe) + 24), sub, serif(30 * S), GOLD, anchor, stroke=3)
     elif sub and side == "above":   # the name over its small row, both over the point
         label(draw, (x, y - gap - 40), name, serif(size * S), colour, anchor)
         label(draw, (x, y - gap), sub, serif(30 * S), GOLD, anchor, stroke=3)
@@ -321,7 +324,8 @@ def place_label(draw, at, entry, colour=IVORY, size=44, gap=22):
         label(draw, (x, y + gap), name, serif(size * S), colour, anchor)
         label(draw, (x, y + gap + size + 12), sub, serif(30 * S), GOLD, anchor, stroke=3)
     else:
-        label(draw, (x + dx, y + dy), name, serif(size * S), colour, anchor)
+        ty = y_safe + dy if side in ("right", "left") else max(375, y + dy)
+        label(draw, (x + dx, ty), name, serif(size * S), colour, anchor)
 
 
 def chizu(spec):

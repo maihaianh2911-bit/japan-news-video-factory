@@ -1940,6 +1940,8 @@ def kiroku_era(draw, era):
     right, top = KIROKU_ERA
     if kiroku_window():   # in the window's top right corner (the video's title stands over the window)
         right, top = KIROKU_WINDOW[0] + KIROKU_WINDOW[2] - 18, KIROKU_WINDOW[1] + 18
+    elif KIROKU_TOP:   # full-bleed 60s kiroku with persistent top title: sit cleanly below the title & gold rule
+        top = 344
     box = (right - width - 44, top, right, top + 66)
     draw.rectangle(box, fill=(*KIROKU_NAVY, 215), outline=KIROKU_GOLD, width=2)
     draw.text(((box[0] + box[2]) / 2, top + 33), era, font=face, fill=KIROKU_GOLD, anchor="mm")
