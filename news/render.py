@@ -706,6 +706,8 @@ def box_height(name):
     """Height of the picture in the frame of the style `name` (for what is cut to fit it: a clip)."""
     if name == "yasei":
         return 876
+    if name == "okane":
+        return 1350
     return BOXES.get(STYLES[name].layout, (PHOTO_TOP, PHOTO_HEIGHT))[1]
 
 
@@ -4563,6 +4565,9 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
     if style.yasei:
         from . import yasei
         return yasei.encode_yasei(beats, release, photos, demo, intervals, captions, wav, out)
+    if style.okane:
+        from . import okane
+        return okane.encode_okane(beats, release, photos, demo, intervals, captions, wav, out)
     global QUOTE_ON
     board = None
     if style.talk:   # the board frames: where the board stands, before the scenes are laid out
@@ -4677,6 +4682,9 @@ def stills(beats, release, photos, out):
     if style.yasei:
         from . import yasei
         return yasei.stills_yasei(beats, release, photos, out)
+    if style.okane:
+        from . import okane
+        return okane.stills_okane(beats, release, photos, out)
     global QUOTE_ON
     grain = Grain() if style.grain else None
     tiles = []

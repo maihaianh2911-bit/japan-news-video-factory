@@ -54,7 +54,7 @@ STAGES = ("script", "find", "render")
 NEW_RULES = "2026-12-09"   # stories dated from this day: no picture or cut twice in a video, source cuts apart
 COLOUR = re.compile(r"^#[0-9a-fA-F]{6}$")
 SCENE_KEYS = {"label", "headline", "lines", "value", "evidence", "photo", "cut", "why", "era", "speaker", "points",
-              "product", "map", "neon", "ura", "yasei"}
+              "product", "map", "neon", "ura", "yasei", "okane"}
 LINE_KEYS = {"text", "say", "quote", "sound", "who", "post", "reply", "tag", "strong", "yellow"}
 QUOTE_MOST = 56   # characters of a quote line: 4 rows (owner, 21/11/2026: 3 rows, 42; 25/11/2026: "Cho phép kể hết ý chứ k ép xuống 3 dòng")
 PHOTO_KEYS = {"pick", "focus", "fit", "move", "tone", "depth", "start", "seconds", "enhance", "note", "line"}
@@ -408,7 +408,7 @@ def validate(data, name=None):
             problems.append(f'{where}: "points" is a list of 1 to 3 short texts (16 characters at most), got {points!r}')
         # "kiroku": a scene after the title card may go without its red label, as many shots of the sample do
         problems += text_problem(scene.get("headline"), f'{where}: "headline"',
-                                 required=not drawn and data.get("style") not in ("chiri", "ura", "yasei")
+                                 required=not drawn and data.get("style") not in ("chiri", "ura", "yasei", "okane")
                                  and not (data.get("style") in ("kiroku", *UNCOVERED_STYLES) and number > 1))
         if "map" in scene and scene["map"] is not None:
             if data.get("style") != "chiri" or not isinstance(scene["map"], dict):
@@ -425,6 +425,9 @@ def validate(data, name=None):
         if "yasei" in scene and scene["yasei"] is not None:
             if data.get("style") != "yasei" or not isinstance(scene["yasei"], dict):
                 problems.append(f'{where}: "yasei" must be an object on a "style": "yasei" scene')
+        if "okane" in scene and scene["okane"] is not None:
+            if data.get("style") != "okane" or not isinstance(scene["okane"], dict):
+                problems.append(f'{where}: "okane" must be an object on a "style": "okane" scene')
         for key in ("label", "value", "evidence", "era"):
             problems += text_problem(scene.get(key), f'{where}: "{key}"', required=False)
         lines = scene.get("lines")
@@ -752,6 +755,7 @@ def load_story(path, pictures=None):
                        "scene_neons": [s.get("neon") for s in data["scenes"]],
                        "scene_uras": [s.get("ura") for s in data["scenes"]],
                        "scene_yaseis": [s.get("yasei") for s in data["scenes"]],
+                       "scene_okanes": [s.get("okane") for s in data["scenes"]],
                        "line_yellows": [tuple(bool(isinstance(ln, dict) and (ln.get("yellow") or ln.get("strong")))
                                               for ln in s["lines"]) for s in data["scenes"]]})
     report_without_picture(data)
