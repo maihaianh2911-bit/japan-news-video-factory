@@ -170,7 +170,7 @@ Bản đồ sốc / sinh tồn thiên tai / nghịch lý địa lý Nhật Bản
 | 14/12/2026 | ムンク「叫び」の人は、実は叫んでいない | Tiếng thét của Munch: người bịt tai trước tiếng thét thiên nhiên, dòng bút chì 2021, vụ trộm 1994 | #217 | `2026-12-14-sakebi` |
 
 
-## Hoàng gia Nhật & Thiên hoàng — kênh 1 (cập nhật tối 14/12/2026; trước là Hoàng gia Nhật / 昭和の物語) (62 video)
+## Hoàng gia Nhật & Thiên hoàng — kênh 1 (cập nhật tối 14/12/2026; trước là Hoàng gia Nhật / 昭和の物語) (63 video)
 
 **Từ tối 14/12/2026**: Kênh 1 là kênh chủ lực RPM cao làm thuần **Hoàng gia Nhật (`Shōwa & Reiwa`) + Những cuộc đối đầu & quyết định lịch sử xoay quanh Thiên hoàng thời Thế chiến 2** (trước mắt **ưu tiên viết xoay quanh Thiên hoàng & Hoàng thất trước**, chỉ chọn chuyện có xung đột gắt / phản đòn / tình người mạnh; mảng `昭和の物語` dân sự đã bỏ hẳn để không trùng). Dấu `皇室の物語`, `皇室秘話`, `令和の皇室`, `皇室の話題`. Trước khi viết, đọc bảng này, bảng `Hậu trường Hoàng gia Nhật (ĐÃ DỪNG)` và bảng `Gia đình Thiên hoàng Reiwa (ĐÃ DỪNG)` bên dưới.
 
@@ -239,6 +239,7 @@ Bản đồ sốc / sinh tồn thiên tai / nghịch lý địa lý Nhật Bản
 | 14/12/2026 | 「天皇には二度と頭を下げない」と誓ったシベリア帰還兵が、昭和天皇の前で涙した日 | Lính và dân hồi hương từ Siberia trở về cảng Maizuru với lời thề không bao giờ cúi đầu trước Thiên hoàng, bật khóc khi Thiên hoàng Chiêu Hòa bỏ mũ cúi rạp đầu trước và chia sẻ nỗi đau cùng họ | #230 | `2026-12-14-showa-hikiage-namida` |
 | 14/12/2026 | 「石を投げられる」と予想された原爆2年後の広島に、丸腰で入った昭和天皇 | Ngày 7/12/1947 (2 năm sau bom nguyên tử), trái với dự đoán của GHQ rằng dân Hiroshima sẽ phản đối, hơn 5 vạn người vây kín xe reo hò rơi nước mắt khi Thiên hoàng Chiêu Hòa vào thành phố không vũ khí bảo vệ và phát biểu cầu nguyện hòa bình | #231 | `2026-12-14-showa-hiroshima-junko` |
 | 14/12/2026 | 「太平洋はもっと広いではないか」開戦前の御前会議で50年の沈黙を破った昭和天皇 | Tháng 9/1941 trước Thế chiến Thái Bình Dương, Thiên hoàng Chiêu Hòa nghiêm khắc chất vấn Tổng tham mưu trưởng Sugiyama Hajime rồi hôm sau phá lệ im lặng 50 năm tại Ngự tiền hội nghị ngâm thơ hòa bình của Thiên hoàng Minh Trị | #232 | `2026-12-14-showa-gozen-yomonoumi` |
+| 16/12/2026 | 戦勝国が昭和天皇の起訴を迫ったとき、ワシントンを震え上がらせたマッカーサーの極秘電報 | Các nước thắng trận đòi đưa Thiên hoàng Chiêu Hòa ra tòa án quốc tế, Ngài dứt khoát từ chối đổ trách nhiệm cho cấp dưới, MacArthur gửi bức điện tối mật cảnh báo cần thêm 1 triệu quân Mỹ và Tōjō đính chính lời khai tại Phiên tòa Tokyo | #247 | `2026-12-16-showa-tokyo-saiban-100man` |
 
 ## Chuyện đời sao Nhật: gia đình sao đã mất, sao vượt biến cố (ĐÃ DỪNG 8/12/2026 — trước là kênh 3, không ghi video mới vào đây) (30 video)
 

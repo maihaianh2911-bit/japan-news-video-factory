@@ -1,7 +1,7 @@
 {
   "title": "戦勝国が昭和天皇の起訴を迫ったとき、ワシントンを震え上がらせたマッカーサーの極秘電報",
   "date": "2026-12-16",
-  "stage": "find",
+  "stage": "render",
   "issue": 247,
   "style": "magazine",
   "kicker": "皇室秘話",
@@ -46,17 +46,31 @@
     "file:stories/media/library/kokyo/nijubashi-old-photo.jpg",
     "music:file:stories/media/music/owner-flute-1-long.mp3"
   ],
+  "music": {
+    "pick": "25-1",
+    "volume": 0.7
+  },
   "scenes": [
     {
       "label": "起訴の要求",
       "era": "1945年〜1946年",
       "headline": "戦勝国が強く迫った\n昭和天皇の起訴",
       "lines": [
+        "敗戦直後、ソ連やオーストラリアなどの戦勝国は、昭和天皇を法廷に立たせるよう強く要求しました。"
+      ],
+      "photo": [
         {
-          "text": "敗戦直後、ソ連やオーストラリアなどの戦勝国は、昭和天皇を法廷に立たせるよう強く要求しました。",
-          "quote": true
+          "pick": "2-1",
+          "move": "push-in",
+          "focus": [0.54, 0.16]
+        },
+        {
+          "pick": "10-10",
+          "move": "push-in",
+          "focus": [0.5, 0.36]
         }
       ],
+      "why": "Mở 0.0s bằng chân dung chính diện sắc nét của Thiên hoàng Chiêu Hòa, rồi chuyển sang hàng ghế thẩm phán Đồng minh dưới 11 lá cờ (Chánh án Webb của Úc ngồi giữa, thẩm phán Liên Xô ngồi bên phải) tại Tòa án Tokyo.",
       "cut": "fade"
     },
     {
@@ -70,6 +84,29 @@
         },
         "しかし昭和天皇は、「部下に責任を押しつけるようなことはできない」と、言い逃れをきっぱり拒まれました。"
       ],
+      "photo": [
+        {
+          "pick": "1-16",
+          "move": "push-in",
+          "focus": [0.54, 0.0]
+        },
+        {
+          "pick": "5-12",
+          "move": "pan-right",
+          "focus": [0.52, 0.42]
+        },
+        {
+          "pick": "20-1",
+          "move": "hold",
+          "focus": [0.6, 0.0]
+        },
+        {
+          "pick": "2-2",
+          "move": "push-in",
+          "focus": [0.55, 0.0]
+        }
+      ],
+      "why": "Đẩy vào chân dung Nội đại thần Kido Kōichi (cận thần thân cận nhất của Thiên hoàng); lia qua hàng tướng lĩnh và nội các thời chiến khi nhắc đến giới quân sự; chuyển sang Thiên hoàng Chiêu Hòa mặc âu phục đứng trước micro và chân dung cận mặt cương nghị khi Ngài dứt khoát từ chối đổ trách nhiệm cho cấp dưới.",
       "cut": "fade"
     },
     {
@@ -79,6 +116,19 @@
       "lines": [
         "その覚悟を知ったマッカーサーは、天皇の起訴を議論していたアメリカ本国へ、一通の極秘電報を打ちます。"
       ],
+      "photo": [
+        {
+          "pick": "2-24",
+          "move": "push-in",
+          "focus": [0.5, 0.24]
+        },
+        {
+          "pick": "3-1",
+          "move": "push-in",
+          "focus": [0.55, 0.0]
+        }
+      ],
+      "why": "Bức ảnh lịch sử cuộc gặp đầu tiên giữa Tướng MacArthur và Thiên hoàng Chiêu Hòa nơi MacArthur chứng kiến sự quyết tâm của Ngài; đẩy cận vào chân dung sắc nét của Tướng MacArthur ngay mốc giây 22 khi ông gửi bức điện tối mật về Mỹ.",
       "cut": "dip"
     },
     {
@@ -95,6 +145,29 @@
           "say": "この「ひゃくまんにん」という数字にワシントンは震え上がり、アメリカ政府は天皇をきそしない方針を固めました。"
         }
       ],
+      "photo": [
+        {
+          "pick": "15-16",
+          "move": "pan-right",
+          "focus": [0.5, 0.5]
+        },
+        {
+          "pick": "7-2",
+          "move": "pull-back",
+          "focus": [0.45, 0.42]
+        },
+        {
+          "pick": "12-1",
+          "move": "push-in",
+          "focus": [0.5, 0.54]
+        },
+        {
+          "pick": "6-22",
+          "move": "hold",
+          "focus": [0.58, 0.47]
+        }
+      ],
+      "why": "Đám đông người dân Nhật tụ tập dày đặc trước cổng Hoàng cung minh họa nguy cơ hỗn loạn toàn quốc; quân nhân Mỹ đứng trước tòa Tổng hành dinh GHQ Dai-ichi Seimei ở Tokyo; không ảnh đen trắng Lầu Năm Góc tại Washington và Tham mưu trưởng Lục quân Mỹ Eisenhower (người trực tiếp nhận bức điện mật ngày 25/1/1946) họp bàn cùng các tướng lĩnh Mỹ.",
       "cut": "fade"
     },
     {
@@ -107,6 +180,19 @@
           "say": "ところがにねんごの東京裁判で、とうじょうひできが「日本人は誰ひとり天皇の意思に逆らえない」と発言し、再び陛下に危機が迫ります。"
         }
       ],
+      "photo": [
+        {
+          "pick": "9-4",
+          "move": "pan-right",
+          "focus": [0.55, 0.45]
+        },
+        {
+          "pick": "9-16",
+          "move": "punch-in",
+          "focus": [0.38, 0.44]
+        }
+      ],
+      "why": "Toàn cảnh phòng xử án Phiên tòa Tokyo với dãy thẩm phán Đồng minh; giật cận vào Tōjō Hideki ngồi trước ba chiếc micro trên bục nhân chứng khi phát ngôn gây chấn động.",
       "cut": "dip"
     },
     {
@@ -120,6 +206,24 @@
         },
         "「陛下は最後まで平和を望んでおられた」——その証言が、ソ連側の追及を完全に封じたのです。"
       ],
+      "photo": [
+        {
+          "pick": "4-7",
+          "move": "push-in",
+          "focus": [0.48, 0.25]
+        },
+        {
+          "pick": "5-17",
+          "move": "push-in",
+          "focus": [0.5, 0.08]
+        },
+        {
+          "pick": "2-18",
+          "move": "push-in",
+          "focus": [0.68, 0.44]
+        }
+      ],
+      "why": "Trưởng công tố viên Mỹ Joseph Keenan khẩn trương làm việc bên bàn hồ sơ; chân dung Tōjō Hideki trong trang phục dân sự thời gian xét xử tại Tòa án Tokyo khi ông đính chính lời khai ngày 6/1/1948; Thiên hoàng Chiêu Hòa mặc áo khoác dân sự ngả mũ chào người dân tháng 2/1946, thể hiện ước nguyện hòa bình.",
       "cut": "fade"
     },
     {
@@ -132,7 +236,22 @@
           "say": "じゅういっかこくの判事が並んだ東京裁判の法廷で、昭和天皇の名がひこくせきに呼ばれることは、ついに一度もありませんでした。"
         }
       ],
+      "photo": [
+        {
+          "pick": "1-1",
+          "fit": "contain",
+          "move": "push-in",
+          "focus": [0.5, 0.44]
+        },
+        {
+          "pick": "16-5",
+          "move": "hold",
+          "focus": [1.0, 0.36]
+        }
+      ],
+      "why": "Bức ảnh chân dung tập thể chính thức hiển thị trọn vẹn đủ 11 vị thẩm phán Đồng minh tại Tòa án Tokyo; kết bằng cảnh Thiên hoàng Chiêu Hòa cầm ô ngả mũ bước đi bình yên trước những cụ già Nhật Bản chắp tay cúi chào xúc động.",
       "cut": "fade"
     }
-  ]
+  ],
+  "review": "19/19"
 }
