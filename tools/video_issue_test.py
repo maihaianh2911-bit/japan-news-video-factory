@@ -156,6 +156,19 @@ def main():
          and any("16 distinct" in p for p in custom.ura_problems({"style": "ura", "stage": "render", "scenes": [{"photo": [{"pick": "1-1"}], "lines": ["だが、本当に怖いのはここからだ。"]}]}))
          and not custom.ura_problems({"style": "ura", "stage": "script", "scenes": [{"lines": ["毎日満員電車に揺られている。", "だが、本当に怖いのはここからだ。"]}]}),
          "ura_problems bans bio-link funnel spam, requires midpoint bw_red twist, and enforces >=16 manga panels at render"),
+        # Channel 6 WWII documentary anti-0:02-dropoff gates (kiroku_problems)
+        (any("<= 42 chars" in p for p in custom.kiroku_problems({"style": "kiroku", "scenes": [{"lines": ["昭和18年、アメリカ軍の大艦隊に完全包囲された絶海の孤島から5200人を救い出した奇跡の撤退作戦がありました。"]}]}))
+         and any("static portrait hook banned" in p for p in custom.kiroku_problems({
+             "style": "kiroku", "stage": "render",
+             "searches": ["wiki:木村昌福", "video:Destroyer World War II", "file:stories/media/x/chizu-1.mp4"],
+             "scenes": [{"photo": [{"pick": "1-1"}] + [{"pick": "2-1"}] * 12 + [{"pick": "3-1"}] * 2, "lines": ["敵艦隊の目の前から5200人が消えた。"]}],
+         }))
+         and any("4 Public Domain" in p for p in custom.kiroku_problems({
+             "style": "kiroku", "stage": "render",
+             "searches": ["video:Destroyer World War II", "file:stories/media/x/chizu-1.mp4", "wiki:キスカ島"],
+             "scenes": [{"photo": [{"pick": "1-1"}] * 2 + [{"pick": "2-1"}] * 2 + [{"pick": "3-1"}] * 11, "lines": ["敵艦隊の目の前から5200人が消えた。"]}],
+         })),
+         "kiroku_problems enforces <=42-char 0-2s hook line, 0.0s moving video/map hook, >=15 cuts, >=4 archival films, and >=2 kiroku_zu maps"),
     ]
     failed = [what for passed, what in checks if not passed]
     for what in failed:

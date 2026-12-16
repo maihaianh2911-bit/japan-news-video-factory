@@ -1909,20 +1909,46 @@ def use_kiroku_top(beats, release=None):
     KIROKU_TOP = (beats[0].headline or "") if beats and (kiroku_window() or (style.kiroku and not has_legacy_cover)) else ""
 
 
+@lru_cache(maxsize=1)
+def kiroku_top_veil():
+    """Deep dark-navy header gradient (y = 0..430) so persistent full-bleed kiroku top titles stay razor-sharp even
+    over bright white overcast archival naval/aviation skies."""
+    col = Image.new("L", (1, 430), 0)
+    px = col.load()
+    for y in range(430):
+        if y <= 245:
+            a = 222
+        elif y <= 345:
+            a = round(222 - 64 * ((y - 245) / 100.0))
+        else:
+            t = (y - 345) / 85.0
+            a = round(158 * ((1.0 - min(1.0, t)) ** 1.6))
+        px[0, y] = a
+    veil = Image.new("RGBA", (W, 430), (*KIROKU_NAVY, 255))
+    veil.putalpha(col.resize((W, 430), Image.Resampling.BILINEAR))
+    return veil
+
+
 @lru_cache(maxsize=4)
 def kiroku_top_title(words, keywords):
-    """The video's title at the top, over the window: the question of the title card in white, its keywords in red,
-    a short gold rule under it."""
-    layer = Image.new("RGBA", (W, KIROKU_WINDOW[1] - 6), (0, 0, 0, 0))
-    draw = ImageDraw.Draw(layer)
-    words, size = fit(words, 980, 62, 2, smallest=44)
+    """The video's title at the top: crisp white bold Mincho (50–66px, thick 5px navy stroke), keywords in vivid red,
+    a gold rule under it, and a deep navy veil behind it in full-bleed mode."""
+    full_bleed = not kiroku_window()
+    h_layer = 430 if full_bleed else (KIROKU_WINDOW[1] - 6)
+    layer = Image.new("RGBA", (W, h_layer), (0, 0, 0, 0))
+    if full_bleed:
+        layer.alpha_composite(kiroku_top_veil())
+    text_layer = Image.new("RGBA", (W, h_layer), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(text_layer)
+    words, size = fit(words, 996, 66, 2, smallest=50)
     face = font(size)
-    y = KIROKU_TOP_Y
+    y = KIROKU_TOP_Y - 6
     for row in words.splitlines():
-        draw_marked_row(draw, y, row, face, "#ffffff", "#ff4b3e", 2, KIROKU_NAVY)
+        draw_marked_row(draw, y, row, face, "#ffffff", "#ff4b3e", 5, KIROKU_NAVY)
         y += size + 14
-    draw.rectangle((W / 2 - 70, y + 2, W / 2 + 70, y + 4), fill=KIROKU_GOLD)
-    return shadowed(layer, spread=8, strength=0.8, drop=4)
+    draw.rectangle((W / 2 - 76, y + 3, W / 2 + 76, y + 6), fill=KIROKU_GOLD)
+    layer.alpha_composite(shadowed(text_layer, spread=9, strength=0.88, drop=4))
+    return layer
 
 
 @lru_cache(maxsize=1)
@@ -1990,9 +2016,9 @@ def kiroku_era(draw, era):
     if kiroku_window():   # in the window's top right corner (the video's title stands over the window)
         right, top = KIROKU_WINDOW[0] + KIROKU_WINDOW[2] - 18, KIROKU_WINDOW[1] + 18
     elif KIROKU_TOP:   # full-bleed 60s kiroku with persistent top title: sit cleanly below the title & gold rule
-        top = 344
+        top = 352
     box = (right - width - 44, top, right, top + 66)
-    draw.rectangle(box, fill=(*KIROKU_NAVY, 215), outline=KIROKU_GOLD, width=2)
+    draw.rectangle(box, fill=(*KIROKU_NAVY, 228), outline=KIROKU_GOLD, width=2)
     draw.text(((box[0] + box[2]) / 2, top + 33), era, font=face, fill=KIROKU_GOLD, anchor="mm")
 
 
@@ -2012,13 +2038,15 @@ def kiroku_label(draw, words, size):
 
 @lru_cache(maxsize=64)
 def kiroku_note(note):
-    """What the picture shows, small at the left after a gold bar (「｜熊本城（1874年）」)."""
+    """What the picture shows, small at the left after a gold bar inside a dark-navy pill so bright waves/uniforms never wash it out."""
     face = face_of("Serif", 34, True)
-    layer = Image.new("RGBA", (round(face.getlength(note)) + 80, 80), (0, 0, 0, 0))
+    tw = round(face.getlength(note))
+    layer = Image.new("RGBA", (tw + 84, 76), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
-    draw.rectangle((22, 18, 26, 62), fill=KIROKU_GOLD)
-    draw.text((42, 40), note, font=face, fill=KIROKU_IVORY, anchor="lm")
-    return shadowed(layer, spread=6, strength=0.8, drop=2)
+    draw.rounded_rectangle((12, 10, tw + 66, 66), radius=8, fill=(*KIROKU_NAVY, 206), outline=(220, 184, 108, 95), width=1)
+    draw.rectangle((22, 18, 27, 58), fill=KIROKU_GOLD)
+    draw.text((40, 38), note, font=face, fill=KIROKU_IVORY, anchor="lm")
+    return layer
 
 
 def kiroku_title(beat, release):
@@ -3303,11 +3331,16 @@ class Scene:
         height = height or self.height
         if photo.footage:   # a clip plays at its own speed (slowed when it is shorter than its place), closing in a little
             frame = photo.footage.at(local * length, length + PHOTO_FADE)
+            if style.kiroku and height == H and frame.size == (W, H):
+                return frame   # 1080x1920 kiroku_zu map/figure clip: 1:1 pixel-exact, never crop edge labels
             return view(frame, height, 1.0 + 0.05 * clamp(local, 0.0, 1.25), 0.5, 0.5)
         if photo.clip:   # a moving picture: its frame at this moment, then the move over it; a clip shorter than
             # its place plays a little slower so that it lasts (the goods channel shows one clip a product)
             rate = min(1.0, photo.clip.length() / max(0.1, length + PHOTO_FADE))
-            photo = replace(photo, image=clip_frame(photo, local * length * rate), depth=False)
+            cframe = clip_frame(photo, local * length * rate)
+            if style.kiroku and height == H and cframe.size == (W, H):
+                return cframe   # 1080x1920 kiroku_zu map/figure clip: 1:1 pixel-exact, never crop edge labels
+            photo = replace(photo, image=cframe, depth=False)
         if photo.move:
             return named_photo(photo, local, photo.move, length, height, delay=0.0 if number else self.arrival)
         return moving_photo(photo, local, MOTIONS[(self.index + number) % len(MOTIONS)], height)

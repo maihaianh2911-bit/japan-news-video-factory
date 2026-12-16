@@ -485,6 +485,7 @@ def validate(data, name=None):
         problems += kagaku_problems(data)
         problems += yasei_problems(data)
         problems += ura_problems(data)
+        problems += kiroku_problems(data)
     return problems
 
 
@@ -494,6 +495,7 @@ BAD_SAY_MORA = ("ドュ", "トュ", "テュ", "ヴュ")   # malformed foreign mo
 KAGAKU_FILLER_HOOKS = ("ご存じでしょうか", "ご存知でしょうか", "知っていますか", "ご存じですか")
 URA_FUNNEL_SPAM = ("プロフ", "プロフィール", "公式LINE", "LINE登録", "無料講座", "オンラインサロン", "メルマガ", "リンクから")
 URA_BW_TRIGGERS = ("本当に怖いのは", "本当に残酷なのは", "ここからが地獄", "ここからだ", "最大の罠はここから")
+KIROKU_ZU_RE = re.compile(r"(?:^|/)(?:chizu|kazu|sunpou|map|zu)[-_]", re.I)
 FIGURE_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*(万円|億円|円|万人|千人|百人|人|年間|か年|年|歳|か月|ヶ月|カ月|時間|キロ|km|倍|%|％)")
 
 
@@ -639,6 +641,57 @@ def ura_problems(data):
         all_picks = [p for sc in scenes for p in picks_of(sc)]
         if len(all_picks) < 16:
             problems.append(f'"ura" at stage "render" requires at least 16 distinct 9:16 manga panels (~3.5–4.2s/panel), got {len(all_picks)}')
+    return problems
+
+
+def kiroku_problems(data):
+    """Channel 6 ('style': 'kiroku') WWII & Showa documentary anti-0:02-dropoff gates (from 16/12/2026)."""
+    if data.get("style") != "kiroku":
+        return []
+    problems = []
+    if (data.get("masthead") or "").strip():
+        problems.append('"kiroku" bans legacy 5s "masthead" dark cover (open immediately with moving visual at 0.0s)')
+    scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
+    if not scenes:
+        return problems
+    first_lines = scenes[0].get("lines") or []
+    if first_lines:
+        l0 = first_lines[0]
+        l0_text = (l0 if isinstance(l0, str) else (l0.get("text") or "")).replace("\n", "").strip()
+        for filler in KAGAKU_FILLER_HOOKS:
+            if filler in l0_text:
+                problems.append(f'scene 1, line 1: "kiroku" bans textbook museum hook phrasing {filler!r}')
+        if len(l0_text) > 42:
+            problems.append(f'scene 1, line 1: "kiroku" opening hook line is {len(l0_text)} chars (must be <= 42 chars '
+                            f'hitting the core figure/paradox within 0–2s to break the 0:02 drop-off)')
+    if data.get("stage") == "render":
+        searches = data.get("searches") or []
+        all_picks = [p for sc in scenes for p in picks_of(sc)]
+        if len(all_picks) < 15:
+            problems.append(f'"kiroku" at stage "render" requires at least 15 visual cuts (~3.8–4.4s/cut), got {len(all_picks)}')
+
+        def pick_query(pick_obj):
+            m = PICK.match(pick_obj.get("pick", "")) if isinstance(pick_obj, dict) else None
+            if not m or int(m[1]) > len(searches):
+                return ""
+            return searches[int(m[1]) - 1].strip()
+
+        if all_picks:
+            q0 = pick_query(all_picks[0])
+            if not (q0.startswith("video:") or q0.endswith(".mp4")):
+                problems.append('scene 1, picture 1: "kiroku" requires moving .mp4 archival footage or animated battle map at 0.0s (static portrait hook banned)')
+        zu_count = 0
+        film_count = 0
+        for p in all_picks:
+            q = pick_query(p)
+            if q.startswith("file:") and q.endswith(".mp4") and KIROKU_ZU_RE.search(q):
+                zu_count += 1
+            elif q.startswith("video:") or q.endswith(".mp4"):
+                film_count += 1
+        if film_count < 4:
+            problems.append(f'"kiroku" requires at least 4 Public Domain archival moving film clips ("video:" Commons/NARA), got {film_count}')
+        if zu_count < 2:
+            problems.append(f'"kiroku" requires at least 2 animated battle maps/diagrams ("tools/kiroku_zu.py": chizu/kazu/sunpou), got {zu_count}')
     return problems
 
 

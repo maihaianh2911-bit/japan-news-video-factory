@@ -195,7 +195,7 @@ def land(out, box, sources, tolerance=0.004):
 class Map:
     def __init__(self, spec):
         self.lon, self.lat = spec["centre"]
-        self.cx, self.cy = spec.get("at", (W / 2, 640))
+        self.cx, self.cy = spec.get("at", (W / 2, 700))
         self.kmpp = spec["km"] / W   # kilometres a pixel
         self.wide = math.cos(math.radians(self.lat)) * 111.32 / self.kmpp
         self.tall = 110.57 / self.kmpp
@@ -305,27 +305,75 @@ def dashes(draw, points, share, fill, width, dash=20, gap=15):
         done += dash + gap
 
 
-def place_label(draw, at, entry, colour=IVORY, size=44, gap=22):
+def _box_overlap(a, b, pad=8):
+    return not (a[2] + pad <= b[0] or b[2] + pad <= a[0] or a[3] + pad <= b[1] or b[3] + pad <= a[1])
+
+
+def place_label(draw, at, entry, colour=IVORY, size=44, gap=22, placed=None):
     side = entry.get("side", "right")
     name, sub = entry.get("name", ""), entry.get("sub", "")
     x, y = at
-    if y < 420 and side == "above":
+    if y < 465 and side == "above":
         side = "below"
-    y_safe = max(375, min(1340, y)) if side in ("right", "left") else y
+    f_main, f_sub = serif(size * S), serif(30 * S)
+    need_w = max(f_main.getlength(name), f_sub.getlength(sub) if sub else 0.0) / S
+    need_h = (size + 42) if sub else (size + 10)
+
+    def candidate(s, y_off=0):
+        ys = max(435, min(1005, y + y_off)) if s in ("right", "left") else max(435, min(980, y + y_off))
+        dx, dy = {"right": (gap, 0), "left": (-gap, 0), "above": (0, -gap), "below": (0, gap)}[s]
+        tx = max(28, min(W - 28, x + dx))
+        if s in ("above", "below"):
+            tx = max(28 + need_w / 2, min(W - 28 - need_w / 2, x))
+        if s == "right":
+            x0, x1 = tx, tx + need_w
+        elif s == "left":
+            x0, x1 = tx - need_w, tx
+        else:
+            x0, x1 = tx - need_w / 2, tx + need_w / 2
+        if s in ("right", "left"):
+            cy = max(445, ys) if sub else (ys + dy)
+            y0, y1 = cy - need_h / 2, cy + need_h / 2
+        elif s == "above":
+            base_y = max(475, y + y_off) - gap
+            y0, y1 = base_y - need_h, base_y
+        else:
+            base_y = min(945, ys) + gap
+            y0, y1 = base_y, base_y + need_h
+        in_bounds = (x0 >= 24 and x1 <= W - 24 and y0 >= 415 and y1 <= 1025)
+        return s, ys, tx, (x0, y0, x1, y1), in_bounds
+
+    if side == "left" and x - gap - need_w < 28:
+        side = "right"
+    elif side == "right" and x + gap + need_w > W - 28:
+        side = "left"
+
+    opp = {"left": "right", "right": "left", "above": "below", "below": "above"}[side]
+    tries = [(side, 0), (opp, 0), (side, 74), (side, -74), ("below", 0), ("above", 0), (opp, 74), (opp, -74)]
+    chosen = candidate(side, 0)
+    if placed is not None:
+        for s_try, y_off in tries:
+            cand = candidate(s_try, y_off)
+            if cand[4] and not any(_box_overlap(cand[3], prev) for prev in placed):
+                chosen = cand
+                break
+        placed.append(chosen[3])
+
+    side, y_safe, tx, _, _ = chosen
     anchor = {"right": "lm", "left": "rm", "above": "mb", "below": "mt"}[side]
-    dx, dy = {"right": (gap, 0), "left": (-gap, 0), "above": (0, -gap), "below": (0, gap)}[side]
+    dy = {"right": 0, "left": 0, "above": -gap, "below": gap}[side]
     if sub and side in ("right", "left"):
-        label(draw, (x + dx, max(385, y_safe) - 26), name, serif(size * S), colour, anchor)
-        label(draw, (x + dx, max(385, y_safe) + 24), sub, serif(30 * S), GOLD, anchor, stroke=3)
+        label(draw, (tx, max(445, y_safe) - 26), name, f_main, colour, anchor)
+        label(draw, (tx, max(445, y_safe) + 24), sub, f_sub, GOLD, anchor, stroke=3)
     elif sub and side == "above":   # the name over its small row, both over the point
-        label(draw, (x, y - gap - 40), name, serif(size * S), colour, anchor)
-        label(draw, (x, y - gap), sub, serif(30 * S), GOLD, anchor, stroke=3)
+        label(draw, (tx, max(475, y_safe) - gap - 40), name, f_main, colour, anchor)
+        label(draw, (tx, max(475, y_safe) - gap), sub, f_sub, GOLD, anchor, stroke=3)
     elif sub:
-        label(draw, (x, y + gap), name, serif(size * S), colour, anchor)
-        label(draw, (x, y + gap + size + 12), sub, serif(30 * S), GOLD, anchor, stroke=3)
+        label(draw, (tx, min(945, y_safe) + gap), name, f_main, colour, anchor)
+        label(draw, (tx, min(945, y_safe) + gap + size + 12), sub, f_sub, GOLD, anchor, stroke=3)
     else:
-        ty = y_safe + dy if side in ("right", "left") else max(375, y + dy)
-        label(draw, (x + dx, ty), name, serif(size * S), colour, anchor)
+        ty = y_safe + dy if side in ("right", "left") else max(435, min(1005, y_safe + dy))
+        label(draw, (tx, ty), name, f_main, colour, anchor)
 
 
 def chizu(spec):
@@ -342,6 +390,7 @@ def chizu(spec):
     def frame(moment):
         layer = Image.new("RGBA", (W * S, (foot - top) * S), (0, 0, 0, 0))
         draw = ImageDraw.Draw(layer)
+        placed = []
         for index, entry in enumerate(spec.get("places", ())):
             shown = overshoot((moment - 0.05 - 0.12 * index) / 0.35)
             if moment < 0.05 + 0.12 * index:
@@ -351,7 +400,7 @@ def chizu(spec):
             draw.ellipse(((x - radius - 4) * S, (y - radius - 4) * S, (x + radius + 4) * S, (y + radius + 4) * S),
                          fill=NAVY)
             draw.ellipse(((x - radius) * S, (y - radius) * S, (x + radius) * S, (y + radius) * S), fill=IVORY)
-            place_label(draw, (x, y), entry)
+            place_label(draw, (x, y), entry, placed=placed)
         goal = spec.get("goal")
         if goal:   # a gold ring that beats: where the route was meant to end
             x, y = world.at(goal["at"])
@@ -362,7 +411,7 @@ def chizu(spec):
                              outline=(*GOLD, round(220 * (1 - wave))), width=4 * S)
             draw.ellipse(((x - 13) * S, (y - 13) * S, (x + 13) * S, (y + 13) * S), fill=NAVY)
             draw.ellipse(((x - 9) * S, (y - 9) * S, (x + 9) * S, (y + 9) * S), fill=GOLD)
-            place_label(draw, (x, y), goal, colour=(255, 226, 150), size=52, gap=34)
+            place_label(draw, (x, y), goal, colour=(255, 226, 150), size=52, gap=34, placed=placed)
         if dash:
             dashes(draw, dash, ease((moment - reach - 0.25) / spec.get("dash_span", 0.8)), (255, 214, 120, 255), 7,
                    dash=24, gap=15)
@@ -374,7 +423,7 @@ def chizu(spec):
             x, y = done[-1]
             if 0 < share < 1:   # the head of the route, while it is under way
                 draw.ellipse(((x - 15) * S, (y - 15) * S, (x + 15) * S, (y + 15) * S), fill=NAVY)
-                draw.ellipse(((x - 11) * S, (y - 11) * S, (x + 11) * S, (y + 11) * S), fill=(255, 255, 255))
+                draw.ellipse(((x - 11) * S, (y - 11) * S, (x + 11) * S, (x + 11) * S), fill=(255, 255, 255))
         end = spec.get("end")
         if end and moment >= reach - 0.05:   # the red cross where it stops, its rings going out
             x, y = world.at(end["at"])
@@ -389,7 +438,7 @@ def chizu(spec):
                     draw.line(((x - arm) * S, (y - arm * sign) * S, (x + arm) * S, (y + arm * sign) * S),
                               fill=colour, width=width * S)
             if age > 0.12:
-                place_label(draw, (x, y), {"side": "left", **end}, colour=(255, 120, 104), size=48, gap=46)
+                place_label(draw, (x, y), {"side": "left", **end}, colour=(255, 120, 104), size=48, gap=46, placed=placed)
         layer = layer.resize((W, foot - top), Image.Resampling.LANCZOS)
         page = base.copy()
         page.paste(layer, (0, top), layer)
@@ -408,10 +457,10 @@ def count_text(value, shown):
 def big_figure(draw, cx, y, small, number, unit, tail="", fill=IVORY):
     """「全長」 small in gold, then the figure big with its unit: centred on cx, its top at y (drawn S times)."""
     label(draw, (cx, y), small, serif(50 * S), GOLD, "mt", stroke=3)
-    face, unit_face = display(168 * S), display(84 * S)
+    face, unit_face = display(156 * S), display(80 * S)
     width = face.getlength(number) + unit_face.getlength(unit + tail) + 10 * S
     left = cx * S - width / 2
-    base = (y + 76 + 150) * S
+    base = (y + 72 + 138) * S
     draw.text((left, base), number, font=face, fill=fill, anchor="ls", stroke_width=5 * S, stroke_fill=NAVY)
     draw.text((left + face.getlength(number) + 10 * S, base), unit + tail, font=unit_face, fill=fill, anchor="ls",
               stroke_width=4 * S, stroke_fill=NAVY)
@@ -422,7 +471,7 @@ def sunpou(spec):
     art = Image.open(ROOT / spec["picture"]).convert("RGBA")
     length, reach = spec["length"], spec.get("range")
     turn = reach.get("from", seconds * 0.45) if reach else seconds + 1   # when the distance starts
-    waterline, left, right = 700, 60, 1020
+    waterline, left, right = 790, 60, 1020
     sky = gradient((30, 52, 82), (58, 92, 128), waterline)
     sea = gradient((20, 44, 72), SEA_FOOT, H - waterline)
     base = Image.new("RGB", (W, H))
@@ -458,7 +507,7 @@ def sunpou(spec):
                 for x in (left, end):
                     draw.line((x * S, (y - 20) * S, x * S, (y + 20) * S), fill=(*GOLD, fade), width=5 * S)
                 text_layer = Image.new("RGBA", layer.size, (0, 0, 0, 0))
-                big_figure(ImageDraw.Draw(text_layer), W / 2, 262, length["label"],
+                big_figure(ImageDraw.Draw(text_layer), W / 2, 425, length["label"],
                            count_text(length["value"], grown), length["unit"], length.get("tail", ""))
                 if fade < 255:
                     text_layer.putalpha(text_layer.getchannel("A").point(lambda level: level * fade // 255))
@@ -466,7 +515,7 @@ def sunpou(spec):
         if reach and moment > turn + 0.3:   # the shell's way to the end of its range
             flown = ease((moment - turn - 0.45) / 1.0)
             start, target = left + true * 0.72, right - 30
-            peak = 120
+            peak = 110
             points = [(start + (target - start) * step / 60, waterline - 8 - peak * 4 * (step / 60) * (1 - step / 60))
                       for step in range(61)]
             done = along(points, flown)
@@ -484,7 +533,7 @@ def sunpou(spec):
             shown = ease((moment - turn - 0.3) / 0.25)
             text_layer = Image.new("RGBA", layer.size, (0, 0, 0, 0))
             pen = ImageDraw.Draw(text_layer)
-            big_figure(pen, W / 2, 262, reach["label"], count_text(reach["value"], out_cubic((moment - turn - 0.45) / 1.0)),
+            big_figure(pen, W / 2, 425, reach["label"], count_text(reach["value"], out_cubic((moment - turn - 0.45) / 1.0)),
                        reach["unit"], reach.get("tail", ""), fill=(255, 226, 150))
             # the ship at its true size, named, a small gold mark pointing at it
             mark = left + true / 2
@@ -551,8 +600,8 @@ def kazu(spec):
     rows = spec["rows"]
     base = gradient((22, 40, 66), (10, 20, 36))
     first = rows[0]
-    top = 430
-    room = 420 if len(rows) > 1 else 580              # the second row stands under the grid, above y 1020
+    top = 568
+    room = 305 if len(rows) > 1 else 430              # stands cleanly below KIROKU_TOP/era (y <= 418) and above y 1005
     columns = spec.get("columns")
     most = int(spec.get("most", 40))                  # the largest icon pitch allowed
     if columns:
@@ -568,8 +617,6 @@ def kazu(spec):
     fill_time = spec.get("fill", min(2.2, seconds * 0.5))
     colour = hex_colour(first.get("colour", "#e2463a"))
     icon = ICONS[first.get("icon", "plane")]
-    # "keep": the count falls to the few that are left (210 men, 11 came back): the others fade in a seeded order,
-    # the counter runs down with them, the ones kept turn to "keep_colour", and the label becomes "keep_label"
     keep = first.get("keep")
     if keep is not None:
         import random
@@ -577,7 +624,7 @@ def kazu(spec):
         random.Random(spec.get("seed", 7)).shuffle(order)
         kept = set(order[:keep])
         fading = order[keep:]
-        fade_at = spec.get("fade", (fill_time + 0.4, fill_time + 1.6))   # when the fall starts and ends
+        fade_at = spec.get("fade", (fill_time + 0.4, fill_time + 1.6))
         kept_colour = hex_colour(first.get("keep_colour", "#dcb86c"))
 
     def frame(moment):
@@ -607,19 +654,26 @@ def kazu(spec):
                 title = first.get("keep_label", title)
         digits = "".join(char for char in text if char.isdigit())
         counted = text.replace(digits, str(shown)) if digits else text
-        label(draw, (60, 300), title, serif(48 * S), IVORY, "lm", stroke=3)
+        num_face = display(104 * S)
+        room1 = max(240, W - 148 - num_face.getlength(counted) / S)
+        sz1 = next((sz for sz in range(46, 25, -2) if serif(sz * S).getlength(title) <= room1 * S), 24)
+        label(draw, (60, 492), title, serif(sz1 * S), IVORY, "lm", stroke=3)
         figure = (255, 226, 150) if keep is not None and fall > 0.5 else (255, 120, 104)
-        draw.text(((W - 60) * S, 330 * S), counted, font=display(120 * S), fill=figure, anchor="rs",
+        draw.text(((W - 60) * S, 526 * S), counted, font=num_face, fill=figure, anchor="rs",
                   stroke_width=5 * S, stroke_fill=NAVY)
         if second:
             arrive = ease((moment - 0.1 - fill_time - 0.15) / 0.4)
             if arrive > 0:
                 band = Image.new("RGBA", layer.size, (0, 0, 0, 0))
                 pen = ImageDraw.Draw(band)
-                y = foot + 70
+                y = foot + 42
                 pen.line((60 * S, y * S, (W - 60) * S, y * S), fill=(*GOLD, 200), width=3 * S)
-                label(pen, (60, y + 80), second["label"], serif(48 * S), IVORY, "lm", stroke=3)
-                pen.text(((W - 60) * S, (y + 112) * S), second.get("text", str(second["count"])), font=display(120 * S),
+                sec_text = second.get("text", str(second["count"]))
+                sec_num_face = display(102 * S)
+                room2 = max(240, W - 148 - sec_num_face.getlength(sec_text) / S)
+                sz2 = next((sz for sz in range(46, 25, -2) if serif(sz * S).getlength(second["label"]) <= room2 * S), 24)
+                label(pen, (60, y + 60), second["label"], serif(sz2 * S), IVORY, "lm", stroke=3)
+                pen.text(((W - 60) * S, (y + 88) * S), sec_text, font=sec_num_face,
                          fill=IVORY, anchor="rs", stroke_width=5 * S, stroke_fill=NAVY)
                 if arrive < 1:
                     band.putalpha(band.getchannel("A").point(lambda level: round(level * arrive)))
