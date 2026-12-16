@@ -356,6 +356,97 @@ def main():
              ],
          }),
          "twoch_problems enforces 2ch seal, <=38-char or direct-villain 0:01 hook, <=68-char crisp bubbles, >=3 roles + strong comeback, non-Satie BGM, and >=13 panels at render"),
+        # Channel 13 adult psychology (@tosi_hitomote) gates (style lock, neon_problems, kinsoku & 25 acts)
+        (stops(story("x", style="xpost"), 13, name="2026-12-16-x")
+         and stops(story("x", style="ikimono"), 13, name="2026-12-16-x")
+         and not stops(story("x", style="neon"), 13, name="2026-12-16-x"),
+         "from 16/12/2026 onwards channel 13 locks strictly to style neon (legacy xpost/ikimono blocked)"),
+        (any("bans reading back" in p for p in custom.neon_problems({
+             "style": "neon",
+             "title": "大人になった我が子に、親が言ってはいけない6つの言葉",
+             "masthead": "大人になった我が子に、\n言ってはいけない6つの言葉",
+             "kicker": "親子の距離と「信じて待つ」心理",
+             "pace": {"speed": 1.16, "line_pause": 0.10, "scene_pause": 0.16},
+             "scenes": [{"neon": {"act": "cafe_drift"}, "lines": ["大人になった我が子に、親が言ってはいけない6つの言葉。"]}],
+         }))
+         and any("pace.speed" in p for p in custom.neon_problems({
+             "style": "neon",
+             "title": "テスト",
+             "masthead": "大人になった我が子に、\n言ってはいけない6つの言葉",
+             "kicker": "親子の距離と「信じて待つ」心理",
+             "pace": {"speed": 1.08, "line_pause": 0.18, "scene_pause": 0.28},
+             "scenes": [{"neon": {"act": "cafe_drift"}, "lines": ["良かれと思ってかけた親の一言ほど、我が子を遠ざけてしまう。"]}],
+         }))
+         and any("satie" in p.lower() for p in custom.neon_problems({
+             "style": "neon",
+             "title": "テスト",
+             "masthead": "大人になった我が子に、\n言ってはいけない6つの言葉",
+             "kicker": "親子の距離と「信じて待つ」心理",
+             "pace": {"speed": 1.16, "line_pause": 0.10, "scene_pause": 0.16},
+             "searches": ["music:file:stories/media/music/satie-gymnopedie-3.mp3"],
+             "music": {"pick": "1-1", "volume": 0.4},
+             "scenes": [{"neon": {"act": "cafe_drift"}, "lines": ["良かれと思ってかけた親の一言ほど、我が子を遠ざけてしまう。"]}],
+         }))
+         and any("identical sentence ending" in p for p in custom.neon_problems({
+             "style": "neon",
+             "title": "テスト",
+             "masthead": "大人になった我が子に、\n言ってはいけない6つの言葉",
+             "kicker": "親子の距離と「信じて待つ」心理",
+             "pace": {"speed": 1.16, "line_pause": 0.10, "scene_pause": 0.16},
+             "scenes": [
+                 {"neon": {"act": "cafe_drift"}, "lines": ["良かれと思ってかけた親の一言ほど、我が子を遠ざけてしまう。"]},
+                 {"neon": [{"act": f"cafe_drift" if i == 99 else a, "pill": f"テスト{i}"}
+                           for i, a in enumerate(("halo_preach", "height_pushdown", "battery_drain", "conveyor_loop",
+                                                  "pingpong_hijack", "loudspeaker_wall", "overwater_plant", "taxi_leave",
+                                                  "ball_to_thorn", "phone_kidoku", "moon_share"))],
+                  "lines": [
+                      "「まだ結婚しないの？」は、言わないでおこう。",
+                      "「誰のおかげだ」は、言わないでおこう。",
+                      "「親の言う通りに」は、言わないでおこう。",
+                      "「あの子は立派」は、言わないでおこう。",
+                  ]},
+             ],
+         }))
+         and not custom.neon_problems({
+             "style": "neon",
+             "title": "大人になった我が子に、親が言ってはいけない6つの言葉",
+             "masthead": "大人になった我が子に、\n言ってはいけない6つの言葉",
+             "kicker": "親子の距離と「信じて待つ」心理",
+             "pace": {"speed": 1.16, "line_pause": 0.10, "scene_pause": 0.16},
+             "searches": ["music:file:stories/media/music/bach-prelude-c-warm.mp3"],
+             "music": {"pick": "1-1", "volume": 0.32},
+             "scenes": [
+                 {"neon": {"act": "cafe_drift", "step": "導入"},
+                  "lines": ["良かれと思ってかけた親の一言ほど、大人になった我が子を遠ざけてしまう。"]},
+                 {"neon": [
+                     {"from_line": 0, "act": "halo_preach", "pill": "まだ結婚しないの", "strike": True},
+                     {"from_line": 1, "act": "height_pushdown"},
+                     {"from_line": 2, "act": "battery_drain", "pill": "誰のおかげ", "strike": True},
+                     {"from_line": 3, "act": "pingpong_hijack", "pill": "親の言う通り", "strike": True},
+                     {"from_line": 4, "act": "loudspeaker_wall", "pill": "あの子は立派", "strike": True},
+                     {"from_line": 5, "act": "overwater_plant", "pill": "心配だから", "strike": True},
+                     {"from_line": 6, "act": "taxi_leave"},
+                     {"from_line": 7, "act": "ball_to_thorn"},
+                     {"from_line": 8, "act": "mirror_pause"},
+                     {"from_line": 9, "act": "trees_distance"},
+                     {"from_line": 10, "act": "moon_share", "pill": "安心したよ", "strike": False},
+                 ],
+                  "lines": [
+                      "1つ目、「まだ結婚しないの？」と帰省のたびに採点する言葉だ。",
+                      "実家の玄関が重くなり、足が遠のいてしまう。",
+                      "2つ目、「誰のおかげで育ったの」は、無償の愛を借金に変えてしまう。",
+                      "3つ目、「あの時、親の言う通りにしていれば」と結果論で責めないでおこう。",
+                      "4つ目、「親戚のあの子は立派なのに」と比べるのは今日で終わりにしよう。",
+                      "5つ目、「心配だから」と暮らしに口を出し続けるのは手放そう。",
+                      "過度な心配は「あなたを信じていない」というサインになる。",
+                      "そして一番深い溝を作る6つ目は、「親も先が長くない」で縛ることだ。",
+                      "気づいただろうか。",
+                      "大人が帰りたい実家は、助言ではなく羽を休められる場所だ。",
+                      "次に連絡が来たら、「元気そうで安心したよ」とだけ伝えてみよう。",
+                  ]},
+             ],
+         }),
+         "neon_problems bans 0:02 title-echo hooks, slow <1.14x speed, Satie dead-air BGM, >=4 monotonous endings, and enforces >=12 curated acts + >=5 speech pills"),
     ])
     from news import talk as talk_mod
     checks.append((
@@ -363,6 +454,14 @@ def main():
         and talk_mod.role_chip_of("兄", False)[0] == "親族"
         and talk_mod.role_chip_of("イッチ", True)[0] == "大逆転",
         "talk.role_chip_of distinguishes 兄嫁 vs 兄 cleanly without duplicate who[:1] badge bug"
+    ))
+    from news import neon as neon_mod
+    wrapped_rows = neon_mod._wrap_neon_subtitle("「私なんて、どうせ誰も気にしてない」は、言わないでおこう。")
+    checks.append((
+        len(neon_mod.PRIMARY_ACTS) == 25
+        and all(r and r[0] not in neon_mod.KINSOKU_HEAD and r[-1] not in neon_mod.KINSOKU_TAIL for r in wrapped_rows)
+        and "".join(wrapped_rows) == "「私なんて、どうせ誰も気にしてない」は、言わないでおこう。",
+        "neon._wrap_neon_subtitle preserves 100% of text while enforcing Japanese kinsoku & closing-quote-particle binding"
     ))
     failed = [what for passed, what in checks if not passed]
     for what in failed:

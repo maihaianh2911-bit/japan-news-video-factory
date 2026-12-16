@@ -74,7 +74,7 @@ CHANNELS = {
     10: ("Đền chùa & Lễ nghi Nhật", NEWS, "0052cc", "Bí ẩn Đền chùa, Tâm linh Thần đạo & Phép tắc truyền thống (神社・風習と日本の禁忌) — ảnh 4K & Video B-roll đền Thần đạo Nhật lộ 100% không khung che + chữ Mincho sơn son thếp vàng; khung jinja"),
     11: ("Review phim B (ĐÃ NGHỈ)", NEWS, "5319e7", "ĐÃ NGHỈ từ 14/12/2026 — giữ bảng lịch sử cũ để tra chống trùng"),
     12: ("Truyện 2ch gia đình A", NEWS, "006b75", "Truyện bảng tin 2ch gia đình – điều dưỡng cha mẹ già – thừa kế lật kèo (kênh ở lại beta) — tự dựng, khung 2ch"),
-    13: ("Tâm lý người trưởng thành", NEWS, "d11f1f", "Tâm lý & mối quan hệ tuổi 35–75+ — bố cục 3 tầng thẻ trắng Mincho + sân khấu 16:9 hoạt hình cắt giấy 2D ẩn dụ theo từng câu + phụ đề trượt theo từng chữ đọc; khung neon"),
+    13: ("Tâm lý người trưởng thành", NEWS, "d11f1f", "Tâm lý & mối quan hệ tuổi 35–75+ (@tosi_hitomote) — 3 tầng thẻ trắng Mincho + sân khấu 1080x720 cắt giấy 2D 25 ẩn dụ + huy hiệu tiến độ 1/6..6/6 + thẻ lời thoại gạch đỏ & phụ đề 44px trượt mượt; khung neon"),
     14: ("Bí ẩn Bản đồ & Địa lý", NEWS, "4b0082", "Bản đồ sốc / sinh tồn thiên tai / nghịch lý địa lý Nhật — mở 0.0s bằng mảng màu tỉnh tương phản cao viền trắng trên biển xanh cô-ban + vòng tâm chấn/con số to + slam-zoom; khung chiri"),
 }
 # The 12 active production accounts locked on 14/12/2026 (channels 3 and 11 are retired).
@@ -93,7 +93,7 @@ MAKES = {
     10: ("jinja", "ảnh 4K & Video B-roll đền Thần đạo Nhật lộ 100% không khung che + chữ Shippori Mincho sơn son thếp vàng"),
     11: ("(đã nghỉ)", "không mở phiếu mới"),
     12: ("2ch", "Kiểu 1 bắt buộc có nhân vật Irasutoya ghép nền nhà Nhật đổi biểu cảm ở nửa trên + 1 hộp thoại chữ to ở nửa dưới + phân giọng nam/nữ VOICEVOX (news/talk.py)"),
-    13: ("neon", "3 tầng thẻ trắng Mincho + sân khấu 16:9 hoạt hình cắt giấy 2D 25 ẩn dụ + phụ đề trượt (news/neon.py)"),
+    13: ("neon", "3 tầng thẻ trắng Mincho + sân khấu 1080x720 cắt giấy 2D 25 ẩn dụ + huy hiệu tiến độ 1/6..6/6 + thẻ lời thoại gạch đỏ & phụ đề 44px trượt (news/neon.py)"),
     14: ("chiri", "bản đồ 0.0s tô mảng màu tương phản cao viền trắng + vòng tâm chấn/con số lớn + slam-zoom + phụ đề trượt không hộp (news/chiri.py)"),
 }
 
@@ -255,6 +255,9 @@ def kind_problems(story, name, number, repo):
         if (story.get("kicker") or "").strip() not in ("2chスカッと", "家族の修羅場", "遺産相続スカッと"):
             hard.append((f'channel 12 requires "kicker" in 2chスカッと / 家族の修羅場 / 遺産相続スカッと (got {story.get("kicker")!r})',
                          f'kênh 12 bắt buộc gắn con dấu 2chスカッと / 家族の修羅場 / 遺産相続スカッと (hiện là {story.get("kicker")!r})'))
+    if number == 13 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") != "neon":
+        hard.append((f'channel 13 requires "style": "neon" (got {story.get("style")!r})',
+                     f'kênh 13 bắt buộc dùng khung "style": "neon" (hiện là {story.get("style")!r})'))
     if story.get("channel") == "k10":
         hard.append(("it is a story of the British-royal engine (k10), a kind that stopped on 8/12/2026",
                      "đây là kịch bản của máy dựng Hoàng gia Anh (k10), dạng đã dừng ngày 8/12/2026"))

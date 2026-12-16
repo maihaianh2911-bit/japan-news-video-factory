@@ -414,11 +414,16 @@ def validate(data, name=None):
             if data.get("style") != "chiri" or not isinstance(scene["map"], dict):
                 problems.append(f'{where}: "map" must be an object on a "style": "chiri" scene')
         if "neon" in scene and scene["neon"] is not None:
+            from . import neon as neon_mod
             ns = scene["neon"]
-            if data.get("style") != "neon" or not (
-                isinstance(ns, dict) or (isinstance(ns, list) and ns and all(isinstance(x, dict) for x in ns))
-            ):
+            items = [ns] if isinstance(ns, dict) else (ns if isinstance(ns, list) else [])
+            if data.get("style") != "neon" or not items or not all(isinstance(x, dict) for x in items):
                 problems.append(f'{where}: "neon" must be a stage object (or list of stage objects) on a "style": "neon" scene')
+            else:
+                for ni, nobj in enumerate(items, 1):
+                    act_n = nobj.get("act")
+                    if act_n is not None and (not isinstance(act_n, str) or act_n not in neon_mod.ACTS):
+                        problems.append(f'{where}, neon[{ni}]: unknown "act" {act_n!r} (must be one of the 25 neon metaphor acts)')
         if "ura" in scene and scene["ura"] is not None:
             if data.get("style") != "ura" or not isinstance(scene["ura"], dict):
                 problems.append(f'{where}: "ura" must be an object on a "style": "ura" scene')
@@ -491,6 +496,7 @@ def validate(data, name=None):
         problems += shoku_problems(data)
         problems += jinja_problems(data)
         problems += twoch_problems(data)
+        problems += neon_problems(data)
         problems += chiri_problems(data)
     return problems
 
@@ -1189,6 +1195,120 @@ def twoch_problems(data):
         all_picks = [p for sc in scenes for p in picks_of(sc)]
         if len(all_picks) < 13:
             problems.append(f'"2ch" at stage "render" requires at least 13 distinct Irasutoya/character expression panels (~4.2s/panel), got {len(all_picks)}')
+    return problems
+
+
+NEON_REPEAT_ENDINGS = (
+    "は、言わないでおこう。",
+    "は、言わないであげよう。",
+    "のは、やめておこう。",
+    "のは、手放そう。",
+)
+
+
+def neon_problems(data):
+    """Channel 13 ('style': 'neon') adult psychology anti-0:02 drop-off, pacing, BGM & 25-metaphor stage gates (from 16/12/2026)."""
+    if data.get("style") != "neon":
+        return []
+    from . import neon as neon_mod
+
+    problems = []
+    scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
+    if not scenes:
+        return problems
+
+    # 1. Top White Mincho Card ("masthead") & Bottom White Takeaway Strip ("kicker")
+    masthead = (data.get("masthead") or "").strip()
+    mh_flat = masthead.replace("\n", "").strip()
+    if not mh_flat or len(mh_flat) > 32 or len([r for r in masthead.splitlines() if r.strip()]) > 2:
+        problems.append('"neon" requires a crisp 1–2 row "masthead" (1–32 non-newline chars) for the Top White Mincho Card')
+    kicker = (data.get("kicker") or "").strip()
+    if not (6 <= len(kicker) <= 28):
+        problems.append(f'"neon" requires a 6–28 char psychological takeaway "kicker" for the Bottom White Strip (got {kicker!r})')
+
+    # 2. Anti-0:02 drop-off gate: Scene 1 must be 1 sharp paradox/empathy hook line (<= 44 chars) and NEVER repeat the masthead title
+    first_lines = scenes[0].get("lines") or []
+    if len(first_lines) != 1:
+        problems.append(f'scene 1: "neon" requires exactly 1 punchy 0.0s hook sentence before entering Item 1 at ~3.5s (got {len(first_lines)} lines)')
+    if first_lines:
+        l0 = first_lines[0]
+        l0_text = (l0 if isinstance(l0, str) else (l0.get("text") or "")).replace("\n", "").strip()
+        if len(l0_text) > 44:
+            problems.append(f'scene 1, line 1: "neon" 0.0s hook is {len(l0_text)} chars (must be <= 44 chars so Item 1 starts by ~3.5s)')
+        norm_re = re.compile(r"[、，。．！？!?「」『』\s]")
+        l0_norm = norm_re.sub("", l0_text)
+        mh_norm = norm_re.sub("", mh_flat)
+        title_norm = norm_re.sub("", (data.get("title") or "").strip())
+        if (mh_norm and (l0_norm == mh_norm or mh_norm in l0_norm)) or (title_norm and l0_norm == title_norm):
+            problems.append('scene 1, line 1: "neon" bans reading back the Top Card "masthead"/"title" at 0.0s (causes 0:02 swipe-away; open with a sharp psychological paradox or relatable stab)')
+        elif re.search(r"[2-9２-９](?:つの(?:言葉|口癖|習慣|特徴|行動)|選)。?$", l0_text):
+            problems.append('scene 1, line 1: "neon" bans title-echo listicle headers ("…6つの言葉。") as the 0.0s spoken line; open with a sharp psychological contradiction instead')
+        for filler in KAGAKU_FILLER_HOOKS:
+            if filler in l0_text:
+                problems.append(f'scene 1, line 1: "neon" bans slow filler hook {filler!r}')
+
+    # 3. Brisk pacing lock (speed 1.14–1.24, short pauses so 16–18 lines stay in 61–67s golden zone) & anti-sleep BGM gate
+    pace = data.get("pace") if isinstance(data.get("pace"), dict) else {}
+    speed = float(pace.get("speed", 0.96))
+    line_pause = float(pace.get("line_pause", 0.0))
+    scene_pause = float(pace.get("scene_pause", 0.0))
+    if not (1.14 <= speed <= 1.24):
+        problems.append(f'"neon" requires brisk warm "pace.speed" in 1.14–1.24 (got {speed:g}; slow 1.06–1.10 causes 0:02/22s drop-off)')
+    if line_pause > 0.14 or scene_pause > 0.22:
+        problems.append(f'"neon" requires tight pauses ("line_pause" <= 0.14, "scene_pause" <= 0.22; got {line_pause:g} / {scene_pause:g})')
+
+    searches = data.get("searches") or []
+    music = data.get("music")
+    if isinstance(music, dict) and isinstance(music.get("pick"), str):
+        m = PICK.match(music["pick"])
+        if m and int(m[1]) <= len(searches):
+            mq = searches[int(m[1]) - 1].lower()
+            if "satie-gymnopedie" in mq or "satie-gnossienne" in mq:
+                problems.append('"neon" bans near-silent-intro funeral Satie BGM (-38dB dead air at 0–4s); use stories/media/music/bach-prelude-c-warm.mp3')
+
+    # 4. Anti-monotony gate (ban repeating identical "...は、言わないでおこう。" >= 4 times) & curated metaphor stage checks
+    all_texts = []
+    stage_items = []
+    for sc_i, sc in enumerate(scenes, 1):
+        for ln in sc.get("lines") or ():
+            all_texts.append((ln if isinstance(ln, str) else (ln.get("text") or "")).strip())
+        ns = sc.get("neon")
+        if ns is None:
+            problems.append(f'scene {sc_i}: "neon" requires explicit curated "neon" metaphor stage specs (auto-fallback banned on production stories)')
+        elif isinstance(ns, dict):
+            stage_items.append((sc_i, ns))
+        elif isinstance(ns, list):
+            for x in ns:
+                if isinstance(x, dict):
+                    stage_items.append((sc_i, x))
+
+    for ending in NEON_REPEAT_ENDINGS:
+        cnt = sum(1 for t in all_texts if t.endswith(ending))
+        if cnt >= 4:
+            problems.append(f'"neon" bans repeating identical sentence ending {ending!r} {cnt} times (vary phrasing across items to prevent 22s monotony)')
+
+    if stage_items:
+        if len(stage_items) < 12:
+            problems.append(f'"neon" requires at least 12 rapid paper-cutout metaphor stage cuts (~3.5–4.5s/cut), got {len(stage_items)}')
+        pill_count = 0
+        prev_canon = None
+        for sc_i, item in stage_items:
+            act_raw = item.get("act")
+            if not act_raw or act_raw not in neon_mod.ACTS:
+                problems.append(f'scene {sc_i}: invalid or missing neon "act" {act_raw!r}')
+            else:
+                canon = neon_mod.LEGACY_MAP.get(act_raw, act_raw)
+                if canon == prev_canon:
+                    problems.append(f'scene {sc_i}: consecutive neon segments repeat the same metaphor act {canon!r}')
+                prev_canon = canon
+            pill = (item.get("pill") or "").strip() if isinstance(item.get("pill"), str) else ""
+            if pill:
+                pill_count += 1
+                if len(pill) > 14:
+                    problems.append(f'scene {sc_i}: neon "pill" {pill!r} is {len(pill)} chars (keep <= 14 chars for crisp speech card legibility)')
+        if pill_count < 5:
+            problems.append(f'"neon" requires at least 5 explicit "pill" speech cards across the stage acts, got {pill_count}')
+
     return problems
 
 
