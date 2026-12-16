@@ -176,7 +176,7 @@
           "move": "pan-right"
         },
         {
-          "pick": "11-4",
+          "pick": "15-18",
           "focus": [0.5, 0.5],
           "move": "pull-back"
         }
@@ -206,11 +206,10 @@
           "focus": [0.5, 0.5]
         },
         {
-          "pick": "9-1",
+          "pick": "17-8",
           "line": 1,
-          "start": 3.5,
-          "seconds": 4.5,
-          "focus": [0.5, 0.5]
+          "focus": [0.5, 0.5],
+          "move": "push-in"
         },
         {
           "pick": "8-1",
@@ -220,9 +219,10 @@
           "focus": [0.5, 0.5]
         },
         {
-          "pick": "18-3",
-          "focus": [0.5, 0.5],
-          "move": "pull-back"
+          "pick": "7-1",
+          "start": 12.0,
+          "seconds": 4.5,
+          "focus": [0.5, 0.5]
         }
       ],
       "lines": [
