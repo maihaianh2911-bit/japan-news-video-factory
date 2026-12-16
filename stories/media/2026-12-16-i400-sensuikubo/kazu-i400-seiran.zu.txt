@@ -3,7 +3,7 @@
   "seconds": 4.5,
   "columns": 3,
   "most": 210,
-  "fill": 1.3,
+  "fill": 0.85,
   "rows": [
     {
       "label": "潜水空母「伊400」搭載機（攻撃機・晴嵐）",
