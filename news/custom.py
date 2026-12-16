@@ -488,6 +488,7 @@ def validate(data, name=None):
         problems += kiroku_problems(data)
         problems += okane_problems(data)
         problems += edo_problems(data)
+        problems += shoku_problems(data)
     return problems
 
 
@@ -502,6 +503,12 @@ OKANE_DIRECT_BODY_RE = re.compile(r"^(?:「)?(?:第[0-9０-９一二三四五]+�
 OKANE_STIFF_ENDINGS = ("覚えておいてください", "いかがでしたか", "いかがでしょうか", "参考になれば幸いです")
 OKANE_SPOKEN_MARKERS = ("だよ", "だね", "注意して", "気をつけて", "確認してね", "チェックして", "見てみて", "してみて", "なんだ", "ちゃう", "知ってた")
 EDO_ABSTRACT_ENDINGS = ("裏で縛り続けていたのです", "今に伝えているのです", "歴史に刻まれているのです", "考えさせられます", "いかがでしたか", "いかがでしょうか")
+SHOKU_BRAND_TABOO = (
+    "スジャータ", "ベターハーフ", "パスコ", "山崎製パン", "ヤマザキ", "フジパン", "シャウエッセン",
+    "伊藤ハム", "日本ハム", "丸大ハム", "明治ブルガリア", "森永乳業", "ヤクルト", "カルビー", "フルグラ",
+    "日清食品", "味の素", "キッコーマン", "ネスレ", "コカ・コーラ", "サントリー", "キリンビバレッジ", "アサヒ飲料",
+)
+SHOKU_SLOW_PREAMBLES = ("健康や手軽さのために", "健康のために毎朝食べているのに")
 FIGURE_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*(万円|億円|円|万人|千人|百人|人|年間|か年|年|歳|か月|ヶ月|カ月|時間|キロ|km|倍|%|％)")
 
 
@@ -855,6 +862,94 @@ def edo_problems(data, extra_caption=""):
     return problems
 
 
+def shoku_problems(data, extra_caption=""):
+    """Channel 9 ('style': 'shoku') Japanese food & health quality gates (anti-0:02 drop-off, countdown retention & brand safety)."""
+    if data.get("style") != "shoku":
+        return []
+    problems = []
+    if (data.get("kicker") or "").strip() != "食と健康の裏知識":
+        problems.append(f'"shoku" requires crimson seal "kicker": "食と健康の裏知識", got {data.get("kicker")!r}')
+
+    fx = data.get("fx") if isinstance(data.get("fx"), dict) else {}
+    if fx.get("enhance") is False:
+        problems.append('"shoku" must not set "fx.enhance": false (keep food & ingredient visuals crisp and appetizing)')
+
+    scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
+    if not scenes:
+        return problems
+
+    # 1. Brand-name defamation guard across title, scenes, and caption
+    text_chunks = [("title", data.get("title") or "")]
+    if extra_caption:
+        text_chunks.append(("caption", extra_caption))
+    for sc_i, sc in enumerate(scenes, 1):
+        for k in ("headline", "value", "evidence", "label"):
+            if isinstance(sc.get(k), str):
+                text_chunks.append((f"scene {sc_i} {k}", sc[k]))
+        for ln_i, ln in enumerate(sc.get("lines") or [], 1):
+            t = ln if isinstance(ln, str) else (ln.get("text") or "")
+            text_chunks.append((f"scene {sc_i}, line {ln_i}", t))
+    for where, txt in text_chunks:
+        for brand in SHOKU_BRAND_TABOO:
+            if brand in txt:
+                prefix = "caption: " if where == "caption" else f"{where}: "
+                problems.append(f'{prefix}"shoku" bans specific trademark/brand name {brand!r} (use generic food categories only, e.g. コーヒーフレッシュ / フルーツグラノーラ / 飲むヨーグルト)')
+
+    # 2. Scene 1 (0.0s): "quote": true, <= 46 chars, direct shock ingredient (ban 3s slow preamble)
+    first_lines = scenes[0].get("lines") or []
+    l0_text = ""
+    if first_lines:
+        l0 = first_lines[0]
+        l0_text = (l0 if isinstance(l0, str) else (l0.get("text") or "")).replace("\n", "").strip()
+        if not (isinstance(l0, dict) and l0.get("quote")):
+            problems.append('scene 1, line 1: "shoku" requires "quote": true on the 0.0s hook line so Frame 0 displays the warning hook')
+        for filler in KAGAKU_FILLER_HOOKS + SHOKU_SLOW_PREAMBLES:
+            if filler in l0_text:
+                problems.append(f'scene 1, line 1: "shoku" bans slow 3s preamble {filler!r} (hit the shock ingredient/risk immediately)')
+        if len(l0_text) > 46:
+            problems.append(f'scene 1, line 1: "shoku" hook line is {len(l0_text)} chars (must be <= 46 chars so countdown starts by ~4.5s)')
+
+    # 3. Countdown tension (第4位/第3位 -> 第1位) for listicles (…選 / ランキング) instead of flat 1つ目..4つ目
+    title_str = (data.get("title") or "") + " " + l0_text
+    if re.search(r"[2-9２-９]選|ランキング", title_str):
+        body_blob = " ".join(txt for where, txt in text_chunks if where not in ("title", "caption"))
+        if "第1位" not in body_blob and "第１位" not in body_blob:
+            problems.append('"shoku" list videos (…選) must use countdown order (第4位/第3位 → 第1位, saving the #1 kitchen shock for the end) instead of flat 1つ目..4つ目')
+
+    # 4. Ban melancholic funeral Satie piano & catch broken "url:...mp4" searches
+    searches = data.get("searches") or []
+    for s_idx, q in enumerate(searches, 1):
+        if isinstance(q, str) and q.strip().startswith("url:") and q.strip().lower().endswith(".mp4"):
+            problems.append(f'searches[{s_idx}]: video URL must use "video:" prefix instead of "url:" ({q!r})')
+    music = data.get("music")
+    if isinstance(music, dict) and isinstance(music.get("pick"), str):
+        m = PICK.match(music["pick"])
+        if m and int(m[1]) <= len(searches):
+            mq = searches[int(m[1]) - 1].lower()
+            if "satie-gymnopedie" in mq or "satie-gnossienne" in mq:
+                problems.append('"shoku" bans melancholic war/funeral Satie piano BGM on food & health videos')
+
+    # 5. Render-stage 0.0s moving food B-roll + >=15 cuts + >=45% moving video share
+    if data.get("stage") == "render":
+        all_picks = [p for sc in scenes for p in picks_of(sc)]
+        if len(all_picks) < 15:
+            problems.append(f'"shoku" at stage "render" requires at least 15 rapid visual cuts (~3.8s/cut), got {len(all_picks)}')
+
+        def is_vid_pick(pick_obj):
+            m = PICK.match(pick_obj.get("pick", "")) if isinstance(pick_obj, dict) else None
+            if not m or int(m[1]) > len(searches):
+                return False
+            q = searches[int(m[1]) - 1].strip()
+            return q.startswith("video:") or (q.startswith("file:") and q.lower().endswith(".mp4"))
+
+        if all_picks and not is_vid_pick(all_picks[0]):
+            problems.append('scene 1, picture 1: "shoku" requires a moving .mp4 food B-roll clip at 0.0s (static photo hook banned)')
+        vid_count = sum(1 for p in all_picks if is_vid_pick(p))
+        if all_picks and vid_count / len(all_picks) < 0.45:
+            problems.append(f'"shoku" at stage "render" requires >= 45% moving .mp4 food B-roll clips, got {vid_count}/{len(all_picks)}')
+    return problems
+
+
 def k1_safety_problems(data, extra_text=""):
     """Channel 1 NHK-grade vocabulary & frame safety gate (protects high-RPM flagship account from monetization strikes)."""
     if (data.get("kicker") or "").strip() not in K1_SEALS:
@@ -1098,6 +1193,8 @@ def found_pictures(data, pictures):
     groups = {group["k"]: group for group in json.loads(index_path.read_text(encoding="utf-8"))}
     searches = data.get("searches", [])
     problems = []
+    enforce_unique_page = isinstance(data.get("date"), str) and data["date"] >= "2026-12-16" and not data.get("trial")
+    seen_still_pages = {}
     for number, scene in enumerate(data["scenes"], 1):
         for item in picks_of(scene):
             pick = item["pick"]
@@ -1125,6 +1222,14 @@ def found_pictures(data, pictures):
                 elif is_clip and item.get("start", 0) >= res.get("seconds", 999):
                     problems.append(f'scene {number}: picture {pick}: "start" {item["start"]} is past the end of the '
                                     f'clip ({res["seconds"]} s)')
+                elif enforce_unique_page and not is_clip:
+                    res_key = (res.get("page") or res.get("title") or "").strip()
+                    if res_key and res_key in seen_still_pages:
+                        prev_sc, prev_pick = seen_still_pages[res_key]
+                        problems.append(f"scene {number}: picture {pick} resolves to the same still image "
+                                        f"({res.get('title') or res_key!r}) already picked as {prev_pick} in scene {prev_sc}")
+                    elif res_key:
+                        seen_still_pages[res_key] = (number, pick)
     if isinstance(data.get("music"), dict):
         k, n = map(int, PICK.match(data["music"]["pick"]).groups())
         group = groups.get(k)
@@ -1326,6 +1431,7 @@ def main():
             cap_text = caption.read_text(encoding="utf-8", errors="ignore")
             problems += [f"{caption}: {p}" for p in k1_safety_problems(data, extra_text=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in edo_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
+            problems += [f"{caption}: {p}" for p in shoku_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             if "#shorts" in cap_text.lower():
                 problems.append(f"{caption}: '#shorts' is banned since 14/12/2026 (use 4 fixed channel tags + 1-2 topic tags)")
         if problems:

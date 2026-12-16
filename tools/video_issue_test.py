@@ -240,6 +240,43 @@ def main():
              "scenes": [{"lines": [{"text": "いっそ死刑にしてくれと泣いた刑罰。", "quote": True}, "八丈島には今も丸い墓石が並んでいます。"]}],
          }, extra_caption="江戸の島流しの真実（一部イメージ画像を含みます） #歴史 #日本史 #雑学 #江戸時代"),
          "edo_problems enforces 江戸秘録 seal, 0.0s quote<=46-char hook, depth+enhance, >=15 cuts + kiroku_zu map, and AI disclaimer"),
+        # Channel 9 food & health gates (style+seal lock & shoku_problems)
+        (stops(showa, 9, name="2026-12-16-x")
+         and stops(story("x", style="shoku"), 9, name="2026-12-16-x")
+         and not stops(story("x", style="shoku", kicker="食と健康の裏知識"), 9, name="2026-12-16-x"),
+         "from 16/12/2026 onwards channel 9 locks strictly to style shoku + kicker 食と健康の裏知識 (legacy showa blocked)"),
+        (any("食と健康の裏知識" in p for p in custom.shoku_problems({"style": "shoku", "scenes": [{"lines": [{"text": "ほぼ油と添加物の食品4選。", "quote": True}]}]}))
+         and any("スジャータ" in p for p in custom.shoku_problems({
+             "style": "shoku", "kicker": "食と健康の裏知識", "title": "要注意食品4選",
+             "scenes": [{"lines": [{"text": "スジャータは植物油と添加物でできています。", "quote": True}, "第1位は激安みりん風調味料です。"]}],
+         }))
+         and any("パスコ" in p for p in custom.shoku_problems({
+             "style": "shoku", "kicker": "食と健康の裏知識", "title": "朝食NG食品4選",
+             "scenes": [{"lines": [{"text": "朝から血糖値が急上昇する食品4選。", "quote": True}, "第1位は菓子パンです。"]}],
+         }, extra_caption="パスコの菓子パンには注意 #健康 #食事 #雑学 #暮らし"))
+         and any("第1位" in p for p in custom.shoku_problems({
+             "style": "shoku", "kicker": "食と健康の裏知識", "title": "朝食NG食品4選",
+             "scenes": [{"lines": [{"text": "朝から血糖値が急上昇する食品4選。", "quote": True}, "1つ目は菓子パンです。"]}],
+         }))
+         and any("video:" in p for p in custom.shoku_problems({
+             "style": "shoku", "kicker": "食と健康の裏知識", "title": "朝食NG食品4選",
+             "searches": ["url:https://upload.wikimedia.org/test.mp4"],
+             "scenes": [{"lines": [{"text": "朝から血糖値が急上昇する食品4選。", "quote": True}, "第1位は菓子パンです。"]}],
+         }))
+         and any("moving .mp4 food B-roll clip at 0.0s" in p for p in custom.shoku_problems({
+             "style": "shoku", "kicker": "食と健康の裏知識", "stage": "render", "title": "朝食NG食品4選",
+             "searches": ["wiki:メロンパン", "video:pouring milk"],
+             "scenes": [{"photo": [{"pick": "1-1"}] + [{"pick": "2-1"}] * 14, "lines": [{"text": "朝から血糖値が急上昇する食品4選。", "quote": True}, "第1位は菓子パンです。"]}],
+         }))
+         and not custom.shoku_problems({
+             "style": "shoku", "kicker": "食と健康の裏知識", "stage": "script", "title": "朝食NG食品4選",
+             "fx": {"enhance": True},
+             "scenes": [
+                 {"lines": [{"text": "健康に見えて実は血糖値が急上昇する朝食4選。", "quote": True}]},
+                 {"lines": ["第4位は加糖の飲むヨーグルト、第1位は菓子パンです。"]},
+             ],
+         }, extra_caption="朝食で気をつけたい食品4選 #健康 #食事 #雑学 #暮らし"),
+         "shoku_problems enforces 食と健康の裏知識 seal, brand taboo in script+caption, 0.0s quote hook + moving B-roll, countdown 第1位, video: prefix, and >=45% video"),
     ])
     failed = [what for passed, what in checks if not passed]
     for what in failed:
