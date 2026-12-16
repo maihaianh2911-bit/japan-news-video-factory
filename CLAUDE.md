@@ -73,6 +73,16 @@ Từ ngày **14/12/2026** (ưu tiên cao nhất, thắng mọi dòng lịch sử
     - **Kênh 13** (`Tâm lý trưởng thành`): `#心理学 #人間関係 #言葉 #名言` (+ 1–2 tag riêng, vd `#夫婦`)
     - **Kênh 14** (`Bản đồ & Địa lý`): `#地理 #地図 #雑学 #日本` (+ 1–2 tag riêng, vd `#九州 #南海トラフ`)
 
+### Luật Riêng Kênh 1 (`style: "story"` / `"magazine"` / `"album"` — `1. Hoàng gia Nhật & Thiên hoàng`, nâng cấp chống gãy giây 22 ngày 16/12/2026)
+1. **Tầm vóc Đề tài & Luân phiên Khung**:
+   - Tập trung vào các **cuộc đối đầu & quyết định tầm vóc quốc gia / lịch sử thế giới xoay quanh Thiên hoàng (`昭和天皇`) & Hoàng thất** (xung đột gắt với cường quốc/GHQ/quân bộ/lệ cung đình, phản đòn hoặc tình người chấn động). Luân phiên khung `"story"`, `"magazine"`, `"album"` (không đóng cứng 1 khung quá 2 bài liên tiếp).
+2. **CẤM mở đầu câu 1 (và tiêu đề) bằng `「Câu thoại」——` hay dấu gạch ngang `——`**:
+   - Mở câu 1 bằng **1 câu kể trần thuật tự nhiên đọc liền 1 hơi (`≤ 52 ký tự`)**, đặt ngay tên nhân vật Hoàng gia ở nửa đầu câu + thế hiểm/sức ép từ phía đối diện ngay giây thứ 3; **tuyệt đối không tiết lộ trước kết quả** (*"ai đó đã khóc / cả nước ca ngợi"*) ở câu 1.
+3. **Kiến trúc Chống Gãy Giây `22` — Vùng vàng `62.5 – 65.5 giây` · `7–10 cảnh ngắn` (`10–14 câu` ngắn `20–48 chữ`)**:
+   - **Cấm "tua ngược giảng giải bối cảnh" ở giây `5 – 20` (`背景説明`)**: Hết Hook ở giây `4–5`, giây thứ `6` phải đẩy thẳng vào cuộc đối đáp/hành động ngay; **đúng giây `17–22` bắt buộc đặt cầu trượt hành động** (bức điện mật vừa đánh đi, cánh cửa mở ra, nhân vật cất lời...) để kéo khán giả trượt qua mốc `22 s`.
+   - **Giấu câu nói thật đắt nhất (`「…」`) cho đỉnh cao trào (`giây 23–40`)**, kèm **"Cú lật tầng 2" ở giây `38–46`** để giữ tỷ lệ xem hết bài (`Completion Rate`).
+   - **Câu kết bắt buộc tả 1 khung hình / bức ảnh thật còn lưu lại (hoặc cảnh cụ thể X năm sau)**: Cấm tuyệt đối câu bình luận ca ngợi đạo lý của người dẫn truyện ở cuối bài.
+
 ### Luật Riêng Kênh 4 (`style: "yasei"` — `4. Động vật & Sinh vật Biển sâu` / `news/yasei.py`, chốt 15/12/2026)
 1. **Công thức Kịch bản "Giọng Trầm Nghiêm Túc × Văn Nói Bình Dân + Cà Khịa Kansai (`ギャップ・ツッコミ`)" (`64–72 s`, `speed: 1.20–1.24`, `line_pause: 0.04`, `scene_pause: 0.08`)**:
    - **Ngôn ngữ đời thường gần gũi (CẤM văn sách giáo khoa/NHK)**: Dùng chính giọng trầm `VOICEVOX:青山龍星` đọc từ vựng nói chuyện hàng ngày (`コイツら`, `デカい`, `めちゃ`, `ヤバい`, từ tượng thanh `ジタバタ`, `グルグル`, `スリスリ`, `ペロンと`).

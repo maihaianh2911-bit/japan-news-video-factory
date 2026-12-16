@@ -1,0 +1,138 @@
+{
+  "title": "戦勝国が昭和天皇の起訴を迫ったとき、ワシントンを震え上がらせたマッカーサーの極秘電報",
+  "date": "2026-12-16",
+  "stage": "find",
+  "issue": 247,
+  "style": "story",
+  "kicker": "皇室秘話",
+  "source": "『昭和天皇実録』、米国立公文書館（1946年1月25日付マッカーサー極秘電報）、極東国際軍事裁判速記録ほか",
+  "pace": {
+    "speed": 1.25,
+    "line_pause": 0.05,
+    "scene_pause": 0.15
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "wiki:極東国際軍事裁判",
+    "wiki:昭和天皇",
+    "wiki:ダグラス・マッカーサー",
+    "wiki:ジョセフ・キーナン",
+    "wiki:東條英機",
+    "wiki:ドワイト・D・アイゼンハワー",
+    "wiki:第一生命館",
+    "web:昭和天皇 1945 1946 モーニング 背広 肖像 写真 => clear portrait of Emperor Hirohito in formal morning coat or suit around 1945-1946, face clear",
+    "web:東京裁判 極東国際軍事裁判 11か国 判事席 写真 => bench of the eleven Allied judges sitting in a row at the International Military Tribunal for the Far East Tokyo",
+    "web:東京裁判 市ヶ谷法廷 全景 写真 1946 => archival photograph of the Tokyo War Crimes Tribunal courtroom at Ichigaya",
+    "web:マッカーサー 第一生命ビル 執務室 机 写真 => General Douglas MacArthur sitting at his desk in the GHQ Dai-Ichi Seimei headquarters Tokyo",
+    "web:ワシントン ホワイトハウス ペンタゴン 1946 写真 => archival black and white photograph of Washington DC White House or Capitol in 1946",
+    "web:東條英機 東京裁判 証言台 マイク 1947 写真 => Hideki Tojo testifying at the witness stand with headphones and microphone during the Tokyo Trial",
+    "web:ジョセフ・キーナン 首席検事 東京裁判 法廷 写真 => Chief Prosecutor Joseph Keenan speaking at the podium during the Tokyo War Crimes Tribunal",
+    "web:皇居 二重橋 終戦直後 1945 1946 写真 => archival postwar photograph of Tokyo Imperial Palace and Nijubashi bridge",
+    "web:昭和天皇 全国巡幸 帽子 国民 1946 1947 => Emperor Hirohito in a suit holding his hat among Japanese citizens after WWII",
+    "file:stories/media/library/showa-macarthur-1945/1945-emperor-cut.jpg",
+    "file:stories/media/library/showa-macarthur-1945/1945-first-meeting.jpg",
+    "file:stories/media/library/showa-tenno/dress-uniform-portrait.jpg",
+    "file:stories/media/library/showa-tenno/postwar-reading-microphone.jpg",
+    "file:stories/media/library/macarthur/1945-manila-corncob-pipe-color.jpg",
+    "file:stories/media/library/macarthur/portrait-cap-bw.jpg",
+    "file:stories/media/library/postwar-1945/tokyo-trial-courtroom-overhead.jpg",
+    "file:stories/media/library/kokyo/nijubashi-old-photo.jpg",
+    "music:file:stories/media/music/owner-flute-1-long.mp3"
+  ],
+  "scenes": [
+    {
+      "label": "起訴の要求",
+      "era": "1945年〜1946年",
+      "headline": "戦勝国が強く迫った\n昭和天皇の起訴",
+      "lines": [
+        {
+          "text": "敗戦直後、ソ連やオーストラリアなどの戦勝国は、昭和天皇を法廷に立たせるよう強く要求しました。",
+          "quote": true
+        }
+      ],
+      "cut": "fade"
+    },
+    {
+      "label": "陛下の拒絶",
+      "era": "皇居での進言",
+      "headline": "「部下に責任を\n押しつけられない」",
+      "lines": [
+        {
+          "text": "危機感を抱いた側近たちは、「すべて軍部が勝手にやったことだと主張なさってください」と進言します。",
+          "say": "危機感をいだいた側近たちは、「すべて軍部が勝手にやったことだと主張なさってください」と進言します。"
+        },
+        "しかし昭和天皇は、「部下に責任を押しつけるようなことはできない」と、言い逃れをきっぱり拒まれました。"
+      ],
+      "cut": "fade"
+    },
+    {
+      "label": "極秘電報",
+      "era": "1946年1月25日",
+      "headline": "マッカーサーが打った\n一通の極秘電報",
+      "lines": [
+        "その覚悟を知ったマッカーサーは、天皇の起訴を議論していたアメリカ本国へ、一通の極秘電報を打ちます。"
+      ],
+      "cut": "dip"
+    },
+    {
+      "label": "100万人の軍隊",
+      "era": "ワシントンの衝撃",
+      "headline": "「新たに100万人の\n軍隊が必要になる」",
+      "lines": [
+        {
+          "text": "「もし天皇を裁判にかければ日本中が激しい混乱に陥り、占領を続けるには新たに100万人の軍隊と数十万人の役人を送り込まねばならない」。",
+          "say": "「もし天皇を裁判にかければにほんじゅうが激しい混乱に陥り、占領を続けるには新たにひゃくまんにんの軍隊とすうじゅうまんにんの役人を送り込まねばならない」。"
+        },
+        {
+          "text": "この「100万人」という数字にワシントンは震え上がり、アメリカ政府は天皇を起訴しない方針を固めました。",
+          "say": "この「ひゃくまんにん」という数字にワシントンは震え上がり、アメリカ政府は天皇をきそしない方針を固めました。"
+        }
+      ],
+      "cut": "fade"
+    },
+    {
+      "label": "法廷の危機",
+      "era": "1947年12月31日",
+      "headline": "東京裁判の証言台で\n再び訪れた最大の危機",
+      "lines": [
+        {
+          "text": "ところが2年後の東京裁判で、東條英機が「日本人は誰ひとり天皇の意思に逆らえない」と発言し、再び陛下に危機が迫ります。",
+          "say": "ところがにねんごの東京裁判で、とうじょうひできが「日本人は誰ひとり天皇の意思に逆らえない」と発言し、再び陛下に危機が迫ります。"
+        }
+      ],
+      "cut": "dip"
+    },
+    {
+      "label": "証言の訂正",
+      "era": "1948年1月6日",
+      "headline": "「陛下は最後まで\n平和を望んでおられた」",
+      "lines": [
+        {
+          "text": "アメリカのキーナン首席検事も急いで動き、翌週の法廷に立った東條は、自らの言葉をこう訂正しました。",
+          "say": "アメリカのキーナンしゅせきけんじも急いで動き、翌週の法廷に立ったとうじょうは、自らの言葉をこう訂正しました。"
+        },
+        "「陛下は最後まで平和を望んでおられた」——その証言が、ソ連側の追及を完全に封じたのです。"
+      ],
+      "cut": "fade"
+    },
+    {
+      "label": "守られた皇室",
+      "era": "市ヶ谷の法廷",
+      "headline": "一度も呼ばれなかった\n昭和天皇の名",
+      "lines": [
+        {
+          "text": "11か国の判事が並んだ東京裁判の法廷で、昭和天皇の名が被告席に呼ばれることは、ついに一度もありませんでした。",
+          "say": "じゅういっかこくの判事が並んだ東京裁判の法廷で、昭和天皇の名がひこくせきに呼ばれることは、ついに一度もありませんでした。"
+        }
+      ],
+      "cut": "fade"
+    }
+  ]
+}
