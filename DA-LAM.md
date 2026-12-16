@@ -85,9 +85,9 @@ Hồ sơ góc khuất Thế chiến 2 & Thời Shōwa (`1930–1975`), nhịp nh
 | 14/12/2026 | 原爆投下の第一候補だった「京都」を、土壇場でリストから消させた男の正体 | Bộ trưởng Chiến tranh Mỹ Henry Stimson 3 lần bác bỏ danh sách mục tiêu và thuyết phục Tổng thống Truman gạch tên Kyoto khỏi mục tiêu ném bom nguyên tử số 1 chỉ 12 ngày trước Hiroshima | #220 | `2026-12-14-kyoto-genbaku-kaihi` |
 | 15/12/2026 | 5200人を1人も死なせずに救出した太平洋戦争の奇跡「キスカ島撤退作戦」と木村昌福の決断 | Chiến dịch rút quân kỳ diệu khỏi đảo Kiska (7/1943): Chuẩn đô đốc Kimura Masatomi dám quay đầu chờ sương mù, cho lính vứt súng xuống biển đón trọn 5.183 người trong 55 phút không tốn 1 mạng trước 34.000 quân Đồng minh | #236 | `2026-12-15-kiska-kiseki` |
 
-### Kênh 7 — Tiền bạc & Chế độ (từ 14/12/2026; nâng cấp 15/12/2026 chuẩn `@ensutoking`) (2 video)
+### Kênh 7 — Mẹo Ô tô & Đời sống (đổi ngách 15–16/12/2026 chuẩn `@ensutoking`; tên cũ 14/12: Tiền bạc & Chế độ) (2 video cũ trước khi đổi ngách)
 
-Mẹo Ô tô / Bằng lái xe (`中型車8t`, số bằng lái, nút `A/C`, xe cảnh sát chìm, `ETC`), Tiền điện gia dụng & Luật mới / Cảnh báo lừa đảo sát sườn người Nhật (`news/okane.py`, khung `okane`): `0.0–4.9s` vật thật full `1080×1920` + vòng/mũi tên đỏ + chữ `MPLUS1p-Black` Đỏ/Vàng nổ xếp tầng → **nhảy thẳng vào `第3位` ở giây `4.9` (0 giây câu mồi)**; thân bài `1080×1350` đáy đen, `17–22` cảnh nhanh + phụ đề 3 màu Đỏ–Vàng–Trắng.
+Mẹo Ô tô / Bằng lái xe (`中型車8t`, số bằng lái, nút `A/C`, xe cảnh sát chìm, `ETC`), Tiền điện gia dụng & Luật mới / Cảnh báo lừa đảo sát sườn người Nhật (`news/okane.py`, khung `okane`): `0.0–4.8s` vật thật full `1080×1920` + vòng/mũi tên đỏ bám chặt chi tiết + chữ `MPLUS1p-Black` Đỏ/Vàng nổ đủ trong `1.0s` đầu → **nhảy thẳng vào `第3位` / `1つ目` ở giây `~4.8` (0 giây câu mồi)**; thân bài `1080×1350` đáy đen, `16–22` cảnh nhanh + phụ đề 3 màu Đỏ–Vàng–Trắng tại `y=1015`.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |

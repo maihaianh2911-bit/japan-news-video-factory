@@ -1,13 +1,14 @@
 """Channel 7 ("okane"): Viral Japanese Everyday Rules, Car/License & Money Lifehack Renderer (@ensutoking style).
 
 Modeled 1:1 on @ensutoking (エンスト大王 · 1.1M–8.3M views across 60s & long-form):
-- Shot 0 (`0.0s – ~3.8s`): Full-bleed `1080x1920` real everyday Japanese object/document macro shot + anti-aliased Red
-  Arrow / Red Ellipse callout pointing directly at the key detail + 4–5 giant `MPLUS1p-Black` rows popping onto screen
-  line-by-line (Red `#ff1e1e` / Yellow `#ffe600` / White `#ffffff` with `14px` black stroke).
-- Shots 1..N (`~3.8s – 62s+`): Rapid `2.5–3.2s` cuts (`18–22` cuts per 60s) inside the upper `1080x1350` (`y = 0..1350`)
-  frame with pure `#000000` black bottom (`y = 1350..1920`) keeping TikTok UI completely clear, optional Red Circle /
-  Red Arrow callouts on key evidence shots, and giant `68–76px` `MPLUS1p-Black` 3-color inline captions (White + Yellow
-  numbers/ranks + Red warning/rule keywords) centered at `y = 965`.
+- Shot 0 (`0.0s – ~4.8s`): Full-bleed `1080x1920` real everyday Japanese object/document macro shot + object-locked
+  anti-aliased Red Arrow / Red Ellipse callout pointing directly at the key detail + 3–5 giant `MPLUS1p-Black` rows
+  slamming onto screen within the first `0.0s – 1.05s` (`0.21s/row` with pop-bounce, Red `#ff2222` / Yellow `#ffe600` /
+  White `#ffffff` with `14–16px` black stroke).
+- Shots 1..N (`~4.8s – 63s+`): Rapid `2.6–3.4s` cuts (`16–22` cuts per 60s) inside the upper `1080x1350` (`y = 0..1350`)
+  frame with pure `#000000` black bottom (`y = 1350..1920`) keeping TikTok UI completely clear, object-locked Red Circle /
+  Red Arrow callouts that track zoom/pan with zero drift, lower-window contrast vignette, and giant `66–86px`
+  `MPLUS1p-Black` 3-color inline captions centered at `y = 1015`.
 """
 from functools import lru_cache
 import math
@@ -19,28 +20,65 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 W, H, FPS = 1080, 1920, 30
 UPPER_H = 1350
-CAPTION_Y = 965
+CAPTION_Y = 1015
 
 BLACK_FONT_PATH = Path(__file__).resolve().parent.parent / "fonts" / "MPLUS1p-Black.ttf"
 ROUNDED_FONT_PATH = Path(__file__).resolve().parent.parent / "fonts" / "MPLUSRounded1c-ExtraBold.ttf"
 
 MOVES = ("push", "pull", "pan_right", "push", "pan_left", "pull", "pan_up", "push")
+MOVE_ALIASES = {
+    "push": "push",
+    "push-in": "push",
+    "zoom-in": "push",
+    "pull": "pull",
+    "pull-back": "pull",
+    "zoom-out": "pull",
+    "reveal": "pull",
+    "pan_right": "pan_right",
+    "pan-right": "pan_right",
+    "pan_left": "pan_left",
+    "pan-left": "pan_left",
+    "pan_up": "pan_up",
+    "pan-up": "pan_up",
+    "rise": "pan_up",
+    "pan_down": "pan_down",
+    "pan-down": "pan_down",
+    "fall": "pan_down",
+    "punch": "punch",
+    "punch-in": "punch",
+    "closeup": "closeup",
+    "close-up": "closeup",
+    "hold": "hold",
+    "static": "hold",
+}
+
 NO_HEAD_CHARS = set("んンっッー〜！？、。」』）ゃゅょャュョぁぃぅぇぉァィゥェォ")
+NO_TAIL_CHARS = set("「『（【")
+COMPOUND_PAIRS = {
+    "のは", "もの", "こと", "ため", "から", "まで", "より", "ほど", "だけ", "しか", "でも", "とか",
+    "ので", "のに", "けど", "たら", "なら", "って", "という", "ない", "ます", "です", "した", "して",
+    "れる", "られる", "せる", "させる", "だよ", "だね", "よね", "かも", "免許", "証の", "運転", "再発",
+    "発行", "番号", "桁目", "中型", "限定", "罰金", "反則", "違反", "減点", "電気", "料金", "口座",
+    "凍結", "万円", "千円", "億円", "時間", "ヶ月", "か月", "パー", "セン", "ント",
+}
 
 RED_COL = "#ff2222"
 YEL_COL = "#ffe600"
 WHT_COL = "#ffffff"
 
 RED_WORDS_DEFAULT = (
-    "絶対に", "絶対", "大損", "激ヤバ", "超ヤバい", "ヤバい", "詐欺", "ニセ", "危険", "要注意", "注意",
-    "違反", "免停", "取消", "失効", "紛失", "再発行", "警察庁", "警視庁", "警察", "総務省", "厚労省",
-    "会社のルール", "法律の抜け穴", "覆面パトカー", "覆面", "NG", "落とし穴", "審査", "悪用",
+    "絶対に", "絶対", "大損", "損する", "損", "激ヤバ", "超ヤバい", "ヤバい", "詐欺", "ニセ", "危険",
+    "要注意", "注意", "違反点数", "違反", "免停", "取消", "失効", "紛失", "再発行", "罰金", "反則金",
+    "減点", "無効", "凍結", "差し押さえ", "追徴", "課税", "違法", "禁止", "逮捕", "発火", "火災",
+    "電気代", "警察庁", "警視庁", "警察", "総務省", "厚労省", "国税庁", "会社のルール", "法律の抜け穴",
+    "覆面パトカー", "覆面", "NG", "落とし穴", "審査", "悪用",
 )
 YELLOW_REGEX = re.compile(
     r"(第[0-9０-９一二三四五六七八九十]+位"
+    r"|[1-9１-９]つ目"
     r"|中型車\([0-9.]+t\)|中型車（[0-9.]+t）|[0-9.]+t限定"
-    r"|[0-9０-９]+(?:\.[0-9]+)?(?:万|千|億)?(?:円|桁目|桁|番目|回|年|ヶ月|か月|月|日|時間|分|秒|歳|%|％|パーセント|つ|選|個|倍|t|トン|キロ|km|m)?"
-    r"|ゴールド免許|一発で|一発|ガラッと|無料|0円)"
+    r"|[0-9０-９]+(?:\.[0-9]+)?(?:万|千|億)?(?:円|桁目|桁|番目|回|年|ヶ月|か月|月|日|時間|分|秒|歳|%|％|パーセント|つ|選|個|倍以上|倍|t|トン|キロ|km|m|W|ワット)?"
+    r"|ゴールド免許|一発で|一発|ガラッと|無料|0円|ゼロ|半額|お得)"
 )
 
 
@@ -57,6 +95,18 @@ def lerp(a: float, b: float, t: float) -> float:
     return a + (b - a) * t
 
 
+def _pop_scale(age: float, dur: float = 0.14) -> float:
+    """Snappy TV-style scale bounce (`0.84 -> 1.12 -> 1.00`) when a hook line slams onto screen."""
+    if age < 0.0:
+        return 0.0
+    if age >= dur:
+        return 1.0
+    u = age / dur
+    if u < 0.58:
+        return lerp(0.84, 1.12, ease(u / 0.58))
+    return lerp(1.12, 1.00, ease((u - 0.58) / 0.42))
+
+
 @lru_cache(maxsize=32)
 def font_black(size: int):
     for p in (BLACK_FONT_PATH, ROUNDED_FONT_PATH):
@@ -66,13 +116,85 @@ def font_black(size: int):
     return R.face_of("Sans", size, True)
 
 
+@lru_cache(maxsize=1)
+def _hook_top_veil() -> Image.Image:
+    """Dark top/mid gradient veil (`y = 0..1240`) on Shot 0 so stacked Red/Yellow/White hook rows pop over bright
+    documents while leaving the lower callout zone (`y = 1240..1860`) bright and vivid."""
+    col = Image.new("L", (1, H), 0)
+    px = col.load()
+    for y in range(H):
+        if y <= 820:
+            a = 122
+        elif y <= 1260:
+            t = (y - 820) / 440.0
+            a = round(122 * ((1.0 - t) ** 1.5))
+        else:
+            a = 0
+        px[0, y] = a
+    veil = Image.new("RGBA", (W, H), (0, 0, 0, 255))
+    veil.putalpha(col.resize((W, H), Image.Resampling.BILINEAR))
+    return veil
+
+
+@lru_cache(maxsize=1)
+def _upper_foot_shade() -> Image.Image:
+    """Smooth bottom vignette (`y = 760..1350`) inside the `1080x1350` upper window so 3-color MPLUS1p-Black captions
+    at `y = 1015` stay razor-sharp even over white printed Japanese forms and blend seamlessly into `#000000`."""
+    col = Image.new("L", (1, UPPER_H), 0)
+    px = col.load()
+    for y in range(UPPER_H):
+        if y < 740:
+            px[0, y] = 0
+        else:
+            t = (y - 740) / (UPPER_H - 740)
+            px[0, y] = round(168 * (t ** 1.35))
+    shade = Image.new("RGBA", (W, UPPER_H), (0, 0, 0, 255))
+    shade.putalpha(col.resize((W, UPPER_H), Image.Resampling.BILINEAR))
+    return shade
+
+
 def _clean_text(text: str) -> str:
     lines = [r.strip().rstrip("。") for r in (text or "").strip().splitlines() if r.strip().rstrip("。")]
     return "\n".join(lines)
 
 
+def _bad_split(s: str, idx: int) -> bool:
+    """True when splitting `s` at `idx` breaks kinsoku, digits/units, or common 2-char Japanese compounds."""
+    if idx <= 0 or idx >= len(s):
+        return True
+    prev_c, next_c = s[idx - 1], s[idx]
+    if next_c in NO_HEAD_CHARS or prev_c in NO_TAIL_CHARS:
+        return True
+    if prev_c.isdigit() and (next_c.isdigit() or next_c in ".,万千億円桁年目回歳%％倍tkmW"):
+        return True
+    if s[idx - 1:idx + 1] in COMPOUND_PAIRS:
+        return True
+    if idx >= 2 and s[idx - 2:idx + 1] in COMPOUND_PAIRS:
+        return True
+    return False
+
+
+def _split_two(flat: str) -> tuple[str, str]:
+    n = len(flat)
+    breaks = "、」』）！？〜はがをにでとのもへや"
+    mid = n / 2.0
+    best = None
+    best_cost = 1e9
+    for cand in range(3, n - 2):
+        if _bad_split(flat, cand):
+            continue
+        longest = max(cand, n - cand)
+        cost = abs(cand - mid) + (0.0 if flat[cand - 1] in breaks else 3.2) + max(0, longest - 13) * 4.0
+        if cost < best_cost:
+            best_cost = cost
+            best = cand
+    if best is None:
+        best = n // 2
+    return flat[:best].strip().rstrip("、"), flat[best:].strip()
+
+
 def _wrap_rows(text: str, max_chars_one: int = 11) -> tuple[str, ...]:
-    """Wrap spoken phrase into 1 or 2 punchy balanced rows without splitting numbers or ん/っ/ー."""
+    """Wrap spoken phrase into 1, 2, or 3 punchy balanced rows (`<= 13` chars/row) so MPLUS1p-Black stays huge."""
     clean = _clean_text(text)
     if not clean:
         return ()
@@ -84,24 +206,26 @@ def _wrap_rows(text: str, max_chars_one: int = 11) -> tuple[str, ...]:
     n = len(flat)
     if n <= max_chars_one:
         return (flat,)
-    breaks = "、」』）！？〜はがをにでとのもへや"
-    mid = n // 2
-    best = None
-    for off in range(min(7, mid)):
-        for cand in (mid + off, mid - off):
-            if 3 <= cand <= n - 3 and flat[cand] not in NO_HEAD_CHARS:
-                if flat[cand - 1].isdigit() and flat[cand].isdigit():
-                    continue
-                if flat[cand - 1] in breaks:
-                    best = cand
-                    break
-        if best is not None:
-            break
-    if best is None:
-        best = mid
-        while best < n - 2 and (flat[best] in NO_HEAD_CHARS or (flat[best - 1].isdigit() and flat[best].isdigit())):
-            best += 1
-    r1, r2 = flat[:best].strip().rstrip("、"), flat[best:].strip()
+    if n >= 25:
+        breaks = "、」』）！？〜はがをにでとのもへや"
+        target = n / 3.0
+        first_cut = None
+        best_cost = 1e9
+        for cand in range(4, n - 7):
+            if _bad_split(flat, cand):
+                continue
+            r2_cand, r3_cand = _split_two(flat[cand:].strip())
+            longest = max(cand, len(r2_cand), len(r3_cand))
+            cost = abs(cand - target) + (0.0 if flat[cand - 1] in breaks else 2.8) + max(0, longest - 13) * 4.5
+            if cost < best_cost:
+                best_cost = cost
+                first_cut = cand
+        if first_cut is not None:
+            r1 = flat[:first_cut].strip().rstrip("、")
+            r2, r3 = _split_two(flat[first_cut:].strip())
+            if r1 and r2 and r3:
+                return (r1, r2, r3)
+    r1, r2 = _split_two(flat)
     return (r1, r2) if r1 and r2 else (flat,)
 
 
@@ -111,8 +235,6 @@ def _tokenize_3color(row: str, extra_reds: tuple[str, ...] = ()) -> list[tuple[s
     spans: list[tuple[int, int, str]] = []
     occupied = [False] * len(row)
 
-    # 1. Match yellow ranks/numbers first or red warning keywords depending on priority:
-    # Ranks like 第3位 are always Yellow; explicit Red warning words are Red.
     for m in YELLOW_REGEX.finditer(row):
         s, e = m.span()
         if s < e and not any(occupied[s:e]):
@@ -122,7 +244,7 @@ def _tokenize_3color(row: str, extra_reds: tuple[str, ...] = ()) -> list[tuple[s
 
     for kw in reds:
         start = 0
-        while kw and True:
+        while kw:
             idx = row.find(kw, start)
             if idx < 0:
                 break
@@ -148,16 +270,19 @@ def _tokenize_3color(row: str, extra_reds: tuple[str, ...] = ()) -> list[tuple[s
 
 @lru_cache(maxsize=256)
 def _caption_layer(rows: tuple[str, ...], extra_reds: tuple[str, ...]) -> Image.Image:
-    """Render 1–2 rows of giant MPLUS1p-Black 3-color captions with thick 12px black outline + drop shadow."""
+    """Render 1–3 rows of giant MPLUS1p-Black 3-color captions with thick 12px black outline + drop shadow."""
     max_len = max((len(r) for r in rows), default=1)
-    size = 86 if max_len <= 9 else (80 if max_len <= 11 else (74 if max_len <= 13 else (66 if max_len <= 15 else 58)))
+    if len(rows) >= 3:
+        size = 76 if max_len <= 10 else (70 if max_len <= 12 else (64 if max_len <= 14 else 58))
+    else:
+        size = 86 if max_len <= 9 else (80 if max_len <= 11 else (74 if max_len <= 13 else (66 if max_len <= 15 else 58)))
     font = font_black(size)
-    while size > 44 and any(font.getlength(r) > 1010 for r in rows):
+    while size > 48 and any(font.getlength(r) > 1012 for r in rows):
         size -= 2
         font = font_black(size)
 
     stroke = max(10, round(size * 0.155))
-    line_step = size + 24
+    line_step = size + (18 if len(rows) >= 3 else 24)
     block_h = line_step * len(rows) + 48
     layer = Image.new("RGBA", (W, block_h), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
@@ -168,13 +293,11 @@ def _caption_layer(rows: tuple[str, ...], extra_reds: tuple[str, ...]) -> Image.
         x0 = (W - total_w) / 2.0
         y_top = 20 + r_i * line_step
 
-        # Pass 1: drop shadow + thick black outer stroke across full row so adjacent colored glyphs weld cleanly
-        draw.text((x0, y_top + 6), row, font=font, fill=(0, 0, 0, 220),
-                  stroke_width=stroke, stroke_fill=(0, 0, 0, 220))
+        draw.text((x0, y_top + 6), row, font=font, fill=(0, 0, 0, 225),
+                  stroke_width=stroke, stroke_fill=(0, 0, 0, 225))
         draw.text((x0, y_top), row, font=font, fill="#000000",
                   stroke_width=stroke, stroke_fill="#000000")
 
-        # Pass 2: inner colored fills segment-by-segment
         cx = x0
         for seg_txt, col in segs:
             draw.text((cx, y_top), seg_txt, font=font, fill=col)
@@ -183,9 +306,29 @@ def _caption_layer(rows: tuple[str, ...], extra_reds: tuple[str, ...]) -> Image.
     return layer
 
 
-def _paint_hook_stack(base_rgb: Image.Image, stack_items: list[tuple[str, str]], shown_count: int) -> Image.Image:
-    """Paint the 0.0s–3.8s line-by-line stacking headline rows (Red / Yellow / White, 118–132px, 16px stroke)."""
-    if not stack_items or shown_count <= 0:
+@lru_cache(maxsize=64)
+def _hook_row_art(txt: str, col: str, size: int) -> Image.Image:
+    font = font_black(size)
+    stroke = max(14, round(size * 0.155))
+    tw = round(font.getlength(txt))
+    pad = stroke + 16
+    w_box = min(W, tw + pad * 2)
+    h_box = size + pad * 2
+    img = Image.new("RGBA", (w_box, h_box), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    x = (w_box - tw) / 2.0
+    y = pad // 2
+    d.text((x, y + 8), txt, font=font, fill=(0, 0, 0, 230), stroke_width=stroke, stroke_fill=(0, 0, 0, 230))
+    d.text((x, y), txt, font=font, fill=col, stroke_width=stroke, stroke_fill="#000000")
+    return img
+
+
+def _paint_hook_stack(base_rgb: Image.Image, stack_items: list[tuple[str, str]], t_local: float,
+                      instant: bool = False) -> Image.Image:
+    """Paint the 0.0s–4.8s stacking headline rows (Red / Yellow / White, 96–132px, 16px stroke).
+    All rows burst in rapidly within `0.0s – 1.00s` (`0.21s` interval + snappy pop-bounce) and automatically step clear
+    of the Shot-0 red circle/arrow callout."""
+    if not stack_items:
         return base_rgb
     max_len = max(len(t) for t, _ in stack_items)
     size = 132 if max_len <= 6 else (120 if max_len <= 7 else (108 if max_len <= 9 else 94))
@@ -194,32 +337,56 @@ def _paint_hook_stack(base_rgb: Image.Image, stack_items: list[tuple[str, str]],
         size -= 3
         font = font_black(size)
 
-    stroke = max(14, round(size * 0.155))
-    step = size + 38
     n_total = len(stack_items)
-    # Upper-center stack (`y = 260..1150`) leaving bottom `y = 1280..1760` completely open for the red arrow callout
-    start_y = max(220, 670 - (n_total * step) // 2)
+    gap = 34
+    step = size + gap
+    block_h = (n_total - 1) * step + size
+    start_y = max(190, 640 - block_h // 2)
 
-    overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    draw = ImageDraw.Draw(overlay)
-    for idx in range(min(shown_count, n_total)):
-        txt, col = stack_items[idx]
-        tw = font.getlength(txt)
-        x = (W - tw) / 2.0
-        y = start_y + idx * step
-        draw.text((x, y + 8), txt, font=font, fill=(0, 0, 0, 225),
-                  stroke_width=stroke, stroke_fill=(0, 0, 0, 225))
-        draw.text((x, y), txt, font=font, fill=col,
-                  stroke_width=stroke, stroke_fill="#000000")
+    span = base_rgb.info.get("callout_y_span")
+    if span:
+        cy0, cy1 = span
+        if not (start_y + block_h + 28 <= cy0 or start_y >= cy1 + 28):
+            room_above = cy0 - 165
+            room_below = 1755 - cy1
+            if room_above >= room_below:
+                while size > 74 and ((n_total - 1) * (size + 24) + size) > max(260, room_above - 28):
+                    size -= 4
+                gap = 24 if size < 108 else 32
+                step = size + gap
+                block_h = (n_total - 1) * step + size
+                start_y = max(155, round(cy0 - 34 - block_h))
+            else:
+                while size > 74 and ((n_total - 1) * (size + 24) + size) > max(260, room_below - 28):
+                    size -= 4
+                gap = 24 if size < 108 else 32
+                step = size + gap
+                block_h = (n_total - 1) * step + size
+                start_y = min(1765 - block_h, round(cy1 + 38))
 
     out = base_rgb.convert("RGBA")
-    out.alpha_composite(overlay)
+    for idx, (txt, col) in enumerate(stack_items):
+        appear_t = idx * 0.21
+        if not instant and t_local < appear_t:
+            break
+        scale = 1.0 if instant else _pop_scale(t_local - appear_t)
+        if scale <= 0.02:
+            continue
+        row_img = _hook_row_art(txt, col, size)
+        if abs(scale - 1.0) > 0.008:
+            rw = max(2, round(row_img.width * scale))
+            rh = max(2, round(row_img.height * scale))
+            row_img = row_img.resize((rw, rh), Image.Resampling.BICUBIC)
+        cy = start_y + idx * step + size // 2
+        px = (W - row_img.width) // 2
+        py = round(cy - row_img.height / 2)
+        out.alpha_composite(row_img, (px, py))
     return out.convert("RGB")
 
 
 def _draw_callouts(img: Image.Image, circle=None, arrow=None) -> Image.Image:
     """Draw 2x-supersampled anti-aliased Red Ellipse (`[cx, cy, rx, ry]`) and/or Red Block Arrow (`[x1, y1, x2, y2]`)
-    using normalized [0..1] coordinates relative to `img.size`."""
+    using normalized [0..1] screen coordinates on `img`."""
     if not circle and not arrow:
         return img
     iw, ih = img.size
@@ -231,7 +398,7 @@ def _draw_callouts(img: Image.Image, circle=None, arrow=None) -> Image.Image:
     if circle and len(circle) == 4:
         cx, cy, rx, ry = circle
         box_out = (round((cx - rx) * sw), round((cy - ry) * sh), round((cx + rx) * sw), round((cy + ry) * sh))
-        draw.ellipse(box_out, outline=(255, 255, 255, 250), width=22 * SS)
+        draw.ellipse(box_out, outline=(255, 255, 255, 252), width=22 * SS)
         draw.ellipse(box_out, outline=(255, 16, 16, 255), width=14 * SS)
 
     if arrow and len(arrow) == 4:
@@ -255,7 +422,7 @@ def _draw_callouts(img: Image.Image, circle=None, arrow=None) -> Image.Image:
             (bx - px * shaft_half, by - py * shaft_half),
             (x1 - px * shaft_half, y1 - py * shaft_half),
         ]
-        draw.line(pts + [pts[0]], fill=(255, 255, 255, 250), width=12 * SS, joint="curve")
+        draw.line(pts + [pts[0]], fill=(255, 255, 255, 252), width=12 * SS, joint="curve")
         draw.polygon(pts, fill=(255, 16, 16, 255))
 
     smooth = layer.resize((iw, ih), Image.Resampling.LANCZOS)
@@ -265,52 +432,137 @@ def _draw_callouts(img: Image.Image, circle=None, arrow=None) -> Image.Image:
 
 
 def _grade(img: Image.Image) -> Image.Image:
-    return ImageEnhance.Color(ImageEnhance.Contrast(img).enhance(1.05)).enhance(1.06)
+    graded = ImageEnhance.Color(ImageEnhance.Contrast(img).enhance(1.06)).enhance(1.07)
+    return graded.filter(ImageFilter.UnsharpMask(radius=1.1, percent=105, threshold=3))
 
 
-def _crop_box(raw: Image.Image, target_w: int, target_h: int, fx: float, fy: float, fit_mode: str,
-              move: str, u: float, is_video: bool) -> Image.Image:
+def _view_transform(raw_size: tuple[int, int], target_w: int, target_h: int, fx: float, fy: float,
+                    fit_mode: str, move: str, u: float, is_video: bool, is_hook: bool) -> dict:
+    """Exact bidirectional coordinate transform between normalized `raw` (`[0..1]`) and normalized `win` (`[0..1]`).
+    Guarantees zero callout drift across zoom/pan/punch camera motion."""
+    iw, ih = max(1, raw_size[0]), max(1, raw_size[1])
     t = ease(u)
     if fit_mode == "contain":
-        bg = raw.resize((max(1, target_w // 12), max(1, target_h // 12)), Image.Resampling.BILINEAR)
-        bg = bg.filter(ImageFilter.GaussianBlur(5))
-        bg = ImageEnhance.Brightness(bg.resize((target_w, target_h), Image.Resampling.BICUBIC)).enhance(0.28)
-        scale = min(target_w / max(1, raw.width), target_h / max(1, raw.height)) * lerp(0.98, 1.03, t)
-        nw, nh = max(1, round(raw.width * scale)), max(1, round(raw.height * scale))
-        fg = _grade(raw.resize((nw, nh), Image.Resampling.BICUBIC))
-        # Place slightly higher inside upper box so y=965 caption sits below the main document lines
-        y_off = max(0, min(target_h - nh, round((target_h - nh) * 0.36)))
-        bg.paste(fg, ((target_w - nw) // 2, y_off))
-        return bg
+        zoom = 1.0 if move == "hold" else lerp(0.985, 1.035, t)
+        scale = min(target_w / iw, target_h / ih) * zoom
+        nw, nh = max(1.0, iw * scale), max(1.0, ih * scale)
+        x_off = (target_w - nw) / 2.0
+        # On Shot 0 (full 1080x1920), place horizontal card in the lower third (`0.78`) below the 5-row hook stack;
+        # on body shots (1080x1350), place document in upper zone (`0.18`) above `y = 1015` captions.
+        y_anchor = 0.78 if is_hook else 0.18
+        y_off = clamp((target_h - nh) * y_anchor, 0.0, max(0.0, target_h - nh))
+        return {
+            "mode": "contain",
+            "x_off": x_off, "y_off": y_off, "nw": nw, "nh": nh,
+            "tw": float(target_w), "th": float(target_h), "iw": float(iw), "ih": float(ih),
+        }
 
     z_hi = 1.05 if is_video else 1.085
     pan_amt = 0.022 if is_video else 0.04
     dx, dy = 0.0, 0.0
-    if move == "push":
+    if move == "hold":
+        zoom = 1.00
+    elif move == "push":
         zoom = lerp(1.00, z_hi, t)
     elif move == "pull":
         zoom = lerp(z_hi, 1.00, t)
+    elif move == "punch":
+        quick = clamp(u / 0.28)
+        zoom = lerp(1.00, 1.15, 1.0 - (1.0 - quick) ** 2) + 0.02 * clamp((u - 0.28) / 0.72)
+    elif move == "closeup":
+        zoom = lerp(1.14, 1.22, t)
     elif move == "pan_right":
-        zoom, dx = 1.035, lerp(-pan_amt, pan_amt, t)
+        zoom, dx = 1.04, lerp(-pan_amt, pan_amt, t)
     elif move == "pan_left":
-        zoom, dx = 1.035, lerp(pan_amt, -pan_amt, t)
+        zoom, dx = 1.04, lerp(pan_amt, -pan_amt, t)
     elif move == "pan_up":
-        zoom, dy = 1.035, lerp(pan_amt, -pan_amt, t)
+        zoom, dy = 1.04, lerp(pan_amt, -pan_amt, t)
+    elif move == "pan_down":
+        zoom, dy = 1.04, lerp(-pan_amt, pan_amt, t)
     else:
         zoom = lerp(1.00, z_hi, t)
 
-    iw, ih = raw.size
-    base_scale = max(target_w / max(1, iw), target_h / max(1, ih)) * zoom
-    cw = min(iw, target_w / base_scale)
-    ch = min(ih, target_h / base_scale)
+    base_scale = max(target_w / iw, target_h / ih) * zoom
+    cw = min(float(iw), target_w / base_scale)
+    ch = min(float(ih), target_h / base_scale)
     cx = clamp(fx + dx) * max(0.0, iw - cw)
     cy = clamp(fy + dy) * max(0.0, ih - ch)
-    cropped = raw.resize((target_w, target_h), Image.Resampling.BICUBIC, box=(cx, cy, cx + cw, cy + ch))
+    return {
+        "mode": "cover",
+        "cx": cx, "cy": cy, "cw": cw, "ch": ch,
+        "tw": float(target_w), "th": float(target_h), "iw": float(iw), "ih": float(ih),
+    }
+
+
+def _raw_to_win(pt: tuple[float, float], tf: dict) -> tuple[float, float]:
+    ix, iy = pt
+    if tf["mode"] == "contain":
+        return ((tf["x_off"] + ix * tf["nw"]) / tf["tw"], (tf["y_off"] + iy * tf["nh"]) / tf["th"])
+    return ((ix * tf["iw"] - tf["cx"]) / max(1e-6, tf["cw"]),
+            (iy * tf["ih"] - tf["cy"]) / max(1e-6, tf["ch"]))
+
+
+def _win_to_raw(pt: tuple[float, float], tf: dict) -> tuple[float, float]:
+    wx, wy = pt
+    if tf["mode"] == "contain":
+        return ((wx * tf["tw"] - tf["x_off"]) / max(1.0, tf["nw"]),
+                (wy * tf["th"] - tf["y_off"]) / max(1.0, tf["nh"]))
+    return ((tf["cx"] + wx * tf["cw"]) / tf["iw"],
+            (tf["cy"] + wy * tf["ch"]) / tf["ih"])
+
+
+def _project_callouts(circle, arrow, space: str, tf_ref: dict, tf_cur: dict):
+    """Project `circle` (`[cx, cy, rx, ry]`) & `arrow` (`[x1, y1, x2, y2]`) onto `win` at `tf_cur` with zero drift.
+    - `space == "image"`: coordinates are normalized `[0..1]` on the source photo (`find/<k>-<n>.jpg`).
+    - `space == "screen"` (default): coordinates are normalized `[0..1]` at mid-shot `u = 0.5` (`stills/shot-XX.jpg`),
+      automatically anchored to the underlying document feature across the entire zoom/pan move."""
+    p_circle, p_arrow = None, None
+    to_raw = (lambda p: p) if space == "image" else (lambda p: _win_to_raw(p, tf_ref))
+
+    if circle and len(circle) == 4:
+        cx, cy, rx, ry = circle
+        c_raw = to_raw((cx, cy))
+        r_raw = to_raw((cx + rx, cy))
+        b_raw = to_raw((cx, cy + ry))
+        c_win = _raw_to_win(c_raw, tf_cur)
+        r_win = _raw_to_win(r_raw, tf_cur)
+        b_win = _raw_to_win(b_raw, tf_cur)
+        p_circle = [c_win[0], c_win[1], abs(r_win[0] - c_win[0]), abs(b_win[1] - c_win[1])]
+
+    if arrow and len(arrow) == 4:
+        p1 = _raw_to_win(to_raw((arrow[0], arrow[1])), tf_cur)
+        p2 = _raw_to_win(to_raw((arrow[2], arrow[3])), tf_cur)
+        p_arrow = [p1[0], p1[1], p2[0], p2[1]]
+
+    return p_circle, p_arrow
+
+
+def _crop_box(raw: Image.Image, tf: dict) -> Image.Image:
+    target_w, target_h = round(tf["tw"]), round(tf["th"])
+    if tf["mode"] == "contain":
+        bg = raw.resize((max(1, target_w // 10), max(1, target_h // 10)), Image.Resampling.BILINEAR)
+        bg = bg.filter(ImageFilter.GaussianBlur(6))
+        bg = ImageEnhance.Color(ImageEnhance.Brightness(bg.resize((target_w, target_h), Image.Resampling.BICUBIC)).enhance(0.24)).enhance(0.75)
+        nw, nh = max(1, round(tf["nw"])), max(1, round(tf["nh"]))
+        x_off, y_off = round(tf["x_off"]), round(tf["y_off"])
+        fg = _grade(raw.resize((nw, nh), Image.Resampling.LANCZOS))
+        # Subtle card drop-shadow + crisp border so horizontal documents look like studio macro cards
+        card = bg.convert("RGBA")
+        sh = Image.new("RGBA", (target_w, target_h), (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rectangle((x_off + 6, y_off + 10, x_off + nw + 6, y_off + nh + 10), fill=(0, 0, 0, 175))
+        card.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
+        card.paste(fg, (x_off, y_off))
+        ImageDraw.Draw(card).rectangle((x_off, y_off, x_off + nw - 1, y_off + nh - 1),
+                                       outline=(255, 255, 255, 110), width=2)
+        return card.convert("RGB")
+
+    cx, cy, cw, ch = tf["cx"], tf["cy"], tf["cw"], tf["ch"]
+    cropped = raw.resize((target_w, target_h), Image.Resampling.LANCZOS, box=(cx, cy, cx + cw, cy + ch))
     return _grade(cropped)
 
 
 def _default_hook_stack(beat, release, okane_spec: dict) -> list[tuple[str, str]]:
-    """Build 3–5 stacking rows for Shot 0 (`0.0s – 3.8s`)."""
+    """Build 3–5 stacking rows for Shot 0 (`0.0s – 4.8s`)."""
     palette = (RED_COL, YEL_COL, WHT_COL, RED_COL, YEL_COL)
     raw_stack = okane_spec.get("stack")
     if isinstance(raw_stack, list) and raw_stack:
@@ -328,13 +580,12 @@ def _default_hook_stack(beat, release, okane_spec: dict) -> list[tuple[str, str]
     src = beat.headline or release.masthead or (beat.lines[0] if beat.lines else release.title)
     rows = [r.strip() for r in _clean_text(src).splitlines() if r.strip()]
     if len(rows) == 1 and len(rows[0]) > 8:
-        # Auto-split into 3-4 short vertical punch rows
         s = rows[0]
         step = max(5, math.ceil(len(s) / 4))
         rows = [s[i:i + step] for i in range(0, len(s), step)]
     out = []
     for idx, r in enumerate(rows[:5]):
-        col = RED_COL if any(w in r for w in ("絶対", "損", "危険", "ヤバ", "注意", "禁止", "2026", "2027")) else (
+        col = RED_COL if any(w in r for w in ("絶対", "損", "危険", "ヤバ", "注意", "禁止", "罰金", "2026", "2027")) else (
             YEL_COL if (idx % 2 == 1 or any(ch.isdigit() for ch in r)) else WHT_COL
         )
         if idx == 0 and col == WHT_COL:
@@ -350,22 +601,41 @@ def _render_okane_shot(sh: dict, t_local: float, s_dur: float) -> Image.Image:
     tw, th = (W, H) if is_hook else (W, UPPER_H)
 
     if getattr(ph, "footage", None) is not None:
-        raw = ph.footage.at(t_local, s_dur)
-        win = _crop_box(raw, tw, th, sh["fx"], sh["fy"], sh["fit"], sh["move"], u, is_video=True)
+        raw = ph.footage.at(t_local, s_dur).convert("RGB")
+        is_vid = True
     elif getattr(ph, "clip", None) is not None:
         raw = ph.clip.at(t_local).convert("RGB")
-        win = _crop_box(raw, tw, th, sh["fx"], sh["fy"], sh["fit"], sh["move"], u, is_video=True)
+        is_vid = True
     else:
         raw = ph.image.convert("RGB") if hasattr(ph, "image") else Image.open(ph).convert("RGB")
-        win = _crop_box(raw, tw, th, sh["fx"], sh["fy"], sh["fit"], sh["move"], u, is_video=False)
+        is_vid = False
+
+    tf_cur = _view_transform(raw.size, tw, th, sh["fx"], sh["fy"], sh["fit"], sh["move"], u, is_vid, is_hook)
+    tf_ref = _view_transform(raw.size, tw, th, sh["fx"], sh["fy"], sh["fit"], sh["move"], 0.5, is_vid, is_hook)
+    win = _crop_box(raw, tf_cur)
+    p_circle, p_arrow = _project_callouts(sh.get("circle"), sh.get("arrow"), sh.get("space", "screen"), tf_ref, tf_cur)
 
     if is_hook:
-        # Slight top/mid contrast shade so stacked Red/Yellow text pops over bright paper
-        win = ImageEnhance.Brightness(win).enhance(0.92)
-        win = _draw_callouts(win, sh.get("circle"), sh.get("arrow"))
+        ref_c, ref_a = _project_callouts(sh.get("circle"), sh.get("arrow"), sh.get("space", "screen"), tf_ref, tf_ref)
+        ys = []
+        if ref_c and len(ref_c) == 4:
+            ys += [(ref_c[1] - ref_c[3]) * H - 14, (ref_c[1] + ref_c[3]) * H + 14]
+        if ref_a and len(ref_a) == 4:
+            ys += [min(ref_a[1], ref_a[3]) * H - 20, max(ref_a[1], ref_a[3]) * H + 20]
+        span = (max(0.0, min(ys)), min(float(H), max(ys))) if ys else None
+        rgba = win.convert("RGBA")
+        veil = _hook_top_veil()
+        if span and (span[0] - 165) < (1755 - span[1]):
+            veil = veil.transpose(Image.Transpose.FLIP_TOP_BOTTOM)
+        rgba.alpha_composite(veil)
+        win = _draw_callouts(rgba.convert("RGB"), p_circle, p_arrow)
+        if span:
+            win.info["callout_y_span"] = span
         return win
 
-    win = _draw_callouts(win, sh.get("circle"), sh.get("arrow"))
+    rgba = win.convert("RGBA")
+    rgba.alpha_composite(_upper_foot_shade())
+    win = _draw_callouts(rgba.convert("RGB"), p_circle, p_arrow)
     canvas = Image.new("RGB", (W, H), (0, 0, 0))
     canvas.paste(win, (0, 0))
     return canvas
@@ -377,8 +647,16 @@ def _paint_okane_caption(frame: Image.Image, text: str, extra_reds: tuple[str, .
         return frame
     blk = _caption_layer(rows, extra_reds)
     out = frame.copy()
-    out.paste(blk, (0, CAPTION_Y - blk.height // 2), blk)
+    top_y = min(UPPER_H - blk.height - 10, max(720, CAPTION_Y - blk.height // 2))
+    out.paste(blk, (0, top_y), blk)
     return out
+
+
+def _resolve_move(raw_move: str, cursor: int) -> str:
+    key = (raw_move or "").strip().lower()
+    if key in MOVE_ALIASES:
+        return MOVE_ALIASES[key]
+    return MOVES[cursor % len(MOVES)]
 
 
 def _build_okane_timeline(beats, release, photos, intervals, captions):
@@ -431,12 +709,17 @@ def _build_okane_timeline(beats, release, photos, intervals, captions):
             st = s_start if p_i == 0 else bt[ln_idx][0]
             fx, fy = ph.focus if getattr(ph, "focus", None) else (0.5, 0.45)
             fit_m = getattr(ph, "fit", "cover") or "cover"
-            mv = ph.move if (getattr(ph, "move", "") in MOVES) else MOVES[move_cursor % len(MOVES)]
+            mv = _resolve_move(getattr(ph, "move", ""), move_cursor)
 
             c_spec = callouts_list[p_i] if p_i < len(callouts_list) and isinstance(callouts_list[p_i], dict) else {}
             circle = c_spec.get("circle") or (ok_spec.get("circle") if p_i == 0 else None)
             arrow = c_spec.get("arrow") or (ok_spec.get("arrow") if p_i == 0 else None)
+            space = str(c_spec.get("space") or ok_spec.get("space") or "screen").strip().lower()
+            if space not in ("screen", "image"):
+                space = "screen"
             is_hook = (b_idx == 0 and p_i == 0)
+            line_txt = beat.lines[min(len(beat.lines) - 1, max(0, ln_idx))] if beat.lines else ""
+            chunk_txt = R.caption_chunks(line_txt)[0] if line_txt and R.caption_chunks(line_txt) else line_txt
 
             shots.append({
                 "start": st,
@@ -450,6 +733,8 @@ def _build_okane_timeline(beats, release, photos, intervals, captions):
                 "stack": _default_hook_stack(beat, release, ok_spec) if is_hook else [],
                 "circle": circle,
                 "arrow": arrow,
+                "space": space,
+                "caption_sample": chunk_txt,
             })
             move_cursor += 1
 
@@ -471,11 +756,11 @@ def encode_okane(beats, release, photos, demo, intervals, captions, wav, out):
 
     extra_reds = tuple(getattr(release, "keywords", ()) or ())
 
-    # Save cover.jpg from Shot 0 with full stacked hook text + callouts
+    # Save cover.jpg from Shot 0 at mid-point with full stacked hook text + object-locked callouts
     sh0 = shots[0]
     d0 = max(0.2, sh0["end"] - sh0["start"])
-    cov_bg = _render_okane_shot(sh0, d0 * 0.75, d0)
-    cover = _paint_hook_stack(cov_bg, sh0["stack"], len(sh0["stack"]))
+    cov_bg = _render_okane_shot(sh0, d0 * 0.5, d0)
+    cover = _paint_hook_stack(cov_bg, sh0["stack"], d0, instant=True)
     cover.save(out / "cover.jpg", quality=92)
 
     duration = intervals[-1][1]
@@ -500,10 +785,7 @@ def encode_okane(beats, release, photos, demo, intervals, captions, wav, out):
                 frame = _render_okane_shot(sh, t_loc, s_dur)
 
                 if sh["is_hook"] and sh["stack"]:
-                    n_st = len(sh["stack"])
-                    u_hook = clamp(t_loc / max(0.3, s_dur * 0.82))
-                    shown = max(1, min(n_st, 1 + int(u_hook * n_st)))
-                    frame = _paint_hook_stack(frame, sh["stack"], shown)
+                    frame = _paint_hook_stack(frame, sh["stack"], t_loc, instant=False)
                 elif captions:
                     cap_txt = ""
                     if cue and moment < captions[cue].start:
@@ -525,7 +807,6 @@ def encode_okane(beats, release, photos, demo, intervals, captions, wav, out):
 
 
 def stills_okane(beats, release, photos, out):
-    from . import render as R
     from .clips import close_all as close_clips
 
     out = Path(out)
@@ -534,16 +815,17 @@ def stills_okane(beats, release, photos, out):
     shots = _build_okane_timeline(beats, release, photos, fake_intervals, [])
     extra_reds = tuple(getattr(release, "keywords", ()) or ())
 
-    sample_chunks = [R.caption_chunks(ln)[0] for b in beats for ln in b.lines]
     tiles = []
     for idx, sh in enumerate(shots):
         s_dur = max(1.0, sh["end"] - sh["start"])
-        frame = _render_okane_shot(sh, s_dur * 0.55, s_dur)
+        # Sample at u = 0.5 so screen-space callouts match 1:1 with stills/shot-XX.jpg
+        frame = _render_okane_shot(sh, s_dur * 0.5, s_dur)
         if sh["is_hook"] and sh["stack"]:
-            frame = _paint_hook_stack(frame, sh["stack"], len(sh["stack"]))
+            frame = _paint_hook_stack(frame, sh["stack"], s_dur, instant=True)
         else:
-            txt = sample_chunks[min(len(sample_chunks) - 1, idx)] if sample_chunks else ""
-            frame = _paint_okane_caption(frame, txt, extra_reds)
+            txt = sh.get("caption_sample", "")
+            if txt:
+                frame = _paint_okane_caption(frame, txt, extra_reds)
         frame.save(out / f"shot-{idx + 1:02}.jpg", quality=88)
         tiles.append(frame.resize((405, 720), Image.Resampling.BICUBIC))
 
@@ -554,5 +836,5 @@ def stills_okane(beats, release, photos, out):
         sheet.paste(tile, (10 + idx % columns * 415, 10 + idx // columns * 730))
     close_clips()
     sheet.save(out / "sheet.jpg", quality=86)
-    (out / "edits.md").write_text("# Khung 2 tầng @ensutoking + Mũi tên đỏ & Chữ nổ xếp tầng (khung okane — Kênh 7)\n",
+    (out / "edits.md").write_text("# Khung 2 tầng @ensutoking + Khoanh đỏ bám vật thể & Chữ nổ xếp tầng (khung okane — Kênh 7)\n",
                                   encoding="utf-8")

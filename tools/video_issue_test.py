@@ -47,20 +47,23 @@ def main():
         (all(len(f"Kênh {n}: {entry[3]}"[:100]) > 20 for n, entry in tool.CHANNELS.items()), "every channel says what it makes"),
         (tool.FOOTER == "", "Claude footer is removed"),
         # issue titles: the name of today, and older names of the same account
-        (tool.channel_of("[7. Tiền bạc & Chế độ] x — y") == 7, "a title of today gives its channel"),
-        (tool.channel_of("[7. Truyện bảng tin] x — y") == 7, "an older name of channel 7 gives the same number"),
+        (tool.channel_of("[7. Mẹo Ô tô & Đời sống] x — y") == 7, "a title of today gives its channel"),
+        (tool.channel_of("[7. Tiền bạc & Chế độ] x — y") == 7, "an older economics name of channel 7 gives 7"),
+        (tool.channel_of("[7. Truyện bảng tin] x — y") == 7, "an older board name of channel 7 gives the same number"),
         (tool.channel_of("[7. Hậu trường Hoàng gia Nhật] x — y") == 7, "an even older name of channel 7 gives 7"),
         (tool.channel_of("[1. 昭和の物語] x — y") == 1 and not tool.named_now("[1. 昭和の物語] x — y", 1),
          "older channel-1 昭和の物語 issues remain recognized as channel 1"),
         (tool.channel_of("[4. 昭和の物語] x — y") == 4 and not tool.named_now("[4. 昭和の物語] x — y", 4),
          "older channel-4 昭和の物語 issues remain recognized as channel 4"),
         (tool.channel_of("[Tin Nhật] x") is None and tool.channel_of("[15. x] y") is None, "no channel in other titles"),
-        (tool.named_now("[7. Tiền bạc & Chế độ] x — y", 7), "the name of today is known as such"),
+        (tool.named_now("[7. Mẹo Ô tô & Đời sống] x — y", 7), "the name of today is known as such"),
+        (not tool.named_now("[7. Tiền bạc & Chế độ] x — y", 7), "previous Tiền bạc & Chế độ name is recognized as older"),
         (not tool.named_now("[7. Truyện bảng tin] x — y", 7), "an older name is known as older"),
         (tool.title_of(1, "題", "ý") == "[1. Hoàng gia Nhật & Thiên hoàng] 題 — ý", "channel 1 writes its imperial & emperor title"),
         (tool.title_of(2, "題", "ý") == "[2. Khoa học Vũ trụ & Trái Đất] 題 — ý", "channel 2 writes its space & Earth science title"),
         (tool.title_of(4, "題", "ý") == "[4. Động vật & Sinh vật Biển sâu] 題 — ý", "channel 4 writes its wildlife & deep-sea title"),
         (tool.title_of(5, "題", "ý") == "[5. Quy luật ngầm Xã hội & Tiền bạc] 題 — ý", "channel 5 writes its hidden society rules title"),
+        (tool.title_of(7, "題", "ý") == "[7. Mẹo Ô tô & Đời sống] 題 — ý", "channel 7 writes its car & everyday lifehack title"),
         (tool.channel_of("[5. Cổ tích & Truyền thuyết] x — y") == 5
          and not tool.named_now("[5. Cổ tích & Truyền thuyết] x — y", 5),
          "older channel-5 folklore issues remain recognized as channel 5"),
@@ -169,7 +172,49 @@ def main():
              "scenes": [{"photo": [{"pick": "1-1"}] * 2 + [{"pick": "2-1"}] * 2 + [{"pick": "3-1"}] * 11, "lines": ["敵艦隊の目の前から5200人が消えた。"]}],
          })),
          "kiroku_problems enforces <=42-char 0-2s hook line, 0.0s moving video/map hook, >=15 cuts, >=4 archival films, and >=2 kiroku_zu maps"),
+        # Channel 7 @ensutoking car/lifehack gates (style lock, okane_problems, MOVE_ALIASES & zero-drift callouts)
+        (stops(board, 7, name="2026-12-16-x") and not stops(okane, 7, name="2026-12-16-x"),
+         "from 16/12/2026 onwards channel 7 locks strictly to okane frame (legacy bbs blocked)"),
+        (any("okane.stack" in p for p in custom.okane_problems({"style": "okane", "scenes": [{"lines": ["運転免許証の裏の意味3選。"]}]}))
+         and any("jump straight" in p for p in custom.okane_problems({
+             "style": "okane",
+             "scenes": [
+                 {"okane": {"stack": ["免許証の", "この数字", "要注意"], "circle": [0.7, 0.7, 0.05, 0.05]}, "lines": ["運転免許証の裏の意味3選。"]},
+                 {"lines": ["財布の中にいつも入っている運転免許証ですが、実は秘密があります。"]},
+             ],
+         }))
+         and any("16 rapid" in p for p in custom.okane_problems({
+             "style": "okane", "stage": "render",
+             "scenes": [
+                 {"okane": {"stack": ["免許証の", "この数字", "要注意"], "circle": [0.7, 0.7, 0.05, 0.05]}, "photo": [{"pick": "1-1"}], "lines": ["運転免許証の裏の意味3選。"]},
+                 {"okane": {"circle": [0.6, 0.4, 0.06, 0.06]}, "photo": [{"pick": "2-1"}], "lines": ["第3位、最後の12桁目は再発行回数だから注意してね。"]},
+                 {"okane": {"arrow": [0.3, 0.2, 0.5, 0.4]}, "photo": [{"pick": "3-1"}], "lines": ["第2位、最初の4桁で取得年が一発で分かるんだよ。"]},
+             ],
+         }))
+         and not custom.okane_problems({
+             "style": "okane", "stage": "script",
+             "scenes": [
+                 {"okane": {"stack": ["免許証の", "この数字", "要注意"], "circle": [0.7, 0.7, 0.05, 0.05]}, "lines": ["運転免許証のこの数字が2以上の人は要注意、裏の意味3選。"]},
+                 {"lines": ["第3位、番号の最後の12桁目は再発行回数だから注意してね。", "第2位、最初の4桁で取得年が一発で分かるんだよ。"]},
+             ],
+         }),
+         "okane_problems enforces 0s-filler hook + stack + callout at 0.0s, direct Rank jump in scene 2, conversational tone, and >=16 cuts at render"),
     ]
+    from news import okane as ok_mod
+    tf0 = ok_mod._view_transform((1600, 1200), 1080, 1350, 0.5, 0.45, "cover", "push", 0.0, False, False)
+    tf5 = ok_mod._view_transform((1600, 1200), 1080, 1350, 0.5, 0.45, "cover", "push", 0.5, False, False)
+    tf1 = ok_mod._view_transform((1600, 1200), 1080, 1350, 0.5, 0.45, "cover", "push", 1.0, False, False)
+    c0, _ = ok_mod._project_callouts([0.62, 0.38, 0.05, 0.05], None, "screen", tf5, tf0)
+    c1, _ = ok_mod._project_callouts([0.62, 0.38, 0.05, 0.05], None, "screen", tf5, tf1)
+    raw0 = ok_mod._win_to_raw((c0[0], c0[1]), tf0)
+    raw1 = ok_mod._win_to_raw((c1[0], c1[1]), tf1)
+    checks.append((
+        ok_mod._resolve_move("push-in", 0) == "push"
+        and ok_mod._resolve_move("pan-right", 0) == "pan_right"
+        and ok_mod._resolve_move("hold", 0) == "hold"
+        and abs(raw0[0] - raw1[0]) < 1e-6 and abs(raw0[1] - raw1[1]) < 1e-6,
+        "okane MOVE_ALIASES maps hyphenated moves and _project_callouts keeps 0.00px drift on raw document coordinates"
+    ))
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")

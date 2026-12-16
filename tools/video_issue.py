@@ -68,7 +68,7 @@ CHANNELS = {
     4: ("Động vật & Sinh vật Biển sâu", NEWS, "0f5132", "Giải mã sự thật hài hước & sinh tồn của Động vật & Sinh vật biển (おもしろ動物・深海の裏生態) — giọng trầm 青山龍星 đọc văn nói bình dân + câu cà khịa Kansai chữ Vàng; nền đen + khung Video 1080x876 ở giữa (85-95%+ video .mp4, hook 0.0s 100% video); khung yasei"),
     5: ("Quy luật ngầm Xã hội & Tiền bạc", NEWS, "b8860b", "Châm biếm phân hóa giàu nghèo, tư duy tài sản & quy luật ngầm xã hội Nhật (社会の裏ルール) — tranh manga châm biếm 2D Nhật Bản full 9:16 khóa nhân vật + chữ Mincho trắng/đỏ/hộp đen phát sáng giữa ngực; khung ura"),
     6: ("Thế chiến 2", NEWS, "c5a572", "Hồ sơ góc khuất Thế chiến 2 & Thời Shōwa (1930–1975) — phim tư liệu Public Domain (Commons/NARA) xen bản đồ chiến sự kiroku_zu và ảnh tư liệu thật mở ngay từ 0.0s, khung kiroku"),
-    7: ("Tiền bạc & Chế độ", NEWS, "0e8a16", "Mẹo Ô tô/Bằng lái xe, Tiền điện gia dụng & Luật mới/Lừa đảo sát sườn người Nhật (chuẩn @ensutoking) — 0.0s vật thật full 9:16 + vòng/mũi tên đỏ + chữ nổ xếp tầng (vào thẳng 第3位 ở ~4.9s, 0s câu mồi), thân bài khung 1080x1350 đáy đen 17-22 cảnh nhanh + phụ đề 3 màu Đỏ-Vàng-Trắng; khung okane"),
+    7: ("Mẹo Ô tô & Đời sống", NEWS, "0e8a16", "Mẹo Ô tô/Bằng lái xe, Tiền điện gia dụng & Luật mới/Lừa đảo sát sườn người Nhật (chuẩn @ensutoking) — 0.0s vật thật full 9:16 + vòng/mũi tên đỏ + chữ nổ xếp tầng (vào thẳng 第3位 ở ~4.9s, 0s câu mồi), thân bài khung 1080x1350 đáy đen 17-22 cảnh nhanh + phụ đề 3 màu Đỏ-Vàng-Trắng; khung okane"),
     8: ("Giai thoại Edo – Chiến Quốc", NEWS, "3a3a3a", "Sự thật rùng mình & luật lệ thời Edo – Chiến Quốc — tranh khắc gỗ ukiyo-e thật, ảnh di tích/bảo tàng, bản đồ kiroku_zu và tranh AI cùng nét ukiyo-e bù cảnh thiếu; khung edo"),
     9: ("Thực phẩm & Sức khỏe", NEWS, "fbca04", "Soi nhãn Thực phẩm Siêu thị, Phụ gia & Ăn đúng sống thọ tuổi 40+ (食と健康の裏知識) — ~50% Video B-roll thực phẩm + ~50% ảnh hàng Nhật thật + thẻ soi nhãn 原材料チェック; khung shoku"),
     10: ("Đền chùa & Lễ nghi Nhật", NEWS, "0052cc", "Bí ẩn Đền chùa, Tâm linh Thần đạo & Phép tắc truyền thống (神社・風習と日本の禁忌) — ảnh 4K & Video B-roll đền Thần đạo Nhật lộ 100% không khung che + chữ Mincho sơn son thếp vàng; khung jinja"),
@@ -222,6 +222,9 @@ def kind_problems(story, name, number, repo):
     if number == 1 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") != "magazine":
         hard.append((f'channel 1 requires "style": "magazine" (got {story.get("style")!r})',
                      f'kênh 1 bắt buộc dùng khung "style": "magazine" (hiện là {story.get("style")!r})'))
+    if number == 7 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") != "okane":
+        hard.append((f'channel 7 requires "style": "okane" (got {story.get("style")!r})',
+                     f'kênh 7 bắt buộc dùng khung "style": "okane" (hiện là {story.get("style")!r})'))
     if story.get("channel") == "k10":
         hard.append(("it is a story of the British-royal engine (k10), a kind that stopped on 8/12/2026",
                      "đây là kịch bản của máy dựng Hoàng gia Anh (k10), dạng đã dừng ngày 8/12/2026"))

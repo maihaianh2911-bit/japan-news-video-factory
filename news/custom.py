@@ -486,6 +486,7 @@ def validate(data, name=None):
         problems += yasei_problems(data)
         problems += ura_problems(data)
         problems += kiroku_problems(data)
+        problems += okane_problems(data)
     return problems
 
 
@@ -496,6 +497,9 @@ KAGAKU_FILLER_HOOKS = ("ご存じでしょうか", "ご存知でしょうか", "
 URA_FUNNEL_SPAM = ("プロフ", "プロフィール", "公式LINE", "LINE登録", "無料講座", "オンラインサロン", "メルマガ", "リンクから")
 URA_BW_TRIGGERS = ("本当に怖いのは", "本当に残酷なのは", "ここからが地獄", "ここからだ", "最大の罠はここから")
 KIROKU_ZU_RE = re.compile(r"(?:^|/)(?:chizu|kazu|sunpou|map|zu)[-_]", re.I)
+OKANE_DIRECT_BODY_RE = re.compile(r"^(?:「)?(?:第[0-9０-９一二三四五]+位|[1１]つ目|まず[1１]つ目|①|実はこの|結論から)")
+OKANE_STIFF_ENDINGS = ("覚えておいてください", "いかがでしたか", "いかがでしょうか", "参考になれば幸いです")
+OKANE_SPOKEN_MARKERS = ("だよ", "だね", "注意して", "気をつけて", "確認してね", "チェックして", "見てみて", "してみて", "なんだ", "ちゃう", "知ってた")
 FIGURE_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*(万円|億円|円|万人|千人|百人|人|年間|か年|年|歳|か月|ヶ月|カ月|時間|キロ|km|倍|%|％)")
 
 
@@ -692,6 +696,94 @@ def kiroku_problems(data):
             problems.append(f'"kiroku" requires at least 4 Public Domain archival moving film clips ("video:" Commons/NARA), got {film_count}')
         if zu_count < 2:
             problems.append(f'"kiroku" requires at least 2 animated battle maps/diagrams ("tools/kiroku_zu.py": chizu/kazu/sunpou), got {zu_count}')
+    return problems
+
+
+def _count_okane_callouts(scene):
+    ok = scene.get("okane") if isinstance(scene.get("okane"), dict) else {}
+    total = 0
+    if ok.get("circle") or ok.get("arrow"):
+        total += 1
+    for entry in (ok.get("callouts") or []) if isinstance(ok.get("callouts"), list) else ():
+        if isinstance(entry, dict) and (entry.get("circle") or entry.get("arrow")):
+            total += 1
+    return total
+
+
+def okane_problems(data):
+    """Channel 7 ('style': 'okane') @ensutoking car/license/electricity/lifehack quality gates (from 16/12/2026)."""
+    if data.get("style") != "okane":
+        return []
+    problems = []
+    scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
+    if not scenes:
+        return problems
+
+    # 1. Scene 1 (0.0s–4.8s): 1 punchy hook line (<= 46 chars), explicit 3–5 row "stack" + red circle/arrow at 0.0s
+    sc0 = scenes[0]
+    first_lines = sc0.get("lines") or []
+    if len(first_lines) > 1:
+        problems.append(f'scene 1: "okane" allows only 1 crisp hook sentence (0s intro filler; jump straight to 第3位/1つ目 in scene 2), got {len(first_lines)} lines')
+    if first_lines:
+        l0 = first_lines[0]
+        l0_text = (l0 if isinstance(l0, str) else (l0.get("text") or "")).replace("\n", "").strip()
+        for filler in KAGAKU_FILLER_HOOKS:
+            if filler in l0_text:
+                problems.append(f'scene 1, line 1: "okane" bans textbook filler hook phrasing {filler!r}')
+        if len(l0_text) > 46:
+            problems.append(f'scene 1, line 1: "okane" hook line is {len(l0_text)} chars (must be <= 46 chars so scene 2 starts by ~4.9s)')
+
+    ok0 = sc0.get("okane") if isinstance(sc0.get("okane"), dict) else {}
+    stack0 = ok0.get("stack")
+    if not isinstance(stack0, list) or not (3 <= len(stack0) <= 5):
+        problems.append('scene 1: "okane" requires scene 1 "okane.stack" with 3 to 5 short stacking rows (MPLUS1p-Black 0.0s burst)')
+    else:
+        for r_i, item in enumerate(stack0, 1):
+            r_txt = str(item[0] if isinstance(item, (list, tuple)) and item else item).strip()
+            if not r_txt or len(r_txt) > 11:
+                problems.append(f'scene 1: "okane.stack" row {r_i} ({r_txt!r}) must be 1–11 chars so giant 108–132px type fits')
+    if _count_okane_callouts(sc0) < 1:
+        problems.append('scene 1: "okane" requires a red "circle" or "arrow" callout at 0.0s pointing directly at the key detail')
+
+    # 2. Scene 2 (~4.9s): jump straight into 第3位 / 第4位 / 1つ目 / ① without filler preamble
+    if len(scenes) >= 2:
+        sc1_lines = scenes[1].get("lines") or []
+        if sc1_lines:
+            s1_l0 = sc1_lines[0]
+            s1_txt = (s1_l0 if isinstance(s1_l0, str) else (s1_l0.get("text") or "")).strip()
+            if not OKANE_DIRECT_BODY_RE.search(s1_txt):
+                problems.append('scene 2, line 1: "okane" must jump straight into the first item at ~4.9s (start with 第3位 / 第4位 / 1つ目 / ① / 実はこの / 結論から)')
+
+    # 3. Conversational spoken tone (~だよ / ~注意して / ~確認してね) & ban stiff preachy endings / funeral Satie BGM
+    spoken_hits = 0
+    for sc_num, sc in enumerate(scenes, 1):
+        for ln_num, ln in enumerate(sc.get("lines") or [], 1):
+            txt = (ln if isinstance(ln, str) else (ln.get("text") or "")).strip()
+            if any(m in txt for m in OKANE_SPOKEN_MARKERS):
+                spoken_hits += 1
+            for stiff in OKANE_STIFF_ENDINGS:
+                if stiff in txt:
+                    problems.append(f'scene {sc_num}, line {ln_num}: "okane" bans stiff textbook phrasing {stiff!r} (use conversational 〜だよ / 〜確認してね)')
+    if spoken_hits < 2:
+        problems.append('"okane" requires conversational @ensutoking spoken phrasing (at least 2 lines using 〜だよ / 〜注意して / 〜気をつけて / 〜確認してね)')
+
+    searches = data.get("searches") or []
+    music = data.get("music")
+    if isinstance(music, dict) and isinstance(music.get("pick"), str):
+        m = PICK.match(music["pick"])
+        if m and int(m[1]) <= len(searches):
+            mq = searches[int(m[1]) - 1].lower()
+            if "satie-gymnopedie" in mq or "satie-gnossienne" in mq:
+                problems.append('"okane" bans melancholic war/funeral Satie piano BGM (use brisk lifehack BGM such as fluffing-a-duck at low volume 0.16–0.22 or upbeat Commons BGM)')
+
+    # 4. Render-stage rapid cut & callout density gates
+    if data.get("stage") == "render":
+        all_picks = [p for sc in scenes for p in picks_of(sc)]
+        if len(all_picks) < 16:
+            problems.append(f'"okane" at stage "render" requires at least 16 rapid visual cuts (~2.8–3.5s/cut), got {len(all_picks)}')
+        total_callouts = sum(_count_okane_callouts(sc) for sc in scenes)
+        if total_callouts < 3:
+            problems.append(f'"okane" at stage "render" requires red circle/arrow callouts on at least 3 key evidence shots, got {total_callouts}')
     return problems
 
 
