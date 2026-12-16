@@ -3655,6 +3655,9 @@ class Scene:
                 for y in (self.top - 2, self.top + self.height):
                     draw.rectangle((0, y, W, y + 1), fill=BAND_GOLD)
             else:
+                if style.talk == "2ch":
+                    picture = ImageEnhance.Color(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.06)).enhance(1.14)
+                    picture = picture.filter(ImageFilter.UnsharpMask(radius=1.0, percent=85, threshold=3))
                 frame.paste(picture, (0, self.top))
                 if style.talk:
                     board_frame().keep_picture(picture)

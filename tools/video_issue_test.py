@@ -317,7 +317,53 @@ def main():
              ],
          }),
          "jinja_problems enforces Shinto seal, 0.0s quote hook + moving B-roll, NHK readings (手水舎->ちょうずや), countdown 第1位, flute/non-Satie BGM, and >=40% video"),
+        # Channel 12 2ch Kiểu 1 family revenge drama gates (style+seal lock, twoch_problems & talk.role_chip_of)
+        (stops(story("x", style="2ch"), 12, name="2026-12-16-x")
+         and stops(story("x", style="magazine", kicker="2chスカッと"), 12, name="2026-12-16-x")
+         and not stops(story("x", style="2ch", kicker="2chスカッと"), 12, name="2026-12-16-x")
+         and not stops(story("x", style="2ch", kicker="遺産相続スカッと"), 12, name="2026-12-16-x"),
+         "from 16/12/2026 onwards channel 12 locks strictly to style 2ch + 2chスカッと / 家族の修羅場 / 遺産相続スカッと seal"),
+        (any("0:01" in p for p in custom.twoch_problems({
+             "style": "2ch", "kicker": "2chスカッと", "masthead": "実家を奪った兄の末路",
+             "scenes": [
+                 {"lines": ["6年間も田舎で父を一人で介護した私に、葬儀の翌日、一度も見舞いに来なかった兄夫婦が言い放った一言で立場が完全に逆転しました。"]},
+                 {"lines": [{"text": "長男の俺が全部継ぐ！", "who": "兄"}, {"text": "当然よ！", "who": "兄嫁"}, {"text": "じゃあどうぞ！", "who": "イッチ", "strong": True}]},
+             ],
+         }))
+         and any("<= 62 chars" in p for p in custom.twoch_problems({
+             "style": "2ch", "kicker": "2chスカッと", "masthead": "実家を奪った兄の末路",
+             "scenes": [
+                 {"lines": [{"text": "俺は長男だぞ！父さんの広い屋敷と山の土地は全部俺が相続する！お前には古い仏壇だけやるから、さっさと書類に実印を押して出て行け！", "who": "兄"}]},
+                 {"lines": [{"text": "当然でしょ！", "who": "兄嫁"}, {"text": "分かりました！", "who": "イッチ", "strong": True}]},
+             ],
+         }))
+         and any("satie" in p.lower() for p in custom.twoch_problems({
+             "style": "2ch", "kicker": "2chスカッと", "masthead": "実家を奪った兄の末路",
+             "searches": ["music:file:stories/media/music/satie-gymnopedie-3.mp3"],
+             "music": {"pick": "1-1", "volume": 0.5},
+             "scenes": [{"lines": [{"text": "俺が全部継ぐ！", "who": "兄"}, {"text": "当然よ！", "who": "兄嫁"}, {"text": "じゃあどうぞ！", "who": "イッチ", "strong": True}]}],
+         }))
+         and any("13 distinct" in p for p in custom.twoch_problems({
+             "style": "2ch", "kicker": "2chスカッと", "masthead": "実家を奪った兄の末路", "stage": "render",
+             "scenes": [{"photo": [{"pick": "1-1"}], "lines": [{"text": "俺が全部継ぐ！", "who": "兄"}, {"text": "当然よ！", "who": "兄嫁"}, {"text": "どうぞ！", "who": "イッチ", "strong": True}]}],
+         }))
+         and not custom.twoch_problems({
+             "style": "2ch", "kicker": "2chスカッと", "masthead": "「妹には仏壇だけｗ」と奪った兄の末路", "stage": "script",
+             "fx": {"enhance": True},
+             "scenes": [
+                 {"lines": [{"text": "父の葬儀直後、兄が怒鳴りました。"}, {"text": "長男の俺が実家は全部継ぐ！お前には仏壇だけやるｗ", "who": "兄"}]},
+                 {"lines": [{"text": "東京の私たちは忙しいの、1円も要求しないでよ！", "who": "兄嫁"}, {"text": "分かりました、解体費450万円の空き家ごとどうぞ！", "who": "イッチ", "strong": True}]},
+             ],
+         }),
+         "twoch_problems enforces 2ch seal, <=38-char or direct-villain 0:01 hook, <=68-char crisp bubbles, >=3 roles + strong comeback, non-Satie BGM, and >=13 panels at render"),
     ])
+    from news import talk as talk_mod
+    checks.append((
+        talk_mod.role_chip_of("兄嫁", False)[0] == "義理の親族"
+        and talk_mod.role_chip_of("兄", False)[0] == "親族"
+        and talk_mod.role_chip_of("イッチ", True)[0] == "大逆転",
+        "talk.role_chip_of distinguishes 兄嫁 vs 兄 cleanly without duplicate who[:1] badge bug"
+    ))
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")

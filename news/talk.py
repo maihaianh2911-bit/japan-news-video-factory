@@ -26,12 +26,13 @@ LEADS = ("スレ主", "イッチ", "投稿者", "主", "1")          # the names
 CROWD = ("スレ民", "名無し", "名無しさん", "住民", "コメント")   # the others on the board, all in one quiet colour
 PALETTE = ("#c62828", "#2e7d32", "#6a1b9a", "#ef6c00", "#00838f", "#5d4037", "#ad1457")
 LEAD_BLUE, CROWD_GREY = "#1565c0", "#546e7a"
-SLIDE, FADE = 0.35, 0.22        # seconds: the board moving up for a new post, the post coming in
+SLIDE, FADE = 0.35, 0.18        # seconds: the board moving up for a new post, the post coming in
 EDGE = 84                       # pixels: the older posts fade into the board at its top once it has moved up
 OPENING = 0.12                  # seconds: what starts before this opens the video and is drawn whole at once
-X, PANEL_W, FOOT = 40, 1000, 1535    # the board: its left edge, its width, its foot
-CAPTION_Y, CAPTION_SIZE = 1628, 62   # the narrator's rows under the board
-PICTURE = (355, 695)                 # "2ch" Kieu 1 with pictures: large upper Irasutoya stage (top, height)
+X, PANEL_W, FOOT = 40, 1000, 1535    # the legacy scrolling board: its left edge, its width, its foot
+PIC_STAGE_FOOT, PIC_PANEL_FOOT = 1190, 1736   # Kiểu 1 2ch: large 4:3 upper stage + spacious lower dialogue card
+CAPTION_Y, CAPTION_SIZE = 1628, 62   # the narrator's rows under the legacy scrolling board
+PICTURE = (355, 695)                 # fallback tuple before setup() computes exact title_foot
 
 LOOKS = {
     "bbs": dict(page=("#fff3d4", "#ffdce8", "#d9ecff"), title="#141414", title_edge="#ffffff", mark="#e0262c",
@@ -39,7 +40,7 @@ LOOKS = {
                 lead="#d8262c", rule="#d9d2bf", now="#ffffff", now_edge="#ff8a00", reply="#1565c0",
                 caption="#141414", caption_edge="#ffffff", body=58),
     "2ch": dict(page=("#13213a", "#0c1526", "#0a111f"), title="#ffffff", title_edge="#050a14", mark="#ffd84a",
-                bar="#c62828", bar_text="#ffffff", board="#efe9da", edge="#28374f", ink="#161616", name="#1d8a3c",
+                bar="#c62828", bar_text="#ffffff", board="#f6f1e3", edge="#28374f", ink="#141414", name="#1d8a3c",
                 lead=LEAD_BLUE, rule="#d5cdb8", now="#ffffff", now_edge="#ffb300", reply="#1565c0",
                 caption="#ffffff", caption_edge="#050a14", body=56),
 }
@@ -65,7 +66,7 @@ class Board:
     pictures: bool = False
     area: tuple = (0, 0, 0, 0)      # where the posts stand: left, top, width, height
     posts: list = field(default_factory=list)
-    cues: list = field(default_factory=list)   # per caption: (the whole line, True when the line is all on the board)
+    cues: list = field(default_factory=list)   # per caption: (the whole line, True when on board, line_start)
     last: object = None             # the last picture shown ("2ch": a scene without one keeps it)
 
 
@@ -76,7 +77,21 @@ def look():
     return LOOKS[BOARD.kind]
 
 
+@lru_cache(maxsize=64)
+def _rounded_2ch_face(size):
+    from pathlib import Path
+    from PIL import ImageFont
+    root = Path(__file__).resolve().parent.parent
+    for candidate in ("fonts/MPLUSRounded1c-ExtraBold.ttf", "fonts/MPLUS1p-Black.ttf"):
+        p = root / candidate
+        if p.exists():
+            return ImageFont.truetype(str(p), size)
+    return R.face_of("Sans", size, True)
+
+
 def face(size):
+    if BOARD.kind == "2ch":
+        return _rounded_2ch_face(size)
     return R.face_of("Sans", size, True)
 
 
@@ -128,12 +143,16 @@ def setup(release, pictures):
     BOARD = Board(kind=kind, pictures=bool(pictures) and kind == "2ch")
     title_foot = title_block(release)[1]
     window = PICTURE
-    if BOARD.pictures:   # the window starts under the title, however many rows it has; its foot and the board stay
-        start = max(PICTURE[0], title_foot + 20)
-        window = (start, PICTURE[0] + PICTURE[1] - start)
-    top = (PICTURE[0] + PICTURE[1] + 20) if BOARD.pictures else title_foot + 24
+    if BOARD.pictures:   # Kiểu 1: flush 4:3 stage under the crimson title rule + spacious lower dialogue card
+        win_top = title_foot + 6
+        window = (win_top, PIC_STAGE_FOOT - win_top)
+        top = PIC_STAGE_FOOT + 18
+        panel_foot = PIC_PANEL_FOOT
+    else:
+        top = title_foot + 24
+        panel_foot = FOOT
     head = 86 if kind == "bbs" else 0   # the green bar of the board
-    BOARD.area = (X + 14, top + head + 12, PANEL_W - 28, FOOT - top - head - 24)
+    BOARD.area = (X + 14, top + head + 12, PANEL_W - 28, panel_foot - top - head - 24)
     R.BOXES["talk"] = window
     page.cache_clear()
     card.cache_clear()
@@ -168,9 +187,11 @@ def prepare(beats, release, captions, intervals):
         for index, line in enumerate(beat.lines):
             info = beat.posts[index] if beat.posts else None
             whole = bool(info) and words_of(line, info)[1]
-            BOARD.cues += [(line, whole)] * len(lines[scene, index][0])
+            chunks, cues = lines[scene, index]
+            line_start = cues[0].start if (matched and cues) else times(scene, index, 0)
+            BOARD.cues += [(line, whole, line_start)] * len(chunks)
     if not matched:
-        BOARD.cues = [("", False)] * len(captions)
+        BOARD.cues = [("", False, 0.0)] * len(captions)
 
 
 def prepare_stills(beats, release):
@@ -189,8 +210,8 @@ def title_rows(release):
     title = (release.masthead or "").strip()
     if not title:
         return [], 0
-    largest = 92 if BOARD.kind == "bbs" else 76
-    return fit(title, 980, largest, 3 if BOARD.kind == "bbs" else 2, 50)
+    largest = 92 if BOARD.kind == "bbs" else (72 if BOARD.pictures else 76)
+    return fit(title, 1000 if BOARD.pictures else 980, largest, 3 if BOARD.kind == "bbs" else 2, 48)
 
 
 def title_block(release):
@@ -198,6 +219,8 @@ def title_block(release):
     rows, size = title_rows(release)
     if BOARD.kind == "bbs":
         return 150, 150 + (len(rows) * (size + 22) + 20 if rows else 0)
+    if BOARD.pictures:
+        return 122, 122 + 74 + (len(rows) * (size + 14) + 18 if rows else 10)
     return 130, 130 + 86 + (len(rows) * (size + 18) + 26 if rows else 10)   # the tag, then the title
 
 
@@ -235,27 +258,31 @@ def page(masthead, kicker):
     rows, size = title_rows(named)
     top, foot = title_block(named)
     if BOARD.kind == "2ch":
-        draw.rectangle((0, top - 20, R.W, foot), fill="#0a111f")
+        draw.rectangle((0, 0 if BOARD.pictures else top - 20, R.W, foot), fill="#0a111f")
         draw.rectangle((0, foot, R.W, foot + 6), fill=colours["bar"])
-        tag = kicker or "2ch"
-        tag_face = face(44)
-        width = round(tag_face.getlength(tag)) + 56
-        draw.rounded_rectangle((R.W // 2 - width // 2, top, R.W // 2 + width // 2, top + 66), radius=10, fill=colours["bar"])
-        draw.text((R.W // 2, top + 33), tag, font=tag_face, fill=colours["bar_text"], anchor="mm")
-        y = top + 86
-        step = size + 18
+        tag = kicker or "2chスカッと"
+        tag_face = face(40 if BOARD.pictures else 44)
+        tag_h = 58 if BOARD.pictures else 66
+        width = round(tag_face.getlength(tag)) + 52
+        draw.rounded_rectangle((R.W // 2 - width // 2, top, R.W // 2 + width // 2, top + tag_h), radius=10, fill=colours["bar"])
+        draw.text((R.W // 2, top + tag_h // 2), tag, font=tag_face, fill=colours["bar_text"], anchor="mm")
+        y = top + (74 if BOARD.pictures else 86)
+        step = size + (14 if BOARD.pictures else 18)
     else:
         y, step = top, size + 22
     for row in rows:
         font = face(size)
         marked_row(draw, R.W / 2 - font.getlength(row) / 2, y, row, font, colours["title"], colours["mark"],
-                   colours["title_edge"], 10 if BOARD.kind == "bbs" else 6)
+                   colours["title_edge"], 10 if BOARD.kind == "bbs" else 7)
         y += step
+    if BOARD.pictures:
+        draw.rectangle((0, PIC_STAGE_FOOT, R.W, PIC_STAGE_FOOT + 5), fill="#ffb300")
     left, area_top, width, height = BOARD.area
-    panel = (X, area_top - 12 - (86 if BOARD.kind == "bbs" else 0), X + PANEL_W, FOOT)
+    panel_foot = PIC_PANEL_FOOT if BOARD.pictures else FOOT
+    panel = (X, area_top - 12 - (86 if BOARD.kind == "bbs" else 0), X + PANEL_W, panel_foot)
     shadow = Image.new("RGBA", (R.W, R.H), (0, 0, 0, 0))
     ImageDraw.Draw(shadow).rounded_rectangle((panel[0] + 4, panel[1] + 10, panel[2] + 4, panel[3] + 12), radius=30,
-                                             fill=(0, 0, 0, 90))
+                                             fill=(0, 0, 0, 120 if BOARD.pictures else 90))
     shadow = shadow.filter(ImageFilter.GaussianBlur(14))
     image.paste(shadow, (0, 0), shadow)
     draw = ImageDraw.Draw(image)
@@ -277,6 +304,32 @@ def rows_of(post, size, width):
     return R.wrap_lines(post.words, width, face(size))
 
 
+def role_chip_of(who: str, strong: bool = False, tag: str = "") -> tuple[str, str, str]:
+    """(label, bg_hex, fg_hex) contextual role badge next to the speaker name on 2ch cards (replaces buggy who[:1])."""
+    if tag:
+        return tag, "#28374f", "#ffffff"
+    if strong:
+        return "大逆転", "#d8262c", "#fff59d"
+    w = (who or "").strip()
+    if w in ("イッチ", "投稿者", "主"):
+        return "スレ主", "#e3f2fd", "#0d47a1"
+    if w == "スレ主":
+        return "", "", ""
+    if any(k in w for k in ("スレ民", "名無し", "住民", "コメント")):
+        return "ネットの声", "#eceff1", "#37474f"
+    if any(k in w for k in ("義母", "姑", "トメ", "義父")):
+        return "義実家", "#ffebee", "#b71c1c"
+    if any(k in w for k in ("兄嫁", "義姉", "義妹")):
+        return "義理の親族", "#f3e5f5", "#4a148c"
+    if any(k in w for k in ("兄", "長男", "姉", "弟")):
+        return "親族", "#fbe9e7", "#bf360c"
+    if any(k in w for k in ("夫", "旦那")):
+        return "夫", "" if w == "夫" else "#e8f5e9", "#1b5e20"
+    if any(k in w for k in ("私", "妹", "嫁", "妻", "娘")):
+        return "相談者", "#e3f2fd", "#0d47a1"
+    return "", "", ""
+
+
 @lru_cache(maxsize=512)
 def card(number, now):
     """Post `number` as it stands on the board; `now`: the newest post, in a bright box."""
@@ -284,50 +337,68 @@ def card(number, now):
     colours = look()
     width = BOARD.area[2]
     two = BOARD.kind == "2ch"
-    pad, head, text_left = 26, 74, 30
-    inner = width - text_left - 30
-    size = colours["body"]
+    kieu1 = two and BOARD.pictures
+    pad = 30 if kieu1 else 26
+    head = 80 if kieu1 else 74
+    text_left = 34 if kieu1 else 30
+    inner = width - text_left - (34 if kieu1 else 30)
+    size = 62 if kieu1 else colours["body"]
     while True:   # the type gets smaller until the post fits the board
         rows = rows_of(post, size, inner)
-        step = size + 20
-        height = pad + head + (step - 6 if post.reply else 0) + step * len(rows) - 20 + pad
-        if height <= BOARD.area[3] - 8 or size <= 40:
+        step = size + (22 if kieu1 else 20)
+        height = pad + head + (step - 6 if post.reply else 0) + step * len(rows) - (22 if kieu1 else 20) + pad
+        if height <= BOARD.area[3] - 8 or size <= (44 if kieu1 else 40):
             break
         size -= 2
     image = Image.new("RGBA", (width, height), (0, 0, 0, 0))
     draw = ImageDraw.Draw(image)
     if now:
-        draw.rounded_rectangle((0, 0, width - 1, height - 1), radius=22, fill=colours["now"],
-                               outline=colours["now_edge"], width=6)
+        card_bg = "#fff5f3" if (kieu1 and post.strong) else colours["now"]
+        card_edge = "#d8262c" if (kieu1 and post.strong) else colours["now_edge"]
+        draw.rounded_rectangle((0, 0, width - 1, height - 1), radius=22, fill=card_bg,
+                               outline=card_edge, width=7 if (kieu1 and post.strong) else 6)
+        if kieu1:
+            draw.rounded_rectangle((10, 14, 20, height - 15), radius=5,
+                                   fill="#d8262c" if post.strong else post.colour)
     else:
         draw.rectangle((24, height - 3, width - 24, height - 1), fill=colours["rule"])
     y = pad
-    if two:   # a round mark with the first character of the name, then the name on a plate of the same colour
-        draw.ellipse((text_left, y - 4, text_left + 64, y + 60), fill=post.colour)
-        draw.text((text_left + 32, y + 27), post.who[:1], font=face(40), fill="#ffffff", anchor="mm")
-        name_face = face(42)
-        plate = round(name_face.getlength(post.who)) + 40
-        draw.rounded_rectangle((text_left + 80, y, text_left + 80 + plate, y + 56), radius=12, fill=post.colour)
-        draw.text((text_left + 100, y + 28), post.who, font=name_face, fill="#ffffff", anchor="lm")
-        after = text_left + 80 + plate + 16
-        draw.text((width - 34, y + 28), f"{post.number}", font=face(34), fill="#9a927e", anchor="rm")
+    chip_handled = False
+    if two:   # clean full-name speaker pill + contextual role chip (never duplicate who[:1] like '兄 兄嫁' or '兄 兄')
+        name_face = face(44 if kieu1 else 42)
+        plate_h = 58 if kieu1 else 56
+        plate = round(name_face.getlength(post.who)) + 48
+        pill_x = text_left + (6 if kieu1 else 0)
+        draw.rounded_rectangle((pill_x, y, pill_x + plate, y + plate_h), radius=14, fill=post.colour)
+        draw.text((pill_x + plate // 2, y + plate_h // 2), post.who, font=name_face, fill="#ffffff", anchor="mm")
+        after = pill_x + plate + 16
+        chip_txt, chip_bg, chip_fg = role_chip_of(post.who, post.strong, post.tag)
+        if chip_txt and chip_bg:
+            c_face = face(34)
+            cw = round(c_face.getlength(chip_txt)) + 30
+            draw.rounded_rectangle((after, y + 5, after + cw, y + plate_h - 5), radius=11, fill=chip_bg)
+            draw.text((after + cw // 2, y + plate_h // 2), chip_txt, font=c_face, fill=chip_fg, anchor="mm")
+        chip_handled = True
+        draw.text((width - 34, y + plate_h // 2), f"#{post.number}" if kieu1 else f"{post.number}",
+                  font=face(34), fill="#8d8573", anchor="rm")
     else:   # 「3：名無しさん」, the thread starter in red
         name = f"{post.number}：{post.who}"
         name_face = face(46)
         draw.text((text_left, y + 28), name, font=name_face, fill=post.colour, anchor="lm")
         after = text_left + round(name_face.getlength(name)) + 20
-    if post.tag:
+    if post.tag and not chip_handled:
         tag_face = face(34)
         plate = round(tag_face.getlength(post.tag)) + 28
-        draw.rounded_rectangle((after, y + 4, after + plate, y + 52), radius=10, fill=colours["mark"] if not two else "#28374f")
+        draw.rounded_rectangle((after, y + 4, after + plate, y + 52), radius=10, fill=colours["mark"])
         draw.text((after + plate / 2, y + 28), post.tag, font=tag_face, fill="#ffffff", anchor="mm")
     y += head
     if post.reply:
-        draw.text((text_left, y), f"＞＞{post.reply}", font=face(size - 8), fill=colours["reply"])
+        draw.text((text_left + (6 if kieu1 else 0), y), f"＞＞{post.reply}", font=face(size - 8), fill=colours["reply"])
         y += step - 6
+    tx = text_left + (6 if kieu1 else 0)
     for row in rows:
-        ink = colours["lead"] if post.strong and not two else "#d8262c" if post.strong else colours["ink"]
-        marked_row(draw, text_left, y, row, face(size), ink, ink if post.strong else "#d8262c")
+        ink = colours["lead"] if post.strong and not two else "#c61c22" if post.strong else colours["ink"]
+        marked_row(draw, tx, y, row, face(size), ink, ink if post.strong else "#d8262c")
         y += step
     return image
 
@@ -394,9 +465,14 @@ def draw_board(frame, moment):
         layer = Image.new("RGB", (width, height), look()["board"])
         picture = card(newest.number, True)
         if age < FADE and newest.start > 0:
-            picture = R.faded(picture, R.ease(age / FADE))
-        y = max(4, (height - picture.height) // 2)
-        layer.paste(picture, (0, y), picture)
+            t = R.ease(age / FADE)
+            scale = 0.96 + 0.04 * t
+            sw, sh = max(2, round(picture.width * scale)), max(2, round(picture.height * scale))
+            picture = R.faded(picture.resize((sw, sh), Image.Resampling.BICUBIC), min(1.0, 0.35 + 0.65 * t))
+            px, py = (width - sw) // 2, max(4, (height - sh) // 2)
+        else:
+            px, py = 0, max(4, (height - picture.height) // 2)
+        layer.paste(picture, (px, py), picture)
         frame.paste(layer, (left, top))
         return len(shown)
     slide = R.ease(age / SLIDE) if age < SLIDE else 1.0
@@ -416,12 +492,12 @@ def draw_board(frame, moment):
     return len(shown)
 
 
-def draw_hook(frame, line, age, moment=1.0):
+def draw_hook(frame, line, age, started_at=0.0):
     """Before the first post (or narrator closing card on Kieu 1 2ch): the narrator's line big on the empty board."""
     left, top, width, height = BOARD.area
-    for size in range(74, 41, -2):   # the largest type whose rows stand inside the board
-        rows = R.wrap_lines(line, width - 72, face(size))
-        if len(rows) <= 6 and (size + 22) * len(rows) <= height - 32:
+    for size in range(74, 43, -2):   # the largest type whose rows stand inside the board
+        rows = R.wrap_lines(line, width - 64, face(size))
+        if len(rows) <= 6 and (size + 22) * len(rows) <= height - 28:
             break
     step = size + 22
     y = top + (height - step * len(rows)) // 2
@@ -431,7 +507,8 @@ def draw_hook(frame, line, age, moment=1.0):
         font = face(size)
         marked_row(draw, R.W / 2 - font.getlength(row) / 2, y, row, font, look()["ink"], "#d8262c")
         y += step
-    amount = R.ease(age / 0.25) if age < 0.25 and moment - age > OPENING else 1.0
+    # Opening narrator line (started_at <= OPENING) stays 100% solid across ALL caption chunks (never blinks mid-line!)
+    amount = 1.0 if (started_at <= OPENING or age >= 0.22) else R.ease(max(0.0, age) / 0.22)
     layer = R.faded(layer, amount) if amount < 1 else layer
     frame.paste(layer, (0, 0), layer)
 
@@ -452,19 +529,21 @@ def draw_caption(frame, caption, age):
     frame.paste(layer, (0, CAPTION_Y - layer.height // 2), layer)
 
 
-def draw(frame, moment, caption=None, age=1.0, line="", whole=False):
+def draw(frame, moment, caption=None, age=1.0, line="", whole=False, line_start=None):
     """The board at `moment`, and the caption being read when its line is the narrator's."""
+    line_age = (moment - line_start) if line_start is not None else age
+    started_at = line_start if line_start is not None else max(0.0, moment - age)
     if BOARD.kind == "2ch" and BOARD.pictures and not whole and caption:
         # Kieu 1 narrator line (intro or ending): clear the dialogue box and show the narrator's big card cleanly!
         left, top, width, height = BOARD.area
         frame.paste(Image.new("RGB", (width, height), look()["board"]), (left, top))
-        draw_hook(frame, line or caption.replace("\n", ""), age, moment)
+        draw_hook(frame, line or caption.replace("\n", ""), line_age, started_at)
         return
     count = draw_board(frame, moment)
     if whole or not caption:
         return
     if not count and line:
-        draw_hook(frame, line, age, moment)
+        draw_hook(frame, line, line_age, started_at)
     else:
         draw_caption(frame, caption, age)
 

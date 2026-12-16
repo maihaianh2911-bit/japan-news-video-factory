@@ -490,6 +490,7 @@ def validate(data, name=None):
         problems += edo_problems(data)
         problems += shoku_problems(data)
         problems += jinja_problems(data)
+        problems += twoch_problems(data)
         problems += chiri_problems(data)
     return problems
 
@@ -528,6 +529,7 @@ JINJA_NHK_READINGS = {
     "大祓": ("おおはらえ",),
     "玉串": ("たまぐし",),
 }
+TWOCH_SEALS = {"2chスカッと", "家族の修羅場", "遺産相続スカッと"}
 FIGURE_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*(万円|億円|円|万人|千人|百人|人|年間|か年|年|歳|か月|ヶ月|カ月|時間|キロ|km|倍|%|％)")
 
 
@@ -1114,6 +1116,79 @@ def jinja_problems(data):
         vid_count = sum(1 for p in all_picks if is_vid_pick(p))
         if all_picks and vid_count / len(all_picks) < 0.40:
             problems.append(f'"jinja" at stage "render" requires >= 40% moving .mp4 shrine B-roll clips, got {vid_count}/{len(all_picks)}')
+    return problems
+
+
+def twoch_problems(data):
+    """Channel 12 ('style': '2ch') Kiểu 1 family/inheritance revenge drama gates (anti-0:01 drop-off & big-bubble pacing)."""
+    if data.get("style") != "2ch":
+        return []
+    problems = []
+    kicker = (data.get("kicker") or "").strip()
+    if kicker not in TWOCH_SEALS:
+        problems.append(f'"2ch" requires crimson seal "kicker" in {sorted(TWOCH_SEALS)!r} (e.g. "2chスカッと"), got {data.get("kicker")!r}')
+
+    masthead = (data.get("masthead") or "").strip()
+    if not masthead or len(masthead.replace("\n", "")) > 34:
+        problems.append('"2ch" requires a punchy 1–2 row "masthead" (1–34 non-newline chars) at the top of the frame')
+
+    fx = data.get("fx") if isinstance(data.get("fx"), dict) else {}
+    if fx.get("enhance") is False:
+        problems.append('"2ch" must not set "fx.enhance": false (keep character & Japanese home illustrations bright and vivid)')
+
+    scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
+    if not scenes:
+        return problems
+
+    # 1. Anti-0:01 drop-off: open directly with villain dialogue ("who") OR a crisp <=38-char setup immediately followed by dialogue
+    all_lines = [(sc_i, ln_i, ln) for sc_i, sc in enumerate(scenes, 1) for ln_i, ln in enumerate(sc.get("lines") or [], 1)]
+    if all_lines:
+        _, _, first_ln = all_lines[0]
+        first_who = (first_ln.get("who") or "").strip() if isinstance(first_ln, dict) else ""
+        first_txt = (first_ln if isinstance(first_ln, str) else (first_ln.get("text") or "")).replace("\n", "").strip()
+        if not first_who:
+            if len(first_txt) > 38:
+                problems.append(f'scene 1, line 1: "2ch" opening narrator setup is {len(first_txt)} chars (must be <= 38 chars '
+                                f'or open directly at 0.0s with villain dialogue "who" to break the 0:01 drop-off)')
+            if len(all_lines) >= 2:
+                _, _, second_ln = all_lines[1]
+                second_who = (second_ln.get("who") or "").strip() if isinstance(second_ln, dict) else ""
+                if not second_who:
+                    problems.append('scene 1: "2ch" allows at most 1 short narrator setup line before character dialogue ("who") begins')
+
+    # 2. Crisp <=68-char single-speaker cards (2–3 rows of 56–62px type), >=3 roles, and >=1 "strong": true comeback
+    roles = set()
+    has_strong = False
+    for sc_i, ln_i, ln in all_lines:
+        if isinstance(ln, dict) and (ln.get("who") or "").strip():
+            w = ln["who"].strip()
+            roles.add(w)
+            if ln.get("strong"):
+                has_strong = True
+            t_str = (ln.get("text") or "").replace("\n", "").strip()
+            if len(t_str) > 62:
+                problems.append(f'scene {sc_i}, line {ln_i} ({w}): dialogue is {len(t_str)} chars (must be <= 62 chars '
+                                f'so Kiểu 1 card stays big at 56–62px; split long speeches into 2 rapid turns)')
+    if len(roles) < 3:
+        problems.append(f'"2ch" requires at least 3 distinct speaking roles ("who") for multi-voice drama, got {sorted(roles)}')
+    if not has_strong:
+        problems.append('"2ch" requires at least 1 karmic-comeback line marked "strong": true ("大逆転" crimson highlight card)')
+
+    # 3. Ban funeral Satie piano BGM on fast-paced 2chスカッと family revenge stories
+    searches = data.get("searches") or []
+    music = data.get("music")
+    if isinstance(music, dict) and isinstance(music.get("pick"), str):
+        m = PICK.match(music["pick"])
+        if m and int(m[1]) <= len(searches):
+            mq = searches[int(m[1]) - 1].lower()
+            if "satie-gymnopedie" in mq or "satie-gnossienne" in mq:
+                problems.append('"2ch" bans slow funeral Satie piano BGM on 2chスカッと dramas (use brisk/quirky BGM such as fluffing-a-duck.mp3 at low volume 0.18–0.24)')
+
+    # 4. Render-stage >=13 rapid character expression panels (~4.0–4.8s/panel)
+    if data.get("stage") == "render":
+        all_picks = [p for sc in scenes for p in picks_of(sc)]
+        if len(all_picks) < 13:
+            problems.append(f'"2ch" at stage "render" requires at least 13 distinct Irasutoya/character expression panels (~4.2s/panel), got {len(all_picks)}')
     return problems
 
 

@@ -133,7 +133,7 @@ Truyện bảng tin `2ch` gia đình – điều dưỡng cha mẹ già – th�
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 14/12/2026 | 回復した義母が放った一言で家族の運命がひっくり返りました | Nàng dâu một mình chăm mẹ chồng liệt giường 8 năm bị mẹ chồng và chồng phủi ơn đuổi ra khỏi nhà, lật kèo vì căn nhà đang ở đứng tên bố đẻ nàng dâu | #222 | `2026-12-14-2ch-gibo-meigi` |
-| 15/12/2026 | 父の葬儀直後に「長男の俺が実家と土地を全部継ぐ！介護した妹には仏壇だけやるｗ」と奪った兄の末路 | Truyện 2ch Kiểu 1 có tranh nhân vật & lồng tiếng nam nữ: vợ chồng anh cả bỏ mặc bố già 10 năm nhưng đòi chiếm trọn căn nhà cũ ở quê, em gái vui vẻ sang tên nhường luôn phí phá dỡ 350 vạn yên cùng thuế đất trống tăng gấp 6 lần còn mình nhận tiền bảo hiểm | #241 | `2026-12-15-2ch-ani-furusato-souzoku` |
+| 15/12/2026 | 父の葬儀直後に「長男の俺が実家と土地を全部継ぐ！介護した妹には仏壇だけやるｗ」と奪った兄の末路 | Truyện 2ch Kiểu 1 có tranh nhân vật & lồng tiếng nam nữ: vợ chồng anh cả bỏ mặc bố già 6 năm nhưng đòi chiếm trọn căn nhà cũ ở quê, em gái vui vẻ sang tên nhường luôn phí phá dỡ 450 vạn yên cùng thuế đất trống tăng gấp 6 lần còn mình nhận tiền bảo hiểm 2000 vạn yên | #241 | `2026-12-15-2ch-ani-furusato-souzoku` |
 
 ### Kênh 13 — Tâm lý người trưởng thành (từ 14/12/2026; nâng cấp chuẩn `@tosi_hitomote` ngày 15/12/2026) (2 video)
 

@@ -71,19 +71,42 @@ def spoken(line):
     return line if isinstance(line, str) else line.get("say") or line["text"]
 
 
-def engine_speaker():
-    """The id of 青山龍星 (ノーマル) in the voice engine of the session, or None when no engine answers."""
+def engine_voices():
+    """All speakers from the session's VOICEVOX engine, or None when no engine answers."""
     try:
         with urllib.request.urlopen(ENGINE + "/speakers", timeout=3) as answer:
-            voices = json.load(answer)
+            return json.load(answer)
     except (OSError, ValueError):
         return None
+
+
+def speaker_id_in(voices, name=DEFAULT_VOICE, wanted="ノーマル"):
+    if not voices:
+        return None
     for voice in voices:
-        if voice.get("name") == DEFAULT_VOICE:
-            for style in voice.get("styles") or []:
-                if style.get("name") == "ノーマル":
-                    return style["id"]
+        if voice.get("name") == name:
+            styles = voice.get("styles") or []
+            for st in styles:
+                if st.get("name") == wanted:
+                    return st["id"]
+            if styles:
+                return styles[0]["id"]
     return None
+
+
+def engine_speaker():
+    """The id of 青山龍星 (ノーマル) in the voice engine of the session, or None when no engine answers."""
+    return speaker_id_in(engine_voices(), DEFAULT_VOICE, "ノーマル")
+
+
+ROLE_PACE_FACTOR = {
+    "青山龍星": 1.00,
+    "四国めたん": 1.11,
+    "No.7": 1.12,
+    "冥鳴ひまり": 1.08,
+    "玄野武宏": 0.99,
+    "剣崎雌雄": 1.00,
+}
 
 
 def engine_seconds(text, speaker, speed):
@@ -107,9 +130,9 @@ def engine_seconds(text, speaker, speed):
 
 
 def picture_lengths(scenes, starts, end, real):
-    """"xpost" (channel 13): how long every picture stays, from the line it pops in with to the next picture; a
+    """"xpost" / "2ch": how long every picture stays, from the line it pops in with to the next picture; a
     picture over 5 s is named before the render (owner, 12/12/2026, of #204, where three stood 5.4–6.1 s: every
-    picture at most 5 s). The same rule as the frame (news/xpost.py): a picture comes in as the voice reaches its
+    picture at most 5 s). The same rule as the frame: a picture comes in as the voice reaches its
     line ("line", or the lines of the scene shared in order), and stays until the next one comes."""
     which = 1 if real else 0
     shown = []
@@ -144,12 +167,17 @@ def main(path):
         import pyopenjtalk
     except ImportError:
         sys.exit("pip install pyopenjtalk   (the dictionary of the voice engine; then run this again)")
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+    from news.voice import role_voice
     story = json.loads(Path(path).read_text(encoding="utf-8"))
+    multi_voice = story.get("style") == "2ch"
     pace = story.get("pace") or {}
     speed = float(pace.get("speed", DEFAULT_SPEED))
     line_pause, scene_pause = float(pace.get("line_pause", 0.0)), float(pace.get("scene_pause", 0.0))
     scenes = story.get("scenes") or []
-    speaker = engine_speaker()
+    voices = engine_voices()
+    speaker = speaker_id_in(voices, DEFAULT_VOICE, "ノーマル")
+    used_voices = []
     seconds = measured = 0.0
     moras = pauses = lines = 0
     starts = {}   # (scene, line) → when the voice reaches it: the estimate, and the engine's measure when there is one
@@ -167,22 +195,30 @@ def main(path):
                 print(f"   {line['text']}")
                 print(f"   → (the source's own sound, {length:.1f} s: {line['sound']})")
                 continue
+            who = (line.get("who") or "").strip() if (multi_voice and isinstance(line, dict)) else ""
+            v_name, v_style = role_voice(who) if multi_voice else (DEFAULT_VOICE, "ノーマル")
+            if v_name not in used_voices:
+                used_voices.append(v_name)
+            line_spk = speaker_id_in(voices, v_name, v_style) if (speaker is not None and multi_voice) else speaker
             text = spoken(line)
             reading = pyopenjtalk.g2p(text, kana=True)
             m, c = moras_of(reading), pauses_in(text)
             moras, pauses, lines = moras + m, pauses + c, lines + 1
-            estimate = (PER_MORA * m + PER_PAUSE * c + UPSPEAK * len(QUESTIONS.findall(text)) + PER_LINE) / speed
+            factor = ROLE_PACE_FACTOR.get(v_name, 1.0) if multi_voice else 1.0
+            estimate = factor * (PER_MORA * m + PER_PAUSE * c + UPSPEAK * len(QUESTIONS.findall(text)) + PER_LINE) / speed
             seconds += estimate + line_pause
-            real = engine_seconds(text, speaker, speed) if speaker is not None else None
+            real = engine_seconds(text, line_spk, speed) if line_spk is not None else None
             if real is None:
                 speaker = None   # no engine, or it stopped answering: the estimate from here on
             measured += (estimate if real is None else real) + line_pause
             shown = line if isinstance(line, str) else line["text"]
-            print(f"   {shown}")
+            who_tag = f"[{who} → {v_name}] " if (multi_voice and who) else (f"[語り → {v_name}] " if multi_voice else "")
+            print(f"   {who_tag}{shown}")
             print(f"   → {reading}" + ("   (say)" if not isinstance(line, str) and line.get("say") else ""))
         seconds += scene_pause
         measured += scene_pause
-    print(f"\n{moras} moras, {pauses} pauses, {lines} lines, {len(scenes)} scenes; {DEFAULT_VOICE} at speed {speed:g}"
+    voice_summary = " / ".join(used_voices) if multi_voice and used_voices else DEFAULT_VOICE
+    print(f"\n{moras} moras, {pauses} pauses, {lines} lines, {len(scenes)} scenes; {voice_summary} at speed {speed:g}"
           f" (pauses {line_pause:g} / {scene_pause:g})")
     print(f"estimated voice: {seconds:.1f} s")
     if speaker is not None:
@@ -191,9 +227,9 @@ def main(path):
     else:
         print("(no voice engine in this session: `bash tools/voicevox_session.sh` starts one, and the length is "
               "then measured instead of estimated)")
-    if story.get("style") == "xpost":
+    if story.get("style") in ("xpost", "2ch"):
         picture_lengths(scenes, starts, (seconds, measured), speaker is not None)
-    if '"speaker"' in Path(path).read_text(encoding="utf-8"):
+    if '"speaker"' in Path(path).read_text(encoding="utf-8") and not multi_voice:
         print(f'note: "speaker" is not read: every video is read by {DEFAULT_VOICE} (owner, 27/11/2026); leave the key out')
     # "kiroku" (channel 6's documentary, owner 9/12/2026: "bỏ luật dựng cũ"): about 90–100 s instead of 61–65 s
     kiroku = story.get("style") == "kiroku"
