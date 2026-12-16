@@ -25,6 +25,11 @@ import subprocess
 import numpy as np
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
 
+try:
+    import cv2 as _cv2
+except ImportError:  # pragma: no cover - fallback when opencv-python-headless is absent
+    _cv2 = None
+
 W, H, FPS = 1080, 1920, 30
 MINCHO_BOLD_PATH = Path(__file__).resolve().parent.parent / "fonts" / "ShipporiMinchoB1-ExtraBold.ttf"
 
@@ -34,6 +39,18 @@ _GRAIN = np.clip(np.round(_RNG.normal(0.0, 2.4, (H, W, 1))), -6, 6).astype(np.in
 _YS = np.arange(H, dtype=np.float32)[:, None, None]
 # Smooth Gaussian darkening band centered at y=1140 (sigma=145px, max ~26% darkening) so white Mincho pops off white shirts
 _CHEST_VIGNETTE = (1.0 - 0.26 * np.exp(-0.5 * ((_YS - 1140.0) / 145.0) ** 2)).astype(np.float32)
+
+# Bit-exact uint8 lookup table for `np.round(float32(v) * _CHEST_VIGNETTE[y])` over active rows + SIMD grain planes
+_VIG_LUT = np.round(
+    np.arange(256, dtype=np.float32)[None, :] * _CHEST_VIGNETTE[:, 0, 0][:, None]
+).astype(np.uint8)
+_VIG_ACTIVE = np.where(np.any(_VIG_LUT != np.arange(256, dtype=np.uint8)[None, :], axis=1))[0]
+_VIG_Y0 = int(_VIG_ACTIVE[0])
+_VIG_Y1 = int(_VIG_ACTIVE[-1]) + 1
+_VIG_BAND_LUT = np.ascontiguousarray(_VIG_LUT[_VIG_Y0:_VIG_Y1])
+_VIG_BAND_ROWS = np.arange(_VIG_Y1 - _VIG_Y0, dtype=np.intp)[:, None, None]
+_GRAIN_POS_RGB = np.ascontiguousarray(np.broadcast_to(np.maximum(_GRAIN, 0).astype(np.uint8), (H, W, 3)))
+_GRAIN_NEG_RGB = np.ascontiguousarray(np.broadcast_to(np.maximum(-_GRAIN, 0).astype(np.uint8), (H, W, 3)))
 
 MOVES = ("push", "pan_down", "pull", "pan_right", "push", "pan_up", "pan_left", "pull")
 MOVE_ALIASES = {
@@ -150,15 +167,16 @@ def _wrap_ura_rows(text: str) -> tuple[str, ...]:
     return rows or (flat,)
 
 
-_PANEL_CACHE: dict[tuple, tuple[Image.Image, Image.Image]] = {}
+_PANEL_CACHE: dict[tuple, tuple[object, Image.Image, Image.Image]] = {}
 
 
-def _load_oversized_panel(source, fx: float, fy: float) -> tuple[Image.Image, Image.Image]:
+def _load_oversized_panel(source, fx: float, fy: float, cacheable: bool = True) -> tuple[Image.Image, Image.Image]:
     """Pre-trim any outer comic border and scale panel to 1.20x full-bleed 9:16 (1296x2304) in warm color & gritty B&W."""
     is_pil = isinstance(source, Image.Image)
-    key = (None if is_pil else str(source), round(fx, 3), round(fy, 3))
-    if not is_pil and key in _PANEL_CACHE:
-        return _PANEL_CACHE[key]
+    key = (("pil", id(source), source.size) if is_pil else ("path", str(source)), round(fx, 3), round(fy, 3))
+    if cacheable and key in _PANEL_CACHE:
+        _, cached_color, cached_bw = _PANEL_CACHE[key]
+        return cached_color, cached_bw
     tw, th = int(W * 1.20), int(H * 1.20)
     raw = source.convert("RGB") if is_pil else Image.open(source).convert("RGB")
     rw, rh = raw.size
@@ -174,26 +192,27 @@ def _load_oversized_panel(source, fx: float, fy: float) -> tuple[Image.Image, Im
     color_img = ImageEnhance.Contrast(cropped).enhance(1.05)
     gray = ImageOps.grayscale(cropped)
     bw_img = ImageEnhance.Contrast(gray).enhance(1.28).convert("RGB")
-    if not is_pil:
+    if cacheable:
         if len(_PANEL_CACHE) >= 32:
             _PANEL_CACHE.pop(next(iter(_PANEL_CACHE)))
-        _PANEL_CACHE[key] = (color_img, bw_img)
+        # Keep `source` reference alive while cached so Python never reuses `id(source)` for a different image.
+        _PANEL_CACHE[key] = (source if is_pil else None, color_img, bw_img)
     return color_img, bw_img
 
 
-def _resolve_shot_image(sh: dict, t_local: float, s_dur: float):
+def _resolve_shot_image(sh: dict, t_local: float, s_dur: float) -> tuple[object, bool]:
     ph = sh.get("photo")
     if ph is not None:
         if getattr(ph, "footage", None) is not None:
-            return ph.footage.at(t_local, s_dur)
+            return ph.footage.at(t_local, s_dur), False
         if getattr(ph, "clip", None) is not None:
-            return ph.clip.at(t_local).convert("RGB")
-    return sh["path"]
+            return ph.clip.at(t_local).convert("RGB"), False
+    return sh["path"], True
 
 
 def _render_panel_motion(source, fx: float, fy: float, move: str, u: float,
-                         bw: bool = False, t_local: float = 0.0) -> Image.Image:
-    color_img, bw_img = _load_oversized_panel(source, fx, fy)
+                         bw: bool = False, t_local: float = 0.0, cacheable: bool = True) -> Image.Image:
+    color_img, bw_img = _load_oversized_panel(source, fx, fy, cacheable=cacheable)
     src = bw_img if bw else color_img
     sw, sh = src.size  # 1296 x 2304
     ez = ease(u)
@@ -237,9 +256,14 @@ def _render_panel_motion(source, fx: float, fy: float, move: str, u: float,
     y0 = clamp(cy - ch * 0.5, 0.0, sh - ch)
     patch = src.crop((round(x0), round(y0), round(x0 + cw), round(y0 + ch))).resize((W, H), Image.Resampling.BILINEAR)
 
-    # Apply soft center-chest readability vignette (y ~ 1140) + subtle comic-paper organic grain
-    arr = np.asarray(patch, dtype=np.float32) * _CHEST_VIGNETTE
-    grained = np.clip(np.round(arr).astype(np.int16) + _GRAIN, 0, 255).astype(np.uint8)
+    # Apply soft center-chest readability vignette (y ~ 1140) + subtle comic-paper organic grain (bit-exact fast path)
+    if _cv2 is not None:
+        buf = np.array(patch, dtype=np.uint8, copy=True)
+        buf[_VIG_Y0:_VIG_Y1] = _VIG_BAND_LUT[_VIG_BAND_ROWS, buf[_VIG_Y0:_VIG_Y1]]
+        grained = _cv2.subtract(_cv2.add(buf, _GRAIN_POS_RGB), _GRAIN_NEG_RGB)
+    else:
+        arr = np.asarray(patch, dtype=np.float32) * _CHEST_VIGNETTE
+        grained = np.clip(np.round(arr).astype(np.int16) + _GRAIN, 0, 255).astype(np.uint8)
     return Image.fromarray(grained, mode="RGB")
 
 
@@ -424,8 +448,8 @@ def encode_ura(beats, release, photos, demo, intervals, captions, wav, out):
     # Save cover.jpg from Shot 0 at full hook text reveal
     sh0 = shots[0]
     sh0_dur = max(0.2, sh0["end"] - sh0["start"])
-    cov_bg = _render_panel_motion(_resolve_shot_image(sh0, 0.35 * sh0_dur, sh0_dur),
-                                  sh0["fx"], sh0["fy"], sh0["move"], 0.35, bw=False)
+    cov_src, cov_cache = _resolve_shot_image(sh0, 0.35 * sh0_dur, sh0_dur)
+    cov_bg = _render_panel_motion(cov_src, sh0["fx"], sh0["fy"], sh0["move"], 0.35, bw=False, cacheable=cov_cache)
     cov_rows = _wrap_ura_rows(captions[0].text if captions else release.title)
     cov_mode = line_modes_by_cap.get(0, "red")
     cover = _paint_ura_subtitle(cov_bg, cov_rows, "red" if cov_mode == "bw_red" else cov_mode, 1.0)
@@ -469,16 +493,16 @@ def encode_ura(beats, release, photos, demo, intervals, captions, wav, out):
                 sh = shots[shot_idx]
                 s_dur = max(0.2, sh["end"] - sh["start"])
                 t_loc = max(0.0, moment - sh["start"])
-                src_cur = _resolve_shot_image(sh, t_loc, s_dur)
+                src_cur, cur_cache = _resolve_shot_image(sh, t_loc, s_dur)
                 frame = _render_panel_motion(src_cur, sh["fx"], sh["fy"], sh["move"],
-                                             clamp(t_loc / s_dur), bw=is_bw, t_local=t_loc)
+                                             clamp(t_loc / s_dur), bw=is_bw, t_local=t_loc, cacheable=cur_cache)
                 if shot_idx > 0 and t_loc < fade and not is_bw:
                     psh = shots[shot_idx - 1]
                     pdur = max(0.2, psh["end"] - psh["start"])
                     pt_loc = max(0.0, moment - psh["start"])
-                    psrc = _resolve_shot_image(psh, pt_loc, pdur)
+                    psrc, p_cache = _resolve_shot_image(psh, pt_loc, pdur)
                     pframe = _render_panel_motion(psrc, psh["fx"], psh["fy"], psh["move"],
-                                                  clamp(pt_loc / pdur), bw=False)
+                                                  clamp(pt_loc / pdur), bw=False, cacheable=p_cache)
                     frame = Image.blend(pframe, frame, ease(t_loc / fade))
 
                 if cap_txt:
@@ -524,8 +548,9 @@ def stills_ura(beats, release, photos, out):
         b_list = lines_by_beat[b_i] if b_i < len(lines_by_beat) and lines_by_beat[b_i] else [("", "normal")]
         txt, mode = b_list[min(len(b_list) - 1, max(0, l_i))]
         s_dur = max(1.0, sh["end"] - sh["start"])
-        src_cur = _resolve_shot_image(sh, 0.5 * s_dur, s_dur)
-        bg = _render_panel_motion(src_cur, sh["fx"], sh["fy"], sh["move"], 0.5, bw=(mode == "bw_red"), t_local=0.5)
+        src_cur, cur_cache = _resolve_shot_image(sh, 0.5 * s_dur, s_dur)
+        bg = _render_panel_motion(src_cur, sh["fx"], sh["fy"], sh["move"], 0.5,
+                                  bw=(mode == "bw_red"), t_local=0.5, cacheable=cur_cache)
         frame = _paint_ura_subtitle(bg, _wrap_ura_rows(txt), mode, 1.0)
         frame.save(out / f"shot-{idx + 1:02}.jpg", quality=88)
         tiles.append(frame.resize((405, 720), Image.Resampling.BICUBIC))

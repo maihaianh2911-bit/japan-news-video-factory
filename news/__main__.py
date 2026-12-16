@@ -87,6 +87,7 @@ def main():
     mode.add_argument("--story", type=Path, help="A hand-written story, stories/<name>.json")
     parser.add_argument("--pictures", type=Path, help="Folder of the pictures found for the story")
     parser.add_argument("--stills", type=Path, help="Only save one frame per scene of the story here")
+    parser.add_argument("--also-stills", type=Path, help="Save preview stills here in the same pass before encoding video")
     parser.add_argument("--out", type=Path, default=Path("dist"))
     parser.add_argument("--plan-only", action="store_true", help="Print the selected source and Japanese script")
     args = parser.parse_args()
@@ -107,6 +108,9 @@ def main():
             args.stills.mkdir(parents=True, exist_ok=True)
             stills(beats, release, scene_photos, args.stills)
             return
+        if args.also_stills:
+            args.also_stills.mkdir(parents=True, exist_ok=True)
+            stills(beats, release, scene_photos, args.also_stills)
     else:
         release, beats = prepare(args, today)
     if not beats:

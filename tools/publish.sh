@@ -31,21 +31,25 @@ COMMIT="${GITHUB_SHA:-$(git rev-parse HEAD)}"
 
 attempt_publish() {
   local wt="$1" status
-  # Start from the current tip of renders (or an empty branch if it does not exist yet).
+  # Start from the current tip of renders using a blobless sparse clone so only <dest_dir> is downloaded
+  # (instead of the whole multi-GB renders history), or an orphan branch if renders does not exist yet.
   git ls-remote --exit-code --heads "$URL" renders >/dev/null && status=0 || status=$?
   if [[ $status == 0 ]]; then
-    git fetch -q --depth 1 "$URL" "+refs/heads/renders:refs/remotes/origin/renders" || return 1
-    git worktree add -q --detach "$wt" origin/renders || return 1
+    git clone -q --filter=blob:none --no-checkout --no-tags --depth 1 --single-branch --branch renders "$URL" "$wt" || return 1
+    git -C "$wt" sparse-checkout init --cone || return 1
+    git -C "$wt" sparse-checkout set "$DEST" || return 1
+    git -C "$wt" checkout -q renders || return 1
   elif [[ $status == 2 ]]; then
-    git worktree add -q --detach "$wt" || return 1
-    (cd "$wt" && git checkout -q --orphan "publish-tmp-$$" && { git rm -rfq . >/dev/null 2>&1 || true; } && git clean -fdqx) || return 1
+    mkdir -p "$wt" || return 1
+    git -C "$wt" init -q || return 1
+    git -C "$wt" checkout -q --orphan renders || return 1
   else
     return 1
   fi
   if [[ "${PUBLISH_MODE:-}" == add ]]; then
     [[ -d "$wt/$DEST" ]] || return 3
     cp -r "$SRC"/. "$wt/$DEST/" || return 1
-    git -C "$wt" add -A || return 1
+    git -C "$wt" add -- "$DEST" || return 1
     if git -C "$wt" diff --cached --quiet; then NOTHING=yes; return 0; fi
     git -C "$wt" -c user.name=render-bot -c user.email=render-bot@users.noreply.github.com \
       commit -q -m "publish $DEST ($STAGE, run ${GITHUB_RUN_ID:-local}, ${COMMIT:0:7})" || return 1
@@ -73,7 +77,7 @@ status = {"stage": os.environ["STAGE"], "outcome": os.environ["OUTCOME"],
 open(sys.argv[1], "w", encoding="utf-8").write(json.dumps(status, indent=1) + "\n")
 PY
   local who=(-c user.name=render-bot -c user.email=render-bot@users.noreply.github.com)
-  git -C "$wt" "${who[@]}" add -A &&
+  git -C "$wt" "${who[@]}" add -A -- "$DEST" &&
     git -C "$wt" "${who[@]}" commit -q -m "publish $DEST ($STAGE, run ${GITHUB_RUN_ID:-local}, ${COMMIT:0:7})" || return 1
   git -C "$wt" push -q "$URL" HEAD:refs/heads/renders 2> "$PUSH_LOG" && status=0 || status=$?
   cat "$PUSH_LOG" >&2
@@ -88,9 +92,7 @@ permanent() {
 }
 
 cleanup() {
-  git worktree remove --force "$1" >/dev/null 2>&1 || rm -rf "$1"
-  git worktree prune
-  git branch -D "publish-tmp-$$" >/dev/null 2>&1 || true
+  rm -rf "$1"
 }
 
 # Several jobs of one push may publish at the same time: up to 8 tries, with a random wait so they spread out.

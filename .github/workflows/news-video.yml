@@ -55,7 +55,7 @@ jobs:
             git cat-file -e "$BEFORE^{commit}" 2>/dev/null || BEFORE=HEAD~1
             git -c core.quotePath=false diff -z --name-only --no-renames --diff-filter=AM "$BEFORE" HEAD -- 'stories/*.json' > /tmp/stories
             git -c core.quotePath=false diff -z --name-only --no-renames --diff-filter=AM "$BEFORE" HEAD -- 'captions/*.txt' > /tmp/captions
-            git -c core.quotePath=false diff -z --name-only --no-renames "$BEFORE" HEAD -- . ':!stories' ':!captions' > /tmp/code
+            git -c core.quotePath=false diff -z --name-only --no-renames "$BEFORE" HEAD -- . ':!stories' ':!captions' ':!*.md' > /tmp/code
             python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json
           stories = [name.removeprefix("stories/").removesuffix(".json")
@@ -266,27 +266,40 @@ jobs:
       - name: Get the pictures already found for the story
         if: (matrix.mode == 'story' && steps.plan.outputs.stage != 'script') || matrix.mode == 'check'
         env:
+          MODE: ${{ matrix.mode }}
           STORY: ${{ matrix.story }}
         run: |
-          # The renders branch must be read (3 tries): with an empty folder the picture search would start
-          # again from nothing and the pictures already chosen ("k-n") could become other pictures.
+          # The renders branch must be read (3 tries), fetching ONLY <story>/find via a blobless sparse clone
+          # instead of downloading all ~18 GB of finished videos on renders.
           set -o pipefail
           mkdir -p pictures
+          TARGET_STORY="$STORY"
+          [[ "$MODE" == "check" ]] && TARGET_STORY="mau-boj"
           URL="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           GOT=
           for attempt in 1 2 3; do
+            TMP_RENDERS=$(mktemp -d); rmdir "$TMP_RENDERS"
             status=0; git ls-remote --exit-code --heads "$URL" renders > /dev/null || status=$?
             if [[ $status == 2 ]]; then GOT=none; break; fi   # no renders branch yet (very first video)
-            if [[ $status == 0 ]] && git fetch -q --depth 1 "$URL" "+refs/heads/renders:refs/remotes/origin/renders"; then GOT=yes; break; fi
+            if [[ $status == 0 ]] && git clone -q --filter=blob:none --no-checkout --no-tags --depth 1 --single-branch --branch renders "$URL" "$TMP_RENDERS"; then
+              if git -C "$TMP_RENDERS" cat-file -e "HEAD:$TARGET_STORY/find" 2>/dev/null; then
+                if git -C "$TMP_RENDERS" sparse-checkout init --cone \
+                    && git -C "$TMP_RENDERS" sparse-checkout set "$TARGET_STORY/find" \
+                    && git -C "$TMP_RENDERS" checkout -q renders; then
+                  cp -a "$TMP_RENDERS/$TARGET_STORY/find/." pictures/
+                  GOT=yes; rm -rf "$TMP_RENDERS"; break
+                fi
+              else
+                GOT=yes; rm -rf "$TMP_RENDERS"; break
+              fi
+            fi
+            rm -rf "$TMP_RENDERS"
             echo "could not read the renders branch (attempt $attempt)"
             [[ $attempt == 3 ]] || sleep $((attempt * 10))
           done
           if [[ -z "$GOT" ]]; then
             echo "WHY=không đọc được nhánh renders trên GitHub (lỗi mạng tạm thời), chạy lại là được" >> "$GITHUB_ENV"
             echo "::error::Could not fetch the renders branch after 3 attempts"; exit 1
-          fi
-          if [[ $GOT == yes ]] && git cat-file -e "origin/renders:$STORY/find" 2>/dev/null; then
-            git archive origin/renders "$STORY/find" | tar -x --strip-components=2 -C pictures
           fi
           ls pictures | head -50 || true
       - name: Offline check (code push)
@@ -300,6 +313,8 @@ jobs:
           python tools/find_test.py
           # the channel check of a story against its issue (tools/video_issue.py), on made-up stories
           python tools/video_issue_test.py
+          # blobless sparse-checkout publish & find preservation check against a local bare repo
+          python tools/publish_test.py
           [[ -f pictures/index.json ]] || { echo "::error::renders/mau-boj/find is missing: the sample stills need its pictures"; exit 1; }
           python -m news.custom stories/mau-boj.json pictures
           python -m news --story stories/mau-boj.json --pictures pictures --stills dist/stills
@@ -399,8 +414,7 @@ jobs:
           SOURCE_URL: ${{ inputs.source_url }}
         run: |
           if [[ "$MODE" == "story" ]]; then
-            python -m news --story "stories/$STORY.json" --pictures pictures --stills dist/stills
-            python -m news --story "stories/$STORY.json" --pictures pictures
+            python -m news --story "stories/$STORY.json" --pictures pictures --also-stills dist/stills
           elif [[ "$MODE" == "demo" ]]; then
             python -m news --demo
           elif [[ "$MODE" == "source" ]]; then

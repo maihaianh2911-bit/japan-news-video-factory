@@ -112,6 +112,8 @@ FURNITURE = re.compile(r"(?i)(logo|icon|sprite|banner|bnr|button|btn[_-]|avatar|
                        r"no[_-]?image|pixel|share|sns[_-]|twitter|facebook|hatena|line[_-]|\.svg$|\.gif$)")
 
 GATE = threading.BoundedSemaphore(2)   # Wikimedia asks for few requests at a time, whatever runs in parallel here
+SEEN_LOCK = threading.Lock()           # guards fingerprint deduplication across concurrent domain lanes
+INDEX_LOCK = threading.Lock()          # guards incremental index.json persistence across concurrent domain lanes
 REFUSED = set()   # Wikimedia hosts and web search engines that kept answering 429 in this run: not asked again
 
 
@@ -451,14 +453,18 @@ def keep(entries, load, k, out, seen, limit, workers=3, repeats=False):
     for entry, made in batches(entries, load, workers):
         if len(kept) == limit:
             break
-        if made is None or (not repeats and twin(made["mark"], seen)):
+        if made is None:
             continue
+        with SEEN_LOCK:
+            if not repeats and twin(made["mark"], seen):
+                continue
+            file_name = f"{k}-{len(kept) + 1}.jpg"
+            seen[file_name] = made["mark"]
         record = {key: value for key, value in entry.items()
                   if key not in ("thumb", "preview", "shot", "mirror", "hint")}
         if "image" in record:   # a web picture: the size of the file kept (Commons: the size of the original)
             record["width"], record["height"] = made["size"]
-        record["file"] = f"{k}-{len(kept) + 1}.jpg"
-        seen[record["file"]] = made["mark"]
+        record["file"] = file_name
         (out / record["file"]).write_bytes(made["data"])
         try:   # how crisp it is at the size the frame shows it (news/enhance.py): under 12 it is soft
             with Image.open(BytesIO(made["data"])) as picture:
@@ -1397,7 +1403,8 @@ def find(query, k, out, seen):
             made = url_shot(entry)
         except Unusable as error:
             raise Unusable(f"url: could not use the picture {image}: {error}") from None
-        same = twin(made["mark"], seen)   # found by another search too: kept all the same, it was asked for by name
+        with SEEN_LOCK:
+            same = twin(made["mark"], seen)   # found by another search too: kept all the same, it was asked for by name
         return (keep([entry], lambda entry: made, k, out, seen, 1, repeats=True),
                 {"same_as": Path(same).stem} if same else {})
     rank = bool(wish) and Clip.ready()
@@ -1439,7 +1446,26 @@ def find(query, k, out, seen):
 def clear(out, k, seen):
     for old in [*out.glob(f"{k}-*.*"), out / f"sheet_{k}.jpg"]:
         old.unlink(missing_ok=True)
-        seen.pop(old.name, None)
+        with SEEN_LOCK:
+            seen.pop(old.name, None)
+
+
+def search_lane(query: str) -> str:
+    """Partition searches by upstream host family so distinct sources run in parallel without triggering 429s."""
+    kind, words, _ = search_parts(query)
+    if kind == "file" or (kind == "music" and words.startswith("file:")):
+        return "local"
+    if kind == "nasa" or (kind == "video" and words.startswith("nasa:")):
+        return "nasa"
+    if kind == "jps":
+        return "jps"
+    if kind == "video" and words.startswith("ia:"):
+        return "ia"
+    if kind == "web":
+        return "web"
+    if kind in ("url", "page"):
+        return "direct"
+    return "wikimedia"
 
 
 def main():
@@ -1457,10 +1483,10 @@ def main():
         with Image.open(name) as picture:
             seen[name.name] = fingerprint(picture)
     failed = []
-    for k, query in enumerate(story.get("searches", []), 1):
-        if done.get(k) == query:
-            continue
-        index = [group for group in index if group["k"] != k]
+
+    def run_one(k: int, query: str, pause: bool):
+        with INDEX_LOCK:
+            index[:] = [group for group in index if group["k"] != k]
         clear(out, k, seen)
         group = {"k": k, "query": query, "results": []}
         try:
@@ -1472,7 +1498,8 @@ def main():
         except Exception as error:   # one failed search must not lose the others
             clear(out, k, seen)
             group["error"] = f"{type(error).__name__}: {error}"
-            failed.append(k)
+            with INDEX_LOCK:
+                failed.append(k)
             print(f"{k}. {query}: FAILED ({group['error']})")
         else:
             group.update(notes)
@@ -1486,11 +1513,33 @@ def main():
                   + (f" (the same picture as {notes['same_as']})" if notes.get("same_as") else "")
                   + (f" (the best of {notes['candidates']} for the wish, {notes['left_out']} left out)"
                      if notes.get("ranked") else " (wish ignored: ranking off)" if "ranked" in notes else ""))
-        index.append(group)
-        save_index(index, index_path)
-        if not query.startswith("file:"):   # a picture of the repository asks nobody: no pause
+        with INDEX_LOCK:
+            index.append(group)
+            save_index(index, index_path)
+        if pause:   # a picture of the repository asks nobody: no pause; remote lanes keep 2s per-domain spacing
             time.sleep(2)
+
+    lanes: dict[str, list[tuple[int, str]]] = {}
+    for k, query in enumerate(story.get("searches", []), 1):
+        if done.get(k) == query:
+            continue
+        lanes.setdefault(search_lane(query), []).append((k, query))
+
+    for k, query in lanes.pop("local", ()):
+        run_one(k, query, pause=False)
+
+    if lanes:
+        def run_lane(items: list[tuple[int, str]]):
+            for k, query in items:
+                run_one(k, query, pause=True)
+
+        with ThreadPoolExecutor(max_workers=min(4, len(lanes))) as pool:
+            futures = [pool.submit(run_lane, items) for items in lanes.values()]
+            for fut in futures:
+                fut.result()
+
     save_index(index, index_path)
+    failed.sort()
     unusable = [group["k"] for group in index if group.get("unusable")]
     empty = [group["k"] for group in index
              if not group["results"] and not group.get("error") and not group.get("unusable")]
