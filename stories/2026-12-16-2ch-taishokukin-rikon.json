@@ -1,0 +1,233 @@
+{
+  "stage": "render",
+  "issue": 256,
+  "review": "14/14",
+  "title": "定年退職の翌日に「退職金2400万円と年金は俺一人の金だ！専業主婦には1円もやらんｗ」と離婚届を突きつけた夫の末路",
+  "date": "2026-12-16",
+  "max_seconds": 80,
+  "style": "2ch",
+  "kicker": "2chスカッと",
+  "masthead": "退職金2400万円を独占し\n妻を捨てた定年夫の末路",
+  "keywords": [
+    "2400万円",
+    "1円もやらん",
+    "仮差押え",
+    "1200万円",
+    "3号分割",
+    "慰謝料300万円"
+  ],
+  "cast": {
+    "イッチ": "#1565c0",
+    "夫": "#c62828",
+    "義母": "#6a1b9a",
+    "スレ民": "#546e7a"
+  },
+  "pace": {
+    "speed": 1.24,
+    "line_pause": 0.05,
+    "scene_pause": 0.12
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/fluffing-a-duck.mp3",
+    "file:stories/media/2026-12-16-2ch-taishokukin-rikon/s01_rikontodoke.jpg",
+    "file:stories/media/2026-12-16-2ch-taishokukin-rikon/s02_otto_ibaru.jpg",
+    "file:stories/media/2026-12-16-2ch-taishokukin-rikon/s03_otto_oidasu.jpg",
+    "file:stories/media/2026-12-16-2ch-taishokukin-rikon/s04_gibo_warau.jpg",
+    "file:stories/media/2026-12-16-2ch-taishokukin-rikon/s05_suremin_ikari.jpg",
+    "file:stories/media/2026-12-16-2ch-taishokukin-rikon/s06_icchi_karisashiosae.jpg",
+    "file:stories/media/2026-12-16-2ch-taishokukin-rikon/s07_otto_atm_shock.jpg",
+    "file:stories/media/2026-12-16-2ch-taishokukin-rikon/s08_icchi_1200man.jpg",
+    "file:stories/media/2026-12-16-2ch-taishokukin-rikon/s09_icchi_nenkin_bunkatsu.jpg",
+    "file:stories/media/2026-12-16-2ch-taishokukin-rikon/s10_otto_kanojo_block.jpg",
+    "file:stories/media/2026-12-16-2ch-taishokukin-rikon/s11_otto_naiyoushoumei.jpg",
+    "file:stories/media/2026-12-16-2ch-taishokukin-rikon/s12_icchi_sayonara.jpg",
+    "file:stories/media/2026-12-16-2ch-taishokukin-rikon/s13_shinkyo_shukuhai.jpg",
+    "file:stories/media/2026-12-16-2ch-taishokukin-rikon/s13a_moto_otto_kaigo.jpg",
+    "file:stories/media/2026-12-16-2ch-taishokukin-rikon/s13b_icchi_shukuhai.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.22
+  },
+  "scenes": [
+    {
+      "label": "退職翌日の裏切り",
+      "lines": [
+        "定年退職の翌日、夫と義母が笑いながら離婚届を突きつけてきました。",
+        {
+          "text": "退職金2400万円と年金は全部俺が稼いだ金だ！専業主婦のお前には1円もやらん！",
+          "who": "夫",
+          "say": "退職金2400万円と年金は全部俺が稼いだかねだ！専業主婦のお前には1円もやらん！"
+        },
+        {
+          "text": "若い彼女と再婚するから、日曜までに手ぶらで出ていけｗ",
+          "who": "夫",
+          "say": "若い彼女と再婚するから、日曜までに手ぶらで出ていけ！"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "2-1",
+          "line": 0,
+          "focus": [0.5, 0.45],
+          "move": "push-in"
+        },
+        {
+          "pick": "3-1",
+          "line": 1,
+          "focus": [0.5, 0.45],
+          "move": "punch-in"
+        },
+        {
+          "pick": "4-1",
+          "line": 2,
+          "focus": [0.5, 0.45],
+          "move": "pan-right"
+        }
+      ]
+    },
+    {
+      "label": "義母の嘲笑",
+      "lines": [
+        {
+          "text": "そうよ、32年も息子の稼ぎで食べさせてもらった嫁は、黙って実家に帰りなさいｗ",
+          "who": "義母",
+          "say": "そうよ、32年も息子の稼ぎで食べさせてもらった嫁は、黙って実家に帰りなさい！"
+        },
+        {
+          "text": "退職金が入った翌日に32年支えた妻をポイ捨てとか、最低すぎて言葉も出ないな…",
+          "who": "スレ民"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "5-1",
+          "line": 0,
+          "focus": [0.5, 0.45],
+          "move": "push-in"
+        },
+        {
+          "pick": "6-1",
+          "line": 1,
+          "focus": [0.5, 0.45],
+          "move": "pull-back"
+        }
+      ]
+    },
+    {
+      "label": "口座凍結と年金分割",
+      "lines": [
+        {
+          "text": "喜んで判を押しますね。ただし退職金2400万円の口座は、財産分与として仮差押えを済ませました！",
+          "who": "イッチ",
+          "strong": true
+        },
+        {
+          "text": "はあ！？ATMでお金が下ろせない！？俺の名義なのになんでお前に権利があるんだよ！",
+          "who": "夫",
+          "say": "はあ！？エーティーエムでお金が下ろせない！？俺の名義なのになんでお前に権利があるんだよ！"
+        },
+        {
+          "text": "婚姻中の退職金は共有財産なので半分の1200万円いただきます。",
+          "who": "イッチ"
+        },
+        {
+          "text": "さらに厚生年金も、平成20年以降は3号分割で同意なしに半分、それ以前も家裁できっちり分割請求します！",
+          "who": "イッチ",
+          "strong": true
+        }
+      ],
+      "photo": [
+        {
+          "pick": "7-1",
+          "line": 0,
+          "focus": [0.5, 0.45],
+          "move": "push-in"
+        },
+        {
+          "pick": "8-1",
+          "line": 1,
+          "focus": [0.5, 0.45],
+          "move": "punch-in"
+        },
+        {
+          "pick": "9-1",
+          "line": 2,
+          "focus": [0.5, 0.45],
+          "move": "hold"
+        },
+        {
+          "pick": "10-1",
+          "line": 3,
+          "focus": [0.5, 0.45],
+          "move": "push-in"
+        }
+      ]
+    },
+    {
+      "label": "若い彼女の逃亡",
+      "lines": [
+        {
+          "text": "うそだろ！？退職金も年金も半分消えたって言ったら、若い彼女に着信拒否されたぞ…",
+          "who": "夫"
+        },
+        {
+          "text": "しかも彼女に慰謝料300万円の内容証明が届いたって激怒してる！",
+          "who": "夫"
+        },
+        {
+          "text": "不倫の証拠は全部揃ってますからね。これからはお義母さんと二人で暮らしてね。",
+          "who": "イッチ",
+          "say": "不倫の証拠は全部揃ってますからね。これからはお母さんとふたりで暮らしてね。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "11-1",
+          "line": 0,
+          "focus": [0.5, 0.45],
+          "move": "punch-in"
+        },
+        {
+          "pick": "12-1",
+          "line": 1,
+          "focus": [0.5, 0.45],
+          "move": "push-in"
+        },
+        {
+          "pick": "13-1",
+          "line": 2,
+          "focus": [0.5, 0.45],
+          "move": "pan-left"
+        }
+      ]
+    },
+    {
+      "label": "3ヶ月後の末路",
+      "lines": [
+        {
+          "text": "3ヶ月後、家事もできない元夫は義母の介護と減った年金でボロボロになり、泣きついてきましたが即ブロックして新居で祝杯をあげました。",
+          "say": "3かげつご、家事もできない元夫は義母の介護と減った年金でボロボロになり、泣きついてきましたが即ブロックして新居で祝杯をあげました。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "15-1",
+          "focus": [0.5, 0.45],
+          "move": "push-in"
+        },
+        {
+          "pick": "16-1",
+          "focus": [0.5, 0.45],
+          "move": "pull-back"
+        }
+      ]
+    }
+  ]
+}

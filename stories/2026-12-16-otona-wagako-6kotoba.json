@@ -1,0 +1,207 @@
+{
+  "stage": "render",
+  "issue": 257,
+  "review": "0/0",
+  "title": "大人になった我が子に、親が言ってはいけない6つの言葉",
+  "date": "2026-12-16",
+  "max_seconds": 80,
+  "style": "neon",
+  "kicker": "親子の距離と「信じて待つ」心理",
+  "masthead": "大人になった我が子に、\n言ってはいけない6つの言葉",
+  "keywords": [
+    "我が子",
+    "6つの言葉",
+    "無償の愛",
+    "誇り",
+    "親心",
+    "羽を休められる",
+    "元気そうで安心したよ"
+  ],
+  "pace": {
+    "speed": 1.18,
+    "line_pause": 0.09,
+    "scene_pause": 0.14
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.32
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "neon": {
+        "act": "cafe_drift",
+        "bg": "#3e322c",
+        "step": "導入"
+      },
+      "lines": [
+        "良かれと思ってかけた親の一言ほど、大人になった我が子を遠ざけてしまう。"
+      ]
+    },
+    {
+      "label": "1と2",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "halo_preach",
+          "bg": "#42382c",
+          "pill": "まだ結婚しないの？",
+          "strike": true,
+          "step": "1 / 6"
+        },
+        {
+          "from_line": 1,
+          "act": "height_pushdown",
+          "bg": "#3a2c36",
+          "step": "1 / 6"
+        },
+        {
+          "from_line": 2,
+          "act": "loudspeaker_wall",
+          "bg": "#3e2c2a",
+          "pill": "誰のおかげで育った",
+          "strike": true,
+          "step": "2 / 6"
+        },
+        {
+          "from_line": 3,
+          "act": "battery_drain",
+          "bg": "#2a3630",
+          "step": "2 / 6"
+        }
+      ],
+      "lines": [
+        "1つ目、「まだ結婚しないの？」と帰省のたびに人生を採点する言葉だ。",
+        "幸せを急かされるほど、実家の玄関は重くなっていく。",
+        "2つ目、「誰のおかげで育ったの」は、口にしないでおこう。",
+        "無償の愛を借金に変えた瞬間、親子の心は離れていく。"
+      ]
+    },
+    {
+      "label": "3と4",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "pingpong_hijack",
+          "bg": "#283834",
+          "pill": "親の言う通りに",
+          "strike": true,
+          "step": "3 / 6"
+        },
+        {
+          "from_line": 1,
+          "act": "ball_to_thorn",
+          "bg": "#3c2a30",
+          "pill": "大丈夫だよ",
+          "strike": false,
+          "step": "3 / 6"
+        },
+        {
+          "from_line": 2,
+          "act": "billboard_praise",
+          "bg": "#24303e",
+          "pill": "あの子は立派なのに",
+          "strike": true,
+          "step": "4 / 6"
+        },
+        {
+          "from_line": 3,
+          "act": "spotlight_shadow",
+          "bg": "#403428",
+          "step": "4 / 6"
+        }
+      ],
+      "lines": [
+        "3つ目、「親の言う通りにしていれば」と結果で責めるのはやめよう。",
+        "つまずいた時に欲しいのは、正論ではなく「大丈夫だよ」の一言だ。",
+        "4つ目、「親戚のあの子は立派なのに」と誰かと比べる言葉だ。",
+        "いくつになっても、親からの比較ほど誇りを傷つけるものはない。"
+      ]
+    },
+    {
+      "label": "5と6",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "overwater_plant",
+          "bg": "#263630",
+          "pill": "心配だから…",
+          "strike": true,
+          "step": "5 / 6"
+        },
+        {
+          "from_line": 1,
+          "act": "conveyor_loop",
+          "bg": "#382c34",
+          "step": "5 / 6"
+        },
+        {
+          "from_line": 2,
+          "act": "bench_wall",
+          "bg": "#242c38",
+          "pill": "もう先が長くない",
+          "strike": true,
+          "step": "6 / 6"
+        },
+        {
+          "from_line": 3,
+          "act": "taxi_leave",
+          "bg": "#22303a",
+          "step": "6 / 6"
+        }
+      ],
+      "lines": [
+        "5つ目、「心配だから」と暮らしに口を出し続けるのは手放そう。",
+        "過度な心配は「あなたを信じていない」というサインになる。",
+        "そして一番深い溝を作る6つ目は、「親も先が長くない」で縛ることだ。",
+        "罪悪感で引き止めても、義務で帰る食卓に笑顔は生まれない。"
+      ]
+    },
+    {
+      "label": "本音と核心",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "mirror_pause",
+          "bg": "#3a3038",
+          "step": "本音と核心"
+        },
+        {
+          "from_line": 1,
+          "act": "warm_house_heart",
+          "bg": "#423428",
+          "step": "本音と核心"
+        },
+        {
+          "from_line": 2,
+          "act": "trees_distance",
+          "bg": "#283830",
+          "step": "本音と核心"
+        },
+        {
+          "from_line": 3,
+          "act": "moon_share",
+          "bg": "#243240",
+          "pill": "元気そうで安心したよ",
+          "strike": false,
+          "step": "本音と核心"
+        }
+      ],
+      "lines": [
+        "気づいただろうか。",
+        "6つとも、本当は「幸せでいてほしい」という親心の裏返しだ。",
+        "大人が帰りたい実家は、助言ではなく羽を休められる場所だ。",
+        "次に連絡が来たら、「元気そうで安心したよ」とだけ伝えてみよう。"
+      ]
+    }
+  ]
+}

@@ -109,7 +109,7 @@ Sự thật rùng mình, hình phạt, luật ngầm & đời sống thời Edo 
 | 15/12/2026 | なぜ男ではなく「江戸から出る女性」ばかりが髪の中まで調べられたのか？箱根関所の恐るべき真実 | Sự thật trạm kiểm soát Hakone thời Edo ('Nhập súng, xuất nữ'): chế độ con tin vợ con lãnh chúa, giấy thông hành 女手形 ghi từng nốt ruồi và bà giám thị 人見女 bắt xõa tóc xét hỏi phụ nữ rời Edo | #238 | `2026-12-15-edo-sekisho-deonna` |
 | 16/12/2026 | なぜ江戸の火消しは「燃えている家」ではなく「隣の無傷の家」を次々とぶち壊したのか？町火消しの壮絶すぎる真実 | Sự thật bi tráng về lính cứu hỏa 町火消し thời Edo: dùng sào móc 鳶口 giật sập nhà lành lặn cuối chiều gió để cắt đường lửa (破壊消火), máy bơm 竜吐水 xịt nước lên áo bông 刺子半纏 nặng 30kg của đồng đội trên mái nhà, người cầm cờ 纏持ち nặng 20kg, bí ẩn bỏ 3 chữ ひ・へ・ら thay bằng 百・千・万 và hiện vật tại Bảo tàng Phòng cháy Yotsuya | #253 | `2026-12-16-edo-hikeshi-hakai` |
 
-### Kênh 9 — Thực phẩm & Sức khỏe (từ 14/12/2026) (2 video)
+### Kênh 9 — Thực phẩm & Sức khỏe (từ 14/12/2026) (3 video)
 
 Soi nhãn thực phẩm siêu thị, phụ gia & ăn đúng sống thọ tuổi 40+ (`食と健康の裏知識`), khung `shoku`: ~50% Video B-roll thực phẩm tươi sáng + ~50% ảnh hàng Nhật thật + dải `原材料チェック` sát đáy (nêu danh mục chung, không bêu tên thương hiệu).
 
@@ -117,8 +117,9 @@ Soi nhãn thực phẩm siêu thị, phụ gia & ăn đúng sống thọ tuổi 
 | --- | --- | --- | --- | --- |
 | 14/12/2026 | 健康にいいと思って買いがち…実はほぼ油と添加物で出来ているスーパーの食品4選 | 4 thực phẩm siêu thị tưởng lành mạnh nhưng chủ yếu là dầu thực vật/đường/phụ gia & cách đọc nhãn mặt sau: コーヒーフレッシュ (0% sữa), カニカマ giá rẻ, 準チョコレート, みりん風調味料 | #228 | `2026-12-14-super-shokuhin-4sen` |
 | 15/12/2026 | 健康のために毎朝食べているのに…実は“糖分・塩分・添加物”が多すぎる要注意な朝食4選 | 4 món ăn sáng tưởng lành mạnh nhưng nhiều đường, muối và phụ gia cần lưu ý: granola tẩm đường/dầu thực vật, sữa chua uống có đường, xúc xích/giăm bông giá rẻ (nên chọn 無塩せき hoặc chần nước sôi) và ăn độc 1 chiếc bánh ngọt 菓子パン | #239 | `2026-12-15-choushoku-ng-4sen` |
+| 16/12/2026 | 本物だと思って毎日使っているのに…実は“糖分や添加物”だらけの要注意な調味料4選 | 4 loại gia vị dùng nấu ăn mỗi ngày tưởng tốt nhưng nhiều đường và phụ gia (đếm ngược từ thứ 4 đến số 1): hạt nêm hóa học, tương miso pha cồn 酒精, nước tương giá rẻ pha dịch axit amin và sốt salad không dầu ノンオイルドレッシング chứa nhiều đường lỏng | #254 | `2026-12-16-shoku-choumiryou-4sen` |
 
-### Kênh 10 — Đền chùa & Lễ nghi Nhật (từ 14/12/2026) (2 video)
+### Kênh 10 — Đền chùa & Lễ nghi Nhật (từ 14/12/2026) (3 video)
 
 Phép tắc đi lễ đền Thần đạo, tâm linh & phong tục truyền thống Nhật (`神社・風習と日本の禁忌`), khung `jinja`: ảnh 4K & Video B-roll đền chùa Nhật lộ 100% không khung che + chữ Mincho sơn son thếp vàng + dải quy tắc mảnh sát đáy.
 
@@ -126,13 +127,14 @@ Phép tắc đi lễ đền Thần đạo, tâm linh & phong tục truyền th�
 | --- | --- | --- | --- | --- |
 | 14/12/2026 | 良かれと思ってやりがち…実は神様に失礼になる神社参拝のNG行動4選 | 4 điều kiêng kỵ khi đi lễ đền Thần đạo: đi giữa lối 正中, ném đồng xu お賽銭 từ xa, ngậm trực tiếp gáo nước 手水舎 và chỉ cầu xin cá nhân mà không xưng tên cảm tạ trước | #229 | `2026-12-14-jinja-ng-sahou` |
 | 15/12/2026 | 古いお守りをそのままにしていませんか？実は神様に失礼になる「お守り・御札」のNGな扱い方4選 | 4 điều kiêng kỵ thất lễ với Thần Phật khi giữ bùa hộ mệnh お守り và thẻ gỗ 御札 dịp cuối năm: vứt vào thùng rác thay vì nộp 古札納所, mở túi xem 御神体 bên trong, trả nhầm bùa đền Thần đạo sang chùa Phật giáo và đặt 御札 quay hướng Bắc hoặc thấp hơn tầm mắt | #240 | `2026-12-15-omamori-ng-4sen` |
+| 16/12/2026 | 年末にうっかりやると歳神様に失礼…「正月飾り・鏡餅」のやってはいけないNG作法4選 | 4 điều đại kỵ thất lễ với Thần năm mới 歳神様 khi bày đồ trang trí Tết và bánh dày 鏡餅 cuối năm (đếm ngược từ thứ 4 đến số 1): vứt chung rác thay vì どんど焼き, dùng lại dây 注連縄 năm cũ, dùng dao cắt bánh 鏡餅 ngày 鏡開き và bày vội ngày 29/12 hoặc 31/12 thay vì trước 28/12 | #255 | `2026-12-16-jinja-shougatsu-ng4sen` |
 
 ### Kênh 11 — Review phim B (ĐÃ DỪNG 14/12/2026 — kênh đã nghỉ hẳn, không ghi video mới vào đây) (0 video)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 
-### Kênh 12 — Truyện 2ch gia đình A (từ 8/12/2026; nâng cấp Kiểu 1 ngày 15/12/2026) (2 video)
+### Kênh 12 — Truyện 2ch gia đình A (từ 8/12/2026; nâng cấp Kiểu 1 ngày 15/12/2026) (3 video)
 
 Truyện bảng tin `2ch` gia đình – điều dưỡng cha mẹ già – thừa kế lật kèo (kênh ở lại beta), khung `2ch` (`news/talk.py`): **Kiểu 1 bắt buộc có nhân vật `いらすとや` ghép cảnh nhà Nhật đổi biểu cảm ở nửa trên + 1 hộp thoại chữ to ở nửa dưới + phân giọng nam/nữ `VOICEVOX` theo vai** (cấm dựng bảng toàn chữ cũ).
 
@@ -140,8 +142,9 @@ Truyện bảng tin `2ch` gia đình – điều dưỡng cha mẹ già – th�
 | --- | --- | --- | --- | --- |
 | 14/12/2026 | 回復した義母が放った一言で家族の運命がひっくり返りました | Nàng dâu một mình chăm mẹ chồng liệt giường 8 năm bị mẹ chồng và chồng phủi ơn đuổi ra khỏi nhà, lật kèo vì căn nhà đang ở đứng tên bố đẻ nàng dâu | #222 | `2026-12-14-2ch-gibo-meigi` |
 | 15/12/2026 | 父の葬儀直後に「長男の俺が実家と土地を全部継ぐ！介護した妹には仏壇だけやるｗ」と奪った兄の末路 | Truyện 2ch Kiểu 1 có tranh nhân vật & lồng tiếng nam nữ: vợ chồng anh cả bỏ mặc bố già 6 năm nhưng đòi chiếm trọn căn nhà cũ ở quê, em gái vui vẻ sang tên nhường luôn phí phá dỡ 450 vạn yên cùng thuế đất trống tăng gấp 6 lần còn mình nhận tiền bảo hiểm 2000 vạn yên | #241 | `2026-12-15-2ch-ani-furusato-souzoku` |
+| 16/12/2026 | 定年退職の翌日に「退職金2400万円と年金は俺一人の金だ！専業主婦には1円もやらんｗ」と離婚届を突きつけた夫の末路 | Truyện 2ch Kiểu 1 có 14 tranh nhân vật & lồng tiếng nam nữ: chồng vừa nghỉ hưu cùng mẹ chồng đòi đuổi vợ nội trợ 32 năm ra đường tay trắng để ôm 2400 vạn yên cưới nhân tình trẻ, bị vợ phong tỏa tài khoản chia đôi 1200 vạn yên, chia lương hưu 3号分割 và đòi bồi thường ngoại tình 300 vạn yên | #256 | `2026-12-16-2ch-taishokukin-rikon` |
 
-### Kênh 13 — Tâm lý người trưởng thành (từ 14/12/2026; nâng cấp chuẩn `@tosi_hitomote` ngày 15/12/2026) (2 video)
+### Kênh 13 — Tâm lý người trưởng thành (từ 14/12/2026; nâng cấp chuẩn `@tosi_hitomote` ngày 15/12/2026) (3 video)
 
 Tâm lý & câu nói cấm kỵ tuổi `35–75+` (vợ chồng, cha mẹ – con cái trưởng thành, bạn bè, tuổi trung niên): **bố cục 3 tầng thẻ trắng chữ Mincho + sân khấu `16:9` hoạt hình cắt giấy 2D trên vân giấy Washi với 25 ẩn dụ thị giác đổi liên tục theo từng câu + phụ đề trượt sáng** (`news/neon.py`), không câu mồi sau tiêu đề. (Hai bài tâm lý vẽ cũ không làm lại: `hitonome-sakkaku`, `uso-boro`).
 
@@ -149,6 +152,7 @@ Tâm lý & câu nói cấm kỵ tuổi `35–75+` (vợ chồng, cha mẹ – co
 | --- | --- | --- | --- | --- |
 | 14/12/2026 | 夫婦で、言ってはいけない6つの言葉 | 6 câu nói cấm kỵ giữa vợ chồng tuổi trung niên & cao niên, bước ngoặt 気づいただろうか và vòng lặp kết về câu ありがとう | #223 | `2026-12-14-fuufu-6kotoba` |
 | 15/12/2026 | 歳を重ねるほど、周りから人が離れていく6つの口癖 | 6 câu cửa miệng khiến người xung quanh âm thầm rời xa khi càng lớn tuổi (khoe khổ ngày xưa, nhân danh 'vì tốt cho con/em', than 'già rồi', đay nghiến 'đã bảo mà', mở lời bằng 'nhưng mà' và tự ti thử lòng), cùng cách lắng nghe bằng một cái gật đầu | #242 | `2026-12-15-hito-hanareru-6kuchiguse` |
+| 16/12/2026 | 大人になった我が子に、親が言ってはいけない6つの言葉 | 6 câu nói xuất phát từ lòng thương của cha mẹ nhưng lại đẩy con cái trưởng thành ngại về nhà (giục kết hôn, kể công nuôi dưỡng, trách không nghe lời bố mẹ, so sánh với con người khác, can thiệp vì lo lắng và trói buộc bằng câu bố mẹ chẳng sống bao lâu), cùng lời nhắn ấm áp để nhà luôn là nơi con về nghỉ ngơi | #257 | `2026-12-16-otona-wagako-6kotoba` |
 
 #### Sinh vật kỳ lạ & bài đăng dài — trước là Kênh 13 (ĐÃ DỪNG 14/12/2026, không ghi video mới vào đây) (3 video)
 
@@ -158,7 +162,7 @@ Tâm lý & câu nói cấm kỵ tuổi `35–75+` (vợ chồng, cha mẹ – co
 | 13/12/2026 | 30年以上凍っていた生き物が、目を覚まして卵を産んだ | Gấu nước クマムシ đông lạnh hơn 30 năm ở Nam Cực tỉnh lại đẻ trứng | #208 | `2026-12-13-kumamushi` |
 | 14/12/2026 | 足をなくしても骨ごと生えてくるウーパールーパーの秘密 | Kỳ giông Mexico ウーパールーパー mọc lại chân, tim, mắt | #213 | `2026-12-14-uupa-ruupa` |
 
-### Kênh 14 — Bí ẩn Bản đồ & Địa lý (từ 14/12/2026; nâng cấp Hướng 1 ngày 15/12/2026) (2 video)
+### Kênh 14 — Bí ẩn Bản đồ & Địa lý (từ 14/12/2026; nâng cấp Hướng 1 ngày 15/12/2026) (3 video)
 
 Bản đồ sốc / sinh tồn thiên tai / nghịch lý địa lý Nhật Bản (`news/chiri.py`, khung `chiri`): **mở `0.0s` bắt buộc bằng bản đồ tô mảng màu tương phản rực viền trắng trên biển xanh cô-ban + vòng tâm chấn đỏ/con số lớn + cú `slam-zoom` `1.6s` đầu** (cấm mở `0.0s` bằng ảnh vệ tinh xám mờ, cấm câu mở *「日本の地図をよく見ると…」*).
 
@@ -166,6 +170,7 @@ Bản đồ sốc / sinh tồn thiên tai / nghịch lý địa lý Nhật Bản
 | --- | --- | --- | --- | --- |
 | 14/12/2026 | 和歌山県なのに和歌山と1ミリも接していない「日本唯一の飛び地の村」の謎 | Bí ẩn làng Kitayama (~400 dân) thuộc tỉnh Wakayama nhưng bị Mie và Nara bao vây 360° không chạm đất mẹ 1mm nào, chọn theo dòng sông Kumano thả bè gỗ suốt hơn 150 năm | #224 | `2026-12-14-kitayama-tobichi` |
 | 15/12/2026 | すぐ目の前は四国なのに…なぜ「淡路島」は徳島県ではなく兵庫県になったのか？ | Bí ẩn bản đồ Nhật Bản: đảo Awaji cách Shikoku (Tokushima) chỉ 1,3 km và thuộc phiên Tokushima suốt thời Edo, nhưng vì xung đột đẫm máu Kōgo Jihen (1870) tại thành Sumoto nên năm 1876 chính phủ Minh Trị cắt sang tỉnh Hyōgo cách 3,6 km biển | #243 | `2026-12-15-awajishima-hyogo-naze` |
+| 16/12/2026 | 南海トラフ地震からわずか「1分」で津波が到達する町…本州最南端・串本町が下した命の決断 | Bản đồ sinh tồn thiên tai Nhật Bản: thị trấn Kushimoto (串本町, cực Nam Honshu thuộc Wakayama) nơi sóng thần cao tới 17m ập vào dải đất trung tâm rộng chỉ 800m sau đúng 1 phút khi động đất Nankai Trough xảy ra, và quyết định dời toàn bộ tòa thị chính, bệnh viện công, sở cứu hỏa lên đồi cao trên 30m | #258 | `2026-12-16-kushimoto-tsunami-1pun` |
 
 #### Danh hoạ & sự thật tàn nhẫn — trước là Kênh 14 (ĐÃ DỪNG 14/12/2026, không ghi video mới vào đây) (3 video)
 
