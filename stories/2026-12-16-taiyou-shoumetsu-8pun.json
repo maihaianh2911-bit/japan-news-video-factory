@@ -1,0 +1,105 @@
+{
+  "stage": "find",
+  "title": "もし太陽が突然消えたら…8分20秒後の東京を襲う“衝撃の結末”",
+  "date": "2026-12-16",
+  "style": "kagaku",
+  "kicker": "宇宙と地球の謎",
+  "keywords": [
+    "8分20秒",
+    "秒速30キロ",
+    "マイナス73度",
+    "マイナス200度",
+    "酸素や窒素",
+    "熱水噴出孔"
+  ],
+  "pace": {
+    "speed": 1.23,
+    "line_pause": 0.06,
+    "scene_pause": 0.14
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3",
+    "file:stories/media/2026-12-16-taiyou-shoumetsu-8pun/01_hook_tokyo_sun_8m20s.mp4",
+    "file:stories/media/2026-12-16-taiyou-shoumetsu-8pun/02_light_travel_150m_km.mp4",
+    "file:stories/media/2026-12-16-taiyou-shoumetsu-8pun/03_tokyo_fuji_blackout.mp4",
+    "file:stories/media/2026-12-16-taiyou-shoumetsu-8pun/04_gravity_snap_30kms.mp4",
+    "file:stories/media/2026-12-16-taiyou-shoumetsu-8pun/05_earth_cooling_0c.mp4",
+    "file:stories/media/2026-12-16-taiyou-shoumetsu-8pun/06_ocean_freeze_minus73c.mp4",
+    "file:stories/media/2026-12-16-taiyou-shoumetsu-8pun/07_air_snow_minus200c.mp4",
+    "file:stories/media/2026-12-16-taiyou-shoumetsu-8pun/08_deepsea_geothermal_vent.mp4",
+    "file:stories/media/2026-12-16-taiyou-shoumetsu-8pun/09_past_sunlight_50oku.mp4",
+    "video:nasa:Sun solar flare SDO",
+    "video:nasa:Earth night ISS",
+    "video:noaa:hydrothermal vent",
+    "nasa:Sun Solar Dynamics Observatory",
+    "nasa:Earth from space",
+    "nasa:Full Moon LRO",
+    "wiki:東京湾",
+    "wiki:富士山",
+    "wiki:熱水噴出孔"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.28
+  },
+  "scenes": [
+    {
+      "label": "空白の8分20秒",
+      "headline": "太陽が消えても8分間は気づかない",
+      "lines": [
+        {
+          "text": "もし今この瞬間、太陽が消えても東京は8分間まったく気づきません。",
+          "quote": true
+        },
+        "太陽の光は地球へ届くまでに8分20秒かかるため、消えたあとも東京の空には幻の太陽が輝き続けます。"
+      ]
+    },
+    {
+      "label": "秒速30kmで脱線",
+      "value": "8分20秒後",
+      "evidence": "光と重力が同時に消滅｜秒速30kmで宇宙へ放り出される",
+      "lines": [
+        "しかし8分20秒後、最後の光が届いた瞬間に真昼の東京や富士山は一瞬で真っ暗闇に包まれます。",
+        "太陽の光を反射していた月も同時に夜空から消え、さらに太陽の重力まで失われます。",
+        "つなぎ止める綱が切れた地球は、秒速30キロという猛スピードで暗黒の宇宙へまっすぐ放り出されるのです。"
+      ]
+    },
+    {
+      "label": "マイナス73度",
+      "value": "マイナス73度",
+      "evidence": "1週間で平均0度｜1年後には東京湾も太平洋も氷結",
+      "lines": [
+        "それでも大気が毛布の役割を果たすため、私たちがその日のうちに凍りつくことはありません。",
+        "1週間で地球の平均気温は0度まで下がり、光合成が止まってほとんどの植物が枯れ始めます。",
+        "そして1年後にはマイナス73度へ突入し、東京湾も太平洋も海面から分厚い氷で閉ざされてしまいます。"
+      ]
+    },
+    {
+      "label": "マイナス200度",
+      "value": "マイナス200度",
+      "evidence": "空気が凍って雪になる地上｜深海の熱水噴出孔では生命が存続",
+      "lines": [
+        "静かな氷の星に見えますが、本当の悪夢はここからです。",
+        "数年後には地上はマイナス200度を下回り、なんと空気中の酸素や窒素までが凍って雪のように東京のビル街へ降り積もります。",
+        {
+          "text": "ところが厚い氷の下の深海だけは地球自身の地熱で凍らず、海底の熱水噴出孔の周りでは何億年も生命が生き延びるのです。",
+          "say": "ところが厚い氷の下の深海だけは地球自身のちねつで凍らず、海底のねっすいふんしゅつこうの周りでは何億年も生命が生き延びるのです。"
+        }
+      ]
+    },
+    {
+      "label": "8分20秒前の姿",
+      "headline": "今浴びている日差しは8分20秒前の光",
+      "lines": [
+        "ちなみに本物の太陽はあと50億年も燃え続けますが、私たちが今浴びている日差しは、実は8分20秒前に太陽を出発した過去の光なのです。"
+      ]
+    }
+  ],
+  "issue": 248
+}

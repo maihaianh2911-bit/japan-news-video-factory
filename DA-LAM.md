@@ -13,7 +13,7 @@ Tiêu đề mỗi bảng ghi số kênh của nó: `python tools/video_issue.py 
 
 ## Các bảng kênh vận hành (chốt 14/12/2026)
 
-### Kênh 2 — Khoa học Vũ trụ & Trái Đất (từ 14/12/2026) (3 video)
+### Kênh 2 — Khoa học Vũ trụ & Trái Đất (từ 14/12/2026) (4 video)
 
 Vũ trụ, tàu thăm dò, hành tinh & giả định sinh tồn Vũ trụ – Trái Đất (`もしもの地球・宇宙の衝撃科学`), khung `kagaku`: video `.mp4` mô phỏng 30fps + `video:nasa:...` & ảnh 4K Public Domain (`nasa:...`, ESO) lộ 100% không khung che + dải thông số mảnh sát đáy. Đọc thêm bảng `Khoa học vũ trụ — trước là Kênh 4 (ĐÃ DỪNG)` bên dưới để không lặp đề tài.
 
@@ -22,6 +22,7 @@ Vũ trụ, tàu thăm dò, hành tinh & giả định sinh tồn Vũ trụ – T
 | 14/12/2026 | 昭和52年に旅立った「ボイジャー1号」が人類初の“1光日”の彼方で起こした奇跡 | Tàu Voyager 1 phóng năm Shōwa 52 chạm cột mốc 1 ngày ánh sáng (25,9 tỷ km), phục hồi tín hiệu kỳ diệu tháng 12/2026 và mang đĩa vàng ghi tiếng sáo Shakuhachi cùng lời chào tiếng Nhật bay mãi giữa vũ trụ | #225 | `2026-12-14-voyager-1koujitsu` |
 | 15/12/2026 | 土星の氷の衛星「エンケラドゥス」から宇宙へ噴き出す“巨大な海の柱”と生命の証拠 | Vệ tinh băng Enceladus của Sao Thổ phun cột nước biển khổng lồ vào vũ trụ, nhóm ĐH Tokyo chứng minh mạch nước nóng >90°C dưới đáy biển và phát hiện phốt-pho nồng độ cao cho sự sống | #233 | `2026-12-15-enceladus-umi` |
 | 16/12/2026 | もし月が地球に落ちてきたら…衝突する前に空の上で砕け散る“衝撃の結末” | Giả định Mặt Trăng rơi về Trái Đất: sóng thần 1.000m ập vào vịnh Tokyo 2 lần/ngày, núi lửa Phú Sĩ phun trào, Mặt Trăng vỡ vụn ngay trên không trung ở giới hạn Roche 18.000km (thấp hơn vệ tinh thời tiết Himawari) tạo vành đai như Sao Thổ kèm mưa thiên thạch hàng thế kỷ, và sự thật Mặt Trăng đang rời xa 3,8cm/năm bằng tốc độ mọc móng tay | #246 | `2026-12-16-tsuki-rakka-roche` |
+| 16/12/2026 | もし太陽が突然消えたら…8分20秒後の東京を襲う“衝撃の結末” | Giả định Mặt Trời đột ngột biến mất: 8 phút 20 giây Mặt Trời ảo vẫn sáng trên bầu trời Tokyo, Trái Đất đứt dây lực hấp dẫn lao thẳng vào vũ trụ với tốc độ 30km/s, sau 1 năm vịnh Tokyo đóng băng ở -73°C, vài năm sau oxy và nitơ hóa tuyết ở -200°C nhưng sự sống vẫn tồn tại hàng trăm triệu năm quanh miệng phun thủy nhiệt đáy biển sâu | #248 | `2026-12-16-taiyou-shoumetsu-8pun` |
 
 ### Kênh 3 — Sao Nhật A (ĐÃ DỪNG 14/12/2026 — kênh đã nghỉ hẳn, ngoài Beta, không ghi video mới vào đây) (2 video)
 
@@ -32,13 +33,14 @@ Chỉ giữ lại để tra chống trùng cho Kênh 1 (`昭和の物語`).
 | 13/12/2026 | 梅宮辰夫と娘アンナ、父の墓前の結婚報告 | Umemiya Tatsuo cả đời phản đối người yêu của con gái ("Haga là cây cầu mục"), mất năm 2019 khi hai bố con chưa làm hòa; 2024 Anna ung thư vú giai đoạn 3, ra mộ bố ngày giỗ; 2025 cưới người chồng sau 10 ngày quen và dẫn anh ra mộ bố báo hỷ (kịch bản chủ kênh viết, ảnh tự tìm) | #211 | `2026-12-13-umemiya-anna` |
 | 14/12/2026 | 岡江久美子さんが亡くなって6年、夫・大和田獏の今 | 6 năm sau khi Okae Kumiko mất vì Covid (4/2020): tin nhắn cuối "非常に不安だ", Owada Baku chỉ được nhìn mặt vợ qua lớp nhựa trong ("お前は、死んでもきれいだな"), ôm tro cốt vợ về nhà; 2023 nói "深い穴"; nay 75 tuổi đứng bếp thay vợ, đăng món ăn lên Instagram (kịch bản Claude viết, chủ kênh duyệt, ảnh tự tìm) | #215 | `2026-12-14-okae-owada` |
 
-### Kênh 4 — Động vật & Sinh vật Biển sâu (từ 15/12/2026) (1 video)
+### Kênh 4 — Động vật & Sinh vật Biển sâu (từ 15/12/2026) (2 video)
 
-Giải mã sự thật hài hước & sinh tồn của Động vật hoang dã & Sinh vật biển (`おもしろ動物・深海の裏生態`), giọng trầm `青山龍星` đọc văn nói bình dân (`実はコイツら…`) + câu cà khịa Kansai chữ Vàng, khung `yasei` (`news/yasei.py`): nền đen `#000000` + khung Video `1080×876` ở giữa (`85–95%+` Video `.mp4` từ Commons/NOAA, Hook `0.0 s` 100% Video) + chữ tròn Trắng trên / Vàng dưới. Đọc thêm bảng `Sinh vật kỳ lạ — trước là Kênh 13 (ĐÃ DỪNG)` bên dưới để không lặp 2 loài đã dựng (`クマムシ` #208, `ウーパールーパー` #213).
+Giải mã sự thật hài hước & sinh tồn của Động vật hoang dã & Sinh vật biển (`おもしろ動物・深海の裏生態`), giọng trầm `青山龍星` đọc văn nói bình dân (`実はコイツら…`) + câu cà khịa Kansai chữ Vàng, khung `yasei` (`news/yasei.py`): nền đen `#000000` + khung Video `1080×1020` ở giữa (`85–95%+` Video `.mp4` từ Commons/NOAA, Hook `0.0 s` 100% Video) + chữ tròn Trắng trên / Vàng dưới. Đọc thêm bảng `Sinh vật kỳ lạ — trước là Kênh 13 (ĐÃ DỪNG)` bên dưới để không lặp 2 loài đã dựng (`クマムシ` #208, `ウーパールーパー` #213).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 15/12/2026 | なんでラッコは寝る時わざわざ手を繋いで浮いてるん？あざと可愛い裏の必死すぎる生態 | Giải mã sự thật sinh tồn hài hước của rái cá biển (ラッコ): nắm tay và quấn rong biển để khỏi trôi mất, xoa má ép khí chống chết cóng với 800 triệu sợi lông, túi dưới nách cất đá riêng, ăn 25% cơ thể mỗi ngày và chỉ còn 2 cá thể ở thủy cung Toba | #245 | `2026-12-15-rakko-ura-seitai` |
+| 16/12/2026 | なんでタコは心臓が3つもあって足が8本バラバラに動くん？ほぼ地球外生命体すぎる裏生態 | Giải mã sinh thái kỳ dị của bạch tuộc (タコ): 3 quả tim và máu xanh đồng, 2/3 hệ thần kinh nằm ở 8 xúc tu tự nếm và làm việc độc lập, chui lọt khe đồng 500 yên, ngụy trang màu sắc lẫn gai nhám trong 0,2 giây và bạch tuộc mẹ nhịn ăn thổi nước chăm trứng đến hết đời | #249 | `2026-12-16-tako-ura-seitai` |
 
 #### 昭和の物語 — trước là Kênh 4 (ĐÃ DỪNG 15/12/2026, không ghi video mới vào đây) (2 video)
 
@@ -57,12 +59,13 @@ Bản thử đã làm (không lặp lại): `2026-12-11-thu-uchu-taiyo-nashi` (T
 | 13/12/2026 | もし宇宙服を着て木星に飛び込んだら | Nhảy vào sao Mộc trong bộ đồ phi hành gia: mây amoniac, sét, hydro kim loại lỏng | #207 | `2026-12-13-mokusei-dive` |
 | 14/12/2026 | もし地球の回転が止まったら | Nếu Trái Đất ngừng quay: gió vượt tốc độ âm thanh, một ngày dài một năm, biển dồn về hai cực | #216 | `2026-12-14-jiten-teishi` |
 
-### Kênh 5 — Quy luật ngầm Xã hội & Tiền bạc (từ 15/12/2026) (0 video)
+### Kênh 5 — Quy luật ngầm Xã hội & Tiền bạc (từ 15/12/2026) (1 video)
 
 Châm biếm phân hóa giàu nghèo, cơ chế thuế/tài sản & quy luật ngầm công sở Nhật (`社会の裏ルール`, theo mẫu `makotosan1.2`, bỏ đoạn bán khóa học cuối bài): tranh manga châm biếm 2D Nhật Bản (`日本風刺漫画・アニメ塗り`, bối cảnh & nhân vật Nhật 100%, khóa mẫu `stories/media/library/ura-style/`, cấm nét biếm họa phương Tây) full `9:16` + chữ Mincho trắng/đỏ/hộp đen phát sáng giữa ngực (`news/ura.py`, khung `ura`).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
+| 16/12/2026 | なぜ真面目に残業する人ほど一生お金が残らないのか？会社も学校も絶対に教えない「給与と税金」の裏ルール | Châm biếm quy luật ngầm lương & thuế: người làm công tăng ca bị khấu trừ thuế/bảo hiểm xã hội ngay tại nguồn (xô thủng đáy), sự đối lập thứ tự trừ tiền giữa người làm công và người nắm tài sản, lý do trường học không dạy và tâm lý đám đông kéo chân nhau nơi công sở Nhật | #250 | `2026-12-16-ura-kyuyo-zeikin` |
 
 #### Cổ tích & Truyền thuyết — trước là Kênh 5 (ĐÃ DỪNG 15/12/2026, không ghi video mới vào đây) (2 video)
 
@@ -72,7 +75,7 @@ Châm biếm phân hóa giàu nghèo, cơ chế thuế/tài sản & quy luật n
 | 15/12/2026 | 「行きはよいよい帰りは怖い」童謡『通りゃんせ』に隠された江戸の関所と7歳の子どもの真実 | Bí ẩn câu hát 'Lúc đi dễ dàng, lúc về đáng sợ' trong đồng dao Tōryanse: đền Miyoshino nằm trong thành Kawagoe bị lính gác xét hỏi mật thám lượt về và nỗi đau cha mẹ nghèo gửi con 7 tuổi đi ở đợ | #235 | `2026-12-15-tooryanse-ura` |
 
 
-### Kênh 6 — Thế chiến 2 (từ 8/12/2026; nâng cấp 14/12/2026) (6 video)
+### Kênh 6 — Thế chiến 2 (từ 8/12/2026; nâng cấp 14/12/2026) (7 video)
 
 Hồ sơ góc khuất Thế chiến 2 & Thời Shōwa (`1930–1975`), nhịp nhanh gọn `62–66 giây`, mở hình tư liệu ngay từ `0.0s` (không để bìa đen tĩnh 5 giây): phim tư liệu Public Domain (`video:` Commons / US National Archives) + bản đồ chiến sự (`tools/kiroku_zu.py`) + ảnh tư liệu thật, khung `kiroku`. Một sự kiện chỉ kể một lần.
 
@@ -84,8 +87,9 @@ Hồ sơ góc khuất Thế chiến 2 & Thời Shōwa (`1930–1975`), nhịp nh
 | 14/12/2026 | ミッドウェー海戦：日本海軍はなぜ1日で空母4隻を失ったのか | Trận Midway 6/1942: bức điện giả 'AF thiếu nước ngọt', Nhật mất 4 tàu sân bay trong một ngày | #212 | `2026-12-14-midway` |
 | 14/12/2026 | 原爆投下の第一候補だった「京都」を、土壇場でリストから消させた男の正体 | Bộ trưởng Chiến tranh Mỹ Henry Stimson 3 lần bác bỏ danh sách mục tiêu và thuyết phục Tổng thống Truman gạch tên Kyoto khỏi mục tiêu ném bom nguyên tử số 1 chỉ 12 ngày trước Hiroshima | #220 | `2026-12-14-kyoto-genbaku-kaihi` |
 | 15/12/2026 | 5200人を1人も死なせずに救出した太平洋戦争の奇跡「キスカ島撤退作戦」と木村昌福の決断 | Chiến dịch rút quân kỳ diệu khỏi đảo Kiska (7/1943): Chuẩn đô đốc Kimura Masatomi dám quay đầu chờ sương mù, cho lính vứt súng xuống biển đón trọn 5.183 người trong 55 phút không tốn 1 mạng trước 34.000 quân Đồng minh | #236 | `2026-12-15-kiska-kiseki` |
+| 16/12/2026 | アメリカ軍が技術の漏洩を恐れてハワイ沖に沈めた…日本海軍の極秘・巨大潜水空母「伊400」の衝撃 | Tàu ngầm sân bay tối mật I-400 (伊400) dài 122m đi 1,5 vòng Trái Đất không tiếp dầu, mang 3 thủy phi cơ Seiran (晴嵐) dự định tập kích kênh đào Panama, khiến Hải quân Mỹ kinh ngạc trước thân tàu hình số 8 và lớp cao su hấp thụ radar rồi bí mật đánh chìm xuống đáy biển 700m ngoài khơi Hawaii năm 1946 để chặn Liên Xô | #251 | `2026-12-16-i400-sensuikubo` |
 
-### Kênh 7 — Mẹo Ô tô & Đời sống (đổi ngách 15–16/12/2026 chuẩn `@ensutoking`; tên cũ 14/12: Tiền bạc & Chế độ) (2 video cũ trước khi đổi ngách)
+### Kênh 7 — Mẹo Ô tô & Đời sống (đổi ngách 15–16/12/2026 chuẩn `@ensutoking`; tên cũ 14/12: Tiền bạc & Chế độ) (3 video)
 
 Mẹo Ô tô / Bằng lái xe (`中型車8t`, số bằng lái, nút `A/C`, xe cảnh sát chìm, `ETC`), Tiền điện gia dụng & Luật mới / Cảnh báo lừa đảo sát sườn người Nhật (`news/okane.py`, khung `okane`): `0.0–4.8s` vật thật full `1080×1920` + vòng/mũi tên đỏ bám chặt chi tiết + chữ `MPLUS1p-Black` Đỏ/Vàng nổ đủ trong `1.0s` đầu → **nhảy thẳng vào `第3位` / `1つ目` ở giây `~4.8` (0 giây câu mồi)**; thân bài `1080×1350` đáy đen, `16–22` cảnh nhanh + phụ đề 3 màu Đỏ–Vàng–Trắng tại `y=1015`.
 
@@ -93,8 +97,9 @@ Mẹo Ô tô / Bằng lái xe (`中型車8t`, số bằng lái, nút `A/C`, xe c
 | --- | --- | --- | --- | --- |
 | 14/12/2026 | 役所は教えてくれない…申請しないと1円ももらえない国のお金4選 | 4 khoản tiền nhà nước không tự đi nộp đơn là mất trắng 0 yên: 高年齢求職者給付金 (tối đa ~37 vạn), 葬祭費・埋葬料 (3–7 vạn), 介護住宅改修費助成 (tối đa 18 vạn, bắt buộc nộp trước khi thi công), 高額介護合算療養費 | #227 | `2026-12-14-shinsei-okane-4sen` |
 | 15/12/2026 | 良かれと思ってやると大損…親が亡くなった直後に絶対やってはいけないNG手続き4選 | 4 thủ tục cấm kỵ ngay sau khi cha mẹ qua đời dễ mất tiền oan hoặc gánh nợ: tự rút tiền tài khoản bị tính là 単純承認 mất quyền từ chối thừa kế, bỏ quên 未支給年金 ở 年金事務所, vứt sớm giấy tờ bảo hiểm và quên hủy thẻ/thuê bao | #237 | `2026-12-15-oya-souzoku-ng4sen` |
+| 16/12/2026 | 【警察は教えてくれない】良かれと思ってやると一発で反則金…ベテラン運転手ほどやりがちな“うっかり交通違反”3選 | 3 lỗi giao thông tài xế lâu năm dễ mất tiền phạt và bằng Vàng: bấm còi cảm ơn サンキュークラクション (3.000 yên), không dừng trước vạch qua đường có người chờ sau ký hiệu ダイヤマーク (9.000 yên + 2 điểm mất bằng Vàng), đè vạch liền vàng trước ngã tư chuyển làn (6.000 yên + 1 điểm), kèm mẹo nhận diện xe cảnh sát ngầm gương chiếu hậu đôi 2 tầng | #252 | `2026-12-16-okane-koutsuu-ng3sen` |
 
-### Kênh 8 — Giai thoại Edo – Chiến Quốc (từ 14/12/2026, chuyển về repo news) (2 video)
+### Kênh 8 — Giai thoại Edo – Chiến Quốc (từ 14/12/2026, chuyển về repo news) (3 video)
 
 Sự thật rùng mình, hình phạt, luật ngầm & đời sống thời Edo – Chiến Quốc: tranh khắc gỗ `浮世絵・絵巻` thật (`jps:`, `wiki:`), ảnh bảo tàng/di tích, bản đồ `tools/kiroku_zu.py`, và tranh AI cùng nét khắc gỗ/giấy washi bù cảnh thiếu; khung `edo`. Đọc thêm bảng `Đấu trí thời Sengoku (ĐÃ DỪNG)` và `Đời sống thời Edo (ĐÃ DỪNG)` bên dưới để không trùng đề tài. (Trước 14/12/2026 kênh 8 ở repo remix đã làm: `curie-tokkyo` #59, `hepburn-unicef` #60, `kodokushi-genba` #58 — đã dừng).
 
@@ -102,6 +107,7 @@ Sự thật rùng mình, hình phạt, luật ngầm & đời sống thời Edo 
 | --- | --- | --- | --- | --- |
 | 14/12/2026 | 死刑を免れたはずの罪人が泣いて震えた、江戸の「島流し」の過酷すぎる真実 | Sự thật tàn khốc của hình phạt lưu đày ra đảo (島流し) thời Edo khiến tội nhân khóc xin xử tử: cắt đứt hộ tịch, không cấp lương thực, hải lưu Kuroshio giam cầm hơn 20 năm và những bia mộ tròn hướng về Edo trên đảo Hachijō-jima | #221 | `2026-12-14-edo-shimanagashi` |
 | 15/12/2026 | なぜ男ではなく「江戸から出る女性」ばかりが髪の中まで調べられたのか？箱根関所の恐るべき真実 | Sự thật trạm kiểm soát Hakone thời Edo ('Nhập súng, xuất nữ'): chế độ con tin vợ con lãnh chúa, giấy thông hành 女手形 ghi từng nốt ruồi và bà giám thị 人見女 bắt xõa tóc xét hỏi phụ nữ rời Edo | #238 | `2026-12-15-edo-sekisho-deonna` |
+| 16/12/2026 | なぜ江戸の火消しは「燃えている家」ではなく「隣の無傷の家」を次々とぶち壊したのか？町火消しの壮絶すぎる真実 | Sự thật bi tráng về lính cứu hỏa 町火消し thời Edo: dùng sào móc 鳶口 giật sập nhà lành lặn cuối chiều gió để cắt đường lửa (破壊消火), máy bơm 竜吐水 xịt nước lên áo bông 刺子半纏 nặng 30kg của đồng đội trên mái nhà, người cầm cờ 纏持ち nặng 20kg, bí ẩn bỏ 3 chữ ひ・へ・ら thay bằng 百・千・万 và hiện vật tại Bảo tàng Phòng cháy Yotsuya | #253 | `2026-12-16-edo-hikeshi-hakai` |
 
 ### Kênh 9 — Thực phẩm & Sức khỏe (từ 14/12/2026) (2 video)
 

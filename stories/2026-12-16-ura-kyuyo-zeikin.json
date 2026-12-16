@@ -1,0 +1,127 @@
+{
+  "stage": "find",
+  "title": "なぜ真面目に残業する人ほど一生お金が残らないのか？会社も学校も絶対に教えない「給与と税金」の裏ルール",
+  "date": "2026-12-16",
+  "style": "ura",
+  "kicker": "社会の裏ルール",
+  "pace": {
+    "speed": 1.23,
+    "line_pause": 0.08,
+    "scene_pause": 0.14
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3",
+    "file:stories/media/2026-12-16-ura-kyuyo-zeikin/01.jpg",
+    "file:stories/media/2026-12-16-ura-kyuyo-zeikin/02.jpg",
+    "file:stories/media/2026-12-16-ura-kyuyo-zeikin/03.jpg",
+    "file:stories/media/2026-12-16-ura-kyuyo-zeikin/04.jpg",
+    "file:stories/media/2026-12-16-ura-kyuyo-zeikin/05.jpg",
+    "file:stories/media/2026-12-16-ura-kyuyo-zeikin/06.jpg",
+    "file:stories/media/2026-12-16-ura-kyuyo-zeikin/07.jpg",
+    "file:stories/media/2026-12-16-ura-kyuyo-zeikin/08.jpg",
+    "file:stories/media/2026-12-16-ura-kyuyo-zeikin/09.jpg",
+    "file:stories/media/2026-12-16-ura-kyuyo-zeikin/10.jpg",
+    "file:stories/media/2026-12-16-ura-kyuyo-zeikin/11.jpg",
+    "file:stories/media/2026-12-16-ura-kyuyo-zeikin/12.jpg",
+    "file:stories/media/2026-12-16-ura-kyuyo-zeikin/13.jpg",
+    "file:stories/media/2026-12-16-ura-kyuyo-zeikin/14.jpg",
+    "file:stories/media/2026-12-16-ura-kyuyo-zeikin/15.jpg",
+    "file:stories/media/2026-12-16-ura-kyuyo-zeikin/16.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.28
+  },
+  "scenes": [
+    {
+      "label": "導入・残酷な対比",
+      "ura": {
+        "modes": [
+          "red",
+          "normal",
+          "gold_box"
+        ]
+      },
+      "lines": [
+        "なぜ毎日終電まで真面目に働く人ほど、何十年経ってもお金が残らないのか。",
+        "一方で満員電車に乗らず、平日の昼間に静かに資産を増やす人がいる。",
+        "この差は努力ではなく、お金が引かれる「順番」を知っているかどうかだ。"
+      ]
+    },
+    {
+      "label": "努力の罠",
+      "ura": {
+        "modes": [
+          "normal",
+          "red_box",
+          "red"
+        ]
+      },
+      "lines": [
+        "多くの人は「残業して給料が上がれば楽になる」と信じている。",
+        "だが給与明細を見てほしい。残業代が増えた瞬間、税金と社会保険料も跳ね上がる。",
+        {
+          "text": "穴の空いたバケツのまま蛇口をひねっても、一生、水は溜まらない。",
+          "say": "穴の空いたバケツのまま蛇口をひねっても、いっしょう、水はたまらない。"
+        }
+      ]
+    },
+    {
+      "label": "税金の順番のカラクリ",
+      "ura": {
+        "modes": [
+          "normal",
+          "red_box",
+          "gold_box"
+        ]
+      },
+      "lines": [
+        "実はお金の世界には、引かれる順番に決定的なカラクリがある。",
+        "会社員は稼いだ瞬間に源泉徴収で税金を抜かれ、残りで家賃や食費を払う。",
+        "反対に資産を持つ側は、先に仕組みへお金を使い、残った利益にだけ税金を払うのだ。"
+      ]
+    },
+    {
+      "label": "学校が教えない理由",
+      "ura": {
+        "modes": [
+          "bw_red",
+          "red_box",
+          "normal",
+          "red_box"
+        ]
+      },
+      "lines": [
+        "だが、本当に怖いのはここからだ。",
+        "学校がこの仕組みを教えないのは、疑問を持たず65歳まで納税する人が一番都合がいいからだ。",
+        "しかも誰かが投資や副業を始めると、周囲が「危ないぞ」と足を引っ張り合う。",
+        {
+          "text": "みんな同じ泥沼に留まらせる空気が、日本の職場には根付いているのだ。",
+          "say": "みんな同じ泥沼にとどまらせる空気が、にほんの職場にはねづいているのだ。"
+        }
+      ]
+    },
+    {
+      "label": "覚醒と自立",
+      "ura": {
+        "modes": [
+          "normal",
+          "gold_box",
+          "red"
+        ]
+      },
+      "lines": [
+        "居酒屋で会社の愚痴をこぼしても、来月の手取りは1円も増えない。",
+        "会社員の信用を盾に、毎月1万円でも給料を「自分のために働く資産」へ移すこと。",
+        "裏ルールに気づき今日から動いた人だけが、自分の時間と人生を取り戻せるのだ。"
+      ]
+    }
+  ],
+  "issue": 250
+}

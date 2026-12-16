@@ -1,0 +1,21 @@
+{
+  "kind": "kazu",
+  "seconds": 4.4,
+  "columns": 12,
+  "most": 56,
+  "fill": 1.8,
+  "rows": [
+    {
+      "label": "いろは48組（町火消し）",
+      "count": 48,
+      "text": "48組",
+      "icon": "person",
+      "colour": "#e2463a"
+    },
+    {
+      "label": "消された3文字（ひ・へ・ら→百・千・万）",
+      "count": 3,
+      "text": "3組"
+    }
+  ]
+}

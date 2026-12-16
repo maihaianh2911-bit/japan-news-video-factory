@@ -1,0 +1,114 @@
+{
+  "stage": "find",
+  "title": "アメリカ軍が技術の漏洩を恐れてハワイ沖に沈めた…日本海軍の極秘・巨大潜水空母「伊400」の衝撃",
+  "date": "2026-12-16",
+  "style": "kiroku",
+  "kicker": "太平洋戦争の記録",
+  "keywords": [
+    "伊400",
+    "3機",
+    "全長122メートル",
+    "晴嵐",
+    "パナマ運河",
+    "海底700メートル"
+  ],
+  "pace": {
+    "speed": 1.22,
+    "line_pause": 0.08,
+    "scene_pause": 0.16
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "face": true,
+    "enhance": true,
+    "gentle": true
+  },
+  "searches": [
+    "music:file:stories/media/music/owner-flute-1-long.mp3",
+    "file:stories/media/2026-12-16-i400-sensuikubo/kazu-i400-seiran.mp4",
+    "file:stories/media/2026-12-16-i400-sensuikubo/chizu-i400-ulithi.mp4",
+    "file:stories/media/2026-12-16-i400-sensuikubo/chizu-i400-hawaii.mp4",
+    "video:ia:Submarines of Japanese Navy Sunk",
+    "video:ia:Japanese Ships At Kure Harbor",
+    "video:ia:USS Denver Enters Transits Panama Canal",
+    "video:ia:U.S. Navy Submarine Take Er Down",
+    "video:ia:NOAA Okeanos wreck",
+    "video:US Navy World War II",
+    "wiki:I-400-class submarine",
+    "wiki:Aichi M6A",
+    "wiki:Kure Naval Arsenal",
+    "wiki:USS Proteus (AS-19)",
+    "Ulithi World War II fleet",
+    "Panama Canal World War II ship",
+    "I-400 Pearl Harbor submarine"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.45
+  },
+  "scenes": [
+    {
+      "label": "極秘の潜水空母",
+      "era": "1945年8月",
+      "headline": "海から3機の攻撃機が飛び立つ\n極秘潜水空母「伊400」",
+      "lines": [
+        "海の中から3機の攻撃機が飛び立つ、日本海軍の極秘潜水艦がありました。",
+        {
+          "text": "終戦直後にそれを接収したアメリカ軍が、その巨大さに言葉を失った潜水空母「伊400」です。",
+          "say": "終戦直後にそれを接収したアメリカ軍が、その巨大さに言葉を失った潜水空母、イヨンヒャクです。"
+        }
+      ]
+    },
+    {
+      "label": "全長122メートル",
+      "era": "1944年〜1945年",
+      "headline": "全長122m・攻撃機「晴嵐」3機格納",
+      "lines": [
+        {
+          "text": "呉で極秘に造られた「伊400」は全長122メートル、無給油で地球を1周半できる驚異の航続距離を誇りました。",
+          "say": "呉で極秘に造られたイヨンヒャクは全長122メートル、無給油で地球を1周半できる驚異の航続距離を誇りました。"
+        },
+        {
+          "text": "甲板の巨大な筒には翼を折りたたんだ攻撃機「晴嵐」を3機格納し、浮上からわずか30分ほどで次々と空へ発進できたのです。",
+          "say": "甲板の巨大な筒には翼を折りたたんだ攻撃機、セイランを3機格納し、浮上からわずか30分ほどで次々と空へ発進できたのです。"
+        }
+      ]
+    },
+    {
+      "label": "地球1周半の作戦",
+      "era": "1945年7月",
+      "headline": "幻のパナマ運河奇襲とウルシー出撃",
+      "lines": [
+        "本来の極秘任務は、大西洋から太平洋へアメリカ艦隊が通る「パナマ運河」を奇襲し、通行不能にすることでした。",
+        "その後目標をウルシー環礁へ変えて昭和20年7月に出撃しますが、実戦の直前に海の上で玉音放送を迎えます。"
+      ]
+    },
+    {
+      "label": "10年先の技術",
+      "era": "1945年〜1946年",
+      "headline": "8の字型の船体と特殊ゴム塗装",
+      "lines": [
+        "乗り込んだアメリカ軍は、水圧に耐える8の字型の船体やレーダー波を吸収する特殊ゴム塗装など、10年先を行く技術に驚愕しました。",
+        "そしてハワイへ回航された直後、思いがけない事態が起こります。"
+      ]
+    },
+    {
+      "label": "水深700メートルの眠り",
+      "era": "1946年〜2013年",
+      "headline": "ハワイ沖・水深700mへの極秘海没処分",
+      "lines": [
+        {
+          "text": "ソ連がこの伊400の調査を強く要求したため、アメリカ軍は潜水空母の技術がソ連に渡ることを極度に恐れました。",
+          "say": "ソ連がこのイヨンヒャクの調査を強く要求したため、アメリカ軍は潜水空母の技術がソ連に渡ることを極度に恐れました。"
+        },
+        {
+          "text": "昭和21年、アメリカ軍は魚雷3発で伊400をハワイ沖の海底700メートルへ極秘に沈め、67年後の2013年についに船体が発見されました。",
+          "say": "昭和21年、アメリカ軍は魚雷3発でイヨンヒャクをハワイ沖の海底700メートルへ極秘に沈め、67年後の2013年についに船体が発見されました。"
+        }
+      ]
+    }
+  ],
+  "issue": 251
+}
