@@ -484,6 +484,7 @@ def validate(data, name=None):
         problems += bad_kana_problems(data)
         problems += kagaku_problems(data)
         problems += yasei_problems(data)
+        problems += ura_problems(data)
     return problems
 
 
@@ -491,6 +492,8 @@ K1_SEALS = {"皇室の物語", "皇室の話題", "皇室秘話", "令和の皇�
 K1_TABOO = ("暗殺", "銃撃", "虐殺", "殺戮", "死体", "血まみれ", "焼けただれた", "処刑", "自決", "自殺", "洗脳")
 BAD_SAY_MORA = ("ドュ", "トュ", "テュ", "ヴュ")   # malformed foreign mora typos (e.g. エンケラドュス) that break VOICEVOX
 KAGAKU_FILLER_HOOKS = ("ご存じでしょうか", "ご存知でしょうか", "知っていますか", "ご存じですか")
+URA_FUNNEL_SPAM = ("プロフ", "プロフィール", "公式LINE", "LINE登録", "無料講座", "オンラインサロン", "メルマガ", "リンクから")
+URA_BW_TRIGGERS = ("本当に怖いのは", "本当に残酷なのは", "ここからが地獄", "ここからだ", "最大の罠はここから")
 FIGURE_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*(万円|億円|円|万人|千人|百人|人|年間|か年|年|歳|か月|ヶ月|カ月|時間|キロ|km|倍|%|％)")
 
 
@@ -600,6 +603,42 @@ def yasei_problems(data):
         overused = [f"{k} ({n}x)" for k, n in pick_counts.items() if n > 2]
         if overused:
             problems.append(f'"yasei" bans slicing the same source video more than 2 times across a video (avoid repetitive zoo shots): {", ".join(overused)}')
+    return problems
+
+
+def ura_problems(data):
+    """Channel 5 ('style': 'ura') Japanese 2D satirical manga wealth/society quality gates (from 16/12/2026)."""
+    if data.get("style") != "ura":
+        return []
+    problems = []
+    scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
+    if not scenes:
+        return problems
+    first_lines = scenes[0].get("lines") or []
+    if first_lines:
+        l0 = first_lines[0]
+        l0_text = l0 if isinstance(l0, str) else (l0.get("text") or "")
+        for filler in KAGAKU_FILLER_HOOKS:
+            if filler in l0_text:
+                problems.append(f'scene 1, line 1: "ura" bans textbook hook phrasing {filler!r} (open directly with contrast/pain point)')
+    has_bw_twist = False
+    for sc_num, sc in enumerate(scenes, 1):
+        modes = ((sc.get("ura") or {}).get("modes") or []) if isinstance(sc.get("ura"), dict) else []
+        if "bw_red" in modes:
+            has_bw_twist = True
+        for ln_num, ln in enumerate(sc.get("lines") or [], 1):
+            txt = ln if isinstance(ln, str) else (ln.get("text") or "")
+            if any(k in txt for k in URA_BW_TRIGGERS):
+                has_bw_twist = True
+            for spam in URA_FUNNEL_SPAM:
+                if spam in txt:
+                    problems.append(f'scene {sc_num}, line {ln_num}: "ura" strictly bans course/funnel/bio-link spam {spam!r}')
+    if not has_bw_twist:
+        problems.append('"ura" requires a midpoint B&W cliffhanger twist ("bw_red" in scene.ura.modes or a twist phrase like "だが、本当に怖いのはここからだ。")')
+    if data.get("stage") == "render":
+        all_picks = [p for sc in scenes for p in picks_of(sc)]
+        if len(all_picks) < 16:
+            problems.append(f'"ura" at stage "render" requires at least 16 distinct 9:16 manga panels (~3.5–4.2s/panel), got {len(all_picks)}')
     return problems
 
 

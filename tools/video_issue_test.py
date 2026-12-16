@@ -150,6 +150,12 @@ def main():
              }],
          })),
          "yasei_problems enforces >=4 yellow punchlines, yellow loop ending, >=14 cuts, >=80% video, and max 2 slices per source video"),
+        # Channel 5 satirical manga gates (ura_problems)
+        (any("funnel" in p for p in custom.ura_problems({"style": "ura", "scenes": [{"lines": ["本当に怖いのはここからだ。", "詳しくはプロフのリンクへ"]}]}))
+         and any("bw_red" in p for p in custom.ura_problems({"style": "ura", "scenes": [{"lines": ["給与明細を見てため息が出る。"]}]}))
+         and any("16 distinct" in p for p in custom.ura_problems({"style": "ura", "stage": "render", "scenes": [{"photo": [{"pick": "1-1"}], "lines": ["だが、本当に怖いのはここからだ。"]}]}))
+         and not custom.ura_problems({"style": "ura", "stage": "script", "scenes": [{"lines": ["毎日満員電車に揺られている。", "だが、本当に怖いのはここからだ。"]}]}),
+         "ura_problems bans bio-link funnel spam, requires midpoint bw_red twist, and enforces >=16 manga panels at render"),
     ]
     failed = [what for passed, what in checks if not passed]
     for what in failed:
