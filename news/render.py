@@ -1889,17 +1889,25 @@ def uchu_edge_ribbon(words):
         badge_w = round(badge_face.getlength(badge_txt)) + 36
         body_room = 956 - badge_w - 40
         sz = 36
-        rows = [clean]
-        while sz >= 30 and face_fn(sz).getlength(clean) > body_room:
-            sz -= 2
-        if face_fn(sz).getlength(clean) > body_room:
+        explicit_parts = [p.strip() for p in re.split(r"[｜|]", clean, maxsplit=1) if p.strip()]
+        if len(explicit_parts) == 2:
+            rows = [p.replace("｜", "／") for p in explicit_parts]
             sz = 33
-            mid = len(clean) // 2
-            cut = next((c for off in range(min(12, mid)) for c in (mid + off, mid - off)
-                        if 4 <= c <= len(clean) - 4 and clean[c - 1] in "、・：」＋はをがのにでへ"), mid)
-            rows = [clean[:cut].strip(), clean[cut:].strip()]
-            while sz > 28 and any(face_fn(sz).getlength(r) > body_room for r in rows):
+            while sz > 26 and any(face_fn(sz).getlength(r) > body_room for r in rows):
                 sz -= 1
+        else:
+            clean = clean.replace("｜", "／")
+            rows = [clean]
+            while sz >= 30 and face_fn(sz).getlength(clean) > body_room:
+                sz -= 2
+            if face_fn(sz).getlength(clean) > body_room:
+                sz = 33
+                mid = len(clean) // 2
+                cut = next((c for off in range(min(12, mid)) for c in (mid + off, mid - off)
+                            if 4 <= c <= len(clean) - 4 and clean[c - 1] in "、・／：」＋はをがのにでへ"), mid)
+                rows = [clean[:cut].strip(), clean[cut:].strip()]
+                while sz > 28 and any(face_fn(sz).getlength(r) > body_room for r in rows):
+                    sz -= 1
         body_face = face_fn(sz)
         max_rw = max(round(body_face.getlength(r)) for r in rows)
         pill_w = min(1008, badge_w + max_rw + 56)
@@ -1918,6 +1926,7 @@ def uchu_edge_ribbon(words):
             draw.text((body_cx, y0 + sz + 8), rows[1], font=body_face, fill=row2_col, anchor="mm")
         top_y = 1718 if len(rows) == 1 else 1692
         return layer, ((W - pill_w) // 2, top_y)
+    clean = clean.replace("｜", "／")
     family = style.family if (style.kagaku or style.yasei or style.okane or style.shoku) else "Serif"
     fitted, size = fit(clean, 910, 36, 1, smallest=26)
     fitted = fitted.replace("\n", " ")
