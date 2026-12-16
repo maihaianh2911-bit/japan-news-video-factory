@@ -3621,7 +3621,13 @@ class Scene:
         self.photos = [photo for photo in self.photos if photo.role != "product"]
         self.cut = beat.cut
         # how long the scene takes to arrive: a punch-in on its first picture waits for it
-        self.arrival = 0.0 if not index else CUT_SECONDS[beat.cut] if beat.cut else TRANSITION
+        staged_fast = style.shoku or style.jinja or style.kagaku or style.edo or kiroku_staged()
+        if not index:
+            self.arrival = 0.0
+        elif staged_fast:
+            self.arrival = 0.20 if beat.cut == "fade" else (CUT_SECONDS[beat.cut] if beat.cut else 0.18)
+        else:
+            self.arrival = CUT_SECONDS[beat.cut] if beat.cut else TRANSITION
         self.release = release
         if style.kiroku:   # the first scene opens on the title card
             self.background, text_layer, self.parts = kiroku_layout(beat, release, bool(self.photos), index == 0,
@@ -3704,11 +3710,20 @@ class Scene:
         local = (moment - starts[number]) / length
         self.shown = (number, moment - starts[number])
         picture = self.framed(number, local, length, moment)
+        # Fast Center-Stage channels cut cleanly on video/diagram clips (0.0s) and use snappy 0.14s micro-cuts on stills
+        fade_s = PHOTO_FADE
+        if style.shoku or style.jinja or style.kagaku or style.edo or kiroku_staged():
+            cur_p = self.photos[number]
+            prev_p = self.photos[number - 1] if number else None
+            if cur_p.footage or cur_p.clip or (prev_p and (prev_p.footage or prev_p.clip)):
+                fade_s = 0.0
+            else:
+                fade_s = 0.14
         # the previous picture fades into this one; a punch-in arrives by a hard cut, or its hit would be hidden
-        if number and local * length < PHOTO_FADE and self.photos[number].move != "punch-in":
+        if number and fade_s > 0 and local * length < fade_s and self.photos[number].move != "punch-in":
             previous = self.framed(number - 1, (moment - starts[number - 1]) / lengths[number - 1],
                                    lengths[number - 1], moment)
-            picture = Image.blend(previous, picture, ease(local * length / PHOTO_FADE))
+            picture = Image.blend(previous, picture, ease(local * length / fade_s))
         return picture, self.photos[number]
 
     def stage_shot(self, number, local, length, stage_h):
@@ -4951,11 +4966,23 @@ def scenes_for(beats, release, photos, demo, intervals):
 def frame_at(scenes, number, moment):
     frame = scenes[number].render(moment)
     cut = scenes[number].cut
-    length = CUT_SECONDS[cut] if cut else TRANSITION
+    staged_fast = style.shoku or style.jinja or style.kagaku or style.edo or kiroku_staged()
+    if staged_fast:
+        length = 0.20 if cut == "fade" else (CUT_SECONDS[cut] if cut else 0.18)
+    else:
+        length = CUT_SECONDS[cut] if cut else TRANSITION
     if number and moment - scenes[number].start < length:
         old = scenes[number - 1].render(moment)
         amount = (moment - scenes[number].start) / length
         frame = transition(old, frame, amount if cut in ("dip", "flash") else ease(amount), cut)
+        if staged_fast and cut not in ("dip", "flash"):
+            for kind, part, at, _ in scenes[number].parts:
+                if kind == "fixed" and at[1] < 220:
+                    frame.paste(part, at, part)
+            if (KIROKU_TOP and scenes[number].title_amount(moment) <= 0
+                    and scenes[number - 1].title_amount(moment) <= 0):
+                top = kiroku_top_title(KIROKU_TOP, KEYWORDS)
+                frame.paste(top, (0, 0), top)
     return frame
 
 

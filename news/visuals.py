@@ -49,18 +49,45 @@ class Photo:
 
 
 class Footage:
-    """The frames of a clip (a video file of the find folder), cut once by ffmpeg to fill a box of `width` x `height`
-    with a little room to move, 30 a second, and loaded when the video asks for them."""
+    """The frames of a clip (a video file of the find folder), trimmed to its longest continuous shot (no accidental
+    mid-clip jump cut or archive reel slate) and cut once by ffmpeg to fill `width` x `height` with gentle temporal
+    denoising and crispness, 30 a second, loaded on demand."""
     RATE, ROOM = 30, 1.06
 
     def __init__(self, source, start, seconds, width, height, focus=(0.5, 0.5), tone=None):
+        import re
         import subprocess
         import tempfile
         self.folder = tempfile.TemporaryDirectory(prefix="clip-")
         self.tone, self.cache = tone, {}
+
+        # Fast 160px scene-cut probe: if [start, start + seconds] crosses an internal hard cut, keep the longest
+        # continuous shot (>= 1.8s) so NASA/NOAA/WWII/B-roll clips never flash a slate or jarring camera jump.
+        if seconds >= 2.2:
+            probe = subprocess.run(
+                ["ffmpeg", "-hide_banner", "-nostats", "-ss", f"{start:.2f}", "-t", f"{seconds:.2f}",
+                 "-i", str(source), "-vf", "scale=160:-2,scdet=threshold=14", "-an", "-f", "null", "-"],
+                capture_output=True, text=True, timeout=30,
+            )
+            if probe.returncode == 0 and "lavfi.scd.time:" in probe.stderr:
+                cuts = sorted({
+                    round(float(m.group(1)), 3)
+                    for m in re.finditer(r"lavfi\.scd\.time:\s*([0-9]+(?:\.[0-9]+)?)", probe.stderr)
+                    if 0.12 < float(m.group(1)) < seconds - 0.12
+                })
+                if cuts:
+                    edges = [0.0, *cuts, float(seconds)]
+                    best_a, best_b = max(zip(edges, edges[1:]), key=lambda pair: pair[1] - pair[0])
+                    if best_b - best_a >= 1.8:
+                        pad_a = 0.04 if best_a > 0.0 else 0.0
+                        pad_b = 0.04 if best_b < seconds else 0.0
+                        start = start + best_a + pad_a
+                        seconds = max(1.6, (best_b - best_a) - pad_a - pad_b)
+
         wide, tall = round(width * self.ROOM / 2) * 2, round(height * self.ROOM / 2) * 2
         grade = (f"scale={wide}:{tall}:force_original_aspect_ratio=increase,"
-                 f"crop={wide}:{tall}:(iw-{wide})*{focus[0]:.3f}:(ih-{tall})*{focus[1]:.3f}")
+                 f"crop={wide}:{tall}:(iw-{wide})*{focus[0]:.3f}:(ih-{tall})*{focus[1]:.3f},"
+                 "hqdn3d=1.2:1.2:2.5:2.5,unsharp=3:3:0.45")
         subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", f"{start:.2f}", "-t",
                         f"{seconds:.2f}", "-i", str(source), "-vf", f"fps={self.RATE},{grade}", "-q:v", "3",
                         f"{self.folder.name}/%05d.jpg"], check=True, timeout=600)

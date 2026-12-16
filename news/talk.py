@@ -452,6 +452,41 @@ def veil(width, amount):
     return column.resize((width, EDGE))
 
 
+@lru_cache(maxsize=4)
+def _strong_speedlines(w: int, h: int) -> Image.Image:
+    """2x-supersampled radial manga impact lines around only the outer 15% rim of the upper stage (faces stay 100% clear)."""
+    import math
+    sw, sh = w * 2, h * 2
+    lines = Image.new("RGBA", (sw, sh), (0, 0, 0, 0))
+    dl = ImageDraw.Draw(lines)
+    cx, cy = sw * 0.5, sh * 0.48
+    rmax = math.hypot(sw, sh) * 0.62
+    for i in range(76):
+        ang = (i / 76.0) * math.tau
+        # Deterministic alternating ray lengths confined to the outer perimeter
+        r_in_ratio = 0.72 + 0.10 * ((i * 7) % 5) / 4.0
+        rx0 = cx + math.cos(ang) * (sw * 0.52 * r_in_ratio)
+        ry0 = cy + math.sin(ang) * (sh * 0.52 * r_in_ratio)
+        rx1 = cx + math.cos(ang) * rmax
+        ry1 = cy + math.sin(ang) * rmax
+        lw = 5 if (i % 3 == 0) else 3
+        col = (255, 244, 214, 54) if (i % 2 == 0) else (20, 12, 12, 46)
+        dl.line((rx0, ry0, rx1, ry1), fill=col, width=lw)
+    # Soft clear center mask so character faces in the center 72% ellipse have 0.0 overlay
+    mask = Image.new("L", (sw, sh), 255)
+    ImageDraw.Draw(mask).ellipse((round(sw * 0.13), round(sh * 0.11), round(sw * 0.87), round(sh * 0.89)), fill=0)
+    mask = mask.filter(ImageFilter.GaussianBlur(28))
+    lines.putalpha(Image.composite(lines.getchannel("A"), Image.new("L", (sw, sh), 0), mask))
+    return lines.resize((w, h), Image.Resampling.LANCZOS)
+
+
+def _card_shadow(w: int, h: int, strong: bool) -> Image.Image:
+    sh = Image.new("RGBA", (w + 20, h + 22), (0, 0, 0, 0))
+    col = (140, 18, 22, 72) if strong else (24, 32, 48, 56)
+    ImageDraw.Draw(sh).rounded_rectangle((10, 11, 10 + w - 1, 11 + h - 1), radius=23, fill=col)
+    return sh.filter(ImageFilter.GaussianBlur(7))
+
+
 def draw_board(frame, moment):
     """The posts that have appeared by `moment`. Returns how many there are."""
     shown = [post for post in BOARD.posts if post.start <= moment]
@@ -461,19 +496,46 @@ def draw_board(frame, moment):
     newest = shown[-1]
     age = moment - newest.start
     if BOARD.kind == "2ch" and BOARD.pictures:
-        # Kieu 1: ONE large, crystal-clear card for the active speaker only (never a cramped scrolling wall of text!)
-        layer = Image.new("RGB", (width, height), look()["board"])
+        # Upper illustration climax impact on "strong": true (`⚡ 大逆転`)
+        win_top, win_h = R.BOXES.get("talk", (0, 0))
+        if newest.strong and win_h > 100:
+            upper = frame.crop((0, win_top, R.W, win_top + win_h))
+            if 0 <= age < 0.24 and newest.start > 0:
+                zoom = 1.0 + 0.048 * (1.0 - R.ease(age / 0.24))
+                cw, ch = R.W / zoom, win_h / zoom
+                bx0, by0 = (R.W - cw) * 0.5, (win_h - ch) * 0.45
+                upper = upper.resize((R.W, win_h), Image.Resampling.BICUBIC, box=(bx0, by0, bx0 + cw, by0 + ch))
+            up_rgba = upper.convert("RGBA")
+            up_rgba.alpha_composite(_strong_speedlines(R.W, win_h))
+            frame.paste(up_rgba.convert("RGB"), (0, win_top))
+
+        # Kieu 1: ONE large, crystal-clear card for the active speaker with soft 3D drop-shadow
+        layer = Image.new("RGBA", (width, height), look()["board"])
         picture = card(newest.number, True)
-        if age < FADE and newest.start > 0:
-            t = R.ease(age / FADE)
-            scale = 0.96 + 0.04 * t
-            sw, sh = max(2, round(picture.width * scale)), max(2, round(picture.height * scale))
-            picture = R.faded(picture.resize((sw, sh), Image.Resampling.BICUBIC), min(1.0, 0.35 + 0.65 * t))
+        anim_span = 0.22 if newest.strong else FADE
+        if age < anim_span and newest.start > 0:
+            u = max(0.0, min(1.0, age / anim_span))
+            if newest.strong:
+                # Crisp overshoot slam (0.93 -> 1.028 -> 1.00)
+                scale = (0.93 + 0.098 * (u / 0.65)) if u < 0.65 else (1.028 - 0.028 * ((u - 0.65) / 0.35))
+            else:
+                scale = 0.96 + 0.04 * R.ease(u)
+            sw, sh = max(2, min(width, round(picture.width * scale))), max(2, min(height, round(picture.height * scale)))
+            scaled_pic = R.faded(picture.resize((sw, sh), Image.Resampling.BICUBIC), min(1.0, 0.40 + 0.60 * R.ease(u)))
             px, py = (width - sw) // 2, max(4, (height - sh) // 2)
+            sh_img = _card_shadow(sw, sh, newest.strong)
+            layer.alpha_composite(sh_img, (px - 10, py - 5))
+            layer.alpha_composite(scaled_pic, (px, py))
         else:
             px, py = 0, max(4, (height - picture.height) // 2)
-        layer.paste(picture, (px, py), picture)
-        frame.paste(layer, (left, top))
+            sh_img = _card_shadow(picture.width, picture.height, newest.strong)
+            if py - 5 >= 0 and py - 5 + sh_img.height <= height and px - 10 >= -10:
+                # Clip shadow safely within board bounds
+                sx0 = max(0, 10 - px)
+                layer.alpha_composite(sh_img.crop((sx0, 0, min(sh_img.width, sx0 + width), min(sh_img.height, height - max(0, py - 5)))),
+                                      (max(0, px - 10), max(0, py - 5)))
+            layer.alpha_composite(picture, (px, py))
+        frame.paste(layer.convert("RGB"), (left, top))
         return len(shown)
     slide = R.ease(age / SLIDE) if age < SLIDE else 1.0
     moved = offset(len(shown) - 1) + (offset(len(shown)) - offset(len(shown) - 1)) * slide

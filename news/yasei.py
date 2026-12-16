@@ -241,12 +241,15 @@ def _paint_yasei_texts(base_rgb: Image.Image, top_text: str, yellow_text: str, y
     return out
 
 
-def _grade_vivid(img: Image.Image) -> Image.Image:
-    """Cinema Wildlife Dehaze & Clarity Grade: strips foggy aquarium haze, boosts natural colour & fur sharpness."""
+_CONTAIN_BG_CACHE: dict[int, tuple[object, Image.Image, Image.Image]] = {}
+
+
+def _grade_vivid(img: Image.Image, is_video: bool = False) -> Image.Image:
+    """Cinema Wildlife Dehaze & Clarity Grade: strips foggy aquarium haze, boosts natural colour & fur sharpness
+    without amplifying dark-water MPEG noise on ROV/wildlife video frames."""
     out = img
     if np is not None:
         arr = np.asarray(out, dtype=np.float32)
-        # Gentle shadow dehaze (anchors murky aquarium gray fog without clipping specular water highlights)
         lo = float(np.percentile(arr, 1.5))
         hi = float(np.percentile(arr, 99.3))
         if hi - lo > 35.0:
@@ -256,21 +259,38 @@ def _grade_vivid(img: Image.Image) -> Image.Image:
             out = Image.fromarray(arr.astype(np.uint8), mode="RGB")
     out = ImageEnhance.Contrast(out).enhance(1.06)
     out = ImageEnhance.Color(out).enhance(1.13)
+    if is_video:
+        return out.filter(ImageFilter.UnsharpMask(radius=1.05, percent=58, threshold=5))
     return out.filter(ImageFilter.UnsharpMask(radius=1.35, percent=115, threshold=3))
 
 
 def _crop_window_motion(raw: Image.Image, fx: float, fy: float, fit_mode: str, move: str, u: float,
                         is_video: bool) -> Image.Image:
-    """Render one `1080x1020` central cinema window frame with smooth anti-duplicate camera motion."""
+    """Render one `1080x1020` central cinema window frame with smooth sub-pixel camera motion."""
     t = ease(u)
     if fit_mode == "contain":
-        bg = raw.resize((WIN_W // 10, WIN_H // 10), Image.Resampling.BILINEAR).filter(ImageFilter.GaussianBlur(5))
-        bg = ImageEnhance.Brightness(bg.resize((WIN_W, WIN_H), Image.Resampling.BICUBIC)).enhance(0.32)
-        scale = min(WIN_W / max(1, raw.width), WIN_H / max(1, raw.height)) * lerp(0.97, 1.025, t)
-        nw, nh = max(1, round(raw.width * scale)), max(1, round(raw.height * scale))
-        fg = _grade_vivid(raw.resize((nw, nh), Image.Resampling.BICUBIC))
-        bg.paste(fg, ((WIN_W - nw) // 2, (WIN_H - nh) // 2))
-        return bg
+        key = id(raw)
+        if not is_video and key in _CONTAIN_BG_CACHE:
+            _, bg_base, fg_rgba = _CONTAIN_BG_CACHE[key]
+            bg = bg_base.copy()
+        else:
+            bg = raw.resize((WIN_W // 10, WIN_H // 10), Image.Resampling.BILINEAR).filter(ImageFilter.GaussianBlur(5))
+            bg = ImageEnhance.Brightness(bg.resize((WIN_W, WIN_H), Image.Resampling.BICUBIC)).enhance(0.32)
+            fg_rgba = _grade_vivid(raw, is_video=is_video).convert("RGBA")
+            if not is_video:
+                if len(_CONTAIN_BG_CACHE) >= 24:
+                    _CONTAIN_BG_CACHE.pop(next(iter(_CONTAIN_BG_CACHE)))
+                _CONTAIN_BG_CACHE[key] = (raw, bg, fg_rgba)
+            bg = bg.copy()
+        iw, ih = max(1, raw.width), max(1, raw.height)
+        scale = min(WIN_W / iw, WIN_H / ih) * lerp(0.97, 1.025, t)
+        nw, nh = max(1.0, iw * scale), max(1.0, ih * scale)
+        x_off, y_off = (WIN_W - nw) * 0.5, (WIN_H - nh) * 0.5
+        extent = (-x_off * iw / nw, -y_off * ih / nh, (WIN_W - x_off) * iw / nw, (WIN_H - y_off) * ih / nh)
+        warped = fg_rgba.transform((WIN_W, WIN_H), Image.Transform.EXTENT, extent, resample=Image.Resampling.BICUBIC)
+        out_rgba = bg.convert("RGBA")
+        out_rgba.alpha_composite(warped)
+        return out_rgba.convert("RGB")
 
     z_hi = 1.055 if is_video else 1.11
     pan_amt = 0.024 if is_video else 0.048
@@ -302,7 +322,7 @@ def _crop_window_motion(raw: Image.Image, fx: float, fy: float, fit_mode: str, m
     cx = clamp(fx + dx) * max(0.0, iw - cw)
     cy = clamp(fy + dy) * max(0.0, ih - ch)
     cropped = raw.resize((WIN_W, WIN_H), Image.Resampling.BICUBIC, box=(cx, cy, cx + cw, cy + ch))
-    return _grade_vivid(cropped)
+    return _grade_vivid(cropped, is_video=is_video)
 
 
 def _render_yasei_frame(sh: dict, t_local: float, s_dur: float) -> Image.Image:

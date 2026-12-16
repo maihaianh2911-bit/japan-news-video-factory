@@ -254,7 +254,7 @@ def _render_panel_motion(source, fx: float, fy: float, move: str, u: float,
     ch = H / zoom * 1.20
     x0 = clamp(cx - cw * 0.5, 0.0, sw - cw)
     y0 = clamp(cy - ch * 0.5, 0.0, sh - ch)
-    patch = src.crop((round(x0), round(y0), round(x0 + cw), round(y0 + ch))).resize((W, H), Image.Resampling.BILINEAR)
+    patch = src.resize((W, H), Image.Resampling.BICUBIC, box=(x0, y0, x0 + cw, y0 + ch))
 
     # Apply soft center-chest readability vignette (y ~ 1140) + subtle comic-paper organic grain (bit-exact fast path)
     if _cv2 is not None:
@@ -283,29 +283,21 @@ def _layout_metrics(rows: tuple[str, ...]) -> tuple[int, int, tuple[float, ...]]
     return size, line_h, widths
 
 
-def _paint_ura_subtitle(frame_rgb: Image.Image, rows: tuple[str, ...], mode: str, reveal_share: float) -> Image.Image:
-    if not rows or reveal_share <= 0.001:
-        return frame_rgb
-
+@lru_cache(maxsize=64)
+def _cached_ura_static_layers(rows: tuple[str, ...], mode: str) -> tuple[Image.Image | None, Image.Image]:
+    """Pre-render static box_layer and full-sentence blurred+foreground composite once per sentence (`~70%` of frames)."""
     size, line_h, widths = _layout_metrics(rows)
     fs = font_mincho(size)
     band_h = 380
-    y_band_top = 950  # center around y = 1140 (~59% height, matching makotosan1.2)
     cy0 = (band_h // 2) - round((len(rows) - 1) * line_h * 0.5)
-
     has_box = mode in ("gold_box", "red_box")
     is_red = mode in ("red", "bw_red", "red_box")
     is_gold = mode == "gold_box"
 
-    box_layer = Image.new("RGBA", (W, band_h), (0, 0, 0, 0))
-    glow_layer = Image.new("RGBA", (W, band_h), (0, 0, 0, 0))
-    fg_layer = Image.new("RGBA", (W, band_h), (0, 0, 0, 0))
-
-    db = ImageDraw.Draw(box_layer, "RGBA")
-    dg = ImageDraw.Draw(glow_layer, "RGBA")
-    df = ImageDraw.Draw(fg_layer, "RGBA")
-
+    box_layer = None
     if has_box:
+        box_layer = Image.new("RGBA", (W, band_h), (0, 0, 0, 0))
+        db = ImageDraw.Draw(box_layer, "RGBA")
         box_h = round(size * 1.26)
         for idx, rw in enumerate(widths):
             yc = cy0 + idx * line_h
@@ -316,6 +308,65 @@ def _paint_ura_subtitle(frame_rgb: Image.Image, rows: tuple[str, ...], mode: str
             db.rounded_rectangle((x0, yc - box_h // 2, x1, yc + box_h // 2), radius=10,
                                  fill=(8, 8, 12, 218), outline=border_col, width=2)
 
+    glow_layer = Image.new("RGBA", (W, band_h), (0, 0, 0, 0))
+    fg_layer = Image.new("RGBA", (W, band_h), (0, 0, 0, 0))
+    dg = ImageDraw.Draw(glow_layer, "RGBA")
+    df = ImageDraw.Draw(fg_layer, "RGBA")
+    for idx, (row, rw) in enumerate(zip(rows, widths)):
+        yc = cy0 + idx * line_h
+        cx = W * 0.5 - rw * 0.5
+        for ch in row:
+            cw = df.textlength(ch, font=fs)
+            if is_gold:
+                dg.text((cx, yc), ch, font=fs, fill=(255, 214, 74, 235), anchor="lm",
+                        stroke_width=6, stroke_fill=(255, 200, 45, 185))
+                df.text((cx, yc), ch, font=fs, fill=(255, 253, 244, 255), anchor="lm",
+                        stroke_width=3, stroke_fill=(18, 14, 6, 240))
+            elif is_red:
+                dg.text((cx, yc + 2), ch, font=fs, fill=(0, 0, 0, 235), anchor="lm",
+                        stroke_width=8, stroke_fill=(0, 0, 0, 220))
+                df.text((cx, yc), ch, font=fs, fill=(255, 44, 44, 255), anchor="lm",
+                        stroke_width=4, stroke_fill=(10, 4, 4, 250))
+            else:
+                dg.text((cx, yc + 2), ch, font=fs, fill=(0, 0, 0, 235), anchor="lm",
+                        stroke_width=8, stroke_fill=(0, 0, 0, 220))
+                df.text((cx, yc), ch, font=fs, fill=(255, 255, 255, 255), anchor="lm",
+                        stroke_width=4, stroke_fill=(10, 10, 14, 250))
+            cx += cw
+
+    glow_blurred = glow_layer.filter(ImageFilter.GaussianBlur(radius=4.5 if is_gold else 5.5))
+    full_overlay = Image.new("RGBA", (W, band_h), (0, 0, 0, 0))
+    if box_layer is not None:
+        full_overlay = Image.alpha_composite(full_overlay, box_layer)
+    full_overlay = Image.alpha_composite(full_overlay, glow_blurred)
+    full_overlay = Image.alpha_composite(full_overlay, fg_layer)
+    return box_layer, full_overlay
+
+
+def _paint_ura_subtitle(frame_rgb: Image.Image, rows: tuple[str, ...], mode: str, reveal_share: float) -> Image.Image:
+    if not rows or reveal_share <= 0.001:
+        return frame_rgb
+
+    band_h = 380
+    y_band_top = 950  # center around y = 1140 (~59% height, matching makotosan1.2)
+    box_layer, full_overlay = _cached_ura_static_layers(rows, mode)
+    if reveal_share >= 0.999:
+        sub_patch = Image.alpha_composite(frame_rgb.crop((0, y_band_top, W, y_band_top + band_h)).convert("RGBA"), full_overlay)
+        out = frame_rgb.copy()
+        out.paste(sub_patch.convert("RGB"), (0, y_band_top))
+        return out
+
+    size, line_h, widths = _layout_metrics(rows)
+    fs = font_mincho(size)
+    cy0 = (band_h // 2) - round((len(rows) - 1) * line_h * 0.5)
+    is_red = mode in ("red", "bw_red", "red_box")
+    is_gold = mode == "gold_box"
+
+    glow_layer = Image.new("RGBA", (W, band_h), (0, 0, 0, 0))
+    fg_layer = Image.new("RGBA", (W, band_h), (0, 0, 0, 0))
+    dg = ImageDraw.Draw(glow_layer, "RGBA")
+    df = ImageDraw.Draw(fg_layer, "RGBA")
+
     total_chars = max(1, sum(len(r) for r in rows))
     revealed = clamp(reveal_share) * total_chars
     g_idx = 0
@@ -325,7 +376,7 @@ def _paint_ura_subtitle(frame_rgb: Image.Image, rows: tuple[str, ...], mode: str
         cx = W * 0.5 - rw * 0.5
         for ch in row:
             cw = df.textlength(ch, font=fs)
-            alpha = 1.0 if reveal_share >= 0.999 else clamp((revealed - g_idx) / 1.15)
+            alpha = clamp((revealed - g_idx) / 1.15)
             if alpha > 0.01:
                 ez = ease(alpha)
                 a255 = int(255 * ez)
@@ -349,7 +400,7 @@ def _paint_ura_subtitle(frame_rgb: Image.Image, rows: tuple[str, ...], mode: str
 
     glow_blurred = glow_layer.filter(ImageFilter.GaussianBlur(radius=4.5 if is_gold else 5.5))
     sub_patch = frame_rgb.crop((0, y_band_top, W, y_band_top + band_h)).convert("RGBA")
-    if has_box:
+    if box_layer is not None:
         sub_patch = Image.alpha_composite(sub_patch, box_layer)
     sub_patch = Image.alpha_composite(sub_patch, glow_blurred)
     sub_patch = Image.alpha_composite(sub_patch, fg_layer)

@@ -384,9 +384,10 @@ def _paint_hook_stack(base_rgb: Image.Image, stack_items: list[tuple[str, str]],
     return out.convert("RGB")
 
 
-def _draw_callouts(img: Image.Image, circle=None, arrow=None) -> Image.Image:
+def _draw_callouts(img: Image.Image, circle=None, arrow=None, t_local: float = 1.0,
+                   pulse_ok: bool = False) -> Image.Image:
     """Draw 2x-supersampled anti-aliased Red Ellipse (`[cx, cy, rx, ry]`) and/or Red Block Arrow (`[x1, y1, x2, y2]`)
-    using normalized [0..1] screen coordinates on `img`."""
+    with a live 0.26s clockwise marker draw-on + arrow slide-in while keeping 0.0px anchor drift."""
     if not circle and not arrow:
         return img
     iw, ih = img.size
@@ -395,35 +396,52 @@ def _draw_callouts(img: Image.Image, circle=None, arrow=None) -> Image.Image:
     layer = Image.new("RGBA", (sw, sh), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
 
-    if circle and len(circle) == 4:
-        cx, cy, rx, ry = circle
-        box_out = (round((cx - rx) * sw), round((cy - ry) * sh), round((cx + rx) * sw), round((cy + ry) * sh))
-        draw.ellipse(box_out, outline=(255, 255, 255, 252), width=22 * SS)
-        draw.ellipse(box_out, outline=(255, 16, 16, 255), width=14 * SS)
+    t_val = 1.0 if t_local is None else float(t_local)
+    draw_u = clamp(t_val / 0.26, 0.0, 1.0)
+    sweep = 1.0 - (1.0 - draw_u) ** 3
+    pulse = (1.0 + 0.024 * math.sin((t_val - 0.26) * 7.2)) if (pulse_ok and t_local is not None and t_val > 0.26) else 1.0
 
-    if arrow and len(arrow) == 4:
+    if circle and len(circle) == 4 and sweep > 0.02:
+        cx, cy, rx, ry = circle
+        prx, pry = rx * pulse, ry * pulse
+        box_out = (round((cx - prx) * sw), round((cy - pry) * sh), round((cx + prx) * sw), round((cy + pry) * sh))
+        if sweep >= 0.995:
+            draw.ellipse(box_out, outline=(255, 255, 255, 252), width=22 * SS)
+            draw.ellipse(box_out, outline=(255, 16, 16, 255), width=14 * SS)
+        else:
+            end_deg = -90.0 + 360.0 * sweep
+            draw.arc(box_out, start=-90.0, end=end_deg, fill=(255, 255, 255, 252), width=22 * SS)
+            draw.arc(box_out, start=-90.0, end=end_deg, fill=(255, 16, 16, 255), width=14 * SS)
+
+    if arrow and len(arrow) == 4 and sweep > 0.02:
         x1, y1, x2, y2 = arrow[0] * sw, arrow[1] * sh, arrow[2] * sw, arrow[3] * sh
         dx, dy = x2 - x1, y2 - y1
         dist = max(1.0, math.hypot(dx, dy))
         ux, uy = dx / dist, dy / dist
         px, py = -uy, ux
 
+        # Slide inward 22px onto target during first 0.26s, then subtle 4px breathing nudge along arrow axis
+        recoil = (1.0 - sweep) * 22.0 * SS + ((pulse - 1.0) * 140.0 * SS if pulse_ok else 0.0)
+        sx1, sy1 = x1 - ux * recoil, y1 - uy * recoil
+        sx2, sy2 = x2 - ux * recoil, y2 - uy * recoil
+        alpha_a = round(255 * min(1.0, sweep * 1.4))
+
         head_len = min(dist * 0.50, 84 * SS)
         shaft_half = 28 * SS
         head_half = 64 * SS
-        bx, by = x2 - ux * head_len, y2 - uy * head_len
+        bx, by = sx2 - ux * head_len, sy2 - uy * head_len
 
         pts = [
-            (x1 + px * shaft_half, y1 + py * shaft_half),
+            (sx1 + px * shaft_half, sy1 + py * shaft_half),
             (bx + px * shaft_half, by + py * shaft_half),
             (bx + px * head_half, by + py * head_half),
-            (x2, y2),
+            (sx2, sy2),
             (bx - px * head_half, by - py * head_half),
             (bx - px * shaft_half, by - py * shaft_half),
-            (x1 - px * shaft_half, y1 - py * shaft_half),
+            (sx1 - px * shaft_half, sy1 - py * shaft_half),
         ]
-        draw.line(pts + [pts[0]], fill=(255, 255, 255, 252), width=12 * SS, joint="curve")
-        draw.polygon(pts, fill=(255, 16, 16, 255))
+        draw.line(pts + [pts[0]], fill=(255, 255, 255, min(252, alpha_a)), width=12 * SS, joint="curve")
+        draw.polygon(pts, fill=(255, 16, 16, alpha_a))
 
     smooth = layer.resize((iw, ih), Image.Resampling.LANCZOS)
     out = img.convert("RGBA")
@@ -537,27 +555,46 @@ def _project_callouts(circle, arrow, space: str, tf_ref: dict, tf_cur: dict):
     return p_circle, p_arrow
 
 
-def _crop_box(raw: Image.Image, tf: dict) -> Image.Image:
+_OKANE_CONTAIN_CACHE: dict[tuple[int, int, int], tuple[object, Image.Image, Image.Image]] = {}
+
+
+def _crop_box(raw: Image.Image, tf: dict, is_vid: bool = False) -> Image.Image:
     target_w, target_h = round(tf["tw"]), round(tf["th"])
     if tf["mode"] == "contain":
-        bg = raw.resize((max(1, target_w // 10), max(1, target_h // 10)), Image.Resampling.BILINEAR)
-        bg = bg.filter(ImageFilter.GaussianBlur(6))
-        bg = ImageEnhance.Color(ImageEnhance.Brightness(bg.resize((target_w, target_h), Image.Resampling.BICUBIC)).enhance(0.24)).enhance(0.75)
-        nw, nh = max(1, round(tf["nw"])), max(1, round(tf["nh"]))
-        x_off, y_off = round(tf["x_off"]), round(tf["y_off"])
-        fg = _grade(raw.resize((nw, nh), Image.Resampling.LANCZOS))
-        # Subtle card drop-shadow + crisp border so horizontal documents look like studio macro cards
+        ckey = (id(raw), target_w, target_h)
+        if not is_vid and ckey in _OKANE_CONTAIN_CACHE:
+            _, bg_base, fg_rgba = _OKANE_CONTAIN_CACHE[ckey]
+            bg = bg_base.copy()
+        else:
+            bg = raw.resize((max(1, target_w // 10), max(1, target_h // 10)), Image.Resampling.BILINEAR)
+            bg = bg.filter(ImageFilter.GaussianBlur(6))
+            bg = ImageEnhance.Color(ImageEnhance.Brightness(bg.resize((target_w, target_h), Image.Resampling.BICUBIC)).enhance(0.24)).enhance(0.75)
+            fg_graded = _grade(raw).convert("RGBA")
+            # Crisp subtle white rule baked directly onto source perimeter so it scales sub-pixel smoothly with the card
+            ImageDraw.Draw(fg_graded).rectangle((0, 0, fg_graded.width - 1, fg_graded.height - 1),
+                                                outline=(255, 255, 255, 130), width=max(2, round(fg_graded.width / 420)))
+            fg_rgba = fg_graded
+            if not is_vid:
+                if len(_OKANE_CONTAIN_CACHE) >= 24:
+                    _OKANE_CONTAIN_CACHE.pop(next(iter(_OKANE_CONTAIN_CACHE)))
+                _OKANE_CONTAIN_CACHE[ckey] = (raw, bg, fg_rgba)
+            bg = bg.copy()
+
+        nw, nh = max(1.0, tf["nw"]), max(1.0, tf["nh"])
+        x_off, y_off = tf["x_off"], tf["y_off"]
+        iw, ih = max(1, raw.width), max(1, raw.height)
         card = bg.convert("RGBA")
         sh = Image.new("RGBA", (target_w, target_h), (0, 0, 0, 0))
-        ImageDraw.Draw(sh).rectangle((x_off + 6, y_off + 10, x_off + nw + 6, y_off + nh + 10), fill=(0, 0, 0, 175))
+        ImageDraw.Draw(sh).rectangle((round(x_off) + 6, round(y_off) + 10,
+                                      round(x_off + nw) + 6, round(y_off + nh) + 10), fill=(0, 0, 0, 175))
         card.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
-        card.paste(fg, (x_off, y_off))
-        ImageDraw.Draw(card).rectangle((x_off, y_off, x_off + nw - 1, y_off + nh - 1),
-                                       outline=(255, 255, 255, 110), width=2)
+        extent = (-x_off * iw / nw, -y_off * ih / nh, (target_w - x_off) * iw / nw, (target_h - y_off) * ih / nh)
+        warped = fg_rgba.transform((target_w, target_h), Image.Transform.EXTENT, extent, resample=Image.Resampling.BICUBIC)
+        card.alpha_composite(warped)
         return card.convert("RGB")
 
     cx, cy, cw, ch = tf["cx"], tf["cy"], tf["cw"], tf["ch"]
-    cropped = raw.resize((target_w, target_h), Image.Resampling.LANCZOS, box=(cx, cy, cx + cw, cy + ch))
+    cropped = raw.resize((target_w, target_h), Image.Resampling.BICUBIC, box=(cx, cy, cx + cw, cy + ch))
     return _grade(cropped)
 
 
@@ -594,7 +631,7 @@ def _default_hook_stack(beat, release, okane_spec: dict) -> list[tuple[str, str]
     return out
 
 
-def _render_okane_shot(sh: dict, t_local: float, s_dur: float) -> Image.Image:
+def _render_okane_shot(sh: dict, t_local: float, s_dur: float, is_still: bool = False) -> Image.Image:
     ph = sh["photo"]
     u = clamp(t_local / max(0.15, s_dur))
     is_hook = sh["is_hook"]
@@ -612,8 +649,10 @@ def _render_okane_shot(sh: dict, t_local: float, s_dur: float) -> Image.Image:
 
     tf_cur = _view_transform(raw.size, tw, th, sh["fx"], sh["fy"], sh["fit"], sh["move"], u, is_vid, is_hook)
     tf_ref = _view_transform(raw.size, tw, th, sh["fx"], sh["fy"], sh["fit"], sh["move"], 0.5, is_vid, is_hook)
-    win = _crop_box(raw, tf_cur)
+    win = _crop_box(raw, tf_cur, is_vid=is_vid)
     p_circle, p_arrow = _project_callouts(sh.get("circle"), sh.get("arrow"), sh.get("space", "screen"), tf_ref, tf_cur)
+    ct = 1.0 if is_still else t_local
+    cpulse = not is_still
 
     if is_hook:
         ref_c, ref_a = _project_callouts(sh.get("circle"), sh.get("arrow"), sh.get("space", "screen"), tf_ref, tf_ref)
@@ -628,14 +667,14 @@ def _render_okane_shot(sh: dict, t_local: float, s_dur: float) -> Image.Image:
         if span and (span[0] - 165) < (1755 - span[1]):
             veil = veil.transpose(Image.Transpose.FLIP_TOP_BOTTOM)
         rgba.alpha_composite(veil)
-        win = _draw_callouts(rgba.convert("RGB"), p_circle, p_arrow)
+        win = _draw_callouts(rgba.convert("RGB"), p_circle, p_arrow, t_local=ct, pulse_ok=cpulse)
         if span:
             win.info["callout_y_span"] = span
         return win
 
     rgba = win.convert("RGBA")
     rgba.alpha_composite(_upper_foot_shade())
-    win = _draw_callouts(rgba.convert("RGB"), p_circle, p_arrow)
+    win = _draw_callouts(rgba.convert("RGB"), p_circle, p_arrow, t_local=ct, pulse_ok=cpulse)
     canvas = Image.new("RGB", (W, H), (0, 0, 0))
     canvas.paste(win, (0, 0))
     return canvas
@@ -818,8 +857,8 @@ def stills_okane(beats, release, photos, out):
     tiles = []
     for idx, sh in enumerate(shots):
         s_dur = max(1.0, sh["end"] - sh["start"])
-        # Sample at u = 0.5 so screen-space callouts match 1:1 with stills/shot-XX.jpg
-        frame = _render_okane_shot(sh, s_dur * 0.5, s_dur)
+        # Sample at u = 0.5 with is_still=True so screen-space callouts match 1:1 with stills/shot-XX.jpg
+        frame = _render_okane_shot(sh, s_dur * 0.5, s_dur, is_still=True)
         if sh["is_hook"] and sh["stack"]:
             frame = _paint_hook_stack(frame, sh["stack"], s_dur, instant=True)
         else:
