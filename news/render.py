@@ -2069,9 +2069,10 @@ def stage_chrome(skey: str, stage_y: int, stage_h: int) -> tuple[Image.Image, Im
     return sh, rules
 
 
-def stage_studio_backdrop(ref_img: Image.Image, skey: str, cacheable: bool = True) -> Image.Image:
-    """Rich dark broadcast studio canvas with subtle ambient glow from the scene's photo (+ starfield on kagaku)."""
-    key = (id(ref_img), skey)
+def stage_studio_backdrop(ref_img: Image.Image, skey: str, stage_y: int | None = None,
+                          stage_h: int | None = None, cacheable: bool = True) -> Image.Image:
+    """Rich dark broadcast studio canvas with subtle ambient glow (+ pre-baked stage drop-shadow when stage_y/stage_h given)."""
+    key = (id(ref_img), skey, stage_y, stage_h)
     if cacheable and key in _STAGE_BG_CACHE:
         return _STAGE_BG_CACHE[key][1].copy()
     base_rgb, _, _, amb = STAGE_PALETTES[skey]
@@ -2082,8 +2083,13 @@ def stage_studio_backdrop(ref_img: Image.Image, skey: str, cacheable: bool = Tru
         base = Image.blend(base, ambient, amb)
     if skey == "kagaku":
         base = Image.blend(base, starfield(H).convert("RGB"), 0.35)
+    if stage_y is not None and stage_h is not None:
+        sh, _ = stage_chrome(skey, stage_y, stage_h)
+        rgba = base.convert("RGBA")
+        rgba.alpha_composite(sh)
+        base = rgba.convert("RGB")
     if cacheable:
-        if len(_STAGE_BG_CACHE) >= 24:
+        if len(_STAGE_BG_CACHE) >= 32:
             _STAGE_BG_CACHE.pop(next(iter(_STAGE_BG_CACHE)))
         _STAGE_BG_CACHE[key] = (ref_img, base)
     return base.copy()
@@ -2094,7 +2100,8 @@ def stage_contain_shot(image: Image.Image, stage_h: int, position: float, cachea
     iw, ih = image.size
     bkey = (id(image), stage_h)
     if cacheable and bkey in _STAGE_CONTAIN_BG_CACHE:
-        bg_fill = _STAGE_CONTAIN_BG_CACHE[bkey][1].copy()
+        _, bg_fill, fg_padded, pad_px = _STAGE_CONTAIN_BG_CACHE[bkey]
+        out = bg_fill.copy()
     else:
         cover_sc = max(W / max(1, iw), stage_h / max(1, ih))
         cw, ch = max(W, round(iw * cover_sc)), max(stage_h, round(ih * cover_sc))
@@ -2102,23 +2109,48 @@ def stage_contain_shot(image: Image.Image, stage_h: int, position: float, cachea
         bx, by = (cw - W) // 2, (ch - stage_h) // 2
         bg_fill = bg_fill.crop((bx, by, bx + W, by + stage_h)).filter(ImageFilter.GaussianBlur(22))
         bg_fill = ImageEnhance.Brightness(ImageEnhance.Color(bg_fill).enhance(0.85)).enhance(0.62)
+        base_sc = max(0.1, min(W / max(1, iw), stage_h / max(1, ih)))
+        pad_px = max(20, round(32 / base_sc))
+        blur_r = max(3, round(11 / base_sc))
+        dx_s = round(6 / base_sc)
+        fg_rgb = image.convert("RGBA")
+        sh = Image.new("RGBA", (iw + pad_px * 2, ih + pad_px * 2), (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rectangle((pad_px - dx_s, pad_px, pad_px + iw + dx_s, pad_px + ih), fill=(0, 0, 0, 145))
+        fg_padded = sh.filter(ImageFilter.GaussianBlur(blur_r))
+        fg_padded.alpha_composite(fg_rgb, (pad_px, pad_px))
         if cacheable:
             if len(_STAGE_CONTAIN_BG_CACHE) >= 24:
                 _STAGE_CONTAIN_BG_CACHE.pop(next(iter(_STAGE_CONTAIN_BG_CACHE)))
-            _STAGE_CONTAIN_BG_CACHE[bkey] = (image, bg_fill)
-        bg_fill = bg_fill.copy()
+            _STAGE_CONTAIN_BG_CACHE[bkey] = (image, bg_fill, fg_padded, pad_px)
+        out = bg_fill.copy()
 
     sc = min(W / max(1, iw), stage_h / max(1, ih)) * (0.94 + 0.06 * clamp(position, 0.0, 1.0))
-    nw, nh = max(1, round(iw * sc)), max(1, round(ih * sc))
-    fg = image.convert("RGB").resize((nw, nh), Image.Resampling.BICUBIC)
-    ox, oy = (W - nw) // 2, (stage_h - nh) // 2
-    sh = Image.new("RGBA", (W, stage_h), (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rectangle((ox - 6, oy, ox + nw + 6, oy + nh), fill=(0, 0, 0, 145))
-    sh = sh.filter(ImageFilter.GaussianBlur(12))
-    rgba = bg_fill.convert("RGBA")
-    rgba.alpha_composite(sh)
-    rgba.paste(fg, (ox, oy))
-    return rgba.convert("RGB")
+    nw, nh = max(1.0, iw * sc), max(1.0, ih * sc)
+    ox, oy = (W - nw) * 0.5, (stage_h - nh) * 0.5
+    extent = (
+        pad_px - ox * iw / nw,
+        pad_px - oy * ih / nh,
+        pad_px + (W - ox) * iw / nw,
+        pad_px + (stage_h - oy) * ih / nh,
+    )
+    warped = fg_padded.transform((W, stage_h), Image.Transform.EXTENT, extent, resample=Image.Resampling.BICUBIC)
+    out.paste(warped, (0, 0), warped)
+    return out
+
+
+@lru_cache(maxsize=8)
+def _contrast_lut(factor: float) -> list[int]:
+    return [max(0, min(255, round(128 + (v - 128) * factor))) for v in range(256)] * 3
+
+
+def _draw_stage_rules(canvas: Image.Image, skey: str, stage_y: int, stage_h: int) -> None:
+    _, rule_col, inner_col, _ = STAGE_PALETTES[skey]
+    d = ImageDraw.Draw(canvas)
+    d.rectangle((0, stage_y - 2, W, stage_y), fill=rule_col)
+    d.rectangle((0, stage_y + stage_h, W, stage_y + stage_h + 2), fill=rule_col)
+    if skey != "kiroku":
+        d.rectangle((0, stage_y + 3, W, stage_y + 4), fill=inner_col)
+        d.rectangle((0, stage_y + stage_h - 4, W, stage_y + stage_h - 3), fill=inner_col)
 
 
 def center_stage_plate(stage_shot: Image.Image, photo=None) -> Image.Image:
@@ -2128,27 +2160,25 @@ def center_stage_plate(stage_shot: Image.Image, photo=None) -> Image.Image:
     skey = stage_style_key()
     is_static = photo is not None and getattr(photo, "footage", None) is None and getattr(photo, "clip", None) is None
     ref = photo.image if is_static else stage_shot
-    canvas = stage_studio_backdrop(ref, skey, cacheable=is_static).convert("RGBA")
+    canvas = stage_studio_backdrop(ref, skey, STAGE_4_3_TOP, STAGE_4_3_H, cacheable=is_static)
 
     shown = stage_shot.convert("RGB")
     if shown.size != (W, STAGE_4_3_H):
         shown = shown.resize((W, STAGE_4_3_H), Image.Resampling.BICUBIC)
     if skey == "shoku":
-        shown = ImageEnhance.Color(ImageEnhance.Contrast(shown).enhance(1.06)).enhance(1.08)
+        shown = ImageEnhance.Color(shown.point(_contrast_lut(1.06))).enhance(1.08)
         shown = shown.filter(ImageFilter.UnsharpMask(radius=1.0, percent=85, threshold=3))
     elif skey == "jinja":
-        shown = ImageEnhance.Color(ImageEnhance.Contrast(shown).enhance(1.05)).enhance(1.07)
+        shown = ImageEnhance.Color(shown.point(_contrast_lut(1.05))).enhance(1.07)
         shown = shown.filter(ImageFilter.UnsharpMask(radius=1.0, percent=82, threshold=3))
     elif skey == "edo":
-        shown = ImageEnhance.Color(ImageEnhance.Contrast(shown).enhance(1.05)).enhance(1.04)
+        shown = ImageEnhance.Color(shown.point(_contrast_lut(1.05))).enhance(1.04)
     elif skey == "kagaku":
-        shown = ImageEnhance.Contrast(shown).enhance(1.04)
+        shown = shown.point(_contrast_lut(1.04))
 
-    sh, rules = stage_chrome(skey, STAGE_4_3_TOP, STAGE_4_3_H)
-    canvas.alpha_composite(sh)
     canvas.paste(shown, (0, STAGE_4_3_TOP))
-    canvas.alpha_composite(rules)
-    return canvas.convert("RGB")
+    _draw_stage_rules(canvas, skey, STAGE_4_3_TOP, STAGE_4_3_H)
+    return canvas
 
 
 def kiroku_stage_plate(stage_shot: Image.Image, photo=None) -> Image.Image:
@@ -2157,18 +2187,16 @@ def kiroku_stage_plate(stage_shot: Image.Image, photo=None) -> Image.Image:
         return stage_shot.convert("RGB")
     is_static = photo is not None and getattr(photo, "footage", None) is None and getattr(photo, "clip", None) is None
     ref = photo.image if is_static else stage_shot
-    canvas = stage_studio_backdrop(ref, "kiroku", cacheable=is_static).convert("RGBA")
+    canvas = stage_studio_backdrop(ref, "kiroku", KIROKU_STAGE_TOP, KIROKU_STAGE_H, cacheable=is_static)
 
     shown = stage_shot.convert("RGB")
     if shown.size != (W, KIROKU_STAGE_H):
         shown = shown.resize((W, KIROKU_STAGE_H), Image.Resampling.BICUBIC)
-    shown = ImageEnhance.Color(ImageEnhance.Contrast(shown).enhance(1.06)).enhance(1.05)
+    shown = ImageEnhance.Color(shown.point(_contrast_lut(1.06))).enhance(1.05)
 
-    sh, rules = stage_chrome("kiroku", KIROKU_STAGE_TOP, KIROKU_STAGE_H)
-    canvas.alpha_composite(sh)
     canvas.paste(shown, (0, KIROKU_STAGE_TOP))
-    canvas.alpha_composite(rules)
-    return canvas.convert("RGB")
+    _draw_stage_rules(canvas, "kiroku", KIROKU_STAGE_TOP, KIROKU_STAGE_H)
+    return canvas
 
 
 def uchu_layout(beat, release, has_photo):
@@ -2643,28 +2671,38 @@ def kiroku_layout(beat, release, has_photo, first, photos=()):
     return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), [part for part in parts if part]
 
 
-def draw_kiroku_caption(image, caption, age=1.0):
-    """"kiroku": the caption whole at once in a dark navy box, bold mincho, the story's keywords in gold."""
+@lru_cache(maxsize=64)
+def _cached_kiroku_caption_layer(staged: bool, keywords_key: tuple, display_key: str,
+                                 fx_face: bool, caption: str) -> tuple[Image.Image, int]:
     rows = caption.splitlines()
-    cap_sz = 58 if kiroku_staged() else KIROKU_CAPTION
+    cap_sz = 58 if staged else KIROKU_CAPTION
     face = font(cap_sz)
-    step = cap_sz + (20 if kiroku_staged() else 22)
+    step = cap_sz + (20 if staged else 22)
     width = max(face.getlength(row) for row in rows)
-    height = step * len(rows) - (20 if kiroku_staged() else 22) + (38 if kiroku_staged() else 44)
+    height = step * len(rows) - (20 if staged else 22) + (38 if staged else 44)
     layer = Image.new("RGBA", (W, height), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
-    if not kiroku_staged():
+    if not staged:
         draw.rectangle((W / 2 - width / 2 - 36, 0, W / 2 + width / 2 + 36, height - 1), fill=(*KIROKU_NAVY, 205))
-    stroke_w = 5 if kiroku_staged() else 0
+    stroke_w = 5 if staged else 0
     for index, row in enumerate(rows):
-        draw_marked_row(draw, (19 if kiroku_staged() else 22) + index * step, row, face, "#ffffff", "#f0c766",
-                        stroke_w, KIROKU_NAVY if kiroku_staged() else "#ffffff")
-    if kiroku_staged():
+        draw_marked_row(draw, (19 if staged else 22) + index * step, row, face, "#ffffff", "#f0c766",
+                        stroke_w, KIROKU_NAVY if staged else "#ffffff")
+    if staged:
         layer = shadowed(layer, spread=7, strength=0.80, drop=4)
+    return layer, height
+
+
+def draw_kiroku_caption(image, caption, age=1.0):
+    """"kiroku": the caption whole at once in a dark navy box, bold mincho, the story's keywords in gold."""
+    staged = kiroku_staged()
+    layer, height = _cached_kiroku_caption_layer(
+        staged, tuple(KEYWORDS), str(DISPLAY_FONT or ""), bool(FX.get("face")), caption
+    )
     amount = ease(age / 0.15) if age < 0.15 else 1.0
-    layer = faded(layer, amount) if amount < 1 else layer
-    cap_cy = KIROKU_STAGE_CAPTION_Y if kiroku_staged() else (KIROKU_WINDOW_CAPTION_Y if kiroku_window() else KIROKU_CAPTION_Y)
-    image.paste(layer, (0, cap_cy - height // 2), layer)
+    shown = faded(layer, amount) if amount < 1 else layer
+    cap_cy = KIROKU_STAGE_CAPTION_Y if staged else (KIROKU_WINDOW_CAPTION_Y if kiroku_window() else KIROKU_CAPTION_Y)
+    image.paste(shown, (0, cap_cy - height // 2), shown)
 
 
 def draw_kiroku_quote(image, line, age):
@@ -4361,9 +4399,9 @@ def draw_marked_row(draw, y, row, face, fill, mark_fill, stroke, stroke_fill):
         draw.text((x, top), words, font=face, fill=mark_fill if keyword else fill, anchor="la")
 
 
-def draw_plain_caption(image, caption, age=1.0):
-    """"kami" and "nazo": the whole caption is there at once (the shorts these frames follow print each line whole):
-    "kami" white with a heavy black outline, "nazo" white with a dark outline and its keywords in orange."""
+@lru_cache(maxsize=64)
+def _cached_plain_caption_layer(style_sig: tuple, keywords_key: tuple, display_key: str,
+                                fx_face: bool, caption: str) -> tuple[Image.Image, int]:
     rows = caption.splitlines()
     if style.layout == "kami":
         face, step, stroke, mark = face_of("Serif", KAMI_CAPTION, True), KAMI_CAPTION + 20, 7, "#ffffff"
@@ -4384,9 +4422,20 @@ def draw_plain_caption(image, caption, age=1.0):
         draw_marked_row(draw, 10 + step * index, row, face, "#ffffff", mark, stroke, "#050505")
     if style.edo or style.shoku or style.jinja:
         layer = shadowed(layer, spread=7, strength=0.80 if (style.shoku or style.jinja) else 0.78, drop=4)
+    return layer, height
+
+
+def draw_plain_caption(image, caption, age=1.0):
+    """"kami" and "nazo": the whole caption is there at once (the shorts these frames follow print each line whole):
+    "kami" white with a heavy black outline, "nazo" white with a dark outline and its keywords in orange."""
+    sig = (style.layout, style.family, style.retro, style.uchu, style.kagaku, style.yasei,
+           style.okane, style.shoku, style.jinja, style.edo, style.mukashi, uchu_mark() if style.uchu else "")
+    layer, height = _cached_plain_caption_layer(
+        sig, tuple(KEYWORDS), str(DISPLAY_FONT or ""), bool(FX.get("face")), caption
+    )
     amount = ease(age / 0.18) if age < 0.18 else 1.0
-    layer = faded(layer, amount) if amount < 1 else layer
-    image.paste(layer, (0, caption_centre() - height // 2), layer)
+    shown = faded(layer, amount) if amount < 1 else layer
+    image.paste(shown, (0, caption_centre() - height // 2), shown)
 
 
 def draw_mochi_text(image, text_str, size=56, age=1.0):

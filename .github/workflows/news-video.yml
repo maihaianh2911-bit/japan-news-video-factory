@@ -188,6 +188,12 @@ jobs:
           gh issue edit "$ISSUE" --add-label jnews-plan || true
           for l in jnews-find jnews-pick jnews-render jnews-check jnews-done jnews-failed; do gh issue edit "$ISSUE" --remove-label "$l" || true; done
           gh issue comment "$ISSUE" --body "🤖 Máy đã kiểm tra kịch bản \`stories/$STORY.json\` (đúng mẫu, đúng kênh${KENH:+ $KENH})." || true
+      - name: Bộ nhớ đệm phông chữ Noto CJK
+        if: matrix.mode != 'caption' && steps.plan.outputs.stage != 'script'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/noto-cjk
+          key: noto-cjk-ttc-v1
       - name: Install video dependencies
         if: matrix.mode != 'caption' && steps.plan.outputs.stage != 'script'
         run: |
@@ -395,32 +401,44 @@ jobs:
         run: |
           gh issue edit "$ISSUE" --add-label jnews-render || true
           for l in jnews-plan jnews-find jnews-pick jnews-check jnews-done jnews-fix jnews-failed; do gh issue edit "$ISSUE" --remove-label "$l" || true; done
+      - name: Bộ nhớ đệm VOICEVOX 0.26.1
+        if: steps.plan.outputs.stage == 'render' || matrix.mode == 'demo' || matrix.mode == 'source' || matrix.mode == 'daily'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/voicevox-0.26.1
+          key: voicevox-linux-cpu-x64-0.26.1
       - name: Start Japanese voice engine
         if: steps.plan.outputs.stage == 'render' || matrix.mode == 'demo' || matrix.mode == 'source' || matrix.mode == 'daily'
         run: |
-          IMAGE=voicevox/voicevox_engine:cpu-0.26.1
+          VV_DIR="$HOME/.cache/voicevox-0.26.1"
           USED_DOCKER=""
-          if docker pull --quiet "$IMAGE"; then
-            docker run --detach --name voicevox --publish 127.0.0.1:50021:50021 "$IMAGE"
-            USED_DOCKER=yes
-          else
-            echo "::notice::Docker Hub rate-limited runner IP; using official VOICEVOX 0.26.1 GitHub Release binary"
-            command -v 7z >/dev/null 2>&1 || { sudo apt-get update -qq && sudo apt-get install -y -qq p7zip-full; }
-            VV_DIR="${RUNNER_TEMP:-/tmp}/voicevox"
-            rm -rf "$VV_DIR" && mkdir -p "$VV_DIR"
-            curl -fsSL --retry 4 --retry-delay 5 -o "$VV_DIR/vv.7z.001" \
-              "https://github.com/VOICEVOX/voicevox_engine/releases/download/0.26.1/voicevox_engine-linux-cpu-x64-0.26.1.7z.001"
-            7z x -y -bd -o"$VV_DIR" "$VV_DIR/vv.7z.001" >/dev/null
-            rm -f "$VV_DIR/vv.7z.001"
+          if [[ -x "$VV_DIR/linux-cpu-x64/run" || -f "$VV_DIR/linux-cpu-x64/run" ]]; then
             chmod +x "$VV_DIR/linux-cpu-x64/run"
             RUNNER_TRACKING_ID="" nohup "$VV_DIR/linux-cpu-x64/run" --host 127.0.0.1 --port 50021 \
               </dev/null >"${RUNNER_TEMP:-/tmp}/voicevox.log" 2>&1 &
+          else
+            command -v 7z >/dev/null 2>&1 || { sudo apt-get update -qq && sudo apt-get install -y -qq p7zip-full; }
+            mkdir -p "$VV_DIR"
+            if curl -fsSL --retry 4 --retry-delay 5 -o "$VV_DIR/vv.7z.001" \
+                "https://github.com/VOICEVOX/voicevox_engine/releases/download/0.26.1/voicevox_engine-linux-cpu-x64-0.26.1.7z.001" \
+                && 7z x -y -bd -o"$VV_DIR" "$VV_DIR/vv.7z.001" >/dev/null; then
+              rm -f "$VV_DIR/vv.7z.001"
+              chmod +x "$VV_DIR/linux-cpu-x64/run"
+              RUNNER_TRACKING_ID="" nohup "$VV_DIR/linux-cpu-x64/run" --host 127.0.0.1 --port 50021 \
+                </dev/null >"${RUNNER_TEMP:-/tmp}/voicevox.log" 2>&1 &
+            else
+              rm -rf "$VV_DIR"
+              IMAGE=voicevox/voicevox_engine:cpu-0.26.1
+              docker pull --quiet "$IMAGE"
+              docker run --detach --name voicevox --publish 127.0.0.1:50021:50021 "$IMAGE"
+              USED_DOCKER=yes
+            fi
           fi
           for attempt in $(seq 1 40); do
             if curl --fail --silent --max-time 4 http://127.0.0.1:50021/version; then
               exit 0
             fi
-            sleep 3
+            sleep 2
           done
           if [[ -n "$USED_DOCKER" ]]; then docker logs voicevox || true; else cat "${RUNNER_TEMP:-/tmp}/voicevox.log" || true; fi
           exit 1

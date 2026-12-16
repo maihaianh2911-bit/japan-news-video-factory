@@ -20,13 +20,13 @@ from PIL import Image, ImageFilter, ImageStat
 MODEL = Path(__file__).with_name("upscale_x4.onnx")
 SIDE = 540          # sharp(): the picture is measured with its shorter side at half the width of the frame
 SOFT = 12           # sharp() under this: a soft picture (the softest twentieth of 388 found pictures)
-SMALL = 1100        # finer(): a picture whose shorter side is under this is enlarged …
-TARGET = 1600       # … to about this shorter side (four times at most),
-LONGEST = 2600      # and to this longer side at most
+SMALL = 720         # finer(): pictures below 720p (shorter side < 720px or longest < 960px) are enlarged by Real-ESRGAN
+TARGET = 1360       # … to this shorter side (plenty of room above 1080x820 / 1080x1020 / 1080x1350 stages),
+LONGEST = 1920      # and to full 1080p height/width at most (avoids 23s 5K CPU tiles on already-HD photos)
 STRETCH = 1.33      # lit(): a picture is stretched by a third at most
 MIX = 0.6           # the share of the model in the result; the rest is the plain enlargement, which keeps the
                     # grain of skin (the model alone looked painted on faces: tried on press photos, 26/11/2026)
-TILE, PAD = 192, 12
+TILE, PAD = 256, 12
 LAPLACE = ImageFilter.Kernel((3, 3), (0, 1, 0, 1, -4, 1, 0, 1, 0), scale=1, offset=128)
 WARNED = []
 
@@ -78,8 +78,14 @@ def lit(image):
 
 @lru_cache(maxsize=1)
 def session():
+    import os
     import onnxruntime
-    return onnxruntime.InferenceSession(str(MODEL), providers=["CPUExecutionProvider"])
+    opts = onnxruntime.SessionOptions()
+    threads = max(2, min(8, os.cpu_count() or 4))
+    opts.intra_op_num_threads = threads
+    opts.inter_op_num_threads = 1
+    opts.graph_optimization_level = onnxruntime.GraphOptimizationLevel.ORT_ENABLE_ALL
+    return onnxruntime.InferenceSession(str(MODEL), sess_options=opts, providers=["CPUExecutionProvider"])
 
 
 def four_times(image):
@@ -105,7 +111,7 @@ def finer(image):
     """A small picture enlarged so that the frame does not blow it up soft: the model's picture mixed with the
     plain enlargement. A picture that is large enough comes back untouched."""
     factor = min(4.0, TARGET / min(image.size), LONGEST / max(image.size))
-    if min(image.size) >= SMALL or factor < 1.15:
+    if (min(image.size) >= SMALL and max(image.size) >= 960) or factor < 1.15:
         return image
     size = (round(image.width * factor), round(image.height * factor))
     plain = image.resize(size, Image.Resampling.LANCZOS)

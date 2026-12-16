@@ -26,7 +26,11 @@ def session():
         path.parent.mkdir(parents=True, exist_ok=True)
         urlretrieve(MODEL_URL, f"{path}.part")
         os.replace(f"{path}.part", path)
-    return onnxruntime.InferenceSession(str(path), providers=["CPUExecutionProvider"])
+    opts = onnxruntime.SessionOptions()
+    opts.intra_op_num_threads = max(2, min(8, os.cpu_count() or 4))
+    opts.inter_op_num_threads = 1
+    opts.graph_optimization_level = onnxruntime.GraphOptimizationLevel.ORT_ENABLE_ALL
+    return onnxruntime.InferenceSession(str(path), sess_options=opts, providers=["CPUExecutionProvider"])
 
 
 def depth_map(image):

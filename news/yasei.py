@@ -242,6 +242,7 @@ def _paint_yasei_texts(base_rgb: Image.Image, top_text: str, yellow_text: str, y
 
 
 _CONTAIN_BG_CACHE: dict[int, tuple[object, Image.Image, Image.Image]] = {}
+_YASEI_GRADE_CACHE: dict[int, tuple[object, Image.Image]] = {}
 
 
 def _grade_vivid(img: Image.Image, is_video: bool = False) -> Image.Image:
@@ -264,6 +265,17 @@ def _grade_vivid(img: Image.Image, is_video: bool = False) -> Image.Image:
     return out.filter(ImageFilter.UnsharpMask(radius=1.35, percent=115, threshold=3))
 
 
+def _graded_static_yasei(raw: Image.Image) -> Image.Image:
+    key = id(raw)
+    if key in _YASEI_GRADE_CACHE:
+        return _YASEI_GRADE_CACHE[key][1]
+    graded = _grade_vivid(raw, is_video=False)
+    if len(_YASEI_GRADE_CACHE) >= 24:
+        _YASEI_GRADE_CACHE.pop(next(iter(_YASEI_GRADE_CACHE)))
+    _YASEI_GRADE_CACHE[key] = (raw, graded)
+    return graded
+
+
 def _crop_window_motion(raw: Image.Image, fx: float, fy: float, fit_mode: str, move: str, u: float,
                         is_video: bool) -> Image.Image:
     """Render one `1080x1020` central cinema window frame with smooth sub-pixel camera motion."""
@@ -276,7 +288,8 @@ def _crop_window_motion(raw: Image.Image, fx: float, fy: float, fit_mode: str, m
         else:
             bg = raw.resize((WIN_W // 10, WIN_H // 10), Image.Resampling.BILINEAR).filter(ImageFilter.GaussianBlur(5))
             bg = ImageEnhance.Brightness(bg.resize((WIN_W, WIN_H), Image.Resampling.BICUBIC)).enhance(0.32)
-            fg_rgba = _grade_vivid(raw, is_video=is_video).convert("RGBA")
+            fg_src = _grade_vivid(raw, is_video=True) if is_video else _graded_static_yasei(raw)
+            fg_rgba = fg_src.convert("RGBA")
             if not is_video:
                 if len(_CONTAIN_BG_CACHE) >= 24:
                     _CONTAIN_BG_CACHE.pop(next(iter(_CONTAIN_BG_CACHE)))
@@ -288,9 +301,8 @@ def _crop_window_motion(raw: Image.Image, fx: float, fy: float, fit_mode: str, m
         x_off, y_off = (WIN_W - nw) * 0.5, (WIN_H - nh) * 0.5
         extent = (-x_off * iw / nw, -y_off * ih / nh, (WIN_W - x_off) * iw / nw, (WIN_H - y_off) * ih / nh)
         warped = fg_rgba.transform((WIN_W, WIN_H), Image.Transform.EXTENT, extent, resample=Image.Resampling.BICUBIC)
-        out_rgba = bg.convert("RGBA")
-        out_rgba.alpha_composite(warped)
-        return out_rgba.convert("RGB")
+        bg.paste(warped, (0, 0), warped)
+        return bg
 
     z_hi = 1.055 if is_video else 1.11
     pan_amt = 0.024 if is_video else 0.048
@@ -321,8 +333,10 @@ def _crop_window_motion(raw: Image.Image, fx: float, fy: float, fit_mode: str, m
     ch = min(ih, WIN_H / base_scale)
     cx = clamp(fx + dx) * max(0.0, iw - cw)
     cy = clamp(fy + dy) * max(0.0, ih - ch)
-    cropped = raw.resize((WIN_W, WIN_H), Image.Resampling.BICUBIC, box=(cx, cy, cx + cw, cy + ch))
-    return _grade_vivid(cropped, is_video=is_video)
+    if is_video:
+        cropped = raw.resize((WIN_W, WIN_H), Image.Resampling.BICUBIC, box=(cx, cy, cx + cw, cy + ch))
+        return _grade_vivid(cropped, is_video=True)
+    return _graded_static_yasei(raw).resize((WIN_W, WIN_H), Image.Resampling.BICUBIC, box=(cx, cy, cx + cw, cy + ch))
 
 
 def _render_yasei_frame(sh: dict, t_local: float, s_dur: float) -> Image.Image:
@@ -341,9 +355,10 @@ def _render_yasei_frame(sh: dict, t_local: float, s_dur: float) -> Image.Image:
                 depth_move = {"push": "push-in", "pull": "pull-back", "pan_right": "pan-right",
                               "pan_left": "pan-left", "pan_up": "rise", "pan_down": "fall",
                               "punch": "punch-in"}.get(sh["move"], "push-in")
-                raw = R.with_depth(ph, depth_move, ease(u)).convert("RGB")
+                d_im = R.with_depth(ph, depth_move, ease(u))
+                raw = d_im if d_im.mode == "RGB" else d_im.convert("RGB")
             except Exception:
-                raw = ph.image.convert("RGB")
+                raw = ph.image if ph.image.mode == "RGB" else ph.image.convert("RGB")
         else:
             raw = Image.open(ph).convert("RGB")
         win = _crop_window_motion(raw, sh["fx"], sh["fy"], sh["fit"], sh["move"], u, is_video=False)

@@ -93,21 +93,55 @@ from_apt() {
     && timeout 240 sudo apt-get install -y -qq "${APT_TIMEOUTS[@]}" "${pkgs[@]}"
 }
 
-ready && exit 0
+NOTO_CACHE="${NOTO_CACHE_DIR:-$HOME/.cache/noto-cjk}"
 
-# Fast path for ubuntu-24.04 runners: ffmpeg is already preinstalled, grab the 4 Noto CJK fonts in parallel (~3s).
+fonts_from_cache() {
+  local family weight src
+  [[ -d "$NOTO_CACHE" ]] || return 1
+  sudo mkdir -p "$FONTS"
+  for family in Sans Serif; do
+    for weight in Regular Bold; do
+      src="$NOTO_CACHE/Noto${family}CJK-$weight.ttc"
+      [[ -s "$src" && $(stat -c %s "$src") -gt 1000000 ]] || return 1
+      sudo install -m 644 "$src" "$FONTS/Noto${family}CJK-$weight.ttc"
+    done
+  done
+  sudo fc-cache -f >/dev/null 2>&1 || true
+  fonts_ready
+}
+
+save_fonts_cache() {
+  local family weight
+  mkdir -p "$NOTO_CACHE" 2>/dev/null || return 0
+  for family in Sans Serif; do
+    for weight in Regular Bold; do
+      [[ -s "$NOTO_CACHE/Noto${family}CJK-$weight.ttc" ]] || cp -f "$FONTS/Noto${family}CJK-$weight.ttc" "$NOTO_CACHE/" 2>/dev/null || true
+    done
+  done
+}
+
+ready && { save_fonts_cache; exit 0; }
+
 if ffmpeg_ready && ! fonts_ready; then
+  if fonts_from_cache && ready; then
+    exit 0
+  fi
   if fonts_from_github && ready; then
+    save_fonts_cache
     exit 0
   fi
 fi
 
-from_apt && ready && exit 0
+if from_apt && ready; then
+  save_fonts_cache
+  exit 0
+fi
 
 echo "::warning::apt mirror slow or unavailable: installing missing ffmpeg/Noto CJK from direct mirrors"
 ffmpeg_ready || ffmpeg_from_github || true
-fonts_ready || fonts_from_github || true
+fonts_ready || fonts_from_cache || fonts_from_github || true
 if ready; then
+  save_fonts_cache
   echo "ffmpeg and Noto CJK fonts ready"
   exit 0
 fi
