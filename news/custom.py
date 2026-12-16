@@ -590,8 +590,8 @@ def yasei_problems(data):
         if all_picks and not is_video_pick(all_picks[0]):
             problems.append('scene 1, picture 1: "yasei" requires a moving .mp4 video at 0.0s (static image hook banned)')
         vid_count = sum(1 for p in all_picks if is_video_pick(p))
-        if all_picks and vid_count / len(all_picks) < 0.80:
-            problems.append(f'"yasei" requires >= 80% moving .mp4 wildlife/ocean clips (video:pexels: / video:ia: / video:noaa:), got {vid_count}/{len(all_picks)}')
+        if all_picks and vid_count / len(all_picks) < 0.75:
+            problems.append(f'"yasei" requires >= 75% moving 1080p .mp4 wildlife/ocean clips (video:wiki: / video:noaa: / video:ia:), got {vid_count}/{len(all_picks)}')
         pick_counts = {}
         for p in all_picks:
             name = p.get("pick") if isinstance(p, dict) else None

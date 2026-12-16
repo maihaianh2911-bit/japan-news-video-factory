@@ -315,7 +315,17 @@ def _render_yasei_frame(sh: dict, t_local: float, s_dur: float) -> Image.Image:
         raw = ph.clip.at(t_local).convert("RGB")
         win = _crop_window_motion(raw, sh["fx"], sh["fy"], sh["fit"], sh["move"], u, is_video=True)
     else:
-        raw = ph.image.convert("RGB") if hasattr(ph, "image") else Image.open(ph).convert("RGB")
+        if hasattr(ph, "image"):
+            try:
+                from . import render as R
+                depth_move = {"push": "push-in", "pull": "pull-back", "pan_right": "pan-right",
+                              "pan_left": "pan-left", "pan_up": "rise", "pan_down": "fall",
+                              "punch": "punch-in"}.get(sh["move"], "push-in")
+                raw = R.with_depth(ph, depth_move, ease(u)).convert("RGB")
+            except Exception:
+                raw = ph.image.convert("RGB")
+        else:
+            raw = Image.open(ph).convert("RGB")
         win = _crop_window_motion(raw, sh["fx"], sh["fy"], sh["fit"], sh["move"], u, is_video=False)
 
     canvas = Image.new("RGB", (W, H), (0, 0, 0))

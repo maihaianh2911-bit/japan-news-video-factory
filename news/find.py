@@ -97,7 +97,7 @@ STANDARD = (960, 1280, 1920)           # widths Commons serves freely (https://w
 SMALL = 330                            # the small version looked at for the ranking (a standard width too)
 MATCH_MIN, UNFIT_MIN = 0.18, 0.21      # CLIP: under MATCH_MIN the picture does not show the wish; see Clip.UNFIT
 MUSIC_KEEP, MUSIC_LIMIT = 4, 12_000_000
-VIDEO_KEEP, VIDEO_SECONDS, VIDEO_HEIGHT = 4, 42, 1080   # clips kept by a video: search, their length and height
+VIDEO_KEEP, VIDEO_SECONDS, VIDEO_HEIGHT = 6, 42, 1080   # clips kept by a video: search, their length and height
 AUDIO = {"application/ogg": "ogg", "audio/ogg": "ogg", "audio/mpeg": "mp3", "audio/webm": "webm",
          "audio/x-flac": "flac", "audio/flac": "flac", "audio/wav": "wav", "audio/x-wav": "wav"}
 BROWSER = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
@@ -823,28 +823,85 @@ def music_find(query, k, out):
 
 
 def video_search(query):
-    """Videos on Commons with a licence that allows use, best matches first: the version to load (the largest
-    transcoded one up to 1080 lines, else the file itself) and the credit."""
+    """Videos on Commons with a licence that allows use, HD (1080p/4K -> 720p) prioritized ahead of legacy low-res
+    transcodes, never downgrading a 720p/1080p original down to a 240p/480p preview derivative."""
     params = urlencode({
         "action": "query", "format": "json", "generator": "search", "gsrsearch": f"{query} filetype:video",
-        "gsrnamespace": 6, "gsrlimit": 20, "prop": "videoinfo", "viprop": "url|size|mime|derivatives|extmetadata",
+        "gsrnamespace": 6, "gsrlimit": 35, "prop": "videoinfo", "viprop": "url|size|mime|derivatives|extmetadata",
     })
     data = json.loads(get(f"https://commons.wikimedia.org/w/api.php?{params}"))
     pages = sorted(data.get("query", {}).get("pages", {}).values(), key=lambda page: page.get("index", 0))
-    for page in pages:
+    scored = []
+    for order, page in enumerate(pages):
         info = (page.get("videoinfo") or [{}])[0]
         meta = info.get("extmetadata") or {}
         licence = plain(meta.get("LicenseShortName", {}).get("value"))
-        if not str(info.get("mime", "")).startswith("video/") or not ALLOWED.search(licence):
+        mime = str(info.get("mime", ""))
+        if not mime.startswith("video/") or not ALLOWED.search(licence):
             continue
+        orig_h = int(info.get("height") or 0)
+        orig_size = int(info.get("size") or 0)
         versions = [version for version in info.get("derivatives") or []
                     if str(version.get("type", "")).startswith("video/") and version.get("src")
                     and isinstance(version.get("height"), int) and 0 < version["height"] <= 1080]
         best = max(versions, key=lambda version: version["height"], default=None)
-        yield {"title": page["title"], "page": info["descriptionurl"], "url": best["src"] if best else info["url"],
-               "license": licence, "license_url": plain(meta.get("LicenseUrl", {}).get("value")),
-               "artist": plain(meta.get("Artist", {}).get("value"))[:120],
-               "description": plain(meta.get("ImageDescription", {}).get("value"))[:300]}
+        best_h = best["height"] if best else 0
+        # Never throw away a 720p/1080p original for a blurry 240p/360p/480p derivative!
+        target_h = min(1080, orig_h) if orig_h > 0 else 1080
+        if best and (best_h >= target_h or orig_size > 150_000_000):
+            chosen_url, eff_h = best["src"], max(best_h, min(1080, orig_h) if best_h >= 720 else best_h)
+        else:
+            chosen_url, eff_h = info["url"], (orig_h or best_h)
+        tier = 2 if eff_h >= 1000 else (1 if eff_h >= 700 else 0)
+        modern = 1 if ("webm" in mime or "mp4" in mime) else 0
+        entry = {"title": page["title"], "page": info["descriptionurl"], "url": chosen_url,
+                 "license": licence, "license_url": plain(meta.get("LicenseUrl", {}).get("value")),
+                 "artist": plain(meta.get("Artist", {}).get("value"))[:120],
+                 "description": plain(meta.get("ImageDescription", {}).get("value"))[:300],
+                 "_eff_h": eff_h}
+        scored.append(((tier, modern, -order), entry))
+    scored.sort(key=lambda item: item[0], reverse=True)
+    has_hd = sum(1 for (tier, _, _), _ in scored if tier >= 1) >= 3
+    for (tier, _, _), entry in scored:
+        eff_h = entry.pop("_eff_h", 0)
+        if has_hd and 0 < eff_h < 480:
+            continue
+        yield entry
+
+
+def taxon_video_search(words):
+    """Zero-API-key 1080p/4K wildlife & marine video discovery via Wikidata scientific taxon (P225) + English label +
+    Commons HD + Internet Archive USFWS/NOAA Public Domain collections (video:wiki:<species>)."""
+    queries = []
+    lang = "ja" if re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", words) else "en"
+    try:
+        hit = (api(WIKIDATA, action="wbsearchentities", search=words, language=lang, limit=1).get("search") or [{}])[0]
+        qid = hit.get("id")
+        if qid:
+            ent = api(WIKIDATA, action="wbgetentities", ids=qid, props="claims|labels", languages="en|ja")["entities"][qid]
+            p225 = ((ent.get("claims") or {}).get("P225") or [{}])[0].get("mainsnak", {}).get("datavalue", {}).get("value", "")
+            en_lbl = ((ent.get("labels") or {}).get("en") or {}).get("value", "")
+            p373 = ((ent.get("claims") or {}).get("P373") or [{}])[0].get("mainsnak", {}).get("datavalue", {}).get("value", "")
+            for cand in (p225, en_lbl, p373):
+                if isinstance(cand, str) and cand.strip() and cand.strip() not in queries:
+                    queries.append(cand.strip())
+    except Exception:
+        pass
+    if words.strip() and words.strip() not in queries:
+        queries.append(words.strip())
+
+    seen = set()
+    for q in queries[:3]:
+        for entry in video_search(q):
+            if entry["title"] not in seen:
+                seen.add(entry["title"])
+                yield entry
+    for q in queries[:2]:
+        if re.isascii(q) if hasattr(re, "isascii") else q.isascii():
+            for entry in ia_video_search(q):
+                if entry["title"] not in seen:
+                    seen.add(entry["title"])
+                    yield entry
 
 
 def probe(source, agent=None):
@@ -872,12 +929,10 @@ def video_cut(address, path, agent):
 
 
 def pixabay_video_search(words):
-    """Pixabay 1080p/4K live-action wildlife, ocean, food & nature B-roll (video:pixabay:<words>, Content License)."""
+    """Zero-key fallback to Wikidata Taxon + Commons 1080p/4K + Internet Archive HD when PIXABAY_API_KEY is unset."""
     api_key = os.environ.get("PIXABAY_API_KEY", "").strip()
     if not api_key:
-        print("  pixabay: PIXABAY_API_KEY not set; falling back to Internet Archive & Commons HD video", flush=True)
-        yield from ia_video_search(words)
-        yield from video_search(words)
+        yield from taxon_video_search(words)
         return
     lang = "ja" if re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", words) else "en"
     params = {"key": api_key, "q": words[:100], "lang": lang, "video_type": "film", "safesearch": "true", "per_page": 16}
@@ -910,15 +965,13 @@ def pixabay_video_search(words):
 
 
 def pexels_video_search(words):
-    """Pexels 4K / FullHD wildlife, ocean, food & nature B-roll (video:pexels:<words>, commercial-safe Pexels License)."""
+    """Zero-key fallback to Wikidata Taxon + Commons 1080p/4K + Internet Archive HD when PEXELS_API_KEY is unset."""
     api_key = os.environ.get("PEXELS_API_KEY", "").strip()
     if not api_key:
         if os.environ.get("PIXABAY_API_KEY", "").strip():
             yield from pixabay_video_search(words)
             return
-        print("  pexels: PEXELS_API_KEY not set; falling back to Internet Archive & Commons HD video", flush=True)
-        yield from ia_video_search(words)
-        yield from video_search(words)
+        yield from taxon_video_search(words)
         return
     url = "https://api.pexels.com/videos/search?" + urlencode({"query": words, "per_page": 16})
     req = Request(url, headers={"Authorization": api_key, "User-Agent": BROWSER, "Accept": "application/json"})
@@ -930,7 +983,6 @@ def pexels_video_search(words):
                  and int(vf.get("height") or 0) >= 540]
         if not files:
             continue
-        # Prefer native 1080p–1440p streams first (crisp & fast to download), else largest available MP4
         hd_files = [vf for vf in files if 720 <= int(vf.get("height") or 0) <= 1440]
         best = max(hd_files or files, key=lambda vf: (int(vf.get("height") or 0), int(vf.get("width") or 0)))
         user = (vid.get("user") or {}).get("name") or "Pexels Creator"
@@ -1004,8 +1056,8 @@ def noaa_video_search(words):
 
 
 def video_find(words, k, out):
-    """The clips of a video: search — Commons, Pixabay/Pexels 4K, NASA, NOAA, or Internet Archive — saved as
-    <k>-<n>.mp4 (no sound). Moving pictures for a scene: a picture entry picks one with "start" and "seconds"."""
+    """The clips of a video: search — zero-key Commons 1080p/4K, Wikidata scientific taxon (video:wiki:), NOAA,
+    NASA, or Internet Archive HD — saved as <k>-<n>.mp4 (no sound)."""
     import subprocess
     if re.match(r"https?://\S+$", words):
         parts = urlsplit(words)
@@ -1013,6 +1065,8 @@ def video_find(words, k, out):
             raise Unusable(f"video: unsupported address {words}")
         candidates = [({"title": Path(parts.path).name, "page": words, "url": words, "license": "",
                         "license_url": "", "artist": site(words), "description": ""}, BROWSER)]
+    elif words.startswith("wiki:"):
+        candidates = [(entry, USER_AGENT) for entry in taxon_video_search(words[5:].strip())]
     elif words.startswith("pixabay:"):
         candidates = [(entry, BROWSER) for entry in pixabay_video_search(words[8:].strip())]
     elif words.startswith("pexels:"):
@@ -1023,6 +1077,8 @@ def video_find(words, k, out):
         candidates = [(entry, USER_AGENT) for entry in nasa_video_search(words[5:].strip())]
     elif words.startswith("noaa:"):
         candidates = [(entry, USER_AGENT) for entry in noaa_video_search(words[5:].strip())]
+    elif re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", words):
+        candidates = [(entry, USER_AGENT) for entry in taxon_video_search(words)]
     else:
         candidates = [(entry, USER_AGENT) for entry in video_search(words)]
     kept = []
