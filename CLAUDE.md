@@ -142,17 +142,19 @@ Từ ngày **14/12/2026** (ưu tiên cao nhất, thắng mọi dòng lịch sử
    - **Bắt buộc bật `"fx.enhance": true`** (làm nét và tươi màu món ăn, cấm tắt `"enhance": false`), cắt **`>= 15–18` cảnh nhanh (`~3.6s/cảnh`)** với **`>= 45–55%` là Video `.mp4` B-roll** (dùng tiền tố `video:`, chặn lỗi viết nhầm `url:...mp4`), cấm lặp 1 ảnh sản phẩm 2 lần (kể cả qua 2 truy vấn khác nhau), cấm dùng ảnh sai món (nói `飲むヨーグルト` mà chiếu cà phê + salad) và cấm nhạc piano u ám `satie-gymnopedie` / `satie-gnossienne`.
    - **Thẻ TV Sức Khỏe 2 phần sát đáy (`y = 1692..1718`)**: Dòng `"evidence"` tự động dựng thành huy hiệu đỏ **`【原材料チェック】`** + hộp tối bo góc chữ `MPLUSRounded1c-ExtraBold` **`28–36 px`** (1–2 dòng sắc nét cho khán giả `40–75+`, thay dải `24px` mờ nhạt cũ), giữ vùng món ăn trung tâm `y = 405..1225` sáng rõ 100%.
 
-### Luật Riêng Kênh 14 (`style: "chiri"` — `14. Bí ẩn Bản đồ & Địa lý` — Nâng cấp Hướng 1 ngày 15/12/2026)
+### Luật Riêng Kênh 14 (`style: "chiri"` — `14. Bí ẩn Bản đồ & Địa lý` — Nâng cấp chống gãy giây 22 ngày 16/12/2026)
 1. **Đổi Ngách Đề Tài Bản Đồ Gây Sốc / Sinh Tồn / Nghịch Lý Quen Thuộc (Khớp cả tệp follower `@inochi_no_ketsudan`)**:
    - **Bỏ đề tài lịch sử hành chính khô khan**; chỉ chọn 3 mỏ đề tài bản đồ nổ view cao tại Nhật:
      1. **Bản đồ Sinh tồn & Thiên tai cực đoan**: Thị trấn sóng thần `南海トラフ` ập tới chỉ sau **`1分`** (`串本町`...), nơi duy nhất không giáp biển/nằm dưới mực nước biển, đường bay hạ cánh thấp `300m` sát mặt biển...
      2. **Nghịch lý Tên gọi & Ranh giới ai ở Nhật cũng biết**: *Chỉ có `7` tỉnh sao lại gọi là `九州` (9 châu)?*, *Cùng 1 tỉnh `愛知県` mà `尾張` và `三河` như 2 quốc gia khác nhau*, *Rộng ngang 23 quận Tokyo nhưng không có lấy `1` tuyến tàu điện*.
      3. **Địa điểm Cô lập & Biên giới sát vách**: *Di sản thế giới ở Nhật không có nổi `1` con đường đi vào (`知床岬`)*, *Hòn đảo Nga nằm sát vách Hokkaido mắt thường nhìn thấy*.
-2. **Luật Kịch Bản & Nhịp Đọc Nhanh (`speed: 1.18–1.22`, `line_pause: 0.10–0.14`, `62–70 s`)**:
-   - **CẤM TUYỆT ĐỐI** mở đầu bằng câu rề rà *「日本の地図をよく見ると…」* hay đọc lặp lại nguyên văn tiêu đề trên đầu. Câu đầu tiên ở `0.0 s` phải đập thẳng con số / nghịch lý gây sốc ngay trong `2.5 giây` đầu!
-3. **Luật Hình Ảnh `3 Giây Đầu` (`news/chiri.py`) — Cấm Ảnh Vệ Tinh Xám Trơn**:
-   - **Scene 1 (`0.0 s`) BẮT BUỘC mở thẳng bằng Bản đồ tô mảng màu tương phản cực mạnh (`fill: 175–190`) + đường viền trắng sắc nét (`white_rim: true`) trên nền biển xanh cô-ban đậm** (code `ChiriEngine` đã khóa cứng không cho ảnh thực địa/vệ tinh xám che mất `3.5 s` đầu).
-   - **Bắt buộc gắn tối thiểu 1 dấu tiêu điểm khổng lồ ngay tại `0.0 s`**: `"impact": {"kind": "danger_circle", "big": "1分", ...}` (vòng tâm chấn đỏ phát sóng xung kích), `"impact": {"kind": "counter_circle", "big": "7", "sub": "つの県"}` (huy hiệu đếm to), hoặc `"marks": [{"kind": "x", ...}]` (dấu `❌` đỏ to), kết hợp cú **`"hook_slam"` zoom nhanh trong `1.6 s` đầu** + tiêu đề Gothic 2 dòng cỡ lớn `74–76 px` tô đỏ viền trắng vào con số và phụ đề không hộp trượt theo giọng đọc.
+2. **Luật Kịch Bản & Nhịp `8–10 Cảnh Nhanh` Chống Gãy Giây `22` (`speed: 1.20–1.22`, `line_pause: 0.08–0.10`, `62.5–66.0 s`, khóa tự động bởi `chiri_problems`)**:
+   - **CẤM TUYỆT ĐỐI** mở đầu bằng câu rề rà *「日本の地図をよく見ると…」* / *「地図をよく見ると…」* hay đọc lặp lại nguyên văn tiêu đề trên đầu. Câu đầu tiên ở `0.0 s` phải đập thẳng con số / nghịch lý gây sốc ngay trong `2.5 giây` đầu!
+   - **Tối thiểu `7–10` cảnh ngắn (`~5–7 s/cảnh`)**: Từ Cảnh 2 trở đi, mỗi cảnh ghi rõ `"value"` + `"headline"` ngắn gọn để hiện **dải thẻ chuyển nhịp động (`Turn Ribbon`, `y=302`)** ngay dưới tiêu đề chính; cấm đọc liệt kê danh sách dài kiểu sách giáo khoa ở giây `18–40`.
+3. **Luật Hình Ảnh `news/chiri.py` — Bản Đồ Viền Trắng + Ranh Giới Tỉnh Lân Cận + Thẻ Ảnh Nổi (`Inset Photo Card`)**:
+   - **Scene 1 (`0.0 s`) BẮT BUỘC mở thẳng bằng Bản đồ tô mảng màu tương phản cực mạnh (`fill: 175–190`) + đường viền trắng sắc nét (`white_rim: true`) trên biển xanh cô-ban + đường ranh giới mờ (`県境線`) cho các tỉnh giáp ranh**, kèm tối thiểu 1 tiêu điểm `0.0 s` (`"impact": {"kind": "danger_circle" | "counter_circle" | "alert_banner"}`, `"marks"` hoặc `"arrows"`) + cú `"hook_slam"` zoom `1.6 s` đầu.
+   - **Ảnh thực địa (`photo`) luôn đóng khung Thẻ Cửa Sổ Nổi viền trắng (`Inset Photo Card`) trên nền bản đồ làm tối nhẹ** (bảo toàn 100% chiều ngang ảnh `3:2`/`16:9` của cầu, eo biển, thị trấn; tự làm mờ nhãn bản đồ phía sau để không đè chữ, và không bao giờ đè mất giây `0.0 s` của bản đồ cảnh đó).
+   - Tiêu đề `76 px` và phụ đề dưới đáy khóa cứng baseline `anchor="ls"` + ngắt dòng `禁則処理` (`kinsoku`, gắn chặt dấu ngoặc đóng `」` với trợ từ đi sau).
 
 ### Luật Riêng Kênh 1 (`style: "magazine"` — `1. Hoàng gia Nhật & Thiên hoàng`, khóa chuẩn 16/12/2026)
 1. **Khung nhận diện & Nhịp đọc đĩnh đạc cho tệp `50–75+` (`64–78 s`)**:

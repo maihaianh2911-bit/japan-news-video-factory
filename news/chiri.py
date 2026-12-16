@@ -1,16 +1,19 @@
 """Channel 14 ("chiri"): High-Impact Viral Japanese Map & Survival/Paradox Geography Renderer.
 
-Upgraded (15/12/2026 — Direction 1) to eliminate 0–5s viewer drop-off and match top 150K–1M+ view Japanese map TikToks:
-- Deep royal cobalt-sapphire ocean (`#073666`) with glowing cyan coastal rim (`#38bdf8`) so islands & straits pop in 0.1s.
-- Vivid candy-saturated prefecture/zone fills (`fill_alpha=178`) + crisp white inner boundary (`#ffffff`) + outer glow.
+Upgraded (16/12/2026) for zero typographic/framing defects and high viewer retention across 0–65s:
+- Deep royal cobalt-sapphire ocean (`#073666`) with glowing cyan coastal rim (`#38bdf8`) + subtle neighboring
+  prefecture border lines (`県境線`) on the base map so regional boundary paradoxes read in 0.1s.
+- Vivid candy-saturated prefecture/zone fills + crisp white inner boundary (`#ffffff`) + outer glow.
 - Instant `0.0s` visual hook primitives:
-  * `impact`: `"danger_circle"` (e.g. giant pulsing red `1分` tsunami zone), `"counter_circle"` (giant `7つの県` badge),
-    or `"alert_banner"`.
-  * `marks`: bold red `❌` (`"x"`), giant bouncing `？` (`"question"`), or `！` (`"bang"`) right on the map at `0.0s`.
-  * Fast `0.0s -> 1.6s` `"hook_slam"` zoom curve on Scene 1 + hard guardrail preventing uncolored ground photos from
-    hiding the opening `0.0s–3.5s` map hook.
-- Giant 2-row TV-variety Gothic top headline (`74–78px`, automatic red/yellow pop on numbers, `「…」`, `なぜ`, keywords)
-  + unboxed heavy-stroke progressive bottom subtitle synced to VOICEVOX mora timing.
+  * `impact`: `"danger_circle"` (pulsing red `1分` tsunami zone), `"counter_circle"` (`7つの県`), or `"alert_banner"`.
+  * `marks`: bold red `❌` (`"x"`), bouncing `？` (`"question"`), or `！` (`"bang"`) right on the map at `0.0s`.
+  * Fast `0.0s -> 1.6s` `"hook_slam"` zoom curve on Scene 1 + hard guardrail keeping `0.0s–3.5s` on the map hook.
+- Exact OpenType kerning & `anchor="ls"` baseline alignment on both the 2-row `76px` TV-variety top headline and
+  progressive mora-timed bottom subtitle, with full Japanese `禁則処理` (`kinsoku`) line wrapping.
+- Dynamic per-scene chapter/turn ribbon pill (`y=304`) from Scene 2 onwards so the upper screen evolves on every cut.
+- Collision-free badge layout (pre-seeded with `pulse`, `marks`, and `impact` exclusion boxes).
+- Framed TV-variety Inset Photo Card over the dimmed live map so landscape photos (bridges, straits, towns) are never
+  chopped by 65% into narrow vertical slivers and never hide a scene's map at `t=0.0s`.
 """
 import concurrent.futures
 from functools import lru_cache
@@ -30,15 +33,40 @@ W, H, FPS = 1080, 1920, 30
 DATA_PATH = Path(__file__).resolve().parent / "data" / "japan_prefs.json.gz"
 TILES_CACHE = Path(os.environ.get("CHIRI_TILE_CACHE", Path.home() / ".cache" / "news-chiri-tiles"))
 
-TTC_BOLD = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
+TTC_BOLD = "/usr/share/fonts/opentype/noto/noto-cjk/NotoSansCJK-Bold.ttc"
+TTC_BOLD_ALT = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
+
+# Japanese line-breaking rules (禁則処理 / kinsoku)
+NO_HEAD_CHARS = frozenset(
+    "、。，．・：；？！⁉⁇⁈々ー〜…‥」』）】〉》〕］｝"
+    "ぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ"
+)
+NO_TAIL_CHARS = frozenset("「『（【〈《〔［｛")
+COMPOUND_PAIRS = frozenset((
+    "では", "には", "とは", "から", "まで", "より", "ほど", "など",
+    "だけ", "しか", "でも", "のに", "ので", "ため", "って", "という", "として",
+))
+TOKEN_SPAN_RE = re.compile(
+    r"[0-9A-Za-z.,]+(?:分|秒|時間|つ|本|ミリ|キロ|km|m|%|％|倍|県|国|人|年|歳|区|選|位)?"
+    r"|「[^」]{1,9}」"
+)
+
+
+@lru_cache(maxsize=1)
+def _ttc_path() -> str:
+    for p in (TTC_BOLD_ALT, TTC_BOLD):
+        if Path(p).exists():
+            return p
+    return ""
 
 
 @lru_cache(maxsize=1)
 def _jp_bold_index() -> int:
-    if Path(TTC_BOLD).exists():
+    ttc = _ttc_path()
+    if ttc:
         for idx in range(10):
             try:
-                f = ImageFont.truetype(TTC_BOLD, 40, index=idx)
+                f = ImageFont.truetype(ttc, 40, index=idx)
                 if "JP" in " ".join(f.getname()):
                     return idx
             except Exception:
@@ -46,10 +74,11 @@ def _jp_bold_index() -> int:
     return 0
 
 
-@lru_cache(maxsize=48)
+@lru_cache(maxsize=64)
 def font_bold(size: int):
-    if Path(TTC_BOLD).exists():
-        return ImageFont.truetype(TTC_BOLD, size, index=_jp_bold_index())
+    ttc = _ttc_path()
+    if ttc:
+        return ImageFont.truetype(ttc, size, index=_jp_bold_index())
     from . import render as R
     return R.face_of("Sans", size, True)
 
@@ -167,7 +196,7 @@ def resolve_polygons(poly_specs: dict) -> dict:
     for key, spec in (poly_specs or {}).items():
         color = hex_rgb(spec.get("color", "#ff3838"))
         if "rings" in spec:
-            out[key] = {"rings": spec["rings"], "color": color}
+            out[key] = {"rings": spec["rings"], "color": color, "custom": True}
             continue
         pref_names = spec.get("prefs") or ([spec["pref"]] if spec.get("pref") else [])
         bbox = spec.get("bbox")
@@ -191,7 +220,7 @@ def resolve_polygons(poly_specs: dict) -> dict:
 
 
 class SatelliteCanvas:
-    """Pre-stitched satellite or offline vector map canvas with deep royal-cobalt ocean & bright coastal shelf glow."""
+    """Pre-stitched satellite or offline vector map canvas with cobalt ocean, shelf glow & neighboring pref borders."""
 
     def __init__(self, west: float, south: float, east: float, north: float, z: int,
                  local_rings: list, source: str = "gsi", offline: bool = False):
@@ -209,7 +238,7 @@ class SatelliteCanvas:
             for ring in local_rings:
                 pts = [self.lonlat_to_px(pt[0], pt[1]) for pt in ring]
                 if len(pts) >= 3:
-                    cdraw.polygon(pts, fill=(48, 94, 58), outline=(120, 180, 132))
+                    cdraw.polygon(pts, fill=(48, 94, 58), outline=(145, 200, 160))
             self.base = canvas
             return
 
@@ -238,11 +267,23 @@ class SatelliteCanvas:
             deep_sea = np.array([8.0, 44.0, 92.0], dtype=np.float32)
             shallow_sea = np.array([24.0, 108.0, 172.0], dtype=np.float32)
             sea_base = deep_sea * (1.0 - shelf) + shallow_sea * shelf
-            sea_tinted = arr * 0.10 + sea_base * 0.90
-            # Boost land brightness slightly so coastlines contrast sharply against cobalt sea
+            # At z>=11 (close strait/town zoom), keep 48% real aerial water/bridge/sandbar detail so 800m isthmuses & bridges stay crisp
+            sea_mix = 0.90 if z <= 10 else 0.52
+            sea_tinted = arr * (1.0 - sea_mix) + sea_base * sea_mix
             land_bright = np.clip(arr * 1.08 + 6.0, 0.0, 255.0)
-            comp = land_bright * m + sea_tinted * (1.0 - m)
-            self.base = Image.fromarray(np.clip(comp, 0, 255).astype(np.uint8))
+            comp = Image.fromarray(np.clip(land_bright * m + sea_tinted * (1.0 - m), 0, 255).astype(np.uint8)).convert("RGBA")
+            # Subtle neighboring prefecture boundary lines (県境線) on regional views (z<=10)
+            if z <= 10:
+                b_layer = Image.new("RGBA", comp.size, (0, 0, 0, 0))
+                b_draw = ImageDraw.Draw(b_layer, "RGBA")
+                bw = 2 if z <= 9 else 3
+                for ring in local_rings:
+                    if len(ring) >= 6:
+                        pts = [self.lonlat_to_px(pt[0], pt[1]) for pt in ring]
+                        b_draw.line(pts + [pts[0]], fill=(230, 244, 255, 118), width=bw, joint="curve")
+                self.base = Image.alpha_composite(comp, b_layer).convert("RGB")
+            else:
+                self.base = comp.convert("RGB")
         else:
             self.base = canvas
 
@@ -325,22 +366,25 @@ def draw_glowing_polygons(frame: Image.Image, rings_lonlat, to_screen, color_rgb
 
 
 def draw_map_badge(frame: Image.Image, xy, text: str, border_rgb, size=40, alpha_mul=1.0,
-                   placed_boxes: list | None = None):
+                   placed_boxes: list | None = None, min_cy: int = 365, max_cy: int = 1295):
     if alpha_mul <= 0.02 or not text:
         return frame
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer, "RGBA")
     f = font_bold(size)
+    while size > 26 and d.textlength(text, font=f) > W - 110:
+        size -= 2
+        f = font_bold(size)
     bbox = d.textbbox((0, 0), text, font=f)
     tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
     pad_x, pad_y = 24, 13
     half_w, half_h = tw / 2 + pad_x, th / 2 + pad_y
     cx = max(half_w + 20, min(W - half_w - 20, xy[0]))
-    cy = max(325, min(1315, xy[1]))
+    cy = max(min_cy + half_h, min(max_cy - half_h, xy[1]))
 
     if placed_boxes is not None:
-        margin = 12
-        for _ in range(6):
+        margin = 14
+        for _ in range(8):
             conflict = next(
                 (pb for pb in placed_boxes
                  if cx - half_w - margin < pb[2] and cx + half_w + margin > pb[0]
@@ -350,29 +394,36 @@ def draw_map_badge(frame: Image.Image, xy, text: str, border_rgb, size=40, alpha
             if conflict is None:
                 break
             p_mid_y = (conflict[1] + conflict[3]) / 2.0
-            if cy >= p_mid_y and conflict[3] + margin + half_h <= 1315:
-                cy = conflict[3] + margin + half_h
-            elif conflict[1] - margin - half_h >= 325:
-                cy = conflict[1] - margin - half_h
+            down_y = conflict[3] + margin + half_h
+            up_y = conflict[1] - margin - half_h
+            if cy >= p_mid_y and down_y <= max_cy - half_h:
+                cy = down_y
+            elif up_y >= min_cy + half_h:
+                cy = up_y
+            elif down_y <= max_cy - half_h:
+                cy = down_y
             else:
-                cy = min(1315, conflict[3] + margin + half_h)
+                break
 
     x0, y0 = cx - half_w, cy - half_h
     x1, y1 = cx + half_w, cy + half_h
     if placed_boxes is not None:
         placed_boxes.append((x0, y0, x1, y1))
-    # Shadow + crisp white outer rim + colored inner badge for maximum legibility over bright colors
-    d.rounded_rectangle((x0 + 3, y0 + 5, x1 + 3, y1 + 5), radius=16, fill=(0, 0, 0, int(155 * alpha_mul)))
-    d.rounded_rectangle((x0 - 2, y0 - 2, x1 + 2, y1 + 2), radius=18, fill=(255, 255, 255, int(245 * alpha_mul)))
+    d.rounded_rectangle((x0 + 3, y0 + 5, x1 + 3, y1 + 5), radius=16, fill=(0, 0, 0, int(160 * alpha_mul)))
+    d.rounded_rectangle((x0 - 2, y0 - 2, x1 + 2, y1 + 2), radius=18, fill=(255, 255, 255, int(246 * alpha_mul)))
     d.rounded_rectangle((x0, y0, x1, y1), radius=16,
-                        fill=(12, 20, 36, int(236 * alpha_mul)),
+                        fill=(12, 20, 36, int(238 * alpha_mul)),
                         outline=(*border_rgb, int(255 * alpha_mul)), width=4)
-    d.text((cx, cy - 2), text, font=f, fill=(255, 255, 255, int(255 * alpha_mul)), anchor="mm",
+    tw_exact = d.textlength(text, font=f)
+    tx0 = cx - tw_exact / 2.0
+    ty_base = cy + round(size * 0.35)
+    d.text((tx0, ty_base), text, font=f, fill=(255, 255, 255, int(255 * alpha_mul)), anchor="ls",
            stroke_width=3, stroke_fill=(0, 0, 0, int(230 * alpha_mul)))
     return Image.alpha_composite(frame, layer)
 
 
-def draw_map_marks(frame: Image.Image, marks: list, to_screen, t_sec: float) -> Image.Image:
+def draw_map_marks(frame: Image.Image, marks: list, to_screen, t_sec: float,
+                   placed_boxes: list | None = None) -> Image.Image:
     """Draw bold viral map symbols (`❌` roadblocks, bouncing `？` / `！`) directly at geographic coordinates."""
     if not marks:
         return frame
@@ -385,6 +436,8 @@ def draw_map_marks(frame: Image.Image, marks: list, to_screen, t_sec: float) -> 
         sz = float(mk.get("size", 42))
         pulse = 1.0 + 0.08 * math.sin(t_sec * 6.0 + idx * 1.3)
         r = sz * pulse
+        if placed_boxes is not None:
+            placed_boxes.append((cx - sz - 14, cy - sz - 14, cx + sz + 14, cy + sz + 14))
         if kind == "x":
             for w_line, col in ((18, (0, 0, 0, 215)), (14, (255, 255, 255, 250)), (9, (245, 34, 28, 255))):
                 d.line((cx - r, cy - r, cx + r, cy + r), fill=col, width=w_line)
@@ -392,16 +445,21 @@ def draw_map_marks(frame: Image.Image, marks: list, to_screen, t_sec: float) -> 
         else:
             txt = mk.get("text") or ("？" if kind == "question" else "！")
             col = hex_rgb(mk.get("color", "#ffe600" if kind == "question" else "#ff2e1f"))
-            f = font_bold(max(28, round(r * 1.7)))
+            f_sz = max(28, round(r * 1.7))
+            f = font_bold(f_sz)
             dy = math.sin(t_sec * 5.5 + idx) * 6.0
-            d.text((cx, cy + dy + 4), txt, font=f, fill=(0, 0, 0, 210), anchor="mm",
+            tw = d.textlength(txt, font=f)
+            tx0 = cx - tw / 2.0
+            ty_base = cy + dy + round(f_sz * 0.36)
+            d.text((tx0, ty_base + 4), txt, font=f, fill=(0, 0, 0, 210), anchor="ls",
                    stroke_width=11, stroke_fill=(0, 0, 0, 210))
-            d.text((cx, cy + dy), txt, font=f, fill=(*col, 255), anchor="mm",
+            d.text((tx0, ty_base), txt, font=f, fill=(*col, 255), anchor="ls",
                    stroke_width=5, stroke_fill=(255, 255, 255, 250))
     return Image.alpha_composite(frame, layer)
 
 
-def draw_impact_overlay(frame: Image.Image, impact: dict, to_screen, t_sec: float) -> Image.Image:
+def draw_impact_overlay(frame: Image.Image, impact: dict, to_screen, t_sec: float,
+                        placed_boxes: list | None = None) -> Image.Image:
     """Draw 0.0s viral focal overlays: giant pulsing red danger zone (`1分`), circular counter (`7つの県`), or alert."""
     if not impact or not isinstance(impact, dict):
         return frame
@@ -414,51 +472,62 @@ def draw_impact_overlay(frame: Image.Image, impact: dict, to_screen, t_sec: floa
     if kind == "danger_circle":
         cx, cy = to_screen(*impact["at"]) if "at" in impact else tuple(impact.get("xy", (540, 860)))
         base_r = float(impact.get("radius", 122))
+        if placed_boxes is not None:
+            placed_boxes.append((cx - base_r - 16, cy - base_r - 16, cx + base_r + 16, cy + base_r + 16))
         col = hex_rgb(impact.get("color", "#ff261b"))
-        # Expanding shockwave rings
         for off in (0.0, 0.5):
             ph = (t_sec * 0.95 + off) % 1.0
             rr = base_r * (0.92 + 0.68 * ph)
             al = int(225 * (1.0 - ph) ** 1.35)
             d.ellipse((cx - rr, cy - rr, cx + rr, cy + rr), outline=(*col, al), width=6)
-        # Translucent glowing red danger zone + crisp white/red rim
         pulse_r = base_r * (1.0 + 0.035 * math.sin(t_sec * 5.5))
         d.ellipse((cx - pulse_r, cy - pulse_r, cx + pulse_r, cy + pulse_r),
                   fill=(*col, 136), outline=(255, 255, 255, 235), width=5)
         if big:
-            fb = font_bold(int(impact.get("size", 76)))
-            ty = cy - 14 if sub else cy - 2
-            d.text((cx, ty), big, font=fb, fill=(255, 255, 255, 255), anchor="mm",
+            b_sz = int(impact.get("size", 76))
+            fb = font_bold(b_sz)
+            ty = (cy - 22 if sub else cy + 2) + round(b_sz * 0.35)
+            tw = d.textlength(big, font=fb)
+            d.text((cx - tw / 2.0, ty), big, font=fb, fill=(255, 255, 255, 255), anchor="ls",
                    stroke_width=8, stroke_fill=(150, 12, 10, 250))
         if sub:
             fs = font_bold(30)
-            d.text((cx, cy + 44), sub, font=fs, fill=(255, 238, 85, 255), anchor="mm",
+            tws = d.textlength(sub, font=fs)
+            d.text((cx - tws / 2.0, cy + 58), sub, font=fs, fill=(255, 238, 85, 255), anchor="ls",
                    stroke_width=5, stroke_fill=(0, 0, 0, 240))
 
     elif kind == "counter_circle":
         cx, cy = tuple(impact.get("xy", (186, 1145)))
         r = float(impact.get("radius", 104))
+        if placed_boxes is not None:
+            placed_boxes.append((cx - r - 12, cy - r - 12, cx + r + 12, cy + r + 12))
         bg_col = hex_rgb(impact.get("color", "#0b2e59"))
         d.ellipse((cx - r + 4, cy - r + 6, cx + r + 4, cy + r + 6), fill=(0, 0, 0, 170))
         d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(*bg_col, 242), outline=(255, 255, 255, 250), width=7)
         if big:
-            fb = font_bold(int(impact.get("size", 94)))
-            d.text((cx, cy - 22 if sub else cy), big, font=fb, fill=(255, 234, 45, 255), anchor="mm",
+            b_sz = int(impact.get("size", 92))
+            fb = font_bold(b_sz)
+            tw = d.textlength(big, font=fb)
+            ty = (cy - 18 if sub else cy + 4) + round(b_sz * 0.35)
+            d.text((cx - tw / 2.0, ty), big, font=fb, fill=(255, 234, 45, 255), anchor="ls",
                    stroke_width=6, stroke_fill=(0, 0, 0, 235))
         if sub:
             fs = font_bold(32)
-            d.text((cx, cy + 46), sub, font=fs, fill=(255, 255, 255, 255), anchor="mm",
+            tws = d.textlength(sub, font=fs)
+            d.text((cx - tws / 2.0, cy + 56), sub, font=fs, fill=(255, 255, 255, 255), anchor="ls",
                    stroke_width=4, stroke_fill=(0, 0, 0, 220))
 
     elif kind == "alert_banner" and big:
         cx, cy = tuple(impact.get("xy", (540, 385)))
         fb = font_bold(42)
-        bb = d.textbbox((0, 0), big, font=fb)
-        hw = (bb[2] - bb[0]) / 2 + 34
+        tw = d.textlength(big, font=fb)
+        hw = tw / 2 + 34
         hh = 38
+        if placed_boxes is not None:
+            placed_boxes.append((cx - hw - 10, cy - hh - 10, cx + hw + 10, cy + hh + 10))
         d.rounded_rectangle((cx - hw, cy - hh, cx + hw, cy + hh), radius=18,
                             fill=(220, 24, 20, 242), outline=(255, 235, 59, 250), width=5)
-        d.text((cx, cy - 2), big, font=fb, fill=(255, 255, 255, 255), anchor="mm",
+        d.text((cx - tw / 2.0, cy + 14), big, font=fb, fill=(255, 255, 255, 255), anchor="ls",
                stroke_width=4, stroke_fill=(0, 0, 0, 230))
 
     return Image.alpha_composite(frame, layer)
@@ -548,6 +617,74 @@ def draw_polyline_route(frame: Image.Image, screen_pts: list, progress: float, c
     return Image.alpha_composite(frame, layer)
 
 
+def _protected_breaks(text: str) -> set[int]:
+    """Character indices inside `text` where a line break is forbidden (numbers+units, short quotes)."""
+    locked = set()
+    for m in TOKEN_SPAN_RE.finditer(text):
+        for k in range(m.start() + 1, m.end()):
+            locked.add(k)
+    return locked
+
+
+def _best_kinsoku_split(text: str, target: int, lo: int, hi: int, locked: set[int]) -> int:
+    """Find a natural Japanese break point near `target` within `[lo, hi]` honoring full `禁則処理` (`kinsoku`)."""
+    if lo > hi:
+        return max(1, min(len(text) - 1, target))
+    strong = "、。」』）】！？〜…"
+    particles = "はがをにでとのもへや"
+    max_off = max(1, min(9, hi - lo + 1))
+
+    def legal(idx: int) -> bool:
+        if not (lo <= idx <= hi) or idx in locked:
+            return False
+        if text[idx] in NO_HEAD_CHARS or text[idx - 1] in NO_TAIL_CHARS:
+            return False
+        if text[idx - 1:idx + 1] in COMPOUND_PAIRS:
+            return False
+        # Never strand a Japanese particle at the start of the next row right after a closing bracket (e.g. 「1分」で)
+        if text[idx - 1] in "」』）】" and text[idx] in "はがをにでとのもへやしか":
+            return False
+        return True
+
+    for group in (strong, particles):
+        for off in range(max_off):
+            for cand in (target + off, target - off):
+                if legal(cand) and text[cand - 1] in group:
+                    return cand
+
+    for off in range(max_off + 4):
+        for cand in (target + off, target - off):
+            if legal(cand):
+                return cand
+
+    best = max(lo, min(hi, target))
+    while best < len(text) - 1 and (text[best] in NO_HEAD_CHARS or text[best - 1] in NO_TAIL_CHARS):
+        best += 1
+    return best
+
+
+def _wrap_caption(text: str) -> list[str]:
+    """Wrap spoken sentence into 1–3 balanced, `kinsoku`-compliant Japanese subtitle rows."""
+    raw_lines = [ln.strip() for ln in (text or "").splitlines() if ln.strip()]
+    if not raw_lines:
+        return []
+    if len(raw_lines) >= 2 and all(len(r) <= 18 and r[0] not in NO_HEAD_CHARS for r in raw_lines):
+        return raw_lines[:3]
+
+    flat = "".join(raw_lines)
+    n = len(flat)
+    if n <= 15:
+        return [flat]
+    locked = _protected_breaks(flat)
+    if n <= 31:
+        b = _best_kinsoku_split(flat, n // 2, 4, n - 4, locked)
+        r1, r2 = flat[:b].strip(), flat[b:].strip()
+        return [r for r in (r1, r2) if r]
+    b1 = _best_kinsoku_split(flat, n // 3, 4, max(5, (2 * n) // 3 - 4), locked)
+    b2 = _best_kinsoku_split(flat, (2 * n) // 3, min(n - 4, b1 + 4), n - 3, locked)
+    return [r for r in (flat[:b1].strip(), flat[b1:b2].strip(), flat[b2:].strip()) if r][:3]
+
+
 def _headline_char_colors(row: str, row_idx: int, keywords: tuple) -> list[tuple[int, int, int]]:
     """Assign high-impact Japanese TV-variety colors (Vermilion Red on numbers/brackets, Electric Yellow on punch row)."""
     base = (255, 255, 255) if row_idx == 0 else (255, 230, 28)
@@ -555,7 +692,6 @@ def _headline_char_colors(row: str, row_idx: int, keywords: tuple) -> list[tuple
     yellow = (255, 232, 24)
     cols = [base] * len(row)
 
-    # Highlight keywords in yellow (on row 0) or vermilion-red (on row 1)
     for kw in keywords:
         if not kw or len(kw) < 2:
             continue
@@ -569,8 +705,7 @@ def _headline_char_colors(row: str, row_idx: int, keywords: tuple) -> list[tuple
                 cols[k] = c_use
             pos = idx + len(kw)
 
-    # Pop numbers + counter units (1分, 7つ, 0本, 1ミリ, 2つの国, 300m, etc.) and 「…」 in vivid Vermilion-Red!
-    for m in re.finditer(r"(\d+[.,]?\d*(?:分|秒|時間|つ|本|ミリ|キロ|km|m|%|倍|県|国|人)?|「[^」]+」)", row):
+    for m in re.finditer(r"(\d+[.,]?\d*(?:分|秒|時間|つ|本|ミリ|キロ|km|m|%|％|倍|県|国|人|年)?|「[^」]+」)", row):
         for k in range(m.start(), m.end()):
             cols[k] = red
     return cols
@@ -578,19 +713,20 @@ def _headline_char_colors(row: str, row_idx: int, keywords: tuple) -> list[tuple
 
 @lru_cache(maxsize=8)
 def _top_header_layer(kicker: str, masthead: str, keywords: tuple = ()) -> Image.Image:
-    """Giant 2-row ultra-bold Japanese TV-variety headline across the top without wasting space on tiny pills."""
+    """Giant 2-row ultra-bold Japanese TV-variety headline with exact OpenType kerning & `anchor='ls'` baseline lock."""
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer, "RGBA")
-    for y in range(340):
-        a = int(196 * (1.0 - y / 340.0) ** 1.45)
+    for y in range(348):
+        a = int(204 * (1.0 - y / 348.0) ** 1.42)
         d.line((0, y, W, y), fill=(4, 10, 22, a))
 
     rows = [r.strip() for r in (masthead or "").splitlines() if r.strip()]
     if not rows:
         return layer
     if len(rows) == 1 and len(rows[0]) > 12:
-        mid = len(rows[0]) // 2
-        rows = [rows[0][:mid], rows[0][mid:]]
+        locked = _protected_breaks(rows[0])
+        b = _best_kinsoku_split(rows[0], len(rows[0]) // 2, 3, len(rows[0]) - 3, locked)
+        rows = [rows[0][:b], rows[0][b:]]
     rows = rows[:2]
 
     for idx, row in enumerate(rows):
@@ -598,66 +734,95 @@ def _top_header_layer(kicker: str, masthead: str, keywords: tuple = ()) -> Image
         while size > 44 and d.textlength(row, font=font_bold(size)) > 996:
             size -= 2
         f = font_bold(size)
-        y = 132 if len(rows) == 2 and idx == 0 else (234 if len(rows) == 2 else 178)
+        y_center = 114 if len(rows) == 2 and idx == 0 else (210 if len(rows) == 2 else 164)
+        y_base = y_center + round(size * 0.36)
         char_cols = _headline_char_colors(row, idx, keywords)
-        total_w = sum(d.textlength(ch, font=f) for ch in row)
+        row_w = d.textlength(row, font=f)
+        x0 = (W - row_w) / 2.0
 
-        # Pass 1: heavy outer black drop-shadow + thick black outline across the whole joined row
-        d.text((W / 2, y + 6), row, font=f, fill=(0, 0, 0, 210), anchor="mm",
-               stroke_width=14, stroke_fill=(0, 0, 0, 210))
-        d.text((W / 2, y), row, font=f, fill=(0, 0, 0, 255), anchor="mm",
+        # Pass 1: outer drop-shadow + thick dark stroke on the joined string
+        d.text((x0, y_base + 6), row, font=f, fill=(0, 0, 0, 215), anchor="ls",
+               stroke_width=15, stroke_fill=(0, 0, 0, 215))
+        d.text((x0, y_base), row, font=f, fill=(6, 10, 20, 255), anchor="ls",
                stroke_width=12, stroke_fill=(6, 10, 20, 255))
 
-        # Pass 2: crisp white inner rim on red characters + vivid foreground fill
-        cx = W / 2 - total_w / 2
-        for ch, rgb in zip(row, char_cols):
-            cw = d.textlength(ch, font=f)
+        # Pass 2a: crisp white inner rim strictly behind vermilion-red characters
+        for i, (ch, rgb) in enumerate(zip(row, char_cols)):
             if rgb == (255, 44, 30):
-                d.text((cx + cw / 2, y), ch, font=f, fill=(*rgb, 255), anchor="mm",
-                       stroke_width=4, stroke_fill=(255, 255, 255, 250))
-                d.text((cx + cw / 2, y), ch, font=f, fill=(*rgb, 255), anchor="mm")
-            else:
-                d.text((cx + cw / 2, y), ch, font=f, fill=(*rgb, 255), anchor="mm")
-            cx += cw
+                xi = x0 + d.textlength(row[:i], font=f)
+                d.text((xi, y_base), ch, font=f, fill=(*rgb, 255), anchor="ls",
+                       stroke_width=4, stroke_fill=(255, 255, 255, 248))
+
+        # Pass 2b: clean foreground glyph faces on exact OpenType prefix offsets
+        for i, (ch, rgb) in enumerate(zip(row, char_cols)):
+            xi = x0 + d.textlength(row[:i], font=f)
+            d.text((xi, y_base), ch, font=f, fill=(*rgb, 255), anchor="ls")
     return layer
+
+
+def draw_scene_turn_ribbon(frame: Image.Image, tag_text: str, headline_text: str, local_t: float) -> Image.Image:
+    """Dynamic TV-variety chapter/turn pill at `y=302` on Scene 2..N so the upper screen evolves on every scene cut."""
+    tag = (tag_text or "").strip().replace("\n", " ")
+    head = (headline_text or "").strip().replace("\n", " ")
+    if not tag and not head:
+        return frame
+    pop = ease_out_cubic(clamp(local_t / 0.24))
+    if pop <= 0.02:
+        return frame
+
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer, "RGBA")
+    full = f"{tag}｜{head}" if (tag and head and tag != head) else (head or tag)
+    size = 34
+    while size > 24 and d.textlength(full, font=font_bold(size)) > 930:
+        size -= 2
+    f = font_bold(size)
+    tw = d.textlength(full, font=f)
+    pad_x = 28
+    half_w = tw / 2.0 + pad_x
+    half_h = max(28, round(size * 0.78))
+    cy = 302 - round((1.0 - pop) * 10)
+    cx = W / 2.0
+    a_mul = pop
+
+    x0, y0, x1, y1 = cx - half_w, cy - half_h, cx + half_w, cy + half_h
+    d.rounded_rectangle((x0 + 2, y0 + 4, x1 + 2, y1 + 4), radius=half_h, fill=(0, 0, 0, int(155 * a_mul)))
+    d.rounded_rectangle((x0, y0, x1, y1), radius=half_h,
+                        fill=(14, 24, 46, int(238 * a_mul)),
+                        outline=(255, 214, 46, int(248 * a_mul)), width=3)
+    # Crimson accent dot on left edge inside pill
+    tx0 = cx - tw / 2.0
+    ty_base = cy + round(size * 0.35)
+    if tag and head and tag != head:
+        sep_idx = len(tag) + 1
+        d.text((tx0, ty_base), full, font=f, fill=(0, 0, 0, int(230 * a_mul)), anchor="ls",
+               stroke_width=4, stroke_fill=(0, 0, 0, int(230 * a_mul)))
+        for i, ch in enumerate(full):
+            xi = tx0 + d.textlength(full[:i], font=f)
+            col = (255, 230, 40, int(255 * a_mul)) if i < len(tag) else (
+                (170, 190, 220, int(230 * a_mul)) if i < sep_idx else (255, 255, 255, int(255 * a_mul))
+            )
+            d.text((xi, ty_base), ch, font=f, fill=col, anchor="ls")
+    else:
+        d.text((tx0, ty_base), full, font=f, fill=(255, 242, 130, int(255 * a_mul)), anchor="ls",
+               stroke_width=4, stroke_fill=(0, 0, 0, int(230 * a_mul)))
+    return Image.alpha_composite(frame, layer)
 
 
 @lru_cache(maxsize=1)
 def _bottom_shade() -> Image.Image:
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer, "RGBA")
-    for y in range(1310, H):
-        share = (y - 1310) / (H - 1310)
-        a = int(205 * (share ** 1.15))
+    for y in range(1305, H):
+        share = (y - 1305) / (H - 1305)
+        a = int(212 * (share ** 1.15))
         d.line((0, y, W, y), fill=(4, 10, 20, a))
     return layer
 
 
-def _wrap_caption(text: str) -> list[str]:
-    wrapped = []
-    for ln in (text or "").splitlines():
-        ln = ln.strip()
-        if not ln:
-            continue
-        if len(ln) > 17:
-            mid = len(ln) // 2
-            best = mid
-            for off in range(7):
-                for cand in (mid + off, mid - off):
-                    if 3 < cand < len(ln) - 3 and ln[cand - 1] in "、。はがをにでとのも":
-                        best = cand
-                        break
-                if best != mid:
-                    break
-            wrapped += [ln[:best], ln[best:]]
-        else:
-            wrapped.append(ln)
-    return wrapped[:3]
-
-
 def draw_caption_and_credit(frame: Image.Image, text: str, keywords: tuple, credit: str,
                             reveal_share: float = 1.0) -> Image.Image:
-    """Large unboxed TV-broadcast Gothic Bold bottom subtitle with progressive mora reveal & yellow/red pops."""
+    """Large unboxed TV-broadcast Gothic Bold bottom subtitle with `kinsoku`, `anchor='ls'` & 2-pass clean strokes."""
     frame = Image.alpha_composite(frame, _bottom_shade())
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer, "RGBA")
@@ -674,8 +839,9 @@ def draw_caption_and_credit(frame: Image.Image, text: str, keywords: tuple, cred
         g_idx = 0
 
         for idx, ln in enumerate(wrapped):
-            y = base_y + idx * line_h
-            hl_mask = [0] * len(ln)  # 0=white, 1=yellow, 2=red
+            y_center = base_y + idx * line_h
+            y_base = y_center + round(size * 0.36)
+            hl_mask = [0] * len(ln)  # 0=white, 1=yellow
             for kw in keywords:
                 if not kw:
                     continue
@@ -687,60 +853,118 @@ def draw_caption_and_credit(frame: Image.Image, text: str, keywords: tuple, cred
                     for k in range(found, found + len(kw)):
                         hl_mask[k] = 1
                     pos = found + len(kw)
-            for m in re.finditer(r"\d+[.,]?\d*(?:分|秒|時間|つ|本|ミリ|キロ|km|m|%|倍|人)?", ln):
+            for m in re.finditer(r"\d+[.,]?\d*(?:分|秒|時間|つ|本|ミリ|キロ|km|m|%|％|倍|県|国|人|年)?", ln):
                 for k in range(m.start(), m.end()):
                     hl_mask[k] = 1
 
-            total_w = sum(d.textlength(ch, font=fc) for ch in ln)
-            cur_x = W / 2 - total_w / 2
-            for ch, hl in zip(ln, hl_mask):
-                cw = d.textlength(ch, font=fc)
-                alpha = 1.0 if reveal_share >= 0.999 else clamp((revealed - g_idx) / 1.2)
+            line_w = d.textlength(ln, font=fc)
+            x0 = (W - line_w) / 2.0
+            glyphs = []
+            for i, (ch, hl) in enumerate(zip(ln, hl_mask)):
+                alpha = 1.0 if reveal_share >= 0.999 else clamp((revealed - (g_idx + i)) / 1.2)
                 if alpha > 0.01:
                     ez = ease_in_out(alpha)
                     dy = round(4.0 * (1.0 - ez))
-                    a_fg = int(255 * ez)
-                    a_st = int(248 * ez)
-                    fg = (255, 230, 24, a_fg) if hl else (255, 255, 255, a_fg)
-                    d.text((cur_x + cw / 2, y + dy + 4), ch, font=fc, fill=(0, 0, 0, int(190 * ez)), anchor="mm",
-                           stroke_width=10, stroke_fill=(0, 0, 0, int(190 * ez)))
-                    d.text((cur_x + cw / 2, y + dy), ch, font=fc, fill=fg, anchor="mm",
-                           stroke_width=8, stroke_fill=(8, 12, 22, a_st))
-                cur_x += cw
-                g_idx += 1
+                    xi = x0 + d.textlength(ln[:i], font=fc)
+                    glyphs.append((xi, y_base + dy, ch, hl, ez))
+            g_idx += len(ln)
+
+            # Pass 1: drop shadow + thick dark outline for all visible glyphs (never bites into adjacent glyph faces)
+            for xi, yb, ch, _, ez in glyphs:
+                d.text((xi, yb + 4), ch, font=fc, fill=(0, 0, 0, int(195 * ez)), anchor="ls",
+                       stroke_width=11, stroke_fill=(0, 0, 0, int(195 * ez)))
+                d.text((xi, yb), ch, font=fc, fill=(8, 12, 22, int(248 * ez)), anchor="ls",
+                       stroke_width=8, stroke_fill=(8, 12, 22, int(248 * ez)))
+
+            # Pass 2: crisp foreground glyph fill on exact baseline
+            for xi, yb, ch, hl, ez in glyphs:
+                fg = (255, 230, 24, int(255 * ez)) if hl else (255, 255, 255, int(255 * ez))
+                d.text((xi, yb), ch, font=fc, fill=fg, anchor="ls")
 
     if credit:
         fcr = font_bold(22)
-        d.text((38, 1662), credit, font=fcr, fill=(230, 236, 245, 185), anchor="lm",
+        d.text((38, 1670), credit, font=fcr, fill=(230, 236, 245, 185), anchor="ls",
                stroke_width=3, stroke_fill=(0, 0, 0, 210))
     return Image.alpha_composite(frame, layer)
 
 
-def _render_ground_photo(photo, progress: float) -> Image.Image:
-    """Crisp full-bleed vertical ground photo with gentle slow zoom-in."""
+def _extract_photo_rgb(photo, progress: float) -> Image.Image:
     if getattr(photo, "clip", None) is not None:
-        src = photo.clip.at(progress * 4.0).convert("RGB")
-    elif getattr(photo, "footage", None) is not None:
+        return photo.clip.at(progress * 4.0).convert("RGB")
+    if getattr(photo, "footage", None) is not None:
         idx = min(len(photo.footage.files) - 1, max(0, int(progress * len(photo.footage.files))))
-        src = photo.footage.frame(idx).convert("RGB")
+        return photo.footage.frame(idx).convert("RGB")
+    return photo.image.convert("RGB")
+
+
+def _render_inset_photo_card(base_map: Image.Image, photo, progress: float, pop_alpha: float = 1.0) -> Image.Image:
+    """Render ground photo inside a rounded white-rimmed TV card over the dimmed live map (preserves 100% width of 3:2/16:9 photos)."""
+    src = _extract_photo_rgb(photo, progress)
+    if getattr(photo, "fit", "") == "cover_full":
+        fx, fy = getattr(photo, "focus", (0.5, 0.48))
+        zoom = 1.0 + 0.07 * clamp(progress)
+        scale = max(W / max(1, src.width), H / max(1, src.height)) * zoom
+        sw, sh = max(W, round(src.width * scale)), max(H, round(src.height * scale))
+        resized = src.resize((sw, sh), Image.Resampling.BICUBIC)
+        ox = int(round((sw - W) * clamp(fx)))
+        oy = int(round((sh - H) * clamp(fy)))
+        cropped = resized.crop((ox, oy, ox + W, oy + H)).convert("RGBA")
+        if getattr(photo, "note", ""):
+            cropped = draw_map_badge(cropped, (W / 2, 1265), photo.note, (255, 214, 50), size=36)
+        return Image.blend(base_map, cropped, clamp(pop_alpha)) if pop_alpha < 0.99 else cropped
+
+    # Dim map slightly so the colored prefecture context stays visible around the framed photo card
+    dimmed = ImageEnhance.Brightness(base_map.convert("RGB")).enhance(1.0 - 0.36 * clamp(pop_alpha)).convert("RGBA")
+
+    ar = src.width / max(1.0, float(src.height))
+    if ar >= 1.08:
+        base_cw, base_ch = 984, min(720, max(560, round(984 / min(ar, 1.76))))
+        cy = 815
     else:
-        src = photo.image.convert("RGB")
-    fx, fy = getattr(photo, "focus", (0.5, 0.48))
-    zoom = 1.0 + 0.075 * clamp(progress)
-    scale = max(W / src.width, H / src.height) * zoom
-    sw, sh = max(W, round(src.width * scale)), max(H, round(src.height * scale))
+        base_cw, base_ch = 780, 830
+        cy = 820
+
+    pop_scale = 0.94 + 0.06 * ease_out_cubic(clamp(pop_alpha))
+    cw = max(120, round(base_cw * pop_scale))
+    ch = max(120, round(base_ch * pop_scale))
+    cx = W // 2
+    x0, y0 = cx - cw // 2, cy - ch // 2
+
+    fx, fy = getattr(photo, "focus", (0.5, 0.46))
+    zoom = 1.0 + 0.065 * clamp(progress)
+    scale = max(cw / max(1, src.width), ch / max(1, src.height)) * zoom
+    sw, sh = max(cw, round(src.width * scale)), max(ch, round(src.height * scale))
     resized = src.resize((sw, sh), Image.Resampling.BICUBIC)
-    ox = int(round((sw - W) * clamp(fx)))
-    oy = int(round((sh - H) * clamp(fy)))
-    cropped = resized.crop((ox, oy, ox + W, oy + H))
-    if getattr(photo, "note", ""):
-        rgba = cropped.convert("RGBA")
-        return draw_map_badge(rgba, (W / 2, 1285), photo.note, (255, 214, 50), size=38)
-    return cropped.convert("RGBA")
+    ox = int(round((sw - cw) * clamp(fx)))
+    oy = int(round((sh - ch) * clamp(fy)))
+    card_rgb = resized.crop((ox, oy, ox + cw, oy + ch))
+
+    mask = Image.new("L", (cw, ch), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, cw - 1, ch - 1), radius=24, fill=int(255 * clamp(pop_alpha)))
+
+    overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    od = ImageDraw.Draw(overlay, "RGBA")
+    a_i = clamp(pop_alpha)
+    od.rounded_rectangle((x0 + 4, y0 + 10, x0 + cw + 4, y0 + ch + 10), radius=28, fill=(0, 0, 0, int(175 * a_i)))
+    od.rounded_rectangle((x0 - 6, y0 - 6, x0 + cw + 6, y0 + ch + 6), radius=30, fill=(255, 255, 255, int(248 * a_i)))
+    comp = Image.alpha_composite(dimmed, overlay)
+    comp.paste(card_rgb, (x0, y0), mask)
+
+    border_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(border_layer, "RGBA").rounded_rectangle(
+        (x0 - 5, y0 - 5, x0 + cw + 5, y0 + ch + 5), radius=29,
+        outline=(255, 255, 255, int(250 * a_i)), width=6,
+    )
+    comp = Image.alpha_composite(comp, border_layer)
+
+    note = getattr(photo, "note", "")
+    if note:
+        comp = draw_map_badge(comp, (W / 2, min(1275, y0 + ch + 18)), note, (255, 214, 50), size=35, alpha_mul=a_i)
+    return comp
 
 
 class ChiriEngine:
-    """Stateful pre-stitched map + ground photo renderer for a whole Channel 14 story."""
+    """Stateful pre-stitched map + inset ground photo renderer for a whole Channel 14 story."""
 
     def __init__(self, beats, release, photos: dict, offline: bool = False):
         self.beats = beats
@@ -768,7 +992,14 @@ class ChiriEngine:
         self.default_canvas = next(iter(self.canvases))
         self.polygons = resolve_polygons(spec.get("polygons") or {})
 
-    def render_map_view(self, mspec: dict, u: float, t_abs: float, is_hook_scene: bool = False) -> Image.Image:
+    def _fallback_map_spec(self, index: int) -> dict:
+        for step in range(index, -1, -1):
+            if step < len(self.scene_maps) and isinstance(self.scene_maps[step], dict):
+                return self.scene_maps[step]
+        return next((m for m in self.scene_maps if isinstance(m, dict)), {})
+
+    def render_map_view(self, mspec: dict, u: float, t_abs: float, is_hook_scene: bool = False,
+                        badge_alpha: float = 1.0) -> Image.Image:
         cname = mspec.get("canvas") or self.default_canvas
         canvas = self.canvases.get(cname) or self.canvases[self.default_canvas]
         p_from = mspec.get("from") or [135.75, 34.0, 180.0]
@@ -776,7 +1007,6 @@ class ChiriEngine:
 
         curve = mspec.get("zoom_curve") or ("hook_slam" if is_hook_scene else "smooth")
         if curve == "hook_slam":
-            # Rocket 78% of the zoom travel in the first 34% (~1.6s) of Scene 1 to grab eyeballs immediately!
             if u < 0.34:
                 ez = 0.78 * ease_out_cubic(u / 0.34)
             else:
@@ -796,20 +1026,25 @@ class ChiriEngine:
             if not pinfo:
                 continue
             fin = layer.get("fade_in")
-            # On Scene 1 hook, never leave polygons hidden at t=0.0s!
             if is_hook_scene and fin:
                 mul = 1.0
             else:
                 mul = ease_in_out((u - fin[0]) / max(0.05, fin[1] - fin[0])) if isinstance(fin, list) and len(fin) == 2 else 1.0
             color = hex_rgb(layer["color"]) if "color" in layer else pinfo["color"]
-            # Lift legacy timid fill alphas (e.g. 95) into vivid TV-map saturation (168+) unless explicitly tiny (<40)
             raw_fill = int(layer.get("fill", 172))
             if 45 <= raw_fill <= 130:
-                raw_fill = min(190, int(raw_fill * 1.65))
+                raw_fill = min(188, int(raw_fill * 1.60))
+            if km < 52.0 and raw_fill > 148:
+                raw_fill = 148
+            b_alpha = int(layer.get("border", 252))
+            if km < 28.0 and not pinfo.get("custom"):
+                close_taper = clamp((km - 9.0) / 19.0, 0.16, 1.0)
+                raw_fill = int(raw_fill * close_taper)
+                b_alpha = int(b_alpha * clamp((km - 11.0) / 17.0, 0.0, 1.0))
             frame = draw_glowing_polygons(
                 frame, pinfo["rings"], to_screen, color,
                 fill_alpha=int(raw_fill * mul),
-                border_alpha=int(layer.get("border", 252) * mul),
+                border_alpha=int(b_alpha * mul),
                 border_w=int(layer.get("width", 6)),
                 glow_r=int(layer.get("glow", 11)),
                 white_rim=bool(layer.get("white_rim", True)),
@@ -826,36 +1061,86 @@ class ChiriEngine:
             span = arr.get("span") or ([0.0, 0.35] if is_hook_scene else [0.10, 0.75])
             prog = 1.0 if (is_hook_scene and u >= span[1]) else ease_in_out((u - span[0]) / max(0.05, span[1] - span[0]))
             if is_hook_scene:
-                prog = max(0.35, prog)  # visible arrow direction right from 0.0s on hook!
+                prog = max(0.35, prog)
             p0 = to_screen(*arr["from"])
             p1 = to_screen(*arr["to"])
             frame = draw_dashed_curve(frame, p0, p1, prog, hex_rgb(arr.get("color", "#ffe63b")),
                                       bend=float(arr.get("bend", -95.0)))
 
+        placed_boxes = []
         pulse = mspec.get("pulse")
-        if pulse:
+        if pulse and badge_alpha > 0.05:
             pt = pulse["at"] if isinstance(pulse, dict) else pulse
             col = hex_rgb(pulse.get("color", "#ffe600")) if isinstance(pulse, dict) else (255, 230, 0)
-            frame = draw_pulsing_ring(frame, to_screen(pt[0], pt[1]), t_abs, color_rgb=col)
+            pxy = to_screen(pt[0], pt[1])
+            frame = draw_pulsing_ring(frame, pxy, t_abs, color_rgb=col)
+            placed_boxes.append((pxy[0] - 42, pxy[1] - 42, pxy[0] + 42, pxy[1] + 42))
 
-        if mspec.get("marks"):
-            frame = draw_map_marks(frame, mspec["marks"], to_screen, t_abs)
+        if mspec.get("marks") and badge_alpha > 0.05:
+            frame = draw_map_marks(frame, mspec["marks"], to_screen, t_abs, placed_boxes=placed_boxes)
 
-        if mspec.get("impact"):
-            frame = draw_impact_overlay(frame, mspec["impact"], to_screen, t_abs)
+        if mspec.get("impact") and badge_alpha > 0.05:
+            frame = draw_impact_overlay(frame, mspec["impact"], to_screen, t_abs, placed_boxes=placed_boxes)
 
-        placed_boxes = []
-        for badge in mspec.get("badges") or ():
-            fin = 0.0 if is_hook_scene else float(badge.get("fade_in", 0.0))
-            alpha = ease_in_out((u - fin) / 0.18) if fin > 0 else 1.0
-            frame = draw_map_badge(
-                frame, to_screen(*badge["at"]), badge["text"],
-                hex_rgb(badge.get("color", "#ff3c3c")),
-                size=int(badge.get("size", 40)),
-                alpha_mul=alpha,
-                placed_boxes=placed_boxes,
-            )
+        min_badge_y = 330 if is_hook_scene else 368
+        if badge_alpha > 0.02:
+            for badge in mspec.get("badges") or ():
+                fin = 0.0 if is_hook_scene else float(badge.get("fade_in", 0.0))
+                alpha = (ease_in_out((u - fin) / 0.18) if fin > 0 else 1.0) * badge_alpha
+                frame = draw_map_badge(
+                    frame, to_screen(*badge["at"]), badge["text"],
+                    hex_rgb(badge.get("color", "#ff3c3c")),
+                    size=int(badge.get("size", 40)),
+                    alpha_mul=alpha,
+                    placed_boxes=placed_boxes,
+                    min_cy=min_badge_y,
+                )
         return frame
+
+    def _photo_windows(self, index: int, sphotos: list, has_map: bool, scene_dur: float,
+                       line_starts: list[float] | None) -> list[tuple[object, float, float]]:
+        """Compute non-overlapping `[start, end]` display windows for ground photos without hiding map at `0.0s`."""
+        if not sphotos:
+            return []
+        if not has_map and index > 0:
+            step = scene_dur / len(sphotos)
+            return [(p, k * step, (k + 1) * step) for k, p in enumerate(sphotos)]
+
+        # Scene has a map: always reserve at least the opening portion for the live map!
+        lstarts = line_starts or [0.0]
+        min_map_lead = 3.5 if index == 0 else min(2.2, scene_dur * 0.44)
+        untimed = [p for p in sphotos if getattr(p, "line", -1) < 0 or (index == 0 and p.line <= 0)]
+        timed = [p for p in sphotos if p not in untimed]
+
+        raw = []
+        for p in timed:
+            st = lstarts[min(p.line, len(lstarts) - 1)]
+            st = max(min_map_lead, st)
+            if st < scene_dur - 0.35:
+                raw.append((p, st))
+
+        if untimed:
+            if index == 0 and scene_dur <= 4.2:
+                pass  # Short hook scene stays 100% on the high-impact map
+            else:
+                band_start = max(
+                    min_map_lead,
+                    lstarts[1] if len(lstarts) >= 2 and len(untimed) == 1 else scene_dur * 0.46,
+                )
+                if raw:
+                    band_start = max(band_start, raw[-1][1] + 1.0)
+                if band_start < scene_dur - 0.45:
+                    span = (scene_dur - band_start) / len(untimed)
+                    for k, p in enumerate(untimed):
+                        raw.append((p, band_start + k * span))
+
+        raw.sort(key=lambda item: item[1])
+        windows = []
+        for k, (p, st) in enumerate(raw):
+            en = scene_dur if k + 1 >= len(raw) else raw[k + 1][1]
+            if en - st >= 0.35:
+                windows.append((p, st, en))
+        return windows
 
     def render_scene_visual(self, index: int, local_t: float, scene_dur: float, t_abs: float,
                             line_starts: list[float] | None = None) -> tuple[Image.Image, str]:
@@ -863,50 +1148,44 @@ class ChiriEngine:
         mspec = self.scene_maps[index] if index < len(self.scene_maps) else None
         sphotos = self.photos.get(index) or []
         voice_cr = "VOICEVOX:青山龍星"
-
-        # Pure photo scene ( ONLY allowed after Scene 0 — Scene 0 MUST open on the colored map hook! )
-        if not mspec and sphotos and index > 0:
-            slot = min(len(sphotos) - 1, int(u * len(sphotos)))
-            sub_u = clamp(u * len(sphotos) - slot)
-            p = sphotos[slot]
-            credit = f"写真：{p.creator} ({p.license or 'CC'}) / {voice_cr}"
-            return _render_ground_photo(p, sub_u), credit
-
-        # If Scene 0 omitted `map`, fall back to next scene's map so `0.0s` NEVER shows an uncolored gray photo!
-        effective_mspec = mspec
-        if index == 0 and not effective_mspec:
-            effective_mspec = next((m for m in self.scene_maps if isinstance(m, dict)), {})
-
         map_credit = f"地図・航空写真：国土地理院 / {voice_cr}"
-        base_map = self.render_map_view(effective_mspec or {}, u, t_abs, is_hook_scene=(index == 0))
 
-        # Mixed map + ground photo cut inside the same scene (blocked during 0.0s..3.5s of Scene 0!)
-        if sphotos and line_starts and not (index == 0 and local_t < 3.5):
-            active_photo = None
-            p_start, p_end = 0.0, scene_dur
-            for k, p in enumerate(sphotos):
-                if index == 0 and p.line <= 0:
-                    continue
-                ln = p.line if p.line >= 0 else len(line_starts) - 1
-                st = line_starts[min(ln, len(line_starts) - 1)]
-                if index == 0:
-                    st = max(3.5, st)
-                en = scene_dur if k + 1 >= len(sphotos) else line_starts[min(max(ln + 1, sphotos[k + 1].line), len(line_starts) - 1)]
-                if st - 0.15 <= local_t <= en + 0.15:
-                    active_photo, p_start, p_end = p, st, max(st + 0.5, en)
-            if active_photo is not None:
+        has_own_map = isinstance(mspec, dict) and bool(mspec)
+        effective_mspec = mspec if has_own_map else self._fallback_map_spec(index)
+        map_u = u if (has_own_map or index == 0) else 1.0
+
+        windows = self._photo_windows(index, sphotos, has_map=(has_own_map or index == 0),
+                                      scene_dur=scene_dur, line_starts=line_starts)
+        for p, p_start, p_end in windows:
+            if p_start - 0.12 <= local_t <= p_end + 0.08:
                 pu = clamp((local_t - p_start) / max(0.4, p_end - p_start))
-                p_img = _render_ground_photo(active_photo, pu)
-                fade = ease_in_out((local_t - (p_start - 0.15)) / 0.25)
-                credit = f"写真：{active_photo.creator} ({active_photo.license or 'CC'}) / {voice_cr}"
-                if fade < 0.99:
-                    return Image.blend(base_map, p_img, fade), credit
-                return p_img, credit
+                fade_in = ease_in_out((local_t - (p_start - 0.12)) / 0.24) if (has_own_map or index == 0 or p_start > 0.05) else 1.0
+                base_map = self.render_map_view(effective_mspec or {}, map_u, t_abs,
+                                                is_hook_scene=(index == 0), badge_alpha=1.0 - fade_in)
+                credit = f"写真：{p.creator} ({p.license or 'CC'}) / {voice_cr}"
+                return _render_inset_photo_card(base_map, p, pu, pop_alpha=fade_in), credit
 
+        base_map = self.render_map_view(effective_mspec or {}, map_u, t_abs, is_hook_scene=(index == 0))
         return base_map, map_credit
 
-    def compose(self, visual: Image.Image, caption_text: str, credit: str, reveal_share: float = 1.0) -> Image.Image:
+    def _turn_texts(self, s_idx: int) -> tuple[str, str]:
+        if s_idx <= 0 or s_idx >= len(self.beats):
+            return ("", "")
+        b = self.beats[s_idx]
+        tag = getattr(b, "value", "") or getattr(b, "era", "")
+        head = getattr(b, "headline", "")
+        lbl = getattr(b, "label", "")
+        if not tag and not head and lbl and lbl not in ("ニュース", "導入"):
+            tag = lbl
+        return (tag, head)
+
+    def compose(self, visual: Image.Image, caption_text: str, credit: str, reveal_share: float = 1.0,
+                scene_index: int = 0, local_t: float = 1.0) -> Image.Image:
         frame = Image.alpha_composite(visual, _top_header_layer(self.kicker, self.masthead, self.keywords))
+        if scene_index > 0:
+            tag, head = self._turn_texts(scene_index)
+            if tag or head:
+                frame = draw_scene_turn_ribbon(frame, tag, head, local_t)
         frame = draw_caption_and_credit(frame, caption_text, self.keywords, credit, reveal_share=reveal_share)
         return frame.convert("RGB")
 
@@ -948,7 +1227,7 @@ def encode_chiri(beats, release, photos, demo, intervals, captions, wav, out):
         scene_line_starts.append(starts)
 
     vis0, cr0 = engine.render_scene_visual(0, min(0.8, intervals[0][1] * 0.25), intervals[0][1], 0.4, scene_line_starts[0])
-    cover = engine.compose(vis0, captions[0].text if captions else "", cr0, reveal_share=1.0)
+    cover = engine.compose(vis0, captions[0].text if captions else "", cr0, reveal_share=1.0, scene_index=0, local_t=0.8)
     cover.save(out / "cover.jpg", quality=92)
 
     duration = intervals[-1][1]
@@ -963,6 +1242,7 @@ def encode_chiri(beats, release, photos, demo, intervals, captions, wav, out):
                 s_dur = max(0.1, s_end - s_start)
                 while frame_index < math.ceil(s_end * FPS):
                     moment = frame_index / FPS
+                    local_t = moment - s_start
                     while cue + 1 < len(captions) and moment >= captions[cue].end:
                         cue += 1
 
@@ -982,16 +1262,16 @@ def encode_chiri(beats, release, photos, demo, intervals, captions, wav, out):
                                 u_cap = clamp((moment - cap.start + 0.05) / span)
                                 share = _read_share(getattr(cap, "marks", ()), u_cap) if moment < cap.end else 1.0
 
-                    vis, cr = engine.render_scene_visual(s_idx, moment - s_start, s_dur, moment, scene_line_starts[s_idx])
-                    if s_idx > 0 and (moment - s_start) < fade_sec:
+                    vis, cr = engine.render_scene_visual(s_idx, local_t, s_dur, moment, scene_line_starts[s_idx])
+                    if s_idx > 0 and local_t < fade_sec:
                         prev_start, prev_end = intervals[s_idx - 1]
                         p_vis, _ = engine.render_scene_visual(
                             s_idx - 1, moment - prev_start, max(0.1, prev_end - prev_start), moment,
                             scene_line_starts[s_idx - 1]
                         )
-                        vis = Image.blend(p_vis, vis, ease_in_out((moment - s_start) / fade_sec))
+                        vis = Image.blend(p_vis, vis, ease_in_out(local_t / fade_sec))
 
-                    frame = engine.compose(vis, cap_txt, cr, reveal_share=share)
+                    frame = engine.compose(vis, cap_txt, cr, reveal_share=share, scene_index=s_idx, local_t=local_t)
                     if duration - moment < 0.65:
                         edge = ease_in_out(max(0.0, (duration - moment) / 0.65))
                         frame = Image.blend(Image.new("RGB", (W, H), "#000000"), frame, edge)
@@ -1016,12 +1296,18 @@ def stills_chiri(beats, release, photos, out):
     for idx, beat in enumerate(beats):
         sphotos = (photos or {}).get(idx) or []
         mspec = engine.scene_maps[idx] if idx < len(engine.scene_maps) else None
-        moments = [1.5, 7.5] if (mspec and sphotos) else [1.8 if idx == 0 else 5.0]
+        if mspec and sphotos and idx > 0:
+            moments = [1.4, 7.2]
+        elif not mspec and len(sphotos) > 1 and idx > 0:
+            step = 10.0 / len(sphotos)
+            moments = [k * step + step * 0.5 for k in range(len(sphotos))]
+        else:
+            moments = [1.8 if idx == 0 else 5.0]
         lstarts = [10.0 * k / max(1, len(beat.lines)) for k in range(len(beat.lines))]
         for sub_i, m in enumerate(moments, 1):
             vis, cr = engine.render_scene_visual(idx, m, 10.0, idx * 10.0 + m, lstarts)
             cap = R.caption_chunks(beat.lines[min(len(beat.lines) - 1, sub_i - 1)])[0]
-            frame = engine.compose(vis, cap, cr, reveal_share=1.0)
+            frame = engine.compose(vis, cap, cr, reveal_share=1.0, scene_index=idx, local_t=m)
             name = f"scene-{idx + 1:02}" + (f"-{sub_i}" if len(moments) > 1 else "")
             frame.save(out / f"{name}.jpg", quality=88)
             tiles.append(frame.resize((405, 720), Image.Resampling.BICUBIC))

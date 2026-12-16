@@ -489,6 +489,7 @@ def validate(data, name=None):
         problems += okane_problems(data)
         problems += edo_problems(data)
         problems += shoku_problems(data)
+        problems += chiri_problems(data)
     return problems
 
 
@@ -496,6 +497,7 @@ K1_SEALS = {"皇室の物語", "皇室の話題", "皇室秘話", "令和の皇�
 K1_TABOO = ("暗殺", "銃撃", "虐殺", "殺戮", "死体", "血まみれ", "焼けただれた", "処刑", "自決", "自殺", "洗脳")
 BAD_SAY_MORA = ("ドュ", "トュ", "テュ", "ヴュ")   # malformed foreign mora typos (e.g. エンケラドュス) that break VOICEVOX
 KAGAKU_FILLER_HOOKS = ("ご存じでしょうか", "ご存知でしょうか", "知っていますか", "ご存じですか")
+CHIRI_FILLER_HOOKS = ("日本の地図をよく見ると", "地図をよく見ると", "地図を眺めていると", *KAGAKU_FILLER_HOOKS)
 URA_FUNNEL_SPAM = ("プロフ", "プロフィール", "公式LINE", "LINE登録", "無料講座", "オンラインサロン", "メルマガ", "リンクから")
 URA_BW_TRIGGERS = ("本当に怖いのは", "本当に残酷なのは", "ここからが地獄", "ここからだ", "最大の罠はここから")
 KIROKU_ZU_RE = re.compile(r"(?:^|/)(?:chizu|kazu|sunpou|map|zu)[-_]", re.I)
@@ -947,6 +949,66 @@ def shoku_problems(data, extra_caption=""):
         vid_count = sum(1 for p in all_picks if is_vid_pick(p))
         if all_picks and vid_count / len(all_picks) < 0.45:
             problems.append(f'"shoku" at stage "render" requires >= 45% moving .mp4 food B-roll clips, got {vid_count}/{len(all_picks)}')
+    return problems
+
+
+def chiri_problems(data):
+    """Channel 14 ('style': 'chiri') high-impact 0.0s map hook, polygon integrity & anti-22s pacing gates (from 16/12/2026)."""
+    if data.get("style") != "chiri":
+        return []
+    problems = []
+    scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
+    if not scenes:
+        return problems
+    masthead = (data.get("masthead") or "").strip()
+    if not masthead or len(masthead.replace("\n", "")) > 32:
+        problems.append('"chiri" requires a crisp 2-row "masthead" (1–32 non-newline characters) for the 76px top TV headline')
+    first_lines = scenes[0].get("lines") or []
+    if first_lines:
+        l0 = first_lines[0]
+        l0_text = l0 if isinstance(l0, str) else (l0.get("text") or "")
+        for filler in CHIRI_FILLER_HOOKS:
+            if filler in l0_text:
+                problems.append(f'scene 1, line 1: "chiri" bans slow filler hook {filler!r} (hit the number/paradox in the first 2.5s)')
+    if len(scenes) < 7:
+        problems.append(f'"chiri" requires at least 7 rapid scenes (~5–8s/scene) to prevent 22s drop-off, got {len(scenes)}')
+
+    chiri_spec = data.get("chiri")
+    if data.get("stage") in ("find", "render") or isinstance(chiri_spec, dict):
+        if not isinstance(chiri_spec, dict) or not isinstance(chiri_spec.get("canvases"), dict) or not chiri_spec["canvases"]:
+            problems.append('"chiri" requires non-empty "chiri.canvases" map bounding boxes before find/render')
+            canvases = set()
+        else:
+            canvases = set(chiri_spec["canvases"].keys())
+        polys = set((chiri_spec.get("polygons") or {}).keys()) if isinstance(chiri_spec, dict) and isinstance(chiri_spec.get("polygons"), dict) else set()
+        if not polys:
+            problems.append('"chiri" requires non-empty "chiri.polygons" colored zones before find/render')
+
+        m0 = scenes[0].get("map")
+        if not isinstance(m0, dict) or not (m0.get("layers") or ()):
+            problems.append('scene 1: "chiri" requires "map" with colored "layers" at 0.0s (gray/uncolored opening banned)')
+        elif not (m0.get("impact") or m0.get("marks") or m0.get("arrows")):
+            problems.append('scene 1: "chiri" requires a 0.0s focal hook on the opening map ("impact", "marks", or "arrows")')
+
+        for p0 in picks_of(scenes[0]):
+            if isinstance(p0, dict) and p0.get("line") == 0:
+                problems.append('scene 1: "chiri" forbids "photo" with "line": 0 (0.0s–3.5s must show the colored map hook)')
+
+        map_count = 0
+        for idx, sc in enumerate(scenes, 1):
+            ms = sc.get("map")
+            if not isinstance(ms, dict):
+                continue
+            map_count += 1
+            cname = ms.get("canvas")
+            if cname and canvases and cname not in canvases:
+                problems.append(f'scene {idx}: map "canvas" {cname!r} not found in chiri.canvases ({sorted(canvases)})')
+            for layer in ms.get("layers") or ():
+                pname = layer.get("poly") if isinstance(layer, dict) else None
+                if pname and polys and pname not in polys:
+                    problems.append(f'scene {idx}: map layer "poly" {pname!r} not found in chiri.polygons ({sorted(polys)})')
+        if scenes and map_count / len(scenes) < 0.60:
+            problems.append(f'"chiri" requires >= 60% of scenes to carry live "map" views, got {map_count}/{len(scenes)}')
     return problems
 
 
