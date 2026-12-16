@@ -36,6 +36,24 @@ if [[ ! -s $FONT ]]; then
 fi
 if [[ -s $FONT ]]; then say "fushi typeface" ok; else say "fushi typeface" MISSING; fi
 
+FONT=fonts/MPLUSRounded1c-ExtraBold.ttf   # rounded TV typeface (channels 4 yasei, 9 shoku, 12 2ch)
+if [[ ! -s $FONT ]]; then
+  mkdir -p fonts
+  { curl -fsSL --retry 3 --max-time 120 -o "$FONT.part" \
+      https://raw.githubusercontent.com/google/fonts/main/ofl/mplusrounded1c/MPLUSRounded1c-ExtraBold.ttf \
+    && mv "$FONT.part" "$FONT"; } || rm -f "$FONT.part"
+fi
+if [[ -s $FONT ]]; then say "rounded typeface" ok; else say "rounded typeface" MISSING; fi
+
+FONT=fonts/MPLUS1p-Black.ttf   # ultra-bold TV typeface (channel 7 okane)
+if [[ ! -s $FONT ]]; then
+  mkdir -p fonts
+  { curl -fsSL --retry 3 --max-time 120 -o "$FONT.part" \
+      https://raw.githubusercontent.com/google/fonts/main/ofl/mplus1p/MPLUS1p-Black.ttf \
+    && mv "$FONT.part" "$FONT"; } || rm -f "$FONT.part"
+fi
+if [[ -s $FONT ]]; then say "okane typeface" ok; else say "okane typeface" MISSING; fi
+
 if python3 -c "from news import depth; depth.session()" >/dev/null 2>&1
 then say "depth model" ok; else say "depth model" MISSING; fi
 

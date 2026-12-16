@@ -484,6 +484,10 @@ def validate(data, name=None):
             problems.append(f'"style": "2ch" requires Irasutoya/scene illustrations ("photo") on every scene '
                             f'(wall-of-text banned; missing on scene(s) {missing_2ch})')
     if isinstance(data.get("date"), str) and data["date"] >= "2026-12-16" and not data.get("trial"):
+        if data.get("style") in TEN_CHANNEL_STYLES:
+            v_val = data.get("voice")
+            if not isinstance(v_val, (int, float)) or isinstance(v_val, bool) or float(v_val) < 2.0:
+                problems.append(f'"{data.get("style")}" requires broadcast loudness "voice": 2.4 (-9.3 dB), got {v_val!r}')
         problems += k1_safety_problems(data)
         problems += number_problems(data)
         problems += bad_kana_problems(data)
@@ -501,6 +505,16 @@ def validate(data, name=None):
     return problems
 
 
+TEN_CHANNEL_STYLES = ("magazine", "kagaku", "yasei", "ura", "kiroku", "okane", "edo", "shoku", "jinja", "2ch")
+BANNED_CAPTION_HASHTAGS = {
+    "#皇室の物語", "#皇室秘話", "#令和の皇室", "#皇室の話題", "#昭和の物語",
+    "#野生と深海の謎", "#生き物の衝撃科学",
+    "#社会の裏ルール", "#昔ばなし裏録",
+    "#江戸秘録",
+    "#食と健康の裏知識", "#原材料チェック",
+    "#神社の作法", "#日本の禁忌", "#神社の裏知識", "#正しい作法",
+    "#2chスカッと", "#家族の修羅場", "#遺産相続スカッと",
+}
 K1_SEALS = {"皇室の物語", "皇室の話題", "皇室秘話", "令和の皇室"}
 K1_TABOO = ("暗殺", "銃撃", "虐殺", "殺戮", "死体", "血まみれ", "焼けただれた", "処刑", "自決", "自殺", "洗脳")
 BAD_SAY_MORA = ("ドュ", "トュ", "テュ", "ヴュ")   # malformed foreign mora typos (e.g. エンケラドュス) that break VOICEVOX
@@ -600,6 +614,9 @@ def yasei_problems(data):
     if data.get("style") != "yasei":
         return []
     problems = []
+    fx = data.get("fx") if isinstance(data.get("fx"), dict) else {}
+    if fx.get("enhance") is False:
+        problems.append('"yasei" must not set "fx.enhance": false (keep 4K wildlife & deep-sea visuals razor-sharp)')
     scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
     if not scenes:
         return problems
@@ -648,11 +665,18 @@ def yasei_problems(data):
     return problems
 
 
-def ura_problems(data):
+def ura_problems(data, extra_caption=""):
     """Channel 5 ('style': 'ura') Japanese 2D satirical manga wealth/society quality gates (from 16/12/2026)."""
     if data.get("style") != "ura":
         return []
     problems = []
+    fx = data.get("fx") if isinstance(data.get("fx"), dict) else {}
+    if fx.get("enhance") is False:
+        problems.append('"ura" must not set "fx.enhance": false (keep 2D manga linework crisp)')
+    if extra_caption:
+        for spam in URA_FUNNEL_SPAM:
+            if spam in extra_caption:
+                problems.append(f'caption: "ura" strictly bans course/funnel/bio-link spam {spam!r} in caption.txt')
     scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
     if not scenes:
         return problems
@@ -689,6 +713,9 @@ def kiroku_problems(data):
     if data.get("style") != "kiroku":
         return []
     problems = []
+    fx = data.get("fx") if isinstance(data.get("fx"), dict) else {}
+    if fx.get("enhance") is False:
+        problems.append('"kiroku" must not set "fx.enhance": false (keep historical WWII & Showa archival photos restored and sharp)')
     if (data.get("masthead") or "").strip():
         problems.append('"kiroku" bans legacy 5s "masthead" dark cover (open immediately with moving visual at 0.0s)')
     scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
@@ -751,6 +778,9 @@ def okane_problems(data):
     if data.get("style") != "okane":
         return []
     problems = []
+    fx = data.get("fx") if isinstance(data.get("fx"), dict) else {}
+    if fx.get("enhance") is False:
+        problems.append('"okane" must not set "fx.enhance": false (keep license, dashboard, and Japanese form visuals sharp)')
     scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
     if not scenes:
         return problems
@@ -1319,6 +1349,9 @@ def k1_safety_problems(data, extra_text=""):
     problems = []
     if data.get("style", "news") != "magazine":
         problems.append(f'Channel 1 ({data.get("kicker")}) requires "style": "magazine", got {data.get("style")!r}')
+    fx = data.get("fx") if isinstance(data.get("fx"), dict) else {}
+    if fx.get("enhance") is False:
+        problems.append('Channel 1 ("magazine") must not set "fx.enhance": false (keep archival Imperial photographs restored and sharp)')
     chunks = [("title", data.get("title") or "")]
     if extra_text:
         chunks.append(("caption", extra_text))
@@ -1773,6 +1806,18 @@ def review_warnings(data):
     return said
 
 
+def caption_hashtag_problems(cap_text):
+    """Ban #shorts and zero-search frame-seal hashtags (e.g. #皇室の物語, #原材料チェック, #神社の作法) in posting captions."""
+    found = []
+    tokens = re.findall(r"#[^\s#]+", cap_text or "")
+    for tag in tokens:
+        if tag.lower() == "#shorts":
+            found.append("'#shorts' is banned since 14/12/2026 (use 4 fixed channel tags + 1-2 topic tags)")
+        elif tag in BANNED_CAPTION_HASHTAGS:
+            found.append(f"frame seal hashtag {tag!r} is banned (zero TikTok search volume; use broad Japanese search tags instead)")
+    return found
+
+
 def main():
     if len(sys.argv) not in (2, 3):
         sys.exit("usage: python -m news.custom stories/<name>.json [<find folder>]")
@@ -1792,10 +1837,10 @@ def main():
         if isinstance(data.get("date"), str) and data["date"] >= "2026-12-16" and not data.get("trial"):
             cap_text = caption.read_text(encoding="utf-8", errors="ignore")
             problems += [f"{caption}: {p}" for p in k1_safety_problems(data, extra_text=cap_text) if p.startswith("caption:")]
+            problems += [f"{caption}: {p}" for p in ura_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in edo_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in shoku_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
-            if "#shorts" in cap_text.lower():
-                problems.append(f"{caption}: '#shorts' is banned since 14/12/2026 (use 4 fixed channel tags + 1-2 topic tags)")
+            problems += [f"{caption}: {p}" for p in caption_hashtag_problems(cap_text)]
         if problems:
             sys.exit("error: " + "\n  - ".join([f"{len(problems)} caption problem(s):"] + problems))
         print(f"{caption}: OK")

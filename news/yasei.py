@@ -472,8 +472,8 @@ def _build_yasei_timeline(beats, release, photos, intervals, captions):
 
 
 def encode_yasei(beats, release, photos, demo, intervals, captions, wav, out):
-    from .chiri import _audio_cmd
     from .clips import close_all as close_clips
+    from .render import audio_cmd
 
     shots, cues, cap_states = _build_yasei_timeline(beats, release, photos, intervals, captions)
     if not shots:
@@ -488,7 +488,7 @@ def encode_yasei(beats, release, photos, demo, intervals, captions, wav, out):
     cover.save(out / "cover.jpg", quality=92)
 
     duration = intervals[-1][1]
-    cmd = _audio_cmd(wav, release, duration, out / "video.mp4")
+    cmd = audio_cmd(wav, release, duration, out / "video.mp4")
     cue = 0
     shot_idx = 0
     frame_index = 0

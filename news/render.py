@@ -411,6 +411,7 @@ def use_fx(fx):
     DISPLAY_FONT = path if path and Path(path).exists() else ""
     if face and not DISPLAY_FONT:
         print(f"warning: display font {path!r} not found, the usual typeface is used")
+    kiroku_top_title.cache_clear()
 CAPTION_WIDTH, CAPTION_SIZE = 866, 52
 PHOTO_TEXT_BOTTOM = 1490   # the caption box (two lines) starts at about 1502
 PHRASES = budoux.load_default_japanese_parser()
@@ -2126,7 +2127,7 @@ def kiroku_top_title(words, keywords):
     text_layer = Image.new("RGBA", (W, h_layer), (0, 0, 0, 0))
     draw = ImageDraw.Draw(text_layer)
     words, size = fit(words, 996, 66, 2, smallest=50)
-    face = font(size)
+    face = mincho_font(size)
     y = KIROKU_TOP_Y - 6
     for row in words.splitlines():
         draw_marked_row(draw, y, row, face, "#ffffff", "#ff4b3e", 5, KIROKU_NAVY)
@@ -2210,7 +2211,7 @@ def kiroku_era(draw, era):
 def kiroku_label(draw, words, size):
     """The scene's headline in a red label in the middle of the lower half."""
     rows = words.splitlines()
-    face = font(size)
+    face = mincho_font(size)
     step = size + 16
     width = max(face.getlength(row) for row in rows)
     height = step * len(rows) - 16 + 40
@@ -4196,7 +4197,7 @@ def draw_quote(image, line, age, hook=False):
     `hook`: the opening line of the video. With "fx": text it is all there from the first frame, larger when it is
     short (owner, 25/11/2026, on the growth plan: the first two seconds decide whether a Short is watched)."""
     top, height = photo_box()
-    if hook and FX.get("text"):
+    if hook and (FX.get("text") or style.layout in ("nazo", "magazine")):
         age = max(age, 3.0)
     amount = ease(age / QUOTE_IN) if age < QUOTE_IN else 1.0
     if amount <= 0:
@@ -4767,6 +4768,19 @@ def music_args(music, duration, hits=()):
              f"[voice][music]amix=inputs=2:duration=first:normalize=0,{loudness()},aresample=44100[mix]")
     skip = ["-ss", f"{music.start:.2f}"] if getattr(music, "start", 0) else []
     return [*skip, "-stream_loop", "-1", "-i", music.path], ["-filter_complex", graph, "-map", "0:v", "-map", "[mix]"]
+
+
+def audio_cmd(wav: Path, release, duration: float, out_mp4: Path) -> list[str]:
+    """Shared FFmpeg encode command for custom frame engines (yasei, ura, okane): 30fps H.264 + -9.3 dB loudness."""
+    use_voice(getattr(release, "voice", 2.4) or 2.4)
+    music = getattr(release, "music", None)
+    inputs, mapping = music_args(music, duration) if music else ([], [])
+    return [
+        "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+        "-f", "rawvideo", "-pixel_format", "rgb24", "-video_size", f"{W}x{H}", "-framerate", str(FPS), "-i", "-",
+        "-i", str(wav), *inputs, *mapping, *codec_args(duration, mixed=bool(music)),
+        str(out_mp4),
+    ]
 
 
 CLOCK_RED, CLOCK_LAST = "#ff3b30", 10.0   # the clock turns red for its last seconds

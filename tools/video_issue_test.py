@@ -463,6 +463,47 @@ def main():
         and "".join(wrapped_rows) == "「私なんて、どうせ誰も気にしてない」は、言わないでおこう。",
         "neon._wrap_neon_subtitle preserves 100% of text while enforcing Japanese kinsoku & closing-quote-particle binding"
     ))
+    from PIL import Image as PilImage
+    from news import render as render_mod
+    from news.sources import Release as SrcRelease
+    from datetime import date as dt_date
+    rel_dummy = SrcRelease("", "題", dt_date(2026, 12, 16), "", (), "yasei", "", None, 1.0, 0.0, 0.0, None, 2.4)
+    acmd = " ".join(render_mod.audio_cmd(Path("/tmp/v.wav"), rel_dummy, 10.0, Path("/tmp/o.mp4")))
+    render_mod.use_fx(None)
+    render_mod.use_style("jinja")
+    hook_canvas = PilImage.new("RGB", (render_mod.W, render_mod.H), (0, 0, 0))
+    render_mod.draw_quote(hook_canvas, "神様に失礼になるNG作法4選。", 0.0, hook=True)
+    hook_has_ink = hook_canvas.getbbox() is not None
+    render_mod.use_style("news")
+    checks.extend([
+        (stops(story("x", style="magazine"), 2, name="2026-12-16-x")
+         and not stops(story("x", style="kagaku"), 2, name="2026-12-16-x")
+         and stops(story("x", style="magazine"), 4, name="2026-12-16-x")
+         and not stops(story("x", style="yasei"), 4, name="2026-12-16-x")
+         and stops(mukashi, 5, name="2026-12-16-x")
+         and not stops(story("x", style="ura"), 5, name="2026-12-16-x")
+         and stops(story("x", style="magazine"), 6, name="2026-12-16-x")
+         and not stops(story("x", style="kiroku"), 6, name="2026-12-16-x"),
+         "from 16/12/2026 onwards channels 2 (kagaku), 4 (yasei), 5 (ura), and 6 (kiroku) lock strictly to their dedicated frames"),
+        (any("fx.enhance" in p for p in custom.k1_safety_problems({"style": "magazine", "kicker": "皇室の物語", "fx": {"enhance": False}, "scenes": [{"lines": ["x"]}]}))
+         and any("fx.enhance" in p for p in custom.yasei_problems({"style": "yasei", "fx": {"enhance": False}, "scenes": [{"lines": [{"text": "a", "yellow": True}] * 4}]}))
+         and any("fx.enhance" in p for p in custom.ura_problems({"style": "ura", "fx": {"enhance": False}, "scenes": [{"lines": ["本当に怖いのはここからだ。"]}]}))
+         and any("fx.enhance" in p for p in custom.kiroku_problems({"style": "kiroku", "fx": {"enhance": False}, "scenes": [{"lines": ["敵艦隊の目の前から消えた。"]}]}))
+         and any("fx.enhance" in p for p in custom.okane_problems({"style": "okane", "fx": {"enhance": False}, "scenes": [{"lines": ["x"]}]}))
+         and any("voice" in p for p in custom.validate({"title": "題", "date": "2026-12-16", "style": "magazine", "kicker": "皇室の物語", "scenes": [{"headline": "題", "lines": ["昭和天皇は静かに頷かれました。"]}]})),
+         "all 10 upgraded channels block fx.enhance=false and require broadcast loudness voice>=2.0 (-9.3 dB) from 16/12/2026"),
+        (any("caption:" in p and "プロフ" in p for p in custom.ura_problems(
+             {"style": "ura", "scenes": [{"lines": ["本当に怖いのはここからだ。"]}]},
+             extra_caption="社会の真実 詳しくはプロフのリンクから #お金 #社会 #雑学 #日本"
+         ))
+         and bool(custom.caption_hashtag_problems("題\n文です。文です。\n\n#皇室の物語 #歴史 #日本 #昭和\n\n画像出典: credits.txt"))
+         and bool(custom.caption_hashtag_problems("題\n文です。文です。\n\n#健康 #食事 #原材料チェック #雑学\n\n画像出典: credits.txt"))
+         and bool(custom.caption_hashtag_problems("題\n文です。文です。\n\n#歴史 #日本 #shorts #雑学\n\n画像出典: credits.txt"))
+         and not custom.caption_hashtag_problems("題\n文です。文です。\n\n#皇室 #天皇 #歴史 #日本 #昭和天皇\n\n画像出典: credits.txt"),
+         "caption checks block ura bio-link funnel spam in caption.txt, #shorts, and dead frame-seal hashtags (#皇室の物語, #原材料チェック)"),
+        ("alimiter" in acmd and "loudnorm=I=-16" in acmd and hook_has_ink,
+         "render.audio_cmd produces -9.3 dB broadcast limiter args and draw_quote renders Frame-0 hook text even without fx.text"),
+    ])
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")

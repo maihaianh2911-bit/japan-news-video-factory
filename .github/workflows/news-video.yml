@@ -148,8 +148,8 @@ jobs:
             fi
             # a search with a wish ("… => what the picture must show") is ranked: only then is the ranking installed
             if [[ "$STAGE" == "find" ]] && grep -q ' => ' "stories/$STORY.json"; then echo "rank=yes" >> "$GITHUB_OUTPUT"; fi
-            # a story with picture effects ("fx") or display-font frames (neon, chiri, edo, yasei, okane, ura) gets libraries and display fonts
-            if [[ "$STAGE" == "render" ]] && python -c "import json,sys; d=json.load(open(sys.argv[1], encoding='utf-8')); sys.exit(0 if any((d.get('fx') or {}).values()) or d.get('style') in ('neon','chiri','edo','yasei','okane','ura') else 1)" "stories/$STORY.json"; then echo "fx=yes" >> "$GITHUB_OUTPUT"; fi
+            # a story with picture effects ("fx") or display-font frames gets libraries and display fonts
+            if [[ "$STAGE" == "render" ]] && python -c "import json,sys; d=json.load(open(sys.argv[1], encoding='utf-8')); sys.exit(0 if any((d.get('fx') or {}).values()) or d.get('style') in ('neon','chiri','edo','yasei','okane','ura','shoku','jinja','2ch','kiroku','kagaku','magazine') else 1)" "stories/$STORY.json"; then echo "fx=yes" >> "$GITHUB_OUTPUT"; fi
             if [[ "$STAGE" == "render" ]] && python -c "import json,sys; sys.exit(0 if json.load(open(sys.argv[1], encoding='utf-8')).get('style') == 'chiri' else 1)" "stories/$STORY.json"; then echo "chiri=yes" >> "$GITHUB_OUTPUT"; fi
           fi
           # the offline check draws the sample with every effect on (tools/fx_test.py)
@@ -158,6 +158,11 @@ jobs:
             [[ "$STORY" =~ ^[A-Za-z0-9._-]+$ ]] || { echo "::error::bad caption file name captions/$STORY.txt"; exit 1; }
             python -m news.captions "captions/$STORY.txt" || {
               echo "WHY=caption captions/$STORY.txt chưa đúng mẫu (xem nhật ký)" >> "$GITHUB_ENV"; exit 1; }
+            if [[ -f "stories/$STORY.json" ]]; then
+              python -m pip install -q -r requirements.txt
+              python -m news.custom "stories/$STORY.json" || {
+                echo "WHY=caption captions/$STORY.txt vi phạm luật kênh hoặc lệch kịch bản (xem nhật ký)" >> "$GITHUB_ENV"; exit 1; }
+            fi
           fi
           echo "stage=$STAGE" >> "$GITHUB_OUTPUT"
           echo "mode=$MODE story=$STORY stage=$STAGE"

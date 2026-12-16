@@ -65,7 +65,7 @@ CHANNELS = {
     1: ("Hoàng gia Nhật & Thiên hoàng", NEWS, "b60205", "Hoàng gia Nhật (Shōwa & Reiwa) & những cuộc đối đầu/quyết định lịch sử xoay quanh Thiên hoàng thời Thế chiến 2 (ưu tiên xoay quanh Thiên hoàng & Hoàng thất, xung đột gắt); dấu 皇室の物語 / 皇室秘話 / 令和の皇室"),
     2: ("Khoa học Vũ trụ & Trái Đất", NEWS, "1d76db", "Vũ trụ, Hành tinh & Thiên văn kỳ thú (宇宙と地球の衝撃科学) — video .mp4 & ảnh 4K Public Domain NASA/ESO + vòng tâm điểm & thước đo mảnh không che ảnh; khung kagaku"),
     3: ("Sao Nhật A (ĐÃ NGHỈ)", NEWS, "e99695", "ĐÃ NGHỈ từ 14/12/2026 (kênh ngoài Beta) — giữ bảng lịch sử cũ để tra chống trùng"),
-    4: ("Động vật & Sinh vật Biển sâu", NEWS, "0f5132", "Giải mã sự thật hài hước & sinh tồn của Động vật & Sinh vật biển (おもしろ動物・深海の裏生態) — giọng trầm 青山龍星 đọc văn nói bình dân + câu cà khịa Kansai chữ Vàng; nền đen + khung Video 1080x876 ở giữa (85-95%+ video .mp4, hook 0.0s 100% video); khung yasei"),
+    4: ("Động vật & Sinh vật Biển sâu", NEWS, "0f5132", "Giải mã sự thật hài hước & sinh tồn của Động vật & Sinh vật biển (おもしろ動物・深海の裏生態) — giọng trầm 青山龍星 đọc văn nói bình dân + câu cà khịa Kansai chữ Vàng; nền đen + khung Video 1080x1020 ở giữa (85-95%+ video .mp4, hook 0.0s 100% video); khung yasei"),
     5: ("Quy luật ngầm Xã hội & Tiền bạc", NEWS, "b8860b", "Châm biếm phân hóa giàu nghèo, tư duy tài sản & quy luật ngầm xã hội Nhật (社会の裏ルール) — tranh manga châm biếm 2D Nhật Bản full 9:16 khóa nhân vật + chữ Mincho trắng/đỏ/hộp đen phát sáng giữa ngực; khung ura"),
     6: ("Thế chiến 2", NEWS, "c5a572", "Hồ sơ góc khuất Thế chiến 2 & Thời Shōwa (1930–1975) — phim tư liệu Public Domain (Commons/NARA) xen bản đồ chiến sự kiroku_zu và ảnh tư liệu thật mở ngay từ 0.0s, khung kiroku"),
     7: ("Mẹo Ô tô & Đời sống", NEWS, "0e8a16", "Mẹo Ô tô/Bằng lái xe, Tiền điện gia dụng & Luật mới/Lừa đảo sát sườn người Nhật (chuẩn @ensutoking) — 0.0s vật thật full 9:16 + vòng/mũi tên đỏ + chữ nổ xếp tầng (vào thẳng 第3位 ở ~4.9s, 0s câu mồi), thân bài khung 1080x1350 đáy đen 17-22 cảnh nhanh + phụ đề 3 màu Đỏ-Vàng-Trắng; khung okane"),
@@ -84,7 +84,7 @@ MAKES = {
     1: ("magazine", "ảnh tư liệu/báo chí lịch sử thật rõ mặt từ 0.0s; nhạc sáo owner-flute-1-long.mp3; từ vựng chuẩn NHK"),
     2: ("kagaku", "video .mp4 & ảnh 4K Public Domain NASA/ESO + vòng khoanh tâm điểm & thước đo mảnh không che ảnh"),
     3: ("(đã nghỉ)", "không mở phiếu mới"),
-    4: ("yasei", "nền đen + khung Video 1080x876 ở giữa (85-95%+ video .mp4 Commons/NOAA, hook 0.0s 100% video) + chữ tròn Trắng trên / Vàng cà khịa dưới (news/yasei.py)"),
+    4: ("yasei", "nền đen + khung Video 1080x1020 ở giữa (85-95%+ video .mp4 Commons/NOAA, hook 0.0s 100% video) + chữ tròn Trắng trên / Vàng cà khịa dưới (news/yasei.py)"),
     5: ("ura", "tranh manga châm biếm 2D Nhật Bản full 9:16 khóa nhân vật (stories/media/library/ura-style/) + chữ Mincho trắng/đỏ/hộp đen phát sáng giữa màn hình (news/ura.py)"),
     6: ("kiroku", "phim tư liệu Public Domain (video: Commons/NARA) + bản đồ chiến sự (tools/kiroku_zu.py) + ảnh tư liệu thật mở ngay từ 0.0s"),
     7: ("okane", "0.0s vật thật full 9:16 + vòng/mũi tên đỏ + chữ nổ xếp tầng (vào thẳng 第3位 ở ~4.9s) + thân bài 1080x1350 đáy đen 17-22 cảnh nhanh + phụ đề 3 màu MPLUS1p-Black (news/okane.py)"),
@@ -224,6 +224,18 @@ def kind_problems(story, name, number, repo):
     if number == 1 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") != "magazine":
         hard.append((f'channel 1 requires "style": "magazine" (got {story.get("style")!r})',
                      f'kênh 1 bắt buộc dùng khung "style": "magazine" (hiện là {story.get("style")!r})'))
+    if number == 2 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") != "kagaku":
+        hard.append((f'channel 2 requires "style": "kagaku" (got {story.get("style")!r})',
+                     f'kênh 2 bắt buộc dùng khung "style": "kagaku" (hiện là {story.get("style")!r})'))
+    if number == 4 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") != "yasei":
+        hard.append((f'channel 4 requires "style": "yasei" (got {story.get("style")!r})',
+                     f'kênh 4 bắt buộc dùng khung "style": "yasei" (hiện là {story.get("style")!r})'))
+    if number == 5 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") != "ura":
+        hard.append((f'channel 5 requires "style": "ura" (got {story.get("style")!r})',
+                     f'kênh 5 bắt buộc dùng khung "style": "ura" (hiện là {story.get("style")!r})'))
+    if number == 6 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") != "kiroku":
+        hard.append((f'channel 6 requires "style": "kiroku" (got {story.get("style")!r})',
+                     f'kênh 6 bắt buộc dùng khung "style": "kiroku" (hiện là {story.get("style")!r})'))
     if number == 7 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") != "okane":
         hard.append((f'channel 7 requires "style": "okane" (got {story.get("style")!r})',
                      f'kênh 7 bắt buộc dùng khung "style": "okane" (hiện là {story.get("style")!r})'))
