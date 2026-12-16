@@ -86,6 +86,26 @@ def main():
         (0, 0, 0.4, 0.4), (0.5, 0.5, 0.75, 0.75)]
     crowd = [(n / 10, 0.4, n / 10 + 0.08, 0.5) for n in range(8)]   # an audience: nobody of the story to keep
     assert faces.main_faces(crowd) == [] and len(faces.main_faces(crowd[:5])) == 5
+    # crown/tiara headroom on Kênh 1 magazine frame: face skin is inside, but top 28% headroom (crown/cap) gets clipped
+    render.use_style("magazine")
+    portrait = (1000, 1400)
+    tiara_face = (0.36, 0.21, 0.64, 0.49)   # forehead 0.21 stays inside push-in window (~0.18), crown 0.13 gets cut
+    warn_crown = said(photo(portrait, move="push-in", focus=(0.5, 0.42)), tiara_face, height=render.MAG_HEIGHT)
+    assert "headroom above a face (hair, tiara/crown or hat) is cut" in warn_crown, warn_crown
+    crown_fix = re.search(r'try "focus": \[([\d.]+), ([\d.]+)\]', warn_crown)
+    assert crown_fix, warn_crown
+    assert said(photo(portrait, move="push-in", focus=(float(crown_fix[1]), float(crown_fix[2]))),
+                tiara_face, height=render.MAG_HEIGHT) == ""
+    # secondary person standing beside main subject sliced vertically at left edge
+    real = faces.find
+    faces.find = lambda image: [(0.42, 0.22, 0.66, 0.50), (0.11, 0.26, 0.20, 0.42)]
+    try:
+        side_warn = " | ".join(render.face_warnings(photo((1600, 1200), move="push-in", focus=(0.55, 0.34)),
+                                                    height=render.MAG_HEIGHT))
+    finally:
+        faces.find = real
+    assert "sliced vertically in half by the left/right edge" in side_warn, side_warn
+    render.use_style("story")
     found = faces.find(Image.new("RGB", (640, 480), "#808080"))
     if found is None:
         print(f"picture rules check OK (the detector itself not tried: {faces.why_off()})")

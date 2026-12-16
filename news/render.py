@@ -989,11 +989,30 @@ def inside(box, window, slack=0.006):
             and box[2] <= window[2] + slack and box[3] <= window[3] + slack)
 
 
+def head_box(box):
+    """Face box extended upward for hair, tiara (ティアラ) or headgear when the source photograph has room above the brow."""
+    face_h = max(0.0, box[3] - box[1])
+    share = 0.28 if style.layout == "magazine" else 0.10
+    top = max(0.015, box[1] - share * face_h) if box[1] > 0.03 else box[1]
+    return (box[0], min(box[1], top), box[2], box[3])
+
+
+def edge_sliced(box, window):
+    """Whether the left or right edge of `window` slices vertically through the interior of `box`."""
+    bw, bh = box[2] - box[0], box[3] - box[1]
+    if bw <= 0 or bh <= 0:
+        return False
+    if box[3] <= window[1] + 0.1 * bh or box[1] >= window[3] - 0.1 * bh:
+        return False
+    inner_l, inner_r = box[0] + 0.15 * bw, box[2] - 0.15 * bw
+    return (inner_l < window[0] < inner_r) or (inner_l < window[2] < inner_r)
+
+
 def face_warnings(photo, hook=False, seconds=5.0, height=PHOTO_HEIGHT, line=None):
     """Which of the owner's picture rules this picture breaks as it is framed (CLAUDE.md, "The picture rules of the
-    edit"): the whole face stays inside the frame from the start of its move to the end, the text printed on the
-    picture does not lie over it, and on the first picture (`hook`) the face is in the upper half. The faces are
-    found by news/faces.py. Nothing is said when the faces cannot be looked for or the picture has none."""
+    edit"): the whole face (plus crown/hat headroom) stays inside the frame from the start of its move to the end, no
+    bystander face is sliced vertically in half at the left/right edge, the text printed on the picture does not lie
+    over it, and on the first picture (`hook`) the face is in the upper half. The faces are found by news/faces.py."""
     if photo.fit == "contain":
         return []
     found = faces.find(photo.image)
@@ -1007,8 +1026,15 @@ def face_warnings(photo, hook=False, seconds=5.0, height=PHOTO_HEIGHT, line=None
 
     def place(box, window, part=0.5):   # how far down the frame the middle (or `part`) of the face is (0 top, 1 bottom)
         return (box[1] + (box[3] - box[1]) * part - window[1]) / max(0.001, window[3] - window[1])
-    cut = any(not inside(box, window) for box in main for window in windows)
-    kept = [box for box in main if all(inside(box, window) for window in windows)]
+    heads = [head_box(box) for box in main]
+    face_cut = any(not inside(box, window) for box in main for window in windows)
+    crown_cut = not face_cut and any(not inside(hbox, window) for hbox in heads for window in windows)
+    cut = face_cut or crown_cut
+    side_faces = [b for b in found if b not in main and faces.area(b) >= 0.12 * faces.area(found[0])] if len(found) <= faces.CROWD else []
+    half_side = any(edge_sliced(b, window) for b in side_faces for window in windows)
+    kept = [box for box, hbox in zip(main, heads) if all(inside(hbox, window) for window in windows)]
+    if not kept:
+        kept = [box for box in main if all(inside(box, window) for window in windows)]
     under = bool(zone) and any(place(box, window) > 1 - zone for box in kept for window in windows)
     if style.layout in ("full", "kami", "nazo"):   # the text stands in the middle of the picture: the whole face stays above it
         line = line or ((KIROKU_HOOK_LINE if hook else KIROKU_LINE) if style.kiroku else FULL_LINE)
@@ -1018,21 +1044,28 @@ def face_warnings(photo, hook=False, seconds=5.0, height=PHOTO_HEIGHT, line=None
     low = hook and any(place(box, windows[0]) > 0.5 for box in kept)
     advice = 'another move, the whole picture ("fit": "contain") or another picture'
     if cut and photo.move not in ("pan-right", "pan-left", "rise", "fall"):
-        # the focus that puts the faces in the middle of the frame at its closest, if the frame can hold them then
+        # the focus that puts the faces + headroom in the middle of the frame at its closest, if the frame can hold them
         tight = min(windows, key=lambda window: window[2] - window[0])
         wide, tall = tight[2] - tight[0], tight[3] - tight[1]
-        left, top = min(box[0] for box in main), min(box[1] for box in main)
-        right, bottom = max(box[2] for box in main), max(box[3] for box in main)
+        targets = heads if (max(b[3] for b in heads) - min(b[1] for b in heads) < tall - 0.02) else main
+        left, top = min(box[0] for box in targets), min(box[1] for box in targets)
+        right, bottom = max(box[2] for box in targets), max(box[3] for box in targets)
         if right - left < wide - 0.02 and bottom - top < tall - 0.02:
             centred = (round(clamp(((left + right) / 2 - wide / 2) / max(0.001, 1 - wide), 0, 1), 2),
                        round(clamp(((top + bottom) / 2 - tall / 2) / max(0.001, 1 - tall), 0, 1), 2))
             again = frame_windows(replace(photo, focus=centred), seconds, height)
-            if all(inside(box, window) for box in main for window in again):
+            if all(inside(box, window) for box in targets for window in again):
                 advice = f'try "focus": {list(centred)}; or {advice}'
     said = []
-    if cut:
+    if face_cut:
         said.append("a face is cut by the frame or leaves it during the move (the whole face stays in the frame): "
                     + advice)
+    elif crown_cut:
+        said.append("headroom above a face (hair, tiara/crown or hat) is cut at the top edge during the move: "
+                    + advice)
+    if half_side:
+        said.append("a person standing beside the subject is sliced vertically in half by the left/right edge: "
+                    "shift focus_x, crop cleanly, mask or choose another picture")
     if under:
         said.append("a face lies under the " + ("captions" if style.fushi else "hook line" if hook else "headline")
                     + " printed on the "

@@ -112,64 +112,36 @@ Từ ngày **14/12/2026** (ưu tiên cao nhất, thắng mọi dòng lịch sử
    - **Scene 1 (`0.0 s`) BẮT BUỘC mở thẳng bằng Bản đồ tô mảng màu tương phản cực mạnh (`fill: 175–190`) + đường viền trắng sắc nét (`white_rim: true`) trên nền biển xanh cô-ban đậm** (code `ChiriEngine` đã khóa cứng không cho ảnh thực địa/vệ tinh xám che mất `3.5 s` đầu).
    - **Bắt buộc gắn tối thiểu 1 dấu tiêu điểm khổng lồ ngay tại `0.0 s`**: `"impact": {"kind": "danger_circle", "big": "1分", ...}` (vòng tâm chấn đỏ phát sóng xung kích), `"impact": {"kind": "counter_circle", "big": "7", "sub": "つの県"}` (huy hiệu đếm to), hoặc `"marks": [{"kind": "x", ...}]` (dấu `❌` đỏ to), kết hợp cú **`"hook_slam"` zoom nhanh trong `1.6 s` đầu** + tiêu đề Gothic 2 dòng cỡ lớn `74–76 px` tô đỏ viền trắng vào con số và phụ đề không hộp trượt theo giọng đọc.
 
-### 11/12/2026: channel 1 becomes 昭和の物語 — this wins over every older line of this file about what channel 1 makes
+### Luật Riêng Kênh 1 (`style: "magazine"` — `1. Hoàng gia Nhật & Thiên hoàng`, khóa chuẩn 16/12/2026)
+1. **Khung nhận diện & Nhịp đọc đĩnh đạc cho tệp `50–75+` (`64–78 s`)**:
+   - **Khóa cứng khung `"style": "magazine"`** + con dấu `皇室の物語` / `皇室秘話` / `令和の皇室` / `皇室の話題` + nhạc sáo `music:file:stories/media/music/owner-flute-1-long.mp3` (`"volume": 0.7`) + `"voice": 2.4`.
+   - **Nhịp đọc (`pace`)**: Đặt **`"speed": 1.18–1.20`, `"line_pause": 0.10–0.12`, `"scene_pause": 0.18`** (thay vì `1.25 / 0.05` bị gấp), giữ khoảng lặng cảm xúc (`間`) trang trọng khi đọc lời nói trực tiếp của Thiên hoàng / Hoàng thất hoặc thơ Waka.
+2. **Luật Kịch bản Kênh 1 (Đúc kết từ các bài `127K`, `105K`, `87.5K` view & Bộ khóa `news/custom.py`)**:
+   - **Hook `0.0 s` trên `magazine`**: Khi câu 1 của Scene 1 bật `"quote": true`, dòng `headline` sẽ ẩn đi — do đó câu 1 (`<= 54 chữ`) **BẮT BUỘC nêu trực tiếp Tên nhân vật Hoàng thất + Con số / Vật thể / Câu nói xung đột đinh ngay trong vế đầu** (tuyệt đối cấm mở đầu 6 giây khen chung chung mà giấu chủ đề).
+   - **Đồng nhất số liệu `100%`**: Mọi con số có đơn vị ở `title` (`万円`, `人`, `年`, `歳`, `か月`, `キロ`...) bắt buộc khớp tuyệt đối với con số trong thân bài (`news/custom.py` chặn tự động).
+   - **Cấm câu kết tán dương văn mẫu AI ở `10 giây` cuối**: Cấm kết bài bằng câu cảm thán trừu tượng kiểu *「…今も空に静かに息づいています」*, *「…今も歴史に刻まれています」*, *「…国民の心を照らし続けています」*. Câu kết bắt buộc là **1 chi tiết hậu truyện cụ thể / con số năm tháng / hành động có thật** rồi cắt dứt khoát để giữ `Completion Rate`.
+   - **Từ vựng sạch chuẩn NHK**: Code `news/custom.py` chặn cứng 11 từ khóa đỏ (`暗殺`, `銃撃`, `虐殺`, `殺戮`, `死体`, `血まみれ`, `焼けただれた`, `処刑`, `自決`, `自殺`, `洗脳`) trên cả kịch bản lẫn `caption.txt`.
+3. **Luật Hình ảnh & Chống xén Vương miện / Mũ (`news/render.py`)**:
+   - **Bảo toàn Vương miện (`ティアラ`), Mũ quân phục/mũ phớt & Chống xẻ đôi mặt người đứng cạnh**: Với ảnh chân dung dọc có vương miện hoặc mũ cao, đặt `focus_y` thấp (`0.05–0.18`) và kiểm tra sạch cảnh báo `headroom` (`32%` phía trên chân mày) + `sliced vertically in half` của `face_warnings()`.
+   - **Phối ảnh sống động & Đồng nhất chất liệu**: Tối đa **3 ảnh chân dung thẻ tĩnh đơn lẻ (`mugshot`)** trong 1 bài `16–18` ảnh (ưu tiên ảnh hiện trường có bối cảnh, đối thoại, hành động); bài lịch sử đen trắng giữ đồng nhất tông tư liệu đến cảnh cuối (không nhét ảnh màu du lịch hiện đại lạc tông vào 2 giây cuối); không dùng lặp lại ảnh chủ đạo của 5 bài Kênh 1 liền trước.
+
+### [ĐÃ HỦY TỪ TỐI 14/12/2026 — KHÔNG ÁP DỤNG] ~~11/12/2026: channel 1 becomes 昭和の物語~~
+> **LƯU Ý QUAN TRỌNG**: Toàn bộ mục `11/12/2026` bên dưới (gộp ca sĩ/diễn viên `昭和の物語` vào Kênh 1 và dùng hashtag `#昭和の物語 #shorts`) **ĐÃ HỦY TỪ TỐI 14/12/2026**. Kênh 1 nay làm **thuần Hoàng gia Nhật & Thiên hoàng** theo bảng đầu file và `Luật Riêng Kênh 1` ở trên (cấm ca sĩ/diễn viên, cấm `#shorts`). Chỉ giữ lại chữ cũ bên dưới làm hồ sơ lịch sử cho các phiếu `#201, #214`.
+
 The owner, 11/12/2026: "Chủ đề hoàng gia k còn nội dung để làm nữa rồi, với tệp khán giả 80% 35+ thế này, có thể tiếp
 nối chủ đề nào vào kênh này". Claude proposed two kinds from the videos that drew views, and the owner chose: "gộp cả
 hai, làm 昭和の物語 đi".
 
-- **The name**: `1. 昭和の物語`, which `python tools/video_issue.py 1 …` writes. The issues opened before keep
-  `[1. Hoàng gia Nhật trước Reiwa]` and still pass the checks. The table in `DA-LAM.md` is "昭和の物語 — kênh 1".
-- **What a video is**: one true story of the Shōwa years (1926–1989), or of a person famous since Meiji or Taishō. The
-  owner says the audience is 80 % over 35. Two kinds are merged:
-  1. **The love and family of the stars of Shōwa.** A singer, an actor or an entertainer the audience knows at once: a
-     couple, or a parent and a child, in a hard spot (an illness, a death, a separation, the public against them), and the
-     one real moment that answers it. Not yet in the record on 11/12/2026: 石原裕次郎とまき子夫人, 松田優作と家族,
-     渥美清, 植木等と父, 加山雄三と妻, 向田邦子, 吉永小百合. Already made (not again without asking): 山口百恵と三浦友和,
-     夏目雅子と伊集院静, 坂本九と柏木由紀子, 美空ひばり (six videos), 高倉健 (two), 樹木希林, 松田聖子. Why this kind: the
-     stopped table "Chuyện đời sao Nhật" drew 60K (`danjuro-mao`), 18K (`nakao-ikenami`) and 11K (`saijo-hideki-8nen`),
-     and channel 1's most-viewed couple story was `masako-rikon` (105K).
-  2. **The true stories of famous Japanese from Meiji to Shōwa**, in the manner of NHK's 「プロジェクトX」: a hard spot and
-     how the person answered it. This covers founders and makers (安藤百福, 手塚治虫), the country's great works and
-     moments (南極のタロとジロ, 黒部ダム, the 1964 東京オリンピック), statesmen (吉田茂, 白洲次郎, 田中角栄) and ハチ公. Already
-     made: 松下幸之助, 本田宗一郎, ソニー, 十河信二 and the 新幹線 (also a drawn video in the remix repo). The imperial stories that
-     drew views were of this era (`showa-sokushitsu` 127K, `showa-macarthur` 75K), and `nogi-meiji` (#197) is of this
-     kind.
-  3. **Now and then an imperial story**, when there is a good one: written by block 1 or block 7H, with their seals.
-- **What it is not**:
-  - the war itself (battles, 特攻, the front): that is channel 6's `kiroku`;
-  - a list of three: that is the 「…3選」 of channels 9 and 14;
-  - a star of Heisei or Reiwa: channel 3 makes Japanese stars from the owner's videos;
-  - a crime or a scandal told against a private person.
-
-  A star already told in the stopped table "Chuyện đời sao Nhật" (30 videos, posted on account 3) or by channel 3 is not
-  told again without asking the owner. Before a story is proposed, read the tables "kênh 1", "Chuyện đời sao Nhật" and
-  "Kênh 3" of `DA-LAM.md`.
-- **The writing** follows block 1's script rules (approved 4/12/2026) and the section "What the videos with views
-  share":
-  - the hook (at most 56 characters) names the person the audience knows in its first half and reaches the hard spot or
-    the contrast by second 3;
-  - one thread only;
-  - 2–3 real lines of the people; an old written line is put into spoken Japanese, with its wording in a ※ note;
-  - a rumour is framed as told and noted in the caption;
-  - the end is a concrete picture or "X years later";
-  - 12–15 sentences, measured at 63–64 s with `tools/readings.py`.
-- **The video**:
-  - frame `magazine`, as in #176, #197 and #200;
-  - seal (`kicker`) `昭和の物語`; an imperial story keeps `皇室の物語` or `皇室秘話`;
-  - the owner's flute (`music:file:stories/media/music/owner-flute-1-long.mp3`, volume 0.7) and `"voice": 2.4`;
-  - real photographs; a colourised copy of an old black-and-white photograph is welcome.
-- **The move of each picture fits that picture and its line** (owner, 9/12/2026, of #197 when it was first rendered with
-  push-in and pull-back in turn: "ko phải cứ phóng ra xong thu vào như thế, nó phải phù hợp với từng ảnh chứ"). This
-  replaces "every picture shown whole … push-in and pull-back in turn" in the section of 8/12/2026 below.
+- **The name** *(đã hủy 14/12)*: `1. 昭和の物語`.
+- **What a video is** *(đã hủy 14/12)*: lịch sử các bài `#201, #214, #218, #234` (giữ trong `DA-LAM.md` để tra chống trùng).
+- **The move of each picture fits that picture and its line** *(vẫn giữ quy tắc chuyển động camera hợp từng bức ảnh)*:
   - Pan along a row of people or a walk.
   - Rise or fall on a tall picture.
   - Close-up on a face when the line turns to it.
   - Punch-in on a shock.
   - Hold on a quiet line.
-
   Most pictures fill the frame. `"fit": "contain"` is only for a document, a magazine page, a TV frame, or a picture
-  whose faces a move would cut. #197 (as rendered again) and #200 were edited this way.
-- **The caption** is written as on every channel: its hashtags carry `#昭和 #昭和の物語 #shorts` and the person's name.
+  whose faces a move would cut.
 
 ### Who does what
 - **The script side** (another assistant working with the owner) writes the script, measures it at 63–64 s

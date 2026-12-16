@@ -124,6 +124,9 @@ def main():
         (stops(family, 12, repo=REMIX), "a channel-12 story stops in the remix repo"),
         (stops(edo_hist, 8, repo=REMIX), "a new channel-8 story stops in the remix repo (moved to news)"),
         (stops(story("エリザベス女王は微笑みました。", channel="k10"), 2, repo=NEWS), "a k10 story is a stopped kind"),
+        (stops(story("昭和天皇は静かに頭を下げられました。", style="story", kicker="皇室の物語"), 1, name="2026-12-16-x")
+         and not stops(story("昭和天皇は静かに頭を下げられました。", style="magazine", kicker="皇室の物語"), 1, name="2026-12-16-x"),
+         "from 16/12/2026 onwards channel 1 locks strictly to magazine frame"),
     ]
     failed = [what for passed, what in checks if not passed]
     for what in failed:

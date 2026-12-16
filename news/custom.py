@@ -478,6 +478,75 @@ def validate(data, name=None):
         if missing_2ch:
             problems.append(f'"style": "2ch" requires Irasutoya/scene illustrations ("photo") on every scene '
                             f'(wall-of-text banned; missing on scene(s) {missing_2ch})')
+    if isinstance(data.get("date"), str) and data["date"] >= "2026-12-16" and not data.get("trial"):
+        problems += k1_safety_problems(data)
+        problems += number_problems(data)
+    return problems
+
+
+K1_SEALS = {"皇室の物語", "皇室の話題", "皇室秘話", "令和の皇室"}
+K1_TABOO = ("暗殺", "銃撃", "虐殺", "殺戮", "死体", "血まみれ", "焼けただれた", "処刑", "自決", "自殺", "洗脳")
+FIGURE_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*(万円|億円|円|万人|千人|百人|人|年間|か年|年|歳|か月|ヶ月|カ月|時間|キロ|km|倍|%|％)")
+
+
+def k1_safety_problems(data, extra_text=""):
+    """Channel 1 NHK-grade vocabulary & frame safety gate (protects high-RPM flagship account from monetization strikes)."""
+    if (data.get("kicker") or "").strip() not in K1_SEALS:
+        return []
+    problems = []
+    if data.get("style", "news") != "magazine":
+        problems.append(f'Channel 1 ({data.get("kicker")}) requires "style": "magazine", got {data.get("style")!r}')
+    chunks = [("title", data.get("title") or "")]
+    if extra_text:
+        chunks.append(("caption", extra_text))
+    for number, scene in enumerate(data.get("scenes") or [], 1):
+        if not isinstance(scene, dict):
+            continue
+        for key in ("headline", "label", "era", "value", "evidence"):
+            if isinstance(scene.get(key), str):
+                chunks.append((f"scene {number} {key}", scene[key]))
+        for index, line in enumerate(scene.get("lines") or [], 1):
+            if isinstance(line, str):
+                chunks.append((f"scene {number}, line {index}", line))
+            elif isinstance(line, dict):
+                chunks.append((f"scene {number}, line {index}", line.get("text") or ""))
+                if isinstance(line.get("say"), str):
+                    chunks.append((f"scene {number}, line {index} say", line["say"]))
+    for where, text in chunks:
+        for word in K1_TABOO:
+            if word in text:
+                problems.append(f"{where}: contains Channel 1 banned strike-risk term {word!r} (replace with NHK-safe phrasing)")
+    return problems
+
+
+def number_problems(data):
+    """Catch figure mismatches between title and body scenes (e.g. title says 約3000万円 while body says 約2800万円)."""
+    title = data.get("title") if isinstance(data.get("title"), str) else ""
+    scenes = data.get("scenes") if isinstance(data.get("scenes"), list) else []
+    if not title or not scenes:
+        return []
+    body_parts = []
+    for scene in scenes:
+        if not isinstance(scene, dict):
+            continue
+        for key in ("headline", "value", "evidence", "era"):
+            if isinstance(scene.get(key), str):
+                body_parts.append(scene[key])
+        for line in scene.get("lines") or []:
+            body_parts.append(line if isinstance(line, str) else (line.get("text") or "") if isinstance(line, dict) else "")
+    body = "\n".join(body_parts)
+    body_by_unit = {}
+    for num, unit in FIGURE_RE.findall(body):
+        body_by_unit.setdefault(unit, set()).add(num.replace(",", ""))
+    problems = []
+    for num, unit in FIGURE_RE.findall(title):
+        clean = num.replace(",", "")
+        if clean + unit in body or clean in body_by_unit.get(unit, set()):
+            continue
+        others = sorted(body_by_unit.get(unit, set()) - {clean})
+        if others:
+            problems.append(f'title says "{num}{unit}" but body scenes never mention "{num}{unit}" and instead say '
+                            f'{", ".join(x + unit for x in others)}: keep title and body figures identical')
     return problems
 
 
@@ -592,7 +661,7 @@ def hook_warnings(data):
     đầu không quá 5s"; 25/11/2026: "Cho phép kể hết ý chứ k ép xuống 3 dòng" → 4 rows): a quote is printed on at
     most 4 rows, so it has at most QUOTE_MOST characters; and the
     first picture stays at most 5 seconds, so a first scene read longer than that needs a second picture (about
-    0.15 s a character). Warnings, not problems: stories finished before the rule still validate."""
+    0.15 s a character). Also warns on magazine opening quotes that hide the core hook topic/figure of the title."""
     scenes = data.get("scenes")
     if not data.get("fx") or not isinstance(scenes, list) or not scenes or not isinstance(scenes[0], dict):
         return []
@@ -614,6 +683,16 @@ def hook_warnings(data):
     if count == 1 and chars * 0.15 > 5.5:
         warnings.append(f"scene 1: it is read about {round(chars * 0.15)} s and the hook picture stays at most 5 s: "
                         f"give the scene a second picture")
+    if data.get("style") == "magazine" and lines and isinstance(lines[0], dict) and lines[0].get("quote"):
+        qtext = lines[0].get("text") or ""
+        title = data.get("title") or ""
+        katakana_terms = [w for w in re.findall(r"[ァ-ヴー]{3,}", title) if w not in ("テレビ", "ニュース")]
+        quoted_terms = re.findall(r"「([^」]{2,20})」", title)
+        key_terms = quoted_terms + katakana_terms
+        if key_terms and not any(term in qtext for term in key_terms):
+            warnings.append(f"scene 1: in 'magazine' style a 'quote' line hides the scene headline, so the opening "
+                            f"quote should explicitly name the title's core hook ({', '.join(key_terms[:3])})")
+    warnings += number_problems(data)
     return warnings
 
 
@@ -876,7 +955,13 @@ def main():
         print(f"warning: {warning}")
     caption = caption_path(sys.argv[1])
     if caption.exists():
-        if problems := check_caption(caption):
+        problems = check_caption(caption)
+        if isinstance(data.get("date"), str) and data["date"] >= "2026-12-16" and not data.get("trial"):
+            cap_text = caption.read_text(encoding="utf-8", errors="ignore")
+            problems += [f"{caption}: {p}" for p in k1_safety_problems(data, extra_text=cap_text) if p.startswith("caption:")]
+            if "#shorts" in cap_text.lower():
+                problems.append(f"{caption}: '#shorts' is banned since 14/12/2026 (use 4 fixed channel tags + 1-2 topic tags)")
+        if problems:
             sys.exit("error: " + "\n  - ".join([f"{len(problems)} caption problem(s):"] + problems))
         print(f"{caption}: OK")
     else:

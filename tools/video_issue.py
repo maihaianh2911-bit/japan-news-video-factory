@@ -81,7 +81,7 @@ CHANNELS = {
 RETIRED = {3, 11}
 FOCUS = {1, 2, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14}
 MAKES = {
-    1: ("magazine (hoặc story · album · band)", "ảnh tư liệu/báo chí thật máy tìm (hoặc cắt ≤ 4-5s tắt tiếng từ hộp nguon-kenh-01 xen ≥ 60% ảnh thật); nhạc sáo owner-flute-1-long.mp3"),
+    1: ("magazine", "ảnh tư liệu/báo chí lịch sử thật rõ mặt từ 0.0s; nhạc sáo owner-flute-1-long.mp3; từ vựng chuẩn NHK"),
     2: ("kagaku", "video .mp4 & ảnh 4K Public Domain NASA/ESO + vòng khoanh tâm điểm & thước đo mảnh không che ảnh"),
     3: ("(đã nghỉ)", "không mở phiếu mới"),
     4: ("yasei", "nền đen + khung Video 1080x876 ở giữa (85-95%+ video .mp4 Commons/NOAA, hook 0.0s 100% video) + chữ tròn Trắng trên / Vàng cà khịa dưới (news/yasei.py)"),
@@ -106,6 +106,7 @@ SEALED_CHANNELS = {1}   # channel 1 requires an Imperial seal; channels 2,4,5,6,
 FRAMES = {"kagaku": {2}, "yasei": {4}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "okane": {7}, "bbs": {7}, "edo": {8},
           "shoku": {9}, "showa": {9}, "jinja": {10}, "2ch": {12}, "neon": {13}, "chiri": {14}}
 SPLIT = "2026-12-04"    # the seal of channel 1 is asked for since that day
+K1_MAGAZINE_FROM = "2026-12-16"   # channel 1 locks strictly to the "magazine" frame from 16/12/2026 onwards
 BUSY = {NEWS: "jnews-busy", REMIX: "remix-busy"}
 EXTRA = {NEWS: ["jnews"], REMIX: ["remix"]}   # the kind label of each repo's issues
 FOOTER = ""
@@ -196,7 +197,7 @@ def seal_problems(story, name, number):
     if not seal:
         return [(f'it has no seal ("kicker"), whereas channel {number} ({CHANNELS[number][0]}) uses {" / ".join(allowed)}',
                  f'kịch bản thiếu con dấu ("kicker"), trong khi kênh {number} ({CHANNELS[number][0]}) dùng {" / ".join(allowed)}')]
-    if seal not in SEALS:
+    if seal not in allowed:
         return [(f'its seal {seal!r} is not one of channel {number}\'s seals ({" / ".join(allowed)})',
                  f'con dấu {seal!r} không thuộc bộ dấu của kênh {number} ({" / ".join(allowed)})')]
     return []
@@ -216,6 +217,11 @@ def kind_problems(story, name, number, repo):
         if isinstance(value, str) and value in table and number not in table[value]:
             channels = ", ".join(f"{n}. {CHANNELS[n][0]}" for n in sorted(table[value]))
             hard.append((f"its {what} {value} is that of {channels}", f"{viet} {value} là của kênh {channels}"))
+    dated = re.search(r"\d{4}-\d{2}-\d{2}", name)
+    story_date = story.get("date") if isinstance(story.get("date"), str) else (dated[0] if dated else "")
+    if number == 1 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") != "magazine":
+        hard.append((f'channel 1 requires "style": "magazine" (got {story.get("style")!r})',
+                     f'kênh 1 bắt buộc dùng khung "style": "magazine" (hiện là {story.get("style")!r})'))
     if story.get("channel") == "k10":
         hard.append(("it is a story of the British-royal engine (k10), a kind that stopped on 8/12/2026",
                      "đây là kịch bản của máy dựng Hoàng gia Anh (k10), dạng đã dừng ngày 8/12/2026"))
