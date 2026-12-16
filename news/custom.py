@@ -1742,9 +1742,12 @@ def load_story(path, pictures=None):
                                                clip=clip, tone=tone, role=pick.get("role", ""), line=line, note=pick.get("note", "")))
                     continue
                 if entry["file"].endswith(".mp4"):   # a clip: cut to the picture box of the frame, around its focus
-                    from .render import W, box_height
+                    from .render import STAGE_4_3_H, W, box_height
+                    fh = box_height(release.style)
+                    if release.style == "edo" and float(entry.get("width") or 1920) >= float(entry.get("height") or 1080) * 0.95:
+                        fh = STAGE_4_3_H
                     footage = Footage(Path(pictures) / entry["file"], float(pick.get("start", 0.0)),
-                                      float(pick.get("seconds", 6.0)) + 0.6, W, box_height(release.style),
+                                      float(pick.get("seconds", 6.0)) + 0.6, W, fh,
                                       tuple(pick.get("focus", (0.5, 0.5))),
                                       None if tone == "color" else lambda picture, tone=tone: toned(picture, tone))
                     photos[index].append(Photo(footage.frame(len(footage.files) // 2), entry["page"],

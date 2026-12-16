@@ -686,6 +686,14 @@ IKIMONO_LABEL, IKIMONO_HOOK, IKIMONO_YELLOW, IKIMONO_RADIUS = 92, 76, "#ffd43b",
 # "meiga": the top of the label, the middle of the captions and of the hook, the gold of the keywords
 MEIGA_LABEL_Y, MEIGA_CAPTION_Y, MEIGA_HOOK_Y = 300, 1410, 1405
 MEIGA_GOLD = "#f2c14e"
+# Center-Stage 4:3 frames (16/12/2026, owner: "k nên ép hình ảnh phải full 9:16... rất hợp lí, đẹp hơn hẳn"):
+# "shoku" (K9), "jinja" (K10), "kagaku" (K2) and horizontal scenes of "edo" (K8 Smart Aspect) frame media inside an
+# uncovered 1080x820 (~4:3) center stage at y=442..1262; "kiroku" (K6) frames archival 4:3 WWII films/ships/aircraft
+# inside an exact 4:3 1080x810 stage at y=342..1152, keeping all titles and captions completely outside the picture.
+STAGE_4_3_TOP, STAGE_4_3_H = 442, 820
+STAGE_CAPTION_Y = 1476
+KIROKU_STAGE_TOP, KIROKU_STAGE_H = 342, 810
+KIROKU_STAGE_NOTE_Y, KIROKU_STAGE_LABEL_Y, KIROKU_STAGE_CAPTION_Y = 1162, 1336, 1555
 # "fushi": the orange of the keywords, the white page and the grey box of the cover; the band of the cover's picture
 # (its top and height); the middle of the captions and their size; the middle of a card's words; the seconds the cover
 # takes to go white at its end; the typeface (Noto Serif JP, the variable font, set at its heaviest weight)
@@ -710,6 +718,10 @@ def box_height(name):
         return 876
     if name == "okane":
         return 1350
+    if name in ("shoku", "jinja", "kagaku"):
+        return STAGE_4_3_H
+    if name == "kiroku":
+        return KIROKU_STAGE_H
     return BOXES.get(STYLES[name].layout, (PHOTO_TOP, PHOTO_HEIGHT))[1]
 
 
@@ -738,7 +750,9 @@ def caption_centre():
         return SQUARE_CAPTION_CENTRE
     if style.ikimono:
         return IKIMONO_CAPTION_Y
-    if style.meiga or style.kagaku:
+    if style.shoku or style.jinja or style.kagaku or style.edo:
+        return STAGE_CAPTION_Y
+    if style.meiga:
         return MEIGA_CAPTION_Y
     return {"story": 1590, "ink": 1614, "full": 1560, "band": 1590, "album": 1652, "magazine": 1622,
             "slide": 1392, "jidai": JIDAI_CAPTION_CENTRE, "goods": GOODS_CAPTION_Y, "kami": KAMI_CAPTION_Y,
@@ -824,11 +838,11 @@ def view(image, height, zoom, x, y):
     return image.resize((W, height), Image.Resampling.BICUBIC, box=(left, top, left + cw, top + ch))
 
 
-def pan_plan(size, across, along, centre, seconds):
+def pan_plan(size, across, along, centre, seconds, gentle=False):
     """Zoom, start and end (0 to 1 of the room) and length in pixels of a pan along one side of the picture.
     `size` is that side of the picture and `across` the same side of the frame; `along` is the scale that fills
     the frame. About 70 pixels a second around the focus point, kept inside the picture."""
-    if FX.get("gentle"):   # "fx": gentle (owner, 3/12/2026): a short pan that keeps nearly the whole picture
+    if gentle or FX.get("gentle"):   # "fx": gentle or 4:3 Center Stage: a short pan that keeps nearly the whole picture
         travel = clamp(40 * seconds, 120, 240)
         zoom = clamp((across + travel) / (size * along), 1.0, 1.12)
     else:
@@ -896,38 +910,40 @@ def named_photo(photo, t, name, seconds, height=PHOTO_HEIGHT, delay=0.0):
         size = {"push-in": small + (1 - small) * min(1, p), "pull-back": 1 - (1 - small) * min(1, p)}.get(name, 1.0)
         return whole_photo(photo.image, (size - 0.86) / 0.14, height)
     image = with_depth(photo, name, t if name in ("reveal", "punch-in") else p)
+    gentle_stage = (height in (STAGE_4_3_H, KIROKU_STAGE_H)
+                    and (style.shoku or style.jinja or style.kagaku or style.kiroku or style.edo))
     # at least 25 % closer or wider, so that even a 2-second picture is seen to move; 45 % at most
     # (owner, 19/11/2026: "nhiều ảnh trông như không chuyển động gì")
     gain = clamp(0.08 * seconds, 0.25, 0.45)
-    if FX.get("gentle"):   # "fx": gentle (owner, 3/12/2026, of a video whose pictures lost too much to the
-        # zoom: "mất ảnh nhiều quá"): about a tenth closer or wider, the picture still seen to move
-        gain = clamp(0.025 * seconds, 0.08, 0.12)
+    if gentle_stage or FX.get("gentle"):   # "fx": gentle or 4:3 Center Stage: subtle zoom preserving full subject edges
+        gain = clamp(0.025 * seconds, 0.08, 0.13)
     if name == "push-in":
         return view(image, height, 1.0 + gain * p, fx, fy)
     if name == "pull-back":
         return view(image, height, max(1.0, 1.02 + gain * (1 - p)), fx, fy)
     if name == "close-up":   # tight around the focus point, still moving closer
-        return view(image, height, CLOSE_UP + clamp(0.05 * seconds, 0.15, 0.35) * p, fx, fy)
+        return view(image, height, (1.28 if gentle_stage else CLOSE_UP) + clamp(0.05 * seconds, 0.10 if gentle_stage else 0.15, 0.22 if gentle_stage else 0.35) * p, fx, fy)
     if name == "reveal":
-        start, done = 1.0 + clamp(0.16 * seconds, 0.45, 0.8), 1 - (1 - min(1, t)) ** 2
+        start, done = 1.0 + clamp(0.16 * seconds, 0.24 if gentle_stage else 0.45, 0.40 if gentle_stage else 0.8), 1 - (1 - min(1, t)) ** 2
         return view(image, height, start - (start - 1.0) * done, fx, fy)
     if name == "punch-in":
         quick, now = min(0.35, seconds * 0.25), max(0.0, t * seconds - delay)
+        punch = 0.16 if gentle_stage else 0.26
         if now < quick:
-            return view(image, height, 1.0 + 0.26 * (1 - (1 - now / quick) ** 2), fx, fy)
-        return view(image, height, 1.26 + 0.012 * (now - quick), fx, fy)
+            return view(image, height, 1.0 + punch * (1 - (1 - now / quick) ** 2), fx, fy)
+        return view(image, height, 1.0 + punch + 0.012 * (now - quick), fx, fy)
     fill = max(W / image.width, height / image.height)
     if name in ("pan-right", "pan-left"):
-        zoom, first, last, _ = pan_plan(image.width, W, fill, fx, seconds)
+        zoom, first, last, _ = pan_plan(image.width, W, fill, fx, seconds, gentle=gentle_stage)
         if name == "pan-left":
             first, last = last, first
         return view(image, height, zoom, first + (last - first) * p, fy)
     if name in ("rise", "fall"):
-        zoom, first, last, _ = pan_plan(image.height, height, fill, fy, seconds)
+        zoom, first, last, _ = pan_plan(image.height, height, fill, fy, seconds, gentle=gentle_stage)
         if name == "rise":
             first, last = last, first
         return view(image, height, zoom, fx, first + (last - first) * p)
-    return view(image, height, 1.0 + clamp(0.03 * seconds, 0.08, 0.15) * p, fx, fy)   # hold: a slow drift, never frozen
+    return view(image, height, 1.0 + clamp(0.03 * seconds, 0.07, 0.13) * p, fx, fy)   # hold: a slow drift, never frozen
 
 
 def move_warning(photo, seconds=5.0, height=PHOTO_HEIGHT):
@@ -1643,7 +1659,7 @@ def uchu_tag(words):
 
 
 def uchu_label(words):
-    if style.meiga or style.kagaku:
+    if style.meiga or style.kagaku or style.shoku or style.jinja or style.edo:
         return meiga_label(words)
     return uchu_label_rows(words)
 
@@ -1672,14 +1688,14 @@ def mincho_font(size):
 @lru_cache(maxsize=64)
 def meiga_label(words):
     """"meiga" & specialized uncovered frames: what is before 「｜」 big at the top (1 or 2 rows, keywords highlighted),
-    what is after it small under it. Leaves the center of the photo 100% uncovered."""
+    what is after it small under it. Leaves the center stage 100% uncovered."""
     big, _, small = words.partition("｜")
     layer = Image.new("RGBA", (W, 460), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
     family = style.family if (style.kagaku or style.yasei or style.okane or style.shoku) else "Serif"
     mark = uchu_mark()
-    max_big = 76 if style.edo else (80 if style.jinja else (82 if style.shoku else (92 if family == "Sans" else 96)))
-    min_big = 52 if style.edo else (54 if (style.shoku or style.jinja) else 56)
+    max_big = 76 if style.edo else (78 if style.jinja else (80 if style.shoku else (88 if style.kagaku else (92 if family == "Sans" else 96))))
+    min_big = 52 if style.edo else (54 if (style.shoku or style.jinja or style.kagaku) else 56)
     rows, size = fit(big.strip(), 980, max_big, 2, smallest=min_big)
     face = (mincho_font(size) if (style.edo or style.jinja)
             else shoku_font(size) if style.shoku else face_of(family, size, True))
@@ -1687,9 +1703,9 @@ def meiga_label(words):
     y = 24
     for row in rows.splitlines():
         draw_marked_row(draw, y, row, face, "#ffffff", mark, stroke_w, "#050505")
-        y += size + (16 if (style.edo or style.shoku or style.jinja) else 20)
+        y += size + (14 if (style.edo or style.shoku or style.jinja or style.kagaku) else 20)
     if small.strip():
-        words_small, small_size = fit(small.strip(), 940, 42 if (style.edo or style.shoku or style.jinja) else 44, 1, smallest=30)
+        words_small, small_size = fit(small.strip(), 940, 42 if (style.edo or style.shoku or style.jinja or style.kagaku) else 44, 1, smallest=30)
         sub_colour = ("#7ef9ff" if style.kagaku else "#86efac" if style.yasei
                       else "#ffd166" if style.shoku else "#ffe08a" if style.jinja else "#ffe8a3" if style.okane
                       else "#f5d78e" if style.edo else "#f3d68e")
@@ -1703,8 +1719,15 @@ def meiga_label(words):
     shadow.putalpha(soft.point(lambda level: round(level * shadow_gain)))
     layer = Image.alpha_composite(shadow, layer)
     box = layer.getbbox() or (0, 0, 1, 1)
-    top_y = (MEIGA_LABEL_Y - 42 if style.edo else MEIGA_LABEL_Y - 34 if (style.shoku or style.jinja) else MEIGA_LABEL_Y - 24) + box[1]
-    return layer.crop(box), (box[0], top_y)
+    cropped = layer.crop(box)
+    if style.shoku or style.jinja or style.kagaku or style.edo:
+        max_h = 194
+        if cropped.height > max_h:
+            sc = max_h / cropped.height
+            cropped = cropped.resize((max(1, round(cropped.width * sc)), max_h), Image.Resampling.LANCZOS)
+        return cropped, ((W - cropped.width) // 2, 226)
+    top_y = MEIGA_LABEL_Y - 24 + box[1]
+    return cropped, (box[0], top_y)
 
 
 @lru_cache(maxsize=1)
@@ -1990,12 +2013,170 @@ def ikimono_plate(shot):
     return plate.convert("RGB")
 
 
+STAGE_PALETTES = {
+    "shoku":  ((17, 11, 7),  "#ffb703", "#78490a", 0.16),
+    "jinja":  ((12, 8, 6),   "#ffcf56", "#6e5118", 0.14),
+    "kagaku": ((3, 5, 12),   "#38bdf8", "#163854", 0.08),
+    "edo":    ((11, 8, 6),   "#d4a359", "#6b2016", 0.13),
+    "kiroku": ((8, 13, 23),  "#dcb86c", "#6f592c", 0.10),
+}
+_STAGE_BG_CACHE: dict[tuple[int, str], tuple[object, Image.Image]] = {}
+_STAGE_CONTAIN_BG_CACHE: dict[tuple[int, int], tuple[object, Image.Image]] = {}
+
+
+def kiroku_staged() -> bool:
+    """"kiroku" 4:3 Archival Stage (1080x810 at y=342..1152): preserves full horizontal warships, aircraft & 4:3 films."""
+    return style.kiroku and not kiroku_window()
+
+
+def edo_photo_is_horizontal(photo) -> bool:
+    """"edo" Smart Aspect: portrait ukiyo-e & 1080x1920 kiroku_zu maps stay full-bleed 9:16; horizontal prints/artifacts open 4:3 stage."""
+    if photo is None:
+        return False
+    if getattr(photo, "clip", None) is not None and photo.image.size == (W, H):
+        return False
+    w, h = photo.image.size
+    return w >= h * 0.95
+
+
+def stage_style_key() -> str:
+    if style.shoku:
+        return "shoku"
+    if style.jinja:
+        return "jinja"
+    if style.kagaku:
+        return "kagaku"
+    if style.kiroku:
+        return "kiroku"
+    return "edo"
+
+
+@lru_cache(maxsize=8)
+def stage_chrome(skey: str, stage_y: int, stage_h: int) -> tuple[Image.Image, Image.Image]:
+    """Cached soft drop-shadow behind the 4:3 stage and crisp top/bottom hairline rules."""
+    _, rule_col, inner_col, _ = STAGE_PALETTES[skey]
+    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rectangle((0, stage_y - 8, W, stage_y + stage_h + 14), fill=(0, 0, 0, 195))
+    sh = sh.filter(ImageFilter.GaussianBlur(16))
+
+    rules = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(rules)
+    d.rectangle((0, stage_y - 2, W, stage_y), fill=rule_col)
+    d.rectangle((0, stage_y + stage_h, W, stage_y + stage_h + 2), fill=rule_col)
+    if skey != "kiroku":
+        d.rectangle((0, stage_y + 3, W, stage_y + 4), fill=inner_col)
+        d.rectangle((0, stage_y + stage_h - 4, W, stage_y + stage_h - 3), fill=inner_col)
+    return sh, rules
+
+
+def stage_studio_backdrop(ref_img: Image.Image, skey: str, cacheable: bool = True) -> Image.Image:
+    """Rich dark broadcast studio canvas with subtle ambient glow from the scene's photo (+ starfield on kagaku)."""
+    key = (id(ref_img), skey)
+    if cacheable and key in _STAGE_BG_CACHE:
+        return _STAGE_BG_CACHE[key][1].copy()
+    base_rgb, _, _, amb = STAGE_PALETTES[skey]
+    base = Image.new("RGB", (W, H), base_rgb)
+    if amb > 0:
+        tiny = ref_img.convert("RGB").resize((54, 96), Image.Resampling.BILINEAR).filter(ImageFilter.GaussianBlur(6))
+        ambient = ImageEnhance.Brightness(tiny.resize((W, H), Image.Resampling.BICUBIC)).enhance(0.45)
+        base = Image.blend(base, ambient, amb)
+    if skey == "kagaku":
+        base = Image.blend(base, starfield(H).convert("RGB"), 0.35)
+    if cacheable:
+        if len(_STAGE_BG_CACHE) >= 24:
+            _STAGE_BG_CACHE.pop(next(iter(_STAGE_BG_CACHE)))
+        _STAGE_BG_CACHE[key] = (ref_img, base)
+    return base.copy()
+
+
+def stage_contain_shot(image: Image.Image, stage_h: int, position: float, cacheable: bool = True) -> Image.Image:
+    """Display a portrait or ultra-wide subject whole inside `(W, stage_h)` over a seamless blurred extension of itself."""
+    iw, ih = image.size
+    bkey = (id(image), stage_h)
+    if cacheable and bkey in _STAGE_CONTAIN_BG_CACHE:
+        bg_fill = _STAGE_CONTAIN_BG_CACHE[bkey][1].copy()
+    else:
+        cover_sc = max(W / max(1, iw), stage_h / max(1, ih))
+        cw, ch = max(W, round(iw * cover_sc)), max(stage_h, round(ih * cover_sc))
+        bg_fill = image.convert("RGB").resize((cw, ch), Image.Resampling.BILINEAR)
+        bx, by = (cw - W) // 2, (ch - stage_h) // 2
+        bg_fill = bg_fill.crop((bx, by, bx + W, by + stage_h)).filter(ImageFilter.GaussianBlur(22))
+        bg_fill = ImageEnhance.Brightness(ImageEnhance.Color(bg_fill).enhance(0.85)).enhance(0.62)
+        if cacheable:
+            if len(_STAGE_CONTAIN_BG_CACHE) >= 24:
+                _STAGE_CONTAIN_BG_CACHE.pop(next(iter(_STAGE_CONTAIN_BG_CACHE)))
+            _STAGE_CONTAIN_BG_CACHE[bkey] = (image, bg_fill)
+        bg_fill = bg_fill.copy()
+
+    sc = min(W / max(1, iw), stage_h / max(1, ih)) * (0.94 + 0.06 * clamp(position, 0.0, 1.0))
+    nw, nh = max(1, round(iw * sc)), max(1, round(ih * sc))
+    fg = image.convert("RGB").resize((nw, nh), Image.Resampling.BICUBIC)
+    ox, oy = (W - nw) // 2, (stage_h - nh) // 2
+    sh = Image.new("RGBA", (W, stage_h), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rectangle((ox - 6, oy, ox + nw + 6, oy + nh), fill=(0, 0, 0, 145))
+    sh = sh.filter(ImageFilter.GaussianBlur(12))
+    rgba = bg_fill.convert("RGBA")
+    rgba.alpha_composite(sh)
+    rgba.paste(fg, (ox, oy))
+    return rgba.convert("RGB")
+
+
+def center_stage_plate(stage_shot: Image.Image, photo=None) -> Image.Image:
+    """Compose a 1080x820 (~4:3) shot onto a 1080x1920 broadcast canvas for shoku, jinja, kagaku, or horizontal edo."""
+    if stage_shot.info.get("zu_exact"):
+        return nazo_grade(stage_shot)
+    skey = stage_style_key()
+    is_static = photo is not None and getattr(photo, "footage", None) is None and getattr(photo, "clip", None) is None
+    ref = photo.image if is_static else stage_shot
+    canvas = stage_studio_backdrop(ref, skey, cacheable=is_static).convert("RGBA")
+
+    shown = stage_shot.convert("RGB")
+    if shown.size != (W, STAGE_4_3_H):
+        shown = shown.resize((W, STAGE_4_3_H), Image.Resampling.BICUBIC)
+    if skey == "shoku":
+        shown = ImageEnhance.Color(ImageEnhance.Contrast(shown).enhance(1.06)).enhance(1.08)
+        shown = shown.filter(ImageFilter.UnsharpMask(radius=1.0, percent=85, threshold=3))
+    elif skey == "jinja":
+        shown = ImageEnhance.Color(ImageEnhance.Contrast(shown).enhance(1.05)).enhance(1.07)
+        shown = shown.filter(ImageFilter.UnsharpMask(radius=1.0, percent=82, threshold=3))
+    elif skey == "edo":
+        shown = ImageEnhance.Color(ImageEnhance.Contrast(shown).enhance(1.05)).enhance(1.04)
+    elif skey == "kagaku":
+        shown = ImageEnhance.Contrast(shown).enhance(1.04)
+
+    sh, rules = stage_chrome(skey, STAGE_4_3_TOP, STAGE_4_3_H)
+    canvas.alpha_composite(sh)
+    canvas.paste(shown, (0, STAGE_4_3_TOP))
+    canvas.alpha_composite(rules)
+    return canvas.convert("RGB")
+
+
+def kiroku_stage_plate(stage_shot: Image.Image, photo=None) -> Image.Image:
+    """Compose a 1080x810 (exact 4:3) archival shot onto Channel 6's deep-navy documentary canvas."""
+    if stage_shot.info.get("zu_exact"):
+        return stage_shot.convert("RGB")
+    is_static = photo is not None and getattr(photo, "footage", None) is None and getattr(photo, "clip", None) is None
+    ref = photo.image if is_static else stage_shot
+    canvas = stage_studio_backdrop(ref, "kiroku", cacheable=is_static).convert("RGBA")
+
+    shown = stage_shot.convert("RGB")
+    if shown.size != (W, KIROKU_STAGE_H):
+        shown = shown.resize((W, KIROKU_STAGE_H), Image.Resampling.BICUBIC)
+    shown = ImageEnhance.Color(ImageEnhance.Contrast(shown).enhance(1.06)).enhance(1.05)
+
+    sh, rules = stage_chrome("kiroku", KIROKU_STAGE_TOP, KIROKU_STAGE_H)
+    canvas.alpha_composite(sh)
+    canvas.paste(shown, (0, KIROKU_STAGE_TOP))
+    canvas.alpha_composite(rules)
+    return canvas.convert("RGB")
+
+
 def uchu_layout(beat, release, has_photo):
     """The "uchu" frame & specialized uncovered channel frames (kagaku, yasei, mukashi, okane, shoku, jinja, edo, meiga)."""
     parts = []
     specialized = style.kagaku or style.yasei or style.mukashi or style.okane or style.shoku or style.jinja or style.edo
     if release.kicker:
-        tag_y = 166 if (style.shoku or style.jinja) else UCHU_TAG_Y
+        tag_y = 134 if (style.shoku or style.jinja or style.kagaku or style.edo) else UCHU_TAG_Y
         parts.append(("fixed", uchu_tag(release.kicker), (0, tag_y), 0))
     if not has_photo:
         image = (ikimono_page() if style.ikimono else meiga_wall() if style.meiga else starfield(H)).copy()
@@ -2098,7 +2279,7 @@ def kiroku_era_top(draw, era):
 
 
 def use_kiroku_top(beats, release=None):
-    """"kiroku" with "fx": window (or fast 60s full-bleed kiroku without legacy masthead cover): persistent top question."""
+    """"kiroku" with "fx": window (or fast 60s kiroku without legacy masthead cover): persistent top question."""
     global KIROKU_TOP
     has_legacy_cover = bool(release and getattr(release, "masthead", ""))
     KIROKU_TOP = (beats[0].headline or "") if beats and (kiroku_window() or (style.kiroku and not has_legacy_cover)) else ""
@@ -2127,17 +2308,25 @@ def kiroku_top_veil():
 @lru_cache(maxsize=4)
 def kiroku_top_title(words, keywords):
     """The video's title at the top: crisp white bold Mincho (50–66px, thick 5px navy stroke), keywords in vivid red,
-    a gold rule under it, and a deep navy veil behind it in full-bleed mode."""
-    full_bleed = not kiroku_window()
-    h_layer = 430 if full_bleed else (KIROKU_WINDOW[1] - 6)
+    a gold rule under it."""
+    if kiroku_staged():
+        h_layer = KIROKU_STAGE_TOP - 4
+        full_bleed = False
+    elif kiroku_window():
+        h_layer = KIROKU_WINDOW[1] - 6
+        full_bleed = False
+    else:
+        h_layer = 430
+        full_bleed = True
     layer = Image.new("RGBA", (W, h_layer), (0, 0, 0, 0))
     if full_bleed:
         layer.alpha_composite(kiroku_top_veil())
     text_layer = Image.new("RGBA", (W, h_layer), (0, 0, 0, 0))
     draw = ImageDraw.Draw(text_layer)
-    words, size = fit(words, 996, 66, 2, smallest=50)
+    max_sz = 62 if kiroku_staged() else 66
+    words, size = fit(words, 996, max_sz, 2, smallest=48)
     face = mincho_font(size)
-    y = KIROKU_TOP_Y - 6
+    y = (164 if kiroku_staged() else KIROKU_TOP_Y - 6)
     for row in words.splitlines():
         draw_marked_row(draw, y, row, face, "#ffffff", "#ff4b3e", 5, KIROKU_NAVY)
         y += size + 14
@@ -2205,9 +2394,15 @@ def shadowed(layer, spread=8, strength=0.65, drop=5):
 
 def kiroku_era(draw, era):
     """The year of the scene in a small dark tag ruled in gold, at the top right."""
-    face = face_of("Serif", 38, True)
+    face = face_of("Serif", 34 if kiroku_staged() else 38, True)
     width = face.getlength(era)
     right, top = KIROKU_ERA
+    if kiroku_staged():
+        right, top = W - 28, KIROKU_STAGE_TOP + 14
+        box = (right - width - 36, top, right, top + 54)
+        draw.rectangle(box, fill=(*KIROKU_NAVY, 228), outline=KIROKU_GOLD, width=2)
+        draw.text(((box[0] + box[2]) / 2, top + 27), era, font=face, fill=KIROKU_GOLD, anchor="mm")
+        return
     if kiroku_window():   # in the window's top right corner (the video's title stands over the window)
         right, top = KIROKU_WINDOW[0] + KIROKU_WINDOW[2] - 18, KIROKU_WINDOW[1] + 18
     elif KIROKU_TOP:   # full-bleed 60s kiroku with persistent top title: sit cleanly below the title & gold rule
@@ -2221,14 +2416,17 @@ def kiroku_label(draw, words, size):
     """The scene's headline in a red label in the middle of the lower half."""
     rows = words.splitlines()
     face = mincho_font(size)
-    step = size + 16
+    gap = 14 if kiroku_staged() else 16
+    pad_v = 17 if kiroku_staged() else 20
+    step = size + gap
     width = max(face.getlength(row) for row in rows)
-    height = step * len(rows) - 16 + 40
-    top = (KIROKU_WINDOW_LABEL_Y if kiroku_window() else KIROKU_LABEL_Y) - height // 2
+    height = step * len(rows) - gap + pad_v * 2
+    centre_y = KIROKU_STAGE_LABEL_Y if kiroku_staged() else (KIROKU_WINDOW_LABEL_Y if kiroku_window() else KIROKU_LABEL_Y)
+    top = centre_y - height // 2
     draw.rectangle((W / 2 - width / 2 - 34, top, W / 2 + width / 2 + 34, top + height), fill=KIROKU_RED)
     draw.rectangle((W / 2 - width / 2 - 34, top, W / 2 + width / 2 + 34, top + height), outline="#e8a59a", width=2)
     for index, row in enumerate(rows):
-        draw.text((W / 2, top + 20 + index * step), row, font=face, fill="#ffffff", anchor="mt")
+        draw.text((W / 2, top + pad_v + index * step), row, font=face, fill="#ffffff", anchor="mt")
 
 
 @lru_cache(maxsize=64)
@@ -2439,7 +2637,8 @@ def kiroku_layout(beat, release, has_photo, first, photos=()):
         heads = kiroku_point_photos(beat.points, list(photos))
         parts += [("point", card, at, order) for order, (card, at) in enumerate(kiroku_points(beat.points, heads))]
     elif beat.headline and not first:
-        words, size = fit(beat.headline, 880, 60, 2, smallest=44)
+        words, size = fit(beat.headline, 920 if kiroku_staged() else 880, 48 if kiroku_staged() else 60, 2,
+                          smallest=38 if kiroku_staged() else 44)
         parts.append(piece("row", lambda d: kiroku_label(d, words, size), 1))
     return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), [part for part in parts if part]
 
@@ -2447,18 +2646,25 @@ def kiroku_layout(beat, release, has_photo, first, photos=()):
 def draw_kiroku_caption(image, caption, age=1.0):
     """"kiroku": the caption whole at once in a dark navy box, bold mincho, the story's keywords in gold."""
     rows = caption.splitlines()
-    face = font(KIROKU_CAPTION)
-    step = KIROKU_CAPTION + 22
+    cap_sz = 58 if kiroku_staged() else KIROKU_CAPTION
+    face = font(cap_sz)
+    step = cap_sz + (20 if kiroku_staged() else 22)
     width = max(face.getlength(row) for row in rows)
-    height = step * len(rows) - 22 + 44
+    height = step * len(rows) - (20 if kiroku_staged() else 22) + (38 if kiroku_staged() else 44)
     layer = Image.new("RGBA", (W, height), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
-    draw.rectangle((W / 2 - width / 2 - 36, 0, W / 2 + width / 2 + 36, height - 1), fill=(*KIROKU_NAVY, 205))
+    if not kiroku_staged():
+        draw.rectangle((W / 2 - width / 2 - 36, 0, W / 2 + width / 2 + 36, height - 1), fill=(*KIROKU_NAVY, 205))
+    stroke_w = 5 if kiroku_staged() else 0
     for index, row in enumerate(rows):
-        draw_marked_row(draw, 22 + index * step, row, face, "#ffffff", "#f0c766", 0, "#ffffff")
+        draw_marked_row(draw, (19 if kiroku_staged() else 22) + index * step, row, face, "#ffffff", "#f0c766",
+                        stroke_w, KIROKU_NAVY if kiroku_staged() else "#ffffff")
+    if kiroku_staged():
+        layer = shadowed(layer, spread=7, strength=0.80, drop=4)
     amount = ease(age / 0.15) if age < 0.15 else 1.0
     layer = faded(layer, amount) if amount < 1 else layer
-    image.paste(layer, (0, (KIROKU_WINDOW_CAPTION_Y if kiroku_window() else KIROKU_CAPTION_Y) - height // 2), layer)
+    cap_cy = KIROKU_STAGE_CAPTION_Y if kiroku_staged() else (KIROKU_WINDOW_CAPTION_Y if kiroku_window() else KIROKU_CAPTION_Y)
+    image.paste(layer, (0, cap_cy - height // 2), layer)
 
 
 def draw_kiroku_quote(image, line, age):
@@ -3431,8 +3637,10 @@ class Scene:
         self.summary = style.kiroku and bool(beat.points) and index > 0
         self.line_count, self.line_starts = len(beat.lines), None
         self.top, self.height = photo_box()
-        # "kiroku" with "fx": window: the pictures in the 1:1 window, but under the title card and in the summary
-        self.window = (kiroku_window() and not self.summary) or style.ikimono
+        # "kiroku" (4:3 stage or 1:1 window), "ikimono", "shoku", "jinja", "kagaku", and "edo" (Smart Aspect):
+        # framed() returns a finished 1080x1920 plate so crossfades and text zones stay 100% separated from the media.
+        self.window = (((kiroku_window() or kiroku_staged()) and not self.summary)
+                       or style.ikimono or style.shoku or style.jinja or style.kagaku or style.edo)
         self.fushi_card = None
         if style.fushi:
             if index == 0:   # the cover's picture in its band on the white page
@@ -3503,18 +3711,70 @@ class Scene:
             picture = Image.blend(previous, picture, ease(local * length / PHOTO_FADE))
         return picture, self.photos[number]
 
+    def stage_shot(self, number, local, length, stage_h):
+        """Render picture `number` into a `(W, stage_h)` (~4:3) Center Stage without cropping horizontal or portrait subjects."""
+        photo = self.photos[number]
+        if photo.footage:
+            frame = photo.footage.at(local * length, length + PHOTO_FADE)
+            if (style.kiroku or style.edo) and frame.size == (W, H):
+                frame = frame.copy()
+                frame.info["zu_exact"] = True
+                return frame
+            return view(frame, stage_h, 1.0 + 0.04 * clamp(local, 0.0, 1.25), 0.5, 0.5)
+        if photo.clip:
+            rate = min(1.0, photo.clip.length() / max(0.1, length + PHOTO_FADE))
+            cframe = clip_frame(photo, local * length * rate)
+            if (style.kiroku or style.edo) and cframe.size == (W, H):
+                cframe.info["zu_exact"] = True
+                return cframe
+            if style.kagaku and cframe.size == (W, H):
+                # 1080x1920 physics simulation clip: extract active diagram square (y=390..1460) into clean 4:3 stage
+                active = cframe.convert("RGB").crop((0, 390, W, 1460))
+                plate = Image.new("RGB", (W, stage_h), STAGE_PALETTES["kagaku"][0])
+                sc = min(W / active.width, stage_h / active.height)
+                nw, nh = max(1, round(active.width * sc)), max(1, round(active.height * sc))
+                plate.paste(active.resize((nw, nh), Image.Resampling.BICUBIC), ((W - nw) // 2, (stage_h - nh) // 2))
+                return plate
+            aspect = cframe.width / max(1, cframe.height)
+            if photo.fit == "contain" or aspect < 0.95 or aspect > 2.15:
+                pos = paced(clamp(local, 0.0, 1.0))
+                if photo.move == "pull-back":
+                    pos = 1.0 - pos
+                return stage_contain_shot(cframe, stage_h, pos, cacheable=False)
+            staged_photo = replace(photo, image=cframe, depth=False)
+            if staged_photo.move:
+                return named_photo(staged_photo, local, staged_photo.move, length, stage_h,
+                                   delay=0.0 if number else self.arrival)
+            return moving_photo(staged_photo, local, MOTIONS[(self.index + number) % len(MOTIONS)], stage_h)
+
+        aspect = photo.image.width / max(1, photo.image.height)
+        if photo.fit == "contain" or aspect < 0.95 or aspect > 2.15:
+            pos = paced(clamp(local, 0.0, 1.0))
+            if photo.move in ("pull-back", "reveal"):
+                pos = 1.0 - pos
+            return stage_contain_shot(photo.image, stage_h, pos, cacheable=True)
+        return self.shot(number, local, length, stage_h)
+
     def framed(self, number, local, length, moment):
-        """Picture `number` as the frame shows it. "kiroku" with "fx": window: the whole frame, the picture filling
-        it (graded) under the title card, else in the 1:1 window; as the title card goes, the picture moves from
-        the one into the other."""
+        """Picture `number` as the frame shows it (a full 1080x1920 plate when `self.window` is active)."""
         if not self.window:
             return self.shot(number, local, length)
         if style.ikimono:   # "ikimono": the picture in its 3:2 window over its blurred copy
             return ikimono_plate(self.shot(number, local, length, IKIMONO_SHOT))
+        photo = self.photos[number]
+        if style.edo:
+            if not edo_photo_is_horizontal(photo):
+                return nazo_grade(self.shot(number, local, length, H))
+            return center_stage_plate(self.stage_shot(number, local, length, STAGE_4_3_H), photo)
+        if style.shoku or style.jinja or style.kagaku:
+            return center_stage_plate(self.stage_shot(number, local, length, STAGE_4_3_H), photo)
         title = self.title_amount(moment)
         if title >= 1:
             return kiroku_grade(self.shot(number, local, length))
-        plate = kiroku_window_plate(self.shot(number, local, length, W))
+        if kiroku_staged():
+            plate = kiroku_stage_plate(self.stage_shot(number, local, length, KIROKU_STAGE_H), photo)
+        else:
+            plate = kiroku_window_plate(self.shot(number, local, length, W))
         if title > 0:
             plate = Image.blend(plate, kiroku_grade(self.shot(number, local, length)), title)
         return plate
@@ -3612,19 +3872,20 @@ class Scene:
                 self.draw_slide_extras(frame, moment)
             elif style.kiroku and self.summary:   # the summary: the picture out of focus behind the cards
                 frame.paste(kiroku_backdrop(picture), (0, self.top))
-            elif style.kiroku:   # the corners and the foot in navy (or the window: framed()), what the picture shows
+            elif style.kiroku:   # the corners and the foot in navy (or the window/stage: framed()), what the picture shows
                 frame.paste(picture if self.window else kiroku_grade(picture), (0, self.top))
                 if photo.note and title < 1:
                     art = kiroku_note(photo.note)   # (not under the title card of the first scene)
                     shown = min(ease((self.shown[1] - 0.15) / 0.4), 1 - title)
                     if shown > 0:
                         art = faded(art, shown) if shown < 1 else art
-                        note_y = KIROKU_WINDOW_NOTE_Y if self.window else KIROKU_NOTE_Y
-                        frame.paste(art, (40, note_y - 10 + round(10 * (1 - shown))), art)
+                        note_x = 18 if kiroku_staged() else 40
+                        note_y = KIROKU_STAGE_NOTE_Y if kiroku_staged() else (KIROKU_WINDOW_NOTE_Y if self.window else KIROKU_NOTE_Y)
+                        frame.paste(art, (note_x, note_y - 10 + round(10 * (1 - shown))), art)
             elif style.fushi:   # the drawn picture as it is (the cover's in its band)
                 frame.paste(fushi_grade(picture), (0, self.top))
-            elif style.layout == "nazo":   # the cinematic grade and the dark corners over every picture
-                frame.paste(nazo_grade(picture), (0, self.top))
+            elif style.layout == "nazo":   # the cinematic grade (or finished 4:3 Center-Stage plate when self.window is True)
+                frame.paste(picture if self.window else nazo_grade(picture), (0, self.top))
                 top_note = photo.note or (
                     self.beat.headline if (not self.beat.value and (style.kagaku or style.yasei or style.mukashi
                                                                     or style.okane or style.shoku or style.jinja
@@ -4339,12 +4600,15 @@ def draw_nazo_quote(image, line, age, hook):
         return draw_showa_hook(image, line)
     if style.countdown:   # a hook that is the first part of a sentence does not end on its comma
         line = line.rstrip("、")
-    framed = style.ikimono or style.meiga or style.kagaku   # the hook sits low (y=1405), leaving the center uncovered
-    words, size = fit(line, 1000, IKIMONO_HOOK if framed else 112, 3 if framed else 4, smallest=60)
+    center_staged = style.shoku or style.jinja or style.kagaku or style.edo
+    framed = style.ikimono or style.meiga or center_staged
+    max_hook = 64 if center_staged else (IKIMONO_HOOK if framed else 112)
+    min_hook = 48 if center_staged else 60
+    words, size = fit(line, 1000, max_hook, 3 if framed else 4, smallest=min_hook)
     rows = words.splitlines()
-    step = size + 26
-    middle = (IKIMONO_HOOK_Y if style.ikimono else MEIGA_HOOK_Y if (style.meiga or style.kagaku)
-              else H * (UCHU_HOOK if style.uchu else 0.47))
+    step = size + (20 if center_staged else 26)
+    middle = (STAGE_CAPTION_Y if center_staged else IKIMONO_HOOK_Y if style.ikimono
+              else MEIGA_HOOK_Y if style.meiga else H * (UCHU_HOOK if style.uchu else 0.47))
     y = round(middle - step * len(rows) / 2)
     sans_hook = style.drama or style.kagaku or style.yasei or style.okane or style.shoku
     face = (mincho_font(size) if (style.edo or style.jinja)
@@ -5050,15 +5314,26 @@ def stills(beats, release, photos, out):
         for number, photo in enumerate(photos[index], 1):
             hook = index == first and number == 1
             height = FUSHI_COVER_HEIGHT if style.fushi and index == 0 else photo_box()[1]   # "fushi": the cover's band
-            # "kiroku": the title card stays about 5 seconds, over the first two pictures at a picture every 2.5-3 s
-            titled = style.kiroku and index == first == 0 and number <= 2
+            # "kiroku": the legacy title card stays about 5 seconds over the first two pictures when masthead is set
+            titled = style.kiroku and bool(getattr(release, "masthead", "")) and index == first == 0 and number <= 2
             line = None
-            if kiroku_window() and not titled and not (beats[index].points and index):   # in the 1:1 window
+            check_photo = photo
+            if kiroku_staged() and not titled and not (beats[index].points and index):
+                height, line = KIROKU_STAGE_H, 1.01
+                if photo.image.width < photo.image.height * 0.95 or photo.image.width > photo.image.height * 2.15:
+                    check_photo = replace(photo, fit="contain")
+            elif kiroku_window() and not titled and not (beats[index].points and index):   # in the 1:1 window
                 height, line = W, KIROKU_WINDOW_LINE
             elif style.ikimono:   # in the 3:2 window
                 height, line = IKIMONO_SHOT, 1.0
-            for warning in [move_warning(photo, height=height), *(hook_warnings(photo) if hook else []),
-                            *face_warnings(photo, hook or titled, height=height, line=line)]:
+            elif style.shoku or style.jinja or style.kagaku or (style.edo and edo_photo_is_horizontal(photo)):
+                height, line = STAGE_4_3_H, 1.01
+                if photo.image.width < photo.image.height * 0.95 or photo.image.width > photo.image.height * 2.15:
+                    check_photo = replace(photo, fit="contain")
+            elif style.edo:
+                line = 1.01
+            for warning in [move_warning(check_photo, height=height), *(hook_warnings(photo) if hook else []),
+                            *face_warnings(check_photo, hook or titled, height=height, line=line)]:
                 if warning:
                     print(f"warning: scene {index + 1}, picture {number}: {warning}")
     if photos and faces.find(Image.new("RGB", (64, 64))) is None:
