@@ -83,20 +83,20 @@ Từ ngày **14/12/2026** (ưu tiên cao nhất, thắng mọi dòng lịch sử
    - **Giấu câu nói thật đắt nhất (`「…」`) cho đỉnh cao trào (`giây 23–40`)**, kèm **"Cú lật tầng 2" ở giây `38–46`** để giữ tỷ lệ xem hết bài (`Completion Rate`).
    - **Câu kết bắt buộc tả 1 khung hình / bức ảnh thật còn lưu lại (hoặc cảnh cụ thể X năm sau)**: Cấm tuyệt đối câu bình luận ca ngợi đạo lý của người dẫn truyện ở cuối bài.
 
-### Luật Riêng Kênh 4 (`style: "yasei"` — `4. Động vật & Sinh vật Biển sâu` / `news/yasei.py`, chốt 15/12/2026)
-1. **Công thức Kịch bản "Giọng Trầm Nghiêm Túc × Văn Nói Bình Dân + Cà Khịa Kansai (`ギャップ・ツッコミ`)" (`64–72 s`, `speed: 1.20–1.24`, `line_pause: 0.04`, `scene_pause: 0.08`)**:
-   - **Ngôn ngữ đời thường gần gũi (CẤM văn sách giáo khoa/NHK)**: Dùng chính giọng trầm `VOICEVOX:青山龍星` đọc từ vựng nói chuyện hàng ngày (`コイツら`, `デカい`, `めちゃ`, `ヤバい`, từ tượng thanh `ジタバタ`, `グルグル`, `スリスリ`, `ペロンと`).
-   - **Mạch 5 nhịp nối liền không nghỉ (`また` → `あと` → `そして`, 0% chia chương, 0% kết đạo lý)**:
+### Luật Riêng Kênh 4 (`style: "yasei"` — `4. Động vật & Sinh vật Biển sâu` / `news/yasei.py`, nâng cấp Cinema 16/12/2026)
+1. **Công thức Kịch bản "Giọng Trầm Nghiêm Túc × Văn Nói Bình Dân + Cà Khịa Kansai (`ギャップ・ツッコミ`)" (`64–72 s`, `speed: 1.20–1.24`, `line_pause: 0.05`, `scene_pause: 0.08`)**:
+   - **Ngôn ngữ đời thường gần gũi (CẤM văn sách giáo khoa/NHK, cấm `ご存じでしょうか`)**: Dùng chính giọng trầm `VOICEVOX:青山龍星` đọc từ vựng nói chuyện hàng ngày (`コイツら`, `デカい`, `めちゃ`, `ヤバい`, từ tượng thanh `ジタバタ`, `グルグル`, `スリスリ`, `ペロンと`).
+   - **Mạch 5 nhịp nối liền không nghỉ (`また` → `あと` → `そして`, 0% chia chương, 0% kết đạo lý, tối thiểu `>= 4` câu `"yellow": true`)**:
      1. **Hook `0.0 s` (`0–8s`)**: Hỏi thẳng vào hành động lạ trên clip đang chạy (*「なんで〇〇は〜ん？…と思うかもしれませんが、実はコイツら…」*) → Lật sự thật bằng câu chữ Vàng ở dưới.
      2. **Giải mã cơ chế đời thường + Câu cảm thán/cà khịa chữ Vàng**.
      3. **`また…`**: Chi tiết sinh tồn ngược đời / so sánh hài hước + Câu ví von chữ Vàng (`もはや〜やん`).
      4. **`あと…`**: Con số quy đổi đời thường cực dễ hình dung (vd quy ra người `60kg` mỗi ngày ăn `15kg` hải sản) + Câu cà khịa chữ Vàng.
-     5. **`そして…`**: Kỷ lục cực đoan hoặc sự thật chấn động tại Nhật Bản → **Chốt phụt bằng 1 câu đùa Kansai chữ Vàng (`"yellow": true`, vd `〜やろな`) rồi cắt ngay** để kích bình luận & xem lặp.
+     5. **`そして…`**: Kỷ lục cực đoan hoặc sự thật chấn động tại Nhật Bản → **Chốt phụt bằng 1 câu đùa Kansai chữ Vàng (`"yellow": true`, vd `〜やろな`) rồi cắt ngay** để kích bình luận & xem lặp (`yasei_problems` khóa bắt buộc câu cuối `"yellow": true`, đồng thời `narration()` tự cộng nhịp nghỉ hài `+0.25s` sau các câu Vàng giữa bài).
    - Không trùng với Kênh 2 (Vũ trụ) và không lặp 2 bài cũ Kênh 13 (`クマムシ` #208, `ウーパールーパー` #213). Nhạc nền mặc định: `music:file:stories/media/music/fluffing-a-duck.mp3` (`"volume": 0.22`).
-2. **Luật Hình ảnh VIDEO-FIRST & Bố cục Nền Đen – Video Giữa (`news/yasei.py`)**:
-   - **Nền đen tuyền `#000000` (`1080×1920`) + Khung Video `1080×876` (`5:4`, `y = 522..1398`) đặt gọn chính giữa**: Giữ nguyên độ nét gốc của video quay ngang `16:9` / `4:3` mà không bị phóng dọc vỡ hạt hay xén mất đầu/chân con vật; bỏ sạch tiêu đề tĩnh và bỏ logo rác góc dưới.
-   - **Tỷ lệ Video `85–95%+` & Hook `0.0 s` BẮT BUỘC 100% LÀ VIDEO**: Trước khi viết kịch bản bắt buộc quét kho `video:` (`Wikimedia Commons` / `video:noaa:...`) để chọn loài có sẵn `>= 8–12` clip đẹp; cắt nhanh `3.5–5.5 s/đoạn` kèm `zoom/pan nhẹ 1.00x → 1.05x` + chỉnh màu tươi nét chống quét trùng lặp; chỉ chỗ nào thật sự không có video mới chêm `1` tấm ảnh 4K.
-   - **Tung hứng Chữ Trắng Trên / Chữ Vàng Dưới (`MPLUSRounded1c-ExtraBold`, `58–62 px`)**: Chữ Trắng (`#ffffff`) nhảy liên tục từng cụm 2 dòng ngắn ở `y=416` (sát mép trên video); khi đọc đến câu `"yellow": true`, **chữ Trắng bên trên đứng yên giữ câu dẫn** trong khi **chữ Vàng tươi (`#ffe600`) bật lên ở `y=1506`** (sát mép dưới video).
+2. **Luật Hình ảnh CINEMA VIDEO-FIRST & Bố cục `1080×1020` (`news/yasei.py` + `news/find.py`)**:
+   - **Nền đen `#000000` (`1080×1920`) + Khung Video Cinema `1080×1020` (`y = 456..1476`, chiếm `53%` chiều cao màn hình) + viền mảnh tinh tế & hậu kỳ `Cinema Wildlife Grade`** (tự khử sương mờ kính bể cá, tăng sắc độ màu tự nhiên và `UnsharpMask` làm nét từng sợi lông/ánh mắt; bỏ sạch tiêu đề tĩnh và logo rác).
+   - **Nguồn Video 4K/FullHD (`1080p`, `CRF 21`) & Tỷ lệ Video `>= 80%` (`>= 14` cuts, Hook `0.0 s` 100% là Video cận mặt rõ chủ thể)**: Ưu tiên tìm qua **`video:pexels:<từ khóa>`** (quay ống tele xóa phông chuẩn BBC/NatGeo), **`video:noaa:<từ khóa>`** / **`video:ia:<từ khóa>`** (Public Domain HD) và `video:` Commons; **cấm cắt lặp 1 file video gốc quá 2 lần** (cấm xào đi xào lại clip chuồng thú bê tông mờ đục); chỉ chỗ nào cần cận mặt đặc biệt mà không có clip mới chêm `<= 20%` ảnh 4K sắc nét.
+   - **Tung hứng Chữ TV Show Nhật (`MPLUSRounded1c-ExtraBold`, khóa to đều `60–74 px`, viền đen dày `6px` + bóng đổ)**: Chữ Trắng (`#ffffff`) nhảy nhanh từng nhịp gọn `<= 12–13` chữ/dòng ở `y=330` và **tự động tô Xanh Ngọc `#3df5ff` / Đỏ `#ff5e5e` vào con số & từ khóa sốc**; khi đọc đến câu `"yellow": true`, chữ Trắng trên đứng yên giữ câu dẫn còn **chữ Vàng tươi (`#ffe600`) bật nảy `pop-in` (`0.12s`) ở `y=1600`**.
 
 ### Luật Riêng Kênh 5 (`style: "ura"` — `5. Quy luật ngầm Xã hội & Tiền bạc` / `社会の裏ルール`, chốt 15/12/2026)
 1. **Định vị Nội dung & Cấu trúc Kịch bản (`65–80 s`, `18–22 câu`, `speed: 1.18–1.24`, `line_pause: 0.08–0.10`)**:

@@ -97,7 +97,7 @@ STANDARD = (960, 1280, 1920)           # widths Commons serves freely (https://w
 SMALL = 330                            # the small version looked at for the ranking (a standard width too)
 MATCH_MIN, UNFIT_MIN = 0.18, 0.21      # CLIP: under MATCH_MIN the picture does not show the wish; see Clip.UNFIT
 MUSIC_KEEP, MUSIC_LIMIT = 4, 12_000_000
-VIDEO_KEEP, VIDEO_SECONDS, VIDEO_HEIGHT = 4, 42, 960   # clips kept by a video: search, their length and height
+VIDEO_KEEP, VIDEO_SECONDS, VIDEO_HEIGHT = 4, 42, 1080   # clips kept by a video: search, their length and height
 AUDIO = {"application/ogg": "ogg", "audio/ogg": "ogg", "audio/mpeg": "mp3", "audio/webm": "webm",
          "audio/x-flac": "flac", "audio/flac": "flac", "audio/wav": "wav", "audio/x-wav": "wav"}
 BROWSER = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
@@ -866,13 +866,91 @@ def video_cut(address, path, agent):
     subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-user_agent", agent, "-ss", f"{start:.2f}",
                     "-t", str(VIDEO_SECONDS), "-i", address, "-an",
                     "-vf", f"scale=-2:'min({VIDEO_HEIGHT},ih)',fps=30", "-c:v", "libx264", "-preset", "veryfast",
-                    "-crf", "24", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(path)],
+                    "-crf", "21", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(path)],
                    capture_output=True, timeout=600, check=True)
     return probe(path)
 
 
+def pexels_video_search(words):
+    """Pexels 4K / FullHD wildlife, ocean, food & nature B-roll (video:pexels:<words>, commercial-safe Pexels License)."""
+    api_key = os.environ.get("PEXELS_API_KEY", "").strip()
+    if not api_key:
+        print("  pexels: PEXELS_API_KEY not set; falling back to Internet Archive & Commons HD video", flush=True)
+        yield from ia_video_search(words)
+        yield from video_search(words)
+        return
+    url = "https://api.pexels.com/videos/search?" + urlencode({"query": words, "per_page": 16})
+    req = Request(url, headers={"Authorization": api_key, "User-Agent": BROWSER, "Accept": "application/json"})
+    with urlopen(req, timeout=25) as resp:
+        payload = json.loads(resp.read(4_000_000))
+    for vid in payload.get("videos") or []:
+        files = [vf for vf in (vid.get("video_files") or [])
+                 if str(vf.get("file_type", "")).lower() == "video/mp4" and vf.get("link")
+                 and int(vf.get("height") or 0) >= 540]
+        if not files:
+            continue
+        # Prefer native 1080p–1440p streams first (crisp & fast to download), else largest available MP4
+        hd_files = [vf for vf in files if 720 <= int(vf.get("height") or 0) <= 1440]
+        best = max(hd_files or files, key=lambda vf: (int(vf.get("height") or 0), int(vf.get("width") or 0)))
+        user = (vid.get("user") or {}).get("name") or "Pexels Creator"
+        page_url = vid.get("url") or f"https://www.pexels.com/video/{vid.get('id', '')}/"
+        slug = Path(urlsplit(page_url.rstrip("/")).path).name or f"pexels-{vid.get('id', '')}"
+        yield {
+            "title": slug[:140],
+            "page": page_url,
+            "url": best["link"],
+            "license": "Pexels License",
+            "license_url": "https://www.pexels.com/license/",
+            "artist": f"Pexels / {user}"[:120],
+            "description": f"Pexels HD video ({best.get('width')}x{best.get('height')}, {words})"[:240],
+        }
+
+
+def ia_video_search(words):
+    """Internet Archive Public Domain / CC-BY wildlife & ocean HD footage (video:ia:<words>, NOAA/USFWS/MBARI)."""
+    q = (f"({words}) AND mediatype:movies AND "
+         f"(licenseurl:*publicdomain* OR licenseurl:*zero* OR licenseurl:*by* OR collection:noaa* OR collection:usfws)")
+    url = "https://archive.org/advancedsearch.php?" + urlencode({
+        "q": q, "fl[]": ["identifier", "title", "creator", "licenseurl"], "rows": 12, "output": "json",
+    }, doseq=True)
+    try:
+        docs = ((json.loads(web_get(url, timeout=25)).get("response") or {}).get("docs")) or []
+    except Exception:
+        return
+    for doc in docs:
+        ident = (doc.get("identifier") or "").strip()
+        if not ident:
+            continue
+        try:
+            meta = json.loads(web_get(f"https://archive.org/metadata/{quote(ident)}", timeout=20))
+        except Exception:
+            continue
+        mp4s = [f for f in (meta.get("files") or [])
+                if str(f.get("name", "")).lower().endswith(".mp4")
+                and not str(f.get("name", "")).lower().endswith(".ia.mp4") or str(f.get("name", "")).lower().endswith(".mp4")]
+        mp4s = [f for f in (meta.get("files") or []) if str(f.get("name", "")).lower().endswith(".mp4")]
+        if not mp4s:
+            continue
+        best = max(mp4s, key=lambda f: int(f.get("height") or 0) if str(f.get("height", "")).isdigit() else 0)
+        fname = best["name"].lstrip("/")
+        creator = doc.get("creator")
+        if isinstance(creator, list):
+            creator = ", ".join(str(x) for x in creator)
+        lic_url = str(doc.get("licenseurl") or "")
+        lic = "Public domain" if ("publicdomain" in lic_url or "zero" in lic_url or not lic_url) else "CC BY"
+        yield {
+            "title": plain(str(doc.get("title") or ident))[:140],
+            "page": f"https://archive.org/details/{quote(ident)}",
+            "url": f"https://archive.org/download/{quote(ident)}/{quote(fname)}",
+            "license": lic,
+            "license_url": lic_url,
+            "artist": plain(str(creator or "Internet Archive / Public Domain"))[:120],
+            "description": plain(str(doc.get("title") or ""))[:240],
+        }
+
+
 def noaa_video_search(words):
-    """NOAA Ocean Exploration & Marine Sanctuaries Public Domain footage on Commons (video:noaa:<words>)."""
+    """NOAA Ocean Exploration & Marine Sanctuaries Public Domain footage on Commons & Internet Archive (video:noaa:<words>)."""
     seen = set()
     for prefix in ("NOAA", "Okeanos Explorer"):
         for entry in video_search(f"{prefix} {words}".strip()):
@@ -880,10 +958,15 @@ def noaa_video_search(words):
                 continue
             seen.add(entry["title"])
             yield entry
+    for entry in ia_video_search(f"NOAA {words}".strip()):
+        if entry["title"] in seen:
+            continue
+        seen.add(entry["title"])
+        yield entry
 
 
 def video_find(words, k, out):
-    """The clips of a video: search — Commons videos by words, or one video file by its address — saved as
+    """The clips of a video: search — Commons, Pexels 4K, NASA, NOAA, or Internet Archive — saved as
     <k>-<n>.mp4 (no sound). Moving pictures for a scene: a picture entry picks one with "start" and "seconds"."""
     import subprocess
     if re.match(r"https?://\S+$", words):
@@ -892,6 +975,10 @@ def video_find(words, k, out):
             raise Unusable(f"video: unsupported address {words}")
         candidates = [({"title": Path(parts.path).name, "page": words, "url": words, "license": "",
                         "license_url": "", "artist": site(words), "description": ""}, BROWSER)]
+    elif words.startswith("pexels:"):
+        candidates = [(entry, BROWSER) for entry in pexels_video_search(words[7:].strip())]
+    elif words.startswith("ia:"):
+        candidates = [(entry, BROWSER) for entry in ia_video_search(words[3:].strip())]
     elif words.startswith("nasa:"):
         candidates = [(entry, USER_AGENT) for entry in nasa_video_search(words[5:].strip())]
     elif words.startswith("noaa:"):

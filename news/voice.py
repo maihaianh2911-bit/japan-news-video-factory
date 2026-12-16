@@ -280,7 +280,7 @@ def fallback_spoken_times(text, query, duration):
 
 
 def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, exact=False, speaker_choice="",
-              warm=False, multi_voice=False):
+              warm=False, multi_voice=False, punchlines=()):
     """The voice of every line, one after the other, with `line_pause` seconds of silence after each line (a quote
     also gets one before it and a longer one after it) and `scene_pause` more at the end of each scene.
     `exact` ("fx": text): a caption starts when the voice reaches it, not at its share of the characters.
@@ -316,8 +316,9 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
                 output.writeframesraw(b"\x00\x00" * frames)
                 position += frames / rate
 
-        for beat in beats:
+        for b_idx, beat in enumerate(beats):
             start = position
+            b_punch = punchlines[b_idx] if b_idx < len(punchlines) else ()
             for index, line in enumerate(beat.lines):
                 speaker = line_voice_id(beat, index)
                 if index in beat.quotes and index:
@@ -358,7 +359,13 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
                             times = None
                 captions += line_captions(chunks, position, duration, times, exact)
                 position += duration
-                silence(line_pause * (1.6 if index in beat.quotes else 1.0))
-            silence(scene_pause)
+                is_last = (b_idx == len(beats) - 1 and index == len(beat.lines) - 1)
+                is_punch = index < len(b_punch) and bool(b_punch[index])
+                if is_punch and not is_last:
+                    silence(max(0.25, line_pause * 2.5))
+                elif not is_last:
+                    silence(line_pause * (1.6 if index in beat.quotes else 1.0))
+            if b_idx < len(beats) - 1 or not b_punch or not b_punch[-1]:
+                silence(scene_pause)
             intervals.append((start, position))
     return intervals, captions

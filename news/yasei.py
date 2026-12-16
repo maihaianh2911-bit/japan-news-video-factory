@@ -1,42 +1,75 @@
 """Channel 4 ("yasei"): Viral Japanese Animal & Deep-Sea Trivia Tsukkomi Renderer.
 
 Modeled 1:1 on top-performing Japanese animal trivia / Kansai-tsukkomi TikTok channels:
-- Pure `#000000` `1080x1920` (`9:16`) frame with a clean central `1080x876` (`5:4`, `y = 522..1398`) moving video window
-  so horizontal `16:9` / `4:3` wildlife & marine `.mp4` footage stays razor-sharp without vertical over-zoom or cut-off
-  heads/legs.
-- Video-First (`80–95%+` real moving `.mp4` clips, `0.0s` hook strictly moving video, rare still 4K photo fallback only
-  when no footage exists, e.g. a specific Guinness record archival shot) with subtle dynamic anti-duplicate lens drift
-  (`1.00x -> 1.055x`) and vivid natural color pop.
-- Rounded heavy Japanese Gothic (`MPLUSRounded1c-ExtraBold`, `60px`) in a 2-zone comedic layout:
-    * Top White (`#ffffff`, `y_center = 416`, right above `y = 522`): 1–2 short conversational rows changing every
-      ~1.8–2.5s in sync with `VOICEVOX:青山龍星`.
-    * Bottom Yellow (`#ffe600`, `y_center = 1506`, right below `y = 1398`): normally pure black; pops ONLY on twist
-      reveals and Kansai-flavored tsukkomi punchlines while Top White holds the setup phrase above the video.
+- Pure `#000000` `1080x1920` (`9:16`) frame with an expanded central `1080x1020` (`y = 456..1476`, ~53% of screen)
+  cinema moving-video window + crisp hairline border so horizontal `16:9` / `4:3` 4K wildlife & marine `.mp4` footage
+  fills the eye razor-sharp without vertical over-zoom or cut-off heads/legs.
+- Video-First (`80–95%+` real moving `.mp4` clips, `0.0s` hook strictly moving video, rare 4K photo fallback with
+  subtle 3D depth/camera motion) + Cinema Wildlife Dehaze & UnsharpMask clarity grading.
+- Rounded heavy Japanese TV-Variety Gothic (`MPLUSRounded1c-ExtraBold`, locked `62–74px`, `5px` outline + drop shadow)
+  in a 2-zone comedic layout:
+    * Top White (`#ffffff`, `y_center = 330`, right above `y = 456`): short 1–2 row conversational beats (`<= 12–13`
+      chars/row) with automatic Aqua-Cyan (`#3df5ff`) & Coral-Red (`#ff5e5e`) number/keyword highlights.
+    * Bottom Yellow (`#ffe600`, `y_center = 1600`, right below `y = 1476`): pops with a snappy `0.11s` bounce ONLY on
+      twist reveals and Kansai-flavored tsukkomi punchlines while Top White holds the setup phrase above the video.
 - Sharp cut ending on the final yellow punchline (no fade-to-black) for seamless TikTok loop replay.
 """
 from functools import lru_cache
 import math
 from pathlib import Path
+import re
 import subprocess
 
-from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageFont
+
+try:
+    import numpy as np
+except ImportError:
+    np = None
 
 W, H, FPS = 1080, 1920, 30
-WIN_W, WIN_H = 1080, 876
-WIN_TOP = 522
-WIN_BOT = WIN_TOP + WIN_H  # 1398
+WIN_W, WIN_H = 1080, 1020
+WIN_TOP = 456
+WIN_BOT = WIN_TOP + WIN_H  # 1476
 
-TOP_TEXT_Y = 416
-BOT_TEXT_Y = 1506
+TOP_TEXT_Y = 330
+BOT_TEXT_Y = 1600
 
 ROUNDED_FONT_PATH = Path(__file__).resolve().parent.parent / "fonts" / "MPLUSRounded1c-ExtraBold.ttf"
 MOVES = ("push", "pan_right", "pull", "pan_left", "push", "pan_up", "pan_down", "pull")
+MOVE_ALIASES = {
+    "push": "push",
+    "push-in": "push",
+    "close-up": "push",
+    "punch": "punch",
+    "punch-in": "punch",
+    "pull": "pull",
+    "pull-back": "pull",
+    "reveal": "pull",
+    "pan_right": "pan_right",
+    "pan-right": "pan_right",
+    "pan_left": "pan_left",
+    "pan-left": "pan_left",
+    "pan_up": "pan_up",
+    "rise": "pan_up",
+    "pan_down": "pan_down",
+    "fall": "pan_down",
+    "hold": "hold",
+}
 
 AUTO_YELLOW_HINTS = (
     "気持ちえぇ", "やろな", "せえへん", "美容室", "反則やわ", "動けないように",
     "されるがまま", "意外とキレイ", "たまらん", "エグすぎ", "無理ゲー",
 )
 NO_HEAD_CHARS = set("んンっッー〜！？、。」』）ゃゅょャュョぁぃぅぇぉァィゥェォ")
+
+# Inline TV-Variety highlight patterns for Top White setup captions
+RED_ACCENT_RE = re.compile(r"(命がけ|凍え死\w*|猛毒|絶滅\w*|即死|破産\w*|危険|禁止)")
+CYAN_ACCENT_RE = re.compile(
+    r"(実はコイツら|なんと|たった\d+[頭匹個本秒分%％]?|"
+    r"[約マイナス\-＋+]?\d[\d.,]*(?:億|万|千|百)?(?:分の\d+|本|頭|匹|個|倍|キロ|km|m|cm|mm|%|％|時間|分間|分|秒|年|歳|円|度|℃)?|"
+    r"「[^」]{1,14}」)"
+)
 
 
 def clamp(v: float, lo=0.0, hi=1.0) -> float:
@@ -50,6 +83,11 @@ def ease(v: float) -> float:
 
 def lerp(a: float, b: float, t: float) -> float:
     return a + (b - a) * t
+
+
+def _norm_move(name: str, fallback_idx: int) -> str:
+    key = (name or "").strip().lower()
+    return MOVE_ALIASES.get(key) or MOVES[fallback_idx % len(MOVES)]
 
 
 @lru_cache(maxsize=24)
@@ -66,8 +104,29 @@ def _clean_display_text(text: str) -> str:
     return "\n".join(lines)
 
 
+def _find_natural_split(flat: str) -> int:
+    """Find the most natural Japanese phrase boundary near the middle of `flat`."""
+    n = len(flat)
+    mid = n // 2
+    strong_breaks = "、」』）！？〜"
+    particle_breaks = "はがをにでとのもへや"
+    compound_pairs = {"もの", "ので", "のに", "かも", "とも", "とは", "には", "では"}
+    for chars in (strong_breaks, particle_breaks):
+        for off in range(min(8, mid)):
+            for cand in (mid + off, mid - off):
+                if (3 <= cand <= n - 3
+                        and flat[cand] not in NO_HEAD_CHARS
+                        and flat[cand - 1] in chars
+                        and flat[cand - 1:cand + 1] not in compound_pairs):
+                    return cand
+    best = mid
+    while best < n - 2 and flat[best] in NO_HEAD_CHARS:
+        best += 1
+    return best
+
+
 def _wrap_two_rows(text: str, max_chars_one: int = 10) -> tuple[str, ...]:
-    """Wrap a short spoken phrase chunk into 1 or 2 punchy balanced rows without splitting before ん/っ/ー."""
+    """Wrap a short spoken phrase chunk into 1 or 2 punchy balanced rows (`<= 12–13` chars/row)."""
     clean = _clean_display_text(text)
     if not clean:
         return ()
@@ -75,95 +134,164 @@ def _wrap_two_rows(text: str, max_chars_one: int = 10) -> tuple[str, ...]:
     n = len(flat)
     if n <= max_chars_one:
         return (flat,)
-    breaks = "、」』）！？〜はがをにでとのもへや"
-    mid = n // 2
-    best = None
-    for off in range(min(7, mid)):
-        for cand in (mid + off, mid - off):
-            if 3 <= cand <= n - 3 and flat[cand] not in NO_HEAD_CHARS and flat[cand - 1] in breaks:
-                best = cand
-                break
-        if best is not None:
-            break
-    if best is None:
-        best = mid
-        while best < n - 2 and flat[best] in NO_HEAD_CHARS:
-            best += 1
+    best = _find_natural_split(flat)
     r1, r2 = flat[:best].strip().rstrip("、"), flat[best:].strip()
     return (r1, r2) if r1 and r2 else (flat,)
 
 
-@lru_cache(maxsize=256)
-def _text_block(rows: tuple[str, ...], colour: str) -> Image.Image:
-    """Pre-render a big, punchy 1- or 2-row MPLUSRounded1c-ExtraBold caption block matching reference TV scale."""
+def _colorize_segments(row: str, base_colour: str, accent: bool) -> list[tuple[str, str]]:
+    """Split one row into `(substring, hex_colour)` segments for TV-variety number/keyword highlighting."""
+    if not accent:
+        return [(row, base_colour)]
+    spans = []
+    for m in RED_ACCENT_RE.finditer(row):
+        spans.append((m.start(), m.end(), "#ff5e5e"))
+    for m in CYAN_ACCENT_RE.finditer(row):
+        s, e = m.start(), m.end()
+        if not any(not (e <= rs or s >= re_) for rs, re_, _ in spans):
+            spans.append((s, e, "#3df5ff"))
+    if not spans:
+        return [(row, base_colour)]
+    spans.sort(key=lambda x: x[0])
+    out = []
+    cur = 0
+    for s, e, col in spans:
+        if s > cur:
+            out.append((row[cur:s], base_colour))
+        out.append((row[s:e], col))
+        cur = e
+    if cur < len(row):
+        out.append((row[cur:], base_colour))
+    return out
+
+
+@lru_cache(maxsize=512)
+def _text_block(rows: tuple[str, ...], colour: str, accent: bool = False) -> Image.Image:
+    """Pre-render a big, punchy 1- or 2-row MPLUSRounded1c-ExtraBold TV-Variety caption block (locked 60–74px)."""
     max_len = max((len(r) for r in rows), default=1)
-    size = 72 if max_len <= 10 else (68 if max_len <= 12 else (62 if max_len <= 14 else (56 if max_len <= 16 else 50)))
+    size = 74 if max_len <= 9 else (70 if max_len <= 11 else (65 if max_len <= 13 else 60))
     font = font_rounded(size)
-    while size > 40 and any(font.getlength(r) > 990 for r in rows):
+    while size > 52 and any(font.getlength(r) > 996 for r in rows):
         size -= 2
         font = font_rounded(size)
 
-    line_step = size + 16
-    block_h = line_step * len(rows) + 28
-    layer = Image.new("RGBA", (W, block_h), (0, 0, 0, 0))
-    draw = ImageDraw.Draw(layer)
-    cx = W // 2
-    y0 = 14 + size // 2
+    line_step = size + 18
+    block_h = line_step * len(rows) + 38
+    ink = Image.new("RGBA", (W, block_h), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(ink)
+    y0 = 18 + size // 2
     for idx, row in enumerate(rows):
         cy = y0 + idx * line_step
-        draw.text((cx, cy), row, font=font, fill=colour, anchor="mm",
-                  stroke_width=2, stroke_fill="#000000")
+        segs = _colorize_segments(row, colour, accent)
+        total_w = sum(font.getlength(txt) for txt, _ in segs)
+        x_cur = (W - total_w) / 2.0
+        # Pass 1: thick black outer stroke across full row so adjacent segments join seamlessly
+        for txt, _ in segs:
+            w_seg = font.getlength(txt)
+            draw.text((x_cur, cy), txt, font=font, fill="#000000", anchor="lm",
+                      stroke_width=6, stroke_fill="#000000")
+            x_cur += w_seg
+        # Pass 2: crisp coloured fill on top
+        x_cur = (W - total_w) / 2.0
+        for txt, seg_col in segs:
+            w_seg = font.getlength(txt)
+            draw.text((x_cur, cy), txt, font=font, fill=seg_col, anchor="lm",
+                      stroke_width=2, stroke_fill="#000000")
+            x_cur += w_seg
+
+    # Soft drop shadow for broadcast TV depth
+    alpha = ink.getchannel("A")
+    shadow_a = ImageChops.offset(alpha, 0, 5).filter(ImageFilter.GaussianBlur(4))
+    layer = Image.new("RGBA", (W, block_h), (0, 0, 0, 0))
+    shadow = Image.new("RGBA", (W, block_h), (0, 0, 0, 215))
+    layer.paste(shadow, (0, 0), shadow_a)
+    layer.alpha_composite(ink)
     return layer
 
 
-def _paint_yasei_texts(base_rgb: Image.Image, top_text: str, yellow_text: str) -> Image.Image:
+def _pop_scale(age: float) -> float:
+    """Snappy 0.12s TV-Variety pop-in bounce for Kansai yellow tsukkomi punchlines."""
+    if age < 0.0:
+        return 1.0
+    if age < 0.075:
+        return lerp(0.86, 1.05, ease(age / 0.075))
+    if age < 0.13:
+        return lerp(1.05, 1.00, ease((age - 0.075) / 0.055))
+    return 1.0
+
+
+def _paint_yasei_texts(base_rgb: Image.Image, top_text: str, yellow_text: str, yellow_age: float = 1.0) -> Image.Image:
     out = base_rgb
     if top_text:
         t_rows = _wrap_two_rows(top_text)
         if t_rows:
-            t_blk = _text_block(t_rows, "#ffffff")
+            t_blk = _text_block(t_rows, "#ffffff", accent=True)
             out.paste(t_blk, (0, TOP_TEXT_Y - t_blk.height // 2), t_blk)
     if yellow_text:
         y_rows = _wrap_two_rows(yellow_text)
         if y_rows:
-            y_blk = _text_block(y_rows, "#ffe600")
-            out.paste(y_blk, (0, BOT_TEXT_Y - y_blk.height // 2), y_blk)
+            y_blk = _text_block(y_rows, "#ffe600", accent=False)
+            sc = _pop_scale(yellow_age)
+            if abs(sc - 1.0) > 0.004:
+                nw, nh = max(1, round(y_blk.width * sc)), max(1, round(y_blk.height * sc))
+                scaled = y_blk.resize((nw, nh), Image.Resampling.BICUBIC)
+                out.paste(scaled, ((W - nw) // 2, BOT_TEXT_Y - nh // 2), scaled)
+            else:
+                out.paste(y_blk, (0, BOT_TEXT_Y - y_blk.height // 2), y_blk)
     return out
 
 
 def _grade_vivid(img: Image.Image) -> Image.Image:
-    return ImageEnhance.Color(ImageEnhance.Contrast(img).enhance(1.04)).enhance(1.06)
+    """Cinema Wildlife Dehaze & Clarity Grade: strips foggy aquarium haze, boosts natural colour & fur sharpness."""
+    out = img
+    if np is not None:
+        arr = np.asarray(out, dtype=np.float32)
+        # Gentle shadow dehaze (anchors murky aquarium gray fog without clipping specular water highlights)
+        lo = float(np.percentile(arr, 1.5))
+        hi = float(np.percentile(arr, 99.3))
+        if hi - lo > 35.0:
+            lift_lo = min(lo * 0.62, 22.0)
+            gain = min(1.16, 252.0 / max(120.0, hi - lift_lo))
+            arr = np.clip((arr - lift_lo) * gain, 0.0, 255.0)
+            out = Image.fromarray(arr.astype(np.uint8), mode="RGB")
+    out = ImageEnhance.Contrast(out).enhance(1.06)
+    out = ImageEnhance.Color(out).enhance(1.13)
+    return out.filter(ImageFilter.UnsharpMask(radius=1.35, percent=115, threshold=3))
 
 
 def _crop_window_motion(raw: Image.Image, fx: float, fy: float, fit_mode: str, move: str, u: float,
                         is_video: bool) -> Image.Image:
-    """Render one `1080x876` central window frame with subtle anti-duplicate camera drift."""
+    """Render one `1080x1020` central cinema window frame with smooth anti-duplicate camera motion."""
     t = ease(u)
     if fit_mode == "contain":
-        bg = raw.resize((WIN_W // 10, WIN_H // 10), Image.Resampling.BILINEAR).filter(ImageFilter.GaussianBlur(4))
-        bg = ImageEnhance.Brightness(bg.resize((WIN_W, WIN_H), Image.Resampling.BICUBIC)).enhance(0.36)
-        scale = min(WIN_W / max(1, raw.width), WIN_H / max(1, raw.height)) * lerp(0.97, 1.02, t)
+        bg = raw.resize((WIN_W // 10, WIN_H // 10), Image.Resampling.BILINEAR).filter(ImageFilter.GaussianBlur(5))
+        bg = ImageEnhance.Brightness(bg.resize((WIN_W, WIN_H), Image.Resampling.BICUBIC)).enhance(0.32)
+        scale = min(WIN_W / max(1, raw.width), WIN_H / max(1, raw.height)) * lerp(0.97, 1.025, t)
         nw, nh = max(1, round(raw.width * scale)), max(1, round(raw.height * scale))
         fg = _grade_vivid(raw.resize((nw, nh), Image.Resampling.BICUBIC))
         bg.paste(fg, ((WIN_W - nw) // 2, (WIN_H - nh) // 2))
         return bg
 
-    # Video clips already have 1.06x overscan from Footage; still photos get slightly larger Ken Burns room
-    z_hi = 1.05 if is_video else 1.09
-    pan_amt = 0.022 if is_video else 0.045
+    z_hi = 1.055 if is_video else 1.11
+    pan_amt = 0.024 if is_video else 0.048
     dx, dy = 0.0, 0.0
     if move == "push":
         zoom = lerp(1.00, z_hi, t)
+    elif move == "punch":
+        quick = clamp(u * 3.6)
+        zoom = lerp(1.00, z_hi + 0.04, quick * quick * (3.0 - 2.0 * quick))
     elif move == "pull":
         zoom = lerp(z_hi, 1.00, t)
     elif move == "pan_right":
-        zoom, dx = 1.035, lerp(-pan_amt, pan_amt, t)
+        zoom, dx = 1.038, lerp(-pan_amt, pan_amt, t)
     elif move == "pan_left":
-        zoom, dx = 1.035, lerp(pan_amt, -pan_amt, t)
+        zoom, dx = 1.038, lerp(pan_amt, -pan_amt, t)
     elif move == "pan_up":
-        zoom, dy = 1.035, lerp(pan_amt, -pan_amt, t)
+        zoom, dy = 1.038, lerp(pan_amt, -pan_amt, t)
     elif move == "pan_down":
-        zoom, dy = 1.035, lerp(-pan_amt, pan_amt, t)
+        zoom, dy = 1.038, lerp(-pan_amt, pan_amt, t)
+    elif move == "hold":
+        zoom = lerp(1.00, 1.028, t)
     else:
         zoom = lerp(1.00, z_hi, t)
 
@@ -192,6 +320,10 @@ def _render_yasei_frame(sh: dict, t_local: float, s_dur: float) -> Image.Image:
 
     canvas = Image.new("RGB", (W, H), (0, 0, 0))
     canvas.paste(win, (0, WIN_TOP))
+    # Subtle dark-silver cinema border lines separating dark deep-sea/night water cleanly from #000000 bars
+    draw = ImageDraw.Draw(canvas)
+    draw.line([(0, WIN_TOP - 1), (W, WIN_TOP - 1)], fill=(44, 50, 62), width=2)
+    draw.line([(0, WIN_BOT), (W, WIN_BOT)], fill=(44, 50, 62), width=2)
     return canvas
 
 
@@ -204,8 +336,34 @@ def _is_yellow_line(text: str, explicit_flag: bool, allow_auto: bool = True) -> 
     return any(h in t for h in AUTO_YELLOW_HINTS)
 
 
+def _expand_short_cues(captions, cap_is_yellow: dict):
+    """Split >23-char non-yellow spoken chunks into 2 crisp <=13-char beats so font size never drops below 60px."""
+    from .voice import Caption
+    cues = []
+    cue_yellow = {}
+    for c_i, cap in enumerate(captions):
+        is_yel = cap_is_yellow.get(c_i, False)
+        clean = _clean_display_text(cap.text).replace("\n", "")
+        if not is_yel and len(clean) > 23 and (cap.end - cap.start) >= 1.1:
+            sp = _find_natural_split(clean)
+            p1, p2 = clean[:sp].strip().rstrip("、"), clean[sp:].strip()
+            if len(p1) >= 4 and len(p2) >= 4:
+                mid_t = cap.start + (cap.end - cap.start) * (len(p1) / max(1, len(p1) + len(p2)))
+                idx0 = len(cues)
+                cues.append(Caption(cap.start, mid_t, p1, ()))
+                cue_yellow[idx0] = False
+                idx1 = len(cues)
+                cues.append(Caption(mid_t, cap.end, p2, ()))
+                cue_yellow[idx1] = False
+                continue
+        idx = len(cues)
+        cues.append(cap)
+        cue_yellow[idx] = is_yel
+    return cues, cue_yellow
+
+
 def _build_yasei_timeline(beats, release, photos, intervals, captions):
-    """Map every visual pick and VOICEVOX caption chunk to shots and (top_white, bottom_yellow) states."""
+    """Map every visual pick and VOICEVOX caption chunk to shots and `(top_white, bottom_yellow, yellow_start)` states."""
     from . import render as R
 
     extra = getattr(release, "extra", None) or {}
@@ -218,7 +376,7 @@ def _build_yasei_timeline(beats, release, photos, intervals, captions):
     cap_cursor = 0
     total_chunks = sum(len(R.caption_chunks(ln)) for b in beats for ln in b.lines)
 
-    cap_is_yellow = {}
+    raw_is_yellow = {}
     line_intervals_by_beat = []
 
     for b_idx, (beat, (s_start, s_end)) in enumerate(zip(beats, intervals)):
@@ -237,7 +395,7 @@ def _build_yasei_timeline(beats, release, photos, intervals, captions):
                 st = captions[cap_cursor].start
                 en = captions[cap_cursor + n_ch - 1].end
                 for c_i in range(cap_cursor, cap_cursor + n_ch):
-                    cap_is_yellow[c_i] = is_yel
+                    raw_is_yellow[c_i] = is_yel
                 cap_cursor += n_ch
             else:
                 dur = max(0.1, s_end - s_start)
@@ -247,15 +405,21 @@ def _build_yasei_timeline(beats, release, photos, intervals, captions):
             bt.append((st, en, is_yel))
         line_intervals_by_beat.append(bt)
 
-    # Precompute (top_white, bot_yellow) pair for every caption index
-    cap_pairs = []
+    cues, cue_yellow = _expand_short_cues(captions, raw_is_yellow)
+
+    # Precompute `(top_white, bot_yellow, yel_appear_time)` for every expanded cue
+    cap_states = []
     held_top = ""
-    for c_i, cap in enumerate(captions):
-        if cap_is_yellow.get(c_i, False) and held_top:
-            cap_pairs.append((held_top, cap.text))
+    active_yel_start = None
+    for c_i, cap in enumerate(cues):
+        if cue_yellow.get(c_i, False) and held_top:
+            if active_yel_start is None:
+                active_yel_start = cap.start
+            cap_states.append((held_top, cap.text, active_yel_start))
         else:
             held_top = cap.text
-            cap_pairs.append((cap.text, ""))
+            active_yel_start = None
+            cap_states.append((cap.text, "", 0.0))
 
     # Build continuous visual shot segments
     shots = []
@@ -277,7 +441,7 @@ def _build_yasei_timeline(beats, release, photos, intervals, captions):
             st = s_start if p_i == 0 else bt[ln_idx][0]
             fx, fy = ph.focus if getattr(ph, "focus", None) else (0.5, 0.5)
             fit_m = getattr(ph, "fit", "cover") or "cover"
-            mv = ph.move if (getattr(ph, "move", "") in MOVES) else MOVES[move_cursor % len(MOVES)]
+            mv = _norm_move(getattr(ph, "move", ""), move_cursor)
             shots.append({
                 "start": st,
                 "end": s_end,
@@ -294,14 +458,14 @@ def _build_yasei_timeline(beats, release, photos, intervals, captions):
     if shots:
         shots[0]["start"] = 0.0
         shots[-1]["end"] = intervals[-1][1]
-    return shots, cap_pairs
+    return shots, cues, cap_states
 
 
 def encode_yasei(beats, release, photos, demo, intervals, captions, wav, out):
     from .chiri import _audio_cmd
     from .clips import close_all as close_clips
 
-    shots, cap_pairs = _build_yasei_timeline(beats, release, photos, intervals, captions)
+    shots, cues, cap_states = _build_yasei_timeline(beats, release, photos, intervals, captions)
     if not shots:
         raise RuntimeError("yasei frame requires at least 1 video clip or photo")
 
@@ -309,8 +473,8 @@ def encode_yasei(beats, release, photos, demo, intervals, captions, wav, out):
     sh0 = shots[0]
     cov_bg = _render_yasei_frame(sh0, min(0.5, max(0.1, sh0["end"] - sh0["start"]) * 0.3),
                                  max(0.2, sh0["end"] - sh0["start"]))
-    c_top, c_yel = cap_pairs[0] if cap_pairs else (release.title, "")
-    cover = _paint_yasei_texts(cov_bg, c_top, c_yel)
+    c_top, c_yel, _ = cap_states[0] if cap_states else (release.title, "", 0.0)
+    cover = _paint_yasei_texts(cov_bg, c_top, c_yel, yellow_age=1.0)
     cover.save(out / "cover.jpg", quality=92)
 
     duration = intervals[-1][1]
@@ -326,24 +490,25 @@ def encode_yasei(beats, release, photos, demo, intervals, captions, wav, out):
                 moment = frame_index / FPS
                 while shot_idx + 1 < len(shots) and moment >= shots[shot_idx]["end"]:
                     shot_idx += 1
-                while cue + 1 < len(captions) and moment >= captions[cue].end:
+                while cue + 1 < len(cues) and moment >= cues[cue].end:
                     cue += 1
 
-                top_txt, yel_txt = "", ""
-                if cap_pairs:
-                    if cue and moment < captions[cue].start:
+                top_txt, yel_txt, yel_t0 = "", "", 0.0
+                if cap_states:
+                    if cue and moment < cues[cue].start:
                         shown = cue - 1
-                        if moment - captions[shown].end <= 0.28:
-                            top_txt, yel_txt = cap_pairs[shown]
-                    elif moment >= captions[cue].start - 0.03:
-                        top_txt, yel_txt = cap_pairs[cue]
+                        hold_limit = 0.48 if cap_states[shown][1] else 0.28
+                        if moment - cues[shown].end <= hold_limit:
+                            top_txt, yel_txt, yel_t0 = cap_states[shown]
+                    elif moment >= cues[cue].start - 0.03:
+                        top_txt, yel_txt, yel_t0 = cap_states[cue]
 
                 sh = shots[shot_idx]
                 s_dur = max(0.2, sh["end"] - sh["start"])
                 t_loc = max(0.0, moment - sh["start"])
                 frame = _render_yasei_frame(sh, t_loc, s_dur)
                 if top_txt or yel_txt:
-                    frame = _paint_yasei_texts(frame, top_txt, yel_txt)
+                    frame = _paint_yasei_texts(frame, top_txt, yel_txt, yellow_age=max(0.0, moment - yel_t0))
 
                 process.stdin.write(frame.tobytes())
                 frame_index += 1
@@ -361,29 +526,51 @@ def stills_yasei(beats, release, photos, out):
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
     fake_intervals = [(i * 10.0, (i + 1) * 10.0) for i in range(len(beats))]
-    shots, _ = _build_yasei_timeline(beats, release, photos, fake_intervals, [])
+    shots, _, _ = _build_yasei_timeline(beats, release, photos, fake_intervals, [])
 
     extra = getattr(release, "extra", None) or {}
     line_yellows = extra.get("line_yellows") or []
-    sample_pairs = []
+    sample_pairs_by_beat = []
     held = ""
     for b_i, b in enumerate(beats):
         b_yel = line_yellows[b_i] if b_i < len(line_yellows) else ()
+        b_pairs = []
         for l_i, ln in enumerate(b.lines):
             chunk = R.caption_chunks(ln)[0]
+            clean = _clean_display_text(chunk).replace("\n", "")
+            if len(clean) > 23:
+                chunk = clean[:_find_natural_split(clean)].strip().rstrip("、")
             is_y = _is_yellow_line(ln, l_i < len(b_yel) and bool(b_yel[l_i]))
             if is_y and held:
-                sample_pairs.append((held, chunk))
+                b_pairs.append((held, chunk))
             else:
                 held = chunk
-                sample_pairs.append((chunk, ""))
+                b_pairs.append((chunk, ""))
+        sample_pairs_by_beat.append(b_pairs)
+
+    # Pair each shot with its corresponding scene & line caption (showing yellow punchlines on the sheet!)
+    shot_labels = []
+    is_dict = isinstance(photos, dict)
+    p_cur = 0
+    for b_i, b in enumerate(beats):
+        b_photos = list(photos.get(b_i) or []) if is_dict else list((photos or [])[p_cur:p_cur + max(1, getattr(b, "pictures", 1))])
+        if not is_dict:
+            p_cur += max(1, getattr(b, "pictures", 1))
+        b_pairs = sample_pairs_by_beat[b_i] if b_i < len(sample_pairs_by_beat) else [("", "")]
+        for p_i, ph in enumerate(b_photos):
+            ln_idx = ph.line if (getattr(ph, "line", -1) >= 0 and ph.line < len(b_pairs)) else min(len(b_pairs) - 1, p_i)
+            # If the next line before the next shot is a yellow punchline, preview the yellow punchline pair on this tile!
+            pair = b_pairs[ln_idx]
+            if not pair[1] and ln_idx + 1 < len(b_pairs) and b_pairs[ln_idx + 1][1]:
+                pair = b_pairs[ln_idx + 1]
+            shot_labels.append(pair)
 
     tiles = []
     for idx, sh in enumerate(shots):
-        t_txt, y_txt = sample_pairs[min(len(sample_pairs) - 1, idx)] if sample_pairs else ("", "")
+        t_txt, y_txt = shot_labels[idx] if idx < len(shot_labels) else ("", "")
         s_dur = max(1.0, sh["end"] - sh["start"])
         bg = _render_yasei_frame(sh, min(1.0, s_dur * 0.4), s_dur)
-        frame = _paint_yasei_texts(bg, t_txt, y_txt)
+        frame = _paint_yasei_texts(bg, t_txt, y_txt, yellow_age=1.0)
         frame.save(out / f"shot-{idx + 1:02}.jpg", quality=88)
         tiles.append(frame.resize((405, 720), Image.Resampling.BICUBIC))
 
@@ -394,5 +581,5 @@ def stills_yasei(beats, release, photos, out):
         sheet.paste(tile, (10 + idx % columns * 415, 10 + idx // columns * 730))
     close_clips()
     sheet.save(out / "sheet.jpg", quality=86)
-    (out / "edits.md").write_text("# Khung Video giữa nền đen + Chữ Trắng trên / Vàng cà khịa dưới (khung yasei — Kênh 4)\n",
+    (out / "edits.md").write_text("# Khung Video Cinema 1080x1020 + Chữ Trắng/Cyan trên & Vàng nảy Kansai dưới (khung yasei — Kênh 4)\n",
                                   encoding="utf-8")

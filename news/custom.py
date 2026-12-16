@@ -483,6 +483,7 @@ def validate(data, name=None):
         problems += number_problems(data)
         problems += bad_kana_problems(data)
         problems += kagaku_problems(data)
+        problems += yasei_problems(data)
     return problems
 
 
@@ -546,6 +547,59 @@ def kagaku_problems(data):
         vid_count = sum(1 for p in all_picks if is_video_pick(p))
         if all_picks and vid_count / len(all_picks) < 0.55:
             problems.append(f'"kagaku" Option B requires >= 55% moving .mp4 clips (NASA + simulation clips), got {vid_count}/{len(all_picks)}')
+    return problems
+
+
+def yasei_problems(data):
+    """Channel 4 ('style': 'yasei') 4K wildlife & deep-sea Kansai-tsukkomi quality gates (from 16/12/2026)."""
+    if data.get("style") != "yasei":
+        return []
+    problems = []
+    scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
+    if not scenes:
+        return problems
+    first_lines = scenes[0].get("lines") or []
+    if first_lines:
+        l0 = first_lines[0]
+        l0_text = l0 if isinstance(l0, str) else (l0.get("text") or "")
+        for filler in KAGAKU_FILLER_HOOKS:
+            if filler in l0_text:
+                problems.append(f'scene 1, line 1: "yasei" bans textbook hook phrasing {filler!r} (open directly with conversational question/action)')
+    yellow_count = sum(
+        1 for sc in scenes for ln in (sc.get("lines") or [])
+        if isinstance(ln, dict) and (ln.get("yellow") or ln.get("strong"))
+    )
+    if yellow_count < 4:
+        problems.append(f'"yasei" requires at least 4 Kansai-tsukkomi punchlines ("yellow": true), got {yellow_count}')
+    last_lines = scenes[-1].get("lines") or []
+    if last_lines and not (isinstance(last_lines[-1], dict) and (last_lines[-1].get("yellow") or last_lines[-1].get("strong"))):
+        problems.append(f'scene {len(scenes)}, last line: "yasei" must end sharply on a "yellow": true Kansai punchline for TikTok loop replay')
+    if data.get("stage") == "render":
+        searches = data.get("searches") or []
+        all_picks = [p for sc in scenes for p in picks_of(sc)]
+        if len(all_picks) < 14:
+            problems.append(f'"yasei" at stage "render" requires at least 14 crisp visual cuts (<= 4.8s/cut), got {len(all_picks)}')
+
+        def is_video_pick(pick_obj):
+            m = PICK.match(pick_obj.get("pick", "")) if isinstance(pick_obj, dict) else None
+            if not m or int(m[1]) > len(searches):
+                return False
+            q = searches[int(m[1]) - 1].strip()
+            return q.startswith("video:") or q.endswith(".mp4")
+
+        if all_picks and not is_video_pick(all_picks[0]):
+            problems.append('scene 1, picture 1: "yasei" requires a moving .mp4 video at 0.0s (static image hook banned)')
+        vid_count = sum(1 for p in all_picks if is_video_pick(p))
+        if all_picks and vid_count / len(all_picks) < 0.80:
+            problems.append(f'"yasei" requires >= 80% moving .mp4 wildlife/ocean clips (video:pexels: / video:ia: / video:noaa:), got {vid_count}/{len(all_picks)}')
+        pick_counts = {}
+        for p in all_picks:
+            name = p.get("pick") if isinstance(p, dict) else None
+            if isinstance(name, str):
+                pick_counts[name] = pick_counts.get(name, 0) + 1
+        overused = [f"{k} ({n}x)" for k, n in pick_counts.items() if n > 2]
+        if overused:
+            problems.append(f'"yasei" bans slicing the same source video more than 2 times across a video (avoid repetitive zoo shots): {", ".join(overused)}')
     return problems
 
 

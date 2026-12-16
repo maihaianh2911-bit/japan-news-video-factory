@@ -138,6 +138,18 @@ def main():
          and any("ご存じでしょうか" in p for p in custom.kagaku_problems({"style": "kagaku", "scenes": [{"lines": [{"text": "月が離れていることをご存じでしょうか。", "quote": True}]}]}))
          and any("16 visual cuts" in p for p in custom.kagaku_problems({"style": "kagaku", "stage": "render", "searches": ["video:nasa:Moon"], "scenes": [{"photo": [{"pick": "1-1"}], "lines": [{"text": "もし月が落ちたら", "quote": True}]}]})),
          "kagaku_problems enforces 0.0s quote hook, bans museum filler hooks, and requires >= 16 rapid video-rich cuts"),
+        # Channel 4 Cinema yasei gates (yasei_problems & move/accent helpers)
+        (any("4 Kansai-tsukkomi" in p for p in custom.yasei_problems({"style": "yasei", "scenes": [{"lines": [{"text": "なんでラッコは手を繋ぐん？"}]}]}))
+         and any("end sharply" in p for p in custom.yasei_problems({"style": "yasei", "scenes": [{"lines": [{"text": "a", "yellow": True}, {"text": "b", "yellow": True}, {"text": "c", "yellow": True}, {"text": "d", "yellow": True}, {"text": "最後が白文字"}]}]}))
+         and any("more than 2 times" in p for p in custom.yasei_problems({
+             "style": "yasei", "stage": "render",
+             "searches": ["video:pexels:sea otter", "video:pexels:kelp forest"],
+             "scenes": [{
+                 "photo": [{"pick": "1-1"}, {"pick": "1-1"}, {"pick": "1-1"}] + [{"pick": "2-1"}] * 2 + [{"pick": f"1-{i}"} for i in range(2, 11)],
+                 "lines": [{"text": "なんで？"}, {"text": "1", "yellow": True}, {"text": "2", "yellow": True}, {"text": "3", "yellow": True}, {"text": "4", "yellow": True}],
+             }],
+         })),
+         "yasei_problems enforces >=4 yellow punchlines, yellow loop ending, >=14 cuts, >=80% video, and max 2 slices per source video"),
     ]
     failed = [what for passed, what in checks if not passed]
     for what in failed:

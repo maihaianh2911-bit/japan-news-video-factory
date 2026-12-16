@@ -148,8 +148,8 @@ jobs:
             fi
             # a search with a wish ("… => what the picture must show") is ranked: only then is the ranking installed
             if [[ "$STAGE" == "find" ]] && grep -q ' => ' "stories/$STORY.json"; then echo "rank=yes" >> "$GITHUB_OUTPUT"; fi
-            # a story with picture effects ("fx") or display-font frames (neon, chiri, edo) gets libraries and display fonts
-            if [[ "$STAGE" == "render" ]] && python -c "import json,sys; d=json.load(open(sys.argv[1], encoding='utf-8')); sys.exit(0 if any((d.get('fx') or {}).values()) or d.get('style') in ('neon','chiri','edo') else 1)" "stories/$STORY.json"; then echo "fx=yes" >> "$GITHUB_OUTPUT"; fi
+            # a story with picture effects ("fx") or display-font frames (neon, chiri, edo, yasei, okane, ura) gets libraries and display fonts
+            if [[ "$STAGE" == "render" ]] && python -c "import json,sys; d=json.load(open(sys.argv[1], encoding='utf-8')); sys.exit(0 if any((d.get('fx') or {}).values()) or d.get('style') in ('neon','chiri','edo','yasei','okane','ura') else 1)" "stories/$STORY.json"; then echo "fx=yes" >> "$GITHUB_OUTPUT"; fi
             if [[ "$STAGE" == "render" ]] && python -c "import json,sys; sys.exit(0 if json.load(open(sys.argv[1], encoding='utf-8')).get('style') == 'chiri' else 1)" "stories/$STORY.json"; then echo "chiri=yes" >> "$GITHUB_OUTPUT"; fi
           fi
           # the offline check draws the sample with every effect on (tools/fx_test.py)
@@ -218,7 +218,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: fonts
-          key: fonts-shippori-mincho-b1-extrabold-noto-serif-jp
+          key: fonts-shippori-noto-mplus-v2
       - name: Hiệu ứng hình (không bắt buộc)
         # Optional, nothing here stops the run: without the libraries or the model the pictures stay flat, without
         # the typeface the usual one is used (news/render.py warns), and the video is made all the same. Only the
@@ -229,9 +229,9 @@ jobs:
             || echo "::warning::không cài được thư viện cho hiệu ứng chiều sâu: ảnh sẽ phẳng như cũ"
           python -c "from news import depth; depth.session()" \
             || echo "::warning::không tải được mô hình chiều sâu: ảnh sẽ phẳng như cũ"
+          mkdir -p fonts
           FONT=fonts/ShipporiMinchoB1-ExtraBold.ttf
           if [[ ! -s "$FONT" ]]; then
-            mkdir -p fonts
             { curl -fsSL --retry 3 --max-time 120 -o "$FONT.part" \
                 https://raw.githubusercontent.com/google/fonts/main/ofl/shipporiminchob1/ShipporiMinchoB1-ExtraBold.ttf \
               && mv "$FONT.part" "$FONT"; } \
@@ -243,6 +243,20 @@ jobs:
                 "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserifjp/NotoSerifJP%5Bwght%5D.ttf" \
               && mv "$FONT.part" "$FONT"; } \
               || { rm -f "$FONT.part"; echo "::warning::không tải được phông chữ Noto Serif JP (khung fushi): dùng phông chữ thường"; }
+          fi
+          FONT=fonts/MPLUSRounded1c-ExtraBold.ttf   # the "yasei" frame of channel 4 (news/yasei.py)
+          if [[ ! -s "$FONT" ]]; then
+            { curl -fsSL --retry 3 --max-time 120 -o "$FONT.part" \
+                https://raw.githubusercontent.com/google/fonts/main/ofl/mplusrounded1c/MPLUSRounded1c-ExtraBold.ttf \
+              && mv "$FONT.part" "$FONT"; } \
+              || { rm -f "$FONT.part"; echo "::warning::không tải được phông chữ MPLUSRounded1c-ExtraBold: dùng phông chữ thường"; }
+          fi
+          FONT=fonts/MPLUS1p-Black.ttf   # the "okane" frame of channel 7 (news/okane.py)
+          if [[ ! -s "$FONT" ]]; then
+            { curl -fsSL --retry 3 --max-time 120 -o "$FONT.part" \
+                https://raw.githubusercontent.com/google/fonts/main/ofl/mplus1p/MPLUS1p-Black.ttf \
+              && mv "$FONT.part" "$FONT"; } \
+              || { rm -f "$FONT.part"; echo "::warning::không tải được phông chữ MPLUS1p-Black: dùng phông chữ thường"; }
           fi
       - name: Get the pictures already found for the story
         if: (matrix.mode == 'story' && steps.plan.outputs.stage != 'script') || matrix.mode == 'check'

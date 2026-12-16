@@ -138,6 +138,7 @@ def main():
             speaker_choice=getattr(release, "speaker", ""),
             warm=(release.style == "neon"),
             multi_voice=(release.style == "2ch"),
+            punchlines=((getattr(release, "extra", None) or {}).get("line_yellows") or ()) if release.style == "yasei" else (),
         )
         duration = intervals[-1][1]
         if duration > 90 and not args.story:
