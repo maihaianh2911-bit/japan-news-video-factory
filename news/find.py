@@ -871,10 +871,51 @@ def video_cut(address, path, agent):
     return probe(path)
 
 
+def pixabay_video_search(words):
+    """Pixabay 1080p/4K live-action wildlife, ocean, food & nature B-roll (video:pixabay:<words>, Content License)."""
+    api_key = os.environ.get("PIXABAY_API_KEY", "").strip()
+    if not api_key:
+        print("  pixabay: PIXABAY_API_KEY not set; falling back to Internet Archive & Commons HD video", flush=True)
+        yield from ia_video_search(words)
+        yield from video_search(words)
+        return
+    lang = "ja" if re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", words) else "en"
+    params = {"key": api_key, "q": words[:100], "lang": lang, "video_type": "film", "safesearch": "true", "per_page": 16}
+    url = "https://pixabay.com/api/videos/?" + urlencode(params)
+    req = Request(url, headers={"User-Agent": BROWSER, "Accept": "application/json"})
+    with urlopen(req, timeout=25) as resp:
+        payload = json.loads(resp.read(4_000_000))
+    for hit in payload.get("hits") or []:
+        vids = hit.get("videos") or {}
+        picked = None
+        for tier in ("large", "medium", "small"):
+            cand = vids.get(tier)
+            if isinstance(cand, dict) and cand.get("url") and int(cand.get("height") or 0) >= 540:
+                picked = cand
+                break
+        if not picked:
+            continue
+        user = hit.get("user") or "Pixabay Creator"
+        page_url = hit.get("pageURL") or f"https://pixabay.com/videos/id-{hit.get('id', '')}/"
+        tags = plain(str(hit.get("tags") or words))
+        yield {
+            "title": f"pixabay-{hit.get('id', '')} ({tags})"[:140],
+            "page": page_url,
+            "url": picked["url"],
+            "license": "Pixabay Content License",
+            "license_url": "https://pixabay.com/service/license-summary/",
+            "artist": f"Pixabay / {user}"[:120],
+            "description": f"Pixabay HD film ({picked.get('width')}x{picked.get('height')}, {tags})"[:240],
+        }
+
+
 def pexels_video_search(words):
     """Pexels 4K / FullHD wildlife, ocean, food & nature B-roll (video:pexels:<words>, commercial-safe Pexels License)."""
     api_key = os.environ.get("PEXELS_API_KEY", "").strip()
     if not api_key:
+        if os.environ.get("PIXABAY_API_KEY", "").strip():
+            yield from pixabay_video_search(words)
+            return
         print("  pexels: PEXELS_API_KEY not set; falling back to Internet Archive & Commons HD video", flush=True)
         yield from ia_video_search(words)
         yield from video_search(words)
@@ -925,9 +966,6 @@ def ia_video_search(words):
             meta = json.loads(web_get(f"https://archive.org/metadata/{quote(ident)}", timeout=20))
         except Exception:
             continue
-        mp4s = [f for f in (meta.get("files") or [])
-                if str(f.get("name", "")).lower().endswith(".mp4")
-                and not str(f.get("name", "")).lower().endswith(".ia.mp4") or str(f.get("name", "")).lower().endswith(".mp4")]
         mp4s = [f for f in (meta.get("files") or []) if str(f.get("name", "")).lower().endswith(".mp4")]
         if not mp4s:
             continue
@@ -966,7 +1004,7 @@ def noaa_video_search(words):
 
 
 def video_find(words, k, out):
-    """The clips of a video: search — Commons, Pexels 4K, NASA, NOAA, or Internet Archive — saved as
+    """The clips of a video: search — Commons, Pixabay/Pexels 4K, NASA, NOAA, or Internet Archive — saved as
     <k>-<n>.mp4 (no sound). Moving pictures for a scene: a picture entry picks one with "start" and "seconds"."""
     import subprocess
     if re.match(r"https?://\S+$", words):
@@ -975,6 +1013,8 @@ def video_find(words, k, out):
             raise Unusable(f"video: unsupported address {words}")
         candidates = [({"title": Path(parts.path).name, "page": words, "url": words, "license": "",
                         "license_url": "", "artist": site(words), "description": ""}, BROWSER)]
+    elif words.startswith("pixabay:"):
+        candidates = [(entry, BROWSER) for entry in pixabay_video_search(words[8:].strip())]
     elif words.startswith("pexels:"):
         candidates = [(entry, BROWSER) for entry in pexels_video_search(words[7:].strip())]
     elif words.startswith("ia:"):
