@@ -277,6 +277,46 @@ def main():
              ],
          }, extra_caption="朝食で気をつけたい食品4選 #健康 #食事 #雑学 #暮らし"),
          "shoku_problems enforces 食と健康の裏知識 seal, brand taboo in script+caption, 0.0s quote hook + moving B-roll, countdown 第1位, video: prefix, and >=45% video"),
+        # Channel 10 Shinto shrine & etiquette gates (style+seal lock & jinja_problems)
+        (stops(story("x", style="jinja"), 10, name="2026-12-16-x")
+         and stops(story("x", style="magazine", kicker="神社の作法"), 10, name="2026-12-16-x")
+         and not stops(story("x", style="jinja", kicker="神社の作法"), 10, name="2026-12-16-x")
+         and not stops(story("x", style="jinja", kicker="日本の禁忌"), 10, name="2026-12-16-x"),
+         "from 16/12/2026 onwards channel 10 locks strictly to style jinja + Shinto seal (神社の作法 / 日本の禁忌 / 神社の裏知識)"),
+        (any("神社の作法" in p for p in custom.jinja_problems({"style": "jinja", "scenes": [{"lines": [{"text": "神様に失礼なNG作法4選。", "quote": True}]}]}))
+         and any("quote" in p for p in custom.jinja_problems({"style": "jinja", "kicker": "神社の作法", "scenes": [{"lines": ["神様に失礼なNG作法4選。"]}]}))
+         and any("ちょうずや" in p for p in custom.jinja_problems({
+             "style": "jinja", "kicker": "神社の作法", "title": "神社参拝NG4選",
+             "scenes": [{"lines": [
+                 {"text": "神様に失礼になる神社参拝のNG作法4選。", "quote": True},
+                 {"text": "第1位、手水舎の柄杓に口をつけること。", "say": "だいいちい、てみずやのひしゃくにくちをつけること。"},
+             ]}],
+         }))
+         and any("第1位" in p for p in custom.jinja_problems({
+             "style": "jinja", "kicker": "神社の作法", "title": "神社参拝NG4選",
+             "scenes": [{"lines": [{"text": "神様に失礼になる神社参拝のNG作法4選。", "quote": True}, "1つ目は参道の真ん中を歩くことです。"]}],
+         }))
+         and any("satie" in p.lower() for p in custom.jinja_problems({
+             "style": "jinja", "kicker": "神社の作法", "title": "神社参拝NG4選",
+             "searches": ["music:file:stories/media/music/satie-gymnopedie-3.mp3"],
+             "music": {"pick": "1-1", "volume": 0.5},
+             "scenes": [{"lines": [{"text": "神様に失礼になる神社参拝のNG作法4選。", "quote": True}, "第1位は参道の真ん中を歩くことです。"]}],
+         }))
+         and any("moving .mp4 shrine B-roll clip at 0.0s" in p for p in custom.jinja_problems({
+             "style": "jinja", "kicker": "神社の作法", "stage": "render", "title": "神社参拝NG4選",
+             "searches": ["wiki:鳥居", "video:Shinto shrine"],
+             "scenes": [{"photo": [{"pick": "1-1"}] + [{"pick": "2-1"}] * 14, "lines": [{"text": "神様に失礼になる神社参拝のNG作法4選。", "quote": True}, "第1位は参道の真ん中を歩くことです。"]}],
+         }))
+         and not custom.jinja_problems({
+             "style": "jinja", "kicker": "神社の作法", "stage": "script", "title": "神社参拝NG4選",
+             "fx": {"enhance": True},
+             "scenes": [
+                 {"lines": [{"text": "神様に失礼になる神社参拝のNG作法4選。", "quote": True}]},
+                 {"lines": [{"text": "第4位は手水舎の柄杓に直接口をつけること、第1位はお願い事だけして帰ることです。",
+                             "say": "だいよんいはちょうずやのひしゃくにちょくせつくちをつけること、だいいちいはおねがいごとだけしてかえることです。"}]},
+             ],
+         }),
+         "jinja_problems enforces Shinto seal, 0.0s quote hook + moving B-roll, NHK readings (手水舎->ちょうずや), countdown 第1位, flute/non-Satie BGM, and >=40% video"),
     ])
     failed = [what for passed, what in checks if not passed]
     for what in failed:

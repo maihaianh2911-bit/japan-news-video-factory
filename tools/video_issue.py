@@ -101,6 +101,7 @@ MAKES = {
 SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1}, "令和の皇室": {1},
          "野生と深海の謎": {4}, "生き物の衝撃科学": {4}, "昭和の物語": {4},
          "社会の裏ルール": {5}, "昔ばなし裏録": {5}, "江戸秘録": {8},
+         "食と健康の裏知識": {9}, "神社の作法": {10}, "日本の禁忌": {10}, "神社の裏知識": {10},
          "夫婦の物語": {3, 4}, "家族の物語": {3, 4}, "昭和のスター": {3, 4}, "あの人の今": {3, 4}, "人物伝": {3, 4}}
 SEALED_CHANNELS = {1}   # channel 1 requires an Imperial seal; channels 2,4,5,6,7,8,9,10,12,13,14 each have dedicated FRAMES
 FRAMES = {"kagaku": {2}, "yasei": {4}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "okane": {7}, "bbs": {7}, "edo": {8},
@@ -239,6 +240,13 @@ def kind_problems(story, name, number, repo):
         if (story.get("kicker") or "").strip() != "食と健康の裏知識":
             hard.append((f'channel 9 requires "kicker": "食と健康の裏知識" (got {story.get("kicker")!r})',
                          f'kênh 9 bắt buộc gắn con dấu "kicker": "食と健康の裏知識" (hiện là {story.get("kicker")!r})'))
+    if number == 10 and story_date >= K1_MAGAZINE_FROM and not story.get("trial"):
+        if story.get("style") != "jinja":
+            hard.append((f'channel 10 requires "style": "jinja" (got {story.get("style")!r})',
+                         f'kênh 10 bắt buộc dùng khung "style": "jinja" (hiện là {story.get("style")!r})'))
+        if (story.get("kicker") or "").strip() not in ("神社の作法", "日本の禁忌", "神社の裏知識"):
+            hard.append((f'channel 10 requires "kicker" in 神社の作法 / 日本の禁忌 / 神社の裏知識 (got {story.get("kicker")!r})',
+                         f'kênh 10 bắt buộc gắn con dấu 神社の作法 / 日本の禁忌 / 神社の裏知識 (hiện là {story.get("kicker")!r})'))
     if story.get("channel") == "k10":
         hard.append(("it is a story of the British-royal engine (k10), a kind that stopped on 8/12/2026",
                      "đây là kịch bản của máy dựng Hoàng gia Anh (k10), dạng đã dừng ngày 8/12/2026"))

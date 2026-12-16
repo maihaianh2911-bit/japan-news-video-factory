@@ -489,6 +489,7 @@ def validate(data, name=None):
         problems += okane_problems(data)
         problems += edo_problems(data)
         problems += shoku_problems(data)
+        problems += jinja_problems(data)
         problems += chiri_problems(data)
     return problems
 
@@ -511,6 +512,22 @@ SHOKU_BRAND_TABOO = (
     "日清食品", "味の素", "キッコーマン", "ネスレ", "コカ・コーラ", "サントリー", "キリンビバレッジ", "アサヒ飲料",
 )
 SHOKU_SLOW_PREAMBLES = ("健康や手軽さのために", "健康のために毎朝食べているのに")
+JINJA_SEALS = {"神社の作法", "日本の禁忌", "神社の裏知識"}
+JINJA_SLOW_PREAMBLES = ("初詣やお参りで良かれと思って", "年末年始や初詣の前にぜひ", "お参りに行くときに知っておきたい")
+JINJA_NHK_READINGS = {
+    "手水舎": ("ちょうずや",),
+    "御札": ("おふだ",),
+    "お札": ("おふだ",),
+    "古札納所": ("こさつおさめしょ", "こさつのうしょ"),
+    "納札所": ("のうさつしょ", "おさめふだしょ"),
+    "御神体": ("ごしんたい",),
+    "祝詞": ("のりと",),
+    "注連縄": ("しめなわ",),
+    "お神酒": ("おみき",),
+    "御神酒": ("おみき", "ごしんしゅ"),
+    "大祓": ("おおはらえ",),
+    "玉串": ("たまぐし",),
+}
 FIGURE_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*(万円|億円|円|万人|千人|百人|人|年間|か年|年|歳|か月|ヶ月|カ月|時間|キロ|km|倍|%|％)")
 
 
@@ -1009,6 +1026,94 @@ def chiri_problems(data):
                     problems.append(f'scene {idx}: map layer "poly" {pname!r} not found in chiri.polygons ({sorted(polys)})')
         if scenes and map_count / len(scenes) < 0.60:
             problems.append(f'"chiri" requires >= 60% of scenes to carry live "map" views, got {map_count}/{len(scenes)}')
+    return problems
+
+
+def jinja_problems(data):
+    """Channel 10 ('style': 'jinja') Shinto shrine & Japanese etiquette quality gates (anti-0:02 drop-off, NHK readings & countdown)."""
+    if data.get("style") != "jinja":
+        return []
+    problems = []
+    kicker = (data.get("kicker") or "").strip()
+    if kicker not in JINJA_SEALS:
+        problems.append(f'"jinja" requires Shinto crimson seal "kicker" in {sorted(JINJA_SEALS)!r} (e.g. "神社の作法"), got {data.get("kicker")!r}')
+
+    fx = data.get("fx") if isinstance(data.get("fx"), dict) else {}
+    if fx.get("enhance") is False:
+        problems.append('"jinja" must not set "fx.enhance": false (keep vermilion torii, shrine architecture, and omamori crisp 4K)')
+
+    scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
+    if not scenes:
+        return problems
+
+    # 1. Scene 1 (0.0s): "quote": true, <= 46 chars, direct taboo shock (ban slow 2.5s preamble)
+    first_lines = scenes[0].get("lines") or []
+    l0_text = ""
+    if first_lines:
+        l0 = first_lines[0]
+        l0_text = (l0 if isinstance(l0, str) else (l0.get("text") or "")).replace("\n", "").strip()
+        if not (isinstance(l0, dict) and l0.get("quote")):
+            problems.append('scene 1, line 1: "jinja" requires "quote": true on the 0.0s hook line so Frame 0 displays the taboo hook')
+        for filler in KAGAKU_FILLER_HOOKS + JINJA_SLOW_PREAMBLES:
+            if filler in l0_text:
+                problems.append(f'scene 1, line 1: "jinja" bans slow 2.5s preamble {filler!r} (hit the taboo action/etiquette shock immediately)')
+        if len(l0_text) > 46:
+            problems.append(f'scene 1, line 1: "jinja" hook line is {len(l0_text)} chars (must be <= 46 chars so countdown starts by ~4.5s)')
+
+    # 2. NHK Shinto pronunciation gate & text accrual for countdown check
+    body_parts = []
+    for sc_i, sc in enumerate(scenes, 1):
+        for k in ("headline", "value", "evidence", "label"):
+            if isinstance(sc.get(k), str):
+                body_parts.append(sc[k])
+        for ln_i, ln in enumerate(sc.get("lines") or [], 1):
+            t_str = ln if isinstance(ln, str) else (ln.get("text") or "")
+            s_str = ln.get("say") if isinstance(ln, dict) and isinstance(ln.get("say"), str) else ""
+            body_parts.append(t_str)
+            for term, valid_readings in JINJA_NHK_READINGS.items():
+                if term in t_str:
+                    if not s_str or not any(r in s_str for r in valid_readings):
+                        problems.append(f'scene {sc_i}, line {ln_i}: "jinja" requires NHK Shinto reading {" / ".join(valid_readings)!r} '
+                                        f'in "say" whenever {term!r} appears in spoken text')
+
+    # 3. Countdown order (第4位/第3位 -> 第1位) for listicles (…選 / ランキング)
+    title_str = (data.get("title") or "") + " " + l0_text
+    if re.search(r"[2-9２-９]選|ランキング", title_str):
+        body_blob = " ".join(body_parts)
+        if "第1位" not in body_blob and "第１位" not in body_blob:
+            problems.append('"jinja" list videos (…選) must use countdown order (第4位/第3位 → 第1位, saving the #1 taboo for the end) instead of flat 1つ目..4つ目')
+
+    # 4. Ban funeral Satie piano (use traditional Japanese flute BGM) & catch broken "url:...mp4" searches
+    searches = data.get("searches") or []
+    for s_idx, q in enumerate(searches, 1):
+        if isinstance(q, str) and q.strip().startswith("url:") and q.strip().lower().endswith(".mp4"):
+            problems.append(f'searches[{s_idx}]: video URL must use "video:" prefix instead of "url:" ({q!r})')
+    music = data.get("music")
+    if isinstance(music, dict) and isinstance(music.get("pick"), str):
+        m = PICK.match(music["pick"])
+        if m and int(m[1]) <= len(searches):
+            mq = searches[int(m[1]) - 1].lower()
+            if "satie-gymnopedie" in mq or "satie-gnossienne" in mq:
+                problems.append('"jinja" bans melancholic Western Satie piano BGM on Shinto shrine videos (use traditional Japanese flute owner-flute-1-long.mp3)')
+
+    # 5. Render-stage 0.0s moving shrine B-roll + >=15 cuts + >=40% moving video share
+    if data.get("stage") == "render":
+        all_picks = [p for sc in scenes for p in picks_of(sc)]
+        if len(all_picks) < 15:
+            problems.append(f'"jinja" at stage "render" requires at least 15 rapid visual cuts (~3.8s/cut), got {len(all_picks)}')
+
+        def is_vid_pick(pick_obj):
+            m = PICK.match(pick_obj.get("pick", "")) if isinstance(pick_obj, dict) else None
+            if not m or int(m[1]) > len(searches):
+                return False
+            q = searches[int(m[1]) - 1].strip()
+            return q.startswith("video:") or (q.startswith("file:") and q.lower().endswith(".mp4"))
+
+        if all_picks and not is_vid_pick(all_picks[0]):
+            problems.append('scene 1, picture 1: "jinja" requires a moving .mp4 shrine B-roll clip at 0.0s (static photo hook banned)')
+        vid_count = sum(1 for p in all_picks if is_vid_pick(p))
+        if all_picks and vid_count / len(all_picks) < 0.40:
+            problems.append(f'"jinja" at stage "render" requires >= 40% moving .mp4 shrine B-roll clips, got {vid_count}/{len(all_picks)}')
     return problems
 
 

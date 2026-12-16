@@ -461,7 +461,8 @@ def phrases(value):
                 continue
             if parts and (piece[0] in NO_START or parts[-1][-1] in NO_END or piece.isspace()
                           or (NUMBER_END.search(parts[-1]) and NUMBER_TAIL.match(piece))
-                          or (MONTHS.search(parts[-1]) and piece.startswith("月"))):
+                          or (MONTHS.search(parts[-1]) and piece.startswith("月"))
+                          or (parts[-1].endswith("お願い") and piece.startswith("事"))):
                 parts[-1] += piece
             else:
                 parts.append(piece)
@@ -1476,7 +1477,13 @@ def nazo_grade(picture):
         graded = warm.convert("RGBA")
         graded.alpha_composite(edo_shade())
         return graded.convert("RGB")
-    if style.meiga:   # "meiga" / "mukashi" / "okane" / "jinja": full-bleed center uncovered, top/foot soft shade
+    if style.jinja:   # "jinja": vivid vermilion torii & cedar greens, 100% uncovered center, deep top/foot contrast for sky & white gravel
+        sacred = ImageEnhance.Color(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.05)).enhance(1.07)
+        sacred = sacred.filter(ImageFilter.UnsharpMask(radius=1.0, percent=88, threshold=3))
+        graded = sacred.convert("RGBA")
+        graded.alpha_composite(jinja_shade())
+        return graded.convert("RGB")
+    if style.meiga:   # "meiga" / "mukashi" / "okane": full-bleed center uncovered, top/foot soft shade
         graded = ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.03).convert("RGBA")
         graded.alpha_composite(meiga_shade())
         return graded.convert("RGB")
@@ -1619,15 +1626,18 @@ def uchu_whole(image, position, height):
 @lru_cache(maxsize=8)
 def uchu_tag(words):
     """The kicker in a channel-coloured seal at the top left."""
-    face = shoku_font(42) if style.shoku else (font(48) if style.edo else face_of(style.family, 48 if style.family == "Sans" else 50, True))
-    width = round(face.getlength(words)) + (56 if style.shoku else 64)
-    tall = 76 if style.shoku else 84
+    compact = style.shoku or style.jinja
+    face = (shoku_font(42) if style.shoku else mincho_font(44) if style.jinja
+            else mincho_font(48) if style.edo else face_of(style.family, 48 if style.family == "Sans" else 50, True))
+    width = round(face.getlength(words)) + (56 if compact else 64)
+    tall = 76 if compact else 84
     layer = Image.new("RGBA", (width, tall), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
     draw.rectangle((0, 0, width, tall - 1), fill=style.tag)
     if style.kagaku or style.yasei or style.mukashi or style.okane or style.shoku or style.jinja or style.edo:
-        draw.rectangle((width - 7, 0, width, tall - 1), fill=style.tag_text)
-    draw.text((28 if style.shoku else 30, tall // 2), words, font=face, fill=style.tag_text, anchor="lm")
+        edge_col = "#ffcf56" if style.jinja else style.tag_text
+        draw.rectangle((width - 7, 0, width, tall - 1), fill=edge_col)
+    draw.text((28 if compact else 30, tall // 2), words, font=face, fill=style.tag_text, anchor="lm")
     return layer
 
 
@@ -1648,6 +1658,17 @@ def shoku_font(size):
 
 
 @lru_cache(maxsize=64)
+def mincho_font(size):
+    """Heavy Shippori Mincho ExtraBold (ShipporiMinchoB1-ExtraBold) for Edo & Shinto shrine frames regardless of fx.face."""
+    env = os.environ.get("NEWS_DISPLAY_FONT") or ""
+    for candidate in ([env] if env else []) + ["fonts/ShipporiMinchoB1-ExtraBold.ttf"]:
+        p = Path(candidate) if Path(candidate).is_absolute() else Path(__file__).resolve().parent.parent / candidate
+        if p.exists():
+            return ImageFont.truetype(str(p), size)
+    return face_of("Serif", size, True)
+
+
+@lru_cache(maxsize=64)
 def meiga_label(words):
     """"meiga" & specialized uncovered frames: what is before 「｜」 big at the top (1 or 2 rows, keywords highlighted),
     what is after it small under it. Leaves the center of the photo 100% uncovered."""
@@ -1656,30 +1677,32 @@ def meiga_label(words):
     draw = ImageDraw.Draw(layer)
     family = style.family if (style.kagaku or style.yasei or style.okane or style.shoku) else "Serif"
     mark = uchu_mark()
-    max_big = 76 if style.edo else (82 if style.shoku else (92 if family == "Sans" else 96))
-    min_big = 52 if style.edo else (54 if style.shoku else 56)
+    max_big = 76 if style.edo else (80 if style.jinja else (82 if style.shoku else (92 if family == "Sans" else 96)))
+    min_big = 52 if style.edo else (54 if (style.shoku or style.jinja) else 56)
     rows, size = fit(big.strip(), 980, max_big, 2, smallest=min_big)
-    face = font(size) if style.edo else (shoku_font(size) if style.shoku else face_of(family, size, True))
-    stroke_w = 8 if style.shoku else (7 if (family == "Sans" or style.edo) else 6)
+    face = (mincho_font(size) if (style.edo or style.jinja)
+            else shoku_font(size) if style.shoku else face_of(family, size, True))
+    stroke_w = 8 if (style.shoku or style.jinja) else (7 if (family == "Sans" or style.edo) else 6)
     y = 24
     for row in rows.splitlines():
         draw_marked_row(draw, y, row, face, "#ffffff", mark, stroke_w, "#050505")
-        y += size + (16 if (style.edo or style.shoku) else 20)
+        y += size + (16 if (style.edo or style.shoku or style.jinja) else 20)
     if small.strip():
-        words_small, small_size = fit(small.strip(), 940, 42 if (style.edo or style.shoku) else 44, 1, smallest=30)
+        words_small, small_size = fit(small.strip(), 940, 42 if (style.edo or style.shoku or style.jinja) else 44, 1, smallest=30)
         sub_colour = ("#7ef9ff" if style.kagaku else "#86efac" if style.yasei
-                      else "#ffd166" if style.shoku else "#ffe8a3" if style.okane
+                      else "#ffd166" if style.shoku else "#ffe08a" if style.jinja else "#ffe8a3" if style.okane
                       else "#f5d78e" if style.edo else "#f3d68e")
-        sub_face = font(small_size) if style.edo else (shoku_font(small_size) if style.shoku else face_of(family, small_size, True))
-        draw_marked_row(draw, y + 6, words_small, sub_face, sub_colour, sub_colour, 6 if (style.edo or style.shoku) else 5,
-                        "#050505")
+        sub_face = (mincho_font(small_size) if (style.edo or style.jinja)
+                    else shoku_font(small_size) if style.shoku else face_of(family, small_size, True))
+        draw_marked_row(draw, y + 6, words_small, sub_face, sub_colour, sub_colour,
+                        6 if (style.edo or style.shoku or style.jinja) else 5, "#050505")
     soft = ImageChops.offset(layer.getchannel("A"), 0, 6).filter(ImageFilter.GaussianBlur(9))
     shadow = Image.new("RGBA", layer.size, (0, 0, 0, 0))
-    shadow_gain = 0.85 if (style.edo or style.shoku) else 0.6
+    shadow_gain = 0.85 if (style.edo or style.shoku or style.jinja) else 0.6
     shadow.putalpha(soft.point(lambda level: round(level * shadow_gain)))
     layer = Image.alpha_composite(shadow, layer)
     box = layer.getbbox() or (0, 0, 1, 1)
-    top_y = (MEIGA_LABEL_Y - 42 if style.edo else MEIGA_LABEL_Y - 34 if style.shoku else MEIGA_LABEL_Y - 24) + box[1]
+    top_y = (MEIGA_LABEL_Y - 42 if style.edo else MEIGA_LABEL_Y - 34 if (style.shoku or style.jinja) else MEIGA_LABEL_Y - 24) + box[1]
     return layer.crop(box), (box[0], top_y)
 
 
@@ -1695,6 +1718,35 @@ def meiga_wall():
     wall = small.resize((W, H), Image.Resampling.BICUBIC).filter(ImageFilter.GaussianBlur(10))
     grain = Image.effect_noise((W // 2, H // 2), 9).resize((W, H), Image.Resampling.BICUBIC)
     return Image.blend(wall, Image.merge("RGB", (grain, grain, grain)).point(lambda level: level // 6), 0.08)
+
+
+@lru_cache(maxsize=1)
+def jinja_shade():
+    """"jinja": C1-smooth warm dark cypress-wood top & bottom veil so Shippori Mincho vermilion-and-gold typography and
+    the 正しい作法 card stand razor-sharp even over bright shrine skies, white gravel, or white-wood torii gates while
+    keeping the central y = 485..1185 sacred architecture 100% uncovered."""
+    col = Image.new("L", (1, H), 0)
+    px = col.load()
+    for y in range(H):
+        if y <= 160:
+            a = 196
+        elif y < 485:
+            t = (y - 160) / 325.0
+            s = t * t * (3.0 - 2.0 * t)
+            a = round(196 * (1.0 - s))
+        elif y <= 1185:
+            a = 0
+        elif y < 1515:
+            t = (y - 1185) / 330.0
+            s = t * t * (3.0 - 2.0 * t)
+            a = round(214 * s)
+        else:
+            t = (y - 1515) / max(1.0, H - 1 - 1515)
+            a = 214 + round(14 * (t * t * (3.0 - 2.0 * t)))
+        px[0, y] = min(228, a)
+    shade = Image.new("RGBA", (W, H), (12, 8, 6, 255))
+    shade.putalpha(col.resize((W, H), Image.Resampling.BILINEAR))
+    return shade
 
 
 @lru_cache(maxsize=1)
@@ -1812,7 +1864,7 @@ def uchu_mark():
     if style.okane:
         return "#ffd54f"
     if style.jinja:
-        return "#ffd97d"
+        return "#ffcf56"
     if style.mukashi:
         return "#f3c969"
     return MEIGA_GOLD if style.meiga else UCHU_RED
@@ -1822,46 +1874,53 @@ def uchu_mark():
 def uchu_edge_ribbon(words):
     """Slim non-blocking bottom-edge summary/rule/ingredient ribbon (y=1726) for kagaku, yasei, mukashi, okane, shoku, jinja, edo."""
     clean = " ".join(words.splitlines()).strip()
-    if style.shoku:
-        badge_txt = "原材料チェック"
-        badge_face = shoku_font(28)
+    if style.shoku or style.jinja:
+        if style.jinja:
+            clean = re.sub(r"^(正しい作法|神社の作法|参拝の心得|年末年始の心得|作法|マナー)[：:]\s*", "", clean)
+            badge_txt, face_fn = "正しい作法", mincho_font
+            card_fill, outline_col, badge_fill = (15, 10, 8, 236), (255, 207, 86, 220), (184, 29, 19, 255)
+            row1_col, row2_col = "#fff8e7", "#ffe49e"
+        else:
+            badge_txt, face_fn = "原材料チェック", shoku_font
+            card_fill, outline_col, badge_fill = (16, 11, 8, 232), (255, 183, 3, 215), (196, 26, 26, 255)
+            row1_col, row2_col = "#fffbeb", "#ffe699"
+        badge_face = face_fn(28)
         badge_w = round(badge_face.getlength(badge_txt)) + 36
         body_room = 956 - badge_w - 40
         sz = 36
         rows = [clean]
-        while sz >= 30 and shoku_font(sz).getlength(clean) > body_room:
+        while sz >= 30 and face_fn(sz).getlength(clean) > body_room:
             sz -= 2
-        if shoku_font(sz).getlength(clean) > body_room:
+        if face_fn(sz).getlength(clean) > body_room:
             sz = 33
             mid = len(clean) // 2
-            cut = next((c for off in range(min(10, mid)) for c in (mid + off, mid - off)
-                        if 4 <= c <= len(clean) - 4 and clean[c - 1] in "、・：」＋はをがのにで"), mid)
+            cut = next((c for off in range(min(12, mid)) for c in (mid + off, mid - off)
+                        if 4 <= c <= len(clean) - 4 and clean[c - 1] in "、・：」＋はをがのにでへ"), mid)
             rows = [clean[:cut].strip(), clean[cut:].strip()]
-            while sz > 28 and any(shoku_font(sz).getlength(r) > body_room for r in rows):
+            while sz > 28 and any(face_fn(sz).getlength(r) > body_room for r in rows):
                 sz -= 1
-        body_face = shoku_font(sz)
+        body_face = face_fn(sz)
         max_rw = max(round(body_face.getlength(r)) for r in rows)
         pill_w = min(1008, badge_w + max_rw + 56)
         pill_h = 74 if len(rows) == 1 else (sz * 2 + 34)
         layer = Image.new("RGBA", (pill_w, pill_h), (0, 0, 0, 0))
         draw = ImageDraw.Draw(layer)
-        draw.rounded_rectangle((0, 0, pill_w - 1, pill_h - 1), 16, fill=(16, 11, 8, 232),
-                               outline=(255, 183, 3, 215), width=2)
-        draw.rounded_rectangle((10, 10, 10 + badge_w, pill_h - 11), 10, fill=(196, 26, 26, 255))
+        draw.rounded_rectangle((0, 0, pill_w - 1, pill_h - 1), 16, fill=card_fill, outline=outline_col, width=2)
+        draw.rounded_rectangle((10, 10, 10 + badge_w, pill_h - 11), 10, fill=badge_fill)
         draw.text((10 + badge_w // 2, pill_h // 2), badge_txt, font=badge_face, fill="#ffffff", anchor="mm")
         body_cx = 10 + badge_w + (pill_w - 10 - badge_w) // 2
         if len(rows) == 1:
-            draw.text((body_cx, pill_h // 2), rows[0], font=body_face, fill="#fffbeb", anchor="mm")
+            draw.text((body_cx, pill_h // 2), rows[0], font=body_face, fill=row1_col, anchor="mm")
         else:
             y0 = (pill_h - (sz * 2 + 8)) // 2 + sz // 2
-            draw.text((body_cx, y0), rows[0], font=body_face, fill="#fffbeb", anchor="mm")
-            draw.text((body_cx, y0 + sz + 8), rows[1], font=body_face, fill="#ffe699", anchor="mm")
+            draw.text((body_cx, y0), rows[0], font=body_face, fill=row1_col, anchor="mm")
+            draw.text((body_cx, y0 + sz + 8), rows[1], font=body_face, fill=row2_col, anchor="mm")
         top_y = 1718 if len(rows) == 1 else 1692
         return layer, ((W - pill_w) // 2, top_y)
     family = style.family if (style.kagaku or style.yasei or style.okane or style.shoku) else "Serif"
     fitted, size = fit(clean, 910, 36, 1, smallest=26)
     fitted = fitted.replace("\n", " ")
-    face = font(size) if style.edo else face_of(family, size, True)
+    face = mincho_font(size) if style.edo else face_of(family, size, True)
     text_w = min(920, round(face.getlength(fitted)))
     pill_w = min(1000, text_w + 68)
     pill_h = 66
@@ -1926,7 +1985,7 @@ def uchu_layout(beat, release, has_photo):
     parts = []
     specialized = style.kagaku or style.yasei or style.mukashi or style.okane or style.shoku or style.jinja or style.edo
     if release.kicker:
-        tag_y = 166 if style.shoku else UCHU_TAG_Y
+        tag_y = 166 if (style.shoku or style.jinja) else UCHU_TAG_Y
         parts.append(("fixed", uchu_tag(release.kicker), (0, tag_y), 0))
     if not has_photo:
         image = (ikimono_page() if style.ikimono else meiga_wall() if style.meiga else starfield(H)).copy()
@@ -1935,7 +1994,7 @@ def uchu_layout(beat, release, has_photo):
 
         def head(d):
             words, size = fit(chapter, 980, 140, 2, smallest=72)
-            face = face_of(family, size, True)
+            face = mincho_font(size) if (style.edo or style.jinja) else face_of(family, size, True)
             rows = words.splitlines()
             for index, row in enumerate(rows):
                 draw_marked_row(d, 760 + index * (size + 24) - (len(rows) - 1) * (size + 24) // 2, row, face,
@@ -1943,8 +2002,9 @@ def uchu_layout(beat, release, has_photo):
 
         def name(d):
             words, size = fit(beat.headline, 940, 60, 2, smallest=42)
+            n_face = mincho_font(size) if (style.edo or style.jinja) else face_of(family, size, True)
             for index, row in enumerate(words.splitlines()):
-                draw_marked_row(d, 960 + index * (size + 20), row, face_of(family, size, True), "#ffffff",
+                draw_marked_row(d, 960 + index * (size + 20), row, n_face, "#ffffff",
                                 uchu_mark(), 5, "#050505")
         parts.append(piece("row", head, 0))
         if beat.headline and beat.value:
@@ -1961,7 +2021,7 @@ def uchu_layout(beat, release, has_photo):
         parts.append(("row", art, at, 0))
     if specialized and beat.evidence:
         ribbon, ribbon_at = uchu_edge_ribbon(beat.evidence)
-        ribbon_kind = "fixed" if (style.shoku or style.edo) else "row"
+        ribbon_kind = "fixed" if (style.shoku or style.edo or style.jinja) else "row"
         parts.append((ribbon_kind, ribbon, ribbon_at, 0 if ribbon_kind == "fixed" else 1))
     return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), [part for part in parts if part]
 
@@ -4022,8 +4082,9 @@ def draw_plain_caption(image, caption, age=1.0):
         face, step, stroke, mark = face_of("Sans", SHOWA_CAPTION, True), SHOWA_CAPTION + 22, 9, SHOWA_YELLOW
     elif style.uchu:   # "uchu" & specialized uncovered frames: Sans for kagaku/yasei/okane/shoku, Serif for mukashi/jinja/edo
         fam = style.family if (style.kagaku or style.yasei or style.okane or style.shoku) else "Serif"
-        cap_face = font(UCHU_CAPTION) if style.edo else (shoku_font(UCHU_CAPTION) if style.shoku else face_of(fam, UCHU_CAPTION, True))
-        cap_stroke = 8 if style.shoku else (7 if (fam == "Sans" or style.edo) else 6)
+        cap_face = (mincho_font(UCHU_CAPTION) if (style.edo or style.jinja)
+                    else shoku_font(UCHU_CAPTION) if style.shoku else face_of(fam, UCHU_CAPTION, True))
+        cap_stroke = 8 if (style.shoku or style.jinja) else (7 if (fam == "Sans" or style.edo) else 6)
         face, step, stroke, mark = cap_face, UCHU_CAPTION + 22, cap_stroke, uchu_mark()
     else:
         face, step, stroke, mark = face_of("Serif", NAZO_CAPTION, True), NAZO_CAPTION + 22, 5, NAZO_ORANGE
@@ -4032,8 +4093,8 @@ def draw_plain_caption(image, caption, age=1.0):
     draw = ImageDraw.Draw(layer)
     for index, row in enumerate(rows):
         draw_marked_row(draw, 10 + step * index, row, face, "#ffffff", mark, stroke, "#050505")
-    if style.edo or style.shoku:
-        layer = shadowed(layer, spread=7, strength=0.80 if style.shoku else 0.78, drop=4)
+    if style.edo or style.shoku or style.jinja:
+        layer = shadowed(layer, spread=7, strength=0.80 if (style.shoku or style.jinja) else 0.78, drop=4)
     amount = ease(age / 0.18) if age < 0.18 else 1.0
     layer = faded(layer, amount) if amount < 1 else layer
     image.paste(layer, (0, caption_centre() - height // 2), layer)
@@ -4273,16 +4334,17 @@ def draw_nazo_quote(image, line, age, hook):
               else H * (UCHU_HOOK if style.uchu else 0.47))
     y = round(middle - step * len(rows) / 2)
     sans_hook = style.drama or style.kagaku or style.yasei or style.okane or style.shoku
-    face = font(size) if style.edo else (shoku_font(size) if style.shoku else face_of("Sans" if sans_hook else "Serif", size, True))
+    face = (mincho_font(size) if (style.edo or style.jinja)
+            else shoku_font(size) if style.shoku else face_of("Sans" if sans_hook else "Serif", size, True))
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
     mark_colour = SHOWA_RED if style.drama else uchu_mark() if style.uchu else NAZO_RED
-    stroke_w = 9 if (sans_hook or style.edo) else 8
+    stroke_w = 9 if (sans_hook or style.edo or style.jinja) else 8
     for index, row in enumerate(rows):
         draw_marked_row(draw, y + index * step, row, face, "#ffffff", mark_colour, stroke_w, "#050505")
     soft = ImageChops.offset(layer.getchannel("A"), 0, 6).filter(ImageFilter.GaussianBlur(9))
     shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    shadow.putalpha(soft.point(lambda level: round(level * (0.84 if (style.edo or style.shoku) else 0.6))))
+    shadow.putalpha(soft.point(lambda level: round(level * (0.84 if (style.edo or style.shoku or style.jinja) else 0.6))))
     image.paste(shadow, (0, 0), shadow)
     image.paste(layer, (0, 0), layer)
 
