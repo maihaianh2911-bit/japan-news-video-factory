@@ -481,12 +481,72 @@ def validate(data, name=None):
     if isinstance(data.get("date"), str) and data["date"] >= "2026-12-16" and not data.get("trial"):
         problems += k1_safety_problems(data)
         problems += number_problems(data)
+        problems += bad_kana_problems(data)
+        problems += kagaku_problems(data)
     return problems
 
 
 K1_SEALS = {"皇室の物語", "皇室の話題", "皇室秘話", "令和の皇室"}
 K1_TABOO = ("暗殺", "銃撃", "虐殺", "殺戮", "死体", "血まみれ", "焼けただれた", "処刑", "自決", "自殺", "洗脳")
+BAD_SAY_MORA = ("ドュ", "トュ", "テュ", "ヴュ")   # malformed foreign mora typos (e.g. エンケラドュス) that break VOICEVOX
+KAGAKU_FILLER_HOOKS = ("ご存じでしょうか", "ご存知でしょうか", "知っていますか", "ご存じですか")
 FIGURE_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*(万円|億円|円|万人|千人|百人|人|年間|か年|年|歳|か月|ヶ月|カ月|時間|キロ|km|倍|%|％)")
+
+
+def bad_kana_problems(data):
+    """Catch malformed kana combinations in 'say' fields that make VOICEVOX mispronounce foreign names."""
+    problems = []
+    for number, scene in enumerate(data.get("scenes") or [], 1):
+        if not isinstance(scene, dict):
+            continue
+        for index, line in enumerate(scene.get("lines") or [], 1):
+            say = line.get("say") if isinstance(line, dict) and isinstance(line.get("say"), str) else ""
+            for bad in BAD_SAY_MORA:
+                if bad in say:
+                    problems.append(f'scene {number}, line {index}: "say" contains invalid Japanese mora {bad!r} '
+                                    f'(use standard VOICEVOX katakana such as ドゥ/ドス/トゥ/チュ)')
+    return problems
+
+
+def kagaku_problems(data):
+    """Channel 2 Option B ('style': 'kagaku') high-retention survival simulation gates (from 16/12/2026)."""
+    if data.get("style") != "kagaku":
+        return []
+    problems = []
+    scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
+    if not scenes:
+        return problems
+    first_lines = scenes[0].get("lines") or []
+    if first_lines:
+        l0 = first_lines[0]
+        l0_text = l0 if isinstance(l0, str) else (l0.get("text") or "")
+        if not (isinstance(l0, dict) and l0.get("quote")):
+            problems.append('scene 1, line 1: "kagaku" requires "quote": true on the 0.0s hook line')
+        for filler in KAGAKU_FILLER_HOOKS:
+            if filler in l0_text:
+                problems.append(f'scene 1, line 1: "kagaku" bans textbook museum hook phrasing {filler!r} (open directly with the shock/twist)')
+    fx = data.get("fx")
+    if isinstance(fx, dict) and fx.get("enhance") is False:
+        problems.append('"kagaku" must not set "fx.enhance": false (keep sharp high-contrast visuals)')
+    if data.get("stage") == "render":
+        searches = data.get("searches") or []
+        all_picks = [p for sc in scenes for p in picks_of(sc)]
+        if len(all_picks) < 16:
+            problems.append(f'"kagaku" at stage "render" requires at least 16 visual cuts (~3.5s/cut max) for retention, got {len(all_picks)}')
+
+        def is_video_pick(pick_obj):
+            m = PICK.match(pick_obj.get("pick", "")) if isinstance(pick_obj, dict) else None
+            if not m or int(m[1]) > len(searches):
+                return False
+            q = searches[int(m[1]) - 1].strip()
+            return q.startswith("video:") or q.endswith(".mp4")
+
+        if all_picks and not is_video_pick(all_picks[0]):
+            problems.append('scene 1, picture 1: "kagaku" Option B requires a moving .mp4 video at 0.0s (static image hook banned)')
+        vid_count = sum(1 for p in all_picks if is_video_pick(p))
+        if all_picks and vid_count / len(all_picks) < 0.55:
+            problems.append(f'"kagaku" Option B requires >= 55% moving .mp4 clips (NASA + simulation clips), got {vid_count}/{len(all_picks)}')
+    return problems
 
 
 def k1_safety_problems(data, extra_text=""):

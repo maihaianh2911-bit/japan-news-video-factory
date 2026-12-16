@@ -1,0 +1,308 @@
+{
+  "title": "もし月が地球に落ちてきたら…衝突する前に空の上で砕け散る“衝撃の結末”",
+  "date": "2026-12-16",
+  "stage": "render",
+  "issue": 246,
+  "review": "19/19",
+  "style": "kagaku",
+  "kicker": "宇宙の衝撃科学",
+  "keywords": [
+    "粉々に引き裂かれ",
+    "10万キロ",
+    "高さ1000メートル",
+    "1日に2回",
+    "富士山",
+    "高度1万8000キロ",
+    "ロシュ限界",
+    "土星のような巨大な光の輪",
+    "本当の悪夢",
+    "隕石の雨",
+    "氷河期",
+    "毎年3.8センチ"
+  ],
+  "pace": {
+    "speed": 1.24,
+    "line_pause": 0.06,
+    "scene_pause": 0.14
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/satie-gnossienne-1.ogg",
+    "nasa:Full Moon LRO",
+    "nasa:Saturn rings Cassini",
+    "nasa:Apollo 11 Lunar Laser Ranging",
+    "nasa:Earthrise Apollo 8",
+    "video:nasa:Moon",
+    "video:nasa:volcano eruption",
+    "wiki:富士山",
+    "wiki:東京湾",
+    "file:stories/media/2026-12-16-tsuki-rakka-roche/01_hook_tokyo_moon.mp4",
+    "file:stories/media/2026-12-16-tsuki-rakka-roche/02_hook_midair_crack.mp4",
+    "file:stories/media/2026-12-16-tsuki-rakka-roche/03_moon_4x_compare.mp4",
+    "file:stories/media/2026-12-16-tsuki-rakka-roche/04_tsunami_1000m_tokyo.mp4",
+    "file:stories/media/2026-12-16-tsuki-rakka-roche/05_crust_magma_flex.mp4",
+    "file:stories/media/2026-12-16-tsuki-rakka-roche/06_roche_himawari_radar.mp4",
+    "file:stories/media/2026-12-16-tsuki-rakka-roche/07_roche_shatter.mp4",
+    "file:stories/media/2026-12-16-tsuki-rakka-roche/08_earth_saturn_ring.mp4",
+    "file:stories/media/2026-12-16-tsuki-rakka-roche/09_tokyo_ring_sky.mp4",
+    "file:stories/media/2026-12-16-tsuki-rakka-roche/10_meteor_rain_ring.mp4",
+    "file:stories/media/2026-12-16-tsuki-rakka-roche/11_earth_ice_age.mp4",
+    "file:stories/media/2026-12-16-tsuki-rakka-roche/12_laser_38mm_recede.mp4"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.65
+  },
+  "scenes": [
+    {
+      "label": "衝撃の結末",
+      "value": "もし月が落下したら",
+      "headline": "地面にぶつかる前に起きる異変",
+      "evidence": "現在の月までの距離：約38万km（新幹線で約60日分）",
+      "why": "0.0sは東京タワー背後に迫る超巨大月の動画で即座に状況を提示し、3秒目で衝突前に空中崩壊する月のシミュレーションへ切り替える",
+      "photo": [
+        {
+          "pick": "10-1",
+          "line": 0,
+          "move": "hold"
+        },
+        {
+          "pick": "11-1",
+          "line": 1,
+          "fit": "contain",
+          "move": "hold"
+        }
+      ],
+      "lines": [
+        {
+          "text": "もし今、夜空の月が地球に向かって落ちてきたら——。",
+          "say": "もし今、夜空の月が地球に向かって落ちてきたら——。",
+          "quote": true
+        },
+        {
+          "text": "実は地面にぶつかる前に、月は空の上で粉々に引き裂かれます。",
+          "say": "実は地面にぶつかる前に、月は空の上でこなごなに引き裂かれます。"
+        }
+      ]
+    },
+    {
+      "label": "1000mの大津波",
+      "value": "高さ1000mの大津波",
+      "headline": "1日に2回、東京湾が飲み込まれる",
+      "evidence": "距離10万km到達時：月の潮汐力は現在の約55倍に急増",
+      "cut": "fade",
+      "why": "現在の月と10万km接近時の4倍サイズ比較動画から、ISS撮影の東京湾夜景、東京タワー333mの3倍に達する1000m超巨大津波の比較動画へ繋ぐ",
+      "photo": [
+        {
+          "pick": "12-1",
+          "line": 0,
+          "fit": "contain",
+          "move": "hold"
+        },
+        {
+          "pick": "9-21",
+          "line": 1,
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.48
+          ]
+        },
+        {
+          "pick": "13-1",
+          "fit": "contain",
+          "move": "hold"
+        }
+      ],
+      "lines": [
+        {
+          "text": "まず月が今の4分の1、10万キロまで近づくと、夜空の月は4倍もの不気味な大きさになります。",
+          "say": "まず月が今のよんぶんのいち、十万キロまで近づくと、夜空の月は四倍もの不気味な大きさになります。"
+        },
+        {
+          "text": "強まった引力で海が引っ張り上げられ、東京湾には高さ1000メートルを超える大津波が1日に2回も押し寄せます。",
+          "say": "強まった引力で海が引っ張り上げられ、東京湾には高さ千メートルを超えるおおつなみがいちにちに二回も押し寄せます。"
+        }
+      ]
+    },
+    {
+      "label": "大地の歪み",
+      "value": "日本中の火山が噴火",
+      "headline": "海だけでなく硬い地面まで波打つ",
+      "evidence": "潮汐加熱：強大な引力で地殻とマントルが摩擦過熱",
+      "cut": "fade",
+      "why": "潮汐力で歪む地殻・マグマ上昇のシミュレーションから、夜景に浮かぶ富士山と山頂火口の5K空撮へ展開",
+      "photo": [
+        {
+          "pick": "14-1",
+          "line": 0,
+          "fit": "contain",
+          "move": "hold"
+        },
+        {
+          "pick": "8-5",
+          "line": 1,
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.42
+          ],
+          "enhance": false
+        },
+        {
+          "pick": "8-2",
+          "move": "punch-in",
+          "focus": [
+            0.54,
+            0.24
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "引っ張られるのは海だけではありません。硬い地面まで波のように歪み、日本中で巨大地震が止まらなくなります。",
+          "say": "引っ張られるのは海だけではありません。硬い地面まで波のようにゆがみ、にほんじゅうで巨大地震が止まらなくなります。"
+        },
+        {
+          "text": "地下のマグマも激しくかき回され、富士山をはじめ世界中の火山が一斉に火を噴き始めるのです。",
+          "say": "地下のマグマも激しくかき回され、富士山をはじめ世界中の火山が一斉に火をふき始めるのです。"
+        }
+      ]
+    },
+    {
+      "label": "ロシュ限界",
+      "value": "高度1万8000km",
+      "headline": "月が空中で砕け散る「ロシュ限界」",
+      "evidence": "比較：気象衛星ひまわりの軌道（約3万6000km）の半分",
+      "cut": "fade",
+      "why": "気象衛星ひまわり軌道とロシュ限界の軌道比較動画、引力の差で月が空中分解する動画、地球周囲に光のリングが広がる3D動画、カッシーニ撮影の土星リング実写を連続提示",
+      "photo": [
+        {
+          "pick": "15-1",
+          "line": 0,
+          "fit": "contain",
+          "move": "hold"
+        },
+        {
+          "pick": "16-1",
+          "line": 1,
+          "fit": "contain",
+          "move": "hold"
+        },
+        {
+          "pick": "17-1",
+          "line": 2,
+          "fit": "contain",
+          "move": "hold"
+        },
+        {
+          "pick": "3-4",
+          "fit": "contain",
+          "move": "push-in",
+          "enhance": false
+        }
+      ],
+      "lines": [
+        {
+          "text": "そして気象衛星ひまわりより低い、高度1万8000キロの「ロシュ限界」を越えた瞬間です。",
+          "say": "そして気象衛星ひまわりより低い、高度一万八千キロの「ロシュげんかい」を越えた瞬間です。"
+        },
+        {
+          "text": "地球に近い側と遠い側で引っ張る力の差に耐えきれず、月は空中でバラバラに砕け散ります。",
+          "say": "地球に近い側と遠い側で引っ張る力の差に耐えきれず、月は空中でバラバラに砕け散ります。"
+        },
+        {
+          "text": "砕けた無数の岩は赤道の周りに広がり、地球の空に“土星のような巨大な光の輪”が生まれるのです。",
+          "say": "砕けた無数の岩は赤道の周りに広がり、地球の空に“土星のような巨大な光の輪”が生まれるのです。"
+        }
+      ]
+    },
+    {
+      "label": "本当の悪夢",
+      "value": "100年続く隕石の雨",
+      "headline": "美しい輪が招く灼熱と氷河期",
+      "evidence": "リングの破片が地上へ連続落下｜粉塵が太陽光を遮断",
+      "cut": "fade",
+      "why": "東京の空を貫く巨大リングの光景から一転、リングから降り注ぐ隕石の豪雨、地球全体を覆う粉塵のNASA衛星動画、氷河期へ凍りつく地球の動画を繋ぐ",
+      "photo": [
+        {
+          "pick": "18-1",
+          "line": 0,
+          "fit": "contain",
+          "move": "hold"
+        },
+        {
+          "pick": "19-1",
+          "line": 1,
+          "fit": "contain",
+          "move": "hold"
+        },
+        {
+          "pick": "7-2",
+          "start": 4.5,
+          "seconds": 3.5,
+          "focus": [
+            0.5,
+            0.46
+          ]
+        },
+        {
+          "pick": "20-1",
+          "fit": "contain",
+          "move": "hold"
+        }
+      ],
+      "lines": [
+        {
+          "text": "空に巨大な輪が輝く美しい光景に見えますが、本当の悪夢はここからです。",
+          "say": "空に巨大な輪が輝く美しい光景に見えますが、本当の悪夢はここからです。"
+        },
+        {
+          "text": "輪から落ちた岩が何百年も隕石の雨となって降り注ぎ、空を覆った塵が太陽を遮って、地球は長い氷河期へと凍りつきます。",
+          "say": "輪から落ちた岩が何百年も隕石の雨となって降り注ぎ、空をおおったちりが太陽をさえぎって、地球は長い氷河期へと凍りつきます。"
+        }
+      ]
+    },
+    {
+      "label": "現実の月",
+      "value": "毎年3.8cmずつ後退",
+      "headline": "爪が伸びる速さで離れていく月",
+      "evidence": "アポロ計画のレーザー反射鏡による実測：年3.8cm遠ざかる",
+      "cut": "fade",
+      "why": "アポロ11号が月面に設置したレーザー反射鏡の実写と、年3.8cmずつ遠ざかるレーザー計測動画、アポロ8号の地球の出で鮮やかに締める",
+      "photo": [
+        {
+          "pick": "4-2",
+          "line": 0,
+          "move": "push-in",
+          "focus": [
+            0.42,
+            0.45
+          ]
+        },
+        {
+          "pick": "21-1",
+          "fit": "contain",
+          "move": "hold"
+        },
+        {
+          "pick": "5-2",
+          "fit": "contain",
+          "move": "pull-back",
+          "enhance": false
+        }
+      ],
+      "lines": [
+        {
+          "text": "ちなみに現実の月は落ちてくるどころか、毎年3.8センチ、爪が伸びるのと同じ速さで地球から少しずつ遠ざかっています。",
+          "say": "ちなみに現実の月は落ちてくるどころか、毎年三点八センチ、爪が伸びるのと同じ速さで地球から少しずつ遠ざかっています。"
+        }
+      ]
+    }
+  ]
+}

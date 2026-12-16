@@ -3186,7 +3186,7 @@ class Scene:
     and its text coming in at the start."""
 
     def __init__(self, index, beat, release, photos, demo, start, end):
-        self.index, self.photos, self.start, self.end = index, list(photos or ()), start, max(end, start + 0.1)
+        self.index, self.beat, self.photos, self.start, self.end = index, beat, list(photos or ()), start, max(end, start + 0.1)
         # "goods": the product's card stands apart from the pictures that follow one another below it
         self.product = next((photo for photo in self.photos if photo.role == "product"), None)
         self.photos = [photo for photo in self.photos if photo.role != "product"]
@@ -3228,7 +3228,8 @@ class Scene:
         of the video stays at most HOOK_SECONDS and the others share the rest (owner, 21/11/2026: "ảnh hook đầu
         không quá 5s")."""
         count, total = len(self.photos), self.end - self.start
-        if (style.kiroku or style.talk == "2ch" or style.meiga) and any(photo.line > 0 for photo in self.photos[1:]):
+        if ((style.kiroku or style.talk == "2ch" or style.meiga or style.kagaku or style.shoku or style.jinja or style.edo)
+                and any(photo.line > 0 for photo in self.photos[1:])):
             # "kiroku": a picture that names its line ("line") comes in as the voice reaches that line (a map, a
             # figure drawn in code starts with the words it shows); the pictures between two such share the time
             marks = [(0, 0.0)]
@@ -3393,9 +3394,14 @@ class Scene:
                 frame.paste(fushi_grade(picture), (0, self.top))
             elif style.layout == "nazo":   # the cinematic grade and the dark corners over every picture
                 frame.paste(nazo_grade(picture), (0, self.top))
-                if style.uchu and photo.note:   # "uchu": what the picture shows, big at the top, with the picture
-                    art, at = uchu_label(photo.note)
-                    shown = ease((self.shown[1] - 0.2) / 0.35)
+                top_note = photo.note or (
+                    self.beat.headline if (not self.beat.value and (style.kagaku or style.yasei or style.mukashi
+                                                                    or style.okane or style.shoku or style.jinja
+                                                                    or style.edo)) else ""
+                )
+                if style.uchu and top_note:   # "uchu": what the picture shows (or scene headline fallback), big at top
+                    art, at = uchu_label(top_note)
+                    shown = ease((self.shown[1] - 0.2) / 0.35) if photo.note else 1.0
                     if shown > 0:
                         art = faded(art, shown) if shown < 1 else art
                         frame.paste(art, (at[0], at[1] + round(18 * (1 - shown))), art)
@@ -4737,9 +4743,11 @@ def stills(beats, release, photos, out):
             count = len(beat.lines)
         quoted = 0 in beat.quotes and not style.fushi   # "fushi": no line is printed as a quote
         held = style.layout == "full" and quoted   # "full": the scene's quote stays over its pictures
+        pic_lengths = scene.lengths() if (scene.photos and not board) else [10.0 / count] * count
+        pic_starts = [sum(pic_lengths[:i]) for i in range(len(pic_lengths))]
         for number in range(count):
             QUOTE_ON = quoted and (number == 0 or held) and not board
-            moment = 10 * (number + 0.5) / count
+            moment = pic_starts[number] + pic_lengths[number] * 0.5
             if scene.card and number == 0:   # "kiroku": the card of the scene, seen on its first picture
                 moment = min(moment, KIROKU_CARD_SECONDS / 2)
             frame = scene.render(moment)

@@ -13,14 +13,15 @@ Tiêu đề mỗi bảng ghi số kênh của nó: `python tools/video_issue.py 
 
 ## Các bảng kênh vận hành (chốt 14/12/2026)
 
-### Kênh 2 — Khoa học Vũ trụ & Trái Đất (từ 14/12/2026) (2 video)
+### Kênh 2 — Khoa học Vũ trụ & Trái Đất (từ 14/12/2026) (3 video)
 
-Vũ trụ, tàu thăm dò, hành tinh & thiên văn kỳ thú (`宇宙と地球の衝撃科学`), khung `kagaku`: video `.mp4` (`video:nasa:...`) & ảnh 4K Public Domain (`nasa:...`, ESO) lộ 100% không khung che + dải thông số mảnh sát đáy. Đọc thêm bảng `Khoa học vũ trụ — trước là Kênh 4 (ĐÃ DỪNG)` bên dưới để không lặp đề tài.
+Vũ trụ, tàu thăm dò, hành tinh & giả định sinh tồn Vũ trụ – Trái Đất (`もしもの地球・宇宙の衝撃科学`), khung `kagaku`: video `.mp4` mô phỏng 30fps + `video:nasa:...` & ảnh 4K Public Domain (`nasa:...`, ESO) lộ 100% không khung che + dải thông số mảnh sát đáy. Đọc thêm bảng `Khoa học vũ trụ — trước là Kênh 4 (ĐÃ DỪNG)` bên dưới để không lặp đề tài.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 14/12/2026 | 昭和52年に旅立った「ボイジャー1号」が人類初の“1光日”の彼方で起こした奇跡 | Tàu Voyager 1 phóng năm Shōwa 52 chạm cột mốc 1 ngày ánh sáng (25,9 tỷ km), phục hồi tín hiệu kỳ diệu tháng 12/2026 và mang đĩa vàng ghi tiếng sáo Shakuhachi cùng lời chào tiếng Nhật bay mãi giữa vũ trụ | #225 | `2026-12-14-voyager-1koujitsu` |
 | 15/12/2026 | 土星の氷の衛星「エンケラドゥス」から宇宙へ噴き出す“巨大な海の柱”と生命の証拠 | Vệ tinh băng Enceladus của Sao Thổ phun cột nước biển khổng lồ vào vũ trụ, nhóm ĐH Tokyo chứng minh mạch nước nóng >90°C dưới đáy biển và phát hiện phốt-pho nồng độ cao cho sự sống | #233 | `2026-12-15-enceladus-umi` |
+| 16/12/2026 | もし月が地球に落ちてきたら…衝突する前に空の上で砕け散る“衝撃の結末” | Giả định Mặt Trăng rơi về Trái Đất: sóng thần 1.000m ập vào vịnh Tokyo 2 lần/ngày, núi lửa Phú Sĩ phun trào, Mặt Trăng vỡ vụn ngay trên không trung ở giới hạn Roche 18.000km (thấp hơn vệ tinh thời tiết Himawari) tạo vành đai như Sao Thổ kèm mưa thiên thạch hàng thế kỷ, và sự thật Mặt Trăng đang rời xa 3,8cm/năm bằng tốc độ mọc móng tay | #246 | `2026-12-16-tsuki-rakka-roche` |
 
 ### Kênh 3 — Sao Nhật A (ĐÃ DỪNG 14/12/2026 — kênh đã nghỉ hẳn, ngoài Beta, không ghi video mới vào đây) (2 video)
 

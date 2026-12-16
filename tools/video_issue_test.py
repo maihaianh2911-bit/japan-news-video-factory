@@ -2,8 +2,11 @@
 
     python tools/video_issue_test.py
 """
+from pathlib import Path
 import sys
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from news import custom
 import video_issue as tool
 
 NEWS, REMIX = tool.NEWS, tool.REMIX
@@ -127,6 +130,14 @@ def main():
         (stops(story("昭和天皇は静かに頭を下げられました。", style="story", kicker="皇室の物語"), 1, name="2026-12-16-x")
          and not stops(story("昭和天皇は静かに頭を下げられました。", style="magazine", kicker="皇室の物語"), 1, name="2026-12-16-x"),
          "from 16/12/2026 onwards channel 1 locks strictly to magazine frame"),
+        # Channel 2 Option B gates (bad_kana_problems & kagaku_problems)
+        (bool(custom.bad_kana_problems({"scenes": [{"lines": [{"text": "エンケラドゥス", "say": "エンケラドュス"}]}]}))
+         and not custom.bad_kana_problems({"scenes": [{"lines": [{"text": "エンケラドゥス", "say": "エンケラドゥス"}]}]}),
+         "bad_kana_problems catches malformed foreign mora typos in say"),
+        (any("quote" in p for p in custom.kagaku_problems({"style": "kagaku", "scenes": [{"lines": [{"text": "もし月が落ちたら"}]}]}))
+         and any("ご存じでしょうか" in p for p in custom.kagaku_problems({"style": "kagaku", "scenes": [{"lines": [{"text": "月が離れていることをご存じでしょうか。", "quote": True}]}]}))
+         and any("16 visual cuts" in p for p in custom.kagaku_problems({"style": "kagaku", "stage": "render", "searches": ["video:nasa:Moon"], "scenes": [{"photo": [{"pick": "1-1"}], "lines": [{"text": "もし月が落ちたら", "quote": True}]}]})),
+         "kagaku_problems enforces 0.0s quote hook, bans museum filler hooks, and requires >= 16 rapid video-rich cuts"),
     ]
     failed = [what for passed, what in checks if not passed]
     for what in failed:
