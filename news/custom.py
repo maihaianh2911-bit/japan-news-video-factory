@@ -487,6 +487,7 @@ def validate(data, name=None):
         problems += ura_problems(data)
         problems += kiroku_problems(data)
         problems += okane_problems(data)
+        problems += edo_problems(data)
     return problems
 
 
@@ -500,6 +501,7 @@ KIROKU_ZU_RE = re.compile(r"(?:^|/)(?:chizu|kazu|sunpou|map|zu)[-_]", re.I)
 OKANE_DIRECT_BODY_RE = re.compile(r"^(?:「)?(?:第[0-9０-９一二三四五]+位|[1１]つ目|まず[1１]つ目|①|実はこの|結論から)")
 OKANE_STIFF_ENDINGS = ("覚えておいてください", "いかがでしたか", "いかがでしょうか", "参考になれば幸いです")
 OKANE_SPOKEN_MARKERS = ("だよ", "だね", "注意して", "気をつけて", "確認してね", "チェックして", "見てみて", "してみて", "なんだ", "ちゃう", "知ってた")
+EDO_ABSTRACT_ENDINGS = ("裏で縛り続けていたのです", "今に伝えているのです", "歴史に刻まれているのです", "考えさせられます", "いかがでしたか", "いかがでしょうか")
 FIGURE_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*(万円|億円|円|万人|千人|百人|人|年間|か年|年|歳|か月|ヶ月|カ月|時間|キロ|km|倍|%|％)")
 
 
@@ -784,6 +786,72 @@ def okane_problems(data):
         total_callouts = sum(_count_okane_callouts(sc) for sc in scenes)
         if total_callouts < 3:
             problems.append(f'"okane" at stage "render" requires red circle/arrow callouts on at least 3 key evidence shots, got {total_callouts}')
+    return problems
+
+
+def edo_problems(data, extra_caption=""):
+    """Channel 8 ('style': 'edo') Edo–Sengoku documentary quality gates modeled on winning #221 (28.9% full watch)."""
+    if data.get("style") != "edo":
+        return []
+    problems = []
+    if (data.get("kicker") or "").strip() != "江戸秘録":
+        problems.append(f'"edo" requires crimson seal "kicker": "江戸秘録", got {data.get("kicker")!r}')
+
+    fx = data.get("fx") if isinstance(data.get("fx"), dict) else {}
+    if fx.get("enhance") is False:
+        problems.append('"edo" must not set "fx.enhance": false (keep sharp woodblock & archive contrast)')
+    if fx.get("depth") is False:
+        problems.append('"edo" must not set "fx.depth": false (enable 3D parallax depth on historical prints & site photos)')
+
+    scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
+    if not scenes:
+        return problems
+
+    first_lines = scenes[0].get("lines") or []
+    if first_lines:
+        l0 = first_lines[0]
+        l0_text = (l0 if isinstance(l0, str) else (l0.get("text") or "")).replace("\n", "").strip()
+        if not (isinstance(l0, dict) and l0.get("quote")):
+            problems.append('scene 1, line 1: "edo" requires "quote": true on the 0.0s hook line so the low hook quote appears from Frame 0')
+        for filler in KAGAKU_FILLER_HOOKS:
+            if filler in l0_text:
+                problems.append(f'scene 1, line 1: "edo" bans textbook filler hook phrasing {filler!r}')
+        if len(l0_text) > 46:
+            problems.append(f'scene 1, line 1: "edo" hook line is {len(l0_text)} chars (must be <= 46 chars hitting the core human terror/paradox within 0–2s)')
+
+    last_lines = scenes[-1].get("lines") or []
+    if last_lines:
+        ln_last = last_lines[-1]
+        last_txt = (ln_last if isinstance(ln_last, str) else (ln_last.get("text") or "")).strip()
+        for bad_end in EDO_ABSTRACT_ENDINGS:
+            if bad_end in last_txt:
+                problems.append(f'final line: "edo" bans abstract textbook summary ending {bad_end!r} (end on a concrete historical artifact, grave, or surviving site)')
+
+    searches = data.get("searches") or []
+    if data.get("stage") == "render":
+        all_picks = [p for sc in scenes for p in picks_of(sc)]
+        if len(all_picks) < 15:
+            problems.append(f'"edo" at stage "render" requires at least 15 rapid visual cuts (~3.8s/cut, matching #221 28.9% full-watch pace), got {len(all_picks)}')
+
+        zu_count = 0
+        has_local_ai_img = False
+        for p in all_picks:
+            m = PICK.match(p.get("pick", "")) if isinstance(p, dict) else None
+            if not m or int(m[1]) > len(searches):
+                continue
+            q = searches[int(m[1]) - 1].strip()
+            if q.startswith("file:") and q.endswith(".mp4") and KIROKU_ZU_RE.search(q):
+                zu_count += 1
+            elif q.startswith("file:stories/media/") and q.lower().endswith((".jpg", ".jpeg", ".png", ".webp")):
+                has_local_ai_img = True
+        if zu_count < 1:
+            problems.append('"edo" at stage "render" requires at least 1 animated historical route/region map ("tools/kiroku_zu.py")')
+        if extra_caption and has_local_ai_img and "イメージ画像" not in extra_caption:
+            problems.append('caption: "edo" story uses custom illustration(s) in stories/media/ and must include "一部イメージ画像を含みます" in caption.txt')
+    elif extra_caption:
+        if any(isinstance(q, str) and q.startswith("file:stories/media/") and q.lower().endswith((".jpg", ".jpeg", ".png", ".webp")) for q in searches):
+            if "イメージ画像" not in extra_caption:
+                problems.append('caption: "edo" story uses custom illustration(s) in stories/media/ and must include "一部イメージ画像を含みます" in caption.txt')
     return problems
 
 
@@ -1257,6 +1325,7 @@ def main():
         if isinstance(data.get("date"), str) and data["date"] >= "2026-12-16" and not data.get("trial"):
             cap_text = caption.read_text(encoding="utf-8", errors="ignore")
             problems += [f"{caption}: {p}" for p in k1_safety_problems(data, extra_text=cap_text) if p.startswith("caption:")]
+            problems += [f"{caption}: {p}" for p in edo_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             if "#shorts" in cap_text.lower():
                 problems.append(f"{caption}: '#shorts' is banned since 14/12/2026 (use 4 fixed channel tags + 1-2 topic tags)")
         if problems:

@@ -215,6 +215,32 @@ def main():
         and abs(raw0[0] - raw1[0]) < 1e-6 and abs(raw0[1] - raw1[1]) < 1e-6,
         "okane MOVE_ALIASES maps hyphenated moves and _project_callouts keeps 0.00px drift on raw document coordinates"
     ))
+    # Channel 8 Edo–Sengoku documentary gates (style+seal lock, edo_problems & AI disclaimer check)
+    checks.extend([
+        (stops(story("x", style="edo"), 8, name="2026-12-16-x")
+         and stops(story("x", style="magazine", kicker="江戸秘録"), 8, name="2026-12-16-x")
+         and not stops(story("x", style="edo", kicker="江戸秘録"), 8, name="2026-12-16-x"),
+         "from 16/12/2026 onwards channel 8 locks strictly to style edo + kicker 江戸秘録"),
+        (any("江戸秘録" in p for p in custom.edo_problems({"style": "edo", "scenes": [{"lines": [{"text": "いっそ死刑にしてくれ", "quote": True}]}]}))
+         and any("fx.depth" in p for p in custom.edo_problems({"style": "edo", "kicker": "江戸秘録", "fx": {"depth": False}, "scenes": [{"lines": [{"text": "いっそ死刑にしてくれ", "quote": True}]}]}))
+         and any("quote" in p for p in custom.edo_problems({"style": "edo", "kicker": "江戸秘録", "scenes": [{"lines": ["江戸時代の箱根関所では女性だけ調べられました。"]}]}))
+         and any("15 rapid" in p for p in custom.edo_problems({
+             "style": "edo", "kicker": "江戸秘録", "stage": "render",
+             "searches": ["file:stories/media/x/chizu-edo.mp4", "jps:箱根関所"],
+             "scenes": [{"photo": [{"pick": "1-1"}, {"pick": "2-1"}], "lines": [{"text": "いっそ死刑にしてくれと泣いた刑罰。", "quote": True}]}],
+         }))
+         and any("イメージ画像" in p for p in custom.edo_problems({
+             "style": "edo", "kicker": "江戸秘録", "stage": "script",
+             "searches": ["file:stories/media/x/ukiyoe_ai.jpg"],
+             "scenes": [{"lines": [{"text": "いっそ死刑にしてくれと泣いた刑罰。", "quote": True}, "八丈島には今も丸い墓石が並んでいます。"]}],
+         }, extra_caption="江戸の島流しの真実 #歴史 #日本史 #雑学 #江戸時代"))
+         and not custom.edo_problems({
+             "style": "edo", "kicker": "江戸秘録", "stage": "script", "fx": {"depth": True, "enhance": True},
+             "searches": ["file:stories/media/x/ukiyoe_ai.jpg"],
+             "scenes": [{"lines": [{"text": "いっそ死刑にしてくれと泣いた刑罰。", "quote": True}, "八丈島には今も丸い墓石が並んでいます。"]}],
+         }, extra_caption="江戸の島流しの真実（一部イメージ画像を含みます） #歴史 #日本史 #雑学 #江戸時代"),
+         "edo_problems enforces 江戸秘録 seal, 0.0s quote<=46-char hook, depth+enhance, >=15 cuts + kiroku_zu map, and AI disclaimer"),
+    ])
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")

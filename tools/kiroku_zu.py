@@ -195,10 +195,20 @@ def land(out, box, sources, tolerance=0.004):
 class Map:
     def __init__(self, spec):
         self.lon, self.lat = spec["centre"]
-        self.cx, self.cy = spec.get("at", (W / 2, 700))
+        self.cx, self.cy = spec.get("at", (W / 2, 720))
         self.kmpp = spec["km"] / W   # kilometres a pixel
         self.wide = math.cos(math.radians(self.lat)) * 111.32 / self.kmpp
         self.tall = 110.57 / self.kmpp
+        pts = [p["at"] for p in spec.get("places", ()) if isinstance(p, dict) and "at" in p]
+        for k in ("goal", "end"):
+            if isinstance(spec.get(k), dict) and "at" in spec[k]:
+                pts.append(spec[k]["at"])
+        pts += [pt for pt in spec.get("route", ()) if isinstance(pt, (list, tuple)) and len(pt) == 2]
+        if pts:
+            ys = [self.cy - (pt[1] - self.lat) * self.tall for pt in pts]
+            top_y, bot_y = min(ys), max(ys)
+            if top_y < 510 and bot_y < 1100:
+                self.cy += min(510 - top_y, 1100 - bot_y)
 
     def at(self, point):
         return (self.cx + (point[0] - self.lon) * self.wide, self.cy - (point[1] - self.lat) * self.tall)

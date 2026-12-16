@@ -225,6 +225,13 @@ def kind_problems(story, name, number, repo):
     if number == 7 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") != "okane":
         hard.append((f'channel 7 requires "style": "okane" (got {story.get("style")!r})',
                      f'kênh 7 bắt buộc dùng khung "style": "okane" (hiện là {story.get("style")!r})'))
+    if number == 8 and story_date >= K1_MAGAZINE_FROM and not story.get("trial"):
+        if story.get("style") != "edo":
+            hard.append((f'channel 8 requires "style": "edo" (got {story.get("style")!r})',
+                         f'kênh 8 bắt buộc dùng khung "style": "edo" (hiện là {story.get("style")!r})'))
+        if (story.get("kicker") or "").strip() != "江戸秘録":
+            hard.append((f'channel 8 requires "kicker": "江戸秘録" (got {story.get("kicker")!r})',
+                         f'kênh 8 bắt buộc gắn con dấu "kicker": "江戸秘録" (hiện là {story.get("kicker")!r})'))
     if story.get("channel") == "k10":
         hard.append(("it is a story of the British-royal engine (k10), a kind that stopped on 8/12/2026",
                      "đây là kịch bản của máy dựng Hoàng gia Anh (k10), dạng đã dừng ngày 8/12/2026"))
