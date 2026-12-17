@@ -149,7 +149,7 @@ jobs:
             # a search with a wish ("… => what the picture must show") is ranked: only then is the ranking installed
             if [[ "$STAGE" == "find" ]] && grep -q ' => ' "stories/$STORY.json"; then echo "rank=yes" >> "$GITHUB_OUTPUT"; fi
             # a story with picture effects ("fx") or display-font frames gets libraries and display fonts
-            if [[ "$STAGE" == "render" ]] && python -c "import json,sys; d=json.load(open(sys.argv[1], encoding='utf-8')); sys.exit(0 if any((d.get('fx') or {}).values()) or d.get('style') in ('neon','chiri','edo','yasei','okane','ura','shoku','jinja','2ch','kiroku','kagaku','magazine') else 1)" "stories/$STORY.json"; then echo "fx=yes" >> "$GITHUB_OUTPUT"; fi
+            if [[ "$STAGE" == "render" ]] && python -c "import json,sys; d=json.load(open(sys.argv[1], encoding='utf-8')); sys.exit(0 if any((d.get('fx') or {}).values()) or d.get('style') in ('neon','chiri','edo','yasei','okane','ura','shoku','jinja','tabi','jintai','2ch','kiroku','kagaku','magazine') else 1)" "stories/$STORY.json"; then echo "fx=yes" >> "$GITHUB_OUTPUT"; fi
             if [[ "$STAGE" == "render" ]] && python -c "import json,sys; sys.exit(0 if json.load(open(sys.argv[1], encoding='utf-8')).get('style') == 'chiri' else 1)" "stories/$STORY.json"; then echo "chiri=yes" >> "$GITHUB_OUTPUT"; fi
           fi
           # the offline check draws the sample with every effect on (tools/fx_test.py)

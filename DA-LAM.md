@@ -9,9 +9,9 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 
 Tiêu đề mỗi bảng ghi số kênh của nó: `python tools/video_issue.py --story stories/<tên>.json` so số kênh trong tên phiếu với bảng chứa kịch bản, và dừng lại nếu khác (đăng nhầm kênh).
 
-**Từ 14/12/2026: Chốt chính thức 12 kênh vận hành tại kho này** (`1, 2, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14`; `CLAUDE.md` phần đầu & `docs/KENH-NHAT.md` của `japan-video-factory`). Hai kênh **`3`** và **`11`** đã nghỉ hẳn (**ĐÃ DỪNG / ĐÃ NGHỈ 14/12/2026**). Toàn bộ bảng lịch sử cũ (kể cả `DA-LAM.md` bên kho lưu trữ `japan-remix-video-factory`) đều được giữ nguyên để tra cứu chống trùng đề tài trước khi lên kịch bản mới.
+**Từ 16/12/2026: Chốt chính thức đủ 14/14 kênh vận hành tại kho này** (`1..14`; `CLAUDE.md` phần đầu & `docs/KENH-NHAT.md` của `japan-video-factory`). Kênh **`3`** được mở lại cho chủ đề **Cơ thể người & Não bộ** (`style: "jintai"`) và kênh **`11`** được mở lại cho chủ đề **Du lịch, Phương tiện & Thế giới** (`style: "tabi"`). Toàn bộ bảng lịch sử cũ (kể cả `Sao Nhật A — trước là Kênh 3`, `Review phim B — trước là Kênh 11` và `DA-LAM.md` bên kho lưu trữ `japan-remix-video-factory`) đều được giữ nguyên để tra cứu chống trùng đề tài trước khi lên kịch bản mới.
 
-## Các bảng kênh vận hành (chốt 14/12/2026)
+## Các bảng kênh vận hành (cập nhật 16/12/2026)
 
 ### Kênh 2 — Khoa học Vũ trụ & Trái Đất (từ 14/12/2026) (4 video)
 
@@ -25,9 +25,16 @@ Vũ trụ, tàu thăm dò, hành tinh & giả định sinh tồn Vũ trụ – T
 | 16/12/2026 | もし太陽が突然消えたら…8分20秒後の東京を襲う“衝撃の結末” | Giả định Mặt Trời đột ngột biến mất: 8 phút 20 giây Mặt Trời ảo vẫn sáng trên bầu trời Tokyo, Trái Đất đứt dây lực hấp dẫn lao thẳng vào vũ trụ với tốc độ 30km/s, sau 1 năm vịnh Tokyo đóng băng ở -73°C, vài năm sau oxy và nitơ hóa tuyết ở -200°C nhưng sự sống vẫn tồn tại hàng trăm triệu năm quanh miệng phun thủy nhiệt đáy biển sâu | #248 | `2026-12-16-taiyou-shoumetsu-8pun` |
 | 17/12/2026 | もし地球から「酸素」がたった5秒だけ消えたら…息を止めても東京の街が崩れ落ちる衝撃の結末 | Giả định sinh tồn Trái Đất: nếu oxy biến mất đúng 5 giây — nín thở vẫn không thoát vì bầu trời Tokyo sập tối đen giữa ban ngày, các tòa nhà bê tông hóa bụi trắng sụp đổ, áp suất tụt 21% làm buốt màng nhĩ, lớp vỏ Trái Đất chứa 46% oxy tan rã dưới chân, và sự thật hơn một nửa lượng oxy chúng ta thở do sinh vật phù du biển tạo ra | #260 | `2026-12-17-sanso-5byou-shoumetsu` |
 
-### Kênh 3 — Sao Nhật A (ĐÃ DỪNG 14/12/2026 — kênh đã nghỉ hẳn, ngoài Beta, không ghi video mới vào đây) (2 video)
+### Kênh 3 — Cơ thể người & Não bộ (từ 16/12/2026) (0 video)
 
-Chỉ giữ lại để tra chống trùng cho Kênh 1 (`昭和の物語`).
+3 trụ Phản xạ cơ thể kỳ lạ tự thử được ngay (`体の不思議チェック`), Bí ẩn Não bộ – Giấc ngủ – Giác quan (`脳と睡眠の謎`) & Giới hạn sinh học cơ thể người (`人体の衝撃科学`), khung `jintai` (`news/render.py` + `tools/kiroku_zu.py` `"kind": "jintai"`): Hook `0.0 s` 100% Video `.mp4` chuyển động + tiêu đề `MPLUS1p-Black` xanh ngọc sinh học `#4ff0c8` trên nền `jintai_shade` + sơ đồ lâm sàng `jintai_zu` khóa `1:1` + vòng ngắm sinh trắc `"jintai"` & thẻ `【人体データ】` (0% trùng thực phẩm siêu thị K9, 0% tâm lý giao tiếp K13, 0% động vật K4).
+
+| Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
+| --- | --- | --- | --- | --- |
+
+#### Sao Nhật A — trước là Kênh 3 (ĐÃ DỪNG 14/12/2026, không ghi video mới vào đây) (2 video)
+
+Chỉ giữ lại để tra chống trùng lịch sử.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -104,9 +111,9 @@ Mẹo Ô tô / Bằng lái xe (`中型車8t`, số bằng lái, nút `A/C`, xe c
 | 16/12/2026 | 【警察は教えてくれない】良かれと思ってやると一発で反則金…ベテラン運転手ほどやりがちな“うっかり交通違反”3選 | 3 lỗi giao thông tài xế lâu năm dễ mất tiền phạt và bằng Vàng: bấm còi cảm ơn サンキュークラクション (3.000 yên), không dừng trước vạch qua đường có người chờ sau ký hiệu ダイヤマーク (9.000 yên + 2 điểm mất bằng Vàng), đè vạch liền vàng trước ngã tư chuyển làn (6.000 yên + 1 điểm), kèm mẹo nhận diện xe cảnh sát ngầm gương chiếu hậu đôi 2 tầng | #252 | `2026-12-16-okane-koutsuu-ng3sen` |
 | 17/12/2026 | 【冬にやると大損】ガソリン代も修理代も吹っ飛ぶ…冬の車でやりがちなNG行動3選 | 3 sai lầm mùa đông trên ô tô tại Nhật: bật nút A/C suốt mùa đông khi sưởi tốn thêm 10% xăng, đổ nước sôi lên kính chắn gió đóng băng gây nứt kính tốn hơn 10 vạn yên, và nổ máy bật sưởi bỏ xe vào cửa hàng tiện lợi bị phạt 6.000 yên + 1 điểm kèm mẹo nhìn tam giác nắp bình xăng | #264 | `2026-12-17-okane-fuyu-kuruma-ng3sen` |
 
-### Kênh 8 — Giai thoại Edo – Chiến Quốc (từ 14/12/2026, chuyển về repo news) (3 video)
+### Kênh 8 — Giai thoại Edo – Chiến Quốc (từ 14/12/2026; mở rộng mạnh trụ Đời sống Edo `江戸の暮らし` từ 16/12/2026) (4 video)
 
-Sự thật rùng mình, hình phạt, luật ngầm & đời sống thời Edo – Chiến Quốc: tranh khắc gỗ `浮世絵・絵巻` thật (`jps:`, `wiki:`), ảnh bảo tàng/di tích, bản đồ `tools/kiroku_zu.py`, và tranh AI cùng nét khắc gỗ/giấy washi bù cảnh thiếu; khung `edo`. Đọc thêm bảng `Đấu trí thời Sengoku (ĐÃ DỪNG)` và `Đời sống thời Edo (ĐÃ DỪNG)` bên dưới để không trùng đề tài. (Trước 14/12/2026 kênh 8 ở repo remix đã làm: `curie-tokkyo` #59, `hepburn-unicef` #60, `kodokushi-genba` #58 — đã dừng).
+Xoay vòng 2 trụ lớn: **① Đời sống dân thường, vật giá, ăn ở & nghề lạ thời Edo** (`江戸の暮らし` / `江戸の裏知識`: nhà trọ `裏長屋` 4,5 chiếu, thu mua chất thải `下肥買い`, quán vỉa hè `屋台`, cứu hỏa giật nhà `町火消し`, tiệm cho thuê `損料屋`, `銭湯`, `大奥`) và **② Hình phạt, luật ngầm & góc khuất thời Edo – Chiến Quốc** (`江戸秘録`): tranh khắc gỗ `浮世絵・絵巻` thật (`jps:`, `wiki:`), ảnh bảo tàng/phục dựng (`深川江戸資料館`), sơ đồ vật giá/mặt bằng/bản đồ `tools/kiroku_zu.py` (`kurashi` / `chizu` / `kazu`), thẻ `【江戸史料】`, và tranh AI cùng nét khắc gỗ/giấy washi bù cảnh thiếu; khung `edo`. Đọc thêm bảng `Đấu trí thời Sengoku (ĐÃ DỪNG)` và `Đời sống thời Edo (ĐÃ DỪNG)` bên dưới để không trùng 4 đề tài cũ (`#109` gánh rau, `#128` bệnh tê phù `江戸わずらい`, `#137` đàn ông độc thân Edo, `#149` lươn ngày Sửu). (Trước 14/12/2026 kênh 8 ở repo remix đã làm: `curie-tokkyo` #59, `hepburn-unicef` #60, `kodokushi-genba` #58 — đã dừng).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -137,7 +144,9 @@ Phép tắc đi lễ đền Thần đạo, tâm linh & phong tục truyền th�
 | 16/12/2026 | 年末にうっかりやると歳神様に失礼…「正月飾り・鏡餅」のやってはいけないNG作法4選 | 4 điều đại kỵ thất lễ với Thần năm mới 歳神様 khi bày đồ trang trí Tết và bánh dày 鏡餅 cuối năm (đếm ngược từ thứ 4 đến số 1): vứt chung rác thay vì どんど焼き, dùng lại dây 注連縄 năm cũ, dùng dao cắt bánh 鏡餅 ngày 鏡開き và bày vội ngày 29/12 hoặc 31/12 thay vì trước 28/12 | #255 | `2026-12-16-jinja-shougatsu-ng4sen` |
 | 17/12/2026 | 初詣でうっかりやると神様に失礼…運気を逃す「おみくじ・参拝」のNG作法4選 | 4 điều kiêng kỵ khi đi lễ đầu năm 初詣 (đếm ngược thứ 4 đến số 1): nhầm cách vỗ tay 二拝二拍手一拝 của đền Thần đạo với chắp tay im lặng ở chùa, rút lại quẻ おみくじ nhiều lần hoặc buộc vào cành cây sống, viết lời tiêu cực lên thẻ gỗ 絵馬, và uống rượu say xỉn bước qua cổng 鳥居 (酔い参り) | #267 | `2026-12-17-jinja-hatsumoude-ng4sen` |
 
-### Kênh 11 — Review phim B (ĐÃ DỪNG 14/12/2026 — kênh đã nghỉ hẳn, không ghi video mới vào đây) (0 video)
+### Kênh 11 — Du lịch, Phương tiện & Thế giới (hồi sinh từ 16/12/2026) (0 video)
+
+Khóa 3 trụ đề tài xoay vòng cho tệp Nhật `35–75+`: **① Máy bay, Sân bay & Siêu du thuyền** + **② Khách sạn, Nhà ga & Công trình dịch chuyển kỳ dị** + **③ Vùng cấm Hộ chiếu Nhật & Luật lạ Du lịch Thế giới**, khung `tabi` (dấu `旅と乗り物の裏知識` / `世界の衝撃雑学` / `ホテルと空港の謎`): mở `0.0s` bắt buộc bằng Video `.mp4` 4K chuyển động + `>= 45%` Video B-roll + ảnh thật Commons + chữ `MPLUS1p-Black` trên nền `tabi_shade` + thẻ `【現地データ】` sát đáy & khoanh đỏ `"tabi"` tùy chọn.
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |

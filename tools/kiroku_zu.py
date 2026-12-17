@@ -695,7 +695,202 @@ def kazu(spec):
     return frame
 
 
-KINDS = {"chizu": chizu, "sunpou": sunpou, "kazu": kazu}
+def kurashi(spec):
+    """Animated Edo Daily Life diagram ("kind": "kurashi") positioned inside y = 475..1175 (uncovered center window of
+    style "edo"): supports modern-Yen price/income comparison cards ("rows") and Nagaya floorplan layout ("mode": "madori")."""
+    def norm(s):
+        return (str(s or "").replace("㎡", "平米").replace("㎞", "km").replace("㎝", "cm").replace("㎜", "mm")).strip()
+
+    base = gradient((24, 19, 14), (11, 8, 6))
+    grain = Image.effect_noise((W // 2, H // 2), 10).resize((W, H), Image.Resampling.BICUBIC)
+    base = Image.blend(base, Image.merge("RGB", (grain, grain, grain)).point(lambda v: v // 5), 0.10)
+    heading = norm(spec.get("heading") or "江戸庶民の暮らし図解")
+    foot_note = norm(spec.get("note") or "")
+    mode = norm(spec.get("mode") or "bukka")
+    rows = [{**r, "label": norm(r.get("label")), "edo": norm(r.get("edo")), "modern": norm(r.get("modern"))}
+            for r in (spec.get("rows") or [])]
+    rooms = [{**rm, "name": norm(rm.get("name")), "sub": norm(rm.get("sub"))}
+             for rm in (spec.get("rooms") or [])]
+
+    def frame(moment):
+        page = base.copy()
+        layer = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0))
+        d = ImageDraw.Draw(layer)
+        # Outer warm Washi-and-Sumi scroll panel inside y = 478..1172 (100% clear of top headline & bottom captions)
+        px0, py0, px1, py1 = 54 * S, 478 * S, (W - 54) * S, 1172 * S
+        d.rounded_rectangle((px0, py0, px1, py1), 22 * S, fill=(28, 22, 16, 238), outline=(*GOLD, 215), width=3 * S)
+        d.rounded_rectangle((px0 + 10 * S, py0 + 10 * S, px1 - 10 * S, py1 - 10 * S), 16 * S,
+                            outline=(220, 184, 108, 95), width=2 * S)
+        # Heading banner at top of panel
+        hy = 528 * S
+        d.rounded_rectangle((84 * S, 496 * S, (W - 84) * S, 560 * S), 10 * S, fill=(146, 26, 20, 245))
+        h_sz = next((sz for sz in range(38, 24, -2) if display(sz * S).getlength(heading) <= 860 * S), 24)
+        d.text(((W // 2) * S, hy), heading, font=display(h_sz * S), fill=(255, 248, 231, 255), anchor="mm")
+
+        if mode == "madori" and rooms:
+            rx0, ry0, rx1, ry1 = 92 * S, 586 * S, (W - 92) * S, (1096 if foot_note else 1134) * S
+            rw, rh = rx1 - rx0, ry1 - ry0
+            for idx, rm in enumerate(rooms):
+                appear = out_cubic((moment - 0.12 - idx * 0.28) / 0.45)
+                if appear <= 0:
+                    continue
+                bx0, by0, bx1, by1 = (float(v) for v in rm["box"])
+                x0, y0 = round(rx0 + bx0 * rw), round(ry0 + by0 * rh)
+                x1, y1 = round(rx0 + bx1 * rw), round(ry0 + by1 * rh)
+                tone = rm.get("tone", "tatami")
+                accent = bool(rm.get("accent"))
+                fill_rgb = (182, 166, 114) if tone == "tatami" else (112, 96, 80)
+                alpha = round(235 * appear)
+                d.rectangle((x0, y0, x1, y1), fill=(*fill_rgb, alpha),
+                            outline=(*(RED if accent else GOLD), round(255 * appear)), width=(6 if accent else 4) * S)
+                if tone == "tatami":
+                    mid_x, mid_y = (x0 + x1) // 2, (y0 + y1) // 2
+                    d.line((mid_x, y0, mid_x, y1), fill=(92, 82, 52, round(150 * appear)), width=2 * S)
+                    d.line((x0, mid_y, x1, mid_y), fill=(92, 82, 52, round(150 * appear)), width=2 * S)
+                cx, cy = (x0 + x1) // 2, (y0 + y1) // 2
+                nm = rm.get("name", "")
+                sb = rm.get("sub", "")
+                box_w = max(120, (x1 - x0) // S - 24)
+                nsz = next((sz for sz in range(38, 22, -2) if display(sz * S).getlength(nm) <= box_w * S), 22)
+                d.text((cx, cy - (20 * S if sb else 0)), nm, font=display(nsz * S),
+                       fill=(255, 252, 240, round(255 * appear)), anchor="mm",
+                       stroke_width=4 * S, stroke_fill=(18, 12, 8, round(245 * appear)))
+                if sb:
+                    ssz = next((sz for sz in range(28, 18, -2) if display(sz * S).getlength(sb) <= box_w * S), 18)
+                    scol = (255, 224, 112) if accent else (244, 237, 221)
+                    d.text((cx, cy + 26 * S), sb, font=display(ssz * S),
+                           fill=(*scol, round(255 * appear)), anchor="mm",
+                           stroke_width=3 * S, stroke_fill=(18, 12, 8, round(240 * appear)))
+        else:
+            count = max(1, min(4, len(rows)))
+            top_y = 582
+            avail_h = (1100 if foot_note else 1142) - top_y
+            pitch_y = avail_h // count
+            for idx, row in enumerate(rows[:4]):
+                appear = out_cubic((moment - 0.10 - idx * 0.24) / 0.48)
+                if appear <= 0:
+                    continue
+                cy0 = (top_y + idx * pitch_y) * S
+                cy1 = cy0 + (pitch_y - 14) * S
+                accent = bool(row.get("accent"))
+                c_fill = (52, 26, 20, round(228 * appear)) if accent else (40, 32, 24, round(215 * appear))
+                c_out = (*(RED if accent else GOLD), round(210 * appear))
+                d.rounded_rectangle((84 * S, cy0, (W - 84) * S, cy1), 14 * S, fill=c_fill, outline=c_out, width=2 * S)
+                lbl_txt = row.get("label", "")
+                edo_txt = row.get("edo", "")
+                mod_txt = row.get("modern", "")
+                mid_y = (cy0 + cy1) // 2 - (12 * S if "share" in row else 0)
+                lsz = next((sz for sz in range(34, 22, -2) if display(sz * S).getlength(lbl_txt) <= 390 * S), 22)
+                d.text((108 * S, mid_y), lbl_txt, font=display(lsz * S),
+                       fill=(*IVORY, round(255 * appear)), anchor="lm", stroke_width=3 * S, stroke_fill=(12, 9, 7))
+                val_str = f"{edo_txt} → {mod_txt}" if edo_txt and mod_txt else (mod_txt or edo_txt)
+                vsz = next((sz for sz in range(38, 22, -2) if display(sz * S).getlength(val_str) <= 450 * S), 22)
+                vcol = (255, 214, 92) if accent else (246, 228, 178)
+                d.text(((W - 108) * S, mid_y), val_str, font=display(vsz * S),
+                       fill=(*vcol, round(255 * appear)), anchor="rm", stroke_width=4 * S, stroke_fill=(12, 9, 7))
+                if "share" in row:
+                    bar_y = cy1 - 22 * S
+                    bar_w = (W - 216) * S
+                    d.rounded_rectangle((108 * S, bar_y - 6 * S, 108 * S + bar_w, bar_y + 6 * S), 6 * S,
+                                        fill=(20, 15, 12, round(210 * appear)))
+                    fill_w = max(14 * S, round(bar_w * clamp(float(row["share"])) * appear))
+                    bcol = (232, 74, 58) if accent else (220, 184, 108)
+                    d.rounded_rectangle((108 * S, bar_y - 6 * S, 108 * S + fill_w, bar_y + 6 * S), 6 * S,
+                                        fill=(*bcol, round(245 * appear)))
+
+        if foot_note:
+            f_ap = ease((moment - 0.55) / 0.4)
+            if f_ap > 0:
+                fsz = next((sz for sz in range(27, 18, -1) if display(sz * S).getlength(foot_note) <= 880 * S), 18)
+                d.text(((W // 2) * S, 1134 * S), foot_note, font=display(fsz * S),
+                       fill=(242, 222, 168, round(245 * f_ap)), anchor="mm")
+
+        smooth = layer.resize((W, H), Image.Resampling.LANCZOS)
+        page.paste(smooth, (0, 0), smooth)
+        return page
+
+    return frame
+
+
+def jintai_zu(spec):
+    """Animated NHK-Special-style Human Body & Biometrics diagram ("kind": "jintai") inside y = 478..1172 (uncovered center
+    window of style "jintai"): crisp MRI-slate panel, bio-mint borders, and staggered MPLUS1p-Black clinical metric rows."""
+    def norm(s):
+        return (str(s or "").replace("㎡", "平米").replace("㎞", "km").replace("㎝", "cm").replace("㎜", "mm")).strip()
+
+    def gothic(size):
+        path = ROOT / "fonts" / "MPLUS1p-Black.ttf"
+        from PIL import ImageFont
+        return ImageFont.truetype(str(path), size) if path.exists() else render.face_of("Sans", size, True)
+
+    base = gradient((8, 24, 30), (4, 11, 15))
+    heading = norm(spec.get("heading") or "人体・生体データ比較")
+    foot_note = norm(spec.get("note") or "")
+    rows = [{**r, "label": norm(r.get("label")), "sub": norm(r.get("sub")), "value": norm(r.get("value"))}
+            for r in (spec.get("rows") or [])]
+
+    def frame(moment):
+        page = base.copy()
+        layer = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0))
+        d = ImageDraw.Draw(layer)
+        # Subtle clinical biometric grid lines inside y = 478..1172
+        px0, py0, px1, py1 = 54 * S, 478 * S, (W - 54) * S, 1172 * S
+        d.rounded_rectangle((px0, py0, px1, py1), 22 * S, fill=(9, 25, 32, 242), outline=(79, 240, 200, 215), width=3 * S)
+        for gx in range(px0 + 96 * S, px1, 96 * S):
+            d.line((gx, py0 + 70 * S, gx, py1 - 14 * S), fill=(79, 240, 200, 22), width=2)
+        d.rounded_rectangle((84 * S, 496 * S, (W - 84) * S, 560 * S), 10 * S, fill=(15, 118, 110, 248))
+        h_sz = next((sz for sz in range(38, 24, -2) if gothic(sz * S).getlength(heading) <= 860 * S), 24)
+        d.text(((W // 2) * S, 528 * S), heading, font=gothic(h_sz * S), fill=(236, 254, 255, 255), anchor="mm")
+
+        count = max(1, min(4, len(rows)))
+        top_y = 582
+        avail_h = (1100 if foot_note else 1142) - top_y
+        pitch_y = avail_h // count
+        for idx, row in enumerate(rows[:4]):
+            appear = out_cubic((moment - 0.10 - idx * 0.22) / 0.46)
+            if appear <= 0:
+                continue
+            cy0 = (top_y + idx * pitch_y) * S
+            cy1 = cy0 + (pitch_y - 14) * S
+            accent = bool(row.get("accent"))
+            c_fill = (38, 16, 24, round(232 * appear)) if accent else (14, 36, 44, round(224 * appear))
+            c_out = (255, 56, 92, round(225 * appear)) if accent else (79, 240, 200, round(185 * appear))
+            d.rounded_rectangle((84 * S, cy0, (W - 84) * S, cy1), 14 * S, fill=c_fill, outline=c_out, width=2 * S)
+            lbl_txt = row.get("label", "")
+            val_txt = row.get("value", "")
+            mid_y = (cy0 + cy1) // 2 - (12 * S if "share" in row else 0)
+            lsz = next((sz for sz in range(34, 22, -2) if gothic(sz * S).getlength(lbl_txt) <= 450 * S), 22)
+            d.text((108 * S, mid_y), lbl_txt, font=gothic(lsz * S),
+                   fill=(236, 254, 255, round(255 * appear)), anchor="lm", stroke_width=3 * S, stroke_fill=(4, 10, 14))
+            vsz = next((sz for sz in range(38, 22, -2) if gothic(sz * S).getlength(val_txt) <= 390 * S), 22)
+            vcol = (255, 102, 128) if accent else (79, 240, 200)
+            d.text(((W - 108) * S, mid_y), val_txt, font=gothic(vsz * S),
+                   fill=(*vcol, round(255 * appear)), anchor="rm", stroke_width=4 * S, stroke_fill=(4, 10, 14))
+            if "share" in row:
+                bar_y = cy1 - 22 * S
+                bar_w = (W - 216) * S
+                d.rounded_rectangle((108 * S, bar_y - 6 * S, 108 * S + bar_w, bar_y + 6 * S), 6 * S,
+                                    fill=(6, 15, 20, round(215 * appear)))
+                fill_w = max(14 * S, round(bar_w * clamp(float(row["share"])) * appear))
+                bcol = (255, 56, 92) if accent else (45, 212, 191)
+                d.rounded_rectangle((108 * S, bar_y - 6 * S, 108 * S + fill_w, bar_y + 6 * S), 6 * S,
+                                    fill=(*bcol, round(248 * appear)))
+
+        if foot_note:
+            f_ap = ease((moment - 0.55) / 0.4)
+            if f_ap > 0:
+                fsz = next((sz for sz in range(26, 18, -1) if gothic(sz * S).getlength(foot_note) <= 880 * S), 18)
+                d.text(((W // 2) * S, 1134 * S), foot_note, font=gothic(fsz * S),
+                       fill=(153, 246, 228, round(245 * f_ap)), anchor="mm")
+
+        smooth = layer.resize((W, H), Image.Resampling.LANCZOS)
+        page.paste(smooth, (0, 0), smooth)
+        return page
+
+    return frame
+
+
+KINDS = {"chizu": chizu, "sunpou": sunpou, "kazu": kazu, "kurashi": kurashi, "jintai": jintai_zu}
 
 
 def main(argv):

@@ -73,6 +73,8 @@ class Style:
     jinja: bool = False            # "jinja": channel 10's uncovered 4K Shinto shrine & etiquette frame
     ura: bool = False              # "ura": channel 5's full-bleed 9:16 satirical graphic-novel frame (news/ura.py)
     yasei: bool = False            # "yasei": channel 4's uncovered 4K wildlife & deep-sea documentary frame
+    tabi: bool = False             # "tabi": channel 11's uncovered 4K travel, transit & world wonders frame
+    jintai: bool = False           # "jintai": channel 3's uncovered 4K human body, brain & biological science frame
 
 
 STYLES = {
@@ -273,6 +275,8 @@ STYLES["shoku"] = replace(STYLES["meiga"], family="Sans", shoku=True, tag="#b91c
 STYLES["jinja"] = replace(STYLES["meiga"], family="Serif", jinja=True, tag="#b81d13", tag_text="#fff3c4")
 STYLES["ura"] = replace(STYLES["nazo"], ura=True)
 STYLES["yasei"] = replace(STYLES["nazo"], yasei=True)
+STYLES["tabi"] = replace(STYLES["meiga"], family="Sans", tabi=True, tag="#0b4f8a", tag_text="#f0f9ff")
+STYLES["jintai"] = replace(STYLES["meiga"], family="Sans", jintai=True, tag="#0f766e", tag_text="#ecfeff")
 style = STYLES["news"]
 KEYWORDS = ()   # "nazo": the words printed in colour in the captions and the hook (the story's "keywords")
 
@@ -1473,7 +1477,117 @@ def showa_vignette():
     return shade
 
 
+@lru_cache(maxsize=16)
+def _tabi_callout_layer(circ, arr):
+    SS = 2
+    overlay = Image.new("RGBA", (W * SS, H * SS), (0, 0, 0, 0))
+    d = ImageDraw.Draw(overlay)
+    if circ:
+        cx, cy, rx, ry = circ
+        x0, y0 = round((cx - rx) * W * SS), round((cy - ry) * H * SS)
+        x1, y1 = round((cx + rx) * W * SS), round((cy + ry) * H * SS)
+        d.ellipse((x0 - 6, y0 - 6, x1 + 6, y1 + 6), outline=(255, 255, 255, 245), width=26)
+        d.ellipse((x0, y0, x1, y1), outline=(255, 32, 32, 255), width=16)
+    if arr:
+        ax0, ay0, ax1, ay1 = arr
+        p0 = (round(ax0 * W * SS), round(ay0 * H * SS))
+        p1 = (round(ax1 * W * SS), round(ay1 * H * SS))
+        ang = math.atan2(p1[1] - p0[1], p1[0] - p0[0])
+        head_len, head_ang = 56 * SS, 0.52
+        wing1 = (round(p1[0] - head_len * math.cos(ang - head_ang)), round(p1[1] - head_len * math.sin(ang - head_ang)))
+        wing2 = (round(p1[0] - head_len * math.cos(ang + head_ang)), round(p1[1] - head_len * math.sin(ang + head_ang)))
+        shaft_end = (round(p1[0] - head_len * 0.55 * math.cos(ang)), round(p1[1] - head_len * 0.55 * math.sin(ang)))
+        for col, w_line, pad in (((255, 255, 255, 245), 32, 7), ((255, 32, 32, 255), 20, 0)):
+            d.line((p0, shaft_end), fill=col, width=w_line)
+            tip = (round(p1[0] + pad * math.cos(ang)), round(p1[1] + pad * math.sin(ang)))
+            d.polygon([tip, wing1, wing2], fill=col)
+    return overlay.resize((W, H), Image.Resampling.LANCZOS)
+
+
+def draw_tabi_callout(frame, cfg):
+    """Anti-aliased 2x-supersampled Japanese TV red ellipse/arrow callout with white halo for Channel 11 ('tabi') detail shots."""
+    if not isinstance(cfg, dict):
+        return frame
+    c = cfg.get("circle")
+    a = cfg.get("arrow")
+    circ = tuple(float(v) for v in c) if isinstance(c, (list, tuple)) and len(c) == 4 else None
+    arr = tuple(float(v) for v in a) if isinstance(a, (list, tuple)) and len(a) == 4 else None
+    if not circ and not arr:
+        return frame
+    rgba = frame.convert("RGBA")
+    rgba.alpha_composite(_tabi_callout_layer(circ, arr))
+    return rgba.convert("RGB")
+
+
+@lru_cache(maxsize=16)
+def _jintai_callout_layer(circ, arr):
+    SS = 2
+    overlay = Image.new("RGBA", (W * SS, H * SS), (0, 0, 0, 0))
+    d = ImageDraw.Draw(overlay)
+    if circ:
+        cx, cy, rx, ry = circ
+        px, py = round(cx * W * SS), round(cy * H * SS)
+        rx_p, ry_p = round(rx * W * SS), round(ry * H * SS)
+        x0, y0, x1, y1 = px - rx_p, py - ry_p, px + rx_p, py + ry_p
+        d.ellipse((x0 - 6, y0 - 6, x1 + 6, y1 + 6), outline=(255, 255, 255, 242), width=24)
+        d.ellipse((x0, y0, x1, y1), outline=(255, 46, 76, 255), width=15)
+        tick = 22
+        for (tx0, ty0, tx1, ty1) in (
+            (px, y0 - 12 - tick, px, y0 - 10),
+            (px, y1 + 10, px, y1 + 12 + tick),
+            (x0 - 12 - tick, py, x0 - 10, py),
+            (x1 + 10, py, x1 + 12 + tick, py),
+        ):
+            d.line((tx0, ty0, tx1, ty1), fill=(10, 20, 24, 235), width=14)
+            d.line((tx0, ty0, tx1, ty1), fill=(79, 240, 200, 255), width=8)
+    if arr:
+        ax0, ay0, ax1, ay1 = arr
+        p0 = (round(ax0 * W * SS), round(ay0 * H * SS))
+        p1 = (round(ax1 * W * SS), round(ay1 * H * SS))
+        ang = math.atan2(p1[1] - p0[1], p1[0] - p0[0])
+        head_len, head_ang = 54 * SS, 0.52
+        wing1 = (round(p1[0] - head_len * math.cos(ang - head_ang)), round(p1[1] - head_len * math.sin(ang - head_ang)))
+        wing2 = (round(p1[0] - head_len * math.cos(ang + head_ang)), round(p1[1] - head_len * math.sin(ang + head_ang)))
+        shaft_end = (round(p1[0] - head_len * 0.55 * math.cos(ang)), round(p1[1] - head_len * 0.55 * math.sin(ang)))
+        for col, w_line, pad in (((255, 255, 255, 245), 30, 7), ((255, 46, 76, 255), 18, 0)):
+            d.line((p0, shaft_end), fill=col, width=w_line)
+            tip = (round(p1[0] + pad * math.cos(ang)), round(p1[1] + pad * math.sin(ang)))
+            d.polygon([tip, wing1, wing2], fill=col)
+    return overlay.resize((W, H), Image.Resampling.LANCZOS)
+
+
+def draw_jintai_callout(frame, cfg):
+    """Anti-aliased 2x-supersampled biometric medical target ring (bio-mint crosshair ticks + pulse-red ring) & arrow for Channel 3 ('jintai')."""
+    if not isinstance(cfg, dict):
+        return frame
+    c = cfg.get("circle")
+    a = cfg.get("arrow")
+    circ = tuple(float(v) for v in c) if isinstance(c, (list, tuple)) and len(c) == 4 else None
+    arr = tuple(float(v) for v in a) if isinstance(a, (list, tuple)) and len(a) == 4 else None
+    if not circ and not arr:
+        return frame
+    rgba = frame.convert("RGBA")
+    rgba.alpha_composite(_jintai_callout_layer(circ, arr))
+    return rgba.convert("RGB")
+
+
 def nazo_grade(picture):
+    if style.jintai:   # "jintai": keep central skin, hands, anatomy, MRI & microscopy crisp, deep MRI-slate top/foot veil
+        if picture.info.get("zu_exact"):
+            graded = picture.convert("RGBA")
+            graded.alpha_composite(faded(jintai_shade(), 0.72))
+            return graded.convert("RGB")
+        vivid = ImageEnhance.Color(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.07)).enhance(1.08)
+        vivid = vivid.filter(ImageFilter.UnsharpMask(radius=1.0, percent=90, threshold=3))
+        graded = vivid.convert("RGBA")
+        graded.alpha_composite(jintai_shade())
+        return graded.convert("RGB")
+    if style.tabi:   # "tabi": keep central aircraft, cruise ship, hotel & world scenery crisp, deep navy top/foot contrast over bright skies/clouds
+        vivid = ImageEnhance.Color(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.06)).enhance(1.09)
+        vivid = vivid.filter(ImageFilter.UnsharpMask(radius=1.0, percent=90, threshold=3))
+        graded = vivid.convert("RGBA")
+        graded.alpha_composite(tabi_shade())
+        return graded.convert("RGB")
     if style.shoku:   # "shoku": keep central food crisp & appetizing, deep top/foot contrast for white milk/rice/yogurt
         vivid = ImageEnhance.Color(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.06)).enhance(1.08)
         vivid = vivid.filter(ImageFilter.UnsharpMask(radius=1.0, percent=92, threshold=3))
@@ -1643,16 +1757,17 @@ def uchu_whole(image, position, height):
 @lru_cache(maxsize=8)
 def uchu_tag(words):
     """The kicker in a channel-coloured seal at the top left."""
-    compact = style.shoku or style.jinja
-    face = (shoku_font(42) if style.shoku else mincho_font(44) if style.jinja
+    compact = style.shoku or style.jinja or style.tabi or style.jintai
+    face = (tabi_font(42) if (style.tabi or style.jintai) else shoku_font(42) if style.shoku else mincho_font(44) if style.jinja
             else mincho_font(48) if style.edo else face_of(style.family, 48 if style.family == "Sans" else 50, True))
     width = round(face.getlength(words)) + (56 if compact else 64)
     tall = 76 if compact else 84
     layer = Image.new("RGBA", (width, tall), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
     draw.rectangle((0, 0, width, tall - 1), fill=style.tag)
-    if style.kagaku or style.yasei or style.mukashi or style.okane or style.shoku or style.jinja or style.edo:
-        edge_col = "#ffcf56" if style.jinja else style.tag_text
+    if style.kagaku or style.yasei or style.mukashi or style.okane or style.shoku or style.jinja or style.edo or style.tabi or style.jintai:
+        edge_col = ("#ffcf56" if style.jinja else "#ffd166" if style.tabi
+                    else "#4ff0c8" if style.jintai else style.tag_text)
         draw.rectangle((width - 7, 0, width, tall - 1), fill=edge_col)
     draw.text((28 if compact else 30, tall // 2), words, font=face, fill=style.tag_text, anchor="lm")
     return layer
@@ -1662,6 +1777,16 @@ def uchu_label(words):
     if style.meiga or style.kagaku or style.shoku or style.jinja or style.edo:
         return meiga_label(words)
     return uchu_label_rows(words)
+
+
+@lru_cache(maxsize=64)
+def tabi_font(size):
+    """Geometric heavy Japanese TV Black Gothic (MPLUS1p-Black) for Channel 11 travel & Channel 3 human science overlays."""
+    for candidate in ("fonts/MPLUS1p-Black.ttf", "fonts/MPLUSRounded1c-ExtraBold.ttf"):
+        p = Path(__file__).resolve().parent.parent / candidate
+        if p.exists():
+            return ImageFont.truetype(str(p), size)
+    return face_of("Sans", size, True)
 
 
 @lru_cache(maxsize=64)
@@ -1692,30 +1817,39 @@ def meiga_label(words):
     big, _, small = words.partition("｜")
     layer = Image.new("RGBA", (W, 460), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
-    family = style.family if (style.kagaku or style.yasei or style.okane or style.shoku) else "Serif"
+    family = style.family if (style.kagaku or style.yasei or style.okane or style.shoku or style.tabi or style.jintai) else "Serif"
     mark = uchu_mark()
-    max_big = 76 if style.edo else (78 if style.jinja else (80 if style.shoku else (88 if style.kagaku else (92 if family == "Sans" else 96))))
-    min_big = 52 if style.edo else (54 if (style.shoku or style.jinja or style.kagaku) else 56)
+    max_big = (76 if style.edo else 78 if style.jinja else 80 if style.shoku
+               else 82 if (style.tabi or style.jintai)
+               else 88 if style.kagaku else (92 if family == "Sans" else 96))
+    min_big = 52 if style.edo else (54 if (style.shoku or style.jinja or style.kagaku or style.tabi or style.jintai) else 56)
     rows, size = fit(big.strip(), 980, max_big, 2, smallest=min_big)
     face = (mincho_font(size) if (style.edo or style.jinja)
+            else tabi_font(size) if (style.tabi or style.jintai)
             else shoku_font(size) if style.shoku else face_of(family, size, True))
-    stroke_w = 8 if (style.shoku or style.jinja) else (7 if (family == "Sans" or style.edo) else 6)
+    stroke_w = 8 if (style.shoku or style.jinja or style.tabi or style.jintai) else (7 if (family == "Sans" or style.edo) else 6)
     y = 24
     for row in rows.splitlines():
         draw_marked_row(draw, y, row, face, "#ffffff", mark, stroke_w, "#050505")
-        y += size + (14 if (style.edo or style.shoku or style.jinja or style.kagaku) else 20)
+        y += size + (14 if (style.edo or style.shoku or style.jinja or style.kagaku)
+                     else 16 if (style.tabi or style.jintai) else 20)
     if small.strip():
-        words_small, small_size = fit(small.strip(), 940, 42 if (style.edo or style.shoku or style.jinja or style.kagaku) else 44, 1, smallest=30)
-        sub_colour = ("#7ef9ff" if style.kagaku else "#86efac" if style.yasei
+        words_small, small_size = fit(
+            small.strip(), 940,
+            42 if (style.edo or style.shoku or style.jinja or style.kagaku or style.tabi or style.jintai) else 44,
+            1, smallest=30,
+        )
+        sub_colour = ("#99f6e4" if style.jintai else "#7dd3fc" if style.tabi else "#7ef9ff" if style.kagaku else "#86efac" if style.yasei
                       else "#ffd166" if style.shoku else "#ffe08a" if style.jinja else "#ffe8a3" if style.okane
                       else "#f5d78e" if style.edo else "#f3d68e")
         sub_face = (mincho_font(small_size) if (style.edo or style.jinja)
+                    else tabi_font(small_size) if (style.tabi or style.jintai)
                     else shoku_font(small_size) if style.shoku else face_of(family, small_size, True))
         draw_marked_row(draw, y + 6, words_small, sub_face, sub_colour, sub_colour,
-                        6 if (style.edo or style.shoku or style.jinja) else 5, "#050505")
-    soft = ImageChops.offset(layer.getchannel("A"), 0, 6).filter(ImageFilter.GaussianBlur(9))
+                        6 if (style.edo or style.shoku or style.jinja or style.tabi or style.jintai) else 5, "#050505")
+    soft = ImageChops.offset(layer.getchannel("A"), 0, 7).filter(ImageFilter.GaussianBlur(10))
     shadow = Image.new("RGBA", layer.size, (0, 0, 0, 0))
-    shadow_gain = 0.85 if (style.edo or style.shoku or style.jinja) else 0.6
+    shadow_gain = 0.85 if (style.edo or style.shoku or style.jinja or style.tabi or style.jintai) else 0.6
     shadow.putalpha(soft.point(lambda level: round(level * shadow_gain)))
     layer = Image.alpha_composite(shadow, layer)
     box = layer.getbbox() or (0, 0, 1, 1)
@@ -1726,7 +1860,7 @@ def meiga_label(words):
             sc = max_h / cropped.height
             cropped = cropped.resize((max(1, round(cropped.width * sc)), max_h), Image.Resampling.LANCZOS)
         return cropped, ((W - cropped.width) // 2, 226)
-    top_y = MEIGA_LABEL_Y - 24 + box[1]
+    top_y = (MEIGA_LABEL_Y - 34 if (style.tabi or style.jintai) else MEIGA_LABEL_Y - 24) + box[1]
     return cropped, (box[0], top_y)
 
 
@@ -1742,6 +1876,62 @@ def meiga_wall():
     wall = small.resize((W, H), Image.Resampling.BICUBIC).filter(ImageFilter.GaussianBlur(10))
     grain = Image.effect_noise((W // 2, H // 2), 9).resize((W, H), Image.Resampling.BICUBIC)
     return Image.blend(wall, Image.merge("RGB", (grain, grain, grain)).point(lambda level: level // 6), 0.08)
+
+
+@lru_cache(maxsize=1)
+def jintai_shade():
+    """"jintai": C1-smooth deep MRI-slate (6, 17, 21) top & bottom veil so white/bio-mint MPLUS1p-Black typography and
+    the 人体データ card stay 100% legible over bright skin, bathwater, white lab coats, or microscopy while keeping y = 485..1185 uncovered."""
+    col = Image.new("L", (1, H), 0)
+    px = col.load()
+    for y in range(H):
+        if y <= 158:
+            a = 198
+        elif y < 485:
+            t = (y - 158) / 327.0
+            s = t * t * (3.0 - 2.0 * t)
+            a = round(198 * (1.0 - s))
+        elif y <= 1185:
+            a = 0
+        elif y < 1518:
+            t = (y - 1185) / 333.0
+            s = t * t * (3.0 - 2.0 * t)
+            a = round(214 * s)
+        else:
+            t = (y - 1518) / max(1.0, H - 1 - 1518)
+            a = 214 + round(14 * (t * t * (3.0 - 2.0 * t)))
+        px[0, y] = min(228, a)
+    shade = Image.new("RGBA", (W, H), (6, 17, 21, 255))
+    shade.putalpha(col.resize((W, H), Image.Resampling.BILINEAR))
+    return shade
+
+
+@lru_cache(maxsize=1)
+def tabi_shade():
+    """"tabi": C1-smooth deep horizon-navy top & bottom veil so white/gold MPLUS1p-Black typography and the 現地データ card
+    stay 100% legible over bright clouds, white airliner hulls, cruise decks, or sunny skies while keeping central y = 485..1185 vivid."""
+    col = Image.new("L", (1, H), 0)
+    px = col.load()
+    for y in range(H):
+        if y <= 158:
+            a = 198
+        elif y < 485:
+            t = (y - 158) / 327.0
+            s = t * t * (3.0 - 2.0 * t)
+            a = round(198 * (1.0 - s))
+        elif y <= 1185:
+            a = 0
+        elif y < 1518:
+            t = (y - 1185) / 333.0
+            s = t * t * (3.0 - 2.0 * t)
+            a = round(214 * s)
+        else:
+            t = (y - 1518) / max(1.0, H - 1 - 1518)
+            a = 214 + round(14 * (t * t * (3.0 - 2.0 * t)))
+        px[0, y] = min(228, a)
+    shade = Image.new("RGBA", (W, H), (7, 15, 28, 255))
+    shade.putalpha(col.resize((W, H), Image.Resampling.BILINEAR))
+    return shade
 
 
 @lru_cache(maxsize=1)
@@ -1860,7 +2050,7 @@ def uchu_label_rows(words):
     a dark outline and a soft shadow; 1 or 2 rows ("\n"). Returns the layer, cut to what it holds, and where it goes."""
     layer = Image.new("RGBA", (W, 420), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
-    family = style.family if (style.kagaku or style.yasei or style.okane or style.shoku) else "Serif"
+    family = style.family if (style.kagaku or style.yasei or style.okane or style.shoku or style.tabi) else "Serif"
     rows, size = fit(words, 980, IKIMONO_LABEL if style.ikimono else 112, 2, smallest=64)
     face = face_of(family, size, True)
     y = 24
@@ -1881,6 +2071,10 @@ def uchu_mark():
         return IKIMONO_YELLOW
     if style.yasei:
         return "#ffd43b"
+    if style.jintai:
+        return "#4ff0c8"
+    if style.tabi:
+        return "#ffd166"
     if style.shoku:
         return "#ffb703"
     if style.kagaku:
@@ -1896,14 +2090,29 @@ def uchu_mark():
 
 @lru_cache(maxsize=32)
 def uchu_edge_ribbon(words):
-    """Slim non-blocking bottom-edge summary/rule/ingredient ribbon (y=1726) for kagaku, yasei, mukashi, okane, shoku, jinja, edo."""
+    """Slim non-blocking bottom-edge summary/rule/ingredient ribbon (y=1726) for kagaku, yasei, mukashi, okane, shoku, jinja, edo, tabi, jintai."""
     clean = " ".join(words.splitlines()).strip()
-    if style.shoku or style.jinja:
+    if style.shoku or style.jinja or style.tabi or style.edo or style.jintai:
         if style.jinja:
             clean = re.sub(r"^(正しい作法|神社の作法|参拝の心得|年末年始の心得|作法|マナー)[：:]\s*", "", clean)
             badge_txt, face_fn = "正しい作法", mincho_font
             card_fill, outline_col, badge_fill = (15, 10, 8, 236), (255, 207, 86, 220), (184, 29, 19, 255)
             row1_col, row2_col = "#fff8e7", "#ffe49e"
+        elif style.edo:
+            clean = re.sub(r"^(江戸史料|史料記録|江戸データ|当時の物価|現代換算|暮らし|史料|記録)[：:]\s*", "", clean)
+            badge_txt, face_fn = "江戸史料", mincho_font
+            card_fill, outline_col, badge_fill = (14, 10, 8, 236), (242, 193, 78, 220), (158, 27, 20, 255)
+            row1_col, row2_col = "#fff8e7", "#f5d78e"
+        elif style.jintai:
+            clean = re.sub(r"^(人体データ|医学データ|脳科学データ|生体データ|研究データ|実験データ|ポイント)[：:]\s*", "", clean)
+            badge_txt, face_fn = "人体データ", tabi_font
+            card_fill, outline_col, badge_fill = (6, 18, 22, 238), (79, 240, 200, 220), (15, 118, 110, 255)
+            row1_col, row2_col = "#ecfeff", "#99f6e4"
+        elif style.tabi:
+            clean = re.sub(r"^(現地データ|旅の裏知識|乗り物データ|世界データ|ポイント)[：:]\s*", "", clean)
+            badge_txt, face_fn = "現地データ", tabi_font
+            card_fill, outline_col, badge_fill = (8, 16, 28, 236), (125, 211, 252, 220), (11, 79, 138, 255)
+            row1_col, row2_col = "#f0f9ff", "#ffe599"
         else:
             badge_txt, face_fn = "原材料チェック", shoku_font
             card_fill, outline_col, badge_fill = (16, 11, 8, 232), (255, 183, 3, 215), (196, 26, 26, 255)
@@ -1950,7 +2159,7 @@ def uchu_edge_ribbon(words):
         top_y = 1718 if len(rows) == 1 else 1692
         return layer, ((W - pill_w) // 2, top_y)
     clean = clean.replace("｜", "／")
-    family = style.family if (style.kagaku or style.yasei or style.okane or style.shoku) else "Serif"
+    family = style.family if (style.kagaku or style.yasei or style.okane or style.shoku or style.tabi or style.jintai) else "Serif"
     fitted, size = fit(clean, 910, 36, 1, smallest=26)
     fitted = fitted.replace("\n", " ")
     face = mincho_font(size) if style.edo else face_of(family, size, True)
@@ -2200,20 +2409,22 @@ def kiroku_stage_plate(stage_shot: Image.Image, photo=None) -> Image.Image:
 
 
 def uchu_layout(beat, release, has_photo):
-    """The "uchu" frame & specialized uncovered channel frames (kagaku, yasei, mukashi, okane, shoku, jinja, edo, meiga)."""
+    """The "uchu" frame & specialized uncovered channel frames (kagaku, yasei, mukashi, okane, shoku, jinja, edo, tabi, jintai, meiga)."""
     parts = []
-    specialized = style.kagaku or style.yasei or style.mukashi or style.okane or style.shoku or style.jinja or style.edo
+    specialized = (style.kagaku or style.yasei or style.mukashi or style.okane
+                   or style.shoku or style.jinja or style.edo or style.tabi or style.jintai)
     if release.kicker:
-        tag_y = 134 if (style.shoku or style.jinja or style.kagaku or style.edo) else UCHU_TAG_Y
+        tag_y = 134 if (style.shoku or style.jinja or style.kagaku or style.edo) else (166 if (style.tabi or style.jintai) else UCHU_TAG_Y)
         parts.append(("fixed", uchu_tag(release.kicker), (0, tag_y), 0))
     if not has_photo:
         image = (ikimono_page() if style.ikimono else meiga_wall() if style.meiga else starfield(H)).copy()
         chapter = beat.value or beat.label
-        family = style.family if (style.kagaku or style.yasei or style.okane or style.shoku) else "Serif"
+        family = style.family if (style.kagaku or style.yasei or style.okane or style.shoku or style.tabi or style.jintai) else "Serif"
 
         def head(d):
             words, size = fit(chapter, 980, 140, 2, smallest=72)
-            face = mincho_font(size) if (style.edo or style.jinja) else face_of(family, size, True)
+            face = (mincho_font(size) if (style.edo or style.jinja)
+                    else tabi_font(size) if (style.tabi or style.jintai) else face_of(family, size, True))
             rows = words.splitlines()
             for index, row in enumerate(rows):
                 draw_marked_row(d, 760 + index * (size + 24) - (len(rows) - 1) * (size + 24) // 2, row, face,
@@ -2221,7 +2432,8 @@ def uchu_layout(beat, release, has_photo):
 
         def name(d):
             words, size = fit(beat.headline, 940, 60, 2, smallest=42)
-            n_face = mincho_font(size) if (style.edo or style.jinja) else face_of(family, size, True)
+            n_face = (mincho_font(size) if (style.edo or style.jinja)
+                      else tabi_font(size) if (style.tabi or style.jintai) else face_of(family, size, True))
             for index, row in enumerate(words.splitlines()):
                 draw_marked_row(d, 960 + index * (size + 20), row, n_face, "#ffffff",
                                 uchu_mark(), 5, "#050505")
@@ -2240,7 +2452,7 @@ def uchu_layout(beat, release, has_photo):
         parts.append(("row", art, at, 0))
     if specialized and beat.evidence:
         ribbon, ribbon_at = uchu_edge_ribbon(beat.evidence)
-        ribbon_kind = "fixed" if (style.shoku or style.edo or style.jinja) else "row"
+        ribbon_kind = "fixed" if (style.shoku or style.edo or style.jinja or style.tabi or style.jintai) else "row"
         parts.append((ribbon_kind, ribbon, ribbon_at, 0 if ribbon_kind == "fixed" else 1))
     return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), [part for part in parts if part]
 
@@ -3703,7 +3915,7 @@ class Scene:
         of the video stays at most HOOK_SECONDS and the others share the rest (owner, 21/11/2026: "ảnh hook đầu
         không quá 5s")."""
         count, total = len(self.photos), self.end - self.start
-        if ((style.kiroku or style.talk == "2ch" or style.meiga or style.kagaku or style.shoku or style.jinja or style.edo)
+        if ((style.kiroku or style.talk == "2ch" or style.meiga or style.kagaku or style.shoku or style.jinja or style.edo or style.tabi or style.jintai)
                 and any(photo.line > 0 for photo in self.photos[1:])):
             # "kiroku": a picture that names its line ("line") comes in as the voice reaches that line (a map, a
             # figure drawn in code starts with the words it shows); the pictures between two such share the time
@@ -3839,7 +4051,7 @@ class Scene:
         height = height or self.height
         if photo.footage:   # a clip plays at its own speed (slowed when it is shorter than its place), closing in a little
             frame = photo.footage.at(local * length, length + PHOTO_FADE)
-            if (style.kiroku or style.edo) and height == H and frame.size == (W, H):
+            if (style.kiroku or style.edo or style.jintai) and height == H and frame.size == (W, H):
                 frame = frame.copy()
                 frame.info["zu_exact"] = True
                 return frame   # 1080x1920 kiroku_zu map/figure clip: 1:1 pixel-exact, never crop edge labels
@@ -3848,7 +4060,7 @@ class Scene:
             # its place plays a little slower so that it lasts (the goods channel shows one clip a product)
             rate = min(1.0, photo.clip.length() / max(0.1, length + PHOTO_FADE))
             cframe = clip_frame(photo, local * length * rate)
-            if (style.kiroku or style.edo) and height == H and cframe.size == (W, H):
+            if (style.kiroku or style.edo or style.jintai) and height == H and cframe.size == (W, H):
                 cframe.info["zu_exact"] = True
                 return cframe   # 1080x1920 kiroku_zu map/figure clip: 1:1 pixel-exact, never crop edge labels
             photo = replace(photo, image=cframe, depth=False)
@@ -3939,10 +4151,20 @@ class Scene:
                 frame.paste(fushi_grade(picture), (0, self.top))
             elif style.layout == "nazo":   # the cinematic grade (or finished 4:3 Center-Stage plate when self.window is True)
                 frame.paste(picture if self.window else nazo_grade(picture), (0, self.top))
+                if style.tabi:
+                    t_list = (self.release.extra or {}).get("scene_tabis") or ()
+                    t_cfg = t_list[self.index] if self.index < len(t_list) else None
+                    if isinstance(t_cfg, dict) and self.shown[0] == int(t_cfg.get("pic", 0)):
+                        frame = draw_tabi_callout(frame, t_cfg)
+                elif style.jintai:
+                    j_list = (self.release.extra or {}).get("scene_jintais") or ()
+                    j_cfg = j_list[self.index] if self.index < len(j_list) else None
+                    if isinstance(j_cfg, dict) and self.shown[0] == int(j_cfg.get("pic", 0)):
+                        frame = draw_jintai_callout(frame, j_cfg)
                 top_note = photo.note or (
                     self.beat.headline if (not self.beat.value and (style.kagaku or style.yasei or style.mukashi
                                                                     or style.okane or style.shoku or style.jinja
-                                                                    or style.edo)) else ""
+                                                                    or style.edo or style.tabi or style.jintai)) else ""
                 )
                 if style.uchu and top_note:   # "uchu": what the picture shows (or scene headline fallback), big at top
                     art, at = uchu_label(top_note)
@@ -4103,7 +4325,10 @@ class Scene:
                     part = picture.crop((0, 0, width, picture.height))
                     frame.paste(part, (x, y), part)
                 continue
-            amount = (age - start - 0.22 - 0.13 * order) / 0.45
+            if self.index == 0 and (style.tabi or style.jintai or style.shoku or style.edo or style.jinja or style.kagaku):
+                amount = 1.0
+            else:
+                amount = (age - start - 0.22 - 0.13 * order) / 0.45
             if amount <= 0:
                 continue
             amount = 1 - (1 - min(1.0, amount)) ** 3
@@ -4407,11 +4632,12 @@ def _cached_plain_caption_layer(style_sig: tuple, keywords_key: tuple, display_k
         face, step, stroke, mark = face_of("Serif", KAMI_CAPTION, True), KAMI_CAPTION + 20, 7, "#ffffff"
     elif style.retro:   # "showa": white gothic, a heavy black outline, the keywords in yellow
         face, step, stroke, mark = face_of("Sans", SHOWA_CAPTION, True), SHOWA_CAPTION + 22, 9, SHOWA_YELLOW
-    elif style.uchu:   # "uchu" & specialized uncovered frames: Sans for kagaku/yasei/okane/shoku, Serif for mukashi/jinja/edo
-        fam = style.family if (style.kagaku or style.yasei or style.okane or style.shoku) else "Serif"
+    elif style.uchu:   # "uchu" & specialized uncovered frames: Sans for kagaku/yasei/okane/shoku/tabi/jintai, Serif for mukashi/jinja/edo
+        fam = style.family if (style.kagaku or style.yasei or style.okane or style.shoku or style.tabi or style.jintai) else "Serif"
         cap_face = (mincho_font(UCHU_CAPTION) if (style.edo or style.jinja)
+                    else tabi_font(UCHU_CAPTION) if (style.tabi or style.jintai)
                     else shoku_font(UCHU_CAPTION) if style.shoku else face_of(fam, UCHU_CAPTION, True))
-        cap_stroke = 8 if (style.shoku or style.jinja) else (7 if (fam == "Sans" or style.edo) else 6)
+        cap_stroke = 8 if (style.shoku or style.jinja or style.tabi or style.jintai) else (7 if (fam == "Sans" or style.edo) else 6)
         face, step, stroke, mark = cap_face, UCHU_CAPTION + 22, cap_stroke, uchu_mark()
     else:
         face, step, stroke, mark = face_of("Serif", NAZO_CAPTION, True), NAZO_CAPTION + 22, 5, NAZO_ORANGE
@@ -4420,8 +4646,8 @@ def _cached_plain_caption_layer(style_sig: tuple, keywords_key: tuple, display_k
     draw = ImageDraw.Draw(layer)
     for index, row in enumerate(rows):
         draw_marked_row(draw, 10 + step * index, row, face, "#ffffff", mark, stroke, "#050505")
-    if style.edo or style.shoku or style.jinja:
-        layer = shadowed(layer, spread=7, strength=0.80 if (style.shoku or style.jinja) else 0.78, drop=4)
+    if style.edo or style.shoku or style.jinja or style.tabi or style.jintai:
+        layer = shadowed(layer, spread=7, strength=0.80 if (style.shoku or style.jinja or style.tabi or style.jintai) else 0.78, drop=4)
     return layer, height
 
 
@@ -4429,7 +4655,8 @@ def draw_plain_caption(image, caption, age=1.0):
     """"kami" and "nazo": the whole caption is there at once (the shorts these frames follow print each line whole):
     "kami" white with a heavy black outline, "nazo" white with a dark outline and its keywords in orange."""
     sig = (style.layout, style.family, style.retro, style.uchu, style.kagaku, style.yasei,
-           style.okane, style.shoku, style.jinja, style.edo, style.mukashi, uchu_mark() if style.uchu else "")
+           style.okane, style.shoku, style.jinja, style.edo, style.tabi, style.jintai, style.mukashi,
+           uchu_mark() if style.uchu else "")
     layer, height = _cached_plain_caption_layer(
         sig, tuple(KEYWORDS), str(DISPLAY_FONT or ""), bool(FX.get("face")), caption
     )
@@ -4674,8 +4901,9 @@ def draw_nazo_quote(image, line, age, hook):
     middle = (STAGE_CAPTION_Y if center_staged else IKIMONO_HOOK_Y if style.ikimono
               else MEIGA_HOOK_Y if style.meiga else H * (UCHU_HOOK if style.uchu else 0.47))
     y = round(middle - step * len(rows) / 2)
-    sans_hook = style.drama or style.kagaku or style.yasei or style.okane or style.shoku
+    sans_hook = style.drama or style.kagaku or style.yasei or style.okane or style.shoku or style.tabi or style.jintai
     face = (mincho_font(size) if (style.edo or style.jinja)
+            else tabi_font(size) if (style.tabi or style.jintai)
             else shoku_font(size) if style.shoku else face_of("Sans" if sans_hook else "Serif", size, True))
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
@@ -4685,7 +4913,7 @@ def draw_nazo_quote(image, line, age, hook):
         draw_marked_row(draw, y + index * step, row, face, "#ffffff", mark_colour, stroke_w, "#050505")
     soft = ImageChops.offset(layer.getchannel("A"), 0, 6).filter(ImageFilter.GaussianBlur(9))
     shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    shadow.putalpha(soft.point(lambda level: round(level * (0.84 if (style.edo or style.shoku or style.jinja) else 0.6))))
+    shadow.putalpha(soft.point(lambda level: round(level * (0.84 if (style.edo or style.shoku or style.jinja or style.tabi or style.jintai) else 0.6))))
     image.paste(shadow, (0, 0), shadow)
     image.paste(layer, (0, 0), layer)
 

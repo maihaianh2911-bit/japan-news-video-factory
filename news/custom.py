@@ -25,8 +25,8 @@ STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "sce
 STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide", "album", "magazine", "jidai", "goods",
           "kami", "nazo", "jiken", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "bbs", "2ch",
           "countdown", "kiroku", "uchu", "xpost", "fushi", "ikimono", "meiga", "chiri", "neon", "edo",
-          "kagaku", "mukashi", "okane", "shoku", "jinja", "ura", "yasei")
-UNCOVERED_STYLES = ("edo", "kagaku", "mukashi", "okane", "shoku", "jinja", "ura", "yasei")
+          "kagaku", "mukashi", "okane", "shoku", "jinja", "ura", "yasei", "tabi", "jintai")
+UNCOVERED_STYLES = ("edo", "kagaku", "mukashi", "okane", "shoku", "jinja", "ura", "yasei", "tabi", "jintai")
 # "fushi" (channel 14, owner 9/12/2026: "chốt kênh này vào kênh 14", then "Ok chốt, đẩy lên nhánh main thay cho luật
 # cũ"): harsh truths about money and life over drawn Showa caricatures. The first scene is the cover: the "masthead"
 # (the title, FUSHI_TITLE characters at most) in a grey box, the "kicker" (「残酷な理由3選」) under it; a scene's "value"
@@ -54,7 +54,7 @@ STAGES = ("script", "find", "render")
 NEW_RULES = "2026-12-09"   # stories dated from this day: no picture or cut twice in a video, source cuts apart
 COLOUR = re.compile(r"^#[0-9a-fA-F]{6}$")
 SCENE_KEYS = {"label", "headline", "lines", "value", "evidence", "photo", "cut", "why", "era", "speaker", "points",
-              "product", "map", "neon", "ura", "yasei", "okane"}
+              "product", "map", "neon", "ura", "yasei", "okane", "tabi", "jintai"}
 LINE_KEYS = {"text", "say", "quote", "sound", "who", "post", "reply", "tag", "strong", "yellow"}
 QUOTE_MOST = 56   # characters of a quote line: 4 rows (owner, 21/11/2026: 3 rows, 42; 25/11/2026: "Cho phép kể hết ý chứ k ép xuống 3 dòng")
 PHOTO_KEYS = {"pick", "focus", "fit", "move", "tone", "depth", "start", "seconds", "enhance", "note", "line"}
@@ -433,6 +433,9 @@ def validate(data, name=None):
         if "okane" in scene and scene["okane"] is not None:
             if data.get("style") != "okane" or not isinstance(scene["okane"], dict):
                 problems.append(f'{where}: "okane" must be an object on a "style": "okane" scene')
+        if "tabi" in scene and scene["tabi"] is not None:
+            if data.get("style") != "tabi" or not isinstance(scene["tabi"], dict):
+                problems.append(f'{where}: "tabi" must be an object on a "style": "tabi" scene')
         for key in ("label", "value", "evidence", "era"):
             problems += text_problem(scene.get(key), f'{where}: "{key}"', required=False)
         lines = scene.get("lines")
@@ -499,20 +502,24 @@ def validate(data, name=None):
         problems += edo_problems(data)
         problems += shoku_problems(data)
         problems += jinja_problems(data)
+        problems += tabi_problems(data)
+        problems += jintai_problems(data)
         problems += twoch_problems(data)
         problems += neon_problems(data)
         problems += chiri_problems(data)
     return problems
 
 
-TEN_CHANNEL_STYLES = ("magazine", "kagaku", "yasei", "ura", "kiroku", "okane", "edo", "shoku", "jinja", "2ch")
+TEN_CHANNEL_STYLES = ("magazine", "kagaku", "jintai", "yasei", "ura", "kiroku", "okane", "edo", "shoku", "jinja", "tabi", "2ch")
 BANNED_CAPTION_HASHTAGS = {
     "#皇室の物語", "#皇室秘話", "#令和の皇室", "#皇室の話題", "#昭和の物語",
+    "#人体の衝撃科学", "#脳と睡眠の謎", "#体の不思議チェック", "#人体データ",
     "#野生と深海の謎", "#生き物の衝撃科学",
     "#社会の裏ルール", "#昔ばなし裏録",
-    "#江戸秘録",
+    "#江戸秘録", "#江戸の裏知識", "#江戸史料",
     "#食と健康の裏知識", "#原材料チェック",
     "#神社の作法", "#日本の禁忌", "#神社の裏知識", "#正しい作法",
+    "#旅と乗り物の裏知識", "#世界の衝撃雑学", "#ホテルと空港の謎", "#現地データ",
     "#2chスカッと", "#家族の修羅場", "#遺産相続スカッと",
 }
 K1_SEALS = {"皇室の物語", "皇室の話題", "皇室秘話", "令和の皇室"}
@@ -522,10 +529,12 @@ KAGAKU_FILLER_HOOKS = ("ご存じでしょうか", "ご存知でしょうか", "
 CHIRI_FILLER_HOOKS = ("日本の地図をよく見ると", "地図をよく見ると", "地図を眺めていると", *KAGAKU_FILLER_HOOKS)
 URA_FUNNEL_SPAM = ("プロフ", "プロフィール", "公式LINE", "LINE登録", "無料講座", "オンラインサロン", "メルマガ", "リンクから")
 URA_BW_TRIGGERS = ("本当に怖いのは", "本当に残酷なのは", "ここからが地獄", "ここからだ", "最大の罠はここから")
-KIROKU_ZU_RE = re.compile(r"(?:^|/)(?:chizu|kazu|sunpou|map|zu)[-_]", re.I)
+KIROKU_ZU_RE = re.compile(r"(?:^|/)(?:chizu|kazu|sunpou|kurashi|bukka|madori|jintai|map|zu)[-_]", re.I)
 OKANE_DIRECT_BODY_RE = re.compile(r"^(?:「)?(?:第[0-9０-９一二三四五]+位|[1１]つ目|まず[1１]つ目|①|実はこの|結論から)")
 OKANE_STIFF_ENDINGS = ("覚えておいてください", "いかがでしたか", "いかがでしょうか", "参考になれば幸いです")
 OKANE_SPOKEN_MARKERS = ("だよ", "だね", "注意して", "気をつけて", "確認してね", "チェックして", "見てみて", "してみて", "なんだ", "ちゃう", "知ってた")
+EDO_SEALS = {"江戸秘録", "江戸の暮らし", "江戸の裏知識"}
+EDO_SLOW_PREAMBLES = ("江戸時代の人々は", "江戸時代の暮らしは", "かつての日本では", "歴史の授業では", "昔の人々は")
 EDO_ABSTRACT_ENDINGS = ("裏で縛り続けていたのです", "今に伝えているのです", "歴史に刻まれているのです", "考えさせられます", "いかがでしたか", "いかがでしょうか")
 SHOKU_BRAND_TABOO = (
     "スジャータ", "ベターハーフ", "パスコ", "山崎製パン", "ヤマザキ", "フジパン", "シャウエッセン",
@@ -535,6 +544,12 @@ SHOKU_BRAND_TABOO = (
 SHOKU_SLOW_PREAMBLES = ("健康や手軽さのために", "健康のために毎朝食べているのに")
 JINJA_SEALS = {"神社の作法", "日本の禁忌", "神社の裏知識"}
 JINJA_SLOW_PREAMBLES = ("初詣やお参りで良かれと思って", "年末年始や初詣の前にぜひ", "お参りに行くときに知っておきたい")
+TABI_SEALS = {"旅と乗り物の裏知識", "世界の衝撃雑学", "ホテルと空港の謎"}
+TABI_SLOW_PREAMBLES = ("旅行に行くときに", "海外旅行が好きな皆さん", "飛行機に乗るときに皆さんは", "日本の美しい絶景を", "死ぬまでに行きたい日本の絶景")
+JINTAI_SEALS = {"人体の衝撃科学", "脳と睡眠の謎", "体の不思議チェック"}
+JINTAI_SLOW_PREAMBLES = ("人間の体には", "私たちの体には", "健康のために大切な", "皆さんは毎日", "普段何気なく")
+JINTAI_SHOKU_OVERLAP = ("スーパーの食品", "食品添加物", "原材料名", "コーヒーフレッシュ", "菓子パン", "みりん風調味料", "加工食品")
+JINTAI_MEDICAL_CLAIMS = ("絶対に治る", "がんが消える", "100%治る", "必ず治る")
 JINJA_NHK_READINGS = {
     "手水舎": ("ちょうずや",),
     "御札": ("おふだ",),
@@ -854,12 +869,13 @@ def okane_problems(data):
 
 
 def edo_problems(data, extra_caption=""):
-    """Channel 8 ('style': 'edo') Edo–Sengoku documentary quality gates modeled on winning #221 (28.9% full watch)."""
+    """Channel 8 ('style': 'edo') 2-pillar Edo Daily Life (江戸の暮らし / 江戸の裏知識) & Edo–Sengoku Secret Records (江戸秘録) gates."""
     if data.get("style") != "edo":
         return []
     problems = []
-    if (data.get("kicker") or "").strip() != "江戸秘録":
-        problems.append(f'"edo" requires crimson seal "kicker": "江戸秘録", got {data.get("kicker")!r}')
+    kicker = (data.get("kicker") or "").strip()
+    if kicker not in EDO_SEALS:
+        problems.append(f'"edo" requires crimson seal "kicker" in {sorted(EDO_SEALS)!r}, got {data.get("kicker")!r}')
 
     fx = data.get("fx") if isinstance(data.get("fx"), dict) else {}
     if fx.get("enhance") is False:
@@ -872,16 +888,31 @@ def edo_problems(data, extra_caption=""):
         return problems
 
     first_lines = scenes[0].get("lines") or []
+    l0_text = ""
     if first_lines:
         l0 = first_lines[0]
         l0_text = (l0 if isinstance(l0, str) else (l0.get("text") or "")).replace("\n", "").strip()
         if not (isinstance(l0, dict) and l0.get("quote")):
             problems.append('scene 1, line 1: "edo" requires "quote": true on the 0.0s hook line so the low hook quote appears from Frame 0')
-        for filler in KAGAKU_FILLER_HOOKS:
+        for filler in KAGAKU_FILLER_HOOKS + EDO_SLOW_PREAMBLES:
             if filler in l0_text:
                 problems.append(f'scene 1, line 1: "edo" bans textbook filler hook phrasing {filler!r}')
         if len(l0_text) > 46:
-            problems.append(f'scene 1, line 1: "edo" hook line is {len(l0_text)} chars (must be <= 46 chars hitting the core human terror/paradox within 0–2s)')
+            problems.append(f'scene 1, line 1: "edo" hook line is {len(l0_text)} chars (must be <= 46 chars hitting the core human shock/paradox within 0–2s)')
+
+    # Countdown tension (第4位/第3位 -> 第1位) for Edo daily-life listicles (…選 / ランキング)
+    title_str = (data.get("title") or "") + " " + l0_text
+    if re.search(r"[2-9２-９]選|ランキング", title_str):
+        body_chunks = []
+        for sc in scenes:
+            for k in ("headline", "value", "evidence", "label"):
+                if isinstance(sc.get(k), str):
+                    body_chunks.append(sc[k])
+            for ln in sc.get("lines") or []:
+                body_chunks.append(ln if isinstance(ln, str) else (ln.get("text") or ""))
+        body_blob = " ".join(body_chunks)
+        if "第1位" not in body_blob and "第１位" not in body_blob:
+            problems.append('"edo" list videos (…選 / ランキング) must use countdown order (第4位/第3位 → 第1位) instead of flat 1つ目..4つ目')
 
     last_lines = scenes[-1].get("lines") or []
     if last_lines:
@@ -889,7 +920,7 @@ def edo_problems(data, extra_caption=""):
         last_txt = (ln_last if isinstance(ln_last, str) else (ln_last.get("text") or "")).strip()
         for bad_end in EDO_ABSTRACT_ENDINGS:
             if bad_end in last_txt:
-                problems.append(f'final line: "edo" bans abstract textbook summary ending {bad_end!r} (end on a concrete historical artifact, grave, or surviving site)')
+                problems.append(f'final line: "edo" bans abstract textbook summary ending {bad_end!r} (end on a concrete historical artifact, surviving custom/word, museum replica, or site)')
 
     searches = data.get("searches") or []
     if data.get("stage") == "render":
@@ -909,7 +940,7 @@ def edo_problems(data, extra_caption=""):
             elif q.startswith("file:stories/media/") and q.lower().endswith((".jpg", ".jpeg", ".png", ".webp")):
                 has_local_ai_img = True
         if zu_count < 1:
-            problems.append('"edo" at stage "render" requires at least 1 animated historical route/region map ("tools/kiroku_zu.py")')
+            problems.append('"edo" at stage "render" requires at least 1 animated historical map or Edo daily-life/price diagram ("tools/kiroku_zu.py": chizu/kurashi/kazu/sunpou)')
         if extra_caption and has_local_ai_img and "イメージ画像" not in extra_caption:
             problems.append('caption: "edo" story uses custom illustration(s) in stories/media/ and must include "一部イメージ画像を含みます" in caption.txt')
     elif extra_caption:
@@ -1152,6 +1183,210 @@ def jinja_problems(data):
         vid_count = sum(1 for p in all_picks if is_vid_pick(p))
         if all_picks and vid_count / len(all_picks) < 0.40:
             problems.append(f'"jinja" at stage "render" requires >= 40% moving .mp4 shrine B-roll clips, got {vid_count}/{len(all_picks)}')
+    return problems
+
+
+def tabi_problems(data, extra_caption=""):
+    """Channel 11 ('style': 'tabi') 3-pillar Travel, Transit & World Wonders gates (anti-0:02 drop-off, countdown & 4K Video-First)."""
+    if data.get("style") != "tabi":
+        return []
+    problems = []
+    kicker = (data.get("kicker") or "").strip()
+    if kicker not in TABI_SEALS:
+        problems.append(f'"tabi" requires horizon-blue seal "kicker" in {sorted(TABI_SEALS)!r}, got {data.get("kicker")!r}')
+
+    fx = data.get("fx") if isinstance(data.get("fx"), dict) else {}
+    if fx.get("enhance") is False:
+        problems.append('"tabi" must not set "fx.enhance": false (keep aircraft, cruise ship, hotel & world visuals crisp)')
+
+    scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
+    if not scenes:
+        return problems
+
+    # 1. Validate optional scene["tabi"] callout coordinates (circle / arrow / pic)
+    for sc_i, sc in enumerate(scenes, 1):
+        t_cfg = sc.get("tabi")
+        if isinstance(t_cfg, dict):
+            unknown_t = sorted(set(t_cfg) - {"circle", "arrow", "pic"})
+            if unknown_t:
+                problems.append(f'scene {sc_i}, tabi: unknown key(s) {unknown_t!r} (allowed: "circle", "arrow", "pic")')
+            for c_key in ("circle", "arrow"):
+                val = t_cfg.get(c_key)
+                if val is not None:
+                    if (not isinstance(val, (list, tuple)) or len(val) != 4
+                            or not all(isinstance(v, (int, float)) and not isinstance(v, bool) and 0.0 <= float(v) <= 1.0 for v in val)):
+                        problems.append(f'scene {sc_i}, tabi.{c_key}: must be 4 normalized numbers in [0.0, 1.0], got {val!r}')
+            if "pic" in t_cfg and (not isinstance(t_cfg["pic"], int) or isinstance(t_cfg["pic"], bool) or t_cfg["pic"] < 0):
+                problems.append(f'scene {sc_i}, tabi.pic: must be a non-negative integer picture index, got {t_cfg["pic"]!r}')
+
+    # 2. Scene 1 (0.0s): "quote": true, <= 46 chars, direct paradox/shock hook (ban tourist-brochure filler)
+    first_lines = scenes[0].get("lines") or []
+    l0_text = ""
+    if first_lines:
+        l0 = first_lines[0]
+        l0_text = (l0 if isinstance(l0, str) else (l0.get("text") or "")).replace("\n", "").strip()
+        if not (isinstance(l0, dict) and l0.get("quote")):
+            problems.append('scene 1, line 1: "tabi" requires "quote": true on the 0.0s hook line so Frame 0 displays the shock hook')
+        for filler in KAGAKU_FILLER_HOOKS + TABI_SLOW_PREAMBLES:
+            if filler in l0_text:
+                problems.append(f'scene 1, line 1: "tabi" bans slow brochure preamble {filler!r} (hit the shock paradox/number at 0.0s)')
+        if len(l0_text) > 46:
+            problems.append(f'scene 1, line 1: "tabi" hook line is {len(l0_text)} chars (must be <= 46 chars so Scene 2 starts by ~4.5s)')
+
+    # 3. Countdown tension (第4位/第3位 -> 第1位) for listicles (…選 / ランキング)
+    text_chunks = [("title", data.get("title") or "")]
+    if extra_caption:
+        text_chunks.append(("caption", extra_caption))
+    for sc_i, sc in enumerate(scenes, 1):
+        for k in ("headline", "value", "evidence", "label"):
+            if isinstance(sc.get(k), str):
+                text_chunks.append((f"scene {sc_i} {k}", sc[k]))
+        for ln_i, ln in enumerate(sc.get("lines") or [], 1):
+            t = ln if isinstance(ln, str) else (ln.get("text") or "")
+            text_chunks.append((f"scene {sc_i}, line {ln_i}", t))
+    title_str = (data.get("title") or "") + " " + l0_text
+    if re.search(r"[2-9２-９]選|ランキング", title_str):
+        body_blob = " ".join(txt for where, txt in text_chunks if where not in ("title", "caption"))
+        if "第1位" not in body_blob and "第１位" not in body_blob:
+            problems.append('"tabi" list videos (…選 / ランキング) must use countdown order (第4位/第3位 → 第1位) instead of flat 1つ目..4つ目')
+
+    # 4. Ban funeral Satie piano BGM & catch broken "url:...mp4" searches
+    searches = data.get("searches") or []
+    for s_idx, q in enumerate(searches, 1):
+        if isinstance(q, str) and q.strip().startswith("url:") and q.strip().lower().endswith(".mp4"):
+            problems.append(f'searches[{s_idx}]: video URL must use "video:" prefix instead of "url:" ({q!r})')
+    music = data.get("music")
+    if isinstance(music, dict) and isinstance(music.get("pick"), str):
+        m = PICK.match(music["pick"])
+        if m and int(m[1]) <= len(searches):
+            mq = searches[int(m[1]) - 1].lower()
+            if "satie-gymnopedie" in mq or "satie-gnossienne" in mq:
+                problems.append('"tabi" bans melancholic funeral Satie piano BGM on travel, transit & world videos')
+
+    # 5. Render-stage 0.0s moving 4K B-roll + >=15 rapid cuts + >=45% moving video share
+    if data.get("stage") == "render":
+        all_picks = [p for sc in scenes for p in picks_of(sc)]
+        if len(all_picks) < 15:
+            problems.append(f'"tabi" at stage "render" requires at least 15 rapid visual cuts (~3.6s/cut), got {len(all_picks)}')
+
+        def is_vid_pick(pick_obj):
+            m = PICK.match(pick_obj.get("pick", "")) if isinstance(pick_obj, dict) else None
+            if not m or int(m[1]) > len(searches):
+                return False
+            q = searches[int(m[1]) - 1].strip()
+            return q.startswith("video:") or (q.startswith("file:") and q.lower().endswith(".mp4"))
+
+        if all_picks and not is_vid_pick(all_picks[0]):
+            problems.append('scene 1, picture 1: "tabi" requires a moving .mp4 B-roll clip at 0.0s (static photo hook banned)')
+        vid_count = sum(1 for p in all_picks if is_vid_pick(p))
+        if all_picks and vid_count / len(all_picks) < 0.45:
+            problems.append(f'"tabi" at stage "render" requires >= 45% moving .mp4 B-roll clips, got {vid_count}/{len(all_picks)}')
+    return problems
+
+
+def jintai_problems(data, extra_caption=""):
+    """Channel 3 ('style': 'jintai') Human Body, Brain & Biological Limits gates (anti-0:02 drop-off, 0% shoku overlap & 4K Video-First)."""
+    if data.get("style") != "jintai":
+        return []
+    problems = []
+    kicker = (data.get("kicker") or "").strip()
+    if kicker not in JINTAI_SEALS:
+        problems.append(f'"jintai" requires bio-teal seal "kicker" in {sorted(JINTAI_SEALS)!r}, got {data.get("kicker")!r}')
+
+    fx = data.get("fx") if isinstance(data.get("fx"), dict) else {}
+    if fx.get("enhance") is False:
+        problems.append('"jintai" must not set "fx.enhance": false (keep anatomy, microscopy & clinical visuals crisp)')
+
+    scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
+    if not scenes:
+        return problems
+
+    # 1. Validate optional scene["jintai"] biometric target callout coordinates (circle / arrow / pic)
+    for sc_i, sc in enumerate(scenes, 1):
+        j_cfg = sc.get("jintai")
+        if isinstance(j_cfg, dict):
+            unknown_j = sorted(set(j_cfg) - {"circle", "arrow", "pic"})
+            if unknown_j:
+                problems.append(f'scene {sc_i}, jintai: unknown key(s) {unknown_j!r} (allowed: "circle", "arrow", "pic")')
+            for c_key in ("circle", "arrow"):
+                val = j_cfg.get(c_key)
+                if val is not None:
+                    if (not isinstance(val, (list, tuple)) or len(val) != 4
+                            or not all(isinstance(v, (int, float)) and not isinstance(v, bool) and 0.0 <= float(v) <= 1.0 for v in val)):
+                        problems.append(f'scene {sc_i}, jintai.{c_key}: must be 4 normalized numbers in [0.0, 1.0], got {val!r}')
+            if "pic" in j_cfg and (not isinstance(j_cfg["pic"], int) or isinstance(j_cfg["pic"], bool) or j_cfg["pic"] < 0):
+                problems.append(f'scene {sc_i}, jintai.pic: must be a non-negative integer picture index, got {j_cfg["pic"]!r}')
+
+    # 2. Scene 1 (0.0s): "quote": true, <= 46 chars, direct anatomical/biological paradox hook
+    first_lines = scenes[0].get("lines") or []
+    l0_text = ""
+    if first_lines:
+        l0 = first_lines[0]
+        l0_text = (l0 if isinstance(l0, str) else (l0.get("text") or "")).replace("\n", "").strip()
+        if not (isinstance(l0, dict) and l0.get("quote")):
+            problems.append('scene 1, line 1: "jintai" requires "quote": true on the 0.0s hook line so Frame 0 displays the shock hook')
+        for filler in KAGAKU_FILLER_HOOKS + JINTAI_SLOW_PREAMBLES:
+            if filler in l0_text:
+                problems.append(f'scene 1, line 1: "jintai" bans slow textbook preamble {filler!r} (hit the biological paradox/number at 0.0s)')
+        if len(l0_text) > 46:
+            problems.append(f'scene 1, line 1: "jintai" hook line is {len(l0_text)} chars (must be <= 46 chars so Scene 2 starts by ~4.5s)')
+
+    # 3. Zero-overlap firewall against Channel 9 (shoku supermarket food) + Medical claim safety + Countdown on listicles
+    text_chunks = [("title", data.get("title") or "")]
+    if extra_caption:
+        text_chunks.append(("caption", extra_caption))
+    for sc_i, sc in enumerate(scenes, 1):
+        for k in ("headline", "value", "evidence", "label"):
+            if isinstance(sc.get(k), str):
+                text_chunks.append((f"scene {sc_i} {k}", sc[k]))
+        for ln_i, ln in enumerate(sc.get("lines") or [], 1):
+            t = ln if isinstance(ln, str) else (ln.get("text") or "")
+            text_chunks.append((f"scene {sc_i}, line {ln_i}", t))
+    for where, txt in text_chunks:
+        for taboo in JINTAI_SHOKU_OVERLAP:
+            if taboo in txt:
+                problems.append(f'{where}: "jintai" bans supermarket/food-label topic {taboo!r} (0% overlap with Channel 9 shoku)')
+        for claim in JINTAI_MEDICAL_CLAIMS:
+            if claim in txt:
+                problems.append(f'{where}: "jintai" bans unverified miracle-cure claim {claim!r} (keep grounded physiological science)')
+
+    title_str = (data.get("title") or "") + " " + l0_text
+    if re.search(r"[2-9２-９]選|ランキング", title_str):
+        body_blob = " ".join(txt for where, txt in text_chunks if where not in ("title", "caption"))
+        if "第1位" not in body_blob and "第１位" not in body_blob:
+            problems.append('"jintai" list videos (…選 / ランキング) must use countdown order (第4位/第3位 → 第1位) instead of flat 1つ目..4つ目')
+
+    # 4. Ban funeral Satie piano BGM & catch broken "url:...mp4" searches
+    searches = data.get("searches") or []
+    for s_idx, q in enumerate(searches, 1):
+        if isinstance(q, str) and q.strip().startswith("url:") and q.strip().lower().endswith(".mp4"):
+            problems.append(f'searches[{s_idx}]: video URL must use "video:" prefix instead of "url:" ({q!r})')
+    music = data.get("music")
+    if isinstance(music, dict) and isinstance(music.get("pick"), str):
+        m = PICK.match(music["pick"])
+        if m and int(m[1]) <= len(searches):
+            mq = searches[int(m[1]) - 1].lower()
+            if "satie-gymnopedie" in mq or "satie-gnossienne" in mq:
+                problems.append('"jintai" bans melancholic funeral Satie piano BGM on human body & brain science videos')
+
+    # 5. Render-stage 0.0s moving .mp4 clip + >=15 rapid cuts + >=40% moving video/diagram share
+    if data.get("stage") == "render":
+        all_picks = [p for sc in scenes for p in picks_of(sc)]
+        if len(all_picks) < 15:
+            problems.append(f'"jintai" at stage "render" requires at least 15 rapid visual cuts (~3.8s/cut), got {len(all_picks)}')
+
+        def is_vid_pick(pick_obj):
+            m = PICK.match(pick_obj.get("pick", "")) if isinstance(pick_obj, dict) else None
+            if not m or int(m[1]) > len(searches):
+                return False
+            q = searches[int(m[1]) - 1].strip()
+            return q.startswith("video:") or (q.startswith("file:") and q.lower().endswith(".mp4"))
+
+        if all_picks and not is_vid_pick(all_picks[0]):
+            problems.append('scene 1, picture 1: "jintai" requires a moving .mp4 clip at 0.0s (static photo hook banned)')
+        vid_count = sum(1 for p in all_picks if is_vid_pick(p))
+        if all_picks and vid_count / len(all_picks) < 0.40:
+            problems.append(f'"jintai" at stage "render" requires >= 40% moving .mp4 B-roll/diagram clips, got {vid_count}/{len(all_picks)}')
     return problems
 
 
@@ -1701,6 +1936,8 @@ def load_story(path, pictures=None):
                        "scene_uras": [s.get("ura") for s in data["scenes"]],
                        "scene_yaseis": [s.get("yasei") for s in data["scenes"]],
                        "scene_okanes": [s.get("okane") for s in data["scenes"]],
+                       "scene_tabis": [s.get("tabi") for s in data["scenes"]],
+                       "scene_jintais": [s.get("jintai") for s in data["scenes"]],
                        "line_yellows": [tuple(bool(isinstance(ln, dict) and (ln.get("yellow") or ln.get("strong")))
                                               for ln in s["lines"]) for s in data["scenes"]]})
     report_without_picture(data)
@@ -1843,6 +2080,8 @@ def main():
             problems += [f"{caption}: {p}" for p in ura_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in edo_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in shoku_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
+            problems += [f"{caption}: {p}" for p in tabi_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
+            problems += [f"{caption}: {p}" for p in jintai_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in caption_hashtag_problems(cap_text)]
         if problems:
             sys.exit("error: " + "\n  - ".join([f"{len(problems)} caption problem(s):"] + problems))

@@ -26,6 +26,8 @@ def main():
     okane = story("申請しないと1円ももらえない国のお金4選。", style="okane")
     shoku = story("実はほぼ油と添加物で出来ているスーパーの食品4選。", style="shoku")
     jinja = story("実は神様に失礼になる神社のNG作法4選。", style="jinja")
+    tabi = story("飛行機の窓に開いた小さな穴の本当の役割をご存じですか。", style="tabi")
+    jintai = story("お風呂で指がシワシワになる本当の理由。", style="jintai")
     showa = story("日本に実在した、地図から人が消えた場所3選。", style="showa")
     board = story("付き合って4年の彼氏が、私の誕生日を毎年1日ずつ早めて祝う。", style="bbs")
     family = story("寝たきりの義母の介護を10年続けた私に、夫が離婚届を差し出した。", style="2ch")
@@ -34,15 +36,17 @@ def main():
     edo_hist = story("江戸時代には、罪人たちが泣いて震えた刑罰がありました。", style="edo", kicker="江戸秘録")
     film = story("愛子さまは静かに微笑まれました。", style="band")
     checks = [
-        # the table: 14 entries (12 active + 2 retired), all consolidated in the news repo since 14/12/2026
+        # the table: 14 active production channels, all consolidated in the news repo since 16/12/2026
         (sorted(tool.CHANNELS) == list(range(1, 15)), "the table has channels 1 to 14"),
         (sorted(tool.MAKES) == list(range(1, 15)), "every channel has its frame and material for --list"),
-        (tool.RETIRED == {3, 11}, "channels 3 and 11 are retired since 14/12/2026"),
-        (tool.FOCUS == {1, 2, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14}, "the 12 active accounts are locked"),
-        (tool.FOCUS & tool.RETIRED == set() and len(tool.FOCUS) == 12, "12 active + 2 retired = 14"),
+        (tool.RETIRED == set(), "all 14 channels are active as of 16/12/2026 (channels 3 and 11 reactivated)"),
+        (tool.FOCUS == set(range(1, 15)), "all 14 active accounts are locked"),
+        (tool.FOCUS & tool.RETIRED == set() and len(tool.FOCUS) == 14, "14 active + 0 retired = 14"),
         (all(entry[1] == NEWS for entry in tool.CHANNELS.values()), "all channels are consolidated in the news repo"),
         (tool.CHANNELS[1][0] == "Hoàng gia Nhật & Thiên hoàng", "channel 1 is Hoàng gia Nhật & Thiên hoàng"),
+        (tool.CHANNELS[3][0] == "Cơ thể người & Não bộ", "channel 3 is Cơ thể người & Não bộ"),
         (tool.CHANNELS[4][0] == "Động vật & Sinh vật Biển sâu", "channel 4 is Động vật & Sinh vật Biển sâu"),
+        (tool.CHANNELS[11][0] == "Du lịch, Phương tiện & Thế giới", "channel 11 is Du lịch, Phương tiện & Thế giới"),
         (len({entry[0] for entry in tool.CHANNELS.values()}) == 14, "no two channels share a name"),
         (all(len(f"Kênh {n}: {entry[3]}"[:100]) > 20 for n, entry in tool.CHANNELS.items()), "every channel says what it makes"),
         (tool.FOOTER == "", "Claude footer is removed"),
@@ -51,6 +55,10 @@ def main():
         (tool.channel_of("[7. Tiền bạc & Chế độ] x — y") == 7, "an older economics name of channel 7 gives 7"),
         (tool.channel_of("[7. Truyện bảng tin] x — y") == 7, "an older board name of channel 7 gives the same number"),
         (tool.channel_of("[7. Hậu trường Hoàng gia Nhật] x — y") == 7, "an even older name of channel 7 gives 7"),
+        (tool.channel_of("[3. Sao Nhật A] x — y") == 3 and not tool.named_now("[3. Sao Nhật A] x — y", 3),
+         "older channel-3 Sao Nhật A issues remain recognized as channel 3"),
+        (tool.channel_of("[11. Review phim B] x — y") == 11 and not tool.named_now("[11. Review phim B] x — y", 11),
+         "older channel-11 Review phim B issues remain recognized as channel 11"),
         (tool.channel_of("[1. 昭和の物語] x — y") == 1 and not tool.named_now("[1. 昭和の物語] x — y", 1),
          "older channel-1 昭和の物語 issues remain recognized as channel 1"),
         (tool.channel_of("[4. 昭和の物語] x — y") == 4 and not tool.named_now("[4. 昭和の物語] x — y", 4),
@@ -61,6 +69,7 @@ def main():
         (not tool.named_now("[7. Truyện bảng tin] x — y", 7), "an older name is known as older"),
         (tool.title_of(1, "題", "ý") == "[1. Hoàng gia Nhật & Thiên hoàng] 題 — ý", "channel 1 writes its imperial & emperor title"),
         (tool.title_of(2, "題", "ý") == "[2. Khoa học Vũ trụ & Trái Đất] 題 — ý", "channel 2 writes its space & Earth science title"),
+        (tool.title_of(3, "題", "ý") == "[3. Cơ thể người & Não bộ] 題 — ý", "channel 3 writes its human body & brain title"),
         (tool.title_of(4, "題", "ý") == "[4. Động vật & Sinh vật Biển sâu] 題 — ý", "channel 4 writes its wildlife & deep-sea title"),
         (tool.title_of(5, "題", "ý") == "[5. Quy luật ngầm Xã hội & Tiền bạc] 題 — ý", "channel 5 writes its hidden society rules title"),
         (tool.title_of(7, "題", "ý") == "[7. Mẹo Ô tô & Đời sống] 題 — ý", "channel 7 writes its car & everyday lifehack title"),
@@ -73,6 +82,7 @@ def main():
          "older channel-8 issues are recognized as older"),
         (tool.title_of(9, "題", "ý") == "[9. Thực phẩm & Sức khỏe] 題 — ý", "channel 9 writes its food & health title"),
         (tool.title_of(10, "題", "ý") == "[10. Đền chùa & Lễ nghi Nhật] 題 — ý", "channel 10 writes its Shinto shrine title"),
+        (tool.title_of(11, "題", "ý") == "[11. Du lịch, Phương tiện & Thế giới] 題 — ý", "channel 11 writes its travel, transit & world title"),
         (tool.title_of(12, "題", "ý") == "[12. Truyện 2ch gia đình A] 題 — ý", "channel 12 keeps its 2ch title"),
         (tool.title_of(13, "題", "ý") == "[13. Tâm lý người trưởng thành] 題 — ý", "channel 13 writes its adult psychology title"),
         (tool.title_of(14, "題", "ý") == "[14. Bí ẩn Bản đồ & Địa lý] 題 — ý", "channel 14 writes its geography mystery title"),
@@ -106,10 +116,11 @@ def main():
         (stops(story("雅子さまは静かに答えました。", style="magazine", kicker="皇室秘話"), 7),
          "an imperial seal stops under other channels"),
         # the frames made for dedicated channels
-        (tool.FRAMES == {"kagaku": {2}, "yasei": {4}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "okane": {7}, "bbs": {7}, "edo": {8},
-                         "shoku": {9}, "showa": {9}, "jinja": {10}, "2ch": {12}, "neon": {13}, "chiri": {14}},
+        (tool.FRAMES == {"kagaku": {2}, "jintai": {3}, "yasei": {4}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "okane": {7}, "bbs": {7}, "edo": {8},
+                         "shoku": {9}, "showa": {9}, "jinja": {10}, "tabi": {11}, "2ch": {12}, "neon": {13}, "chiri": {14}},
          "dedicated frames guard all specialized channels"),
         (not stops(kagaku, 2) and stops(kagaku, 6) and stops(kagaku, 14), "kagaku is channel 2's"),
+        (not stops(jintai, 3) and stops(jintai, 9) and stops(jintai, 13), "jintai is channel 3's"),
         (not stops(mukashi, 5) and stops(mukashi, 8) and stops(mukashi, 10), "legacy mukashi stays channel 5's"),
         (not stops(story("この国には残酷なルールがある。", style="ura", kicker="社会の裏ルール"), 5)
          and stops(story("この国には残酷なルールがある。", style="ura", kicker="社会の裏ルール"), 7),
@@ -117,6 +128,7 @@ def main():
         (not stops(okane, 7) and stops(okane, 9) and stops(okane, 12), "okane is channel 7's"),
         (not stops(shoku, 9) and stops(shoku, 7) and stops(shoku, 2), "shoku is channel 9's"),
         (not stops(jinja, 10) and stops(jinja, 5) and stops(jinja, 8), "jinja is channel 10's"),
+        (not stops(tabi, 11) and stops(tabi, 7) and stops(tabi, 14), "tabi is channel 11's"),
         (not stops(chiri_map, 14) and stops(chiri_map, 4) and stops(chiri_map, 6), "chiri is channel 14's"),
         (not stops(neon_psych, 13) and stops(neon_psych, 12) and stops(neon_psych, 4), "neon is channel 13's"),
         (not stops(edo_hist, 8) and stops(edo_hist, 6) and stops(edo_hist, 9), "edo and 江戸秘録 are channel 8's"),
@@ -215,15 +227,40 @@ def main():
         and abs(raw0[0] - raw1[0]) < 1e-6 and abs(raw0[1] - raw1[1]) < 1e-6,
         "okane MOVE_ALIASES maps hyphenated moves and _project_callouts keeps 0.00px drift on raw document coordinates"
     ))
-    # Channel 8 Edo–Sengoku documentary gates (style+seal lock, edo_problems & AI disclaimer check)
+    # Channel 8 Edo Daily Life + Edo–Sengoku documentary gates (style+3-seal lock, countdown, kurashi diagram & AI disclaimer)
+    import tools.kiroku_zu as kzu_mod
+    k_bukka = kzu_mod.kurashi({
+        "heading": "江戸庶民のリアル物価（現代換算）",
+        "rows": [
+            {"label": "二八そば 1杯", "edo": "16文", "modern": "約400円", "share": 0.22},
+            {"label": "裏長屋の家賃（月）", "edo": "500文", "modern": "約1.2万円", "share": 0.55, "accent": True},
+        ],
+        "note": "※1両＝現代の約10万〜13万円（米価・賃金基準）",
+    })(2.5)
+    k_madori = kzu_mod.kurashi({
+        "mode": "madori",
+        "heading": "江戸の裏長屋「九尺二間」（約11㎡）",
+        "rooms": [
+            {"box": [0.0, 0.0, 0.34, 1.0], "name": "土間・炊事場", "sub": "約1.5畳", "tone": "earth"},
+            {"box": [0.34, 0.0, 1.0, 1.0], "name": "居間・寝室（4.5畳）", "sub": "家族4人がここで寝起き！", "tone": "tatami", "accent": True},
+        ],
+    })(2.5)
     checks.extend([
         (stops(story("x", style="edo"), 8, name="2026-12-16-x")
          and stops(story("x", style="magazine", kicker="江戸秘録"), 8, name="2026-12-16-x")
-         and not stops(story("x", style="edo", kicker="江戸秘録"), 8, name="2026-12-16-x"),
-         "from 16/12/2026 onwards channel 8 locks strictly to style edo + kicker 江戸秘録"),
-        (any("江戸秘録" in p for p in custom.edo_problems({"style": "edo", "scenes": [{"lines": [{"text": "いっそ死刑にしてくれ", "quote": True}]}]}))
-         and any("fx.depth" in p for p in custom.edo_problems({"style": "edo", "kicker": "江戸秘録", "fx": {"depth": False}, "scenes": [{"lines": [{"text": "いっそ死刑にしてくれ", "quote": True}]}]}))
+         and not stops(story("x", style="edo", kicker="江戸秘録"), 8, name="2026-12-16-x")
+         and not stops(story("x", style="edo", kicker="江戸の暮らし"), 8, name="2026-12-16-x")
+         and not stops(story("x", style="edo", kicker="江戸の裏知識"), 8, name="2026-12-16-x")
+         and stops(story("x", style="edo", kicker="江戸の暮らし"), 6, name="2026-12-16-x"),
+         "from 16/12/2026 onwards channel 8 locks strictly to style edo + kicker in 江戸秘録 / 江戸の暮らし / 江戸の裏知識"),
+        (any("江戸の暮らし" in p for p in custom.edo_problems({"style": "edo", "scenes": [{"lines": [{"text": "いっそ死刑にしてくれ", "quote": True}]}]}))
+         and any("fx.depth" in p for p in custom.edo_problems({"style": "edo", "kicker": "江戸の暮らし", "fx": {"depth": False}, "scenes": [{"lines": [{"text": "家族4人でたった4畳半。", "quote": True}]}]}))
          and any("quote" in p for p in custom.edo_problems({"style": "edo", "kicker": "江戸秘録", "scenes": [{"lines": ["江戸時代の箱根関所では女性だけ調べられました。"]}]}))
+         and any("江戸時代の人々は" in p for p in custom.edo_problems({"style": "edo", "kicker": "江戸の暮らし", "scenes": [{"lines": [{"text": "江戸時代の人々は質素に暮らしていました。", "quote": True}]}]}))
+         and any("第1位" in p for p in custom.edo_problems({
+             "style": "edo", "kicker": "江戸の裏知識", "title": "今ならありえない江戸の暮らし4選",
+             "scenes": [{"lines": [{"text": "今ならありえない江戸庶民の衝撃生活4選。", "quote": True}, "1つ目は裏長屋のトイレ事情です。"]}],
+         }))
          and any("15 rapid" in p for p in custom.edo_problems({
              "style": "edo", "kicker": "江戸秘録", "stage": "render",
              "searches": ["file:stories/media/x/chizu-edo.mp4", "jps:箱根関所"],
@@ -235,11 +272,19 @@ def main():
              "scenes": [{"lines": [{"text": "いっそ死刑にしてくれと泣いた刑罰。", "quote": True}, "八丈島には今も丸い墓石が並んでいます。"]}],
          }, extra_caption="江戸の島流しの真実 #歴史 #日本史 #雑学 #江戸時代"))
          and not custom.edo_problems({
-             "style": "edo", "kicker": "江戸秘録", "stage": "script", "fx": {"depth": True, "enhance": True},
-             "searches": ["file:stories/media/x/ukiyoe_ai.jpg"],
-             "scenes": [{"lines": [{"text": "いっそ死刑にしてくれと泣いた刑罰。", "quote": True}, "八丈島には今も丸い墓石が並んでいます。"]}],
-         }, extra_caption="江戸の島流しの真実（一部イメージ画像を含みます） #歴史 #日本史 #雑学 #江戸時代"),
-         "edo_problems enforces 江戸秘録 seal, 0.0s quote<=46-char hook, depth+enhance, >=15 cuts + kiroku_zu map, and AI disclaimer"),
+             "style": "edo", "kicker": "江戸の暮らし", "stage": "render", "fx": {"depth": True, "enhance": True},
+             "title": "今ならありえない江戸の暮らし4選",
+             "searches": ["file:stories/media/x/kurashi-nagaya.mp4"] + [f"jps:江戸名所図会 {i}" for i in range(14)],
+             "scenes": [{
+                 "photo": [{"pick": f"{i}-1"} for i in range(1, 16)],
+                 "lines": [{"text": "家族4人でたった4畳半。衝撃の江戸暮らし4選。", "quote": True}, "第1位は深川江戸資料館にも残る裏長屋の共同トイレです。"],
+             }],
+         }, extra_caption="江戸の暮らし #歴史 #日本史 #雑学 #江戸時代 #江戸の暮らし")
+         and not custom.caption_hashtag_problems("#歴史 #日本史 #雑学 #江戸時代 #江戸の暮らし")
+         and bool(custom.caption_hashtag_problems("#歴史 #江戸の裏知識"))
+         and bool(custom.caption_hashtag_problems("#歴史 #江戸史料"))
+         and k_bukka.size == (1080, 1920) and k_madori.size == (1080, 1920),
+         "edo_problems & kiroku_zu.kurashi support 2-pillar Edo Daily Life (江戸の暮らし/江戸の裏知識/江戸秘録, countdown 第1位, kurashi diagrams)"),
         # Channel 9 food & health gates (style+seal lock & shoku_problems)
         (stops(showa, 9, name="2026-12-16-x")
          and stops(story("x", style="shoku"), 9, name="2026-12-16-x")
@@ -498,11 +543,73 @@ def main():
          ))
          and bool(custom.caption_hashtag_problems("題\n文です。文です。\n\n#皇室の物語 #歴史 #日本 #昭和\n\n画像出典: credits.txt"))
          and bool(custom.caption_hashtag_problems("題\n文です。文です。\n\n#健康 #食事 #原材料チェック #雑学\n\n画像出典: credits.txt"))
+         and bool(custom.caption_hashtag_problems("題\n文です。文です。\n\n#雑学 #旅行 #旅と乗り物の裏知識 #海外\n\n画像出典: credits.txt"))
          and bool(custom.caption_hashtag_problems("題\n文です。文です。\n\n#歴史 #日本 #shorts #雑学\n\n画像出典: credits.txt"))
          and not custom.caption_hashtag_problems("題\n文です。文です。\n\n#皇室 #天皇 #歴史 #日本 #昭和天皇\n\n画像出典: credits.txt"),
-         "caption checks block ura bio-link funnel spam in caption.txt, #shorts, and dead frame-seal hashtags (#皇室の物語, #原材料チェック)"),
+         "caption checks block ura bio-link funnel spam in caption.txt, #shorts, and dead frame-seal hashtags (#皇室の物語, #原材料チェック, #旅と乗り物の裏知識)"),
         ("alimiter" in acmd and "loudnorm=I=-16" in acmd and hook_has_ink,
          "render.audio_cmd produces -9.3 dB broadcast limiter args and draw_quote renders Frame-0 hook text even without fx.text"),
+        # Channel 11 travel, transit & world wonders gates (style+seal lock, tabi_problems & draw_tabi_callout)
+        (stops(story("x", style="tabi"), 11, name="2026-12-16-x")
+         and stops(story("x", style="magazine", kicker="旅と乗り物の裏知識"), 11, name="2026-12-16-x")
+         and not stops(story("x", style="tabi", kicker="旅と乗り物の裏知識"), 11, name="2026-12-16-x")
+         and not stops(story("x", style="tabi", kicker="世界の衝撃雑学"), 11, name="2026-12-16-x")
+         and not stops(story("x", style="tabi", kicker="ホテルと空港の謎"), 11, name="2026-12-16-x"),
+         "from 16/12/2026 onwards channel 11 locks strictly to style tabi + its 3 seals"),
+        (any("kicker" in p for p in custom.tabi_problems({"style": "tabi", "scenes": [{"lines": [{"text": "客室ゼロのホテル。", "quote": True}]}]}))
+         and any("fx.enhance" in p for p in custom.tabi_problems({"style": "tabi", "kicker": "ホテルと空港の謎", "fx": {"enhance": False}, "scenes": [{"lines": [{"text": "客室ゼロのホテル。", "quote": True}]}]}))
+         and any("第1位" in p for p in custom.tabi_problems({
+             "style": "tabi", "kicker": "世界の衝撃雑学", "title": "絶対に入ってはいけない場所3選",
+             "scenes": [{"lines": [{"text": "パスポートがあっても入れない場所3選。", "quote": True}, "1つ目は北センチネル島です。"]}],
+         }))
+         and any("moving .mp4 B-roll clip at 0.0s" in p for p in custom.tabi_problems({
+             "style": "tabi", "kicker": "旅と乗り物の裏知識", "stage": "render", "title": "飛行機の窓の穴の謎",
+             "searches": ["wiki:ボーイング787", "video:Airplane landing"],
+             "scenes": [{"photo": [{"pick": "1-1"}] + [{"pick": "2-1"}] * 14, "lines": [{"text": "飛行機の窓に開いた小さな穴の秘密。", "quote": True}]}],
+         }))
+         and not custom.tabi_problems({
+             "style": "tabi", "kicker": "旅と乗り物の裏知識", "stage": "script", "title": "飛行機の窓の穴の謎",
+             "tabi": None,
+             "scenes": [{"tabi": {"circle": [0.5, 0.52, 0.08, 0.08], "pic": 1}, "lines": [{"text": "飛行機の窓に開いた直径1ミリの穴の正体。", "quote": True}]}],
+         })
+         and render_mod.draw_tabi_callout(PilImage.new("RGB", (render_mod.W, render_mod.H), (0, 0, 0)),
+                                          {"circle": [0.5, 0.5, 0.08, 0.08], "arrow": [0.2, 0.3, 0.44, 0.46]}).getbbox() is not None,
+         "tabi_problems enforces Channel 11 seals, 0.0s quote<=46-char hook, countdown 第1位, callout bounds, and 0.0s+.mp4>=45% video share"),
+        # Channel 3 human body, brain & biological limits gates (style+seal lock, jintai_problems, shoku firewall, draw_jintai_callout & jintai_zu)
+        (stops(story("x", style="jintai"), 3, name="2026-12-16-x")
+         and stops(story("x", style="magazine", kicker="人体の衝撃科学"), 3, name="2026-12-16-x")
+         and not stops(story("x", style="jintai", kicker="人体の衝撃科学"), 3, name="2026-12-16-x")
+         and not stops(story("x", style="jintai", kicker="脳と睡眠の謎"), 3, name="2026-12-16-x")
+         and not stops(story("x", style="jintai", kicker="体の不思議チェック"), 3, name="2026-12-16-x")
+         and stops(story("x", style="jintai", kicker="人体の衝撃科学"), 9, name="2026-12-16-x"),
+         "from 16/12/2026 onwards channel 3 locks strictly to style jintai + its 3 bio-teal seals"),
+        (any("kicker" in p for p in custom.jintai_problems({"style": "jintai", "scenes": [{"lines": [{"text": "指がシワシワになる理由。", "quote": True}]}]}))
+         and any("fx.enhance" in p for p in custom.jintai_problems({"style": "jintai", "kicker": "人体の衝撃科学", "fx": {"enhance": False}, "scenes": [{"lines": [{"text": "指がシワシワになる理由。", "quote": True}]}]}))
+         and any("スーパーの食品" in p for p in custom.jintai_problems({
+             "style": "jintai", "kicker": "人体の衝撃科学", "title": "危険なスーパーの食品",
+             "scenes": [{"lines": [{"text": "スーパーの食品に含まれる添加物の罠。", "quote": True}]}],
+         }))
+         and any("第1位" in p for p in custom.jintai_problems({
+             "style": "jintai", "kicker": "体の不思議チェック", "title": "10人に1人しかできない体の特徴3選",
+             "scenes": [{"lines": [{"text": "実は進化の途中で消えた体の特徴3選。", "quote": True}, "1つ目は手首の長掌筋です。"]}],
+         }))
+         and any("moving .mp4 clip at 0.0s" in p for p in custom.jintai_problems({
+             "style": "jintai", "kicker": "脳と睡眠の謎", "stage": "render", "title": "指のシワの謎",
+             "searches": ["wiki:正中神経", "video:Human hand"],
+             "scenes": [{"photo": [{"pick": "1-1"}] + [{"pick": "2-1"}] * 14, "lines": [{"text": "お風呂で指がシワシワになる本当の理由。", "quote": True}]}],
+         }))
+         and bool(custom.caption_hashtag_problems("題\n文です。文です。\n\n#雑学 #人体 #人体の衝撃科学 #科学\n\n画像出典: credits.txt"))
+         and not custom.jintai_problems({
+             "style": "jintai", "kicker": "体の不思議チェック", "stage": "script", "title": "お風呂で指がシワシワになる本当の理由",
+             "scenes": [{"jintai": {"circle": [0.5, 0.54, 0.09, 0.09], "pic": 0}, "lines": [{"text": "お風呂で指がシワシワになる理由。水を吸ったからではありません。", "quote": True}]}],
+         })
+         and render_mod.draw_jintai_callout(PilImage.new("RGB", (render_mod.W, render_mod.H), (0, 0, 0)),
+                                            {"circle": [0.5, 0.5, 0.08, 0.08], "arrow": [0.2, 0.3, 0.44, 0.46]}).getbbox() is not None
+         and kzu_mod.jintai_zu({
+             "heading": "心停止後も生き続ける体のパーツ",
+             "rows": [{"label": "角膜（目の表面）", "value": "最大24時間", "share": 0.4}, {"label": "皮膚の細胞", "value": "数日間生存", "share": 1.0, "accent": True}],
+         })(2.5).size == (1080, 1920),
+         "jintai_problems enforces Channel 3 seals, 0% shoku overlap firewall, countdown 第1位, callout bounds, jintai_zu diagram & >=40% .mp4 video"),
     ])
     failed = [what for passed, what in checks if not passed]
     for what in failed:

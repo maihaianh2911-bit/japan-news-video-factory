@@ -1,0 +1,323 @@
+{
+  "stage": "render",
+  "review": "18/18",
+  "title": "お風呂で指先だけがシワシワになる本当の理由…実は「水を吸った」のではなく脳が命じたサバイバル進化だった",
+  "date": "2026-12-16",
+  "style": "jintai",
+  "kicker": "体の不思議チェック",
+  "keywords": [
+    "水を吸ったから",
+    "手の指と足の指だけ",
+    "正中神経",
+    "一切シワにならなかった",
+    "血管をギュッと縮めろ",
+    "能動的な反応",
+    "雨用タイヤの溝",
+    "約12パーセント",
+    "5分以上浸かった時だけ",
+    "神経の働きを調べる検査"
+  ],
+  "pace": {
+    "speed": 1.24,
+    "line_pause": 0.05,
+    "scene_pause": 0.14
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3",
+    "file:stories/media/2026-12-16-thu-jintai-yubi-shiwa-shinkei/jintai-shiwa-data.mp4",
+    "video:https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4d/Kusatsu_gunma_yubatake_-_2020_3_1.webm/Kusatsu_gunma_yubatake_-_2020_3_1.webm.1080p.vp9.webm",
+    "video:Washing hands",
+    "video:Water drops",
+    "video:Rain tire",
+    "video:https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e4/%E5%A4%8F%E3%81%AE%E5%B2%A1%E5%AF%BA_%E5%BD%A9%E6%89%8B%E6%B0%B4%EF%BC%88%E5%A5%88%E8%89%AF%E3%83%BB%E6%98%8E%E6%97%A5%E9%A6%99%E6%9D%91%E3%80%812025%E5%B9%B48%E6%9C%88%E6%92%AE%E5%BD%B1%EF%BC%89.webm/%E5%A4%8F%E3%81%AE%E5%B2%A1%E5%AF%BA_%E5%BD%A9%E6%89%8B%E6%B0%B4%EF%BC%88%E5%A5%88%E8%89%AF%E3%83%BB%E6%98%8E%E6%97%A5%E9%A6%99%E6%9D%91%E3%80%812025%E5%B9%B48%E6%9C%88%E6%92%AE%E5%BD%B1%EF%BC%89.webm.1080p.vp9.webm",
+    "video:https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cb/Colourised_Axial_MRI_brain_scan.webm/Colourised_Axial_MRI_brain_scan.webm.1080p.vp9.webm",
+    "video:Neuron",
+    "video:https://upload.wikimedia.org/wikipedia/commons/transcoded/0/08/Tastsinn_der_Finger.webm/Tastsinn_der_Finger.webm.1080p.vp9.webm",
+    "Wrinkled fingers water",
+    "Pruney fingers",
+    "water wrinkling finger",
+    "wiki:正中神経",
+    "Median nerve",
+    "url:https://upload.wikimedia.org/wikipedia/commons/0/0e/Bridgestone_F1_Intermediate_Tyres.jpg https://commons.wikimedia.org/wiki/File:Bridgestone_F1_Intermediate_Tyres.jpg",
+    "wiki:タイヤ",
+    "Human hand underwater",
+    "wiki:温泉",
+    "url:https://upload.wikimedia.org/wikipedia/commons/3/39/Wrinkly_fingers.jpg https://commons.wikimedia.org/wiki/File:Wrinkly_fingers.jpg",
+    "url:https://upload.wikimedia.org/wikipedia/commons/8/82/Wrinkly_Fingers_003.JPG https://commons.wikimedia.org/wiki/File:Wrinkly_Fingers_003.JPG",
+    "video:Colourised Axial MRI brain scan",
+    "video:Tastsinn der Finger",
+    "video:夏の岡寺 彩手水",
+    "video:Onsen-rotenburo-winter2014",
+    "wiki:ヒトの脳",
+    "file:stories/media/2026-12-16-thu-jintai-yubi-shiwa-shinkei/jintai-tire-mechanism.mp4",
+    "file:stories/media/2026-12-16-thu-jintai-yubi-shiwa-shinkei/jintai-hook-water-finger.mp4"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.24
+  },
+  "scenes": [
+    {
+      "label": "ふやけたのではない",
+      "value": "水を吸ったは誤解",
+      "headline": "なぜ手足の指先だけシワになる？",
+      "evidence": "入浴時の皮膚変化：腕や顔は滑らかなまま手足の指腹のみに溝が形成される",
+      "photo": [
+        {
+          "pick": "28-1",
+          "start": 0.0,
+          "seconds": 4.0,
+          "line": 0
+        },
+        {
+          "pick": "5-6",
+          "start": 1.0,
+          "seconds": 3.8,
+          "focus": [
+            0.38,
+            0.5
+          ]
+        },
+        {
+          "pick": "19-2",
+          "line": 1,
+          "focus": [
+            0.52,
+            0.55
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "11-1",
+          "focus": [
+            0.5,
+            0.38
+          ],
+          "move": "push-in"
+        }
+      ],
+      "lines": [
+        {
+          "text": "お風呂で指がシワシワになる理由。実は「水を吸ったから」ではありません。",
+          "say": "お風呂で指がシワシワになる理由。実は「水を吸ったから」ではありません。",
+          "quote": true
+        },
+        {
+          "text": "もし皮膚が水を吸って膨らむなら、腕もお腹も顔もシワだらけになるはずなのに、なぜか手の指と足の指だけに起きますよね。",
+          "say": "もし皮膚が水を吸ってふくらむなら、腕もお腹も顔もシワだらけになるはずなのに、なぜか手の指と足の指だけに起きますよね。"
+        }
+      ]
+    },
+    {
+      "label": "1930年代の発見",
+      "value": "神経が切れるとシワ0%",
+      "headline": "脳と自律神経が起こす血管収縮",
+      "evidence": "1930年代の臨床報告：正中神経が損傷した指はお湯に浸けてもシワが生じない",
+      "cut": "fade",
+      "jintai": {
+        "pic": 0,
+        "circle": [
+          0.56,
+          0.44,
+          0.14,
+          0.07
+        ],
+        "arrow": [
+          0.77,
+          0.35,
+          0.63,
+          0.41
+        ]
+      },
+      "photo": [
+        {
+          "pick": "14-10",
+          "line": 0,
+          "fit": "contain",
+          "enhance": false
+        },
+        {
+          "pick": "2-1",
+          "start": 0.0,
+          "seconds": 4.5
+        },
+        {
+          "pick": "26-16",
+          "line": 1,
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in",
+          "enhance": false
+        },
+        {
+          "pick": "23-1",
+          "start": 6.2,
+          "seconds": 4.2,
+          "focus": [
+            0.58,
+            0.46
+          ]
+        },
+        {
+          "pick": "9-1",
+          "start": 2.0,
+          "seconds": 4.0,
+          "focus": [
+            0.42,
+            0.5
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "謎が解けたきっかけは1930年代。怪我で手首の「正中神経」が切れた患者は、何十分お湯に浸けても麻痺した指だけ一切シワにならなかったのです。",
+          "say": "謎がとけたきっかけは1930年代。怪我で手首の「せいちゅうしんけい」がきれた患者は、なんじゅっぷんお湯につけてもまひした指だけいっさいシワにならなかったのです。"
+        },
+        {
+          "text": "つまり指のシワは皮膚が勝手にふやけたのではなく、脳と自律神経が「指先の血管をギュッと縮めろ」と命じて起こす能動的な反応でした。",
+          "say": "つまり指のシワは皮膚がかってにふやけたのではなく、脳とじりつしんけいが「指先のけっかんをギュッとちぢめろ」とめいじておこすのうどうてきな反応でした。"
+        }
+      ]
+    },
+    {
+      "label": "雨用タイヤの溝",
+      "value": "水中グリップ+12%",
+      "headline": "水を外へ逃がすサバイバル排水溝",
+      "evidence": "2013年英ニューカッスル大学実験：シワがある指は水中の物体移動が約12%高速化",
+      "cut": "fade",
+      "jintai": {
+        "pic": 1,
+        "circle": [
+          0.49,
+          0.45,
+          0.17,
+          0.11
+        ],
+        "arrow": [
+          0.77,
+          0.35,
+          0.63,
+          0.41
+        ]
+      },
+      "photo": [
+        {
+          "pick": "9-2",
+          "start": 27.6,
+          "seconds": 3.9,
+          "line": 0,
+          "focus": [
+            0.4,
+            0.5
+          ]
+        },
+        {
+          "pick": "20-1",
+          "line": 1,
+          "focus": [
+            0.48,
+            0.48
+          ],
+          "move": "push-in",
+          "enhance": false
+        },
+        {
+          "pick": "16-1",
+          "focus": [
+            0.55,
+            0.52
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "5-2",
+          "start": 4.0,
+          "seconds": 4.0,
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "27-1",
+          "start": 0.0,
+          "seconds": 4.5,
+          "line": 2
+        },
+        {
+          "pick": "18-1",
+          "focus": [
+            0.44,
+            0.52
+          ],
+          "move": "push-in"
+        }
+      ],
+      "lines": [
+        {
+          "text": "では、なぜ脳はわざわざ指をシワシワにするのか？2013年、イギリスのニューカッスル大学がその驚きの目的を突き止めました。",
+          "say": "では、なぜ脳はわざわざ指をシワシワにするのか？2013年、イギリスのニューカッスル大学がそのおどろきの目的をつきとめました。"
+        },
+        {
+          "text": "指のシワは「雨用タイヤの溝」と全く同じ排水ルートになり、濡れた石や獲物を掴む瞬間、指の間の水を外へ逃がしていたのです。",
+          "say": "指のシワは「あめようタイヤのみぞ」とまったく同じはいすいルートになり、ぬれた石やえものをつかむしゅんかん、指のあいだの水を外へにがしていたのです。"
+        },
+        {
+          "text": "実験でも、シワがある指はシワがない指に比べて、水中の滑りやすい玉を約12パーセントも速く掴み取れることが証明されました。",
+          "say": "実験でも、シワがある指はシワがない指にくらべて、すいちゅうのすべりやすい玉をやく12パーセントもはやくつかみとれることが証明されました。"
+        }
+      ]
+    },
+    {
+      "label": "5分ルールと検査",
+      "value": "乾いた感覚を守る進化",
+      "headline": "今も医療現場で使われる神経テスト",
+      "evidence": "温水浸漬テスト（約40℃・5〜30分）：自律神経・末梢神経の簡易機能検査に活用",
+      "cut": "fade",
+      "photo": [
+        {
+          "pick": "23-1",
+          "start": 24.8,
+          "seconds": 4.4,
+          "line": 0,
+          "focus": [
+            0.55,
+            0.5
+          ]
+        },
+        {
+          "pick": "19-11",
+          "line": 1,
+          "focus": [
+            0.5,
+            0.52
+          ],
+          "move": "pan-left"
+        },
+        {
+          "pick": "15-2",
+          "fit": "contain",
+          "enhance": false
+        }
+      ],
+      "lines": [
+        {
+          "text": "ちなみに、普段からずっとシワシワのままだと、乾いた物に触れた時の繊細な感覚が鈍り、指先も傷つきやすくなってしまいます。",
+          "say": "ちなみに、ふだんからずっとシワシワのままだと、かわいた物にふれた時のせんさいなかんかくがにぶり、指先もきずつきやすくなってしまいます。"
+        },
+        {
+          "text": "だからこそ人間は「水に5分以上浸かった時だけ」タイヤを履き替えるように進化し、今も病院ではお湯で神経の働きを調べる検査に使われています。",
+          "say": "だからこそ人間は「水に5ふんいじょうつかった時だけ」タイヤをはきかえるように進化し、今も病院ではお湯で神経のはたらきをしらべる検査につかわれています。"
+        }
+      ]
+    }
+  ]
+}
