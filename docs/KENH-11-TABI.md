@@ -1,4 +1,4 @@
-# Thiết kế Kênh 11 — Du lịch, Phương tiện & Thế giới (`style: "tabi"`)
+# Thiết kế Kênh 11 — Du lịch – Phương tiện & Thế giới (`style: "tabi"`)
 
 > [!IMPORTANT]
 > **Kênh 11** đã được kích hoạt trở lại trong hệ thống 13 kênh vận hành chính thức (`FOCUS = {1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14}`), thay thế slot *Review phim B (ĐÃ NGHỈ)* và được khóa tự động từ khâu mở phiếu (``tools/video_issue.py``), kiểm duyệt kịch bản (``tabi_problems``) cho tới bộ dựng khung (``news/render.py``).

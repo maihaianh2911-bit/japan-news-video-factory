@@ -9,7 +9,7 @@ Cùng một người thì được làm tiếp, cùng một chuyện thì không
 
 Tiêu đề mỗi bảng ghi số kênh của nó: `python tools/video_issue.py --story stories/<tên>.json` so số kênh trong tên phiếu với bảng chứa kịch bản, và dừng lại nếu khác (đăng nhầm kênh).
 
-**Từ 16/12/2026: Chốt chính thức đủ 14/14 kênh vận hành tại kho này** (`1..14`; `CLAUDE.md` phần đầu & `docs/KENH-NHAT.md` của `japan-video-factory`). Kênh **`3`** được mở lại cho chủ đề **Cơ thể người & Não bộ** (`style: "jintai"`) và kênh **`11`** được mở lại cho chủ đề **Du lịch, Phương tiện & Thế giới** (`style: "tabi"`). Toàn bộ bảng lịch sử cũ (kể cả `Sao Nhật A — trước là Kênh 3`, `Review phim B — trước là Kênh 11` và `DA-LAM.md` bên kho lưu trữ `japan-remix-video-factory`) đều được giữ nguyên để tra cứu chống trùng đề tài trước khi lên kịch bản mới.
+**Từ 16/12/2026: Chốt chính thức đủ 14/14 kênh vận hành tại kho này** (`1..14`; `CLAUDE.md` phần đầu & `docs/KENH-NHAT.md` của `japan-video-factory`). Kênh **`3`** được mở lại cho chủ đề **Cơ thể người & Não bộ** (`style: "jintai"`) và kênh **`11`** được mở lại cho chủ đề **Du lịch – Phương tiện & Thế giới** (`style: "tabi"`). Toàn bộ bảng lịch sử cũ (kể cả `Sao Nhật A — trước là Kênh 3`, `Review phim B — trước là Kênh 11` và `DA-LAM.md` bên kho lưu trữ `japan-remix-video-factory`) đều được giữ nguyên để tra cứu chống trùng đề tài trước khi lên kịch bản mới.
 
 ## Các bảng kênh vận hành (cập nhật 16/12/2026)
 
@@ -144,7 +144,7 @@ Phép tắc đi lễ đền Thần đạo, tâm linh & phong tục truyền th�
 | 16/12/2026 | 年末にうっかりやると歳神様に失礼…「正月飾り・鏡餅」のやってはいけないNG作法4選 | 4 điều đại kỵ thất lễ với Thần năm mới 歳神様 khi bày đồ trang trí Tết và bánh dày 鏡餅 cuối năm (đếm ngược từ thứ 4 đến số 1): vứt chung rác thay vì どんど焼き, dùng lại dây 注連縄 năm cũ, dùng dao cắt bánh 鏡餅 ngày 鏡開き và bày vội ngày 29/12 hoặc 31/12 thay vì trước 28/12 | #255 | `2026-12-16-jinja-shougatsu-ng4sen` |
 | 17/12/2026 | 初詣でうっかりやると神様に失礼…運気を逃す「おみくじ・参拝」のNG作法4選 | 4 điều kiêng kỵ khi đi lễ đầu năm 初詣 (đếm ngược thứ 4 đến số 1): nhầm cách vỗ tay 二拝二拍手一拝 của đền Thần đạo với chắp tay im lặng ở chùa, rút lại quẻ おみくじ nhiều lần hoặc buộc vào cành cây sống, viết lời tiêu cực lên thẻ gỗ 絵馬, và uống rượu say xỉn bước qua cổng 鳥居 (酔い参り) | #267 | `2026-12-17-jinja-hatsumoude-ng4sen` |
 
-### Kênh 11 — Du lịch, Phương tiện & Thế giới (hồi sinh từ 16/12/2026) (0 video)
+### Kênh 11 — Du lịch – Phương tiện & Thế giới (hồi sinh từ 16/12/2026) (0 video)
 
 Khóa 3 trụ đề tài xoay vòng cho tệp Nhật `35–75+`: **① Máy bay, Sân bay & Siêu du thuyền** + **② Khách sạn, Nhà ga & Công trình dịch chuyển kỳ dị** + **③ Vùng cấm Hộ chiếu Nhật & Luật lạ Du lịch Thế giới**, khung `tabi` (dấu `旅と乗り物の裏知識` / `世界の衝撃雑学` / `ホテルと空港の謎`): mở `0.0s` bắt buộc bằng Video `.mp4` 4K chuyển động + `>= 45%` Video B-roll + ảnh thật Commons + chữ `MPLUS1p-Black` trên nền `tabi_shade` + thẻ `【現地データ】` sát đáy & khoanh đỏ `"tabi"` tùy chọn.
 
