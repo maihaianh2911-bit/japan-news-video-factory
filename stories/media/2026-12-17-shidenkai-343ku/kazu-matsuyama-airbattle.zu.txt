@@ -1,0 +1,20 @@
+{
+  "kind": "kazu",
+  "seconds": 4.5,
+  "rows": [
+    {
+      "label": "来襲した米軍艦載機（ヘルキャット等）",
+      "count": 160,
+      "text": "約160機",
+      "icon": "plane",
+      "colour": "#e2463a"
+    },
+    {
+      "label": "第343海軍航空隊「紫電改」迎撃機",
+      "count": 50,
+      "text": "約50機",
+      "icon": "plane",
+      "colour": "#dcb86c"
+    }
+  ]
+}

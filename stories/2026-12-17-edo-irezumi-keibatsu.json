@@ -1,0 +1,220 @@
+{
+  "stage": "render",
+  "review": "16/16",
+  "issue": 265,
+  "title": "なぜ日本の温泉や銭湯は今も「入れ墨」を拒むのか？罪人の腕と額に墨を彫った江戸「入墨刑」の壮絶な真実",
+  "date": "2026-12-17",
+  "style": "edo",
+  "kicker": "江戸秘録",
+  "keywords": [
+    "入墨刑",
+    "徳川吉宗",
+    "黒い輪",
+    "額に「犬」",
+    "彫り物",
+    "銭湯",
+    "明治大学博物館"
+  ],
+  "pace": {
+    "speed": 1.2,
+    "line_pause": 0.07,
+    "scene_pause": 0.15
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/owner-flute-1-long.mp3",
+    "file:stories/media/2026-12-17-edo-irezumi-keibatsu/chizu-edo-irezumi.mp4",
+    "file:stories/media/2026-12-17-edo-irezumi-keibatsu/kazu-irezumi-saiban.mp4",
+    "file:stories/media/2026-12-17-edo-irezumi-keibatsu/ukiyoe_bugyosho_irezumi.jpg",
+    "file:stories/media/2026-12-17-edo-irezumi-keibatsu/ukiyoe_sento_noren.jpg",
+    "wiki:徳川吉宗",
+    "wiki:公事方御定書",
+    "wiki:入れ墨",
+    "wiki:歌川国芳",
+    "wiki:銭湯",
+    "wiki:明治大学博物館",
+    "wiki:伝馬町牢屋敷",
+    "歌川国芳 水滸伝 浮世絵",
+    "江戸 銭湯 浮世絵",
+    "jps:歌川国芳 通俗水滸伝",
+    "jps:江戸 湯屋 浮世絵"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.45
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "罪人の腕と額に墨を彫った\n江戸「入墨刑」の真実",
+      "lines": [
+        {
+          "text": "江戸時代、罪を犯すたびに腕や額へ一生消えない墨を彫られる刑罰がありました。",
+          "say": "江戸時代、罪を犯すたびに腕やひたいへいっしょう消えない墨を彫られる刑罰がありました。",
+          "quote": true
+        },
+        {
+          "text": "今も日本の温泉や銭湯が入れ墨を厳しく拒むルーツとなった、「入墨刑」の真実です。",
+          "say": "今もにほんの温泉やせんとうがいれずみを厳しく拒むルーツとなった、いれずみけいの真実です。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "4-1",
+          "focus": [0.5, 0.8],
+          "move": "reveal"
+        },
+        {
+          "pick": "12-6",
+          "focus": [0.5, 0.5],
+          "move": "pull-back"
+        },
+        {
+          "pick": "10-2",
+          "focus": [0.5, 0.5],
+          "move": "pan-right"
+        }
+      ],
+      "cut": "fade",
+      "why": "Mở đầu bằng tranh Ukiyo-e xét xử tội nhân mang vòng mực trên tay tại công đường Edo, nối tiếp bia di tích nhà ngục Tenmacho và nhà tắm gỗ truyền thống."
+    },
+    {
+      "label": "吉宗の刑罰改革",
+      "value": "享保5年（1720年）",
+      "evidence": "耳や鼻を削ぐ刑を廃止／徳川吉宗が定めた前科の刻印「入墨刑」",
+      "lines": [
+        {
+          "text": "享保5年、8代将軍・徳川吉宗はそれまでの耳や鼻を削ぐ残酷な刑を廃止し、代わりに盗みを働いた者の肌へ墨を彫る「入墨刑」を定めました。",
+          "say": "きょうほうごねん、ハチダイしょうぐん・とくがわよしむねはそれまでの耳や鼻をそぐ残酷な刑を廃止し、代わりに盗みを働いた者の肌へ墨を彫る、いれずみけいを定めました。"
+        },
+        {
+          "text": "江戸では左腕に幅およそ1センチの黒い輪を2本彫り、乾くまで牢に留め置いて一生消えない前科の印としたのです。",
+          "say": "江戸ではひだりうでに幅およそ1センチの黒い輪を2本彫り、乾くまでろうにとめおいていっしょう消えない前科の印としたのです。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "6-1",
+          "focus": [0.5, 0.35],
+          "move": "push-in"
+        },
+        {
+          "pick": "6-3",
+          "focus": [0.5, 0.45],
+          "move": "pan-right"
+        },
+        {
+          "pick": "12-5",
+          "focus": [0.5, 0.5],
+          "move": "pull-back",
+          "line": 1
+        }
+      ],
+      "cut": "fade",
+      "why": "Chân dung Tướng quân Tokugawa Yoshimune, tranh khắc gỗ thời Edo và bản đồ mặt bằng nhà ngục Tenmacho nơi giam giữ tội nhân chờ mực khô."
+    },
+    {
+      "label": "藩ごとの刻印",
+      "value": "額に「犬」の字",
+      "evidence": "藩ごとに異なる入墨の形／広島藩では再犯のたびに額へ一画ずつ彫刻",
+      "lines": [
+        {
+          "text": "さらに恐ろしいことに、入墨の形は藩ごとに全く異なっており、一目でどこの罪人か分かるようになっていました。",
+          "say": "さらに恐ろしいことに、いれずみの形は藩ごとに全く異なっており、ひとめでどこのざいにんか分かるようになっていました。"
+        },
+        {
+          "text": "特に広島藩では1度目で「一」、2度目で「ノ」、3度目で額に「犬」という文字が完成する容赦のない刻印が彫られたのです。",
+          "say": "特に広島藩では1度目でイチ、2度目でノ、3度目でひたいにイヌという文字が完成する容赦のない刻印が彫られたのです。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "2-1",
+          "move": "hold"
+        },
+        {
+          "pick": "8-11",
+          "focus": [0.5, 0.45],
+          "move": "push-in"
+        },
+        {
+          "pick": "3-1",
+          "move": "hold",
+          "line": 1
+        }
+      ],
+      "cut": "fade",
+      "why": "Bản đồ động đối chiếu hình xăm hình phạt giữa Edo - Kinh Đô - Hiroshima, đồ hình cổ Kojiruien và sơ đồ động 3 nét chữ Khuyển trên trán khi tái phạm."
+    },
+    {
+      "label": "彫り物と銭湯の掟",
+      "value": "銭湯と彫り物",
+      "evidence": "黒い輪を隠すため豪華な彫り物が発達／素肌を見せる湯屋で警戒が広がる",
+      "lines": [
+        "やがて前科の黒い輪を隠そうと、上から龍や花の絵柄を大きく彫り重ねる者が現れ、幕府は華美な彫り物まで厳しく取り締まりました。",
+        "誰もが裸になる町の銭湯ではこの刻印がすぐに見破られたため、湯屋から締め出された記憶が現代の入浴マナーへと受け継がれたのです。"
+      ],
+      "photo": [
+        {
+          "pick": "15-1",
+          "focus": [0.5, 0.35],
+          "move": "push-in"
+        },
+        {
+          "pick": "13-8",
+          "fit": "contain",
+          "move": "push-in"
+        },
+        {
+          "pick": "8-10",
+          "focus": [0.5, 0.38],
+          "move": "pull-back"
+        },
+        {
+          "pick": "10-12",
+          "focus": [0.5, 0.5],
+          "move": "pan-right",
+          "line": 1
+        },
+        {
+          "pick": "5-1",
+          "focus": [0.5, 0.45],
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Tranh Thủy Hử của Utagawa Kuniyoshi và ảnh tư liệu nghệ thuật Horimono che vết mực tội nhân, nối sang cảnh nhà tắm công cộng Edo từ chối người có hình xăm."
+    },
+    {
+      "label": "現存する図譜と刑具",
+      "headline": "東京・明治大学博物館に残る全国の入墨図譜",
+      "lines": [
+        {
+          "text": "東京・御茶ノ水の明治大学博物館には、今も江戸時代の全国の入墨の形を記した図譜と、実際に使われた道具が生々しく展示されています。",
+          "say": "東京・おちゃのみずの明治大学博物館には、今も江戸時代の全国のいれずみの形を記したずふと、実際に使われた道具がなまなましく展示されています。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "11-17",
+          "focus": [0.45, 0.45],
+          "move": "push-in"
+        },
+        {
+          "pick": "11-1",
+          "focus": [1.0, 0.2],
+          "move": "pull-back"
+        }
+      ],
+      "cut": "fade",
+      "why": "Khép lại tại Bảo tàng Đại học Meiji ở Ochanomizu cùng phòng trưng bày hiện vật hình sự lưu giữ đồ hình và dụng cụ hình phạt thời Edo."
+    }
+  ]
+}

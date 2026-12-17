@@ -1,0 +1,255 @@
+{
+  "stage": "render",
+  "issue": 266,
+  "review": "17/17",
+  "title": "健康のために毎日飲んでいるのに…実は“角砂糖だらけ”の要注意な飲み物4選",
+  "date": "2026-12-17",
+  "max_seconds": 80,
+  "style": "shoku",
+  "kicker": "食と健康の裏知識",
+  "masthead": "実は角砂糖だらけ\n要注意な飲み物4選",
+  "keywords": [
+    "角砂糖だらけ",
+    "第4位",
+    "角砂糖7個分",
+    "第3位",
+    "食物繊維",
+    "第2位",
+    "微糖",
+    "第1位",
+    "果糖ぶどう糖液糖"
+  ],
+  "pace": {
+    "speed": 1.22,
+    "line_pause": 0.06,
+    "scene_pause": 0.14
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3",
+    "video:https://assets.mixkit.co/videos/42897/42897-720.mp4",
+    "video:https://assets.mixkit.co/videos/4994/4994-720.mp4",
+    "video:https://assets.mixkit.co/videos/22024/22024-720.mp4",
+    "video:https://assets.mixkit.co/videos/41573/41573-720.mp4",
+    "video:https://assets.mixkit.co/videos/43902/43902-720.mp4",
+    "video:https://assets.mixkit.co/videos/809/809-720.mp4",
+    "video:https://assets.mixkit.co/videos/40528/40528-720.mp4",
+    "video:pouring coffee cup",
+    "video:pouring juice glass",
+    "video:pouring water glass",
+    "wiki:角砂糖",
+    "wiki:麦茶",
+    "wiki:野菜ジュース",
+    "wiki:トマトジュース",
+    "wiki:缶コーヒー",
+    "wiki:コーヒー",
+    "wiki:黒酢",
+    "wiki:炭酸水",
+    "video:https://assets.mixkit.co/videos/50522/50522-720.mp4",
+    "video:https://assets.mixkit.co/videos/13198/13198-720.mp4",
+    "video:https://assets.mixkit.co/videos/4546/4546-720.mp4",
+    "video:https://assets.mixkit.co/videos/48336/48336-720.mp4",
+    "video:https://assets.mixkit.co/videos/9267/9267-720.mp4",
+    "video:https://assets.mixkit.co/videos/26649/26649-720.mp4",
+    "video:https://assets.mixkit.co/videos/15958/15958-720.mp4",
+    "video:https://assets.mixkit.co/videos/236/236-720.mp4",
+    "video:https://assets.mixkit.co/videos/43941/43941-720.mp4",
+    "video:https://assets.mixkit.co/videos/14608/14608-720.mp4"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.28
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "実は角砂糖だらけ\n要注意な飲み物4選",
+      "evidence": "液体の糖分は吸収が急激｜裏面の「果糖ぶどう糖液糖」を必ず確認",
+      "photo": [
+        {
+          "pick": "20-1",
+          "start": 0.5,
+          "seconds": 3.8,
+          "focus": [0.5, 0.5]
+        },
+        {
+          "pick": "12-2",
+          "focus": [0.5, 0.5],
+          "move": "push-in"
+        }
+      ],
+      "lines": [
+        {
+          "text": "健康のために毎日飲んでいるのに、実は「角砂糖だらけ」の飲み物4選。",
+          "quote": true
+        }
+      ]
+    },
+    {
+      "label": "第4位",
+      "value": "第4位",
+      "headline": "汗をかいていない日に飲む「スポーツドリンク」",
+      "evidence": "500mlに角砂糖7〜8個分の糖分｜日常の水分補給は水や麦茶へ",
+      "photo": [
+        {
+          "pick": "22-1",
+          "line": 0,
+          "start": 1.0,
+          "seconds": 4.0,
+          "focus": [0.5, 0.42]
+        },
+        {
+          "pick": "21-1",
+          "line": 1,
+          "start": 1.5,
+          "seconds": 4.0,
+          "focus": [0.5, 0.5]
+        },
+        {
+          "pick": "24-1",
+          "start": 2.0,
+          "seconds": 4.0,
+          "focus": [0.5, 0.55]
+        },
+        {
+          "pick": "23-1",
+          "start": 8.0,
+          "seconds": 4.0,
+          "focus": [0.5, 0.5]
+        }
+      ],
+      "lines": [
+        "第4位は、運動をしていない日に水代わりに飲む「スポーツドリンク」です。",
+        {
+          "text": "500ミリリットル1本に角砂糖7個から8個分の液糖が入っており、室内で毎日飲むと血糖値が急上昇します。普段の水分補給は麦茶やお水にしましょう。",
+          "say": "ごひゃくミリリットルいっぽんに角砂糖ななこからはっこぶんのえきとうが入っており、室内で毎日飲むと血糖値が急上昇します。普段の水分補給は麦茶やお水にしましょう。"
+        }
+      ]
+    },
+    {
+      "label": "第3位",
+      "value": "第3位",
+      "headline": "飲みやすく加工された「果汁入りの野菜ジュース」",
+      "evidence": "製造過程で不溶性食物繊維が減少｜野菜100％・砂糖不使用を選ぶ",
+      "photo": [
+        {
+          "pick": "25-1",
+          "line": 0,
+          "start": 1.0,
+          "seconds": 4.2,
+          "focus": [0.46, 0.5]
+        },
+        {
+          "pick": "14-18",
+          "line": 1,
+          "focus": [0.5, 0.5],
+          "move": "push-in"
+        },
+        {
+          "pick": "26-1",
+          "start": 2.0,
+          "seconds": 4.2,
+          "focus": [0.52, 0.5]
+        }
+      ],
+      "lines": [
+        "第3位は、野菜不足を補うために飲んでいる甘い「果汁入りの野菜ジュース」です。",
+        "絞る工程で大切な食物繊維が減るうえ、果物の糖分が半分以上を占める商品もあります。選ぶなら砂糖や食塩を使わない野菜100％にしましょう。"
+      ]
+    },
+    {
+      "label": "第2位",
+      "value": "第2位",
+      "headline": "甘くないと思いがちな「微糖の缶コーヒー」",
+      "evidence": "微糖でも砂糖＋人工甘味料を含有｜毎日飲むなら無糖ブラックへ",
+      "photo": [
+        {
+          "pick": "28-1",
+          "line": 0,
+          "start": 1.0,
+          "seconds": 4.0,
+          "focus": [0.5, 0.5]
+        },
+        {
+          "pick": "12-16",
+          "line": 1,
+          "focus": [0.52, 0.42],
+          "move": "push-in"
+        },
+        {
+          "pick": "12-1",
+          "focus": [0.5, 0.55],
+          "move": "pan-right"
+        },
+        {
+          "pick": "27-1",
+          "start": 1.5,
+          "seconds": 4.0,
+          "focus": [0.5, 0.5]
+        }
+      ],
+      "lines": [
+        {
+          "text": "第2位は、糖分控えめだと思って毎日何本も買ってしまう「微糖の缶コーヒー」です。",
+          "say": "第2位は、糖分控えめだと思って毎日なんぼんも買ってしまう、びとうの缶コーヒーです。"
+        },
+        {
+          "text": "微糖でも1本に角砂糖2個ほどの糖分と人工甘味料が入っているため、積み重なると内臓脂肪の原因になります。無糖のブラックコーヒーが安心です。",
+          "say": "びとうでもいっぽんに角砂糖にこほどの糖分とじんこうかんみりょうが入っているため、積み重なると内臓脂肪の原因になります。むとうのブラックコーヒーが安心です。"
+        }
+      ]
+    },
+    {
+      "label": "第1位",
+      "value": "第1位",
+      "headline": "先頭に液糖が並ぶ「市販の甘い黒酢・ビタミンドリンク」",
+      "evidence": "原材料の先頭が果糖ぶどう糖液糖｜純粋な黒酢＋無糖炭酸水で割る",
+      "photo": [
+        {
+          "pick": "18-21",
+          "line": 0,
+          "focus": [0.5, 0.62],
+          "move": "push-in"
+        },
+        {
+          "pick": "12-20",
+          "line": 1,
+          "focus": [0.55, 0.5],
+          "move": "pull-back"
+        },
+        {
+          "pick": "6-1",
+          "line": 2,
+          "start": 1.0,
+          "seconds": 4.0,
+          "focus": [0.5, 0.55]
+        },
+        {
+          "pick": "29-1",
+          "start": 2.8,
+          "seconds": 4.2,
+          "focus": [0.5, 0.55]
+        }
+      ],
+      "lines": [
+        {
+          "text": "そして第1位は、健康のために毎朝飲んでいる市販の甘い「黒酢ドリンクやビタミンドリンク」です。",
+          "say": "そして第1位は、健康のために毎朝飲んでいる市販の甘い、くろずドリンクやビタミンドリンクです。"
+        },
+        {
+          "text": "飲みやすくするために、裏面の先頭がお酢ではなく「果糖ぶどう糖液糖」になっている商品が少なくありません。",
+          "say": "飲みやすくするために、うらめんの先頭がお酢ではなく、かとうぶどうとうえきとうになっている商品が少なくありません。"
+        },
+        {
+          "text": "原材料がお米やリンゴだけの純粋なお酢を選び、無糖の炭酸水やお湯で割って飲むと血管にも優しく続けられます。",
+          "say": "原材料がおこめやリンゴだけの純粋なお酢を選び、むとうの炭酸水やお湯で割って飲むと血管にも優しく続けられます。"
+        }
+      ]
+    }
+  ]
+}

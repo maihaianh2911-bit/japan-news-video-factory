@@ -1,0 +1,219 @@
+{
+  "title": "GHQが皇室財産の9割を没収したとき、側近の抗議を止めた昭和天皇の一言と新宿御苑の真実",
+  "date": "2026-12-17",
+  "stage": "render",
+  "review": "17/17",
+  "issue": 259,
+  "style": "magazine",
+  "kicker": "皇室秘話",
+  "source": "『昭和天皇実録』、宮内庁公文書（皇室財産凍結・財産税納入記録）、環境省「新宿御苑の歴史」ほか",
+  "pace": {
+    "speed": 1.19,
+    "line_pause": 0.1,
+    "scene_pause": 0.18
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "wiki:昭和天皇",
+    "wiki:ダグラス・マッカーサー",
+    "wiki:第一生命館",
+    "wiki:新宿御苑",
+    "wiki:皇居外苑",
+    "web:昭和天皇 1946 1947 背広 帽子 巡幸 写真 => clear archival photograph of Emperor Hirohito in civilian suit holding hat 1946-1947",
+    "web:終戦直後 東京 焼け野原 1945 1946 写真 => archival black and white photograph of postwar Tokyo ruins 1945 1946",
+    "web:GHQ 第一生命ビル マッカーサー 本部 1945 => archival photograph of GHQ headquarters Dai-Ichi Seimei building Tokyo 1945",
+    "web:宮内省 皇居 昭和20年 昭和21年 写真 => archival postwar photograph of Tokyo Imperial Palace grounds 1946",
+    "web:新宿御苑 昭和24年 1949 開園 戦後 写真 => historical photograph of Shinjuku Gyoen garden Tokyo",
+    "file:stories/media/library/showa-tenno/postwar-reading-microphone.jpg",
+    "file:stories/media/library/showa-macarthur-1945/1945-emperor-cut.jpg",
+    "file:stories/media/library/macarthur/portrait-cap-bw.jpg",
+    "file:stories/media/library/kokyo/nijubashi-old-photo.jpg",
+    "music:file:stories/media/music/owner-flute-1-long.mp3"
+  ],
+  "music": {
+    "pick": "15-1",
+    "volume": 0.7
+  },
+  "scenes": [
+    {
+      "label": "資産凍結の衝撃",
+      "era": "1945年11月",
+      "headline": "GHQが突如命じた\n皇室財産の凍結",
+      "lines": [
+        {
+          "text": "敗戦から3か月後、GHQは皇室財産のすべてを凍結し、その9割を税金として没収しました。",
+          "say": "敗戦からさんかげつご、ジーエイチキューは皇室財産のすべてを凍結し、そのきゅうわりを税金として没収しました。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "1-2",
+          "focus": [0.6, 0.0],
+          "move": "push-in"
+        },
+        {
+          "pick": "8-16",
+          "focus": [0.5, 0.58],
+          "move": "pan-left"
+        },
+        {
+          "pick": "6-14",
+          "focus": [0.5, 0.12],
+          "move": "pull-back"
+        }
+      ],
+      "cut": "fade",
+      "why": "Mở đầu bằng chân dung cận cảnh trang nghiêm của Thiên hoàng Showa, nối tiếp trụ sở GHQ tại tòa nhà Dai-Ichi Seimei và bức ảnh lịch sử năm 1945."
+    },
+    {
+      "label": "側近たちの憤り",
+      "era": "宮内省の反発",
+      "headline": "「御苑や山林まで失う」\n抗議に動いた側近たち",
+      "lines": [
+        {
+          "text": "当時およそ37億円にのぼった土地や建物のうち、約33億円が一気に国庫へ納められることになります。",
+          "say": "当時およそさんじゅうななおくえんにのぼった土地や建物のうち、やくさんじゅうさんおくえんが一気にこっこへ納められることになります。"
+        },
+        "「代々の御料林や庭園まで失うわけにはいかない」と、側近たちはGHQへ減額を求めようとしました。"
+      ],
+      "photo": [
+        {
+          "pick": "9-4",
+          "focus": [0.5, 0.48],
+          "move": "pan-right"
+        },
+        {
+          "pick": "9-20",
+          "focus": [0.5, 0.5],
+          "move": "push-in"
+        },
+        {
+          "pick": "3-2",
+          "focus": [0.5, 0.26],
+          "move": "pull-back"
+        }
+      ],
+      "cut": "fade",
+      "why": "Toàn cảnh Hoàng cư, tòa nhà Cung nội tỉnh cũ và trụ sở GHQ khắc họa khối tài sản 37 tỷ yên bị đánh thuế khiến cận thần muốn kháng nghị."
+    },
+    {
+      "label": "抗議を止めた一言",
+      "era": "皇居での御言葉",
+      "headline": "側近の抗議を静かに止めた\n昭和天皇の覚悟",
+      "lines": [
+        "ところが報告を受けられた昭和天皇は、色めき立つ側近たちを静かに押しとどめ、こう告げられました。",
+        "「国民が焼け野原で飢えに苦しんでいる時に、皇室だけが財産を残すわけにはいかない」。"
+      ],
+      "photo": [
+        {
+          "pick": "11-1",
+          "focus": [1.0, 0.0],
+          "move": "push-in"
+        },
+        {
+          "pick": "7-1",
+          "focus": [0.5, 0.5],
+          "move": "pan-right"
+        },
+        {
+          "pick": "7-13",
+          "focus": [0.48, 0.35],
+          "move": "pull-back"
+        }
+      ],
+      "cut": "dip",
+      "why": "Chuyển cảnh dip trầm lắng từ hình ảnh Thiên hoàng Showa sang cảnh Tokyo đổ nát và người dân chật vật mưu sinh đúng như lời Ngài căn dặn."
+    },
+    {
+      "label": "食糧と木材の放出",
+      "era": "1946年〜1947年",
+      "headline": "手元の財産よりも\n国民の暮らしを最優先へ",
+      "lines": [
+        "陛下は「皇室の土地や木材が復興の役に立つなら、すべて国民のために使いなさい」と命じ、皇居の暮らしも徹底して切り詰められました。",
+        "こうして皇室財産の9割は国へ移され、戦後の住宅再建や食糧難を救う財源に充てられたのです。"
+      ],
+      "photo": [
+        {
+          "pick": "1-18",
+          "focus": [0.5, 0.38],
+          "move": "pan-left"
+        },
+        {
+          "pick": "6-7",
+          "focus": [0.55, 0.32],
+          "move": "push-in"
+        },
+        {
+          "pick": "10-9",
+          "focus": [0.5, 0.5],
+          "move": "pan-right"
+        }
+      ],
+      "cut": "fade",
+      "why": "Hình ảnh Thiên hoàng đi thăm người dân giữa vùng đổ nát hậu chiến kết hợp khu nhà gỗ tái thiết minh họa việc chuyển tài sản Hoàng gia phục vụ tái thiết."
+    },
+    {
+      "label": "禁苑の開放",
+      "era": "1949年（昭和24年）",
+      "headline": "国民の憩いの場となった\n新宿御苑と皇居外苑",
+      "lines": [
+        {
+          "text": "さらに昭和24年、かつて皇族と賓客しか入れなかった新宿御苑や皇居外苑も、陛下のご意向を汲んで国民公園として一般開放されました。",
+          "say": "さらに昭和にじゅうよねん、かつて皇族とひんきゃくしか入れなかったしんじゅくぎょえんやこうきょがいえんも、陛下のごいこうをくんで国民公園として一般開放されました。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "10-1",
+          "focus": [0.5, 0.5],
+          "move": "push-in"
+        },
+        {
+          "pick": "5-7",
+          "focus": [0.5, 0.5],
+          "move": "pan-right"
+        }
+      ],
+      "cut": "fade",
+      "why": "Đối chiếu ảnh tư liệu Shinjuku Gyoen thời hậu chiến với khuôn viên Hoàng cư Gaien khi được mở cửa thành công viên quốc dân năm 1949."
+    },
+    {
+      "label": "200万人が歩く庭園",
+      "era": "東京・新宿御苑",
+      "headline": "今も年間200万人が集う\n桜の国民公園",
+      "lines": [
+        "かつて高い塀に閉ざされていた皇室の庭園は、こうして戦後の東京で誰にでも開かれた憩いの森へと生まれ変わりました。",
+        {
+          "text": "昭和天皇が手放された新宿御苑の桜並木の下を、今では年間200万人を超える人々が穏やかに歩いています。",
+          "say": "昭和天皇が手放されたしんじゅくぎょえんの桜並木の下を、今ではねんかんにひゃくまんにんを超える人々が穏やかに歩いています。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "4-20",
+          "focus": [0.5, 0.5],
+          "move": "push-in"
+        },
+        {
+          "pick": "4-1",
+          "focus": [0.5, 0.5],
+          "move": "pan-right"
+        },
+        {
+          "pick": "4-14",
+          "focus": [0.5, 0.5],
+          "move": "pull-back"
+        }
+      ],
+      "cut": "fade",
+      "why": "Khép lại từ cổng đá cổ Shinjuku Gyoen mở rộng ra mặt hồ và tán hoa anh đào rực rỡ nơi hơn 2 triệu người dân bình yên tản bộ mỗi năm."
+    }
+  ]
+}

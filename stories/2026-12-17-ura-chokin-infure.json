@@ -1,0 +1,286 @@
+{
+  "stage": "render",
+  "issue": 262,
+  "title": "なぜ真面目に「銀行預金」を続ける人ほど静かに貧しくなるのか？誰も教えないインフレとお金の裏ルール",
+  "date": "2026-12-17",
+  "style": "ura",
+  "kicker": "社会の裏ルール",
+  "pace": {
+    "speed": 1.24,
+    "line_pause": 0.07,
+    "scene_pause": 0.12
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3",
+    "file:stories/media/2026-12-17-ura-chokin-infure/01.jpg",
+    "file:stories/media/2026-12-17-ura-chokin-infure/02.jpg",
+    "file:stories/media/2026-12-17-ura-chokin-infure/03.jpg",
+    "file:stories/media/2026-12-17-ura-chokin-infure/04.jpg",
+    "file:stories/media/2026-12-17-ura-chokin-infure/05.jpg",
+    "file:stories/media/2026-12-17-ura-chokin-infure/06.jpg",
+    "file:stories/media/2026-12-17-ura-chokin-infure/07.jpg",
+    "file:stories/media/2026-12-17-ura-chokin-infure/08.jpg",
+    "file:stories/media/2026-12-17-ura-chokin-infure/09.jpg",
+    "file:stories/media/2026-12-17-ura-chokin-infure/10.jpg",
+    "file:stories/media/2026-12-17-ura-chokin-infure/11.jpg",
+    "file:stories/media/2026-12-17-ura-chokin-infure/12.jpg",
+    "file:stories/media/2026-12-17-ura-chokin-infure/13.jpg",
+    "file:stories/media/2026-12-17-ura-chokin-infure/14.jpg",
+    "file:stories/media/2026-12-17-ura-chokin-infure/15.jpg",
+    "file:stories/media/2026-12-17-ura-chokin-infure/16.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.28
+  },
+  "scenes": [
+    {
+      "label": "導入・通帳の錯覚",
+      "ura": {
+        "modes": [
+          "red",
+          "normal",
+          "gold_box"
+        ]
+      },
+      "lines": [
+        "なぜ無駄遣いを我慢して「銀行預金」を続ける人ほど、暮らしが苦しくなるのか。",
+        "一方で同じ値上げの時代に、静かに資産を増やしている人がいる。",
+        "この差は節約ではなく、お金の「本当の価値」を知っているかどうかだ。"
+      ],
+      "photo": [
+        {
+          "pick": "2-1",
+          "line": 0,
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.34
+          ]
+        },
+        {
+          "pick": "3-1",
+          "line": 1,
+          "move": "pan-right",
+          "focus": [
+            0.5,
+            0.34
+          ]
+        },
+        {
+          "pick": "4-1",
+          "line": 2,
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.34
+          ]
+        }
+      ]
+    },
+    {
+      "label": "減らない数字の罠",
+      "cut": "fade",
+      "ura": {
+        "modes": [
+          "normal",
+          "red_box",
+          "red"
+        ]
+      },
+      "lines": [
+        "私たちは「銀行に預ければ1円も減らないから安心だ」と教わってきた。",
+        {
+          "text": "だが通帳の1000万円は同じでも、買えるお米や電気の量は2割も3割も減っている。",
+          "say": "だが通帳の1000万円は同じでも、買えるおこめや電気の量は2割も3割も減っている。"
+        },
+        "数字が減らないだけで、現金の価値は真夏の氷のように毎日溶けているのだ。"
+      ],
+      "photo": [
+        {
+          "pick": "5-1",
+          "line": 0,
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.34
+          ]
+        },
+        {
+          "pick": "6-1",
+          "line": 1,
+          "move": "punch-in",
+          "focus": [
+            0.5,
+            0.34
+          ]
+        },
+        {
+          "pick": "7-1",
+          "line": 2,
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.34
+          ]
+        }
+      ]
+    },
+    {
+      "label": "インフレという見えない税金",
+      "cut": "slide",
+      "ura": {
+        "modes": [
+          "normal",
+          "red_box",
+          "gold_box"
+        ]
+      },
+      "lines": [
+        "これこそが「インフレ」という、現金だけを持つ人に課される見えない税金だ。",
+        "物価が毎年上がる時代に、利息の低い預金へ全財産を置くのは穴の空いた金庫と同じである。",
+        "反対に株式や不動産は、モノの値段と一緒に価値が押し上げられていく。"
+      ],
+      "photo": [
+        {
+          "pick": "8-1",
+          "line": 0,
+          "move": "pan-right",
+          "focus": [
+            0.5,
+            0.34
+          ]
+        },
+        {
+          "pick": "9-1",
+          "line": 1,
+          "move": "pan-left",
+          "focus": [
+            0.5,
+            0.34
+          ]
+        },
+        {
+          "pick": "10-1",
+          "line": 2,
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.34
+          ]
+        }
+      ]
+    },
+    {
+      "label": "誰も教えない理由",
+      "cut": "dip",
+      "ura": {
+        "modes": [
+          "bw_red",
+          "red_box",
+          "normal",
+          "red_box"
+        ]
+      },
+      "lines": [
+        "だが、本当に怖いのはここからだ。",
+        "「貯金こそ美徳」と刷り込まれたのは、国民が銀行にお金を眠らせる方が好都合だったからだ。",
+        "しかも職場で運用の話をすると、知らない人ほど「投資はギャンブルだ」と足を引っ張る。",
+        {
+          "text": "全員で同じ船にしがみつき、沈みゆく現金の価値から目を背け合っているのだ。",
+          "say": "全員で同じ船にしがみつき、しずみゆく現金の価値から目をそむけあっているのだ。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "11-1",
+          "line": 0,
+          "move": "punch-in",
+          "focus": [
+            0.5,
+            0.34
+          ]
+        },
+        {
+          "pick": "12-1",
+          "line": 1,
+          "move": "pan-right",
+          "focus": [
+            0.5,
+            0.34
+          ]
+        },
+        {
+          "pick": "13-1",
+          "line": 2,
+          "move": "rise",
+          "focus": [
+            0.5,
+            0.34
+          ]
+        },
+        {
+          "pick": "14-1",
+          "line": 3,
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.34
+          ]
+        }
+      ]
+    },
+    {
+      "label": "覚醒と資産防衛",
+      "cut": "fade",
+      "ura": {
+        "modes": [
+          "normal",
+          "gold_box",
+          "red"
+        ]
+      },
+      "lines": [
+        "日本円の預金だけを持つことは、「円」という1つのカゴに人生を賭けているのと同じだ。",
+        "生活を守る現金を残したうえで、余剰資金を少しずつ「インフレに強い資産」へ移すこと。",
+        "通帳の数字という幻想から目を覚ました人だけが、10年後の家族を守り抜けるのだ。"
+      ],
+      "photo": [
+        {
+          "pick": "15-1",
+          "line": 0,
+          "move": "pan-right",
+          "focus": [
+            0.5,
+            0.34
+          ]
+        },
+        {
+          "pick": "16-1",
+          "line": 1,
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.34
+          ]
+        },
+        {
+          "pick": "17-1",
+          "line": 2,
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.34
+          ]
+        }
+      ]
+    }
+  ],
+  "review": "16/16"
+}

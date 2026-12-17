@@ -1,0 +1,208 @@
+{
+  "stage": "render",
+  "issue": 269,
+  "review": "0/0",
+  "title": "どんなに仲が良くても、一瞬で信頼を失う6つの一言",
+  "date": "2026-12-17",
+  "max_seconds": 80,
+  "style": "neon",
+  "kicker": "親しき仲の境界線と「敬意」の心理",
+  "masthead": "どんなに仲が良くても、\n信頼を失う6つの一言",
+  "keywords": [
+    "信頼",
+    "6つの一言",
+    "親しさ",
+    "言い訳",
+    "誇り",
+    "敬意",
+    "話してくれてありがとう"
+  ],
+  "pace": {
+    "speed": 1.22,
+    "line_pause": 0.07,
+    "scene_pause": 0.12
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.32
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "neon": {
+        "act": "glass_passby",
+        "bg": "#3e322c",
+        "step": "導入"
+      },
+      "lines": [
+        "人は悪意のある言葉より、「親しさ」に甘えた何気ない一言で静かに心を閉ざす。"
+      ]
+    },
+    {
+      "label": "1と2",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "halo_preach",
+          "bg": "#42382c",
+          "pill": "悪気はないんだけど",
+          "strike": true,
+          "step": "1 / 6"
+        },
+        {
+          "from_line": 1,
+          "act": "ball_to_thorn",
+          "bg": "#3a2c36",
+          "step": "1 / 6"
+        },
+        {
+          "from_line": 2,
+          "act": "whisper_pillars",
+          "bg": "#3e2c2a",
+          "pill": "ここだけの話だけど",
+          "strike": true,
+          "step": "2 / 6"
+        },
+        {
+          "from_line": 3,
+          "act": "locked_chest",
+          "bg": "#2a3630",
+          "step": "2 / 6"
+        }
+      ],
+      "lines": [
+        "1つ目、「悪気はないんだけど」と前置きして傷つける言葉だ。",
+        "その一言は配慮ではなく、自分が悪者にならないための言い訳に聞こえる。",
+        "2つ目、「ここだけの話だけど」と誰かの秘密を話すのは控えよう。",
+        {
+          "text": "他の人の秘密を漏らす人には、誰も自分の本音を預けられなくなる。",
+          "say": "ほかのひとの秘密を漏らす人には、誰も自分の本音を預けられなくなる。"
+        }
+      ]
+    },
+    {
+      "label": "3と4",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "height_pushdown",
+          "bg": "#283834",
+          "pill": "前にも言ったよね？",
+          "strike": true,
+          "step": "3 / 6"
+        },
+        {
+          "from_line": 1,
+          "act": "blocks_shatter",
+          "bg": "#3c2a30",
+          "step": "3 / 6"
+        },
+        {
+          "from_line": 2,
+          "act": "spotlight_shadow",
+          "bg": "#24303e",
+          "pill": "暇そうで羨ましいね",
+          "strike": true,
+          "step": "4 / 6"
+        },
+        {
+          "from_line": 3,
+          "act": "battery_drain",
+          "bg": "#403428",
+          "step": "4 / 6"
+        }
+      ],
+      "lines": [
+        "3つ目、「前にも言ったよね？」と人前で上から見下ろす一言だ。",
+        "正しさよりも先に誇りを傷つけられた記憶は、何年経っても消えない。",
+        "4つ目、「暇そうで羨ましいね」と相手の暮らしを軽く見る言葉だ。",
+        "穏やかな日常の裏にも、口に出さない苦労と努力が隠れている。"
+      ]
+    },
+    {
+      "label": "5と6",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "crossed_bubble",
+          "bg": "#263630",
+          "pill": "冗談だよ、怒った？",
+          "strike": true,
+          "step": "5 / 6"
+        },
+        {
+          "from_line": 1,
+          "act": "wall_drift",
+          "bg": "#382c34",
+          "step": "5 / 6"
+        },
+        {
+          "from_line": 2,
+          "act": "closed_door",
+          "bg": "#242c38",
+          "pill": "言っても分からない",
+          "strike": true,
+          "step": "6 / 6"
+        },
+        {
+          "from_line": 3,
+          "act": "taxi_leave",
+          "bg": "#22303a",
+          "step": "6 / 6"
+        }
+      ],
+      "lines": [
+        "5つ目、「冗談だよ、怒った？」と傷ついた側を悪者にするのはやめよう。",
+        "笑えない冗談のあとに必要なのは、ごまかしではなく「ごめん」の一言だ。",
+        "そして最も深い溝を作る6つ目は、「どうせ言っても分からない」と突き放すことだ。",
+        "理解し合うことを諦めた瞬間、どれほど長い付き合いでも心の扉は閉じてしまう。"
+      ]
+    },
+    {
+      "label": "本音と核心",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "mirror_pause",
+          "bg": "#3a3038",
+          "step": "本音と核心"
+        },
+        {
+          "from_line": 1,
+          "act": "trees_distance",
+          "bg": "#423428",
+          "step": "本音と核心"
+        },
+        {
+          "from_line": 2,
+          "act": "cafe_harmony",
+          "bg": "#283830",
+          "step": "本音と核心"
+        },
+        {
+          "from_line": 3,
+          "act": "warm_thankyou",
+          "bg": "#243240",
+          "pill": "話してくれてありがとう",
+          "strike": false,
+          "step": "本音と核心"
+        }
+      ],
+      "lines": [
+        "気づいただろうか。",
+        "6つとも、「親しいから許される」という小さな甘えから生まれている。",
+        "大人の信頼が長く続くのは、近づきすぎず敬意の距離を守れる関係だ。",
+        "大切な人が話してくれた時は、「話してくれてありがとう」と受け止めてみよう。"
+      ]
+    }
+  ]
+}

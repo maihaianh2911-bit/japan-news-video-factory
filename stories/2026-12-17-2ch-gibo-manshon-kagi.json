@@ -1,0 +1,289 @@
+{
+  "stage": "render",
+  "issue": 268,
+  "title": "新築マンションに勝手な合鍵で押し寄せ「長男が買った家は私たちの老後ハウスよｗ」と居座る義母と義姉の末路",
+  "date": "2026-12-17",
+  "max_seconds": 80,
+  "style": "2ch",
+  "kicker": "家族の修羅場",
+  "masthead": "新築マンションに合鍵で侵入し\n居座る義母と義姉の末路",
+  "keywords": [
+    "合鍵",
+    "老後ハウス",
+    "7000万円",
+    "借り上げ社宅",
+    "札幌支社",
+    "原状回復85万円"
+  ],
+  "cast": {
+    "イッチ": "#1565c0",
+    "義母": "#6a1b9a",
+    "義姉": "#ad1457",
+    "夫": "#c62828",
+    "スレ民": "#546e7a"
+  },
+  "pace": {
+    "speed": 1.24,
+    "line_pause": 0.05,
+    "scene_pause": 0.12
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/fluffing-a-duck.mp3",
+    "file:stories/media/2026-12-17-2ch-gibo-manshon-kagi/s01.jpg",
+    "file:stories/media/2026-12-17-2ch-gibo-manshon-kagi/s02.jpg",
+    "file:stories/media/2026-12-17-2ch-gibo-manshon-kagi/s03.jpg",
+    "file:stories/media/2026-12-17-2ch-gibo-manshon-kagi/s04.jpg",
+    "file:stories/media/2026-12-17-2ch-gibo-manshon-kagi/s05.jpg",
+    "file:stories/media/2026-12-17-2ch-gibo-manshon-kagi/s06.jpg",
+    "file:stories/media/2026-12-17-2ch-gibo-manshon-kagi/s07.jpg",
+    "file:stories/media/2026-12-17-2ch-gibo-manshon-kagi/s08.jpg",
+    "file:stories/media/2026-12-17-2ch-gibo-manshon-kagi/s09.jpg",
+    "file:stories/media/2026-12-17-2ch-gibo-manshon-kagi/s10.jpg",
+    "file:stories/media/2026-12-17-2ch-gibo-manshon-kagi/s11.jpg",
+    "file:stories/media/2026-12-17-2ch-gibo-manshon-kagi/s12.jpg",
+    "file:stories/media/2026-12-17-2ch-gibo-manshon-kagi/s13.jpg",
+    "file:stories/media/2026-12-17-2ch-gibo-manshon-kagi/s14.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.22
+  },
+  "scenes": [
+    {
+      "label": "合鍵で無断侵入",
+      "lines": [
+        {
+          "text": "長男が7000万円で買った新築は私たちの老後ハウスよ！嫌なら嫁のあんたが出ていきなさい！",
+          "who": "義母",
+          "say": "長男が7000万円で買った新築は私たちの老後ハウスよ！嫌なら嫁のあんたが出ていきなさい！"
+        },
+        {
+          "text": "仕事から帰ると、無断で合鍵を作った義母と出戻りの義姉が寝室に荷物を運び込んでいました。",
+          "say": "仕事から帰ると、無断であいかぎを作った義母とでもどりのぎしが寝室に荷物を運び込んでいました。"
+        },
+        {
+          "text": "今日から広い主寝室は私の部屋ね！嫁ちゃんは毎日3食きっちり作りなさいよｗ",
+          "who": "義姉",
+          "say": "今日から広いしゅしんしつは私の部屋ね！嫁ちゃんは毎日さんしょくきっちり作りなさいよ！"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "2-1",
+          "line": 0,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "3-1",
+          "line": 1,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in",
+          "fit": "contain"
+        },
+        {
+          "pick": "4-1",
+          "line": 2,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in",
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "label": "夫の見栄と裏切り",
+      "lines": [
+        {
+          "text": "母さんたちに俺が買ったって見栄を張ったんだ。家族なんだから黙って同居しろよ！",
+          "who": "夫"
+        },
+        {
+          "text": "勝手に合鍵で侵入して居座るとか不法侵入じゃん！しかも夫の嘘とか地獄すぎる…",
+          "who": "スレ民"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "5-1",
+          "line": 0,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in",
+          "fit": "contain"
+        },
+        {
+          "pick": "6-1",
+          "line": 1,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pull-back",
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "label": "社宅契約の大逆転",
+      "lines": [
+        {
+          "text": "どうぞごゆっくり！ただしこの部屋、夫の購入物件ではなく私の会社の役員社宅ですけどね！",
+          "who": "イッチ",
+          "strong": true
+        },
+        {
+          "text": "えっ！？7000万円で買ったんじゃないの！？じゃあ来月から誰が家賃を払うのよ！？",
+          "who": "義母"
+        },
+        {
+          "text": "私は来週から札幌支社へ栄転するので、この社宅は今月末で解約手続きを済ませました！",
+          "who": "イッチ",
+          "strong": true
+        },
+        {
+          "text": "無断の合鍵による鍵交換と原状回復費85万円は、管理会社から3人へ請求されます。",
+          "who": "イッチ"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "7-1",
+          "line": 0,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in",
+          "fit": "contain"
+        },
+        {
+          "pick": "8-1",
+          "line": 1,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in",
+          "fit": "contain"
+        },
+        {
+          "pick": "9-1",
+          "line": 2,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in",
+          "fit": "contain"
+        },
+        {
+          "pick": "10-1",
+          "line": 3,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "hold",
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "label": "3人の崩壊",
+      "lines": [
+        {
+          "text": "待ってくれ！俺の給料じゃ都内の家賃も85万円も払えない！見栄を張って悪かった！",
+          "who": "夫"
+        },
+        {
+          "text": "あんた嘘つきだったの！？もうアパートは解約しちゃったのにどうしてくれるのよ！",
+          "who": "義姉"
+        },
+        {
+          "text": "離婚届は弁護士に預けました。これからは仲良く親子3人で暮らしてくださいね。",
+          "who": "イッチ"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "11-1",
+          "line": 0,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in",
+          "fit": "contain"
+        },
+        {
+          "pick": "12-1",
+          "line": 1,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in",
+          "fit": "contain"
+        },
+        {
+          "pick": "13-1",
+          "line": 2,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in",
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "label": "2ヶ月後の末路",
+      "lines": [
+        {
+          "text": "2ヶ月後、狭い部屋へ移った元夫たちは毎日お金のことで揉めているそうです。",
+          "say": "2かげつご、狭い部屋へ移ったもとおっとたちは毎日お金のことで揉めているそうです。"
+        },
+        "一方の私は、雪景色のきれいな札幌の新居で穏やかな毎日を満喫しています。"
+      ],
+      "photo": [
+        {
+          "pick": "14-1",
+          "line": 0,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "hold"
+        },
+        {
+          "pick": "15-1",
+          "line": 1,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in"
+        }
+      ]
+    }
+  ],
+  "review": "14/14"
+}

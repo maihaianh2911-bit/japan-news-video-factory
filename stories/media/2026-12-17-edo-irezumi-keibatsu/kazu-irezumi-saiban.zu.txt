@@ -1,0 +1,22 @@
+{
+  "kind": "kazu",
+  "seconds": 4.5,
+  "columns": 3,
+  "most": 190,
+  "rows": [
+    {
+      "label": "初犯（1度目）：額に一画目「一」",
+      "count": 1,
+      "text": "1画（一）",
+      "icon": "person",
+      "colour": "#dcb86c"
+    },
+    {
+      "label": "再犯・三犯：二画「ノ」→三画で「犬」完成",
+      "count": 3,
+      "text": "3画（犬）",
+      "icon": "person",
+      "colour": "#e2463a"
+    }
+  ]
+}

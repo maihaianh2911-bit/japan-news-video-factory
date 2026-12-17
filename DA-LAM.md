@@ -23,6 +23,7 @@ Vũ trụ, tàu thăm dò, hành tinh & giả định sinh tồn Vũ trụ – T
 | 15/12/2026 | 土星の氷の衛星「エンケラドゥス」から宇宙へ噴き出す“巨大な海の柱”と生命の証拠 | Vệ tinh băng Enceladus của Sao Thổ phun cột nước biển khổng lồ vào vũ trụ, nhóm ĐH Tokyo chứng minh mạch nước nóng >90°C dưới đáy biển và phát hiện phốt-pho nồng độ cao cho sự sống | #233 | `2026-12-15-enceladus-umi` |
 | 16/12/2026 | もし月が地球に落ちてきたら…衝突する前に空の上で砕け散る“衝撃の結末” | Giả định Mặt Trăng rơi về Trái Đất: sóng thần 1.000m ập vào vịnh Tokyo 2 lần/ngày, núi lửa Phú Sĩ phun trào, Mặt Trăng vỡ vụn ngay trên không trung ở giới hạn Roche 18.000km (thấp hơn vệ tinh thời tiết Himawari) tạo vành đai như Sao Thổ kèm mưa thiên thạch hàng thế kỷ, và sự thật Mặt Trăng đang rời xa 3,8cm/năm bằng tốc độ mọc móng tay | #246 | `2026-12-16-tsuki-rakka-roche` |
 | 16/12/2026 | もし太陽が突然消えたら…8分20秒後の東京を襲う“衝撃の結末” | Giả định Mặt Trời đột ngột biến mất: 8 phút 20 giây Mặt Trời ảo vẫn sáng trên bầu trời Tokyo, Trái Đất đứt dây lực hấp dẫn lao thẳng vào vũ trụ với tốc độ 30km/s, sau 1 năm vịnh Tokyo đóng băng ở -73°C, vài năm sau oxy và nitơ hóa tuyết ở -200°C nhưng sự sống vẫn tồn tại hàng trăm triệu năm quanh miệng phun thủy nhiệt đáy biển sâu | #248 | `2026-12-16-taiyou-shoumetsu-8pun` |
+| 17/12/2026 | もし地球から「酸素」がたった5秒だけ消えたら…息を止めても東京の街が崩れ落ちる衝撃の結末 | Giả định sinh tồn Trái Đất: nếu oxy biến mất đúng 5 giây — nín thở vẫn không thoát vì bầu trời Tokyo sập tối đen giữa ban ngày, các tòa nhà bê tông hóa bụi trắng sụp đổ, áp suất tụt 21% làm buốt màng nhĩ, lớp vỏ Trái Đất chứa 46% oxy tan rã dưới chân, và sự thật hơn một nửa lượng oxy chúng ta thở do sinh vật phù du biển tạo ra | #260 | `2026-12-17-sanso-5byou-shoumetsu` |
 
 ### Kênh 3 — Sao Nhật A (ĐÃ DỪNG 14/12/2026 — kênh đã nghỉ hẳn, ngoài Beta, không ghi video mới vào đây) (2 video)
 
@@ -41,6 +42,7 @@ Giải mã sự thật hài hước & sinh tồn của Động vật hoang dã &
 | --- | --- | --- | --- | --- |
 | 15/12/2026 | なんでラッコは寝る時わざわざ手を繋いで浮いてるん？あざと可愛い裏の必死すぎる生態 | Giải mã sự thật sinh tồn hài hước của rái cá biển (ラッコ): nắm tay và quấn rong biển để khỏi trôi mất, xoa má ép khí chống chết cóng với 800 triệu sợi lông, túi dưới nách cất đá riêng, ăn 25% cơ thể mỗi ngày và chỉ còn 2 cá thể ở thủy cung Toba | #245 | `2026-12-15-rakko-ura-seitai` |
 | 16/12/2026 | なんでタコは心臓が3つもあって足が8本バラバラに動くん？ほぼ地球外生命体すぎる裏生態 | Giải mã sinh thái kỳ dị của bạch tuộc (タコ): 3 quả tim và máu xanh đồng, 2/3 hệ thần kinh nằm ở 8 xúc tu tự nếm và làm việc độc lập, chui lọt khe đồng 500 yên, ngụy trang màu sắc lẫn gai nhám trong 0,2 giây và bạch tuộc mẹ nhịn ăn thổi nước chăm trứng đến hết đời | #249 | `2026-12-16-tako-ura-seitai` |
+| 17/12/2026 | なんでシャチは可愛い白黒模様やのにサメまで狩るん？海の最強王者がガチのマザコンすぎる裏生態 | Giải mã sinh thái ngược đời của cá voi sát thủ (シャチ): lật ngửa cá mập trắng lớn để săn mồi, phối hợp quẫy đuôi tạo sóng đánh trôi hải cẩu trên băng, ngủ nửa não mở một mắt, nhưng sống theo xã hội mẫu hệ nơi cá đực dài 8m nặng 6 tấn cả đời bơi bám đuôi mẹ được mẹ chia cá hồi cho ăn, và tụ hội mỗi mùa xuân ngoài khơi Shiretoko Hokkaido | #261 | `2026-12-17-shachi-ura-seitai` |
 
 #### 昭和の物語 — trước là Kênh 4 (ĐÃ DỪNG 15/12/2026, không ghi video mới vào đây) (2 video)
 
@@ -66,6 +68,7 @@ Châm biếm phân hóa giàu nghèo, cơ chế thuế/tài sản & quy luật n
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 16/12/2026 | なぜ真面目に残業する人ほど一生お金が残らないのか？会社も学校も絶対に教えない「給与と税金」の裏ルール | Châm biếm quy luật ngầm lương & thuế: người làm công tăng ca bị khấu trừ thuế/bảo hiểm xã hội ngay tại nguồn (xô thủng đáy), sự đối lập thứ tự trừ tiền giữa người làm công và người nắm tài sản, lý do trường học không dạy và tâm lý đám đông kéo chân nhau nơi công sở Nhật | #250 | `2026-12-16-ura-kyuyo-zeikin` |
+| 17/12/2026 | なぜ真面目に「銀行預金」を続ける人ほど静かに貧しくなるのか？誰も教えないインフレとお金の裏ルール | Châm biếm quy luật ngầm tiền bạc & lạm phát tại Nhật: vì sao con số trong sổ tiết kiệm không giảm nhưng sức mua gạo, điện, thực phẩm âm thầm bốc hơi 2–3 phần, cơ chế lạm phát như sắc thuế vô hình bào mòn tiền mặt trong khi tài sản tăng giá theo vật giá, và tâm lý đám đông công sở giữ nhau đứng yên trong tiền mặt | #262 | `2026-12-17-ura-chokin-infure` |
 
 #### Cổ tích & Truyền thuyết — trước là Kênh 5 (ĐÃ DỪNG 15/12/2026, không ghi video mới vào đây) (2 video)
 
@@ -88,6 +91,7 @@ Hồ sơ góc khuất Thế chiến 2 & Thời Shōwa (`1930–1975`), nhịp nh
 | 14/12/2026 | 原爆投下の第一候補だった「京都」を、土壇場でリストから消させた男の正体 | Bộ trưởng Chiến tranh Mỹ Henry Stimson 3 lần bác bỏ danh sách mục tiêu và thuyết phục Tổng thống Truman gạch tên Kyoto khỏi mục tiêu ném bom nguyên tử số 1 chỉ 12 ngày trước Hiroshima | #220 | `2026-12-14-kyoto-genbaku-kaihi` |
 | 15/12/2026 | 5200人を1人も死なせずに救出した太平洋戦争の奇跡「キスカ島撤退作戦」と木村昌福の決断 | Chiến dịch rút quân kỳ diệu khỏi đảo Kiska (7/1943): Chuẩn đô đốc Kimura Masatomi dám quay đầu chờ sương mù, cho lính vứt súng xuống biển đón trọn 5.183 người trong 55 phút không tốn 1 mạng trước 34.000 quân Đồng minh | #236 | `2026-12-15-kiska-kiseki` |
 | 16/12/2026 | アメリカ軍が技術の漏洩を恐れてハワイ沖に沈めた…日本海軍の極秘・巨大潜水空母「伊400」の衝撃 | Tàu ngầm sân bay tối mật I-400 (伊400) dài 122m đi 1,5 vòng Trái Đất không tiếp dầu, mang 3 thủy phi cơ Seiran (晴嵐) dự định tập kích kênh đào Panama, khiến Hải quân Mỹ kinh ngạc trước thân tàu hình số 8 và lớp cao su hấp thụ radar rồi bí mật đánh chìm xuống đáy biển 700m ngoài khơi Hawaii năm 1946 để chặn Liên Xô | #251 | `2026-12-16-i400-sensuikubo` |
+| 17/12/2026 | 「特攻」を禁じられた日本海軍最後の精鋭部隊…米軍を震撼させた局地戦闘機「紫電改」と松山上空の死闘 | Trung đoàn Không quân Hải quân 343 tại Matsuyama năm 1945 của Đại tá Genda Minoru tập hợp các phi công thiện chiến với mệnh lệnh cấm đánh cảm tử đặc công, lái tiêm kích cánh tự động Shiden-Kai (紫電改) đối đầu 160 máy bay Mỹ ngày 19/3/1945, và chiếc Shiden-Kai duy nhất trục vớt từ đáy biển Ehime năm 1978 | #263 | `2026-12-17-shidenkai-343ku` |
 
 ### Kênh 7 — Mẹo Ô tô & Đời sống (đổi ngách 15–16/12/2026 chuẩn `@ensutoking`; tên cũ 14/12: Tiền bạc & Chế độ) (3 video)
 
@@ -98,6 +102,7 @@ Mẹo Ô tô / Bằng lái xe (`中型車8t`, số bằng lái, nút `A/C`, xe c
 | 14/12/2026 | 役所は教えてくれない…申請しないと1円ももらえない国のお金4選 | 4 khoản tiền nhà nước không tự đi nộp đơn là mất trắng 0 yên: 高年齢求職者給付金 (tối đa ~37 vạn), 葬祭費・埋葬料 (3–7 vạn), 介護住宅改修費助成 (tối đa 18 vạn, bắt buộc nộp trước khi thi công), 高額介護合算療養費 | #227 | `2026-12-14-shinsei-okane-4sen` |
 | 15/12/2026 | 良かれと思ってやると大損…親が亡くなった直後に絶対やってはいけないNG手続き4選 | 4 thủ tục cấm kỵ ngay sau khi cha mẹ qua đời dễ mất tiền oan hoặc gánh nợ: tự rút tiền tài khoản bị tính là 単純承認 mất quyền từ chối thừa kế, bỏ quên 未支給年金 ở 年金事務所, vứt sớm giấy tờ bảo hiểm và quên hủy thẻ/thuê bao | #237 | `2026-12-15-oya-souzoku-ng4sen` |
 | 16/12/2026 | 【警察は教えてくれない】良かれと思ってやると一発で反則金…ベテラン運転手ほどやりがちな“うっかり交通違反”3選 | 3 lỗi giao thông tài xế lâu năm dễ mất tiền phạt và bằng Vàng: bấm còi cảm ơn サンキュークラクション (3.000 yên), không dừng trước vạch qua đường có người chờ sau ký hiệu ダイヤマーク (9.000 yên + 2 điểm mất bằng Vàng), đè vạch liền vàng trước ngã tư chuyển làn (6.000 yên + 1 điểm), kèm mẹo nhận diện xe cảnh sát ngầm gương chiếu hậu đôi 2 tầng | #252 | `2026-12-16-okane-koutsuu-ng3sen` |
+| 17/12/2026 | 【冬にやると大損】ガソリン代も修理代も吹っ飛ぶ…冬の車でやりがちなNG行動3選 | 3 sai lầm mùa đông trên ô tô tại Nhật: bật nút A/C suốt mùa đông khi sưởi tốn thêm 10% xăng, đổ nước sôi lên kính chắn gió đóng băng gây nứt kính tốn hơn 10 vạn yên, và nổ máy bật sưởi bỏ xe vào cửa hàng tiện lợi bị phạt 6.000 yên + 1 điểm kèm mẹo nhìn tam giác nắp bình xăng | #264 | `2026-12-17-okane-fuyu-kuruma-ng3sen` |
 
 ### Kênh 8 — Giai thoại Edo – Chiến Quốc (từ 14/12/2026, chuyển về repo news) (3 video)
 
@@ -108,6 +113,7 @@ Sự thật rùng mình, hình phạt, luật ngầm & đời sống thời Edo 
 | 14/12/2026 | 死刑を免れたはずの罪人が泣いて震えた、江戸の「島流し」の過酷すぎる真実 | Sự thật tàn khốc của hình phạt lưu đày ra đảo (島流し) thời Edo khiến tội nhân khóc xin xử tử: cắt đứt hộ tịch, không cấp lương thực, hải lưu Kuroshio giam cầm hơn 20 năm và những bia mộ tròn hướng về Edo trên đảo Hachijō-jima | #221 | `2026-12-14-edo-shimanagashi` |
 | 15/12/2026 | なぜ男ではなく「江戸から出る女性」ばかりが髪の中まで調べられたのか？箱根関所の恐るべき真実 | Sự thật trạm kiểm soát Hakone thời Edo ('Nhập súng, xuất nữ'): chế độ con tin vợ con lãnh chúa, giấy thông hành 女手形 ghi từng nốt ruồi và bà giám thị 人見女 bắt xõa tóc xét hỏi phụ nữ rời Edo | #238 | `2026-12-15-edo-sekisho-deonna` |
 | 16/12/2026 | なぜ江戸の火消しは「燃えている家」ではなく「隣の無傷の家」を次々とぶち壊したのか？町火消しの壮絶すぎる真実 | Sự thật bi tráng về lính cứu hỏa 町火消し thời Edo: dùng sào móc 鳶口 giật sập nhà lành lặn cuối chiều gió để cắt đường lửa (破壊消火), máy bơm 竜吐水 xịt nước lên áo bông 刺子半纏 nặng 30kg của đồng đội trên mái nhà, người cầm cờ 纏持ち nặng 20kg, bí ẩn bỏ 3 chữ ひ・へ・ら thay bằng 百・千・万 và hiện vật tại Bảo tàng Phòng cháy Yotsuya | #253 | `2026-12-16-edo-hikeshi-hakai` |
+| 17/12/2026 | なぜ日本の温泉や銭湯は今も「入れ墨」を拒むのか？罪人の腕と額に墨を彫った江戸「入墨刑」の壮絶な真実 | Sự thật hình phạt xăm mực 入墨刑 thời Edo từ năm 1720 thời Tokugawa Yoshimune: khắc vòng mực đen quanh cánh tay trái ở Edo hoặc khắc từng nét thành chữ 犬 ngay trên trán tại phiên Hiroshima khi tái phạm, việc xăm tranh lớn đè lên khiến nhà tắm 銭湯 cấm cửa, và hiện vật lưu giữ tại Bảo tàng Đại học Meiji Tokyo | #265 | `2026-12-17-edo-irezumi-keibatsu` |
 
 ### Kênh 9 — Thực phẩm & Sức khỏe (từ 14/12/2026) (3 video)
 
@@ -118,6 +124,7 @@ Soi nhãn thực phẩm siêu thị, phụ gia & ăn đúng sống thọ tuổi 
 | 14/12/2026 | 健康にいいと思って買いがち…実はほぼ油と添加物で出来ているスーパーの食品4選 | 4 thực phẩm siêu thị tưởng lành mạnh nhưng chủ yếu là dầu thực vật/đường/phụ gia & cách đọc nhãn mặt sau: コーヒーフレッシュ (0% sữa), カニカマ giá rẻ, 準チョコレート, みりん風調味料 | #228 | `2026-12-14-super-shokuhin-4sen` |
 | 15/12/2026 | 健康のために毎朝食べているのに…実は“糖分・塩分・添加物”が多すぎる要注意な朝食4選 | 4 món ăn sáng tưởng lành mạnh nhưng nhiều đường, muối và phụ gia cần lưu ý: granola tẩm đường/dầu thực vật, sữa chua uống có đường, xúc xích/giăm bông giá rẻ (nên chọn 無塩せき hoặc chần nước sôi) và ăn độc 1 chiếc bánh ngọt 菓子パン | #239 | `2026-12-15-choushoku-ng-4sen` |
 | 16/12/2026 | 本物だと思って毎日使っているのに…実は“糖分や添加物”だらけの要注意な調味料4選 | 4 loại gia vị dùng nấu ăn mỗi ngày tưởng tốt nhưng nhiều đường và phụ gia (đếm ngược từ thứ 4 đến số 1): hạt nêm hóa học, tương miso pha cồn 酒精, nước tương giá rẻ pha dịch axit amin và sốt salad không dầu ノンオイルドレッシング chứa nhiều đường lỏng | #254 | `2026-12-16-shoku-choumiryou-4sen` |
+| 17/12/2026 | 健康のために毎日飲んでいるのに…実は“角砂糖だらけ”の要注意な飲み物4選 | 4 loại đồ uống tưởng lành mạnh nhưng chứa nhiều đường lỏng và chất tạo ngọt (đếm ngược thứ 4 đến số 1): nước uống thể thao uống khi không đổ mồ hôi, nước ép rau củ pha trái cây mất chất xơ, cà phê lon ghi 微糖, và nước giấm hoa quả pha sẵn ghi 果糖ぶどう糖液糖 ở đầu nhãn | #266 | `2026-12-17-shoku-nomimono-4sen` |
 
 ### Kênh 10 — Đền chùa & Lễ nghi Nhật (từ 14/12/2026) (3 video)
 
@@ -128,6 +135,7 @@ Phép tắc đi lễ đền Thần đạo, tâm linh & phong tục truyền th�
 | 14/12/2026 | 良かれと思ってやりがち…実は神様に失礼になる神社参拝のNG行動4選 | 4 điều kiêng kỵ khi đi lễ đền Thần đạo: đi giữa lối 正中, ném đồng xu お賽銭 từ xa, ngậm trực tiếp gáo nước 手水舎 và chỉ cầu xin cá nhân mà không xưng tên cảm tạ trước | #229 | `2026-12-14-jinja-ng-sahou` |
 | 15/12/2026 | 古いお守りをそのままにしていませんか？実は神様に失礼になる「お守り・御札」のNGな扱い方4選 | 4 điều kiêng kỵ thất lễ với Thần Phật khi giữ bùa hộ mệnh お守り và thẻ gỗ 御札 dịp cuối năm: vứt vào thùng rác thay vì nộp 古札納所, mở túi xem 御神体 bên trong, trả nhầm bùa đền Thần đạo sang chùa Phật giáo và đặt 御札 quay hướng Bắc hoặc thấp hơn tầm mắt | #240 | `2026-12-15-omamori-ng-4sen` |
 | 16/12/2026 | 年末にうっかりやると歳神様に失礼…「正月飾り・鏡餅」のやってはいけないNG作法4選 | 4 điều đại kỵ thất lễ với Thần năm mới 歳神様 khi bày đồ trang trí Tết và bánh dày 鏡餅 cuối năm (đếm ngược từ thứ 4 đến số 1): vứt chung rác thay vì どんど焼き, dùng lại dây 注連縄 năm cũ, dùng dao cắt bánh 鏡餅 ngày 鏡開き và bày vội ngày 29/12 hoặc 31/12 thay vì trước 28/12 | #255 | `2026-12-16-jinja-shougatsu-ng4sen` |
+| 17/12/2026 | 初詣でうっかりやると神様に失礼…運気を逃す「おみくじ・参拝」のNG作法4選 | 4 điều kiêng kỵ khi đi lễ đầu năm 初詣 (đếm ngược thứ 4 đến số 1): nhầm cách vỗ tay 二拝二拍手一拝 của đền Thần đạo với chắp tay im lặng ở chùa, rút lại quẻ おみくじ nhiều lần hoặc buộc vào cành cây sống, viết lời tiêu cực lên thẻ gỗ 絵馬, và uống rượu say xỉn bước qua cổng 鳥居 (酔い参り) | #267 | `2026-12-17-jinja-hatsumoude-ng4sen` |
 
 ### Kênh 11 — Review phim B (ĐÃ DỪNG 14/12/2026 — kênh đã nghỉ hẳn, không ghi video mới vào đây) (0 video)
 
@@ -143,6 +151,7 @@ Truyện bảng tin `2ch` gia đình – điều dưỡng cha mẹ già – th�
 | 14/12/2026 | 回復した義母が放った一言で家族の運命がひっくり返りました | Nàng dâu một mình chăm mẹ chồng liệt giường 8 năm bị mẹ chồng và chồng phủi ơn đuổi ra khỏi nhà, lật kèo vì căn nhà đang ở đứng tên bố đẻ nàng dâu | #222 | `2026-12-14-2ch-gibo-meigi` |
 | 15/12/2026 | 父の葬儀直後に「長男の俺が実家と土地を全部継ぐ！介護した妹には仏壇だけやるｗ」と奪った兄の末路 | Truyện 2ch Kiểu 1 có tranh nhân vật & lồng tiếng nam nữ: vợ chồng anh cả bỏ mặc bố già 6 năm nhưng đòi chiếm trọn căn nhà cũ ở quê, em gái vui vẻ sang tên nhường luôn phí phá dỡ 450 vạn yên cùng thuế đất trống tăng gấp 6 lần còn mình nhận tiền bảo hiểm 2000 vạn yên | #241 | `2026-12-15-2ch-ani-furusato-souzoku` |
 | 16/12/2026 | 定年退職の翌日に「退職金2400万円と年金は俺一人の金だ！専業主婦には1円もやらんｗ」と離婚届を突きつけた夫の末路 | Truyện 2ch Kiểu 1 có 14 tranh nhân vật & lồng tiếng nam nữ: chồng vừa nghỉ hưu cùng mẹ chồng đòi đuổi vợ nội trợ 32 năm ra đường tay trắng để ôm 2400 vạn yên cưới nhân tình trẻ, bị vợ phong tỏa tài khoản chia đôi 1200 vạn yên, chia lương hưu 3号分割 và đòi bồi thường ngoại tình 300 vạn yên | #256 | `2026-12-16-2ch-taishokukin-rikon` |
+| 17/12/2026 | 新築マンションに勝手な合鍵で押し寄せ「長男が買った家は私たちの老後ハウスよｗ」と居座る義母と義姉の末路 | Truyện 2ch Kiểu 1 có 14 tranh nhân vật & lồng tiếng nam nữ: mẹ chồng và chị chồng tự đánh chìa khóa phụ xông vào chung cư mới đòi ở lì làm nhà dưỡng già và đuổi nàng dâu, bị nàng dâu lật kèo vì căn hộ là nhà công vụ công ty của nàng dâu, nàng dâu chuyển lên Sapporo trả nhà khiến ba mẹ con ôm hóa đơn 85 vạn yên | #268 | `2026-12-17-2ch-gibo-manshon-kagi` |
 
 ### Kênh 13 — Tâm lý người trưởng thành (từ 14/12/2026; nâng cấp chuẩn `@tosi_hitomote` ngày 15/12/2026) (3 video)
 
@@ -153,6 +162,7 @@ Tâm lý & câu nói cấm kỵ tuổi `35–75+` (vợ chồng, cha mẹ – co
 | 14/12/2026 | 夫婦で、言ってはいけない6つの言葉 | 6 câu nói cấm kỵ giữa vợ chồng tuổi trung niên & cao niên, bước ngoặt 気づいただろうか và vòng lặp kết về câu ありがとう | #223 | `2026-12-14-fuufu-6kotoba` |
 | 15/12/2026 | 歳を重ねるほど、周りから人が離れていく6つの口癖 | 6 câu cửa miệng khiến người xung quanh âm thầm rời xa khi càng lớn tuổi (khoe khổ ngày xưa, nhân danh 'vì tốt cho con/em', than 'già rồi', đay nghiến 'đã bảo mà', mở lời bằng 'nhưng mà' và tự ti thử lòng), cùng cách lắng nghe bằng một cái gật đầu | #242 | `2026-12-15-hito-hanareru-6kuchiguse` |
 | 16/12/2026 | 大人になった我が子に、親が言ってはいけない6つの言葉 | 6 câu nói xuất phát từ lòng thương của cha mẹ nhưng lại đẩy con cái trưởng thành ngại về nhà (giục kết hôn, kể công nuôi dưỡng, trách không nghe lời bố mẹ, so sánh với con người khác, can thiệp vì lo lắng và trói buộc bằng câu bố mẹ chẳng sống bao lâu), cùng lời nhắn ấm áp để nhà luôn là nơi con về nghỉ ngơi | #257 | `2026-12-16-otona-wagako-6kotoba` |
+| 17/12/2026 | どんなに仲が良くても、一瞬で信頼を失う6つの一言 | 6 câu nói buột miệng vì ỷ lại sự thân thiết nhưng âm thầm phá vỡ lòng tin của người trưởng thành (rào trước không có ác ý, đem bí mật người khác ra kể, nhắc lỗi kiểu bề trên, chê người khác rảnh rỗi, đổ lỗi không biết đùa và cắt đứt đối thoại), cùng khoảng cách tôn trọng vừa đủ | #269 | `2026-12-17-shinrai-ushinau-6hitokoto` |
 
 #### Sinh vật kỳ lạ & bài đăng dài — trước là Kênh 13 (ĐÃ DỪNG 14/12/2026, không ghi video mới vào đây) (3 video)
 
@@ -171,6 +181,7 @@ Bản đồ sốc / sinh tồn thiên tai / nghịch lý địa lý Nhật Bản
 | 14/12/2026 | 和歌山県なのに和歌山と1ミリも接していない「日本唯一の飛び地の村」の謎 | Bí ẩn làng Kitayama (~400 dân) thuộc tỉnh Wakayama nhưng bị Mie và Nara bao vây 360° không chạm đất mẹ 1mm nào, chọn theo dòng sông Kumano thả bè gỗ suốt hơn 150 năm | #224 | `2026-12-14-kitayama-tobichi` |
 | 15/12/2026 | すぐ目の前は四国なのに…なぜ「淡路島」は徳島県ではなく兵庫県になったのか？ | Bí ẩn bản đồ Nhật Bản: đảo Awaji cách Shikoku (Tokushima) chỉ 1,3 km và thuộc phiên Tokushima suốt thời Edo, nhưng vì xung đột đẫm máu Kōgo Jihen (1870) tại thành Sumoto nên năm 1876 chính phủ Minh Trị cắt sang tỉnh Hyōgo cách 3,6 km biển | #243 | `2026-12-15-awajishima-hyogo-naze` |
 | 16/12/2026 | 南海トラフ地震からわずか「1分」で津波が到達する町…本州最南端・串本町が下した命の決断 | Bản đồ sinh tồn thiên tai Nhật Bản: thị trấn Kushimoto (串本町, cực Nam Honshu thuộc Wakayama) nơi sóng thần cao tới 17m ập vào dải đất trung tâm rộng chỉ 800m sau đúng 1 phút khi động đất Nankai Trough xảy ra, và quyết định dời toàn bộ tòa thị chính, bệnh viện công, sở cứu hỏa lên đồi cao trên 30m | #258 | `2026-12-16-kushimoto-tsunami-1pun` |
+| 17/12/2026 | 県は「7つ」しかないのに…なぜ今も「九州」と呼ぶのか？地図に隠された9つの国の謎 | Bí ẩn bản đồ Nhật Bản: hòn đảo Kyushu chỉ có đúng 7 tỉnh nhưng mang tên Cửu Châu vì xưa kia chia thành 9 xứ cổ; lý do Fukuoka gộp 3 xứ, Hizen tách đôi thành Saga và Nagasaki, Satsuma gộp với Ōsumi thời Minh Trị, cùng dấu vết 9 xứ còn sống trên biển số xe và tên ga tàu hôm nay | #270 | `2026-12-17-kyushu-7ken-naze-9` |
 
 #### Danh hoạ & sự thật tàn nhẫn — trước là Kênh 14 (ĐÃ DỪNG 14/12/2026, không ghi video mới vào đây) (3 video)
 
@@ -251,6 +262,7 @@ Bản đồ sốc / sinh tồn thiên tai / nghịch lý địa lý Nhật Bản
 | 14/12/2026 | 「石を投げられる」と予想された原爆2年後の広島に、丸腰で入った昭和天皇 | Ngày 7/12/1947 (2 năm sau bom nguyên tử), trái với dự đoán của GHQ rằng dân Hiroshima sẽ phản đối, hơn 5 vạn người vây kín xe reo hò rơi nước mắt khi Thiên hoàng Chiêu Hòa vào thành phố không vũ khí bảo vệ và phát biểu cầu nguyện hòa bình | #231 | `2026-12-14-showa-hiroshima-junko` |
 | 14/12/2026 | 「太平洋はもっと広いではないか」開戦前の御前会議で50年の沈黙を破った昭和天皇 | Tháng 9/1941 trước Thế chiến Thái Bình Dương, Thiên hoàng Chiêu Hòa nghiêm khắc chất vấn Tổng tham mưu trưởng Sugiyama Hajime rồi hôm sau phá lệ im lặng 50 năm tại Ngự tiền hội nghị ngâm thơ hòa bình của Thiên hoàng Minh Trị | #232 | `2026-12-14-showa-gozen-yomonoumi` |
 | 16/12/2026 | 戦勝国が昭和天皇の起訴を迫ったとき、ワシントンを震え上がらせたマッカーサーの極秘電報 | Các nước thắng trận đòi đưa Thiên hoàng Chiêu Hòa ra tòa án quốc tế, Ngài dứt khoát từ chối đổ trách nhiệm cho cấp dưới, MacArthur gửi bức điện tối mật cảnh báo cần thêm 1 triệu quân Mỹ và Tōjō đính chính lời khai tại Phiên tòa Tokyo | #247 | `2026-12-16-showa-tokyo-saiban-100man` |
+| 17/12/2026 | GHQが皇室財産の9割を没収したとき、側近の抗議を止めた昭和天皇の一言と新宿御苑の真実 | Tháng 11/1945 GHQ phong tỏa tài sản Hoàng thất và thu thuế tới 9 phần 10 gia sản Hoàng gia, Thiên hoàng Chiêu Hòa ngăn cận thần kháng nghị vì không thể để Hoàng thất giữ tài sản riêng khi người dân đói rét trên đống tro tàn, và mở cửa Ngự uyển Shinjuku Gyoen cùng Hoàng Cư Ngoại Uyển thành công viên cho toàn dân từ năm 1949 | #259 | `2026-12-17-showa-zaisan-shinjuku` |
 
 ## Chuyện đời sao Nhật: gia đình sao đã mất, sao vượt biến cố (ĐÃ DỪNG 8/12/2026 — trước là kênh 3, không ghi video mới vào đây) (30 video)
 

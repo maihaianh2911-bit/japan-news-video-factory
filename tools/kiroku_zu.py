@@ -433,7 +433,7 @@ def chizu(spec):
             x, y = done[-1]
             if 0 < share < 1:   # the head of the route, while it is under way
                 draw.ellipse(((x - 15) * S, (y - 15) * S, (x + 15) * S, (y + 15) * S), fill=NAVY)
-                draw.ellipse(((x - 11) * S, (y - 11) * S, (x + 11) * S, (x + 11) * S), fill=(255, 255, 255))
+                draw.ellipse(((x - 11) * S, (y - 11) * S, (x + 11) * S, (y + 11) * S), fill=(255, 255, 255))
         end = spec.get("end")
         if end and moment >= reach - 0.05:   # the red cross where it stops, its rings going out
             x, y = world.at(end["at"])
