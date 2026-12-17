@@ -1,0 +1,277 @@
+{
+  "stage": "render",
+  "title": "弟の結婚式で「長女なんだから祝儀500万円と新婚旅行代を全部出せｗ」と親戚の前で請求書を突きつけた母と弟夫婦の末路",
+  "date": "2026-12-18",
+  "max_seconds": 80,
+  "style": "2ch",
+  "kicker": "家族の修羅場",
+  "masthead": "弟の結婚式で祝儀500万円を\n請求した母と弟夫婦の末路",
+  "keywords": [
+    "祝儀500万円",
+    "ハワイ旅行代",
+    "学費480万円",
+    "借用書",
+    "仕送り12万円"
+  ],
+  "cast": {
+    "イッチ": "#1565c0",
+    "母": "#6a1b9a",
+    "弟": "#c62828",
+    "新婦": "#ad1457",
+    "スレ民": "#546e7a"
+  },
+  "pace": {
+    "speed": 1.24,
+    "line_pause": 0.05,
+    "scene_pause": 0.12
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/fluffing-a-duck.mp3",
+    "file:stories/media/2026-12-18-2ch-otouto-kekkon-500man/s01.jpg",
+    "file:stories/media/2026-12-18-2ch-otouto-kekkon-500man/s02.jpg",
+    "file:stories/media/2026-12-18-2ch-otouto-kekkon-500man/s03.jpg",
+    "file:stories/media/2026-12-18-2ch-otouto-kekkon-500man/s04.jpg",
+    "file:stories/media/2026-12-18-2ch-otouto-kekkon-500man/s05.jpg",
+    "file:stories/media/2026-12-18-2ch-otouto-kekkon-500man/s06.jpg",
+    "file:stories/media/2026-12-18-2ch-otouto-kekkon-500man/s07.jpg",
+    "file:stories/media/2026-12-18-2ch-otouto-kekkon-500man/s08.jpg",
+    "file:stories/media/2026-12-18-2ch-otouto-kekkon-500man/s09.jpg",
+    "file:stories/media/2026-12-18-2ch-otouto-kekkon-500man/s10.jpg",
+    "file:stories/media/2026-12-18-2ch-otouto-kekkon-500man/s11.jpg",
+    "file:stories/media/2026-12-18-2ch-otouto-kekkon-500man/s12.jpg",
+    "file:stories/media/2026-12-18-2ch-otouto-kekkon-500man/s13.jpg",
+    "file:stories/media/2026-12-18-2ch-otouto-kekkon-500man/s14.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.22
+  },
+  "scenes": [
+    {
+      "label": "披露宴で突然の請求書",
+      "lines": [
+        {
+          "text": "長女なんだから祝儀500万円とハワイ旅行代を全部出しなさい！",
+          "who": "母"
+        },
+        "弟の豪華な披露宴の最中、母と弟夫婦が親戚の前で式場の請求書を突きつけてきました。",
+        {
+          "text": "お義姉さんは独身で貯金あるでしょ？私たちのスイートルーム代もよろしくねｗ",
+          "who": "新婦",
+          "say": "おねえさんは独身で貯金あるでしょ？私たちのスイートルーム代もよろしくね！"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "2-1",
+          "line": 0,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "3-1",
+          "line": 1,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "4-1",
+          "line": 2,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pull-back"
+        }
+      ]
+    },
+    {
+      "label": "甘やかされた弟の暴言",
+      "lines": [
+        {
+          "text": "姉貴は昔から家のATMだろ！親戚の前で恥をかかせず今すぐ振り込めよ！",
+          "who": "弟",
+          "say": "姉貴は昔から家のエイティーエムだろ！親戚の前で恥をかかせず今すぐ振り込めよ！"
+        },
+        {
+          "text": "親戚一同の前で500万円たかるとか正気かよ！完全に姉を財布扱いじゃん…",
+          "who": "スレ民",
+          "say": "親戚一同の前で500万円たかるとか正気かよ！完全に姉をさいふあつかいじゃん…"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "5-1",
+          "line": 0,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-left"
+        },
+        {
+          "pick": "6-1",
+          "line": 1,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in"
+        }
+      ]
+    },
+    {
+      "label": "借用書と仕送りの大逆転",
+      "lines": [
+        {
+          "text": "お祝いどころか、弟に貸した学費480万円の借用書を親戚の皆さんに配りますね！",
+          "who": "イッチ",
+          "strong": true
+        },
+        {
+          "text": "ちょっとやめなさい！親戚の前でそんな書類を出したら弟の顔が潰れるでしょ！？",
+          "who": "母"
+        },
+        {
+          "text": "さらに母さんへ毎月送っていた仕送り12万円と実家の光熱費も今朝で止めました！",
+          "who": "イッチ",
+          "strong": true
+        },
+        {
+          "text": "結婚式場の未払い500万円は、自分たち3人でローンを組んで払ってくださいね。",
+          "who": "イッチ",
+          "say": "結婚式場の未払い500万円は、自分たち3人でローンをくんで、はらってくださいね。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "7-1",
+          "line": 0,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "8-1",
+          "line": 1,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "9-1",
+          "line": 2,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-left"
+        },
+        {
+          "pick": "10-1",
+          "line": 3,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in"
+        }
+      ]
+    },
+    {
+      "label": "会場凍りつき3人崩壊",
+      "lines": [
+        {
+          "text": "えっ！？学費も仕送りもお義姉さんのお金だったの！？借金持ちなんて聞いてない！",
+          "who": "新婦",
+          "say": "えっ！？学費も仕送りもおねえさんのお金だったの！？借金持ちなんて聞いてない！"
+        },
+        {
+          "text": "待ってくれ姉貴！俺の給料じゃ式場代500万円も学費の返済も絶対に無理だよ！",
+          "who": "弟"
+        },
+        {
+          "text": "もう遅いわ。弁護士から正式な返済通知が届くから、私は先に帰らせてもらうね。",
+          "who": "イッチ"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "11-1",
+          "line": 0,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "12-1",
+          "line": 1,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "13-1",
+          "line": 2,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-left"
+        }
+      ]
+    },
+    {
+      "label": "3ヶ月後の末路",
+      "lines": [
+        {
+          "text": "3ヶ月後、新婚旅行は白紙になり新婦は実家へ帰って離婚調停になったそうです。",
+          "say": "3かげつご、新婚旅行は白紙になり新婦は実家へ帰って離婚調停になったそうです。"
+        },
+        "仕送りを断った私は自分のためにお金を使い、穏やかな毎日を楽しんでいます。"
+      ],
+      "photo": [
+        {
+          "pick": "14-1",
+          "line": 0,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "15-1",
+          "line": 1,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-right"
+        }
+      ]
+    }
+  ],
+  "review": "14/14",
+  "issue": 280
+}

@@ -1,0 +1,219 @@
+{
+  "stage": "render",
+  "title": "真面目な人ほど、心が静かにすり減っていく6つの習慣",
+  "date": "2026-12-18",
+  "max_seconds": 80,
+  "style": "neon",
+  "kicker": "責任感の強い人が自分を守る境界線",
+  "masthead": "真面目な人ほど、\n心がすり減る6つの習慣",
+  "keywords": [
+    "真面目な人",
+    "6つの習慣",
+    "機嫌",
+    "反省会",
+    "境界線",
+    "よくやったね"
+  ],
+  "pace": {
+    "speed": 1.15,
+    "line_pause": 0.1,
+    "scene_pause": 0.16
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.3
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "neon": {
+        "act": "glass_passby",
+        "bg": "#3e322c",
+        "step": "導入"
+      },
+      "lines": [
+        {
+          "text": "優しい人が疲れるのは、弱いからではなく「背負わなくていい荷物」まで抱えるからだ。",
+          "say": "優しい人が疲れるのは、弱いからではなく、せおわなくていい荷物まで抱えるからだ。"
+        }
+      ]
+    },
+    {
+      "label": "1と2",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "battery_drain",
+          "bg": "#42382c",
+          "pill": "機嫌を背負い込む",
+          "strike": true,
+          "step": "1 / 6"
+        },
+        {
+          "from_line": 1,
+          "act": "ball_to_thorn",
+          "bg": "#3a2c36",
+          "step": "1 / 6"
+        },
+        {
+          "from_line": 2,
+          "act": "overwater_plant",
+          "bg": "#3e2c2a",
+          "pill": "頼まれると断れない",
+          "strike": true,
+          "step": "2 / 6"
+        },
+        {
+          "from_line": 3,
+          "act": "endless_bubble",
+          "bg": "#2a3630",
+          "step": "2 / 6"
+        }
+      ],
+      "lines": [
+        "1つ目、周りの人の不機嫌まで自分の責任だと感じてしまう習慣だ。",
+        {
+          "text": "他人の機嫌はその人の課題であり、あなたが直す必要はない。",
+          "say": "たにんの機嫌はそのひとの課題であり、あなたが直す必要はない。"
+        },
+        "2つ目、頼まれごとを断れず、自分をいつも後回しにすることだ。",
+        "無理な引き受けは優しさではなく、心を削る前借りになる。"
+      ]
+    },
+    {
+      "label": "3と4",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "height_pushdown",
+          "bg": "#283834",
+          "pill": "すぐ謝ってしまう",
+          "strike": true,
+          "step": "3 / 6"
+        },
+        {
+          "from_line": 1,
+          "act": "spotlight_shadow",
+          "bg": "#3c2a30",
+          "step": "3 / 6"
+        },
+        {
+          "from_line": 2,
+          "act": "phone_kidoku",
+          "bg": "#24303e",
+          "pill": "夜のひとり反省会",
+          "strike": true,
+          "step": "4 / 6"
+        },
+        {
+          "from_line": 3,
+          "act": "conveyor_loop",
+          "bg": "#403428",
+          "step": "4 / 6"
+        }
+      ],
+      "lines": [
+        "3つ目、悪くない場面でも場を収めようと先に謝る癖だ。",
+        "「すみません」が口癖になるほど、なぜか都合よく扱われやすくなる。",
+        "4つ目、布団の中で昼間の会話を悔やむ「ひとり反省会」だ。",
+        "終わった場面を夜中に責めても、傷つくのは自分だけである。"
+      ]
+    },
+    {
+      "label": "5と6",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "bench_wall",
+          "bg": "#263630",
+          "pill": "自分で抱え込む",
+          "strike": true,
+          "step": "5 / 6"
+        },
+        {
+          "from_line": 1,
+          "act": "mailbox_empty",
+          "bg": "#382c34",
+          "step": "5 / 6"
+        },
+        {
+          "from_line": 2,
+          "act": "loudspeaker_wall",
+          "bg": "#242c38",
+          "pill": "まだ頑張りが足りない",
+          "strike": true,
+          "step": "6 / 6"
+        },
+        {
+          "from_line": 3,
+          "act": "cafe_drift",
+          "bg": "#22303a",
+          "step": "6 / 6"
+        }
+      ],
+      "lines": [
+        {
+          "text": "5つ目、「自分がやった方が早い」と一人で抱え込むことだ。",
+          "say": "5つ目、自分がやったほうが早いとひとりで抱え込むことだ。"
+        },
+        "頼ることは迷惑ではなく、周りを信頼している証でもある。",
+        "そして6つ目は、できたことを見ずに「まだ足りない」と追い立てることだ。",
+        "百点ばかり求めていると、心が休まる場所がなくなってしまう。"
+      ]
+    },
+    {
+      "label": "本音と核心",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "mirror_pause",
+          "bg": "#3a3038",
+          "step": "本音と核心"
+        },
+        {
+          "from_line": 1,
+          "act": "trees_distance",
+          "bg": "#423428",
+          "step": "本音と核心"
+        },
+        {
+          "from_line": 2,
+          "act": "warm_house_heart",
+          "bg": "#283830",
+          "step": "本音と核心"
+        },
+        {
+          "from_line": 3,
+          "act": "moon_share",
+          "bg": "#243240",
+          "pill": "今日もよくやったね",
+          "strike": false,
+          "step": "本音と核心"
+        }
+      ],
+      "lines": [
+        "気づいただろうか。",
+        "6つとも、周りを優先して「自分の心」を後回しにするサインだ。",
+        {
+          "text": "他人に向けるその誠実さを、自分自身にも返してあげてほしい。",
+          "say": "たにんに向けるその誠実さを、自分自身にも返してあげてほしい。"
+        },
+        {
+          "text": "一日の終わりには、「今日もよくやったね」と自分に声をかけよう。",
+          "say": "いちにちの終わりには、今日もよくやったね、と自分に声をかけよう。"
+        }
+      ]
+    }
+  ],
+  "review": "0/0",
+  "issue": 281
+}

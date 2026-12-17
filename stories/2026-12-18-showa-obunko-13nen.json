@@ -1,0 +1,284 @@
+{
+  "title": "焼け落ちた宮殿の再建を13年間も拒み続けた昭和天皇…「国民に家が戻るまで文庫で暮らす」と貫いた防空壕生活の真実",
+  "date": "2026-12-18",
+  "stage": "render",
+  "review": "17/17",
+  "style": "magazine",
+  "kicker": "皇室秘話",
+  "source": "『昭和天皇実録』、宮内庁公文書（御文庫・新宮殿造営記録）、入江相政日記ほか",
+  "pace": {
+    "speed": 1.19,
+    "line_pause": 0.1,
+    "scene_pause": 0.18
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/owner-flute-1-long.mp3",
+    "wiki:御文庫",
+    "wiki:御文庫附属庫",
+    "wiki:明治宮殿",
+    "wiki:昭和天皇",
+    "wiki:香淳皇后",
+    "wiki:宮殿 (皇居)",
+    "wiki:吹上御苑",
+    "jps:明治宮殿 皇居",
+    "web:皇居 御文庫 昭和天皇 1950年代 外観 写真 => archival photograph of the concrete Obunko air-raid residence in Tokyo Imperial Palace",
+    "web:明治宮殿 昭和20年 焼失前 写真 => historical photograph of the wooden Meiji Imperial Palace before 1945",
+    "web:終戦直後 東京 焼け野原 バラック 住宅 1946 => postwar Tokyo ruins and wooden barracks shelters 1945 1946",
+    "web:昭和天皇 香淳皇后 戦後 吹上御苑 散策 写真 => Emperor Hirohito and Empress Kojun walking together in postwar Imperial Palace garden",
+    "file:stories/media/library/showa-tenno/postwar-reading-microphone.jpg",
+    "file:stories/media/library/showa-tenno/1975-press-conference-couple.jpg",
+    "file:stories/media/library/kokyo/nijubashi-old-photo.jpg",
+    "file:stories/media/library/postwar-1945/burnt-city-tokushima.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.7
+  },
+  "scenes": [
+    {
+      "label": "明治宮殿の焼失",
+      "era": "1945年5月25日",
+      "headline": "空襲で焼け落ちた宮殿と\n13年間の再建拒否",
+      "lines": [
+        {
+          "text": "昭和20年5月の空襲で明治宮殿が全焼したあと、昭和天皇は13年間も宮殿の再建を許されませんでした。",
+          "say": "昭和にじゅうねん5月の空襲で明治宮殿が全焼したあと、昭和天皇はじゅうさんねんかんも宮殿の再建を許されませんでした。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "5-2",
+          "focus": [
+            0.55,
+            0.05
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "11-1",
+          "focus": [
+            0.5,
+            0.48
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "12-5",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pull-back"
+        }
+      ],
+      "cut": "fade",
+      "why": "Mở đầu bằng chân dung cận cảnh trang nghiêm của Thiên hoàng Showa, nối tiếp tư liệu Hoàng cung Meiji uy nghiêm trước năm 1945 và cảnh không kích tháng 5/1945."
+    },
+    {
+      "label": "湿気と雨漏りの文庫",
+      "era": "皇居・御文庫",
+      "headline": "雨漏りにバケツを置いた\n防空施設「御文庫」の暮らし",
+      "lines": [
+        {
+          "text": "焼け残った吹上御苑で両陛下が暮らされたのは、戦時中に防空施設として造られたコンクリートの「御文庫」でした。",
+          "say": "焼け残ったふきあげぎょえんで両陛下が暮らされたのは、戦時中に防空施設として造られたコンクリートの「おぶんこ」でした。"
+        },
+        "分厚い壁の室内は湿気がひどく、梅雨には衣類にカビが生え、雨漏りの下にバケツを並べるほどの状態だったといいます。"
+      ],
+      "photo": [
+        {
+          "pick": "6-14",
+          "focus": [
+            0.5,
+            0.22
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "8-3",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "8-2",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "tone": "mono",
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Hình ảnh tư liệu Thiên hoàng và Hoàng hậu năm 1946 cùng rừng cây Fukiage và hầm bê tông Obunko ẩm thấp khắc họa cuộc sống giản dị đến khắc khổ."
+    },
+    {
+      "label": "側近たちの懇願",
+      "era": "宮内庁の進言",
+      "headline": "「お体に障ります」と\n再建を願い出た側近たち",
+      "lines": [
+        {
+          "text": "見かねた宮内庁の側近たちは、「これではお体に障ります。せめてお住まいだけでも新しく建てさせてください」と何度も懇願しました。",
+          "say": "見かねたくないちょうの側近たちは、「これではお体にさわります。せめてお住まいだけでも新しく建てさせてください」と何度も懇願しました。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "8-9",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "10-11",
+          "focus": [
+            0.58,
+            0.2
+          ],
+          "move": "push-in"
+        }
+      ],
+      "cut": "fade",
+      "why": "Khuôn viên cổng Hoàng cư và bức ảnh Thiên hoàng làm việc lặng lẽ bên bàn gỗ nơi các cận thần nhiều lần dâng tấu xin xây dựng nơi ở mới."
+    },
+    {
+      "label": "陛下が貫いた覚悟",
+      "era": "皇居での御言葉",
+      "headline": "「国民に家が戻るまで\n私はこの文庫で十分だ」",
+      "lines": [
+        "しかし昭和天皇は、「国民の多くがまだ家を失って苦労しているのに、私の住まいを先に造るわけにはいかない」と退けられました。",
+        {
+          "text": "「国民に家が戻るまで、私はこの御文庫で暮らす」。そのお言葉のまま、外国大使を迎える公務まで手狭な仮宮殿で続けられたのです。",
+          "say": "「国民に家が戻るまで、私はこのおぶんこで暮らす」。そのお言葉のまま、外国大使を迎える公務まで手狭なかりきゅうでんで続けられたのです。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "14-1",
+          "focus": [
+            0.7,
+            0.08
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "12-1",
+          "focus": [
+            0.48,
+            0.52
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "12-6",
+          "focus": [
+            0.5,
+            0.52
+          ],
+          "move": "pull-back"
+        }
+      ],
+      "cut": "dip",
+      "why": "Chuyển cảnh dip trầm lắng từ chân dung Thiên hoàng sang khu nhà tạmバラック của người dân Tokyo hậu chiến để làm nổi bật tấm lòng đặt dân lên trước."
+    },
+    {
+      "label": "復興を見届けた歳月",
+      "era": "1950年代〜1960年代",
+      "headline": "日本の住宅復興を見届けて\nようやく動いた造営計画",
+      "lines": [
+        {
+          "text": "国民の暮らしが落ち着くまで、陛下は13年間以上にわたり新しい御所や宮殿の建設を待ち続けられました。",
+          "say": "国民の暮らしが落ち着くまで、陛下はじゅうさんねんかん以上にわたり新しいごしょや宮殿の建設を待ち続けられました。"
+        },
+        {
+          "text": "吹上御所へ移られたのは昭和36年、現在の新宮殿が完成したのは昭和43年のことでした。",
+          "say": "ふきあげごしょへ移られたのは昭和さんじゅうろくねん、現在の新宮殿が完成したのは昭和よんじゅうさんねんのことでした。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "5-17",
+          "focus": [
+            0.46,
+            0.34
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "10-6",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "8-10",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "tone": "mono",
+          "move": "pan-left"
+        }
+      ],
+      "cut": "fade",
+      "why": "Đối chiếu chuyến tuần hạnh thăm phố phường tái thiết của Thiên hoàng với tư liệu diện mạo Ngự sở Fukiage hoàn thành năm Showa 36."
+    },
+    {
+      "label": "森に眠る御文庫",
+      "era": "現在の吹上御苑",
+      "headline": "吹上の森に今も残る\n国民と歩んだ歳月の証",
+      "lines": [
+        {
+          "text": "皇居・吹上御苑の深い緑の奥には、コンクリートの御文庫が今も静かに残されています。",
+          "say": "こうきょ・ふきあげぎょえんの深い緑の奥には、コンクリートのおぶんこが今も静かに残されています。"
+        },
+        "雨漏りの部屋で復興を祈り続けられた昭和天皇の歳月を、その古い壁は今も無言のうちに伝えています。"
+      ],
+      "photo": [
+        {
+          "pick": "13-7",
+          "focus": [
+            0.48,
+            0.32
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "8-4",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "10-4",
+          "focus": [
+            0.52,
+            0.5
+          ],
+          "tone": "mono",
+          "move": "pull-back"
+        }
+      ],
+      "cut": "fade",
+      "why": "Khép lại bằng hình ảnh Thiên hoàng cùng Hoàng hậu sánh bước và công trình bê tông Obunko phủ dây leo nằm lặng lẽ giữa rừng cây Fukiage như chứng nhân lịch sử."
+    }
+  ],
+  "issue": 271
+}

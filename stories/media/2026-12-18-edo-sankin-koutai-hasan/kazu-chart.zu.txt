@@ -1,0 +1,18 @@
+{
+  "kind": "kazu",
+  "seconds": 4.5,
+  "rows": [
+    {
+      "label": "参勤交代と江戸屋敷の費用",
+      "count": 70,
+      "text": "最大70%",
+      "icon": "person",
+      "colour": "#e2463a"
+    },
+    {
+      "label": "領内に残る藩政・軍事の予算",
+      "count": 30,
+      "text": "約30%"
+    }
+  ]
+}

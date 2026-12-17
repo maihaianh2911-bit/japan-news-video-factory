@@ -1,0 +1,280 @@
+{
+  "stage": "render",
+  "title": "なぜ「35年住宅ローンでマイホーム」を買う人ほど会社を辞められなくなるのか？誰も教えない“負債と資産”の裏ルール",
+  "date": "2026-12-18",
+  "style": "ura",
+  "kicker": "社会の裏ルール",
+  "pace": {
+    "speed": 1.24,
+    "line_pause": 0.07,
+    "scene_pause": 0.12
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3",
+    "file:stories/media/2026-12-18-ura-35nen-jutaku-loan/01.jpg",
+    "file:stories/media/2026-12-18-ura-35nen-jutaku-loan/02.jpg",
+    "file:stories/media/2026-12-18-ura-35nen-jutaku-loan/03.jpg",
+    "file:stories/media/2026-12-18-ura-35nen-jutaku-loan/04.jpg",
+    "file:stories/media/2026-12-18-ura-35nen-jutaku-loan/05.jpg",
+    "file:stories/media/2026-12-18-ura-35nen-jutaku-loan/06.jpg",
+    "file:stories/media/2026-12-18-ura-35nen-jutaku-loan/07.jpg",
+    "file:stories/media/2026-12-18-ura-35nen-jutaku-loan/08.jpg",
+    "file:stories/media/2026-12-18-ura-35nen-jutaku-loan/09.jpg",
+    "file:stories/media/2026-12-18-ura-35nen-jutaku-loan/10.jpg",
+    "file:stories/media/2026-12-18-ura-35nen-jutaku-loan/11.jpg",
+    "file:stories/media/2026-12-18-ura-35nen-jutaku-loan/12.jpg",
+    "file:stories/media/2026-12-18-ura-35nen-jutaku-loan/13.jpg",
+    "file:stories/media/2026-12-18-ura-35nen-jutaku-loan/14.jpg",
+    "file:stories/media/2026-12-18-ura-35nen-jutaku-loan/15.jpg",
+    "file:stories/media/2026-12-18-ura-35nen-jutaku-loan/16.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.28
+  },
+  "scenes": [
+    {
+      "label": "導入・夢のマイホームの正体",
+      "ura": {
+        "modes": [
+          "red",
+          "normal",
+          "gold_box"
+        ]
+      },
+      "lines": [
+        "なぜ「35年住宅ローン」を組んだ真面目な人ほど、会社で苦しむのか。",
+        "一方で同じ収入でも、嫌な職場をいつでも辞められる人がいる。",
+        "この差は根性ではなく、「資産と負債」の意味を知っているかどうかだ。"
+      ],
+      "photo": [
+        {
+          "pick": "2-1",
+          "line": 0,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "3-1",
+          "line": 1,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "4-1",
+          "line": 2,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pull-back"
+        }
+      ]
+    },
+    {
+      "label": "資産という名の負債",
+      "cut": "fade",
+      "ura": {
+        "modes": [
+          "normal",
+          "red_box",
+          "red"
+        ]
+      },
+      "lines": [
+        "多くの人は「家賃を払うより家を買えば資産になる」と信じている。",
+        "だが資産とはお金を生むものであり、毎月お金を奪う家は「負債」だ。",
+        "しかも郊外の新築は買った瞬間に価値が2割落ち、35年後には建物価値がほぼ消える。"
+      ],
+      "photo": [
+        {
+          "pick": "5-1",
+          "line": 0,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-left"
+        },
+        {
+          "pick": "6-1",
+          "line": 1,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "7-1",
+          "line": 2,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-right"
+        }
+      ]
+    },
+    {
+      "label": "金利と固定費の鎖",
+      "cut": "slide",
+      "ura": {
+        "modes": [
+          "normal",
+          "red_box",
+          "gold_box"
+        ]
+      },
+      "lines": [
+        "さらに固定資産税や修繕費、金利の上昇が家計を静かに削り続ける。",
+        "病気で収入が減っても、銀行は1円も返済を待ってはくれない。",
+        "反対に身軽な賃貸と運用を選ぶ人は、住まいも仕事も自由に変えていく。"
+      ],
+      "photo": [
+        {
+          "pick": "8-1",
+          "line": 0,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "9-1",
+          "line": 1,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-left"
+        },
+        {
+          "pick": "10-1",
+          "line": 2,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in"
+        }
+      ]
+    },
+    {
+      "label": "会社にとって最高の人質",
+      "cut": "dip",
+      "ura": {
+        "modes": [
+          "bw_red",
+          "red_box",
+          "normal",
+          "red_box"
+        ]
+      },
+      "lines": [
+        "だが、本当に怖いのはここからだ。",
+        "会社が社員の住宅購入を喜ぶのは、35年間辞めない従順な社員になるからだ。",
+        "理不尽な異動や残業を命じられても、毎月の返済が怖くて逆らえなくなる。",
+        "夢の城を買ったつもりが、自分を会社に縛る「見えない鎖」を買わされているのだ。"
+      ],
+      "photo": [
+        {
+          "pick": "11-1",
+          "line": 0,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "12-1",
+          "line": 1,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "13-1",
+          "line": 2,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-left"
+        },
+        {
+          "pick": "14-1",
+          "line": 3,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in"
+        }
+      ]
+    },
+    {
+      "label": "自由を守る住まいの選択",
+      "cut": "fade",
+      "ura": {
+        "modes": [
+          "normal",
+          "gold_box",
+          "red"
+        ]
+      },
+      "lines": [
+        "家を買うのが悪いのではない。将来の給料を1つの家に賭けすぎるのが危険なのだ。",
+        "いつでも売れる立地を選び、手元資金で「会社に依存しない力」を育てること。",
+        "「持ち家こそ一人前」という幻想から覚めた人だけが、人生の自由を守り抜けるのだ。"
+      ],
+      "photo": [
+        {
+          "pick": "15-1",
+          "line": 0,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "16-1",
+          "line": 1,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "17-1",
+          "line": 2,
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-left"
+        }
+      ]
+    }
+  ],
+  "review": "16/16",
+  "issue": 274
+}
