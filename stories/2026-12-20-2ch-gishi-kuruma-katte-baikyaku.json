@@ -1,0 +1,142 @@
+{
+  "stage": "find",
+  "title": "庭の車を勝手に乗り回してぶつけた挙げ句「どうせ嫁の車だし廃車にして新車の頭金にしたわよｗ」と笑う義姉と義母の末路",
+  "date": "2026-12-20",
+  "max_seconds": 80,
+  "style": "2ch",
+  "kicker": "家族の修羅場",
+  "masthead": "庭の車を勝手にぶつけて売却した\n義姉と義母の末路",
+  "keywords": [
+    "無断売却",
+    "新車の頭金",
+    "法人名義",
+    "社用車",
+    "賠償380万円"
+  ],
+  "cast": {
+    "イッチ": "#1565c0",
+    "義姉": "#ad1457",
+    "義母": "#6a1b9a",
+    "夫": "#c62828",
+    "スレ民": "#546e7a"
+  },
+  "pace": {
+    "speed": 1.24,
+    "line_pause": 0.05,
+    "scene_pause": 0.12
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/fluffing-a-duck.mp3",
+    "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s01.jpg",
+    "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s02.jpg",
+    "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s03.jpg",
+    "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s04.jpg",
+    "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s05.jpg",
+    "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s06.jpg",
+    "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s07.jpg",
+    "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s08.jpg",
+    "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s09.jpg",
+    "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s10.jpg",
+    "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s11.jpg",
+    "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s12.jpg",
+    "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s13.jpg",
+    "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s14.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.22
+  },
+  "scenes": [
+    {
+      "label": "車をぶつけて勝手に下取り",
+      "lines": [
+        {
+          "text": "庭の車をぶつけたから、どうせ嫁の車だし店に売って新車の頭金にしたわよｗ",
+          "who": "義姉",
+          "say": "庭の車をぶつけたから、どうせ嫁のくるまだし、みせに売って新車の頭金にしたわよ！"
+        },
+        {
+          "text": "出張から戻ると駐車場が空になっており、鍵を持ち出した義姉と義母が笑っていました。",
+          "say": "出張から戻ると駐車場がからになっており、鍵を持ち出したぎしと義母が笑っていました。"
+        },
+        {
+          "text": "嫁の車なんて家族で使って当然でしょ！娘の新車になって感謝しなさいよｗ",
+          "who": "義母",
+          "say": "嫁の車なんて家族で使って当然でしょ！娘の新車になって感謝しなさいよ！"
+        }
+      ]
+    },
+    {
+      "label": "夫まで義実家の肩を持つ",
+      "lines": [
+        {
+          "text": "姉ちゃんが少しぶつけて売ったくらいで騒ぐなよ！また安い軽でも買えばいいだろ！",
+          "who": "夫"
+        },
+        {
+          "text": "他人名義の車を勝手に乗り回して売却とか窃盗と横領のフルコースじゃん！ヤバすぎ…",
+          "who": "スレ民"
+        }
+      ]
+    },
+    {
+      "label": "法人車両と法務部の大逆転",
+      "lines": [
+        {
+          "text": "あの車は私の私物ではなく、実兄の会社から一時的に借りていた法人名義の社用車ですよ！",
+          "who": "イッチ",
+          "strong": true,
+          "say": "あの車は私の私物ではなく、じっけいの会社から一時的に借りていた法人名義の社用車ですよ！"
+        },
+        {
+          "text": "はあ！？会社の車！？だって名義なんて見ずに知り合いの中古車屋へ渡しちゃったわよ！",
+          "who": "義姉"
+        },
+        {
+          "text": "すでに兄の会社の法務部が警察へ被害届を出し、賠償金380万円の請求に入りました！",
+          "who": "イッチ",
+          "strong": true
+        },
+        {
+          "text": "無断引き取りの中古車店にも捜査が入るので、お義姉さんは警察で説明してくださいね。",
+          "who": "イッチ",
+          "say": "無断引き取りの中古車店にも捜査が入るので、おねえさんは警察で説明してくださいね。"
+        }
+      ]
+    },
+    {
+      "label": "青ざめる義姉と夫",
+      "lines": [
+        {
+          "text": "ちょっと待ちなさい！380万円なんて払えないわよ！お兄さんに頼んで取り下げて！",
+          "who": "義母"
+        },
+        {
+          "text": "頼む、警察だけは止めてくれ！俺まで共犯にされたら会社に居られなくなるんだよ！",
+          "who": "夫"
+        },
+        {
+          "text": "法人の損害案件なので私には止められません。荷物は出したので離婚届に署名してね。",
+          "who": "イッチ"
+        }
+      ]
+    },
+    {
+      "label": "その後の末路",
+      "lines": [
+        {
+          "text": "その後、新車契約は当然白紙となり、義姉と義母は賠償金380万円の返済に追われています。",
+          "say": "その後、新車契約は当然白紙となり、ぎしと義母は賠償金380万円の返済に追われています。"
+        },
+        "きっぱり離婚した私は兄の会社の近くへ移り、穏やかで安心できる毎日を送っています。"
+      ]
+    }
+  ],
+  "issue": 304
+}

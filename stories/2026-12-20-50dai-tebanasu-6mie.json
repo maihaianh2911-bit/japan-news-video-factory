@@ -1,0 +1,213 @@
+{
+  "stage": "render",
+  "title": "50代から人生が驚くほど軽くなる、手放していい6つの見栄",
+  "date": "2026-12-20",
+  "max_seconds": 80,
+  "style": "neon",
+  "kicker": "他人の目より「自分の心地よさ」を選ぶ",
+  "masthead": "50代から人生が軽くなる、\n手放していい6つの見栄",
+  "keywords": [
+    "50代",
+    "6つの見栄",
+    "世間体",
+    "知ったかぶり",
+    "比較",
+    "今の自分で十分"
+  ],
+  "pace": {
+    "speed": 1.16,
+    "line_pause": 0.09,
+    "scene_pause": 0.14
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.3
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "neon": {
+        "act": "elevator_ego",
+        "bg": "#3e322c",
+        "step": "導入"
+      },
+      "lines": [
+        "人生の後半を重くするのは、年齢ではなく「よく見られたい」という鎧だ。"
+      ]
+    },
+    {
+      "label": "1と2",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "cafe_drift",
+          "bg": "#42382c",
+          "pill": "無理な付き合い",
+          "strike": true,
+          "step": "1 / 6"
+        },
+        {
+          "from_line": 1,
+          "act": "battery_drain",
+          "bg": "#3a2c36",
+          "step": "1 / 6"
+        },
+        {
+          "from_line": 2,
+          "act": "billboard_praise",
+          "bg": "#3e2c2a",
+          "pill": "世間体の買い物",
+          "strike": true,
+          "step": "2 / 6"
+        },
+        {
+          "from_line": 3,
+          "act": "conveyor_loop",
+          "bg": "#2a3630",
+          "step": "2 / 6"
+        }
+      ],
+      "lines": [
+        "1つ目、気乗りしない集まりにいい顔で参加し続ける見栄だ。",
+        "疲れる付き合いを減らすほど、本当に大切な人との時間が増える。",
+        "2つ目、周りの目を気にして背伸びした持ち物を選ぶことだ。",
+        {
+          "text": "他人の評価のためより、自分の心が喜ぶ小さな贅沢を選ぼう。",
+          "say": "たにんの評価のためより、自分の心が喜ぶ小さな贅沢を選ぼう。"
+        }
+      ]
+    },
+    {
+      "label": "3と4",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "halo_preach",
+          "bg": "#283834",
+          "pill": "知ったかぶり",
+          "strike": true,
+          "step": "3 / 6"
+        },
+        {
+          "from_line": 1,
+          "act": "height_pushdown",
+          "bg": "#3c2a30",
+          "step": "3 / 6"
+        },
+        {
+          "from_line": 2,
+          "act": "spotlight_shadow",
+          "bg": "#24303e",
+          "pill": "家族の自慢比べ",
+          "strike": true,
+          "step": "4 / 6"
+        },
+        {
+          "from_line": 3,
+          "act": "pingpong_hijack",
+          "bg": "#403428",
+          "step": "4 / 6"
+        }
+      ],
+      "lines": [
+        "3つ目、知らないことを素直に聞けず、知ったかぶりをする見栄だ。",
+        "教えてと言える大人ほど、若い世代からも愛され世界が広がる。",
+        "4つ目、子どもや孫の話を誰かと比べて優劣をつける見栄だ。",
+        "家族の幸せは競争ではなく、穏やかに暮らせていれば満点である。"
+      ]
+    },
+    {
+      "label": "5と6",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "ball_to_thorn",
+          "bg": "#263630",
+          "pill": "昔の怒りへの執着",
+          "strike": true,
+          "step": "5 / 6"
+        },
+        {
+          "from_line": 1,
+          "act": "bench_wall",
+          "bg": "#382c34",
+          "step": "5 / 6"
+        },
+        {
+          "from_line": 2,
+          "act": "whisper_pillars",
+          "bg": "#242c38",
+          "pill": "ひとりを怖がる見栄",
+          "strike": true,
+          "step": "6 / 6"
+        },
+        {
+          "from_line": 3,
+          "act": "train_stars",
+          "bg": "#22303a",
+          "step": "6 / 6"
+        }
+      ],
+      "lines": [
+        "5つ目、10年前の確執や昔の怒りをいつまでも握り続けることだ。",
+        "相手のためではなく、自分の残りの時間を自由にするため荷物を下ろそう。",
+        "そして6つ目は、ひとりでいる姿を寂しい人だと思われたくない見栄だ。",
+        "誰にも気を使わない静かな時間こそ、大人に許された最高の自由である。"
+      ]
+    },
+    {
+      "label": "本音と核心",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "mirror_pause",
+          "bg": "#3a3038",
+          "step": "本音と核心"
+        },
+        {
+          "from_line": 1,
+          "act": "trees_distance",
+          "bg": "#423428",
+          "step": "本音と核心"
+        },
+        {
+          "from_line": 2,
+          "act": "warm_house_heart",
+          "bg": "#283830",
+          "step": "本音と核心"
+        },
+        {
+          "from_line": 3,
+          "act": "cafe_harmony",
+          "bg": "#243240",
+          "pill": "今の自分で十分",
+          "strike": false,
+          "step": "本音と核心"
+        }
+      ],
+      "lines": [
+        "気づいただろうか。",
+        {
+          "text": "自分が気にするほど、他人は人の暮らしをずっと見てはいない。",
+          "say": "自分が気にするほど、たにんはひとの暮らしをずっと見てはいない。"
+        },
+        "50代からの幸せは、足すことより余計な鎧を脱ぐことで手に入る。",
+        {
+          "text": "今日からは「今の自分で十分」と肩の力を抜いて歩いていこう。",
+          "say": "今日からは、今の自分でじゅうぶん、と肩の力を抜いて歩いていこう。"
+        }
+      ]
+    }
+  ],
+  "review": "0/0",
+  "issue": 305
+}

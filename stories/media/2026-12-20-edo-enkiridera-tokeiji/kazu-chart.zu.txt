@@ -1,0 +1,20 @@
+{
+  "kind": "kazu",
+  "seconds": 4.5,
+  "columns": 8,
+  "most": 90,
+  "rows": [
+    {
+      "label": "強制離縁に必要な尼寺修行",
+      "count": 24,
+      "text": "24か月",
+      "icon": "person",
+      "colour": "#dcb86c"
+    },
+    {
+      "label": "東慶寺が救済した女性の数",
+      "count": 2000,
+      "text": "約2000人"
+    }
+  ]
+}

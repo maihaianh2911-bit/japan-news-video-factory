@@ -1,0 +1,19 @@
+{
+  "kind": "kazu",
+  "seconds": 4.5,
+  "fill": 1.6,
+  "rows": [
+    {
+      "label": "満州ルートで命をつないだユダヤ難民",
+      "count": 400,
+      "text": "約二万人",
+      "icon": "person",
+      "colour": "#dcb86c"
+    },
+    {
+      "label": "戦後のソ連への戦犯引き渡し",
+      "count": 0,
+      "text": "0人（拒否）"
+    }
+  ]
+}

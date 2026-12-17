@@ -1,0 +1,280 @@
+{
+  "stage": "render",
+  "title": "なぜ「年金さえ払えば老後は安心」と信じた人ほど65歳で絶望するのか？国が小さくしか書かない“目減りする年金”の裏ルール",
+  "date": "2026-12-20",
+  "style": "ura",
+  "kicker": "社会の裏ルール",
+  "pace": {
+    "speed": 1.24,
+    "line_pause": 0.07,
+    "scene_pause": 0.12
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3",
+    "file:stories/media/2026-12-20-ura-nenkin-65sai-zetsubou/01.jpg",
+    "file:stories/media/2026-12-20-ura-nenkin-65sai-zetsubou/02.jpg",
+    "file:stories/media/2026-12-20-ura-nenkin-65sai-zetsubou/03.jpg",
+    "file:stories/media/2026-12-20-ura-nenkin-65sai-zetsubou/04.jpg",
+    "file:stories/media/2026-12-20-ura-nenkin-65sai-zetsubou/05.jpg",
+    "file:stories/media/2026-12-20-ura-nenkin-65sai-zetsubou/06.jpg",
+    "file:stories/media/2026-12-20-ura-nenkin-65sai-zetsubou/07.jpg",
+    "file:stories/media/2026-12-20-ura-nenkin-65sai-zetsubou/08.jpg",
+    "file:stories/media/2026-12-20-ura-nenkin-65sai-zetsubou/09.jpg",
+    "file:stories/media/2026-12-20-ura-nenkin-65sai-zetsubou/10.jpg",
+    "file:stories/media/2026-12-20-ura-nenkin-65sai-zetsubou/11.jpg",
+    "file:stories/media/2026-12-20-ura-nenkin-65sai-zetsubou/12.jpg",
+    "file:stories/media/2026-12-20-ura-nenkin-65sai-zetsubou/13.jpg",
+    "file:stories/media/2026-12-20-ura-nenkin-65sai-zetsubou/14.jpg",
+    "file:stories/media/2026-12-20-ura-nenkin-65sai-zetsubou/15.jpg",
+    "file:stories/media/2026-12-20-ura-nenkin-65sai-zetsubou/16.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.28
+  },
+  "scenes": [
+    {
+      "label": "導入・65歳の現実",
+      "ura": {
+        "modes": [
+          "red",
+          "normal",
+          "gold_box"
+        ]
+      },
+      "lines": [
+        "なぜ40年も年金を払った人ほど、65歳で絶望するのか。",
+        "一方で同じ年金をもらいながら、ゆとりを持って暮らす人がいる。",
+        "この差は年金額ではなく、年金の「裏の仕組み」を知っていたかだ。"
+      ],
+      "photo": [
+        {
+          "pick": "2-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in",
+          "line": 0
+        },
+        {
+          "pick": "3-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-right",
+          "line": 1
+        },
+        {
+          "pick": "4-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pull-back",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "label": "額面と手取りの残酷なギャップ",
+      "cut": "fade",
+      "ura": {
+        "modes": [
+          "normal",
+          "red_box",
+          "red"
+        ]
+      },
+      "lines": [
+        "多くの人は「ねんきん定期便」の額が、そのまま届くと思っている。",
+        "だが実際は介護保険や健康保険、税金までが天引きされていく。",
+        "安心な老後を夢見ても、手取り額では食費と光熱費で精一杯だ。"
+      ],
+      "photo": [
+        {
+          "pick": "5-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-left",
+          "line": 0
+        },
+        {
+          "pick": "6-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in",
+          "line": 1
+        },
+        {
+          "pick": "7-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-right",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "label": "マクロ経済スライドの罠",
+      "cut": "slide",
+      "ura": {
+        "modes": [
+          "normal",
+          "red_box",
+          "gold_box"
+        ]
+      },
+      "lines": [
+        "さらに「マクロ経済スライド」で、物価より年金の伸びは抑えられる。",
+        "つまり物価が上がる時代ほど、年金で買えるモノは毎年減っていく。",
+        "反対に備える人は、年金を最低限の土台と割り切り別の柱を持つ。"
+      ],
+      "photo": [
+        {
+          "pick": "8-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pull-back",
+          "line": 0
+        },
+        {
+          "pick": "9-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-left",
+          "line": 1
+        },
+        {
+          "pick": "10-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "label": "75歳まで働かされるシナリオ",
+      "cut": "dip",
+      "ura": {
+        "modes": [
+          "bw_red",
+          "red_box",
+          "normal",
+          "red_box"
+        ]
+      },
+      "lines": [
+        "だが、本当に怖いのはここからだ。",
+        "現役世代が減る日本では、もっと長く働き遅く受け取れと制度が変わる。",
+        "国だけを頼った人ほど、75歳でも重い体で働き続けるしかなくなる。",
+        "「年金だけで老後は安心」という昭和の神話は、もう終わっているのだ。"
+      ],
+      "photo": [
+        {
+          "pick": "11-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-right",
+          "line": 0
+        },
+        {
+          "pick": "12-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pull-back",
+          "line": 1
+        },
+        {
+          "pick": "13-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-left",
+          "line": 2
+        },
+        {
+          "pick": "14-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in",
+          "line": 3
+        }
+      ]
+    },
+    {
+      "label": "自分の老後を守る3本の柱",
+      "cut": "fade",
+      "ura": {
+        "modes": [
+          "normal",
+          "gold_box",
+          "red"
+        ]
+      },
+      "lines": [
+        "年金は消えなくても、それ1本で豊かに暮らせる時代ではない。",
+        "現役のうちに固定費を減らし、稼ぐ力と資産運用の柱を育てること。",
+        "現実を直視して今日動いた人だけが、65歳からの人生を笑顔で生きられるのだ。"
+      ],
+      "photo": [
+        {
+          "pick": "15-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-right",
+          "line": 0
+        },
+        {
+          "pick": "16-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pull-back",
+          "line": 1
+        },
+        {
+          "pick": "17-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-left",
+          "line": 2
+        }
+      ]
+    }
+  ],
+  "review": "16/16",
+  "issue": 298
+}

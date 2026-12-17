@@ -1,0 +1,276 @@
+{
+  "title": "「危険ですから地上までで」側近が必死に止めたのに…地下380メートルの炭鉱の底まで降りて作業員の手を握った昭和天皇",
+  "date": "2026-12-20",
+  "stage": "render",
+  "style": "magazine",
+  "kicker": "皇室秘話",
+  "source": "『昭和天皇実録』、宮内庁「昭和天皇の戦後巡幸」記録、福島県・福岡県行幸記録ほか",
+  "pace": {
+    "speed": 1.19,
+    "line_pause": 0.1,
+    "scene_pause": 0.18
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/owner-flute-1-long.mp3",
+    "wiki:昭和天皇の戦後巡幸",
+    "wiki:昭和天皇",
+    "wiki:常磐炭田",
+    "wiki:三井三池炭鉱",
+    "wiki:筑豊炭田",
+    "jps:昭和天皇 巡幸 炭鉱",
+    "jps:三池炭鉱 坑内 石炭",
+    "web:昭和天皇 炭鉱 巡幸 ヘルメット 坑内 写真 => archival photograph of Emperor Hirohito wearing a mining helmet visiting an underground coal mine postwar",
+    "web:昭和天皇 戦後巡幸 工場 労働者 激励 写真 => archival photograph of Emperor Hirohito speaking to Japanese workers during postwar nationwide tours 1947-1949",
+    "web:戦後 昭和22年 炭鉱 切羽 坑夫 作業 写真 => archival black and white photograph of Japanese coal miners working deep underground 1940s",
+    "web:三井三池炭鉱 三川坑 昭和24年 昭和天皇 写真 => historical photograph of Miike coal mine Mikawa shaft Fukuoka 1949",
+    "file:stories/media/library/showa-tenno/postwar-train-window.jpg",
+    "file:stories/media/library/showa-tenno/junko-young-men.jpg",
+    "file:stories/media/library/showa-tenno/postwar-reading-microphone.jpg",
+    "file:stories/media/library/chikuho-tanko/akaike-botayama-town.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.7
+  },
+  "scenes": [
+    {
+      "label": "側近が止めた入坑",
+      "era": "1947年〜1949年",
+      "headline": "「危険ですから地上までで」\n側近の制止を越えた入坑",
+      "lines": [
+        {
+          "text": "戦後の全国巡幸で炭鉱を訪ねられた際、昭和天皇は側近の必死の制止を振り切り、地下380メートルを超える坑道の底まで降りられました。",
+          "say": "戦後の全国じゅんこうでたんこうを訪ねられた際、昭和天皇は側近の必死の制止を振り切り、地下さんびゃくはちじゅうメートルを超えるこうどうの底まで降りられました。"
+        }
+      ],
+      "cut": "fade",
+      "why": "Mở đầu bằng hình ảnh Thiên hoàng Chiêu Hòa trong chuyến tuần hạnh hậu chiến và tháp mỏ than sừng sững khi Ngài quyết意 xuống tận đáy hầm.",
+      "photo": [
+        {
+          "pick": "9-7",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "9-1",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "12-1",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "move": "pull-back"
+        }
+      ]
+    },
+    {
+      "label": "復興を支える石炭",
+      "era": "戦後のエネルギー難",
+      "headline": "日本の復興を支えた石炭と\n暗闇で働く人々への想い",
+      "lines": [
+        {
+          "text": "敗戦直後の日本にとって、鉄道や製鉄を動かす石炭は、国の復興を左右する文字どおりの命綱でした。",
+          "say": "敗戦直後のにほんにとって、鉄道や製鉄を動かす石炭は、国の復興を左右する文字どおりの命綱でした。"
+        },
+        {
+          "text": "落盤の危険を案じて「どうか地上までのご視察に」と願う周囲に、陛下は「一番苦しい場所で働く人々のところへ行く」と告げられたのです。",
+          "say": "らくばんの危険を案じて「どうか地上までのご視察に」と願う周囲に、陛下は「いちばん苦しい場所で働く人々のところへ行く」と告げられたのです。"
+        }
+      ],
+      "cut": "fade",
+      "why": "Cảnh hầm mỏ và đoàn tàu chở than thời hậu chiến thể hiện vai trò sống còn của ngành than và quyết tâm của Thiên hoàng.",
+      "photo": [
+        {
+          "pick": "11-2",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "11-6",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "5-3",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "16-1",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        }
+      ]
+    },
+    {
+      "label": "蒸し風呂の地下坑道",
+      "era": "常磐・三池の坑底",
+      "headline": "保安帽をかぶり降り立った\n気温30度超の地下380m",
+      "lines": [
+        {
+          "text": "背広の上に保安帽とランプを着けられた陛下は、福島の常磐炭鉱や九州の三池炭鉱で、きしむ昇降機に乗って暗闇の地下へと進まれました。",
+          "say": "背広の上にほあんぼうとランプを着けられた陛下は、福島のじょうばんたんこうや九州のみいけたんこうで、きしむ昇降機に乗って暗闇の地下へと進まれました。"
+        },
+        {
+          "text": "地下380メートルの最前線は、地熱と湿気で気温30度を優に超え、立っているだけで汗が噴き出す過酷な現場でした。",
+          "say": "地下さんびゃくはちじゅうメートルの最前線は、ちねつと湿気で気温さんじゅうどをゆうに超え、立っているだけで汗が噴き出す過酷な現場でした。"
+        }
+      ],
+      "cut": "dip",
+      "why": "Chuyển cảnh dip xuống đường hầm sâu 380m nóng hầm hập trên 30 độ C nơi Thiên hoàng đội mũ bảo hộ bước đi giữa vách đá đen.",
+      "photo": [
+        {
+          "pick": "9-19",
+          "focus": [
+            0.5,
+            0.35
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "9-15",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "11-9",
+          "focus": [
+            0.5,
+            0.35
+          ],
+          "move": "pull-back"
+        }
+      ]
+    },
+    {
+      "label": "真っ黒な手と握手",
+      "era": "切羽での激励",
+      "headline": "炭塵で汚れた作業員の手を\n迷わず握りしめられた陛下",
+      "lines": [
+        {
+          "text": "石炭を掘る切羽で、作業員たちが炭塵で真っ黒になった手を恐れ多くて後ろへ隠したときのことです。",
+          "say": "石炭を掘るキリハで、作業員たちがたんじんで真っ黒になった手を恐れ多くて後ろへ隠したときのことです。"
+        },
+        "陛下は自ら歩み寄ってその手をしっかりと握り、「ずいぶん暑いね。体に気をつけて頑張ってください」と声をかけられました。"
+      ],
+      "cut": "fade",
+      "why": "Khoảnh khắc xúc động tại vỉa than khi Thiên hoàng bước tới nắm chặt bàn tay lấm đen bụi than của người thợ mỏ.",
+      "photo": [
+        {
+          "pick": "9-4",
+          "focus": [
+            0.5,
+            0.35
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "10-1",
+          "focus": [
+            0.5,
+            0.35
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "9-18",
+          "focus": [
+            0.5,
+            0.35
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "14-1",
+          "focus": [
+            0.5,
+            0.35
+          ],
+          "move": "pan-right"
+        }
+      ]
+    },
+    {
+      "label": "坑道に響いた嗚咽",
+      "era": "3万3000キロの巡幸",
+      "headline": "暗い坑道で涙した作業員と\n受け継がれた復興の記憶",
+      "lines": [
+        "張りつめていた坑内には男たちのすすり泣く声が響き、その日以来、全国の炭鉱で出炭量が目に見えて伸びたといいます。",
+        {
+          "text": "およそ3万3000キロに及んだ戦後巡幸のなかでも、地下の底で交わされたあの握手は、日本の復興を支えた忘れがたい記憶として語り継がれています。",
+          "say": "およそさんまんさんぜんキロに及んだ戦後じゅんこうのなかでも、地下の底で交わされたあの握手は、にほんの復興を支えた忘れがたい記憶として語り継がれています。"
+        }
+      ],
+      "cut": "fade",
+      "why": "Khép lại bằng hình ảnh đoàn tàu tuần hạnh vượt 33.000 km khắp nước Nhật và những người thợ mỏ tiếp sức dựng xây đất nước từ đống tro tàn.",
+      "photo": [
+        {
+          "pick": "10-5",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "10-3",
+          "focus": [
+            0.5,
+            0.35
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "13-1",
+          "focus": [
+            0.5,
+            0.35
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "12-7",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in"
+        }
+      ]
+    }
+  ],
+  "review": "18/18",
+  "issue": 295
+}
