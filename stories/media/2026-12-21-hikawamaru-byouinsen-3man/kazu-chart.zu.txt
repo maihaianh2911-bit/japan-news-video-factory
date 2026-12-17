@@ -1,0 +1,20 @@
+{
+  "kind": "kazu",
+  "seconds": 4.5,
+  "most": 64,
+  "fill": 1.3,
+  "rows": [
+    {
+      "label": "機雷の海を往復した病院船航海",
+      "count": 24,
+      "text": "24航海",
+      "icon": "carrier",
+      "colour": "#dcb86c"
+    },
+    {
+      "label": "無事に日本へ運び抜いた傷病兵",
+      "count": 30000,
+      "text": "約3万人"
+    }
+  ]
+}

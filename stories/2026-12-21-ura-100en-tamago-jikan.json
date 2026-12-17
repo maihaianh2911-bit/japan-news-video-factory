@@ -1,0 +1,125 @@
+{
+  "stage": "find",
+  "title": "なぜ貧しい人ほど「50円安い卵」のために30分並び、豊かな人は「時間」をお金で買うのか？一生開く“時給思考”の裏ルール",
+  "date": "2026-12-21",
+  "style": "ura",
+  "kicker": "社会の裏ルール",
+  "pace": {
+    "speed": 1.24,
+    "line_pause": 0.07,
+    "scene_pause": 0.12
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3",
+    "file:stories/media/2026-12-21-ura-100en-tamago-jikan/01.jpg",
+    "file:stories/media/2026-12-21-ura-100en-tamago-jikan/02.jpg",
+    "file:stories/media/2026-12-21-ura-100en-tamago-jikan/03.jpg",
+    "file:stories/media/2026-12-21-ura-100en-tamago-jikan/04.jpg",
+    "file:stories/media/2026-12-21-ura-100en-tamago-jikan/05.jpg",
+    "file:stories/media/2026-12-21-ura-100en-tamago-jikan/06.jpg",
+    "file:stories/media/2026-12-21-ura-100en-tamago-jikan/07.jpg",
+    "file:stories/media/2026-12-21-ura-100en-tamago-jikan/08.jpg",
+    "file:stories/media/2026-12-21-ura-100en-tamago-jikan/09.jpg",
+    "file:stories/media/2026-12-21-ura-100en-tamago-jikan/10.jpg",
+    "file:stories/media/2026-12-21-ura-100en-tamago-jikan/11.jpg",
+    "file:stories/media/2026-12-21-ura-100en-tamago-jikan/12.jpg",
+    "file:stories/media/2026-12-21-ura-100en-tamago-jikan/13.jpg",
+    "file:stories/media/2026-12-21-ura-100en-tamago-jikan/14.jpg",
+    "file:stories/media/2026-12-21-ura-100en-tamago-jikan/15.jpg",
+    "file:stories/media/2026-12-21-ura-100en-tamago-jikan/16.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.28
+  },
+  "scenes": [
+    {
+      "label": "導入・50円の行列と時間の価値",
+      "ura": {
+        "modes": [
+          "red",
+          "normal",
+          "gold_box"
+        ]
+      },
+      "lines": [
+        "なぜ苦しい人ほど「50円安い卵」に30分並び、豊かな人は時間を買うのか。",
+        "一見、特売品を探し回る人の方がしっかり節約しているように見える。",
+        "だがこの習慣の差こそが、10年後に決定的な資産の格差を生んでいる。"
+      ]
+    },
+    {
+      "label": "時給100円で命を切り売りする計算",
+      "cut": "fade",
+      "ura": {
+        "modes": [
+          "normal",
+          "red_box",
+          "red"
+        ]
+      },
+      "lines": [
+        "50円のために30分並ぶのは、自分の命を「時給100円」で売るのと同じだ。",
+        "疲れ果てて帰りに200円のお菓子を買えば、その努力は一瞬で赤字になる。",
+        "小銭を拾うことに必死で、一番貴重な時間と体力を失っているのだ。"
+      ]
+    },
+    {
+      "label": "豊かな人が時間にお金を払う理由",
+      "cut": "slide",
+      "ura": {
+        "modes": [
+          "normal",
+          "red_box",
+          "gold_box"
+        ]
+      },
+      "lines": [
+        "失った50円は戻せても、過ぎた30分の寿命は二度と買い戻せない。",
+        "だから豊かな人は家電や宅配にお金を払い、面倒な家事を手放していく。",
+        "浮いた時間で体を休め、知識や収入を増やす仕組みに頭を使っているのだ。"
+      ]
+    },
+    {
+      "label": "忙しさという思考停止の罠",
+      "cut": "dip",
+      "ura": {
+        "modes": [
+          "bw_red",
+          "red_box",
+          "normal",
+          "red_box"
+        ]
+      },
+      "lines": [
+        "だが、本当に怖いのはここからだ。",
+        "細かな節約で疲れ切ると、収入を増やす方法を考える余裕すら奪われる。",
+        "50円浮かせた満足感が、現状を変える行動から目を逸らさせるのだ。",
+        "時間を安売りする限り、一生お金に追われるループから抜け出せない。"
+      ]
+    },
+    {
+      "label": "時給思考で人生を取り戻す",
+      "cut": "fade",
+      "ura": {
+        "modes": [
+          "normal",
+          "gold_box",
+          "red"
+        ]
+      },
+      "lines": [
+        "本当の節約とは小銭を削ることではなく、通信費や保険など固定費を見直すことだ。",
+        "自分の1時間に値段をつけ、それより安い雑用はやめるか道具に任せること。",
+        "「お金より時間の方が高い」と気づいた人から、人生は豊かになり始めるのだ。"
+      ]
+    }
+  ],
+  "issue": 310
+}

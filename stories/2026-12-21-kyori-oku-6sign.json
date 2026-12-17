@@ -1,0 +1,207 @@
+{
+  "stage": "render",
+  "title": "どんなにいい人に見えても、そっと距離を置いた方がいい人の6つのサイン",
+  "date": "2026-12-21",
+  "max_seconds": 80,
+  "style": "neon",
+  "kicker": "違和感を見逃さない「心の護身術」",
+  "masthead": "いい人に見えても、\n距離を置くべき6つのサイン",
+  "keywords": [
+    "いい人",
+    "距離を置く",
+    "6つのサイン",
+    "違和感",
+    "被害者",
+    "静かに距離を置く"
+  ],
+  "pace": {
+    "speed": 1.22,
+    "line_pause": 0.07,
+    "scene_pause": 0.12
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.3
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "neon": {
+        "act": "glass_passby",
+        "bg": "#3e322c",
+        "step": "導入"
+      },
+      "lines": [
+        "人間関係で一番深く傷つくのは、怖い人より「優しい顔をした人」だ。"
+      ]
+    },
+    {
+      "label": "1と2",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "whisper_pillars",
+          "bg": "#42382c",
+          "pill": "裏で誰かを悪く言う",
+          "strike": true,
+          "step": "1 / 6"
+        },
+        {
+          "from_line": 1,
+          "act": "ball_to_thorn",
+          "bg": "#3a2c36",
+          "step": "1 / 6"
+        },
+        {
+          "from_line": 2,
+          "act": "endless_bubble",
+          "bg": "#3e2c2a",
+          "pill": "いつも被害者の顔",
+          "strike": true,
+          "step": "2 / 6"
+        },
+        {
+          "from_line": 3,
+          "act": "battery_drain",
+          "bg": "#2a3630",
+          "step": "2 / 6"
+        }
+      ],
+      "lines": [
+        "1つ目、目の前では褒めるのに、別の人の悪口を笑顔で話す人だ。",
+        "陰口で仲良くなろうとする人は、よそであなたの話もネタにする。",
+        "2つ目、何が起きても「自分は悪くない」と常に被害者になる人だ。",
+        "愚痴の聞き役にされるうち、あなたの気力まで吸い取られていく。"
+      ]
+    },
+    {
+      "label": "3と4",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "height_pushdown",
+          "bg": "#283834",
+          "pill": "店員にだけ態度が強い",
+          "strike": true,
+          "step": "3 / 6"
+        },
+        {
+          "from_line": 1,
+          "act": "loudspeaker_wall",
+          "bg": "#3c2a30",
+          "step": "3 / 6"
+        },
+        {
+          "from_line": 2,
+          "act": "halo_preach",
+          "bg": "#24303e",
+          "pill": "親切をずっと恩に着せる",
+          "strike": true,
+          "step": "4 / 6"
+        },
+        {
+          "from_line": 3,
+          "act": "overwater_plant",
+          "bg": "#403428",
+          "step": "4 / 6"
+        }
+      ],
+      "lines": [
+        "3つ目、店員さんや立場の弱い相手にだけ態度が急に強くなる人だ。",
+        {
+          "text": "利害のない相手への態度こそ、慣れた頃に出る本当の素顔である。",
+          "say": "りがいのない相手への態度こそ、慣れた頃に出る本当の素顔である。"
+        },
+        "4つ目、小さな手助けを何度も持ち出し、ずっと恩に着せてくる人だ。",
+        "見返りで縛ろうとする親切は、優しさではなく支配の始まりになる。"
+      ]
+    },
+    {
+      "label": "5と6",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "phone_kidoku",
+          "bg": "#263630",
+          "pill": "用がある時だけ連絡",
+          "strike": true,
+          "step": "5 / 6"
+        },
+        {
+          "from_line": 1,
+          "act": "mailbox_empty",
+          "bg": "#382c34",
+          "step": "5 / 6"
+        },
+        {
+          "from_line": 2,
+          "act": "spotlight_shadow",
+          "bg": "#242c38",
+          "pill": "幸せな報告で黙り込む",
+          "strike": true,
+          "step": "6 / 6"
+        },
+        {
+          "from_line": 3,
+          "act": "bench_wall",
+          "bg": "#22303a",
+          "step": "6 / 6"
+        }
+      ],
+      "lines": [
+        "5つ目、普段は連絡がないのに、頼みごとの時だけ近づいてくる人だ。",
+        "こちらが困った時に消えるなら、それは友情ではなく都合のいい関係だ。",
+        "そして6つ目は、あなたの嬉しい報告を聞いた瞬間だけ表情が曇る人だ。",
+        "相手の幸せを喜べない人とは、対等な信頼を築くことができない。"
+      ]
+    },
+    {
+      "label": "本音と核心",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "mirror_pause",
+          "bg": "#3a3038",
+          "step": "本音と核心"
+        },
+        {
+          "from_line": 1,
+          "act": "taxi_leave",
+          "bg": "#423428",
+          "step": "本音と核心"
+        },
+        {
+          "from_line": 2,
+          "act": "trees_distance",
+          "bg": "#283830",
+          "step": "本音と核心"
+        },
+        {
+          "from_line": 3,
+          "act": "warm_house_heart",
+          "bg": "#243240",
+          "pill": "静かに距離を置く",
+          "strike": false,
+          "step": "本音と核心"
+        }
+      ],
+      "lines": [
+        "気づいただろうか。",
+        "会ったあとに残るモヤモヤは、あなたの心が出している大切な警報だ。",
+        "戦ったり嫌ったりしなくていい、ただ連絡を少しずつ減らせばいい。",
+        "穏やかな毎日を守るため、違和感には「静かに距離を置く」勇気を持とう。"
+      ]
+    }
+  ],
+  "review": "0/0",
+  "issue": 318
+}

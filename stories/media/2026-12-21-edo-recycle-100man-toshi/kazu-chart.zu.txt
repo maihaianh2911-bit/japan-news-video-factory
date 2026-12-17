@@ -1,0 +1,18 @@
+{
+  "kind": "kazu",
+  "seconds": 4.5,
+  "rows": [
+    {
+      "label": "巨大都市・江戸の人口規模",
+      "count": 100,
+      "text": "100万人",
+      "icon": "person",
+      "colour": "#dcb86c"
+    },
+    {
+      "label": "灰・抜け毛・下肥の廃棄量",
+      "count": 0,
+      "text": "ほぼ0"
+    }
+  ]
+}

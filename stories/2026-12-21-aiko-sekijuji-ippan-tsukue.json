@@ -1,0 +1,271 @@
+{
+  "title": "「特別扱いは一切いりません」日本赤十字社に入社した愛子さまが、公務と両立しながら一般職員と同じ机で働く舞台裏",
+  "date": "2026-12-21",
+  "stage": "render",
+  "style": "magazine",
+  "kicker": "令和の皇室",
+  "source": "宮内庁発表（愛子内親王殿下の日本赤十字社ご勤務記録）、日本赤十字社広報資料ほか",
+  "pace": {
+    "speed": 1.19,
+    "line_pause": 0.1,
+    "scene_pause": 0.18
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/owner-flute-1-long.mp3",
+    "wiki:愛子内親王",
+    "wiki:日本赤十字社",
+    "wiki:学習院大学",
+    "wiki:徳仁",
+    "wiki:皇后雅子",
+    "jps:日本赤十字社 本社",
+    "web:愛子さま 日本赤十字社 初出勤 2024年4月 紺スーツ 写真 => photograph of Princess Aiko in navy suit arriving at Japanese Red Cross Society headquarters April 2024",
+    "web:愛子さま 佐賀県 単独公務 ボランティア 視察 写真 => photograph of Princess Aiko smiling during official visit talking with local volunteers",
+    "web:日本赤十字社 本社 港区 芝大門 建物 外観 写真 => exterior photograph of Japanese Red Cross Society headquarters building in Minato Tokyo",
+    "file:stories/media/library/aiko/2024-red-cross-entrance.jpg",
+    "file:stories/media/library/aiko/2024-red-cross-smile-vertical.jpg",
+    "file:stories/media/library/aiko/2022-adult-press-conference-official.jpg",
+    "file:stories/media/library/aiko/2026-25th-birthday-garden.jpg",
+    "file:stories/media/library/aiko/smile-closeup-navy.jpg",
+    "file:stories/media/library/naruhito-masako/2024-noto-shelter-crouch-a.jpg",
+    "file:stories/media/library/imperial-family/naruhito-aiko-masako-laughing.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.7
+  },
+  "scenes": [
+    {
+      "label": "日赤へのご入社",
+      "era": "2024年4月1日",
+      "headline": "「特別扱いは一切いりません」\n日本赤十字社へのご入社",
+      "lines": [
+        {
+          "text": "令和6年4月、学習院大学を卒業して日本赤十字社に入社された愛子さまは、最初から特別扱いを一切望まれませんでした。",
+          "say": "れいわろくねん4月、がくしゅういんだいがくを卒業してにほんせきじゅうじしゃに入社されたアイコさまは、最初から特別扱いを一切望まれませんでした。"
+        }
+      ],
+      "cut": "fade",
+      "why": "Mở đầu bằng hình ảnh Công chúa Aiko mặc vest xanh tím than giản dị trong ngày đầu đi làm tại trụ sở Hội Chữ thập đỏ Nhật Bản.",
+      "photo": [
+        {
+          "pick": "8-6",
+          "focus": [
+            0.37,
+            0.01
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "11-1",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "8-1",
+          "focus": [
+            0.21,
+            0
+          ],
+          "move": "pull-back"
+        }
+      ]
+    },
+    {
+      "label": "個室を断り大部屋へ",
+      "era": "青少年・ボランティア課",
+      "headline": "専用の個室を設けず\n一般職員と同じ机に並んで",
+      "lines": [
+        {
+          "text": "配属先は、全国のボランティア活動を支える東京・港区本社の「青少年・ボランティア課」です。",
+          "say": "配属先は、全国のボランティア活動を支える東京・みなとく本社の「せいしょうねん・ボランティアか」です。"
+        },
+        "職場では専用の個室や仕切りを設けず、一般の職員とまったく同じフロアの机に並んで日々の業務にあたられています。"
+      ],
+      "cut": "fade",
+      "why": "Toàn cảnh tòa nhà trụ sở Hội Chữ thập đỏ ở Minato-ku và không gian làm việc chung nơi Công chúa ngồi cùng đồng nghiệp.",
+      "photo": [
+        {
+          "pick": "10-7",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "10-15",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "8-11",
+          "focus": [
+            0.6,
+            0.4
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "12-1",
+          "focus": [
+            0.44,
+            0
+          ],
+          "move": "push-in"
+        }
+      ]
+    },
+    {
+      "label": "電話対応と事務作業",
+      "era": "日々の職場風景",
+      "headline": "自ら外線の電話を取り\n資料を作る一職員の日々",
+      "lines": [
+        "デスクでは情報誌の編集や研修資料の確認をパソコンで進め、外線の電話もほかの職員と同じようにご自分で取られています。",
+        "周囲が気を使いすぎないよう穏やかに言葉をかけ、昼休みも同僚と同じ職場で控えめに過ごされているといいます。"
+      ],
+      "cut": "fade",
+      "why": "Khắc họa tác phong khiêm nhường của Công chúa Aiko khi tự nghe điện thoại, xử lý tài liệu máy tính như một nhân viên thực thụ.",
+      "photo": [
+        {
+          "pick": "9-13",
+          "focus": [
+            0.5,
+            0.35
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "8-9",
+          "focus": [
+            0.5,
+            0.35
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "15-1",
+          "focus": [
+            0.41,
+            0
+          ],
+          "move": "pull-back"
+        }
+      ]
+    },
+    {
+      "label": "公務との両立",
+      "era": "夕方から夜のご準備",
+      "headline": "退勤後に皇居で準備される\nご公務と仕事の二刀流",
+      "lines": [
+        "さらに驚くべきは、園遊会や地方への単独ご訪問といった重要なご公務と、日赤での日常業務を誠実に両立されていることです。",
+        {
+          "text": "公務がない平日は夕方まで職場で働き、退勤後に御所へ戻ってから翌日の行事資料に夜遅くまで目を通される日も少なくありません。",
+          "say": "公務がない平日は夕方まで職場で働き、退勤後にごしょへ戻ってから翌日の行事資料に夜遅くまで目を通される日も少なくありません。"
+        }
+      ],
+      "cut": "dip",
+      "why": "Chuyển cảnh dip từ trụ sở Chữ thập đỏ sang các buổi công vụ Hoàng gia trang trọng để thấy lịch trình làm việc hai vai bền bỉ.",
+      "photo": [
+        {
+          "pick": "9-8",
+          "focus": [
+            0.83,
+            0
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "9-10",
+          "focus": [
+            0.6,
+            0.35
+          ],
+          "move": "hold"
+        },
+        {
+          "pick": "9-14",
+          "focus": [
+            0.49,
+            0.05
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "14-1",
+          "focus": [
+            0.5,
+            0.35
+          ],
+          "move": "push-in"
+        }
+      ]
+    },
+    {
+      "label": "受け継がれた福祉の志",
+      "era": "東京・日本赤十字社",
+      "headline": "被災地に寄り添う両陛下の\n背中から受け継いだ志",
+      "lines": [
+        {
+          "text": "その原点には、被災地で常に膝をついて人々に寄り添われてきた天皇皇后両陛下の背中がありました。",
+          "say": "その原点には、被災地で常にひざをついて人々に寄り添われてきた天皇皇后両陛下の背中がありました。"
+        },
+        {
+          "text": "「少しでも人の役に立ちたい」と語られた愛子さまは、今日も一人の職員として同じ机に向かい、静かに汗を流されています。",
+          "say": "「少しでも人の役に立ちたい」と語られたアイコさまは、今日もひとりの職員として同じ机に向かい、静かに汗を流されています。"
+        }
+      ],
+      "cut": "fade",
+      "why": "Khép lại bằng hình ảnh Thiên hoàng và Hoàng hậu quỳ thăm người dân vùng thiên tai Noto nối tiếp nụ cười ấm áp của Công chúa Aiko.",
+      "photo": [
+        {
+          "pick": "16-1",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "9-4",
+          "focus": [
+            0.49,
+            0
+          ],
+          "move": "hold"
+        },
+        {
+          "pick": "13-1",
+          "focus": [
+            0.59,
+            0.12
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "8-7",
+          "focus": [
+            0.44,
+            0.08
+          ],
+          "move": "push-in"
+        }
+      ]
+    }
+  ],
+  "review": "18/18",
+  "issue": 307
+}
