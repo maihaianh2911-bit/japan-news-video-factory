@@ -1,0 +1,19 @@
+{
+  "kind": "kazu",
+  "seconds": 4.5,
+  "fill": 1.6,
+  "rows": [
+    {
+      "label": "1日に手書きした通過ビザ（通常の1か月分）",
+      "count": 300,
+      "text": "約300枚",
+      "icon": "person",
+      "colour": "#dcb86c"
+    },
+    {
+      "label": "29日間で救われたユダヤ難民の命",
+      "count": 6000,
+      "text": "約6000人"
+    }
+  ]
+}

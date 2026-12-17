@@ -1,0 +1,204 @@
+{
+  "stage": "render",
+  "title": "言葉は少ないのに、なぜか周りから大切にされる人の6つの特徴",
+  "date": "2026-12-19",
+  "max_seconds": 80,
+  "style": "neon",
+  "kicker": "沈黙の中ににじむ「信頼」と品格",
+  "masthead": "言葉は少ないのに、\n大切にされる人の6つの特徴",
+  "keywords": [
+    "言葉は少ない",
+    "大切にされる人",
+    "6つの特徴",
+    "小さな約束",
+    "聞き上手",
+    "静かな誠実さ"
+  ],
+  "pace": {
+    "speed": 1.22,
+    "line_pause": 0.07,
+    "scene_pause": 0.12
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.3
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "neon": {
+        "act": "train_stars",
+        "bg": "#24303e",
+        "step": "導入"
+      },
+      "lines": [
+        "不思議と人が離れないのは、話し上手より「一緒にいて心が休まる人」だ。"
+      ]
+    },
+    {
+      "label": "1と2",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "whisper_pillars",
+          "bg": "#3e322c",
+          "pill": "陰口に加わらない",
+          "strike": false,
+          "step": "1 / 6"
+        },
+        {
+          "from_line": 1,
+          "act": "trees_distance",
+          "bg": "#2a3630",
+          "step": "1 / 6"
+        },
+        {
+          "from_line": 2,
+          "act": "mailbox_empty",
+          "bg": "#42382c",
+          "pill": "小さな約束を守る",
+          "strike": false,
+          "step": "2 / 6"
+        },
+        {
+          "from_line": 3,
+          "act": "warm_house_heart",
+          "bg": "#3a2c36",
+          "step": "2 / 6"
+        }
+      ],
+      "lines": [
+        "1つ目、その場にいない人の悪口や噂話に決して乗らないことだ。",
+        "誰も裏で下げない姿勢が、「安心して話せる」という信頼を生む。",
+        "2つ目、時間や口約束など、小さな約束を丁寧に守ることだ。",
+        "派手な言葉より、行動の一貫性が何より深く誠実さを語ってくれる。"
+      ]
+    },
+    {
+      "label": "3と4",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "spotlight_shadow",
+          "bg": "#283834",
+          "pill": "自慢話を重ねない",
+          "strike": false,
+          "step": "3 / 6"
+        },
+        {
+          "from_line": 1,
+          "act": "bench_wall",
+          "bg": "#3c2a30",
+          "step": "3 / 6"
+        },
+        {
+          "from_line": 2,
+          "act": "pingpong_hijack",
+          "bg": "#24303e",
+          "pill": "話を途中で奪わない",
+          "strike": false,
+          "step": "4 / 6"
+        },
+        {
+          "from_line": 3,
+          "act": "endless_bubble",
+          "bg": "#403428",
+          "step": "4 / 6"
+        }
+      ],
+      "lines": [
+        "3つ目、相手が悩む時に、自分の苦労や自慢を重ねないことだ。",
+        "比べずに隣で寄り添える静けさが、傷ついた心をそっと軽くする。",
+        "4つ目、話を途中で奪わず、最後の言葉まで穏やかに聴き切ることだ。",
+        "助言よりも「最後まで聴いてもらえた安心感」に、人は敬意を抱く。"
+      ]
+    },
+    {
+      "label": "5と6",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "halo_preach",
+          "bg": "#263630",
+          "pill": "親切を恩に着せない",
+          "strike": false,
+          "step": "5 / 6"
+        },
+        {
+          "from_line": 1,
+          "act": "overwater_plant",
+          "bg": "#382c34",
+          "step": "5 / 6"
+        },
+        {
+          "from_line": 2,
+          "act": "loudspeaker_wall",
+          "bg": "#242c38",
+          "pill": "機嫌で態度を変えない",
+          "strike": false,
+          "step": "6 / 6"
+        },
+        {
+          "from_line": 3,
+          "act": "battery_drain",
+          "bg": "#22303a",
+          "step": "6 / 6"
+        }
+      ],
+      "lines": [
+        "5つ目、誰かを助けたあと、その親切を自分から語らないことだ。",
+        "見返りを求めない気配りほど、受け取った人の胸に長く残る。",
+        "そして6つ目は、機嫌で態度を変えず、いつも同じ温度で接することだ。",
+        "いつも穏やかな人のそばでは、周りも無理な鎧を脱ぐことができる。"
+      ]
+    },
+    {
+      "label": "本音と核心",
+      "neon": [
+        {
+          "from_line": 0,
+          "act": "mirror_pause",
+          "bg": "#3a3038",
+          "step": "本音と核心"
+        },
+        {
+          "from_line": 1,
+          "act": "glass_passby",
+          "bg": "#423428",
+          "step": "本音と核心"
+        },
+        {
+          "from_line": 2,
+          "act": "cafe_harmony",
+          "bg": "#283830",
+          "step": "本音と核心"
+        },
+        {
+          "from_line": 3,
+          "act": "moon_share",
+          "bg": "#243240",
+          "pill": "静かな誠実さ",
+          "strike": false,
+          "step": "本音と核心"
+        }
+      ],
+      "lines": [
+        "気づいただろうか。",
+        "大人になるほど人を惹きつけるのは、話術ではなく「安心感」である。",
+        "多くを語らなくても、相手を敬うまなざしは必ず伝わるものだ。",
+        "無理に飾らなくていい、あなたの「静かな誠実さ」を大切にしよう。"
+      ]
+    }
+  ],
+  "review": "0/0",
+  "issue": 293
+}

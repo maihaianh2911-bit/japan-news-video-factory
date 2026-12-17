@@ -1,0 +1,272 @@
+{
+  "title": "「平民の娘など認めない」旧華族の猛反対で破談寸前だった美智子さま…父の拒絶を動かした皇太子さまの直談判",
+  "date": "2026-12-19",
+  "stage": "render",
+  "style": "magazine",
+  "kicker": "皇室秘話",
+  "source": "宮内庁公文書（皇室会議記録・昭和33年11月27日）、小泉信三手記、『天皇陛下と美智子さま』ほか",
+  "pace": {
+    "speed": 1.19,
+    "line_pause": 0.1,
+    "scene_pause": 0.18
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/owner-flute-1-long.mp3",
+    "wiki:上皇后美智子",
+    "wiki:明仁",
+    "wiki:小泉信三",
+    "wiki:正田英三郎",
+    "wiki:軽井沢会テニスコート",
+    "wiki:皇室会議",
+    "jps:皇太子明仁親王 御成婚",
+    "web:正田美智子 1958 婚約 記者会見 写真 => archival photograph of Michiko Shoda at the 1958 Imperial engagement announcement",
+    "web:皇太子さま 美智子さま 軽井沢 テニスコート 1957 1958 => archival photograph of Crown Prince Akihito and Michiko Shoda at Karuizawa tennis court",
+    "web:皇太子ご成婚パレード 1959 馬車 沿道 53万人 => archival photograph of the 1959 Imperial wedding horse-drawn carriage parade in Tokyo",
+    "file:stories/media/library/akihito-michiko/1957-tennis-match.jpg",
+    "file:stories/media/library/akihito-michiko/1958-imperial-house-council.jpg",
+    "file:stories/media/library/akihito-michiko/1959-wedding-carriage.jpg",
+    "file:stories/media/library/michiko/1958-engagement-press-conference.jpg",
+    "file:stories/media/library/michiko/1958-shoda-family.jpg",
+    "file:stories/media/library/akihito-michiko/1984-laughing-together.jpg",
+    "file:stories/media/library/michiko/1958-at-home-flower.jpg",
+    "file:stories/media/library/michiko/1958-portrait-standing-vertical.jpg",
+    "file:stories/media/library/akihito-michiko/1958-tennis-bench-color.jpg",
+    "file:stories/media/library/akihito-michiko/1958-tennis-walking-rackets.jpg",
+    "file:stories/media/library/akihito-michiko/2013-tennis-karuizawa-elderly.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.7
+  },
+  "scenes": [
+    {
+      "label": "旧華族の猛反対",
+      "era": "1958年（昭和33年）",
+      "headline": "「平民の娘など認めない」\n伝統の壁と破談の危機",
+      "lines": [
+        {
+          "text": "昭和33年、皇太子さまだった上皇さまがお妃に正田美智子さんを選ばれたとき、旧華族の一部から激しい反対が起こりました。",
+          "say": "昭和さんじゅうさんねん、皇太子さまだったじょうこうさまがおきさきにショーダミチコさんを選ばれたとき、きゅうかぞくの一部から激しい反対が起こりました。"
+        }
+      ],
+      "cut": "fade",
+      "why": "Mở đầu bằng bức ảnh lịch sử tại sân tennis Karuizawa và chân dung bà Shoda Michiko năm 1958 trước làn sóng phản đối dữ dội từ giới cựu quý tộc.",
+      "photo": [
+        {
+          "pick": "14-1",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "2-1",
+          "focus": [
+            0.45,
+            0.3
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "2-5",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "move": "pull-back"
+        }
+      ]
+    },
+    {
+      "label": "正田家の固辞",
+      "era": "父・英三郎氏の苦悩",
+      "headline": "「民間の娘には重すぎる」\n何度も辞退した父の親心",
+      "lines": [
+        {
+          "text": "代々お妃は皇族や華族から選ばれてきたため、「民間からなど前例がない」と厳しい声が上がったのです。",
+          "say": "代々おきさきは皇族や華族から選ばれてきたため、「民間からなど前例がない」と厳しい声が上がったのです。"
+        },
+        {
+          "text": "娘を案じた父・正田英三郎氏も、「民間の娘には荷が重すぎます」と、教育係の小泉信三氏を通じて何度も固辞しました。",
+          "say": "娘を案じた父・ショーダヒデサブロウ氏も、「民間の娘には荷が重すぎます」と、教育係のコイズミシンゾウ氏を通じて何度も固辞しました。"
+        }
+      ],
+      "cut": "fade",
+      "why": "Gia đình ông Shoda Hidesaburo và học giả Koizumi Shinzo trong giai đoạn ông Shoda nhiều lần từ chối lời cầu hôn vì thương con gái.",
+      "photo": [
+        {
+          "pick": "16-1",
+          "focus": [
+            0.5,
+            0.35
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "4-6",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "18-1",
+          "focus": [
+            0.45,
+            0.35
+          ],
+          "move": "pull-back"
+        }
+      ]
+    },
+    {
+      "label": "欧州への旅立ち",
+      "era": "1958年9月〜10月",
+      "headline": "冷却期間として渡欧した\n美智子さまと破談の噂",
+      "lines": [
+        {
+          "text": "その秋、正田家は冷却期間を置くため、美智子さんをヨーロッパへの旅へ送り出します。",
+          "say": "その秋、しょうだけは冷却期間を置くため、ミチコさんをヨーロッパへの旅へ送り出します。"
+        },
+        {
+          "text": "約2か月の不在のあいだに破談寸前とささやかれましたが、皇太子さまのご決意は少しも揺らぎませんでした。",
+          "say": "やくにかげつの不在のあいだに破談寸前とささやかれましたが、皇太子さまのご決意は少しも揺らぎませんでした。"
+        }
+      ],
+      "cut": "dip",
+      "why": "Chuyển cảnh dip sang chân dung trầm tư của Michiko-sama và Hoàng thái tử Akihito khi cuộc hôn nhân tưởng chừng đã tan vỡ.",
+      "photo": [
+        {
+          "pick": "19-1",
+          "focus": [
+            0.5,
+            0.25
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "2-17",
+          "focus": [
+            0.6,
+            0.3
+          ],
+          "move": "pan-left"
+        },
+        {
+          "pick": "15-1",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "move": "pull-back"
+        }
+      ]
+    },
+    {
+      "label": "運命の直談判",
+      "era": "帰国後の直通電話",
+      "headline": "父の拒絶を動かした\n皇太子さまの誠実な直談判",
+      "lines": [
+        {
+          "text": "帰国直後、皇太子さまは自ら電話をかけ、不安を抱く美智子さんに「柳行李ひとつで来てください。私が守ります」と伝えられました。",
+          "say": "帰国直後、皇太子さまは自ら電話をかけ、不安をいだくミチコさんに「やなぎごうりひとつで来てください。私が守ります」と伝えられました。"
+        },
+        {
+          "text": "昭和天皇も「皇太子がそこまで決心しているなら」と後押しされ、誠実な直談判に父・英三郎氏はついに承諾したのです。",
+          "say": "昭和天皇も「皇太子がそこまで決心しているなら」と後押しされ、誠実なじかだんぱんに父・ヒデサブロウ氏はついに承諾したのです。"
+        }
+      ],
+      "cut": "fade",
+      "why": "Khoảnh khắc Hội nghị Hoàng thất nhất trí thông qua lễ đính hôn lịch sử sau cuộc trò chuyện trực tiếp đầy chân thành của Hoàng thái tử.",
+      "photo": [
+        {
+          "pick": "12-1",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "21-1",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "13-1",
+          "focus": [
+            0.5,
+            0.35
+          ],
+          "move": "pull-back"
+        }
+      ]
+    },
+    {
+      "label": "53万人の歓声",
+      "era": "1959年4月10日〜現在",
+      "headline": "2600年の壁を越えて\n国民と歩まれた60年余の道",
+      "lines": [
+        {
+          "text": "こうして昭和34年4月、2600年の歴史で初となる民間出身のお妃が誕生し、馬車パレードは53万人の歓声に包まれました。",
+          "say": "こうして昭和さんじゅうよねん4月、にせんろっぴゃくねんの歴史で初となる民間出身のおきさきが誕生し、馬車パレードはごじゅうさんまんにんの歓声に包まれました。"
+        },
+        {
+          "text": "あの一本の電話から始まったお二人の歩みは、60年以上を経た今も、国民に寄り添う象徴皇室の礎となっています。",
+          "say": "あの一本の電話から始まったおふたりの歩みは、ろくじゅうねん以上を経た今も、国民に寄り添う象徴皇室のいしずえとなっています。"
+        }
+      ],
+      "cut": "fade",
+      "why": "Khép lại bằng đoàn xe ngựa rước dâu giữa biển người 53 vạn dân năm 1959 nối tiếp nụ cười hiền hậu của Thượng hoàng và Thượng hoàng hậu khi về già.",
+      "photo": [
+        {
+          "pick": "11-14",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "11-5",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "17-1",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "22-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pull-back"
+        }
+      ]
+    }
+  ],
+  "review": "16/16",
+  "issue": 283
+}

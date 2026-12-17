@@ -1,0 +1,278 @@
+{
+  "stage": "render",
+  "title": "私の独身時代の貯金カードを持ち出し「稼ぎの少ない嫁の金も俺の小遣いだｗ」と義実家に豪遊させたモラハラ夫の末路",
+  "date": "2026-12-19",
+  "max_seconds": 80,
+  "style": "2ch",
+  "kicker": "2chスカッと",
+  "masthead": "妻の独身貯金で義実家と豪遊した\nモラハラ夫の末路",
+  "keywords": [
+    "独身時代の貯金",
+    "特有財産",
+    "320万円",
+    "利用停止",
+    "愛車売却"
+  ],
+  "cast": {
+    "イッチ": "#1565c0",
+    "夫": "#c62828",
+    "義母": "#6a1b9a",
+    "スレ民": "#546e7a"
+  },
+  "pace": {
+    "speed": 1.24,
+    "line_pause": 0.05,
+    "scene_pause": 0.12
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/fluffing-a-duck.mp3",
+    "file:stories/media/2026-12-19-2ch-otto-partdai-card-gouyuu/s01.jpg",
+    "file:stories/media/2026-12-19-2ch-otto-partdai-card-gouyuu/s02.jpg",
+    "file:stories/media/2026-12-19-2ch-otto-partdai-card-gouyuu/s03.jpg",
+    "file:stories/media/2026-12-19-2ch-otto-partdai-card-gouyuu/s04.jpg",
+    "file:stories/media/2026-12-19-2ch-otto-partdai-card-gouyuu/s05.jpg",
+    "file:stories/media/2026-12-19-2ch-otto-partdai-card-gouyuu/s06.jpg",
+    "file:stories/media/2026-12-19-2ch-otto-partdai-card-gouyuu/s07.jpg",
+    "file:stories/media/2026-12-19-2ch-otto-partdai-card-gouyuu/s08.jpg",
+    "file:stories/media/2026-12-19-2ch-otto-partdai-card-gouyuu/s09.jpg",
+    "file:stories/media/2026-12-19-2ch-otto-partdai-card-gouyuu/s10.jpg",
+    "file:stories/media/2026-12-19-2ch-otto-partdai-card-gouyuu/s11.jpg",
+    "file:stories/media/2026-12-19-2ch-otto-partdai-card-gouyuu/s12.jpg",
+    "file:stories/media/2026-12-19-2ch-otto-partdai-card-gouyuu/s13.jpg",
+    "file:stories/media/2026-12-19-2ch-otto-partdai-card-gouyuu/s14.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.22
+  },
+  "scenes": [
+    {
+      "label": "独身貯金の無断持ち出し",
+      "lines": [
+        {
+          "text": "稼ぎの少ない嫁の金も俺の小遣いだ！母さんと高級旅館で豪遊してくるぞｗ",
+          "who": "夫",
+          "say": "稼ぎの少ないよめのかねも俺の小遣いだ！母さんと高級旅館で豪遊してくるぞ！"
+        },
+        "書斎の金庫に保管していた私の独身時代の銀行カードを、夫が無断で持ち出しました。",
+        {
+          "text": "息子の嫁なら私たちの旅行代くらい出して当然よ！特上懐石を追加で頼んじゃおｗ",
+          "who": "義母",
+          "say": "息子の嫁なら私たちの旅行代くらい出して当然よ！特上懐石を追加で頼んじゃお！"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "2-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in",
+          "line": 0
+        },
+        {
+          "pick": "3-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-right",
+          "line": 1
+        },
+        {
+          "pick": "4-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pull-back",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "label": "悪びれない夫と義母",
+      "lines": [
+        {
+          "text": "夫婦の金は全部俺のものだ！文句を言わずにカードの利用ロックを今すぐ解除しろ！",
+          "who": "夫",
+          "say": "ふうふのかねは全部俺のものだ！文句を言わずにカードの利用ロックを今すぐ解除しろ！"
+        },
+        {
+          "text": "結婚前の貯金は夫婦共有じゃなくて特有財産だぞ！勝手に使ったら完全アウトじゃん…",
+          "who": "スレ民"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "5-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-left",
+          "line": 0
+        },
+        {
+          "pick": "6-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "label": "特有財産とカード停止の大逆転",
+      "lines": [
+        {
+          "text": "その口座は結婚前の特有財産なので、銀行に不正持ち出しで利用停止を届けました！",
+          "who": "イッチ",
+          "strong": true
+        },
+        {
+          "text": "えっ！？旅館のお会計80万円が払えないじゃない！今すぐ現金を振り込みなさいよ！",
+          "who": "義母"
+        },
+        {
+          "text": "過去に使われた320万円も、履歴と証拠を揃えて弁護士から一括請求します！",
+          "who": "イッチ",
+          "strong": true
+        },
+        {
+          "text": "払えないなら、あなたご自慢の高級外車を売って全額耳を揃えて返してもらいますね。",
+          "who": "イッチ"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "7-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-right",
+          "line": 0
+        },
+        {
+          "pick": "8-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pull-back",
+          "line": 1
+        },
+        {
+          "pick": "9-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-left",
+          "line": 2
+        },
+        {
+          "pick": "10-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in",
+          "line": 3
+        }
+      ]
+    },
+    {
+      "label": "愛車売却と離婚の現実",
+      "lines": [
+        {
+          "text": "冗談だろ！？あの車だけは勘弁してくれ！もう二度と手を出さないから許してくれ！",
+          "who": "夫"
+        },
+        {
+          "text": "ちょっと息子！旅館の支配人が警察を呼ぶって怒ってるわよ！早く何とかしなさい！",
+          "who": "義母",
+          "say": "ちょっと息子！旅館の支配人が警察を呼ぶって怒ってるわよ！早くなんとかしなさい！"
+        },
+        {
+          "text": "査定業者と離婚届はすでに手配済みです。旅館の支払いも親子2人でどうぞ。",
+          "who": "イッチ"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "11-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-right",
+          "line": 0
+        },
+        {
+          "pick": "12-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pull-back",
+          "line": 1
+        },
+        {
+          "pick": "13-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-left",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "label": "2ヶ月後の末路",
+      "lines": [
+        {
+          "text": "2ヶ月後、愛車を売って320万円を返した元夫は義母と毎日揉めているそうです。",
+          "say": "2かげつご、愛車を売って320万円を返したもとおっとは義母と毎日揉めているそうです。"
+        },
+        {
+          "text": "全額を取り戻した私は日当たりの良い新居へ移り、気楽な一人暮らしを満喫しています。",
+          "say": "全額を取り戻した私は日当たりの良い新居へ移り、気楽なひとりぐらしを満喫しています。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "14-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "push-in",
+          "line": 0
+        },
+        {
+          "pick": "15-1",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-right",
+          "line": 1
+        }
+      ]
+    }
+  ],
+  "review": "14/14",
+  "issue": 292
+}

@@ -1,0 +1,277 @@
+{
+  "stage": "render",
+  "title": "もし地球の「磁場」が突然消えたら…東京の夜空にオーロラが輝く直後、人工衛星も電力網も焼き切れる太陽風の恐怖",
+  "date": "2026-12-19",
+  "style": "kagaku",
+  "kicker": "宇宙と地球の謎",
+  "keywords": [
+    "磁場",
+    "オーロラ",
+    "秒速400キロ",
+    "人工衛星",
+    "大停電",
+    "火星",
+    "2900キロ"
+  ],
+  "pace": {
+    "speed": 1.23,
+    "line_pause": 0.06,
+    "scene_pause": 0.14
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3",
+    "file:stories/media/2026-12-19-jiba-shoumetsu-aurora-tokyo/sim_01.mp4",
+    "file:stories/media/2026-12-19-jiba-shoumetsu-aurora-tokyo/sim_02.mp4",
+    "file:stories/media/2026-12-19-jiba-shoumetsu-aurora-tokyo/sim_03.mp4",
+    "file:stories/media/2026-12-19-jiba-shoumetsu-aurora-tokyo/sim_04.mp4",
+    "file:stories/media/2026-12-19-jiba-shoumetsu-aurora-tokyo/sim_05.mp4",
+    "file:stories/media/2026-12-19-jiba-shoumetsu-aurora-tokyo/sim_06.mp4",
+    "video:nasa:Earth magnetosphere solar wind",
+    "video:nasa:aurora from ISS night",
+    "video:nasa:coronal mass ejection SDO",
+    "video:wiki:Aurora",
+    "nasa:Earth magnetic field magnetosphere",
+    "nasa:Aurora ISS city lights",
+    "nasa:Mars atmosphere MAVEN solar wind",
+    "wiki:東京タワー",
+    "wiki:オーロラ",
+    "wiki:ひまわり (気象衛星)",
+    "wiki:地球の核"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.28
+  },
+  "scenes": [
+    {
+      "label": "東京の夜空にオーロラ",
+      "value": "磁場バリア完全消失",
+      "headline": "東京の夜空が光り文明を焼く太陽風が直撃",
+      "evidence": "地球磁気圏の消滅｜宇宙の放射線と太陽風を防ぐ見えない盾がゼロに",
+      "why": "0.0sは地球を包む青い磁力線バリアが消え東京タワーの夜空に赤と緑のオーロラが爆発的に広がるsim_01.mp4で掴み、ISS撮影のオーロラ軌道動画へ繋ぐ",
+      "lines": [
+        {
+          "text": "もし地球の磁場が突然消えたら、その夜、東京の空に巨大なオーロラが輝きます。",
+          "quote": true
+        },
+        "磁石の方角が狂うだけと思いがちですが、実は宇宙の放射線から地球を丸ごと守っていた見えないバリアが消滅するからです。"
+      ],
+      "photo": [
+        {
+          "pick": "11-4",
+          "start": 0.3,
+          "seconds": 3.6,
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "3-1",
+          "move": "hold"
+        },
+        {
+          "pick": "10-6",
+          "start": 20.0,
+          "seconds": 3.4,
+          "focus": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "label": "秒速400kmの太陽風",
+      "value": "秒速400kmの直撃",
+      "headline": "気象衛星もGPSも次々と焼き切れて沈黙",
+      "evidence": "太陽風の速度：約400km/秒｜高度3万6000kmの衛星網が瞬時に麻痺",
+      "cut": "fade",
+      "why": "NASA太陽フレア放出動画から、秒速400kmの太陽風がむき出しの地球を直撃するsim_02.mp4、高度3万6000kmのひまわりやGPS衛星がショートするsim_03.mp4へ展開",
+      "lines": [
+        {
+          "text": "バリアを失った地球には秒速400キロの太陽風が直接叩きつけられ、東京タワーの真上でも大気が激しく発光します。",
+          "say": "バリアを失った地球にはびょうそくよんひゃっキロのたいようふうが直接叩きつけられ、東京タワーのまうえでも大気が激しく発光します。"
+        },
+        {
+          "text": "その直後、高度3万6000キロを飛ぶ気象衛星ひまわりやGPS衛星の回路が次々と焼き切れ、スマホも飛行機のナビも一斉に止まります。",
+          "say": "その直後、こうどさんまんろくせんキロを飛ぶ気象衛星ひまわりやジーピーエス衛星の回路が次々と焼き切れ、スマホも飛行機のナビも一斉に止まります。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "4-1",
+          "move": "hold"
+        },
+        {
+          "pick": "10-4",
+          "start": 25.5,
+          "seconds": 3.4,
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "12-4",
+          "focus": [
+            0.6,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "10-2",
+          "start": 2.0,
+          "seconds": 3.2,
+          "focus": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "label": "首都圏の電力網が崩壊",
+      "value": "電力網が焼き切れる",
+      "headline": "誘導電流で変電所がパンクし渡り鳥も迷走",
+      "evidence": "地磁気誘導電流が送電網を破壊｜磁気コンパスを使う生物も方向喪失",
+      "cut": "fade",
+      "why": "首都圏の送電線に過電流が走り大停電へ落ちるsim_04.mp4から、夜間衛星写真、地球規模の磁気嵐NASA図解へ繋ぐ",
+      "lines": [
+        "さらに地上では送電線に異常な電流が流れ込んで変電所が焼き切れ、東京を含む世界中の大都市が真っ暗な大停電に陥ります。",
+        "水道や病院の電源まで止まって都市機能は完全にストップし、修理だけで何年もかかる壊滅的な被害が広がります。",
+        "地球の磁気を頼りに旅をしていた渡り鳥やウミガメ、クジラたちも一斉に方向感覚を失って海や空で迷子になってしまいます。"
+      ],
+      "photo": [
+        {
+          "pick": "5-1",
+          "move": "hold"
+        },
+        {
+          "pick": "8-5",
+          "start": 0.5,
+          "seconds": 3.4,
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "10-5",
+          "start": 18.0,
+          "seconds": 3.4,
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "16-9",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "8-6",
+          "start": 0.5,
+          "seconds": 3.2,
+          "focus": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "label": "火星のように空気消失",
+      "value": "大気が宇宙へ流出",
+      "headline": "オゾン層が壊れ地球が火星のような死の惑星へ",
+      "evidence": "約40億年前の火星と同じ運命｜太陽風が大気と海を宇宙へ剥ぎ取る",
+      "cut": "fade",
+      "why": "太陽風が大気とオゾン層を宇宙へ剥ぎ取っていくsim_05.mp4から、かつて磁場を失い大気を奪われた赤い火星のNASA MAVEN画像へ畳みかける",
+      "lines": [
+        "幻想的なオーロラに見えますが、本当の悪夢はここからです。",
+        "太陽風がオゾン層を破壊して強烈な紫外線が地上に降り注ぐうえ、長い年月をかけて空気と海まで宇宙へ吹き飛ばされ、地球は今の火星のように乾ききってしまうのです。"
+      ],
+      "photo": [
+        {
+          "pick": "6-1",
+          "move": "hold"
+        },
+        {
+          "pick": "16-7",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pan-right"
+        },
+        {
+          "pick": "16-13",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "pull-back"
+        },
+        {
+          "pick": "10-3",
+          "start": 30.0,
+          "seconds": 3.2,
+          "focus": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "label": "地下2900kmの鉄の海",
+      "value": "地下2900kmの盾",
+      "headline": "足元で渦巻く溶けた鉄の海が地球を守り続ける",
+      "evidence": "地球の外核（深さ約2900km）：液体鉄の対流が巨大な磁場を発電",
+      "cut": "fade",
+      "why": "地下2900kmの外核でドロドロに溶けた鉄が渦を巻いて磁場を発電するsim_06.mp4から、磁気圏に守られた青い地球のNASA実写で締める",
+      "lines": [
+        {
+          "text": "ちなみにこの命のバリアを毎日休まず作っているのは、私たちの足元2900キロの地下で渦を巻いているドロドロに溶けた鉄の海なのです。",
+          "say": "ちなみにこの命のバリアを毎日休まず作っているのは、私たちの足元にせんきゅうひゃっキロの地下で渦を巻いているドロドロに溶けた鉄の海なのです。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "7-1",
+          "move": "hold"
+        },
+        {
+          "pick": "16-6",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "move": "push-in"
+        },
+        {
+          "pick": "11-5",
+          "start": 20.0,
+          "seconds": 4.0,
+          "focus": [
+            0.5,
+            0.6
+          ]
+        }
+      ]
+    }
+  ],
+  "review": "19/19",
+  "issue": 284
+}

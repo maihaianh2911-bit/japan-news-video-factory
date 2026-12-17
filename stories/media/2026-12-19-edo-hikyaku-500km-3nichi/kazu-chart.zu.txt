@@ -1,0 +1,18 @@
+{
+  "kind": "kazu",
+  "seconds": 4.5,
+  "rows": [
+    {
+      "label": "東海道五十三次の中継宿場",
+      "count": 53,
+      "text": "53宿場",
+      "icon": "person",
+      "colour": "#dcb86c"
+    },
+    {
+      "label": "旅人の徒歩14日 → 最速飛脚",
+      "count": 3,
+      "text": "最短3日"
+    }
+  ]
+}
