@@ -919,23 +919,25 @@ def view(image, height, zoom, x, y):
     scale = max(W / iw, height / ih) * zoom
     cw, ch = min(float(iw), W / scale), min(float(ih), height / scale)
     left, top = max(0.0, (iw - cw) * clamp(x, 0, 1)), max(0.0, (ih - ch) * clamp(y, 0, 1))
-    try:
-        import cv2
-        import numpy as np
-        arr = image.info.get("_np_rgb")
-        if arr is None or arr.shape[:2] != (ih, iw):
-            arr = np.asarray(image.convert("RGB"))
-            image.info["_np_rgb"] = arr
-        sx = cw / W
-        sy = ch / height
-        mat = np.array([[sx, 0.0, left + 0.5 * sx - 0.5],
-                        [0.0, sy, top + 0.5 * sy - 0.5]], dtype=np.float32)
-        warped = cv2.warpAffine(arr, mat, (W, height),
-                                flags=cv2.INTER_CUBIC | cv2.WARP_INVERSE_MAP,
-                                borderMode=cv2.BORDER_REFLECT_101)
-        return Image.fromarray(warped)
-    except Exception:
-        return image.resize((W, height), Image.Resampling.BICUBIC, box=(left, top, left + cw, top + ch))
+    if image.mode == "RGB":
+        try:
+            import cv2
+            import numpy as np
+            arr = image.info.get("_np_rgb")
+            if arr is None or arr.shape[:2] != (ih, iw):
+                arr = np.asarray(image)
+                image.info["_np_rgb"] = arr
+            sx = cw / W
+            sy = ch / height
+            mat = np.array([[sx, 0.0, left + 0.5 * sx - 0.5],
+                            [0.0, sy, top + 0.5 * sy - 0.5]], dtype=np.float32)
+            warped = cv2.warpAffine(arr, mat, (W, height),
+                                    flags=cv2.INTER_CUBIC | cv2.WARP_INVERSE_MAP,
+                                    borderMode=cv2.BORDER_REFLECT_101)
+            return Image.fromarray(warped)
+        except Exception:
+            pass
+    return image.resize((W, height), Image.Resampling.BICUBIC, box=(left, top, left + cw, top + ch))
 
 
 def pan_plan(size, across, along, centre, seconds, gentle=False):
