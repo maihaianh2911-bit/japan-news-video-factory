@@ -67,7 +67,7 @@ class Footage:
         if seconds >= 2.2:
             probe = subprocess.run(
                 ["ffmpeg", "-hide_banner", "-nostats", "-ss", f"{start:.2f}", "-t", f"{seconds:.2f}",
-                 "-i", str(source), "-vf", "scale=160:-2,scdet=threshold=24", "-an", "-f", "null", "-"],
+                 "-i", str(source), "-vf", "scale=160:-2,scdet=threshold=14", "-an", "-f", "null", "-"],
                 capture_output=True, text=True, timeout=30,
             )
             if probe.returncode == 0 and "lavfi.scd.time:" in probe.stderr:
@@ -79,7 +79,7 @@ class Footage:
                 if cuts:
                     edges = [0.0, *cuts, float(seconds)]
                     best_a, best_b = max(zip(edges, edges[1:]), key=lambda pair: pair[1] - pair[0])
-                    if best_b - best_a >= max(1.8, seconds * 0.78):
+                    if best_b - best_a >= 1.8:
                         pad_a = 0.04 if best_a > 0.0 else 0.0
                         pad_b = 0.04 if best_b < seconds else 0.0
                         start = start + best_a + pad_a
