@@ -1,0 +1,260 @@
+{
+  "demo": false,
+  "duration_seconds": 64.97,
+  "release": {
+    "url": "",
+    "published": "2026-12-23",
+    "publisher": "",
+    "title": "退職金が振り込まれた翌日に銀行から届く「特別金利年5％」の甘い罠…窓口が絶対に言わない手数料のカラクリ"
+  },
+  "photos": [
+    {
+      "page": "local:img:k05_01_phone_ringing_morning.jpg",
+      "title": "k05_01_phone_ringing_morning.jpg",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:k05_02_bank_branch_alert_screen.jpg",
+      "title": "k05_02_bank_branch_alert_screen.jpg",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:k05_03_vip_booth_smiling_clerk.jpg",
+      "title": "k05_03_vip_booth_smiling_clerk.jpg",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:k05_04_golden_illusion_dream.jpg",
+      "title": "k05_04_golden_illusion_dream.jpg",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:k05_05_magnifying_tiny_fineprint.jpg",
+      "title": "k05_05_magnifying_tiny_fineprint.jpg",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:k05_06_shrinking_coin_reality.jpg",
+      "title": "k05_06_shrinking_coin_reality.jpg",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:k05_07_bundled_investment_trap.jpg",
+      "title": "k05_07_bundled_investment_trap.jpg",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:k05_08_upfront_fee_vacuum.jpg",
+      "title": "k05_08_upfront_fee_vacuum.jpg",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:k05_09_annual_fee_drip_rain.jpg",
+      "title": "k05_09_annual_fee_drip_rain.jpg",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:k05_10_bait_and_hook_metaphor.jpg",
+      "title": "k05_10_bait_and_hook_metaphor.jpg",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:k05_11_clerk_quota_shadow.jpg",
+      "title": "k05_11_clerk_quota_shadow.jpg",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:k05_12_calm_retiree_tea_shield.jpg",
+      "title": "k05_12_calm_retiree_tea_shield.jpg",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm",
+    "page": "local:music:1",
+    "creator": "Local",
+    "license": "CC0"
+  },
+  "scenes": [
+    {
+      "label": "翌日に届くお祝いの電話",
+      "headline": "",
+      "lines": [
+        "退職金が振り込まれた翌日、なぜ銀行から必ず「お祝いの電話」がかかってくるのか。",
+        "偶然ではありません。口座に大金が入った瞬間、支店の営業端末に通知が飛ぶからです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:img:k05_01_phone_ringing_morning.jpg",
+      "image_urls": [
+        "local:img:k05_01_phone_ringing_morning.jpg",
+        "local:img:k05_02_bank_branch_alert_screen.jpg"
+      ]
+    },
+    {
+      "label": "特別金利年5％の錯覚",
+      "headline": "",
+      "lines": [
+        "窓口で必ず勧められるのが、「退職金専用・特別金利年5％」という華やかなプラン。",
+        "2000万円なら1年で100万円増える。そう錯覚させるのが最初の仕掛けです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "窓口で必ず勧められるのが、「たいしょくきんせんよう・とくべつきんりねんごパーセント」という華やかなプラン。",
+        "にせんまんえんならいちねんでひゃくまんえん増える。そう錯覚させるのが最初の仕掛けです。"
+      ],
+      "cut": "slide",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:img:k05_03_vip_booth_smiling_clerk.jpg",
+      "image_urls": [
+        "local:img:k05_03_vip_booth_smiling_clerk.jpg",
+        "local:img:k05_04_golden_illusion_dream.jpg"
+      ]
+    },
+    {
+      "label": "たった3か月の注意書き",
+      "headline": "",
+      "lines": [
+        "小さな注意書きを見ると、年5％がつくのは「最初のたった3か月だけ」。",
+        "3か月分に割られるため、実際にもらえる利息は税引き後で数万円に縮みます。",
+        "しかも条件は「金額の半分で、銀行指定の投資信託をセットで買うこと」です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "小さな注意書きを見ると、ねんごパーセントがつくのは「最初のたったさんかげつだけ」。",
+        "さんかげつぶんに割られるため、実際にもらえるりそくは税引き後ですうまんえんに縮みます。",
+        "しかも条件は「金額の半分で、銀行指定の投資信託をセットで買うこと」です。"
+      ],
+      "cut": "dip",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:img:k05_05_magnifying_tiny_fineprint.jpg",
+      "image_urls": [
+        "local:img:k05_05_magnifying_tiny_fineprint.jpg",
+        "local:img:k05_06_shrinking_coin_reality.jpg",
+        "local:img:k05_07_bundled_investment_trap.jpg"
+      ]
+    },
+    {
+      "label": "初日に消える手数料",
+      "headline": "",
+      "lines": [
+        "1000万円分を買った瞬間、購入手数料3％だけで「30万円」が銀行へ消えます。",
+        "さらに毎年2％近い信託報酬が、値下がりした年でも資産から自動で引かれ続けます。",
+        "数万円の利息をエサに、初日から数十万円の手数料を確定で抜かれる仕組みです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "いっせんまんえんぶんを買った瞬間、こうにゅうてすうりょうさんパーセントだけで「さんじゅうまんえん」が銀行へ消えます。",
+        "さらにまいとしにパーセント近いしんたくほうしゅうが、値下がりした年でも資産から自動で引かれ続けます。",
+        "数万円の利息をエサに、初日から数十万円の手数料を確定で抜かれる仕組みです。"
+      ],
+      "cut": "flash",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:img:k05_08_upfront_fee_vacuum.jpg",
+      "image_urls": [
+        "local:img:k05_08_upfront_fee_vacuum.jpg",
+        "local:img:k05_09_annual_fee_drip_rain.jpg",
+        "local:img:k05_10_bait_and_hook_metaphor.jpg"
+      ]
+    },
+    {
+      "label": "資産を守る3か月の鉄則",
+      "headline": "",
+      "lines": [
+        "銀行の窓口にいるのは資産の相談役ではなく、手数料ノルマを背負った「販売員」。",
+        "退職金が入ったら最低3か月、どこから電話が来ても「一切動かさない」のが鉄則です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "銀行の窓口にいるのは資産の相談役ではなく、手数料ノルマを背負った「販売員」。",
+        "退職金が入ったらさいていさんかげつ、どこから電話が来ても「いっさい動かさない」のが鉄則です。"
+      ],
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:img:k05_11_clerk_quota_shadow.jpg",
+      "image_urls": [
+        "local:img:k05_11_clerk_quota_shadow.jpg",
+        "local:img:k05_12_calm_retiree_tea_shield.jpg"
+      ]
+    }
+  ]
+}

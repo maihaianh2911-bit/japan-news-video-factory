@@ -1,0 +1,20 @@
+写真 / Ảnh
+- shot_01_showa_hallway.mp4 — Cinema v3.0, CC0 — local:vfx:shot_01_showa_hallway.mp4
+- shot_02_showa_livingroom.mp4 — Cinema v3.0, CC0 — local:vfx:shot_02_showa_livingroom.mp4
+- shot_03_showa_dialing.mp4 — Cinema v3.0, CC0 — local:vfx:shot_03_showa_dialing.mp4
+- W49 - Rotary dial telephone in black - case opened - upper part - rotary dial mechanics-9177.jpg — Raimond Spekking, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:W49_-_Rotary_dial_telephone_in_black_-_case_opened_-_upper_part_-_rotary_dial_mechanics-9177.jpg
+- shot_04_showa_boy.mp4 — Cinema v3.0, CC0 — local:vfx:shot_04_showa_boy.mp4
+- Kurodenwa.JPG — Tomomarusan, CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — https://commons.wikimedia.org/wiki/File:Kurodenwa.JPG
+- shot_05_showa_father.mp4 — Cinema v3.0, CC0 — local:vfx:shot_05_showa_father.mp4
+- shot_06_showa_orgel.mp4 — Cinema v3.0, CC0 — local:vfx:shot_06_showa_orgel.mp4
+- shot_07_showa_winter_breath.mp4 — Cinema v3.0, CC0 — local:vfx:shot_07_showa_winter_breath.mp4
+- shot_08_showa_cord.mp4 — Cinema v3.0, CC0 — local:vfx:shot_08_showa_cord.mp4
+- Ericsson bakelittelefon 1931.jpg — Holger Ellgaard, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Ericsson_bakelittelefon_1931.jpg
+- shot_09_showa_phonebook.mp4 — Cinema v3.0, CC0 — local:vfx:shot_09_showa_phonebook.mp4
+- shot_10_showa_girl.mp4 — Cinema v3.0, CC0 — local:vfx:shot_10_showa_girl.mp4
+- Old-fashioned telephone (2147350197).jpg — pelican, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — https://commons.wikimedia.org/wiki/File:Old-fashioned_telephone_(2147350197).jpg
+
+音楽 / Nhạc nền
+- bach-prelude-c-warm — Local, CC0 — local:music:1
+
+VOICEVOX:青山龍星
