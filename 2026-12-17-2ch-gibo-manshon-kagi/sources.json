@@ -1,0 +1,355 @@
+{
+  "demo": false,
+  "duration_seconds": 68.31,
+  "release": {
+    "url": "",
+    "published": "2026-12-17",
+    "publisher": "",
+    "title": "新築マンションに勝手な合鍵で押し寄せ「長男が買った家は私たちの老後ハウスよｗ」と居座る義母と義姉の末路"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "s01.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s02.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s03.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s04.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s05.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s06.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s07.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s08.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s09.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s10.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s11.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s12.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s13.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s14.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星、VOICEVOX:四国めたん、VOICEVOX:玄野武宏、VOICEVOX:剣崎雌雄、VOICEVOX:No.7",
+  "music": {
+    "title": "fluffing-a-duck.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "合鍵で無断侵入",
+      "headline": "",
+      "lines": [
+        "長男が7000万円で買った新築は私たちの老後ハウスよ！嫌なら嫁のあんたが出ていきなさい！",
+        "仕事から帰ると、無断で合鍵を作った義母と出戻りの義姉が寝室に荷物を運び込んでいました。",
+        "今日から広い主寝室は私の部屋ね！嫁ちゃんは毎日3食きっちり作りなさいよｗ"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "長男が7000万円で買った新築は私たちの老後ハウスよ！嫌なら嫁のあんたが出ていきなさい！",
+        "仕事から帰ると、無断であいかぎを作った義母とでもどりのぎしが寝室に荷物を運び込んでいました。",
+        "今日から広いしゅしんしつは私の部屋ね！嫁ちゃんは毎日さんしょくきっちり作りなさいよ！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [
+        [
+          "義母",
+          null,
+          null,
+          "",
+          false
+        ],
+        null,
+        [
+          "義姉",
+          null,
+          null,
+          "",
+          false
+        ]
+      ],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "夫の見栄と裏切り",
+      "headline": "",
+      "lines": [
+        "母さんたちに俺が買ったって見栄を張ったんだ。家族なんだから黙って同居しろよ！",
+        "勝手に合鍵で侵入して居座るとか不法侵入じゃん！しかも夫の嘘とか地獄すぎる…"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [
+        [
+          "夫",
+          null,
+          null,
+          "",
+          false
+        ],
+        [
+          "スレ民",
+          null,
+          null,
+          "",
+          false
+        ]
+      ],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "社宅契約の大逆転",
+      "headline": "",
+      "lines": [
+        "どうぞごゆっくり！ただしこの部屋、夫の購入物件ではなく私の会社の役員社宅ですけどね！",
+        "えっ！？7000万円で買ったんじゃないの！？じゃあ来月から誰が家賃を払うのよ！？",
+        "私は来週から札幌支社へ栄転するので、この社宅は今月末で解約手続きを済ませました！",
+        "無断の合鍵による鍵交換と原状回復費85万円は、管理会社から3人へ請求されます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [
+        [
+          "イッチ",
+          null,
+          null,
+          "",
+          true
+        ],
+        [
+          "義母",
+          null,
+          null,
+          "",
+          false
+        ],
+        [
+          "イッチ",
+          null,
+          null,
+          "",
+          true
+        ],
+        [
+          "イッチ",
+          null,
+          null,
+          "",
+          false
+        ]
+      ],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "3人の崩壊",
+      "headline": "",
+      "lines": [
+        "待ってくれ！俺の給料じゃ都内の家賃も85万円も払えない！見栄を張って悪かった！",
+        "あんた嘘つきだったの！？もうアパートは解約しちゃったのにどうしてくれるのよ！",
+        "離婚届は弁護士に預けました。これからは仲良く親子3人で暮らしてくださいね。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [
+        [
+          "夫",
+          null,
+          null,
+          "",
+          false
+        ],
+        [
+          "義姉",
+          null,
+          null,
+          "",
+          false
+        ],
+        [
+          "イッチ",
+          null,
+          null,
+          "",
+          false
+        ]
+      ],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "2ヶ月後の末路",
+      "headline": "",
+      "lines": [
+        "2ヶ月後、狭い部屋へ移った元夫たちは毎日お金のことで揉めているそうです。",
+        "一方の私は、雪景色のきれいな札幌の新居で穏やかな毎日を満喫しています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "2かげつご、狭い部屋へ移ったもとおっとたちは毎日お金のことで揉めているそうです。",
+        "一方の私は、雪景色のきれいな札幌の新居で穏やかな毎日を満喫しています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    }
+  ]
+}

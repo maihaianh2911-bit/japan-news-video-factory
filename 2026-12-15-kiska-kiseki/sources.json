@@ -1,0 +1,239 @@
+{
+  "demo": false,
+  "duration_seconds": 71.11,
+  "release": {
+    "url": "",
+    "published": "2026-12-15",
+    "publisher": "",
+    "title": "5200人を1人も死なせずに救出した太平洋戦争の奇跡「キスカ島撤退作戦」と木村昌福の決断"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Masatomi_Kimura.jpg",
+      "title": "Masatomi Kimura.jpg",
+      "creator": "Yamatonadesiko1942",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "chizu-kiska-tettai.mp4",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Abukuma-19411207-1.jpg",
+      "title": "Abukuma-19411207-1.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Abukuma_cl1941.jpg",
+      "title": "Abukuma cl1941.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:IJN_6th_division_of_destroyers_Fubuki-class_type-III_or_Akatsuki-class.jpg",
+      "title": "IJN 6th division of destroyers Fubuki-class type-III or Akatsuki-class.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Burning_Japanese_ships_at_Kiska_c1943.jpg",
+      "title": "Burning Japanese ships at Kiska c1943.jpg",
+      "creator": "USAF",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hibiki_II.jpg",
+      "title": "Hibiki II.jpg",
+      "creator": "Shizuo Fukui",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:NH_96184_HIBIKI_(Japanese_DD,_1932).jpg",
+      "title": "NH 96184 HIBIKI (Japanese DD, 1932).jpg",
+      "creator": "Presumed official US Navy photographer",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Troops_marching_up_beach_during_loading_for_Kiska_operation,_13_August_1943_(80-G-475421).jpg",
+      "title": "Troops marching up beach during loading for Kiska operation, 13 August 1943 (80-G-475421).jpg",
+      "creator": "Lt. Horace Bristol, USNR, Steichen photographic unit",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Allied_Landing_on_Kiska_Island,_Aleutian_Islands,_Alaska,_August_15,_1943_(22228539173).jpg",
+      "title": "Allied Landing on Kiska Island, Aleutian Islands, Alaska, August 15, 1943 (22228539173).jpg",
+      "creator": "National Museum of the U.S. Navy",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "孤立無援",
+      "headline": "アメリカ大艦隊に包囲された5200人を\n死者ゼロで救った奇跡の作戦",
+      "lines": [
+        "昭和18年、アメリカ軍の大艦隊に完全包囲された絶海の孤島から、およそ5200人の日本兵を1人も死なせずに救い出した奇跡の撤退作戦がありました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "昭和18年、アメリカ軍の大艦隊に完全包囲された絶海の孤島から、およそ5200にんの日本兵を1人も死なせずに救い出した奇跡の撤退作戦がありました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "1943年5月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Masatomi_Kimura.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Masatomi_Kimura.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "引き返す勇気",
+      "headline": "「帰れば、また来られる」\n木村昌福が下した撤退の決断",
+      "lines": [
+        "隣の島が全滅し、北太平洋のキスカ島に取り残された守備隊を救うため、指揮官の木村昌福少将は濃い霧に紛れて艦隊を出撃させます。",
+        "しかし一度目の突入直前、頼みの霧が晴れると、突撃を叫ぶ部下を抑えて木村は「帰れば、また来られるからな」と冷静に引き返しました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "隣の島が全滅し、北太平洋のキスカとうに取り残された守備隊を救うため、指揮官のきむらまさとみ少将は濃い霧に紛れて艦隊を出撃させます。",
+        "しかし一度目の突入直前、頼みの霧が晴れると、突撃を叫ぶ部下を抑えて木村は「帰れば、また来られるからな」と冷静に引き返しました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "1943年7月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Abukuma-19411207-1.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Abukuma-19411207-1.jpg",
+        "https://commons.wikimedia.org/wiki/File:Abukuma_cl1941.jpg"
+      ]
+    },
+    {
+      "label": "濃霧の湾内",
+      "headline": "アメリカ艦隊が離れた隙を突き\n濃霧のキスカ湾へ再突入",
+      "lines": [
+        "批判を浴びながらも再び濃い霧が出る日を待ち続けた7月29日、ついに最大の好機が訪れます。",
+        "アメリカ艦隊がレーダーの誤作動で弾を撃ち尽くし、補給のため一時的に島を離れたわずかな隙に、日本の駆逐艦などが霧のキスカ湾へ滑り込みました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "批判を浴びながらも再び濃い霧が出る日を待ち続けた7月29日、ついに最大の好機が訪れます。",
+        "アメリカ艦隊がレーダーのごさどうで弾を撃ち尽くし、補給のため一時的に島を離れたわずかな隙に、日本の駆逐艦などが霧のキスカわんへ滑り込みました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "1943年7月29日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:IJN_6th_division_of_destroyers_Fubuki-class_type-III_or_Akatsuki-class.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:IJN_6th_division_of_destroyers_Fubuki-class_type-III_or_Akatsuki-class.jpg",
+        "https://commons.wikimedia.org/wiki/File:Burning_Japanese_ships_at_Kiska_c1943.jpg"
+      ]
+    },
+    {
+      "label": "わずか55分",
+      "headline": "小銃をすべて海へ捨てさせ\nわずか55分で5183人を収容",
+      "lines": [
+        "一秒でも早く全員を乗せるため、当時は命より重いと言われた小銃すら迷わず海へ捨てさせ、戦友の遺骨だけを抱えて次々と乗艦させます。",
+        "投錨からわずか55分、5183人の将兵を誰一人欠けることなく船に乗せ、艦隊は霧の彼方へと姿を消しました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "一秒でも早く全員を乗せるため、当時は命より重いと言われた小銃すら迷わず海へ捨てさせ、戦友の遺骨だけを抱えて次々と乗艦させます。",
+        "とうびょうからわずか55分、5183にんの将兵を誰一人欠けることなく船に乗せ、艦隊は霧の彼方へと姿を消しました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "わずか55分",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Hibiki_II.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Hibiki_II.jpg",
+        "https://commons.wikimedia.org/wiki/File:NH_96184_HIBIKI_(Japanese_DD,_1932).jpg"
+      ]
+    },
+    {
+      "label": "無人島上陸",
+      "headline": "17日後、3万4000人の連合軍が\n見たのは「誰もいない無人島」",
+      "lines": [
+        "撤退に気づかないまま17日後、3万4000人のアメリカ・カナダ連合軍が猛烈な砲撃の末に上陸した島には、数匹の犬しか残っていませんでした。",
+        "面子よりも兵士の命を最優先にした木村昌福の決断は、今も世界の戦史に「奇跡の作戦」として刻まれています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "撤退に気づかないまま17日後、3まん4000にんのアメリカ・カナダ連合軍が猛烈な砲撃の末に上陸した島には、数匹の犬しか残っていませんでした。",
+        "めんつよりも兵士の命を最優先にしたきむらまさとみの決断は、今も世界の戦史に「奇跡の作戦」として刻まれています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "1943年8月15日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Troops_marching_up_beach_during_loading_for_Kiska_operation,_13_August_1943_(80-G-475421).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Troops_marching_up_beach_during_loading_for_Kiska_operation,_13_August_1943_(80-G-475421).jpg",
+        "https://commons.wikimedia.org/wiki/File:Allied_Landing_on_Kiska_Island,_Aleutian_Islands,_Alaska,_August_15,_1943_(22228539173).jpg"
+      ]
+    }
+  ]
+}

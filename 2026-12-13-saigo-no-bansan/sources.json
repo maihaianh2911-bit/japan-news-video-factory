@@ -1,0 +1,547 @@
+{
+  "demo": false,
+  "duration_seconds": 86.55,
+  "release": {
+    "url": "",
+    "published": "2026-12-13",
+    "publisher": "",
+    "title": "ダ・ヴィンチ「最後の晩餐」から、イエスの足が消えた理由"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "01-zentai.mp4",
+      "creator": "レオナルド・ダ・ヴィンチ「最後の晩餐」1495–1498年（サンタ・マリア・デッレ・グラツィエ修道院, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "02-ashimoto-b.mp4",
+      "creator": "レオナルド・ダ・ヴィンチ「最後の晩餐」1495–1498年（サンタ・マリア・デッレ・グラツィエ修道院, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "03-leonardo.mp4",
+      "creator": "レオナルド・ダ・ヴィンチ「自画像とされる素描」（トリノ王立図書館, パブリックドメイン, Wikimedia Commons）を額に入れてコードで合成",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "04-shokudo.mp4",
+      "creator": "サンタ・マリア・デッレ・グラツィエ修道院の食堂（撮影: Joyofmuseums, CC BY-SA 4.0, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "05-iesu.mp4",
+      "creator": "レオナルド・ダ・ヴィンチ「最後の晩餐」1495–1498年（サンタ・マリア・デッレ・グラツィエ修道院, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "06-hanno.mp4",
+      "creator": "レオナルド・ダ・ヴィンチ「最後の晩餐」1495–1498年（サンタ・マリア・デッレ・グラツィエ修道院, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "07-hidari.mp4",
+      "creator": "レオナルド・ダ・ヴィンチ「最後の晩餐」1495–1498年（サンタ・マリア・デッレ・グラツィエ修道院, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "08-migi.mp4",
+      "creator": "レオナルド・ダ・ヴィンチ「最後の晩餐」1495–1498年（サンタ・マリア・デッレ・グラツィエ修道院, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "09-yuda.mp4",
+      "creator": "レオナルド・ダ・ヴィンチ「最後の晩餐」1495–1498年（サンタ・マリア・デッレ・グラツィエ修道院, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "10-yuda-te-b.mp4",
+      "creator": "レオナルド・ダ・ヴィンチ「最後の晩餐」1495–1498年（サンタ・マリア・デッレ・グラツィエ修道院, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "11-fukuro-hikari-b.mp4",
+      "creator": "レオナルド・ダ・ヴィンチ「最後の晩餐」1495–1498年（サンタ・マリア・デッレ・グラツィエ修道院, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "12-naifu-pan-b.mp4",
+      "creator": "レオナルド・ダ・ヴィンチ「最後の晩餐」1495–1498年（サンタ・マリア・デッレ・グラツィエ修道院, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "13-petero-zenshin-b.mp4",
+      "creator": "レオナルド・ダ・ヴィンチ「最後の晩餐」1495–1498年（サンタ・マリア・デッレ・グラツィエ修道院, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "14-kugi.mp4",
+      "creator": "レオナルド・ダ・ヴィンチ「最後の晩餐」1495–1498年（サンタ・マリア・デッレ・グラツィエ修道院, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "15-sen-hiku-b.mp4",
+      "creator": "レオナルド・ダ・ヴィンチ「最後の晩餐」1495–1498年（サンタ・マリア・デッレ・グラツィエ修道院, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "16-hagare.mp4",
+      "creator": "レオナルド・ダ・ヴィンチ「最後の晩餐」1495–1498年（サンタ・マリア・デッレ・グラツィエ修道院, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "17-kabe.mp4",
+      "creator": "レオナルド・ダ・ヴィンチ「最後の晩餐」1495–1498年（サンタ・マリア・デッレ・グラツィエ修道院, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "18-tobira.mp4",
+      "creator": "「最後の晩餐」の壁と、1652年の扉の跡（撮影: Mariordo, CC BY-SA 4.0, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "19-ana.mp4",
+      "creator": "レオナルド・ダ・ヴィンチ「最後の晩餐」1495–1498年（サンタ・マリア・デッレ・グラツィエ修道院, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "20-bakugeki.mp4",
+      "creator": "爆撃のあとのサンタ・マリア・デッレ・グラツィエ修道院の食堂、1943年（出典: Museo Cenacolo Vinciano, cenacolovinciano.org）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "21-sunabukuro.mp4",
+      "creator": "第二次世界大戦中、砂袋と足場で守られた「最後の晩餐」の壁（出典: Storica National Geographic, storicang.it）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "21-zanpeki.mp4",
+      "creator": "1943年8月の爆撃のあと、がれきの中に残った「最後の晩餐」の壁（出典: artonauti.it）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "22-firippo.mp4",
+      "creator": "レオナルド・ダ・ヴィンチ「最後の晩餐」1495–1498年（サンタ・マリア・デッレ・グラツィエ修道院, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "23-tomasu-pan-b.mp4",
+      "creator": "レオナルド・ダ・ヴィンチ「最後の晩餐」1495–1498年（サンタ・マリア・デッレ・グラツィエ修道院, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "24-ryote.mp4",
+      "creator": "レオナルド・ダ・ヴィンチ「最後の晩餐」1495–1498年（サンタ・マリア・デッレ・グラツィエ修道院, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "25-zentai-owari-b.mp4",
+      "creator": "レオナルド・ダ・ヴィンチ「最後の晩餐」1495–1498年（サンタ・マリア・デッレ・グラツィエ修道院, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "足",
+      "headline": "イエスの足が消えた",
+      "lines": [
+        "ダ・ヴィンチの「最後の晩餐」で、真ん中に座るイエスの足は、なぜか消えてしまっています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "Cả bức tranh trên nền đen, máy tiến vào giữa; rồi hạ xuống chỗ chân Chúa, nơi vòm cửa cắt mất.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "レオナルド",
+      "headline": "レオナルド 1498年",
+      "lines": [
+        "レオナルド・ダ・ヴィンチが、ミラノの修道院の食堂の壁にこの絵を描き上げたのは、1498年ごろのことです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Khung chân dung Leonardo năm 1498; rồi nhà ăn tu viện với bức tranh trên tường.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "告げる",
+      "headline": "裏切りの予告",
+      "lines": [
+        "描かれているのは、イエスが「この中の一人が、私を裏切る」と告げた、その瞬間です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Mặt Chúa khi nói câu phản bội; rồi lia qua các môn đồ đang sửng sốt.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "弟子たち",
+      "headline": "十二人の弟子",
+      "lines": [
+        "十二人の弟子たちは、三人ずつ固まって、驚き、立ち上がり、イエスに問いかけています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Nhóm môn đồ bên trái đứng bật dậy; rồi nhóm bên phải đang hỏi nhau.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "ユダ",
+      "headline": "影の中の男",
+      "lines": [
+        "その中でただ一人、身を引いて、顔を影に沈めている男がいます。",
+        "裏切り者のユダです。その手は、小さな袋を握りしめています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Mặt Giuđa chìm trong bóng tối; rồi bàn tay nắm cái túi.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "袋",
+      "headline": "銀貨の袋",
+      "lines": [
+        "袋の中身は、イエスを売り渡した銀貨だと言われています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Cái túi bạc, sáng lên, xung quanh tối đi.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "ペテロ",
+      "headline": "ナイフ",
+      "lines": [
+        "すぐ後ろのペテロは、手にナイフを握っています。",
+        "この夜、イエスが捕らえられたとき、剣を抜いて斬りかかるのが、このペテロです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Con dao trong tay Phêrô; rồi mặt Phêrô.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "釘の穴",
+      "headline": "こめかみの穴",
+      "lines": [
+        "そしてイエスのこめかみには、小さな釘の穴が残っています。",
+        "レオナルドはここに釘を打って糸を張り、天井や壁の線を、すべてイエスの顔へ集めたのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Thái dương Chúa, chỗ lỗ đinh; rồi kéo ra cho thấy các đường trần, tường dồn về mặt Chúa.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "傷み",
+      "headline": "はがれる絵",
+      "lines": [
+        "ところが、この名画は、完成して間もなく、はがれ始めます。",
+        "乾いた壁に絵の具を重ねる、レオナルドの新しい描き方が、壁になじまなかったのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Lớp màu bong tróc trên áo; rồi mảng tường hỏng dưới bàn.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "扉",
+      "headline": "切り取られた足",
+      "lines": [
+        "1652年には、修道士たちが食堂に扉をつけるため、壁ごと絵を切り取ってしまいました。",
+        "このとき消えたのが、イエスの足だったのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Vòm cửa khoét năm 1652, xung quanh tối đi; rồi lại gần chỗ chân Chúa bị mất.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "爆撃",
+      "headline": "1943年の爆撃",
+      "lines": [
+        "1943年8月には、爆撃で食堂の屋根が崩れ落ちます。",
+        "それでも、砂袋で守られていたこの壁だけは、崩れずに残りました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Nhà ăn đổ nát sau trận bom tháng 8/1943; bức tường có giàn giáo và bao cát che; bức tường ấy còn đứng giữa đống đổ nát.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "修復",
+      "headline": "21年の修復",
+      "lines": [
+        "最後の大修復には、1978年から、21年もの歳月がかかりました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Mặt Philípphê sau đợt trùng tu; rồi Tôma giơ ngón tay.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "いま",
+      "headline": "足のないイエス",
+      "lines": [
+        "500年以上たった今も、イエスは足のないまま、弟子たちの真ん中で、静かに両手を広げています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Hai bàn tay Chúa dang ra, vòm cửa bên dưới; rồi kéo ra cả bức tranh trên nền đen.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    }
+  ]
+}

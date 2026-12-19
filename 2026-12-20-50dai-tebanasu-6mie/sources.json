@@ -1,0 +1,147 @@
+{
+  "demo": false,
+  "duration_seconds": 67.04,
+  "release": {
+    "url": "",
+    "published": "2026-12-20",
+    "publisher": "",
+    "title": "50代から人生が驚くほど軽くなる、手放していい6つの見栄"
+  },
+  "photos": [],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "",
+      "lines": [
+        "人生の後半を重くするのは、年齢ではなく「よく見られたい」という鎧だ。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "1と2",
+      "headline": "",
+      "lines": [
+        "1つ目、気乗りしない集まりにいい顔で参加し続ける見栄だ。",
+        "疲れる付き合いを減らすほど、本当に大切な人との時間が増える。",
+        "2つ目、周りの目を気にして背伸びした持ち物を選ぶことだ。",
+        "他人の評価のためより、自分の心が喜ぶ小さな贅沢を選ぼう。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "1つ目、気乗りしない集まりにいい顔で参加し続ける見栄だ。",
+        "疲れる付き合いを減らすほど、本当に大切な人との時間が増える。",
+        "2つ目、周りの目を気にして背伸びした持ち物を選ぶことだ。",
+        "たにんの評価のためより、自分の心が喜ぶ小さな贅沢を選ぼう。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "3と4",
+      "headline": "",
+      "lines": [
+        "3つ目、知らないことを素直に聞けず、知ったかぶりをする見栄だ。",
+        "教えてと言える大人ほど、若い世代からも愛され世界が広がる。",
+        "4つ目、子どもや孫の話を誰かと比べて優劣をつける見栄だ。",
+        "家族の幸せは競争ではなく、穏やかに暮らせていれば満点である。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "5と6",
+      "headline": "",
+      "lines": [
+        "5つ目、10年前の確執や昔の怒りをいつまでも握り続けることだ。",
+        "相手のためではなく、自分の残りの時間を自由にするため荷物を下ろそう。",
+        "そして6つ目は、ひとりでいる姿を寂しい人だと思われたくない見栄だ。",
+        "誰にも気を使わない静かな時間こそ、大人に許された最高の自由である。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "本音と核心",
+      "headline": "",
+      "lines": [
+        "気づいただろうか。",
+        "自分が気にするほど、他人は人の暮らしをずっと見てはいない。",
+        "50代からの幸せは、足すことより余計な鎧を脱ぐことで手に入る。",
+        "今日からは「今の自分で十分」と肩の力を抜いて歩いていこう。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "気づいただろうか。",
+        "自分が気にするほど、たにんはひとの暮らしをずっと見てはいない。",
+        "50代からの幸せは、足すことより余計な鎧を脱ぐことで手に入る。",
+        "今日からは、今の自分でじゅうぶん、と肩の力を抜いて歩いていこう。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    }
+  ]
+}

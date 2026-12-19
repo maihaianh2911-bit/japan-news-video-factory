@@ -1,0 +1,322 @@
+{
+  "demo": false,
+  "duration_seconds": 63.95,
+  "release": {
+    "url": "",
+    "published": "2026-12-21",
+    "publisher": "",
+    "title": "もし地球の「重力」がたった2倍になったら…体重120キロの世界で高層ビルが軋み、鳥も飛行機も空から落ちる衝撃の結末"
+  },
+  "photos": [
+    {
+      "page": "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition",
+      "title": "Earth from Space in 4K – Expedition 65 Edition",
+      "creator": "NASA / JSC",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "sim_01.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/S92-52043",
+      "title": "Galileo view of Moon orbiting the Earth taken from 3.9 million miles",
+      "creator": "NASA / JSC",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "sim_03.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Engine_of_Boeing_787-9_Dreamliner.webm",
+      "title": "Engine of Boeing 787-9 Dreamliner.webm",
+      "creator": "KCVelaga",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/Orion_Artemis-I_b-roll_9_2021_FS",
+      "title": "Orion_Artemis-I_animation_b-roll_9_2021_FS",
+      "creator": "NASA / Liam Yanulis",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "sim_04.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower_2023.jpg",
+      "title": "Tokyo Tower 2023.jpg",
+      "creator": "Akonnchiroll",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Jomon_Sugi_07.jpg",
+      "title": "Jomon Sugi 07.jpg",
+      "creator": "Σ64",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "sim_02.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Engine_of_Boeing_787-9_Dreamliner.webm",
+      "title": "Engine of Boeing 787-9 Dreamliner.webm",
+      "creator": "KCVelaga",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower_M4854.jpg",
+      "title": "Tokyo Tower M4854.jpg",
+      "creator": "No machine-readable author provided. Fg2 assumed (based on copyright claims).",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/s32-72-050",
+      "title": "STS-32 view of the moon setting over the Earth's limb",
+      "creator": "NASA / JSC",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "sim_05.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "sim_06.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Rainbow_bridge_from_the_airplane_(52133194481).jpg",
+      "title": "Rainbow bridge from the airplane (52133194481).jpg",
+      "creator": "Raita Futo from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/PIA21382",
+      "title": "Jovian Stormy Weather",
+      "creator": "NASA/JPL-Caltech/SwRI/MSSS/John Landino",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20160629_Juno_m12296_Magnetometer",
+      "title": "Exploring Jupiter's Magnetic Field",
+      "creator": "NASA / Dan Gallagher, Walt Feimer, Lisa Poje, Chris Smith",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/iss071e456772",
+      "title": "The Moon's glint beams off the Pacific Ocean",
+      "creator": "NASA / JSC",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "体重が一瞬で120キロ",
+      "headline": "60キロの人が一瞬で120キロになる悪夢",
+      "lines": [
+        "もし地球の重力がたった2倍になったら、空を飛ぶ鳥も飛行機も一斉に落ちます。",
+        "体重60キロの人は一瞬で120キロの体を支えることになり、階段を上るどころか椅子から立ち上がるだけで膝が悲鳴を上げます。"
+      ],
+      "visual": "photo",
+      "value": "重力2倍の世界",
+      "evidence": "重力加速度が1Gから2Gへ倍増｜すべての物体の重さが瞬時に2倍",
+      "say": [
+        "もし地球のじゅうりょくがたったにばいになったら、空を飛ぶ鳥も飛行機も一斉に落ちます。",
+        "体重ろくじっキロの人は一瞬でひゃくにじっキロの体を支えることになり、階段をのぼるどころか椅子から立ち上がるだけでひざが悲鳴を上げます。"
+      ],
+      "cut": "",
+      "why": "0.0sは渋谷と東京タワーの街に2Gの重力波が走り人々や車が一斉に地面へ沈み込むsim_01.mp4で即座に掴み、高G遠心機実験のNASA映像へ繋ぐ",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition",
+      "image_urls": [
+        "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition",
+        "",
+        "https://images.nasa.gov/details/S92-52043"
+      ]
+    },
+    {
+      "label": "飛行機と高層ビルの限界",
+      "headline": "設計荷重を超えた東京の都市と航空網が崩壊",
+      "lines": [
+        "空を飛んでいた鳥や旅客機は2倍になった重さを翼で支えきれず、宇宙を回る人工衛星まで地球へ引きずり下ろされます。",
+        "さらに建物の重さもすべて2倍に膨れ上がるため、東京の高層ビルや巨大な橋は鉄骨がミシミシと軋み、森の大木も自分の枝の重みで次々と折れてしまいます。"
+      ],
+      "visual": "photo",
+      "value": "ビルが軋み飛行機落下",
+      "evidence": "揚力不足で航空機が飛行不能｜建築物の自重が2倍になり構造限界へ",
+      "say": [
+        "空を飛んでいた鳥や旅客機は2倍になった重さを翼で支えきれず、宇宙を回る人工衛星まで地球へ引きずり下ろされます。",
+        "さらに建物の重さもすべてにばいに膨れ上がるため、東京のこうそうビルや巨大な橋はてっこつがミシミシときしみ、森のたいぼくも自分の枝の重みで次々と折れてしまいます。"
+      ],
+      "cut": "fade",
+      "why": "羽田へ向かう旅客機と鳥が揚力を失い人工衛星が落下するsim_02.mp4から、新宿の高層ビル群・レインボーブリッジが2倍の自重で軋むsim_03.mp4と大木の実写へ展開",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Engine_of_Boeing_787-9_Dreamliner.webm",
+        "https://images.nasa.gov/details/Orion_Artemis-I_b-roll_9_2021_FS",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Tokyo_Tower_2023.jpg",
+        "https://commons.wikimedia.org/wiki/File:Jomon_Sugi_07.jpg"
+      ]
+    },
+    {
+      "label": "心臓を襲う血液の重さ",
+      "headline": "脳まで血液を送れず仰向けで眠ることさえ困難に",
+      "lines": [
+        "私たちの体の中では血液まで2倍重くなるため、心臓が脳まで血を押し上げられず、立っているだけで意識を失う人が続出します。",
+        "道でつまずいて転んだだけでも高い場所から落ちたような衝撃が襲い、布団や胸の重さも2倍になるため仰向けで眠ることさえ苦しくなります。"
+      ],
+      "visual": "photo",
+      "value": "心臓への負荷が2倍",
+      "evidence": "血液の重量も2倍｜脳貧血の続出と胸郭への圧迫で睡眠も命懸けに",
+      "say": [
+        "私たちの体の中では血液までにばい重くなるため、心臓が脳まで血を押し上げられず、立っているだけで意識を失う人がぞくしゅつします。",
+        "道でつまずいて転んだだけでも高い場所から落ちたような衝撃が襲い、布団や胸の重さもにばいになるためあおむけで眠ることさえ苦しくなります。"
+      ],
+      "cut": "fade",
+      "why": "2G環境で血液が下半身へ引かれ心臓が過負荷になるsim_04.mp4から、東京の街並み実写へ繋ぐ",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Engine_of_Boeing_787-9_Dreamliner.webm",
+        "https://commons.wikimedia.org/wiki/File:Tokyo_Tower_M4854.jpg"
+      ]
+    },
+    {
+      "label": "月が接近し巨大津波へ",
+      "headline": "気圧が2倍に跳ね上がり引き寄せられた月が海を暴れさせる",
+      "lines": [
+        "しかし、本当の悪夢は宇宙のバランスまで崩れ落ちるここからです。",
+        "上空の空気が地面へ押し潰されて気圧が2倍に跳ね上がるうえ、地球に強く引っ張られた月が近づいて東京湾を想像を絶する巨大津波が襲うのです。"
+      ],
+      "visual": "photo",
+      "value": "月が近づき巨大津波",
+      "evidence": "大気圧縮で地上は2気圧へ｜月の公転軌道が歪み超巨大潮汐が発生",
+      "say": [
+        "しかし、本当の悪夢は宇宙のバランスまで崩れ落ちるここからです。",
+        "上空の空気が地面へ押し潰されて気圧がにばいに跳ね上がるうえ、地球に強く引っ張られた月が近づいて東京湾を想像を絶するきょだいつなみが襲うのです。"
+      ],
+      "cut": "fade",
+      "why": "NASA地球・月軌道動画から、大気が地面へ圧縮され月の軌道が内側へ歪んで東京湾を大津波が襲うsim_05.mp4へ一気に畳みかける",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://images.nasa.gov/details/s32-72-050",
+      "image_urls": [
+        "https://images.nasa.gov/details/s32-72-050",
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Rainbow_bridge_from_the_airplane_(52133194481).jpg"
+      ]
+    },
+    {
+      "label": "木星の重力は2.5倍",
+      "headline": "太陽系最大の木星では60kgの人が150kgになる",
+      "lines": [
+        "ちなみに太陽系で一番大きな惑星である木星の重力は地球の約2.5倍もあり、もし木星に立てたら体重60キロの人は一瞬で150キロになってしまいます。"
+      ],
+      "visual": "photo",
+      "value": "木星の重力は約2.5倍",
+      "evidence": "木星の表面重力：地球の約2.5倍（体重60kg→約150kg相当）",
+      "say": [
+        "ちなみに太陽系で一番大きな惑星であるもくせいのじゅうりょくは地球のやくにてんごばいもあり、もしもくせいに立てたら体重ろくじっキロの人は一瞬でひゃくごじっキロになってしまいます。"
+      ],
+      "cut": "fade",
+      "why": "地球（1G）・2倍地球（2G）・木星（2.5G）のジャンプ高と体重計を並べるsim_06.mp4から、NASAジュノー探査機の木星4K動画で締める",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://images.nasa.gov/details/PIA21382",
+      "image_urls": [
+        "https://images.nasa.gov/details/PIA21382",
+        "https://images.nasa.gov/details/GSFC_20160629_Juno_m12296_Magnetometer",
+        "https://images.nasa.gov/details/iss071e456772"
+      ]
+    }
+  ]
+}

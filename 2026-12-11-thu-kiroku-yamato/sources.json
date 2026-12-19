@@ -1,0 +1,158 @@
+{
+  "demo": false,
+  "duration_seconds": 23.63,
+  "release": {
+    "url": "",
+    "published": "2026-12-11",
+    "publisher": "",
+    "title": "（試作）戦艦大和 — 記録フレームの改良：題字5秒・コードで描く図と地図・大きいまとめ"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "hook-yamato-1941.jpg",
+      "creator": "reddit.com (r/WorldOfWarships, colourised by the poster)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "yamato-koshi-1941.jpg",
+      "creator": "x.com (むぎねこ提督 @muginekosikikan, colourised)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "sunpou-263m.mp4",
+      "creator": "Alexpl (CC BY-SA 3.0) の側面図をもとにコードで描いた図（全長と主砲の射程を同じ縮尺で）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "chizu-kouro.mp4",
+      "creator": "Natural Earth（パブリックドメイン）の海岸線をもとにコードで描いた地図：大和の航路は概略",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "46cm-hou-houdan.jpg",
+      "creator": "whiteorder.net",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "yamato-kaihi-0407.jpg",
+      "creator": "Wikimedia Commons (U.S. Navy NH 62581, public domain)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "1945-0407-daibakuhatsu.jpg",
+      "creator": "unknown / Public domain",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "戦艦大和",
+      "headline": "世界最大の戦艦は\nなぜわずか2時間で沈んだのか",
+      "lines": [
+        "1941年、日本は世界最大の戦艦を完成させました。",
+        "戦艦大和です。",
+        "全長263メートル、主砲の射程は40キロ超え。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1941",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "海上特攻",
+      "headline": "片道燃料の海上特攻",
+      "lines": [
+        "大和に下ったのは、片道分の燃料での「海上特攻」でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1945年4月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "3つの理由",
+      "headline": "戦艦大和が沈んだ3つの理由",
+      "lines": [
+        "一つ目は、大艦巨砲という発想そのものが時代遅れだったこと。",
+        "二つ目は、空を守る戦闘機が一機もなかったこと。",
+        "三つ目は、勝算のないまま海軍の意地で出撃させられたことです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "まとめ",
+      "quotes": [],
+      "speaker": "",
+      "points": [
+        "時代遅れの\n戦術｜大艦巨砲の時代は終わっていた",
+        "護衛ゼロの\n出撃｜味方の戦闘機が一機もなかった",
+        "勝算のない\n特攻｜海軍の意地で送られた"
+      ],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    }
+  ]
+}

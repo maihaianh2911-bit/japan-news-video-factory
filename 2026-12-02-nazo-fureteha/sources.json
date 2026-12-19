@@ -1,0 +1,531 @@
+{
+  "demo": false,
+  "duration_seconds": 62.19,
+  "release": {
+    "url": "",
+    "published": "2026-12-02",
+    "publisher": "",
+    "title": "触れてはいけない日本の秘密3選（将門塚・大久野島・三輪山）"
+  },
+  "photos": [
+    {
+      "page": "https://www.kyoyodo.com/article/%E6%9D%B1%E4%BA%AC%E9%83%BD-%E5%A4%A7%E6%89%8B%E7%94%BA-%E5%B9%B3%E5%B0%86%E9%96%80%E3%81%AE%E9%A6%96%E5%A1%9A%E3%82%92%E8%A8%AA%E3%81%AD%E3%81%A6/",
+      "title": "東京都 大手町 平将門の首塚を訪ねて｜掲示板｜教養堂｜愛知県 ...",
+      "creator": "kyoyodo.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shomonzuka_(55327925133).jpg",
+      "title": "Shomonzuka (55327925133).jpg",
+      "creator": "Nori Norisa",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "01.jpg",
+      "creator": "AI画像（ChatGPTで生成）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shomonzuka_in_1920s,_front_view.jpg",
+      "title": "Shomonzuka in 1920s, front view.jpg",
+      "creator": "鳥居竜蔵",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shomonzuka_in_1920s,_back_view.jpg",
+      "title": "Shomonzuka in 1920s, back view.jpg",
+      "creator": "鳥居竜蔵",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://opencitymarunouchi.jp/programs/kandashrine-history2023/",
+      "title": "OPEN CITY MARUNOUCHI | オープンシティ丸の内｜大丸有 ...",
+      "creator": "opencitymarunouchi.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Okunoshima_2.JPG",
+      "title": "Okunoshima 2.JPG",
+      "creator": "Vickerman625",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "02.jpg",
+      "creator": "AI画像（ChatGPTで生成）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://ameblo.jp/misako-taka/entry-12669272198.html",
+      "title": "大久野島 長浦毒ガス貯蔵庫跡（広島県竹原市） | 高橋みさ子のブログ",
+      "creator": "ameblo.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://dive-hiroshima.com/explore/1384/",
+      "title": "大久野島 | 【公式】広島の観光・旅行情報サイト Dive! Hiroshima",
+      "creator": "dive-hiroshima.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Okunoshima_power_plant_site_2021-08_ac_(4).jpg",
+      "title": "Okunoshima power plant site 2021-08 ac (4).jpg",
+      "creator": "Asturio Cantabrio",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.youtube.com/watch?v=QFL2eW2clns",
+      "title": "記憶の風景-戦後70年 地図から消された毒ガスの島 広島県竹原市 ...",
+      "creator": "youtube.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://ppap.kinto-jp.com/spot/4058",
+      "title": "三輪山】の周辺スポット・アクセス・口コミ - Prism Japan",
+      "creator": "ppap.kinto-jp.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "03.jpg",
+      "creator": "AI画像（ChatGPTで生成）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://fawtblog.com/day301/",
+      "title": "301日目】撮ってはいけない描いてもいけない。大神神社の三輪山 ...",
+      "creator": "fawtblog.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Omiwa-jinja_haiden.JPG",
+      "title": "Omiwa-jinja haiden.JPG",
+      "creator": "Saigen Jiro",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=728",
+      "title": "三輪山 (みわやま)：467m - 山と溪谷オンライン",
+      "creator": "yamakei-online.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "04.jpg",
+      "creator": "AI画像（ChatGPTで生成）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://opencitymarunouchi.jp/programs/kandashrine-history2023/",
+      "title": "OPEN CITY MARUNOUCHI | オープンシティ丸の内｜大丸有 ...",
+      "creator": "opencitymarunouchi.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://ameblo.jp/misako-taka/entry-12669272198.html",
+      "title": "大久野島 長浦毒ガス貯蔵庫跡（広島県竹原市） | 高橋みさ子のブログ",
+      "creator": "ameblo.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "04.jpg",
+      "creator": "AI画像（ChatGPTで生成）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "Satie - Gnossienne 1.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:Satie_-_Gnossienne_1.ogg",
+    "creator": "Composer: Erik Satie Performer: La Pianista",
+    "license": "Public domain"
+  },
+  "scenes": [
+    {
+      "label": "フック",
+      "headline": "触れてはいけない\n日本の秘密",
+      "lines": [
+        "触れてはいけない日本の秘密3選。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ふれてはいけないにほんのひみつ、さんせん。"
+      ],
+      "cut": "hard",
+      "why": "Mở bằng cột đá 「将門塚」 giữa các tòa cao ốc Ōtemachi: nơi có thật, người Nhật nhận ra, hợp câu 'bí mật không được động vào'.",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.kyoyodo.com/article/%E6%9D%B1%E4%BA%AC%E9%83%BD-%E5%A4%A7%E6%89%8B%E7%94%BA-%E5%B9%B3%E5%B0%86%E9%96%80%E3%81%AE%E9%A6%96%E5%A1%9A%E3%82%92%E8%A8%AA%E3%81%AD%E3%81%A6/",
+      "image_urls": [
+        "https://www.kyoyodo.com/article/%E6%9D%B1%E4%BA%AC%E9%83%BD-%E5%A4%A7%E6%89%8B%E7%94%BA-%E5%B9%B3%E5%B0%86%E9%96%80%E3%81%AE%E9%A6%96%E5%A1%9A%E3%82%92%E8%A8%AA%E3%81%AD%E3%81%A6/"
+      ]
+    },
+    {
+      "label": "一つ目",
+      "headline": "将門塚",
+      "lines": [
+        "一つ目、将門塚。"
+      ],
+      "visual": "data",
+      "value": "一つ目",
+      "evidence": "",
+      "say": [
+        "ひとつめ、まさかどづか。"
+      ],
+      "cut": "dip",
+      "why": "Thẻ chương mở bí mật thứ nhất.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "ビル街の塚",
+      "headline": "ビル街の塚",
+      "lines": [
+        "東京・大手町のビル街に、平将門の首を祀る塚があります。",
+        "塚に背を向けないよう、机を並べた会社もありました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "とうきょうおおてまちのビルがいに、たいらのまさかどのくびをまつるつかがあります。",
+        "つかにせをむけないよう、つくえをならべたかいしゃもありました。"
+      ],
+      "cut": "fade",
+      "why": "Gò mộ Masakado giữa cao ốc, rồi văn phòng xếp bàn không quay lưng về gò mộ (ảnh AI).",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Shomonzuka_(55327925133).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Shomonzuka_(55327925133).jpg",
+        ""
+      ]
+    },
+    {
+      "label": "崩された塚",
+      "headline": "関東大震災のあと",
+      "lines": [
+        "でも実は、関東大震災のあと、大蔵省が塚を崩すと、大臣や役人が、次々に亡くなったのです。"
+      ],
+      "visual": "photo",
+      "value": "1923年",
+      "evidence": "",
+      "say": [
+        "でもじつは、かんとうだいしんさいのあと、おおくらしょうがつかをくずすと、だいじんややくにんが、つぎつぎになくなったのです。"
+      ],
+      "cut": "fade",
+      "why": "Ảnh thật gò mộ những năm 1920, giữa đất trống sau động đất.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Shomonzuka_in_1920s,_front_view.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Shomonzuka_in_1920s,_front_view.jpg",
+        "https://commons.wikimedia.org/wiki/File:Shomonzuka_in_1920s,_back_view.jpg"
+      ]
+    },
+    {
+      "label": "偶然か",
+      "headline": "偶然か",
+      "lines": [
+        "果たして、ただの偶然でしょうか？"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Gò mộ lúc chạng vạng, tối, cho câu hỏi.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://opencitymarunouchi.jp/programs/kandashrine-history2023/",
+      "image_urls": [
+        "https://opencitymarunouchi.jp/programs/kandashrine-history2023/"
+      ]
+    },
+    {
+      "label": "二つ目",
+      "headline": "大久野島",
+      "lines": [
+        "二つ目、大久野島。"
+      ],
+      "visual": "data",
+      "value": "二つ目",
+      "evidence": "",
+      "say": [
+        "ふたつめ、おおくのしま。"
+      ],
+      "cut": "dip",
+      "why": "Thẻ chương mở bí mật thứ hai.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "消された島",
+      "headline": "消された島",
+      "lines": [
+        "瀬戸内海の大久野島は、戦争中、地図から消されていました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "せとないかいのおおくのしまは、せんそうちゅう、ちずからけされていました。"
+      ],
+      "cut": "fade",
+      "why": "Đảo Ōkunoshima nhìn từ xa trên biển Seto.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Okunoshima_2.JPG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Okunoshima_2.JPG"
+      ]
+    },
+    {
+      "label": "毒ガスの島",
+      "headline": "陸軍の毒ガス",
+      "lines": [
+        "でも実は、この島では、1929年から、陸軍の毒ガスが作られていたのです。"
+      ],
+      "visual": "photo",
+      "value": "1929年",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Xưởng khí độc thời chiến (ảnh AI), rồi kho khí độc đổ nát ngày nay.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://ameblo.jp/misako-taka/entry-12669272198.html"
+      ]
+    },
+    {
+      "label": "うさぎの島",
+      "headline": "うさぎの島",
+      "lines": [
+        "そして今、島には、数百羽のうさぎが暮らしています。",
+        "果たして、なぜこの島に、これほどのうさぎがいるのでしょうか？"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Bầy thỏ trên đảo, nhà máy điện bỏ hoang, rồi con thỏ ngồi giữa phế tích.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://dive-hiroshima.com/explore/1384/",
+      "image_urls": [
+        "https://dive-hiroshima.com/explore/1384/",
+        "https://commons.wikimedia.org/wiki/File:Okunoshima_power_plant_site_2021-08_ac_(4).jpg",
+        "https://www.youtube.com/watch?v=QFL2eW2clns"
+      ]
+    },
+    {
+      "label": "三つ目",
+      "headline": "三輪山",
+      "lines": [
+        "三つ目、三輪山。"
+      ],
+      "visual": "data",
+      "value": "三つ目",
+      "evidence": "",
+      "say": [
+        "みっつめ、みわやま。"
+      ],
+      "cut": "dip",
+      "why": "Thẻ chương mở bí mật thứ ba.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "神の山",
+      "headline": "神の山",
+      "lines": [
+        "奈良の三輪山は、山そのものが神様です。",
+        "登れるのは、白いたすきを掛けた人だけ。",
+        "山では、写真を撮ることも、食べることも禁じられています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ならのみわやまは、やまそのものがかみさまです。",
+        "登れるのは、白いたすきを掛けた人だけ。",
+        "山では、写真を撮ることも、食べることも禁じられています。"
+      ],
+      "cut": "fade",
+      "why": "Núi Miwa trong mây, người leo núi đeo băng trắng (ảnh AI), cổng lên núi có lệnh cấm.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://ppap.kinto-jp.com/spot/4058",
+      "image_urls": [
+        "https://ppap.kinto-jp.com/spot/4058",
+        "",
+        "https://fawtblog.com/day301/"
+      ]
+    },
+    {
+      "label": "本殿がない",
+      "headline": "本殿のない神社",
+      "lines": [
+        "でも実は、ふもとの大神神社には、本殿がありません。",
+        "人々は、高さ467メートルの山を、拝んできたのです。"
+      ],
+      "visual": "photo",
+      "value": "467m",
+      "evidence": "",
+      "say": [
+        "でもじつは、ふもとのおおみわじんじゃには、ほんでんがありません。",
+        "人々は、高さ467メートルの山を、拝んできたのです。"
+      ],
+      "cut": "fade",
+      "why": "Bái điện đền Ōmiwa (không có chính điện), rồi ngọn núi 467 m phía sau.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Omiwa-jinja_haiden.JPG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Omiwa-jinja_haiden.JPG",
+        "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=728"
+      ]
+    },
+    {
+      "label": "山の頂",
+      "headline": "山の頂",
+      "lines": [
+        "果たして、山の頂には、何が眠っているのでしょうか？"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Tảng đá thiêng trên đỉnh núi trong sương (ảnh AI).",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "問いかけ",
+      "headline": "どれが\nぞっとした？",
+      "lines": [
+        "一番ぞっとしたのは、どれですか？",
+        "コメントで教えてください。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Nhắc lại ba bí mật: gò mộ, đảo khí độc, đỉnh núi thiêng.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://opencitymarunouchi.jp/programs/kandashrine-history2023/",
+      "image_urls": [
+        "https://opencitymarunouchi.jp/programs/kandashrine-history2023/",
+        "https://ameblo.jp/misako-taka/entry-12669272198.html",
+        ""
+      ]
+    }
+  ]
+}

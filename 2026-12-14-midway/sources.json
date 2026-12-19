@@ -1,0 +1,709 @@
+{
+  "demo": false,
+  "duration_seconds": 122.36,
+  "release": {
+    "url": "",
+    "published": "2026-12-14",
+    "publisher": "",
+    "title": "ミッドウェー海戦：日本海軍はなぜ1日で空母4隻を失ったのか"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "hook-hiryu.jpg",
+      "creator": "Wikimedia Commons（鳳翔の艦上機から撮影, NH 73064, public domain）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Air_Attack_on_Japanese_Carriers_Kagi_and_Akagi,_Midway_Battle.jpg",
+      "title": "Air Attack on Japanese Carriers Kagi and Akagi, Midway Battle.jpg",
+      "creator": "Wikimedia Commons",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Akagi_Pearl_Harbor_Second_Wave_Prep.jpg",
+      "title": "Akagi Pearl Harbor Second Wave Prep.jpg",
+      "creator": "Not stated",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://japanradio-museum.note.jp/n/n0ad6e37b0d2c",
+      "title": "臨時ミニ企画展 戦争と無線通信｜日本ラジオ博物館",
+      "creator": "japanradio-museum.note.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Yamamoto_with_staff_on_Nagato.jpg",
+      "title": "Yamamoto with staff on Nagato.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "chizu-taiheiyo.mp4",
+      "creator": "コードで描いた地図：柱島からミッドウェー島へ（航路は概略。海岸線: Natural Earth, public domain）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kaidoku-han-2.jpg",
+      "creator": "northstarmonthly.com（真珠湾の暗号解読班。写真の白い縁と右端の人物を切った）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E3%80%8C%E5%A4%A7%E5%92%8C%E3%80%8D%E8%89%A6%E4%B8%8A%E3%81%A7%E9%80%A3%E5%90%88%E8%89%A6%E9%9A%8A%E5%8F%B8%E4%BB%A4%E9%83%A8%E8%81%B7%E5%93%A1%E3%81%AE%E8%A8%98%E5%BF%B5%E6%92%AE%E5%BD%B1%E3%80%82.jpg",
+      "title": "「大和」艦上で連合艦隊司令部職員の記念撮影。.jpg",
+      "creator": "Unknown photographer for the IJN",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Rochefort_WWII_naval_intel.jpg",
+      "title": "Rochefort WWII naval intel.jpg",
+      "creator": "Wikimedia Commons",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:NAS_Midway_base_area_1945.jpg",
+      "title": "NAS Midway base area 1945.jpg - Wikimedia Commons",
+      "creator": "commons.wikimedia.org",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "http://www.midwayisland.com/",
+      "title": "Midway Island – Just this side of Tomorrow",
+      "creator": "midwayisland.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.museum.uec.ac.jp/room1/subcategory7/",
+      "title": "軍用無線機器 | UEC コミュニケーション ミュージアム",
+      "creator": "museum.uec.ac.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Midway_Atoll_on_24_November_1941_(80-G-451086).jpg",
+      "title": "Aerial view of Midway Atoll on 24 November 1941 (80-G-451086).jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:USS_Yorktown_(CV-5)_during_the_Battle_of_the_Coral_Sea,_April_1942.jpg",
+      "title": "USS Yorktown (CV-5) during the Battle of the Coral Sea, April 1942.jpg",
+      "creator": "U.S. Navy",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:USS_Yorktown_(CV-5)_in_a_dry_dock_at_the_Pearl_Harbor_Naval_Shipyard,_29_May_1942_(80-G-13065).jpg",
+      "title": "G13065 USS Yorktown Pearl Harbor May 1942.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.usni.org/magazines/naval-history-magazine/2019/december/fighting-survival",
+      "title": "Fighting for Survival | Naval History Magazine - December ...",
+      "creator": "usni.org",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "chizu-kogeki.mp4",
+      "creator": "コードで描いた地図：6月5日未明のミッドウェー島攻撃（両艦隊の位置は概略。海岸線: Natural Earth, public domain）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Lieutenant_Commander_Tomonaga.jpg",
+      "title": "Lieutenant Commander Tomonaga.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Chuichi_Nagumo.jpg",
+      "title": "Chuichi Nagumo.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Akagi_Type_91_Torpedoes.png",
+      "title": "Akagi Type 91 Torpedoes.png",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://ja.wikipedia.org/wiki/%E9%9B%B6%E5%BC%8F%E6%B0%B4%E4%B8%8A%E5%81%B5%E5%AF%9F%E6%A9%9F",
+      "title": "零式水上偵察機 - Wikipedia",
+      "creator": "ja.wikipedia.org",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:ChuichiNagumoPDJapan.jpg",
+      "title": "ChuichiNagumoPDJapan.jpg",
+      "creator": "Imperial Japanese Navy",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Douglas_TBD-1_Devastators_of_VT-6_are_spotted_for_launch_aboard_USS_Enterprise_(CV-6)_on_4_June_1942_(80-G-41686).jpg",
+      "title": "Douglas TBD-1 Devastators of VT-6 are spotted for launch aboard USS Enterprise (CV-6) on 4 June 1942 (80-G-41686).jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Torpedo_Squadron_8_pilots_May_1942.jpg",
+      "title": "Torpedo Squadron 8 pilots May 1942.jpg",
+      "creator": "Credited on page 17 as a U.S. Navy photo",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:George_gay.jpg",
+      "title": "George gay.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Aircraft_prepare_to_launch_from_Japanese_carrier_Sh%C5%8Dkaku_during_Battle_of_the_Santa_Cruz_Islands,_26_October_1942_(80-G-176150).jpg",
+      "title": "Aircraft prepare to launch from Japanese carrier Shōkaku during Battle of the Santa Cruz Islands, 26 October 1942 (80-G-176150).jpg",
+      "creator": "Unknown photographerUnknown photographer",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:SBD-3_Dauntless_bombers_of_VS-8_over_the_burning_Japanese_cruiser_Mikuma_on_6_June_1942.jpg",
+      "title": "SBD-3 Dauntless bombers of VS-8 over the burning Japanese cruiser Mikuma on 6 June 1942.jpg",
+      "creator": "Scouting Squadron 8 (VS-8), U.S. Navy; The original uploader was Palm dogg at English Wikipedia., 2006-01-30 (first vers",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Japanese_aircraft_carrier_S%C5%8Dry%C5%AB_evading_an_air_attack_on_4_June_1942_(fsa.8e00397).jpg",
+      "title": "Aerial view of the Japanese aircraft carrier Sōryū evading an air attack on 4 June 1942 (fsa.8e00397).jpg",
+      "creator": "United States Army Air Forces (USAAF)",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kaga,_Akagi_and_Soryu_under_attack.jpg",
+      "title": "Kaga, Akagi and Soryu under attack.jpg",
+      "creator": "Official U.S. Navy Photograph work",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%92%8C_(%E6%88%A6%E8%89%A6)",
+      "title": "大和 (戦艦) - Wikipedia",
+      "creator": "ja.wikipedia.org",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Isoroku_Yamamoto_as_Rear_Admiral.png",
+      "title": "Isoroku Yamamoto as Rear Admiral.png",
+      "creator": "Imperial Japanese Navy",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://news.yahoo.co.jp/expert/articles/e9da49f0b676f02e0517a1bb3d46a3568e2fba37",
+      "title": "色鮮やかな実物？ 白黒の活字？ デジタルな画像？ 達人たちの脳 ...",
+      "creator": "news.yahoo.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:B5Ns_attacking_USS_Yorktown_(CV-5)_at_Midway_1942.jpg",
+      "title": "B5Ns attacking USS Yorktown (CV-5) at Midway 1942.jpg",
+      "creator": "USN",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_aircraft_carrier_Hiryu_adrift_and_burning_on_5_June_1942_(NH_73065).jpg",
+      "title": "Japanese aircraft carrier Hiryu adrift and burning on 5 June 1942 (NH 73065).jpg",
+      "creator": "Special Service Ensign Oniwa Kiyoshi",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:TamonYamaguchi.jpg",
+      "title": "TamonYamaguchi.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_aircraft_carrier_Akagi_Deck.jpg",
+      "title": "Japanese aircraft carrier Akagi Deck.jpg",
+      "creator": "不明。",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kazu-senshi.mp4",
+      "creator": "コードで描いた図：日本の戦死者3057人とアメリカの戦死者約300人",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Dai-hon-ei_Happyou_to_annouce_Japanese_military_victory_in_the_battle_of_Midway.png",
+      "title": "Dai-hon-ei Happyou to annouce Japanese military victory in the battle of Midway.png",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://note.com/sensou188/n/n0b35f1f374f8",
+      "title": "大本営発表と米軍の発表ーミッドウェー海戦に見る｜信州戦争資料 ...",
+      "creator": "note.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kazu-happyo.mp4",
+      "creator": "コードで描いた図：沈んだ日本の空母4隻と、大本営発表の「1隻」",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "空母4隻",
+      "headline": "なぜ無敵の機動部隊は、\n1日で消えたのか",
+      "lines": [
+        "1942年6月、日本海軍は、たった1日で、空母4隻を失いました。",
+        "真珠湾を攻撃した6隻のうちの、4隻です。",
+        "その始まりは、アメリカが流した、1本の嘘の電報でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1942",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Air_Attack_on_Japanese_Carriers_Kagi_and_Akagi,_Midway_Battle.jpg",
+        "https://commons.wikimedia.org/wiki/File:Akagi_Pearl_Harbor_Second_Wave_Prep.jpg",
+        "https://japanradio-museum.note.jp/n/n0ad6e37b0d2c"
+      ]
+    },
+    {
+      "label": "作戦",
+      "headline": "",
+      "lines": [
+        "連合艦隊司令長官の山本五十六は、ハワイの北西にある小さな島、ミッドウェーを攻めて、アメリカの空母をおびき出すつもりでした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1942年5月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Yamamoto_with_staff_on_Nagato.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Yamamoto_with_staff_on_Nagato.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "暗号",
+      "headline": "",
+      "lines": [
+        "ところがアメリカは、日本の暗号を、すでに少しずつ読み解いていました。",
+        "次の攻撃目標は「AF」。けれど、AFがどこを指すのかが分かりません。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1942年5月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:%E3%80%8C%E5%A4%A7%E5%92%8C%E3%80%8D%E8%89%A6%E4%B8%8A%E3%81%A7%E9%80%A3%E5%90%88%E8%89%A6%E9%9A%8A%E5%8F%B8%E4%BB%A4%E9%83%A8%E8%81%B7%E5%93%A1%E3%81%AE%E8%A8%98%E5%BF%B5%E6%92%AE%E5%BD%B1%E3%80%82.jpg",
+        "https://commons.wikimedia.org/wiki/File:Rochefort_WWII_naval_intel.jpg"
+      ]
+    },
+    {
+      "label": "偽の電報",
+      "headline": "",
+      "lines": [
+        "そこでミッドウェーの基地に、「真水を作る装置が壊れた」という電報を、暗号を使わずに打たせます。",
+        "まもなく日本側の暗号電報に、「AFは真水が不足」という一文が現れました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1942年5月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:NAS_Midway_base_area_1945.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:NAS_Midway_base_area_1945.jpg",
+        "http://www.midwayisland.com/",
+        "https://www.museum.uec.ac.jp/room1/subcategory7/",
+        "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Midway_Atoll_on_24_November_1941_(80-G-451086).jpg"
+      ]
+    },
+    {
+      "label": "ヨークタウン",
+      "headline": "",
+      "lines": [
+        "待ち伏せが決まりました。",
+        "珊瑚海の戦いで傷ついた空母ヨークタウンも、72時間、不眠不休の修理で、出撃に間に合います。",
+        "艦には、修理工が乗ったままでした。"
+      ],
+      "visual": "photo",
+      "value": "72時間",
+      "evidence": "ヨークタウンの修理",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1942年5月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:USS_Yorktown_(CV-5)_during_the_Battle_of_the_Coral_Sea,_April_1942.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:USS_Yorktown_(CV-5)_during_the_Battle_of_the_Coral_Sea,_April_1942.jpg",
+        "https://commons.wikimedia.org/wiki/File:USS_Yorktown_(CV-5)_in_a_dry_dock_at_the_Pearl_Harbor_Naval_Shipyard,_29_May_1942_(80-G-13065).jpg",
+        "https://www.usni.org/magazines/naval-history-magazine/2019/december/fighting-survival"
+      ]
+    },
+    {
+      "label": "6月5日",
+      "headline": "",
+      "lines": [
+        "6月5日の未明、日本の108機が、ミッドウェー島を攻撃します。",
+        "隊長の打電は、「第二次攻撃の要あり」。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1942年6月5日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Lieutenant_Commander_Tomonaga.jpg"
+      ]
+    },
+    {
+      "label": "積み替え",
+      "headline": "",
+      "lines": [
+        "南雲忠一中将は、艦に残していた攻撃機の魚雷を、島を攻める爆弾に積み替えさせました。",
+        "その最中、偵察機から、敵の艦隊を見つけたという知らせが届きます。",
+        "南雲は、ふたたび魚雷への積み替えを命じました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "なぐもちゅういちちゅうじょうは、かんにのこしていたこうげききのぎょらいを、しまをせめるばくだんにつみかえさせました。",
+        "その最中、偵察機から、敵の艦隊を見つけたという知らせが届きます。",
+        "南雲は、ふたたび魚雷への積み替えを命じました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "6月5日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Chuichi_Nagumo.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Chuichi_Nagumo.jpg",
+        "https://commons.wikimedia.org/wiki/File:Akagi_Type_91_Torpedoes.png",
+        "https://ja.wikipedia.org/wiki/%E9%9B%B6%E5%BC%8F%E6%B0%B4%E4%B8%8A%E5%81%B5%E5%AF%9F%E6%A9%9F",
+        "https://commons.wikimedia.org/wiki/File:ChuichiNagumoPDJapan.jpg"
+      ]
+    },
+    {
+      "label": "雷撃機",
+      "headline": "",
+      "lines": [
+        "アメリカの空母から最初に飛んできたのは、雷撃機でした。",
+        "ある部隊は15機すべてが撃ち落とされ、生き残ったのは、たった1人です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "6月5日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Douglas_TBD-1_Devastators_of_VT-6_are_spotted_for_launch_aboard_USS_Enterprise_(CV-6)_on_4_June_1942_(80-G-41686).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Douglas_TBD-1_Devastators_of_VT-6_are_spotted_for_launch_aboard_USS_Enterprise_(CV-6)_on_4_June_1942_(80-G-41686).jpg",
+        "https://commons.wikimedia.org/wiki/File:Torpedo_Squadron_8_pilots_May_1942.jpg",
+        "https://commons.wikimedia.org/wiki/File:George_gay.jpg"
+      ]
+    },
+    {
+      "label": "急降下爆撃",
+      "headline": "",
+      "lines": [
+        "しかし、零戦が低く飛ぶ雷撃機に引きつけられている間に、はるか上空から、急降下爆撃機が現れます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "6月5日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Aircraft_prepare_to_launch_from_Japanese_carrier_Sh%C5%8Dkaku_during_Battle_of_the_Santa_Cruz_Islands,_26_October_1942_(80-G-176150).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Aircraft_prepare_to_launch_from_Japanese_carrier_Sh%C5%8Dkaku_during_Battle_of_the_Santa_Cruz_Islands,_26_October_1942_(80-G-176150).jpg",
+        "https://commons.wikimedia.org/wiki/File:SBD-3_Dauntless_bombers_of_VS-8_over_the_burning_Japanese_cruiser_Mikuma_on_6_June_1942.jpg"
+      ]
+    },
+    {
+      "label": "6分",
+      "headline": "",
+      "lines": [
+        "わずか6分ほどで、赤城、加賀、蒼龍の3隻が、炎に包まれました。"
+      ],
+      "visual": "photo",
+      "value": "約6分",
+      "evidence": "3隻が炎に包まれるまで",
+      "say": [
+        "わずかろっぷんほどで、あかぎ、かが、そうりゅうのさんせきが、ほのおにつつまれました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "6月5日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Japanese_aircraft_carrier_S%C5%8Dry%C5%AB_evading_an_air_attack_on_4_June_1942_(fsa.8e00397).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Japanese_aircraft_carrier_S%C5%8Dry%C5%AB_evading_an_air_attack_on_4_June_1942_(fsa.8e00397).jpg",
+        "https://commons.wikimedia.org/wiki/File:Kaga,_Akagi_and_Soryu_under_attack.jpg"
+      ]
+    },
+    {
+      "label": "将棋",
+      "headline": "",
+      "lines": [
+        "報告を受けた山本五十六は、将棋を指しながら、「ほう、またやられたか」とつぶやき、そのまま将棋を続けました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "6月5日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%92%8C_(%E6%88%A6%E8%89%A6)",
+      "image_urls": [
+        "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%92%8C_(%E6%88%A6%E8%89%A6)",
+        "https://commons.wikimedia.org/wiki/File:Isoroku_Yamamoto_as_Rear_Admiral.png",
+        "https://news.yahoo.co.jp/expert/articles/e9da49f0b676f02e0517a1bb3d46a3568e2fba37"
+      ]
+    },
+    {
+      "label": "飛龍",
+      "headline": "",
+      "lines": [
+        "残る飛龍は反撃し、ヨークタウンを戦えなくしますが、その日の午後、飛龍も爆弾4発を浴びました。",
+        "司令官の山口多聞は、艦と運命を共にします。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "6月5日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:B5Ns_attacking_USS_Yorktown_(CV-5)_at_Midway_1942.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:B5Ns_attacking_USS_Yorktown_(CV-5)_at_Midway_1942.jpg",
+        "https://commons.wikimedia.org/wiki/File:Japanese_aircraft_carrier_Hiryu_adrift_and_burning_on_5_June_1942_(NH_73065).jpg",
+        "https://commons.wikimedia.org/wiki/File:TamonYamaguchi.jpg"
+      ]
+    },
+    {
+      "label": "損害",
+      "headline": "",
+      "lines": [
+        "日本が失ったのは、空母4隻、航空機248機、そして3000人を超える命。",
+        "アメリカの戦死者は、およそ300人でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1942年6月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Japanese_aircraft_carrier_Akagi_Deck.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Japanese_aircraft_carrier_Akagi_Deck.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "大本営発表",
+      "headline": "",
+      "lines": [
+        "5日後、大本営は国民に発表します。",
+        "「敵の空母2隻を撃沈。わが方が失った空母は、1隻」。",
+        "4隻すべてが沈んだことを国民が知ったのは、戦争が終わってからのことでした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1942年6月10日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Dai-hon-ei_Happyou_to_annouce_Japanese_military_victory_in_the_battle_of_Midway.png",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Dai-hon-ei_Happyou_to_annouce_Japanese_military_victory_in_the_battle_of_Midway.png",
+        "https://note.com/sensou188/n/n0b35f1f374f8",
+        ""
+      ]
+    }
+  ]
+}

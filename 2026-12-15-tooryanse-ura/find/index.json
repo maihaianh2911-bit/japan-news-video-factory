@@ -1,0 +1,393 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/satie-gnossienne-1.ogg",
+  "results": [
+   {
+    "title": "satie-gnossienne-1.ogg",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Erik Satie / Public domain",
+    "description": "kept in the repository: stories/media/music/satie-gnossienne-1.ogg",
+    "file": "1-1.ogg",
+    "seconds": 218.0
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "file:stories/media/2026-12-15-tooryanse-ura/washi_warabe_torii.jpg",
+  "results": [
+   {
+    "title": "washi_warabe_torii.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-15-tooryanse-ura/washi_warabe_torii.jpg",
+    "file": "2-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "file:stories/media/2026-12-15-tooryanse-ura/washi_oyako_shiro.jpg",
+  "results": [
+   {
+    "title": "washi_oyako_shiro.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-15-tooryanse-ura/washi_oyako_shiro.jpg",
+    "file": "3-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 4,
+  "query": "file:stories/media/2026-12-15-tooryanse-ura/washi_monban_shirabe.jpg",
+  "results": [
+   {
+    "title": "washi_monban_shirabe.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-15-tooryanse-ura/washi_monban_shirabe.jpg",
+    "file": "4-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "file:stories/media/2026-12-15-tooryanse-ura/washi_nanatsu_inori.jpg",
+  "results": [
+   {
+    "title": "washi_nanatsu_inori.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-15-tooryanse-ura/washi_nanatsu_inori.jpg",
+    "file": "5-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "file:stories/media/2026-12-15-tooryanse-ura/washi_houkou_wakare.jpg",
+  "results": [
+   {
+    "title": "washi_houkou_wakare.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-15-tooryanse-ura/washi_houkou_wakare.jpg",
+    "file": "6-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 7,
+  "query": "file:stories/media/2026-12-15-tooryanse-ura/washi_haha_hitori.jpg",
+  "results": [
+   {
+    "title": "washi_haha_hitori.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-15-tooryanse-ura/washi_haha_hitori.jpg",
+    "file": "7-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 8,
+  "query": "Miyoshino Shrine Kawagoe",
+  "results": []
+ },
+ {
+  "k": 9,
+  "query": "三芳野神社",
+  "results": [
+   {
+    "title": "File:Miyoshino Shrine-2006-02-12 1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Miyoshino_Shrine-2006-02-12_1.jpg",
+    "width": 2560,
+    "height": 1920,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Syohei Arai",
+    "description": "Miyoshino Shrine (ja:三芳野神社), Kawagoe C, Saitama P.",
+    "file": "9-1.jpg",
+    "sharp": 40
+   },
+   {
+    "title": "File:Miyoshino Shrine - 三芳野神社 - panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Miyoshino_Shrine_-_%E4%B8%89%E8%8A%B3%E9%87%8E%E7%A5%9E%E7%A4%BE_-_panoramio.jpg",
+    "width": 2464,
+    "height": 1632,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Carbonium",
+    "description": "Miyoshino Shrine / 三芳野神社",
+    "file": "9-2.jpg",
+    "sharp": 44
+   },
+   {
+    "title": "File:Miyoshino Shrine - 三芳野神社 - panoramio (3).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Miyoshino_Shrine_-_%E4%B8%89%E8%8A%B3%E9%87%8E%E7%A5%9E%E7%A4%BE_-_panoramio_(3).jpg",
+    "width": 2464,
+    "height": 1632,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Carbonium",
+    "description": "Miyoshino Shrine / 三芳野神社",
+    "file": "9-3.jpg",
+    "sharp": 43
+   },
+   {
+    "title": "File:Miyoshino Shrine - 三芳野神社 - panoramio (1).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Miyoshino_Shrine_-_%E4%B8%89%E8%8A%B3%E9%87%8E%E7%A5%9E%E7%A4%BE_-_panoramio_(1).jpg",
+    "width": 2464,
+    "height": 1632,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Carbonium",
+    "description": "Miyoshino Shrine / 三芳野神社",
+    "file": "9-4.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "File:Miyoshino Shrine - 三芳野神社 - panoramio (2).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Miyoshino_Shrine_-_%E4%B8%89%E8%8A%B3%E9%87%8E%E7%A5%9E%E7%A4%BE_-_panoramio_(2).jpg",
+    "width": 2464,
+    "height": 1632,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Carbonium",
+    "description": "Miyoshino Shrine / 三芳野神社",
+    "file": "9-5.jpg",
+    "sharp": 50
+   },
+   {
+    "title": "File:Miyoshino Shrine in Kawagoe 01 - Feb 22, 2020.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Miyoshino_Shrine_in_Kawagoe_01_-_Feb_22,_2020.jpg",
+    "width": 8368,
+    "height": 5584,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Zengame",
+    "description": "三芳野天神社。埼玉県史跡。川越市郭町。",
+    "file": "9-6.jpg",
+    "sharp": 50
+   },
+   {
+    "title": "File:Miyoshino Shrine-2006-02-12 2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Miyoshino_Shrine-2006-02-12_2.jpg",
+    "width": 1920,
+    "height": 2560,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Syohei Arai",
+    "description": "Miyoshino Shrine (ja:三芳野神社), Kawagoe C, Saitama P.",
+    "file": "9-7.jpg",
+    "sharp": 34
+   },
+   {
+    "title": "File:Miyoshino Shrine in Kawagoe 03 - Feb 22, 2020.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Miyoshino_Shrine_in_Kawagoe_03_-_Feb_22,_2020.jpg",
+    "width": 8368,
+    "height": 5584,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Zengame",
+    "description": "三芳野天神社。埼玉県史跡。川越市郭町。",
+    "file": "9-8.jpg",
+    "sharp": 48
+   }
+  ]
+ },
+ {
+  "k": 10,
+  "query": "Kawagoe Castle Honmaru Goten",
+  "results": []
+ },
+ {
+  "k": 11,
+  "query": "Shichi-Go-San ukiyo-e",
+  "results": [
+   {
+    "title": "File:Genjinokotobuki.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Genjinokotobuki.jpg",
+    "width": 1124,
+    "height": 567,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Utagawa Kunisada II",
+    "description": "Congratulations Shichigosan Genji no Shou.",
+    "file": "11-1.jpg",
+    "sharp": 35
+   },
+   {
+    "title": "File:Imayō Bijin by Mizuno Toshikata 11.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Imay%C5%8D_Bijin_by_Mizuno_Toshikata_11.jpg",
+    "width": 2473,
+    "height": 1707,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Toshikata Mizuno",
+    "description": "NO.11 Shrine visit, from the series Modern Beauties, woodblock print",
+    "file": "11-2.jpg",
+    "sharp": 30
+   },
+   {
+    "title": "File:Utagawa Kunisada II - Felicitations to Genji on the Occasion of the Shichigosan Celebration.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Utagawa_Kunisada_II_-_Felicitations_to_Genji_on_the_Occasion_of_the_Shichigosan_Celebration.jpg",
+    "width": 1600,
+    "height": 817,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Utagawa Kunisada II",
+    "description": "",
+    "file": "11-3.jpg",
+    "sharp": 76
+   },
+   {
+    "title": "File:Mother and Child LACMA AC1994.187.2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mother_and_Child_LACMA_AC1994.187.2.jpg",
+    "width": 1492,
+    "height": 2100,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Ogata Gekkō (Japan, 1859-1920)",
+    "description": "Japan, late 19th century Series: Customs of Women Prints; woodcuts Color woodblock print Gift of Mr. and Mrs. Morgan Sinclaire (AC1994.187.2) Japanese Art",
+    "file": "11-4.jpg",
+    "sharp": 39
+   }
+  ]
+ },
+ {
+  "k": 12,
+  "query": "川越城 本丸御殿",
+  "results": [
+   {
+    "title": "File:川越城本丸御殿.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%B7%9D%E8%B6%8A%E5%9F%8E%E6%9C%AC%E4%B8%B8%E5%BE%A1%E6%AE%BF.jpg",
+    "width": 6000,
+    "height": 4000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "吳柏霆",
+    "description": "​埼玉縣川越市川越城本丸御殿",
+    "file": "12-1.jpg",
+    "sharp": 37
+   },
+   {
+    "title": "File:Kawagoe Castle Palatial Residence - 川越城本丸御殿 - panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kawagoe_Castle_Palatial_Residence_-_%E5%B7%9D%E8%B6%8A%E5%9F%8E%E6%9C%AC%E4%B8%B8%E5%BE%A1%E6%AE%BF_-_panoramio.jpg",
+    "width": 2464,
+    "height": 1632,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Carbonium",
+    "description": "Kawagoe Castle Palatial Residence / 川越城本丸御殿",
+    "file": "12-2.jpg",
+    "sharp": 54
+   },
+   {
+    "title": "File:Kawagoe-Castle Honmaru-Goten.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kawagoe-Castle_Honmaru-Goten.jpg",
+    "width": 5471,
+    "height": 3647,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "MaedaAkihiko",
+    "description": "Exterior view of the Honmaru Palace of Kawagoe Castle in Kawagoe City, Saitama Prefecture",
+    "file": "12-3.jpg",
+    "sharp": 42
+   },
+   {
+    "title": "File:Kawagoe castle.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kawagoe_castle.jpg",
+    "width": 5712,
+    "height": 4284,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Lin Xiangru",
+    "description": "川越城本丸御殿",
+    "file": "12-4.jpg",
+    "sharp": 61
+   },
+   {
+    "title": "File:Kawagoejou.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kawagoejou.jpg",
+    "width": 3216,
+    "height": 2136,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Ocdp",
+    "description": "Kawagoe castle",
+    "file": "12-5.jpg",
+    "sharp": 49
+   },
+   {
+    "title": "File:Kawagoe castle honmaru palatial residence.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kawagoe_castle_honmaru_palatial_residence.jpg",
+    "width": 2848,
+    "height": 2136,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "ja:user:Twilight2640",
+    "description": "Kawagoe castle photo by Twilight2640",
+    "file": "12-6.jpg",
+    "sharp": 44
+   },
+   {
+    "title": "File:Kawagoe castle-Honmaru-2006-02-12.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kawagoe_castle-Honmaru-2006-02-12.jpg",
+    "width": 2560,
+    "height": 1920,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Syohei Arai",
+    "description": "Kawagoe castle's Honmaru Goden in Kawagoe, Saitama prefecture",
+    "file": "12-7.jpg",
+    "sharp": 31
+   }
+  ]
+ },
+ {
+  "k": 13,
+  "query": "file:stories/media/2026-12-15-tooryanse-ura/washi_hook_tooryanse.jpg",
+  "results": [
+   {
+    "title": "washi_hook_tooryanse.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-15-tooryanse-ura/washi_hook_tooryanse.jpg",
+    "file": "13-1.jpg"
+   }
+  ]
+ }
+]

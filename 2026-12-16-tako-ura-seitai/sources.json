@@ -1,0 +1,309 @@
+{
+  "demo": false,
+  "duration_seconds": 69.39,
+  "release": {
+    "url": "",
+    "published": "2026-12-16",
+    "publisher": "",
+    "title": "なんでタコは心臓が3つもあって足が8本バラバラに動くん？ほぼ地球外生命体すぎる裏生態"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Saltwater_State_Park_Octopus.webm",
+      "title": "Saltwater State Park Octopus.webm",
+      "creator": "dalangalma",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archive.org/details/Flickr-42539179455",
+      "title": "Reef octopus",
+      "creator": "Ria Tan",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archive.org/details/noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive07-octopus3",
+      "title": "Perfectly Framed - NOAA Ocean Exploration",
+      "creator": "United States. National Oceanic and Atmospheric Administration. Ocean Exploration",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archive.org/details/noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive04-octopus-3",
+      "title": "Extreme Close Up - NOAA Ocean Exploration",
+      "creator": "United States. National Oceanic and Atmospheric Administration. Ocean Exploration",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archive.org/details/noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive04-octopus4",
+      "title": "In the Still of the Moment - NOAA Ocean Exploration",
+      "creator": "United States. National Oceanic and Atmospheric Administration. Ocean Exploration",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archive.org/details/noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive04-octopus-2",
+      "title": "A Quick Getaway - NOAA Ocean Exploration",
+      "creator": "United States. National Oceanic and Atmospheric Administration. Ocean Exploration",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archive.org/details/noaa-oe-video-video-playlist-arctic-dumbo",
+      "title": "Dumbo Octopus - NOAA Ocean Exploration",
+      "creator": "United States. National Oceanic and Atmospheric Administration. Ocean Exploration",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archive.org/details/noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive06-octopus-vid",
+      "title": "On a Mission - NOAA Ocean Exploration",
+      "creator": "United States. National Oceanic and Atmospheric Administration. Ocean Exploration",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Caribbean_Dwarf_Octopus_-_260622.mpg",
+      "title": "Caribbean Dwarf Octopus - 260622.mpg",
+      "creator": "TropicLens",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Amphioctopus_marginatus_(28779077275).jpg",
+      "title": "Amphioctopus marginatus (28779077275).jpg",
+      "creator": "Christian Gloor from Wakatobi Dive Resort, Indonesia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Atlantic_White-Spotted_Octopus_(Pinnoctopus_macropus)_-_November_2026.webm",
+      "title": "Atlantic White-Spotted Octopus (Pinnoctopus macropus) - November 2026.webm",
+      "creator": "TropicLens",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hairy_octopus.webm",
+      "title": "Hairy octopus.webm",
+      "creator": "Roser Gari Perez",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archive.org/details/Flickr-19828041741",
+      "title": "Reef octopus hunting",
+      "creator": "Ria Tan",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Eggs_of_Giant_Pacific_Octopus.webm",
+      "title": "Eggs of Giant Pacific Octopus.webm",
+      "creator": "Laura James",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archive.org/details/noaa-oe-video-okeanos-explorations-ex1903-dailyupdates-july9-media-devoted-mother",
+      "title": "A Devoted Mother - NOAA Ocean Exploration",
+      "creator": "United States. National Oceanic and Atmospheric Administration. Ocean Exploration",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Takoyaki_-_Osaka_-_2022_Dec_30.webm",
+      "title": "Takoyaki - Osaka - 2022 Dec 30.webm",
+      "creator": "Nesnad",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:The_Takoyaki_Dance.webm",
+      "title": "The Takoyaki Dance.webm",
+      "creator": "briandemodulated",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "fluffing-a-duck.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "心臓3つ脳9個",
+      "headline": "",
+      "lines": [
+        "なんでタコは狭いビンの中にニュルッと入れて、8本の足がバラバラに動くん？",
+        "ただの海の軟体動物やと思うかもしれませんが、実はコイツら",
+        "心臓が3つに脳みそが9個もあるバケモノです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "なんでタコは狭いビンの中にニュルッとはいれて、8本の足がバラバラに動くん？",
+        "ただの海の軟体動物やと思うかもしれませんが、実はコイツら",
+        "心臓が3つに脳みそが9個もあるバケモノです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Saltwater_State_Park_Octopus.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Saltwater_State_Park_Octopus.webm",
+        "https://archive.org/details/Flickr-42539179455",
+        "https://archive.org/details/noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive07-octopus3"
+      ]
+    },
+    {
+      "label": "青い血とビビリ",
+      "headline": "",
+      "lines": [
+        "全身に血を送るメインの心臓とは別に、左右のエラにも専用のミニ心臓が1つずつ付いています。",
+        "しかも血液は鉄ではなく銅で酸素を運ぶため鮮やかな青色をしていて、",
+        "外敵に驚くと3つの心臓が一瞬止まるほどビビリです。",
+        "スペック宇宙人やのにメンタル繊細すぎやろ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://archive.org/details/noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive04-octopus-3",
+      "image_urls": [
+        "https://archive.org/details/noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive04-octopus-3",
+        "https://archive.org/details/noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive04-octopus4",
+        "https://archive.org/details/noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive04-octopus-2",
+        "https://archive.org/details/noaa-oe-video-video-playlist-arctic-dumbo"
+      ]
+    },
+    {
+      "label": "8本の足に脳",
+      "headline": "",
+      "lines": [
+        "また脳の神経の3分の2は頭ではなく8本の足に入っているため、1本ずつの足が勝手に味見をしながら別々の作業をこなせます。",
+        "おまけに体で硬いのはクチバシだけで骨が1本もないため、500円玉サイズの隙間さえあれば余裕で水槽から脱走します。",
+        "水族館の飼育員さん毎日ヒヤヒヤやん。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "また脳の神経のさんぶんの2は頭ではなく8本の足に入っているため、1本ずつの足が勝手に味見をしながら別々の作業をこなせます。",
+        "おまけに体で硬いのはクチバシだけで骨が1本もないため、500円玉サイズの隙間さえあれば余裕で水槽から脱走します。",
+        "水族館の飼育員さん毎日ヒヤヒヤやん。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://archive.org/details/noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive06-octopus-vid",
+      "image_urls": [
+        "https://archive.org/details/noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive06-octopus-vid",
+        "https://commons.wikimedia.org/wiki/File:Caribbean_Dwarf_Octopus_-_260622.mpg",
+        "https://commons.wikimedia.org/wiki/File:Amphioctopus_marginatus_(28779077275).jpg"
+      ]
+    },
+    {
+      "label": "0.2秒の擬態",
+      "headline": "",
+      "lines": [
+        "あと皮膚の細胞をわずか0.2秒で変化させて、",
+        "岩や海藻の色だけでなく表面のゴツゴツした凹凸まで完璧にコピーして姿を消します。",
+        "隠れ身の術が完全にSF映画レベルやわ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Atlantic_White-Spotted_Octopus_(Pinnoctopus_macropus)_-_November_2026.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Atlantic_White-Spotted_Octopus_(Pinnoctopus_macropus)_-_November_2026.webm",
+        "https://commons.wikimedia.org/wiki/File:Hairy_octopus.webm",
+        "https://archive.org/details/Flickr-19828041741"
+      ]
+    },
+    {
+      "label": "母ダコと日本人",
+      "headline": "",
+      "lines": [
+        "そしてメスのタコは一生に一度だけ数万個の卵を産むと、",
+        "孵化するまでの数ヶ月間、飲まず食わずで新鮮な海水を吹きかけ続けて命を終えます。",
+        "そんな壮絶な生き物なのに、日本人は世界中の海からタコを買い集めるほど無類のタコ好き国民として知られています。",
+        "今夜からたこ焼き見る目ちょっと変わるやろな。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そしてメスのタコは一生に一度だけ数万個の卵を産むと、",
+        "孵化するまでの数ヶ月間、飲まず食わずで新鮮な海水を吹きかけ続けて命を終えます。",
+        "そんな壮絶な生き物なのに、にほんじんは世界中の海からタコを買い集めるほど無類のタコずき国民として知られています。",
+        "今夜からたこ焼き見る目ちょっと変わるやろな。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Eggs_of_Giant_Pacific_Octopus.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Eggs_of_Giant_Pacific_Octopus.webm",
+        "https://archive.org/details/noaa-oe-video-okeanos-explorations-ex1903-dailyupdates-july9-media-devoted-mother",
+        "https://commons.wikimedia.org/wiki/File:Takoyaki_-_Osaka_-_2022_Dec_30.webm",
+        "https://commons.wikimedia.org/wiki/File:The_Takoyaki_Dance.webm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "demo": false,
+  "duration_seconds": 63.67,
+  "release": {
+    "url": "",
+    "published": "2026-12-17",
+    "publisher": "",
+    "title": "県は「7つ」しかないのに…なぜ今も「九州」と呼ぶのか？地図に隠された9つの国の謎"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nagasaki_bay_siebold.jpg",
+      "title": "Nagasaki bay siebold.jpg",
+      "creator": "Philipp Franz von Siebold",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hakata_Port_from_Fukuoka_Tower.jpg",
+      "title": "Hakata Port from Fukuoka Tower.jpg",
+      "creator": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nagasaki_City_view_from_Hamahira01s3.jpg",
+      "title": "Nagasaki City view from Hamahira01s3.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nihon_f%C5%ABkei_sensh%C5%AB,_Kagoshima_Sakurashima_by_Kawase_Hasui_(cropped).jpg",
+      "title": "Nihon fūkei senshū, Kagoshima Sakurashima by Kawase Hasui (cropped).jpg",
+      "creator": "Hasui Kawase",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Beppu_Umi-jigoku04n4272.jpg",
+      "title": "Beppu Umi-jigoku04n4272.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "7県なのになぜ九州",
+      "headline": "",
+      "lines": [
+        "福岡から鹿児島まで、県は全部で「7つ」しかないのに、なぜ今もこの島を「九州」と呼び続けるのでしょうか。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "福岡から鹿児島まで、県は全部でななつしかないのに、なぜ今もこの島をきゅうしゅうと呼び続けるのでしょうか。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "沖縄や山口は含まない",
+      "headline": "沖縄や山口を足して9つではない",
+      "lines": [
+        "「沖縄と山口を足して9つでは？」と思われがちですが、実はこの島だけで1000年以上前から「九州」と呼ばれていました。"
+      ],
+      "visual": "data",
+      "value": "沖縄・山口は別",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "古代の9つの国",
+      "headline": "明治以前は「9つの国」に分かれていた",
+      "lines": [
+        "答えは昔の地図にあります。かつてこの島は筑前・筑後・肥前・肥後・豊前・豊後・日向・大隅・薩摩の「9つの国」に分かれていたからです。"
+      ],
+      "visual": "photo",
+      "value": "かつての9か国",
+      "evidence": "",
+      "say": [
+        "答えは昔の地図にあります。かつてこの島は、ちくぜん、ちくご、ひぜん、ひご、ぶぜん、ぶんご、ひゅうが、おおすみ、さつまの、ここのつのくにに分かれていたからです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Nagasaki_bay_siebold.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Nagasaki_bay_siebold.jpg"
+      ]
+    },
+    {
+      "label": "福岡県が3か国合体",
+      "headline": "筑前・筑後・豊前の半分を統合した福岡県",
+      "lines": [
+        "明治の廃藩置県で7つに減ったのは、まず北の「福岡県」が筑前・筑後と豊前の半分を一気に統合したからです。",
+        "同じ福岡県でも博多・久留米・北九州で文化が違うのは、もともと別の国だった名残なのです。"
+      ],
+      "visual": "photo",
+      "value": "福岡の巨大合併",
+      "evidence": "",
+      "say": [
+        "明治のはいはんちけんでななつに減ったのは、まず北の福岡県がちくぜん、ちくごとぶぜんの半分を一気に統合したからです。",
+        "同じ福岡県でも博多、くるめ、北九州で文化が違うのは、もともと別のくにだった名残なのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Hakata_Port_from_Fukuoka_Tower.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Hakata_Port_from_Fukuoka_Tower.jpg"
+      ]
+    },
+    {
+      "label": "肥前は2県に分裂",
+      "headline": "1つの「肥前国」から佐賀県と長崎県が誕生",
+      "lines": [
+        "反対に西の「肥前」は港町と農業地帯で性格が違ったため、明治16年に「佐賀県」と「長崎県」の2つに分かれました。"
+      ],
+      "visual": "photo",
+      "value": "肥前は2つに分割",
+      "evidence": "",
+      "say": [
+        "反対に西のひぜんはみなとまちと農業地帯で性格が違ったため、明治16年に佐賀県と長崎県のふたつに分かれました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Nagasaki_City_view_from_Hamahira01s3.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Nagasaki_City_view_from_Hamahira01s3.jpg"
+      ]
+    },
+    {
+      "label": "薩摩と大隅の合体",
+      "headline": "薩摩＋大隅＝鹿児島県、豊後＋豊前＝大分県",
+      "lines": [
+        "さらに南では薩摩と大隅が合体して「鹿児島県」となり、東でも豊後と豊前の残りが「大分県」へまとまりました。"
+      ],
+      "visual": "photo",
+      "value": "南と東も再編",
+      "evidence": "",
+      "say": [
+        "さらに南ではさつま、とおおすみが合体して鹿児島県となり、東でもぶんごとぶぜんの残りが大分県へまとまりました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Nihon_f%C5%ABkei_sensh%C5%AB,_Kagoshima_Sakurashima_by_Kawase_Hasui_(cropped).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Nihon_f%C5%ABkei_sensh%C5%AB,_Kagoshima_Sakurashima_by_Kawase_Hasui_(cropped).jpg"
+      ]
+    },
+    {
+      "label": "9ひく3たす1",
+      "headline": "肥後＝熊本県、日向＝宮崎県で合計「7県」に",
+      "lines": [
+        "そこに肥後の「熊本県」と日向の「宮崎県」が加わり、9つの国が「7つの県」へ生まれ変わったのです。"
+      ],
+      "visual": "photo",
+      "value": "9国 → 7県",
+      "evidence": "",
+      "say": [
+        "そこにひごの熊本県とひゅうがの宮崎県が加わり、ここのつのくにがななつの県へ生まれ変わったのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Beppu_Umi-jigoku04n4272.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Beppu_Umi-jigoku04n4272.jpg"
+      ]
+    },
+    {
+      "label": "今も残る9つの名",
+      "headline": "車のナンバーやJR駅名に息づく9つの国名",
+      "lines": [
+        "ちなみに9つの国名は、今も「筑豊」や「筑後」のナンバープレートや、肥前・豊後・薩摩の駅名の中に生き続けています。"
+      ],
+      "visual": "data",
+      "value": "現代に生きる9国",
+      "evidence": "",
+      "say": [
+        "ちなみにここのつのくにめいは、今もちくほうやちくごのナンバープレートや、ひぜん、ぶんご、さつまのえきめいの中に生き続けています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    }
+  ]
+}

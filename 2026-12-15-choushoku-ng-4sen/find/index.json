@@ -1,0 +1,957 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/satie-gymnopedie-3.mp3",
+  "results": [
+   {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Erik Satie / Public domain",
+    "description": "kept in the repository: stories/media/music/satie-gymnopedie-3.mp3",
+    "file": "1-1.mp3",
+    "seconds": 91.1
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "url:https://assets.mixkit.co/videos/8425/8425-720.mp4",
+  "results": [],
+  "unusable": "url: could not use the picture https://assets.mixkit.co/videos/8425/8425-720.mp4: ValueError: Response exceeds size limit: https://assets.mixkit.co/videos/8425/8425-720.mp4"
+ },
+ {
+  "k": 3,
+  "query": "Granola",
+  "results": []
+ },
+ {
+  "k": 4,
+  "query": "Oatmeal fruit",
+  "results": [
+   {
+    "title": "File:Fruit and Honey French Oatmeal 2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fruit_and_Honey_French_Oatmeal_2.jpg",
+    "width": 1072,
+    "height": 1920,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Bajinra",
+    "description": "Oatmeal mixed with fruit and honey.",
+    "file": "4-1.jpg",
+    "sharp": 18
+   },
+   {
+    "title": "File:Oatmeal pancake with fruit.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Oatmeal_pancake_with_fruit.jpg",
+    "width": 1080,
+    "height": 1350,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Drhnn",
+    "description": "Oatmeal pancake with fruit",
+    "file": "4-2.jpg",
+    "sharp": 10
+   },
+   {
+    "title": "File:Fruit and oatmeal.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fruit_and_oatmeal.jpg",
+    "width": 1200,
+    "height": 1600,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Lila.ritter13",
+    "description": "Fruit and oatmeal for Spanish homework",
+    "file": "4-3.jpg",
+    "sharp": 27
+   },
+   {
+    "title": "File:Swedish cuisine-Oatmeal with cloudberry.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Swedish_cuisine-Oatmeal_with_cloudberry.jpg",
+    "width": 1795,
+    "height": 1204,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "by oskarlin",
+    "description": "Havregrød med multebær (Rubus chamaemorus), serveret ved Jokkmokk i Norrbotten, Sverige",
+    "file": "4-4.jpg",
+    "sharp": 27
+   },
+   {
+    "title": "File:Fruit and Honey French Oatmeal.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fruit_and_Honey_French_Oatmeal.jpg",
+    "width": 1080,
+    "height": 1920,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Bajinra",
+    "description": "Oatmeal mixed with fruit and honey.",
+    "file": "4-5.jpg",
+    "sharp": 19
+   },
+   {
+    "title": "File:Oatmeal Bowl with Boiled Egg, Banana, Dragon Fruit, Pomegranate, and Seeds.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Oatmeal_Bowl_with_Boiled_Egg,_Banana,_Dragon_Fruit,_Pomegranate,_and_Seeds.jpg",
+    "width": 3072,
+    "height": 4080,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Sannidhishetty",
+    "description": "Across health-conscious Indian households and fitness-focused kitchens, balanced breakfast bowls like this are a popular morning meal for sustained energy and protein. Rolled oats are simmered in milk or water until soft and creamy, drizzled with honey, and topped with crunchy pumpkin seeds, ruby po",
+    "file": "4-6.jpg",
+    "sharp": 31
+   },
+   {
+    "title": "File:Breakfast Fruit Oatmeal (45842057685).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Breakfast_Fruit_Oatmeal_(45842057685).jpg",
+    "width": 5345,
+    "height": 3563,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Ella Olsson from Stockholm, Sweden",
+    "description": "Breakfast Fruit Oatmeal",
+    "file": "4-7.jpg",
+    "sharp": 30
+   },
+   {
+    "title": "File:Granola oatmeal with soymilk flickr user daisybush.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Granola_oatmeal_with_soymilk_flickr_user_daisybush.jpg",
+    "width": 2848,
+    "height": 2136,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "daisybush",
+    "description": "Breakfast porridge: rolled oats cooked with water and soy milk, strawberries, blueberries, nuts, seeds.",
+    "file": "4-8.jpg",
+    "sharp": 29
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "Yogurt bowl",
+  "results": [
+   {
+    "title": "File:A bowl of frozen yogurt.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_bowl_of_frozen_yogurt.jpg",
+    "width": 2560,
+    "height": 1920,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "JacquesDemien",
+    "description": "A bowl of frozen yogurt",
+    "file": "5-1.jpg",
+    "sharp": 16
+   },
+   {
+    "title": "File:Yogurt fruit bowl.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yogurt_fruit_bowl.jpg",
+    "width": 1125,
+    "height": 2000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Jumbocombo0811",
+    "description": "Yogurt fruit bowl",
+    "file": "5-2.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:Liat Portal for Foodie Disorder - Yogurt Bowl with Figs, Nuts, Chia Seeds, and Seaweed.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Yogurt_Bowl_with_Figs,_Nuts,_Chia_Seeds,_and_Seaweed.jpg",
+    "width": 3024,
+    "height": 4032,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "HaJunkiyada",
+    "description": "High-quality photograph by Liat Portal showing a homemade yogurt bowl with chia seeds, fresh figs, cashews, walnuts, and sheets of seaweed arranged in a white bowl on a dark table. This image documents a health-focused homemade meal created and prepared by Liat Portal as part of the Foodie Disorder ",
+    "file": "5-3.jpg",
+    "sharp": 19
+   },
+   {
+    "title": "File:Blueberry Almond Yogurt Bowl.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Blueberry_Almond_Yogurt_Bowl.jpg",
+    "width": 1884,
+    "height": 3203,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Sannidhishetty",
+    "description": "This refreshing cafe-style breakfast bowl blends thick, velvety hung curd or Greek yogurt with sweet berry puree for a smooth, creamy base. It is crowned with a glossy, slow-cooked blueberry compote in the center and bordered with freshly chopped California almonds (badam) for a wholesome, crunchy f",
+    "file": "5-4.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:Yogurt, fruit, granola bowl (34999358091).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yogurt,_fruit,_granola_bowl_(34999358091).jpg",
+    "width": 4032,
+    "height": 3024,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "T.Tseng",
+    "description": "Tulum Art Club, Tulum, Quintana Roo, Mexico.",
+    "file": "5-5.jpg",
+    "sharp": 24
+   },
+   {
+    "title": "File:Morning meal with coffee yogurt bowl and water in a cozy cafe setting.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Morning_meal_with_coffee_yogurt_bowl_and_water_in_a_cozy_cafe_setting.jpg",
+    "width": 6016,
+    "height": 4016,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Shixart1985",
+    "description": "A small table in a cafe displays a cup of coffee, a bowl of yogurt with toppings, and a glass of water with lime. It is a bright morning with a simple setup for breakfast.",
+    "file": "5-6.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "File:Cacao mass in yogurt.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cacao_mass_in_yogurt.jpg",
+    "width": 4032,
+    "height": 2268,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "OXpatR",
+    "description": "Homemade Yogurt in a stainless steel bowl for family sharing mixed with Cacao mass flakes and powdered fruit mix. The cacao mass was previously liquid before processed into flakes.",
+    "file": "5-7.jpg",
+    "sharp": 24
+   },
+   {
+    "title": "File:Pink Valentine's Day yogurt coated pretzels in a bowl with glass mason jar on wood table (15782743424).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pink_Valentine%27s_Day_yogurt_coated_pretzels_in_a_bowl_with_glass_mason_jar_on_wood_table_(15782743424).jpg",
+    "width": 4028,
+    "height": 2490,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Personal Creations",
+    "description": "",
+    "file": "5-8.jpg",
+    "sharp": 24
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "飲むヨーグルト",
+  "results": []
+ },
+ {
+  "k": 7,
+  "query": "ウインナー ソーセージ",
+  "results": [
+   {
+    "title": "File:Sausage making-H-5-edited2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sausage_making-H-5-edited2.jpg",
+    "width": 2134,
+    "height": 2846,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "László Szalai (Beyond silence)",
+    "description": "Ordinary sausage making in Hungary.",
+    "file": "7-1.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "File:Embutidos en una carniceria del Mercado Municipal de Sao Paulo.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Embutidos_en_una_carniceria_del_Mercado_Municipal_de_Sao_Paulo.jpg",
+    "width": 4133,
+    "height": 2658,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Wilfredo Rodríguez (Wilfredor)",
+    "description": "Cured sausages hanging over a butcher stall of the Mercado Municipal. The Mercado Municipal, opened in 1933 to plans by the office of Ramos de Azevedo and known in the city as the Mercadão. São Paulo, Brazil.",
+    "file": "7-2.jpg",
+    "sharp": 56
+   },
+   {
+    "title": "File:Pølse med potetmos.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:P%C3%B8lse_med_potetmos.jpg",
+    "width": 3024,
+    "height": 4032,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Kjetil Ree",
+    "description": "Hot dogs with mashed potatoes.",
+    "file": "7-3.jpg",
+    "sharp": 19
+   },
+   {
+    "title": "File:Russian Sausage Making.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Russian_Sausage_Making.jpg",
+    "width": 1200,
+    "height": 800,
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "artist": "Rklawton",
+    "description": "Russian sausage making, Shatsk, Ryazan Oblast, Russia, 2005. Robert Lawton (self).",
+    "file": "7-4.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:Sausage at Kredarica.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sausage_at_Kredarica.jpg",
+    "width": 900,
+    "height": 1600,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Gvjekoslav",
+    "description": "Kobasice u domu na Kredarici",
+    "file": "7-5.jpg",
+    "sharp": 16
+   },
+   {
+    "title": "File:Homemade chicken sausage.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Homemade_chicken_sausage.jpg",
+    "width": 2048,
+    "height": 1536,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Roozitaa",
+    "description": "کالباس مرغ خانگی",
+    "file": "7-6.jpg",
+    "sharp": 12
+   },
+   {
+    "title": "File:A New Zealand beef steak with corn and sausage with potatoes with dinner set in café de coral.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_New_Zealand_beef_steak_with_corn_and_sausage_with_potatoes_with_dinner_set_in_caf%C3%A9_de_coral.jpg",
+    "width": 5184,
+    "height": 3888,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Peachyeung316",
+    "description": "A New Zealand beef steak with corn and sausage with potatoes with dinner set in café de coral at Yuen Long, Hong Kong",
+    "file": "7-7.jpg",
+    "sharp": 21
+   },
+   {
+    "title": "File:Grilling Sausages (Unsplash).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grilling_Sausages_(Unsplash).jpg",
+    "width": 4272,
+    "height": 2848,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "The Digital Marketing Collaboration thedmcsa",
+    "description": "Johannesburg, South Africa",
+    "file": "7-8.jpg",
+    "sharp": 13
+   }
+  ]
+ },
+ {
+  "k": 8,
+  "query": "Sliced ham",
+  "results": [
+   {
+    "title": "File:Sliced cooked ham.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sliced_cooked_ham.jpg",
+    "width": 4615,
+    "height": 2583,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Anna.Massini",
+    "description": "Sliced cooked ham",
+    "file": "8-1.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:Lettuce sandwich with smoked ham & sliced cheeze IMGP7261wiki2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lettuce_sandwich_with_smoked_ham_%26_sliced_cheeze_IMGP7261wiki2.jpg",
+    "width": 4000,
+    "height": 3000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Advancemirror",
+    "description": "Lettuce sandwich with smoked ham &amp; sliced cheeze",
+    "file": "8-2.jpg",
+    "sharp": 19
+   },
+   {
+    "title": "File:Ham sausage slices.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ham_sausage_slices.jpg",
+    "width": 3000,
+    "height": 3000,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Fumikas Sagisavas",
+    "description": "Ham sausage slices",
+    "file": "8-3.jpg",
+    "sharp": 52
+   },
+   {
+    "title": "File:Glazed and sliced ham.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Glazed_and_sliced_ham.jpg",
+    "width": 2048,
+    "height": 1536,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Michael Coté from Austin, Texas, Texas",
+    "description": "Glazed and sliced ham",
+    "file": "8-4.jpg",
+    "sharp": 22
+   },
+   {
+    "title": "File:Sliced Iberico ham (Jamón ibérico).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sliced_Iberico_ham_(Jam%C3%B3n_ib%C3%A9rico).jpg",
+    "width": 4000,
+    "height": 3000,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "François Nguyen",
+    "description": "Sliced Iberico ham",
+    "file": "8-5.jpg",
+    "sharp": 44
+   },
+   {
+    "title": "File:Ham sausage.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ham_sausage.jpg",
+    "width": 1920,
+    "height": 1280,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Hyeon-Jeong Suk",
+    "description": "Ham sausage",
+    "file": "8-6.jpg",
+    "sharp": 12
+   },
+   {
+    "title": "File:Easter breakfast in Serbia (close-up).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Easter_breakfast_in_Serbia_(close-up).jpg",
+    "width": 5184,
+    "height": 3888,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Petar Milošević",
+    "description": "Easter breakfast (3 May 2021, Serbian cuisine); Easter eggs, Pepper salade with garlic, Rye bread (whole rye grains), Cinnamon cakes, main dish: eggs, cheese, ham, Horseradish, Scallions. It is also popular in North Macedonia, Montenegro and Republika Srpska. A similar meal is eaten in Slovenia but ",
+    "file": "8-7.jpg",
+    "sharp": 37
+   },
+   {
+    "title": "File:Lettuce sandwich with smoked ham & sliced cheese IMG 20200328 105549 4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lettuce_sandwich_with_smoked_ham_%26_sliced_cheese_IMG_20200328_105549_4.jpg",
+    "width": 1088,
+    "height": 1920,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Advancemirror",
+    "description": "レタスをたくさん使った、ハムとスライスチーズをパンで挟んだサンドイッチ",
+    "file": "8-8.jpg",
+    "sharp": 25
+   }
+  ]
+ },
+ {
+  "k": 9,
+  "query": "メロンパン",
+  "results": [
+   {
+    "title": "File:Melonpan.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Melonpan.jpg",
+    "width": 2048,
+    "height": 1536,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Sakurai Midori",
+    "description": "Melonpan",
+    "file": "9-1.jpg",
+    "sharp": 18
+   },
+   {
+    "title": "File:Melon bread and green tea melon bread.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Melon_bread_and_green_tea_melon_bread.jpg",
+    "width": 4032,
+    "height": 3024,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Andy Li",
+    "description": "Bought from GuChokiPan Japanese Bakery.",
+    "file": "9-2.jpg",
+    "sharp": 27
+   },
+   {
+    "title": "File:Melon bread (with chocolate chips) 2023-11-05.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Melon_bread_(with_chocolate_chips)_2023-11-05.jpg",
+    "width": 4032,
+    "height": 3024,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Andy Li",
+    "description": "Bought from GuChokiPan Japanese Bakery.",
+    "file": "9-3.jpg",
+    "sharp": 29
+   },
+   {
+    "title": "File:おいしいメロンパン (23955068402).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E3%81%8A%E3%81%84%E3%81%97%E3%81%84%E3%83%A1%E3%83%AD%E3%83%B3%E3%83%91%E3%83%B3_(23955068402).jpg",
+    "width": 2496,
+    "height": 1408,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "audreybee",
+    "description": "20151221_073",
+    "file": "9-4.jpg",
+    "sharp": 8
+   },
+   {
+    "title": "File:メロンパン.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:%E3%83%A1%E3%83%AD%E3%83%B3%E3%83%91%E3%83%B3.JPG",
+    "width": 2848,
+    "height": 2136,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "ja:User:Nnn",
+    "description": "メロンパン",
+    "file": "9-5.jpg",
+    "sharp": 26
+   },
+   {
+    "title": "File:レーズンパンとメロンパン---2023-09-30.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E3%83%AC%E3%83%BC%E3%82%BA%E3%83%B3%E3%83%91%E3%83%B3%E3%81%A8%E3%83%A1%E3%83%AD%E3%83%B3%E3%83%91%E3%83%B3---2023-09-30.jpg",
+    "width": 4624,
+    "height": 3468,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "RuinDig/Yuki Uchida",
+    "description": "レーズンパンとメロンパン",
+    "file": "9-6.jpg",
+    "sharp": 24
+   },
+   {
+    "title": "File:アイスメロンパン.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E3%82%A2%E3%82%A4%E3%82%B9%E3%83%A1%E3%83%AD%E3%83%B3%E3%83%91%E3%83%B3.jpg",
+    "width": 1800,
+    "height": 1800,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "KKPCW",
+    "description": "名古屋市中区の大須商店街にある「はぴぱん」のアイスメロンパン。",
+    "file": "9-7.jpg",
+    "sharp": 19
+   },
+   {
+    "title": "File:桔梗信玄餅メロンパン.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E6%A1%94%E6%A2%97%E4%BF%A1%E7%8E%84%E9%A4%85%E3%83%A1%E3%83%AD%E3%83%B3%E3%83%91%E3%83%B3.jpg",
+    "width": 2160,
+    "height": 2160,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kyu3a",
+    "description": "ローソンが桔梗屋とコラボして作ったメロンパン「桔梗信玄餅メロンパン」。",
+    "file": "9-8.jpg",
+    "sharp": 40
+   }
+  ]
+ },
+ {
+  "k": 10,
+  "query": "菓子パン",
+  "results": [
+   {
+    "title": "File:Sweet Bread Mountain.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sweet_Bread_Mountain.jpg",
+    "width": 6016,
+    "height": 4016,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Donatas Dabravolskas",
+    "description": "Sunset in Rio de Janeiro, Brazil. Sugarloaf Mountain is visible in the left background.",
+    "file": "10-1.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:Marusou Uzumaki-sando (sweet bread), Miyakojima, Okinawa, Japan.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Marusou_Uzumaki-sando_(sweet_bread),_Miyakojima,_Okinawa,_Japan.jpg",
+    "width": 1280,
+    "height": 960,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Tail furry",
+    "description": "伊良部島「まるそう」のうずまきサンド。宮古島で売っていたものをお土産として購入して自宅で撮影したもの。2005年6月撮影。",
+    "file": "10-2.jpg",
+    "sharp": 13
+   },
+   {
+    "title": "File:\"sweet bread\", Accra.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%22sweet_bread%22,_Accra.jpg",
+    "width": 3024,
+    "height": 4032,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "S*c*hart",
+    "description": "Every morning the ladies call out \"SUWEEEET BREAD\". Many carry the huge platter around on their heads as they go from place to place.",
+    "file": "10-3.jpg",
+    "sharp": 37
+   },
+   {
+    "title": "File:Pan Dulce or \"Sweet Bread\".jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pan_Dulce_or_%22Sweet_Bread%22.jpg",
+    "width": 1390,
+    "height": 1047,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "wendolyne78",
+    "description": "Pan Dulce which literally translates to \"Sweet Bread\" in English are pastries that are consumed in Mexico and other parts of Latin America. These sweet treats can be found at your local Panaderia (bakery) and come in different shapes, colors and sizes.",
+    "file": "10-4.jpg",
+    "sharp": 34
+   },
+   {
+    "title": "File:Sweet bread cuernito.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sweet_bread_cuernito.jpg",
+    "width": 3264,
+    "height": 2448,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "ゴスロリ",
+    "description": "Mexican sweet bread called cuernito",
+    "file": "10-5.jpg",
+    "sharp": 23
+   },
+   {
+    "title": "File:Golden-Krust-Rock-Cake.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Golden-Krust-Rock-Cake.jpg",
+    "width": 2880,
+    "height": 1740,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Evan-Amos",
+    "description": "A Golden Krust-brand rock cake. A Caribbean food that is a dense sweet bread.",
+    "file": "10-6.jpg",
+    "sharp": 20
+   },
+   {
+    "title": "File:Pan dulce cabinet on Los Bisquets Obregon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pan_dulce_cabinet_on_Los_Bisquets_Obregon.jpg",
+    "width": 4096,
+    "height": 3072,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "MadeByHumansOnEarth",
+    "description": "Photo of pan dulce showcased on a glass cabinet mounted on a wall, offered by a Bisquets Obregon establishment on Mexico City, Tlalpan, Coaplaza",
+    "file": "10-7.jpg",
+    "sharp": 41
+   },
+   {
+    "title": "File:Kotake Sandpan (sweet bread), Joetsu, Niigata, Japan.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kotake_Sandpan_(sweet_bread),_Joetsu,_Niigata,_Japan.jpg",
+    "width": 4032,
+    "height": 3024,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Tail furry",
+    "description": "新潟県上越市にある小竹製菓のサンドパン",
+    "file": "10-8.jpg",
+    "sharp": 23
+   }
+  ]
+ },
+ {
+  "k": 11,
+  "query": "納豆 ご飯",
+  "results": [
+   {
+    "title": "File:Natto TamagokakeGohan 09.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Natto_TamagokakeGohan_09.jpg",
+    "width": 3024,
+    "height": 3024,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "ノボホショコロトソ",
+    "description": "日本の納豆卵かけご飯",
+    "file": "11-1.jpg",
+    "sharp": 24
+   },
+   {
+    "title": "File:Natto-kake gohan4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Natto-kake_gohan4.jpg",
+    "width": 3424,
+    "height": 2739,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "ノボホショコロトソ",
+    "description": "日本の納豆かけご飯",
+    "file": "11-2.jpg",
+    "sharp": 21
+   },
+   {
+    "title": "File:Natto TamagokakeGohan 12.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Natto_TamagokakeGohan_12.jpg",
+    "width": 3024,
+    "height": 3024,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "ノボホショコロトソ",
+    "description": "日本の納豆卵かけご飯",
+    "file": "11-3.jpg",
+    "sharp": 18
+   },
+   {
+    "title": "File:Natto TamagokakeGohan 07.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Natto_TamagokakeGohan_07.jpg",
+    "width": 4032,
+    "height": 3024,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "ノボホショコロトソ",
+    "description": "日本の納豆卵かけご飯",
+    "file": "11-4.jpg",
+    "sharp": 21
+   },
+   {
+    "title": "File:Natto TamagokakeGohan 14.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Natto_TamagokakeGohan_14.jpg",
+    "width": 4032,
+    "height": 3024,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "ノボホショコロトソ",
+    "description": "納豆卵かけご飯",
+    "file": "11-5.jpg",
+    "sharp": 22
+   },
+   {
+    "title": "File:Natto TamagokakeGohan 04.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Natto_TamagokakeGohan_04.jpg",
+    "width": 2862,
+    "height": 2862,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "ノボホショコロトソ",
+    "description": "日本の納豆卵かけご飯",
+    "file": "11-6.jpg",
+    "sharp": 20
+   },
+   {
+    "title": "File:Natto TamagokakeGohan 11.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Natto_TamagokakeGohan_11.jpg",
+    "width": 3024,
+    "height": 3024,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "ノボホショコロトソ",
+    "description": "日本の納豆卵かけご飯",
+    "file": "11-7.jpg",
+    "sharp": 21
+   },
+   {
+    "title": "File:Natto TamagokakeGohan 03.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Natto_TamagokakeGohan_03.jpg",
+    "width": 2688,
+    "height": 2688,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "ノボホショコロトソ",
+    "description": "日本の納豆卵かけご飯",
+    "file": "11-8.jpg",
+    "sharp": 18
+   }
+  ]
+ },
+ {
+  "k": 12,
+  "query": "味噌汁 和食 朝食",
+  "results": []
+ },
+ {
+  "k": 13,
+  "query": "味噌汁",
+  "results": [
+   {
+    "title": "File:Pholiota microspora miso soup 001.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pholiota_microspora_miso_soup_001.jpg",
+    "width": 3660,
+    "height": 2745,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Ocdp",
+    "description": "Tofu and Pholiota microspora miso soup.",
+    "file": "13-1.jpg",
+    "sharp": 16
+   },
+   {
+    "title": "File:Uchimame-no-misoshiru, Miso soup, Japan.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Uchimame-no-misoshiru,_Miso_soup,_Japan.jpg",
+    "width": 4032,
+    "height": 3024,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Tail furry",
+    "description": "主に正月に食べられる打ち豆の味噌汁",
+    "file": "13-2.jpg",
+    "sharp": 14
+   },
+   {
+    "title": "File:Miso Soup bowl on a table with a spoon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Miso_Soup_bowl_on_a_table_with_a_spoon.jpg",
+    "width": 3000,
+    "height": 4000,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "TechnoKittyCat",
+    "description": "A photo of miso soup",
+    "file": "13-3.jpg",
+    "sharp": 24
+   },
+   {
+    "title": "File:Miso soup overhead.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Miso_soup_overhead.jpg",
+    "width": 3024,
+    "height": 2924,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Douglas Perkins",
+    "description": "A bowl of miso soup from above. The soup contains tofu cubes. Served in Wakayama, Japan.",
+    "file": "13-4.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "File:Miso Soup 2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Miso_Soup_2.jpg",
+    "width": 1252,
+    "height": 1064,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Brücke-Osteuropa",
+    "description": "Japanese Miso Soup in Kyoto, part of a breakfast",
+    "file": "13-5.jpg",
+    "sharp": 12
+   },
+   {
+    "title": "File:Miso Soup 1.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Miso_Soup_1.JPG",
+    "width": 2100,
+    "height": 1792,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Brücke-Osteuropa",
+    "description": "Japanese Miso Soup in Hamamatsu, Japan",
+    "file": "13-6.jpg",
+    "sharp": 23
+   },
+   {
+    "title": "File:Bibimbap don and Miso soup 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bibimbap_don_and_Miso_soup_01.jpg",
+    "width": 4032,
+    "height": 3024,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "ノボホショコロトソ",
+    "description": "ビビンバ丼と味噌汁",
+    "file": "13-7.jpg",
+    "sharp": 23
+   },
+   {
+    "title": "File:Bibimbap don and Miso soup 02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bibimbap_don_and_Miso_soup_02.jpg",
+    "width": 4032,
+    "height": 3024,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "ノボホショコロトソ",
+    "description": "ビビンバ丼と味噌汁",
+    "file": "13-8.jpg",
+    "sharp": 24
+   }
+  ]
+ },
+ {
+  "k": 14,
+  "query": "焼き鮭",
+  "results": [
+   {
+    "title": "File:焼き鮭---2024-03-05.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E7%84%BC%E3%81%8D%E9%AE%AD---2024-03-05.jpg",
+    "width": 3648,
+    "height": 2736,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "RuinDig/Yuki Uchida",
+    "description": "皮付きの焼き鮭",
+    "file": "14-1.jpg",
+    "sharp": 14
+   },
+   {
+    "title": "File:ChanChanYaki 20190426.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ChanChanYaki_20190426.jpg",
+    "width": 970,
+    "height": 600,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "逃亡者",
+    "description": "ChanChanYaki",
+    "file": "14-2.jpg",
+    "sharp": 16
+   },
+   {
+    "title": "File:Cooked salmon steak.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cooked_salmon_steak.jpeg",
+    "width": 2048,
+    "height": 1363,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Hermann Kaser from London, United Kingdom",
+    "description": "A cooked salmon steak",
+    "file": "14-3.jpg",
+    "sharp": 17
+   },
+   {
+    "title": "File:Iglesia del Espíritu Santo, Landshut, Alemania, 2012-05-27, DD 02.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_del_Esp%C3%ADritu_Santo,_Landshut,_Alemania,_2012-05-27,_DD_02.JPG",
+    "width": 3279,
+    "height": 4453,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Diego Delso",
+    "description": "Church of the Holy Spirit, Landshut, Germany.",
+    "file": "14-4.jpg",
+    "sharp": 41
+   },
+   {
+    "title": "File:Derelict residential building in Rerik-West, SW view, 2026-09-07.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Derelict_residential_building_in_Rerik-West,_SW_view,_2026-09-07.jpg",
+    "width": 4952,
+    "height": 3353,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Radomianin",
+    "description": "Derelict residential building in the historic garden city of Rerik-West on Wustrow, Mecklenburg-Western Pomerania, Germany. The garden city was established from 1933 in connection with the Rerik-Kühlungsborn anti-aircraft artillery school, following the urban-planning and architectural concepts of H",
+    "file": "14-5.jpg",
+    "sharp": 51
+   },
+   {
+    "title": "File:Dorfkirche Sanitz (main door), 2025-04-20.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dorfkirche_Sanitz_(main_door),_2025-04-20.jpg",
+    "width": 5793,
+    "height": 3800,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Radomianin",
+    "description": "View of the main portal of the Lutheran village church in Sanitz in the district of Rostock. The shadow in the image is cast by a nearby birch tree.",
+    "file": "14-6.jpg",
+    "sharp": 41
+   },
+   {
+    "title": "File:Common hop on former factory wall, Ursus (Warsaw), 2024-07-20.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Common_hop_on_former_factory_wall,_Ursus_(Warsaw),_2024-07-20.jpg",
+    "width": 3258,
+    "height": 2788,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Radomianin",
+    "description": "Climbing plant Humulus lupulus on the outer wall of a former factory hall of the Ursus tractor factory in Warsaw. The weathered brick wall and the rusty gate fragment are remnants of the site's industrial past. At the time of the photograph, most of the factory halls had already been demolished, and",
+    "file": "14-7.jpg",
+    "sharp": 58
+   },
+   {
+    "title": "File:Boys playing street football in Egypt.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Boys_playing_street_football_in_Egypt.jpg",
+    "width": 2958,
+    "height": 1929,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Mohamed Hozyen Ahmed",
+    "description": "Children playing street football in Egypt, one of the most famous games in Africa. Location: Al-Mu'izz Street, at the exterior of Al-Hakim mosque - Camera location30° 03′ 17.49″ N, 31° 15′ 47.37″ E View this and other nearby images on: OpenStreetMap 30.054859; 31.263158",
+    "file": "14-8.jpg",
+    "sharp": 40
+   }
+  ]
+ }
+]

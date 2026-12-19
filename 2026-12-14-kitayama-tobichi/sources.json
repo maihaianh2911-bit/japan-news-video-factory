@@ -1,0 +1,242 @@
+{
+  "demo": false,
+  "duration_seconds": 64.4,
+  "release": {
+    "url": "",
+    "published": "2026-12-14",
+    "publisher": "",
+    "title": "和歌山県なのに和歌山と1ミリも接していない「日本唯一の飛び地の村」の謎"
+  },
+  "photos": [
+    {
+      "page": "http://wakayama-rekishi100.jp/story/062.html",
+      "title": "北山川筏下り 〜600年の歴史をたどる激流の旅〜 | わかやま歴史物語",
+      "creator": "wakayama-rekishi100.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.narakanko.com/%E5%8D%81%E6%B4%A5%E5%B7%9D%E6%9D%91/5749/",
+      "title": "瀞峡 | 奈良・三重・和歌山の三県にまたがる特別名勝の大峡谷 ...",
+      "creator": "narakanko.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://akigawamokuzai.or.jp/history/",
+      "title": "history_3.jpg",
+      "creator": "akigawamokuzai.or.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.sankei.com/article/20260503-XEK6TOXPDVJH5MIDABLMSGAZGY/",
+      "title": "和歌山・北山村でスリル満点「いかだ下り」始まる 急流で豪快な ...",
+      "creator": "sankei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.cizucu.com/ja/photos/tjTa193BZmvYnhMckb1o",
+      "title": "山あいの集落と石垣の斜面に並ぶ家々の風景 | メイとン | cizucu",
+      "creator": "cizucu.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gnossienne-1.ogg",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "和歌山と繋がっていない和歌山",
+      "lines": [
+        "日本の地図をよく見ると、和歌山県なのに、和歌山県と1ミリもつながっていない不思議な村があります。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "にほんのちずをよくみると、わかやまけんなのに、わかやまけんとイチミリもつながっていないふしぎなむらがあります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "包囲",
+      "headline": "三重と奈良に囲まれた村",
+      "lines": [
+        "紀伊半島の山奥にぽつんと浮かぶ、人口およそ400人の北山村です。",
+        "周りをぐるりと三重県と奈良県に囲まれ、自分の県である和歌山に行くには、必ず他の県を通り抜けなければなりません。"
+      ],
+      "visual": "data",
+      "value": "周囲360度が他県",
+      "evidence": "",
+      "say": [
+        "きいはんとうのやまおくにぽつんとうかぶ、じんこうおよそよんひゃくにんのきたやまむらです。",
+        "まわりをぐるりとみえけんとならけんにかこまれ、じぶんのけんであるわかやまにいくには、かならずほかのけんをとおりぬけなければなりません。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "疑問",
+      "headline": "なぜ奈良でも三重でもないのか",
+      "lines": [
+        "日本でたった一つだけ存在する、村まるごとの飛び地。",
+        "一体なぜ、これほど不自然な県境が生まれたのでしょうか。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "にほんでたったひとつだけそんざいする、むらまるごとのとびち。",
+        "いったいなぜ、これほどふしぜんなけんきょうがうまれたのでしょうか。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "http://wakayama-rekishi100.jp/story/062.html",
+      "image_urls": [
+        "http://wakayama-rekishi100.jp/story/062.html",
+        "https://www.narakanko.com/%E5%8D%81%E6%B4%A5%E5%B7%9D%E6%9D%91/5749/"
+      ]
+    },
+    {
+      "label": "廃藩置県",
+      "headline": "運命を分けた1本の川",
+      "lines": [
+        "答えは、村のすぐ横を流れる川にありました。",
+        "かつてこの村の人々は、切り出した丸太をイカダに組み、熊野川を下って河口の新宮という町へ運んで暮らしていました。"
+      ],
+      "visual": "photo",
+      "value": "1871年 廃藩置県",
+      "evidence": "",
+      "say": [
+        "こたえは、むらのすぐよこをながれるかわにありました。",
+        "かつてこのむらのひとびとは、きりだしたまるたをイカダにくみ、くまのがわをくだってかこうのしんぐうというまちへはこんでくらしていました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://akigawamokuzai.or.jp/history/",
+      "image_urls": [
+        "https://akigawamokuzai.or.jp/history/"
+      ]
+    },
+    {
+      "label": "決断",
+      "headline": "山ではなく川でつながる",
+      "lines": [
+        "明治4年に県境が引かれた時、商売相手の新宮が和歌山県に入ったことで、村人は重大な決断を迫られます。",
+        "もし距離の近い奈良や三重に入れば、木材を売る町と別の県になり、暮らしが成り立たなくなってしまうのです。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "めいじよねんにけんきょうがひかれたとき、しょうばいあいてのしんぐうがわかやまけんにはいったことで、むらびとはじゅうだいなけつだんをせまられます。",
+        "もしきょりのちかいならやみえにはいれば、もくざいをうるまちとべつのけんになり、くらしがなりたたなくなってしまうのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "直訴",
+      "headline": "村人たちの嘆願",
+      "lines": [
+        "そこで村人たちは「私たちは山ではなく川で和歌山とつながっている」と訴え、自ら飛び地になる道を選びました。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そこでむらびとたちは「わたしたちはやまではなくかわでわかやまとつながっている」とうったえ、みずからとびちになるみちをえらびました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "現在",
+      "headline": "今も残る筏師の誇り",
+      "lines": [
+        "丸太の上に立ったまま激流を下る伝統の技は、今も観光いかだ下りとして全国から人を集めています。",
+        "明治の決断から150年以上経った現在も、北山村は一度も他の自治体に吸収されず、誇り高い名前を守り続けています。"
+      ],
+      "visual": "photo",
+      "value": "150年以上 独立維持",
+      "evidence": "",
+      "say": [
+        "まるたのうえにたったままげきりゅうをくだるでんとうのわざは、いまもかんこういかだくだりとしてぜんこくからひとをあつめています。",
+        "めいじのけつだんからひゃくごじゅうねんいじょうたったげんざいも、きたやまむらはいちどもほかのじちたいにきゅうしゅうされず、ほこりたかいなまえをまもりつづけています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://www.sankei.com/article/20260503-XEK6TOXPDVJH5MIDABLMSGAZGY/",
+      "image_urls": [
+        "https://www.sankei.com/article/20260503-XEK6TOXPDVJH5MIDABLMSGAZGY/",
+        "https://www.cizucu.com/ja/photos/tjTa193BZmvYnhMckb1o"
+      ]
+    }
+  ]
+}

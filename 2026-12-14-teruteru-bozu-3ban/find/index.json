@@ -1,0 +1,489 @@
+[
+ {
+  "k": 1,
+  "query": "file:stories/media/2026-12-14-teruteru-bozu-3ban/washi_teruteru.jpg",
+  "results": [
+   {
+    "title": "washi_teruteru.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ図（昔ばなし裏録）",
+    "description": "composed from other pictures: stories/media/2026-12-14-teruteru-bozu-3ban/washi_teruteru.jpg",
+    "file": "1-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "file:stories/media/2026-12-14-teruteru-bozu-3ban/washi_suzu_sake.jpg",
+  "results": [
+   {
+    "title": "washi_suzu_sake.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ図（昔ばなし裏録）",
+    "description": "composed from other pictures: stories/media/2026-12-14-teruteru-bozu-3ban/washi_suzu_sake.jpg",
+    "file": "2-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "file:stories/media/2026-12-14-teruteru-bozu-3ban/washi_hasami_kage.jpg",
+  "results": [
+   {
+    "title": "washi_hasami_kage.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ図（昔ばなし裏録）",
+    "description": "composed from other pictures: stories/media/2026-12-14-teruteru-bozu-3ban/washi_hasami_kage.jpg",
+    "file": "3-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 4,
+  "query": "file:stories/media/2026-12-14-teruteru-bozu-3ban/washi_monk.jpg",
+  "results": [
+   {
+    "title": "washi_monk.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ図（昔ばなし裏録）",
+    "description": "composed from other pictures: stories/media/2026-12-14-teruteru-bozu-3ban/washi_monk.jpg",
+    "file": "4-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "file:stories/media/2026-12-14-teruteru-bozu-3ban/washi_tonosama_hare.jpg",
+  "results": [
+   {
+    "title": "washi_tonosama_hare.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ図（昔ばなし裏録）",
+    "description": "composed from other pictures: stories/media/2026-12-14-teruteru-bozu-3ban/washi_tonosama_hare.jpg",
+    "file": "5-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "file:stories/media/2026-12-14-teruteru-bozu-3ban/washi_fude_kao.jpg",
+  "results": [
+   {
+    "title": "washi_fude_kao.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ図（昔ばなし裏録）",
+    "description": "composed from other pictures: stories/media/2026-12-14-teruteru-bozu-3ban/washi_fude_kao.jpg",
+    "file": "6-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 7,
+  "query": "file:stories/media/2026-12-14-teruteru-bozu-3ban/washi_kawa_nagashi.jpg",
+  "results": [
+   {
+    "title": "washi_kawa_nagashi.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ図（昔ばなし裏録）",
+    "description": "composed from other pictures: stories/media/2026-12-14-teruteru-bozu-3ban/washi_kawa_nagashi.jpg",
+    "file": "7-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 8,
+  "query": "wiki:てるてる坊主",
+  "results": [
+   {
+    "title": "File:Teruterubouzu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Teruterubouzu.jpg",
+    "width": 660,
+    "height": 681,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Novaric at English Wikipedia",
+    "description": "Picture taken by myself in the control room of the telescope Subaru (of public access).",
+    "source": "commons/wiki",
+    "file": "8-1.jpg",
+    "sharp": 18
+   },
+   {
+    "title": "File:Tanabata Teruteru Tunnel (II).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanabata_Teruteru_Tunnel_(II).jpg",
+    "width": 4000,
+    "height": 6000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Fred Cherrygarden",
+    "description": "The “Tanabata Teruteru Tunnel” at Tanashi Shrine, Nishitokyo.",
+    "source": "commons/wiki",
+    "file": "8-2.jpg",
+    "sharp": 39
+   },
+   {
+    "title": "File:Farmhouse of Yoshino Family 20130323-08.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Farmhouse_of_Yoshino_Family_20130323-08.jpg",
+    "width": 6000,
+    "height": 4000,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Kentaro Ohno",
+    "description": "江戸東京たてもの園に移築保存されている吉野家（農家）。",
+    "source": "commons/category",
+    "file": "8-3.jpg",
+    "sharp": 19
+   },
+   {
+    "title": "File:Not for drinking (22087397568).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Not_for_drinking_(22087397568).jpg",
+    "width": 5184,
+    "height": 2838,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "John Carkeet",
+    "description": "Less than 12 hours after landing at Narita International Airport, Olivia Carkeet begins her journey of the Land of the Rising Sun with a three-day tour of Kyoto Sept. 5-7,2015. Hosted by the Camp Zama Outdoor Recreation department, the Labor Day weekend excursion marked Olivia's reunification with h",
+    "source": "commons/category",
+    "file": "8-4.jpg",
+    "sharp": 40
+   },
+   {
+    "title": "File:Orange teruterubozu 2019 3 18.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Orange_teruterubozu_2019_3_18.jpg",
+    "width": 2584,
+    "height": 4592,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Nesnad",
+    "description": "teru teru bōzu (てるてる坊主) Panasonic Lumix DMC-GX7 Mark II",
+    "source": "commons/category",
+    "file": "8-5.jpg",
+    "sharp": 11
+   },
+   {
+    "title": "File:Tanabata Teruteru Tunnel (III).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanabata_Teruteru_Tunnel_(III).jpg",
+    "width": 4000,
+    "height": 6000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Fred Cherrygarden",
+    "description": "The “Tanabata Teruteru Tunnel” at Tanashi Shrine, Nishitokyo.",
+    "source": "commons/category",
+    "file": "8-6.jpg",
+    "sharp": 49
+   },
+   {
+    "title": "File:Tanabata Teruteru Tunnel (IV).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanabata_Teruteru_Tunnel_(IV).jpg",
+    "width": 6000,
+    "height": 4000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Fred Cherrygarden",
+    "description": "The “Tanabata Teruteru Tunnel” at Tanashi Shrine, Nishitokyo.",
+    "source": "commons/category",
+    "file": "8-7.jpg",
+    "sharp": 26
+   },
+   {
+    "title": "File:Tanabata Teruteru Tunnel.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanabata_Teruteru_Tunnel.jpg",
+    "width": 6000,
+    "height": 4000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Fred Cherrygarden",
+    "description": "The “Tanabata Teruteru Tunnel” at Tanashi Shrine, Nishitokyo.",
+    "source": "commons/category",
+    "file": "8-8.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:Teru Teru Bozu (14479387338).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Teru_Teru_Bozu_(14479387338).jpg",
+    "width": 4928,
+    "height": 3264,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "bfishadow",
+    "description": "Teru teru bozu in helmet at Asakusa.",
+    "source": "commons/category",
+    "file": "8-9.jpg",
+    "sharp": 29
+   },
+   {
+    "title": "File:Teru teru bozu European.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Teru_teru_bozu_European.JPG",
+    "width": 2816,
+    "height": 2112,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Nissy-KITAQ",
+    "description": "Teru teru bozu made from scraps of European pattern cloths.",
+    "source": "commons/category",
+    "file": "8-10.jpg",
+    "sharp": 16
+   },
+   {
+    "title": "File:Teruterubozu Sugae Masumi.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Teruterubozu_Sugae_Masumi.jpg",
+    "width": 1200,
+    "height": 1800,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "菅江真澄",
+    "description": "菅江真澄『えみしのさえき』よりてるてる坊主。",
+    "source": "commons/category",
+    "file": "8-11.jpg",
+    "sharp": 61
+   },
+   {
+    "title": "File:Teruterubozu-ikebukuro2011.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Teruterubozu-ikebukuro2011.jpg",
+    "width": 1567,
+    "height": 1177,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Nesnad",
+    "description": "Teru teru bozu (てるてる坊主) is a little traditional hand-made doll made of white paper or cloth. It's to scare the rain away! This one was in Ikebukuro.",
+    "source": "commons/category",
+    "file": "8-12.jpg",
+    "sharp": 18
+   },
+   {
+    "title": "File:Teruterubozu-tokyo-2015-jan8-pd.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Teruterubozu-tokyo-2015-jan8-pd.jpg",
+    "width": 4608,
+    "height": 3072,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Nesnad",
+    "description": "Teru teru bozu (てるてる坊主)",
+    "source": "commons/category",
+    "file": "8-13.jpg",
+    "sharp": 29
+   },
+   {
+    "title": "File:TeruteruBozuTatebayashi.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:TeruteruBozuTatebayashi.JPG",
+    "width": 3072,
+    "height": 2304,
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "artist": "Taketarou",
+    "description": "てるてる坊主、Teruteru-bozu(dolls hung outside in the hope of fine weather) in Tatebayashi ,Gunma pref,Japan",
+    "source": "commons/category",
+    "file": "8-14.jpg",
+    "sharp": 29
+   },
+   {
+    "title": "File:Tissue teru teru bozu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tissue_teru_teru_bozu.jpg",
+    "width": 1280,
+    "height": 960,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "No machine-readable author provided. Zeimusu assumed (based on copyright claims).",
+    "description": "Quickly made teru teru bouzu, hanging up at my home. Created and copyrighted by myself.",
+    "source": "commons/category",
+    "file": "8-15.jpg",
+    "sharp": 8
+   },
+   {
+    "title": "File:てるてる坊主 (526273199).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E3%81%A6%E3%82%8B%E3%81%A6%E3%82%8B%E5%9D%8A%E4%B8%BB_(526273199).jpg",
+    "width": 3872,
+    "height": 2592,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Jun OHWADA",
+    "description": "雨で運動会が延期になってしまった",
+    "source": "commons/category",
+    "file": "8-16.jpg",
+    "sharp": 13
+   },
+   {
+    "title": "File:てるてる坊主 - teru-teru-bōzu (12026760326).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E3%81%A6%E3%82%8B%E3%81%A6%E3%82%8B%E5%9D%8A%E4%B8%BB_-_teru-teru-b%C5%8Dzu_(12026760326).jpg",
+    "width": 640,
+    "height": 640,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Keng Susumpow",
+    "description": "てるてる坊主 : teru-teru-bōzu",
+    "source": "commons/category",
+    "file": "8-17.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "File:へのへのもへ (19559421992).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E3%81%B8%E3%81%AE%E3%81%B8%E3%81%AE%E3%82%82%E3%81%B8_(19559421992).jpg",
+    "width": 2448,
+    "height": 2448,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "hiro",
+    "description": "Henohenomoheji on a teru teru bozu.",
+    "source": "commons/category",
+    "file": "8-18.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:ビニール傘￥359 軽井沢 (43061832892).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E3%83%93%E3%83%8B%E3%83%BC%E3%83%AB%E5%82%98%EF%BF%A5359_%E8%BB%BD%E4%BA%95%E6%B2%A2_(43061832892).jpg",
+    "width": 4160,
+    "height": 6240,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "whity",
+    "description": "IMG_6566.jpg",
+    "source": "commons/category",
+    "file": "8-19.jpg",
+    "sharp": 41
+   },
+   {
+    "title": "File:子ども一一〇番の家 (16132112191).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%AD%90%E3%81%A9%E3%82%82%E4%B8%80%E4%B8%80%E3%80%87%E7%95%AA%E3%81%AE%E5%AE%B6_(16132112191).jpg",
+    "width": 2448,
+    "height": 3264,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Nori Norisa",
+    "description": "子ども100当番の家",
+    "source": "commons/category",
+    "file": "8-20.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "File:志賀高原2015 (15744036373).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%BF%97%E8%B3%80%E9%AB%98%E5%8E%9F2015_(15744036373).jpg",
+    "width": 4000,
+    "height": 2672,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "oddstranger from Tokyo, Japan",
+    "description": "",
+    "source": "commons/category",
+    "file": "8-21.jpg",
+    "sharp": 28
+   },
+   {
+    "title": "File:東北でよく見かける「てる坊」の長崎県バージョン（？）を発見。ハンバーガーを頭に乗せてる。 (16291567209).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E5%8C%97%E3%81%A7%E3%82%88%E3%81%8F%E8%A6%8B%E3%81%8B%E3%81%91%E3%82%8B%E3%80%8C%E3%81%A6%E3%82%8B%E5%9D%8A%E3%80%8D%E3%81%AE%E9%95%B7%E5%B4%8E%E7%9C%8C%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%EF%BC%88%EF%BC%9F%EF%BC%89%E3%82%92%E7%99%BA%E8%A6%8B%E3%80%82%E3%83%8F%E3%83%B3%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%82%92%E9%A0%AD%E3%81%AB%E4%B9%97%E3%81%9B%E3%81%A6%E3%82%8B%E3%80%82_(16291567209).jpg",
+    "width": 540,
+    "height": 720,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Hajime NAKANO",
+    "description": "via Facebook ift.tt/16ZyxXu",
+    "source": "commons/category",
+    "file": "8-22.jpg",
+    "sharp": 30
+   },
+   {
+    "title": "File:高圓寺冰川神社 (49290423001).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E5%9C%93%E5%AF%BA%E5%86%B0%E5%B7%9D%E7%A5%9E%E7%A4%BE_(49290423001).jpg",
+    "width": 4000,
+    "height": 6000,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Wei-Te Wong from Taipei City, Taiwan, Republic of China",
+    "description": "Koenji Hikawa Shrine",
+    "source": "commons/category",
+    "file": "8-23.jpg",
+    "sharp": 28
+   },
+   {
+    "title": "File:高圓寺冰川神社 (49290630307).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E5%9C%93%E5%AF%BA%E5%86%B0%E5%B7%9D%E7%A5%9E%E7%A4%BE_(49290630307).jpg",
+    "width": 6000,
+    "height": 4000,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Wei-Te Wong from Taipei City, Taiwan, Republic of China",
+    "description": "Koenji Hikawa Shrine",
+    "source": "commons/category",
+    "file": "8-24.jpg",
+    "sharp": 49
+   }
+  ],
+  "wikidata": {
+   "id": "Q1052591",
+   "label": "てるてる坊主",
+   "description": "翌日の晴天を願う日本の風習の一つ"
+  }
+ },
+ {
+  "k": 9,
+  "query": "jps:てるてる坊主",
+  "results": [
+   {
+    "title": "学園新聞活字版63号 1934年8月1日",
+    "page": "https://archives.jiyu.ac.jp/newspaper/#/1934/2076",
+    "image": "https://archives.jiyu.ac.jp/newspaper/images/img3/2076-000.jpg",
+    "width": 1136,
+    "height": 1600,
+    "license": "CC BY",
+    "license_url": "",
+    "artist": "archives.jiyu.ac.jp",
+    "description": "学園新聞活字版63号 1934年8月1日",
+    "file": "9-1.jpg",
+    "sharp": 60
+   }
+  ]
+ },
+ {
+  "k": 10,
+  "query": "jps:雨乞い 浮世絵",
+  "results": []
+ },
+ {
+  "k": 11,
+  "query": "てるてる坊主",
+  "results": []
+ },
+ {
+  "k": 12,
+  "query": "music:file:stories/media/music/owner-flute-1-long.mp3",
+  "results": [
+   {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "提供音源",
+    "description": "kept in the repository: stories/media/music/owner-flute-1-long.mp3",
+    "file": "12-1.mp3",
+    "seconds": 168.2
+   }
+  ]
+ }
+]

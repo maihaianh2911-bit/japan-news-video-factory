@@ -1,0 +1,685 @@
+{
+  "demo": false,
+  "duration_seconds": 94.87,
+  "release": {
+    "url": "",
+    "published": "2026-12-09",
+    "publisher": "",
+    "title": "西南戦争：なぜ英雄・西郷隆盛は賊軍の将となったのか"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "hook-saigo.jpg",
+      "creator": "Wikimedia Commons (C. Nakagawa, public domain)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Saigo_Takamori_Portrait_by_Tokonami_Masayoshi_1887.png",
+      "title": "Saigo Takamori Portrait by Tokonami Masayoshi 1887.png",
+      "creator": "Tokonami Masayoshi (床次正精), 1842–1897",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Saigo_Takamori_Woodblock_Print_Portrait_by_Hasegawa_Sadanobu_II_1877.png",
+      "title": "Saigo Takamori Woodblock Print Portrait by Hasegawa Sadanobu II 1877.png",
+      "creator": "Hasegawa Sadanobu II",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://artplaza.geidai.ac.jp/sights/14307/",
+      "title": "外国人が撮影した古写真で見る明治の日本【誰でもミュージアム ...",
+      "creator": "artplaza.geidai.ac.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "1872-konoe-guards.jpg",
+      "creator": "commons.wikimedia.org",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archives.nijl.ac.jp/G000000253300/data/00421",
+      "title": "日本実業史博物館準備室旧蔵資料 | 詳細表示",
+      "creator": "archives.nijl.ac.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shinp%C5%ABren_Rebellion.jpg",
+      "title": "Shinpūren Rebellion.jpg - Wikimedia Commons",
+      "creator": "commons.wikimedia.org",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://lab.ndl.go.jp/dl/book/1307938?page=1",
+      "title": "征韓論之図（収載資料名：西南戦争錦絵） - Next Digital Library",
+      "creator": "lab.ndl.go.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Okubo_Toshimichi_by_Ando_Nakataro_(1861-1912),_Meiji_era,_19th_century,_oil_on_canvas_-_Tokyo_National_Museum_-_DSC05568.JPG",
+      "title": "Portrait of Okubo Toshimichi by Ando Nakataro (1861-1912), Meiji era, 19th century, oil on canvas - Tokyo National Museum - DSC05568.JPG",
+      "creator": "Daderot",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://note.com/onehundredmoon/n/n5c388afa9383",
+      "title": "鹿児島暴徒肖像略伝｜月岡芳年コレクター",
+      "creator": "note.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Six_samurai_of_Satsuma.jpg",
+      "title": "Six samurai of Satsuma.jpg",
+      "creator": "内田九一",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://kagopic.com/site-of-powder-magazine/",
+      "title": "陸軍火薬庫跡",
+      "creator": "kagopic.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://ja.ukiyo-e.org/image/metro/1594-C009-001",
+      "title": "月岡芳年による浮世絵「「鹿児島明暗録」 「篠原国幹」」",
+      "creator": "ja.ukiyo-e.org",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Takamori_Saigo.jpg",
+      "title": "Takamori Saigo.jpg",
+      "creator": "Edoardo Chiossone (1833 - 1898)",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.thekalina.in/thomaean/p0r6e1s9u6m0p2t9i2o0n5",
+      "title": "浮世絵 明治 鹿児島の暴徒等県庁乱入の図 浮世絵 月岡芳年 作 ...",
+      "creator": "thekalina.in",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Seinansenso_snou.jpg",
+      "title": "Seinansenso snou.jpg",
+      "creator": "TukiokaYositoshi（1839-1892）",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kumamoto_Castle_oldphoto_1874.jpg",
+      "title": "Kumamoto Castle oldphoto 1874.jpg",
+      "creator": "Tomishige Rihei",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Battle-of-Tabaruzaka.jpg",
+      "title": "Battle-of-Tabaruzaka.jpg",
+      "creator": "Sensai Eitaku (Kobayashi Eitaku)",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:A_storehouse_with_bullet_holes_at_Tabaru-zaka_in_Seinan_War_-_ca1880_-_Tomishige_Rihei.png",
+      "title": "A storehouse with bullet holes at Tabaru-zaka in Seinan War - ca1880 - Tomishige Rihei.png",
+      "creator": "Tomishige Rihei",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Keishitai2.jpg",
+      "title": "Keishitai2.jpg",
+      "creator": "不明",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:NDL-DC_1312614-Yamazaki_Toshinobu-%E9%80%86%E5%BE%92%E9%AB%98%E5%8D%83%E7%A9%82%E7%B1%A0%E5%B1%B1-%E6%98%8E%E6%B2%BB10-cmb.jpg",
+      "title": "NDL-DC 1312614-Yamazaki Toshinobu-逆徒高千穂籠山-明治10-cmb.jpg",
+      "creator": "Yamazaki Toshinobu",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://christianciui.com/buy-unveil-04736322053-courtliness",
+      "title": "歌川芳虎 鹿児島城山戦争之図】浮世絵 西南戦争 永島孟斎 A21B ...",
+      "creator": "christianciui.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:ShiroyamaBattle.jpg",
+      "title": "ShiroyamaBattle.jpg",
+      "creator": "Mosai Nagashima (Yoshitora Utagawa)",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.harashobo.com/ukiyoe/ukiyoe_detail.php?print_id=29276",
+      "title": "周延 西郷城山戦死図 | 浮世絵 | 原書房 神田神保町",
+      "creator": "harashobo.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://auctions.yahoo.co.jp/jp/auction/c1136341314",
+      "title": "Yahoo!オークション - 【コレクション特別出品】西南戦争 西郷 ...",
+      "creator": "auctions.yahoo.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Satsuma_rebellion_(War_deads).jpg",
+      "title": "Satsuma rebellion (War deads).jpg",
+      "creator": "Takesada Kawaguchi, unknown",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Near_Ueki_in_Seinan_War_-_1877_-_Ueno_Hikoma.png",
+      "title": "Near Ueki in Seinan War - 1877 - Ueno Hikoma.png",
+      "creator": "Ueno Hikoma",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://ja.m.wikibooks.org/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB:%E6%96%B0%E7%9A%87%E5%B1%85%E6%96%BC%E3%83%86%E6%AD%A3%E6%AE%BF%E6%86%B2%E6%B3%95%E7%99%BA%E5%B8%83%E5%BC%8F%E4%B9%8B%E5%9B%B3-Illustration_of_the_Issuing_of_the_State_Constitution_in_the_State_Chamber_of_the_New_Imperial_Palace_(Shin_k%C5%8Dkyo_ni_oite_seiden_kenp%C5%8D_happushiki_no_zu)_MET_DP147644.jpg",
+      "title": "ファイル:新皇居於テ正殿憲法発布式之図-Illustration of the ...",
+      "creator": "ja.m.wikibooks.org",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Saigo_Takamori_statue_@_Ueno_Park_(11096162313).jpg",
+      "title": "Saigo Takamori statue @ Ueno Park (11096162313).jpg",
+      "creator": "Guilhem Vellut from Annecy, France",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "saigo-ishikawa.jpg",
+      "creator": "Wikimedia Commons (Ishikawa Shizumasa, public domain)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Saigo_Takamori_(Shiroyamach%C5%8D,_Kagoshima)_VLux5_hdsr_04.jpg",
+      "title": "Statue of Saigo Takamori (Shiroyamachō, Kagoshima) VLux5 hdsr 04.jpg",
+      "creator": "Hyppolyte de Saint-Rambert",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "Satie Gymnopedie No 3 performed by Michael Laucke.flac",
+    "page": "https://commons.wikimedia.org/wiki/File:Satie_Gymnopedie_No_3_performed_by_Michael_Laucke.flac",
+    "creator": "Mlaucke",
+    "license": "Public domain"
+  },
+  "scenes": [
+    {
+      "label": "西南戦争",
+      "headline": "なぜ英雄は、\n賊軍の将となったのか",
+      "lines": [
+        "1877年、日本で最後の内戦が起こりました。",
+        "西南戦争。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1877",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "西郷隆盛",
+      "headline": "明治維新の最大の功労者",
+      "lines": [
+        "明治維新の最大の功労者・西郷隆盛が、自らつくった政府に弓を引いた戦いです。",
+        "なぜ英雄は、賊軍の将となったのか。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1877年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Saigo_Takamori_Portrait_by_Tokonami_Masayoshi_1887.png",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Saigo_Takamori_Portrait_by_Tokonami_Masayoshi_1887.png",
+        "https://commons.wikimedia.org/wiki/File:Saigo_Takamori_Woodblock_Print_Portrait_by_Hasegawa_Sadanobu_II_1877.png"
+      ]
+    },
+    {
+      "label": "改革",
+      "headline": "徴兵令・廃刀令・秩禄処分",
+      "lines": [
+        "きっかけは、武士の特権を奪う改革でした。",
+        "徴兵令、廃刀令、秩禄処分。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1873年〜1876年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://artplaza.geidai.ac.jp/sights/14307/",
+      "image_urls": [
+        "https://artplaza.geidai.ac.jp/sights/14307/",
+        ""
+      ]
+    },
+    {
+      "label": "士族",
+      "headline": "各地で不満が爆発",
+      "lines": [
+        "およそ190万人の士族が職も収入も失い、各地で不満が爆発します。"
+      ],
+      "visual": "photo",
+      "value": "約190万人",
+      "evidence": "職も収入も失った士族",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1876年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://archives.nijl.ac.jp/G000000253300/data/00421",
+      "image_urls": [
+        "https://archives.nijl.ac.jp/G000000253300/data/00421",
+        "https://commons.wikimedia.org/wiki/File:Shinp%C5%ABren_Rebellion.jpg"
+      ]
+    },
+    {
+      "label": "下野",
+      "headline": "盟友・大久保利通と対立",
+      "lines": [
+        "一方、西郷は征韓論で盟友・大久保利通と対立して下野し、鹿児島で私学校を開きました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "一方、西郷は征韓論で盟友・大久保利通と対立して下野し、鹿児島でしがっこうを開きました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "1873年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://lab.ndl.go.jp/dl/book/1307938?page=1",
+      "image_urls": [
+        "https://lab.ndl.go.jp/dl/book/1307938?page=1",
+        "https://commons.wikimedia.org/wiki/File:Portrait_of_Okubo_Toshimichi_by_Ando_Nakataro_(1861-1912),_Meiji_era,_19th_century,_oil_on_canvas_-_Tokyo_National_Museum_-_DSC05568.JPG",
+        "https://note.com/onehundredmoon/n/n5c388afa9383"
+      ]
+    },
+    {
+      "label": "私学校",
+      "headline": "事実上の独立地域",
+      "lines": [
+        "生徒は2万人を超え、鹿児島は事実上の独立地域となります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1874年〜1877年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Six_samurai_of_Satsuma.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Six_samurai_of_Satsuma.jpg"
+      ]
+    },
+    {
+      "label": "火薬庫",
+      "headline": "火薬庫を襲撃",
+      "lines": [
+        "1877年1月、政府が鹿児島の弾薬を密かに運び出そうとしたことで、生徒たちが火薬庫を襲撃。",
+        "西郷暗殺の噂も流れ、もはや止められませんでした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1877年1月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://kagopic.com/site-of-powder-magazine/",
+      "image_urls": [
+        "https://kagopic.com/site-of-powder-magazine/",
+        "https://ja.ukiyo-e.org/image/metro/1594-C009-001",
+        "https://commons.wikimedia.org/wiki/File:Takamori_Saigo.jpg"
+      ]
+    },
+    {
+      "label": "出陣",
+      "headline": "西郷軍が出陣",
+      "lines": [
+        "2月17日、大雪の中、約1万3000人の西郷軍が出陣します。"
+      ],
+      "visual": "photo",
+      "value": "約1万3000人",
+      "evidence": "大雪の中、西郷軍が出陣",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1877年2月17日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://www.thekalina.in/thomaean/p0r6e1s9u6m0p2t9i2o0n5",
+      "image_urls": [
+        "https://www.thekalina.in/thomaean/p0r6e1s9u6m0p2t9i2o0n5",
+        "https://commons.wikimedia.org/wiki/File:Seinansenso_snou.jpg"
+      ]
+    },
+    {
+      "label": "熊本城",
+      "headline": "難攻不落の熊本城",
+      "lines": [
+        "しかし、難攻不落の熊本城で50日以上足止めされ、北の田原坂では17昼夜の激戦に。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しかし、難攻不落の熊本城で50日以上足止めされ、北のたばるざかでは17昼夜の激戦に。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "1877年2月〜4月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Kumamoto_Castle_oldphoto_1874.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kumamoto_Castle_oldphoto_1874.jpg",
+        "https://commons.wikimedia.org/wiki/File:Battle-of-Tabaruzaka.jpg"
+      ]
+    },
+    {
+      "label": "田原坂",
+      "headline": "17昼夜の激戦",
+      "lines": [
+        "政府軍が1日に撃った弾は、およそ32万発。"
+      ],
+      "visual": "photo",
+      "value": "約32万発",
+      "evidence": "政府軍が1日に撃った弾",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1877年3月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:A_storehouse_with_bullet_holes_at_Tabaru-zaka_in_Seinan_War_-_ca1880_-_Tomishige_Rihei.png",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:A_storehouse_with_bullet_holes_at_Tabaru-zaka_in_Seinan_War_-_ca1880_-_Tomishige_Rihei.png"
+      ]
+    },
+    {
+      "label": "敗走",
+      "headline": "わずか約370人で鹿児島へ",
+      "lines": [
+        "兵力も装備も及ばぬ西郷軍は敗走し、9月1日、わずか約370人で鹿児島へ帰還します。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1877年9月1日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Keishitai2.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Keishitai2.jpg",
+        "https://commons.wikimedia.org/wiki/File:NDL-DC_1312614-Yamazaki_Toshinobu-%E9%80%86%E5%BE%92%E9%AB%98%E5%8D%83%E7%A9%82%E7%B1%A0%E5%B1%B1-%E6%98%8E%E6%B2%BB10-cmb.jpg"
+      ]
+    },
+    {
+      "label": "城山",
+      "headline": "約5万の政府軍が包囲",
+      "lines": [
+        "城山に立てこもった彼らを、約5万の政府軍が包囲。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1877年9月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://christianciui.com/buy-unveil-04736322053-courtliness",
+      "image_urls": [
+        "https://christianciui.com/buy-unveil-04736322053-courtliness"
+      ]
+    },
+    {
+      "label": "総攻撃",
+      "headline": "城山への総攻撃",
+      "lines": [
+        "9月24日午前4時、総攻撃が始まります。"
+      ],
+      "visual": "photo",
+      "value": "総攻撃",
+      "evidence": "9月24日 午前4時",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1877年9月24日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:ShiroyamaBattle.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:ShiroyamaBattle.jpg"
+      ]
+    },
+    {
+      "label": "最期",
+      "headline": "「晋どん、もうここらでよか」",
+      "lines": [
+        "銃弾に倒れた西郷は、「晋どん、もうここらでよか」と言い残し、享年49で最期を迎えました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "銃弾に倒れた西郷は、「しんどん、もうここらでよか」と言い残し、享年49で最期を迎えました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "1877年9月24日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://www.harashobo.com/ukiyoe/ukiyoe_detail.php?print_id=29276",
+      "image_urls": [
+        "https://www.harashobo.com/ukiyoe/ukiyoe_detail.php?print_id=29276",
+        "https://auctions.yahoo.co.jp/jp/auction/c1136341314"
+      ]
+    },
+    {
+      "label": "結果",
+      "headline": "武士の武力反乱",
+      "lines": [
+        "両軍の戦死者は約1万3000人。戦費は政府歳入の8割にのぼり、武士の武力反乱はここで終わります。"
+      ],
+      "visual": "photo",
+      "value": "約1万3000人",
+      "evidence": "両軍の戦死者",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1877年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Satsuma_rebellion_(War_deads).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Satsuma_rebellion_(War_deads).jpg",
+        "https://commons.wikimedia.org/wiki/File:Near_Ueki_in_Seinan_War_-_1877_-_Ueno_Hikoma.png"
+      ]
+    },
+    {
+      "label": "恩赦",
+      "headline": "賊名の取り消し",
+      "lines": [
+        "しかし1889年、恩赦で西郷の賊名は取り消され、のちに上野公園に銅像が建ちました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1889年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://ja.m.wikibooks.org/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB:%E6%96%B0%E7%9A%87%E5%B1%85%E6%96%BC%E3%83%86%E6%AD%A3%E6%AE%BF%E6%86%B2%E6%B3%95%E7%99%BA%E5%B8%83%E5%BC%8F%E4%B9%8B%E5%9B%B3-Illustration_of_the_Issuing_of_the_State_Constitution_in_the_State_Chamber_of_the_New_Imperial_Palace_(Shin_k%C5%8Dkyo_ni_oite_seiden_kenp%C5%8D_happushiki_no_zu)_MET_DP147644.jpg",
+      "image_urls": [
+        "https://ja.m.wikibooks.org/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB:%E6%96%B0%E7%9A%87%E5%B1%85%E6%96%BC%E3%83%86%E6%AD%A3%E6%AE%BF%E6%86%B2%E6%B3%95%E7%99%BA%E5%B8%83%E5%BC%8F%E4%B9%8B%E5%9B%B3-Illustration_of_the_Issuing_of_the_State_Constitution_in_the_State_Chamber_of_the_New_Imperial_Palace_(Shin_k%C5%8Dkyo_ni_oite_seiden_kenp%C5%8D_happushiki_no_zu)_MET_DP147644.jpg",
+        "https://commons.wikimedia.org/wiki/File:Saigo_Takamori_statue_@_Ueno_Park_(11096162313).jpg"
+      ]
+    },
+    {
+      "label": "結末",
+      "headline": "国民の英雄として",
+      "lines": [
+        "政府に背いた男が、国民の英雄として残った。",
+        "それが、西南戦争の結末でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "現在",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Statue_of_Saigo_Takamori_(Shiroyamach%C5%8D,_Kagoshima)_VLux5_hdsr_04.jpg"
+      ]
+    }
+  ]
+}

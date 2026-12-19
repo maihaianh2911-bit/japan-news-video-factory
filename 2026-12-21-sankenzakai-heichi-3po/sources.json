@@ -1,0 +1,255 @@
+{
+  "demo": false,
+  "duration_seconds": 66.01,
+  "release": {
+    "url": "",
+    "published": "2026-12-21",
+    "publisher": "",
+    "title": "たった「3歩」で3つの県を一周できる！？山奥ではなく田んぼの真ん中にある日本唯一の平地「三県境」の謎"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tripoint_of_Gunma,_Saitama_and_Tochigi_prefectures_202011-2.jpg",
+      "title": "Tripoint of Gunma, Saitama and Tochigi prefectures 202011-2.jpg",
+      "creator": "Suikotei",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kazo_Watarase_River_Most_Downstream_1.JPG",
+      "title": "Kazo Watarase River Most Downstream 1.JPG",
+      "creator": "京浜にけ",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Watarase-Yusuichi.jpg",
+      "title": "Watarase-Yusuichi.jpg",
+      "creator": "MaedaAkihiko",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Prefectural_border_of_Tochigi-Gunma-Saitama2.jpg",
+      "title": "Prefectural border of Tochigi-Gunma-Saitama2.jpg",
+      "creator": "切干大根",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Standing_on_sankenkyo_20220503.jpg",
+      "title": "Standing on sankenkyo 20220503.jpg",
+      "creator": "DiKnK8713",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "3歩で3県一周",
+      "headline": "",
+      "lines": [
+        "たった「3歩」歩くだけで、栃木・群馬・埼玉の3つの県を一瞬で一周できてしまう不思議な場所が関東平野にあります。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "たったさんぽ歩くだけで、栃木、群馬、埼玉のみっつの県を一瞬でいっしゅうできてしまう不思議な場所が関東平野にあります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "全国の三県境は山か川",
+      "headline": "日本の三県境はほぼ全てが険しい山頂か川の真ん中",
+      "lines": [
+        "3つの県が交わる「三県境」は日本全国に40か所以上ありますが、普通は険しい山の頂上や大きな川の真ん中で、簡単には立てません。"
+      ],
+      "visual": "data",
+      "value": "全国40か所以上",
+      "evidence": "",
+      "say": [
+        "みっつの県が交わるさんけんざかいはにほん全国に40か所以上ありますが、普通は険しい山のちょうじょうや大きな川の真ん中で、簡単には立てません。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "田んぼの真ん中に県境",
+      "headline": "栃木市・板倉町・加須市が田んぼのあぜ道で合流",
+      "lines": [
+        "ところが栃木県栃木市、群馬県板倉町、埼玉県加須市が交わるこの場所だけは、なんと平らな田んぼの脇にあります。",
+        "最寄りの駅からでも歩いて7分ほどで行ける、全国で唯一の「平地の三県境」です。"
+      ],
+      "visual": "photo",
+      "value": "平地にある三県境",
+      "evidence": "",
+      "say": [
+        "ところが栃木県とちぎし、群馬県いたくらまち、埼玉県かぞしが交わるこの場所だけは、なんと平らな田んぼの脇にあります。",
+        "最寄りの駅からでも歩いてななふんほどで行ける、全国でゆいいつの、へいちのさんけんざかいです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Tripoint_of_Gunma,_Saitama_and_Tochigi_prefectures_202011-2.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Tripoint_of_Gunma,_Saitama_and_Tochigi_prefectures_202011-2.jpg"
+      ]
+    },
+    {
+      "label": "昔はここが川だった",
+      "headline": "明治時代までは蛇行する渡良瀬川の真ん中だった",
+      "lines": [
+        "なぜ平地に三県境が生まれたのか。実は明治時代まで、この地点には大きく曲がりくねった「渡良瀬川」が流れていたからです。"
+      ],
+      "visual": "photo",
+      "value": "かつての渡良瀬川",
+      "evidence": "",
+      "say": [
+        "なぜへいちにさんけんざかいが生まれたのか。実は明治時代まで、この地点には大きく曲がりくねった、わたらせがわが流れていたからです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Kazo_Watarase_River_Most_Downstream_1.JPG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kazo_Watarase_River_Most_Downstream_1.JPG"
+      ]
+    },
+    {
+      "label": "川を移して県境が残った",
+      "headline": "洪水対策で川を南へ移し「元の県境線」が陸に残留",
+      "lines": [
+        "度重なる洪水を防ぐため、明治から大正にかけて川の流れを南側へ真っすぐ付け替え、元の川底は埋め立てられて水田に変わりました。"
+      ],
+      "visual": "photo",
+      "value": "大正の大改修",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Watarase-Yusuichi.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Watarase-Yusuichi.jpg"
+      ]
+    },
+    {
+      "label": "2016年に正式測量",
+      "headline": "3市町が合同で測量し失われていた境界杭を復元",
+      "lines": [
+        "ところが県境の線だけは昔の川の跡に残されたままになり、2016年に3つの自治体が合同で測量して正式な交点が確定したのです。"
+      ],
+      "visual": "photo",
+      "value": "平成28年に確定",
+      "evidence": "",
+      "say": [
+        "ところがけんざかいの線だけは昔の川の跡に残されたままになり、2016年にみっつの自治体が合同で測量して正式なこうてんが確定したのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Prefectural_border_of_Tochigi-Gunma-Saitama2.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Prefectural_border_of_Tochigi-Gunma-Saitama2.jpg"
+      ]
+    },
+    {
+      "label": "両足と片手で3県制覇",
+      "headline": "右足が栃木・左足が群馬・片手が埼玉という体験も",
+      "lines": [
+        "今では綺麗な遊歩道も整えられ、登山靴も船もいらず、子どもからお年寄りまで3歩で3つの県をまたげる人気スポットになっています。"
+      ],
+      "visual": "photo",
+      "value": "わずか3秒の旅",
+      "evidence": "",
+      "say": [
+        "今では綺麗な遊歩道も整えられ、とざんぐつも船もいらず、子どもからお年寄りまでさんぽでみっつの県をまたげる人気スポットになっています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Standing_on_sankenkyo_20220503.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Standing_on_sankenkyo_20220503.jpg"
+      ]
+    },
+    {
+      "label": "治水が生んだ奇跡の地図",
+      "headline": "100年前の川の流れを今に伝える平地の三県境",
+      "lines": [
+        "田んぼの真ん中に引かれた不思議な県境は、先人たちが大河の洪水と闘った100年前の記憶を静かに伝えているのです。"
+      ],
+      "visual": "data",
+      "value": "治水工事の記憶",
+      "evidence": "",
+      "say": [
+        "田んぼの真ん中に引かれた不思議なけんざかいは、先人たちがたいがの洪水と闘った100年前の記憶を静かに伝えているのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    }
+  ]
+}

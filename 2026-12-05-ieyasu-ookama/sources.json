@@ -1,0 +1,340 @@
+{
+  "demo": false,
+  "duration_seconds": 65.08,
+  "release": {
+    "url": "",
+    "published": "2026-12-05",
+    "publisher": "新井白石『藩翰譜』、名将言行録ほか",
+    "title": "敵の処刑道具を持ち帰ろうとした徳川家康を一喝した家臣"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "01.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "09.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "03.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "04.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "05.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "06.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "07.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "08.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "09.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "10.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "11.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "12.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "13.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "02.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "14.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "15.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "16.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": null,
+  "scenes": [
+    {
+      "label": "家臣の一喝",
+      "headline": "家康を一喝した家臣",
+      "lines": [
+        "敵が残した処刑道具を喜んで持ち帰ろうとした徳川家康は、たった一人の家臣に一喝されました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Mở đầu: Ieyasu hớn hở bên hai cái vạc sắt, rồi cắt cứng sang người gia thần chỉ tay quát lên (mặt ở trên cao, không bị chữ hook che).",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "安倍川の大釜",
+      "headline": "河原の大きな鉄の釜",
+      "lines": [
+        "武田家が滅びたあと、新たに手に入れた駿河の地を家康が巡回していたときのことです。",
+        "安倍川の河原に、見たこともないほど大きな鉄の釜が二つ置かれているのを見つけました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "武田けが滅びたあと、新たに手に入れた駿河の地を家康が巡回していたときのことです。",
+        "安倍川の河原に、見たこともないほど大きな鉄の釜が二つ置かれているのを見つけました。"
+      ],
+      "cut": "slide",
+      "why": "Ieyasu cưỡi ngựa đi tuần vùng Suruga, rồi hai cái vạc sắt khổng lồ trên bãi sông Abe.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "処刑道具の正体",
+      "headline": "罪人を煮る処刑道具",
+      "lines": [
+        "物を無駄にしない家康は、「これは珍しい、城へ運んで大切に使おう」と上機嫌で命じます。",
+        "実はその大釜、武田の時代から罪人を釜ゆでにするために使われていた恐ろしい処刑道具でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "物を無駄にしない家康は、「これは珍しい、城へ運んで大切に使おう」と上機嫌で命じます。",
+        "実はそのオオガマ、武田の時代から罪人を釜ゆでにするために使われていた、恐ろしい処刑道具でした。"
+      ],
+      "cut": "fade",
+      "why": "Ieyasu vui vẻ ra lệnh mang về, rồi cận cảnh cái vạc tối tăm — sự thật đáng sợ.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "鬼作左・本多重次",
+      "headline": "立ちはだかった鬼作左",
+      "lines": [
+        "まわりの家臣たちが家康の機嫌を損ねるのを恐れて黙り込むなか、鬼作左と呼ばれた本多重次だけが立ちはだかります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "まわりの家臣たちが家康の機嫌を損ねるのを恐れて黙り込むなか、オニサクザと呼ばれたホンダシゲツグだけが立ちはだかります。"
+      ],
+      "cut": "flash",
+      "why": "Các gia thần cúi đầu im lặng, rồi Honda Shigetsugu 'Oni Sakuza' đứng chắn.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "今すぐ叩き割れ",
+      "headline": "今すぐここで叩き割れ",
+      "lines": [
+        "重次は釜を運ぶ人夫たちを呼び止めると、「殿のお許しなどいらぬ、今すぐここで叩き割れ！」と命じました。",
+        "重たい槌が振り下ろされ、家康お気に入りの大釜はその場で木っ端みじんに砕け散ります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "シゲツグは釜を運ぶ人夫たちを呼び止めると、「トノのお許しなどいらぬ、今すぐここでたたき割れ！」と命じました。",
+        "重たいツチが振り下ろされ、家康お気に入りのオオガマは、その場で木っ端みじんに砕け散ります。"
+      ],
+      "cut": "hard",
+      "why": "Shigetsugu ra lệnh, búa giáng xuống, vạc vỡ tan tành.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "天下を治める者",
+      "headline": "民の心が離れた理由",
+      "lines": [
+        "知らせを聞いて駆けつけた家康の前へ進み出ると、重次は一歩も引かずにこう言い放ちました。",
+        "「天下を治めるお方が、人を煮殺すようなむごい道具を城に置いてどうなさいますか！」。",
+        "「武田が滅びたのも、こうしたむごい仕置きで民の心が離れたからでございます」。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "知らせを聞いて駆けつけた家康の前へ進み出ると、シゲツグは一歩も引かずにこう言い放ちました。",
+        "「天下を治めるお方が、人を煮殺すようなむごい道具を城に置いてどうなさいますか！」。",
+        "「武田が滅びたのも、こうしたむごい仕置きでタミの心が離れたからでございます」。"
+      ],
+      "cut": "slide",
+      "why": "Ieyasu đến trước Shigetsugu, người gia thần nói thẳng; cảnh dân chúng cho câu 'lòng dân rời bỏ'.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "頭を下げた家康",
+      "headline": "家臣に頭を下げた家康",
+      "lines": [
+        "真っすぐな言葉にハッとした家康は、自分の浅はかさを深く恥じてその場で重次に頭を下げ、二度と残酷な刑具を近づけませんでした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "真っすぐな言葉にハッとした家康は、自分の浅はかさを深く恥じてその場でシゲツグに頭を下げ、二度と残酷な刑具を近づけませんでした。"
+      ],
+      "cut": "dip",
+      "why": "Ieyasu lặng người tự thẹn, rồi cúi đầu trước Shigetsugu — kết thúc.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    }
+  ]
+}

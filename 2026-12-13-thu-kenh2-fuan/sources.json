@@ -1,0 +1,147 @@
+{
+  "demo": false,
+  "duration_seconds": 15.84,
+  "release": {
+    "url": "",
+    "published": "2026-12-13",
+    "publisher": "",
+    "title": "映画『不安の種』レビュー（チャンネル2 試作）"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "a_00859_027.mp4",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "a_01055_027.mp4",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "a_01182_034.mp4",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "a_00795_033.mp4",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "a_00116_027.mp4",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "a_00556_048.mp4",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gnossienne-1.ogg",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "半分",
+      "headline": "半分しかない体",
+      "lines": [
+        "生け垣で「助けて」と叫ぶ男を引っ張り出すと、その体は、半分しかありませんでした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "Người kẹt trong bụi cây, tay kéo ra, rồi ngã đè: cảnh rợn nhất mở đầu.",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "バイク便",
+      "headline": "背後の声",
+      "lines": [
+        "道に迷ったバイク便の青年が、背後から助けを呼ぶ声を聞いたのが、始まりでした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "Anh giao hàng quay lại khi nghe tiếng kêu.",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "目玉",
+      "headline": "這い回る目玉",
+      "lines": [
+        "この町では、しっぽの生えた目玉のような「種」が、そこらじゅうを這い回っているのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Hạt mắt bò trên đường, rồi con mắt nhìn cậu bé.",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    }
+  ]
+}

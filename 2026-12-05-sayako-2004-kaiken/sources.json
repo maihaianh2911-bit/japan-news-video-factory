@@ -1,0 +1,320 @@
+{
+  "demo": false,
+  "duration_seconds": 65.58,
+  "release": {
+    "url": "",
+    "published": "2026-12-05",
+    "publisher": "宮内庁公式記録（紀宮清子内親王殿下お誕生日に際してのご会見 2004年4月）、朝日新聞、毎日新聞ほか",
+    "title": "批判の渦中で雅子さまを守り抜いた紀宮さまの会見"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "2005-expo-aichi-waving.jpg",
+      "creator": "Genppy / CC BY-SA 3.0",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "car-window-tired.jpg",
+      "creator": "kaigo-postseven.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "teal-suit-desk.jpg",
+      "creator": "bunshun.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "birthday-press-conference-vertical.jpg",
+      "creator": "mainichi.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "2005-expo-aichi-waving.jpg",
+      "creator": "Genppy / CC BY-SA 3.0",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://bunshun.jp/articles/photo/52705?pn=4",
+      "title": "写真](4ページ目)《きょう愛子さま初会見》「皇太子殿下のように ...",
+      "creator": "bunshun.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://jisin.jp/koushitsu/2588041/",
+      "title": "陛下や秋篠宮さまにはできない貢献》黒田清子さん 貫かれる“理想 ...",
+      "creator": "jisin.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "car-window-tired.jpg",
+      "creator": "kaigo-postseven.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "2005-expo-aichi-waving.jpg",
+      "creator": "Genppy / CC BY-SA 3.0",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "child-aiko-laughing-mother.jpg",
+      "creator": "dot.asahi.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "2005-wedding-press-conference.jpg",
+      "creator": "bunshun.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "window-waving-close.jpg",
+      "creator": "jisin.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "ujibashi-torii-sunrise.jpg",
+      "creator": "mie-eetoko.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "http://kusagusa.cocolog-nifty.com/dairy/2019/03/post-852c.html",
+      "title": "内親王・女王殿下のお着物〜紀宮清子内親王殿下（黒田清子さん ...",
+      "creator": "kusagusa.cocolog-nifty.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "空気を変えた会見",
+      "headline": "空気を一変させた\n義理の妹の答え",
+      "lines": [
+        "療養中の雅子さまに批判が集まっていた2004年、義理の妹・紀宮さまが会見で返した答えが空気を一変させました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "療養中のマサコさまに批判が集まっていた2004年、義理の妹・ノリノミヤさまが会見で返した答えが空気を一変させました。"
+      ],
+      "cut": "",
+      "why": "Dùng chân dung Sayako và Masako để giới thiệu hai người.",
+      "era": "2004年",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "重圧と批判の渦",
+      "headline": "世継ぎの重圧と\n厳しい報道",
+      "lines": [
+        "世継ぎの重圧の中で雅子さまが公務を離れると、週刊誌は連日のように厳しい記事を書き立てます。",
+        "さらに秋篠宮さままでが会見で東宮家のあり方に苦言を呈し、皇室の中の溝までが公の場で取り沙汰されました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "世継ぎの重圧の中でマサコさまが公務を離れると、週刊誌は連日のように厳しい記事を書き立てます。",
+        "さらにアキシノノミヤさままでが会見でトウグウケのあり方に苦言を呈し、皇室の中の溝までが公の場で取り沙汰されました。"
+      ],
+      "cut": "fade",
+      "why": "Từ Masako sang Akishino khi lời đọc đổi người.",
+      "era": "2004年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "誕生日会見の質問",
+      "headline": "記者がぶつけた\n厳しい質問",
+      "lines": [
+        "そんな渦中で開かれた、たった一人の義理の妹、紀宮さまの誕生日会見。",
+        "記者たちは、小姑にあたる内親王からも厳しい言葉が出るのではないかと、質問をぶつけます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そんな渦中で開かれた、たった一人の義理の妹、ノリノミヤさまの誕生日会見。",
+        "記者たちは、コジュウトメにあたる内親王からも厳しい言葉が出るのではないかと、質問をぶつけます。"
+      ],
+      "cut": "fade",
+      "why": "Chân dung Sayako, tiếp đến hình tư liệu buổi tiếp xúc báo chí.",
+      "era": "2004年4月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://bunshun.jp/articles/photo/52705?pn=4"
+      ]
+    },
+    {
+      "label": "紀宮さまの答え",
+      "headline": "計り知れない\nお立場とご苦労",
+      "lines": [
+        "しかし紀宮さまは、静かな声でこう答えました。",
+        "「東宮妃殿下のお立場やご苦労は、私などには計り知れない重さがあると思います」。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しかしノリノミヤさまは、静かな声でこう答えました。",
+        "「トウグウヒデンカのお立場やご苦労は、わたくしなどには計り知れない重さがあると思います」。"
+      ],
+      "cut": "fade",
+      "why": "Giữ trên Sayako khi dẫn lời, rồi chuyển sang Masako.",
+      "era": "静かな覚悟",
+      "quotes": [
+        1
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://jisin.jp/koushitsu/2588041/",
+      "image_urls": [
+        "https://jisin.jp/koushitsu/2588041/",
+        ""
+      ]
+    },
+    {
+      "label": "真っすぐな擁護",
+      "headline": "何もお気になさらず\nゆっくり休んで",
+      "lines": [
+        "さらに公務を休んでいることにも、「何もお気になさらず、ゆっくり休んでいただきたい」と、真っすぐにかばい続けたのです。",
+        "実際、紀宮さまは報道陣の目を避けて東宮御所へ足を運び、幼い愛子さまの遊び相手になって雅子さまを支えていました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "さらに公務を休んでいることにも、「何もお気になさらず、ゆっくり休んでいただきたい」と、真っすぐにかばい続けたのです。",
+        "実際、ノリノミヤさまは報道陣の目を避けてトウグウゴショへ足を運び、幼いアイコさまの遊び相手になってマサコさまを支えていました。"
+      ],
+      "cut": "fade",
+      "why": "Từ người em đến ảnh mẹ con Masako và Aiko.",
+      "era": "姉への思い",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "変わらぬ絆",
+      "headline": "結婚後も続く\n家族の夕食",
+      "lines": [
+        "翌年に結婚して黒田清子さんとなった後も、両陛下は彼女のマンションを笑顔で訪ね、一緒に夕食を囲んでいます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "翌年に結婚してクロダサヤコさんとなった後も、両陛下は彼女のマンションを笑顔で訪ね、一緒に夕食を囲んでいます。"
+      ],
+      "cut": "fade",
+      "why": "Ảnh cưới của Sayako nối sang vợ chồng Thiên hoàng.",
+      "era": "結婚後も",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "伊勢の祈り",
+      "headline": "白い装束で捧げた\n深い祈り",
+      "lines": [
+        "令和の即位礼の日、伊勢神宮の祭主として白い装束で誰よりも深く祈りを捧げていたのは、あの日、姉を守り抜いた義理の妹でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "レイワの即位礼の日、伊勢神宮のサイシュとして白い装束で誰よりも深く祈りを捧げていたのは、あの日、姉を守り抜いた義理の妹でした。"
+      ],
+      "cut": "dip",
+      "why": "Từ cổng Ise đến lễ phục thật của Sayako.",
+      "era": "令和の即位礼",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "http://kusagusa.cocolog-nifty.com/dairy/2019/03/post-852c.html"
+      ]
+    }
+  ]
+}

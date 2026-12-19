@@ -1,0 +1,233 @@
+{
+  "demo": false,
+  "duration_seconds": 66.65,
+  "release": {
+    "url": "",
+    "published": "2026-12-15",
+    "publisher": "",
+    "title": "土星の氷の衛星「エンケラドゥス」から宇宙へ噴き出す“巨大な海の柱”と生命の証拠"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Saturn%27s_moon_Enceladus_ESA513023.jpg",
+      "title": "Saturn's moon Enceladus ESA513023.jpg",
+      "creator": "European Space Agency",
+      "license": "CC BY-SA 3.0 igo",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20170912_Cassini_m12709_CIRS_Short",
+      "title": "Cassini's Infrared Saturn (Short Version)",
+      "creator": "NASA / Dan Gallagher",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Cassini_Rev_230_-_Enceladus_(40974335232).png",
+      "title": "Cassini Rev 230 - Enceladus (40974335232).png",
+      "creator": "Justin Cowart",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Dramatic_plumes,_both_large_and_small,_spray_water_ice_out_from_many_locations_along_the_famed_tiger_stripes_near_the_south_pole_of_Saturn%E2%80%99s_moon_Enceladus_in_this_image_released_on_Feb_23_(newly-found-organics-in-enceladus-plumes).jpg",
+      "title": "Dramatic plumes, both large and small, spray water ice out from many locations along the famed tiger stripes near the south pole of Saturn’s moon Enceladus in this image released on Feb 23 (newly-found-organics-in-enceladus-plumes).jpg",
+      "creator": "NASA/JPL-Caltech/Space Science Institute",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20170912_Cassini_m12709_CIRS_Long",
+      "title": "Cassini's Infrared Saturn (Directors Cut)",
+      "creator": "NASA / Dan Gallagher",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/PIA18071",
+      "title": "Ocean Inside Saturn Moon Enceladus",
+      "creator": "NASA/JPL-Caltech",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hydrothermal_activity_on_Enceladus_ESA513026.jpg",
+      "title": "Hydrothermal activity on Enceladus ESA513026.jpg",
+      "creator": "European Space Agency",
+      "license": "CC BY-SA 3.0 igo",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Inactive_hydrothermal_vents,_Galapagos_Rift_(Expl6488_9667229132).jpg",
+      "title": "Inactive hydrothermal vents, Galapagos Rift (Expl6488 9667229132).jpg",
+      "creator": "NOAA Photo Library",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20220520_M14162_SaturnMoons",
+      "title": "Saturn Moons Concept Art",
+      "creator": "NASA / GSFC",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Saturn_eclipse.jpg",
+      "title": "Saturn eclipse.jpg",
+      "creator": "NASA/JPL/Space Science Institute",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "宇宙へ噴き出す\n巨大な水の柱",
+      "lines": [
+        "地球からおよそ14億キロ離れた土星のすぐそばで、氷の星から宇宙空間へ“巨大な海の柱”が噴き出していることをご存じでしょうか。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "観測対象：土星の第2衛星エンケラドゥス（地球から約14億km）",
+      "say": [
+        "地球からおよそ14おくキロ離れた土星のすぐそばで、氷の星から宇宙空間へ“巨大な海の柱”が噴き出していることをご存じでしょうか。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Saturn%27s_moon_Enceladus_ESA513023.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Saturn%27s_moon_Enceladus_ESA513023.jpg",
+        "https://images.nasa.gov/details/GSFC_20170912_Cassini_m12709_CIRS_Short"
+      ]
+    },
+    {
+      "label": "氷の下の海",
+      "headline": "マイナス200度の氷の下に\n隠された地球規模の海",
+      "lines": [
+        "その星の名は「エンケラドゥス」。直径わずか500キロほどの小さな衛星で、表面はマイナス200度の分厚い氷に覆われています。",
+        "しかしNASAの探査機カッシーニが近づいたところ、南極のひび割れから、秒速400メートル以上の猛スピードで水蒸気と氷の粒が噴き出していたのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "直径：約500km（日本列島の幅より小さい氷の衛星）",
+      "say": [
+        "その星の名は「エンケラドュス」。直径わずか500キロほどの小さな衛星で、表面はマイナス200度の分厚い氷に覆われています。",
+        "しかしNASAの探査機カッシーニが近づいたところ、南極のひび割れから、秒速400メートル以上の猛スピードで水蒸気と氷の粒が噴き出していたのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Cassini_Rev_230_-_Enceladus_(40974335232).png",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Cassini_Rev_230_-_Enceladus_(40974335232).png",
+        "https://commons.wikimedia.org/wiki/File:Dramatic_plumes,_both_large_and_small,_spray_water_ice_out_from_many_locations_along_the_famed_tiger_stripes_near_the_south_pole_of_Saturn%E2%80%99s_moon_Enceladus_in_this_image_released_on_Feb_23_(newly-found-organics-in-enceladus-plumes).jpg"
+      ]
+    },
+    {
+      "label": "突入観測",
+      "headline": "水柱の中へ突入した\n探査機カッシーニ",
+      "lines": [
+        "カッシーニはこの巨大な水柱の真っただ中へ何度も飛び込み、宇宙へ噴き上げられた海水の成分を直接キャッチしました。",
+        "その結果、厚さ数十キロの氷の下に、星全体を包み込む広大な「液体の海」が広がっていることが判明します。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "観測ミッション：NASA探査機カッシーニによるプルーム直接採取",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://images.nasa.gov/details/GSFC_20170912_Cassini_m12709_CIRS_Long",
+      "image_urls": [
+        "https://images.nasa.gov/details/GSFC_20170912_Cassini_m12709_CIRS_Long",
+        "https://images.nasa.gov/details/PIA18071"
+      ]
+    },
+    {
+      "label": "日本の発見",
+      "headline": "東京大学などのチームが\n海底の「熱水」を証明",
+      "lines": [
+        "さらに2015年、東京大学などの研究チームがデータを詳しく解析し、暗い海の底で90度以上の「熱水」が湧き出している証拠を突き止めました。",
+        "それは数十億年前の地球で、最初の生命が誕生した環境と驚くほどよく似ていました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "2015年発表：海底に90℃以上の熱水噴出孔が存在（Nature誌）",
+      "say": [
+        "さらに2015年、東京大学などの研究チームがデータを詳しく解析し、暗い海の底で90どいじょうの「熱水」が湧き出している証拠を突き止めました。",
+        "それは数十億年前の地球で、最初の生命が誕生した環境と驚くほどよく似ていました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Hydrothermal_activity_on_Enceladus_ESA513026.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Hydrothermal_activity_on_Enceladus_ESA513026.jpg",
+        "https://commons.wikimedia.org/wiki/File:Inactive_hydrothermal_vents,_Galapagos_Rift_(Expl6488_9667229132).jpg"
+      ]
+    },
+    {
+      "label": "最後のピース",
+      "headline": "DNAに不可欠な「リン」も発見\n太陽系で最も生命に近い海",
+      "lines": [
+        "そして2023年には、生命のDNAを作る最後の必須パーツである「リン」までが、地球の海の数百倍という高い濃度で見つかっています。",
+        "太陽系で地球以外に生命が息づく可能性が最も高い場所は、今も土星の隣で静かに海を噴き上げ続けています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "2023年発表：高濃度のリン酸を確認・生命必須元素が揃う",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://images.nasa.gov/details/GSFC_20220520_M14162_SaturnMoons",
+      "image_urls": [
+        "https://images.nasa.gov/details/GSFC_20220520_M14162_SaturnMoons",
+        "https://commons.wikimedia.org/wiki/File:Saturn_eclipse.jpg"
+      ]
+    }
+  ]
+}

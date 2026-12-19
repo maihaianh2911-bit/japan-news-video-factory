@@ -1,0 +1,321 @@
+{
+  "demo": false,
+  "duration_seconds": 71.59,
+  "release": {
+    "url": "",
+    "published": "2026-12-21",
+    "publisher": "",
+    "title": "なんでクラゲは脳みそも心臓もないのに5億年も絶滅せえへんの？死ぬ直前に赤ちゃんへ若返る「ベニクラゲ」の裏生態"
+  },
+  "photos": [
+    {
+      "page": "https://archive.org/details/noaa-oe-video-okeanos-explorations-ex1907-dailyupdates-nov7-media-dive07-jellyfish",
+      "title": "The Twitchy Jelly - NOAA Ocean Exploration",
+      "creator": "United States. National Oceanic and Atmospheric Administration. Ocean Exploration",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Jellyfish_at_Monterey_Bay_Aquarium_4_2024-01-11.webm",
+      "title": "Jellyfish at Monterey Bay Aquarium 4 2024-01-11.webm",
+      "creator": "Fastily",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archive.org/details/noaa-oe-video-video-shorts-ex1502-jelly1",
+      "title": "Jellyfish - NOAA Ocean Exploration",
+      "creator": "United States. National Oceanic and Atmospheric Administration. Ocean Exploration",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Jellyfish_in_Vr%C3%A5ngo.webm",
+      "title": "Jellyfish in Vrångo.webm",
+      "creator": "Praveen Ramachandran",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archive.org/details/noaa-oe-video-okeanos-explorations-ex1907-logs-nov3-media-blooming-jelly",
+      "title": "Blooming Jellyfish - NOAA Ocean Exploration",
+      "creator": "United States. National Oceanic and Atmospheric Administration. Ocean Exploration",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Okeanos_Explorer_PR_and_USVI_Dive_8-_Psychedelic_Medusa-NOAA-1280x720.webm",
+      "title": "Okeanos Explorer PR and USVI Dive 8- Psychedelic Medusa-NOAA-1280x720.webm",
+      "creator": "National Oceanic and Atmospheric Administration",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Turritopsis_nutricula_Kamo.jpg",
+      "title": "Turritopsis nutricula Kamo.jpg",
+      "creator": "Totti",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Phantom_Jellyfish_Off_of_the_Melchior_Islands.webm",
+      "title": "Phantom Jellyfish Off of the Melchior Islands.webm",
+      "creator": "MasterfulNerd",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Memorial_pamphlet_containing_certain_drawings_of_Medusae-fig.76.jpg",
+      "title": "Memorial pamphlet containing certain drawings of Medusae-fig.76.jpg",
+      "creator": "William K. Brooks",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archive.org/details/noaa-oe-video-okeanos-explorations-ex2104-gallery-media-redjelly",
+      "title": "Red Jellyfish - NOAA Ocean Exploration",
+      "creator": "United States. National Oceanic and Atmospheric Administration. Ocean Exploration",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Jellyfish-_2016_Deepwater_Exploration_of_the_Marianas.webm",
+      "title": "Jellyfish- 2016 Deepwater Exploration of the Marianas.webm",
+      "creator": "oceanexplorergov",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:20131206_Istanbul_018.jpg",
+      "title": "20131206 Istanbul 018.jpg",
+      "creator": "Mark Ahsmann",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Spot-Winged_Comb_Jelly_(Ocyropsis_maculata)_-_August_2026.webm",
+      "title": "Spot-Winged Comb Jelly (Ocyropsis maculata) - August 2026.webm",
+      "creator": "TropicLens",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archive.org/details/noaa-oe-video-okeanos-explorations-ex1907-dailyupdates-nov7-media-dive07-jellyfish",
+      "title": "The Twitchy Jelly - NOAA Ocean Exploration",
+      "creator": "United States. National Oceanic and Atmospheric Administration. Ocean Exploration",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:131221_Engetsu_Island_Shirahama_Wakayama_pref_Japan01s3.jpg",
+      "title": "131221 Engetsu Island Shirahama Wakayama pref Japan01s3.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Okeanos_Explorer_PR_and_USVI_Dive_8-_Psychedelic_Medusa-NOAA-1280x720.webm",
+      "title": "Okeanos Explorer PR and USVI Dive 8- Psychedelic Medusa-NOAA-1280x720.webm",
+      "creator": "National Oceanic and Atmospheric Administration",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archive.org/details/noaa-oe-video-okeanos-explorations-ex1907-logs-nov3-media-blooming-jelly",
+      "title": "Blooming Jellyfish - NOAA Ocean Exploration",
+      "creator": "United States. National Oceanic and Atmospheric Administration. Ocean Exploration",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archive.org/details/noaa-oe-video-okeanos-explorations-ex2104-gallery-media-redjelly",
+      "title": "Red Jellyfish - NOAA Ocean Exploration",
+      "creator": "United States. National Oceanic and Atmospheric Administration. Ocean Exploration",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "fluffing-a-duck.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "脳ゼロ心臓ゼロで5億年",
+      "headline": "",
+      "lines": [
+        "なんでクラゲは脳みそも心臓もないのに、恐竜より昔の5億年前から一度も絶滅せえへんの？",
+        "ただ波に流されるビニール袋みたいな生き物やと思うかもしれませんが、実はコイツら",
+        "死ぬ直前に赤ちゃんへ若返る不老不死モンスターです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "なんでクラゲは脳みそも心臓もないのに、きょうりゅうより昔の5億年前から一度もぜつめつせえへんの？",
+        "ただ波に流されるビニール袋みたいな生き物やと思うかもしれませんが、実はコイツら",
+        "死ぬちょくぜんに赤ちゃんへわかがえるふろうふしモンスターです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://archive.org/details/noaa-oe-video-okeanos-explorations-ex1907-dailyupdates-nov7-media-dive07-jellyfish",
+      "image_urls": [
+        "https://archive.org/details/noaa-oe-video-okeanos-explorations-ex1907-dailyupdates-nov7-media-dive07-jellyfish",
+        "https://commons.wikimedia.org/wiki/File:Jellyfish_at_Monterey_Bay_Aquarium_4_2024-01-11.webm",
+        "https://archive.org/details/noaa-oe-video-video-shorts-ex1502-jelly1"
+      ]
+    },
+    {
+      "label": "水分95％のスナイパー",
+      "headline": "",
+      "lines": [
+        "体の95％が水でできていて、エネルギーを食う脳みそを持たないことで究極の省エネを実現しています。",
+        "そのくせ触手にはミクロの毒針が仕込まれていて、獲物が触れた瞬間に銃弾並みの速さで毒を撃ち込みます。",
+        "脳みそゼロやのに反射神経だけスナイパー級なん怖すぎやろ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "体のきゅうじゅうごパーセントが水でできていて、エネルギーをくう脳みそを持たないことできゅうきょくのしょうエネを実現しています。",
+        "そのくせ触手にはミクロの毒針が仕込まれていて、獲物が触れた瞬間に銃弾並みの速さで毒を撃ち込みます。",
+        "脳みそゼロやのにはんしゃしんけいだけスナイパーきゅうなん怖すぎやろ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Jellyfish_in_Vr%C3%A5ngo.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Jellyfish_in_Vr%C3%A5ngo.webm",
+        "https://archive.org/details/noaa-oe-video-okeanos-explorations-ex1907-logs-nov3-media-blooming-jelly",
+        "https://commons.wikimedia.org/wiki/File:Okeanos_Explorer_PR_and_USVI_Dive_8-_Psychedelic_Medusa-NOAA-1280x720.webm"
+      ]
+    },
+    {
+      "label": "ベニクラゲの人生2周目",
+      "headline": "",
+      "lines": [
+        "また日本の海にもいる体長1センチの「ベニクラゲ」は、寿命やケガで死にそうになると団子のように縮んで海底へ沈みます。",
+        "そこから自分の細胞をリセットして、生まれたての「ポリプ」という赤ちゃんの姿へ丸ごと若返ってしまうのです。",
+        "ピンチで赤ちゃんから人生2周目とかチートにも程があるわ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "またにほんの海にもいるたいちょういっセンチのベニクラゲは、じゅみょうやケガで死にそうになるとだんごのように縮んで海底へ沈みます。",
+        "そこから自分の細胞をリセットして、生まれたての「ポリプ」という赤ちゃんの姿へ丸ごと若返ってしまうのです。",
+        "ピンチで赤ちゃんからじんせいにしゅうめとかチートにもほどがあるわ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Turritopsis_nutricula_Kamo.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Turritopsis_nutricula_Kamo.jpg",
+        "https://commons.wikimedia.org/wiki/File:Phantom_Jellyfish_Off_of_the_Melchior_Islands.webm",
+        "https://commons.wikimedia.org/wiki/File:Memorial_pamphlet_containing_certain_drawings_of_Medusae-fig.76.jpg",
+        "https://archive.org/details/noaa-oe-video-okeanos-explorations-ex2104-gallery-media-redjelly"
+      ]
+    },
+    {
+      "label": "無限クローン増殖",
+      "headline": "",
+      "lines": [
+        "あと魚に食べられない限りこの若返りを何度でも繰り返せるうえ、赤ちゃんの状態からクローンまで増やして海へ飛び立ちます。",
+        "人間でいうと80歳のおじいちゃんが翌朝いきなり保育園児に戻って、分身まで増えて出てくるような現象です。",
+        "年金も戸籍も一発で崩壊するレベルの生命力やん。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "あとさかなに食べられない限りこのわかがえりを何度でも繰り返せるうえ、赤ちゃんの状態からクローンまで増やして海へ飛び立ちます。",
+        "人間でいうとハチジュッサイのおじいちゃんがよくあさいきなりほいくえんじに戻って、ぶんしんまで増えて出てくるような現象です。",
+        "ねんきんもこせきもいっぱつでほうかいするレベルの生命力やん。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Jellyfish-_2016_Deepwater_Exploration_of_the_Marianas.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Jellyfish-_2016_Deepwater_Exploration_of_the_Marianas.webm",
+        "https://commons.wikimedia.org/wiki/File:20131206_Istanbul_018.jpg",
+        "https://commons.wikimedia.org/wiki/File:Spot-Winged_Comb_Jelly_(Ocyropsis_maculata)_-_August_2026.webm",
+        "https://archive.org/details/noaa-oe-video-okeanos-explorations-ex1907-dailyupdates-nov7-media-dive07-jellyfish"
+      ]
+    },
+    {
+      "label": "日本の海で老化研究",
+      "headline": "",
+      "lines": [
+        "そしてこのベニクラゲは和歌山の白浜など日本の暖かい海にも普通に漂っていて、世界中の科学者が若返り遺伝子を研究しています。",
+        "海で見かけても、5億年の大先輩すぎて気軽にツンツンできひんな。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そしてこのベニクラゲは和歌山のしらはまなどにほんの暖かい海にも普通に漂っていて、世界中の科学者がわかがえりいでんしを研究しています。",
+        "海で見かけても、5億年のだいせんぱいすぎて気軽にツンツンできひんな。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:131221_Engetsu_Island_Shirahama_Wakayama_pref_Japan01s3.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:131221_Engetsu_Island_Shirahama_Wakayama_pref_Japan01s3.jpg",
+        "https://commons.wikimedia.org/wiki/File:Okeanos_Explorer_PR_and_USVI_Dive_8-_Psychedelic_Medusa-NOAA-1280x720.webm",
+        "https://archive.org/details/noaa-oe-video-okeanos-explorations-ex1907-logs-nov3-media-blooming-jelly",
+        "https://archive.org/details/noaa-oe-video-okeanos-explorations-ex2104-gallery-media-redjelly"
+      ]
+    }
+  ]
+}

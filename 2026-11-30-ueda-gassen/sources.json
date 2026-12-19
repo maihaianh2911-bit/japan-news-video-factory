@@ -1,0 +1,458 @@
+{
+  "demo": false,
+  "duration_seconds": 65.12,
+  "release": {
+    "url": "",
+    "published": "2026-11-30",
+    "publisher": "",
+    "title": "上田城で三万八千を足止めした真田昌幸"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "hook-masayuki.jpg",
+      "creator": "大河ドラマ「真田丸」©NHK（mantan-web.jp）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://x.com/gen_senden/status/810424469567246336",
+      "title": "星野源 Gen Hoshino on X: \"星野源が徳川秀忠役で出演する大河 ...",
+      "creator": "x.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "folding-screen-wide.jpg",
+      "creator": "kagirohi.art",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://mantan-web.jp/article/20161202dog00m200015000c/photopage/026.html",
+      "title": "写真・画像 26/39枚】星野源：大ブレークにも「変化なし」 「真 ...",
+      "creator": "mantan-web.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://mantan-web.jp/article/20161202dog00m200015000c/photopage/005.html",
+      "title": "写真・画像 5/39枚】星野源：大ブレークにも「変化なし」 「真 ...",
+      "creator": "mantan-web.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.sankei.com/article/20160924-R4IBK7YHFRIDJK7BIS24YZJTTQ/",
+      "title": "真田丸の注目人物】イケイケオヤジ・真田昌幸役の草刈正雄が ...",
+      "creator": "sankei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://tvfan.kyodo.co.jp/feature-interview/column/1069308",
+      "title": "コラム 2016年注目の俳優たち】 第20回 草刈正雄 俳優人生40年を ...",
+      "creator": "tvfan.kyodo.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.jprime.jp/articles/-/6645?display=b",
+      "title": "真田昌幸役の草刈正雄「僕自身も意見がコロコロ変わる」 | 週刊 ...",
+      "creator": "jprime.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.maruka-holdings.jp/5020/",
+      "title": "DSC03171.jpg",
+      "creator": "maruka-holdings.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://note.com/takatoki_hojo/n/n34a3556ba08a",
+      "title": "真田丸」の感想まとめ──戦国を終わらせた者と終われなかった者 ...",
+      "creator": "note.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://blog.eotona.com/%E5%AE%B6%E5%BA%B7%E3%81%AB%E7%85%AE%E3%81%88%E6%B9%AF%E3%82%92%E9%A3%B2%E3%81%BE%E3%81%9B%E3%81%9F%E3%80%80%E7%9C%9F%E7%94%B0%E3%81%AE%E5%9F%8E%E3%80%80%E4%B8%8A%E7%94%B0%E5%9F%8E/",
+      "title": "家康に煮え湯を飲ませた 真田の城 上田城 | きままな旅人",
+      "creator": "blog.eotona.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://sengoku-journal.com/kassen/daiichiji-ueda-kassen",
+      "title": "第一次上田合戦｜1585年の勝因・結果と布陣図｜戦国ジャーナル",
+      "creator": "sengoku-journal.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "flood-kuniyoshi.jpg",
+      "creator": "歌川国芳「頼朝奥州平泉合戦水責之図」（部分、山田書店）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tsuchiyama_Haru_no_Ame-%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E5%8D%81%E4%B8%89%E6%AC%A1%E4%B9%8B%E5%86%85_%E5%9C%9F%E5%B1%B1_%E6%98%A5%E3%81%AE%E9%9B%A8-Spring_Rain_at_Tsuchiyama_(50th_Station_of_the_T%C5%8Dkaid%C5%8D)_MET_DP123236.jpg",
+      "title": "Tsuchiyama Haru no Ame-東海道五十三次之内 土山 春の雨-Spring Rain at Tsuchiyama (50th Station of the Tōkaidō) MET DP123236.jpg",
+      "creator": "Utagawa Hiroshige",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://mantan-web.jp/article/20161202dog00m200015000c/photopage/002.html",
+      "title": "写真・画像 2/39枚】星野源：大ブレークにも「変化なし」 「真 ...",
+      "creator": "mantan-web.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.kyoto-np.co.jp/articles/thekyoto/946907",
+      "title": "論争関ケ原合戦 #1「新説」は本当か第一人者の視座と史像｜THE ...",
+      "creator": "kyoto-np.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://serai.jp/hobby/111698",
+      "title": "家康サイコー！大河ドラマ「真田丸」徳川家康の描き方にあえて ...",
+      "creator": "serai.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://thetv.jp/news/detail/92421/517183/",
+      "title": "画像・写真 「真田丸」最終決戦！“大坂の陣”主要キャラ＆勢力を ...",
+      "creator": "thetv.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.daily.co.jp/gossip/2016/12/19/0009764008.shtml",
+      "title": "真田丸 年間MVPに「内野家康」の声…最終回も半泣き逃走に拍手 ...",
+      "creator": "daily.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E7%94%B0%E5%9F%8E_-_panoramio_(3).jpg",
+      "title": "上田城 - panoramio (3).jpg",
+      "creator": "くろふね",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%9C%9F%E7%94%B0%E7%A5%9E%E7%A4%BE_-_panoramio.jpg",
+      "title": "真田神社 - panoramio.jpg",
+      "creator": "くろふね",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://plaza.rakuten.co.jp/jimbei/diary/202108050001/",
+      "title": "真田神社の絵馬 | みんなのポケット6 - 楽天ブログ",
+      "creator": "plaza.rakuten.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "Chopin, Nocturne in C-sharp minor, Op. Posth.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chopin,_Nocturne_in_C-sharp_minor,_Op._Posth.ogg",
+    "creator": "Frédéric Chopin",
+    "license": "CC BY 3.0"
+  },
+  "scenes": [
+    {
+      "label": "フック",
+      "headline": "わずか二千五百で\n三万八千を足止め",
+      "lines": [
+        "真田昌幸は、わずか二千五百の兵で、徳川秀忠の三万八千の大軍を上田城に足止めし、関ヶ原の戦いに遅れさせました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "Masayuki (Kusakari Masao, 真田丸) mưu mô, rồi lưng Hidetada trước đại quân Tokugawa, rồi bình phong Sekigahara.",
+      "era": "1600年",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://x.com/gen_senden/status/810424469567246336",
+        ""
+      ]
+    },
+    {
+      "label": "中山道",
+      "headline": "徳川の主力軍\n中山道を美濃へ",
+      "lines": [
+        "1600年、秀忠は徳川の主力を率いて、中山道を美濃へ向かいます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "slide",
+      "why": "Hidetada (Hoshino Gen, 真田丸) mặc giáp, dẫn quân chủ lực.",
+      "era": "1600年8月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://mantan-web.jp/article/20161202dog00m200015000c/photopage/026.html",
+      "image_urls": [
+        "https://mantan-web.jp/article/20161202dog00m200015000c/photopage/026.html"
+      ]
+    },
+    {
+      "label": "降伏",
+      "headline": "頭を丸めて\n降伏を申し出る",
+      "lines": [
+        "城を明け渡せと迫る秀忠に、昌幸は、頭を丸めて降伏すると答えます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Hidetada đòi giao thành, Masayuki ngước lên giả vờ xin hàng.",
+      "era": "9月3日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://mantan-web.jp/article/20161202dog00m200015000c/photopage/005.html",
+      "image_urls": [
+        "https://mantan-web.jp/article/20161202dog00m200015000c/photopage/005.html",
+        "https://www.sankei.com/article/20160924-R4IBK7YHFRIDJK7BIS24YZJTTQ/"
+      ]
+    },
+    {
+      "label": "時間稼ぎ",
+      "headline": "降伏ではなく\n戦いの申し込み",
+      "lines": [
+        "ところが昌幸は返事を引き延ばし、そのすきに城へ兵糧と弾薬を運び込みます。",
+        "届いた返事は、降伏ではなく、戦いの申し込みでした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "zoom",
+      "why": "Masayuki liếc mắt kéo dài thời gian, rồi khoác giáp gửi lời thách đánh.",
+      "era": "9月4日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://tvfan.kyodo.co.jp/feature-interview/column/1069308",
+      "image_urls": [
+        "https://tvfan.kyodo.co.jp/feature-interview/column/1069308",
+        "https://www.jprime.jp/articles/-/6645?display=b"
+      ]
+    },
+    {
+      "label": "刈田",
+      "headline": "城の前の稲を\n刈り取る徳川勢",
+      "lines": [
+        "怒った秀忠の兵が城の前の稲を刈り取ると、数百の真田の兵が打って出て、すぐに逃げ戻ります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "slide",
+      "why": "Bông lúa chín trước thành bị gặt, rồi quân Sanada (phim 真田丸) xông ra và chạy về.",
+      "era": "9月6日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.maruka-holdings.jp/5020/",
+      "image_urls": [
+        "https://www.maruka-holdings.jp/5020/",
+        "https://note.com/takatoki_hojo/n/n34a3556ba08a"
+      ]
+    },
+    {
+      "label": "伏兵",
+      "headline": "門に押し寄せた\n徳川勢に鉄砲",
+      "lines": [
+        "追いかけた徳川の兵が門に押し寄せると、城から鉄砲が放たれ、隠れていた伏兵が横から襲いかかりました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "flash",
+      "why": "Súng trong thành bắn ra (diễn lại ở thành Ueda), phục binh từ bên sườn lao tới.",
+      "era": "9月6日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://blog.eotona.com/%E5%AE%B6%E5%BA%B7%E3%81%AB%E7%85%AE%E3%81%88%E6%B9%AF%E3%82%92%E9%A3%B2%E3%81%BE%E3%81%9B%E3%81%9F%E3%80%80%E7%9C%9F%E7%94%B0%E3%81%AE%E5%9F%8E%E3%80%80%E4%B8%8A%E7%94%B0%E5%9F%8E/",
+      "image_urls": [
+        "https://blog.eotona.com/%E5%AE%B6%E5%BA%B7%E3%81%AB%E7%85%AE%E3%81%88%E6%B9%AF%E3%82%92%E9%A3%B2%E3%81%BE%E3%81%9B%E3%81%9F%E3%80%80%E7%9C%9F%E7%94%B0%E3%81%AE%E5%9F%8E%E3%80%80%E4%B8%8A%E7%94%B0%E5%9F%8E/",
+        "https://sengoku-journal.com/kassen/daiichiji-ueda-kassen"
+      ]
+    },
+    {
+      "label": "神川",
+      "headline": "せき止めた水が\n徳川勢を流す",
+      "lines": [
+        "逃げる徳川の兵を、せき止めてあった神川の水が、一気に押し流します。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "にげるとくがわのへいを、せきとめてあったかんがわのみずが、いっきにおしながします。"
+      ],
+      "cut": "dip",
+      "why": "Tranh Kuniyoshi: quân lính bị nước lũ cuốn (minh hoạ cảnh nước sông Kangawa xả ra).",
+      "era": "9月6日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "使者",
+      "headline": "大雨で遅れた\n家康からの命令",
+      "lines": [
+        "大雨で遅れた家康の使者から、美濃へ急げと命じられ、秀忠は上田城をあきらめます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "おおあめでおくれたいえやすのししゃから、みのへいそげとめいじられ、ひでただはうえだじょうをあきらめます。"
+      ],
+      "cut": "fade",
+      "why": "Mưa lớn (tranh Hiroshige), Hidetada đành bỏ thành Ueda.",
+      "era": "9月9日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Tsuchiyama_Haru_no_Ame-%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E5%8D%81%E4%B8%89%E6%AC%A1%E4%B9%8B%E5%86%85_%E5%9C%9F%E5%B1%B1_%E6%98%A5%E3%81%AE%E9%9B%A8-Spring_Rain_at_Tsuchiyama_(50th_Station_of_the_T%C5%8Dkaid%C5%8D)_MET_DP123236.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Tsuchiyama_Haru_no_Ame-%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E5%8D%81%E4%B8%89%E6%AC%A1%E4%B9%8B%E5%86%85_%E5%9C%9F%E5%B1%B1_%E6%98%A5%E3%81%AE%E9%9B%A8-Spring_Rain_at_Tsuchiyama_(50th_Station_of_the_T%C5%8Dkaid%C5%8D)_MET_DP123236.jpg",
+        "https://mantan-web.jp/article/20161202dog00m200015000c/photopage/002.html"
+      ]
+    },
+    {
+      "label": "関ヶ原",
+      "headline": "関ヶ原の戦い\nわずか半日で決着",
+      "lines": [
+        "9月15日、関ヶ原の戦いは、わずか半日で決着します。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "flash",
+      "why": "Bình phong trận Sekigahara, Ieyasu (Uchino Seiyō) ở doanh trại thắng trận.",
+      "era": "9月15日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.kyoto-np.co.jp/articles/thekyoto/946907",
+      "image_urls": [
+        "https://www.kyoto-np.co.jp/articles/thekyoto/946907",
+        "https://serai.jp/hobby/111698"
+      ]
+    },
+    {
+      "label": "遅参",
+      "headline": "5日遅れの秀忠\n家康は激怒",
+      "lines": [
+        "秀忠が近江にたどり着いたのは、その5日後でした。",
+        "家康は激しく怒り、しばらく秀忠に会おうとしませんでした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "slide",
+      "why": "Hidetada đến trễ, Ieyasu nổi giận.",
+      "era": "9月20日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://thetv.jp/news/detail/92421/517183/",
+      "image_urls": [
+        "https://thetv.jp/news/detail/92421/517183/",
+        "https://www.daily.co.jp/gossip/2016/12/19/0009764008.shtml"
+      ]
+    },
+    {
+      "label": "今",
+      "headline": "「落ちない城」で\n合格を祈る受験生",
+      "lines": [
+        "徳川の大軍を二度追い返した上田城の真田神社には、いま、「落ちない城」にあやかろうと、受験生が合格を祈りに来ます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "dip",
+      "why": "Thành Ueda hôm nay, đền Sanada, thẻ ema 不落城 cầu đỗ.",
+      "era": "現在",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E7%94%B0%E5%9F%8E_-_panoramio_(3).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E7%94%B0%E5%9F%8E_-_panoramio_(3).jpg",
+        "https://commons.wikimedia.org/wiki/File:%E7%9C%9F%E7%94%B0%E7%A5%9E%E7%A4%BE_-_panoramio.jpg",
+        "https://plaza.rakuten.co.jp/jimbei/diary/202108050001/"
+      ]
+    }
+  ]
+}

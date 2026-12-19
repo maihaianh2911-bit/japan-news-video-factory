@@ -1,0 +1,145 @@
+{
+  "demo": false,
+  "duration_seconds": 16.91,
+  "release": {
+    "url": "",
+    "published": "2026-12-12",
+    "publisher": "",
+    "title": "ミレー「晩鐘」の秘密（チャンネル14 試作）"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "01-fuufu.mp4",
+      "creator": "ジャン＝フランソワ・ミレー「晩鐘」1857–1859年（オルセー美術館, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "02-millet.mp4",
+      "creator": "ナダール撮影「ジャン＝フランソワ・ミレー」（パブリックドメイン, Wikimedia Commons）を額に入れてコードで合成",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "03-inori.mp4",
+      "creator": "ジャン＝フランソワ・ミレー「晩鐘」1857–1859年（オルセー美術館, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "04-kago.mp4",
+      "creator": "ジャン＝フランソワ・ミレー「晩鐘」1857–1859年（オルセー美術館, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "晩鐘",
+      "headline": "晩鐘の秘密",
+      "lines": [
+        "ミレーの「晩鐘」で祈る夫婦の足元には、ある秘密が隠されていました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "Cả bức tranh trên nền đen, máy tiến vào hai vợ chồng đang cầu nguyện.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "ミレー",
+      "headline": "ミレー 1859年",
+      "lines": [
+        "描いたのは、農民の画家ミレー。1859年のことです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Ảnh Millet trong khung gỗ cổ, nhãn năm 1859, như video mẫu.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "祈り",
+      "headline": "祈る二人",
+      "lines": [
+        "夫は帽子を握りしめ、妻は手を合わせて、うつむいています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Máy đi từ bàn tay người chồng cầm mũ sang người vợ chắp tay.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "かご",
+      "headline": "かごの下",
+      "lines": [
+        "ところが、足元のかごの下から、のちに思いもよらないものが見つかったのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Máy hạ xuống cái giỏ dưới chân hai người, xung quanh tối dần.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    }
+  ]
+}

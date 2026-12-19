@@ -1,0 +1,603 @@
+{
+  "demo": false,
+  "duration_seconds": 65.99,
+  "release": {
+    "url": "",
+    "published": "2026-12-14",
+    "publisher": "",
+    "title": "もし地球の回転が止まったら"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "kaiten.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "tomaru.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Scramble_from_above,_SHIBUYA_SKY_(49367160502)_(cropped).jpg",
+      "title": "Scramble from above, SHIBUYA SKY (49367160502) (cropped).jpg",
+      "creator": "Sei F from Tokyo, Japan",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Into_the_vortex_(potw2150a).jpg",
+      "title": "Into the vortex (potw2150a).jpg",
+      "creator": "Zdeněk Bardon (bardon.cz)/ESO",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "tokyo.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "jet-vapor-cone.jpg",
+      "creator": "ja.wikipedia.org",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kansei.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "nagedasu.mp4",
+      "creator": "写真: carshares.jp（住宅街の写真）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kuuki.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "2004-cyclone-catarina-iss.jpg",
+      "creator": "Astronaut photograph ISS008-E-19646 was taken March 7, 2004, with a Kodak DCS760 digital camera equipped with an 50-mm l / Public domain",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Pilger,_NE_tornadoes.jpg",
+      "title": "Pilger, NE tornadoes.jpg",
+      "creator": "Photographer: Brent Koops Publisher &amp; Credit: NOAA Photo Library - NOAA Weather in Focus Photo Contest 2015",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://news.yahoo.co.jp/expert/articles/2491078d170ea1d8a83bf6f1a8163b81045ed660",
+      "title": "台風後は魚が爆釣！？ 荒れた海がもたらす大漁のメカニズム（お ...",
+      "creator": "news.yahoo.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.bloomberg.com/jp/news/articles/2026-11-26/TP2XQUT96OSP00",
+      "title": "米カリフォルニア州沿岸、記録的大潮で水害ピーク－桟橋一部崩落 ...",
+      "creator": "bloomberg.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shizuka.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "ichinen.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "nishi.mp4",
+      "creator": "地形データ（Terrain Tiles: Mapzen／AWS Open Data、ETOPO1: NOAA NCEI ほか）の海底の起伏をもとにコードで描いた干上がった大地と太陽の動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "yokogiru.mp4",
+      "creator": "地形データ（Terrain Tiles: Mapzen／AWS Open Data、ETOPO1: NOAA NCEI ほか）の海底の起伏をもとにコードで描いた干上がった大地と太陽の動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://unsplash.com/ja/%E5%86%99%E7%9C%9F/%E3%81%B2%E3%81%B3%E5%89%B2%E3%82%8C%E3%81%9F%E7%A0%82%E6%BC%A0%E3%81%AE%E5%9C%B0%E9%9D%A2%E3%81%AB%E3%81%AF%E6%9E%AF%E3%82%8C%E3%81%9F%E6%9C%A8%E3%80%85%E3%81%A8%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8%E8%89%B2%E3%81%AE%E7%A0%82%E4%B8%98%E3%81%8C%E5%BA%83%E3%81%8C%E3%81%A3%E3%81%A6%E3%81%84%E3%81%9F-i6_kEUK0Dj0",
+      "title": "ひび割れた砂漠の地面には枯れた木々とオレンジ色の砂丘が広がっ ...",
+      "creator": "unsplash.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Night_Longyearbyen.jpg",
+      "title": "Night Longyearbyen.jpg",
+      "creator": "Bjørn Christian Tørrissen",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "blue-marble-1972.jpg",
+      "creator": "Harrison Schmitt / Apollo 17 / Public domain",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "fukurami1.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "fukurami2.mp4",
+      "creator": "コードで描いた地球の断面の模式図（ふくらみと海の厚さは誇張）、動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "nagareru1.mp4",
+      "creator": "コードで描いた地球の断面の模式図（ふくらみと海の厚さは誇張）、動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "nagareru2.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）と地形データをもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "tairiku.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）と地形データをもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "futatsu.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）と地形データをもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Moynaq,_Aral_Sea_(6226807306).jpg",
+      "title": "Moynaq, Aral Sea (6226807306).jpg",
+      "creator": "Arian Zwegers",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "saigo.mp4",
+      "creator": "地形データ（Terrain Tiles: Mapzen／AWS Open Data、ETOPO1: NOAA NCEI ほか）の海底の起伏をもとにコードで描いた干上がった大地と太陽の動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "停止",
+      "headline": "地球の回転が止まったら",
+      "lines": [
+        "もし今この瞬間、地球の回転が、",
+        "ピタリと止まったら…。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0,
+        1
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "気づかない",
+      "headline": "猛スピードで回る地球",
+      "lines": [
+        "私たちは気づいていませんが、",
+        "地球は猛スピードで回っています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Scramble_from_above,_SHIBUYA_SKY_(49367160502)_(cropped).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Scramble_from_above,_SHIBUYA_SKY_(49367160502)_(cropped).jpg",
+        "https://commons.wikimedia.org/wiki/File:Into_the_vortex_(potw2150a).jpg"
+      ]
+    },
+    {
+      "label": "東京",
+      "headline": "東京でも時速1300キロ",
+      "lines": [
+        "東京でも、時速1300キロ以上。",
+        "音よりも速いスピードです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "慣性",
+      "headline": "上にあるものは止まらない",
+      "lines": [
+        "地面が止まっても、",
+        "その上にあるものは止まりません。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "投げ出される",
+      "headline": "東へ投げ出される",
+      "lines": [
+        "人も、車も、家も、",
+        "すべてが音より速く、東へ投げ出されます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "風",
+      "headline": "台風よりも強い風",
+      "lines": [
+        "空気も同じです。",
+        "地球じゅうを、どんな台風よりもはるかに強い風が吹き荒れ、",
+        "森も街も削り取っていきます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Pilger,_NE_tornadoes.jpg"
+      ]
+    },
+    {
+      "label": "津波",
+      "headline": "巨大な津波",
+      "lines": [
+        "海の水は東へなだれ込み、",
+        "陸をのみ込む巨大な津波になります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://news.yahoo.co.jp/expert/articles/2491078d170ea1d8a83bf6f1a8163b81045ed660",
+      "image_urls": [
+        "https://news.yahoo.co.jp/expert/articles/2491078d170ea1d8a83bf6f1a8163b81045ed660",
+        "https://www.bloomberg.com/jp/news/articles/2026-11-26/TP2XQUT96OSP00"
+      ]
+    },
+    {
+      "label": "1日",
+      "headline": "1日が1年に",
+      "lines": [
+        "やがて嵐がおさまっても、空はもう元には戻りません。",
+        "1日の長さが、1年になるのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "やがて嵐がおさまっても、空はもう元には戻りません。",
+        "いちにちのながさが、いちねんになるのです。"
+      ],
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "西",
+      "headline": "太陽は西から",
+      "lines": [
+        "太陽は西からのぼり、",
+        "半年かけて空を横切って、東へ沈みます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "昼夜",
+      "headline": "半年の昼と夜",
+      "lines": [
+        "昼の半年、地面は焼けつくように熱くなり、",
+        "夜の半年、すべてが凍りつきます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://unsplash.com/ja/%E5%86%99%E7%9C%9F/%E3%81%B2%E3%81%B3%E5%89%B2%E3%82%8C%E3%81%9F%E7%A0%82%E6%BC%A0%E3%81%AE%E5%9C%B0%E9%9D%A2%E3%81%AB%E3%81%AF%E6%9E%AF%E3%82%8C%E3%81%9F%E6%9C%A8%E3%80%85%E3%81%A8%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8%E8%89%B2%E3%81%AE%E7%A0%82%E4%B8%98%E3%81%8C%E5%BA%83%E3%81%8C%E3%81%A3%E3%81%A6%E3%81%84%E3%81%9F-i6_kEUK0Dj0",
+      "image_urls": [
+        "https://unsplash.com/ja/%E5%86%99%E7%9C%9F/%E3%81%B2%E3%81%B3%E5%89%B2%E3%82%8C%E3%81%9F%E7%A0%82%E6%BC%A0%E3%81%AE%E5%9C%B0%E9%9D%A2%E3%81%AB%E3%81%AF%E6%9E%AF%E3%82%8C%E3%81%9F%E6%9C%A8%E3%80%85%E3%81%A8%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8%E8%89%B2%E3%81%AE%E7%A0%82%E4%B8%98%E3%81%8C%E5%BA%83%E3%81%8C%E3%81%A3%E3%81%A6%E3%81%84%E3%81%9F-i6_kEUK0Dj0",
+        "https://commons.wikimedia.org/wiki/File:Night_Longyearbyen.jpg"
+      ]
+    },
+    {
+      "label": "海",
+      "headline": "海が動き出す",
+      "lines": [
+        "そして、海そのものが動き出します。",
+        "今の地球は、回転の勢いで赤道がふくらみ、",
+        "海の水もそこに集まっています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "極へ",
+      "headline": "水は極へ",
+      "lines": [
+        "回転が止まると、",
+        "その水は、北と南の極へ流れていくのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "大陸",
+      "headline": "赤道の巨大大陸",
+      "lines": [
+        "赤道には、地球をぐるりと一周する巨大な大陸が現れ、",
+        "北と南には、二つの大きな海が広がります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "夜明け",
+      "headline": "1年に一度の夜明け",
+      "lines": [
+        "その新しい大陸の上で、",
+        "太陽は1年にたった一度だけ、西の空からのぼってきます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Moynaq,_Aral_Sea_(6226807306).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Moynaq,_Aral_Sea_(6226807306).jpg",
+        ""
+      ]
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "demo": false,
+  "duration_seconds": 64.84,
+  "release": {
+    "url": "",
+    "published": "2026-12-16",
+    "publisher": "",
+    "title": "定年退職の翌日に「退職金2400万円と年金は俺一人の金だ！専業主婦には1円もやらんｗ」と離婚届を突きつけた夫の末路"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "s01_rikontodoke.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s02_otto_ibaru.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s03_otto_oidasu.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s04_gibo_warau.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s05_suremin_ikari.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s06_icchi_karisashiosae.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s07_otto_atm_shock.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s08_icchi_1200man.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s09_icchi_nenkin_bunkatsu.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s10_otto_kanojo_block.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s11_otto_naiyoushoumei.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s12_icchi_sayonara.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s13a_moto_otto_kaigo.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s13b_icchi_shukuhai.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星、VOICEVOX:玄野武宏、VOICEVOX:四国めたん、VOICEVOX:剣崎雌雄、VOICEVOX:No.7",
+  "music": {
+    "title": "fluffing-a-duck.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "退職翌日の裏切り",
+      "headline": "",
+      "lines": [
+        "定年退職の翌日、夫と義母が笑いながら離婚届を突きつけてきました。",
+        "退職金2400万円と年金は全部俺が稼いだ金だ！専業主婦のお前には1円もやらん！",
+        "若い彼女と再婚するから、日曜までに手ぶらで出ていけｗ"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "定年退職の翌日、夫と義母が笑いながら離婚届を突きつけてきました。",
+        "退職金2400万円と年金は全部俺が稼いだかねだ！専業主婦のお前には1円もやらん！",
+        "若い彼女と再婚するから、日曜までに手ぶらで出ていけ！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [
+        null,
+        [
+          "夫",
+          null,
+          null,
+          "",
+          false
+        ],
+        [
+          "夫",
+          null,
+          null,
+          "",
+          false
+        ]
+      ],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "義母の嘲笑",
+      "headline": "",
+      "lines": [
+        "そうよ、32年も息子の稼ぎで食べさせてもらった嫁は、黙って実家に帰りなさいｗ",
+        "退職金が入った翌日に32年支えた妻をポイ捨てとか、最低すぎて言葉も出ないな…"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そうよ、32年も息子の稼ぎで食べさせてもらった嫁は、黙って実家に帰りなさい！",
+        "退職金が入った翌日に32年支えた妻をポイ捨てとか、最低すぎて言葉も出ないな…"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [
+        [
+          "義母",
+          null,
+          null,
+          "",
+          false
+        ],
+        [
+          "スレ民",
+          null,
+          null,
+          "",
+          false
+        ]
+      ],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "口座凍結と年金分割",
+      "headline": "",
+      "lines": [
+        "喜んで判を押しますね。ただし退職金2400万円の口座は、財産分与として仮差押えを済ませました！",
+        "はあ！？ATMでお金が下ろせない！？俺の名義なのになんでお前に権利があるんだよ！",
+        "婚姻中の退職金は共有財産なので半分の1200万円いただきます。",
+        "さらに厚生年金も、平成20年以降は3号分割で同意なしに半分、それ以前も家裁できっちり分割請求します！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "喜んで判を押しますね。ただし退職金2400万円の口座は、財産分与として仮差押えを済ませました！",
+        "はあ！？エーティーエムでお金が下ろせない！？俺の名義なのになんでお前に権利があるんだよ！",
+        "婚姻中の退職金は共有財産なので半分の1200万円いただきます。",
+        "さらに厚生年金も、平成20年以降は3号分割で同意なしに半分、それ以前も家裁できっちり分割請求します！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [
+        [
+          "イッチ",
+          null,
+          null,
+          "",
+          true
+        ],
+        [
+          "夫",
+          null,
+          null,
+          "",
+          false
+        ],
+        [
+          "イッチ",
+          null,
+          null,
+          "",
+          false
+        ],
+        [
+          "イッチ",
+          null,
+          null,
+          "",
+          true
+        ]
+      ],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "若い彼女の逃亡",
+      "headline": "",
+      "lines": [
+        "うそだろ！？退職金も年金も半分消えたって言ったら、若い彼女に着信拒否されたぞ…",
+        "しかも彼女に慰謝料300万円の内容証明が届いたって激怒してる！",
+        "不倫の証拠は全部揃ってますからね。これからはお義母さんと二人で暮らしてね。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "うそだろ！？退職金も年金も半分消えたって言ったら、若い彼女に着信拒否されたぞ…",
+        "しかも彼女に慰謝料300万円の内容証明が届いたって激怒してる！",
+        "不倫の証拠は全部揃ってますからね。これからはお母さんとふたりで暮らしてね。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [
+        [
+          "夫",
+          null,
+          null,
+          "",
+          false
+        ],
+        [
+          "夫",
+          null,
+          null,
+          "",
+          false
+        ],
+        [
+          "イッチ",
+          null,
+          null,
+          "",
+          false
+        ]
+      ],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "3ヶ月後の末路",
+      "headline": "",
+      "lines": [
+        "3ヶ月後、家事もできない元夫は義母の介護と減った年金でボロボロになり、泣きついてきましたが即ブロックして新居で祝杯をあげました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "3かげつご、家事もできない元夫は義母の介護と減った年金でボロボロになり、泣きついてきましたが即ブロックして新居で祝杯をあげました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    }
+  ]
+}

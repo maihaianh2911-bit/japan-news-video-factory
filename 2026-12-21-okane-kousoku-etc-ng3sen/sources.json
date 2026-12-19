@@ -1,0 +1,360 @@
+{
+  "demo": false,
+  "duration_seconds": 64.59,
+  "release": {
+    "url": "",
+    "published": "2026-12-21",
+    "publisher": "",
+    "title": "【高速道路で一発反則金】ETCと高速運転でベテランほどやりがちな大損NG3選"
+  },
+  "photos": [
+    {
+      "page": "https://www.webcartop.jp/2018/05/235041/",
+      "title": "停止不要の「ETCレーン」で20km/hまで減速させる理由とは ...",
+      "creator": "webcartop.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.goo-net.com/pit/shop/0170198/blog/292194",
+      "title": "タイヤ バースト 高速道路 危険 空気圧不足 劣化 ダンロップ 265 ...",
+      "creator": "goo-net.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://jahic-etc.com/etcguide/guide-etc/",
+      "title": "ETCとは - JAHIC 日本高速情報センター",
+      "creator": "jahic-etc.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://yoyaku.eneos-mobilineer.com/16046/",
+      "title": "ガソリンスタンドで空気圧点検",
+      "creator": "yoyaku.eneos-mobilineer.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://fishingmania.jp/car-air/",
+      "title": "車のタイヤに空気を入れるやり方】ガソリンスタンドにある空気圧 ...",
+      "creator": "fishingmania.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.maluzen.com/column/the-difference-between-Punk-and-Burst.html?utm_source=column_list&utm_medium=button&utm_campaign=column",
+      "title": "パンクとバーストのちがい | カーポートマルゼン",
+      "creator": "maluzen.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://tire-onlinestore.bridgestone.co.jp/lp/column-114.html",
+      "title": "タイヤのバーストとは？原因・前兆・対処法とパンクとの違いを解説",
+      "creator": "tire-onlinestore.bridgestone.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://carbike-net.com/amon4978/",
+      "title": "エーモンのエアゲージ(4978)を使用してタイヤの空気圧チェック ...",
+      "creator": "carbike-net.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.goo-net.com/magazine/carmaintenance/inspection/275385/",
+      "title": "車のタイヤの空気入れのやり方｜ガソリンスタンドや自宅での手順 ...",
+      "creator": "goo-net.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://minkara.carview.co.jp/userid/3235967/car/2910745/7442884/note.aspx",
+      "title": "タイヤの空気圧点検とエアゲージの測定精度の確認（スバル ...",
+      "creator": "minkara.carview.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://t-reiz.com/blog/20220315-2434/",
+      "title": "知っておきたい 高速道路での走行ルール",
+      "creator": "t-reiz.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.webcartop.jp/2025/07/1661750/",
+      "title": "高速道路の車線、どう使いわける？ 第1・第2走行車線の正しい ...",
+      "creator": "webcartop.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://jafmate.jp/safety/traffic_rules_quiz_20251010.html",
+      "title": "追い越し車線が混んでいるので、左の走行車線から追い越したら ...",
+      "creator": "jafmate.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://autoc-one.jp/honda/stepwgn/special-5000656/",
+      "title": "新東名110km/h区間で大型トラックの道交法違反が多発！ 大型車両 ...",
+      "creator": "autoc-one.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.webcartop.jp/2023/05/1112847/",
+      "title": "高速隊の覆面パトカーを見分ける方法とは？ | 自動車情報 ...",
+      "creator": "webcartop.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://autoc-one.jp/knowhow/5010026/",
+      "title": "覆面パトカーの見分け方｜クラウン以外の“意外な車種”と、速度 ...",
+      "creator": "autoc-one.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://jahic-etc.com/2025/10/20/jahic_25_10_20/",
+      "title": "左側追い越し、実は違反？左側追い越しと追越車線の正しい使い方 ...",
+      "creator": "jahic-etc.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://jahic-etc.com/etcguide/etc-device/",
+      "title": "車載器について - JAHIC 日本高速情報センター",
+      "creator": "jahic-etc.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.nextage.jp/sell_guide/info/127201/",
+      "title": "車買取時にETC車載器は売る？取り外す？ETCの買取相場について ...",
+      "creator": "nextage.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://autoc-one.jp/special/5001845/",
+      "title": "17142046104.jpg",
+      "creator": "autoc-one.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://carlease.idemitsu.com/column/emergency-flashing-indicator-light/",
+      "title": "非常点滅表示灯とは？ハザードランプの使い方を説明 | idemitsu ...",
+      "creator": "carlease.idemitsu.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.driveplaza.com/special/highway-mapple/article/6936/",
+      "title": "インタビュー】料金所の裏側を調査！笑顔でドライバーを支える ...",
+      "creator": "driveplaza.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.kurumaerabi.com/magazine/articles/1438/",
+      "title": "駅の公衆電話に続き、高速道路の「非常電話」も消え始めた ...",
+      "creator": "kurumaerabi.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://tenki.jp/suppl/m_takimoto/2023/05/23/31917.html",
+      "title": "高速道路の非常電話はどう使う？設置場所や使い方を紹介(季節 ...",
+      "creator": "tenki.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://bestcarweb.jp/news/68618?prd=4",
+      "title": "知っておくべき非常電話の使い方】もし高速道路で何かあったら ...",
+      "creator": "bestcarweb.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "fluffing-a-duck.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "フック",
+      "headline": "",
+      "lines": [
+        "高速道路とETCでベテランほどやりがちな、大損NG行動3選！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "高速道路とイーティーシーでベテランほどやりがちな、おおぞんエヌジー行動3選！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://www.webcartop.jp/2018/05/235041/",
+      "image_urls": [
+        "https://www.webcartop.jp/2018/05/235041/",
+        "https://www.goo-net.com/pit/shop/0170198/blog/292194",
+        "https://jahic-etc.com/etcguide/guide-etc/"
+      ]
+    },
+    {
+      "label": "第3位",
+      "headline": "",
+      "lines": [
+        "第3位、高速に乗る前の「タイヤの空気圧チェック」をサボることだよ！",
+        "空気が減ったまま高速で走ると、タイヤが波打つように変形して突然バーストする危険があるんだよね。",
+        "しかも燃費まで悪くなってガソリン代も余計に損しちゃうよ。",
+        "長距離を走る前や月に1回は、スタンドで空気圧を点検しておこうね。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "第3位、高速に乗る前の「タイヤの空気圧チェック」をサボることだよ！",
+        "空気が減ったまま高速で走ると、タイヤが波打つように変形して突然バーストする危険があるんだよね。",
+        "しかも燃費まで悪くなってガソリン代も余計に損しちゃうよ。",
+        "ちょうきょりを走るまえやつきにいっかいは、スタンドでくうきあつを点検しておこうね。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://yoyaku.eneos-mobilineer.com/16046/",
+      "image_urls": [
+        "https://yoyaku.eneos-mobilineer.com/16046/",
+        "https://fishingmania.jp/car-air/",
+        "https://www.maluzen.com/column/the-difference-between-Punk-and-Burst.html?utm_source=column_list&utm_medium=button&utm_campaign=column",
+        "https://tire-onlinestore.bridgestone.co.jp/lp/column-114.html",
+        "https://carbike-net.com/amon4978/",
+        "https://www.goo-net.com/magazine/carmaintenance/inspection/275385/",
+        "https://minkara.carview.co.jp/userid/3235967/car/2910745/7442884/note.aspx"
+      ]
+    },
+    {
+      "label": "第2位",
+      "headline": "",
+      "lines": [
+        "第2位、一番右の「追越車線」をそのまま2キロ以上ずっと走り続けることだよ！",
+        "制限速度を守っていても、追い越しが終わったのに走行車線へ戻らないと「通行帯違反」になっちゃうんだよね。",
+        "後ろの覆面パトカーに捕まると普通車で反則金6000円と違反点数1点になるよ。",
+        "追い越しが終わったら、すぐに左の走行車線へ戻ろうね。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "第2位、いちばんみぎのおいこししゃせんをそのままにキロいじょうずっと走り続けることだよ！",
+        "制限速度を守っていても、追い越しが終わったのに走行車線へ戻らないと「通行帯違反」になっちゃうんだよね。",
+        "後ろの覆面パトカーに捕まるとふつうしゃで反則金ろくせんえんと違反点数いってんになるよ。",
+        "追い越しが終わったら、すぐに左の走行車線へ戻ろうね。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://t-reiz.com/blog/20220315-2434/",
+      "image_urls": [
+        "https://t-reiz.com/blog/20220315-2434/",
+        "https://www.webcartop.jp/2025/07/1661750/",
+        "https://jafmate.jp/safety/traffic_rules_quiz_20251010.html",
+        "https://autoc-one.jp/honda/stepwgn/special-5000656/",
+        "https://www.webcartop.jp/2023/05/1112847/",
+        "https://autoc-one.jp/knowhow/5010026/",
+        "https://jahic-etc.com/2025/10/20/jahic_25_10_20/"
+      ]
+    },
+    {
+      "label": "第1位と非常電話",
+      "headline": "",
+      "lines": [
+        "そして第1位、カードの期限切れや挿し忘れでETCバーが開かない時にレーンで「バック」することだよ！",
+        "すぐ後ろから後続車が来ているから、慌ててバックしたり車から降りたりすると重大事故になって本当に危険なんだよ。",
+        "もし止まったら車に乗ったままハザードを点けて、横のインターホンで係員さんを呼んで指示に従ってね。",
+        "ちなみに高速で故障した時は、道路脇の「非常電話」の受話器を上げるだけで正確な場所が一発で伝わるから確認してね！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そして第1位、カードの期限切れや挿し忘れでイーティーシーバーがあかない時にレーンでバックすることだよ！",
+        "すぐ後ろから後続車が来ているから、慌ててバックしたり車から降りたりすると重大事故になって本当に危険なんだよ。",
+        "もし止まったら車に乗ったままハザードを点けて、横のインターホンで係員さんを呼んで指示に従ってね。",
+        "ちなみに高速で故障した時は、どうろわきのひじょうでんわのじゅわきを上げるだけで正確な場所がいっぱつで伝わるから確認してね！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://jahic-etc.com/etcguide/etc-device/",
+      "image_urls": [
+        "https://jahic-etc.com/etcguide/etc-device/",
+        "https://www.nextage.jp/sell_guide/info/127201/",
+        "https://autoc-one.jp/special/5001845/",
+        "https://carlease.idemitsu.com/column/emergency-flashing-indicator-light/",
+        "https://www.driveplaza.com/special/highway-mapple/article/6936/",
+        "https://www.kurumaerabi.com/magazine/articles/1438/",
+        "https://tenki.jp/suppl/m_takimoto/2023/05/23/31917.html",
+        "https://bestcarweb.jp/news/68618?prd=4"
+      ]
+    }
+  ]
+}

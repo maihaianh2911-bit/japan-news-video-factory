@@ -1,0 +1,351 @@
+{
+  "demo": false,
+  "duration_seconds": 68.11,
+  "release": {
+    "url": "",
+    "published": "2026-12-18",
+    "publisher": "",
+    "title": "御朱印集めでうっかりやると神様に失礼…参拝前に絶対知っておきたい「御朱印」のNG作法4選"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kinomiya_jinja_-_March_7_2021.webm",
+      "title": "Kinomiya jinja - March 7 2021.webm",
+      "creator": "Nesnad",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Traditional_Shinto_Wedding_Procession_and_Ceremony.webm",
+      "title": "Traditional Shinto Wedding Procession and Ceremony.webm",
+      "creator": "JapanCultureNYC",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Dutch-Japanese_trading_pass_1609.jpg",
+      "title": "Dutch-Japanese trading pass 1609.jpg",
+      "creator": "Shogun Ieyasu",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kinomiya_jinja_-_March_7_2021.webm",
+      "title": "Kinomiya jinja - March 7 2021.webm",
+      "creator": "Nesnad",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Guji0148.jpg",
+      "title": "Guji0148.jpg",
+      "creator": "Wikimedia Commons",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Traditional_Shinto_Wedding_Procession_and_Ceremony.webm",
+      "title": "Traditional Shinto Wedding Procession and Ceremony.webm",
+      "creator": "JapanCultureNYC",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:F%C3%AAte_du_T%C3%B4sh%C3%B4gu_-_AI12517.webm",
+      "title": "Fête du Tôshôgu - AI12517.webm",
+      "creator": "Dumas Roger",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kitano_Tenmangu_178737828_b887e31aa2_o.jpg",
+      "title": "Kitano Tenmangu 178737828 b887e31aa2 o.jpg",
+      "creator": "Chris Gladis, Flickr user MShades",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Samukawa_Shrine_-_Kanagawa_-_mamemaki_-_2024Feb3.webm",
+      "title": "Samukawa Shrine - Kanagawa - mamemaki - 2024Feb3.webm",
+      "creator": "Nesnad",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Yasaka_jinja.jpg",
+      "title": "Yasaka jinja.jpg",
+      "creator": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tabata_Hachiman-jinja_shrine_-_2026_12_2.webm",
+      "title": "Tabata Hachiman-jinja shrine - 2026 12 2.webm",
+      "creator": "Nesnad",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Katsuragi-jinja_(Gose,_Nara)_massha.jpg",
+      "title": "Katsuragi-jinja (Gose, Nara) massha.jpg",
+      "creator": "KENPEI",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:KyotoFushimiInariLarge.jpg",
+      "title": "KyotoFushimiInariLarge.jpg",
+      "creator": "Paul Vlaar",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:F%C3%AAte_du_T%C3%B4sh%C3%B4gu_-_AI12517.webm",
+      "title": "Fête du Tôshôgu - AI12517.webm",
+      "creator": "Dumas Roger",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Udamikumari_Shr_Kami_detail.jpg",
+      "title": "Udamikumari Shr Kami detail.jpg",
+      "creator": "Udamikumari_Shr_Kami.jpg: Tawashi2006 derivative work: Urashimataro (talk)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Itsukushima_Gate.jpg",
+      "title": "Itsukushima Gate.jpg",
+      "creator": "JordyMeow",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kinomiya_jinja_-_March_7_2021.webm",
+      "title": "Kinomiya jinja - March 7 2021.webm",
+      "creator": "Nesnad",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:A_Japanese_lady_wearing_a_Hakama_and_Ch%C5%8Dzuya.jpg",
+      "title": "A Japanese lady wearing a Hakama and Chōzuya.jpg",
+      "creator": "H.Hmoderato",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Basin1180.jpg",
+      "title": "Basin1180.jpg",
+      "creator": "Wikimedia Commons",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tabata_Hachiman-jinja_shrine_-_2026_12_2.webm",
+      "title": "Tabata Hachiman-jinja shrine - 2026 12 2.webm",
+      "creator": "Nesnad",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:F%C3%AAte_du_T%C3%B4sh%C3%B4gu_-_AI12517.webm",
+      "title": "Fête du Tôshôgu - AI12517.webm",
+      "creator": "Dumas Roger",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kazahinomi-no-miya_02.JPG",
+      "title": "Kazahinomi-no-miya 02.JPG",
+      "creator": "No machine-readable author provided. N yotarou assumed (based on copyright claims).",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "神様に失礼になる\n御朱印のNG作法4選",
+      "lines": [
+        "御朱印集めでうっかりやると神様に失礼になる、「御朱印」のNG作法4選。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "御朱印は神仏とのご縁の証｜スタンプ集めと混同しない参拝の心得",
+      "say": [
+        "ごしゅいんあつめでうっかりやると神様に失礼になる、ごしゅいんのエヌジー作法4選。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Kinomiya_jinja_-_March_7_2021.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kinomiya_jinja_-_March_7_2021.webm",
+        "https://commons.wikimedia.org/wiki/File:Traditional_Shinto_Wedding_Procession_and_Ceremony.webm"
+      ]
+    },
+    {
+      "label": "第4位",
+      "headline": "メモ帳や一般的なノートを差し出して書いてもらう",
+      "lines": [
+        "第4位は、観光地の記念スタンプと同じ感覚で、普通のノートやメモ帳を差し出してしまうことです。",
+        "御朱印は神様のお名前や御神紋をいただく神聖な証ですので、必ず専用の「御朱印帳」を用意し、書いていただくページを開いて両手でお渡ししましょう。"
+      ],
+      "visual": "photo",
+      "value": "第4位",
+      "evidence": "観光スタンプ帳やノートはNG｜専用の御朱印帳を開いてお渡しする",
+      "say": [
+        "第4位は、観光地の記念スタンプと同じ感覚で、普通のノートやメモ帳を差し出してしまうことです。",
+        "ごしゅいんは神様のお名前やごしんもんをいただく神聖なあかしですので、必ず専用のごしゅいんちょうを用意し、書いていただくページを開いて両手でお渡ししましょう。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Dutch-Japanese_trading_pass_1609.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Dutch-Japanese_trading_pass_1609.jpg",
+        "https://commons.wikimedia.org/wiki/File:Kinomiya_jinja_-_March_7_2021.webm",
+        "https://commons.wikimedia.org/wiki/File:Guji0148.jpg",
+        "https://commons.wikimedia.org/wiki/File:Traditional_Shinto_Wedding_Procession_and_Ceremony.webm"
+      ]
+    },
+    {
+      "label": "第3位",
+      "headline": "揮毫してくださる神職の方に話しかける・無断撮影する",
+      "lines": [
+        "第3位は、筆を執ってくださっている神職の方に話しかけたり、手元を勝手にスマートフォンで撮影することです。",
+        "一文字ずつ祈りを込めて墨書される大切な時間ですので、書き終えられるまで私語を慎んで静かに待ち、お釣りが出ないよう小銭を整えておきましょう。"
+      ],
+      "visual": "photo",
+      "value": "第3位",
+      "evidence": "墨書中は静かに心穏やかに待つ｜授与所での撮影は必ず控える",
+      "say": [
+        "第3位は、ふでをとってくださっているしんしょくのかたに話しかけたり、手元を勝手にスマートフォンで撮影することです。",
+        "いちもじずつ祈りを込めてぼくしょされる大切な時間ですので、書き終えられるまでしごをつつしんで静かに待ち、お釣りが出ないよう小銭を整えておきましょう。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:F%C3%AAte_du_T%C3%B4sh%C3%B4gu_-_AI12517.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:F%C3%AAte_du_T%C3%B4sh%C3%B4gu_-_AI12517.webm",
+        "https://commons.wikimedia.org/wiki/File:Kitano_Tenmangu_178737828_b887e31aa2_o.jpg",
+        "https://commons.wikimedia.org/wiki/File:Samukawa_Shrine_-_Kanagawa_-_mamemaki_-_2024Feb3.webm",
+        "https://commons.wikimedia.org/wiki/File:Yasaka_jinja.jpg"
+      ]
+    },
+    {
+      "label": "第2位",
+      "headline": "参拝せずネットのフリマ等で「御朱印を売買する」",
+      "lines": [
+        "第2位は、自分でお参りに行かず、インターネット上で他人が受けた御朱印を売り買いすることです。",
+        "御朱印は自ら足を運び、神前に手を合わせたご縁の証として授かるものです。限定品であってもお金で取引するのは信仰の本義から外れるため厳に慎みましょう。"
+      ],
+      "visual": "photo",
+      "value": "第2位",
+      "evidence": "自ら参拝して授かるのが本来の信仰｜ネットでの転売や購入は厳禁",
+      "say": [
+        "第2位は、自分でお参りに行かず、インターネット上で他人が受けたごしゅいんを売り買いすることです。",
+        "ごしゅいんはみずから足を運び、しんぜんに手を合わせたごえんのあかしとして授かるものです。限定品であってもお金で取引するのは信仰のほんぎから外れるためげんにつつしみましょう。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Tabata_Hachiman-jinja_shrine_-_2026_12_2.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Tabata_Hachiman-jinja_shrine_-_2026_12_2.webm",
+        "https://commons.wikimedia.org/wiki/File:Katsuragi-jinja_(Gose,_Nara)_massha.jpg",
+        "https://commons.wikimedia.org/wiki/File:KyotoFushimiInariLarge.jpg",
+        "https://commons.wikimedia.org/wiki/File:F%C3%AAte_du_T%C3%B4sh%C3%B4gu_-_AI12517.webm",
+        "https://commons.wikimedia.org/wiki/File:Udamikumari_Shr_Kami_detail.jpg"
+      ]
+    },
+    {
+      "label": "第1位",
+      "headline": "本殿へお参りする前に「いきなり授与所へ直行する」",
+      "lines": [
+        "そして第1位は、鳥居をくぐって本殿へご挨拶をする前に、いきなり御朱印の窓口へ並んでしまうことです。",
+        "本来、御朱印はお経や真心を納めた参拝のあとに授かるものであり、お参りを省いて印だけを求めるのは神様に最も失礼にあたります。",
+        "まず手水舎で心身を清め、本殿で日頃の感謝をお伝えしてから、清々しい気持ちで授与所へ向かいましょう。"
+      ],
+      "visual": "photo",
+      "value": "第1位",
+      "evidence": "手水舎で清め本殿への参拝が最優先｜ご挨拶を終えてから授与所へ",
+      "say": [
+        "そして第1位は、とりいをくぐってほんでんへご挨拶をする前に、いきなりごしゅいんの窓口へ並んでしまうことです。",
+        "本来、ごしゅいんはおきょうや真心を納めたさんぱいのあとに授かるものであり、お参りを省いてしるしだけを求めるのは神様に最も失礼にあたります。",
+        "まずちょうずやでしんしんを清め、ほんでんで日頃の感謝をお伝えしてから、清々しい気持ちでじゅよしょへ向かいましょう。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Itsukushima_Gate.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Itsukushima_Gate.jpg",
+        "https://commons.wikimedia.org/wiki/File:Kinomiya_jinja_-_March_7_2021.webm",
+        "https://commons.wikimedia.org/wiki/File:A_Japanese_lady_wearing_a_Hakama_and_Ch%C5%8Dzuya.jpg",
+        "https://commons.wikimedia.org/wiki/File:Basin1180.jpg",
+        "https://commons.wikimedia.org/wiki/File:Tabata_Hachiman-jinja_shrine_-_2026_12_2.webm",
+        "https://commons.wikimedia.org/wiki/File:F%C3%AAte_du_T%C3%B4sh%C3%B4gu_-_AI12517.webm",
+        "https://commons.wikimedia.org/wiki/File:Kazahinomi-no-miya_02.JPG"
+      ]
+    }
+  ]
+}

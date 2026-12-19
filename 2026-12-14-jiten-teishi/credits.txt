@@ -1,0 +1,34 @@
+写真 / Ảnh
+- kaiten.mp4 — NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion） — 
+- tomaru.mp4 — NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion） — 
+- Scramble from above, SHIBUYA SKY (49367160502) (cropped).jpg — Sei F from Tokyo, Japan, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — https://commons.wikimedia.org/wiki/File:Scramble_from_above,_SHIBUYA_SKY_(49367160502)_(cropped).jpg
+- Into the vortex (potw2150a).jpg — Zdeněk Bardon (bardon.cz)/ESO, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Into_the_vortex_(potw2150a).jpg
+- tokyo.mp4 — NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion） — 
+- jet-vapor-cone.jpg — ja.wikipedia.org — 
+- kansei.mp4 — NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion） — 
+- nagedasu.mp4 — 写真: carshares.jp（住宅街の写真）をもとにコードで描いた動き（Remotion） — 
+- kuuki.mp4 — NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion） — 
+- 2004-cyclone-catarina-iss.jpg — Astronaut photograph ISS008-E-19646 was taken March 7, 2004, with a Kodak DCS760 digital camera equipped with an 50-mm l / Public domain — 
+- Pilger, NE tornadoes.jpg — Photographer: Brent Koops Publisher &amp; Credit: NOAA Photo Library - NOAA Weather in Focus Photo Contest 2015, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — https://commons.wikimedia.org/wiki/File:Pilger,_NE_tornadoes.jpg
+- 台風後は魚が爆釣！？ 荒れた海がもたらす大漁のメカニズム（お ... — news.yahoo.co.jp — https://news.yahoo.co.jp/expert/articles/2491078d170ea1d8a83bf6f1a8163b81045ed660
+- 米カリフォルニア州沿岸、記録的大潮で水害ピーク－桟橋一部崩落 ... — bloomberg.com — https://www.bloomberg.com/jp/news/articles/2026-11-26/TP2XQUT96OSP00
+- shizuka.mp4 — NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion） — 
+- ichinen.mp4 — NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion） — 
+- nishi.mp4 — 地形データ（Terrain Tiles: Mapzen／AWS Open Data、ETOPO1: NOAA NCEI ほか）の海底の起伏をもとにコードで描いた干上がった大地と太陽の動き（Remotion） — 
+- yokogiru.mp4 — 地形データ（Terrain Tiles: Mapzen／AWS Open Data、ETOPO1: NOAA NCEI ほか）の海底の起伏をもとにコードで描いた干上がった大地と太陽の動き（Remotion） — 
+- ひび割れた砂漠の地面には枯れた木々とオレンジ色の砂丘が広がっ ... — unsplash.com — https://unsplash.com/ja/%E5%86%99%E7%9C%9F/%E3%81%B2%E3%81%B3%E5%89%B2%E3%82%8C%E3%81%9F%E7%A0%82%E6%BC%A0%E3%81%AE%E5%9C%B0%E9%9D%A2%E3%81%AB%E3%81%AF%E6%9E%AF%E3%82%8C%E3%81%9F%E6%9C%A8%E3%80%85%E3%81%A8%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8%E8%89%B2%E3%81%AE%E7%A0%82%E4%B8%98%E3%81%8C%E5%BA%83%E3%81%8C%E3%81%A3%E3%81%A6%E3%81%84%E3%81%9F-i6_kEUK0Dj0
+- Night Longyearbyen.jpg — Bjørn Christian Tørrissen, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Night_Longyearbyen.jpg
+- blue-marble-1972.jpg — Harrison Schmitt / Apollo 17 / Public domain — 
+- fukurami1.mp4 — NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion） — 
+- fukurami2.mp4 — コードで描いた地球の断面の模式図（ふくらみと海の厚さは誇張）、動き（Remotion） — 
+- nagareru1.mp4 — コードで描いた地球の断面の模式図（ふくらみと海の厚さは誇張）、動き（Remotion） — 
+- nagareru2.mp4 — NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）と地形データをもとにコードで描いた動き（Remotion） — 
+- tairiku.mp4 — NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）と地形データをもとにコードで描いた動き（Remotion） — 
+- futatsu.mp4 — NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）と地形データをもとにコードで描いた動き（Remotion） — 
+- Moynaq, Aral Sea (6226807306).jpg — Arian Zwegers, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — https://commons.wikimedia.org/wiki/File:Moynaq,_Aral_Sea_(6226807306).jpg
+- saigo.mp4 — 地形データ（Terrain Tiles: Mapzen／AWS Open Data、ETOPO1: NOAA NCEI ほか）の海底の起伏をもとにコードで描いた干上がった大地と太陽の動き（Remotion） — 
+
+音楽 / Nhạc nền
+- satie-gymnopedie-3.mp3 — Erik Satie / Public domain — 
+
+VOICEVOX:青山龍星

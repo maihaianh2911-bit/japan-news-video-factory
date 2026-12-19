@@ -1,0 +1,780 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/owner-flute-1-long.mp3",
+  "results": [
+   {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "提供音源",
+    "description": "kept in the repository: stories/media/music/owner-flute-1-long.mp3",
+    "file": "1-1.mp3",
+    "seconds": 168.2
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "Momofuku Ando",
+  "results": []
+ },
+ {
+  "k": 3,
+  "query": "CupNoodles Museum Osaka Ikeda",
+  "results": []
+ },
+ {
+  "k": 4,
+  "query": "Momofuku Ando Instant Ramen Museum",
+  "results": []
+ },
+ {
+  "k": 5,
+  "query": "Nissin Chicken Ramen",
+  "results": [
+   {
+    "title": "File:Chicken ramen egg pocket.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chicken_ramen_egg_pocket.jpg",
+    "width": 1500,
+    "height": 1200,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Ninosan",
+    "description": "チキンラーメン卵ポケット",
+    "file": "5-1.jpg",
+    "sharp": 19
+   },
+   {
+    "title": "File:Nissin Chicken Ramen 001.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nissin_Chicken_Ramen_001.jpg",
+    "width": 3708,
+    "height": 2781,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Ocdp",
+    "description": "Nissin Chicken Ramen",
+    "file": "5-2.jpg",
+    "sharp": 24
+   },
+   {
+    "title": "File:Nissin Chicken Ramen 002.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nissin_Chicken_Ramen_002.jpg",
+    "width": 4288,
+    "height": 2848,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Ocdp",
+    "description": "Nissin Chicken Ramen",
+    "file": "5-3.jpg",
+    "sharp": 22
+   },
+   {
+    "title": "File:Cooked Nissin Chicken Ramen by ume-y.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cooked_Nissin_Chicken_Ramen_by_ume-y.jpg",
+    "width": 768,
+    "height": 1024,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "ume-y",
+    "description": "Cooked Nissin Chicken Ramen by ume-y",
+    "file": "5-4.jpg",
+    "sharp": 20
+   },
+   {
+    "title": "File:Chicken Noodle 1950's.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chicken_Noodle_1950%27s.jpg",
+    "width": 3000,
+    "height": 4000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Mr.ちゅらさん",
+    "description": "Chicken Noodle 1950's",
+    "file": "5-5.jpg",
+    "sharp": 12
+   },
+   {
+    "title": "File:Laboratory of Momofuku (3).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Laboratory_of_Momofuku_(3).jpg",
+    "width": 4000,
+    "height": 3000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Mr.ちゅらさん",
+    "description": "Laboratory of Momofuku. Recreation of Momofuku Ando's workshop, where he created instant noodles; CupNoodles Museum Osaka Ikeda.",
+    "file": "5-6.jpg",
+    "sharp": 23
+   },
+   {
+    "title": "File:Nissin Souper Meal - Chicken packets.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Nissin_Souper_Meal_-_Chicken_packets.JPG",
+    "width": 2272,
+    "height": 1704,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "BrokenSphere",
+    "description": "The three packets that come with a cup of Nissin Foods' Souper Meal, Chicken with Vegetable Medley. From left to right: Finishing Touch flavor enhancer sauce, soup powder, dried vegetables. The sauce is added last after the noodles have been cooked with the 2 other packets and water.",
+    "file": "5-7.jpg",
+    "sharp": 26
+   },
+   {
+    "title": "File:Chicken Ramen ひよこちゃん.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chicken_Ramen_%E3%81%B2%E3%82%88%E3%81%93%E3%81%A1%E3%82%83%E3%82%93.jpg",
+    "width": 1024,
+    "height": 768,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "ume-y さん https://www.flickr.com/photos/ume-y/",
+    "description": "Chicken Ramen (Chikin Ramen), Campaign car (Advertising vehicles). Japan.",
+    "file": "5-8.jpg",
+    "sharp": 28
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "Postwar Japan black market",
+  "results": []
+ },
+ {
+  "k": 7,
+  "query": "Ramen yatai Japan",
+  "results": [
+   {
+    "title": "File:Yatai selling ramen beside Naka-gawa, Fukuoka, Japan - 20110525.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yatai_selling_ramen_beside_Naka-gawa,_Fukuoka,_Japan_-_20110525.jpg",
+    "width": 3872,
+    "height": 2592,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Jacklee.",
+    "description": "A yatai selling ramen beside the Naka-gawa (Naka river) in Fukuoka, Fukuoka Prefecture, Japan.",
+    "file": "7-1.jpg",
+    "sharp": 24
+   },
+   {
+    "title": "File:Shougetsu Yatai ac (1).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shougetsu_Yatai_ac_(1).jpg",
+    "width": 1345,
+    "height": 1009,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Asturio Cantabrio",
+    "description": "福井県敦賀市の本町通りにある敦賀ラーメン「めん魚房 松月」の屋台。",
+    "file": "7-2.jpg",
+    "sharp": 32
+   },
+   {
+    "title": "File:Yatai beside Naka-gawa, Fukuoka, Japan - 20110525-03.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yatai_beside_Naka-gawa,_Fukuoka,_Japan_-_20110525-03.jpg",
+    "width": 3872,
+    "height": 2592,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Jacklee.",
+    "description": "A yatai selling barbequed meat on skewers and ramen beside the Naka-gawa (Naka river) in Fukuoka, Fukuoka Prefecture, Japan.",
+    "file": "7-3.jpg",
+    "sharp": 23
+   },
+   {
+    "title": "File:Tokyo Ramen Show-2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Ramen_Show-2.jpg",
+    "width": 2592,
+    "height": 1944,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "江戸村のとくぞう",
+    "description": "東京ラーメンショー",
+    "file": "7-4.jpg",
+    "sharp": 42
+   },
+   {
+    "title": "File:Yatai beside Naka-gawa, Fukuoka, Japan - 20110525-02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yatai_beside_Naka-gawa,_Fukuoka,_Japan_-_20110525-02.jpg",
+    "width": 3872,
+    "height": 2592,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Jacklee.",
+    "description": "A yatai selling barbequed meat on skewers and ramen beside the Naka-gawa (Naka river) in Fukuoka, Fukuoka Prefecture, Japan.",
+    "file": "7-5.jpg",
+    "sharp": 40
+   },
+   {
+    "title": "File:Yatai beside Naka-gawa, Fukuoka, Japan - 20110525-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yatai_beside_Naka-gawa,_Fukuoka,_Japan_-_20110525-01.jpg",
+    "width": 3872,
+    "height": 2592,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Jacklee.",
+    "description": "A yatai selling barbequed meat on skewers and ramen beside the Naka-gawa (Naka river) in Fukuoka, Fukuoka Prefecture, Japan.",
+    "file": "7-6.jpg",
+    "sharp": 23
+   },
+   {
+    "title": "File:Ramen cart (4896148244).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ramen_cart_(4896148244).jpg",
+    "width": 1840,
+    "height": 1232,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Philipp Tautz",
+    "description": "横浜/yokohama @ 横浜駅/yokohama station in 2010/6 ミソーラーメン チャーシュウメン",
+    "file": "7-7.jpg",
+    "sharp": 44
+   },
+   {
+    "title": "File:Shina soba yatai.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shina_soba_yatai.jpg",
+    "width": 854,
+    "height": 947,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "塚崎進 (Susumu Tzukazaki)",
+    "description": "Women eating shina soba (ramen) at a food stall, Ueno, Tokyo",
+    "file": "7-8.jpg",
+    "sharp": 27
+   }
+  ]
+ },
+ {
+  "k": 8,
+  "query": "Tempura frying",
+  "results": [
+   {
+    "title": "File:Frying tempura 2014.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Frying_tempura_2014.jpg",
+    "width": 3631,
+    "height": 2591,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kentin",
+    "description": "A photo of frying Tempura of Kabocha in the deep fryer.",
+    "file": "8-1.jpg",
+    "sharp": 29
+   },
+   {
+    "title": "File:Deep Fried union In Tempura Batter.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Deep_Fried_union_In_Tempura_Batter.jpg",
+    "width": 1536,
+    "height": 2048,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "ChristianCelestial",
+    "description": "Deep Fried union In Tempura Batter is a kind of tempura usually made with thinly cut vegetables that are deep fried with tempura batter.",
+    "file": "8-2.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "File:Vegetable Tempura - Siam Siam 2024-07-31.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vegetable_Tempura_-_Siam_Siam_2024-07-31.jpg",
+    "width": 3024,
+    "height": 4032,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Andy Li",
+    "description": "Description on menu: \"A selection of seasonal vegetables, coated in a light batter and bread crumbs, deep fried then served with our homemade sweet chilli sauce.\"",
+    "file": "8-3.jpg",
+    "sharp": 24
+   },
+   {
+    "title": "File:Tempura fully pan fried dishesCNE 06.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tempura_fully_pan_fried_dishesCNE_06.jpg",
+    "width": 2147,
+    "height": 2549,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "CNEcija12345",
+    "description": "Tempura dishes of Japan reimagined in Filipino style",
+    "file": "8-4.jpg",
+    "sharp": 11
+   },
+   {
+    "title": "File:Deep fried Tempura dishesCNE 02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Deep_fried_Tempura_dishesCNE_02.jpg",
+    "width": 3741,
+    "height": 2879,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "CNEcija12345",
+    "description": "Tempura dishes of Japan reimagined in Filipino style",
+    "file": "8-5.jpg",
+    "sharp": 14
+   },
+   {
+    "title": "File:Tempura 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tempura_01.jpg",
+    "width": 2304,
+    "height": 3072,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Yaco*",
+    "description": "Tempura",
+    "file": "8-6.jpg",
+    "sharp": 12
+   },
+   {
+    "title": "File:Deep pan fried Tempura dishesCNE 05.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Deep_pan_fried_Tempura_dishesCNE_05.jpg",
+    "width": 3162,
+    "height": 1854,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "CNEcija12345",
+    "description": "Tempura dishes of Japan reimagined in Filipino style",
+    "file": "8-7.jpg",
+    "sharp": 14
+   },
+   {
+    "title": "File:Making tempura at home.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Making_tempura_at_home.jpg",
+    "width": 3264,
+    "height": 1836,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Phoebe",
+    "description": "Making vegetable tempura",
+    "file": "8-8.jpg",
+    "sharp": 25
+   }
+  ]
+ },
+ {
+  "k": 9,
+  "query": "Cup Noodles Nissin",
+  "results": []
+ },
+ {
+  "k": 10,
+  "query": "Soichi Noguchi Space Ram",
+  "results": []
+ },
+ {
+  "k": 11,
+  "query": "Instant noodles Japan",
+  "results": [
+   {
+    "title": "File:Instant noodles at home.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Instant_noodles_at_home.jpg",
+    "width": 4000,
+    "height": 3000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Peachyeung316",
+    "description": "A instant noodles soup at home",
+    "file": "11-1.jpg",
+    "sharp": 24
+   },
+   {
+    "title": "File:Boxes of Ve Wong instant noodles at Ichiban Japan 20230127.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Boxes_of_Ve_Wong_instant_noodles_at_Ichiban_Japan_20230127.jpg",
+    "width": 3264,
+    "height": 4352,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Solomon203",
+    "description": "​2023台北國際動漫節日本館，服務台堆放之味王速食麵瓦楞紙箱。",
+    "file": "11-2.jpg",
+    "sharp": 43
+   },
+   {
+    "title": "File:Vertical tiers of instant noodles from around the world.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vertical_tiers_of_instant_noodles_from_around_the_world.jpg",
+    "width": 3651,
+    "height": 2937,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "OKJaguar",
+    "description": "Vertical tiers of instant noodles from around the world at the CupNoodles Museum, Yokohama, Japan.",
+    "file": "11-3.jpg",
+    "sharp": 76
+   },
+   {
+    "title": "File:Ve Wong instant noodles and Bandai Capsule Station at Ichiban Japan 20240204.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ve_Wong_instant_noodles_and_Bandai_Capsule_Station_at_Ichiban_Japan_20240204.jpg",
+    "width": 3200,
+    "height": 2400,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Solomon203",
+    "description": "​2024台北國際動漫節，日本館服務台，堆放味王速食麵瓦楞紙箱、台灣索尼互動娛樂PlayStation 5數位版主機一箱、Bandai Capsule Station扭蛋機四台。",
+    "file": "11-4.jpg",
+    "sharp": 42
+   },
+   {
+    "title": "File:JaSupermarket Instant noodles.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:JaSupermarket_Instant_noodles.JPG",
+    "width": 2400,
+    "height": 1800,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Kanesue",
+    "description": "スーパーマーケットのインスタントラーメン売り場",
+    "file": "11-5.jpg",
+    "sharp": 54
+   },
+   {
+    "title": "File:NISSIN INSTANT NOODLES DEMAE ICCHO JAPAN LOCAL RAMEN SERIES TOKYO TONKOTSU FLAVOUR.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:NISSIN_INSTANT_NOODLES_DEMAE_ICCHO_JAPAN_LOCAL_RAMEN_SERIES_TOKYO_TONKOTSU_FLAVOUR.jpg",
+    "width": 7160,
+    "height": 4533,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Dinkun Chen",
+    "description": "NISSIN INSTANT NOODLES DEMAE ICCHO JAPAN LOCAL RAMEN SERIES TOKYO TONKOTSU FLAVOUR",
+    "file": "11-6.jpg",
+    "sharp": 26
+   },
+   {
+    "title": "File:Instant noodles vending machine.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Instant_noodles_vending_machine.jpg",
+    "width": 3072,
+    "height": 2304,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Jason7825",
+    "description": "Instant noodles vending machine",
+    "file": "11-7.jpg",
+    "sharp": 30
+   },
+   {
+    "title": "File:Sea-seed with Japanese noodles at home.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sea-seed_with_Japanese_noodles_at_home.jpg",
+    "width": 4000,
+    "height": 3000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Geoffreyrabbit",
+    "description": "Sea-seed with Japanese noodles from my father cooked the dinner at home",
+    "file": "11-8.jpg",
+    "sharp": 39
+   }
+  ]
+ },
+ {
+  "k": 12,
+  "query": "安藤百福",
+  "results": [
+   {
+    "title": "File:安藤百福肖像.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E8%97%A4%E7%99%BE%E7%A6%8F%E8%82%96%E5%83%8F.jpg",
+    "width": 600,
+    "height": 749,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "日本網",
+    "description": "​安藤百福肖像",
+    "file": "12-1.jpg",
+    "sharp": 9
+   },
+   {
+    "title": "File:Laboratory of Momofuku (2).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Laboratory_of_Momofuku_(2).jpg",
+    "width": 4000,
+    "height": 3000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Mr.ちゅらさん",
+    "description": "Laboratory of Momofuku",
+    "file": "12-2.jpg",
+    "sharp": 22
+   },
+   {
+    "title": "File:Laboratory of Momofuku (4).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Laboratory_of_Momofuku_(4).jpg",
+    "width": 3000,
+    "height": 4000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Mr.ちゅらさん",
+    "description": "Laboratory of Momofuku",
+    "file": "12-3.jpg",
+    "sharp": 23
+   },
+   {
+    "title": "File:Laboratory of Momofuku (1).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Laboratory_of_Momofuku_(1).jpg",
+    "width": 4000,
+    "height": 3000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Mr.ちゅらさん",
+    "description": "Laboratory of Momofuku",
+    "file": "12-4.jpg",
+    "sharp": 11
+   },
+   {
+    "title": "File:Laboratory of Momofuku (5).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Laboratory_of_Momofuku_(5).jpg",
+    "width": 4000,
+    "height": 3000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Mr.ちゅらさん",
+    "description": "Laboratory of Momofuku",
+    "file": "12-5.jpg",
+    "sharp": 21
+   },
+   {
+    "title": "File:Momofuku Andō Invention Memorial.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Momofuku_And%C5%8D_Invention_Memorial.jpg",
+    "width": 2452,
+    "height": 1768,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Tokumeigakarinoaoshima",
+    "description": "安藤百福発明記念館を撮影。",
+    "file": "12-6.jpg",
+    "sharp": 21
+   },
+   {
+    "title": "File:Shin-Yokohama Raumen Museum DSCN4065.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shin-Yokohama_Raumen_Museum_DSCN4065.jpg",
+    "width": 2272,
+    "height": 1704,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Brakeet",
+    "description": "Shin-Yokohama Raumen Museum, Yokohama, Kanagawa Pref, Japan.",
+    "file": "12-7.jpg",
+    "sharp": 30
+   },
+   {
+    "title": "File:Momofuku Ando Instant Ramen Museum (11369666834).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Momofuku_Ando_Instant_Ramen_Museum_(11369666834).jpg",
+    "width": 2848,
+    "height": 4288,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "chee.hong",
+    "description": "Momofuku Ando Instant Ramen Museum",
+    "file": "12-8.jpg",
+    "sharp": 21
+   }
+  ]
+ },
+ {
+  "k": 13,
+  "query": "カップヌードル",
+  "results": [
+   {
+    "title": "File:Nissin Cup Noodle (Original) - 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nissin_Cup_Noodle_(Original)_-_01.jpg",
+    "width": 3371,
+    "height": 2697,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Quercus acuta",
+    "description": "日清食品・カップヌードルしょう油",
+    "file": "13-1.jpg",
+    "sharp": 34
+   },
+   {
+    "title": "File:Nissin Cup noodle and Soup noodle 2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nissin_Cup_noodle_and_Soup_noodle_2.jpg",
+    "width": 3456,
+    "height": 2304,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Corpse Reviver",
+    "description": "Cup noodle and Soup noodle of Japan.",
+    "file": "13-2.jpg",
+    "sharp": 27
+   },
+   {
+    "title": "File:Cup Noodles.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cup_Noodles.jpg",
+    "width": 1936,
+    "height": 1296,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Yumi Kimura from Yokohama, JAPAN",
+    "description": "”カップヌードルもセールしてたので買いだめてきたｗ。118円｡前はセールだったら90円くらいだったよなあ。。。写真撮るかーと思って並べたら、あと2つや3つ買ってくるべきだったかと真剣に考えてた自分に笑った｡”",
+    "file": "13-3.jpg",
+    "sharp": 32
+   },
+   {
+    "title": "File:Nissin Cup noodle and Soup noodle 1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nissin_Cup_noodle_and_Soup_noodle_1.jpg",
+    "width": 3456,
+    "height": 2304,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Corpse Reviver",
+    "description": "Cup noodle and Soup noodle of Japan.",
+    "file": "13-4.jpg",
+    "sharp": 38
+   },
+   {
+    "title": "File:Nissin Cup noodle and Soup noodle 3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nissin_Cup_noodle_and_Soup_noodle_3.jpg",
+    "width": 3456,
+    "height": 2304,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Corpse Reviver",
+    "description": "Cup noodle and Soup noodle of Japan.",
+    "file": "13-5.jpg",
+    "sharp": 30
+   },
+   {
+    "title": "File:Nissin Cup Noodle BIG.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nissin_Cup_Noodle_BIG.jpg",
+    "width": 2160,
+    "height": 2986,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kyu3a",
+    "description": "カップヌードルビッグ。",
+    "file": "13-6.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:Cup noodle plastic model (2).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cup_noodle_plastic_model_(2).jpg",
+    "width": 3000,
+    "height": 4000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Mr.ちゅらさん",
+    "description": "Cup noodle plastic model",
+    "file": "13-7.jpg",
+    "sharp": 16
+   },
+   {
+    "title": "File:Nissin Cup Noodle Seafood Big - 1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nissin_Cup_Noodle_Seafood_Big_-_1.jpg",
+    "width": 2160,
+    "height": 2497,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kyu3",
+    "description": "日清カップヌードルシーフード味。フタを止めるタブを2つに増やし、フタ止め用のシールを無くしたタイプ。",
+    "file": "13-8.jpg",
+    "sharp": 34
+   }
+  ]
+ },
+ {
+  "k": 14,
+  "query": "闇市 戦後",
+  "results": [
+   {
+    "title": "File:Shinjuku omoide yokocho.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shinjuku_omoide_yokocho.jpg",
+    "width": 2928,
+    "height": 2028,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "",
+    "description": "",
+    "file": "14-1.jpg",
+    "sharp": 42
+   }
+  ]
+ },
+ {
+  "k": 15,
+  "query": "Space Shuttle Discovery astronaut",
+  "results": [
+   {
+    "title": "File:STS-133 Space Shuttle Discovery after undocking 3 (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:STS-133_Space_Shuttle_Discovery_after_undocking_3_(cropped).jpg",
+    "width": 3336,
+    "height": 2507,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "Backdropped against the blackness of space, Discovery is seen from the International Space Station as the two orbital spacecraft accomplish their relative separation on March 7 after an aggregate of 12 astronauts and cosmonauts worked together for over a week. During a post undocking fly-around, the",
+    "file": "15-1.jpg",
+    "sharp": 32
+   },
+   {
+    "title": "File:Space Shuttle Discovery Over Tarfaya in Morocco - NASA International Space Station 03-07-11.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Discovery_Over_Tarfaya_in_Morocco_-_NASA_International_Space_Station_03-07-11.jpg",
+    "width": 4256,
+    "height": 2832,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA, International Space Station.",
+    "description": "The space shuttle Discovery is seen from the International Space Station as the two orbital spacecraft accomplish their relative separation on March 7 after an aggregate of 12 astronauts and cosmonauts worked together for over a week. The area below is the southwestern coast of Morocco in the northe",
+    "file": "15-2.jpg",
+    "sharp": 31
+   },
+   {
+    "title": "File:Space Shuttle Discovery Tribute.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Discovery_Tribute.jpg",
+    "width": 2760,
+    "height": 1968,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA/Amy Lombardo",
+    "description": "This is a printable version of space shuttle Discovery's orbiter tribute, or OV-103, which hangs in Firing Room 4 of the Launch Control Center at NASA's Kennedy Space Center in Florida. Discovery's accomplishments include the first female shuttle pilot, Eileen Collins, on STS-63, John Glenn's legend",
+    "file": "15-3.jpg",
+    "sharp": 35
+   },
+   {
+    "title": "File:Space Shuttle Discovery tribute poster.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Discovery_tribute_poster.jpg",
+    "width": 3000,
+    "height": 2400,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA/Amy Lombardo",
+    "description": "This is a printable version of space shuttle Discovery's orbiter tribute, or OV-103, which hangs in Firing Room 4 of the Launch Control Center at NASA's Kennedy Space Center in Florida. Discovery’s accomplishments include the first female shuttle pilot, Eileen Collins, on STS-63, John Glenn’s legend",
+    "file": "15-4.jpg",
+    "sharp": 36
+   },
+   {
+    "title": "File:Space-Shuttle-Discovery-ISS.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Space-Shuttle-Discovery-ISS.jpg",
+    "width": 3040,
+    "height": 2008,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "An out-the-window view of the Leonardo Multi Purpose Logistics Module resting in Discovery's payload bay was recorded with a digital still camera from the International Space Station (ISS). Earth is in the background.",
+    "file": "15-5.jpg",
+    "sharp": 31
+   },
+   {
+    "title": "File:Lisa M. Nowak washes her hair on the Space Shuttle Discovery.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lisa_M._Nowak_washes_her_hair_on_the_Space_Shuttle_Discovery.jpg",
+    "width": 3032,
+    "height": 2008,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "Astronaut Lisa M. Nowak, STS-121 mission specialist, washes her hair on the middeck of the Space Shuttle Discovery while docked with the International Space Station.",
+    "file": "15-6.jpg",
+    "sharp": 30
+   },
+   {
+    "title": "File:Space Shuttle Discovery (27743754580).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Discovery_(27743754580).jpg",
+    "width": 1536,
+    "height": 2275,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA Hubble Space Telescope",
+    "description": "After departing the Vehicle Assembly Building (VAB), the Space Shuttle Discovery moves slowly -- about one mile per hour -- along the KSC Crawlerway toward Launch Pad 39A in preparation for the STS-82 mission. The Shuttle is on a mobile launch platform, and the entire assemblage is being carried by ",
+    "file": "15-7.jpg",
+    "sharp": 22
+   },
+   {
+    "title": "File:STS-121 Stephanie Wilson works with equipment on the middeck of the Space Shuttle Discovery.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:STS-121_Stephanie_Wilson_works_with_equipment_on_the_middeck_of_the_Space_Shuttle_Discovery.jpg",
+    "width": 3032,
+    "height": 2064,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "S121-E-05916 (7 July 2006) --- Astronaut Stephanie D. Wilson, STS-121 mission specialist, works with equipment on the middeck of the Space Shuttle Discovery while docked with the International Space Station.",
+    "file": "15-8.jpg",
+    "sharp": 38
+   }
+  ]
+ }
+]

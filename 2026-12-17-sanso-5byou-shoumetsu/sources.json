@@ -1,0 +1,327 @@
+{
+  "demo": false,
+  "duration_seconds": 63.57,
+  "release": {
+    "url": "",
+    "published": "2026-12-17",
+    "publisher": "",
+    "title": "もし地球から「酸素」がたった5秒だけ消えたら…息を止めても東京の街が崩れ落ちる衝撃の結末"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "01_hook_tokyo_5s_oxygen.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/iss065m262071028_Expedition_65_Progress_77_and_Pirs_Undocking_210726",
+      "title": "iss065m262071028_Expedition_65_Progress_77_and_Pirs_Undocking_210726",
+      "creator": "NASA / JSC",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower_M4854.jpg",
+      "title": "Tokyo Tower M4854.jpg",
+      "creator": "No machine-readable author provided. Fg2 assumed (based on copyright claims).",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%AC%E9%9B%BB%E6%B3%A2%E5%A1%94%EF%BC%88%E6%9D%B1%E4%BA%AC%E3%82%BF%E3%83%AF%E3%83%BC%EF%BC%89.jpg",
+      "title": "日本電波塔（東京タワー）.jpg",
+      "creator": "Mont Blank rich",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "02_black_daytime_sky.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Rainbow_Bridge,_Tokyo.jpg",
+      "title": "Rainbow Bridge, Tokyo.jpg",
+      "creator": "jon from Tokyo, Japan",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "03_concrete_dust_collapse.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/iss034e048455",
+      "title": "Earth Observations taken by Expedition 34 crewmember",
+      "creator": "NASA / JSC",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "04_pressure_drop_21pct.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Rainbow_bridge_from_the_airplane_(52133194481).jpg",
+      "title": "Rainbow bridge from the airplane (52133194481).jpg",
+      "creator": "Raita Futo from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "05_engine_stall_coldweld.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Odaiba_Tokyo_August_2014_044.JPG",
+      "title": "Odaiba Tokyo August 2014 044.JPG",
+      "creator": "User:Piotrus",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20170112_EarthEx2_m12482",
+      "title": "NASA to Explore Volcanoes, Coral Reefs, and Snowpacks",
+      "creator": "NASA / Jefferson Beck, Samson K. Reiny",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "06_crust_46pct_oxygen.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:OpusCaementiciumViaAppiaAntica.jpg",
+      "title": "OpusCaementiciumViaAppiaAntica.jpg",
+      "creator": "No machine-readable author provided. MM assumed (based on copyright claims).",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "07_ground_crumble_mantle.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20091009_Carbon_m10494_Cycle",
+      "title": "The Carbon Cycle",
+      "creator": "NASA / Ryan Fitzgibbons, Maria Frostic, Bruce Cook, Gene Feldman, Ivy Flores",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "08_ocean_plankton_o2.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20180808_m13032_EXPORTS",
+      "title": "Two Research Vessels Leave for the Twilight Zone",
+      "creator": "NASA / Kathryn Mersmann, Michael Starobin, Samson K. Reiny, Dan Gallagher",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Phytoplankton_Bloom_Near_Japan.jpg",
+      "title": "Phytoplankton Bloom Near Japan.jpg",
+      "creator": "NASA",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "たった5秒の罠",
+      "headline": "息を止めても東京の街は助からない",
+      "lines": [
+        "もし地球の酸素が5秒だけ消えたら、息を止めても助かりません。",
+        "「5秒くらいなら息を止めれば平気」と思いがちですが、消えるのは空気だけでなく物質の中の酸素原子すべてだからです。"
+      ],
+      "visual": "photo",
+      "value": "酸素消失 5秒間",
+      "evidence": "大気の約21％が酸素｜呼吸より先に都市の物質が崩壊する",
+      "say": [
+        "もし地球の酸素が5秒だけ消えたら、息を止めても助かりません。",
+        "5秒くらいならいきをとめれば平気、と思いがちですが、消えるのは空気だけでなく物質の中の酸素原子すべてだからです。"
+      ],
+      "cut": "",
+      "why": "0.0sは東京タワー上空で酸素が消える5秒カウントダウンのシミュレーション動画で即座に掴み、ISSから見下ろす地球大気圏のNASA軌道実写動画、酸素原子を含む無数のコンクリートビル群と東京タワーの俯瞰実写へ繋ぐ",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://images.nasa.gov/details/iss065m262071028_Expedition_65_Progress_77_and_Pirs_Undocking_210726",
+        "https://commons.wikimedia.org/wiki/File:Tokyo_Tower_M4854.jpg"
+      ]
+    },
+    {
+      "label": "真昼の暗黒とビル崩壊",
+      "headline": "真昼の空が暗転しコンクリートが砂になる",
+      "lines": [
+        "酸素が消えた瞬間、光を散乱する分子が減って、真昼の東京タワーの空が宇宙のように黒く暗転します。",
+        "さらにコンクリートの塊をつなぎ止めている酸素が消えるため、高層ビルやレインボーブリッジが一瞬で白い砂塵となって崩れ落ちます。",
+        "しかも上空のオゾン層も酸素でできているため、日向にいる人は一瞬で強烈な紫外線に焼かれてしまいます。"
+      ],
+      "visual": "photo",
+      "value": "0.1秒でビル崩壊",
+      "evidence": "散乱粒子が減り空が黒く暗転｜コンクリートの結合が瞬時に崩壊",
+      "say": [],
+      "cut": "fade",
+      "why": "抜けるような青空に立つ真昼の東京タワー実写から散乱消失で宇宙の闇へ暗転するシミュレーション動画へ落とし、巨大コンクリート主塔を持つレインボーブリッジ実写、酸素結合が消えビル群が白い砂塵と化す崩壊動画、オゾン層が守る青い地球大気縁のNASA ISS実写へ展開",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%AC%E9%9B%BB%E6%B3%A2%E5%A1%94%EF%BC%88%E6%9D%B1%E4%BA%AC%E3%82%BF%E3%83%AF%E3%83%BC%EF%BC%89.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%AC%E9%9B%BB%E6%B3%A2%E5%A1%94%EF%BC%88%E6%9D%B1%E4%BA%AC%E3%82%BF%E3%83%AF%E3%83%BC%EF%BC%89.jpg",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Rainbow_Bridge,_Tokyo.jpg",
+        "",
+        "https://images.nasa.gov/details/iss034e048455"
+      ]
+    },
+    {
+      "label": "気圧21％急落と金属接着",
+      "headline": "標高2000m級の減圧とエンジンの完全停止",
+      "lines": [
+        "同時に空気の21％が消えて気圧が急落し、全人類の耳を標高2000メートルへ一瞬で飛ばされたような激痛が襲います。",
+        "燃焼が止まって車や飛行機のエンジンはすべて沈黙し、表面の酸化膜を失った金属同士は触れた瞬間にピタッとくっついて動かなくなります。"
+      ],
+      "visual": "photo",
+      "value": "気圧マイナス21％",
+      "evidence": "鼓膜を襲う21％の急減圧｜塗装のない金属同士が冷間圧接で融合",
+      "say": [
+        "同時に空気のにじゅういちパーセントが消えて気圧が急落し、全人類の耳をひょうこうにせんメートルへ一瞬で飛ばされたような激痛が襲います。",
+        "燃焼が止まって車や飛行機のエンジンはすべて沈黙し、表面の酸化膜を失った金属同士は触れた瞬間にピタッとくっついて動かなくなります。"
+      ],
+      "cut": "fade",
+      "why": "大気圧21％急減圧で一気に標高2000m相当へ達する計器シミュレーション動画から上空航空機視点の東京湾・レインボーブリッジ俯瞰実写へ繋ぎ、燃焼停止と冷間圧接の物理図解動画、車道とむき出しの鋼鉄軌道・鉄骨が並ぶレインボーブリッジ内部実写で視覚化する",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Rainbow_bridge_from_the_airplane_(52133194481).jpg",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Odaiba_Tokyo_August_2014_044.JPG"
+      ]
+    },
+    {
+      "label": "地殻の46％が消滅",
+      "headline": "足元の地面そのものがサラサラに崩れ落ちる",
+      "lines": [
+        "しかし、本当の悪夢は私たちが立っている足元の地面です。",
+        "実は地球の地殻は重さの46％が酸素でできているため、地面そのものが支えを失って足元から一斉に崩れ落ちてしまいます。"
+      ],
+      "visual": "photo",
+      "value": "地殻の46％は酸素",
+      "evidence": "地球の地殻重量の約46％が酸素元素｜足元の大地が支えを失う",
+      "say": [
+        "しかし、本当の悪夢は私たちが立っている足元の地面です。",
+        "実は地球のちかくは重さのよんじゅうろくパーセントが酸素でできているため、地面そのものが支えを失って足元から一斉に崩れ落ちてしまいます。"
+      ],
+      "cut": "fade",
+      "why": "NASA航空観測が捉えた荒涼たる地球の岩石地殻フライオーバー動画から、地殻重量の46.6％を酸素が占める構成グラフ動画、酸素を含む岩石・鉱物層が露出した実写、支えを失った大地がマントル層へ崩落する断面シミュレーション動画へ一気に畳みかける",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://images.nasa.gov/details/GSFC_20170112_EarthEx2_m12482",
+      "image_urls": [
+        "https://images.nasa.gov/details/GSFC_20170112_EarthEx2_m12482",
+        "",
+        "https://commons.wikimedia.org/wiki/File:OpusCaementiciumViaAppiaAntica.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "海が作る酸素",
+      "headline": "私たちが吸う酸素の半分以上は海のプランクトン製",
+      "lines": [
+        "ちなみに今私たちが吸っている酸素の半分以上は、陸の森ではなく海に漂う小さな植物プランクトンが毎日休まず作ってくれています。"
+      ],
+      "visual": "photo",
+      "value": "酸素の半分は海から",
+      "evidence": "地球の酸素供給源：森林よりも海洋の植物プランクトンが主役",
+      "say": [],
+      "cut": "fade",
+      "why": "陸の森と海洋の大気循環を対比するNASA断面アニメーション動画から、海の植物プランクトンが地球の酸素の50％以上を生み出すシミュレーション動画、陽光が差し込む海面近くを漂う無数のプランクトンのNASA動画、日本列島沖の太平洋に広がる植物プランクトン大発生のNASA衛星写真で鮮やかに締める",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://images.nasa.gov/details/GSFC_20091009_Carbon_m10494_Cycle",
+      "image_urls": [
+        "https://images.nasa.gov/details/GSFC_20091009_Carbon_m10494_Cycle",
+        "",
+        "https://images.nasa.gov/details/GSFC_20180808_m13032_EXPORTS",
+        "https://commons.wikimedia.org/wiki/File:Phytoplankton_Bloom_Near_Japan.jpg"
+      ]
+    }
+  ]
+}

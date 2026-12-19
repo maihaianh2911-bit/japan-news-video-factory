@@ -1,0 +1,251 @@
+{
+  "demo": false,
+  "duration_seconds": 65.99,
+  "release": {
+    "url": "",
+    "published": "2026-12-19",
+    "publisher": "",
+    "title": "海に1ミリも面していないのに「日本一多くの県」に囲まれた長野県…なんと8つの県と接する巨大内陸県の謎"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Mt.Kobushigatake_from_Mt.Tokusa_03.jpg",
+      "title": "Mt.Kobushigatake from Mt.Tokusa 03.jpg",
+      "creator": "Σ64",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E9%A6%AC%E5%A4%A7%E6%A9%8B%E3%81%8B%E3%82%89%E3%81%AE%E5%8C%97%E3%82%A2%E3%83%AB%E3%83%97%E3%82%B9%E3%81%A8%E3%81%A9%E3%82%93%E3%81%90%E3%82%8A%E5%9C%B0%E5%8C%BA%E3%81%AE%E6%A1%9C.jpg",
+      "title": "白馬大橋からの北アルプスとどんぐり地区の桜.jpg",
+      "creator": "くろふね",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kurobe_Dam_-_panoramio.jpg",
+      "title": "Kurobe Dam - panoramio.jpg",
+      "creator": "Raki_Man",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Chikuma_River_from_Komoroohashi_Bridge.jpg",
+      "title": "Chikuma River from Komoroohashi Bridge.jpg",
+      "creator": "photo: Qurren (talk) Taken with Canon IXY 10S",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:130608_Matsumoto_Castle_Matsumoto_Nagano_pref_Japan02bs4.jpg",
+      "title": "130608 Matsumoto Castle Matsumoto Nagano pref Japan02bs4.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "日本最多の8県隣接",
+      "headline": "",
+      "lines": [
+        "海に1ミリも面していないのに、日本で一番多くの県にぐるりと囲まれている「長野県」は、なんと8つの県と接しています。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "海に1ミリも面していないのに、にほんで一番多くの県にぐるりと囲まれている長野県は、なんとやっつの県と接しています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "東と北の4県",
+      "headline": "新潟・群馬・埼玉・山梨の4県と東側で接する",
+      "lines": [
+        "北から時計回りに数えると、まず新潟県、群馬県、山梨県に加え、実は山奥のわずかな稜線で「埼玉県」とも接しています。"
+      ],
+      "visual": "photo",
+      "value": "北〜東の4県",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Mt.Kobushigatake_from_Mt.Tokusa_03.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Mt.Kobushigatake_from_Mt.Tokusa_03.jpg"
+      ]
+    },
+    {
+      "label": "南と西の4県",
+      "headline": "静岡・愛知・岐阜・富山の4県とも山脈で隣接",
+      "lines": [
+        "さらに南から西へ回ると、静岡県、愛知県、岐阜県、富山県とも並び、合計「8つの県」と県境を分け合う日本唯一の県です。"
+      ],
+      "visual": "data",
+      "value": "南〜西の4県",
+      "evidence": "",
+      "say": [
+        "さらに南から西へ回ると、静岡県、愛知県、岐阜県、富山県とも並び、合計やっつの県とけんざかいを分け合うにほんゆいいつの県です。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "南北212キロの巨体",
+      "headline": "本州の真ん中を南北212kmに貫く巨大内陸県",
+      "lines": [
+        "なぜここまで多くの県と接するのか。理由は長野県が南北およそ212キロと細長く、全国4位の広大な面積で本州の中央を貫いているからです。"
+      ],
+      "visual": "photo",
+      "value": "全国4位の面積",
+      "evidence": "",
+      "say": [
+        "なぜここまで多くの県と接するのか。理由は長野県が南北およそ212キロと細長く、全国4位の広大な面積でほんしゅうの中央を貫いているからです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E9%A6%AC%E5%A4%A7%E6%A9%8B%E3%81%8B%E3%82%89%E3%81%AE%E5%8C%97%E3%82%A2%E3%83%AB%E3%83%97%E3%82%B9%E3%81%A8%E3%81%A9%E3%82%93%E3%81%90%E3%82%8A%E5%9C%B0%E5%8C%BA%E3%81%AE%E6%A1%9C.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E9%A6%AC%E5%A4%A7%E6%A9%8B%E3%81%8B%E3%82%89%E3%81%AE%E5%8C%97%E3%82%A2%E3%83%AB%E3%83%97%E3%82%B9%E3%81%A8%E3%81%A9%E3%82%93%E3%81%90%E3%82%8A%E5%9C%B0%E5%8C%BA%E3%81%AE%E6%A1%9C.jpg"
+      ]
+    },
+    {
+      "label": "車では直接行けない県境",
+      "headline": "富山や埼玉との県境は険しすぎて一般車道がゼロ",
+      "lines": [
+        "しかも県境のほとんどが3000メートル級の日本アルプスの尾根にあるため、隣の富山県や埼玉県へはマイカーで直接抜ける一般道すらありません。"
+      ],
+      "visual": "photo",
+      "value": "3000m級の壁",
+      "evidence": "",
+      "say": [
+        "しかもけんざかいのほとんどが3000メートル級のにほんアルプスの尾根にあるため、隣の富山県や埼玉県へはマイカーで直接抜ける一般道すらありません。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Kurobe_Dam_-_panoramio.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kurobe_Dam_-_panoramio.jpg"
+      ]
+    },
+    {
+      "label": "日本の屋根と分水嶺",
+      "headline": "太平洋と日本海の両方へ大河を送り出す水源地",
+      "lines": [
+        "海はないものの、長野県は「日本の屋根」として雨や雪を集め、日本一長い信濃川を日本海へ、天竜川や木曽川を太平洋へと送り出しています。"
+      ],
+      "visual": "photo",
+      "value": "日本の屋根",
+      "evidence": "",
+      "say": [
+        "海はないものの、長野県はにほんの屋根として雨や雪を集め、にほんいち長いしなのがわを日本海へ、てんりゅうがわやきそがわを太平洋へと送り出しています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Chikuma_River_from_Komoroohashi_Bridge.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Chikuma_River_from_Komoroohashi_Bridge.jpg"
+      ]
+    },
+    {
+      "label": "南北で文化も一変",
+      "headline": "同じ県内でも北と南で食文化や方言がガラリと変化",
+      "lines": [
+        "8つの県と接しているおかげで、同じ長野県内でも北は北陸や関東、南は名古屋や静岡の文化が色濃く混ざり合っています。"
+      ],
+      "visual": "photo",
+      "value": "東西南北の交差点",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:130608_Matsumoto_Castle_Matsumoto_Nagano_pref_Japan02bs4.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:130608_Matsumoto_Castle_Matsumoto_Nagano_pref_Japan02bs4.jpg"
+      ]
+    },
+    {
+      "label": "日本のへそ長野県",
+      "headline": "東西日本をつなぎ8県と支え合う巨大な内陸県",
+      "lines": [
+        "海を持たない代わりに8つの隣県すべてと山と川で結ばれた長野県は、まさに東と西の日本をつなぐ巨大な十字路なのです。"
+      ],
+      "visual": "data",
+      "value": "本州の十字路",
+      "evidence": "",
+      "say": [
+        "海を持たない代わりにやっつのりんけんすべてと山と川で結ばれた長野県は、まさに東と西のにほんをつなぐ巨大な十字路なのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    }
+  ]
+}

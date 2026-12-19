@@ -1,0 +1,142 @@
+{
+  "demo": false,
+  "duration_seconds": 67.47,
+  "release": {
+    "url": "",
+    "published": "2026-12-21",
+    "publisher": "",
+    "title": "どんなにいい人に見えても、そっと距離を置いた方がいい人の6つのサイン"
+  },
+  "photos": [],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "",
+      "lines": [
+        "人間関係で一番深く傷つくのは、怖い人より「優しい顔をした人」だ。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "1と2",
+      "headline": "",
+      "lines": [
+        "1つ目、目の前では褒めるのに、別の人の悪口を笑顔で話す人だ。",
+        "陰口で仲良くなろうとする人は、よそであなたの話もネタにする。",
+        "2つ目、何が起きても「自分は悪くない」と常に被害者になる人だ。",
+        "愚痴の聞き役にされるうち、あなたの気力まで吸い取られていく。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "3と4",
+      "headline": "",
+      "lines": [
+        "3つ目、店員さんや立場の弱い相手にだけ態度が急に強くなる人だ。",
+        "利害のない相手への態度こそ、慣れた頃に出る本当の素顔である。",
+        "4つ目、小さな手助けを何度も持ち出し、ずっと恩に着せてくる人だ。",
+        "見返りで縛ろうとする親切は、優しさではなく支配の始まりになる。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "3つ目、店員さんや立場の弱い相手にだけ態度が急に強くなる人だ。",
+        "りがいのない相手への態度こそ、慣れた頃に出る本当の素顔である。",
+        "4つ目、小さな手助けを何度も持ち出し、ずっと恩に着せてくる人だ。",
+        "見返りで縛ろうとする親切は、優しさではなく支配の始まりになる。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "5と6",
+      "headline": "",
+      "lines": [
+        "5つ目、普段は連絡がないのに、頼みごとの時だけ近づいてくる人だ。",
+        "こちらが困った時に消えるなら、それは友情ではなく都合のいい関係だ。",
+        "そして6つ目は、あなたの嬉しい報告を聞いた瞬間だけ表情が曇る人だ。",
+        "相手の幸せを喜べない人とは、対等な信頼を築くことができない。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "本音と核心",
+      "headline": "",
+      "lines": [
+        "気づいただろうか。",
+        "会ったあとに残るモヤモヤは、あなたの心が出している大切な警報だ。",
+        "戦ったり嫌ったりしなくていい、ただ連絡を少しずつ減らせばいい。",
+        "穏やかな毎日を守るため、違和感には「静かに距離を置く」勇気を持とう。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    }
+  ]
+}

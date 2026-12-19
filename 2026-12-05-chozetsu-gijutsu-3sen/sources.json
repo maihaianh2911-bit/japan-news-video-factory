@@ -1,0 +1,356 @@
+{
+  "demo": false,
+  "duration_seconds": 63.44,
+  "release": {
+    "url": "",
+    "published": "2026-12-05",
+    "publisher": "静嘉堂文庫美術館・藤田美術館・大徳寺龍光院 国宝『曜変天目』、日刀保たたら・日本鉄鋼協会『玉鋼と日本刀の科学』、国立科学博物館・東芝『万年時計復元プロジェクト』（2005年）ほか",
+    "title": "現代でも再現できない、日本の超絶技術3選"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "03.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "11.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "06.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "03.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "06.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "08.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "04.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "07.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "10.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "11.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "12.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "13.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "14.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "15.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "16.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "超絶技術3選",
+      "headline": "現代でも再現できない日本の超絶技術3選",
+      "lines": [
+        "現代でも再現できない、日本の超絶技術3選。",
+        "最後は、一流技術者100人がかりでも敵わなかった男の話。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "現代でも再現できない、日本の超絶技術、サンセン。",
+        "最後は、一流技術者ヒャクニンがかりでもかなわなかった男の話。"
+      ],
+      "cut": "",
+      "why": "Chiếc chén và chiếc đồng hồ báo trước hai vật sẽ xuất hiện.",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "①",
+      "headline": "曜変天目",
+      "lines": [
+        "その1、曜変天目。"
+      ],
+      "visual": "photo",
+      "value": "①",
+      "evidence": "",
+      "say": [
+        "そのイチ、ヨウヘンテンモク。"
+      ],
+      "cut": "hard",
+      "why": "Giữ trên bề mặt men phản sáng.",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "曜変天目の謎",
+      "headline": "世界にたった3つの国宝",
+      "lines": [
+        "800年前に焼かれた茶碗で、完全な形で残るのは世界にたった3つだけだ。",
+        "焼かれた本場の中国には一つも残らず、3つすべてが日本の国宝になっている。",
+        "器の中に浮かぶ青い光は角度で宇宙のように色を変え、何千回試しても誰も再現できていない。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Lòng chén và các đốm men dưới hai góc sáng.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "②",
+      "headline": "日本刀の玉鋼",
+      "lines": [
+        "その2、日本刀の玉鋼。"
+      ],
+      "visual": "photo",
+      "value": "②",
+      "evidence": "",
+      "say": [
+        "そのニ、ニホントウのタマハガネ。"
+      ],
+      "cut": "hard",
+      "why": "Đưa người xem vào xưởng rèn.",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "玉鋼と名刀",
+      "headline": "CTスキャンでも解明不能",
+      "lines": [
+        "砂鉄と木炭を三日三晩燃やし続ける、古来のたたら製鉄でしか生まれない特別な鋼だ。",
+        "戦後、最新の金属学で代わりの鉄が試みられたが、同じ品質はついに作れなかった。",
+        "鎌倉時代の名刀は、最新のCTスキャンで解析しても、その鍛え方を再現できていない。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "砂鉄と木炭をミッカミバン燃やし続ける、古来のたたら製鉄でしか生まれない特別なハガネだ。",
+        "戦後、最新の金属学で代わりの鉄が試みられたが、同じ品質はついに作れなかった。",
+        "鎌倉時代の名刀は、最新のCTスキャンで解析しても、その鍛え方を再現できていない。"
+      ],
+      "cut": "fade",
+      "why": "Từ lò luyện đến thân kiếm rồi thiết bị quan sát.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "③",
+      "headline": "万年時計",
+      "lines": [
+        "その3、万年時計。"
+      ],
+      "visual": "photo",
+      "value": "③",
+      "evidence": "",
+      "say": [
+        "そのサン、マンネンドケイ。"
+      ],
+      "cut": "hard",
+      "why": "Lần đầu thấy toàn bộ chiếc đồng hồ.",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "万年時計の衝撃",
+      "headline": "100人が挑んだ復元計画",
+      "lines": [
+        "1851年、職人の田中久重が、ゼンマイ一回で一年動く時計をひとりで作り上げた。",
+        "千個を超える手作り部品が、太陽と月の動きから旧暦の変化まで自動で表示する。",
+        "2005年、100人以上の技術者が復元に挑んだが、丸一年かけても土台の真鍮の板さえ同じ品質で作れなかった。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "1851年、職人のタナカヒサシゲが、ゼンマイ一回で一年動く時計をひとりで作り上げた。",
+        "センコを超える手作り部品が、太陽と月の動きから旧暦の変化まで自動で表示する。",
+        "2005年、ヒャクニン以上の技術者が復元に挑んだが、丸一年かけても土台のシンチュウの板さえ同じ品質で作れなかった。"
+      ],
+      "cut": "fade",
+      "why": "Từ bàn của người thợ tới bánh răng, nhóm phục dựng, tấm kim loại.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "失われた技術",
+      "headline": "二度と戻らない技術",
+      "lines": [
+        "技術は進化すると思われがちだが、一度途絶えれば二度と戻らないものもあるのだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "dip",
+      "why": "Lùi khỏi bánh răng ở lời kết.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    }
+  ]
+}

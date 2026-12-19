@@ -1,0 +1,820 @@
+{
+  "demo": false,
+  "duration_seconds": 159.8,
+  "release": {
+    "url": "",
+    "published": "2026-12-11",
+    "publisher": "",
+    "title": "毎週月曜、僕から500円を奪い続けた鬼教師の話"
+  },
+  "photos": [
+    {
+      "page": "https://www.irasutoya.com/2015/07/blog-post_472.html",
+      "title": "生徒を怒る先生のイラスト | かわいいフリー素材集 いらすとや",
+      "creator": "irasutoya.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://irasuto-sensei.com/24978/",
+      "title": "腕を組んで怒る男性(スーツ) – イラストせんせい|使いやすい ...",
+      "creator": "irasuto-sensei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://publicdomainq.net/single-mother-children-0047039/",
+      "title": "フリーイラスト] シングルマザー | パブリックドメインQ：著作権 ...",
+      "creator": "publicdomainq.net",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://publicdomainq.net/convenience-store-staff-0012462/",
+      "title": "無料イラスト] コンビニで働く男性店員 | パブリックドメインQ ...",
+      "creator": "publicdomainq.net",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://irasuto-sensei.com/32935/",
+      "title": "指摘する男性(スーツ) – イラストせんせい|使いやすいフリー素材集",
+      "creator": "irasuto-sensei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.irasutoya.com/2016/08/blog-post_692.html",
+      "title": "退学願・退学届のイラスト | かわいいフリー素材集 いらすとや",
+      "creator": "irasutoya.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.irasutoya.com/2019/04/blog-post_87.html",
+      "title": "いろいろな表情のスーツを着た人のイラスト（男性） | かわいい ...",
+      "creator": "irasutoya.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://irasuto-sensei.com/16446/",
+      "title": "無表情の男性(スーツ) – イラストせんせい|使いやすいフリー素材集",
+      "creator": "irasuto-sensei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.irasutoya.com/2013/04/blog-post_19.html",
+      "title": "五百円玉のイラスト（お金・硬貨） | かわいいフリー素材集 ...",
+      "creator": "irasutoya.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.irasutoya.com/2014/06/blog-post_2833.html",
+      "title": "空腹のイラスト（男性） | かわいいフリー素材集 いらすとや",
+      "creator": "irasutoya.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://publicdomainq.net/money-hand-0048981/",
+      "title": "フリーイラスト] お金を握りしめる手 | パブリックドメインQ ...",
+      "creator": "publicdomainq.net",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.irasutoya.com/2018/03/blog-post_421.html",
+      "title": "pose_kuyashii_man.png",
+      "creator": "irasutoya.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.irasutoya.com/2014/09/blog-post_849.html",
+      "title": "頭を抱えて悩んでいる人のイラスト（男性） | かわいいフリー ...",
+      "creator": "irasutoya.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.irasutoya.com/2015/09/blog-post_76.html",
+      "title": "苦学生のイラスト | かわいいフリー素材集 いらすとや",
+      "creator": "irasutoya.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://publicdomainq.net/teachers-desk-0020404/",
+      "title": "フリーイラスト] 教卓 | パブリックドメインQ：著作権フリー画像 ...",
+      "creator": "publicdomainq.net",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.irasutoya.com/2017/10/blog-post_21.html",
+      "title": "うわさを話す人のイラスト | かわいいフリー素材集 いらすとや",
+      "creator": "irasutoya.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://irasuto-sensei.com/21022/",
+      "title": "喜ぶ学ラン男子 – イラストせんせい|使いやすいフリー素材集",
+      "creator": "irasuto-sensei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.irasutoya.com/2017/02/blog-post_96.html",
+      "title": "全身で喜びを表す男子学生のイラスト | かわいいフリー素材集 ...",
+      "creator": "irasutoya.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://sozai.risings.red/human/183/",
+      "title": "泣き出す母親のイラスト | 無料で使えるフリーな「らくがき素材」",
+      "creator": "sozai.risings.red",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://illustcenter.com/2022/11/02/rdesign_1686/",
+      "title": "マチ付きの、茶封筒の無料イラスト｜透過PNG・商用利用OK ...",
+      "creator": "illustcenter.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.irasutoya.com/2014/05/blog-post_7003.html",
+      "title": "封筒が入った郵便受け・メールボックスのイラスト | かわいい ...",
+      "creator": "irasutoya.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://illust8.com/contents/314",
+      "title": "預金通帳と印鑑のイラスト | 無料のフリー素材 イラストエイト",
+      "creator": "illust8.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.irasutoya.com/2014/08/blog-post_497.html",
+      "title": "驚いている男の子のイラスト | かわいいフリー素材集 いらすとや",
+      "creator": "irasutoya.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.irasutoya.com/2013/03/blog-post_5745.html",
+      "title": "預金通帳のイラスト | かわいいフリー素材集 いらすとや",
+      "creator": "irasutoya.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://japaclip.com/500-yen-coin/",
+      "title": "五百円玉の無料イラスト | フリーイラスト素材集 ジャパクリップ",
+      "creator": "japaclip.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://tegakisozai.com/archives/17947",
+      "title": "五千円札 | かわいい手描きの無料イラスト｜商用利用OKのフリー ...",
+      "creator": "tegakisozai.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://illustkun.com/bill-4/",
+      "title": "札束のイラスト（一万円・お金・紙幣）（2カット） - イラストくん",
+      "creator": "illustkun.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.irasutoya.com/2016/04/blog-post_602.html",
+      "title": "オープンキャンパスのイラスト | かわいいフリー素材集 いらすとや",
+      "creator": "irasutoya.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.irasutoya.com/2020/06/blog-post_80.html",
+      "title": "手紙を読む人のイラスト（男性） | かわいいフリー素材集 いらすとや",
+      "creator": "irasutoya.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://publicdomainq.net/graduation-diploma-0006610/",
+      "title": "無料イラスト] 卒業証書 | パブリックドメインQ：著作権フリー ...",
+      "creator": "publicdomainq.net",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://publicdomainq.net/convenience-store-clerk-0008881/",
+      "title": "無料イラスト] コンビニ店員の男性 | パブリックドメインQ：著作 ...",
+      "creator": "publicdomainq.net",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.irasutoya.com/2019/02/blog-post_8.html",
+      "title": "札束の入った封筒のイラスト | かわいいフリー素材集 いらすとや",
+      "creator": "irasutoya.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://mottekegarou.com/school/post-2368/",
+      "title": "退学｜フリーのイラスト素材「もってけ画廊」",
+      "creator": "mottekegarou.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://irasuto-sensei.com/18675/",
+      "title": "本性を隠す無表情の男性(スーツ) – イラストせんせい|使いやすい ...",
+      "creator": "irasuto-sensei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://illustcenter.com/2022/01/27/rdesign_669/",
+      "title": "五百円玉の硬貨の無料イラスト｜イラストセンター",
+      "creator": "illustcenter.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://irasuto-sensei.com/44098/",
+      "title": "拳を握る学ラン男子 – イラストせんせい|使いやすいフリー素材集",
+      "creator": "irasuto-sensei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.irasutoya.com/2016/05/blog-post_125.html",
+      "title": "書類と封筒のイラスト | かわいいフリー素材集 いらすとや",
+      "creator": "irasutoya.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.irasutoya.com/2017/01/blog-post_82.html",
+      "title": "gake_tasukeru.png",
+      "creator": "irasutoya.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.irasutoya.com/2015/12/blog-post_164.html",
+      "title": "お年寄りの荷物を持つ人のイラスト | かわいいフリー素材集 ...",
+      "creator": "irasutoya.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://illust8.com/contents/5840",
+      "title": "号泣している男性のイラスト | 無料のフリー素材 イラストエイト",
+      "creator": "illust8.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://irasuto-sensei.com/26075/",
+      "title": "お金がない男性(スーツ) – イラストせんせい|使いやすいフリー素材集",
+      "creator": "irasuto-sensei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://illust8.com/contents/3947",
+      "title": "菓子パン・あんぱんのイラスト | 無料のフリー素材 イラストエイト",
+      "creator": "illust8.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://irasutofree.com/illustrations/3190",
+      "title": "サラリーマン（むー）のイラスト - いらすと本舗",
+      "creator": "irasutofree.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://irasuto-sensei.com/1253/",
+      "title": "走る学ラン男子（笑顔） – イラストせんせい|使いやすいフリー素材集",
+      "creator": "irasuto-sensei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://loosedrawing.com/illust/1722/",
+      "title": "職員室・職場と机のイラスト",
+      "creator": "loosedrawing.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.sozai-library.com/sozai/12699",
+      "title": "先生（男性）と黒板のイラスト | イラスト無料・かわいい ...",
+      "creator": "sozai-library.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://tegakisozai.com/archives/39092",
+      "title": "眼鏡でスーツの男性教師 | かわいい手描きの無料イラスト｜商用 ...",
+      "creator": "tegakisozai.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.irasapofree.com/%E3%81%97%E3%82%87%E3%82%93%E3%81%BB%E3%82%99%E3%82%8A%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E5%AD%A6%E7%94%9F%E6%9C%8D%E5%A7%BF%E3%81%AE%E7%94%B7%E3%81%AE%E5%AD%90%E3%81%AE%E3%82%A4%E3%83%A9%E3%82%B9/",
+      "title": "しょんぼりしている学生服姿の男の子のイラスト | 高品質の無料 ...",
+      "creator": "irasapofree.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.irasutoya.com/2015/12/blog-post_351.html",
+      "title": "男性の先生に相談をしている男子生徒のイラスト | かわいい ...",
+      "creator": "irasutoya.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "「おい、500円出せ」",
+        "高校2年の春から、毎週月曜日の朝。",
+        "担任の佐藤先生は、僕を廊下に呼び出してそう言った。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "「おい、500円だせ」",
+        "高校2年の春から、毎週月曜日の朝。",
+        "担任の佐藤先生は、僕を廊下に呼び出してそう言った。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://www.irasutoya.com/2015/07/blog-post_472.html",
+      "image_urls": [
+        "https://www.irasutoya.com/2015/07/blog-post_472.html",
+        "https://irasuto-sensei.com/24978/"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "僕の家は、母子家庭で貧しかった。",
+        "校則で禁止されていたコンビニのバイトを、隠れてやっていた。",
+        "ある日、それが佐藤先生にバレた。",
+        "「退学になりたくなければ、毎週月曜に500円払え。口止め料だ」"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://publicdomainq.net/single-mother-children-0047039/",
+      "image_urls": [
+        "https://publicdomainq.net/single-mother-children-0047039/",
+        "https://publicdomainq.net/convenience-store-staff-0012462/",
+        "https://irasuto-sensei.com/32935/",
+        "https://www.irasutoya.com/2016/08/blog-post_692.html"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "最悪の教師だと思った。",
+        "いつもヨレヨレのスーツを着て、一度も笑わない、学校で一番嫌われていた先生。",
+        "「わかりました……」",
+        "僕が500円玉を差し出すと、先生は無言でポケットにしまい、立ち去る。",
+        "それが、毎週続いた。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://www.irasutoya.com/2019/04/blog-post_87.html",
+      "image_urls": [
+        "https://www.irasutoya.com/2019/04/blog-post_87.html",
+        "https://irasuto-sensei.com/16446/",
+        "https://www.irasutoya.com/2013/04/blog-post_19.html"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "テスト期間でシフトに入れず、昼飯を抜いた週もあった。",
+        "それでも先生は容赦しなかった。",
+        "「約束は約束だ。出せ」"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "テスト期間でシフトに入れず、昼飯を抜いた週もあった。",
+        "それでも先生は容赦しなかった。",
+        "「約束は約束だ。だせ」"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://www.irasutoya.com/2014/06/blog-post_2833.html",
+      "image_urls": [
+        "https://www.irasutoya.com/2014/06/blog-post_2833.html",
+        "https://publicdomainq.net/money-hand-0048981/"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "正直、殺したいほど憎かった。",
+        "教育者としてクズだと思った。",
+        "でも、母に心配をかけたくなくて、誰にも言えなかった。",
+        "そうして、地獄のような2年間が過ぎた。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://www.irasutoya.com/2018/03/blog-post_421.html",
+      "image_urls": [
+        "https://www.irasutoya.com/2018/03/blog-post_421.html",
+        "https://www.irasutoya.com/2014/09/blog-post_849.html",
+        "https://www.irasutoya.com/2015/09/blog-post_76.html"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "卒業式の日。",
+        "教室に、佐藤先生の姿はなかった。",
+        "「佐藤先生、昨日付で退職したらしいぞ」",
+        "クラスメイトの噂を聞いて、僕は心の中でガッツポーズをした。",
+        "やっと解放された。あのクズ教師と、二度と会わずに済む。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://publicdomainq.net/teachers-desk-0020404/",
+      "image_urls": [
+        "https://publicdomainq.net/teachers-desk-0020404/",
+        "https://www.irasutoya.com/2017/10/blog-post_21.html",
+        "https://irasuto-sensei.com/21022/",
+        "https://www.irasutoya.com/2017/02/blog-post_96.html"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "でも、その日の夕方。",
+        "家に帰ると、母が玄関で泣き崩れていた。",
+        "手には、見覚えのない茶封筒。",
+        "「これ……佐藤先生が、ポストに入れていったの……」",
+        "封筒の中には、僕の名前が書かれた「通帳」と、一枚の手紙が入っていた。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://sozai.risings.red/human/183/",
+      "image_urls": [
+        "https://sozai.risings.red/human/183/",
+        "https://illustcenter.com/2022/11/02/rdesign_1686/",
+        "https://www.irasutoya.com/2014/05/blog-post_7003.html",
+        "https://illust8.com/contents/314"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "通帳を開いた瞬間、息が止まった。",
+        "そこには、毎週月曜日の日付で「500円」と記帳されていた。",
+        "僕が払い続けた、あの500円だ。",
+        "でも、それだけじゃなかった。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://www.irasutoya.com/2014/08/blog-post_497.html",
+      "image_urls": [
+        "https://www.irasutoya.com/2014/08/blog-post_497.html",
+        "https://www.irasutoya.com/2013/03/blog-post_5745.html",
+        "https://japaclip.com/500-yen-coin/"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "500円のすぐ下の行に、毎週「5,000円」と入金されていた。",
+        "2年間、一度も欠かさず。",
+        "合計金額は、約55万円。",
+        "僕がずっと諦めていた、専門学校の入学金と、ちょうど同じ金額だった。",
+        "震える手で、手紙を開いた。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "500円のすぐ下のぎょうに、毎週「5,000円」と入金されていた。",
+        "2年間、一度も欠かさず。",
+        "合計金額は、約55万円。",
+        "僕がずっと諦めていた、専門学校の入学金と、ちょうど同じ金額だった。",
+        "震える手で、手紙を開いた。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://tegakisozai.com/archives/17947",
+      "image_urls": [
+        "https://tegakisozai.com/archives/17947",
+        "https://illustkun.com/bill-4/",
+        "https://www.irasutoya.com/2016/04/blog-post_602.html",
+        "https://www.irasutoya.com/2020/06/blog-post_80.html"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "『卒業おめでとう。",
+        "お前が母ちゃんのために、隠れて働いていたことは知っていた。",
+        "でも、ただで金を渡せば、お前のプライドが許さないだろう。",
+        "学校に報告すれば、お前の将来が潰れる。",
+        "だから、俺が悪役になるしかなかった。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "『卒業おめでとう。",
+        "お前が母ちゃんのために、隠れて働いていたことは知っていた。",
+        "でも、ただでかねを渡せば、お前のプライドが許さないだろう。",
+        "学校に報告すれば、お前の将来が潰れる。",
+        "だから、俺が悪役になるしかなかった。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://publicdomainq.net/graduation-diploma-0006610/",
+      "image_urls": [
+        "https://publicdomainq.net/graduation-diploma-0006610/",
+        "https://publicdomainq.net/convenience-store-clerk-0008881/",
+        "https://www.irasutoya.com/2019/02/blog-post_8.html",
+        "https://mottekegarou.com/school/post-2368/",
+        "https://irasuto-sensei.com/18675/"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "500円は、お前が自分の力で稼いだ金だ。",
+        "残りは、俺からの出世払いだと思って、胸を張って進学しろ』",
+        "手紙の最後に、小さくこう書いてあった。",
+        "『実は、俺も昔、同じように誰かに助けられたんだ。",
+        "いつか余裕ができたら、次の誰かに返してやってくれ』"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "500円は、お前が自分の力で稼いだかねだ。",
+        "残りは、俺からの出世払いだと思って、胸を張って進学しろ』",
+        "手紙の最後に、小さくこう書いてあった。",
+        "『実は、俺も昔、同じように誰かに助けられたんだ。",
+        "いつか余裕ができたら、次の誰かに返してやってくれ』"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://illustcenter.com/2022/01/27/rdesign_669/",
+      "image_urls": [
+        "https://illustcenter.com/2022/01/27/rdesign_669/",
+        "https://irasuto-sensei.com/44098/",
+        "https://www.irasutoya.com/2016/05/blog-post_125.html",
+        "https://www.irasutoya.com/2017/01/blog-post_82.html",
+        "https://www.irasutoya.com/2015/12/blog-post_164.html"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "その瞬間、涙が止まらなくなった。",
+        "先生はいつも、ボロボロのスーツを着ていた。",
+        "昼飯はいつも、一番安い菓子パン一つだった。",
+        "自分の生活を削って、僕のために毎週5,000円を積み立ててくれていたんだ。",
+        "僕は急いで学校へ走った。",
+        "でも、職員室に先生の机は、もうなかった。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://illust8.com/contents/5840",
+      "image_urls": [
+        "https://illust8.com/contents/5840",
+        "https://irasuto-sensei.com/26075/",
+        "https://illust8.com/contents/3947",
+        "https://irasutofree.com/illustrations/3190",
+        "https://irasuto-sensei.com/1253/",
+        "https://loosedrawing.com/illust/1722/"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "あれから10年。",
+        "僕は今、高校の教師をしている。",
+        "あの頃の先生と同じ、少しヨレヨレのスーツを着て。",
+        "もし、昔の僕みたいに一人で抱え込んでいる生徒がいたら。",
+        "今度は僕が、嫌われ役になってやろうと思う。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://www.sozai-library.com/sozai/12699",
+      "image_urls": [
+        "https://www.sozai-library.com/sozai/12699",
+        "https://tegakisozai.com/archives/39092",
+        "https://www.irasapofree.com/%E3%81%97%E3%82%87%E3%82%93%E3%81%BB%E3%82%99%E3%82%8A%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E5%AD%A6%E7%94%9F%E6%9C%8D%E5%A7%BF%E3%81%AE%E7%94%B7%E3%81%AE%E5%AD%90%E3%81%AE%E3%82%A4%E3%83%A9%E3%82%B9/",
+        "https://www.irasutoya.com/2015/12/blog-post_351.html"
+      ]
+    }
+  ]
+}

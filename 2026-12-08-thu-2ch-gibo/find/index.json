@@ -1,0 +1,41 @@
+[
+ {
+  "k": 1,
+  "query": "music:Chopin Nocturne piano",
+  "results": [
+   {
+    "title": "File:Chopin, Nocturne op 32 no 1.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chopin,_Nocturne_op_32_no_1.ogg",
+    "size": 4852417,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Constantin Stephan, piano",
+    "description": "Nocturne op 32 no 1 by Frédéric Chopin performed by Constantin Stephan",
+    "file": "1-1.ogg",
+    "seconds": 283.0
+   },
+   {
+    "title": "File:Chopin, Nocturne in C-sharp minor, Op. Posth.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chopin,_Nocturne_in_C-sharp_minor,_Op._Posth.ogg",
+    "size": 5302273,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Frédéric Chopin",
+    "description": "Nocturne No. 20 in C-sharp minor, Op. posth.",
+    "file": "1-2.ogg",
+    "seconds": 252.5
+   },
+   {
+    "title": "File:Chopin Nocturne Op.27 No.1.oga",
+    "page": "https://commons.wikimedia.org/wiki/File:Chopin_Nocturne_Op.27_No.1.oga",
+    "size": 692632,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Frédéric Chopin",
+    "description": "nocturne op. 27 n° 1 Chopin, piano",
+    "file": "1-3.ogg",
+    "seconds": 49.3
+   }
+  ]
+ }
+]

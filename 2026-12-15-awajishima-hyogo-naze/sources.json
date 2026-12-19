@@ -1,0 +1,233 @@
+{
+  "demo": false,
+  "duration_seconds": 69.33,
+  "release": {
+    "url": "",
+    "published": "2026-12-15",
+    "publisher": "",
+    "title": "すぐ目の前は四国なのに…なぜ「淡路島」は徳島県ではなく兵庫県になったのか？"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Awaji-island_1.png",
+      "title": "Awaji-island 1.png",
+      "creator": "Pinqui",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Awaji,_Japan.jpg",
+      "title": "Awaji, Japan.jpg",
+      "creator": "Axelspace Corporation",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Naruto_strait_aerial_photo.jpg",
+      "title": "Naruto strait aerial photo.jpg",
+      "creator": "Tdk",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Awajishima_Island_from_Bridge_World_Akashi.jpg",
+      "title": "Awajishima Island from Bridge World Akashi.jpg",
+      "creator": "Manish Prabhune",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Sumoto_Castle_Awaji_Island_Japan03n.jpg",
+      "title": "Sumoto Castle Awaji Island Japan03n.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Akashi_Kaikyo_Bridge,_Japan_(ASTER).jpg",
+      "title": "Akashi Kaikyo Bridge, Japan (ASTER).jpg",
+      "creator": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Akashi_Bridge.JPG",
+      "title": "Akashi Bridge.JPG",
+      "creator": "Tysto",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "",
+      "lines": [
+        "日本の地図をよく見ると、すぐ目の前が四国なのに、なぜか関西の「兵庫県」に入っている不思議な大きな島があります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Awaji-island_1.png",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Awaji-island_1.png",
+        "https://commons.wikimedia.org/wiki/File:Awaji,_Japan.jpg"
+      ]
+    },
+    {
+      "label": "距離の逆転",
+      "headline": "",
+      "lines": [
+        "瀬戸内海に浮かぶ淡路島です。実は本州の兵庫県とは約3.6キロ離れているのに、四国の徳島県とはわずか1.3キロしか離れていません。",
+        "地図だけを見れば、誰がどう見ても四国の一部に入るはずの距離です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "瀬戸内海に浮かぶ淡路島です。実は本州の兵庫県とは約3てん6キロ離れているのに、四国の徳島県とはわずか1てん3キロしか離れていません。",
+        "地図だけを見れば、誰がどう見ても四国の一部に入るはずの距離です。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Naruto_strait_aerial_photo.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Naruto_strait_aerial_photo.jpg"
+      ]
+    },
+    {
+      "label": "江戸は徳島",
+      "headline": "",
+      "lines": [
+        "しかも江戸時代までの250年以上、淡路島は兵庫ではなく、ずっと四国の「徳島藩」が治めていました。",
+        "一体なぜ、これほど不自然な県境に引き直されたのでしょうか。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しかも江戸時代までの250年以上、淡路島は兵庫ではなく、ずっと四国の「徳島藩」が治めていました。",
+        "一体なぜ、これほど不自然なけんざかいに引き直されたのでしょうか。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Awajishima_Island_from_Bridge_World_Akashi.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Awajishima_Island_from_Bridge_World_Akashi.jpg"
+      ]
+    },
+    {
+      "label": "庚午事変",
+      "headline": "",
+      "lines": [
+        "きっかけは明治3年に起きた「庚午事変」という武力衝突でした。",
+        "淡路島の洲本城を守っていた稲田一族が徳島藩からの独立を求めたことで、本藩の武士たちと激しく対立し、島に深いしこりが残ってしまったのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "きっかけは明治3年に起きた「こうごじへん」という武力衝突でした。",
+        "淡路島のすもとじょうを守っていたいなだいちぞくが徳島藩からの独立を求めたことで、ほんぱんの武士たちと激しく対立し、島に深いしこりが残ってしまったのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Sumoto_Castle_Awaji_Island_Japan03n.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Sumoto_Castle_Awaji_Island_Japan03n.jpg"
+      ]
+    },
+    {
+      "label": "兵庫県編入",
+      "headline": "",
+      "lines": [
+        "同じ県にしておけば再び争いが起きると考えた明治政府は、明治9年、淡路島を徳島から切り離して海を隔てた兵庫県へ編入しました。",
+        "こうして島の人々は、目の前の四国ではなく、海を越えた神戸や大阪と深く結びつく道へ進むことになりました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "同じ県にしておけば再び争いが起きると考えた明治政府は、めいじくねん、淡路島を徳島から切り離して海を隔てた兵庫県へ編入しました。",
+        "こうして島の人々は、目の前の四国ではなく、海を越えた神戸や大阪と深く結びつく道へ進むことになりました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Akashi_Kaikyo_Bridge,_Japan_(ASTER).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Akashi_Kaikyo_Bridge,_Japan_(ASTER).jpg"
+      ]
+    },
+    {
+      "label": "現在",
+      "headline": "",
+      "lines": [
+        "この歴史の決断によって、淡路島は今も関西弁が話され、世界最大級の明石海峡大橋で神戸と固く結ばれています。",
+        "ちなみに東京23区とほぼ同じ広さがありながら、現在の淡路島には鉄道が1本も走っていません。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Akashi_Bridge.JPG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Akashi_Bridge.JPG"
+      ]
+    }
+  ]
+}

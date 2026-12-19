@@ -1,0 +1,188 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/satie-gymnopedie-3.mp3",
+  "results": [
+   {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Erik Satie / Public domain",
+    "description": "kept in the repository: stories/media/music/satie-gymnopedie-3.mp3",
+    "file": "1-1.mp3",
+    "seconds": 91.1
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "file:stories/media/2026-12-15-2ch-ani-furusato-souzoku/s1_kaigo.jpg",
+  "results": [
+   {
+    "title": "s1_kaigo.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-15-2ch-ani-furusato-souzoku/s1_kaigo.jpg",
+    "file": "2-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "file:stories/media/2026-12-15-2ch-ani-furusato-souzoku/s2_ani_ibaru.jpg",
+  "results": [
+   {
+    "title": "s2_ani_ibaru.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-15-2ch-ani-furusato-souzoku/s2_ani_ibaru.jpg",
+    "file": "3-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 4,
+  "query": "file:stories/media/2026-12-15-2ch-ani-furusato-souzoku/s2_aniyome.jpg",
+  "results": [
+   {
+    "title": "s2_aniyome.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-15-2ch-ani-furusato-souzoku/s2_aniyome.jpg",
+    "file": "4-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "file:stories/media/2026-12-15-2ch-ani-furusato-souzoku/s2_suremin.jpg",
+  "results": [
+   {
+    "title": "s2_suremin.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-15-2ch-ani-furusato-souzoku/s2_suremin.jpg",
+    "file": "5-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "file:stories/media/2026-12-15-2ch-ani-furusato-souzoku/s3_imouto_hoken.jpg",
+  "results": [
+   {
+    "title": "s3_imouto_hoken.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-15-2ch-ani-furusato-souzoku/s3_imouto_hoken.jpg",
+    "file": "6-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 7,
+  "query": "file:stories/media/2026-12-15-2ch-ani-furusato-souzoku/s3_ani_odoroki.jpg",
+  "results": [
+   {
+    "title": "s3_ani_odoroki.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-15-2ch-ani-furusato-souzoku/s3_ani_odoroki.jpg",
+    "file": "7-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 8,
+  "query": "file:stories/media/2026-12-15-2ch-ani-furusato-souzoku/s3_imouto_fuka.jpg",
+  "results": [
+   {
+    "title": "s3_imouto_fuka.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-15-2ch-ani-furusato-souzoku/s3_imouto_fuka.jpg",
+    "file": "8-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 9,
+  "query": "file:stories/media/2026-12-15-2ch-ani-furusato-souzoku/s4_akiya_kaitai.jpg",
+  "results": [
+   {
+    "title": "s4_akiya_kaitai.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-15-2ch-ani-furusato-souzoku/s4_akiya_kaitai.jpg",
+    "file": "9-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 10,
+  "query": "file:stories/media/2026-12-15-2ch-ani-furusato-souzoku/s4_imouto_zei6bai.jpg",
+  "results": [
+   {
+    "title": "s4_imouto_zei6bai.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-15-2ch-ani-furusato-souzoku/s4_imouto_zei6bai.jpg",
+    "file": "10-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 11,
+  "query": "file:stories/media/2026-12-15-2ch-ani-furusato-souzoku/s5_butsudan_egao.jpg",
+  "results": [
+   {
+    "title": "s5_butsudan_egao.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-15-2ch-ani-furusato-souzoku/s5_butsudan_egao.jpg",
+    "file": "11-1.jpg"
+   }
+  ]
+ }
+]

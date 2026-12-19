@@ -1,0 +1,526 @@
+{
+  "demo": false,
+  "duration_seconds": 62.88,
+  "release": {
+    "url": "",
+    "published": "2026-12-02",
+    "publisher": "",
+    "title": "破ってはいけない日本の掟3選（大峰山・宮島・出雲大社）"
+  },
+  "photos": [
+    {
+      "page": "https://ganref.jp/m/robounohana/portfolios/photo_detail/640703",
+      "title": "夕暮れの大鳥居 | GANREF",
+      "creator": "ganref.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Omine4.JPG",
+      "title": "Omine4.JPG",
+      "creator": "Mass Ave 975",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://note.com/kunitachi2020/n/nb4832ca5c198",
+      "title": "大峰山の「西の覗き」｜「皆様に伴走します」ママチャリ行政書士 ...",
+      "creator": "note.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "http://izutsucpa.xsrv.jp/wp/%E5%A4%A7%E5%B3%AF%E5%A5%A5%E9%A7%86%E9%81%93-%E3%81%9D%E3%81%AE%EF%BC%92/",
+      "title": "大峯奥駈道 2回目 - 会計士が走るブログ",
+      "creator": "izutsucpa.xsrv.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Oominesanji_stairs.jpg",
+      "title": "Oominesanji stairs.jpg",
+      "creator": "Tim Notari from Tanabe-Shi Wakayama-Ken, Japan",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://ameblo.jp/holypurewhite/entry-12753826257.html",
+      "title": "女人結界門 ～山上ヶ岳登山口～ | 桜井識子オフィシャルブログ ...",
+      "creator": "ameblo.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://ko-oo.jp/works/7017/",
+      "title": "KAI Miyajima - kooo architects",
+      "creator": "ko-oo.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "01.jpg",
+      "creator": "AI画像（ChatGPTで生成）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "http://sazanami217.blog.fc2.com/blog-entry-966.html",
+      "title": "厳島神社と安芸の宮島・秘められた裏の顔とは？ | 神秘と感動の ...",
+      "creator": "sazanami217.blog.fc2.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.hitohaku.jp/blog_old/2010/05/1_4/",
+      "title": "植物ウォッチング 〜安芸の宮島〜」を開催しました その1 - 兵庫 ...",
+      "creator": "hitohaku.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://x.com/KJyoukou/status/2122978115727290639",
+      "title": "上甲克之｜宮島 旅館スタッフ on X: \"⛩️🌙【宮島の夕暮れが ...",
+      "creator": "x.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "02.jpg",
+      "creator": "AI画像（ChatGPTで生成）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://izumotaisha-saitama.com/ryujyashintokamiarituki/",
+      "title": "龍蛇神と神在月 | 出雲大社埼玉分院",
+      "creator": "izumotaisha-saitama.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Izumo-taisha11n4592.jpg",
+      "title": "Izumo-taisha11n4592.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.kokugakuin.ac.jp/article/53888",
+      "title": "出雲大社の謎 古代に存在した巨大神殿のルーツに迫る – 國學院大學",
+      "creator": "kokugakuin.ac.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://izumooyashiro.or.jp/precinct/keidai-index/gohonden",
+      "title": "御本殿 | 出雲大社",
+      "creator": "izumooyashiro.or.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Izumo-taisha_scale_model_121281969_6127ff6b17_o.jpg",
+      "title": "Izumo-taisha scale model 121281969 6127ff6b17 o.jpg",
+      "creator": "Blue Lotus",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "03.jpg",
+      "creator": "AI画像（ChatGPTで生成）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Omine4.JPG",
+      "title": "Omine4.JPG",
+      "creator": "Mass Ave 975",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "01.jpg",
+      "creator": "AI画像（ChatGPTで生成）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "03.jpg",
+      "creator": "AI画像（ChatGPTで生成）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "Satie - Gnossienne 1.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:Satie_-_Gnossienne_1.ogg",
+    "creator": "Composer: Erik Satie Performer: La Pianista",
+    "license": "Public domain"
+  },
+  "scenes": [
+    {
+      "label": "フック",
+      "headline": "破ってはいけない\n日本の掟",
+      "lines": [
+        "破ってはいけない日本の掟3選。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "やぶってはいけないにほんのおきて、さんせん。"
+      ],
+      "cut": "hard",
+      "why": "Mở bằng cổng torii Miyajima lúc hoàng hôn: nơi người Nhật nhận ra ngay.",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://ganref.jp/m/robounohana/portfolios/photo_detail/640703",
+      "image_urls": [
+        "https://ganref.jp/m/robounohana/portfolios/photo_detail/640703"
+      ]
+    },
+    {
+      "label": "一つ目",
+      "headline": "大峰山",
+      "lines": [
+        "一つ目、大峰山。"
+      ],
+      "visual": "data",
+      "value": "一つ目",
+      "evidence": "",
+      "say": [
+        "ひとつめ、おおみねさん。"
+      ],
+      "cut": "dip",
+      "why": "Thẻ chương mở bí mật mới.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "女人結界",
+      "headline": "女人結界",
+      "lines": [
+        "奈良の大峰山には「女人結界」の門が立ち、女性は一歩も入れません。",
+        "男たちは、命綱一本で崖から身を乗り出す修行を続けています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ならのおおみねさんには「にょにんけっかい」のもんがたち、じょせいはいっぽもはいれません。",
+        "男たちは、命綱一本で崖から身を乗り出す修行を続けています。"
+      ],
+      "cut": "fade",
+      "why": "Cột đá 「従是女人結界」 ở lối lên núi, rồi người tu đu ra vách đá trong sương.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Omine4.JPG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Omine4.JPG",
+        "https://note.com/kunitachi2020/n/nb4832ca5c198"
+      ]
+    },
+    {
+      "label": "明治の命令",
+      "headline": "女人禁制をやめよ",
+      "lines": [
+        "でも実は、明治政府は1872年に、女人禁制をやめるよう命じていました。",
+        "それでもこの山は、1300年の掟を守っています。"
+      ],
+      "visual": "photo",
+      "value": "1872年",
+      "evidence": "",
+      "say": [
+        "でもじつは、めいじせいふはせんはっぴゃくななじゅうにねんに、にょにんきんせいをやめるようめいじていました。",
+        "それでもこの山は、1300年の掟を守っています。"
+      ],
+      "cut": "fade",
+      "why": "Cổng chùa Ōminesan trong sương: lệnh cấm vẫn giữ sau năm 1872.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "http://izutsucpa.xsrv.jp/wp/%E5%A4%A7%E5%B3%AF%E5%A5%A5%E9%A7%86%E9%81%93-%E3%81%9D%E3%81%AE%EF%BC%92/",
+      "image_urls": [
+        "http://izutsucpa.xsrv.jp/wp/%E5%A4%A7%E5%B3%AF%E5%A5%A5%E9%A7%86%E9%81%93-%E3%81%9D%E3%81%AE%EF%BC%92/",
+        "https://commons.wikimedia.org/wiki/File:Oominesanji_stairs.jpg"
+      ]
+    },
+    {
+      "label": "開く日",
+      "headline": "開く日は",
+      "lines": [
+        "果たして、この門が開く日は来るのでしょうか？"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Cổng kết giới cấm phụ nữ, cho câu hỏi.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://ameblo.jp/holypurewhite/entry-12753826257.html",
+      "image_urls": [
+        "https://ameblo.jp/holypurewhite/entry-12753826257.html"
+      ]
+    },
+    {
+      "label": "二つ目",
+      "headline": "宮島",
+      "lines": [
+        "二つ目、宮島。"
+      ],
+      "visual": "data",
+      "value": "二つ目",
+      "evidence": "",
+      "say": [
+        "ふたつめ、みやじま。"
+      ],
+      "cut": "dip",
+      "why": "Thẻ chương mở bí mật mới.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "産めない島",
+      "headline": "産めない島",
+      "lines": [
+        "広島の宮島では、昔、島で子どもを産むことも、死者を葬ることも許されませんでした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Đảo Miyajima trong sương, rồi thuyền chở quan tài rời đảo (ảnh AI).",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://ko-oo.jp/works/7017/",
+      "image_urls": [
+        "https://ko-oo.jp/works/7017/",
+        ""
+      ]
+    },
+    {
+      "label": "墓のない島",
+      "headline": "今も島には",
+      "lines": [
+        "でも実は、今も島には、お墓がひとつもありません。",
+        "亡くなった人は、対岸で眠っています。"
+      ],
+      "visual": "photo",
+      "value": "墓ゼロ",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Núi rừng Miyajima, rồi đảo nhìn từ bên kia biển: người chết nằm ở bờ đối diện.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "http://sazanami217.blog.fc2.com/blog-entry-966.html",
+      "image_urls": [
+        "http://sazanami217.blog.fc2.com/blog-entry-966.html",
+        "https://www.hitohaku.jp/blog_old/2010/05/1_4/"
+      ]
+    },
+    {
+      "label": "遠ざけるもの",
+      "headline": "神の島",
+      "lines": [
+        "果たして、神の島は、何を遠ざけているのでしょうか？"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "はたして、かみのしまは、なにをとおざけているのでしょうか？"
+      ],
+      "cut": "fade",
+      "why": "Cổng torii giữa biển lúc chạng vạng, cho câu hỏi.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://x.com/KJyoukou/status/2122978115727290639",
+      "image_urls": [
+        "https://x.com/KJyoukou/status/2122978115727290639"
+      ]
+    },
+    {
+      "label": "三つ目",
+      "headline": "出雲大社",
+      "lines": [
+        "三つ目、出雲大社。"
+      ],
+      "visual": "data",
+      "value": "三つ目",
+      "evidence": "",
+      "say": [
+        "みっつめ、いずもたいしゃ。"
+      ],
+      "cut": "dip",
+      "why": "Thẻ chương mở bí mật mới.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "神在月",
+      "headline": "神在月",
+      "lines": [
+        "旧暦の10月、全国の神様が出雲に集まると、人々は音を立てずに過ごします。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "きゅうれきのじゅうがつ、ぜんこくのかみさまがいずもにあつまると、ひとびとはおとをたてずにすごします。"
+      ],
+      "cut": "fade",
+      "why": "Làng im lặng trong sương (ảnh AI), rồi lễ đón thần ở bãi Inasa.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://izumotaisha-saitama.com/ryujyashintokamiarituki/"
+      ]
+    },
+    {
+      "label": "48メートル",
+      "headline": "本殿の高さ",
+      "lines": [
+        "でも実は、本殿の高さは、48メートルあったと伝えられています。",
+        "2000年、その地下から、杉3本を束ねた、直径3メートルの柱が見つかりました。"
+      ],
+      "visual": "photo",
+      "value": "48m",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Chính điện Izumo hôm nay, mô hình đền cao 48 m, cây cột đào được năm 2000, các cột trong mô hình.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Izumo-taisha11n4592.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Izumo-taisha11n4592.jpg",
+        "https://www.kokugakuin.ac.jp/article/53888",
+        "https://izumooyashiro.or.jp/precinct/keidai-index/gohonden",
+        "https://commons.wikimedia.org/wiki/File:Izumo-taisha_scale_model_121281969_6127ff6b17_o.jpg"
+      ]
+    },
+    {
+      "label": "高い場所",
+      "headline": "神々の場所",
+      "lines": [
+        "果たして、神様たちは、どれほど高い場所に集まったのでしょうか？"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Ngôi đền cổ khổng lồ trên các cột cao (ảnh AI).",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "問いかけ",
+      "headline": "どの掟が\n気になる？",
+      "lines": [
+        "どの掟が気になりましたか？",
+        "コメントで教えてください。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Nhắc lại ba luật: cổng cấm phụ nữ, thuyền rời đảo, ngôi đền 48 m.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Omine4.JPG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Omine4.JPG",
+        "",
+        ""
+      ]
+    }
+  ]
+}

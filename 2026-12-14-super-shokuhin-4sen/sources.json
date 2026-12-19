@@ -1,0 +1,283 @@
+{
+  "demo": false,
+  "duration_seconds": 74.71,
+  "release": {
+    "url": "",
+    "published": "2026-12-14",
+    "publisher": "",
+    "title": "健康にいいと思って買いがち…実はほぼ油と添加物で出来ているスーパーの食品4選"
+  },
+  "photos": [
+    {
+      "page": "https://www.gltjp.com/ja/article/item/20611/",
+      "title": "ご当地スーパーの偏愛ガイドがおすすめ】日本の食文化を体験する ...",
+      "creator": "gltjp.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.gltjp.com/ja/article/item/20623/",
+      "title": "日本人が愛するスーパー「AEON」で季節を楽しむアイテムをゲット ...",
+      "creator": "gltjp.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://assets.mixkit.co/videos/236/236-720.mp4",
+      "title": "236-720.mp4",
+      "creator": "assets.mixkit.co",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Coffee_fresh_(2012.08.04).jpg",
+      "title": "Coffee fresh (2012.08.04).jpg",
+      "creator": "Lombroso",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://assets.mixkit.co/videos/8425/8425-720.mp4",
+      "title": "8425-720.mp4",
+      "creator": "assets.mixkit.co",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kanikama_001.jpg",
+      "title": "Kanikama 001.jpg",
+      "creator": "Ocdp",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:TubOfSurimi.jpg",
+      "title": "TubOfSurimi.jpg",
+      "creator": "Sjschen (Sjschen)",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:99_Ranch_Market_(Newark,_CA)_-_seafood_and_fishballs.jpg",
+      "title": "99 Ranch Market (Newark, CA) - seafood and fishballs.jpg",
+      "creator": "Suiren2022",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://assets.mixkit.co/videos/40797/40797-720.mp4",
+      "title": "40797-720.mp4",
+      "creator": "assets.mixkit.co",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://assets.mixkit.co/videos/41117/41117-720.mp4",
+      "title": "41117-720.mp4",
+      "creator": "assets.mixkit.co",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Cocoa_Powder_and_Chocolate_on_Marble_Background.jpg",
+      "title": "Cocoa Powder and Chocolate on Marble Background.jpg",
+      "creator": "formulatehealth",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Mirinbowl.jpg",
+      "title": "Mirinbowl.jpg",
+      "creator": "Badagnani",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Koji_Mold_Rice.jpg",
+      "title": "Koji Mold Rice.jpg",
+      "creator": "Zenyrgarden",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://tokubai.co.jp/news/articles/4072",
+      "title": "料理酒・みりん風調味料は、清酒・本みりんに比べて安いのはなぜ ...",
+      "creator": "tokubai.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "ほぼ油と添加物の\n要注意食品4選",
+      "lines": [
+        "健康や節約のために買っているのに、実はほぼ“油と添加物”で出来ているスーパーの要注意食品4選。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "買う前にパッケージ裏の「名称」と「原材料名」を確認",
+      "say": [
+        "けんこうやせつやくのためにかっているのに、じつはほぼ“あぶらとてんかぶつ”でできているスーパーのようちゅういしょくひんよんせん。"
+      ],
+      "cut": "",
+      "why": "日本のスーパーマーケット食品売り場の実写2カットで日常の買い物風景を提示",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://www.gltjp.com/ja/article/item/20611/",
+      "image_urls": [
+        "https://www.gltjp.com/ja/article/item/20611/",
+        "https://www.gltjp.com/ja/article/item/20623/"
+      ]
+    },
+    {
+      "label": "1つ目",
+      "headline": "コーヒーフレッシュ",
+      "lines": [
+        "1つ目、コーヒーフレッシュ。",
+        "牛乳や生クリームだと思って毎朝入れている人も多いですが、実はミルクは一滴も入っていません。",
+        "正体は「水と植物油」を乳化剤で白く混ぜ、増粘多糖類や香料でミルク風に仕上げた油です。コーヒーには「牛乳」か「成分無調整豆乳」を選びましょう。"
+      ],
+      "visual": "photo",
+      "value": "1つ目",
+      "evidence": "原材料：植物油脂・水・乳化剤・増粘多糖類・香料（生乳0%）",
+      "say": [
+        "ひとつめ、コーヒーフレッシュ。",
+        "ぎゅうにゅうやなまクリームだとおもってまいあさいれているひともおおいですが、じつはミルクはいってきもはいっていません。",
+        "しょうたいは「みずとしょくぶつあぶら」をにゅうかざいでしろくまぜ、ぞうねんたとうるいやこうりょうでミルクふうにしあげたあぶらです。コーヒーには「ぎゅうにゅう」か「せいぶんむちょうせいとうにゅう」をえらびましょう。"
+      ],
+      "cut": "fade",
+      "why": "淹れたてコーヒーの映像・ポーション容器・牛乳を注ぐ映像で原材料の違いと代替案を示す",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://assets.mixkit.co/videos/236/236-720.mp4",
+      "image_urls": [
+        "https://assets.mixkit.co/videos/236/236-720.mp4",
+        "https://commons.wikimedia.org/wiki/File:Coffee_fresh_(2012.08.04).jpg",
+        "https://assets.mixkit.co/videos/8425/8425-720.mp4"
+      ]
+    },
+    {
+      "label": "2つ目",
+      "headline": "激安のカニカマ",
+      "lines": [
+        "2つ目、安すぎる色鮮やかなカニカマ。",
+        "高タンパクでヘルシーに見えますが、カニはゼロで、魚のすり身に加工でん粉や甘味料、合成着色料などを混ぜて作られます。",
+        "裏のラベルを見て、「保存料・合成着色料不使用」と書かれたものを選ぶだけで安心感がまったく違います。"
+      ],
+      "visual": "photo",
+      "value": "2つ目",
+      "evidence": "選び方：裏面の「保存料・合成着色料不使用」表記が安心",
+      "say": [
+        "ふたつめ、やすすぎるいろあざやかなカニカマ。",
+        "こうタンパクでヘルシーにみえますが、カニはゼロで、さかなのすりみにかこうでんぷんやかんみりょう、ごうせいちゃくしょくりょうなどをまぜてつくられます。",
+        "うらのラベルをみて、「ほぞんりょう・ごうせいちゃくしょくりょうふしよう」とかかれたものをえらぶだけであんしんかんがまったくちがいます。"
+      ],
+      "cut": "fade",
+      "why": "特定の商標を映さないカニカマ実写・白身魚のすり身・練り物売り場で選び方を解説",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Kanikama_001.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kanikama_001.jpg",
+        "https://commons.wikimedia.org/wiki/File:TubOfSurimi.jpg",
+        "https://commons.wikimedia.org/wiki/File:99_Ranch_Market_(Newark,_CA)_-_seafood_and_fishballs.jpg"
+      ]
+    },
+    {
+      "label": "3つ目",
+      "headline": "準チョコレート",
+      "lines": [
+        "3つ目、裏面に「準チョコレート」と書かれたお菓子。",
+        "カカオが体にいいと思って食べても、「準」がつくものはカカオを減らし、安い植物油脂と砂糖で固めた別物です。パッケージ裏の名称が「チョコレート」で、カカオ70％以上のものを選びましょう。"
+      ],
+      "visual": "photo",
+      "value": "3つ目",
+      "evidence": "選び方：裏面の名称が「チョコレート」でカカオ70%以上",
+      "say": [
+        "みっつめ、うらめんに「じゅんチョコレート」とかかれたおかし。",
+        "カカオがからだにいいとおもってたべても、「じゅん」がつくものはカカオをへらし、やすいしょくぶつゆしとさとうでかためたべつものです。パッケージうらのめいしょうが「チョコレート」で、カカオななじゅっパーセントいじょうのものをえらびましょう。"
+      ],
+      "cut": "fade",
+      "why": "糖衣チョコ菓子の映像から高カカオチョコレートが砕ける映像とカカオ粉末写真へ対比させる",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://assets.mixkit.co/videos/40797/40797-720.mp4",
+      "image_urls": [
+        "https://assets.mixkit.co/videos/40797/40797-720.mp4",
+        "https://assets.mixkit.co/videos/41117/41117-720.mp4",
+        "https://commons.wikimedia.org/wiki/File:Cocoa_Powder_and_Chocolate_on_Marble_Background.jpg"
+      ]
+    },
+    {
+      "label": "4つ目",
+      "headline": "激安のみりん風調味料",
+      "lines": [
+        "4つ目、激安の「みりん風調味料」。",
+        "熟成させた「本みりん」とは違い、水あめやブドウ糖果糖液糖に酸味料などを足して味を似せた糖分シロップです。原材料が「もち米・米こうじ・焼酎」だけの「本みりん」が本物です。",
+        "今日、ご自宅のキッチンにある裏のラベルを一度だけ確かめてみてください。"
+      ],
+      "visual": "photo",
+      "value": "4つ目",
+      "evidence": "本みりんの原材料：もち米・米こうじ・焼酎（醸造アルコール）",
+      "say": [
+        "よっつめ、げきやすの「みりんふうちょうみりょう」。",
+        "じゅくせいさせた「ほんみりん」とはちがい、みずあめやブドウとうかとうえきとうにさんみりょうなどをたしてあじをにせたとうぶんシロップです。げんざいりょうが「もちごめ・こめこうじ・しょうちゅう」だけの「ほんみりん」がほんものです。",
+        "きょう、ごじたくのキッチンにあるうらのラベルをいちどだけたしかめてみてください。"
+      ],
+      "cut": "fade",
+      "why": "琥珀色のみりん・国産米麹・和食の煮物へ注ぐ調理風景で本みりんの本来の価値を伝える",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Mirinbowl.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Mirinbowl.jpg",
+        "https://commons.wikimedia.org/wiki/File:Koji_Mold_Rice.jpg",
+        "https://tokubai.co.jp/news/articles/4072"
+      ]
+    }
+  ]
+}

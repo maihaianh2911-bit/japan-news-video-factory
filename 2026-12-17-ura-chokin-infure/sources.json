@@ -1,0 +1,295 @@
+{
+  "demo": false,
+  "duration_seconds": 72.46,
+  "release": {
+    "url": "",
+    "published": "2026-12-17",
+    "publisher": "",
+    "title": "なぜ真面目に「銀行預金」を続ける人ほど静かに貧しくなるのか？誰も教えないインフレとお金の裏ルール"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "01.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "02.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "03.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "04.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "05.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "06.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "07.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "08.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "09.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "10.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "11.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "12.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "13.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "14.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "15.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "16.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入・通帳の錯覚",
+      "headline": "",
+      "lines": [
+        "なぜ無駄遣いを我慢して「銀行預金」を続ける人ほど、暮らしが苦しくなるのか。",
+        "一方で同じ値上げの時代に、静かに資産を増やしている人がいる。",
+        "この差は節約ではなく、お金の「本当の価値」を知っているかどうかだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "減らない数字の罠",
+      "headline": "",
+      "lines": [
+        "私たちは「銀行に預ければ1円も減らないから安心だ」と教わってきた。",
+        "だが通帳の1000万円は同じでも、買えるお米や電気の量は2割も3割も減っている。",
+        "数字が減らないだけで、現金の価値は真夏の氷のように毎日溶けているのだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "私たちは「銀行に預ければ1円も減らないから安心だ」と教わってきた。",
+        "だが通帳の1000万円は同じでも、買えるおこめや電気の量は2割も3割も減っている。",
+        "数字が減らないだけで、現金の価値は真夏の氷のように毎日溶けているのだ。"
+      ],
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "インフレという見えない税金",
+      "headline": "",
+      "lines": [
+        "これこそが「インフレ」という、現金だけを持つ人に課される見えない税金だ。",
+        "物価が毎年上がる時代に、利息の低い預金へ全財産を置くのは穴の空いた金庫と同じである。",
+        "反対に株式や不動産は、モノの値段と一緒に価値が押し上げられていく。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "slide",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "誰も教えない理由",
+      "headline": "",
+      "lines": [
+        "だが、本当に怖いのはここからだ。",
+        "「貯金こそ美徳」と刷り込まれたのは、国民が銀行にお金を眠らせる方が好都合だったからだ。",
+        "しかも職場で運用の話をすると、知らない人ほど「投資はギャンブルだ」と足を引っ張る。",
+        "全員で同じ船にしがみつき、沈みゆく現金の価値から目を背け合っているのだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "だが、本当に怖いのはここからだ。",
+        "「貯金こそ美徳」と刷り込まれたのは、国民が銀行にお金を眠らせる方が好都合だったからだ。",
+        "しかも職場で運用の話をすると、知らない人ほど「投資はギャンブルだ」と足を引っ張る。",
+        "全員で同じ船にしがみつき、しずみゆく現金の価値から目をそむけあっているのだ。"
+      ],
+      "cut": "dip",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "覚醒と資産防衛",
+      "headline": "",
+      "lines": [
+        "日本円の預金だけを持つことは、「円」という1つのカゴに人生を賭けているのと同じだ。",
+        "生活を守る現金を残したうえで、余剰資金を少しずつ「インフレに強い資産」へ移すこと。",
+        "通帳の数字という幻想から目を覚ました人だけが、10年後の家族を守り抜けるのだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    }
+  ]
+}

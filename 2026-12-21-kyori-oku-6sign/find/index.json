@@ -1,0 +1,18 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/bach-prelude-c-warm.mp3",
+  "results": [
+   {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "description": "kept in the repository: stories/media/music/bach-prelude-c-warm.mp3",
+    "file": "1-1.mp3",
+    "seconds": 161.5
+   }
+  ]
+ }
+]

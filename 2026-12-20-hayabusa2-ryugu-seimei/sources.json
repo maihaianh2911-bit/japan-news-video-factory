@@ -1,0 +1,333 @@
+{
+  "demo": false,
+  "duration_seconds": 65.69,
+  "release": {
+    "url": "",
+    "published": "2026-12-20",
+    "publisher": "",
+    "title": "6年・52億キロの旅から地球へ帰還した日本の「はやぶさ2」…小惑星リュウグウの砂から見つかった“生命の設計図”の衝撃"
+  },
+  "photos": [
+    {
+      "page": "https://archive.org/details/youtube-tEPQ-DuSViQ",
+      "title": "Hayabusa2 Ascends from Asteroid Ryugu",
+      "creator": "APOD Videos",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "sim_01.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Ryugu_-_Green,_Blue,_Near-Ultraviolet_-_July_12_2018_(49106728808).png",
+      "title": "Ryugu - Green, Blue, Near-Ultraviolet - July 12 2018 (49106728808).png",
+      "creator": "Kevin Gill from Los Angeles, CA, United States",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/jsc2024m000060_OSIRIS-REx_Asteroid_Sample_Pour-MP4",
+      "title": "OSIRIS-REx Asteroid Sample Pour",
+      "creator": "NASA / JSC",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "sim_02.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Movie_before_and_after_touchdown_on_Ryugu_taken_with_Hayabusa2%27s_small_monitor_camera_(CAM-H).webm",
+      "title": "Movie before and after touchdown on Ryugu taken with Hayabusa2's small monitor camera (CAM-H).webm",
+      "creator": "JAXA",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hayabusa_hover.jpg",
+      "title": "Hayabusa hover.jpg",
+      "creator": "JGarry at English Wikipedia",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archive.org/details/youtube-zqRKdqfn4Uc",
+      "title": "Hayabusa2 Descends Toward Asteroid Ryugu",
+      "creator": "APOD Videos",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "sim_03.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20160429_OSIRIS-REx_m12227_Lauretta",
+      "title": "NASA's OSIRIS-REx Asteroid Sample Return Mission",
+      "creator": "NASA / Dan Gallagher, Katrina Jackson",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Simulant_of_Asteroid_Ryugu_Surface_PC105278.jpg",
+      "title": "Simulant of Asteroid Ryugu Surface PC105278.jpg",
+      "creator": "Kestrel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Simulant_of_Asteroid_Ryugu_Surface_P3097593.jpg",
+      "title": "Simulant of Asteroid Ryugu Surface P3097593.jpg",
+      "creator": "Kestrel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "sim_04.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Uracil-3D-balls.png",
+      "title": "Uracil-3D-balls.png",
+      "creator": "Kemikungen",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "sim_05.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20160429_OSIRIS-REx_m12227_Lauretta",
+      "title": "NASA's OSIRIS-REx Asteroid Sample Return Mission",
+      "creator": "NASA / Dan Gallagher, Katrina Jackson",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:41550_2021_1550_Fig5_ESM.jpg",
+      "title": "41550 2021 1550 Fig5 ESM.jpg",
+      "creator": "Yada, T., Abe, M., Okada, T. et al.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "sim_06.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20190812_OSIRIS_REx_m4744_Bennu_Sites",
+      "title": "OSIRIS-REx - Asteroid Bennu Sample Site Finalists",
+      "creator": "NASA / Dan Gallagher, Kel Elkins, James Tralie, Erin Morton, Nancy Neal-Jones",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hayabusa2_Ion_thruster.jpg",
+      "title": "Hayabusa2 Ion thruster.jpg",
+      "creator": "DLR German Aerospace Center",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "5.4グラムの黒い砂",
+      "headline": "日本の探査機が持ち帰った砂から生命の材料を発見",
+      "lines": [
+        "日本の「はやぶさ2」が持ち帰った黒い砂から、私たちの命の設計図が見つかりました。",
+        "6年かけて52億キロを旅した日本の探査機は、地球から遠く離れた直径900メートルの小惑星リュウグウへと到達しました。"
+      ],
+      "visual": "photo",
+      "value": "6年・52億キロの旅",
+      "evidence": "JAXA「はやぶさ2」：往復52億kmの航海から5.4gの砂を地球へ帰還",
+      "say": [
+        "にほんのはやぶさツーが持ち帰った黒い砂から、私たちの命のせっけいずが見つかりました。",
+        "ろくねんかけてごじゅうにおくキロを旅したにほんのたんさきは、地球から遠く離れた直径きゅうひゃくメートルのしょうわくせいリュウグウへと到達しました。"
+      ],
+      "cut": "",
+      "why": "0.0sは太陽系を6年・52億km駆け抜けてダイヤモンド型の小惑星リュウグウへ到達するsim_01.mp4で即座に掴み、JAXAはやぶさ2とリュウグウの実写映像へ繋ぐ",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://archive.org/details/youtube-tEPQ-DuSViQ",
+      "image_urls": [
+        "https://archive.org/details/youtube-tEPQ-DuSViQ",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Ryugu_-_Green,_Blue,_Near-Ultraviolet_-_July_12_2018_(49106728808).png",
+        "https://images.nasa.gov/details/jsc2024m000060_OSIRIS-REx_Asteroid_Sample_Pour-MP4"
+      ]
+    },
+    {
+      "label": "誤差60cmの神着陸",
+      "headline": "秒速2kmで銅の弾丸を撃ち込み地下の砂を採取",
+      "lines": [
+        "岩だらけで降りる隙間すらなかったリュウグウに対し、はやぶさ2は秒速2キロで銅の弾丸を撃ち込んで人工のクレーターを作りました。",
+        "そしてわずか60センチの狙った場所へピンポイントで着陸し、46億年前の姿をとどめた地下の砂5.4グラムをすくい取ったのです。"
+      ],
+      "visual": "photo",
+      "value": "誤差60cmの神着陸",
+      "evidence": "人類初の小惑星人工クレーター作成｜46億年前の地下物質を回収",
+      "say": [
+        "岩だらけで降りる隙間すらなかったリュウグウに対し、はやぶさツーはびょうそくにキロでどうのだんがんを撃ち込んでじんこうのクレーターを作りました。",
+        "そしてわずかろくじっセンチの狙った場所へピンポイントでちゃくりくし、よんじゅうろくおくねんまえの姿をとどめた地下の砂ごてんよんグラムをすくい取ったのです。"
+      ],
+      "cut": "fade",
+      "why": "秒速2kmで銅の弾丸を撃ち込み人工クレーターを穿つsim_02.mp4から、岩だらけの地表へ誤差60cmでピンポイント着陸するsim_03.mp4とリュウグウ地表実写へ展開",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Movie_before_and_after_touchdown_on_Ryugu_taken_with_Hayabusa2%27s_small_monitor_camera_(CAM-H).webm",
+        "https://commons.wikimedia.org/wiki/File:Hayabusa_hover.jpg",
+        "https://archive.org/details/youtube-zqRKdqfn4Uc"
+      ]
+    },
+    {
+      "label": "20種類以上のアミノ酸",
+      "headline": "火球となって帰還したカプセルから命の材料が続出",
+      "lines": [
+        "2020年12月、燃え盛る火球となって地球へ帰還したカプセルを開けると、世界中が息を呑む発見が飛び出しました。",
+        "なんと真っ黒な砂の中から、私たちの体を作るタンパク質のもとになる20種類以上のアミノ酸が次々と見つかったのです。"
+      ],
+      "visual": "photo",
+      "value": "アミノ酸20種を発見",
+      "evidence": "2020年12月に地球帰還｜タンパク質を作る20種以上のアミノ酸を検出",
+      "say": [
+        "にせんにじゅうねんじゅうにがつ、燃え盛るかきゅうとなって地球へきかんしたカプセルを開けると、世界中がいきをのむ発見が飛び出しました。",
+        "なんと真っ黒な砂の中から、私たちの体を作るタンパク質のもとになるにじゅっしゅるいいじょうのアミノ酸が次々と見つかったのです。"
+      ],
+      "cut": "fade",
+      "why": "夜空を切り裂く火球となって地球へカプセルを届けるsim_04.mp4から、回収カプセル実写、黒い砂粒の顕微鏡写真へ繋ぐ",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://images.nasa.gov/details/GSFC_20160429_OSIRIS-REx_m12227_Lauretta",
+        "https://commons.wikimedia.org/wiki/File:Simulant_of_Asteroid_Ryugu_Surface_PC105278.jpg",
+        "https://commons.wikimedia.org/wiki/File:Simulant_of_Asteroid_Ryugu_Surface_P3097593.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "生命の設計図ウラシル",
+      "headline": "遺伝情報を作る分子と太古の水の一滴まで確認",
+      "lines": [
+        "しかし、科学者たちを本当に震え上がらせた発見はここからでした。",
+        "2023年、日本の研究チームがこの砂から生命の設計図であるRNAを作る「ウラシル」という分子と、太古の塩水の一滴まで見つけ出したのです。",
+        "地球の命の材料が宇宙から運ばれてきた決定的な証拠として、世界の教科書を塗り替えました。"
+      ],
+      "visual": "photo",
+      "value": "RNA塩基ウラシル",
+      "evidence": "2023年発表：RNAを構成する塩基「ウラシル」と液体の水の痕跡を発見",
+      "say": [
+        "しかし、科学者たちを本当に震え上がらせた発見はここからでした。",
+        "にせんにじゅうさんねん、にほんの研究チームがこの砂から生命のせっけいずであるアールエヌエーを作るウラシルという分子と、たいこのしおみずのいってきまで見つけ出したのです。",
+        "地球の命の材料が宇宙から運ばれてきた決定的な証拠として、世界の教科書を塗り替えました。"
+      ],
+      "cut": "fade",
+      "why": "黒い砂粒の内部からRNA塩基ウラシルの分子構造と太古の水滴が浮かび上がるsim_05.mp4から、初期太陽系円盤のNASAイラストへ畳みかける",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Uracil-3D-balls.png",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Uracil-3D-balls.png",
+        "",
+        "https://images.nasa.gov/details/GSFC_20160429_OSIRIS-REx_m12227_Lauretta",
+        "https://commons.wikimedia.org/wiki/File:41550_2021_1550_Fig5_ESM.jpg"
+      ]
+    },
+    {
+      "label": "今も続く孤独な旅",
+      "headline": "宝箱を地球へ届けた直後に次の小惑星へ飛行中",
+      "lines": [
+        "ちなみにカプセルを地球へ届けたはやぶさ2本体は一度も地球へ降りず、今も冷たい宇宙を次の小惑星へ向かって孤独に飛び続けています。"
+      ],
+      "visual": "photo",
+      "value": "さらに11年の次の旅",
+      "evidence": "拡張ミッション：2031年に直径約30mの小惑星「1998 KY26」到着予定",
+      "say": [
+        "ちなみにカプセルを地球へ届けたはやぶさツーほんたいは一度も地球へ降りず、今も冷たい宇宙を次のしょうわくせいへ向かって孤独に飛び続けています。"
+      ],
+      "cut": "fade",
+      "why": "カプセルを切り離した直後にエンジンを噴射し2031年の次の小惑星へ向かうsim_06.mp4から、宇宙を飛ぶはやぶさ2の姿で感動的に締める",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://images.nasa.gov/details/GSFC_20190812_OSIRIS_REx_m4744_Bennu_Sites",
+        "https://commons.wikimedia.org/wiki/File:Hayabusa2_Ion_thruster.jpg"
+      ]
+    }
+  ]
+}

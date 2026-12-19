@@ -1,0 +1,286 @@
+{
+  "demo": false,
+  "duration_seconds": 63.85,
+  "release": {
+    "url": "",
+    "published": "2026-12-20",
+    "publisher": "",
+    "title": "なぜ「年金さえ払えば老後は安心」と信じた人ほど65歳で絶望するのか？国が小さくしか書かない“目減りする年金”の裏ルール"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "01.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "02.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "03.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "04.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "05.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "06.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "07.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "08.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "09.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "10.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "11.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "12.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "13.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "14.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "15.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "16.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入・65歳の現実",
+      "headline": "",
+      "lines": [
+        "なぜ40年も年金を払った人ほど、65歳で絶望するのか。",
+        "一方で同じ年金をもらいながら、ゆとりを持って暮らす人がいる。",
+        "この差は年金額ではなく、年金の「裏の仕組み」を知っていたかだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "額面と手取りの残酷なギャップ",
+      "headline": "",
+      "lines": [
+        "多くの人は「ねんきん定期便」の額が、そのまま届くと思っている。",
+        "だが実際は介護保険や健康保険、税金までが天引きされていく。",
+        "安心な老後を夢見ても、手取り額では食費と光熱費で精一杯だ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "マクロ経済スライドの罠",
+      "headline": "",
+      "lines": [
+        "さらに「マクロ経済スライド」で、物価より年金の伸びは抑えられる。",
+        "つまり物価が上がる時代ほど、年金で買えるモノは毎年減っていく。",
+        "反対に備える人は、年金を最低限の土台と割り切り別の柱を持つ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "slide",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "75歳まで働かされるシナリオ",
+      "headline": "",
+      "lines": [
+        "だが、本当に怖いのはここからだ。",
+        "現役世代が減る日本では、もっと長く働き遅く受け取れと制度が変わる。",
+        "国だけを頼った人ほど、75歳でも重い体で働き続けるしかなくなる。",
+        "「年金だけで老後は安心」という昭和の神話は、もう終わっているのだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "dip",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "自分の老後を守る3本の柱",
+      "headline": "",
+      "lines": [
+        "年金は消えなくても、それ1本で豊かに暮らせる時代ではない。",
+        "現役のうちに固定費を減らし、稼ぐ力と資産運用の柱を育てること。",
+        "現実を直視して今日動いた人だけが、65歳からの人生を笑顔で生きられるのだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    }
+  ]
+}

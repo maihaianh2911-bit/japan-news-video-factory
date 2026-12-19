@@ -1,0 +1,234 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/fluffing-a-duck.mp3",
+  "results": [
+   {
+    "title": "fluffing-a-duck.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "description": "kept in the repository: stories/media/music/fluffing-a-duck.mp3",
+    "file": "1-1.mp3",
+    "seconds": 67.4
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s01.jpg",
+  "results": [
+   {
+    "title": "s01.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "いらすとや風オリジナルイラスト",
+    "description": "composed from other pictures: stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s01.jpg",
+    "file": "2-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s02.jpg",
+  "results": [
+   {
+    "title": "s02.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "いらすとや風オリジナルイラスト",
+    "description": "composed from other pictures: stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s02.jpg",
+    "file": "3-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 4,
+  "query": "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s03.jpg",
+  "results": [
+   {
+    "title": "s03.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "いらすとや風オリジナルイラスト",
+    "description": "composed from other pictures: stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s03.jpg",
+    "file": "4-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s04.jpg",
+  "results": [
+   {
+    "title": "s04.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "いらすとや風オリジナルイラスト",
+    "description": "composed from other pictures: stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s04.jpg",
+    "file": "5-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s05.jpg",
+  "results": [
+   {
+    "title": "s05.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "いらすとや風オリジナルイラスト",
+    "description": "composed from other pictures: stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s05.jpg",
+    "file": "6-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 7,
+  "query": "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s06.jpg",
+  "results": [
+   {
+    "title": "s06.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "いらすとや風オリジナルイラスト",
+    "description": "composed from other pictures: stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s06.jpg",
+    "file": "7-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 8,
+  "query": "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s07.jpg",
+  "results": [
+   {
+    "title": "s07.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "いらすとや風オリジナルイラスト",
+    "description": "composed from other pictures: stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s07.jpg",
+    "file": "8-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 9,
+  "query": "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s08.jpg",
+  "results": [
+   {
+    "title": "s08.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "いらすとや風オリジナルイラスト",
+    "description": "composed from other pictures: stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s08.jpg",
+    "file": "9-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 10,
+  "query": "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s09.jpg",
+  "results": [
+   {
+    "title": "s09.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "いらすとや風オリジナルイラスト",
+    "description": "composed from other pictures: stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s09.jpg",
+    "file": "10-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 11,
+  "query": "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s10.jpg",
+  "results": [
+   {
+    "title": "s10.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "いらすとや風オリジナルイラスト",
+    "description": "composed from other pictures: stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s10.jpg",
+    "file": "11-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 12,
+  "query": "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s11.jpg",
+  "results": [
+   {
+    "title": "s11.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "いらすとや風オリジナルイラスト",
+    "description": "composed from other pictures: stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s11.jpg",
+    "file": "12-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 13,
+  "query": "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s12.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s12.jpg'"
+ },
+ {
+  "k": 14,
+  "query": "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s13.jpg",
+  "results": [
+   {
+    "title": "s13.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "いらすとや風オリジナルイラスト",
+    "description": "composed from other pictures: stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s13.jpg",
+    "file": "14-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 15,
+  "query": "file:stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s14.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-20-2ch-gishi-kuruma-katte-baikyaku/s14.jpg'"
+ }
+]

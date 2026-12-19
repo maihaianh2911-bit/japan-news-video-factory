@@ -1,0 +1,240 @@
+{
+  "demo": false,
+  "duration_seconds": 67.33,
+  "release": {
+    "url": "",
+    "published": "2026-12-15",
+    "publisher": "",
+    "title": "「行きはよいよい帰りは怖い」童謡『通りゃんせ』に隠された江戸の関所と7歳の子どもの真実"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "washi_hook_tooryanse.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Mother_and_Child_LACMA_AC1994.187.2.jpg",
+      "title": "Mother and Child LACMA AC1994.187.2.jpg",
+      "creator": "Ogata Gekkō (Japan, 1859-1920)",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Miyoshino_Shrine_in_Kawagoe_01_-_Feb_22,_2020.jpg",
+      "title": "Miyoshino Shrine in Kawagoe 01 - Feb 22, 2020.jpg",
+      "creator": "Zengame",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kawagoe-Castle_Honmaru-Goten.jpg",
+      "title": "Kawagoe-Castle Honmaru-Goten.jpg",
+      "creator": "MaedaAkihiko",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "washi_oyako_shiro.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "washi_monban_shirabe.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Miyoshino_Shrine-2006-02-12_1.jpg",
+      "title": "Miyoshino Shrine-2006-02-12 1.jpg",
+      "creator": "Syohei Arai",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "washi_nanatsu_inori.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "washi_houkou_wakare.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "washi_haha_hitori.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Miyoshino_Shrine-2006-02-12_2.jpg",
+      "title": "Miyoshino Shrine-2006-02-12 2.jpg",
+      "creator": "Syohei Arai",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gnossienne-1.ogg",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "「行きはよいよい帰りは怖い」\n童謡『通りゃんせ』の謎",
+      "lines": [
+        "誰もが子どもの頃に口ずさんだ童謡『通りゃんせ』。お参りに行く歌なのに、なぜ「行きはよいよい、帰りは怖い」と歌われているのでしょうか。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "伝承童謡：江戸時代から歌い継がれるわらべうた『通りゃんせ』",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Mother_and_Child_LACMA_AC1994.187.2.jpg"
+      ]
+    },
+    {
+      "label": "城の中の社",
+      "headline": "お城の敷地の中にあった\n川越の「三芳野神社」",
+      "lines": [
+        "歌詞にある「この子の七つのお祝いに、お札を納めに参ります」は、現在の埼玉県川越市にある三芳野神社への参拝が舞台だと言われています。",
+        "実は江戸時代、この神社は「川越城」というお城の敷地の中にあり、町人がお参りするには厳しい警備の門を通らなければなりませんでした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "発祥の地とされる神社：埼玉県川越市・川越城内の三芳野神社",
+      "say": [
+        "歌詞にある「この子のななつのお祝いに、おふだを納めに参ります」は、現在の埼玉県川越市にあるみよしのじんじゃへの参拝が舞台だと言われています。",
+        "実は江戸時代、この神社は「かわごえじょう」というお城の敷地の中にあり、町人がお参りするには厳しい警備の門を通らなければなりませんでした。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Miyoshino_Shrine_in_Kawagoe_01_-_Feb_22,_2020.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Miyoshino_Shrine_in_Kawagoe_01_-_Feb_22,_2020.jpg",
+        "https://commons.wikimedia.org/wiki/File:Kawagoe-Castle_Honmaru-Goten.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "帰りの取調べ",
+      "headline": "入るのは簡単でも\n帰りは城の密偵を疑われた",
+      "lines": [
+        "お参りに入る時は通してもらえても、帰り道ではお城の秘密を探った密偵ではないかと、門番に持ち物から身元まで厳しく調べられたのです。",
+        "少しでも怪しまれればその場で捕らえられ、二度と家へ帰れなくなる恐怖がありました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "城門の警備：城内の機密持ち出しを防ぐため帰路を厳重に検問",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Miyoshino_Shrine-2006-02-12_1.jpg"
+      ]
+    },
+    {
+      "label": "悲しい裏説",
+      "headline": "もう一つの悲しい民俗説\n「7歳までは神のうち」と奉公",
+      "lines": [
+        "さらに民俗学では、もう一つ切ない背景も語られています。医療の乏しい昔は「七つまでは神のうち」と言われ、7歳まで生き延びること自体が奇跡でした。",
+        "また飢饉で貧しい村では、7歳のお祝いで晴れ着を着せて神社へ向かい、そのまま子どもを奉公へ出して別れる親もいたと伝えられています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "民俗伝承：飢饉の時代における「七つまでは神のうち」と口減らし",
+      "say": [
+        "さらに民俗学では、もう一つ切ない背景も語られています。医療の乏しい昔は「ななつまでは神のうち」と言われ、7歳まで生き延びること自体が奇跡でした。",
+        "また飢饉で貧しい村では、7歳のお祝いで晴れ着を着せて神社へ向かい、そのまま子どもを奉公へ出して別れる親もいたと伝えられています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "帰り道",
+      "headline": "行きは親子で手を繋ぎ\n帰りは親ひとりきりの道",
+      "lines": [
+        "行きは我が子と手を繋いで歩けても、帰りは親がたった一人で涙をこらえて帰らなければならないから「帰りは怖い」。",
+        "何気なく遊んでいた歌の裏には、我が子の無事を祈り続けた昔の親たちの深い愛情と悲しみが刻まれています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "現在：川越・三芳野神社の参道には『通りゃんせ』発祥の碑が残る",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Miyoshino_Shrine-2006-02-12_2.jpg"
+      ]
+    }
+  ]
+}

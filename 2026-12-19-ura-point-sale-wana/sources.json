@@ -1,0 +1,290 @@
+{
+  "demo": false,
+  "duration_seconds": 70.73,
+  "release": {
+    "url": "",
+    "published": "2026-12-19",
+    "publisher": "",
+    "title": "なぜ「ポイント還元・セール」に飛びつく人ほど一生お金が貯まらないのか？企業が絶対に明かさない“お得という名の消費トラップ”"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "01.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "02.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "03.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "04.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "05.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "06.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "07.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "08.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "09.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "10.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "11.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "12.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "13.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "14.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "15.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "16.jpg",
+      "creator": "オリジナル風刺漫画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入・ポイ活の錯覚",
+      "headline": "",
+      "lines": [
+        "なぜ「ポイント還元」やセールを追いかける人ほど、いつもお金に困るのか。",
+        "一方で本当に貯まる人は、ポイントカードを持たず必要なものだけを定価で買う。",
+        "この差は節約の意識ではなく、企業の「お得の罠」を見抜いているかどうかだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "50ポイントのために3000円を失う",
+      "headline": "",
+      "lines": [
+        "「まもなく50ポイント失効」という通知を見て、慌てて通販を開いていないだろうか。",
+        "送料無料のために不要な日用品を足し、気づけば3000円も余計に払っている。",
+        "50円分を惜しんで3000円の現金を失うのは、節約ではなくただの浪費だ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "「まもなく50ポイント失効」という通知を見て、慌てて通販を開いていないだろうか。",
+        "送料無料のために不要なにちようひんを足し、気づけば3000円も余計に払っている。",
+        "50円分を惜しんで3000円の現金を失うのは、節約ではなくただの浪費だ。"
+      ],
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "企業が決めた囲い込み装置",
+      "headline": "",
+      "lines": [
+        "そもそもポイントの還元分は、最初から商品の値段にしっかり上乗せされている。",
+        "「ポイント5倍デー」は贈り物ではなく、客の財布を自社に縛る撒き餌にすぎない。",
+        "反対に資産を築く人は「安いか」ではなく、「価値があるか」だけで財布を開く。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "slide",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "脳をハックする消費ループ",
+      "headline": "",
+      "lines": [
+        "だが、本当に怖いのはここからだ。",
+        "赤いセール値札を見るたび、脳は「買わないと損だ」と錯覚するよう設計されている。",
+        "部屋には半額の服や雑貨があふれ、銀行口座からは現金だけが消えていく。",
+        "「お得に買えた」と喜ぶ瞬間こそ、企業の戦略に完敗している証拠なのだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "dip",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "消費の罠からの脱出",
+      "headline": "",
+      "lines": [
+        "1000円の品を半額で買っても、使わなければ500円を捨てたのと同じである。",
+        "ポイント通知を切り、「定価でも欲しいもの」以外には1円も払わないこと。",
+        "「お得」の魔法から目を覚ました人だけが、手元に本物の資産を残せるのだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "demo": false,
+  "duration_seconds": 66.15,
+  "release": {
+    "url": "",
+    "published": "2026-12-16",
+    "publisher": "",
+    "title": "大人になった我が子に、親が言ってはいけない6つの言葉"
+  },
+  "photos": [],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "",
+      "lines": [
+        "良かれと思ってかけた親の一言ほど、大人になった我が子を遠ざけてしまう。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "1と2",
+      "headline": "",
+      "lines": [
+        "1つ目、「まだ結婚しないの？」と帰省のたびに人生を採点する言葉だ。",
+        "幸せを急かされるほど、実家の玄関は重くなっていく。",
+        "2つ目、「誰のおかげで育ったの」は、口にしないでおこう。",
+        "無償の愛を借金に変えた瞬間、親子の心は離れていく。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "3と4",
+      "headline": "",
+      "lines": [
+        "3つ目、「親の言う通りにしていれば」と結果で責めるのはやめよう。",
+        "つまずいた時に欲しいのは、正論ではなく「大丈夫だよ」の一言だ。",
+        "4つ目、「親戚のあの子は立派なのに」と誰かと比べる言葉だ。",
+        "いくつになっても、親からの比較ほど誇りを傷つけるものはない。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "5と6",
+      "headline": "",
+      "lines": [
+        "5つ目、「心配だから」と暮らしに口を出し続けるのは手放そう。",
+        "過度な心配は「あなたを信じていない」というサインになる。",
+        "そして一番深い溝を作る6つ目は、「親も先が長くない」で縛ることだ。",
+        "罪悪感で引き止めても、義務で帰る食卓に笑顔は生まれない。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "本音と核心",
+      "headline": "",
+      "lines": [
+        "気づいただろうか。",
+        "6つとも、本当は「幸せでいてほしい」という親心の裏返しだ。",
+        "大人が帰りたい実家は、助言ではなく羽を休められる場所だ。",
+        "次に連絡が来たら、「元気そうで安心したよ」とだけ伝えてみよう。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "demo": false,
+  "duration_seconds": 65.57,
+  "release": {
+    "url": "",
+    "published": "2026-12-18",
+    "publisher": "",
+    "title": "弟の結婚式で「長女なんだから祝儀500万円と新婚旅行代を全部出せｗ」と親戚の前で請求書を突きつけた母と弟夫婦の末路"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "s01.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s02.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s03.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s04.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s05.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s06.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s07.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s08.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s09.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s10.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s11.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s12.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s13.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "s14.jpg",
+      "creator": "いらすとや風オリジナルイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星、VOICEVOX:四国めたん、VOICEVOX:冥鳴ひまり、VOICEVOX:玄野武宏、VOICEVOX:剣崎雌雄、VOICEVOX:No.7",
+  "music": {
+    "title": "fluffing-a-duck.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "披露宴で突然の請求書",
+      "headline": "",
+      "lines": [
+        "長女なんだから祝儀500万円とハワイ旅行代を全部出しなさい！",
+        "弟の豪華な披露宴の最中、母と弟夫婦が親戚の前で式場の請求書を突きつけてきました。",
+        "お義姉さんは独身で貯金あるでしょ？私たちのスイートルーム代もよろしくねｗ"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "長女なんだから祝儀500万円とハワイ旅行代を全部出しなさい！",
+        "弟の豪華な披露宴の最中、母と弟夫婦が親戚の前で式場の請求書を突きつけてきました。",
+        "おねえさんは独身で貯金あるでしょ？私たちのスイートルーム代もよろしくね！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [
+        [
+          "母",
+          null,
+          null,
+          "",
+          false
+        ],
+        null,
+        [
+          "新婦",
+          null,
+          null,
+          "",
+          false
+        ]
+      ],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "甘やかされた弟の暴言",
+      "headline": "",
+      "lines": [
+        "姉貴は昔から家のATMだろ！親戚の前で恥をかかせず今すぐ振り込めよ！",
+        "親戚一同の前で500万円たかるとか正気かよ！完全に姉を財布扱いじゃん…"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "姉貴は昔から家のエイティーエムだろ！親戚の前で恥をかかせず今すぐ振り込めよ！",
+        "親戚一同の前で500万円たかるとか正気かよ！完全に姉をさいふあつかいじゃん…"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [
+        [
+          "弟",
+          null,
+          null,
+          "",
+          false
+        ],
+        [
+          "スレ民",
+          null,
+          null,
+          "",
+          false
+        ]
+      ],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "借用書と仕送りの大逆転",
+      "headline": "",
+      "lines": [
+        "お祝いどころか、弟に貸した学費480万円の借用書を親戚の皆さんに配りますね！",
+        "ちょっとやめなさい！親戚の前でそんな書類を出したら弟の顔が潰れるでしょ！？",
+        "さらに母さんへ毎月送っていた仕送り12万円と実家の光熱費も今朝で止めました！",
+        "結婚式場の未払い500万円は、自分たち3人でローンを組んで払ってくださいね。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "お祝いどころか、弟に貸した学費480万円の借用書を親戚の皆さんに配りますね！",
+        "ちょっとやめなさい！親戚の前でそんな書類を出したら弟の顔が潰れるでしょ！？",
+        "さらに母さんへ毎月送っていた仕送り12万円と実家の光熱費も今朝で止めました！",
+        "結婚式場の未払い500万円は、自分たち3人でローンをくんで、はらってくださいね。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [
+        [
+          "イッチ",
+          null,
+          null,
+          "",
+          true
+        ],
+        [
+          "母",
+          null,
+          null,
+          "",
+          false
+        ],
+        [
+          "イッチ",
+          null,
+          null,
+          "",
+          true
+        ],
+        [
+          "イッチ",
+          null,
+          null,
+          "",
+          false
+        ]
+      ],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "会場凍りつき3人崩壊",
+      "headline": "",
+      "lines": [
+        "えっ！？学費も仕送りもお義姉さんのお金だったの！？借金持ちなんて聞いてない！",
+        "待ってくれ姉貴！俺の給料じゃ式場代500万円も学費の返済も絶対に無理だよ！",
+        "もう遅いわ。弁護士から正式な返済通知が届くから、私は先に帰らせてもらうね。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "えっ！？学費も仕送りもおねえさんのお金だったの！？借金持ちなんて聞いてない！",
+        "待ってくれ姉貴！俺の給料じゃ式場代500万円も学費の返済も絶対に無理だよ！",
+        "もう遅いわ。弁護士から正式な返済通知が届くから、私は先に帰らせてもらうね。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [
+        [
+          "新婦",
+          null,
+          null,
+          "",
+          false
+        ],
+        [
+          "弟",
+          null,
+          null,
+          "",
+          false
+        ],
+        [
+          "イッチ",
+          null,
+          null,
+          "",
+          false
+        ]
+      ],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "3ヶ月後の末路",
+      "headline": "",
+      "lines": [
+        "3ヶ月後、新婚旅行は白紙になり新婦は実家へ帰って離婚調停になったそうです。",
+        "仕送りを断った私は自分のためにお金を使い、穏やかな毎日を楽しんでいます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "3かげつご、新婚旅行は白紙になり新婦は実家へ帰って離婚調停になったそうです。",
+        "仕送りを断った私は自分のためにお金を使い、穏やかな毎日を楽しんでいます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    }
+  ]
+}

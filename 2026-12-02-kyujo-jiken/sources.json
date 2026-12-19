@@ -1,0 +1,448 @@
+{
+  "demo": false,
+  "duration_seconds": 64.66,
+  "release": {
+    "url": "",
+    "published": "2026-12-02",
+    "publisher": "宮城事件の記録（半藤一利『日本のいちばん長い日』ほか）",
+    "title": "昭和天皇の終戦の声を奪おうとした、宮城事件の一夜"
+  },
+  "photos": [
+    {
+      "page": "https://jp.wsj.com/articles/SB10685294686418064255204581154003303307430",
+      "title": "寄稿】日本の幻想消し去った原爆投下 - WSJ",
+      "creator": "jp.wsj.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "guards-wide.jpg",
+      "creator": "昭和館デジタルアーカイブ (search.showakan.go.jp)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Major_Kenji_Hatanaka.jpg",
+      "title": "Major Kenji Hatanaka.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Mori_Takeshi.jpg",
+      "title": "Mori Takeshi.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://search.showakan.go.jp/search/photo/detail.php?id=90020255",
+      "title": "皇居 | 昭和館デジタルアーカイブ",
+      "creator": "search.showakan.go.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://wako226.exblog.jp/15840953/",
+      "title": "宮内省と宮内庁 : 大江戸歴史散歩を楽しむ会",
+      "creator": "wako226.exblog.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www2.nhk.or.jp/archives/articles/?id=C0110194",
+      "title": "私たちが耳にしてきた“玉音放送”とは？｜NHK番組発掘 ...",
+      "creator": "www2.nhk.or.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.fromjapan.co.jp/japan/jp/auction/yahoo/input/q1161604990/",
+      "title": "昭和初期～戦前辺りの古い小型アンティーク金庫 家庭金庫（昭和 ...",
+      "creator": "fromjapan.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.hokkaido-np.co.jp/article/1046871/",
+      "title": "戦争の正体を追う＞天皇と戦争① 「聖断」の舞台 皇居に今も ...",
+      "creator": "hokkaido-np.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "marching-wide.jpg",
+      "creator": "現代ビジネス (gendai.media)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "konoe-two.jpg",
+      "creator": "南日本新聞 (373news.com)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "konoe-left-wide.jpg",
+      "creator": "南日本新聞 (373news.com)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://jp.wsj.com/articles/SB10685294686418064255204581154003303307430",
+      "title": "寄稿】日本の幻想消し去った原爆投下 - WSJ",
+      "creator": "jp.wsj.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hirohito_in_dress_uniform.jpg",
+      "title": "Hirohito in dress uniform.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www2.nhk.or.jp/archives/articles/?id=C0110194",
+      "title": "私たちが耳にしてきた“玉音放送”とは？｜NHK番組発掘 ...",
+      "creator": "www2.nhk.or.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://search.showakan.go.jp/search/photo/detail.php?id=90077282",
+      "title": "木炭自動車を整備する男性 | 昭和館デジタルアーカイブ",
+      "creator": "search.showakan.go.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://ja.wikipedia.org/wiki/NHK%E6%9D%B1%E4%BA%AC%E6%94%BE%E9%80%81%E4%BC%9A%E9%A4%A8",
+      "title": "NHK東京放送会館 - Wikipedia",
+      "creator": "ja.wikipedia.org",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Major_Kenji_Hatanaka.jpg",
+      "title": "Major Kenji Hatanaka.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://konjaku-photo.com/app/?p_mode=old_photo&p_phase=photo&p_photo=1565",
+      "title": "1565.png",
+      "creator": "konjaku-photo.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_civilians_listening_to_the_surrender_broadcast.jpg",
+      "title": "Japanese civilians listening to the surrender broadcast.jpg",
+      "creator": "(Unknown)",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://digital.kyodonews.jp/static/0815koukyomae/",
+      "title": "写真でたどる 終戦の皇居前",
+      "creator": "digital.kyodonews.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "録音の夜",
+      "headline": "終戦の声を\n奪え",
+      "lines": [
+        "昭和天皇が終戦を告げる声を録音した夜、反乱軍が、そのレコードを奪おうと皇居を占拠しました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Mở đầu: gương mặt Thiên hoàng Chiêu Hòa rõ nét; rồi lính gác Hoàng cung, phản quân chiếm Hoàng cung.",
+      "era": "1945年8月14日",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://jp.wsj.com/articles/SB10685294686418064255204581154003303307430",
+      "image_urls": [
+        "https://jp.wsj.com/articles/SB10685294686418064255204581154003303307430",
+        ""
+      ]
+    },
+    {
+      "label": "反乱",
+      "headline": "師団長を殺し\n皇居へ",
+      "lines": [
+        "1945年8月14日の深夜、降伏を認めない陸軍の若い将校たちが、師団長を殺し、偽の命令で兵を皇居に送り込みます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "dip",
+      "why": "Thiếu tá Hatanaka, sĩ quan trẻ cầm đầu; rồi sư đoàn trưởng Mori, người bị giết.",
+      "era": "8月14日 深夜",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Major_Kenji_Hatanaka.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Major_Kenji_Hatanaka.jpg",
+        "https://commons.wikimedia.org/wiki/File:Mori_Takeshi.jpg"
+      ]
+    },
+    {
+      "label": "捜索",
+      "headline": "レコードを\n探せ",
+      "lines": [
+        "門は閉ざされ、外とつながる電話線は切られ、兵士たちは、翌日の正午に流れるはずのレコードを探して、部屋という部屋を荒らします。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Cổng Hoàng cung bên hào nước bị đóng; tòa nhà Bộ Hoàng cung nơi lính lục tung từng phòng.",
+      "era": "皇居",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://search.showakan.go.jp/search/photo/detail.php?id=90020255",
+      "image_urls": [
+        "https://search.showakan.go.jp/search/photo/detail.php?id=90020255",
+        "https://wako226.exblog.jp/15840953/"
+      ]
+    },
+    {
+      "label": "金庫",
+      "headline": "金庫の\n書類の山に",
+      "lines": [
+        "そのレコードは、侍従の徳川義寛が、小さな金庫の書類の山に、紛れ込ませていました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Chiếc đĩa ghi lời tuyên bố kết thúc chiến tranh; hành lang cửa thép của Gobunko nơi Thiên hoàng ở.",
+      "era": "宮内省",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www2.nhk.or.jp/archives/articles/?id=C0110194",
+      "image_urls": [
+        "https://www2.nhk.or.jp/archives/articles/?id=C0110194",
+        "https://www.fromjapan.co.jp/japan/jp/auction/yahoo/input/q1161604990/"
+      ]
+    },
+    {
+      "label": "御文庫へ",
+      "headline": "天皇のいる\n御文庫へ",
+      "lines": [
+        "徳川は、天皇のいる御文庫へ、反乱を知らせに走ります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Thị thần chạy đến hầm Obunko báo tin: ảnh cửa hầm.",
+      "era": "8月15日 未明",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.hokkaido-np.co.jp/article/1046871/",
+      "image_urls": [
+        "https://www.hokkaido-np.co.jp/article/1046871/"
+      ]
+    },
+    {
+      "label": "軍曹",
+      "headline": "殴り倒された\n侍従",
+      "lines": [
+        "戻ったところで兵士たちと言い争いになり、一人の軍曹に殴り倒されました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "flash",
+      "why": "Lính cầm súng vây quanh: thị thần bị đánh ngã; cận mặt người lính khi kể lời viên trung sĩ.",
+      "era": "8月15日 未明",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "軍曹の告白",
+      "headline": "とっさに\n殴った",
+      "lines": [
+        "のちに軍曹は、家族に明かしています。周りの兵が本気で侍従を殺しそうだった、だから、とっさに殴って気を失わせたのだ、と。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Lời thú nhận của viên trung sĩ: ảnh lính cận vệ thời đó, rồi những người lính xung quanh.",
+      "era": "のちに",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "天皇",
+      "headline": "自ら兵を\n諭そう",
+      "lines": [
+        "夜明け、知らせを聞いた天皇は、こう言います。",
+        "「自らが兵の前に出向いて諭そう」。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "dip",
+      "why": "Thiên hoàng trong quân phục rạng sáng; cận mặt ông khi nói câu tự ra khuyên binh lính.",
+      "era": "8月15日 夜明け",
+      "quotes": [
+        1
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://jp.wsj.com/articles/SB10685294686418064255204581154003303307430",
+      "image_urls": [
+        "https://jp.wsj.com/articles/SB10685294686418064255204581154003303307430",
+        "https://commons.wikimedia.org/wiki/File:Hirohito_in_dress_uniform.jpg"
+      ]
+    },
+    {
+      "label": "放送局へ",
+      "headline": "粗末な袋で\n放送局へ",
+      "lines": [
+        "やがて反乱は崩れ、レコードは粗末な袋に入れられて、木炭自動車で放送局へ運ばれます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Đĩa ghi âm được mang đi: đĩa, xe chạy than củi, rồi tòa nhà đài phát thanh.",
+      "era": "8月15日 朝",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www2.nhk.or.jp/archives/articles/?id=C0110194",
+      "image_urls": [
+        "https://www2.nhk.or.jp/archives/articles/?id=C0110194",
+        "https://search.showakan.go.jp/search/photo/detail.php?id=90077282",
+        "https://ja.wikipedia.org/wiki/NHK%E6%9D%B1%E4%BA%AC%E6%94%BE%E9%80%81%E4%BC%9A%E9%A4%A8"
+      ]
+    },
+    {
+      "label": "自決",
+      "headline": "二重橋の前の\n芝生で",
+      "lines": [
+        "反乱を率いた将校は、正午を待たずに、二重橋の前の芝生で命を絶ちました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Lại gương mặt Hatanaka; cầu Nijubashi, nơi ông tự sát trên bãi cỏ trước cầu.",
+      "era": "8月15日 午前",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Major_Kenji_Hatanaka.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Major_Kenji_Hatanaka.jpg",
+        "https://konjaku-photo.com/app/?p_mode=old_photo&p_phase=photo&p_photo=1565"
+      ]
+    },
+    {
+      "label": "正午",
+      "headline": "あの声が\n流れた",
+      "lines": [
+        "そして正午、反乱軍が一晩中探し続けたあの声が、日本中のラジオから流れ出しました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そして正午、反乱軍が一晩中探し続けたあの声が、にほんじゅうのラジオから流れ出しました。"
+      ],
+      "cut": "zoom",
+      "why": "Trưa 15/8: người dân quỳ quanh radio giữa đống đổ nát; rồi dòng người cúi lạy trước Hoàng cung.",
+      "era": "1945年8月15日 正午",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Japanese_civilians_listening_to_the_surrender_broadcast.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Japanese_civilians_listening_to_the_surrender_broadcast.jpg",
+        "https://digital.kyodonews.jp/static/0815koukyomae/"
+      ]
+    }
+  ]
+}

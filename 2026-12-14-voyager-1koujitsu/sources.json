@@ -1,0 +1,270 @@
+{
+  "demo": false,
+  "duration_seconds": 63.61,
+  "release": {
+    "url": "",
+    "published": "2026-12-14",
+    "publisher": "",
+    "title": "昭和52年に旅立った「ボイジャー1号」が人類初の“1光日”の彼方で起こした奇跡"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Voyager_spacecraft_(cropped2).jpg",
+      "title": "Voyager spacecraft (cropped2).jpg",
+      "creator": "NASA/JPL",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Titan_3E_with_Voyager_1.jpg",
+      "title": "Titan 3E with Voyager 1.jpg",
+      "creator": "NASA",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/jsc2026m000957_From_the_International_Space_Station_to_Interstellar_Space_A_Message_for_Voyager_1_261119",
+      "title": "From the International Space Station to Interstellar Space: A Message for Voyager 1",
+      "creator": "NASA / JSC",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/PIA23681",
+      "title": "Voyager 1 Perspective for Family Portrait",
+      "creator": "NASA/JPL-Caltech",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/PIA23645",
+      "title": "Pale Blue Dot Revisited",
+      "creator": "NASA/JPL-Caltech",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Voyager.jpg",
+      "title": "Voyager.jpg",
+      "creator": "NASA/JPL-Caltech",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/PIA24163",
+      "title": "New All-in-One Antenna for the Deep Space Network",
+      "creator": "NASA/JPL-Caltech",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/PIA26147",
+      "title": "Six Deep Space Network Antennas in Madrid Arrayed For the First Time",
+      "creator": "NASA / MDSCC/INTA, Francisco \"Paco\" Moreno",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/ART-SAW4_2022_325_1305_SHARED_art001m1203251305",
+      "title": "Earth Rise as Seen from Orion Spacecraft",
+      "creator": "NASA / JSC",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg",
+      "title": "The Sounds of Earth Record Cover - GPN-2000-001978.jpg",
+      "creator": "NASA/JPL",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_-_GPN-2000-001976.jpg",
+      "title": "The Sounds of Earth - GPN-2000-001976.jpg",
+      "creator": "NASA",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region-ja.jpg",
+      "title": "Voyager 1 entering heliosheath region-ja.jpg",
+      "creator": "Voyager_1_entering_heliosheath_region.jpg: created by NASA derivative work: Nesnad (talk)",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg",
+      "title": "Crab Nebula.jpg",
+      "creator": "NASA, ESA, J. Hester and A. Loll (Arizona State University)",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gnossienne-1.ogg",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "1光日到達",
+      "headline": "人類初の「1光日」\n259億キロの奇跡",
+      "lines": [
+        "昭和52年に地球を旅立った無人探査機「ボイジャー1号」が、",
+        "人類史上初めて「光の速さでも丸1日かかる距離」に到達しました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "1977年（昭和52年）打ち上げ｜人類最遠の無人探査機",
+      "say": [
+        "しょうわごじゅうにねんにちきゅうをたびだったむじんたんさき「ボイジャーいちごう」が、",
+        "じんるいしじょうはじめて「ひかりのはやさでもまるいちにちかかるきょり」にとうたつしました。"
+      ],
+      "cut": "",
+      "why": "ボイジャー1号の機体と1977年の打ち上げ記録写真で昭和52年の出発と1光日到達を提示",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Voyager_spacecraft_(cropped2).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Voyager_spacecraft_(cropped2).jpg",
+        "https://commons.wikimedia.org/wiki/File:Titan_3E_with_Voyager_1.jpg"
+      ]
+    },
+    {
+      "label": "259億キロ",
+      "headline": "往復に丸2日かかる暗闇の宇宙",
+      "lines": [
+        "その距離、およそ259億キロ。",
+        "1秒で地球を7周半する電波でさえ、片道24時間、地球とやり取りするだけで丸2日もかかる暗闇の宇宙です。",
+        "かつてカメラの電源を切る直前に振り返って撮影した最後の写真では、私たちが暮らす地球は光の筋に浮かぶ小さな青い点にすぎませんでした。"
+      ],
+      "visual": "photo",
+      "value": "約259億km",
+      "evidence": "電波の速度：秒速約30万km（片道24時間・往復48時間）",
+      "say": [
+        "そのきょり、およそにひゃくごじゅうきゅうおくキロ。",
+        "いちびょうでちきゅうをななしゅうはんするでんぱでさえ、かたみちにじゅうよじかん、ちきゅうとやりとりするだけでまるふつかもかかるくらやみのうちゅうです。",
+        "かつてカメラのでんげんをきるちょくぜんにふりかえってさつえいしたさいごのしゃしんでは、わたしたちがくらすちきゅうはひかりのすじにうかぶちいさなあおいてんにすぎませんでした。"
+      ],
+      "cut": "fade",
+      "why": "宇宙空間の探査機映像と太陽系俯瞰軌道図・ペイルブルードット実写で259億キロの距離感を示す",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://images.nasa.gov/details/jsc2026m000957_From_the_International_Space_Station_to_Interstellar_Space_A_Message_for_Voyager_1_261119",
+      "image_urls": [
+        "https://images.nasa.gov/details/jsc2026m000957_From_the_International_Space_Station_to_Interstellar_Space_A_Message_for_Voyager_1_261119",
+        "https://images.nasa.gov/details/PIA23681",
+        "https://images.nasa.gov/details/PIA23645"
+      ]
+    },
+    {
+      "label": "通信復活",
+      "headline": "途絶えた信号が1か月ぶりに奇跡の回復",
+      "lines": [
+        "実は今回の節目の直前、今のスマホの数百万分の一の性能しかない機体からのデータが途絶え、かすかな電波だけが届く危機に陥っていました。",
+        "しかし地上チームが45年前の古い記録を頼りに修復コマンドを送り続け、2026年12月、ついに約1か月ぶりに通信が復活したのです。"
+      ],
+      "visual": "photo",
+      "value": "通信復活",
+      "evidence": "搭載コンピューター：現在のスマホの数百万分の一の容量",
+      "say": [
+        "じつはこんかいのふしめのちょくぜん、いまのスマホのすうひゃくまんぶんのいちのせいのうしかないきたいからのデータがとだえ、かすかなでんぱだけがとどくききにおちいっていました。",
+        "しかしちじょうチームがよんじゅうごねんまえのふるいきろくをたよりにしゅうふくコマンドをおくりつづけ、にせんにじゅうろくねんじゅうにがつ、ついにやくいっかげつぶりにつうしんがふっかつしたのです。"
+      ],
+      "cut": "fade",
+      "why": "暗黒宇宙のボイジャーアンテナとNASA深宇宙通信網の巨大パラボラアンテナ群で交信復活を描く",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Voyager.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Voyager.jpg",
+        "https://images.nasa.gov/details/PIA24163",
+        "https://images.nasa.gov/details/PIA26147"
+      ]
+    },
+    {
+      "label": "金のレコード",
+      "headline": "宇宙を飛び続ける日本語の挨拶",
+      "lines": [
+        "原子力電池の寿命が迫り、機器も一つずつ電源が落とされ、数年後には地球との交信も永遠に途絶えます。",
+        "それでも機体に積まれた黄金のレコードには、尺八の音色と「こんにちは、お元気ですか？」という日本語が刻まれています。"
+      ],
+      "visual": "photo",
+      "value": "黄金のレコード",
+      "evidence": "収録：55言語の挨拶（「こんにちは」）と尺八『鶴の巣籠り』",
+      "say": [
+        "げんしりょくでんちのじゅみょうがせまり、ききもひとつずつでんげんがおとされ、すうねんごにはちきゅうとのこうしんもえいえんにとだえます。",
+        "それでもきたいにつまれたおうごんのレコードには、しゃくはちのねいろと「こんにちは、おげんきですか？」というにほんごがきざまれています。"
+      ],
+      "cut": "fade",
+      "why": "漆黒の宇宙に浮かぶ遠い地球の映像とゴールデンレコード実物写真で日本語音声の刻印を視覚化",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://images.nasa.gov/details/ART-SAW4_2022_325_1305_SHARED_art001m1203251305",
+      "image_urls": [
+        "https://images.nasa.gov/details/ART-SAW4_2022_325_1305_SHARED_art001m1203251305",
+        "https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg",
+        "https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_-_GPN-2000-001976.jpg"
+      ]
+    },
+    {
+      "label": "永遠の旅",
+      "headline": "人類が消えた後も\n星々の海へ",
+      "lines": [
+        "いつか電池が尽き、何十億年後に地球が消えたあとも、昭和の時代に放たれた小さな探査機は私たちの声を乗せて永遠に飛び続けます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "約4万年後、きりん座の恒星グリーゼ445の近傍を通過予定",
+      "say": [
+        "いつかでんちがつき、なんじゅうおくねんごにちきゅうがきえたあとも、しょうわのじだいにはなたれたちいさなたんさきはわたしたちのこえをのせてえいえんにとびつづけます。"
+      ],
+      "cut": "fade",
+      "why": "太陽圏を脱出したボイジャー1号の位置図と深宇宙の星雲写真で永遠の旅路を締めくくる",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region-ja.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region-ja.jpg",
+        "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg"
+      ]
+    }
+  ]
+}
