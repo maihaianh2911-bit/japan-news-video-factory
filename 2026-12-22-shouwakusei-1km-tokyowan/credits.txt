@@ -2,23 +2,23 @@
 - NASA 惑星防衛局（PDCO）・インペリアル・カレッジ衝突物理モデル
 
 写真 / Ảnh
-- shot_01.jpg — シミュレーション・イメージ画像 / 編集部制作 — 
-- Global Model of Asteroid Bennu — NASA / GSFC, Public domain (https://www.nasa.gov/nasa-brand-center/images-and-media/) — https://images.nasa.gov/details/GSFC_20200226_M4795_BennuGlobal
-- shot_02.jpg — シミュレーション・イメージ画像 / 編集部制作 — 
-- shot_03.jpg — シミュレーション・イメージ画像 / 編集部制作 — 
-- shot_04.jpg — シミュレーション・イメージ画像 / 編集部制作 — 
-- shot_05.jpg — シミュレーション・イメージ画像 / 編集部制作 — 
+- shot_01.mp4 — 30fps 物理VFXシミュレーション映像 / 編集部制作 — 
 - Tour of Asteroid Bennu — NASA / GSFC, Public domain (https://www.nasa.gov/nasa-brand-center/images-and-media/) — https://images.nasa.gov/details/GSFC_20201008_M13729_BennuTour
-- shot_06.jpg — シミュレーション・イメージ画像 / 編集部制作 — 
-- shot_07.jpg — シミュレーション・イメージ画像 / 編集部制作 — 
-- shot_08.jpg — シミュレーション・イメージ画像 / 編集部制作 — 
-- shot_09.jpg — シミュレーション・イメージ画像 / 編集部制作 — 
-- SDO Lunar Transit, Prominence Eruption, and M-Class Flare — NASA / Genna Duberstein, Tom Bridgman, Karen Fox, Scott Wiessinger, Public domain (https://www.nasa.gov/nasa-brand-center/images-and-media/) — https://images.nasa.gov/details/GSFC_20140130_SDO_m11463_Eclipse-Flare
-- shot_10.jpg — シミュレーション・イメージ画像 / 編集部制作 — 
+- shot_02.mp4 — 30fps 物理VFXシミュレーション映像 / 編集部制作 — 
+- shot_03.mp4 — 30fps 物理VFXシミュレーション映像 / 編集部制作 — 
+- shot_04.mp4 — 30fps 物理VFXシミュレーション映像 / 編集部制作 — 
+- shot_05.mp4 — 30fps 物理VFXシミュレーション映像 / 編集部制作 — 
+- Farewell to Asteroid Bennu — NASA / GSFC, Public domain (https://www.nasa.gov/nasa-brand-center/images-and-media/) — https://images.nasa.gov/details/GSFC_20210510_M13854_BennuFarewell
+- shot_06.mp4 — 30fps 物理VFXシミュレーション映像 / 編集部制作 — 
+- shot_07.mp4 — 30fps 物理VFXシミュレーション映像 / 編集部制作 — 
+- shot_08.mp4 — 30fps 物理VFXシミュレーション映像 / 編集部制作 — 
+- shot_09.mp4 — 30fps 物理VFXシミュレーション映像 / 編集部制作 — 
+- Earth from Orbit 2019: How NASA Satellites #PictureEarth — NASA / Katie Jepson, Kathryn Mersmann, Public domain (https://www.nasa.gov/nasa-brand-center/images-and-media/) — https://images.nasa.gov/details/GSFC_20190419_Earth_m13188_Orbit
+- shot_10.mp4 — 30fps 物理VFXシミュレーション映像 / 編集部制作 — 
 - DART’s Impact with Asteroid Dimorphos (Official NASA Broadcast) — NASA / JPL, Public domain (https://www.nasa.gov/nasa-brand-center/images-and-media/) — https://images.nasa.gov/details/20220926-GSFC-DARTs_Impact_with_Asteroid_Dimorphos_REV1a
-- NASA’s SDO Captures Stunning 4K View of April 17 Solar Flare — NASA / Genna Duberstein, Tom Bridgman, Sarah Frazier, Public domain (https://www.nasa.gov/nasa-brand-center/images-and-media/) — https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K
-- shot_11.jpg — シミュレーション・イメージ画像 / 編集部制作 — 
-- shot_12.jpg — シミュレーション・イメージ画像 / 編集部制作 — 
+- SDO: Year 5 — NASA / Scott Wiessinger, Tom Bridgman, Karen Fox, Eric Sokolowsky, Public domain (https://www.nasa.gov/nasa-brand-center/images-and-media/) — https://images.nasa.gov/details/GSFC_20150211_SDO_m11742_Year5
+- shot_11.mp4 — 30fps 物理VFXシミュレーション映像 / 編集部制作 — 
+- shot_12.mp4 — 30fps 物理VFXシミュレーション映像 / 編集部制作 — 
 
 音楽 / Nhạc nền
 - kagaku-scifi-tension.mp3 — Original Synthesis / CC0 1.0 Public Domain — 

@@ -10,48 +10,8 @@
   "photos": [
     {
       "page": "",
-      "title": "shot_01.jpg",
-      "creator": "シミュレーション・イメージ画像 / 編集部制作",
-      "license": "",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://images.nasa.gov/details/GSFC_20200226_M4795_BennuGlobal",
-      "title": "Global Model of Asteroid Bennu",
-      "creator": "NASA / GSFC",
-      "license": "Public domain",
-      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "",
-      "title": "shot_02.jpg",
-      "creator": "シミュレーション・イメージ画像 / 編集部制作",
-      "license": "",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "",
-      "title": "shot_03.jpg",
-      "creator": "シミュレーション・イメージ画像 / 編集部制作",
-      "license": "",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "",
-      "title": "shot_04.jpg",
-      "creator": "シミュレーション・イメージ画像 / 編集部制作",
-      "license": "",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "",
-      "title": "shot_05.jpg",
-      "creator": "シミュレーション・イメージ画像 / 編集部制作",
+      "title": "shot_01.mp4",
+      "creator": "30fps 物理VFXシミュレーション映像 / 編集部制作",
       "license": "",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
@@ -66,48 +26,88 @@
     },
     {
       "page": "",
-      "title": "shot_06.jpg",
-      "creator": "シミュレーション・イメージ画像 / 編集部制作",
+      "title": "shot_02.mp4",
+      "creator": "30fps 物理VFXシミュレーション映像 / 編集部制作",
       "license": "",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
       "page": "",
-      "title": "shot_07.jpg",
-      "creator": "シミュレーション・イメージ画像 / 編集部制作",
+      "title": "shot_03.mp4",
+      "creator": "30fps 物理VFXシミュレーション映像 / 編集部制作",
       "license": "",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
       "page": "",
-      "title": "shot_08.jpg",
-      "creator": "シミュレーション・イメージ画像 / 編集部制作",
+      "title": "shot_04.mp4",
+      "creator": "30fps 物理VFXシミュレーション映像 / 編集部制作",
       "license": "",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
       "page": "",
-      "title": "shot_09.jpg",
-      "creator": "シミュレーション・イメージ画像 / 編集部制作",
+      "title": "shot_05.mp4",
+      "creator": "30fps 物理VFXシミュレーション映像 / 編集部制作",
       "license": "",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://images.nasa.gov/details/GSFC_20140130_SDO_m11463_Eclipse-Flare",
-      "title": "SDO Lunar Transit, Prominence Eruption, and M-Class Flare",
-      "creator": "NASA / Genna Duberstein, Tom Bridgman, Karen Fox, Scott Wiessinger",
+      "page": "https://images.nasa.gov/details/GSFC_20210510_M13854_BennuFarewell",
+      "title": "Farewell to Asteroid Bennu",
+      "creator": "NASA / GSFC",
       "license": "Public domain",
       "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
       "page": "",
-      "title": "shot_10.jpg",
-      "creator": "シミュレーション・イメージ画像 / 編集部制作",
+      "title": "shot_06.mp4",
+      "creator": "30fps 物理VFXシミュレーション映像 / 編集部制作",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_07.mp4",
+      "creator": "30fps 物理VFXシミュレーション映像 / 編集部制作",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_08.mp4",
+      "creator": "30fps 物理VFXシミュレーション映像 / 編集部制作",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_09.mp4",
+      "creator": "30fps 物理VFXシミュレーション映像 / 編集部制作",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20190419_Earth_m13188_Orbit",
+      "title": "Earth from Orbit 2019: How NASA Satellites #PictureEarth",
+      "creator": "NASA / Katie Jepson, Kathryn Mersmann",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_10.mp4",
+      "creator": "30fps 物理VFXシミュレーション映像 / 編集部制作",
       "license": "",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
@@ -121,25 +121,25 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K",
-      "title": "NASA’s SDO Captures Stunning 4K View of April 17 Solar Flare",
-      "creator": "NASA / Genna Duberstein, Tom Bridgman, Sarah Frazier",
+      "page": "https://images.nasa.gov/details/GSFC_20150211_SDO_m11742_Year5",
+      "title": "SDO: Year 5",
+      "creator": "NASA / Scott Wiessinger, Tom Bridgman, Karen Fox, Eric Sokolowsky",
       "license": "Public domain",
       "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
       "page": "",
-      "title": "shot_11.jpg",
-      "creator": "シミュレーション・イメージ画像 / 編集部制作",
+      "title": "shot_11.mp4",
+      "creator": "30fps 物理VFXシミュレーション映像 / 編集部制作",
       "license": "",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
       "page": "",
-      "title": "shot_12.jpg",
-      "creator": "シミュレーション・イメージ画像 / 編集部制作",
+      "title": "shot_12.mp4",
+      "creator": "30fps 物理VFXシミュレーション映像 / 編集部制作",
       "license": "",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
@@ -170,7 +170,7 @@
         "とうきょうタワーさんぼんぶんのきょがんが、かいめんへいっきにつきささります。"
       ],
       "cut": "",
-      "why": "0.0s mở ngay bằng đại cảnh 9:16 thiên thạch rực lửa lao thẳng xuống Vịnh Tokyo và cầu Rainbow Bridge kèm cú giật punch-in + clip thiên thạch 1080p của NASA + đại cảnh so sánh kích thước với Tháp Tokyo",
+      "why": "0.0s mở bằng video VFX 30fps mặt nước Vịnh Tokyo gợn sóng và tàn lửa thiên thạch bay rực sáng + clip 30fps tiểu hành tinh Bennu xoay nhiệt độ của NASA + video 3D parallax thiên thạch khổng lồ sau Tháp Tokyo",
       "era": "",
       "quotes": [
         0
@@ -182,7 +182,7 @@
       "image_url": "",
       "image_urls": [
         "",
-        "https://images.nasa.gov/details/GSFC_20200226_M4795_BennuGlobal",
+        "https://images.nasa.gov/details/GSFC_20201008_M13729_BennuTour",
         ""
       ]
     },
@@ -201,7 +201,7 @@
         "もうれつなねっせんで、はんけいさんじゅっキロのがいろじゅがいっしゅんでしぜんはっかします。"
       ],
       "cut": "flash",
-      "why": "lóe sáng trắng vàng đúng khoảnh khắc 0.1 giây sau va chạm khi vòm chớp nhiệt Mặt Trời thứ 2 bùng lên trên Vịnh Tokyo và đốt cháy hàng cây đại lộ",
+      "why": "lóe sáng sang video VFX 30fps vòm Mặt Trời thứ 2 nở rộng xung chấn trên Vịnh Tokyo và video tàn lửa bốc cao dọc đại lộ",
       "era": "",
       "quotes": [],
       "speaker": "",
@@ -229,7 +229,7 @@
         "かいていのがんばんまでえぐりとられ、ちょっけいじゅうごキロのクレーターがしゅつげんします。"
       ],
       "cut": "hard",
-      "why": "cắt thẳng đầy uy lực sang đại cảnh nước Vịnh Tokyo bốc hơi trắng xóa lộ ra hố va chạm đường kính 15km đỏ rực và clip NASA bắn tung đất đá bề mặt",
+      "why": "cắt thẳng sang video 30fps vòng xung kích lan rộng quanh hố va chạm 15km giữa Vịnh Tokyo và clip 30fps NASA bắn tung đất đá bề mặt tiểu hành tinh",
       "era": "",
       "quotes": [],
       "speaker": "",
@@ -239,7 +239,7 @@
       "image_url": "",
       "image_urls": [
         "",
-        "https://images.nasa.gov/details/GSFC_20201008_M13729_BennuTour"
+        "https://images.nasa.gov/details/GSFC_20210510_M13854_BennuFarewell"
       ]
     },
     {
@@ -257,7 +257,7 @@
         "よんじゅうごびょうごにはびょうそくさんびゃくメートルのしょうげきはで、としんのまどがいっせいにくだけちります。"
       ],
       "cut": "zoom",
-      "why": "phóng vụt theo tốc độ truyền sóng địa chấn M7.8 làm tàu Shinkansen phanh khẩn cấp tóe lửa và sóng xung kích siêu thanh quét qua Tháp Tokyo",
+      "why": "phóng vụt vào video 30fps rung chấn động đất M7.8 với hàng trăm tia lửa phanh bắn tung dưới gầm tàu Shinkansen và vòng cầu sóng xung kích khúc xạ qua Tháp Tokyo",
       "era": "",
       "quotes": [],
       "speaker": "",
@@ -285,7 +285,7 @@
         "さんじゅっぷんごにはうちゅうへとんだがんせきがもどり、にほんじゅうのそらがひのあめにそまります。"
       ],
       "cut": "hard",
-      "why": "cắt thẳng sang bức tường sóng thần 100m tràn bờ cảng và bầu trời núi Phú Sĩ đỏ rực mưa đá nóng chảy rơi trở lại từ quỹ đạo",
+      "why": "cắt thẳng sang video 30fps sóng thần 100m cuộn bọt nước qua cầu cảng và hàng chục thiên thạch lửa lao chéo qua bầu trời đỏ rực sau đỉnh núi Phú Sĩ",
       "era": "",
       "quotes": [],
       "speaker": "",
@@ -313,16 +313,16 @@
         "ちりがたいようをさえぎり、まなつのとうきょうでもきおんがじゅうどいじょうきゅうらくしてゆきがふります。"
       ],
       "cut": "dip",
-      "why": "tối dần sang clip Mặt Trời bị che khuất của NASA rồi mở ra khung cảnh mùa đông va chạm u ám phủ tro tuyết giữa mùa hè tại đại lộ Tokyo",
+      "why": "tối dần sang clip 30fps mô hình Trái Đất xoay trong không gian của NASA rồi mở ra video bão tuyết và tro bụi 3 lớp rơi dày trên đại lộ Tokyo",
       "era": "",
       "quotes": [],
       "speaker": "",
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://images.nasa.gov/details/GSFC_20140130_SDO_m11463_Eclipse-Flare",
+      "image_url": "https://images.nasa.gov/details/GSFC_20190419_Earth_m13188_Orbit",
       "image_urls": [
-        "https://images.nasa.gov/details/GSFC_20140130_SDO_m11463_Eclipse-Flare",
+        "https://images.nasa.gov/details/GSFC_20190419_Earth_m13188_Orbit",
         ""
       ]
     },
@@ -343,7 +343,7 @@
         "もしこんや、にじゅうよじかんごにとうきょうわんへしょうとつととどいたら、どこへにげますか？"
       ],
       "cut": "flash",
-      "why": "lóe sáng sang cảnh tàu DART của NASA đâm lệch quỹ đạo tiểu hành tinh, bão lóa Mặt Trời che khuất thiên thạch và kết thúc bằng câu hỏi sinh tồn 24 giờ trên ban công Vịnh Tokyo nối vòng mượt về cảnh mở đầu",
+      "why": "lóe sáng sang clip 30fps tàu DART của NASA lao thẳng vào tiểu hành tinh, vành nhật hoa 4K mượt 30fps, tiểu hành tinh lao ra từ điểm mù Mặt Trời và ban công Vịnh Tokyo nhấp nháy cảnh báo đỏ",
       "era": "",
       "quotes": [],
       "speaker": "",
@@ -353,7 +353,7 @@
       "image_url": "https://images.nasa.gov/details/20220926-GSFC-DARTs_Impact_with_Asteroid_Dimorphos_REV1a",
       "image_urls": [
         "https://images.nasa.gov/details/20220926-GSFC-DARTs_Impact_with_Asteroid_Dimorphos_REV1a",
-        "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K",
+        "https://images.nasa.gov/details/GSFC_20150211_SDO_m11742_Year5",
         "",
         ""
       ]
