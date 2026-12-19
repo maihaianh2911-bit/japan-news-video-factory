@@ -9,19 +9,19 @@
   },
   "photos": [
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Vespa_mandarinia_-_kanagawa_-_2024-10-14.webm",
-      "title": "Vespa mandarinia - kanagawa - 2024-10-14.webm",
-      "creator": "Nesnad",
+      "page": "https://commons.wikimedia.org/wiki/File:Vespa_analis_flying_x40_Slowmotion.webm",
+      "title": "Vespa analis flying x40 Slowmotion.webm",
+      "creator": "Phonon.b",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Wespen_an_Grillfleisch.webm",
-      "title": "Wespen an Grillfleisch.webm",
-      "creator": "Rhetos",
-      "license": "CC0",
-      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Murder_hornet,_f,_mandibles_of_death_2020-10-01-19.13.54_ZS_PMax_UDR_(50408183302).jpg",
+      "title": "Murder hornet, f, mandibles of death 2020-10-01-19.13.54 ZS PMax UDR (50408183302).jpg",
+      "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+      "license": "Public domain",
+      "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -41,6 +41,14 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
+      "page": "https://commons.wikimedia.org/wiki/File:Honeybee_thermal_defence01.jpg",
+      "title": "Honeybee thermal defence01.jpg",
+      "creator": "Takahashi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
       "page": "https://commons.wikimedia.org/wiki/File:Vespa_affinis_at_their_nest_(2).webm",
       "title": "Vespa affinis at their nest (2).webm",
       "creator": "KEmel49",
@@ -49,11 +57,11 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Apis_cerana_japonica_448574209.jpg",
-      "title": "Apis cerana japonica 448574209.jpg",
-      "creator": "WATANABE Hitoshi 渡辺仁",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Honeybee_thermal_defence02.jpg",
+      "title": "Honeybee thermal defence02.jpg",
+      "creator": "Takahashi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -62,14 +70,6 @@
       "creator": "Peterwchen",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:Vespa_analis_flying_x40_Slowmotion.webm",
-      "title": "Vespa analis flying x40 Slowmotion.webm",
-      "creator": "Phonon.b",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -97,19 +97,19 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Trapping_and_tagging_northern_giant_hornets_(Vespa_mandarinia)_to_eradicate_their_nests_in_2021_(20210928-APHIS-UNC-0152).webm",
-      "title": "Trapping and tagging northern giant hornets (Vespa mandarinia) to eradicate their nests in 2021 (20210928-APHIS-UNC-0152).webm",
-      "creator": "USDAgov",
+      "page": "https://commons.wikimedia.org/wiki/File:Murder_hornet,_f,_face_front_2020-10-01-18.49.11_ZS_PMax_UDR_(50409309148).jpg",
+      "title": "Murder hornet, f, face front 2020-10-01-18.49.11 ZS PMax UDR (50409309148).jpg",
+      "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
       "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Slow_Motion_Bee_Flight_-_Close-up_video_of_honey_bees.webm",
-      "title": "Slow Motion Bee Flight - Close-up video of honey bees.webm",
-      "creator": "Martin J. Calabrese (https://twitter.com/naturalistMarty)",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Western_Honey_Bee_(Apis_mellifera)_in_snapdragon.webm",
+      "title": "Western Honey Bee (Apis mellifera) in snapdragon.webm",
+      "creator": "Tlee6552",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
       "edits": "Cropped and animated for the vertical frame"
     }
   ],
@@ -145,10 +145,10 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Vespa_mandarinia_-_kanagawa_-_2024-10-14.webm",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Vespa_analis_flying_x40_Slowmotion.webm",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Vespa_mandarinia_-_kanagawa_-_2024-10-14.webm",
-        "https://commons.wikimedia.org/wiki/File:Wespen_an_Grillfleisch.webm",
+        "https://commons.wikimedia.org/wiki/File:Vespa_analis_flying_x40_Slowmotion.webm",
+        "https://commons.wikimedia.org/wiki/File:Murder_hornet,_f,_mandibles_of_death_2020-10-01-19.13.54_ZS_PMax_UDR_(50408183302).jpg",
         "https://commons.wikimedia.org/wiki/File:Slow_Motion_Bee_Flight_-_Close-up_video_of_honey_bees.webm"
       ]
     },
@@ -179,8 +179,8 @@
       "image_url": "https://commons.wikimedia.org/wiki/File:Japanese_giant_hornet.webm",
       "image_urls": [
         "https://commons.wikimedia.org/wiki/File:Japanese_giant_hornet.webm",
-        "https://commons.wikimedia.org/wiki/File:Vespa_affinis_at_their_nest_(2).webm",
-        "https://commons.wikimedia.org/wiki/File:Apis_cerana_japonica_448574209.jpg"
+        "https://commons.wikimedia.org/wiki/File:Honeybee_thermal_defence01.jpg",
+        "https://commons.wikimedia.org/wiki/File:Vespa_affinis_at_their_nest_(2).webm"
       ]
     },
     {
@@ -209,10 +209,10 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Apis_mellifera-pollinia.webm",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Honeybee_thermal_defence02.jpg",
       "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Honeybee_thermal_defence02.jpg",
         "https://commons.wikimedia.org/wiki/File:Apis_mellifera-pollinia.webm",
-        "https://commons.wikimedia.org/wiki/File:Vespa_analis_flying_x40_Slowmotion.webm",
         "https://commons.wikimedia.org/wiki/File:Black-tailed_hornet_(Vespa_ducalis_pulchra).webm",
         "https://commons.wikimedia.org/wiki/File:Honey_bees_drinking_water.webm"
       ]
@@ -244,8 +244,8 @@
       "image_url": "https://commons.wikimedia.org/wiki/File:Vespa_affinis_at_their_nest_(1).webm",
       "image_urls": [
         "https://commons.wikimedia.org/wiki/File:Vespa_affinis_at_their_nest_(1).webm",
-        "https://commons.wikimedia.org/wiki/File:Trapping_and_tagging_northern_giant_hornets_(Vespa_mandarinia)_to_eradicate_their_nests_in_2021_(20210928-APHIS-UNC-0152).webm",
-        "https://commons.wikimedia.org/wiki/File:Slow_Motion_Bee_Flight_-_Close-up_video_of_honey_bees.webm"
+        "https://commons.wikimedia.org/wiki/File:Murder_hornet,_f,_face_front_2020-10-01-18.49.11_ZS_PMax_UDR_(50409309148).jpg",
+        "https://commons.wikimedia.org/wiki/File:Western_Honey_Bee_(Apis_mellifera)_in_snapdragon.webm"
       ]
     }
   ]
