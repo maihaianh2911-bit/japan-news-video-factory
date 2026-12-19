@@ -524,6 +524,14 @@ BANNED_CAPTION_HASHTAGS = {
 }
 K1_SEALS = {"皇室の物語", "皇室の話題", "皇室秘話", "令和の皇室"}
 K1_TABOO = ("暗殺", "銃撃", "虐殺", "殺戮", "死体", "血まみれ", "焼けただれた", "処刑", "自決", "自殺", "洗脳")
+K1_ABSTRACT_ENDINGS = (
+    "今も空に静かに息づいて",
+    "今も歴史に刻まれて",
+    "国民の心を照らし続けて",
+    "今も静かに語りかけて",
+    "いかがでしたか",
+    "いかがでしょうか",
+)
 BAD_SAY_MORA = ("ドュ", "トュ", "テュ", "ヴュ")   # malformed foreign mora typos (e.g. エンケラドュス) that break VOICEVOX
 KAGAKU_FILLER_HOOKS = ("ご存じでしょうか", "ご存知でしょうか", "知っていますか", "ご存じですか")
 CHIRI_FILLER_HOOKS = ("日本の地図をよく見ると", "地図をよく見ると", "地図を眺めていると", *KAGAKU_FILLER_HOOKS)
@@ -1607,6 +1615,37 @@ def k1_safety_problems(data, extra_text=""):
         for word in K1_TABOO:
             if word in text:
                 problems.append(f"{where}: contains Channel 1 banned strike-risk term {word!r} (replace with NHK-safe phrasing)")
+    if isinstance(data.get("date"), str) and data["date"] >= "2026-12-22" and not data.get("trial"):
+        title_txt = (data.get("title") or "").strip()
+        if title_txt.startswith(("「", "『")):
+            problems.append('title: Channel 1 bans opening the title with quotation brackets 「…」/『…』 (lead directly with the Imperial figure & high-stakes conflict)')
+        if "——" in title_txt or "――" in title_txt:
+            problems.append('title: Channel 1 bans em-dash "——"/"――" in the title')
+        scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
+        if scenes:
+            first_lines = scenes[0].get("lines") or []
+            if first_lines:
+                l0 = first_lines[0]
+                l0_txt = (l0 if isinstance(l0, str) else (l0.get("text") or "")).strip()
+                if l0_txt.startswith(("「", "『")) or "——" in l0_txt or "――" in l0_txt:
+                    problems.append('scene 1, line 1: Channel 1 bans opening sentence 1 with 「dialogue」 or "——" (open with a natural <=52-char narrative hook naming the Imperial figure and opposing pressure)')
+            last_lines = scenes[-1].get("lines") or []
+            if last_lines:
+                ln_last = last_lines[-1]
+                last_txt = (ln_last if isinstance(ln_last, str) else (ln_last.get("text") or "")).strip()
+                for cliche in K1_ABSTRACT_ENDINGS:
+                    if cliche in last_txt:
+                        problems.append(f'final line: Channel 1 bans abstract AI praise ending {cliche!r} (end on a concrete historical photograph, date, or aftermath fact)')
+        pace = data.get("pace") if isinstance(data.get("pace"), dict) else {}
+        speed = float(pace.get("speed", 1.19))
+        if not (1.12 <= speed <= 1.23):
+            problems.append(f'Channel 1 ("magazine") requires dignified narrator "pace.speed" in 1.12–1.23 (got {speed:g})')
+        searches = data.get("searches") or []
+        music = data.get("music")
+        if isinstance(music, dict) and isinstance(music.get("pick"), str):
+            m = PICK.match(music["pick"])
+            if m and int(m[1]) <= len(searches) and "fluffing-a-duck" in searches[int(m[1]) - 1].lower():
+                problems.append('Channel 1 ("magazine") bans comedic BGM fluffing-a-duck.mp3 on Imperial stories (use owner-flute-1-long.mp3)')
     return problems
 
 
@@ -1802,6 +1841,32 @@ def kiroku_warnings(data):
     return []
 
 
+def local_file_problems(data, path):
+    """Refuse stage 'find' when 'searches' references local 'file:' / 'music:file:' assets not committed on main."""
+    if not isinstance(data, dict) or data.get("stage", "find") != "find":
+        return []
+    repo_root = Path(__file__).resolve().parent.parent
+    try:
+        in_repo_stories = path.resolve().parent == (repo_root / "stories").resolve()
+    except OSError:
+        return []
+    if not in_repo_stories or not (repo_root / "stories" / "media" / "music").is_dir():
+        return []
+    problems = []
+    for idx, raw in enumerate(data.get("searches") or [], 1):
+        if not isinstance(raw, str):
+            continue
+        s = raw.strip()
+        rel = s[11:].strip() if s.startswith("music:file:") else (s[5:].strip() if s.startswith("file:") else "")
+        if not rel:
+            continue
+        if not rel.startswith("stories/media/"):
+            problems.append(f'search {idx}: local file search must point under stories/media/, got {rel!r}')
+        elif not (repo_root / rel).is_file():
+            problems.append(f'search {idx}: missing local media file {rel!r} (commit the file under stories/media/ first, or keep "stage": "script" while waiting for illustrations)')
+    return problems
+
+
 def read(path):
     """Read and check a story; raises StoryError listing every problem."""
     path = Path(path)
@@ -1809,7 +1874,7 @@ def read(path):
         data = json.loads(path.read_text(encoding="utf-8"))
     except json.JSONDecodeError as error:
         raise StoryError(f"{path}: not valid JSON: {error}") from None
-    problems = validate(data, path.stem)
+    problems = validate(data, path.stem) + local_file_problems(data, path)
     if problems:
         raise StoryError(f"{path} has {len(problems)} problem(s):\n  - " + "\n  - ".join(problems))
     return data

@@ -129,9 +129,18 @@ jobs:
             fi
             [[ -f "stories/$STORY.json" ]] || { echo "::error::stories/$STORY.json not found"; exit 1; }
             python -m pip install -q -r requirements.txt
-            python -m news.custom "stories/$STORY.json" || {
-              echo "WHY=file kịch bản stories/$STORY.json có lỗi (sai cú pháp hoặc thiếu mục)" >> "$GITHUB_ENV"
-              echo "::error::stories/$STORY.json has problems (listed above): fix the story file and push again"; exit 1; }
+            if ! ERR_OUT=$(python -m news.custom "stories/$STORY.json" 2>&1); then
+              echo "$ERR_OUT" >&2
+              FIRST_PROBLEM=$(printf '%s\n' "$ERR_OUT" | grep -m1 '^  - ' | sed 's/^  - //' | tr -d '\r\n' || true)
+              if [[ "$ERR_OUT" == *"missing local media file"* ]]; then
+                echo "WHY=thiếu file tranh/nhạc local trong stories/media/ (${FIRST_PROBLEM:-xem nhật ký}; hãy commit đủ file hoặc đặt stage: \"script\")" >> "$GITHUB_ENV"
+              else
+                echo "WHY=file kịch bản stories/$STORY.json chưa đạt kiểm duyệt (${FIRST_PROBLEM:-sai cú pháp hoặc thiếu mục})" >> "$GITHUB_ENV"
+              fi
+              echo "::error::stories/$STORY.json has problems (listed above): fix the story file and push again"; exit 1
+            else
+              echo "$ERR_OUT"
+            fi
             STAGE=$(python -c "import json,sys; print(json.load(open(sys.argv[1], encoding='utf-8')).get('stage', 'find'))" "stories/$STORY.json")
             # The channel gate (owner, 04/12/2026: "cái này mà nhầm là đăng nhầm kênh đấy"): a story whose issue
             # carries a channel number is checked against what the story itself says (its seal, its frame, its table
@@ -383,7 +392,21 @@ jobs:
             echo "Nguồn ảnh không dùng được (không thử lại, cần tìm nguồn khác): số $UNUSABLE." >> "$GITHUB_STEP_SUMMARY"
           fi
           if [[ $status == 3 ]]; then
-            echo "WHY=một số nguồn ảnh chưa trả lời (lỗi tạm thời), chạy lại là máy chỉ tìm lại các nguồn đó" >> "$GITHUB_ENV"
+            FIND_WHY=$(python - <<'PY' 2>/dev/null || true
+          import json
+          idx = json.load(open("pictures/index.json", encoding="utf-8"))
+          failed = [q for q in idx if q.get("error")]
+          local_f = [str(q["k"]) for q in failed if str(q.get("query", "")).strip().startswith(("file:", "music:file:"))]
+          net_f = [str(q["k"]) for q in failed if str(q["k"]) not in local_f]
+          parts = []
+          if local_f:
+              parts.append(f"thiếu file local trong stories/media/ ở mục tìm kiếm số {', '.join(local_f)} (cần commit đủ ảnh/nhạc hoặc để stage: script)")
+          if net_f:
+              parts.append(f"nguồn ảnh mạng chưa trả lời ở mục số {', '.join(net_f)} (lỗi tạm thời, chạy lại để tìm tiếp)")
+          print("; ".join(parts) if parts else "một số nguồn ảnh chưa trả lời (xem find/index.json)")
+          PY
+            )
+            echo "WHY=$(printf '%s' "${FIND_WHY:-một số nguồn ảnh chưa trả lời (xem find/index.json)}" | tr -d '\r\n')" >> "$GITHUB_ENV"
             echo "::error::Some searches failed; see \"error\" in $STORY/find/index.json"; exit 1
           fi
       - name: 'Phiếu: ảnh đã tìm xong'
