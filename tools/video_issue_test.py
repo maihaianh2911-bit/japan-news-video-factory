@@ -151,8 +151,20 @@ def main():
          "bad_kana_problems catches malformed foreign mora typos in say"),
         (any("quote" in p for p in custom.kagaku_problems({"style": "kagaku", "scenes": [{"lines": [{"text": "もし月が落ちたら"}]}]}))
          and any("ご存じでしょうか" in p for p in custom.kagaku_problems({"style": "kagaku", "scenes": [{"lines": [{"text": "月が離れていることをご存じでしょうか。", "quote": True}]}]}))
-         and any("16 visual cuts" in p for p in custom.kagaku_problems({"style": "kagaku", "stage": "render", "searches": ["video:nasa:Moon"], "scenes": [{"photo": [{"pick": "1-1"}], "lines": [{"text": "もし月が落ちたら", "quote": True}]}]})),
-         "kagaku_problems enforces 0.0s quote hook, bans museum filler hooks, and requires >= 16 rapid video-rich cuts"),
+         and any("16 visual cuts" in p for p in custom.kagaku_problems({"style": "kagaku", "stage": "render", "searches": ["video:nasa:Moon"], "scenes": [{"photo": [{"pick": "1-1"}], "lines": [{"text": "もし月が落ちたら", "quote": True}]}]}))
+         and any("sim_" in p or "OpenCV" in p for p in custom.kagaku_problems({
+             "style": "kagaku", "date": "2026-12-22",
+             "searches": ["file:stories/media/test/sim_01.mp4", "file:stories/media/music/bach-prelude-c-warm.mp3"],
+             "music": {"pick": "2-1"},
+             "scenes": [{"value": "発生直後", "lines": [{"text": "もし東京に落ちたら", "quote": True}, {"text": "本当の悪夢はここからです。" + "あ" * 40}, {"text": "ちなみに最後は豆知識です。"}]}],
+         }))
+         and any("classical/comedic BGM" in p for p in custom.kagaku_problems({
+             "style": "kagaku", "date": "2026-12-22",
+             "searches": ["file:stories/media/music/bach-prelude-c-warm.mp3"],
+             "music": {"pick": "1-1"},
+             "scenes": [{"value": "発生直後", "lines": [{"text": "もし東京に落ちたら", "quote": True}]}],
+         })),
+         "kagaku_problems enforces 0.0s quote hook, bans museum filler hooks, requires >= 16 cuts, and enforces v2.0 Sci-Fi/clean-HUD/no-sim gates"),
         # Channel 4 Cinema yasei gates (yasei_problems & move/accent helpers)
         (any("4 Kansai-tsukkomi" in p for p in custom.yasei_problems({"style": "yasei", "scenes": [{"lines": [{"text": "なんでラッコは手を繋ぐん？"}]}]}))
          and any("end sharply" in p for p in custom.yasei_problems({"style": "yasei", "scenes": [{"lines": [{"text": "a", "yellow": True}, {"text": "b", "yellow": True}, {"text": "c", "yellow": True}, {"text": "d", "yellow": True}, {"text": "最後が白文字"}]}]}))

@@ -563,10 +563,31 @@ def balanced(parts, fits, size):
 
 def caption_chunks(line):
     """Split a spoken line into captions of one or two lines, broken only between Japanese phrases."""
-    face = face_of(style.family, CAPTION_SIZE, True)   # not the display face: the split stays the same with it
+    face = tabi_font(66) if style.kagaku else face_of(style.family, CAPTION_SIZE, True)
     # "showa", "kiroku" (and the board frames): shorter captions, printed larger
-    width = SHOWA_CHUNK if style.retro or style.kiroku or style.uchu or style.fushi else CAPTION_WIDTH
+    width = 860 if style.kagaku else (SHOWA_CHUNK if style.retro or style.kiroku or style.uchu or style.fushi else CAPTION_WIDTH)
     line = re.sub(r"([0-9０-９])パーセント", r"\g<1>％", line)
+    if style.kagaku and ("、" in line or "，" in line) and face.getlength(line) > width * 1.85:
+        clauses = [c for c in re.split(r"(?<=[、，])", line) if c.strip()]
+        if len(clauses) > 1:
+            merged: list[str] = []
+            for cl in clauses:
+                if merged and len(merged[-1]) + len(cl) <= 24:
+                    merged[-1] += cl
+                else:
+                    merged.append(cl)
+            if len(merged) > 1:
+                out_chunks: list[str] = []
+                for seg in merged:
+                    seg_pieces = [piece for part in phrases(seg) for piece in split_wide(part, width, face)]
+                    if not seg_pieces:
+                        continue
+                    seg_one = lambda group, f=face, w=width: f.getlength("".join(group)) <= w
+                    seg_lines = lambda group, so=seg_one, f=face: ["".join(r).strip() for r in balanced(group, so, f.getlength)]
+                    for grp in balanced(seg_pieces, lambda g, sl=seg_lines: len(sl(g)) <= 2, face.getlength):
+                        out_chunks.append("\n".join(seg_lines(grp)))
+                if out_chunks:
+                    return out_chunks
     pieces = [piece for part in phrases(line) for piece in split_wide(part, width, face)]
     if not pieces:
         return []
@@ -696,6 +717,7 @@ MEIGA_GOLD = "#f2c14e"
 # inside an exact 4:3 1080x810 stage at y=342..1152, keeping all titles and captions completely outside the picture.
 STAGE_4_3_TOP, STAGE_4_3_H = 442, 820
 STAGE_CAPTION_Y = 1476
+KAGAKU_CAPTION_Y, KAGAKU_HOOK_Y = 1415, 1385
 KIROKU_STAGE_TOP, KIROKU_STAGE_H = 342, 810
 KIROKU_STAGE_NOTE_Y, KIROKU_STAGE_LABEL_Y, KIROKU_STAGE_CAPTION_Y = 1162, 1336, 1555
 # "fushi": the orange of the keywords, the white page and the grey box of the cover; the band of the cover's picture
@@ -722,7 +744,7 @@ def box_height(name):
         return 876
     if name == "okane":
         return 1350
-    if name in ("shoku", "jinja", "kagaku"):
+    if name in ("shoku", "jinja"):
         return STAGE_4_3_H
     if name == "kiroku":
         return KIROKU_STAGE_H
@@ -754,7 +776,9 @@ def caption_centre():
         return SQUARE_CAPTION_CENTRE
     if style.ikimono:
         return IKIMONO_CAPTION_Y
-    if style.shoku or style.jinja or style.kagaku or style.edo:
+    if style.kagaku:
+        return KAGAKU_CAPTION_Y
+    if style.shoku or style.jinja or style.edo:
         return STAGE_CAPTION_Y
     if style.meiga:
         return MEIGA_CAPTION_Y
@@ -1618,9 +1642,9 @@ def nazo_grade(picture):
         graded = ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.03).convert("RGBA")
         graded.alpha_composite(meiga_shade())
         return graded.convert("RGB")
-    if style.kagaku:   # "kagaku": NASA/Earth visuals crisp, subtle top/foot shade for white/gold Gothic labels
-        graded = ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.04).convert("RGBA")
-        graded.alpha_composite(faded(meiga_shade(), 0.68))
+    if style.kagaku:   # "kagaku" v2.0: full-bleed 9:16 cinema grade, untouched center, deep space top/bottom HUD shade
+        graded = ImageEnhance.Color(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.06)).enhance(1.07).convert("RGBA")
+        graded.alpha_composite(kagaku_shade())
         return graded.convert("RGB")
     if style.uchu:   # "uchu": the space pictures as they are, a touch more contrast
         return ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.03)
@@ -1758,8 +1782,17 @@ def uchu_whole(image, position, height):
 def uchu_tag(words):
     """The kicker in a channel-coloured seal at the top left."""
     compact = style.shoku or style.jinja or style.tabi or style.jintai
-    face = (tabi_font(42) if (style.tabi or style.jintai) else shoku_font(42) if style.shoku else mincho_font(44) if style.jinja
+    face = (tabi_font(38) if style.kagaku else tabi_font(42) if (style.tabi or style.jintai) else shoku_font(42) if style.shoku else mincho_font(44) if style.jinja
             else mincho_font(48) if style.edo else face_of(style.family, 48 if style.family == "Sans" else 50, True))
+    if style.kagaku:
+        pad_x, tall = 44, 68
+        width = round(face.getlength(words)) + pad_x
+        layer = Image.new("RGBA", (width, tall), (0, 0, 0, 0))
+        draw = ImageDraw.Draw(layer)
+        draw.rounded_rectangle((0, 0, width - 1, tall - 1), 14, fill=(6, 18, 36, 224), outline=(56, 189, 248, 215), width=2)
+        draw.rounded_rectangle((0, 10, 8, tall - 11), 4, fill="#38bdf8")
+        draw.text((width // 2 + 3, tall // 2), words, font=face, fill="#7ef9ff", anchor="mm")
+        return layer
     width = round(face.getlength(words)) + (56 if compact else 64)
     tall = 76 if compact else 84
     layer = Image.new("RGBA", (width, tall), (0, 0, 0, 0))
@@ -1821,13 +1854,17 @@ def meiga_label(words):
     mark = uchu_mark()
     max_big = (76 if style.edo else 78 if style.jinja else 80 if style.shoku
                else 82 if (style.tabi or style.jintai)
-               else 88 if style.kagaku else (92 if family == "Sans" else 96))
+               else 90 if style.kagaku else (92 if family == "Sans" else 96))
     min_big = 52 if style.edo else (54 if (style.shoku or style.jinja or style.kagaku or style.tabi or style.jintai) else 56)
-    rows, size = fit(big.strip(), 980, max_big, 2, smallest=min_big)
+    rows, size = fit(big.strip(), 840 if style.kagaku else 980, max_big, 2, smallest=min_big)
     face = (mincho_font(size) if (style.edo or style.jinja)
-            else tabi_font(size) if (style.tabi or style.jintai)
+            else tabi_font(size) if (style.kagaku or style.tabi or style.jintai)
             else shoku_font(size) if style.shoku else face_of(family, size, True))
-    stroke_w = 8 if (style.shoku or style.jinja or style.tabi or style.jintai) else (7 if (family == "Sans" or style.edo) else 6)
+    if style.kagaku:
+        while size > 46 and any(face.getlength(r) > 950 for r in rows.splitlines()):
+            size -= 2
+            face = tabi_font(size)
+    stroke_w = 10 if style.kagaku else (8 if (style.shoku or style.jinja or style.tabi or style.jintai) else (7 if (family == "Sans" or style.edo) else 6))
     y = 24
     for row in rows.splitlines():
         draw_marked_row(draw, y, row, face, "#ffffff", mark, stroke_w, "#050505")
@@ -1849,12 +1886,18 @@ def meiga_label(words):
                         6 if (style.edo or style.shoku or style.jinja or style.tabi or style.jintai) else 5, "#050505")
     soft = ImageChops.offset(layer.getchannel("A"), 0, 7).filter(ImageFilter.GaussianBlur(10))
     shadow = Image.new("RGBA", layer.size, (0, 0, 0, 0))
-    shadow_gain = 0.85 if (style.edo or style.shoku or style.jinja or style.tabi or style.jintai) else 0.6
+    shadow_gain = 0.88 if style.kagaku else (0.85 if (style.edo or style.shoku or style.jinja or style.tabi or style.jintai) else 0.6)
     shadow.putalpha(soft.point(lambda level: round(level * shadow_gain)))
     layer = Image.alpha_composite(shadow, layer)
     box = layer.getbbox() or (0, 0, 1, 1)
     cropped = layer.crop(box)
-    if style.shoku or style.jinja or style.kagaku or style.edo:
+    if style.kagaku:
+        max_h = 198
+        if cropped.height > max_h:
+            sc = max_h / cropped.height
+            cropped = cropped.resize((max(1, round(cropped.width * sc)), max_h), Image.Resampling.LANCZOS)
+        return cropped, ((W - cropped.width) // 2, 214)
+    if style.shoku or style.jinja or style.edo:
         max_h = 194
         if cropped.height > max_h:
             sc = max_h / cropped.height
@@ -2016,6 +2059,25 @@ def edo_shade():
             a = 214 + round(14 * (t * t * (3.0 - 2.0 * t)))
         px[0, y] = min(228, a)
     shade = Image.new("RGBA", (W, H), (10, 7, 5, 255))
+    shade.putalpha(col.resize((W, H), Image.Resampling.BILINEAR))
+    return shade
+
+
+@lru_cache(maxsize=1)
+def kagaku_shade():
+    """Smooth C1 deep-space top & lower-third gradient for full-bleed 9:16 'kagaku', leaving center y=390..1210 100% clear."""
+    col = Image.new("L", (1, H), 0)
+    px = col.load()
+    for y in range(H):
+        a = 0.0
+        if y < 400:
+            t = 1.0 - y / 400.0
+            a = 188.0 * (t * t * (3.0 - 2.0 * t))
+        elif y > 1210:
+            t = min(1.0, (y - 1210) / 380.0)
+            a = 204.0 * (t * t * (3.0 - 2.0 * t))
+        px[0, y] = min(215, round(a))
+    shade = Image.new("RGBA", (W, H), (3, 6, 14, 255))
     shade.putalpha(col.resize((W, H), Image.Resampling.BILINEAR))
     return shade
 
@@ -2414,8 +2476,12 @@ def uchu_layout(beat, release, has_photo):
     specialized = (style.kagaku or style.yasei or style.mukashi or style.okane
                    or style.shoku or style.jinja or style.edo or style.tabi or style.jintai)
     if release.kicker:
-        tag_y = 134 if (style.shoku or style.jinja or style.kagaku or style.edo) else (166 if (style.tabi or style.jintai) else UCHU_TAG_Y)
-        parts.append(("fixed", uchu_tag(release.kicker), (0, tag_y), 0))
+        if style.kagaku:
+            tag_art = uchu_tag(release.kicker)
+            parts.append(("fixed", tag_art, (36, 128), 0))
+        else:
+            tag_y = 134 if (style.shoku or style.jinja or style.edo) else (166 if (style.tabi or style.jintai) else UCHU_TAG_Y)
+            parts.append(("fixed", uchu_tag(release.kicker), (0, tag_y), 0))
     if not has_photo:
         image = (ikimono_page() if style.ikimono else meiga_wall() if style.meiga else starfield(H)).copy()
         chapter = beat.value or beat.label
@@ -2424,7 +2490,7 @@ def uchu_layout(beat, release, has_photo):
         def head(d):
             words, size = fit(chapter, 980, 140, 2, smallest=72)
             face = (mincho_font(size) if (style.edo or style.jinja)
-                    else tabi_font(size) if (style.tabi or style.jintai) else face_of(family, size, True))
+                    else tabi_font(size) if (style.kagaku or style.tabi or style.jintai) else face_of(family, size, True))
             rows = words.splitlines()
             for index, row in enumerate(rows):
                 draw_marked_row(d, 760 + index * (size + 24) - (len(rows) - 1) * (size + 24) // 2, row, face,
@@ -2433,7 +2499,7 @@ def uchu_layout(beat, release, has_photo):
         def name(d):
             words, size = fit(beat.headline, 940, 60, 2, smallest=42)
             n_face = (mincho_font(size) if (style.edo or style.jinja)
-                      else tabi_font(size) if (style.tabi or style.jintai) else face_of(family, size, True))
+                      else tabi_font(size) if (style.kagaku or style.tabi or style.jintai) else face_of(family, size, True))
             for index, row in enumerate(words.splitlines()):
                 draw_marked_row(d, 960 + index * (size + 20), row, n_face, "#ffffff",
                                 uchu_mark(), 5, "#050505")
@@ -2444,13 +2510,13 @@ def uchu_layout(beat, release, has_photo):
     image = Image.new("RGB", (W, H), "#03040a")
     if beat.value:
         top_text = beat.value
-        if specialized and beat.headline and "｜" not in top_text:
+        if specialized and not style.kagaku and beat.headline and "｜" not in top_text:
             clean_head = beat.headline.replace("\n", "")
             if clean_head and clean_head not in top_text:
                 top_text = f"【{top_text}】{clean_head}" if len(top_text) <= 4 else f"{top_text}｜{clean_head}"
         art, at = uchu_label(top_text)
         parts.append(("row", art, at, 0))
-    if specialized and beat.evidence:
+    if specialized and not style.kagaku and beat.evidence:
         ribbon, ribbon_at = uchu_edge_ribbon(beat.evidence)
         ribbon_kind = "fixed" if (style.shoku or style.edo or style.jinja or style.tabi or style.jintai) else "row"
         parts.append((ribbon_kind, ribbon, ribbon_at, 0 if ribbon_kind == "fixed" else 1))
@@ -3893,10 +3959,11 @@ class Scene:
         self.summary = style.kiroku and bool(beat.points) and index > 0
         self.line_count, self.line_starts = len(beat.lines), None
         self.top, self.height = photo_box()
-        # "kiroku" (4:3 stage or 1:1 window), "ikimono", "shoku", "jinja", "kagaku", and "edo" (Smart Aspect):
+        # "kiroku" (4:3 stage or 1:1 window), "ikimono", "shoku", "jinja", and "edo" (Smart Aspect):
         # framed() returns a finished 1080x1920 plate so crossfades and text zones stay 100% separated from the media.
+        # "kagaku" v2.0 runs full-bleed 9:16 (window = False) for maximum disaster/cosmic visual scale.
         self.window = (((kiroku_window() or kiroku_staged()) and not self.summary)
-                       or style.ikimono or style.shoku or style.jinja or style.kagaku or style.edo)
+                       or style.ikimono or style.shoku or style.jinja or style.edo)
         self.fushi_card = None
         if style.fushi:
             if index == 0:   # the cover's picture in its band on the white page
@@ -4031,7 +4098,7 @@ class Scene:
             if not edo_photo_is_horizontal(photo):
                 return nazo_grade(self.shot(number, local, length, H))
             return center_stage_plate(self.stage_shot(number, local, length, STAGE_4_3_H), photo)
-        if style.shoku or style.jinja or style.kagaku:
+        if style.shoku or style.jinja:
             return center_stage_plate(self.stage_shot(number, local, length, STAGE_4_3_H), photo)
         title = self.title_amount(moment)
         if title >= 1:
@@ -4055,7 +4122,8 @@ class Scene:
                 frame = frame.copy()
                 frame.info["zu_exact"] = True
                 return frame   # 1080x1920 kiroku_zu map/figure clip: 1:1 pixel-exact, never crop edge labels
-            return view(frame, height, 1.0 + 0.05 * clamp(local, 0.0, 1.25), 0.5, 0.5)
+            return view(frame, height, 1.0 + 0.05 * clamp(local, 0.0, 1.25),
+                        *(photo.focus if style.kagaku else (0.5, 0.5)))
         if photo.clip:   # a moving picture: its frame at this moment, then the move over it; a clip shorter than
             # its place plays a little slower so that it lasts (the goods channel shows one clip a product)
             rate = min(1.0, photo.clip.length() / max(0.1, length + PHOTO_FADE))
@@ -4161,11 +4229,11 @@ class Scene:
                     j_cfg = j_list[self.index] if self.index < len(j_list) else None
                     if isinstance(j_cfg, dict) and self.shown[0] == int(j_cfg.get("pic", 0)):
                         frame = draw_jintai_callout(frame, j_cfg)
-                top_note = photo.note or (
+                top_note = "" if (style.kagaku and self.beat.value) else (photo.note or (
                     self.beat.headline if (not self.beat.value and (style.kagaku or style.yasei or style.mukashi
                                                                     or style.okane or style.shoku or style.jinja
                                                                     or style.edo or style.tabi or style.jintai)) else ""
-                )
+                ))
                 if style.uchu and top_note:   # "uchu": what the picture shows (or scene headline fallback), big at top
                     art, at = uchu_label(top_note)
                     is_opening_hook = (self.index == 0 and self.shown[0] == 0)
@@ -4635,7 +4703,7 @@ def _cached_plain_caption_layer(style_sig: tuple, keywords_key: tuple, display_k
     elif style.uchu:   # "uchu" & specialized uncovered frames: Sans for kagaku/yasei/okane/shoku/tabi/jintai, Serif for mukashi/jinja/edo
         fam = style.family if (style.kagaku or style.yasei or style.okane or style.shoku or style.tabi or style.jintai) else "Serif"
         cap_face = (mincho_font(UCHU_CAPTION) if (style.edo or style.jinja)
-                    else tabi_font(UCHU_CAPTION) if (style.tabi or style.jintai)
+                    else tabi_font(UCHU_CAPTION) if (style.kagaku or style.tabi or style.jintai)
                     else shoku_font(UCHU_CAPTION) if style.shoku else face_of(fam, UCHU_CAPTION, True))
         cap_stroke = 8 if (style.shoku or style.jinja or style.tabi or style.jintai) else (7 if (fam == "Sans" or style.edo) else 6)
         face, step, stroke, mark = cap_face, UCHU_CAPTION + 22, cap_stroke, uchu_mark()
@@ -4680,9 +4748,116 @@ def draw_mochi_text(image, text_str, size=56, age=1.0):
     image.paste(layer, (0, 1545 - height // 2), layer)
 
 
+KAGAKU_AUTO_NUM_RE = re.compile(
+    r"(?:(?:マッハ|マグニチュード|マイナス|時速|秒速)\s*[0-9０-９]+(?:[.,][0-9０-９]+)?(?:億|万|千|百)?(?:キロメートル|キロ|km/s|km|m/s|メートル|m)?"
+    r"|(?:マイナス|-|−|\+)?[0-9０-９]+(?:[.,][0-9０-９]+)?(?:億|万|千|百)?(?:秒後|分後|時間後|日後|年後|秒間|秒|分間|分|時間|日間|年間|年|km/s|km|キロメートル|キロ|m|メートル|cm|センチ|mm|ミリ|倍|度|℃|％|%|パーセント|G|g|グラム|ギガトン|メガトン|トン|hPa|気圧|光年|光日|万人|億人|人|階建て))"
+)
+
+
+@lru_cache(maxsize=96)
+def _kagaku_caption_layers(keywords_key: tuple, caption: str) -> tuple[Image.Image, Image.Image, Image.Image, list[list[float]], int]:
+    """Pre-render (backdrop_plate, pale_text, active_text, char_x_edges, box_height) for 2-tier full-bleed 'kagaku' v2.0."""
+    rows = [r for r in caption.splitlines() if r.strip()] or [""]
+    cap_size = 66
+    face = tabi_font(cap_size)
+    while cap_size > 46 and any(face.getlength(r) > 920 for r in rows):
+        cap_size -= 2
+        face = tabi_font(cap_size)
+    step = cap_size + 18
+    pad_y = 20
+    box_h = step * len(rows) + pad_y * 2 - 14
+    max_w = max((round(face.getlength(r)) for r in rows), default=200)
+    pill_w = min(1012, max(320, max_w + 88))
+
+    plate = Image.new("RGBA", (W, box_h + 28), (0, 0, 0, 0))
+    pdraw = ImageDraw.Draw(plate)
+    px0 = (W - pill_w) // 2
+    pdraw.rounded_rectangle((px0, 8, px0 + pill_w, 8 + box_h), radius=22, fill=(4, 9, 20, 174),
+                            outline=(56, 189, 248, 92), width=2)
+    plate = plate.filter(ImageFilter.GaussianBlur(0.4))
+
+    auto_nums = tuple(m.group(0) for r in rows for m in KAGAKU_AUTO_NUM_RE.finditer(r))
+    merged_kw = tuple(sorted({*keywords_key, *auto_nums}, key=len, reverse=True))
+
+    pale = Image.new("RGBA", (W, box_h + 28), (0, 0, 0, 0))
+    full = Image.new("RGBA", (W, box_h + 28), (0, 0, 0, 0))
+    d_pale = ImageDraw.Draw(pale)
+    d_full = ImageDraw.Draw(full)
+    edges_all: list[list[float]] = []
+
+    global KEYWORDS
+    saved_kw = KEYWORDS
+    KEYWORDS = merged_kw
+    try:
+        for idx, row in enumerate(rows):
+            y = 8 + pad_y + idx * step
+            x0 = W / 2 - face.getlength(row) / 2
+            char_edges = [x0]
+            acc = ""
+            for ch in row:
+                acc += ch
+                char_edges.append(x0 + face.getlength(acc))
+            edges_all.append(char_edges)
+            draw_marked_row(d_pale, y, row, face, "#cbd5e1", "#cbd5e1", 9, "#03050a")
+            draw_marked_row(d_full, y, row, face, "#ffffff", "#ffe14d", 9, "#03050a")
+    finally:
+        KEYWORDS = saved_kw
+
+    full = shadowed(full, spread=6, strength=0.72, drop=4)
+    return plate, pale, full, edges_all, box_h
+
+
+def draw_kagaku_caption(image, caption, age=1.0, span=None, marks=()):
+    """Crisp 2-tier MPLUS1p-Black HUD caption with mora-level karaoke sweep and automatic number/keyword gold highlights."""
+    plate, pale, full, edges, box_h = _kagaku_caption_layers(tuple(KEYWORDS), caption)
+    amount = ease(age / 0.14) if age < 0.14 else 1.0
+    top = KAGAKU_CAPTION_Y - (box_h + 16) // 2 + round(10 * (1.0 - amount))
+
+    p_layer = faded(plate, amount) if amount < 1.0 else plate
+    image.paste(p_layer, (0, top), p_layer)
+
+    if not span or not FX.get("text"):
+        f_layer = faded(full, amount) if amount < 1.0 else full
+        image.paste(f_layer, (0, top), f_layer)
+        return
+
+    pale_layer = faded(pale, amount) if amount < 1.0 else pale
+    image.paste(pale_layer, (0, top), pale_layer)
+
+    total_chars = sum(max(0, len(r) - 1) for r in edges)
+    if total_chars <= 0:
+        return
+    if marks:
+        done = total_chars * read_share(marks, (age + 0.06) / max(0.15, span))
+    else:
+        done = total_chars * clamp((age + 0.08) / max(0.25, span - 0.10), 0.0, 1.0)
+
+    mask = Image.new("L", full.size, 0)
+    band_step = 84
+    for r_idx, row_edges in enumerate(edges):
+        n_ch = max(0, len(row_edges) - 1)
+        y0 = 0 if r_idx == 0 else (20 + r_idx * band_step)
+        y1 = full.height if r_idx == len(edges) - 1 else (20 + (r_idx + 1) * band_step)
+        if done >= n_ch:
+            mask.paste(255, (0, y0, W, y1))
+        elif done > 0 and n_ch > 0:
+            whole = min(int(done), n_ch - 1)
+            frac = done - whole
+            x = round(row_edges[whole] + (row_edges[whole + 1] - row_edges[whole]) * frac)
+            mask.paste(255, (0, y0, max(0, x - SWEEP // 2), y1))
+            mask.paste(sweep_edge(y1 - y0), (x - SWEEP // 2, y0))
+        done -= n_ch
+    ink = ImageChops.multiply(full.getchannel("A"), mask)
+    if amount < 1.0:
+        ink = ink.point(lambda v: round(v * amount))
+    image.paste(full, (0, top), ink)
+
+
 def draw_captions(image, caption, age=1.0, span=None, marks=()):
     """`span`: how long the caption is spoken; with "fx": text it then darkens as it is read (`marks`: when the
     voice reaches which part of it, see voice.Caption)."""
+    if style.kagaku:
+        return draw_kagaku_caption(image, caption, age=age, span=span, marks=marks)
     if style.mochi:
         return draw_mochi_text(image, caption, size=58, age=age)
     if style.layout == "goods":
@@ -4891,7 +5066,39 @@ def draw_nazo_quote(image, line, age, hook):
         return draw_showa_hook(image, line)
     if style.countdown:   # a hook that is the first part of a sentence does not end on its comma
         line = line.rstrip("、")
-    center_staged = style.shoku or style.jinja or style.kagaku or style.edo
+    if style.kagaku:
+        words, size = fit(line, 790, 70, 3, smallest=48)
+        rows = words.splitlines()
+        face = tabi_font(size)
+        while size > 46 and any(face.getlength(r) > 924 for r in rows):
+            size -= 2
+            face = tabi_font(size)
+        step = size + 20
+        box_h = step * len(rows) + 32
+        max_w = max((round(face.getlength(r)) for r in rows), default=240)
+        pill_w = min(1012, max(360, max_w + 88))
+        top_y = round(KAGAKU_HOOK_Y - box_h / 2)
+        plate = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        pdraw = ImageDraw.Draw(plate)
+        px0 = (W - pill_w) // 2
+        pdraw.rounded_rectangle((px0, top_y - 6, px0 + pill_w, top_y + box_h - 6), radius=24,
+                                fill=(4, 9, 20, 186), outline=(255, 225, 77, 155), width=3)
+        image.paste(plate, (0, 0), plate)
+        layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        draw = ImageDraw.Draw(layer)
+        auto_nums = tuple(m.group(0) for r in rows for m in KAGAKU_AUTO_NUM_RE.finditer(r))
+        global KEYWORDS
+        saved_kw = KEYWORDS
+        KEYWORDS = tuple(sorted({*KEYWORDS, *auto_nums}, key=len, reverse=True))
+        try:
+            for idx, row in enumerate(rows):
+                draw_marked_row(draw, top_y + 14 + idx * step, row, face, "#ffffff", "#ffe14d", 10, "#03050a")
+        finally:
+            KEYWORDS = saved_kw
+        layer = shadowed(layer, spread=8, strength=0.82, drop=5)
+        image.paste(layer, (0, 0), layer)
+        return
+    center_staged = style.shoku or style.jinja or style.edo
     framed = style.ikimono or style.meiga or center_staged
     max_hook = 64 if center_staged else (IKIMONO_HOOK if framed else 112)
     min_hook = 48 if center_staged else 60
@@ -5317,10 +5524,40 @@ def codec_args(duration, mixed=False):
 
 HIT = ("aevalsrc=exprs='0.9*sin(2*PI*(46*t+6*(1-exp(-t/0.08))))*exp(-7*t)+0.25*(2*random(0)-1)*exp(-45*t)'"
        ":s=44100:d=0.7")   # "showa": the deep hit of a chapter card, a falling low tone and a short burst of noise
+KAGAKU_BOOM = (
+    "aevalsrc=exprs='0.62*sin(2*PI*(34*t+4.2*(1-exp(-t/0.11))))*exp(-4.2*t)"
+    "+0.20*sin(2*PI*880*t)*exp(-26*t)+0.16*(2*random(0)-1)*exp(-24*t)':s=44100:d=0.85"
+)
+KAGAKU_PING = (
+    "aevalsrc=exprs='0.34*sin(2*PI*(50*t+2.4*(1-exp(-t/0.06))))*exp(-11*t)"
+    "+0.15*(sin(2*PI*740*t)+0.6*sin(2*PI*1110*t))*exp(-34*t)+0.09*(2*random(0)-1)*exp(-38*t)':s=44100:d=0.42"
+)
 
 
-def hit_graph(hits):
+def hit_graph(hits, kagaku_cues=()):
     """The hits mixed into the voice (input 1) at the given moments: the graph's first part, ending in [voice]."""
+    if kagaku_cues:
+        booms = [m for kind, m in kagaku_cues if kind == "boom"]
+        pings = [m for kind, m in kagaku_cues if kind != "boom"]
+        graph = ""
+        delayed_tags: list[str] = []
+        if booms:
+            b_copies = "".join(f"[kb{i}]" for i in range(len(booms)))
+            graph += (f"{KAGAKU_BOOM},aformat=sample_rates=44100:channel_layouts=mono,asplit={len(booms)}{b_copies};"
+                      if len(booms) > 1 else f"{KAGAKU_BOOM},aformat=sample_rates=44100:channel_layouts=mono[kb0];")
+            for i, m in enumerate(booms):
+                graph += f"[kb{i}]adelay={max(1, round(m * 1000))}:all=1[kbd{i}];"
+                delayed_tags.append(f"[kbd{i}]")
+        if pings:
+            p_copies = "".join(f"[kp{i}]" for i in range(len(pings)))
+            graph += (f"{KAGAKU_PING},aformat=sample_rates=44100:channel_layouts=mono,asplit={len(pings)}{p_copies};"
+                      if len(pings) > 1 else f"{KAGAKU_PING},aformat=sample_rates=44100:channel_layouts=mono[kp0];")
+            for i, m in enumerate(pings):
+                graph += f"[kp{i}]adelay={max(1, round(m * 1000))}:all=1[kpd{i}];"
+                delayed_tags.append(f"[kpd{i}]")
+        graph += (f"[1:a]aformat=sample_rates=44100:channel_layouts=mono[spoken];"
+                  f"[spoken]{''.join(delayed_tags)}amix=inputs={len(delayed_tags) + 1}:duration=first:normalize=0[voice];")
+        return graph
     if not hits:
         return "[1:a]aformat=sample_rates=44100:channel_layouts=mono[voice];"
     copies = "".join(f"[h{index}]" for index in range(len(hits)))
@@ -5334,14 +5571,16 @@ def hit_graph(hits):
     return graph
 
 
-def music_args(music, duration, hits=()):
+def music_args(music, duration, hits=(), kagaku_cues=()):
     """Inputs and audio graph that lay the music (looped if short, faded in and out) under the voice (input 1).
     `hits`: the moments of the "showa" chapter cards, where a deep hit is mixed into the voice."""
     level = MUSIC_LUFS + 20 * math.log10(max(0.2, music.volume)) - 20 * math.log10(max(1.0, VOICE))
-    fade_out = max(0.0, duration - 3.0)
-    graph = (hit_graph(hits) +
+    fade_in_d = 0.25 if kagaku_cues else 2
+    fade_out = max(0.0, duration - (1.4 if kagaku_cues else 3.0))
+    fade_out_d = 1.4 if kagaku_cues else 3
+    graph = (hit_graph(hits, kagaku_cues=kagaku_cues) +
              f"[2:a]aformat=channel_layouts=mono,loudnorm=I={level:.1f}:TP=-9:LRA=11,aresample=44100,"
-             f"afade=t=in:st=0:d=2,afade=t=out:st={fade_out:.2f}:d=3,atrim=0:{duration:.2f}[music];"
+             f"afade=t=in:st=0:d={fade_in_d},afade=t=out:st={fade_out:.2f}:d={fade_out_d},atrim=0:{duration:.2f}[music];"
              f"[voice][music]amix=inputs=2:duration=first:normalize=0,{loudness()},aresample=44100[mix]")
     skip = ["-ss", f"{music.start:.2f}"] if getattr(music, "start", 0) else []
     return [*skip, "-stream_loop", "-1", "-i", music.path], ["-filter_complex", graph, "-map", "0:v", "-map", "[mix]"]
@@ -5436,7 +5675,7 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
         board.setup(release, photos)
         photos = {} if style.talk == "xpost" else photos   # "xpost" draws its pictures itself, in its card
     scenes = scenes_for(beats, release, photos, demo, intervals)
-    if (style.kiroku or style.talk == "2ch" or style.meiga) and sum(len(caption_chunks(line)) for beat in beats for line in beat.lines) == len(captions):
+    if (style.kiroku or style.talk == "2ch" or style.meiga or style.kagaku or style.shoku or style.jinja or style.edo or style.tabi or style.jintai) and sum(len(caption_chunks(line)) for beat in beats for line in beat.lines) == len(captions):
         number = 0   # the summary's cards come in with their lines: when each line starts
         for scene, beat in zip(scenes, beats):
             scene.line_starts = []
@@ -5469,7 +5708,8 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
     music = getattr(release, "music", None)
     hits = [scene.start for scene, beat in zip(scenes, beats)
             if (style.retro or style.kiroku or (style.fushi and scene.index)) and beat.value]
-    inputs, mapping = music_args(music, duration, hits) if music else ([], [])
+    kagaku_cues = ([("boom", 0.02)] + [("ping", scene.start) for scene in scenes[1:]]) if style.kagaku and scenes else ()
+    inputs, mapping = music_args(music, duration, hits, kagaku_cues=kagaku_cues) if music else ([], [])
     cmd = [
         "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
         "-f", "rawvideo", "-pixel_format", "rgb24", "-video_size", f"{W}x{H}", "-framerate", str(FPS), "-i", "-",
@@ -5630,7 +5870,7 @@ def stills(beats, release, photos, out):
                 height, line = W, KIROKU_WINDOW_LINE
             elif style.ikimono:   # in the 3:2 window
                 height, line = IKIMONO_SHOT, 1.0
-            elif style.shoku or style.jinja or style.kagaku or (style.edo and edo_photo_is_horizontal(photo)):
+            elif style.shoku or style.jinja or (style.edo and edo_photo_is_horizontal(photo)):
                 height, line = STAGE_4_3_H, 1.01
                 if photo.image.width < photo.image.height * 0.95 or photo.image.width > photo.image.height * 2.15:
                     check_photo = replace(photo, fit="contain")

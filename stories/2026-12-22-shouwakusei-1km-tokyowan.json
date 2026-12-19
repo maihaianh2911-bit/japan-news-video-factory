@@ -1,0 +1,190 @@
+{
+  "stage": "find",
+  "issue": 321,
+  "title": "もし直径1キロの小惑星が「東京湾」に落ちたら…衝突0.1秒後から日本を襲う衝撃のタイムライン",
+  "date": "2026-12-22",
+  "source": "NASA 惑星防衛局（PDCO）・インペリアル・カレッジ衝突物理モデル",
+  "style": "kagaku",
+  "kicker": "宇宙と地球の科学",
+  "keywords": [
+    "直径1キロ",
+    "東京湾",
+    "秒速20キロ",
+    "第2の太陽",
+    "クレーター",
+    "衝撃波",
+    "津波",
+    "火の雨",
+    "衝突の冬",
+    "NASA"
+  ],
+  "pace": {
+    "speed": 1.22,
+    "line_pause": 0.05,
+    "scene_pause": 0.12
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/kagaku-scifi-tension.mp3",
+    "file:stories/media/2026-12-22-shouwakusei-1km-tokyowan/shot_01.jpg",
+    "file:stories/media/2026-12-22-shouwakusei-1km-tokyowan/shot_02.jpg",
+    "file:stories/media/2026-12-22-shouwakusei-1km-tokyowan/shot_03.jpg",
+    "file:stories/media/2026-12-22-shouwakusei-1km-tokyowan/shot_04.jpg",
+    "file:stories/media/2026-12-22-shouwakusei-1km-tokyowan/shot_05.jpg",
+    "file:stories/media/2026-12-22-shouwakusei-1km-tokyowan/shot_06.jpg",
+    "file:stories/media/2026-12-22-shouwakusei-1km-tokyowan/shot_07.jpg",
+    "file:stories/media/2026-12-22-shouwakusei-1km-tokyowan/shot_08.jpg",
+    "file:stories/media/2026-12-22-shouwakusei-1km-tokyowan/shot_09.jpg",
+    "file:stories/media/2026-12-22-shouwakusei-1km-tokyowan/shot_10.jpg",
+    "file:stories/media/2026-12-22-shouwakusei-1km-tokyowan/shot_11.jpg",
+    "file:stories/media/2026-12-22-shouwakusei-1km-tokyowan/shot_12.jpg",
+    "video:nasa:DART asteroid impact",
+    "video:wiki:Double Asteroid Redirection Test",
+    "video:nasa:asteroid Bennu",
+    "video:nasa:sample return capsule reentry",
+    "video:nasa:Earth night ISS",
+    "video:nasa:Earth atmosphere ISS",
+    "video:nasa:wildfire smoke from space",
+    "video:nasa:Sun solar flare SDO"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.30
+  },
+  "scenes": [
+    {
+      "label": "東京湾へ突入",
+      "value": "東京湾へ突入",
+      "headline": "直径1キロの小惑星が秒速20キロで落下",
+      "why": "0.0s mở ngay bằng đại cảnh 9:16 thiên thạch rực lửa lao thẳng xuống Vịnh Tokyo và cầu Rainbow Bridge kèm cú giật punch-in + clip thiên thạch 4K của NASA",
+      "lines": [
+        {
+          "text": "もし直径1キロの小惑星が、突然「東京湾」に落ちたら？",
+          "say": "もしちょっけいいちキロのしょうわくせいが、とつぜんとうきょうわんにおちたら？",
+          "quote": true
+        },
+        {
+          "text": "速度は秒速20キロ、東京から大阪を25秒で飛ぶ速さです。",
+          "say": "そくどはびょうそくにじゅっキロ、とうきょうからおおさかをにじゅうごびょうでとぶはやさです。"
+        },
+        {
+          "text": "東京タワー3本分の巨岩が、海面へ一気に突き刺さります。",
+          "say": "とうきょうタワーさんぼんぶんのきょがんが、かいめんへいっきにつきささります。"
+        }
+      ]
+    },
+    {
+      "label": "衝突0.1秒後",
+      "value": "衝突 0.1秒後",
+      "headline": "第2の太陽と半径30キロの熱線",
+      "cut": "flash",
+      "why": "lóe sáng trắng vàng đúng khoảnh khắc 0.1 giây sau va chạm khi vòm chớp nhiệt Mặt Trời thứ 2 bùng lên trên Vịnh Tokyo",
+      "lines": [
+        {
+          "text": "衝突0.1秒後、東京の空に「第2の太陽」が出現します。",
+          "say": "しょうとつれいてんいちびょうご、とうきょうのそらにだいにのたいようがしゅつげんします。"
+        },
+        {
+          "text": "猛烈な熱線で、半径30キロの街路樹が一瞬で自然発火します。",
+          "say": "もうれつなねっせんで、はんけいさんじゅっキロのがいろじゅがいっしゅんでしぜんはっかします。"
+        }
+      ]
+    },
+    {
+      "label": "衝突3秒後",
+      "value": "衝突 3秒後",
+      "headline": "東京湾が蒸発し直径15キロのクレーター",
+      "cut": "hard",
+      "why": "cắt thẳng đầy uy lực sang đại cảnh nước Vịnh Tokyo bốc hơi trắng xóa lộ ra hố va chạm đường kính 15km đỏ rực",
+      "lines": [
+        {
+          "text": "3秒後、浅い東京湾の海水が丸ごと一瞬で蒸発します。",
+          "say": "さんびょうご、あさいとうきょうわんのかいすいがまるごといっしゅんでじょうはつします。"
+        },
+        {
+          "text": "海底の岩盤まで抉り取られ、直径15キロのクレーターが出現します。",
+          "say": "かいていのがんばんまでえぐりとられ、ちょっけいじゅうごキロのクレーターがしゅつげんします。"
+        }
+      ]
+    },
+    {
+      "label": "衝突15〜45秒後",
+      "value": "衝突 15〜45秒後",
+      "headline": "M7.8の激震と秒速300メートルの衝撃波",
+      "cut": "zoom",
+      "why": "phóng vụt theo tốc độ truyền sóng địa chấn M7.8 và sóng xung kích siêu thanh quét vỡ kính cao ốc trung tâm Tokyo",
+      "lines": [
+        {
+          "text": "15秒後、音が届く前にマグニチュード7.8の激震が関東を直撃。",
+          "say": "じゅうごびょうご、おとがとどくまえにマグニチュードななてんはちのげきしんがかんとうをちょくげき。"
+        },
+        {
+          "text": "45秒後には秒速300メートルの衝撃波で、都心の窓が一斉に砕け散ります。",
+          "say": "よんじゅうごびょうごにはびょうそくさんびゃくメートルのしょうげきはで、としんのまどがいっせいにくだけちります。"
+        }
+      ]
+    },
+    {
+      "label": "衝突3〜30分後",
+      "value": "衝突 3〜30分後",
+      "headline": "100メートルの津波と日本列島の火の雨",
+      "cut": "hard",
+      "why": "cắt thẳng sang bức tường sóng thần 100m tràn bờ cảng và bầu trời núi Phú Sĩ đỏ rực mưa đá nóng chảy rơi trở lại từ quỹ đạo",
+      "lines": [
+        {
+          "text": "3分後、湾から押し出された高さ100メートルの津波が沿岸を襲います。",
+          "say": "さんぷんご、わんからおしだされたたかさひゃくメートルのつなみがえんがんをおそいます。"
+        },
+        {
+          "text": "30分後には宇宙へ飛んだ岩石が戻り、日本中の空が火の雨に染まります。",
+          "say": "さんじゅっぷんごにはうちゅうへとんだがんせきがもどり、にほんじゅうのそらがひのあめにそまります。"
+        }
+      ]
+    },
+    {
+      "label": "衝突1か月後",
+      "value": "衝突 1か月後",
+      "headline": "太陽が遮られ真夏の東京に雪が降る",
+      "cut": "dip",
+      "why": "tối dần rồi mở ra khung cảnh mùa đông va chạm u ám phủ tro tuyết giữa mùa hè tại giao lộ Tokyo",
+      "lines": [
+        {
+          "text": "さらに1か月後、生き延びた人々を「衝突の冬」が襲います。",
+          "say": "さらにいっかげつご、いきのびたひとびとをしょうとつのふゆがおそいます。"
+        },
+        {
+          "text": "塵が太陽を遮り、真夏の東京でも気温が10度以上急落して雪が降ります。",
+          "say": "ちりがたいようをさえぎり、まなつのとうきょうでもきおんがじゅうどいじょうきゅうらくしてゆきがふります。"
+        }
+      ]
+    },
+    {
+      "label": "残り24時間",
+      "value": "残り 24時間",
+      "headline": "NASAの惑星防衛と太陽の死角",
+      "cut": "flash",
+      "why": "lóe sáng sang cảnh tàu DART của NASA đâm lệch quỹ đạo tiểu hành tinh và kết thúc bằng câu hỏi sinh tồn 24 giờ cuối kích thích bình luận",
+      "lines": [
+        {
+          "text": "NASAは探査機をぶつけて小惑星の軌道を変える実験に成功しました。",
+          "say": "ナサはたんさきをぶつけてしょうわくせいのきどうをかえるじっけんにせいこうしました。"
+        },
+        {
+          "text": "しかし太陽の死角から来る天体は、直前まで見つからないことがあります。",
+          "say": "しかしたいようのしかくからくるてんたいは、ちょくぜんまでみつからないことがあります。"
+        },
+        {
+          "text": "もし今夜「24時間後に東京湾へ衝突」と届いたら、どこへ逃げますか？",
+          "say": "もしこんや、にじゅうよじかんごにとうきょうわんへしょうとつととどいたら、どこへにげますか？"
+        }
+      ]
+    }
+  ]
+}

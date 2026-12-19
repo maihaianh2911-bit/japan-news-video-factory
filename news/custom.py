@@ -534,6 +534,12 @@ K1_ABSTRACT_ENDINGS = (
 )
 BAD_SAY_MORA = ("ドュ", "トュ", "テュ", "ヴュ")   # malformed foreign mora typos (e.g. エンケラドュス) that break VOICEVOX
 KAGAKU_FILLER_HOOKS = ("ご存じでしょうか", "ご存知でしょうか", "知っていますか", "ご存じですか")
+KAGAKU_V2_FROM = "2026-12-22"
+KAGAKU_BANNED_CLICHES = ("本当の悪夢はここから", "いかがでしたか", "いかがでしょうか")
+KAGAKU_DRY_PROBE_TOPICS = ("ボイジャー", "はやぶさ2", "探査機が持ち帰った", "NASAが発表した")
+KAGAKU_BANNED_MUSIC = ("bach-prelude", "satie-", "fluffing-a-duck", "owner-flute")
+KAGAKU_LEGACY_SIM_RE = re.compile(r"(?:^|/)sim_\d+\.mp4$", re.I)
+KAGAKU_JAPAN_ANCHORS = ("日本", "東京", "富士山", "太平洋", "新幹線", "列島", "渋谷", "新宿", "大阪", "沖縄", "北海道")
 CHIRI_FILLER_HOOKS = ("日本の地図をよく見ると", "地図をよく見ると", "地図を眺めていると", *KAGAKU_FILLER_HOOKS)
 URA_FUNNEL_SPAM = ("プロフ", "プロフィール", "公式LINE", "LINE登録", "無料講座", "オンラインサロン", "メルマガ", "リンクから")
 URA_BW_TRIGGERS = ("本当に怖いのは", "本当に残酷なのは", "ここからが地獄", "ここからだ", "最大の罠はここから")
@@ -592,14 +598,18 @@ def bad_kana_problems(data):
 
 
 def kagaku_problems(data):
-    """Channel 2 Option B ('style': 'kagaku') high-retention survival simulation gates (from 16/12/2026)."""
+    """Channel 2 ('style': 'kagaku') quality gates — Option B (16/12/2026) & Full-Bleed 9:16 v2.0 Overhaul (from 22/12/2026)."""
     if data.get("style") != "kagaku":
         return []
     problems = []
     scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
     if not scenes:
         return problems
+    v2 = isinstance(data.get("date"), str) and data["date"] >= KAGAKU_V2_FROM and not data.get("trial")
+    searches = data.get("searches") or []
+
     first_lines = scenes[0].get("lines") or []
+    l0_text = ""
     if first_lines:
         l0 = first_lines[0]
         l0_text = l0 if isinstance(l0, str) else (l0.get("text") or "")
@@ -608,11 +618,60 @@ def kagaku_problems(data):
         for filler in KAGAKU_FILLER_HOOKS:
             if filler in l0_text:
                 problems.append(f'scene 1, line 1: "kagaku" bans textbook museum hook phrasing {filler!r} (open directly with the shock/twist)')
+        if v2 and len(l0_text) > 46:
+            problems.append(f'scene 1, line 1: "kagaku" v2.0 hook must be <= 46 chars for 1-breath 0.0s impact (got {len(l0_text)})')
+
     fx = data.get("fx")
     if isinstance(fx, dict) and fx.get("enhance") is False:
         problems.append('"kagaku" must not set "fx.enhance": false (keep sharp high-contrast visuals)')
+
+    if v2:
+        title_txt = str(data.get("title") or "")
+        if "もし" not in (title_txt + l0_text) and any(tok in title_txt for tok in KAGAKU_DRY_PROBE_TOPICS):
+            problems.append('"kagaku" v2.0 bans dry probe/telemetry reports (Voyager/Hayabusa news); frame as a high-stakes Earth/Space survival scenario')
+        if len(scenes) < 6:
+            problems.append(f'"kagaku" v2.0 requires >= 6 timeline escalation scenes, got {len(scenes)}')
+
+        spoken_texts: list[str] = []
+        for s_idx, sc in enumerate(scenes, 1):
+            val = str(sc.get("value") or "").strip()
+            if not val:
+                problems.append(f'scene {s_idx}: "kagaku" v2.0 requires a concise top HUD timeline/impact "value" (e.g. "衝突 0.1秒後", "24時間後の東京")')
+            elif len(val) > 15 or "｜" in val:
+                problems.append(f'scene {s_idx}: "kagaku" v2.0 top HUD "value" {val!r} must be <= 15 chars with no "｜" sub-clauses (2-tier clean HUD rule)')
+            for l_idx, ln in enumerate(sc.get("lines") or [], 1):
+                txt = ln if isinstance(ln, str) else str(ln.get("text") or "")
+                spoken_texts.append(txt)
+                if len(txt) > 48:
+                    problems.append(f'scene {s_idx}, line {l_idx}: "kagaku" v2.0 requires punchy sentences <= 48 chars (got {len(txt)})')
+                for cliche in KAGAKU_BANNED_CLICHES:
+                    if cliche in txt:
+                        problems.append(f'scene {s_idx}, line {l_idx}: "kagaku" v2.0 bans overused cliché {cliche!r}')
+
+        if len(spoken_texts) < 15:
+            problems.append(f'"kagaku" v2.0 requires >= 15 fast-paced spoken lines across the timeline, got {len(spoken_texts)}')
+        if spoken_texts and not any(anchor in "".join(spoken_texts) for anchor in KAGAKU_JAPAN_ANCHORS):
+            problems.append('"kagaku" v2.0 requires anchoring the cosmic/Earth scenario directly to Japan/Tokyo (e.g. 東京, 日本, 富士山, 新幹線)')
+        if spoken_texts and spoken_texts[-1].lstrip("「『 ").startswith("ちなみに"):
+            problems.append(f'scene {len(scenes)}, last line: "kagaku" v2.0 bans mood-killing "ちなみに…" trivia endings (end on a visual/existential punch)')
+
+        for q_idx, q in enumerate(searches, 1):
+            q_str = str(q).strip()
+            if KAGAKU_LEGACY_SIM_RE.search(q_str):
+                problems.append(f'searches[{q_idx}]: "kagaku" v2.0 bans primitive OpenCV polygon/chart clip {q_str!r}; use photorealistic 9:16 visuals + real 4K NASA/Wikimedia clips')
+
+        music_cfg = data.get("music")
+        if not isinstance(music_cfg, dict) or not music_cfg.get("pick"):
+            problems.append('"kagaku" v2.0 requires dark Sci-Fi tension BGM ("music", e.g. kagaku-scifi-tension.mp3)')
+        else:
+            mm = PICK.match(str(music_cfg.get("pick") or ""))
+            if mm and int(mm[1]) <= len(searches):
+                mq = str(searches[int(mm[1]) - 1]).lower()
+                for bad_m in KAGAKU_BANNED_MUSIC:
+                    if bad_m in mq:
+                        problems.append(f'"kagaku" v2.0 bans classical/comedic BGM {bad_m!r}; use dark Sci-Fi tension BGM (e.g. kagaku-scifi-tension.mp3)')
+
     if data.get("stage") == "render":
-        searches = data.get("searches") or []
         all_picks = [p for sc in scenes for p in picks_of(sc)]
         if len(all_picks) < 16:
             problems.append(f'"kagaku" at stage "render" requires at least 16 visual cuts (~3.5s/cut max) for retention, got {len(all_picks)}')
@@ -621,14 +680,28 @@ def kagaku_problems(data):
             m = PICK.match(pick_obj.get("pick", "")) if isinstance(pick_obj, dict) else None
             if not m or int(m[1]) > len(searches):
                 return False
-            q = searches[int(m[1]) - 1].strip()
+            q = str(searches[int(m[1]) - 1]).strip()
             return q.startswith("video:") or q.endswith(".mp4")
 
-        if all_picks and not is_video_pick(all_picks[0]):
-            problems.append('scene 1, picture 1: "kagaku" Option B requires a moving .mp4 video at 0.0s (static image hook banned)')
         vid_count = sum(1 for p in all_picks if is_video_pick(p))
-        if all_picks and vid_count / len(all_picks) < 0.55:
-            problems.append(f'"kagaku" Option B requires >= 55% moving .mp4 clips (NASA + simulation clips), got {vid_count}/{len(all_picks)}')
+        if v2:
+            if vid_count < 4:
+                problems.append(f'"kagaku" v2.0 requires >= 4 real 4K/HD .mp4 clips (NASA/ESO/Wikimedia) alongside photorealistic 9:16 disaster scenes, got {vid_count}')
+            if all_picks and not is_video_pick(all_picks[0]):
+                m0 = all_picks[0].get("move") if isinstance(all_picks[0], dict) else ""
+                if m0 not in ("punch-in", "push-in", "reveal", "rise"):
+                    problems.append(f'scene 1, picture 1: "kagaku" v2.0 0.0s hook requires either a moving .mp4 clip or an active impact camera move ("punch-in"/"push-in"/"reveal"/"rise"), got {m0!r}')
+            hold_count = sum(1 for p in all_picks if isinstance(p, dict) and p.get("move") == "hold")
+            if all_picks and hold_count / len(all_picks) > 0.25:
+                problems.append(f'"kagaku" v2.0 allows at most 25% static "move": "hold" cuts, got {hold_count}/{len(all_picks)}')
+            energetic_cuts = sum(1 for sc in scenes[1:] if sc.get("cut") in ("hard", "flash", "zoom", "dip"))
+            if len(scenes) >= 4 and energetic_cuts < 3:
+                problems.append(f'"kagaku" v2.0 bans 100%-fade slideshows: require >= 3 energetic scene transitions ("hard"/"flash"/"zoom"/"dip"), got {energetic_cuts}')
+        else:
+            if all_picks and not is_video_pick(all_picks[0]):
+                problems.append('scene 1, picture 1: "kagaku" Option B requires a moving .mp4 video at 0.0s (static image hook banned)')
+            if all_picks and vid_count / len(all_picks) < 0.55:
+                problems.append(f'"kagaku" Option B requires >= 55% moving .mp4 clips (NASA + simulation clips), got {vid_count}/{len(all_picks)}')
     return problems
 
 
