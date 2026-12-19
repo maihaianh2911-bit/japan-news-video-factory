@@ -1,0 +1,258 @@
+{
+  "demo": false,
+  "duration_seconds": 65.16,
+  "release": {
+    "url": "",
+    "published": "2026-12-23",
+    "publisher": "",
+    "title": "炊きたての熱々ご飯に「納豆」をのせると栄養が消える！？生卵の白身とタレの順番で変わる本当の食べ方"
+  },
+  "photos": [
+    {
+      "page": "local:vfx:k09_01_steam_natto_hot_rice.mp4",
+      "title": "k09_01_steam_natto_hot_rice.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Selfmade_Natto.jpg",
+      "title": "Selfmade Natto.jpg",
+      "creator": "Carstor",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:k09_02_steam_rice_cooker.mp4",
+      "title": "k09_02_steam_rice_cooker.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:k09_03_kotoba_cooling_rice.mp4",
+      "title": "k09_03_kotoba_cooling_rice.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:k09_04_kotoba_raw_egg_natto.mp4",
+      "title": "k09_04_kotoba_raw_egg_natto.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:k09_05_steam_yolk_miso.mp4",
+      "title": "k09_05_steam_yolk_miso.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Miso_Soup_001.jpg",
+      "title": "Miso Soup 001.jpg",
+      "creator": "Ocdp",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:k09_06_kotoba_stir_natto.mp4",
+      "title": "k09_06_kotoba_stir_natto.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:k09_07_kotoba_pour_tare.mp4",
+      "title": "k09_07_kotoba_pour_tare.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Natto_mixed_by_Kinchan1.jpg",
+      "title": "Natto mixed by Kinchan1.jpg",
+      "creator": "Kinchan1",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:k09_08_steam_breakfast_set.mp4",
+      "title": "k09_08_steam_breakfast_set.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tamagokake-gohan.JPG",
+      "title": "Tamagokake-gohan.JPG",
+      "creator": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "fluffing-a-duck",
+    "page": "local:music:1",
+    "creator": "Local",
+    "license": "CC0"
+  },
+  "scenes": [
+    {
+      "label": "熱々ご飯の落とし穴",
+      "headline": "熱々ご飯で栄養が消える！？\n納豆の酵素は「熱」に弱い",
+      "lines": [
+        "炊きたての熱々ご飯に「納豆」をすぐのせると、一番大事な栄養が消えてしまいます。",
+        "血液をサラサラにする酵素「ナットウキナーゼ」は、実は熱にとても弱い成分です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "ナットウキナーゼは50度超で低下・70度以上でほぼ失活｜炊きたてご飯は約80度",
+      "say": [
+        "たきたてのあつあつご飯に「なっとう」をすぐのせると、いちばん大事な栄養が消えてしまいます。",
+        "血液をサラサラにする酵素「ナットウキナーゼ」は、実は熱にとても弱い成分です。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:k09_01_steam_natto_hot_rice.mp4",
+      "image_urls": [
+        "local:vfx:k09_01_steam_natto_hot_rice.mp4",
+        "https://commons.wikimedia.org/wiki/File:Selfmade_Natto.jpg"
+      ]
+    },
+    {
+      "label": "70度で壊れる酵素",
+      "headline": "炊きたてご飯は約80度\n少し冷ましてからのせるのが正解",
+      "lines": [
+        "50度を超えると働きが落ち始め、70度以上になるとほぼ壊れてしまいます。",
+        "ところが炊きたてのご飯はおよそ80度。のせた瞬間に大事な酵素が失われてしまうのです。"
+      ],
+      "visual": "photo",
+      "value": "70度以上で失活",
+      "evidence": "ご飯を少し冷ますか別皿で食べるだけでナットウキナーゼを守る",
+      "say": [
+        "ごじゅうどを超えると働きが落ち始め、ななじゅうど以上になるとほぼ壊れてしまいます。",
+        "ところが炊きたてのご飯はおよそ80度。のせた瞬間に大事な酵素が失われてしまうのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:k09_02_steam_rice_cooker.mp4",
+      "image_urls": [
+        "local:vfx:k09_02_steam_rice_cooker.mp4",
+        "local:vfx:k09_03_kotoba_cooling_rice.mp4"
+      ]
+    },
+    {
+      "label": "生卵の白身とビオチン",
+      "headline": "生の白身はビオチン吸収を阻害\n白身は温かいお味噌汁へ",
+      "lines": [
+        "さらにもう一つ、納豆に「生卵を丸ごと」割り入れる食べ方にも落とし穴があります。",
+        "生の白身に含まれる成分が、肌や髪を守る納豆の「ビオチン」と結びついて吸収を邪魔します。",
+        "生卵を合わせるなら「黄身だけ」をのせ、白身はお味噌汁へ入れるのが一番無駄のない食べ方です。"
+      ],
+      "visual": "photo",
+      "value": "卵は「黄身だけ」",
+      "evidence": "生卵白のアビジンが納豆のビオチンと結合｜加熱した味噌汁に入れれば無駄なし",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:k09_04_kotoba_raw_egg_natto.mp4",
+      "image_urls": [
+        "local:vfx:k09_04_kotoba_raw_egg_natto.mp4",
+        "local:vfx:k09_05_steam_yolk_miso.mp4",
+        "https://commons.wikimedia.org/wiki/File:Miso_Soup_001.jpg"
+      ]
+    },
+    {
+      "label": "タレは混ぜたあと",
+      "headline": "タレより先に20回混ぜて旨味倍増\n室温に10分置けば発酵も進む",
+      "lines": [
+        "またタレを入れる順番も、先にタレを入れるより「先に20回ほど混ぜてから」が正解。",
+        "先に空気を含ませて粘りを出すことで、旨味成分のアミノ酸がぐっと増えることが分かっています。",
+        "さらに冷蔵庫から出してすぐより、室温に10分ほど置くと発酵が進んで栄養価が高まります。"
+      ],
+      "visual": "photo",
+      "value": "先に20回混ぜる",
+      "evidence": "先に空気を含ませて粘りを出すとアミノ酸が増加｜タレは仕上げに入れる",
+      "say": [
+        "またタレを入れる順番も、先にタレを入れるより「先に20回ほど混ぜてから」が正解。",
+        "先に空気を含ませてねばりを出すことで、うまみせいぶんのアミノ酸がぐっと増えることが分かっています。",
+        "さらに冷蔵庫から出してすぐより、室温に10分ほど置くと発酵が進んで栄養価が高まります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:k09_06_kotoba_stir_natto.mp4",
+      "image_urls": [
+        "local:vfx:k09_06_kotoba_stir_natto.mp4",
+        "local:vfx:k09_07_kotoba_pour_tare.mp4",
+        "https://commons.wikimedia.org/wiki/File:Natto_mixed_by_Kinchan1.jpg"
+      ]
+    },
+    {
+      "label": "明日の朝からの3鉄則",
+      "headline": "少し冷ます・先に混ぜる・黄身だけ\n同じ1パックで栄養と旨味が激変",
+      "lines": [
+        "ご飯を少し冷まして、先に混ぜて、卵は黄身だけ。",
+        "同じ1パック数十円の納豆でも、明日の朝から体に入る栄養と美味しさがまるで変わります。"
+      ],
+      "visual": "photo",
+      "value": "納豆の黄金ルール",
+      "evidence": "①ご飯を少し冷ます ②タレ前に20回混ぜる ③生卵は黄身だけ（白身は味噌汁へ）",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:k09_08_steam_breakfast_set.mp4",
+      "image_urls": [
+        "local:vfx:k09_08_steam_breakfast_set.mp4",
+        "https://commons.wikimedia.org/wiki/File:Tamagokake-gohan.JPG"
+      ]
+    }
+  ]
+}

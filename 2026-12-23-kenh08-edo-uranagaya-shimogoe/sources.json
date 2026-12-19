@@ -1,0 +1,243 @@
+{
+  "demo": false,
+  "duration_seconds": 64.56,
+  "release": {
+    "url": "",
+    "published": "2026-12-23",
+    "publisher": "",
+    "title": "江戸の裏長屋で「住民がトイレへ行くほど大家が大儲け」していた裏事情…客が用を足さずに帰ると怒られた理由"
+  },
+  "photos": [
+    {
+      "page": "local:img:k08_01_ukiyoe_nagaya_landlord.jpg",
+      "title": "k08_01_ukiyoe_nagaya_landlord.jpg",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Edo_Fukagawa_3.JPG",
+      "title": "Edo Fukagawa 3.JPG",
+      "creator": "DryPot",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%94%BB%E8%A7%A3%E4%BA%94%E5%8D%81%E4%BD%99%E7%AE%87%E6%9D%A1_%E5%9B%9B%E4%B8%80%E6%9D%A1.png",
+      "title": "画解五十余箇条 四一条.png",
+      "creator": "Shōsai Ikkei",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_92.jpg",
+      "title": "Fukagawa Edo Museum on the 30th of october 2010 - 92.jpg",
+      "creator": "Lionel Allorge",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Edo-ward-edotokyohakub.jpg",
+      "title": "Edo-ward-edotokyohakub.jpg",
+      "creator": "Electroliner",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:edo_diag_01_income.mp4",
+      "title": "edo_diag_01_income.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:edo_diag_02_rank.mp4",
+      "title": "edo_diag_02_rank.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nagaya.jpg",
+      "title": "Nagaya.jpg",
+      "creator": "喜田川季荘",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_16.jpg",
+      "title": "Fukagawa Edo Museum on the 30th of october 2010 - 16.jpg",
+      "creator": "Lionel Allorge",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%A0%BD%E5%9F%B9%E4%B8%AD%E3%81%AE%E7%B7%B4%E9%A6%AC%E5%A4%A7%E6%A0%B9.jpg",
+      "title": "栽培中の練馬大根.jpg",
+      "creator": "海獺",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_90.jpg",
+      "title": "Fukagawa Edo Museum on the 30th of october 2010 - 90.jpg",
+      "creator": "Lionel Allorge",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_09.jpg",
+      "title": "Fukagawa Edo Museum on the 30th of october 2010 - 09.jpg",
+      "creator": "Lionel Allorge",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long",
+    "page": "local:music:1",
+    "creator": "Local",
+    "license": "CC0"
+  },
+  "scenes": [
+    {
+      "label": "大家の狙いは共同トイレ",
+      "headline": "住民がトイレへ行くほど大儲け\n裏長屋の格安家賃と「下肥」",
+      "lines": [
+        "江戸の長屋では、住民がトイレで用を足すだけで「大家が大儲け」していました。",
+        "狭い裏長屋の家賃は格安でしたが、大家の本当の狙いは共同トイレにたまる「下肥」です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "江戸の長屋では、住民がトイレで用を足すだけで「大家が大儲け」していました。",
+        "狭い裏長屋の家賃は格安でしたが、大家の本当の狙いは共同トイレにたまる「しもごえ」です。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:img:k08_01_ukiyoe_nagaya_landlord.jpg",
+      "image_urls": [
+        "local:img:k08_01_ukiyoe_nagaya_landlord.jpg",
+        "https://commons.wikimedia.org/wiki/File:Edo_Fukagawa_3.JPG",
+        "https://commons.wikimedia.org/wiki/File:%E7%94%BB%E8%A7%A3%E4%BA%94%E5%8D%81%E4%BD%99%E7%AE%87%E6%9D%A1_%E5%9B%9B%E4%B8%80%E6%9D%A1.png"
+      ]
+    },
+    {
+      "label": "年間50万円以上のボーナス",
+      "headline": "100万人都市の最高級肥料\nトイレ契約だけで年50万円超",
+      "lines": [
+        "化学肥料がなかった当時、100万人が暮らす江戸の排泄物は、農家が奪い合う最高級の肥料でした。",
+        "近郊の農村から買い付け人が船でやって来て、長屋のトイレを丸ごと年間契約で買い取ります。",
+        "30世帯の長屋なら、トイレの売り上げだけで現代のお金にして年間50万円以上。",
+        "なんと大家にとっては、店子の家賃よりもトイレの収入の方が大事なボーナスだったのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "化学肥料がなかった当時、ひゃくまんにんが暮らす江戸のはいせつぶつは、農家が奪い合う最高級の肥料でした。",
+        "近郊の農村から買い付け人が船でやって来て、長屋のトイレを丸ごと年間契約で買い取ります。",
+        "さんじゅっせたいの長屋なら、トイレの売り上げだけで現代のお金にしてねんかんごじゅうまんえんいじょう。",
+        "なんと大家にとっては、たなこの家賃よりもトイレの収入の方が大事なボーナスだったのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_92.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_92.jpg",
+        "https://commons.wikimedia.org/wiki/File:Edo-ward-edotokyohakub.jpg",
+        "local:vfx:edo_diag_01_income.mp4"
+      ]
+    },
+    {
+      "label": "厳格なランクと大家の怒り",
+      "headline": "武家屋敷ほど高値がつくランク\n用を足さずに帰る客は怒られた",
+      "lines": [
+        "しかも値段には厳しいランクがあり、美食が並ぶ武家屋敷や大店のものほど高値がつきました。",
+        "そのため長屋に客が遊びに来て、用を足さずに帰ろうとすると大家が本気で怒ったといいます。",
+        "「せっかくうちの飯を食ったのに、よそのトイレへ置いていくのか」というわけです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しかも値段には厳しいランクがあり、美食が並ぶぶけやしきやおおだなのものほどたかねがつきました。",
+        "そのため長屋に客が遊びに来て、用を足さずに帰ろうとすると大家が本気で怒ったといいます。",
+        "「せっかくうちの飯を食ったのに、よそのトイレへ置いていくのか」というわけです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:edo_diag_02_rank.mp4",
+      "image_urls": [
+        "local:vfx:edo_diag_02_rank.mp4",
+        "https://commons.wikimedia.org/wiki/File:Nagaya.jpg",
+        "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_16.jpg"
+      ]
+    },
+    {
+      "label": "新鮮野菜が戻る江戸の循環",
+      "headline": "採れたての大根やナスが食卓へ\n深川江戸資料館に残る長屋の路地",
+      "lines": [
+        "反対に、農家は現金だけでなく採れたての大根やナスを長屋の住民へ配って回りました。",
+        "汲み取りで街から汚物が消え、その肥料で育った新鮮な野菜が翌朝また江戸の食卓へ戻る。",
+        "東京・江東区の深川江戸資料館には、今も長屋の路地と共同トイレが実物大で再現されています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "反対に、農家は現金だけでなく採れたての大根やナスを長屋の住民へ配って回りました。",
+        "汲み取りで街から汚物が消え、その肥料で育った新鮮な野菜が翌朝また江戸の食卓へ戻る。",
+        "東京・こうとうくのふかがわえどしりょうかんには、今も長屋のろじと共同トイレが実物大で再現されています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:%E6%A0%BD%E5%9F%B9%E4%B8%AD%E3%81%AE%E7%B7%B4%E9%A6%AC%E5%A4%A7%E6%A0%B9.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:%E6%A0%BD%E5%9F%B9%E4%B8%AD%E3%81%AE%E7%B7%B4%E9%A6%AC%E5%A4%A7%E6%A0%B9.jpg",
+        "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_90.jpg",
+        "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_09.jpg"
+      ]
+    }
+  ]
+}
