@@ -1,0 +1,317 @@
+{
+  "demo": false,
+  "duration_seconds": 83.72,
+  "release": {
+    "url": "",
+    "published": "2026-12-23",
+    "publisher": "",
+    "title": "義実家の帰り道、妻の心が静かに冷めていく「夫の無神経な一言」5選"
+  },
+  "photos": [
+    {
+      "page": "local:k12:2",
+      "title": "shot_01_rain_car_hook.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:k12:3",
+      "title": "shot_02_steam_inlaw_dinner.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:k12:6",
+      "title": "shot_05_rain_wife_glance.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:k12:4",
+      "title": "shot_03_steam_kitchen_dishes.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:k12:5",
+      "title": "shot_04_kotoba_husband_tatami.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:k12:7",
+      "title": "shot_06_kotoba_mother_inlaw.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:k12:8",
+      "title": "shot_07_steam_teacups.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:k12:9",
+      "title": "shot_08_rain_car_dashboard.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:k12:10",
+      "title": "shot_09_kotoba_wife_hands.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:k12:11",
+      "title": "shot_10_kotoba_genkan.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:k12:12",
+      "title": "shot_11_rain_window_reflection.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:k12:13",
+      "title": "shot_12_kotoba_alone_room.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:k12:14",
+      "title": "shot_13_kotoba_warm_tea_car.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:k12:15",
+      "title": "shot_14_kotoba_couple_walking.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "AivisSpeech:まお",
+  "music": {
+    "title": "bach-prelude-c-warm",
+    "page": "local:1",
+    "creator": "Local",
+    "license": "CC0"
+  },
+  "scenes": [
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "義実家の帰り道、妻の心が静かに冷めていく「夫の一言」5選。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:k12:2",
+      "image_urls": [
+        "local:k12:2"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "第5位、「母さんの料理、勉強になっただろ？」",
+        "悪気なく言った瞬間、妻の本音はこうです。",
+        "「比べられるために行ったんじゃない」"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:k12:3",
+      "image_urls": [
+        "local:k12:3",
+        "local:k12:6"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "第4位、「たまには親孝行しないとね」",
+        "一日中台所で気を張っていたのは誰ですか。",
+        "「自分の親孝行を私に丸投げしないで」"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:k12:4",
+      "image_urls": [
+        "local:k12:4",
+        "local:k12:5"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "第3位、「俺は何も言われなかったけど？」",
+        "あなたが席を外した瞬間にだけ飛んでくる言葉がある。",
+        "「見てなかったくせに否定しないで」"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:k12:7",
+      "image_urls": [
+        "local:k12:7",
+        "local:k12:8"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "第2位、「母さんに悪気はないんだよ」",
+        "かばったつもりでも、妻にはこう聞こえています。",
+        "「だからお前が我慢しろってこと？」",
+        "悪気がない言葉ほど、言われた側は逃げ場がありません。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:k12:9",
+      "image_urls": [
+        "local:k12:9",
+        "local:k12:10"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "そして第1位。一番やさしい顔をして、妻を孤独にする言葉。",
+        "「嫌なら、今度から俺だけ行こうか？」",
+        "気遣いに見えて、妻の胸にはこう刺さります。",
+        "「私だけ冷たい嫁にする気？」"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:k12:11",
+      "image_urls": [
+        "local:k12:11",
+        "local:k12:12",
+        "local:k12:13"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "妻が欲しかったのは、置いていかれることではありません。",
+        "帰りの車の中で、「今日は気疲れしただろ、ありがとう」と労ってくれる一言。",
+        "味方は数じゃない。夫たった一人が隣に立つだけで、妻は救われるのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:k12:14",
+      "image_urls": [
+        "local:k12:14",
+        "local:k12:15"
+      ]
+    }
+  ]
+}
