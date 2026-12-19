@@ -1,0 +1,22 @@
+写真 / Ảnh
+- shot_01_bio_head_back_pain.mp4 — Cinema v3.0, CC0 — local:vfx:shot_01_bio_head_back_pain.mp4
+- Pill 2.jpg — JESHOOTS.com, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:Pill_2.jpg
+- shot_02_bio_bloodstream.mp4 — Cinema v3.0, CC0 — local:vfx:shot_02_bio_bloodstream.mp4
+- shot_03_bio_prostaglandin.mp4 — Cinema v3.0, CC0 — local:vfx:shot_03_bio_prostaglandin.mp4
+- shot_04_bio_switches.mp4 — Cinema v3.0, CC0 — local:vfx:shot_04_bio_switches.mp4
+- shot_05_bio_relief.mp4 — Cinema v3.0, CC0 — local:vfx:shot_05_bio_relief.mp4
+- diag_01_prostaglandin.mp4 — Cinema v3.0, CC0 — local:vfx:diag_01_prostaglandin.mp4
+- shot_06_bio_stomach_barrier.mp4 — Cinema v3.0, CC0 — local:vfx:shot_06_bio_stomach_barrier.mp4
+- shot_07_bio_acid_erosion.mp4 — Cinema v3.0, CC0 — local:vfx:shot_07_bio_acid_erosion.mp4
+- 3D Medical Animation Stomach Structure.jpg — https://www.scientificanimations.com, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:3D_Medical_Animation_Stomach_Structure.jpg
+- Abdominal pain.jpg — Robystarm07, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:Abdominal_pain.jpg
+- Sensor faucet in a hotel room.webm — Raimond Spekking, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Sensor_faucet_in_a_hotel_room.webm
+- Person holding a glass of water and medication while sitting by a laptop in a home setting.jpg — Shixart1985, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — https://commons.wikimedia.org/wiki/File:Person_holding_a_glass_of_water_and_medication_while_sitting_by_a_laptop_in_a_home_setting.jpg
+- Advil PM Liqui-Gel Caps (48609532768).jpg — Tony Webster from United States, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — https://commons.wikimedia.org/wiki/File:Advil_PM_Liqui-Gel_Caps_(48609532768).jpg
+- diag_02_stomach_guard.mp4 — Cinema v3.0, CC0 — local:vfx:diag_02_stomach_guard.mp4
+- shot_08_bio_water_shield.mp4 — Cinema v3.0, CC0 — local:vfx:shot_08_bio_water_shield.mp4
+
+音楽 / Nhạc nền
+- kagaku-scifi-tension — Local, CC0 — local:music:1
+
+VOICEVOX:青山龍星
