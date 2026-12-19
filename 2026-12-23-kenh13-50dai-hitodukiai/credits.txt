@@ -1,0 +1,18 @@
+写真 / Ảnh
+- k13_01_otona_window_dusk.mp4 — Cinema v3.0, CC0 — local:vfx:k13_01_otona_window_dusk.mp4
+- k13_02_otona_train_home.mp4 — Cinema v3.0, CC0 — local:vfx:k13_02_otona_train_home.mp4
+- k13_03_otona_phone_table.mp4 — Cinema v3.0, CC0 — local:vfx:k13_03_otona_phone_table.mp4
+- k13_04_komorebi_autumn_tree.mp4 — Cinema v3.0, CC0 — local:vfx:k13_04_komorebi_autumn_tree.mp4
+- k13_05_otona_bookshop_cafe.mp4 — Cinema v3.0, CC0 — local:vfx:k13_05_otona_bookshop_cafe.mp4
+- k13_06_otona_izakaya_blur.mp4 — Cinema v3.0, CC0 — local:vfx:k13_06_otona_izakaya_blur.mp4
+- k13_07_otona_genkan_coat.mp4 — Cinema v3.0, CC0 — local:vfx:k13_07_otona_genkan_coat.mp4
+- k13_08_komorebi_riverbank.mp4 — Cinema v3.0, CC0 — local:vfx:k13_08_komorebi_riverbank.mp4
+- k13_09_otona_friends_bench.mp4 — Cinema v3.0, CC0 — local:vfx:k13_09_otona_friends_bench.mp4
+- k13_10_steam_green_tea.mp4 — Cinema v3.0, CC0 — local:vfx:k13_10_steam_green_tea.mp4
+- k13_11_otona_tatami_lamp.mp4 — Cinema v3.0, CC0 — local:vfx:k13_11_otona_tatami_lamp.mp4
+- k13_12_steam_smile_tea.mp4 — Cinema v3.0, CC0 — local:vfx:k13_12_steam_smile_tea.mp4
+
+音楽 / Nhạc nền
+- bach-prelude-c-warm — Local, CC0 — local:music:1
+
+VOICEVOX:青山龍星

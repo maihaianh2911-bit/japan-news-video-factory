@@ -1,0 +1,251 @@
+{
+  "demo": false,
+  "duration_seconds": 64.94,
+  "release": {
+    "url": "",
+    "published": "2026-12-23",
+    "publisher": "",
+    "title": "50代を過ぎて「急に人付き合いが億劫になった」あなたへ…心理学が明かす“心が成熟した証”"
+  },
+  "photos": [
+    {
+      "page": "local:vfx:k13_01_otona_window_dusk.mp4",
+      "title": "k13_01_otona_window_dusk.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:k13_02_otona_train_home.mp4",
+      "title": "k13_02_otona_train_home.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:k13_03_otona_phone_table.mp4",
+      "title": "k13_03_otona_phone_table.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:k13_04_komorebi_autumn_tree.mp4",
+      "title": "k13_04_komorebi_autumn_tree.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:k13_05_otona_bookshop_cafe.mp4",
+      "title": "k13_05_otona_bookshop_cafe.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:k13_06_otona_izakaya_blur.mp4",
+      "title": "k13_06_otona_izakaya_blur.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:k13_07_otona_genkan_coat.mp4",
+      "title": "k13_07_otona_genkan_coat.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:k13_08_komorebi_riverbank.mp4",
+      "title": "k13_08_komorebi_riverbank.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:k13_09_otona_friends_bench.mp4",
+      "title": "k13_09_otona_friends_bench.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:k13_10_steam_green_tea.mp4",
+      "title": "k13_10_steam_green_tea.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:k13_11_otona_tatami_lamp.mp4",
+      "title": "k13_11_otona_tatami_lamp.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:k13_12_steam_smile_tea.mp4",
+      "title": "k13_12_steam_smile_tea.mp4",
+      "creator": "Cinema v3.0",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm",
+    "page": "local:music:1",
+    "creator": "Local",
+    "license": "CC0"
+  },
+  "scenes": [
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "50代を過ぎてから、「急に人付き合いが億劫になった」と感じていませんか。",
+        "昔は楽しめた飲み会や集まりなのに、帰りの電車でどっと疲れが出るようになる。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ごじゅうだいを過ぎてから、「きゅうにひとづきあいが億劫になった」と感じていませんか。",
+        "昔は楽しめた飲み会や集まりなのに、帰りの電車でどっと疲れが出るようになる。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:k13_01_otona_window_dusk.mp4",
+      "image_urls": [
+        "local:vfx:k13_01_otona_window_dusk.mp4",
+        "local:vfx:k13_02_otona_train_home.mp4"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "誘いを断るたび、「自分は冷たい人間になったのではないか」と寂しくなることもあります。",
+        "けれど心理学では、それは心が衰えたのではなく「成熟した証」だと考えます。",
+        "スタンフォード大学の研究でも、人は年齢を重ねるほど付き合う相手を自然に絞ることが分かっています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:k13_03_otona_phone_table.mp4",
+      "image_urls": [
+        "local:vfx:k13_03_otona_phone_table.mp4",
+        "local:vfx:k13_04_komorebi_autumn_tree.mp4",
+        "local:vfx:k13_05_otona_bookshop_cafe.mp4"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "若い頃は人脈を広げるために、気乗りしない愛想笑いも必要でした。",
+        "しかし残りの時間の尊さに気づいた心は、「誰にでも良い顔をする鎧」を静かに脱ぎ始めるのです。",
+        "会ったあとにモヤモヤが残る相手や、愚痴ばかりで気力を奪う関係から足が遠のくのは正常な反応。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:k13_06_otona_izakaya_blur.mp4",
+      "image_urls": [
+        "local:vfx:k13_06_otona_izakaya_blur.mp4",
+        "local:vfx:k13_07_otona_genkan_coat.mp4",
+        "local:vfx:k13_08_komorebi_riverbank.mp4"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "連絡が減っても壊れない縁だけが、これからの人生に本当に必要なご縁です。",
+        "無理に予定を埋めなくても、お気に入りの器でお茶を淹れ、静かに過ごす夜は孤独ではありません。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:k13_09_otona_friends_bench.mp4",
+      "image_urls": [
+        "local:vfx:k13_09_otona_friends_bench.mp4",
+        "local:vfx:k13_10_steam_green_tea.mp4"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "友達の数が減ったのは、あなたの暮らしから「無理」が減ったということ。",
+        "今夜は誰にも気を使わず、自分だけの穏やかな時間をゆっくり味わってくださいね。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:k13_11_otona_tatami_lamp.mp4",
+      "image_urls": [
+        "local:vfx:k13_11_otona_tatami_lamp.mp4",
+        "local:vfx:k13_12_steam_smile_tea.mp4"
+      ]
+    }
+  ]
+}
