@@ -41,6 +41,14 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
+      "page": "https://commons.wikimedia.org/wiki/File:Old_Usui_Pass_Belvedere_2016-09.jpg",
+      "title": "Old Usui Pass Belvedere 2016-09.jpg",
+      "creator": "京葉快速26",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
       "page": "https://commons.wikimedia.org/wiki/File:Route18-Usui-Pass-01.jpg",
       "title": "Route18-Usui-Pass-01.jpg",
       "creator": "Rs1421",
@@ -162,8 +170,9 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Route18-Usui-Pass-01.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Old_Usui_Pass_Belvedere_2016-09.jpg",
       "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Old_Usui_Pass_Belvedere_2016-09.jpg",
         "https://commons.wikimedia.org/wiki/File:Route18-Usui-Pass-01.jpg"
       ]
     }
