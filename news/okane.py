@@ -277,7 +277,7 @@ def _caption_layer(rows: tuple[str, ...], extra_reds: tuple[str, ...]) -> Image.
     else:
         size = 86 if max_len <= 9 else (80 if max_len <= 11 else (74 if max_len <= 13 else (66 if max_len <= 15 else 58)))
     font = font_black(size)
-    while size > 48 and any(font.getlength(r) > 1012 for r in rows):
+    while size > 46 and any(font.getlength(r) > 812 for r in rows):
         size -= 2
         font = font_black(size)
 
@@ -286,11 +286,13 @@ def _caption_layer(rows: tuple[str, ...], extra_reds: tuple[str, ...]) -> Image.
     block_h = line_step * len(rows) + 48
     layer = Image.new("RGBA", (W, block_h), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
+    max_rw = max((font.getlength(r) for r in rows), default=0.0)
+    cx_mid = 486.0 if max_rw > 740 else (W / 2.0)
 
     for r_i, row in enumerate(rows):
         segs = _tokenize_3color(row, extra_reds)
         total_w = sum(font.getlength(t) for t, _ in segs)
-        x0 = (W - total_w) / 2.0
+        x0 = max(36.0, cx_mid - total_w / 2.0)
         y_top = 20 + r_i * line_step
 
         draw.text((x0, y_top + 6), row, font=font, fill=(0, 0, 0, 225),
@@ -333,36 +335,36 @@ def _paint_hook_stack(base_rgb: Image.Image, stack_items: list[tuple[str, str]],
     max_len = max(len(t) for t, _ in stack_items)
     size = 132 if max_len <= 6 else (120 if max_len <= 7 else (108 if max_len <= 9 else 94))
     font = font_black(size)
-    while size > 60 and any(font.getlength(t) > 1010 for t, _ in stack_items):
+    while size > 56 and any(font.getlength(t) > 840 for t, _ in stack_items):
         size -= 3
         font = font_black(size)
 
     n_total = len(stack_items)
-    gap = 34
+    gap = 30
     step = size + gap
     block_h = (n_total - 1) * step + size
-    start_y = max(190, 640 - block_h // 2)
+    start_y = max(204, 620 - block_h // 2)
 
     span = base_rgb.info.get("callout_y_span")
     if span:
         cy0, cy1 = span
         if not (start_y + block_h + 28 <= cy0 or start_y >= cy1 + 28):
-            room_above = cy0 - 165
-            room_below = 1755 - cy1
+            room_above = cy0 - 196
+            room_below = 1450 - cy1
             if room_above >= room_below:
-                while size > 74 and ((n_total - 1) * (size + 24) + size) > max(260, room_above - 28):
+                while size > 64 and ((n_total - 1) * (size + 22) + size) > max(240, room_above - 24):
                     size -= 4
-                gap = 24 if size < 108 else 32
+                gap = 22 if size < 104 else 30
                 step = size + gap
                 block_h = (n_total - 1) * step + size
-                start_y = max(155, round(cy0 - 34 - block_h))
+                start_y = max(196, round(cy0 - 30 - block_h))
             else:
-                while size > 74 and ((n_total - 1) * (size + 24) + size) > max(260, room_below - 28):
+                while size > 64 and ((n_total - 1) * (size + 22) + size) > max(240, room_below - 24):
                     size -= 4
-                gap = 24 if size < 108 else 32
+                gap = 22 if size < 104 else 30
                 step = size + gap
                 block_h = (n_total - 1) * step + size
-                start_y = min(1765 - block_h, round(cy1 + 38))
+                start_y = min(1450 - block_h, round(cy1 + 32))
 
     out = base_rgb.convert("RGBA")
     for idx, (txt, col) in enumerate(stack_items):
@@ -378,7 +380,8 @@ def _paint_hook_stack(base_rgb: Image.Image, stack_items: list[tuple[str, str]],
             rh = max(2, round(row_img.height * scale))
             row_img = row_img.resize((rw, rh), Image.Resampling.BICUBIC)
         cy = start_y + idx * step + size // 2
-        px = (W - row_img.width) // 2
+        cx_mid = 488 if (cy > 820 and row_img.width > 760) else (W // 2)
+        px = max(28, min(916 - row_img.width if cy > 820 else W - row_img.width, cx_mid - row_img.width // 2))
         py = round(cy - row_img.height / 2)
         out.alpha_composite(row_img, (px, py))
     return out.convert("RGB")

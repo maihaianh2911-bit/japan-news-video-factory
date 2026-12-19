@@ -12,9 +12,12 @@ Only used when a story asks for it (`"fx": {"depth": true}`).
 from functools import lru_cache
 import os
 from pathlib import Path
+import threading
 from urllib.request import urlretrieve
 
 from PIL import Image
+
+_ORT_LOCK = threading.Lock()
 
 MODEL_URL = "https://github.com/fabio-sim/Depth-Anything-ONNX/releases/download/v2.0.0/depth_anything_v2_vits.onnx"
 SIDE = 518          # Depth Anything V2 patch grid (multiple of 14)
@@ -83,8 +86,9 @@ def depth_map(image):
     import numpy as np
     pixels = np.asarray(image.convert("RGB").resize((SIDE, SIDE), Image.Resampling.BICUBIC), dtype=np.float32) / 255
     pixels = (pixels - [0.485, 0.456, 0.406]) / [0.229, 0.224, 0.225]
-    model = session()
-    depth = model.run(None, {model.get_inputs()[0].name: pixels.transpose(2, 0, 1)[None].astype(np.float32)})[0]
+    with _ORT_LOCK:
+        model = session()
+        depth = model.run(None, {model.get_inputs()[0].name: pixels.transpose(2, 0, 1)[None].astype(np.float32)})[0]
     depth = depth.squeeze()
     low, high = np.percentile(depth, 1), np.percentile(depth, 99)
     depth = np.clip((depth - low) / max(1e-6, high - low), 0, 1).astype(np.float32)
@@ -97,7 +101,8 @@ def _extract_layers(rgb_u8, depth_f32):
     """Attempt 2-layer foreground alpha matting (`RMBG-1.4`) + occluded background `LaMa` inpainting.
     Returns `(fg_rgb, fg_alpha, bg_clean, bg_bokeh)` or `None` when single-mesh depth is more appropriate.
     """
-    rmbg = _rmbg_session()
+    with _ORT_LOCK:
+        rmbg = _rmbg_session()
     if rmbg is None:
         return None
     import cv2
@@ -105,7 +110,10 @@ def _extract_layers(rgb_u8, depth_f32):
     h, w = rgb_u8.shape[:2]
     inp = cv2.resize(rgb_u8, (1024, 1024), interpolation=cv2.INTER_LINEAR).astype(np.float32) / 255.0 - 0.5
     x = np.ascontiguousarray(inp.transpose(2, 0, 1)[None], dtype=np.float32)
-    raw = rmbg.run(None, {rmbg.get_inputs()[0].name: x})[0].squeeze()
+    with _ORT_LOCK:
+        raw = rmbg.run(None, {rmbg.get_inputs()[0].name: x})[0].squeeze()
+    if not np.isfinite(raw).all():
+        return None
     lo, hi = float(raw.min()), float(raw.max())
     if hi - lo < 0.25:
         return None
@@ -121,23 +129,28 @@ def _extract_layers(rgb_u8, depth_f32):
     k_dil = max(9, round(max(h, w) * 0.018)) | 1
     dilated = cv2.dilate(hard_mask, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k_dil, k_dil)))
 
-    lama = _lama_session()
+    with _ORT_LOCK:
+        lama = _lama_session()
     if lama is not None:
         im512 = cv2.resize(rgb_u8, (512, 512), interpolation=cv2.INTER_AREA).astype(np.float32) / 255.0
         mk512 = (cv2.resize(dilated, (512, 512), interpolation=cv2.INTER_NEAREST) > 64).astype(np.float32)
         im_masked = im512 * (1.0 - mk512[..., None])
-        pred512 = lama.run(
-            None,
-            {
-                "image": np.ascontiguousarray(im_masked.transpose(2, 0, 1)[None], dtype=np.float32),
-                "mask": np.ascontiguousarray(mk512[None, None], dtype=np.float32),
-            },
-        )[0][0].transpose(1, 2, 0)
-        # LaMa FP32 ONNX outputs directly in [0..255]
-        inp_u8 = np.clip(pred512 + 0.5, 0, 255).astype(np.uint8)
-        inp_full = cv2.resize(inp_u8, (w, h), interpolation=cv2.INTER_CUBIC)
-        soft_m = cv2.GaussianBlur((dilated > 0).astype(np.float32), (0, 0), max(3.0, k_dil * 0.35))[..., None]
-        bg_clean = np.clip(rgb_u8.astype(np.float32) * (1.0 - soft_m) + inp_full.astype(np.float32) * soft_m, 0, 255).astype(np.uint8)
+        with _ORT_LOCK:
+            pred512 = lama.run(
+                None,
+                {
+                    "image": np.ascontiguousarray(im_masked.transpose(2, 0, 1)[None], dtype=np.float32),
+                    "mask": np.ascontiguousarray(mk512[None, None], dtype=np.float32),
+                },
+            )[0][0].transpose(1, 2, 0)
+        if np.isfinite(pred512).all() and float(pred512.min()) > -64.0 and float(pred512.max()) < 384.0:
+            # LaMa FP32 ONNX outputs directly in [0..255]
+            inp_u8 = np.clip(pred512 + 0.5, 0, 255).astype(np.uint8)
+            inp_full = cv2.resize(inp_u8, (w, h), interpolation=cv2.INTER_CUBIC)
+            soft_m = cv2.GaussianBlur((dilated > 0).astype(np.float32), (0, 0), max(3.0, k_dil * 0.35))[..., None]
+            bg_clean = np.clip(rgb_u8.astype(np.float32) * (1.0 - soft_m) + inp_full.astype(np.float32) * soft_m, 0, 255).astype(np.uint8)
+        else:
+            bg_clean = cv2.inpaint(rgb_u8, dilated, inpaintRadius=7, flags=cv2.INPAINT_TELEA)
     else:
         bg_clean = cv2.inpaint(rgb_u8, dilated, inpaintRadius=7, flags=cv2.INPAINT_TELEA)
 

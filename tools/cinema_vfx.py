@@ -163,7 +163,7 @@ def infer_cinema_preset(img_path: Path, idx: int, forced: str = "auto") -> str:
         ("steam", "steam"), ("soup", "steam"), ("rice", "steam"), ("tea", "steam"), ("natto", "steam"), ("nabe", "steam"),
         ("komorebi", "komorebi"), ("showa", "komorebi"), ("jinja", "komorebi"), ("shrine", "komorebi"), ("edo", "komorebi"), ("forest", "komorebi"),
         ("bio", "bio_pulse"), ("anatomy", "bio_pulse"), ("blood", "bio_pulse"), ("stomach", "bio_pulse"), ("nerve", "bio_pulse"),
-        ("rain", "rain_glass"), ("car", "rain_glass"), ("window", "rain_glass"),
+        ("rain", "rain_glass"), ("rain_glass", "rain_glass"),
         ("ash", "ash_storm"), ("volcano", "ash_storm"), ("fuji_ash", "ash_storm"),
         ("kotoba", "handheld_breath"), ("family", "handheld_breath"), ("couple", "handheld_breath"), ("otona", "handheld_breath"),
     ):

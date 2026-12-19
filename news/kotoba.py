@@ -275,50 +275,51 @@ def _kotoba_line_color(text: str, is_yellow: bool, is_strong: bool, prev_was_ran
 
 
 def _draw_glass_pill_caption(frame: Image.Image, text: str, variant: str, fill_hex: str, age: float) -> None:
-    """Draw sleek translucent dark-glass rounded pill with C++ Skia sub-pixel Japanese typography."""
+    """Draw sleek translucent dark-glass rounded pill inside TikTok Safe-Zone (`y <= 1455`, `x <= 912`)."""
     clean = (text or "").strip()
     if not clean:
         return
     font_path = _pick_font_path("rounded" if variant == "kotoba" else "mincho")
-    max_c = 15 if variant == "kotoba" else 17
+    max_c = 14 if variant == "kotoba" else 15
     rows = _wrap_japanese(clean, max_chars=max_c, max_rows=3)
-    base_sz = 56 if variant == "kotoba" else 52
-    while base_sz > 38 and any(measure_text(r, font_path, base_sz) > 880 for r in rows):
+    base_sz = 54 if variant == "kotoba" else 50
+    while base_sz > 36 and any(measure_text(r, font_path, base_sz) > 764 for r in rows):
         base_sz -= 2
 
     rendered_rows = [
         render_japanese_line_rgba(
             r, font_path, base_sz,
             fill=fill_hex, stroke_fill="#06080c", stroke_width=4.5 if variant == "kotoba" else 4.0,
-            shadow_blur=6.0, shadow_offset=(0, 3), shadow_alpha=155, pad=14,
+            shadow_blur=6.0, shadow_offset=(0, 3), shadow_alpha=155, pad=12,
         )
         for r in rows
     ]
     max_rw = max(im.width for im in rendered_rows)
-    line_step = base_sz + 20
-    pill_w = min(984, max(420, max_rw + 68))
-    pill_h = len(rows) * line_step + 44
-    y_center = 1365 if variant == "kotoba" else (1385 if variant == "otona" else 1395)
+    line_step = base_sz + 18
+    pill_w = min(834, max(380, max_rw + 56))
+    pill_h = len(rows) * line_step + 40
+    y_center = 1326
 
     pop = ease(min(1.0, max(0.0, age / 0.16)))
-    y_shift = int(round(14 * (1.0 - pop)))
-    x0 = max(0, (W - pill_w) // 2)
-    y0 = max(0, min(H - pill_h, y_center - pill_h // 2 + y_shift))
+    y_shift = int(round(12 * (1.0 - pop)))
+    cx_mid = 486 if pill_w > 750 else (W // 2)
+    x0 = max(36, min(912 - pill_w, cx_mid - pill_w // 2))
+    y0 = max(188, min(1456 - pill_h, y_center - pill_h // 2 + y_shift))
 
     pill_box = Image.new("RGBA", (pill_w, pill_h), (0, 0, 0, 0))
     d = ImageDraw.Draw(pill_box)
-    bg_alpha = int(round((196 if variant == "kotoba" else 182) * (0.35 + 0.65 * pop)))
+    bg_alpha = int(round((198 if variant == "kotoba" else 188) * (0.35 + 0.65 * pop)))
     border_col = (
-        (255, 78, 78, int(round(130 * pop))) if fill_hex == "#ff4545"
-        else (255, 216, 77, int(round(125 * pop))) if fill_hex == "#ffd84d"
-        else (255, 255, 255, int(round(52 * pop)))
+        (255, 78, 78, int(round(135 * pop))) if fill_hex == "#ff4545"
+        else (255, 216, 77, int(round(130 * pop))) if fill_hex == "#ffd84d"
+        else (255, 255, 255, int(round(58 * pop)))
     )
-    d.rounded_rectangle((0, 0, pill_w - 1, pill_h - 1), radius=26, fill=(10, 12, 18, bg_alpha), outline=border_col, width=2)
+    d.rounded_rectangle((0, 0, pill_w - 1, pill_h - 1), radius=24, fill=(10, 12, 18, bg_alpha), outline=border_col, width=2)
 
-    cur_y = 18
+    cur_y = 16
     for im in rendered_rows:
-        rx = (pill_w - im.width) // 2
-        pill_box.alpha_composite(im, (rx, cur_y - 8))
+        rx = max(6, (pill_w - im.width) // 2)
+        pill_box.alpha_composite(im, (rx, cur_y - 6))
         cur_y += line_step
 
     patch = frame.crop((x0, y0, x0 + pill_w, y0 + pill_h)).convert("RGBA")
@@ -327,62 +328,79 @@ def _draw_glass_pill_caption(frame: Image.Image, text: str, variant: str, fill_h
 
 
 def _draw_center_hook(frame: Image.Image, text: str, age: float) -> None:
-    """0.0s `@kano_kotoba` center-screen White/Crimson/Gold hook typography (no clutter bars)."""
+    """0.0s `@kano_kotoba` center-screen White/Crimson/Gold hook typography (TikTok Safe-Zone `x <= 912`)."""
     font_path = _pick_font_path("rounded")
-    rows = _wrap_japanese((text or "").strip().rstrip("。"), max_chars=12, max_rows=3)
-    sz = 68
-    while sz > 46 and any(measure_text(r, font_path, sz) > 940 for r in rows):
+    rows = _wrap_japanese((text or "").strip().rstrip("。"), max_chars=11, max_rows=3)
+    sz = 64
+    while sz > 44 and any(measure_text(r, font_path, sz) > 790 for r in rows):
         sz -= 2
     pop = ease(min(1.0, max(0.0, age / 0.18)))
-    step = sz + 24
+    step = sz + 22
     total_h = len(rows) * step
-    y_start = 940 - total_h // 2 + int(round(18 * (1.0 - pop)))
+    y_start = 930 - total_h // 2 + int(round(16 * (1.0 - pop)))
     rgba = frame.convert("RGBA")
     for idx, r in enumerate(rows):
         col = "#ff4545" if ("「" in r or "」" in r or "冷め" in r or "NG" in r) else ("#ffd84d" if re.search(r"[0-9０-９]+選", r) else "#ffffff")
-        im = render_japanese_line_rgba(r, font_path, sz, fill=col, stroke_fill="#05070b", stroke_width=7.0, shadow_blur=12.0, shadow_alpha=210, pad=18)
-        rgba.alpha_composite(im, ((W - im.width) // 2, y_start + idx * step))
+        im = render_japanese_line_rgba(r, font_path, sz, fill=col, stroke_fill="#05070b", stroke_width=7.0, shadow_blur=12.0, shadow_alpha=210, pad=16)
+        cx_mid = 490 if im.width > 760 else (W // 2)
+        px = max(34, min(912 - im.width, cx_mid - im.width // 2))
+        rgba.alpha_composite(im, (px, y_start + idx * step))
     frame.paste(rgba.convert("RGB"))
 
 
-@lru_cache(maxsize=16)
-def _top_header_layer(variant: str, masthead: str, kicker: str, era: str) -> Image.Image:
-    """Refined top header for `otona` (literary Mincho) & `showa_cinema` (retro Shōwa badge + title); empty for `kotoba`."""
-    lay = Image.new("RGBA", (W, 440), (0, 0, 0, 0))
+@lru_cache(maxsize=24)
+def _top_header_parts(variant: str, masthead: str, kicker: str, era: str) -> tuple[Image.Image, Image.Image]:
+    """Return `(badge_layer, title_layer)` positioned strictly below TikTok's `y = 180` top tabs (`y >= 190`)."""
+    badge_lay = Image.new("RGBA", (W, 470), (0, 0, 0, 0))
+    title_lay = Image.new("RGBA", (W, 470), (0, 0, 0, 0))
     if variant == "kotoba":
-        return lay
-    d = ImageDraw.Draw(lay)
+        return badge_lay, title_lay
+    d = ImageDraw.Draw(badge_lay)
     font_path = _pick_font_path("mincho")
     if variant == "showa_cinema":
         seal = kicker or "昭和レトロ"
-        seal_im = render_japanese_line_rgba(seal, _pick_font_path("rounded"), 36, fill="#fff6db", stroke_fill="#3b160c", stroke_width=0.0, shadow_blur=0.0, pad=8)
-        bw = seal_im.width + 40
-        d.rounded_rectangle((48, 122, 48 + bw, 188), radius=12, fill=(168, 38, 24, 232), outline=(255, 220, 128, 220), width=2)
-        lay.alpha_composite(seal_im, (68, 126))
+        seal_im = render_japanese_line_rgba(seal, _pick_font_path("rounded"), 34, fill="#fff6db", stroke_fill="#3b160c", stroke_width=0.0, shadow_blur=0.0, pad=6)
+        bw = seal_im.width + 36
+        d.rounded_rectangle((46, 192, 46 + bw, 250), radius=11, fill=(168, 38, 24, 232), outline=(255, 220, 128, 220), width=2)
+        badge_lay.alpha_composite(seal_im, (64, 196))
         if era:
-            era_im = render_japanese_line_rgba(era, font_path, 34, fill="#ffe082", stroke_fill="#120b06", stroke_width=4.0, shadow_blur=6.0, pad=8)
-            lay.alpha_composite(era_im, (W - era_im.width - 44, 128))
-        if masthead:
-            rows = _wrap_japanese(masthead, max_chars=15, max_rows=2)
-            sz = 56
-            while sz > 40 and any(measure_text(r, font_path, sz) > 950 for r in rows):
-                sz -= 2
-            for idx, r in enumerate(rows):
-                im = render_japanese_line_rgba(r, font_path, sz, fill="#fff9eb" if idx == 0 else "#ffd966", stroke_fill="#140d07", stroke_width=6.0, shadow_blur=10.0, pad=14)
-                lay.alpha_composite(im, ((W - im.width) // 2, 204 + idx * (sz + 14)))
-    else:  # otona
-        if kicker:
-            k_im = render_japanese_line_rgba(kicker, font_path, 32, fill="#f3cfa4", stroke_fill="#080b12", stroke_width=3.5, shadow_blur=6.0, pad=8)
-            lay.alpha_composite(k_im, ((W - k_im.width) // 2, 134))
+            era_im = render_japanese_line_rgba(era, font_path, 32, fill="#ffe082", stroke_fill="#120b06", stroke_width=4.0, shadow_blur=6.0, pad=8)
+            badge_lay.alpha_composite(era_im, (W - era_im.width - 44, 196))
         if masthead:
             rows = _wrap_japanese(masthead, max_chars=15, max_rows=2)
             sz = 54
-            while sz > 38 and any(measure_text(r, font_path, sz) > 950 for r in rows):
+            while sz > 38 and any(measure_text(r, font_path, sz) > 940 for r in rows):
                 sz -= 2
             for idx, r in enumerate(rows):
-                im = render_japanese_line_rgba(r, font_path, sz, fill="#f8f5ef" if idx == 0 else "#f4c87a", stroke_fill="#070a10", stroke_width=5.5, shadow_blur=10.0, pad=14)
-                lay.alpha_composite(im, ((W - im.width) // 2, 192 + idx * (sz + 16)))
-    return lay
+                im = render_japanese_line_rgba(r, font_path, sz, fill="#fff9eb" if idx == 0 else "#ffd966", stroke_fill="#140d07", stroke_width=6.0, shadow_blur=10.0, pad=12)
+                title_lay.alpha_composite(im, ((W - im.width) // 2, 264 + idx * (sz + 14)))
+    else:  # otona
+        if kicker:
+            k_im = render_japanese_line_rgba(kicker, font_path, 32, fill="#f3cfa4", stroke_fill="#080b12", stroke_width=3.5, shadow_blur=6.0, pad=8)
+            badge_lay.alpha_composite(k_im, ((W - k_im.width) // 2, 194))
+        if masthead:
+            rows = _wrap_japanese(masthead, max_chars=15, max_rows=2)
+            sz = 52
+            while sz > 38 and any(measure_text(r, font_path, sz) > 940 for r in rows):
+                sz -= 2
+            for idx, r in enumerate(rows):
+                im = render_japanese_line_rgba(r, font_path, sz, fill="#f8f5ef" if idx == 0 else "#f4c87a", stroke_fill="#070a10", stroke_width=5.5, shadow_blur=10.0, pad=12)
+                title_lay.alpha_composite(im, ((W - im.width) // 2, 248 + idx * (sz + 14)))
+    return badge_lay, title_lay
+
+
+def _top_header_layer(variant: str, masthead: str, kicker: str, era: str, title_alpha: float = 1.0) -> Image.Image:
+    badge_lay, title_lay = _top_header_parts(variant, masthead, kicker, era)
+    if variant == "kotoba" or title_alpha <= 0.01:
+        return badge_lay
+    out = badge_lay.copy()
+    if title_alpha >= 0.99:
+        out.alpha_composite(title_lay)
+    else:
+        faded_t = title_lay.copy()
+        faded_t.putalpha(title_lay.getchannel("A").point(lambda v: round(v * title_alpha)))
+        out.alpha_composite(faded_t)
+    return out
 
 
 def _build_shot_timeline(beats, photos, intervals, captions):
@@ -486,9 +504,10 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
 
         frame = _grade_frame(base, variant, frame_idx)
         if variant != "kotoba":
-            hdr = _top_header_layer(variant, masthead_top, kicker_top, beat.era or "")
+            t_alpha = 1.0 if moment <= 5.2 else ease(max(0.0, 1.0 - (moment - 5.2) / 0.65))
+            hdr = _top_header_layer(variant, masthead_top, kicker_top, beat.era or "", title_alpha=t_alpha)
             rgba = frame.convert("RGBA")
-            rgba.alpha_composite(hdr)
+            rgba.alpha_composite(hdr, (0, 0))
             frame = rgba.convert("RGB")
 
         # Active caption
@@ -547,7 +566,8 @@ def stills_cinema_v3(beats, release, photos, out: Path) -> None:
             frame = _grade_frame(base, variant, global_shot * 4)
             if variant != "kotoba":
                 rgba = frame.convert("RGBA")
-                rgba.alpha_composite(_top_header_layer(variant, masthead_top, kicker_top, beat.era or ""))
+                t_alpha = 1.0 if s_idx == 0 and p_i == 0 else 0.0
+                rgba.alpha_composite(_top_header_layer(variant, masthead_top, kicker_top, beat.era or "", title_alpha=t_alpha), (0, 0))
                 frame = rgba.convert("RGB")
             l_idx = min(len(beat.lines) - 1, p_i) if beat.lines else 0
             txt = R.caption_chunks(beat.lines[l_idx])[0] if beat.lines else ""

@@ -28,12 +28,12 @@ except ImportError:
     np = None
 
 W, H, FPS = 1080, 1920, 30
-WIN_W, WIN_H = 1080, 1020
-WIN_TOP = 456
-WIN_BOT = WIN_TOP + WIN_H  # 1476
+WIN_W, WIN_H = 1080, 884
+WIN_TOP = 368
+WIN_BOT = WIN_TOP + WIN_H  # 1252
 
-TOP_TEXT_Y = 330
-BOT_TEXT_Y = 1600
+TOP_TEXT_Y = 272
+BOT_TEXT_Y = 1358
 
 ROUNDED_FONT_PATH = Path(__file__).resolve().parent.parent / "fonts" / "MPLUSRounded1c-ExtraBold.ttf"
 MOVES = ("push", "pan_right", "pull", "pan_left", "push", "pan_up", "pan_down", "pull")
@@ -105,22 +105,30 @@ def _clean_display_text(text: str) -> str:
 
 
 def _find_natural_split(flat: str) -> int:
-    """Find the most natural Japanese phrase boundary near the middle of `flat`."""
+    """Find the most natural Japanese phrase boundary near the middle of `flat` without splitting inside words."""
     n = len(flat)
     mid = n // 2
     strong_breaks = "、」』）！？〜"
-    particle_breaks = "はがをにでとのもへや"
-    compound_pairs = {"もの", "ので", "のに", "かも", "とも", "とは", "には", "では"}
+    particle_breaks = "はがをにでとのもへやて"
+    compound_pairs = {
+        "もの", "こと", "ため", "ので", "のに", "かも", "とも", "とは", "には", "では",
+        "から", "まで", "だけ", "しか", "命が", "がけ", "気が", "手前", "なが", "がら",
+        "とる", "どる", "てる", "でる", "見と", "しと", "っと",
+    }
+    compound_triples = {"命がけ", "手がけ", "心がけ", "気がか", "ながら", "見とる", "しとる"}
+    min_side = 4 if n >= 9 else 3
     for chars in (strong_breaks, particle_breaks):
         for off in range(min(8, mid)):
             for cand in (mid + off, mid - off):
-                if (3 <= cand <= n - 3
+                if (min_side <= cand <= n - min_side
                         and flat[cand] not in NO_HEAD_CHARS
                         and flat[cand - 1] in chars
-                        and flat[cand - 1:cand + 1] not in compound_pairs):
+                        and flat[cand - 1:cand + 1] not in compound_pairs
+                        and (cand < 2 or flat[cand - 2:cand + 1] not in compound_triples)
+                        and flat[max(0, cand - 1):min(n, cand + 2)] not in compound_triples):
                     return cand
-    best = mid
-    while best < n - 2 and flat[best] in NO_HEAD_CHARS:
+    best = max(min_side, min(n - min_side, mid))
+    while best < n - 2 and (flat[best] in NO_HEAD_CHARS or flat[best - 1:best + 1] in compound_pairs):
         best += 1
     return best
 
@@ -166,17 +174,18 @@ def _colorize_segments(row: str, base_colour: str, accent: bool) -> list[tuple[s
 
 
 @lru_cache(maxsize=512)
-def _text_block(rows: tuple[str, ...], colour: str, accent: bool = False) -> Image.Image:
-    """Pre-render a big, punchy 1- or 2-row MPLUSRounded1c-ExtraBold TV-Variety caption block (locked 60–74px)."""
+def _text_block(rows: tuple[str, ...], colour: str, accent: bool = False, safe_right: bool = False) -> Image.Image:
+    """Pre-render a big, punchy 1- or 2-row MPLUSRounded1c-ExtraBold TV-Variety caption block."""
     max_len = max((len(r) for r in rows), default=1)
-    size = 74 if max_len <= 9 else (70 if max_len <= 11 else (65 if max_len <= 13 else 60))
+    size = 72 if max_len <= 9 else (68 if max_len <= 11 else (62 if max_len <= 13 else 58))
+    max_w = 786 if safe_right else 936
     font = font_rounded(size)
-    while size > 52 and any(font.getlength(r) > 996 for r in rows):
+    while size > 46 and any(font.getlength(r) > max_w for r in rows):
         size -= 2
         font = font_rounded(size)
 
-    line_step = size + 18
-    block_h = line_step * len(rows) + 38
+    line_step = size + 16
+    block_h = line_step * len(rows) + 36
     ink = Image.new("RGBA", (W, block_h), (0, 0, 0, 0))
     draw = ImageDraw.Draw(ink)
     y0 = 18 + size // 2
@@ -184,7 +193,8 @@ def _text_block(rows: tuple[str, ...], colour: str, accent: bool = False) -> Ima
         cy = y0 + idx * line_step
         segs = _colorize_segments(row, colour, accent)
         total_w = sum(font.getlength(txt) for txt, _ in segs)
-        x_cur = (W - total_w) / 2.0
+        cx_mid = 486.0 if (safe_right and total_w > 730) else (W / 2.0)
+        x_cur = max(36.0, cx_mid - total_w / 2.0)
         # Pass 1: thick black outer stroke across full row so adjacent segments join seamlessly
         for txt, _ in segs:
             w_seg = font.getlength(txt)
@@ -192,7 +202,7 @@ def _text_block(rows: tuple[str, ...], colour: str, accent: bool = False) -> Ima
                       stroke_width=6, stroke_fill="#000000")
             x_cur += w_seg
         # Pass 2: crisp coloured fill on top
-        x_cur = (W - total_w) / 2.0
+        x_cur = max(36.0, cx_mid - total_w / 2.0)
         for txt, seg_col in segs:
             w_seg = font.getlength(txt)
             draw.text((x_cur, cy), txt, font=font, fill=seg_col, anchor="lm",
@@ -230,7 +240,7 @@ def _paint_yasei_texts(base_rgb: Image.Image, top_text: str, yellow_text: str, y
     if yellow_text:
         y_rows = _wrap_two_rows(yellow_text)
         if y_rows:
-            y_blk = _text_block(y_rows, "#ffe600", accent=False)
+            y_blk = _text_block(y_rows, "#ffe600", accent=False, safe_right=True)
             sc = _pop_scale(yellow_age)
             if abs(sc - 1.0) > 0.004:
                 nw, nh = max(1, round(y_blk.width * sc)), max(1, round(y_blk.height * sc))

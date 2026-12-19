@@ -2207,6 +2207,8 @@ def load_story(path, pictures=None):
                 if entry.get("clip"):   # a clip of the repository (file:…mp4, news/clips.py)
                     clip = Clip(Path(pictures) / entry["clip"], pick.get("start", 0.0))
                     image = toned(clip.at(0.0).copy(), tone)
+                    if "fit" in pick:
+                        image.info["explicit_fit"] = pick["fit"]
                     photos[index].append(Photo(image, entry["page"], entry["title"].removeprefix("File:"),
                                                entry.get("artist") or "Wikimedia Commons", entry.get("license", ""),
                                                entry.get("license_url", ""), tuple(pick.get("focus", (0.5, 0.5))),
@@ -2216,16 +2218,21 @@ def load_story(path, pictures=None):
                 if entry["file"].endswith(".mp4"):   # a clip: cut to the picture box of the frame, around its focus
                     from .render import STAGE_4_3_H, W, box_height
                     fh = box_height(release.style)
-                    if release.style == "edo" and float(entry.get("width") or 1920) >= float(entry.get("height") or 1080) * 0.95:
+                    if (release.style in ("edo", "kagaku", "jintai", "shoku", "jinja", "tabi")
+                            and pick.get("fit") != "cover"
+                            and float(entry.get("width") or 1920) > float(entry.get("height") or 1080) * 0.88):
                         fh = STAGE_4_3_H
                     footage = Footage(Path(pictures) / entry["file"], float(pick.get("start", 0.0)),
                                       float(pick.get("seconds", 6.0)) + 0.6, W, fh,
                                       tuple(pick.get("focus", (0.5, 0.5))),
                                       None if tone == "color" else lambda picture, tone=tone: toned(picture, tone))
-                    photos[index].append(Photo(footage.frame(len(footage.files) // 2), entry["page"],
+                    f_img = footage.frame(len(footage.files) // 2)
+                    if "fit" in pick:
+                        f_img.info["explicit_fit"] = pick["fit"]
+                    photos[index].append(Photo(f_img, entry["page"],
                                                entry["title"].removeprefix("File:"),
                                                entry.get("artist") or "Wikimedia Commons", entry.get("license", ""),
-                                               entry.get("license_url", ""), (0.5, 0.5), "cover", "hold", False,
+                                               entry.get("license_url", ""), (0.5, 0.5), pick.get("fit", "cover"), "hold", False,
                                                footage, role=pick.get("role", ""), line=line, note=pick.get("note", "")))
                     continue
                 with Image.open(Path(pictures) / entry["file"]) as original:
@@ -2235,6 +2242,8 @@ def load_story(path, pictures=None):
                     from .enhance import enhanced   # lit, and enlarged by the model when it is small
                     source, image = image.size, enhanced(image)
                 image = toned(image, tone)
+                if "fit" in pick:
+                    image.info["explicit_fit"] = pick["fit"]
                 photos[index].append(Photo(image, entry["page"], entry["title"].removeprefix("File:"),
                                            entry.get("artist") or "Wikimedia Commons", entry.get("license", ""),
                                            entry.get("license_url", ""), tuple(pick.get("focus", (0.5, 0.5))),

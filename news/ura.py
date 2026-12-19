@@ -37,8 +37,8 @@ MINCHO_BOLD_PATH = Path(__file__).resolve().parent.parent / "fonts" / "ShipporiM
 _RNG = np.random.default_rng(2026121505)
 _GRAIN = np.clip(np.round(_RNG.normal(0.0, 2.4, (H, W, 1))), -6, 6).astype(np.int16)
 _YS = np.arange(H, dtype=np.float32)[:, None, None]
-# Smooth Gaussian darkening band centered at y=1140 (sigma=145px, max ~26% darkening) so white Mincho pops off white shirts
-_CHEST_VIGNETTE = (1.0 - 0.26 * np.exp(-0.5 * ((_YS - 1140.0) / 145.0) ** 2)).astype(np.float32)
+# Smooth Gaussian darkening band centered at y=1140 (sigma=152px, max ~36% darkening) so white Mincho pops off suits & shirts
+_CHEST_VIGNETTE = (1.0 - 0.36 * np.exp(-0.5 * ((_YS - 1140.0) / 152.0) ** 2)).astype(np.float32)
 
 # Bit-exact uint8 lookup table for `np.round(float32(v) * _CHEST_VIGNETTE[y])` over active rows + SIMD grain planes
 _VIG_LUT = np.round(
@@ -271,10 +271,10 @@ def _render_panel_motion(source, fx: float, fy: float, move: str, u: float,
 def _layout_metrics(rows: tuple[str, ...]) -> tuple[int, int, tuple[float, ...]]:
     probe = ImageDraw.Draw(Image.new("RGBA", (16, 16)))
     max_chars = max((len(r) for r in rows), default=1)
-    size = 62 if max_chars <= 10 else (58 if max_chars <= 13 else 54)
-    while size > 48:
+    size = 60 if max_chars <= 10 else (56 if max_chars <= 13 else 52)
+    while size > 42:
         f = font_mincho(size)
-        if max(probe.textlength(r, font=f) for r in rows) <= 952:
+        if max(probe.textlength(r, font=f) for r in rows) <= 812:
             break
         size -= 2
     f = font_mincho(size)
@@ -283,30 +283,39 @@ def _layout_metrics(rows: tuple[str, ...]) -> tuple[int, int, tuple[float, ...]]
     return size, line_h, widths
 
 
+def _ura_row_cx(rw: float, max_rw: float) -> float:
+    mid = 490.0 if max_rw > 750 else (W * 0.5)
+    return max(42.0, mid - rw * 0.5)
+
+
 @lru_cache(maxsize=64)
 def _cached_ura_static_layers(rows: tuple[str, ...], mode: str) -> tuple[Image.Image | None, Image.Image]:
     """Pre-render static box_layer and full-sentence blurred+foreground composite once per sentence (`~70%` of frames)."""
     size, line_h, widths = _layout_metrics(rows)
+    max_rw = max(widths, default=0.0)
     fs = font_mincho(size)
     band_h = 380
     cy0 = (band_h // 2) - round((len(rows) - 1) * line_h * 0.5)
-    has_box = mode in ("gold_box", "red_box")
+    has_framed_box = mode in ("gold_box", "red_box")
     is_red = mode in ("red", "bw_red", "red_box")
     is_gold = mode == "gold_box"
 
-    box_layer = None
-    if has_box:
-        box_layer = Image.new("RGBA", (W, band_h), (0, 0, 0, 0))
-        db = ImageDraw.Draw(box_layer, "RGBA")
-        box_h = round(size * 1.26)
-        for idx, rw in enumerate(widths):
-            yc = cy0 + idx * line_h
-            pad_x = 24
-            x0 = round(W * 0.5 - rw * 0.5 - pad_x)
-            x1 = round(W * 0.5 + rw * 0.5 + pad_x)
-            border_col = (255, 214, 74, 155) if is_gold else (255, 52, 52, 145)
+    box_layer = Image.new("RGBA", (W, band_h), (0, 0, 0, 0))
+    db = ImageDraw.Draw(box_layer, "RGBA")
+    box_h = round(size * 1.28)
+    for idx, rw in enumerate(widths):
+        yc = cy0 + idx * line_h
+        pad_x = 22
+        rx0 = _ura_row_cx(rw, max_rw)
+        x0 = max(24, round(rx0 - pad_x))
+        x1 = min(914, round(rx0 + rw + pad_x))
+        if has_framed_box:
+            border_col = (255, 214, 74, 165) if is_gold else (255, 52, 52, 155)
             db.rounded_rectangle((x0, yc - box_h // 2, x1, yc + box_h // 2), radius=10,
-                                 fill=(8, 8, 12, 218), outline=border_col, width=2)
+                                 fill=(8, 8, 12, 224), outline=border_col, width=2)
+        else:
+            db.rounded_rectangle((x0, yc - box_h // 2, x1, yc + box_h // 2), radius=12,
+                                 fill=(7, 9, 14, 154))
 
     glow_layer = Image.new("RGBA", (W, band_h), (0, 0, 0, 0))
     fg_layer = Image.new("RGBA", (W, band_h), (0, 0, 0, 0))
@@ -314,24 +323,24 @@ def _cached_ura_static_layers(rows: tuple[str, ...], mode: str) -> tuple[Image.I
     df = ImageDraw.Draw(fg_layer, "RGBA")
     for idx, (row, rw) in enumerate(zip(rows, widths)):
         yc = cy0 + idx * line_h
-        cx = W * 0.5 - rw * 0.5
+        cx = _ura_row_cx(rw, max_rw)
         for ch in row:
             cw = df.textlength(ch, font=fs)
             if is_gold:
                 dg.text((cx, yc), ch, font=fs, fill=(255, 214, 74, 235), anchor="lm",
                         stroke_width=6, stroke_fill=(255, 200, 45, 185))
                 df.text((cx, yc), ch, font=fs, fill=(255, 253, 244, 255), anchor="lm",
-                        stroke_width=3, stroke_fill=(18, 14, 6, 240))
+                        stroke_width=4, stroke_fill=(18, 14, 6, 245))
             elif is_red:
-                dg.text((cx, yc + 2), ch, font=fs, fill=(0, 0, 0, 235), anchor="lm",
-                        stroke_width=8, stroke_fill=(0, 0, 0, 220))
-                df.text((cx, yc), ch, font=fs, fill=(255, 44, 44, 255), anchor="lm",
-                        stroke_width=4, stroke_fill=(10, 4, 4, 250))
+                dg.text((cx, yc + 2), ch, font=fs, fill=(0, 0, 0, 240), anchor="lm",
+                        stroke_width=9, stroke_fill=(0, 0, 0, 230))
+                df.text((cx, yc), ch, font=fs, fill=(255, 48, 48, 255), anchor="lm",
+                        stroke_width=5, stroke_fill=(10, 4, 4, 252))
             else:
-                dg.text((cx, yc + 2), ch, font=fs, fill=(0, 0, 0, 235), anchor="lm",
-                        stroke_width=8, stroke_fill=(0, 0, 0, 220))
+                dg.text((cx, yc + 2), ch, font=fs, fill=(0, 0, 0, 240), anchor="lm",
+                        stroke_width=9, stroke_fill=(0, 0, 0, 230))
                 df.text((cx, yc), ch, font=fs, fill=(255, 255, 255, 255), anchor="lm",
-                        stroke_width=4, stroke_fill=(10, 10, 14, 250))
+                        stroke_width=5, stroke_fill=(8, 10, 14, 252))
             cx += cw
 
     glow_blurred = glow_layer.filter(ImageFilter.GaussianBlur(radius=4.5 if is_gold else 5.5))
@@ -357,6 +366,7 @@ def _paint_ura_subtitle(frame_rgb: Image.Image, rows: tuple[str, ...], mode: str
         return out
 
     size, line_h, widths = _layout_metrics(rows)
+    max_rw = max(widths, default=0.0)
     fs = font_mincho(size)
     cy0 = (band_h // 2) - round((len(rows) - 1) * line_h * 0.5)
     is_red = mode in ("red", "bw_red", "red_box")
@@ -373,7 +383,7 @@ def _paint_ura_subtitle(frame_rgb: Image.Image, rows: tuple[str, ...], mode: str
 
     for idx, (row, rw) in enumerate(zip(rows, widths)):
         yc = cy0 + idx * line_h
-        cx = W * 0.5 - rw * 0.5
+        cx = _ura_row_cx(rw, max_rw)
         for ch in row:
             cw = df.textlength(ch, font=fs)
             alpha = clamp((revealed - g_idx) / 1.15)
@@ -384,17 +394,17 @@ def _paint_ura_subtitle(frame_rgb: Image.Image, rows: tuple[str, ...], mode: str
                     dg.text((cx, yc), ch, font=fs, fill=(255, 214, 74, int(235 * ez)), anchor="lm",
                             stroke_width=6, stroke_fill=(255, 200, 45, int(185 * ez)))
                     df.text((cx, yc), ch, font=fs, fill=(255, 253, 244, a255), anchor="lm",
-                            stroke_width=3, stroke_fill=(18, 14, 6, int(240 * ez)))
+                            stroke_width=4, stroke_fill=(18, 14, 6, int(245 * ez)))
                 elif is_red:
-                    dg.text((cx, yc + 2), ch, font=fs, fill=(0, 0, 0, int(235 * ez)), anchor="lm",
-                            stroke_width=8, stroke_fill=(0, 0, 0, int(220 * ez)))
-                    df.text((cx, yc), ch, font=fs, fill=(255, 44, 44, a255), anchor="lm",
-                            stroke_width=4, stroke_fill=(10, 4, 4, int(250 * ez)))
+                    dg.text((cx, yc + 2), ch, font=fs, fill=(0, 0, 0, int(240 * ez)), anchor="lm",
+                            stroke_width=9, stroke_fill=(0, 0, 0, int(230 * ez)))
+                    df.text((cx, yc), ch, font=fs, fill=(255, 48, 48, a255), anchor="lm",
+                            stroke_width=5, stroke_fill=(10, 4, 4, int(252 * ez)))
                 else:
-                    dg.text((cx, yc + 2), ch, font=fs, fill=(0, 0, 0, int(235 * ez)), anchor="lm",
-                            stroke_width=8, stroke_fill=(0, 0, 0, int(220 * ez)))
+                    dg.text((cx, yc + 2), ch, font=fs, fill=(0, 0, 0, int(240 * ez)), anchor="lm",
+                            stroke_width=9, stroke_fill=(0, 0, 0, int(230 * ez)))
                     df.text((cx, yc), ch, font=fs, fill=(255, 255, 255, a255), anchor="lm",
-                            stroke_width=4, stroke_fill=(10, 10, 14, int(250 * ez)))
+                            stroke_width=5, stroke_fill=(8, 10, 14, int(252 * ez)))
             cx += cw
             g_idx += 1
 

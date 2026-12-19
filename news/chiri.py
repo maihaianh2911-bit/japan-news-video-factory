@@ -713,11 +713,14 @@ def _headline_char_colors(row: str, row_idx: int, keywords: tuple) -> list[tuple
 
 @lru_cache(maxsize=8)
 def _top_header_layer(kicker: str, masthead: str, keywords: tuple = ()) -> Image.Image:
-    """Giant 2-row ultra-bold Japanese TV-variety headline with exact OpenType kerning & `anchor='ls'` baseline lock."""
+    """Giant 2-row ultra-bold Japanese TV-variety headline positioned below TikTok's `y = 180` top tabs."""
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer, "RGBA")
-    for y in range(348):
-        a = int(204 * (1.0 - y / 348.0) ** 1.42)
+    for y in range(440):
+        if y < 190:
+            a = 208
+        else:
+            a = int(208 * (1.0 - (y - 190) / 250.0) ** 1.38)
         d.line((0, y, W, y), fill=(4, 10, 22, a))
 
     rows = [r.strip() for r in (masthead or "").splitlines() if r.strip()]
@@ -730,11 +733,11 @@ def _top_header_layer(kicker: str, masthead: str, keywords: tuple = ()) -> Image
     rows = rows[:2]
 
     for idx, row in enumerate(rows):
-        size = 76 if idx == 0 else 74
-        while size > 44 and d.textlength(row, font=font_bold(size)) > 996:
+        size = 70 if idx == 0 else 68
+        while size > 42 and d.textlength(row, font=font_bold(size)) > 968:
             size -= 2
         f = font_bold(size)
-        y_center = 114 if len(rows) == 2 and idx == 0 else (210 if len(rows) == 2 else 164)
+        y_center = 228 if len(rows) == 2 and idx == 0 else (310 if len(rows) == 2 else 252)
         y_base = y_center + round(size * 0.36)
         char_cols = _headline_char_colors(row, idx, keywords)
         row_w = d.textlength(row, font=f)
@@ -781,7 +784,7 @@ def draw_scene_turn_ribbon(frame: Image.Image, tag_text: str, headline_text: str
     pad_x = 28
     half_w = tw / 2.0 + pad_x
     half_h = max(28, round(size * 0.78))
-    cy = 302 - round((1.0 - pop) * 10)
+    cy = 390 - round((1.0 - pop) * 10)
     cx = W / 2.0
     a_mul = pop
 
@@ -813,30 +816,32 @@ def draw_scene_turn_ribbon(frame: Image.Image, tag_text: str, headline_text: str
 def _bottom_shade() -> Image.Image:
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer, "RGBA")
-    for y in range(1305, H):
-        share = (y - 1305) / (H - 1305)
-        a = int(212 * (share ** 1.15))
+    for y in range(1225, H):
+        share = (y - 1225) / (H - 1225)
+        a = int(218 * (share ** 1.12))
         d.line((0, y, W, y), fill=(4, 10, 20, a))
     return layer
 
 
 def draw_caption_and_credit(frame: Image.Image, text: str, keywords: tuple, credit: str,
                             reveal_share: float = 1.0) -> Image.Image:
-    """Large unboxed TV-broadcast Gothic Bold bottom subtitle with `kinsoku`, `anchor='ls'` & 2-pass clean strokes."""
+    """Large TV-broadcast Gothic Bold bottom subtitle inside TikTok Safe-Zone (`y <= 1465`, `x <= 912`) with karaoke sweep."""
     frame = Image.alpha_composite(frame, _bottom_shade())
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer, "RGBA")
     wrapped = _wrap_caption(text)
     if wrapped:
-        size = 54
-        while size > 38 and max(d.textlength(ln, font=font_bold(size)) for ln in wrapped) > 984:
+        size = 52
+        while size > 36 and max(d.textlength(ln, font=font_bold(size)) for ln in wrapped) > 784:
             size -= 2
         fc = font_bold(size)
-        line_h = round(size * 1.44)
-        base_y = 1485 - (len(wrapped) - 1) * (line_h // 2)
+        line_h = round(size * 1.40)
+        base_y = min(1352 - (len(wrapped) - 1) * (line_h // 2), 1432 - (len(wrapped) - 1) * line_h)
         total_chars = max(1, sum(len(ln) for ln in wrapped))
         revealed = clamp(reveal_share) * total_chars
         g_idx = 0
+        max_lw = max(d.textlength(ln, font=fc) for ln in wrapped)
+        cx_mid = 484.0 if max_lw > 730 else (W / 2.0)
 
         for idx, ln in enumerate(wrapped):
             y_center = base_y + idx * line_h
@@ -853,38 +858,43 @@ def draw_caption_and_credit(frame: Image.Image, text: str, keywords: tuple, cred
                     for k in range(found, found + len(kw)):
                         hl_mask[k] = 1
                     pos = found + len(kw)
-            for m in re.finditer(r"\d+[.,]?\d*(?:分|秒|時間|つ|本|ミリ|キロ|km|m|%|％|倍|県|国|人|年)?", ln):
+            for m in re.finditer(r"\d+[.,]?\d*(?:分|秒|時間|つ|本|ミリ|センチ|キロ|km|m|%|％|倍|県|国|人|年)?", ln):
                 for k in range(m.start(), m.end()):
                     hl_mask[k] = 1
 
             line_w = d.textlength(ln, font=fc)
-            x0 = (W - line_w) / 2.0
+            x0 = max(36.0, cx_mid - line_w / 2.0)
             glyphs = []
             for i, (ch, hl) in enumerate(zip(ln, hl_mask)):
                 alpha = 1.0 if reveal_share >= 0.999 else clamp((revealed - (g_idx + i)) / 1.2)
-                if alpha > 0.01:
-                    ez = ease_in_out(alpha)
-                    dy = round(4.0 * (1.0 - ez))
-                    xi = x0 + d.textlength(ln[:i], font=fc)
-                    glyphs.append((xi, y_base + dy, ch, hl, ez))
+                ez = ease_in_out(alpha)
+                xi = x0 + d.textlength(ln[:i], font=fc)
+                glyphs.append((xi, y_base, ch, hl, ez))
             g_idx += len(ln)
 
-            # Pass 1: drop shadow + thick dark outline for all visible glyphs (never bites into adjacent glyph faces)
-            for xi, yb, ch, _, ez in glyphs:
-                d.text((xi, yb + 4), ch, font=fc, fill=(0, 0, 0, int(195 * ez)), anchor="ls",
-                       stroke_width=11, stroke_fill=(0, 0, 0, int(195 * ez)))
-                d.text((xi, yb), ch, font=fc, fill=(8, 12, 22, int(248 * ez)), anchor="ls",
-                       stroke_width=8, stroke_fill=(8, 12, 22, int(248 * ez)))
+            # Pass 1: full-phrase drop shadow + thick dark outline from frame 0 (zero half-typed floating words)
+            for xi, yb, ch, _, _ in glyphs:
+                d.text((xi, yb + 4), ch, font=fc, fill=(0, 0, 0, 198), anchor="ls",
+                       stroke_width=11, stroke_fill=(0, 0, 0, 198))
+                d.text((xi, yb), ch, font=fc, fill=(8, 12, 22, 248), anchor="ls",
+                       stroke_width=8, stroke_fill=(8, 12, 22, 248))
 
-            # Pass 2: crisp foreground glyph fill on exact baseline
+            # Pass 2: karaoke sweep from soft pale slate-white to bright white / electric yellow
             for xi, yb, ch, hl, ez in glyphs:
-                fg = (255, 230, 24, int(255 * ez)) if hl else (255, 255, 255, int(255 * ez))
-                d.text((xi, yb), ch, font=fc, fill=fg, anchor="ls")
+                if hl:
+                    r_c = round(192 + (255 - 192) * ez)
+                    g_c = round(202 + (230 - 202) * ez)
+                    b_c = round(218 + (24 - 218) * ez)
+                else:
+                    r_c = round(188 + (255 - 188) * ez)
+                    g_c = round(200 + (255 - 200) * ez)
+                    b_c = round(218 + (255 - 218) * ez)
+                d.text((xi, yb), ch, font=fc, fill=(r_c, g_c, b_c, 255), anchor="ls")
 
     if credit:
-        fcr = font_bold(22)
-        d.text((38, 1670), credit, font=fcr, fill=(230, 236, 245, 185), anchor="ls",
-               stroke_width=3, stroke_fill=(0, 0, 0, 210))
+        fcr = font_bold(20)
+        d.text((40, 1466), credit, font=fcr, fill=(224, 232, 244, 175), anchor="ls",
+               stroke_width=3, stroke_fill=(0, 0, 0, 205))
     return Image.alpha_composite(frame, layer)
 
 
@@ -918,11 +928,11 @@ def _render_inset_photo_card(base_map: Image.Image, photo, progress: float, pop_
 
     ar = src.width / max(1.0, float(src.height))
     if ar >= 1.08:
-        base_cw, base_ch = 984, min(720, max(560, round(984 / min(ar, 1.76))))
-        cy = 815
+        base_cw, base_ch = 1004, min(776, max(624, round(1004 / min(ar, 1.60))))
+        cy = 842
     else:
-        base_cw, base_ch = 780, 830
-        cy = 820
+        base_cw, base_ch = 812, 816
+        cy = 842
 
     pop_scale = 0.94 + 0.06 * ease_out_cubic(clamp(pop_alpha))
     cw = max(120, round(base_cw * pop_scale))
@@ -959,7 +969,7 @@ def _render_inset_photo_card(base_map: Image.Image, photo, progress: float, pop_
 
     note = getattr(photo, "note", "")
     if note:
-        comp = draw_map_badge(comp, (W / 2, min(1275, y0 + ch + 18)), note, (255, 214, 50), size=35, alpha_mul=a_i)
+        comp = draw_map_badge(comp, (W / 2, min(1258, y0 + ch + 14)), note, (255, 214, 50), size=34, alpha_mul=a_i)
     return comp
 
 
