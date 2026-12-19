@@ -26,17 +26,24 @@ from news.depth import Parallax  # noqa: E402
 from news.render import _has_nvenc  # noqa: E402
 
 W, H, FPS = 1080, 1920, 30
-DEFAULT_FFMPEG_DIR = Path(r"C:\Users\Administrator\.gemini\antigravity\scratch\tools\ffmpeg")
+DEFAULT_FFMPEG_DIRS = (
+    Path.home() / ".cache" / "news-tools" / "ffmpeg",
+    REPO / ".local_tools" / "ffmpeg",
+    Path.home() / ".gemini" / "antigravity" / "scratch" / "tools" / "ffmpeg",
+    Path(r"C:\Users\Administrator\.gemini\antigravity\scratch\tools\ffmpeg"),
+)
 
 
 def ensure_ffmpeg() -> str:
     found = shutil.which("ffmpeg")
     if found:
         return found
-    cand = DEFAULT_FFMPEG_DIR / ("ffmpeg.exe" if os.name == "nt" else "ffmpeg")
-    if cand.exists():
-        os.environ["PATH"] = f"{DEFAULT_FFMPEG_DIR}{os.pathsep}{os.environ.get('PATH', '')}"
-        return str(cand)
+    exe_name = "ffmpeg.exe" if os.name == "nt" else "ffmpeg"
+    for d in DEFAULT_FFMPEG_DIRS:
+        cand = d / exe_name
+        if cand.exists():
+            os.environ["PATH"] = f"{d}{os.pathsep}{os.environ.get('PATH', '')}"
+            return str(cand)
     sys.exit("error: ffmpeg not found on PATH.")
 
 

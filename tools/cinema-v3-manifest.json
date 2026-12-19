@@ -1,0 +1,71 @@
+{
+  "release_tag": "cinema-v3-assets",
+  "repo": "maihaianh2911-bit/japan-news-video-factory",
+  "version": "3.0.0",
+  "assets": [
+    {
+      "asset": "onnx-models-v3.zip",
+      "target_slot": "cache_news_models",
+      "size_bytes": 746024776,
+      "sha256": "f4f1fa6375838822b118ea5dc34c74c99243a0627fe0e4533f2605f9ec725a83",
+      "file_count": 5,
+      "sentinel": "codeformer.onnx"
+    },
+    {
+      "asset": "onnx-depth-v3.zip",
+      "target_slot": "cache_news_depth",
+      "size_bytes": 92129504,
+      "sha256": "4a6609dd3434f0bea72558476e338338bd10ad76b7f73a95faf403523ac0cf9c",
+      "file_count": 1,
+      "sentinel": "depth_anything_v2_vits.onnx"
+    },
+    {
+      "asset": "ffmpeg-8.0-win64.zip",
+      "target_slot": "tools_ffmpeg",
+      "size_bytes": 113517273,
+      "sha256": "05df5bee809a8815e8695863b238ad2dedb291ea3a7fa1c22fecf431333098ef",
+      "file_count": 8,
+      "sentinel": "bootmgr"
+    },
+    {
+      "asset": "aivisspeech-1.3.1-win64.zip",
+      "target_slot": "tools_aivisspeech",
+      "size_bytes": 344247706,
+      "sha256": "2fe5ae09e908fc90aba3c463709d3771a0a775bac33b1c88d75667cd0de5f677",
+      "file_count": 4196,
+      "sentinel": "Windows-x64/engine_internal/_asyncio.pyd"
+    },
+    {
+      "asset": "aivisspeech-voices-appdata-part1.zip",
+      "target_slot": "appdata_aivisspeech",
+      "size_bytes": 1230454864,
+      "sha256": "adaad05d0ada4a7a1764274ecbe49b2d9eee5f8d88e0ea6f330648c941af7aac",
+      "file_count": 16,
+      "sentinel": "aivm_infos_cache.json"
+    },
+    {
+      "asset": "aivisspeech-voices-appdata-part2.zip",
+      "target_slot": "appdata_aivisspeech",
+      "size_bytes": 734967107,
+      "sha256": "49fa9a794901cac0ddd3a88da7e8edbdaf1fbe80fe462a46a26a824a6c43efe8",
+      "file_count": 12,
+      "sentinel": "BertModelCaches/models--tsukumijima--tsqyomi-models/blobs/602e630d3368fe905ace80022f235b21ca1461fcad28dfe40d073a19cfade22f"
+    },
+    {
+      "asset": "voicevox-0.26.1-directml-win64-part1.zip",
+      "target_slot": "tools_voicevox",
+      "size_bytes": 1168030478,
+      "sha256": "42b479b0f6f2302c36c6de3ac389905956e6e9b135e2b4a3fbf292500f10596d",
+      "file_count": 199,
+      "sentinel": "windows-directml/DirectML.dll"
+    },
+    {
+      "asset": "voicevox-0.26.1-directml-win64-part2.zip",
+      "target_slot": "tools_voicevox",
+      "size_bytes": 859166860,
+      "sha256": "b200d9a0aa76cc062a515483b9dffac7512b8dce64e4b3517c59da0e3b771698",
+      "file_count": 1059,
+      "sentinel": "windows-directml/model/25.vvm"
+    }
+  ]
+}

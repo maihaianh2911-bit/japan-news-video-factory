@@ -1,5 +1,12 @@
 # japan-news-video-factory — Production Specs
 
+## Khôi Phục Trọn Bộ Môi Trường GPU Máy Mới Trong 1 Lệnh (`python tools/setup_local.py`)
+Khi chuyển sang máy tính mới (bất kể tên tài khoản Windows là gì), chỉ cần chạy duy nhất **1 lệnh**:
+```bash
+python tools/setup_local.py
+```
+Script sẽ tự động cài đủ thư viện Python + `skia-python` + tự nhận diện card NVIDIA để cài `onnxruntime-gpu[cuda,cudnn]`, tải toàn bộ **6 model AI ONNX Nhóm 1** (`RMBG-1.4`, `LaMa`, `CodeFormer`, `RIFE v4.9`, `Depth-Anything-V2`) + **`AivisSpeech-Engine 1.3.1` kèm gói giọng `まお`/`コハク` Nhóm 2** + **`VOICEVOX 0.26.1` GPU (`青山龍星`)** + **`FFmpeg 8.0`** từ **GitHub Release `cinema-v3-assets` của chính repo này** (đối chiếu `SHA-256` trong `tools/cinema-v3-manifest.json`), tải đủ 4 font chữ Nhật và kiểm tra `100% READY` (chỉ kiểm tra nhanh: `python tools/setup_local.py --check`).
+
 ## 19/12/2026: Đại Tu Toàn Diện `Cinema Visual Engine v3.0` + Quy Hoạch Chủ Đề Mới & Kịch Bản Bản Xứ `脱AI・放送台本` Cho Đủ 14/14 Kênh
 Từ ngày **19/12/2026** (ưu tiên cao nhất, thắng mọi dòng lịch sử cũ bên dưới):
 - **Kiến trúc Kịch bản Linh Hoạt & Chống Mùi Dịch AI (`脱AI・放送台本`)**:

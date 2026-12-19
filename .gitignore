@@ -1,6 +1,9 @@
 __pycache__/
 .venv/
 .cache/
+.local_tools/
+models/
+release_bundles/
 dist/
 dist_local/
 fonts/

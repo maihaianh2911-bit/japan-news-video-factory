@@ -28,17 +28,26 @@ sys.path.insert(0, str(REPO))
 
 VOICEVOX_URL = os.environ.get("VOICEVOX_URL", "http://127.0.0.1:50021")
 DEFAULT_VV_CANDIDATES = (
+    Path.home() / ".cache" / "news-tools" / "voicevox" / "windows-directml" / "run.exe",
+    REPO / ".local_tools" / "voicevox" / "windows-directml" / "run.exe",
+    Path.home() / ".gemini" / "antigravity" / "scratch" / "tools" / "voicevox" / "windows-directml" / "run.exe",
+    Path.home() / ".gemini" / "antigravity" / "scratch" / "tools" / "voicevox" / "windows-nvidia" / "run.exe",
+    Path.home() / ".gemini" / "antigravity" / "scratch" / "tools" / "voicevox" / "windows-cpu" / "run.exe",
     Path(r"C:\Users\Administrator\.gemini\antigravity\scratch\tools\voicevox\windows-directml\run.exe"),
-    Path(r"C:\Users\Administrator\.gemini\antigravity\scratch\tools\voicevox\windows-nvidia\run.exe"),
-    Path(r"C:\Users\Administrator\.gemini\antigravity\scratch\tools\voicevox\windows-cpu\run.exe"),
     Path.home() / ".cache" / "voicevox-0.26.1" / "linux-cpu-x64" / "run",
 )
 AIVIS_URL = os.environ.get("AIVIS_URL", "http://127.0.0.1:10101")
 DEFAULT_AIVIS_CANDIDATES = (
+    Path.home() / ".cache" / "news-tools" / "aivisspeech" / "Windows-x64" / "run.exe",
+    REPO / ".local_tools" / "aivisspeech" / "Windows-x64" / "run.exe",
+    Path.home() / ".gemini" / "antigravity" / "scratch" / "tools" / "aivisspeech" / "Windows-x64" / "run.exe",
     Path(r"C:\Users\Administrator\.gemini\antigravity\scratch\tools\aivisspeech\Windows-x64\run.exe"),
     Path.home() / ".cache" / "aivisspeech" / "Linux-x64" / "run",
 )
 DEFAULT_FFMPEG_DIRS = (
+    Path.home() / ".cache" / "news-tools" / "ffmpeg",
+    REPO / ".local_tools" / "ffmpeg",
+    Path.home() / ".gemini" / "antigravity" / "scratch" / "tools" / "ffmpeg",
     Path(r"C:\Users\Administrator\.gemini\antigravity\scratch\tools\ffmpeg"),
 )
 
