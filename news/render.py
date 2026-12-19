@@ -5720,40 +5720,10 @@ def codec_args(duration, mixed=False):
 
 HIT = ("aevalsrc=exprs='0.9*sin(2*PI*(46*t+6*(1-exp(-t/0.08))))*exp(-7*t)+0.25*(2*random(0)-1)*exp(-45*t)'"
        ":s=44100:d=0.7")   # "showa": the deep hit of a chapter card, a falling low tone and a short burst of noise
-KAGAKU_BOOM = (
-    "aevalsrc=exprs='0.62*sin(2*PI*(34*t+4.2*(1-exp(-t/0.11))))*exp(-4.2*t)"
-    "+0.20*sin(2*PI*880*t)*exp(-26*t)+0.16*(2*random(0)-1)*exp(-24*t)':s=44100:d=0.85"
-)
-KAGAKU_PING = (
-    "aevalsrc=exprs='0.34*sin(2*PI*(50*t+2.4*(1-exp(-t/0.06))))*exp(-11*t)"
-    "+0.15*(sin(2*PI*740*t)+0.6*sin(2*PI*1110*t))*exp(-34*t)+0.09*(2*random(0)-1)*exp(-38*t)':s=44100:d=0.42"
-)
 
 
-def hit_graph(hits, kagaku_cues=()):
+def hit_graph(hits):
     """The hits mixed into the voice (input 1) at the given moments: the graph's first part, ending in [voice]."""
-    if kagaku_cues:
-        booms = [m for kind, m in kagaku_cues if kind == "boom"]
-        pings = [m for kind, m in kagaku_cues if kind != "boom"]
-        graph = ""
-        delayed_tags: list[str] = []
-        if booms:
-            b_copies = "".join(f"[kb{i}]" for i in range(len(booms)))
-            graph += (f"{KAGAKU_BOOM},aformat=sample_rates=44100:channel_layouts=mono,asplit={len(booms)}{b_copies};"
-                      if len(booms) > 1 else f"{KAGAKU_BOOM},aformat=sample_rates=44100:channel_layouts=mono[kb0];")
-            for i, m in enumerate(booms):
-                graph += f"[kb{i}]adelay={max(1, round(m * 1000))}:all=1[kbd{i}];"
-                delayed_tags.append(f"[kbd{i}]")
-        if pings:
-            p_copies = "".join(f"[kp{i}]" for i in range(len(pings)))
-            graph += (f"{KAGAKU_PING},aformat=sample_rates=44100:channel_layouts=mono,asplit={len(pings)}{p_copies};"
-                      if len(pings) > 1 else f"{KAGAKU_PING},aformat=sample_rates=44100:channel_layouts=mono[kp0];")
-            for i, m in enumerate(pings):
-                graph += f"[kp{i}]adelay={max(1, round(m * 1000))}:all=1[kpd{i}];"
-                delayed_tags.append(f"[kpd{i}]")
-        graph += (f"[1:a]aformat=sample_rates=44100:channel_layouts=mono[spoken];"
-                  f"[spoken]{''.join(delayed_tags)}amix=inputs={len(delayed_tags) + 1}:duration=first:normalize=0[voice];")
-        return graph
     if not hits:
         return "[1:a]aformat=sample_rates=44100:channel_layouts=mono[voice];"
     copies = "".join(f"[h{index}]" for index in range(len(hits)))
@@ -5767,16 +5737,14 @@ def hit_graph(hits, kagaku_cues=()):
     return graph
 
 
-def music_args(music, duration, hits=(), kagaku_cues=()):
+def music_args(music, duration, hits=()):
     """Inputs and audio graph that lay the music (looped if short, faded in and out) under the voice (input 1).
     `hits`: the moments of the "showa" chapter cards, where a deep hit is mixed into the voice."""
     level = MUSIC_LUFS + 20 * math.log10(max(0.2, music.volume)) - 20 * math.log10(max(1.0, VOICE))
-    fade_in_d = 0.25 if kagaku_cues else 2
-    fade_out = max(0.0, duration - (1.4 if kagaku_cues else 3.0))
-    fade_out_d = 1.4 if kagaku_cues else 3
-    graph = (hit_graph(hits, kagaku_cues=kagaku_cues) +
+    fade_out = max(0.0, duration - 3.0)
+    graph = (hit_graph(hits) +
              f"[2:a]aformat=channel_layouts=mono,loudnorm=I={level:.1f}:TP=-9:LRA=11,aresample=44100,"
-             f"afade=t=in:st=0:d={fade_in_d},afade=t=out:st={fade_out:.2f}:d={fade_out_d},atrim=0:{duration:.2f}[music];"
+             f"afade=t=in:st=0:d=2,afade=t=out:st={fade_out:.2f}:d=3,atrim=0:{duration:.2f}[music];"
              f"[voice][music]amix=inputs=2:duration=first:normalize=0,{loudness()},aresample=44100[mix]")
     skip = ["-ss", f"{music.start:.2f}"] if getattr(music, "start", 0) else []
     return [*skip, "-stream_loop", "-1", "-i", music.path], ["-filter_complex", graph, "-map", "0:v", "-map", "[mix]"]
@@ -5823,40 +5791,6 @@ def clock_plate(last):
                            outline=CLOCK_RED if last else "#ffffff", width=6)
     draw.rounded_rectangle((250, 190, 830, 206), radius=8, fill=(8, 8, 10, 215))
     return plate
-
-
-def draw_kagaku_timeline_bar(frame: Image.Image, scene_idx: int, total_scenes: int, local_prog: float) -> None:
-    """Cinema v2.5 Top-Right Sci-Fi Telemetry Chapter Progress Bar (x=480..1038, y=154), balanced beside uchu_tag."""
-    if total_scenes < 2:
-        return
-    bar_x0, bar_x1, bar_y = 480, 1038, 154
-    total_w = bar_x1 - bar_x0
-    gap = 8
-    seg_w = max(14, (total_w - gap * (total_scenes - 1)) // total_scenes)
-    actual_w = seg_w * total_scenes + gap * (total_scenes - 1)
-    bx0 = bar_x1 - actual_w
-    ox, oy = bx0 - 18, bar_y - 16
-    ow, oh = actual_w + 32, 40
-    overlay = Image.new("RGBA", (ow, oh), (0, 0, 0, 0))
-    d = ImageDraw.Draw(overlay)
-    d.rounded_rectangle((2, 2, ow - 3, oh - 3), radius=14,
-                        fill=(4, 10, 24, 168), outline=(56, 189, 248, 80), width=1)
-    prog_c = clamp(local_prog, 0.0, 1.0)
-    ry = 16
-    for i in range(total_scenes):
-        sx0 = 18 + i * (seg_w + gap)
-        sx1 = sx0 + seg_w
-        if i < scene_idx:
-            d.rounded_rectangle((sx0, ry, sx1, ry + 8), radius=4, fill=(56, 189, 248, 235))
-        elif i == scene_idx:
-            d.rounded_rectangle((sx0, ry, sx1, ry + 8), radius=4, fill=(148, 163, 184, 68))
-            fw = max(6, round(seg_w * prog_c))
-            d.rounded_rectangle((sx0, ry, sx0 + fw, ry + 8), radius=4, fill=(255, 225, 77, 250))
-            tip_x = sx0 + fw
-            d.ellipse((tip_x - 6, ry - 2, tip_x + 6, ry + 10), fill=(255, 242, 160, 245))
-        else:
-            d.rounded_rectangle((sx0, ry, sx1, ry + 8), radius=4, fill=(148, 163, 184, 52))
-    frame.paste(overlay, (ox, oy), overlay)
 
 
 def draw_clock(frame, left, total):
@@ -5932,16 +5866,13 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
         draw_captions(cover, captions[0].text)
     if clock:
         draw_clock(cover, clock[2], clock[2])
-    if style.kagaku and len(scenes) >= 2:
-        draw_kagaku_timeline_bar(cover, 0, len(scenes), 0.18)
     cover.save(out / "cover.jpg", quality=92)
 
     duration = intervals[-1][1]
     music = getattr(release, "music", None)
     hits = [scene.start for scene, beat in zip(scenes, beats)
             if (style.retro or style.kiroku or (style.fushi and scene.index)) and beat.value]
-    kagaku_cues = ([("boom", 0.02)] + [("ping", scene.start) for scene in scenes[1:]]) if style.kagaku and scenes else ()
-    inputs, mapping = music_args(music, duration, hits, kagaku_cues=kagaku_cues) if music else ([], [])
+    inputs, mapping = music_args(music, duration, hits) if music else ([], [])
     cmd = [
         "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
         "-f", "rawvideo", "-pixel_format", "rgb24", "-video_size", f"{W}x{H}", "-framerate", str(FPS), "-i", "-",
@@ -5985,9 +5916,6 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
                                       getattr(captions[shown], "marks", ()))
                     if clock:
                         draw_clock(frame, clock_left(clock, moment), clock[2])
-                    if style.kagaku and len(scenes) >= 2:
-                        sc_dur = max(0.1, scene.end - scene.start)
-                        draw_kagaku_timeline_bar(frame, number, len(scenes), (moment - scene.start) / sc_dur)
                     if grain:
                         frame = grain.apply(frame, frame_index)
                     if style.layout in ("ink", "band", "jidai") or style.kiroku:   # out of the dark and back into it
@@ -6066,8 +5994,6 @@ def stills(beats, release, photos, out):
                 draw_captions(frame, caption_chunks(beat.lines[0])[0])
             if style.countdown:
                 draw_clock(frame, total * (1 - index / max(1, len(beats))), total)
-            if style.kagaku and len(beats) >= 2:
-                draw_kagaku_timeline_bar(frame, index, len(beats), (number + 0.5) / max(1, count))
             if grain:
                 frame = grain.apply(frame, index * 10 + number)
             name = f"scene-{index + 1:02}" + (f"-{number + 1}" if count > 1 else "")
