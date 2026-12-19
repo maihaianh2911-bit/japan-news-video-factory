@@ -37,15 +37,21 @@ ready() {
 }
 
 fonts_from_github() {
-  local family weight pids=() ok=0
+  local family weight pids=() ok=0 cache_dir="${HOME:-/tmp}/.cache/noto-cjk"
   sudo mkdir -p "$FONTS"
+  mkdir -p "$cache_dir"
   for family in Sans Serif; do
     for weight in Regular Bold; do
       [[ -s $FONTS/Noto${family}CJK-$weight.ttc && $(stat -c %s "$FONTS/Noto${family}CJK-$weight.ttc") -gt 1000000 ]] && continue
+      if [[ -s "$cache_dir/Noto${family}CJK-$weight.ttc" && $(stat -c %s "$cache_dir/Noto${family}CJK-$weight.ttc") -gt 1000000 ]]; then
+        sudo install -m 644 "$cache_dir/Noto${family}CJK-$weight.ttc" "$FONTS/Noto${family}CJK-$weight.ttc"
+        continue
+      fi
       (
         tmp_font=$(mktemp)
         if curl -fsSL --retry 3 --max-time 180 -o "$tmp_font" "$NOTO/$family/OTC/Noto${family}CJK-$weight.ttc" \
             && [[ $(stat -c %s "$tmp_font") -gt 1000000 ]]; then
+          cp -f "$tmp_font" "$cache_dir/Noto${family}CJK-$weight.ttc" 2>/dev/null || true
           sudo install -m 644 "$tmp_font" "$FONTS/Noto${family}CJK-$weight.ttc"
           rm -f "$tmp_font"
           exit 0

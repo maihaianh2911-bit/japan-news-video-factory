@@ -912,13 +912,30 @@ def clamp(value, low, high):
 
 
 def view(image, height, zoom, x, y):
-    """The window of the picture at `zoom` (1 fills the frame); x and y (0 to 1) place it within the room left."""
+    """The window of the picture at `zoom` (1 fills the frame); x and y (0 to 1) place it within the room left.
+    Uses single-pass float32 sub-pixel bicubic warp when OpenCV is present to prevent 30fps integer-grid jitter.
+    """
     iw, ih = image.size
     scale = max(W / iw, height / ih) * zoom
-    # rounding can make the window a hair larger than the picture (a negative offset, refused by Pillow)
-    cw, ch = min(iw, W / scale), min(ih, height / scale)
+    cw, ch = min(float(iw), W / scale), min(float(ih), height / scale)
     left, top = max(0.0, (iw - cw) * clamp(x, 0, 1)), max(0.0, (ih - ch) * clamp(y, 0, 1))
-    return image.resize((W, height), Image.Resampling.BICUBIC, box=(left, top, left + cw, top + ch))
+    try:
+        import cv2
+        import numpy as np
+        arr = image.info.get("_np_rgb")
+        if arr is None or arr.shape[:2] != (ih, iw):
+            arr = np.asarray(image.convert("RGB"))
+            image.info["_np_rgb"] = arr
+        sx = cw / W
+        sy = ch / height
+        mat = np.array([[sx, 0.0, left + 0.5 * sx - 0.5],
+                        [0.0, sy, top + 0.5 * sy - 0.5]], dtype=np.float32)
+        warped = cv2.warpAffine(arr, mat, (W, height),
+                                flags=cv2.INTER_CUBIC | cv2.WARP_INVERSE_MAP,
+                                borderMode=cv2.BORDER_REFLECT_101)
+        return Image.fromarray(warped)
+    except Exception:
+        return image.resize((W, height), Image.Resampling.BICUBIC, box=(left, top, left + cw, top + ch))
 
 
 def pan_plan(size, across, along, centre, seconds, gentle=False):
@@ -979,6 +996,46 @@ def with_depth(photo, name, p):
     return scene.at(push=PUSH * p * (0.5 if name in ("hold", "close-up") else 1))
 
 
+def _parallax_scene(photo):
+    """Cached Depth-Anything-V2 Parallax instance for `photo`, or None when depth is disabled/unavailable."""
+    if not FX.get("depth") or photo.fit == "contain" or not getattr(photo, "depth", True):
+        return None
+    key = id(photo.image)
+    if key not in PARALLAX:
+        try:
+            from .depth import Parallax
+            PARALLAX[key] = Parallax(photo.image, photo.focus)
+        except Exception as error:
+            if not PARALLAX.get("warned"):
+                print(f"warning: depth effect off ({type(error).__name__}: {str(error)[:120]})")
+            PARALLAX["warned"] = True
+            PARALLAX[key] = None
+    return PARALLAX[key]
+
+
+def _camera_view(photo, name, p, height, zoom, vx, vy):
+    """Render `photo` at `(zoom, vx, vy)` with single-pass float32 3D parallax (no double-resample jitter)."""
+    scene = _parallax_scene(photo)
+    if scene is None:
+        return view(photo.image, height, zoom, vx, vy)
+    width_s, height_s = scene.image.size
+    push_k = 0.14 if style.kagaku else PUSH
+    pan_k = 0.028 if style.kagaku else PAN
+    swing = 2 * min(p, 1.25) - 1
+    pan_x = pan_y = push_v = 0.0
+    if name in ("pan-right", "pan-left"):
+        pan_x = (-1 if name == "pan-right" else 1) * pan_k * width_s * swing
+        push_v = 0.35 * push_k * p
+    elif name in ("rise", "fall"):
+        pan_y = (1 if name == "rise" else -1) * pan_k * height_s * swing
+        push_v = 0.35 * push_k * p
+    elif name in ("pull-back", "reveal"):
+        push_v = push_k * (1 - min(p, 1.0))
+    else:
+        push_v = push_k * p * (0.65 if name in ("hold", "close-up") else 1.0)
+    return scene.view_at(W, height, zoom, vx, vy, pan_x=pan_x, pan_y=pan_y, push=push_v)
+
+
 def named_photo(photo, t, name, seconds, height=PHOTO_HEIGHT, delay=0.0):
     """The picture at time t (0 at its start, 1 at its end, a little more while it fades out) for a move of the
     catalogue; `seconds` is how long the picture stays. `delay`: seconds a punch-in waits (until the scene has
@@ -992,41 +1049,48 @@ def named_photo(photo, t, name, seconds, height=PHOTO_HEIGHT, delay=0.0):
         small = 1 - clamp(0.05 * seconds, 0.22, 0.32)
         size = {"push-in": small + (1 - small) * min(1, p), "pull-back": 1 - (1 - small) * min(1, p)}.get(name, 1.0)
         return whole_photo(photo.image, (size - 0.86) / 0.14, height)
-    image = with_depth(photo, name, t if name in ("reveal", "punch-in") else p)
     gentle_stage = (height in (STAGE_4_3_H, KIROKU_STAGE_H)
                     and (style.shoku or style.jinja or style.kagaku or style.kiroku or style.edo))
-    # at least 25 % closer or wider, so that even a 2-second picture is seen to move; 45 % at most
-    # (owner, 19/11/2026: "nhiều ảnh trông như không chuyển động gì")
-    gain = clamp(0.08 * seconds, 0.25, 0.45)
+    # at least 25 % closer or wider, so that even a 2-second picture is seen to move; stronger on full-bleed kagaku
+    gain = clamp(0.11 * seconds, 0.34, 0.54) if (style.kagaku and not gentle_stage) else clamp(0.08 * seconds, 0.25, 0.45)
     if gentle_stage or FX.get("gentle"):   # "fx": gentle or 4:3 Center Stage: subtle zoom preserving full subject edges
         gain = clamp(0.025 * seconds, 0.08, 0.13)
+    p_depth = t if name in ("reveal", "punch-in") else p
     if name == "push-in":
-        return view(image, height, 1.0 + gain * p, fx, fy)
+        return _camera_view(photo, name, p_depth, height, 1.0 + gain * p, fx, fy)
     if name == "pull-back":
-        return view(image, height, max(1.0, 1.02 + gain * (1 - p)), fx, fy)
-    if name == "close-up":   # tight around the focus point, still moving closer
-        return view(image, height, (1.28 if gentle_stage else CLOSE_UP) + clamp(0.05 * seconds, 0.10 if gentle_stage else 0.15, 0.22 if gentle_stage else 0.35) * p, fx, fy)
+        return _camera_view(photo, name, p_depth, height, max(1.0, 1.02 + gain * (1 - p)), fx, fy)
+    if name == "close-up":   # tight around the focus point, continuously gliding closer (never stagnant)
+        cu_gain = clamp(0.08 * seconds, 0.22, 0.42) if style.kagaku else clamp(0.05 * seconds, 0.10 if gentle_stage else 0.15, 0.22 if gentle_stage else 0.35)
+        return _camera_view(photo, name, p_depth, height, (1.28 if gentle_stage else CLOSE_UP) + cu_gain * p, fx, fy)
     if name == "reveal":
         start, done = 1.0 + clamp(0.16 * seconds, 0.24 if gentle_stage else 0.45, 0.40 if gentle_stage else 0.8), 1 - (1 - min(1, t)) ** 2
-        return view(image, height, start - (start - 1.0) * done, fx, fy)
+        return _camera_view(photo, name, p_depth, height, start - (start - 1.0) * done, fx, fy)
     if name == "punch-in":
-        quick, now = min(0.35, seconds * 0.25), max(0.0, t * seconds - delay)
-        punch = 0.16 if gentle_stage else 0.26
+        quick, now = min(0.42, seconds * 0.28), max(0.0, t * seconds - delay)
+        punch = 0.14 if gentle_stage else 0.22
+        tail_rate = 0.025 if gentle_stage else (0.092 if style.kagaku else 0.065)
         if now < quick:
-            return view(image, height, 1.0 + punch * (1 - (1 - now / quick) ** 2), fx, fy)
-        return view(image, height, 1.0 + punch + 0.012 * (now - quick), fx, fy)
-    fill = max(W / image.width, height / image.height)
+            u = now / max(1e-4, quick)
+            # C1-continuous cubic surge whose velocity at u=1 smoothly matches `tail_rate * quick` (never freezes!)
+            v1 = tail_rate * quick
+            z = 1.0 + (2 * u ** 3 - 3 * u ** 2 + 1) * 0.0 + (u ** 3 - 2 * u ** 2 + u) * (2.2 * punch) + (-2 * u ** 3 + 3 * u ** 2) * punch + (u ** 3 - u ** 2) * v1
+            return _camera_view(photo, name, p_depth, height, max(1.0, z), fx, fy)
+        drift_x = clamp(fx + (0.035 if style.kagaku else 0.015) * math.sin(0.9 * (now - quick)), 0.05, 0.95)
+        return _camera_view(photo, name, p_depth, height, 1.0 + punch + tail_rate * (now - quick), drift_x, fy)
+    fill = max(W / photo.image.width, height / photo.image.height)
     if name in ("pan-right", "pan-left"):
-        zoom, first, last, _ = pan_plan(image.width, W, fill, fx, seconds, gentle=gentle_stage)
+        zoom, first, last, _ = pan_plan(photo.image.width, W, fill, fx, seconds, gentle=gentle_stage)
         if name == "pan-left":
             first, last = last, first
-        return view(image, height, zoom, first + (last - first) * p, fy)
+        return _camera_view(photo, name, p_depth, height, zoom, first + (last - first) * p, fy)
     if name in ("rise", "fall"):
-        zoom, first, last, _ = pan_plan(image.height, height, fill, fy, seconds, gentle=gentle_stage)
+        zoom, first, last, _ = pan_plan(photo.image.height, height, fill, fy, seconds, gentle=gentle_stage)
         if name == "rise":
             first, last = last, first
-        return view(image, height, zoom, fx, first + (last - first) * p)
-    return view(image, height, 1.0 + clamp(0.03 * seconds, 0.07, 0.13) * p, fx, fy)   # hold: a slow drift, never frozen
+        return _camera_view(photo, name, p_depth, height, zoom, fx, first + (last - first) * p)
+    hold_gain = clamp(0.06 * seconds, 0.16, 0.28) if style.kagaku else clamp(0.03 * seconds, 0.07, 0.13)
+    return _camera_view(photo, name, p_depth, height, 1.0 + hold_gain * p, fx, fy)   # hold: smooth continuous drift
 
 
 def move_warning(photo, seconds=5.0, height=PHOTO_HEIGHT):
@@ -4177,7 +4241,7 @@ class Scene:
                 frame = frame.copy()
                 frame.info["zu_exact"] = True
                 return frame   # 1080x1920 kiroku_zu map/figure clip: 1:1 pixel-exact, never crop edge labels
-            return view(frame, height, 1.0 + 0.05 * clamp(local, 0.0, 1.25),
+            return view(frame, height, 1.0 + (0.13 if style.kagaku else 0.05) * clamp(local, 0.0, 1.25),
                         *(photo.focus if style.kagaku else (0.5, 0.5)))
         if photo.clip:   # a moving picture: its frame at this moment, then the move over it; a clip shorter than
             # its place plays a little slower so that it lasts (the goods channel shows one clip a product)
@@ -4186,6 +4250,8 @@ class Scene:
             if (style.kiroku or style.edo or style.jintai) and height == H and cframe.size == (W, H):
                 cframe.info["zu_exact"] = True
                 return cframe   # 1080x1920 kiroku_zu map/figure clip: 1:1 pixel-exact, never crop edge labels
+            if style.kagaku and height == H and cframe.size == (W, H):
+                return cframe   # 1080x1920 kagaku 30fps VFX cinema clip: 1:1 frame-accurate playback + kagaku_shade
             photo = replace(photo, image=cframe, depth=False)
         if photo.move:
             return named_photo(photo, local, photo.move, length, height, delay=0.0 if number else self.arrival)

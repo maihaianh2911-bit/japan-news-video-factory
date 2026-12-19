@@ -84,3 +84,38 @@ class Parallax:
             from_x, from_y = self.xs - shift_x * rel, self.ys - shift_y * rel
         out = cv2.remap(self.pixels, from_x, from_y, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
         return Image.fromarray(out)
+
+    def view_at(self, out_w: int, out_h: int, zoom: float, fx: float, fy: float,
+                pan_x: float = 0.0, pan_y: float = 0.0, push: float = 0.0) -> Image.Image:
+        """Single-pass float32 3D parallax + sub-pixel camera (zoom, fx, fy) directly to (out_w, out_h).
+        Eliminates double-resampling stair-stepping and uint8 quantization jitter at 30fps.
+        """
+        import cv2
+        import numpy as np
+        ih, iw = self.depth.shape
+        scale = max(out_w / iw, out_h / ih) * max(1.0, zoom)
+        cw, ch = min(float(iw), out_w / scale), min(float(ih), out_h / scale)
+        fx_c = min(1.0, max(0.0, float(fx)))
+        fy_c = min(1.0, max(0.0, float(fy)))
+        left = max(0.0, (iw - cw) * fx_c)
+        top = max(0.0, (ih - ch) * fy_c)
+
+        gx = np.linspace(left + 0.5 * (cw / out_w) - 0.5, left + cw - 0.5 * (cw / out_w) - 0.5, out_w, dtype=np.float32)
+        gy = np.linspace(top + 0.5 * (ch / out_h) - 0.5, top + ch - 0.5 * (ch / out_h) - 0.5, out_h, dtype=np.float32)
+        base_x, base_y = np.meshgrid(gx, gy)
+
+        if pan_x or pan_y or push:
+            cx, cy = self.centre
+            inv_focus = 1.0 / (1.0 - FOCUS)
+            shift_x = (pan_x + (base_x - cx) * push) * inv_focus
+            shift_y = (pan_y + (base_y - cy) * push) * inv_focus
+            from_x, from_y = base_x, base_y
+            for _ in range(2):
+                rel = cv2.remap(self.depth, from_x, from_y, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT_101) - FOCUS
+                from_x = base_x - shift_x * rel
+                from_y = base_y - shift_y * rel
+        else:
+            from_x, from_y = base_x, base_y
+
+        out = cv2.remap(self.pixels, from_x, from_y, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT_101)
+        return Image.fromarray(out)

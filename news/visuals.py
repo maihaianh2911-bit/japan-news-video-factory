@@ -52,7 +52,7 @@ class Footage:
     """The frames of a clip (a video file of the find folder), trimmed to its longest continuous shot (no accidental
     mid-clip jump cut or archive reel slate) and cut once by ffmpeg to fill `width` x `height` with gentle temporal
     denoising and crispness, 30 a second, loaded on demand."""
-    RATE, ROOM = 30, 1.06
+    RATE, ROOM = 30, 1.14
 
     def __init__(self, source, start, seconds, width, height, focus=(0.5, 0.5), tone=None):
         import re
@@ -61,12 +61,13 @@ class Footage:
         self.folder = tempfile.TemporaryDirectory(prefix="clip-")
         self.tone, self.cache = tone, {}
 
-        # Fast 160px scene-cut probe: if [start, start + seconds] crosses an internal hard cut, keep the longest
-        # continuous shot (>= 1.8s) so NASA/NOAA/WWII/B-roll clips never flash a slate or jarring camera jump.
+        # Fast 160px scene-cut probe: if [start, start + seconds] crosses a real reel jump cut, keep the longest
+        # continuous shot only when it still spans >= 78% of `seconds` (avoids mistaking asteroid/explosion flashes
+        # for jump cuts and slowing a halved clip into half-speed stutter).
         if seconds >= 2.2:
             probe = subprocess.run(
                 ["ffmpeg", "-hide_banner", "-nostats", "-ss", f"{start:.2f}", "-t", f"{seconds:.2f}",
-                 "-i", str(source), "-vf", "scale=160:-2,scdet=threshold=14", "-an", "-f", "null", "-"],
+                 "-i", str(source), "-vf", "scale=160:-2,scdet=threshold=24", "-an", "-f", "null", "-"],
                 capture_output=True, text=True, timeout=30,
             )
             if probe.returncode == 0 and "lavfi.scd.time:" in probe.stderr:
@@ -78,7 +79,7 @@ class Footage:
                 if cuts:
                     edges = [0.0, *cuts, float(seconds)]
                     best_a, best_b = max(zip(edges, edges[1:]), key=lambda pair: pair[1] - pair[0])
-                    if best_b - best_a >= 1.8:
+                    if best_b - best_a >= max(1.8, seconds * 0.78):
                         pad_a = 0.04 if best_a > 0.0 else 0.0
                         pad_b = 0.04 if best_b < seconds else 0.0
                         start = start + best_a + pad_a
@@ -89,7 +90,8 @@ class Footage:
                  f"crop={wide}:{tall}:(iw-{wide})*{focus[0]:.3f}:(ih-{tall})*{focus[1]:.3f},"
                  "hqdn3d=1.2:1.2:2.5:2.5,unsharp=3:3:0.45")
         subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", f"{start:.2f}", "-t",
-                        f"{seconds:.2f}", "-i", str(source), "-vf", f"fps={self.RATE},{grade}", "-q:v", "3",
+                        f"{seconds:.2f}", "-i", str(source),
+                        "-vf", f"framerate=fps={self.RATE}:interp_start=0:interp_end=255:scene=8.2,{grade}", "-q:v", "3",
                         f"{self.folder.name}/%05d.jpg"], check=True, timeout=600)
         from pathlib import Path
         self.files = sorted(Path(self.folder.name).glob("*.jpg"))
@@ -108,8 +110,14 @@ class Footage:
         return self.cache[number]
 
     def at(self, moment, place):
-        """The frame `moment` seconds into its place of `place` seconds: slowed when the clip is shorter."""
-        return self.frame(int(max(0.0, moment) * min(1.0, self.seconds / max(0.1, place)) * self.RATE))
+        """The frame `moment` seconds into its place of `place` seconds: smoothly sub-frame blended when slowed."""
+        pos = max(0.0, moment) * min(1.0, self.seconds / max(0.1, place)) * self.RATE
+        i0 = int(pos)
+        frac = pos - i0
+        f0 = self.frame(i0)
+        if 0.02 < frac < 0.98 and i0 + 1 < len(self.files):
+            return Image.blend(f0, self.frame(i0 + 1), frac)
+        return f0
 
 
 def text_field(metadata, key):

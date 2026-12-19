@@ -42,6 +42,10 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 2
+          filter: blob:none
+          sparse-checkout: |
+            stories
+            captions
       - name: Choose what to make
         id: plan
         env:

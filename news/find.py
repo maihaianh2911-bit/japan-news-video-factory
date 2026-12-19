@@ -928,7 +928,8 @@ def video_cut(address, path, agent):
     start = 0.0 if length <= VIDEO_SECONDS + 10 else min(length * 0.12, 20.0)
     subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-user_agent", agent, "-ss", f"{start:.2f}",
                     "-t", str(VIDEO_SECONDS), "-i", address, "-an",
-                    "-vf", f"scale=-2:'min({VIDEO_HEIGHT},ih)',fps=30", "-c:v", "libx264", "-preset", "veryfast",
+                    "-vf", f"scale=-2:'min({VIDEO_HEIGHT},ih)',framerate=fps=30:interp_start=0:interp_end=255:scene=8.2",
+                    "-c:v", "libx264", "-preset", "veryfast",
                     "-crf", "21", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(path)],
                    capture_output=True, timeout=600, check=True)
     return probe(path)
