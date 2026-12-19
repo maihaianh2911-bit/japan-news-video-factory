@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 66.31,
+  "duration_seconds": 66.07,
   "release": {
     "url": "",
     "published": "2026-12-23",
@@ -14,14 +14,6 @@
       "creator": "Cinema v3.0",
       "license": "CC0",
       "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:Pill_2.jpg",
-      "title": "Pill 2.jpg",
-      "creator": "JESHOOTS.com",
-      "license": "CC0",
-      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -57,14 +49,6 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:diag_01_prostaglandin.mp4",
-      "title": "diag_01_prostaglandin.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
       "page": "local:vfx:shot_06_bio_stomach_barrier.mp4",
       "title": "shot_06_bio_stomach_barrier.mp4",
       "creator": "Cinema v3.0",
@@ -81,51 +65,11 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:3D_Medical_Animation_Stomach_Structure.jpg",
-      "title": "3D Medical Animation Stomach Structure.jpg",
-      "creator": "https://www.scientificanimations.com",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:Abdominal_pain.jpg",
-      "title": "Abdominal pain.jpg",
-      "creator": "Robystarm07",
-      "license": "CC0",
-      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:Sensor_faucet_in_a_hotel_room.webm",
-      "title": "Sensor faucet in a hotel room.webm",
-      "creator": "Raimond Spekking",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:Person_holding_a_glass_of_water_and_medication_while_sitting_by_a_laptop_in_a_home_setting.jpg",
-      "title": "Person holding a glass of water and medication while sitting by a laptop in a home setting.jpg",
-      "creator": "Shixart1985",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:Advil_PM_Liqui-Gel_Caps_(48609532768).jpg",
-      "title": "Advil PM Liqui-Gel Caps (48609532768).jpg",
-      "creator": "Tony Webster from United States",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:diag_02_stomach_guard.mp4",
-      "title": "diag_02_stomach_guard.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:%E3%83%AD%E3%82%AD%E3%82%BD%E3%83%97%E3%83%AD%E3%83%95%E3%82%A7%E3%83%B3%E3%83%8A%E3%83%88%E3%83%AA%E3%82%A6%E3%83%A0%E3%81%AB%E3%82%88%E3%82%8B%E6%80%A5%E6%80%A7%E8%83%83%E6%BD%B0%E7%98%8D.JPG",
+      "title": "ロキソプロフェンナトリウムによる急性胃潰瘍.JPG",
+      "creator": "Iost123",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -134,6 +78,14 @@
       "creator": "Cinema v3.0",
       "license": "CC0",
       "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:FlattenedRoundPills.jpg",
+      "title": "FlattenedRoundPills.jpg",
+      "creator": "David Richfield",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
       "edits": "Cropped and animated for the vertical frame"
     }
   ],
@@ -168,8 +120,7 @@
       "posts": [],
       "image_url": "local:vfx:shot_01_bio_head_back_pain.mp4",
       "image_urls": [
-        "local:vfx:shot_01_bio_head_back_pain.mp4",
-        "https://commons.wikimedia.org/wiki/File:Pill_2.jpg"
+        "local:vfx:shot_01_bio_head_back_pain.mp4"
       ]
     },
     {
@@ -204,7 +155,7 @@
       "label": "ニュース",
       "headline": "痛み物質のスイッチを\n全身で一斉にオフにする",
       "lines": [
-        "薬は場所を探さず、全身を巡りながらこの物質を作るスイッチを片っ端から切っています。",
+        "薬は場所を探さず、全身を巡りながら、痛みのスイッチを片っ端から切っています。",
         "だから頭が痛くて飲んだのに、同時に肩こりやすり傷の痛みまで消えてしまうのです。"
       ],
       "visual": "photo",
@@ -222,8 +173,7 @@
       "image_url": "local:vfx:shot_04_bio_switches.mp4",
       "image_urls": [
         "local:vfx:shot_04_bio_switches.mp4",
-        "local:vfx:shot_05_bio_relief.mp4",
-        "local:vfx:diag_01_prostaglandin.mp4"
+        "local:vfx:shot_05_bio_relief.mp4"
       ]
     },
     {
@@ -251,8 +201,7 @@
       "image_urls": [
         "local:vfx:shot_06_bio_stomach_barrier.mp4",
         "local:vfx:shot_07_bio_acid_erosion.mp4",
-        "https://commons.wikimedia.org/wiki/File:3D_Medical_Animation_Stomach_Structure.jpg",
-        "https://commons.wikimedia.org/wiki/File:Abdominal_pain.jpg"
+        "https://commons.wikimedia.org/wiki/File:%E3%83%AD%E3%82%AD%E3%82%BD%E3%83%97%E3%83%AD%E3%83%95%E3%82%A7%E3%83%B3%E3%83%8A%E3%83%88%E3%83%AA%E3%82%A6%E3%83%A0%E3%81%AB%E3%82%88%E3%82%8B%E6%80%A5%E6%80%A7%E8%83%83%E6%BD%B0%E7%98%8D.JPG"
       ]
     },
     {
@@ -276,13 +225,10 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Sensor_faucet_in_a_hotel_room.webm",
+      "image_url": "local:vfx:shot_08_bio_water_shield.mp4",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Sensor_faucet_in_a_hotel_room.webm",
-        "https://commons.wikimedia.org/wiki/File:Person_holding_a_glass_of_water_and_medication_while_sitting_by_a_laptop_in_a_home_setting.jpg",
-        "https://commons.wikimedia.org/wiki/File:Advil_PM_Liqui-Gel_Caps_(48609532768).jpg",
-        "local:vfx:diag_02_stomach_guard.mp4",
-        "local:vfx:shot_08_bio_water_shield.mp4"
+        "local:vfx:shot_08_bio_water_shield.mp4",
+        "https://commons.wikimedia.org/wiki/File:FlattenedRoundPills.jpg"
       ]
     }
   ]
