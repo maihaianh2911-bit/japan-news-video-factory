@@ -1,0 +1,362 @@
+{
+  "demo": false,
+  "duration_seconds": 66.89,
+  "release": {
+    "url": "",
+    "published": "2026-12-22",
+    "publisher": "NASA 惑星防衛局（PDCO）・インペリアル・カレッジ衝突物理モデル",
+    "title": "もし直径1キロの小惑星が「東京湾」に落ちたら…衝突0.1秒後から日本を襲う衝撃のタイムライン"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.jpg",
+      "creator": "シミュレーション・イメージ画像 / 編集部制作",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20200226_M4795_BennuGlobal",
+      "title": "Global Model of Asteroid Bennu",
+      "creator": "NASA / GSFC",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.jpg",
+      "creator": "シミュレーション・イメージ画像 / 編集部制作",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.jpg",
+      "creator": "シミュレーション・イメージ画像 / 編集部制作",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.jpg",
+      "creator": "シミュレーション・イメージ画像 / 編集部制作",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.jpg",
+      "creator": "シミュレーション・イメージ画像 / 編集部制作",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20201008_M13729_BennuTour",
+      "title": "Tour of Asteroid Bennu",
+      "creator": "NASA / GSFC",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.jpg",
+      "creator": "シミュレーション・イメージ画像 / 編集部制作",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_07.jpg",
+      "creator": "シミュレーション・イメージ画像 / 編集部制作",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_08.jpg",
+      "creator": "シミュレーション・イメージ画像 / 編集部制作",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_09.jpg",
+      "creator": "シミュレーション・イメージ画像 / 編集部制作",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20140130_SDO_m11463_Eclipse-Flare",
+      "title": "SDO Lunar Transit, Prominence Eruption, and M-Class Flare",
+      "creator": "NASA / Genna Duberstein, Tom Bridgman, Karen Fox, Scott Wiessinger",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_10.jpg",
+      "creator": "シミュレーション・イメージ画像 / 編集部制作",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/20220926-GSFC-DARTs_Impact_with_Asteroid_Dimorphos_REV1a",
+      "title": "DART’s Impact with Asteroid Dimorphos (Official NASA Broadcast)",
+      "creator": "NASA / JPL",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K",
+      "title": "NASA’s SDO Captures Stunning 4K View of April 17 Solar Flare",
+      "creator": "NASA / Genna Duberstein, Tom Bridgman, Sarah Frazier",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_11.jpg",
+      "creator": "シミュレーション・イメージ画像 / 編集部制作",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_12.jpg",
+      "creator": "シミュレーション・イメージ画像 / 編集部制作",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "",
+    "creator": "Original Synthesis / CC0 1.0 Public Domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "東京湾へ突入",
+      "headline": "直径1キロの小惑星が秒速20キロで落下",
+      "lines": [
+        "もし直径1キロの小惑星が、突然「東京湾」に落ちたら？",
+        "速度は秒速20キロ、東京から大阪を25秒で飛ぶ速さです。",
+        "東京タワー3本分の巨岩が、海面へ一気に突き刺さります。"
+      ],
+      "visual": "photo",
+      "value": "東京湾へ突入",
+      "evidence": "",
+      "say": [
+        "もしちょっけいいちキロのしょうわくせいが、とつぜんとうきょうわんにおちたら？",
+        "そくどはびょうそくにじゅっキロ、とうきょうからおおさかをにじゅうごびょうでとぶはやさです。",
+        "とうきょうタワーさんぼんぶんのきょがんが、かいめんへいっきにつきささります。"
+      ],
+      "cut": "",
+      "why": "0.0s mở ngay bằng đại cảnh 9:16 thiên thạch rực lửa lao thẳng xuống Vịnh Tokyo và cầu Rainbow Bridge kèm cú giật punch-in + clip thiên thạch 1080p của NASA + đại cảnh so sánh kích thước với Tháp Tokyo",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://images.nasa.gov/details/GSFC_20200226_M4795_BennuGlobal",
+        ""
+      ]
+    },
+    {
+      "label": "衝突0.1秒後",
+      "headline": "第2の太陽と半径30キロの熱線",
+      "lines": [
+        "衝突0.1秒後、東京の空に「第2の太陽」が出現します。",
+        "猛烈な熱線で、半径30キロの街路樹が一瞬で自然発火します。"
+      ],
+      "visual": "photo",
+      "value": "衝突 0.1秒後",
+      "evidence": "",
+      "say": [
+        "しょうとつれいてんいちびょうご、とうきょうのそらにだいにのたいようがしゅつげんします。",
+        "もうれつなねっせんで、はんけいさんじゅっキロのがいろじゅがいっしゅんでしぜんはっかします。"
+      ],
+      "cut": "flash",
+      "why": "lóe sáng trắng vàng đúng khoảnh khắc 0.1 giây sau va chạm khi vòm chớp nhiệt Mặt Trời thứ 2 bùng lên trên Vịnh Tokyo và đốt cháy hàng cây đại lộ",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "衝突3秒後",
+      "headline": "東京湾が蒸発し直径15キロのクレーター",
+      "lines": [
+        "3秒後、浅い東京湾の海水が丸ごと一瞬で蒸発します。",
+        "海底の岩盤まで抉り取られ、直径15キロのクレーターが出現します。"
+      ],
+      "visual": "photo",
+      "value": "衝突 3秒後",
+      "evidence": "",
+      "say": [
+        "さんびょうご、あさいとうきょうわんのかいすいがまるごといっしゅんでじょうはつします。",
+        "かいていのがんばんまでえぐりとられ、ちょっけいじゅうごキロのクレーターがしゅつげんします。"
+      ],
+      "cut": "hard",
+      "why": "cắt thẳng đầy uy lực sang đại cảnh nước Vịnh Tokyo bốc hơi trắng xóa lộ ra hố va chạm đường kính 15km đỏ rực và clip NASA bắn tung đất đá bề mặt",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://images.nasa.gov/details/GSFC_20201008_M13729_BennuTour"
+      ]
+    },
+    {
+      "label": "衝突15〜45秒後",
+      "headline": "M7.8の激震と秒速300メートルの衝撃波",
+      "lines": [
+        "15秒後、音が届く前にマグニチュード7.8の激震が関東を直撃。",
+        "45秒後には秒速300メートルの衝撃波で、都心の窓が一斉に砕け散ります。"
+      ],
+      "visual": "photo",
+      "value": "衝突 15〜45秒後",
+      "evidence": "",
+      "say": [
+        "じゅうごびょうご、おとがとどくまえにマグニチュードななてんはちのげきしんがかんとうをちょくげき。",
+        "よんじゅうごびょうごにはびょうそくさんびゃくメートルのしょうげきはで、としんのまどがいっせいにくだけちります。"
+      ],
+      "cut": "zoom",
+      "why": "phóng vụt theo tốc độ truyền sóng địa chấn M7.8 làm tàu Shinkansen phanh khẩn cấp tóe lửa và sóng xung kích siêu thanh quét qua Tháp Tokyo",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "衝突3〜30分後",
+      "headline": "100メートルの津波と日本列島の火の雨",
+      "lines": [
+        "3分後、湾から押し出された高さ100メートルの津波が沿岸を襲います。",
+        "30分後には宇宙へ飛んだ岩石が戻り、日本中の空が火の雨に染まります。"
+      ],
+      "visual": "photo",
+      "value": "衝突 3〜30分後",
+      "evidence": "",
+      "say": [
+        "さんぷんご、わんからおしだされたたかさひゃくメートルのつなみがえんがんをおそいます。",
+        "さんじゅっぷんごにはうちゅうへとんだがんせきがもどり、にほんじゅうのそらがひのあめにそまります。"
+      ],
+      "cut": "hard",
+      "why": "cắt thẳng sang bức tường sóng thần 100m tràn bờ cảng và bầu trời núi Phú Sĩ đỏ rực mưa đá nóng chảy rơi trở lại từ quỹ đạo",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "衝突1か月後",
+      "headline": "太陽が遮られ真夏の東京に雪が降る",
+      "lines": [
+        "さらに1か月後、生き延びた人々を「衝突の冬」が襲います。",
+        "塵が太陽を遮り、真夏の東京でも気温が10度以上急落して雪が降ります。"
+      ],
+      "visual": "photo",
+      "value": "衝突 1か月後",
+      "evidence": "",
+      "say": [
+        "さらにいっかげつご、いきのびたひとびとをしょうとつのふゆがおそいます。",
+        "ちりがたいようをさえぎり、まなつのとうきょうでもきおんがじゅうどいじょうきゅうらくしてゆきがふります。"
+      ],
+      "cut": "dip",
+      "why": "tối dần sang clip Mặt Trời bị che khuất của NASA rồi mở ra khung cảnh mùa đông va chạm u ám phủ tro tuyết giữa mùa hè tại đại lộ Tokyo",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://images.nasa.gov/details/GSFC_20140130_SDO_m11463_Eclipse-Flare",
+      "image_urls": [
+        "https://images.nasa.gov/details/GSFC_20140130_SDO_m11463_Eclipse-Flare",
+        ""
+      ]
+    },
+    {
+      "label": "残り24時間",
+      "headline": "NASAの惑星防衛と太陽の死角",
+      "lines": [
+        "NASAは探査機をぶつけて小惑星の軌道を変える実験に成功しました。",
+        "しかし太陽の死角から来る天体は、直前まで見つからないことがあります。",
+        "もし今夜「24時間後に東京湾へ衝突」と届いたら、どこへ逃げますか？"
+      ],
+      "visual": "photo",
+      "value": "残り 24時間",
+      "evidence": "",
+      "say": [
+        "ナサはたんさきをぶつけてしょうわくせいのきどうをかえるじっけんにせいこうしました。",
+        "しかしたいようのしかくからくるてんたいは、ちょくぜんまでみつからないことがあります。",
+        "もしこんや、にじゅうよじかんごにとうきょうわんへしょうとつととどいたら、どこへにげますか？"
+      ],
+      "cut": "flash",
+      "why": "lóe sáng sang cảnh tàu DART của NASA đâm lệch quỹ đạo tiểu hành tinh, bão lóa Mặt Trời che khuất thiên thạch và kết thúc bằng câu hỏi sinh tồn 24 giờ trên ban công Vịnh Tokyo nối vòng mượt về cảnh mở đầu",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://images.nasa.gov/details/20220926-GSFC-DARTs_Impact_with_Asteroid_Dimorphos_REV1a",
+      "image_urls": [
+        "https://images.nasa.gov/details/20220926-GSFC-DARTs_Impact_with_Asteroid_Dimorphos_REV1a",
+        "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K",
+        "",
+        ""
+      ]
+    }
+  ]
+}
