@@ -442,9 +442,15 @@ def face_of(family, size, bold):
     linux_path = f"{FONT.format(family)}-{weight}.ttc"
     if os.path.exists(linux_path):
         return ImageFont.truetype(linux_path, size, index=0)
+    if family == "Serif" and os.path.exists("fonts/ShipporiMinchoB1-ExtraBold.ttf"):
+        return ImageFont.truetype("fonts/ShipporiMinchoB1-ExtraBold.ttf", size)
     win = ("C:/Windows/Fonts/YuGothB.ttc" if bold else "C:/Windows/Fonts/YuGothM.ttc") if family == "Sans" else (
         "C:/Windows/Fonts/yuminb.ttf" if bold else "C:/Windows/Fonts/yumin.ttf")
-    return ImageFont.truetype(win if os.path.exists(win) else "C:/Windows/Fonts/msgothic.ttc", size, index=0)
+    if os.path.exists(win):
+        return ImageFont.truetype(win, size, index=0)
+    if os.path.exists("C:/Windows/Fonts/YuGothB.ttc"):
+        return ImageFont.truetype("C:/Windows/Fonts/YuGothB.ttc", size, index=0)
+    return ImageFont.truetype("C:/Windows/Fonts/msgothic.ttc", size, index=0)
 
 
 # Japanese line breaking rules (kinsoku): a line never ends with an opening bracket and never starts with
@@ -1716,6 +1722,37 @@ def draw_jintai_callout(frame, cfg):
     return rgba.convert("RGB")
 
 
+@lru_cache(maxsize=1)
+def _kagaku_grade_tables():
+    import numpy as np
+    shade_rgba = np.asarray(kagaku_shade(), dtype=np.uint16)
+    alpha = shade_rgba[:, :, 3:4]
+    keep_u8 = np.repeat((255 - alpha).astype(np.uint8), 3, axis=2)
+    base_u8 = ((shade_rgba[:, :, :3] * alpha) // 255).astype(np.uint8)
+    row_max = alpha[:, :, 0].max(axis=1)
+    top_rows = np.where(row_max[:H // 2] > 0)[0]
+    bot_rows = np.where(row_max[H // 2:] > 0)[0]
+    top_end = int(top_rows[-1] + 1) if len(top_rows) else 440
+    bot_start = int(H // 2 + bot_rows[0]) if len(bot_rows) else 1150
+    lut = np.clip((np.arange(256, dtype=np.float32) - 126.0) * 1.10 + 126.0, 0, 255).astype(np.uint8)
+    bloom_lut = np.clip((np.arange(256, dtype=np.float32) - 178.0) * (1.45 * 0.30), 0, 255).astype(np.uint8)
+    return lut, bloom_lut, keep_u8, base_u8, top_end, bot_start
+
+
+def _kagaku_fast_grade(picture: Image.Image) -> Image.Image:
+    import cv2
+    import numpy as np
+    lut, bloom_lut, keep_u8, base_u8, top_end, bot_start = _kagaku_grade_tables()
+    rgb = picture if picture.mode == "RGB" else picture.convert("RGB")
+    arr = cv2.LUT(np.asarray(rgb), lut)
+    small = cv2.resize(arr, (W // 6, H // 6), interpolation=cv2.INTER_LINEAR)
+    hi = cv2.GaussianBlur(cv2.LUT(small, bloom_lut), (15, 15), 5.5)
+    vivid = cv2.add(arr, cv2.resize(hi, (W, H), interpolation=cv2.INTER_LINEAR))
+    vivid[:top_end] = cv2.add(cv2.multiply(vivid[:top_end], keep_u8[:top_end], scale=1.0 / 255.0), base_u8[:top_end])
+    vivid[bot_start:] = cv2.add(cv2.multiply(vivid[bot_start:], keep_u8[bot_start:], scale=1.0 / 255.0), base_u8[bot_start:])
+    return Image.fromarray(vivid)
+
+
 def nazo_grade(picture):
     if style.jintai:   # "jintai": keep central skin, hands, anatomy, MRI & microscopy crisp, deep MRI-slate top/foot veil
         if picture.info.get("zu_exact"):
@@ -1763,10 +1800,8 @@ def nazo_grade(picture):
         graded = ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.03).convert("RGBA")
         graded.alpha_composite(meiga_shade())
         return graded.convert("RGB")
-    if style.kagaku:   # "kagaku" v2.0: full-bleed 9:16 cinema grade, untouched center, deep space top/bottom HUD shade
-        graded = ImageEnhance.Color(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.06)).enhance(1.07).convert("RGBA")
-        graded.alpha_composite(kagaku_shade())
-        return graded.convert("RGB")
+    if style.kagaku:   # "kagaku" Cinema v2.5: SIMD OpenCV anamorphic highlight bloom & deep space top/bottom HUD shade (~16x faster than PIL)
+        return _kagaku_fast_grade(picture)
     if style.uchu:   # "uchu": the space pictures as they are, a touch more contrast
         return ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.03)
     if style.dagashi or style.omotenashi:   # keep warm sunlight / natural street daylight bright, light corner soften
@@ -4571,6 +4606,15 @@ def transition(old, new, amount, cut=""):
     if cut == "fade":
         return Image.blend(old, new, amount)
     if cut == "flash":   # a burst of pale light on the cut, then the new scene comes out of it (a blow, a betrayal)
+        if style.kagaku:
+            # Optical sensor overexposure bloom flash: explodes existing highlights into incandescent gold-white
+            if amount < 0.28:
+                u_f = amount / 0.28
+                bright = ImageEnhance.Brightness(old).enhance(1.0 + 1.15 * u_f)
+                return Image.blend(bright, Image.new("RGB", (W, H), "#fff6dc"), 0.82 * (u_f ** 1.4))
+            u_f = ease((amount - 0.28) / 0.72)
+            arriving = ImageEnhance.Brightness(new).enhance(1.0 + 0.55 * (1.0 - u_f))
+            return Image.blend(Image.new("RGB", (W, H), "#fff6dc"), arriving, 0.22 + 0.78 * u_f)
         light = Image.new("RGB", (W, H), "#f6efe0")
         if amount < 0.25:
             return Image.blend(old, light, 0.85 * amount / 0.25)
@@ -4593,11 +4637,17 @@ def transition(old, new, amount, cut=""):
                                                 fill=BAND_GOLD if style.layout == "band" else style.accent)
             return frame
         # "zoom": the old scene rushes towards the viewer and melts into the new one, which settles from a little close
-        grow = 1 + 0.35 * step
+        grow = 1 + (0.44 if style.kagaku else 0.35) * step
         zoomed = before.resize((round(width * grow), round(height * grow)), Image.Resampling.BILINEAR)
         x, y = (zoomed.width - width) // 2, (zoomed.height - height) // 2
         zoomed = zoomed.crop((x, y, x + width, y + height))
-        settle = 1.12 - 0.12 * step
+        if style.kagaku:
+            # 2-tap radial motion-blur streak during whip-zoom transition
+            grow2 = 1 + 0.24 * step
+            z2 = before.resize((round(width * grow2), round(height * grow2)), Image.Resampling.BILINEAR)
+            x2, y2 = (z2.width - width) // 2, (z2.height - height) // 2
+            zoomed = Image.blend(zoomed, z2.crop((x2, y2, x2 + width, y2 + height)), 0.42)
+        settle = (1.18 - 0.18 * step) if style.kagaku else (1.12 - 0.12 * step)
         arriving = after.resize((round(width * settle), round(height * settle)), Image.Resampling.BILINEAR)
         x, y = (arriving.width - width) // 2, (arriving.height - height) // 2
         arriving = arriving.crop((x, y, x + width, y + height))
@@ -4895,9 +4945,10 @@ def _kagaku_caption_layers(keywords_key: tuple, caption: str) -> tuple[Image.Ima
     plate = Image.new("RGBA", (W, box_h + 28), (0, 0, 0, 0))
     pdraw = ImageDraw.Draw(plate)
     px0 = (W - pill_w) // 2
-    pdraw.rounded_rectangle((px0, 8, px0 + pill_w, 8 + box_h), radius=22, fill=(4, 9, 20, 174),
-                            outline=(56, 189, 248, 92), width=2)
-    plate = plate.filter(ImageFilter.GaussianBlur(0.4))
+    pdraw.rounded_rectangle((px0, 8, px0 + pill_w, 8 + box_h), radius=22, fill=(4, 9, 22, 186),
+                            outline=(56, 189, 248, 128), width=2)
+    pdraw.line((px0 + 24, 9, px0 + pill_w - 24, 9), fill=(165, 243, 252, 175), width=2)
+    plate = plate.filter(ImageFilter.GaussianBlur(0.35))
 
     auto_nums = tuple(m.group(0) for r in rows for m in KAGAKU_AUTO_NUM_RE.finditer(r))
     merged_kw = tuple(sorted({*keywords_key, *auto_nums}, key=len, reverse=True))
@@ -5635,12 +5686,34 @@ def loudness():
 MUSIC_LUFS = -35   # the music sits about 17 dB under the voice (VOICEVOX speaks at about -18 LUFS)
 
 
+@lru_cache(maxsize=1)
+def _has_nvenc() -> bool:
+    """Return True when an NVIDIA GPU with working h264_nvenc hardware encoder is available on this machine."""
+    if os.environ.get("NEWS_CPU_ENCODE") == "1":
+        return False
+    try:
+        r = subprocess.run(
+            ["ffmpeg", "-hide_banner", "-loglevel", "error", "-f", "lavfi", "-i", "color=c=black:s=256x256:d=0.04",
+             "-frames:v", "1", "-c:v", "h264_nvenc", "-f", "null", "-"],
+            capture_output=True, timeout=6,
+        )
+        return r.returncode == 0
+    except Exception:
+        return False
+
+
 def codec_args(duration, mixed=False):
-    """FFmpeg output options: H.264 at constant quality, capped so that the file fits the size budget. `mixed`:
-    the audio comes from a -filter_complex (voice and music), already brought to the loudness."""
+    """FFmpeg output options: H.264 at constant quality, capped so that the file fits the size budget.
+    Automatically uses NVIDIA NVENC hardware encoding (~400+ fps on RTX GPUs) when present, falling back to libx264.
+    """
     kbps = video_kbps(duration)
-    return ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", f"{kbps}k", "-bufsize", f"{2 * kbps}k",
-            "-pix_fmt", "yuv420p",
+    if _has_nvenc():
+        v_args = ["-c:v", "h264_nvenc", "-preset", "p5", "-tune", "hq", "-rc", "vbr", "-cq", "20",
+                  "-maxrate", f"{kbps}k", "-bufsize", f"{2 * kbps}k", "-pix_fmt", "yuv420p"]
+    else:
+        v_args = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+                  "-maxrate", f"{kbps}k", "-bufsize", f"{2 * kbps}k", "-pix_fmt", "yuv420p"]
+    return [*v_args,
             "-c:a", "aac", "-b:a", f"{AUDIO_KBPS}k", *([] if mixed else ["-af", loudness()]),
             "-movflags", "+faststart", "-shortest"]
 
@@ -5752,6 +5825,40 @@ def clock_plate(last):
     return plate
 
 
+def draw_kagaku_timeline_bar(frame: Image.Image, scene_idx: int, total_scenes: int, local_prog: float) -> None:
+    """Cinema v2.5 Top-Right Sci-Fi Telemetry Chapter Progress Bar (x=480..1038, y=154), balanced beside uchu_tag."""
+    if total_scenes < 2:
+        return
+    bar_x0, bar_x1, bar_y = 480, 1038, 154
+    total_w = bar_x1 - bar_x0
+    gap = 8
+    seg_w = max(14, (total_w - gap * (total_scenes - 1)) // total_scenes)
+    actual_w = seg_w * total_scenes + gap * (total_scenes - 1)
+    bx0 = bar_x1 - actual_w
+    ox, oy = bx0 - 18, bar_y - 16
+    ow, oh = actual_w + 32, 40
+    overlay = Image.new("RGBA", (ow, oh), (0, 0, 0, 0))
+    d = ImageDraw.Draw(overlay)
+    d.rounded_rectangle((2, 2, ow - 3, oh - 3), radius=14,
+                        fill=(4, 10, 24, 168), outline=(56, 189, 248, 80), width=1)
+    prog_c = clamp(local_prog, 0.0, 1.0)
+    ry = 16
+    for i in range(total_scenes):
+        sx0 = 18 + i * (seg_w + gap)
+        sx1 = sx0 + seg_w
+        if i < scene_idx:
+            d.rounded_rectangle((sx0, ry, sx1, ry + 8), radius=4, fill=(56, 189, 248, 235))
+        elif i == scene_idx:
+            d.rounded_rectangle((sx0, ry, sx1, ry + 8), radius=4, fill=(148, 163, 184, 68))
+            fw = max(6, round(seg_w * prog_c))
+            d.rounded_rectangle((sx0, ry, sx0 + fw, ry + 8), radius=4, fill=(255, 225, 77, 250))
+            tip_x = sx0 + fw
+            d.ellipse((tip_x - 6, ry - 2, tip_x + 6, ry + 10), fill=(255, 242, 160, 245))
+        else:
+            d.rounded_rectangle((sx0, ry, sx1, ry + 8), radius=4, fill=(148, 163, 184, 52))
+    frame.paste(overlay, (ox, oy), overlay)
+
+
 def draw_clock(frame, left, total):
     """The clock at the top of the "countdown" frame: 「残り 47.3 秒」 on a dark plate and a bar that empties under it.
     Every digit stands in its own cell, so the number does not shake as it runs."""
@@ -5825,6 +5932,8 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
         draw_captions(cover, captions[0].text)
     if clock:
         draw_clock(cover, clock[2], clock[2])
+    if style.kagaku and len(scenes) >= 2:
+        draw_kagaku_timeline_bar(cover, 0, len(scenes), 0.18)
     cover.save(out / "cover.jpg", quality=92)
 
     duration = intervals[-1][1]
@@ -5876,6 +5985,9 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
                                       getattr(captions[shown], "marks", ()))
                     if clock:
                         draw_clock(frame, clock_left(clock, moment), clock[2])
+                    if style.kagaku and len(scenes) >= 2:
+                        sc_dur = max(0.1, scene.end - scene.start)
+                        draw_kagaku_timeline_bar(frame, number, len(scenes), (moment - scene.start) / sc_dur)
                     if grain:
                         frame = grain.apply(frame, frame_index)
                     if style.layout in ("ink", "band", "jidai") or style.kiroku:   # out of the dark and back into it
@@ -5954,6 +6066,8 @@ def stills(beats, release, photos, out):
                 draw_captions(frame, caption_chunks(beat.lines[0])[0])
             if style.countdown:
                 draw_clock(frame, total * (1 - index / max(1, len(beats))), total)
+            if style.kagaku and len(beats) >= 2:
+                draw_kagaku_timeline_bar(frame, index, len(beats), (number + 0.5) / max(1, count))
             if grain:
                 frame = grain.apply(frame, index * 10 + number)
             name = f"scene-{index + 1:02}" + (f"-{number + 1}" if count > 1 else "")

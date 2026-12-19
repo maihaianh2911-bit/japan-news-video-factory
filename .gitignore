@@ -1,4 +1,6 @@
 __pycache__/
 .venv/
+.cache/
 dist/
+dist_local/
 fonts/

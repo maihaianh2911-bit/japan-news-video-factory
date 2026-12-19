@@ -27,10 +27,13 @@ def session():
         urlretrieve(MODEL_URL, f"{path}.part")
         os.replace(f"{path}.part", path)
     opts = onnxruntime.SessionOptions()
+    opts.log_severity_level = 3
     opts.intra_op_num_threads = max(2, min(8, os.cpu_count() or 4))
     opts.inter_op_num_threads = 1
     opts.graph_optimization_level = onnxruntime.GraphOptimizationLevel.ORT_ENABLE_ALL
-    return onnxruntime.InferenceSession(str(path), sess_options=opts, providers=["CPUExecutionProvider"])
+    avail = onnxruntime.get_available_providers()
+    providers = [p for p in ("CUDAExecutionProvider", "DmlExecutionProvider", "CPUExecutionProvider") if p in avail] or ["CPUExecutionProvider"]
+    return onnxruntime.InferenceSession(str(path), sess_options=opts, providers=providers)
 
 
 def depth_map(image):

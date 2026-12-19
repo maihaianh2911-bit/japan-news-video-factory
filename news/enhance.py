@@ -81,11 +81,14 @@ def session():
     import os
     import onnxruntime
     opts = onnxruntime.SessionOptions()
+    opts.log_severity_level = 3
     threads = max(2, min(8, os.cpu_count() or 4))
     opts.intra_op_num_threads = threads
     opts.inter_op_num_threads = 1
     opts.graph_optimization_level = onnxruntime.GraphOptimizationLevel.ORT_ENABLE_ALL
-    return onnxruntime.InferenceSession(str(MODEL), sess_options=opts, providers=["CPUExecutionProvider"])
+    avail = onnxruntime.get_available_providers()
+    providers = [p for p in ("CUDAExecutionProvider", "DmlExecutionProvider", "CPUExecutionProvider") if p in avail] or ["CPUExecutionProvider"]
+    return onnxruntime.InferenceSession(str(MODEL), sess_options=opts, providers=providers)
 
 
 def four_times(image):

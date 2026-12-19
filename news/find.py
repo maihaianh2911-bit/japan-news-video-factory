@@ -1093,9 +1093,14 @@ def video_find(words, k, out):
         if len(kept) == VIDEO_KEEP:
             break
         name = f"{k}-{len(kept) + 1}.mp4"
+        url_str = entry.pop("url")
+        is_wiki = "wikimedia.org" in url_str
         try:
-            with GATE:
-                seconds, width, height = video_cut(entry.pop("url"), out / name, agent)
+            if is_wiki:
+                with GATE:
+                    seconds, width, height = video_cut(url_str, out / name, agent)
+            else:
+                seconds, width, height = video_cut(url_str, out / name, agent)
         except (OSError, ValueError, KeyError, IndexError, subprocess.SubprocessError) as error:
             detail = getattr(error, "stderr", "") or ""
             detail = detail.decode("utf-8", "replace") if isinstance(detail, bytes) else str(detail)
@@ -1103,7 +1108,7 @@ def video_find(words, k, out):
             (out / name).unlink(missing_ok=True)
             continue
         finally:
-            time.sleep(1)
+            time.sleep(1.0 if is_wiki else 0.15)
         if seconds < 2 or min(width, height) < 360:
             (out / name).unlink(missing_ok=True)
             continue
@@ -1353,27 +1358,27 @@ def nasa_video_search(words):
     """NASA Image & Video Library (video:nasa:<words>): Public Domain space & Earth science .mp4 footage."""
     raw = web_get(NASA_SEARCH + "?" + urlencode({"q": words, "media_type": "video", "page_size": 12}), timeout=30)
     items = (json.loads(raw).get("collection") or {}).get("items") or []
-    entries = []
-    for item in items:
+
+    def resolve_item(item):
         meta = (item.get("data") or [{}])[0]
         nasa_id, manifest = meta.get("nasa_id") or "", item.get("href") or ""
         if not nasa_id or not manifest:
-            continue
+            return None
         try:
             assets = json.loads(web_get(manifest.replace("http://", "https://", 1), timeout=20))
         except Exception:
-            continue
+            return None
         mp4s = [str(a).replace("http://", "https://", 1) for a in (assets if isinstance(assets, list) else [])
                 if isinstance(a, str) and a.lower().endswith(".mp4")]
         if not mp4s:
-            continue
+            return None
         picked = (next((u for u in mp4s if "~large.mp4" in u), None)
                   or next((u for u in mp4s if "~medium.mp4" in u), None)
                   or next((u for u in mp4s if "~orig.mp4" in u), None)
                   or mp4s[0])
         center = plain(meta.get("secondary_creator") or meta.get("center") or "NASA")
         artist = center if "NASA" in center.upper() else f"NASA / {center}"
-        entries.append({
+        return {
             "title": plain(meta.get("title") or nasa_id)[:140],
             "page": f"https://images.nasa.gov/details/{quote(nasa_id)}",
             "url": picked,
@@ -1381,9 +1386,16 @@ def nasa_video_search(words):
             "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
             "artist": artist[:100],
             "description": plain(meta.get("description") or "")[:240],
-        })
-        if len(entries) >= VIDEO_KEEP * 2:
-            break
+        }
+
+    entries = []
+    if items:
+        with ThreadPoolExecutor(max_workers=min(4, len(items))) as pool:
+            for res in pool.map(resolve_item, items):
+                if res:
+                    entries.append(res)
+                    if len(entries) >= VIDEO_KEEP * 2:
+                        break
     return entries
 
 
@@ -1524,18 +1536,22 @@ def main():
     for k, query in enumerate(story.get("searches", []), 1):
         if done.get(k) == query:
             continue
-        lanes.setdefault(search_lane(query), []).append((k, query))
+        lane_name = search_lane(query)
+        if lane_name == "nasa":
+            lane_name = f"nasa-{k % 3}"
+        lanes.setdefault(lane_name, []).append((k, query))
 
     for k, query in lanes.pop("local", ()):
         run_one(k, query, pause=False)
 
     if lanes:
-        def run_lane(items: list[tuple[int, str]]):
+        def run_lane(lane_key: str, items: list[tuple[int, str]]):
+            needs_pause = not lane_key.startswith("nasa-")
             for k, query in items:
-                run_one(k, query, pause=True)
+                run_one(k, query, pause=needs_pause)
 
-        with ThreadPoolExecutor(max_workers=min(4, len(lanes))) as pool:
-            futures = [pool.submit(run_lane, items) for items in lanes.values()]
+        with ThreadPoolExecutor(max_workers=min(6, len(lanes))) as pool:
+            futures = [pool.submit(run_lane, lkey, items) for lkey, items in lanes.items()]
             for fut in futures:
                 fut.result()
 
