@@ -1,6 +1,7 @@
 {
-  "stage": "find",
+  "stage": "render",
   "issue": 321,
+  "review": "17/17",
   "title": "もし直径1キロの小惑星が「東京湾」に落ちたら…衝突0.1秒後から日本を襲う衝撃のタイムライン",
   "date": "2026-12-22",
   "source": "NASA 惑星防衛局（PDCO）・インペリアル・カレッジ衝突物理モデル",
@@ -63,7 +64,12 @@
       "label": "東京湾へ突入",
       "value": "東京湾へ突入",
       "headline": "直径1キロの小惑星が秒速20キロで落下",
-      "why": "0.0s mở ngay bằng đại cảnh 9:16 thiên thạch rực lửa lao thẳng xuống Vịnh Tokyo và cầu Rainbow Bridge kèm cú giật punch-in + clip thiên thạch 4K của NASA",
+      "why": "0.0s mở ngay bằng đại cảnh 9:16 thiên thạch rực lửa lao thẳng xuống Vịnh Tokyo và cầu Rainbow Bridge kèm cú giật punch-in + clip thiên thạch 1080p của NASA + đại cảnh so sánh kích thước với Tháp Tokyo",
+      "photo": [
+        {"pick": "2-1", "line": 0, "move": "punch-in", "focus": [0.5, 0.48]},
+        {"pick": "16-5", "line": 1, "start": 2.0, "focus": [0.5, 0.5]},
+        {"pick": "3-1", "line": 2, "move": "push-in", "focus": [0.5, 0.48]}
+      ],
       "lines": [
         {
           "text": "もし直径1キロの小惑星が、突然「東京湾」に落ちたら？",
@@ -85,7 +91,11 @@
       "value": "衝突 0.1秒後",
       "headline": "第2の太陽と半径30キロの熱線",
       "cut": "flash",
-      "why": "lóe sáng trắng vàng đúng khoảnh khắc 0.1 giây sau va chạm khi vòm chớp nhiệt Mặt Trời thứ 2 bùng lên trên Vịnh Tokyo",
+      "why": "lóe sáng trắng vàng đúng khoảnh khắc 0.1 giây sau va chạm khi vòm chớp nhiệt Mặt Trời thứ 2 bùng lên trên Vịnh Tokyo và đốt cháy hàng cây đại lộ",
+      "photo": [
+        {"pick": "4-1", "line": 0, "move": "punch-in", "focus": [0.5, 0.58]},
+        {"pick": "5-1", "line": 1, "move": "push-in", "focus": [0.5, 0.52]}
+      ],
       "lines": [
         {
           "text": "衝突0.1秒後、東京の空に「第2の太陽」が出現します。",
@@ -102,7 +112,11 @@
       "value": "衝突 3秒後",
       "headline": "東京湾が蒸発し直径15キロのクレーター",
       "cut": "hard",
-      "why": "cắt thẳng đầy uy lực sang đại cảnh nước Vịnh Tokyo bốc hơi trắng xóa lộ ra hố va chạm đường kính 15km đỏ rực",
+      "why": "cắt thẳng đầy uy lực sang đại cảnh nước Vịnh Tokyo bốc hơi trắng xóa lộ ra hố va chạm đường kính 15km đỏ rực và clip NASA bắn tung đất đá bề mặt",
+      "photo": [
+        {"pick": "6-1", "line": 0, "move": "reveal", "focus": [0.5, 0.5]},
+        {"pick": "16-2", "line": 1, "start": 6.6, "focus": [0.5, 0.5]}
+      ],
       "lines": [
         {
           "text": "3秒後、浅い東京湾の海水が丸ごと一瞬で蒸発します。",
@@ -119,7 +133,11 @@
       "value": "衝突 15〜45秒後",
       "headline": "M7.8の激震と秒速300メートルの衝撃波",
       "cut": "zoom",
-      "why": "phóng vụt theo tốc độ truyền sóng địa chấn M7.8 và sóng xung kích siêu thanh quét vỡ kính cao ốc trung tâm Tokyo",
+      "why": "phóng vụt theo tốc độ truyền sóng địa chấn M7.8 làm tàu Shinkansen phanh khẩn cấp tóe lửa và sóng xung kích siêu thanh quét qua Tháp Tokyo",
+      "photo": [
+        {"pick": "7-1", "line": 0, "move": "punch-in", "focus": [0.5, 0.5]},
+        {"pick": "8-1", "line": 1, "move": "push-in", "focus": [0.5, 0.45]}
+      ],
       "lines": [
         {
           "text": "15秒後、音が届く前にマグニチュード7.8の激震が関東を直撃。",
@@ -137,6 +155,10 @@
       "headline": "100メートルの津波と日本列島の火の雨",
       "cut": "hard",
       "why": "cắt thẳng sang bức tường sóng thần 100m tràn bờ cảng và bầu trời núi Phú Sĩ đỏ rực mưa đá nóng chảy rơi trở lại từ quỹ đạo",
+      "photo": [
+        {"pick": "9-1", "line": 0, "move": "rise", "focus": [0.5, 0.52]},
+        {"pick": "10-1", "line": 1, "move": "pull-back", "focus": [0.5, 0.48]}
+      ],
       "lines": [
         {
           "text": "3分後、湾から押し出された高さ100メートルの津波が沿岸を襲います。",
@@ -153,7 +175,11 @@
       "value": "衝突 1か月後",
       "headline": "太陽が遮られ真夏の東京に雪が降る",
       "cut": "dip",
-      "why": "tối dần rồi mở ra khung cảnh mùa đông va chạm u ám phủ tro tuyết giữa mùa hè tại giao lộ Tokyo",
+      "why": "tối dần sang clip Mặt Trời bị che khuất của NASA rồi mở ra khung cảnh mùa đông va chạm u ám phủ tro tuyết giữa mùa hè tại đại lộ Tokyo",
+      "photo": [
+        {"pick": "21-4", "line": 0, "start": 13.2, "focus": [0.5, 0.5]},
+        {"pick": "11-1", "line": 1, "move": "push-in", "focus": [0.5, 0.52]}
+      ],
       "lines": [
         {
           "text": "さらに1か月後、生き延びた人々を「衝突の冬」が襲います。",
@@ -170,7 +196,13 @@
       "value": "残り 24時間",
       "headline": "NASAの惑星防衛と太陽の死角",
       "cut": "flash",
-      "why": "lóe sáng sang cảnh tàu DART của NASA đâm lệch quỹ đạo tiểu hành tinh và kết thúc bằng câu hỏi sinh tồn 24 giờ cuối kích thích bình luận",
+      "why": "lóe sáng sang cảnh tàu DART của NASA đâm lệch quỹ đạo tiểu hành tinh, bão lóa Mặt Trời che khuất thiên thạch và kết thúc bằng câu hỏi sinh tồn 24 giờ trên ban công Vịnh Tokyo nối vòng mượt về cảnh mở đầu",
+      "photo": [
+        {"pick": "14-1", "line": 0, "start": 16.3, "focus": [0.5, 0.5]},
+        {"pick": "21-1", "line": 1, "start": 15.0, "focus": [0.62, 0.5]},
+        {"pick": "12-1", "move": "push-in", "focus": [0.5, 0.5]},
+        {"pick": "13-1", "line": 2, "move": "close-up", "focus": [0.5, 0.46]}
+      ],
       "lines": [
         {
           "text": "NASAは探査機をぶつけて小惑星の軌道を変える実験に成功しました。",

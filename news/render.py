@@ -561,33 +561,88 @@ def balanced(parts, fits, size):
     return groups[::-1]
 
 
+KAGAKU_ATOMIC_TOKEN_RE = re.compile(
+    r"「[^」]{1,12}」|『[^』]{1,12}』"
+    r"|(?:マッハ|マグニチュード|マイナス|時速|秒速|直径|半径|高さ|水深)\s*[0-9０-９]+(?:[.,][0-9０-９]+)?(?:億|万|千|百)?(?:キロメートル|キロ|km/s|km|m/s|メートル|m|度|℃|倍)?"
+    r"|[0-9０-９]+(?:[.,][0-9０-９]+)?(?:億|万|千|百)?(?:秒後|分後|時間後|日後|か月後|年後|秒|分|時間|日|年|km/s|km|キロ|m|メートル|cm|倍|度|℃|％|%|G|トン)"
+)
+
+
+def _kagaku_tokens(seg: str, width: int, face) -> list[str]:
+    """Tokenize Japanese text for 'kagaku' while keeping short quoted terms and numbers+units unbreakable."""
+    out: list[str] = []
+    pos = 0
+    for m in KAGAKU_ATOMIC_TOKEN_RE.finditer(seg):
+        if m.start() > pos:
+            for part in phrases(seg[pos:m.start()]):
+                out.extend(split_wide(part, width, face))
+        atom = m.group(0)
+        # Attach trailing Japanese particle/comma so particles never wrap onto the start of the next row
+        end = m.end()
+        while end < len(seg) and seg[end] in "のはがをにへでとやも、。！？":
+            atom += seg[end]
+            end += 1
+            if atom[-1] in "、。！？":
+                break
+        out.extend(split_wide(atom, width, face))
+        pos = end
+    if pos < len(seg):
+        for part in phrases(seg[pos:]):
+            out.extend(split_wide(part, width, face))
+    return [t for t in out if t]
+
+
+def _kagaku_caption_chunks(line: str) -> list[str]:
+    """Semantic, balanced 1-2 row caption chunker for 'kagaku' v2.0 (no 4-char orphan time stubs, no broken quotes)."""
+    face = tabi_font(62)
+    width = 910
+    tokens = _kagaku_tokens(line, width, face)
+    if not tokens:
+        return []
+
+    def one_row(group):
+        return face.getlength("".join(group)) <= width
+
+    def wrap_two(group):
+        return ["".join(r).strip() for r in balanced(group, one_row, face.getlength)]
+
+    full_rows = wrap_two(tokens)
+    if len(full_rows) <= 2:
+        return ["\n".join(full_rows)]
+
+    # Prefer splitting at a natural comma if both halves are substantial (>= 8 chars) and fit in <= 2 rows
+    best_split = None
+    best_diff = 1e9
+    total_len = face.getlength(line)
+    for i in range(1, len(tokens)):
+        left_s = "".join(tokens[:i])
+        right_s = "".join(tokens[i:])
+        if len(left_s.strip()) < 7 or len(right_s.strip()) < 7:
+            continue
+        l_rows = wrap_two(tokens[:i])
+        r_rows = wrap_two(tokens[i:])
+        if len(l_rows) <= 2 and len(r_rows) <= 2:
+            diff = abs(face.getlength(left_s) - total_len / 2)
+            if left_s.endswith(("、", "，")):
+                diff -= 260  # strongly prefer comma boundary when balanced
+            if diff < best_diff:
+                best_diff = diff
+                best_split = ("\n".join(l_rows), "\n".join(r_rows))
+    if best_split:
+        return [best_split[0], best_split[1]]
+
+    groups = balanced(tokens, lambda g: len(wrap_two(g)) <= 2, face.getlength)
+    return ["\n".join(wrap_two(g)) for g in groups]
+
+
 def caption_chunks(line):
     """Split a spoken line into captions of one or two lines, broken only between Japanese phrases."""
-    face = tabi_font(66) if style.kagaku else face_of(style.family, CAPTION_SIZE, True)
-    # "showa", "kiroku" (and the board frames): shorter captions, printed larger
-    width = 860 if style.kagaku else (SHOWA_CHUNK if style.retro or style.kiroku or style.uchu or style.fushi else CAPTION_WIDTH)
     line = re.sub(r"([0-9０-９])パーセント", r"\g<1>％", line)
-    if style.kagaku and ("、" in line or "，" in line) and face.getlength(line) > width * 1.85:
-        clauses = [c for c in re.split(r"(?<=[、，])", line) if c.strip()]
-        if len(clauses) > 1:
-            merged: list[str] = []
-            for cl in clauses:
-                if merged and len(merged[-1]) + len(cl) <= 24:
-                    merged[-1] += cl
-                else:
-                    merged.append(cl)
-            if len(merged) > 1:
-                out_chunks: list[str] = []
-                for seg in merged:
-                    seg_pieces = [piece for part in phrases(seg) for piece in split_wide(part, width, face)]
-                    if not seg_pieces:
-                        continue
-                    seg_one = lambda group, f=face, w=width: f.getlength("".join(group)) <= w
-                    seg_lines = lambda group, so=seg_one, f=face: ["".join(r).strip() for r in balanced(group, so, f.getlength)]
-                    for grp in balanced(seg_pieces, lambda g, sl=seg_lines: len(sl(g)) <= 2, face.getlength):
-                        out_chunks.append("\n".join(seg_lines(grp)))
-                if out_chunks:
-                    return out_chunks
+    if style.kagaku:
+        return _kagaku_caption_chunks(line)
+    face = face_of(style.family, CAPTION_SIZE, True)
+    # "showa", "kiroku" (and the board frames): shorter captions, printed larger
+    width = SHOWA_CHUNK if style.retro or style.kiroku or style.uchu or style.fushi else CAPTION_WIDTH
     pieces = [piece for part in phrases(line) for piece in split_wide(part, width, face)]
     if not pieces:
         return []
@@ -4758,7 +4813,7 @@ KAGAKU_AUTO_NUM_RE = re.compile(
 def _kagaku_caption_layers(keywords_key: tuple, caption: str) -> tuple[Image.Image, Image.Image, Image.Image, list[list[float]], int]:
     """Pre-render (backdrop_plate, pale_text, active_text, char_x_edges, box_height) for 2-tier full-bleed 'kagaku' v2.0."""
     rows = [r for r in caption.splitlines() if r.strip()] or [""]
-    cap_size = 66
+    cap_size = 62
     face = tabi_font(cap_size)
     while cap_size > 46 and any(face.getlength(r) > 920 for r in rows):
         cap_size -= 2
