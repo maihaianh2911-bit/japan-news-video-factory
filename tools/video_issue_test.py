@@ -83,7 +83,8 @@ def main():
         (tool.title_of(9, "題", "ý") == "[9. Thực phẩm & Sức khỏe] 題 — ý", "channel 9 writes its food & health title"),
         (tool.title_of(10, "題", "ý") == "[10. Đền chùa & Lễ nghi Nhật] 題 — ý", "channel 10 writes its Shinto shrine title"),
         (tool.title_of(11, "題", "ý") == "[11. Du lịch – Phương tiện & Thế giới] 題 — ý", "channel 11 writes its travel, transit & world title"),
-        (tool.title_of(12, "題", "ý") == "[12. Truyện 2ch gia đình A] 題 — ý", "channel 12 keeps its 2ch title"),
+        (tool.title_of(6, "題", "ý") == "[6. Hoài niệm Shōwa & Bong Bóng] 題 — ý", "channel 6 writes its Shōwa & Bubble nostalgia title"),
+        (tool.title_of(12, "題", "ý") == "[12. Tâm lý Vợ chồng & Gia đình] 題 — ý", "channel 12 writes its marital & family psychology title"),
         (tool.title_of(13, "題", "ý") == "[13. Tâm lý người trưởng thành] 題 — ý", "channel 13 writes its adult psychology title"),
         (tool.title_of(14, "題", "ý") == "[14. Bí ẩn Bản đồ & Địa lý] 題 — ý", "channel 14 writes its geography mystery title"),
         (tool.story_name("stories/2026-12-14-x.json") == "2026-12-14-x", "a story's name is its file's"),
@@ -116,8 +117,9 @@ def main():
         (stops(story("雅子さまは静かに答えました。", style="magazine", kicker="皇室秘話"), 7),
          "an imperial seal stops under other channels"),
         # the frames made for dedicated channels
-        (tool.FRAMES == {"kagaku": {2}, "jintai": {3}, "yasei": {4}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "okane": {7}, "bbs": {7}, "edo": {8},
-                         "shoku": {9}, "showa": {9}, "jinja": {10}, "tabi": {11}, "2ch": {12}, "neon": {13}, "chiri": {14}},
+        (tool.FRAMES == {"kagaku": {2}, "jintai": {3}, "yasei": {4}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "showa_cinema": {6},
+                         "okane": {7}, "bbs": {7}, "edo": {8}, "shoku": {9}, "showa": {9}, "jinja": {10}, "tabi": {11},
+                         "2ch": {12}, "kotoba": {12}, "neon": {13}, "otona": {13}, "chiri": {14}},
          "dedicated frames guard all specialized channels"),
         (not stops(kagaku, 2) and stops(kagaku, 6) and stops(kagaku, 14), "kagaku is channel 2's"),
         (not stops(jintai, 3) and stops(jintai, 9) and stops(jintai, 13), "jintai is channel 3's"),
@@ -622,6 +624,30 @@ def main():
              "rows": [{"label": "角膜（目の表面）", "value": "最大24時間", "share": 0.4}, {"label": "皮膚の細胞", "value": "数日間生存", "share": 1.0, "accent": True}],
          })(2.5).size == (1080, 1920),
          "jintai_problems enforces Channel 3 seals, 0% shoku overlap firewall, countdown 第1位, callout bounds, jintai_zu diagram & >=40% .mp4 video"),
+        (not stops(story("夫が黙って皿を洗っていました。", style="kotoba", kicker="夫婦の本音"), 12, name="2026-12-23-x")
+         and stops(story("夫が黙って皿を洗っていました。", style="kotoba", kicker="夫婦の本音"), 13, name="2026-12-23-x")
+         and not stops(story("50代で手放してよかった習慣。", style="otona", kicker="大人の心理"), 13, name="2026-12-23-x")
+         and stops(story("50代で手放してよかった習慣。", style="otona", kicker="大人の心理"), 12, name="2026-12-23-x")
+         and not stops(story("1989年の金曜日の夜、タクシーは止まりませんでした。", style="showa_cinema", kicker="バブル時代"), 6, name="2026-12-23-x")
+         and stops(story("1989年の金曜日の夜、タクシーは止まりませんでした。", style="showa_cinema", kicker="バブル時代"), 1, name="2026-12-23-x"),
+         "Cinema v3.0 frames kotoba (K12), otona (K13), and showa_cinema (K6) guard their exact channels"),
+        (bool(custom.ai_prose_problems({"scenes": [{"lines": ["文字どおり世界が止まりました。"]}]}, name="2026-12-23-x"))
+         and bool(custom.ai_prose_problems({"scenes": [{"lines": ["それは単なる節約ではなく生存戦略だったのです。"]}]}, name="2026-12-23-x"))
+         and not custom.ai_prose_problems({"scenes": [{"lines": ["文字どおり世界が止まりました。"]}]}, name="2026-12-20-x")
+         and not custom.ai_prose_problems({"scenes": [{"lines": ["翌朝、机の上には鍵だけが置かれていました。"]}]}, name="2026-12-23-x"),
+         "ai_prose_problems blocks AI translationese clichés on Cinema v3.0 stories without breaking legacy dates"),
+        (bool(custom.kotoba_problems({
+             "style": "kotoba", "kicker": "夫婦の本音", "title": "いい夫婦ほど会話が少ない",
+             "scenes": [{"lines": ["この動画をパートナーにLINEで送ってください。"]}],
+         }))
+         and not custom.kotoba_problems({
+             "style": "kotoba", "kicker": "夫婦の本音", "title": "いい夫婦ほど会話が少ない",
+             "scenes": [
+                 {"lines": [{"text": "いい夫婦ほど、実は会話が少ない。", "quote": True}, "沈黙が気まずくない関係だけが残ります。"]},
+                 {"lines": ["言葉で埋めなくても安心できるからです。"]},
+             ],
+         }),
+         "kotoba_problems enforces @kano_kotoba inner-voice realism and blocks LINE share-bait"),
     ])
     failed = [what for passed, what in checks if not passed]
     for what in failed:

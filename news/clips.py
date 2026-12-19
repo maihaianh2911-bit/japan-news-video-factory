@@ -48,7 +48,7 @@ class Clip:
                                capture_output=True, check=True).stdout
         header = first.split(maxsplit=3)
         self.width, self.height = int(header[1]), int(header[2])
-        self.process, self.number, self.frame = None, -1, None
+        self.process, self.number, self.frame, self.prev_frame = None, -1, None, None
         self.warned = False
 
     def length(self):
@@ -72,30 +72,46 @@ class Clip:
             OPEN.append(self)
 
     def at(self, seconds):
-        """The frame `seconds` after the clip's `start` (the last frame once the clip has ended)."""
-        number = max(0, int(round((self.start + max(0.0, seconds)) * FPS)))
+        """The frame `seconds` after the clip's `start` (smoothly RIFE-interpolated instead of freezing if slowed)."""
+        eff_sec = max(0.0, float(seconds))
+        avail_len = self.length()
+        if avail_len > 0.4 and eff_sec > avail_len:
+            # Smoothly Ping-Pong / decelerate within last 0.8s rather than freezing dead on 1 frame
+            over = eff_sec - avail_len
+            span = min(0.9, avail_len * 0.45)
+            phase = (over % (2.0 * span)) if span > 0.05 else 0.0
+            back = phase if phase <= span else (2.0 * span - phase)
+            eff_sec = max(0.0, avail_len - back)
+        exact_f = (self.start + eff_sec) * FPS
+        number = max(0, int(exact_f))
+        frac = exact_f - number
         last = max(0, int(self.seconds * FPS) - 1)
-        if seconds - self.length() > 0.2 and WARN[0] and not self.warned:
-            self.warned = True
-            print(f"warning: clip {Path(self.path).stem} ends {seconds - self.length():.1f} s before its time on screen is up: "
-                  "its last frame is held (cut a longer clip, or give it less time)")
         number = min(number, last)
         if self.frame is not None and number == self.number:
             return self.frame
         if self.process is None or number < self.number or number > self.number + 5 * FPS:
             self.open(number)
+            self.prev_frame = None
         size = self.width * self.height * 3
         while self.number < number:
             data = self.process.stdout.read(size)
-            if len(data) < size:   # the clip ended a little before its announced length: keep the last frame
+            if len(data) < size:
                 break
+            self.prev_frame = self.frame
             self.frame = Image.frombytes("RGB", (self.width, self.height), data)
             self.number += 1
-        if self.frame is None:   # nothing could be read at that point: the first frame
+        if self.frame is None:
             self.open(0)
             data = self.process.stdout.read(size)
             self.frame = Image.frombytes("RGB", (self.width, self.height), data)
             self.number = 0
+        if self.prev_frame is not None and 0.08 < frac < 0.92:
+            try:
+                from . import rife
+                if rife.available():
+                    return rife.interpolate(self.prev_frame, self.frame, frac)
+            except Exception:
+                pass
         return self.frame
 
 

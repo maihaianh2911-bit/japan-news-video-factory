@@ -33,6 +33,11 @@ DEFAULT_VV_CANDIDATES = (
     Path(r"C:\Users\Administrator\.gemini\antigravity\scratch\tools\voicevox\windows-cpu\run.exe"),
     Path.home() / ".cache" / "voicevox-0.26.1" / "linux-cpu-x64" / "run",
 )
+AIVIS_URL = os.environ.get("AIVIS_URL", "http://127.0.0.1:10101")
+DEFAULT_AIVIS_CANDIDATES = (
+    Path(r"C:\Users\Administrator\.gemini\antigravity\scratch\tools\aivisspeech\Windows-x64\run.exe"),
+    Path.home() / ".cache" / "aivisspeech" / "Linux-x64" / "run",
+)
 DEFAULT_FFMPEG_DIRS = (
     Path(r"C:\Users\Administrator\.gemini\antigravity\scratch\tools\ffmpeg"),
 )
@@ -48,12 +53,47 @@ def ensure_ffmpeg_on_path() -> None:
     sys.exit("error: ffmpeg / ffprobe not found on PATH.")
 
 
-def voicevox_alive() -> bool:
+def _engine_alive(base_url: str) -> bool:
     try:
-        with urllib.request.urlopen(f"{VOICEVOX_URL}/version", timeout=2) as r:
+        with urllib.request.urlopen(f"{base_url}/version", timeout=2) as r:
             return r.status == 200
     except Exception:
         return False
+
+
+def voicevox_alive() -> bool:
+    return _engine_alive(VOICEVOX_URL)
+
+
+def ensure_aivis():
+    if _engine_alive(AIVIS_URL):
+        return None
+    if os.name == "nt":
+        try:
+            import ctypes
+            ctypes.windll.kernel32.SetConsoleOutputCP(65001)
+            ctypes.windll.kernel32.SetConsoleCP(65001)
+        except Exception:
+            pass
+    exe = next((c for c in DEFAULT_AIVIS_CANDIDATES if c.exists()), None)
+    if exe is None:
+        sys.exit("error: AivisSpeech engine is not running on 127.0.0.1:10101 and no local binary was found.")
+    print(f"[turbo] Starting local GPU AivisSpeech 1.3.1 engine: {exe} ...", flush=True)
+    env = os.environ.copy()
+    env["PYTHONUTF8"] = "1"
+    env["PYTHONIOENCODING"] = "utf-8"
+    creation = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+    proc = subprocess.Popen(
+        [str(exe), "--host", "127.0.0.1", "--port", "10101", "--use_gpu"],
+        env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, creationflags=creation,
+    )
+    t0 = time.perf_counter()
+    for _ in range(60):
+        if _engine_alive(AIVIS_URL):
+            print(f"[turbo] AivisSpeech GPU ready in {time.perf_counter() - t0:.1f}s!", flush=True)
+            return proc
+        time.sleep(0.5)
+    sys.exit("error: AivisSpeech engine did not respond on 127.0.0.1:10101 within 30s.")
 
 
 def ensure_voicevox():
@@ -209,7 +249,12 @@ def main() -> None:
     subprocess.run([sys.executable, "-m", "news.custom", str(story_path), str(find_dir)], cwd=str(REPO), check=True)
     t_find = time.perf_counter() - t_find0
 
-    ensure_voicevox()
+    story_meta = json.loads(story_path.read_text(encoding="utf-8"))
+    sp_choice = str(story_meta.get("speaker") or "").strip().lower()
+    if sp_choice.startswith("aivis"):
+        ensure_aivis()
+    else:
+        ensure_voicevox()
 
     t_ren0 = time.perf_counter()
     print(f"[turbo] 3/4 Rendering 1080x1920 @ 30fps on GPU (ONNX DirectML/CUDA + NVENC) ...", flush=True)

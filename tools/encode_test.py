@@ -23,6 +23,7 @@ ALL_STYLES = (
     "news", "paper", "story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken",
     "square", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch",
     "kiroku", "chiri", "neon", "edo", "kagaku", "yasei", "mukashi", "okane", "shoku", "jinja", "ura",
+    "tabi", "jintai", "kotoba", "otona", "showa_cinema",
 )
 
 
@@ -41,7 +42,8 @@ def _encode_one(args: tuple[str, str, str, str]) -> str:
     scene_beats, scene_release = beats, release
     if name in ("story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa",
                 "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "kiroku", "chiri",
-                "neon", "edo", "kagaku", "yasei", "mukashi", "okane", "shoku", "jinja", "ura"):
+                "neon", "edo", "kagaku", "yasei", "mukashi", "okane", "shoku", "jinja", "ura",
+                "tabi", "jintai", "kotoba", "otona", "showa_cinema"):
         tone = folder / "tone.ogg"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "sine=frequency=330:duration=2",
                         "-c:a", "libvorbis", str(tone)], check=True)
@@ -76,7 +78,7 @@ def _encode_one(args: tuple[str, str, str, str]) -> str:
         if name == "yasei":
             scene_release = replace(scene_release, kicker="野生と深海の謎",
                                     extra={"scene_yaseis": [None, None], "line_yellows": [(False,), (True,)]})
-        if name in ("edo", "kagaku", "mukashi", "okane", "shoku", "jinja"):
+        if name in ("edo", "kagaku", "mukashi", "okane", "shoku", "jinja", "tabi", "jintai", "kotoba", "otona", "showa_cinema"):
             scene_beats = [scene_beats[0], replace(scene_beats[1], value="1つ目", evidence="要点チェック：重要データ"), *scene_beats[2:]]
             scene_release = replace(scene_release, kicker="特集アーカイブ")
         if name in ("square", "mochi"):

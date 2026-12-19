@@ -2,6 +2,7 @@
 from dataclasses import dataclass
 from io import BytesIO
 import json
+import os
 import subprocess
 from pathlib import Path
 from urllib.parse import urlencode
@@ -10,7 +11,9 @@ import wave
 
 from .render import caption_chunks, reading_weight
 
-VOICEVOX = "http://127.0.0.1:50021"
+VOICEVOX = os.environ.get("VOICEVOX_URL", "http://127.0.0.1:50021")
+AIVIS = os.environ.get("AIVIS_URL", "http://127.0.0.1:10101")
+_ACTIVE_BASE_URL = None
 
 
 @dataclass(frozen=True)
@@ -138,13 +141,30 @@ def line_captions(chunks, position, duration, times, exact):
 
 
 def request(path, *, params=None, data=None):
-    url = VOICEVOX + path + (f"?{urlencode(params)}" if params else "")
+    base = _ACTIVE_BASE_URL or os.environ.get("VOICEVOX_URL") or VOICEVOX
+    url = base + path + (f"?{urlencode(params)}" if params else "")
     headers = {"Content-Type": "application/json"} if data else {}
     with urlopen(Request(url, data=data, headers=headers), timeout=90) as response:
         return response.read()
 
 
-SPEAKER, STYLE = "青山龍星", "ノーマル"   # the one voice of every channel; a story's "speaker" is ignored
+SPEAKER, STYLE = "青山龍星", "ノーマル"   # default flagship narrator; "aivis:<name>/<style>" selects AivisSpeech 1.3.1
+
+
+def is_aivis_choice(choice: str = "") -> bool:
+    return isinstance(choice, str) and choice.strip().lower().startswith("aivis")
+
+
+def parse_aivis_voice(choice: str = "") -> tuple[str, str]:
+    """Parse 'aivis', 'aivis:まお', or 'aivis:まお/おちつき' -> (speaker_name, style_name)."""
+    raw = (choice or "").strip()
+    after = raw.partition(":")[2].strip() if ":" in raw else ""
+    if not after:
+        return "まお", "おちつき"
+    if "/" in after:
+        sp, _, st = after.partition("/")
+        return sp.strip() or "まお", st.strip() or "ノーマル"
+    return after, "ノーマル"
 
 
 ROLE_FEMALE_LEAD = ("イッチ", "スレ主", "投稿者", "主", "嫁", "妹", "妻", "娘", "私")
@@ -170,12 +190,16 @@ def role_voice(who: str = "") -> tuple[str, str]:
 
 
 def voice_name(choice=""):
-    """(name, style) of the voice: always 青山龍星/ノーマル on single-narrator channels."""
+    """(name, style) of the voice: 青山龍星/ノーマル by default, or AivisSpeech speaker when `aivis:...` is chosen."""
+    if is_aivis_choice(choice):
+        return parse_aivis_voice(choice)
     return SPEAKER, STYLE
 
 
 def voice_credit(choice="", others=(), beats=(), multi_voice=False):
-    """The credit VOICEVOX asks for, on screen and in credits.txt: "VOICEVOX:<name>" (each voice once)."""
+    """The credit VOICEVOX / AivisSpeech asks for, on screen and in credits.txt."""
+    if is_aivis_choice(choice):
+        return f"AivisSpeech:{parse_aivis_voice(choice)[0]}"
     names = []
     for one in (choice, *others):
         name = voice_name(one)[0]
@@ -286,6 +310,11 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
     `exact` ("fx": text): a caption starts when the voice reaches it, not at its share of the characters.
     `warm` ("neon" style): slightly deeper, calmer late-night baritone warmth (`pitchScale=-0.015`).
     `multi_voice` ("2ch" style): distinct male/female VOICEVOX voices per character `who`."""
+    global _ACTIVE_BASE_URL
+    prev_base = _ACTIVE_BASE_URL
+    use_aivis = is_aivis_choice(speaker_choice)
+    if use_aivis:
+        _ACTIVE_BASE_URL = os.environ.get("AIVIS_URL") or AIVIS
     ids = {}
     speakers_list = None
 
@@ -293,7 +322,12 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
         nonlocal speakers_list
         if not multi_voice:
             if "default" not in ids:
-                ids["default"] = speaker_id()
+                if use_aivis:
+                    sp_n, st_n = parse_aivis_voice(speaker_choice)
+                    speakers_list = json.loads(request("/speakers"))
+                    ids["default"] = speaker_id_for(sp_n, st_n, speakers_list)
+                else:
+                    ids["default"] = speaker_id()
             return ids["default"]
         info = beat.posts[index] if getattr(beat, "posts", ()) and index < len(beat.posts) else None
         v_key = role_voice(info[0] if info else "")
@@ -307,7 +341,8 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
     intervals = []
     position = 0.0
     rate = 24000
-    with wave.open(str(destination), "wb") as output:
+    try:
+      with wave.open(str(destination), "wb") as output:
         output.setparams((1, 2, rate, 0, "NONE", "not compressed"))
         def silence(seconds):
             nonlocal position
@@ -343,10 +378,16 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
                                      pauseLengthScale=0.72, outputSamplingRate=rate, outputStereo=False)
                     wav = request("/synthesis", params={"speaker": speaker}, data=json.dumps(query).encode())
                     with wave.open(BytesIO(wav)) as segment:
-                        if (segment.getnchannels(), segment.getsampwidth(), segment.getframerate()) != (1, 2, rate):
-                            raise ValueError("Unexpected VOICEVOX audio format")
-                        duration = segment.getnframes() / rate
-                        output.writeframesraw(segment.readframes(segment.getnframes()))
+                        ch_n, sw_n, sr_n = segment.getnchannels(), segment.getsampwidth(), segment.getframerate()
+                        raw_pcm = segment.readframes(segment.getnframes())
+                    if (ch_n, sw_n, sr_n) != (1, 2, rate):
+                        raw_pcm = subprocess.run(
+                            ["ffmpeg", "-v", "error", "-f", "wav", "-i", "pipe:0",
+                             "-ac", "1", "-ar", str(rate), "-f", "s16le", "-"],
+                            input=wav, check=True, capture_output=True,
+                        ).stdout
+                    duration = (len(raw_pcm) // 2) / rate
+                    output.writeframesraw(raw_pcm)
                     plain_text = "".join(chunk.replace("\n", "") for chunk in chunks)
                     try:   # the real moment of every character; any surprise in the answer: the estimate, as before
                         times = spoken_times(plain_text, query, duration)
@@ -368,4 +409,6 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
             if b_idx < len(beats) - 1 or not b_punch or not b_punch[-1]:
                 silence(scene_pause)
             intervals.append((start, position))
+    finally:
+        _ACTIVE_BASE_URL = prev_base
     return intervals, captions

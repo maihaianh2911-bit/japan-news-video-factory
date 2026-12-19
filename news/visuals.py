@@ -110,13 +110,15 @@ class Footage:
         return self.cache[number]
 
     def at(self, moment, place):
-        """The frame `moment` seconds into its place of `place` seconds: smoothly sub-frame blended when slowed."""
-        pos = max(0.0, moment) * min(1.0, self.seconds / max(0.1, place)) * self.RATE
+        """The frame `moment` seconds into its place of `place` seconds: RIFE AI optical-flow interpolated when slowed."""
+        rate_scale = min(1.0, self.seconds / max(0.1, place))
+        pos = max(0.0, moment) * rate_scale * self.RATE
         i0 = int(pos)
         frac = pos - i0
         f0 = self.frame(i0)
-        if 0.02 < frac < 0.98 and i0 + 1 < len(self.files):
-            return Image.blend(f0, self.frame(i0 + 1), frac)
+        if rate_scale < 0.96 and 0.08 < frac < 0.92 and i0 + 1 < len(self.files):
+            from . import rife
+            return rife.interpolate(f0, self.frame(i0 + 1), frac)
         return f0
 
 

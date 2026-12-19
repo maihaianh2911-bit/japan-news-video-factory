@@ -19,7 +19,7 @@ from .story import VOICE_CREDIT, japanese_date
 W, H, FPS = 1080, 1920, 30
 # GitHub refuses a file over 100 MB on the renders branch: the video is kept under about 90 MB. Up to about
 # 1 min 50 s it gets the full quality (6 Mbit/s at most); a longer one gets a lower bitrate instead of failing.
-SIZE_BUDGET, MAX_VIDEO_KBPS, AUDIO_KBPS = 88_000_000, 6000, 128
+SIZE_BUDGET, MAX_VIDEO_KBPS, AUDIO_KBPS = 88_000_000, 11000, 160
 FONT = "/usr/share/fonts/opentype/noto/Noto{}CJK"
 WHITE, PAPER, INK = "#ffffff", "#f6f3ec", "#142232"
 NAVY, MUTED, RED, GOLD = "#132133", "#99a9bb", "#b91835", "#ffda76"
@@ -75,6 +75,9 @@ class Style:
     yasei: bool = False            # "yasei": channel 4's uncovered 4K wildlife & deep-sea documentary frame
     tabi: bool = False             # "tabi": channel 11's uncovered 4K travel, transit & world wonders frame
     jintai: bool = False           # "jintai": channel 3's uncovered 4K human body, brain & biological science frame
+    kotoba: bool = False           # "kotoba": channel 12's @kano_kotoba full-bleed realistic family/marital cinema frame
+    otona: bool = False            # "otona": channel 13's serene 50+ Japanese life & adult psychology cinema frame
+    showa_cinema: bool = False     # "showa_cinema": channel 6's full-bleed 1955-1995 Showa & Bubble Kodachrome cinema frame
 
 
 STYLES = {
@@ -277,6 +280,9 @@ STYLES["ura"] = replace(STYLES["nazo"], ura=True)
 STYLES["yasei"] = replace(STYLES["nazo"], yasei=True)
 STYLES["tabi"] = replace(STYLES["meiga"], family="Sans", tabi=True, tag="#0b4f8a", tag_text="#f0f9ff")
 STYLES["jintai"] = replace(STYLES["meiga"], family="Sans", jintai=True, tag="#0f766e", tag_text="#ecfeff")
+STYLES["kotoba"] = replace(STYLES["nazo"], family="Sans", kotoba=True)
+STYLES["otona"] = replace(STYLES["nazo"], family="Serif", otona=True)
+STYLES["showa_cinema"] = replace(STYLES["nazo"], family="Serif", showa_cinema=True)
 style = STYLES["news"]
 KEYWORDS = ()   # "nazo": the words printed in colour in the captions and the hook (the story's "keywords")
 
@@ -4626,32 +4632,14 @@ def transition(old, new, amount, cut=""):
         left, top, right, bottom = area
         width, height = right - left, bottom - top
         before, after = old.crop(area), new.crop(area)
-        if cut == "slide":   # the new scene pushes the old one out to the left
-            shift = round(width * step)
-            moving = Image.new("RGB", (width, height))
-            moving.paste(before, (-shift, 0))
-            moving.paste(after, (width - shift, 0))
+        if cut == "slide":   # Cinema v3.0: optical directional whip-pan with velocity motion-blur
+            from .skia_text import optical_whip_slide
+            moving = optical_whip_slide(before, after, amount)
             frame.paste(moving, (left, top))
-            if 0 < shift < width:
-                ImageDraw.Draw(frame).rectangle((left + width - shift, top, left + width - shift + 3, bottom),
-                                                fill=BAND_GOLD if style.layout == "band" else style.accent)
             return frame
-        # "zoom": the old scene rushes towards the viewer and melts into the new one, which settles from a little close
-        grow = 1 + (0.44 if style.kagaku else 0.35) * step
-        zoomed = before.resize((round(width * grow), round(height * grow)), Image.Resampling.BILINEAR)
-        x, y = (zoomed.width - width) // 2, (zoomed.height - height) // 2
-        zoomed = zoomed.crop((x, y, x + width, y + height))
-        if style.kagaku:
-            # 2-tap radial motion-blur streak during whip-zoom transition
-            grow2 = 1 + 0.24 * step
-            z2 = before.resize((round(width * grow2), round(height * grow2)), Image.Resampling.BILINEAR)
-            x2, y2 = (z2.width - width) // 2, (z2.height - height) // 2
-            zoomed = Image.blend(zoomed, z2.crop((x2, y2, x2 + width, y2 + height)), 0.42)
-        settle = (1.18 - 0.18 * step) if style.kagaku else (1.12 - 0.12 * step)
-        arriving = after.resize((round(width * settle), round(height * settle)), Image.Resampling.BILINEAR)
-        x, y = (arriving.width - width) // 2, (arriving.height - height) // 2
-        arriving = arriving.crop((x, y, x + width, y + height))
-        frame.paste(Image.blend(zoomed, arriving, ease(min(1.0, amount * 1.6))), (left, top))
+        # "zoom": Cinema v3.0 5-tap radial optical lens zoom-blur transition
+        from .skia_text import optical_zoom_transition
+        frame.paste(optical_zoom_transition(before, after, amount), (left, top))
         return frame
     if cut == "dip":
         # Only the scene (picture and its text) goes dark; the header and the foot change quietly and the caption,
@@ -5666,17 +5654,13 @@ def use_speaker(choice):
 
 
 def loudness():
-    """The filters that bring the finished sound to its loudness: -16 LUFS, then, for a story that asks for a louder
-    voice, that much gain (at most 8 dB) and a limiter that keeps the peaks from clipping. (Asking loudnorm itself
-    for a higher target gave only 1.6 dB of the 4.6 asked: it will not push the peaks.)"""
-    chain = "loudnorm=I=-16:TP=-1.5:LRA=7"
-    # the limiter takes back part of the gain: measured, 8 dB of gain gives the 4.6 dB (70 %) asked for
+    """NHK Broadcast Voice EQ (warm 145Hz chest + soft -2.4dB 4.2kHz TTS de-harsh) + -9.3 dB broadcast limiter."""
+    eq = "highpass=f=75,equalizer=f=145:t=q:w=1.1:g=1.8,equalizer=f=4200:t=q:w=1.8:g=-2.4,"
+    chain = eq + "loudnorm=I=-16:TP=-1.5:LRA=7"
     gain = min(14.0, 1.75 * 20 * math.log10(max(0.3, VOICE)))
     if abs(gain) > 0.05:
         chain += f",volume={gain:.1f}dB"
     if VOICE > 2.0:
-        # louder still (owner, 24/11/2026: "tăng voice to hơn 40%", 1.7 → 2.4): the slow limiter above stops at about
-        # -11 LUFS whatever the gain; a quicker one with a higher ceiling reaches -9 (measured: 13 dB → -9.3 LUFS)
         chain += ",alimiter=limit=0.89:attack=1:release=20:level=disabled"
     elif gain > 0.05:
         chain += ",alimiter=limit=0.89:attack=3:release=60:level=disabled"
@@ -5708,10 +5692,10 @@ def codec_args(duration, mixed=False):
     """
     kbps = video_kbps(duration)
     if _has_nvenc():
-        v_args = ["-c:v", "h264_nvenc", "-preset", "p5", "-tune", "hq", "-rc", "vbr", "-cq", "20",
+        v_args = ["-c:v", "h264_nvenc", "-preset", "p6", "-tune", "hq", "-rc", "vbr", "-cq", "18",
                   "-maxrate", f"{kbps}k", "-bufsize", f"{2 * kbps}k", "-pix_fmt", "yuv420p"]
     else:
-        v_args = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+        v_args = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
                   "-maxrate", f"{kbps}k", "-bufsize", f"{2 * kbps}k", "-pix_fmt", "yuv420p"]
     return [*v_args,
             "-c:a", "aac", "-b:a", f"{AUDIO_KBPS}k", *([] if mixed else ["-af", loudness()]),
@@ -5738,14 +5722,17 @@ def hit_graph(hits):
 
 
 def music_args(music, duration, hits=()):
-    """Inputs and audio graph that lay the music (looped if short, faded in and out) under the voice (input 1).
-    `hits`: the moments of the "showa" chapter cards, where a deep hit is mixed into the voice."""
-    level = MUSIC_LUFS + 20 * math.log10(max(0.2, music.volume)) - 20 * math.log10(max(1.0, VOICE))
-    fade_out = max(0.0, duration - 3.0)
-    graph = (hit_graph(hits) +
-             f"[2:a]aformat=channel_layouts=mono,loudnorm=I={level:.1f}:TP=-9:LRA=11,aresample=44100,"
-             f"afade=t=in:st=0:d=2,afade=t=out:st={fade_out:.2f}:d=3,atrim=0:{duration:.2f}[music];"
-             f"[voice][music]amix=inputs=2:duration=first:normalize=0,{loudness()},aresample=44100[mix]")
+    """Cinema v3.0 Broadcast Audio Mixer: lays music under voice with automatic `sidechaincompress` ducking
+    (music gently dips ~3.5dB while voice speaks and swells softly in pauses; 0% synthetic bass thud SFX)."""
+    level = MUSIC_LUFS + 2.2 + 20 * math.log10(max(0.2, music.volume)) - 20 * math.log10(max(1.0, VOICE))
+    fade_out = max(0.0, duration - 2.8)
+    graph = (
+        "[1:a]aformat=sample_rates=44100:channel_layouts=mono,asplit=2[voice][sc];"
+        f"[2:a]aformat=channel_layouts=mono,loudnorm=I={level:.1f}:TP=-9:LRA=11,aresample=44100,"
+        f"afade=t=in:st=0:d=1.6,afade=t=out:st={fade_out:.2f}:d=2.8,atrim=0:{duration:.2f}[bgm_raw];"
+        "[bgm_raw][sc]sidechaincompress=threshold=0.025:ratio=3.2:attack=35:release=380:makeup=1[music];"
+        f"[voice][music]amix=inputs=2:duration=first:normalize=0,{loudness()},aresample=44100[mix]"
+    )
     skip = ["-ss", f"{music.start:.2f}"] if getattr(music, "start", 0) else []
     return [*skip, "-stream_loop", "-1", "-i", music.path], ["-filter_complex", graph, "-map", "0:v", "-map", "[mix]"]
 
@@ -5832,6 +5819,9 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
     if style.okane:
         from . import okane
         return okane.encode_okane(beats, release, photos, demo, intervals, captions, wav, out)
+    if style.kotoba or style.otona or style.showa_cinema:
+        from . import kotoba
+        return kotoba.encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav, out)
     global QUOTE_ON
     board = None
     if style.talk:   # the board frames: where the board stands, before the scenes are laid out
@@ -5870,8 +5860,7 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
 
     duration = intervals[-1][1]
     music = getattr(release, "music", None)
-    hits = [scene.start for scene, beat in zip(scenes, beats)
-            if (style.retro or style.kiroku or (style.fushi and scene.index)) and beat.value]
+    hits = []   # Cinema v3.0 permanent ban: 0% synthetic bass thud/hit SFX on any channel
     inputs, mapping = music_args(music, duration, hits) if music else ([], [])
     cmd = [
         "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
@@ -5949,6 +5938,9 @@ def stills(beats, release, photos, out):
     if style.okane:
         from . import okane
         return okane.stills_okane(beats, release, photos, out)
+    if style.kotoba or style.otona or style.showa_cinema:
+        from . import kotoba
+        return kotoba.stills_cinema_v3(beats, release, photos, out)
     global QUOTE_ON
     grain = Grain() if style.grain else None
     tiles = []

@@ -25,8 +25,10 @@ STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "sce
 STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide", "album", "magazine", "jidai", "goods",
           "kami", "nazo", "jiken", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "bbs", "2ch",
           "countdown", "kiroku", "uchu", "xpost", "fushi", "ikimono", "meiga", "chiri", "neon", "edo",
-          "kagaku", "mukashi", "okane", "shoku", "jinja", "ura", "yasei", "tabi", "jintai")
-UNCOVERED_STYLES = ("edo", "kagaku", "mukashi", "okane", "shoku", "jinja", "ura", "yasei", "tabi", "jintai")
+          "kagaku", "mukashi", "okane", "shoku", "jinja", "ura", "yasei", "tabi", "jintai",
+          "kotoba", "otona", "showa_cinema")
+UNCOVERED_STYLES = ("edo", "kagaku", "mukashi", "okane", "shoku", "jinja", "ura", "yasei", "tabi", "jintai",
+                    "kotoba", "otona", "showa_cinema")
 # "fushi" (channel 14, owner 9/12/2026: "chốt kênh này vào kênh 14", then "Ok chốt, đẩy lên nhánh main thay cho luật
 # cũ"): harsh truths about money and life over drawn Showa caricatures. The first scene is the cover: the "masthead"
 # (the title, FUSHI_TITLE characters at most) in a grey box, the "kicker" (「残酷な理由3選」) under it; a scene's "value"
@@ -408,7 +410,7 @@ def validate(data, name=None):
             problems.append(f'{where}: "points" is a list of 1 to 3 short texts (16 characters at most), got {points!r}')
         # "kiroku": a scene after the title card may go without its red label, as many shots of the sample do
         problems += text_problem(scene.get("headline"), f'{where}: "headline"',
-                                 required=not drawn and data.get("style") not in ("chiri", "ura", "yasei", "okane")
+                                 required=not drawn and data.get("style") not in ("chiri", "ura", "yasei", "okane", "kotoba", "otona", "showa_cinema")
                                  and not (data.get("style") in ("kiroku", *UNCOVERED_STYLES) and number > 1))
         if "map" in scene and scene["map"] is not None:
             if data.get("style") != "chiri" or not isinstance(scene["map"], dict):
@@ -452,7 +454,7 @@ def validate(data, name=None):
                         problems.append(f'{at}: "quote" must be true or false, got {line["quote"]!r}')
                     if "yellow" in line and not isinstance(line["yellow"], bool):
                         problems.append(f'{at}: "yellow" must be true or false, got {line["yellow"]!r}')
-                    problems += post_problems(line, at, talk)
+                    problems += post_problems(line, at, talk, data.get("style"))
                     if "sound" in line:   # the ghost-story channel: a line heard in the source's own sound
                         sound = line["sound"]
                         if (not isinstance(sound, str) or not sound.startswith("stories/media/")
@@ -507,10 +509,26 @@ def validate(data, name=None):
         problems += twoch_problems(data)
         problems += neon_problems(data)
         problems += chiri_problems(data)
+        problems += kotoba_problems(data)
+        problems += ai_prose_problems(data, name)
     return problems
 
 
-TEN_CHANNEL_STYLES = ("magazine", "kagaku", "jintai", "yasei", "ura", "kiroku", "okane", "edo", "shoku", "jinja", "tabi", "2ch")
+TEN_CHANNEL_STYLES = ("magazine", "kagaku", "jintai", "yasei", "ura", "kiroku", "okane", "edo", "shoku", "jinja", "tabi", "2ch",
+                      "kotoba", "otona", "showa_cinema")
+CINEMA_V3_FROM = "2026-12-23"
+AI_TRANSLATIONESE_BANNED = (
+    "文字どおり",
+    "文字通り",
+    "単なる",
+    "過言ではない",
+    "過言ではありません",
+    "究極の省エネを実現",
+    "記憶を静かに伝えているのです",
+    "何よりの証なのです",
+    "気づいただろうか",
+    "笑顔で生きられるのだ",
+)
 BANNED_CAPTION_HASHTAGS = {
     "#皇室の物語", "#皇室秘話", "#令和の皇室", "#皇室の話題", "#昭和の物語",
     "#人体の衝撃科学", "#脳と睡眠の謎", "#体の不思議チェック", "#人体データ",
@@ -556,11 +574,11 @@ SHOKU_BRAND_TABOO = (
     "日清食品", "味の素", "キッコーマン", "ネスレ", "コカ・コーラ", "サントリー", "キリンビバレッジ", "アサヒ飲料",
 )
 SHOKU_SLOW_PREAMBLES = ("健康や手軽さのために", "健康のために毎朝食べているのに")
-JINJA_SEALS = {"神社の作法", "日本の禁忌", "神社の裏知識"}
+JINJA_SEALS = {"神社の作法", "日本の禁忌", "神社の裏知識", "冠婚葬祭の作法", "聖域と禁足地"}
 JINJA_SLOW_PREAMBLES = ("初詣やお参りで良かれと思って", "年末年始や初詣の前にぜひ", "お参りに行くときに知っておきたい")
-TABI_SEALS = {"旅と乗り物の裏知識", "世界の衝撃雑学", "ホテルと空港の謎"}
+TABI_SEALS = {"旅と乗り物の裏知識", "世界の衝撃雑学", "ホテルと空港の謎", "鉄道と新幹線の謎"}
 TABI_SLOW_PREAMBLES = ("旅行に行くときに", "海外旅行が好きな皆さん", "飛行機に乗るときに皆さんは", "日本の美しい絶景を", "死ぬまでに行きたい日本の絶景")
-JINTAI_SEALS = {"人体の衝撃科学", "脳と睡眠の謎", "体の不思議チェック"}
+JINTAI_SEALS = {"人体の衝撃科学", "脳と睡眠の謎", "体の不思議チェック", "体内ミクロ科学"}
 JINTAI_SLOW_PREAMBLES = ("人間の体には", "私たちの体には", "健康のために大切な", "皆さんは毎日", "普段何気なく")
 JINTAI_SHOKU_OVERLAP = ("スーパーの食品", "食品添加物", "原材料名", "コーヒーフレッシュ", "菓子パン", "みりん風調味料", "加工食品")
 JINTAI_MEDICAL_CLAIMS = ("絶対に治る", "がんが消える", "100%治る", "必ず治る")
@@ -795,7 +813,8 @@ def ura_problems(data, extra_caption=""):
             for spam in URA_FUNNEL_SPAM:
                 if spam in txt:
                     problems.append(f'scene {sc_num}, line {ln_num}: "ura" strictly bans course/funnel/bio-link spam {spam!r}')
-    if not has_bw_twist:
+    v3 = isinstance(data.get("date"), str) and data["date"] >= CINEMA_V3_FROM and not data.get("trial")
+    if not has_bw_twist and not v3:
         problems.append('"ura" requires a midpoint B&W cliffhanger twist ("bw_red" in scene.ura.modes or a twist phrase like "だが、本当に怖いのはここからだ。")')
     if data.get("stage") == "render":
         all_picks = [p for sc in scenes for p in picks_of(sc)]
@@ -907,8 +926,10 @@ def okane_problems(data):
     if _count_okane_callouts(sc0) < 1:
         problems.append('scene 1: "okane" requires a red "circle" or "arrow" callout at 0.0s pointing directly at the key detail')
 
-    # 2. Scene 2 (~4.9s): jump straight into 第3位 / 第4位 / 1つ目 / ① without filler preamble
-    if len(scenes) >= 2:
+    # 2. Scene 2 (~4.9s): jump straight into 第3位 / 第4位 / 1つ目 / ① without filler preamble (relaxed in v3 for single-point deep dives)
+    v3_ok = isinstance(data.get("date"), str) and data["date"] >= CINEMA_V3_FROM and not data.get("trial")
+    is_list_ok = bool(re.search(r"[2-9２-９]選|ランキング", (data.get("title") or "") + " " + (l0_text if first_lines else "")))
+    if len(scenes) >= 2 and (not v3_ok or is_list_ok):
         sc1_lines = scenes[1].get("lines") or []
         if sc1_lines:
             s1_l0 = sc1_lines[0]
@@ -926,7 +947,8 @@ def okane_problems(data):
             for stiff in OKANE_STIFF_ENDINGS:
                 if stiff in txt:
                     problems.append(f'scene {sc_num}, line {ln_num}: "okane" bans stiff textbook phrasing {stiff!r} (use conversational 〜だよ / 〜確認してね)')
-    if spoken_hits < 2:
+    min_spoken = 1 if v3_ok else 2
+    if spoken_hits < min_spoken:
         problems.append('"okane" requires conversational @ensutoking spoken phrasing (at least 2 lines using 〜だよ / 〜注意して / 〜気をつけて / 〜確認してね)')
 
     searches = data.get("searches") or []
@@ -1663,8 +1685,10 @@ def k1_safety_problems(data, extra_text=""):
     if (data.get("kicker") or "").strip() not in K1_SEALS:
         return []
     problems = []
-    if data.get("style", "news") != "magazine":
-        problems.append(f'Channel 1 ({data.get("kicker")}) requires "style": "magazine", got {data.get("style")!r}')
+    v3_k1 = isinstance(data.get("date"), str) and data["date"] >= CINEMA_V3_FROM and not data.get("trial")
+    allowed_k1_styles = ("magazine", "story") if v3_k1 else ("magazine",)
+    if data.get("style", "news") not in allowed_k1_styles:
+        problems.append(f'Channel 1 ({data.get("kicker")}) requires "style" in {allowed_k1_styles!r}, got {data.get("style")!r}')
     fx = data.get("fx") if isinstance(data.get("fx"), dict) else {}
     if fx.get("enhance") is False:
         problems.append('Channel 1 ("magazine") must not set "fx.enhance": false (keep archival Imperial photographs restored and sharp)')
@@ -1753,9 +1777,82 @@ def number_problems(data):
     return problems
 
 
-def post_problems(line, at, talk):
-    """The keys of a line that put a post on the board of the "bbs" and "2ch" frames."""
+def kotoba_problems(data):
+    """Cinema v3.0 quality gates for `kotoba` (Channel 12 @kano_kotoba family), `otona` (Channel 13 50+ psych), and `showa_cinema` (Channel 6 Showa/Bubble)."""
+    st = data.get("style")
+    if st not in ("kotoba", "otona", "showa_cinema"):
+        return []
     problems = []
+    fx = data.get("fx") if isinstance(data.get("fx"), dict) else {}
+    if fx.get("enhance") is False:
+        problems.append(f'"{st}" must not set "fx.enhance": false (keep Cinema v3.0 visuals crisp)')
+    scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
+    if not scenes:
+        return problems
+
+    all_lines = [(si, li, (ln if isinstance(ln, str) else (ln.get("text") or "")).strip())
+                 for si, sc in enumerate(scenes, 1) for li, ln in enumerate(sc.get("lines") or [], 1)]
+    if st == "kotoba":
+        share_bait = ("LINEで共有", "LINEで送って", "シェアしてね", "プロフから", "リンクから")
+        for si, li, txt in all_lines:
+            if len(txt) > 40:
+                problems.append(f'scene {si}, line {li}: "kotoba" (@kano_kotoba style) requires ultra-short emotional lines <= 40 chars (got {len(txt)} chars)')
+            for bait in share_bait:
+                if bait in txt:
+                    problems.append(f'scene {si}, line {li}: "kotoba" strictly bans share-bait filler {bait!r}')
+        if data.get("stage") == "render":
+            picks = [p for sc in scenes for p in picks_of(sc)]
+            if len(picks) < 14:
+                problems.append(f'"kotoba" at stage "render" requires >= 14 realistic 9:16 Japanese family shots (~3.5s/cut), got {len(picks)}')
+    elif st == "otona":
+        fam_overlap = ("嫁姑", "義母", "義実家", "夫の一言", "妻の本音", "離婚届", "家政婦じゃない")
+        blob = (data.get("title") or "") + " " + " ".join(t for _, _, t in all_lines)
+        for fw in fam_overlap:
+            if fw in blob:
+                problems.append(f'"otona" (Channel 13 50+ social/solitude psychology) bans marital/in-law family topic {fw!r} (0% overlap with Channel 12 kotoba)')
+        if data.get("stage") == "render":
+            picks = [p for sc in scenes for p in picks_of(sc)]
+            if len(picks) < 12:
+                problems.append(f'"otona" at stage "render" requires >= 12 serene 9:16 Japanese life cuts, got {len(picks)}')
+    elif st == "showa_cinema":
+        if all_lines:
+            _, _, l0 = all_lines[0]
+            for fil in KAGAKU_FILLER_HOOKS:
+                if fil in l0:
+                    problems.append(f'scene 1, line 1: "showa_cinema" bans textbook filler hook {fil!r}')
+            if len(l0) > 48:
+                problems.append(f'scene 1, line 1: "showa_cinema" hook must be <= 48 chars (got {len(l0)})')
+        if data.get("stage") == "render":
+            picks = [p for sc in scenes for p in picks_of(sc)]
+            if len(picks) < 14:
+                problems.append(f'"showa_cinema" at stage "render" requires >= 14 nostalgic Showa/Bubble visual cuts, got {len(picks)}')
+    return problems
+
+
+def ai_prose_problems(data, name=""):
+    """Cinema v3.0 `脱AI・翻訳調チェッカー` (active from 23/12/2026): blocks robotic English-to-Japanese translationese & AI essay clichés."""
+    d_str = data.get("date") if isinstance(data.get("date"), str) else (name[:10] if isinstance(name, str) else "")
+    if not (len(d_str) >= 10 and d_str[:10] >= CINEMA_V3_FROM and not data.get("trial")):
+        return []
+    problems = []
+    for si, sc in enumerate(data.get("scenes") or [], 1):
+        if not isinstance(sc, dict):
+            continue
+        for li, ln in enumerate(sc.get("lines") or [], 1):
+            txt = (ln if isinstance(ln, str) else (ln.get("text") or "")).strip()
+            for bad in AI_TRANSLATIONESE_BANNED:
+                if bad in txt:
+                    problems.append(f'scene {si}, line {li}: contains banned AI-smelling translationese/cliché {bad!r} (rewrite in natural Japanese broadcast prose)')
+    return problems
+
+
+def post_problems(line, at, talk, style_name=""):
+    """The keys of a line that put a post on the board of the "bbs" and "2ch" frames (and "strong" crimson inner-voice on "kotoba")."""
+    problems = []
+    if style_name == "kotoba" and set(line).issubset(LINE_KEYS) and not any(k in line for k in ("who", "post", "reply", "tag")):
+        if "strong" in line and not isinstance(line["strong"], bool):
+            return [f'{at}: "strong" must be true or false, got {line["strong"]!r}']
+        return []
     named = [key for key in ("who", "post", "reply", "tag", "strong") if key in line]
     if named and not talk:
         return [f'{at}: {", ".join(named)} belong to the "bbs" and "2ch" styles']
@@ -1850,13 +1947,11 @@ def speakers_named(data):
 
 
 def voice_warnings(data):
-    """One voice for every channel, 青山龍星, held by the machine (owner, 27/11/2026: "Ép tất cả các kênh quay về giọng
-    nhật cũ, k đổi lung tung nữa, giọng nam cũ của kênh hoàng gia nhật ấy"): the voice step does not read "speaker"
-    (`news/voice.py`), so a story naming another voice still comes out in 青山龍星. A warning, not a problem: the
-    stories made in the voices tried on 25–26/11/2026 keep their key, and a story file changed is rendered again."""
-    return [f'{where}: "speaker": {speaker!r} is not used: every video is read by 青山龍星 (owner, 27/11/2026); '
-            f'leave the key out' for where, speaker in speakers_named(data)
-            if isinstance(speaker, str) and speaker.split("/")[0] not in ("", "青山龍星")]
+    """Default voice is VOICEVOX:青山龍星; Cinema v3.0 also supports AivisSpeech (`"speaker": "aivis:..."`)."""
+    return [f'{where}: "speaker": {speaker!r} is not used: use 青山龍星 (default) or "aivis:<name>"'
+            for where, speaker in speakers_named(data)
+            if isinstance(speaker, str) and speaker.split("/")[0] not in ("", "青山龍星")
+            and not speaker.strip().lower().startswith("aivis")]
 
 
 def hook_warnings(data):
@@ -2077,6 +2172,8 @@ def load_story(path, pictures=None):
                        "scene_tabis": [s.get("tabi") for s in data["scenes"]],
                        "scene_jintais": [s.get("jintai") for s in data["scenes"]],
                        "line_yellows": [tuple(bool(isinstance(ln, dict) and (ln.get("yellow") or ln.get("strong")))
+                                              for ln in s["lines"]) for s in data["scenes"]],
+                       "line_strongs": [tuple(bool(isinstance(ln, dict) and ln.get("strong"))
                                               for ln in s["lines"]) for s in data["scenes"]]})
     report_without_picture(data)
     beats, photos = [], {}

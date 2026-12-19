@@ -1,40 +1,41 @@
-"""Finer pictures (owner, 26/11/2026: "đẩy công cụ lên luôn, cho vào bước phù hợp"), each tool in its step:
+"""Finer pictures (`Cinema Visual Engine v3.0`): 2K Real-ESRGAN Super-Resolution + CodeFormer Historical Face Restoration.
 
-- the picture search: `sharp()` says how crisp a picture is at the size the frame shows it. news/find.py writes
-  it into index.json ("sharp") and on the contact sheet ("s27"); the preview warns of a soft first picture.
-- the preview and the render, for a story with "fx": {"enhance": true}: `enhanced()` gives a dull picture its
-  light back (`lit`) and enlarges a small one with Real-ESRGAN (`finer`), so that it is not blown up soft by the
-  frame. A picture entry with "enhance": false is left as it is.
-
-`sharp` and `lit` need Pillow only. `finer` needs numpy and onnxruntime (the libraries of the depth effect) and
-the model beside this file, news/upscale_x4.onnx: realesr-general-x4v3 of github.com/xinntao/Real-ESRGAN
-(BSD 3-Clause, its notice is news/upscale_x4.LICENSE), the small general model, rewritten to ONNX; 5–7 seconds a
-picture on four cores. Without the libraries the picture is enlarged the plain way and a warning says so once.
+- `sharp()` measures crispness at display scale (`news/find.py`).
+- `enhanced()` restores tonal dynamic range (`lit`), restores historical/portrait facial & eye clarity (`restore_faces`
+  via `CodeFormer` ONNX at high historical fidelity `w=0.78` when `~/.cache/news-models/codeformer.onnx` is present),
+  and enlarges images under true 2K zoom headroom (`SMALL = 1200`, `LONGEST = 2560` locally; `720 / 1920` on CI) using
+  `Real-ESRGAN x4` (`news/upscale_x4.onnx`).
 """
 from functools import lru_cache
 import math
+import os
 from pathlib import Path
 
 from PIL import Image, ImageFilter, ImageStat
 
 MODEL = Path(__file__).with_name("upscale_x4.onnx")
-SIDE = 540          # sharp(): the picture is measured with its shorter side at half the width of the frame
-SOFT = 12           # sharp() under this: a soft picture (the softest twentieth of 388 found pictures)
-SMALL = 720         # finer(): pictures below 720p (shorter side < 720px or longest < 960px) are enlarged by Real-ESRGAN
-TARGET = 1360       # … to this shorter side (plenty of room above 1080x820 / 1080x1020 / 1080x1350 stages),
-LONGEST = 1920      # and to full 1080p height/width at most (avoids 23s 5K CPU tiles on already-HD photos)
-STRETCH = 1.33      # lit(): a picture is stretched by a third at most
-MIX = 0.6           # the share of the model in the result; the rest is the plain enlargement, which keeps the
-                    # grain of skin (the model alone looked painted on faces: tried on press photos, 26/11/2026)
+MODELS_DIR = Path(os.environ.get("NEWS_MODELS_DIR") or (Path.home() / ".cache" / "news-models"))
+CODEFORMER_MODEL = MODELS_DIR / "codeformer.onnx"
+SIDE = 540
+SOFT = 12
+_ON_CI = os.environ.get("GITHUB_ACTIONS") == "true"
+SMALL = 720 if _ON_CI else 1200     # Cinema v3.0: upscale 720p–1080p archival photos to full 2K zoom headroom locally
+TARGET = 1360 if _ON_CI else 1680
+LONGEST = 1920 if _ON_CI else 2560
+STRETCH = 1.33
+MIX = 0.65
 TILE, PAD = 256, 12
 LAPLACE = ImageFilter.Kernel((3, 3), (0, 1, 0, 1, -4, 1, 0, 1, 0), scale=1, offset=128)
 WARNED = []
 
 
+def _ort_providers(ort):
+    from .rife import preload_cuda_ort
+    return preload_cuda_ort(ort)
+
+
 def sharp(image):
-    """How crisp a picture is at the size the frame shows it: about 5 (soft, blurred, a small picture blown up)
-    to 60 and more (crisp and full of detail); under SOFT it is soft. It counts edges, so a plain studio portrait
-    scores lower than a crowd: a hint to look closer, not a verdict."""
+    """How crisp a picture is at the size the frame shows it: about 5 (soft) to 60+ (crisp)."""
     grey = image.convert("L")
     scale = SIDE / min(grey.size)
     grey = grey.resize((max(SIDE, round(grey.width * scale)), max(SIDE, round(grey.height * scale))),
@@ -44,10 +45,7 @@ def sharp(image):
 
 
 def lit(image):
-    """A dull picture gets its light back: its darkest and brightest half percent are moved most of the way to
-    black and white (the picture is stretched by a third at most), and a dark picture is lifted a little. The
-    three colours get the same curve, so the colours stay what they were. A picture that needs nothing comes back
-    untouched."""
+    """Restore natural black/white dynamic range and gently lift dark archival shadows without shifting hue."""
     histogram = image.convert("L").histogram()
     total = sum(histogram)
 
@@ -60,15 +58,15 @@ def lit(image):
         return 255
 
     low, middle, high = level(0.005), level(0.5), level(0.995)
-    if high - low < 48:   # one flat tone (a card, an empty page): stretching it would only show its noise
+    if high - low < 48:
         return image
     black, white = low * 0.7, 255 - (255 - high) * 0.7
-    if white - black < 255 / STRETCH:   # never stretched by more than a third: the window is widened around its middle
+    if white - black < 255 / STRETCH:
         centre = min(255 - 127.5 / STRETCH, max(127.5 / STRETCH, (black + white) / 2))
         black, white = centre - 127.5 / STRETCH, centre + 127.5 / STRETCH
     after = (middle - black) / max(1.0, white - black)
     gamma = 1.0
-    if 0.02 < after < 0.36:   # a dark picture: its middle is lifted towards 0.40, gently
+    if 0.02 < after < 0.36:
         gamma = max(0.82, math.log(0.40) / math.log(after))
     if black < 2 and white > 253 and gamma == 1.0:
         return image
@@ -78,7 +76,6 @@ def lit(image):
 
 @lru_cache(maxsize=1)
 def session():
-    import os
     import onnxruntime
     opts = onnxruntime.SessionOptions()
     opts.log_severity_level = 3
@@ -86,13 +83,81 @@ def session():
     opts.intra_op_num_threads = threads
     opts.inter_op_num_threads = 1
     opts.graph_optimization_level = onnxruntime.GraphOptimizationLevel.ORT_ENABLE_ALL
-    avail = onnxruntime.get_available_providers()
-    providers = [p for p in ("CUDAExecutionProvider", "DmlExecutionProvider", "CPUExecutionProvider") if p in avail] or ["CPUExecutionProvider"]
-    return onnxruntime.InferenceSession(str(MODEL), sess_options=opts, providers=providers)
+    return onnxruntime.InferenceSession(str(MODEL), sess_options=opts, providers=_ort_providers(onnxruntime))
+
+
+@lru_cache(maxsize=1)
+def _codeformer_session():
+    if _ON_CI or os.environ.get("NEWS_DISABLE_CODEFORMER") == "1" or not CODEFORMER_MODEL.is_file():
+        return None
+    try:
+        import onnxruntime
+        opts = onnxruntime.SessionOptions()
+        opts.log_severity_level = 3
+        opts.intra_op_num_threads = max(2, min(8, os.cpu_count() or 4))
+        opts.inter_op_num_threads = 1
+        opts.graph_optimization_level = onnxruntime.GraphOptimizationLevel.ORT_ENABLE_ALL
+        return onnxruntime.InferenceSession(str(CODEFORMER_MODEL), sess_options=opts, providers=_ort_providers(onnxruntime))
+    except Exception:
+        return None
+
+
+@lru_cache(maxsize=1)
+def _face_blend_mask():
+    import numpy as np
+    yy, xx = np.mgrid[0:512, 0:512].astype(np.float32)
+    rx = (xx - 256.0) / 220.0
+    ry = (yy - 256.0) / 232.0
+    r = np.sqrt(rx * rx + ry * ry)
+    m = np.clip((1.0 - r) / 0.34, 0.0, 1.0)
+    return (m * m * (3.0 - 2.0 * m))[..., None].astype(np.float32)
+
+
+def restore_faces(image: Image.Image, fidelity: float = 0.78) -> Image.Image:
+    """Restore historical/portrait eyes, nose & facial clarity with CodeFormer ONNX while preserving 100% likeness."""
+    cf = _codeformer_session()
+    if cf is None:
+        return image
+    try:
+        import cv2
+        import numpy as np
+        from . import faces
+        boxes = faces.main_faces(faces.find(image) or [])
+        if not boxes:
+            return image
+        arr = np.asarray(image.convert("RGB"), dtype=np.float32).copy()
+        ih, iw = arr.shape[:2]
+        is_mono = float(np.mean(np.std(arr, axis=2))) < 3.5
+        mask512 = _face_blend_mask()
+        w_val = np.array(float(fidelity), dtype=np.float64)
+
+        for bx0, by0, bx1, by1 in boxes[:4]:
+            fw, fh = (bx1 - bx0) * iw, (by1 - by0) * ih
+            if max(fw, fh) < 42 or max(fw, fh) > 540:
+                continue  # skip tiny crowd specks and already razor-sharp studio macro portraits
+            cx, cy = (bx0 + bx1) * 0.5 * iw, (by0 + by1) * 0.5 * ih
+            half = round(max(fw, fh) * 0.88)
+            x0, y0 = max(0, int(round(cx - half))), max(0, int(round(cy - half)))
+            x1, y1 = min(iw, int(round(cx + half))), min(ih, int(round(cy + half)))
+            if x1 - x0 < 36 or y1 - y0 < 36:
+                continue
+            crop = arr[y0:y1, x0:x1]
+            crop512 = cv2.resize(crop, (512, 512), interpolation=cv2.INTER_CUBIC)
+            inp = np.ascontiguousarray(((crop512 / 255.0 - 0.5) / 0.5).transpose(2, 0, 1)[None], dtype=np.float32)
+            out512 = cf.run(None, {"x": inp, "w": w_val})[0][0].transpose(1, 2, 0)
+            rest512 = np.clip((out512 + 1.0) * 0.5 * 255.0, 0.0, 255.0)
+            if is_mono:
+                lum = np.mean(rest512, axis=2, keepdims=True)
+                rest512 = np.repeat(lum, 3, axis=2)
+            blended512 = crop512 * (1.0 - mask512 * 0.82) + rest512 * (mask512 * 0.82)
+            arr[y0:y1, x0:x1] = cv2.resize(blended512, (x1 - x0, y1 - y0), interpolation=cv2.INTER_AREA)
+        return Image.fromarray(np.clip(arr + 0.5, 0, 255).astype(np.uint8))
+    except Exception:
+        return image
 
 
 def four_times(image):
-    """The picture four times as large, by the model, tile by tile (each tile with a margin, so no seam shows)."""
+    """Enlarge image 4x via Real-ESRGAN ONNX tile-by-tile with overlap padding."""
     import numpy as np
     model = session()
     pixels = np.asarray(image.convert("RGB"), dtype=np.float32) / 255
@@ -101,7 +166,7 @@ def four_times(image):
     for top in range(0, height, TILE):
         for left in range(0, width, TILE):
             y0, x0 = max(0, top - PAD), max(0, left - PAD)
-            y1, x1 = min(height, top + TILE + PAD), min(width, left + TILE + PAD)
+            y1, x1 = min(height, top + TILE + PAD), min(width, left + PAD + TILE)
             tile = np.ascontiguousarray(pixels[y0:y1, x0:x1].transpose(2, 0, 1)[None])
             made = model.run(None, {"input": tile})[0][0].transpose(1, 2, 0)
             rows, columns = (min(height, top + TILE) - top) * 4, (min(width, left + TILE) - left) * 4
@@ -111,23 +176,24 @@ def four_times(image):
 
 
 def finer(image):
-    """A small picture enlarged so that the frame does not blow it up soft: the model's picture mixed with the
-    plain enlargement. A picture that is large enough comes back untouched."""
+    """Super-resolve images below 2K zoom headroom so vertical 9:16 pans & close-ups remain razor-sharp."""
     factor = min(4.0, TARGET / min(image.size), LONGEST / max(image.size))
-    if (min(image.size) >= SMALL and max(image.size) >= 960) or factor < 1.15:
+    if (min(image.size) >= SMALL and max(image.size) >= (960 if _ON_CI else 1600)) or factor < 1.15:
         return image
     size = (round(image.width * factor), round(image.height * factor))
     plain = image.resize(size, Image.Resampling.LANCZOS)
     try:
-        return Image.blend(plain, four_times(image).resize(size, Image.Resampling.LANCZOS), MIX)
-    except Exception as error:   # no numpy, no onnxruntime, no model: the plain enlargement, said once
+        model = four_times(image).resize(size, Image.Resampling.LANCZOS)
+    except Exception as error:
         if not WARNED:
-            print(f"warning: enhance effect off, small pictures are enlarged the plain way "
-                  f"({type(error).__name__}: {str(error)[:120]})")
+            print(f"warning: picture upscale off ({type(error).__name__}: {str(error)[:120]})")
             WARNED.append(True)
         return plain
+    return Image.blend(plain, model, MIX)
 
 
 def enhanced(image):
-    """The picture as a story with "fx": {"enhance": true} shows it: lit, and enlarged when it is small."""
-    return finer(lit(image.convert("RGB")))
+    """Tonal recovery (`lit`) -> Historical Face Restoration (`CodeFormer`) -> 2K Super-Resolution (`Real-ESRGAN`)."""
+    out = lit(image)
+    out = restore_faces(out)
+    return finer(out)

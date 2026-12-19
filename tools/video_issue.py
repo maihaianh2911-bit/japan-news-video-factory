@@ -67,14 +67,14 @@ CHANNELS = {
     3: ("Cơ thể người & Não bộ", NEWS, "0f766e", "Giải mã Cơ thể người, Não bộ, Giấc ngủ & Giới hạn Sinh học (人体の衝撃科学 / 脳と睡眠の謎 / 体の不思議チェック; 0% thực phẩm K9, 0% tâm lý giao tiếp K13) — >=40% Video .mp4 sinh học/hiển vi/thực nghiệm + ảnh giải phẫu 4K Commons/NIH + sơ đồ jintai_zu + thẻ 人体データ & vòng ngắm sinh trắc; khung jintai"),
     4: ("Động vật & Sinh vật Biển sâu", NEWS, "0f5132", "Giải mã sự thật hài hước & sinh tồn của Động vật & Sinh vật biển (おもしろ動物・深海の裏生態) — giọng trầm 青山龍星 đọc văn nói bình dân + câu cà khịa Kansai chữ Vàng; nền đen + khung Video 1080x1020 ở giữa (85-95%+ video .mp4, hook 0.0s 100% video); khung yasei"),
     5: ("Quy luật ngầm Xã hội & Tiền bạc", NEWS, "b8860b", "Châm biếm phân hóa giàu nghèo, tư duy tài sản & quy luật ngầm xã hội Nhật (社会の裏ルール) — tranh manga châm biếm 2D Nhật Bản full 9:16 khóa nhân vật + chữ Mincho trắng/đỏ/hộp đen phát sáng giữa ngực; khung ura"),
-    6: ("Thế chiến 2", NEWS, "c5a572", "Hồ sơ góc khuất Thế chiến 2 & Thời Shōwa (1930–1975) — phim tư liệu Public Domain (Commons/NARA) xen bản đồ chiến sự kiroku_zu và ảnh tư liệu thật mở ngay từ 0.0s, khung kiroku"),
+    6: ("Hoài niệm Shōwa & Bong Bóng", NEWS, "c5a572", "Hoài niệm & Chuyện lạ Đời sống Shōwa – Thời Bong Bóng (1955–1995: 昭和レトロ / バブル時代) — ảnh đồ vật/phố xá Shōwa thật kết hợp đại cảnh Kodachrome 9:16 30fps Living VFX, khung showa_cinema"),
     7: ("Mẹo Ô tô & Đời sống", NEWS, "0e8a16", "Mẹo Ô tô/Bằng lái xe, Tiền điện gia dụng & Luật mới/Lừa đảo sát sườn người Nhật (chuẩn @ensutoking) — 0.0s vật thật full 9:16 + vòng/mũi tên đỏ + chữ nổ xếp tầng (vào thẳng 第3位 ở ~4.9s, 0s câu mồi), thân bài khung 1080x1350 đáy đen 17-22 cảnh nhanh + phụ đề 3 màu Đỏ-Vàng-Trắng; khung okane"),
     8: ("Giai thoại Edo – Chiến Quốc", NEWS, "3a3a3a", "Đời sống dân thường thời Edo (江戸の暮らし: nhà trọ 長屋, vật giá, ăn uống 屋台, nghề lạ, tái chế 下肥) & Luật ngầm/Hình phạt Edo – Chiến Quốc (江戸秘録 / 江戸の裏知識) — tranh khắc gỗ ukiyo-e thật, ảnh di tích/bảo tàng, sơ đồ/bản đồ kiroku_zu (kurashi/chizu/kazu) và tranh AI cùng nét ukiyo-e bù cảnh thiếu; khung edo"),
     9: ("Thực phẩm & Sức khỏe", NEWS, "fbca04", "Soi nhãn Thực phẩm Siêu thị, Phụ gia & Ăn đúng sống thọ tuổi 40+ (食と健康の裏知識) — ~50% Video B-roll thực phẩm + ~50% ảnh hàng Nhật thật + thẻ soi nhãn 原材料チェック; khung shoku"),
     10: ("Đền chùa & Lễ nghi Nhật", NEWS, "0052cc", "Bí ẩn Đền chùa, Tâm linh Thần đạo & Phép tắc truyền thống (神社・風習と日本の禁忌) — ảnh 4K & Video B-roll đền Thần đạo Nhật lộ 100% không khung che + chữ Mincho sơn son thếp vàng; khung jinja"),
     11: ("Du lịch – Phương tiện & Thế giới", NEWS, "0b4f8a", "Bí ẩn Máy bay/Siêu du thuyền, Khách sạn/Sân bay/Công trình kỳ dị & Luật lạ/Vùng cấm Du lịch Thế giới (旅と乗り物の裏知識 / 世界の衝撃雑学 / ホテルと空港の謎) — >=45% Video .mp4 4K + ảnh thật Commons + thẻ 現地データ & khoanh đỏ chi tiết; khung tabi"),
-    12: ("Truyện 2ch gia đình A", NEWS, "006b75", "Truyện bảng tin 2ch gia đình – điều dưỡng cha mẹ già – thừa kế lật kèo (kênh ở lại beta) — tự dựng, khung 2ch"),
-    13: ("Tâm lý người trưởng thành", NEWS, "d11f1f", "Tâm lý & mối quan hệ tuổi 35–75+ (@tosi_hitomote) — 3 tầng thẻ trắng Mincho + sân khấu 1080x720 cắt giấy 2D 25 ẩn dụ + huy hiệu tiến độ 1/6..6/6 + thẻ lời thoại gạch đỏ & phụ đề 44px trượt mượt; khung neon"),
+    12: ("Tâm lý Vợ chồng & Gia đình", NEWS, "006b75", "Tâm lý Vợ chồng, Cha mẹ – Con cái, Mẹ chồng – Nàng dâu & Anh chị em Nhật Bản (chuẩn @kano_kotoba) — đại cảnh AI tả thực gia đình Nhật 9:16 30fps + hộp kính tối 3 màu Vàng/Trắng/Đỏ, 0s câu mồi; khung kotoba"),
+    13: ("Tâm lý người trưởng thành", NEWS, "d11f1f", "Tâm lý học đọc vị hành vi xã hội & Nghệ thuật sống độc lập thanh thản tuổi 50+ (0% trùng gia đình K12) — cảnh đời thường Nhật 50+ tĩnh tại 9:16 30fps + chữ Shippori Mincho sang trọng; khung otona"),
     14: ("Bí ẩn Bản đồ & Địa lý", NEWS, "4b0082", "Bản đồ sốc / sinh tồn thiên tai / nghịch lý địa lý Nhật — mở 0.0s bằng mảng màu tỉnh tương phản cao viền trắng trên biển xanh cô-ban + vòng tâm chấn/con số to + slam-zoom; khung chiri"),
 }
 # All 14 production accounts active as of 16/12/2026 (channel 11 revived as tabi; channel 3 revived as jintai).
@@ -86,32 +86,35 @@ MAKES = {
     3: ("jintai", ">=40% Video .mp4 (mở 0.0s 100% Video/sơ đồ động) + ảnh giải phẫu/hiển vi 4K Commons/NIH + chữ MPLUS1p-Black trên nền jintai_shade + thẻ 人体データ & vòng ngắm sinh trắc tùy chọn"),
     4: ("yasei", "nền đen + khung Video 1080x1020 ở giữa (85-95%+ video .mp4 Commons/NOAA, hook 0.0s 100% video) + chữ tròn Trắng trên / Vàng cà khịa dưới (news/yasei.py)"),
     5: ("ura", "tranh manga châm biếm 2D Nhật Bản full 9:16 khóa nhân vật (stories/media/library/ura-style/) + chữ Mincho trắng/đỏ/hộp đen phát sáng giữa ngực (news/ura.py)"),
-    6: ("kiroku", "phim tư liệu Public Domain (video: Commons/NARA) + bản đồ chiến sự (tools/kiroku_zu.py) + ảnh tư liệu thật mở ngay từ 0.0s"),
+    6: ("showa_cinema", "ảnh đồ vật/phố xá Shōwa–Bubble thật + đại cảnh 9:16 màu phim Kodachrome 30fps Living VFX (news/kotoba.py)"),
     7: ("okane", "0.0s vật thật full 9:16 + vòng/mũi tên đỏ + chữ nổ xếp tầng (vào thẳng 第3位 ở ~4.9s) + thân bài 1080x1350 đáy đen 17-22 cảnh nhanh + phụ đề 3 màu MPLUS1p-Black (news/okane.py)"),
     8: ("edo", "tranh khắc gỗ ukiyo-e / emaki thật (jps:, wiki:) + sơ đồ đời sống/vật giá/bản đồ kiroku_zu (kurashi/chizu/kazu) + ảnh di tích/bảo tàng + thẻ 江戸史料"),
     9: ("shoku", "~50% Video B-roll thực phẩm thật + ~50% ảnh hàng Nhật thật + thẻ soi nhãn mặt sau 原材料チェック"),
     10: ("jinja", "ảnh 4K & Video B-roll đền Thần đạo Nhật lộ 100% không khung che + chữ Shippori Mincho sơn son thếp vàng"),
     11: ("tabi", ">=45% Video .mp4 4K (mở 0.0s 100% Video) + ảnh thật Commons + chữ MPLUS1p-Black trên nền tabi_shade + thẻ 現地データ & vòng khoanh đỏ tùy chọn"),
-    12: ("2ch", "Kiểu 1 bắt buộc có nhân vật Irasutoya ghép nền nhà Nhật đổi biểu cảm ở nửa trên + 1 hộp thoại chữ to ở nửa dưới + phân giọng nam/nữ VOICEVOX (news/talk.py)"),
-    13: ("neon", "3 tầng thẻ trắng Mincho + sân khấu 1080x720 cắt giấy 2D 25 ẩn dụ + huy hiệu tiến độ 1/6..6/6 + thẻ lời thoại gạch đỏ & phụ đề 44px trượt (news/neon.py)"),
+    12: ("kotoba", "đại cảnh AI tả thực gia đình Nhật full 9:16 khóa nhân vật 30fps + Hook Trắng/Đỏ giữa màn hình + hộp kính tối bán trong suốt 3 màu Vàng/Trắng/Đỏ chuẩn @kano_kotoba (news/kotoba.py)"),
+    13: ("otona", "đại cảnh đời thường Nhật Bản tuổi 50+ tĩnh tại full 9:16 30fps + chữ Shippori Mincho sâu lắng không người que cắt giấy (news/kotoba.py)"),
     14: ("chiri", "bản đồ 0.0s tô mảng màu tương phản cao viền trắng + vòng tâm chấn/con số lớn + slam-zoom + phụ đề trượt không hộp (news/chiri.py)"),
 }
 
 # Channel 1 is pure Imperial & Shōwa Emperor decisions; Channel 3 is Human Body & Brain (jintai); Channel 4 is Wildlife (yasei).
 SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1}, "令和の皇室": {1},
-         "人体の衝撃科学": {3}, "脳と睡眠の謎": {3}, "体の不思議チェック": {3},
+         "人体の衝撃科学": {3}, "脳と睡眠の謎": {3}, "体の不思議チェック": {3}, "体内ミクロ科学": {3},
          "野生と深海の謎": {4}, "生き物の衝撃科学": {4}, "昭和の物語": {4},
          "社会の裏ルール": {5}, "昔ばなし裏録": {5},
+         "昭和レトロ": {6}, "バブル時代": {6},
          "江戸秘録": {8}, "江戸の暮らし": {8}, "江戸の裏知識": {8},
-         "食と健康の裏知識": {9}, "神社の作法": {10}, "日本の禁忌": {10}, "神社の裏知識": {10},
-         "旅と乗り物の裏知識": {11}, "世界の衝撃雑学": {11}, "ホテルと空港の謎": {11},
+         "食と健康の裏知識": {9}, "神社の作法": {10}, "日本の禁忌": {10}, "神社の裏知識": {10}, "冠婚葬祭の作法": {10}, "聖域と禁足地": {10},
+         "旅と乗り物の裏知識": {11}, "世界の衝撃雑学": {11}, "ホテルと空港の謎": {11}, "鉄道と新幹線の謎": {11},
          "2chスカッと": {12}, "家族の修羅場": {12}, "遺産相続スカッと": {12},
          "夫婦の物語": {3, 4}, "家族の物語": {3, 4}, "昭和のスター": {3, 4}, "あの人の今": {3, 4}, "人物伝": {3, 4}}
 SEALED_CHANNELS = {1}   # channel 1 requires an Imperial seal; channels 2..14 each have dedicated FRAMES
-FRAMES = {"kagaku": {2}, "jintai": {3}, "yasei": {4}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "okane": {7}, "bbs": {7}, "edo": {8},
-          "shoku": {9}, "showa": {9}, "jinja": {10}, "tabi": {11}, "2ch": {12}, "neon": {13}, "chiri": {14}}
+FRAMES = {"kagaku": {2}, "jintai": {3}, "yasei": {4}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "showa_cinema": {6},
+          "okane": {7}, "bbs": {7}, "edo": {8}, "shoku": {9}, "showa": {9}, "jinja": {10}, "tabi": {11},
+          "2ch": {12}, "kotoba": {12}, "neon": {13}, "otona": {13}, "chiri": {14}}
 SPLIT = "2026-12-04"    # the seal of channel 1 is asked for since that day
-K1_MAGAZINE_FROM = "2026-12-16"   # channel 1 locks strictly to the "magazine" frame from 16/12/2026 onwards
+K1_MAGAZINE_FROM = "2026-12-16"   # channel 1 locks strictly to the "magazine" frame from 16/12/2026 (and allows "story" from 23/12/2026)
+CINEMA_V3_FROM = "2026-12-23"
 BUSY = {NEWS: "jnews-busy", REMIX: "remix-busy"}
 EXTRA = {NEWS: ["jnews"], REMIX: ["remix"]}   # the kind label of each repo's issues
 FOOTER = ""
@@ -224,9 +227,11 @@ def kind_problems(story, name, number, repo):
             hard.append((f"its {what} {value} is that of {channels}", f"{viet} {value} là của kênh {channels}"))
     dated = re.search(r"\d{4}-\d{2}-\d{2}", name)
     story_date = story.get("date") if isinstance(story.get("date"), str) else (dated[0] if dated else "")
-    if number == 1 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") != "magazine":
-        hard.append((f'channel 1 requires "style": "magazine" (got {story.get("style")!r})',
-                     f'kênh 1 bắt buộc dùng khung "style": "magazine" (hiện là {story.get("style")!r})'))
+    v3 = story_date >= CINEMA_V3_FROM
+    allowed_k1 = ("magazine", "story") if v3 else ("magazine",)
+    if number == 1 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") not in allowed_k1:
+        hard.append((f'channel 1 requires "style" in {allowed_k1!r} (got {story.get("style")!r})',
+                     f'kênh 1 bắt buộc dùng khung {allowed_k1!r} (hiện là {story.get("style")!r})'))
     if number == 2 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") != "kagaku":
         hard.append((f'channel 2 requires "style": "kagaku" (got {story.get("style")!r})',
                      f'kênh 2 bắt buộc dùng khung "style": "kagaku" (hiện là {story.get("style")!r})'))
@@ -234,18 +239,19 @@ def kind_problems(story, name, number, repo):
         if story.get("style") != "jintai":
             hard.append((f'channel 3 requires "style": "jintai" (got {story.get("style")!r})',
                          f'kênh 3 bắt buộc dùng khung "style": "jintai" (hiện là {story.get("style")!r})'))
-        if (story.get("kicker") or "").strip() not in ("人体の衝撃科学", "脳と睡眠の謎", "体の不思議チェック"):
-            hard.append((f'channel 3 requires "kicker" in 人体の衝撃科学 / 脳と睡眠の謎 / 体の不思議チェック (got {story.get("kicker")!r})',
-                         f'kênh 3 bắt buộc gắn con dấu 人体の衝撃科学 / 脳と睡眠の謎 / 体の不思議チェック (hiện là {story.get("kicker")!r})'))
+        if (story.get("kicker") or "").strip() not in ("人体の衝撃科学", "脳と睡眠の謎", "体の不思議チェック", "体内ミクロ科学"):
+            hard.append((f'channel 3 requires "kicker" in 人体の衝撃科学 / 脳と睡眠の謎 / 体の不思議チェック / 体内ミクロ科学 (got {story.get("kicker")!r})',
+                         f'kênh 3 bắt buộc gắn con dấu 人体の衝撃科学 / 脳と睡眠の謎 / 体の不思議チェック / 体内ミクロ科学 (hiện là {story.get("kicker")!r})'))
     if number == 4 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") != "yasei":
         hard.append((f'channel 4 requires "style": "yasei" (got {story.get("style")!r})',
                      f'kênh 4 bắt buộc dùng khung "style": "yasei" (hiện là {story.get("style")!r})'))
     if number == 5 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") != "ura":
         hard.append((f'channel 5 requires "style": "ura" (got {story.get("style")!r})',
                      f'kênh 5 bắt buộc dùng khung "style": "ura" (hiện là {story.get("style")!r})'))
-    if number == 6 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") != "kiroku":
-        hard.append((f'channel 6 requires "style": "kiroku" (got {story.get("style")!r})',
-                     f'kênh 6 bắt buộc dùng khung "style": "kiroku" (hiện là {story.get("style")!r})'))
+    allowed_k6 = ("showa_cinema", "kiroku") if v3 else ("kiroku",)
+    if number == 6 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") not in allowed_k6:
+        hard.append((f'channel 6 requires "style" in {allowed_k6!r} (got {story.get("style")!r})',
+                     f'kênh 6 bắt buộc dùng khung {allowed_k6!r} (hiện là {story.get("style")!r})'))
     if number == 7 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") != "okane":
         hard.append((f'channel 7 requires "style": "okane" (got {story.get("style")!r})',
                      f'kênh 7 bắt buộc dùng khung "style": "okane" (hiện là {story.get("style")!r})'))
@@ -267,26 +273,28 @@ def kind_problems(story, name, number, repo):
         if story.get("style") != "jinja":
             hard.append((f'channel 10 requires "style": "jinja" (got {story.get("style")!r})',
                          f'kênh 10 bắt buộc dùng khung "style": "jinja" (hiện là {story.get("style")!r})'))
-        if (story.get("kicker") or "").strip() not in ("神社の作法", "日本の禁忌", "神社の裏知識"):
-            hard.append((f'channel 10 requires "kicker" in 神社の作法 / 日本の禁忌 / 神社の裏知識 (got {story.get("kicker")!r})',
-                         f'kênh 10 bắt buộc gắn con dấu 神社の作法 / 日本の禁忌 / 神社の裏知識 (hiện là {story.get("kicker")!r})'))
+        if (story.get("kicker") or "").strip() not in ("神社の作法", "日本の禁忌", "神社の裏知識", "冠婚葬祭の作法", "聖域と禁足地"):
+            hard.append((f'channel 10 requires Shinto/ceremony "kicker" (got {story.get("kicker")!r})',
+                         f'kênh 10 bắt buộc gắn con dấu lễ nghi/thánh địa (hiện là {story.get("kicker")!r})'))
     if number == 11 and story_date >= K1_MAGAZINE_FROM and not story.get("trial"):
         if story.get("style") != "tabi":
             hard.append((f'channel 11 requires "style": "tabi" (got {story.get("style")!r})',
                          f'kênh 11 bắt buộc dùng khung "style": "tabi" (hiện là {story.get("style")!r})'))
-        if (story.get("kicker") or "").strip() not in ("旅と乗り物の裏知識", "世界の衝撃雑学", "ホテルと空港の謎"):
-            hard.append((f'channel 11 requires "kicker" in 旅と乗り物の裏知識 / 世界の衝撃雑学 / ホテルと空港の謎 (got {story.get("kicker")!r})',
-                         f'kênh 11 bắt buộc gắn con dấu 旅と乗り物の裏知識 / 世界の衝撃雑学 / ホテルと空港の謎 (hiện là {story.get("kicker")!r})'))
+        if (story.get("kicker") or "").strip() not in ("旅と乗り物の裏知識", "世界の衝撃雑学", "ホテルと空港の謎", "鉄道と新幹線の謎"):
+            hard.append((f'channel 11 requires transit/world "kicker" (got {story.get("kicker")!r})',
+                         f'kênh 11 bắt buộc gắn con dấu phương tiện/thế giới (hiện là {story.get("kicker")!r})'))
     if number == 12 and story_date >= K1_MAGAZINE_FROM and not story.get("trial"):
-        if story.get("style") != "2ch":
-            hard.append((f'channel 12 requires "style": "2ch" (got {story.get("style")!r})',
-                         f'kênh 12 bắt buộc dùng khung "style": "2ch" (hiện là {story.get("style")!r})'))
-        if (story.get("kicker") or "").strip() not in ("2chスカッと", "家族の修羅場", "遺産相続スカッと"):
-            hard.append((f'channel 12 requires "kicker" in 2chスカッと / 家族の修羅場 / 遺産相続スカッと (got {story.get("kicker")!r})',
-                         f'kênh 12 bắt buộc gắn con dấu 2chスカッと / 家族の修羅場 / 遺産相続スカッと (hiện là {story.get("kicker")!r})'))
-    if number == 13 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") != "neon":
-        hard.append((f'channel 13 requires "style": "neon" (got {story.get("style")!r})',
-                     f'kênh 13 bắt buộc dùng khung "style": "neon" (hiện là {story.get("style")!r})'))
+        allowed_k12 = ("kotoba", "2ch") if v3 else ("2ch",)
+        if story.get("style") not in allowed_k12:
+            hard.append((f'channel 12 requires "style" in {allowed_k12!r} (got {story.get("style")!r})',
+                         f'kênh 12 bắt buộc dùng khung {allowed_k12!r} (hiện là {story.get("style")!r})'))
+        if story.get("style") == "2ch" and (story.get("kicker") or "").strip() not in ("2chスカッと", "家族の修羅場", "遺産相続スカッと"):
+            hard.append((f'channel 12 ("2ch") requires "kicker" in 2chスカッと / 家族の修羅場 / 遺産相続スカッと (got {story.get("kicker")!r})',
+                         f'kênh 12 ("2ch") bắt buộc gắn con dấu 2chスカッと / 家族の修羅場 / 遺産相続スカッと (hiện là {story.get("kicker")!r})'))
+    allowed_k13 = ("otona", "neon") if v3 else ("neon",)
+    if number == 13 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") not in allowed_k13:
+        hard.append((f'channel 13 requires "style" in {allowed_k13!r} (got {story.get("style")!r})',
+                     f'kênh 13 bắt buộc dùng khung {allowed_k13!r} (hiện là {story.get("style")!r})'))
     if story.get("channel") == "k10":
         hard.append(("it is a story of the British-royal engine (k10), a kind that stopped on 8/12/2026",
                      "đây là kịch bản của máy dựng Hoàng gia Anh (k10), dạng đã dừng ngày 8/12/2026"))

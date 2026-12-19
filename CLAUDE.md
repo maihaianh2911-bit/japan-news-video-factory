@@ -1,5 +1,32 @@
 # japan-news-video-factory — Production Specs
 
+## 19/12/2026: Đại Tu Toàn Diện `Cinema Visual Engine v3.0` + Quy Hoạch Chủ Đề Mới & Kịch Bản Bản Xứ `脱AI・放送台本` Cho Đủ 14/14 Kênh
+Từ ngày **19/12/2026** (ưu tiên cao nhất, thắng mọi dòng lịch sử cũ bên dưới):
+- **Kiến trúc Kịch bản Linh Hoạt & Chống Mùi Dịch AI (`脱AI・放送台本`)**:
+  - Mỗi kênh sở hữu **4 lối kể linh hoạt** tùy chất liệu câu chuyện (không ép mọi video vào một khuôn `NG4選` hay `6つの言葉` độc đạo).
+  - **Cấm tuyệt đối văn dịch tiếng Anh & đuôi luận văn AI** (`文字どおりの`, `単なる〜ではなく`, `過言ではない`, `究極の省エネを実現`, `〜記憶を静かに伝えているのです`, `何よりの証なのです`, `気づいただろうか`, `〜笑顔で生きられるのだ`, bị chặn tự động bởi `ai_prose_problems`). Ngắt nhịp thở ngắn `12–42 chữ` đan xen `体言止め` và từ thuần Nhật `和語`; luôn chạy kiểm tra phát âm kana của `VOICEVOX` / `AivisSpeech` để khóa `"say"` chuẩn 100%.
+- **Bộ Dựng Hình & Âm Thanh `Cinema Visual Engine v3.0` (Nhóm 1 & Nhóm 2 GPU Studio)**:
+  - **2-Layer 3D Parallax + Xóa phông ống kính Bokeh (`RMBG-1.4` + `LaMa Inpainting` + `Depth-Anything-V2` trong `news/depth.py`)**: Tách vật thể tiền cảnh + AI tự vẽ bù nền, tăng biên độ chuyển động không bao giờ kéo giãn viền.
+  - **Phục chế mặt lịch sử (`CodeFormer ONNX` `fidelity=0.78`) + Làm nét chuẩn `2K` (`Real-ESRGAN x4`, `SMALL=1200, LONGEST=2560` trong `news/enhance.py`)** + **Nội suy khung hình mượt AI (`RIFE v4.9` trong `news/rife.py`)** xóa sổ clip tư liệu giật cục hay đứng hình cuối.
+  - **Đồ họa chữ C++ `Skia` (`news/skia_text.py`) + Nhòe chuyển động quang học `Optical Zoom/Whip Motion-Blur` + Bộ hậu kỳ sống 30fps `tools/cinema_vfx.py`** (`steam` hơi nóng bếp/trà, `komorebi` nắng bụi Shōwa/đền chùa, `bio_pulse` xung sáng giải phẫu 3D, `handheld_breath`, `rain_glass`, `ash_storm`) + Bitrate xuất bản **`11 Mbps` (`CRF 18` NVENC)**.
+  - **Bàn trộn phát thanh `FFmpeg Sidechain Auto-Ducking` + `NHK Broadcast Warm Voice EQ`** + hỗ trợ song song **`VOICEVOX:青山龍星`** (mặc định) và **`AivisSpeech 1.3.1` (`Style-Bert-VITS2`, `"speaker": "aivis:<tên>/<style>"`)**.
+  - **HAI LỆNH CẤM VĨNH VIỄN TRÊN TOÀN BỘ 14 KÊNH**: ① **CẤM VĨNH VIỄN** mọi thanh tiến trình chia đoạn / thanh chạy từng đoạn (`segmented progress bar`); ② **CẤM VĨNH VIỄN** mọi tiếng bịch / tiếng nổ trầm SFX (`BOOM`, `PING`, `HIT`) và nhạc nền có nhịp trống / tim đập (`heartbeat sub-bass`).
+- **Định vị Mới Chuẩn Hóa 14/14 Kênh (0% Trùng Lặp)**:
+  - **Kênh 1**: Thiên hoàng & Nhân vật/Câu chuyện nổi bật Thế chiến 2 – Hậu chiến (mở khóa khung ảnh lớn `"story"` cùng `"magazine"`) + xen tin Hoàng gia hiện tại.
+  - **Kênh 2**: Khoa học Thảm họa, Khí hậu Cực đoan & Giả định Sinh tồn Nước Nhật – Vũ trụ (`kagaku` Full-bleed `9:16` 30fps).
+  - **Kênh 3**: Khoa học Cơ thể Người & Bí ẩn Sinh học Toàn diện từ đầu tới chân (`jintai` + đồ họa giải phẫu kính 3D phát sáng `透明3D人体CG` 30fps).
+  - **Kênh 4**: Thế giới Động vật Hoang dã, Mãnh thú, Côn trùng & Biển sâu (`yasei` Video-First + văn nói bình dân × cà khịa Kansai đồng nhất).
+  - **Kênh 5**: Bóc trần Cơ chế Ngầm Tiền bạc – Thuế/BHXH – Nhân sự Công sở – Ngân hàng/Nhà đất Nhật (`ura` Manga 2D khóa nhân vật, gỡ bỏ câu sáo ngữ ép buộc `本当に怖いのはここからだ`).
+  - **Kênh 6**: Hoài niệm & Chuyện Lạ Đời Sống Shōwa – Thời Bong Bóng `1955–1995` (nhường trọn WW2 cho Kênh 1; khung tràn viền mới `showa_cinema` màu phim Kodachrome ấm áp, `#昭和 #昭和レトロ #バブル #懐かしい`).
+  - **Kênh 7**: Mẹo Ô tô (tay lái bên phải chuẩn Nhật), Gia dụng & Đời sống "Không biết là mất tiền oan" (`okane`, hỗ trợ cả `赤丸1点解剖` lẫn `ランキング`).
+  - **Kênh 8**: Góc khuất Đời sống, Vật giá, Luật ngầm & Sự thật Edo – Chiến Quốc (`edo`, mở gai góc chuẩn `#221` + phục dựng Edo tả thực & tranh Ukiyo-e 3D Parallax).
+  - **Kênh 9**: Bí mật Thực phẩm, Nhãn Siêu thị & Mẹo Ẩm thực Căn Bếp Nhật (`shoku` + hơi nóng `湯気` 30fps, cấm mẹo hiển nhiên & cấm clip bếp Tây).
+  - **Kênh 10**: Thánh địa Cấm kỵ (`禁足地`), Bí ẩn Đền Chùa & Nguồn gốc Phong tục – Lễ nghi Quan Hôn Tang Tế Nhật Bản (`jinja` + `木漏れ日` 30fps).
+  - **Kênh 11**: Bí mật Tàu Shinkansen/Đường sắt, Máy bay, Siêu du thuyền, Khách sạn & Chuyện lạ Thế giới (`tabi` + đồ họa thước đo kỹ thuật trực quan).
+  - **Kênh 12**: Tâm lý Vợ Chồng & Toàn bộ Quan hệ Gia đình Nhật (`夫婦・親子・嫁姑・兄弟`, bỏ hẳn `2ch` cũ → khung mới `kotoba` chuẩn `@kano_kotoba`: AI tả thực gia đình Nhật `9:16` 30fps + hộp kính tối 3 màu Vàng/Trắng/Đỏ, `10–32 chữ/nhịp`, `0s` câu mồi share LINE, `#夫婦 #家族 #人間関係 #本音`).
+  - **Kênh 13**: Tâm lý học Đọc Vị Hành Vi Xã Hội & Nghệ Thuật Sống Độc Lập Thanh Thản Tuổi 50+ (0% đụng chuyện gia đình K12; khung mới `otona` cảnh đời thường Nhật 50+ tĩnh tại `9:16` 30fps thay cho hình người que `neon`, giọng tri kỷ `〜です・〜ます`, `#心理学 #人間関係 #50代 #生き方`).
+  - **Kênh 14**: Bí ẩn Bản đồ, Ranh giới 47 Tỉnh thành & Ảo giác Địa lý Nhật – Thế giới (`chiri`, nhường sóng thần cho Kênh 2, bỏ đuôi văn trữ tình AI).
+
 ## 16/12/2026: Chốt Chính Thức Đủ 14/14 Kênh Vận Hành (`1..14`)
 Từ ngày **16/12/2026** (ưu tiên cao nhất, thắng mọi dòng lịch sử cũ bên dưới):
 - **Antigravity** phụ trách 100% quy trình khép kín (nghiên cứu đề tài cho khán giả Nhật **`35–75+`**, viết kịch bản, đo phát âm & thời lượng `> 61 s` bằng `VOICEVOX:青山龍星` qua `tools/readings.py`, tự tìm ảnh/video/bản đồ/neon, dựng song song trên GitHub Actions hoặc máy dựng, soi từng khung hình và bàn giao). Claude đã nghỉ hẳn.
