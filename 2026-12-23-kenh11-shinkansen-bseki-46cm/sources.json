@@ -33,11 +33,11 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:tabi_diag_01_bseat.mp4",
-      "title": "tabi_diag_01_bseat.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Shinkansen_N700S_seat_all.jpeg",
+      "title": "Shinkansen N700S seat all.jpeg",
+      "creator": "S.Raika",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -57,8 +57,8 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:img:k11_04_kotoba_foot_outlet.jpg",
-      "title": "k11_04_kotoba_foot_outlet.jpg",
+      "page": "local:vfx:k11_04_kotoba_foot_outlet.mp4",
+      "title": "k11_04_kotoba_foot_outlet.mp4",
       "creator": "Cinema v3.0",
       "license": "CC0",
       "license_url": "",
@@ -73,25 +73,17 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:tabi_diag_02_n700s.mp4",
-      "title": "tabi_diag_02_n700s.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:N700S_725-8104_Inside.jpg",
-      "title": "N700S 725-8104 Inside.jpg",
-      "creator": "MaedaAkihiko",
+      "page": "https://commons.wikimedia.org/wiki/File:Armrest_socket_on_Shinkansen_N700S.jpg",
+      "title": "Armrest socket on Shinkansen N700S.jpg",
+      "creator": "Indiana jo",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Shinkansen_N700S_seat_all.jpeg",
-      "title": "Shinkansen N700S seat all.jpeg",
-      "creator": "S.Raika",
+      "page": "https://commons.wikimedia.org/wiki/File:JR_west_N700Sseries_H1_shin-kurashiki.jpg",
+      "title": "JR west N700Sseries H1 shin-kurashiki.jpg",
+      "creator": "Spaceaero2",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
@@ -172,7 +164,7 @@
       "image_url": "local:vfx:k11_02_kotoba_bseat_cushion.mp4",
       "image_urls": [
         "local:vfx:k11_02_kotoba_bseat_cushion.mp4",
-        "local:vfx:tabi_diag_01_bseat.mp4",
+        "https://commons.wikimedia.org/wiki/File:Shinkansen_N700S_seat_all.jpeg",
         "local:vfx:k11_03_kotoba_passenger_bseat.mp4"
       ]
     },
@@ -203,9 +195,9 @@
       "image_url": "https://commons.wikimedia.org/wiki/File:Series-N700S-J2.jpg",
       "image_urls": [
         "https://commons.wikimedia.org/wiki/File:Series-N700S-J2.jpg",
-        "local:img:k11_04_kotoba_foot_outlet.jpg",
+        "local:vfx:k11_04_kotoba_foot_outlet.mp4",
         "local:vfx:k11_05_kotoba_n700s_armrest.mp4",
-        "local:vfx:tabi_diag_02_n700s.mp4"
+        "https://commons.wikimedia.org/wiki/File:Armrest_socket_on_Shinkansen_N700S.jpg"
       ]
     },
     {
@@ -232,10 +224,9 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:N700S_725-8104_Inside.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:JR_west_N700Sseries_H1_shin-kurashiki.jpg",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:N700S_725-8104_Inside.jpg",
-        "https://commons.wikimedia.org/wiki/File:Shinkansen_N700S_seat_all.jpeg",
+        "https://commons.wikimedia.org/wiki/File:JR_west_N700Sseries_H1_shin-kurashiki.jpg",
         "local:vfx:k11_06_kotoba_shinkansen_fuji.mp4"
       ]
     }

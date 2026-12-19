@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 83.72,
+  "duration_seconds": 83.3,
   "release": {
     "url": "",
     "published": "2026-12-23",
@@ -9,7 +9,7 @@
   },
   "photos": [
     {
-      "page": "local:k12:2",
+      "page": "local:vfx:shot_01_rain_car_hook.mp4",
       "title": "shot_01_rain_car_hook.mp4",
       "creator": "Cinema v3.0",
       "license": "CC0",
@@ -17,7 +17,7 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:k12:3",
+      "page": "local:vfx:shot_02_steam_inlaw_dinner.mp4",
       "title": "shot_02_steam_inlaw_dinner.mp4",
       "creator": "Cinema v3.0",
       "license": "CC0",
@@ -25,7 +25,7 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:k12:6",
+      "page": "local:vfx:shot_05_rain_wife_glance.mp4",
       "title": "shot_05_rain_wife_glance.mp4",
       "creator": "Cinema v3.0",
       "license": "CC0",
@@ -33,7 +33,7 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:k12:4",
+      "page": "local:vfx:shot_03_steam_kitchen_dishes.mp4",
       "title": "shot_03_steam_kitchen_dishes.mp4",
       "creator": "Cinema v3.0",
       "license": "CC0",
@@ -41,7 +41,7 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:k12:5",
+      "page": "local:vfx:shot_04_kotoba_husband_tatami.mp4",
       "title": "shot_04_kotoba_husband_tatami.mp4",
       "creator": "Cinema v3.0",
       "license": "CC0",
@@ -49,7 +49,7 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:k12:7",
+      "page": "local:vfx:shot_06_kotoba_mother_inlaw.mp4",
       "title": "shot_06_kotoba_mother_inlaw.mp4",
       "creator": "Cinema v3.0",
       "license": "CC0",
@@ -57,7 +57,7 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:k12:8",
+      "page": "local:vfx:shot_07_steam_teacups.mp4",
       "title": "shot_07_steam_teacups.mp4",
       "creator": "Cinema v3.0",
       "license": "CC0",
@@ -65,7 +65,7 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:k12:9",
+      "page": "local:vfx:shot_08_rain_car_dashboard.mp4",
       "title": "shot_08_rain_car_dashboard.mp4",
       "creator": "Cinema v3.0",
       "license": "CC0",
@@ -73,7 +73,7 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:k12:10",
+      "page": "local:vfx:shot_09_kotoba_wife_hands.mp4",
       "title": "shot_09_kotoba_wife_hands.mp4",
       "creator": "Cinema v3.0",
       "license": "CC0",
@@ -81,7 +81,7 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:k12:11",
+      "page": "local:vfx:shot_10_kotoba_genkan.mp4",
       "title": "shot_10_kotoba_genkan.mp4",
       "creator": "Cinema v3.0",
       "license": "CC0",
@@ -89,7 +89,7 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:k12:12",
+      "page": "local:vfx:shot_11_rain_window_reflection.mp4",
       "title": "shot_11_rain_window_reflection.mp4",
       "creator": "Cinema v3.0",
       "license": "CC0",
@@ -97,7 +97,7 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:k12:13",
+      "page": "local:vfx:shot_12_kotoba_alone_room.mp4",
       "title": "shot_12_kotoba_alone_room.mp4",
       "creator": "Cinema v3.0",
       "license": "CC0",
@@ -105,7 +105,7 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:k12:14",
+      "page": "local:vfx:shot_13_kotoba_warm_tea_car.mp4",
       "title": "shot_13_kotoba_warm_tea_car.mp4",
       "creator": "Cinema v3.0",
       "license": "CC0",
@@ -113,7 +113,7 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:k12:15",
+      "page": "local:vfx:shot_14_kotoba_couple_walking.mp4",
       "title": "shot_14_kotoba_couple_walking.mp4",
       "creator": "Cinema v3.0",
       "license": "CC0",
@@ -124,7 +124,7 @@
   "voice_credit": "AivisSpeech:まお",
   "music": {
     "title": "bach-prelude-c-warm",
-    "page": "local:1",
+    "page": "local:music:1",
     "creator": "Local",
     "license": "CC0"
   },
@@ -149,9 +149,9 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:k12:2",
+      "image_url": "local:vfx:shot_01_rain_car_hook.mp4",
       "image_urls": [
-        "local:k12:2"
+        "local:vfx:shot_01_rain_car_hook.mp4"
       ]
     },
     {
@@ -174,10 +174,10 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:k12:3",
+      "image_url": "local:vfx:shot_02_steam_inlaw_dinner.mp4",
       "image_urls": [
-        "local:k12:3",
-        "local:k12:6"
+        "local:vfx:shot_02_steam_inlaw_dinner.mp4",
+        "local:vfx:shot_05_rain_wife_glance.mp4"
       ]
     },
     {
@@ -200,10 +200,10 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:k12:4",
+      "image_url": "local:vfx:shot_03_steam_kitchen_dishes.mp4",
       "image_urls": [
-        "local:k12:4",
-        "local:k12:5"
+        "local:vfx:shot_03_steam_kitchen_dishes.mp4",
+        "local:vfx:shot_04_kotoba_husband_tatami.mp4"
       ]
     },
     {
@@ -226,10 +226,10 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:k12:7",
+      "image_url": "local:vfx:shot_06_kotoba_mother_inlaw.mp4",
       "image_urls": [
-        "local:k12:7",
-        "local:k12:8"
+        "local:vfx:shot_06_kotoba_mother_inlaw.mp4",
+        "local:vfx:shot_07_steam_teacups.mp4"
       ]
     },
     {
@@ -253,10 +253,10 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:k12:9",
+      "image_url": "local:vfx:shot_08_rain_car_dashboard.mp4",
       "image_urls": [
-        "local:k12:9",
-        "local:k12:10"
+        "local:vfx:shot_08_rain_car_dashboard.mp4",
+        "local:vfx:shot_09_kotoba_wife_hands.mp4"
       ]
     },
     {
@@ -280,11 +280,11 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:k12:11",
+      "image_url": "local:vfx:shot_10_kotoba_genkan.mp4",
       "image_urls": [
-        "local:k12:11",
-        "local:k12:12",
-        "local:k12:13"
+        "local:vfx:shot_10_kotoba_genkan.mp4",
+        "local:vfx:shot_11_rain_window_reflection.mp4",
+        "local:vfx:shot_12_kotoba_alone_room.mp4"
       ]
     },
     {
@@ -307,10 +307,10 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:k12:14",
+      "image_url": "local:vfx:shot_13_kotoba_warm_tea_car.mp4",
       "image_urls": [
-        "local:k12:14",
-        "local:k12:15"
+        "local:vfx:shot_13_kotoba_warm_tea_car.mp4",
+        "local:vfx:shot_14_kotoba_couple_walking.mp4"
       ]
     }
   ]

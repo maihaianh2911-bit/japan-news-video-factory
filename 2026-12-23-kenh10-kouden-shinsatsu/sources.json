@@ -73,11 +73,19 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Mizuhiki_20240226_215153.jpg",
-      "title": "Mizuhiki 20240226 215153.jpg",
-      "creator": "Ka23 13",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:JapaneseFuneralEnvelope.jpg",
+      "title": "JapaneseFuneralEnvelope.jpg",
+      "creator": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:The_altar_of_the_Japanese_Buddhism-style_funeral,saidan,japan.jpg",
+      "title": "The altar of the Japanese Buddhism-style funeral,saidan,japan.jpg",
+      "creator": "katorisi",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -167,7 +175,7 @@
       "lines": [
         "そして意外と見落とされがちなのが、袋に入れる「お札の向き」です。",
         "お祝い事とは正反対で、香典袋のおもてに対して「肖像画が裏向きで下側」になるように納めます。",
-        "これには、お札に描かれた人物が「悲しみに顔を伏せて悼む」という意味が込められています。"
+        "これには、お札に描かれた人物が、「悲しみに顔を伏せて悼む」という意味が込められています。"
       ],
       "visual": "photo",
       "value": "肖像は「裏向き・下側」",
@@ -175,7 +183,7 @@
       "say": [
         "そして意外と見落とされがちなのが、袋に入れる「お札の向き」です。",
         "お祝い事とは正反対で、こうでんぶくろのおもてに対して「しょうぞうがが裏向きでした側」になるように納めます。",
-        "これには、お札に描かれた人物が「悲しみに顔を伏せて悼む」という意味が込められています。"
+        "これには、お札に描かれた人物が、「悲しみに顔を伏せて悼む」という意味が込められています。"
       ],
       "cut": "",
       "why": "",
@@ -213,9 +221,10 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Mizuhiki_20240226_215153.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:JapaneseFuneralEnvelope.jpg",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Mizuhiki_20240226_215153.jpg",
+        "https://commons.wikimedia.org/wiki/File:JapaneseFuneralEnvelope.jpg",
+        "https://commons.wikimedia.org/wiki/File:The_altar_of_the_Japanese_Buddhism-style_funeral,saidan,japan.jpg",
         "local:img:k10_06_fukusa_wrap.jpg"
       ]
     }
