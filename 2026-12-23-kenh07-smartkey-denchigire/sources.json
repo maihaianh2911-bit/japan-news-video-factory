@@ -17,6 +17,14 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
+      "page": "https://commons.wikimedia.org/wiki/File:JAF_Fukuoka_Branch_Tow_Truck_22-85.jpg",
+      "title": "JAF Fukuoka Branch Tow Truck 22-85.jpg",
+      "creator": "KUPS39M",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
       "page": "local:img:k07_02_release_latch.jpg",
       "title": "k07_02_release_latch.jpg",
       "creator": "Cinema v3.0",
@@ -41,11 +49,19 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:2024_Nissan_GT-R_Premium_edition_T-Spec_(cropped).jpg",
-      "title": "2024 Nissan GT-R Premium edition T-Spec (cropped).jpg",
-      "creator": "ShunyaIshiwatari",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:2023_Toyota_Prius_Z_HEV.jpg",
+      "title": "2023 Toyota Prius Z HEV.jpg",
+      "creator": "TTTNIS",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Intelligent_key.JPG",
+      "title": "Intelligent key.JPG",
+      "creator": "TTTNIS",
+      "license": "Public domain",
+      "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -73,11 +89,11 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Aero_Star_MP37F_Allison_Shift_selector_and_Parking_brake_lever.jpg",
-      "title": "Aero Star MP37F Allison Shift selector and Parking brake lever.jpg",
-      "creator": "Comyu",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Battery_terminal_fuse_and_fuse_box_of_Mazda_2.jpg",
+      "title": "Battery terminal fuse and fuse box of Mazda 2.jpg",
+      "creator": "VVVN",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -89,11 +105,19 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Dyna-JAF.jpg",
-      "title": "Dyna-JAF.jpg",
-      "creator": "Comyu",
-      "license": "CC BY-SA 3.0",
-      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Shift_stick_001.jpg",
+      "title": "Shift stick 001.jpg",
+      "creator": "MAXIMALATIO",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:JAF_tow_truck_in_Ebisu.jpg",
+      "title": "JAF tow truck in Ebisu.jpg",
+      "creator": "Syced",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "edits": "Cropped and animated for the vertical frame"
     }
   ],
@@ -152,8 +176,9 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:img:k07_02_release_latch.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:JAF_Fukuoka_Branch_Tow_Truck_22-85.jpg",
       "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:JAF_Fukuoka_Branch_Tow_Truck_22-85.jpg",
         "local:img:k07_02_release_latch.jpg",
         "local:img:k07_03_metal_key_blade.jpg",
         "local:img:k07_04_hidden_keyhole.jpg"
@@ -180,9 +205,10 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:2024_Nissan_GT-R_Premium_edition_T-Spec_(cropped).jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:2023_Toyota_Prius_Z_HEV.jpg",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:2024_Nissan_GT-R_Premium_edition_T-Spec_(cropped).jpg",
+        "https://commons.wikimedia.org/wiki/File:2023_Toyota_Prius_Z_HEV.jpg",
+        "https://commons.wikimedia.org/wiki/File:Intelligent_key.JPG",
         "local:img:k07_05_touch_start_button.jpg",
         "local:img:k07_06_dashboard_glow.jpg"
       ]
@@ -212,9 +238,10 @@
       "image_url": "local:img:k07_07_shift_lock_hole.jpg",
       "image_urls": [
         "local:img:k07_07_shift_lock_hole.jpg",
-        "https://commons.wikimedia.org/wiki/File:Aero_Star_MP37F_Allison_Shift_selector_and_Parking_brake_lever.jpg",
+        "https://commons.wikimedia.org/wiki/File:Battery_terminal_fuse_and_fuse_box_of_Mazda_2.jpg",
         "local:img:k07_08_insert_shift_lock.jpg",
-        "https://commons.wikimedia.org/wiki/File:Dyna-JAF.jpg"
+        "https://commons.wikimedia.org/wiki/File:Shift_stick_001.jpg",
+        "https://commons.wikimedia.org/wiki/File:JAF_tow_truck_in_Ebisu.jpg"
       ]
     }
   ]
