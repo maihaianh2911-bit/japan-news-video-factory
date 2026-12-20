@@ -1,0 +1,181 @@
+{
+  "demo": false,
+  "duration_seconds": 52.98,
+  "release": {
+    "url": "",
+    "published": "2026-12-24",
+    "publisher": "",
+    "title": "【押しっぱなしは危険】車のエアコン「内気循環」と「外気導入」の正しい使い分け…高速で眠くなる意外な原因"
+  },
+  "photos": [
+    {
+      "page": "local:img:b2_k07_01_ac_recirc_buttons.jpg",
+      "title": "b2_k07_01_ac_recirc_buttons.jpg",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:b2_k07_02_recirc_button_glow.jpg",
+      "title": "b2_k07_02_recirc_button_glow.jpg",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:b2_k07_03_drowsy_highway_driver.jpg",
+      "title": "b2_k07_03_drowsy_highway_driver.jpg",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:b2_k07_04_fogged_windshield_rain.jpg",
+      "title": "b2_k07_04_fogged_windshield_rain.jpg",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:b2_k07_05_fresh_air_button_green.jpg",
+      "title": "b2_k07_05_fresh_air_button_green.jpg",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:b2_k07_06_tunnel_truck_exhaust.jpg",
+      "title": "b2_k07_06_tunnel_truck_exhaust.jpg",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:1st_gen_Honda_Fit_manual_air_conditioner_console.jpg",
+      "title": "1st gen Honda Fit manual air conditioner console.jpg",
+      "creator": "photo: Qurren (talk) Taken with Canon IXY Digital 70 (Digital IXUS 60)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "fluffing-a-duck",
+    "page": "local:music:1",
+    "creator": "Local",
+    "license": "CC0"
+  },
+  "scenes": [
+    {
+      "label": "フック",
+      "headline": "",
+      "lines": [
+        "車のエアコンにある「内気循環」のボタン、ずっと押しっぱなしで走っていると実はかなり危険なんです！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:img:b2_k07_01_ac_recirc_buttons.jpg",
+      "image_urls": [
+        "local:img:b2_k07_01_ac_recirc_buttons.jpg"
+      ]
+    },
+    {
+      "label": "危険1：CO2急上昇と眠気",
+      "headline": "",
+      "lines": [
+        "車の中に丸い矢印が描かれた「内気循環」は、外の空気を完全にシャットアウトするモード。",
+        "JAFの実験では、内気循環のまま1時間走るだけで車内の二酸化炭素が「3000ppm」を超えてしまいます。",
+        "これが高速道路で急に頭がボーッとして、強烈な眠気や頭痛に襲われる隠れた原因なんです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "車の中に丸い矢印が描かれた「内気循環」は、外の空気を完全にシャットアウトするモード。",
+        "ジャフの実験では、ないきじゅんかんのままいちじかん走るだけで車内のにさんかたんそが「さんぜんピーピーエム」を超えてしまいます。",
+        "これが高速道路で急に頭がボーッとして、強烈な眠気や頭痛に襲われる隠れた原因なんです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:img:b2_k07_02_recirc_button_glow.jpg",
+      "image_urls": [
+        "local:img:b2_k07_02_recirc_button_glow.jpg",
+        "local:img:b2_k07_03_drowsy_highway_driver.jpg"
+      ]
+    },
+    {
+      "label": "危険2：窓ガラスの真っ白な曇り",
+      "headline": "",
+      "lines": [
+        "さらに雨の日や冬に内気循環にしていると、人の呼吸の湿気が逃げ場を失ってフロントガラスが一瞬で真っ白に曇ります。",
+        "だから普段ドライブする時は、外から矢印が入る「外気導入」にしておくのが基本ルール！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:img:b2_k07_04_fogged_windshield_rain.jpg",
+      "image_urls": [
+        "local:img:b2_k07_04_fogged_windshield_rain.jpg",
+        "local:img:b2_k07_05_fresh_air_button_green.jpg"
+      ]
+    },
+    {
+      "label": "プロの使い分け3場面",
+      "headline": "",
+      "lines": [
+        "内気循環に切り替えるのは、真夏に乗り込んで最初の10分間だけ一気に冷やしたい時。",
+        "そして長いトンネルに入った時や、大型トラックの排ガス・花粉がひどい道だけで十分です。",
+        "長距離を走る前に、今日からメーター横のランプが「外気導入」になっているか確認してみてね！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:img:b2_k07_06_tunnel_truck_exhaust.jpg",
+      "image_urls": [
+        "local:img:b2_k07_06_tunnel_truck_exhaust.jpg",
+        "https://commons.wikimedia.org/wiki/File:1st_gen_Honda_Fit_manual_air_conditioner_console.jpg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "demo": false,
+  "duration_seconds": 61.65,
+  "release": {
+    "url": "",
+    "published": "2026-12-24",
+    "publisher": "",
+    "title": "西洋の医師が絶句した江戸時代の「木製の総入れ歯」…たくあんまで噛み切れた仏師の超絶技術"
+  },
+  "photos": [
+    {
+      "page": "local:img:b2_k08_01_edo_busshi_denture.jpg",
+      "title": "b2_k08_01_edo_busshi_denture.jpg",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Carved_ivory_upper_and_lower_denture_Wellcome_L0003910.jpg",
+      "title": "Carved ivory upper and lower denture Wellcome L0003910.jpg",
+      "creator": "Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k08_diag_ireba.mp4",
+      "title": "b2_k08_diag_ireba.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Buxus_microphylla_HabitusLeaves_BotGardBln0906.JPG",
+      "title": "Buxus microphylla HabitusLeaves BotGardBln0906.JPG",
+      "creator": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:b2_k08_02_beeswax_impression.jpg",
+      "title": "b2_k08_02_beeswax_impression.jpg",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:b2_k08_03_elder_biting_takuan.jpg",
+      "title": "b2_k08_03_elder_biting_takuan.jpg",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Takuan.jpg",
+      "title": "Takuan.jpg",
+      "creator": "Alice Wiegand, (Lyzzy)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long",
+    "page": "local:music:1",
+    "creator": "Local",
+    "license": "CC0"
+  },
+  "scenes": [
+    {
+      "label": "400年前の木製の総入れ歯",
+      "headline": "たくあんまでバリバリ噛み切れた\n江戸時代の「木製の総入れ歯」",
+      "lines": [
+        "今から400年以上も前の日本に、たくあんまで噛み切れる「木製の総入れ歯」があったことをご存じでしょうか。",
+        "のちに実物を見た西洋の医師たちが、「なぜバネもないのに外れないのか」と絶句した超絶技術です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:img:b2_k08_01_edo_busshi_denture.jpg",
+      "image_urls": [
+        "local:img:b2_k08_01_edo_busshi_denture.jpg",
+        "https://commons.wikimedia.org/wiki/File:Carved_ivory_upper_and_lower_denture_Wellcome_L0003910.jpg"
+      ]
+    },
+    {
+      "label": "西洋より200年早かった吸着式",
+      "headline": "ワシントンも苦しんだバネ式に対し\n江戸は現代と同じ「真空吸着式」",
+      "lines": [
+        "18世紀のヨーロッパやアメリカでは、上下の入れ歯を金属のバネで無理やり押し広げる方式が主流でした。",
+        "初代アメリカ大統領ワシントンも、バネの激痛で口を自然に閉じられなかったと記録されています。",
+        "ところが日本は西洋より約200年も早く、唾液の力でピタッと張りつく「吸着式」を完成させていたのです。"
+      ],
+      "visual": "photo",
+      "value": "西洋より約200年先行",
+      "evidence": "",
+      "say": [
+        "じゅうはっせいきのヨーロッパやアメリカでは、上下の入れ歯を金属のバネで無理やり押し広げる方式が主流でした。",
+        "初代アメリカ大統領ワシントンも、バネの激痛で口を自然に閉じられなかったと記録されています。",
+        "ところが日本は西洋よりやくにひゃくねんも早く、だえきの力でピタッと張りつく「きゅうちゃくしき」を完成させていたのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k08_diag_ireba.mp4",
+      "image_urls": [
+        "local:vfx:b2_k08_diag_ireba.mp4"
+      ]
+    },
+    {
+      "label": "仏像を彫る仏師の技",
+      "headline": "仏像彫刻の職人が「蜜蝋」で型を取り\n食紅で0.1ミリ単位の隙間を削る",
+      "lines": [
+        "この入れ歯を作っていたのは医者ではなく、仏像を精密に彫り上げる「仏師」の職人たちでした。",
+        "殺菌力が高くて硬い「ツゲの木」を削り、温めた蜜蝋を噛んでもらって歯ぐきの型を正確に写し取ります。",
+        "さらに歯ぐきへ赤い紅を塗ってはめ込み、色が移った場所だけをコンマ数ミリずつ彫り直して密着させました。"
+      ],
+      "visual": "photo",
+      "value": "仏師×ツゲの木×蜜蝋",
+      "evidence": "",
+      "say": [
+        "この入れ歯を作っていたのは医者ではなく、仏像を精密に彫り上げる「ぶっし」の職人たちでした。",
+        "殺菌力が高くて硬い「ツゲの木」を削り、温めた蜜蝋を噛んでもらって歯ぐきの型を正確に写し取ります。",
+        "さらに歯ぐきへ赤い紅を塗ってはめ込み、色が移った場所だけをコンマ数ミリずつ彫り直して密着させました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Buxus_microphylla_HabitusLeaves_BotGardBln0906.JPG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Buxus_microphylla_HabitusLeaves_BotGardBln0906.JPG",
+        "local:img:b2_k08_02_beeswax_impression.jpg"
+      ]
+    },
+    {
+      "label": "長寿を支えた江戸の職人魂",
+      "headline": "奥歯には石や銅の釘を打ち込み\n老後の食事と健康を支えた職人技",
+      "lines": [
+        "すり減りやすい奥歯には小さな蝋石や銅の鋲を打ち込み、硬い乾物やたくあんまでしっかり噛み砕けたといいます。",
+        "自分の歯を失っても最後まで美味しいご飯を味わえるようにした、江戸職人の驚くべき知恵と優しさです。"
+      ],
+      "visual": "photo",
+      "value": "たくあんも噛める密着度",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:img:b2_k08_03_elder_biting_takuan.jpg",
+      "image_urls": [
+        "local:img:b2_k08_03_elder_biting_takuan.jpg",
+        "https://commons.wikimedia.org/wiki/File:Takuan.jpg"
+      ]
+    }
+  ]
+}

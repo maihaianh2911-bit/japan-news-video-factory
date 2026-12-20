@@ -1,0 +1,196 @@
+{
+  "demo": false,
+  "duration_seconds": 55.78,
+  "release": {
+    "url": "",
+    "published": "2026-12-24",
+    "publisher": "",
+    "title": "きのこを料理前に「水で洗う」と旨味も栄養も流れ出る！？冷凍するだけで旨味成分が3倍に増える黄金ワザ"
+  },
+  "photos": [
+    {
+      "page": "local:vfx:b2_k09_01_washing_mushroom_ng.mp4",
+      "title": "b2_k09_01_washing_mushroom_ng.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hypsizygus_marmoreus_20101123_a.jpg",
+      "title": "Hypsizygus marmoreus 20101123 a.jpg",
+      "creator": "Batholith",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k09_02_clean_pack_wipe.mp4",
+      "title": "b2_k09_02_clean_pack_wipe.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Flammulina_velutipes_04.jpg",
+      "title": "Flammulina velutipes 04.jpg",
+      "creator": "Eric Steinert",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k09_03_freezer_zip_mushrooms.mp4",
+      "title": "b2_k09_03_freezer_zip_mushrooms.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shiitakegrowing.jpg",
+      "title": "Shiitakegrowing.jpg",
+      "creator": "frankenstoen from Portland, Oregon",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k09_04_frozen_into_boiling_soup.mp4",
+      "title": "b2_k09_04_frozen_into_boiling_soup.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k09_05_steaming_mushroom_misoshiru.mp4",
+      "title": "b2_k09_05_steaming_mushroom_misoshiru.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "fluffing-a-duck",
+    "page": "local:music:1",
+    "creator": "Local",
+    "license": "CC0"
+  },
+  "scenes": [
+    {
+      "label": "ニュース",
+      "headline": "きのこを「水で洗う」のは損！？\n旨味と栄養が流れ出る落とし穴",
+      "lines": [
+        "お料理の前に、買ってきたきのこを水道水でジャブジャブ洗っていませんか？",
+        "実はきのこを水で洗うと、せっかくの香りと大切な栄養が水と一緒に流れ出てしまいます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k09_01_washing_mushroom_ng.mp4",
+      "image_urls": [
+        "local:vfx:b2_k09_01_washing_mushroom_ng.mp4",
+        "https://commons.wikimedia.org/wiki/File:Hypsizygus_marmoreus_20101123_a.jpg"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "スーパーのきのこは無菌室育ち\n水溶性のビタミンB群を守る鉄則",
+      "lines": [
+        "スーパーに並ぶしめじやえのきは、清潔な室内でおがくずから育てられるため土や農薬がついていません。",
+        "水に濡らすとスポンジのように水を吸って水っぽくなり、水溶性のビタミンB群やカリウムまで逃げてしまいます。",
+        "石づきを切り落としたら、汚れが気になる部分だけキッチンペーパーで軽く拭き取れば十分です。"
+      ],
+      "visual": "photo",
+      "value": "水洗い不要・拭くだけ",
+      "evidence": "",
+      "say": [
+        "スーパーに並ぶしめじやえのきは、清潔な室内でおがくずから育てられるため土や農薬がついていません。",
+        "水に濡らすとスポンジのように水を吸って水っぽくなり、すいようせいのビタミンビーぐんやカリウムまで逃げてしまいます。",
+        "石づきを切り落としたら、汚れが気になる部分だけキッチンペーパーで軽く拭き取れば十分です。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k09_02_clean_pack_wipe.mp4",
+      "image_urls": [
+        "local:vfx:b2_k09_02_clean_pack_wipe.mp4",
+        "https://commons.wikimedia.org/wiki/File:Flammulina_velutipes_04.jpg"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "買ったらほぐして「冷凍庫」へ\n細胞が壊れてグアニル酸が3倍増",
+      "lines": [
+        "さらにきのこの栄養と美味しさを引き出す最強の裏ワザが、生のままほぐして「冷凍」すること。",
+        "凍ることで中の水分が膨張して硬い細胞壁を壊し、旨味成分の「グアニル酸」が生の約3倍に跳ね上がります。"
+      ],
+      "visual": "photo",
+      "value": "冷凍で旨味が約3倍に",
+      "evidence": "",
+      "say": [
+        "さらにきのこの栄養と美味しさを引き出す最強の裏ワザが、生のままほぐして「冷凍」すること。",
+        "凍ることで中の水分が膨張して硬いさいぼうへきを壊し、旨味成分の「グアニルさん」が生のやくさんばいに跳ね上がります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k09_03_freezer_zip_mushrooms.mp4",
+      "image_urls": [
+        "local:vfx:b2_k09_03_freezer_zip_mushrooms.mp4",
+        "https://commons.wikimedia.org/wiki/File:Shiitakegrowing.jpg"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "自然解凍はドリップが出てNG\n凍ったまま熱い鍋へ入れて旨味凝縮",
+      "lines": [
+        "使う時のポイントは、絶対に自然解凍せず「凍ったまま」沸騰したお味噌汁やフライパンへ入れること。",
+        "ゆっくり温度が上がる瞬間に酵素がフル回転して、驚くほど濃厚な出汁が広がります。",
+        "特売の日にまとめ買いして冷凍きのこを作っておけば、毎日の料理が時短でぐっと美味しくなりますよ。"
+      ],
+      "visual": "photo",
+      "value": "解凍せず「凍ったまま」加熱",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k09_04_frozen_into_boiling_soup.mp4",
+      "image_urls": [
+        "local:vfx:b2_k09_04_frozen_into_boiling_soup.mp4",
+        "local:vfx:b2_k09_05_steaming_mushroom_misoshiru.mp4"
+      ]
+    }
+  ]
+}
