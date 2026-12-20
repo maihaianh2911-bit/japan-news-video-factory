@@ -1,0 +1,13 @@
+写真 / Ảnh
+- b2_k12_01_mother_waving_alley.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k12_01_mother_waving_alley.mp4
+- b2_k12_02_mother_refusing_envelope.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k12_02_mother_refusing_envelope.mp4
+- b2_k12_03_packing_car_trunk_rice.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k12_03_packing_car_trunk_rice.mp4
+- b2_k12_04_mother_smiling_window.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k12_04_mother_smiling_window.mp4
+- b2_k12_05_rearview_mirror_small_figure.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k12_05_rearview_mirror_small_figure.mp4
+- b2_k12_06_quiet_empty_genkan.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k12_06_quiet_empty_genkan.mp4
+- b2_k12_07_evening_phone_call_warm.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k12_07_evening_phone_call_warm.mp4
+
+音楽 / Nhạc nền
+- bach-prelude-c-warm — Local, CC0 — local:music:1
+
+AivisSpeech:まお

@@ -1,0 +1,224 @@
+{
+  "demo": false,
+  "duration_seconds": 87.96,
+  "release": {
+    "url": "",
+    "published": "2026-12-24",
+    "publisher": "",
+    "title": "実家へ帰省した帰り際、「何もいらないから自分のために使いなさい」と笑う母が…車が見えなくなるまで路地に立ち続ける本当の気持ち"
+  },
+  "photos": [
+    {
+      "page": "local:vfx:b2_k12_01_mother_waving_alley.mp4",
+      "title": "b2_k12_01_mother_waving_alley.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k12_02_mother_refusing_envelope.mp4",
+      "title": "b2_k12_02_mother_refusing_envelope.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k12_03_packing_car_trunk_rice.mp4",
+      "title": "b2_k12_03_packing_car_trunk_rice.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k12_04_mother_smiling_window.mp4",
+      "title": "b2_k12_04_mother_smiling_window.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k12_05_rearview_mirror_small_figure.mp4",
+      "title": "b2_k12_05_rearview_mirror_small_figure.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k12_06_quiet_empty_genkan.mp4",
+      "title": "b2_k12_06_quiet_empty_genkan.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k12_07_evening_phone_call_warm.mp4",
+      "title": "b2_k12_07_evening_phone_call_warm.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "AivisSpeech:まお",
+  "music": {
+    "title": "bach-prelude-c-warm",
+    "page": "local:music:1",
+    "creator": "Local",
+    "license": "CC0"
+  },
+  "scenes": [
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "実家から帰る日の夕方、バックミラーに映る母の姿がどんどん小さくなる瞬間、胸が苦しくなりませんか。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k12_01_mother_waving_alley.mp4",
+      "image_urls": [
+        "local:vfx:b2_k12_01_mother_waving_alley.mp4"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "手土産や少しのお金を渡そうとすると、母はいつも困ったように手を振ってこう言います。",
+        "「いいのよ、私たちのことは気にしないで自分のために使いなさい」"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k12_02_mother_refusing_envelope.mp4",
+      "image_urls": [
+        "local:vfx:b2_k12_02_mother_refusing_envelope.mp4"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "それなのに帰る時間になると、お米や庭の野菜、朝から煮てくれた惣菜までトランクが閉まらないほど持たせてくれる。",
+        "買い置きのティッシュやお菓子まで袋に入れながら、母はいつも明るい声で笑います。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k12_03_packing_car_trunk_rice.mp4",
+      "image_urls": [
+        "local:vfx:b2_k12_03_packing_car_trunk_rice.mp4"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "「ひとりの方が気楽でいいわよ。忙しいんだから無理して帰らなくていいからね」",
+        "その言葉を聞くと、本当に元気そうでよかったと安心したふりをしてしまいます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k12_04_mother_smiling_window.mp4",
+      "image_urls": [
+        "local:vfx:b2_k12_04_mother_smiling_window.mp4"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "けれど車が動き出してミラーを見ると、母は玄関へ戻らず、夕暮れの路地に立ったままいつまでも手を振っている。",
+        "車が角を曲がって完全に見えなくなる最後の1秒まで、少し丸くなった背中で見送り続けているのです。",
+        "にぎやかだった声が消え、急に広くて静かになった家へひとり戻る母の背中を、私たちは見ることができません。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k12_05_rearview_mirror_small_figure.mp4",
+      "image_urls": [
+        "local:vfx:b2_k12_05_rearview_mirror_small_figure.mp4",
+        "local:vfx:b2_k12_06_quiet_empty_genkan.mp4"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "「無理して来なくていい」は、寂しくないからではなく、忙しい我が子に負担をかけたくない親の精一杯の強がり。",
+        "今夜家に着いたら「無事着いたよ」の一行だけでなく、1分だけでも声を聞かせてあげてくださいね。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k12_07_evening_phone_call_warm.mp4",
+      "image_urls": [
+        "local:vfx:b2_k12_07_evening_phone_call_warm.mp4"
+      ]
+    }
+  ]
+}

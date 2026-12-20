@@ -1,0 +1,175 @@
+{
+  "demo": false,
+  "duration_seconds": 51.07,
+  "release": {
+    "url": "",
+    "published": "2026-12-24",
+    "publisher": "",
+    "title": "飛行機の窓ガラスの下にある「小さな穴」は何のため？上空1万メートルで乗客を守る命の仕組みと“窓が丸い”本当の理由"
+  },
+  "photos": [
+    {
+      "page": "local:vfx:b2_k11_01_window_bleed_hole_macro.mp4",
+      "title": "b2_k11_01_window_bleed_hole_macro.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:ANA_Boeing_787-8_JA801A_window.jpg",
+      "title": "ANA Boeing 787-8 JA801A window.jpg",
+      "creator": "Spaceaero2",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k11_02_three_pane_pressure_3d.mp4",
+      "title": "b2_k11_02_three_pane_pressure_3d.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k11_03_frost_clear_cabin_view.mp4",
+      "title": "b2_k11_03_frost_clear_cabin_view.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:All_Nippon_Airways,_Boeing_787-8_JA828A_NRT_(23661189691).jpg",
+      "title": "All Nippon Airways, Boeing 787-8 JA828A NRT (23661189691).jpg",
+      "creator": "Masakatsu Ukon",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k11_04_rounded_vs_square_window.mp4",
+      "title": "b2_k11_04_rounded_vs_square_window.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "kagaku-scifi-tension",
+    "page": "local:music:1",
+    "creator": "Local",
+    "license": "CC0"
+  },
+  "scenes": [
+    {
+      "label": "ニュース",
+      "headline": "飛行機の窓の下にある「小さな穴」\nなぜ上空1万mで穴が開いている？",
+      "lines": [
+        "飛行機の窓際の席に座ると、ガラスの下の方に「爪楊枝ほどの小さな穴」が開いているのに気づきますか？",
+        "外はマイナス50度、空気も薄い上空1万メートルなのに、なぜ窓に穴が開いているのでしょうか。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "飛行機の窓際の席に座ると、ガラスの下の方に「爪楊枝ほどの小さな穴」が開いているのに気づきますか？",
+        "外はマイナスごじゅうど、空気も薄いじょうくういちまんメートルなのに、なぜ窓に穴が開いているのでしょうか。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k11_01_window_bleed_hole_macro.mp4",
+      "image_urls": [
+        "local:vfx:b2_k11_01_window_bleed_hole_macro.mp4",
+        "https://commons.wikimedia.org/wiki/File:ANA_Boeing_787-8_JA801A_window.jpg"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "飛行機の窓は実は3枚重ね\n気圧を一番外側の1枚に受け止めさせる",
+      "lines": [
+        "実は飛行機の窓は1枚のガラスではなく、丈夫なアクリル樹脂が「3枚」重なってできています。",
+        "あの小さな穴は「ブリードホール」と呼ばれ、客室の空気を間に入れて気圧の差を一番外側の窓だけに負担させています。"
+      ],
+      "visual": "photo",
+      "value": "窓は「3枚のアクリル板」",
+      "evidence": "",
+      "say": [
+        "実は飛行機の窓は1枚のガラスではなく、丈夫なアクリル樹脂が「3枚」重なってできています。",
+        "あの小さな穴は「ブリードホール」と呼ばれ、客室の空気をあいだに入れて気圧の差をいちばん外側の窓だけに負担させています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k11_02_three_pane_pressure_3d.mp4",
+      "image_urls": [
+        "local:vfx:b2_k11_02_three_pane_pressure_3d.mp4"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "外側の窓が割れても真ん中が守る\nさらに氷点下の窓の曇りも防ぐ",
+      "lines": [
+        "普段は力を休ませているため、万が一外側のパネルにヒビが入っても、真ん中の窓が100％の強度で客室を守り抜きます。",
+        "同時に隙間の水分を逃がすことで、上空でも窓が凍って真っ白に曇るのを防いでいるのです。"
+      ],
+      "visual": "photo",
+      "value": "命を守る予備バリア＋曇り止め",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k11_03_frost_clear_cabin_view.mp4",
+      "image_urls": [
+        "local:vfx:b2_k11_03_frost_clear_cabin_view.mp4",
+        "https://commons.wikimedia.org/wiki/File:All_Nippon_Airways,_Boeing_787-8_JA828A_NRT_(23661189691).jpg"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "四角い窓は角に力が集中して危険\n丸い窓と小さな穴が空の旅を守る",
+      "lines": [
+        "ちなみに飛行機の窓がすべて「角のない丸い形」をしているのも、角に気圧が集中して機体が裂けるのを防ぐため。",
+        "何気なく眺めている窓の丸みとたった数ミリの穴に、乗客の命を守る航空工学の知恵が詰まっています。"
+      ],
+      "visual": "photo",
+      "value": "窓が「丸い」のも安全設計",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k11_04_rounded_vs_square_window.mp4",
+      "image_urls": [
+        "local:vfx:b2_k11_04_rounded_vs_square_window.mp4"
+      ]
+    }
+  ]
+}

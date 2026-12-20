@@ -1,0 +1,185 @@
+{
+  "demo": false,
+  "duration_seconds": 60.41,
+  "release": {
+    "url": "",
+    "published": "2026-12-24",
+    "publisher": "",
+    "title": "なぜ伊勢神宮は「20年に一度」まだ使える社殿をすべて建て替えるのか？1300年続く“常若”と宮大工の驚くべき知恵"
+  },
+  "photos": [
+    {
+      "page": "local:img:b2_k10_01_ise_twin_sites_mist.jpg",
+      "title": "b2_k10_01_ise_twin_sites_mist.jpg",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Ise-Shrine_Itagaki-minami-gomon.jpg",
+      "title": "Ise-Shrine Itagaki-minami-gomon.jpg",
+      "creator": "MaedaAkihiko",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Akasawa_Natural_Recreational_Forest-2.jpg",
+      "title": "Akasawa Natural Recreational Forest-2.jpg",
+      "creator": "Saigen Jiro",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:b2_k10_02_miyadaiku_hinoki_joinery.jpg",
+      "title": "b2_k10_02_miyadaiku_hinoki_joinery.jpg",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:b2_k10_03_master_apprentice_20yrs.jpg",
+      "title": "b2_k10_03_master_apprentice_20yrs.jpg",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Ise-Shrine_Naiku-Ujibashi-Torii.jpg",
+      "title": "Ise-Shrine Naiku-Ujibashi-Torii.jpg",
+      "creator": "MaedaAkihiko",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:b2_k10_04_sacred_timber_reuse.jpg",
+      "title": "b2_k10_04_sacred_timber_reuse.jpg",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long",
+    "page": "local:music:1",
+    "creator": "Local",
+    "license": "CC0"
+  },
+  "scenes": [
+    {
+      "label": "20年に一度の式年遷宮",
+      "headline": "まだ使える社殿をなぜ建て替える？\n1300年続く伊勢神宮「式年遷宮」",
+      "lines": [
+        "日本の神社の頂点・伊勢神宮では、「20年に一度」すべての社殿を丸ごと新しく建て替えます。",
+        "正殿だけでなく65もの建物や宇治橋、神様へ捧げる装束や宝物まで、すぐ隣の敷地へ一から造り直すのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "日本の神社の頂点・伊勢神宮では、「20年に一度」すべての社殿を丸ごと新しく建て替えます。",
+        "せいでんだけでなくろくじゅうごもの建物やうじばし、神様へ捧げるしょうぞくや宝物まで、すぐ隣の敷地へいちから造り直すのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:img:b2_k10_01_ise_twin_sites_mist.jpg",
+      "image_urls": [
+        "local:img:b2_k10_01_ise_twin_sites_mist.jpg",
+        "https://commons.wikimedia.org/wiki/File:Ise-Shrine_Itagaki-minami-gomon.jpg"
+      ]
+    },
+    {
+      "label": "永遠の瑞々しさ「常若」",
+      "headline": "石で永久に残す西洋とは正反対\n常に新しく生まれ変わる「常若」の心",
+      "lines": [
+        "まだ立派に建っているヒノキのお社を、なぜ1300年以上も建て替え続けてきたのでしょうか。",
+        "一つ目の理由は、常に若々しく清らかな姿で神様をお迎えする「常若」という日本独自の信仰です。"
+      ],
+      "visual": "photo",
+      "value": "神道の精神「常若」",
+      "evidence": "",
+      "say": [
+        "まだ立派に建っているヒノキのおやしろを、なぜせんさんびゃくねんいじょうも建て替え続けてきたのでしょうか。",
+        "一つ目の理由は、常に若々しく清らかな姿で神様をお迎えする「とこわか」という日本独自の信仰です。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Akasawa_Natural_Recreational_Forest-2.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Akasawa_Natural_Recreational_Forest-2.jpg",
+        "local:img:b2_k10_02_miyadaiku_hinoki_joinery.jpg"
+      ]
+    },
+    {
+      "label": "宮大工の技をつなぐ20年",
+      "headline": "釘を1本も使わない宮大工の秘技を\n親方から弟子へ確実に手渡す歳月",
+      "lines": [
+        "そしてもう一つ、職人の世界には「20年」でなければならない極めて現実的な理由がありました。",
+        "釘を1本も使わず木を組む古代建築の技は、図面だけでは決して次の世代へ残せません。",
+        "20歳で見習いとして経験した職人が、40歳で中核を担い、60歳で親方として若い弟子へ技を手渡すちょうど限界の周期が20年なのです。"
+      ],
+      "visual": "photo",
+      "value": "技術継承の限界＝20年",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:img:b2_k10_03_master_apprentice_20yrs.jpg",
+      "image_urls": [
+        "local:img:b2_k10_03_master_apprentice_20yrs.jpg"
+      ]
+    },
+    {
+      "label": "全国の神社へ旅立つ古材",
+      "headline": "解体されたヒノキは1本も捨てず\n日本中の神社の柱として何百年も生きる",
+      "lines": [
+        "しかも役目を終えた伊勢神宮のヒノキは、1本たりとも無駄に捨てられることはありません。",
+        "宇治橋の鳥居や全国の神社の修復材として大切に譲り渡され、さらに何百年も日本の祈りを支え続けています。"
+      ],
+      "visual": "photo",
+      "value": "古材は全国の神社で再生",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Ise-Shrine_Naiku-Ujibashi-Torii.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Ise-Shrine_Naiku-Ujibashi-Torii.jpg",
+        "local:img:b2_k10_04_sacred_timber_reuse.jpg"
+      ]
+    }
+  ]
+}
