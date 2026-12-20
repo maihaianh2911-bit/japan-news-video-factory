@@ -1,0 +1,214 @@
+{
+  "demo": false,
+  "duration_seconds": 58.23,
+  "release": {
+    "url": "",
+    "published": "2026-12-24",
+    "publisher": "",
+    "title": "なぜ車のディーラーは「月々1万円台で新車に乗れる残クレ」をあんなに笑顔で勧めるのか？5年後に待つ“金利と精算”の裏ルール"
+  },
+  "photos": [
+    {
+      "page": "local:img:b2_k05_01_dealer_smiling_zankure.jpg",
+      "title": "b2_k05_01_dealer_smiling_zankure.jpg",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:b2_k05_02_monthly_1man_poster.jpg",
+      "title": "b2_k05_02_monthly_1man_poster.jpg",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:b2_k05_03_split_400man_illusion.jpg",
+      "title": "b2_k05_03_split_400man_illusion.jpg",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:b2_k05_04_interest_on_full_400man.jpg",
+      "title": "b2_k05_04_interest_on_full_400man.jpg",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:b2_k05_05_mileage_scratch_check.jpg",
+      "title": "b2_k05_05_mileage_scratch_check.jpg",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:b2_k05_06_shocked_extra_bill.jpg",
+      "title": "b2_k05_06_shocked_extra_bill.jpg",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:b2_k05_07_endless_lease_wheel.jpg",
+      "title": "b2_k05_07_endless_lease_wheel.jpg",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:img:b2_k05_08_smart_buyer_cash_car.jpg",
+      "title": "b2_k05_08_smart_buyer_cash_car.jpg",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm",
+    "page": "local:music:1",
+    "creator": "Local",
+    "license": "CC0"
+  },
+  "scenes": [
+    {
+      "label": "笑顔で勧められる月々1万円台",
+      "headline": "",
+      "lines": [
+        "新車ディーラーへ行くと、なぜ現金一括より「月々1万円台の残クレ」をあんなに笑顔で勧められるのか。",
+        "お客さんのためではありません。ディーラーに一番多くの手数料と次の新車契約が入る仕組みだからです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:img:b2_k05_01_dealer_smiling_zankure.jpg",
+      "image_urls": [
+        "local:img:b2_k05_01_dealer_smiling_zankure.jpg",
+        "local:img:b2_k05_02_monthly_1man_poster.jpg"
+      ]
+    },
+    {
+      "label": "半分だけ借りるという錯覚",
+      "headline": "",
+      "lines": [
+        "たとえば400万円の車で、5年後の価値を200万円と決めて後回しにするのが残価設定ローン。",
+        "多くの人は「借りた200万円にだけ金利がかかる」と思い込んでハンコを押してしまいます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "たとえばよんひゃくまんえんの車で、ごねんごの価値をにひゃくまんえんと決めて後回しにするのがざんかせっていローン。",
+        "多くの人は「借りたにひゃくまんえんにだけ金利がかかる」と思い込んでハンコを押してしまいます。"
+      ],
+      "cut": "slide",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:img:b2_k05_03_split_400man_illusion.jpg",
+      "image_urls": [
+        "local:img:b2_k05_03_split_400man_illusion.jpg"
+      ]
+    },
+    {
+      "label": "据え置き分にもかかる金利",
+      "headline": "",
+      "lines": [
+        "しかし実際は、後回しにした残りの200万円にも、最初から5年間まるごと年4〜5％の金利がかかります。",
+        "元本が半分しか減らない分、普通のローンより支払う利息の総額が何十万円も膨らむカラクリです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しかし実際は、後回しにした残りのにひゃくまんえんにも、最初からごねんかんまるごとねんよんからごパーセントの金利がかかります。",
+        "元本が半分しか減らない分、普通のローンより支払う利息の総額が何十万円も膨らむカラクリです。"
+      ],
+      "cut": "flash",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:img:b2_k05_04_interest_on_full_400man.jpg",
+      "image_urls": [
+        "local:img:b2_k05_04_interest_on_full_400man.jpg"
+      ]
+    },
+    {
+      "label": "5年後の厳しい査定と追い金",
+      "headline": "",
+      "lines": [
+        "さらに本当の請求書は5年後に車を返す日にやってきます。",
+        "走行距離のオーバーやバンパーの小さな擦り傷まで減点され、その場で数十万円の追い金を求められるケースが後を絶ちません。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "dip",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:img:b2_k05_05_mileage_scratch_check.jpg",
+      "image_urls": [
+        "local:img:b2_k05_05_mileage_scratch_check.jpg",
+        "local:img:b2_k05_06_shocked_extra_bill.jpg"
+      ]
+    },
+    {
+      "label": "一生終わらない乗り換えループ",
+      "headline": "",
+      "lines": [
+        "一括で買い取る現金がない人は、結局また次の新車を残クレで契約するループから抜け出せなくなります。",
+        "見栄で背伸びした新車を借り続けるより、自分の予算で買える車を所有するのが一番お金が残る鉄則です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:img:b2_k05_07_endless_lease_wheel.jpg",
+      "image_urls": [
+        "local:img:b2_k05_07_endless_lease_wheel.jpg",
+        "local:img:b2_k05_08_smart_buyer_cash_car.jpg"
+      ]
+    }
+  ]
+}

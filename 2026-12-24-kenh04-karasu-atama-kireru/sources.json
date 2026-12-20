@@ -1,0 +1,201 @@
+{
+  "demo": false,
+  "duration_seconds": 49.05,
+  "release": {
+    "url": "",
+    "published": "2026-12-24",
+    "publisher": "",
+    "title": "なんで日本のカラスはあんなに頭がキレるん？人間の顔を5年も覚えて信号待ちの車にクルミを割らせるヤバすぎる裏生態"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Large-billed_Crow_in_Lepcha_Jagat_October_2025_by_Tisha_Mukherjee.webm",
+      "title": "Large-billed Crow in Lepcha Jagat October 2025 by Tisha Mukherjee.webm",
+      "creator": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_eating.webm",
+      "title": "Jungle crow (Corvus macrorhynchos) eating.webm",
+      "creator": "The Nature Box",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Rabenkr%C3%A4he_auf_M%C3%BClleimer,_K%C3%B6ln-Ehrenfeld.webm",
+      "title": "Rabenkrähe auf Mülleimer, Köln-Ehrenfeld.webm",
+      "creator": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Walnuts_01.jpg",
+      "title": "Walnuts 01.jpg",
+      "creator": "PlayMistyForMe",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_in_a_park.webm",
+      "title": "Jungle crow (Corvus macrorhynchos) in a park.webm",
+      "creator": "The Nature Box",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_calling.webm",
+      "title": "Jungle crow (Corvus macrorhynchos) calling.webm",
+      "creator": "The Nature Box",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Carrion_crow_2022_04_05_05_02.jpg",
+      "title": "Carrion crow 2022 04 05 05 02.jpg",
+      "creator": "Alexis Lours",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_gathering_material_for_a_nest.webm",
+      "title": "Jungle crow (Corvus macrorhynchos) gathering material for a nest.webm",
+      "creator": "The Nature Box",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Jungle_Crow_20171021_Aomori_Prf_Japan_IMG_4540.jpg",
+      "title": "Jungle Crow 20171021 Aomori Prf Japan IMG 4540.jpg",
+      "creator": "あおもりくま,(Aomorikuma)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "fluffing-a-duck",
+    "page": "local:music:1",
+    "creator": "Local",
+    "license": "CC0"
+  },
+  "scenes": [
+    {
+      "label": "人間の7歳児並みの頭脳",
+      "headline": "",
+      "lines": [
+        "毎朝ゴミ置き場を見張っている日本のカラス、実は人間の「7歳児」と同じくらいの知能があります。",
+        "ただの食いしん坊かと思いきや、そこらの小学生と知能勝負できる天才鳥なんです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "まいあさゴミ置き場を見張っている日本のカラス、実は人間の「ななさいじ」と同じくらいの知能があります。",
+        "ただの食いしん坊かと思いきや、そこらの小学生と知能勝負できる天才鳥なんです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Large-billed_Crow_in_Lepcha_Jagat_October_2025_by_Tisha_Mukherjee.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Large-billed_Crow_in_Lepcha_Jagat_October_2025_by_Tisha_Mukherjee.webm",
+        "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_eating.webm"
+      ]
+    },
+    {
+      "label": "赤信号を待ってクルミ回収",
+      "headline": "",
+      "lines": [
+        "宮城県では、自分のクチバシでは割れない硬いクルミを、わざわざ車道のタイヤが通る場所へ置きます。",
+        "しかも車が通り過ぎて信号が「赤」に変わってから、横断歩道を歩いて中身を回収するんです。",
+        "車に割らせて赤信号で回収って、人間より交通ルール守っとるやん。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Rabenkr%C3%A4he_auf_M%C3%BClleimer,_K%C3%B6ln-Ehrenfeld.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Rabenkr%C3%A4he_auf_M%C3%BClleimer,_K%C3%B6ln-Ehrenfeld.webm",
+        "https://commons.wikimedia.org/wiki/File:Walnuts_01.jpg",
+        "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_in_a_park.webm"
+      ]
+    },
+    {
+      "label": "人間の顔を5年間記憶する",
+      "headline": "",
+      "lines": [
+        "さらに恐ろしいのが記憶力で、一度でも巣に手を出した人間の顔を「5年以上」も正確に覚えています。",
+        "それどころか仲間に鳴き声で特徴を伝えて、群れ全員でその人を警戒する情報網まで持っています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "さらに恐ろしいのが記憶力で、一度でも巣に手を出した人間の顔を「ごねんいじょう」も正確に覚えています。",
+        "それどころか仲間に鳴き声で特徴を伝えて、群れ全員でその人を警戒する情報網まで持っています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_calling.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_calling.webm",
+        "https://commons.wikimedia.org/wiki/File:Carrion_crow_2022_04_05_05_02.jpg"
+      ]
+    },
+    {
+      "label": "ハンガーで台風対策の巣作り",
+      "headline": "",
+      "lines": [
+        "都会のカラスに至っては、ベランダの金属ハンガーを器用に曲げて台風に飛ばされない頑丈な巣を作ります。",
+        "5年も顔覚えられて仲間まで呼ばれるとか、絶対ケンカ売ったらアカン相手やわ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_gathering_material_for_a_nest.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_gathering_material_for_a_nest.webm",
+        "https://commons.wikimedia.org/wiki/File:Jungle_Crow_20171021_Aomori_Prf_Japan_IMG_4540.jpg"
+      ]
+    }
+  ]
+}
