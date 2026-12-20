@@ -1,0 +1,174 @@
+{
+  "demo": false,
+  "duration_seconds": 61.19,
+  "release": {
+    "url": "",
+    "published": "2026-12-24",
+    "publisher": "",
+    "title": "60代を迎えて「本当にいい人生だった」と穏やかに微笑む人が、50代のうちに静かにやめている5つの思い込み"
+  },
+  "photos": [
+    {
+      "page": "local:vfx:b2_k13_01_morning_veranda_tea.mp4",
+      "title": "b2_k13_01_morning_veranda_tea.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k13_02_walking_comfortable_shoes.mp4",
+      "title": "b2_k13_02_walking_comfortable_shoes.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k13_03_declining_polite_smile.mp4",
+      "title": "b2_k13_03_declining_polite_smile.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k13_04_notebook_letting_go_past.mp4",
+      "title": "b2_k13_04_notebook_letting_go_past.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k13_05_warm_meal_wooden_table.mp4",
+      "title": "b2_k13_05_warm_meal_wooden_table.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k13_06_sunlight_park_bench_smile.mp4",
+      "title": "b2_k13_06_sunlight_park_bench_smile.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm",
+    "page": "local:music:1",
+    "creator": "Local",
+    "license": "CC0"
+  },
+  "scenes": [
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "60代を迎えて「いい人生だな」と穏やかに微笑む人は、50代のうちに5つの思い込みを手放しています。",
+        "後半生が驚くほど軽くなるかどうかは、何かを増やすことではなく「何をやめるか」で決まります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ろくじゅうだいを迎えて「いい人生だな」と穏やかに微笑む人は、ごじゅうだいのうちにいつつの思い込みを手放しています。",
+        "後半生が驚くほど軽くなるかどうかは、何かを増やすことではなく「何をやめるか」で決まります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k13_01_morning_veranda_tea.mp4",
+      "image_urls": [
+        "local:vfx:b2_k13_01_morning_veranda_tea.mp4"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "1つ目は、「いつか時間ができたら楽しもう」と喜びを先送りすること。",
+        "自分の足で気持ちよく歩き、美味しいものを心から味わえる体力は、老後まで待ってはくれません。",
+        "2つ目は、親戚や知人のすべてに「いい人」と思われようと無理をすることです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k13_02_walking_comfortable_shoes.mp4",
+      "image_urls": [
+        "local:vfx:b2_k13_02_walking_comfortable_shoes.mp4",
+        "local:vfx:b2_k13_03_declining_polite_smile.mp4"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "3つ目は、もう変えられない若い頃の選択を「あの時こうしていれば」と悔やみ続けること。",
+        "そして4つ目は、将来の不安ばかり考えて、今の自分の睡眠や食事、履きやすい靴までケチってしまうことです。",
+        "今日の自分の体をいたわるお金と時間は、贅沢ではなく一番確実な未来への投資になります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k13_04_notebook_letting_go_past.mp4",
+      "image_urls": [
+        "local:vfx:b2_k13_04_notebook_letting_go_past.mp4",
+        "local:vfx:b2_k13_05_warm_meal_wooden_table.mp4"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "最後の5つ目は、「幸せとは何か特別なことが起きる日だ」という思い込み。",
+        "朝目が覚めてどこも痛くなく、窓を開けて温かいお茶を飲める。何事も起きない静かな一日こそ、人生の最高のご褒美なのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k13_06_sunlight_park_bench_smile.mp4",
+      "image_urls": [
+        "local:vfx:b2_k13_06_sunlight_park_bench_smile.mp4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "demo": false,
+  "duration_seconds": 58.76,
+  "release": {
+    "url": "",
+    "published": "2026-12-24",
+    "publisher": "",
+    "title": "日本一巨大な「琵琶湖」は滋賀県にあるのに…なぜ水を一番多く飲んでいるのは京都や大阪なのか？地図が語る1450万人の命の水路"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Yodogawa_1.jpg",
+      "title": "Yodogawa 1.jpg",
+      "creator": "Hyougushi's photos",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Lake_Biwa_Canal_Cruise.jpg",
+      "title": "Lake Biwa Canal Cruise.jpg",
+      "creator": "Aw1805",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nanzenji_Fukuchicho,_Sakyo_Ward,_Kyoto,_Kyoto_Prefecture_606-8435,_Japan_-_panoramio_(12).jpg",
+      "title": "Nanzenji Fukuchicho, Sakyo Ward, Kyoto, Kyoto Prefecture 606-8435, Japan - panoramio (12).jpg",
+      "creator": "Fumihiko Ueno",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Top_view_of_Lake_Biwa.jpg",
+      "title": "Top view of Lake Biwa.jpg",
+      "creator": "Lonely Planet Japan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm",
+    "page": "local:music:1",
+    "creator": "Local",
+    "license": "CC0"
+  },
+  "scenes": [
+    {
+      "label": "1450万人を潤す巨大水瓶",
+      "headline": "",
+      "lines": [
+        "滋賀県の面積の「6分の1」を占める日本最大の湖、琵琶湖。実はこの水を一番多く飲んでいるのは京都と大阪の人たちです。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "滋賀県の面積の「ろくぶんのいち」を占める日本最大の湖、びわこ。実はこの水をいちばん多く飲んでいるのは京都と大阪の人たちです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "出口がたった1本だけの奇跡",
+      "headline": "460本の川が注ぐのに自然の出口は瀬田川の1本だけ",
+      "lines": [
+        "地図で周囲の山を見ると、琵琶湖には460本以上もの川が流れ込んでいます。",
+        "ところが湖から外へ流れ出る自然の川は、南端の「瀬田川」たった1本しかありません。",
+        "この1本の川が京都で宇治川、大阪で淀川と名前を変え、1450万人の水道と産業を支えているのです。"
+      ],
+      "visual": "photo",
+      "value": "出口の川は「たった1本」",
+      "evidence": "",
+      "say": [
+        "地図で周囲の山を見ると、びわこにはよんひゃくろくじっぽんいじょうもの川が流れ込んでいます。",
+        "ところが湖から外へ流れ出る自然の川は、南端の「瀬田川」たった1本しかありません。",
+        "このいっぽんの川が京都でうじがわ、大阪でよどがわと名前を変え、いっせんよんひゃくごじゅうまんにんの水道と産業を支えているのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Yodogawa_1.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Yodogawa_1.jpg"
+      ]
+    },
+    {
+      "label": "山をくり抜いた琵琶湖疏水",
+      "headline": "東京遷都で衰退した京都を救った明治の大トンネル水路",
+      "lines": [
+        "さらに明治時代、都が東京へ移って元気を失った京都は、山をくり抜いて琵琶湖から直接水を引く大工事に挑みました。",
+        "こうして生まれた「琵琶湖疏水」は日本初の事業用水力発電を生み出し、京都の街に路面電車を走らせました。",
+        "南禅寺の有名な赤レンガのアーチの上も、実は今も現役で琵琶湖の水が流れています。"
+      ],
+      "visual": "photo",
+      "value": "山を貫く「琵琶湖疏水」",
+      "evidence": "",
+      "say": [
+        "さらに明治時代、みやこが東京へ移って元気を失った京都は、山をくり抜いてびわこから直接水を引く大工事に挑みました。",
+        "こうして生まれた「びわこそすい」は日本初の事業用すいりょくはつでんを生み出し、京都の街に路面電車を走らせました。",
+        "なんぜんじの有名な赤レンガのアーチの上も、実は今も現役でびわこの水が流れています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Lake_Biwa_Canal_Cruise.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Lake_Biwa_Canal_Cruise.jpg",
+        "https://commons.wikimedia.org/wiki/File:Nanzenji_Fukuchicho,_Sakyo_Ward,_Kyoto,_Kyoto_Prefecture_606-8435,_Japan_-_panoramio_(12).jpg"
+      ]
+    },
+    {
+      "label": "関西最強のジョークと真実",
+      "headline": "「琵琶湖の水、止めたろか！」が冗談にならない地理の真実",
+      "lines": [
+        "だからこそ関西では、滋賀県民の「琵琶湖の水、止めたろか！」という定番ジョークに誰も逆らえません。",
+        "冗談に聞こえて、地図の上では関西1450万人の命の蛇口を本当に滋賀県が握っているからです。"
+      ],
+      "visual": "photo",
+      "value": "関西の蛇口＝滋賀県",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Top_view_of_Lake_Biwa.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Top_view_of_Lake_Biwa.jpg"
+      ]
+    }
+  ]
+}
