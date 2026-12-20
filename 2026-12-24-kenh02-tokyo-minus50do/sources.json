@@ -1,0 +1,220 @@
+{
+  "demo": false,
+  "duration_seconds": 67.39,
+  "release": {
+    "url": "",
+    "published": "2026-12-24",
+    "publisher": "",
+    "title": "もし真冬の東京を突然「マイナス50度」の極寒波が襲ったら…1時間後から始まる首都凍結の衝撃タイムライン"
+  },
+  "photos": [
+    {
+      "page": "local:vfx:b2_k02_01_tokyo_tower_freeze.mp4",
+      "title": "b2_k02_01_tokyo_tower_freeze.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:November2013_polar_vortex_geopotentialheight_mean_Large.jpg",
+      "title": "November2013 polar vortex geopotentialheight mean Large.jpg",
+      "creator": "National Oceanic and Atmospheric Administration - Pacific Marine Environmental Laboratory",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k02_02_shinkansen_ice_rail.mp4",
+      "title": "b2_k02_02_shinkansen_ice_rail.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k02_03_burst_water_pipe.mp4",
+      "title": "b2_k02_03_burst_water_pipe.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k02_04_frozen_apartment_wall.mp4",
+      "title": "b2_k02_04_frozen_apartment_wall.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k02_05_tokyo_blackout_ice.mp4",
+      "title": "b2_k02_05_tokyo_blackout_ice.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k02_06_indoor_frost_window.mp4",
+      "title": "b2_k02_06_indoor_frost_window.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k02_07_inner_room_tent_warm.mp4",
+      "title": "b2_k02_07_inner_room_tent_warm.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "kagaku-scifi-tension",
+    "page": "local:music:1",
+    "creator": "Local",
+    "license": "CC0"
+  },
+  "scenes": [
+    {
+      "label": "首都を襲うマイナス50度",
+      "headline": "もし真冬の東京が「マイナス50度」に急降下したら",
+      "lines": [
+        "もし今夜、東京の気温が突然「マイナス50度」まで急降下したら、私たちの街はどうなるのか？",
+        "北極の冷気を閉じ込める極渦が崩壊し、想定外の超低温が首都圏を直撃したと仮定します。"
+      ],
+      "visual": "photo",
+      "value": "東京 マイナス50度",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k02_01_tokyo_tower_freeze.mp4",
+      "image_urls": [
+        "local:vfx:b2_k02_01_tokyo_tower_freeze.mp4",
+        "https://commons.wikimedia.org/wiki/File:November2013_polar_vortex_geopotentialheight_mean_Large.jpg"
+      ]
+    },
+    {
+      "label": "1時間後・交通網の完全凍結",
+      "headline": "架線とポイントが瞬時に凍りつき首都の鉄道がストップ",
+      "lines": [
+        "発生からわずか1時間後、東京湾の湿気が一瞬で氷に変わり、鉄道の架線とポイントが凍りつきます。",
+        "山手線も新幹線も立ち往生し、アスファルトは急激な収縮で至るところに亀裂が走ります。"
+      ],
+      "visual": "photo",
+      "value": "1時間後 鉄道が完全停止",
+      "evidence": "",
+      "say": [
+        "発生からわずかいちじかんご、東京湾の湿気が一瞬で氷に変わり、鉄道のかせんとポイントが凍りつきます。",
+        "山手線も新幹線も立ち往生し、アスファルトは急激な収縮で至るところに亀裂が走ります。"
+      ],
+      "cut": "slide",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k02_02_shinkansen_ice_rail.mp4",
+      "image_urls": [
+        "local:vfx:b2_k02_02_shinkansen_ice_rail.mp4"
+      ]
+    },
+    {
+      "label": "3時間後・水道管の一斉破裂",
+      "headline": "氷の9％膨張でマンションの配管が壁の中で破裂する",
+      "lines": [
+        "3時間後、氷点下を想定していない東京のマンションで「水道管の一斉破裂」が始まります。",
+        "水は凍ると体積が約9％膨張するため、鋼鉄のパイプさえ内側から簡単に引き裂いてしまうのです。"
+      ],
+      "visual": "photo",
+      "value": "3時間後 水道管が一斉破裂",
+      "evidence": "",
+      "say": [
+        "さんじかんご、氷点下を想定していない東京のマンションで「すいどうかんのいっせいはれつ」が始まります。",
+        "水は凍ると体積がやくきゅうパーセント膨張するため、こうてつのパイプさえ内側から簡単に引き裂いてしまうのです。"
+      ],
+      "cut": "flash",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k02_03_burst_water_pipe.mp4",
+      "image_urls": [
+        "local:vfx:b2_k02_03_burst_water_pipe.mp4",
+        "local:vfx:b2_k02_04_frozen_apartment_wall.mp4"
+      ]
+    },
+    {
+      "label": "12時間後・大停電と室温崩壊",
+      "headline": "暖房集中で電力網がダウンし室内がマイナス20度へ",
+      "lines": [
+        "12時間後の深夜、3700万人が一斉に暖房を最大にした瞬間、変電所が限界を超えて大停電が発生。",
+        "二重窓が少ない東京の住宅は一気に熱を奪われ、数時間で家の中までマイナス20度を下回ります。"
+      ],
+      "visual": "photo",
+      "value": "12時間後 大停電で室温崩壊",
+      "evidence": "",
+      "say": [
+        "じゅうにじかんごの深夜、さんぜんななひゃくまんにんが一斉に暖房を最大にした瞬間、変電所が限界を超えてだいていでんが発生。",
+        "二重窓が少ない東京の住宅は一気に熱を奪われ、数時間で家の中までマイナス20度を下回ります。"
+      ],
+      "cut": "zoom",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k02_05_tokyo_blackout_ice.mp4",
+      "image_urls": [
+        "local:vfx:b2_k02_05_tokyo_blackout_ice.mp4",
+        "local:vfx:b2_k02_06_indoor_frost_window.mp4"
+      ]
+    },
+    {
+      "label": "命を守る最終防寒ルール",
+      "headline": "外で走ると肺が凍傷に・家族で小さな1室にこもる鉄則",
+      "lines": [
+        "外へ出て走って息を吸い込めば、マイナス50度の空気で気管や肺が凍傷を起こしてしまいます。",
+        "電気が止まった極寒の夜を生き延びる鉄則は、窓のない一番小さな部屋に家族全員で集まること。",
+        "段ボールを床に敷き、室内でテントや毛布を重ねて体温を逃がさない空間が命を守る最後の砦になります。"
+      ],
+      "visual": "photo",
+      "value": "窓のない1室へ集結",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k02_07_inner_room_tent_warm.mp4",
+      "image_urls": [
+        "local:vfx:b2_k02_07_inner_room_tent_warm.mp4"
+      ]
+    }
+  ]
+}

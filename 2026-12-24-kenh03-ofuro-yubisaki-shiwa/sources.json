@@ -1,0 +1,168 @@
+{
+  "demo": false,
+  "duration_seconds": 54.88,
+  "release": {
+    "url": "",
+    "published": "2026-12-24",
+    "publisher": "",
+    "title": "なぜお風呂に長く入ると「指先だけ」がシワシワになるのか？ふやけたのではなく脳が命令した“滑り止めタイヤ”の秘密"
+  },
+  "photos": [
+    {
+      "page": "local:vfx:b2_k03_01_wrinkled_fingertips_bath.mp4",
+      "title": "b2_k03_01_wrinkled_fingertips_bath.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k03_02_nerve_signal_hand_3d.mp4",
+      "title": "b2_k03_02_nerve_signal_hand_3d.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k03_03_blood_vessel_constrict_3d.mp4",
+      "title": "b2_k03_03_blood_vessel_constrict_3d.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k03_04_tire_tread_water_grip.mp4",
+      "title": "b2_k03_04_tire_tread_water_grip.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "local:vfx:b2_k03_05_wet_stone_human_grip.mp4",
+      "title": "b2_k03_05_wet_stone_human_grip.mp4",
+      "creator": "Cinema v3.1",
+      "license": "CC0",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "kagaku-scifi-tension",
+    "page": "local:music:1",
+    "creator": "Local",
+    "license": "CC0"
+  },
+  "scenes": [
+    {
+      "label": "ニュース",
+      "headline": "なぜお風呂に入ると\n「指先だけ」シワシワになる？",
+      "lines": [
+        "お風呂に長く入ると、なぜ腕やお腹ではなく「指先だけ」がシワシワになるのか知っていますか？",
+        "多くの人が「皮膚が水を吸ってふやけたから」と思っていますが、実はまったく違います。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k03_01_wrinkled_fingertips_bath.mp4",
+      "image_urls": [
+        "local:vfx:b2_k03_01_wrinkled_fingertips_bath.mp4"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "ただのふやけではなかった\n医学が発見した驚きの証拠",
+      "lines": [
+        "その決定的な証拠に、ケガで手の神経を損傷した人は、何十分お湯につけても指にシワが一切寄りません。",
+        "つまりあのシワは、水が染み込んだのではなく「脳と神経がわざと命令して作っている」のです。"
+      ],
+      "visual": "photo",
+      "value": "神経が切れるとシワゼロ",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k03_02_nerve_signal_hand_3d.mp4",
+      "image_urls": [
+        "local:vfx:b2_k03_02_nerve_signal_hand_3d.mp4"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "交感神経が指先の血管を絞り\n皮膚を内側へ引き込んでいた",
+      "lines": [
+        "指先が水に濡れ続けると、交感神経が働いて指の腹にある毛細血管をギュッと収縮させます。",
+        "すると内側の体積が減り、表面の皮膚が下に引っ張られて規則正しい溝が浮かび上がる仕組みです。"
+      ],
+      "visual": "photo",
+      "value": "血管を収縮させて溝を作る",
+      "evidence": "",
+      "say": [
+        "指先が水に濡れ続けると、こうかんしんけいが働いて指の腹にあるもうさいけっかんをギュッと収縮させます。",
+        "すると内側の体積が減り、表面の皮膚が下に引っ張られて規則正しい溝が浮かび上がる仕組みです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k03_03_blood_vessel_constrict_3d.mp4",
+      "image_urls": [
+        "local:vfx:b2_k03_03_blood_vessel_constrict_3d.mp4"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "濡れた物をつかむ力を12％上げる\n人体に備わった「滑り止めタイヤ」",
+      "lines": [
+        "では、なぜ脳はわざわざ指先に溝を作るのか。答えは「車の雨用タイヤの溝」とまったく同じです。",
+        "物をつかんだ瞬間にシワの溝から水を一気に逃がし、濡れた物を握る力を約12％も高めてくれます。",
+        "雨の森で木の実を採り、濡れた川石を歩いて生き延びた人類のご先祖様の知恵が、今もあなたの指先に息づいています。"
+      ],
+      "visual": "photo",
+      "value": "雨用タイヤと同じ排水溝",
+      "evidence": "",
+      "say": [
+        "では、なぜ脳はわざわざ指先に溝を作るのか。答えは「車の雨用タイヤの溝」とまったく同じです。",
+        "物をつかんだ瞬間にシワの溝から水を一気に逃がし、濡れた物を握る力をやくじゅうにパーセントも高めてくれます。",
+        "雨の森で木の実を採り、濡れた川石を歩いて生き延びた人類のご先祖様の知恵が、今もあなたの指先に息づいています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "local:vfx:b2_k03_04_tire_tread_water_grip.mp4",
+      "image_urls": [
+        "local:vfx:b2_k03_04_tire_tread_water_grip.mp4",
+        "local:vfx:b2_k03_05_wet_stone_human_grip.mp4"
+      ]
+    }
+  ]
+}

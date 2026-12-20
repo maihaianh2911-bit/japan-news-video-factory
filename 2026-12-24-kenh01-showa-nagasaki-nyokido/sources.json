@@ -1,0 +1,241 @@
+{
+  "demo": false,
+  "duration_seconds": 71.02,
+  "release": {
+    "url": "",
+    "published": "2026-12-24",
+    "publisher": "『昭和天皇実録』、永井隆『長崎の鐘』『この子を残して』、長崎市被爆資料ほか",
+    "title": "原爆で妻を失い「2畳の小屋」で寝たきりの永井隆博士…昭和天皇が靴を脱いで枕元でかけた言葉"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Grave_of_Takashi_Nagai_in_Sakamoto_international_Cemetery.jpg",
+      "title": "Grave of Takashi Nagai in Sakamoto international Cemetery.jpg",
+      "creator": "遠枝",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nyokodo_6.jpg",
+      "title": "Nyokodo 6.jpg",
+      "creator": "sconosciuto",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:200321_Urakami_Cathedral_Nagasaki_Japan01bs.jpg",
+      "title": "200321 Urakami Cathedral Nagasaki Japan01bs.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nagasakibomb.jpg",
+      "title": "Nagasakibomb.jpg",
+      "creator": "Charles Levy",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hirohito_in_dress_uniform.jpg",
+      "title": "Hirohito in dress uniform.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Emperor_Showa_visit_to_Hiroshima_in_1947.JPG",
+      "title": "Emperor Showa visit to Hiroshima in 1947.JPG",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Takashi_Nagai_tra_le_rovine_di_Nagasaki,_settembre_1945.jpg",
+      "title": "Takashi Nagai tra le rovine di Nagasaki, settembre 1945.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Emperor_Showa_1956-11-face.jpg",
+      "title": "Emperor Showa 1956-11-face.jpg",
+      "creator": "投稿者が編集",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nyokodou02.jpg",
+      "title": "Nyokodou02.jpg",
+      "creator": "投稿者撮影",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:121223_Urakami_Cathedral_Nagasaki_Japan01s.jpg",
+      "title": "121223 Urakami Cathedral Nagasaki Japan01s.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long",
+    "page": "local:music:1",
+    "creator": "Local",
+    "license": "CC0"
+  },
+  "scenes": [
+    {
+      "label": "わずか2畳の小屋・如己堂",
+      "headline": "原爆で妻を失い白血病に倒れた博士\nわずか「2畳の小屋」を訪ねた陛下",
+      "lines": [
+        "終戦から4年後の長崎に、大人ふたりが座ればいっぱいになる「2畳だけの木造の小屋」がありました。",
+        "そこに寝たきりで暮らしていたのが、原爆で愛する妻を失った放射線科医・永井隆博士です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "終戦からよねんごの長崎に、大人ふたりが座ればいっぱいになる「にじょうだけの木造の小屋」がありました。",
+        "そこに寝たきりで暮らしていたのが、原爆で愛する妻を失ったほうしゃせんかい・ながいたかし博士です。"
+      ],
+      "cut": "fade",
+      "why": "",
+      "era": "1949年5月・長崎",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Grave_of_Takashi_Nagai_in_Sakamoto_international_Cemetery.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Grave_of_Takashi_Nagai_in_Sakamoto_international_Cemetery.jpg",
+        "https://commons.wikimedia.org/wiki/File:Nyokodo_6.jpg"
+      ]
+    },
+    {
+      "label": "命を削って書いた救護の記録",
+      "headline": "自らも重度の白血病を抱えながら\n原稿料で長崎に千本の桜を植える",
+      "lines": [
+        "永井博士は自らも重い白血病に冒されながら、被爆直後から倒れる寸前まで負傷者の手当てを続けました。",
+        "動けなくなってからは「如己堂」と名づけた2畳の部屋で、天井を見上げたままペンを握り続けます。",
+        "本の印税は自分には使わず、焼け野原になった浦上の丘へ千本の桜と孤児たちの支援に捧げました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "永井博士は自らも重い白血病に冒されながら、被爆直後から倒れる寸前まで負傷者の手当てを続けました。",
+        "動けなくなってからは「にょこどう」と名づけたにじょうの部屋で、天井を見上げたままペンを握り続けます。",
+        "本の印税は自分には使わず、焼け野原になった浦上の丘へ千本の桜と孤児たちの支援に捧げました。"
+      ],
+      "cut": "fade",
+      "why": "",
+      "era": "1945年〜1948年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:200321_Urakami_Cathedral_Nagasaki_Japan01bs.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:200321_Urakami_Cathedral_Nagasaki_Japan01bs.jpg",
+        "https://commons.wikimedia.org/wiki/File:Nagasakibomb.jpg"
+      ]
+    },
+    {
+      "label": "側近がためらった狭い板の間",
+      "headline": "「そのまま枕元へ案内してほしい」\n靴を脱いで2畳の間へ上がった陛下",
+      "lines": [
+        "昭和24年5月、九州を巡幸された昭和天皇は「永井博士を見舞いたい」と自ら希望されます。",
+        "あまりに狭い小屋のため側近は外からのご挨拶を考えましたが、陛下は靴を脱いで板の間へ上がられました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しょうわにじゅうよねんごがつ、九州をじゅんこうされた昭和天皇は「ながい博士を見舞いたい」と自ら希望されます。",
+        "あまりに狭い小屋のため側近は外からのご挨拶を考えましたが、陛下は靴を脱いで板の間へ上がられました。"
+      ],
+      "cut": "zoom",
+      "why": "",
+      "era": "1949年5月27日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Hirohito_in_dress_uniform.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Hirohito_in_dress_uniform.jpg",
+        "https://commons.wikimedia.org/wiki/File:Emperor_Showa_visit_to_Hiroshima_in_1947.JPG"
+      ]
+    },
+    {
+      "label": "枕元で交わされた静かな言葉",
+      "headline": "起き上がれない博士の手のそばで\n「書物は読みましたよ」と労いの声",
+      "lines": [
+        "起き上がることさえできない博士の枕元に膝を折り、陛下は穏やかな声でこう語りかけられます。",
+        "「病気はどうですか。あなたの書いた書物は読みましたよ。どうか体を大切にしてください」。",
+        "さらにそばに立っていた幼い遺児ふたりの頭をそっと撫で、残される家族の将来まで気遣われたのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "",
+      "era": "1949年5月27日昼",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Takashi_Nagai_tra_le_rovine_di_Nagasaki,_settembre_1945.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Takashi_Nagai_tra_le_rovine_di_Nagasaki,_settembre_1945.jpg",
+        "https://commons.wikimedia.org/wiki/File:Emperor_Showa_1956-11-face.jpg"
+      ]
+    },
+    {
+      "label": "浦上の丘に咲き続ける千本桜",
+      "headline": "43歳で旅立った博士の涙と\n今も長崎の春を彩る「永井千本桜」",
+      "lines": [
+        "陛下が帰られたあと、永井博士は枕を涙で濡らしながら「これで思い残すことはない」と呟きました。",
+        "2年後に43歳で旅立った博士が植えた桜は、70年を過ぎた今も長崎の春を白く染め続けています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "陛下が帰られたあと、ながい博士は枕を涙で濡らしながら「これで思い残すことはない」とつぶやきました。",
+        "にねんごによんじゅうさんさいで旅立った博士が植えた桜は、ななじゅうねんを過ぎた今も長崎の春を白く染め続けています。"
+      ],
+      "cut": "fade",
+      "why": "",
+      "era": "1951年・そして現在",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Nyokodou02.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Nyokodou02.jpg",
+        "https://commons.wikimedia.org/wiki/File:121223_Urakami_Cathedral_Nagasaki_Japan01s.jpg"
+      ]
+    }
+  ]
+}
