@@ -1,14 +1,22 @@
 写真 / Ảnh
-- b2_k05_01_dealer_smiling_zankure.jpg — Cinema v3.1, CC0 — local:img:b2_k05_01_dealer_smiling_zankure.jpg
-- b2_k05_02_monthly_1man_poster.jpg — Cinema v3.1, CC0 — local:img:b2_k05_02_monthly_1man_poster.jpg
-- b2_k05_03_split_400man_illusion.jpg — Cinema v3.1, CC0 — local:img:b2_k05_03_split_400man_illusion.jpg
-- b2_k05_04_interest_on_full_400man.jpg — Cinema v3.1, CC0 — local:img:b2_k05_04_interest_on_full_400man.jpg
-- b2_k05_05_mileage_scratch_check.jpg — Cinema v3.1, CC0 — local:img:b2_k05_05_mileage_scratch_check.jpg
-- b2_k05_06_shocked_extra_bill.jpg — Cinema v3.1, CC0 — local:img:b2_k05_06_shocked_extra_bill.jpg
-- b2_k05_07_endless_lease_wheel.jpg — Cinema v3.1, CC0 — local:img:b2_k05_07_endless_lease_wheel.jpg
-- b2_k05_08_smart_buyer_cash_car.jpg — Cinema v3.1, CC0 — local:img:b2_k05_08_smart_buyer_cash_car.jpg
+- b2_k05_p01.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh05-zankure-shinsha-wana/b2_k05_p01.jpg
+- b2_k05_p02.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh05-zankure-shinsha-wana/b2_k05_p02.jpg
+- b2_k05_p03.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh05-zankure-shinsha-wana/b2_k05_p03.jpg
+- b2_k05_p04.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh05-zankure-shinsha-wana/b2_k05_p04.jpg
+- b2_k05_p05.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh05-zankure-shinsha-wana/b2_k05_p05.jpg
+- b2_k05_p06.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh05-zankure-shinsha-wana/b2_k05_p06.jpg
+- b2_k05_p07.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh05-zankure-shinsha-wana/b2_k05_p07.jpg
+- b2_k05_p08.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh05-zankure-shinsha-wana/b2_k05_p08.jpg
+- b2_k05_p09.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh05-zankure-shinsha-wana/b2_k05_p09.jpg
+- b2_k05_p10.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh05-zankure-shinsha-wana/b2_k05_p10.jpg
+- b2_k05_p11.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh05-zankure-shinsha-wana/b2_k05_p11.jpg
+- b2_k05_p12.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh05-zankure-shinsha-wana/b2_k05_p12.jpg
+- b2_k05_p13.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh05-zankure-shinsha-wana/b2_k05_p13.jpg
+- b2_k05_p14.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh05-zankure-shinsha-wana/b2_k05_p14.jpg
+- b2_k05_p15.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh05-zankure-shinsha-wana/b2_k05_p15.jpg
+- b2_k05_p16.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh05-zankure-shinsha-wana/b2_k05_p16.jpg
 
 音楽 / Nhạc nền
-- bach-prelude-c-warm — Local, CC0 — local:music:1
+- bach-prelude-c-warm.mp3 — J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain), CC BY / Public Domain — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/bach-prelude-c-warm.mp3
 
 VOICEVOX:青山龍星

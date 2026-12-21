@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 52.98,
+  "duration_seconds": 71.99,
   "release": {
     "url": "",
     "published": "2026-12-24",
@@ -9,75 +9,147 @@
   },
   "photos": [
     {
-      "page": "local:img:b2_k07_01_ac_recirc_buttons.jpg",
-      "title": "b2_k07_01_ac_recirc_buttons.jpg",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:img:b2_k07_02_recirc_button_glow.jpg",
-      "title": "b2_k07_02_recirc_button_glow.jpg",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:img:b2_k07_03_drowsy_highway_driver.jpg",
-      "title": "b2_k07_03_drowsy_highway_driver.jpg",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:img:b2_k07_04_fogged_windshield_rain.jpg",
-      "title": "b2_k07_04_fogged_windshield_rain.jpg",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:img:b2_k07_05_fresh_air_button_green.jpg",
-      "title": "b2_k07_05_fresh_air_button_green.jpg",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:img:b2_k07_06_tunnel_truck_exhaust.jpg",
-      "title": "b2_k07_06_tunnel_truck_exhaust.jpg",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
       "page": "https://commons.wikimedia.org/wiki/File:1st_gen_Honda_Fit_manual_air_conditioner_console.jpg",
       "title": "1st gen Honda Fit manual air conditioner console.jpg",
       "creator": "photo: Qurren (talk) Taken with Canon IXY Digital 70 (Digital IXUS 60)",
       "license": "CC BY-SA 3.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh07-naiki-gaiki-aircon-button/zu_k07_naiki_vs_gaiki.jpg",
+      "title": "zu_k07_naiki_vs_gaiki.jpg",
+      "creator": "JAFユーザーテスト（車内空気環境とエアコンモード比較）を基にコードで描画",
+      "license": "オリジナル図解",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh07-naiki-gaiki-aircon-button/zu_k07_jaf_co2_3000ppm.jpg",
+      "title": "zu_k07_jaf_co2_3000ppm.jpg",
+      "creator": "JAFユーザーテスト「エアコンモードによる車内CO2濃度変化」測定値を基にコードで描画",
+      "license": "オリジナル図解",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:JAF_Fast_Action_Support_Team_Vehicle_at_the_Japan_Mobility_Show_2025.jpg",
+      "title": "JAF Fast Action Support Team Vehicle at the Japan Mobility Show 2025.jpg",
+      "creator": "SuFlyer",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:4K_Tokyo_Night_Riding_Highway_Tour_in_Asakusa_-_Motorcycle_%26_Walking_Travel_in_Japan.webm",
+      "title": "4K Tokyo Night Riding Highway Tour in Asakusa - Motorcycle & Walking Travel in Japan.webm",
+      "creator": "Japan Travel Rec",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:1st_gen_Honda_Fit_cockpit.jpg",
+      "title": "1st gen Honda Fit cockpit.jpg",
+      "creator": "photo: Qurren (talk) Taken with Canon IXY Digital 70 (Digital IXUS 60)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Fenster_mit_Kondenswasser.jpg",
+      "title": "Fenster mit Kondenswasser.jpg",
+      "creator": "Maxxmagic",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Window_in_Ireland.jpg",
+      "title": "Window in Ireland.jpg",
+      "creator": "Danielclauzier",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:2009_Toyota_SAI_03.jpg",
+      "title": "2009 Toyota SAI 03.jpg",
+      "creator": "Mytho88",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Garching_Bundesautobahn_9.jpg",
+      "title": "Garching Bundesautobahn 9.jpg",
+      "creator": "Rl91",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh07-naiki-gaiki-aircon-button/zu_k07_3scenes_switch.jpg",
+      "title": "zu_k07_3scenes_switch.jpg",
+      "creator": "自動車空調マニュアルおよびJAF推奨エアコン使い分け指針を基にコードで描画",
+      "license": "オリジナル図解",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tajikistan_Anzob_tunnel_2024.webm",
+      "title": "Tajikistan Anzob tunnel 2024.webm",
+      "creator": "Jubaba66",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:E62%E6%B7%B1%E5%B7%9D%E7%95%99%E8%90%8C%E8%87%AA%E5%8B%95%E8%BB%8A%E9%81%93_%E5%B9%8C%E7%B3%A0%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB_%E6%B7%B1%E5%B7%9D%E5%81%B4%E5%9D%91%E5%8F%A3.jpg",
+      "title": "E62深川留萌自動車道 幌糠トンネル 深川側坑口.jpg",
+      "creator": "New Chitose Airport",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Jet-fan.JPG",
+      "title": "Jet-fan.JPG",
+      "creator": "Tatsundo h",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:4K_Tokyo_Night_Riding_Highway_Tour_in_Asakusa_-_Motorcycle_%26_Walking_Travel_in_Japan.webm",
+      "title": "4K Tokyo Night Riding Highway Tour in Asakusa - Motorcycle & Walking Travel in Japan.webm",
+      "creator": "Japan Travel Rec",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:2nd_generation_Suzuki_Wagon_R_interior.jpg",
+      "title": "2nd generation Suzuki Wagon R interior.jpg",
+      "creator": "TTTNIS",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
     }
   ],
   "voice_credit": "VOICEVOX:青山龍星",
   "music": {
-    "title": "fluffing-a-duck",
-    "page": "local:music:1",
-    "creator": "Local",
-    "license": "CC0"
+    "title": "fluffing-a-duck.mp3",
+    "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/fluffing-a-duck.mp3",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": "CC BY / Public Domain"
   },
   "scenes": [
     {
-      "label": "フック",
+      "label": "0秒フック",
       "headline": "",
       "lines": [
-        "車のエアコンにある「内気循環」のボタン、ずっと押しっぱなしで走っていると実はかなり危険なんです！"
+        "車のエアコンの「内気循環」ボタン、ずっと押しっぱなしで走ると実は危険なんだよ！"
       ],
       "visual": "photo",
       "value": "",
@@ -91,26 +163,28 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:img:b2_k07_01_ac_recirc_buttons.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:1st_gen_Honda_Fit_manual_air_conditioner_console.jpg",
       "image_urls": [
-        "local:img:b2_k07_01_ac_recirc_buttons.jpg"
+        "https://commons.wikimedia.org/wiki/File:1st_gen_Honda_Fit_manual_air_conditioner_console.jpg"
       ]
     },
     {
-      "label": "危険1：CO2急上昇と眠気",
+      "label": "CO2と眠気",
       "headline": "",
       "lines": [
-        "車の中に丸い矢印が描かれた「内気循環」は、外の空気を完全にシャットアウトするモード。",
-        "JAFの実験では、内気循環のまま1時間走るだけで車内の二酸化炭素が「3000ppm」を超えてしまいます。",
-        "これが高速道路で急に頭がボーッとして、強烈な眠気や頭痛に襲われる隠れた原因なんです。"
+        "まず1つ目、車の中に丸い矢印が描かれた「内気循環」は外の空気を遮断するモードだよ。",
+        "JAFの実験では、内気循環のまま1時間走るだけで車内の二酸化炭素が3000ppmを超えてしまうんだ。",
+        "人数が多いとさらに急上昇して、高速道路で急に頭がボーッとする強烈な眠気や頭痛の原因になるよ。",
+        "「なんだか今日やけに眠いな」と思ったら、まずこのボタンのランプを見てみて！"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "車の中に丸い矢印が描かれた「内気循環」は、外の空気を完全にシャットアウトするモード。",
-        "ジャフの実験では、ないきじゅんかんのままいちじかん走るだけで車内のにさんかたんそが「さんぜんピーピーエム」を超えてしまいます。",
-        "これが高速道路で急に頭がボーッとして、強烈な眠気や頭痛に襲われる隠れた原因なんです。"
+        "まず1つ目、車の中に丸い矢印が描かれた「内気循環」は外の空気を遮断するモードだよ。",
+        "じゃふのじっけんでは、ないきじゅんかんのままいちじかんはしるだけでしゃないのにさんかたんそがさんぜんぴーぴーえむをこえてしまうんだ。",
+        "人数が多いとさらに急上昇して、高速道路で急に頭がボーッとする強烈な眠気や頭痛の原因になるよ。",
+        "「なんだか今日やけに眠いな」と思ったら、まずこのボタンのランプを見てみて！"
       ],
       "cut": "",
       "why": "",
@@ -120,18 +194,23 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:img:b2_k07_02_recirc_button_glow.jpg",
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh07-naiki-gaiki-aircon-button/zu_k07_naiki_vs_gaiki.jpg",
       "image_urls": [
-        "local:img:b2_k07_02_recirc_button_glow.jpg",
-        "local:img:b2_k07_03_drowsy_highway_driver.jpg"
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh07-naiki-gaiki-aircon-button/zu_k07_naiki_vs_gaiki.jpg",
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh07-naiki-gaiki-aircon-button/zu_k07_jaf_co2_3000ppm.jpg",
+        "https://commons.wikimedia.org/wiki/File:JAF_Fast_Action_Support_Team_Vehicle_at_the_Japan_Mobility_Show_2025.jpg",
+        "https://commons.wikimedia.org/wiki/File:4K_Tokyo_Night_Riding_Highway_Tour_in_Asakusa_-_Motorcycle_%26_Walking_Travel_in_Japan.webm",
+        "https://commons.wikimedia.org/wiki/File:1st_gen_Honda_Fit_cockpit.jpg"
       ]
     },
     {
-      "label": "危険2：窓ガラスの真っ白な曇り",
+      "label": "窓の曇りと基本",
       "headline": "",
       "lines": [
-        "さらに雨の日や冬に内気循環にしていると、人の呼吸の湿気が逃げ場を失ってフロントガラスが一瞬で真っ白に曇ります。",
-        "だから普段ドライブする時は、外から矢印が入る「外気導入」にしておくのが基本ルール！"
+        "そして2つ目、雨の日や冬場にフロントガラスが一瞬で真っ白に曇るのも内気循環が原因だよ。",
+        "人の呼吸で出た湿気が車内にこもって、冷たいガラスに一気に結露してしまうんだね。",
+        "だから普段ドライブする時は、外から矢印が入る「外気導入」にしておくのが基本ルールだよ！",
+        "新鮮な空気を取り込みながら走るだけで、眠気もガラスの曇りもまとめて防げるんだ。"
       ],
       "visual": "photo",
       "value": "",
@@ -145,19 +224,23 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:img:b2_k07_04_fogged_windshield_rain.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Fenster_mit_Kondenswasser.jpg",
       "image_urls": [
-        "local:img:b2_k07_04_fogged_windshield_rain.jpg",
-        "local:img:b2_k07_05_fresh_air_button_green.jpg"
+        "https://commons.wikimedia.org/wiki/File:Fenster_mit_Kondenswasser.jpg",
+        "https://commons.wikimedia.org/wiki/File:Window_in_Ireland.jpg",
+        "https://commons.wikimedia.org/wiki/File:2009_Toyota_SAI_03.jpg",
+        "https://commons.wikimedia.org/wiki/File:Garching_Bundesautobahn_9.jpg"
       ]
     },
     {
-      "label": "プロの使い分け3場面",
+      "label": "切り替える3場面",
       "headline": "",
       "lines": [
-        "内気循環に切り替えるのは、真夏に乗り込んで最初の10分間だけ一気に冷やしたい時。",
-        "そして長いトンネルに入った時や、大型トラックの排ガス・花粉がひどい道だけで十分です。",
-        "長距離を走る前に、今日からメーター横のランプが「外気導入」になっているか確認してみてね！"
+        "最後に3つ目、「内気循環」に切り替えるのはこの3つの場面だけでOKだよ。",
+        "真夏や真冬に乗り込んで、最初の10分間だけ一気に車内を冷やしたり温めたい時。",
+        "もう一つは長いトンネルに入った時や、前の大型トラックの排ガス・春の花粉がひどい道だけ。",
+        "トンネルを抜けたら忘れずに外気導入へ戻すと、長距離でも驚くほど頭がスッキリするよ。",
+        "次にお出かけする時は、エンジンをかけたらエアコン横のランプをすぐ確認してね！"
       ],
       "visual": "photo",
       "value": "",
@@ -171,10 +254,14 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:img:b2_k07_06_tunnel_truck_exhaust.jpg",
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh07-naiki-gaiki-aircon-button/zu_k07_3scenes_switch.jpg",
       "image_urls": [
-        "local:img:b2_k07_06_tunnel_truck_exhaust.jpg",
-        "https://commons.wikimedia.org/wiki/File:1st_gen_Honda_Fit_manual_air_conditioner_console.jpg"
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh07-naiki-gaiki-aircon-button/zu_k07_3scenes_switch.jpg",
+        "https://commons.wikimedia.org/wiki/File:Tajikistan_Anzob_tunnel_2024.webm",
+        "https://commons.wikimedia.org/wiki/File:E62%E6%B7%B1%E5%B7%9D%E7%95%99%E8%90%8C%E8%87%AA%E5%8B%95%E8%BB%8A%E9%81%93_%E5%B9%8C%E7%B3%A0%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB_%E6%B7%B1%E5%B7%9D%E5%81%B4%E5%9D%91%E5%8F%A3.jpg",
+        "https://commons.wikimedia.org/wiki/File:Jet-fan.JPG",
+        "https://commons.wikimedia.org/wiki/File:4K_Tokyo_Night_Riding_Highway_Tour_in_Asakusa_-_Motorcycle_%26_Walking_Travel_in_Japan.webm",
+        "https://commons.wikimedia.org/wiki/File:2nd_generation_Suzuki_Wagon_R_interior.jpg"
       ]
     }
   ]

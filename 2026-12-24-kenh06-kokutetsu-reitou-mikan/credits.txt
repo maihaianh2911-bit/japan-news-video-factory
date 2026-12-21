@@ -1,13 +1,21 @@
 写真 / Ảnh
-- b2_k06_01_jnr_blue_box_seat.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k06_01_jnr_blue_box_seat.mp4
-- 113 series K60 Acty Ofuna 20030630 fixed.jpg — DAJF, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:113_series_K60_Acty_Ofuna_20030630_fixed.jpg
-- b2_k06_02_open_train_window.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k06_02_open_train_window.mp4
-- b2_k06_03_platform_reitou_mikan.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k06_03_platform_reitou_mikan.mp4
+- Toyama Chihō Railway Tateyama Line 2014-11-27 15-18-09 Iwakuraji Station.webm — Prolineserver, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Toyama_Chih%C5%8D_Railway_Tateyama_Line_2014-11-27_15-18-09_Iwakuraji_Station.webm
+- JR Hokkaido Kiha 40 series DMU interior.jpg — Yasu (talk), CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:JR_Hokkaido_Kiha_40_series_DMU_interior.jpg
+- EF-C30N electric fan which we can understand when SANYO Electrics manufactured..jpg — Tokumeigakarinoaoshima, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:EF-C30N_electric_fan_which_we_can_understand_when_SANYO_Electrics_manufactured..jpg
+- 113-1000 at Sobu Main Line.jpg — user:DD51612, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:113-1000_at_Sobu_Main_Line.jpg
+- Toyama Chihō Railway Main Line 2014-11-27 15-49-11 Shinjo Tanaka Station - Inarimachi Station.webm — Prolineserver, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Toyama_Chih%C5%8D_Railway_Main_Line_2014-11-27_15-49-11_Shinjo_Tanaka_Station_-_Inarimachi_Station.webm
+- JNR kiha40 101.jpg — spaceaero2, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:JNR_kiha40_101.jpg
+- 3b42202.jpg — C.H. Graves, Public domain — https://commons.wikimedia.org/wiki/File:3b42202.jpg
+- Station lunch selling,Yoshimatsu-sta.,Yusui-town,Japan.jpg — Katorisi, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Station_lunch_selling,Yoshimatsu-sta.,Yusui-town,Japan.jpg
 - 冷凍みかん.JPG — Tetsudoku, Public domain — https://commons.wikimedia.org/wiki/File:%E5%86%B7%E5%87%8D%E3%81%BF%E3%81%8B%E3%82%93.JPG
-- b2_k06_04_poly_chabin_tea.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k06_04_poly_chabin_tea.mp4
-- b2_k06_05_summer_countryside_family.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k06_05_summer_countryside_family.mp4
+- Frozen mandarin oranges.jpg — Mozzucu, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:Frozen_mandarin_oranges.jpg
+- Toyama Chihō Railway Tateyama Line 2014-11-27 15-18-09 Iwakuraji Station.webm — Prolineserver, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Toyama_Chih%C5%8D_Railway_Tateyama_Line_2014-11-27_15-18-09_Iwakuraji_Station.webm
+- Green tea servise01.jpg — Miya.m, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Green_tea_servise01.jpg
+- Tōge no Kamameshi.jpg — Conveyor belt sushi, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — https://commons.wikimedia.org/wiki/File:T%C5%8Dge_no_Kamameshi.jpg
+- Toyama Chihō Railway Main Line 2014-11-27 15-49-11 Shinjo Tanaka Station - Inarimachi Station.webm — Prolineserver, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Toyama_Chih%C5%8D_Railway_Main_Line_2014-11-27_15-49-11_Shinjo_Tanaka_Station_-_Inarimachi_Station.webm
+- 113 series K60 Acty Ofuna 20030630 fixed.jpg — DAJF, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:113_series_K60_Acty_Ofuna_20030630_fixed.jpg
 
 音楽 / Nhạc nền
-- bach-prelude-c-warm — Local, CC0 — local:music:1
+- owner-flute-1-long.mp3 — 提供音源, CC BY / Public Domain — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/owner-flute-1-long.mp3
 
 VOICEVOX:青山龍星

@@ -1,13 +1,22 @@
 写真 / Ảnh
-- b2_k07_01_ac_recirc_buttons.jpg — Cinema v3.1, CC0 — local:img:b2_k07_01_ac_recirc_buttons.jpg
-- b2_k07_02_recirc_button_glow.jpg — Cinema v3.1, CC0 — local:img:b2_k07_02_recirc_button_glow.jpg
-- b2_k07_03_drowsy_highway_driver.jpg — Cinema v3.1, CC0 — local:img:b2_k07_03_drowsy_highway_driver.jpg
-- b2_k07_04_fogged_windshield_rain.jpg — Cinema v3.1, CC0 — local:img:b2_k07_04_fogged_windshield_rain.jpg
-- b2_k07_05_fresh_air_button_green.jpg — Cinema v3.1, CC0 — local:img:b2_k07_05_fresh_air_button_green.jpg
-- b2_k07_06_tunnel_truck_exhaust.jpg — Cinema v3.1, CC0 — local:img:b2_k07_06_tunnel_truck_exhaust.jpg
 - 1st gen Honda Fit manual air conditioner console.jpg — photo: Qurren (talk) Taken with Canon IXY Digital 70 (Digital IXUS 60), CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:1st_gen_Honda_Fit_manual_air_conditioner_console.jpg
+- zu_k07_naiki_vs_gaiki.jpg — JAFユーザーテスト（車内空気環境とエアコンモード比較）を基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh07-naiki-gaiki-aircon-button/zu_k07_naiki_vs_gaiki.jpg
+- zu_k07_jaf_co2_3000ppm.jpg — JAFユーザーテスト「エアコンモードによる車内CO2濃度変化」測定値を基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh07-naiki-gaiki-aircon-button/zu_k07_jaf_co2_3000ppm.jpg
+- JAF Fast Action Support Team Vehicle at the Japan Mobility Show 2025.jpg — SuFlyer, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:JAF_Fast_Action_Support_Team_Vehicle_at_the_Japan_Mobility_Show_2025.jpg
+- 4K Tokyo Night Riding Highway Tour in Asakusa - Motorcycle & Walking Travel in Japan.webm — Japan Travel Rec, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:4K_Tokyo_Night_Riding_Highway_Tour_in_Asakusa_-_Motorcycle_%26_Walking_Travel_in_Japan.webm
+- 1st gen Honda Fit cockpit.jpg — photo: Qurren (talk) Taken with Canon IXY Digital 70 (Digital IXUS 60), CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:1st_gen_Honda_Fit_cockpit.jpg
+- Fenster mit Kondenswasser.jpg — Maxxmagic, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Fenster_mit_Kondenswasser.jpg
+- Window in Ireland.jpg — Danielclauzier, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:Window_in_Ireland.jpg
+- 2009 Toyota SAI 03.jpg — Mytho88, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:2009_Toyota_SAI_03.jpg
+- Garching Bundesautobahn 9.jpg — Rl91, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Garching_Bundesautobahn_9.jpg
+- zu_k07_3scenes_switch.jpg — 自動車空調マニュアルおよびJAF推奨エアコン使い分け指針を基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh07-naiki-gaiki-aircon-button/zu_k07_3scenes_switch.jpg
+- Tajikistan Anzob tunnel 2024.webm — Jubaba66, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Tajikistan_Anzob_tunnel_2024.webm
+- E62深川留萌自動車道 幌糠トンネル 深川側坑口.jpg — New Chitose Airport, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:E62%E6%B7%B1%E5%B7%9D%E7%95%99%E8%90%8C%E8%87%AA%E5%8B%95%E8%BB%8A%E9%81%93_%E5%B9%8C%E7%B3%A0%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB_%E6%B7%B1%E5%B7%9D%E5%81%B4%E5%9D%91%E5%8F%A3.jpg
+- Jet-fan.JPG — Tatsundo h, Public domain — https://commons.wikimedia.org/wiki/File:Jet-fan.JPG
+- 4K Tokyo Night Riding Highway Tour in Asakusa - Motorcycle & Walking Travel in Japan.webm — Japan Travel Rec, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:4K_Tokyo_Night_Riding_Highway_Tour_in_Asakusa_-_Motorcycle_%26_Walking_Travel_in_Japan.webm
+- 2nd generation Suzuki Wagon R interior.jpg — TTTNIS, Public domain — https://commons.wikimedia.org/wiki/File:2nd_generation_Suzuki_Wagon_R_interior.jpg
 
 音楽 / Nhạc nền
-- fluffing-a-duck — Local, CC0 — local:music:1
+- fluffing-a-duck.mp3 — Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0), CC BY / Public Domain — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/fluffing-a-duck.mp3
 
 VOICEVOX:青山龍星

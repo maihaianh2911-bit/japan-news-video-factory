@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 54.88,
+  "duration_seconds": 70.34,
   "release": {
     "url": "",
     "published": "2026-12-24",
@@ -9,35 +9,67 @@
   },
   "photos": [
     {
-      "page": "local:vfx:b2_k06_01_jnr_blue_box_seat.mp4",
-      "title": "b2_k06_01_jnr_blue_box_seat.mp4",
-      "creator": "Cinema v3.1",
+      "page": "https://commons.wikimedia.org/wiki/File:Toyama_Chih%C5%8D_Railway_Tateyama_Line_2014-11-27_15-18-09_Iwakuraji_Station.webm",
+      "title": "Toyama Chihō Railway Tateyama Line 2014-11-27 15-18-09 Iwakuraji Station.webm",
+      "creator": "Prolineserver",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:JR_Hokkaido_Kiha_40_series_DMU_interior.jpg",
+      "title": "JR Hokkaido Kiha 40 series DMU interior.jpg",
+      "creator": "Yasu (talk)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:EF-C30N_electric_fan_which_we_can_understand_when_SANYO_Electrics_manufactured..jpg",
+      "title": "EF-C30N electric fan which we can understand when SANYO Electrics manufactured..jpg",
+      "creator": "Tokumeigakarinoaoshima",
       "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:113-1000_at_Sobu_Main_Line.jpg",
+      "title": "113-1000 at Sobu Main Line.jpg",
+      "creator": "user:DD51612",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Toyama_Chih%C5%8D_Railway_Main_Line_2014-11-27_15-49-11_Shinjo_Tanaka_Station_-_Inarimachi_Station.webm",
+      "title": "Toyama Chihō Railway Main Line 2014-11-27 15-49-11 Shinjo Tanaka Station - Inarimachi Station.webm",
+      "creator": "Prolineserver",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:JNR_kiha40_101.jpg",
+      "title": "JNR kiha40 101.jpg",
+      "creator": "spaceaero2",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:3b42202.jpg",
+      "title": "3b42202.jpg",
+      "creator": "C.H. Graves",
+      "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:113_series_K60_Acty_Ofuna_20030630_fixed.jpg",
-      "title": "113 series K60 Acty Ofuna 20030630 fixed.jpg",
-      "creator": "DAJF",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:b2_k06_02_open_train_window.mp4",
-      "title": "b2_k06_02_open_train_window.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:b2_k06_03_platform_reitou_mikan.mp4",
-      "title": "b2_k06_03_platform_reitou_mikan.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Station_lunch_selling,Yoshimatsu-sta.,Yusui-town,Japan.jpg",
+      "title": "Station lunch selling,Yoshimatsu-sta.,Yusui-town,Japan.jpg",
+      "creator": "Katorisi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -49,36 +81,69 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:b2_k06_04_poly_chabin_tea.mp4",
-      "title": "b2_k06_04_poly_chabin_tea.mp4",
-      "creator": "Cinema v3.1",
+      "page": "https://commons.wikimedia.org/wiki/File:Frozen_mandarin_oranges.jpg",
+      "title": "Frozen mandarin oranges.jpg",
+      "creator": "Mozzucu",
       "license": "CC0",
-      "license_url": "",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:b2_k06_05_summer_countryside_family.mp4",
-      "title": "b2_k06_05_summer_countryside_family.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Toyama_Chih%C5%8D_Railway_Tateyama_Line_2014-11-27_15-18-09_Iwakuraji_Station.webm",
+      "title": "Toyama Chihō Railway Tateyama Line 2014-11-27 15-18-09 Iwakuraji Station.webm",
+      "creator": "Prolineserver",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Green_tea_servise01.jpg",
+      "title": "Green tea servise01.jpg",
+      "creator": "Miya.m",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:T%C5%8Dge_no_Kamameshi.jpg",
+      "title": "Tōge no Kamameshi.jpg",
+      "creator": "Conveyor belt sushi",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Toyama_Chih%C5%8D_Railway_Main_Line_2014-11-27_15-49-11_Shinjo_Tanaka_Station_-_Inarimachi_Station.webm",
+      "title": "Toyama Chihō Railway Main Line 2014-11-27 15-49-11 Shinjo Tanaka Station - Inarimachi Station.webm",
+      "creator": "Prolineserver",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:113_series_K60_Acty_Ofuna_20030630_fixed.jpg",
+      "title": "113 series K60 Acty Ofuna 20030630 fixed.jpg",
+      "creator": "DAJF",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     }
   ],
   "voice_credit": "VOICEVOX:青山龍星",
   "music": {
-    "title": "bach-prelude-c-warm",
-    "page": "local:music:1",
-    "creator": "Local",
-    "license": "CC0"
+    "title": "owner-flute-1-long.mp3",
+    "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/owner-flute-1-long.mp3",
+    "creator": "提供音源",
+    "license": "CC BY / Public Domain"
   },
   "scenes": [
     {
-      "label": "ニュース",
+      "label": "青いボックス席",
       "headline": "",
       "lines": [
         "昭和の夏休み、田舎へ帰る国鉄の列車には、今の旅にはない「特別な匂いと音」がありました。",
-        "直角に並んだ青いモケットのボックス席と、窓の下に付いた小さな金属の灰皿。"
+        "直角に向かい合った青いモケットのボックス席と、窓の下に付いた小さな金属の灰皿。",
+        "天井では丸い扇風機が首を振り、開いた窓から熱風と草の匂いが吹き込んでいました。"
       ],
       "visual": "photo",
       "value": "",
@@ -86,94 +151,124 @@
       "say": [],
       "cut": "",
       "why": "",
-      "era": "昭和の夏休み",
-      "quotes": [
-        0
-      ],
-      "speaker": "",
-      "points": [],
-      "sounds": [],
-      "posts": [],
-      "image_url": "local:vfx:b2_k06_01_jnr_blue_box_seat.mp4",
-      "image_urls": [
-        "local:vfx:b2_k06_01_jnr_blue_box_seat.mp4",
-        "https://commons.wikimedia.org/wiki/File:113_series_K60_Acty_Ofuna_20030630_fixed.jpg"
-      ]
-    },
-    {
-      "label": "ニュース",
-      "headline": "",
-      "lines": [
-        "左右のツマミをつまんで重たい窓をガタッと押し上げると、草の匂いがする夏の風が車内へ吹き込んできます。",
-        "トンネルに入るたび、「煙が入るから閉めて！」と慌てて窓を下ろしたのも懐かしい記憶です。"
-      ],
-      "visual": "photo",
-      "value": "",
-      "evidence": "",
-      "say": [],
-      "cut": "",
-      "why": "",
-      "era": "重たい窓と夏の風",
+      "era": "昭和の夏休み・国鉄",
       "quotes": [],
       "speaker": "",
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:b2_k06_02_open_train_window.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Toyama_Chih%C5%8D_Railway_Tateyama_Line_2014-11-27_15-18-09_Iwakuraji_Station.webm",
       "image_urls": [
-        "local:vfx:b2_k06_02_open_train_window.mp4"
+        "https://commons.wikimedia.org/wiki/File:Toyama_Chih%C5%8D_Railway_Tateyama_Line_2014-11-27_15-18-09_Iwakuraji_Station.webm",
+        "https://commons.wikimedia.org/wiki/File:JR_Hokkaido_Kiha_40_series_DMU_interior.jpg",
+        "https://commons.wikimedia.org/wiki/File:EF-C30N_electric_fan_which_we_can_understand_when_SANYO_Electrics_manufactured..jpg"
       ]
     },
     {
-      "label": "ニュース",
+      "label": "重たい窓とトンネル",
       "headline": "",
       "lines": [
-        "大きな駅に数分だけ止まる瞬間、父親が窓から身を乗り出して売り子さんから買ってくれたもの。",
-        "青いネットに入った「冷凍みかん」と、半透明の「ポリ茶瓶のお茶」でした。",
-        "石のようにカチカチに凍ったみかんを頬に当てて、少し溶けてからシャリシャリと食べる甘酸っぱさ。"
+        "左右の金属のツマミをつまんで、重たい窓をガタッと力いっぱい押し上げる瞬間。",
+        "トンネルに入るたび、「煙が入るから閉めて！」と家族みんなで慌てて窓を下ろしました。",
+        "ディーゼルの匂いと規則正しいガタンゴトンの揺れが、遠いふるさとへの合図でした。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [],
-      "cut": "",
+      "cut": "fade",
       "why": "",
-      "era": "ホームの立ち売り",
+      "era": "真鍮のツマミ",
       "quotes": [],
       "speaker": "",
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:b2_k06_03_platform_reitou_mikan.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:113-1000_at_Sobu_Main_Line.jpg",
       "image_urls": [
-        "local:vfx:b2_k06_03_platform_reitou_mikan.mp4",
+        "https://commons.wikimedia.org/wiki/File:113-1000_at_Sobu_Main_Line.jpg",
+        "https://commons.wikimedia.org/wiki/File:Toyama_Chih%C5%8D_Railway_Main_Line_2014-11-27_15-49-11_Shinjo_Tanaka_Station_-_Inarimachi_Station.webm",
+        "https://commons.wikimedia.org/wiki/File:JNR_kiha40_101.jpg"
+      ]
+    },
+    {
+      "label": "ホームの立ち売り",
+      "headline": "",
+      "lines": [
+        "大きな駅に数分だけ止まる瞬間、父親が窓から身を乗り出して売り子さんを手招きします。",
+        "渡されたのは、青いネットに入った「冷凍みかん」と半透明の「ポリ茶瓶のお茶」でした。",
+        "発車のベルが鳴り響く中、窓越しに小銭を渡して受け取るスリルに胸が躍ったものです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "",
+      "era": "停車3分の買い物",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:3b42202.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:3b42202.jpg",
+        "https://commons.wikimedia.org/wiki/File:Station_lunch_selling,Yoshimatsu-sta.,Yusui-town,Japan.jpg",
         "https://commons.wikimedia.org/wiki/File:%E5%86%B7%E5%87%8D%E3%81%BF%E3%81%8B%E3%82%93.JPG"
       ]
     },
     {
-      "label": "ニュース",
+      "label": "シャリシャリの甘さ",
       "headline": "",
       "lines": [
-        "針金の取っ手がついたポリ茶瓶は、小さなキャップがそのまま湯呑み代わりになっていました。",
-        "ガタン、ゴトンと揺れるたびにこぼれそうになる温かいお茶を、家族で回し飲みした穏やかな午後。",
-        "あなたが昭和の列車で一番楽しみにしていた駅弁やおやつは何でしたか？"
+        "石のようにカチカチに凍ったみかんを、火照った頬にピタッと当てて冷たさを楽しむ時間。",
+        "少し溶け始めた皮をむいて、シャリシャリとかじる甘酸っぱさは夏休みだけの贅沢でした。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [],
-      "cut": "",
+      "cut": "fade",
       "why": "",
-      "era": "小さなキャップの湯呑み",
+      "era": "冷たいネットみかん",
       "quotes": [],
       "speaker": "",
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:b2_k06_04_poly_chabin_tea.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Frozen_mandarin_oranges.jpg",
       "image_urls": [
-        "local:vfx:b2_k06_04_poly_chabin_tea.mp4",
-        "local:vfx:b2_k06_05_summer_countryside_family.mp4"
+        "https://commons.wikimedia.org/wiki/File:Frozen_mandarin_oranges.jpg",
+        "https://commons.wikimedia.org/wiki/File:Toyama_Chih%C5%8D_Railway_Tateyama_Line_2014-11-27_15-18-09_Iwakuraji_Station.webm"
+      ]
+    },
+    {
+      "label": "ポリ茶瓶の湯呑み",
+      "headline": "",
+      "lines": [
+        "針金の取っ手がついたポリ茶瓶は、小さなキャップがそのまま湯呑み代わりになっていました。",
+        "列車が揺れるたびにこぼれそうになる温かいお茶を、家族で回し飲みした穏やかな午後。",
+        "あなたが昭和の列車で一番楽しみにしていた駅弁やおやつは、何でしたか。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "",
+      "era": "懐かしい帰省の午後",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Green_tea_servise01.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Green_tea_servise01.jpg",
+        "https://commons.wikimedia.org/wiki/File:T%C5%8Dge_no_Kamameshi.jpg",
+        "https://commons.wikimedia.org/wiki/File:Toyama_Chih%C5%8D_Railway_Main_Line_2014-11-27_15-49-11_Shinjo_Tanaka_Station_-_Inarimachi_Station.webm",
+        "https://commons.wikimedia.org/wiki/File:113_series_K60_Acty_Ofuna_20030630_fixed.jpg"
       ]
     }
   ]
