@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 54.88,
+  "duration_seconds": 70.73,
   "release": {
     "url": "",
     "published": "2026-12-24",
@@ -9,64 +9,144 @@
   },
   "photos": [
     {
-      "page": "local:vfx:b2_k03_01_wrinkled_fingertips_bath.mp4",
-      "title": "b2_k03_01_wrinkled_fingertips_bath.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Capillary_waves_from_rain_drops_-_Kanagawa_-_2026_June_20.webm",
+      "title": "Capillary waves from rain drops - Kanagawa - 2026 June 20.webm",
+      "creator": "Nesnad",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E3%81%AE%E3%82%8A%E3%81%8F%E3%82%89%E9%AB%98%E5%8E%9F%E6%B8%A9%E6%B3%89%E9%83%B7%E3%83%BB%E6%B9%AF%E5%B7%9D%E6%B8%A9%E6%B3%89%E3%81%9B%E3%81%9B%E3%82%89%E3%81%8E%E3%81%AE%E6%B9%AF_%EF%BC%92%E4%BA%BA%E5%85%A5%E6%B5%B4P8118150.jpg",
+      "title": "のりくら高原温泉郷・湯川温泉せせらぎの湯 ２人入浴P8118150.jpg",
+      "creator": "Snake Head 1995",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Finger.agr.jpg",
+      "title": "Finger.agr.jpg",
+      "creator": "ArnoldReinhold",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh03-ofuro-yubisaki-shiwa/zu_k03_nerve_vasoconstrict.mp4",
+      "title": "zu_k03_nerve_vasoconstrict.mp4",
+      "creator": "神経生理学の臨床観察（末梢交感神経と手指皮膚反応）を基にコードで描画",
+      "license": "オリジナル図解",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:b2_k03_02_nerve_signal_hand_3d.mp4",
-      "title": "b2_k03_02_nerve_signal_hand_3d.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Human_fingers_both_sides_2.jpg",
+      "title": "Human fingers both sides 2.jpg",
+      "creator": "Sciencia58",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Dermatoglyphs_on_Human_Skin.jpg",
+      "title": "Dermatoglyphs on Human Skin.jpg",
+      "creator": "Andreiflorea993",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Jpn_skin_layers.PNG",
+      "title": "Jpn skin layers.PNG",
+      "creator": "Yamatochem",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Flow_through_the_Heart.webm",
+      "title": "Flow through the Heart.webm",
+      "creator": "Butterfinger8181",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Capillary_system_CERT.jpg",
+      "title": "Capillary system CERT.jpg",
+      "creator": "Community Emergency Response Team",
+      "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:b2_k03_03_blood_vessel_constrict_3d.mp4",
-      "title": "b2_k03_03_blood_vessel_constrict_3d.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh03-ofuro-yubisaki-shiwa/zu_k03_tire_drainage.mp4",
+      "title": "zu_k03_tire_drainage.mp4",
+      "creator": "ニューカッスル大学（2013）濡れた物体の把持実験データを基にコードで描画",
+      "license": "オリジナル図解",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:b2_k03_04_tire_tread_water_grip.mp4",
-      "title": "b2_k03_04_tire_tread_water_grip.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gestapelte_Autoreifen_mit_farbigen_Markierungen.JPG",
+      "title": "Gestapelte Autoreifen mit farbigen Markierungen.JPG",
+      "creator": "User:Mattes",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Capillary_waves_from_rain_drops_-_Kanagawa_-_2026_June_20.webm",
+      "title": "Capillary waves from rain drops - Kanagawa - 2026 June 20.webm",
+      "creator": "Nesnad",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Connect_the_Drops_with_NASA_Data_mCNcxu8MXzo.webm",
+      "title": "Connect the Drops with NASA Data mCNcxu8MXzo.webm",
+      "creator": "NASA Goddard",
+      "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:b2_k03_05_wet_stone_human_grip.mp4",
-      "title": "b2_k03_05_wet_stone_human_grip.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Flow_through_the_Heart.webm",
+      "title": "Flow through the Heart.webm",
+      "creator": "Butterfinger8181",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:071228_human_hands.JPG",
+      "title": "071228 human hands.JPG",
+      "creator": "Luisfi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "edits": "Cropped and animated for the vertical frame"
     }
   ],
   "voice_credit": "VOICEVOX:青山龍星",
   "music": {
-    "title": "kagaku-scifi-tension",
-    "page": "local:music:1",
-    "creator": "Local",
-    "license": "CC0"
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/bach-prelude-c-warm.mp3",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": "CC BY / Public Domain"
   },
   "scenes": [
     {
-      "label": "ニュース",
-      "headline": "なぜお風呂に入ると\n「指先だけ」シワシワになる？",
+      "label": "導入",
+      "headline": "なぜ腕ではなく「指先だけ」シワが寄る？",
       "lines": [
-        "お風呂に長く入ると、なぜ腕やお腹ではなく「指先だけ」がシワシワになるのか知っていますか？",
+        "お風呂に長く入ると、なぜ腕やお腹ではなく「指先だけ」がシワシワになるのか？",
         "多くの人が「皮膚が水を吸ってふやけたから」と思っていますが、実はまったく違います。"
       ],
       "visual": "photo",
-      "value": "",
-      "evidence": "",
+      "value": "水を吸ったのではない",
+      "evidence": "皮膚のふやけではなく自律神経の能動反応",
       "say": [],
       "cut": "",
       "why": "",
@@ -78,23 +158,26 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:b2_k03_01_wrinkled_fingertips_bath.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Capillary_waves_from_rain_drops_-_Kanagawa_-_2026_June_20.webm",
       "image_urls": [
-        "local:vfx:b2_k03_01_wrinkled_fingertips_bath.mp4"
+        "https://commons.wikimedia.org/wiki/File:Capillary_waves_from_rain_drops_-_Kanagawa_-_2026_June_20.webm",
+        "https://commons.wikimedia.org/wiki/File:%E3%81%AE%E3%82%8A%E3%81%8F%E3%82%89%E9%AB%98%E5%8E%9F%E6%B8%A9%E6%B3%89%E9%83%B7%E3%83%BB%E6%B9%AF%E5%B7%9D%E6%B8%A9%E6%B3%89%E3%81%9B%E3%81%9B%E3%82%89%E3%81%8E%E3%81%AE%E6%B9%AF_%EF%BC%92%E4%BA%BA%E5%85%A5%E6%B5%B4P8118150.jpg",
+        "https://commons.wikimedia.org/wiki/File:Finger.agr.jpg"
       ]
     },
     {
-      "label": "ニュース",
-      "headline": "ただのふやけではなかった\n医学が発見した驚きの証拠",
+      "label": "神経の証拠",
+      "headline": "医学が発見した「脳からの命令」の証拠",
       "lines": [
-        "その決定的な証拠に、ケガで手の神経を損傷した人は、何十分お湯につけても指にシワが一切寄りません。",
-        "つまりあのシワは、水が染み込んだのではなく「脳と神経がわざと命令して作っている」のです。"
+        "決定的な証拠は、およそ90年前の医療現場で見つかりました。",
+        "ケガで手の神経を損傷した人は、何十分お湯に指をつけてもシワが一切寄らなかったのです。",
+        "つまりあのシワは、水が染み込んだのではなく「脳と神経がわざと命令して作っている」反応です。"
       ],
       "visual": "photo",
       "value": "神経が切れるとシワゼロ",
-      "evidence": "",
+      "evidence": "手指の交感神経を損傷するとお湯でもシワゼロ",
       "say": [],
-      "cut": "",
+      "cut": "hard",
       "why": "",
       "era": "",
       "quotes": [],
@@ -102,26 +185,30 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:b2_k03_02_nerve_signal_hand_3d.mp4",
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh03-ofuro-yubisaki-shiwa/zu_k03_nerve_vasoconstrict.mp4",
       "image_urls": [
-        "local:vfx:b2_k03_02_nerve_signal_hand_3d.mp4"
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh03-ofuro-yubisaki-shiwa/zu_k03_nerve_vasoconstrict.mp4",
+        "https://commons.wikimedia.org/wiki/File:Human_fingers_both_sides_2.jpg",
+        "https://commons.wikimedia.org/wiki/File:Dermatoglyphs_on_Human_Skin.jpg"
       ]
     },
     {
-      "label": "ニュース",
-      "headline": "交感神経が指先の血管を絞り\n皮膚を内側へ引き込んでいた",
+      "label": "血管収縮",
+      "headline": "交感神経が指の腹を内側へ引き込む仕組み",
       "lines": [
         "指先が水に濡れ続けると、交感神経が働いて指の腹にある毛細血管をギュッと収縮させます。",
-        "すると内側の体積が減り、表面の皮膚が下に引っ張られて規則正しい溝が浮かび上がる仕組みです。"
+        "すると指の内側の体積が減り、表面の皮膚が下へ引っ張られて規則正しい溝が浮かび上がります。",
+        "指先と足の裏だけに血管の特別な通り道が多いため、他の皮膚はシワにならないのです。"
       ],
       "visual": "photo",
-      "value": "血管を収縮させて溝を作る",
-      "evidence": "",
+      "value": "毛細血管を絞って溝を作る",
+      "evidence": "交感神経が毛細血管を収縮させ皮膚を引き込む",
       "say": [
-        "指先が水に濡れ続けると、こうかんしんけいが働いて指の腹にあるもうさいけっかんをギュッと収縮させます。",
-        "すると内側の体積が減り、表面の皮膚が下に引っ張られて規則正しい溝が浮かび上がる仕組みです。"
+        "ゆびさきがみずにぬれつづけると、こうかんしんけいがはたらいてゆびのはらにあるもうさいけっかんをぎゅっとしゅうしゅくさせます。",
+        "すると指の内側の体積が減り、表面の皮膚が下へ引っ張られて規則正しい溝が浮かび上がります。",
+        "指先と足の裏だけに血管の特別な通り道が多いため、他の皮膚はシワにならないのです。"
       ],
-      "cut": "",
+      "cut": "fade",
       "why": "",
       "era": "",
       "quotes": [],
@@ -129,28 +216,30 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:b2_k03_03_blood_vessel_constrict_3d.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Jpn_skin_layers.PNG",
       "image_urls": [
-        "local:vfx:b2_k03_03_blood_vessel_constrict_3d.mp4"
+        "https://commons.wikimedia.org/wiki/File:Jpn_skin_layers.PNG",
+        "https://commons.wikimedia.org/wiki/File:Flow_through_the_Heart.webm",
+        "https://commons.wikimedia.org/wiki/File:Capillary_system_CERT.jpg"
       ]
     },
     {
-      "label": "ニュース",
-      "headline": "濡れた物をつかむ力を12％上げる\n人体に備わった「滑り止めタイヤ」",
+      "label": "排水タイヤ",
+      "headline": "濡れた物をつかむ力を約12％高める溝",
       "lines": [
         "では、なぜ脳はわざわざ指先に溝を作るのか。答えは「車の雨用タイヤの溝」とまったく同じです。",
-        "物をつかんだ瞬間にシワの溝から水を一気に逃がし、濡れた物を握る力を約12％も高めてくれます。",
-        "雨の森で木の実を採り、濡れた川石を歩いて生き延びた人類のご先祖様の知恵が、今もあなたの指先に息づいています。"
+        "濡れた物をつかんだ瞬間にシワの溝から水を一気に逃がし、滑らずに握る力を約12％も高めてくれます。",
+        "乾いた物を持つ時は邪魔になるため、水から出ると20分ほどで元の平らな指に戻る設計です。"
       ],
       "visual": "photo",
       "value": "雨用タイヤと同じ排水溝",
-      "evidence": "",
+      "evidence": "ニューカッスル大学実験：濡れた物体の把持効率が向上",
       "say": [
         "では、なぜ脳はわざわざ指先に溝を作るのか。答えは「車の雨用タイヤの溝」とまったく同じです。",
-        "物をつかんだ瞬間にシワの溝から水を一気に逃がし、濡れた物を握る力をやくじゅうにパーセントも高めてくれます。",
-        "雨の森で木の実を採り、濡れた川石を歩いて生き延びた人類のご先祖様の知恵が、今もあなたの指先に息づいています。"
+        "ぬれたものをつかんだしゅんかんにしわのみぞからみずをいっきににがし、すべらずににぎるちからをやくじゅうにぱーせんともたかめてくれます。",
+        "乾いた物を持つ時は邪魔になるため、水から出ると20分ほどで元の平らな指に戻る設計です。"
       ],
-      "cut": "",
+      "cut": "hard",
       "why": "",
       "era": "",
       "quotes": [],
@@ -158,10 +247,37 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:b2_k03_04_tire_tread_water_grip.mp4",
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh03-ofuro-yubisaki-shiwa/zu_k03_tire_drainage.mp4",
       "image_urls": [
-        "local:vfx:b2_k03_04_tire_tread_water_grip.mp4",
-        "local:vfx:b2_k03_05_wet_stone_human_grip.mp4"
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh03-ofuro-yubisaki-shiwa/zu_k03_tire_drainage.mp4",
+        "https://commons.wikimedia.org/wiki/File:Gestapelte_Autoreifen_mit_farbigen_Markierungen.JPG",
+        "https://commons.wikimedia.org/wiki/File:Capillary_waves_from_rain_drops_-_Kanagawa_-_2026_June_20.webm"
+      ]
+    },
+    {
+      "label": "進化の知恵",
+      "headline": "雨の森や川辺を生き抜いた人類の知恵",
+      "lines": [
+        "雨の森で木の実を集め、濡れた川石を歩いて生き延びた人類のご先祖様のサバイバル機能。",
+        "お風呂で指がシワシワになるのは、あなたの神経が今日も正常に働いている元気な証拠なのです。"
+      ],
+      "visual": "photo",
+      "value": "太古のサバイバル機能",
+      "evidence": "指先のシワは末梢の自律神経が健康に働くサイン",
+      "say": [],
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Connect_the_Drops_with_NASA_Data_mCNcxu8MXzo.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Connect_the_Drops_with_NASA_Data_mCNcxu8MXzo.webm",
+        "https://commons.wikimedia.org/wiki/File:Flow_through_the_Heart.webm",
+        "https://commons.wikimedia.org/wiki/File:071228_human_hands.JPG"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 67.39,
+  "duration_seconds": 71.13,
   "release": {
     "url": "",
     "published": "2026-12-24",
@@ -9,11 +9,11 @@
   },
   "photos": [
     {
-      "page": "local:vfx:b2_k02_01_tokyo_tower_freeze.mp4",
-      "title": "b2_k02_01_tokyo_tower_freeze.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Tokyo,_Japan_(video).webm",
+      "title": "Shibuya Crossing, Tokyo, Japan (video).webm",
+      "creator": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -25,68 +25,149 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:b2_k02_02_shinkansen_ice_rail.mp4",
-      "title": "b2_k02_02_shinkansen_ice_rail.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Polarvortexwinter.jpg",
+      "title": "Polarvortexwinter.jpg",
+      "creator": "Courtesy: National Science Foundation",
+      "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:b2_k02_03_burst_water_pipe.mp4",
-      "title": "b2_k02_03_burst_water_pipe.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh02-tokyo-minus50do/zu_k02_polar_timeline.mp4",
+      "title": "zu_k02_polar_timeline.mp4",
+      "creator": "気象科学・首都圏インフラ寒冷耐性データを基にコードで描画",
+      "license": "オリジナル図解",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:b2_k02_04_frozen_apartment_wall.mp4",
-      "title": "b2_k02_04_frozen_apartment_wall.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shinkansen_N700_Series_Bullet_Train_Tokyo_Station_by_Don_Ramey_Logan.webm",
+      "title": "Shinkansen N700 Series Bullet Train Tokyo Station by Don Ramey Logan.webm",
+      "creator": "Don Ramey Logan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:JR-East-Tokyo-STA_Home22-23.jpg",
+      "title": "JR-East-Tokyo-STA Home22-23.jpg",
+      "creator": "MaedaAkihiko",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:-31_waterpipe.jpg",
+      "title": "-31 waterpipe.jpg",
+      "creator": "Park taeho",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh02-tokyo-minus50do/zu_k02_ice_9pct_pipe.mp4",
+      "title": "zu_k02_ice_9pct_pipe.mp4",
+      "creator": "流体凍結膨張（体積+9%）と寒冷地防災基準を基にコードで描画",
+      "license": "オリジナル図解",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:b2_k02_05_tokyo_blackout_ice.mp4",
-      "title": "b2_k02_05_tokyo_blackout_ice.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ice_formations_2.jpg",
+      "title": "Ice formations 2.jpg",
+      "creator": "W.carter",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_Transmission_tower_2022-05.jpg",
+      "title": "Japanese Transmission tower 2022-05.jpg",
+      "creator": "Minirexs",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Skytree_from_a_distance.webm",
+      "title": "Tokyo Skytree from a distance.webm",
+      "creator": "The Nature Box",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:2024_Tokyo_Station_Marunouchi_Building_at_night_().jpg",
+      "title": "2024 Tokyo Station Marunouchi Building at night ().jpg",
+      "creator": "Kakidai",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Ground_Snow_in_Wyoming_and_Colorado_From_May_Snowstorm_(CIRA_2026-05-07_-_labels).webm",
+      "title": "Ground Snow in Wyoming and Colorado From May Snowstorm (CIRA 2026-05-07 - labels).webm",
+      "creator": "JPSS imagery: CSU/CIRA &amp; NOAA/NESDIS",
+      "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:b2_k02_06_indoor_frost_window.mp4",
-      "title": "b2_k02_06_indoor_frost_window.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Icicles_Oshima-Ono.jpg",
+      "title": "Icicles Oshima-Ono.jpg",
+      "creator": "Bakkai",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:b2_k02_07_inner_room_tent_warm.mp4",
-      "title": "b2_k02_07_inner_room_tent_warm.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Skytree_from_a_distance.webm",
+      "title": "Tokyo Skytree from a distance.webm",
+      "creator": "The Nature Box",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Tokyo,_Japan_(video).webm",
+      "title": "Shibuya Crossing, Tokyo, Japan (video).webm",
+      "creator": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Corrugated_Cardboard.JPG",
+      "title": "Corrugated Cardboard.JPG",
+      "creator": "Richard Wheeler (Zephyris)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:SingleWallDomeTent.jpg",
+      "title": "SingleWallDomeTent.jpg",
+      "creator": "サフィル",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     }
   ],
   "voice_credit": "VOICEVOX:青山龍星",
   "music": {
-    "title": "kagaku-scifi-tension",
-    "page": "local:music:1",
-    "creator": "Local",
-    "license": "CC0"
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/kagaku-scifi-tension.mp3",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": "CC BY / Public Domain"
   },
   "scenes": [
     {
-      "label": "首都を襲うマイナス50度",
-      "headline": "もし真冬の東京が「マイナス50度」に急降下したら",
+      "label": "導入",
+      "headline": "北極の極渦崩壊が首都圏を直撃したら",
       "lines": [
-        "もし今夜、東京の気温が突然「マイナス50度」まで急降下したら、私たちの街はどうなるのか？",
-        "北極の冷気を閉じ込める極渦が崩壊し、想定外の超低温が首都圏を直撃したと仮定します。"
+        "もし真冬の夜、東京が突然「マイナス50度」に急降下したら？",
+        "北極の冷気を閉じ込める「極渦」が崩れたと仮定します。",
+        "想定外の超低温が首都圏を襲うと、街は1時間ごとに壊れていきます。"
       ],
       "visual": "photo",
       "value": "東京 マイナス50度",
@@ -102,52 +183,26 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:b2_k02_01_tokyo_tower_freeze.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Tokyo,_Japan_(video).webm",
       "image_urls": [
-        "local:vfx:b2_k02_01_tokyo_tower_freeze.mp4",
-        "https://commons.wikimedia.org/wiki/File:November2013_polar_vortex_geopotentialheight_mean_Large.jpg"
+        "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Tokyo,_Japan_(video).webm",
+        "https://commons.wikimedia.org/wiki/File:November2013_polar_vortex_geopotentialheight_mean_Large.jpg",
+        "https://commons.wikimedia.org/wiki/File:Polarvortexwinter.jpg"
       ]
     },
     {
-      "label": "1時間後・交通網の完全凍結",
-      "headline": "架線とポイントが瞬時に凍りつき首都の鉄道がストップ",
+      "label": "1時間後",
+      "headline": "東京湾の湿気で架線とレールが瞬間凍結",
       "lines": [
-        "発生からわずか1時間後、東京湾の湿気が一瞬で氷に変わり、鉄道の架線とポイントが凍りつきます。",
-        "山手線も新幹線も立ち往生し、アスファルトは急激な収縮で至るところに亀裂が走ります。"
+        "発生からわずか1時間後、鉄道の架線とポイントが瞬時に凍りつきます。",
+        "山手線も新幹線も立ち往生し、道路には収縮で深い亀裂が走ります。"
       ],
       "visual": "photo",
       "value": "1時間後 鉄道が完全停止",
       "evidence": "",
       "say": [
-        "発生からわずかいちじかんご、東京湾の湿気が一瞬で氷に変わり、鉄道のかせんとポイントが凍りつきます。",
-        "山手線も新幹線も立ち往生し、アスファルトは急激な収縮で至るところに亀裂が走ります。"
-      ],
-      "cut": "slide",
-      "why": "",
-      "era": "",
-      "quotes": [],
-      "speaker": "",
-      "points": [],
-      "sounds": [],
-      "posts": [],
-      "image_url": "local:vfx:b2_k02_02_shinkansen_ice_rail.mp4",
-      "image_urls": [
-        "local:vfx:b2_k02_02_shinkansen_ice_rail.mp4"
-      ]
-    },
-    {
-      "label": "3時間後・水道管の一斉破裂",
-      "headline": "氷の9％膨張でマンションの配管が壁の中で破裂する",
-      "lines": [
-        "3時間後、氷点下を想定していない東京のマンションで「水道管の一斉破裂」が始まります。",
-        "水は凍ると体積が約9％膨張するため、鋼鉄のパイプさえ内側から簡単に引き裂いてしまうのです。"
-      ],
-      "visual": "photo",
-      "value": "3時間後 水道管が一斉破裂",
-      "evidence": "",
-      "say": [
-        "さんじかんご、氷点下を想定していない東京のマンションで「すいどうかんのいっせいはれつ」が始まります。",
-        "水は凍ると体積がやくきゅうパーセント膨張するため、こうてつのパイプさえ内側から簡単に引き裂いてしまうのです。"
+        "はっせいからわずかいちじかんご、てつどうのかせんとぽいんとがしゅんじにこおりつきます。",
+        "山手線も新幹線も立ち往生し、道路には収縮で深い亀裂が走ります。"
       ],
       "cut": "flash",
       "why": "",
@@ -157,25 +212,57 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:b2_k02_03_burst_water_pipe.mp4",
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh02-tokyo-minus50do/zu_k02_polar_timeline.mp4",
       "image_urls": [
-        "local:vfx:b2_k02_03_burst_water_pipe.mp4",
-        "local:vfx:b2_k02_04_frozen_apartment_wall.mp4"
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh02-tokyo-minus50do/zu_k02_polar_timeline.mp4",
+        "https://commons.wikimedia.org/wiki/File:Shinkansen_N700_Series_Bullet_Train_Tokyo_Station_by_Don_Ramey_Logan.webm",
+        "https://commons.wikimedia.org/wiki/File:JR-East-Tokyo-STA_Home22-23.jpg"
       ]
     },
     {
-      "label": "12時間後・大停電と室温崩壊",
-      "headline": "暖房集中で電力網がダウンし室内がマイナス20度へ",
+      "label": "3時間後",
+      "headline": "氷の9％体積膨張が鋼鉄の配管を引き裂く",
       "lines": [
-        "12時間後の深夜、3700万人が一斉に暖房を最大にした瞬間、変電所が限界を超えて大停電が発生。",
-        "二重窓が少ない東京の住宅は一気に熱を奪われ、数時間で家の中までマイナス20度を下回ります。"
+        "3時間後、東京中のマンションで「水道管の一斉破裂」が始まります。",
+        "水は凍ると体積が約9％膨張し、鋼鉄のパイプさえ内側から引き裂きます。",
+        "首都圏の断水と同時に、消防の消火栓すら使えなくなるのです。"
+      ],
+      "visual": "photo",
+      "value": "3時間後 水道管が一斉破裂",
+      "evidence": "",
+      "say": [
+        "さんじかんご、とうきょうじゅうのまんしょんで、すいどうかんのいっせいはれつがはじまります。",
+        "みずはこおるとたいせきがやくきゅうぱーせんとぼうちょうし、こうてつのぱいぷさえうちがわからひきさきます。",
+        "首都圏の断水と同時に、消防の消火栓すら使えなくなるのです。"
+      ],
+      "cut": "hard",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:-31_waterpipe.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:-31_waterpipe.jpg",
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh02-tokyo-minus50do/zu_k02_ice_9pct_pipe.mp4",
+        "https://commons.wikimedia.org/wiki/File:Ice_formations_2.jpg"
+      ]
+    },
+    {
+      "label": "12時間後",
+      "headline": "3700万人の暖房集中で電力網がダウン",
+      "lines": [
+        "12時間後の深夜、3700万人が暖房を最大にした瞬間、大停電が発生します。",
+        "二重窓が少ない東京の家は一気に冷え、室内までマイナス20度を下回ります。"
       ],
       "visual": "photo",
       "value": "12時間後 大停電で室温崩壊",
       "evidence": "",
       "say": [
-        "じゅうにじかんごの深夜、さんぜんななひゃくまんにんが一斉に暖房を最大にした瞬間、変電所が限界を超えてだいていでんが発生。",
-        "二重窓が少ない東京の住宅は一気に熱を奪われ、数時間で家の中までマイナス20度を下回ります。"
+        "じゅうにじかんごのしんや、さんぜんななひゃくまんにんがだんぼうをさいだいにしたしゅんかん、だいていでんがはっせいします。",
+        "二重窓が少ない東京の家は一気に冷え、室内までマイナス20度を下回ります。"
       ],
       "cut": "zoom",
       "why": "",
@@ -185,19 +272,47 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:b2_k02_05_tokyo_blackout_ice.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Japanese_Transmission_tower_2022-05.jpg",
       "image_urls": [
-        "local:vfx:b2_k02_05_tokyo_blackout_ice.mp4",
-        "local:vfx:b2_k02_06_indoor_frost_window.mp4"
+        "https://commons.wikimedia.org/wiki/File:Japanese_Transmission_tower_2022-05.jpg",
+        "https://commons.wikimedia.org/wiki/File:Tokyo_Skytree_from_a_distance.webm",
+        "https://commons.wikimedia.org/wiki/File:2024_Tokyo_Station_Marunouchi_Building_at_night_().jpg"
       ]
     },
     {
-      "label": "命を守る最終防寒ルール",
-      "headline": "外で走ると肺が凍傷に・家族で小さな1室にこもる鉄則",
+      "label": "肺の凍傷",
+      "headline": "マイナス50度の外気は呼吸器を傷つける",
       "lines": [
-        "外へ出て走って息を吸い込めば、マイナス50度の空気で気管や肺が凍傷を起こしてしまいます。",
-        "電気が止まった極寒の夜を生き延びる鉄則は、窓のない一番小さな部屋に家族全員で集まること。",
-        "段ボールを床に敷き、室内でテントや毛布を重ねて体温を逃がさない空間が命を守る最後の砦になります。"
+        "パニックで外へ飛び出し、走って冷気を吸い込むのは最も危険です。",
+        "マイナス50度の乾燥した空気で、気管や肺が凍傷を起こしてしまいます。",
+        "車のエンジンオイルも固まるため、車での避難すらできなくなります。"
+      ],
+      "visual": "photo",
+      "value": "外で走ると肺が危険",
+      "evidence": "",
+      "say": [],
+      "cut": "dip",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Ground_Snow_in_Wyoming_and_Colorado_From_May_Snowstorm_(CIRA_2026-05-07_-_labels).webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Ground_Snow_in_Wyoming_and_Colorado_From_May_Snowstorm_(CIRA_2026-05-07_-_labels).webm",
+        "https://commons.wikimedia.org/wiki/File:Icicles_Oshima-Ono.jpg",
+        "https://commons.wikimedia.org/wiki/File:Tokyo_Skytree_from_a_distance.webm"
+      ]
+    },
+    {
+      "label": "生存鉄則",
+      "headline": "床に段ボール・室内テントで体温を死守",
+      "lines": [
+        "暖房が止まった夜を生き延びる鉄則は、窓のない最小の部屋に集まること。",
+        "床に段ボールを敷き、室内でテントや毛布を重ねて小さな空間を作ります。",
+        "部屋を極限まで狭く区切れば、人間の体温だけで命を守り抜けるのです。"
       ],
       "visual": "photo",
       "value": "窓のない1室へ集結",
@@ -211,9 +326,11 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:b2_k02_07_inner_room_tent_warm.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Tokyo,_Japan_(video).webm",
       "image_urls": [
-        "local:vfx:b2_k02_07_inner_room_tent_warm.mp4"
+        "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Tokyo,_Japan_(video).webm",
+        "https://commons.wikimedia.org/wiki/File:Corrugated_Cardboard.JPG",
+        "https://commons.wikimedia.org/wiki/File:SingleWallDomeTent.jpg"
       ]
     }
   ]

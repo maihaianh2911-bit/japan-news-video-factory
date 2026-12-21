@@ -1,11 +1,21 @@
 写真 / Ảnh
-- b2_k03_01_wrinkled_fingertips_bath.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k03_01_wrinkled_fingertips_bath.mp4
-- b2_k03_02_nerve_signal_hand_3d.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k03_02_nerve_signal_hand_3d.mp4
-- b2_k03_03_blood_vessel_constrict_3d.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k03_03_blood_vessel_constrict_3d.mp4
-- b2_k03_04_tire_tread_water_grip.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k03_04_tire_tread_water_grip.mp4
-- b2_k03_05_wet_stone_human_grip.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k03_05_wet_stone_human_grip.mp4
+- Capillary waves from rain drops - Kanagawa - 2026 June 20.webm — Nesnad, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Capillary_waves_from_rain_drops_-_Kanagawa_-_2026_June_20.webm
+- のりくら高原温泉郷・湯川温泉せせらぎの湯 ２人入浴P8118150.jpg — Snake Head 1995, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:%E3%81%AE%E3%82%8A%E3%81%8F%E3%82%89%E9%AB%98%E5%8E%9F%E6%B8%A9%E6%B3%89%E9%83%B7%E3%83%BB%E6%B9%AF%E5%B7%9D%E6%B8%A9%E6%B3%89%E3%81%9B%E3%81%9B%E3%82%89%E3%81%8E%E3%81%AE%E6%B9%AF_%EF%BC%92%E4%BA%BA%E5%85%A5%E6%B5%B4P8118150.jpg
+- Finger.agr.jpg — ArnoldReinhold, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:Finger.agr.jpg
+- zu_k03_nerve_vasoconstrict.mp4 — 神経生理学の臨床観察（末梢交感神経と手指皮膚反応）を基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh03-ofuro-yubisaki-shiwa/zu_k03_nerve_vasoconstrict.mp4
+- Human fingers both sides 2.jpg — Sciencia58, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Human_fingers_both_sides_2.jpg
+- Dermatoglyphs on Human Skin.jpg — Andreiflorea993, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Dermatoglyphs_on_Human_Skin.jpg
+- Jpn skin layers.PNG — Yamatochem, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Jpn_skin_layers.PNG
+- Flow through the Heart.webm — Butterfinger8181, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Flow_through_the_Heart.webm
+- Capillary system CERT.jpg — Community Emergency Response Team, Public domain — https://commons.wikimedia.org/wiki/File:Capillary_system_CERT.jpg
+- zu_k03_tire_drainage.mp4 — ニューカッスル大学（2013）濡れた物体の把持実験データを基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh03-ofuro-yubisaki-shiwa/zu_k03_tire_drainage.mp4
+- Gestapelte Autoreifen mit farbigen Markierungen.JPG — User:Mattes, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Gestapelte_Autoreifen_mit_farbigen_Markierungen.JPG
+- Capillary waves from rain drops - Kanagawa - 2026 June 20.webm — Nesnad, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Capillary_waves_from_rain_drops_-_Kanagawa_-_2026_June_20.webm
+- Connect the Drops with NASA Data mCNcxu8MXzo.webm — NASA Goddard, Public domain — https://commons.wikimedia.org/wiki/File:Connect_the_Drops_with_NASA_Data_mCNcxu8MXzo.webm
+- Flow through the Heart.webm — Butterfinger8181, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Flow_through_the_Heart.webm
+- 071228 human hands.JPG — Luisfi, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:071228_human_hands.JPG
 
 音楽 / Nhạc nền
-- kagaku-scifi-tension — Local, CC0 — local:music:1
+- bach-prelude-c-warm.mp3 — J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain), CC BY / Public Domain — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/bach-prelude-c-warm.mp3
 
 VOICEVOX:青山龍星

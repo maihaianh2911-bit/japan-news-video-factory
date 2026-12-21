@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 71.02,
+  "duration_seconds": 75.92,
   "release": {
     "url": "",
     "published": "2026-12-24",
@@ -9,11 +9,11 @@
   },
   "photos": [
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Grave_of_Takashi_Nagai_in_Sakamoto_international_Cemetery.jpg",
-      "title": "Grave of Takashi Nagai in Sakamoto international Cemetery.jpg",
-      "creator": "遠枝",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Takashi_Nagai_giovane_medico.jpg",
+      "title": "Takashi Nagai giovane medico.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -25,33 +25,9 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:200321_Urakami_Cathedral_Nagasaki_Japan01bs.jpg",
-      "title": "200321 Urakami Cathedral Nagasaki Japan01bs.jpg",
-      "creator": "663highland",
-      "license": "CC BY 2.5",
-      "license_url": "https://creativecommons.org/licenses/by/2.5",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:Nagasakibomb.jpg",
-      "title": "Nagasakibomb.jpg",
-      "creator": "Charles Levy",
-      "license": "Public domain",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:Hirohito_in_dress_uniform.jpg",
-      "title": "Hirohito in dress uniform.jpg",
-      "creator": "Unknown authorUnknown author",
-      "license": "Public domain",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:Emperor_Showa_visit_to_Hiroshima_in_1947.JPG",
-      "title": "Emperor Showa visit to Hiroshima in 1947.JPG",
-      "creator": "Unknown authorUnknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:1936_Maggio_Takashi_Midori_Makoto.jpg",
+      "title": "1936 Maggio Takashi Midori Makoto.jpg",
+      "creator": "sconosciuto",
       "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
@@ -65,9 +41,57 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Emperor_Showa_1956-11-face.jpg",
-      "title": "Emperor Showa 1956-11-face.jpg",
-      "creator": "投稿者が編集",
+      "page": "https://commons.wikimedia.org/wiki/File:NagasakiSurvivors1945.jpg",
+      "title": "NagasakiSurvivors1945.jpg",
+      "creator": "Yamahata Yōsuke",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nyokodou_2009A.jpg",
+      "title": "Nyokodou 2009A.jpg",
+      "creator": "ぱちょぴ（投稿者）撮影",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nagasakinokane.JPG",
+      "title": "Nagasakinokane.JPG",
+      "creator": "Wiki591801",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Catholic_cathedral_in_Nagasaki_HD-SN-99-02902.JPEG",
+      "title": "Catholic cathedral in Nagasaki HD-SN-99-02902.JPEG",
+      "creator": "US Army Corps of Engineers",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Memorial_service_at_the_Urakami_Roman_Cathoric_Cathedral.jpg",
+      "title": "Memorial service at the Urakami Roman Cathoric Cathedral.jpg",
+      "creator": "Nagasaki City Office (長崎市役所)",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_770_of_Emperor_Showa_1950_Katakura_Silk_mill,_Tokushima.jpg",
+      "title": "Mercedes-Benz 770 of Emperor Showa 1950 Katakura Silk mill, Tokushima.jpg",
+      "creator": "徳島新聞社",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Emperor-Hirohito-Visits-Yokohama-February-1946.png",
+      "title": "Emperor-Hirohito-Visits-Yokohama-February-1946.png",
+      "creator": "Unknown, Mainichi Shimbun",
       "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
@@ -81,92 +105,150 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:121223_Urakami_Cathedral_Nagasaki_Japan01s.jpg",
-      "title": "121223 Urakami Cathedral Nagasaki Japan01s.jpg",
-      "creator": "663highland",
-      "license": "CC BY 2.5",
-      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Emperor_Showa_1956-11-face.jpg",
+      "title": "Emperor Showa 1956-11-face.jpg",
+      "creator": "投稿者が編集",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:An_old_woman_looking_for_Showa_Emperor_in_1949.jpg",
+      "title": "An old woman looking for Showa Emperor in 1949.jpg",
+      "creator": "The Asahi Shinbun Company Photograph Department (朝日新聞社写真部)",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Emperor_Showa_visited_Toyama_in_1947(1).jpg",
+      "title": "Emperor Showa visited Toyama in 1947(1).jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nagasaki_City_Nagai_Takashi_Memorial_Museum.jpg",
+      "title": "Nagasaki City Nagai Takashi Memorial Museum.jpg",
+      "creator": "Houjyou-Minori",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:2026-04-06_Cherry_blossom_avenue_along_Sasayama_River_embankment_(%E7%AF%A0%E5%B1%B1%E5%B7%9D%E5%9C%9F%E6%89%8B%E3%81%AE%E6%A1%9C%E4%B8%A6%E6%9C%A8).DSCF5810.jpg",
+      "title": "2026-04-06 Cherry blossom avenue along Sasayama River embankment (篠山川土手の桜並木).DSCF5810.jpg",
+      "creator": "明芳 松岡",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     }
   ],
   "voice_credit": "VOICEVOX:青山龍星",
   "music": {
-    "title": "owner-flute-1-long",
-    "page": "local:music:1",
-    "creator": "Local",
-    "license": "CC0"
+    "title": "owner-flute-1-long.mp3",
+    "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/owner-flute-1-long.mp3",
+    "creator": "提供音源",
+    "license": "CC BY / Public Domain"
   },
   "scenes": [
     {
-      "label": "わずか2畳の小屋・如己堂",
+      "label": "わずか2畳の木造小屋",
       "headline": "原爆で妻を失い白血病に倒れた博士\nわずか「2畳の小屋」を訪ねた陛下",
       "lines": [
-        "終戦から4年後の長崎に、大人ふたりが座ればいっぱいになる「2畳だけの木造の小屋」がありました。",
+        "終戦から4年後の長崎に、大人ふたりが座ればいっぱいになる「2畳の小屋」がありました。",
         "そこに寝たきりで暮らしていたのが、原爆で愛する妻を失った放射線科医・永井隆博士です。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "終戦からよねんごの長崎に、大人ふたりが座ればいっぱいになる「にじょうだけの木造の小屋」がありました。",
-        "そこに寝たきりで暮らしていたのが、原爆で愛する妻を失ったほうしゃせんかい・ながいたかし博士です。"
+        "しゅうせんからよねんごのながさきに、おとなふたりがすわればいっぱいになる、にじょうのこやがありました。",
+        "そこにねたきりでくらしていたのが、げんばくであいするつまをうしなったほうしゃせんかい、ながいたかしはかせです。"
       ],
-      "cut": "fade",
+      "cut": "",
       "why": "",
-      "era": "1949年5月・長崎",
+      "era": "1949年5月・長崎浦上",
       "quotes": [],
       "speaker": "",
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Grave_of_Takashi_Nagai_in_Sakamoto_international_Cemetery.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Takashi_Nagai_giovane_medico.jpg",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Grave_of_Takashi_Nagai_in_Sakamoto_international_Cemetery.jpg",
-        "https://commons.wikimedia.org/wiki/File:Nyokodo_6.jpg"
+        "https://commons.wikimedia.org/wiki/File:Takashi_Nagai_giovane_medico.jpg",
+        "https://commons.wikimedia.org/wiki/File:Nyokodo_6.jpg",
+        "https://commons.wikimedia.org/wiki/File:1936_Maggio_Takashi_Midori_Makoto.jpg"
       ]
     },
     {
-      "label": "命を削って書いた救護の記録",
-      "headline": "自らも重度の白血病を抱えながら\n原稿料で長崎に千本の桜を植える",
+      "label": "負傷者救護と如己堂",
+      "headline": "自らも重度の白血病を抱えながら\n天井を見上げて書き続けた救護記録",
       "lines": [
         "永井博士は自らも重い白血病に冒されながら、被爆直後から倒れる寸前まで負傷者の手当てを続けました。",
-        "動けなくなってからは「如己堂」と名づけた2畳の部屋で、天井を見上げたままペンを握り続けます。",
-        "本の印税は自分には使わず、焼け野原になった浦上の丘へ千本の桜と孤児たちの支援に捧げました。"
+        "動けなくなってからは「如己堂」と名づけた2畳の部屋で、天井を見上げたままペンを握り続けます。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
         "永井博士は自らも重い白血病に冒されながら、被爆直後から倒れる寸前まで負傷者の手当てを続けました。",
-        "動けなくなってからは「にょこどう」と名づけたにじょうの部屋で、天井を見上げたままペンを握り続けます。",
-        "本の印税は自分には使わず、焼け野原になった浦上の丘へ千本の桜と孤児たちの支援に捧げました。"
+        "うごけなくなってからは、にょこどうとなづけたにじょうのへやで、てんじょうをみあげたままぺんをにぎりつづけます。"
       ],
       "cut": "fade",
       "why": "",
-      "era": "1945年〜1948年",
+      "era": "1945年8月〜1948年",
       "quotes": [],
       "speaker": "",
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:200321_Urakami_Cathedral_Nagasaki_Japan01bs.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Takashi_Nagai_tra_le_rovine_di_Nagasaki,_settembre_1945.jpg",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:200321_Urakami_Cathedral_Nagasaki_Japan01bs.jpg",
-        "https://commons.wikimedia.org/wiki/File:Nagasakibomb.jpg"
+        "https://commons.wikimedia.org/wiki/File:Takashi_Nagai_tra_le_rovine_di_Nagasaki,_settembre_1945.jpg",
+        "https://commons.wikimedia.org/wiki/File:NagasakiSurvivors1945.jpg",
+        "https://commons.wikimedia.org/wiki/File:Nyokodou_2009A.jpg"
       ]
     },
     {
-      "label": "側近がためらった狭い板の間",
-      "headline": "「そのまま枕元へ案内してほしい」\n靴を脱いで2畳の間へ上がった陛下",
+      "label": "印税で植えた千本桜",
+      "headline": "ベストセラーの印税は自分に使わず\n焼け野原の長崎へ贈った千本の桜",
       "lines": [
-        "昭和24年5月、九州を巡幸された昭和天皇は「永井博士を見舞いたい」と自ら希望されます。",
+        "著書『長崎の鐘』などの印税は自分には使わず、焼け野原になった浦上の丘へ千本の桜を植えました。",
+        "残ったお金もすべて、親を亡くした子どもたちや被災者の支援へと捧げたのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "",
+      "era": "1948年・浦上の丘",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Nagasakinokane.JPG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Nagasakinokane.JPG",
+        "https://commons.wikimedia.org/wiki/File:Catholic_cathedral_in_Nagasaki_HD-SN-99-02902.JPEG",
+        "https://commons.wikimedia.org/wiki/File:Memorial_service_at_the_Urakami_Roman_Cathoric_Cathedral.jpg"
+      ]
+    },
+    {
+      "label": "靴を脱いで上がった板の間",
+      "headline": "側近がためらった狭い板の間へ\n靴を脱いで真っすぐ上がられた陛下",
+      "lines": [
+        "昭和24年5月、九州を巡幸された昭和天皇は「永井博士を直接見舞いたい」と希望されます。",
         "あまりに狭い小屋のため側近は外からのご挨拶を考えましたが、陛下は靴を脱いで板の間へ上がられました。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "しょうわにじゅうよねんごがつ、九州をじゅんこうされた昭和天皇は「ながい博士を見舞いたい」と自ら希望されます。",
+        "しょうわにじゅうよねんごがつ、きゅうしゅうをじゅんこうされたしょうわてんのうは、ながいはかせをちょくせつみまいたいときぼうされます。",
         "あまりに狭い小屋のため側近は外からのご挨拶を考えましたが、陛下は靴を脱いで板の間へ上がられました。"
       ],
       "cut": "zoom",
@@ -177,24 +259,29 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Hirohito_in_dress_uniform.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_770_of_Emperor_Showa_1950_Katakura_Silk_mill,_Tokushima.jpg",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Hirohito_in_dress_uniform.jpg",
-        "https://commons.wikimedia.org/wiki/File:Emperor_Showa_visit_to_Hiroshima_in_1947.JPG"
+        "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_770_of_Emperor_Showa_1950_Katakura_Silk_mill,_Tokushima.jpg",
+        "https://commons.wikimedia.org/wiki/File:Emperor-Hirohito-Visits-Yokohama-February-1946.png",
+        "https://commons.wikimedia.org/wiki/File:Nyokodou02.jpg"
       ]
     },
     {
-      "label": "枕元で交わされた静かな言葉",
-      "headline": "起き上がれない博士の手のそばで\n「書物は読みましたよ」と労いの声",
+      "label": "枕元で交わされた言葉",
+      "headline": "起き上がれない博士の枕元に膝を折り\n「書物は読みましたよ」と労いの声",
       "lines": [
         "起き上がることさえできない博士の枕元に膝を折り、陛下は穏やかな声でこう語りかけられます。",
         "「病気はどうですか。あなたの書いた書物は読みましたよ。どうか体を大切にしてください」。",
-        "さらにそばに立っていた幼い遺児ふたりの頭をそっと撫で、残される家族の将来まで気遣われたのです。"
+        "さらにそばに立っていた幼い遺児ふたりの頭をそっと撫で、残される家族の将来まで気遣われました。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
-      "say": [],
+      "say": [
+        "起き上がることさえできない博士の枕元に膝を折り、陛下は穏やかな声でこう語りかけられます。",
+        "「病気はどうですか。あなたの書いた書物は読みましたよ。どうか体を大切にしてください」。",
+        "さらにそばにたっていたおさないいじふたりのあたまをそっとなで、のこされるかぞくのしょうらいまできづかわれました。"
+      ],
       "cut": "fade",
       "why": "",
       "era": "1949年5月27日昼",
@@ -203,25 +290,26 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Takashi_Nagai_tra_le_rovine_di_Nagasaki,_settembre_1945.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Emperor_Showa_1956-11-face.jpg",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Takashi_Nagai_tra_le_rovine_di_Nagasaki,_settembre_1945.jpg",
-        "https://commons.wikimedia.org/wiki/File:Emperor_Showa_1956-11-face.jpg"
+        "https://commons.wikimedia.org/wiki/File:Emperor_Showa_1956-11-face.jpg",
+        "https://commons.wikimedia.org/wiki/File:An_old_woman_looking_for_Showa_Emperor_in_1949.jpg",
+        "https://commons.wikimedia.org/wiki/File:Emperor_Showa_visited_Toyama_in_1947(1).jpg"
       ]
     },
     {
-      "label": "浦上の丘に咲き続ける千本桜",
+      "label": "浦上に咲く永井千本桜",
       "headline": "43歳で旅立った博士の涙と\n今も長崎の春を彩る「永井千本桜」",
       "lines": [
         "陛下が帰られたあと、永井博士は枕を涙で濡らしながら「これで思い残すことはない」と呟きました。",
-        "2年後に43歳で旅立った博士が植えた桜は、70年を過ぎた今も長崎の春を白く染め続けています。"
+        "2年後に43歳で旅立った博士が植えた桜は、70年を過ぎた今も長崎・浦上の春を白く染め続けています。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "陛下が帰られたあと、ながい博士は枕を涙で濡らしながら「これで思い残すことはない」とつぶやきました。",
-        "にねんごによんじゅうさんさいで旅立った博士が植えた桜は、ななじゅうねんを過ぎた今も長崎の春を白く染め続けています。"
+        "へいかが帰られたあと、ながいはかせはまくらをなみだでぬらしながら、これでおもいのこすことはないとつぶやきました。",
+        "にねんごによんじゅうさんさいでたびだったはかせがうえたさくらは、ななじゅうねんをすぎたいまもながさき・うらかみのはるをしろくそめつづけています。"
       ],
       "cut": "fade",
       "why": "",
@@ -231,10 +319,10 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Nyokodou02.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Nagasaki_City_Nagai_Takashi_Memorial_Museum.jpg",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Nyokodou02.jpg",
-        "https://commons.wikimedia.org/wiki/File:121223_Urakami_Cathedral_Nagasaki_Japan01s.jpg"
+        "https://commons.wikimedia.org/wiki/File:Nagasaki_City_Nagai_Takashi_Memorial_Museum.jpg",
+        "https://commons.wikimedia.org/wiki/File:2026-04-06_Cherry_blossom_avenue_along_Sasayama_River_embankment_(%E7%AF%A0%E5%B1%B1%E5%B7%9D%E5%9C%9F%E6%89%8B%E3%81%AE%E6%A1%9C%E4%B8%A6%E6%9C%A8).DSCF5810.jpg"
       ]
     }
   ]

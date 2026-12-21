@@ -1,9 +1,10 @@
 # Cách edit từng cảnh
 
-- Cảnh 1 · なぜお風呂に入ると 「指先だけ」シワシワになる？ · ảnh 1: push-in (tự động)
-- Cảnh 2 · ただのふやけではなかった 医学が発見した驚きの証拠 · ảnh 1: pan-right (tự động) · vào cảnh: fade (tự động)
-- Cảnh 3 · 交感神経が指先の血管を絞り 皮膚を内側へ引き込んでいた · ảnh 1: pull-back (tự động) · vào cảnh: fade (tự động)
-- Cảnh 4 · 濡れた物をつかむ力を12％上げる 人体に備わった「滑り止めタイヤ」 · ảnh 1: pan-left (tự động) · ảnh 2: push-in (tự động) · vào cảnh: fade (tự động)
+- Cảnh 1 · なぜ腕ではなく「指先だけ」シワが寄る？ · ảnh 1: hold · ảnh 2: push-in · ảnh 3: punch-in
+- Cảnh 2 · 医学が発見した「脳からの命令」の証拠 · ảnh 1: hold · ảnh 2: pan-right · ảnh 3: push-in · vào cảnh: hard
+- Cảnh 3 · 交感神経が指の腹を内側へ引き込む仕組み · ảnh 1: push-in, hiện cả ảnh · ảnh 2: hold · ảnh 3: pull-back, hiện cả ảnh · vào cảnh: fade
+- Cảnh 4 · 濡れた物をつかむ力を約12％高める溝 · ảnh 1: hold · ảnh 2: push-in · ảnh 3: hold · vào cảnh: hard
+- Cảnh 5 · 雨の森や川辺を生き抜いた人類の知恵 · ảnh 1: hold · ảnh 2: hold · ảnh 3: pull-back · vào cảnh: fade
 
 Các kiểu chuyển động của ảnh: push-in, pull-back, pan-right, pan-left, rise, fall, close-up, reveal, punch-in, hold.
 Các kiểu vào cảnh: fade, page, hard, dip, flash, flip, slide, zoom.

@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 49.05,
+  "duration_seconds": 75.19,
   "release": {
     "url": "",
     "published": "2026-12-24",
@@ -9,16 +9,8 @@
   },
   "photos": [
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Large-billed_Crow_in_Lepcha_Jagat_October_2025_by_Tisha_Mukherjee.webm",
-      "title": "Large-billed Crow in Lepcha Jagat October 2025 by Tisha Mukherjee.webm",
-      "creator": "Tisha Mukherjee",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_eating.webm",
-      "title": "Jungle crow (Corvus macrorhynchos) eating.webm",
+      "page": "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_calling.webm",
+      "title": "Jungle crow (Corvus macrorhynchos) calling.webm",
       "creator": "The Nature Box",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
@@ -33,19 +25,43 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Walnuts_01.jpg",
-      "title": "Walnuts 01.jpg",
-      "creator": "PlayMistyForMe",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Common_raven_(Corvus_corax)_in_California.webm",
+      "title": "Common raven (Corvus corax) in California.webm",
+      "creator": "Robb Hannawacker",
+      "license": "Public domain",
+      "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_in_a_park.webm",
-      "title": "Jungle crow (Corvus macrorhynchos) in a park.webm",
-      "creator": "The Nature Box",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bois_de_Vincennes,_Crow_begging_for_food.webm",
+      "title": "Bois de Vincennes, Crow begging for food.webm",
+      "creator": "Elfix",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Settled_on_the_coast_Black_walnut_PA160575.jpg",
+      "title": "Settled on the coast Black walnut PA160575.jpg",
+      "creator": "あおもりくま（aomorikuma）",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Tokyo,_Japan_(video).webm",
+      "title": "Shibuya Crossing, Tokyo, Japan (video).webm",
+      "creator": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh04-karasu-atama-kireru/zu_k04_crow_iq.mp4",
+      "title": "zu_k04_crow_iq.mp4",
+      "creator": "鳥類認知行動学・都市カラスの道具使用研究を基にコードで描画",
+      "license": "オリジナル図解",
+      "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -57,25 +73,57 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Carrion_crow_2022_04_05_05_02.jpg",
-      "title": "Carrion crow 2022 04 05 05 02.jpg",
-      "creator": "Alexis Lours",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_gathering_material_for_a_nest.webm",
-      "title": "Jungle crow (Corvus macrorhynchos) gathering material for a nest.webm",
+      "page": "https://commons.wikimedia.org/wiki/File:Flock_of_carrion_crows_(Corvus_corone).webm",
+      "title": "Flock of carrion crows (Corvus corone).webm",
       "creator": "The Nature Box",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Jungle_Crow_20171021_Aomori_Prf_Japan_IMG_4540.jpg",
-      "title": "Jungle Crow 20171021 Aomori Prf Japan IMG 4540.jpg",
-      "creator": "あおもりくま,(Aomorikuma)",
+      "page": "https://commons.wikimedia.org/wiki/File:Rabenkr%C3%A4he_auf_M%C3%BClleimer,_K%C3%B6ln-Ehrenfeld.webm",
+      "title": "Rabenkrähe auf Mülleimer, Köln-Ehrenfeld.webm",
+      "creator": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:FaltbareKleiderbuegel_res.jpg",
+      "title": "FaltbareKleiderbuegel res.jpg",
+      "creator": "Phrontis",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Bois_de_Vincennes,_Crow_begging_for_food.webm",
+      "title": "Bois de Vincennes, Crow begging for food.webm",
+      "creator": "Elfix",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Common_raven_(Corvus_corax)_in_California.webm",
+      "title": "Common raven (Corvus corax) in California.webm",
+      "creator": "Robb Hannawacker",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Flock_of_carrion_crows_(Corvus_corone).webm",
+      "title": "Flock of carrion crows (Corvus corone).webm",
+      "creator": "The Nature Box",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Tokyo,_Japan_(video).webm",
+      "title": "Shibuya Crossing, Tokyo, Japan (video).webm",
+      "creator": "Basile Morin",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
@@ -83,25 +131,27 @@
   ],
   "voice_credit": "VOICEVOX:青山龍星",
   "music": {
-    "title": "fluffing-a-duck",
-    "page": "local:music:1",
-    "creator": "Local",
-    "license": "CC0"
+    "title": "fluffing-a-duck.mp3",
+    "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/fluffing-a-duck.mp3",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": "CC BY / Public Domain"
   },
   "scenes": [
     {
-      "label": "人間の7歳児並みの頭脳",
+      "label": "7歳児の頭脳",
       "headline": "",
       "lines": [
-        "毎朝ゴミ置き場を見張っている日本のカラス、実は人間の「7歳児」と同じくらいの知能があります。",
-        "ただの食いしん坊かと思いきや、そこらの小学生と知能勝負できる天才鳥なんです。"
+        "毎朝ゴミ置き場を見張っている日本のカラス、実は人間の「7歳児」並みの知能があります。",
+        "ネットの隙間をクチバシで器用にめくり、黄色い袋の中身まで色で見分けて狙い撃ちします。",
+        "ただの食いしん坊かと思いきや、そこらの小学生と知能勝負できる天才鳥やん！"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "まいあさゴミ置き場を見張っている日本のカラス、実は人間の「ななさいじ」と同じくらいの知能があります。",
-        "ただの食いしん坊かと思いきや、そこらの小学生と知能勝負できる天才鳥なんです。"
+        "まいあさごみおきばをみはっているにほんのからす、じつはにんげんのななさいじなみのちのうがあります。",
+        "ネットの隙間をクチバシで器用にめくり、黄色い袋の中身まで色で見分けて狙い撃ちします。",
+        "ただの食いしん坊かと思いきや、そこらの小学生と知能勝負できる天才鳥やん！"
       ],
       "cut": "",
       "why": "",
@@ -111,19 +161,79 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Large-billed_Crow_in_Lepcha_Jagat_October_2025_by_Tisha_Mukherjee.webm",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_calling.webm",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Large-billed_Crow_in_Lepcha_Jagat_October_2025_by_Tisha_Mukherjee.webm",
-        "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_eating.webm"
+        "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_calling.webm",
+        "https://commons.wikimedia.org/wiki/File:Rabenkr%C3%A4he_auf_M%C3%BClleimer,_K%C3%B6ln-Ehrenfeld.webm",
+        "https://commons.wikimedia.org/wiki/File:Common_raven_(Corvus_corax)_in_California.webm"
       ]
     },
     {
-      "label": "赤信号を待ってクルミ回収",
+      "label": "車にクルミ割り",
       "headline": "",
       "lines": [
-        "宮城県では、自分のクチバシでは割れない硬いクルミを、わざわざ車道のタイヤが通る場所へ置きます。",
-        "しかも車が通り過ぎて信号が「赤」に変わってから、横断歩道を歩いて中身を回収するんです。",
-        "車に割らせて赤信号で回収って、人間より交通ルール守っとるやん。"
+        "宮城県の自動車教習所では、自分のクチバシでは割れない硬いクルミを車道へ運んで置きます。",
+        "しかも適当に落とすのではなく、止まっている車のタイヤの真ん前を狙って微調整するんです。",
+        "そして車が通り過ぎて信号が「赤」に変わってから、横断歩道を歩いて中身を回収します。",
+        "車に割らせて赤信号で回収って、そこらの人間より交通ルール守っとるやろ！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Bois_de_Vincennes,_Crow_begging_for_food.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Bois_de_Vincennes,_Crow_begging_for_food.webm",
+        "https://commons.wikimedia.org/wiki/File:Settled_on_the_coast_Black_walnut_PA160575.jpg",
+        "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Tokyo,_Japan_(video).webm"
+      ]
+    },
+    {
+      "label": "5年間の顔記憶",
+      "headline": "",
+      "lines": [
+        "さらに恐ろしいのが記憶力で、一度でも巣に手を出した人間の顔を「5年以上」も正確に覚えています。",
+        "服や帽子を着替えても、目と鼻のバランスで「あいつや！」と一発で見抜く実験結果があるんです。",
+        "しかも仲間に鳴き声で特徴を共有して、群れ全員でブラックリストに登録してきよる！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "さらにおそろしいのがきおくりょくで、いちどでもすにてをだしたにんげんのかおをごねんいじょうもせいかくにおぼえています。",
+        "服や帽子を着替えても、目と鼻のバランスで「あいつや！」と一発で見抜く実験結果があるんです。",
+        "しかも仲間に鳴き声で特徴を共有して、群れ全員でブラックリストに登録してきよる！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh04-karasu-atama-kireru/zu_k04_crow_iq.mp4",
+      "image_urls": [
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh04-karasu-atama-kireru/zu_k04_crow_iq.mp4",
+        "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_calling.webm",
+        "https://commons.wikimedia.org/wiki/File:Flock_of_carrion_crows_(Corvus_corone).webm"
+      ]
+    },
+    {
+      "label": "ハンガー建築",
+      "headline": "",
+      "lines": [
+        "都会のカラスに至っては、ベランダの金属ハンガーを器用に曲げて頑丈な巣の骨組みにします。",
+        "木の枝が少ないビル街で、台風の強風でも絶対に飛ばされない耐震ハウスを自作しているんです。",
+        "針金をペンチなしで折り曲げるとか、もはや一級建築士の仕事やんけ！"
       ],
       "visual": "photo",
       "value": "",
@@ -140,44 +250,16 @@
       "image_url": "https://commons.wikimedia.org/wiki/File:Rabenkr%C3%A4he_auf_M%C3%BClleimer,_K%C3%B6ln-Ehrenfeld.webm",
       "image_urls": [
         "https://commons.wikimedia.org/wiki/File:Rabenkr%C3%A4he_auf_M%C3%BClleimer,_K%C3%B6ln-Ehrenfeld.webm",
-        "https://commons.wikimedia.org/wiki/File:Walnuts_01.jpg",
-        "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_in_a_park.webm"
+        "https://commons.wikimedia.org/wiki/File:FaltbareKleiderbuegel_res.jpg",
+        "https://commons.wikimedia.org/wiki/File:Bois_de_Vincennes,_Crow_begging_for_food.webm"
       ]
     },
     {
-      "label": "人間の顔を5年間記憶する",
+      "label": "オチ",
       "headline": "",
       "lines": [
-        "さらに恐ろしいのが記憶力で、一度でも巣に手を出した人間の顔を「5年以上」も正確に覚えています。",
-        "それどころか仲間に鳴き声で特徴を伝えて、群れ全員でその人を警戒する情報網まで持っています。"
-      ],
-      "visual": "photo",
-      "value": "",
-      "evidence": "",
-      "say": [
-        "さらに恐ろしいのが記憶力で、一度でも巣に手を出した人間の顔を「ごねんいじょう」も正確に覚えています。",
-        "それどころか仲間に鳴き声で特徴を伝えて、群れ全員でその人を警戒する情報網まで持っています。"
-      ],
-      "cut": "",
-      "why": "",
-      "era": "",
-      "quotes": [],
-      "speaker": "",
-      "points": [],
-      "sounds": [],
-      "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_calling.webm",
-      "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_calling.webm",
-        "https://commons.wikimedia.org/wiki/File:Carrion_crow_2022_04_05_05_02.jpg"
-      ]
-    },
-    {
-      "label": "ハンガーで台風対策の巣作り",
-      "headline": "",
-      "lines": [
-        "都会のカラスに至っては、ベランダの金属ハンガーを器用に曲げて台風に飛ばされない頑丈な巣を作ります。",
-        "5年も顔覚えられて仲間まで呼ばれるとか、絶対ケンカ売ったらアカン相手やわ。"
+        "道具を使い、交通ルールを読み、敵の顔を5年も記憶して情報共有する都会の最強頭脳。",
+        "ゴミ出しの朝に目が合っても、絶対にケンカ売ったらアカン相手やわ！"
       ],
       "visual": "photo",
       "value": "",
@@ -191,10 +273,11 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_gathering_material_for_a_nest.webm",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Common_raven_(Corvus_corax)_in_California.webm",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_gathering_material_for_a_nest.webm",
-        "https://commons.wikimedia.org/wiki/File:Jungle_Crow_20171021_Aomori_Prf_Japan_IMG_4540.jpg"
+        "https://commons.wikimedia.org/wiki/File:Common_raven_(Corvus_corax)_in_California.webm",
+        "https://commons.wikimedia.org/wiki/File:Flock_of_carrion_crows_(Corvus_corone).webm",
+        "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Tokyo,_Japan_(video).webm"
       ]
     }
   ]

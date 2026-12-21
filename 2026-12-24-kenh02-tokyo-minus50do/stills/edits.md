@@ -1,10 +1,11 @@
 # Cách edit từng cảnh
 
-- Cảnh 1 · もし真冬の東京が「マイナス50度」に急降下したら · ảnh 1: push-in (tự động) · ảnh 2: push-in
-- Cảnh 2 · 架線とポイントが瞬時に凍りつき首都の鉄道がストップ · ảnh 1: pan-right (tự động) · vào cảnh: slide
-- Cảnh 3 · 氷の9％膨張でマンションの配管が壁の中で破裂する · ảnh 1: pull-back (tự động) · ảnh 2: pan-left (tự động) · vào cảnh: flash
-- Cảnh 4 · 暖房集中で電力網がダウンし室内がマイナス20度へ · ảnh 1: pan-left (tự động) · ảnh 2: push-in (tự động) · vào cảnh: zoom
-- Cảnh 5 · 外で走ると肺が凍傷に・家族で小さな1室にこもる鉄則 · ảnh 1: push-in (tự động) · vào cảnh: fade
+- Cảnh 1 · 北極の極渦崩壊が首都圏を直撃したら · ảnh 1: hold · ảnh 2: push-in · ảnh 3: hold, hiện cả ảnh
+- Cảnh 2 · 東京湾の湿気で架線とレールが瞬間凍結 · ảnh 1: hold · ảnh 2: hold · ảnh 3: pan-right · vào cảnh: flash
+- Cảnh 3 · 氷の9％体積膨張が鋼鉄の配管を引き裂く · ảnh 1: push-in · ảnh 2: hold · ảnh 3: rise · vào cảnh: hard
+- Cảnh 4 · 3700万人の暖房集中で電力網がダウン · ảnh 1: rise · ảnh 2: hold · ảnh 3: pan-left · vào cảnh: zoom
+- Cảnh 5 · マイナス50度の外気は呼吸器を傷つける · ảnh 1: hold · ảnh 2: push-in · ảnh 3: hold · vào cảnh: dip
+- Cảnh 6 · 床に段ボール・室内テントで体温を死守 · ảnh 1: hold · ảnh 2: push-in · ảnh 3: pull-back · vào cảnh: fade
 
 Các kiểu chuyển động của ảnh: push-in, pull-back, pan-right, pan-left, rise, fall, close-up, reveal, punch-in, hold.
 Các kiểu vào cảnh: fade, page, hard, dip, flash, flip, slide, zoom.
