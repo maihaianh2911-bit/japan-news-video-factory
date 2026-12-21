@@ -1,13 +1,23 @@
 写真 / Ảnh
-- b2_k12_01_mother_waving_alley.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k12_01_mother_waving_alley.mp4
-- b2_k12_02_mother_refusing_envelope.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k12_02_mother_refusing_envelope.mp4
-- b2_k12_03_packing_car_trunk_rice.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k12_03_packing_car_trunk_rice.mp4
-- b2_k12_04_mother_smiling_window.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k12_04_mother_smiling_window.mp4
-- b2_k12_05_rearview_mirror_small_figure.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k12_05_rearview_mirror_small_figure.mp4
-- b2_k12_06_quiet_empty_genkan.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k12_06_quiet_empty_genkan.mp4
-- b2_k12_07_evening_phone_call_warm.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k12_07_evening_phone_call_warm.mp4
+- Memphis in Front of Me, Arkansas in Back of Me.jpg — Gary Bridgman, CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5) — https://commons.wikimedia.org/wiki/File:Memphis_in_Front_of_Me,_Arkansas_in_Back_of_Me.jpg
+- 4K Tokyo Night Riding Highway Tour in Asakusa - Motorcycle & Walking Travel in Japan.webm — Japan Travel Rec, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:4K_Tokyo_Night_Riding_Highway_Tour_in_Asakusa_-_Motorcycle_%26_Walking_Travel_in_Japan.webm
+- Old komoro-honjin-omoya02s3872.jpg — 663highland, CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — https://commons.wikimedia.org/wiki/File:Old_komoro-honjin-omoya02s3872.jpg
+- Small cup of green tea.jpg — Robert Donovan from Franklin, TN, USA, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — https://commons.wikimedia.org/wiki/File:Small_cup_of_green_tea.jpg
+- Nissan Note e-Power Boot.jpg — TTTNIS, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:Nissan_Note_e-Power_Boot.jpg
+- Hinohikari hulled.jpg — No machine-readable author provided. Green assumed (based on copyright claims)., CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:Hinohikari_hulled.jpg
+- Arctium1.jpg — Michel Chauvet, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Arctium1.jpg
+- Nishime.JPG — Ow00wo, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Nishime.JPG
+- Chikuzen-ni.jpg — pelican, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — https://commons.wikimedia.org/wiki/File:Chikuzen-ni.jpg
+- Chabudai 2024-12-22.jpg — Asanagi, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:Chabudai_2024-12-22.jpg
+- 2020-09-19 Gobancho,Nagata 兵庫県神戸市長田区五番町-六番町 DSCF0797.jpg — 松岡明芳, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:2020-09-19_Gobancho,Nagata_%E5%85%B5%E5%BA%AB%E7%9C%8C%E7%A5%9E%E6%88%B8%E5%B8%82%E9%95%B7%E7%94%B0%E5%8C%BA%E4%BA%94%E7%95%AA%E7%94%BA-%E5%85%AD%E7%95%AA%E7%94%BA_DSCF0797.jpg
+- Rear-view mirror.jpg — No machine-readable author provided. Dcoetzee assumed (based on copyright claims)., Public domain — https://commons.wikimedia.org/wiki/File:Rear-view_mirror.jpg
+- 140321 Shimabara Bay Shimabara Nagasaki pref Japan03o.JPG — 663highland, CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — https://commons.wikimedia.org/wiki/File:140321_Shimabara_Bay_Shimabara_Nagasaki_pref_Japan03o.JPG
+- Genkan-M9778.jpg — Fg2, Public domain — https://commons.wikimedia.org/wiki/File:Genkan-M9778.jpg
+- Cars driving at night.webm — https://www.youtube.com/user/Editor, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:Cars_driving_at_night.webm
+- 4K Tokyo Night Riding Highway Tour in Asakusa - Motorcycle & Walking Travel in Japan.webm — Japan Travel Rec, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:4K_Tokyo_Night_Riding_Highway_Tour_in_Asakusa_-_Motorcycle_%26_Walking_Travel_in_Japan.webm
+- 2nd generation Suzuki Wagon R interior.jpg — TTTNIS, Public domain — https://commons.wikimedia.org/wiki/File:2nd_generation_Suzuki_Wagon_R_interior.jpg
 
 音楽 / Nhạc nền
-- bach-prelude-c-warm — Local, CC0 — local:music:1
+- bach-prelude-c-warm.mp3 — J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain), CC BY / Public Domain — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/bach-prelude-c-warm.mp3
 
 AivisSpeech:まお

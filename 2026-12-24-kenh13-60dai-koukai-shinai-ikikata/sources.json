@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 61.19,
+  "duration_seconds": 69.79,
   "release": {
     "url": "",
     "published": "2026-12-24",
@@ -9,104 +9,168 @@
   },
   "photos": [
     {
-      "page": "local:vfx:b2_k13_01_morning_veranda_tea.mp4",
-      "title": "b2_k13_01_morning_veranda_tea.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Togetsukyo_-_kyoto_-_March_16_2020.webm",
+      "title": "Togetsukyo - kyoto - March 16 2020.webm",
+      "creator": "Nesnad",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:b2_k13_02_walking_comfortable_shoes.mp4",
-      "title": "b2_k13_02_walking_comfortable_shoes.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Ishibe_shukubanosato13s3200.jpg",
+      "title": "Ishibe shukubanosato13s3200.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:b2_k13_03_declining_polite_smile.mp4",
-      "title": "b2_k13_03_declining_polite_smile.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:250505_Korakuen_Okayama_Japan06s3.jpg",
+      "title": "250505 Korakuen Okayama Japan06s3.jpg",
+      "creator": "663highland",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:b2_k13_04_notebook_letting_go_past.mp4",
-      "title": "b2_k13_04_notebook_letting_go_past.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Walk_under_the_cherry_tree_Muko-River_%E3%82%B5%E3%82%AF%E3%83%A9%E3%81%AE%E6%9C%A8%E4%B8%8B%E3%81%AE%E6%95%A3%E6%AD%A9%EF%BC%88%E6%AD%A6%E5%BA%AB%E5%B7%9D%E4%B8%8A%E6%B5%81%EF%BC%89_DSCF0228%E2%98%86.JPG",
+      "title": "Walk under the cherry tree Muko-River サクラの木下の散歩（武庫川上流） DSCF0228☆.JPG",
+      "creator": "松岡明芳",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:b2_k13_05_warm_meal_wooden_table.mp4",
-      "title": "b2_k13_05_warm_meal_wooden_table.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Breakfast_at_Tamahan_Ryokan,_Kyoto.jpg",
+      "title": "Breakfast at Tamahan Ryokan, Kyoto.jpg",
+      "creator": "MichaelMaggs",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:b2_k13_06_sunlight_park_bench_smile.mp4",
-      "title": "b2_k13_06_sunlight_park_bench_smile.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Kare-sansui_zen_garden,_Ry%C5%8Dan-ji,_Kyoto_20190416_1.jpg",
+      "title": "Kare-sansui zen garden, Ryōan-ji, Kyoto 20190416 1.jpg",
+      "creator": "DXR",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:IMG_%E6%89%8B%E5%B8%B3.jpg",
+      "title": "IMG 手帳.jpg",
+      "creator": "Taiga.sato",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:2024_Japanese_Garden_-_Showa_Kinen_Park_(2).jpg",
+      "title": "2024 Japanese Garden - Showa Kinen Park (2).jpg",
+      "creator": "Kakidai",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Engawa2.jpg",
+      "title": "Engawa2.jpg",
+      "creator": "Ocdp",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Park_na_%C5%9Aroduli,_Sosnowiec,_Jesie%C5%84_2021.jpg",
+      "title": "Park na Środuli, Sosnowiec, Jesień 2021.jpg",
+      "creator": "Krzysztof Popławski",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Beginning_to_eat,okuisome,katori-city,japan.JPG",
+      "title": "Beginning to eat,okuisome,katori-city,japan.JPG",
+      "creator": "katorisi",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Household-kyusu-feb5-2015.jpg",
+      "title": "Household-kyusu-feb5-2015.jpg",
+      "creator": "Nesnad",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Small_cup_of_green_tea.jpg",
+      "title": "Small cup of green tea.jpg",
+      "creator": "Robert Donovan from Franklin, TN, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:150504_Ritsurin_Park_Takamatsu_Kagawa_pref_Japan01s3.jpg",
+      "title": "150504 Ritsurin Park Takamatsu Kagawa pref Japan01s3.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
       "edits": "Cropped and animated for the vertical frame"
     }
   ],
   "voice_credit": "VOICEVOX:青山龍星",
   "music": {
-    "title": "bach-prelude-c-warm",
-    "page": "local:music:1",
-    "creator": "Local",
-    "license": "CC0"
+    "title": "owner-flute-1-long.mp3",
+    "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/owner-flute-1-long.mp3",
+    "creator": "提供音源",
+    "license": "CC BY / Public Domain"
   },
   "scenes": [
     {
-      "label": "ニュース",
+      "label": "導入",
       "headline": "",
       "lines": [
-        "60代を迎えて「いい人生だな」と穏やかに微笑む人は、50代のうちに5つの思い込みを手放しています。",
-        "後半生が驚くほど軽くなるかどうかは、何かを増やすことではなく「何をやめるか」で決まります。"
+        "60代を迎えて「本当にいい人生だった」と微笑む人は、50代のうちに5つの思い込みを手放しています。",
+        "人生の後半が驚くほど軽くなるかどうかは、何かを足すことではなく「何をやめるか」で決まります。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "ろくじゅうだいを迎えて「いい人生だな」と穏やかに微笑む人は、ごじゅうだいのうちにいつつの思い込みを手放しています。",
-        "後半生が驚くほど軽くなるかどうかは、何かを増やすことではなく「何をやめるか」で決まります。"
+        "ろくじゅうだいをむかえてほんとうにいいじんせいだったとほほえむひとは、ごじゅうだいのうちにいつつのおもいこみをてばなしています。",
+        "人生の後半が驚くほど軽くなるかどうかは、何かを足すことではなく「何をやめるか」で決まります。"
       ],
       "cut": "",
       "why": "",
       "era": "",
-      "quotes": [
-        0
-      ],
+      "quotes": [],
       "speaker": "",
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:b2_k13_01_morning_veranda_tea.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Togetsukyo_-_kyoto_-_March_16_2020.webm",
       "image_urls": [
-        "local:vfx:b2_k13_01_morning_veranda_tea.mp4"
+        "https://commons.wikimedia.org/wiki/File:Togetsukyo_-_kyoto_-_March_16_2020.webm",
+        "https://commons.wikimedia.org/wiki/File:Ishibe_shukubanosato13s3200.jpg",
+        "https://commons.wikimedia.org/wiki/File:250505_Korakuen_Okayama_Japan06s3.jpg"
       ]
     },
     {
-      "label": "ニュース",
+      "label": "先送りと八方美人",
       "headline": "",
       "lines": [
         "1つ目は、「いつか時間ができたら楽しもう」と喜びを先送りすること。",
-        "自分の足で気持ちよく歩き、美味しいものを心から味わえる体力は、老後まで待ってはくれません。",
-        "2つ目は、親戚や知人のすべてに「いい人」と思われようと無理をすることです。"
+        "自分の足で気持ちよく歩き、美味しい食事を心から味わえる体力は、老後まで待ってはくれません。",
+        "そして2つ目は、親戚や知人のすべてに「いい人」と思われようと無理をすることです。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [],
-      "cut": "",
+      "cut": "fade",
       "why": "",
       "era": "",
       "quotes": [],
@@ -114,25 +178,26 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:b2_k13_02_walking_comfortable_shoes.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Walk_under_the_cherry_tree_Muko-River_%E3%82%B5%E3%82%AF%E3%83%A9%E3%81%AE%E6%9C%A8%E4%B8%8B%E3%81%AE%E6%95%A3%E6%AD%A9%EF%BC%88%E6%AD%A6%E5%BA%AB%E5%B7%9D%E4%B8%8A%E6%B5%81%EF%BC%89_DSCF0228%E2%98%86.JPG",
       "image_urls": [
-        "local:vfx:b2_k13_02_walking_comfortable_shoes.mp4",
-        "local:vfx:b2_k13_03_declining_polite_smile.mp4"
+        "https://commons.wikimedia.org/wiki/File:Walk_under_the_cherry_tree_Muko-River_%E3%82%B5%E3%82%AF%E3%83%A9%E3%81%AE%E6%9C%A8%E4%B8%8B%E3%81%AE%E6%95%A3%E6%AD%A9%EF%BC%88%E6%AD%A6%E5%BA%AB%E5%B7%9D%E4%B8%8A%E6%B5%81%EF%BC%89_DSCF0228%E2%98%86.JPG",
+        "https://commons.wikimedia.org/wiki/File:Breakfast_at_Tamahan_Ryokan,_Kyoto.jpg",
+        "https://commons.wikimedia.org/wiki/File:Kare-sansui_zen_garden,_Ry%C5%8Dan-ji,_Kyoto_20190416_1.jpg"
       ]
     },
     {
-      "label": "ニュース",
+      "label": "過去への後悔",
       "headline": "",
       "lines": [
+        "機嫌を取らないと続かない関係は、人生の後半にはもう持たなくていい重たい荷物です。",
         "3つ目は、もう変えられない若い頃の選択を「あの時こうしていれば」と悔やみ続けること。",
-        "そして4つ目は、将来の不安ばかり考えて、今の自分の睡眠や食事、履きやすい靴までケチってしまうことです。",
-        "今日の自分の体をいたわるお金と時間は、贅沢ではなく一番確実な未来への投資になります。"
+        "過去の正解探しをやめた瞬間から、今日という一日の景色が静かに澄み渡ります。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [],
-      "cut": "",
+      "cut": "fade",
       "why": "",
       "era": "",
       "quotes": [],
@@ -140,24 +205,25 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:b2_k13_04_notebook_letting_go_past.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:IMG_%E6%89%8B%E5%B8%B3.jpg",
       "image_urls": [
-        "local:vfx:b2_k13_04_notebook_letting_go_past.mp4",
-        "local:vfx:b2_k13_05_warm_meal_wooden_table.mp4"
+        "https://commons.wikimedia.org/wiki/File:IMG_%E6%89%8B%E5%B8%B3.jpg",
+        "https://commons.wikimedia.org/wiki/File:2024_Japanese_Garden_-_Showa_Kinen_Park_(2).jpg",
+        "https://commons.wikimedia.org/wiki/File:Engawa2.jpg"
       ]
     },
     {
-      "label": "ニュース",
+      "label": "今の体をいたわる",
       "headline": "",
       "lines": [
-        "最後の5つ目は、「幸せとは何か特別なことが起きる日だ」という思い込み。",
-        "朝目が覚めてどこも痛くなく、窓を開けて温かいお茶を飲める。何事も起きない静かな一日こそ、人生の最高のご褒美なのです。"
+        "4つ目は、将来の不安ばかり考えて、今の睡眠や食事、履きやすい靴までケチってしまうこと。",
+        "今日の自分の体をいたわるお金と時間は、贅沢ではなく10年後の自分を守る一番確実な投資です。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [],
-      "cut": "",
+      "cut": "fade",
       "why": "",
       "era": "",
       "quotes": [],
@@ -165,9 +231,37 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:b2_k13_06_sunlight_park_bench_smile.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Park_na_%C5%9Aroduli,_Sosnowiec,_Jesie%C5%84_2021.jpg",
       "image_urls": [
-        "local:vfx:b2_k13_06_sunlight_park_bench_smile.mp4"
+        "https://commons.wikimedia.org/wiki/File:Park_na_%C5%9Aroduli,_Sosnowiec,_Jesie%C5%84_2021.jpg",
+        "https://commons.wikimedia.org/wiki/File:Beginning_to_eat,okuisome,katori-city,japan.JPG"
+      ]
+    },
+    {
+      "label": "何もない朝の幸せ",
+      "headline": "",
+      "lines": [
+        "最後の5つ目は、「幸せとは何か特別なイベントが起きる日だ」という思い込み。",
+        "朝目が覚めてどこも痛くなく、窓を開けて温かいお茶をゆっくり飲めること。",
+        "何事も起きない静かな一日こそ、大人になった私たちへの最高のご褒美なのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Household-kyusu-feb5-2015.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Household-kyusu-feb5-2015.jpg",
+        "https://commons.wikimedia.org/wiki/File:Small_cup_of_green_tea.jpg",
+        "https://commons.wikimedia.org/wiki/File:150504_Ritsurin_Park_Takamatsu_Kagawa_pref_Japan01s3.jpg"
       ]
     }
   ]

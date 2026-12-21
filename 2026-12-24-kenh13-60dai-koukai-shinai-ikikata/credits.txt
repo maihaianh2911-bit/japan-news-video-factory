@@ -1,12 +1,20 @@
 写真 / Ảnh
-- b2_k13_01_morning_veranda_tea.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k13_01_morning_veranda_tea.mp4
-- b2_k13_02_walking_comfortable_shoes.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k13_02_walking_comfortable_shoes.mp4
-- b2_k13_03_declining_polite_smile.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k13_03_declining_polite_smile.mp4
-- b2_k13_04_notebook_letting_go_past.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k13_04_notebook_letting_go_past.mp4
-- b2_k13_05_warm_meal_wooden_table.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k13_05_warm_meal_wooden_table.mp4
-- b2_k13_06_sunlight_park_bench_smile.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k13_06_sunlight_park_bench_smile.mp4
+- Togetsukyo - kyoto - March 16 2020.webm — Nesnad, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Togetsukyo_-_kyoto_-_March_16_2020.webm
+- Ishibe shukubanosato13s3200.jpg — 663highland, CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — https://commons.wikimedia.org/wiki/File:Ishibe_shukubanosato13s3200.jpg
+- 250505 Korakuen Okayama Japan06s3.jpg — 663highland, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:250505_Korakuen_Okayama_Japan06s3.jpg
+- Walk under the cherry tree Muko-River サクラの木下の散歩（武庫川上流） DSCF0228☆.JPG — 松岡明芳, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Walk_under_the_cherry_tree_Muko-River_%E3%82%B5%E3%82%AF%E3%83%A9%E3%81%AE%E6%9C%A8%E4%B8%8B%E3%81%AE%E6%95%A3%E6%AD%A9%EF%BC%88%E6%AD%A6%E5%BA%AB%E5%B7%9D%E4%B8%8A%E6%B5%81%EF%BC%89_DSCF0228%E2%98%86.JPG
+- Breakfast at Tamahan Ryokan, Kyoto.jpg — MichaelMaggs, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Breakfast_at_Tamahan_Ryokan,_Kyoto.jpg
+- Kare-sansui zen garden, Ryōan-ji, Kyoto 20190416 1.jpg — DXR, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Kare-sansui_zen_garden,_Ry%C5%8Dan-ji,_Kyoto_20190416_1.jpg
+- IMG 手帳.jpg — Taiga.sato, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:IMG_%E6%89%8B%E5%B8%B3.jpg
+- 2024 Japanese Garden - Showa Kinen Park (2).jpg — Kakidai, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:2024_Japanese_Garden_-_Showa_Kinen_Park_(2).jpg
+- Engawa2.jpg — Ocdp, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Engawa2.jpg
+- Park na Środuli, Sosnowiec, Jesień 2021.jpg — Krzysztof Popławski, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Park_na_%C5%9Aroduli,_Sosnowiec,_Jesie%C5%84_2021.jpg
+- Beginning to eat,okuisome,katori-city,japan.JPG — katorisi, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:Beginning_to_eat,okuisome,katori-city,japan.JPG
+- Household-kyusu-feb5-2015.jpg — Nesnad, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:Household-kyusu-feb5-2015.jpg
+- Small cup of green tea.jpg — Robert Donovan from Franklin, TN, USA, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — https://commons.wikimedia.org/wiki/File:Small_cup_of_green_tea.jpg
+- 150504 Ritsurin Park Takamatsu Kagawa pref Japan01s3.jpg — 663highland, CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — https://commons.wikimedia.org/wiki/File:150504_Ritsurin_Park_Takamatsu_Kagawa_pref_Japan01s3.jpg
 
 音楽 / Nhạc nền
-- bach-prelude-c-warm — Local, CC0 — local:music:1
+- owner-flute-1-long.mp3 — 提供音源, CC BY / Public Domain — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/owner-flute-1-long.mp3
 
 VOICEVOX:青山龍星

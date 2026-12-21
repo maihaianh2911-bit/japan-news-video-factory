@@ -1,10 +1,17 @@
 写真 / Ảnh
+- zu_k14_460in_1out.jpg — 国土交通省 近畿地方整備局 琵琶湖河川事務所の流域データを基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh14-biwako-kyoto-sosui-naze/zu_k14_460in_1out.jpg
+- Setagawa（Yodogawa） Karahashi.jpg — Bakkai, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:Setagawa%EF%BC%88Yodogawa%EF%BC%89_Karahashi.jpg
+- Uji River and Train.jpg — Mrbeastmodeallday, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Uji_River_and_Train.jpg
 - Yodogawa 1.jpg — Hyougushi's photos, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — https://commons.wikimedia.org/wiki/File:Yodogawa_1.jpg
-- Lake Biwa Canal Cruise.jpg — Aw1805, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Lake_Biwa_Canal_Cruise.jpg
-- Nanzenji Fukuchicho, Sakyo Ward, Kyoto, Kyoto Prefecture 606-8435, Japan - panoramio (12).jpg — Fumihiko Ueno, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:Nanzenji_Fukuchicho,_Sakyo_Ward,_Kyoto,_Kyoto_Prefecture_606-8435,_Japan_-_panoramio_(12).jpg
+- Yamasina Lake Biwa Canal and Cherry Blossom Viewing (5).JPG — Shigeru-a24, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Yamasina_Lake_Biwa_Canal_and_Cherry_Blossom_Viewing_(5).JPG
+- zu_k14_biwako_sosui.jpg — 京都市上下水道局「琵琶湖疏水」歴史・高低差資料を基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh14-biwako-kyoto-sosui-naze/zu_k14_biwako_sosui.jpg
+- Keage Power Station - IMG 5702.JPG — Daderot, Public domain — https://commons.wikimedia.org/wiki/File:Keage_Power_Station_-_IMG_5702.JPG
+- 251213 Nanzen-ji Suirokaku Kyoto Japan01s3.jpg — 663highland, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:251213_Nanzen-ji_Suirokaku_Kyoto_Japan01s3.jpg
+- Seta river dam Shiga,JAPAN.jpg — Si-take. at Japanese Wikipedia, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Seta_river_dam_Shiga,JAPAN.jpg
+- Setagawa weir 2.jpg — 運動会プロテインパワー, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Setagawa_weir_2.jpg
 - Top view of Lake Biwa.jpg — Lonely Planet Japan, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Top_view_of_Lake_Biwa.jpg
 
 音楽 / Nhạc nền
-- bach-prelude-c-warm — Local, CC0 — local:music:1
+- bach-prelude-c-warm.mp3 — J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain), CC BY / Public Domain — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/bach-prelude-c-warm.mp3
 
 VOICEVOX:青山龍星

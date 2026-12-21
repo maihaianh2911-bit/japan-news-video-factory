@@ -1,12 +1,21 @@
 写真 / Ảnh
-- b2_k11_01_window_bleed_hole_macro.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k11_01_window_bleed_hole_macro.mp4
+- Aerial view of clouds from airplane window (V21).webm — Gkm563, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Aerial_view_of_clouds_from_airplane_window_(V21).webm
 - ANA Boeing 787-8 JA801A window.jpg — Spaceaero2, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:ANA_Boeing_787-8_JA801A_window.jpg
-- b2_k11_02_three_pane_pressure_3d.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k11_02_three_pane_pressure_3d.mp4
-- b2_k11_03_frost_clear_cabin_view.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k11_03_frost_clear_cabin_view.mp4
+- Boeing 737 view 1.jpg — Gerald Waldo Luis, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Boeing_737_view_1.jpg
+- zu_k11_3pane_bleedhole.mp4 — 航空機客室窓の構造工学（3層アクリルパネルとブリードホール）を基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh11-hikouki-mado-chiisana-ana/zu_k11_3pane_bleedhole.mp4
+- Aerial view of clouds and airplane wingtip (V15).webm — Gkm563, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Aerial_view_of_clouds_and_airplane_wingtip_(V15).webm
+- ANA Boeing 787-8 Dreamliner cabin LED show.jpg — ANA_Boeing_787-8_Dreamliner_cabin_panorama.jpg: Masakazu Matsumoto from Nagoya, Japan derivative work: Altair78 (talk), CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — https://commons.wikimedia.org/wiki/File:ANA_Boeing_787-8_Dreamliner_cabin_LED_show.jpg
+- Cumulus Clouds - Aerial View - Haryana-Punjab 2016-08-04 5826.webm — Biswarup Ganguly, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:Cumulus_Clouds_-_Aerial_View_-_Haryana-Punjab_2016-08-04_5826.webm
 - All Nippon Airways, Boeing 787-8 JA828A NRT (23661189691).jpg — Masakatsu Ukon, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — https://commons.wikimedia.org/wiki/File:All_Nippon_Airways,_Boeing_787-8_JA828A_NRT_(23661189691).jpg
-- b2_k11_04_rounded_vs_square_window.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k11_04_rounded_vs_square_window.mp4
+- Landing on Runway A at Tokyo International Airport.webm — Project Kei, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Landing_on_Runway_A_at_Tokyo_International_Airport.webm
+- Top of Atmosphere.jpg — NASA Earth Observatory, Public domain — https://commons.wikimedia.org/wiki/File:Top_of_Atmosphere.jpg
+- Cumulus Clouds - Aerial View - Haryana-Punjab 2016-08-04 5826.webm — Biswarup Ganguly, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:Cumulus_Clouds_-_Aerial_View_-_Haryana-Punjab_2016-08-04_5826.webm
+- Landing on Runway A at Tokyo International Airport.webm — Project Kei, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Landing_on_Runway_A_at_Tokyo_International_Airport.webm
+- zu_k11_round_vs_square.mp4 — 航空構造力学（角部の応力集中と丸窓設計）を基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh11-hikouki-mado-chiisana-ana/zu_k11_round_vs_square.mp4
+- Comet 1 G-ALYP - wreckage recovered png.png — Wikimedia Commons, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:Comet_1_G-ALYP_-_wreckage_recovered_png.png
+- Boeing777 Itami-airport01.jpg — Miya.m, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:Boeing777_Itami-airport01.jpg
 
 音楽 / Nhạc nền
-- kagaku-scifi-tension — Local, CC0 — local:music:1
+- bach-prelude-c-warm.mp3 — J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain), CC BY / Public Domain — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/bach-prelude-c-warm.mp3
 
 VOICEVOX:青山龍星

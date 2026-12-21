@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 58.76,
+  "duration_seconds": 78.02,
   "release": {
     "url": "",
     "published": "2026-12-24",
@@ -8,6 +8,30 @@
     "title": "日本一巨大な「琵琶湖」は滋賀県にあるのに…なぜ水を一番多く飲んでいるのは京都や大阪なのか？地図が語る1450万人の命の水路"
   },
   "photos": [
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh14-biwako-kyoto-sosui-naze/zu_k14_460in_1out.jpg",
+      "title": "zu_k14_460in_1out.jpg",
+      "creator": "国土交通省 近畿地方整備局 琵琶湖河川事務所の流域データを基にコードで描画",
+      "license": "オリジナル図解",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Setagawa%EF%BC%88Yodogawa%EF%BC%89_Karahashi.jpg",
+      "title": "Setagawa（Yodogawa） Karahashi.jpg",
+      "creator": "Bakkai",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Uji_River_and_Train.jpg",
+      "title": "Uji River and Train.jpg",
+      "creator": "Mrbeastmodeallday",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
     {
       "page": "https://commons.wikimedia.org/wiki/File:Yodogawa_1.jpg",
       "title": "Yodogawa 1.jpg",
@@ -17,19 +41,51 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Lake_Biwa_Canal_Cruise.jpg",
-      "title": "Lake Biwa Canal Cruise.jpg",
-      "creator": "Aw1805",
+      "page": "https://commons.wikimedia.org/wiki/File:Yamasina_Lake_Biwa_Canal_and_Cherry_Blossom_Viewing_(5).JPG",
+      "title": "Yamasina Lake Biwa Canal and Cherry Blossom Viewing (5).JPG",
+      "creator": "Shigeru-a24",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh14-biwako-kyoto-sosui-naze/zu_k14_biwako_sosui.jpg",
+      "title": "zu_k14_biwako_sosui.jpg",
+      "creator": "京都市上下水道局「琵琶湖疏水」歴史・高低差資料を基にコードで描画",
+      "license": "オリジナル図解",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Keage_Power_Station_-_IMG_5702.JPG",
+      "title": "Keage Power Station - IMG 5702.JPG",
+      "creator": "Daderot",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:251213_Nanzen-ji_Suirokaku_Kyoto_Japan01s3.jpg",
+      "title": "251213 Nanzen-ji Suirokaku Kyoto Japan01s3.jpg",
+      "creator": "663highland",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Nanzenji_Fukuchicho,_Sakyo_Ward,_Kyoto,_Kyoto_Prefecture_606-8435,_Japan_-_panoramio_(12).jpg",
-      "title": "Nanzenji Fukuchicho, Sakyo Ward, Kyoto, Kyoto Prefecture 606-8435, Japan - panoramio (12).jpg",
-      "creator": "Fumihiko Ueno",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Seta_river_dam_Shiga,JAPAN.jpg",
+      "title": "Seta river dam Shiga,JAPAN.jpg",
+      "creator": "Si-take. at Japanese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Setagawa_weir_2.jpg",
+      "title": "Setagawa weir 2.jpg",
+      "creator": "運動会プロテインパワー",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -43,23 +99,23 @@
   ],
   "voice_credit": "VOICEVOX:青山龍星",
   "music": {
-    "title": "bach-prelude-c-warm",
-    "page": "local:music:1",
-    "creator": "Local",
-    "license": "CC0"
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/bach-prelude-c-warm.mp3",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": "CC BY / Public Domain"
   },
   "scenes": [
     {
-      "label": "1450万人を潤す巨大水瓶",
+      "label": "0秒フック",
       "headline": "",
       "lines": [
-        "滋賀県の面積の「6分の1」を占める日本最大の湖、琵琶湖。実はこの水を一番多く飲んでいるのは京都と大阪の人たちです。"
+        "滋賀県の面積の6分の1を占める日本最大の琵琶湖。実はこの水を一番飲んでいるのは京都と大阪です。"
       ],
       "visual": "document",
       "value": "",
       "evidence": "",
       "say": [
-        "滋賀県の面積の「ろくぶんのいち」を占める日本最大の湖、びわこ。実はこの水をいちばん多く飲んでいるのは京都と大阪の人たちです。"
+        "しがけんのめんせきのろくぶんのいちをしめるにほんさいだいのびわこ。じつはこのみずをいちばんのんでいるのはきょうととおおさかです。"
       ],
       "cut": "",
       "why": "",
@@ -73,20 +129,18 @@
       "image_urls": []
     },
     {
-      "label": "出口がたった1本だけの奇跡",
-      "headline": "460本の川が注ぐのに自然の出口は瀬田川の1本だけ",
+      "label": "460本と出口1本",
+      "headline": "周囲の山から集まる水と唯一の自然河川",
       "lines": [
-        "地図で周囲の山を見ると、琵琶湖には460本以上もの川が流れ込んでいます。",
-        "ところが湖から外へ流れ出る自然の川は、南端の「瀬田川」たった1本しかありません。",
-        "この1本の川が京都で宇治川、大阪で淀川と名前を変え、1450万人の水道と産業を支えているのです。"
+        "周囲を山に囲まれた琵琶湖には、大小460本以上もの川が四方から流れ込んでいます。",
+        "ところが湖から外へ流れ出る自然の川は、南端の「瀬田川」たった1本しかありません。"
       ],
       "visual": "photo",
-      "value": "出口の川は「たった1本」",
+      "value": "460本流入・出口は1本",
       "evidence": "",
       "say": [
-        "地図で周囲の山を見ると、びわこにはよんひゃくろくじっぽんいじょうもの川が流れ込んでいます。",
-        "ところが湖から外へ流れ出る自然の川は、南端の「瀬田川」たった1本しかありません。",
-        "このいっぽんの川が京都でうじがわ、大阪でよどがわと名前を変え、いっせんよんひゃくごじゅうまんにんの水道と産業を支えているのです。"
+        "しゅういをやまにかこまれたびわこには、だいしょうよんひゃくろくじっぽんいじょうものかわがしほうからながれこんでいます。",
+        "ところが湖から外へ流れ出る自然の川は、南端の「瀬田川」たった1本しかありません。"
       ],
       "cut": "",
       "why": "",
@@ -96,26 +150,53 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Yodogawa_1.jpg",
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh14-biwako-kyoto-sosui-naze/zu_k14_460in_1out.jpg",
       "image_urls": [
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh14-biwako-kyoto-sosui-naze/zu_k14_460in_1out.jpg",
+        "https://commons.wikimedia.org/wiki/File:Setagawa%EF%BC%88Yodogawa%EF%BC%89_Karahashi.jpg"
+      ]
+    },
+    {
+      "label": "3つの名前と1450万人",
+      "headline": "名前を変えながら関西1450万人の蛇口へ",
+      "lines": [
+        "このたった1本の川が、京都に入ると「宇治川」、大阪に入ると「淀川」へと名前を変えます。",
+        "そして下流に暮らす近畿1450万人の水道水と、巨大な工場地帯の命を丸ごと支えているのです。"
+      ],
+      "visual": "photo",
+      "value": "瀬田川→宇治川→淀川",
+      "evidence": "",
+      "say": [
+        "このたったいっぽんのかわが、きょうとにはいるとうじがわ、おおさかにはいるとよどがわへとなまえをかえます。",
+        "そしてかりゅうにくらすきんきいっせんよんひゃくごじゅうまんにんのすいどうすいと、きょだいなこうじょうちたいのいのちをまるごとささえているのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Uji_River_and_Train.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Uji_River_and_Train.jpg",
         "https://commons.wikimedia.org/wiki/File:Yodogawa_1.jpg"
       ]
     },
     {
-      "label": "山をくり抜いた琵琶湖疏水",
-      "headline": "東京遷都で衰退した京都を救った明治の大トンネル水路",
+      "label": "明治の琵琶湖疏水",
+      "headline": "東京遷都で衰退した京都を救った人工水路",
       "lines": [
-        "さらに明治時代、都が東京へ移って元気を失った京都は、山をくり抜いて琵琶湖から直接水を引く大工事に挑みました。",
-        "こうして生まれた「琵琶湖疏水」は日本初の事業用水力発電を生み出し、京都の街に路面電車を走らせました。",
-        "南禅寺の有名な赤レンガのアーチの上も、実は今も現役で琵琶湖の水が流れています。"
+        "さらにもう一本、京都へ直接水を運んでいるのが明治時代に造られた人工水路「琵琶湖疏水」です。",
+        "都が東京へ移って衰退した京都を救うため、当時の人々は険しい山を手掘りのトンネルで貫きました。"
       ],
       "visual": "photo",
       "value": "山を貫く「琵琶湖疏水」",
       "evidence": "",
       "say": [
-        "さらに明治時代、みやこが東京へ移って元気を失った京都は、山をくり抜いてびわこから直接水を引く大工事に挑みました。",
-        "こうして生まれた「びわこそすい」は日本初の事業用すいりょくはつでんを生み出し、京都の街に路面電車を走らせました。",
-        "なんぜんじの有名な赤レンガのアーチの上も、実は今も現役でびわこの水が流れています。"
+        "さらにもういっぽん、きょうとへちょくせつみずをはこんでいるのがめいじじだいにつくられたじんこうすいろ、びわこそすいです。",
+        "都が東京へ移って衰退した京都を救うため、当時の人々は険しい山を手掘りのトンネルで貫きました。"
       ],
       "cut": "",
       "why": "",
@@ -125,18 +206,71 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Lake_Biwa_Canal_Cruise.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Yamasina_Lake_Biwa_Canal_and_Cherry_Blossom_Viewing_(5).JPG",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Lake_Biwa_Canal_Cruise.jpg",
-        "https://commons.wikimedia.org/wiki/File:Nanzenji_Fukuchicho,_Sakyo_Ward,_Kyoto,_Kyoto_Prefecture_606-8435,_Japan_-_panoramio_(12).jpg"
+        "https://commons.wikimedia.org/wiki/File:Yamasina_Lake_Biwa_Canal_and_Cherry_Blossom_Viewing_(5).JPG",
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh14-biwako-kyoto-sosui-naze/zu_k14_biwako_sosui.jpg"
       ]
     },
     {
-      "label": "関西最強のジョークと真実",
-      "headline": "「琵琶湖の水、止めたろか！」が冗談にならない地理の真実",
+      "label": "発電と南禅寺水路閣",
+      "headline": "京都に路面電車を走らせた赤レンガの水道橋",
+      "lines": [
+        "この水の勢いで日本初の事業用水力発電が生まれ、京都の街に日本最初の路面電車が走り出しました。",
+        "観光名所として有名な南禅寺の赤レンガのアーチの上も、実は今も現役で琵琶湖の水が流れています。"
+      ],
+      "visual": "photo",
+      "value": "日本初の水力発電と水路閣",
+      "evidence": "",
+      "say": [
+        "この水の勢いで日本初の事業用水力発電が生まれ、京都の街に日本最初の路面電車が走り出しました。",
+        "かんこうめいしょとしてゆうめいななんぜんじのあかれんがのあーちのうえも、じつはいまもげんえきでびわこのみずがながれています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Keage_Power_Station_-_IMG_5702.JPG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Keage_Power_Station_-_IMG_5702.JPG",
+        "https://commons.wikimedia.org/wiki/File:251213_Nanzen-ji_Suirokaku_Kyoto_Japan01s3.jpg"
+      ]
+    },
+    {
+      "label": "瀬田川洗堰",
+      "headline": "洪水も渇水も防ぐ関西最大のコントロール弁",
+      "lines": [
+        "出口の大津市には「瀬田川洗堰」という巨大な水門があり、大阪や京都へ流す水の量を毎日調整しています。",
+        "大雨の日は閉めて下流の洪水を防ぎ、晴れた日は開いて都市の水不足を救う巨大なバルブです。"
+      ],
+      "visual": "photo",
+      "value": "流量を操る「瀬田川洗堰」",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Seta_river_dam_Shiga,JAPAN.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Seta_river_dam_Shiga,JAPAN.jpg",
+        "https://commons.wikimedia.org/wiki/File:Setagawa_weir_2.jpg"
+      ]
+    },
+    {
+      "label": "最強ジョークの真実",
+      "headline": "「琵琶湖の水、止めたろか！」が成立する地形",
       "lines": [
         "だからこそ関西では、滋賀県民の「琵琶湖の水、止めたろか！」という定番ジョークに誰も逆らえません。",
-        "冗談に聞こえて、地図の上では関西1450万人の命の蛇口を本当に滋賀県が握っているからです。"
+        "笑い話に聞こえて、地図の上では関西1450万人の命の蛇口を本当に滋賀県が握っているのです。"
       ],
       "visual": "photo",
       "value": "関西の蛇口＝滋賀県",

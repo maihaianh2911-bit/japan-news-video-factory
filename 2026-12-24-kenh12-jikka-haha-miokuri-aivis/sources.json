@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 87.96,
+  "duration_seconds": 77.67,
   "release": {
     "url": "",
     "published": "2026-12-24",
@@ -9,101 +9,155 @@
   },
   "photos": [
     {
-      "page": "local:vfx:b2_k12_01_mother_waving_alley.mp4",
-      "title": "b2_k12_01_mother_waving_alley.mp4",
-      "creator": "Cinema v3.1",
+      "page": "https://commons.wikimedia.org/wiki/File:Memphis_in_Front_of_Me,_Arkansas_in_Back_of_Me.jpg",
+      "title": "Memphis in Front of Me, Arkansas in Back of Me.jpg",
+      "creator": "Gary Bridgman",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:4K_Tokyo_Night_Riding_Highway_Tour_in_Asakusa_-_Motorcycle_%26_Walking_Travel_in_Japan.webm",
+      "title": "4K Tokyo Night Riding Highway Tour in Asakusa - Motorcycle & Walking Travel in Japan.webm",
+      "creator": "Japan Travel Rec",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Old_komoro-honjin-omoya02s3872.jpg",
+      "title": "Old komoro-honjin-omoya02s3872.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Small_cup_of_green_tea.jpg",
+      "title": "Small cup of green tea.jpg",
+      "creator": "Robert Donovan from Franklin, TN, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nissan_Note_e-Power_Boot.jpg",
+      "title": "Nissan Note e-Power Boot.jpg",
+      "creator": "TTTNIS",
       "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hinohikari_hulled.jpg",
+      "title": "Hinohikari hulled.jpg",
+      "creator": "No machine-readable author provided. Green assumed (based on copyright claims).",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Arctium1.jpg",
+      "title": "Arctium1.jpg",
+      "creator": "Michel Chauvet",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nishime.JPG",
+      "title": "Nishime.JPG",
+      "creator": "Ow00wo",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Chikuzen-ni.jpg",
+      "title": "Chikuzen-ni.jpg",
+      "creator": "pelican",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Chabudai_2024-12-22.jpg",
+      "title": "Chabudai 2024-12-22.jpg",
+      "creator": "Asanagi",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:2020-09-19_Gobancho,Nagata_%E5%85%B5%E5%BA%AB%E7%9C%8C%E7%A5%9E%E6%88%B8%E5%B8%82%E9%95%B7%E7%94%B0%E5%8C%BA%E4%BA%94%E7%95%AA%E7%94%BA-%E5%85%AD%E7%95%AA%E7%94%BA_DSCF0797.jpg",
+      "title": "2020-09-19 Gobancho,Nagata 兵庫県神戸市長田区五番町-六番町 DSCF0797.jpg",
+      "creator": "松岡明芳",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Rear-view_mirror.jpg",
+      "title": "Rear-view mirror.jpg",
+      "creator": "No machine-readable author provided. Dcoetzee assumed (based on copyright claims).",
+      "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:b2_k12_02_mother_refusing_envelope.mp4",
-      "title": "b2_k12_02_mother_refusing_envelope.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:140321_Shimabara_Bay_Shimabara_Nagasaki_pref_Japan03o.JPG",
+      "title": "140321 Shimabara Bay Shimabara Nagasaki pref Japan03o.JPG",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Genkan-M9778.jpg",
+      "title": "Genkan-M9778.jpg",
+      "creator": "Fg2",
+      "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:b2_k12_03_packing_car_trunk_rice.mp4",
-      "title": "b2_k12_03_packing_car_trunk_rice.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Cars_driving_at_night.webm",
+      "title": "Cars driving at night.webm",
+      "creator": "https://www.youtube.com/user/Editor",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:b2_k12_04_mother_smiling_window.mp4",
-      "title": "b2_k12_04_mother_smiling_window.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:4K_Tokyo_Night_Riding_Highway_Tour_in_Asakusa_-_Motorcycle_%26_Walking_Travel_in_Japan.webm",
+      "title": "4K Tokyo Night Riding Highway Tour in Asakusa - Motorcycle & Walking Travel in Japan.webm",
+      "creator": "Japan Travel Rec",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:b2_k12_05_rearview_mirror_small_figure.mp4",
-      "title": "b2_k12_05_rearview_mirror_small_figure.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:b2_k12_06_quiet_empty_genkan.mp4",
-      "title": "b2_k12_06_quiet_empty_genkan.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:b2_k12_07_evening_phone_call_warm.mp4",
-      "title": "b2_k12_07_evening_phone_call_warm.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:2nd_generation_Suzuki_Wagon_R_interior.jpg",
+      "title": "2nd generation Suzuki Wagon R interior.jpg",
+      "creator": "TTTNIS",
+      "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     }
   ],
   "voice_credit": "AivisSpeech:まお",
   "music": {
-    "title": "bach-prelude-c-warm",
-    "page": "local:music:1",
-    "creator": "Local",
-    "license": "CC0"
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/bach-prelude-c-warm.mp3",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": "CC BY / Public Domain"
   },
   "scenes": [
     {
-      "label": "ニュース",
+      "label": "帰り際のミラー",
       "headline": "",
       "lines": [
-        "実家から帰る日の夕方、バックミラーに映る母の姿がどんどん小さくなる瞬間、胸が苦しくなりませんか。"
-      ],
-      "visual": "photo",
-      "value": "",
-      "evidence": "",
-      "say": [],
-      "cut": "",
-      "why": "",
-      "era": "",
-      "quotes": [
-        0
-      ],
-      "speaker": "",
-      "points": [],
-      "sounds": [],
-      "posts": [],
-      "image_url": "local:vfx:b2_k12_01_mother_waving_alley.mp4",
-      "image_urls": [
-        "local:vfx:b2_k12_01_mother_waving_alley.mp4"
-      ]
-    },
-    {
-      "label": "ニュース",
-      "headline": "",
-      "lines": [
-        "手土産や少しのお金を渡そうとすると、母はいつも困ったように手を振ってこう言います。",
-        "「いいのよ、私たちのことは気にしないで自分のために使いなさい」"
+        "実家から帰る日の夕方、ミラーに映る母の姿に胸が苦しくなりませんか。"
       ],
       "visual": "photo",
       "value": "",
@@ -117,23 +171,25 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:b2_k12_02_mother_refusing_envelope.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Memphis_in_Front_of_Me,_Arkansas_in_Back_of_Me.jpg",
       "image_urls": [
-        "local:vfx:b2_k12_02_mother_refusing_envelope.mp4"
+        "https://commons.wikimedia.org/wiki/File:Memphis_in_Front_of_Me,_Arkansas_in_Back_of_Me.jpg",
+        "https://commons.wikimedia.org/wiki/File:4K_Tokyo_Night_Riding_Highway_Tour_in_Asakusa_-_Motorcycle_%26_Walking_Travel_in_Japan.webm"
       ]
     },
     {
-      "label": "ニュース",
+      "label": "受け取らない封筒",
       "headline": "",
       "lines": [
-        "それなのに帰る時間になると、お米や庭の野菜、朝から煮てくれた惣菜までトランクが閉まらないほど持たせてくれる。",
-        "買い置きのティッシュやお菓子まで袋に入れながら、母はいつも明るい声で笑います。"
+        "少しのお金を渡そうとすると、母は困った顔で手を振ります。",
+        "「私たちのことはいいから、自分のために使いなさい」",
+        "いつも受け取る以上のものを、こちらへ返そうとするのです。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [],
-      "cut": "",
+      "cut": "fade",
       "why": "",
       "era": "",
       "quotes": [],
@@ -141,23 +197,25 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:b2_k12_03_packing_car_trunk_rice.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Old_komoro-honjin-omoya02s3872.jpg",
       "image_urls": [
-        "local:vfx:b2_k12_03_packing_car_trunk_rice.mp4"
+        "https://commons.wikimedia.org/wiki/File:Old_komoro-honjin-omoya02s3872.jpg",
+        "https://commons.wikimedia.org/wiki/File:Small_cup_of_green_tea.jpg"
       ]
     },
     {
-      "label": "ニュース",
+      "label": "トランク一杯の愛",
       "headline": "",
       "lines": [
-        "「ひとりの方が気楽でいいわよ。忙しいんだから無理して帰らなくていいからね」",
-        "その言葉を聞くと、本当に元気そうでよかったと安心したふりをしてしまいます。"
+        "帰る時間になると、お米や野菜をトランク一杯に詰めてくれる。",
+        "朝から台所に立って、好きな煮物までタッパーに持たせてくれます。",
+        "買い置きのティッシュやお菓子まで袋に入れながら、母は笑います。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [],
-      "cut": "",
+      "cut": "fade",
       "why": "",
       "era": "",
       "quotes": [],
@@ -165,24 +223,27 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:b2_k12_04_mother_smiling_window.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Nissan_Note_e-Power_Boot.jpg",
       "image_urls": [
-        "local:vfx:b2_k12_04_mother_smiling_window.mp4"
+        "https://commons.wikimedia.org/wiki/File:Nissan_Note_e-Power_Boot.jpg",
+        "https://commons.wikimedia.org/wiki/File:Hinohikari_hulled.jpg",
+        "https://commons.wikimedia.org/wiki/File:Arctium1.jpg",
+        "https://commons.wikimedia.org/wiki/File:Nishime.JPG"
       ]
     },
     {
-      "label": "ニュース",
+      "label": "母の強がり",
       "headline": "",
       "lines": [
-        "けれど車が動き出してミラーを見ると、母は玄関へ戻らず、夕暮れの路地に立ったままいつまでも手を振っている。",
-        "車が角を曲がって完全に見えなくなる最後の1秒まで、少し丸くなった背中で見送り続けているのです。",
-        "にぎやかだった声が消え、急に広くて静かになった家へひとり戻る母の背中を、私たちは見ることができません。"
+        "「ひとりの方が気楽よ。忙しいなら無理して帰らなくていいからね」",
+        "その言葉に甘えて、本当に元気そうでよかったと安心したふりをする。",
+        "次に帰れるのは、また半年も先かもしれないのに。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [],
-      "cut": "",
+      "cut": "fade",
       "why": "",
       "era": "",
       "quotes": [],
@@ -190,24 +251,26 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:b2_k12_05_rearview_mirror_small_figure.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Chikuzen-ni.jpg",
       "image_urls": [
-        "local:vfx:b2_k12_05_rearview_mirror_small_figure.mp4",
-        "local:vfx:b2_k12_06_quiet_empty_genkan.mp4"
+        "https://commons.wikimedia.org/wiki/File:Chikuzen-ni.jpg",
+        "https://commons.wikimedia.org/wiki/File:Chabudai_2024-12-22.jpg"
       ]
     },
     {
-      "label": "ニュース",
+      "label": "路地に立つ背中",
       "headline": "",
       "lines": [
-        "「無理して来なくていい」は、寂しくないからではなく、忙しい我が子に負担をかけたくない親の精一杯の強がり。",
-        "今夜家に着いたら「無事着いたよ」の一行だけでなく、1分だけでも声を聞かせてあげてくださいね。"
+        "けれど車が動き出すと、母は夕暮れの路地でずっと手を振っている。",
+        "車が角を曲がって見えなくなる最後の1秒まで、立ち続けています。",
+        "にぎやかな声が消えたあと、急に広くて静かになった家。",
+        "そこへひとり戻る母の背中を、私たちは見ることができません。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [],
-      "cut": "",
+      "cut": "hard",
       "why": "",
       "era": "",
       "quotes": [],
@@ -215,9 +278,39 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:b2_k12_07_evening_phone_call_warm.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:2020-09-19_Gobancho,Nagata_%E5%85%B5%E5%BA%AB%E7%9C%8C%E7%A5%9E%E6%88%B8%E5%B8%82%E9%95%B7%E7%94%B0%E5%8C%BA%E4%BA%94%E7%95%AA%E7%94%BA-%E5%85%AD%E7%95%AA%E7%94%BA_DSCF0797.jpg",
       "image_urls": [
-        "local:vfx:b2_k12_07_evening_phone_call_warm.mp4"
+        "https://commons.wikimedia.org/wiki/File:2020-09-19_Gobancho,Nagata_%E5%85%B5%E5%BA%AB%E7%9C%8C%E7%A5%9E%E6%88%B8%E5%B8%82%E9%95%B7%E7%94%B0%E5%8C%BA%E4%BA%94%E7%95%AA%E7%94%BA-%E5%85%AD%E7%95%AA%E7%94%BA_DSCF0797.jpg",
+        "https://commons.wikimedia.org/wiki/File:Rear-view_mirror.jpg",
+        "https://commons.wikimedia.org/wiki/File:140321_Shimabara_Bay_Shimabara_Nagasaki_pref_Japan03o.JPG",
+        "https://commons.wikimedia.org/wiki/File:Genkan-M9778.jpg"
+      ]
+    },
+    {
+      "label": "今夜かける電話",
+      "headline": "",
+      "lines": [
+        "「無理して来なくていい」は、我が子を思う親の精一杯の強がり。",
+        "今夜家に着いたらメッセージだけでなく、1分だけ声を聞かせてあげてね。",
+        "あなたの「無事着いたよ」の声が、母にとって一番の安心だから。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Cars_driving_at_night.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Cars_driving_at_night.webm",
+        "https://commons.wikimedia.org/wiki/File:4K_Tokyo_Night_Riding_Highway_Tour_in_Asakusa_-_Motorcycle_%26_Walking_Travel_in_Japan.webm",
+        "https://commons.wikimedia.org/wiki/File:2nd_generation_Suzuki_Wagon_R_interior.jpg"
       ]
     }
   ]
