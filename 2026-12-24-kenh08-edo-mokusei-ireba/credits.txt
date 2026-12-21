@@ -1,13 +1,22 @@
 写真 / Ảnh
-- b2_k08_01_edo_busshi_denture.jpg — Cinema v3.1, CC0 — local:img:b2_k08_01_edo_busshi_denture.jpg
 - Carved ivory upper and lower denture Wellcome L0003910.jpg — Wikimedia Commons, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Carved_ivory_upper_and_lower_denture_Wellcome_L0003910.jpg
-- b2_k08_diag_ireba.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k08_diag_ireba.mp4
-- Buxus microphylla HabitusLeaves BotGardBln0906.JPG — Wikimedia Commons, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:Buxus_microphylla_HabitusLeaves_BotGardBln0906.JPG
-- b2_k08_02_beeswax_impression.jpg — Cinema v3.1, CC0 — local:img:b2_k08_02_beeswax_impression.jpg
-- b2_k08_03_elder_biting_takuan.jpg — Cinema v3.1, CC0 — local:img:b2_k08_03_elder_biting_takuan.jpg
+- Museum of Lincolnshire Life, Lincoln, England - DSCF1714.JPG — Rept0n1x, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Museum_of_Lincolnshire_Life,_Lincoln,_England_-_DSCF1714.JPG
+- 100 views edo 001.jpg — Utagawa Hiroshige, Public domain — https://commons.wikimedia.org/wiki/File:100_views_edo_001.jpg
+- Pierre Fauchard - Le Chirurgien Dentiste - dentures.png — Pierre Fauchard, Public domain — https://commons.wikimedia.org/wiki/File:Pierre_Fauchard_-_Le_Chirurgien_Dentiste_-_dentures.png
+- Washington Teeth.jpg — BakedintheHole, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Washington_Teeth.jpg
+- zu_k08_suction_vs_spring.mp4 — 日本歯科医史学会資料（江戸時代の木床義歯と欧米バネ式義歯の比較）を基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh08-edo-mokusei-ireba/zu_k08_suction_vs_spring.mp4
+- Busshi, sculptors of Buddhist images.jpg — 江戸叢書刊行会, Public domain — https://commons.wikimedia.org/wiki/File:Busshi,_sculptors_of_Buddhist_images.jpg
+- Tsugeno Tsuge Jiseichi Boxwood habitat colony A.jpg — さかおり, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Tsugeno_Tsuge_Jiseichi_Boxwood_habitat_colony_A.jpg
+- Japanese beeswax for woodworking - May 21, 2016.jpg — merec0, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — https://commons.wikimedia.org/wiki/File:Japanese_beeswax_for_woodworking_-_May_21,_2016.jpg
+- zu_k08_busshi_3steps.mp4 — 江戸時代の入れ歯師（仏師）による黄楊木床義歯の製作工程史料を基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh08-edo-mokusei-ireba/zu_k08_busshi_3steps.mp4
+- Oberkiefer Totalprothese in Wachs aufgestellt zur Einprobe 20090714 007.JPG — Politikaner, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Oberkiefer_Totalprothese_in_Wachs_aufgestellt_zur_Einprobe_20090714_007.JPG
 - Takuan.jpg — Alice Wiegand, (Lyzzy), CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:Takuan.jpg
+- Hanging daikon by rumpleteaser.jpg — rumpleteaser, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — https://commons.wikimedia.org/wiki/File:Hanging_daikon_by_rumpleteaser.jpg
+- Edo Fukagawa 3.JPG — DryPot, CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — https://commons.wikimedia.org/wiki/File:Edo_Fukagawa_3.JPG
+- Enku modern.jpg — Fraxinus2, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Enku_modern.jpg
+- Takuan by mdid.jpg — mdid, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — https://commons.wikimedia.org/wiki/File:Takuan_by_mdid.jpg
 
 音楽 / Nhạc nền
-- owner-flute-1-long — Local, CC0 — local:music:1
+- owner-flute-1-long.mp3 — 提供音源, CC BY / Public Domain — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/owner-flute-1-long.mp3
 
 VOICEVOX:青山龍星

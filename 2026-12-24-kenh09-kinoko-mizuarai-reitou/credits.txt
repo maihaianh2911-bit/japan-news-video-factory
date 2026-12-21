@@ -1,14 +1,21 @@
 写真 / Ảnh
-- b2_k09_01_washing_mushroom_ng.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k09_01_washing_mushroom_ng.mp4
+- Large pot of mushroom chicken soup.webm — Fumikas Sagisavas, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:Large_pot_of_mushroom_chicken_soup.webm
 - Hypsizygus marmoreus 20101123 a.jpg — Batholith, Public domain — https://commons.wikimedia.org/wiki/File:Hypsizygus_marmoreus_20101123_a.jpg
-- b2_k09_02_clean_pack_wipe.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k09_02_clean_pack_wipe.mp4
-- Flammulina velutipes 04.jpg — Eric Steinert, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:Flammulina_velutipes_04.jpg
-- b2_k09_03_freezer_zip_mushrooms.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k09_03_freezer_zip_mushrooms.mp4
-- Shiitakegrowing.jpg — frankenstoen from Portland, Oregon, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — https://commons.wikimedia.org/wiki/File:Shiitakegrowing.jpg
-- b2_k09_04_frozen_into_boiling_soup.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k09_04_frozen_into_boiling_soup.mp4
-- b2_k09_05_steaming_mushroom_misoshiru.mp4 — Cinema v3.1, CC0 — local:vfx:b2_k09_05_steaming_mushroom_misoshiru.mp4
+- Funghi Shiitake.jpg — Albarubescens, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Funghi_Shiitake.jpg
+- zu_k09_wash_ng_vitamin.mp4 — 食品栄養学データ（菌床きのこの水溶性栄養素と下処理比較）を基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh09-kinoko-mizuarai-reitou/zu_k09_wash_ng_vitamin.mp4
+- A jar of enokitake (10843372045).jpg — Wendell Smith, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — https://commons.wikimedia.org/wiki/File:A_jar_of_enokitake_(10843372045).jpg
+- Japanese Hokto Bunapie 2.JPG — DryPot, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:Japanese_Hokto_Bunapie_2.JPG
+- Mushroom Timelapse.webm — Ian Berg, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:Mushroom_Timelapse.webm
+- EnokitakeJapaneseMushroom.jpg — Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:EnokitakeJapaneseMushroom.jpg
+- zu_k09_freeze_guanylate_3x.mp4 — きのこ冷凍調理による細胞壁破壊とグアニル酸増加実験データを基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh09-kinoko-mizuarai-reitou/zu_k09_freeze_guanylate_3x.mp4
+- Boiling water - 2025 jan 9.webm — Nesnad, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Boiling_water_-_2025_jan_9.webm
+- Grifola frondosa (29715305790).jpg — Lukas from London, England, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — https://commons.wikimedia.org/wiki/File:Grifola_frondosa_(29715305790).jpg
+- Large pot of mushroom chicken soup.webm — Fumikas Sagisavas, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:Large_pot_of_mushroom_chicken_soup.webm
+- Chankonabe.jpg — George N, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — https://commons.wikimedia.org/wiki/File:Chankonabe.jpg
+- Boiling water - 2025 jan 9.webm — Nesnad, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Boiling_water_-_2025_jan_9.webm
+- Miso Soup 001.jpg — Ocdp, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:Miso_Soup_001.jpg
 
 音楽 / Nhạc nền
-- fluffing-a-duck — Local, CC0 — local:music:1
+- bach-prelude-c-warm.mp3 — J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain), CC BY / Public Domain — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/bach-prelude-c-warm.mp3
 
 VOICEVOX:青山龍星

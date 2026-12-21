@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 61.65,
+  "duration_seconds": 68.95,
   "release": {
     "url": "",
     "published": "2026-12-24",
@@ -8,14 +8,6 @@
     "title": "西洋の医師が絶句した江戸時代の「木製の総入れ歯」…たくあんまで噛み切れた仏師の超絶技術"
   },
   "photos": [
-    {
-      "page": "local:img:b2_k08_01_edo_busshi_denture.jpg",
-      "title": "b2_k08_01_edo_busshi_denture.jpg",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
     {
       "page": "https://commons.wikimedia.org/wiki/File:Carved_ivory_upper_and_lower_denture_Wellcome_L0003910.jpg",
       "title": "Carved ivory upper and lower denture Wellcome L0003910.jpg",
@@ -25,35 +17,83 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:b2_k08_diag_ireba.mp4",
-      "title": "b2_k08_diag_ireba.mp4",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:Buxus_microphylla_HabitusLeaves_BotGardBln0906.JPG",
-      "title": "Buxus microphylla HabitusLeaves BotGardBln0906.JPG",
-      "creator": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Museum_of_Lincolnshire_Life,_Lincoln,_England_-_DSCF1714.JPG",
+      "title": "Museum of Lincolnshire Life, Lincoln, England - DSCF1714.JPG",
+      "creator": "Rept0n1x",
       "license": "CC BY-SA 3.0",
-      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:img:b2_k08_02_beeswax_impression.jpg",
-      "title": "b2_k08_02_beeswax_impression.jpg",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:100_views_edo_001.jpg",
+      "title": "100 views edo 001.jpg",
+      "creator": "Utagawa Hiroshige",
+      "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:img:b2_k08_03_elder_biting_takuan.jpg",
-      "title": "b2_k08_03_elder_biting_takuan.jpg",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pierre_Fauchard_-_Le_Chirurgien_Dentiste_-_dentures.png",
+      "title": "Pierre Fauchard - Le Chirurgien Dentiste - dentures.png",
+      "creator": "Pierre Fauchard",
+      "license": "Public domain",
       "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Washington_Teeth.jpg",
+      "title": "Washington Teeth.jpg",
+      "creator": "BakedintheHole",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh08-edo-mokusei-ireba/zu_k08_suction_vs_spring.mp4",
+      "title": "zu_k08_suction_vs_spring.mp4",
+      "creator": "日本歯科医史学会資料（江戸時代の木床義歯と欧米バネ式義歯の比較）を基にコードで描画",
+      "license": "オリジナル図解",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Busshi,_sculptors_of_Buddhist_images.jpg",
+      "title": "Busshi, sculptors of Buddhist images.jpg",
+      "creator": "江戸叢書刊行会",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tsugeno_Tsuge_Jiseichi_Boxwood_habitat_colony_A.jpg",
+      "title": "Tsugeno Tsuge Jiseichi Boxwood habitat colony A.jpg",
+      "creator": "さかおり",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_beeswax_for_woodworking_-_May_21,_2016.jpg",
+      "title": "Japanese beeswax for woodworking - May 21, 2016.jpg",
+      "creator": "merec0",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh08-edo-mokusei-ireba/zu_k08_busshi_3steps.mp4",
+      "title": "zu_k08_busshi_3steps.mp4",
+      "creator": "江戸時代の入れ歯師（仏師）による黄楊木床義歯の製作工程史料を基にコードで描画",
+      "license": "オリジナル図解",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Oberkiefer_Totalprothese_in_Wachs_aufgestellt_zur_Einprobe_20090714_007.JPG",
+      "title": "Oberkiefer Totalprothese in Wachs aufgestellt zur Einprobe 20090714 007.JPG",
+      "creator": "Politikaner",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -63,26 +103,58 @@
       "license": "CC BY-SA 3.0",
       "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
       "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hanging_daikon_by_rumpleteaser.jpg",
+      "title": "Hanging daikon by rumpleteaser.jpg",
+      "creator": "rumpleteaser",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Edo_Fukagawa_3.JPG",
+      "title": "Edo Fukagawa 3.JPG",
+      "creator": "DryPot",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Enku_modern.jpg",
+      "title": "Enku modern.jpg",
+      "creator": "Fraxinus2",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Takuan_by_mdid.jpg",
+      "title": "Takuan by mdid.jpg",
+      "creator": "mdid",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
     }
   ],
   "voice_credit": "VOICEVOX:青山龍星",
   "music": {
-    "title": "owner-flute-1-long",
-    "page": "local:music:1",
-    "creator": "Local",
-    "license": "CC0"
+    "title": "owner-flute-1-long.mp3",
+    "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/owner-flute-1-long.mp3",
+    "creator": "提供音源",
+    "license": "CC BY / Public Domain"
   },
   "scenes": [
     {
-      "label": "400年前の木製の総入れ歯",
-      "headline": "たくあんまでバリバリ噛み切れた\n江戸時代の「木製の総入れ歯」",
+      "label": "導入",
+      "headline": "西洋の医師が絶句した400年前の超絶技術",
       "lines": [
-        "今から400年以上も前の日本に、たくあんまで噛み切れる「木製の総入れ歯」があったことをご存じでしょうか。",
-        "のちに実物を見た西洋の医師たちが、「なぜバネもないのに外れないのか」と絶句した超絶技術です。"
+        "今から400年以上前の日本に、たくあんまで噛み切れる「木製の総入れ歯」がありました。",
+        "幕末に実物を見た西洋の医師たちが、「なぜバネもないのに外れないのか」と絶句した超絶技術です。"
       ],
       "visual": "photo",
-      "value": "",
-      "evidence": "",
+      "value": "たくあんも噛める木製義歯",
+      "evidence": "16世紀後半から日本で実用化された木床総義歯",
       "say": [],
       "cut": "",
       "why": "",
@@ -94,29 +166,30 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:img:b2_k08_01_edo_busshi_denture.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Carved_ivory_upper_and_lower_denture_Wellcome_L0003910.jpg",
       "image_urls": [
-        "local:img:b2_k08_01_edo_busshi_denture.jpg",
-        "https://commons.wikimedia.org/wiki/File:Carved_ivory_upper_and_lower_denture_Wellcome_L0003910.jpg"
+        "https://commons.wikimedia.org/wiki/File:Carved_ivory_upper_and_lower_denture_Wellcome_L0003910.jpg",
+        "https://commons.wikimedia.org/wiki/File:Museum_of_Lincolnshire_Life,_Lincoln,_England_-_DSCF1714.JPG",
+        "https://commons.wikimedia.org/wiki/File:100_views_edo_001.jpg"
       ]
     },
     {
-      "label": "西洋より200年早かった吸着式",
-      "headline": "ワシントンも苦しんだバネ式に対し\n江戸は現代と同じ「真空吸着式」",
+      "label": "200年先行",
+      "headline": "ワシントンも苦しんだバネ式 vs 真空吸着",
       "lines": [
-        "18世紀のヨーロッパやアメリカでは、上下の入れ歯を金属のバネで無理やり押し広げる方式が主流でした。",
+        "18世紀の欧米では、上下の入れ歯を金属のバネで無理やり押し広げる方式が主流でした。",
         "初代アメリカ大統領ワシントンも、バネの激痛で口を自然に閉じられなかったと記録されています。",
-        "ところが日本は西洋より約200年も早く、唾液の力でピタッと張りつく「吸着式」を完成させていたのです。"
+        "ところが江戸の職人は西洋より約200年も早く、唾液の力でピタッと張りつく「吸着式」を完成させていたのです。"
       ],
       "visual": "photo",
       "value": "西洋より約200年先行",
-      "evidence": "",
+      "evidence": "欧米の金属バネ式より約200年早く吸着式を完成",
       "say": [
-        "じゅうはっせいきのヨーロッパやアメリカでは、上下の入れ歯を金属のバネで無理やり押し広げる方式が主流でした。",
+        "じゅうはっせいきのおうべいでは、じょうげのいればをきんぞくのばねでむりやりおしひろげるほうしきがしゅりゅうでした。",
         "初代アメリカ大統領ワシントンも、バネの激痛で口を自然に閉じられなかったと記録されています。",
-        "ところが日本は西洋よりやくにひゃくねんも早く、だえきの力でピタッと張りつく「きゅうちゃくしき」を完成させていたのです。"
+        "ところがえどのしょくにんはせいようよりやくにひゃくねんもはやく、だえきのちからでぴたっとはりつく、きゅうちゃくしきをかんせいさせていたのです。"
       ],
-      "cut": "",
+      "cut": "hard",
       "why": "",
       "era": "",
       "quotes": [],
@@ -124,28 +197,30 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:b2_k08_diag_ireba.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Pierre_Fauchard_-_Le_Chirurgien_Dentiste_-_dentures.png",
       "image_urls": [
-        "local:vfx:b2_k08_diag_ireba.mp4"
+        "https://commons.wikimedia.org/wiki/File:Pierre_Fauchard_-_Le_Chirurgien_Dentiste_-_dentures.png",
+        "https://commons.wikimedia.org/wiki/File:Washington_Teeth.jpg",
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh08-edo-mokusei-ireba/zu_k08_suction_vs_spring.mp4"
       ]
     },
     {
-      "label": "仏像を彫る仏師の技",
-      "headline": "仏像彫刻の職人が「蜜蝋」で型を取り\n食紅で0.1ミリ単位の隙間を削る",
+      "label": "仏師と蜜蝋",
+      "headline": "仏像彫刻の技と食紅0.1ミリ単位の調整",
       "lines": [
         "この入れ歯を作っていたのは医者ではなく、仏像を精密に彫り上げる「仏師」の職人たちでした。",
-        "殺菌力が高くて硬い「ツゲの木」を削り、温めた蜜蝋を噛んでもらって歯ぐきの型を正確に写し取ります。",
-        "さらに歯ぐきへ赤い紅を塗ってはめ込み、色が移った場所だけをコンマ数ミリずつ彫り直して密着させました。"
+        "殺菌力が高くて硬い「ツゲの木」を用い、温めた蜜蝋を噛んでもらって歯ぐきの型を正確に写し取ります。",
+        "さらに歯ぐきへ赤い食紅を塗ってはめ込み、色が移った場所だけを0.1ミリ単位で彫り直して密着させました。"
       ],
       "visual": "photo",
       "value": "仏師×ツゲの木×蜜蝋",
-      "evidence": "",
+      "evidence": "抗菌性の高い黄楊（ツゲ）材と蜜蝋・食紅で精密調整",
       "say": [
-        "この入れ歯を作っていたのは医者ではなく、仏像を精密に彫り上げる「ぶっし」の職人たちでした。",
-        "殺菌力が高くて硬い「ツゲの木」を削り、温めた蜜蝋を噛んでもらって歯ぐきの型を正確に写し取ります。",
-        "さらに歯ぐきへ赤い紅を塗ってはめ込み、色が移った場所だけをコンマ数ミリずつ彫り直して密着させました。"
+        "このいればをつくっていたのはいしゃではなく、ぶつぞうをせいみつにほりあげる、ぶっしのしょくにんたちでした。",
+        "殺菌力が高くて硬い「ツゲの木」を用い、温めた蜜蝋を噛んでもらって歯ぐきの型を正確に写し取ります。",
+        "さらに歯ぐきへ赤い食紅を塗ってはめ込み、色が移った場所だけを0.1ミリ単位で彫り直して密着させました。"
       ],
-      "cut": "",
+      "cut": "fade",
       "why": "",
       "era": "",
       "quotes": [],
@@ -153,24 +228,29 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Buxus_microphylla_HabitusLeaves_BotGardBln0906.JPG",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Busshi,_sculptors_of_Buddhist_images.jpg",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Buxus_microphylla_HabitusLeaves_BotGardBln0906.JPG",
-        "local:img:b2_k08_02_beeswax_impression.jpg"
+        "https://commons.wikimedia.org/wiki/File:Busshi,_sculptors_of_Buddhist_images.jpg",
+        "https://commons.wikimedia.org/wiki/File:Tsugeno_Tsuge_Jiseichi_Boxwood_habitat_colony_A.jpg",
+        "https://commons.wikimedia.org/wiki/File:Japanese_beeswax_for_woodworking_-_May_21,_2016.jpg",
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh08-edo-mokusei-ireba/zu_k08_busshi_3steps.mp4"
       ]
     },
     {
-      "label": "長寿を支えた江戸の職人魂",
-      "headline": "奥歯には石や銅の釘を打ち込み\n老後の食事と健康を支えた職人技",
+      "label": "奥歯の工夫",
+      "headline": "硬い乾物やたくあんを噛み砕く工夫",
       "lines": [
-        "すり減りやすい奥歯には小さな蝋石や銅の鋲を打ち込み、硬い乾物やたくあんまでしっかり噛み砕けたといいます。",
-        "自分の歯を失っても最後まで美味しいご飯を味わえるようにした、江戸職人の驚くべき知恵と優しさです。"
+        "すり減りやすい奥歯には小さな蝋石や銅の鋲を打ち込み、硬い乾物やたくあんまでしっかり噛み砕けました。",
+        "裕福な武士だけでなく、江戸の町人やお年寄りまで注文できた記録が数多く残っています。"
       ],
       "visual": "photo",
-      "value": "たくあんも噛める密着度",
-      "evidence": "",
-      "say": [],
-      "cut": "",
+      "value": "奥歯に蝋石や銅の鋲",
+      "evidence": "すり減りやすい臼歯部に蝋石や銅鋲を埋め込み補強",
+      "say": [
+        "すりへりやすいおくばにはちいさなろうせきやどうのびょうをうちこみ、かたいかんぶつやたくあんまでしっかりかみくだけました。",
+        "裕福な武士だけでなく、江戸の町人やお年寄りまで注文できた記録が数多く残っています。"
+      ],
+      "cut": "hard",
       "why": "",
       "era": "",
       "quotes": [],
@@ -178,10 +258,37 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:img:b2_k08_03_elder_biting_takuan.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Oberkiefer_Totalprothese_in_Wachs_aufgestellt_zur_Einprobe_20090714_007.JPG",
       "image_urls": [
-        "local:img:b2_k08_03_elder_biting_takuan.jpg",
-        "https://commons.wikimedia.org/wiki/File:Takuan.jpg"
+        "https://commons.wikimedia.org/wiki/File:Oberkiefer_Totalprothese_in_Wachs_aufgestellt_zur_Einprobe_20090714_007.JPG",
+        "https://commons.wikimedia.org/wiki/File:Takuan.jpg",
+        "https://commons.wikimedia.org/wiki/File:Hanging_daikon_by_rumpleteaser.jpg",
+        "https://commons.wikimedia.org/wiki/File:Edo_Fukagawa_3.JPG"
+      ]
+    },
+    {
+      "label": "現存する史料",
+      "headline": "大名から庶民の老後まで支えた職人魂",
+      "lines": [
+        "現存する日本最古の木製入れ歯は戦国時代までさかのぼり、今も博物館に美しい姿で保管されています。",
+        "歯を失っても最期まで美味しいご飯を味わえるようにした、江戸職人の驚くべき知恵と優しさです。"
+      ],
+      "visual": "photo",
+      "value": "博物館に現存する名品",
+      "evidence": "和歌山・願成寺の尼僧義歯（1538年没）が現存最古級",
+      "say": [],
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Enku_modern.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Enku_modern.jpg",
+        "https://commons.wikimedia.org/wiki/File:Takuan_by_mdid.jpg"
       ]
     }
   ]

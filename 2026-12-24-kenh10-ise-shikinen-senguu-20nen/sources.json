@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 60.41,
+  "duration_seconds": 76.65,
   "release": {
     "url": "",
     "published": "2026-12-24",
@@ -9,19 +9,83 @@
   },
   "photos": [
     {
-      "page": "local:img:b2_k10_01_ise_twin_sites_mist.jpg",
-      "title": "b2_k10_01_ise_twin_sites_mist.jpg",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fushimi_Inari-taisha_Senbon_torii_-_one_section_-_2015-12-29.webm",
+      "title": "Fushimi Inari-taisha Senbon torii - one section - 2015-12-29.webm",
+      "creator": "Nesnad",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Naiku_04.jpg",
+      "title": "Naiku 04.jpg",
+      "creator": "N yotarou",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Ise_Shrine_Naiku_1953-8-26_cropped.jpg",
+      "title": "Ise Shrine Naiku 1953-8-26 cropped.jpg",
+      "creator": "本田照夫（※投稿者がスキャンし、切り抜き編集）",
+      "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Ise-Shrine_Itagaki-minami-gomon.jpg",
-      "title": "Ise-Shrine Itagaki-minami-gomon.jpg",
-      "creator": "MaedaAkihiko",
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh10-ise-shikinen-senguu-20nen/zu_k10_twin_sites_20yr.mp4",
+      "title": "zu_k10_twin_sites_20yr.mp4",
+      "creator": "伊勢神宮「式年遷宮」公開資料（御敷地交代と宮大工技術継承）を基にコードで描画",
+      "license": "オリジナル図解",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Geku_Maine_sanctuary_Ise-jingu_Grand_Shrine_02-r.jpg",
+      "title": "Geku Maine sanctuary Ise-jingu Grand Shrine 02-r.jpg",
+      "creator": "Oilstreet",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Ise_Shrine_Geku_Sengyo-no-gi_1953.jpg",
+      "title": "Ise Shrine Geku Sengyo-no-gi 1953.jpg",
+      "creator": "有川 保（投稿者がスキャン）",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:2022_Danjiri_Festival_at_Otori_Shrine_in_Sakai,_Osaka_003.webm",
+      "title": "2022 Danjiri Festival at Otori Shrine in Sakai, Osaka 003.webm",
+      "creator": "Naokijp",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Naiku_001.jpg",
+      "title": "Naiku 001.jpg",
+      "creator": "Ocdp",
       "license": "CC0",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Okihikizomeshiki(Geku)_01.JPG",
+      "title": "Okihikizomeshiki(Geku) 01.JPG",
+      "creator": "No machine-readable author provided. N yotarou assumed (based on copyright claims).",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Fushimi_Inari-taisha_Senbon_torii_-_one_section_-_2015-12-29.webm",
+      "title": "Fushimi Inari-taisha Senbon torii - one section - 2015-12-29.webm",
+      "creator": "Nesnad",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -33,18 +97,26 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:img:b2_k10_02_miyadaiku_hinoki_joinery.jpg",
-      "title": "b2_k10_02_miyadaiku_hinoki_joinery.jpg",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:A_drive_through_the_Green_Tea_Estates,_banana_plantations_and_houses_of_Kyamuhunga_in_Bushenyi_in_Western_Uganda.webm",
+      "title": "A drive through the Green Tea Estates, banana plantations and houses of Kyamuhunga in Bushenyi in Western Uganda.webm",
+      "creator": "BalukuBrian",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:img:b2_k10_03_master_apprentice_20yrs.jpg",
-      "title": "b2_k10_03_master_apprentice_20yrs.jpg",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mitsuhimogiri.jpg",
+      "title": "Mitsuhimogiri.jpg",
+      "creator": "Tawashi2006",
+      "license": "CC BY 2.1 jp",
+      "license_url": "https://creativecommons.org/licenses/by/2.1/jp/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh10-ise-shikinen-senguu-20nen/zu_k10_hinoki_reuse.mp4",
+      "title": "zu_k10_hinoki_reuse.mp4",
+      "creator": "神宮備林の200年森林育成計画および古材撤下（全国の神社への譲与）資料を基にコードで描画",
+      "license": "オリジナル図解",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
@@ -57,35 +129,35 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:img:b2_k10_04_sacred_timber_reuse.jpg",
-      "title": "b2_k10_04_sacred_timber_reuse.jpg",
-      "creator": "Cinema v3.1",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Togetsukyo_-_kyoto_-_March_16_2020.webm",
+      "title": "Togetsukyo - kyoto - March 16 2020.webm",
+      "creator": "Nesnad",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
       "edits": "Cropped and animated for the vertical frame"
     }
   ],
   "voice_credit": "VOICEVOX:青山龍星",
   "music": {
-    "title": "owner-flute-1-long",
-    "page": "local:music:1",
-    "creator": "Local",
-    "license": "CC0"
+    "title": "owner-flute-1-long.mp3",
+    "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/owner-flute-1-long.mp3",
+    "creator": "提供音源",
+    "license": "CC BY / Public Domain"
   },
   "scenes": [
     {
-      "label": "20年に一度の式年遷宮",
-      "headline": "まだ使える社殿をなぜ建て替える？\n1300年続く伊勢神宮「式年遷宮」",
+      "label": "導入",
+      "headline": "65の社殿と宇治橋を隣地へ造り直す大祭",
       "lines": [
-        "日本の神社の頂点・伊勢神宮では、「20年に一度」すべての社殿を丸ごと新しく建て替えます。",
+        "日本の神社の頂点・伊勢神宮では、「20年に一度」まだ使える社殿をすべて新しく建て替えます。",
         "正殿だけでなく65もの建物や宇治橋、神様へ捧げる装束や宝物まで、すぐ隣の敷地へ一から造り直すのです。"
       ],
       "visual": "photo",
-      "value": "",
-      "evidence": "",
+      "value": "20年に一度すべて新築",
+      "evidence": "東西に並ぶ同じ広さの敷地で20年ごとに社殿を新造",
       "say": [
-        "日本の神社の頂点・伊勢神宮では、「20年に一度」すべての社殿を丸ごと新しく建て替えます。",
-        "せいでんだけでなくろくじゅうごもの建物やうじばし、神様へ捧げるしょうぞくや宝物まで、すぐ隣の敷地へいちから造り直すのです。"
+        "にほんのじんじゃのちょうてん・いせじんぐうでは、にじゅうねんにいちどまだつかえるしゃでんをすべてあたらしくたてかえます。",
+        "せいでんだけでなくろくじゅうごものたてものやうじばし、かみさまへささげるしょうぞくやたからものまで、すぐとなりのしきちへいちからつくりなおすのです。"
       ],
       "cut": "",
       "why": "",
@@ -97,27 +169,84 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:img:b2_k10_01_ise_twin_sites_mist.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Fushimi_Inari-taisha_Senbon_torii_-_one_section_-_2015-12-29.webm",
       "image_urls": [
-        "local:img:b2_k10_01_ise_twin_sites_mist.jpg",
-        "https://commons.wikimedia.org/wiki/File:Ise-Shrine_Itagaki-minami-gomon.jpg"
+        "https://commons.wikimedia.org/wiki/File:Fushimi_Inari-taisha_Senbon_torii_-_one_section_-_2015-12-29.webm",
+        "https://commons.wikimedia.org/wiki/File:Naiku_04.jpg",
+        "https://commons.wikimedia.org/wiki/File:Ise_Shrine_Naiku_1953-8-26_cropped.jpg"
       ]
     },
     {
-      "label": "永遠の瑞々しさ「常若」",
-      "headline": "石で永久に残す西洋とは正反対\n常に新しく生まれ変わる「常若」の心",
+      "label": "常若の精神",
+      "headline": "石で残す西洋とは逆・常に若々しく甦る心",
       "lines": [
-        "まだ立派に建っているヒノキのお社を、なぜ1300年以上も建て替え続けてきたのでしょうか。",
-        "一つ目の理由は、常に若々しく清らかな姿で神様をお迎えする「常若」という日本独自の信仰です。"
+        "飛鳥時代から1300年以上も続くこの「式年遷宮」には、日本独自の深い哲学が込められています。",
+        "石で建物を永久に残す西洋とは違い、木を新しく組み直すことで永遠の瑞々しさを保つ「常若」の信仰です。",
+        "常に清らかで若々しいお社に神様をお迎えすることで、国のいのちも新しく甦ると考えられてきました。"
       ],
       "visual": "photo",
-      "value": "神道の精神「常若」",
-      "evidence": "",
+      "value": "1300年続く「常若」",
+      "evidence": "飛鳥時代の持統天皇の御代から1300年以上続く伝統",
       "say": [
-        "まだ立派に建っているヒノキのおやしろを、なぜせんさんびゃくねんいじょうも建て替え続けてきたのでしょうか。",
-        "一つ目の理由は、常に若々しく清らかな姿で神様をお迎えする「とこわか」という日本独自の信仰です。"
+        "あすかじだいからせんさんびゃくねんいじょうもつづくこのしきねんせんぐうには、にほんどくじのふかいてつがくがこめられています。",
+        "いしでたてものをえいきゅうにのこすせいようとはちがい、きをあたらしくくみなおすことでえいえんのみずみずしさをたもつ、とこわかのしんこうです。",
+        "常に清らかで若々しいお社に神様をお迎えすることで、国のいのちも新しく甦ると考えられてきました。"
       ],
-      "cut": "",
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh10-ise-shikinen-senguu-20nen/zu_k10_twin_sites_20yr.mp4",
+      "image_urls": [
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh10-ise-shikinen-senguu-20nen/zu_k10_twin_sites_20yr.mp4",
+        "https://commons.wikimedia.org/wiki/File:Geku_Maine_sanctuary_Ise-jingu_Grand_Shrine_02-r.jpg",
+        "https://commons.wikimedia.org/wiki/File:Ise_Shrine_Geku_Sengyo-no-gi_1953.jpg"
+      ]
+    },
+    {
+      "label": "宮大工の20年",
+      "headline": "20歳の見習いから60歳の棟梁へ技を手渡す",
+      "lines": [
+        "そして職人の世界には、周期が「20年」でなければならない極めて現実的な理由がありました。",
+        "釘を1本も使わずヒノキを組む弥生時代以来の建築技術は、設計図だけでは決して次世代へ残せません。",
+        "20歳で見習いとして参加した宮大工が、40歳で現場を支え、60歳で親方として若い弟子へ技を手渡す限界の周期が20年なのです。"
+      ],
+      "visual": "photo",
+      "value": "技術継承の限界＝20年",
+      "evidence": "20歳見習い→40歳中核→60歳棟梁で技術を完全継承",
+      "say": [],
+      "cut": "hard",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:2022_Danjiri_Festival_at_Otori_Shrine_in_Sakai,_Osaka_003.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:2022_Danjiri_Festival_at_Otori_Shrine_in_Sakai,_Osaka_003.webm",
+        "https://commons.wikimedia.org/wiki/File:Naiku_001.jpg",
+        "https://commons.wikimedia.org/wiki/File:Okihikizomeshiki(Geku)_01.JPG",
+        "https://commons.wikimedia.org/wiki/File:Fushimi_Inari-taisha_Senbon_torii_-_one_section_-_2015-12-29.webm"
+      ]
+    },
+    {
+      "label": "御用材と森",
+      "headline": "未来の遷宮のために山へ苗木を植え続ける",
+      "lines": [
+        "さらに伊勢神宮では、200年後の遷宮で使う大きなヒノキを自分たちの山で大切に育て続けています。",
+        "木を切るだけでなく次の苗木を植え継ぐ、何世代も先を見据えた壮大な森づくりの仕組みです。"
+      ],
+      "visual": "photo",
+      "value": "200年先のヒノキを育成",
+      "evidence": "樹齢200年級のヒノキを育てる神宮備林の森林循環",
+      "say": [],
+      "cut": "fade",
       "why": "",
       "era": "",
       "quotes": [],
@@ -128,46 +257,22 @@
       "image_url": "https://commons.wikimedia.org/wiki/File:Akasawa_Natural_Recreational_Forest-2.jpg",
       "image_urls": [
         "https://commons.wikimedia.org/wiki/File:Akasawa_Natural_Recreational_Forest-2.jpg",
-        "local:img:b2_k10_02_miyadaiku_hinoki_joinery.jpg"
+        "https://commons.wikimedia.org/wiki/File:A_drive_through_the_Green_Tea_Estates,_banana_plantations_and_houses_of_Kyamuhunga_in_Bushenyi_in_Western_Uganda.webm",
+        "https://commons.wikimedia.org/wiki/File:Mitsuhimogiri.jpg"
       ]
     },
     {
-      "label": "宮大工の技をつなぐ20年",
-      "headline": "釘を1本も使わない宮大工の秘技を\n親方から弟子へ確実に手渡す歳月",
+      "label": "古材の再生",
+      "headline": "解体されたヒノキは1本も捨てず日本中へ",
       "lines": [
-        "そしてもう一つ、職人の世界には「20年」でなければならない極めて現実的な理由がありました。",
-        "釘を1本も使わず木を組む古代建築の技は、図面だけでは決して次の世代へ残せません。",
-        "20歳で見習いとして経験した職人が、40歳で中核を担い、60歳で親方として若い弟子へ技を手渡すちょうど限界の周期が20年なのです。"
-      ],
-      "visual": "photo",
-      "value": "技術継承の限界＝20年",
-      "evidence": "",
-      "say": [],
-      "cut": "",
-      "why": "",
-      "era": "",
-      "quotes": [],
-      "speaker": "",
-      "points": [],
-      "sounds": [],
-      "posts": [],
-      "image_url": "local:img:b2_k10_03_master_apprentice_20yrs.jpg",
-      "image_urls": [
-        "local:img:b2_k10_03_master_apprentice_20yrs.jpg"
-      ]
-    },
-    {
-      "label": "全国の神社へ旅立つ古材",
-      "headline": "解体されたヒノキは1本も捨てず\n日本中の神社の柱として何百年も生きる",
-      "lines": [
-        "しかも役目を終えた伊勢神宮のヒノキは、1本たりとも無駄に捨てられることはありません。",
-        "宇治橋の鳥居や全国の神社の修復材として大切に譲り渡され、さらに何百年も日本の祈りを支え続けています。"
+        "しかも20年の役目を終えたヒノキの古材は、1本たりとも無駄に捨てられることはありません。",
+        "宇治橋の鳥居や日本中の神社の修復材として譲り渡され、さらに何百年も日本の祈りを支え続けています。"
       ],
       "visual": "photo",
       "value": "古材は全国の神社で再生",
-      "evidence": "",
+      "evidence": "宇治橋の鳥居や全国数百社の社殿修復材として再利用",
       "say": [],
-      "cut": "",
+      "cut": "fade",
       "why": "",
       "era": "",
       "quotes": [],
@@ -175,10 +280,11 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Ise-Shrine_Naiku-Ujibashi-Torii.jpg",
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh10-ise-shikinen-senguu-20nen/zu_k10_hinoki_reuse.mp4",
       "image_urls": [
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh10-ise-shikinen-senguu-20nen/zu_k10_hinoki_reuse.mp4",
         "https://commons.wikimedia.org/wiki/File:Ise-Shrine_Naiku-Ujibashi-Torii.jpg",
-        "local:img:b2_k10_04_sacred_timber_reuse.jpg"
+        "https://commons.wikimedia.org/wiki/File:Togetsukyo_-_kyoto_-_March_16_2020.webm"
       ]
     }
   ]

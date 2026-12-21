@@ -1,13 +1,22 @@
 写真 / Ảnh
-- b2_k10_01_ise_twin_sites_mist.jpg — Cinema v3.1, CC0 — local:img:b2_k10_01_ise_twin_sites_mist.jpg
-- Ise-Shrine Itagaki-minami-gomon.jpg — MaedaAkihiko, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:Ise-Shrine_Itagaki-minami-gomon.jpg
+- Fushimi Inari-taisha Senbon torii - one section - 2015-12-29.webm — Nesnad, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Fushimi_Inari-taisha_Senbon_torii_-_one_section_-_2015-12-29.webm
+- Naiku 04.jpg — N yotarou, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Naiku_04.jpg
+- Ise Shrine Naiku 1953-8-26 cropped.jpg — 本田照夫（※投稿者がスキャンし、切り抜き編集）, Public domain — https://commons.wikimedia.org/wiki/File:Ise_Shrine_Naiku_1953-8-26_cropped.jpg
+- zu_k10_twin_sites_20yr.mp4 — 伊勢神宮「式年遷宮」公開資料（御敷地交代と宮大工技術継承）を基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh10-ise-shikinen-senguu-20nen/zu_k10_twin_sites_20yr.mp4
+- Geku Maine sanctuary Ise-jingu Grand Shrine 02-r.jpg — Oilstreet, CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — https://commons.wikimedia.org/wiki/File:Geku_Maine_sanctuary_Ise-jingu_Grand_Shrine_02-r.jpg
+- Ise Shrine Geku Sengyo-no-gi 1953.jpg — 有川 保（投稿者がスキャン）, Public domain — https://commons.wikimedia.org/wiki/File:Ise_Shrine_Geku_Sengyo-no-gi_1953.jpg
+- 2022 Danjiri Festival at Otori Shrine in Sakai, Osaka 003.webm — Naokijp, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:2022_Danjiri_Festival_at_Otori_Shrine_in_Sakai,_Osaka_003.webm
+- Naiku 001.jpg — Ocdp, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:Naiku_001.jpg
+- Okihikizomeshiki(Geku) 01.JPG — No machine-readable author provided. N yotarou assumed (based on copyright claims)., CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — https://commons.wikimedia.org/wiki/File:Okihikizomeshiki(Geku)_01.JPG
+- Fushimi Inari-taisha Senbon torii - one section - 2015-12-29.webm — Nesnad, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Fushimi_Inari-taisha_Senbon_torii_-_one_section_-_2015-12-29.webm
 - Akasawa Natural Recreational Forest-2.jpg — Saigen Jiro, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:Akasawa_Natural_Recreational_Forest-2.jpg
-- b2_k10_02_miyadaiku_hinoki_joinery.jpg — Cinema v3.1, CC0 — local:img:b2_k10_02_miyadaiku_hinoki_joinery.jpg
-- b2_k10_03_master_apprentice_20yrs.jpg — Cinema v3.1, CC0 — local:img:b2_k10_03_master_apprentice_20yrs.jpg
+- A drive through the Green Tea Estates, banana plantations and houses of Kyamuhunga in Bushenyi in Western Uganda.webm — BalukuBrian, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:A_drive_through_the_Green_Tea_Estates,_banana_plantations_and_houses_of_Kyamuhunga_in_Bushenyi_in_Western_Uganda.webm
+- Mitsuhimogiri.jpg — Tawashi2006, CC BY 2.1 jp (https://creativecommons.org/licenses/by/2.1/jp/deed.en) — https://commons.wikimedia.org/wiki/File:Mitsuhimogiri.jpg
+- zu_k10_hinoki_reuse.mp4 — 神宮備林の200年森林育成計画および古材撤下（全国の神社への譲与）資料を基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-24-kenh10-ise-shikinen-senguu-20nen/zu_k10_hinoki_reuse.mp4
 - Ise-Shrine Naiku-Ujibashi-Torii.jpg — MaedaAkihiko, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:Ise-Shrine_Naiku-Ujibashi-Torii.jpg
-- b2_k10_04_sacred_timber_reuse.jpg — Cinema v3.1, CC0 — local:img:b2_k10_04_sacred_timber_reuse.jpg
+- Togetsukyo - kyoto - March 16 2020.webm — Nesnad, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Togetsukyo_-_kyoto_-_March_16_2020.webm
 
 音楽 / Nhạc nền
-- owner-flute-1-long — Local, CC0 — local:music:1
+- owner-flute-1-long.mp3 — 提供音源, CC BY / Public Domain — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/owner-flute-1-long.mp3
 
 VOICEVOX:青山龍星
