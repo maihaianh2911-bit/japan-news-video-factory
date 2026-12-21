@@ -1,16 +1,21 @@
 写真 / Ảnh
-- shot_01_bio_head_back_pain.mp4 — Cinema v3.0, CC0 — local:vfx:shot_01_bio_head_back_pain.mp4
-- shot_02_bio_bloodstream.mp4 — Cinema v3.0, CC0 — local:vfx:shot_02_bio_bloodstream.mp4
-- shot_03_bio_prostaglandin.mp4 — Cinema v3.0, CC0 — local:vfx:shot_03_bio_prostaglandin.mp4
-- shot_04_bio_switches.mp4 — Cinema v3.0, CC0 — local:vfx:shot_04_bio_switches.mp4
-- shot_05_bio_relief.mp4 — Cinema v3.0, CC0 — local:vfx:shot_05_bio_relief.mp4
-- shot_06_bio_stomach_barrier.mp4 — Cinema v3.0, CC0 — local:vfx:shot_06_bio_stomach_barrier.mp4
-- shot_07_bio_acid_erosion.mp4 — Cinema v3.0, CC0 — local:vfx:shot_07_bio_acid_erosion.mp4
-- ロキソプロフェンナトリウムによる急性胃潰瘍.JPG — Iost123, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:%E3%83%AD%E3%82%AD%E3%82%BD%E3%83%97%E3%83%AD%E3%83%95%E3%82%A7%E3%83%B3%E3%83%8A%E3%83%88%E3%83%AA%E3%82%A6%E3%83%A0%E3%81%AB%E3%82%88%E3%82%8B%E6%80%A5%E6%80%A7%E8%83%83%E6%BD%B0%E7%98%8D.JPG
-- shot_08_bio_water_shield.mp4 — Cinema v3.0, CC0 — local:vfx:shot_08_bio_water_shield.mp4
+- Effervescent tablet dissolves in water.webm — Raimond Spekking, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Effervescent_tablet_dissolves_in_water.webm
+- Migraine.jpg — Sasha Wolff from Grand Rapids, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — https://commons.wikimedia.org/wiki/File:Migraine.jpg
+- Paroxetine pill.jpg — Tokino, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:Paroxetine_pill.jpg
+- jintai_k03_route.mp4 — 薬理学・NSAIDs作用機序データを基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh03-itamidome-karakuri/jintai_k03_route.mp4
+- Flow through the Heart.webm — Butterfinger8181, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Flow_through_the_Heart.webm
+- Day 45...and I'm going to run away (1377064986).jpg — bandita, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — https://commons.wikimedia.org/wiki/File:Day_45...and_I%27m_going_to_run_away_(1377064986).jpg
+- jintai_k03_cox.mp4 — 薬理学・NSAIDs作用機序データを基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh03-itamidome-karakuri/jintai_k03_cox.mp4
+- Analgetika.jpg — Myling, Public domain — https://commons.wikimedia.org/wiki/File:Analgetika.jpg
 - FlattenedRoundPills.jpg — David Richfield, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:FlattenedRoundPills.jpg
+- 3D Medical Animation Stomach Structure.jpg — https://www.scientificanimations.com, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:3D_Medical_Animation_Stomach_Structure.jpg
+- Sobo 1906 370.png — Dr. Johannes Sobotta, Public domain — https://commons.wikimedia.org/wiki/File:Sobo_1906_370.png
+- Man consults with pharmacist (2).jpg — Rhoda Baer (Photographer), Public domain — https://commons.wikimedia.org/wiki/File:Man_consults_with_pharmacist_(2).jpg
+- Effervescent tablet.webm — Hangsna, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Effervescent_tablet.webm
+- jintai_k03_stomach.mp4 — 日本薬剤師会・服薬指導データを基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh03-itamidome-karakuri/jintai_k03_stomach.mp4
+- Milk-bottle&cap,japan.JPG — katorisi, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:Milk-bottle%26cap,japan.JPG
 
 音楽 / Nhạc nền
-- kagaku-scifi-tension — Local, CC0 — local:music:1
+- bach-prelude-c-warm.mp3 — J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain), CC BY / Public Domain — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/bach-prelude-c-warm.mp3
 
 VOICEVOX:青山龍星

@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 67.45,
+  "duration_seconds": 67.06,
   "release": {
     "url": "",
     "published": "2026-12-23",
@@ -9,115 +9,123 @@
   },
   "photos": [
     {
-      "page": "local:vfx:k02_01_ash_fuji_plume.mp4",
-      "title": "k02_01_ash_fuji_plume.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:007_Volcano_eruption_of_Litli-Hr%C3%BAtur_in_Iceland_in_2023_Video_by_Giles_Laurent.webm",
-      "title": "007 Volcano eruption of Litli-Hrútur in Iceland in 2023 Video by Giles Laurent.webm",
-      "creator": "Giles Laurent",
+      "page": "https://commons.wikimedia.org/wiki/File:Bromo_Java_Indonesia_20220820_055918.webm",
+      "title": "Bromo Java Indonesia 20220820 055918.webm",
+      "creator": "Jakub Hałun",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Bezymianny_Volcanic_Eruption_as_Seen_From_JPSS_(CIRA_2024-07-24_-_nolabels).webm",
-      "title": "Bezymianny Volcanic Eruption as Seen From JPSS (CIRA 2024-07-24 - nolabels).webm",
-      "creator": "JPSS imagery: CSU/CIRA &amp; NOAA/NESDIS",
+      "page": "https://commons.wikimedia.org/wiki/File:Mt.Fuji_from_Mierula.jpg",
+      "title": "Mt.Fuji from Mierula.jpg",
+      "creator": "Gifu-sizu",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh02-fujisan-garasu-hai/zu_k02_ash_map.mp4",
+      "title": "zu_k02_ash_map.mp4",
+      "creator": "内閣府「富士山広域降灰対策検討ワーキンググループ」資料を基にコードで描画",
+      "license": "オリジナル図解",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Tokyo,_Japan_(video).webm",
+      "title": "Shibuya Crossing, Tokyo, Japan (video).webm",
+      "creator": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shinjuku_2006-02-22_a.jpg",
+      "title": "Shinjuku 2006-02-22 a.jpg",
+      "creator": "noface",
       "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k02_02_ash_wall_tokyo.mp4",
-      "title": "k02_02_ash_wall_tokyo.mp4",
-      "creator": "Cinema v3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:MtStHelensAsh1980eruption.jpg",
+      "title": "MtStHelensAsh1980eruption.jpg",
+      "creator": "Wilson44691",
       "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shinkansen_N700_Series_Bullet_Train_Tokyo_Station_by_Don_Ramey_Logan.webm",
+      "title": "Shinkansen N700 Series Bullet Train Tokyo Station by Don Ramey Logan.webm",
+      "creator": "Don Ramey Logan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Yamanote_Line_and_Yurakucho_Station_from_the_Imperial_Hotel_(3205283292).jpg",
+      "title": "Yamanote Line and Yurakucho Station from the Imperial Hotel (3205283292).jpg",
+      "creator": "neepster",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh02-fujisan-garasu-hai/zu_k02_infra_stop.mp4",
+      "title": "zu_k02_infra_stop.mp4",
+      "creator": "内閣府・広域降灰の影響試算データを基にコードで描画",
+      "license": "オリジナル図解",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k02_03_ash_shibuya_noon.mp4",
-      "title": "k02_03_ash_shibuya_noon.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Insulators_and_electricity_pylon.JPG",
+      "title": "Insulators and electricity pylon.JPG",
+      "creator": "おむこさん志望",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k02_04_ash_glass_shards.mp4",
-      "title": "k02_04_ash_glass_shards.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_Transmission_tower_2022-05.jpg",
+      "title": "Japanese Transmission tower 2022-05.jpg",
+      "creator": "Minirexs",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Eyjafjallajokull-April-17.JPG",
-      "title": "Eyjafjallajokull-April-17.JPG",
-      "creator": "Árni Friðriksson",
+      "page": "https://commons.wikimedia.org/wiki/File:Shinjuku_night_view.jpg",
+      "title": "Shinjuku night view.jpg",
+      "creator": "mrhayata from Tokyo, Japan",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kanamachi-water_purification_plant.JPG",
+      "title": "Kanamachi-water purification plant.JPG",
+      "creator": "Mayuno",
       "license": "CC BY-SA 3.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k02_05_ash_trains_halted.mp4",
-      "title": "k02_05_ash_trains_halted.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Ash_in_Yogyakarta_during_the_2014_eruption_of_Kelud_01.jpg",
+      "title": "Ash in Yogyakarta during the 2014 eruption of Kelud 01.jpg",
+      "creator": "Crisco 1492",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k02_06_ash_wheel_rail.mp4",
-      "title": "k02_06_ash_wheel_rail.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:k02_07_rain_ash_tokyo.mp4",
-      "title": "k02_07_rain_ash_tokyo.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:k02_08_ash_powerline_arc.mp4",
-      "title": "k02_08_ash_powerline_arc.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:k02_09_ash_dry_faucet.mp4",
-      "title": "k02_09_ash_dry_faucet.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:k02_10_rain_highway_stuck.mp4",
-      "title": "k02_10_rain_highway_stuck.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:k02_11_ash_ac_clogged.mp4",
-      "title": "k02_11_ash_ac_clogged.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Skytree_from_a_distance.webm",
+      "title": "Tokyo Skytree from a distance.webm",
+      "creator": "The Nature Box",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -129,38 +137,34 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k02_12_kotoba_emergency_water.mp4",
-      "title": "k02_12_kotoba_emergency_water.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:A_bottle_of_Aqua_mineral_water.JPG",
+      "title": "A bottle of Aqua mineral water.JPG",
+      "creator": "Midori",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
       "edits": "Cropped and animated for the vertical frame"
     }
   ],
   "voice_credit": "VOICEVOX:青山龍星",
   "music": {
-    "title": "kagaku-scifi-tension",
-    "page": "local:music:1",
-    "creator": "Local",
-    "license": "CC0"
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/kagaku-scifi-tension.mp3",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": "CC BY / Public Domain"
   },
   "scenes": [
     {
-      "label": "富士山大噴火",
+      "label": "導入",
       "headline": "時速50キロで首都圏へ迫る黒い壁",
       "lines": [
         "もし今日、富士山が大噴火したら、100キロ離れた東京はどうなるのか？",
-        "東京を襲う最大の恐怖は、溶岩ではありません。",
-        "風に乗って時速50キロで迫ってくる、5億トンの「火山灰」です。"
+        "東京を襲う最大の脅威は、赤い溶岩ではありません。",
+        "偏西風に乗って時速50キロで迫る、約5億トンの「火山灰」です。"
       ],
       "visual": "photo",
-      "value": "5億トンの火山灰",
+      "value": "噴火 0分・5億トン",
       "evidence": "",
-      "say": [
-        "もしきょう、ふじさんがだいふんかしたら、ひゃっキロ離れた東京はどうなるのか？",
-        "東京を襲う最大の恐怖は、溶岩ではありません。",
-        "風に乗ってじそくごじゅっキロで迫ってくる、ごおくトンの「かざんばい」です。"
-      ],
+      "say": [],
       "cut": "",
       "why": "",
       "era": "",
@@ -171,23 +175,22 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:k02_01_ash_fuji_plume.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Bromo_Java_Indonesia_20220820_055918.webm",
       "image_urls": [
-        "local:vfx:k02_01_ash_fuji_plume.mp4",
-        "https://commons.wikimedia.org/wiki/File:007_Volcano_eruption_of_Litli-Hr%C3%BAtur_in_Iceland_in_2023_Video_by_Giles_Laurent.webm",
-        "https://commons.wikimedia.org/wiki/File:Bezymianny_Volcanic_Eruption_as_Seen_From_JPSS_(CIRA_2024-07-24_-_nolabels).webm",
-        "local:vfx:k02_02_ash_wall_tokyo.mp4"
+        "https://commons.wikimedia.org/wiki/File:Bromo_Java_Indonesia_20220820_055918.webm",
+        "https://commons.wikimedia.org/wiki/File:Mt.Fuji_from_Mierula.jpg",
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh02-fujisan-garasu-hai/zu_k02_ash_map.mp4"
       ]
     },
     {
-      "label": "噴火3時間後",
-      "headline": "真昼の新宿が暗闇に・正体は「ガラスの粒」",
+      "label": "3時間後",
+      "headline": "真昼の新宿が暗闇に・正体はガラス片",
       "lines": [
         "噴火からわずか3時間後、新宿や渋谷の空が昼間でも真っ暗に変わります。",
-        "火山灰の正体は、燃えカスではなく「細かく砕けたガラスの粒」。"
+        "火山灰の正体は燃えカスではなく、細かく砕けた「ガラスの粒」です。"
       ],
       "visual": "photo",
-      "value": "噴火 3時間後",
+      "value": "噴火 3時間後の東京",
       "evidence": "",
       "say": [],
       "cut": "flash",
@@ -198,28 +201,25 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:k02_03_ash_shibuya_noon.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Tokyo,_Japan_(video).webm",
       "image_urls": [
-        "local:vfx:k02_03_ash_shibuya_noon.mp4",
-        "local:vfx:k02_04_ash_glass_shards.mp4",
-        "https://commons.wikimedia.org/wiki/File:Eyjafjallajokull-April-17.JPG"
+        "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Tokyo,_Japan_(video).webm",
+        "https://commons.wikimedia.org/wiki/File:Shinjuku_2006-02-22_a.jpg",
+        "https://commons.wikimedia.org/wiki/File:MtStHelensAsh1980eruption.jpg"
       ]
     },
     {
-      "label": "鉄道すべて停止",
-      "headline": "山手線も新幹線もガラスの粒で緊急停止",
+      "label": "鉄道停止",
+      "headline": "山手線も新幹線もガラス粒で緊急停止",
       "lines": [
-        "わずか0.5ミリ積もっただけで、山手線も新幹線もすべて緊急停止します。",
-        "車輪とレールの間にガラスの粒が噛み込み、信号もブレーキも効かなくなるからです。"
+        "たった0.5ミリ積もっただけで、地上の鉄道も新幹線もすべて止まります。",
+        "車輪とレールの間にガラスの粒が噛み込み、信号が通じなくなるからです。"
       ],
       "visual": "photo",
-      "value": "わずか0.5ミリで停止",
+      "value": "積灰 わずか0.5ミリ",
       "evidence": "",
-      "say": [
-        "わずかコンマごミリ積もっただけで、やまのてせんも新幹線もすべて緊急停止します。",
-        "車輪とレールの間にガラスの粒が噛み込み、信号もブレーキも効かなくなるからです。"
-      ],
-      "cut": "slide",
+      "say": [],
+      "cut": "hard",
       "why": "",
       "era": "",
       "quotes": [],
@@ -227,32 +227,25 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:k02_05_ash_trains_halted.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Shinkansen_N700_Series_Bullet_Train_Tokyo_Station_by_Don_Ramey_Logan.webm",
       "image_urls": [
-        "local:vfx:k02_05_ash_trains_halted.mp4",
-        "local:vfx:k02_06_ash_wheel_rail.mp4"
+        "https://commons.wikimedia.org/wiki/File:Shinkansen_N700_Series_Bullet_Train_Tokyo_Station_by_Don_Ramey_Logan.webm",
+        "https://commons.wikimedia.org/wiki/File:Yamanote_Line_and_Yurakucho_Station_from_the_Imperial_Hotel_(3205283292).jpg",
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh02-fujisan-garasu-hai/zu_k02_infra_stop.mp4"
       ]
     },
     {
-      "label": "降雨で首都大停電",
-      "headline": "大停電・断水・首都圏3700万人の物流麻痺",
+      "label": "大停電",
+      "headline": "濡れた灰が電気を通し首都圏が大停電",
       "lines": [
-        "さらに雨が降った瞬間、東京のインフラが一斉に崩れ落ちます。",
-        "濡れた灰が電線に張りつき、ショートを起こして首都圏が大停電。",
-        "浄水場のフィルターも目詰まりし、マンションの蛇口から水が消えます。",
-        "道路は灰でスリップし、コンビニへ食料を運ぶトラックすら走れません。",
-        "内閣府の試算では、物流マヒの影響は首都圏3700万人に及びます。"
+        "さらに雨が降った瞬間、首都のインフラが一斉に崩れ落ちます。",
+        "濡れた灰が電線に張りつき、ショートを起こして大規模な停電が発生します。",
+        "携帯の基地局やエアコンの室外機まで、細かいガラス粉で次々と故障します。"
       ],
       "visual": "photo",
-      "value": "雨で一斉ショート",
+      "value": "降雨で一斉ショート",
       "evidence": "",
-      "say": [
-        "さらに雨が降った瞬間、東京のインフラが一斉に崩れ落ちます。",
-        "濡れた灰が電線に張りつき、ショートを起こして首都圏が大停電。",
-        "じょうすいじょうのフィルターも目詰まりし、マンションのじゃぐちから水が消えます。",
-        "道路は灰でスリップし、コンビニへ食料を運ぶトラックすら走れません。",
-        "内閣府のしさんでは、物流マヒの影響はしゅとけんさんぜんななひゃくまんにんに及びます。"
-      ],
+      "say": [],
       "cut": "zoom",
       "why": "",
       "era": "",
@@ -261,31 +254,53 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:k02_07_rain_ash_tokyo.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Insulators_and_electricity_pylon.JPG",
       "image_urls": [
-        "local:vfx:k02_07_rain_ash_tokyo.mp4",
-        "local:vfx:k02_08_ash_powerline_arc.mp4",
-        "local:vfx:k02_09_ash_dry_faucet.mp4",
-        "local:vfx:k02_10_rain_highway_stuck.mp4"
+        "https://commons.wikimedia.org/wiki/File:Insulators_and_electricity_pylon.JPG",
+        "https://commons.wikimedia.org/wiki/File:Japanese_Transmission_tower_2022-05.jpg",
+        "https://commons.wikimedia.org/wiki/File:Shinjuku_night_view.jpg"
       ]
     },
     {
-      "label": "300年の沈黙",
-      "headline": "宝永噴火では2週間降灰・3日分の備蓄を",
+      "label": "物流麻痺",
+      "headline": "浄水場が目詰まりし3700万人に影響",
       "lines": [
-        "しかもガラスの粉はエアコンの室外機や通信基地局まで次々と壊していきます。",
+        "浄水場のろ過装置も目詰まりし、マンションの蛇口から水道水が消えます。",
+        "道路は灰でスリップし、コンビニへ食料を運ぶトラックすら走れません。",
+        "内閣府の試算では、物流麻痺の影響は首都圏3700万人に及びます。"
+      ],
+      "visual": "photo",
+      "value": "断水と物流の停止",
+      "evidence": "",
+      "say": [],
+      "cut": "dip",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Kanamachi-water_purification_plant.JPG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kanamachi-water_purification_plant.JPG",
+        "https://commons.wikimedia.org/wiki/File:Ash_in_Yogyakarta_during_the_2014_eruption_of_Kelud_01.jpg",
+        "https://commons.wikimedia.org/wiki/File:Tokyo_Skytree_from_a_distance.webm"
+      ]
+    },
+    {
+      "label": "備蓄",
+      "headline": "宝永噴火では2週間降灰・3日分の水を",
+      "lines": [
         "江戸時代の宝永噴火では、横浜や江戸の町に2週間も灰が降り続きました。",
-        "富士山はもう300年以上、一度も噴火していません。",
-        "もし今日の午後、西の空から黒い雲が迫ったら、あなたの家に3日分の水はありますか？"
+        "300年以上も沈黙を続ける富士山。西の空が曇る前に、最低3日分の水を備えてください。"
       ],
       "visual": "photo",
       "value": "300年以上の沈黙",
       "evidence": "",
       "say": [
-        "しかもガラスの粉はエアコンの室外機や通信基地局まで次々と壊していきます。",
-        "江戸時代のほうえいふんかでは、横浜や江戸の町ににしゅうかんも灰が降り続きました。",
-        "富士山はもう300年以上、一度も噴火していません。",
-        "もしきょうの午後、西の空から黒い雲が迫ったら、あなたの家にみっかぶんの水はありますか？"
+        "えどじだいのほうえいふんかでは、よこはまやえどのまちににしゅうかんもはいがふりつづきました。",
+        "300年以上も沈黙を続ける富士山。西の空が曇る前に、最低3日分の水を備えてください。"
       ],
       "cut": "fade",
       "why": "",
@@ -295,11 +310,10 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:k02_11_ash_ac_clogged.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:%E5%AE%9D%E6%B0%B8%E5%A4%A7%E5%99%B4%E7%81%AB%E3%82%92%E6%8F%8F%E3%81%84%E3%81%9F%E7%B5%B5%E5%9B%B3%E3%80%8C%E5%A4%9C%E3%83%AB%E3%81%AE%E6%99%AF%E6%B0%97%E3%80%8D(%E9%9D%99%E5%B2%A1%E7%9C%8C%E6%B2%BC%E6%B4%A5%E5%B8%82%E5%9C%9F%E5%B1%8B%E5%8D%9A%E6%B0%8F%E6%89%80%E8%94%B5).jpg",
       "image_urls": [
-        "local:vfx:k02_11_ash_ac_clogged.mp4",
         "https://commons.wikimedia.org/wiki/File:%E5%AE%9D%E6%B0%B8%E5%A4%A7%E5%99%B4%E7%81%AB%E3%82%92%E6%8F%8F%E3%81%84%E3%81%9F%E7%B5%B5%E5%9B%B3%E3%80%8C%E5%A4%9C%E3%83%AB%E3%81%AE%E6%99%AF%E6%B0%97%E3%80%8D(%E9%9D%99%E5%B2%A1%E7%9C%8C%E6%B2%BC%E6%B4%A5%E5%B8%82%E5%9C%9F%E5%B1%8B%E5%8D%9A%E6%B0%8F%E6%89%80%E8%94%B5).jpg",
-        "local:vfx:k02_12_kotoba_emergency_water.mp4"
+        "https://commons.wikimedia.org/wiki/File:A_bottle_of_Aqua_mineral_water.JPG"
       ]
     }
   ]

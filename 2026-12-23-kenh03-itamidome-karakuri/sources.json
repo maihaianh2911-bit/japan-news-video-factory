@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 66.07,
+  "duration_seconds": 67.15,
   "release": {
     "url": "",
     "published": "2026-12-23",
@@ -9,74 +9,66 @@
   },
   "photos": [
     {
-      "page": "local:vfx:shot_01_bio_head_back_pain.mp4",
-      "title": "shot_01_bio_head_back_pain.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Effervescent_tablet_dissolves_in_water.webm",
+      "title": "Effervescent tablet dissolves in water.webm",
+      "creator": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:shot_02_bio_bloodstream.mp4",
-      "title": "shot_02_bio_bloodstream.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Migraine.jpg",
+      "title": "Migraine.jpg",
+      "creator": "Sasha Wolff from Grand Rapids",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:shot_03_bio_prostaglandin.mp4",
-      "title": "shot_03_bio_prostaglandin.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:shot_04_bio_switches.mp4",
-      "title": "shot_04_bio_switches.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:shot_05_bio_relief.mp4",
-      "title": "shot_05_bio_relief.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:shot_06_bio_stomach_barrier.mp4",
-      "title": "shot_06_bio_stomach_barrier.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:shot_07_bio_acid_erosion.mp4",
-      "title": "shot_07_bio_acid_erosion.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:%E3%83%AD%E3%82%AD%E3%82%BD%E3%83%97%E3%83%AD%E3%83%95%E3%82%A7%E3%83%B3%E3%83%8A%E3%83%88%E3%83%AA%E3%82%A6%E3%83%A0%E3%81%AB%E3%82%88%E3%82%8B%E6%80%A5%E6%80%A7%E8%83%83%E6%BD%B0%E7%98%8D.JPG",
-      "title": "ロキソプロフェンナトリウムによる急性胃潰瘍.JPG",
-      "creator": "Iost123",
+      "page": "https://commons.wikimedia.org/wiki/File:Paroxetine_pill.jpg",
+      "title": "Paroxetine pill.jpg",
+      "creator": "Tokino",
       "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:shot_08_bio_water_shield.mp4",
-      "title": "shot_08_bio_water_shield.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh03-itamidome-karakuri/jintai_k03_route.mp4",
+      "title": "jintai_k03_route.mp4",
+      "creator": "薬理学・NSAIDs作用機序データを基にコードで描画",
+      "license": "オリジナル図解",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Flow_through_the_Heart.webm",
+      "title": "Flow through the Heart.webm",
+      "creator": "Butterfinger8181",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Day_45...and_I%27m_going_to_run_away_(1377064986).jpg",
+      "title": "Day 45...and I'm going to run away (1377064986).jpg",
+      "creator": "bandita",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh03-itamidome-karakuri/jintai_k03_cox.mp4",
+      "title": "jintai_k03_cox.mp4",
+      "creator": "薬理学・NSAIDs作用機序データを基にコードで描画",
+      "license": "オリジナル図解",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Analgetika.jpg",
+      "title": "Analgetika.jpg",
+      "creator": "Myling",
+      "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
@@ -87,26 +79,74 @@
       "license": "CC BY-SA 3.0",
       "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
       "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:3D_Medical_Animation_Stomach_Structure.jpg",
+      "title": "3D Medical Animation Stomach Structure.jpg",
+      "creator": "https://www.scientificanimations.com",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Sobo_1906_370.png",
+      "title": "Sobo 1906 370.png",
+      "creator": "Dr. Johannes Sobotta",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Man_consults_with_pharmacist_(2).jpg",
+      "title": "Man consults with pharmacist (2).jpg",
+      "creator": "Rhoda Baer (Photographer)",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Effervescent_tablet.webm",
+      "title": "Effervescent tablet.webm",
+      "creator": "Hangsna",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh03-itamidome-karakuri/jintai_k03_stomach.mp4",
+      "title": "jintai_k03_stomach.mp4",
+      "creator": "日本薬剤師会・服薬指導データを基にコードで描画",
+      "license": "オリジナル図解",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Milk-bottle%26cap,japan.JPG",
+      "title": "Milk-bottle&cap,japan.JPG",
+      "creator": "katorisi",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
     }
   ],
   "voice_credit": "VOICEVOX:青山龍星",
   "music": {
-    "title": "kagaku-scifi-tension",
-    "page": "local:music:1",
-    "creator": "Local",
-    "license": "CC0"
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/bach-prelude-c-warm.mp3",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": "CC BY / Public Domain"
   },
   "scenes": [
     {
-      "label": "ニュース",
-      "headline": "頭痛にも腰痛にも効く薬\nどうやって痛い場所を見つける？",
+      "label": "導入",
+      "headline": "頭痛にも腰痛にも効く薬の謎",
       "lines": [
-        "頭痛にも腰痛にも効く「痛み止め」。薬はどうやって痛い場所を見つけているのか？",
+        "頭痛にも腰痛にも効く「痛み止め」は、なぜ痛い場所がわかるのか？",
         "結論から言うと、薬はあなたがどこを痛がっているか「まったく知りません」。"
       ],
       "visual": "photo",
-      "value": "",
-      "evidence": "",
+      "value": "痛い場所は知らない",
+      "evidence": "飲み薬に患部を探すレーダー機能はない",
       "say": [],
       "cut": "",
       "why": "",
@@ -118,26 +158,26 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:shot_01_bio_head_back_pain.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Effervescent_tablet_dissolves_in_water.webm",
       "image_urls": [
-        "local:vfx:shot_01_bio_head_back_pain.mp4"
+        "https://commons.wikimedia.org/wiki/File:Effervescent_tablet_dissolves_in_water.webm",
+        "https://commons.wikimedia.org/wiki/File:Migraine.jpg",
+        "https://commons.wikimedia.org/wiki/File:Paroxetine_pill.jpg"
       ]
     },
     {
-      "label": "ニュース",
-      "headline": "痛い場所を探さず\n血液に乗って全身へ拡散",
+      "label": "全身拡散",
+      "headline": "小腸から吸収され頭から足先まで巡回",
       "lines": [
-        "飲み込んだ薬は小腸から血液に乗って、足の先まで全身へ一気にばら撒かれます。",
-        "そもそも痛みとは、傷ついた細胞が出す「プロスタグランジン」というSOS物質の仕業。"
+        "飲み込んだ錠剤は小腸で溶け、血液に乗って足の先まで全身へ運ばれます。",
+        "そもそも痛みとは、傷ついた細胞が出す「プロスタグランジン」というSOS物質の合図です。",
+        "この物質が神経を刺激することで、脳が「痛い」と感じ取っています。"
       ],
       "visual": "photo",
-      "value": "全身へ同時拡散",
-      "evidence": "小腸から血流に乗り、痛い場所を探さず全身を巡回",
-      "say": [
-        "飲み込んだ薬はしょうちょうから血液に乗って、足の先まで全身へ一気にばらまかれます。",
-        "そもそも痛みとは、傷ついた細胞が出す「プロスタグランジン」というSOS物質の仕業。"
-      ],
-      "cut": "",
+      "value": "血流で全身へ同時拡散",
+      "evidence": "小腸から血管へ入り全身へ均等に運ばれる",
+      "say": [],
+      "cut": "fade",
       "why": "",
       "era": "",
       "quotes": [],
@@ -145,24 +185,25 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:shot_02_bio_bloodstream.mp4",
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh03-itamidome-karakuri/jintai_k03_route.mp4",
       "image_urls": [
-        "local:vfx:shot_02_bio_bloodstream.mp4",
-        "local:vfx:shot_03_bio_prostaglandin.mp4"
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh03-itamidome-karakuri/jintai_k03_route.mp4",
+        "https://commons.wikimedia.org/wiki/File:Flow_through_the_Heart.webm",
+        "https://commons.wikimedia.org/wiki/File:Day_45...and_I%27m_going_to_run_away_(1377064986).jpg"
       ]
     },
     {
-      "label": "ニュース",
-      "headline": "痛み物質のスイッチを\n全身で一斉にオフにする",
+      "label": "一斉遮断",
+      "headline": "全身の痛みスイッチをまとめてオフに",
       "lines": [
-        "薬は場所を探さず、全身を巡りながら、痛みのスイッチを片っ端から切っています。",
-        "だから頭が痛くて飲んだのに、同時に肩こりやすり傷の痛みまで消えてしまうのです。"
+        "薬は場所を探さず、全身を巡りながらSOS物質を作る酵素を片っ端から止めていきます。",
+        "だから頭痛で飲んだのに、同時に肩こりやすり傷の痛みまでスッと軽くなるのです。"
       ],
       "visual": "photo",
       "value": "酵素スイッチを一斉遮断",
-      "evidence": "頭・腰だけでなく肩こりやすり傷の痛み物質も同時に停止",
+      "evidence": "頭や腰だけでなく肩こりや傷の痛みも同時に抑える",
       "say": [],
-      "cut": "",
+      "cut": "hard",
       "why": "",
       "era": "",
       "quotes": [],
@@ -170,26 +211,27 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:shot_04_bio_switches.mp4",
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh03-itamidome-karakuri/jintai_k03_cox.mp4",
       "image_urls": [
-        "local:vfx:shot_04_bio_switches.mp4",
-        "local:vfx:shot_05_bio_relief.mp4"
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh03-itamidome-karakuri/jintai_k03_cox.mp4",
+        "https://commons.wikimedia.org/wiki/File:Analgetika.jpg",
+        "https://commons.wikimedia.org/wiki/File:FlattenedRoundPills.jpg"
       ]
     },
     {
-      "label": "ニュース",
-      "headline": "空腹で飲むとなぜ危険？\n胃の粘膜バリアまで消える",
+      "label": "胃の罠",
+      "headline": "空腹で飲むと胃が荒れる本当の理由",
       "lines": [
-        "ただし、全身のスイッチを無差別に切るせいで「思わぬ落とし穴」も生まれます。",
+        "ただし、全身のスイッチを同時に切るせいで「思わぬ落とし穴」も生まれます。",
         "実はそのSOS物質には、普段「胃の粘膜バリアを作る」という大切な仕事もあります。",
-        "空腹のまま強い薬を飲むと、胃を守るバリアのスイッチまで一緒に切ってしまう。",
-        "その結果、自分の強力な胃酸で胃の壁が荒れてしまうのです。"
+        "空腹のまま強い薬を飲むと、胃を守るバリアまで一緒に弱くなってしまいます。",
+        "その結果、自分の胃酸で胃の壁が荒れやすくなるのです。"
       ],
       "visual": "photo",
       "value": "胃の粘膜バリア低下",
-      "evidence": "プロスタグランジンは胃酸から胃壁を守る粘膜も作っている",
+      "evidence": "痛み物質は胃酸から胃壁を守る粘膜も作っている",
       "say": [],
-      "cut": "",
+      "cut": "dip",
       "why": "",
       "era": "",
       "quotes": [],
@@ -197,27 +239,25 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:shot_06_bio_stomach_barrier.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:3D_Medical_Animation_Stomach_Structure.jpg",
       "image_urls": [
-        "local:vfx:shot_06_bio_stomach_barrier.mp4",
-        "local:vfx:shot_07_bio_acid_erosion.mp4",
-        "https://commons.wikimedia.org/wiki/File:%E3%83%AD%E3%82%AD%E3%82%BD%E3%83%97%E3%83%AD%E3%83%95%E3%82%A7%E3%83%B3%E3%83%8A%E3%83%88%E3%83%AA%E3%82%A6%E3%83%A0%E3%81%AB%E3%82%88%E3%82%8B%E6%80%A5%E6%80%A7%E8%83%83%E6%BD%B0%E7%98%8D.JPG"
+        "https://commons.wikimedia.org/wiki/File:3D_Medical_Animation_Stomach_Structure.jpg",
+        "https://commons.wikimedia.org/wiki/File:Sobo_1906_370.png"
       ]
     },
     {
-      "label": "ニュース",
-      "headline": "胃を守る正しい飲み方\nコップ1杯の水と一口の軽食",
+      "label": "正しい飲み方",
+      "headline": "一口の食べ物とたっぷりの水で胃を守る",
       "lines": [
-        "薬剤師さんが「何か食べて、コップ1杯の水で飲んでください」と言うのはこのため。",
-        "水が少ないと、胃の同じ場所に薬が張りついて粘膜を傷つけてしまいます。",
-        "痛い場所へ直行しているように見えた、たった一粒の白い錠剤。",
-        "急ぐ朝でも一口の牛乳やビスケットを入れてから飲むだけで、あなたの胃は守られます。"
+        "薬剤師さんが「何か食べて、コップ1杯の水で飲んでください」と伝えるのはこのためです。",
+        "水が少ないと、錠剤が胃の同じ場所に張りついて粘膜を直接傷つけてしまいます。",
+        "急ぐ朝でも一口の牛乳やビスケットを入れてから飲むだけで、あなたの胃はしっかり守られます。"
       ],
       "visual": "photo",
-      "value": "コップ1杯の水＋軽食",
-      "evidence": "少量の水は錠剤が胃壁に張りつき粘膜を直接傷つける原因に",
+      "value": "軽食＋コップ1杯の水",
+      "evidence": "少量の水は錠剤が胃壁に張りつく原因になる",
       "say": [],
-      "cut": "",
+      "cut": "fade",
       "why": "",
       "era": "",
       "quotes": [],
@@ -225,10 +265,12 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:shot_08_bio_water_shield.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Man_consults_with_pharmacist_(2).jpg",
       "image_urls": [
-        "local:vfx:shot_08_bio_water_shield.mp4",
-        "https://commons.wikimedia.org/wiki/File:FlattenedRoundPills.jpg"
+        "https://commons.wikimedia.org/wiki/File:Man_consults_with_pharmacist_(2).jpg",
+        "https://commons.wikimedia.org/wiki/File:Effervescent_tablet.webm",
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh03-itamidome-karakuri/jintai_k03_stomach.mp4",
+        "https://commons.wikimedia.org/wiki/File:Milk-bottle%26cap,japan.JPG"
       ]
     }
   ]

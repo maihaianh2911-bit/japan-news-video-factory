@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 62.46,
+  "duration_seconds": 70.22,
   "release": {
     "url": "",
     "published": "2026-12-23",
@@ -9,9 +9,9 @@
   },
   "photos": [
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Vespa_analis_flying_x40_Slowmotion.webm",
-      "title": "Vespa analis flying x40 Slowmotion.webm",
-      "creator": "Phonon.b",
+      "page": "https://commons.wikimedia.org/wiki/File:2024-07-14_European_hornet_killing_a_cicada.webm",
+      "title": "2024-07-14 European hornet killing a cicada.webm",
+      "creator": "Eiku en exil",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
@@ -25,19 +25,27 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Slow_Motion_Bee_Flight_-_Close-up_video_of_honey_bees.webm",
-      "title": "Slow Motion Bee Flight - Close-up video of honey bees.webm",
-      "creator": "Martin J. Calabrese (https://twitter.com/naturalistMarty)",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Italian_honeybees_entering_and_leaving_langstroth_hive_entrance_(70mm_focal_length,_f11.0_aperture).webm",
+      "title": "Italian honeybees entering and leaving langstroth hive entrance (70mm focal length, f11.0 aperture).webm",
+      "creator": "Benlisquare",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Japanese_giant_hornet.webm",
-      "title": "Japanese giant hornet.webm",
-      "creator": "The Nature Box",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bee_morning_glory_visitors.webm",
+      "title": "Bee morning glory visitors.webm",
+      "creator": "Dennis.insect.filmer",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Honeybee_hive_entrance.webm",
+      "title": "Honeybee hive entrance.webm",
+      "creator": "Dennis.insect.filmer",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -49,9 +57,49 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Vespa_affinis_at_their_nest_(2).webm",
-      "title": "Vespa affinis at their nest (2).webm",
-      "creator": "KEmel49",
+      "page": "https://commons.wikimedia.org/wiki/File:Slow_Motion_Bee_Flight_-_Close-up_video_of_honey_bees.webm",
+      "title": "Slow Motion Bee Flight - Close-up video of honey bees.webm",
+      "creator": "Martin J. Calabrese (https://twitter.com/naturalistMarty)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh04-oosuzumebachi-47do/zu_k04_thermal_wall.mp4",
+      "title": "zu_k04_thermal_wall.mp4",
+      "creator": "玉川大学・ニホンミツバチ熱殺蜂球（サーマル・ディフェンス）研究データを基にコードで描画",
+      "license": "オリジナル図解",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hornet_eating_a_butterfly_in_belgium.webm",
+      "title": "Hornet eating a butterfly in belgium.webm",
+      "creator": "JanDeWolf",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Honeybee_hive_entrance.webm",
+      "title": "Honeybee hive entrance.webm",
+      "creator": "Dennis.insect.filmer",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:2024-07-14_European_hornet_killing_a_cicada.webm",
+      "title": "2024-07-14 European hornet killing a cicada.webm",
+      "creator": "Eiku en exil",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Paper_wasp_prey_hunting.webm",
+      "title": "Paper wasp prey hunting.webm",
+      "creator": "Dennis.insect.filmer",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
@@ -65,77 +113,45 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Apis_mellifera-pollinia.webm",
-      "title": "Apis mellifera-pollinia.webm",
-      "creator": "Peterwchen",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:Black-tailed_hornet_(Vespa_ducalis_pulchra).webm",
-      "title": "Black-tailed hornet (Vespa ducalis pulchra).webm",
-      "creator": "The Nature Box",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:Honey_bees_drinking_water.webm",
-      "title": "Honey bees drinking water.webm",
-      "creator": "Goovaeh8fot6yugh",
+      "page": "https://commons.wikimedia.org/wiki/File:Bee_on_Apple.webm",
+      "title": "Bee on Apple.webm",
+      "creator": "Maximilian Schönherr",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Vespa_affinis_at_their_nest_(1).webm",
-      "title": "Vespa affinis at their nest (1).webm",
-      "creator": "KEmel49",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:Murder_hornet,_f,_face_front_2020-10-01-18.49.11_ZS_PMax_UDR_(50409309148).jpg",
-      "title": "Murder hornet, f, face front 2020-10-01-18.49.11 ZS PMax UDR (50409309148).jpg",
-      "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
-      "license": "Public domain",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:Western_Honey_Bee_(Apis_mellifera)_in_snapdragon.webm",
-      "title": "Western Honey Bee (Apis mellifera) in snapdragon.webm",
-      "creator": "Tlee6552",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Slow_Motion_Bee_Flight_-_Close-up_video_of_honey_bees.webm",
+      "title": "Slow Motion Bee Flight - Close-up video of honey bees.webm",
+      "creator": "Martin J. Calabrese (https://twitter.com/naturalistMarty)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
       "edits": "Cropped and animated for the vertical frame"
     }
   ],
   "voice_credit": "VOICEVOX:青山龍星",
   "music": {
-    "title": "fluffing-a-duck",
-    "page": "local:music:1",
-    "creator": "Local",
-    "license": "CC0"
+    "title": "fluffing-a-duck.mp3",
+    "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/fluffing-a-duck.mp3",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": "CC BY / Public Domain"
   },
   "scenes": [
     {
-      "label": "30匹で巣を全滅させる殺し屋",
+      "label": "最強の天敵",
       "headline": "",
       "lines": [
-        "たった30匹で、3万匹のハチの巣を全滅させる最強の殺し屋、オオスズメバチ。",
-        "デカい顎で次々と噛みちぎっていく姿は、もはや昆虫界のチェーンソーです。",
-        "西洋ミツバチは針で刺して抵抗しますが、硬い鎧にはまったく歯が立ちません。"
+        "たった30匹で3万匹のハチの巣を全滅させる最強の殺し屋、オオスズメバチ。",
+        "デカい顎で次々と噛みちぎる姿、もはや昆虫界のチェーンソーやろ！",
+        "西洋ミツバチは毒針で刺して戦いますが、硬い鎧にはまったく歯が立ちません。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "たったさんじっぴきで、さんまんびきのハチの巣を全滅させる最強の殺し屋、オオスズメバチ。",
-        "デカいあごで次々とかみちぎっていく姿は、もはやこんちゅうかいのチェーンソーです。",
-        "せいようミツバチは針で刺して抵抗しますが、硬いよろいにはまったく歯が立ちません。"
+        "たった30匹で3万匹のハチの巣を全滅させる最強の殺し屋、オオスズメバチ。",
+        "デカい顎で次々と噛みちぎる姿、もはや昆虫界のチェーンソーやろ！",
+        "せいようみつばちはどくばりでさしてたたかいますが、かたいよろいにはまったくはがたちません。"
       ],
       "cut": "",
       "why": "",
@@ -145,29 +161,25 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Vespa_analis_flying_x40_Slowmotion.webm",
+      "image_url": "https://commons.wikimedia.org/wiki/File:2024-07-14_European_hornet_killing_a_cicada.webm",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Vespa_analis_flying_x40_Slowmotion.webm",
+        "https://commons.wikimedia.org/wiki/File:2024-07-14_European_hornet_killing_a_cicada.webm",
         "https://commons.wikimedia.org/wiki/File:Murder_hornet,_f,_mandibles_of_death_2020-10-01-19.13.54_ZS_PMax_UDR_(50408183302).jpg",
-        "https://commons.wikimedia.org/wiki/File:Slow_Motion_Bee_Flight_-_Close-up_video_of_honey_bees.webm"
+        "https://commons.wikimedia.org/wiki/File:Italian_honeybees_entering_and_leaving_langstroth_hive_entrance_(70mm_focal_length,_f11.0_aperture).webm"
       ]
     },
     {
-      "label": "ニホンミツバチの逆襲・500匹の団子",
+      "label": "逆転の罠",
       "headline": "",
       "lines": [
         "ところが、日本の「ニホンミツバチ」の巣に手を出した瞬間、立場が逆転します。",
-        "偵察に来たスズメバチを巣の奥へ誘い込み、500匹が一斉に飛びかかって団子になるんです。",
-        "毒針で刺すんやなくて、まさかの「おしくらまんじゅう」で勝負に出ます。"
+        "偵察に来た1匹をわざと巣の奥へ誘い込み、500匹が一斉に飛びかかって団子になるんです。",
+        "毒針で刺すんやなくて、まさかの「おしくらまんじゅう」で勝負に出よる！"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
-      "say": [
-        "ところが、日本の「ニホンミツバチ」の巣に手を出した瞬間、立場が逆転します。",
-        "ていさつに来たスズメバチを巣の奥へ誘い込み、ごひゃっぴきがいっせいに飛びかかってだんごになるんです。",
-        "毒針で刺すんやなくて、まさかの「おしくらまんじゅう」で勝負に出ます。"
-      ],
+      "say": [],
       "cut": "",
       "why": "",
       "era": "",
@@ -176,31 +188,26 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Japanese_giant_hornet.webm",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Bee_morning_glory_visitors.webm",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Japanese_giant_hornet.webm",
-        "https://commons.wikimedia.org/wiki/File:Honeybee_thermal_defence01.jpg",
-        "https://commons.wikimedia.org/wiki/File:Vespa_affinis_at_their_nest_(2).webm"
+        "https://commons.wikimedia.org/wiki/File:Bee_morning_glory_visitors.webm",
+        "https://commons.wikimedia.org/wiki/File:Honeybee_hive_entrance.webm",
+        "https://commons.wikimedia.org/wiki/File:Honeybee_thermal_defence01.jpg"
       ]
     },
     {
-      "label": "46度と48度・たった2度の生死の壁",
+      "label": "47度の壁",
       "headline": "",
       "lines": [
-        "500匹が胸の筋肉を震わせることで、団子の中心は一気に47度まで跳ね上がります。",
-        "実はここに、神様が引いたとしか思えない「たった2度の生死の壁」があります。",
-        "オオスズメバチの限界温度は46度。一方、ニホンミツバチの限界は48度なんです。",
-        "自分たちも倒れるギリギリ1度手前で、相手だけをサウナ蒸しにしとるわけです。"
+        "500匹が胸の筋肉を小刻みに震わせることで、団子の中心は一気に47度まで跳ね上がります。",
+        "実はここに、自然界が引いた「たった2度の生死の壁」が隠されています。",
+        "オオスズメバチの致死温度は46度。一方、ニホンミツバチの限界は48度なんです。",
+        "自分らも倒れるギリギリ1度手前で、相手だけをサウナ蒸しにしとるわけや！"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
-      "say": [
-        "ごひゃっぴきが胸の筋肉を震わせることで、だんごの中心はいっきによんじゅうななどまで跳ね上がります。",
-        "実はここに、神様が引いたとしか思えない「たったにどのせいしの壁」があります。",
-        "オオスズメバチの限界温度はよんじゅうろくど。いっぽう、ニホンミツバチの限界はよんじゅうはちどなんです。",
-        "自分たちも倒れるギリギリいちど手前で、相手だけをサウナむしにしとるわけです。"
-      ],
+      "say": [],
       "cut": "",
       "why": "",
       "era": "",
@@ -209,29 +216,29 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Honeybee_thermal_defence02.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Slow_Motion_Bee_Flight_-_Close-up_video_of_honey_bees.webm",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Honeybee_thermal_defence02.jpg",
-        "https://commons.wikimedia.org/wiki/File:Apis_mellifera-pollinia.webm",
-        "https://commons.wikimedia.org/wiki/File:Black-tailed_hornet_(Vespa_ducalis_pulchra).webm",
-        "https://commons.wikimedia.org/wiki/File:Honey_bees_drinking_water.webm"
+        "https://commons.wikimedia.org/wiki/File:Slow_Motion_Bee_Flight_-_Close-up_video_of_honey_bees.webm",
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh04-oosuzumebachi-47do/zu_k04_thermal_wall.mp4",
+        "https://commons.wikimedia.org/wiki/File:Hornet_eating_a_butterfly_in_belgium.webm",
+        "https://commons.wikimedia.org/wiki/File:Honeybee_hive_entrance.webm"
       ]
     },
     {
-      "label": "偵察役を絶対に逃がさない命がけの勝負",
+      "label": "二酸化炭素",
       "headline": "",
       "lines": [
-        "しかも団子の中に二酸化炭素を充満させて、相手の体力を一気に奪い取ります。",
+        "さらに団子の内部に高濃度の二酸化炭素を充満させて、相手の体力を一気に奪い取ります。",
         "偵察役を生きて帰すと仲間を30匹呼ばれるため、最初の1匹を絶対に逃がしません。",
-        "小さな体で命がけの温度勝負、ギリギリすぎて見とるこっちが汗かくわ。"
+        "およそ30分間、500匹全員で必死に熱をキープし続けます。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "しかもだんごの中ににさんかたんそをじゅうまんさせて、相手の体力をいっきに奪い取ります。",
-        "ていさつやくを生きて帰すと仲間をさんじっぴき呼ばれるため、最初のいっぴきを絶対に逃がしません。",
-        "小さな体で命がけの温度勝負、ギリギリすぎて見とるこっちが汗かくわ。"
+        "さらにだんごのないぶにこうのうどのにさんかたんそをじゅうまんさせて、あいてのたいりょくをいっきにうばいとります。",
+        "偵察役を生きて帰すと仲間を30匹呼ばれるため、最初の1匹を絶対に逃がしません。",
+        "およそ30分間、500匹全員で必死に熱をキープし続けます。"
       ],
       "cut": "",
       "why": "",
@@ -241,11 +248,36 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Vespa_affinis_at_their_nest_(1).webm",
+      "image_url": "https://commons.wikimedia.org/wiki/File:2024-07-14_European_hornet_killing_a_cicada.webm",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Vespa_affinis_at_their_nest_(1).webm",
-        "https://commons.wikimedia.org/wiki/File:Murder_hornet,_f,_face_front_2020-10-01-18.49.11_ZS_PMax_UDR_(50409309148).jpg",
-        "https://commons.wikimedia.org/wiki/File:Western_Honey_Bee_(Apis_mellifera)_in_snapdragon.webm"
+        "https://commons.wikimedia.org/wiki/File:2024-07-14_European_hornet_killing_a_cicada.webm",
+        "https://commons.wikimedia.org/wiki/File:Paper_wasp_prey_hunting.webm",
+        "https://commons.wikimedia.org/wiki/File:Honeybee_thermal_defence02.jpg"
+      ]
+    },
+    {
+      "label": "オチ",
+      "headline": "",
+      "lines": [
+        "武器を持たない小さなハチが編み出した、世界でも珍しい熱の防衛術。",
+        "小さな体で命がけの温度勝負、ギリギリすぎて見とるこっちが汗かくわ！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Bee_on_Apple.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Bee_on_Apple.webm",
+        "https://commons.wikimedia.org/wiki/File:Slow_Motion_Bee_Flight_-_Close-up_video_of_honey_bees.webm"
       ]
     }
   ]

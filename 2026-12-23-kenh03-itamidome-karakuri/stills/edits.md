@@ -1,10 +1,10 @@
 # Cách edit từng cảnh
 
-- Cảnh 1 · 頭痛にも腰痛にも効く薬 どうやって痛い場所を見つける？ · ảnh 1: push-in (tự động)
-- Cảnh 2 · 痛い場所を探さず 血液に乗って全身へ拡散 · ảnh 1: pan-right (tự động) · ảnh 2: pull-back (tự động) · vào cảnh: fade (tự động)
-- Cảnh 3 · 痛み物質のスイッチを 全身で一斉にオフにする · ảnh 1: pull-back (tự động) · ảnh 2: pan-left (tự động) · vào cảnh: fade (tự động)
-- Cảnh 4 · 空腹で飲むとなぜ危険？ 胃の粘膜バリアまで消える · ảnh 1: pan-left (tự động) · ảnh 2: push-in (tự động) · ảnh 3: push-in · vào cảnh: fade (tự động)
-- Cảnh 5 · 胃を守る正しい飲み方 コップ1杯の水と一口の軽食 · ảnh 1: push-in (tự động) · ảnh 2: push-in · vào cảnh: fade (tự động)
+- Cảnh 1 · 頭痛にも腰痛にも効く薬の謎 · ảnh 1: hold · ảnh 2: push-in · ảnh 3: pull-back
+- Cảnh 2 · 小腸から吸収され頭から足先まで巡回 · ảnh 1: hold · ảnh 2: hold · ảnh 3: push-in · vào cảnh: fade
+- Cảnh 3 · 全身の痛みスイッチをまとめてオフに · ảnh 1: hold · ảnh 2: pan-right · ảnh 3: push-in · vào cảnh: hard
+- Cảnh 4 · 空腹で飲むと胃が荒れる本当の理由 · ảnh 1: push-in · ảnh 2: pull-back · vào cảnh: dip
+- Cảnh 5 · 一口の食べ物とたっぷりの水で胃を守る · ảnh 1: pan-left · ảnh 2: hold · ảnh 3: hold · ảnh 4: push-in · vào cảnh: fade
 
 Các kiểu chuyển động của ảnh: push-in, pull-back, pan-right, pan-left, rise, fall, close-up, reveal, punch-in, hold.
 Các kiểu vào cảnh: fade, page, hard, dip, flash, flip, slide, zoom.

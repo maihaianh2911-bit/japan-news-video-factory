@@ -1,22 +1,23 @@
 写真 / Ảnh
-- k02_01_ash_fuji_plume.mp4 — Cinema v3.0, CC0 — local:vfx:k02_01_ash_fuji_plume.mp4
-- 007 Volcano eruption of Litli-Hrútur in Iceland in 2023 Video by Giles Laurent.webm — Giles Laurent, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:007_Volcano_eruption_of_Litli-Hr%C3%BAtur_in_Iceland_in_2023_Video_by_Giles_Laurent.webm
-- Bezymianny Volcanic Eruption as Seen From JPSS (CIRA 2024-07-24 - nolabels).webm — JPSS imagery: CSU/CIRA &amp; NOAA/NESDIS, Public domain — https://commons.wikimedia.org/wiki/File:Bezymianny_Volcanic_Eruption_as_Seen_From_JPSS_(CIRA_2024-07-24_-_nolabels).webm
-- k02_02_ash_wall_tokyo.mp4 — Cinema v3.0, CC0 — local:vfx:k02_02_ash_wall_tokyo.mp4
-- k02_03_ash_shibuya_noon.mp4 — Cinema v3.0, CC0 — local:vfx:k02_03_ash_shibuya_noon.mp4
-- k02_04_ash_glass_shards.mp4 — Cinema v3.0, CC0 — local:vfx:k02_04_ash_glass_shards.mp4
-- Eyjafjallajokull-April-17.JPG — Árni Friðriksson, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Eyjafjallajokull-April-17.JPG
-- k02_05_ash_trains_halted.mp4 — Cinema v3.0, CC0 — local:vfx:k02_05_ash_trains_halted.mp4
-- k02_06_ash_wheel_rail.mp4 — Cinema v3.0, CC0 — local:vfx:k02_06_ash_wheel_rail.mp4
-- k02_07_rain_ash_tokyo.mp4 — Cinema v3.0, CC0 — local:vfx:k02_07_rain_ash_tokyo.mp4
-- k02_08_ash_powerline_arc.mp4 — Cinema v3.0, CC0 — local:vfx:k02_08_ash_powerline_arc.mp4
-- k02_09_ash_dry_faucet.mp4 — Cinema v3.0, CC0 — local:vfx:k02_09_ash_dry_faucet.mp4
-- k02_10_rain_highway_stuck.mp4 — Cinema v3.0, CC0 — local:vfx:k02_10_rain_highway_stuck.mp4
-- k02_11_ash_ac_clogged.mp4 — Cinema v3.0, CC0 — local:vfx:k02_11_ash_ac_clogged.mp4
+- Bromo Java Indonesia 20220820 055918.webm — Jakub Hałun, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Bromo_Java_Indonesia_20220820_055918.webm
+- Mt.Fuji from Mierula.jpg — Gifu-sizu, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:Mt.Fuji_from_Mierula.jpg
+- zu_k02_ash_map.mp4 — 内閣府「富士山広域降灰対策検討ワーキンググループ」資料を基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh02-fujisan-garasu-hai/zu_k02_ash_map.mp4
+- Shibuya Crossing, Tokyo, Japan (video).webm — Basile Morin, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Tokyo,_Japan_(video).webm
+- Shinjuku 2006-02-22 a.jpg — noface, Public domain — https://commons.wikimedia.org/wiki/File:Shinjuku_2006-02-22_a.jpg
+- MtStHelensAsh1980eruption.jpg — Wilson44691, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:MtStHelensAsh1980eruption.jpg
+- Shinkansen N700 Series Bullet Train Tokyo Station by Don Ramey Logan.webm — Don Ramey Logan, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Shinkansen_N700_Series_Bullet_Train_Tokyo_Station_by_Don_Ramey_Logan.webm
+- Yamanote Line and Yurakucho Station from the Imperial Hotel (3205283292).jpg — neepster, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — https://commons.wikimedia.org/wiki/File:Yamanote_Line_and_Yurakucho_Station_from_the_Imperial_Hotel_(3205283292).jpg
+- zu_k02_infra_stop.mp4 — 内閣府・広域降灰の影響試算データを基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh02-fujisan-garasu-hai/zu_k02_infra_stop.mp4
+- Insulators and electricity pylon.JPG — おむこさん志望, CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — https://commons.wikimedia.org/wiki/File:Insulators_and_electricity_pylon.JPG
+- Japanese Transmission tower 2022-05.jpg — Minirexs, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Japanese_Transmission_tower_2022-05.jpg
+- Shinjuku night view.jpg — mrhayata from Tokyo, Japan, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — https://commons.wikimedia.org/wiki/File:Shinjuku_night_view.jpg
+- Kanamachi-water purification plant.JPG — Mayuno, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Kanamachi-water_purification_plant.JPG
+- Ash in Yogyakarta during the 2014 eruption of Kelud 01.jpg — Crisco 1492, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Ash_in_Yogyakarta_during_the_2014_eruption_of_Kelud_01.jpg
+- Tokyo Skytree from a distance.webm — The Nature Box, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Tokyo_Skytree_from_a_distance.webm
 - 宝永大噴火を描いた絵図「夜ルの景気」(静岡県沼津市土屋博氏所蔵).jpg — 内閣府 防災担当, Public domain — https://commons.wikimedia.org/wiki/File:%E5%AE%9D%E6%B0%B8%E5%A4%A7%E5%99%B4%E7%81%AB%E3%82%92%E6%8F%8F%E3%81%84%E3%81%9F%E7%B5%B5%E5%9B%B3%E3%80%8C%E5%A4%9C%E3%83%AB%E3%81%AE%E6%99%AF%E6%B0%97%E3%80%8D(%E9%9D%99%E5%B2%A1%E7%9C%8C%E6%B2%BC%E6%B4%A5%E5%B8%82%E5%9C%9F%E5%B1%8B%E5%8D%9A%E6%B0%8F%E6%89%80%E8%94%B5).jpg
-- k02_12_kotoba_emergency_water.mp4 — Cinema v3.0, CC0 — local:vfx:k02_12_kotoba_emergency_water.mp4
+- A bottle of Aqua mineral water.JPG — Midori, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:A_bottle_of_Aqua_mineral_water.JPG
 
 音楽 / Nhạc nền
-- kagaku-scifi-tension — Local, CC0 — local:music:1
+- kagaku-scifi-tension.mp3 — Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0), CC BY / Public Domain — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/kagaku-scifi-tension.mp3
 
 VOICEVOX:青山龍星
