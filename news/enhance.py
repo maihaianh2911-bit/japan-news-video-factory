@@ -19,11 +19,11 @@ CODEFORMER_MODEL = MODELS_DIR / "codeformer.onnx"
 SIDE = 540
 SOFT = 12
 _ON_CI = os.environ.get("GITHUB_ACTIONS") == "true"
-SMALL = 720 if _ON_CI else 1200     # Cinema v3.0: upscale 720p–1080p archival photos to full 2K zoom headroom locally
-TARGET = 1360 if _ON_CI else 1680
-LONGEST = 1920 if _ON_CI else 2560
-STRETCH = 1.33
-MIX = 0.65
+SMALL = 680                         # Only super-resolve genuinely low-res archival images; keep 720p-4K grain natural
+TARGET = 1360
+LONGEST = 1920
+STRETCH = 1.28
+MIX = 0.38                          # Gentle 38% detail blend with Lanczos so textures never look waxy or plastic
 TILE, PAD = 256, 12
 LAPLACE = ImageFilter.Kernel((3, 3), (0, 1, 0, 1, -4, 1, 0, 1, 0), scale=1, offset=128)
 WARNED = []
@@ -88,7 +88,11 @@ def session():
 
 @lru_cache(maxsize=1)
 def _codeformer_session():
-    if _ON_CI or os.environ.get("NEWS_DISABLE_CODEFORMER") == "1" or not CODEFORMER_MODEL.is_file():
+    # Disabled by default to prevent waxy/plastic AI face hallucination on real photographs; opt-in via NEWS_ENABLE_CODEFORMER=1.
+    if (_ON_CI
+            or os.environ.get("NEWS_ENABLE_CODEFORMER") != "1"
+            or os.environ.get("NEWS_DISABLE_CODEFORMER") == "1"
+            or not CODEFORMER_MODEL.is_file()):
         return None
     try:
         import onnxruntime
@@ -176,9 +180,9 @@ def four_times(image):
 
 
 def finer(image):
-    """Super-resolve images below 2K zoom headroom so vertical 9:16 pans & close-ups remain razor-sharp."""
+    """Super-resolve genuinely small archival images (<1150px longest or <680px shortest) without over-processing HD photos."""
     factor = min(4.0, TARGET / min(image.size), LONGEST / max(image.size))
-    if (min(image.size) >= SMALL and max(image.size) >= (960 if _ON_CI else 1600)) or factor < 1.15:
+    if (min(image.size) >= SMALL and max(image.size) >= (960 if _ON_CI else 1150)) or factor < 1.22:
         return image
     size = (round(image.width * factor), round(image.height * factor))
     plain = image.resize(size, Image.Resampling.LANCZOS)

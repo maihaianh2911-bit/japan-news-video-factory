@@ -26,7 +26,11 @@ def preload_cuda_ort(ort) -> list[str]:
         _CUDA_PRELOADED = True
         if os.name == "nt":
             try:
-                for sp in site.getsitepackages():
+                cand_sites = list(site.getsitepackages())
+                user_site = site.getusersitepackages()
+                if isinstance(user_site, str) and user_site not in cand_sites:
+                    cand_sites.append(user_site)
+                for sp in cand_sites:
                     nv_root = Path(sp) / "nvidia"
                     if nv_root.is_dir():
                         for bin_dir in nv_root.glob("*/bin"):

@@ -33,6 +33,9 @@ def _cjk_font(size=42):
             return ImageFont.truetype(path, size)
     except Exception:
         pass
+    for local_font in (ROOT / "fonts" / "MPLUS1p-Black.ttf", ROOT / "fonts" / "NotoSerifJP-wght.ttf"):
+        if local_font.is_file():
+            return ImageFont.truetype(str(local_font), size)
     return ImageFont.load_default(size)
 
 

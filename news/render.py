@@ -635,9 +635,9 @@ def _kagaku_tokens(seg: str, width: int, face) -> list[str]:
 
 
 def _kagaku_caption_chunks(line: str) -> list[str]:
-    """Semantic, balanced 1-2 row caption chunker for 2-tier knowledge channels (TikTok Safe-Zone width <= 768px)."""
+    """Semantic, balanced 1-2 row caption chunker for 2-tier knowledge channels (centered symmetric width <= 736px)."""
     face = _clean_2tier_font(56)
-    width = 768
+    width = 736
     tokens = _kagaku_tokens(line, width, face)
     if not tokens:
         return []
@@ -842,7 +842,7 @@ ON_PICTURE = ("story", "ink", "full")   # frames whose headline and quote are pr
 def box_height(name):
     """Height of the picture in the frame of the style `name` (for what is cut to fit it: a clip)."""
     if name == "yasei":
-        return 884
+        return 928
     if name == "okane":
         return 1350
     if name == "kiroku":
@@ -1800,45 +1800,57 @@ def _kagaku_fast_grade(picture: Image.Image) -> Image.Image:
 
 
 def nazo_grade(picture):
-    if style.jintai:   # "jintai": keep central skin, hands, anatomy, MRI & microscopy crisp, deep MRI-slate top/foot veil
+    if style.jintai:   # "jintai": natural clinical clarity, zero plastic oversharpening, deep MRI-slate top/foot veil
         if picture.info.get("zu_exact"):
             graded = picture.convert("RGBA")
             graded.alpha_composite(faded(jintai_shade(), 0.72))
             return graded.convert("RGB")
-        vivid = ImageEnhance.Color(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.07)).enhance(1.08)
-        vivid = vivid.filter(ImageFilter.UnsharpMask(radius=1.0, percent=90, threshold=3))
+        vivid = ImageEnhance.Color(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.03)).enhance(1.03)
+        vivid = vivid.filter(ImageFilter.UnsharpMask(radius=0.95, percent=44, threshold=4))
         graded = vivid.convert("RGBA")
         graded.alpha_composite(jintai_shade())
         return graded.convert("RGB")
-    if style.tabi:   # "tabi": keep central aircraft, cruise ship, hotel & world scenery crisp, deep navy top/foot contrast over bright skies/clouds
-        vivid = ImageEnhance.Color(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.06)).enhance(1.09)
-        vivid = vivid.filter(ImageFilter.UnsharpMask(radius=1.0, percent=90, threshold=3))
+    if style.tabi:   # "tabi": natural rail/aviation photography grade, deep navy top/foot contrast
+        if picture.info.get("zu_exact"):
+            graded = picture.convert("RGBA")
+            graded.alpha_composite(faded(tabi_shade(), 0.72))
+            return graded.convert("RGB")
+        vivid = ImageEnhance.Color(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.03)).enhance(1.03)
+        vivid = vivid.filter(ImageFilter.UnsharpMask(radius=0.95, percent=44, threshold=4))
         graded = vivid.convert("RGBA")
         graded.alpha_composite(tabi_shade())
         return graded.convert("RGB")
-    if style.shoku:   # "shoku": keep central food crisp & appetizing, deep top/foot contrast for white milk/rice/yogurt
-        vivid = ImageEnhance.Color(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.06)).enhance(1.08)
-        vivid = vivid.filter(ImageFilter.UnsharpMask(radius=1.0, percent=92, threshold=3))
+    if style.shoku:   # "shoku": natural appetizing food tone (no waxy oversaturation), deep top/foot contrast
+        if picture.info.get("zu_exact"):
+            graded = picture.convert("RGBA")
+            graded.alpha_composite(faded(shoku_shade(), 0.72))
+            return graded.convert("RGB")
+        vivid = ImageEnhance.Color(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.03)).enhance(1.03)
+        vivid = vivid.filter(ImageFilter.UnsharpMask(radius=0.95, percent=45, threshold=4))
         graded = vivid.convert("RGBA")
         graded.alpha_composite(shoku_shade())
         return graded.convert("RGB")
-    if style.yasei:   # "yasei": vibrant wildlife fur/eyes & deep-sea bioluminescence, 100% uncovered center
-        vivid = ImageEnhance.Color(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.06)).enhance(1.09)
+    if style.yasei:   # "yasei": natural wildlife fur/insect detail, 100% uncovered center
+        vivid = ImageEnhance.Color(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.04)).enhance(1.04)
         graded = vivid.convert("RGBA")
         graded.alpha_composite(faded(meiga_shade(), 0.66))
         return graded.convert("RGB")
-    if style.edo:   # "edo": warm washi woodblock/archive contrast + dedicated sumi-ink top/foot readability shade
+    if style.edo:   # "edo": authentic warm washi woodblock/archive tone + sumi-ink top/foot readability shade
         if picture.info.get("zu_exact"):
             graded = picture.convert("RGBA")
             graded.alpha_composite(faded(edo_shade(), 0.78))
             return graded.convert("RGB")
-        warm = ImageEnhance.Color(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.05)).enhance(1.04)
+        warm = ImageEnhance.Color(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.03)).enhance(1.02)
         graded = warm.convert("RGBA")
         graded.alpha_composite(edo_shade())
         return graded.convert("RGB")
-    if style.jinja:   # "jinja": vivid vermilion torii & cedar greens, 100% uncovered center, deep top/foot contrast for sky & white gravel
-        sacred = ImageEnhance.Color(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.05)).enhance(1.07)
-        sacred = sacred.filter(ImageFilter.UnsharpMask(radius=1.0, percent=88, threshold=3))
+    if style.jinja:   # "jinja": natural cedar/stone/vermilion photography grade, deep top/foot contrast
+        if picture.info.get("zu_exact"):
+            graded = picture.convert("RGBA")
+            graded.alpha_composite(faded(jinja_shade(), 0.72))
+            return graded.convert("RGB")
+        sacred = ImageEnhance.Color(ImageEnhance.Contrast(picture.convert("RGB")).enhance(1.03)).enhance(1.03)
+        sacred = sacred.filter(ImageFilter.UnsharpMask(radius=0.95, percent=42, threshold=4))
         graded = sacred.convert("RGBA")
         graded.alpha_composite(jinja_shade())
         return graded.convert("RGB")
@@ -2064,31 +2076,32 @@ def meiga_label(words):
     draw = ImageDraw.Draw(layer)
     family = style.family if (style.kagaku or style.yasei or style.okane or style.shoku or style.tabi or style.jintai) else "Serif"
     mark = uchu_mark()
-    max_big = (76 if style.edo else 78 if style.jinja else 80 if style.shoku
-               else 82 if (style.tabi or style.jintai)
-               else 90 if style.kagaku else (92 if family == "Sans" else 96))
-    min_big = 52 if style.edo else (54 if (style.shoku or style.jinja or style.kagaku or style.tabi or style.jintai) else 56)
-    rows, size = fit(big.strip(), 840 if style.kagaku else 980, max_big, 2, smallest=min_big)
+    max_big = (68 if style.edo else 70 if style.jinja else 72 if style.shoku
+               else 72 if (style.tabi or style.jintai)
+               else 80 if style.kagaku else (92 if family == "Sans" else 96))
+    min_big = 48 if (style.edo or style.shoku or style.jinja or style.kagaku or style.tabi or style.jintai) else 56
+    rows, size = fit(big.strip(), 860 if style.kagaku else 940, max_big, 2, smallest=min_big)
     face = (mincho_font(size) if (style.edo or style.jinja)
             else tabi_font(size) if (style.kagaku or style.tabi or style.jintai)
             else shoku_font(size) if style.shoku else face_of(family, size, True))
-    if style.kagaku:
-        while size > 46 and any(face.getlength(r) > 950 for r in rows.splitlines()):
-            size -= 2
-            face = tabi_font(size)
+    while size > 46 and any(face.getlength(r) > 948 for r in rows.splitlines()):
+        size -= 2
+        face = (mincho_font(size) if (style.edo or style.jinja)
+                else tabi_font(size) if (style.kagaku or style.tabi or style.jintai)
+                else shoku_font(size) if style.shoku else face_of(family, size, True))
     stroke_w = 10 if style.kagaku else (8 if (style.shoku or style.jinja or style.tabi or style.jintai) else (7 if (family == "Sans" or style.edo) else 6))
-    y = 24
-    for row in rows.splitlines():
+    y = 20
+    row_list = rows.splitlines()
+    for row in row_list:
         draw_marked_row(draw, y, row, face, "#ffffff", mark, stroke_w, "#050505")
-        y += size + (14 if (style.edo or style.shoku or style.jinja or style.kagaku)
-                     else 16 if (style.tabi or style.jintai) else 20)
-    if is_clean_2tier_style():
-        small = ""  # Clean 2-tier HUD: 1 crisp top headline + 1 bottom karaoke glass caption (never squished 2nd sub-headline)
+        y += size + (12 if is_clean_2tier_style() else 20)
+    if style.kagaku or (is_clean_2tier_style() and len(row_list) >= 2):
+        small = ""  # Keep 2-row top headlines clean without pushing below y=405; allow 1-row + crisp sub-headline on K3/K8/K9/K10/K11
     if small.strip():
         words_small, small_size = fit(
-            small.strip(), 940,
-            42 if (style.edo or style.shoku or style.jinja or style.kagaku or style.tabi or style.jintai) else 44,
-            1, smallest=30,
+            small.strip(), 920,
+            38 if is_clean_2tier_style() else 44,
+            1, smallest=28,
         )
         sub_colour = ("#99f6e4" if style.jintai else "#7dd3fc" if style.tabi else "#7ef9ff" if style.kagaku else "#86efac" if style.yasei
                       else "#ffd166" if style.shoku else "#ffe08a" if style.jinja else "#ffe8a3" if style.okane
@@ -2096,7 +2109,7 @@ def meiga_label(words):
         sub_face = (mincho_font(small_size) if (style.edo or style.jinja)
                     else tabi_font(small_size) if (style.tabi or style.jintai)
                     else shoku_font(small_size) if style.shoku else face_of(family, small_size, True))
-        draw_marked_row(draw, y + 6, words_small, sub_face, sub_colour, sub_colour,
+        draw_marked_row(draw, y + 4, words_small, sub_face, sub_colour, sub_colour,
                         6 if (style.edo or style.shoku or style.jinja or style.tabi or style.jintai) else 5, "#050505")
     soft = ImageChops.offset(layer.getchannel("A"), 0, 7).filter(ImageFilter.GaussianBlur(10))
     shadow = Image.new("RGBA", layer.size, (0, 0, 0, 0))
@@ -2106,11 +2119,7 @@ def meiga_label(words):
     box = layer.getbbox() or (0, 0, 1, 1)
     cropped = layer.crop(box)
     if is_clean_2tier_style():
-        max_h = 152
-        if cropped.height > max_h:
-            sc = max_h / cropped.height
-            cropped = cropped.resize((max(1, round(cropped.width * sc)), max_h), Image.Resampling.LANCZOS)
-        return cropped, ((W - cropped.width) // 2, 254)
+        return cropped, ((W - cropped.width) // 2, 248)
     top_y = MEIGA_LABEL_Y - 24 + box[1]
     return cropped, (box[0], top_y)
 
@@ -2360,74 +2369,61 @@ def uchu_mark():
 
 @lru_cache(maxsize=32)
 def uchu_edge_ribbon(words):
-    """Slim non-blocking bottom-edge summary/rule/ingredient ribbon (y=1726) for kagaku, yasei, mukashi, okane, shoku, jinja, edo, tabi, jintai."""
+    """Centered Japanese TV data/etiquette/ingredient ribbon (`y = 1392..1452`, `pill_w <= 792`, `x = 144..936`)
+    strictly inside TikTok Safe-Zone (`y < 1480`, `x < 940`) for jintai, edo, shoku, jinja, tabi."""
     clean = " ".join(words.splitlines()).strip()
     if style.shoku or style.jinja or style.tabi or style.edo or style.jintai:
         if style.jinja:
             clean = re.sub(r"^(正しい作法|神社の作法|参拝の心得|年末年始の心得|作法|マナー)[：:]\s*", "", clean)
             badge_txt, face_fn = "正しい作法", mincho_font
-            card_fill, outline_col, badge_fill = (15, 10, 8, 236), (255, 207, 86, 220), (184, 29, 19, 255)
-            row1_col, row2_col = "#fff8e7", "#ffe49e"
+            card_fill, outline_col, badge_fill = (15, 10, 8, 232), (255, 207, 86, 210), (184, 29, 19, 255)
+            row1_col = "#fff8e7"
         elif style.edo:
             clean = re.sub(r"^(江戸史料|史料記録|江戸データ|当時の物価|現代換算|暮らし|史料|記録)[：:]\s*", "", clean)
             badge_txt, face_fn = "江戸史料", mincho_font
-            card_fill, outline_col, badge_fill = (14, 10, 8, 236), (242, 193, 78, 220), (158, 27, 20, 255)
-            row1_col, row2_col = "#fff8e7", "#f5d78e"
+            card_fill, outline_col, badge_fill = (14, 10, 8, 232), (242, 193, 78, 210), (158, 27, 20, 255)
+            row1_col = "#fff8e7"
         elif style.jintai:
             clean = re.sub(r"^(人体データ|医学データ|脳科学データ|生体データ|研究データ|実験データ|ポイント)[：:]\s*", "", clean)
             badge_txt, face_fn = "人体データ", tabi_font
-            card_fill, outline_col, badge_fill = (6, 18, 22, 238), (79, 240, 200, 220), (15, 118, 110, 255)
-            row1_col, row2_col = "#ecfeff", "#99f6e4"
+            card_fill, outline_col, badge_fill = (6, 18, 22, 234), (79, 240, 200, 210), (15, 118, 110, 255)
+            row1_col = "#ecfeff"
         elif style.tabi:
             clean = re.sub(r"^(現地データ|旅の裏知識|乗り物データ|世界データ|ポイント)[：:]\s*", "", clean)
             badge_txt, face_fn = "現地データ", tabi_font
-            card_fill, outline_col, badge_fill = (8, 16, 28, 236), (125, 211, 252, 220), (11, 79, 138, 255)
-            row1_col, row2_col = "#f0f9ff", "#ffe599"
+            card_fill, outline_col, badge_fill = (8, 16, 28, 234), (125, 211, 252, 210), (11, 79, 138, 255)
+            row1_col = "#f0f9ff"
         else:
+            clean = re.sub(r"^(原材料チェック|食品データ|栄養データ|調理ポイント|ポイント)[：:]\s*", "", clean)
             badge_txt, face_fn = "原材料チェック", shoku_font
-            card_fill, outline_col, badge_fill = (16, 11, 8, 232), (255, 183, 3, 215), (196, 26, 26, 255)
-            row1_col, row2_col = "#fffbeb", "#ffe699"
-        badge_face = face_fn(28)
-        badge_w = round(badge_face.getlength(badge_txt)) + 36
-        body_room = 956 - badge_w - 40
-        sz = 36
-        explicit_parts = [p.strip() for p in re.split(r"[｜|]", clean, maxsplit=1) if p.strip()]
-        if len(explicit_parts) == 2:
-            rows = [p.replace("｜", "／") for p in explicit_parts]
-            sz = 33
-            while sz > 26 and any(face_fn(sz).getlength(r) > body_room for r in rows):
+            card_fill, outline_col, badge_fill = (16, 11, 8, 230), (255, 183, 3, 210), (196, 26, 26, 255)
+            row1_col = "#fffbeb"
+        badge_face = face_fn(25)
+        badge_w = round(badge_face.getlength(badge_txt)) + 28
+        body_room = 792 - badge_w - 36
+        one_line = clean.replace("｜", "・").replace("|", "・").strip()
+        sz = 30
+        while sz > 15 and face_fn(sz).getlength(one_line) > body_room:
+            sz -= 1
+        if face_fn(sz).getlength(one_line) > body_room and "・" in one_line:
+            one_line = one_line.split("・")[0].strip()
+            sz = 29
+            while sz > 15 and face_fn(sz).getlength(one_line) > body_room:
                 sz -= 1
-        else:
-            clean = clean.replace("｜", "／")
-            rows = [clean]
-            while sz >= 30 and face_fn(sz).getlength(clean) > body_room:
-                sz -= 2
-            if face_fn(sz).getlength(clean) > body_room:
-                sz = 33
-                mid = len(clean) // 2
-                cut = next((c for off in range(min(12, mid)) for c in (mid + off, mid - off)
-                            if 4 <= c <= len(clean) - 4 and clean[c - 1] in "、・／：」＋はをがのにでへ"), mid)
-                rows = [clean[:cut].strip(), clean[cut:].strip()]
-                while sz > 28 and any(face_fn(sz).getlength(r) > body_room for r in rows):
-                    sz -= 1
         body_face = face_fn(sz)
-        max_rw = max(round(body_face.getlength(r)) for r in rows)
-        pill_w = min(1008, badge_w + max_rw + 56)
-        pill_h = 74 if len(rows) == 1 else (sz * 2 + 34)
+        rw = min(body_room, round(body_face.getlength(one_line)))
+        pill_w = min(792, badge_w + rw + 38)
+        pill_h = 58
         layer = Image.new("RGBA", (pill_w, pill_h), (0, 0, 0, 0))
         draw = ImageDraw.Draw(layer)
-        draw.rounded_rectangle((0, 0, pill_w - 1, pill_h - 1), 16, fill=card_fill, outline=outline_col, width=2)
-        draw.rounded_rectangle((10, 10, 10 + badge_w, pill_h - 11), 10, fill=badge_fill)
-        draw.text((10 + badge_w // 2, pill_h // 2), badge_txt, font=badge_face, fill="#ffffff", anchor="mm")
-        body_cx = 10 + badge_w + (pill_w - 10 - badge_w) // 2
-        if len(rows) == 1:
-            draw.text((body_cx, pill_h // 2), rows[0], font=body_face, fill=row1_col, anchor="mm")
-        else:
-            y0 = (pill_h - (sz * 2 + 8)) // 2 + sz // 2
-            draw.text((body_cx, y0), rows[0], font=body_face, fill=row1_col, anchor="mm")
-            draw.text((body_cx, y0 + sz + 8), rows[1], font=body_face, fill=row2_col, anchor="mm")
-        top_y = 1718 if len(rows) == 1 else 1692
-        return layer, ((W - pill_w) // 2, top_y)
+        draw.rounded_rectangle((0, 0, pill_w - 1, pill_h - 1), 14, fill=card_fill, outline=outline_col, width=2)
+        draw.rounded_rectangle((8, 8, 8 + badge_w, pill_h - 9), 9, fill=badge_fill)
+        draw.text((8 + badge_w // 2, pill_h // 2), badge_txt, font=badge_face, fill="#ffffff", anchor="mm")
+        text_clip_w = max(16, pill_w - (8 + badge_w + 12) - 10)
+        text_sub = Image.new("RGBA", (text_clip_w, pill_h), (0, 0, 0, 0))
+        ImageDraw.Draw(text_sub).text((max(0, (text_clip_w - rw) // 2), pill_h // 2), one_line, font=body_face, fill=row1_col, anchor="lm")
+        layer.alpha_composite(text_sub, (8 + badge_w + 12, 0))
+        return layer, ((W - pill_w) // 2, 1394)
     clean = clean.replace("｜", "／")
     family = style.family if (style.kagaku or style.yasei or style.okane or style.shoku or style.tabi or style.jintai) else "Serif"
     fitted, size = fit(clean, 910, 36, 1, smallest=26)
@@ -2528,14 +2524,14 @@ def adaptive_photo_is_landscape(photo) -> bool:
 
 
 def adaptive_window_height(photo) -> int:
-    """Compute natural moving-window height (`640..836px`) for a landscape asset so full horizontal detail stays visible."""
+    """Compute natural moving-window height (`620..760px`) for a landscape asset so full horizontal detail stays visible."""
     if photo is None:
-        return STAGE_4_3_H
+        return 748
     w, h = photo.image.size
     aspect = w / max(1.0, float(h))
     if getattr(photo, "fit", "") == "contain":
-        return max(640, min(840, round(W / max(1.18, min(aspect, 1.75)))))
-    return max(640, min(836, round((W / max(0.95, min(aspect, 1.85))) * 1.05)))
+        return max(620, min(760, round(W / max(1.22, min(aspect, 1.75)))))
+    return max(620, min(760, round((W / max(1.02, min(aspect, 1.85))) * 1.02)))
 
 
 def edo_photo_is_horizontal(photo) -> bool:
@@ -2548,16 +2544,16 @@ def adaptive_blur_plate(stage_shot: Image.Image, photo=None) -> Image.Image:
         return nazo_grade(stage_shot)
     shown = stage_shot.convert("RGB")
     win_h = shown.height
-    win_top = max(408, min(540, round(826 - win_h / 2)))
+    win_top = max(412, min(492, round(794 - win_h / 2)))
 
-    # Fast live moving blurred 9:16 backdrop from the current camera frame itself (moves subtly with foreground!)
+    # Fast live moving blurred 9:16 backdrop from the current camera frame itself (toned down for calm TV studio look)
     sw_small = 96
     sh_small = max(54, round(sw_small * win_h / W))
     small = shown.resize((sw_small, sh_small), Image.Resampling.BILINEAR)
     crop_w = max(16, min(sw_small, round(sh_small * W / H)))
     ox = (sw_small - crop_w) // 2
-    bg_small = small.crop((ox, 0, ox + crop_w, sh_small)).filter(ImageFilter.GaussianBlur(3.8))
-    bg_small = ImageEnhance.Color(ImageEnhance.Brightness(bg_small).enhance(0.38)).enhance(0.84)
+    bg_small = small.crop((ox, 0, ox + crop_w, sh_small)).filter(ImageFilter.GaussianBlur(4.2))
+    bg_small = ImageEnhance.Color(ImageEnhance.Brightness(bg_small).enhance(0.32)).enhance(0.72)
     plate = bg_small.resize((W, H), Image.Resampling.BICUBIC).convert("RGBA")
 
     # Soft studio shadow behind the moving foreground window
@@ -2565,12 +2561,10 @@ def adaptive_blur_plate(stage_shot: Image.Image, photo=None) -> Image.Image:
     ImageDraw.Draw(sh).rectangle((0, win_top - 10, W, win_top + win_h + 14), fill=(0, 0, 0, 175))
     plate.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
 
-    if style.shoku:
-        shown = ImageEnhance.Color(shown.point(_contrast_lut(1.06))).enhance(1.08)
-    elif style.jinja or style.tabi or style.jintai:
-        shown = ImageEnhance.Color(shown.point(_contrast_lut(1.05))).enhance(1.07)
+    if style.shoku or style.jinja or style.tabi or style.jintai:
+        shown = ImageEnhance.Color(shown.point(_contrast_lut(1.03))).enhance(1.02)
     elif style.edo or style.kagaku:
-        shown = shown.point(_contrast_lut(1.04))
+        shown = shown.point(_contrast_lut(1.02))
 
     plate.paste(shown, (0, win_top))
     d = ImageDraw.Draw(plate)
@@ -2793,7 +2787,7 @@ def uchu_layout(beat, release, has_photo):
                 top_text = f"【{top_text}】{clean_head}" if len(top_text) <= 4 else f"{top_text}｜{clean_head}"
         art, at = uchu_label(top_text)
         parts.append(("row", art, at, 0))
-    if specialized and not is_clean_2tier_style() and beat.evidence:
+    if (specialized and not style.kagaku) and beat.evidence:
         ribbon, ribbon_at = uchu_edge_ribbon(beat.evidence)
         parts.append(("row", ribbon, ribbon_at, 1))
     return image, Image.new("RGBA", (W, H), (0, 0, 0, 0)), [part for part in parts if part]
@@ -4378,21 +4372,19 @@ class Scene:
         height = height or self.height
         if photo.footage:   # a clip plays at its own speed (slowed when it is shorter than its place), closing in a little
             frame = photo.footage.at(local * length, length + PHOTO_FADE)
-            if (style.kiroku or style.edo or style.jintai) and height == H and frame.size == (W, H):
+            if (style.kiroku or is_clean_2tier_style()) and height == H and frame.size == (W, H):
                 frame = frame.copy()
                 frame.info["zu_exact"] = True
-                return frame   # 1080x1920 kiroku_zu map/figure clip: 1:1 pixel-exact, never crop edge labels
+                return frame   # 1080x1920 diagram/figure clip: 1:1 pixel-exact, never crop edge labels
             return view(frame, height, 1.0 + (0.13 if style.kagaku else 0.05) * clamp(local, 0.0, 1.25),
                         *(photo.focus if style.kagaku else (0.5, 0.5)))
         if photo.clip:   # a moving picture: its frame at this moment, then the move over it; a clip shorter than
             # its place plays a little slower so that it lasts (the goods channel shows one clip a product)
             rate = min(1.0, photo.clip.length() / max(0.1, length + PHOTO_FADE))
             cframe = clip_frame(photo, local * length * rate)
-            if (style.kiroku or style.edo or style.jintai) and height == H and cframe.size == (W, H):
+            if (style.kiroku or is_clean_2tier_style()) and height == H and cframe.size == (W, H):
                 cframe.info["zu_exact"] = True
-                return cframe   # 1080x1920 kiroku_zu map/figure clip: 1:1 pixel-exact, never crop edge labels
-            if style.kagaku and height == H and cframe.size == (W, H):
-                return cframe   # 1080x1920 kagaku 30fps VFX cinema clip: 1:1 frame-accurate playback + kagaku_shade
+                return cframe   # 1080x1920 diagram/figure clip: 1:1 pixel-exact, never crop edge labels
             photo = replace(photo, image=cframe, depth=False)
         if photo.move:
             return named_photo(photo, local, photo.move, length, height, delay=0.0 if number else self.arrival)
@@ -5028,24 +5020,26 @@ def _clean_2tier_palette():
     return "kagaku", (4, 9, 22, 196), (56, 189, 248, 138), (165, 243, 252, 175), "#ffe14d"
 
 
+_SCENE_HAS_RIBBON = False
+
+
 @lru_cache(maxsize=160)
 def _kagaku_caption_layers(style_key: str, keywords_key: tuple, caption: str) -> tuple[Image.Image, Image.Image, Image.Image, list[list[float]], int]:
-    """Pre-render (backdrop_plate, pale_text, active_text, char_x_edges, box_height) inside TikTok Safe-Zone (`x <= 912`, `y <= 1445`)."""
+    """Pre-render centered (backdrop_plate, pale_text, active_text, char_x_edges, box_height) (`cx = 540`, `pill_w <= 792`)."""
     _, bg_rgba, border_rgba, shine_rgba, mark_hex = _clean_2tier_palette()
     rows = [r for r in caption.splitlines() if r.strip()] or [""]
     cap_size = 56
     face = _clean_2tier_font(cap_size)
-    while cap_size > 42 and any(face.getlength(r) > 768 for r in rows):
+    while cap_size > 42 and any(face.getlength(r) > 736 for r in rows):
         cap_size -= 2
         face = _clean_2tier_font(cap_size)
-    step = cap_size + 16
-    pad_y = 18
+    step = cap_size + 15
+    pad_y = 16
     box_h = step * len(rows) + pad_y * 2 - 12
     max_w = max((round(face.getlength(r)) for r in rows), default=200)
-    pill_w = min(836, max(310, max_w + 68))
-    cx_mid = 486 if pill_w > 750 else (W // 2)
-    px0 = max(36, min(912 - pill_w, cx_mid - pill_w // 2))
-    box_cx = px0 + pill_w / 2.0
+    pill_w = min(792, max(310, max_w + 56))
+    px0 = (W - pill_w) // 2
+    box_cx = W / 2.0
 
     plate = Image.new("RGBA", (W, box_h + 28), (0, 0, 0, 0))
     pdraw = ImageDraw.Draw(plate)
@@ -5097,11 +5091,13 @@ def _kagaku_caption_layers(style_key: str, keywords_key: tuple, caption: str) ->
 
 
 def draw_kagaku_caption(image, caption, age=1.0, span=None, marks=()):
-    """Crisp 2-tier glass-box HUD caption with mora-level karaoke sweep and automatic number/keyword highlights."""
+    """Crisp centered glass-box HUD caption with mora-level karaoke sweep and automatic number/keyword highlights."""
     skey, *_ = _clean_2tier_palette()
     plate, pale, full, edges, box_h = _kagaku_caption_layers(skey, tuple(KEYWORDS), caption)
     amount = ease(age / 0.14) if age < 0.14 else 1.0
-    top = min(1456 - box_h, KAGAKU_CAPTION_Y - (box_h + 16) // 2 + round(10 * (1.0 - amount)))
+    cy_target = 1288 if _SCENE_HAS_RIBBON else KAGAKU_CAPTION_Y
+    max_bot = 1380 if _SCENE_HAS_RIBBON else 1456
+    top = min(max_bot - box_h, cy_target - (box_h + 16) // 2 + round(10 * (1.0 - amount)))
 
     p_layer = faded(plate, amount) if amount < 1.0 else plate
     image.paste(p_layer, (0, top), p_layer)
@@ -5358,20 +5354,21 @@ def draw_nazo_quote(image, line, age, hook):
         line = line.rstrip("、")
     if is_clean_2tier_style():
         _, bg_rgba, _, _, mark_hex = _clean_2tier_palette()
-        words, size = fit(line, 740, 62, 3, smallest=42)
+        words, size = fit(line, 728, 60, 3, smallest=42)
         rows = words.splitlines()
         face = _clean_2tier_font(size)
-        while size > 40 and any(face.getlength(r) > 768 for r in rows):
+        while size > 40 and any(face.getlength(r) > 736 for r in rows):
             size -= 2
             face = _clean_2tier_font(size)
-        step = size + 18
-        box_h = step * len(rows) + 30
+        step = size + 16
+        box_h = step * len(rows) + 28
         max_w = max((round(face.getlength(r)) for r in rows), default=240)
-        pill_w = min(838, max(340, max_w + 68))
-        cx_mid = 486 if pill_w > 750 else (W // 2)
-        px0 = max(36, min(912 - pill_w, cx_mid - pill_w // 2))
-        box_cx = px0 + pill_w / 2.0
-        top_y = min(1456 - box_h, round(KAGAKU_HOOK_Y - box_h / 2))
+        pill_w = min(792, max(340, max_w + 56))
+        px0 = (W - pill_w) // 2
+        box_cx = W / 2.0
+        cy_hook = 1286 if _SCENE_HAS_RIBBON else KAGAKU_HOOK_Y
+        max_bot = 1380 if _SCENE_HAS_RIBBON else 1456
+        top_y = min(max_bot - box_h, round(cy_hook - box_h / 2))
         plate = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         pdraw = ImageDraw.Draw(plate)
         hook_out = ImageColor.getrgb(mark_hex) + (175,)
@@ -5966,7 +5963,7 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
     if style.kotoba or style.otona or style.showa_cinema:
         from . import kotoba
         return kotoba.encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav, out)
-    global QUOTE_ON
+    global QUOTE_ON, _SCENE_HAS_RIBBON
     board = None
     if style.talk:   # the board frames: where the board stands, before the scenes are laid out
         board = board_frame()
@@ -5992,6 +5989,7 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
     cover = scenes[0].render(min(1.5, intervals[0][1] * 0.3))
     QUOTE_ON = False
     scenes[0].__dict__.pop("quiet_until", None)   # the cover must not hold back the first scene's text
+    _SCENE_HAS_RIBBON = bool(beats and beats[0].evidence and (style.shoku or style.jinja or style.tabi or style.edo or style.jintai))
     if board:
         board.draw(cover, min(1.5, intervals[0][1] * 0.3), captions[0].text, 1.0, *board.BOARD.cues[0])
     elif quotes[0]:
@@ -6028,6 +6026,7 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
                     QUOTE_ON = bool(quotes[shown] or kept)
                     frame = frame_at(scenes, number, moment)
                     QUOTE_ON = False
+                    _SCENE_HAS_RIBBON = bool(scene.beat.evidence and (style.shoku or style.jinja or style.tabi or style.edo or style.jintai))
                     if HOST and style.layout == "band":   # the narrator stands in front of the scene, under the words
                         draw_host(frame, number, moment - scene.start,
                                   speaking[frame_index] if frame_index < len(speaking) else False, frame_index)
@@ -6085,7 +6084,7 @@ def stills(beats, release, photos, out):
     if style.kotoba or style.otona or style.showa_cinema:
         from . import kotoba
         return kotoba.stills_cinema_v3(beats, release, photos, out)
-    global QUOTE_ON
+    global QUOTE_ON, _SCENE_HAS_RIBBON
     grain = Grain() if style.grain else None
     tiles = []
     CLIP_WARN[0] = False   # a still's scene lasts a made-up 10 seconds: no warning about the length of a clip
@@ -6113,6 +6112,7 @@ def stills(beats, release, photos, out):
                 moment = min(moment, KIROKU_CARD_SECONDS / 2)
             frame = scene.render(moment)
             QUOTE_ON = False
+            _SCENE_HAS_RIBBON = bool(beat.evidence and (style.shoku or style.jinja or style.tabi or style.edo or style.jintai))
             if HOST and style.layout == "band":
                 draw_host(frame, index, 0.5 if number == 0 else 9.0, number % 2 == 1, 0)
             if board:

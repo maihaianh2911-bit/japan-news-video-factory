@@ -49,6 +49,8 @@ CORE_PIP_PACKAGES = [
     "pillow",
     "lxml",
     "numpy",
+    "budoux",
+    "tzdata",
     "opencv-python-headless",
     "rapidocr",
     "skia-python",

@@ -724,7 +724,7 @@ def kurashi(spec):
         # Heading banner at top of panel
         hy = 528 * S
         d.rounded_rectangle((84 * S, 496 * S, (W - 84) * S, 560 * S), 10 * S, fill=(146, 26, 20, 245))
-        h_sz = next((sz for sz in range(38, 24, -2) if display(sz * S).getlength(heading) <= 860 * S), 24)
+        h_sz = next((sz for sz in range(42, 26, -2) if display(sz * S).getlength(heading) <= 860 * S), 26)
         d.text(((W // 2) * S, hy), heading, font=display(h_sz * S), fill=(255, 248, 231, 255), anchor="mm")
 
         if mode == "madori" and rooms:
@@ -751,12 +751,12 @@ def kurashi(spec):
                 nm = rm.get("name", "")
                 sb = rm.get("sub", "")
                 box_w = max(120, (x1 - x0) // S - 24)
-                nsz = next((sz for sz in range(38, 22, -2) if display(sz * S).getlength(nm) <= box_w * S), 22)
-                d.text((cx, cy - (20 * S if sb else 0)), nm, font=display(nsz * S),
+                nsz = next((sz for sz in range(42, 26, -2) if display(sz * S).getlength(nm) <= box_w * S), 26)
+                d.text((cx, cy - (22 * S if sb else 0)), nm, font=display(nsz * S),
                        fill=(255, 252, 240, round(255 * appear)), anchor="mm",
                        stroke_width=4 * S, stroke_fill=(18, 12, 8, round(245 * appear)))
                 if sb:
-                    ssz = next((sz for sz in range(28, 18, -2) if display(sz * S).getlength(sb) <= box_w * S), 18)
+                    ssz = next((sz for sz in range(32, 22, -2) if display(sz * S).getlength(sb) <= box_w * S), 22)
                     scol = (255, 224, 112) if accent else (244, 237, 221)
                     d.text((cx, cy + 26 * S), sb, font=display(ssz * S),
                            fill=(*scol, round(255 * appear)), anchor="mm",
@@ -780,11 +780,11 @@ def kurashi(spec):
                 edo_txt = row.get("edo", "")
                 mod_txt = row.get("modern", "")
                 mid_y = (cy0 + cy1) // 2 - (12 * S if "share" in row else 0)
-                lsz = next((sz for sz in range(34, 22, -2) if display(sz * S).getlength(lbl_txt) <= 390 * S), 22)
+                lsz = next((sz for sz in range(38, 26, -2) if display(sz * S).getlength(lbl_txt) <= 390 * S), 26)
                 d.text((108 * S, mid_y), lbl_txt, font=display(lsz * S),
                        fill=(*IVORY, round(255 * appear)), anchor="lm", stroke_width=3 * S, stroke_fill=(12, 9, 7))
                 val_str = f"{edo_txt} → {mod_txt}" if edo_txt and mod_txt else (mod_txt or edo_txt)
-                vsz = next((sz for sz in range(38, 22, -2) if display(sz * S).getlength(val_str) <= 450 * S), 22)
+                vsz = next((sz for sz in range(42, 26, -2) if display(sz * S).getlength(val_str) <= 450 * S), 26)
                 vcol = (255, 214, 92) if accent else (246, 228, 178)
                 d.text(((W - 108) * S, mid_y), val_str, font=display(vsz * S),
                        fill=(*vcol, round(255 * appear)), anchor="rm", stroke_width=4 * S, stroke_fill=(12, 9, 7))
@@ -801,7 +801,7 @@ def kurashi(spec):
         if foot_note:
             f_ap = ease((moment - 0.55) / 0.4)
             if f_ap > 0:
-                fsz = next((sz for sz in range(27, 18, -1) if display(sz * S).getlength(foot_note) <= 880 * S), 18)
+                fsz = next((sz for sz in range(31, 22, -1) if display(sz * S).getlength(foot_note) <= 880 * S), 22)
                 d.text(((W // 2) * S, 1134 * S), foot_note, font=display(fsz * S),
                        fill=(242, 222, 168, round(245 * f_ap)), anchor="mm")
 
@@ -839,7 +839,7 @@ def jintai_zu(spec):
         for gx in range(px0 + 96 * S, px1, 96 * S):
             d.line((gx, py0 + 70 * S, gx, py1 - 14 * S), fill=(79, 240, 200, 22), width=2)
         d.rounded_rectangle((84 * S, 496 * S, (W - 84) * S, 560 * S), 10 * S, fill=(15, 118, 110, 248))
-        h_sz = next((sz for sz in range(38, 24, -2) if gothic(sz * S).getlength(heading) <= 860 * S), 24)
+        h_sz = next((sz for sz in range(42, 26, -2) if gothic(sz * S).getlength(heading) <= 860 * S), 26)
         d.text(((W // 2) * S, 528 * S), heading, font=gothic(h_sz * S), fill=(236, 254, 255, 255), anchor="mm")
 
         count = max(1, min(4, len(rows)))
@@ -859,10 +859,10 @@ def jintai_zu(spec):
             lbl_txt = row.get("label", "")
             val_txt = row.get("value", "")
             mid_y = (cy0 + cy1) // 2 - (12 * S if "share" in row else 0)
-            lsz = next((sz for sz in range(34, 22, -2) if gothic(sz * S).getlength(lbl_txt) <= 450 * S), 22)
+            lsz = next((sz for sz in range(38, 26, -2) if gothic(sz * S).getlength(lbl_txt) <= 450 * S), 26)
             d.text((108 * S, mid_y), lbl_txt, font=gothic(lsz * S),
                    fill=(236, 254, 255, round(255 * appear)), anchor="lm", stroke_width=3 * S, stroke_fill=(4, 10, 14))
-            vsz = next((sz for sz in range(38, 22, -2) if gothic(sz * S).getlength(val_txt) <= 390 * S), 22)
+            vsz = next((sz for sz in range(42, 26, -2) if gothic(sz * S).getlength(val_txt) <= 390 * S), 26)
             vcol = (255, 102, 128) if accent else (79, 240, 200)
             d.text(((W - 108) * S, mid_y), val_txt, font=gothic(vsz * S),
                    fill=(*vcol, round(255 * appear)), anchor="rm", stroke_width=4 * S, stroke_fill=(4, 10, 14))
@@ -879,7 +879,7 @@ def jintai_zu(spec):
         if foot_note:
             f_ap = ease((moment - 0.55) / 0.4)
             if f_ap > 0:
-                fsz = next((sz for sz in range(26, 18, -1) if gothic(sz * S).getlength(foot_note) <= 880 * S), 18)
+                fsz = next((sz for sz in range(30, 22, -1) if gothic(sz * S).getlength(foot_note) <= 880 * S), 22)
                 d.text(((W // 2) * S, 1134 * S), foot_note, font=gothic(fsz * S),
                        fill=(153, 246, 228, round(245 * f_ap)), anchor="mm")
 

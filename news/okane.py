@@ -277,7 +277,7 @@ def _caption_layer(rows: tuple[str, ...], extra_reds: tuple[str, ...]) -> Image.
     else:
         size = 86 if max_len <= 9 else (80 if max_len <= 11 else (74 if max_len <= 13 else (66 if max_len <= 15 else 58)))
     font = font_black(size)
-    while size > 46 and any(font.getlength(r) > 812 for r in rows):
+    while size > 46 and any(font.getlength(r) > 752 for r in rows):
         size -= 2
         font = font_black(size)
 
@@ -286,13 +286,12 @@ def _caption_layer(rows: tuple[str, ...], extra_reds: tuple[str, ...]) -> Image.
     block_h = line_step * len(rows) + 48
     layer = Image.new("RGBA", (W, block_h), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
-    max_rw = max((font.getlength(r) for r in rows), default=0.0)
-    cx_mid = 486.0 if max_rw > 740 else (W / 2.0)
+    cx_mid = W / 2.0
 
     for r_i, row in enumerate(rows):
         segs = _tokenize_3color(row, extra_reds)
         total_w = sum(font.getlength(t) for t, _ in segs)
-        x0 = max(36.0, cx_mid - total_w / 2.0)
+        x0 = max(56.0, cx_mid - total_w / 2.0)
         y_top = 20 + r_i * line_step
 
         draw.text((x0, y_top + 6), row, font=font, fill=(0, 0, 0, 225),
@@ -380,8 +379,7 @@ def _paint_hook_stack(base_rgb: Image.Image, stack_items: list[tuple[str, str]],
             rh = max(2, round(row_img.height * scale))
             row_img = row_img.resize((rw, rh), Image.Resampling.BICUBIC)
         cy = start_y + idx * step + size // 2
-        cx_mid = 488 if (cy > 820 and row_img.width > 760) else (W // 2)
-        px = max(28, min(916 - row_img.width if cy > 820 else W - row_img.width, cx_mid - row_img.width // 2))
+        px = max(36, min(W - 36 - row_img.width, (W - row_img.width) // 2))
         py = round(cy - row_img.height / 2)
         out.alpha_composite(row_img, (px, py))
     return out.convert("RGB")
@@ -491,8 +489,8 @@ _OKANE_GRADE_CACHE: dict[int, tuple[object, Image.Image]] = {}
 
 
 def _grade(img: Image.Image) -> Image.Image:
-    graded = ImageEnhance.Color(ImageEnhance.Contrast(img).enhance(1.06)).enhance(1.07)
-    return graded.filter(ImageFilter.UnsharpMask(radius=1.1, percent=105, threshold=3))
+    graded = ImageEnhance.Color(ImageEnhance.Contrast(img).enhance(1.03)).enhance(1.03)
+    return graded.filter(ImageFilter.UnsharpMask(radius=0.95, percent=52, threshold=4))
 
 
 def _graded_source(raw: Image.Image, is_vid: bool) -> Image.Image:

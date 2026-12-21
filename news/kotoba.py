@@ -153,25 +153,31 @@ def _cinema_shade(variant: str) -> Image.Image:
 def _grade_frame(img: Image.Image, variant: str, frame_idx: int = 0) -> Image.Image:
     rgb = img.convert("RGB")
     if variant == "showa_cinema":
-        # Warm 1975 Kodachrome nostalgic film grade (rich amber highlights, gentle film grain)
+        # Subtle warm 1970s archival film print tone (preserve real monochrome/color photography without plastic saturation)
         arr = np.asarray(rgb, dtype=np.float32)
-        arr[..., 0] = np.clip(arr[..., 0] * 1.05 + 6.0, 0, 255)
-        arr[..., 1] = np.clip(arr[..., 1] * 1.01 + 2.0, 0, 255)
-        arr[..., 2] = np.clip(arr[..., 2] * 0.93 + 3.0, 0, 255)
-        rng = np.random.default_rng(197500 + (frame_idx // 2) % 12)
-        grain = rng.normal(0.0, 2.6, (H // 2, W // 2, 1)).astype(np.float32)
+        arr[..., 0] = np.clip(arr[..., 0] * 1.03 + 4.0, 0, 255)
+        arr[..., 1] = np.clip(arr[..., 1] * 1.00 + 1.5, 0, 255)
+        arr[..., 2] = np.clip(arr[..., 2] * 0.96 + 2.0, 0, 255)
+        rng = np.random.default_rng(197500 + (frame_idx // 2) % 16)
+        grain = rng.normal(0.0, 1.9, (H // 2, W // 2, 1)).astype(np.float32)
         if _cv2 is not None:
             g_full = _cv2.resize(grain, (W, H), interpolation=_cv2.INTER_LINEAR)[..., None]
         else:
             g_full = np.repeat(np.repeat(grain, 2, axis=0), 2, axis=1)
         arr = np.clip(arr + g_full, 0, 255).astype(np.uint8)
-        rgb = ImageEnhance.Contrast(Image.fromarray(arr)).enhance(1.05)
+        rgb = ImageEnhance.Contrast(Image.fromarray(arr)).enhance(1.03)
     elif variant == "kotoba":
-        # Warm intimate Japanese apartment lighting grade
-        rgb = ImageEnhance.Color(ImageEnhance.Contrast(rgb).enhance(1.04)).enhance(1.04)
+        # Natural warm Japanese domestic cinema tone + faint 35mm organic grain (zero glossy plastic boost)
+        arr = np.asarray(rgb, dtype=np.float32)
+        rng = np.random.default_rng(202612 + (frame_idx // 2) % 16)
+        grain = rng.normal(0.0, 1.5, (H // 2, W // 2, 1)).astype(np.float32)
+        g_full = (_cv2.resize(grain, (W, H), interpolation=_cv2.INTER_LINEAR)[..., None]
+                  if _cv2 is not None else np.repeat(np.repeat(grain, 2, axis=0), 2, axis=1))
+        rgb = Image.fromarray(np.clip(arr + g_full, 0, 255).astype(np.uint8))
+        rgb = ImageEnhance.Color(ImageEnhance.Contrast(rgb).enhance(1.02)).enhance(1.01)
     else:  # otona
-        # Calm evening Kinfolk/NHK tone
-        rgb = ImageEnhance.Color(ImageEnhance.Contrast(rgb).enhance(1.05)).enhance(0.96)
+        # Calm evening NHK documentary tone
+        rgb = ImageEnhance.Color(ImageEnhance.Contrast(rgb).enhance(1.03)).enhance(0.96)
     rgba = rgb.convert("RGBA")
     rgba.alpha_composite(_cinema_shade(variant))
     return rgba.convert("RGB")
@@ -274,52 +280,105 @@ def _kotoba_line_color(text: str, is_yellow: bool, is_strong: bool, prev_was_ran
     return "#ffffff"
 
 
-def _draw_glass_pill_caption(frame: Image.Image, text: str, variant: str, fill_hex: str, age: float) -> None:
-    """Draw sleek translucent dark-glass rounded pill inside TikTok Safe-Zone (`y <= 1455`, `x <= 912`)."""
-    clean = (text or "").strip()
-    if not clean:
-        return
-    font_path = _pick_font_path("rounded" if variant == "kotoba" else "mincho")
-    max_c = 14 if variant == "kotoba" else 15
-    rows = _wrap_japanese(clean, max_chars=max_c, max_rows=3)
-    base_sz = 54 if variant == "kotoba" else 50
-    while base_sz > 36 and any(measure_text(r, font_path, base_sz) > 764 for r in rows):
-        base_sz -= 2
+def _read_share(marks: tuple, u: float) -> float:
+    if not marks:
+        return clamp(u)
+    before = marks[0]
+    if u <= before[1]:
+        return before[0]
+    for mark in marks[1:]:
+        if u < mark[1]:
+            denom = max(1e-5, mark[1] - before[1])
+            return before[0] + (mark[0] - before[0]) * (u - before[1]) / denom
+        before = mark
+    return before[0]
 
-    rendered_rows = [
+
+@lru_cache(maxsize=192)
+def _cached_glass_pill_rows(clean: str, variant: str, fill_hex: str):
+    font_path = _pick_font_path("rounded" if variant == "kotoba" else "mincho")
+    max_c = 13 if variant == "kotoba" else 14
+    rows = tuple(_wrap_japanese(clean, max_chars=max_c, max_rows=3))
+    base_sz = 56 if variant == "kotoba" else 52
+    while base_sz > 38 and any(measure_text(r, font_path, base_sz) > 732 for r in rows):
+        base_sz -= 2
+    sw = 4.5 if variant == "kotoba" else 4.0
+    pale_hex = "#bfc8d6" if fill_hex == "#ffffff" else ("#d9c47c" if fill_hex in ("#ffd84d", "#ffe066", "#f4c87a") else "#d98b8b")
+    active_rows = tuple(
         render_japanese_line_rgba(
             r, font_path, base_sz,
-            fill=fill_hex, stroke_fill="#06080c", stroke_width=4.5 if variant == "kotoba" else 4.0,
+            fill=fill_hex, stroke_fill="#06080c", stroke_width=sw,
             shadow_blur=6.0, shadow_offset=(0, 3), shadow_alpha=155, pad=12,
         )
         for r in rows
-    ]
-    max_rw = max(im.width for im in rendered_rows)
+    )
+    pale_rows = tuple(
+        render_japanese_line_rgba(
+            r, font_path, base_sz,
+            fill=pale_hex, stroke_fill="#06080c", stroke_width=sw,
+            shadow_blur=5.0, shadow_offset=(0, 3), shadow_alpha=125, pad=12,
+        )
+        for r in rows
+    )
+    return rows, base_sz, pale_rows, active_rows
+
+
+def _draw_glass_pill_caption(frame: Image.Image, text: str, variant: str, fill_hex: str, age: float,
+                             reveal_share: float = 1.0) -> None:
+    """Draw centered translucent dark-glass rounded pill (`cx = 540`, `pill_w <= 792`, `x = 144..936`, `y <= 1455`)
+    with smooth mora-synced karaoke sweep."""
+    clean = (text or "").strip()
+    if not clean:
+        return
+    rows, base_sz, pale_rows, active_rows = _cached_glass_pill_rows(clean, variant, fill_hex)
+    max_rw = max(im.width for im in active_rows)
     line_step = base_sz + 18
-    pill_w = min(834, max(380, max_rw + 56))
-    pill_h = len(rows) * line_step + 40
-    y_center = 1326
+    pill_w = min(792, max(360, max_rw + 56))
+    pill_h = len(rows) * line_step + 38
+    y_center = 1334
 
     pop = ease(min(1.0, max(0.0, age / 0.16)))
-    y_shift = int(round(12 * (1.0 - pop)))
-    cx_mid = 486 if pill_w > 750 else (W // 2)
-    x0 = max(36, min(912 - pill_w, cx_mid - pill_w // 2))
+    y_shift = int(round(10 * (1.0 - pop)))
+    x0 = (W - pill_w) // 2
     y0 = max(188, min(1456 - pill_h, y_center - pill_h // 2 + y_shift))
 
     pill_box = Image.new("RGBA", (pill_w, pill_h), (0, 0, 0, 0))
     d = ImageDraw.Draw(pill_box)
-    bg_alpha = int(round((198 if variant == "kotoba" else 188) * (0.35 + 0.65 * pop)))
+    bg_alpha = int(round((196 if variant == "kotoba" else 186) * (0.35 + 0.65 * pop)))
     border_col = (
-        (255, 78, 78, int(round(135 * pop))) if fill_hex == "#ff4545"
-        else (255, 216, 77, int(round(130 * pop))) if fill_hex == "#ffd84d"
-        else (255, 255, 255, int(round(58 * pop)))
+        (255, 86, 86, int(round(138 * pop))) if fill_hex == "#ff4545"
+        else (255, 216, 77, int(round(130 * pop))) if fill_hex in ("#ffd84d", "#ffe066", "#f4c87a")
+        else (255, 255, 255, int(round(62 * pop)))
     )
-    d.rounded_rectangle((0, 0, pill_w - 1, pill_h - 1), radius=24, fill=(10, 12, 18, bg_alpha), outline=border_col, width=2)
+    d.rounded_rectangle((0, 0, pill_w - 1, pill_h - 1), radius=22, fill=(10, 12, 18, bg_alpha), outline=border_col, width=2)
 
-    cur_y = 16
-    for im in rendered_rows:
-        rx = max(6, (pill_w - im.width) // 2)
-        pill_box.alpha_composite(im, (rx, cur_y - 6))
+    total_chars = max(1, sum(len(r) for r in rows))
+    rem_chars = clamp(reveal_share) * total_chars
+    cur_y = 15
+    for r_str, p_im, a_im in zip(rows, pale_rows, active_rows):
+        rx = max(6, (pill_w - a_im.width) // 2)
+        n_c = max(1, len(r_str))
+        if reveal_share >= 0.995 or rem_chars >= n_c:
+            pill_box.alpha_composite(a_im, (rx, cur_y - 6))
+        elif rem_chars <= 0.01:
+            pill_box.alpha_composite(p_im, (rx, cur_y - 6))
+        else:
+            pill_box.alpha_composite(p_im, (rx, cur_y - 6))
+            frac = clamp(rem_chars / n_c)
+            cut_x = int(round(12 + (a_im.width - 24) * frac))
+            if cut_x > 0:
+                mask = Image.new("L", a_im.size, 0)
+                md = ImageDraw.Draw(mask)
+                soft = min(22, cut_x)
+                if cut_x - soft > 0:
+                    md.rectangle((0, 0, cut_x - soft, a_im.height), fill=255)
+                for sx in range(max(0, cut_x - soft), min(a_im.width, cut_x + 4)):
+                    v = int(round(255 * clamp(1.0 - (sx - (cut_x - soft)) / max(1, soft + 4))))
+                    md.line((sx, 0, sx, a_im.height), fill=v)
+                sub_a = a_im.copy()
+                sub_a.putalpha(Image.composite(a_im.getchannel("A"), Image.new("L", a_im.size, 0), mask))
+                pill_box.alpha_composite(sub_a, (rx, cur_y - 6))
+        rem_chars -= n_c
         cur_y += line_step
 
     patch = frame.crop((x0, y0, x0 + pill_w, y0 + pill_h)).convert("RGBA")
@@ -328,11 +387,11 @@ def _draw_glass_pill_caption(frame: Image.Image, text: str, variant: str, fill_h
 
 
 def _draw_center_hook(frame: Image.Image, text: str, age: float) -> None:
-    """0.0s `@kano_kotoba` center-screen White/Crimson/Gold hook typography (TikTok Safe-Zone `x <= 912`)."""
+    """0.0s `@kano_kotoba` centered White/Crimson/Gold hook typography (`cx = 540`, symmetric safe margins)."""
     font_path = _pick_font_path("rounded")
     rows = _wrap_japanese((text or "").strip().rstrip("。"), max_chars=11, max_rows=3)
     sz = 64
-    while sz > 44 and any(measure_text(r, font_path, sz) > 790 for r in rows):
+    while sz > 44 and any(measure_text(r, font_path, sz) > 748 for r in rows):
         sz -= 2
     pop = ease(min(1.0, max(0.0, age / 0.18)))
     step = sz + 22
@@ -342,8 +401,7 @@ def _draw_center_hook(frame: Image.Image, text: str, age: float) -> None:
     for idx, r in enumerate(rows):
         col = "#ff4545" if ("「" in r or "」" in r or "冷め" in r or "NG" in r) else ("#ffd84d" if re.search(r"[0-9０-９]+選", r) else "#ffffff")
         im = render_japanese_line_rgba(r, font_path, sz, fill=col, stroke_fill="#05070b", stroke_width=7.0, shadow_blur=12.0, shadow_alpha=210, pad=16)
-        cx_mid = 490 if im.width > 760 else (W // 2)
-        px = max(34, min(912 - im.width, cx_mid - im.width // 2))
+        px = (W - im.width) // 2
         rgba.alpha_composite(im, (px, y_start + idx * step))
     frame.paste(rgba.convert("RGB"))
 
@@ -504,8 +562,8 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
 
         frame = _grade_frame(base, variant, frame_idx)
         if variant != "kotoba":
-            t_alpha = 1.0 if moment <= 5.2 else ease(max(0.0, 1.0 - (moment - 5.2) / 0.65))
-            hdr = _top_header_layer(variant, masthead_top, kicker_top, beat.era or "", title_alpha=t_alpha)
+            # Keep persistent top masthead/era anchor visible across all scenes on showa_cinema & otona
+            hdr = _top_header_layer(variant, masthead_top, kicker_top, beat.era or "", title_alpha=1.0)
             rgba = frame.convert("RGBA")
             rgba.alpha_composite(hdr, (0, 0))
             frame = rgba.convert("RGB")
@@ -521,10 +579,12 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
             cap = captions[c_i]
             is_hook, fill_col = cap_styles[c_i] if c_i < len(cap_styles) else (False, "#ffffff")
             age = max(0.0, moment - cap.start)
+            span = max(0.10, cap.end - cap.start)
+            share = _read_share(getattr(cap, "marks", ()), clamp((age + 0.05) / span)) if moment < cap.end else 1.0
             if is_hook:
                 _draw_center_hook(frame, cap.text, age)
             else:
-                _draw_glass_pill_caption(frame, cap.text, variant, fill_col, age)
+                _draw_glass_pill_caption(frame, cap.text, variant, fill_col, age, reveal_share=share)
         return frame
 
     cover = compose_at(min(1.2, duration * 0.15), 12)
@@ -566,8 +626,7 @@ def stills_cinema_v3(beats, release, photos, out: Path) -> None:
             frame = _grade_frame(base, variant, global_shot * 4)
             if variant != "kotoba":
                 rgba = frame.convert("RGBA")
-                t_alpha = 1.0 if s_idx == 0 and p_i == 0 else 0.0
-                rgba.alpha_composite(_top_header_layer(variant, masthead_top, kicker_top, beat.era or "", title_alpha=t_alpha), (0, 0))
+                rgba.alpha_composite(_top_header_layer(variant, masthead_top, kicker_top, beat.era or "", title_alpha=1.0), (0, 0))
                 frame = rgba.convert("RGB")
             l_idx = min(len(beat.lines) - 1, p_i) if beat.lines else 0
             txt = R.caption_chunks(beat.lines[l_idx])[0] if beat.lines else ""

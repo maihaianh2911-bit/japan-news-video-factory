@@ -28,12 +28,12 @@ except ImportError:
     np = None
 
 W, H, FPS = 1080, 1920, 30
-WIN_W, WIN_H = 1080, 884
-WIN_TOP = 368
-WIN_BOT = WIN_TOP + WIN_H  # 1252
+WIN_W, WIN_H = 1080, 928
+WIN_TOP = 384
+WIN_BOT = WIN_TOP + WIN_H  # 1312
 
-TOP_TEXT_Y = 272
-BOT_TEXT_Y = 1358
+TOP_TEXT_Y = 278
+BOT_TEXT_Y = 1404
 
 ROUNDED_FONT_PATH = Path(__file__).resolve().parent.parent / "fonts" / "MPLUSRounded1c-ExtraBold.ttf"
 MOVES = ("push", "pan_right", "pull", "pan_left", "push", "pan_up", "pan_down", "pull")
@@ -175,10 +175,10 @@ def _colorize_segments(row: str, base_colour: str, accent: bool) -> list[tuple[s
 
 @lru_cache(maxsize=512)
 def _text_block(rows: tuple[str, ...], colour: str, accent: bool = False, safe_right: bool = False) -> Image.Image:
-    """Pre-render a big, punchy 1- or 2-row MPLUSRounded1c-ExtraBold TV-Variety caption block."""
+    """Pre-render a big, centered 1- or 2-row MPLUSRounded1c-ExtraBold TV-Variety caption block (`cx = 540`)."""
     max_len = max((len(r) for r in rows), default=1)
     size = 72 if max_len <= 9 else (68 if max_len <= 11 else (62 if max_len <= 13 else 58))
-    max_w = 786 if safe_right else 936
+    max_w = 752 if safe_right else 920
     font = font_rounded(size)
     while size > 46 and any(font.getlength(r) > max_w for r in rows):
         size -= 2
@@ -193,8 +193,8 @@ def _text_block(rows: tuple[str, ...], colour: str, accent: bool = False, safe_r
         cy = y0 + idx * line_step
         segs = _colorize_segments(row, colour, accent)
         total_w = sum(font.getlength(txt) for txt, _ in segs)
-        cx_mid = 486.0 if (safe_right and total_w > 730) else (W / 2.0)
-        x_cur = max(36.0, cx_mid - total_w / 2.0)
+        cx_mid = W / 2.0
+        x_cur = max(48.0, cx_mid - total_w / 2.0)
         # Pass 1: thick black outer stroke across full row so adjacent segments join seamlessly
         for txt, _ in segs:
             w_seg = font.getlength(txt)
@@ -202,7 +202,7 @@ def _text_block(rows: tuple[str, ...], colour: str, accent: bool = False, safe_r
                       stroke_width=6, stroke_fill="#000000")
             x_cur += w_seg
         # Pass 2: crisp coloured fill on top
-        x_cur = max(36.0, cx_mid - total_w / 2.0)
+        x_cur = max(48.0, cx_mid - total_w / 2.0)
         for txt, seg_col in segs:
             w_seg = font.getlength(txt)
             draw.text((x_cur, cy), txt, font=font, fill=seg_col, anchor="lm",
@@ -256,23 +256,22 @@ _YASEI_GRADE_CACHE: dict[int, tuple[object, Image.Image]] = {}
 
 
 def _grade_vivid(img: Image.Image, is_video: bool = False) -> Image.Image:
-    """Cinema Wildlife Dehaze & Clarity Grade: strips foggy aquarium haze, boosts natural colour & fur sharpness
-    without amplifying dark-water MPEG noise on ROV/wildlife video frames."""
+    """Natural BBC/NHK Wildlife Clarity Grade: lifts dark shadows gently without plastic oversaturation or crunchy halos."""
     out = img
     if np is not None:
         arr = np.asarray(out, dtype=np.float32)
-        lo = float(np.percentile(arr, 1.5))
-        hi = float(np.percentile(arr, 99.3))
-        if hi - lo > 35.0:
-            lift_lo = min(lo * 0.62, 22.0)
-            gain = min(1.16, 252.0 / max(120.0, hi - lift_lo))
+        lo = float(np.percentile(arr, 1.2))
+        hi = float(np.percentile(arr, 99.4))
+        if hi - lo > 38.0:
+            lift_lo = min(lo * 0.55, 18.0)
+            gain = min(1.10, 252.0 / max(130.0, hi - lift_lo))
             arr = np.clip((arr - lift_lo) * gain, 0.0, 255.0)
             out = Image.fromarray(arr.astype(np.uint8), mode="RGB")
-    out = ImageEnhance.Contrast(out).enhance(1.06)
-    out = ImageEnhance.Color(out).enhance(1.13)
+    out = ImageEnhance.Contrast(out).enhance(1.04)
+    out = ImageEnhance.Color(out).enhance(1.05)
     if is_video:
-        return out.filter(ImageFilter.UnsharpMask(radius=1.05, percent=58, threshold=5))
-    return out.filter(ImageFilter.UnsharpMask(radius=1.35, percent=115, threshold=3))
+        return out.filter(ImageFilter.UnsharpMask(radius=0.95, percent=38, threshold=5))
+    return out.filter(ImageFilter.UnsharpMask(radius=1.05, percent=52, threshold=4))
 
 
 def _graded_static_yasei(raw: Image.Image) -> Image.Image:

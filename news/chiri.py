@@ -249,8 +249,8 @@ class SatelliteCanvas:
         for (tx, ty), im in zip(coords, tiles):
             canvas.paste(im, ((tx - self.tx0) * 256, (ty - self.ty0) * 256))
 
-        canvas = ImageEnhance.Color(canvas).enhance(1.38)
-        canvas = ImageEnhance.Contrast(canvas).enhance(1.12)
+        canvas = ImageEnhance.Color(canvas).enhance(1.20)
+        canvas = ImageEnhance.Contrast(canvas).enhance(1.08)
 
         if local_rings and source != "esri":
             land_mask = Image.new("L", canvas.size, 0)
@@ -733,11 +733,11 @@ def _top_header_layer(kicker: str, masthead: str, keywords: tuple = ()) -> Image
     rows = rows[:2]
 
     for idx, row in enumerate(rows):
-        size = 70 if idx == 0 else 68
-        while size > 42 and d.textlength(row, font=font_bold(size)) > 968:
+        size = 66 if idx == 0 else 64
+        while size > 42 and d.textlength(row, font=font_bold(size)) > 960:
             size -= 2
         f = font_bold(size)
-        y_center = 228 if len(rows) == 2 and idx == 0 else (310 if len(rows) == 2 else 252)
+        y_center = 216 if len(rows) == 2 and idx == 0 else (292 if len(rows) == 2 else 246)
         y_base = y_center + round(size * 0.36)
         char_cols = _headline_char_colors(row, idx, keywords)
         row_w = d.textlength(row, font=f)
@@ -783,8 +783,8 @@ def draw_scene_turn_ribbon(frame: Image.Image, tag_text: str, headline_text: str
     tw = d.textlength(full, font=f)
     pad_x = 28
     half_w = tw / 2.0 + pad_x
-    half_h = max(28, round(size * 0.78))
-    cy = 390 - round((1.0 - pop) * 10)
+    half_h = max(26, round(size * 0.74))
+    cy = 368 - round((1.0 - pop) * 10)
     cx = W / 2.0
     a_mul = pop
 
@@ -831,17 +831,16 @@ def draw_caption_and_credit(frame: Image.Image, text: str, keywords: tuple, cred
     d = ImageDraw.Draw(layer, "RGBA")
     wrapped = _wrap_caption(text)
     if wrapped:
-        size = 52
-        while size > 36 and max(d.textlength(ln, font=font_bold(size)) for ln in wrapped) > 784:
+        size = 54
+        while size > 38 and max(d.textlength(ln, font=font_bold(size)) for ln in wrapped) > 748:
             size -= 2
         fc = font_bold(size)
-        line_h = round(size * 1.40)
-        base_y = min(1352 - (len(wrapped) - 1) * (line_h // 2), 1432 - (len(wrapped) - 1) * line_h)
+        line_h = round(size * 1.38)
+        base_y = min(1352 - (len(wrapped) - 1) * (line_h // 2), 1430 - (len(wrapped) - 1) * line_h)
         total_chars = max(1, sum(len(ln) for ln in wrapped))
         revealed = clamp(reveal_share) * total_chars
         g_idx = 0
-        max_lw = max(d.textlength(ln, font=fc) for ln in wrapped)
-        cx_mid = 484.0 if max_lw > 730 else (W / 2.0)
+        cx_mid = W / 2.0
 
         for idx, ln in enumerate(wrapped):
             y_center = base_y + idx * line_h
@@ -928,11 +927,11 @@ def _render_inset_photo_card(base_map: Image.Image, photo, progress: float, pop_
 
     ar = src.width / max(1.0, float(src.height))
     if ar >= 1.08:
-        base_cw, base_ch = 1004, min(776, max(624, round(1004 / min(ar, 1.60))))
-        cy = 842
+        base_cw, base_ch = 984, min(736, max(600, round(984 / min(ar, 1.60))))
+        cy = 856
     else:
-        base_cw, base_ch = 812, 816
-        cy = 842
+        base_cw, base_ch = 788, 764
+        cy = 856
 
     pop_scale = 0.94 + 0.06 * ease_out_cubic(clamp(pop_alpha))
     cw = max(120, round(base_cw * pop_scale))

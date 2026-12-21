@@ -274,7 +274,7 @@ def _layout_metrics(rows: tuple[str, ...]) -> tuple[int, int, tuple[float, ...]]
     size = 60 if max_chars <= 10 else (56 if max_chars <= 13 else 52)
     while size > 42:
         f = font_mincho(size)
-        if max(probe.textlength(r, font=f) for r in rows) <= 812:
+        if max(probe.textlength(r, font=f) for r in rows) <= 748:
             break
         size -= 2
     f = font_mincho(size)
@@ -284,8 +284,7 @@ def _layout_metrics(rows: tuple[str, ...]) -> tuple[int, int, tuple[float, ...]]
 
 
 def _ura_row_cx(rw: float, max_rw: float) -> float:
-    mid = 490.0 if max_rw > 750 else (W * 0.5)
-    return max(42.0, mid - rw * 0.5)
+    return max(72.0, W * 0.5 - rw * 0.5)
 
 
 @lru_cache(maxsize=64)
@@ -307,15 +306,15 @@ def _cached_ura_static_layers(rows: tuple[str, ...], mode: str) -> tuple[Image.I
         yc = cy0 + idx * line_h
         pad_x = 22
         rx0 = _ura_row_cx(rw, max_rw)
-        x0 = max(24, round(rx0 - pad_x))
-        x1 = min(914, round(rx0 + rw + pad_x))
+        x0 = max(136, round(rx0 - pad_x))
+        x1 = min(944, round(rx0 + rw + pad_x))
         if has_framed_box:
-            border_col = (255, 214, 74, 165) if is_gold else (255, 52, 52, 155)
+            border_col = (255, 214, 74, 185) if is_gold else (255, 112, 96, 195)
             db.rounded_rectangle((x0, yc - box_h // 2, x1, yc + box_h // 2), radius=10,
-                                 fill=(8, 8, 12, 224), outline=border_col, width=2)
+                                 fill=(10, 11, 16, 228), outline=border_col, width=2)
         else:
             db.rounded_rectangle((x0, yc - box_h // 2, x1, yc + box_h // 2), radius=12,
-                                 fill=(7, 9, 14, 154))
+                                 fill=(8, 10, 16, 172))
 
     glow_layer = Image.new("RGBA", (W, band_h), (0, 0, 0, 0))
     fg_layer = Image.new("RGBA", (W, band_h), (0, 0, 0, 0))
@@ -332,10 +331,12 @@ def _cached_ura_static_layers(rows: tuple[str, ...], mode: str) -> tuple[Image.I
                 df.text((cx, yc), ch, font=fs, fill=(255, 253, 244, 255), anchor="lm",
                         stroke_width=4, stroke_fill=(18, 14, 6, 245))
             elif is_red:
-                dg.text((cx, yc + 2), ch, font=fs, fill=(0, 0, 0, 240), anchor="lm",
-                        stroke_width=9, stroke_fill=(0, 0, 0, 230))
-                df.text((cx, yc), ch, font=fs, fill=(255, 48, 48, 255), anchor="lm",
-                        stroke_width=5, stroke_fill=(10, 4, 4, 252))
+                dg.text((cx, yc + 2), ch, font=fs, fill=(0, 0, 0, 245), anchor="lm",
+                        stroke_width=10, stroke_fill=(0, 0, 0, 240))
+                df.text((cx, yc), ch, font=fs, fill=(255, 245, 238, 255), anchor="lm",
+                        stroke_width=6, stroke_fill=(16, 6, 6, 252))
+                df.text((cx, yc), ch, font=fs, fill=(255, 78, 68, 255), anchor="lm",
+                        stroke_width=2, stroke_fill=(255, 236, 224, 220))
             else:
                 dg.text((cx, yc + 2), ch, font=fs, fill=(0, 0, 0, 240), anchor="lm",
                         stroke_width=9, stroke_fill=(0, 0, 0, 230))
@@ -396,10 +397,12 @@ def _paint_ura_subtitle(frame_rgb: Image.Image, rows: tuple[str, ...], mode: str
                     df.text((cx, yc), ch, font=fs, fill=(255, 253, 244, a255), anchor="lm",
                             stroke_width=4, stroke_fill=(18, 14, 6, int(245 * ez)))
                 elif is_red:
-                    dg.text((cx, yc + 2), ch, font=fs, fill=(0, 0, 0, int(240 * ez)), anchor="lm",
-                            stroke_width=9, stroke_fill=(0, 0, 0, int(230 * ez)))
-                    df.text((cx, yc), ch, font=fs, fill=(255, 48, 48, a255), anchor="lm",
-                            stroke_width=5, stroke_fill=(10, 4, 4, int(252 * ez)))
+                    dg.text((cx, yc + 2), ch, font=fs, fill=(0, 0, 0, int(245 * ez)), anchor="lm",
+                            stroke_width=10, stroke_fill=(0, 0, 0, int(240 * ez)))
+                    df.text((cx, yc), ch, font=fs, fill=(255, 245, 238, a255), anchor="lm",
+                            stroke_width=6, stroke_fill=(16, 6, 6, int(252 * ez)))
+                    df.text((cx, yc), ch, font=fs, fill=(255, 78, 68, a255), anchor="lm",
+                            stroke_width=2, stroke_fill=(255, 236, 224, int(220 * ez)))
                 else:
                     dg.text((cx, yc + 2), ch, font=fs, fill=(0, 0, 0, int(240 * ez)), anchor="lm",
                             stroke_width=9, stroke_fill=(0, 0, 0, int(230 * ez)))
