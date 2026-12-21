@@ -1,20 +1,22 @@
 写真 / Ảnh
-- k07_01_dead_smartkey.jpg — Cinema v3.0, CC0 — local:img:k07_01_dead_smartkey.jpg
-- JAF Fukuoka Branch Tow Truck 22-85.jpg — KUPS39M, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:JAF_Fukuoka_Branch_Tow_Truck_22-85.jpg
-- k07_02_release_latch.jpg — Cinema v3.0, CC0 — local:img:k07_02_release_latch.jpg
-- k07_03_metal_key_blade.jpg — Cinema v3.0, CC0 — local:img:k07_03_metal_key_blade.jpg
-- k07_04_hidden_keyhole.jpg — Cinema v3.0, CC0 — local:img:k07_04_hidden_keyhole.jpg
-- 2023 Toyota Prius Z HEV.jpg — TTTNIS, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:2023_Toyota_Prius_Z_HEV.jpg
 - Intelligent key.JPG — TTTNIS, Public domain — https://commons.wikimedia.org/wiki/File:Intelligent_key.JPG
-- k07_05_touch_start_button.jpg — Cinema v3.0, CC0 — local:img:k07_05_touch_start_button.jpg
-- k07_06_dashboard_glow.jpg — Cinema v3.0, CC0 — local:img:k07_06_dashboard_glow.jpg
-- k07_07_shift_lock_hole.jpg — Cinema v3.0, CC0 — local:img:k07_07_shift_lock_hole.jpg
-- Battery terminal fuse and fuse box of Mazda 2.jpg — VVVN, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:Battery_terminal_fuse_and_fuse_box_of_Mazda_2.jpg
-- k07_08_insert_shift_lock.jpg — Cinema v3.0, CC0 — local:img:k07_08_insert_shift_lock.jpg
+- zu_k07_step1_blade.jpg — 国産車取扱説明書（スマートエントリー＆シフトロック解除手順）を基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh07-smartkey-denchigire/zu_k07_step1_blade.jpg
+- JAF Fukuoka Branch Tow Truck 22-85.jpg — KUPS39M, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:JAF_Fukuoka_Branch_Tow_Truck_22-85.jpg
+- Fernbedienung-Zentralverriegelung.jpg — The original uploader was Montauk at German Wikipedia., CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:Fernbedienung-Zentralverriegelung.jpg
+- " 01 - ITALY - automobiles door handle Lancia Y Elefantino Blu.JPG — Pava, CC BY-SA 3.0 it (https://creativecommons.org/licenses/by-sa/3.0/it/deed.en) — https://commons.wikimedia.org/wiki/File:%22_01_-_ITALY_-_automobiles_door_handle_Lancia_Y_Elefantino_Blu.JPG
+- 2024 Nissan GT-R Premium edition T-Spec (cropped).jpg — ShunyaIshiwatari, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:2024_Nissan_GT-R_Premium_edition_T-Spec_(cropped).jpg
+- zu_k07_step2_touch.jpg — 国産車取扱説明書（スマートエントリー＆シフトロック解除手順）を基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh07-smartkey-denchigire/zu_k07_step2_touch.jpg
+- Keyless start in Honda Odyssey.jpg — ScrewsHirsch, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Keyless_start_in_Honda_Odyssey.jpg
+- KeylessEntryGoCircuitUnits.jpg — Techie, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:KeylessEntryGoCircuitUnits.jpg
+- 2009 Toyota SAI 03.jpg — Mytho88, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:2009_Toyota_SAI_03.jpg
+- zu_k07_step3_shiftlock.jpg — 国産車取扱説明書（スマートエントリー＆シフトロック解除手順）を基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh07-smartkey-denchigire/zu_k07_step3_shiftlock.jpg
 - Shift stick 001.jpg — MAXIMALATIO, Public domain — https://commons.wikimedia.org/wiki/File:Shift_stick_001.jpg
-- JAF tow truck in Ebisu.jpg — Syced, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:JAF_tow_truck_in_Ebisu.jpg
+- FIAMM SIL-Batteries OEM and Aftermarket.jpg — J. Lunau, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:FIAMM_SIL-Batteries_OEM_and_Aftermarket.jpg
+- Invecs3.jpg — Wikimedia Commons, Public domain — https://commons.wikimedia.org/wiki/File:Invecs3.jpg
+- Naha Okinawa Japan JAF-Towing-car-01.jpg — CEphoto, Uwe Aranas, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Naha_Okinawa_Japan_JAF-Towing-car-01.jpg
+- 2nd generation Suzuki Wagon R interior.jpg — TTTNIS, Public domain — https://commons.wikimedia.org/wiki/File:2nd_generation_Suzuki_Wagon_R_interior.jpg
 
 音楽 / Nhạc nền
-- fluffing-a-duck — Local, CC0 — local:music:1
+- fluffing-a-duck.mp3 — Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0), CC BY / Public Domain — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/fluffing-a-duck.mp3
 
 VOICEVOX:青山龍星

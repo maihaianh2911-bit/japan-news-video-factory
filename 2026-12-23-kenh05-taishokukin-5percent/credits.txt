@@ -1,18 +1,22 @@
 写真 / Ảnh
-- k05_01_phone_ringing_morning.jpg — Cinema v3.0, CC0 — local:img:k05_01_phone_ringing_morning.jpg
-- k05_02_bank_branch_alert_screen.jpg — Cinema v3.0, CC0 — local:img:k05_02_bank_branch_alert_screen.jpg
-- k05_03_vip_booth_smiling_clerk.jpg — Cinema v3.0, CC0 — local:img:k05_03_vip_booth_smiling_clerk.jpg
-- k05_04_golden_illusion_dream.jpg — Cinema v3.0, CC0 — local:img:k05_04_golden_illusion_dream.jpg
-- k05_05_magnifying_tiny_fineprint.jpg — Cinema v3.0, CC0 — local:img:k05_05_magnifying_tiny_fineprint.jpg
-- k05_06_shrinking_coin_reality.jpg — Cinema v3.0, CC0 — local:img:k05_06_shrinking_coin_reality.jpg
-- k05_07_bundled_investment_trap.jpg — Cinema v3.0, CC0 — local:img:k05_07_bundled_investment_trap.jpg
-- k05_08_upfront_fee_vacuum.jpg — Cinema v3.0, CC0 — local:img:k05_08_upfront_fee_vacuum.jpg
-- k05_09_annual_fee_drip_rain.jpg — Cinema v3.0, CC0 — local:img:k05_09_annual_fee_drip_rain.jpg
-- k05_10_bait_and_hook_metaphor.jpg — Cinema v3.0, CC0 — local:img:k05_10_bait_and_hook_metaphor.jpg
-- k05_11_clerk_quota_shadow.jpg — Cinema v3.0, CC0 — local:img:k05_11_clerk_quota_shadow.jpg
-- k05_12_calm_retiree_tea_shield.jpg — Cinema v3.0, CC0 — local:img:k05_12_calm_retiree_tea_shield.jpg
+- b1_k05_p01.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh05-taishokukin-5percent/b1_k05_p01.jpg
+- b1_k05_p02.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh05-taishokukin-5percent/b1_k05_p02.jpg
+- b1_k05_p03.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh05-taishokukin-5percent/b1_k05_p03.jpg
+- b1_k05_p04.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh05-taishokukin-5percent/b1_k05_p04.jpg
+- b1_k05_p05.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh05-taishokukin-5percent/b1_k05_p05.jpg
+- b1_k05_p06.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh05-taishokukin-5percent/b1_k05_p06.jpg
+- b1_k05_p07.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh05-taishokukin-5percent/b1_k05_p07.jpg
+- b1_k05_p08.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh05-taishokukin-5percent/b1_k05_p08.jpg
+- b1_k05_p09.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh05-taishokukin-5percent/b1_k05_p09.jpg
+- b1_k05_p10.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh05-taishokukin-5percent/b1_k05_p10.jpg
+- b1_k05_p11.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh05-taishokukin-5percent/b1_k05_p11.jpg
+- b1_k05_p12.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh05-taishokukin-5percent/b1_k05_p12.jpg
+- b1_k05_p13.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh05-taishokukin-5percent/b1_k05_p13.jpg
+- b1_k05_p14.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh05-taishokukin-5percent/b1_k05_p14.jpg
+- b1_k05_p15.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh05-taishokukin-5percent/b1_k05_p15.jpg
+- b1_k05_p16.jpg — オリジナル2D風刺漫画イラスト, オリジナルイラスト — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh05-taishokukin-5percent/b1_k05_p16.jpg
 
 音楽 / Nhạc nền
-- bach-prelude-c-warm — Local, CC0 — local:music:1
+- bach-prelude-c-warm.mp3 — J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain), CC BY / Public Domain — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/bach-prelude-c-warm.mp3
 
 VOICEVOX:青山龍星

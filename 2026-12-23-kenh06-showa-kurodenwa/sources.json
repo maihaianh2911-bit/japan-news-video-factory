@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 63.63,
+  "duration_seconds": 66.75,
   "release": {
     "url": "",
     "published": "2026-12-23",
@@ -9,35 +9,11 @@
   },
   "photos": [
     {
-      "page": "local:vfx:shot_01_showa_hallway.mp4",
-      "title": "shot_01_showa_hallway.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:shot_02_showa_livingroom.mp4",
-      "title": "shot_02_showa_livingroom.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:shot_03_showa_dialing.mp4",
-      "title": "shot_03_showa_dialing.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:shot_04_showa_boy.mp4",
-      "title": "shot_04_showa_boy.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:911_dialed_on_a_rotary_phone.webm",
+      "title": "911 dialed on a rotary phone.webm",
+      "creator": "Mvolz",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -49,76 +25,125 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:shot_05_showa_father.mp4",
-      "title": "shot_05_showa_father.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Setsuko_Hara_in_Meshi.jpg",
+      "title": "Setsuko Hara in Meshi.jpg",
+      "creator": "Directed by en:Mikio Naruse, distributed by en:Toho",
+      "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:shot_06_showa_orgel.mp4",
-      "title": "shot_06_showa_orgel.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Rotarydial.JPG",
+      "title": "Rotarydial.JPG",
+      "creator": "R Sull / Dhscommtech at English Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:W49_-_Rotary_dial_telephone_in_black_-_case_opened_-_upper_part_-_rotary_dial_mechanics-9177.jpg",
+      "title": "W49 - Rotary dial telephone in black - case opened - upper part - rotary dial mechanics-9177.jpg",
+      "creator": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:NTT_Model_C400_Crossbar_Exchange.jpg",
+      "title": "NTT Model C400 Crossbar Exchange.jpg",
+      "creator": "NTT Public Corporation",
+      "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:shot_07_showa_winter_breath.mp4",
-      "title": "shot_07_showa_winter_breath.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Model500Telephone1951.jpg",
+      "title": "Model500Telephone1951.jpg",
+      "creator": "Wikimedia Commons",
+      "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:shot_08_showa_cord.mp4",
-      "title": "shot_08_showa_cord.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Old-fashioned_telephone_(2147350197).jpg",
+      "title": "Old-fashioned telephone (2147350197).jpg",
+      "creator": "pelican",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:shot_09_showa_phonebook.mp4",
-      "title": "shot_09_showa_phonebook.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Bakelittelefon_1947a.jpg",
+      "title": "Bakelittelefon 1947a.jpg",
+      "creator": "Holger Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Kuroden(black_telephone).jpg",
-      "title": "Kuroden(black telephone).jpg",
-      "creator": "Tomomarusan",
+      "page": "https://commons.wikimedia.org/wiki/File:Chabudai.JPG",
+      "title": "Chabudai.JPG",
+      "creator": "User:663highland作成の画像を投稿者にてトリミング",
       "license": "CC BY 2.5",
       "license_url": "https://creativecommons.org/licenses/by/2.5",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:shot_10_showa_girl.mp4",
-      "title": "shot_10_showa_girl.mp4",
-      "creator": "Cinema v3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Saikyoji21n4592.jpg",
+      "title": "Saikyoji21n4592.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%AC%E9%9B%BB%E4%BF%A1%E9%9B%BB%E8%A9%B1%E5%85%AC%E7%A4%BE_603-P_CL%E9%9B%BB%E8%A9%B1%E6%A9%9F(G).jpg",
+      "title": "日本電信電話公社 603-P CL電話機(G).jpg",
+      "creator": "KUNIO MIURA",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Gula_sidorna_-_yellow_pages_-_stockholm_2013-2014.jpg",
+      "title": "Gula sidorna - yellow pages - stockholm 2013-2014.jpg",
+      "creator": "Sinikka Halme",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Former_Kasuya_Family_House_chabudai_2025-11-03.jpg",
+      "title": "Former Kasuya Family House chabudai 2025-11-03.jpg",
+      "creator": "Asanagi",
       "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:NTT_Model_600_telephones.jpg",
+      "title": "NTT Model 600 telephones.jpg",
+      "creator": "Fujitsu",
+      "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     }
   ],
   "voice_credit": "VOICEVOX:青山龍星",
   "music": {
-    "title": "bach-prelude-c-warm",
-    "page": "local:music:1",
-    "creator": "Local",
-    "license": "CC0"
+    "title": "owner-flute-1-long.mp3",
+    "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/owner-flute-1-long.mp3",
+    "creator": "提供音源",
+    "license": "CC BY / Public Domain"
   },
   "scenes": [
     {
-      "label": "ニュース",
+      "label": "廊下の1台",
       "headline": "",
       "lines": [
         "スマホがなかった昭和の夜、好きな子へ電話をかけるのは「命がけの勝負」でした。",
-        "電話機は自分の部屋ではなく、家族全員に丸聞こえの「玄関や廊下の真ん中」に1台だけ。"
+        "電話機は自分の部屋ではなく、家族全員に丸聞こえの「玄関や廊下」に1台だけ。",
+        "メモに書いた電話番号を握りしめ、家族がテレビを見ている隙を狙ったものです。"
       ],
       "visual": "photo",
       "value": "",
@@ -126,62 +151,60 @@
       "say": [],
       "cut": "",
       "why": "",
-      "era": "1970年代〜80年代",
-      "quotes": [
-        0
-      ],
-      "speaker": "",
-      "points": [],
-      "sounds": [],
-      "posts": [],
-      "image_url": "local:vfx:shot_01_showa_hallway.mp4",
-      "image_urls": [
-        "local:vfx:shot_01_showa_hallway.mp4",
-        "local:vfx:shot_02_showa_livingroom.mp4"
-      ]
-    },
-    {
-      "label": "ニュース",
-      "headline": "",
-      "lines": [
-        "ダイヤルを回して指を離すたび、「ジーコ、ジーコ」と戻る音がやけに長く響きます。",
-        "深呼吸して最後の1桁を回したあと、一番怖いのが「最初に誰が出るか」という関門です。"
-      ],
-      "visual": "photo",
-      "value": "",
-      "evidence": "",
-      "say": [
-        "ダイヤルを回して指を離すたび、「ジーコ、ジーコ」と戻る音がやけに長く響きます。",
-        "深呼吸してさいごのひとけたを回したあと、いちばん怖いのが「最初に誰が出るか」という関門です。"
-      ],
-      "cut": "",
-      "why": "",
-      "era": "昭和の家庭風景",
+      "era": "昭和40〜50年代",
       "quotes": [],
       "speaker": "",
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:shot_03_showa_dialing.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:911_dialed_on_a_rotary_phone.webm",
       "image_urls": [
-        "local:vfx:shot_03_showa_dialing.mp4",
-        "local:vfx:shot_04_showa_boy.mp4"
+        "https://commons.wikimedia.org/wiki/File:911_dialed_on_a_rotary_phone.webm",
+        "https://commons.wikimedia.org/wiki/File:Kurodenwa.JPG",
+        "https://commons.wikimedia.org/wiki/File:Setsuko_Hara_in_Meshi.jpg"
       ]
     },
     {
-      "label": "ニュース",
+      "label": "ダイヤル音",
       "headline": "",
       "lines": [
-        "呼び出し音が止まり、受話器の向こうから聞こえてくる低い声。",
-        "「はい、山本ですが、どちら様ですか？」。",
-        "一番出てほしくなかった「彼女のお父さん」に当たった瞬間、心臓が飛び出しそうになりました。",
-        "震える声で名前を名乗り、保留のオルゴールを待つあの気まずい30秒間。"
+        "重い受話器を持ち上げ、穴に指を入れて右のストッパーまでしっかり回す。",
+        "指を離すたび、「ジーコ、ジーコ」と戻る音が夜の廊下にやけに長く響きます。",
+        "最後の1桁を回したあと、一番怖いのが「最初に誰が出るか」という関門でした。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [],
-      "cut": "",
+      "cut": "fade",
+      "why": "",
+      "era": "ジーコジーコの音",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Rotarydial.JPG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Rotarydial.JPG",
+        "https://commons.wikimedia.org/wiki/File:W49_-_Rotary_dial_telephone_in_black_-_case_opened_-_upper_part_-_rotary_dial_mechanics-9177.jpg",
+        "https://commons.wikimedia.org/wiki/File:NTT_Model_C400_Crossbar_Exchange.jpg"
+      ]
+    },
+    {
+      "label": "父親の第一声",
+      "headline": "",
+      "lines": [
+        "呼び出し音がピタッと止まり、受話器の向こうから聞こえてくる低い声。",
+        "「はい、山本ですが、どちら様ですか？」",
+        "一番出てほしくなかった「お父さん」に当たった瞬間、心臓が飛び出しそうになりました。",
+        "裏返る声で必死に名前を名乗り、保留のオルゴールを待つあの気まずい30秒間。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
       "why": "",
       "era": "最大の関門",
       "quotes": [],
@@ -189,63 +212,64 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Kurodenwa.JPG",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Model500Telephone1951.jpg",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Kurodenwa.JPG",
-        "local:vfx:shot_05_showa_father.mp4",
-        "local:vfx:shot_06_showa_orgel.mp4"
+        "https://commons.wikimedia.org/wiki/File:Model500Telephone1951.jpg",
+        "https://commons.wikimedia.org/wiki/File:Old-fashioned_telephone_(2147350197).jpg",
+        "https://commons.wikimedia.org/wiki/File:Bakelittelefon_1947a.jpg",
+        "https://commons.wikimedia.org/wiki/File:Chabudai.JPG"
       ]
     },
     {
-      "label": "ニュース",
+      "label": "冬の廊下",
       "headline": "",
       "lines": [
         "やっと本人に代わってもらえても、冬の廊下は息が白くなるほど凍えます。",
-        "親に聞かれたくなくて、ねじれた長いコードを部屋の隙間から必死に引っ張ったものです。"
+        "親に聞かれたくなくて、ねじれたコードを部屋の隙間から必死に引っ張りました。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [],
-      "cut": "",
+      "cut": "fade",
       "why": "",
-      "era": "冬の廊下と長いコード",
+      "era": "長いコード",
       "quotes": [],
       "speaker": "",
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:shot_07_showa_winter_breath.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Saikyoji21n4592.jpg",
       "image_urls": [
-        "local:vfx:shot_07_showa_winter_breath.mp4",
-        "local:vfx:shot_08_showa_cord.mp4"
+        "https://commons.wikimedia.org/wiki/File:Saikyoji21n4592.jpg",
+        "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%AC%E9%9B%BB%E4%BF%A1%E9%9B%BB%E8%A9%B1%E5%85%AC%E7%A4%BE_603-P_CL%E9%9B%BB%E8%A9%B1%E6%A9%9F(G).jpg"
       ]
     },
     {
-      "label": "ニュース",
+      "label": "昭和の記憶",
       "headline": "",
       "lines": [
         "黒電話の下には白いレースの敷物と、分厚い電話帳が必ず置かれていました。",
-        "不便だったからこそ、相手の声を聞くだけであれほど胸が高鳴った昭和の夜。",
-        "あなたの家の黒電話には、どんなカバーや敷物がかかっていましたか？"
+        "不便だったからこそ、相手の声を聞くだけで胸が高鳴った昭和の夜。",
+        "あなたの家の黒電話には、どんなカバーや敷物がかかっていましたか。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [],
-      "cut": "",
+      "cut": "fade",
       "why": "",
-      "era": "懐かしの黒電話",
+      "era": "レースの敷物",
       "quotes": [],
       "speaker": "",
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:shot_09_showa_phonebook.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Gula_sidorna_-_yellow_pages_-_stockholm_2013-2014.jpg",
       "image_urls": [
-        "local:vfx:shot_09_showa_phonebook.mp4",
-        "https://commons.wikimedia.org/wiki/File:Kuroden(black_telephone).jpg",
-        "local:vfx:shot_10_showa_girl.mp4"
+        "https://commons.wikimedia.org/wiki/File:Gula_sidorna_-_yellow_pages_-_stockholm_2013-2014.jpg",
+        "https://commons.wikimedia.org/wiki/File:Former_Kasuya_Family_House_chabudai_2025-11-03.jpg",
+        "https://commons.wikimedia.org/wiki/File:NTT_Model_600_telephones.jpg"
       ]
     }
   ]

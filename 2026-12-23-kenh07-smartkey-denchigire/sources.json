@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 64.29,
+  "duration_seconds": 65.9,
   "release": {
     "url": "",
     "published": "2026-12-23",
@@ -9,10 +9,18 @@
   },
   "photos": [
     {
-      "page": "local:img:k07_01_dead_smartkey.jpg",
-      "title": "k07_01_dead_smartkey.jpg",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Intelligent_key.JPG",
+      "title": "Intelligent key.JPG",
+      "creator": "TTTNIS",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh07-smartkey-denchigire/zu_k07_step1_blade.jpg",
+      "title": "zu_k07_step1_blade.jpg",
+      "creator": "国産車取扱説明書（スマートエントリー＆シフトロック解除手順）を基にコードで描画",
+      "license": "オリジナル図解",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
@@ -25,82 +33,66 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:img:k07_02_release_latch.jpg",
-      "title": "k07_02_release_latch.jpg",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fernbedienung-Zentralverriegelung.jpg",
+      "title": "Fernbedienung-Zentralverriegelung.jpg",
+      "creator": "The original uploader was Montauk at German Wikipedia.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%22_01_-_ITALY_-_automobiles_door_handle_Lancia_Y_Elefantino_Blu.JPG",
+      "title": "\" 01 - ITALY - automobiles door handle Lancia Y Elefantino Blu.JPG",
+      "creator": "Pava",
+      "license": "CC BY-SA 3.0 it",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/it/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:2024_Nissan_GT-R_Premium_edition_T-Spec_(cropped).jpg",
+      "title": "2024 Nissan GT-R Premium edition T-Spec (cropped).jpg",
+      "creator": "ShunyaIshiwatari",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh07-smartkey-denchigire/zu_k07_step2_touch.jpg",
+      "title": "zu_k07_step2_touch.jpg",
+      "creator": "国産車取扱説明書（スマートエントリー＆シフトロック解除手順）を基にコードで描画",
+      "license": "オリジナル図解",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:img:k07_03_metal_key_blade.jpg",
-      "title": "k07_03_metal_key_blade.jpg",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Keyless_start_in_Honda_Odyssey.jpg",
+      "title": "Keyless start in Honda Odyssey.jpg",
+      "creator": "ScrewsHirsch",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:img:k07_04_hidden_keyhole.jpg",
-      "title": "k07_04_hidden_keyhole.jpg",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:KeylessEntryGoCircuitUnits.jpg",
+      "title": "KeylessEntryGoCircuitUnits.jpg",
+      "creator": "Techie",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:2023_Toyota_Prius_Z_HEV.jpg",
-      "title": "2023 Toyota Prius Z HEV.jpg",
-      "creator": "TTTNIS",
-      "license": "CC0",
-      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:2009_Toyota_SAI_03.jpg",
+      "title": "2009 Toyota SAI 03.jpg",
+      "creator": "Mytho88",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Intelligent_key.JPG",
-      "title": "Intelligent key.JPG",
-      "creator": "TTTNIS",
-      "license": "Public domain",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:img:k07_05_touch_start_button.jpg",
-      "title": "k07_05_touch_start_button.jpg",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:img:k07_06_dashboard_glow.jpg",
-      "title": "k07_06_dashboard_glow.jpg",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:img:k07_07_shift_lock_hole.jpg",
-      "title": "k07_07_shift_lock_hole.jpg",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:Battery_terminal_fuse_and_fuse_box_of_Mazda_2.jpg",
-      "title": "Battery terminal fuse and fuse box of Mazda 2.jpg",
-      "creator": "VVVN",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:img:k07_08_insert_shift_lock.jpg",
-      "title": "k07_08_insert_shift_lock.jpg",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh07-smartkey-denchigire/zu_k07_step3_shiftlock.jpg",
+      "title": "zu_k07_step3_shiftlock.jpg",
+      "creator": "国産車取扱説明書（スマートエントリー＆シフトロック解除手順）を基にコードで描画",
+      "license": "オリジナル図解",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
@@ -113,27 +105,51 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:JAF_tow_truck_in_Ebisu.jpg",
-      "title": "JAF tow truck in Ebisu.jpg",
-      "creator": "Syced",
-      "license": "CC0",
-      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:FIAMM_SIL-Batteries_OEM_and_Aftermarket.jpg",
+      "title": "FIAMM SIL-Batteries OEM and Aftermarket.jpg",
+      "creator": "J. Lunau",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Invecs3.jpg",
+      "title": "Invecs3.jpg",
+      "creator": "Wikimedia Commons",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Naha_Okinawa_Japan_JAF-Towing-car-01.jpg",
+      "title": "Naha Okinawa Japan JAF-Towing-car-01.jpg",
+      "creator": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:2nd_generation_Suzuki_Wagon_R_interior.jpg",
+      "title": "2nd generation Suzuki Wagon R interior.jpg",
+      "creator": "TTTNIS",
+      "license": "Public domain",
+      "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     }
   ],
   "voice_credit": "VOICEVOX:青山龍星",
   "music": {
-    "title": "fluffing-a-duck",
-    "page": "local:music:1",
-    "creator": "Local",
-    "license": "CC0"
+    "title": "fluffing-a-duck.mp3",
+    "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/fluffing-a-duck.mp3",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": "CC BY / Public Domain"
   },
   "scenes": [
     {
-      "label": "フック",
+      "label": "0秒フック",
       "headline": "",
       "lines": [
-        "車のスマートキーが突然「電池切れ」になっても、5秒でエンジンをかける裏ワザがあるんです！"
+        "車のスマートキーが電池切れでも、5秒でエンジンをかける裏ワザがあるよ！"
       ],
       "visual": "photo",
       "value": "",
@@ -147,27 +163,24 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:img:k07_01_dead_smartkey.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Intelligent_key.JPG",
       "image_urls": [
-        "local:img:k07_01_dead_smartkey.jpg"
+        "https://commons.wikimedia.org/wiki/File:Intelligent_key.JPG"
       ]
     },
     {
-      "label": "ステップ1：内蔵キー",
+      "label": "内蔵キー",
       "headline": "",
       "lines": [
-        "JAFを呼んで何千円も払う前に、まずキーの横にある「小さなツマミ」を引いてみて。",
-        "中から緊急用の「金属の鍵」が抜けるから、運転席の鍵穴に差せば手でドアが開けられます。",
-        "鍵穴が見当たらない車も、ドアノブの端のカバーを下から覗くと差し込み口が隠れています。"
+        "まず1つ目、ロードサービスを呼ぶ前にキーの横の「小さなツマミ」を引いてみて。",
+        "中から緊急用の「金属の鍵」が抜けるから、運転席の鍵穴に差せば手でドアが開くよ。",
+        "鍵穴が見えない車も、ドアノブの端を下から覗くと差し込み口が隠れているんだ。",
+        "寒い冬場は電池の電圧が急に落ちて、出先で突然開かなくなるから要注意だよ。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
-      "say": [
-        "ジャフを呼んでなんぜんえんも払う前に、まずキーの横にある「小さなツマミ」を引いてみて。",
-        "中から緊急用の「金属の鍵」が抜けるから、運転席の鍵穴に差せば手でドアが開けられます。",
-        "鍵穴が見当たらない車も、ドアノブの端のカバーを下から覗くと差し込み口が隠れています。"
-      ],
+      "say": [],
       "cut": "",
       "why": "",
       "era": "",
@@ -176,22 +189,23 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:JAF_Fukuoka_Branch_Tow_Truck_22-85.jpg",
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh07-smartkey-denchigire/zu_k07_step1_blade.jpg",
       "image_urls": [
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh07-smartkey-denchigire/zu_k07_step1_blade.jpg",
         "https://commons.wikimedia.org/wiki/File:JAF_Fukuoka_Branch_Tow_Truck_22-85.jpg",
-        "local:img:k07_02_release_latch.jpg",
-        "local:img:k07_03_metal_key_blade.jpg",
-        "local:img:k07_04_hidden_keyhole.jpg"
+        "https://commons.wikimedia.org/wiki/File:Fernbedienung-Zentralverriegelung.jpg",
+        "https://commons.wikimedia.org/wiki/File:%22_01_-_ITALY_-_automobiles_door_handle_Lancia_Y_Elefantino_Blu.JPG",
+        "https://commons.wikimedia.org/wiki/File:2024_Nissan_GT-R_Premium_edition_T-Spec_(cropped).jpg"
       ]
     },
     {
-      "label": "ステップ2：電池ゼロ始動",
+      "label": "5秒で始動",
       "headline": "",
       "lines": [
-        "問題はここから。車に乗っても電池切れだと「キーが見つかりません」と出て動きません。",
-        "そんな時はブレーキを踏み、キー本体を「スタートボタン」へピタッと直接あててみて！",
-        "キー内部のチップが微弱な電波を拾い、電池ゼロでも一発でエンジンがかかるんです。",
-        "ピッと音が鳴ったら、そのままボタンを押せば普通に走り出せます。"
+        "そして2つ目。車に乗っても電池切れだと「キーが見つかりません」と出て動かないよね。",
+        "そんな時はブレーキを強く踏み、キー本体を「スタートボタン」へ直接ピタッとあててみて！",
+        "キー内部のチップが微弱な電波を拾って、電池ゼロでも一発でエンジンがかかるんだ。",
+        "ピッと音が鳴ったら、そのままボタンを押せば普通に走り出せるよ。"
       ],
       "visual": "photo",
       "value": "",
@@ -205,23 +219,23 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:2023_Toyota_Prius_Z_HEV.jpg",
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh07-smartkey-denchigire/zu_k07_step2_touch.jpg",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:2023_Toyota_Prius_Z_HEV.jpg",
-        "https://commons.wikimedia.org/wiki/File:Intelligent_key.JPG",
-        "local:img:k07_05_touch_start_button.jpg",
-        "local:img:k07_06_dashboard_glow.jpg"
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh07-smartkey-denchigire/zu_k07_step2_touch.jpg",
+        "https://commons.wikimedia.org/wiki/File:Keyless_start_in_Honda_Odyssey.jpg",
+        "https://commons.wikimedia.org/wiki/File:KeylessEntryGoCircuitUnits.jpg",
+        "https://commons.wikimedia.org/wiki/File:2009_Toyota_SAI_03.jpg"
       ]
     },
     {
-      "label": "ステップ3：シフトロック解除",
+      "label": "シフトロック",
       "headline": "",
       "lines": [
-        "そしてもう一つ、シフトレバーのすぐ横にある「シフトロック」という小さな穴やボタン。",
-        "これはバッテリー上がりで車が完全に止まった時、ギアをニュートラルへ動かす命綱です。",
-        "金属キーをこの穴に差しながら引けば、ロックが外れて手で車を押せるようになります。",
-        "踏切や交差点で立ち往生した時、この穴を知っているかどうかで命が守られます。",
-        "いざという時に焦らないよう、自分のキーのツマミとレバーの横を今日確認しておいてね！"
+        "さらに3つ目、シフトレバーのすぐ横にある「シフトロック」という小さな穴やボタン。",
+        "これはバッテリー上がりで車が完全に止まった時、ギアをニュートラルへ動かす命綱だよ。",
+        "抜いた金属キーをこの穴に差しながら引けば、ロックが外れて手で車を押せるようになるんだ。",
+        "踏切や交差点で立ち往生した時、この穴を知っているだけで命が守られるよ。",
+        "いざという時に焦らないよう、自分のキーのツマミとシフト横を今日確認しておいてね！"
       ],
       "visual": "photo",
       "value": "",
@@ -235,13 +249,14 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:img:k07_07_shift_lock_hole.jpg",
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh07-smartkey-denchigire/zu_k07_step3_shiftlock.jpg",
       "image_urls": [
-        "local:img:k07_07_shift_lock_hole.jpg",
-        "https://commons.wikimedia.org/wiki/File:Battery_terminal_fuse_and_fuse_box_of_Mazda_2.jpg",
-        "local:img:k07_08_insert_shift_lock.jpg",
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh07-smartkey-denchigire/zu_k07_step3_shiftlock.jpg",
         "https://commons.wikimedia.org/wiki/File:Shift_stick_001.jpg",
-        "https://commons.wikimedia.org/wiki/File:JAF_tow_truck_in_Ebisu.jpg"
+        "https://commons.wikimedia.org/wiki/File:FIAMM_SIL-Batteries_OEM_and_Aftermarket.jpg",
+        "https://commons.wikimedia.org/wiki/File:Invecs3.jpg",
+        "https://commons.wikimedia.org/wiki/File:Naha_Okinawa_Japan_JAF-Towing-car-01.jpg",
+        "https://commons.wikimedia.org/wiki/File:2nd_generation_Suzuki_Wagon_R_interior.jpg"
       ]
     }
   ]

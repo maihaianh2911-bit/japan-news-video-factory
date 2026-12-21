@@ -1,18 +1,21 @@
 写真 / Ảnh
-- shot_01_showa_hallway.mp4 — Cinema v3.0, CC0 — local:vfx:shot_01_showa_hallway.mp4
-- shot_02_showa_livingroom.mp4 — Cinema v3.0, CC0 — local:vfx:shot_02_showa_livingroom.mp4
-- shot_03_showa_dialing.mp4 — Cinema v3.0, CC0 — local:vfx:shot_03_showa_dialing.mp4
-- shot_04_showa_boy.mp4 — Cinema v3.0, CC0 — local:vfx:shot_04_showa_boy.mp4
+- 911 dialed on a rotary phone.webm — Mvolz, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:911_dialed_on_a_rotary_phone.webm
 - Kurodenwa.JPG — Tomomarusan, CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — https://commons.wikimedia.org/wiki/File:Kurodenwa.JPG
-- shot_05_showa_father.mp4 — Cinema v3.0, CC0 — local:vfx:shot_05_showa_father.mp4
-- shot_06_showa_orgel.mp4 — Cinema v3.0, CC0 — local:vfx:shot_06_showa_orgel.mp4
-- shot_07_showa_winter_breath.mp4 — Cinema v3.0, CC0 — local:vfx:shot_07_showa_winter_breath.mp4
-- shot_08_showa_cord.mp4 — Cinema v3.0, CC0 — local:vfx:shot_08_showa_cord.mp4
-- shot_09_showa_phonebook.mp4 — Cinema v3.0, CC0 — local:vfx:shot_09_showa_phonebook.mp4
-- Kuroden(black telephone).jpg — Tomomarusan, CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — https://commons.wikimedia.org/wiki/File:Kuroden(black_telephone).jpg
-- shot_10_showa_girl.mp4 — Cinema v3.0, CC0 — local:vfx:shot_10_showa_girl.mp4
+- Setsuko Hara in Meshi.jpg — Directed by en:Mikio Naruse, distributed by en:Toho, Public domain — https://commons.wikimedia.org/wiki/File:Setsuko_Hara_in_Meshi.jpg
+- Rotarydial.JPG — R Sull / Dhscommtech at English Wikipedia, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Rotarydial.JPG
+- W49 - Rotary dial telephone in black - case opened - upper part - rotary dial mechanics-9177.jpg — Raimond Spekking, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:W49_-_Rotary_dial_telephone_in_black_-_case_opened_-_upper_part_-_rotary_dial_mechanics-9177.jpg
+- NTT Model C400 Crossbar Exchange.jpg — NTT Public Corporation, Public domain — https://commons.wikimedia.org/wiki/File:NTT_Model_C400_Crossbar_Exchange.jpg
+- Model500Telephone1951.jpg — Wikimedia Commons, Public domain — https://commons.wikimedia.org/wiki/File:Model500Telephone1951.jpg
+- Old-fashioned telephone (2147350197).jpg — pelican, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — https://commons.wikimedia.org/wiki/File:Old-fashioned_telephone_(2147350197).jpg
+- Bakelittelefon 1947a.jpg — Holger Ellgaard, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Bakelittelefon_1947a.jpg
+- Chabudai.JPG — User:663highland作成の画像を投稿者にてトリミング, CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — https://commons.wikimedia.org/wiki/File:Chabudai.JPG
+- Saikyoji21n4592.jpg — 663highland, CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — https://commons.wikimedia.org/wiki/File:Saikyoji21n4592.jpg
+- 日本電信電話公社 603-P CL電話機(G).jpg — KUNIO MIURA, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%AC%E9%9B%BB%E4%BF%A1%E9%9B%BB%E8%A9%B1%E5%85%AC%E7%A4%BE_603-P_CL%E9%9B%BB%E8%A9%B1%E6%A9%9F(G).jpg
+- Gula sidorna - yellow pages - stockholm 2013-2014.jpg — Sinikka Halme, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Gula_sidorna_-_yellow_pages_-_stockholm_2013-2014.jpg
+- Former Kasuya Family House chabudai 2025-11-03.jpg — Asanagi, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:Former_Kasuya_Family_House_chabudai_2025-11-03.jpg
+- NTT Model 600 telephones.jpg — Fujitsu, Public domain — https://commons.wikimedia.org/wiki/File:NTT_Model_600_telephones.jpg
 
 音楽 / Nhạc nền
-- bach-prelude-c-warm — Local, CC0 — local:music:1
+- owner-flute-1-long.mp3 — 提供音源, CC BY / Public Domain — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/owner-flute-1-long.mp3
 
 VOICEVOX:青山龍星
