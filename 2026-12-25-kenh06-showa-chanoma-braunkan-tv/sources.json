@@ -1,0 +1,259 @@
+{
+  "demo": false,
+  "duration_seconds": 65.98,
+  "release": {
+    "url": "",
+    "published": "2026-12-25",
+    "publisher": "NHK放送博物館・昭和家電生活史アーカイブ（1965–1985）",
+    "title": "チャンネルをガチャガチャ回して映らない時は横を叩いた昭和の「ブラウン管テレビ」…家族全員が茶の間に集まった夜の記憶"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Living_room_in_Showa_era_2024-12-22.jpg",
+      "title": "Living room in Showa era 2024-12-22.jpg",
+      "creator": "Asanagi",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:RCA_630-TS_Television.jpg",
+      "title": "RCA 630-TS Television.jpg",
+      "creator": "Fletcher6",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:CRTslowmotion_PetesDragon.jpg",
+      "title": "CRTslowmotion PetesDragon.jpg",
+      "creator": "Draconichiaro",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Antenna-178969.jpg",
+      "title": "Antenna-178969.jpg",
+      "creator": "Merja Partanen, Mikkeli, Finland",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:A_television_antenna_in_Kakinada.JPG",
+      "title": "A television antenna in Kakinada.JPG",
+      "creator": "Adityamadhav83",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_New_Year_at_home_circa_1967.jpg",
+      "title": "Japanese New Year at home circa 1967.jpg",
+      "creator": "ウィキ太郎",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Koyasan2.jpg",
+      "title": "Koyasan2.jpg",
+      "creator": "...some guy",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_07.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "茶の間の主役だった4本足のテレビ",
+      "headline": "",
+      "lines": [
+        "昭和の茶の間には、木の扉や白いレースが掛かった「ブラウン管テレビ」が鎮座していました。",
+        "スイッチを引いてもすぐには映らず、数秒待って画面の真ん中からふわっと光が広がる瞬間がありました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しょうわのちゃのまには、きのとびらやしろいレースがかかったブラウンかんテレビがちんざしていました。",
+        "スイッチをひいてもすぐにはうつらず、すうびょうまってがめんのまんなかからふわっとひかりがひろがるしゅんかんがありました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "昭和40〜50年代",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Living_room_in_Showa_era_2024-12-22.jpg"
+      ]
+    },
+    {
+      "label": "ガチャガチャ回すチャンネル争い",
+      "headline": "",
+      "lines": [
+        "リモコンなんてない時代、番組を変える時はこたつから這い出して丸いダイヤルを「ガチャガチャッ」と回します。",
+        "兄弟で巨人戦とアニメのチャンネル争いをして勢いよく回しすぎ、つまみがスポッと抜けて親に怒られた家も多いはずです。",
+        "抜けた軸をペンチで挟んで回していた、あの愛おしい工夫を覚えている方も多いのではないでしょうか。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "リモコンなんてないじだい、ばんぐみをかえるときはこたつからはいだしてまるいダイヤルをガチャガチャッとまわします。",
+        "きょうだいでぎょじんせんとアニメのチャンネルあらそいをしていくおいよくまわしすぎ、つまみがスポッとぬけておやにおこられたいえもおおいはずです。",
+        "ぬけたじくをペンチではさんできりかえていた、あのいとおしいくふうをおぼえているかたもおおいのではないでしょうか。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "リモコンのない時代",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:RCA_630-TS_Television.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "砂嵐と斜め45度の手刀",
+      "headline": "",
+      "lines": [
+        "雨や風の日に画面がザーッと乱れると、お父さんが立ち上がってテレビの横を「ポンッ」と軽く叩きます。",
+        "すると不思議なことに接触が戻ってピタッと綺麗に映り、子どもたちは魔法を見るように歓声を上げました。",
+        "屋根の上のアンテナの向きを直そうと、屋根の父と窓の母が大声で合図を送り合った夕暮れもありました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "あめやかぜのひにがめんがザーッとみだれると、おとうさんがたちあがってテレビのよこをポンッとかるくたたきます。",
+        "するとふしぎなことにせっしょくがもどってピタッときれいにうつり、こどもたちはまほうをみるようにかんせいをあげました。",
+        "やねのうえのアンテナのむきをなおそうと、やねのちちとまどのははがおおごえであいずをおくりあったゆうぐれもありました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "昭和の応急処置",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:CRTslowmotion_PetesDragon.jpg",
+        "https://commons.wikimedia.org/wiki/File:Antenna-178969.jpg",
+        "https://commons.wikimedia.org/wiki/File:A_television_antenna_in_Kakinada.JPG"
+      ]
+    },
+    {
+      "label": "ひとつの画面を囲んだ家族の時間",
+      "headline": "",
+      "lines": [
+        "夜8時になれば家族全員がみかんを剥きながらひとつの画面を見つめ、同じ場面でお腹を抱えて笑いました。",
+        "深夜に放送が終わって「ザーッ」という砂嵐だけが静かに光る茶の間には、なんとも言えない夜の匂いがありました。",
+        "一人一台スマホを見る令和の今だからこそ、家族の視線がひとつに重なっていたあの小さな画面が胸に温かく蘇ります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "よるはちじになればかぞくぜんいんがみかんをむきながらひとつのがめんをみつめ、おなじばめんでおなかをかかえてわらいました。",
+        "しんやにほうそうがおわってザーッというすなあらしだけがしずかにひかるちゃのまには、なんともいえないよるのにおいがありました。",
+        "ひとりいちだいスマホをみるれいわのいまだからこそ、かぞくのしせんがひとつにかさなっていたあのちいさながめんがむねにあたたかくよみがえります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "茶の間の団らん",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Japanese_New_Year_at_home_circa_1967.jpg",
+        "https://commons.wikimedia.org/wiki/File:Koyasan2.jpg",
+        ""
+      ]
+    }
+  ]
+}
