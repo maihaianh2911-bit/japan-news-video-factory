@@ -468,22 +468,10 @@ NUMBER_TAIL = re.compile(r"[0-9０-９.,．，％%]|[兆億万]?円")
 
 
 def phrases(value):
-    """Split one line of text into the pieces a line may break between: BudouX phrases, with an opening bracket
-    kept with what follows it, a closing bracket or punctuation kept with what precedes it, and numbers whole."""
-    parts = []
-    for phrase in PHRASES.parse(value):
-        # a bracket inside a phrase starts a new piece ("引き上げ(見本)" -> "引き上げ" + "(見本)")
-        for piece in re.split(f"(?=[{re.escape(NO_END)}])", phrase):
-            if not piece:
-                continue
-            if parts and (piece[0] in NO_START or parts[-1][-1] in NO_END or piece.isspace()
-                          or (NUMBER_END.search(parts[-1]) and NUMBER_TAIL.match(piece))
-                          or (MONTHS.search(parts[-1]) and piece.startswith("月"))
-                          or (parts[-1].endswith("お願い") and piece.startswith("事"))):
-                parts[-1] += piece
-            else:
-                parts.append(piece)
-    return parts
+    """Split one line of text into the pieces a line may break between: lexical-safe BudouX phrases
+    (`news.jp_wrap.atomic_phrases`), keeping kana words, compound verbs, suffixes, numbers, and short quotes whole."""
+    from .jp_wrap import atomic_phrases
+    return atomic_phrases(value)
 
 
 DIGIT = re.compile(r"[0-9０-９]")
@@ -574,9 +562,9 @@ def balanced(parts, fits, size):
 
 
 KAGAKU_ATOMIC_TOKEN_RE = re.compile(
-    r"「[^」]{1,8}」|『[^』]{1,8}』|N700S"
+    r"「[^」]{1,14}」|『[^』]{1,14}』|N700S"
     r"|(?:マッハ|マグニチュード|マイナス|時速|秒速|直径|半径|高さ|水深)\s*[0-9０-９]+(?:[.,][0-9０-９]+)?(?:億|万|千|百)?(?:キロメートル|キロ|km/s|km|m/s|メートル|m|センチ|cm|ミリ|mm|度|℃|倍)?"
-    r"|[0-9０-９]+(?:[.,][0-9０-９]+)?(?:億|万|千|百)?(?:秒後|分後|時間後|日後|か月後|年後|秒|分|時間|日|年|km/s|km|キロ|m|メートル|センチ|cm|ミリ|mm|倍|度|℃|％|%|G|トン|円|枚|錠|粒|割|選|つ目|席)"
+    r"|[0-9０-９]+(?:[.,][0-9０-９]+)?(?:億|万|千|百)?(?:秒後|分後|時間後|日後|か月後|年後|年前|秒|分|時間|日|年|km/s|km|キロ|m|メートル|センチ|cm|ミリ|mm|倍|度|℃|％|%|G|トン|円|枚|錠|粒|割|選|つ目|席)"
 )
 
 ADNOMINAL_TAILS = (
@@ -652,30 +640,34 @@ def _kagaku_caption_chunks(line: str) -> list[str]:
     if len(full_rows) <= 2:
         return ["\n".join(full_rows)]
 
-    # Prefer splitting at a natural comma if both halves are substantial (>= 7 chars) and fit in <= 2 rows
+    # Prefer splitting at a natural comma/clause boundary without cutting inside an open 「…」/『…』 quote
+    from .jp_wrap import has_unclosed_quote
     best_split = None
     best_diff = 1e9
     total_len = face.getlength(line)
-    for i in range(1, len(tokens)):
-        left_s = "".join(tokens[:i])
-        right_s = "".join(tokens[i:])
-        if len(left_s.strip()) < 7 or len(right_s.strip()) < 7:
-            continue
-        if any(left_s.endswith(ad) and not left_s.endswith("、" + ad) for ad in ("この", "その", "あの", "どの")):
-            continue
-        l_rows = wrap_two(tokens[:i])
-        r_rows = wrap_two(tokens[i:])
-        if (len(l_rows) <= 2 and len(r_rows) <= 2
-                and (len(l_rows) == 1 or all(len(r) >= 4 for r in l_rows))
-                and (len(r_rows) == 1 or all(len(r) >= 4 for r in r_rows))):
-            diff = abs(face.getlength(left_s) - total_len / 2)
-            if left_s.endswith(("、", "，")):
-                diff -= 260  # strongly prefer comma boundary when balanced
-            if diff < best_diff:
-                best_diff = diff
-                best_split = ("\n".join(l_rows), "\n".join(r_rows))
-    if best_split:
-        return [best_split[0], best_split[1]]
+    for allow_quote_split in (False, True):
+        for i in range(1, len(tokens)):
+            left_s = "".join(tokens[:i])
+            right_s = "".join(tokens[i:])
+            if len(left_s.strip()) < 6 or len(right_s.strip()) < 6:
+                continue
+            if not allow_quote_split and has_unclosed_quote(left_s, right_s):
+                continue
+            if any(left_s.endswith(ad) and not left_s.endswith("、" + ad) for ad in ("この", "その", "あの", "どの")):
+                continue
+            l_rows = wrap_two(tokens[:i])
+            r_rows = wrap_two(tokens[i:])
+            if (len(l_rows) <= 2 and len(r_rows) <= 2
+                    and (len(l_rows) == 1 or all(len(r) >= 4 for r in l_rows))
+                    and (len(r_rows) == 1 or all(len(r) >= 4 for r in r_rows))):
+                diff = abs(face.getlength(left_s) - total_len / 2)
+                if left_s.endswith(("、", "，")):
+                    diff -= 260  # strongly prefer comma boundary when balanced
+                if diff < best_diff:
+                    best_diff = diff
+                    best_split = ("\n".join(l_rows), "\n".join(r_rows))
+        if best_split:
+            return [best_split[0], best_split[1]]
 
     groups = balanced(tokens, lambda g: len(wrap_two(g)) <= 2, face.getlength)
     return ["\n".join(wrap_two(g)) for g in groups]
@@ -683,13 +675,32 @@ def _kagaku_caption_chunks(line: str) -> list[str]:
 
 def caption_chunks(line):
     """Split a spoken line into captions of one or two lines, broken only between Japanese phrases."""
+    from .jp_wrap import has_unclosed_quote
     line = re.sub(r"([0-9０-９])パーセント", r"\g<1>％", line)
     if is_clean_2tier_style() or style.yasei:
         return _kagaku_caption_chunks(line)
     face = face_of(style.family, CAPTION_SIZE, True)
     # "showa", "kiroku" (and the board frames): shorter captions, printed larger
     width = SHOWA_CHUNK if style.retro or style.kiroku or style.uchu or style.fushi else CAPTION_WIDTH
-    pieces = [piece for part in phrases(line) for piece in split_wide(part, width, face)]
+    # Merge short `「…」` / `『…』` quotes that fit on one line so `balanced()` never tears a quote across two cards
+    raw_pieces = [piece for part in phrases(line) for piece in split_wide(part, width, face)]
+    pieces = []
+    idx = 0
+    while idx < len(raw_pieces):
+        cur = raw_pieces[idx]
+        if any(op in cur and cl not in cur for op, cl in (("「", "」"), ("『", "』"))):
+            acc = cur
+            j = idx + 1
+            while j < len(raw_pieces):
+                acc += raw_pieces[j]
+                if not has_unclosed_quote(acc, "".join(raw_pieces[j + 1:])):
+                    if face.getlength(acc) <= width:
+                        cur = acc
+                        idx = j
+                    break
+                j += 1
+        pieces.append(cur)
+        idx += 1
     if not pieces:
         return []
 

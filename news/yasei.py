@@ -106,45 +106,30 @@ def _clean_display_text(text: str) -> str:
 
 def _find_natural_split(flat: str) -> int:
     """Find the most natural Japanese phrase boundary near the middle of `flat` without splitting inside words."""
-    n = len(flat)
-    mid = n // 2
-    strong_breaks = "、」』）！？〜"
-    particle_breaks = "はがをにでとのもへやて"
-    compound_pairs = {
-        "もの", "こと", "ため", "ので", "のに", "かも", "とも", "とは", "には", "では",
-        "から", "まで", "だけ", "しか", "命が", "がけ", "気が", "手前", "なが", "がら",
-        "とる", "どる", "てる", "でる", "見と", "しと", "っと",
-    }
-    compound_triples = {"命がけ", "手がけ", "心がけ", "気がか", "ながら", "見とる", "しとる"}
-    min_side = 4 if n >= 9 else 3
-    for chars in (strong_breaks, particle_breaks):
-        for off in range(min(8, mid)):
-            for cand in (mid + off, mid - off):
-                if (min_side <= cand <= n - min_side
-                        and flat[cand] not in NO_HEAD_CHARS
-                        and flat[cand - 1] in chars
-                        and flat[cand - 1:cand + 1] not in compound_pairs
-                        and (cand < 2 or flat[cand - 2:cand + 1] not in compound_triples)
-                        and flat[max(0, cand - 1):min(n, cand + 2)] not in compound_triples):
-                    return cand
-    best = max(min_side, min(n - min_side, mid))
-    while best < n - 2 and (flat[best] in NO_HEAD_CHARS or flat[best - 1:best + 1] in compound_pairs):
-        best += 1
-    return best
+    from .jp_wrap import split_balanced_rows
+    rows = split_balanced_rows(flat, max_rows=2, max_chars_one=max(1, len(flat) - 1), target_max_chars=14)
+    if len(rows) >= 2 and flat.startswith(rows[0]):
+        return len(rows[0])
+    return max(1, len(flat) // 2)
 
 
 def _wrap_two_rows(text: str, max_chars_one: int = 10) -> tuple[str, ...]:
-    """Wrap a short spoken phrase chunk into 1 or 2 punchy balanced rows (`<= 12–13` chars/row)."""
+    """Wrap a short spoken phrase chunk into 1 or 2 punchy balanced rows (`<= 12–13` chars/row) without chopping words."""
+    from .jp_wrap import split_balanced_rows
     clean = _clean_display_text(text)
     if not clean:
         return ()
     flat = clean.replace("\n", "")
-    n = len(flat)
-    if n <= max_chars_one:
+    if len(flat) <= max_chars_one:
         return (flat,)
-    best = _find_natural_split(flat)
-    r1, r2 = flat[:best].strip().rstrip("、"), flat[best:].strip()
-    return (r1, r2) if r1 and r2 else (flat,)
+    rows = split_balanced_rows(
+        flat,
+        max_rows=2,
+        max_chars_one=max_chars_one,
+        target_max_chars=13,
+        strip_comma_at_break=True,
+    )
+    return tuple(r for r in rows if r) or (flat,)
 
 
 def _colorize_segments(row: str, base_colour: str, accent: bool) -> list[tuple[str, str]]:

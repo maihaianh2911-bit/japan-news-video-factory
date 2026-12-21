@@ -377,6 +377,10 @@ def validate(data, name=None):
     if "trial" in data and not isinstance(data["trial"], bool):
         problems.append(f'"trial" must be true or false (true: a trial or sample video, the 61-second rule does not '
                         f'stop its render), got {data["trial"]!r}')
+    elif (data.get("trial") is True and name is not None and not TRIAL_NAME.search(name)
+          and isinstance(data.get("date"), str) and data["date"] >= CINEMA_V3_FROM):
+        problems.append(f'"trial": true is reserved for sample/test stories named *-thu-* / *-test-* / mau-* (got {name!r}); '
+                        f'production channel stories must never set "trial": true to bypass quality gates')
     pace = data.get("pace")
     if pace is not None:
         if not isinstance(pace, dict):
@@ -561,7 +565,7 @@ KAGAKU_JAPAN_ANCHORS = ("日本", "東京", "富士山", "太平洋", "新幹線
 CHIRI_FILLER_HOOKS = ("日本の地図をよく見ると", "地図をよく見ると", "地図を眺めていると", *KAGAKU_FILLER_HOOKS)
 URA_FUNNEL_SPAM = ("プロフ", "プロフィール", "公式LINE", "LINE登録", "無料講座", "オンラインサロン", "メルマガ", "リンクから")
 URA_BW_TRIGGERS = ("本当に怖いのは", "本当に残酷なのは", "ここからが地獄", "ここからだ", "最大の罠はここから")
-KIROKU_ZU_RE = re.compile(r"(?:^|/)(?:chizu|kazu|sunpou|kurashi|bukka|madori|jintai|map|zu)[-_]", re.I)
+KIROKU_ZU_RE = re.compile(r"(?:^|/|:)(?:chizu|kazu|sunpou|kurashi|bukka|madori|jintai|map|zu)[-_]", re.I)
 OKANE_DIRECT_BODY_RE = re.compile(r"^(?:「)?(?:第[0-9０-９一二三四五]+位|[1１]つ目|まず[1１]つ目|①|実はこの|結論から)")
 OKANE_STIFF_ENDINGS = ("覚えておいてください", "いかがでしたか", "いかがでしょうか", "参考になれば幸いです")
 OKANE_SPOKEN_MARKERS = ("だよ", "だね", "注意して", "気をつけて", "確認してね", "チェックして", "見てみて", "してみて", "なんだ", "ちゃう", "知ってた")
@@ -820,6 +824,18 @@ def ura_problems(data, extra_caption=""):
         all_picks = [p for sc in scenes for p in picks_of(sc)]
         if len(all_picks) < 16:
             problems.append(f'"ura" at stage "render" requires at least 16 distinct 9:16 manga panels (~3.5–4.2s/panel), got {len(all_picks)}')
+        if v3 and all_picks:
+            searches = data.get("searches") or []
+            non_local = []
+            for p in all_picks:
+                pk = p.get("pick", "") if isinstance(p, dict) else ""
+                m = PICK.match(pk)
+                q = searches[int(m[1]) - 1].strip() if m and int(m[1]) <= len(searches) else ""
+                if not q.startswith("file:"):
+                    non_local.append(pk)
+            if non_local:
+                problems.append(f'"ura" (2D Japanese satirical manga) requires 100% custom "file:" 9:16 manga panels and '
+                                f'forbids substituting Wikimedia photos (non-file picks: {non_local[:5]})')
     return problems
 
 
@@ -960,7 +976,7 @@ def okane_problems(data):
             if "satie-gymnopedie" in mq or "satie-gnossienne" in mq:
                 problems.append('"okane" bans melancholic war/funeral Satie piano BGM (use brisk lifehack BGM such as fluffing-a-duck at low volume 0.16–0.22 or upbeat Commons BGM)')
 
-    # 4. Render-stage rapid cut & callout density gates
+    # 4. Render-stage rapid cut, callout density & diagram-callout safety gates
     if data.get("stage") == "render":
         all_picks = [p for sc in scenes for p in picks_of(sc)]
         if len(all_picks) < 16:
@@ -968,6 +984,28 @@ def okane_problems(data):
         total_callouts = sum(_count_okane_callouts(sc) for sc in scenes)
         if total_callouts < 3:
             problems.append(f'"okane" at stage "render" requires red circle/arrow callouts on at least 3 key evidence shots, got {total_callouts}')
+        if v3_ok:
+            for sc_i, sc in enumerate(scenes, 1):
+                ok_s = sc.get("okane") if isinstance(sc.get("okane"), dict) else {}
+                sc_picks = picks_of(sc)
+                if not sc_picks or not ok_s:
+                    continue
+
+                def _is_zu_pick(p_obj):
+                    m = PICK.match(p_obj.get("pick", "")) if isinstance(p_obj, dict) else None
+                    if not m or int(m[1]) > len(searches):
+                        return False
+                    return bool(KIROKU_ZU_RE.search(searches[int(m[1]) - 1].strip()))
+
+                c_list = ok_s.get("callouts") if isinstance(ok_s.get("callouts"), list) else []
+                for p_idx, p_obj in enumerate(sc_picks):
+                    c_sp = c_list[p_idx] if p_idx < len(c_list) and isinstance(c_list[p_idx], dict) else {}
+                    if (c_sp.get("circle") or c_sp.get("arrow")) and _is_zu_pick(p_obj):
+                        problems.append(f'scene {sc_i}, picture {p_idx + 1}: "okane" red circle/arrow callout must not be placed '
+                                        f'on a programmatic text diagram card ({p_obj.get("pick")})')
+                if (ok_s.get("circle") or ok_s.get("arrow")) and all(_is_zu_pick(p_obj) for p_obj in sc_picks):
+                    problems.append(f'scene {sc_i}: "okane" scene-level red circle/arrow callout has only programmatic text '
+                                    f'diagram pick(s); place red callouts only on real object/document photos')
     return problems
 
 
@@ -1044,12 +1082,12 @@ def edo_problems(data, extra_caption=""):
                 has_local_ai_img = True
         if zu_count < 1:
             problems.append('"edo" at stage "render" requires at least 1 animated historical map or Edo daily-life/price diagram ("tools/kiroku_zu.py": chizu/kurashi/kazu/sunpou)')
-        if extra_caption and has_local_ai_img and "イメージ画像" not in extra_caption:
-            problems.append('caption: "edo" story uses custom illustration(s) in stories/media/ and must include "一部イメージ画像を含みます" in caption.txt')
+        if extra_caption and has_local_ai_img and not ("イメージ画像" in extra_caption or "イメージ映像" in extra_caption):
+            problems.append('caption: "edo" story uses custom illustration(s) in stories/media/ and must include "一部イメージ画像（または映像）を含みます" in caption.txt')
     elif extra_caption:
         if any(isinstance(q, str) and q.startswith("file:stories/media/") and q.lower().endswith((".jpg", ".jpeg", ".png", ".webp")) for q in searches):
-            if "イメージ画像" not in extra_caption:
-                problems.append('caption: "edo" story uses custom illustration(s) in stories/media/ and must include "一部イメージ画像を含みます" in caption.txt')
+            if not ("イメージ画像" in extra_caption or "イメージ映像" in extra_caption):
+                problems.append('caption: "edo" story uses custom illustration(s) in stories/media/ and must include "一部イメージ画像（または映像）を含みます" in caption.txt')
     return problems
 
 
@@ -1792,6 +1830,16 @@ def kotoba_problems(data):
 
     all_lines = [(si, li, (ln if isinstance(ln, str) else (ln.get("text") or "")).strip())
                  for si, sc in enumerate(scenes, 1) for li, ln in enumerate(sc.get("lines") or [], 1)]
+    v3_cin = isinstance(data.get("date"), str) and data["date"] >= CINEMA_V3_FROM and not data.get("trial")
+    searches = data.get("searches") or []
+
+    def _is_custom_ai_pick(p_obj):
+        m = PICK.match(p_obj.get("pick", "")) if isinstance(p_obj, dict) else None
+        if not m or int(m[1]) > len(searches):
+            return False
+        q = str(searches[int(m[1]) - 1]).strip()
+        return q.startswith("file:") and not KIROKU_ZU_RE.search(q)
+
     if st == "kotoba":
         share_bait = ("LINEで共有", "LINEで送って", "シェアしてね", "プロフから", "リンクから")
         for si, li, txt in all_lines:
@@ -1804,6 +1852,12 @@ def kotoba_problems(data):
             picks = [p for sc in scenes for p in picks_of(sc)]
             if len(picks) < 14:
                 problems.append(f'"kotoba" at stage "render" requires >= 14 realistic 9:16 Japanese family shots (~3.5s/cut), got {len(picks)}')
+            if v3_cin and picks:
+                ai_cnt = sum(1 for p in picks if _is_custom_ai_pick(p))
+                if not _is_custom_ai_pick(picks[0]):
+                    problems.append('scene 1, picture 1: "kotoba" 0.0s hook must be a custom "file:" 9:16 Japanese family/couple AI storyboard shot (generic Wikimedia fallback banned)')
+                if ai_cnt / len(picks) < 0.80:
+                    problems.append(f'"kotoba" requires >= 80% custom "file:" 9:16 Japanese family/couple AI storyboard shots (never replace character emotion scenes with random Wikimedia photos; got {ai_cnt}/{len(picks)})')
     elif st == "otona":
         fam_overlap = ("嫁姑", "義母", "義実家", "夫の一言", "妻の本音", "離婚届", "家政婦じゃない")
         blob = (data.get("title") or "") + " " + " ".join(t for _, _, t in all_lines)
@@ -1814,6 +1868,12 @@ def kotoba_problems(data):
             picks = [p for sc in scenes for p in picks_of(sc)]
             if len(picks) < 12:
                 problems.append(f'"otona" at stage "render" requires >= 12 serene 9:16 Japanese life cuts, got {len(picks)}')
+            if v3_cin and picks:
+                ai_cnt = sum(1 for p in picks if _is_custom_ai_pick(p))
+                if not _is_custom_ai_pick(picks[0]):
+                    problems.append('scene 1, picture 1: "otona" 0.0s hook must be a custom "file:" 9:16 Japanese 50+ life AI storyboard shot (generic Wikimedia fallback banned)')
+                if ai_cnt / len(picks) < 0.75:
+                    problems.append(f'"otona" requires >= 75% custom "file:" 9:16 Japanese 50+ life AI storyboard shots (never replace psychology/solitude scenes with generic Wikimedia photos; got {ai_cnt}/{len(picks)})')
     elif st == "showa_cinema":
         if all_lines:
             _, _, l0 = all_lines[0]
@@ -2048,6 +2108,143 @@ def read(path):
     return data
 
 
+JAPAN_DOMESTIC_STYLES = frozenset((
+    "magazine", "story", "jintai", "showa_cinema", "kiroku",
+    "okane", "edo", "shoku", "jinja", "kotoba", "otona", "chiri",
+))
+META_WATERMARK_RE = re.compile(
+    r"\b(?:pixta|shutterstock|getty\s*images|gettyimages|istock(?:photo)?|123rf|alamy|depositphotos|dreamstime)\b"
+    r"|www\.i-ise\.com",
+    re.I,
+)
+FOREIGN_GEO_RULES: tuple[tuple[str, tuple[str, ...], re.Pattern[str]], ...] = (
+    (
+        "US/North America",
+        ("アメリカ", "米国", "ホワイトハウス", "ワシントン", "ニューヨーク", "ハワイ", "マッカーサー", "GHQ", "米軍"),
+        re.compile(
+            r"\b(?:white\s*house|kitchenwhitehouse|memphis|tennessee|arkansas|texas|florida|california|chicago"
+            r"|illinois|ohio|michigan|pennsylvania|virginia|interstate[\s_-]*\d+|911[\s_-]*dial(?:ed)?|99[\s_-]*ranch)\b",
+            re.I,
+        ),
+    ),
+    (
+        "UK/Ireland",
+        ("イギリス", "英国", "ロンドン", "アイルランド"),
+        re.compile(
+            r"\b(?:ireland|dublin|lincolnshire|united[\s_-]*kingdom|england|scotland|wales|british[\s_-]*museum)\b",
+            re.I,
+        ),
+    ),
+    (
+        "Germany",
+        ("ドイツ", "ベルリン", "アウトバーン"),
+        re.compile(
+            r"\b(?:bundesautobahn|autobahn|deutschland|germany|berlin|k[öo]ln|cologne|munich|m[üu]nchen|frankfurt|abfallkorb)\b",
+            re.I,
+        ),
+    ),
+    (
+        "Sweden/Nordic",
+        ("スウェーデン", "ストックホルム", "北欧"),
+        re.compile(r"\b(?:stockholm|sweden|gula[\s_-]*sidorna|gothenburg)\b", re.I),
+    ),
+    (
+        "Europe (NL/IT/FR/ES)",
+        ("オランダ", "イタリア", "フランス", "スペイン", "ヨーロッパ", "欧州"),
+        re.compile(r"\b(?:netherlands|amsterdam|kringloop|boeken|lancia|fiat|paris|france|madrid|spain)\b", re.I),
+    ),
+    (
+        "Africa/Central Asia",
+        ("ウガンダ", "アフリカ", "タジキスタン", "中央アジア"),
+        re.compile(
+            r"\b(?:uganda|kenya|nigeria|tanzania|tajikistan|uzbekistan|kazakhstan|kyrgyzstan|afghanistan)\b",
+            re.I,
+        ),
+    ),
+)
+WELLCOME_MUSEUM_RE = re.compile(r"\bwellcome[\s_-]*(?:images|collection|library)\b", re.I)
+FUSHIMI_INARI_RE = re.compile(r"fushimi[\s_-]*inari|伏見稲荷|senbon[\s_-]*torii|千本鳥居", re.I)
+WRONG_ANTIDEPRESSANT_RE = re.compile(
+    r"\b(?:paroxetine|paxil|fluoxetine|prozac|sertraline|zoloft|alprazolam|xanax|escitalopram|lexapro)\b"
+    r"|パロキセチン|パキシル",
+    re.I,
+)
+
+
+def _story_text_blob(data: dict) -> str:
+    parts = [str(data.get("title") or ""), str(data.get("masthead") or ""), str(data.get("kicker") or "")]
+    for sc in data.get("scenes") or ():
+        if not isinstance(sc, dict):
+            continue
+        for k in ("label", "headline", "value", "evidence", "era"):
+            if isinstance(sc.get(k), str):
+                parts.append(sc[k])
+        for ln in sc.get("lines") or ():
+            parts.append(ln if isinstance(ln, str) else str(ln.get("text") or ""))
+    return " ".join(parts)
+
+
+def pick_metadata_problems(data: dict, res: dict, pick_id: str, scene_num: int, story_blob: str | None = None) -> list[str]:
+    """Check a resolved Wikimedia/search pick's metadata (`title`, `page`, `description`) against the story's
+    channel, country setting, landmark identity, medical subject, and stock-watermark rules.
+    When no authentic 100%-matching Japanese photo exists on Wikimedia, authors must generate a custom 9:16 AI
+    illustration (`file:`) rather than picking a foreign/wrong-landmark/watermarked substitute."""
+    if not isinstance(res, dict):
+        return []
+    page = str(res.get("page") or "")
+    if page.startswith("local:"):
+        return []
+    title = str(res.get("title") or "")
+    desc = str(res.get("description") or "")
+    meta = f"{title} {page} {desc}"
+    if not meta.strip():
+        return []
+
+    style_name = str(data.get("style") or "")
+    blob = story_blob if story_blob is not None else _story_text_blob(data)
+    out: list[str] = []
+
+    wm = META_WATERMARK_RE.search(meta)
+    if wm:
+        out.append(
+            f"scene {scene_num}: picture {pick_id} ({title!r}) carries stock/URL watermark marker {wm.group(0)!r}; "
+            f"pick a clean Japanese asset or use a custom 9:16 AI illustration (file:)"
+        )
+
+    if style_name in JAPAN_DOMESTIC_STYLES:
+        for region_label, jp_allow, pat in FOREIGN_GEO_RULES:
+            m = pat.search(meta)
+            if m and not any(kw in blob for kw in jp_allow):
+                out.append(
+                    f"scene {scene_num}: picture {pick_id} ({title!r}) is a non-Japanese {region_label} asset "
+                    f"(matched {m.group(0)!r}) on Japan-domestic style {style_name!r}; use an authentic Japanese "
+                    f"asset or a custom 9:16 AI illustration (file:)"
+                )
+        if style_name != "jintai" and WELLCOME_MUSEUM_RE.search(meta) and not any(k in blob for k in ("イギリス", "英国", "西洋")):
+            out.append(
+                f"scene {scene_num}: picture {pick_id} ({title!r}) is a Western Wellcome museum specimen on "
+                f"Japanese style {style_name!r}; use a Japanese museum artifact or custom 9:16 AI illustration (file:)"
+            )
+
+    if ("伊勢神宮" in blob or "出雲大社" in blob) and "伏見稲荷" not in blob and FUSHIMI_INARI_RE.search(meta):
+        shrine_target = "伊勢神宮" if "伊勢神宮" in blob else "出雲大社"
+        out.append(
+            f"scene {scene_num}: picture {pick_id} ({title!r}) shows Kyoto's vermilion Fushimi Inari torii on a "
+            f"{shrine_target} story (landmark mismatch); use authentic {shrine_target} imagery or a custom 9:16 AI illustration"
+        )
+
+    if style_name in ("jintai", "shoku") and any(k in blob for k in ("頭痛", "鎮痛", "痛み止め")):
+        if not any(k in blob for k in ("抗うつ", "うつ病", "パロキセチン", "SSRI")):
+            dm = WRONG_ANTIDEPRESSANT_RE.search(meta)
+            if dm:
+                out.append(
+                    f"scene {scene_num}: picture {pick_id} ({title!r}) shows antidepressant/psychotropic drug "
+                    f"{dm.group(0)!r} on a painkiller/headache script; use a generic Japanese painkiller diagram or custom AI shot"
+                )
+
+    return out
+
+
 def found_pictures(data, pictures):
     """The pictures of the find index by pick ("k-n"), after checking the picks still match the searches."""
     index_path = Path(pictures) / "index.json" if pictures else None
@@ -2057,6 +2254,8 @@ def found_pictures(data, pictures):
     searches = data.get("searches", [])
     problems = []
     enforce_unique_page = isinstance(data.get("date"), str) and data["date"] >= "2026-12-16" and not data.get("trial")
+    enforce_meta_guard = isinstance(data.get("date"), str) and data["date"] >= CINEMA_V3_FROM and not data.get("trial")
+    story_blob = _story_text_blob(data) if enforce_meta_guard else ""
     seen_still_pages = {}
     for number, scene in enumerate(data["scenes"], 1):
         for item in picks_of(scene):
@@ -2093,6 +2292,8 @@ def found_pictures(data, pictures):
                                         f"({res.get('title') or res_key!r}) already picked as {prev_pick} in scene {prev_sc}")
                     elif res_key:
                         seen_still_pages[res_key] = (number, pick)
+                if enforce_meta_guard:
+                    problems.extend(pick_metadata_problems(data, res, pick, number, story_blob=story_blob))
     if isinstance(data.get("music"), dict):
         k, n = map(int, PICK.match(data["music"]["pick"]).groups())
         group = groups.get(k)

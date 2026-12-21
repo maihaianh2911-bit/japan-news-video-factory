@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from news import ocr_guard  # noqa: E402
+from news import custom, ocr_guard  # noqa: E402
 
 ROW, STILL_W, WHOLE_W, WIDTH = 520, 292, 420, 1700
 IMAGE_EXTS = (".jpg", ".jpeg", ".png", ".webp")
@@ -31,6 +31,18 @@ VIDEO_EXTS = (".mp4", ".webm", ".mov", ".mkv", ".m4v")
 
 
 def cjk_font(size):
+    for local_font in (
+        ROOT / "fonts" / "MPLUSRounded1c-ExtraBold.ttf",
+        ROOT / "fonts" / "MPLUS1p-Black.ttf",
+        ROOT / "fonts" / "ShipporiMinchoB1-ExtraBold.ttf",
+        Path("C:/Windows/Fonts/YuGothB.ttc"),
+        Path("C:/Windows/Fonts/msgothic.ttc"),
+    ):
+        if local_font.is_file():
+            try:
+                return ImageFont.truetype(str(local_font), size)
+            except Exception:
+                continue
     for name in ("Noto Sans CJK JP:style=Bold", "Noto Sans CJK JP", "Noto Serif CJK JP"):
         try:
             path = subprocess.run(["fc-match", "-f", "%{file}", name], capture_output=True, text=True).stdout
@@ -201,6 +213,8 @@ def main():
             for wm in ("pixta", "shutterstock", "istock", "getty", "123rf", "alamy", "depositphotos"):
                 if wm in src_blob:
                     warnings.append(f"⚠ STOCK WATERMARK RISK ({wm})")
+            for m_prob in custom.pick_metadata_problems(data, source, entry["pick"], index + 1):
+                warnings.append(f"⚠ MISMATCH ({m_prob.split(': ', 1)[-1]})")
             if picture is not None:
                 warnings.extend(ocr_guard.scan_image_warnings(picture, style=style_name))
 

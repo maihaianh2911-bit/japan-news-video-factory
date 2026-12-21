@@ -193,40 +193,45 @@ def _split_two(flat: str) -> tuple[str, str]:
     return flat[:best].strip().rstrip("、"), flat[best:].strip()
 
 
+_OKANE_DIAGRAM_RE = re.compile(r"(?:^|/|:|[_-])(?:chizu|kazu|sunpou|kurashi|bukka|madori|jintai|map|zu)[-_]", re.I)
+
+
+def _is_diagram_photo(ph) -> bool:
+    """True when `ph` is a programmatic infographic/diagram card (`zu_*` / `kiroku_zu`) full of Japanese text,
+    where stamping a red oval/arrow callout on top would obscure the diagram typography."""
+    if ph is None:
+        return False
+    img = getattr(ph, "image", None)
+    if img is not None and isinstance(getattr(img, "info", None), dict) and img.info.get("zu_exact"):
+        return True
+    blob = f"{getattr(ph, 'title', '')} {getattr(ph, 'page', '')} {getattr(ph, 'creator', '')}"
+    if _OKANE_DIAGRAM_RE.search(blob):
+        return True
+    return any(tag in blob for tag in ("オリジナル図解", "コードで描画"))
+
+
 def _wrap_rows(text: str, max_chars_one: int = 11) -> tuple[str, ...]:
-    """Wrap spoken phrase into 1, 2, or 3 punchy balanced rows (`<= 13` chars/row) so MPLUS1p-Black stays huge."""
+    """Wrap spoken phrase into 1, 2, or 3 punchy balanced rows (`<= 13` chars/row) without chopping Japanese words."""
+    from .jp_wrap import NO_START, split_balanced_rows
     clean = _clean_text(text)
     if not clean:
         return ()
     if "\n" in clean:
         explicit = tuple(r.strip() for r in clean.splitlines() if r.strip())
-        if len(explicit) <= 3:
+        if 1 <= len(explicit) <= 3 and all(r[0] not in NO_START for r in explicit):
             return explicit
     flat = clean.replace("\n", "")
-    n = len(flat)
-    if n <= max_chars_one:
+    if len(flat) <= max_chars_one:
         return (flat,)
-    if n >= 25:
-        breaks = "、」』）！？〜はがをにでとのもへや"
-        target = n / 3.0
-        first_cut = None
-        best_cost = 1e9
-        for cand in range(4, n - 7):
-            if _bad_split(flat, cand):
-                continue
-            r2_cand, r3_cand = _split_two(flat[cand:].strip())
-            longest = max(cand, len(r2_cand), len(r3_cand))
-            cost = abs(cand - target) + (0.0 if flat[cand - 1] in breaks else 2.8) + max(0, longest - 13) * 4.5
-            if cost < best_cost:
-                best_cost = cost
-                first_cut = cand
-        if first_cut is not None:
-            r1 = flat[:first_cut].strip().rstrip("、")
-            r2, r3 = _split_two(flat[first_cut:].strip())
-            if r1 and r2 and r3:
-                return (r1, r2, r3)
-    r1, r2 = _split_two(flat)
-    return (r1, r2) if r1 and r2 else (flat,)
+    max_r = 3 if len(flat) >= 24 else 2
+    rows = split_balanced_rows(
+        flat,
+        max_rows=max_r,
+        max_chars_one=max_chars_one,
+        target_max_chars=13,
+        strip_comma_at_break=True,
+    )
+    return tuple(r for r in rows if r) or (flat,)
 
 
 def _tokenize_3color(row: str, extra_reds: tuple[str, ...] = ()) -> list[tuple[str, str]]:
@@ -813,6 +818,8 @@ def _build_okane_timeline(beats, release, photos, intervals, captions):
         if not b_photos:
             continue
 
+        first_real_idx = next((idx for idx, cand in enumerate(b_photos) if not _is_diagram_photo(cand)), None)
+
         for p_i, ph in enumerate(b_photos):
             ln_idx = ph.line if (getattr(ph, "line", -1) >= 0 and ph.line < len(bt)) else (p_i * len(bt) // len(b_photos))
             st = s_start if p_i == 0 else bt[ln_idx][0]
@@ -821,8 +828,13 @@ def _build_okane_timeline(beats, release, photos, intervals, captions):
             mv = _resolve_move(getattr(ph, "move", ""), move_cursor)
 
             c_spec = callouts_list[p_i] if p_i < len(callouts_list) and isinstance(callouts_list[p_i], dict) else {}
-            circle = c_spec.get("circle") or (ok_spec.get("circle") if p_i == 0 else None)
-            arrow = c_spec.get("arrow") or (ok_spec.get("arrow") if p_i == 0 else None)
+            if _is_diagram_photo(ph) and not c_spec.get("allow_on_diagram"):
+                circle = None
+                arrow = None
+            else:
+                use_scene_fallback = (p_i == first_real_idx)
+                circle = c_spec.get("circle") or (ok_spec.get("circle") if use_scene_fallback else None)
+                arrow = c_spec.get("arrow") or (ok_spec.get("arrow") if use_scene_fallback else None)
             space = str(c_spec.get("space") or ok_spec.get("space") or "screen").strip().lower()
             if space not in ("screen", "image"):
                 space = "screen"

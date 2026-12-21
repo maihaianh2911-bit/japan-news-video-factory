@@ -30,6 +30,7 @@ STOCK_WATERMARK_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
     ("Fotolia", re.compile(r"fotolia", re.I)),
     ("carview", re.compile(r"\bcarview\b", re.I)),
     ("Response.jp", re.compile(r"response\.jp", re.I)),
+    ("URL-Watermark", re.compile(r"(?:https?://)?www\.[a-z0-9-]{2,}\.(?:com|jp|net|org|co\.jp|ne\.jp|info|biz)\b", re.I)),
 )
 
 SHOKU_EXTRA_JP_BRANDS: tuple[str, ...] = (
@@ -132,7 +133,7 @@ def scan_image_warnings(image: Image.Image, style: str = "") -> list[str]:
             uniq = list(dict.fromkeys(hit_brands))[:4]
             warnings.append(f"⚠ OCR BRAND TABOO ({', '.join(uniq)})")
 
-    if style in ("shoku", "kagaku", "okane", "jinja", "edo"):
+    if style in ("shoku", "kagaku", "okane", "jinja", "edo", "kotoba", "otona", "showa_cinema", "jintai"):
         en_words = _ASCII_WORD_RE.findall(joined)
         if len(en_words) >= 5 and not _JP_CHAR_RE.search(joined):
             sample = " ".join(en_words[:4])

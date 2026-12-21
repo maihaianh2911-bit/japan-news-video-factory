@@ -649,6 +649,131 @@ def main():
          }),
          "kotoba_problems enforces @kano_kotoba inner-voice realism and blocks LINE share-bait"),
     ])
+
+    # 21/12/2026 visual authenticity, AI storyboard retention, Japanese lexical wrap, okane diagram guard & chiri credit clamp
+    from news import chiri as chiri_mod, jp_wrap, kotoba as kotoba_mod, ura as ura_mod, yasei as yasei_mod
+    from PIL import Image as _PilImg
+    from news.visuals import Photo as _VPhoto
+    from news.story import Beat as _VBeat
+    from news.sources import Release as _VRel
+    from datetime import date as _vdate
+
+    jp_tok_checks = [
+        ("きのこ", "きのこを毎日食べると免疫力が上がる"),
+        ("たくあん", "たくあんとお味噌汁の塩分に注意"),
+        ("子どもたち", "子どもたちが笑顔で手を振った90年前の写真"),
+        ("笑顔", "子どもたちが笑顔で手を振った90年前の写真"),
+        ("90年前", "子どもたちが笑顔で手を振った90年前の写真"),
+        ("切り替える", "冬の車内は内気循環から外気導入へ切り替える"),
+        ("吸い込む", "外の冷たい空気を吸い込む仕組みだよ"),
+        ("冷やしたり", "首の後ろを冷やしたり温めたりする"),
+        ("落とす", "木の上から獲物を狙って落とすんや"),
+        ("滑り止め", "実はこれ、ふやけではなく「車の雨用タイヤの溝」と同じ滑り止め機能なのです。"),
+    ]
+    jp_wrap_ok = all(
+        any(word in tok for tok in jp_wrap.atomic_phrases(sent))
+        and any(word in row for row in jp_wrap.split_balanced_rows(sent, max_rows=2, max_chars_one=10, target_max_chars=15))
+        and any(word in row for row in kotoba_mod._wrap_japanese(sent, max_chars=13, max_rows=3))
+        and any(word in row for row in ok_mod._wrap_rows(sent))
+        and any(word in row for row in yasei_mod._wrap_two_rows(sent))
+        and any(word in row for row in chiri_mod._wrap_caption(sent))
+        and any(word in row for row in ura_mod._wrap_ura_rows(sent))
+        for word, sent in jp_tok_checks
+    )
+    render_mod.use_style("jintai")
+    jintai_chunks = render_mod.caption_chunks("実はこれ、ふやけではなく「車の雨用タイヤの溝」と同じ滑り止め機能なのです。")
+    quote_intact = len(jintai_chunks) >= 2 and all(c.count("「") == c.count("」") for c in jintai_chunks)
+    checks.append((
+        jp_wrap_ok and quote_intact,
+        "jp_wrap & all 6 renderers preserve Japanese kana words, compound verbs, suffixes, jukugo, and 「…」 quotes whole",
+    ))
+
+    # okane diagram callout suppression + fallback shift to real photo
+    zu_photo = _VPhoto(_PilImg.new("RGB", (1080, 1350), (20, 24, 32)), "local:img:zu_k07_naiki.jpg", "zu_k07_naiki.jpg", "オリジナル図解", "CC0", "")
+    real_photo = _VPhoto(_PilImg.new("RGB", (1080, 1350), (60, 70, 80)), "https://commons.wikimedia.org/wiki/File:Car_AC_Japan.jpg", "Car_AC_Japan.jpg", "Taro", "CC BY", "")
+    ok_beat = _VBeat(label="1", headline="", lines=("内気循環と外気導入を切り替えるよ。", "このボタンを押してみて。"))
+    ok_rel = _VRel(url="", title="車", published=_vdate(2026, 12, 24), publisher="", paragraphs=(), style="okane",
+                   extra={"scene_okanes": [{"circle": [0.5, 0.5, 0.12, 0.12]}]})
+    ok_shots = ok_mod._build_okane_timeline([ok_beat], ok_rel, {0: [zu_photo, real_photo]}, [(0.0, 6.0)], [])
+    checks.append((
+        len(ok_shots) == 2 and ok_shots[0]["circle"] is None and ok_shots[1]["circle"] == [0.5, 0.5, 0.12, 0.12],
+        "okane suppresses red circle/arrow callouts on zu_* diagram cards and shifts scene callout to the real object photo",
+    ))
+
+    # chiri bottom credit right-edge safe-zone clamp (x <= 916, zero ink past x = 930)
+    ch_blank = _PilImg.new("RGBA", (1080, 1920), (0, 0, 0, 255))
+    long_cr = "写真：国土地理院地図・総務省統計データおよび気象庁観測資料を基に非常に長いクレジット文字列 (CC BY-SA 4.0) / VOICEVOX:青山龍星"
+    ch_drawn = chiri_mod.draw_caption_and_credit(ch_blank, "鳥取県と島根県の境界線", (), long_cr, reveal_share=1.0).convert("RGB")
+    right_strip_max = max(max(ch_drawn.getpixel((x, 1462))) for x in range(930, 1078))
+    checks.append((
+        right_strip_max < 25,
+        "chiri clamps long bottom photo/diagram credits strictly inside TikTok right safe-zone (x <= 916)",
+    ))
+
+    # custom.py gates: trial=True backdoor blocked, AI storyboard required on kotoba/otona/ura, foreign/wrong-shrine/wrong-drug picks blocked
+    trial_blocked = any(
+        '"trial": true is reserved' in p
+        for p in custom.validate(
+            {
+                "title": "題", "date": "2026-12-25", "trial": True, "stage": "script", "style": "kotoba",
+                "voice": 2.4, "scenes": [{"lines": ["夫婦の会話が減った夜。"]}],
+            },
+            name="story_k12",
+        )
+    )
+    kotoba_wiki_blocked = any(
+        'custom "file:"' in p
+        for p in custom.kotoba_problems({
+            "style": "kotoba", "date": "2026-12-25", "stage": "render",
+            "searches": ["wiki:夫婦", "file:b3_k12_01.mp4"],
+            "scenes": [{"photo": [{"pick": "1-1"}] * 14, "lines": ["夫婦の会話が減った夜。"]}],
+        })
+    )
+    otona_wiki_blocked = any(
+        'custom "file:"' in p
+        for p in custom.kotoba_problems({
+            "style": "otona", "date": "2026-12-25", "stage": "render",
+            "searches": ["file:b3_k13_01.mp4", "wiki:喫茶店"],
+            "scenes": [{"photo": [{"pick": "1-1"}] + [{"pick": "2-1"}] * 11, "lines": ["ひとりの時間を楽しめる人。"]}],
+        })
+    )
+    ura_wiki_blocked = any(
+        '100% custom "file:"' in p
+        for p in custom.ura_problems({
+            "style": "ura", "date": "2026-12-25", "stage": "render",
+            "searches": ["file:b3_k05_01.jpg", "wiki:クレジットカード"],
+            "scenes": [{"photo": [{"pick": "1-1"}] * 15 + [{"pick": "2-1"}], "lines": ["リボ払いの裏ルール。"]}],
+        })
+    )
+    okane_zu_callout_blocked = any(
+        "programmatic text diagram" in p
+        for p in custom.okane_problems({
+            "style": "okane", "date": "2026-12-25", "stage": "render",
+            "searches": ["file:b2_k07_01.jpg", "file:zu_k07_naiki.jpg"],
+            "scenes": [
+                {"okane": {"stack": ["冬の車の", "A/Cボタン", "正解はコレ"], "circle": [0.5, 0.5, 0.1, 0.1]},
+                 "photo": [{"pick": "1-1"}] * 8, "lines": ["冬の車のA/Cボタンの正解だよ。"]},
+                {"okane": {"circle": [0.5, 0.5, 0.1, 0.1]},
+                 "photo": [{"pick": "2-1"}] * 8, "lines": ["1つ目は外気導入に切り替えることだから注意してね。"]},
+            ],
+        })
+    )
+    ise_story = {"style": "jinja", "title": "伊勢神宮でやってはいけないNG参拝", "scenes": [{"lines": ["伊勢神宮の鳥居をくぐる作法。"]}]}
+    headache_story = {"style": "jintai", "title": "頭痛薬が痛む場所を見つける仕組み", "scenes": [{"lines": ["飲んだ鎮痛薬はどこへ行くのか。"]}]}
+    kotoba_story = {"style": "kotoba", "title": "母親が手を振る夕暮れ", "scenes": [{"lines": ["実家の路地を出る車。"]}]}
+    meta_blocks_all = (
+        bool(custom.pick_metadata_problems(kotoba_story, {"title": "File:Kitchenwhitehouse.jpg", "page": "https://commons.wikimedia.org"}, "2-1", 1))
+        and bool(custom.pick_metadata_problems(kotoba_story, {"title": "File:I-55 North in Memphis, TN.jpg", "page": "https://commons.wikimedia.org"}, "3-1", 2))
+        and bool(custom.pick_metadata_problems(ise_story, {"title": "File:Banana Plantation - Uganda.jpg", "page": "https://commons.wikimedia.org"}, "4-1", 2))
+        and bool(custom.pick_metadata_problems(ise_story, {"title": "File:Torii path at Fushimi Inari Shrine, Kyoto.jpg", "page": "https://commons.wikimedia.org"}, "5-1", 3))
+        and bool(custom.pick_metadata_problems(ise_story, {"title": "File:Ise_Geku.jpg", "description": "Source: www.i-ise.com", "page": "https://commons.wikimedia.org"}, "6-1", 4))
+        and bool(custom.pick_metadata_problems(headache_story, {"title": "File:Paroxetine 20mg tablets.jpg", "page": "https://commons.wikimedia.org"}, "7-1", 2))
+    )
+    checks.append((
+        trial_blocked and kotoba_wiki_blocked and otona_wiki_blocked and ura_wiki_blocked and okane_zu_callout_blocked and meta_blocks_all,
+        "custom.py blocks trial=true bypass, enforces AI storyboards on kotoba/otona/ura, blocks okane diagram callouts, and rejects foreign/wrong-shrine/wrong-drug/watermarked picks",
+    ))
+
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")

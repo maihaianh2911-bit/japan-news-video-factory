@@ -664,7 +664,8 @@ def _best_kinsoku_split(text: str, target: int, lo: int, hi: int, locked: set[in
 
 
 def _wrap_caption(text: str) -> list[str]:
-    """Wrap spoken sentence into 1–3 balanced, `kinsoku`-compliant Japanese subtitle rows."""
+    """Wrap spoken sentence into 1–3 balanced, lexical- & `kinsoku`-compliant Japanese subtitle rows."""
+    from .jp_wrap import split_balanced_rows
     raw_lines = [ln.strip() for ln in (text or "").splitlines() if ln.strip()]
     if not raw_lines:
         return []
@@ -672,17 +673,16 @@ def _wrap_caption(text: str) -> list[str]:
         return raw_lines[:3]
 
     flat = "".join(raw_lines)
-    n = len(flat)
-    if n <= 15:
+    if len(flat) <= 15:
         return [flat]
-    locked = _protected_breaks(flat)
-    if n <= 31:
-        b = _best_kinsoku_split(flat, n // 2, 4, n - 4, locked)
-        r1, r2 = flat[:b].strip(), flat[b:].strip()
-        return [r for r in (r1, r2) if r]
-    b1 = _best_kinsoku_split(flat, n // 3, 4, max(5, (2 * n) // 3 - 4), locked)
-    b2 = _best_kinsoku_split(flat, (2 * n) // 3, min(n - 4, b1 + 4), n - 3, locked)
-    return [r for r in (flat[:b1].strip(), flat[b1:b2].strip(), flat[b2:].strip()) if r][:3]
+    max_r = 2 if len(flat) <= 30 else 3
+    return split_balanced_rows(
+        flat,
+        max_rows=max_r,
+        max_chars_one=15,
+        target_max_chars=15,
+        strip_comma_at_break=False,
+    )[:3]
 
 
 def _headline_char_colors(row: str, row_idx: int, keywords: tuple) -> list[tuple[int, int, int]]:
@@ -727,9 +727,8 @@ def _top_header_layer(kicker: str, masthead: str, keywords: tuple = ()) -> Image
     if not rows:
         return layer
     if len(rows) == 1 and len(rows[0]) > 12:
-        locked = _protected_breaks(rows[0])
-        b = _best_kinsoku_split(rows[0], len(rows[0]) // 2, 3, len(rows[0]) - 3, locked)
-        rows = [rows[0][:b], rows[0][b:]]
+        from .jp_wrap import split_balanced_rows
+        rows = split_balanced_rows(rows[0], max_rows=2, max_chars_one=12, target_max_chars=16)
     rows = rows[:2]
 
     for idx, row in enumerate(rows):
@@ -891,8 +890,20 @@ def draw_caption_and_credit(frame: Image.Image, text: str, keywords: tuple, cred
                 d.text((xi, yb), ch, font=fc, fill=(r_c, g_c, b_c, 255), anchor="ls")
 
     if credit:
+        max_credit_w = 876.0  # x = 40..916 (keeps TikTok right-edge action icons 100% clear)
+        cr_txt = credit.strip()
         fcr = font_bold(20)
-        d.text((40, 1466), credit, font=fcr, fill=(224, 232, 244, 175), anchor="ls",
+        for cr_sz in range(20, 13, -1):
+            fcr = font_bold(cr_sz)
+            if d.textlength(cr_txt, font=fcr) <= max_credit_w:
+                break
+        if d.textlength(cr_txt, font=fcr) > max_credit_w and " / " in cr_txt:
+            head_cr, tail_cr = cr_txt.rsplit(" / ", 1)
+            suffix = f"… / {tail_cr}"
+            while len(head_cr) > 4 and d.textlength(head_cr + suffix, font=fcr) > max_credit_w:
+                head_cr = head_cr[:-1]
+            cr_txt = head_cr + suffix
+        d.text((40, 1466), cr_txt, font=fcr, fill=(224, 232, 244, 175), anchor="ls",
                stroke_width=3, stroke_fill=(0, 0, 0, 205))
     return Image.alpha_composite(frame, layer)
 
@@ -1171,7 +1182,19 @@ class ChiriEngine:
                 fade_in = ease_in_out((local_t - (p_start - 0.12)) / 0.24) if (has_own_map or index == 0 or p_start > 0.05) else 1.0
                 base_map = self.render_map_view(effective_mspec or {}, map_u, t_abs,
                                                 is_hook_scene=(index == 0), badge_alpha=1.0 - fade_in)
-                credit = f"写真：{p.creator} ({p.license or 'CC'}) / {voice_cr}"
+                cr_raw = (getattr(p, "creator", "") or "Wikimedia Commons").strip()
+                pg_raw = str(getattr(p, "page", "") or "")
+                if (
+                    pg_raw.startswith("local:")
+                    or cr_raw in ("Local", "Cinema v3.1", "Cinema v3.2")
+                    or "コードで描画" in cr_raw
+                    or "オリジナル図解" in cr_raw
+                ):
+                    credit = f"図解・映像：編集部作成 / {voice_cr}"
+                else:
+                    if len(cr_raw) > 26:
+                        cr_raw = cr_raw[:25].rstrip() + "…"
+                    credit = f"写真：{cr_raw} ({p.license or 'CC'}) / {voice_cr}"
                 return _render_inset_photo_card(base_map, p, pu, pop_alpha=fade_in), credit
 
         base_map = self.render_map_view(effective_mspec or {}, map_u, t_abs, is_hook_scene=(index == 0))

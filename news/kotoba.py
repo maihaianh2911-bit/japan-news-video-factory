@@ -84,38 +84,19 @@ def _pick_font_path(prefer: str) -> str:
 
 
 def _wrap_japanese(text: str, max_chars: int = 16, max_rows: int = 3) -> list[str]:
+    from .jp_wrap import split_balanced_rows
     clean = (text or "").strip()
     if "\n" in clean:
         return [r.strip() for r in clean.splitlines() if r.strip()][:max_rows]
     if len(clean) <= max_chars:
         return [clean]
-    rows: list[str] = []
-    rem = clean
-    while rem and len(rows) < max_rows:
-        if len(rem) <= max_chars or len(rows) == max_rows - 1:
-            rows.append(rem)
-            break
-        target = min(max_chars, max(6, round(len(rem) / (max_rows - len(rows)))))
-        best = target
-        for chars in ("、。」』）！？〜", "はがをにでとのもへや"):
-            found = None
-            for off in range(min(6, target - 3)):
-                for cand in (target - off, target + off):
-                    if 4 <= cand < len(rem) - 2 and rem[cand - 1] in chars and rem[cand] not in NO_HEAD and rem[cand - 1] not in NO_TAIL:
-                        found = cand
-                        break
-                if found is not None:
-                    break
-            if found is not None:
-                best = found
-                break
-        while best < len(rem) - 1 and rem[best] in NO_HEAD:
-            best += 1
-        while best > 3 and rem[best - 1] in NO_TAIL:
-            best -= 1
-        rows.append(rem[:best])
-        rem = rem[best:]
-    return rows
+    return split_balanced_rows(
+        clean,
+        max_rows=max_rows,
+        max_chars_one=max_chars,
+        target_max_chars=max_chars,
+        strip_comma_at_break=False,
+    )
 
 
 @lru_cache(maxsize=3)

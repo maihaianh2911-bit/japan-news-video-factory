@@ -7,6 +7,22 @@ python tools/setup_local.py
 ```
 Script sẽ tự động cài đủ thư viện Python + `skia-python` + tự nhận diện card NVIDIA để cài `onnxruntime-gpu[cuda,cudnn]`, tải toàn bộ **6 model AI ONNX Nhóm 1** (`RMBG-1.4`, `LaMa`, `CodeFormer`, `RIFE v4.9`, `Depth-Anything-V2`) + **`AivisSpeech-Engine 1.3.1` kèm gói giọng `まお`/`コハク` Nhóm 2** + **`VOICEVOX 0.26.1` GPU (`青山龍星`)** + **`FFmpeg 8.0`** từ **GitHub Release `cinema-v3-assets` của chính repo này** (đối chiếu `SHA-256` trong `tools/cinema-v3-manifest.json`), tải đủ 4 font chữ Nhật và kiểm tra `100% READY` (chỉ kiểm tra nhanh: `python tools/setup_local.py --check`).
 
+## 21/12/2026: Luật Sắt Giữ Tranh AI `9:16` Tả Thực Tự Nhiên (`v3.2-deplastic`) & Cấm Tuyệt Đối Ảnh Wikimedia Rác / Ngoại Quốc / Sai Địa Danh
+Từ ngày **21/12/2026** (chốt trực tiếp của chủ kênh sau khi kiểm tra 28 video Đợt 1 & Đợt 2 — ưu tiên cao nhất):
+- **Nguyên tắc cốt lõi bất di bất dịch (*"ảnh nào không có thì dùng ảnh AI, vẫn giữ tranh AI đấy, không thể làm hình ảnh một cách vớ vẩn như thế được"*)**:
+  1. **Giữ và bắt buộc dùng Tranh AI `9:16` đúng từng câu đọc** (đi qua pipeline tự nhiên `v3.2-deplastic`: hạt phim `35mm` hữu cơ trong `tools/cinema_vfx.py`, tắt `CodeFormer` nhựa trên mặt AI & giảm `Real-ESRGAN MIX=0.38` trong `news/enhance.py`):
+     - **Kênh Tâm lý Vợ chồng & Gia đình (`K12 kotoba`), Tâm lý 50+ (`K13 otona`), Manga 2D Xã hội (`K05 ura`)**: **CẤM TUYỆT ĐỐI** xóa tranh AI nhân vật/gia đình Nhật để thay bằng ảnh Wikimedia ngẫu nhiên. Khóa cứng tự động trong `news/custom.py`: `ura` bắt buộc **`100%` `file:` manga 2D**; `kotoba` bắt buộc **Hook `0.0s` + `>= 80%` `file:` tranh AI gia đình/vợ chồng Nhật `9:16`**; `otona` bắt buộc **Hook `0.0s` + `>= 75%` `file:` tranh AI đời sống 50+ Nhật `9:16`**.
+     - **Trên toàn bộ 14 kênh**: Chỉ dùng ảnh/video Wikimedia Commons khi tư liệu đó **đúng 100% bối cảnh Nhật Bản, đúng nhân vật – vật thể – màu sắc – địa danh – niên đại và sạch watermark**. Bất kỳ cảnh nào Wikimedia **KHÔNG có tư liệu Nhật khớp 100%** (cảnh con người/cảm xúc Shōwa `K06`, chi tiết cơ thể/thuốc `K03`, nội thất xe tay lái phải Nhật `K07`, nghi thức đền chùa cụ thể `K10`, thảm họa giả định tại Nhật `K02`, phục dựng đời sống dân thường Edo `K08`...) → **BẮT BUỘC tạo và dùng Tranh AI `9:16` thiết kế riêng cho đúng câu đọc đó (`file:`)**, tuyệt đối không nhặt ảnh Âu/Mỹ/Phi hay ảnh sai địa danh đắp tạm!
+  2. **Cấm gài `"trial": true` trên kịch bản sản xuất & Khóa tự động bộ lọc `pick_metadata_problems` + `ocr_guard`**:
+     - Mọi kịch bản sản xuất (`date >= 2026-12-23`, tên file không phải mẫu thử `*-thu-* / *-test-* / mau-*`) bị `news/custom.py` chặn cứng nếu đặt `"trial": true` nhằm lách cổng kiểm duyệt.
+     - `found_pictures()` và `tools/review_picks.py` tự động chặn ảnh ngoại quốc trên kênh bối cảnh Nhật (Mỹ/White House/Memphis/911, Anh/Ireland/Wellcome, Đức/Autobahn/Köln, Thụy Điển/Stockholm, Hà Lan/Ý, Uganda, Tajikistan...), chặn lấy cổng đỏ `伏見稲荷` đắp vào bài `伊勢神宮` / `出雲大社`, chặn lấy vỉ thuốc trầm cảm `Paroxetine` cho bài thuốc đau đầu, và quét `news/ocr_guard.py` chặn URL watermark (`www.i-ise.com`...) cùng thẻ tiếng Anh bảo tàng phương Tây.
+     - **Cấm tin mù `[auto-pick] 1-1`**: Trước khi xuất bản bất kỳ video nào, bắt buộc chạy `tools/review_picks.py` và mở xem trực tiếp từng trang `review-*.jpg` + `stills/sheet.jpg` bằng mắt để đối chiếu hình với lời đọc.
+  3. **Chuẩn Edit & Ngắt Từ Tiếng Nhật (`news/jp_wrap.py`) trên Toàn Bộ 6 Renderer**:
+     - Cả 6 bộ dựng (`news/render.py`, `news/kotoba.py`, `news/yasei.py`, `news/okane.py`, `news/chiri.py`, `news/ura.py`) đi qua `news/jp_wrap.py` để không bao giờ cắt vụn từ kana (`きのこ`, `たくあん`), động từ/từ ghép (`切り替える`, `吸い込む`, `冷やしたり`, `落とす`, `滑り止め`), hậu tố (`子どもたち`, `90年前`) hay xé đôi cụm ngoặc kép `「…」` sang 2 thẻ phụ đề.
+     - `news/okane.py` + `okane_problems`: Cấm vẽ vòng tròn/mũi tên đỏ đè lên thẻ sơ đồ chữ vẽ bằng code (`zu_*` / `kiroku_zu`).
+     - `news/chiri.py`: Dòng ghi nguồn góc dưới tự động thu gọn trong `x = 40..916`, không tràn vào cột nút TikTok bên phải.
+     - `news/ura.py`: Phụ đề chữ đỏ dùng viền mực đen sắc nét trực tiếp quanh thân chữ đỏ tươi (không vẽ viền kem ăn lẹm làm rỗng ruột chữ Hán nhiều nét).
+
 ## 19/12/2026: Đại Tu Toàn Diện `Cinema Visual Engine v3.0` + Quy Hoạch Chủ Đề Mới & Kịch Bản Bản Xứ `脱AI・放送台本` Cho Đủ 14/14 Kênh
 Từ ngày **19/12/2026** (ưu tiên cao nhất, thắng mọi dòng lịch sử cũ bên dưới):
 - **Kiến trúc Kịch bản Linh Hoạt & Chống Mùi Dịch AI (`脱AI・放送台本`)**:

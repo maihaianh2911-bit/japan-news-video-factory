@@ -149,22 +149,22 @@ def _best_split_near(text: str, target: int, lo: int, hi: int) -> int:
 
 
 def _wrap_ura_rows(text: str) -> tuple[str, ...]:
-    """Wrap spoken sentence into 1–3 balanced kinsoku-safe center-chest rows (~10–14 chars per row)."""
+    """Wrap spoken sentence into 1–3 balanced word- & kinsoku-safe center-chest rows (~10–14 chars per row)."""
+    from .jp_wrap import split_balanced_rows
     flat = "".join(r.strip() for r in (text or "").strip().splitlines() if r.strip())
     if not flat:
         return ()
-    n = len(flat)
-    if n <= 13:
+    if len(flat) <= 13:
         return (flat,)
-    if n <= 26:
-        b = _best_split_near(flat, n // 2, 4, n - 3)
-        r1, r2 = flat[:b].strip(), flat[b:].strip()
-        return (r1, r2) if r1 and r2 else (flat,)
-    # 3 balanced rows for 27..45 chars so font stays >= 52px
-    b1 = _best_split_near(flat, n // 3, 4, max(5, (2 * n) // 3 - 4))
-    b2 = _best_split_near(flat, (2 * n) // 3, min(n - 4, b1 + 4), n - 3)
-    rows = tuple(r.strip() for r in (flat[:b1], flat[b1:b2], flat[b2:]) if r.strip())
-    return rows or (flat,)
+    max_r = 2 if len(flat) <= 26 else 3
+    rows = split_balanced_rows(
+        flat,
+        max_rows=max_r,
+        max_chars_one=13,
+        target_max_chars=14,
+        strip_comma_at_break=False,
+    )
+    return tuple(r for r in rows if r) or (flat,)
 
 
 _PANEL_CACHE: dict[tuple, tuple[object, Image.Image, Image.Image]] = {}
@@ -332,11 +332,9 @@ def _cached_ura_static_layers(rows: tuple[str, ...], mode: str) -> tuple[Image.I
                         stroke_width=4, stroke_fill=(18, 14, 6, 245))
             elif is_red:
                 dg.text((cx, yc + 2), ch, font=fs, fill=(0, 0, 0, 245), anchor="lm",
-                        stroke_width=10, stroke_fill=(0, 0, 0, 240))
-                df.text((cx, yc), ch, font=fs, fill=(255, 245, 238, 255), anchor="lm",
-                        stroke_width=6, stroke_fill=(16, 6, 6, 252))
-                df.text((cx, yc), ch, font=fs, fill=(255, 78, 68, 255), anchor="lm",
-                        stroke_width=2, stroke_fill=(255, 236, 224, 220))
+                        stroke_width=10, stroke_fill=(48, 4, 6, 242))
+                df.text((cx, yc), ch, font=fs, fill=(255, 68, 56, 255), anchor="lm",
+                        stroke_width=6, stroke_fill=(10, 4, 6, 254))
             else:
                 dg.text((cx, yc + 2), ch, font=fs, fill=(0, 0, 0, 240), anchor="lm",
                         stroke_width=9, stroke_fill=(0, 0, 0, 230))
@@ -398,11 +396,9 @@ def _paint_ura_subtitle(frame_rgb: Image.Image, rows: tuple[str, ...], mode: str
                             stroke_width=4, stroke_fill=(18, 14, 6, int(245 * ez)))
                 elif is_red:
                     dg.text((cx, yc + 2), ch, font=fs, fill=(0, 0, 0, int(245 * ez)), anchor="lm",
-                            stroke_width=10, stroke_fill=(0, 0, 0, int(240 * ez)))
-                    df.text((cx, yc), ch, font=fs, fill=(255, 245, 238, a255), anchor="lm",
-                            stroke_width=6, stroke_fill=(16, 6, 6, int(252 * ez)))
-                    df.text((cx, yc), ch, font=fs, fill=(255, 78, 68, a255), anchor="lm",
-                            stroke_width=2, stroke_fill=(255, 236, 224, int(220 * ez)))
+                            stroke_width=10, stroke_fill=(48, 4, 6, int(242 * ez)))
+                    df.text((cx, yc), ch, font=fs, fill=(255, 68, 56, a255), anchor="lm",
+                            stroke_width=6, stroke_fill=(10, 4, 6, int(254 * ez)))
                 else:
                     dg.text((cx, yc + 2), ch, font=fs, fill=(0, 0, 0, int(240 * ez)), anchor="lm",
                             stroke_width=9, stroke_fill=(0, 0, 0, int(230 * ez)))
