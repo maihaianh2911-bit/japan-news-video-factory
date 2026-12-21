@@ -1,5 +1,5 @@
 {
-  "stage": "find",
+  "stage": "render",
   "issue": 360,
   "title": "なんでナマケモノは1日20時間も木の上で寝てるくせに「トイレの時だけ」命がけで地面へ降りるん？週1回体重の3割が出る裏生態",
   "date": "2026-12-25",
@@ -57,6 +57,23 @@
           "say": "いやもういきしてるだけのかんようしょくぶつやん！",
           "yellow": true
         }
+      ],
+      "photo": [
+        {
+          "pick": "2-2",
+          "start": 1.0,
+          "move": "push-in"
+        },
+        {
+          "pick": "4-6",
+          "start": 0.5,
+          "move": "pull-back"
+        },
+        {
+          "pick": "2-1",
+          "start": 1.0,
+          "move": "pan-right"
+        }
       ]
     },
     {
@@ -74,6 +91,22 @@
           "text": "上からそのまま落としたらアカンの！？行儀良すぎるやろ！",
           "say": "うえからそのままおとしたらアカンの！？ぎょうぎよすぎるやろ！",
           "yellow": true
+        }
+      ],
+      "photo": [
+        {
+          "pick": "4-4",
+          "start": 0.5,
+          "move": "push-in"
+        },
+        {
+          "pick": "13-1",
+          "move": "rise"
+        },
+        {
+          "pick": "4-5",
+          "start": 0.5,
+          "move": "pull-back"
         }
       ]
     },
@@ -93,6 +126,22 @@
           "say": "ガチでいのちがけのトイレきゅうけいやないかい！",
           "yellow": true
         }
+      ],
+      "photo": [
+        {
+          "pick": "15-19",
+          "move": "pan-right"
+        },
+        {
+          "pick": "11-1",
+          "start": 3.0,
+          "move": "punch-in"
+        },
+        {
+          "pick": "4-3",
+          "start": 0.5,
+          "move": "push-in"
+        }
       ]
     },
     {
@@ -110,6 +159,22 @@
           "text": "自分の背中で虫のマンション経営すな！",
           "say": "じぶんのせなかでむしのマンションけいえいすな！",
           "yellow": true
+        }
+      ],
+      "photo": [
+        {
+          "pick": "2-2",
+          "start": 13.0,
+          "move": "pull-back"
+        },
+        {
+          "pick": "14-1",
+          "move": "push-in"
+        },
+        {
+          "pick": "4-2",
+          "start": 0.2,
+          "move": "reveal"
         }
       ]
     },
@@ -133,7 +198,28 @@
           "say": "なまけてるどころかもりいちばんのエコのうかやったんかい！",
           "yellow": true
         }
+      ],
+      "photo": [
+        {
+          "pick": "15-13",
+          "move": "push-in"
+        },
+        {
+          "pick": "16-3",
+          "move": "pull-back"
+        },
+        {
+          "pick": "11-1",
+          "start": 24.0,
+          "move": "pan-left"
+        },
+        {
+          "pick": "2-1",
+          "start": 18.0,
+          "move": "rise"
+        }
       ]
     }
-  ]
+  ],
+  "review": "16/16"
 }
