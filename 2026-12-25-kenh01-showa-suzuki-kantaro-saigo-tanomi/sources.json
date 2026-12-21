@@ -1,0 +1,301 @@
+{
+  "demo": false,
+  "duration_seconds": 75.9,
+  "release": {
+    "url": "",
+    "published": "2026-12-25",
+    "publisher": "鈴木貫太郎自伝『鈴木貫太郎自伝』・宮内庁『昭和天皇実録』",
+    "title": "77歳で首相を固辞した鈴木貫太郎に昭和天皇が前例を破って伝えた言葉と終戦への4か月"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kantaro_Suzuki_suit.jpg",
+      "title": "Kantaro Suzuki suit.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_01.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kantar%C5%8D_Suzuki_1931.jpg",
+      "title": "Kantarō Suzuki 1931.jpg",
+      "creator": "Agence de presse Meurisse",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tatsumi-yagura,_Tokyo_Imperial_Palace_(52158185625).jpg",
+      "title": "Tatsumi-yagura, Tokyo Imperial Palace (52158185625).jpg",
+      "creator": "Pierre Blaché from Paris, France",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Korechika_Anami.jpg",
+      "title": "Korechika Anami.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Emperor_Showa_1956-11-face.jpg",
+      "title": "Emperor Showa 1956-11-face.jpg",
+      "creator": "投稿者が編集",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Bjh36_Yedo_TycoonPalace_doublebridge.jpg",
+      "title": "Bjh36 Yedo TycoonPalace doublebridge.jpg",
+      "creator": "Felice Beato",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Crown_Prince_Hirohito_1919.jpg",
+      "title": "Crown Prince Hirohito 1919.jpg",
+      "creator": "Wikimedia Commons",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Admiral_Kantaro_Suzuki_c1923.png",
+      "title": "Admiral Kantaro Suzuki c1923.png",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kokyo0057.jpg",
+      "title": "Kokyo0057.jpg",
+      "creator": "Fg2",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Asahi_Shimbun_Extra_Edition_newspaper_clipping_(15_August_1945_issue).jpg",
+      "title": "Asahi Shimbun Extra Edition newspaper clipping (15 August 1945 issue).jpg",
+      "creator": "Asahi Shimbun",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Imperial_Rescript_on_the_Termination_of_the_War3.jpg",
+      "title": "Imperial Rescript on the Termination of the War3.jpg",
+      "creator": "大日本帝國",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kantaro_Suzuki_cabinet_-_June_9_1945-with-numbers.png",
+      "title": "Kantaro Suzuki cabinet - June 9 1945-with-numbers.png",
+      "creator": "[Unknown]",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Suzuki_Kantaro_001.jpg",
+      "title": "Suzuki Kantaro 001.jpg",
+      "creator": "Ocdp",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:024_Seimon_Ishibashi_2.jpg",
+      "title": "024 Seimon Ishibashi 2.jpg",
+      "creator": "Kakidai",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "昭和20年4月",
+      "headline": "77歳の老臣・鈴木貫太郎が固辞し続けた首相の座",
+      "lines": [
+        "昭和20年4月、焼け野原の東京で77歳の鈴木貫太郎は首相への就任を頑なに断り続けました。",
+        "かつて侍従長として昭和天皇に仕え、9年前の事件で重傷を負いながらも奇跡的に生還した老提督です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しょうわにじゅうねんしがつ、やけのはらのとうきょうでななじゅうななさいのすずきかんたろうは、しゅしょうへのしゅうにんをかたくなにことわりつづけました。",
+        "かつてじじゅうちょうとしてしょうわてんのうにつかえ、きゅうねんまえのじけんでじゅうしょうをおいながらもきせきてきにせいかんしたろうていとくです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "昭和20年4月",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Kantaro_Suzuki_suit.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kantaro_Suzuki_suit.jpg",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Kantar%C5%8D_Suzuki_1931.jpg"
+      ]
+    },
+    {
+      "label": "耳も遠く政治には出ぬ誓い",
+      "headline": "「軍人が政治に出れば国を誤る」と固辞した理由",
+      "lines": [
+        "その夜、皇居へ召された鈴木は「私は耳も遠く、軍人が政治に出れば国を誤ります」と深く頭を下げました。",
+        "周囲が徹底抗戦を叫ぶ極限の空気の中、戦争を終わらせる重責がいかに過酷か誰よりも知っていたからです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そのよる、こうきょへめされたすずきは、わたしはみみもとおく、ぐんじんがせいじにでればくにをあやまりますとふかくあたまをさげました。",
+        "しゅういがてっていこうせんをさけぶきょくげんのくうきのなか、せんそうをおわらせるじゅうせきがいかにかこくかだれよりもしっていたからです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "皇居・拝謁の間",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Tatsumi-yagura,_Tokyo_Imperial_Palace_(52158185625).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Tatsumi-yagura,_Tokyo_Imperial_Palace_(52158185625).jpg",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Korechika_Anami.jpg"
+      ]
+    },
+    {
+      "label": "前例なき天皇の「頼む」",
+      "headline": "「もう他に人はいない。頼むから承知してほしい」",
+      "lines": [
+        "すると昭和天皇は宮中の前例を破り、耳の遠い老臣へ身を乗り出して静かにこう語りかけられました。",
+        "「鈴木の心境はよくわかる。しかしこの重大な時に、もう他に人はいない。頼むから曲げて承知してもらいたい」"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "するとしょうわてんのうはきゅうちゅうのぜんれいをやぶり、みみのとおいろうしんへみのりだしてしずかにこうかたりかけられました。",
+        "すずきのしんきょうはよくわかる。しかしこのじゅうだいなときに、もうほかにひとはいない。たのむからまげてしょうちしてもらいたい。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "昭和天皇の異例の言葉",
+      "quotes": [
+        1
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Emperor_Showa_1956-11-face.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Emperor_Showa_1956-11-face.jpg",
+        "https://commons.wikimedia.org/wiki/File:Bjh36_Yedo_TycoonPalace_doublebridge.jpg",
+        "https://commons.wikimedia.org/wiki/File:Crown_Prince_Hirohito_1919.jpg"
+      ]
+    },
+    {
+      "label": "言葉なき以心伝心の密命",
+      "headline": "天皇が家臣に初めて口にした「頼む」の重み",
+      "lines": [
+        "天皇が臣下に「頼む」と口にされたことは一度もありません。鈴木の目から熱い涙がこぼれ落ちました。",
+        "言葉に出さずとも「一刻も早く平和を取り戻してほしい」という陛下の悲願を、鈴木は魂で受け止めたのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "てんのうがしんかにたのむとくちにされたことはいちどもありません。すずきのめからあついなみだがこぼれおちました。",
+        "ことばにださずとも、いっこくもはやくへいわをとりもどしてほしいというへいかのひがんを、すずきはたましいでうけとめたのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "命を懸けた4か月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Admiral_Kantaro_Suzuki_c1923.png",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Admiral_Kantaro_Suzuki_c1923.png",
+        "https://commons.wikimedia.org/wiki/File:Kokyo0057.jpg",
+        "https://commons.wikimedia.org/wiki/File:Asahi_Shimbun_Extra_Edition_newspaper_clipping_(15_August_1945_issue).jpg"
+      ]
+    },
+    {
+      "label": "終戦と残された一枚の写真",
+      "headline": "聖断を仰ぎ国民の命を救った最後の内閣",
+      "lines": [
+        "組閣からわずか4か月後、鈴木は激しい反対を押し切って昭和天皇の聖断を仰ぎ、ついに終戦を成し遂げました。",
+        "千葉県野田市の鈴木貫太郎記念館には、あの日77歳で内閣を率いた白髪の記念写真が今も静かに残されています。",
+        "終戦の翌日に総辞職した鈴木は一切の手柄を語らず、故郷の野田で静かに晩年を過ごしながら平和になった日本の空を見守り続けました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そかくからわずかよんかげつご、すずきははげしいはんたいをおしきってしょうわてんのうのせいだんをあおぎ、ついにしゅうせんをなしとげました。",
+        "ちばけんのだしのすずきかんたろうきねんかんには、あのひななじゅうななさいでないかくをひきいたしらがのきねんしゃしんがいももしずかにのこされています。",
+        "しゅうせんのよくじつにそうじしょくしたすずきはいっさいのてがらをかたらず、こきょうののだでしずかにばんねんをすごしながらへいわになったにほんのそらをみまもりつづけました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "昭和20年8月15日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Imperial_Rescript_on_the_Termination_of_the_War3.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Imperial_Rescript_on_the_Termination_of_the_War3.jpg",
+        "https://commons.wikimedia.org/wiki/File:Kantaro_Suzuki_cabinet_-_June_9_1945-with-numbers.png",
+        "https://commons.wikimedia.org/wiki/File:Suzuki_Kantaro_001.jpg",
+        "https://commons.wikimedia.org/wiki/File:024_Seimon_Ishibashi_2.jpg"
+      ]
+    }
+  ]
+}
