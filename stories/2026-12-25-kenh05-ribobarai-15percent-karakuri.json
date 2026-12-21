@@ -1,0 +1,131 @@
+{
+  "stage": "find",
+  "issue": 359,
+  "title": "なぜカード会社はポイントを配ってまで「月々定額のリボ払い」を勧めるのか？元本が減らない“年率15％”の裏ルール",
+  "date": "2026-12-25",
+  "source": "日本貸金業協会・経済産業省 クレジットカード手数料実態統計",
+  "style": "ura",
+  "kicker": "社会の裏ルール",
+  "pace": {
+    "speed": 1.2,
+    "line_pause": 0.06,
+    "scene_pause": 0.12
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/kagaku-scifi-tension.mp3",
+    "file:stories/media/2026-12-25-kenh05-ribobarai-15percent-karakuri/panel_01.jpg",
+    "file:stories/media/2026-12-25-kenh05-ribobarai-15percent-karakuri/panel_02.jpg",
+    "file:stories/media/2026-12-25-kenh05-ribobarai-15percent-karakuri/panel_03.jpg",
+    "file:stories/media/2026-12-25-kenh05-ribobarai-15percent-karakuri/panel_04.jpg",
+    "file:stories/media/2026-12-25-kenh05-ribobarai-15percent-karakuri/panel_05.jpg",
+    "file:stories/media/2026-12-25-kenh05-ribobarai-15percent-karakuri/panel_06.jpg",
+    "file:stories/media/2026-12-25-kenh05-ribobarai-15percent-karakuri/panel_07.jpg",
+    "file:stories/media/2026-12-25-kenh05-ribobarai-15percent-karakuri/panel_08.jpg",
+    "file:stories/media/2026-12-25-kenh05-ribobarai-15percent-karakuri/panel_09.jpg",
+    "file:stories/media/2026-12-25-kenh05-ribobarai-15percent-karakuri/panel_10.jpg",
+    "file:stories/media/2026-12-25-kenh05-ribobarai-15percent-karakuri/panel_11.jpg",
+    "file:stories/media/2026-12-25-kenh05-ribobarai-15percent-karakuri/panel_12.jpg",
+    "file:stories/media/2026-12-25-kenh05-ribobarai-15percent-karakuri/panel_13.jpg",
+    "file:stories/media/2026-12-25-kenh05-ribobarai-15percent-karakuri/panel_14.jpg",
+    "file:stories/media/2026-12-25-kenh05-ribobarai-15percent-karakuri/panel_15.jpg",
+    "file:stories/media/2026-12-25-kenh05-ribobarai-15percent-karakuri/panel_16.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.25
+  },
+  "scenes": [
+    {
+      "label": "ポイントを配る本当の理由",
+      "ura": {
+        "modes": [
+          "red",
+          "normal",
+          "gold_box"
+        ]
+      },
+      "lines": [
+        "なぜカード会社は5000ポイントも配って「月々定額のリボ払い」を勧めてくるのか？",
+        "「いくら買っても毎月の引き落としは1万円だけで安心ですよ」という甘い言葉。",
+        "企業が自腹でポイントを配る時は、必ずそれ以上の利益を回収するカラクリがある。"
+      ]
+    },
+    {
+      "label": "気づかぬうちに膨らむ残高",
+      "ura": {
+        "modes": [
+          "normal",
+          "normal",
+          "red_box"
+        ]
+      },
+      "lines": [
+        "毎月の口座から消えるのが1万円だけだと、人間の脳は「お金が減っていない」と錯覚する。",
+        "旅行や家電や日々の買い物でカードを切るたび、見えない水面下で利用残高だけが積み上がる。",
+        "これこそが人間の金銭感覚を麻痺させる「定額払い」という名の裏ルールだ。"
+      ]
+    },
+    {
+      "label": "年率15％の地獄の計算式",
+      "ura": {
+        "modes": [
+          "bw_red",
+          "red_box",
+          "gold_box"
+        ]
+      },
+      "lines": [
+        {
+          "text": "だが、本当に残酷なのは利用残高が50万円に達したここからだ。",
+          "say": "だが、ほんとうにざんこくなのはりようざんだかがごじゅうまんえんにたっしたここからだ。"
+        },
+        {
+          "text": "リボ払いの手数料は実質年率15％前後、銀行預金の何十倍もの金利が毎月乗ってくる。",
+          "say": "リボばらいのてすうりょうはじっしつねんりつじゅうごパーセントぜんご、ぎんこうよきんのなんじゅうばいものきんりがまいつきのってくる。"
+        },
+        {
+          "text": "残高50万円で月1万円を払うと、なんと約6250円が手数料に消えて元本は3750円しか減らない。",
+          "say": "ざんだかごじゅうまんえんでつきいちまんえんをはらうと、なんとやくろくせんにひゃくごじゅうえんがてすうりょうにきえて、がんぽんはさんぜんななひゃくごじゅうえんしかへらない。"
+        }
+      ]
+    },
+    {
+      "label": "一生終わらない手数料マシン",
+      "ura": {
+        "modes": [
+          "normal",
+          "red_box",
+          "normal"
+        ]
+      },
+      "lines": [
+        "毎月ちゃんと1万円払っているつもりでも、半分以上はカード会社への場所代に消えている。",
+        "そこに毎月たった4000円分の買い物を足しただけで、借金の元本は一生ゼロにならない。",
+        "カード会社にとって一番都合がいい客とは、破産せず毎月手数料だけを払い続ける人間だ。"
+      ]
+    },
+    {
+      "label": "自動リボ設定を今すぐ確認",
+      "ura": {
+        "modes": [
+          "gold_box",
+          "normal",
+          "normal",
+          "red"
+        ]
+      },
+      "lines": [
+        "特に怖いのが、カード作成時に初期設定でオンになっている「自動リボ」のチェック欄だ。",
+        "店頭で「一括払いで」と伝えたのに、裏で自動的にリボ払いへ切り替わっているケースが後を絶たない。",
+        "仕組みを知らない側は毎月金利を吸い上げられ、仕組みを知る側は一括払いで信用だけを使う。",
+        "今夜必ず自分のカード明細を開き、「リボ残高ゼロ・一括設定」になっているか自分の目で確かめよう。"
+      ]
+    }
+  ]
+}

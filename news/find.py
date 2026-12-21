@@ -1152,11 +1152,73 @@ REPO = Path(__file__).resolve().parent.parent
 CLIP_SUFFIXES = (".mp4", ".mov", ".m4v", ".webm")
 
 
+def _compile_still_to_mp4(img_path: Path, out_mp4: Path, idx: int = 0, duration: float = 5.6) -> None:
+    """Compile a 9:16 still image into a smooth 30fps 1080x1920 Ken Burns + subtle 35mm organic grain .mp4 clip on CI."""
+    import subprocess
+    import numpy as np
+
+    w, h, fps = 1080, 1920, 30
+    with Image.open(img_path) as raw:
+        src = flat(raw)
+    sw, sh = src.size
+    scale = max((w * 1.16) / max(1, sw), (h * 1.16) / max(1, sh))
+    ow, oh = max(w + 4, round(sw * scale)), max(h + 4, round(sh * scale))
+    over = src.resize((ow, oh), Image.Resampling.LANCZOS)
+
+    n_frames = max(30, round(duration * fps))
+    tmp_mp4 = out_mp4.with_suffix(".part.mp4")
+    cmd = [
+        "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+        "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{w}x{h}", "-r", str(fps), "-i", "-",
+        "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
+        "-movflags", "+faststart", str(tmp_mp4),
+    ]
+    dir_x = 1.0 if (idx % 2 == 0) else -1.0
+    zoom_in = (idx % 3 != 2)
+    rng = np.random.default_rng(20261225 + idx * 37)
+    grains = [
+        np.round(np.repeat(np.repeat(rng.normal(0.0, 1.45, (h // 2, w // 2, 1)).astype(np.float32), 2, axis=0), 2, axis=1)).astype(np.int16)
+        for _ in range(12)
+    ]
+    with subprocess.Popen(cmd, stdin=subprocess.PIPE) as proc:
+        try:
+            for f_i in range(n_frames):
+                u = f_i / max(1, n_frames - 1)
+                e = u * u * (3.0 - 2.0 * u)
+                z = (1.01 + 0.085 * e) if zoom_in else (1.095 - 0.085 * e)
+                cw, ch_box = ow / z, oh / z
+                fx = 0.5 + dir_x * 0.035 * (2.0 * e - 1.0)
+                fy = 0.44 - 0.025 * (2.0 * e - 1.0)
+                x0 = max(0.0, min(ow - cw, (ow - cw) * fx))
+                y0 = max(0.0, min(oh - ch_box, (oh - ch_box) * fy))
+                patch = over.resize((w, h), Image.Resampling.BICUBIC, box=(x0, y0, x0 + cw, y0 + ch_box))
+                arr = np.clip(np.asarray(patch, dtype=np.int16) + grains[(f_i // 2) % 12], 0, 255).astype(np.uint8)
+                proc.stdin.write(arr.tobytes())
+        finally:
+            proc.stdin.close()
+        if proc.wait() != 0:
+            raise RuntimeError(f"ffmpeg failed compiling {img_path.name} -> {out_mp4.name}")
+    os.replace(tmp_mp4, out_mp4)
+
+
 def file_find(path, k, out):
-    """One picture kept in the repository under stories/media/."""
+    """One picture or clip kept in the repository under stories/media/ (auto-compiling .zu.txt or still -> .mp4 when needed)."""
     source = (REPO / path).resolve()
     media_root = (REPO / "stories" / "media").resolve()
-    if "\\" in path or not source.is_relative_to(media_root) or not source.is_file():
+    if "\\" in path or not source.is_relative_to(media_root):
+        raise ValueError(f"file: must name a picture under stories/media/, got {path!r}")
+    zu_spec = source.with_suffix(".zu.txt") if source.suffix.lower() == ".mp4" else None
+    still_src = (
+        next((source.with_suffix(ext) for ext in (".jpg", ".jpeg", ".png", ".webp") if source.with_suffix(ext).is_file()), None)
+        if source.suffix.lower() == ".mp4" else None
+    )
+    if not source.is_file() and source.suffix.lower() == ".mp4":
+        if zu_spec is not None and zu_spec.is_file():
+            from tools import kiroku_zu
+            kiroku_zu.main([str(zu_spec), str(source)])
+        elif still_src is not None:
+            _compile_still_to_mp4(still_src, source, idx=k)
+    if not source.is_file():
         raise ValueError(f"file: must name a picture under stories/media/, got {path!r}")
     if source.suffix.lower() in CLIP_SUFFIXES:   # a moving picture (news/clips.py): the clip and a still of it
         from .clips import probe, still
@@ -1165,8 +1227,12 @@ def file_find(path, k, out):
         still(source, seconds / 2, out / f"{k}-1.jpg")
         # a clip drawn here in code (tools/uchu_anim) names what it is drawn from in <name>.credit.txt, as a picture does
         credit = source.with_suffix(".credit.txt")
-        drawn = credit.is_file()
-        artist = credit.read_text(encoding="utf-8").strip().splitlines()[0] if drawn else "元動画"
+        drawn = credit.is_file() or (zu_spec is not None and zu_spec.is_file())
+        artist = (
+            credit.read_text(encoding="utf-8").strip().splitlines()[0] if credit.is_file()
+            else ("オリジナル図解（コードで描画）" if (zu_spec is not None and zu_spec.is_file())
+                  else ("イメージ映像" if still_src is not None else "元動画"))
+        )
         return [{"title": source.name, "page": "", "width": width, "height": height, "license": "",
                  "license_url": "", "artist": artist,
                  "description": f"clip drawn in code: {path}" if drawn else f"clip from the source video: {path}",

@@ -1,0 +1,90 @@
+{
+  "stage": "find",
+  "issue": 351,
+  "title": "50代を過ぎてから「ひとりの休日」が心地よくなった人は寂しいのではなく…歳を重ねるほど若々しく幸せになれる理由",
+  "date": "2026-12-25",
+  "source": "発達心理学・中高年ウェルビーイング研究（ソリチュードの効用）",
+  "style": "otona",
+  "kicker": "大人の心理",
+  "masthead": "「ひとりの休日」が好きな人ほど\n50代から若く幸せになる理由",
+  "pace": {
+    "speed": 1.14,
+    "line_pause": 0.12,
+    "scene_pause": 0.2
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3",
+    "file:stories/media/2026-12-25-kenh13-50dai-hitori-jikan-wakai-riyuu/shot_01.jpg",
+    "file:stories/media/2026-12-25-kenh13-50dai-hitori-jikan-wakai-riyuu/shot_02.jpg",
+    "file:stories/media/2026-12-25-kenh13-50dai-hitori-jikan-wakai-riyuu/shot_03.jpg",
+    "file:stories/media/2026-12-25-kenh13-50dai-hitori-jikan-wakai-riyuu/shot_04.jpg",
+    "file:stories/media/2026-12-25-kenh13-50dai-hitori-jikan-wakai-riyuu/shot_05.jpg",
+    "file:stories/media/2026-12-25-kenh13-50dai-hitori-jikan-wakai-riyuu/shot_06.jpg",
+    "file:stories/media/2026-12-25-kenh13-50dai-hitori-jikan-wakai-riyuu/shot_07.jpg",
+    "file:stories/media/2026-12-25-kenh13-50dai-hitori-jikan-wakai-riyuu/shot_08.jpg",
+    "file:stories/media/2026-12-25-kenh13-50dai-hitori-jikan-wakai-riyuu/shot_09.jpg",
+    "file:stories/media/2026-12-25-kenh13-50dai-hitori-jikan-wakai-riyuu/shot_10.jpg",
+    "file:stories/media/2026-12-25-kenh13-50dai-hitori-jikan-wakai-riyuu/shot_11.jpg",
+    "file:stories/media/2026-12-25-kenh13-50dai-hitori-jikan-wakai-riyuu/shot_12.jpg",
+    "file:stories/media/2026-12-25-kenh13-50dai-hitori-jikan-wakai-riyuu/shot_13.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.68
+  },
+  "scenes": [
+    {
+      "label": "ひとりの休日の心地よさ",
+      "lines": [
+        {
+          "text": "50代を過ぎてから「ひとりで過ごす休日」が心地よくなった自分を、寂しい人間だと思っていませんか。",
+          "say": "ごじゅうだいをすぎてからひとりで過ごすきゅうじつがここちよくなったじぶんを、さびしいにんげんだとおもっていませんか。",
+          "quote": true
+        },
+        "世間ではいつも誰かと一緒で予定が埋まっている方が幸せそうに見えますが、心理学の答えはまったく逆です。",
+        "無理に大人数の集まりへ顔を出し、愛想笑いで気疲れして帰る休日こそが、実は一番心を老け込ませます。"
+      ]
+    },
+    {
+      "label": "孤立と自立した静けさの違い",
+      "lines": [
+        {
+          "text": "心理学では、誰にも頼れない「孤立」と、自ら静けさを味わう「積極的な孤独」を明確に分けています。",
+          "yellow": true
+        },
+        "朝一番の静かな喫茶店で珈琲の香りを味わい、行きたかった美術館を誰にも気を遣わず自分の歩幅で巡る時間。",
+        "立ち寄った書店で心惹かれる一冊と出会うひとときは、他人の評価から心を解放する最高の贅沢です。"
+      ]
+    },
+    {
+      "label": "自分のために丁寧に暮らす土台",
+      "lines": [
+        "誰に見せるためでもなく、自分ひとりのために旬の野菜を刻み、温かい夕食を整えて味わえる人は心の土台が安定しています。",
+        "寂しさを埋めるために苦手なグループへしがみつかないから、余計な噂話や比較のストレスに振り回されません。",
+        {
+          "text": "自分の機嫌を自分で取れる人ほど、自律神経が整い、50代からの表情が驚くほど若々しく穏やかになります。",
+          "yellow": true
+        }
+      ]
+    },
+    {
+      "label": "自分自身と一番の親友になる",
+      "lines": [
+        "そして不思議なことに、ひとりの時間を愛せる人ほど、友人と会った時にも相手を縛らず心地よい空気を作れます。",
+        "予定のない休日が楽しみになったなら、それはあなたの人生が本当に成熟した何よりのサインです。",
+        {
+          "text": "自分自身と一番の親友になれる力こそ、後半の人生を軽やかに生きる最高の財産なのです。",
+          "yellow": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "stage": "find",
+  "issue": 352,
+  "title": "夫婦の本当の絆は、楽しい旅行の日ではなく「妻が高熱で寝込んだ夜」の夫の最初の一言にすべて出る",
+  "date": "2026-12-25",
+  "source": "夫婦関係・家族心理学調査コラム",
+  "style": "kotoba",
+  "kicker": "夫婦の本音",
+  "pace": {
+    "speed": 1.07,
+    "line_pause": 0.14,
+    "scene_pause": 0.22
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3",
+    "file:stories/media/2026-12-25-kenh12-tsuma-39do-netsu-otto-hitokoto/shot_01.jpg",
+    "file:stories/media/2026-12-25-kenh12-tsuma-39do-netsu-otto-hitokoto/shot_02.jpg",
+    "file:stories/media/2026-12-25-kenh12-tsuma-39do-netsu-otto-hitokoto/shot_03.jpg",
+    "file:stories/media/2026-12-25-kenh12-tsuma-39do-netsu-otto-hitokoto/shot_04.jpg",
+    "file:stories/media/2026-12-25-kenh12-tsuma-39do-netsu-otto-hitokoto/shot_05.jpg",
+    "file:stories/media/2026-12-25-kenh12-tsuma-39do-netsu-otto-hitokoto/shot_06.jpg",
+    "file:stories/media/2026-12-25-kenh12-tsuma-39do-netsu-otto-hitokoto/shot_07.jpg",
+    "file:stories/media/2026-12-25-kenh12-tsuma-39do-netsu-otto-hitokoto/shot_08.jpg",
+    "file:stories/media/2026-12-25-kenh12-tsuma-39do-netsu-otto-hitokoto/shot_09.jpg",
+    "file:stories/media/2026-12-25-kenh12-tsuma-39do-netsu-otto-hitokoto/shot_10.jpg",
+    "file:stories/media/2026-12-25-kenh12-tsuma-39do-netsu-otto-hitokoto/shot_11.jpg",
+    "file:stories/media/2026-12-25-kenh12-tsuma-39do-netsu-otto-hitokoto/shot_12.jpg",
+    "file:stories/media/2026-12-25-kenh12-tsuma-39do-netsu-otto-hitokoto/shot_13.jpg",
+    "file:stories/media/2026-12-25-kenh12-tsuma-39do-netsu-otto-hitokoto/shot_14.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.68
+  },
+  "scenes": [
+    {
+      "label": "妻が高熱で寝込んだ夜",
+      "lines": [
+        {
+          "text": "夫婦の本当の絆は、楽しい旅行の日ではなく",
+          "quote": true
+        },
+        "「妻が39度の高熱で寝込んだ夜」に出ます。",
+        "普段はどんなに忙しくても笑顔で家を回す人が、",
+        "本当に動けなくなったたった一晩の記憶です。"
+      ]
+    },
+    {
+      "label": "玄関が開いた後の第一声",
+      "lines": [
+        "少々の体調不良ならいつも台所に立つ妻が、",
+        "強い寒気と節々の痛みで起き上がれない夜。",
+        "夜遅く帰宅した夫が寝室のドアを少し開けて、",
+        "枕元の体温計も見ずに最初に放った言葉。",
+        {
+          "text": "「え、寝てるの？俺の晩ご飯どうするの？」",
+          "yellow": true
+        }
+      ]
+    },
+    {
+      "label": "テレビの音と翌朝のシンク",
+      "lines": [
+        {
+          "text": "「俺も仕事で疲れてるし風邪うつさないでよ」",
+          "strong": true
+        },
+        "そう言い残してリビングのテレビをつける音。",
+        "笑い声だけが閉じたふすまの隙間から響き、",
+        "翌朝まだ熱の残る体で台所へ向かうと、",
+        "シンクには昨夜の食器が山積みのまま。"
+      ]
+    },
+    {
+      "label": "20年消えない心の傷",
+      "lines": [
+        "多くの妻は、その夜すぐに怒ったりしません。",
+        "翌週には何事もなかったように弁当を作ります。",
+        "けれど熱で潤んだ目で天井を見つめながら、",
+        {
+          "text": "「私が倒れても、この人は自分の心配だけ」",
+          "strong": true
+        },
+        "そう悟った心の氷は20年経っても溶けません。"
+      ]
+    },
+    {
+      "label": "一生大切にされる夫の一言",
+      "lines": [
+        "反対に、歳を重ねるほど深く愛される夫は、",
+        "豪華な料理が作れなくても帰りに店へ寄り、",
+        "冷たいゼリーと飲み物を枕元にそっと置きます。",
+        "おでこに手を当てて毛布を肩まで掛け直し、",
+        {
+          "text": "「家のことはいいから、何も気にせず寝てな」",
+          "yellow": true
+        },
+        "一番弱い夜の一言が、一生の信頼を守ります。"
+      ]
+    }
+  ]
+}

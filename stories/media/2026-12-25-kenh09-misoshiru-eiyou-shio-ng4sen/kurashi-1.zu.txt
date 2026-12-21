@@ -1,0 +1,12 @@
+{
+  "kind": "kurashi",
+  "seconds": 4.6,
+  "heading": "お味噌汁の温度・具材と栄養バランス",
+  "rows": [
+    {"label": "100℃沸騰中に溶く（NG）", "modern": "酵母・乳酸菌が失活", "share": 0.92, "accent": true},
+    {"label": "何度も再沸騰（NG）", "modern": "香り揮発・塩分濃縮", "share": 0.78, "accent": true},
+    {"label": "火を止め50〜60℃で溶く", "modern": "酵素と発酵香を維持", "share": 0.45},
+    {"label": "わかめ・豆腐・野菜たっぷり", "modern": "カリウムで塩分排出", "share": 0.36}
+  ],
+  "note": "発酵食品栄養学・日本食品標準成分表に基づく調理目安"
+}

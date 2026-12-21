@@ -2091,7 +2091,12 @@ def local_file_problems(data, path):
         if not rel.startswith("stories/media/"):
             problems.append(f'search {idx}: local file search must point under stories/media/, got {rel!r}')
         elif not (repo_root / rel).is_file():
-            problems.append(f'search {idx}: missing local media file {rel!r} (commit the file under stories/media/ first, or keep "stage": "script" while waiting for illustrations)')
+            mp4_source_ready = rel.lower().endswith(".mp4") and any(
+                (repo_root / rel).with_suffix(ext).is_file()
+                for ext in (".zu.txt", ".jpg", ".jpeg", ".png", ".webp")
+            )
+            if not mp4_source_ready:
+                problems.append(f'search {idx}: missing local media file {rel!r} (commit the file under stories/media/ first, or keep "stage": "script" while waiting for illustrations)')
     return problems
 
 

@@ -314,7 +314,14 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
     prev_base = _ACTIVE_BASE_URL
     use_aivis = is_aivis_choice(speaker_choice)
     if use_aivis:
-        _ACTIVE_BASE_URL = os.environ.get("AIVIS_URL") or AIVIS
+        aivis_base = os.environ.get("AIVIS_URL") or AIVIS
+        try:
+            with urlopen(Request(aivis_base + "/version"), timeout=2.5):
+                _ACTIVE_BASE_URL = aivis_base
+        except Exception:
+            print(f"warning: AivisSpeech unavailable at {aivis_base}; falling back to VOICEVOX", flush=True)
+            use_aivis = False
+            _ACTIVE_BASE_URL = os.environ.get("VOICEVOX_URL") or VOICEVOX
     ids = {}
     speakers_list = None
 
