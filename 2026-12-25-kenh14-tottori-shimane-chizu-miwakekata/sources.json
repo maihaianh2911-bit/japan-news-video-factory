@@ -1,0 +1,266 @@
+{
+  "demo": false,
+  "duration_seconds": 76.52,
+  "release": {
+    "url": "",
+    "published": "2026-12-25",
+    "publisher": "国土地理院 地図データ・鳥取県公文書館『鳥取県再置史料』",
+    "title": "日本人が地図で一番場所を迷う「鳥取県」と「島根県」…一生間違えなくなる決定的な見分け方と境界の謎"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Uradome_Coast_Sengan-Matsushima.JPG",
+      "title": "Uradome Coast Sengan-Matsushima.JPG",
+      "creator": "Hashi photo",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tottori-Sakyu_Tottori_Japan.JPG",
+      "title": "Tottori-Sakyu Tottori Japan.JPG",
+      "creator": "Hashi photo",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Daisen_2016-03-21_(25887648161).jpg",
+      "title": "Daisen 2016-03-21 (25887648161).jpg",
+      "creator": "mstk east",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Izumo-Taisha_Haiden.jpg",
+      "title": "Izumo-Taisha Haiden.jpg",
+      "creator": "MaedaAkihiko",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Matsue_castle01bs4592.jpg",
+      "title": "Matsue castle01bs4592.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E3%81%8B%E3%82%89%E8%A6%8B%E3%82%8B%E7%9F%A5%E5%A4%AB%E8%B5%A4%E5%A3%81.jpg",
+      "title": "海から見る知夫赤壁.jpg",
+      "creator": "KoheiU",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shimane-Prefectural-Government-Office-Circa-1920.png",
+      "title": "Shimane-Prefectural-Government-Office-Circa-1920.png",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Lake-Shinji_Yomegashima_sunset.jpg",
+      "title": "Lake-Shinji Yomegashima sunset.jpg",
+      "creator": "MaedaAkihiko",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "日本人が一番迷う2つの県",
+      "headline": "",
+      "lines": [
+        "全国アンケートで日本人が一番場所を迷う2つの県、鳥取県と島根県。実は1つの法則だけで一生間違えなくなります。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ぜんこくアンケートでにほんじんがいちばんばしょをまようふたつのけん、とっとりけんとしまねけん。じつはひとつのほうそくだけでいっしょうまちがえなくなります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "右側（関西側）＝鳥取県",
+      "headline": "関西の兵庫県と接する右側が最小人口の「鳥取県」",
+      "lines": [
+        "まず地図を見て、関西の兵庫県とピタッと隣り合っている「右側」が、日本で一番人口の少ない約53万人の鳥取県です。"
+      ],
+      "visual": "photo",
+      "value": "右側（兵庫の隣）＝鳥取県",
+      "evidence": "",
+      "say": [
+        "まずちずをみて、かんさいのひょうごけんとピタッととなりあっているみぎがわが、にほんでいちばんじんこうのすくないやくごじゅうさんまんにんのとっとりけんです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Uradome_Coast_Sengan-Matsushima.JPG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Uradome_Coast_Sengan-Matsushima.JPG"
+      ]
+    },
+    {
+      "label": "「鳥」＝砂丘の上を飛ぶ鳥取砂丘",
+      "headline": "ひらがなの「と・り」の順でも覚えられる砂丘と大山の県",
+      "lines": [
+        "漢字の「鳥」が飛ぶ広大な鳥取砂丘と中国地方の最高峰・大山があり、五十音順でも右から「と・し」ではなく「し・と」、つまり左が「し」の島根、右が「と」の鳥取と並んでいます。"
+      ],
+      "visual": "photo",
+      "value": "鳥＝鳥取砂丘と名峰・大山",
+      "evidence": "",
+      "say": [
+        "かんじのとりがとぶこうだいなとっとりさきゅうとちゅうごくちほうのさいこうほう・だいせんがあり、ごじゅうおんじゅんでもひだりがしのしまね、みぎがとのとっとりとならんでいます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Tottori-Sakyu_Tottori_Japan.JPG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Tottori-Sakyu_Tottori_Japan.JPG",
+        "https://commons.wikimedia.org/wiki/File:Daisen_2016-03-21_(25887648161).jpg"
+      ]
+    },
+    {
+      "label": "左側（山口側）＝細長い島根県",
+      "headline": "山口県まで東西230km細長く伸びる左側が「島根県」",
+      "lines": [
+        "一方、山口県まで東西230キロも細長く伸びる「左側」が、全国の神様が集まる出雲大社や国宝・松江城を擁する島根県です。"
+      ],
+      "visual": "photo",
+      "value": "左側（山口の隣）＝島根県",
+      "evidence": "",
+      "say": [
+        "いっぽう、やまぐちけんまでとうざいにひゃくさんじゅっキロもほそながくのびるひだりがわが、ぜんこくのかみさまがあつまるいずもたいしゃやこくほう・まつえじょうをようするしまねけんです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Izumo-Taisha_Haiden.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Izumo-Taisha_Haiden.jpg",
+        "https://commons.wikimedia.org/wiki/File:Matsue_castle01bs4592.jpg"
+      ]
+    },
+    {
+      "label": "「島」＝日本海に浮かぶ隠岐諸島",
+      "headline": "島根半島の沖合に隠岐の「島」を抱えるから島根県",
+      "lines": [
+        "日本海の沖合に浮かぶ隠岐諸島の「島」と島根半島を抱えているから「島根県」と覚えると、もう二度と迷いません。"
+      ],
+      "visual": "photo",
+      "value": "「島」の字＝隠岐諸島と半島",
+      "evidence": "",
+      "say": [
+        "にほんかいのおきあいにうかぶおきしょとうのしまとしまねはんとうをかかえているからしまねけんと覚えると、もうにどとまよいません。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E3%81%8B%E3%82%89%E8%A6%8B%E3%82%8B%E7%9F%A5%E5%A4%AB%E8%B5%A4%E5%A3%81.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E3%81%8B%E3%82%89%E8%A6%8B%E3%82%8B%E7%9F%A5%E5%A4%AB%E8%B5%A4%E5%A3%81.jpg"
+      ]
+    },
+    {
+      "label": "明治時代に5年間だけ1つの県だった",
+      "headline": "実は明治時代に「鳥取県が島根県へ吸収合併」されていた！",
+      "lines": [
+        "実は明治9年、政府の命令で鳥取県は一度島根県に丸ごと合併され、5年間だけ地図から消えた歴史があります。",
+        "当時の地図を広げると、兵庫県のすぐ隣から山口県の隣までがすべて1つの巨大な「島根県」として塗られていました。"
+      ],
+      "visual": "photo",
+      "value": "明治9年：5年間だけ合併",
+      "evidence": "",
+      "say": [
+        "じつはめいじきゅうねん、せいふのめいれいでとっとりけんはいちどしまねけんにまるごとがっぺいされ、ごねんかんだけちずからきえたれきしがあります。",
+        "とうじのちずをひろげると、ひょうごけんのすぐとなりからやまぐちけんのとなりまでが、すべてひとつのきょだいなしまねけんとしてぬられていました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Shimane-Prefectural-Government-Office-Circa-1920.png",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Shimane-Prefectural-Government-Office-Circa-1920.png"
+      ]
+    },
+    {
+      "label": "東西が遠すぎて再び県境が復活",
+      "headline": "県庁の松江まで遠すぎて明治14年に現在の県境が復活",
+      "lines": [
+        "しかし東西があまりに長すぎて県庁の松江へ行くだけで何日もかかり、人々の猛運動によって明治14年に今の県境へ再び分かれたのです。",
+        "「兵庫の隣、右が砂丘の鳥取・左が出雲と島の島根」。これでもう地図クイズで迷うことはありません。",
+        "日本海に沿って並ぶ山陰の2つの県は、同じに見えて実は歴史も言葉もまったく違う個性を今も誇り高く守り続けています。"
+      ],
+      "visual": "photo",
+      "value": "移動4日超で再分離",
+      "evidence": "",
+      "say": [
+        "しかしとうざいがあまりにながすぎてけんちょうのまつえへいくだけでなんにちもかかり、ひとびとのもううんどうによってめいじじゅうよねんにいまのけんざかいへふたたびわかれたのです。",
+        "ひょうごのとなり、みぎがさきゅうのとっとり、ひだりがいずもとしまのしまね。これでもうちずクイズでまようことはありません。",
+        "にほんかいにそってならぶさんいんのふたつのけんは、おなじにみえてじつはれきしもことばもまったくちがうこせいをいまもほこりたかくまもりつづけています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Lake-Shinji_Yomegashima_sunset.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Lake-Shinji_Yomegashima_sunset.jpg"
+      ]
+    }
+  ]
+}
