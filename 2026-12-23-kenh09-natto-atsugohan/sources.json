@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 65.16,
+  "duration_seconds": 67.54,
   "release": {
     "url": "",
     "published": "2026-12-23",
@@ -9,124 +9,145 @@
   },
   "photos": [
     {
-      "page": "local:vfx:k09_01_steam_natto_hot_rice.mp4",
-      "title": "k09_01_steam_natto_hot_rice.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh09-natto-atsugohan/real_k09_natto_gohan.mp4",
+      "title": "real_k09_natto_gohan.mp4",
+      "creator": "Natto-kake gohan4.jpg (ノボホショコロトソ / CC BY-SA 4.0)",
+      "license": "オリジナル図解",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Selfmade_Natto.jpg",
-      "title": "Selfmade Natto.jpg",
-      "creator": "Carstor",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Natto_boxed.jpg",
+      "title": "Natto boxed.jpg",
+      "creator": "Gleam at Japanese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k09_02_steam_rice_cooker.mp4",
-      "title": "k09_02_steam_rice_cooker.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:k09_03_kotoba_cooling_rice.mp4",
-      "title": "k09_03_kotoba_cooling_rice.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:k09_04_kotoba_raw_egg_natto.mp4",
-      "title": "k09_04_kotoba_raw_egg_natto.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:k09_05_steam_yolk_miso.mp4",
-      "title": "k09_05_steam_yolk_miso.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:Miso_Soup_001.jpg",
-      "title": "Miso Soup 001.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Meshi_001.jpg",
+      "title": "Meshi 001.jpg",
       "creator": "Ocdp",
       "license": "CC0",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k09_06_kotoba_stir_natto.mp4",
-      "title": "k09_06_kotoba_stir_natto.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh09-natto-atsugohan/zu_k09_temp_chart.mp4",
+      "title": "zu_k09_temp_chart.mp4",
+      "creator": "日本納豆協同組合連合会・ナットウキナーゼ熱安定性データを基にコードで描画",
+      "license": "オリジナル図解",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k09_07_kotoba_pour_tare.mp4",
-      "title": "k09_07_kotoba_pour_tare.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh09-natto-atsugohan/real_k09_steaming_rice.mp4",
+      "title": "real_k09_steaming_rice.mp4",
+      "creator": "Bap (cooked rice) 2.jpg (plusstory1 / CC BY 4.0)",
+      "license": "オリジナル図解",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Natto_mixed_by_Kinchan1.jpg",
-      "title": "Natto mixed by Kinchan1.jpg",
-      "creator": "Kinchan1",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:k09_08_steam_breakfast_set.mp4",
-      "title": "k09_08_steam_breakfast_set.mp4",
-      "creator": "Cinema v3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Meshi_002.jpg",
+      "title": "Meshi 002.jpg",
+      "creator": "Ocdp",
       "license": "CC0",
-      "license_url": "",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Tamagokake-gohan.JPG",
-      "title": "Tamagokake-gohan.JPG",
-      "creator": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Hikiwari_natto.jpg",
+      "title": "Hikiwari natto.jpg",
+      "creator": "Muyo",
       "license": "CC BY-SA 3.0",
-      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Separating_egg_with_water_bottle.webm",
+      "title": "Separating egg with water bottle.webm",
+      "creator": "Val",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Raw_egg.jpg",
+      "title": "Raw egg.jpg",
+      "creator": "by jefras a.k.a Joăo Estęvăo A. de Freitas. \"There are no usage restrictions for this photo.\"",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Yolk.jpg",
+      "title": "Yolk.jpg",
+      "creator": "Wikimedia Commons",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh09-natto-atsugohan/real_k09_hot_miso.mp4",
+      "title": "real_k09_hot_miso.mp4",
+      "creator": "Miso Soup 001.jpg (Ocdp / CC0)",
+      "license": "オリジナル図解",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh09-natto-atsugohan/real_k09_sticky_natto.mp4",
+      "title": "real_k09_sticky_natto.mp4",
+      "creator": "Selfmade Natto.jpg (Carstor / CC BY 3.0)",
+      "license": "オリジナル図解",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Separating_egg_with_water_bottle.webm",
+      "title": "Separating egg with water bottle.webm",
+      "creator": "Val",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh09-natto-atsugohan/zu_k09_3rules.mp4",
+      "title": "zu_k09_3rules.mp4",
+      "creator": "食品栄養学・ビオチン吸収とアミノ酸変化データを基にコードで描画",
+      "license": "オリジナル図解",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Miso_soup_at_a_sushi_restaurant.jpg",
+      "title": "Miso soup at a sushi restaurant.jpg",
+      "creator": "stu_spivack",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
       "edits": "Cropped and animated for the vertical frame"
     }
   ],
   "voice_credit": "VOICEVOX:青山龍星",
   "music": {
-    "title": "fluffing-a-duck",
-    "page": "local:music:1",
-    "creator": "Local",
-    "license": "CC0"
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/bach-prelude-c-warm.mp3",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": "CC BY / Public Domain"
   },
   "scenes": [
     {
-      "label": "熱々ご飯の落とし穴",
-      "headline": "熱々ご飯で栄養が消える！？\n納豆の酵素は「熱」に弱い",
+      "label": "導入",
+      "headline": "納豆のサラサラ酵素は「熱」に弱い",
       "lines": [
-        "炊きたての熱々ご飯に「納豆」をすぐのせると、一番大事な栄養が消えてしまいます。",
+        "炊きたての熱々ご飯に「納豆」をすぐのせると、大事な酵素が消えてしまいます。",
         "血液をサラサラにする酵素「ナットウキナーゼ」は、実は熱にとても弱い成分です。"
       ],
       "visual": "photo",
-      "value": "",
-      "evidence": "ナットウキナーゼは50度超で低下・70度以上でほぼ失活｜炊きたてご飯は約80度",
-      "say": [
-        "たきたてのあつあつご飯に「なっとう」をすぐのせると、いちばん大事な栄養が消えてしまいます。",
-        "血液をサラサラにする酵素「ナットウキナーゼ」は、実は熱にとても弱い成分です。"
-      ],
+      "value": "熱々ご飯で酵素が減少",
+      "evidence": "ナットウキナーゼは熱に弱く、高温のご飯にのせると活性が落ちる",
+      "say": [],
       "cut": "",
       "why": "",
       "era": "",
@@ -137,27 +158,26 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:k09_01_steam_natto_hot_rice.mp4",
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh09-natto-atsugohan/real_k09_natto_gohan.mp4",
       "image_urls": [
-        "local:vfx:k09_01_steam_natto_hot_rice.mp4",
-        "https://commons.wikimedia.org/wiki/File:Selfmade_Natto.jpg"
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh09-natto-atsugohan/real_k09_natto_gohan.mp4",
+        "https://commons.wikimedia.org/wiki/File:Natto_boxed.jpg",
+        "https://commons.wikimedia.org/wiki/File:Meshi_001.jpg"
       ]
     },
     {
-      "label": "70度で壊れる酵素",
-      "headline": "炊きたてご飯は約80度\n少し冷ましてからのせるのが正解",
+      "label": "70度の壁",
+      "headline": "炊きたてご飯は約80度・少し冷ます",
       "lines": [
         "50度を超えると働きが落ち始め、70度以上になるとほぼ壊れてしまいます。",
-        "ところが炊きたてのご飯はおよそ80度。のせた瞬間に大事な酵素が失われてしまうのです。"
+        "ところが炊きたてのご飯はおよそ80度。すぐのせると大事な酵素がもったいないのです。",
+        "ご飯を少し冷ますか、納豆を別皿のまま食べるだけで酵素をしっかり守れます。"
       ],
       "visual": "photo",
-      "value": "70度以上で失活",
-      "evidence": "ご飯を少し冷ますか別皿で食べるだけでナットウキナーゼを守る",
-      "say": [
-        "ごじゅうどを超えると働きが落ち始め、ななじゅうど以上になるとほぼ壊れてしまいます。",
-        "ところが炊きたてのご飯はおよそ80度。のせた瞬間に大事な酵素が失われてしまうのです。"
-      ],
-      "cut": "",
+      "value": "70度以上でほぼ失活",
+      "evidence": "50度超で働きが低下し70度以上でほぼ失活",
+      "say": [],
+      "cut": "hard",
       "why": "",
       "era": "",
       "quotes": [],
@@ -165,25 +185,27 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:k09_02_steam_rice_cooker.mp4",
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh09-natto-atsugohan/zu_k09_temp_chart.mp4",
       "image_urls": [
-        "local:vfx:k09_02_steam_rice_cooker.mp4",
-        "local:vfx:k09_03_kotoba_cooling_rice.mp4"
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh09-natto-atsugohan/zu_k09_temp_chart.mp4",
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh09-natto-atsugohan/real_k09_steaming_rice.mp4",
+        "https://commons.wikimedia.org/wiki/File:Meshi_002.jpg",
+        "https://commons.wikimedia.org/wiki/File:Hikiwari_natto.jpg"
       ]
     },
     {
-      "label": "生卵の白身とビオチン",
-      "headline": "生の白身はビオチン吸収を阻害\n白身は温かいお味噌汁へ",
+      "label": "生卵の罠",
+      "headline": "生の白身はビオチン吸収を邪魔する",
       "lines": [
         "さらにもう一つ、納豆に「生卵を丸ごと」割り入れる食べ方にも落とし穴があります。",
-        "生の白身に含まれる成分が、肌や髪を守る納豆の「ビオチン」と結びついて吸収を邪魔します。",
-        "生卵を合わせるなら「黄身だけ」をのせ、白身はお味噌汁へ入れるのが一番無駄のない食べ方です。"
+        "生の白身に含まれる成分が、肌や髪を守る納豆の「ビオチン」と結びついて吸収を妨げます。",
+        "生卵をのせるなら「黄身だけ」にして、白身は熱いお味噌汁へ入れるのが一番無駄がありません。"
       ],
       "visual": "photo",
-      "value": "卵は「黄身だけ」",
-      "evidence": "生卵白のアビジンが納豆のビオチンと結合｜加熱した味噌汁に入れれば無駄なし",
+      "value": "生卵は「黄身だけ」",
+      "evidence": "生卵白のアビジンがビオチン吸収を妨げる",
       "say": [],
-      "cut": "",
+      "cut": "fade",
       "why": "",
       "era": "",
       "quotes": [],
@@ -191,30 +213,27 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:k09_04_kotoba_raw_egg_natto.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Separating_egg_with_water_bottle.webm",
       "image_urls": [
-        "local:vfx:k09_04_kotoba_raw_egg_natto.mp4",
-        "local:vfx:k09_05_steam_yolk_miso.mp4",
-        "https://commons.wikimedia.org/wiki/File:Miso_Soup_001.jpg"
+        "https://commons.wikimedia.org/wiki/File:Separating_egg_with_water_bottle.webm",
+        "https://commons.wikimedia.org/wiki/File:Raw_egg.jpg",
+        "https://commons.wikimedia.org/wiki/File:Yolk.jpg",
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh09-natto-atsugohan/real_k09_hot_miso.mp4"
       ]
     },
     {
-      "label": "タレは混ぜたあと",
-      "headline": "タレより先に20回混ぜて旨味倍増\n室温に10分置けば発酵も進む",
+      "label": "混ぜる順番",
+      "headline": "先に粘りを出し室温10分で発酵促進",
       "lines": [
-        "またタレを入れる順番も、先にタレを入れるより「先に20回ほど混ぜてから」が正解。",
-        "先に空気を含ませて粘りを出すことで、旨味成分のアミノ酸がぐっと増えることが分かっています。",
-        "さらに冷蔵庫から出してすぐより、室温に10分ほど置くと発酵が進んで栄養価が高まります。"
+        "またタレを入れる順番も、最初からかけるより「先に20回ほど混ぜてから」が正解です。",
+        "先に空気を含ませて強い粘りを出すことで、旨味成分がぐっと引き出されます。",
+        "冷蔵庫から出して室温に10分ほど置いておくと、納豆菌の発酵が進んでさらに栄養価が高まります。"
       ],
       "visual": "photo",
-      "value": "先に20回混ぜる",
-      "evidence": "先に空気を含ませて粘りを出すとアミノ酸が増加｜タレは仕上げに入れる",
-      "say": [
-        "またタレを入れる順番も、先にタレを入れるより「先に20回ほど混ぜてから」が正解。",
-        "先に空気を含ませてねばりを出すことで、うまみせいぶんのアミノ酸がぐっと増えることが分かっています。",
-        "さらに冷蔵庫から出してすぐより、室温に10分ほど置くと発酵が進んで栄養価が高まります。"
-      ],
-      "cut": "",
+      "value": "タレの前に20回混ぜる",
+      "evidence": "先に空気を含ませて混ぜると旨味成分が増加",
+      "say": [],
+      "cut": "hard",
       "why": "",
       "era": "",
       "quotes": [],
@@ -222,25 +241,24 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:k09_06_kotoba_stir_natto.mp4",
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh09-natto-atsugohan/real_k09_sticky_natto.mp4",
       "image_urls": [
-        "local:vfx:k09_06_kotoba_stir_natto.mp4",
-        "local:vfx:k09_07_kotoba_pour_tare.mp4",
-        "https://commons.wikimedia.org/wiki/File:Natto_mixed_by_Kinchan1.jpg"
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh09-natto-atsugohan/real_k09_sticky_natto.mp4",
+        "https://commons.wikimedia.org/wiki/File:Separating_egg_with_water_bottle.webm"
       ]
     },
     {
-      "label": "明日の朝からの3鉄則",
-      "headline": "少し冷ます・先に混ぜる・黄身だけ\n同じ1パックで栄養と旨味が激変",
+      "label": "黄金ルール",
+      "headline": "少し冷ます・先に混ぜる・黄身だけ",
       "lines": [
-        "ご飯を少し冷まして、先に混ぜて、卵は黄身だけ。",
-        "同じ1パック数十円の納豆でも、明日の朝から体に入る栄養と美味しさがまるで変わります。"
+        "ご飯を少し冷まして、タレの前に混ぜて、生卵は黄身だけ。",
+        "同じ1パック数十円の納豆でも、明日の朝から体に入る栄養と美味しさが大きく変わります。"
       ],
       "visual": "photo",
-      "value": "納豆の黄金ルール",
-      "evidence": "①ご飯を少し冷ます ②タレ前に20回混ぜる ③生卵は黄身だけ（白身は味噌汁へ）",
+      "value": "納豆の黄金3ルール",
+      "evidence": "①ご飯を少し冷ます ②タレ前に20回混ぜる ③生卵は黄身だけ",
       "say": [],
-      "cut": "",
+      "cut": "fade",
       "why": "",
       "era": "",
       "quotes": [],
@@ -248,10 +266,10 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:k09_08_steam_breakfast_set.mp4",
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh09-natto-atsugohan/zu_k09_3rules.mp4",
       "image_urls": [
-        "local:vfx:k09_08_steam_breakfast_set.mp4",
-        "https://commons.wikimedia.org/wiki/File:Tamagokake-gohan.JPG"
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh09-natto-atsugohan/zu_k09_3rules.mp4",
+        "https://commons.wikimedia.org/wiki/File:Miso_soup_at_a_sushi_restaurant.jpg"
       ]
     }
   ]

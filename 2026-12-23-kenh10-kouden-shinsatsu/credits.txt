@@ -1,17 +1,22 @@
 写真 / Ảnh
-- k10_01_crisp_bill_koden.jpg — Cinema v3.0, CC0 — local:img:k10_01_crisp_bill_koden.jpg
-- k10_02_wedding_vs_funeral.jpg — Cinema v3.0, CC0 — local:img:k10_02_wedding_vs_funeral.jpg
+- Togetsukyo - kyoto - March 16 2020.webm — Nesnad, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Togetsukyo_-_kyoto_-_March_16_2020.webm
+- JapaneseFuneralEnvelope.jpg — Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:JapaneseFuneralEnvelope.jpg
 - Shugibukuro-example-japan-feb9-2018.jpg — Nesnad, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Shugibukuro-example-japan-feb9-2018.jpg
 - Series F 10000 yen front.jpg — RegoParkRen, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Series_F_10000_yen_front.jpg
-- k10_03_folding_single_crease.jpg — Cinema v3.0, CC0 — local:img:k10_03_folding_single_crease.jpg
-- k10_04_unfolding_creased_bill.jpg — Cinema v3.0, CC0 — local:img:k10_04_unfolding_creased_bill.jpg
-- Series F 10000 yen back.jpg — RegoParkRen, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Series_F_10000_yen_back.jpg
-- k10_05_portrait_facedown.jpg — Cinema v3.0, CC0 — local:img:k10_05_portrait_facedown.jpg
-- JapaneseFuneralEnvelope.jpg — Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:JapaneseFuneralEnvelope.jpg
-- The altar of the Japanese Buddhism-style funeral,saidan,japan.jpg — katorisi, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:The_altar_of_the_Japanese_Buddhism-style_funeral,saidan,japan.jpg
-- k10_06_fukusa_wrap.jpg — Cinema v3.0, CC0 — local:img:k10_06_fukusa_wrap.jpg
+- zu_k10_single_crease.mp4 — 冠婚葬祭互助会・葬儀マナー資料を基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh10-kouden-shinsatsu/zu_k10_single_crease.mp4
+- Series D 10K Yen Bank of Japan note - front.jpg — Eclipse2009, Public domain — https://commons.wikimedia.org/wiki/File:Series_D_10K_Yen_Bank_of_Japan_note_-_front.jpg
+- 027 Lighting And Blowing Of A Candle (Slow Motion) Video By Giles Laurent.webm — Giles Laurent, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:027_Lighting_And_Blowing_Of_A_Candle_(Slow_Motion)_Video_By_Giles_Laurent.webm
+- Senko.JPG — Wikimedia Commons, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:Senko.JPG
+- zu_k10_bill_orientation.mp4 — 全日本冠婚葬祭互助協会・香典袋の入れ方作法を基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh10-kouden-shinsatsu/zu_k10_bill_orientation.mp4
+- Series D 10K Yen Bank of Japan note - back.jpg — Eclipse2009, Public domain — https://commons.wikimedia.org/wiki/File:Series_D_10K_Yen_Bank_of_Japan_note_-_back.jpg
+- 027 Lighting And Blowing Of A Candle (Slow Motion) Video By Giles Laurent.webm — Giles Laurent, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:027_Lighting_And_Blowing_Of_A_Candle_(Slow_Motion)_Video_By_Giles_Laurent.webm
+- Hearse of Japan 01.jpg — Corpse Reviver, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:Hearse_of_Japan_01.jpg
+- zu_k10_bill_counts.mp4 — 日本の弔事マナー・香典枚数と袱紗作法を基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh10-kouden-shinsatsu/zu_k10_bill_counts.mp4
+- Togetsukyo - kyoto - March 16 2020.webm — Nesnad, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Togetsukyo_-_kyoto_-_March_16_2020.webm
+- Fukusa bon chouji.JPG — 自分で撮った, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Fukusa_bon_chouji.JPG
+- Fukusa (AM 17885-1).jpg — Wikimedia Commons, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Fukusa_(AM_17885-1).jpg
 
 音楽 / Nhạc nền
-- owner-flute-1-long — Local, CC0 — local:music:1
+- owner-flute-1-long.mp3 — 提供音源, CC BY / Public Domain — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/owner-flute-1-long.mp3
 
 VOICEVOX:青山龍星

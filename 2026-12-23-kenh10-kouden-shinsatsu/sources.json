@@ -1,27 +1,27 @@
 {
   "demo": false,
-  "duration_seconds": 62.38,
+  "duration_seconds": 65.23,
   "release": {
     "url": "",
     "published": "2026-12-23",
     "publisher": "",
-    "title": "お葬式の香典に「折り目のない新札」がタブーな本当の理由…お札の“顔の向き”に込められた日本人の心"
+    "title": "お葬式の香典に「折り目のない新札」がタブーな本当の理由…紙幣の“顔の向き”に込められた日本人の心"
   },
   "photos": [
     {
-      "page": "local:img:k10_01_crisp_bill_koden.jpg",
-      "title": "k10_01_crisp_bill_koden.jpg",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Togetsukyo_-_kyoto_-_March_16_2020.webm",
+      "title": "Togetsukyo - kyoto - March 16 2020.webm",
+      "creator": "Nesnad",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:img:k10_02_wedding_vs_funeral.jpg",
-      "title": "k10_02_wedding_vs_funeral.jpg",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:JapaneseFuneralEnvelope.jpg",
+      "title": "JapaneseFuneralEnvelope.jpg",
+      "creator": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -41,83 +41,123 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:img:k10_03_folding_single_crease.jpg",
-      "title": "k10_03_folding_single_crease.jpg",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh10-kouden-shinsatsu/zu_k10_single_crease.mp4",
+      "title": "zu_k10_single_crease.mp4",
+      "creator": "冠婚葬祭互助会・葬儀マナー資料を基にコードで描画",
+      "license": "オリジナル図解",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:img:k10_04_unfolding_creased_bill.jpg",
-      "title": "k10_04_unfolding_creased_bill.jpg",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Series_D_10K_Yen_Bank_of_Japan_note_-_front.jpg",
+      "title": "Series D 10K Yen Bank of Japan note - front.jpg",
+      "creator": "Eclipse2009",
+      "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Series_F_10000_yen_back.jpg",
-      "title": "Series F 10000 yen back.jpg",
-      "creator": "RegoParkRen",
+      "page": "https://commons.wikimedia.org/wiki/File:027_Lighting_And_Blowing_Of_A_Candle_(Slow_Motion)_Video_By_Giles_Laurent.webm",
+      "title": "027 Lighting And Blowing Of A Candle (Slow Motion) Video By Giles Laurent.webm",
+      "creator": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Senko.JPG",
+      "title": "Senko.JPG",
+      "creator": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh10-kouden-shinsatsu/zu_k10_bill_orientation.mp4",
+      "title": "zu_k10_bill_orientation.mp4",
+      "creator": "全日本冠婚葬祭互助協会・香典袋の入れ方作法を基にコードで描画",
+      "license": "オリジナル図解",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Series_D_10K_Yen_Bank_of_Japan_note_-_back.jpg",
+      "title": "Series D 10K Yen Bank of Japan note - back.jpg",
+      "creator": "Eclipse2009",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:027_Lighting_And_Blowing_Of_A_Candle_(Slow_Motion)_Video_By_Giles_Laurent.webm",
+      "title": "027 Lighting And Blowing Of A Candle (Slow Motion) Video By Giles Laurent.webm",
+      "creator": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hearse_of_Japan_01.jpg",
+      "title": "Hearse of Japan 01.jpg",
+      "creator": "Corpse Reviver",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh10-kouden-shinsatsu/zu_k10_bill_counts.mp4",
+      "title": "zu_k10_bill_counts.mp4",
+      "creator": "日本の弔事マナー・香典枚数と袱紗作法を基にコードで描画",
+      "license": "オリジナル図解",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Togetsukyo_-_kyoto_-_March_16_2020.webm",
+      "title": "Togetsukyo - kyoto - March 16 2020.webm",
+      "creator": "Nesnad",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:img:k10_05_portrait_facedown.jpg",
-      "title": "k10_05_portrait_facedown.jpg",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:JapaneseFuneralEnvelope.jpg",
-      "title": "JapaneseFuneralEnvelope.jpg",
-      "creator": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Fukusa_bon_chouji.JPG",
+      "title": "Fukusa bon chouji.JPG",
+      "creator": "自分で撮った",
       "license": "CC BY-SA 3.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:The_altar_of_the_Japanese_Buddhism-style_funeral,saidan,japan.jpg",
-      "title": "The altar of the Japanese Buddhism-style funeral,saidan,japan.jpg",
-      "creator": "katorisi",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:img:k10_06_fukusa_wrap.jpg",
-      "title": "k10_06_fukusa_wrap.jpg",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Fukusa_(AM_17885-1).jpg",
+      "title": "Fukusa (AM 17885-1).jpg",
+      "creator": "Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
       "edits": "Cropped and animated for the vertical frame"
     }
   ],
   "voice_credit": "VOICEVOX:青山龍星",
   "music": {
-    "title": "owner-flute-1-long",
-    "page": "local:music:1",
-    "creator": "Local",
-    "license": "CC0"
+    "title": "owner-flute-1-long.mp3",
+    "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/owner-flute-1-long.mp3",
+    "creator": "提供音源",
+    "license": "CC BY / Public Domain"
   },
   "scenes": [
     {
-      "label": "香典と新札のタブー",
-      "headline": "香典に「新札」がタブーな理由\n結婚祝いとは正反対のマナー",
+      "label": "導入",
+      "headline": "結婚祝いとは正反対になる弔事の作法",
       "lines": [
-        "お葬式の香典に、折り目のない「新札」をそのまま包むのは重いマナー違反とされています。",
+        "お葬式の香典に、折り目のない「新札」をそのまま包むのはマナー違反です。",
         "結婚祝いなら新札が礼儀なのに、なぜお悔やみの場では失礼にあたるのでしょうか。",
         "折り目のない新札は、「不幸が起きるのを前もって準備していた」という意味になるからです。"
       ],
       "visual": "photo",
-      "value": "",
-      "evidence": "折り目のない新札＝「不幸を前もって準備していた」という意味になるため避ける",
+      "value": "香典に「新札」はNG",
+      "evidence": "折り目のない新札は「不幸を前もって準備していた」意味になるため避ける",
       "say": [
-        "おそうしきのこうでんに、折り目のない「しんさつ」をそのまま包むのは重いマナー違反とされています。",
+        "おそうしきのこうでんに、おりめのないしんさつをそのままつつむのはまなーいはんです。",
         "結婚祝いなら新札が礼儀なのに、なぜお悔やみの場では失礼にあたるのでしょうか。",
         "折り目のない新札は、「不幸が起きるのを前もって準備していた」という意味になるからです。"
       ],
@@ -131,30 +171,31 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:img:k10_01_crisp_bill_koden.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Togetsukyo_-_kyoto_-_March_16_2020.webm",
       "image_urls": [
-        "local:img:k10_01_crisp_bill_koden.jpg",
-        "local:img:k10_02_wedding_vs_funeral.jpg",
-        "https://commons.wikimedia.org/wiki/File:Shugibukuro-example-japan-feb9-2018.jpg"
+        "https://commons.wikimedia.org/wiki/File:Togetsukyo_-_kyoto_-_March_16_2020.webm",
+        "https://commons.wikimedia.org/wiki/File:JapaneseFuneralEnvelope.jpg",
+        "https://commons.wikimedia.org/wiki/File:Shugibukuro-example-japan-feb9-2018.jpg",
+        "https://commons.wikimedia.org/wiki/File:Series_F_10000_yen_front.jpg"
       ]
     },
     {
-      "label": "たった一本の折り目",
-      "headline": "古すぎるシワ札も故人に失礼\n新札は「一度だけ折り目」をつける",
+      "label": "一本の折り目",
+      "headline": "シワ札もNG・新札は一度折って開く",
       "lines": [
-        "かといって、シワだらけで汚れた古いお札を入れるのも故人に対して失礼になります。",
+        "かといって、シワだらけで汚れた古い紙幣を入れるのも故人に対して失礼になります。",
         "手元に新札しかない時は、真ん中に「一度だけ」しっかり折り目をつけてから開いて包みます。",
         "たった一本の折り目が、「突然の知らせに慌てて駆けつけました」という弔いの証になるのです。"
       ],
       "visual": "photo",
-      "value": "真ん中に一度だけ折る",
-      "evidence": "一本の折り目＝「突然の訃報に慌てて駆けつけました」という弔いの気持ち",
+      "value": "中央に一度だけ折る",
+      "evidence": "一本の折り目が「突然の訃報に慌てて駆けつけました」という弔意の証",
       "say": [
-        "かといって、シワだらけで汚れた古いお札を入れるのもこじんに対して失礼になります。",
+        "かといって、しわだらけでよごれたふるいしへいをいれるのもこじんにたいしてしつれいになります。",
         "手元に新札しかない時は、真ん中に「一度だけ」しっかり折り目をつけてから開いて包みます。",
-        "たったいっぽんの折り目が、「突然の知らせに慌てて駆けつけました」というとむらいのあかしになるのです。"
+        "たった一本の折り目が、「突然の知らせに慌てて駆けつけました」という弔いの証になるのです。"
       ],
-      "cut": "",
+      "cut": "fade",
       "why": "",
       "era": "",
       "quotes": [],
@@ -162,30 +203,31 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Series_F_10000_yen_front.jpg",
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh10-kouden-shinsatsu/zu_k10_single_crease.mp4",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Series_F_10000_yen_front.jpg",
-        "local:img:k10_03_folding_single_crease.jpg",
-        "local:img:k10_04_unfolding_creased_bill.jpg"
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh10-kouden-shinsatsu/zu_k10_single_crease.mp4",
+        "https://commons.wikimedia.org/wiki/File:Series_D_10K_Yen_Bank_of_Japan_note_-_front.jpg",
+        "https://commons.wikimedia.org/wiki/File:027_Lighting_And_Blowing_Of_A_Candle_(Slow_Motion)_Video_By_Giles_Laurent.webm",
+        "https://commons.wikimedia.org/wiki/File:Senko.JPG"
       ]
     },
     {
-      "label": "肖像画は裏向き・下側",
-      "headline": "意外と間違えるお札の顔の向き\n「悲しみに顔を伏せる」弔いの心",
+      "label": "顔の向き",
+      "headline": "お祝いとは逆・悲しみに顔を伏せる心",
       "lines": [
-        "そして意外と見落とされがちなのが、袋に入れる「お札の向き」です。",
-        "お祝い事とは正反対で、香典袋のおもてに対して「肖像画が裏向きで下側」になるように納めます。",
-        "これには、お札に描かれた人物が、「悲しみに顔を伏せて悼む」という意味が込められています。"
+        "そして意外と間違えやすいのが、中袋へ入れる「紙幣の顔の向き」です。",
+        "ご祝儀とは正反対で、袋のおもてに対して「肖像画が裏向きで下側」になるように納めます。",
+        "これには描かれた人物が、「悲しみに顔を伏せて故人を悼む」という意味が込められています。"
       ],
       "visual": "photo",
       "value": "肖像は「裏向き・下側」",
-      "evidence": "香典袋のおもてに対して人物の顔が裏側・下向きになるよう中袋へ納める",
+      "evidence": "香典袋（中袋）のおもてに対して肖像画が裏側・下向きになるよう納める",
       "say": [
-        "そして意外と見落とされがちなのが、袋に入れる「お札の向き」です。",
-        "お祝い事とは正反対で、こうでんぶくろのおもてに対して「しょうぞうがが裏向きでした側」になるように納めます。",
-        "これには、お札に描かれた人物が、「悲しみに顔を伏せて悼む」という意味が込められています。"
+        "そして意外と間違えやすいのが、中袋へ入れる「紙幣の顔の向き」です。",
+        "ごしゅうぎとはせいはんたいで、ふくろのおもてにたいして、しょうぞうががうらむきでしたがわになるようにおさめます。",
+        "これには描かれた人物が、「悲しみに顔を伏せて故人を悼む」という意味が込められています。"
       ],
-      "cut": "",
+      "cut": "hard",
       "why": "",
       "era": "",
       "quotes": [],
@@ -193,27 +235,31 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Series_F_10000_yen_back.jpg",
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh10-kouden-shinsatsu/zu_k10_bill_orientation.mp4",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Series_F_10000_yen_back.jpg",
-        "local:img:k10_05_portrait_facedown.jpg"
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh10-kouden-shinsatsu/zu_k10_bill_orientation.mp4",
+        "https://commons.wikimedia.org/wiki/File:Series_D_10K_Yen_Bank_of_Japan_note_-_back.jpg",
+        "https://commons.wikimedia.org/wiki/File:027_Lighting_And_Blowing_Of_A_Candle_(Slow_Motion)_Video_By_Giles_Laurent.webm",
+        "https://commons.wikimedia.org/wiki/File:Hearse_of_Japan_01.jpg"
       ]
     },
     {
-      "label": "枚数の作法と遺族への心",
-      "headline": "「死・苦」や割り切れる枚数を避け\n遺族の痛みに寄り添う日本の作法",
+      "label": "枚数と袱紗",
+      "headline": "奇数の枚数を紫や紺の袱紗で持参する",
       "lines": [
-        "また枚数も、「死」や「苦」を連想させる4枚や9枚、割り切れる2枚は避けるのが古来の作法。",
-        "形式に見えて、その一つひとつに遺族の痛みを思いやる日本人の静かな心が息づいています。"
+        "また枚数も、「死」や「苦」を連想させる4枚や9枚、割り切れる2枚は避け、1枚や3枚の奇数にします。",
+        "持参する時も裸のままポケットへ入れず、紫や紺の落ち着いた「袱紗」に包むのが大人の礼儀です。",
+        "一見厳しい決まりに見えて、その一つひとつにご遺族の痛みを思いやる日本人の心が息づいています。"
       ],
       "visual": "photo",
-      "value": "4枚・9枚・2枚を避ける",
-      "evidence": "1枚・3枚などの奇数が基本｜紫などの落ち着いた袱紗（ふくさ）に包んで持参",
+      "value": "4枚・9枚・偶数を避ける",
+      "evidence": "1枚・3枚などの奇数が基本・紫や紺など寒色系の袱紗（ふくさ）に包む",
       "say": [
-        "またまいすうも、「し」や「く」を連想させるよんまいやきゅうまい、割り切れるにまいは避けるのが古来のさほう。",
-        "形式に見えて、その一つひとつにいぞくの痛みを思いやるにほんじんの静かな心が息づいています。"
+        "また枚数も、「死」や「苦」を連想させる4枚や9枚、割り切れる2枚は避け、1枚や3枚の奇数にします。",
+        "じさんするときもはだかのままぽけっとへいれず、むらさきやこんのおちついた、ふくさにつつむのがおとなのれいぎです。",
+        "一見厳しい決まりに見えて、その一つひとつにご遺族の痛みを思いやる日本人の心が息づいています。"
       ],
-      "cut": "",
+      "cut": "fade",
       "why": "",
       "era": "",
       "quotes": [],
@@ -221,11 +267,12 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:JapaneseFuneralEnvelope.jpg",
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh10-kouden-shinsatsu/zu_k10_bill_counts.mp4",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:JapaneseFuneralEnvelope.jpg",
-        "https://commons.wikimedia.org/wiki/File:The_altar_of_the_Japanese_Buddhism-style_funeral,saidan,japan.jpg",
-        "local:img:k10_06_fukusa_wrap.jpg"
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh10-kouden-shinsatsu/zu_k10_bill_counts.mp4",
+        "https://commons.wikimedia.org/wiki/File:Togetsukyo_-_kyoto_-_March_16_2020.webm",
+        "https://commons.wikimedia.org/wiki/File:Fukusa_bon_chouji.JPG",
+        "https://commons.wikimedia.org/wiki/File:Fukusa_(AM_17885-1).jpg"
       ]
     }
   ]
