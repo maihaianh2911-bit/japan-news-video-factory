@@ -1,8 +1,8 @@
 {
  "stage": "render",
  "outcome": "ok",
- "run_id": "cinema-v3-rtx3070ti",
- "run_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/releases/tag/cinema-v3-assets",
- "commit": "f23ff3a6daa0881c77ef4f4715b8e022487c37f8",
- "published_utc": "2026-12-19T23:42:02Z"
+ "run_id": "cinema-v3.1-deplastic-gtx1660s",
+ "run_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/tree/renders/2026-12-23-kenh14-kumano-koutai-kenzakai",
+ "commit": "955cd272711214305c668f79241c1ac58525b962",
+ "published_utc": "2026-12-21T05:57:47Z"
 }

@@ -1,18 +1,20 @@
 写真 / Ảnh
-- k13_01_otona_window_dusk.mp4 — Cinema v3.0, CC0 — local:vfx:k13_01_otona_window_dusk.mp4
-- k13_02_otona_train_home.mp4 — Cinema v3.0, CC0 — local:vfx:k13_02_otona_train_home.mp4
-- k13_03_otona_phone_table.mp4 — Cinema v3.0, CC0 — local:vfx:k13_03_otona_phone_table.mp4
-- k13_04_komorebi_autumn_tree.mp4 — Cinema v3.0, CC0 — local:vfx:k13_04_komorebi_autumn_tree.mp4
-- k13_05_otona_bookshop_cafe.mp4 — Cinema v3.0, CC0 — local:vfx:k13_05_otona_bookshop_cafe.mp4
-- k13_06_otona_izakaya_blur.mp4 — Cinema v3.0, CC0 — local:vfx:k13_06_otona_izakaya_blur.mp4
-- k13_07_otona_genkan_coat.mp4 — Cinema v3.0, CC0 — local:vfx:k13_07_otona_genkan_coat.mp4
-- k13_08_komorebi_riverbank.mp4 — Cinema v3.0, CC0 — local:vfx:k13_08_komorebi_riverbank.mp4
-- k13_09_otona_friends_bench.mp4 — Cinema v3.0, CC0 — local:vfx:k13_09_otona_friends_bench.mp4
-- k13_10_steam_green_tea.mp4 — Cinema v3.0, CC0 — local:vfx:k13_10_steam_green_tea.mp4
-- k13_11_otona_tatami_lamp.mp4 — Cinema v3.0, CC0 — local:vfx:k13_11_otona_tatami_lamp.mp4
-- k13_12_steam_smile_tea.mp4 — Cinema v3.0, CC0 — local:vfx:k13_12_steam_smile_tea.mp4
+- Togetsukyo - kyoto - March 16 2020.webm — Nesnad, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Togetsukyo_-_kyoto_-_March_16_2020.webm
+- Engawa2.jpg — Ocdp, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Engawa2.jpg
+- Kare-sansui zen garden, Ryōan-ji, Kyoto 20190416 1.jpg — DXR, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Kare-sansui_zen_garden,_Ry%C5%8Dan-ji,_Kyoto_20190416_1.jpg
+- 2024 Japanese Garden - Showa Kinen Park (2).jpg — Kakidai, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:2024_Japanese_Garden_-_Showa_Kinen_Park_(2).jpg
+- Boeken Kringloop Woerden 03.JPG — Onderwijsgek, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Boeken_Kringloop_Woerden_03.JPG
+- Engawa.jpg — Ocdp, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Engawa.jpg
+- 131130 Komyoji Nagaokakyo Kyoto pref Japan01s3.jpg — 663highland, CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — https://commons.wikimedia.org/wiki/File:131130_Komyoji_Nagaokakyo_Kyoto_pref_Japan01s3.jpg
+- Japanese House - Engawa.jpg — Emzett85, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Japanese_House_-_Engawa.jpg
+- 171109 Kabusanji Takatsuki Osaka pref Japan02n.jpg — 663highland, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:171109_Kabusanji_Takatsuki_Osaka_pref_Japan02n.jpg
+- 131116 Expo Commemoration Park Suita Osaka pref Japan15s5.jpg — 663highland, CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — https://commons.wikimedia.org/wiki/File:131116_Expo_Commemoration_Park_Suita_Osaka_pref_Japan15s5.jpg
+- A tea pot.jpg — Haragayato, CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5) — https://commons.wikimedia.org/wiki/File:A_tea_pot.jpg
+- 今宮の茶畑 - panoramio (2).jpg — くろふね, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:%E4%BB%8A%E5%AE%AE%E3%81%AE%E8%8C%B6%E7%95%91_-_panoramio_(2).jpg
+- 1971 HakujiSendan-TeaSet Masahiro-Mori.jpg — 森正洋デザイン研究所 (Mori Masahiro Design Studio, LLC.), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:1971_HakujiSendan-TeaSet_Masahiro-Mori.jpg
+- 150504 Ritsurin Park Takamatsu Kagawa pref Japan01s3.jpg — 663highland, CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — https://commons.wikimedia.org/wiki/File:150504_Ritsurin_Park_Takamatsu_Kagawa_pref_Japan01s3.jpg
 
 音楽 / Nhạc nền
-- bach-prelude-c-warm — Local, CC0 — local:music:1
+- owner-flute-1-long.mp3 — 提供音源, CC BY / Public Domain — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/owner-flute-1-long.mp3
 
 VOICEVOX:青山龍星

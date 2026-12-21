@@ -1,20 +1,22 @@
 写真 / Ảnh
-- shot_01_rain_car_hook.mp4 — Cinema v3.0, CC0 — local:vfx:shot_01_rain_car_hook.mp4
-- shot_02_steam_inlaw_dinner.mp4 — Cinema v3.0, CC0 — local:vfx:shot_02_steam_inlaw_dinner.mp4
-- shot_05_rain_wife_glance.mp4 — Cinema v3.0, CC0 — local:vfx:shot_05_rain_wife_glance.mp4
-- shot_03_steam_kitchen_dishes.mp4 — Cinema v3.0, CC0 — local:vfx:shot_03_steam_kitchen_dishes.mp4
-- shot_04_kotoba_husband_tatami.mp4 — Cinema v3.0, CC0 — local:vfx:shot_04_kotoba_husband_tatami.mp4
-- shot_06_kotoba_mother_inlaw.mp4 — Cinema v3.0, CC0 — local:vfx:shot_06_kotoba_mother_inlaw.mp4
-- shot_07_steam_teacups.mp4 — Cinema v3.0, CC0 — local:vfx:shot_07_steam_teacups.mp4
-- shot_08_rain_car_dashboard.mp4 — Cinema v3.0, CC0 — local:vfx:shot_08_rain_car_dashboard.mp4
-- shot_09_kotoba_wife_hands.mp4 — Cinema v3.0, CC0 — local:vfx:shot_09_kotoba_wife_hands.mp4
-- shot_10_kotoba_genkan.mp4 — Cinema v3.0, CC0 — local:vfx:shot_10_kotoba_genkan.mp4
-- shot_11_rain_window_reflection.mp4 — Cinema v3.0, CC0 — local:vfx:shot_11_rain_window_reflection.mp4
-- shot_12_kotoba_alone_room.mp4 — Cinema v3.0, CC0 — local:vfx:shot_12_kotoba_alone_room.mp4
-- shot_13_kotoba_warm_tea_car.mp4 — Cinema v3.0, CC0 — local:vfx:shot_13_kotoba_warm_tea_car.mp4
-- shot_14_kotoba_couple_walking.mp4 — Cinema v3.0, CC0 — local:vfx:shot_14_kotoba_couple_walking.mp4
+- 4K Tokyo Night Riding Highway Tour in Asakusa - Motorcycle & Walking Travel in Japan.webm — Japan Travel Rec, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:4K_Tokyo_Night_Riding_Highway_Tour_in_Asakusa_-_Motorcycle_%26_Walking_Travel_in_Japan.webm
+- Kitchenwhitehouse.jpg — Samantha Appleton / United states of America, Public domain — https://commons.wikimedia.org/wiki/File:Kitchenwhitehouse.jpg
+- 2009 Toyota SAI 03.jpg — Mytho88, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:2009_Toyota_SAI_03.jpg
+- Hakozaki Junction - 01.jpg — Kabacchi, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — https://commons.wikimedia.org/wiki/File:Hakozaki_Junction_-_01.jpg
+- Kitchen in Showa era 2024-12-22.jpg — Asanagi, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:Kitchen_in_Showa_era_2024-12-22.jpg
+- Cars driving at night.webm — https://www.youtube.com/user/Editor, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:Cars_driving_at_night.webm
+- Shunrinken05s3200.jpg — 663highland, CC BY 2.5 (https://creativecommons.org/licenses/by/2.5) — https://commons.wikimedia.org/wiki/File:Shunrinken05s3200.jpg
+- Chabudai 2024-12-22.jpg — Asanagi, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:Chabudai_2024-12-22.jpg
+- Residential area.jpg — Langlebigkeit Manie, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Residential_area.jpg
+- Yoshinoya tea cup by jetalone.jpg — jetalone, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) — https://commons.wikimedia.org/wiki/File:Yoshinoya_tea_cup_by_jetalone.jpg
+- Shuto Kosokudoro Route 1 -01.jpg — Aimaimyi, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Shuto_Kosokudoro_Route_1_-01.jpg
+- Cars driving at night.webm — https://www.youtube.com/user/Editor, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:Cars_driving_at_night.webm
+- Stoneware tea bowls, Song Dynasty.jpg — User:PericlesofAthens, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Stoneware_tea_bowls,_Song_Dynasty.jpg
+- 2nd generation Suzuki Wagon R interior.jpg — TTTNIS, Public domain — https://commons.wikimedia.org/wiki/File:2nd_generation_Suzuki_Wagon_R_interior.jpg
+- 4K Tokyo Night Riding Highway Tour in Asakusa - Motorcycle & Walking Travel in Japan.webm — Japan Travel Rec, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:4K_Tokyo_Night_Riding_Highway_Tour_in_Asakusa_-_Motorcycle_%26_Walking_Travel_in_Japan.webm
+- Yokohama Baybridge.jpg — Gleam, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:Yokohama_Baybridge.jpg
 
 音楽 / Nhạc nền
-- bach-prelude-c-warm — Local, CC0 — local:music:1
+- bach-prelude-c-warm.mp3 — J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain), CC BY / Public Domain — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/bach-prelude-c-warm.mp3
 
 AivisSpeech:まお

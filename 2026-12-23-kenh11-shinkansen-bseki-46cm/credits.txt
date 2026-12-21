@@ -1,17 +1,22 @@
 写真 / Ảnh
-- k11_01_kotoba_3seat_abc.mp4 — Cinema v3.0, CC0 — local:vfx:k11_01_kotoba_3seat_abc.mp4
-- Series-N700a-Mt.Fuji.jpg — MaedaAkihiko, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Series-N700a-Mt.Fuji.jpg
-- k11_02_kotoba_bseat_cushion.mp4 — Cinema v3.0, CC0 — local:vfx:k11_02_kotoba_bseat_cushion.mp4
+- Shinkansen N700 Series Bullet Train Tokyo Station by Don Ramey Logan.webm — Don Ramey Logan, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Shinkansen_N700_Series_Bullet_Train_Tokyo_Station_by_Don_Ramey_Logan.webm
+- JR Central N700 003.JPG — Tennen-Gas, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:JR_Central_N700_003.JPG
 - Shinkansen N700S seat all.jpeg — S.Raika, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Shinkansen_N700S_seat_all.jpeg
-- k11_03_kotoba_passenger_bseat.mp4 — Cinema v3.0, CC0 — local:vfx:k11_03_kotoba_passenger_bseat.mp4
-- Series-N700S-J2.jpg — MaedaAkihiko, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Series-N700S-J2.jpg
-- k11_04_kotoba_foot_outlet.mp4 — Cinema v3.0, CC0 — local:vfx:k11_04_kotoba_foot_outlet.mp4
-- k11_05_kotoba_n700s_armrest.mp4 — Cinema v3.0, CC0 — local:vfx:k11_05_kotoba_n700s_armrest.mp4
+- zu_k11_seat_width.mp4 — JR東海・東海道新幹線N700系／N700S普通車座席寸法データを基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh11-shinkansen-bseki-46cm/zu_k11_seat_width.mp4
+- Shinkansen N700 series Standard-sized car seat.JPG — 衛兵隊衛士, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Shinkansen_N700_series_Standard-sized_car_seat.JPG
+- Shinkansen N700 Series Bullet Train Tokyo Station 2 by Don Ramey Logan.webm — Don Ramey Logan, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Shinkansen_N700_Series_Bullet_Train_Tokyo_Station_2_by_Don_Ramey_Logan.webm
+- Series-N700a-Mt.Fuji.jpg — MaedaAkihiko, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Series-N700a-Mt.Fuji.jpg
+- JR-WEST N700S H2 Hakata Station.jpg — そそそようつべ, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:JR-WEST_N700S_H2_Hakata_Station.jpg
 - Armrest socket on Shinkansen N700S.jpg — Indiana jo, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Armrest_socket_on_Shinkansen_N700S.jpg
-- JR west N700Sseries H1 shin-kurashiki.jpg — Spaceaero2, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:JR_west_N700Sseries_H1_shin-kurashiki.jpg
-- k11_06_kotoba_shinkansen_fuji.mp4 — Cinema v3.0, CC0 — local:vfx:k11_06_kotoba_shinkansen_fuji.mp4
+- Tokyo to Kyoto on the bullet train by Don Ramey Logan.webm — Don Ramey Logan, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Tokyo_to_Kyoto_on_the_bullet_train_by_Don_Ramey_Logan.webm
+- zu_k11_n700s_quiet.mp4 — JR東海・N700S車両設備および鉄道振動特性を基にコードで描画, オリジナル図解 — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh11-shinkansen-bseki-46cm/zu_k11_n700s_quiet.mp4
+- Shinkansen N700 Series Bullet Train Tokyo Station by Don Ramey Logan.webm — Don Ramey Logan, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Shinkansen_N700_Series_Bullet_Train_Tokyo_Station_by_Don_Ramey_Logan.webm
+- Tokyo to Kyoto on the bullet train by Don Ramey Logan.webm — Don Ramey Logan, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Tokyo_to_Kyoto_on_the_bullet_train_by_Don_Ramey_Logan.webm
+- Series-N700S-J2.jpg — MaedaAkihiko, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Series-N700S-J2.jpg
+- Shinkansen N700 Series Bullet Train Tokyo Station 2 by Don Ramey Logan.webm — Don Ramey Logan, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Shinkansen_N700_Series_Bullet_Train_Tokyo_Station_2_by_Don_Ramey_Logan.webm
+- JR-East-Tokyo-STA Home22-23.jpg — MaedaAkihiko, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:JR-East-Tokyo-STA_Home22-23.jpg
 
 音楽 / Nhạc nền
-- kagaku-scifi-tension — Local, CC0 — local:music:1
+- bach-prelude-c-warm.mp3 — J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain), CC BY / Public Domain — https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/bach-prelude-c-warm.mp3
 
 VOICEVOX:青山龍星

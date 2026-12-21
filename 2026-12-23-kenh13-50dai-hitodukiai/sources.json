@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 64.94,
+  "duration_seconds": 63.05,
   "release": {
     "url": "",
     "published": "2026-12-23",
@@ -9,153 +9,166 @@
   },
   "photos": [
     {
-      "page": "local:vfx:k13_01_otona_window_dusk.mp4",
-      "title": "k13_01_otona_window_dusk.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Togetsukyo_-_kyoto_-_March_16_2020.webm",
+      "title": "Togetsukyo - kyoto - March 16 2020.webm",
+      "creator": "Nesnad",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k13_02_otona_train_home.mp4",
-      "title": "k13_02_otona_train_home.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Engawa2.jpg",
+      "title": "Engawa2.jpg",
+      "creator": "Ocdp",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k13_03_otona_phone_table.mp4",
-      "title": "k13_03_otona_phone_table.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Kare-sansui_zen_garden,_Ry%C5%8Dan-ji,_Kyoto_20190416_1.jpg",
+      "title": "Kare-sansui zen garden, Ryōan-ji, Kyoto 20190416 1.jpg",
+      "creator": "DXR",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k13_04_komorebi_autumn_tree.mp4",
-      "title": "k13_04_komorebi_autumn_tree.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:2024_Japanese_Garden_-_Showa_Kinen_Park_(2).jpg",
+      "title": "2024 Japanese Garden - Showa Kinen Park (2).jpg",
+      "creator": "Kakidai",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k13_05_otona_bookshop_cafe.mp4",
-      "title": "k13_05_otona_bookshop_cafe.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Boeken_Kringloop_Woerden_03.JPG",
+      "title": "Boeken Kringloop Woerden 03.JPG",
+      "creator": "Onderwijsgek",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k13_06_otona_izakaya_blur.mp4",
-      "title": "k13_06_otona_izakaya_blur.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Engawa.jpg",
+      "title": "Engawa.jpg",
+      "creator": "Ocdp",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k13_07_otona_genkan_coat.mp4",
-      "title": "k13_07_otona_genkan_coat.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:131130_Komyoji_Nagaokakyo_Kyoto_pref_Japan01s3.jpg",
+      "title": "131130 Komyoji Nagaokakyo Kyoto pref Japan01s3.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k13_08_komorebi_riverbank.mp4",
-      "title": "k13_08_komorebi_riverbank.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_House_-_Engawa.jpg",
+      "title": "Japanese House - Engawa.jpg",
+      "creator": "Emzett85",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k13_09_otona_friends_bench.mp4",
-      "title": "k13_09_otona_friends_bench.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:171109_Kabusanji_Takatsuki_Osaka_pref_Japan02n.jpg",
+      "title": "171109 Kabusanji Takatsuki Osaka pref Japan02n.jpg",
+      "creator": "663highland",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k13_10_steam_green_tea.mp4",
-      "title": "k13_10_steam_green_tea.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:131116_Expo_Commemoration_Park_Suita_Osaka_pref_Japan15s5.jpg",
+      "title": "131116 Expo Commemoration Park Suita Osaka pref Japan15s5.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k13_11_otona_tatami_lamp.mp4",
-      "title": "k13_11_otona_tatami_lamp.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:A_tea_pot.jpg",
+      "title": "A tea pot.jpg",
+      "creator": "Haragayato",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k13_12_steam_smile_tea.mp4",
-      "title": "k13_12_steam_smile_tea.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:%E4%BB%8A%E5%AE%AE%E3%81%AE%E8%8C%B6%E7%95%91_-_panoramio_(2).jpg",
+      "title": "今宮の茶畑 - panoramio (2).jpg",
+      "creator": "くろふね",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:1971_HakujiSendan-TeaSet_Masahiro-Mori.jpg",
+      "title": "1971 HakujiSendan-TeaSet Masahiro-Mori.jpg",
+      "creator": "森正洋デザイン研究所 (Mori Masahiro Design Studio, LLC.)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:150504_Ritsurin_Park_Takamatsu_Kagawa_pref_Japan01s3.jpg",
+      "title": "150504 Ritsurin Park Takamatsu Kagawa pref Japan01s3.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
       "edits": "Cropped and animated for the vertical frame"
     }
   ],
   "voice_credit": "VOICEVOX:青山龍星",
   "music": {
-    "title": "bach-prelude-c-warm",
-    "page": "local:music:1",
-    "creator": "Local",
-    "license": "CC0"
+    "title": "owner-flute-1-long.mp3",
+    "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/owner-flute-1-long.mp3",
+    "creator": "提供音源",
+    "license": "CC BY / Public Domain"
   },
   "scenes": [
     {
-      "label": "ニュース",
+      "label": "導入",
       "headline": "",
       "lines": [
         "50代を過ぎてから、「急に人付き合いが億劫になった」と感じていませんか。",
-        "昔は楽しめた飲み会や集まりなのに、帰りの電車でどっと疲れが出るようになる。"
+        "昔は楽しめた集まりなのに、帰りの電車でどっと疲れが出るようになる。",
+        "誘いを断るたび、「自分は冷たい人間になったのかな」と迷う夜もあるはずです。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
-      "say": [
-        "ごじゅうだいを過ぎてから、「きゅうにひとづきあいが億劫になった」と感じていませんか。",
-        "昔は楽しめた飲み会や集まりなのに、帰りの電車でどっと疲れが出るようになる。"
-      ],
+      "say": [],
       "cut": "",
       "why": "",
       "era": "",
-      "quotes": [
-        0
-      ],
+      "quotes": [],
       "speaker": "",
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:k13_01_otona_window_dusk.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Togetsukyo_-_kyoto_-_March_16_2020.webm",
       "image_urls": [
-        "local:vfx:k13_01_otona_window_dusk.mp4",
-        "local:vfx:k13_02_otona_train_home.mp4"
+        "https://commons.wikimedia.org/wiki/File:Togetsukyo_-_kyoto_-_March_16_2020.webm",
+        "https://commons.wikimedia.org/wiki/File:Engawa2.jpg",
+        "https://commons.wikimedia.org/wiki/File:Kare-sansui_zen_garden,_Ry%C5%8Dan-ji,_Kyoto_20190416_1.jpg"
       ]
     },
     {
-      "label": "ニュース",
+      "label": "心理学の答え",
       "headline": "",
       "lines": [
-        "誘いを断るたび、「自分は冷たい人間になったのではないか」と寂しくなることもあります。",
         "けれど心理学では、それは心が衰えたのではなく「成熟した証」だと考えます。",
-        "スタンフォード大学の研究でも、人は年齢を重ねるほど付き合う相手を自然に絞ることが分かっています。"
+        "スタンフォード大学の研究でも、人は年齢を重ねるほど付き合う相手を自然に絞ることが分かっています。",
+        "人生の残り時間の尊さに、あなたの心がちゃんと気づき始めたサインなのです。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [],
-      "cut": "",
+      "cut": "fade",
       "why": "",
       "era": "",
       "quotes": [],
@@ -163,26 +176,26 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:k13_03_otona_phone_table.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:2024_Japanese_Garden_-_Showa_Kinen_Park_(2).jpg",
       "image_urls": [
-        "local:vfx:k13_03_otona_phone_table.mp4",
-        "local:vfx:k13_04_komorebi_autumn_tree.mp4",
-        "local:vfx:k13_05_otona_bookshop_cafe.mp4"
+        "https://commons.wikimedia.org/wiki/File:2024_Japanese_Garden_-_Showa_Kinen_Park_(2).jpg",
+        "https://commons.wikimedia.org/wiki/File:Boeken_Kringloop_Woerden_03.JPG",
+        "https://commons.wikimedia.org/wiki/File:Engawa.jpg"
       ]
     },
     {
-      "label": "ニュース",
+      "label": "鎧を脱ぐ",
       "headline": "",
       "lines": [
-        "若い頃は人脈を広げるために、気乗りしない愛想笑いも必要でした。",
-        "しかし残りの時間の尊さに気づいた心は、「誰にでも良い顔をする鎧」を静かに脱ぎ始めるのです。",
-        "会ったあとにモヤモヤが残る相手や、愚痴ばかりで気力を奪う関係から足が遠のくのは正常な反応。"
+        "若い頃は仕事を広げるために、気乗りしない愛想笑いも必要でした。",
+        "でも50代からは、「誰にでも良い顔をする重い鎧」をもう脱いでいい時期です。",
+        "会ったあとにモヤモヤが残る関係から足が遠のくのは、心を守る健全な反応です。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [],
-      "cut": "",
+      "cut": "fade",
       "why": "",
       "era": "",
       "quotes": [],
@@ -190,25 +203,25 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:k13_06_otona_izakaya_blur.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:131130_Komyoji_Nagaokakyo_Kyoto_pref_Japan01s3.jpg",
       "image_urls": [
-        "local:vfx:k13_06_otona_izakaya_blur.mp4",
-        "local:vfx:k13_07_otona_genkan_coat.mp4",
-        "local:vfx:k13_08_komorebi_riverbank.mp4"
+        "https://commons.wikimedia.org/wiki/File:131130_Komyoji_Nagaokakyo_Kyoto_pref_Japan01s3.jpg",
+        "https://commons.wikimedia.org/wiki/File:Japanese_House_-_Engawa.jpg",
+        "https://commons.wikimedia.org/wiki/File:171109_Kabusanji_Takatsuki_Osaka_pref_Japan02n.jpg"
       ]
     },
     {
-      "label": "ニュース",
+      "label": "残るご縁",
       "headline": "",
       "lines": [
-        "連絡が減っても壊れない縁だけが、これからの人生に本当に必要なご縁です。",
-        "無理に予定を埋めなくても、お気に入りの器でお茶を淹れ、静かに過ごす夜は孤独ではありません。"
+        "半年連絡しなくても変わらず笑い合える人だけが、これから先に必要なご縁です。",
+        "無理に予定を埋めなくても、温かいお茶を淹れて静かに過ごす夜は孤独ではありません。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [],
-      "cut": "",
+      "cut": "fade",
       "why": "",
       "era": "",
       "quotes": [],
@@ -216,24 +229,24 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:k13_09_otona_friends_bench.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:131116_Expo_Commemoration_Park_Suita_Osaka_pref_Japan15s5.jpg",
       "image_urls": [
-        "local:vfx:k13_09_otona_friends_bench.mp4",
-        "local:vfx:k13_10_steam_green_tea.mp4"
+        "https://commons.wikimedia.org/wiki/File:131116_Expo_Commemoration_Park_Suita_Osaka_pref_Japan15s5.jpg",
+        "https://commons.wikimedia.org/wiki/File:A_tea_pot.jpg"
       ]
     },
     {
-      "label": "ニュース",
+      "label": "結び",
       "headline": "",
       "lines": [
-        "友達の数が減ったのは、あなたの暮らしから「無理」が減ったということ。",
+        "付き合う人数が減ったのは、あなたの暮らしから「無理」が減ったということ。",
         "今夜は誰にも気を使わず、自分だけの穏やかな時間をゆっくり味わってくださいね。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [],
-      "cut": "",
+      "cut": "fade",
       "why": "",
       "era": "",
       "quotes": [],
@@ -241,10 +254,11 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:k13_11_otona_tatami_lamp.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:%E4%BB%8A%E5%AE%AE%E3%81%AE%E8%8C%B6%E7%95%91_-_panoramio_(2).jpg",
       "image_urls": [
-        "local:vfx:k13_11_otona_tatami_lamp.mp4",
-        "local:vfx:k13_12_steam_smile_tea.mp4"
+        "https://commons.wikimedia.org/wiki/File:%E4%BB%8A%E5%AE%AE%E3%81%AE%E8%8C%B6%E7%95%91_-_panoramio_(2).jpg",
+        "https://commons.wikimedia.org/wiki/File:1971_HakujiSendan-TeaSet_Masahiro-Mori.jpg",
+        "https://commons.wikimedia.org/wiki/File:150504_Ritsurin_Park_Takamatsu_Kagawa_pref_Japan01s3.jpg"
       ]
     }
   ]

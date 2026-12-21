@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 62.77,
+  "duration_seconds": 73.05,
   "release": {
     "url": "",
     "published": "2026-12-23",
@@ -9,11 +9,11 @@
   },
   "photos": [
     {
-      "page": "https://commons.wikimedia.org/wiki/File:240727_Kumano-jinja_Annaka_%26_Karuizawa_Japan11s3.jpg",
-      "title": "240727 Kumano-jinja Annaka & Karuizawa Japan11s3.jpg",
-      "creator": "663highland",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Route18-Usui-Pass-01.jpg",
+      "title": "Route18-Usui-Pass-01.jpg",
+      "creator": "Rs1421",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -25,58 +25,72 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:240727_Kumano-jinja_Annaka_%26_Karuizawa_Japan45s3.jpg",
-      "title": "240727 Kumano-jinja Annaka & Karuizawa Japan45s3.jpg",
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh14-kumano-koutai-kenzakai/zu_k14_dual_shrine.jpg",
+      "title": "zu_k14_dual_shrine.jpg",
+      "creator": "熊野皇大神社（長野県）・熊野神社（群馬県）公式案内を基にコードで描画",
+      "license": "オリジナル図解",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:240727_Kumano-jinja_Annaka_%26_Karuizawa_Japan01s3.jpg",
+      "title": "240727 Kumano-jinja Annaka & Karuizawa Japan01s3.jpg",
       "creator": "663highland",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:240727_Kumano-jinja_Annaka_%26_Karuizawa_Japan44s3.jpg",
-      "title": "240727 Kumano-jinja Annaka & Karuizawa Japan44s3.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:240727_Kumano-jinja_Annaka_%26_Karuizawa_Japan13s3.jpg",
+      "title": "240727 Kumano-jinja Annaka & Karuizawa Japan13s3.jpg",
       "creator": "663highland",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Old_Usui_Pass_Belvedere_2016-09.jpg",
-      "title": "Old Usui Pass Belvedere 2016-09.jpg",
-      "creator": "京葉快速26",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:070922_Old_Karuizawa_rotary_Karuizawa_Nagano_pref_Japan03s3.jpg",
+      "title": "070922 Old Karuizawa rotary Karuizawa Nagano pref Japan03s3.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Route18-Usui-Pass-01.jpg",
-      "title": "Route18-Usui-Pass-01.jpg",
-      "creator": "Rs1421",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh14-kumano-koutai-kenzakai/zu_k14_genkan_tax.jpg",
+      "title": "zu_k14_genkan_tax.jpg",
+      "creator": "地方自治法・住民基本台帳の住所認定基準を基にコードで描画",
+      "license": "オリジナル図解",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:240727_Kumano-jinja_Annaka_%26_Karuizawa_Japan03s3.jpg",
+      "title": "240727 Kumano-jinja Annaka & Karuizawa Japan03s3.jpg",
+      "creator": "663highland",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     }
   ],
   "voice_credit": "VOICEVOX:青山龍星",
   "music": {
-    "title": "bach-prelude-c-warm",
-    "page": "local:music:1",
-    "creator": "Local",
-    "license": "CC0"
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/bach-prelude-c-warm.mp3",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": "CC BY / Public Domain"
   },
   "scenes": [
     {
-      "label": "1歩で県境を往復",
+      "label": "0秒フック",
       "headline": "",
       "lines": [
-        "たった1歩またぐだけで長野県と群馬県を行き来できる、世にも不思議な神社が県境にあります。"
+        "たった1歩またぐだけで長野県と群馬県を往復できる、日本唯一の神社が県境にあります。"
       ],
       "visual": "document",
       "value": "",
       "evidence": "",
-      "say": [
-        "たったいっぽまたぐだけで長野県と群馬県をいききできる、世にも不思議な神社がけんざかいにあります。"
-      ],
+      "say": [],
       "cut": "",
       "why": "",
       "era": "",
@@ -89,20 +103,18 @@
       "image_urls": []
     },
     {
-      "label": "標高1200mの碓氷峠",
-      "headline": "本殿のど真ん中を県境の赤い線が真っ二つに貫く",
+      "label": "碓氷峠1200m",
+      "headline": "軽井沢と安中市の境に建つ熊野皇大神社",
       "lines": [
-        "軽井沢のすぐ近く、標高1200メートルの碓氷峠に建つ「熊野皇大神社」です。",
-        "驚くのは、県境の赤い線が境内の端ではなく「本殿のど真ん中」を真っ二つに貫いていること。",
-        "参道のプレートの上に立つと、左足は長野県、右足は群馬県になります。"
+        "場所は軽井沢のすぐ近く、標高1200メートルの碓氷峠の頂上です。",
+        "ここに建つ「熊野皇大神社」には、全国から参拝客が驚く境界線があります。"
       ],
       "visual": "photo",
       "value": "標高1200m・碓氷峠",
       "evidence": "",
       "say": [
-        "かるいざわのすぐ近く、ひょうこうせんにひゃくメートルのうすいとうげに建つ「くまのこうたいじんじゃ」です。",
-        "驚くのは、県境の赤い線が境内の端ではなく「本殿のど真ん中」を真っ二つに貫いていること。",
-        "さんどうのプレートの上に立つと、ひだりあしは長野県、みぎあしは群馬県になります。"
+        "ばしょはかるいざわのすぐちかく、ひょうこうせんにひゃくめーとるのうすいとうげのちょうじょうです。",
+        "ここにたつくまのこうたいじんじゃには、ぜんこくからさんぱいきゃくがおどろくきょうかいせんがあります。"
       ],
       "cut": "",
       "why": "",
@@ -112,29 +124,22 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:240727_Kumano-jinja_Annaka_%26_Karuizawa_Japan11s3.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Route18-Usui-Pass-01.jpg",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:240727_Kumano-jinja_Annaka_%26_Karuizawa_Japan11s3.jpg"
+        "https://commons.wikimedia.org/wiki/File:Route18-Usui-Pass-01.jpg"
       ]
     },
     {
-      "label": "1つの建物に2つの神社",
-      "headline": "宮司さんも2人・お賽銭箱も左右に2つ並ぶ珍風景",
+      "label": "本殿を縦断",
+      "headline": "左足は長野県・右足は群馬県になる参道",
       "lines": [
-        "建物は1つに繋がっているのに、法律上はなんと「2つの別の神社」として登録されています。",
-        "そのため宮司さんも別々に2人いて、一つの軒下に「お賽銭箱」まで左右2つ並んでいるのです。",
-        "右側で投げれば群馬県側の神社へ、左側で投げれば長野県側の神社へ納められます。",
-        "お守りや御朱印の形まで左右で異なり、同じ建物の片側だけを修理した年までありました。"
+        "県境の線が境内の端ではなく、「本殿のど真ん中」を真っ二つに貫いているのです。",
+        "参道の境界プレートの上に立つと、左足は長野県、右足は群馬県になります。"
       ],
       "visual": "photo",
-      "value": "法律上は「2つの神社」",
+      "value": "本殿のど真ん中を縦断",
       "evidence": "",
-      "say": [
-        "建物は1つに繋がっているのに、法律上はなんと「2つの別の神社」として登録されています。",
-        "そのためぐうじさんも別々にふたりいて、一つののきしたに「おさいせんばこ」まで左右ふたつ並んでいるのです。",
-        "右側で投げれば群馬県側の神社へ、左側で投げれば長野県側の神社へ納められます。",
-        "お守りやごしゅいんの形まで左右で異なり、同じ建物のかたがわだけを修理した年までありました。"
-      ],
+      "say": [],
       "cut": "",
       "why": "",
       "era": "",
@@ -145,18 +150,89 @@
       "posts": [],
       "image_url": "https://commons.wikimedia.org/wiki/File:Kumanokoutai_Shrine_in_Karuizawa_town.jpg",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Kumanokoutai_Shrine_in_Karuizawa_town.jpg",
-        "https://commons.wikimedia.org/wiki/File:240727_Kumano-jinja_Annaka_%26_Karuizawa_Japan45s3.jpg",
-        "https://commons.wikimedia.org/wiki/File:240727_Kumano-jinja_Annaka_%26_Karuizawa_Japan44s3.jpg"
+        "https://commons.wikimedia.org/wiki/File:Kumanokoutai_Shrine_in_Karuizawa_town.jpg"
       ]
     },
     {
-      "label": "明治の県境と住民税のルール",
-      "headline": "家の真ん中を県境が通ったら税金は「玄関がある県」へ",
+      "label": "2つの神社",
+      "headline": "宮司さんも2人・お賽銭箱も左右に2つ",
       "lines": [
-        "明治時代に山の尾根で県境を引いた結果、昔からあった社殿の中心を線が通ってしまったのです。",
-        "ちなみに、もし一般の住宅のど真ん中を県境が通っていたら、住民税はどちらの県に払うのか。",
-        "日本のルールでは、寝室でも台所でもなく「玄関のドアがある側」の県に納める決まりになっています。"
+        "建物は1つに繋がっているのに、法律上はなんと「2つの別の神社」として登録されています。",
+        "そのため宮司さんも別々に2人いて、一つの軒下に「お賽銭箱」まで左右2つ並んでいます。",
+        "左へ入れれば長野県側の熊野皇大神社へ、右へ入れれば群馬県側の熊野神社へ納められます。"
+      ],
+      "visual": "photo",
+      "value": "法律上は「2つの神社」",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh14-kumano-koutai-kenzakai/zu_k14_dual_shrine.jpg",
+      "image_urls": [
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh14-kumano-koutai-kenzakai/zu_k14_dual_shrine.jpg",
+        "https://commons.wikimedia.org/wiki/File:240727_Kumano-jinja_Annaka_%26_Karuizawa_Japan01s3.jpg"
+      ]
+    },
+    {
+      "label": "御朱印と修理",
+      "headline": "同じ社殿の片側だけを修理した歴史も",
+      "lines": [
+        "お守りや御朱印のデザインまで左右で異なり、同じ建物の片側だけを修理した年までありました。",
+        "明治時代に山の尾根に沿って県境を引いた結果、昔から建っていた社殿の中心を線が通ったのです。"
+      ],
+      "visual": "photo",
+      "value": "お守りも御朱印も別々",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:240727_Kumano-jinja_Annaka_%26_Karuizawa_Japan13s3.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:240727_Kumano-jinja_Annaka_%26_Karuizawa_Japan13s3.jpg"
+      ]
+    },
+    {
+      "label": "住宅の県境",
+      "headline": "住民税はどちらの県に納めるルール？",
+      "lines": [
+        "では、もし一般の住宅のど真ん中を県境が通っていたら、住民税はどちらの県に払うのでしょうか。",
+        "部屋の面積が広い方ではなく、寝室や台所の位置でもありません。"
+      ],
+      "visual": "photo",
+      "value": "自宅を県境が貫いたら？",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:070922_Old_Karuizawa_rotary_Karuizawa_Nagano_pref_Japan03s3.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:070922_Old_Karuizawa_rotary_Karuizawa_Nagano_pref_Japan03s3.jpg"
+      ]
+    },
+    {
+      "label": "玄関の法則",
+      "headline": "正面玄関のドアがある自治体が住所に",
+      "lines": [
+        "日本のルールでは、「玄関のドアがある側」の自治体へ税金を納める決まりになっています。",
+        "次に軽井沢や碓氷峠を訪れたら、ぜひ社殿の真ん中で県境を1歩またいでみてください。"
       ],
       "visual": "photo",
       "value": "納税先は「玄関の位置」",
@@ -170,10 +246,10 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Old_Usui_Pass_Belvedere_2016-09.jpg",
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh14-kumano-koutai-kenzakai/zu_k14_genkan_tax.jpg",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Old_Usui_Pass_Belvedere_2016-09.jpg",
-        "https://commons.wikimedia.org/wiki/File:Route18-Usui-Pass-01.jpg"
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh14-kumano-koutai-kenzakai/zu_k14_genkan_tax.jpg",
+        "https://commons.wikimedia.org/wiki/File:240727_Kumano-jinja_Annaka_%26_Karuizawa_Japan03s3.jpg"
       ]
     }
   ]

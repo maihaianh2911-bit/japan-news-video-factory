@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 63.15,
+  "duration_seconds": 68.49,
   "release": {
     "url": "",
     "published": "2026-12-23",
@@ -9,27 +9,19 @@
   },
   "photos": [
     {
-      "page": "local:vfx:k11_01_kotoba_3seat_abc.mp4",
-      "title": "k11_01_kotoba_3seat_abc.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Shinkansen_N700_Series_Bullet_Train_Tokyo_Station_by_Don_Ramey_Logan.webm",
+      "title": "Shinkansen N700 Series Bullet Train Tokyo Station by Don Ramey Logan.webm",
+      "creator": "Don Ramey Logan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Series-N700a-Mt.Fuji.jpg",
-      "title": "Series-N700a-Mt.Fuji.jpg",
-      "creator": "MaedaAkihiko",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:k11_02_kotoba_bseat_cushion.mp4",
-      "title": "k11_02_kotoba_bseat_cushion.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:JR_Central_N700_003.JPG",
+      "title": "JR Central N700 003.JPG",
+      "creator": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -41,35 +33,43 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k11_03_kotoba_passenger_bseat.mp4",
-      "title": "k11_03_kotoba_passenger_bseat.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh11-shinkansen-bseki-46cm/zu_k11_seat_width.mp4",
+      "title": "zu_k11_seat_width.mp4",
+      "creator": "JR東海・東海道新幹線N700系／N700S普通車座席寸法データを基にコードで描画",
+      "license": "オリジナル図解",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Series-N700S-J2.jpg",
-      "title": "Series-N700S-J2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Shinkansen_N700_series_Standard-sized_car_seat.JPG",
+      "title": "Shinkansen N700 series Standard-sized car seat.JPG",
+      "creator": "衛兵隊衛士",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shinkansen_N700_Series_Bullet_Train_Tokyo_Station_2_by_Don_Ramey_Logan.webm",
+      "title": "Shinkansen N700 Series Bullet Train Tokyo Station 2 by Don Ramey Logan.webm",
+      "creator": "Don Ramey Logan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Series-N700a-Mt.Fuji.jpg",
+      "title": "Series-N700a-Mt.Fuji.jpg",
       "creator": "MaedaAkihiko",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k11_04_kotoba_foot_outlet.mp4",
-      "title": "k11_04_kotoba_foot_outlet.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "local:vfx:k11_05_kotoba_n700s_armrest.mp4",
-      "title": "k11_05_kotoba_n700s_armrest.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:JR-WEST_N700S_H2_Hakata_Station.jpg",
+      "title": "JR-WEST N700S H2 Hakata Station.jpg",
+      "creator": "そそそようつべ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -81,44 +81,81 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:JR_west_N700Sseries_H1_shin-kurashiki.jpg",
-      "title": "JR west N700Sseries H1 shin-kurashiki.jpg",
-      "creator": "Spaceaero2",
+      "page": "https://commons.wikimedia.org/wiki/File:Tokyo_to_Kyoto_on_the_bullet_train_by_Don_Ramey_Logan.webm",
+      "title": "Tokyo to Kyoto on the bullet train by Don Ramey Logan.webm",
+      "creator": "Don Ramey Logan",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "local:vfx:k11_06_kotoba_shinkansen_fuji.mp4",
-      "title": "k11_06_kotoba_shinkansen_fuji.mp4",
-      "creator": "Cinema v3.0",
-      "license": "CC0",
+      "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh11-shinkansen-bseki-46cm/zu_k11_n700s_quiet.mp4",
+      "title": "zu_k11_n700s_quiet.mp4",
+      "creator": "JR東海・N700S車両設備および鉄道振動特性を基にコードで描画",
+      "license": "オリジナル図解",
       "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shinkansen_N700_Series_Bullet_Train_Tokyo_Station_by_Don_Ramey_Logan.webm",
+      "title": "Shinkansen N700 Series Bullet Train Tokyo Station by Don Ramey Logan.webm",
+      "creator": "Don Ramey Logan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tokyo_to_Kyoto_on_the_bullet_train_by_Don_Ramey_Logan.webm",
+      "title": "Tokyo to Kyoto on the bullet train by Don Ramey Logan.webm",
+      "creator": "Don Ramey Logan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Series-N700S-J2.jpg",
+      "title": "Series-N700S-J2.jpg",
+      "creator": "MaedaAkihiko",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shinkansen_N700_Series_Bullet_Train_Tokyo_Station_2_by_Don_Ramey_Logan.webm",
+      "title": "Shinkansen N700 Series Bullet Train Tokyo Station 2 by Don Ramey Logan.webm",
+      "creator": "Don Ramey Logan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:JR-East-Tokyo-STA_Home22-23.jpg",
+      "title": "JR-East-Tokyo-STA Home22-23.jpg",
+      "creator": "MaedaAkihiko",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     }
   ],
   "voice_credit": "VOICEVOX:青山龍星",
   "music": {
-    "title": "kagaku-scifi-tension",
-    "page": "local:music:1",
-    "creator": "Local",
-    "license": "CC0"
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/main/stories/media/music/bach-prelude-c-warm.mp3",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": "CC BY / Public Domain"
   },
   "scenes": [
     {
-      "label": "ニュース",
-      "headline": "新幹線の3人掛け「真ん中B席」\n実は普通席で一番広い理由",
+      "label": "導入",
+      "headline": "3人掛けで一番嫌われる席の意外な真実",
       "lines": [
-        "新幹線の3人掛けで一番嫌われる「真ん中のB席」。実はここが、普通席で一番広いんです。",
+        "新幹線の3人掛けで嫌われる「真ん中のB席」は、実は普通席で一番広いんです。",
         "両側を他人に挟まれるハズレ席に見えますが、クッションの横幅を測ると驚きの差があります。"
       ],
       "visual": "photo",
-      "value": "",
-      "evidence": "",
-      "say": [
-        "しんかんせんのさんにんがけでいちばん嫌われる「真ん中のビーせき」。実はここが、ふつうせきでいちばん広いんです。",
-        "両側を他人に挟まれるハズレ席に見えますが、クッションの横幅を測ると驚きの差があります。"
-      ],
+      "value": "真ん中B席が一番広い",
+      "evidence": "両側を挟まれる真ん中B席だけ座面幅を広くした特別設計",
+      "say": [],
       "cut": "",
       "why": "",
       "era": "",
@@ -129,31 +166,27 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:k11_01_kotoba_3seat_abc.mp4",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Shinkansen_N700_Series_Bullet_Train_Tokyo_Station_by_Don_Ramey_Logan.webm",
       "image_urls": [
-        "local:vfx:k11_01_kotoba_3seat_abc.mp4",
-        "https://commons.wikimedia.org/wiki/File:Series-N700a-Mt.Fuji.jpg"
+        "https://commons.wikimedia.org/wiki/File:Shinkansen_N700_Series_Bullet_Train_Tokyo_Station_by_Don_Ramey_Logan.webm",
+        "https://commons.wikimedia.org/wiki/File:JR_Central_N700_003.JPG",
+        "https://commons.wikimedia.org/wiki/File:Shinkansen_N700S_seat_all.jpeg"
       ]
     },
     {
-      "label": "ニュース",
-      "headline": "窓側・通路側は44センチ\n真ん中のB席だけ「46センチ」",
+      "label": "46cmの秘密",
+      "headline": "窓側・通路側44cmに対し2cmワイド",
       "lines": [
-        "東海道新幹線の窓側A席と通路側C席の幅は44センチ。",
-        "それに対して真ん中のB席だけは、2センチ広い「46センチ」に設計されています。",
-        "少しでも窮屈さを減らして座れるよう、鉄道会社がこっそり施した思いやりなのです。",
-        "たった2センチでも、実際に座ると肘と肩のゆとりがはっきり違うように計算されています。"
+        "東海道新幹線の窓側A席と、通路側C席の横幅は44センチです。",
+        "それに対して真ん中のB席だけは、2センチ広い「46センチ」に作られています。",
+        "少しでも窮屈さを和らげて座れるよう、鉄道会社がこっそり施した思いやり設計なのです。",
+        "たった2センチでも、長時間座ると肩と肘のゆとりがはっきり変わるよう計算されています。"
       ],
       "visual": "photo",
-      "value": "B席だけ幅46cm",
-      "evidence": "東海道新幹線：A席44cm・C席44cmに対し、真ん中B席のみ2cm広く設計",
-      "say": [
-        "とうかいどうしんかんせんのまどがわエーせきとつうろがわシーせきの幅はよんじゅうよんセンチ。",
-        "それに対して真ん中のビーせきだけは、にセンチ広い「よんじゅうろくセンチ」に設計されています。",
-        "少しでも窮屈さを減らして座れるよう、鉄道会社がこっそり施した思いやりなのです。",
-        "たった2センチでも、実際に座ると肘と肩のゆとりがはっきり違うように計算されています。"
-      ],
-      "cut": "",
+      "value": "B席だけ幅46センチ",
+      "evidence": "東海道新幹線：A席44cm・C席44cmに対し、真ん中B席のみ46cm",
+      "say": [],
+      "cut": "hard",
       "why": "",
       "era": "",
       "quotes": [],
@@ -161,30 +194,83 @@
       "points": [],
       "sounds": [],
       "posts": [],
-      "image_url": "local:vfx:k11_02_kotoba_bseat_cushion.mp4",
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh11-shinkansen-bseki-46cm/zu_k11_seat_width.mp4",
       "image_urls": [
-        "local:vfx:k11_02_kotoba_bseat_cushion.mp4",
-        "https://commons.wikimedia.org/wiki/File:Shinkansen_N700S_seat_all.jpeg",
-        "local:vfx:k11_03_kotoba_passenger_bseat.mp4"
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh11-shinkansen-bseki-46cm/zu_k11_seat_width.mp4",
+        "https://commons.wikimedia.org/wiki/File:Shinkansen_N700_series_Standard-sized_car_seat.JPG",
+        "https://commons.wikimedia.org/wiki/File:Shinkansen_N700_Series_Bullet_Train_Tokyo_Station_2_by_Don_Ramey_Logan.webm",
+        "https://commons.wikimedia.org/wiki/File:Series-N700a-Mt.Fuji.jpg"
       ]
     },
     {
-      "label": "ニュース",
-      "headline": "最新車両「N700S」の裏ワザ\nB席にも肘掛けコンセント完備",
+      "label": "N700S電源",
+      "headline": "B席の肘掛けにもコンセントを完備",
       "lines": [
         "さらに新幹線の座席選びには、知っている人だけが得をする裏ワザがまだあります。",
-        "スマホを充電したい時、従来の車両は窓側の足元にしかコンセントがありませんでした。",
-        "しかし最新車両「N700S」なら、B席を含むすべての肘掛けにコンセントが付いています。"
+        "従来の車両では、スマホを充電できるコンセントは窓側の足元にしかありませんでした。",
+        "しかし最新車両「N700S」を選べば、B席を含むすべての肘掛けにコンセントが付いています。"
       ],
       "visual": "photo",
-      "value": "N700S＝全席電源",
-      "evidence": "予約画面で「N700S」マークがある列車なら真ん中B席の肘掛けにもコンセントあり",
+      "value": "N700Sなら全席電源",
+      "evidence": "予約画面で「N700S」マークがある列車なら全席の肘掛けで充電可能",
       "say": [
         "さらに新幹線の座席選びには、知っている人だけが得をする裏ワザがまだあります。",
-        "スマホを充電したい時、従来の車両は窓側の足元にしかコンセントがありませんでした。",
-        "しかし最新車両「エヌななひゃくエス」なら、ビーせきを含むすべてのひじかけにコンセントが付いています。"
+        "従来の車両では、スマホを充電できるコンセントは窓側の足元にしかありませんでした。",
+        "しかしさいしんしゃりょう、えぬななひゃくえすをえらべば、びーせきをふくむすべてのひじかけにこんせんとがついています。"
       ],
-      "cut": "",
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:JR-WEST_N700S_H2_Hakata_Station.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:JR-WEST_N700S_H2_Hakata_Station.jpg",
+        "https://commons.wikimedia.org/wiki/File:Armrest_socket_on_Shinkansen_N700S.jpg",
+        "https://commons.wikimedia.org/wiki/File:Tokyo_to_Kyoto_on_the_bullet_train_by_Don_Ramey_Logan.webm"
+      ]
+    },
+    {
+      "label": "最静粛列",
+      "headline": "車輪から一番遠い「車両の中央」を狙う",
+      "lines": [
+        "また揺れや走行音が気になる人は、車輪の真上を避けた「10番から12番列あたり」が狙い目です。",
+        "前後の車輪とドアから一番離れているため、同じ普通席でも驚くほど静かに過ごせます。"
+      ],
+      "visual": "photo",
+      "value": "10〜12番列が最静粛",
+      "evidence": "前後の台車（車輪）と出入口ドアから最も遠い10〜12番列が揺れ・音ともに最小",
+      "say": [],
+      "cut": "hard",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh11-shinkansen-bseki-46cm/zu_k11_n700s_quiet.mp4",
+      "image_urls": [
+        "https://github.com/maihaianh2911-bit/japan-news-video-factory/blob/renders/2026-12-23-kenh11-shinkansen-bseki-46cm/zu_k11_n700s_quiet.mp4",
+        "https://commons.wikimedia.org/wiki/File:Shinkansen_N700_Series_Bullet_Train_Tokyo_Station_by_Don_Ramey_Logan.webm",
+        "https://commons.wikimedia.org/wiki/File:Tokyo_to_Kyoto_on_the_bullet_train_by_Don_Ramey_Logan.webm"
+      ]
+    },
+    {
+      "label": "まとめ",
+      "headline": "N700S × 車両中央のB席は実は快適",
+      "lines": [
+        "満席でB席しか取れなかった日も、実は普通席で一番ワイドな隠れ特等席。",
+        "次に新幹線へ乗った時は、ぜひ隣の座席とクッションの幅を見比べてみてください。"
+      ],
+      "visual": "photo",
+      "value": "満席時の隠れ特等席",
+      "evidence": "次に乗車したらA席・C席と真ん中B席の背もたれ幅を見比べてみよう",
+      "say": [],
+      "cut": "fade",
       "why": "",
       "era": "",
       "quotes": [],
@@ -195,39 +281,8 @@
       "image_url": "https://commons.wikimedia.org/wiki/File:Series-N700S-J2.jpg",
       "image_urls": [
         "https://commons.wikimedia.org/wiki/File:Series-N700S-J2.jpg",
-        "local:vfx:k11_04_kotoba_foot_outlet.mp4",
-        "local:vfx:k11_05_kotoba_n700s_armrest.mp4",
-        "https://commons.wikimedia.org/wiki/File:Armrest_socket_on_Shinkansen_N700S.jpg"
-      ]
-    },
-    {
-      "label": "ニュース",
-      "headline": "一番静かなのは「車両の中央列」\n満席のB席は実は隠れ特等席",
-      "lines": [
-        "また車輪の真上を避けた「車両の真ん中あたりの列」を選ぶと、揺れも走行音も一番静かです。",
-        "満席でB席しか取れなかった日も、実は普通席で一番ワイドな隠れ特等席。",
-        "次に新幹線へ乗った時は、ぜひ隣の座席とクッションの幅を見比べてみてください。"
-      ],
-      "visual": "photo",
-      "value": "車両中央＝最静粛",
-      "evidence": "前後の台車（車輪）から最も遠い10番〜12番列付近が揺れ・走行音ともに最小",
-      "say": [
-        "また車輪の真上を避けた「車両の真ん中あたりの列」を選ぶと、揺れも走行音も一番静かです。",
-        "満席でビーせきしか取れなかった日も、実は普通席でいちばんワイドな隠れとくとうせき。",
-        "次に新幹線へ乗った時は、ぜひ隣の座席とクッションの幅を見比べてみてください。"
-      ],
-      "cut": "",
-      "why": "",
-      "era": "",
-      "quotes": [],
-      "speaker": "",
-      "points": [],
-      "sounds": [],
-      "posts": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:JR_west_N700Sseries_H1_shin-kurashiki.jpg",
-      "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:JR_west_N700Sseries_H1_shin-kurashiki.jpg",
-        "local:vfx:k11_06_kotoba_shinkansen_fuji.mp4"
+        "https://commons.wikimedia.org/wiki/File:Shinkansen_N700_Series_Bullet_Train_Tokyo_Station_2_by_Don_Ramey_Logan.webm",
+        "https://commons.wikimedia.org/wiki/File:JR-East-Tokyo-STA_Home22-23.jpg"
       ]
     }
   ]
