@@ -1,0 +1,113 @@
+{
+  "stage": "find",
+  "issue": 366,
+  "title": "娘が嫁ぐ前夜、ずっと無口だった父が玄関で「靴を磨きながら」最後にかけたたった一言",
+  "date": "2026-12-26",
+  "source": "家族心理学・親子関係エッセイ調査コラム",
+  "style": "kotoba",
+  "kicker": "家族の本音",
+  "speaker": "aivis:まお/おちつき",
+  "pace": {
+    "speed": 1.07,
+    "line_pause": 0.14,
+    "scene_pause": 0.22
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3",
+    "file:stories/media/2026-12-26-kenh12-musume-kekkon-zenya-mukuchi-chichi/shot_01.jpg",
+    "file:stories/media/2026-12-26-kenh12-musume-kekkon-zenya-mukuchi-chichi/shot_02.jpg",
+    "file:stories/media/2026-12-26-kenh12-musume-kekkon-zenya-mukuchi-chichi/shot_03.jpg",
+    "file:stories/media/2026-12-26-kenh12-musume-kekkon-zenya-mukuchi-chichi/shot_04.jpg",
+    "file:stories/media/2026-12-26-kenh12-musume-kekkon-zenya-mukuchi-chichi/shot_05.jpg",
+    "file:stories/media/2026-12-26-kenh12-musume-kekkon-zenya-mukuchi-chichi/shot_06.jpg",
+    "file:stories/media/2026-12-26-kenh12-musume-kekkon-zenya-mukuchi-chichi/shot_07.jpg",
+    "file:stories/media/2026-12-26-kenh12-musume-kekkon-zenya-mukuchi-chichi/shot_08.jpg",
+    "file:stories/media/2026-12-26-kenh12-musume-kekkon-zenya-mukuchi-chichi/shot_09.jpg",
+    "file:stories/media/2026-12-26-kenh12-musume-kekkon-zenya-mukuchi-chichi/shot_10.jpg",
+    "file:stories/media/2026-12-26-kenh12-musume-kekkon-zenya-mukuchi-chichi/shot_11.jpg",
+    "file:stories/media/2026-12-26-kenh12-musume-kekkon-zenya-mukuchi-chichi/shot_12.jpg",
+    "file:stories/media/2026-12-26-kenh12-musume-kekkon-zenya-mukuchi-chichi/shot_13.jpg",
+    "file:stories/media/2026-12-26-kenh12-musume-kekkon-zenya-mukuchi-chichi/shot_14.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.68
+  },
+  "scenes": [
+    {
+      "label": "昔から無口だった父",
+      "lines": [
+        {
+          "text": "親の本当の愛情は、上手な言葉ではなく",
+          "quote": true
+        },
+        "「娘が家を出る最後の夜」の背中に表れます。",
+        "昔から不器用で、家にいても無口だった父。",
+        "授業参観も運動会も一番後ろに立つだけで、",
+        "褒められた記憶さえほとんどありませんでした。"
+      ]
+    },
+    {
+      "label": "結婚報告の日の「そうか」",
+      "lines": [
+        "結婚が決まり、彼を連れて挨拶した日も、",
+        "母は涙ぐんで喜んでくれたのに、父はただ、",
+        {
+          "text": "「そうか。体に気をつけてやりなさい」",
+          "yellow": true
+        },
+        "湯呑みを見つめたまま、それだけ言いました。",
+        "少し寂しくて、やっぱり遠い人だと思いました。"
+      ]
+    },
+    {
+      "label": "荷造りを終えた深夜の玄関",
+      "lines": [
+        "そして実家で過ごす、式の前日の夜更け。",
+        "段ボールに囲まれた自分の部屋で目が覚め、",
+        "水を飲もうと暗い廊下を降りていった時です。",
+        "玄関の小さな常夜灯だけがぼんやり灯り、",
+        {
+          "text": "丸くなった父の背中がそこにありました。",
+          "strong": true
+        }
+      ]
+    },
+    {
+      "label": "何度も磨かれた白い靴",
+      "lines": [
+        "父が古い布で丁寧に磨いていたのは、",
+        "明日私が履いていく、新しいパンプスでした。",
+        "そして下駄箱の奥には、小さな頃の運動靴や",
+        "高校のローファーまで綺麗に並んでいました。",
+        {
+          "text": "「大事な日の前は、いつも父さんが磨いてたのよ」",
+          "strong": true
+        },
+        "いつの間にか隣に立った母が教えてくれました。"
+      ]
+    },
+    {
+      "label": "振り返らずにくれた一言",
+      "lines": [
+        "私の気配に気づいた父は、振り返らないまま",
+        "靴をそっと揃えて、震える声で言いました。",
+        {
+          "text": "「しんどい時は、いつでも帰ってきなさい」",
+          "yellow": true
+        },
+        "「ここはずっと、お前の家だからな」",
+        "何も言わないのではなく、言えなかった優しさ。",
+        "あの一言が、今も私の一番のお守りです。"
+      ]
+    }
+  ]
+}
