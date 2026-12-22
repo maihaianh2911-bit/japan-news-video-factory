@@ -214,7 +214,7 @@
                                          "pick":  "3-1"
                                      },
                                      {
-                                         "move":  "zoom-out",
+                                         "move":  "pull-back",
                                          "pick":  "10-1"
                                      }
                                  ]
@@ -239,7 +239,7 @@
                                          "pick":  "17-1"
                                      },
                                      {
-                                         "move":  "drift",
+                                         "move":  "pan-left",
                                          "pick":  "15-4"
                                      }
                                  ]
