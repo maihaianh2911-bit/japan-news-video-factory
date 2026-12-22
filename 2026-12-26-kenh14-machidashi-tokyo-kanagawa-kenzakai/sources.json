@@ -1,0 +1,246 @@
+{
+  "demo": false,
+  "duration_seconds": 72.71,
+  "release": {
+    "url": "",
+    "published": "2026-12-26",
+    "publisher": "国土地理院 地図データ・町田市史『三多摩東京府移管史料』",
+    "title": "ほぼ神奈川県に食い込んでいるのに「東京都」！？市外局番まで神奈川と同じ「町田市」の県境ミステリー"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Machida_city.jpg",
+      "title": "Machida city.jpg",
+      "creator": "かなえゆうじん",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Odakyu-machida-station.jpg",
+      "title": "Odakyu-machida-station.jpg",
+      "creator": "machiro",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hashimoto,_Sagamihara.jpg",
+      "title": "Hashimoto, Sagamihara.jpg",
+      "creator": "Phronimoi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:100_views_edo_042.jpg",
+      "title": "100 views edo 042.jpg",
+      "creator": "Utagawa Hiroshige",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Sakaigawa.JPEG",
+      "title": "Sakaigawa.JPEG",
+      "creator": "Σ64",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kirari-Machida.jpg",
+      "title": "Kirari-Machida.jpg",
+      "creator": "machiro",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "神奈川へ突き刺さる東京都",
+      "headline": "",
+      "lines": [
+        "神奈川県のど真ん中に半島のように鋭く突き刺さっているのに、住所は「東京都」という不思議な街、町田市。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "かながわけんのどまんなかにはんとうのようにするどくつきささっているのに、じゅうしょはとうきょうとというふしぎなまち、まちだし。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "三方を神奈川3政令市に包囲",
+      "headline": "東・西・南の三方を神奈川県の巨大都市に囲まれた地形",
+      "lines": [
+        "周囲を見渡すと横浜市、川崎市、相模原市という神奈川県の3大都市に三方をぐるりと囲まれ、よく「神奈川県町田市」と間違えられます。"
+      ],
+      "visual": "photo",
+      "value": "横浜・川崎・相模原に包囲",
+      "evidence": "",
+      "say": [
+        "しゅういをみわたすとよこはまし、かわさきし、さがみはらしというかながわけんのさんだいとしにさんぽうをぐるりとかこまれ、よくかながわけんまちだしとまちがえられます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Machida_city.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Machida_city.jpg"
+      ]
+    },
+    {
+      "label": "市外局番まで相模原と同じ",
+      "headline": "東京なのに「03」ではなく神奈川側と同じ電話エリア",
+      "lines": [
+        "しかも町田駅のすぐ南側を流れる境川を一歩渡ればもう神奈川県相模原市で、固定電話の市外局番まで東京の03ではなく相模原と同じエリアを使っています。"
+      ],
+      "visual": "photo",
+      "value": "市外局番も相模原と同じ",
+      "evidence": "",
+      "say": [
+        "しかもまちだえきのすぐみなみがわをながれるさかいがわをいっぽわたればもうかながわけんさがみはらしで、こていでんわのしがいきょくばんまでとうきょうのゼロサンではなくさがみはらとおなじエリアをつかっています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Odakyu-machida-station.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Odakyu-machida-station.jpg"
+      ]
+    },
+    {
+      "label": "実は明治26年まで神奈川県だった",
+      "headline": "驚き！明治時代の前半まで町田は本当に「神奈川県」だった",
+      "lines": [
+        "実はそれもそのはず、明治26年まで町田を含む多摩地域はすべて本当に「神奈川県」の一部だったのです。"
+      ],
+      "visual": "photo",
+      "value": "明治26年まで本当に神奈川県",
+      "evidence": "",
+      "say": [
+        "じつはそれもそのはず、めいじにじゅうろくねんまでまちだをふくむたまちいきはすべてほんとうにかながわけんのいちぶだったのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Hashimoto,_Sagamihara.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Hashimoto,_Sagamihara.jpg"
+      ]
+    },
+    {
+      "label": "東京の水源・玉川上水を守る大移管",
+      "headline": "東京の飲み水「多摩川と玉川上水」を守るため丸ごと東京へ",
+      "lines": [
+        "当時コレラの流行に悩んだ東京は、飲み水の命綱である多摩川と玉川上水の水源を自分たちで守るため、多摩地域を丸ごと神奈川県から東京へ編入しました。"
+      ],
+      "visual": "photo",
+      "value": "コレラ対策で東京へ移管",
+      "evidence": "",
+      "say": [
+        "とうじコレラのりゅうこうになやんだとうきょうは、のみみずのいのちづなであるたまがわとたまがわじょうすいのすいげんをじぶんたちでまもるため、たまちいきをまるごとかながわけんからとうきょうへへんにゅうしました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:100_views_edo_042.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:100_views_edo_042.jpg"
+      ]
+    },
+    {
+      "label": "境川の蛇行が生んだギザギザ県境",
+      "headline": "曲がりくねった「境川」を真っ直ぐ直して飛び地が続出",
+      "lines": [
+        "その時、南へ細長く流れる「境川」をそのまま県境にしたため、町田だけが神奈川県の懐へ深く突き刺さる形になりました。",
+        "しかも昔クネクネ曲がっていた川を工事で真っ直ぐ直したせいで川向こうに小さな飛び地が生まれ、令和の今も相模原市と少しずつ県境を交換し続けています。"
+      ],
+      "visual": "photo",
+      "value": "川の蛇行で今も県境を変更中",
+      "evidence": "",
+      "say": [
+        "そのとき、みなみへほそながくながれるさかいがわをそのままけんざかいにしたため、まちだだけがかながわけんのふところへふかくつきささるかたちになりました。",
+        "しかもむかしクネクネまがっていたかわをこうじでまっすぐなおしたせいでかわむこうにちいさなとびちがうまれ、れいわのいまもさがみはらしとすこしずつけんざかいをこうかんしつづけています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Sakaigawa.JPEG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Sakaigawa.JPEG"
+      ]
+    },
+    {
+      "label": "東京と神奈川をつなぐ43万都市",
+      "headline": "東京の行政と神奈川の交通網が交差する唯一無二の街",
+      "lines": [
+        "小田急線とJR横浜線が交わる人口43万人の町田市は、東京と神奈川の文化が溶け合う活気あふれる玄関口になりました。",
+        "あの不思議な出っ張りには、明治時代に東京の飲み水を守ろうとした歴史がくっきりと刻まれているのです。"
+      ],
+      "visual": "photo",
+      "value": "人口43万人の商業拠点",
+      "evidence": "",
+      "say": [
+        "おだきゅうせんとジェイアールよこはませんがまじわるじんこうよんじゅうさんまんにんのまちだしは、とうきょうとかながわのぶんかがとけあうかっきあふれるげんかんぐちになりました。",
+        "あのふしぎなでっぱりには、めいじじだいにとうきょうののみみずをまもろうとしたれきしがくっきりときざまれているのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Kirari-Machida.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kirari-Machida.jpg"
+      ]
+    }
+  ]
+}
