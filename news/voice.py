@@ -318,10 +318,16 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
         try:
             with urlopen(Request(aivis_base + "/version"), timeout=2.5):
                 _ACTIVE_BASE_URL = aivis_base
-        except Exception:
-            print(f"warning: AivisSpeech unavailable at {aivis_base}; falling back to VOICEVOX", flush=True)
-            use_aivis = False
-            _ACTIVE_BASE_URL = os.environ.get("VOICEVOX_URL") or VOICEVOX
+        except Exception as exc:
+            if os.environ.get("ALLOW_AIVIS_FALLBACK") == "1":
+                print(f"warning: AivisSpeech unavailable at {aivis_base}; falling back to VOICEVOX", flush=True)
+                use_aivis = False
+                _ACTIVE_BASE_URL = os.environ.get("VOICEVOX_URL") or VOICEVOX
+            else:
+                raise RuntimeError(
+                    f"AivisSpeech requested ({speaker_choice!r}) but unavailable at {aivis_base} "
+                    f"(silent male VOICEVOX fallback is disabled)"
+                ) from exc
     ids = {}
     speakers_list = None
 

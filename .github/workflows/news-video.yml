@@ -164,6 +164,7 @@ jobs:
             # a story with picture effects ("fx") or display-font frames gets libraries and display fonts
             if [[ "$STAGE" == "render" ]] && python -c "import json,sys; d=json.load(open(sys.argv[1], encoding='utf-8')); sys.exit(0 if any((d.get('fx') or {}).values()) or d.get('style') in ('neon','chiri','edo','yasei','okane','ura','shoku','jinja','tabi','jintai','2ch','kiroku','kagaku','magazine','story','kotoba','otona','showa_cinema') else 1)" "stories/$STORY.json"; then echo "fx=yes" >> "$GITHUB_OUTPUT"; fi
             if [[ "$STAGE" == "render" ]] && python -c "import json,sys; sys.exit(0 if json.load(open(sys.argv[1], encoding='utf-8')).get('style') == 'chiri' else 1)" "stories/$STORY.json"; then echo "chiri=yes" >> "$GITHUB_OUTPUT"; fi
+            if [[ "$STAGE" == "render" ]] && python -c "import json,sys; d=json.load(open(sys.argv[1], encoding='utf-8')); sys.exit(0 if str(d.get('speaker') or '').strip().lower().startswith('aivis') else 1)" "stories/$STORY.json"; then echo "aivis=yes" >> "$GITHUB_OUTPUT"; fi
           fi
           # the offline check draws the sample with every effect on (tools/fx_test.py)
           if [[ "$MODE" == "check" ]]; then echo "fx=yes" >> "$GITHUB_OUTPUT"; fi
@@ -470,6 +471,55 @@ jobs:
             sleep 2
           done
           if [[ -n "$USED_DOCKER" ]]; then docker logs voicevox || true; else cat "${RUNNER_TEMP:-/tmp}/voicevox.log" || true; fi
+          exit 1
+      - name: Bộ nhớ đệm AivisSpeech 1.3.1 (Linux CPU)
+        if: steps.plan.outputs.aivis == 'yes'
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/aivisspeech-1.3.1
+            ~/.local/share/AivisSpeech-Engine
+          key: aivisspeech-linux-x64-1.3.1-mao-v1
+      - name: Start AivisSpeech female voice engine (Channel 12)
+        if: steps.plan.outputs.aivis == 'yes'
+        run: |
+          export XDG_DATA_HOME="$HOME/.local/share"
+          AV_DIR="$HOME/.cache/aivisspeech-1.3.1"
+          AV_DATA="$XDG_DATA_HOME/AivisSpeech-Engine"
+          command -v 7z >/dev/null 2>&1 || { sudo apt-get update -qq && sudo apt-get install -y -qq p7zip-full; }
+          AV_BIN=$(find "$AV_DIR" -maxdepth 3 -type f -name "run" 2>/dev/null | head -n1 || true)
+          if [[ -z "$AV_BIN" ]]; then
+            mkdir -p "$AV_DIR"
+            curl -fsSL --retry 4 --retry-delay 5 -o "$AV_DIR/aivis.7z.001" \
+              "https://github.com/Aivis-Project/AivisSpeech-Engine/releases/download/1.3.1/AivisSpeech-Engine-Linux-x64-1.3.1.7z.001"
+            7z x -y -bd -o"$AV_DIR" "$AV_DIR/aivis.7z.001" >/dev/null
+            rm -f "$AV_DIR/aivis.7z.001"
+            AV_BIN=$(find "$AV_DIR" -maxdepth 3 -type f -name "run" | head -n1)
+          fi
+          chmod +x "$AV_BIN"
+          if ! find "$AV_DATA" -name "*.aivmx" 2>/dev/null | grep -q .; then
+            mkdir -p "$AV_DATA"
+            REL_BASE="https://github.com/${GITHUB_REPOSITORY}/releases/download/cinema-v3-assets"
+            for part in aivisspeech-voices-appdata-part1.zip aivisspeech-voices-appdata-part2.zip; do
+              curl -fsSL --retry 4 --retry-delay 5 -o "${RUNNER_TEMP:-/tmp}/$part" "$REL_BASE/$part"
+              python3 -m zipfile -e "${RUNNER_TEMP:-/tmp}/$part" "$AV_DATA"
+              rm -f "${RUNNER_TEMP:-/tmp}/$part"
+            done
+            # Remove Windows path cache so AivisSpeech scans Linux .aivmx paths cleanly on boot
+            rm -f "$AV_DATA/aivm_infos_cache.json"
+          elif grep -q 'C:\\' "$AV_DATA/aivm_infos_cache.json" 2>/dev/null; then
+            rm -f "$AV_DATA/aivm_infos_cache.json"
+          fi
+          RUNNER_TRACKING_ID="" XDG_DATA_HOME="$XDG_DATA_HOME" nohup "$AV_BIN" --host 127.0.0.1 --port 10101 \
+            </dev/null >"${RUNNER_TEMP:-/tmp}/aivisspeech.log" 2>&1 &
+          for attempt in $(seq 1 75); do
+            if curl --fail --silent --max-time 5 http://127.0.0.1:10101/speakers | grep -q 'まお'; then
+              echo "AivisSpeech 1.3.1 ready with speaker まお on 127.0.0.1:10101"
+              exit 0
+            fi
+            sleep 2
+          done
+          cat "${RUNNER_TEMP:-/tmp}/aivisspeech.log" || true
           exit 1
       - name: Voice and render
         id: render

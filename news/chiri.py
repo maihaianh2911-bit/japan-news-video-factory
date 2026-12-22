@@ -1102,7 +1102,7 @@ class ChiriEngine:
         if mspec.get("impact") and badge_alpha > 0.05:
             frame = draw_impact_overlay(frame, mspec["impact"], to_screen, t_abs, placed_boxes=placed_boxes)
 
-        min_badge_y = 330 if is_hook_scene else 368
+        min_badge_y = 372 if is_hook_scene else 442
         if badge_alpha > 0.02:
             for badge in mspec.get("badges") or ():
                 fin = 0.0 if is_hook_scene else float(badge.get("fade_in", 0.0))

@@ -767,7 +767,7 @@ def kurashi(spec):
             avail_h = (1100 if foot_note else 1142) - top_y
             pitch_y = avail_h // count
             for idx, row in enumerate(rows[:4]):
-                appear = out_cubic((moment - 0.10 - idx * 0.24) / 0.48)
+                appear = out_cubic((moment - 0.06 - idx * 0.14) / 0.34)
                 if appear <= 0:
                     continue
                 cy0 = (top_y + idx * pitch_y) * S
@@ -782,12 +782,12 @@ def kurashi(spec):
                 mid_y = (cy0 + cy1) // 2 - (12 * S if "share" in row else 0)
                 lsz = next((sz for sz in range(38, 26, -2) if display(sz * S).getlength(lbl_txt) <= 390 * S), 26)
                 d.text((108 * S, mid_y), lbl_txt, font=display(lsz * S),
-                       fill=(*IVORY, round(255 * appear)), anchor="lm", stroke_width=3 * S, stroke_fill=(12, 9, 7))
+                       fill=(*IVORY, round(255 * appear)), anchor="lm", stroke_width=3 * S, stroke_fill=(12, 9, 7, round(245 * appear)))
                 val_str = f"{edo_txt} → {mod_txt}" if edo_txt and mod_txt else (mod_txt or edo_txt)
                 vsz = next((sz for sz in range(42, 26, -2) if display(sz * S).getlength(val_str) <= 450 * S), 26)
                 vcol = (255, 214, 92) if accent else (246, 228, 178)
                 d.text(((W - 108) * S, mid_y), val_str, font=display(vsz * S),
-                       fill=(*vcol, round(255 * appear)), anchor="rm", stroke_width=4 * S, stroke_fill=(12, 9, 7))
+                       fill=(*vcol, round(255 * appear)), anchor="rm", stroke_width=4 * S, stroke_fill=(12, 9, 7, round(245 * appear)))
                 if "share" in row:
                     bar_y = cy1 - 22 * S
                     bar_w = (W - 216) * S
@@ -861,11 +861,11 @@ def jintai_zu(spec):
             mid_y = (cy0 + cy1) // 2 - (12 * S if "share" in row else 0)
             lsz = next((sz for sz in range(38, 26, -2) if gothic(sz * S).getlength(lbl_txt) <= 450 * S), 26)
             d.text((108 * S, mid_y), lbl_txt, font=gothic(lsz * S),
-                   fill=(236, 254, 255, round(255 * appear)), anchor="lm", stroke_width=3 * S, stroke_fill=(4, 10, 14))
+                   fill=(236, 254, 255, round(255 * appear)), anchor="lm", stroke_width=3 * S, stroke_fill=(4, 10, 14, round(245 * appear)))
             vsz = next((sz for sz in range(42, 26, -2) if gothic(sz * S).getlength(val_txt) <= 390 * S), 26)
             vcol = (255, 102, 128) if accent else (79, 240, 200)
             d.text(((W - 108) * S, mid_y), val_txt, font=gothic(vsz * S),
-                   fill=(*vcol, round(255 * appear)), anchor="rm", stroke_width=4 * S, stroke_fill=(4, 10, 14))
+                   fill=(*vcol, round(255 * appear)), anchor="rm", stroke_width=4 * S, stroke_fill=(4, 10, 14, round(245 * appear)))
             if "share" in row:
                 bar_y = cy1 - 22 * S
                 bar_w = (W - 216) * S
