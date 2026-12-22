@@ -1,0 +1,89 @@
+{
+  "stage": "find",
+  "issue": 365,
+  "title": "50代を過ぎて気づく「本当に優しい人」と「ただ調子がいいだけの人」の決定的な違い",
+  "date": "2026-12-26",
+  "source": "対人心理学・中高年人間関係ウェルビーイング研究",
+  "style": "otona",
+  "kicker": "大人の心理",
+  "masthead": "50代を過ぎてやっと気づく\n「本当に優しい人」の決定的な違い",
+  "pace": {
+    "speed": 1.14,
+    "line_pause": 0.12,
+    "scene_pause": 0.2
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3",
+    "file:stories/media/2026-12-26-kenh13-50dai-hontouni-yasashii-hito-kyoutsuuten/shot_01.jpg",
+    "file:stories/media/2026-12-26-kenh13-50dai-hontouni-yasashii-hito-kyoutsuuten/shot_02.jpg",
+    "file:stories/media/2026-12-26-kenh13-50dai-hontouni-yasashii-hito-kyoutsuuten/shot_03.jpg",
+    "file:stories/media/2026-12-26-kenh13-50dai-hontouni-yasashii-hito-kyoutsuuten/shot_04.jpg",
+    "file:stories/media/2026-12-26-kenh13-50dai-hontouni-yasashii-hito-kyoutsuuten/shot_05.jpg",
+    "file:stories/media/2026-12-26-kenh13-50dai-hontouni-yasashii-hito-kyoutsuuten/shot_06.jpg",
+    "file:stories/media/2026-12-26-kenh13-50dai-hontouni-yasashii-hito-kyoutsuuten/shot_07.jpg",
+    "file:stories/media/2026-12-26-kenh13-50dai-hontouni-yasashii-hito-kyoutsuuten/shot_08.jpg",
+    "file:stories/media/2026-12-26-kenh13-50dai-hontouni-yasashii-hito-kyoutsuuten/shot_09.jpg",
+    "file:stories/media/2026-12-26-kenh13-50dai-hontouni-yasashii-hito-kyoutsuuten/shot_10.jpg",
+    "file:stories/media/2026-12-26-kenh13-50dai-hontouni-yasashii-hito-kyoutsuuten/shot_11.jpg",
+    "file:stories/media/2026-12-26-kenh13-50dai-hontouni-yasashii-hito-kyoutsuuten/shot_12.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.68
+  },
+  "scenes": [
+    {
+      "label": "耳ざわりの良い言葉の正体",
+      "lines": [
+        {
+          "text": "若い頃は笑顔で褒めてくれる人を優しいと思い、50代を過ぎると「言葉より行動」だけが見えるようになります。",
+          "say": "わかいころはえがおでほめてくれるひとをやさしいとおもい、ごじゅうだいをすぎるとことばよりこうどうだけがみえるようになります。",
+          "quote": true
+        },
+        "誰にでも「いつでも頼ってね」と調子よく声をかける人ほど、いざ自分が困った時には驚くほど静かに姿を消します。",
+        "自分が嫌われたくないだけの愛想と、相手を大切に思う優しさは、似ているようで根っこが正反対だからです。"
+      ]
+    },
+    {
+      "label": "立場の弱い人への振る舞い",
+      "lines": [
+        {
+          "text": "人間の本質が一番はっきり出るのは、自分に利益をくれない相手と接する何気ない瞬間です。",
+          "yellow": true
+        },
+        "お店の店員さんや宅配の配達員さんに、誰が見ていなくても「ありがとうございます」と穏やかに目を見て言える人。",
+        "その場にいない人の悪口が始まった時、一緒になって盛り上がらず、そっと話題を変えられる人こそ信用できる大人です。"
+      ]
+    },
+    {
+      "label": "相手の尊厳を守る静かな配慮",
+      "lines": [
+        "本当に優しい人は、お世辞が上手くない代わりに、小さな約束の時間と預かった秘密を必ず守ります。",
+        "時には耳の痛いことでも2人きりの場でそっと伝えてくれ、人前では決して相手に恥をかかせません。",
+        {
+          "text": "「してあげたこと」を恩着せがましく語らず、相手が気を使わない距離でそっと手を差し伸べるのです。",
+          "yellow": true
+        }
+      ]
+    },
+    {
+      "label": "後半の人生で大切にしたい縁",
+      "lines": [
+        "50代からの人間関係は、無理に友人の数を増やす必要などまったくありません。",
+        "調子のいい言葉に振り回される場所から静かに離れ、不器用でも誠実な人を2人か3人だけ大切にする。",
+        {
+          "text": "そんな静かで嘘のないつながりこそが、これからの人生を一番温かく豊かに守ってくれます。",
+          "yellow": true
+        }
+      ]
+    }
+  ]
+}
