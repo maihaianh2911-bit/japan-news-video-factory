@@ -774,6 +774,48 @@ def main():
         "custom.py blocks trial=true bypass, enforces AI storyboards on kotoba/otona/ura, blocks okane diagram callouts, and rejects foreign/wrong-shrine/wrong-drug/watermarked picks",
     ))
 
+    # 22/12/2026 14-channel AI 9:16 storyboard 3-tier lock (Tier A 100% + kotoba AivisSpeech, Tier B AI backbone, foreign prop guards)
+    k12_missing_aivis = any(
+        "aivis:" in p
+        for p in custom.ai_fleet_problems({
+            "style": "kotoba", "date": "2026-12-26", "stage": "script",
+            "scenes": [{"lines": ["妻が高熱で寝込んだ夜。"]}],
+        })
+    )
+    k12_with_aivis_ok = not custom.ai_fleet_problems({
+        "style": "kotoba", "date": "2026-12-26", "stage": "script", "speaker": "aivis:まお/おちつき",
+        "scenes": [{"lines": ["妻が高熱で寝込んだ夜。"]}],
+    })
+    k06_low_ai_blocked = any(
+        "Tier-B AI-backbone" in p
+        for p in custom.ai_fleet_problems({
+            "style": "showa_cinema", "date": "2026-12-26", "stage": "render",
+            "searches": ["file:stories/media/x/shot_01.jpg", "wiki:ブラウン管"],
+            "scenes": [{"photo": [{"pick": "1-1"}] * 4 + [{"pick": "2-1"}] * 10, "lines": ["昭和の茶の間。"]}],
+        })
+    )
+    k06_high_ai_ok = not custom.ai_fleet_problems({
+        "style": "showa_cinema", "date": "2026-12-26", "stage": "render",
+        "searches": ["file:stories/media/x/shot_01.jpg", "wiki:国鉄"],
+        "scenes": [{"photo": [{"pick": "1-1"}] * 10 + [{"pick": "2-1"}] * 4, "lines": ["昭和の茶の間。"]}],
+    })
+    showa_story = {"style": "showa_cinema", "title": "昭和のブラウン管テレビ", "scenes": [{"lines": ["茶の間のテレビ。"]}]}
+    okane_story = {"style": "okane", "title": "冬の電源タップNG3選", "scenes": [{"lines": ["延長コードの発火。"]}]}
+    edo_story = {"style": "edo", "title": "江戸の損料屋と風呂敷", "scenes": [{"lines": ["火事と風呂敷。"]}]}
+    extra_foreign_blocked = (
+        bool(custom.pick_metadata_problems(showa_story, {"title": "File:RCA 630-TS Television.jpg", "page": "https://commons.wikimedia.org"}, "1-1", 1))
+        and bool(custom.pick_metadata_problems(showa_story, {"title": "File:CRTslowmotion PetesDragon.jpg", "page": "https://commons.wikimedia.org"}, "2-1", 2))
+        and bool(custom.pick_metadata_problems(showa_story, {"title": "File:Antenna-178969.jpg", "description": "Mikkeli, Finland", "page": "https://commons.wikimedia.org"}, "3-1", 3))
+        and bool(custom.pick_metadata_problems(showa_story, {"title": "File:A television antenna in Kakinada.JPG", "page": "https://commons.wikimedia.org"}, "4-1", 3))
+        and bool(custom.pick_metadata_problems(okane_story, {"title": "File:Soviet shaver power cord.jpg", "page": "https://commons.wikimedia.org"}, "5-1", 1))
+        and bool(custom.pick_metadata_problems(okane_story, {"title": "File:2009-365-319 One Power Strip to Rule Them All.jpg", "page": "https://commons.wikimedia.org"}, "6-1", 3))
+        and bool(custom.pick_metadata_problems(edo_story, {"title": "File:Furoshiki-wrapped Christmas gift.jpg", "page": "https://commons.wikimedia.org"}, "7-1", 2))
+    )
+    checks.append((
+        k12_missing_aivis and k12_with_aivis_ok and k06_low_ai_blocked and k06_high_ai_ok and extra_foreign_blocked,
+        "ai_fleet_problems locks 14-channel 3-tier AI 9:16 ratios, kotoba AivisSpeech まお speaker, and blocks foreign props (RCA/Disney/Finland/India/Soviet/Xmas)",
+    ))
+
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")

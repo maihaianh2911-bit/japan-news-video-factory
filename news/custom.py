@@ -514,6 +514,7 @@ def validate(data, name=None):
         problems += neon_problems(data)
         problems += chiri_problems(data)
         problems += kotoba_problems(data)
+        problems += ai_fleet_problems(data)
         problems += ai_prose_problems(data, name)
     return problems
 
@@ -521,6 +522,19 @@ def validate(data, name=None):
 TEN_CHANNEL_STYLES = ("magazine", "kagaku", "jintai", "yasei", "ura", "kiroku", "okane", "edo", "shoku", "jinja", "tabi", "2ch",
                       "kotoba", "otona", "showa_cinema")
 CINEMA_V3_FROM = "2026-12-23"
+AI_FLEET_LOCK_FROM = "2026-12-26"
+AI_TIER_A_STYLES = ("ura", "kotoba", "otona")
+AI_TIER_B_MIN_RATIOS = {
+    "showa_cinema": 0.65,
+    "kagaku": 0.55,
+    "jintai": 0.55,
+    "okane": 0.50,
+    "shoku": 0.45,
+    "jinja": 0.35,
+    "tabi": 0.35,
+    "edo": 0.30,
+}
+AI_HOOK_REQUIRED_STYLES = ("ura", "kotoba", "otona", "showa_cinema", "jintai")
 AI_TRANSLATIONESE_BANNED = (
     "文字どおり",
     "文字通り",
@@ -1889,6 +1903,71 @@ def kotoba_problems(data):
     return problems
 
 
+def ai_fleet_problems(data):
+    """Canonical 14-channel AI 9:16 storyboard & AivisSpeech voice gates (locked 22/12/2026).
+    Prevents any regression that strips custom `file:` AI storyboards from Tier A (K05/K12/K13 = 100% AI)
+    or Tier B (K02/K03/K06/K07/K08/K09/K10/K11 = AI backbone) channels, or drops K12's female AivisSpeech voice."""
+    d_str = data.get("date") if isinstance(data.get("date"), str) else ""
+    if not (len(d_str) >= 10 and d_str[:10] >= CINEMA_V3_FROM and not data.get("trial")):
+        return []
+    st = str(data.get("style") or "")
+    locked = d_str[:10] >= AI_FLEET_LOCK_FROM
+    problems = []
+
+    if locked and st == "kotoba":
+        sp = str(data.get("speaker") or "").strip()
+        if not sp.lower().startswith("aivis"):
+            problems.append(
+                '"kotoba" (Channel 12 marital/family psychology) requires "speaker": "aivis:まお/おちつき" '
+                "(warm female AivisSpeech narrator; silent fallback to male VOICEVOX is forbidden)"
+            )
+
+    if data.get("stage") != "render":
+        return problems
+
+    scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
+    picks = [p for sc in scenes for p in picks_of(sc)]
+    if not picks:
+        return problems
+    searches = data.get("searches") or []
+
+    def _is_ai_shot(p_obj):
+        m = PICK.match(p_obj.get("pick", "")) if isinstance(p_obj, dict) else None
+        if not m or int(m[1]) > len(searches):
+            return False
+        q = str(searches[int(m[1]) - 1]).strip()
+        return q.startswith("file:") and not KIROKU_ZU_RE.search(q)
+
+    ai_cnt = sum(1 for p in picks if _is_ai_shot(p))
+
+    if st in AI_TIER_A_STYLES:
+        if ai_cnt < len(picks):
+            problems.append(
+                f'"{st}" (Tier-A 100% AI storyboard channel) requires 100% custom "file:" 9:16 AI shots '
+                f"and forbids Wikimedia substitutes (got {ai_cnt}/{len(picks)} AI shots)"
+            )
+    elif st in AI_TIER_B_MIN_RATIOS:
+        if locked:
+            req_ratio = AI_TIER_B_MIN_RATIOS[st]
+            if st in AI_HOOK_REQUIRED_STYLES and not _is_ai_shot(picks[0]):
+                problems.append(
+                    f'scene 1, picture 1: "{st}" 0.0s hook must be a custom "file:" 9:16 AI storyboard shot'
+                )
+            if ai_cnt / len(picks) < req_ratio:
+                problems.append(
+                    f'"{st}" (Tier-B AI-backbone channel) requires >= {int(req_ratio * 100)}% custom "file:" '
+                    f"9:16 AI storyboard shots (got {ai_cnt}/{len(picks)} = {ai_cnt * 100 // len(picks)}%)"
+                )
+        else:
+            min_v3 = max(3, int(len(picks) * 0.25))
+            if ai_cnt < min_v3:
+                problems.append(
+                    f'"{st}" requires custom "file:" 9:16 AI storyboard shots and forbids stripping AI assets '
+                    f"to 0 (got {ai_cnt}/{len(picks)}, need >= {min_v3})"
+                )
+    return problems
+
+
 def ai_prose_problems(data, name=""):
     """Cinema v3.0 `脱AI・翻訳調チェッカー` (active from 23/12/2026): blocks robotic English-to-Japanese translationese & AI essay clichés."""
     d_str = data.get("date") if isinstance(data.get("date"), str) else (name[:10] if isinstance(name, str) else "")
@@ -2149,9 +2228,17 @@ FOREIGN_GEO_RULES: tuple[tuple[str, tuple[str, ...], re.Pattern[str]], ...] = (
         ),
     ),
     (
-        "Sweden/Nordic",
-        ("スウェーデン", "ストックホルム", "北欧"),
-        re.compile(r"\b(?:stockholm|sweden|gula[\s_-]*sidorna|gothenburg)\b", re.I),
+        "Sweden/Nordic/Finland",
+        ("スウェーデン", "ストックホルム", "フィンランド", "ヘルシンキ", "北欧"),
+        re.compile(r"\b(?:stockholm|sweden|gula[\s_-]*sidorna|gothenburg|finland|mikkeli|helsinki)\b", re.I),
+    ),
+    (
+        "India/Russia/Soviet/SE-Asia",
+        ("インド", "ソ連", "ロシア", "モスクワ", "インドネシア"),
+        re.compile(
+            r"\b(?:india|kakinada|mumbai|delhi|kolkata|soviet|ussr|moscow|russia|indonesia|bromo|java)\b",
+            re.I,
+        ),
     ),
     (
         "Europe (NL/IT/FR/ES)",
@@ -2168,6 +2255,11 @@ FOREIGN_GEO_RULES: tuple[tuple[str, tuple[str, ...], re.Pattern[str]], ...] = (
     ),
 )
 WELLCOME_MUSEUM_RE = re.compile(r"\bwellcome[\s_-]*(?:images|collection|library)\b", re.I)
+FOREIGN_PROP_RE = re.compile(
+    r"\b(?:rca[\s_-]*630|petes?[\s_-]*dragon|one[\s_-]*power[\s_-]*strip[\s_-]*to[\s_-]*rule)\b",
+    re.I,
+)
+MODERN_XMAS_RE = re.compile(r"\bchristmas[\s_-]*gift\b", re.I)
 FUSHIMI_INARI_RE = re.compile(r"fushimi[\s_-]*inari|伏見稲荷|senbon[\s_-]*torii|千本鳥居", re.I)
 WRONG_ANTIDEPRESSANT_RE = re.compile(
     r"\b(?:paroxetine|paxil|fluoxetine|prozac|sertraline|zoloft|alprazolam|xanax|escitalopram|lexapro)\b"
@@ -2225,6 +2317,17 @@ def pick_metadata_problems(data: dict, res: dict, pick_id: str, scene_num: int, 
                     f"(matched {m.group(0)!r}) on Japan-domestic style {style_name!r}; use an authentic Japanese "
                     f"asset or a custom 9:16 AI illustration (file:)"
                 )
+        fp = FOREIGN_PROP_RE.search(meta)
+        if fp and not any(k in blob for k in ("アメリカ", "米国", "海外")):
+            out.append(
+                f"scene {scene_num}: picture {pick_id} ({title!r}) is a foreign Western appliance/media prop "
+                f"({fp.group(0)!r}) on Japanese style {style_name!r}; use a custom 9:16 Japanese AI illustration (file:)"
+            )
+        if style_name == "edo" and MODERN_XMAS_RE.search(meta) and "クリスマス" not in blob:
+            out.append(
+                f"scene {scene_num}: picture {pick_id} ({title!r}) is a modern Christmas gift photo on Edo-period "
+                f'style "edo"; use an authentic Edo artifact or custom 9:16 Edo AI illustration (file:)'
+            )
         if style_name != "jintai" and WELLCOME_MUSEUM_RE.search(meta) and not any(k in blob for k in ("イギリス", "英国", "西洋")):
             out.append(
                 f"scene {scene_num}: picture {pick_id} ({title!r}) is a Western Wellcome museum specimen on "
