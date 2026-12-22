@@ -1,0 +1,299 @@
+{
+  "demo": false,
+  "duration_seconds": 66.28,
+  "release": {
+    "url": "",
+    "published": "2026-12-26",
+    "publisher": "文部科学省 日本食品標準成分表・野菜調理栄養学データ",
+    "title": "健康のために食べているのにビタミンCが半分流れ出る…「ブロッコリー」のもったいないNGな洗い方・茹で方4選"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Broccolitray.jpg",
+      "title": "Broccolitray.jpg",
+      "creator": "Wikimedia Commons",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Bl%C3%BChende_Broccoli.JPG",
+      "title": "Blühende Broccoli.JPG",
+      "creator": "Wing",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Broccoli-leaf-big.jpg",
+      "title": "Broccoli-leaf-big.jpg",
+      "creator": "Etbe",
+      "license": "CC BY 2.5 au",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/au/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Bimi-broccoli.jpg",
+      "title": "Bimi-broccoli.jpg",
+      "creator": "Skippy0101",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kurashi-1.mp4",
+      "creator": "文部科学省『日本食品標準成分表』を基にコードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Sample_of_ascorbic_acid.jpg",
+      "title": "Sample of ascorbic acid.jpg",
+      "creator": "LHcheM",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_07.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Oliven_V1.jpg",
+      "title": "Oliven V1.jpg",
+      "creator": "Poyraz 72",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Katsuobushi_2.jpg",
+      "title": "Katsuobushi 2.jpg",
+      "creator": "fugzu",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_08.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "ビタミンCが半分流れ出る\n「ブロッコリー」のNG調理4選",
+      "lines": [
+        "栄養満点のはずが、ビタミンCが半分も流れ出る「ブロッコリー」のNGな調理法4選。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "水溶性のビタミンCはたっぷりのお湯茹で＋冷水さらしで急減",
+      "say": [
+        "えいようまんてんのはずが、ビタミンシーがはんぶんもながれでるブロッコリーのエヌジーなちょうりほうよんせん。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Broccolitray.jpg"
+      ]
+    },
+    {
+      "label": "第4位：上からシャワーでサッと洗う",
+      "headline": "つぼみの上から「流水をかけるだけ」で洗う",
+      "lines": [
+        "第4位は、切る前に蛇口の上からシャワーの水をサッとかけるだけで洗ったつもりになることです。",
+        "つぼみの表面は天然のロウ成分で水を傘のように弾くため、ボウルに水を張って頭を逆さに浸し、優しく振り洗いするのが正解です。"
+      ],
+      "visual": "photo",
+      "value": "第4位",
+      "evidence": "つぼみの表面は油分で水を弾く｜ボウルに逆さに浸して振り洗い",
+      "say": [
+        "だいよんいは、きるまえにじゃぐちのうえからシャワーのみずをサッとかけるだけであらったつもりになることです。",
+        "つぼみのひょうめんはてんねんのロウせいぶんでみずをかさのようにはじくため、ボウルにみずをはってあたまをさかさにひたし、やさしくふりあらいするのがせいかいです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Bl%C3%BChende_Broccoli.JPG"
+      ]
+    },
+    {
+      "label": "第3位：太い茎をそのまま捨てる",
+      "headline": "栄養が一番詰まった「太い茎」を切り落として捨てる",
+      "lines": [
+        "第3位は、上のつぼみだけを切り分けて、真ん中の「太い茎」を硬そうだからと捨ててしまうことです。",
+        "実は茎のほうがビタミンCも甘みも豊富なので、外側の硬い皮だけ厚めに剥いて輪切りにすればホクホクの絶品になります。"
+      ],
+      "visual": "photo",
+      "value": "第3位",
+      "evidence": "茎の中心部は房以上にビタミンCと食物繊維が豊富で甘みも強い",
+      "say": [
+        "だいさんいは、うえのつぼみだけをきりわけて、まんなかのふといくきをかたいからとすててしまうことです。",
+        "じつはくきのほうがビタミンシーもあまみもほうふなので、そとがわのかたいかわだけあつめにむいてわぎりにすればホクホクのぜっぴんになります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Broccoli-leaf-big.jpg",
+        "https://commons.wikimedia.org/wiki/File:Bimi-broccoli.jpg"
+      ]
+    },
+    {
+      "label": "第2位：茹でたあとに冷水へさらす",
+      "headline": "色止めのために「冷たい水」に浸けて冷ます",
+      "lines": [
+        "第2位は、火を通したあとのブロッコリーを、色を鮮やかにしようと「冷水」に浸けて冷ますことです。",
+        "水にさらした瞬間に残っていたビタミンまで水に溶け出し、つぼみが水分を吸ってベチャッと味が薄まってしまいます。"
+      ],
+      "visual": "photo",
+      "value": "第2位",
+      "evidence": "水に浸すほど水溶性ビタミンが流出＆水っぽく味がぼやける",
+      "say": [
+        "だいにいは、ひをとおしたあとのブロッコリーを、いろをあざやかにしようとれいすいにつけてさますことです。",
+        "みずにさらしたしゅんかんにのこっていたビタミンまでみずにとけだし、つぼみがすいぶんをすってベチャッとあじがうすまってしまいます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Sample_of_ascorbic_acid.jpg"
+      ]
+    },
+    {
+      "label": "第1位：たっぷりの熱湯でグラグラ茹でる",
+      "headline": "大鍋の熱湯で「グラグラ茹でて」お湯を捨てる",
+      "lines": [
+        "そして第1位は、大鍋にたっぷり沸かした熱湯でグラグラ茹でて、そのお湯をシンクへ流してしまうことです。",
+        "ブロッコリーのビタミンCとカリウムは水に溶けやすく、たっぷりのお湯で茹でると栄養の半分近くがお湯へ逃げてしまいます。",
+        "おすすめはフライパンに小房と水「大さじ3杯」だけを入れてフタをし、中火でたった3分蒸し焼きにする方法です。",
+        "ザルに広げてうちわで冷まし、仕上げにオリーブオイルと鰹節を和えれば、甘みも栄養も丸ごと味わえます。"
+      ],
+      "visual": "photo",
+      "value": "第1位",
+      "evidence": "お湯茹ででビタミンC約50％流出｜フライパン水大さじ3杯で3分蒸し焼き",
+      "say": [
+        "そしてだいいちいは、おおなべにたっぷりわかしたねっとうでグラグラゆでて、そのおゆをシンクへながしてしまうことです。",
+        "ブロッコリーのビタミンシーとカリウムはみずにとけやすく、たっぷりのおゆでゆでるとえいようのはんぶんちかくがおゆへにげてしまいます。",
+        "おすすめはフライパンにこぶさとみずおおさじさんばいだけをいれてフタをし、ちゅうびでたったさんぷんむしやきにするほうほうです。",
+        "ザルにひろげてうちわでさまし、しあげにオリーブオイルとかつおぶしをあえれば、あまみもえいようもまるごとあじわえます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Oliven_V1.jpg",
+        "https://commons.wikimedia.org/wiki/File:Katsuobushi_2.jpg",
+        ""
+      ]
+    }
+  ]
+}
