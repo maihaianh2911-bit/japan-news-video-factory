@@ -1,0 +1,254 @@
+{
+  "demo": false,
+  "duration_seconds": 81.77,
+  "release": {
+    "url": "",
+    "published": "2026-12-26",
+    "publisher": "吉田茂『回想十年』・宮内庁『昭和天皇実録』",
+    "title": "敗戦直後の混乱で誰も引き受けなかった首相の座…67歳の吉田茂が背負った覚悟と昭和天皇が7年間寄せ続けた異例の信頼"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shigeru_Yoshida_suit.jpg",
+      "title": "Shigeru Yoshida suit.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:GHQ_building_circa_1950.JPG",
+      "title": "GHQ building circa 1950.JPG",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shigeru_Yoshida_2.jpg",
+      "title": "Shigeru Yoshida 2.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Yoshida_visits_McArthur_1954.jpg",
+      "title": "Yoshida visits McArthur 1954.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kokyo0057.jpg",
+      "title": "Kokyo0057.jpg",
+      "creator": "Fg2",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Emperor_Showa_1956-11-face.jpg",
+      "title": "Emperor Showa 1956-11-face.jpg",
+      "creator": "投稿者が編集",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Yoshida_signs_San_Francisco_Peace_Treaty.jpg",
+      "title": "Yoshida signs San Francisco Peace Treaty.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Treaty_of_peace_with_japan.jpg",
+      "title": "Treaty of peace with japan.jpg",
+      "creator": "U.S. Department of State",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Emperor-Hirohito-Visits-Yokohama-February-1946.png",
+      "title": "Emperor-Hirohito-Visits-Yokohama-February-1946.png",
+      "creator": "Unknown, Mainichi Shimbun",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Former_residence.yoshida_shigeru.jpg",
+      "title": "Former residence.yoshida shigeru.jpg",
+      "creator": "ブルーノ・プラス",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shigeru_Yoshida_3.jpg",
+      "title": "Shigeru Yoshida 3.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "昭和21年5月の空白",
+      "headline": "極度の食糧難の中で空白となった戦後日本の首相の座",
+      "lines": [
+        "昭和21年5月、食糧難に揺れる東京で67歳の吉田茂に突然首相就任の打診が届きました。",
+        "組閣直前の鳩山一郎が公職から外され、激しい混乱の中で誰もが引き受けるのをためらった重責でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しょうわにじゅういちねんごがつ、しょくりょうなんにゆれるとうきょうでろくじゅうななさいのよしだしげるにとつぜんしゅしょうしゅうにんのだしんがとどきました。",
+        "そかくちょくぜんのはとやまいちろうがこうしょくからはずされ、はげしいこんらんのなかでだれもがひきうけるのをためらったじゅうせきでした。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "昭和21年5月",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Shigeru_Yoshida_suit.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Shigeru_Yoshida_suit.jpg",
+        "https://commons.wikimedia.org/wiki/File:GHQ_building_circa_1950.JPG"
+      ]
+    },
+    {
+      "label": "「金がなくなれば辞める」",
+      "headline": "「戦争で負けても外交で勝った歴史はある」と立った老外交官",
+      "lines": [
+        "政治家の経験も政党の地盤もなかった吉田は、ただ一言「金がなくなればいつ辞めてもいい」と条件を出して引き受けます。",
+        "「戦争に負けても外交で勝った歴史はある」と語り、占領軍との厳しい交渉へ一人で正面から向き合いました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "せいじかのけいけんもせいとうのじばんもなかったよしだは、ただひとこと、かねがなくなればいつやめてもいいとじょうけんをだしてひきうけます。",
+        "せんそうにまけてもがいこうでかったれきしはあるとかたり、せんりょうぐんとのきびしいこうしょうへひとりでしょうめんからむきあいました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "外務大臣から首相へ",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Shigeru_Yoshida_2.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Shigeru_Yoshida_2.jpg",
+        "https://commons.wikimedia.org/wiki/File:Yoshida_visits_McArthur_1954.jpg"
+      ]
+    },
+    {
+      "label": "皇居での誠実な内奏",
+      "headline": "どんな苦境も飾らず陛下に報告し続けた「臣茂」の礼節",
+      "lines": [
+        "毒舌で知られた吉田でしたが、皇居で昭和天皇に国政を報告する内奏の場では常に背筋を伸ばし礼を尽くしました。",
+        "厳しい交渉の現実も隠さず申し上げる誠実さに、昭和天皇は通算7年間にわたる在任中ずっと深い信頼を寄せられました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "どくぜつでしられたよしだでしたが、こうきょでしょうわてんのうにこくせいをほうこくするないそうのばではつねにせすじをのばしれいをつくしました。",
+        "きびしいこうしょうのげんじつもかくさずもうしあげるせいじつさに、しょうわてんのうはつうさんななねんかんにわたるざいにんちゅうずっとふかいしんらいをよせられました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "昭和天皇との対話",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Kokyo0057.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kokyo0057.jpg",
+        "https://commons.wikimedia.org/wiki/File:Emperor_Showa_1956-11-face.jpg"
+      ]
+    },
+    {
+      "label": "サンフランシスコ講和",
+      "headline": "批判を一身に引き受けて調印した独立回復への平和条約",
+      "lines": [
+        "まず経済の立て直しと国民の暮らしを最優先に据えた吉田は、粘り強い交渉で日本への食糧支援を次々と実現させます。",
+        "そして昭和26年9月、激しい批判を一身に背負いながらサンフランシスコ平和条約に署名し、日本の独立を取り戻しました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "まずけいざいのたてなおしとこくみんのくらしをさいゆうせんにすえたよしだは、ねばりづよいこうしょうでにほんへのしょくりょうしえんをつぎつぎとじつげんさせます。",
+        "そしてしょうわにじゅうろくねんくがつ、はげしいひはんをいっしんにせおいながらサンフランシスコへいわじょうやくにしょめいし、にほんのどくりつをとりもどしました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "昭和26年9月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Yoshida_signs_San_Francisco_Peace_Treaty.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Yoshida_signs_San_Francisco_Peace_Treaty.jpg",
+        "https://commons.wikimedia.org/wiki/File:Treaty_of_peace_with_japan.jpg"
+      ]
+    },
+    {
+      "label": "退任後も続いた絆",
+      "headline": "晩年の大磯まで変わらなかった陛下からのねぎらい",
+      "lines": [
+        "独立を見届けて政界を退いた後も、昭和天皇は折に触れて吉田の体調を気遣い、温かいねぎらいの言葉を贈られました。",
+        "神奈川県大磯町の旧吉田茂邸には、皇居へ向かう朝ごとに富士山を仰ぎ見た書斎と日本庭園が今も大切に残されています。",
+        "昭和42年10月、89歳で旅立った老宰相には戦後ただ一度の国葬が営まれ、皇居からも深い弔意の使者が遣わされました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "どくりつをみとどけてせいかいをしりぞいたあとも、しょうわてんのうはおりにふれてよしだのたいちょうをきづかい、あたたかいねぎらいのことばをおくられました。",
+        "かながわけんおおいそまちのきゅうよしだしげるていには、こうきょへむかうあさごとにふじさんをあおぎみたしょさいとにほんていえんがいまもたいせつにのこされています。",
+        "しょうわよんじゅうにねんじゅうがつ、はちじゅうきゅうさいでたびだったろうさいしょうにはせんごただいちどのこくそうがいとなまれ、こうきょからもふかいちょういのししゃがつかわされました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "神奈川県・大磯の邸宅",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Emperor-Hirohito-Visits-Yokohama-February-1946.png",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Emperor-Hirohito-Visits-Yokohama-February-1946.png",
+        "https://commons.wikimedia.org/wiki/File:Former_residence.yoshida_shigeru.jpg",
+        "https://commons.wikimedia.org/wiki/File:Shigeru_Yoshida_3.jpg"
+      ]
+    }
+  ]
+}
