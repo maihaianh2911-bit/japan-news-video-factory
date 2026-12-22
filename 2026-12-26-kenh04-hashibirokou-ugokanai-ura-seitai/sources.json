@@ -1,0 +1,298 @@
+{
+  "demo": false,
+  "duration_seconds": 70.97,
+  "release": {
+    "url": "",
+    "published": "2026-12-26",
+    "publisher": "東京上野恩賜公園動物園・アフリカ湿地帯鳥類生態研究",
+    "title": "なんでハシビロコウは数時間も「置物みたいにピクリとも動かん」くせに、人間にだけ深々とお辞儀するん？見た目と違いすぎる裏生態"
+  },
+  "photos": [
+    {
+      "page": "https://upload.wikimedia.org/wikipedia/commons/8/80/Shoebill_%28Balaeniceps_rex%29.webm",
+      "title": "Shoebill_%28Balaeniceps_rex%29.webm",
+      "creator": "upload.wikimedia.org",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "wiki_01.mp4",
+      "creator": "Wikimedia Commons / Bob Owen (CC BY 2.0, Ueno Zoo Shoebill)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "wiki_02.mp4",
+      "creator": "Wikimedia Commons / Guerin Nicolas (CC BY-SA 3.0, Balaeniceps rex)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "wiki_03.mp4",
+      "creator": "Wikimedia Commons / pelican (CC BY-SA 2.0, Ueno Zoo Shoebill)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "wiki_04.mp4",
+      "creator": "Wikimedia Commons / Hjalmar Gislason (CC BY 2.0, Shoebill)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Annectens.jpg",
+      "title": "Annectens.jpg",
+      "creator": "Takada@mex",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://upload.wikimedia.org/wikipedia/commons/8/80/Shoebill_%28Balaeniceps_rex%29.webm",
+      "title": "Shoebill_%28Balaeniceps_rex%29.webm",
+      "creator": "upload.wikimedia.org",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "wiki_05.mp4",
+      "creator": "Wikimedia Commons / Olaf Oliviero Riemer (CC BY-SA 3.0, Balaeniceps rex)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "wiki_06.mp4",
+      "creator": "Wikimedia Commons / Takada@mex (CC BY-SA 3.0, Protopterus dolloi)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "wiki_07.mp4",
+      "creator": "Wikimedia Commons / Jony Cooper (CC BY-SA 4.0, Aqua Toto Gifu Lungfish)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "wiki_08.mp4",
+      "creator": "Wikimedia Commons / pelican (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_-Ueno_Zoo,_Tokyo,_Japan_-upper_body-8a.jpg",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shoebill_couple2.jpg",
+      "title": "Shoebill couple2.jpg",
+      "creator": "frank wouters from antwerpen, belgium , België , Belgique",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Schoebill-Lake-Albert.jpg",
+      "title": "Schoebill-Lake-Albert.jpg",
+      "creator": "Johannes Bahrdt",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "wiki_09.mp4",
+      "creator": "Wikimedia Commons / Ludu57 (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Schuhschnabel_mit_Jungvogel.jpg",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "wiki_10.mp4",
+      "creator": "Wikimedia Commons / Mitch Ames (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Neoceratodus_forsteri,_2014-09-19.JPG",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "fluffing-a-duck.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "動かなさすぎる怪鳥",
+      "headline": "",
+      "lines": [
+        "動物園に行っても数時間ピクリとも動かへん謎の怪鳥、ハシビロコウ。",
+        "身長1.2メートルの巨体に木靴みたいな巨大くちばしで、睨みつける目つきは完全にボスキャラです。",
+        "いや庭に置いてある信楽焼の置物やないかい！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "どうぶつえんにいってもすうじかんピクリともうごかへんなぞのかいちょう、ハシビロコウ。",
+        "しんちょうイッテンニメートルのきょたいにきぐつみたいなきょだいくちばしで、にらみつけるめつきはかんぜんにボスキャラです。",
+        "いやにわにおいてあるしがらきやきのおきものやないかい！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Shoebill_%28Balaeniceps_rex%29.webm",
+      "image_urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/8/80/Shoebill_%28Balaeniceps_rex%29.webm",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "5時間フリーズの本当の理由",
+      "headline": "",
+      "lines": [
+        "実はコイツがアフリカの湿地で何時間も固まってるのは、サボってるわけやありません。",
+        "大好物の巨大な魚「ハイギョ」が、泥水から息継ぎに顔を出す瞬間を気配ゼロで待ち伏せしてるんです。",
+        "少しでも水面に波を立てたら逃げられるからって、我慢強すぎるやろ！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "じつはコイツがアフリカのしっちでなんじかんもかたまってるのは、サボってるわけやありません。",
+        "だいこうぶつのきょだいなさかなハイギョが、どろみずからいきつぎにかおをだすしゅんかんをけはいゼロでまちぶせしてるんです。",
+        "すこしでもすいめんになみをたてたらにげられるからって、がまんづよすぎるやろ！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Annectens.jpg"
+      ]
+    },
+    {
+      "label": "0.2秒の超高速ダイブ",
+      "headline": "",
+      "lines": [
+        "そして獲物が浮かんできた瞬間、わずか0.2秒の猛スピードで水ごと丸呑みに突き刺さります。",
+        "ただ勢いが凄すぎて、魚と一緒に泥や枝までごっそり咥えて失敗することもよくあります。",
+        "5時間も待って木の枝かじるんかい！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そしてえものがうかんできたしゅんかん、わずかれいてんにびょうのもうスピードでみずごとまるのみにつきささります。",
+        "ただいきおいがすごすぎて、さかなといっしょにどろやえだまでごっそりくわえてしっぱいすることもよくあります。",
+        "ごじかんもまってきのえだかじるんかい！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Shoebill_%28Balaeniceps_rex%29.webm",
+      "image_urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/8/80/Shoebill_%28Balaeniceps_rex%29.webm",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "飼育員にだけ深々とお辞儀",
+      "headline": "",
+      "lines": [
+        "そんな強面ハンターやのに、大好きな飼育員さんが来ると頭を下げて深々と「お辞儀」をするんです。",
+        "さらに首を振りながらくちばしをカタカタ鳴らすのは、威嚇やなくて最大級の親愛の挨拶やと言われています。",
+        "見た目マフィアで中身は新入社員より礼儀正しいんかい！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そんなこわもてハンターやのに、だいすきなしーくいんさんがくるとあたまをさげてふかぶかとおじぎをするんです。",
+        "さらにくびをふりながらくちばしをカタカタならすのは、いかくやなくてさいだいきゅうのしんあいのあいさつやといわれています。",
+        "みためマフィアでなかみはしんにゅうしゃいんよりれいぎただしいんかい！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Shoebill_couple2.jpg"
+      ]
+    },
+    {
+      "label": "実はペリカンの仲間",
+      "headline": "",
+      "lines": [
+        "しかも昔はコウノトリの仲間やと思われてたのに、DNAを調べたら実はペリカンの親戚やと判明しました。",
+        "単独行動が大好きで、夫婦になっても巣の端と端で微妙な距離を保って暮らしています。",
+        "もし動物園で目が合ってお辞儀されたら、あなたも敵やないと認められた証拠です。",
+        "ギャップ萌えの塊すぎて一生推せるわ！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しかもむかしはコウノトリのなかまやとおもわれてたのに、ディーエヌエーをしらべたらじつはペリカンのしんせきやとはんめいしました。",
+        "たんどくこうどうがだいすきで、ふうふになってもすのはしとはしでびみょうなきょりをたもってくらしています。",
+        "もしどうぶつえんでめがあっておじぎされたら、あなたもてきやないとみとめられたしょうこです。",
+        "ギャップもえのかたまりすぎていっしょうおせるわ！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Schoebill-Lake-Albert.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Schoebill-Lake-Albert.jpg",
+        "",
+        ""
+      ]
+    }
+  ]
+}
