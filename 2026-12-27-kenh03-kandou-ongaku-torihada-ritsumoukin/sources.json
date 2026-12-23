@@ -1,0 +1,288 @@
+{
+  "demo": false,
+  "duration_seconds": 64.42,
+  "release": {
+    "url": "",
+    "published": "2026-12-27",
+    "publisher": "ハーバード大学 音楽的鳥肌（フリッソン）神経研究・日本生理学会データ",
+    "title": "寒くもないのに「感動する音楽」を聴くと鳥肌が立つのはなぜ？毛を失った人体の皮膚に残された“300万年前の防衛スイッチ”"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:2003-09-17_Goose_bumps.jpg",
+      "title": "2003-09-17 Goose bumps.jpg",
+      "creator": "Ildar Sagdejev (Specious)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "jintai-1.mp4",
+      "creator": "ハーバード大学 聴覚報酬系研究データを基にコードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Base_of_Pilosebaceous_Unit_10x.JPG",
+      "title": "Base of Pilosebaceous Unit 10x.JPG",
+      "creator": "Kilbad",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Goosebumps_in_cat.jpg",
+      "title": "Goosebumps in cat.jpg",
+      "creator": "SKsiddhartthan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hair_follicle_long_400_02.jpg",
+      "title": "Hair follicle long 400 02.jpg",
+      "creator": "Ganímedes",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Dopamine_3D_ball.png",
+      "title": "Dopamine 3D ball.png",
+      "creator": "Jynto (talk)",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_07.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_08.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_09.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "音楽で立つ不思議な鳥肌",
+      "headline": "なぜ寒くもないのに感動する音楽で「鳥肌」が立つ？",
+      "lines": [
+        "寒くもないのに感動する音楽を聴いて「鳥肌」が立ったことはありませんか。",
+        "心が揺さぶられた瞬間に腕の毛穴がゾクッと盛り上がる現象には、300万年前の祖先の記憶が隠されています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "人間の意思では一切動かせない皮膚の自律神経スイッチが作動",
+      "say": [
+        "さむくもないのにかんどうするおんがくをきいてとりはだがたったことはありませんか。",
+        "こころがゆさぶられたしゅんかんにうでのけあながゾクッともりあがるげんしょうには、さんびゃくまんねんまえのそせんのきおくがかくされています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:2003-09-17_Goose_bumps.jpg"
+      ]
+    },
+    {
+      "label": "毛穴の奥の小さな筋肉",
+      "headline": "毛穴1つずつに備わった「長さ1ミリの自動筋肉」",
+      "lines": [
+        "私たちの皮膚の毛穴ひとつひとつには、「立毛筋」という長さ1ミリほどの極小の筋肉がついています。",
+        "手足の筋肉と違って自分の意思では動かせず、脳が緊急事態を感じた時だけ自動でギュッと縮む仕組みです。"
+      ],
+      "visual": "photo",
+      "value": "毛を逆立てる「立毛筋」",
+      "evidence": "交感神経と直結する「立毛筋」が収縮して寝ていた毛を垂直に起こす",
+      "say": [
+        "わたしたちのひふのけあなひとつひとつには、りつもうきんというながさいちミリほどのきょくしょうのきんにくがついています。",
+        "てあしのきんにくとちがってじぶんのいしではうごかせず、のうがきんきゅうじたいをかんじたときだけじどうでギュッとちぢむしくみです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Base_of_Pilosebaceous_Unit_10x.JPG"
+      ]
+    },
+    {
+      "label": "300万年前の毛皮の名残",
+      "headline": "寒さから身を守り、天敵に体を大きく見せる武器だった",
+      "lines": [
+        "まだ全身が濃い体毛に覆われていた300万年前の人類にとって、毛を逆立てることは命を守る重要な武器でした。",
+        "寒い時は毛の間に暖かい空気の層を作り、天敵と出会った時は猫のように体を大きく膨らませて威嚇していたのです。"
+      ],
+      "visual": "photo",
+      "value": "300万年前の防衛スイッチ",
+      "evidence": "全身が毛で覆われていた時代の名残｜空気の層で保温＆威嚇サイズ増大",
+      "say": [
+        "まだぜんしんがこいたいもうにおおわれていたさんびゃくまんねんまえのじんるいにとって、けをさかだてることはいのちをまもるじゅうようなぶきでした。",
+        "さむいときはけのあいだにあたたかいくうきのそうをつくり、てんてきとであったときはねこのようにからだをおおきくふくらませていかくしていたのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Goosebumps_in_cat.jpg",
+        "https://commons.wikimedia.org/wiki/File:Hair_follicle_long_400_02.jpg"
+      ]
+    },
+    {
+      "label": "なぜ音楽でスイッチが入るのか",
+      "headline": "予想を超えるメロディに脳の報酬系がドーパミンを放出",
+      "lines": [
+        "体毛をほとんど失った現代でもその配線だけは残っており、音楽のサビで感情が大きく動くと脳が一瞬興奮します。",
+        "快感を生むドーパミンが一気に放出されると同時に交感神経へ電気信号が飛び、皮膚の防衛スイッチを鳴らしてしまうのです。"
+      ],
+      "visual": "photo",
+      "value": "感動で脳が緊急反応",
+      "evidence": "サビの盛り上がりを脳が「強烈な感情変化」と検知し交感神経が一瞬発火",
+      "say": [
+        "たいもうをほどうしなったげんだいでもそのはいせんだけはのこっており、おんがくのサビでかんじょうがおおきくうごくとのうがいっしゅんこうふんします。",
+        "かいかんをうむドーパミンがいっきにほうしゅつされるとどうじにこうかんしんけいへでんきしんごうがとび、ひふのぼうえいスイッチをならしてしまうのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Dopamine_3D_ball.png"
+      ]
+    },
+    {
+      "label": "鳥肌が立ちやすい人の脳",
+      "headline": "音楽で鳥肌が立つ人は「音と感情をつなぐ神経」が密",
+      "lines": [
+        "ハーバード大学の研究によると、音楽で鳥肌が立ちやすい人は音を聴く場所と感情を司る脳の回路が太くつながっています。",
+        "懐かしい名曲を聴いて腕に鳥肌が立った時は、心だけでなく300万年前の体の記憶まで一緒に震えている瞬間なのです。"
+      ],
+      "visual": "photo",
+      "value": "音と感情を結ぶ太い回路",
+      "evidence": "ハーバード大学の研究で聴覚野と感情中枢を結ぶ神経線維の多さを確認",
+      "say": [
+        "ハーバードだいがくのけんきゅうによると、おんがくでとりはだがたちやすいひとはおとをきくばしょとかんじょうをつかさどるのうのかいろがふとくつながっています。",
+        "なつかしいめいきょくをきいてうでにとりはだがたったときは、こころだけでなくさんびゃくまんねんまえのからだのきおくまでいっしょにふるえているしゅんかんなのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    }
+  ]
+}
