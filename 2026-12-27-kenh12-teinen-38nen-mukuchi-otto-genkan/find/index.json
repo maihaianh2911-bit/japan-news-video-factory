@@ -1,0 +1,256 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/bach-prelude-c-warm.mp3",
+  "results": [
+   {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "description": "kept in the repository: stories/media/music/bach-prelude-c-warm.mp3",
+    "file": "1-1.mp3",
+    "seconds": 161.5
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "file:stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_01.jpg",
+  "results": [
+   {
+    "title": "shot_01.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_01.jpg",
+    "file": "2-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "file:stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_02.jpg",
+  "results": [
+   {
+    "title": "shot_02.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_02.jpg",
+    "file": "3-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 4,
+  "query": "file:stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_03.jpg",
+  "results": [
+   {
+    "title": "shot_03.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_03.jpg",
+    "file": "4-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "file:stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_04.jpg",
+  "results": [
+   {
+    "title": "shot_04.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_04.jpg",
+    "file": "5-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "file:stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_05.jpg",
+  "results": [
+   {
+    "title": "shot_05.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_05.jpg",
+    "file": "6-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 7,
+  "query": "file:stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_06.jpg",
+  "results": [
+   {
+    "title": "shot_06.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_06.jpg",
+    "file": "7-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 8,
+  "query": "file:stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_07.jpg",
+  "results": [
+   {
+    "title": "shot_07.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_07.jpg",
+    "file": "8-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 9,
+  "query": "file:stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_08.jpg",
+  "results": [
+   {
+    "title": "shot_08.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_08.jpg",
+    "file": "9-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 10,
+  "query": "file:stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_09.jpg",
+  "results": [
+   {
+    "title": "shot_09.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_09.jpg",
+    "file": "10-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 11,
+  "query": "file:stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_10.jpg",
+  "results": [
+   {
+    "title": "shot_10.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_10.jpg",
+    "file": "11-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 12,
+  "query": "file:stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_11.jpg",
+  "results": [
+   {
+    "title": "shot_11.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_11.jpg",
+    "file": "12-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 13,
+  "query": "file:stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_12.jpg",
+  "results": [
+   {
+    "title": "shot_12.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_12.jpg",
+    "file": "13-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 14,
+  "query": "file:stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_13.jpg",
+  "results": [
+   {
+    "title": "shot_13.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_13.jpg",
+    "file": "14-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 15,
+  "query": "file:stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_14.jpg",
+  "results": [
+   {
+    "title": "shot_14.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-27-kenh12-teinen-38nen-mukuchi-otto-genkan/shot_14.jpg",
+    "file": "15-1.jpg"
+   }
+  ]
+ }
+]
