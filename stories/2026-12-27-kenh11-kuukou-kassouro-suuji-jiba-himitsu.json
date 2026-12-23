@@ -1,5 +1,5 @@
 {
-  "stage": "script",
+  "stage": "find",
   "issue": 381,
   "title": "空港の滑走路に書かれた「謎の巨大な数字」は何の意味？場所が1ミリも動いていないのに数十年ごとに“数字が書き換えられる”衝撃の理由",
   "date": "2026-12-27",
@@ -36,6 +36,7 @@
     "file:stories/media/2026-12-27-kenh11-kuukou-kassouro-suuji-jiba-himitsu/shot_04.mp4",
     "file:stories/media/2026-12-27-kenh11-kuukou-kassouro-suuji-jiba-himitsu/shot_05.mp4",
     "file:stories/media/2026-12-27-kenh11-kuukou-kassouro-suuji-jiba-himitsu/shot_06.mp4",
+    "file:stories/media/2026-12-27-kenh11-kuukou-kassouro-suuji-jiba-himitsu/shot_07.mp4",
     "video:Airport runway landing",
     "video:Haneda Airport",
     "video:Runway approach",
