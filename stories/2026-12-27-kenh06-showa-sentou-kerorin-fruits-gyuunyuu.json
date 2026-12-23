@@ -1,0 +1,116 @@
+{
+  "stage": "find",
+  "issue": 386,
+  "title": "高い煙突が見えた昭和の「町の銭湯」…黄色いケロリン桶の音と湯上がりに腰へ手を当てて飲んだ“瓶のフルーツ牛乳”の記憶",
+  "date": "2026-12-27",
+  "source": "全国公衆浴場業生活衛生同業組合連合会・昭和銭湯文化史料",
+  "style": "showa_cinema",
+  "kicker": "昭和レトロ",
+  "masthead": "高い煙突が見えた昭和の「町の銭湯」\nケロリン桶と瓶のフルーツ牛乳の記憶",
+  "pace": {
+    "speed": 1.16,
+    "line_pause": 0.09,
+    "scene_pause": 0.16
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/owner-flute-1-long.mp3",
+    "file:stories/media/2026-12-27-kenh06-showa-sentou-kerorin-fruits-gyuunyuu/shot_01.jpg",
+    "file:stories/media/2026-12-27-kenh06-showa-sentou-kerorin-fruits-gyuunyuu/shot_02.jpg",
+    "file:stories/media/2026-12-27-kenh06-showa-sentou-kerorin-fruits-gyuunyuu/shot_03.jpg",
+    "file:stories/media/2026-12-27-kenh06-showa-sentou-kerorin-fruits-gyuunyuu/shot_04.jpg",
+    "file:stories/media/2026-12-27-kenh06-showa-sentou-kerorin-fruits-gyuunyuu/shot_05.jpg",
+    "file:stories/media/2026-12-27-kenh06-showa-sentou-kerorin-fruits-gyuunyuu/shot_06.jpg",
+    "file:stories/media/2026-12-27-kenh06-showa-sentou-kerorin-fruits-gyuunyuu/shot_07.jpg",
+    "file:stories/media/2026-12-27-kenh06-showa-sentou-kerorin-fruits-gyuunyuu/shot_08.jpg",
+    "file:stories/media/2026-12-27-kenh06-showa-sentou-kerorin-fruits-gyuunyuu/shot_09.jpg",
+    "file:stories/media/2026-12-27-kenh06-showa-sentou-kerorin-fruits-gyuunyuu/shot_10.jpg",
+    "wiki:銭湯",
+    "wiki:ケロリン桶",
+    "wiki:牛乳瓶",
+    "wiki:ペンキ絵",
+    "wiki:番台"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.48
+  },
+  "scenes": [
+    {
+      "label": "夕空の煙突と下駄箱の木札",
+      "era": "昭和40〜50年代",
+      "lines": [
+        {
+          "text": "冬の夕暮れ、高い煙突から白い煙が昇る昭和の「町の銭湯」を覚えていますか。",
+          "say": "ふゆのゆうぐれ、たかいえんとつからしろいけむりがのぼるしょうわのまちのせんとうをおぼえていますか。",
+          "quote": true
+        },
+        {
+          "text": "内風呂がない家も多かった時代、洗面器に石鹸とタオルを入れて家族みんなで暖簾をくぐりました。",
+          "say": "うちぶろがないいえもおおかったじだい、せんめんきにせっけんとタオルをいれてかぞくみんなでのれんをくぐりました。"
+        },
+        {
+          "text": "玄関の下駄箱から大きな「木札の鍵」をカチャッと引き抜く瞬間から、温かい時間が始まります。",
+          "say": "げんかんのげたばこからおおきなきふだのかぎをカチャッとひきぬくしゅんかんから、あたたかいじかんがはじまります。"
+        }
+      ]
+    },
+    {
+      "label": "番台のおばちゃんとケロリン桶",
+      "era": "ペンキ絵の富士山の下で",
+      "lines": [
+        {
+          "text": "脱衣所の高い「番台」に座るおばちゃんへ小銭を渡し、ガラス戸を開けると白い湯気がふわっと包みます。",
+          "say": "だついじょのたかいばんだいにすわるおばちゃんへこぜにをわたし、ガラスどをあけるとしろいゆげがふわっとつつみます。"
+        },
+        {
+          "text": "タイルに「カコーン！」と軽快に響いたのが、踏んでも蹴っても割れない真っ黄色な「ケロリン桶」の音でした。",
+          "say": "タイルにカコーンとけいかいにひびいたのが、ふんでもけってもわれないまっきいろなケロリンおけのおとでした。"
+        },
+        {
+          "text": "壁一面に描かれた大きな富士山のペンキ絵を見上げながら、熱い湯船で肩までしっかり100まで数えました。",
+          "say": "かべいちめんにえがかれたおおきなふじさんのペンキえをみあげながら、あついいぶねでかたまでしっかりひゃくまでかぞえました。"
+        }
+      ]
+    },
+    {
+      "label": "紙のフタと瓶のフルーツ牛乳",
+      "era": "湯上がりの最高のご褒美",
+      "lines": [
+        {
+          "text": "ほてった体で脱衣所へ上がると、天井の大きな扇風機の風と冷蔵ケースの冷気がたまらないご褒美でした。",
+          "say": "ほてったからだでだついじょへあがると、てんじょうのおおきなせんぷうきのかぜとれいぞうケースのれいきがたまらないごほうびでした。"
+        },
+        {
+          "text": "冷え冷えのガラス瓶から丸い「紙のフタ」を爪先でそっとめくり、裏についた濃い部分を舐めるのも小さな楽しみ。",
+          "say": "ひえびえのガラスびんからまるいかみのフタをつまさきでそっとめくり、うらについたこいぶぶんをなめるのもちいさなたのしみ。"
+        },
+        {
+          "text": "父親の真似をして片手をグッと腰に当て、甘い「瓶のフルーツ牛乳」を一気に飲み干す味は格別でした。",
+          "say": "ちちおやのまねをしてかたてをグッとこしにあて、あまいびんのフルーツぎゅうにゅうをいっきにのみほすあじはかくべつでした。"
+        }
+      ]
+    },
+    {
+      "label": "湯冷めしないうちに帰る夜道",
+      "era": "町みんなの茶の間だった場所",
+      "lines": [
+        {
+          "text": "「湯冷めしないうちに早く帰ろうね」と母に手を引かれ、濡れた髪から湯気を立てて歩いた冬の夜道。",
+          "say": "ゆざめしないうちにはやくかえろうねとははにてをひかれ、ぬれたかみからゆげをたててあるいたふゆのよみち。"
+        },
+        {
+          "text": "知らないおじさんに礼儀を教わり、近所の人と笑い合った昭和の銭湯は、町全体の大きな家族風呂でした。",
+          "say": "しらないおじさんにれいぎをおそわり、きんじょのひととわらいあったしょうわのせんとうは、まちぜんたいのおおきなかぞくぶろでした。"
+        }
+      ]
+    }
+  ]
+}

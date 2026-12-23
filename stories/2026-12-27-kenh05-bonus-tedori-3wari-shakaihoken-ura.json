@@ -1,0 +1,131 @@
+{
+  "stage": "script",
+  "issue": 387,
+  "title": "なぜ会社の「ボーナス」は明細を開けた瞬間に約3割も消えているのか？基本給を抑えて賞与で払う“会社と社会保険料”の裏ルール",
+  "date": "2026-12-27",
+  "source": "日本年金機構 標準賞与額保険料規定・国税庁 賞与源泉徴収税額表",
+  "style": "ura",
+  "kicker": "社会の裏ルール",
+  "pace": {
+    "speed": 1.2,
+    "line_pause": 0.06,
+    "scene_pause": 0.12
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/kagaku-scifi-tension.mp3",
+    "file:stories/media/2026-12-27-kenh05-bonus-tedori-3wari-shakaihoken-ura/panel_01.jpg",
+    "file:stories/media/2026-12-27-kenh05-bonus-tedori-3wari-shakaihoken-ura/panel_02.jpg",
+    "file:stories/media/2026-12-27-kenh05-bonus-tedori-3wari-shakaihoken-ura/panel_03.jpg",
+    "file:stories/media/2026-12-27-kenh05-bonus-tedori-3wari-shakaihoken-ura/panel_04.jpg",
+    "file:stories/media/2026-12-27-kenh05-bonus-tedori-3wari-shakaihoken-ura/panel_05.jpg",
+    "file:stories/media/2026-12-27-kenh05-bonus-tedori-3wari-shakaihoken-ura/panel_06.jpg",
+    "file:stories/media/2026-12-27-kenh05-bonus-tedori-3wari-shakaihoken-ura/panel_07.jpg",
+    "file:stories/media/2026-12-27-kenh05-bonus-tedori-3wari-shakaihoken-ura/panel_08.jpg",
+    "file:stories/media/2026-12-27-kenh05-bonus-tedori-3wari-shakaihoken-ura/panel_09.jpg",
+    "file:stories/media/2026-12-27-kenh05-bonus-tedori-3wari-shakaihoken-ura/panel_10.jpg",
+    "file:stories/media/2026-12-27-kenh05-bonus-tedori-3wari-shakaihoken-ura/panel_11.jpg",
+    "file:stories/media/2026-12-27-kenh05-bonus-tedori-3wari-shakaihoken-ura/panel_12.jpg",
+    "file:stories/media/2026-12-27-kenh05-bonus-tedori-3wari-shakaihoken-ura/panel_13.jpg",
+    "file:stories/media/2026-12-27-kenh05-bonus-tedori-3wari-shakaihoken-ura/panel_14.jpg",
+    "file:stories/media/2026-12-27-kenh05-bonus-tedori-3wari-shakaihoken-ura/panel_15.jpg",
+    "file:stories/media/2026-12-27-kenh05-bonus-tedori-3wari-shakaihoken-ura/panel_16.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.25
+  },
+  "scenes": [
+    {
+      "label": "明細を開けた瞬間に消える約3割",
+      "ura": {
+        "modes": [
+          "red",
+          "normal",
+          "gold_box"
+        ]
+      },
+      "lines": [
+        {
+          "text": "なぜ会社の「ボーナス」は、喜んで明細を開けた瞬間に手取りの約3割も消えているのか？",
+          "say": "なぜかいしゃのボーナスは、よろこんでめいさいをあけたしゅんかんにてどりのやくさんわりもきえているのか？"
+        },
+        {
+          "text": "額面50万円と書かれているのに、口座に振り込まれるのは36万円前後という現実。",
+          "say": "がくめんごじゅうまんえんとかかれているのに、こうざにふりこまれるのはさんじゅうろくまんえんぜんごというげんじつ。"
+        },
+        "半年間の苦労へのご褒美のはずが、最初から巨大な穴の開いたバケツで渡されている。"
+      ]
+    },
+    {
+      "label": "総報酬制という静かな大増税",
+      "ura": {
+        "modes": [
+          "normal",
+          "red_box",
+          "normal"
+        ]
+      },
+      "lines": [
+        "昔のボーナスは社会保険料がほとんどかからない、働く人にとって本当のご褒美だった。",
+        {
+          "text": "しかし平成15年のルール改正から、毎月の給料とまったく同じ約15％の社会保険料が賞与にも課された。",
+          "say": "しかしへいせいじゅうごねんのルールかいせいから、まいつきのきゅうりょうとまったくおなじやくじゅうごパーセントのしゃかいほけんりょうがしょうよにもかされた。"
+        },
+        "さらに先月の残業が多いほど所得税の天引き率まで跳ね上がり、手取りがごっそり削り取られる。"
+      ]
+    },
+    {
+      "label": "会社が基本給を上げない本当の理由",
+      "ura": {
+        "modes": [
+          "bw_red",
+          "red_box",
+          "gold_box"
+        ]
+      },
+      "lines": [
+        "では、なぜ日本の会社は毎月の「基本給」を上げずにボーナスで払いたがるのか？",
+        "日本の労働法では一度上げた基本給を後から下げることは極めて難しく、会社の固定コストになる。",
+        "だがボーナスなら業績悪化を理由にいつでも合法的にカットできる、経営側に都合のいい調整弁なのだ。"
+      ]
+    },
+    {
+      "label": "残業代と退職金まで抑える二重構造",
+      "ura": {
+        "modes": [
+          "gold_box",
+          "normal",
+          "red_box"
+        ]
+      },
+      "lines": [
+        "しかも基本給を低く抑えておけば、それを基準に計算される「1時間あたりの残業代」まで安く済む。",
+        "さらに基本給をベースに倍率をかける退職金まで自動的に低く抑えられる、見事な二重の仕組みだ。",
+        "「ボーナスが何ヶ月分出た」と喜ばせながら、生涯の総賃金を静かにコントロールしている。"
+      ]
+    },
+    {
+      "label": "ボーナス払いという最大の罠",
+      "ura": {
+        "modes": [
+          "normal",
+          "red_box",
+          "gold_box",
+          "red"
+        ]
+      },
+      "lines": [
+        "一番危険なのは、この不確実なボーナスを当てにして家や車の「ボーナス払い」を組むことだ。",
+        "会社のさじ加減ひとつで賞与が減った瞬間、家計のキャッシュフローは一気に破綻へ向かう。",
+        "ボーナスは最初から「出たらラッキーな臨時収入」と考え、生活費は毎月の手取りだけで完結させる。",
+        "明細の引かれた金額を嘆くより、お金が削られるルールを知って自分の資産を守り抜こう。"
+      ]
+    }
+  ]
+}

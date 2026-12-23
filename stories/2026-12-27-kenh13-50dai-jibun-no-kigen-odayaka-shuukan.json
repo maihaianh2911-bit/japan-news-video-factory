@@ -1,0 +1,89 @@
+{
+  "stage": "find",
+  "issue": 379,
+  "title": "50代を過ぎて自然と人が集まる人は「自分の機嫌」を他人に取らせない…いつも穏やかな大人が密かに守っている心の習慣",
+  "date": "2026-12-27",
+  "source": "成人発達心理学・感情調整（エモーショナル・レギュレーション）研究",
+  "style": "otona",
+  "kicker": "大人の心理",
+  "masthead": "50代から自然と人が集まる人は\n「自分の機嫌」を他人に取らせない",
+  "pace": {
+    "speed": 1.14,
+    "line_pause": 0.12,
+    "scene_pause": 0.2
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3",
+    "file:stories/media/2026-12-27-kenh13-50dai-jibun-no-kigen-odayaka-shuukan/shot_01.jpg",
+    "file:stories/media/2026-12-27-kenh13-50dai-jibun-no-kigen-odayaka-shuukan/shot_02.jpg",
+    "file:stories/media/2026-12-27-kenh13-50dai-jibun-no-kigen-odayaka-shuukan/shot_03.jpg",
+    "file:stories/media/2026-12-27-kenh13-50dai-jibun-no-kigen-odayaka-shuukan/shot_04.jpg",
+    "file:stories/media/2026-12-27-kenh13-50dai-jibun-no-kigen-odayaka-shuukan/shot_05.jpg",
+    "file:stories/media/2026-12-27-kenh13-50dai-jibun-no-kigen-odayaka-shuukan/shot_06.jpg",
+    "file:stories/media/2026-12-27-kenh13-50dai-jibun-no-kigen-odayaka-shuukan/shot_07.jpg",
+    "file:stories/media/2026-12-27-kenh13-50dai-jibun-no-kigen-odayaka-shuukan/shot_08.jpg",
+    "file:stories/media/2026-12-27-kenh13-50dai-jibun-no-kigen-odayaka-shuukan/shot_09.jpg",
+    "file:stories/media/2026-12-27-kenh13-50dai-jibun-no-kigen-odayaka-shuukan/shot_10.jpg",
+    "file:stories/media/2026-12-27-kenh13-50dai-jibun-no-kigen-odayaka-shuukan/shot_11.jpg",
+    "file:stories/media/2026-12-27-kenh13-50dai-jibun-no-kigen-odayaka-shuukan/shot_12.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.68
+  },
+  "scenes": [
+    {
+      "label": "不機嫌を撒き散らす人の末路",
+      "lines": [
+        {
+          "text": "50代を過ぎてから周りに自然と人が集まるのは、話が面白い人ではなく「いつも機嫌が安定している人」です。",
+          "say": "ごじゅうだいをすぎてからまわりにしぜんとひとがあつまるのは、はなしがおもしろいひとではなくいつもきげんがあんていしているひとです。",
+          "quote": true
+        },
+        "気に入らないことがあると大きなため息をついたり、わざと物音を立てて周囲に気を遣わせる人がいます。",
+        "不機嫌で周りを動かそうとする振る舞いは、一時的に人が従っても、静かに信頼とご縁を失っていきます。"
+      ]
+    },
+    {
+      "label": "自分の心を整える小さな処方箋",
+      "lines": [
+        {
+          "text": "本当に成熟した大人は、自分の機嫌の責任を決して他人へ押しつけません。",
+          "yellow": true
+        },
+        "少し疲れや苛立ちを感じた日は、言葉に出す前に一杯の珈琲を丁寧に淹れたり、静かな道を15分だけ歩きます。",
+        "自分が何で心が波立ち、何をすればスッと落ち着くのかという「自分だけの取扱説明書」を持っているのです。"
+      ]
+    },
+    {
+      "label": "反応する前に3秒だけ間を置く",
+      "lines": [
+        "思い通りにいかない出来事が起きても、その場の感情で店員さんや身近な人へ八つ当たりすることはありません。",
+        "心の中で3秒だけ深呼吸して一歩引き、疲れが溜まる集まりからはスマホを伏せてそっと距離を置きます。",
+        {
+          "text": "「いつでも上機嫌」でいる必要はなく、ただ「不機嫌を人前に持ち込まない」だけで空気は驚くほど温かくなります。",
+          "yellow": true
+        }
+      ]
+    },
+    {
+      "label": "大人にとって最大の礼儀",
+      "lines": [
+        "50代からの穏やかな表情は、自分自身を守ると同時に、そばにいる人を安心させる一番の贈り物です。",
+        "誰かに機嫌を取ってもらうのを待つのではなく、今日もお気に入りの一杯で自分の心を優しく整えてあげる。",
+        {
+          "text": "そんな静かな自立を身につけた人の周りには、歳を重ねるほど心地よいご縁だけが残っていきます。",
+          "yellow": true
+        }
+      ]
+    }
+  ]
+}
