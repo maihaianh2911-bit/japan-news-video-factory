@@ -1,0 +1,877 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/kagaku-scifi-tension.mp3",
+  "results": [
+   {
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "description": "kept in the repository: stories/media/music/kagaku-scifi-tension.mp3",
+    "file": "1-1.mp3",
+    "seconds": 90.0
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "file:stories/media/2026-12-27-kenh02-nankai-trough-tokyo-choushuuki/shot_01.mp4",
+  "results": [
+   {
+    "title": "shot_01.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "clip drawn in code: stories/media/2026-12-27-kenh02-nankai-trough-tokyo-choushuuki/shot_01.mp4",
+    "file": "2-1.jpg",
+    "clip": "2-1.mp4",
+    "seconds": 6.2
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "file:stories/media/2026-12-27-kenh02-nankai-trough-tokyo-choushuuki/shot_02.mp4",
+  "results": [
+   {
+    "title": "shot_02.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "clip drawn in code: stories/media/2026-12-27-kenh02-nankai-trough-tokyo-choushuuki/shot_02.mp4",
+    "file": "3-1.jpg",
+    "clip": "3-1.mp4",
+    "seconds": 6.2
+   }
+  ]
+ },
+ {
+  "k": 4,
+  "query": "file:stories/media/2026-12-27-kenh02-nankai-trough-tokyo-choushuuki/shot_03.mp4",
+  "results": [
+   {
+    "title": "shot_03.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "clip drawn in code: stories/media/2026-12-27-kenh02-nankai-trough-tokyo-choushuuki/shot_03.mp4",
+    "file": "4-1.jpg",
+    "clip": "4-1.mp4",
+    "seconds": 6.2
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "file:stories/media/2026-12-27-kenh02-nankai-trough-tokyo-choushuuki/shot_04.mp4",
+  "results": [
+   {
+    "title": "shot_04.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "clip drawn in code: stories/media/2026-12-27-kenh02-nankai-trough-tokyo-choushuuki/shot_04.mp4",
+    "file": "5-1.jpg",
+    "clip": "5-1.mp4",
+    "seconds": 6.2
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "file:stories/media/2026-12-27-kenh02-nankai-trough-tokyo-choushuuki/shot_05.mp4",
+  "results": [
+   {
+    "title": "shot_05.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "clip drawn in code: stories/media/2026-12-27-kenh02-nankai-trough-tokyo-choushuuki/shot_05.mp4",
+    "file": "6-1.jpg",
+    "clip": "6-1.mp4",
+    "seconds": 6.2
+   }
+  ]
+ },
+ {
+  "k": 7,
+  "query": "file:stories/media/2026-12-27-kenh02-nankai-trough-tokyo-choushuuki/shot_06.mp4",
+  "results": [
+   {
+    "title": "shot_06.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "clip drawn in code: stories/media/2026-12-27-kenh02-nankai-trough-tokyo-choushuuki/shot_06.mp4",
+    "file": "7-1.jpg",
+    "clip": "7-1.mp4",
+    "seconds": 6.2
+   }
+  ]
+ },
+ {
+  "k": 8,
+  "query": "file:stories/media/2026-12-27-kenh02-nankai-trough-tokyo-choushuuki/shot_07.jpg",
+  "results": [
+   {
+    "title": "shot_07.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-27-kenh02-nankai-trough-tokyo-choushuuki/shot_07.jpg",
+    "file": "8-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 9,
+  "query": "file:stories/media/2026-12-27-kenh02-nankai-trough-tokyo-choushuuki/shot_08.jpg",
+  "results": [
+   {
+    "title": "shot_08.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-27-kenh02-nankai-trough-tokyo-choushuuki/shot_08.jpg",
+    "file": "9-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 10,
+  "query": "file:stories/media/2026-12-27-kenh02-nankai-trough-tokyo-choushuuki/shot_09.jpg",
+  "results": [
+   {
+    "title": "shot_09.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-27-kenh02-nankai-trough-tokyo-choushuuki/shot_09.jpg",
+    "file": "10-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 11,
+  "query": "video:wiki:南海トラフ巨大地震",
+  "results": []
+ },
+ {
+  "k": 12,
+  "query": "video:Tsunami simulation",
+  "results": []
+ },
+ {
+  "k": 13,
+  "query": "video:Seismic wave",
+  "results": []
+ },
+ {
+  "k": 14,
+  "query": "video:Earthquake shaking",
+  "results": []
+ },
+ {
+  "k": 15,
+  "query": "wiki:南海トラフ巨大地震",
+  "results": [
+   {
+    "title": "File:過去に発生した南海トラフ地震の震源域の時空間分布.png",
+    "page": "https://commons.wikimedia.org/wiki/File:%E9%81%8E%E5%8E%BB%E3%81%AB%E7%99%BA%E7%94%9F%E3%81%97%E3%81%9F%E5%8D%97%E6%B5%B7%E3%83%88%E3%83%A9%E3%83%95%E5%9C%B0%E9%9C%87%E3%81%AE%E9%9C%87%E6%BA%90%E5%9F%9F%E3%81%AE%E6%99%82%E7%A9%BA%E9%96%93%E5%88%86%E5%B8%83.png",
+    "width": 963,
+    "height": 1171,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "気象庁（Japan Meteorological Agency）",
+    "description": "過去に発生した南海トラフ地震の震源域の時空間分布",
+    "source": "commons/wiki",
+    "file": "15-1.jpg",
+    "sharp": 51
+   },
+   {
+    "title": "File:Kanigaike pond.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kanigaike_pond.jpg",
+    "width": 2592,
+    "height": 1944,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "As6022014",
+    "description": "Kanigaike pond (tsunami lake)",
+    "source": "commons/wiki",
+    "file": "15-2.jpg",
+    "sharp": 38
+   },
+   {
+    "title": "File:Kure Kumano Hoei-Ansei.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Kure_Kumano_Hoei-Ansei.JPG",
+    "width": 2592,
+    "height": 1944,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "As6022014",
+    "description": "Kure Kumano jinja shrine monument",
+    "source": "commons/wiki",
+    "file": "15-3.jpg",
+    "sharp": 46
+   },
+   {
+    "title": "File:Murotsu port, muroto, Koch.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Murotsu_port,_muroto,_Koch.jpg",
+    "width": 3094,
+    "height": 2246,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "As6022014",
+    "description": "室戸岬付近の港は南海トラフ巨大地震毎に隆起し掘削が繰り返された。",
+    "source": "commons/wiki",
+    "file": "15-4.jpg",
+    "sharp": 40
+   },
+   {
+    "title": "File:Nankai Trouph earthquake occurrence by BPT distribution-2025.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Nankai_Trouph_earthquake_occurrence_by_BPT_distribution-2025.png",
+    "width": 840,
+    "height": 450,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "As6022014",
+    "description": "時間予測モデルによる2025年時点の南海トラフ巨大地震の発生予測をBPT分布で表現",
+    "source": "commons/wiki",
+    "file": "15-5.jpg",
+    "sharp": 29
+   },
+   {
+    "title": "File:RuptureAreasNankaiMegathrust.png",
+    "page": "https://commons.wikimedia.org/wiki/File:RuptureAreasNankaiMegathrust.png",
+    "width": 2103,
+    "height": 1439,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "User:Lincun: derivative work: Mikenorton (talk)",
+    "description": "Cropped version of map chosen only because no prefectures highlighted in critical area. Provided base for map of rupture areas on Nankai Trough megathrust - modified after Ishibashi and Satake 1998 and Hirahara et al. 2005",
+    "source": "commons/wiki",
+    "file": "15-6.jpg",
+    "sharp": 28
+   },
+   {
+    "title": "File:RuptureAreasNankaiMegathrust 2013.png",
+    "page": "https://commons.wikimedia.org/wiki/File:RuptureAreasNankaiMegathrust_2013.png",
+    "width": 1336,
+    "height": 774,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Map:Lincun Area:Pekachu",
+    "description": "Envisioned focal area of M9.1 Nankai Trough Megathrust Earthquake, by Headquarters for Earthquake Research Promotion, 2013.",
+    "source": "commons/wiki",
+    "file": "15-7.jpg",
+    "sharp": 40
+   },
+   {
+    "title": "File:Time predictable model of Nankai Trouph earthquake.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Time_predictable_model_of_Nankai_Trouph_earthquake.png",
+    "width": 840,
+    "height": 600,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "As6022014",
+    "description": "島崎邦彦, 1977, 5. 地震の繰り返し発生の単純なモデルと東海地域の地殻変動 , 地震予知連絡会東海部会資料 に基づいて作成",
+    "source": "commons/wiki",
+    "file": "15-8.jpg",
+    "sharp": 30
+   },
+   {
+    "title": "File:南海トラフ地震臨時情報.png",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%B5%B7%E3%83%88%E3%83%A9%E3%83%95%E5%9C%B0%E9%9C%87%E8%87%A8%E6%99%82%E6%83%85%E5%A0%B1.png",
+    "width": 1742,
+    "height": 820,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "内閣府",
+    "description": "南海トラフ地震臨時情報について",
+    "source": "commons/wiki",
+    "file": "15-9.jpg",
+    "sharp": 58
+   },
+   {
+    "title": "File:南海トラフ巨大地震の震度分布.png",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%B5%B7%E3%83%88%E3%83%A9%E3%83%95%E5%B7%A8%E5%A4%A7%E5%9C%B0%E9%9C%87%E3%81%AE%E9%9C%87%E5%BA%A6%E5%88%86%E5%B8%83.png",
+    "width": 618,
+    "height": 400,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "気象庁",
+    "description": "南海トラフ巨大地震の震度分布（強震動生成域を陸側寄りに設定した場合）",
+    "source": "commons/wiki",
+    "file": "15-10.jpg",
+    "sharp": 32
+   },
+   {
+    "title": "File:室戸岬 - panoramio (1).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%A4%E6%88%B8%E5%B2%AC_-_panoramio_(1).jpg",
+    "width": 4000,
+    "height": 3000,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "clear_and_sunny",
+    "description": "室戸岬",
+    "source": "commons/wiki",
+    "file": "15-11.jpg",
+    "sharp": 35
+   },
+   {
+    "title": "File:Nankai-Tonankai-Tokai earthquake history.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Nankai-Tonankai-Tokai_earthquake_history.png",
+    "width": 500,
+    "height": 1660,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Pekachu",
+    "description": "History of Nankai megathrust earthquakes.",
+    "source": "commons/wiki",
+    "file": "15-12.jpg",
+    "sharp": 38
+   },
+   {
+    "title": "File:Fault models of 1854 Ansei-Nankai-earthquake.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Fault_models_of_1854_Ansei-Nankai-earthquake.png",
+    "width": 640,
+    "height": 480,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "As6022014",
+    "description": "安政南海地震の断層モデル, Ando(1975), Aida(1981), 南海トラフの巨大地震モデル検討会",
+    "source": "commons/category",
+    "file": "15-13.jpg",
+    "sharp": 42
+   },
+   {
+    "title": "File:Fault models of 1854 Ansei-Tokai-earthquake.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Fault_models_of_1854_Ansei-Tokai-earthquake.png",
+    "width": 640,
+    "height": 480,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "As6022014",
+    "description": "安政東海地震の断層モデル, Ando(1975), Ishibashi(1981), 南海トラフの巨大地震モデル検討会",
+    "source": "commons/category",
+    "file": "15-14.jpg",
+    "sharp": 41
+   },
+   {
+    "title": "File:Haitaka jinja shrine steps.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Haitaka_jinja_shrine_steps.jpg",
+    "width": 2592,
+    "height": 1944,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "As6022014",
+    "description": "Haitaka jinja shrine steps",
+    "source": "commons/category",
+    "file": "15-15.jpg",
+    "sharp": 48
+   },
+   {
+    "title": "File:Haitaka jinja tsunami monument.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Haitaka_jinja_tsunami_monument.JPG",
+    "width": 2592,
+    "height": 1944,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "As6022014",
+    "description": "Haitaka jinja tsunami monument",
+    "source": "commons/category",
+    "file": "15-16.jpg",
+    "sharp": 47
+   },
+   {
+    "title": "File:Mugi-ansei-showa.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mugi-ansei-showa.jpg",
+    "width": 2592,
+    "height": 1944,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "As6022014",
+    "description": "Mugi ansei-showa tsunami monument",
+    "source": "commons/category",
+    "file": "15-17.jpg",
+    "sharp": 31
+   },
+   {
+    "title": "File:Nankai Trouph earthquake occurrence by BPT distribution-2018.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Nankai_Trouph_earthquake_occurrence_by_BPT_distribution-2018.png",
+    "width": 840,
+    "height": 450,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "As6022014",
+    "description": "時間予測モデルによる2018年時点の南海トラフ巨大地震の発生予測をBPT分布で表現",
+    "source": "commons/category",
+    "file": "15-18.jpg",
+    "sharp": 29
+   },
+   {
+    "title": "File:Tomoura-Oiwa-keicho-hoei.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tomoura-Oiwa-keicho-hoei.jpg",
+    "width": 2592,
+    "height": 1944,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "As6022014",
+    "description": "Tomoura Oiwa keicho-hoei tsunami monument",
+    "source": "commons/category",
+    "file": "15-19.jpg",
+    "sharp": 45
+   },
+   {
+    "title": "File:室津港の南海地震時の隆起量を基にした予測モデル.png",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%A4%E6%B4%A5%E6%B8%AF%E3%81%AE%E5%8D%97%E6%B5%B7%E5%9C%B0%E9%9C%87%E6%99%82%E3%81%AE%E9%9A%86%E8%B5%B7%E9%87%8F%E3%82%92%E5%9F%BA%E3%81%AB%E3%81%97%E3%81%9F%E4%BA%88%E6%B8%AC%E3%83%A2%E3%83%87%E3%83%AB.png",
+    "width": 1208,
+    "height": 1000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "コイコイ",
+    "description": "これは過去に起きた南海トラフ地震、1707年10月28日の宝永地震、1854年12月24日の安政南海地震、1946年12月21日の昭和南海地震時の高知県の室津港の隆起量をもとに次に起こるであろう地震までの発生間隔を求め予測モデルである。その結果は昭和南海地震から88.2年後と算出され、2035年初頭となる。この予測モデルには問題点があると指摘されているが、逆に否定するだけの情報もない。 出典：地震調査研究推進本部 地震調査委員 南海トラフの地震の長期評価について[1]。 地震調査研究推進本部 地震調査委員 南海トラフの地震活動の長期評価（第二版）について[2]。",
+    "source": "commons/category",
+    "file": "15-20.jpg",
+    "sharp": 37
+   },
+   {
+    "title": "File:Yuki-joji.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yuki-joji.jpg",
+    "width": 2592,
+    "height": 1944,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "AS6022014",
+    "description": "Yuki joji tsunami monument",
+    "source": "commons/category",
+    "file": "15-21.jpg",
+    "sharp": 37
+   },
+   {
+    "title": "File:Yuki-koryaku-shohei.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yuki-koryaku-shohei.jpg",
+    "width": 2592,
+    "height": 1944,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "As6022014",
+    "description": "Yuki koryaku monument (shohei-tsunami)",
+    "source": "commons/category",
+    "file": "15-22.jpg",
+    "sharp": 52
+   },
+   {
+    "title": "File:1498 Meio earthquake intensity.png",
+    "page": "https://commons.wikimedia.org/wiki/File:1498_Meio_earthquake_intensity.png",
+    "width": 512,
+    "height": 512,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "As6022014",
+    "description": "1498 Meio earthquake intensity",
+    "source": "commons/category",
+    "file": "15-23.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:明応地震前の浜名湖図(lake of Hamanako was damaged by tsunami in Meiou - Toukai earthquake in 1498.).png",
+    "page": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E5%BF%9C%E5%9C%B0%E9%9C%87%E5%89%8D%E3%81%AE%E6%B5%9C%E5%90%8D%E6%B9%96%E5%9B%B3(lake_of_Hamanako_was_damaged_by_tsunami_in_Meiou_-_Toukai_earthquake_in_1498.).png",
+    "width": 5280,
+    "height": 4703,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Koshi2016",
+    "description": "The lake of Hamanako was badly damaged by tsunami in Meiou - Toukai earthquake in 1498 in Japan.",
+    "source": "commons/category",
+    "file": "15-24.jpg",
+    "sharp": 42
+   }
+  ],
+  "wikidata": {
+   "id": "Q6963731",
+   "label": "南海トラフ巨大地震",
+   "description": "南海トラフ沿いが震源域と考えられている巨大地震"
+  }
+ },
+ {
+  "k": 16,
+  "query": "wiki:長周期地震動",
+  "results": [
+   {
+    "title": "File:1985 Mexico Earthquake - Ministry of Telecommunications and Transportation building.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:1985_Mexico_Earthquake_-_Ministry_of_Telecommunications_and_Transportation_building.jpg",
+    "width": 1400,
+    "height": 943,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "United States Geological Survey",
+    "description": "Mexico city - Collapsed upper stories and construction equipment at work at the Ministry of Telecommunications and Transportation building.",
+    "source": "commons/wiki",
+    "file": "16-1.jpg",
+    "sharp": 37
+   }
+  ],
+  "wikidata": {
+   "id": "Q11651577",
+   "label": "長周期地震動",
+   "description": "約2 - 20秒の周期で揺れる地震動"
+  }
+ },
+ {
+  "k": 17,
+  "query": "wiki:東京都庁舎",
+  "results": [
+   {
+    "title": "File:Tokyo Metropolitan Government Building 2024.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Government_Building_2024.jpg",
+    "width": 2500,
+    "height": 2169,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kakidai",
+    "description": "Tokyo Metropolitan Government Building No.1 ＆ No.2",
+    "source": "commons/wiki",
+    "file": "17-1.jpg",
+    "sharp": 52
+   },
+   {
+    "title": "File:東京都庁 - panoramio (19).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81_-_panoramio_(19).jpg",
+    "width": 4570,
+    "height": 2570,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Yoshio Kohara",
+    "description": "東京都庁",
+    "source": "commons/wiki",
+    "file": "17-2.jpg",
+    "sharp": 34
+   },
+   {
+    "title": "File:都庁上空 1400Ft - panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E9%83%BD%E5%BA%81%E4%B8%8A%E7%A9%BA_1400Ft_-_panoramio.jpg",
+    "width": 2592,
+    "height": 1944,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "ger531",
+    "description": "都庁上空 1400Ft",
+    "source": "commons/wiki",
+    "file": "17-3.jpg",
+    "sharp": 47
+   },
+   {
+    "title": "File:Tokyo Metropolitan Government Building 2022-03-02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Government_Building_2022-03-02.jpg",
+    "width": 3024,
+    "height": 4031,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Asanagi",
+    "description": "Tokyo Metropolitan Government Building illuminated in support of Ukraine during the 2022 Russian invasion of Ukraine",
+    "source": "commons/wiki",
+    "file": "17-4.jpg",
+    "sharp": 47
+   },
+   {
+    "title": "File:Tokyo Metropolitan Government Building No.1 200908.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Government_Building_No.1_200908.jpg",
+    "width": 2500,
+    "height": 2700,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Wiiii",
+    "description": "Tokyo Metropolitan Government Building No.1",
+    "source": "commons/wiki",
+    "file": "17-5.jpg",
+    "sharp": 46
+   },
+   {
+    "title": "File:From Tokyo We Send Love To Paris (128961921).jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:From_Tokyo_We_Send_Love_To_Paris_(128961921).jpeg",
+    "width": 1065,
+    "height": 1600,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Nicolas Nothum",
+    "description": "500px provided description: The Tokyo Metropolitan Government Building illuminated with the colours of France tonight (15/11/15) to share the love with the people of France. As a French living here, I am thankfull for the Japan to the support they show to us. This photo is copyright free, share it a",
+    "source": "commons/wiki",
+    "file": "17-6.jpg",
+    "sharp": 51
+   },
+   {
+    "title": "File:TANGE-old-Tokyo-city-hall-1957.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:TANGE-old-Tokyo-city-hall-1957.jpg",
+    "width": 1200,
+    "height": 838,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Bigjap",
+    "description": "Tange Kenzō: Old Tokyo City hall, 1975, demolished 1991",
+    "source": "commons/wiki",
+    "file": "17-7.jpg",
+    "sharp": 57
+   },
+   {
+    "title": "File:Tocho 211203.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tocho_211203.jpg",
+    "width": 400,
+    "height": 540,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "鋸香具師",
+    "description": "東京都新宿区にある都庁第一本庁舎。赤色にライトアップされている。撮影は2021年12月3日。",
+    "source": "commons/wiki",
+    "file": "17-8.jpg",
+    "sharp": 26
+   },
+   {
+    "title": "File:Tocho 230204.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tocho_230204.jpg",
+    "width": 400,
+    "height": 600,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "鋸香具師",
+    "description": "東京都新宿区にある都庁第一本庁舎。赤紫色と青紫色にライトアップされている。撮影は2023年2月4日。",
+    "source": "commons/wiki",
+    "file": "17-9.jpg",
+    "sharp": 33
+   },
+   {
+    "title": "File:Tocho 230313.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tocho_230313.jpg",
+    "width": 400,
+    "height": 600,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "鋸香具師",
+    "description": "東京都新宿区西新宿にある都庁第一本庁舎。4色（橙、黄緑、紫、青）にライトアップされている。撮影は2023年3月13日。",
+    "source": "commons/wiki",
+    "file": "17-10.jpg",
+    "sharp": 40
+   },
+   {
+    "title": "File:Tocho 230315.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tocho_230315.jpg",
+    "width": 400,
+    "height": 600,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "鋸香具師",
+    "description": "東京都新宿区西新宿にある都庁第一本庁舎。新宿中央公園より望む。撮影は2023年3月15日の早朝。",
+    "source": "commons/wiki",
+    "file": "17-11.jpg",
+    "sharp": 27
+   },
+   {
+    "title": "File:Tocho 231021.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tocho_231021.jpg",
+    "width": 480,
+    "height": 640,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "鋸香具師",
+    "description": "東京都新宿区西新宿にある東京都庁第一本庁舎のライトアップ（イルミネーション）を新宿中央公園から望む。2023年10月下旬は「都立公園開園150周年」関連で緑色が使われた。",
+    "source": "commons/wiki",
+    "file": "17-12.jpg",
+    "sharp": 26
+   },
+   {
+    "title": "File:Tocho 231111.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tocho_231111.jpg",
+    "width": 480,
+    "height": 640,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "鋸香具師",
+    "description": "東京都新宿区西新宿にある東京都庁第一本庁舎のライトアップ（イルミネーション）。2023年11月11日の前半は「世界糖尿病デー（11月14日）」関連で青色が使われた。",
+    "source": "commons/wiki",
+    "file": "17-13.jpg",
+    "sharp": 27
+   },
+   {
+    "title": "File:Tocho 241014.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tocho_241014.jpg",
+    "width": 480,
+    "height": 640,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "鋸香具師",
+    "description": "東京都新宿区西新宿にある東京都庁第一本庁舎のライトアップ（イルミネーション）。2024年10月14日は「シルバーリボン運動」協賛のシルバー（実際は青紫に見える）と「世界メンタルヘルスデー」協賛の緑が使われた。",
+    "source": "commons/wiki",
+    "file": "17-14.jpg",
+    "sharp": 31
+   },
+   {
+    "title": "File:Tocho 2nd bldg entrance.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tocho_2nd_bldg_entrance.jpg",
+    "width": 1600,
+    "height": 1200,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "鋸香具師",
+    "description": "東京都新宿区西新宿にある東京都庁第二本庁舎の正面玄関",
+    "source": "commons/wiki",
+    "file": "17-15.jpg",
+    "sharp": 62
+   },
+   {
+    "title": "File:Tocho bus stop north.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tocho_bus_stop_north.jpg",
+    "width": 1332,
+    "height": 2000,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "鋸香具師",
+    "description": "東京都新宿区西新宿の「都庁本庁舎」停留所を北向きに見る。新宿WEバスが停まる。",
+    "source": "commons/wiki",
+    "file": "17-16.jpg",
+    "sharp": 39
+   },
+   {
+    "title": "File:Tocho kenketsu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tocho_kenketsu.jpg",
+    "width": 1800,
+    "height": 1400,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "鋸香具師",
+    "description": "東京都新宿区西新宿2-8-1の「東京都議会議事堂」地下1階にある「都庁献血ルーム」",
+    "source": "commons/wiki",
+    "file": "17-17.jpg",
+    "sharp": 44
+   },
+   {
+    "title": "File:Tocho menkyo.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tocho_menkyo.jpg",
+    "width": 1800,
+    "height": 1500,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "鋸香具師",
+    "description": "東京都新宿区西新宿の「東京都庁第二本庁舎」内にある「警視庁新宿運転免許更新センター」。",
+    "source": "commons/wiki",
+    "file": "17-18.jpg",
+    "sharp": 50
+   },
+   {
+    "title": "File:Tocho robot.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tocho_robot.jpg",
+    "width": 1500,
+    "height": 1500,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "鋸香具師",
+    "description": "東京都新宿区西新宿にある「東京都庁第二本庁舎」の1階を巡回する警備ロボット",
+    "source": "commons/wiki",
+    "file": "17-19.jpg",
+    "sharp": 42
+   },
+   {
+    "title": "File:Tochonai post office.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tochonai_post_office.jpg",
+    "width": 1800,
+    "height": 1500,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "鋸香具師",
+    "description": "東京都新宿区西新宿の「東京都庁第一本庁舎」内にある「東京都庁内郵便局」。",
+    "source": "commons/wiki",
+    "file": "17-20.jpg",
+    "sharp": 64
+   },
+   {
+    "title": "File:Tochō 2014-04-08 (5).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Toch%C5%8D_2014-04-08_(5).jpg",
+    "width": 5184,
+    "height": 3456,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Thibaut120094",
+    "description": "Tokyo Metropolitan Government Building",
+    "source": "commons/wiki",
+    "file": "17-21.jpg",
+    "sharp": 40
+   },
+   {
+    "title": "File:Togikai gijido teiso.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Togikai_gijido_teiso.jpg",
+    "width": 640,
+    "height": 480,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "鋸香具師",
+    "description": "東京都新宿区西新宿にある東京都議会議事堂の定礎。平成二年十二月（1990年12月）の竣工時に置かれた。",
+    "source": "commons/wiki",
+    "file": "17-22.jpg",
+    "sharp": 69
+   },
+   {
+    "title": "File:Tokyo Metropolitan Goverment Building no1 Tocho 04 7 December 2003.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Government_Building_no1_Tocho_04_7_December_2003.jpg",
+    "width": 2288,
+    "height": 1712,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Morio",
+    "description": "Tokyo Metropolitan Government Building No.1 (東京都庁 第一本庁舎)",
+    "source": "commons/wiki",
+    "file": "17-23.jpg",
+    "sharp": 56
+   },
+   {
+    "title": "File:Tokyo Metropolitan Goverment Building no1 Tocho 10 7 December 2003.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Government_Building_no1_Tocho_10_7_December_2003.jpg",
+    "width": 2288,
+    "height": 1712,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Morio",
+    "description": "Tokyo Metropolitan Goverment Building No.1 (東京都庁 第一本庁舎)",
+    "source": "commons/wiki",
+    "file": "17-24.jpg",
+    "sharp": 47
+   }
+  ],
+  "wikidata": {
+   "id": "Q111973",
+   "label": "東京都庁舎",
+   "description": "東京都新宿区にある行政施設",
+   "coord": [
+    35.68951,
+    139.69171
+   ]
+  }
+ }
+]
