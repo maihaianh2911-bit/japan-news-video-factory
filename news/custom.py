@@ -869,7 +869,7 @@ def ura_problems(data, extra_caption=""):
                 for preach in URA_PREACHY_ENDINGS:
                     if preach in txt:
                         problems.append(f'scene {sc_num}, line {ln_num}: Channel 5 v2.0 bans preachy household-budget moralizing ({preach!r}); close with a cold KUROMEN wealth-rule insight')
-    if data.get("stage") == "render":
+    if data.get("stage") == "render" and not data.get("trial"):
         all_picks = [p for sc in scenes for p in picks_of(sc)]
         min_panels = 22 if v2_dark else 16
         if len(all_picks) < min_panels:

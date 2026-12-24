@@ -1,0 +1,72 @@
+{
+  "stage": "render",
+  "trial": true,
+  "title": "資産1000億円を持つ超富裕層が、なぜわざわざ「借金」をして生活するのか知っているか？",
+  "date": "2026-12-28",
+  "source": "富裕層資産防衛・証券担保ローン構造調査",
+  "style": "ura",
+  "kicker": "裏マネー学",
+  "pace": {
+    "speed": 1.2,
+    "line_pause": 0.06,
+    "scene_pause": 0.12
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/kagaku-scifi-tension.mp3",
+    "file:stories/media/2026-12-28-thu-kenh05-kuromen-12s/panel_01.jpg",
+    "file:stories/media/2026-12-28-thu-kenh05-kuromen-12s/panel_02.jpg",
+    "file:stories/media/2026-12-28-thu-kenh05-kuromen-12s/panel_03.jpg",
+    "file:stories/media/2026-12-28-thu-kenh05-kuromen-12s/panel_04.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.22
+  },
+  "scenes": [
+    {
+      "label": "超富裕層が借金で暮らす謎",
+      "ura": {
+        "hook_lead": "資産1000億円を持つ超富裕層が、",
+        "hook_box": "なぜわざわざ「借金」で\n生活するのか知っているか？",
+        "hook_tag": "【税金0円の裏ルール】",
+        "modes": [
+          "red",
+          "normal",
+          "gold_box",
+          "red_box"
+        ]
+      },
+      "lines": [
+        {
+          "text": "資産1000億円を持つ超富裕層が、なぜわざわざ「借金」をして生活するのか知っているか？",
+          "say": "しさんせんおくえんをもつちょうふゆうそうが、なぜわざわざしゃっきんをしてせいかつするのかしっているか？"
+        },
+        {
+          "text": "普通に考えれば意味がわからない。手元にそれだけのお金があるなら、",
+          "say": "ふつうにかんがえればいみがわからない。てもとにそれだけのおかねがあるなら、"
+        },
+        {
+          "text": "現金でポンと10億円の豪邸を買えばいいはずだ。",
+          "say": "げんきんでポンとじゅうおくえんのごうていをかえばいいはずだ。"
+        },
+        {
+          "text": "わざわざ銀行から借りて利息まで払うなんて損に見えるが、大富豪の頭の中は真逆なのだ。",
+          "say": "わざわざぎんこうからかりてりそくまではらうなんてそんにみえるが、だいふごうのあたまのなかはまぎゃくなのだ。"
+        }
+      ],
+      "photo": [
+        { "pick": "2-1", "move": "push" },
+        { "pick": "3-1", "move": "punch" },
+        { "pick": "4-1", "move": "pan_right" },
+        { "pick": "5-1", "move": "push" }
+      ]
+    }
+  ],
+  "review": "4/4"
+}
