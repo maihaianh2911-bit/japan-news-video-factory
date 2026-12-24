@@ -23,9 +23,13 @@
 
 ## 2. Phương Pháp Xây Dựng Kịch Bản (`65–78 Giây` / `330–390 Chữ`)
 
-### 2.1. Tư duy chọn lát cắt (Tham chiếu nhịp đấu trí `@uk.0612ftbpu`, nâng lên 4 nhịp `>= 1 phút`)
-- Không kể đại sự kiện vĩ mô khô khan. Mỗi video **chỉ cắt đúng 1 tình huống khó xử / 1 cuộc đối thoại kín giữa 2–3 con người cụ thể**.
-- Mở đầu trực tiếp từ **hồi ký, nhật ký hoặc thực lục của người trong cuộc** (`〇〇の回想では…`, `『昭和天皇実録』によれば…`, `侍従長の記録では…`). Không chào hỏi, không `ご存じでしょうか`.
+### 2.1. Tư duy chọn lát cắt & Hook Đối Thoại `0.0s` (`Cold Open`)
+- Không kể đại sự kiện vĩ mô khô khan. Mỗi video **chỉ cắt đúng 1 tình huống xung đột / 1 chuỗi nhân quả phòng kín sắc gọn**, câu nào cũng phải đẩy sự việc tiến lên phía trước.
+- **Ưu tiên Hook Đối Thoại 2 Người ở `0.0 – 0.05s` (`Cold Open`, áp dụng cho ~70% bài có màn đấu khẩu đắt giá):**
+  - Mở ngay giây `0.0` bằng **2 câu đối đáp va chạm trực diện (`<= 5.5 giây`)** trên Card 2 nhân vật: ai đang nói thì **khung chân dung người đó sáng rõ `100%` + viền vàng `#e6c15a` phát sáng**, khung người kia tối xuống `45%` (phối 2 sắc thái giọng nam trầm để phân biệt rõ ngay lập tức).
+  - **LUẬT CẮT THẲNG SAU HOOK (`0%` câu dẫn rào đón, `0%` bình phẩm cảm xúc thừa):** Vừa dứt câu thoại thứ 2 ở Hook → nghỉ `0.35s` → **nhảy thẳng vào mốc sự kiện mở đầu (`1928年、〇〇は…`)**. **CẤM TUYỆT ĐỐI** chèn câu chú thích lại bối cảnh kiểu *"Đó là cuộc đối đáp năm... tại..."* hay câu bình phẩm sến kiểu *"Ông A 65 tuổi chết lặng trước vị vua trẻ hơn 40 tuổi"* (năm tháng và tuổi đã in sẵn trên Card).
+  - **Cấm lặp lại nguyên văn câu Hook ở giữa bài:** Ở Hook chỉ tung nửa đầu cú chặn họng (`「前と話が違うではないか」`), đến khi mạch chuyện chạy tới thời điểm đó ở giữa bài thì nối thẳng sang vế kết liễu tiếp theo (`「それなら、辞表を出してはどうか」`).
+  - **Cấm nhái máy móc văn mẫu rào đón** (*"Theo lời kể thì nghe nói từng có lần..."*, *"Chỉ có điều ông ấy có nỗi khổ riêng..."*, *"Ở phòng trong có một người nào đó. Đó là..."*): xóa sạch mọi câu đệm không mang sự kiện thật.
 
 ### 2.2. Cấu trúc 4 nhịp chuẩn `65–78 giây` (Không bôi chữ loãng)
 1. **Nhịp 1 (`00:00 – 00:15` — Mệnh lệnh / Tình thế trái khoáy & Thế kẹt thứ bậc):**
