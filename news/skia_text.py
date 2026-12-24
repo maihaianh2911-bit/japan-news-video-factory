@@ -3,7 +3,9 @@
 Provides:
 1. Sub-pixel anti-aliased Japanese text rendering with round stroke joins (`kRound_Join` — eliminates spiky miter
    horns on complex Kanji strokes) via `skia-python` when installed, degrading seamlessly to 2x-supersampled Pillow.
-2. Multi-tap C++ OpenCV Optical Zoom Motion-Blur & Directional Whip-Slide Motion-Blur transitions so rapid cuts feel
+2. Seamless inline multi-color phrase highlighting (`render_multicolor_line_rgba`) with 0.0px kerning drift and
+   continuous shared round-join vector outlines (`@kano_kotoba` v2.0 style).
+3. Multi-tap C++ OpenCV Optical Zoom Motion-Blur & Directional Whip-Slide Motion-Blur transitions so rapid cuts feel
    like Premiere Pro / After Effects optical lens motion rather than stiff frame swaps.
 """
 from functools import lru_cache
@@ -57,7 +59,7 @@ def measure_text(text: str, font_path: str, size: int, pil_font=None) -> float:
         return float(font.measureText(text))
     if pil_font is not None:
         return float(pil_font.getlength(text))
-    f = ImageFont.truetype(str(font_path), size)
+    f = ImageFont.truetype(str(font_path), size) if font_path and Path(font_path).is_file() else ImageFont.load_default()
     return float(f.getlength(text))
 
 
@@ -123,7 +125,7 @@ def render_japanese_line_rgba(
         return Image.fromarray(arr, "RGBA")
 
     # 2x supersampled Pillow fallback (Linux CI without skia-python)
-    pil_f2 = ImageFont.truetype(str(font_path), size * 2) if Path(font_path).is_file() else ImageFont.load_default()
+    pil_f2 = ImageFont.truetype(str(font_path), size * 2) if font_path and Path(font_path).is_file() else ImageFont.load_default()
     adv2 = int(round(pil_f2.getlength(text)))
     w2 = max(16, adv2 + (pad + int(stroke_width)) * 4)
     h2 = max(16, int(size * 2.7) + (pad + int(stroke_width)) * 4)
@@ -145,6 +147,62 @@ def render_japanese_line_rgba(
         stroke_width=int(round(stroke_width * 2)), stroke_fill=(sr, sg, sb, sa),
     )
     return lay.resize((w2 // 2, h2 // 2), Image.Resampling.LANCZOS)
+
+
+@lru_cache(maxsize=256)
+def render_multicolor_line_rgba(
+    segments: tuple[tuple[str, str], ...],
+    font_path: str,
+    size: int,
+    stroke_fill="#080a0f",
+    stroke_width: float = 6.0,
+    shadow_blur: float = 8.0,
+    shadow_offset: tuple[int, int] = (0, 4),
+    shadow_alpha: int = 175,
+    pad: int = 28,
+) -> Image.Image:
+    """Render a single Japanese line with inline multi-color phrase highlights (e.g. White + Red/Gold)
+    sharing one continuous full-string layout, round-join black outline, and 0.0px kerning drift."""
+    clean_segs = tuple((str(t), str(c or "#ffffff")) for t, c in (segments or ()) if t)
+    if not clean_segs:
+        return Image.new("RGBA", (16, 16), (0, 0, 0, 0))
+    full_text = "".join(t for t, _ in clean_segs)
+    base_col = clean_segs[0][1]
+    base_im = render_japanese_line_rgba(
+        full_text, font_path, size,
+        fill=base_col, stroke_fill=stroke_fill, stroke_width=stroke_width,
+        shadow_blur=shadow_blur, shadow_offset=shadow_offset, shadow_alpha=shadow_alpha, pad=pad,
+    )
+    if len({c for _, c in clean_segs}) <= 1:
+        return base_im
+
+    tf = _skia_typeface(str(font_path)) if font_path else None
+    use_skia = tf is not None and _np is not None
+    pil_f1 = None
+    if not use_skia:
+        pil_f1 = ImageFont.truetype(str(font_path), size) if font_path and Path(font_path).is_file() else ImageFont.load_default()
+    origin_x = float(pad + stroke_width) if use_skia else float(pad + int(stroke_width))
+
+    out = base_im.copy()
+    color_layers: dict[str, Image.Image] = {base_col: base_im}
+    prefix = ""
+    for seg_t, seg_col in clean_segs:
+        next_prefix = prefix + seg_t
+        if seg_col != base_col:
+            if seg_col not in color_layers:
+                color_layers[seg_col] = render_japanese_line_rgba(
+                    full_text, font_path, size,
+                    fill=seg_col, stroke_fill=stroke_fill, stroke_width=stroke_width,
+                    shadow_blur=shadow_blur, shadow_offset=shadow_offset, shadow_alpha=shadow_alpha, pad=pad,
+                )
+            dx0 = measure_text(prefix, font_path, size, pil_font=pil_f1) if prefix else 0.0
+            dx1 = measure_text(next_prefix, font_path, size, pil_font=pil_f1)
+            xa = max(0, min(out.width, int(round(origin_x + dx0))))
+            xb = max(xa, min(out.width, int(round(origin_x + dx1))))
+            if xb > xa:
+                out.paste(color_layers[seg_col].crop((xa, 0, xb, out.height)), (xa, 0))
+        prefix = next_prefix
+    return out
 
 
 def optical_zoom_transition(before: Image.Image, after: Image.Image, amount: float) -> Image.Image:
