@@ -881,6 +881,91 @@ def main():
         "Channel 5 Dark Money Cinema v2.0 locks 0.00s Yellow+Crimson Hook Poster, >=22 panels, 裏マネー学 seal, and lower-third Gothic cards",
     ))
 
+    # 24/12/2026 Channel 12 @kano_kotoba v2.0 lock (TOP 5 Poster Hook, inline multi-color Gothic y=1075, brisk pace, tension BGM, interactive caption)
+    from news import captions as captions_mod, skia_text as skia_mod
+    k12_v2_base = {
+        "style": "kotoba", "date": "2026-12-28", "stage": "script",
+        "title": "夫が一瞬で冷める妻の行動TOP5",
+        "masthead": "夫が一瞬で冷める\n妻の行動\nTOP5",
+        "speaker": "aivis:まお/おちつき",
+        "voice": 2.4,
+        "pace": {"speed": 1.20, "line_pause": 0.05, "scene_pause": 0.12},
+        "searches": ["music:file:stories/media/music/kagaku-scifi-tension.mp3"],
+        "music": {"pick": "1-1", "volume": 0.24},
+        "scenes": [
+            {"lines": ["旦那さんの本音、ここにあります。", "特に第1位は、冗談のつもりで言ってます。"]},
+            {"lines": ["第5位、ため息で返事をする。", "「また俺が悪いの？」と心が閉じます。"]},
+            {"lines": ["第3位、手伝った家事にダメ出しする。", "男はそれで二度と手伝いません。"]},
+            {"lines": ["そして第1位、人前で夫をサゲる。", "「俺ってATMなのかな」と一瞬で冷めます。"]},
+        ],
+    }
+    k12_v2_valid_cap = (
+        "夫が一瞬で冷める妻の行動TOP5\n"
+        "旦那さんの本音、ここにあります。\n"
+        "特に第1位は、奥さんは冗談のつもりで言ってます。\n"
+        "何個当てはまった？数字だけでコメント教えて👇\n\n"
+        "#夫婦 #夫婦関係 #恋愛心理学 #本音 #あるある\n\n"
+        "画像出典: オリジナルイメージ画像（credits.txt）"
+    )
+    k12_v2_passive_cap = (
+        "夫が一瞬で冷める妻の行動TOP5\n"
+        "第1位は人前で夫を見下す発言をすることです。\n"
+        "毎日の言葉に気をつけましょう。\n\n"
+        "#夫婦 #夫婦関係 #恋愛心理学 #本音 #あるある\n\n"
+        "画像出典: オリジナルイメージ画像（credits.txt）"
+    )
+    k12_v2_gates_ok = (
+        stops(story("x", style="2ch", kicker="2chスカッと"), 12, name="2026-12-28-x")
+        and not stops(story("x", style="kotoba"), 12, name="2026-12-28-x")
+        and not custom.validate(dict(k12_v2_base), name="2026-12-28-kenh12-otto-top5")
+        and not captions_mod.problems(k12_v2_valid_cap)
+        and not custom.kotoba_problems(dict(k12_v2_base), extra_caption=k12_v2_valid_cap)
+        and any("Poster Hook" in p for p in custom.kotoba_problems({**k12_v2_base, "masthead": "いい夫婦の物語"}))
+        and any("TOP 5" in p for p in custom.kotoba_problems({
+            **k12_v2_base,
+            "scenes": [{"lines": ["長年連れ添った夫婦の静かな夜。", "ありがとうの一言が大切です。"]}],
+        }))
+        and any("tease Rank #1" in p for p in custom.kotoba_problems({
+            **k12_v2_base,
+            "scenes": [
+                {"lines": ["旦那さんの本音、ここにあります。"]},
+                {"lines": ["第5位はため息、第3位はダメ出し、第1位は人前でサゲること。"]},
+            ],
+        }))
+        and any("pace.speed" in p for p in custom.kotoba_problems({
+            **k12_v2_base, "pace": {"speed": 1.07, "line_pause": 0.14, "scene_pause": 0.30},
+        }))
+        and any("bach-prelude" in p for p in custom.kotoba_problems({
+            **k12_v2_base, "searches": ["music:file:stories/media/music/bach-prelude-c-warm.mp3"],
+        }))
+        and any("共有からLINE" in p for p in custom.kotoba_problems({
+            **k12_v2_base,
+            "scenes": [*k12_v2_base["scenes"], {"lines": ["共有からLINEを開いて確認して。"]}],
+        }))
+        and any("caption:" in p for p in custom.kotoba_problems(dict(k12_v2_base), extra_caption=k12_v2_passive_cap))
+    )
+    segs_atm = kotoba_mod._segment_kotoba_row("「俺ってATMなのかな」と思ってます", "#ffffff", ())
+    segs_rank = kotoba_mod._segment_kotoba_row("第3位、家事にダメ出しする", "#ffffff", ())
+    mc_im = skia_mod.render_multicolor_line_rgba(segs_atm, kotoba_mod._pick_font_path("gothic"), 56)
+    k12_canvas = _PilImg.new("RGB", (1080, 1920), (24, 28, 36))
+    kotoba_mod._draw_center_hook(k12_canvas, "旦那さんの本音", 0.5, poster_title="夫が一瞬で冷める\n妻の行動\nTOP5")
+    k12_body = _PilImg.new("RGB", (1080, 1920), (24, 28, 36))
+    kotoba_mod._draw_glass_pill_caption(k12_body, "「俺ってATMなのかな」と一瞬で冷めます", "kotoba", "#ffffff", 0.5)
+    k12_right_clean = (
+        all(k12_canvas.getpixel((x, 895)) == (24, 28, 36) for x in range(936, 1080))
+        and all(k12_body.getpixel((x, 1075)) == (24, 28, 36) for x in range(936, 1080))
+        and any(k12_body.getpixel((x, 1075)) != (24, 28, 36) for x in range(380, 700, 8))
+        and all(k12_body.getpixel((x, 1360)) == (24, 28, 36) for x in range(380, 700, 16))
+    )
+    checks.append((
+        k12_v2_gates_ok
+        and any(t == "ATMなのかな" and c == "#ff3b3b" for t, c in segs_atm)
+        and any("第3位" in t and c == "#ffd43b" for t, c in segs_rank)
+        and mc_im.width > 40 and mc_im.height > 20
+        and k12_right_clean,
+        "kotoba v2.0 locks @kano_kotoba TOP 5 Poster Hook, inline Red/Gold phrase highlights at y=1075, 1.16–1.28x speed, tension BGM, and interactive captions",
+    ))
+
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")
