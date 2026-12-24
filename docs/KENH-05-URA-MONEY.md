@@ -42,23 +42,30 @@ Xoay vòng 4 nhánh đề tài dưới đây (kiểm tra `DA-LAM.md` để `0%` 
 
 ## 3. Công Thức Kịch Bản Kể Chuyện 4 Nhịp (`68–78 Giây` / `22–28 Cảnh`)
 
-### 3.1. Cấu trúc 4 nhịp bắt buộc (Không giảng bài, không rào đón)
+### 3.1. Ba (3) Luật Sắt Của Giọng Văn `10/10` Chuẩn `@akamen_money`
+1. **Giọng Nhân vật Trong Cuộc (`私` / Mệnh lệnh bề trên — `0%` giọng MC tạp học):**
+   - Chỉ mở bài bằng **1 trong 2 kiểu của `@akamen_money`**:
+     - **Kiểu A — Ngôi thứ nhất trải nghiệm (`私`):** *「資産を築く最短ルートが不動産だということは、私もよく分かっていた。だが、入居者の対応をするのだけは真っ平ごめんだった。」*
+     - **Kiểu B — Mệnh lệnh / Câu hỏi sắc lạnh trực diện (`〜を見ろ` / `〜知っているか？`):** *「他人が金を払って捨てるゴミで稼ぎたいなら、ガレージの裏にある廃タイヤを見ろ。」* / *「違法に稼いだ黒いお金を、どうやって真っ白に変えるか知っているか？」*
+   - **CẤM TUYỆT ĐỐI** mở bài rào đón kiểu MC tạp học (`〜があるのを見たことはないだろうか？`, `皆さんは〜をご存じだろうか？`).
+2. **`100%` Diễn Hoạt Vật Lý & Phép Cộng Trừ Nhẩm (`0%` Từ Chuyên Môn Kế Toán / Luật Pháp):**
+   - **CẤM CỨNG trong code (`news/custom.py`)** toàn bộ từ ngữ sổ sách làm tụt cảm xúc giải trí: `経費として計上`, `利益を圧縮`, `法人口座`, `キャッシュフロー`, `損金算入`, `減価償却`, `課税所得`, `B2B`, `平成15年のルール改正`, `日本の労働法では`.
+   - Mọi cơ chế tài chính phải biến thành **vật thể nhìn thấy được** (tờ `1万円札` chuyền qua tay 30 người bị xén dần từng miếng `300円` còn `4000円`; xô bột mì vài chục yên bấm máy tính tiền khống 500 hộp mỗi đêm; người ta trả `500円` để vứt 1 chiếc lốp cũ rồi lại mua lại vụn cao su của chính chiếc lốp đó...).
+3. **Không "Làm Mềm" Đề Tài (Đã hứa mặt tối ở Hook là phải bóc tới tận cùng mánh thật):**
+   - Hỏi về *tiệm Takoyaki rửa tiền* là phải mổ xẻ đúng cơ chế bấm doanh thu tiền mặt khống + tự nguyện nộp thuế để hợp thức hóa tiền đen; hỏi về *tỷ phú truyền 1.000 tỷ không tốn 1 yên* là phải bóc đúng mánh dùng quỹ tín thác & thế chấp cổ phiếu vay ngân hàng thuế `0円`. Tuyệt đối không bẻ lái sang mẹo kinh doanh phổ thông hiền lành làm hụt hẫng người xem.
+
+### 3.2. Cấu trúc 4 nhịp bắt buộc (`68–78 giây` / `22–28 cảnh`)
 1. **Nhịp 1 (`00:00 – 00:04.2` — Hook Nghịch Lý + Biển Hộp Đỏ Đô khóa ngón tay):**
    - Khai báo bắt buộc `"hook_lead"` (dòng dẫn chữ Vàng) và `"hook_box"` (câu hỏi/mệnh lệnh chữ Trắng trong Hộp Đỏ Đô) ở `scenes[0].ura`.
-   - Câu thoại số 1 (`<= 44 chữ`) đập thẳng nghịch lý hoặc con số đối lập:
-     - *Mẫu 1:* `現金払いとカード払い、この2つの本当の違いを知っているだろうか？`
-     - *Mẫu 2:* `他人が金を払って捨てるゴミで稼ぎたいなら、ガレージの裏にある廃タイヤを見ろ。`
-     - *Mẫu 3:* `客がひとりも来ないたこ焼き屋が、5年間も潰れない本当の理由を知っているか？`
-2. **Nhịp 2 (`00:04.2 – 00:28` — Câu chuyện Hình nộm Xám & Nghịch lý bề nổi):**
-   - Đưa ngay **1 nhân vật cụ thể** (`Gray Mannequin`: một gã mua bãi đất hoang, một ông chủ tiệm bánh, một tờ 1 vạn yên đi qua 10 cửa hàng trong phố...).
-   - Miêu tả cái mà "người bình thường nhìn thấy" vs điều kỳ lạ thực tế đang diễn ra để giữ chặt sự tò mò.
-3. **Nhịp 3 (`00:28 – 00:58` — Phép tính Dòng tiền Trực quan & Cú lật `bw_red`):**
-   - Dùng **con số nhẩm cực kỳ trực quan** ai nghe 1 lần cũng hiểu ngay bản chất (không đọc tên đạo luật rườm rà).
-   - Giữa nhịp 3 đặt **1 câu lật đen-trắng (`"bw_red"`)** chỉ thẳng ai là kẻ đứng ở cuối đường ống âm thầm thu tiền mà không cần đổ mồ hôi.
-4. **Nhịp 4 (`00:58 – 01:14` — Quy luật chốt hạ sắc lạnh của `クロメン`):**
+   - Câu thoại số 1 (`<= 38 chữ`) phán thẳng nghịch lý hoặc mệnh lệnh lạnh lùng (`0 giây` chào hỏi).
+2. **Nhịp 2 (`00:04.2 – 00:26` — Phép thử Câu chuyện Hình nộm Xám):**
+   - Đưa ngay **1 phép thử tuyến tính hoặc 1 nhân vật `Gray Mannequin` cụ thể** (tờ 1 vạn yên đi vòng quanh khu phố; tiệm bánh Takoyaki không một bóng khách lúc nửa đêm; bãi đất hoang chỉ đổ sỏi kẻ vạch trắng...).
+3. **Nhịp 3 (`00:26 – 00:56` — Bóc Trần Đường Ống Hút Tiền & Cú lật `bw_red`):**
+   - Mở nhịp 3 bằng **cú lật Đen-Trắng (`"bw_red"`)** rồi tính nhẩm từng bước tiền chảy từ túi ai sang két sắt của ai bằng con số tròn trịa.
+4. **Nhịp 4 (`00:56 – 01:14` — Quy luật chốt hạ sắc lạnh của `クロメン`):**
    - Quay về Host `クロメン` trong hầm két tối ánh vàng.
-   - Kết bằng **1 câu đúc kết tư duy sắc lạnh** tạo cảm giác "vừa mở mắt ra một tầng luật chơi mới" để khán giả tự bấm **Save & Follow** (*VD: `便利さの裏には必ず、誰かの富を静かに吸い上げるパイプが隠されている。支払う側で終わるか、仕組みの側に回るか。答えはもう見えているはずだ。`*).
-   - **CẤM 100%** văn mẫu khuyên răn hiền lành (*"Hãy kiểm tra lại ví tiền và chi tiêu tiết kiệm nhé"*) và **CẤM 100%** chèo kéo link bio / LINE / khóa học.
+   - Chốt **1 câu nghịch lý sắc như dao** đối lập giữa *"kẻ nghiệp dư / con mồi"* và *"tay chơi nắm luật ngầm"* (*VD: `素人は税金を逃れようとして捕まり、裏の世界のプロは喜んで税金を払うことで黒い金を白く染め上げる。`*).
+   - **CẤM 100%** văn mẫu khuyên răn hiền lành và **CẤM 100%** chèo kéo link bio / LINE / khóa học.
 
 ---
 

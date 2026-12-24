@@ -433,6 +433,8 @@ def validate(data, name=None):
         if "ura" in scene and scene["ura"] is not None:
             if data.get("style") != "ura" or not isinstance(scene["ura"], dict):
                 problems.append(f'{where}: "ura" must be an object on a "style": "ura" scene')
+            else:
+                problems += unknown(scene["ura"], {"modes", "hook_lead", "hook_box", "hook_tag"}, where + ".ura")
         if "yasei" in scene and scene["yasei"] is not None:
             if data.get("style") != "yasei" or not isinstance(scene["yasei"], dict):
                 problems.append(f'{where}: "yasei" must be an object on a "style": "yasei" scene')
@@ -578,7 +580,14 @@ KAGAKU_LEGACY_SIM_RE = re.compile(r"(?:^|/)sim_\d+\.mp4$", re.I)
 KAGAKU_JAPAN_ANCHORS = ("日本", "東京", "富士山", "太平洋", "新幹線", "列島", "渋谷", "新宿", "大阪", "沖縄", "北海道")
 CHIRI_FILLER_HOOKS = ("日本の地図をよく見ると", "地図をよく見ると", "地図を眺めていると", *KAGAKU_FILLER_HOOKS)
 URA_FUNNEL_SPAM = ("プロフ", "プロフィール", "公式LINE", "LINE登録", "無料講座", "オンラインサロン", "メルマガ", "リンクから")
-URA_BW_TRIGGERS = ("本当に怖いのは", "本当に残酷なのは", "ここからが地獄", "ここからだ", "最大の罠はここから")
+URA_BW_TRIGGERS = ("本当に怖いのは", "本当に残酷なのは", "ここからが地獄", "ここからだ", "最大の罠はここから", "本当の狙いは")
+URA_V2_FROM = "2026-12-28"
+URA_DRY_LAW_LECTURES = (
+    "平成15年のルール改正", "日本の労働法では", "労働基準法では", "法律で定められて",
+    "経費として計上", "利益を圧縮", "法人口座", "キャッシュフロー", "損金算入", "減価償却", "課税所得",
+)
+URA_WEAK_TRIVIA_HOOKS = ("見たことはないだろうか", "見たことないだろうか", "ご存じだろうか", "ご存知だろうか")
+URA_PREACHY_ENDINGS = ("明細の引かれた金額を嘆くより", "嘆くより、", "賢く買い物をしよう", "家計を見直そう")
 KIROKU_ZU_RE = re.compile(r"(?:^|/|:)(?:chizu|kazu|sunpou|kurashi|bukka|madori|jintai|map|zu)[-_]", re.I)
 OKANE_DIRECT_BODY_RE = re.compile(r"^(?:「)?(?:第[0-9０-９一二三四五]+位|[1１]つ目|まず[1１]つ目|①|実はこの|結論から)")
 OKANE_STIFF_ENDINGS = ("覚えておいてください", "いかがでしたか", "いかがでしょうか", "参考になれば幸いです")
@@ -832,12 +841,39 @@ def ura_problems(data, extra_caption=""):
                 if spam in txt:
                     problems.append(f'scene {sc_num}, line {ln_num}: "ura" strictly bans course/funnel/bio-link spam {spam!r}')
     v3 = isinstance(data.get("date"), str) and data["date"] >= CINEMA_V3_FROM and not data.get("trial")
+    v2_dark = isinstance(data.get("date"), str) and data["date"] >= URA_V2_FROM and not data.get("trial")
     if not has_bw_twist and not v3:
         problems.append('"ura" requires a midpoint B&W cliffhanger twist ("bw_red" in scene.ura.modes or a twist phrase like "だが、本当に怖いのはここからだ。")')
+    if v2_dark:
+        u0 = scenes[0].get("ura") if isinstance(scenes[0].get("ura"), dict) else {}
+        lead0 = (u0.get("hook_lead") or "").strip()
+        box0 = (u0.get("hook_box") or "").strip()
+        if not lead0 or not box0:
+            problems.append('scene 1.ura: Channel 5 Dark Money Cinema v2.0 requires non-empty "hook_lead" (yellow lead-in) and "hook_box" (crimson box question) for the 0.00s Hook Poster & cover.jpg')
+        else:
+            if len(lead0.replace("\n", "")) > 26:
+                problems.append(f'scene 1.ura.hook_lead: keep <= 26 chars so yellow lead-in stays punchy above the crimson box (got {len(lead0.replace(chr(10), ""))} chars)')
+            if len(box0.replace("\n", "")) > 34:
+                problems.append(f'scene 1.ura.hook_box: keep <= 34 chars inside the crimson hook box (got {len(box0.replace(chr(10), ""))} chars)')
+        if first_lines:
+            l0_v2 = first_lines[0] if isinstance(first_lines[0], str) else (first_lines[0].get("text") or "")
+            for weak in URA_WEAK_TRIVIA_HOOKS:
+                if weak in l0_v2:
+                    problems.append(f'scene 1, line 1: Channel 5 v2.0 bans soft trivia-MC hooks ({weak!r}); open in first-person ("私") or direct cold insider command/question like @akamen_money')
+        for sc_num, sc in enumerate(scenes, 1):
+            for ln_num, ln in enumerate(sc.get("lines") or [], 1):
+                txt = ln if isinstance(ln, str) else (ln.get("text") or "")
+                for dry in URA_DRY_LAW_LECTURES:
+                    if dry in txt:
+                        problems.append(f'scene {sc_num}, line {ln_num}: Channel 5 v2.0 bans dry textbook statute lectures ({dry!r}); explain the money flow through concrete story numbers instead')
+                for preach in URA_PREACHY_ENDINGS:
+                    if preach in txt:
+                        problems.append(f'scene {sc_num}, line {ln_num}: Channel 5 v2.0 bans preachy household-budget moralizing ({preach!r}); close with a cold KUROMEN wealth-rule insight')
     if data.get("stage") == "render":
         all_picks = [p for sc in scenes for p in picks_of(sc)]
-        if len(all_picks) < 16:
-            problems.append(f'"ura" at stage "render" requires at least 16 distinct 9:16 manga panels (~3.5–4.2s/panel), got {len(all_picks)}')
+        min_panels = 22 if v2_dark else 16
+        if len(all_picks) < min_panels:
+            problems.append(f'"ura" at stage "render" requires at least {min_panels} distinct 9:16 manga panels (~2.5–3.2s/panel), got {len(all_picks)}')
         if v3 and all_picks:
             searches = data.get("searches") or []
             non_local = []
@@ -1829,8 +1865,8 @@ def number_problems(data):
     return problems
 
 
-def kotoba_problems(data, extra_caption=""):
-    """Cinema v3.0 / v2.0 quality gates for `kotoba` (Channel 12 @kano_kotoba TOP 5), `otona` (Channel 13 50+ psych), and `showa_cinema` (Channel 6 Showa/Bubble)."""
+def kotoba_problems(data):
+    """Cinema v3.0 quality gates for `kotoba` (Channel 12 @kano_kotoba family), `otona` (Channel 13 50+ psych), and `showa_cinema` (Channel 6 Showa/Bubble)."""
     st = data.get("style")
     if st not in ("kotoba", "otona", "showa_cinema"):
         return []
@@ -1845,7 +1881,6 @@ def kotoba_problems(data, extra_caption=""):
     all_lines = [(si, li, (ln if isinstance(ln, str) else (ln.get("text") or "")).strip())
                  for si, sc in enumerate(scenes, 1) for li, ln in enumerate(sc.get("lines") or [], 1)]
     v3_cin = isinstance(data.get("date"), str) and data["date"] >= CINEMA_V3_FROM and not data.get("trial")
-    v2_kotoba = isinstance(data.get("date"), str) and data["date"] >= "2026-12-28" and not data.get("trial")
     searches = data.get("searches") or []
 
     def _is_custom_ai_pick(p_obj):
@@ -1857,8 +1892,6 @@ def kotoba_problems(data, extra_caption=""):
 
     if st == "kotoba":
         share_bait = ("LINEで共有", "LINEで送って", "シェアしてね", "プロフから", "リンクから")
-        if v2_kotoba:
-            share_bait = share_bait + ("共有からLINE", "LINEを開いて")
         for si, li, txt in all_lines:
             if len(txt) > 40:
                 problems.append(f'scene {si}, line {li}: "kotoba" (@kano_kotoba style) requires ultra-short emotional lines <= 40 chars (got {len(txt)} chars)')
@@ -1875,9 +1908,6 @@ def kotoba_problems(data, extra_caption=""):
                     problems.append('scene 1, picture 1: "kotoba" 0.0s hook must be a custom "file:" 9:16 Japanese family/couple AI storyboard shot (generic Wikimedia fallback banned)')
                 if ai_cnt / len(picks) < 0.80:
                     problems.append(f'"kotoba" requires >= 80% custom "file:" 9:16 Japanese family/couple AI storyboard shots (never replace character emotion scenes with random Wikimedia photos; got {ai_cnt}/{len(picks)})')
-        if v2_kotoba:
-            from .kotoba import kotoba_v2_problems
-            problems += kotoba_v2_problems(data, extra_caption=extra_caption)
     elif st == "otona":
         fam_overlap = ("嫁姑", "義母", "義実家", "夫の一言", "妻の本音", "離婚届", "家政婦じゃない")
         blob = (data.get("title") or "") + " " + " ".join(t for _, _, t in all_lines)
@@ -2641,7 +2671,6 @@ def main():
             problems += [f"{caption}: {p}" for p in shoku_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in tabi_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in jintai_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
-            problems += [f"{caption}: {p}" for p in kotoba_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in caption_hashtag_problems(cap_text)]
         if problems:
             sys.exit("error: " + "\n  - ".join([f"{len(problems)} caption problem(s):"] + problems))
