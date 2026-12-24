@@ -816,6 +816,60 @@ def main():
         "ai_fleet_problems locks 14-channel 3-tier AI 9:16 ratios, kotoba AivisSpeech まお speaker, and blocks foreign props (RCA/Disney/Finland/India/Soviet/Xmas)",
     ))
 
+    # 24/12/2026 Channel 5 Dark Money Cinema v2.0 (@akamen_money architecture: 2-tier Hook Poster, >=22 panels, Safe-Zone lower-third Gothic)
+    ura_v2_missing_hook = any(
+        "hook_lead" in p
+        for p in custom.ura_problems({
+            "style": "ura", "date": "2026-12-28", "stage": "script",
+            "scenes": [{"lines": ["現金払いとカード払いの本当の違いを知っているだろうか？"]}],
+        })
+    )
+    ura_v2_low_panels = any(
+        "22 distinct" in p
+        for p in custom.ura_problems({
+            "style": "ura", "date": "2026-12-28", "stage": "render",
+            "searches": [f"file:stories/media/x/p_{i}.jpg" for i in range(18)],
+            "scenes": [{
+                "ura": {"hook_lead": "現金払いとカード払い、この2つの", "hook_box": "本当の違いを\n知っているだろうか？"},
+                "photo": [{"pick": f"{i + 1}-1"} for i in range(18)],
+                "lines": ["現金払いとカード払いの本当の違いを知っているだろうか？"],
+            }],
+        })
+    )
+    ura_v2_valid = not custom.ura_problems({
+        "style": "ura", "date": "2026-12-28", "stage": "render",
+        "searches": [f"file:stories/media/x/p_{i}.jpg" for i in range(22)],
+        "scenes": [{
+            "ura": {"hook_lead": "現金払いとカード払い、この2つの", "hook_box": "本当の違いを\n知っているだろうか？", "hook_tag": "【見えない3％の罠】"},
+            "photo": [{"pick": f"{i + 1}-1"} for i in range(22)],
+            "lines": ["現金払いとカード払いの本当の違いを知っているだろうか？", "カードが30回回るだけで1万円の富が消えていく。"],
+        }],
+    })
+    test_bg = _PilImg.new("RGB", (1080, 1920), (10, 14, 24))
+    spark_bg = ura_mod._apply_gold_particles(test_bg, 1.25)
+    hook_frame = ura_mod._paint_ura_hook_poster(
+        spark_bg, ("現金払いとカード払い、この2つの",), ("本当の違いを", "知っているだろうか？"), "【見えない3％の罠】", pop_u=1.0
+    )
+    hook_pop_frame = ura_mod._paint_ura_hook_poster(
+        spark_bg, ("現金払いとカード払い、この2つの",), ("本当の違いを", "知っているだろうか？"), "", pop_u=0.04
+    )
+    sub_frame = ura_mod._paint_ura_subtitle(spark_bg, ("30回決済が回るだけで、", "1万円の富が銀行へ消えていく"), "gold_box", 1.0)
+    sub_pop_frame = ura_mod._paint_ura_subtitle(spark_bg, ("客がゼロのたこ焼き屋が、", "5年間も潰れない理由。"), "normal", 0.05)
+    checks.append((
+        tool.SEALS.get("裏マネー学") == {5}
+        and ura_v2_missing_hook
+        and ura_v2_low_panels
+        and ura_v2_valid
+        and spark_bg.tobytes() != test_bg.tobytes()
+        and hook_frame.size == (1080, 1920)
+        and hook_pop_frame.size == (1080, 1920)
+        and hook_frame.tobytes() != spark_bg.tobytes()
+        and sub_frame.size == (1080, 1920)
+        and sub_pop_frame.size == (1080, 1920)
+        and sub_frame.tobytes() != spark_bg.tobytes(),
+        "Channel 5 Dark Money Cinema v2.0 locks 0.00s Yellow+Crimson Hook Poster, >=22 panels, 裏マネー学 seal, and lower-third Gothic cards",
+    ))
+
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")

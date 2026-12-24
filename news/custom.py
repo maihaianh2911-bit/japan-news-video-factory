@@ -433,6 +433,8 @@ def validate(data, name=None):
         if "ura" in scene and scene["ura"] is not None:
             if data.get("style") != "ura" or not isinstance(scene["ura"], dict):
                 problems.append(f'{where}: "ura" must be an object on a "style": "ura" scene')
+            else:
+                problems += unknown(scene["ura"], {"modes", "hook_lead", "hook_box", "hook_tag"}, where + ".ura")
         if "yasei" in scene and scene["yasei"] is not None:
             if data.get("style") != "yasei" or not isinstance(scene["yasei"], dict):
                 problems.append(f'{where}: "yasei" must be an object on a "style": "yasei" scene')
@@ -578,7 +580,10 @@ KAGAKU_LEGACY_SIM_RE = re.compile(r"(?:^|/)sim_\d+\.mp4$", re.I)
 KAGAKU_JAPAN_ANCHORS = ("日本", "東京", "富士山", "太平洋", "新幹線", "列島", "渋谷", "新宿", "大阪", "沖縄", "北海道")
 CHIRI_FILLER_HOOKS = ("日本の地図をよく見ると", "地図をよく見ると", "地図を眺めていると", *KAGAKU_FILLER_HOOKS)
 URA_FUNNEL_SPAM = ("プロフ", "プロフィール", "公式LINE", "LINE登録", "無料講座", "オンラインサロン", "メルマガ", "リンクから")
-URA_BW_TRIGGERS = ("本当に怖いのは", "本当に残酷なのは", "ここからが地獄", "ここからだ", "最大の罠はここから")
+URA_BW_TRIGGERS = ("本当に怖いのは", "本当に残酷なのは", "ここからが地獄", "ここからだ", "最大の罠はここから", "本当の狙いは")
+URA_V2_FROM = "2026-12-28"
+URA_DRY_LAW_LECTURES = ("平成15年のルール改正", "日本の労働法では", "労働基準法では", "法律で定められて")
+URA_PREACHY_ENDINGS = ("明細の引かれた金額を嘆くより", "嘆くより、", "賢く買い物をしよう", "家計を見直そう")
 KIROKU_ZU_RE = re.compile(r"(?:^|/|:)(?:chizu|kazu|sunpou|kurashi|bukka|madori|jintai|map|zu)[-_]", re.I)
 OKANE_DIRECT_BODY_RE = re.compile(r"^(?:「)?(?:第[0-9０-９一二三四五]+位|[1１]つ目|まず[1１]つ目|①|実はこの|結論から)")
 OKANE_STIFF_ENDINGS = ("覚えておいてください", "いかがでしたか", "いかがでしょうか", "参考になれば幸いです")
@@ -832,12 +837,34 @@ def ura_problems(data, extra_caption=""):
                 if spam in txt:
                     problems.append(f'scene {sc_num}, line {ln_num}: "ura" strictly bans course/funnel/bio-link spam {spam!r}')
     v3 = isinstance(data.get("date"), str) and data["date"] >= CINEMA_V3_FROM and not data.get("trial")
+    v2_dark = isinstance(data.get("date"), str) and data["date"] >= URA_V2_FROM and not data.get("trial")
     if not has_bw_twist and not v3:
         problems.append('"ura" requires a midpoint B&W cliffhanger twist ("bw_red" in scene.ura.modes or a twist phrase like "だが、本当に怖いのはここからだ。")')
+    if v2_dark:
+        u0 = scenes[0].get("ura") if isinstance(scenes[0].get("ura"), dict) else {}
+        lead0 = (u0.get("hook_lead") or "").strip()
+        box0 = (u0.get("hook_box") or "").strip()
+        if not lead0 or not box0:
+            problems.append('scene 1.ura: Channel 5 Dark Money Cinema v2.0 requires non-empty "hook_lead" (yellow lead-in) and "hook_box" (crimson box question) for the 0.00s Hook Poster & cover.jpg')
+        else:
+            if len(lead0.replace("\n", "")) > 26:
+                problems.append(f'scene 1.ura.hook_lead: keep <= 26 chars so yellow lead-in stays punchy above the crimson box (got {len(lead0.replace(chr(10), ""))} chars)')
+            if len(box0.replace("\n", "")) > 34:
+                problems.append(f'scene 1.ura.hook_box: keep <= 34 chars inside the crimson hook box (got {len(box0.replace(chr(10), ""))} chars)')
+        for sc_num, sc in enumerate(scenes, 1):
+            for ln_num, ln in enumerate(sc.get("lines") or [], 1):
+                txt = ln if isinstance(ln, str) else (ln.get("text") or "")
+                for dry in URA_DRY_LAW_LECTURES:
+                    if dry in txt:
+                        problems.append(f'scene {sc_num}, line {ln_num}: Channel 5 v2.0 bans dry textbook statute lectures ({dry!r}); explain the money flow through concrete story numbers instead')
+                for preach in URA_PREACHY_ENDINGS:
+                    if preach in txt:
+                        problems.append(f'scene {sc_num}, line {ln_num}: Channel 5 v2.0 bans preachy household-budget moralizing ({preach!r}); close with a cold KUROMEN wealth-rule insight')
     if data.get("stage") == "render":
         all_picks = [p for sc in scenes for p in picks_of(sc)]
-        if len(all_picks) < 16:
-            problems.append(f'"ura" at stage "render" requires at least 16 distinct 9:16 manga panels (~3.5–4.2s/panel), got {len(all_picks)}')
+        min_panels = 22 if v2_dark else 16
+        if len(all_picks) < min_panels:
+            problems.append(f'"ura" at stage "render" requires at least {min_panels} distinct 9:16 manga panels (~2.5–3.2s/panel), got {len(all_picks)}')
         if v3 and all_picks:
             searches = data.get("searches") or []
             non_local = []
