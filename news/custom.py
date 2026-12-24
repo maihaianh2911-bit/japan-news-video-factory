@@ -1865,8 +1865,8 @@ def number_problems(data):
     return problems
 
 
-def kotoba_problems(data):
-    """Cinema v3.0 quality gates for `kotoba` (Channel 12 @kano_kotoba family), `otona` (Channel 13 50+ psych), and `showa_cinema` (Channel 6 Showa/Bubble)."""
+def kotoba_problems(data, extra_caption=""):
+    """Cinema v3.0 / v2.0 quality gates for `kotoba` (Channel 12 @kano_kotoba TOP 5), `otona` (Channel 13 50+ psych), and `showa_cinema` (Channel 6 Showa/Bubble)."""
     st = data.get("style")
     if st not in ("kotoba", "otona", "showa_cinema"):
         return []
@@ -1881,6 +1881,7 @@ def kotoba_problems(data):
     all_lines = [(si, li, (ln if isinstance(ln, str) else (ln.get("text") or "")).strip())
                  for si, sc in enumerate(scenes, 1) for li, ln in enumerate(sc.get("lines") or [], 1)]
     v3_cin = isinstance(data.get("date"), str) and data["date"] >= CINEMA_V3_FROM and not data.get("trial")
+    v2_kotoba = isinstance(data.get("date"), str) and data["date"] >= "2026-12-28" and not data.get("trial")
     searches = data.get("searches") or []
 
     def _is_custom_ai_pick(p_obj):
@@ -1892,6 +1893,8 @@ def kotoba_problems(data):
 
     if st == "kotoba":
         share_bait = ("LINEで共有", "LINEで送って", "シェアしてね", "プロフから", "リンクから")
+        if v2_kotoba:
+            share_bait = share_bait + ("共有からLINE", "LINEを開いて")
         for si, li, txt in all_lines:
             if len(txt) > 40:
                 problems.append(f'scene {si}, line {li}: "kotoba" (@kano_kotoba style) requires ultra-short emotional lines <= 40 chars (got {len(txt)} chars)')
@@ -1908,6 +1911,9 @@ def kotoba_problems(data):
                     problems.append('scene 1, picture 1: "kotoba" 0.0s hook must be a custom "file:" 9:16 Japanese family/couple AI storyboard shot (generic Wikimedia fallback banned)')
                 if ai_cnt / len(picks) < 0.80:
                     problems.append(f'"kotoba" requires >= 80% custom "file:" 9:16 Japanese family/couple AI storyboard shots (never replace character emotion scenes with random Wikimedia photos; got {ai_cnt}/{len(picks)})')
+        if v2_kotoba:
+            from .kotoba import kotoba_v2_problems
+            problems += kotoba_v2_problems(data, extra_caption=extra_caption)
     elif st == "otona":
         fam_overlap = ("嫁姑", "義母", "義実家", "夫の一言", "妻の本音", "離婚届", "家政婦じゃない")
         blob = (data.get("title") or "") + " " + " ".join(t for _, _, t in all_lines)
@@ -2671,6 +2677,7 @@ def main():
             problems += [f"{caption}: {p}" for p in shoku_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in tabi_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in jintai_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
+            problems += [f"{caption}: {p}" for p in kotoba_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in caption_hashtag_problems(cap_text)]
         if problems:
             sys.exit("error: " + "\n  - ".join([f"{len(problems)} caption problem(s):"] + problems))
