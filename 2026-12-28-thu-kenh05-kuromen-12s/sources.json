@@ -1,0 +1,87 @@
+{
+  "demo": false,
+  "duration_seconds": 17.07,
+  "release": {
+    "url": "",
+    "published": "2026-12-28",
+    "publisher": "富裕層資産防衛・証券担保ローン構造調査",
+    "title": "資産1000億円を持つ超富裕層が、なぜわざわざ「借金」をして生活するのか知っているか？"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "panel_01.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_02.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_03.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_04.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "超富裕層が借金で暮らす謎",
+      "headline": "",
+      "lines": [
+        "資産1000億円を持つ超富裕層が、なぜわざわざ「借金」をして生活するのか知っているか？",
+        "普通に考えれば意味がわからない。手元にそれだけのお金があるなら、",
+        "現金でポンと10億円の豪邸を買えばいいはずだ。",
+        "わざわざ銀行から借りて利息まで払うなんて損に見えるが、大富豪の頭の中は真逆なのだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しさんせんおくえんをもつちょうふゆうそうが、なぜわざわざしゃっきんをしてせいかつするのかしっているか？",
+        "ふつうにかんがえればいみがわからない。てもとにそれだけのおかねがあるなら、",
+        "げんきんでポンとじゅうおくえんのごうていをかえばいいはずだ。",
+        "わざわざぎんこうからかりてりそくまではらうなんてそんにみえるが、だいふごうのあたまのなかはまぎゃくなのだ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  ]
+}
