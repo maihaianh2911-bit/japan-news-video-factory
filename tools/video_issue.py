@@ -66,14 +66,14 @@ CHANNELS = {
     2: ("Khoa học Vũ trụ & Trái Đất", NEWS, "1d76db", "Vũ trụ, Hành tinh & Thiên văn kỳ thú (宇宙と地球の衝撃科学) — video .mp4 & ảnh 4K Public Domain NASA/ESO + vòng tâm điểm & thước đo mảnh không che ảnh; khung kagaku"),
     3: ("Cơ thể người & Não bộ", NEWS, "0f766e", "Giải mã Cơ thể người, Não bộ, Giấc ngủ & Giới hạn Sinh học (人体の衝撃科学 / 脳と睡眠の謎 / 体の不思議チェック; 0% thực phẩm K9, 0% tâm lý giao tiếp K13) — >=40% Video .mp4 sinh học/hiển vi/thực nghiệm + ảnh giải phẫu 4K Commons/NIH + sơ đồ jintai_zu + thẻ 人体データ & vòng ngắm sinh trắc; khung jintai"),
     4: ("Động vật & Sinh vật Biển sâu", NEWS, "0f5132", "Giải mã sự thật hài hước & sinh tồn của Động vật & Sinh vật biển (おもしろ動物・深海の裏生態) — giọng trầm 青山龍星 đọc văn nói bình dân + câu cà khịa Kansai chữ Vàng; nền đen + khung Video 1080x1020 ở giữa (85-95%+ video .mp4, hook 0.0s 100% video); khung yasei"),
-    5: ("Quy luật ngầm Xã hội & Tiền bạc", NEWS, "b8860b", "Bóc trần cơ chế ngầm đồng tiền, mánh giữ tài sản giới giàu & mô hình kinh doanh ngược đời (クロメン｜裏マネー学 / 社会の裏ルール, chuẩn @akamen_money) — Host IP Mặt Nạ Đen KUROMEN + nhân vật tình huống Gray Mannequin viền trắng + Biển Hook 2 tầng Vàng/Hộp Đỏ Đô 0.00s + phụ đề MPLUS1p-Black 1/3 dưới (>=22 cảnh 9:16); khung ura"),
+    5: ("Quy luật ngầm Xã hội & Tiền bạc", NEWS, "b8860b", "Châm biếm phân hóa giàu nghèo, tư duy tài sản & quy luật ngầm xã hội Nhật (社会の裏ルール) — tranh manga châm biếm 2D Nhật Bản full 9:16 khóa nhân vật + chữ Mincho trắng/đỏ/hộp đen phát sáng giữa ngực; khung ura"),
     6: ("Hoài niệm Shōwa & Bong Bóng", NEWS, "c5a572", "Hoài niệm & Chuyện lạ Đời sống Shōwa – Thời Bong Bóng (1955–1995: 昭和レトロ / バブル時代) — ảnh đồ vật/phố xá Shōwa thật kết hợp đại cảnh Kodachrome 9:16 30fps Living VFX, khung showa_cinema"),
     7: ("Mẹo Ô tô & Đời sống", NEWS, "0e8a16", "Mẹo Ô tô/Bằng lái xe, Tiền điện gia dụng & Luật mới/Lừa đảo sát sườn người Nhật (chuẩn @ensutoking) — 0.0s vật thật full 9:16 + vòng/mũi tên đỏ + chữ nổ xếp tầng (vào thẳng 第3位 ở ~4.9s, 0s câu mồi), thân bài khung 1080x1350 đáy đen 17-22 cảnh nhanh + phụ đề 3 màu Đỏ-Vàng-Trắng; khung okane"),
     8: ("Giai thoại Edo – Chiến Quốc", NEWS, "3a3a3a", "Đời sống dân thường thời Edo (江戸の暮らし: nhà trọ 長屋, vật giá, ăn uống 屋台, nghề lạ, tái chế 下肥) & Luật ngầm/Hình phạt Edo – Chiến Quốc (江戸秘録 / 江戸の裏知識) — tranh khắc gỗ ukiyo-e thật, ảnh di tích/bảo tàng, sơ đồ/bản đồ kiroku_zu (kurashi/chizu/kazu) và tranh AI cùng nét ukiyo-e bù cảnh thiếu; khung edo"),
     9: ("Thực phẩm & Sức khỏe", NEWS, "fbca04", "Soi nhãn Thực phẩm Siêu thị, Phụ gia & Ăn đúng sống thọ tuổi 40+ (食と健康の裏知識) — ~50% Video B-roll thực phẩm + ~50% ảnh hàng Nhật thật + thẻ soi nhãn 原材料チェック; khung shoku"),
     10: ("Đền chùa & Lễ nghi Nhật", NEWS, "0052cc", "Bí ẩn Đền chùa, Tâm linh Thần đạo & Phép tắc truyền thống (神社・風習と日本の禁忌) — ảnh 4K & Video B-roll đền Thần đạo Nhật lộ 100% không khung che + chữ Mincho sơn son thếp vàng; khung jinja"),
     11: ("Du lịch – Phương tiện & Thế giới", NEWS, "0b4f8a", "Bí ẩn Máy bay/Siêu du thuyền, Khách sạn/Sân bay/Công trình kỳ dị & Luật lạ/Vùng cấm Du lịch Thế giới (旅と乗り物の裏知識 / 世界の衝撃雑学 / ホテルと空港の謎) — >=45% Video .mp4 4K + ảnh thật Commons + thẻ 現地データ & khoanh đỏ chi tiết; khung tabi"),
-    12: ("Tâm lý Vợ chồng & Gia đình", NEWS, "006b75", "Tâm lý Vợ chồng, Cha mẹ – Con cái, Mẹ chồng – Nàng dâu & Anh chị em Nhật Bản (chuẩn @kano_kotoba) — đại cảnh AI tả thực gia đình Nhật 9:16 30fps + hộp kính tối 3 màu Vàng/Trắng/Đỏ, 0s câu mồi; khung kotoba"),
+    12: ("Tâm lý Vợ chồng & Gia đình", NEWS, "006b75", "Tiếng lòng thầm kín Vợ chồng & Tâm lý Nam Nữ hiện đại TOP 5 (chuẩn @kano_kotoba v2.0, docs/KENH-12-KOTOBA.md) — Poster Hook 0.0s 3 tầng Trắng/Đỏ/TOP5 + AI tả thực 9:16 khóa đồng nhất 1 nhân vật 32-48 tuổi hiện đại + hộp Gothic 64px tại y=1075 tô Đỏ/Vàng ngay trong câu Trắng; khung kotoba"),
     13: ("Tâm lý người trưởng thành", NEWS, "d11f1f", "Tâm lý học đọc vị hành vi xã hội & Nghệ thuật sống độc lập thanh thản tuổi 50+ (0% trùng gia đình K12) — cảnh đời thường Nhật 50+ tĩnh tại 9:16 30fps + chữ Shippori Mincho sang trọng; khung otona"),
     14: ("Bí ẩn Bản đồ & Địa lý", NEWS, "4b0082", "Bản đồ sốc / sinh tồn thiên tai / nghịch lý địa lý Nhật — mở 0.0s bằng mảng màu tỉnh tương phản cao viền trắng trên biển xanh cô-ban + vòng tâm chấn/con số to + slam-zoom; khung chiri"),
 }
@@ -85,14 +85,14 @@ MAKES = {
     2: ("kagaku", "video .mp4 & ảnh 4K Public Domain NASA/ESO + vòng khoanh tâm điểm & thước đo mảnh không che ảnh"),
     3: ("jintai", ">=40% Video .mp4 (mở 0.0s 100% Video/sơ đồ động) + ảnh giải phẫu/hiển vi 4K Commons/NIH + chữ MPLUS1p-Black trên nền jintai_shade + thẻ 人体データ & vòng ngắm sinh trắc tùy chọn"),
     4: ("yasei", "nền đen + khung Video 1080x1020 ở giữa (85-95%+ video .mp4 Commons/NOAA, hook 0.0s 100% video) + chữ tròn Trắng trên / Vàng cà khịa dưới (news/yasei.py)"),
-    5: ("ura", "Dark Money Cinema v2.0 (クロメン｜裏マネー学): Host IP KUROMEN + Gray Mannequin 9:16 + Biển Hook Vàng/Hộp Đỏ Đô 0.00s + phụ đề MPLUS1p-Black 1/3 dưới (news/ura.py)"),
+    5: ("ura", "tranh manga châm biếm 2D Nhật Bản full 9:16 khóa nhân vật (stories/media/library/ura-style/) + chữ Mincho trắng/đỏ/hộp đen phát sáng giữa ngực (news/ura.py)"),
     6: ("showa_cinema", "ảnh đồ vật/phố xá Shōwa–Bubble thật + đại cảnh 9:16 màu phim Kodachrome 30fps Living VFX (news/kotoba.py)"),
     7: ("okane", "0.0s vật thật full 9:16 + vòng/mũi tên đỏ + chữ nổ xếp tầng (vào thẳng 第3位 ở ~4.9s) + thân bài 1080x1350 đáy đen 17-22 cảnh nhanh + phụ đề 3 màu MPLUS1p-Black (news/okane.py)"),
     8: ("edo", "tranh khắc gỗ ukiyo-e / emaki thật (jps:, wiki:) + sơ đồ đời sống/vật giá/bản đồ kiroku_zu (kurashi/chizu/kazu) + ảnh di tích/bảo tàng + thẻ 江戸史料"),
     9: ("shoku", "~50% Video B-roll thực phẩm thật + ~50% ảnh hàng Nhật thật + thẻ soi nhãn mặt sau 原材料チェック"),
     10: ("jinja", "ảnh 4K & Video B-roll đền Thần đạo Nhật lộ 100% không khung che + chữ Shippori Mincho sơn son thếp vàng"),
     11: ("tabi", ">=45% Video .mp4 4K (mở 0.0s 100% Video) + ảnh thật Commons + chữ MPLUS1p-Black trên nền tabi_shade + thẻ 現地データ & vòng khoanh đỏ tùy chọn"),
-    12: ("kotoba", "đại cảnh AI tả thực gia đình Nhật full 9:16 khóa nhân vật 30fps + Hook Trắng/Đỏ giữa màn hình + hộp kính tối bán trong suốt 3 màu Vàng/Trắng/Đỏ chuẩn @kano_kotoba (news/kotoba.py)"),
+    12: ("kotoba", "100% file: AI tả thực 9:16 khóa 1 nhân vật 32-48 tuổi trong nhà/chung cư Nhật hiện đại + Poster Hook 0.0s 3 tầng masthead (TOP5) + hộp Gothic 64px ở y=1075 highlight Đỏ/Vàng ngay trong câu Trắng + giọng nữ aivis:まお/おちつき speed 1.20x (news/kotoba.py)"),
     13: ("otona", "đại cảnh đời thường Nhật Bản tuổi 50+ tĩnh tại full 9:16 30fps + chữ Shippori Mincho sâu lắng không người que cắt giấy (news/kotoba.py)"),
     14: ("chiri", "bản đồ 0.0s tô mảng màu tương phản cao viền trắng + vòng tâm chấn/con số lớn + slam-zoom + phụ đề trượt không hộp (news/chiri.py)"),
 }
@@ -101,7 +101,7 @@ MAKES = {
 SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1}, "令和の皇室": {1},
          "人体の衝撃科学": {3}, "脳と睡眠の謎": {3}, "体の不思議チェック": {3}, "体内ミクロ科学": {3},
          "野生と深海の謎": {4}, "生き物の衝撃科学": {4}, "昭和の物語": {4},
-         "社会の裏ルール": {5}, "裏マネー学": {5}, "昔ばなし裏録": {5},
+         "社会の裏ルール": {5}, "昔ばなし裏録": {5},
          "昭和レトロ": {6}, "バブル時代": {6},
          "江戸秘録": {8}, "江戸の暮らし": {8}, "江戸の裏知識": {8},
          "食と健康の裏知識": {9}, "神社の作法": {10}, "日本の禁忌": {10}, "神社の裏知識": {10}, "冠婚葬祭の作法": {10}, "聖域と禁足地": {10},
@@ -284,7 +284,7 @@ def kind_problems(story, name, number, repo):
             hard.append((f'channel 11 requires transit/world "kicker" (got {story.get("kicker")!r})',
                          f'kênh 11 bắt buộc gắn con dấu phương tiện/thế giới (hiện là {story.get("kicker")!r})'))
     if number == 12 and story_date >= K1_MAGAZINE_FROM and not story.get("trial"):
-        allowed_k12 = ("kotoba", "2ch") if v3 else ("2ch",)
+        allowed_k12 = ("kotoba",) if story_date >= "2026-12-28" else (("kotoba", "2ch") if v3 else ("2ch",))
         if story.get("style") not in allowed_k12:
             hard.append((f'channel 12 requires "style" in {allowed_k12!r} (got {story.get("style")!r})',
                          f'kênh 12 bắt buộc dùng khung {allowed_k12!r} (hiện là {story.get("style")!r})'))
