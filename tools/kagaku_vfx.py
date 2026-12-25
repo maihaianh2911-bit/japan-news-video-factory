@@ -134,9 +134,9 @@ def infer_preset(img_path: Path, idx: int) -> str:
     ):
         if key in stem:
             return preset
-    cycle = ("fireball_bay", "embers", "shockwave", "embers", "crater", "quake",
-             "shockwave", "tsunami", "meteors", "snow", "solar", "alert")
-    return cycle[(idx - 1) % len(cycle)]
+    # Default to clean 3D Depth-Anything-V2 parallax + organic 35mm grain when no explicit .vfx.txt or keyword is given,
+    # never injecting blind hardcoded water/fireball/sun coordinates onto unrelated generic shot_XX.jpg scenes.
+    return "cinema"
 
 
 def compile_one(args_tuple: tuple[Path, int, float, bool, str, bool]) -> str:

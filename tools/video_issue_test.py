@@ -1228,6 +1228,144 @@ def main():
         "Channel 1 restores classic magazine Safe-Zone (y=190..1464, x<=912) + unbanned 「quote」 hooks while keeping koshitsu v2.0 engine & 0% Sengoku/AI gates green",
     ))
 
+    # 26/12/2026 Channel 2 ('kagaku' v3.0) 4-Pillar Viral Overhaul: Safe-Zone cx=486 (x<920, y=188..1452),
+    # >=490 chars & >=620 moras 1-min lock, anti-PSA pamphlet endings, real NASA video gate, and Python telemetry/spectrum HUD.
+    k02_v3_scenes = [
+        {
+            "label": "異常すぎる月", "value": "異常すぎる天体「月」", "headline": "夜空の月には天文学者も驚く数字が並ぶ",
+            "lines": [
+                {"text": "偶然で片付けるにはあまりに不自然すぎる天体、「月」の異常な謎3選。", "say": "ぐうぜんでかたづけるにはあまりにふしぜんすぎるてんたい、つきのいじょうななぞさんせん。", "quote": True},
+                {"text": "実は地球の隣にある月ほど、太陽系の常識から外れた衛星は他にありません。", "say": "じつはちきゅうのとなりにあるつきほど、たいようけいのじょうしきからはずれたえいせいはほかにありません。"},
+            ],
+        },
+        {
+            "label": "第1の謎", "value": "第1の謎 400倍の一致", "headline": "太陽との大きさと距離が寸分違わず一致", "cut": "hard",
+            "kagaku": {"tag": "太陽直径＝月の約400倍 // 太陽距離＝月の約400倍"},
+            "lines": [
+                {"text": "1つ目は、完璧すぎる見かけのサイズです。", "say": "ひとつめは、かんぺきすぎるみかけのサイズです。"},
+                {"text": "太陽の直径は月の約400倍ですが、地球からの距離もぴったり約400倍離れています。", "say": "たいようのちょっけいはつきのやくよんひゃくばいですが、ちきゅうからのきょりもぴったりやくよんひゃくばいはなれています。"},
+                {"text": "だから空の上で寸分違わず重なり、太陽系で地球だけに完璧な皆既日食が起きます。", "say": "だからそらのうえですんぶんたがわずかさなり、たいようけいでちきゅうだけにかんぺきなかいきにっしょくがおきます。"},
+            ],
+        },
+        {
+            "label": "第2の謎", "value": "第2の謎 規格外の大きさ", "headline": "母惑星の直径の4分の1という巨大衛星", "cut": "zoom",
+            "lines": [
+                {"text": "2つ目は、地球に対して異常に大きすぎることです。", "say": "ふたつめは、ちきゅうにたいしていじょうにおおきすぎることです。"},
+                {"text": "木星や土星の衛星は惑星のわずか数十分の1なのに、月は地球の4分の1もあります。", "say": "もくせいやどせいのえいせいはわくせいのわずか数じゅうぶんのいちなのに、つきはちきゅうのよんぶんのいちもあります。"},
+                {"text": "この巨大な引力が地軸を23.4度に安定させ、穏やかな四季を生み出しました。", "say": "このきょだいないんりょくがちじくをにじゅうさんてんよんどにあんていさせ、おだやかなしきをうみだしました。"},
+            ],
+        },
+        {
+            "label": "第3の謎", "value": "第3の謎 鳴り響く月", "headline": "アポロ12号の衝突実験で3時間以上も振動", "cut": "flash",
+            "kagaku": {"mode": "spectrum", "freq": "APOLLO 12 // SEISMIC WAVE"},
+            "lines": [
+                {"text": "そして3つ目が、アポロ計画で記録された不可解な振動データです。", "say": "そしてみっつめが、アポロけいかくできろくされたふかかいなしんどうデータです。"},
+                {"text": "1969年、NASAがアポロ12号の着陸船を月面に衝突させ地震計で測りました。", "say": "せんきゅうひゃくろくじゅうきゅうねん、ナサがアポロじゅうにごうのちゃくりくせんをげつめんにしょうとつさせじしんけいではかりました。"},
+                {"text": "すると月は金属の鐘のように、なんと3時間以上も鳴り響き続けたのです。", "say": "するとつきはきんぞくのかねのように、なんとさんじかんいじょうもなりひびきつづけたのです。"},
+            ],
+        },
+        {
+            "label": "科学の解明", "value": "0.1秒後", "headline": "水分のない乾燥した岩石構造と巨大衝突説", "cut": "hard",
+            "lines": [
+                {"text": "月の内部には水分がほぼ存在せず、振動が減衰しにくい構造だと説明されています。", "say": "つきのないぶにはすいぶんがほぼそんざいせず、しんどうがげんすいしにくいこうぞうだとせつめいされています。"},
+                {"text": "45億年前に火星サイズの天体が地球へ激突し、その破片から月が生まれました。", "say": "よんじゅうごおくねんまえにかせいサイズのてんたいがちきゅうへげきとつし、そのはへんからつきがうまれました。"},
+            ],
+        },
+        {
+            "label": "永遠の片面", "value": "永遠に見えない裏側", "headline": "自転と公転が27.3日で完全同期する奇跡", "cut": "dip",
+            "lines": [
+                {"text": "しかも自転と公転が27.3日で完全一致し、地球には永遠に表側しか見せません。", "say": "しかもじてんとこうてんがにじゅうななてんさんにちでかんぜんいっちし、ちきゅうにはえいえんにおもてがわしかみせません。"},
+                {"text": "もし月がなければ地球の1日は6時間になり、猛烈な暴風で人類は誕生できません。", "say": "もしつきがなければちきゅうのいちにちはろくじかんになり、もうれつなぼうふうでじんるいはたんじょうできません。"},
+                {"text": "これほど完璧に揃った月の条件は、本当にただの偶然だと思いますか？", "say": "これほどかんぺきにそろったつきのじょうけんは、ほんとうにただのぐうぜんだとおもいますか？"},
+            ],
+        },
+    ]
+    k02_v3_story = {
+        "stage": "script", "issue": 922, "date": "2026-12-28",
+        "title": "偶然で片付けるには異常すぎる天体「月」…NASAの観測データが残した3つの未解明ミステリー",
+        "source": "NASA アポロ計画月震観測データ",
+        "style": "kagaku", "kicker": "宇宙の未解明ミステリー",
+        "keywords": ["400倍", "4分の1", "3時間"],
+        "pace": {"speed": 1.25, "line_pause": 0.04, "scene_pause": 0.10}, "voice": 2.4,
+        "fx": {"motion": True, "depth": True, "text": True, "face": True, "enhance": True},
+        "searches": [
+            "music:file:stories/media/music/kagaku-scifi-tension.mp3",
+            "video:nasa:Moon LRO", "video:nasa:solar eclipse", "nasa:Apollo 12",
+            *[f"file:stories/media/k2/shot_{i:02d}.mp4" for i in range(1, 14)],
+        ],
+        "music": {"pick": "1-1", "volume": 0.28},
+        "scenes": k02_v3_scenes,
+    }
+    render_mod.use_style("kagaku")
+    render_mod.FX = {"text": True, "enhance": True}
+    render_mod.use_keywords(("400倍", "5秒"))
+    k02_tag_im = render_mod.uchu_tag("宇宙の未解明ミステリー")
+    k02_hud_im, k02_hud_xy = render_mod.uchu_label("② 土星のオーロラ電波｜探査機カッシーニが記録した悲鳴のような怪音")
+    k02_short_im, k02_short_xy = render_mod.uchu_label("0.1秒後｜ドライバーが外れドームが完全に閉じた運命の瞬間")
+    k02_plate, _, _, _, k02_bh = render_mod._kagaku_caption_layers("kagaku", ("400倍",), "美しい氷のリングの\n見た目とは裏腹に、")
+    k02_pbox = k02_plate.getbbox() or (0, 0, 0, 0)
+    k02_top_y = min(1452 - k02_bh, render_mod.KAGAKU_CAPTION_Y - (k02_bh + 16) // 2)
+    k02_hook_probe = _PilImg.new("RGB", (1080, 1920), "#000000")
+    render_mod.draw_quote(k02_hook_probe, "日曜の午後、あなたが東京の公園にいる瞬間、地球の空気が5秒だけ消えたら？", 2.5, hook=True)
+    k02_hbox = k02_hook_probe.getbbox() or (0, 0, 0, 0)
+    k02_hud_probe = render_mod.draw_kagaku_hud(
+        _PilImg.new("RGB", (1080, 1920), "#03060e"),
+        {"mode": "spectrum", "timer": [0.0, 5.0], "prefix": "空気が消えて", "badge": "×1/8 スロー", "callout": "気圧 0 hPa", "xy": [0.74, 0.52]},
+        1.2, 4.0, 2.4,
+    )
+    k02_chunks_clean = render_mod.caption_chunks("美しい氷のリングの見た目とは裏腹に、両極からは不気味にうねる電波が噴き出しています。")
+    k02_safe_ok = (
+        180 <= 188 and (36 + k02_tag_im.width) < 920
+        and k02_hud_xy[1] >= 180 and (k02_hud_xy[0] + k02_hud_im.width) < 920
+        and k02_short_xy[1] >= 180 and (k02_short_xy[0] + k02_short_im.width) < 920
+        and k02_pbox[2] < 920 and (k02_top_y + k02_pbox[3]) < 1480
+        and k02_hbox[2] < 920 and k02_hbox[3] < 1480
+        and k02_hud_probe.size == (1080, 1920)
+        and any("見た目とは裏腹に、" in c.replace("\n", "") for c in k02_chunks_clean)
+    )
+    # Render-stage fake-video loophole check: 16 AI .mp4 shots with 0 real NASA video: picks must be rejected in v3
+    k02_fake_vid_scenes = [
+        {**sc, "photo": [{"pick": f"{5 + (i * 2 + j) % 12}-1", "move": "push-in"} for j in range(3 if i < 4 else 2)]}
+        for i, sc in enumerate(k02_v3_scenes)
+    ]
+    k02_real_vid_scenes = [
+        {**sc, "photo": (
+            [{"pick": "2-1"}, {"pick": "5-1", "move": "push-in"}, {"pick": "6-1", "move": "push-in"}] if i == 0
+            else [{"pick": "3-1"}, {"pick": "7-1", "move": "push-in"}, {"pick": "8-1", "move": "push-in"}] if i == 1
+            else [{"pick": "4-1", "move": "push-in"}, {"pick": "9-1", "move": "push-in"}, {"pick": "10-1", "move": "push-in"}] if i == 2
+            else [{"pick": "11-1", "move": "push-in"}, {"pick": "12-1", "move": "push-in"}, {"pick": "17-1", "move": "push-in"}] if i == 3
+            else [{"pick": f"{13 + (i - 4) * 2}-1", "move": "push-in"}, {"pick": f"{14 + (i - 4) * 2}-1", "move": "push-in"}]
+        )}
+        for i, sc in enumerate(k02_v3_scenes)
+    ]
+    checks.append((
+        all(tool.SEALS.get(s) == {2} for s in ("宇宙と地球の科学", "もしもの科学検証", "宇宙の未解明ミステリー", "NASA観測ファイル", "禁断の科学実験"))
+        and not custom.validate(dict(k02_v3_story), name="2026-12-28-kenh02-moon-anomalies")
+        and any("civil-defense pamphlet" in p for p in custom.kagaku_problems({
+            **k02_v3_story,
+            "scenes": [*k02_v3_scenes[:-1], {**k02_v3_scenes[-1], "lines": [*k02_v3_scenes[-1]["lines"][:-1], {"text": "携帯トイレを今すぐ自宅で点検してください。", "say": "けいたいトイレをいますぐじたくでてんけんしてください。"}]}],
+        }))
+        and any("kana typo" in p for p in custom.kagaku_problems({
+            **k02_v3_story,
+            "scenes": [*k02_v3_scenes[:2], {**k02_v3_scenes[2], "lines": [{"text": "わずか8分後に到達します。", "say": "わすかはっぷんごにとうたつします。"}, *k02_v3_scenes[2]["lines"][1:]]}, *k02_v3_scenes[3:]],
+        }))
+        and any(">= 490 spoken chars" in p for p in custom.kagaku_problems({
+            **k02_v3_story,
+            "scenes": [{**sc, "lines": [sc["lines"][0]]} for sc in k02_v3_scenes],
+        }))
+        and any("white-background SVG/PNG" in p for p in custom.kagaku_problems({
+            **k02_v3_story, "searches": [*k02_v3_story["searches"], "wiki:File:Lunar_orbit_diagram.svg"],
+        }))
+        and any("forbids 0-real-footage" in p for p in custom.kagaku_problems({
+            **k02_v3_story, "stage": "render", "scenes": k02_fake_vid_scenes,
+        }))
+        and not custom.kagaku_problems({
+            **k02_v3_story, "stage": "render", "scenes": k02_real_vid_scenes,
+        })
+        and k02_safe_ok,
+        "Channel 2 kagaku v3.0 locks 4-pillar seals, >=490c/>=620m 1-min floor, anti-PSA ending, real NASA video gate, comma-first chunks, and cx=486 Safe-Zone",
+    ))
+
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")

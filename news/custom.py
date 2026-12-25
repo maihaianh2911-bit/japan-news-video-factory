@@ -57,7 +57,7 @@ STAGES = ("script", "find", "render")
 NEW_RULES = "2026-12-09"   # stories dated from this day: no picture or cut twice in a video, source cuts apart
 COLOUR = re.compile(r"^#[0-9a-fA-F]{6}$")
 SCENE_KEYS = {"label", "headline", "lines", "value", "evidence", "photo", "cut", "why", "era", "speaker", "points",
-              "product", "map", "neon", "ura", "yasei", "okane", "tabi", "jintai", "koshitsu"}
+              "product", "map", "neon", "ura", "yasei", "okane", "tabi", "jintai", "koshitsu", "kagaku"}
 LINE_KEYS = {"text", "say", "quote", "sound", "who", "post", "reply", "tag", "strong", "yellow", "voice_role"}
 QUOTE_MOST = 56   # characters of a quote line: 4 rows (owner, 21/11/2026: 3 rows, 42; 25/11/2026: "Cho phép kể hết ý chứ k ép xuống 3 dòng")
 PHOTO_KEYS = {"pick", "focus", "fit", "move", "tone", "depth", "start", "seconds", "enhance", "note", "line"}
@@ -584,11 +584,38 @@ K1_ABSTRACT_ENDINGS = (
 BAD_SAY_MORA = ("ドュ", "トュ", "テュ", "ヴュ")   # malformed foreign mora typos (e.g. エンケラドュス) that break VOICEVOX
 KAGAKU_FILLER_HOOKS = ("ご存じでしょうか", "ご存知でしょうか", "知っていますか", "ご存じですか")
 KAGAKU_V2_FROM = "2026-12-22"
+KAGAKU_V3_FROM = "2026-12-28"
+KAGAKU_SEALS = {"宇宙と地球の科学", "もしもの科学検証", "宇宙の未解明ミステリー", "NASA観測ファイル", "禁断の科学実験"}
 KAGAKU_BANNED_CLICHES = ("本当の悪夢はここから", "いかがでしたか", "いかがでしょうか")
+KAGAKU_PREACHY_PSA_ENDINGS = (
+    "点検してください", "備えこそが", "携帯トイレ", "非常食", "ハザードマップ",
+    "避難場所を確認", "防災グッズ", "備蓄を見直", "家具の転倒防止",
+)
+KAGAKU_SAY_TYPO_PAIRS = (
+    ("わずか", "わすか"),
+    ("地球", "ちきゆ"),
+    ("衝突", "しようとつ"),
+    ("蒸発", "じようはつ"),
+    ("秒速", "びようそく"),
+)
 KAGAKU_DRY_PROBE_TOPICS = ("ボイジャー", "はやぶさ2", "探査機が持ち帰った", "NASAが発表した")
 KAGAKU_BANNED_MUSIC = ("bach-prelude", "satie-", "fluffing-a-duck", "owner-flute")
 KAGAKU_LEGACY_SIM_RE = re.compile(r"(?:^|/)sim_\d+\.mp4$", re.I)
+KAGAKU_WHITE_CHART_RE = re.compile(r"\.(?:svg|gif)(?:$|\?)|(?:diagram|chart|graph|map|schematic).*\.png$", re.I)
 KAGAKU_JAPAN_ANCHORS = ("日本", "東京", "富士山", "太平洋", "新幹線", "列島", "渋谷", "新宿", "大阪", "沖縄", "北海道")
+KAGAKU_COSMIC_SCIENCE_ANCHORS = (
+    "NASA", "JAXA", "太陽系", "地球", "惑星", "ブラックホール", "銀河", "宇宙",
+    "月", "太陽", "深海", "永久凍土", "実験", "観測", "光年", "真空", "重力", "プルトニウム",
+)
+_KAGAKU_SMALL_KANA = set("ゃゅょぁぃぅぇぉゎャュョァィゥェォヮ")
+
+
+def _count_say_moras(say_str: str) -> int:
+    return sum(
+        1 for ch in say_str
+        if ("\u3041" <= ch <= "\u3096" or "\u30a1" <= ch <= "\u30fa" or ch == "ー")
+        and ch not in _KAGAKU_SMALL_KANA
+    )
 CHIRI_FILLER_HOOKS = ("日本の地図をよく見ると", "地図をよく見ると", "地図を眺めていると", *KAGAKU_FILLER_HOOKS)
 URA_FUNNEL_SPAM = ("プロフ", "プロフィール", "公式LINE", "LINE登録", "無料講座", "オンラインサロン", "メルマガ", "リンクから")
 URA_BW_TRIGGERS = ("本当に怖いのは", "本当に残酷なのは", "ここからが地獄", "ここからだ", "最大の罠はここから", "本当の狙いは")
@@ -662,6 +689,7 @@ def kagaku_problems(data):
     if not scenes:
         return problems
     v2 = isinstance(data.get("date"), str) and data["date"] >= KAGAKU_V2_FROM and not data.get("trial")
+    v3 = isinstance(data.get("date"), str) and data["date"] >= KAGAKU_V3_FROM and not data.get("trial")
     searches = data.get("searches") or []
 
     first_lines = scenes[0].get("lines") or []
@@ -674,40 +702,79 @@ def kagaku_problems(data):
         for filler in KAGAKU_FILLER_HOOKS:
             if filler in l0_text:
                 problems.append(f'scene 1, line 1: "kagaku" bans textbook museum hook phrasing {filler!r} (open directly with the shock/twist)')
-        if v2 and len(l0_text) > 46:
-            problems.append(f'scene 1, line 1: "kagaku" v2.0 hook must be <= 46 chars for 1-breath 0.0s impact (got {len(l0_text)})')
+        hook_cap = 44 if v3 else 46
+        if v2 and len(l0_text) > hook_cap:
+            problems.append(f'scene 1, line 1: "kagaku" hook must be <= {hook_cap} chars for 1-breath 0.0s impact (got {len(l0_text)})')
 
     fx = data.get("fx")
     if isinstance(fx, dict) and fx.get("enhance") is False:
         problems.append('"kagaku" must not set "fx.enhance": false (keep sharp high-contrast visuals)')
 
+    if v3:
+        seal = str(data.get("kicker") or "").strip()
+        if seal not in KAGAKU_SEALS:
+            problems.append(f'"kagaku" v3.0 requires "kicker" in {sorted(KAGAKU_SEALS)!r} (got {seal!r})')
+        pace_cfg = data.get("pace") if isinstance(data.get("pace"), dict) else {}
+        spd = float(pace_cfg.get("speed", 1.20))
+        lp = float(pace_cfg.get("line_pause", 0.05))
+        sp = float(pace_cfg.get("scene_pause", 0.12))
+        if not (1.22 <= spd <= 1.28):
+            problems.append(f'"kagaku" v3.0 requires brisk VOICEVOX pace.speed in 1.22..1.28 (got {spd})')
+        if lp > 0.08 or sp > 0.16:
+            problems.append(f'"kagaku" v3.0 requires tight pauses (line_pause <= 0.08, scene_pause <= 0.16; got {lp}, {sp})')
+
     if v2:
         title_txt = str(data.get("title") or "")
-        if "もし" not in (title_txt + l0_text) and any(tok in title_txt for tok in KAGAKU_DRY_PROBE_TOPICS):
-            problems.append('"kagaku" v2.0 bans dry probe/telemetry reports (Voyager/Hayabusa news); frame as a high-stakes Earth/Space survival scenario')
+        viral_mystery_frame = any(tok in (title_txt + l0_text) for tok in ("もし", "謎", "音", "実験", "選", "異常", "禁断", "恐怖"))
+        if not viral_mystery_frame and any(tok in title_txt for tok in KAGAKU_DRY_PROBE_TOPICS):
+            problems.append('"kagaku" v2.0+ bans dry probe/telemetry news reports; frame as a What-If simulation, unsolved anomaly, NASA audio file, or lethal experiment')
         if len(scenes) < 6:
             problems.append(f'"kagaku" v2.0 requires >= 6 timeline escalation scenes, got {len(scenes)}')
 
         spoken_texts: list[str] = []
+        say_texts: list[str] = []
+        line_cap = 46 if v3 else 48
         for s_idx, sc in enumerate(scenes, 1):
             val = str(sc.get("value") or "").strip()
             if not val:
-                problems.append(f'scene {s_idx}: "kagaku" v2.0 requires a concise top HUD timeline/impact "value" (e.g. "衝突 0.1秒後", "24時間後の東京")')
+                problems.append(f'scene {s_idx}: "kagaku" v2.0 requires a concise top HUD timeline/impact "value" (e.g. "衝突 0.1秒後", "第1の謎")')
             elif len(val) > 15 or "｜" in val:
                 problems.append(f'scene {s_idx}: "kagaku" v2.0 top HUD "value" {val!r} must be <= 15 chars with no "｜" sub-clauses (2-tier clean HUD rule)')
             for l_idx, ln in enumerate(sc.get("lines") or [], 1):
                 txt = ln if isinstance(ln, str) else str(ln.get("text") or "")
+                say_val = txt if isinstance(ln, str) else str(ln.get("say") or txt)
                 spoken_texts.append(txt)
-                if len(txt) > 48:
-                    problems.append(f'scene {s_idx}, line {l_idx}: "kagaku" v2.0 requires punchy sentences <= 48 chars (got {len(txt)})')
+                say_texts.append(say_val)
+                if len(txt) > line_cap:
+                    problems.append(f'scene {s_idx}, line {l_idx}: "kagaku" requires punchy sentences <= {line_cap} chars (got {len(txt)})')
                 for cliche in KAGAKU_BANNED_CLICHES:
                     if cliche in txt:
                         problems.append(f'scene {s_idx}, line {l_idx}: "kagaku" v2.0 bans overused cliché {cliche!r}')
+                if v3 and isinstance(ln, dict) and ln.get("say"):
+                    for src_word, bad_kana in KAGAKU_SAY_TYPO_PAIRS:
+                        if src_word in txt and bad_kana in say_val:
+                            problems.append(f'scene {s_idx}, line {l_idx}: "say" contains kana typo {bad_kana!r} for {src_word!r}')
 
         if len(spoken_texts) < 15:
             problems.append(f'"kagaku" v2.0 requires >= 15 fast-paced spoken lines across the timeline, got {len(spoken_texts)}')
-        if spoken_texts and not any(anchor in "".join(spoken_texts) for anchor in KAGAKU_JAPAN_ANCHORS):
-            problems.append('"kagaku" v2.0 requires anchoring the cosmic/Earth scenario directly to Japan/Tokyo (e.g. 東京, 日本, 富士山, 新幹線)')
+        joined_spoken = "".join(spoken_texts)
+        if v3:
+            tot_chars = len(joined_spoken)
+            tot_moras = _count_say_moras("".join(say_texts))
+            if tot_chars < 490 or tot_moras < 620:
+                problems.append(
+                    f'"kagaku" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 moras '
+                    f'(target 515-585 chars = 65-74s @ 1.25x; got {tot_chars} chars, {tot_moras} moras)'
+                )
+            if spoken_texts and not any(a in joined_spoken for a in (*KAGAKU_JAPAN_ANCHORS, *KAGAKU_COSMIC_SCIENCE_ANCHORS)):
+                problems.append('"kagaku" v3.0 requires concrete scientific/cosmic or Japan grounding (e.g. NASA, 地球, 太陽系, 東京, 実験)')
+            tail_two = "".join(spoken_texts[-2:])
+            for psa in KAGAKU_PREACHY_PSA_ENDINGS:
+                if psa in tail_two:
+                    problems.append(f'scene {len(scenes)}: "kagaku" v3.0 bans mood-killing civil-defense pamphlet ending {psa!r} (end on a physics paradox, survival twist, or debate question)')
+        else:
+            if spoken_texts and not any(anchor in joined_spoken for anchor in KAGAKU_JAPAN_ANCHORS):
+                problems.append('"kagaku" v2.0 requires anchoring the cosmic/Earth scenario directly to Japan/Tokyo (e.g. 東京, 日本, 富士山, 新幹線)')
         if spoken_texts and spoken_texts[-1].lstrip("「『 ").startswith("ちなみに"):
             problems.append(f'scene {len(scenes)}, last line: "kagaku" v2.0 bans mood-killing "ちなみに…" trivia endings (end on a visual/existential punch)')
 
@@ -715,6 +782,8 @@ def kagaku_problems(data):
             q_str = str(q).strip()
             if KAGAKU_LEGACY_SIM_RE.search(q_str):
                 problems.append(f'searches[{q_idx}]: "kagaku" v2.0 bans primitive OpenCV polygon/chart clip {q_str!r}; use photorealistic 9:16 visuals + real 4K NASA/Wikimedia clips')
+            if v3 and KAGAKU_WHITE_CHART_RE.search(q_str):
+                problems.append(f'searches[{q_idx}]: "kagaku" v3.0 bans white-background SVG/PNG schematic {q_str!r}; use dark telemetry HUD or real NASA/observatory visuals')
 
         music_cfg = data.get("music")
         if not isinstance(music_cfg, dict) or not music_cfg.get("pick"):
@@ -732,17 +801,29 @@ def kagaku_problems(data):
         if len(all_picks) < 16:
             problems.append(f'"kagaku" at stage "render" requires at least 16 visual cuts (~3.5s/cut max) for retention, got {len(all_picks)}')
 
-        def is_video_pick(pick_obj):
+        def _pick_query(pick_obj) -> str:
             m = PICK.match(pick_obj.get("pick", "")) if isinstance(pick_obj, dict) else None
             if not m or int(m[1]) > len(searches):
-                return False
-            q = str(searches[int(m[1]) - 1]).strip()
+                return ""
+            return str(searches[int(m[1]) - 1]).strip()
+
+        def is_video_pick(pick_obj):
+            q = _pick_query(pick_obj)
             return q.startswith("video:") or q.endswith(".mp4")
 
         vid_count = sum(1 for p in all_picks if is_video_pick(p))
         if v2:
             if vid_count < 4:
                 problems.append(f'"kagaku" v2.0 requires >= 4 real 4K/HD .mp4 clips (NASA/ESO/Wikimedia) alongside photorealistic 9:16 disaster scenes, got {vid_count}')
+            if v3:
+                real_sci_videos = sum(1 for p in all_picks if _pick_query(p).startswith("video:"))
+                real_sci_total = sum(1 for p in all_picks if (q := _pick_query(p)) and not q.startswith(("file:", "music:")))
+                if real_sci_videos < 2 or real_sci_total < 3:
+                    problems.append(
+                        f'"kagaku" v3.0 forbids 0-real-footage AI-still workarounds: require >= 2 real "video:" '
+                        f'science clips and >= 3 real NASA/observatory/archive picks alongside >= 55% 9:16 AI shots '
+                        f'(got {real_sci_videos} real videos, {real_sci_total} total real picks)'
+                    )
             if all_picks and not is_video_pick(all_picks[0]):
                 m0 = all_picks[0].get("move") if isinstance(all_picks[0], dict) else ""
                 if m0 not in ("punch-in", "push-in", "reveal", "rise"):
@@ -2622,6 +2703,7 @@ def load_story(path, pictures=None):
                        "scene_yaseis": [s.get("yasei") for s in data["scenes"]],
                        "scene_okanes": [s.get("okane") for s in data["scenes"]],
                        "scene_tabis": [s.get("tabi") for s in data["scenes"]],
+                       "scene_kagakus": [s.get("kagaku") for s in data["scenes"]],
                        "scene_jintais": [s.get("jintai") for s in data["scenes"]],
                        "scene_koshitsus": [s.get("koshitsu") for s in data["scenes"]],
                        "line_yellows": [tuple(bool(isinstance(ln, dict) and (ln.get("yellow") or ln.get("strong")))

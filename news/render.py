@@ -625,9 +625,9 @@ def _kagaku_tokens(seg: str, width: int, face) -> list[str]:
 
 
 def _kagaku_caption_chunks(line: str) -> list[str]:
-    """Semantic, balanced 1-2 row caption chunker for 2-tier knowledge channels (centered symmetric width <= 736px)."""
-    face = _clean_2tier_font(56)
-    width = 736
+    """Semantic, balanced 1-2 row caption chunker for 2-tier knowledge channels (Safe-Zone width <= 692px on kagaku)."""
+    face = _clean_2tier_font(60 if style.kagaku else 56)
+    width = 692 if style.kagaku else 736
     tokens = _kagaku_tokens(line, width, face)
     if not tokens:
         return []
@@ -642,8 +642,23 @@ def _kagaku_caption_chunks(line: str) -> list[str]:
     if len(full_rows) <= 2:
         return ["\n".join(full_rows)]
 
-    # Prefer splitting at a natural comma/clause boundary without cutting inside an open 「…」/『…』 quote
+    # Prefer splitting cleanly at natural comma boundaries first (even across 3+ card sentences) so words like
+    # 「見た目」 or 「ですが、」 are never torn mid-word across caption cards.
     from .jp_wrap import has_unclosed_quote
+    comma_idxs = [
+        i for i in range(1, len(tokens))
+        if tokens[i - 1].endswith(("、", "，"))
+        and len("".join(tokens[:i]).strip()) >= 6
+        and len("".join(tokens[i:]).strip()) >= 6
+        and not has_unclosed_quote("".join(tokens[:i]), "".join(tokens[i:]))
+    ]
+    if comma_idxs:
+        total_len = face.getlength(line)
+        best_ci = min(comma_idxs, key=lambda i: abs(face.getlength("".join(tokens[:i])) - total_len / 2))
+        left_part = "".join(tokens[:best_ci]).strip()
+        right_part = "".join(tokens[best_ci:]).strip()
+        return _kagaku_caption_chunks(left_part) + _kagaku_caption_chunks(right_part)
+
     best_split = None
     best_diff = 1e9
     total_len = face.getlength(line)
@@ -903,7 +918,9 @@ MEIGA_GOLD = "#f2c14e"
 # inside an exact 4:3 1080x810 stage at y=342..1152, keeping all titles and captions completely outside the picture.
 STAGE_4_3_TOP, STAGE_4_3_H = 415, 820
 STAGE_CAPTION_Y = 1350
-KAGAKU_CAPTION_Y, KAGAKU_HOOK_Y = 1350, 1344
+KAGAKU_SAFE_CX = 486
+KAGAKU_SAFE_RIGHT = 888
+KAGAKU_CAPTION_Y, KAGAKU_HOOK_Y = 1342, 1338
 KIROKU_STAGE_TOP, KIROKU_STAGE_H = 342, 810
 KIROKU_STAGE_NOTE_Y, KIROKU_STAGE_LABEL_Y, KIROKU_STAGE_CAPTION_Y = 1162, 1336, 1555
 # "fushi": the orange of the keywords, the white page and the grey box of the cover; the band of the cover's picture
@@ -2163,13 +2180,15 @@ def meiga_label(words):
     mark = uchu_mark()
     max_big = (68 if style.edo else 70 if style.jinja else 72 if style.shoku
                else 72 if (style.tabi or style.jintai)
-               else 80 if style.kagaku else (92 if family == "Sans" else 96))
-    min_big = 48 if (style.edo or style.shoku or style.jinja or style.kagaku or style.tabi or style.jintai) else 56
-    rows, size = fit(big.strip(), 860 if style.kagaku else 940, max_big, 2, smallest=min_big)
+               else 78 if style.kagaku else (92 if family == "Sans" else 96))
+    min_big = 42 if style.kagaku else (48 if (style.edo or style.shoku or style.jinja or style.tabi or style.jintai) else 56)
+    fit_w = 752 if style.kagaku else 940
+    max_row_px = 768 if style.kagaku else 948
+    rows, size = fit(big.strip(), fit_w, max_big, 1 if style.kagaku else 2, smallest=min_big)
     face = (mincho_font(size) if (style.edo or style.jinja)
             else tabi_font(size) if (style.kagaku or style.tabi or style.jintai)
             else shoku_font(size) if style.shoku else face_of(family, size, True))
-    while size > 46 and any(face.getlength(r) > 948 for r in rows.splitlines()):
+    while size > (44 if style.kagaku else 46) and any(face.getlength(r) > max_row_px for r in rows.splitlines()):
         size -= 2
         face = (mincho_font(size) if (style.edo or style.jinja)
                 else tabi_font(size) if (style.kagaku or style.tabi or style.jintai)
@@ -2180,22 +2199,26 @@ def meiga_label(words):
     for row in row_list:
         draw_marked_row(draw, y, row, face, "#ffffff", mark, stroke_w, "#050505")
         y += size + (12 if is_clean_2tier_style() else 20)
-    if style.kagaku or (is_clean_2tier_style() and len(row_list) >= 2):
-        small = ""  # Keep 2-row top headlines clean without pushing below y=405; allow 1-row + crisp sub-headline on K3/K8/K9/K10/K11
+    if is_clean_2tier_style() and len(row_list) >= 2:
+        small = ""  # Keep 2-row top headlines clean without pushing below y=405; allow 1-row + crisp sub-headline when big fits 1 row
     if small.strip():
+        sub_fit_w = 744 if style.kagaku else 920
         words_small, small_size = fit(
-            small.strip(), 920,
-            38 if is_clean_2tier_style() else 44,
-            1, smallest=28,
+            small.strip(), sub_fit_w,
+            34 if style.kagaku else (38 if is_clean_2tier_style() else 44),
+            1, smallest=26 if style.kagaku else 28,
         )
         sub_colour = ("#99f6e4" if style.jintai else "#7dd3fc" if style.tabi else "#7ef9ff" if style.kagaku else "#86efac" if style.yasei
                       else "#ffd166" if style.shoku else "#ffe08a" if style.jinja else "#ffe8a3" if style.okane
                       else "#f5d78e" if style.edo else "#f3d68e")
         sub_face = (mincho_font(small_size) if (style.edo or style.jinja)
-                    else tabi_font(small_size) if (style.tabi or style.jintai)
+                    else tabi_font(small_size) if (style.kagaku or style.tabi or style.jintai)
                     else shoku_font(small_size) if style.shoku else face_of(family, small_size, True))
+        while style.kagaku and small_size > 24 and sub_face.getlength(words_small) > 756:
+            small_size -= 2
+            sub_face = tabi_font(small_size)
         draw_marked_row(draw, y + 4, words_small, sub_face, sub_colour, sub_colour,
-                        6 if (style.edo or style.shoku or style.jinja or style.tabi or style.jintai) else 5, "#050505")
+                        6 if (style.kagaku or style.edo or style.shoku or style.jinja or style.tabi or style.jintai) else 5, "#050505")
     soft = ImageChops.offset(layer.getchannel("A"), 0, 7).filter(ImageFilter.GaussianBlur(10))
     shadow = Image.new("RGBA", layer.size, (0, 0, 0, 0))
     shadow_gain = 0.88 if style.kagaku else (0.85 if (style.edo or style.shoku or style.jinja or style.tabi or style.jintai) else 0.6)
@@ -2204,6 +2227,9 @@ def meiga_label(words):
     box = layer.getbbox() or (0, 0, 1, 1)
     cropped = layer.crop(box)
     if is_clean_2tier_style():
+        if style.kagaku:
+            x_pos = max(36, min(KAGAKU_SAFE_RIGHT - cropped.width, round(KAGAKU_SAFE_CX - cropped.width / 2)))
+            return cropped, (x_pos, 250)
         return cropped, ((W - cropped.width) // 2, 248)
     top_y = MEIGA_LABEL_Y - 24 + box[1]
     return cropped, (box[0], top_y)
@@ -2649,12 +2675,35 @@ def adaptive_blur_plate(stage_shot: Image.Image, photo=None) -> Image.Image:
     if style.shoku or style.jinja or style.tabi or style.jintai:
         shown = ImageEnhance.Color(shown.point(_contrast_lut(1.03))).enhance(1.02)
     elif style.edo or style.kagaku:
-        shown = shown.point(_contrast_lut(1.02))
+        shown = shown.point(_contrast_lut(1.04 if style.kagaku else 1.02))
 
-    plate.paste(shown, (0, win_top))
-    d = ImageDraw.Draw(plate)
-    d.line((0, win_top - 1, W, win_top - 1), fill=(255, 255, 255, 68), width=2)
-    d.line((0, win_top + win_h, W, win_top + win_h), fill=(255, 255, 255, 68), width=2)
+    if style.kagaku:
+        # Seamless cosmic melt for 16:9 NASA/observatory clips: starfield blend + soft vertical edge-feathering + HUD reticle ticks
+        star_rgba = starfield(H).convert("RGBA")
+        plate = Image.blend(plate, star_rgba, 0.36)
+        shown_rgba = shown.convert("RGBA")
+        feather = min(30, max(12, win_h // 18))
+        alpha_m = Image.new("L", (W, win_h), 255)
+        adraw = ImageDraw.Draw(alpha_m)
+        for fy in range(feather):
+            a_val = round(255 * ease((fy + 0.5) / feather))
+            adraw.line((0, fy, W, fy), fill=a_val)
+            adraw.line((0, win_h - 1 - fy, W, win_h - 1 - fy), fill=a_val)
+        shown_rgba.putalpha(alpha_m)
+        plate.alpha_composite(shown_rgba, (0, win_top))
+        d = ImageDraw.Draw(plate)
+        c_tick = (56, 189, 248, 175)
+        x_l, x_r = 44, KAGAKU_SAFE_RIGHT - 8
+        y_t, y_b = win_top + 10, win_top + win_h - 10
+        for cx_t, dx_t in ((x_l, 22), (x_r, -22)):
+            for cy_t, dy_t in ((y_t, 22), (y_b, -22)):
+                d.line((cx_t, cy_t, cx_t + dx_t, cy_t), fill=c_tick, width=2)
+                d.line((cx_t, cy_t, cx_t, cy_t + dy_t), fill=c_tick, width=2)
+    else:
+        plate.paste(shown, (0, win_top))
+        d = ImageDraw.Draw(plate)
+        d.line((0, win_top - 1, W, win_top - 1), fill=(255, 255, 255, 68), width=2)
+        d.line((0, win_top + win_h, W, win_top + win_h), fill=(255, 255, 255, 68), width=2)
 
     shade = (jintai_shade() if style.jintai else tabi_shade() if style.tabi else shoku_shade() if style.shoku
              else jinja_shade() if style.jinja else edo_shade() if style.edo else kagaku_shade())
@@ -2860,7 +2909,13 @@ def uchu_layout(beat, release, has_photo):
     image = Image.new("RGB", (W, H), "#03040a")
     if beat.value:
         top_text = beat.value
-        if is_clean_2tier_style():
+        if style.kagaku:
+            top_text = top_text.split("｜")[0].strip()
+            if beat.headline:
+                clean_head = beat.headline.replace("\n", " ").strip()
+                if clean_head and clean_head not in top_text:
+                    top_text = f"{top_text}｜{clean_head}"
+        elif is_clean_2tier_style():
             top_text = top_text.split("｜")[0].strip()
             if beat.headline and len(top_text) <= 4:
                 clean_head = beat.headline.replace("\n", "").strip()
@@ -4398,7 +4453,7 @@ class Scene:
         photo = self.photos[number]
         if photo.footage:
             frame = photo.footage.at(local * length, length + PHOTO_FADE)
-            if (style.kiroku or style.edo) and frame.size == (W, H):
+            if (style.kiroku or style.edo) and frame.size == (W, H) and _is_zu_diagram_photo(photo):
                 frame = frame.copy()
                 frame.info["zu_exact"] = True
                 return frame
@@ -4406,7 +4461,7 @@ class Scene:
         if photo.clip:
             rate = min(1.0, photo.clip.length() / max(0.1, length + PHOTO_FADE))
             cframe = clip_frame(photo, local * length * rate)
-            if (style.kiroku or is_clean_2tier_style()) and cframe.size == (W, H):
+            if (style.kiroku or is_clean_2tier_style()) and cframe.size == (W, H) and _is_zu_diagram_photo(photo):
                 cframe.info["zu_exact"] = True
                 return cframe
             aspect = cframe.width / max(1, cframe.height)
@@ -4459,7 +4514,7 @@ class Scene:
         height = height or self.height
         if photo.footage:   # a clip plays at its own speed (slowed when it is shorter than its place), closing in a little
             frame = photo.footage.at(local * length, length + PHOTO_FADE)
-            if (style.kiroku or is_clean_2tier_style()) and height == H and frame.size == (W, H):
+            if (style.kiroku or is_clean_2tier_style()) and height == H and frame.size == (W, H) and _is_zu_diagram_photo(photo):
                 frame = frame.copy()
                 frame.info["zu_exact"] = True
                 return frame   # 1080x1920 diagram/figure clip: 1:1 pixel-exact, never crop edge labels
@@ -4469,7 +4524,7 @@ class Scene:
             # its place plays a little slower so that it lasts (the goods channel shows one clip a product)
             rate = min(1.0, photo.clip.length() / max(0.1, length + PHOTO_FADE))
             cframe = clip_frame(photo, local * length * rate)
-            if (style.kiroku or is_clean_2tier_style()) and height == H and cframe.size == (W, H):
+            if (style.kiroku or is_clean_2tier_style()) and height == H and cframe.size == (W, H) and _is_zu_diagram_photo(photo):
                 cframe.info["zu_exact"] = True
                 return cframe   # 1080x1920 diagram/figure clip: 1:1 pixel-exact, never crop edge labels
             photo = replace(photo, image=cframe, depth=False)
@@ -4560,7 +4615,12 @@ class Scene:
                 frame.paste(fushi_grade(picture), (0, self.top))
             elif style.layout == "nazo":   # the cinematic grade (or finished 4:3 Center-Stage plate when self.window is True)
                 frame.paste(picture if self.window else nazo_grade(picture), (0, self.top))
-                if style.tabi:
+                if style.kagaku:
+                    k_list = (self.release.extra or {}).get("scene_kagakus") or ()
+                    k_cfg = k_list[self.index] if self.index < len(k_list) else None
+                    if isinstance(k_cfg, dict) and ("pic" not in k_cfg or self.shown[0] == int(k_cfg.get("pic", 0))):
+                        frame = draw_kagaku_hud(frame, k_cfg, moment - self.start, max(0.2, self.end - self.start), moment)
+                elif style.tabi:
                     t_list = (self.release.extra or {}).get("scene_tabis") or ()
                     t_cfg = t_list[self.index] if self.index < len(t_list) else None
                     if isinstance(t_cfg, dict) and self.shown[0] == int(t_cfg.get("pic", 0)):
@@ -5099,10 +5159,140 @@ def draw_mochi_text(image, text_str, size=56, age=1.0):
 
 
 KAGAKU_AUTO_NUM_RE = re.compile(
-    r"(?:N700S"
-    r"|(?:マッハ|マグニチュード|マイナス|時速|秒速)\s*[0-9０-９]+(?:[.,][0-9０-９]+)?(?:億|万|千|百)?(?:キロメートル|キロ|km/s|km|m/s|メートル|m|センチ|cm|ミリ|mm)?"
-    r"|(?:マイナス|-|−|\+)?[0-9０-９]+(?:[.,][0-9０-９]+)?(?:億|万|千|百)?(?:秒後|分後|時間後|日後|年後|秒間|秒|分間|分|時間|日間|年間|年|km/s|km|キロメートル|キロ|m|メートル|cm|センチ|mm|ミリ|倍|度|℃|％|%|パーセント|G|g|グラム|ギガトン|メガトン|トン|hPa|気圧|光年|光日|万人|億人|人|階建て|円|枚|錠|粒|割|選|つ目|席))"
+    r"(?:N700S|NASA|JAXA|第[0-9０-９一二三四五]+(?:位|の謎)"
+    r"|(?:マッハ|マグニチュード|マイナス|時速|秒速|光速の?)\s*[0-9０-９,]+(?:[.,][0-9０-９]+)?(?:億|万|千|百)?(?:キロメートル|キロ|km/s|km|m/s|メートル|m|センチ|cm|ミリ|mm|％|%)?"
+    r"|(?:マイナス|-|−|\+)?[0-9０-９,]+(?:[.,][0-9０-９]+)?(?:億|万|千|百|兆)?(?:秒後|分後|時間後|日後|年後|秒間|秒|分間|分|時間|日間|年間|年|km/s|km|キロメートル|キロ|m|メートル|cm|センチ|mm|ミリ|倍|度|℃|％|%|パーセント|G|g|グラム|ギガトン|メガトン|トン|hPa|気圧|光年|光日|万人|億人|人|階建て|円|枚|錠|粒|割|選|つ目|席|kHz|Hz))"
 )
+
+_ZU_DIAGRAM_PHOTO_RE = re.compile(r"(?:^|/|:)(?:chizu|kazu|sunpou|kurashi|bukka|madori|jintai|map|zu)[-_]|\.zu\.", re.I)
+
+
+def _is_zu_diagram_photo(photo) -> bool:
+    """True only for pixel-exact diagram cards (`kiroku_zu` / `jintai_zu`), never for photorealistic `shot_XX.mp4` scenes."""
+    for attr in ("page", "url", "title"):
+        val = getattr(photo, attr, "")
+        if isinstance(val, str) and _ZU_DIAGRAM_PHOTO_RE.search(val):
+            return True
+    for holder in (getattr(photo, "clip", None), getattr(photo, "footage", None)):
+        if holder is not None:
+            p = str(getattr(holder, "path", "") or getattr(holder, "file", ""))
+            if _ZU_DIAGRAM_PHOTO_RE.search(p):
+                return True
+    return False
+
+
+def draw_kagaku_hud(frame: Image.Image, cfg: dict, scene_age: float, scene_span: float, moment: float) -> Image.Image:
+    """Python-rendered viral science HUD overlays for Channel 2 ('kagaku'), strictly inside TikTok Safe-Zone (x < 888):
+    - Live millisecond timer & slow-mo pill (`@basuragnews` 3.4M benchmark: `timer: [t0, t1]`, `prefix`, `badge`, `tag`)
+    - Neon circular audio-spectrum / planetary radio visualizer (`@toshi_dense2` / `@yamakan.space` benchmark: `mode: 'spectrum'`)
+    - Dashed vector physics data callout (`@skeleton.teacher.543` benchmark: `callout`, `xy: [fx, fy]`)"""
+    overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(overlay)
+    f_small = tabi_font(26)
+    f_badge = tabi_font(25)
+    f_timer = tabi_font(56)
+    f_call = tabi_font(28)
+    progress = clamp(scene_age / max(0.2, scene_span), 0.0, 1.0)
+
+    # 1. Neon Circular Audio-Spectrum Visualizer (for NASA space/planetary audio & deep-sea sonar mysteries)
+    if cfg.get("mode") == "spectrum":
+        cx, cy = KAGAKU_SAFE_CX, int(cfg.get("cy", 812))
+        base_r = int(cfg.get("radius", 148))
+        col_hex = str(cfg.get("color") or "#38bdf8")
+        c_rgb = ImageColor.getrgb(col_hex)
+        glow_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        gdraw = ImageDraw.Draw(glow_layer)
+        gdraw.ellipse((cx - base_r - 12, cy - base_r - 12, cx + base_r + 12, cy + base_r + 12),
+                      outline=c_rgb + (90,), width=4)
+        gdraw.ellipse((cx - base_r + 22, cy - base_r + 22, cx + base_r - 22, cy + base_r - 22),
+                      outline=c_rgb + (135,), width=2)
+        n_bars = 64
+        for i in range(n_bars):
+            ang = (2.0 * math.pi * i) / n_bars - math.pi / 2.0
+            wave1 = 0.55 + 0.45 * math.sin(moment * 7.4 + i * 0.42)
+            wave2 = 0.50 + 0.50 * math.cos(moment * 11.3 - i * 0.71)
+            env = 0.45 + 0.55 * abs(math.sin(i * math.pi / (n_bars / 2.0)))
+            bar_len = round(14 + 64 * wave1 * wave2 * env)
+            r0 = base_r + 4
+            r1 = r0 + bar_len
+            x0, y0 = cx + math.cos(ang) * r0, cy + math.sin(ang) * r0
+            x1, y1 = cx + math.cos(ang) * r1, cy + math.sin(ang) * r1
+            gdraw.line((x0, y0, x1, y1), fill=c_rgb + (185,), width=6)
+            draw.line((x0, y0, x1, y1), fill=(225, 250, 255, 240) if bar_len > 48 else c_rgb + (235,), width=4)
+        overlay = Image.alpha_composite(glow_layer.filter(ImageFilter.GaussianBlur(7)), overlay)
+        draw = ImageDraw.Draw(overlay)
+        draw.ellipse((cx - base_r + 22, cy - base_r + 22, cx + base_r - 22, cy + base_r - 22),
+                     fill=(3, 8, 22, 148), outline=c_rgb + (195,), width=2)
+        freq_lbl = str(cfg.get("freq") or "NASA AUDIO // REC")
+        draw.text((cx, cy - 14), "● AUDIO WAVE", font=f_badge, fill="#ffe14d", anchor="mm")
+        draw.text((cx, cy + 20), freq_lbl, font=f_small, fill="#e0f2fe", anchor="mm")
+
+    # 2. Live Millisecond Telemetry Clock + Slow-Mo Badge (@basuragnews 3.4M style, top-left of visual stage)
+    timer_rng = cfg.get("timer")
+    tag_txt = str(cfg.get("tag") or "").strip()
+    badge_txt = str(cfg.get("badge") or "").strip()
+    prefix_txt = str(cfg.get("prefix") or "").strip()
+    hud_x, hud_y = 40, 416
+    if isinstance(timer_rng, (list, tuple)) and len(timer_rng) == 2:
+        t0, t1 = float(timer_rng[0]), float(timer_rng[1])
+        cur_t = t0 + (t1 - t0) * progress
+        mins = int(abs(cur_t)) // 60
+        secs = abs(cur_t) - mins * 60
+        clock_s = f"{'-' if cur_t < 0 else ''}{mins}:{secs:06.3f}"
+        card_w = 456
+        card_h = 128 if tag_txt else 98
+        draw.rounded_rectangle((hud_x, hud_y, hud_x + card_w, hud_y + card_h), radius=16,
+                               fill=(4, 10, 24, 186), outline=(56, 189, 248, 165), width=2)
+        if prefix_txt:
+            draw.text((hud_x + 18, hud_y + 12), prefix_txt, font=f_badge, fill="#7ef9ff", anchor="lt")
+        if badge_txt:
+            bw = round(f_badge.getlength(badge_txt)) + 26
+            bx0 = hud_x + card_w - bw - 14
+            draw.rounded_rectangle((bx0, hud_y + 10, bx0 + bw, hud_y + 42), radius=10,
+                                   fill=(255, 225, 77, 228))
+            draw.text((bx0 + bw // 2, hud_y + 26), badge_txt, font=f_badge, fill="#050811", anchor="mm")
+        draw.text((hud_x + 18, hud_y + 38), clock_s, font=f_timer, fill="#ffffff", anchor="lt",
+                  stroke_width=5, stroke_fill="#03050a")
+        if tag_txt:
+            t_fit, _ = fit(tag_txt, card_w - 32, 24, 1, smallest=19)
+            draw.text((hud_x + 18, hud_y + 98), t_fit, font=tabi_font(22), fill="#ffe14d", anchor="lt")
+    elif tag_txt:
+        tw = min(560, round(f_small.getlength(tag_txt)) + 44)
+        draw.rounded_rectangle((hud_x, hud_y, hud_x + tw, hud_y + 48), radius=13,
+                               fill=(4, 10, 24, 192), outline=(56, 189, 248, 170), width=2)
+        draw.ellipse((hud_x + 14, hud_y + 17, hud_x + 28, hud_y + 31), fill=(255, 225, 77, 240))
+        t_fit, _ = fit(tag_txt, tw - 46, 26, 1, smallest=20)
+        draw.text((hud_x + 36, hud_y + 24), t_fit, font=f_small, fill="#f8fafc", anchor="lm")
+
+    # 3. Physics Vector Target Callout (@skeleton.teacher.543 / @basuragnews floating measurement tag)
+    callout_txt = str(cfg.get("callout") or "").strip()
+    if callout_txt:
+        xy = cfg.get("xy") if isinstance(cfg.get("xy"), (list, tuple)) and len(cfg.get("xy")) == 2 else (0.48, 0.56)
+        tx = int(clamp(float(xy[0]), 0.12, 0.76) * W)
+        ty = int(clamp(float(xy[1]), 0.30, 0.62) * H)
+        cw = min(440, round(f_call.getlength(callout_txt)) + 36)
+        ch = 52
+        bx0 = min(KAGAKU_SAFE_RIGHT - cw, max(44, tx + 34 if tx < 470 else tx - cw - 34))
+        by0 = min(1140, max(565, ty - 68))
+        anchor_x = bx0 if bx0 > tx else bx0 + cw
+        anchor_y = by0 + ch // 2
+        # Dashed telemetry leader line + target ring
+        steps = 9
+        for s_i in range(0, steps, 2):
+            p0, p1 = s_i / steps, min(1.0, (s_i + 1) / steps)
+            lx0, ly0 = tx + (anchor_x - tx) * p0, ty + (anchor_y - ty) * p0
+            lx1, ly1 = tx + (anchor_x - tx) * p1, ty + (anchor_y - ty) * p1
+            draw.line((lx0, ly0, lx1, ly1), fill=(255, 225, 77, 220), width=3)
+        draw.ellipse((tx - 16, ty - 16, tx + 16, ty + 16), outline=(255, 225, 77, 235), width=3)
+        draw.ellipse((tx - 5, ty - 5, tx + 5, ty + 5), fill=(56, 189, 248, 255))
+        draw.rounded_rectangle((bx0, by0, bx0 + cw, by0 + ch), radius=13,
+                               fill=(6, 14, 30, 214), outline=(255, 225, 77, 210), width=2)
+        c_fit, _ = fit(callout_txt, cw - 24, 28, 1, smallest=21)
+        draw.text((bx0 + cw // 2, by0 + ch // 2), c_fit, font=f_call, fill="#ffe14d", anchor="mm")
+
+    out = frame.convert("RGBA")
+    out.alpha_composite(overlay)
+    return out.convert("RGB")
 
 
 def _clean_2tier_palette():
@@ -5124,21 +5314,25 @@ _SCENE_HAS_RIBBON = False
 
 @lru_cache(maxsize=160)
 def _kagaku_caption_layers(style_key: str, keywords_key: tuple, caption: str) -> tuple[Image.Image, Image.Image, Image.Image, list[list[float]], int]:
-    """Pre-render centered (backdrop_plate, pale_text, active_text, char_x_edges, box_height) (`cx = 540`, `pill_w <= 792`)."""
+    """Pre-render Safe-Zone (backdrop_plate, pale_text, active_text, char_x_edges, box_height) (`cx = 486` on kagaku so `x < 888`)."""
     _, bg_rgba, border_rgba, shine_rgba, mark_hex = _clean_2tier_palette()
+    is_k2 = (style_key == "kagaku")
     rows = [r for r in caption.splitlines() if r.strip()] or [""]
-    cap_size = 56
+    cap_size = 60 if is_k2 else 56
+    max_row_w = 692 if is_k2 else 736
+    min_cap = 44 if is_k2 else 42
     face = _clean_2tier_font(cap_size)
-    while cap_size > 42 and any(face.getlength(r) > 736 for r in rows):
+    while cap_size > min_cap and any(face.getlength(r) > max_row_w for r in rows):
         cap_size -= 2
         face = _clean_2tier_font(cap_size)
     step = cap_size + 15
     pad_y = 16
     box_h = step * len(rows) + pad_y * 2 - 12
     max_w = max((round(face.getlength(r)) for r in rows), default=200)
-    pill_w = min(792, max(310, max_w + 56))
-    px0 = (W - pill_w) // 2
-    box_cx = W / 2.0
+    pill_cap = 750 if is_k2 else 792
+    pill_w = min(pill_cap, max(310, max_w + (54 if is_k2 else 56)))
+    box_cx = float(KAGAKU_SAFE_CX) if is_k2 else (W / 2.0)
+    px0 = round(box_cx - pill_w / 2.0)
 
     plate = Image.new("RGBA", (W, box_h + 28), (0, 0, 0, 0))
     pdraw = ImageDraw.Draw(plate)
@@ -5464,20 +5658,23 @@ def draw_nazo_quote(image, line, age, hook):
         line = line.rstrip("、")
     if is_clean_2tier_style():
         _, bg_rgba, _, _, mark_hex = _clean_2tier_palette()
-        words, size = fit(line, 728, 60, 3, smallest=42)
+        is_k2 = bool(style.kagaku)
+        fit_w = 688 if is_k2 else 728
+        max_row_w = 696 if is_k2 else 736
+        words, size = fit(line, fit_w, 62 if is_k2 else 60, 3, smallest=44 if is_k2 else 42)
         rows = words.splitlines()
         face = _clean_2tier_font(size)
-        while size > 40 and any(face.getlength(r) > 736 for r in rows):
+        while size > (42 if is_k2 else 40) and any(face.getlength(r) > max_row_w for r in rows):
             size -= 2
             face = _clean_2tier_font(size)
         step = size + 16
         box_h = step * len(rows) + 28
         max_w = max((round(face.getlength(r)) for r in rows), default=240)
-        pill_w = min(792, max(340, max_w + 56))
-        px0 = (W - pill_w) // 2
-        box_cx = W / 2.0
+        pill_w = min(750 if is_k2 else 792, max(340, max_w + (54 if is_k2 else 56)))
+        box_cx = float(KAGAKU_SAFE_CX) if is_k2 else (W / 2.0)
+        px0 = round(box_cx - pill_w / 2.0)
         cy_hook = 1286 if _SCENE_HAS_RIBBON else KAGAKU_HOOK_Y
-        max_bot = 1380 if _SCENE_HAS_RIBBON else 1456
+        max_bot = 1380 if _SCENE_HAS_RIBBON else (1452 if is_k2 else 1456)
         top_y = min(max_bot - box_h, round(cy_hook - box_h / 2))
         plate = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         pdraw = ImageDraw.Draw(plate)
