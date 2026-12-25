@@ -689,8 +689,9 @@ def caption_chunks(line):
     if is_clean_2tier_style() or style.yasei:
         return _kagaku_caption_chunks(line)
     face = face_of(style.family, CAPTION_SIZE, True)
-    # "showa", "kiroku" (and the board frames): shorter captions, printed larger
-    width = SHOWA_CHUNK if style.retro or style.kiroku or style.uchu or style.fushi else CAPTION_WIDTH
+    # "showa", "kiroku" (and the board frames): shorter captions, printed larger; "magazine": stays left of x=918 right rail
+    width = (SHOWA_CHUNK if style.retro or style.kiroku or style.uchu or style.fushi
+             else MAG_CAPTION_WIDTH if style.layout == "magazine" else CAPTION_WIDTH)
     # Merge short `「…」` / `『…』` quotes that fit on one line so `balanced()` never tears a quote across two cards
     raw_pieces = [piece for part in phrases(line) for piece in split_wide(part, width, face)]
     pieces = []
@@ -773,7 +774,8 @@ SQUARE_CAPTION_CENTRE, SQUARE_QUOTE_CENTRE, SQUARE_TITLE = 1548, 1566, (150, 445
 # "album": the picture is made full width (W x ALBUM_HEIGHT) and set into the print at ALBUM_W x ALBUM_SHOWN
 ALBUM_X, ALBUM_TOP, ALBUM_W, ALBUM_SHOWN = 80, 196, 920, 1000
 ALBUM_HEIGHT = round(ALBUM_SHOWN * W / ALBUM_W)
-MAG_HEIGHT = 1130                      # "magazine": the picture across the top of the page
+MAG_HEIGHT = 1000                      # "magazine": 1080x1000 portrait stage across the top (keeps lower page inside TikTok Safe-Zone y<=1465)
+MAG_SAFE_CX, MAG_CAPTION_WIDTH = 486, 792   # "magazine" horizontal Safe-Zone center & wrap width (x = 60..912 < 918 right rail)
 # "slide": the card, the picture window in it (the picture is made W x SLIDE_HEIGHT, then set in at SLIDE_PW x SLIDE_PH)
 SLIDE_CARD = (36, 620, W - 36, 1510)
 SLIDE_PX, SLIDE_PY, SLIDE_PW, SLIDE_PH = 424, 790, 594, 400
@@ -901,7 +903,7 @@ def caption_centre():
         return STAGE_CAPTION_Y
     if style.meiga:
         return MEIGA_CAPTION_Y
-    return {"story": 1590, "ink": 1614, "full": 1560, "band": 1590, "album": 1652, "magazine": 1622,
+    return {"story": 1590, "ink": 1614, "full": 1560, "band": 1590, "album": 1652, "magazine": 1356,
             "slide": 1392, "jidai": JIDAI_CAPTION_CENTRE, "goods": GOODS_CAPTION_Y, "kami": KAMI_CAPTION_Y,
             "nazo": NAZO_CAPTION_Y}.get(style.layout, 1598)
 TEXT_IN, CAPTION_IN, PHOTO_FADE, TRANSITION = 0.45, 0.2, 0.5, 0.5   # seconds
@@ -3947,34 +3949,35 @@ def album_layout(beat, release, has_photo, demo):
 
 def magazine_layout(beat, release, has_photo, demo):
     """The "magazine" frame: the picture across the top (drawn by Scene.render), the kicker as a red tag on it, a red
-    rule under it, the era in red, the headline in bold black set left, the captions under it on the white page."""
+    rule under it, the era in red, the headline in bold black set left, the captions under it on the white page.
+    All editorial elements are strictly locked inside TikTok's Safe-Zone (y = 188..1464, x = 48..912)."""
     animated, parts = bool(FX.get("text")) and has_photo, []
     image = Image.new("RGB", (W, H), style.background)
     draw = ImageDraw.Draw(image)
     draw.rectangle((0, MAG_HEIGHT, W, MAG_HEIGHT + 9), fill=style.accent)
-    draw.line((60, 1826, W - 60, 1826), fill=style.rule, width=2)
+    draw.line((60, 1464, 912, 1464), fill=style.rule, width=2)
     kicker = release.kicker or "日本のニュース"
-    parts.append(piece("fixed", lambda d: label(d, 48, 56, kicker, style.tag, style.tag_text)))
+    parts.append(piece("fixed", lambda d: label(d, 48, 190, kicker, style.tag, style.tag_text)))
     if demo:
-        parts.append(piece("fixed", lambda d: text(d, W - 60, 70, "動作確認", 24, style.accent, anchor="rt")))
+        parts.append(piece("fixed", lambda d: text(d, 912, 204, "動作確認", 24, style.accent, anchor="rt")))
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
     if not has_photo:   # a text card in the place of the picture
         draw.rectangle((0, 0, W, MAG_HEIGHT), fill=style.card)
-        headline, size = fit(beat.headline, 900, 70, 3, smallest=40)
-        y = text(draw, 90, 300, headline, size, style.card_ink)
+        headline, size = fit(beat.headline, 828, 66, 3, smallest=38)
+        y = text(draw, 64, 280, headline, size, style.card_ink)
         if beat.value:
-            value, value_size = fit(beat.value, 900, 130, 1, smallest=56)
-            y = text(draw, 90, y + 60, value, value_size, style.value)
+            value, value_size = fit(beat.value, 828, 116, 1, smallest=52)
+            y = text(draw, 64, y + 48, value, value_size, style.value)
         if beat.evidence:
-            evidence, evidence_size = fit(beat.evidence, 900, 40, 5, bold=False, smallest=26)
-            text(draw, 90, y + 50, evidence, evidence_size, style.card_ink, bold=False)
+            evidence, evidence_size = fit(beat.evidence, 828, 38, 5, bold=False, smallest=26)
+            text(draw, 64, y + 42, evidence, evidence_size, style.card_ink, bold=False)
         return image, layer, [part for part in parts if part]
 
-    def era(d):   # a red square, then the era in red
-        value, size = fit(beat.era, 800, 38, 1, smallest=28)
-        d.rectangle((60, MAG_HEIGHT + 52, 80, MAG_HEIGHT + 72), fill=style.accent)
-        d.text((96, MAG_HEIGHT + 62), value, font=face_of("Sans", size, True), fill=style.accent, anchor="lm")
+    def era(d):   # a red square, then the era in red (y = 1026..1046, x = 60..896)
+        value, size = fit(beat.era, 796, 36, 1, smallest=26)
+        d.rectangle((60, MAG_HEIGHT + 26, 80, MAG_HEIGHT + 46), fill=style.accent)
+        d.text((96, MAG_HEIGHT + 36), value, font=face_of("Sans", size, True), fill=style.accent, anchor="lm")
 
     if beat.era:
         if animated:
@@ -3982,17 +3985,18 @@ def magazine_layout(beat, release, has_photo, demo):
         else:
             era(draw)
     blocks = []
-    headline, size = fit(beat.headline, 852, 56 if HOST else 68, 1 if HOST else 2, smallest=38)
-    blocks.append((headline, size, style.text, True, 14))
+    head_largest = 52 if (HOST or beat.value) else 60
+    headline, size = fit(beat.headline, 844, head_largest, 1 if HOST else 2, smallest=36)
+    blocks.append((headline, size, style.text, True, 12))
     if beat.value:
-        value, value_size = fit(beat.value, 852, 80, 1, smallest=48)
-        blocks.append((value, value_size, style.value, True, 14))
-    y = MAG_HEIGHT + 112
+        value, value_size = fit(beat.value, 844, 62, 1, smallest=42)
+        blocks.append((value, value_size, style.value, True, 10))
+    y = MAG_HEIGHT + 66
     for value, size, colour, bold, spacing in blocks:
         for row, line in enumerate(value.splitlines()):
             at = y + row * (size + spacing)
             draw.text((60, at), line, font=font(size, bold), fill=colour)
-        y += block_height(value, size, spacing) + 14
+        y += block_height(value, size, spacing) + 10
     return image, layer, [part for part in parts if part]
 
 
@@ -4825,19 +4829,20 @@ def caption_art(caption, key):
     face = face_of("Sans", JIDAI_CAPTION, True) if style.layout == "jidai" else font(CAPTION_SIZE)
     contents = caption.splitlines()
     height = 83 * len(contents) + 26
+    cx = MAG_SAFE_CX if style.layout == "magazine" else W / 2
     layers = []
     for colour in (mix(style.caption_text, style.caption_box or style.background, 0.55), style.caption_text):
         layer = Image.new("RGBA", (W, height + 4), (0, 0, 0, 0))
         draw = ImageDraw.Draw(layer)
         for line_index, line in enumerate(contents):
             if style.layout in ("full", "jidai"):   # a dark outline: it reads on the picture, and stands out
-                draw.text((W / 2, 21 + 83 * line_index), line, font=face, fill=colour, anchor="mt",
+                draw.text((cx, 21 + 83 * line_index), line, font=face, fill=colour, anchor="mt",
                           stroke_width=6, stroke_fill=OUTLINE)
             else:
-                draw.text((W / 2, 21 + 83 * line_index), line, font=face, fill=colour, anchor="mt",
+                draw.text((cx, 21 + 83 * line_index), line, font=face, fill=colour, anchor="mt",
                           stroke_width=1, stroke_fill=colour)
         layers.append(layer)
-    edges = [[W / 2 - face.getlength(line) / 2 + face.getlength(line[:count]) for count in range(len(line) + 1)]
+    edges = [[cx - face.getlength(line) / 2 + face.getlength(line[:count]) for count in range(len(line) + 1)]
              for line in contents]
     weights = [[reading_weight(char) for char in line] for line in contents]
     return layers, edges, weights, height
@@ -5187,8 +5192,9 @@ def draw_captions(image, caption, age=1.0, span=None, marks=()):
     if style.caption_box:
         draw.rounded_rectangle((69, top, 1011, top + height), radius=19, fill=style.caption_box)
     outline = (6, OUTLINE) if style.layout in ("full", "jidai") else (1, style.caption_text)
+    cx = MAG_SAFE_CX if style.layout == "magazine" else W / 2
     for line_index, line in enumerate(contents):
-        draw.text((W / 2, top + 21 + 83 * line_index), line,
+        draw.text((cx, top + 21 + 83 * line_index), line,
                   font=face, fill=style.caption_text, anchor="mt", stroke_width=outline[0], stroke_fill=outline[1])
     if layer:
         layer = faded(layer, amount)
@@ -5228,7 +5234,7 @@ def ink_quote_band(height):
     return band
 
 
-HOOK_SIZE = {"full": 124, "band": 124, "album": 108, "magazine": 108, "slide": 72, "jidai": 104}   # a short opening line, printed larger
+HOOK_SIZE = {"full": 124, "band": 124, "album": 108, "magazine": 88, "slide": 72, "jidai": 104}   # a short opening line, printed larger
 # "slide": the hook smaller than the title of the battle (owner, 27/11/2026: "cho chữ hook nhỏ lại, chữ tên trận để to")
 
 
@@ -5259,14 +5265,18 @@ def draw_quote(image, line, age, hook=False):
     # 44-48 characters on 4 rows: "Cho phép kể hết ý chứ k ép xuống 3 dòng"): more pieces are run together and wrapped
     joined = "\n".join(pieces) if len(pieces) <= QUOTE_ROWS else "".join(pieces)
     if style.layout in ("full", "band", "album", "magazine", "slide", "jidai"):   # as large as the rows allow
-        largest = 96 if style.layout in ("full", "band", "jidai") else 72 if style.layout == "slide" else 84
+        largest = (96 if style.layout in ("full", "band", "jidai")
+                   else 72 if style.layout == "slide"
+                   else 78 if style.layout == "magazine" else 84)
         if hook and FX.get("text"):   # the opening line: larger when it is short enough
             largest = HOOK_SIZE[style.layout]
         if HOST and style.layout == "band":   # the narrator frame: the words sit between the picture and the character
             largest = 80
         elif style.square:   # under the square there is room for about 3 rows
             largest = 68
-        words, size = fit("".join(pieces), 960, largest, QUOTE_ROWS, smallest=52)
+        q_width = 836 if style.layout == "magazine" else 960
+        q_min = 48 if style.layout == "magazine" else 52
+        words, size = fit("".join(pieces), q_width, largest, QUOTE_ROWS, smallest=q_min)
     else:
         words, size = fit(joined, 920, 104 if hook and FX.get("text") else 92, min(QUOTE_ROWS, max(len(pieces), 2)),
                           smallest=52)
@@ -5681,19 +5691,20 @@ def draw_band_quote(image, rows, size, block, age):
         image.paste(strip, (0, y - 24 + index * (size + 22) + round(30 * (1 - shown))), strip)
 
 
-PAGE_QUOTE_CENTRE = {"album": 1560, "magazine": 1500}
+PAGE_QUOTE_CENTRE = {"album": 1560, "magazine": 1236}
 
 
 def draw_page_quote(image, rows, size, block, age):
     """A quote in the "album" and "magazine" frames: big, in the page's dark ink, under the picture in the place of
     the headline and the captions, row after row rising into place."""
     y = PAGE_QUOTE_CENTRE[style.layout] - block // 2
+    cx = MAG_SAFE_CX if style.layout == "magazine" else W // 2
     for index, row in enumerate(rows):
         shown = ease((age - 0.1 - 0.22 * index) / 0.42) if FX.get("text") else ease(age / QUOTE_IN)
         if shown <= 0:
             continue
         strip = Image.new("RGBA", (W, size + 60), (0, 0, 0, 0))
-        ImageDraw.Draw(strip).text((W // 2, 24), row, font=font(size), fill=style.text, anchor="mt")
+        ImageDraw.Draw(strip).text((cx, 24), row, font=font(size), fill=style.text, anchor="mt")
         strip = faded(strip, shown) if shown < 1 else strip
         image.paste(strip, (0, y - 24 + index * (size + 22) + round(30 * (1 - shown))), strip)
 

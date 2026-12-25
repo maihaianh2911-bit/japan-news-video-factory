@@ -62,7 +62,7 @@ NEWS, REMIX = "maihaianh2911-bit/japan-news-video-factory", "maihaianh2911-bit/j
 # "The 14 channels since 8/12/2026"). Channel 1 was "Hoàng gia Nhật trước Reiwa" until 11/12/2026, when the owner made it
 # 昭和の物語 ("gộp cả hai, làm 昭和の物語 đi"). The issues opened before keep their old titles and labels.
 CHANNELS = {
-    1: ("Hoàng gia Nhật & Thiên hoàng", NEWS, "b60205", "Thiên hoàng & Hậu trường Quyền lực Cận hiện đại (明治〜令和, WW2, Hậu chiến, Chính trường — 0% Chiến Quốc, 100% ảnh/phim tư liệu thật trên khung Navy-Gold Archival Infographic news/koshitsu.py, trần chữ <=50 ký tự, Cold Open 2 giọng Nam trầm); dấu 皇室の物語 / 皇室秘話 / 令和の皇室"),
+    1: ("Hoàng gia Nhật & Thiên hoàng", NEWS, "b60205", "Thiên hoàng, Bí mật Hoàng cung 3選 & Danh ngôn Nhân vật Shōwa (明治〜令和 — Nhóm 2 55% + Nhóm 4 30% + Nhóm 5 15%, 0% Chiến Quốc, 100% ảnh/phim tư liệu thật trên khung trắng tuần san magazine chuẩn Safe-Zone y=190..1464 x<=912 + mở 0.0s bằng 「quote」 + sáo trúc owner-flute-1-long.mp3); dấu 皇室の物語 / 皇室秘話 / 令和の皇室 / 皇室の話題"),
     2: ("Khoa học Vũ trụ & Trái Đất", NEWS, "1d76db", "Vũ trụ, Hành tinh & Thiên văn kỳ thú (宇宙と地球の衝撃科学) — video .mp4 & ảnh 4K Public Domain NASA/ESO + vòng tâm điểm & thước đo mảnh không che ảnh; khung kagaku"),
     3: ("Cơ thể người & Não bộ", NEWS, "0f766e", "Giải mã Cơ thể người, Não bộ, Giấc ngủ & Giới hạn Sinh học (人体の衝撃科学 / 脳と睡眠の謎 / 体の不思議チェック; 0% thực phẩm K9, 0% tâm lý giao tiếp K13) — >=40% Video .mp4 sinh học/hiển vi/thực nghiệm + ảnh giải phẫu 4K Commons/NIH + sơ đồ jintai_zu + thẻ 人体データ & vòng ngắm sinh trắc; khung jintai"),
     4: ("Động vật & Sinh vật Biển sâu", NEWS, "0f5132", "Giải mã sự thật hài hước & sinh tồn của Động vật & Sinh vật biển (おもしろ動物・深海の裏生態) — giọng trầm 青山龍星 đọc văn nói bình dân + câu cà khịa Kansai chữ Vàng; nền đen + khung Video 1080x1020 ở giữa (85-95%+ video .mp4, hook 0.0s 100% video); khung yasei"),
@@ -81,7 +81,7 @@ CHANNELS = {
 RETIRED = set()
 FOCUS = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14}
 MAKES = {
-    1: ("koshitsu", "Navy-Gold Archival Infographic v2.0 (news/koshitsu.py): 100% ảnh/phim tư liệu thật (0% AI, 0% Chiến Quốc), Cold Open 0.0s phối 2 giọng Nam trầm 青山龍星 + 麒ヶ島宗麟, xoay vòng 4 Card + >=30% toàn màn hình chống CLT, trần <=50 chữ, ambient trầm 0.12-0.18"),
+    1: ("magazine", "khung tuần san nền trắng magazine chuẩn Safe-Zone (ảnh 1080x1000 trên + chữ đen/đỏ y=1026..1450 x<=912): 100% ảnh/phim tư liệu thật (0% AI, 0% Chiến Quốc), mở 0.0s bằng 「quote」 + giọng Nam trầm 青山龍星 1.18-1.24x + BGM owner-flute-1-long.mp3 / piano cổ điển"),
     2: ("kagaku", "video .mp4 & ảnh 4K Public Domain NASA/ESO + vòng khoanh tâm điểm & thước đo mảnh không che ảnh"),
     3: ("jintai", ">=40% Video .mp4 (mở 0.0s 100% Video/sơ đồ động) + ảnh giải phẫu/hiển vi 4K Commons/NIH + chữ MPLUS1p-Black trên nền jintai_shade + thẻ 人体データ & vòng ngắm sinh trắc tùy chọn"),
     4: ("yasei", "nền đen + khung Video 1080x1020 ở giữa (85-95%+ video .mp4 Commons/NOAA, hook 0.0s 100% video) + chữ tròn Trắng trên / Vàng cà khịa dưới (news/yasei.py)"),
@@ -229,7 +229,7 @@ def kind_problems(story, name, number, repo):
     dated = re.search(r"\d{4}-\d{2}-\d{2}", name)
     story_date = story.get("date") if isinstance(story.get("date"), str) else (dated[0] if dated else "")
     v3 = story_date >= CINEMA_V3_FROM
-    allowed_k1 = ("koshitsu",) if story_date >= K1_KOSHITSU_FROM else (("magazine", "story", "koshitsu") if v3 else ("magazine", "koshitsu"))
+    allowed_k1 = ("magazine", "koshitsu") if story_date >= K1_KOSHITSU_FROM else (("magazine", "story", "koshitsu") if v3 else ("magazine", "koshitsu"))
     if number == 1 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") not in allowed_k1:
         hard.append((f'channel 1 requires "style" in {allowed_k1!r} (got {story.get("style")!r})',
                      f'kênh 1 bắt buộc dùng khung {allowed_k1!r} (hiện là {story.get("style")!r})'))

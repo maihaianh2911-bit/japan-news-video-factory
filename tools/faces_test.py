@@ -89,8 +89,8 @@ def main():
     # crown/tiara headroom on Kênh 1 magazine frame: face skin is inside, but top 28% headroom (crown/cap) gets clipped
     render.use_style("magazine")
     portrait = (1000, 1400)
-    tiara_face = (0.36, 0.21, 0.64, 0.49)   # forehead 0.21 stays inside push-in window (~0.18), crown 0.13 gets cut
-    warn_crown = said(photo(portrait, move="push-in", focus=(0.5, 0.42)), tiara_face, height=render.MAG_HEIGHT)
+    tiara_face = (0.36, 0.21, 0.64, 0.49)   # forehead 0.21 stays inside push-in window (~0.19), crown 0.13 gets cut
+    warn_crown = said(photo(portrait, move="push-in", focus=(0.5, 0.36)), tiara_face, height=render.MAG_HEIGHT)
     assert "headroom above a face (hair, tiara/crown or hat) is cut" in warn_crown, warn_crown
     crown_fix = re.search(r'try "focus": \[([\d.]+), ([\d.]+)\]', warn_crown)
     assert crown_fix, warn_crown
@@ -100,7 +100,7 @@ def main():
     real = faces.find
     faces.find = lambda image: [(0.42, 0.22, 0.66, 0.50), (0.11, 0.26, 0.20, 0.42)]
     try:
-        side_warn = " | ".join(render.face_warnings(photo((1600, 1200), move="push-in", focus=(0.55, 0.34)),
+        side_warn = " | ".join(render.face_warnings(photo((1600, 1200), move="push-in", focus=(0.70, 0.34)),
                                                     height=render.MAG_HEIGHT))
     finally:
         faces.find = real

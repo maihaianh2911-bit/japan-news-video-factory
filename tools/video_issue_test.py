@@ -1059,10 +1059,69 @@ def main():
         and all(k01_frame_duel.getpixel((960, y)) == k01_bg_only.getpixel((960, y)) for y in range(200, 1450, 60))
         and all(k01_frame_duel.getpixel((400, 1520)) == k01_bg_only.getpixel((400, 1520)) for y in range(1))
     )
+    # Verify Channel 1 restored classic "magazine" Safe-Zone + unbanned 「quote」 hooks + 0% Sengoku/AI on >= 2026-12-28
+    from news import render as render_mod, sources as sources_mod
+    render_mod.use_style("magazine")
+    render_mod.FX.update({"text": True, "motion": True})
+    k01_mag_story = {
+        "style": "magazine", "date": "2026-12-28", "stage": "script",
+        "title": "「恩は95年経っても忘れない」明治天皇が救ったトルコ軍艦とテヘラン救出機",
+        "kicker": "皇室の物語", "voice": 2.4,
+        "pace": {"speed": 1.22, "line_pause": 0.22, "scene_pause": 0.32},
+        "fx": {"motion": True, "depth": True, "text": True, "face": True, "enhance": True},
+        "searches": ["music:file:stories/media/music/owner-flute-1-long.mp3", "wiki:明治天皇", "wiki:エルトゥールル号遭難事件"],
+        "music": {"pick": "1-1", "volume": 0.42},
+        "scenes": [{
+            "era": "明治23年（1890年）",
+            "headline": "和歌山沖で座礁した\nオスマン帝国の軍艦",
+            "lines": [
+                {"text": "「恩は95年経っても忘れない」——戦火の空へ飛んだ救出機がありました。", "quote": True},
+                "1890年9月、和歌山の海で500名を超える命が失われました。",
+            ],
+        }],
+    }
+    mag_rel = sources_mod.Release("題", "2026-12-28", "記録", "", (), kicker="皇室の物語")
+    mag_beat = custom.Beat("記録", "和歌山沖で座礁した\nオスマン帝国の軍艦", ("1890年9月、和歌山の海で嵐が吹き荒れました。",), "photo", era="明治23年（1890年）")
+    mag_base, mag_layer, mag_parts = render_mod.magazine_layout(mag_beat, mag_rel, True, False)
+    mag_canvas = mag_base.convert("RGBA")
+    mag_canvas.alpha_composite(mag_layer)
+    for _, pic, xy, _ in mag_parts:
+        mag_canvas.paste(pic, xy, pic)
+    mag_rgb = mag_canvas.convert("RGB")
+    render_mod.draw_captions(mag_rgb, "1890年9月、和歌山の海で\n500名を超える命が失われました。", age=1.0, span=2.5)
+    mag_quote_rgb = mag_base.convert("RGB")
+    render_mod.draw_quote(mag_quote_rgb, "「恩は95年経っても忘れない」——戦火の空へ飛んだ救出機がありました。", age=2.0, hook=True)
+    mag_bg_px = mag_base.getpixel((1040, 1890))
+    k01_mag_safe_ok = (
+        render_mod.MAG_HEIGHT == 1000
+        # Top y < 180 clear of red kicker seal
+        and all(mag_rgb.getpixel((80, y)) == mag_base.getpixel((80, y)) for y in range(20, 178, 24))
+        # Red kicker seal sits cleanly inside y = 190..248
+        and any(mag_rgb.getpixel((80, y)) != mag_base.getpixel((80, y)) for y in range(195, 242, 8))
+        # Right button rail x = 930..1075 untouched below photo divider y = 1015..1900
+        and all(mag_rgb.getpixel((x, y)) == mag_bg_px for x in range(930, 1075, 24) for y in range(1020, 1880, 40))
+        and all(mag_quote_rgb.getpixel((x, y)) == mag_bg_px for x in range(930, 1075, 24) for y in range(1020, 1880, 40))
+        # Bottom TikTok @username/caption zone y = 1480..1910 completely clean white paper
+        and all(mag_rgb.getpixel((x, y)) == mag_bg_px for x in range(60, 910, 40) for y in range(1480, 1910, 36))
+        and all(mag_quote_rgb.getpixel((x, y)) == mag_bg_px for x in range(60, 910, 40) for y in range(1480, 1910, 36))
+    )
+    render_mod.use_style("news")
+
     checks.append((
-        stops(story("x", style="magazine", kicker="皇室の物語"), 1, name="2026-12-28-x")
+        not stops(story("x", style="magazine", kicker="皇室の物語"), 1, name="2026-12-28-x")
         and not stops(story("x", style="koshitsu", kicker="皇室の物語"), 1, name="2026-12-28-x")
+        and stops(story("x", style="story", kicker="皇室の物語"), 1, name="2026-12-28-x")
         and stops(story("x", style="koshitsu", kicker="皇室の物語"), 6, name="2026-12-28-x")
+        and not custom.validate(dict(k01_mag_story), name="2026-12-28-kenh01-ertugrul")
+        and not custom.k1_safety_problems(dict(k01_mag_story), extra_text=k01_valid_cap)
+        and any("Sengoku" in p for p in custom.k1_safety_problems({**k01_mag_story, "title": "織田信長と本能寺の変"}))
+        and any("AI storyboard" in p for p in custom.k1_safety_problems({
+            **k01_mag_story, "searches": [*k01_mag_story["searches"], "file:stories/media/x/ai_shot.jpg"],
+        }))
+        and any("reflection question" in p for p in custom.k1_safety_problems(
+            dict(k01_mag_story),
+            extra_text="明治天皇の決断\n歴史の記録です。\n#皇室 #天皇 #歴史 #日本",
+        ))
         and not custom.validate(dict(k01_v2_story), name="2026-12-28-kenh01-suzuki")
         and not custom.koshitsu_problems(dict(k01_v2_story), extra_caption=k01_valid_cap)
         and any("Sengoku" in p for p in custom.koshitsu_problems({**k01_v2_story, "title": "織田信長と本能寺の変"}))
@@ -1094,8 +1153,9 @@ def main():
             "scenes": [*k01_base_scenes[:1], {**k01_base_scenes[1], "lines": ["1945年4月、小磯内閣が総辞職した緊迫の夜でした。", "重臣たちが何時間も議論を重ねましたが、誰もこの難局で総理を引き受けようとはしませんでした。"]}, *k01_base_scenes[2:]],
         }))
         and k01_mod.split_koshitsu_sub_chunks("それでは、前と話が違うではないか。") == ["それでは、前と話が違うではないか。"]
-        and k01_safe_ok,
-        "Channel 1 Navy-Gold Archival Infographic v2.0 locks koshitsu style from 2026-12-28, Safe-Zone bounds, <=50-char ceiling, 0% Sengoku/AI, and anti-CLT",
+        and k01_safe_ok
+        and k01_mag_safe_ok,
+        "Channel 1 restores classic magazine Safe-Zone (y=190..1464, x<=912) + unbanned 「quote」 hooks while keeping koshitsu v2.0 engine & 0% Sengoku/AI gates green",
     ))
 
     failed = [what for passed, what in checks if not passed]

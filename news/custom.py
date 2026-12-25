@@ -15,7 +15,7 @@ from PIL import Image, ImageOps
 from .captions import caption_path, check as check_caption
 from .clips import Clip
 from .edits import cut_problems, move_problems
-from .koshitsu import koshitsu_problems
+from .koshitsu import SENGOKU_BANNED_TERMS, koshitsu_problems
 from .sources import Release
 from .story import Beat
 from .visuals import Footage, Photo
@@ -1782,8 +1782,10 @@ def k1_safety_problems(data, extra_text=""):
         return []
     problems = []
     v3_k1 = isinstance(data.get("date"), str) and data["date"] >= CINEMA_V3_FROM and not data.get("trial")
-    v2_koshitsu = isinstance(data.get("date"), str) and data["date"] >= "2026-12-28" and not data.get("trial")
-    allowed_k1_styles = ("koshitsu",) if v2_koshitsu else (("magazine", "story", "koshitsu") if v3_k1 else ("magazine", "koshitsu"))
+    v2_k1 = isinstance(data.get("date"), str) and data["date"] >= "2026-12-28" and not data.get("trial")
+    # Classic weekly-magazine style ("magazine", Safe-Zone upgraded) is Channel 1's proven flagship frame (10K-172.7K views);
+    # "koshitsu" remains accepted for backward compatibility and dedicated engine tests.
+    allowed_k1_styles = ("magazine", "koshitsu") if v2_k1 else (("magazine", "story", "koshitsu") if v3_k1 else ("magazine", "koshitsu"))
     if data.get("style", "news") not in allowed_k1_styles:
         problems.append(f'Channel 1 ({data.get("kicker")}) requires "style" in {allowed_k1_styles!r}, got {data.get("style")!r}')
     fx = data.get("fx") if isinstance(data.get("fx"), dict) else {}
@@ -1809,20 +1811,15 @@ def k1_safety_problems(data, extra_text=""):
         for word in K1_TABOO:
             if word in text:
                 problems.append(f"{where}: contains Channel 1 banned strike-risk term {word!r} (replace with NHK-safe phrasing)")
+        if v2_k1:
+            for sg in SENGOKU_BANNED_TERMS:
+                if sg in text:
+                    problems.append(f"{where}: Channel 1 strictly bans Sengoku/ancient topic {sg!r} (100% Meiji–Reiwa Imperial & modern history only)")
     if isinstance(data.get("date"), str) and data["date"] >= "2026-12-22" and not data.get("trial"):
-        title_txt = (data.get("title") or "").strip()
-        if title_txt.startswith(("「", "『")):
-            problems.append('title: Channel 1 bans opening the title with quotation brackets 「…」/『…』 (lead directly with the Imperial figure & high-stakes conflict)')
-        if "——" in title_txt or "――" in title_txt:
-            problems.append('title: Channel 1 bans em-dash "——"/"――" in the title')
+        # Note: Opening 「quote」 hooks are explicitly UNBANNED on Channel 1 ("magazine") — top hits (172.7K, 134.9K, 110.4K, 24.7K)
+        # open at 0.0s with an iconic spoken/recorded 「quote」 hook ("quote": true).
         scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
         if scenes:
-            first_lines = scenes[0].get("lines") or []
-            if first_lines and data.get("style") != "koshitsu":
-                l0 = first_lines[0]
-                l0_txt = (l0 if isinstance(l0, str) else (l0.get("text") or "")).strip()
-                if l0_txt.startswith(("「", "『")) or "——" in l0_txt or "――" in l0_txt:
-                    problems.append('scene 1, line 1: Channel 1 bans opening sentence 1 with 「dialogue」 or "——" (open with a natural <=52-char narrative hook naming the Imperial figure and opposing pressure)')
             last_lines = scenes[-1].get("lines") or []
             if last_lines:
                 ln_last = last_lines[-1]
@@ -1831,15 +1828,37 @@ def k1_safety_problems(data, extra_text=""):
                     if cliche in last_txt:
                         problems.append(f'final line: Channel 1 bans abstract AI praise ending {cliche!r} (end on a concrete historical photograph, date, or aftermath fact)')
         pace = data.get("pace") if isinstance(data.get("pace"), dict) else {}
-        speed = float(pace.get("speed", 1.19))
-        if not (1.12 <= speed <= 1.23):
-            problems.append(f'Channel 1 ("magazine") requires dignified narrator "pace.speed" in 1.12–1.23 (got {speed:g})')
+        speed = float(pace.get("speed", 1.20))
+        if not (1.12 <= speed <= 1.26):
+            problems.append(f'Channel 1 ("magazine") requires dignified narrator "pace.speed" in 1.12–1.26 (got {speed:g})')
         searches = data.get("searches") or []
         music = data.get("music")
         if isinstance(music, dict) and isinstance(music.get("pick"), str):
             m = PICK.match(music["pick"])
             if m and int(m[1]) <= len(searches) and "fluffing-a-duck" in searches[int(m[1]) - 1].lower():
-                problems.append('Channel 1 ("magazine") bans comedic BGM fluffing-a-duck.mp3 on Imperial stories (use owner-flute-1-long.mp3)')
+                problems.append('Channel 1 ("magazine") bans comedic BGM fluffing-a-duck.mp3 on Imperial stories (use owner-flute-1-long.mp3 or classical piano)')
+        if v2_k1:
+            for idx, raw_q in enumerate(searches, 1):
+                if not isinstance(raw_q, str):
+                    continue
+                q = raw_q.strip()
+                if q.startswith("file:"):
+                    rel = q[5:].strip()
+                    if (not rel.startswith("stories/media/library/")
+                            and not rel.startswith("stories/media/music/")
+                            and not source_cut(q)
+                            and "/v-" not in rel):
+                        problems.append(
+                            f"search {idx}: Channel 1 requires 100% authentic archival photos/footage (wiki:/jps:/video:/library/) "
+                            f"and strictly bans custom AI storyboard images ({q!r})"
+                        )
+            if extra_text.strip():
+                body_lines = [
+                    ln.strip() for ln in extra_text.splitlines()
+                    if ln.strip() and not ln.strip().startswith("#") and not ln.strip().startswith("画像出典")
+                ]
+                if not any(("？" in ln or "?" in ln) for ln in body_lines):
+                    problems.append("caption: Channel 1 caption must include a polite reflection question (？) for 50–75+ Japanese viewers")
     return problems
 
 
