@@ -25,7 +25,7 @@ import re
 import subprocess
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
+from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
 
 from . import skia_text
 
@@ -395,6 +395,72 @@ def _cached_hook_poster_rgba(lead_rows: tuple[str, ...], box_rows: tuple[str, ..
     return canvas, top_y, total_h
 
 
+def _extract_top_banner(beats, release, lead_rows: tuple[str, ...], box_rows: tuple[str, ...]) -> tuple[str, str]:
+    """Extract concise 2-tier persistent top banner (`top_lead`, `top_box`) modeled 1:1 on @burugori_official (551K views)."""
+    extra = getattr(release, "extra", None) or {}
+    raw_ura = extra.get("scene_uras") or []
+    u0 = raw_ura[0] if raw_ura and isinstance(raw_ura[0], dict) else {}
+    t_lead = " ".join((u0.get("top_lead") or "").splitlines()).strip()
+    t_box = " ".join((u0.get("top_box") or "").splitlines()).strip()
+    if t_lead and t_box:
+        return t_lead, t_box
+    lead_flat = "".join(lead_rows).strip().rstrip("、")
+    box_flat = "".join(box_rows).strip()
+    return (t_lead or lead_flat or "裏マネー学"), (t_box or box_flat)
+
+
+@lru_cache(maxsize=16)
+def _cached_ura_top_banner(top_lead: str, top_box: str) -> Image.Image:
+    """Pre-render @burugori_official-style 2-Tier Red-over-Obsidian Top Topic Banner inside y = 188..312, x = 86..902 (< 915)."""
+    sp_top = _fit_line_sprite(top_lead, 31, 22, 744, "#FFFFFF", 5.2)
+    sp_bot = _fit_line_sprite(top_box, 38, 25, 768, "#FFD83B", 6.2)
+    ban_w = int(clamp(max(sp_top.width, sp_bot.width) + 44, 520, 816))  # HOOK_CX=494 -> x in [86..902] < 915!
+    top_h, bot_h = 50, 68
+    ban_h = top_h + bot_h
+    bx = int(round(HOOK_CX - ban_w * 0.5))
+    by = 196
+
+    layer = Image.new("RGBA", (W, by + ban_h + 18), (0, 0, 0, 0))
+    sh = Image.new("RGBA", layer.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh, "RGBA").rounded_rectangle((bx + 2, by + 6, bx + ban_w + 2, by + ban_h + 6), radius=16, fill=(0, 0, 0, 178))
+    layer = Image.alpha_composite(layer, sh.filter(ImageFilter.GaussianBlur(6)))
+
+    box_im = Image.new("RGBA", (ban_w, ban_h), (0, 0, 0, 0))
+    bd = ImageDraw.Draw(box_im, "RGBA")
+    # Bottom obsidian rounded base + Top crimson header strip
+    bd.rounded_rectangle((0, 0, ban_w - 1, ban_h - 1), radius=16, fill=(9, 11, 18, 236))
+    top_strip = Image.new("RGBA", (ban_w, top_h), (174, 14, 36, 248))
+    t_mask = Image.new("L", (ban_w, ban_h), 0)
+    ImageDraw.Draw(t_mask).rounded_rectangle((0, 0, ban_w - 1, ban_h - 1), radius=16, fill=255)
+    top_cropped = Image.new("RGBA", (ban_w, ban_h), (0, 0, 0, 0))
+    top_cropped.paste(top_strip, (0, 0))
+    box_im.paste(top_cropped, (0, 0), ImageChops.darker(t_mask, top_cropped.getchannel("A")) if hasattr(ImageChops, "darker") else t_mask)
+    bd = ImageDraw.Draw(box_im, "RGBA")
+    bd.line((2, top_h, ban_w - 3, top_h), fill=(255, 216, 59, 175), width=2)
+    bd.rounded_rectangle((1, 1, ban_w - 2, ban_h - 2), radius=15, outline=(234, 74, 94, 196), width=2)
+    layer.alpha_composite(box_im, (bx, by))
+
+    tx0 = int(round(HOOK_CX - sp_top.width * 0.5))
+    ty0 = by + (top_h - sp_top.height) // 2 - 2
+    tx1 = int(round(HOOK_CX - sp_bot.width * 0.5))
+    ty1 = by + top_h + (bot_h - sp_bot.height) // 2 - 2
+    layer.alpha_composite(sp_top, (tx0, max(0, ty0)))
+    layer.alpha_composite(sp_bot, (tx1, max(0, ty1)))
+    return layer
+
+
+def _paint_ura_top_banner(frame_rgb: Image.Image, top_lead: str, top_box: str) -> Image.Image:
+    """Pin persistent 2-Tier Red/Black Topic Banner at y = 188..306 throughout body panels (t > hook_end)."""
+    if not top_box:
+        return frame_rgb
+    ban = _cached_ura_top_banner(top_lead, top_box)
+    h = ban.height
+    patch = Image.alpha_composite(frame_rgb.crop((0, 0, W, h)).convert("RGBA"), ban)
+    out = frame_rgb.copy()
+    out.paste(patch.convert("RGB"), (0, 0))
+    return out
+
+
 def _paint_ura_hook_poster(
     frame_rgb: Image.Image,
     lead_rows: tuple[str, ...],
@@ -717,6 +783,7 @@ def encode_ura(beats, release, photos, demo, intervals, captions, wav, out):
         raise RuntimeError("ura frame requires at least 1 illustration panel")
 
     lead_rows, box_rows, tag_text = _extract_hook_poster(beats, release)
+    top_lead, top_box = _extract_top_banner(beats, release, lead_rows, box_rows)
 
     # Save cover.jpg from Shot 0 with complete 2-Tier Yellow + Deep Crimson Hook Poster (zero truncated sentences)
     sh0 = shots[0]
@@ -783,8 +850,10 @@ def encode_ura(beats, release, photos, demo, intervals, captions, wav, out):
 
                 if in_hook:
                     frame = _paint_ura_hook_poster(frame, lead_rows, box_rows, tag_text, pop_u=clamp(moment / 0.14))
-                elif cap_txt:
-                    frame = _paint_ura_subtitle(frame, _wrap_ura_rows(cap_txt), mode, share)
+                else:
+                    frame = _paint_ura_top_banner(frame, top_lead, top_box)
+                    if cap_txt:
+                        frame = _paint_ura_subtitle(frame, _wrap_ura_rows(cap_txt), mode, share)
 
                 process.stdin.write(frame.tobytes())
                 frame_index += 1
@@ -804,6 +873,7 @@ def stills_ura(beats, release, photos, out):
     fake_intervals = [(i * 12.0, (i + 1) * 12.0) for i in range(len(beats))]
     shots, _, _ = _build_ura_timeline(beats, release, photos, fake_intervals, [])
     lead_rows, box_rows, tag_text = _extract_hook_poster(beats, release)
+    top_lead, top_box = _extract_top_banner(beats, release, lead_rows, box_rows)
 
     extra = getattr(release, "extra", None) or {}
     raw_ura = extra.get("scene_uras") or [None] * len(beats)
@@ -836,7 +906,8 @@ def stills_ura(beats, release, photos, out):
         if idx == 0:
             frame = _paint_ura_hook_poster(bg, lead_rows, box_rows, tag_text, pop_u=1.0)
         else:
-            frame = _paint_ura_subtitle(bg, _wrap_ura_rows(txt), mode, 1.0)
+            bg_ban = _paint_ura_top_banner(bg, top_lead, top_box)
+            frame = _paint_ura_subtitle(bg_ban, _wrap_ura_rows(txt), mode, 1.0)
         frame.save(out / f"shot-{idx + 1:02}.jpg", quality=88)
         tiles.append(frame.resize((405, 720), Image.Resampling.BICUBIC))
 

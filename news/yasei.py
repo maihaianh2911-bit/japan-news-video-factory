@@ -28,12 +28,14 @@ except ImportError:
     np = None
 
 W, H, FPS = 1080, 1920, 30
-WIN_W, WIN_H = 1080, 928
-WIN_TOP = 384
-WIN_BOT = WIN_TOP + WIN_H  # 1312
+WIN_W, WIN_H = 1080, 880
+WIN_TOP = 382
+WIN_BOT = WIN_TOP + WIN_H  # 1262
 
-TOP_TEXT_Y = 278
-BOT_TEXT_Y = 1404
+YASEI_SAFE_CX = 486.0
+YASEI_MAX_W = 780
+TOP_TEXT_Y = 280
+BOT_TEXT_Y = 1364
 
 ROUNDED_FONT_PATH = Path(__file__).resolve().parent.parent / "fonts" / "MPLUSRounded1c-ExtraBold.ttf"
 MOVES = ("push", "pan_right", "pull", "pan_left", "push", "pan_up", "pan_down", "pull")
@@ -159,27 +161,29 @@ def _colorize_segments(row: str, base_colour: str, accent: bool) -> list[tuple[s
 
 
 @lru_cache(maxsize=512)
-def _text_block(rows: tuple[str, ...], colour: str, accent: bool = False, safe_right: bool = False) -> Image.Image:
-    """Pre-render a big, centered 1- or 2-row MPLUSRounded1c-ExtraBold TV-Variety caption block (`cx = 540`)."""
+def _text_block(rows: tuple[str, ...], colour: str, accent: bool = False, safe_right: bool = True) -> Image.Image:
+    """Pre-render a big Safe-Zone 1- or 2-row MPLUSRounded1c-ExtraBold TV-Variety caption block (`cx = 486`, `x < 896`)."""
     max_len = max((len(r) for r in rows), default=1)
-    size = 72 if max_len <= 9 else (68 if max_len <= 11 else (62 if max_len <= 13 else 58))
-    max_w = 752 if safe_right else 920
+    size = 68 if max_len <= 9 else (64 if max_len <= 11 else (58 if max_len <= 13 else 54))
+    if len(rows) >= 2:
+        size = min(size, 62)
+    max_w = YASEI_MAX_W
     font = font_rounded(size)
-    while size > 46 and any(font.getlength(r) > max_w for r in rows):
+    while size > 36 and any(font.getlength(r) > max_w for r in rows):
         size -= 2
         font = font_rounded(size)
 
-    line_step = size + 16
-    block_h = line_step * len(rows) + 36
+    line_step = size + 14
+    block_h = line_step * len(rows) + 32
     ink = Image.new("RGBA", (W, block_h), (0, 0, 0, 0))
     draw = ImageDraw.Draw(ink)
-    y0 = 18 + size // 2
+    y0 = 16 + size // 2
     for idx, row in enumerate(rows):
         cy = y0 + idx * line_step
         segs = _colorize_segments(row, colour, accent)
         total_w = sum(font.getlength(txt) for txt, _ in segs)
-        cx_mid = W / 2.0
-        x_cur = max(48.0, cx_mid - total_w / 2.0)
+        cx_mid = YASEI_SAFE_CX
+        x_cur = max(44.0, min(884.0 - total_w, cx_mid - total_w / 2.0))
         # Pass 1: thick black outer stroke across full row so adjacent segments join seamlessly
         for txt, _ in segs:
             w_seg = font.getlength(txt)
@@ -187,7 +191,7 @@ def _text_block(rows: tuple[str, ...], colour: str, accent: bool = False, safe_r
                       stroke_width=6, stroke_fill="#000000")
             x_cur += w_seg
         # Pass 2: crisp coloured fill on top
-        x_cur = max(48.0, cx_mid - total_w / 2.0)
+        x_cur = max(44.0, min(884.0 - total_w, cx_mid - total_w / 2.0))
         for txt, seg_col in segs:
             w_seg = font.getlength(txt)
             draw.text((x_cur, cy), txt, font=font, fill=seg_col, anchor="lm",
@@ -205,13 +209,13 @@ def _text_block(rows: tuple[str, ...], colour: str, accent: bool = False, safe_r
 
 
 def _pop_scale(age: float) -> float:
-    """Snappy 0.12s TV-Variety pop-in bounce for Kansai yellow tsukkomi punchlines."""
+    """Snappy 0.12s TV-Variety pop-in bounce for Kansai yellow tsukkomi punchlines (capped at 1.035x for Safe-Zone)."""
     if age < 0.0:
         return 1.0
     if age < 0.075:
-        return lerp(0.86, 1.05, ease(age / 0.075))
+        return lerp(0.88, 1.035, ease(age / 0.075))
     if age < 0.13:
-        return lerp(1.05, 1.00, ease((age - 0.075) / 0.055))
+        return lerp(1.035, 1.00, ease((age - 0.075) / 0.055))
     return 1.0
 
 
@@ -220,8 +224,9 @@ def _paint_yasei_texts(base_rgb: Image.Image, top_text: str, yellow_text: str, y
     if top_text:
         t_rows = _wrap_two_rows(top_text)
         if t_rows:
-            t_blk = _text_block(t_rows, "#ffffff", accent=True)
-            out.paste(t_blk, (0, TOP_TEXT_Y - t_blk.height // 2), t_blk)
+            t_blk = _text_block(t_rows, "#ffffff", accent=True, safe_right=True)
+            ty = max(184, min(WIN_TOP - 6 - t_blk.height, TOP_TEXT_Y - t_blk.height // 2))
+            out.paste(t_blk, (0, ty), t_blk)
     if yellow_text:
         y_rows = _wrap_two_rows(yellow_text)
         if y_rows:
@@ -230,9 +235,12 @@ def _paint_yasei_texts(base_rgb: Image.Image, top_text: str, yellow_text: str, y
             if abs(sc - 1.0) > 0.004:
                 nw, nh = max(1, round(y_blk.width * sc)), max(1, round(y_blk.height * sc))
                 scaled = y_blk.resize((nw, nh), Image.Resampling.BICUBIC)
-                out.paste(scaled, ((W - nw) // 2, BOT_TEXT_Y - nh // 2), scaled)
+                ox = round(YASEI_SAFE_CX * (1.0 - sc))
+                by = max(WIN_BOT + 6, min(1466 - nh, BOT_TEXT_Y - nh // 2))
+                out.paste(scaled, (ox, by), scaled)
             else:
-                out.paste(y_blk, (0, BOT_TEXT_Y - y_blk.height // 2), y_blk)
+                by = max(WIN_BOT + 6, min(1464 - y_blk.height, BOT_TEXT_Y - y_blk.height // 2))
+                out.paste(y_blk, (0, by), y_blk)
     return out
 
 

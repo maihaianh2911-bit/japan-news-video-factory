@@ -833,14 +833,17 @@ def jintai_zu(spec):
         page = base.copy()
         layer = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0))
         d = ImageDraw.Draw(layer)
-        # Subtle clinical biometric grid lines inside y = 478..1172
-        px0, py0, px1, py1 = 54 * S, 478 * S, (W - 54) * S, 1172 * S
+        # Safe-Zone locked clinical biometric grid panel inside x = 44..888 (< 920 right-rail), y = 478..1172
+        px0, py0, px1, py1 = 44 * S, 478 * S, 888 * S, 1172 * S
+        cx_zu = (px0 + px1) // 2
+        ix0, ix1 = 68 * S, 864 * S
+        tx_l, tx_r = 88 * S, 844 * S
         d.rounded_rectangle((px0, py0, px1, py1), 22 * S, fill=(9, 25, 32, 242), outline=(79, 240, 200, 215), width=3 * S)
-        for gx in range(px0 + 96 * S, px1, 96 * S):
+        for gx in range(px0 + 88 * S, px1, 88 * S):
             d.line((gx, py0 + 70 * S, gx, py1 - 14 * S), fill=(79, 240, 200, 22), width=2)
-        d.rounded_rectangle((84 * S, 496 * S, (W - 84) * S, 560 * S), 10 * S, fill=(15, 118, 110, 248))
-        h_sz = next((sz for sz in range(42, 26, -2) if gothic(sz * S).getlength(heading) <= 860 * S), 26)
-        d.text(((W // 2) * S, 528 * S), heading, font=gothic(h_sz * S), fill=(236, 254, 255, 255), anchor="mm")
+        d.rounded_rectangle((ix0, 496 * S, ix1, 560 * S), 10 * S, fill=(15, 118, 110, 248))
+        h_sz = next((sz for sz in range(40, 24, -2) if gothic(sz * S).getlength(heading) <= 756 * S), 24)
+        d.text((cx_zu, 528 * S), heading, font=gothic(h_sz * S), fill=(236, 254, 255, 255), anchor="mm")
 
         count = max(1, min(4, len(rows)))
         top_y = 582
@@ -855,32 +858,32 @@ def jintai_zu(spec):
             accent = bool(row.get("accent"))
             c_fill = (38, 16, 24, round(232 * appear)) if accent else (14, 36, 44, round(224 * appear))
             c_out = (255, 56, 92, round(225 * appear)) if accent else (79, 240, 200, round(185 * appear))
-            d.rounded_rectangle((84 * S, cy0, (W - 84) * S, cy1), 14 * S, fill=c_fill, outline=c_out, width=2 * S)
+            d.rounded_rectangle((ix0, cy0, ix1, cy1), 14 * S, fill=c_fill, outline=c_out, width=2 * S)
             lbl_txt = row.get("label", "")
             val_txt = row.get("value", "")
             mid_y = (cy0 + cy1) // 2 - (12 * S if "share" in row else 0)
-            lsz = next((sz for sz in range(38, 26, -2) if gothic(sz * S).getlength(lbl_txt) <= 450 * S), 26)
-            d.text((108 * S, mid_y), lbl_txt, font=gothic(lsz * S),
+            lsz = next((sz for sz in range(36, 23, -2) if gothic(sz * S).getlength(lbl_txt) <= 410 * S), 23)
+            d.text((tx_l, mid_y), lbl_txt, font=gothic(lsz * S),
                    fill=(236, 254, 255, round(255 * appear)), anchor="lm", stroke_width=3 * S, stroke_fill=(4, 10, 14, round(245 * appear)))
-            vsz = next((sz for sz in range(42, 26, -2) if gothic(sz * S).getlength(val_txt) <= 390 * S), 26)
+            vsz = next((sz for sz in range(40, 24, -2) if gothic(sz * S).getlength(val_txt) <= 330 * S), 24)
             vcol = (255, 102, 128) if accent else (79, 240, 200)
-            d.text(((W - 108) * S, mid_y), val_txt, font=gothic(vsz * S),
+            d.text((tx_r, mid_y), val_txt, font=gothic(vsz * S),
                    fill=(*vcol, round(255 * appear)), anchor="rm", stroke_width=4 * S, stroke_fill=(4, 10, 14, round(245 * appear)))
             if "share" in row:
                 bar_y = cy1 - 22 * S
-                bar_w = (W - 216) * S
-                d.rounded_rectangle((108 * S, bar_y - 6 * S, 108 * S + bar_w, bar_y + 6 * S), 6 * S,
+                bar_w = tx_r - tx_l
+                d.rounded_rectangle((tx_l, bar_y - 6 * S, tx_l + bar_w, bar_y + 6 * S), 6 * S,
                                     fill=(6, 15, 20, round(215 * appear)))
                 fill_w = max(14 * S, round(bar_w * clamp(float(row["share"])) * appear))
                 bcol = (255, 56, 92) if accent else (45, 212, 191)
-                d.rounded_rectangle((108 * S, bar_y - 6 * S, 108 * S + fill_w, bar_y + 6 * S), 6 * S,
+                d.rounded_rectangle((tx_l, bar_y - 6 * S, tx_l + fill_w, bar_y + 6 * S), 6 * S,
                                     fill=(*bcol, round(248 * appear)))
 
         if foot_note:
             f_ap = ease((moment - 0.55) / 0.4)
             if f_ap > 0:
-                fsz = next((sz for sz in range(30, 22, -1) if gothic(sz * S).getlength(foot_note) <= 880 * S), 22)
-                d.text(((W // 2) * S, 1134 * S), foot_note, font=gothic(fsz * S),
+                fsz = next((sz for sz in range(28, 20, -1) if gothic(sz * S).getlength(foot_note) <= 780 * S), 20)
+                d.text((cx_zu, 1134 * S), foot_note, font=gothic(fsz * S),
                        fill=(153, 246, 228, round(245 * f_ap)), anchor="mm")
 
         smooth = layer.resize((W, H), Image.Resampling.LANCZOS)

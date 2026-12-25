@@ -842,15 +842,45 @@ def main():
             }],
         })
     )
+    ura_v2_lines = [
+        {"text": "現金払いとカード払いの本当の違いを知っているだろうか？", "say": "げんきんばらいとカードばらいのほんとうのちがいをしっているだろうか？"},
+        {"text": "私たちの財布から消えているのは商品の代金だけではない。", "say": "わたしたちのさいふからきえているのはしょうひんのだいきんだけではない。"},
+        {"text": "カードが1回かざされるたび見えない3%が静かに抜かれていく。", "say": "カードがいっかいかざされるたびみえないさんパーセントがしずかにぬかれていく。"},
+        {"text": "例えば1万円札が街の店を30回まわっても1万円のままだ。", "say": "たとえばいちまんえんさつがまちのみせをさんじゅっかいまわってもいちまんえんのままだ。"},
+        {"text": "だがカード決済で30回まわると約6000円が銀行へ消えていく。", "say": "だがカードけっさいでさんじゅっかいまわるとやくろくせんえんがぎんこうへきえていく。"},
+        {"text": "しかも店側は値札にその3%をあらかじめ上乗せするしかない。", "say": "しかもみせがわはねふだにそのさんパーセントをあらかじめうわのせするしかない。"},
+        {"text": "結果として現金で払う人まで高い値段を払わされているのだ。", "say": "けっかとしてげんきんではらうひとまでたかいねだんをはらわされているのだ。"},
+        {"text": "さらに怖いのはポイント還元の1%で得した錯覚に陥ることだ。", "say": "さらにこわいのはポイントかんげんのいちパーセントでとくしたさっかくにおちいることだ。"},
+        {"text": "痛みのない決済は財布のブレーキを壊し支出を2割も増やす。", "say": "いたみのないけっさいはさいふのブレーキをこわしししゅつをにわりもふやす。"},
+        {"text": "1%の餌を撒いて20%多く使わせる完璧な集金装置なのだ。", "say": "いちパーセントのえさをまいてにじゅっパーセントおおくつかわせるかんぺきなしゅうきんそうちなのだ。"},
+        {"text": "便利さの裏では必ず誰かが通行料を回収する仕組みが動いている。", "say": "べんりさのうらではかならずだれかがつうこうりょうをかいしゅうするしくみがうごいている。"},
+        {"text": "街の小さな商店が汗水流して稼いだお金まで自動的に上納されていく。", "say": "まちのちいさなしょうてんがあせみずたらしてかせいだおかねまでじどうてきにじょうのうされていく。"},
+        {"text": "たった1枚のプラスチックが世界中の買い物から税金のように富を抜く。", "say": "たったいちまいのプラスチックがせかいじゅうのかいものからぜいきんのようにとみをぬく。"},
+        {"text": "しかも一度この便利さに慣れた人間は二度と現金の生活には戻れない。", "say": "しかもいちどこのべんりさになれたにんげんはにどとげんきんのせいかつにはもどれない。"},
+        {"text": "大富豪たちが決済インフラの株を絶対に手放さない理由はここにある。", "say": "だいふごうたちがけっさいインフラのかぶをぜったいにてばなさないりゆうはここにある。"},
+        {"text": "あなたが毎日かざしているそのカードは誰を太らせるための道具か。", "say": "あなたがまいにちかざしているそのカードはだれをふとらせるためのどうぐか。"},
+        {"text": "素人は1%のポイントを追いかけ、プロは3%を抜く側に回るのだ。", "say": "しろうとはいちパーセントのポイントをおいかけ、プロはさんパーセントをぬくがわにまわるのだ。"},
+    ]
     ura_v2_valid = not custom.ura_problems({
-        "style": "ura", "date": "2026-12-28", "stage": "render",
-        "searches": [f"file:stories/media/x/p_{i}.jpg" for i in range(22)],
+        "style": "ura", "date": "2026-12-28", "stage": "render", "kicker": "裏マネー学",
+        "pace": {"speed": 1.22, "line_pause": 0.05, "scene_pause": 0.12},
+        "searches": ["music:file:stories/media/music/kagaku-scifi-tension.mp3", *[f"file:stories/media/x/p_{i}.jpg" for i in range(22)]],
+        "music": {"pick": "1-1", "volume": 0.24},
         "scenes": [{
-            "ura": {"hook_lead": "現金払いとカード払い、この2つの", "hook_box": "本当の違いを\n知っているだろうか？", "hook_tag": "【見えない3％の罠】"},
-            "photo": [{"pick": f"{i + 1}-1"} for i in range(22)],
-            "lines": ["現金払いとカード払いの本当の違いを知っているだろうか？", "カードが30回回るだけで1万円の富が消えていく。"],
+            "ura": {
+                "hook_lead": "現金払いとカード払い、この2つの",
+                "hook_box": "本当の違いを\n知っているだろうか？",
+                "hook_tag": "【見えない3％の罠】",
+                "top_lead": "現金払いとカード払い",
+                "top_box": "見えない3％の裏ルール",
+                "modes": ["red", "normal", "bw_red", *(["gold_box"] * 10)],
+            },
+            "photo": [{"pick": f"{i + 2}-1"} for i in range(22)],
+            "lines": ura_v2_lines,
         }],
     })
+    ura_ban_rgba = ura_mod._cached_ura_top_banner("なぜ金持ちの社長は", "1500万円のGクラスに乗るのか？")
+    ura_ban_box = ura_ban_rgba.getbbox() or (0, 0, 0, 0)
     test_bg = _PilImg.new("RGB", (1080, 1920), (10, 14, 24))
     spark_bg = ura_mod._apply_gold_particles(test_bg, 1.25)
     hook_frame = ura_mod._paint_ura_hook_poster(
@@ -883,8 +913,9 @@ def main():
         and hook_frame.tobytes() != spark_bg.tobytes()
         and sub_frame.size == (1080, 1920)
         and sub_pop_frame.size == (1080, 1920)
-        and sub_frame.tobytes() != spark_bg.tobytes(),
-        "Channel 5 Dark Money Cinema v2.0 locks 0.00s Yellow+Crimson Hook Poster, >=22 panels, 裏マネー学 seal, and lower-third Gothic cards",
+        and sub_frame.tobytes() != spark_bg.tobytes()
+        and ura_ban_box[1] >= 180 and ura_ban_box[2] < 920 and ura_ban_box[3] <= 335,
+        "Channel 5 Dark Money Cinema v2.5 locks 0.00s Hook Poster, Persistent 2-Tier Top Banner, >=22 panels, >=490c/>=620m, 裏マネー学 seal, and lower-third Gothic cards",
     ))
 
     # 24/12/2026 Channel 12 @kano_kotoba v2.0 lock (TOP 5 Poster Hook, inline multi-color Gothic y=1075, brisk pace, tension BGM, interactive caption)
@@ -1364,6 +1395,191 @@ def main():
         })
         and k02_safe_ok,
         "Channel 2 kagaku v3.0 locks 4-pillar seals, >=490c/>=620m 1-min floor, anti-PSA ending, real NASA video gate, comma-first chunks, and cx=486 Safe-Zone",
+    ))
+
+    # 26/12/2026 Batch 1 — Channel 3 ('jintai' v3.0) & Channel 4 ('yasei' v3.0) Viral + Safe-Zone + Anti-Leak Gates
+    import kiroku_zu as kz_mod
+    from news import yasei as yasei_mod
+    k03_v3_scenes = [
+        {
+            "label": "墜落睡眠の罠", "value": "3分で寝落ちする罠", "headline": "昼寝しても夜すぐ眠れるのは健康の証ではない",
+            "lines": [
+                {"text": "昼間にたっぷり寝たのに夜も3分で眠れる人は、寝つきが良いのではなく「脳の強制終了」です。", "say": "ひるまにたっぷりねたのに、よるもさんぷんでねむれるひとは、ねつきがよいのではなくのうのきょうせいしゅうりょうです。", "quote": True},
+                {"text": "実は健康な脳なら、布団に入ってから眠りにつくまで10分から20分ほどかかります。", "say": "じつはけんこうなのうなら、ふとんにはいってからねむりにつくまでじゅっぷんからにじゅっぷんほどかかります。"},
+            ],
+        },
+        {
+            "label": "脳のシャットダウン", "value": "睡眠ではなく「気絶」", "headline": "限界を超えた脳がブレーカーを落としている状態",
+            "jintai": {"circle": [0.52, 0.36, 0.18, 0.13], "tag": "入眠潜時 3分未満 // 脳の強制シャットダウン"},
+            "lines": [
+                {"text": "枕に頭をつけた瞬間に意識が落ちる現象は、睡眠医療の現場で「墜落睡眠」と呼ばれます。", "say": "まくらにあたまをつけたしゅんかんにいしきがおちるげんしょうは、すいみんいりょうのげんばでついらくすいみんとよばれます。"},
+                {"text": "心地よく眠っているのではなく、限界を迎えた脳がブレーカーを落として気絶している状態です。", "say": "ここちよくねむっているのではなく、げんかいをむかえたのうがブレーカーをおとしてきぜつしているじょうたいです。"},
+            ],
+        },
+        {
+            "label": "衝撃の男女差", "value": "女性20% vs 男性5%", "headline": "実は女性の5人に1人が隠れ過眠体質を抱えている",
+            "lines": [
+                {"text": "しかもこの体質には、驚くほど大きな「男女差」があることが分かっています。", "say": "しかもこのたいしつには、おどろくほどおおきなだんじょさがあることがわかっています。"},
+                {"text": "昼に3時間寝ても夜8時間眠れる割合は、男性の5%に対して女性は約20%にのぼります。", "say": "ひるにさんじかんねてもよるはちじかんねむれるわりあいは、だんせいのごパーセントにたいしてじょせいはやくにじゅっパーセントにのぼります。"},
+                {"text": "実に女性の5人に1人が、慢性的な脳のオーバーヒートを抱えたまま生活しているのです。", "say": "じつにじょせいのごにんにひとりが、まんせいてきなのうのオーバーヒートをかかえたまませいかつしているのです。"},
+            ],
+        },
+        {
+            "label": "なぜ女性に多いか", "value": "なぜ女性に4倍多い？", "headline": "ホルモン変動で深いノンレム睡眠が分断されやすい",
+            "lines": [
+                {"text": "理由は、女性ホルモンの激しい変動が脳の体温調節を狂わせ、深い睡眠を細かく分断するからです。", "say": "りゆうは、じょせいホルモンのはげしいへんどうがのうのたいおんちょうせつをくるわせ、ふかいすいみんをこまかくぶんだんするからです。"},
+                {"text": "その結果、何時間寝ても脳のゴミ掃除が終わらず、日中も強い眠気を引きずってしまいます。", "say": "そのけっか、なんじかんねてものうのゴミそうじがおわらず、にっちゅうもつよいねむけをひきずってしまいます。"},
+            ],
+        },
+        {
+            "label": "危険サイン3つ", "value": "危険サイン 3選", "headline": "休日の寝だめと電車での即寝落ちは赤信号",
+            "lines": [
+                {"text": "特に危険なサインは3つあります。第3位は、休日に平日より3時間以上長く寝てしまうこと。", "say": "とくにきけんなサインはみっつあります、だいさんいは、きゅうじつにへいじつよりさんじかんいじょうながくねてしまうこと。"},
+                {"text": "第2位は、電車やソファに座った途端に数分でカクンと意識が飛ぶこと。", "say": "だいにいは、でんしゃやソファにすわったとたんにすうふんでカクンといしきがとぶこと。"},
+                {"text": "そして第1位が、布団に入って「3分以内」に記憶がなくなるほど即座に寝落ちすることです。", "say": "そしてだいいちいが、ふとんにはいってさんぷんいないにきおくがなくなるほどそくざにねおちすることです。"},
+            ],
+        },
+        {
+            "label": "セルフチェック", "value": "今夜できる3分チェック", "headline": "寝つきの早さを自慢する人ほど睡眠負債が深刻",
+            "lines": [
+                {"text": "「自分はどこでも3秒で寝られる」と自慢している人ほど、実は脳が悲鳴を上げています。", "say": "じぶんはどこでもさんびょうでねられるとじまんしているひとほど、じつはのうがひめいをあげています。"},
+                {"text": "しかも生まれつきのロングスリーパー体質の場合、無理な早起きは逆効果になります。", "say": "しかもうまれつきのロングスリーパーたいしつのばあい、むりなはやおきはぎゃくこうかになります。"},
+                {"text": "あなた自身や大切なパートナーは、布団に入ってから何分で眠りについていますか？", "say": "あなたじしんやたいせつなパートナーは、ふとんにはいってからなんぷんでねむりについていますか？"},
+            ],
+        },
+    ]
+    k03_v3_story = {
+        "stage": "script", "issue": 931, "date": "2026-12-28",
+        "title": "昼間に3時間寝ても夜すぐ眠れる女性は要注意…脳が限界で落ちる「墜落睡眠」の正体",
+        "source": "日本睡眠学会データ", "style": "jintai", "kicker": "睡眠と男女の科学",
+        "pace": {"speed": 1.25, "line_pause": 0.04, "scene_pause": 0.10}, "voice": 2.4,
+        "fx": {"motion": True, "depth": True, "text": True, "enhance": True},
+        "searches": ["music:file:stories/media/music/kagaku-scifi-tension.mp3", "video:wiki:Electroencephalography"],
+        "music": {"pick": "1-1", "volume": 0.24},
+        "scenes": k03_v3_scenes,
+    }
+    render_mod.use_style("jintai")
+    render_mod.FX = {"text": True, "enhance": True}
+    render_mod.use_keywords(("墜落睡眠", "女性20%"))
+    k03_tag_im = render_mod.uchu_tag("睡眠と男女の科学")
+    k03_hud_im, k03_hud_xy = render_mod.uchu_label("女性20% vs 男性5%｜実は女性の5人に1人が隠れ過眠体質を抱えている")
+    k03_zu_im = kz_mod.jintai_zu({
+        "kind": "jintai", "heading": "「墜落睡眠」体質の男女差",
+        "rows": [{"label": "男性割合", "value": "約5％", "share": 0.18}, {"label": "女性割合", "value": "約20％", "share": 0.80, "accent": True}],
+    })(1.5).convert("RGB")
+    k03_zu_right_clean = (
+        all(max(k03_zu_im.getpixel((x, y))) < 32 for x in range(910, 1075, 16) for y in range(420, 1280, 40))
+        and any(max(k03_zu_im.getpixel((x, y))) > 140 for x in range(60, 880, 32) for y in range(440, 960, 24))
+    )
+    k03_meta_blocks = (
+        bool(custom.pick_metadata_problems(k03_v3_story, {"title": "File:Wellcome_collection_brain.jpg", "page": "https://commons.wikimedia.org"}, "2-1", 1))
+        and bool(custom.pick_metadata_problems(k03_v3_story, {"title": "File:Cat_sleeping_brain.jpg", "page": "https://commons.wikimedia.org"}, "2-1", 2))
+        and bool(custom.pick_metadata_problems(k03_v3_story, {"title": "File:Mola_mola2.jpg", "description": "OpenCage.info", "page": "https://commons.wikimedia.org"}, "2-1", 2))
+    )
+    checks.append((
+        all(tool.SEALS.get(s) == {3} for s in ("人体の衝撃科学", "脳と睡眠の謎", "体の不思議チェック", "睡眠と男女の科学"))
+        and not stops(story("x", style="jintai", kicker="睡眠と男女の科学"), 3, name="2026-12-28-x")
+        and stops(story("x", style="jintai", kicker="睡眠と男女の科学"), 2, name="2026-12-28-x")
+        and not custom.validate(dict(k03_v3_story), name="2026-12-28-kenh03-tsuiraku-suimin")
+        and any("soft preamble" in p for p in custom.jintai_problems({
+            **k03_v3_story,
+            "scenes": [{**k03_v3_scenes[0], "lines": [{"text": "夜中に目が覚めたことはありませんか？", "quote": True}, *k03_v3_scenes[0]["lines"][1:]]}, *k03_v3_scenes[1:]],
+        }))
+        and any("poetic AI essay" in p for p in custom.jintai_problems({
+            **k03_v3_story,
+            "scenes": [*k03_v3_scenes[:-1], {**k03_v3_scenes[-1], "lines": [*k03_v3_scenes[-1]["lines"][:-1], {"text": "それは太古の祖先の記憶なのです。", "say": "それはたいこのそせんのきおくなのです。"}]}],
+        }))
+        and (36 + k03_tag_im.width) < 920
+        and k03_hud_xy[1] >= 180 and (k03_hud_xy[0] + k03_hud_im.width) < 920
+        and k03_zu_right_clean
+        and k03_meta_blocks,
+        "Channel 3 jintai v3.0 locks 睡眠と男女の科学 seal, >=490c/>=620m floor, anti-soft-hook/anti-poetic gates, Wellcome/animal/OpenCage blocks, and cx=486 + jintai_zu Safe-Zone",
+    ))
+
+    k04_v3_scenes = [
+        {
+            "label": "深海の黒いカーテン",
+            "lines": [
+                {"text": "水深3000mを漂うこのクラゲ、全長10メートルと3階建て並みにデカいくせに、", "say": "すいしんさんぜんメートルをただようこのクラゲ、ぜんちょうじゅうメートルとさんかいだてなみにデカいくせに、"},
+                {"text": "実は科学者が120年間探しても約100回しか出会えてない幻の深海モンスターなんです。", "say": "じつはかがくしゃがひゃくにじゅうねんかんさがしてもやくひゃっかいしかであえてないまぼろしのしんかいモンスターなんです。"},
+                {"text": "見た目完全にラスボスの黒いマントやん！", "say": "みためかんぜんにラスボスのくろいマントやん！", "yellow": True},
+            ],
+        },
+        {
+            "label": "規格外のサイズ",
+            "lines": [
+                {"text": "名前は「スティギオメデューサ・ギガンテア」、直訳すると冥界の巨大メデューサです。", "say": "なまえはスティギオメデューサ・ギガンテア、ちょくやくするとめいかいのきょだいメデューサです。"},
+                {"text": "傘の直径だけで1メートルを超え、そこから4本の太い腕が10メートルも伸びています。", "say": "かさのちょっけいだけでいちメートルをこえ、そこからよんほんのふというでがじゅうメートルものびています。"},
+                {"text": "もはやクラゲやなくて3階建ての洗濯物やろ！", "say": "もはやクラゲやなくてさんかいだてのせんたくものやろ！", "yellow": True},
+            ],
+        },
+        {
+            "label": "毒針ゼロの捕食",
+            "lines": [
+                {"text": "しかも普通のクラゲと違って、コイツの腕にはチクッと刺す「毒針」が1本もありません。", "say": "しかもふつうのクラゲとちがって、コイツのうでにはチクッとさすどくばりがいっぽんもありません。"},
+                {"text": "その代わり、ベタベタに粘着する巨大なリボンで、通りかかった魚を布団みたいに包み込みます。", "say": "そのかわり、ベタベタにねんちゃくするきょだいなリボンで、とおりかかったさかなをふとんみたいにつつみこみます。"},
+                {"text": "毒で戦わずハグで窒息させるタイプ一番怖いわ！", "say": "どくでたたかわずハグでちっそくさせるタイプいちばんこわいわ！", "yellow": True},
+            ],
+        },
+        {
+            "label": "謎の相棒ウオ",
+            "lines": [
+                {"text": "あとさらに謎なんが、この巨大カーテンのすぐ横をずっと一緒に泳いでる小魚がおることです。", "say": "あとさらになぞなんが、このきょだいカーテンのすぐよこをずっといっしょにおよいでるこざかながおることです。"},
+                {"text": "何もない深海で天敵から隠れるため、この巨大クラゲを「動くタワマン」代わりに使っています。", "say": "なにもないしんかいでてんてきからかくれるため、このきょだいクラゲをうごくタワマンがわりにつかっています。"},
+                {"text": "家賃タダでボディーガード付きとか待遇良すぎやろ！", "say": "やちんタダでボディーガードつきとかたいぐうよすぎやろ！", "yellow": True},
+            ],
+        },
+        {
+            "label": "300気圧を生き抜く",
+            "lines": [
+                {"text": "さらに水深3000mは、指先に軽自動車が乗る「300気圧」の世界なんですが、", "say": "さらにすいしんさんぜんメートルは、ゆびさきにけいじどうしゃがのるさんびゃっきあつのせかいなんですが、"},
+                {"text": "骨ゼロで体の95%が水やから、逆にどれだけ押されても潰れへんのです。", "say": "ほねゼロでからだのきゅうじゅうごパーセントがみずやから、ぎゃくにどれだけおされてもつぶれへんのです。"},
+                {"text": "ほぼ水だけで深海制覇するとか物理バグっとるやろ！", "say": "ほぼみずだけでしんかいせいはするとかぶつりバグっとるやろ！", "yellow": True},
+            ],
+        },
+        {
+            "label": "口から出産",
+            "lines": [
+                {"text": "そして一番ヤバいのが増え方で、なんと卵を産まずにお母さんの体の中で子どもを育てます。", "say": "そしていちばんヤバいのがふえかたで、なんとたまごをうまずにおかあさんのからだのなかでこどもをそだてます。"},
+                {"text": "一人前に育った赤ちゃんクラゲが、最後はお母さんの「口」からポンポン飛び出してくるんです。", "say": "いちにんまえにそだったあかちゃんクラゲが、さいごはおかあさんのくちからポンポンとびだしてくるんです。"},
+                {"text": "クラゲのくせに出産システムまで謎すぎて情報量が渋滞しとるやろな！", "say": "クラゲのくせにしゅっさんシステムまでなぞすぎてじょうほうりょうがじゅうたいしとるやろな！", "yellow": True},
+            ],
+        },
+    ]
+    k04_v3_story = {
+        "stage": "script", "issue": 941, "date": "2026-12-28",
+        "title": "水深3000mを漂う全長10mの黒いカーテン…冥界の巨大クラゲの裏生態",
+        "source": "MBARI・NOAA 深海ROV記録", "style": "yasei", "kicker": "深海モンスター図鑑",
+        "pace": {"speed": 1.25, "line_pause": 0.04, "scene_pause": 0.08}, "voice": 2.4,
+        "fx": {"motion": True, "depth": True, "text": True, "enhance": True},
+        "searches": ["music:file:stories/media/music/fluffing-a-duck.mp3", *[f"video:noaa:jellyfish_{i}" for i in range(1, 10)]],
+        "music": {"pick": "1-1", "volume": 0.20},
+        "scenes": k04_v3_scenes,
+    }
+    k04_top_box = yasei_mod._paint_yasei_texts(
+        _PilImg.new("RGB", (1080, 1920), "#000000"), "マンボウは体重2トンと車並みにデカいくせに", "", yellow_age=1.0
+    ).getbbox() or (0, 0, 0, 0)
+    k04_yel_peak = yasei_mod._paint_yasei_texts(
+        _PilImg.new("RGB", (1080, 1920), "#000000"), "", "脳みそはクルミサイズしかないのでアシカに食われても気づかへん！", yellow_age=0.075
+    ).getbbox() or (0, 0, 0, 0)
+    render_mod.use_style("news")
+    checks.append((
+        all(tool.SEALS.get(s) == {4} for s in ("野生と深海の謎", "生き物の衝撃科学", "深海モンスター図鑑"))
+        and stops(story("x", style="yasei"), 4, name="2026-12-28-x")
+        and not stops(story("x", style="yasei", kicker="深海モンスター図鑑"), 4, name="2026-12-28-x")
+        and not custom.validate(dict(k04_v3_story), name="2026-12-28-kenh04-meikai-kurage")
+        and any("contrastive/tsukkomi setup" in p for p in custom.yasei_problems({
+            **k04_v3_story,
+            "scenes": [{**k04_v3_scenes[0], "lines": [{"text": "水深3000メートルを漂う全長10メートルのクラゲです。", "say": "すいしんさんぜんメートルをただようクラゲです。"}, *k04_v3_scenes[0]["lines"][1:]]}, *k04_v3_scenes[1:]],
+        }))
+        and any(">= 8 real" in p for p in custom.yasei_problems({
+            **k04_v3_story, "stage": "render",
+            "searches": ["music:file:stories/media/music/fluffing-a-duck.mp3", *[f"file:stories/media/fake/shot_{i}.mp4" for i in range(14)]],
+            "scenes": [{**sc, "photo": [{"pick": f"{2 + i * 2 + j}-1"} for j in range(2 if i < 4 else 3)]} for i, sc in enumerate(k04_v3_scenes)],
+        }))
+        and k04_top_box[1] >= 180 and k04_top_box[2] < 920 and k04_top_box[3] < yasei_mod.WIN_TOP
+        and k04_yel_peak[1] > yasei_mod.WIN_BOT and k04_yel_peak[2] < 920 and k04_yel_peak[3] < 1480,
+        "Channel 4 yasei v3.0 locks 深海モンスター図鑑 seal, contrastive 0.0s hook, >=490c/>=620m, >=8 real video: gate, and cx=486/y=1364 Safe-Zone",
     ))
 
     failed = [what for passed, what in checks if not passed]

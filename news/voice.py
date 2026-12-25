@@ -415,12 +415,17 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
                     times = None
                 else:
                     spoken = beat.say[index] if beat.say else line
+                    is_punch_line = index < len(b_punch) and bool(b_punch[index])
                     query = json.loads(request("/audio_query", params={"text": spoken, "speaker": speaker},
                                                data=b""))
                     if warm:
                         query.update(speedScale=speed, pitchScale=-0.015, intonationScale=1.08,
                                      prePhonemeLength=0.07, postPhonemeLength=0.12,
                                      pauseLengthScale=0.80, outputSamplingRate=rate, outputStereo=False)
+                    elif is_punch_line:
+                        query.update(speedScale=min(1.36, speed * 1.05), intonationScale=1.18,
+                                     prePhonemeLength=0.06, postPhonemeLength=0.10,
+                                     pauseLengthScale=0.68, outputSamplingRate=rate, outputStereo=False)
                     elif index in beat.quotes:
                         query.update(speedScale=max(1.04, speed * 0.96), intonationScale=1.10,
                                      prePhonemeLength=0.09, postPhonemeLength=0.14,

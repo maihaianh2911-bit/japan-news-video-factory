@@ -100,8 +100,8 @@ MAKES = {
 # Channel 1 is pure Imperial & Shōwa Emperor decisions; Channel 3 is Human Body & Brain (jintai); Channel 4 is Wildlife (yasei).
 SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1}, "令和の皇室": {1}, "昭和の秘話": {1}, "近代史秘話": {1},
          "宇宙と地球の科学": {2}, "もしもの科学検証": {2}, "宇宙の未解明ミステリー": {2}, "NASA観測ファイル": {2}, "禁断の科学実験": {2},
-         "人体の衝撃科学": {3}, "脳と睡眠の謎": {3}, "体の不思議チェック": {3}, "体内ミクロ科学": {3},
-         "野生と深海の謎": {4}, "生き物の衝撃科学": {4}, "昭和の物語": {4},
+         "人体の衝撃科学": {3}, "脳と睡眠の謎": {3}, "体の不思議チェック": {3}, "体内ミクロ科学": {3}, "睡眠と男女の科学": {3},
+         "野生と深海の謎": {4}, "生き物の衝撃科学": {4}, "深海モンスター図鑑": {4}, "昭和の物語": {4},
          "社会の裏ルール": {5}, "裏マネー学": {5}, "昔ばなし裏録": {5},
          "昭和レトロ": {6}, "バブル時代": {6},
          "江戸秘録": {8}, "江戸の暮らし": {8}, "江戸の裏知識": {8},
@@ -241,15 +241,23 @@ def kind_problems(story, name, number, repo):
         if story.get("style") != "jintai":
             hard.append((f'channel 3 requires "style": "jintai" (got {story.get("style")!r})',
                          f'kênh 3 bắt buộc dùng khung "style": "jintai" (hiện là {story.get("style")!r})'))
-        if (story.get("kicker") or "").strip() not in ("人体の衝撃科学", "脳と睡眠の謎", "体の不思議チェック", "体内ミクロ科学"):
-            hard.append((f'channel 3 requires "kicker" in 人体の衝撃科学 / 脳と睡眠の謎 / 体の不思議チェック / 体内ミクロ科学 (got {story.get("kicker")!r})',
-                         f'kênh 3 bắt buộc gắn con dấu 人体の衝撃科学 / 脳と睡眠の謎 / 体の不思議チェック / 体内ミクロ科学 (hiện là {story.get("kicker")!r})'))
-    if number == 4 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") != "yasei":
-        hard.append((f'channel 4 requires "style": "yasei" (got {story.get("style")!r})',
-                     f'kênh 4 bắt buộc dùng khung "style": "yasei" (hiện là {story.get("style")!r})'))
-    if number == 5 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") != "ura":
-        hard.append((f'channel 5 requires "style": "ura" (got {story.get("style")!r})',
-                     f'kênh 5 bắt buộc dùng khung "style": "ura" (hiện là {story.get("style")!r})'))
+        if (story.get("kicker") or "").strip() not in ("人体の衝撃科学", "脳と睡眠の謎", "体の不思議チェック", "体内ミクロ科学", "睡眠と男女の科学"):
+            hard.append((f'channel 3 requires "kicker" in 人体の衝撃科学 / 脳と睡眠の謎 / 体の不思議チェック / 体内ミクロ科学 / 睡眠と男女の科学 (got {story.get("kicker")!r})',
+                         f'kênh 3 bắt buộc gắn con dấu 人体の衝撃科学 / 脳と睡眠の謎 / 体の不思議チェック / 体内ミクロ科学 / 睡眠と男女の科学 (hiện là {story.get("kicker")!r})'))
+    if number == 4 and story_date >= K1_MAGAZINE_FROM and not story.get("trial"):
+        if story.get("style") != "yasei":
+            hard.append((f'channel 4 requires "style": "yasei" (got {story.get("style")!r})',
+                         f'kênh 4 bắt buộc dùng khung "style": "yasei" (hiện là {story.get("style")!r})'))
+        if story_date >= K1_KOSHITSU_FROM and (story.get("kicker") or "").strip() not in ("野生と深海の謎", "生き物の衝撃科学", "深海モンスター図鑑"):
+            hard.append((f'channel 4 requires "kicker" in 野生と深海の謎 / 生き物の衝撃科学 / 深海モンスター図鑑 (got {story.get("kicker")!r})',
+                         f'kênh 4 bắt buộc gắn con dấu 野生と深海の謎 / 生き物の衝撃科学 / 深海モンスター図鑑 (hiện là {story.get("kicker")!r})'))
+    if number == 5 and story_date >= K1_MAGAZINE_FROM and not story.get("trial"):
+        if story.get("style") != "ura":
+            hard.append((f'channel 5 requires "style": "ura" (got {story.get("style")!r})',
+                         f'kênh 5 bắt buộc dùng khung "style": "ura" (hiện là {story.get("style")!r})'))
+        if story_date >= K1_KOSHITSU_FROM and (story.get("kicker") or "").strip() != "裏マネー学":
+            hard.append((f'channel 5 requires "kicker": "裏マネー学" (got {story.get("kicker")!r})',
+                         f'kênh 5 bắt buộc gắn con dấu "裏マネー学" (hiện là {story.get("kicker")!r})'))
     allowed_k6 = ("showa_cinema", "kiroku") if v3 else ("kiroku",)
     if number == 6 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") not in allowed_k6:
         hard.append((f'channel 6 requires "style" in {allowed_k6!r} (got {story.get("style")!r})',

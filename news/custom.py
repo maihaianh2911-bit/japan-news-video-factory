@@ -435,10 +435,12 @@ def validate(data, name=None):
             if data.get("style") != "ura" or not isinstance(scene["ura"], dict):
                 problems.append(f'{where}: "ura" must be an object on a "style": "ura" scene')
             else:
-                problems += unknown(scene["ura"], {"modes", "hook_lead", "hook_box", "hook_tag"}, where + ".ura")
+                problems += unknown(scene["ura"], {"modes", "hook_lead", "hook_box", "hook_tag", "top_lead", "top_box"}, where + ".ura")
         if "yasei" in scene and scene["yasei"] is not None:
             if data.get("style") != "yasei" or not isinstance(scene["yasei"], dict):
                 problems.append(f'{where}: "yasei" must be an object on a "style": "yasei" scene')
+            else:
+                problems += unknown(scene["yasei"], {"modes"}, where + ".yasei")
         if "okane" in scene and scene["okane"] is not None:
             if data.get("style") != "okane" or not isinstance(scene["okane"], dict):
                 problems.append(f'{where}: "okane" must be an object on a "style": "okane" scene')
@@ -620,9 +622,12 @@ CHIRI_FILLER_HOOKS = ("日本の地図をよく見ると", "地図をよく見�
 URA_FUNNEL_SPAM = ("プロフ", "プロフィール", "公式LINE", "LINE登録", "無料講座", "オンラインサロン", "メルマガ", "リンクから")
 URA_BW_TRIGGERS = ("本当に怖いのは", "本当に残酷なのは", "ここからが地獄", "ここからだ", "最大の罠はここから", "本当の狙いは")
 URA_V2_FROM = "2026-12-28"
+YASEI_V3_FROM = "2026-12-28"
+JINTAI_V3_FROM = "2026-12-28"
+YASEI_SEALS = {"野生と深海の謎", "生き物の衝撃科学", "深海モンスター図鑑"}
 URA_DRY_LAW_LECTURES = (
     "平成15年のルール改正", "日本の労働法では", "労働基準法では", "法律で定められて",
-    "経費として計上", "利益を圧縮", "法人口座", "キャッシュフロー", "損金算入", "減価償却", "課税所得",
+    "経費として計上", "利益を圧縮", "法人口座", "キャッシュフロー", "損金算入", "減価償却", "課税所得", "B2B",
 )
 URA_WEAK_TRIVIA_HOOKS = ("見たことはないだろうか", "見たことないだろうか", "ご存じだろうか", "ご存知だろうか")
 URA_PREACHY_ENDINGS = ("明細の引かれた金額を嘆くより", "嘆くより、", "賢く買い物をしよう", "家計を見直そう")
@@ -643,8 +648,15 @@ JINJA_SEALS = {"神社の作法", "日本の禁忌", "神社の裏知識", "冠�
 JINJA_SLOW_PREAMBLES = ("初詣やお参りで良かれと思って", "年末年始や初詣の前にぜひ", "お参りに行くときに知っておきたい")
 TABI_SEALS = {"旅と乗り物の裏知識", "世界の衝撃雑学", "ホテルと空港の謎", "鉄道と新幹線の謎"}
 TABI_SLOW_PREAMBLES = ("旅行に行くときに", "海外旅行が好きな皆さん", "飛行機に乗るときに皆さんは", "日本の美しい絶景を", "死ぬまでに行きたい日本の絶景")
-JINTAI_SEALS = {"人体の衝撃科学", "脳と睡眠の謎", "体の不思議チェック", "体内ミクロ科学"}
+JINTAI_SEALS = {"人体の衝撃科学", "脳と睡眠の謎", "体の不思議チェック", "体内ミクロ科学", "睡眠と男女の科学"}
 JINTAI_SLOW_PREAMBLES = ("人間の体には", "私たちの体には", "健康のために大切な", "皆さんは毎日", "普段何気なく")
+JINTAI_SOFT_HOOKS_V3 = ("たことはありませんか", "感じたことはありませんか", "経験はありませんか")
+JINTAI_POETIC_ENDINGS_V3 = ("体の記憶まで一緒に震えている", "祖先の記憶が隠されて", "静かに教えてくれているのです", "太古の祖先", "祖先の記憶")
+JINTAI_BANNED_META_RE = re.compile(
+    r"(?<![A-Za-z])(?:goosebumps[\s_-]*in[\s_-]*cat|cat|kitten|dog|puppy|monkey|chimpanzee|klangfigur|chladni"
+    r"|otoscop[A-Za-z]*|tympanic[\s_-]*membrane|eardrum|histolog[A-Za-z]*|h&e[\s_-]*stain|cadaver|autopsy)(?![A-Za-z])",
+    re.I,
+)
 JINTAI_SHOKU_OVERLAP = ("スーパーの食品", "食品添加物", "原材料名", "コーヒーフレッシュ", "菓子パン", "みりん風調味料", "加工食品")
 JINTAI_MEDICAL_CLAIMS = ("絶対に治る", "がんが消える", "100%治る", "必ず治る")
 JINJA_NHK_READINGS = {
@@ -853,40 +865,111 @@ def yasei_problems(data):
     scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
     if not scenes:
         return problems
+    v3_yasei = isinstance(data.get("date"), str) and data["date"] >= YASEI_V3_FROM and not data.get("trial")
     first_lines = scenes[0].get("lines") or []
+    l0_text = ""
     if first_lines:
         l0 = first_lines[0]
-        l0_text = l0 if isinstance(l0, str) else (l0.get("text") or "")
+        l0_text = (l0 if isinstance(l0, str) else (l0.get("text") or "")).strip()
         for filler in KAGAKU_FILLER_HOOKS:
             if filler in l0_text:
                 problems.append(f'scene 1, line 1: "yasei" bans textbook hook phrasing {filler!r} (open directly with conversational question/action)')
+        if v3_yasei and not any(tok in l0_text for tok in ("？", "?", "くせに", "かわいいが", "可愛いが", "実は", "なんで", "なぜ", "のに", "見えて")):
+            problems.append('scene 1, line 1: "yasei" v3.0 bans flat encyclopedic noun hooks; open with a contrastive/tsukkomi setup (e.g. "〜くせに", "〜かわいいが", "なんで〜ん？")')
     yellow_count = sum(
         1 for sc in scenes for ln in (sc.get("lines") or [])
         if isinstance(ln, dict) and (ln.get("yellow") or ln.get("strong"))
     )
-    if yellow_count < 4:
-        problems.append(f'"yasei" requires at least 4 Kansai-tsukkomi punchlines ("yellow": true), got {yellow_count}')
+    min_yellow = 5 if v3_yasei else 4
+    if yellow_count < min_yellow:
+        problems.append(f'"yasei" requires at least {min_yellow} Kansai-tsukkomi punchlines ("yellow": true), got {yellow_count}')
     last_lines = scenes[-1].get("lines") or []
     if last_lines and not (isinstance(last_lines[-1], dict) and (last_lines[-1].get("yellow") or last_lines[-1].get("strong"))):
         problems.append(f'scene {len(scenes)}, last line: "yasei" must end sharply on a "yellow": true Kansai punchline for TikTok loop replay')
+    if v3_yasei:
+        seal = str(data.get("kicker") or "").strip()
+        if seal not in YASEI_SEALS:
+            problems.append(f'"yasei" v3.0 requires "kicker" in {sorted(YASEI_SEALS)!r} (got {seal!r})')
+        pace_cfg = data.get("pace") if isinstance(data.get("pace"), dict) else {}
+        spd = float(pace_cfg.get("speed", 1.22))
+        if not (1.20 <= spd <= 1.28):
+            problems.append(f'"yasei" v3.0 requires brisk pace.speed in 1.20..1.28 (got {spd})')
+        spoken_y: list[str] = []
+        say_y: list[str] = []
+        for s_i, sc in enumerate(scenes, 1):
+            for l_i, ln in enumerate(sc.get("lines") or [], 1):
+                t_val = (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
+                s_val = t_val if isinstance(ln, str) else str(ln.get("say") or t_val)
+                spoken_y.append(t_val)
+                say_y.append(s_val)
+                if len(t_val) > 46:
+                    problems.append(f'scene {s_i}, line {l_i}: "yasei" v3.0 requires punchy variety lines <= 46 chars so captions never clip Safe-Zone (got {len(t_val)})')
+                if isinstance(ln, dict) and ln.get("say"):
+                    for src_word, bad_kana in (*KAGAKU_SAY_TYPO_PAIRS, ("離乳食", "りゅうしょく")):
+                        if src_word in t_val and bad_kana in s_val:
+                            problems.append(f'scene {s_i}, line {l_i}: "say" contains kana typo {bad_kana!r} for {src_word!r}')
+        tot_c = len("".join(spoken_y))
+        tot_m = _count_say_moras("".join(say_y))
+        if tot_c < 490 or tot_m < 620:
+            problems.append(
+                f'"yasei" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
+                f'(got {tot_c} chars, {tot_m} moras)'
+            )
+        searches_v3 = data.get("searches") or []
+        music_cfg = data.get("music")
+        if not isinstance(music_cfg, dict) or not music_cfg.get("pick"):
+            problems.append('"yasei" v3.0 requires quirky/deep-sea BGM ("music", e.g. fluffing-a-duck.mp3 or kagaku-scifi-tension.mp3)')
+        else:
+            mm = PICK.match(str(music_cfg.get("pick") or ""))
+            if mm and int(mm[1]) <= len(searches_v3):
+                mq = str(searches_v3[int(mm[1]) - 1]).lower()
+                for bad_m in ("satie-", "bach-prelude", "owner-flute"):
+                    if bad_m in mq:
+                        problems.append(f'"yasei" v3.0 bans slow classical/flute BGM {bad_m!r}')
     if data.get("stage") == "render":
         searches = data.get("searches") or []
         all_picks = [p for sc in scenes for p in picks_of(sc)]
         if len(all_picks) < 14:
             problems.append(f'"yasei" at stage "render" requires at least 14 crisp visual cuts (<= 4.8s/cut), got {len(all_picks)}')
 
-        def is_video_pick(pick_obj):
+        def _yasei_query(pick_obj) -> str:
             m = PICK.match(pick_obj.get("pick", "")) if isinstance(pick_obj, dict) else None
             if not m or int(m[1]) > len(searches):
-                return False
-            q = searches[int(m[1]) - 1].strip()
+                return ""
+            return str(searches[int(m[1]) - 1]).strip()
+
+        def is_video_pick(pick_obj):
+            q = _yasei_query(pick_obj)
+            if v3_yasei and q.startswith("file:") and q.lower().endswith(".mp4"):
+                # Block static .jpg/.png disguised as .mp4 on yasei v3.0!
+                repo_root = Path(__file__).resolve().parent.parent
+                rel_p = repo_root / q[5:].strip()
+                if not rel_p.is_file() and any(rel_p.with_suffix(ext).is_file() for ext in (".jpg", ".jpeg", ".png", ".webp")):
+                    return False
             return q.startswith("video:") or q.endswith(".mp4")
 
         if all_picks and not is_video_pick(all_picks[0]):
-            problems.append('scene 1, picture 1: "yasei" requires a moving .mp4 video at 0.0s (static image hook banned)')
+            problems.append('scene 1, picture 1: "yasei" requires a genuine moving .mp4 video at 0.0s (static image or compiled .jpg->.mp4 hook banned)')
         vid_count = sum(1 for p in all_picks if is_video_pick(p))
         if all_picks and vid_count / len(all_picks) < 0.75:
-            problems.append(f'"yasei" requires >= 75% moving 1080p .mp4 wildlife/ocean clips (video:wiki: / video:noaa: / video:ia:), got {vid_count}/{len(all_picks)}')
+            problems.append(f'"yasei" requires >= 75% genuine moving 1080p .mp4 wildlife/ocean clips (video:wiki: / video:noaa: / video:ia:), got {vid_count}/{len(all_picks)}')
+        if v3_yasei:
+            import hashlib
+            real_stream_vids = sum(1 for p in all_picks if _yasei_query(p).startswith("video:"))
+            if real_stream_vids < 8:
+                problems.append(f'"yasei" v3.0 requires >= 8 real "video:" wildlife/NOAA/Wikimedia clips (banning static-image .mp4 workarounds), got {real_stream_vids}')
+            repo_root = Path(__file__).resolve().parent.parent
+            seen_hashes: dict[str, str] = {}
+            for p in all_picks:
+                q = _yasei_query(p)
+                if q.startswith("file:"):
+                    fp = repo_root / q[5:].strip()
+                    cand = fp if fp.is_file() else next((fp.with_suffix(ext) for ext in (".jpg", ".jpeg", ".png", ".webp") if fp.with_suffix(ext).is_file()), None)
+                    if cand is not None:
+                        h = hashlib.sha256(cand.read_bytes()).hexdigest()[:16]
+                        if h in seen_hashes and seen_hashes[h] != cand.name:
+                            problems.append(f'"yasei" v3.0 bans duplicate byte-identical local files ({cand.name!r} duplicates {seen_hashes[h]!r})')
+                        seen_hashes[h] = cand.name
         pick_counts = {}
         for p in all_picks:
             name = p.get("pick") if isinstance(p, dict) else None
@@ -934,9 +1017,15 @@ def ura_problems(data, extra_caption=""):
                     problems.append(f'scene {sc_num}, line {ln_num}: "ura" strictly bans course/funnel/bio-link spam {spam!r}')
     v3 = isinstance(data.get("date"), str) and data["date"] >= CINEMA_V3_FROM and not data.get("trial")
     v2_dark = isinstance(data.get("date"), str) and data["date"] >= URA_V2_FROM and not data.get("trial")
-    if not has_bw_twist and not v3:
-        problems.append('"ura" requires a midpoint B&W cliffhanger twist ("bw_red" in scene.ura.modes or a twist phrase like "だが、本当に怖いのはここからだ。")')
+    if not has_bw_twist and (v2_dark or not v3):
+        problems.append('"ura" requires a midpoint B&W cliffhanger twist ("bw_red" in scene.ura.modes)')
     if v2_dark:
+        if str(data.get("kicker") or "").strip() != "裏マネー学":
+            problems.append(f'Channel 5 v2.0+ requires "kicker": "裏マネー学" (got {data.get("kicker")!r})')
+        pace_cfg = data.get("pace") if isinstance(data.get("pace"), dict) else {}
+        spd = float(pace_cfg.get("speed", 1.20))
+        if not (1.18 <= spd <= 1.28):
+            problems.append(f'Channel 5 v2.0+ requires brisk pace.speed in 1.18..1.28 (got {spd})')
         u0 = scenes[0].get("ura") if isinstance(scenes[0].get("ura"), dict) else {}
         lead0 = (u0.get("hook_lead") or "").strip()
         box0 = (u0.get("hook_box") or "").strip()
@@ -952,15 +1041,40 @@ def ura_problems(data, extra_caption=""):
             for weak in URA_WEAK_TRIVIA_HOOKS:
                 if weak in l0_v2:
                     problems.append(f'scene 1, line 1: Channel 5 v2.0 bans soft trivia-MC hooks ({weak!r}); open in first-person ("私") or direct cold insider command/question like @akamen_money')
+        ura_spoken: list[str] = []
+        ura_says: list[str] = []
         for sc_num, sc in enumerate(scenes, 1):
             for ln_num, ln in enumerate(sc.get("lines") or [], 1):
-                txt = ln if isinstance(ln, str) else (ln.get("text") or "")
+                txt = (ln if isinstance(ln, str) else (ln.get("text") or "")).strip()
+                s_val = txt if isinstance(ln, str) else str(ln.get("say") or txt)
+                ura_spoken.append(txt)
+                ura_says.append(s_val)
+                if len(txt) > 46:
+                    problems.append(f'scene {sc_num}, line {ln_num}: Channel 5 v2.0+ requires punchy sentences <= 46 chars (got {len(txt)})')
                 for dry in URA_DRY_LAW_LECTURES:
                     if dry in txt:
                         problems.append(f'scene {sc_num}, line {ln_num}: Channel 5 v2.0 bans dry textbook statute lectures ({dry!r}); explain the money flow through concrete story numbers instead')
                 for preach in URA_PREACHY_ENDINGS:
                     if preach in txt:
                         problems.append(f'scene {sc_num}, line {ln_num}: Channel 5 v2.0 bans preachy household-budget moralizing ({preach!r}); close with a cold KUROMEN wealth-rule insight')
+        tot_uc = len("".join(ura_spoken))
+        tot_um = _count_say_moras("".join(ura_says))
+        if tot_uc < 490 or tot_um < 620:
+            problems.append(
+                f'Channel 5 v2.0+ 1-minute monetization lock requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
+                f'(got {tot_uc} chars, {tot_um} moras)'
+            )
+        searches_u = data.get("searches") or []
+        music_u = data.get("music")
+        if not isinstance(music_u, dict) or not music_u.get("pick"):
+            problems.append('Channel 5 v2.0+ requires dark tension BGM ("music", e.g. kagaku-scifi-tension.mp3)')
+        else:
+            mm = PICK.match(str(music_u.get("pick") or ""))
+            if mm and int(mm[1]) <= len(searches_u):
+                mq = str(searches_u[int(mm[1]) - 1]).lower()
+                for bad_m in KAGAKU_BANNED_MUSIC:
+                    if bad_m in mq:
+                        problems.append(f'Channel 5 v2.0+ bans classical/comedic/flute BGM {bad_m!r}; use dark tension BGM')
     if data.get("stage") == "render" and not data.get("trial"):
         all_picks = [p for sc in scenes for p in picks_of(sc)]
         min_panels = 22 if v2_dark else 16
@@ -1584,13 +1698,14 @@ def jintai_problems(data, extra_caption=""):
     if not scenes:
         return problems
 
-    # 1. Validate optional scene["jintai"] biometric target callout coordinates (circle / arrow / pic)
+    # 1. Validate optional scene["jintai"] biometric target callout coordinates (circle / arrow / pic / tag)
+    v3_jintai = isinstance(data.get("date"), str) and data["date"] >= JINTAI_V3_FROM and not data.get("trial")
     for sc_i, sc in enumerate(scenes, 1):
         j_cfg = sc.get("jintai")
         if isinstance(j_cfg, dict):
-            unknown_j = sorted(set(j_cfg) - {"circle", "arrow", "pic"})
+            unknown_j = sorted(set(j_cfg) - {"circle", "arrow", "pic", "tag"})
             if unknown_j:
-                problems.append(f'scene {sc_i}, jintai: unknown key(s) {unknown_j!r} (allowed: "circle", "arrow", "pic")')
+                problems.append(f'scene {sc_i}, jintai: unknown key(s) {unknown_j!r} (allowed: "circle", "arrow", "pic", "tag")')
             for c_key in ("circle", "arrow"):
                 val = j_cfg.get(c_key)
                 if val is not None:
@@ -1599,6 +1714,8 @@ def jintai_problems(data, extra_caption=""):
                         problems.append(f'scene {sc_i}, jintai.{c_key}: must be 4 normalized numbers in [0.0, 1.0], got {val!r}')
             if "pic" in j_cfg and (not isinstance(j_cfg["pic"], int) or isinstance(j_cfg["pic"], bool) or j_cfg["pic"] < 0):
                 problems.append(f'scene {sc_i}, jintai.pic: must be a non-negative integer picture index, got {j_cfg["pic"]!r}')
+            if "tag" in j_cfg and not isinstance(j_cfg["tag"], str):
+                problems.append(f'scene {sc_i}, jintai.tag: must be a string, got {j_cfg["tag"]!r}')
 
     # 2. Scene 1 (0.0s): "quote": true, <= 46 chars, direct anatomical/biological paradox hook
     first_lines = scenes[0].get("lines") or []
@@ -1608,11 +1725,52 @@ def jintai_problems(data, extra_caption=""):
         l0_text = (l0 if isinstance(l0, str) else (l0.get("text") or "")).replace("\n", "").strip()
         if not (isinstance(l0, dict) and l0.get("quote")):
             problems.append('scene 1, line 1: "jintai" requires "quote": true on the 0.0s hook line so Frame 0 displays the shock hook')
-        for filler in KAGAKU_FILLER_HOOKS + JINTAI_SLOW_PREAMBLES:
+        for filler in KAGAKU_FILLER_HOOKS + JINTAI_SLOW_PREAMBLES + (JINTAI_SOFT_HOOKS_V3 if v3_jintai else ()):
             if filler in l0_text:
-                problems.append(f'scene 1, line 1: "jintai" bans slow textbook preamble {filler!r} (hit the biological paradox/number at 0.0s)')
-        if len(l0_text) > 46:
-            problems.append(f'scene 1, line 1: "jintai" hook line is {len(l0_text)} chars (must be <= 46 chars so Scene 2 starts by ~4.5s)')
+                problems.append(f'scene 1, line 1: "jintai" bans slow/soft preamble {filler!r} (hit the biological paradox/ratio at 0.0s)')
+        if len(l0_text) > (44 if v3_jintai else 46):
+            problems.append(f'scene 1, line 1: "jintai" hook line is {len(l0_text)} chars (must be <= {44 if v3_jintai else 46} chars so Scene 2 starts by ~4.5s)')
+
+    if v3_jintai:
+        if len(scenes) < 6:
+            problems.append(f'"jintai" v3.0 requires >= 6 brisk scenes, got {len(scenes)}')
+        pace_j = data.get("pace") if isinstance(data.get("pace"), dict) else {}
+        spd_j = float(pace_j.get("speed", 1.20))
+        if not (1.22 <= spd_j <= 1.28):
+            problems.append(f'"jintai" v3.0 requires brisk VOICEVOX pace.speed in 1.22..1.28 (got {spd_j})')
+        j_spoken: list[str] = []
+        j_says: list[str] = []
+        for s_i, sc in enumerate(scenes, 1):
+            val_j = str(sc.get("value") or "").strip()
+            if not val_j or len(val_j) > 15 or "｜" in val_j:
+                problems.append(f'scene {s_i}: "jintai" v3.0 requires concise 1-row top HUD "value" <= 15 chars without "｜" (got {val_j!r})')
+            for l_i, ln in enumerate(sc.get("lines") or [], 1):
+                t_val = (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
+                s_val = t_val if isinstance(ln, str) else str(ln.get("say") or t_val)
+                j_spoken.append(t_val)
+                j_says.append(s_val)
+                if len(t_val) > 46:
+                    problems.append(f'scene {s_i}, line {l_i}: "jintai" v3.0 requires punchy sentences <= 46 chars (got {len(t_val)})')
+                for poetic in JINTAI_POETIC_ENDINGS_V3:
+                    if poetic in t_val:
+                        problems.append(f'scene {s_i}, line {l_i}: "jintai" v3.0 bans poetic AI essay cliché {poetic!r}; end with a concrete self-check or partner-share trigger')
+                if isinstance(ln, dict) and ln.get("say"):
+                    for src_word, bad_kana in (*KAGAKU_SAY_TYPO_PAIRS, ("ほとんど", "ほどうしなった")):
+                        if src_word in t_val and bad_kana in s_val:
+                            problems.append(f'scene {s_i}, line {l_i}: "say" contains kana typo {bad_kana!r} for {src_word!r}')
+        if len(j_spoken) < 15:
+            problems.append(f'"jintai" v3.0 requires >= 15 brisk spoken lines, got {len(j_spoken)}')
+        tot_jc = len("".join(j_spoken))
+        tot_jm = _count_say_moras("".join(j_says))
+        if tot_jc < 490 or tot_jm < 620:
+            problems.append(
+                f'"jintai" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
+                f'(got {tot_jc} chars, {tot_jm} moras)'
+            )
+        for q_i, q_raw in enumerate(data.get("searches") or [], 1):
+            qs = str(q_raw).strip()
+            if KAGAKU_WHITE_CHART_RE.search(qs):
+                problems.append(f'searches[{q_i}]: "jintai" v3.0 bans white-background SVG/PNG schematic {qs!r}; use dark jintai_zu or 9:16 3D glass anatomy')
 
     # 3. Zero-overlap firewall against Channel 9 (shoku supermarket food) + Medical claim safety + Countdown on listicles
     text_chunks = [("title", data.get("title") or "")]
@@ -2422,7 +2580,7 @@ JAPAN_DOMESTIC_STYLES = frozenset((
 ))
 META_WATERMARK_RE = re.compile(
     r"\b(?:pixta|shutterstock|getty\s*images|gettyimages|istock(?:photo)?|123rf|alamy|depositphotos|dreamstime)\b"
-    r"|www\.i-ise\.com",
+    r"|www\.i-ise\.com|opencage\.info",
     re.I,
 )
 FOREIGN_GEO_RULES: tuple[tuple[str, tuple[str, ...], re.Pattern[str]], ...] = (
@@ -2478,7 +2636,7 @@ FOREIGN_GEO_RULES: tuple[tuple[str, tuple[str, ...], re.Pattern[str]], ...] = (
         ),
     ),
 )
-WELLCOME_MUSEUM_RE = re.compile(r"\bwellcome[\s_-]*(?:images|collection|library)\b", re.I)
+WELLCOME_MUSEUM_RE = re.compile(r"(?<![A-Za-z])wellcome[\s_-]*(?:images|collection|library)(?![A-Za-z])", re.I)
 FOREIGN_PROP_RE = re.compile(
     r"\b(?:rca[\s_-]*630|petes?[\s_-]*dragon|one[\s_-]*power[\s_-]*strip[\s_-]*to[\s_-]*rule)\b",
     re.I,
@@ -2552,11 +2710,18 @@ def pick_metadata_problems(data: dict, res: dict, pick_id: str, scene_num: int, 
                 f"scene {scene_num}: picture {pick_id} ({title!r}) is a modern Christmas gift photo on Edo-period "
                 f'style "edo"; use an authentic Edo artifact or custom 9:16 Edo AI illustration (file:)'
             )
-        if style_name != "jintai" and WELLCOME_MUSEUM_RE.search(meta) and not any(k in blob for k in ("イギリス", "英国", "西洋")):
+        if WELLCOME_MUSEUM_RE.search(meta) and not any(k in blob for k in ("イギリス", "英国", "西洋")):
             out.append(
                 f"scene {scene_num}: picture {pick_id} ({title!r}) is a Western Wellcome museum specimen on "
                 f"Japanese style {style_name!r}; use a Japanese museum artifact or custom 9:16 AI illustration (file:)"
             )
+        if style_name == "jintai":
+            jm = JINTAI_BANNED_META_RE.search(meta)
+            if jm:
+                out.append(
+                    f"scene {scene_num}: picture {pick_id} ({title!r}) matches banned animal/otoscope/histology/foreign-plate "
+                    f"asset {jm.group(0)!r} on Channel 3 'jintai'; use a custom 9:16 3D-glass human anatomy AI shot or jintai_zu"
+                )
 
     if ("伊勢神宮" in blob or "出雲大社" in blob) and "伏見稲荷" not in blob and FUSHIMI_INARI_RE.search(meta):
         shrine_target = "伊勢神宮" if "伊勢神宮" in blob else "出雲大社"
