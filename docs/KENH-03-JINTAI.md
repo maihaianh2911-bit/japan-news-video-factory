@@ -36,18 +36,19 @@
 
 ---
 
-## 3. Công Thức Kịch Bản Viral 4 Nhịp (`68–76 Giây` / `>= 6 Cảnh` / `>= 15 Câu <= 46 Chữ`)
+## 3. Năm (5) Luật Sắt Kịch Bản Theo Video Viral `@stream1886` `7.7M` / `27.6K Shares` (`jintai_problems` v3.0 — Khóa Tự Động)
 
-1. **`0.0s – 4.2s` (Hook Phá Vỡ Ngộ Nhận + Con Số Cực Đoan, `"quote": true`, `<= 44 chữ`):**
-   - Nổ ngay nghịch lý phản trực giác (*VD: `昼間にたっぷり寝たのに夜も3分で眠れる人は、寝つきが良いのではなく「脳の強制終了」です。`*).
-   - **CẤM CỨNG** câu hỏi mềm yếu rào đón kiểu cũ (`〜たことはありませんか？`, `感じたことはありませんか？`, `人間の体には…`, `ご存じでしょうか`).
-2. **`4.2s – 24s` (Định Danh Y Khoa & Phép So Sánh Vật Lý Đời Thường + Vòng Ngắm `scenes[*].jintai`):**
-   - Gọi tên hiện tượng lâm sàng (`墜落睡眠`, `単純接触効果`...) và quy đổi sang hình ảnh vật lý thấy ngay (*não sập cầu dao điện `ブレーカーを落として気絶`, cổ gánh bình nước `27kg`...*).
-3. **`24s – 52s` (Đòn Bẩy Tỷ Lệ Nam/Nữ Hoặc Đếm Ngược `第3位 → 第1位` + Sơ Đồ `jintai_zu`):**
-   - Tung bảng tỷ lệ đối chiếu trên `jintai_zu` (`男性 約5％ vs 女性 約20％`) hoặc đếm ngược `3 dấu hiệu cảnh báo đỏ` để khóa chặt khán giả vượt qua giây `30`.
-4. **`52s – 74s` (Bài Test Tự Kiểm Tra `3 Giây` Tối Nay + Câu Hỏi Tag Người Thân):**
-   - **CẤM CỨNG** kết bài văn mẫu thơ mộng AI (`太古の祖先の記憶`, `体の記憶まで一緒に震えている`, `静かに教えてくれているのです`).
-   - Kết bằng **1 tiêu chuẩn tự đo tối nay** + câu hỏi kích bình luận/chia sẻ (*`あなた自身や大切なパートナーは、布団に入ってから何分で眠りについていますか？`*).
+1. **Luật #1 — Thời Lượng Bật Kiếm Tiền `>= 1 Phút` (`68–76s` @ `1.24–1.26x`):** Tổng lời đọc bắt buộc **`>= 490` chữ & `>= 620` mora**, `>= 6` cảnh, `>= 15` câu đanh gọn **`<= 46` chữ**.
+2. **Luật #2 — `0.0s` Hook Phá Ngộ Nhận + Cú Đảo Chiều Sớm (`"quote": true`, `<= 44 chữ`):**
+   - Nổ ngay chẩn đoán phản trực giác kiểu `@stream1886` `7.7M` (*`昼間にたっぷり寝たのに夜も3分で眠れる人は、寝つきが良いのではなく「脳の強制終了」です。`* / *`実は、〇〇な人は…`*).
+   - Trong 2 cảnh đầu bắt buộc có từ khóa đảo chiều ngộ nhận (`実は / 〜ではなく / 勘違い / 思われがち / 普通 / 本当は`). **Cấm cứng** câu hỏi mềm rào đón (`〜たことはありませんか？`, `人間の体には…`).
+3. **Luật #3 — Định Danh Y Khoa & Quy Đổi Hình Ảnh Vật Lý + Vòng Ngắm `scenes[*].jintai`:**
+   - Gọi tên hiện tượng lâm sàng (`墜落睡眠`, `単純接触効果`, `DMN`...) và quy đổi sang hình ảnh vật lý thấy ngay (*não sập cầu dao `ブレーカーを落として気絶`, cổ gánh `27kg`...*).
+4. **Luật #4 — Bắt Buộc `>= 2` Con Số / Tỷ Lệ Sinh Lý Thật (`JINTAI_METRIC_RE`):**
+   - Bị chặn tự động nếu kịch bản chung chung không có tối thiểu `2` số liệu/tỷ lệ định lượng (`女性20% vs 男性5%`, `5人に1人`, `3分以内`, `27kg`, `エネルギーの70%`) hiển thị trên `jintai_zu` hoặc thẻ chữ `60px`.
+5. **Luật #5 — Cấm Kết Bài Thơ Mộng / Tờ Rơi Bác Sĩ & Bắt Buộc Câu Tag Người Thân / Tự Test `3 Giây` (`27.6K` shares):**
+   - **Cấm cứng** kết bài thơ mộng AI (`太古の祖先の記憶`...) VÀ kết bài khuyên răn y tế sáo rỗng (`規則正しい生活を`, `バランスの良い食事`, `適度な運動を心がけ`).
+   - Câu cuối bắt buộc kích **tự kiểm tra tối nay HOẶC tag vợ/chồng/bạn bè** đúng công thức `27.6K shares` của `@stream1886` (*`もし「昼寝しても夜3分で寝落ちする」人が身近にいたら要注意です。あなたや大切なパートナーは何分で眠りについていますか？`*).
 
 ---
 

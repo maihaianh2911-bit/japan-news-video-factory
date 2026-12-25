@@ -1282,7 +1282,7 @@ def main():
             "label": "第2の謎", "value": "第2の謎 規格外の大きさ", "headline": "母惑星の直径の4分の1という巨大衛星", "cut": "zoom",
             "lines": [
                 {"text": "2つ目は、地球に対して異常に大きすぎることです。", "say": "ふたつめは、ちきゅうにたいしていじょうにおおきすぎることです。"},
-                {"text": "木星や土星の衛星は惑星のわずか数十分の1なのに、月は地球の4分の1もあります。", "say": "もくせいやどせいのえいせいはわくせいのわずか数じゅうぶんのいちなのに、つきはちきゅうのよんぶんのいちもあります。"},
+                {"text": "木星や土星の衛星は惑星のわずか数十分の1なのに、月は地球の4分の1もあります。", "say": "もくせいやどせいのえいせいはわくせいのわずかすうじゅうぶんのいちなのに、つきはちきゅうのよんぶんのいちもあります。"},
                 {"text": "この巨大な引力が地軸を23.4度に安定させ、穏やかな四季を生み出しました。", "say": "このきょだいないんりょくがちじくをにじゅうさんてんよんどにあんていさせ、おだやかなしきをうみだしました。"},
             ],
         },
@@ -1580,6 +1580,227 @@ def main():
         and k04_top_box[1] >= 180 and k04_top_box[2] < 920 and k04_top_box[3] < yasei_mod.WIN_TOP
         and k04_yel_peak[1] > yasei_mod.WIN_BOT and k04_yel_peak[2] < 920 and k04_yel_peak[3] < 1480,
         "Channel 4 yasei v3.0 locks 深海モンスター図鑑 seal, contrastive 0.0s hook, >=490c/>=620m, >=8 real video: gate, and cx=486/y=1364 Safe-Zone",
+    ))
+
+    # 26/12/2026 Batch 2 — Channel 6 ('showa_cinema' v3.0), Channel 7 ('okane' v3.0), Channel 8 ('edo' v3.0) Viral + Safe-Zone Gates
+    from news import okane as okane_mod
+    k06_v3_scenes = [
+        {
+            "label": "土曜の魔法の言葉", "era": "昭和50年代", "headline": "午前中で学校が終わる特別な土曜日",
+            "lines": [
+                {"text": "昭和の子どもたちが1週間で一番ワクワクした魔法の言葉、「半ドン」を覚えていますか？", "say": "しょうわのこどもたちがいっしゅうかんでいちばんワクワクしたまほうのことば、はんドンをおぼえていますか？"},
+                {"text": "今じゃ考えられないことですが、昭和の小学校は土曜日も当たり前のように授業がありました。", "say": "いまじゃかんがえられないことですが、しょうわのしょうがっこうはどようびもあたりまえのようにじゅぎょうがありました。"},
+            ],
+        },
+        {
+            "label": "4時間目のチャイム", "era": "土曜の正午", "headline": "給食なしで一斉に校門を飛び出す開放感",
+            "lines": [
+                {"text": "ただし土曜日は給食がなく、4時間目のチャイムが鳴った瞬間にすべてが終わります。", "say": "ただしどようびはきゅうしょくがなく、よじかんめのチャイムがなったしゅんかんにすべてがおわります。"},
+                {"text": "日曜の丸1日休みよりも、なぜか土曜の昼12時に校門を飛び出す瞬間が一番嬉しかったのです。", "say": "にちようのまるいちにちやすみよりも、なぜかどようのひるじゅうにじにこうもんをとびだすしゅんかんがいちばんうれしかったのです。"},
+                {"text": "ランドセルを背負って坂道を駆け下りると、いつもの通学路さえ特別な景色に見えました。", "say": "ランドセルをせおってさかみちをかけおりると、いつものつうがくろさえとくべつなけしきにみえました。"},
+            ],
+        },
+        {
+            "label": "土曜昼の定番ごはん", "era": "昭和の茶の間", "headline": "母が作る焼きそばやインスタントラーメン",
+            "lines": [
+                {"text": "ランドセルを玄関に放り投げると、台所からはソース焼きそばの香ばしい匂いが漂ってきます。", "say": "ランドセルをげんかんにほうりなげると、だいどころからはソースやきそばのこうばしいにおいがただよってきます。"},
+                {"text": "あるいは鍋で作った袋麺のラーメンやチャーハンが、土曜のお昼だけの特別なご馳走でした。", "say": "あるいはなべでつくったふくろめんのラーメンやチャーハンが、どようのおひるだけのとくべつなごちそうでした。"},
+                {"text": "麦茶の入ったガラスのコップを片手に、テレビのお笑い番組を見ながら家族で笑った時間です。", "say": "むぎちゃのはいったガラスのコップをかたてに、テレビのおわらいばんぐみをみながらかぞくでわらったじかんです。"},
+            ],
+        },
+        {
+            "label": "100円握りしめた午後", "era": "町の駄菓子屋", "headline": "20円ガチャと駄菓子屋へ走った午後1時",
+            "lines": [
+                {"text": "食べ終わると100円玉を握りしめ、自転車に飛び乗って近所の駄菓子屋へ走ります。", "say": "たべおわるとひゃくえんだまをにぎりしめ、じてんしゃにとびのってきんじょのだがしやへはしります。"},
+                {"text": "1回20円のガチャガチャを回し、10円のお菓子を真剣に選んだあの午後は宝物でした。", "say": "いっかいにじゅうえんのガチャガチャをまわし、じゅうえんのおかしをしんけんにえらんだあのごごはたからものでした。"},
+            ],
+        },
+        {
+            "label": "会社員も同じ空気", "era": "昭和の商店街", "headline": "町全体が午後からゆるやかに休日へ変わる",
+            "lines": [
+                {"text": "しかも当時はお父さんの会社や銀行まで土曜の昼に終わる「半ドン」が普通でした。", "say": "しかもとうじはおとうさんのかいしゃやぎんこうまでどようのひるにおわるはんドンがふつうでした。"},
+                {"text": "午後1時を過ぎると商店街に人があふれ、町全体がゆっくり休日の空気に変わっていったのです。", "say": "ごごいちじをすぎるとしょうてんがいにひとがあふれ、まちぜんたいがゆっくりきゅうじつのくうきにかわっていったのです。"},
+            ],
+        },
+        {
+            "label": "消えた土曜の記憶", "era": "平成から令和へ", "headline": "週休2日と引き換えに消えたあの開放感",
+            "lines": [
+                {"text": "平成になって学校が完全週休2日になると、あの「半ドン」という言葉も静かに姿を消しました。", "say": "へいせいになってがっこうがかんぜんしゅうきゅうふつかになると、あのはんドンということばもしずかにすがたをけしました。"},
+                {"text": "休みは増えたはずなのに、土曜の昼だけのあの不思議な開放感はもう二度と味わえません。", "say": "やすみはふえたはずなのに、どようのひるだけのあのふしぎなかいほうかんはもうにどとあじわえません。"},
+                {"text": "あなたが「半ドン」の土曜日に帰って食べていた、思い出の昼ごはんは何でしたか？", "say": "あなたがはんドンのどようびにかえってたべていた、おもいでのひるごはんはなんでしたか？"},
+            ],
+        },
+    ]
+    k06_v3_story = {
+        "stage": "script", "issue": 961, "date": "2026-12-28",
+        "title": "土曜の昼に学校も会社も一斉に終わった昭和の「半ドン」…土曜午後の記憶",
+        "masthead": "もう一度味わいたい\n昭和の土曜「半ドン」", "source": "昭和生活史資料",
+        "style": "showa_cinema", "kicker": "昭和の常識",
+        "pace": {"speed": 1.22, "line_pause": 0.05, "scene_pause": 0.12}, "voice": 2.4,
+        "fx": {"motion": True, "depth": True, "text": True, "enhance": True},
+        "searches": ["music:file:stories/media/music/bach-prelude-c-warm.mp3", "wiki:ちゃぶ台"],
+        "music": {"pick": "1-1", "volume": 0.24},
+        "scenes": k06_v3_scenes,
+    }
+    k06_hdr_box = kotoba_mod._top_header_layer("showa_cinema", k06_v3_story["masthead"], "昭和の常識", "昭和50年代", 1.0).getbbox() or (0, 0, 0, 0)
+    k06_pill_probe = _PilImg.new("RGB", (1080, 1920), (0, 0, 0))
+    kotoba_mod._draw_glass_pill_caption(k06_pill_probe, "今じゃ考えられない「半ドン」の土曜日を覚えていますか？", "showa_cinema", "#ffffff", 1.0, keywords=("半ドン",))
+    k06_pill_box = k06_pill_probe.getbbox() or (0, 0, 0, 0)
+    k06_segs = kotoba_mod._segment_showa_row("1回20円のガチャと今じゃ考えられない常識", "#ffffff", ())
+    checks.append((
+        all(tool.SEALS.get(s) == {6} for s in ("昭和レトロ", "昭和の常識", "昭和の学校", "バブル時代"))
+        and stops(story("x", style="kiroku"), 6, name="2026-12-28-x")
+        and not stops(story("x", style="showa_cinema", kicker="昭和の常識"), 6, name="2026-12-28-x")
+        and not custom.validate(dict(k06_v3_story), name="2026-12-28-kenh06-showa-handon")
+        and any("WWII military" in p for p in custom.showa_cinema_problems({**k06_v3_story, "title": "戦艦大和の最期"}))
+        and k06_hdr_box[1] >= 180 and k06_hdr_box[2] < 920
+        and k06_pill_box[2] < 920 and k06_pill_box[3] < 1480
+        and any("20円" in t and c == "#ffd966" for t, c in k06_segs)
+        and any("今じゃ考えられない" in t and c == "#ff5c5c" for t, c in k06_segs),
+        "Channel 6 showa_cinema v3.0 locks 4 Showa/Bubble seals, 0% WWII firewall, >=490c/>=620m, inline Gold/Vermilion highlights, and cx=486 Safe-Zone",
+    ))
+
+    k07_blank = _PilImg.new("RGB", (1080, 1920), (0, 0, 0))
+    k07_stack_box = okane_mod._paint_hook_stack(
+        k07_blank, [("車のこのボタン", "#ffffff"), ("使い方を間違えると", "#ffe600"), ("ガソリン代で", "#ffffff"), ("大損します", "#ff2222")],
+        t_local=0.71, instant=False,
+    ).getbbox() or (0, 0, 0, 0)
+    k07_cap_lay = okane_mod._caption_layer(okane_mod._wrap_rows("そして第1位、冬の暖房でA/C押しっぱなしは燃費が1割悪化するよ"), ("大損", "A/C"))
+    k07_cap_b = k07_cap_lay.getbbox() or (0, 0, 0, 0)
+    k07_lhd_blocked = (
+        bool(custom.pick_metadata_problems(okane_story, {"title": "File:Left_hand_drive_dashboard.jpg", "page": "https://commons.wikimedia.org"}, "1-1", 1))
+        and bool(custom.pick_metadata_problems(okane_story, {"title": "File:Schuko_plug_socket.jpg", "page": "https://commons.wikimedia.org"}, "2-1", 2))
+    )
+    checks.append((
+        k07_stack_box[1] >= 180 and k07_stack_box[2] < 920 and k07_stack_box[3] < 1480
+        and k07_cap_b[2] < 920
+        and k07_lhd_blocked
+        and any(">= 490 spoken chars" in p for p in custom.okane_problems({
+            "style": "okane", "date": "2026-12-28", "stage": "script", "pace": {"speed": 1.24},
+            "scenes": [
+                {"okane": {"stack": ["車のボタン", "冬に押すと", "大損します"], "circle": [0.5, 0.5, 0.1, 0.1]}, "lines": ["損するスイッチ3選！"]},
+                {"lines": ["第3位はリア熱線だから注意してね。", "第2位はホールドボタンだよ。", "第1位は冬のA/Cオフ確認してね。"]},
+            ],
+        })),
+        "Channel 7 okane v3.0 locks >=490c/>=620m 1-min floor, LHD/Schuko foreign-prop blocks, and cx=486 Safe-Zone on 0.0s stack + 3-color captions",
+    ))
+
+    render_mod.use_style("edo")
+    render_mod.FX = {"text": True, "enhance": True}
+    render_mod.use_keywords(("4文", "第1位"))
+    k08_hud_im, k08_hud_xy = render_mod.uchu_label("第1位 屋台の味噌おでん｜煮込みおでんへと進化した川辺の4文ファストフード")
+    k08_rib_im, k08_rib_xy = render_mod.uchu_edge_ribbon("江戸史料：串刺し豆腐の「田楽」が醤油の普及で煮込み「おでん」へ進化")
+    k08_ku_im = kz_mod.kurashi({
+        "kind": "kurashi", "heading": "江戸の屋台晩酌と現代の値段換算",
+        "rows": [{"label": "屋台の田楽1本", "edo": "4文", "modern": "約100円", "share": 0.28, "accent": True}],
+    })(1.5).convert("RGB")
+    k08_ku_right_clean = all(max(k08_ku_im.getpixel((x, y))) < 40 for x in range(910, 1075, 16) for y in range(470, 1180, 40))
+    render_mod.use_style("news")
+    checks.append((
+        all(tool.SEALS.get(s) == {8} for s in ("江戸秘録", "江戸の暮らし", "江戸の裏知識", "江戸の食と物価"))
+        and not stops(story("x", style="edo", kicker="江戸の食と物価"), 8, name="2026-12-28-x")
+        and stops(story("x", style="edo", kicker="江戸の食と物価"), 6, name="2026-12-28-x")
+        and k08_hud_xy[1] >= 180 and (k08_hud_xy[0] + k08_hud_im.width) < 920
+        and k08_rib_xy[1] >= 1390 and (k08_rib_xy[0] + k08_rib_im.width) < 920 and (k08_rib_xy[1] + k08_rib_im.height) < 1480
+        and k08_ku_right_clean,
+        "Channel 8 edo v3.0 locks 江戸の食と物価 seal, >=490c/>=620m floor, cx=486 top HUD & 【江戸史料】 ribbon Safe-Zone, and kurashi_zu x=44..888",
+    ))
+
+    # Viral Scriptwriting Laws Gate across Channels 3, 4, 5, 6, 7, 8 (benchmarked word-for-word against 1.1M-8.3M viral scripts)
+    k08_edotime_story = {
+        "stage": "script", "issue": 982, "date": "2026-12-28",
+        "title": "仕事帰りの職人がわずか4文で熱狂した…江戸っ子が酒と食べた「最強の屋台つまみ」3選",
+        "source": "喜田川守貞『守貞謾稿』", "style": "edo", "kicker": "江戸の食と物価",
+        "pace": {"speed": 1.24, "line_pause": 0.04, "scene_pause": 0.10}, "voice": 2.4,
+        "fx": {"motion": True, "depth": True, "text": True, "enhance": True},
+        "searches": ["music:file:stories/media/music/owner-flute-1-long.mp3", "wiki:おでん"],
+        "music": {"pick": "1-1", "volume": 0.62},
+        "scenes": [
+            {"label": "導入", "value": "江戸の最強つまみ3選", "headline": "屋台の夜",
+             "lines": [{"text": "わずか100円の小銭で職人が熱狂した、江戸っ子が酒と食べた「最強のつまみ」3選。", "say": "わずかひゃくえんのこぜにでしょくにんがねっきょうした、えどっこがさけとたべたさいきょうのつまみさんせん。", "quote": True},
+                       {"text": "仕事終わりの江戸の庶民たちは、安い酒と濃い味の屋台つまみで一日の疲れを忘れていた。", "say": "しごとおわりのえどのしょみんたちは、やすいさけとこいあじのやたいつまみでいちにちのつかれをわすれていた。"}]},
+            {"label": "1", "value": "一つ目 焼き味噌と天ぬき", "headline": "蕎麦屋",
+             "lines": [{"text": "一つ目は、夕暮れの蕎麦屋で通が愛した「焼き味噌」と「天ぬき」だ。", "say": "ひとつめは、ゆうぐれのそばやでつうがあいしたやきみそとてんぬきだ。"},
+                       {"text": "しゃもじに味噌とネギを塗って炭火で香ばしく炙り、ちびちび舐めながら冷や酒を傾ける。", "say": "しゃもじにみそとネギをぬってすみびでこうばしくあぶり、ちびちびなめながらひやざけをかたむける。"},
+                       {"text": "さらに天ぷら蕎麦から麺だけを抜いた熱々の汁は、酒飲みにたまらない贅沢だった。", "say": "さらにてんぷらそばからめんだけをぬいたあつあつのつゆは、さけのみにたまらないぜいたくだった。"}]},
+            {"label": "2", "value": "二つ目 4文のどじょう汁", "headline": "大鍋",
+             "lines": [{"text": "二つ目は、うなぎの10分の1の値段で精がついた「どじょう汁」である。", "say": "ふたつめは、うなぎのじゅうぶんのいちのねだんでせいがついたどじょうじるである。"},
+                       {"text": "わずか4文、現代の約100円で、ゴボウと一緒に甘辛く煮込んだ熱々の鍋が味わえた。", "say": "わずかよんもん、げんだいのやくひゃくえんで、ゴボウといっしょにあまからくにこんだあつあつのなべがあじわえた。"},
+                       {"text": "店先の大鍋から漂う濃い味噌の匂いだけで、前を通る職人は素通りできなかったのである。", "say": "みせさきのおおなべからただようこいみそのにおいだけで、まえをとおるしょくにんはすどおりできなかったのである。"}]},
+            {"label": "3", "value": "三つ目 庶民のねぎま鍋", "headline": "マグロ",
+             "lines": [{"text": "三つ目は、当時は庶民向けの安い魚だったマグロの「ねぎま鍋」だ。", "say": "みっつめは、とうじはしょみんむけのやすいさかなだったマグロのねぎまなべだ。"},
+                       {"text": "傷みやすいマグロの脂身を、ぶつ切りの白ネギと醤油で豪快に煮込んだ。", "say": "いたみやすいマグロのあぶらみを、ぶつぎりのしろネギとしょうゆでごうかいににこんだ。"},
+                       {"text": "旨味が溶け出した熱々のネギを口へ放り込む瞬間は、労働者にとって最高の至福だった。", "say": "うまみがとけだしたあつあつのネギをくちへほうりこむしゅんかんは、ろうどうしゃにとってさいこうのしふくだった。"}]},
+            {"label": "4", "value": "1串4文の屋台おでん", "headline": "川辺",
+             "lines": [{"text": "冬の川辺には1串4文の田楽おでん屋台が並び、1杯8文の酒が飛ぶように売れていった。", "say": "ふゆのかわべにはひとくしよんもんのでんがくおでんやたいがならび、いっぱいはちもんのさけがとぶようにうれていった。"},
+                       {"text": "見知らぬ隣人と肩を寄せ合い、白い湯気の向こうで猪口を傾けるのが江戸っ子の粋だった。", "say": "みしらぬりんじんとかたをよせあい、しろいゆげのむこうでちょこをかたむけるのがえどっこのいきだった。"}]},
+            {"label": "5", "value": "江戸の夜は十分幸せだった", "headline": "継承",
+             "lines": [{"text": "高級料理なんていらない。小銭で買える酒と旨いつまみがあれば、江戸の夜は十分幸せだった。", "say": "こうきゅうりょうりなんていらない、こぜにでかえるさけとうまいつまみがあれば、えどのよるはじゅうぶんしあわせだった。"},
+                       {"text": "その屋台の風景は200年経った今も、駅前の赤提灯とおでん鍋にそのまま息づいている。", "say": "そのやたいのふうけいはにひゃくねんたったいまも、えきまえのあかちょうちんとおでんなべにそのままいきづいている。"},
+                       {"text": "もしあなたが江戸の夜の屋台へ迷い込んだら、この3つのうちどれで一杯やりたいですか？", "say": "もしあなたがえどのよるのやたいへまよいこんだら、このみっつのうちどれでいっぱいやりたいですか？"}]},
+        ],
+    }
+    checks.append((
+        # K3 jintai: enforces physiological metrics & bans preachy doctor pamphlet endings
+        any("physiological numbers" in p for p in custom.jintai_problems({
+            "style": "jintai", "kicker": "睡眠と男女の科学", "date": "2026-12-28", "pace": {"speed": 1.25},
+            "scenes": [{"value": f"項目{i}", "lines": [{"text": "実は寝つきが良いのではなく脳が限界を迎えて強制終了している危険な状態なのです。", "say": "じつはねつきがよいのではなくのうがげんかいをむかえてきょうせいしゅうりょうしているきけんなじょうたいなのです。", **({"quote": True} if i == 0 else {})}] * (3 if i < 3 else 2)} for i in range(6)],
+        }, extra_caption="あなたの周りにいますか？"))
+        # K4 yasei: rejects fake yellow lines lacking real Kansai-tsukkomi markers
+        and any("authentic Kansai-tsukkomi" in p for p in custom.yasei_problems({
+            **k04_v3_story,
+            "scenes": [{**sc, "lines": [({**ln, "text": "非常に珍しい深海生物です。", "say": "ひじょうにめずらしいしんかいせいぶつです。"} if ln.get("yellow") else ln) for ln in sc["lines"]]} for sc in k04_v3_scenes],
+        }))
+        # K5 ura: rejects abstract mindset stories lacking >=3 hard Yen/% arithmetic figures
+        and any(">= 3 concrete Yen / % arithmetic" in p for p in custom.ura_problems({
+            "style": "ura", "kicker": "裏マネー学", "date": "2026-12-28", "pace": {"speed": 1.22},
+            "searches": ["music:file:stories/media/music/kagaku-scifi-tension.mp3"], "music": {"pick": "1-1", "volume": 0.24},
+            "scenes": [
+                {"ura": {"hook_lead": "社長たちが語る", "hook_box": "お金持ちの思考の秘密", "modes": ["bw_red"]},
+                 "lines": [{"text": "社長たちが毎日大切にしているお金持ちの考え方と行動習慣には秘密があるのだ。", "say": "しゃちょうたちがまいにちたいせつにしているおかねもちのかんがえかたとこうどうしゅうかんにはひみつがあるのだ。"}] * 15},
+            ],
+        }))
+        # K6 showa_cinema: blocks dry Meiji cannon etymology detours
+        and any("dry textbook etymology" in p for p in custom.showa_cinema_problems({
+            **k06_v3_story,
+            "scenes": [k06_v3_scenes[0], {**k06_v3_scenes[1], "lines": [{"text": "ちなみに「半ドン」の語源は、明治時代に正午を知らせた大砲でした。", "say": "ちなみにはんドンのごげんはめいじじだいでした。"}, *k06_v3_scenes[1]["lines"][1:]]}, *k06_v3_scenes[2:]],
+        }))
+        # K7 okane: accepts @ensutoking authentic 〜んです / 〜なんですよね / 覚えておいてください register
+        and not custom.okane_problems({
+            "style": "okane", "date": "2026-12-28", "stage": "script", "pace": {"speed": 1.25},
+            "scenes": [
+                {"okane": {"stack": ["免許証の右端", "この数字が", "1以上の人は", "要注意です"], "circle": [0.68, 0.52, 0.09, 0.06]},
+                 "lines": [{"text": "運転免許証の一番右の数字、ここが1以上の人は知らないうちに損しているんです！", "say": "うんてんめんきょしょうのいちばんみぎのすうじ、ここがいちいじょうのひとはしらないうちにそんしているんです！"}]},
+                *[{"lines": [
+                    {"text": "結論から言うと5桁目で点数がわかるという噂は完全にガセネタなんですよね。", "say": "けつろんからいうとごけためでてんすうがわかるといううわさはかんぜんにガセネタなんですよね。"},
+                    {"text": "で、ここからが重要なんですけど12桁目が2以上だと審査で警戒されるんです。", "say": "で、ここからがじゅうようなんですけどじゅうにけためがにいじょうだとしんさでけいかいされるんです。"},
+                    {"text": "マイナンバーカードを出せば安心なのでぜひ覚えておいてください、コメントで教えてください！", "say": "マイナンバーカードをだせばあんしんなのでぜひおぼえておいてください、コメントでおしえてください！"},
+                ]} for _ in range(5)],
+            ],
+        })
+        # K8 edo: accepts @edotimetravelno2 一つ目は→二つ目は→三つ目は + documentary 常体, and blocks >75% 〜ました monotony
+        and not custom.validate(dict(k08_edotime_story), name="2026-12-28-kenh08-edotime")
+        and any("monotonous textbook" in p for p in custom.edo_problems({
+            **k08_edotime_story,
+            "scenes": [{**sc, "lines": [{"text": "一つ目も二つ目も4文と100円で職人が屋台で美味しく食べました。", "say": "ひとつめもふたつめもよんもんとひゃくえんでしょくにんがやたいでおいしくたべました。", **({"quote": True} if i == 0 and j == 0 else {})}
+                                       for j, _ in enumerate(sc["lines"])]} for i, sc in enumerate(k08_edotime_story["scenes"])],
+        }))
+        and any("childish endings" in p for p in custom.okane_problems({
+            "style": "okane", "date": "2026-12-28", "stage": "script", "pace": {"speed": 1.25},
+            "scenes": [
+                {"okane": {"stack": ["坂道の駐車", "順番を誤ると", "車を痛めます"], "circle": [0.5, 0.5, 0.1, 0.1]},
+                 "lines": [{"text": "坂道で車を停める時の順番3選！", "say": "さかみちでくるまをとめるときのじゅんばんさんせん！"}]},
+                {"lines": [{"text": "第3位はブレーキを踏んでキープするよ。", "say": "だいさんいはブレーキをふんでキープするよ。"}]},
+            ],
+        }))
+        and any("pure-kana" in p for p in custom.okane_problems({
+            "style": "okane", "date": "2026-12-28", "stage": "script", "pace": {"speed": 1.25},
+            "scenes": [
+                {"okane": {"stack": ["車のボタン", "冬に押すと", "大損します"], "circle": [0.5, 0.5, 0.1, 0.1]},
+                 "lines": [{"text": "冬のA/Cボタンは大損しているんです！", "say": "ふゆのA/Cボタンはだいそんしているんです！"}]},
+            ],
+        })),
+        "Viral scriptwriting gates lock K3 (@stream1886 metrics+myth), K4 (@animal_lovers2310 Kansai yellow), K5 (@burugori >=3 Yen math), K6 (no etymology), K7 (@ensutoking んです register), and K8 (@edotimetravelno2 一つ目..三つ目 + 常体)",
     ))
 
     failed = [what for passed, what in checks if not passed]

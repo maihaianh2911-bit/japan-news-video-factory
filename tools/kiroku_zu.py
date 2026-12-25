@@ -330,11 +330,12 @@ def place_label(draw, at, entry, colour=IVORY, size=44, gap=22, placed=None):
     need_h = (size + 42) if sub else (size + 10)
 
     def candidate(s, y_off=0):
+        safe_r = 888
         ys = max(435, min(1005, y + y_off)) if s in ("right", "left") else max(435, min(980, y + y_off))
         dx, dy = {"right": (gap, 0), "left": (-gap, 0), "above": (0, -gap), "below": (0, gap)}[s]
-        tx = max(28, min(W - 28, x + dx))
+        tx = max(28, min(safe_r, x + dx))
         if s in ("above", "below"):
-            tx = max(28 + need_w / 2, min(W - 28 - need_w / 2, x))
+            tx = max(28 + need_w / 2, min(safe_r - need_w / 2, x))
         if s == "right":
             x0, x1 = tx, tx + need_w
         elif s == "left":
@@ -350,12 +351,12 @@ def place_label(draw, at, entry, colour=IVORY, size=44, gap=22, placed=None):
         else:
             base_y = min(945, ys) + gap
             y0, y1 = base_y, base_y + need_h
-        in_bounds = (x0 >= 24 and x1 <= W - 24 and y0 >= 415 and y1 <= 1025)
+        in_bounds = (x0 >= 24 and x1 <= safe_r and y0 >= 415 and y1 <= 1025)
         return s, ys, tx, (x0, y0, x1, y1), in_bounds
 
     if side == "left" and x - gap - need_w < 28:
         side = "right"
-    elif side == "right" and x + gap + need_w > W - 28:
+    elif side == "right" and x + gap + need_w > 888:
         side = "left"
 
     opp = {"left": "right", "right": "left", "above": "below", "below": "above"}[side]
@@ -614,14 +615,16 @@ def kazu(spec):
     room = 305 if len(rows) > 1 else 430              # stands cleanly below KIROKU_TOP/era (y <= 418) and above y 1005
     columns = spec.get("columns")
     most = int(spec.get("most", 40))                  # the largest icon pitch allowed
+    safe_grid_w = 836
+    safe_r = 884
     if columns:
-        pitch = min(most, 990 // columns)
+        pitch = min(most, safe_grid_w // columns)
     else:                                             # the largest icons whose grid stands in the room
         pitch = next((size for size in range(most, 11, -1)
-                      if math.ceil(first["count"] / (990 // size)) * size <= room), 12)
-        columns = 990 // pitch
+                      if math.ceil(first["count"] / (safe_grid_w // size)) * size <= room), 12)
+        columns = safe_grid_w // pitch
     lines = math.ceil(first["count"] / columns)
-    grid_left = (W - columns * pitch) / 2 + pitch / 2
+    grid_left = 466 - (columns * pitch) / 2 + pitch / 2
     foot = top + lines * pitch
     second = rows[1] if len(rows) > 1 else None
     fill_time = spec.get("fill", min(2.2, seconds * 0.5))
@@ -664,12 +667,12 @@ def kazu(spec):
                 title = first.get("keep_label", title)
         digits = "".join(char for char in text if char.isdigit())
         counted = text.replace(digits, str(shown)) if digits else text
-        num_face = display(104 * S)
-        room1 = max(240, W - 148 - num_face.getlength(counted) / S)
-        sz1 = next((sz for sz in range(46, 25, -2) if serif(sz * S).getlength(title) <= room1 * S), 24)
-        label(draw, (60, 492), title, serif(sz1 * S), IVORY, "lm", stroke=3)
+        num_face = display(96 * S)
+        room1 = max(220, safe_r - 76 - num_face.getlength(counted) / S)
+        sz1 = next((sz for sz in range(44, 24, -2) if serif(sz * S).getlength(title) <= room1 * S), 24)
+        label(draw, (48, 492), title, serif(sz1 * S), IVORY, "lm", stroke=3)
         figure = (255, 226, 150) if keep is not None and fall > 0.5 else (255, 120, 104)
-        draw.text(((W - 60) * S, 526 * S), counted, font=num_face, fill=figure, anchor="rs",
+        draw.text((safe_r * S, 526 * S), counted, font=num_face, fill=figure, anchor="rs",
                   stroke_width=5 * S, stroke_fill=NAVY)
         if second:
             arrive = ease((moment - 0.1 - fill_time - 0.15) / 0.4)
@@ -677,13 +680,13 @@ def kazu(spec):
                 band = Image.new("RGBA", layer.size, (0, 0, 0, 0))
                 pen = ImageDraw.Draw(band)
                 y = foot + 42
-                pen.line((60 * S, y * S, (W - 60) * S, y * S), fill=(*GOLD, 200), width=3 * S)
+                pen.line((48 * S, y * S, safe_r * S, y * S), fill=(*GOLD, 200), width=3 * S)
                 sec_text = second.get("text", str(second["count"]))
-                sec_num_face = display(102 * S)
-                room2 = max(240, W - 148 - sec_num_face.getlength(sec_text) / S)
-                sz2 = next((sz for sz in range(46, 25, -2) if serif(sz * S).getlength(second["label"]) <= room2 * S), 24)
-                label(pen, (60, y + 60), second["label"], serif(sz2 * S), IVORY, "lm", stroke=3)
-                pen.text(((W - 60) * S, (y + 88) * S), sec_text, font=sec_num_face,
+                sec_num_face = display(94 * S)
+                room2 = max(220, safe_r - 76 - sec_num_face.getlength(sec_text) / S)
+                sz2 = next((sz for sz in range(44, 24, -2) if serif(sz * S).getlength(second["label"]) <= room2 * S), 24)
+                label(pen, (48, y + 60), second["label"], serif(sz2 * S), IVORY, "lm", stroke=3)
+                pen.text((safe_r * S, (y + 88) * S), sec_text, font=sec_num_face,
                          fill=IVORY, anchor="rs", stroke_width=5 * S, stroke_fill=NAVY)
                 if arrive < 1:
                     band.putalpha(band.getchannel("A").point(lambda level: round(level * arrive)))
@@ -716,19 +719,22 @@ def kurashi(spec):
         page = base.copy()
         layer = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0))
         d = ImageDraw.Draw(layer)
-        # Outer warm Washi-and-Sumi scroll panel inside y = 478..1172 (100% clear of top headline & bottom captions)
-        px0, py0, px1, py1 = 54 * S, 478 * S, (W - 54) * S, 1172 * S
+        # Safe-Zone locked Washi-and-Sumi scroll panel inside x = 44..888 (< 920 right-rail), y = 478..1172
+        px0, py0, px1, py1 = 44 * S, 478 * S, 888 * S, 1172 * S
+        cx_ku = (px0 + px1) // 2
+        ix0, ix1 = 68 * S, 864 * S
+        tx_l, tx_r = 88 * S, 844 * S
         d.rounded_rectangle((px0, py0, px1, py1), 22 * S, fill=(28, 22, 16, 238), outline=(*GOLD, 215), width=3 * S)
         d.rounded_rectangle((px0 + 10 * S, py0 + 10 * S, px1 - 10 * S, py1 - 10 * S), 16 * S,
                             outline=(220, 184, 108, 95), width=2 * S)
         # Heading banner at top of panel
         hy = 528 * S
-        d.rounded_rectangle((84 * S, 496 * S, (W - 84) * S, 560 * S), 10 * S, fill=(146, 26, 20, 245))
-        h_sz = next((sz for sz in range(42, 26, -2) if display(sz * S).getlength(heading) <= 860 * S), 26)
-        d.text(((W // 2) * S, hy), heading, font=display(h_sz * S), fill=(255, 248, 231, 255), anchor="mm")
+        d.rounded_rectangle((ix0, 496 * S, ix1, 560 * S), 10 * S, fill=(146, 26, 20, 245))
+        h_sz = next((sz for sz in range(40, 24, -2) if display(sz * S).getlength(heading) <= 756 * S), 24)
+        d.text((cx_ku, hy), heading, font=display(h_sz * S), fill=(255, 248, 231, 255), anchor="mm")
 
         if mode == "madori" and rooms:
-            rx0, ry0, rx1, ry1 = 92 * S, 586 * S, (W - 92) * S, (1096 if foot_note else 1134) * S
+            rx0, ry0, rx1, ry1 = 76 * S, 586 * S, 856 * S, (1096 if foot_note else 1134) * S
             rw, rh = rx1 - rx0, ry1 - ry0
             for idx, rm in enumerate(rooms):
                 appear = out_cubic((moment - 0.12 - idx * 0.28) / 0.45)
@@ -750,13 +756,13 @@ def kurashi(spec):
                 cx, cy = (x0 + x1) // 2, (y0 + y1) // 2
                 nm = rm.get("name", "")
                 sb = rm.get("sub", "")
-                box_w = max(120, (x1 - x0) // S - 24)
-                nsz = next((sz for sz in range(42, 26, -2) if display(sz * S).getlength(nm) <= box_w * S), 26)
+                box_w = max(104, (x1 - x0) // S - 20)
+                nsz = next((sz for sz in range(40, 24, -2) if display(sz * S).getlength(nm) <= box_w * S), 24)
                 d.text((cx, cy - (22 * S if sb else 0)), nm, font=display(nsz * S),
                        fill=(255, 252, 240, round(255 * appear)), anchor="mm",
                        stroke_width=4 * S, stroke_fill=(18, 12, 8, round(245 * appear)))
                 if sb:
-                    ssz = next((sz for sz in range(32, 22, -2) if display(sz * S).getlength(sb) <= box_w * S), 22)
+                    ssz = next((sz for sz in range(30, 20, -2) if display(sz * S).getlength(sb) <= box_w * S), 20)
                     scol = (255, 224, 112) if accent else (244, 237, 221)
                     d.text((cx, cy + 26 * S), sb, font=display(ssz * S),
                            fill=(*scol, round(255 * appear)), anchor="mm",
@@ -775,34 +781,34 @@ def kurashi(spec):
                 accent = bool(row.get("accent"))
                 c_fill = (52, 26, 20, round(228 * appear)) if accent else (40, 32, 24, round(215 * appear))
                 c_out = (*(RED if accent else GOLD), round(210 * appear))
-                d.rounded_rectangle((84 * S, cy0, (W - 84) * S, cy1), 14 * S, fill=c_fill, outline=c_out, width=2 * S)
+                d.rounded_rectangle((ix0, cy0, ix1, cy1), 14 * S, fill=c_fill, outline=c_out, width=2 * S)
                 lbl_txt = row.get("label", "")
                 edo_txt = row.get("edo", "")
                 mod_txt = row.get("modern", "")
                 mid_y = (cy0 + cy1) // 2 - (12 * S if "share" in row else 0)
-                lsz = next((sz for sz in range(38, 26, -2) if display(sz * S).getlength(lbl_txt) <= 390 * S), 26)
-                d.text((108 * S, mid_y), lbl_txt, font=display(lsz * S),
+                lsz = next((sz for sz in range(36, 23, -2) if display(sz * S).getlength(lbl_txt) <= 350 * S), 23)
+                d.text((tx_l, mid_y), lbl_txt, font=display(lsz * S),
                        fill=(*IVORY, round(255 * appear)), anchor="lm", stroke_width=3 * S, stroke_fill=(12, 9, 7, round(245 * appear)))
                 val_str = f"{edo_txt} → {mod_txt}" if edo_txt and mod_txt else (mod_txt or edo_txt)
-                vsz = next((sz for sz in range(42, 26, -2) if display(sz * S).getlength(val_str) <= 450 * S), 26)
+                vsz = next((sz for sz in range(40, 23, -2) if display(sz * S).getlength(val_str) <= 390 * S), 23)
                 vcol = (255, 214, 92) if accent else (246, 228, 178)
-                d.text(((W - 108) * S, mid_y), val_str, font=display(vsz * S),
+                d.text((tx_r, mid_y), val_str, font=display(vsz * S),
                        fill=(*vcol, round(255 * appear)), anchor="rm", stroke_width=4 * S, stroke_fill=(12, 9, 7, round(245 * appear)))
                 if "share" in row:
                     bar_y = cy1 - 22 * S
-                    bar_w = (W - 216) * S
-                    d.rounded_rectangle((108 * S, bar_y - 6 * S, 108 * S + bar_w, bar_y + 6 * S), 6 * S,
+                    bar_w = tx_r - tx_l
+                    d.rounded_rectangle((tx_l, bar_y - 6 * S, tx_l + bar_w, bar_y + 6 * S), 6 * S,
                                         fill=(20, 15, 12, round(210 * appear)))
                     fill_w = max(14 * S, round(bar_w * clamp(float(row["share"])) * appear))
                     bcol = (232, 74, 58) if accent else (220, 184, 108)
-                    d.rounded_rectangle((108 * S, bar_y - 6 * S, 108 * S + fill_w, bar_y + 6 * S), 6 * S,
+                    d.rounded_rectangle((tx_l, bar_y - 6 * S, tx_l + fill_w, bar_y + 6 * S), 6 * S,
                                         fill=(*bcol, round(245 * appear)))
 
         if foot_note:
             f_ap = ease((moment - 0.55) / 0.4)
             if f_ap > 0:
-                fsz = next((sz for sz in range(31, 22, -1) if display(sz * S).getlength(foot_note) <= 880 * S), 22)
-                d.text(((W // 2) * S, 1134 * S), foot_note, font=display(fsz * S),
+                fsz = next((sz for sz in range(29, 20, -1) if display(sz * S).getlength(foot_note) <= 780 * S), 20)
+                d.text((cx_ku, 1134 * S), foot_note, font=display(fsz * S),
                        fill=(242, 222, 168, round(245 * f_ap)), anchor="mm")
 
         smooth = layer.resize((W, H), Image.Resampling.LANCZOS)

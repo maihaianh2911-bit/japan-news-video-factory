@@ -103,8 +103,8 @@ SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1}, "�
          "人体の衝撃科学": {3}, "脳と睡眠の謎": {3}, "体の不思議チェック": {3}, "体内ミクロ科学": {3}, "睡眠と男女の科学": {3},
          "野生と深海の謎": {4}, "生き物の衝撃科学": {4}, "深海モンスター図鑑": {4}, "昭和の物語": {4},
          "社会の裏ルール": {5}, "裏マネー学": {5}, "昔ばなし裏録": {5},
-         "昭和レトロ": {6}, "バブル時代": {6},
-         "江戸秘録": {8}, "江戸の暮らし": {8}, "江戸の裏知識": {8},
+         "昭和レトロ": {6}, "昭和の常識": {6}, "昭和の学校": {6}, "バブル時代": {6},
+         "江戸秘録": {8}, "江戸の暮らし": {8}, "江戸の裏知識": {8}, "江戸の食と物価": {8},
          "食と健康の裏知識": {9}, "神社の作法": {10}, "日本の禁忌": {10}, "神社の裏知識": {10}, "冠婚葬祭の作法": {10}, "聖域と禁足地": {10},
          "旅と乗り物の裏知識": {11}, "世界の衝撃雑学": {11}, "ホテルと空港の謎": {11}, "鉄道と新幹線の謎": {11},
          "2chスカッと": {12}, "家族の修羅場": {12}, "遺産相続スカッと": {12},
@@ -258,10 +258,14 @@ def kind_problems(story, name, number, repo):
         if story_date >= K1_KOSHITSU_FROM and (story.get("kicker") or "").strip() != "裏マネー学":
             hard.append((f'channel 5 requires "kicker": "裏マネー学" (got {story.get("kicker")!r})',
                          f'kênh 5 bắt buộc gắn con dấu "裏マネー学" (hiện là {story.get("kicker")!r})'))
-    allowed_k6 = ("showa_cinema", "kiroku") if v3 else ("kiroku",)
-    if number == 6 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") not in allowed_k6:
-        hard.append((f'channel 6 requires "style" in {allowed_k6!r} (got {story.get("style")!r})',
-                     f'kênh 6 bắt buộc dùng khung {allowed_k6!r} (hiện là {story.get("style")!r})'))
+    allowed_k6 = ("showa_cinema",) if story_date >= K1_KOSHITSU_FROM else (("showa_cinema", "kiroku") if v3 else ("kiroku",))
+    if number == 6 and story_date >= K1_MAGAZINE_FROM and not story.get("trial"):
+        if story.get("style") not in allowed_k6:
+            hard.append((f'channel 6 requires "style" in {allowed_k6!r} (got {story.get("style")!r})',
+                         f'kênh 6 bắt buộc dùng khung {allowed_k6!r} (hiện là {story.get("style")!r})'))
+        if story_date >= K1_KOSHITSU_FROM and (story.get("kicker") or "").strip() not in ("昭和レトロ", "昭和の常識", "昭和の学校", "バブル時代"):
+            hard.append((f'channel 6 requires "kicker" in 昭和レトロ / 昭和の常識 / 昭和の学校 / バブル時代 (got {story.get("kicker")!r})',
+                         f'kênh 6 bắt buộc gắn con dấu 昭和レトロ / 昭和の常識 / 昭和の学校 / バブル時代 (hiện là {story.get("kicker")!r})'))
     if number == 7 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") != "okane":
         hard.append((f'channel 7 requires "style": "okane" (got {story.get("style")!r})',
                      f'kênh 7 bắt buộc dùng khung "style": "okane" (hiện là {story.get("style")!r})'))
@@ -269,9 +273,9 @@ def kind_problems(story, name, number, repo):
         if story.get("style") != "edo":
             hard.append((f'channel 8 requires "style": "edo" (got {story.get("style")!r})',
                          f'kênh 8 bắt buộc dùng khung "style": "edo" (hiện là {story.get("style")!r})'))
-        if (story.get("kicker") or "").strip() not in ("江戸秘録", "江戸の暮らし", "江戸の裏知識"):
-            hard.append((f'channel 8 requires "kicker" in 江戸秘録 / 江戸の暮らし / 江戸の裏知識 (got {story.get("kicker")!r})',
-                         f'kênh 8 bắt buộc gắn con dấu 江戸秘録 / 江戸の暮らし / 江戸の裏知識 (hiện là {story.get("kicker")!r})'))
+        if (story.get("kicker") or "").strip() not in ("江戸秘録", "江戸の暮らし", "江戸の裏知識", "江戸の食と物価"):
+            hard.append((f'channel 8 requires "kicker" in 江戸秘録 / 江戸の暮らし / 江戸の裏知識 / 江戸の食と物価 (got {story.get("kicker")!r})',
+                         f'kênh 8 bắt buộc gắn con dấu 江戸秘録 / 江戸の暮らし / 江戸の裏知識 / 江戸の食と物価 (hiện là {story.get("kicker")!r})'))
     if number == 9 and story_date >= K1_MAGAZINE_FROM and not story.get("trial"):
         if story.get("style") != "shoku":
             hard.append((f'channel 9 requires "style": "shoku" (got {story.get("style")!r})',

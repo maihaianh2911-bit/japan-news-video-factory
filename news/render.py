@@ -2193,7 +2193,7 @@ def meiga_label(words):
     draw = ImageDraw.Draw(layer)
     family = style.family if (style.kagaku or style.yasei or style.okane or style.shoku or style.tabi or style.jintai) else "Serif"
     mark = uchu_mark()
-    is_safe_2t = bool(style.kagaku or style.jintai)
+    is_safe_2t = bool(style.kagaku or style.jintai or style.edo)
     max_big = (68 if style.edo else 70 if style.jinja else 72 if style.shoku
                else 72 if style.tabi else 76 if style.jintai
                else 78 if style.kagaku else (92 if family == "Sans" else 96))
@@ -2232,7 +2232,7 @@ def meiga_label(words):
                     else shoku_font(small_size) if style.shoku else face_of(family, small_size, True))
         while is_safe_2t and small_size > 24 and sub_face.getlength(words_small) > 756:
             small_size -= 2
-            sub_face = tabi_font(small_size)
+            sub_face = mincho_font(small_size) if (style.edo or style.jinja) else tabi_font(small_size)
         draw_marked_row(draw, y + 4, words_small, sub_face, sub_colour, sub_colour,
                         6 if (style.kagaku or style.edo or style.shoku or style.jinja or style.tabi or style.jintai) else 5, "#050505")
     soft = ImageChops.offset(layer.getchannel("A"), 0, 7).filter(ImageFilter.GaussianBlur(10))
@@ -2527,7 +2527,7 @@ def uchu_edge_ribbon(words):
             row1_col = "#fffbeb"
         badge_face = face_fn(25)
         badge_w = round(badge_face.getlength(badge_txt)) + 28
-        body_room = 792 - badge_w - 36
+        body_room = 748 - badge_w - 36
         one_line = clean.replace("｜", "・").replace("|", "・").strip()
         sz = 30
         while sz > 15 and face_fn(sz).getlength(one_line) > body_room:
@@ -2539,7 +2539,7 @@ def uchu_edge_ribbon(words):
                 sz -= 1
         body_face = face_fn(sz)
         rw = min(body_room, round(body_face.getlength(one_line)))
-        pill_w = min(792, badge_w + rw + 38)
+        pill_w = min(748, badge_w + rw + 38)
         pill_h = 58
         layer = Image.new("RGBA", (pill_w, pill_h), (0, 0, 0, 0))
         draw = ImageDraw.Draw(layer)
@@ -2550,7 +2550,8 @@ def uchu_edge_ribbon(words):
         text_sub = Image.new("RGBA", (text_clip_w, pill_h), (0, 0, 0, 0))
         ImageDraw.Draw(text_sub).text((max(0, (text_clip_w - rw) // 2), pill_h // 2), one_line, font=body_face, fill=row1_col, anchor="lm")
         layer.alpha_composite(text_sub, (8 + badge_w + 12, 0))
-        return layer, ((W - pill_w) // 2, 1394)
+        rib_x = max(44, min(KAGAKU_SAFE_RIGHT - pill_w, round(KAGAKU_SAFE_CX - pill_w / 2)))
+        return layer, (rib_x, 1394)
     clean = clean.replace("｜", "／")
     family = style.family if (style.kagaku or style.yasei or style.okane or style.shoku or style.tabi or style.jintai) else "Serif"
     fitted, size = fit(clean, 910, 36, 1, smallest=26)
@@ -2926,7 +2927,7 @@ def uchu_layout(beat, release, has_photo):
     image = Image.new("RGB", (W, H), "#03040a")
     if beat.value:
         top_text = beat.value
-        if style.kagaku or style.jintai:
+        if style.kagaku or style.jintai or style.edo:
             top_text = top_text.split("｜")[0].strip()
             if beat.headline:
                 clean_head = beat.headline.replace("\n", " ").strip()
@@ -5333,7 +5334,7 @@ _SCENE_HAS_RIBBON = False
 def _kagaku_caption_layers(style_key: str, keywords_key: tuple, caption: str) -> tuple[Image.Image, Image.Image, Image.Image, list[list[float]], int]:
     """Pre-render Safe-Zone (backdrop_plate, pale_text, active_text, char_x_edges, box_height) (`cx = 486` on kagaku/jintai so `x < 888`)."""
     _, bg_rgba, border_rgba, shine_rgba, mark_hex = _clean_2tier_palette()
-    is_k2 = style_key in ("kagaku", "jintai")
+    is_k2 = style_key in ("kagaku", "jintai", "edo")
     rows = [r for r in caption.splitlines() if r.strip()] or [""]
     cap_size = 60 if is_k2 else 56
     max_row_w = 692 if is_k2 else 736
@@ -5675,7 +5676,7 @@ def draw_nazo_quote(image, line, age, hook):
         line = line.rstrip("、")
     if is_clean_2tier_style():
         _, bg_rgba, _, _, mark_hex = _clean_2tier_palette()
-        is_k2 = bool(style.kagaku or style.jintai)
+        is_k2 = bool(style.kagaku or style.jintai or style.edo)
         fit_w = 688 if is_k2 else 728
         max_row_w = 696 if is_k2 else 736
         words, size = fit(line, fit_w, 62 if is_k2 else 60, 3, smallest=44 if is_k2 else 42)

@@ -516,6 +516,7 @@ def validate(data, name=None):
         problems += yasei_problems(data)
         problems += ura_problems(data)
         problems += kiroku_problems(data)
+        problems += showa_cinema_problems(data)
         problems += okane_problems(data)
         problems += edo_problems(data)
         problems += shoku_problems(data)
@@ -624,20 +625,52 @@ URA_BW_TRIGGERS = ("本当に怖いのは", "本当に残酷なのは", "ここ�
 URA_V2_FROM = "2026-12-28"
 YASEI_V3_FROM = "2026-12-28"
 JINTAI_V3_FROM = "2026-12-28"
+SHOWA_V3_FROM = "2026-12-28"
+OKANE_V3_FROM = "2026-12-28"
+EDO_V3_FROM = "2026-12-28"
+SHOWA_SEALS = {"昭和レトロ", "昭和の常識", "昭和の学校", "バブル時代"}
+SHOWA_WWII_OVERLAP = (
+    "戦艦大和", "特攻隊", "神風特攻", "原爆投下", "ミッドウェー海戦", "太平洋戦争",
+    "東京大空襲", "終戦の聖断", "東條英機", "山本五十六", "ガダルカナル", "インパール",
+)
+SHOWA_DRY_ETYMOLOGY = ("語源は", "語源をたどると", "統計によると", "調査データによると")
+SHOWA_HOOK_TRIGGERS = ("もう一度味わいたい", "今じゃ考えられない", "今ではありえない", "昭和", "バブル", "覚えています", "知っています", "当たり前", "懐かしい")
+SHOWA_ANCHOR_RE = re.compile(r"(?:\d+\s*(?:円|万円|%|％|年代|年|時間目|時|分|歳|回|選|つ目)|昭和\d+|バブル)")
 YASEI_SEALS = {"野生と深海の謎", "生き物の衝撃科学", "深海モンスター図鑑"}
+YASEI_KANSAI_MARKERS = (
+    "やん", "やろ", "やで", "ねん", "へん", "かい", "やないか", "すぎ", "なんで",
+    "！？", "!?", "バグ", "ツッコミ", "無理", "おる", "とる", "わ！", "や！", "ぞ！",
+)
+YASEI_SCALE_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:m|メートル|cm|センチ|mm|ミリ|トン|kg|キロ|g|グラム|倍|%|％|万|億|年|秒|分|時間|日|℃|度|気圧|ボルト|V|km)")
+YASEI_PREACHY_ENDINGS = ("自然を大切に", "環境を守り", "地球環境について", "いかがでしたか", "いかがでしょうか")
 URA_DRY_LAW_LECTURES = (
     "平成15年のルール改正", "日本の労働法では", "労働基準法では", "法律で定められて",
     "経費として計上", "利益を圧縮", "法人口座", "キャッシュフロー", "損金算入", "減価償却", "課税所得", "B2B",
+    "モチベーション", "ポジティブ思考", "引き寄せの法則", "朝活で人生", "成功マインド",
 )
+URA_MONEY_MATH_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:万円|億円|兆円|円|%|％|割|倍)")
+URA_ACTOR_ANCHORS = ("社長", "富豪", "金持ち", "店", "オーナー", "銀行", "税務署", "会社", "カード", "家賃", "客", "男", "プロ", "素人", "資産", "税金")
 URA_WEAK_TRIVIA_HOOKS = ("見たことはないだろうか", "見たことないだろうか", "ご存じだろうか", "ご存知だろうか")
 URA_PREACHY_ENDINGS = ("明細の引かれた金額を嘆くより", "嘆くより、", "賢く買い物をしよう", "家計を見直そう")
 KIROKU_ZU_RE = re.compile(r"(?:^|/|:)(?:chizu|kazu|sunpou|kurashi|bukka|madori|jintai|map|zu)[-_]", re.I)
 OKANE_DIRECT_BODY_RE = re.compile(r"^(?:「)?(?:第[0-9０-９一二三四五]+位|[1１]つ目|まず[1１]つ目|①|実はこの|結論から)")
-OKANE_STIFF_ENDINGS = ("覚えておいてください", "いかがでしたか", "いかがでしょうか", "参考になれば幸いです")
+OKANE_STIFF_ENDINGS = ("いかがでしたか", "いかがでしょうか", "参考になれば幸いです")
 OKANE_SPOKEN_MARKERS = ("だよ", "だね", "注意して", "気をつけて", "確認してね", "チェックして", "見てみて", "してみて", "なんだ", "ちゃう", "知ってた")
-EDO_SEALS = {"江戸秘録", "江戸の暮らし", "江戸の裏知識"}
+OKANE_V3_ENSUTOKING_MARKERS = (
+    "んです", "なんですよね", "なんですけど", "んですね", "ヤバいです", "やばいです",
+    "じゃないでしょうか", "教えてください", "覚えておきましょう", "覚えておいてください",
+    "注意してください", "チェックしてみて", "確認してみて", "見てみてください",
+)
+OKANE_V3_CHILDSPEAK_RE = re.compile(r"(?:だよ|だね|するよ|なるよ|でるよ|ちゃうよ|動くんだ|食うんだ|みてね|してね)[。！？!?」』）)\s]*$")
+PURE_SAY_BAD_CHAR_RE = re.compile(r"[\u4e00-\u9fffA-Za-z0-9０-９]")
+OKANE_MYTH_MARKERS = ("実は", "違", "ガセ", "間違い", "間違え", "勘違い", "思っている人", "思われがち", "知らない", "損")
+OKANE_STAKE_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:万円|億円|円|%|％|割|点|倍|秒|分|時間|年|桁|度|℃|W|ワット)")
+OKANE_CTA_MARKERS = ("保存", "コメント", "教えて", "チェック", "確認", "見てみて")
+EDO_SEALS = {"江戸秘録", "江戸の暮らし", "江戸の裏知識", "江戸の食と物価"}
+EDO_UNIT_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:文|両|分|朱|合|升|俵|石|円|万円|人|万人|倍|年|時間|キロ|km|m|メートル|センチ|cm|割|%|％|選)")
 EDO_SLOW_PREAMBLES = ("江戸時代の人々は", "江戸時代の暮らしは", "かつての日本では", "歴史の授業では", "昔の人々は")
 EDO_ABSTRACT_ENDINGS = ("裏で縛り続けていたのです", "今に伝えているのです", "歴史に刻まれているのです", "考えさせられます", "いかがでしたか", "いかがでしょうか")
+EDO_V3_ABSTRACT_ENDINGS = ("今に伝えています", "受け継がれているのです", "語り継がれています", "伝えられています")
 SHOKU_BRAND_TABOO = (
     "スジャータ", "ベターハーフ", "パスコ", "山崎製パン", "ヤマザキ", "フジパン", "シャウエッセン",
     "伊藤ハム", "日本ハム", "丸大ハム", "明治ブルガリア", "森永乳業", "ヤクルト", "カルビー", "フルグラ",
@@ -651,7 +684,13 @@ TABI_SLOW_PREAMBLES = ("旅行に行くときに", "海外旅行が好きな皆�
 JINTAI_SEALS = {"人体の衝撃科学", "脳と睡眠の謎", "体の不思議チェック", "体内ミクロ科学", "睡眠と男女の科学"}
 JINTAI_SLOW_PREAMBLES = ("人間の体には", "私たちの体には", "健康のために大切な", "皆さんは毎日", "普段何気なく")
 JINTAI_SOFT_HOOKS_V3 = ("たことはありませんか", "感じたことはありませんか", "経験はありませんか")
-JINTAI_POETIC_ENDINGS_V3 = ("体の記憶まで一緒に震えている", "祖先の記憶が隠されて", "静かに教えてくれているのです", "太古の祖先", "祖先の記憶")
+JINTAI_POETIC_ENDINGS_V3 = (
+    "体の記憶まで一緒に震えている", "祖先の記憶が隠されて", "静かに教えてくれているのです", "太古の祖先", "祖先の記憶",
+    "規則正しい生活を", "バランスの良い食事", "適度な運動を心がけ", "いかがでしたか", "いかがでしょうか",
+)
+JINTAI_MYTH_MARKERS = ("実は", "ではなく", "勘違い", "思われがち", "普通", "通常", "本当は", "逆に", "意外")
+JINTAI_METRIC_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:%|％|割|人に1人|分|秒|時間|倍|kg|キロ|g|℃|度|歳|万|億|m|ミリ|センチ|cm|Hz)")
+JINTAI_SHARE_CHECK_MARKERS = ("あなた", "身近に", "パートナー", "周り", "家族", "チェック", "試して", "確かめて", "何分", "いくつ", "？", "?")
 JINTAI_BANNED_META_RE = re.compile(
     r"(?<![A-Za-z])(?:goosebumps[\s_-]*in[\s_-]*cat|cat|kitten|dog|puppy|monkey|chimpanzee|klangfigur|chladni"
     r"|otoscop[A-Za-z]*|tympanic[\s_-]*membrane|eardrum|histolog[A-Za-z]*|h&e[\s_-]*stain|cadaver|autopsy)(?![A-Za-z])",
@@ -762,6 +801,10 @@ def kagaku_problems(data):
                 for cliche in KAGAKU_BANNED_CLICHES:
                     if cliche in txt:
                         problems.append(f'scene {s_idx}, line {l_idx}: "kagaku" v2.0 bans overused cliché {cliche!r}')
+                if v3 and isinstance(ln, dict):
+                    raw_say = ln.get("say")
+                    if not isinstance(raw_say, str) or not raw_say.strip() or PURE_SAY_BAD_CHAR_RE.search(raw_say):
+                        problems.append(f'scene {s_idx}, line {l_idx}: "kagaku" v3.0 requires an explicit pure-kana "say" (no Kanji/ASCII digits/letters) for exact VOICEVOX pronunciation & >=60s mora count')
                 if v3 and isinstance(ln, dict) and ln.get("say"):
                     for src_word, bad_kana in KAGAKU_SAY_TYPO_PAIRS:
                         if src_word in txt and bad_kana in say_val:
@@ -896,18 +939,38 @@ def yasei_problems(data):
             problems.append(f'"yasei" v3.0 requires brisk pace.speed in 1.20..1.28 (got {spd})')
         spoken_y: list[str] = []
         say_y: list[str] = []
+        kansai_yellow_hits = 0
         for s_i, sc in enumerate(scenes, 1):
             for l_i, ln in enumerate(sc.get("lines") or [], 1):
                 t_val = (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
                 s_val = t_val if isinstance(ln, str) else str(ln.get("say") or t_val)
+                is_yel = isinstance(ln, dict) and bool(ln.get("yellow") or ln.get("strong"))
                 spoken_y.append(t_val)
                 say_y.append(s_val)
                 if len(t_val) > 46:
                     problems.append(f'scene {s_i}, line {l_i}: "yasei" v3.0 requires punchy variety lines <= 46 chars so captions never clip Safe-Zone (got {len(t_val)})')
+                if is_yel:
+                    if len(t_val) > 38:
+                        problems.append(f'scene {s_i}, line {l_i}: "yasei" v3.0 yellow Kansai punchline must be crisp <= 38 chars (got {len(t_val)})')
+                    if any(km in t_val for km in YASEI_KANSAI_MARKERS):
+                        kansai_yellow_hits += 1
+                for pr_y in YASEI_PREACHY_ENDINGS:
+                    if pr_y in t_val:
+                        problems.append(f'scene {s_i}, line {l_i}: "yasei" v3.0 bans preachy nature-pamphlet cliché {pr_y!r}')
+                if not isinstance(ln, dict) or not isinstance(ln.get("say"), str) or not ln["say"].strip() or PURE_SAY_BAD_CHAR_RE.search(ln["say"]):
+                    problems.append(f'scene {s_i}, line {l_i}: "yasei" v3.0 requires an explicit pure-kana "say" (no Kanji/ASCII digits/letters) for exact VOICEVOX pronunciation & >=60s mora count')
                 if isinstance(ln, dict) and ln.get("say"):
                     for src_word, bad_kana in (*KAGAKU_SAY_TYPO_PAIRS, ("離乳食", "りゅうしょく")):
                         if src_word in t_val and bad_kana in s_val:
                             problems.append(f'scene {s_i}, line {l_i}: "say" contains kana typo {bad_kana!r} for {src_word!r}')
+        if kansai_yellow_hits < 4:
+            problems.append(
+                f'"yasei" v3.0 requires >= 4 "yellow": true lines with authentic Kansai-tsukkomi phrasing '
+                f'(〜やん！ / 〜やろ！ / 〜へん / 〜すぎ / なんで〜！？; got {kansai_yellow_hits})'
+            )
+        joined_y = " ".join(spoken_y)
+        if len(YASEI_SCALE_RE.findall(joined_y)) < 2:
+            problems.append('"yasei" v3.0 requires >= 2 concrete physical scale numbers (e.g. 3000m, 10メートル, 2トン, 80km, 300気圧) to set up Kansai contrasts')
         tot_c = len("".join(spoken_y))
         tot_m = _count_say_moras("".join(say_y))
         if tot_c < 490 or tot_m < 620:
@@ -1049,6 +1112,8 @@ def ura_problems(data, extra_caption=""):
                 s_val = txt if isinstance(ln, str) else str(ln.get("say") or txt)
                 ura_spoken.append(txt)
                 ura_says.append(s_val)
+                if not isinstance(ln, dict) or not isinstance(ln.get("say"), str) or not ln["say"].strip() or PURE_SAY_BAD_CHAR_RE.search(ln["say"]):
+                    problems.append(f'scene {sc_num}, line {ln_num}: Channel 5 v2.5 requires an explicit pure-kana "say" (no Kanji/ASCII digits/letters) for exact VOICEVOX pronunciation & >=60s mora count')
                 if len(txt) > 46:
                     problems.append(f'scene {sc_num}, line {ln_num}: Channel 5 v2.0+ requires punchy sentences <= 46 chars (got {len(txt)})')
                 for dry in URA_DRY_LAW_LECTURES:
@@ -1059,11 +1124,21 @@ def ura_problems(data, extra_caption=""):
                         problems.append(f'scene {sc_num}, line {ln_num}: Channel 5 v2.0 bans preachy household-budget moralizing ({preach!r}); close with a cold KUROMEN wealth-rule insight')
         tot_uc = len("".join(ura_spoken))
         tot_um = _count_say_moras("".join(ura_says))
+        if len(ura_spoken) < 15:
+            problems.append(f'Channel 5 v2.5 requires >= 15 brisk story lines across the money mechanism, got {len(ura_spoken)}')
         if tot_uc < 490 or tot_um < 620:
             problems.append(
                 f'Channel 5 v2.0+ 1-minute monetization lock requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
                 f'(got {tot_uc} chars, {tot_um} moras)'
             )
+        ura_blob = " ".join(ura_spoken)
+        if len(URA_MONEY_MATH_RE.findall(ura_blob)) < 3:
+            problems.append(
+                'Channel 5 v2.5 (@burugori_official / @akamen_money viral script law) requires >= 3 concrete Yen / % arithmetic figures '
+                '(e.g. 1500万円, 500万円, 3%, 月64万円) — abstract mindset essays without hard money math are banned'
+            )
+        if not any(act in ura_blob for act in URA_ACTOR_ANCHORS):
+            problems.append('Channel 5 v2.5 requires a concrete money actor/setting (e.g. 社長, 富豪, 店, 銀行, 税務署, カード)')
         searches_u = data.get("searches") or []
         music_u = data.get("music")
         if not isinstance(music_u, dict) or not music_u.get("pick"):
@@ -1149,6 +1224,98 @@ def kiroku_problems(data):
     return problems
 
 
+def showa_cinema_problems(data, extra_caption=""):
+    """Channel 6 ('style': 'showa_cinema' v3.0) Showa Retro & Bubble Nostalgia (1955–1995) viral & Safe-Zone gates."""
+    if data.get("style") != "showa_cinema" or data.get("trial"):
+        return []
+    d_str = data.get("date") if isinstance(data.get("date"), str) else ""
+    if len(d_str) < 10 or d_str[:10] < SHOWA_V3_FROM:
+        return []
+    problems: list[str] = []
+    fx = data.get("fx") if isinstance(data.get("fx"), dict) else {}
+    if fx.get("enhance") is False:
+        problems.append('"showa_cinema" must not set "fx.enhance": false (keep Showa & Bubble era visuals crisp)')
+    kicker = (data.get("kicker") or "").strip()
+    if kicker not in SHOWA_SEALS:
+        problems.append(f'"showa_cinema" v3.0 requires "kicker" in {sorted(SHOWA_SEALS)!r}, got {data.get("kicker")!r}')
+    mh = (data.get("masthead") or "").strip()
+    mh_flat = mh.replace("\n", "").strip()
+    if not mh_flat or len(mh_flat) > 28 or len([r for r in mh.splitlines() if r.strip()]) > 2:
+        problems.append('"showa_cinema" v3.0 requires a concise 1–2 row "masthead" (1–28 non-newline chars) so top header fits Safe-Zone x < 892')
+    scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
+    if len(scenes) < 6:
+        problems.append(f'"showa_cinema" v3.0 requires >= 6 nostalgic story scenes, got {len(scenes)}')
+    pace = data.get("pace") if isinstance(data.get("pace"), dict) else {}
+    spd = float(pace.get("speed", 1.18))
+    if not (1.16 <= spd <= 1.28):
+        problems.append(f'"showa_cinema" v3.0 requires brisk VOICEVOX pace.speed in 1.16..1.28 (got {spd})')
+
+    spoken_s: list[str] = []
+    says_s: list[str] = []
+    for sc_i, sc in enumerate(scenes, 1):
+        era_s = str(sc.get("era") or "").strip()
+        if len(era_s) > 14:
+            problems.append(f'scene {sc_i}: "showa_cinema" v3.0 "era" badge must be <= 14 chars to stay inside Safe-Zone x < 892 (got {era_s!r})')
+        for ln_i, ln in enumerate(sc.get("lines") or [], 1):
+            t_val = (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
+            s_val = t_val if isinstance(ln, str) else str(ln.get("say") or t_val)
+            spoken_s.append(t_val)
+            says_s.append(s_val)
+            if sc_i == 1 and ln_i == 1:
+                for filler in KAGAKU_FILLER_HOOKS:
+                    if filler in t_val:
+                        problems.append(f'scene 1, line 1: "showa_cinema" bans textbook filler hook {filler!r}')
+            if not isinstance(ln, dict) or not isinstance(ln.get("say"), str) or not ln["say"].strip() or PURE_SAY_BAD_CHAR_RE.search(ln["say"]):
+                problems.append(f'scene {sc_i}, line {ln_i}: "showa_cinema" v3.0 requires an explicit pure-kana "say" (no Kanji/ASCII digits/letters) for exact VOICEVOX pronunciation & >=60s mora count')
+            if len(t_val) > 46:
+                problems.append(f'scene {sc_i}, line {ln_i}: "showa_cinema" v3.0 requires punchy lines <= 46 chars (got {len(t_val)})')
+            for dry_et in SHOWA_DRY_ETYMOLOGY:
+                if dry_et in t_val:
+                    problems.append(f'scene {sc_i}, line {ln_i}: "showa_cinema" v3.0 bans dry textbook etymology detours ({dry_et!r}); keep 100% sensory Showa nostalgia')
+    if len(spoken_s) < 15:
+        problems.append(f'"showa_cinema" v3.0 requires >= 15 spoken lines, got {len(spoken_s)}')
+    tot_sc = len("".join(spoken_s))
+    tot_sm = _count_say_moras("".join(says_s))
+    if tot_sc < 490 or tot_sm < 620:
+        problems.append(
+            f'"showa_cinema" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
+            f'(got {tot_sc} chars, {tot_sm} moras)'
+        )
+
+    # Zero-WWII firewall (WWII & Emperor wartime decisions belong strictly to Channel 1!)
+    story_blob = " ".join([str(data.get("title") or ""), mh, *spoken_s])
+    for ww2 in SHOWA_WWII_OVERLAP:
+        if ww2 in story_blob:
+            problems.append(f'"showa_cinema" v3.0 bans WWII military topic {ww2!r} (1955–1995 Showa/Bubble daily-life nostalgia only; WWII belongs to Channel 1)')
+        if extra_caption and ww2 in extra_caption:
+            problems.append(f'caption: "showa_cinema" v3.0 bans WWII military topic {ww2!r} in caption.txt')
+    if spoken_s and not any(ht in spoken_s[0] for ht in SHOWA_HOOK_TRIGGERS):
+        problems.append('scene 1, line 1: "showa_cinema" v3.0 requires an immediate spoken Showa/Bubble nostalgia trigger at 0.0s (e.g. もう一度味わいたい / 今じゃ考えられない / 昭和の〜)')
+    if len(SHOWA_ANCHOR_RE.findall(" ".join(spoken_s))) < 2:
+        problems.append('"showa_cinema" v3.0 requires >= 2 concrete Showa era/price/time anchors (e.g. 20円, 100円, 8%, 4時間目, 昭和50年代, 1つ目)')
+
+    # Nostalgic generational memory comment trigger on final spoken lines (deterministic even before caption.txt exists)
+    tail_blob = " ".join(spoken_s[-2:])
+    if not any(q in tail_blob for q in ("？", "?", "ありました", "覚えています", "知っています", "コメント", "教えて")):
+        problems.append('"showa_cinema" v3.0 requires a generational memory question in the final 2 spoken lines ("〜ありましたか？" / "覚えていますか？") to drive Showa nostalgia comments')
+
+    searches = data.get("searches") or []
+    music = data.get("music")
+    if not isinstance(music, dict) or not music.get("pick"):
+        problems.append('"showa_cinema" v3.0 requires nostalgic or suspense BGM ("music")')
+    else:
+        mm = PICK.match(str(music.get("pick") or ""))
+        if mm and int(mm[1]) <= len(searches):
+            mq = str(searches[int(mm[1]) - 1]).lower()
+            if "fluffing-a-duck" in mq or "satie-gymnopedie" in mq or "satie-gnossienne" in mq:
+                problems.append(f'"showa_cinema" v3.0 bans comedic/funeral BGM {mq!r}')
+    if data.get("stage") == "render":
+        all_picks = [p for sc in scenes for p in picks_of(sc)]
+        if len(all_picks) < 15:
+            problems.append(f'"showa_cinema" at stage "render" requires >= 15 nostalgic visual cuts, got {len(all_picks)}')
+    return problems
+
+
 def _count_okane_callouts(scene):
     ok = scene.get("okane") if isinstance(scene.get("okane"), dict) else {}
     total = 0
@@ -1210,18 +1377,56 @@ def okane_problems(data):
                 problems.append('scene 2, line 1: "okane" must jump straight into the first item at ~4.9s (start with 第3位 / 第4位 / 1つ目 / ① / 実はこの / 結論から)')
 
     # 3. Conversational spoken tone (~だよ / ~注意して / ~確認してね) & ban stiff preachy endings / funeral Satie BGM
+    v3_okane_strict = isinstance(data.get("date"), str) and data["date"] >= OKANE_V3_FROM and not data.get("trial")
     spoken_hits = 0
+    ok_texts: list[str] = []
+    ok_says: list[str] = []
     for sc_num, sc in enumerate(scenes, 1):
         for ln_num, ln in enumerate(sc.get("lines") or [], 1):
             txt = (ln if isinstance(ln, str) else (ln.get("text") or "")).strip()
-            if any(m in txt for m in OKANE_SPOKEN_MARKERS):
-                spoken_hits += 1
+            s_val = txt if isinstance(ln, str) else str(ln.get("say") or txt)
+            ok_texts.append(txt)
+            ok_says.append(s_val)
+            if v3_okane_strict:
+                if not isinstance(ln, dict) or not isinstance(ln.get("say"), str) or not ln["say"].strip() or PURE_SAY_BAD_CHAR_RE.search(ln["say"]):
+                    problems.append(f'scene {sc_num}, line {ln_num}: "okane" v3.0 requires an explicit pure-kana "say" (no Kanji/ASCII digits/letters, e.g. A/C -> エーシー) for exact VOICEVOX pronunciation & >=60s mora count')
+                if len(txt) > 46:
+                    problems.append(f'scene {sc_num}, line {ln_num}: "okane" v3.0 requires punchy lines <= 46 chars for Safe-Zone 3-color captions (got {len(txt)})')
+                if OKANE_V3_CHILDSPEAK_RE.search(txt):
+                    problems.append(f'scene {sc_num}, line {ln_num}: "okane" v3.0 bans old childish endings (〜だよ / 〜するよ / 〜動くんだ / 〜みてね); use authentic @ensutoking adult urgent phrasing (〜んです / 〜なんですよね / 〜なんですけど / 〜教えてください)')
+                if any(m in txt for m in OKANE_V3_ENSUTOKING_MARKERS):
+                    spoken_hits += 1
+            else:
+                if any(m in txt for m in OKANE_SPOKEN_MARKERS):
+                    spoken_hits += 1
             for stiff in OKANE_STIFF_ENDINGS:
                 if stiff in txt:
-                    problems.append(f'scene {sc_num}, line {ln_num}: "okane" bans stiff textbook phrasing {stiff!r} (use conversational 〜だよ / 〜確認してね)')
-    min_spoken = 1 if v3_ok else 2
+                    problems.append(f'scene {sc_num}, line {ln_num}: "okane" bans stiff textbook phrasing {stiff!r} (use conversational @ensutoking phrasing like 〜んです / 〜なんですよね / 〜教えてください)')
+    min_spoken = 3 if v3_okane_strict else (1 if v3_ok else 2)
     if spoken_hits < min_spoken:
-        problems.append('"okane" requires conversational @ensutoking spoken phrasing (at least 2 lines using 〜だよ / 〜注意して / 〜気をつけて / 〜確認してね)')
+        problems.append(f'"okane" requires conversational @ensutoking spoken phrasing (at least {min_spoken} lines using 〜んです / 〜なんですよね / 〜ヤバいです / 〜教えてください / 〜確認して)')
+    if v3_okane_strict:
+        pace_ok = data.get("pace") if isinstance(data.get("pace"), dict) else {}
+        spd_ok = float(pace_ok.get("speed", 1.22))
+        if not (1.20 <= spd_ok <= 1.28):
+            problems.append(f'"okane" v3.0 requires brisk @ensutoking pace.speed in 1.20..1.28 (got {spd_ok})')
+        tot_oc = len("".join(ok_texts))
+        tot_om = _count_say_moras("".join(ok_says))
+        if len(ok_texts) < 14:
+            problems.append(f'"okane" v3.0 requires >= 14 crisp spoken lines, got {len(ok_texts)}')
+        if tot_oc < 490 or tot_om < 620:
+            problems.append(
+                f'"okane" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
+                f'(got {tot_oc} chars, {tot_om} moras)'
+            )
+        ok_blob = " ".join(ok_texts)
+        if not any(mm in ok_blob for mm in OKANE_MYTH_MARKERS):
+            problems.append('"okane" v3.0 (@ensutoking viral script law) requires a myth-busting / misconception pivot (実は〜 / 〜と思っている人が多い / ガセネタ / 間違い)')
+        if len(OKANE_STAKE_RE.findall(ok_blob)) < 1:
+            problems.append('"okane" v3.0 requires concrete loss/penalty/efficiency figures (e.g. 1割, 1万円, 反則金9000円, 12桁, 5秒)')
+        ok_tail = " ".join(ok_texts[-2:])
+        if not any(cm in ok_tail for cm in OKANE_CTA_MARKERS):
+            problems.append('"okane" v3.0 requires an actionable save/self-check/comment CTA in the final 2 lines (保存 / チェック / 確認 / コメント / 教えて)')
 
     searches = data.get("searches") or []
     music = data.get("music")
@@ -1297,7 +1502,9 @@ def edo_problems(data, extra_caption=""):
         if len(l0_text) > 46:
             problems.append(f'scene 1, line 1: "edo" hook line is {len(l0_text)} chars (must be <= 46 chars hitting the core human shock/paradox within 0–2s)')
 
-    # Countdown tension (第4位/第3位 -> 第1位) for Edo daily-life listicles (…選 / ランキング)
+    # Structured item progression for Edo daily-life listicles (…選 / ランキング):
+    # - ランキング requires 第1位 countdown
+    # - …選 accepts EITHER 第3位→第1位 (#221 28.9% full-watch) OR 一つ目は/1つ目は→三つ目は/3つ目は (@edotimetravelno2 1.3M/1.1M)
     title_str = (data.get("title") or "") + " " + l0_text
     if re.search(r"[2-9２-９]選|ランキング", title_str):
         body_chunks = []
@@ -1308,8 +1515,12 @@ def edo_problems(data, extra_caption=""):
             for ln in sc.get("lines") or []:
                 body_chunks.append(ln if isinstance(ln, str) else (ln.get("text") or ""))
         body_blob = " ".join(body_chunks)
-        if "第1位" not in body_blob and "第１位" not in body_blob:
-            problems.append('"edo" list videos (…選 / ランキング) must use countdown order (第4位/第3位 → 第1位) instead of flat 1つ目..4つ目')
+        has_countdown = ("第1位" in body_blob or "第１位" in body_blob)
+        has_edotime_123 = any(x in body_blob for x in ("一つ目", "1つ目", "１つ目")) and any(x in body_blob for x in ("二つ目", "2つ目", "２つ目"))
+        if "ランキング" in title_str and not has_countdown:
+            problems.append('"edo" ranking videos (…ランキング) must use countdown order reaching 第1位')
+        elif not (has_countdown or has_edotime_123):
+            problems.append('"edo" list videos (…選) must use structured progression (第3位→第1位 or 一つ目は→二つ目は→三つ目は)')
 
     last_lines = scenes[-1].get("lines") or []
     if last_lines:
@@ -1320,6 +1531,66 @@ def edo_problems(data, extra_caption=""):
                 problems.append(f'final line: "edo" bans abstract textbook summary ending {bad_end!r} (end on a concrete historical artifact, surviving custom/word, museum replica, or site)')
 
     searches = data.get("searches") or []
+    v3_edo = isinstance(data.get("date"), str) and data["date"] >= EDO_V3_FROM and not data.get("trial")
+    if v3_edo:
+        if len(scenes) < 6:
+            problems.append(f'"edo" v3.0 requires >= 6 brisk scenes, got {len(scenes)}')
+        pace_e = data.get("pace") if isinstance(data.get("pace"), dict) else {}
+        spd_e = float(pace_e.get("speed", 1.22))
+        if not (1.18 <= spd_e <= 1.28):
+            problems.append(f'"edo" v3.0 requires brisk VOICEVOX pace.speed in 1.18..1.28 (got {spd_e})')
+        edo_texts: list[str] = []
+        edo_says: list[str] = []
+        for s_i, sc in enumerate(scenes, 1):
+            val_e = str(sc.get("value") or "").strip()
+            if not val_e or len(val_e) > 15 or "｜" in val_e:
+                problems.append(f'scene {s_i}: "edo" v3.0 requires concise 1-row top HUD "value" <= 15 chars without "｜" (got {val_e!r})')
+            for l_i, ln in enumerate(sc.get("lines") or [], 1):
+                t_val = (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
+                s_val = t_val if isinstance(ln, str) else str(ln.get("say") or t_val)
+                edo_texts.append(t_val)
+                edo_says.append(s_val)
+                if not isinstance(ln, dict) or not isinstance(ln.get("say"), str) or not ln["say"].strip() or PURE_SAY_BAD_CHAR_RE.search(ln["say"]):
+                    problems.append(f'scene {s_i}, line {l_i}: "edo" v3.0 requires an explicit pure-kana "say" (no Kanji/ASCII digits/letters) for exact VOICEVOX pronunciation & >=60s mora count')
+                if len(t_val) > 46:
+                    problems.append(f'scene {s_i}, line {l_i}: "edo" v3.0 requires punchy lines <= 46 chars (got {len(t_val)})')
+        if len(edo_texts) < 15:
+            problems.append(f'"edo" v3.0 requires >= 15 spoken lines, got {len(edo_texts)}')
+        tot_ec = len("".join(edo_texts))
+        tot_em = _count_say_moras("".join(edo_says))
+        if tot_ec < 490 or tot_em < 620:
+            problems.append(
+                f'"edo" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
+                f'(got {tot_ec} chars, {tot_em} moras)'
+            )
+        edo_blob = " ".join(edo_texts)
+        if len(EDO_UNIT_RE.findall(edo_blob)) < 2:
+            problems.append('"edo" v3.0 (@edotimetravelno2 viral script law) requires >= 2 concrete Edo money/quantity conversions (e.g. 4文, 100円, 1日5合, 200年, 3000人)')
+        polite_endings_e = sum(
+            1 for t in edo_texts
+            if re.sub(r"[。！？!?」』）)\s]+$", "", t).endswith(("ます", "ました", "です", "でした", "ません"))
+        )
+        if edo_texts and polite_endings_e / len(edo_texts) > 0.65:
+            problems.append(
+                f'"edo" v3.0 bans monotonous textbook "〜です/〜ます/〜ました" narration ({polite_endings_e}/{len(edo_texts)} lines > 65%); '
+                f'use vivid documentary 常体 (〜だった / 〜ていた / 〜のである) like @edotimetravelno2 or varied cadence'
+            )
+        edo_tail = " ".join(edo_texts[-3:])
+        if edo_texts:
+            for bad_v3_end in EDO_V3_ABSTRACT_ENDINGS:
+                if bad_v3_end in edo_texts[-1]:
+                    problems.append(f'final line: "edo" v3.0 bans museum-plaque ending {bad_v3_end!r}')
+        if not any(ek in edo_tail for ek in ("？", "?", "いらない", "それでも", "幸せだった", "ご馳走だった", "あなたは", "どれで", "好きですか")):
+            problems.append('"edo" v3.0 requires an @edotimetravelno2 warm contrast punchline or viewer choice question in the final scene (e.g. 高級料理なんていらない… / 焼き魚もない。それでも… / 〜どれで一杯やりたいですか？)')
+        music_e = data.get("music")
+        if not isinstance(music_e, dict) or not music_e.get("pick"):
+            problems.append('"edo" v3.0 requires wagakki flute or historical suspense BGM ("music", e.g. owner-flute-1-long.mp3 or kagaku-scifi-tension.mp3)')
+        else:
+            mm_e = PICK.match(str(music_e.get("pick") or ""))
+            if mm_e and int(mm_e[1]) <= len(searches):
+                mq_e = str(searches[int(mm_e[1]) - 1]).lower()
+                if "satie-" in mq_e or "fluffing-a-duck" in mq_e:
+                    problems.append(f'"edo" v3.0 bans Western Satie/comedic duck BGM {mq_e!r}')
     if data.get("stage") == "render":
         all_picks = [p for sc in scenes for p in picks_of(sc)]
         if len(all_picks) < 15:
@@ -1749,6 +2020,8 @@ def jintai_problems(data, extra_caption=""):
                 s_val = t_val if isinstance(ln, str) else str(ln.get("say") or t_val)
                 j_spoken.append(t_val)
                 j_says.append(s_val)
+                if not isinstance(ln, dict) or not isinstance(ln.get("say"), str) or not ln["say"].strip() or PURE_SAY_BAD_CHAR_RE.search(ln["say"]):
+                    problems.append(f'scene {s_i}, line {l_i}: "jintai" v3.0 requires an explicit pure-kana "say" (no Kanji/ASCII digits/letters) for exact VOICEVOX pronunciation & >=60s mora count')
                 if len(t_val) > 46:
                     problems.append(f'scene {s_i}, line {l_i}: "jintai" v3.0 requires punchy sentences <= 46 chars (got {len(t_val)})')
                 for poetic in JINTAI_POETIC_ENDINGS_V3:
@@ -1767,6 +2040,15 @@ def jintai_problems(data, extra_caption=""):
                 f'"jintai" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
                 f'(got {tot_jc} chars, {tot_jm} moras)'
             )
+        early_j = " ".join(j_spoken[:5])
+        if not any(mm in early_j for mm in JINTAI_MYTH_MARKERS):
+            problems.append('"jintai" v3.0 (@stream1886 7.7M viral script law) requires a myth-reversal / counter-intuitive contrast in the opening scenes (実は / 〜ではなく / 勘違い / 思われがち)')
+        j_blob = " ".join(j_spoken)
+        if len(JINTAI_METRIC_RE.findall(j_blob)) < 2:
+            problems.append('"jintai" v3.0 requires >= 2 concrete physiological numbers/ratios (e.g. 女性20% vs 男性5%, 5人に1人, 3分, 27kg, 70%)')
+        j_tail = " ".join(j_spoken[-2:])
+        if not any(sm in j_tail for sm in JINTAI_SHARE_CHECK_MARKERS):
+            problems.append('"jintai" v3.0 requires an interactive self-check or partner-share trigger in the final 2 spoken lines (あなた / 身近に / パートナー / チェック / 試して / ？)')
         for q_i, q_raw in enumerate(data.get("searches") or [], 1):
             qs = str(q_raw).strip()
             if KAGAKU_WHITE_CHART_RE.search(qs):
@@ -2638,7 +2920,8 @@ FOREIGN_GEO_RULES: tuple[tuple[str, tuple[str, ...], re.Pattern[str]], ...] = (
 )
 WELLCOME_MUSEUM_RE = re.compile(r"(?<![A-Za-z])wellcome[\s_-]*(?:images|collection|library)(?![A-Za-z])", re.I)
 FOREIGN_PROP_RE = re.compile(
-    r"\b(?:rca[\s_-]*630|petes?[\s_-]*dragon|one[\s_-]*power[\s_-]*strip[\s_-]*to[\s_-]*rule)\b",
+    r"(?<![A-Za-z])(?:rca[\s_-]*630|petes?[\s_-]*dragon|one[\s_-]*power[\s_-]*strip[\s_-]*to[\s_-]*rule"
+    r"|left[\s_-]*hand[\s_-]*drive|schuko|europlug|nema[\s_-]*5|california[\s_-]*driver)(?![A-Za-z])",
     re.I,
 )
 MODERN_XMAS_RE = re.compile(r"\bchristmas[\s_-]*gift\b", re.I)
@@ -3026,6 +3309,7 @@ def main():
             if data.get("style") == "koshitsu":
                 problems += [f"{caption}: {p}" for p in koshitsu_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in ura_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
+            problems += [f"{caption}: {p}" for p in showa_cinema_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in edo_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in shoku_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in tabi_problems(data, extra_caption=cap_text) if p.startswith("caption:")]

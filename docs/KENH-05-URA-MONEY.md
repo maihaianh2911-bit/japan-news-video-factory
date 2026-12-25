@@ -7,9 +7,15 @@
 
 ## 1. Hệ Thống Nhân Vật IP & Định Vị Thương Hiệu (`クロメン｜裏マネー学`)
 
-### 1.1. Trục nội dung cốt lõi: "Nhìn trộm luật chơi đồng tiền của kẻ giàu" (`0%` than khổ làm thuê, `0%` thuật ngữ kế toán)
-- **BỎ VĨNH VIỄN lối cũ:** Không giảng điều luật khô khan (`平成15年のルール改正`, `労働基準法では`...), không dùng từ sổ sách kế toán bị cấm cứng trong `news/custom.py` (`経費として計上`, `利益を圧縮`, `法人口座`, `キャッシュフロー`, `損金算入`, `減価償却`, `課税所得`, `B2B`), và không khuyên răn tiết kiệm gia đình cuối bài (`家計を見直そう`, `賢く買い物をしよう`).
-- **TRỤC `Dark Money Cinema v2.5`:** Giải mã từng phi vụ/nghịch lý tiền bạc bằng **con số tròn trịa + vật thể nhìn thấy được** (chiếc G-Class `1500万円` 4 năm tuổi xóa `500万円` tiền thuế rồi bán lại thu về `1300万円` như chiếc két sắt có bánh xe; chiếc lốp phế thải thu `500円` đầu vào rồi bán vụn cao su đầu ra...).
+### 1.1. Năm (5) Luật Sắt Kịch Bản Theo Nguyên Văn `@burugori_official` (`551K / 544.4K / 451.6K`) × `@akamen_money` (`ura_problems` v2.5 — Khóa Tự Động)
+1. **Luật #1 — Hook `0.00s` Trực Diện Lạnh Lùng (`<= 46 chữ` + `hook_lead <= 26c` / `hook_box <= 34c`):** Mở thẳng vào nghịch lý tiền bạc của giới chủ/nhà giàu (*`小さな会社の社長たちが、なぜ揃って1500万円のベンツGクラスに乗るか知っているか？`*). Cấm câu hỏi MC tạp học mềm yếu (`見たことはないだろうか`, `ご存じだろうか`).
+2. **Luật #2 — Kể Qua Nhân Vật Hành Động Cụ Thể (`URA_ACTOR_ANCHORS`):** Phải đi theo một chủ thể giao dịch nhìn thấy được (`ある社長`, `大富豪の父親`, `現金しか使えない小さなタコ焼き屋`, `タイヤ回収業者`, `税務署`), tuyệt đối không viết bài luận chung chung.
+3. **Luật #3 — Bắt Buộc `>= 3` Phép Tính Tiền Yên / `%` Cụ Thể (`URA_MONEY_MATH_RE` — Chặn Flop Tư Duy Rỗng):**
+   - Thực chứng trên `@burugori_official`: bài có phép tính tiền cụ thể (`1500万円 → 税金500万円減 → 1300万円回収`; `売上1000万円申告 → 税金300万円 → 700万円綺麗なお金`; `古タイヤ2万本×300円＝600万円`) nổ **`398K–551K` view**, còn bài giảng tư duy giàu nghèo chung chung (`お金持ちと貧乏人の思考の差`) flop xuống **`46K` view**!
+   - `custom.py` chặn tự động mọi kịch bản thiếu `>= 3` con số `万円 / 億円 / 円 / % / 割` hoặc dính từ khóa self-help (`モチベーション`, `ポジティブ思考`, `引き寄せの法則`) và từ kế toán khô khan (`経費として計上`, `利益を圧縮`, `損金算入`, `減価償却`, `課税所得`, `B2B`).
+4. **Luật #4 — Cú Lật Đen-Trắng `"bw_red"` Giữa Bài (`>= 15` câu `<= 46` chữ, `>= 490` chữ & `>= 620` mora = `68–76s`):** Ngay khoảnh khắc lật tẩy mánh cốt lõi (`だが本当のカラクリは…`), bật `"bw_red"` cắt nhịp thị giác.
+5. **Luật #5 — Chốt Lạnh Quy Luật Dòng Tiền Kiểu `KUROMEN` (+ Cảnh Báo Luật Pháp Nếu Giải Mã Mánh Rửa Tiền):**
+   - Khép bằng mệnh đề sắc lạnh kiểu `@akamen_money` (*`見える表面ではなく、裏の資金の流れを見ろ`* / *`素人は見栄のために車を買い、プロは税金を資産に変えるために車を選ぶ`*). Nếu bài giải mã tội phạm tài chính (như tiệm takoyaki rửa tiền), chốt thêm 1 câu cảnh báo mức án hình sự đúng chuẩn `@burugori_official` `544.4K`. Cấm khuyên tiết kiệm nội trợ (`家計を見直そう`, `賢く買い物をしよう`).
 
 ### 1.2. Hệ thống Nhân vật Kép Khóa Cứng `100%` (`Nhóm A — 100% file: Tranh 2D Dark Money Cinema 9:16`)
 1. **Host IP độc quyền — `クロメン` (`KUROMEN` — Quý ông Mặt Nạ Đen viền Vàng Kim):**

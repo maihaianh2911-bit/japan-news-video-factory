@@ -70,6 +70,45 @@ KOTOBA_GOLD_PHRASES = (
     "惚れ直", "100%", "百パーセント", "本命", "沼る", "沼らせ", "沼られ",
     "いつもありがとう", "おかえり", "手放せない", "愛され", "家に",
 )
+SHOWA_SAFE_CX = 486
+SHOWA_SAFE_RIGHT = 892
+SHOWA_RED_PHRASES = (
+    "第1位", "１位", "1位", "今じゃ考えられない", "今では考えられない", "今ではありえない",
+    "喫煙OK", "吸い放題", "タバコ", "放送禁止", "絶対NG", "1万円札", "一万円札",
+    "半ドン", "体罰", "黒電話", "ダイヤル", "砂嵐",
+)
+SHOWA_GOLD_RE = re.compile(
+    r"(?:昭和|平成|令和)[0-9０-９一二三四五六七八九十元]+年(?:代)?"
+    r"|第[0-9０-９一二三四五]+位|[1-5１-５]つ目"
+    r"|[0-9０-９,]+(?:万|千|億)?(?:円|時代|年代|歳|時間|分|秒|%|％|倍|選|個|本)"
+)
+
+
+def _segment_showa_row(row_text: str, base_hex: str, keywords: tuple[str, ...] = ()) -> tuple[tuple[str, str], ...]:
+    """Highlight Showa eras/prices/quotes (`#ffd966` Amber-Gold) and shock phrases (`#ff5c5c` Retro Vermilion) inline."""
+    if not row_text:
+        return (("", base_hex),)
+    n = len(row_text)
+    cols = [base_hex] * n
+    red_terms = tuple(k for k in keywords if k) + SHOWA_RED_PHRASES
+    if base_hex == "#ffffff":
+        for m in re.finditer(r"[「『][^」』]+[」』]", row_text):
+            for idx in range(m.start(), m.end()):
+                cols[idx] = "#ffd966"
+        for m in SHOWA_GOLD_RE.finditer(row_text):
+            for idx in range(m.start(), m.end()):
+                cols[idx] = "#ffd966"
+    for rp in red_terms:
+        for m in re.finditer(re.escape(rp), row_text):
+            for idx in range(m.start(), m.end()):
+                cols[idx] = "#ff5c5c"
+    segs: list[tuple[str, str]] = []
+    start = 0
+    for idx in range(1, n + 1):
+        if idx == n or cols[idx] != cols[start]:
+            segs.append((row_text[start:idx], cols[start]))
+            start = idx
+    return tuple(segs)
 
 MOVES = ("push", "pull", "pan_right", "pan_left", "rise", "push", "pull", "fall")
 MOVE_MAP = {
@@ -344,26 +383,27 @@ def _cached_glass_pill_rows(clean: str, variant: str, fill_hex: str, keywords: t
         font_path = _pick_font_path("mincho")
         max_c = 14
         base_sz = 54
-        max_row_px = 732
+        max_row_px = 708
         sw = 4.2
     else:
         font_path = _pick_font_path("mincho")
         max_c = 14
-        base_sz = 52
-        max_row_px = 732
-        sw = 4.0
+        base_sz = 54
+        max_row_px = 704
+        sw = 4.6
 
     rows = tuple(_wrap_japanese(clean, max_chars=max_c, max_rows=3))
     min_sz = 42 if variant == "kotoba" else 38
     while base_sz > min_sz and any(measure_text(r, font_path, base_sz) > max_row_px for r in rows):
         base_sz -= 2
 
-    if variant == "kotoba":
+    if variant in ("kotoba", "showa_cinema"):
+        seg_fn = _segment_kotoba_row if variant == "kotoba" else _segment_showa_row
         active_rows = tuple(
             render_multicolor_line_rgba(
-                _segment_kotoba_row(r, fill_hex, keywords),
+                seg_fn(r, fill_hex, keywords),
                 font_path, base_sz,
-                stroke_fill="#05070b", stroke_width=sw,
+                stroke_fill="#05070b" if variant == "kotoba" else "#120b06", stroke_width=sw,
                 shadow_blur=6.0, shadow_offset=(0, 3), shadow_alpha=168, pad=12,
             )
             for r in rows
@@ -405,15 +445,16 @@ def _draw_glass_pill_caption(frame: Image.Image, text: str, variant: str, fill_h
     rows, base_sz, pale_rows, active_rows = _cached_glass_pill_rows(clean, variant, fill_hex, kw_tuple)
     max_rw = max(im.width for im in active_rows)
     line_step = base_sz + (16 if variant == "kotoba" else 18)
-    max_pill_w = 776 if variant == "kotoba" else 792
-    pill_w = min(max_pill_w, max(340, max_rw + (44 if variant == "kotoba" else 56)))
+    max_pill_w = 776 if variant == "kotoba" else 764
+    pill_w = min(max_pill_w, max(340, max_rw + (44 if variant == "kotoba" else 52)))
     pill_h = len(rows) * line_step + (32 if variant == "kotoba" else 38)
     y_center = 1075 if variant == "kotoba" else (1210 if variant == "otona" else 1320)
 
-    pop_dur = 0.10 if variant == "kotoba" else 0.16
+    pop_dur = 0.10 if variant == "kotoba" else 0.14
     pop = ease(min(1.0, max(0.0, age / pop_dur)))
-    y_shift = int(round((6 if variant == "kotoba" else 10) * (1.0 - pop)))
-    x0 = (W - pill_w) // 2
+    y_shift = int(round((6 if variant == "kotoba" else 8) * (1.0 - pop)))
+    pill_cx = (W // 2) if variant == "kotoba" else SHOWA_SAFE_CX
+    x0 = max(44, min(SHOWA_SAFE_RIGHT - pill_w, pill_cx - pill_w // 2)) if variant != "kotoba" else (W - pill_w) // 2
     y0 = max(188, min(1456 - pill_h, y_center - pill_h // 2 + y_shift))
 
     pill_box = Image.new("RGBA", (pill_w, pill_h), (0, 0, 0, 0))
@@ -436,7 +477,7 @@ def _draw_glass_pill_caption(frame: Image.Image, text: str, variant: str, fill_h
         )
         d.rounded_rectangle((0, 0, pill_w - 1, pill_h - 1), radius=20, fill=(10, 12, 18, bg_alpha), outline=border_col, width=2)
 
-    eff_share = 1.0 if variant in ("kotoba", "otona") else reveal_share
+    eff_share = 1.0 if variant in ("kotoba", "otona", "showa_cinema") else reveal_share
     total_chars = max(1, sum(len(r) for r in rows))
     rem_chars = clamp(eff_share) * total_chars
     cur_y = 13 if variant == "kotoba" else 15
@@ -550,28 +591,33 @@ def _top_header_parts(variant: str, masthead: str, kicker: str, era: str) -> tup
         d.rounded_rectangle((46, 192, 46 + bw, 250), radius=11, fill=(168, 38, 24, 232), outline=(255, 220, 128, 220), width=2)
         badge_lay.alpha_composite(seal_im, (64, 196))
         if era:
-            era_im = render_japanese_line_rgba(era, font_path, 32, fill="#ffe082", stroke_fill="#120b06", stroke_width=4.0, shadow_blur=6.0, pad=8)
-            badge_lay.alpha_composite(era_im, (W - era_im.width - 44, 196))
+            era_im = render_japanese_line_rgba(era, font_path, 31, fill="#ffe082", stroke_fill="#120b06", stroke_width=4.0, shadow_blur=6.0, pad=8)
+            era_x = max(46 + bw + 14, min(SHOWA_SAFE_RIGHT - era_im.width, SHOWA_SAFE_RIGHT - era_im.width))
+            if era_x + era_im.width <= SHOWA_SAFE_RIGHT:
+                badge_lay.alpha_composite(era_im, (era_x, 196))
         if masthead:
-            rows = _wrap_japanese(masthead, max_chars=15, max_rows=2)
+            rows = _wrap_japanese(masthead, max_chars=14, max_rows=2)
             sz = 54
-            while sz > 38 and any(measure_text(r, font_path, sz) > 940 for r in rows):
+            while sz > 36 and any(measure_text(r, font_path, sz) > 756 for r in rows):
                 sz -= 2
             for idx, r in enumerate(rows):
                 im = render_japanese_line_rgba(r, font_path, sz, fill="#fff9eb" if idx == 0 else "#ffd966", stroke_fill="#140d07", stroke_width=6.0, shadow_blur=10.0, pad=12)
-                title_lay.alpha_composite(im, ((W - im.width) // 2, 264 + idx * (sz + 14)))
+                tx = max(42, min(SHOWA_SAFE_RIGHT - im.width, SHOWA_SAFE_CX - im.width // 2))
+                title_lay.alpha_composite(im, (tx, 262 + idx * (sz + 14)))
     else:  # otona
         if kicker:
             k_im = render_japanese_line_rgba(kicker, font_path, 32, fill="#f3cfa4", stroke_fill="#080b12", stroke_width=3.5, shadow_blur=6.0, pad=8)
-            badge_lay.alpha_composite(k_im, ((W - k_im.width) // 2, 194))
+            kx = max(42, min(SHOWA_SAFE_RIGHT - k_im.width, SHOWA_SAFE_CX - k_im.width // 2))
+            badge_lay.alpha_composite(k_im, (kx, 194))
         if masthead:
-            rows = _wrap_japanese(masthead, max_chars=15, max_rows=2)
+            rows = _wrap_japanese(masthead, max_chars=14, max_rows=2)
             sz = 52
-            while sz > 38 and any(measure_text(r, font_path, sz) > 940 for r in rows):
+            while sz > 36 and any(measure_text(r, font_path, sz) > 756 for r in rows):
                 sz -= 2
             for idx, r in enumerate(rows):
                 im = render_japanese_line_rgba(r, font_path, sz, fill="#f8f5ef" if idx == 0 else "#f4c87a", stroke_fill="#070a10", stroke_width=5.5, shadow_blur=10.0, pad=12)
-                title_lay.alpha_composite(im, ((W - im.width) // 2, 248 + idx * (sz + 14)))
+                tx = max(42, min(SHOWA_SAFE_RIGHT - im.width, SHOWA_SAFE_CX - im.width // 2))
+                title_lay.alpha_composite(im, (tx, 248 + idx * (sz + 14)))
     return badge_lay, title_lay
 
 
@@ -638,7 +684,7 @@ def _line_style_table(beats, release):
             if variant == "kotoba":
                 col = _kotoba_line_color(ln, is_y, is_s, prev_rank)
             elif variant == "showa_cinema":
-                col = "#ffe066" if (is_y or "「" in ln) else "#ffffff"
+                col = "#ffe066" if is_y else "#ffffff"
             else:
                 col = "#f4c87a" if is_y else "#f8f5ef"
             is_cur_rank = bool(RANK_RE.search((ln or "").strip()))

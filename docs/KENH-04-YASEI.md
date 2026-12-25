@@ -31,15 +31,19 @@
 
 ---
 
-## 3. Công Thức Kịch Bản `Setup → Cà Khịa Kansai` (`68–76 Giây` / `5–6 Cảnh` / `>= 5 Câu Vàng`)
+## 3. Năm (5) Luật Sắt Kịch Bản `Setup → Cà Khịa Kansai` Theo `@animal_lovers2310` `8.3M` (`yasei_problems` v3.0 — Khóa Tự Động)
 
-1. **Hook `0.0s` Bắt Buộc Có Cấu Trúc Tương Phản (`〜くせに` / `〜かわいいが` / `実は〜` / `なんで〜？`, `<= 46 chữ`):**
-   - *Chuẩn `8.3M` view:* `水深3000mを漂うこのクラゲ、全長10メートルと3階建て並みにデカいくせに、`
-   - **CẤM CỨNG** mở bài phẳng kiểu từ điển bách khoa (`水深3000mに棲む大型のクラゲです`, `ご存じでしょうか`).
-2. **Cấu trúc mỗi cảnh (`3 câu/cảnh` × `5–6 cảnh` = `15–18 câu`, tổng `>= 490` chữ & `>= 620` mora):**
-   - **Câu 1–2 (Chữ Trắng trên đỉnh `y = 280` — Setup dữ kiện thật 100%):** Nêu kích thước, độ sâu, hành vi kỳ quặc bằng văn nói bình dân dễ hiểu (`実はコイツ…`, `なんと…`).
-   - **Câu 3 (`"yellow": true` — Chữ Vàng `#ffe600` dưới đáy `y = 1364` — Đốp chát Kansai `12–28 chữ`):** Phang thẳng câu cà khịa đời thường kiểu Osaka (`見た目完全にラスボスの黒いマントやん！`, `家賃タダでボディーガード付きとか待遇良すぎやろ！`, `物理バグっとるやろ！`) kèm `0.18s` nhịp nghỉ bật cười.
-3. **Câu cuối cùng của video BẮT BUỘC là `"yellow": true`**: Cắt dứt khoát ngay sau câu cà khịa cuối để kích replay vòng lặp TikTok.
+1. **Luật #1 — Hook `0.0s` Bắt Buộc Cấu Trúc Tương Phản (`〜くせに` / `〜かわいいが` / `実は〜` / `なんで〜？`, `<= 46 chữ`):**
+   - *Nguyên văn `8.3M` & `8.2M` view:* `マンボウは体重2トンと車並みにデカいくせに…` / `シマエナガは豆大福みたいでかわいいが…`
+   - **Cấm cứng** mở bài phẳng kiểu từ điển bách khoa (`水深3000mに棲む大型のクラゲです`, `ご存じでしょうか`).
+2. **Luật #2 — Bắt Buộc `>= 2` Con Số Kích Thước / Áp Suất / Tốc Độ Cực Đoan (`YASEI_SCALE_RE`):**
+   - Mỗi kịch bản phải gài tối thiểu `2` con số vật lý thật (`体重2トン`, `全長10メートル`, `水深3000m`, `300気圧`, `時速80km`) ở câu Trắng trên đỉnh để làm bàn đạp cho câu Vàng dưới đáy.
+3. **Luật #3 — Kiểm Định Cà Khịa Kansai Thật Trên Dòng `"yellow": true` (`>= 5` Dòng Vàng, `>= 4` Dòng Mang Khẩu Ngữ Kansai, `<= 38 Chữ`):**
+   - Bị chặn tự động nếu gắn `"yellow": true` lên câu thuyết minh bình thường hoặc viết câu vàng dài lê thê `> 38` chữ! Tối thiểu **`>= 4` câu `"yellow": true`** bắt buộc mang đúng khẩu ngữ đốp chát Kansai (`〜やん！`, `〜やろ！`, `〜へん！`, `〜すぎ！`, `なんで〜！？`, `バグっとる`, `わ！`).
+4. **Luật #4 — Nhịp `Setup Trắng (2 câu) → Đốp Vàng Kansai (1 câu)` (`15–18` câu, `>= 490` chữ & `>= 620` mora = `68–76s`):**
+   - `news/voice.py` tự động nâng `speedScale ×1.05` & `intonationScale = 1.18` trên từng câu `"yellow": true` tạo độ bật hài hước đúng chất Osaka.
+5. **Luật #5 — Cắt Phụt Vòng Lặp Bằng Câu `"yellow": true` & Cấm Kết Bài Bảo Vệ Môi Trường SGK:**
+   - Câu cuối cùng bắt buộc là `"yellow": true` và **cấm cứng** các câu giáo điều tụt mood (`自然を大切に`, `環境を守り`, `いかがでしたか`).
 
 ---
 
