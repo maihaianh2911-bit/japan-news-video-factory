@@ -631,6 +631,11 @@ SCRIPT_HOLLOW_EXCLAMATIONS = (
     "驚くべきことに", "驚くべき事実", "衝撃の事実が", "とんでもないことが起き",
     "凄すぎませんか", "ヤバすぎます",
 )
+SCRIPT_TEXTBOOK_SUMMARY_BANNED = (
+    "安全思想が詰まって", "知恵が詰まって", "技術が詰まって", "歴史が詰まって", "ロマンが詰まって",
+    "体への負担は確実に", "健康への第一歩", "固定されていない全ての物",
+    "改めて考えさせられ", "大変興味深い", "奥が深いですね", "先人の知恵には驚かされ",
+)
 SCRIPT_HYPE_MODIFIERS_RE = re.compile(
     r"衝撃|驚愕|驚くほど|驚くべき|恐ろしい|恐ろしく|とんでもない|まさかの|ヤバい|凄まじい|奇跡の"
 )
@@ -3186,12 +3191,18 @@ def script_craft_problems(data, name=""):
                         f"{loc}: banned empty teaser/engagement-bait phrase {bp!r} in voiceover "
                         "(deliver concrete facts immediately; put comment/save prompts in caption.txt)"
                     )
-            # 5. Anti-hollow-exclamation guard
+            # 5. Anti-hollow-exclamation & anti-school-essay summary guard
             for he in SCRIPT_HOLLOW_EXCLAMATIONS:
                 if he in txt:
                     problems.append(
                         f"{loc}: banned hollow exclamation cliché {he!r} "
                         "(replace empty hype reactions with concrete numbers, sensory details, or actions)"
+                    )
+            for tbs in SCRIPT_TEXTBOOK_SUMMARY_BANNED:
+                if tbs in txt:
+                    problems.append(
+                        f"{loc}: banned abstract textbook-essay phrase {tbs!r} "
+                        "(replace school-essay morals/abstractions with second-person physical actions, concrete Yen math, or specific warnings)"
                     )
             is_narrator_excl = ("！" in txt or "!" in txt) and "「" not in txt and "『" not in txt and not is_yel_ln
             if st not in ("2ch", "bbs", "yasei"):
@@ -3258,7 +3269,7 @@ def script_craft_problems(data, name=""):
             prev_suf = suf
             streak = 1 if suf else 0
 
-    # 5. Viral 0.0s hook speed (< 5.3s = <= 58 moras) & 61–88s anti-bloat retention ceiling (<= 750 chars / <= 940 moras)
+    # 5. Viral 0.0s hook speed (< 5.3s = <= 60 moras), Short-Beat Cadence Variance (短文の緩急), & 61–77s anti-bloat ceiling
     first_say = ""
     if scenes[0].get("lines"):
         ln0 = scenes[0]["lines"][0]
@@ -3270,16 +3281,24 @@ def script_craft_problems(data, name=""):
                 f"scene 1, line 1: 0.0s hook takes {h0_moras} moras (> 5.3s spoken wind-up); "
                 "trim to <= 60 moras so the first retention punch lands within 3–4.8 seconds like 1M+ viral videos"
             )
+    if len(all_texts) >= 12 and st not in ("2ch", "bbs"):
+        short_beats = sum(1 for t in all_texts if len(t) <= 30)
+        avg_line_len = sum(len(t) for t in all_texts) / len(all_texts)
+        if short_beats < 2 or avg_line_len > 39.5:
+            problems.append(
+                f"flat wall-of-prose cadence (avg {avg_line_len:.1f} chars/line, only {short_beats} short <=30-char beats); "
+                "require >= 2 crisp <=30-char spoken punch beats and avg <= 39.5 chars/line for native Japanese TikTok tempo (緩急)"
+            )
     if not data.get("max_seconds") and st not in ("2ch", "bbs"):
         tot_craft_chars = sum(len(t) for t in all_texts)
         tot_craft_moras = sum(
             _count_say_moras("" if isinstance(ln, str) else str(ln.get("say") or ""))
             for sc in scenes for ln in (sc.get("lines") or [])
         )
-        if tot_craft_chars > 750 or tot_craft_moras > 940:
+        if tot_craft_chars > 650 or tot_craft_moras > 820:
             problems.append(
-                f"anti-bloat viral retention ceiling exceeded ({tot_craft_chars} chars / {tot_craft_moras} moras > 88s); "
-                "keep 1-minute TikTok scripts tight in the 61–86s viral sweet spot (<= 750 chars, <= 940 moras)"
+                f"anti-bloat viral retention ceiling exceeded ({tot_craft_chars} chars / {tot_craft_moras} moras > 77s); "
+                "keep 1-minute TikTok scripts tight in the 61–76s golden full-watch window (<= 650 chars, <= 820 moras)"
             )
 
     # 6. Listicle completeness & monotonic countdown order (`TOP5`, `5選`, `4選`, `3選`)
