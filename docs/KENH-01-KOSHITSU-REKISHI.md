@@ -1,7 +1,7 @@
 # KÊNH 1 — Thiên Hoàng & Hậu Trường Quyền Lực Cận Hiện Đại (`@user9702932172765`)
 
-> **Trạng thái:** ĐÃ CHỐT KHÓA CỨNG (`24/12/2026` — Ưu tiên cao nhất, thay thế hoàn toàn khung `magazine` + nhạc sáo cũ của Kênh 1).
-> **Mục tiêu:** Video `>= 1 phút` (`65–78 giây`, `330–390 chữ`) đạt chuẩn kiếm tiền TikTok Creator Rewards, 100% ảnh & thước phim tư liệu lịch sử thật (`0%` ảnh AI), chống tuyệt đối lỗi **Quá nhiều chữ** và lỗi **CLT (Chất lượng thấp / Không nguyên bản)**.
+> **Trạng thái:** ĐÃ CHỐT KHÓA CỨNG & CODE ENGINE `news/koshitsu.py` (`25/12/2026` — `"style": "koshitsu"`, thay thế hoàn toàn khung `magazine` + nhạc sáo cũ của Kênh 1).
+> **Mục tiêu:** Video `>= 1 phút` (`65–78 giây`, `330–390 chữ`) đạt chuẩn kiếm tiền TikTok Creator Rewards, 100% ảnh & thước phim tư liệu lịch sử thật (`0%` ảnh AI), khóa cứng Safe-Zone TikTok (`y = 180..1445`, `x = 64..918`), chống tuyệt đối lỗi **Quá nhiều chữ (`<= 50 ký tự/khung`)** và lỗi **CLT (Chất lượng thấp / Không nguyên bản)**.
 
 ---
 
@@ -18,6 +18,7 @@
    - Cấm tuyệt đối 11 từ khóa bạo lực đỏ trong cả lời đọc, chữ trên hình và caption: `暗殺`, `銃撃`, `虐殺`, `殺戮`, `死体`, `血まみれ`, `焼けただれた`, `処刑`, `自決`, `自殺`, `洗脳` (thay bằng cách diễn đạt sử liệu điềm tĩnh: `命を落とした`, `犠牲になった人々`, `自ら命を絶った` / `最期を選んだ`...).
    - Cấm ảnh thi thể, máu me, vết thương, cảnh hành quyết, cờ phát xít (`ハーケンクロイツ`), và cấm ngôn từ kích động thù hằn quốc gia.
    - Hashtag chuẩn (`5–6` tag, sạch `credits.txt` trong caption): `#皇室 #天皇 #歴史 #日本` + `1–2` tag nhân vật/sự kiện chính (`#昭和天皇`, `#戦後史`, `#政治史`...).
+   - **Câu hỏi khơi thảo luận lịch sử văn minh ở cuối đoạn thân `captions/<slug>.txt` (không đọc trong video):** Video giữ nguyên kết thúc bằng dư vị ánh mắt/hồi tưởng sang trọng chuẩn phim tài liệu, còn dòng cuối phần chữ của Caption đặt 1 câu hỏi mở lịch sự cho tệp Nhật `50–75+` (*VD: `皆さんはこの決断をどう受け止めますか？`* / *`この時代で最も印象に残る人物は誰ですか？`*) để kéo bình luận sâu.
 
 ---
 
@@ -26,7 +27,9 @@
 ### 2.1. Tư duy chọn lát cắt & Hook Đối Thoại `0.0s` (`Cold Open`)
 - Không kể đại sự kiện vĩ mô khô khan. Mỗi video **chỉ cắt đúng 1 tình huống xung đột / 1 chuỗi nhân quả phòng kín sắc gọn**, câu nào cũng phải đẩy sự việc tiến lên phía trước.
 - **Ưu tiên Hook Đối Thoại 2 Người ở `0.0 – 0.05s` (`Cold Open`, áp dụng cho ~70% bài có màn đấu khẩu đắt giá):**
-  - Mở ngay giây `0.0` bằng **2 câu đối đáp va chạm trực diện (`<= 5.5 giây`)** trên Card 2 nhân vật: ai đang nói thì **khung chân dung người đó sáng rõ `100%` + viền vàng `#e6c15a` phát sáng**, khung người kia tối xuống `45%` (phối 2 sắc thái giọng nam trầm để phân biệt rõ ngay lập tức).
+  - Mở ngay giây `0.0` bằng **2 câu đối đáp va chạm trực diện (`<= 5.5 giây`)** trên Card 2 nhân vật (`"card": "duel", "cold_open": true`): ai đang nói thì **khung chân dung người đó sáng rõ `100%` + viền vàng `#e6c15a` phát sáng + huy hiệu sóng âm vàng `「発言」` nhấp nháy ở góc khung**, khung người kia tối xuống `45%`.
+  - **Khóa cặp 2 giọng Nam trầm chuẩn sử liệu cho Cold Open:** Người dẫn chính & Nhân vật A dùng **`VOICEVOX:青山龍星`**; Nhân vật đối đáp B ở câu thoại Cold Open dùng **`"voice_role": "B"` (`VOICEVOX:麒ヶ島宗麟` trầm khàn uy quyền của lão thần/tướng lĩnh, tự fallback sang `剣崎雌雄` trầm điềm tĩnh)** — tuyệt đối không dùng giọng trẻ anime hay kéo méo `pitchScale`.
+  - **Quy tắc ghi Tag `（記録要旨）` hóa giải xung đột thoại ngắn & sử liệu:** Nếu câu đấu khẩu Cold Open được cô đọng từ hồi ký gián tiếp, dòng Tag nguồn `▍` trên đầu ở Cảnh 1 bắt buộc ghi rõ **`〇〇回想録・記録要旨`** (hoặc `〇〇日記・要旨`), còn khi vào thân bài dẫn chuẩn mực `〜という趣旨の言葉を返したといいます`. Với ~30% bài không có đấu khẩu trực tiếp, mở `0.0s` bằng Card 2 (`"card": "profile"`) đập thẳng con số / thế kẹt thứ bậc (`● ● ● ● 🟡`).
   - **LUẬT CẮT THẲNG SAU HOOK (`0%` câu dẫn rào đón, `0%` bình phẩm cảm xúc thừa):** Vừa dứt câu thoại thứ 2 ở Hook → nghỉ `0.35s` → **nhảy thẳng vào mốc sự kiện mở đầu (`1928年、〇〇は…`)**. **CẤM TUYỆT ĐỐI** chèn câu chú thích lại bối cảnh kiểu *"Đó là cuộc đối đáp năm... tại..."* hay câu bình phẩm sến kiểu *"Ông A 65 tuổi chết lặng trước vị vua trẻ hơn 40 tuổi"* (năm tháng và tuổi đã in sẵn trên Card).
   - **Cấm lặp lại nguyên văn câu Hook ở giữa bài:** Ở Hook chỉ tung nửa đầu cú chặn họng (`「前と話が違うではないか」`), đến khi mạch chuyện chạy tới thời điểm đó ở giữa bài thì nối thẳng sang vế kết liễu tiếp theo (`「それなら、辞表を出してはどうか」`).
   - **Cấm nhái máy móc văn mẫu rào đón** (*"Theo lời kể thì nghe nói từng có lần..."*, *"Chỉ có điều ông ấy có nỗi khổ riêng..."*, *"Ở phòng trong có một người nào đó. Đó là..."*): xóa sạch mọi câu đệm không mang sự kiện thật.
@@ -61,17 +64,19 @@ Trước khi viết bất kỳ kịch bản nào, bắt buộc tra cứu nguồn
 
 ## 3. Kiến Trúc Hình Ảnh & Edit — `Navy-Gold Archival Infographic` (`1080×1920`)
 
-### 3.1. Bố cục 3 tầng cố định (`100%` ảnh tư liệu thật, `0%` ảnh AI)
-1. **Tầng Header Biên tập (`top: 128px .. 435px`, `left/right: 68px`):**
-   - **Dòng Tag nguồn:** Thanh đứng vàng `#e6c15a` (`8×34px`) + chữ Gothic trắng `#eef3f9` (`30–31px`, Bold).
-   - **Tiêu đề động 2 dòng:** Font `Shippori Mincho ExtraBold` (`66–70px`), **Dòng 1 Trắng `#ffffff`**, **Dòng 2 Vàng Gold `#ecd078`**, đổi liên tục **`8–11 lần/video` (`5–8 giây/lần`)** theo diễn biến + đường kẻ ngang vàng mảnh `2px` bên dưới.
-2. **Tầng Sân khấu Giữa (`top: 472px .. 1260px`) — Xoay vòng 4 loại Card dựng bằng code Python:**
-   - **Card 1 — Đối chiếu 2 nhân vật + Mũi tên vàng (`───►`):** 2 khung chân dung cạnh nhau, bảng tên nền xanh đen `#05101d` viền vàng mảnh (dòng vàng nhỏ trên tên ghi tuổi/năm sinh/vai trò ngắn; dòng dưới tên nhân vật font Mincho trắng `48–50px`), bên dưới có mũi tên vàng `#e6c15a` chạy ngang kèm nhãn quan hệ ngắn.
-   - **Card 2 — Hồ sơ 1 nhân vật + Biểu đồ chấm thứ bậc (`● ● ● ● 🟡`):** Chân dung bên phải (`55%`), cột trái (`45%`) nền xanh đen ghi nguồn ảnh (`国立国会図書館蔵 / 資料写真`), dãy chấm tròn thể hiện quy mô nhóm/hội đồng trong đó chấm của nhân vật bật sáng vàng `#ecd078` kèm nhãn ngắn (`最年少`, `最高齢`...), phía dưới là tên nhân vật.
-   - **Card 3 — Khung thoại điểm nhấn / Khoảng lặng:** Chân dung người nói bên phải + hộp xanh đen `#040e1b` viền vàng đè bên trái **chỉ hiện Tên người nói (vàng) + dấu `・・・・・・` (hoặc tối đa 1 cụm chốt `4–6 chữ`)**.
-   - **Card 4 — Cảnh Tư liệu Toàn màn hình + Hộp câu hỏi giữa bài:** Không đóng khung Card giữa; ảnh/thước phim tư liệu lịch sử thật bung tràn toàn khung `1080×1920` + hộp câu hỏi xanh đen viền vàng nổi ở phần dưới sân khấu (`相談した相手は？` / `反対したのは誰？`).
-3. **Tầng Hộp Phụ đề dưới (`top: 1345px`, `left: 68px`, `right: 118px` tránh cụm nút TikTok bên phải):**
-   - Khung chữ nhật xanh đen `#040e1b` (`opacity 0.94`), mép trái có **thanh dọc vàng `#e6c15a` rộng `11px`**, chữ `Noto Sans JP Bold` trắng `43–45px` căn giữa gọn gàng.
+### 3.1. Bố cục 3 tầng khóa cứng Safe-Zone TikTok (`100%` ảnh tư liệu thật, `0%` ảnh AI)
+Toàn bộ khung chữ & Card đặt gọn trong dải ngang **`left: 64px .. right: 918px`** (né hoàn toàn cột nút Tim/Comment/Share bên phải TikTok `x = 930..1070`) và dải dọc **`y = 180 .. 1445px`** (dưới thanh Tìm kiếm TikTok `y = 180` và trên vùng `@username`/caption TikTok `y = 1480`):
+1. **Tầng Header Biên tập (`top: 180px .. 432px`, `left: 64px .. right: 918px`):**
+   - **Dòng Tag nguồn (`y = 182..218px`):** Thanh đứng vàng `#e6c15a` (`8×32px`) + chữ Gothic trắng `#eef3f9` (`29–30px`, Bold, `<= 14 chữ`).
+   - **Tiêu đề động 2 dòng (`y = 226..412px`):** Font `Shippori Mincho ExtraBold` (`62–66px`), **Dòng 1 Trắng `#ffffff`**, **Dòng 2 Vàng Gold `#ecd078`**, đổi liên tục **`8–11 lần/video` (`5–8 giây/lần`)** theo diễn biến + đường kẻ ngang vàng mảnh `2px` bên dưới (`y = 426px`).
+2. **Tầng Sân khấu Giữa (`top: 452px .. 1244px`) — Xoay vòng 4 loại Card dựng bằng code Python (`news/koshitsu.py`):**
+   - **Card 1 (`"duel"`) — Đối chiếu 2 nhân vật + Mũi tên vàng (`───►`):** 2 khung chân dung cạnh nhau trong `x = 64..918`, bảng tên nền xanh đen `#05101d` viền vàng mảnh (dòng vàng nhỏ trên tên ghi tuổi/vai trò ngắn `2–5 chữ`; dòng dưới tên nhân vật font Mincho trắng `44–48px`), khi dẫn chuyện hiện mũi tên vàng `#e6c15a` vẽ động kèm nhãn quan hệ ngắn (`5–8 chữ`), khi thoại Cold Open bật sáng `100%` + viền vàng + huy hiệu sóng âm `「発言」` cho người đang nói và dìm `45%` người nghe.
+   - **Card 2 (`"profile"`) — Hồ sơ 1 nhân vật + Biểu đồ chấm thứ bậc (`● ● ● ● 🟡`):** Chân dung bên phải (`55%`), cột trái (`45%`) nền xanh đen ghi nguồn ảnh (`国立国会図書館蔵 / 資料写真`), dãy chấm tròn thể hiện quy mô nhóm/hội đồng trong đó chấm của nhân vật bật sáng vàng `#ecd078` kèm `1` nhãn ngắn (`2–4 chữ`: `最年少`, `最高齢`...), phía dưới là vai trò + tên nhân vật.
+   - **Card 3 (`"quote_pause"`) — Khung thoại điểm nhấn / Khoảng lặng:** Chân dung cận mặt người nói bên phải + hộp xanh đen `#040e1b` viền vàng đè bên trái **chỉ hiện Tên người nói (vàng) + dấu `・・・・・・` (hoặc tối đa 1 cụm chốt `<= 6 chữ`)**.
+   - **Card 4 (`"full"`) — Cảnh Tư liệu Toàn màn hình + Hộp câu hỏi giữa bài:** Không đóng khung Card giữa; ảnh/thước phim tư liệu lịch sử thật bung tràn toàn khung `1080×1920` + nhãn địa điểm nhỏ gọn + hộp câu hỏi xanh đen viền vàng nổi ở `y = 1134..1224px` (`相談した相手は？` / `反対したのは誰？`, `<= 12 chữ`).
+   - **Tự động đổi tiêu cự cắt cúp (`bust` → `close` → `eyes`) khi nhân vật chỉ có 1 ảnh chân dung NDL:** Nếu cùng một bức chân dung lưu trữ phải xuất hiện lại ở Card sau, `news/koshitsu.py` tự động chuyển từ khung bán thân sang cận cảnh ánh mắt kết hợp đổi nền kiến trúc phía sau để không bao giờ gây cảm giác lặp ảnh tĩnh.
+3. **Tầng Hộp Phụ đề dưới (`top: 1280px .. 1442px`, `left: 64px .. right: 918px` — trên vạch đỏ TikTok `y = 1480px`):**
+   - Khung chữ nhật xanh đen `#040e1b` (`opacity 0.94`), mép trái có **thanh dọc vàng `#e6c15a` rộng `11px`**, chữ Gothic/Sans Bold trắng `43–45px` (tự điểm vàng nhạt `#ecd078` cho con số/năm/cụm ngoặc ngắn) căn giữa gọn gàng, tự tách nhịp ngắn `9–16 chữ/nhịp` khớp từng âm đọc VOICEVOX.
 
 ---
 
@@ -110,3 +115,52 @@ Mọi kịch bản và bộ dựng của Kênh 1 bắt buộc tuân thủ trần
 3. **Nguồn Tư liệu Chuẩn:**
    - **Sử liệu viết kịch bản:** NHK Archives, Bunshun Online (`文春オンライン`), Daily Shincho (`デイリー新潮`), Nikkei (`私の履歴書`), Wikipedia tiếng Nhật (các mục `逸話 / エピソード` có trích dẫn *『昭和天皇実録』*, *『木戸幸一日記』*, *『入江相政日記』*, *『鈴木貫太郎自伝』*, hồi ký chính khách Shōwa/Heisei).
    - **Hình ảnh & Phim tư liệu:** Kho chân dung Thư viện Quốc hội Nhật (`近代日本人の肖像` — NDL Portraits, 100% Public Domain), Wikimedia Commons (`wiki:`), Japan Search (`jps:`), Internet Archive (`video:`), và kho `stories/media/library/` sẵn có của repo.
+
+---
+
+## 7. Mẫu Khai Báo JSON Chuẩn (`"style": "koshitsu"`, `date >= 2026-12-28`)
+
+```json
+{
+  "stage": "render",
+  "issue": 401,
+  "title": "77歳の退役老提督が固辞し続けた総理の座…昭和天皇が前例を破って口にした「頼むから」の一言",
+  "date": "2026-12-28",
+  "source": "『鈴木貫太郎自伝』・『昭和天皇実録』1945年4月記録",
+  "style": "koshitsu",
+  "kicker": "皇室の物語",
+  "pace": { "speed": 1.18, "line_pause": 0.28, "scene_pause": 0.30 },
+  "voice": 2.4,
+  "fx": { "motion": true, "text": true, "face": true, "enhance": true },
+  "searches": [
+    "music:file:stories/media/music/kagaku-scifi-tension.mp3",
+    "wiki:昭和天皇",
+    "wiki:鈴木貫太郎",
+    "wiki:皇居"
+  ],
+  "music": { "pick": "1-1", "volume": 0.15 },
+  "scenes": [
+    {
+      "era": "鈴木自伝・記録要旨",
+      "headline": "深夜の皇居で起きた\n異例の総理指名",
+      "koshitsu": {
+        "card": "duel",
+        "cold_open": true,
+        "left_pic": 0, "left_role": "当時43歳", "left_name": "昭和天皇",
+        "right_pic": 1, "right_role": "元侍従長", "right_name": "鈴木貫太郎",
+        "bg_pic": 2,
+        "speakers": ["right", "left"]
+      },
+      "lines": [
+        { "text": "軍人は政治に出ないと決めております。", "voice_role": "B" },
+        { "text": "もう他に人はいない。頼むから承知してもらいたい。" }
+      ],
+      "photo": [
+        { "pick": "2-1", "focus": [0.5, 0.24] },
+        { "pick": "3-1", "focus": [0.5, 0.24] },
+        { "pick": "4-1" }
+      ]
+    }
+  ]
+}
+```

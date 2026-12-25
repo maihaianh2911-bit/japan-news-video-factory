@@ -15,6 +15,7 @@ from PIL import Image, ImageOps
 from .captions import caption_path, check as check_caption
 from .clips import Clip
 from .edits import cut_problems, move_problems
+from .koshitsu import koshitsu_problems
 from .sources import Release
 from .story import Beat
 from .visuals import Footage, Photo
@@ -26,9 +27,9 @@ STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide"
           "kami", "nazo", "jiken", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "bbs", "2ch",
           "countdown", "kiroku", "uchu", "xpost", "fushi", "ikimono", "meiga", "chiri", "neon", "edo",
           "kagaku", "mukashi", "okane", "shoku", "jinja", "ura", "yasei", "tabi", "jintai",
-          "kotoba", "otona", "showa_cinema")
+          "kotoba", "otona", "showa_cinema", "koshitsu")
 UNCOVERED_STYLES = ("edo", "kagaku", "mukashi", "okane", "shoku", "jinja", "ura", "yasei", "tabi", "jintai",
-                    "kotoba", "otona", "showa_cinema")
+                    "kotoba", "otona", "showa_cinema", "koshitsu")
 # "fushi" (channel 14, owner 9/12/2026: "chốt kênh này vào kênh 14", then "Ok chốt, đẩy lên nhánh main thay cho luật
 # cũ"): harsh truths about money and life over drawn Showa caricatures. The first scene is the cover: the "masthead"
 # (the title, FUSHI_TITLE characters at most) in a grey box, the "kicker" (「残酷な理由3選」) under it; a scene's "value"
@@ -56,8 +57,8 @@ STAGES = ("script", "find", "render")
 NEW_RULES = "2026-12-09"   # stories dated from this day: no picture or cut twice in a video, source cuts apart
 COLOUR = re.compile(r"^#[0-9a-fA-F]{6}$")
 SCENE_KEYS = {"label", "headline", "lines", "value", "evidence", "photo", "cut", "why", "era", "speaker", "points",
-              "product", "map", "neon", "ura", "yasei", "okane", "tabi", "jintai"}
-LINE_KEYS = {"text", "say", "quote", "sound", "who", "post", "reply", "tag", "strong", "yellow"}
+              "product", "map", "neon", "ura", "yasei", "okane", "tabi", "jintai", "koshitsu"}
+LINE_KEYS = {"text", "say", "quote", "sound", "who", "post", "reply", "tag", "strong", "yellow", "voice_role"}
 QUOTE_MOST = 56   # characters of a quote line: 4 rows (owner, 21/11/2026: 3 rows, 42; 25/11/2026: "Cho phép kể hết ý chứ k ép xuống 3 dòng")
 PHOTO_KEYS = {"pick", "focus", "fit", "move", "tone", "depth", "start", "seconds", "enhance", "note", "line"}
 FX_KEYS = {"motion", "depth", "text", "face", "enhance", "gentle", "window"}
@@ -343,8 +344,8 @@ def validate(data, name=None):
             elif int(match[1]) > len(searches) or not searches[int(match[1]) - 1].startswith("music:"):
                 problems.append(f'"music": pick {music["pick"]} must come from a "music:…" search')
             volume = music.get("volume", 1.0)
-            if not isinstance(volume, (int, float)) or isinstance(volume, bool) or not 0.2 <= volume <= 3:
-                problems.append(f'"music": "volume" must be a number from 0.2 to 3, got {volume!r}')
+            if not isinstance(volume, (int, float)) or isinstance(volume, bool) or not 0.1 <= volume <= 3:
+                problems.append(f'"music": "volume" must be a number from 0.1 to 3, got {volume!r}')
             start = music.get("start", 0.0)
             if not isinstance(start, (int, float)) or isinstance(start, bool) or not 0 <= start <= 120:
                 problems.append(f'"music": "start" must be seconds from 0 to 120, got {start!r}')
@@ -444,6 +445,9 @@ def validate(data, name=None):
         if "tabi" in scene and scene["tabi"] is not None:
             if data.get("style") != "tabi" or not isinstance(scene["tabi"], dict):
                 problems.append(f'{where}: "tabi" must be an object on a "style": "tabi" scene')
+        if "koshitsu" in scene and scene["koshitsu"] is not None:
+            if data.get("style") != "koshitsu" or not isinstance(scene["koshitsu"], dict):
+                problems.append(f'{where}: "koshitsu" must be an object on a "style": "koshitsu" scene')
         for key in ("label", "value", "evidence", "era"):
             problems += text_problem(scene.get(key), f'{where}: "{key}"', required=False)
         lines = scene.get("lines")
@@ -460,6 +464,8 @@ def validate(data, name=None):
                         problems.append(f'{at}: "quote" must be true or false, got {line["quote"]!r}')
                     if "yellow" in line and not isinstance(line["yellow"], bool):
                         problems.append(f'{at}: "yellow" must be true or false, got {line["yellow"]!r}')
+                    if "voice_role" in line and (not isinstance(line["voice_role"], str) or not line["voice_role"].strip()):
+                        problems.append(f'{at}: "voice_role" must be a non-empty speaker role string ("A" or "B"), got {line["voice_role"]!r}')
                     problems += post_problems(line, at, talk, data.get("style"))
                     if "sound" in line:   # the ghost-story channel: a line heard in the source's own sound
                         sound = line["sound"]
@@ -494,6 +500,8 @@ def validate(data, name=None):
         if missing_2ch:
             problems.append(f'"style": "2ch" requires Irasutoya/scene illustrations ("photo") on every scene '
                             f'(wall-of-text banned; missing on scene(s) {missing_2ch})')
+    if data.get("style") == "koshitsu":
+        problems += koshitsu_problems(data)
     if isinstance(data.get("date"), str) and data["date"] >= "2026-12-16" and not data.get("trial"):
         if data.get("style") in TEN_CHANNEL_STYLES:
             v_val = data.get("voice")
@@ -521,7 +529,7 @@ def validate(data, name=None):
     return problems
 
 
-TEN_CHANNEL_STYLES = ("magazine", "kagaku", "jintai", "yasei", "ura", "kiroku", "okane", "edo", "shoku", "jinja", "tabi", "2ch",
+TEN_CHANNEL_STYLES = ("magazine", "koshitsu", "kagaku", "jintai", "yasei", "ura", "kiroku", "okane", "edo", "shoku", "jinja", "tabi", "2ch",
                       "kotoba", "otona", "showa_cinema")
 CINEMA_V3_FROM = "2026-12-23"
 AI_FLEET_LOCK_FROM = "2026-12-26"
@@ -1774,7 +1782,8 @@ def k1_safety_problems(data, extra_text=""):
         return []
     problems = []
     v3_k1 = isinstance(data.get("date"), str) and data["date"] >= CINEMA_V3_FROM and not data.get("trial")
-    allowed_k1_styles = ("magazine", "story") if v3_k1 else ("magazine",)
+    v2_koshitsu = isinstance(data.get("date"), str) and data["date"] >= "2026-12-28" and not data.get("trial")
+    allowed_k1_styles = ("koshitsu",) if v2_koshitsu else (("magazine", "story", "koshitsu") if v3_k1 else ("magazine", "koshitsu"))
     if data.get("style", "news") not in allowed_k1_styles:
         problems.append(f'Channel 1 ({data.get("kicker")}) requires "style" in {allowed_k1_styles!r}, got {data.get("style")!r}')
     fx = data.get("fx") if isinstance(data.get("fx"), dict) else {}
@@ -1809,7 +1818,7 @@ def k1_safety_problems(data, extra_text=""):
         scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
         if scenes:
             first_lines = scenes[0].get("lines") or []
-            if first_lines:
+            if first_lines and data.get("style") != "koshitsu":
                 l0 = first_lines[0]
                 l0_txt = (l0 if isinstance(l0, str) else (l0.get("text") or "")).strip()
                 if l0_txt.startswith(("「", "『")) or "——" in l0_txt or "――" in l0_txt:
@@ -2235,7 +2244,7 @@ def read(path):
 
 
 JAPAN_DOMESTIC_STYLES = frozenset((
-    "magazine", "story", "jintai", "showa_cinema", "kiroku",
+    "magazine", "koshitsu", "story", "jintai", "showa_cinema", "kiroku",
     "okane", "edo", "shoku", "jinja", "kotoba", "otona", "chiri",
 ))
 META_WATERMARK_RE = re.compile(
@@ -2522,6 +2531,7 @@ def load_story(path, pictures=None):
                        "scene_okanes": [s.get("okane") for s in data["scenes"]],
                        "scene_tabis": [s.get("tabi") for s in data["scenes"]],
                        "scene_jintais": [s.get("jintai") for s in data["scenes"]],
+                       "scene_koshitsus": [s.get("koshitsu") for s in data["scenes"]],
                        "line_yellows": [tuple(bool(isinstance(ln, dict) and (ln.get("yellow") or ln.get("strong")))
                                               for ln in s["lines"]) for s in data["scenes"]],
                        "line_strongs": [tuple(bool(isinstance(ln, dict) and ln.get("strong"))
@@ -2544,7 +2554,9 @@ def load_story(path, pictures=None):
                           tuple(scene.get("points") or ()),
                           tuple(line.get("sound", "") if isinstance(line, dict) else "" for line in scene["lines"])
                           if any(isinstance(line, dict) and line.get("sound") for line in scene["lines"]) else (),
-                          posts if any(posts) else ()))
+                          posts if any(posts) else (),
+                          tuple(line.get("voice_role", "") if isinstance(line, dict) else "" for line in scene["lines"])
+                          if any(isinstance(line, dict) and line.get("voice_role") for line in scene["lines"]) else ()))
         if picks:
             if found is None:
                 raise StoryError(f"Scene {index + 1} picks picture {picks[0]['pick']}, but no find folder with "
@@ -2672,6 +2684,8 @@ def main():
         if isinstance(data.get("date"), str) and data["date"] >= "2026-12-16" and not data.get("trial"):
             cap_text = caption.read_text(encoding="utf-8", errors="ignore")
             problems += [f"{caption}: {p}" for p in k1_safety_problems(data, extra_text=cap_text) if p.startswith("caption:")]
+            if data.get("style") == "koshitsu":
+                problems += [f"{caption}: {p}" for p in koshitsu_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in ura_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in edo_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in shoku_problems(data, extra_caption=cap_text) if p.startswith("caption:")]

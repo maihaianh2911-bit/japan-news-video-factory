@@ -78,6 +78,7 @@ class Style:
     kotoba: bool = False           # "kotoba": channel 12's @kano_kotoba full-bleed realistic family/marital cinema frame
     otona: bool = False            # "otona": channel 13's serene 50+ Japanese life & adult psychology cinema frame
     showa_cinema: bool = False     # "showa_cinema": channel 6's full-bleed 1955-1995 Showa & Bubble Kodachrome cinema frame
+    koshitsu: bool = False         # "koshitsu": channel 1's Navy-Gold Archival Infographic frame (news/koshitsu.py)
 
 
 STYLES = {
@@ -283,6 +284,7 @@ STYLES["jintai"] = replace(STYLES["meiga"], family="Sans", jintai=True, tag="#0f
 STYLES["kotoba"] = replace(STYLES["nazo"], family="Sans", kotoba=True)
 STYLES["otona"] = replace(STYLES["nazo"], family="Serif", otona=True)
 STYLES["showa_cinema"] = replace(STYLES["nazo"], family="Serif", showa_cinema=True)
+STYLES["koshitsu"] = replace(STYLES["nazo"], family="Serif", koshitsu=True)
 style = STYLES["news"]
 KEYWORDS = ()   # "nazo": the words printed in colour in the captions and the hook (the story's "keywords")
 
@@ -5956,6 +5958,9 @@ def draw_clock(frame, left, total):
 
 
 def encode(beats, release, photos, demo, intervals, captions, wav, out):
+    if style.koshitsu:
+        from . import koshitsu
+        return koshitsu.encode_koshitsu(beats, release, photos, demo, intervals, captions, wav, out)
     if style.chiri:
         from . import chiri
         return chiri.encode_chiri(beats, release, photos, demo, intervals, captions, wav, out)
@@ -6077,6 +6082,9 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
 
 def stills(beats, release, photos, out):
     """One frame per picture, without the voice, to check pictures and text before rendering."""
+    if style.koshitsu:
+        from . import koshitsu
+        return koshitsu.stills_koshitsu(beats, release, photos, out)
     if style.chiri:
         from . import chiri
         return chiri.stills_chiri(beats, release, photos, out)

@@ -149,6 +149,25 @@ def request(path, *, params=None, data=None):
 
 
 SPEAKER, STYLE = "青山龍星", "ノーマル"   # default flagship narrator; "aivis:<name>/<style>" selects AivisSpeech 1.3.1
+KOSHITSU_BARITONE_B_CANDIDATES = (("麒ヶ島宗麟", "ノーマル"), ("剣崎雌雄", "ノーマル"), ("玄野武宏", "ノーマル"))
+
+
+def resolve_koshitsu_role_voice(role: str, speakers_cache=None) -> tuple[str, str]:
+    r = (role or "").strip()
+    if not r or r.upper() == "A":
+        return SPEAKER, STYLE
+    if r.upper() in ("B", "2", "ELDER", "RIVAL"):
+        if speakers_cache:
+            avail = {sp.get("name") for sp in speakers_cache if isinstance(sp, dict)}
+            for cand_name, cand_style in KOSHITSU_BARITONE_B_CANDIDATES:
+                if cand_name in avail:
+                    return cand_name, cand_style
+            return SPEAKER, STYLE
+        return KOSHITSU_BARITONE_B_CANDIDATES[0]
+    if "/" in r:
+        sp, _, st = r.partition("/")
+        return sp.strip() or SPEAKER, st.strip() or STYLE
+    return r, STYLE
 
 
 def is_aivis_choice(choice: str = "") -> bool:
@@ -205,6 +224,13 @@ def voice_credit(choice="", others=(), beats=(), multi_voice=False):
         name = voice_name(one)[0]
         if name not in names:
             names.append(name)
+    if beats:
+        for beat in beats:
+            for r_tok in getattr(beat, "voice_roles", ()) or ():
+                if r_tok:
+                    rname = resolve_koshitsu_role_voice(r_tok)[0]
+                    if rname not in names:
+                        names.append(rname)
     if multi_voice and beats:
         for beat in beats:
             for idx in range(len(beat.lines)):
@@ -333,6 +359,15 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
 
     def line_voice_id(beat, index: int) -> int:
         nonlocal speakers_list
+        v_roles = getattr(beat, "voice_roles", ()) or ()
+        role_tok = v_roles[index].strip() if index < len(v_roles) and isinstance(v_roles[index], str) else ""
+        if role_tok and not use_aivis and not multi_voice:
+            if speakers_list is None:
+                speakers_list = json.loads(request("/speakers"))
+            v_key = resolve_koshitsu_role_voice(role_tok, speakers_list)
+            if v_key not in ids:
+                ids[v_key] = speaker_id_for(v_key[0], v_key[1], speakers_list)
+            return ids[v_key]
         if not multi_voice:
             if "default" not in ids:
                 if use_aivis:

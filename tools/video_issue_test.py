@@ -117,7 +117,7 @@ def main():
         (stops(story("雅子さまは静かに答えました。", style="magazine", kicker="皇室秘話"), 7),
          "an imperial seal stops under other channels"),
         # the frames made for dedicated channels
-        (tool.FRAMES == {"kagaku": {2}, "jintai": {3}, "yasei": {4}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "showa_cinema": {6},
+        (tool.FRAMES == {"koshitsu": {1}, "kagaku": {2}, "jintai": {3}, "yasei": {4}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "showa_cinema": {6},
                          "okane": {7}, "bbs": {7}, "edo": {8}, "shoku": {9}, "showa": {9}, "jinja": {10}, "tabi": {11},
                          "2ch": {12}, "kotoba": {12}, "neon": {13}, "otona": {13}, "chiri": {14}},
          "dedicated frames guard all specialized channels"),
@@ -964,6 +964,114 @@ def main():
         and mc_im.width > 40 and mc_im.height > 20
         and k12_right_clean,
         "kotoba v2.0 locks @kano_kotoba TOP 5 Poster Hook, inline Red/Gold phrase highlights at y=1075, 1.16–1.28x speed, tension BGM, and interactive captions",
+    ))
+
+    # 25/12/2026 Channel 1 Navy-Gold Archival Infographic v2.0 (news/koshitsu.py: Safe-Zone y=182..1438 x=64..918, 4 Cards, <=50-char ceiling, anti-CLT)
+    from news import koshitsu as k01_mod
+    k01_base_scenes = [
+        {
+            "era": "鈴木自伝・要旨", "headline": "深夜の皇居と\n異例の総理指名",
+            "koshitsu": {"card": "duel", "cold_open": True, "left_pic": 0, "left_role": "43歳", "left_name": "昭和天皇",
+                         "right_pic": 1, "right_role": "77歳", "right_name": "鈴木貫太郎", "bg_pic": 2, "speakers": ["right", "left"]},
+            "lines": [{"text": "軍人は政治に出ないと決めております。", "voice_role": "B"}, "頼むから承知してもらいたい。"],
+        },
+        {
+            "era": "昭和20年4月", "headline": "77歳の老提督\n突然の皇居召喚",
+            "koshitsu": {"card": "profile", "pic": 0, "bg_pic": 1, "dots_total": 7, "dots_active": 7, "dot_label": "最高齢", "role": "枢密院", "name": "鈴木貫太郎"},
+            "lines": ["1945年4月、小磯内閣が総辞職した夜でした。"],
+        },
+        {
+            "era": "重臣会議の記録", "headline": "誰も引き受けぬ\n終戦への重責",
+            "koshitsu": {"card": "full", "pic": 0, "place": "旧総理大臣官邸・資料写真"},
+            "lines": ["重臣会議でも後任を巡り激しい対立が続きます。"],
+        },
+        {
+            "era": "木戸幸一日記", "headline": "耳が遠いと語り\n二度固辞した",
+            "koshitsu": {"card": "duel", "left_pic": 0, "left_role": "内大臣", "left_name": "木戸幸一",
+                         "right_pic": 1, "right_role": "77歳", "right_name": "鈴木貫太郎", "bg_pic": 2, "arrow": "就任を要請"},
+            "lines": ["鈴木は耳が遠いことを理由に二度も断りました。"],
+        },
+        {
+            "era": "深夜の御文庫", "headline": "前例を破った\nたった一言",
+            "koshitsu": {"card": "quote_pause", "pic": 0, "bg_pic": 1, "speaker": "昭和天皇", "accent": "「頼むから」"},
+            "lines": ["その沈黙を破ったのが陛下の異例の一言でした。"],
+        },
+        {
+            "era": "昭和天皇実録", "headline": "最後に頼った\nもう一人の人物",
+            "koshitsu": {"card": "full", "pic": 0, "place": "皇居正門・資料写真", "question": "相談した相手は？"},
+            "lines": ["帰宅した鈴木が最後に意見を求めた相手は誰か。"],
+        },
+        {
+            "era": "孝子夫人の証言", "headline": "覚悟の就任と\n四か月後の終戦",
+            "koshitsu": {"card": "profile", "pic": 0, "bg_pic": 1, "dots_total": 4, "dots_active": 4, "dot_label": "決断", "role": "第42代", "name": "鈴木貫太郎"},
+            "lines": ["妻の孝子もまた静かに覚悟を促したといいます。"],
+        },
+        {
+            "era": "戦後の回想録", "headline": "晩年まで残った\nあの夜の眼差し",
+            "koshitsu": {"card": "full", "pic": 0, "place": "終戦期の東京・資料写真"},
+            "lines": ["晩年まで鈴木はあの一言の重みを忘れませんでした。"],
+        },
+    ]
+    k01_v2_story = {
+        "style": "koshitsu", "date": "2026-12-28", "stage": "script",
+        "title": "77歳の鈴木貫太郎が固辞した総理の座と昭和天皇の「頼むから」",
+        "kicker": "皇室の物語", "voice": 2.4,
+        "pace": {"speed": 1.18, "line_pause": 0.28, "scene_pause": 0.30},
+        "searches": ["music:file:stories/media/music/kagaku-scifi-tension.mp3", "wiki:昭和天皇", "wiki:鈴木貫太郎", "wiki:皇居"],
+        "music": {"pick": "1-1", "volume": 0.15},
+        "scenes": k01_base_scenes,
+    }
+    k01_valid_cap = (
+        "77歳の老提督を動かした昭和天皇の異例の一言\n"
+        "1945年4月、誰もが尻込みする局面で鈴木貫太郎が呼ばれます。\n"
+        "固辞する老臣に掛けられた前例なき言葉の記録です。\n"
+        "皆さんはこの決断をどう受け止めますか？\n\n"
+        "#皇室 #天皇 #歴史 #日本 #昭和天皇\n\n"
+        "画像出典: 国立国会図書館・Wikimedia Commons（credits.txt）"
+    )
+    k01_sample_photo = custom.Photo(
+        _PilImg.new("RGB", (900, 1200), (88, 92, 102)), "https://commons.wikimedia.org/wiki/File:Test.jpg",
+        "Test", "NDL", "PD", "", (0.5, 0.25), "cover", "push-in", False
+    )
+    k01_sample_beat = custom.Beat(
+        "記録", "深夜の皇居で起きた\n異例の総理指名", ("軍人は政治に出ないと決めております。",),
+        "photo", era="鈴木自伝・記録要旨", voice_roles=("B",),
+    )
+    k01_frame_duel = k01_mod._compose_scene_frame(
+        0, k01_sample_beat, k01_base_scenes[0]["koshitsu"], [k01_sample_photo, k01_sample_photo, k01_sample_photo],
+        0.3, 0.5, 5.0, 0, "軍人は政治に出ないと", 0.5, ("bust", "bust"),
+    )
+    # Verify Safe-Zone: top y < 172 untouched backdrop, right rail x = 935..1075 untouched backdrop, bottom y > 1465 untouched backdrop
+    k01_bg_only = k01_mod._render_archival_backdrop(k01_sample_photo, 0.3, 0.5, 0).convert("RGB")
+    k01_safe_ok = (
+        all(k01_frame_duel.getpixel((x, 120)) == k01_bg_only.getpixel((x, 120)) for x in range(100, 800, 40))
+        and all(k01_frame_duel.getpixel((960, y)) == k01_bg_only.getpixel((960, y)) for y in range(200, 1450, 60))
+        and all(k01_frame_duel.getpixel((400, 1520)) == k01_bg_only.getpixel((400, 1520)) for y in range(1))
+    )
+    checks.append((
+        stops(story("x", style="magazine", kicker="皇室の物語"), 1, name="2026-12-28-x")
+        and not stops(story("x", style="koshitsu", kicker="皇室の物語"), 1, name="2026-12-28-x")
+        and stops(story("x", style="koshitsu", kicker="皇室の物語"), 6, name="2026-12-28-x")
+        and not custom.validate(dict(k01_v2_story), name="2026-12-28-kenh01-suzuki")
+        and not custom.koshitsu_problems(dict(k01_v2_story), extra_caption=k01_valid_cap)
+        and any("Sengoku" in p for p in custom.koshitsu_problems({**k01_v2_story, "title": "織田信長と本能寺の変"}))
+        and any("AI storyboard" in p for p in custom.koshitsu_problems({
+            **k01_v2_story, "searches": [*k01_v2_story["searches"], "file:stories/media/x/ai_shot.jpg"],
+        }))
+        and any("owner-flute" in p for p in custom.koshitsu_problems({
+            **k01_v2_story, "searches": ["music:file:stories/media/music/owner-flute-1-long.mp3"],
+        }))
+        and any("<= 50 chars" in p for p in custom.koshitsu_problems({
+            **k01_v2_story,
+            "scenes": [{
+                **k01_base_scenes[0],
+                "era": "昭和天皇実録・特別記録資料集",
+                "headline": "深夜の皇居で起きた異例\n前代未聞の総理大臣指名",
+                "koshitsu": {**k01_base_scenes[0]["koshitsu"], "speakers": ["both"], "arrow": "総理大臣就任要請"},
+            }, *k01_base_scenes[1:]],
+        }))
+        and k01_safe_ok,
+        "Channel 1 Navy-Gold Archival Infographic v2.0 locks koshitsu style from 2026-12-28, Safe-Zone bounds, <=50-char ceiling, 0% Sengoku/AI, and anti-CLT",
     ))
 
     failed = [what for passed, what in checks if not passed]

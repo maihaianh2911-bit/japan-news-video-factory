@@ -62,7 +62,7 @@ NEWS, REMIX = "maihaianh2911-bit/japan-news-video-factory", "maihaianh2911-bit/j
 # "The 14 channels since 8/12/2026"). Channel 1 was "Hoàng gia Nhật trước Reiwa" until 11/12/2026, when the owner made it
 # 昭和の物語 ("gộp cả hai, làm 昭和の物語 đi"). The issues opened before keep their old titles and labels.
 CHANNELS = {
-    1: ("Hoàng gia Nhật & Thiên hoàng", NEWS, "b60205", "Hoàng gia Nhật (Shōwa & Reiwa) & những cuộc đối đầu/quyết định lịch sử xoay quanh Thiên hoàng thời Thế chiến 2 (ưu tiên xoay quanh Thiên hoàng & Hoàng thất, xung đột gắt); dấu 皇室の物語 / 皇室秘話 / 令和の皇室"),
+    1: ("Hoàng gia Nhật & Thiên hoàng", NEWS, "b60205", "Thiên hoàng & Hậu trường Quyền lực Cận hiện đại (明治〜令和, WW2, Hậu chiến, Chính trường — 0% Chiến Quốc, 100% ảnh/phim tư liệu thật trên khung Navy-Gold Archival Infographic news/koshitsu.py, trần chữ <=50 ký tự, Cold Open 2 giọng Nam trầm); dấu 皇室の物語 / 皇室秘話 / 令和の皇室"),
     2: ("Khoa học Vũ trụ & Trái Đất", NEWS, "1d76db", "Vũ trụ, Hành tinh & Thiên văn kỳ thú (宇宙と地球の衝撃科学) — video .mp4 & ảnh 4K Public Domain NASA/ESO + vòng tâm điểm & thước đo mảnh không che ảnh; khung kagaku"),
     3: ("Cơ thể người & Não bộ", NEWS, "0f766e", "Giải mã Cơ thể người, Não bộ, Giấc ngủ & Giới hạn Sinh học (人体の衝撃科学 / 脳と睡眠の謎 / 体の不思議チェック; 0% thực phẩm K9, 0% tâm lý giao tiếp K13) — >=40% Video .mp4 sinh học/hiển vi/thực nghiệm + ảnh giải phẫu 4K Commons/NIH + sơ đồ jintai_zu + thẻ 人体データ & vòng ngắm sinh trắc; khung jintai"),
     4: ("Động vật & Sinh vật Biển sâu", NEWS, "0f5132", "Giải mã sự thật hài hước & sinh tồn của Động vật & Sinh vật biển (おもしろ動物・深海の裏生態) — giọng trầm 青山龍星 đọc văn nói bình dân + câu cà khịa Kansai chữ Vàng; nền đen + khung Video 1080x1020 ở giữa (85-95%+ video .mp4, hook 0.0s 100% video); khung yasei"),
@@ -81,7 +81,7 @@ CHANNELS = {
 RETIRED = set()
 FOCUS = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14}
 MAKES = {
-    1: ("magazine", "ảnh tư liệu/báo chí lịch sử thật rõ mặt từ 0.0s; nhạc sáo owner-flute-1-long.mp3; từ vựng chuẩn NHK"),
+    1: ("koshitsu", "Navy-Gold Archival Infographic v2.0 (news/koshitsu.py): 100% ảnh/phim tư liệu thật (0% AI, 0% Chiến Quốc), Cold Open 0.0s phối 2 giọng Nam trầm 青山龍星 + 麒ヶ島宗麟, xoay vòng 4 Card + >=30% toàn màn hình chống CLT, trần <=50 chữ, ambient trầm 0.12-0.18"),
     2: ("kagaku", "video .mp4 & ảnh 4K Public Domain NASA/ESO + vòng khoanh tâm điểm & thước đo mảnh không che ảnh"),
     3: ("jintai", ">=40% Video .mp4 (mở 0.0s 100% Video/sơ đồ động) + ảnh giải phẫu/hiển vi 4K Commons/NIH + chữ MPLUS1p-Black trên nền jintai_shade + thẻ 人体データ & vòng ngắm sinh trắc tùy chọn"),
     4: ("yasei", "nền đen + khung Video 1080x1020 ở giữa (85-95%+ video .mp4 Commons/NOAA, hook 0.0s 100% video) + chữ tròn Trắng trên / Vàng cà khịa dưới (news/yasei.py)"),
@@ -109,11 +109,12 @@ SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1}, "�
          "2chスカッと": {12}, "家族の修羅場": {12}, "遺産相続スカッと": {12},
          "夫婦の物語": {3, 4}, "家族の物語": {3, 4}, "昭和のスター": {3, 4}, "あの人の今": {3, 4}, "人物伝": {3, 4}}
 SEALED_CHANNELS = {1}   # channel 1 requires an Imperial seal; channels 2..14 each have dedicated FRAMES
-FRAMES = {"kagaku": {2}, "jintai": {3}, "yasei": {4}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "showa_cinema": {6},
+FRAMES = {"koshitsu": {1}, "kagaku": {2}, "jintai": {3}, "yasei": {4}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "showa_cinema": {6},
           "okane": {7}, "bbs": {7}, "edo": {8}, "shoku": {9}, "showa": {9}, "jinja": {10}, "tabi": {11},
           "2ch": {12}, "kotoba": {12}, "neon": {13}, "otona": {13}, "chiri": {14}}
 SPLIT = "2026-12-04"    # the seal of channel 1 is asked for since that day
-K1_MAGAZINE_FROM = "2026-12-16"   # channel 1 locks strictly to the "magazine" frame from 16/12/2026 (and allows "story" from 23/12/2026)
+K1_MAGAZINE_FROM = "2026-12-16"   # channel 1 locks strictly to the "magazine" frame from 16/12/2026 (and locks strictly to "koshitsu" from 28/12/2026)
+K1_KOSHITSU_FROM = "2026-12-28"
 CINEMA_V3_FROM = "2026-12-23"
 BUSY = {NEWS: "jnews-busy", REMIX: "remix-busy"}
 EXTRA = {NEWS: ["jnews"], REMIX: ["remix"]}   # the kind label of each repo's issues
@@ -228,7 +229,7 @@ def kind_problems(story, name, number, repo):
     dated = re.search(r"\d{4}-\d{2}-\d{2}", name)
     story_date = story.get("date") if isinstance(story.get("date"), str) else (dated[0] if dated else "")
     v3 = story_date >= CINEMA_V3_FROM
-    allowed_k1 = ("magazine", "story") if v3 else ("magazine",)
+    allowed_k1 = ("koshitsu",) if story_date >= K1_KOSHITSU_FROM else (("magazine", "story", "koshitsu") if v3 else ("magazine", "koshitsu"))
     if number == 1 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") not in allowed_k1:
         hard.append((f'channel 1 requires "style" in {allowed_k1!r} (got {story.get("style")!r})',
                      f'kênh 1 bắt buộc dùng khung {allowed_k1!r} (hiện là {story.get("style")!r})'))

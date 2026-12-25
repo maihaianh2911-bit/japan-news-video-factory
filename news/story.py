@@ -32,6 +32,7 @@ class Beat:
     sounds: tuple[str, ...] = ()   # per line: a sound file of the repository heard instead of the voice ("" = voice)
     posts: tuple = ()           # "bbs" and "2ch" frames, per line: None (the narrator) or the post it puts on the
     #                             board: (who, words shown or None, the post answered or None, tag, strong)
+    voice_roles: tuple[str, ...] = ()   # "koshitsu" Cold Open per-line baritone role ("A" = 青山龍星, "B" = 麒ヶ島宗麟/剣崎雌雄)
 
 
 def japanese_date(release):
