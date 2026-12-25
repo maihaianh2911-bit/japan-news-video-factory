@@ -1073,26 +1073,26 @@ def main():
         "style": "magazine", "date": "2026-12-28", "stage": "script",
         "title": "「恩は95年経っても忘れない」明治天皇が救ったトルコ軍艦とテヘラン救出機",
         "kicker": "皇室の物語", "voice": 2.4,
-        "pace": {"speed": 1.23, "line_pause": 0.06, "scene_pause": 0.16},
+        "pace": {"speed": 1.25, "line_pause": 0.05, "scene_pause": 0.14},
         "fx": {"motion": True, "depth": True, "text": True, "face": True, "enhance": True},
         "searches": ["music:file:stories/media/music/owner-flute-1-long.mp3", "wiki:明治天皇", "wiki:エルトゥールル号遭難事件"],
         "music": {"pick": "1-1", "volume": 0.68},
         "scenes": [
             {
-                "era": "明治23年（1890年）",
-                "headline": "和歌山沖で座礁した\nオスマン帝国の軍艦",
+                "era": "1985年・戦火のテヘラン",
+                "headline": "48時間後に撃ち落とす\n戦火に取り残された日本人",
                 "lines": [
-                    {"text": "「恩は95年経っても忘れない」——戦火の空へ飛んだ救出機がありました。", "quote": True},
-                    "1890年9月、和歌山の海で500名を超える命が失われました。",
+                    {"text": "「48時間後に全ての飛行機を撃ち落とす！」——215名の日本人が取り残された。", "quote": True},
+                    "一体なぜトルコ機は、自国民より日本人を優先して救ったのか？",
                 ],
             },
-            {"era": "明治天皇の決断", "headline": "医師と軍艦を派遣", "lines": ["明治天皇はすぐに医師団の派遣を命じられました。"]},
-            {"era": "95年後の危機", "headline": "戦火のテヘラン空港", "lines": ["1985年、215名の日本人が戦火の空港に取り残されます。"]},
+            {"era": "明治23年（1890年）", "headline": "和歌山沖で座礁した軍艦", "lines": ["遡ること95年前、和歌山の海でトルコ軍艦が沈没した。"]},
+            {"era": "明治天皇の即断", "headline": "医師団と軍艦を派遣", "lines": ["報告を受けた明治天皇は「ただちに医師団を送れ」と命じられた。"]},
             {
                 "era": "時を超えた恩返し", "headline": "トルコ首相の決断",
                 "lines": [
-                    {"text": "「エルトゥールル号の恩を返す時が来た」と救出機が飛び立ちました。", "quote": True},
-                    "翌日、215名全員が無事に成田空港へ帰還を果たしました。",
+                    {"text": "「エルトゥールル号の恩を返す時が来た！」と救出機が飛び立った。", "quote": True},
+                    "翌日、215名全員が無事に帰還を果たしたのである。",
                 ],
             },
         ],
@@ -1105,7 +1105,7 @@ def main():
     for _, pic, xy, _ in mag_parts:
         mag_canvas.paste(pic, xy, pic)
     mag_rgb = mag_canvas.convert("RGB")
-    render_mod.draw_captions(mag_rgb, "1890年9月、和歌山の海で\n500名を超える命が失われました。", age=1.0, span=2.5)
+    render_mod.draw_captions(mag_rgb, "1890年9月、和歌山の海で\n500名を超える命が失われた。", age=2.4, span=2.5)
     # In real Scene.render() during QUOTE_ON=True, both fixed kicker AND 'tag' (era at y=1026..1046) are drawn above draw_quote()
     mag_quote_canvas = mag_base.convert("RGBA")
     for kind, pic, xy, _ in mag_parts:
@@ -1113,10 +1113,21 @@ def main():
             mag_quote_canvas.paste(pic, xy, pic)
     era_only_rgb = mag_quote_canvas.convert("RGB")
     mag_quote_rgb = era_only_rgb.copy()
-    render_mod.draw_quote(mag_quote_rgb, "「恩は95年経っても忘れない」——戦火のテヘラン上空へ迷わず飛び立った1機の救出機がありました。", age=2.0, hook=True)
+    render_mod.draw_quote(mag_quote_rgb, "「95年前の恩を忘れない」——戦火のテヘラン上空へ迷わず飛んだ1機の救出機があった。", age=2.5, hook=True)
     mag_bg_px = mag_base.getpixel((1040, 1890))
+    has_caption_crimson = any(
+        mag_rgb.getpixel((x, y))[0] > mag_rgb.getpixel((x, y))[1] + 85
+        for x in range(110, 880, 4) for y in range(1265, 1435, 4)
+    )
+    has_quote_crimson = any(
+        mag_quote_rgb.getpixel((x, y))[0] > mag_quote_rgb.getpixel((x, y))[1] + 85
+        for x in range(90, 890, 4) for y in range(1070, 1435, 4)
+    )
     k01_mag_safe_ok = (
         render_mod.MAG_HEIGHT == 1000
+        and render_mod.MAG_CAPTION_SIZE == 58
+        and has_caption_crimson
+        and has_quote_crimson
         # Top y < 180 clear of red kicker seal
         and all(mag_rgb.getpixel((80, y)) == mag_base.getpixel((80, y)) for y in range(20, 178, 24))
         # Red kicker seal sits cleanly inside y = 190..248
@@ -1147,6 +1158,30 @@ def main():
             dict(k01_mag_story),
             extra_text="明治天皇の決断\n歴史の記録です。\n#皇室 #天皇 #歴史 #日本",
         ))
+        and any("<= 54 chars" in p for p in custom.k1_safety_problems({
+            **k01_mag_story,
+            "scenes": [{
+                **k01_mag_story["scenes"][0],
+                "lines": [*k01_mag_story["scenes"][0]["lines"], "あ" * 58],
+            }, *k01_mag_story["scenes"][1:]],
+        }))
+        and any("monotonous textbook" in p for p in custom.k1_safety_problems({
+            **k01_mag_story,
+            "scenes": [
+                {"era": "1", "headline": "題", "lines": [{"text": "「一」と言いました。", "quote": True}, "二と言いました。"]},
+                {"era": "2", "headline": "題", "lines": ["三と言いました。", "四と言いました。"]},
+                {"era": "3", "headline": "題", "lines": [{"text": "「五」と言いました。", "quote": True}, "六と言いました。"]},
+                {"era": "4", "headline": "題", "lines": [{"text": "「七」と言いました。", "quote": True}]},
+            ],
+        }))
+        and any(">= 3 lines with direct" in p for p in custom.k1_safety_problems({
+            **k01_mag_story,
+            "scenes": [
+                {"era": "1", "headline": "題", "lines": [{"text": "「一つ目の言葉」であった。", "quote": True}, "激しい嵐が吹いた。"]},
+                {"era": "2", "headline": "題", "lines": ["すぐに医師を派遣した。", "全員を手厚く看病した。"]},
+                {"era": "3", "headline": "題", "lines": [{"text": "これが奇跡の始まりだった。", "quote": True}, "215名が帰還を果たした。"]},
+            ],
+        }))
         and not custom.validate(dict(k01_v2_story), name="2026-12-28-kenh01-suzuki")
         and not custom.koshitsu_problems(dict(k01_v2_story), extra_caption=k01_valid_cap)
         and any("Sengoku" in p for p in custom.koshitsu_problems({**k01_v2_story, "title": "織田信長と本能寺の変"}))

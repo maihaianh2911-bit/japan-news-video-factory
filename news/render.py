@@ -688,8 +688,9 @@ def caption_chunks(line):
         ]
     if is_clean_2tier_style() or style.yasei:
         return _kagaku_caption_chunks(line)
-    face = face_of(style.family, CAPTION_SIZE, True)
-    # "showa", "kiroku" (and the board frames): shorter captions, printed larger; "magazine": stays left of x=918 right rail
+    cap_size = MAG_CAPTION_SIZE if style.layout == "magazine" else CAPTION_SIZE
+    face = font(cap_size) if style.layout == "magazine" else face_of(style.family, cap_size, True)
+    # "showa", "kiroku" (and the board frames): shorter captions, printed larger; "magazine": 58px short beats left of x=918
     width = (SHOWA_CHUNK if style.retro or style.kiroku or style.uchu or style.fushi
              else MAG_CAPTION_WIDTH if style.layout == "magazine" else CAPTION_WIDTH)
     # Merge short `「…」` / `『…』` quotes that fit on one line so `balanced()` never tears a quote across two cards
@@ -775,7 +776,69 @@ SQUARE_CAPTION_CENTRE, SQUARE_QUOTE_CENTRE, SQUARE_TITLE = 1548, 1566, (150, 445
 ALBUM_X, ALBUM_TOP, ALBUM_W, ALBUM_SHOWN = 80, 196, 920, 1000
 ALBUM_HEIGHT = round(ALBUM_SHOWN * W / ALBUM_W)
 MAG_HEIGHT = 1000                      # "magazine": 1080x1000 portrait stage across the top (keeps lower page inside TikTok Safe-Zone y<=1465)
-MAG_SAFE_CX, MAG_CAPTION_WIDTH = 486, 792   # "magazine" horizontal Safe-Zone center & wrap width (x = 60..912 < 918 right rail)
+MAG_SAFE_CX, MAG_CAPTION_WIDTH, MAG_CAPTION_SIZE = 486, 736, 58   # "magazine" 58px short-beat Safe-Zone center & wrap width (x = 90..882 < 918)
+MAG_INLINE_RED_RE = re.compile(
+    r"(?:明治|大正|昭和|平成|令和)[0-9０-９一二三四五六七八九十元]+年"
+    r"|[0-9０-９]+(?:[.,][0-9０-９]+)?(?:億|万|千|百)?(?:年間|年後|年前|年|か月|ヶ月|カ月|月|日間|日後|日前|日|時間|分間|分|秒間|秒|歳|名|人|回|度|％|%|トン|円|ページ|通|機|隻|本|選|つ目|位)"
+    r"|(?:一|二|三|四|五)つ目|第[一二三四五1-5１-５]位"
+    r"|「[^」]{2,11}」|『[^』]{2,11}』"
+    r"|全ての責任|全責任|全員無罪|命令違反|前代未聞|世界唯一|世界最高権威|世界最高|日本最高|側室ゼロ|増額なし|一切口をつけず|一本取られた|日本分断|北海道分断|ただ一人|一人も|命乞い|極秘|拒否|絶句"
+)
+
+
+def _spans_from_mask(row: str, mask: list[bool]) -> list[tuple[str, bool]]:
+    if not row:
+        return [("", False)]
+    spans: list[tuple[str, bool]] = []
+    cur_ch, cur_flag = [row[0]], bool(mask[0])
+    for ch, flag in zip(row[1:], mask[1:]):
+        bflag = bool(flag)
+        if bflag == cur_flag:
+            cur_ch.append(ch)
+        else:
+            spans.append(("".join(cur_ch), cur_flag))
+            cur_ch, cur_flag = [ch], bflag
+    spans.append(("".join(cur_ch), cur_flag))
+    return spans
+
+
+def _magazine_highlight_spans(row: str) -> list[tuple[str, bool]]:
+    """Split a 'magazine' text row into [(segment, is_crimson)] for Shukan-Bunshun style red accents (#c8102e)."""
+    if not row:
+        return [("", False)]
+    auto_hits = {m.group(0) for m in MAG_INLINE_RED_RE.finditer(row)}
+    terms = tuple(sorted({*KEYWORDS, *auto_hits}, key=len, reverse=True))
+    if not terms:
+        return [(row, False)]
+    spans, rest = [], row
+    while rest:
+        hits = [(rest.find(w), w) for w in terms if w and w in rest]
+        if not hits:
+            spans.append((rest, False))
+            break
+        at, word = min(hits, key=lambda h: (h[0], -len(h[1])))
+        if at:
+            spans.append((rest[:at], False))
+        spans.append((word, True))
+        rest = rest[at + len(word):]
+    return spans
+
+
+def _draw_magazine_row(draw, cx: float, y_top: int, row: str, face, base_fill: str, accent_fill: str,
+                       stroke_w: int = 0, precomputed_spans: list[tuple[str, bool]] | None = None):
+    """Draw one centered 'magazine' row with common ascender baseline so inline crimson keywords/numbers align seamlessly."""
+    if not row:
+        return
+    asc_top = y_top - face.getbbox(row, anchor="la")[1]
+    x = cx - face.getlength(row) / 2.0
+    spans = precomputed_spans if precomputed_spans is not None else _magazine_highlight_spans(row)
+    for seg, is_accent in spans:
+        col = accent_fill if is_accent else base_fill
+        if stroke_w > 0:
+            draw.text((x, asc_top), seg, font=face, fill=col, anchor="la", stroke_width=stroke_w, stroke_fill=col)
+        else:
+            draw.text((x, asc_top), seg, font=face, fill=col, anchor="la")
+        x += face.getlength(seg)
 # "slide": the card, the picture window in it (the picture is made W x SLIDE_HEIGHT, then set in at SLIDE_PW x SLIDE_PH)
 SLIDE_CARD = (36, 620, W - 36, 1510)
 SLIDE_PX, SLIDE_PY, SLIDE_PW, SLIDE_PH = 424, 790, 594, 400
@@ -4826,20 +4889,30 @@ def sweep_edge(height):
 def caption_art(caption, key):
     """A caption drawn twice, paler (not yet spoken) and in full ink (spoken), with the x of every character edge
     and the reading weight of every character, line by line. `key`: what the drawing depends on besides the text."""
-    face = face_of("Sans", JIDAI_CAPTION, True) if style.layout == "jidai" else font(CAPTION_SIZE)
+    is_mag = style.layout == "magazine"
+    face = (face_of("Sans", JIDAI_CAPTION, True) if style.layout == "jidai"
+            else font(MAG_CAPTION_SIZE if is_mag else CAPTION_SIZE))
     contents = caption.splitlines()
-    height = 83 * len(contents) + 26
-    cx = MAG_SAFE_CX if style.layout == "magazine" else W / 2
+    step = 86 if is_mag else 83
+    height = step * len(contents) + 26
+    cx = MAG_SAFE_CX if is_mag else W / 2
+    bg_mix = style.caption_box or style.background
+    palettes = [
+        (mix(style.caption_text, bg_mix, 0.55), mix(style.accent, bg_mix, 0.55)),
+        (style.caption_text, style.accent),
+    ]
     layers = []
-    for colour in (mix(style.caption_text, style.caption_box or style.background, 0.55), style.caption_text):
+    for colour, accent_col in palettes:
         layer = Image.new("RGBA", (W, height + 4), (0, 0, 0, 0))
         draw = ImageDraw.Draw(layer)
         for line_index, line in enumerate(contents):
             if style.layout in ("full", "jidai"):   # a dark outline: it reads on the picture, and stands out
-                draw.text((cx, 21 + 83 * line_index), line, font=face, fill=colour, anchor="mt",
+                draw.text((cx, 21 + step * line_index), line, font=face, fill=colour, anchor="mt",
                           stroke_width=6, stroke_fill=OUTLINE)
+            elif is_mag:
+                _draw_magazine_row(draw, cx, 18 + step * line_index, line, face, colour, accent_col, stroke_w=1)
             else:
-                draw.text((cx, 21 + 83 * line_index), line, font=face, fill=colour, anchor="mt",
+                draw.text((cx, 21 + step * line_index), line, font=face, fill=colour, anchor="mt",
                           stroke_width=1, stroke_fill=colour)
         layers.append(layer)
     edges = [[cx - face.getlength(line) / 2 + face.getlength(line[:count]) for count in range(len(line) + 1)]
@@ -4865,7 +4938,7 @@ def draw_spoken_caption(image, caption, age, span, marks=()):
     """The caption of "fx": text: all of it is there from the start (paler), and it darkens to full ink from left
     to right as the voice reads it: with `marks` at the real moment of every character (a touch ahead of the
     voice), else at about the pace of the reading (an estimate by character)."""
-    (pale, full), edges, weights, height = caption_art(caption, (style.caption_text, DISPLAY_FONT, style.layout))
+    (pale, full), edges, weights, height = caption_art(caption, (style.caption_text, style.accent, tuple(KEYWORDS), DISPLAY_FONT, style.layout))
     centre = caption_centre()
     amount = ease(age / CAPTION_IN) if age < CAPTION_IN else 1.0
     top = centre - height // 2 + round(14 * (1 - amount))
@@ -4880,8 +4953,9 @@ def draw_spoken_caption(image, caption, age, span, marks=()):
     else:
         done = sum(map(sum, weights)) * clamp((age + 0.1) / max(0.3, span - 0.12), 0.0, 1.0)
     spoken = Image.new("L", pale.size, 0)
+    step = 86 if style.layout == "magazine" else 83
     for line_index, (row_edges, row_weights) in enumerate(zip(edges, weights)):
-        band = (83 * line_index, 83 * (line_index + 1) + (30 if line_index == len(edges) - 1 else 0))
+        band = (step * line_index, step * (line_index + 1) + (30 if line_index == len(edges) - 1 else 0))
         row_total = sum(row_weights)
         if done >= row_total:
             spoken.paste(255, (0, band[0], W, band[1]))
@@ -5181,9 +5255,12 @@ def draw_captions(image, caption, age=1.0, span=None, marks=()):
         return draw_plain_caption(image, caption, age)
     if span and FX.get("text"):
         return draw_spoken_caption(image, caption, age, span, marks)
-    face = face_of("Sans", JIDAI_CAPTION, True) if style.layout == "jidai" else font(CAPTION_SIZE)
+    is_mag = style.layout == "magazine"
+    face = (face_of("Sans", JIDAI_CAPTION, True) if style.layout == "jidai"
+            else font(MAG_CAPTION_SIZE if is_mag else CAPTION_SIZE))
     contents = caption.splitlines()
-    height = 83 * len(contents) + 26
+    step = 86 if is_mag else 83
+    height = step * len(contents) + 26
     centre = caption_centre()
     amount = ease(age / CAPTION_IN) if age < CAPTION_IN else 1.0
     layer = Image.new("RGBA", (W, height + 4), (0, 0, 0, 0)) if amount < 1 else None
@@ -5192,10 +5269,13 @@ def draw_captions(image, caption, age=1.0, span=None, marks=()):
     if style.caption_box:
         draw.rounded_rectangle((69, top, 1011, top + height), radius=19, fill=style.caption_box)
     outline = (6, OUTLINE) if style.layout in ("full", "jidai") else (1, style.caption_text)
-    cx = MAG_SAFE_CX if style.layout == "magazine" else W / 2
+    cx = MAG_SAFE_CX if is_mag else W / 2
     for line_index, line in enumerate(contents):
-        draw.text((cx, top + 21 + 83 * line_index), line,
-                  font=face, fill=style.caption_text, anchor="mt", stroke_width=outline[0], stroke_fill=outline[1])
+        if is_mag:
+            _draw_magazine_row(draw, cx, top + 18 + step * line_index, line, face, style.caption_text, style.accent, stroke_w=1)
+        else:
+            draw.text((cx, top + 21 + step * line_index), line,
+                      font=face, fill=style.caption_text, anchor="mt", stroke_width=outline[0], stroke_fill=outline[1])
     if layer:
         layer = faded(layer, amount)
         image.paste(layer, (0, centre - height // 2 + round(14 * (1 - amount))), layer)
@@ -5695,16 +5775,33 @@ PAGE_QUOTE_CENTRE = {"album": 1560, "magazine": 1264}
 
 
 def draw_page_quote(image, rows, size, block, age):
-    """A quote in the "album" and "magazine" frames: big, in the page's dark ink, under the picture in the place of
-    the headline and the captions, row after row rising into place."""
+    """A quote in the "album" and "magazine" frames: big, in the page's dark ink (with inline crimson #c8102e accents
+    on "magazine", preserved seamlessly across multi-row wraps), under the picture in the place of the headline."""
     y = PAGE_QUOTE_CENTRE[style.layout] - block // 2
-    cx = MAG_SAFE_CX if style.layout == "magazine" else W // 2
+    is_mag = style.layout == "magazine"
+    cx = MAG_SAFE_CX if is_mag else W // 2
+    q_face = font(size)
+    row_spans_list: list[list[tuple[str, bool]] | None] = [None] * len(rows)
+    if is_mag and rows:
+        joined_q = "".join(rows)
+        char_mask = [flag for seg, flag in _magazine_highlight_spans(joined_q) for _ in seg]
+        pos = 0
+        for r_i, r_txt in enumerate(rows):
+            r_len = len(r_txt)
+            if r_len and pos + r_len <= len(char_mask):
+                row_spans_list[r_i] = _spans_from_mask(r_txt, char_mask[pos:pos + r_len])
+            pos += r_len
     for index, row in enumerate(rows):
         shown = ease((age - 0.1 - 0.22 * index) / 0.42) if FX.get("text") else ease(age / QUOTE_IN)
         if shown <= 0:
             continue
-        strip = Image.new("RGBA", (W, size + 60), (0, 0, 0, 0))
-        ImageDraw.Draw(strip).text((cx, 24), row, font=font(size), fill=style.text, anchor="mt")
+        strip = Image.new("RGBA", (W, size + 64), (0, 0, 0, 0))
+        sdraw = ImageDraw.Draw(strip)
+        if is_mag:
+            _draw_magazine_row(sdraw, cx, 24, row, q_face, style.text, style.accent, stroke_w=0,
+                               precomputed_spans=row_spans_list[index])
+        else:
+            sdraw.text((cx, 24), row, font=q_face, fill=style.text, anchor="mt")
         strip = faded(strip, shown) if shown < 1 else strip
         image.paste(strip, (0, y - 24 + index * (size + 22) + round(30 * (1 - shown))), strip)
 

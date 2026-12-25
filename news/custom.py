@@ -577,6 +577,9 @@ K1_ABSTRACT_ENDINGS = (
     "今も静かに語りかけて",
     "いかがでしたか",
     "いかがでしょうか",
+    "今も大切に残されています",
+    "記念館が建てられ",
+    "銅像が建てられ",
 )
 BAD_SAY_MORA = ("ドュ", "トュ", "テュ", "ヴュ")   # malformed foreign mora typos (e.g. エンケラドュス) that break VOICEVOX
 KAGAKU_FILLER_HOOKS = ("ご存じでしょうか", "ご存知でしょうか", "知っていますか", "ご存じですか")
@@ -1828,9 +1831,9 @@ def k1_safety_problems(data, extra_text=""):
                     if cliche in last_txt:
                         problems.append(f'final line: Channel 1 bans abstract AI praise ending {cliche!r} (end on a concrete historical photograph, date, or aftermath fact)')
         pace = data.get("pace") if isinstance(data.get("pace"), dict) else {}
-        speed = float(pace.get("speed", 1.22))
-        if not (1.12 <= speed <= 1.26):
-            problems.append(f'Channel 1 ("magazine") requires dignified narrator "pace.speed" in 1.12–1.26 (got {speed:g})')
+        speed = float(pace.get("speed", 1.24))
+        if not (1.12 <= speed <= 1.28):
+            problems.append(f'Channel 1 ("magazine") requires dignified narrator "pace.speed" in 1.12–1.28 (got {speed:g})')
         searches = data.get("searches") or []
         music = data.get("music")
         if isinstance(music, dict) and isinstance(music.get("pick"), str):
@@ -1838,12 +1841,16 @@ def k1_safety_problems(data, extra_text=""):
             if m and int(m[1]) <= len(searches) and "fluffing-a-duck" in searches[int(m[1]) - 1].lower():
                 problems.append('Channel 1 ("magazine") bans comedic BGM fluffing-a-duck.mp3 on Imperial stories (use owner-flute-1-long.mp3 or classical piano)')
         if v2_k1 and data.get("style") == "magazine":
-            lp = float(pace.get("line_pause", 0.08))
-            sp = float(pace.get("scene_pause", 0.18))
-            if lp > 0.18 or sp > 0.28:
+            if speed < 1.18:
                 problems.append(
-                    f'Channel 1 ("magazine") requires brisk broadcast pauses ("line_pause" <= 0.18, "scene_pause" <= 0.28; '
-                    f'winning 172.7K/91.9K/24.7K hits use 0.05–0.10 / 0.15–0.20, got {lp:g} / {sp:g})'
+                    f'Channel 1 ("magazine" viral jet-cut spec) requires brisk "pace.speed" in 1.18–1.28 (recommended 1.24–1.26, got {speed:g})'
+                )
+            lp = float(pace.get("line_pause", 0.06))
+            sp = float(pace.get("scene_pause", 0.15))
+            if lp > 0.14 or sp > 0.24:
+                problems.append(
+                    f'Channel 1 ("magazine" viral jet-cut spec) requires tight pauses ("line_pause" <= 0.14, "scene_pause" <= 0.24; '
+                    f'recommended 0.04–0.07 / 0.12–0.16, got {lp:g} / {sp:g})'
                 )
             if scenes:
                 first_lines = scenes[0].get("lines") or []
@@ -1856,13 +1863,38 @@ def k1_safety_problems(data, extra_text=""):
                 if len(scenes) >= 4 and quote_total < 2:
                     problems.append(
                         'Channel 1 ("magazine") requires >= 2 "quote": true lines across the script '
-                        '(1 opening 0.0s hook quote + >= 1 mid-video climax quote to break visual monotony, matching #176 172.7K & #28 134.9K)'
+                        '(1 opening 0.0s hook quote + >= 1 mid-video climax quote to break visual monotony)'
                     )
+                all_spoken = [
+                    (si, li, (ln if isinstance(ln, str) else (ln.get("text") or "")).strip())
+                    for si, sc in enumerate(scenes, 1)
+                    for li, ln in enumerate(sc.get("lines") or [], 1)
+                ]
+                for si, li, ltxt in all_spoken:
+                    if len(ltxt) > 54:
+                        problems.append(
+                            f'scene {si}, line {li}: Channel 1 viral pacing requires short punchy lines <= 54 chars '
+                            f'(15–38 chars ideal, got {len(ltxt)} chars)'
+                        )
+                if len(all_spoken) >= 6:
+                    mashita_cnt = sum(1 for _, _, t in all_spoken if t.endswith(("ました。", "でした。", "ます。", "です。")))
+                    if mashita_cnt / len(all_spoken) > 0.78:
+                        problems.append(
+                            f'Channel 1 bans monotonous textbook report endings ({mashita_cnt}/{len(all_spoken)} lines end in 〜ました/でした); '
+                            'mix direct 「dialogue！」, documentary 〜た。/〜である。/体言止め, or curiosity questions 〜のか？'
+                        )
+                    is_listicle = "選" in (data.get("title") or "")
+                    spoken_dialogue_cnt = sum(1 for _, _, t in all_spoken if ("「" in t or "『" in t))
+                    if not is_listicle and spoken_dialogue_cnt < 3:
+                        problems.append(
+                            f'Channel 1 narrative drama requires >= 3 lines with direct 「dialogue」 exchanges across the script '
+                            f'(got {spoken_dialogue_cnt}; dramatize real spoken clashes instead of textbook summaries)'
+                        )
                 if data.get("stage") == "render":
                     all_picks = [p for sc in scenes for p in picks_of(sc)]
-                    if len(all_picks) < 13:
+                    if len(all_picks) < 15:
                         problems.append(
-                            f'Channel 1 ("magazine") at stage "render" requires >= 13 archival visual cuts (~4–4.8s/cut), got {len(all_picks)}'
+                            f'Channel 1 ("magazine" viral pacing) at stage "render" requires >= 15 archival visual cuts (~3.6–4.3s/cut), got {len(all_picks)}'
                         )
                     s1_chars = sum(
                         len((ln if isinstance(ln, str) else (ln.get("text") or "")).strip())
