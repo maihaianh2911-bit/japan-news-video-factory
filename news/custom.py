@@ -1828,7 +1828,7 @@ def k1_safety_problems(data, extra_text=""):
                     if cliche in last_txt:
                         problems.append(f'final line: Channel 1 bans abstract AI praise ending {cliche!r} (end on a concrete historical photograph, date, or aftermath fact)')
         pace = data.get("pace") if isinstance(data.get("pace"), dict) else {}
-        speed = float(pace.get("speed", 1.20))
+        speed = float(pace.get("speed", 1.22))
         if not (1.12 <= speed <= 1.26):
             problems.append(f'Channel 1 ("magazine") requires dignified narrator "pace.speed" in 1.12–1.26 (got {speed:g})')
         searches = data.get("searches") or []
@@ -1837,6 +1837,41 @@ def k1_safety_problems(data, extra_text=""):
             m = PICK.match(music["pick"])
             if m and int(m[1]) <= len(searches) and "fluffing-a-duck" in searches[int(m[1]) - 1].lower():
                 problems.append('Channel 1 ("magazine") bans comedic BGM fluffing-a-duck.mp3 on Imperial stories (use owner-flute-1-long.mp3 or classical piano)')
+        if v2_k1 and data.get("style") == "magazine":
+            lp = float(pace.get("line_pause", 0.08))
+            sp = float(pace.get("scene_pause", 0.18))
+            if lp > 0.18 or sp > 0.28:
+                problems.append(
+                    f'Channel 1 ("magazine") requires brisk broadcast pauses ("line_pause" <= 0.18, "scene_pause" <= 0.28; '
+                    f'winning 172.7K/91.9K/24.7K hits use 0.05–0.10 / 0.15–0.20, got {lp:g} / {sp:g})'
+                )
+            if scenes:
+                first_lines = scenes[0].get("lines") or []
+                if not (first_lines and isinstance(first_lines[0], dict) and first_lines[0].get("quote")):
+                    problems.append('scene 1, line 1: Channel 1 ("magazine") requires "quote": true on the 0.0s opening hook line')
+                quote_total = sum(
+                    1 for sc in scenes for ln in (sc.get("lines") or [])
+                    if isinstance(ln, dict) and ln.get("quote")
+                )
+                if len(scenes) >= 4 and quote_total < 2:
+                    problems.append(
+                        'Channel 1 ("magazine") requires >= 2 "quote": true lines across the script '
+                        '(1 opening 0.0s hook quote + >= 1 mid-video climax quote to break visual monotony, matching #176 172.7K & #28 134.9K)'
+                    )
+                if data.get("stage") == "render":
+                    all_picks = [p for sc in scenes for p in picks_of(sc)]
+                    if len(all_picks) < 13:
+                        problems.append(
+                            f'Channel 1 ("magazine") at stage "render" requires >= 13 archival visual cuts (~4–4.8s/cut), got {len(all_picks)}'
+                        )
+                    s1_chars = sum(
+                        len((ln if isinstance(ln, str) else (ln.get("text") or "")).strip())
+                        for ln in first_lines
+                    )
+                    if s1_chars > 34 and len(picks_of(scenes[0])) < 2:
+                        problems.append(
+                            f'scene 1: hook narration is {s1_chars} chars (> 5.0s HOOK_SECONDS); attach >= 2 photos to scene 1 so the hook cuts sharply at 5.0s'
+                        )
         if v2_k1:
             for idx, raw_q in enumerate(searches, 1):
                 if not isinstance(raw_q, str):

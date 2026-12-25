@@ -5234,7 +5234,7 @@ def ink_quote_band(height):
     return band
 
 
-HOOK_SIZE = {"full": 124, "band": 124, "album": 108, "magazine": 88, "slide": 72, "jidai": 104}   # a short opening line, printed larger
+HOOK_SIZE = {"full": 124, "band": 124, "album": 108, "magazine": 80, "slide": 72, "jidai": 104}   # a short opening line, printed larger
 # "slide": the hook smaller than the title of the battle (owner, 27/11/2026: "cho chữ hook nhỏ lại, chữ tên trận để to")
 
 
@@ -5267,7 +5267,7 @@ def draw_quote(image, line, age, hook=False):
     if style.layout in ("full", "band", "album", "magazine", "slide", "jidai"):   # as large as the rows allow
         largest = (96 if style.layout in ("full", "band", "jidai")
                    else 72 if style.layout == "slide"
-                   else 78 if style.layout == "magazine" else 84)
+                   else 74 if style.layout == "magazine" else 84)
         if hook and FX.get("text"):   # the opening line: larger when it is short enough
             largest = HOOK_SIZE[style.layout]
         if HOST and style.layout == "band":   # the narrator frame: the words sit between the picture and the character
@@ -5691,7 +5691,7 @@ def draw_band_quote(image, rows, size, block, age):
         image.paste(strip, (0, y - 24 + index * (size + 22) + round(30 * (1 - shown))), strip)
 
 
-PAGE_QUOTE_CENTRE = {"album": 1560, "magazine": 1236}
+PAGE_QUOTE_CENTRE = {"album": 1560, "magazine": 1264}
 
 
 def draw_page_quote(image, rows, size, block, age):

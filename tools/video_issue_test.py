@@ -1073,18 +1073,29 @@ def main():
         "style": "magazine", "date": "2026-12-28", "stage": "script",
         "title": "「恩は95年経っても忘れない」明治天皇が救ったトルコ軍艦とテヘラン救出機",
         "kicker": "皇室の物語", "voice": 2.4,
-        "pace": {"speed": 1.22, "line_pause": 0.22, "scene_pause": 0.32},
+        "pace": {"speed": 1.23, "line_pause": 0.06, "scene_pause": 0.16},
         "fx": {"motion": True, "depth": True, "text": True, "face": True, "enhance": True},
         "searches": ["music:file:stories/media/music/owner-flute-1-long.mp3", "wiki:明治天皇", "wiki:エルトゥールル号遭難事件"],
-        "music": {"pick": "1-1", "volume": 0.42},
-        "scenes": [{
-            "era": "明治23年（1890年）",
-            "headline": "和歌山沖で座礁した\nオスマン帝国の軍艦",
-            "lines": [
-                {"text": "「恩は95年経っても忘れない」——戦火の空へ飛んだ救出機がありました。", "quote": True},
-                "1890年9月、和歌山の海で500名を超える命が失われました。",
-            ],
-        }],
+        "music": {"pick": "1-1", "volume": 0.68},
+        "scenes": [
+            {
+                "era": "明治23年（1890年）",
+                "headline": "和歌山沖で座礁した\nオスマン帝国の軍艦",
+                "lines": [
+                    {"text": "「恩は95年経っても忘れない」——戦火の空へ飛んだ救出機がありました。", "quote": True},
+                    "1890年9月、和歌山の海で500名を超える命が失われました。",
+                ],
+            },
+            {"era": "明治天皇の決断", "headline": "医師と軍艦を派遣", "lines": ["明治天皇はすぐに医師団の派遣を命じられました。"]},
+            {"era": "95年後の危機", "headline": "戦火のテヘラン空港", "lines": ["1985年、215名の日本人が戦火の空港に取り残されます。"]},
+            {
+                "era": "時を超えた恩返し", "headline": "トルコ首相の決断",
+                "lines": [
+                    {"text": "「エルトゥールル号の恩を返す時が来た」と救出機が飛び立ちました。", "quote": True},
+                    "翌日、215名全員が無事に成田空港へ帰還を果たしました。",
+                ],
+            },
+        ],
     }
     mag_rel = sources_mod.Release("題", "2026-12-28", "記録", "", (), kicker="皇室の物語")
     mag_beat = custom.Beat("記録", "和歌山沖で座礁した\nオスマン帝国の軍艦", ("1890年9月、和歌山の海で嵐が吹き荒れました。",), "photo", era="明治23年（1890年）")
@@ -1095,8 +1106,14 @@ def main():
         mag_canvas.paste(pic, xy, pic)
     mag_rgb = mag_canvas.convert("RGB")
     render_mod.draw_captions(mag_rgb, "1890年9月、和歌山の海で\n500名を超える命が失われました。", age=1.0, span=2.5)
-    mag_quote_rgb = mag_base.convert("RGB")
-    render_mod.draw_quote(mag_quote_rgb, "「恩は95年経っても忘れない」——戦火の空へ飛んだ救出機がありました。", age=2.0, hook=True)
+    # In real Scene.render() during QUOTE_ON=True, both fixed kicker AND 'tag' (era at y=1026..1046) are drawn above draw_quote()
+    mag_quote_canvas = mag_base.convert("RGBA")
+    for kind, pic, xy, _ in mag_parts:
+        if kind in ("fixed", "tag"):
+            mag_quote_canvas.paste(pic, xy, pic)
+    era_only_rgb = mag_quote_canvas.convert("RGB")
+    mag_quote_rgb = era_only_rgb.copy()
+    render_mod.draw_quote(mag_quote_rgb, "「恩は95年経っても忘れない」——戦火のテヘラン上空へ迷わず飛び立った1機の救出機がありました。", age=2.0, hook=True)
     mag_bg_px = mag_base.getpixel((1040, 1890))
     k01_mag_safe_ok = (
         render_mod.MAG_HEIGHT == 1000
@@ -1104,6 +1121,8 @@ def main():
         and all(mag_rgb.getpixel((80, y)) == mag_base.getpixel((80, y)) for y in range(20, 178, 24))
         # Red kicker seal sits cleanly inside y = 190..248
         and any(mag_rgb.getpixel((80, y)) != mag_base.getpixel((80, y)) for y in range(195, 242, 8))
+        # Era tag band y = 1024..1050 is completely untouched by 4-row draw_quote() (zero overlap!)
+        and all(mag_quote_rgb.getpixel((x, y)) == era_only_rgb.getpixel((x, y)) for x in range(60, 500, 16) for y in range(1024, 1052, 4))
         # Right button rail x = 930..1075 untouched below photo divider y = 1015..1900
         and all(mag_rgb.getpixel((x, y)) == mag_bg_px for x in range(930, 1075, 24) for y in range(1020, 1880, 40))
         and all(mag_quote_rgb.getpixel((x, y)) == mag_bg_px for x in range(930, 1075, 24) for y in range(1020, 1880, 40))

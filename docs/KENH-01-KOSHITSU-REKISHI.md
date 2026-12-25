@@ -37,15 +37,43 @@ Kênh 1 bao trọn trục **Vận mệnh Quốc gia, Hoàng thất, Ngoại giao
 
 ---
 
-## 2. Khung Dựng Chuẩn Tuần San `"style": "magazine"` (Đã Tinh Chỉnh Safe-Zone TikTok)
+## 2. Quy Chuẩn 3 Trụ Sản Xuất: Cách Viết Kịch Bản · Cách Chọn Hình Ảnh · Cách Edit (Đúc Kết Từ Loạt Bài Thắng `91.9K – 172.7K` Views)
 
-- **Khung ảnh tư liệu nửa trên (`1080 × 1000 px`, `y = 0 .. 1000`):** Hiển thị trọn vẹn chân dung bán thân + mũ/vương miện/quân phục, bật `"fx": { "motion": true, "depth": true, "text": true, "face": true, "enhance": true }`.
-- **Con dấu đỏ góc trên trái (`kicker`):** Đặt tại `(x = 48, y = 190..248)` — nằm hoàn toàn dưới thanh Tìm kiếm TikTok (`y = 180`).
-- **Trang trắng biên tập (`y = 1010 .. 1464`, `x = 60 .. 912`):**
-  - Mốc niên đại/nguồn `era` chữ đỏ (`y = 1026..1046`) + Tiêu đề cảnh `headline` chữ đen đậm `1–2` dòng (`y = 1066..1198`, `x = 60..904`).
-  - Phụ đề Karaoke khớp giọng đọc (`caption_centre = 1356`, tâm ngang `x = 486`, rộng `<= 792 px`) nằm gọn trong `y = 1265..1435`, `x = 90..882` — né `100%` cột nút phải TikTok (`x >= 930`) và vùng `@username`/caption đáy (`y >= 1480`).
-  - Câu Hook / Thoại lớn (`"quote": true`, `PAGE_QUOTE_CENTRE = 1236`, tâm ngang `x = 486`, cỡ chữ tới `88px`, tối đa `4` dòng `<= 54` chữ) chiếm trọn trung tâm trang trắng ở giây `0.0s`.
-- **Nhịp cắt & Âm thanh:** `63–78 giây` (`330–400 chữ`), **`13–17` bức ảnh/phim tư liệu thật không trùng lặp** (`~4.0–5.0s/hình`; cảnh 1 nếu đọc `> 5.2s` bắt buộc gắn `2` ảnh; không lặp cùng 1 bức ảnh bìa `0.0s` trong 5 bài Kênh 1 liên tiếp). Giọng **`VOICEVOX:青山龍星`** (`"voice": 2.4`, `"speed": 1.18–1.24`), nhạc sáo trúc **`stories/media/music/owner-flute-1-long.mp3`** (`volume: 0.38–0.45`) hoặc piano cổ điển trầm ấm (`satie-gymnopedie-1.mp3`, `chopin-nocturne-op9-no2.mp3`).
+### 2.1. Cách Viết Kịch Bản (`63–76 Giây` · `330–395 Chữ` · `6–8 Cảnh`)
+1. **Cắt đúng `1 Tình Huống Xung Đột / 1 Bàn Đàm Phán / 1 Quyết Định Sinh Tử` (`0%` tiểu sử Wikipedia dàn trải):**
+   - Tuyệt đối không kể cả cuộc đời (*"Sinh năm..., làm quan năm..."*). Chọn đúng khoảnh khắc áp lực cao nhất (một bên ép buộc/chỉ trích/nghi ngờ ↔ một bên đáp trả bằng 1 câu nói hoặc hành động điềm tĩnh lật ngược thế cờ).
+2. **Bắt buộc có `>= 2` điểm nổ chữ lớn `"quote": true` (Khóa tự động trong `k1_safety_problems`):**
+   - **Điểm nổ #1 ở `0.0s` (Scene 1, Line 1 — `"quote": true`, `<= 52` chữ):** Mở thẳng bằng câu nói đắt nhất trong ngoặc `「…」` + thế kẹt đối lập (*VD: `「太平洋はもっと広いではないか」——開戦3か月前、昭和天皇の叱責に陸軍トップが言葉を失いました。`*). Không bao giờ rào đón câu đầu kiểu sách giáo khoa.
+   - **Điểm nổ #2 ở cao trào giữa bài `00:28 – 00:45` (Scene 4 hoặc 5 — `"quote": true`, `<= 54` chữ):** Đúng lúc câu nói quyết định vang lên, đánh dấu `"quote": true` để khung `"magazine"` tự ẩn tiêu đề nhỏ và **bật câu thoại cỡ lớn `74px` chiếm trọn trang trắng** — phá tan sự đơn điệu thị giác ở giữa video (đúng công thức `#176` `172.7K`, `#28` `134.9K`, `#126` `91.9K`).
+   - *(Riêng bài dạng `3選` ở Mỏ 1: sau câu Hook `"quote": true` `<= 4.8s` phải vào thẳng `1つ目` ở giây thứ 5, giấu mục bất ngờ nhất ở `3つ目` và đánh dấu `"quote": true` cho câu chốt đắt nhất của `3つ目`).*
+3. **Nhịp câu phát thanh & Kết bài Hồi quy (`回収エンド`):**
+   - Mỗi câu đọc gọn `24–58` chữ (`1–2` thẻ phụ đề), cấm viết câu dài lê thê 80–90 chữ và cấm văn dịch AI (`文字どおり`, `単なる〜ではなく`, `過言ではない`).
+   - **Kết bài Hồi quy (như `#176` `172.7K`):** Cảnh cuối nhảy tới **1 hình ảnh/hậu quả thực tế nhiều năm sau hoặc hiện tại** (một bức ảnh chụp chung, một tấm bia tưởng niệm, một nghi lễ còn giữ đến hôm nay) ngoái lại đúng xung đột ở giây `0.0s`, rồi dứt ngay — `0%` câu bình giảng đạo lý thừa.
+4. **Khóa cứng phát âm `"say"` chuẩn NHK cho từ Hán cổ / Hoàng thất / Nhân danh Shōwa:**
+   - Mọi kịch bản Kênh 1 bắt buộc chạy `python tools/readings.py` và ghi rõ `"say"` cho các từ `VOICEVOX:青山龍星` dễ đọc sai: `良宮 → ながみや`, `香淳皇后 → こうじゅんこうごう`, `貞明皇后 → ていめいこうごう`, `紀宮さま → のりのみやさま`, `東宮妃殿下 → とうぐうひでんか`, `御前会議 → ごぜんかいぎ`, `上奏 → じょうそう`, `叱責 → しっせき`, `御製 → ぎょせい`, `内廷費 → ないていひ`, `即位礼正殿の儀 → そくいれいせいでんのぎ`, `大喪の礼 → たいそうのれい`, `占守島 → しゅむしゅとう`, `重光葵 → しげみつまもる`, `近衛文麿 → このえふみまろ`, `東條英機 → とうじょうひでき`, `小村寿太郎 → こむらじゅたろう`.
+
+### 2.2. Cách Chọn Hình Ảnh (`13–17` Cú Cắt Tư Liệu Thật · Khớp Đúng Người Đang Nói)
+1. **Luật `2–3 ảnh/cảnh` đổi hình ngay khi lời đọc đổi nhân vật (Khóa `>= 13` ảnh/video & `>= 2` ảnh ở Cảnh 1 trong `k1_safety_problems`):**
+   - Không bao giờ treo 1 bức ảnh tĩnh suốt cả cảnh `8–10 giây`.
+   - Trong cùng 1 cảnh `7–9 giây`: câu đầu nhắc tới Nhân vật A / Bối cảnh tòa nhà → hiện ảnh A; câu sau chuyển sang phản ứng của Nhân vật B / Thiên hoàng → cắt ngay sang ảnh B (`"photo": [picA, picB]`). Riêng **Cảnh 1 (`Hook 0.0s`)** nếu dài `> 34` chữ (`> 5.0s`) bắt buộc gắn `2` ảnh để đúng giây `5.0` (`HOOK_SECONDS`) khung hình giật chuyển sang nhân vật đối diện!
+2. **Ưu tiên mặc định `"fit": "cover"` (lấp đầy khung `1080×1000` + bật `3D Parallax` thật):**
+   - Vì khung ảnh mới `1080×1000` có tỷ lệ gần vuông (`1.08:1`), cả ảnh ngang `4:3` lẫn chân dung dọc `3:4` của NDL đều lấp đầy khung rất đẹp khi để mặc định (`cover`) kèm `"focus": [x, y]` chuẩn (chân dung đặt `focus_y = 0.20..0.34` để giữ trọn mũ/vương miện, không cắt trán, không chẻ dọc mặt người đứng cạnh).
+   - **Chỉ đặt `"fit": "contain"`** đối với văn kiện/tờ báo/bức thư dọc hoặc ảnh chụp tập thể Nội các quá rộng (`w/h > 1.85`) mà nếu phóng đầy khung sẽ mất chữ hoặc mất người ở hai đầu (vì `"contain"` sẽ tắt hiệu ứng chiều sâu 3D `depth`).
+3. **Quy trình kiểm duyệt mắt bắt buộc (`0%` tin mù `[auto-pick] 1-1`):**
+   - Mở trực tiếp `review-*.jpg` (`tools/review_picks.py`) và `stills/sheet.jpg` bằng mắt để kiểm tra 4 điểm: **① Đúng mặt nhân vật lịch sử** (không lấy nhầm ảnh ông bộ trưởng khác cùng trang Wikipedia), **② Đúng niên đại** (câu chuyện năm 1941 không lấy ảnh tuổi già năm 1975, câu chuyện thời trẻ không lấy ảnh sau chiến tranh), **③ Sạch watermark báo chí/bảo tàng**, **④ Không lặp lại cùng 1 ảnh bìa `0.0s` trong `5` video Kênh 1 liên tiếp**.
+
+### 2.3. Cách Edit, Nhịp Đọc & Hòa Âm Chuẩn Tuần San `"style": "magazine"`
+1. **Tọa độ Safe-Zone TikTok đã khóa cứng trong `news/render.py` (`1080×1920 @ 30fps`):**
+   - Ảnh tư liệu nửa trên `1080 × 1000 px` (`y = 0..1000`) + thanh kẻ đỏ `#c8102e` (`y = 1000..1009`).
+   - Con dấu đỏ góc trên trái `kicker` tại `(x = 48, y = 190..248)` — nằm dưới thanh Tìm kiếm TikTok (`y = 180`).
+   - Trang trắng biên tập (`y = 1010..1464`, `x = 60..912`): `era` đỏ tại `y = 1026..1046` → `headline` đen `1–2` dòng tại `y = 1066..1198` (hoặc câu `quote` lớn `74–80px` tại tâm `y = 1264` hoàn toàn tách rời dưới `era`, không bao giờ đè lên `era` kể cả khi đủ 4 dòng!) → phụ đề Karaoke tại tâm `(x = 486, y = 1356)` rộng `<= 792px` — **né `100%` cột nút phải TikTok (`x >= 930`) và vùng `@username` dưới đáy (`y >= 1480`)**.
+2. **Nhịp đọc dứt khoát không khoảng chết (Đúng thông số thắng `#176` `172.7K` & `#232` `24.7K`):**
+   - Giọng **`VOICEVOX:青山龍星`** (`"voice": 2.4` chuẩn `-9.3 dB`), **`"pace": { "speed": 1.22–1.25, "line_pause": 0.05–0.10, "scene_pause": 0.15–0.20 }`** (khóa tự động cấm đặt `line_pause > 0.18` hay `scene_pause > 0.28` gây khoảng lặng chết giữa các cảnh).
+3. **Nhạc nền cảm xúc đúng âm lượng:**
+   - Sáo trúc truyền thống **`stories/media/music/owner-flute-1-long.mp3`** đặt **`"volume": 0.62–0.72`** (do mức `1.0` của bộ trộn đã tự lùi `-17 dB` dưới giọng đọc, đặt `0.62–0.72` tiếng sáo mới đủ nâng cảm xúc như bản `#176` `172.7K` mà vẫn không lấn giọng; với piano cổ điển `satie / chopin` đặt `0.48–0.58`).
+4. **Điều phối chuyển động ống kính (`move`) & Chuyển cảnh (`cut`):**
+   - Luân phiên chuyển động có chủ đích (không để 2 ảnh liên tiếp đứng yên): **`"push-in"`** (đẩy cận vào gương mặt khi ra quyết định/phát ngôn), **`"punch-in"`** (ảnh thứ 2 của Cảnh 1 giật cận vào người bị chất vấn), **`"pan-right"` / `"pan-left"`** (lia ngang trên ảnh phòng họp Ngự tiền / Nội các / chiến hạm / đám đông), **`"pull-back"`** (lùi nhẹ ra toàn cảnh khi nhân vật trầm mặc hoặc mở ra dư vị lịch sử).
+   - Chuyển cảnh: mặc định **`"cut": "fade"`** mượt mà giữa các cảnh tư liệu; dùng **`"cut": "hard"`** đúng tại cảnh bùng nổ câu quát/phản bác cao trào; dùng **`"cut": "dip"`** (chìm nhẹ qua nền tối) trước cảnh kết bài Hồi quy cuối cùng để tạo chiều sâu điện ảnh.
 
 ---
 
@@ -188,7 +216,7 @@ Kênh 1 bao trọn trục **Vận mệnh Quốc gia, Hoàng thất, Ngoại giao
   "source": "防衛研究所戦史叢書・樋口季一郎回想録",
   "style": "magazine",
   "kicker": "昭和の秘話",
-  "pace": { "speed": 1.22, "line_pause": 0.22, "scene_pause": 0.32 },
+  "pace": { "speed": 1.24, "line_pause": 0.06, "scene_pause": 0.16 },
   "voice": 2.4,
   "fx": { "motion": true, "depth": true, "text": true, "face": true, "enhance": true },
   "searches": [
@@ -197,7 +225,7 @@ Kênh 1 bao trọn trục **Vận mệnh Quốc gia, Hoàng thất, Ngoại giao
     "wiki:占守島の戦い",
     "wiki:北海道"
   ],
-  "music": { "pick": "1-1", "volume": 0.42 },
+  "music": { "pick": "1-1", "volume": 0.68 },
   "scenes": [
     {
       "era": "昭和20年（1945年）8月18日",
