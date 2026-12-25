@@ -3160,7 +3160,31 @@ def script_craft_problems(data, name=""):
             prev_suf = suf
             streak = 1 if suf else 0
 
-    # 5. Listicle completeness & monotonic countdown order (`TOP5`, `5選`, `4選`, `3選`)
+    # 5. Viral 0.0s hook speed (< 5.3s = <= 58 moras) & 61–88s anti-bloat retention ceiling (<= 750 chars / <= 940 moras)
+    first_say = ""
+    if scenes[0].get("lines"):
+        ln0 = scenes[0]["lines"][0]
+        first_say = "" if isinstance(ln0, str) else str(ln0.get("say") or "").strip()
+    if first_say and st not in ("2ch", "bbs"):
+        h0_moras = _count_say_moras(first_say)
+        if h0_moras > 60:
+            problems.append(
+                f"scene 1, line 1: 0.0s hook takes {h0_moras} moras (> 5.3s spoken wind-up); "
+                "trim to <= 60 moras so the first retention punch lands within 3–4.8 seconds like 1M+ viral videos"
+            )
+    if not data.get("max_seconds") and st not in ("2ch", "bbs"):
+        tot_craft_chars = sum(len(t) for t in all_texts)
+        tot_craft_moras = sum(
+            _count_say_moras("" if isinstance(ln, str) else str(ln.get("say") or ""))
+            for sc in scenes for ln in (sc.get("lines") or [])
+        )
+        if tot_craft_chars > 750 or tot_craft_moras > 940:
+            problems.append(
+                f"anti-bloat viral retention ceiling exceeded ({tot_craft_chars} chars / {tot_craft_moras} moras > 88s); "
+                "keep 1-minute TikTok scripts tight in the 61–86s viral sweet spot (<= 750 chars, <= 940 moras)"
+            )
+
+    # 6. Listicle completeness & monotonic countdown order (`TOP5`, `5選`, `4選`, `3選`)
     l0 = all_texts[0] if all_texts else ""
     header_blob = " ".join([str(data.get("title") or ""), str(data.get("masthead") or ""), l0])
     m_list = re.search(r"(?:TOP|ワースト)\s*([3-7３-７])|([3-7３-７])選", header_blob, re.I)

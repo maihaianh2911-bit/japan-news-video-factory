@@ -2307,6 +2307,14 @@ def main():
                     {"text": "第3位は調味梅干しです。", "say": "だいさんいはちょうみうめぼしです。"},
                 ]},
             ],
+        }))
+        and any("<= 60 moras" in p for p in custom.script_craft_problems({
+            "date": "2026-12-28", "style": "chiri",
+            "scenes": [{"lines": [{"text": "長い導入", "say": "あ" * 64}]}],
+        }))
+        and any("anti-bloat viral retention ceiling" in p for p in custom.script_craft_problems({
+            "date": "2026-12-28", "style": "kagaku",
+            "scenes": [{"lines": [{"text": f"文{i}です。" + "あ" * 35, "say": "あ" * 52} for i in range(20)]}],
         })),
         "Universal 14-channel script_craft_problems locks NHK counter/Imperial sandhi, 0 copy-paste lines, <=4 ending streak, and 1..N monotonic listicles",
     ))
