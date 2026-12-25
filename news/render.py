@@ -1778,20 +1778,23 @@ def showa_vignette():
 
 
 @lru_cache(maxsize=16)
-def _tabi_callout_layer(circ, arr):
+def _tabi_callout_layer(circ, arr, tag_txt: str = ""):
     SS = 2
     overlay = Image.new("RGBA", (W * SS, H * SS), (0, 0, 0, 0))
     d = ImageDraw.Draw(overlay)
+    max_x_ss = (KAGAKU_SAFE_RIGHT - 10) * SS
     if circ:
         cx, cy, rx, ry = circ
-        x0, y0 = round((cx - rx) * W * SS), round((cy - ry) * H * SS)
-        x1, y1 = round((cx + rx) * W * SS), round((cy + ry) * H * SS)
+        rx_p, ry_p = round(rx * W * SS), round(ry * H * SS)
+        px = min(max_x_ss - rx_p - 18, max(54 * SS + rx_p, round(cx * W * SS)))
+        py = min(1160 * SS - ry_p, max(445 * SS + ry_p, round(cy * H * SS)))
+        x0, y0, x1, y1 = px - rx_p, py - ry_p, px + rx_p, py + ry_p
         d.ellipse((x0 - 6, y0 - 6, x1 + 6, y1 + 6), outline=(255, 255, 255, 245), width=26)
         d.ellipse((x0, y0, x1, y1), outline=(255, 32, 32, 255), width=16)
     if arr:
         ax0, ay0, ax1, ay1 = arr
-        p0 = (round(ax0 * W * SS), round(ay0 * H * SS))
-        p1 = (round(ax1 * W * SS), round(ay1 * H * SS))
+        p0 = (min(max_x_ss, round(ax0 * W * SS)), round(ay0 * H * SS))
+        p1 = (min(max_x_ss, round(ax1 * W * SS)), round(ay1 * H * SS))
         ang = math.atan2(p1[1] - p0[1], p1[0] - p0[0])
         head_len, head_ang = 56 * SS, 0.52
         wing1 = (round(p1[0] - head_len * math.cos(ang - head_ang)), round(p1[1] - head_len * math.sin(ang - head_ang)))
@@ -1801,7 +1804,18 @@ def _tabi_callout_layer(circ, arr):
             d.line((p0, shaft_end), fill=col, width=w_line)
             tip = (round(p1[0] + pad * math.cos(ang)), round(p1[1] + pad * math.sin(ang)))
             d.polygon([tip, wing1, wing2], fill=col)
-    return overlay.resize((W, H), Image.Resampling.LANCZOS)
+    resized = overlay.resize((W, H), Image.Resampling.LANCZOS)
+    if tag_txt:
+        tdraw = ImageDraw.Draw(resized)
+        f_tag = tabi_font(26)
+        tw = min(640, round(f_tag.getlength(tag_txt)) + 44)
+        hx, hy = 40, 416
+        tdraw.rounded_rectangle((hx, hy, hx + tw, hy + 48), radius=13,
+                                fill=(7, 16, 30, 212), outline=(125, 211, 252, 190), width=2)
+        tdraw.ellipse((hx + 14, hy + 17, hx + 28, hy + 31), fill=(255, 209, 102, 245))
+        t_fit, _ = fit(tag_txt, tw - 46, 26, 1, smallest=20)
+        tdraw.text((hx + 36, hy + 24), t_fit, font=f_tag, fill="#f0f9ff", anchor="lm")
+    return resized
 
 
 def draw_tabi_callout(frame, cfg):
@@ -1810,12 +1824,13 @@ def draw_tabi_callout(frame, cfg):
         return frame
     c = cfg.get("circle")
     a = cfg.get("arrow")
+    tag_txt = str(cfg.get("tag") or "").strip()
     circ = tuple(float(v) for v in c) if isinstance(c, (list, tuple)) and len(c) == 4 else None
     arr = tuple(float(v) for v in a) if isinstance(a, (list, tuple)) and len(a) == 4 else None
-    if not circ and not arr:
+    if not circ and not arr and not tag_txt:
         return frame
     rgba = frame.convert("RGBA")
-    rgba.alpha_composite(_tabi_callout_layer(circ, arr))
+    rgba.alpha_composite(_tabi_callout_layer(circ, arr, tag_txt))
     return rgba.convert("RGB")
 
 
@@ -2193,7 +2208,7 @@ def meiga_label(words):
     draw = ImageDraw.Draw(layer)
     family = style.family if (style.kagaku or style.yasei or style.okane or style.shoku or style.tabi or style.jintai) else "Serif"
     mark = uchu_mark()
-    is_safe_2t = bool(style.kagaku or style.jintai or style.edo)
+    is_safe_2t = bool(style.kagaku or style.jintai or style.edo or style.shoku or style.jinja or style.tabi)
     max_big = (68 if style.edo else 70 if style.jinja else 72 if style.shoku
                else 72 if style.tabi else 76 if style.jintai
                else 78 if style.kagaku else (92 if family == "Sans" else 96))
@@ -2232,7 +2247,9 @@ def meiga_label(words):
                     else shoku_font(small_size) if style.shoku else face_of(family, small_size, True))
         while is_safe_2t and small_size > 24 and sub_face.getlength(words_small) > 756:
             small_size -= 2
-            sub_face = mincho_font(small_size) if (style.edo or style.jinja) else tabi_font(small_size)
+            sub_face = (mincho_font(small_size) if (style.edo or style.jinja)
+                        else shoku_font(small_size) if style.shoku
+                        else tabi_font(small_size))
         draw_marked_row(draw, y + 4, words_small, sub_face, sub_colour, sub_colour,
                         6 if (style.kagaku or style.edo or style.shoku or style.jinja or style.tabi or style.jintai) else 5, "#050505")
     soft = ImageChops.offset(layer.getchannel("A"), 0, 7).filter(ImageFilter.GaussianBlur(10))
@@ -5334,7 +5351,7 @@ _SCENE_HAS_RIBBON = False
 def _kagaku_caption_layers(style_key: str, keywords_key: tuple, caption: str) -> tuple[Image.Image, Image.Image, Image.Image, list[list[float]], int]:
     """Pre-render Safe-Zone (backdrop_plate, pale_text, active_text, char_x_edges, box_height) (`cx = 486` on kagaku/jintai so `x < 888`)."""
     _, bg_rgba, border_rgba, shine_rgba, mark_hex = _clean_2tier_palette()
-    is_k2 = style_key in ("kagaku", "jintai", "edo")
+    is_k2 = style_key in ("kagaku", "jintai", "edo", "shoku", "jinja", "tabi")
     rows = [r for r in caption.splitlines() if r.strip()] or [""]
     cap_size = 60 if is_k2 else 56
     max_row_w = 692 if is_k2 else 736
@@ -5676,7 +5693,7 @@ def draw_nazo_quote(image, line, age, hook):
         line = line.rstrip("、")
     if is_clean_2tier_style():
         _, bg_rgba, _, _, mark_hex = _clean_2tier_palette()
-        is_k2 = bool(style.kagaku or style.jintai or style.edo)
+        is_k2 = bool(style.kagaku or style.jintai or style.edo or style.shoku or style.jinja or style.tabi)
         fit_w = 688 if is_k2 else 728
         max_row_w = 696 if is_k2 else 736
         words, size = fit(line, fit_w, 62 if is_k2 else 60, 3, smallest=44 if is_k2 else 42)

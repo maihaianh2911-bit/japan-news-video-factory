@@ -562,13 +562,14 @@ AI_TRANSLATIONESE_BANNED = (
 )
 BANNED_CAPTION_HASHTAGS = {
     "#皇室の物語", "#皇室秘話", "#令和の皇室", "#皇室の話題", "#昭和の秘話", "#近代史秘話", "#昭和の物語",
-    "#人体の衝撃科学", "#脳と睡眠の謎", "#体の不思議チェック", "#人体データ",
-    "#野生と深海の謎", "#生き物の衝撃科学",
-    "#社会の裏ルール", "#昔ばなし裏録",
-    "#江戸秘録", "#江戸の裏知識", "#江戸史料",
+    "#人体の衝撃科学", "#脳と睡眠の謎", "#体の不思議チェック", "#体内ミクロ科学", "#睡眠と男女の科学", "#人体データ",
+    "#野生と深海の謎", "#生き物の衝撃科学", "#深海モンスター図鑑",
+    "#社会の裏ルール", "#裏マネー学", "#昔ばなし裏録",
+    "#昭和の常識", "#昭和の学校",
+    "#江戸秘録", "#江戸の裏知識", "#江戸の食と物価", "#江戸史料",
     "#食と健康の裏知識", "#原材料チェック",
-    "#神社の作法", "#日本の禁忌", "#神社の裏知識", "#正しい作法",
-    "#旅と乗り物の裏知識", "#世界の衝撃雑学", "#ホテルと空港の謎", "#現地データ",
+    "#神社の作法", "#日本の禁忌", "#神社の裏知識", "#冠婚葬祭の作法", "#聖域と禁足地", "#正しい作法",
+    "#旅と乗り物の裏知識", "#世界の衝撃雑学", "#ホテルと空港の謎", "#鉄道と新幹線の謎", "#現地データ",
     "#2chスカッと", "#家族の修羅場", "#遺産相続スカッと",
 }
 K1_SEALS = {"皇室の物語", "皇室の話題", "皇室秘話", "令和の皇室", "昭和の秘話", "近代史秘話"}
@@ -628,6 +629,9 @@ JINTAI_V3_FROM = "2026-12-28"
 SHOWA_V3_FROM = "2026-12-28"
 OKANE_V3_FROM = "2026-12-28"
 EDO_V3_FROM = "2026-12-28"
+SHOKU_V3_FROM = "2026-12-28"
+JINJA_V3_FROM = "2026-12-28"
+TABI_V3_FROM = "2026-12-28"
 SHOWA_SEALS = {"昭和レトロ", "昭和の常識", "昭和の学校", "バブル時代"}
 SHOWA_WWII_OVERLAP = (
     "戦艦大和", "特攻隊", "神風特攻", "原爆投下", "ミッドウェー海戦", "太平洋戦争",
@@ -676,11 +680,43 @@ SHOKU_BRAND_TABOO = (
     "伊藤ハム", "日本ハム", "丸大ハム", "明治ブルガリア", "森永乳業", "ヤクルト", "カルビー", "フルグラ",
     "日清食品", "味の素", "キッコーマン", "ネスレ", "コカ・コーラ", "サントリー", "キリンビバレッジ", "アサヒ飲料",
 )
-SHOKU_SLOW_PREAMBLES = ("健康や手軽さのために", "健康のために毎朝食べているのに")
+SHOKU_SLOW_PREAMBLES = ("健康や手軽さのために", "健康のために毎朝食べているのに", "毎日の食事で大切な", "皆さんはスーパーで")
+SHOKU_PREACHY_ENDINGS = (
+    "美味しく楽しんでください", "ジューシーに楽しんで", "バランスの良い食事を", "健康な毎日を送りましょう",
+    "食生活を見直しましょう", "いかがでしたか", "いかがでしょうか",
+)
+SHOKU_METRIC_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:g|グラム|mg|ミリグラム|%|％|割|倍|万人|人|℃|度|個|本|杯|kcal|カロリー|年|時間|分|秒)")
+SHOKU_LABEL_MARKERS = (
+    "原材料", "裏面", "表示", "添加物", "成分", "植物油", "果糖", "砂糖", "塩分", "無塩せき",
+    "肝臓", "血糖値", "腸", "菌", "吸収", "スラッシュ", "見分ける", "選ぶ",
+)
+SHOKU_CTA_MARKERS = ("冷蔵庫", "スーパー", "裏面", "選ぶ", "選んで", "保存", "チェック", "確認", "教えて", "あなた", "？", "?")
+SHOKU_HOOK_SHOCK_MARKERS = (
+    "実は", "ではなく", "本物", "偽物", "裏面", "原材料", "絶対", "危険", "損",
+    "ワースト", "NG", "共通点", "意外", "勘違い", "知らない", "スラッシュ",
+)
 JINJA_SEALS = {"神社の作法", "日本の禁忌", "神社の裏知識", "冠婚葬祭の作法", "聖域と禁足地"}
 JINJA_SLOW_PREAMBLES = ("初詣やお参りで良かれと思って", "年末年始や初詣の前にぜひ", "お参りに行くときに知っておきたい")
+JINJA_SEASONAL_NEWYEAR_BANNED = ("お年玉", "ポチ袋", "鏡餅", "除夜の鐘", "温かいお正月をお迎え", "良いお年をお迎え")
+JINJA_PREACHY_ENDINGS = ("温かいお正月をお迎え", "良い一年になりますように", "いかがでしたか", "いかがでしょうか")
+JINJA_METRIC_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:年|世紀|メートル|m|キロ|km|人|柱|回|倍|度|選|位|つ|礼|拍手|円)")
+JINJA_SACRED_ANCHORS = (
+    "神社", "鳥居", "参道", "御神体", "禁足地", "神職", "天皇", "神様", "伊勢", "出雲",
+    "三輪山", "八幡", "天満宮", "怨霊", "お守り", "御札", "賽銭", "手水舎", "聖域", "結界",
+)
+JINJA_HOOK_SHOCK_MARKERS = (
+    "実は", "絶対", "二度と", "禁足地", "許されない", "失礼", "NG", "怨霊", "封印",
+    "謎", "禁忌", "やってはいけない", "入ってはいけない", "天皇すら", "神様", "開かず",
+)
 TABI_SEALS = {"旅と乗り物の裏知識", "世界の衝撃雑学", "ホテルと空港の謎", "鉄道と新幹線の謎"}
 TABI_SLOW_PREAMBLES = ("旅行に行くときに", "海外旅行が好きな皆さん", "飛行機に乗るときに皆さんは", "日本の美しい絶景を", "死ぬまでに行きたい日本の絶景")
+TABI_PREACHY_ENDINGS = ("ぜひ訪れてみてください", "素敵な旅を楽しんで", "いかがでしたか", "いかがでしょうか")
+TABI_OKANE_OVERLAP = ("運転免許証", "ガソリンスタンド", "サイドブレーキ", "車検の見積もり", "軽自動車の燃費")
+TABI_CHIRI_OVERLAP = ("都道府県境", "県境クイズ", "飛び地クイズ", "47都道府県")
+TABI_HOOK_SHOCK_RE = re.compile(r"\d|なぜ|実は|消える|爆発|秘密|禁止|許されない|存在|ゼロ|謎|裏側|NG|絶対")
+TABI_METRIC_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:キロ|km|メートル|m|ミリ|mm|センチ|cm|トン|人|万人|秒|分|時間|年|万円|億円|円|ドル|倍|%|％|度|℃|気圧|階)")
+TABI_TWIST_MARKERS = ("実は", "さらに", "しかも", "きっかけは", "かつて", "もし", "ただし", "なんと", "驚")
+TABI_CTA_MARKERS = ("次に", "探して", "見てみて", "チェック", "確認", "あなた", "？", "?", "教えて")
 JINTAI_SEALS = {"人体の衝撃科学", "脳と睡眠の謎", "体の不思議チェック", "体内ミクロ科学", "睡眠と男女の科学"}
 JINTAI_SLOW_PREAMBLES = ("人間の体には", "私たちの体には", "健康のために大切な", "皆さんは毎日", "普段何気なく")
 JINTAI_SOFT_HOOKS_V3 = ("たことはありませんか", "感じたことはありませんか", "経験はありませんか")
@@ -1672,7 +1708,7 @@ def shoku_problems(data, extra_caption=""):
         if "第1位" not in body_blob and "第１位" not in body_blob:
             problems.append('"shoku" list videos (…選) must use countdown order (第4位/第3位 → 第1位, saving the #1 kitchen shock for the end) instead of flat 1つ目..4つ目')
 
-    # 4. Ban melancholic funeral Satie piano & catch broken "url:...mp4" searches
+    # 4. Ban melancholic funeral Satie piano & catch broken "url:...mp4" searches + v3.0 viral scriptwriting gates
     searches = data.get("searches") or []
     for s_idx, q in enumerate(searches, 1):
         if isinstance(q, str) and q.strip().startswith("url:") and q.strip().lower().endswith(".mp4"):
@@ -1684,6 +1720,57 @@ def shoku_problems(data, extra_caption=""):
             mq = searches[int(m[1]) - 1].lower()
             if "satie-gymnopedie" in mq or "satie-gnossienne" in mq:
                 problems.append('"shoku" bans melancholic war/funeral Satie piano BGM on food & health videos')
+
+    v3_shoku = isinstance(data.get("date"), str) and data["date"] >= SHOKU_V3_FROM and not data.get("trial")
+    if v3_shoku:
+        if len(l0_text) > 44:
+            problems.append(f'scene 1, line 1: "shoku" v3.0 hook must be <= 44 chars for 1-breath 0.0s impact (got {len(l0_text)})')
+        if l0_text and not any(hm in l0_text for hm in SHOKU_HOOK_SHOCK_MARKERS):
+            problems.append('scene 1, line 1: "shoku" v3.0 hook must open with a label-shock or myth-reversal trigger (実は / 〜ではなく / 裏面 / 偽物 / スラッシュ / 共通点 / NG)')
+        if len(scenes) < 6:
+            problems.append(f'"shoku" v3.0 requires >= 6 brisk scenes, got {len(scenes)}')
+        if sum(1 for sc in scenes if str(sc.get("evidence") or "").strip()) < 2:
+            problems.append('"shoku" v3.0 requires >= 2 scenes carrying bottom 【原材料チェック】 "evidence" tags')
+        pace_sh = data.get("pace") if isinstance(data.get("pace"), dict) else {}
+        spd_sh = float(pace_sh.get("speed", 1.20))
+        if not (1.20 <= spd_sh <= 1.28):
+            problems.append(f'"shoku" v3.0 requires brisk VOICEVOX pace.speed in 1.20..1.28 (got {spd_sh})')
+        sh_spoken: list[str] = []
+        sh_says: list[str] = []
+        for s_i, sc in enumerate(scenes, 1):
+            val_sh = str(sc.get("value") or "").strip()
+            if not val_sh or len(val_sh) > 15 or "｜" in val_sh:
+                problems.append(f'scene {s_i}: "shoku" v3.0 requires concise 1-row top HUD "value" <= 15 chars without "｜" (got {val_sh!r})')
+            for l_i, ln in enumerate(sc.get("lines") or [], 1):
+                t_val = (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
+                s_val = t_val if isinstance(ln, str) else str(ln.get("say") or t_val)
+                sh_spoken.append(t_val)
+                sh_says.append(s_val)
+                if not isinstance(ln, dict) or not isinstance(ln.get("say"), str) or not ln["say"].strip() or PURE_SAY_BAD_CHAR_RE.search(ln["say"]):
+                    problems.append(f'scene {s_i}, line {l_i}: "shoku" v3.0 requires an explicit pure-kana "say" (no Kanji/ASCII digits/letters) for exact VOICEVOX pronunciation & >=60s mora count')
+                if len(t_val) > 46:
+                    problems.append(f'scene {s_i}, line {l_i}: "shoku" v3.0 requires punchy lines <= 46 chars (got {len(t_val)})')
+                for pr_s in SHOKU_PREACHY_ENDINGS:
+                    if pr_s in t_val:
+                        problems.append(f'scene {s_i}, line {l_i}: "shoku" v3.0 bans Home-Ec brochure cliché {pr_s!r}')
+        if len(sh_spoken) < 15:
+            problems.append(f'"shoku" v3.0 requires >= 15 brisk spoken lines, got {len(sh_spoken)}')
+        tot_shc = len("".join(sh_spoken))
+        tot_shm = _count_say_moras("".join(sh_says))
+        if tot_shc < 490 or tot_shm < 620:
+            problems.append(
+                f'"shoku" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
+                f'(got {tot_shc} chars, {tot_shm} moras)'
+            )
+        sh_blob = " ".join(sh_spoken)
+        if len(SHOKU_METRIC_RE.findall(sh_blob)) < 2:
+            problems.append('"shoku" v3.0 requires >= 2 concrete nutritional/cohort numbers (e.g. 11万人, 4割減, 0%, 角砂糖7個, 30g)')
+        if not any(lm in sh_blob for lm in SHOKU_LABEL_MARKERS):
+            problems.append('"shoku" v3.0 requires concrete back-label / physiological mechanism anchors (原材料 / 裏面 / 添加物 / スラッシュ / 血糖値 / 肝臓)')
+        if sum(1 for t in sh_spoken if "てください" in t or "ましょう" in t) >= 3:
+            problems.append('"shoku" v3.0 bans Home-Ec cooking-class lecture tone (>= 3 〜てください / 〜ましょう imperatives; expose mechanisms & back-label facts instead)')
+        if not any(cm in " ".join(sh_spoken[-2:]) for cm in SHOKU_CTA_MARKERS):
+            problems.append('"shoku" v3.0 requires an actionable fridge/supermarket label-check or save CTA in the final 2 spoken lines (冷蔵庫 / 裏面 / 保存 / チェック / ？)')
 
     # 5. Render-stage 0.0s moving food B-roll + >=15 cuts + >=45% moving video share
     if data.get("stage") == "render":
@@ -1766,8 +1853,8 @@ def chiri_problems(data):
     return problems
 
 
-def jinja_problems(data):
-    """Channel 10 ('style': 'jinja') Shinto shrine & Japanese etiquette quality gates (anti-0:02 drop-off, NHK readings & countdown)."""
+def jinja_problems(data, extra_caption=""):
+    """Channel 10 ('style': 'jinja') Shinto shrine, forbidden sacred places (禁足地) & Japanese etiquette quality gates."""
     if data.get("style") != "jinja":
         return []
     problems = []
@@ -1820,7 +1907,7 @@ def jinja_problems(data):
         if "第1位" not in body_blob and "第１位" not in body_blob:
             problems.append('"jinja" list videos (…選) must use countdown order (第4位/第3位 → 第1位, saving the #1 taboo for the end) instead of flat 1つ目..4つ目')
 
-    # 4. Ban funeral Satie piano (use traditional Japanese flute BGM) & catch broken "url:...mp4" searches
+    # 4. Ban funeral Satie piano (use traditional Japanese flute BGM) & catch broken "url:...mp4" searches + v3.0 gates
     searches = data.get("searches") or []
     for s_idx, q in enumerate(searches, 1):
         if isinstance(q, str) and q.strip().startswith("url:") and q.strip().lower().endswith(".mp4"):
@@ -1830,8 +1917,68 @@ def jinja_problems(data):
         m = PICK.match(music["pick"])
         if m and int(m[1]) <= len(searches):
             mq = searches[int(m[1]) - 1].lower()
-            if "satie-gymnopedie" in mq or "satie-gnossienne" in mq:
-                problems.append('"jinja" bans melancholic Western Satie piano BGM on Shinto shrine videos (use traditional Japanese flute owner-flute-1-long.mp3)')
+            if "satie-gymnopedie" in mq or "satie-gnossienne" in mq or "fluffing-a-duck" in mq:
+                problems.append('"jinja" bans Western Satie / comedic duck BGM on Shinto & sacred-site videos (use owner-flute-1-long.mp3 or kagaku-scifi-tension.mp3)')
+
+    v3_jinja = isinstance(data.get("date"), str) and data["date"] >= JINJA_V3_FROM and not data.get("trial")
+    if v3_jinja:
+        if len(l0_text) > 44:
+            problems.append(f'scene 1, line 1: "jinja" v3.0 hook must be <= 44 chars (got {len(l0_text)})')
+        if l0_text and not any(jm in l0_text for jm in JINJA_HOOK_SHOCK_MARKERS):
+            problems.append('scene 1, line 1: "jinja" v3.0 hook must open with a sacred taboo, forbidden-zone, or mystery shock trigger (禁足地 / 実は / 二度と / 怨霊 / 封印 / 失礼 / NG)')
+        if len(scenes) < 6:
+            problems.append(f'"jinja" v3.0 requires >= 6 brisk scenes, got {len(scenes)}')
+        if sum(1 for sc in scenes if str(sc.get("evidence") or "").strip()) < 2:
+            problems.append('"jinja" v3.0 requires >= 2 scenes carrying bottom 【正しい作法】 "evidence" tags')
+        pace_ji = data.get("pace") if isinstance(data.get("pace"), dict) else {}
+        spd_ji = float(pace_ji.get("speed", 1.20))
+        if not (1.18 <= spd_ji <= 1.28):
+            problems.append(f'"jinja" v3.0 requires brisk VOICEVOX pace.speed in 1.18..1.28 (got {spd_ji})')
+        if not isinstance(music, dict) or not music.get("pick"):
+            problems.append('"jinja" v3.0 requires flute or sacred suspense BGM ("music", e.g. owner-flute-1-long.mp3 or kagaku-scifi-tension.mp3)')
+        ji_spoken: list[str] = []
+        ji_says: list[str] = []
+        for s_i, sc in enumerate(scenes, 1):
+            val_ji = str(sc.get("value") or "").strip()
+            if not val_ji or len(val_ji) > 15 or "｜" in val_ji:
+                problems.append(f'scene {s_i}: "jinja" v3.0 requires concise 1-row top HUD "value" <= 15 chars without "｜" (got {val_ji!r})')
+            for l_i, ln in enumerate(sc.get("lines") or [], 1):
+                t_val = (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
+                s_val = t_val if isinstance(ln, str) else str(ln.get("say") or t_val)
+                ji_spoken.append(t_val)
+                ji_says.append(s_val)
+                if not isinstance(ln, dict) or not isinstance(ln.get("say"), str) or not ln["say"].strip() or PURE_SAY_BAD_CHAR_RE.search(ln["say"]):
+                    problems.append(f'scene {s_i}, line {l_i}: "jinja" v3.0 requires an explicit pure-kana "say" (no Kanji/ASCII digits/letters) for exact VOICEVOX pronunciation & >=60s mora count')
+                if len(t_val) > 46:
+                    problems.append(f'scene {s_i}, line {l_i}: "jinja" v3.0 requires punchy lines <= 46 chars (got {len(t_val)})')
+                for pr_j in JINJA_PREACHY_ENDINGS:
+                    if pr_j in t_val:
+                        problems.append(f'scene {s_i}, line {l_i}: "jinja" v3.0 bans seasonal greeting-card cliché {pr_j!r}')
+        ji_story_blob = " ".join([str(data.get("title") or ""), *ji_spoken])
+        for ny_bad in JINJA_SEASONAL_NEWYEAR_BANNED:
+            if ny_bad in ji_story_blob:
+                problems.append(f'"jinja" v3.0 bans narrow 3-day seasonal New Year topic {ny_bad!r} (focus on 365-day evergreen 禁足地 / 聖域ミステリー / 神社の禁忌)')
+            if extra_caption and ny_bad in extra_caption:
+                problems.append(f'caption: "jinja" v3.0 bans narrow 3-day seasonal New Year topic {ny_bad!r} in caption.txt')
+        if len(ji_spoken) < 15:
+            problems.append(f'"jinja" v3.0 requires >= 15 brisk spoken lines, got {len(ji_spoken)}')
+        tot_jic = len("".join(ji_spoken))
+        tot_jim = _count_say_moras("".join(ji_says))
+        if tot_jic < 490 or tot_jim < 620:
+            problems.append(
+                f'"jinja" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
+                f'(got {tot_jic} chars, {tot_jim} moras)'
+            )
+        ji_blob = " ".join(ji_spoken)
+        if len(JINJA_METRIC_RE.findall(ji_blob)) < 2:
+            problems.append('"jinja" v3.0 requires >= 2 concrete historical/scale numbers (e.g. 1300年, 20年, 48メートル, 3人, 第1位)')
+        if not any(sa in ji_blob for sa in JINJA_SACRED_ANCHORS):
+            problems.append('"jinja" v3.0 requires concrete Shinto/sacred-site grounding (神社 / 鳥居 / 禁足地 / 御神体 / 参道 / 伊勢 / 出雲)')
+        ji_mashita = sum(1 for t in ji_spoken if t.endswith(("ました。", "でした。", "ました", "でした")))
+        if ji_spoken and ji_mashita / len(ji_spoken) > 0.70:
+            problems.append(f'"jinja" v3.0 bans dry Wikipedia textbook monotony ({ji_mashita}/{len(ji_spoken)} lines end with 〜ました/〜でした)')
+        if not any(qm in " ".join(ji_spoken[-2:]) for qm in ("？", "?", "あなた", "知っていました", "やったこと", "コメント", "教えて")):
+            problems.append('"jinja" v3.0 requires an awe/etiquette comment trigger in the final 2 spoken lines (〜知っていましたか？ / 〜どう思いますか？)')
 
     # 5. Render-stage 0.0s moving shrine B-roll + >=15 cuts + >=40% moving video share
     if data.get("stage") == "render":
@@ -1871,13 +2018,13 @@ def tabi_problems(data, extra_caption=""):
     if not scenes:
         return problems
 
-    # 1. Validate optional scene["tabi"] callout coordinates (circle / arrow / pic)
+    # 1. Validate optional scene["tabi"] callout coordinates (circle / arrow / pic / tag)
     for sc_i, sc in enumerate(scenes, 1):
         t_cfg = sc.get("tabi")
         if isinstance(t_cfg, dict):
-            unknown_t = sorted(set(t_cfg) - {"circle", "arrow", "pic"})
+            unknown_t = sorted(set(t_cfg) - {"circle", "arrow", "pic", "tag"})
             if unknown_t:
-                problems.append(f'scene {sc_i}, tabi: unknown key(s) {unknown_t!r} (allowed: "circle", "arrow", "pic")')
+                problems.append(f'scene {sc_i}, tabi: unknown key(s) {unknown_t!r} (allowed: "circle", "arrow", "pic", "tag")')
             for c_key in ("circle", "arrow"):
                 val = t_cfg.get(c_key)
                 if val is not None:
@@ -1886,6 +2033,8 @@ def tabi_problems(data, extra_caption=""):
                         problems.append(f'scene {sc_i}, tabi.{c_key}: must be 4 normalized numbers in [0.0, 1.0], got {val!r}')
             if "pic" in t_cfg and (not isinstance(t_cfg["pic"], int) or isinstance(t_cfg["pic"], bool) or t_cfg["pic"] < 0):
                 problems.append(f'scene {sc_i}, tabi.pic: must be a non-negative integer picture index, got {t_cfg["pic"]!r}')
+            if "tag" in t_cfg and not isinstance(t_cfg["tag"], str):
+                problems.append(f'scene {sc_i}, tabi.tag: must be a string, got {t_cfg["tag"]!r}')
 
     # 2. Scene 1 (0.0s): "quote": true, <= 46 chars, direct paradox/shock hook (ban tourist-brochure filler)
     first_lines = scenes[0].get("lines") or []
@@ -1918,7 +2067,7 @@ def tabi_problems(data, extra_caption=""):
         if "第1位" not in body_blob and "第１位" not in body_blob:
             problems.append('"tabi" list videos (…選 / ランキング) must use countdown order (第4位/第3位 → 第1位) instead of flat 1つ目..4つ目')
 
-    # 4. Ban funeral Satie piano BGM & catch broken "url:...mp4" searches
+    # 4. Ban funeral Satie piano BGM & catch broken "url:...mp4" searches + v3.0 viral scriptwriting gates
     searches = data.get("searches") or []
     for s_idx, q in enumerate(searches, 1):
         if isinstance(q, str) and q.strip().startswith("url:") and q.strip().lower().endswith(".mp4"):
@@ -1930,6 +2079,65 @@ def tabi_problems(data, extra_caption=""):
             mq = searches[int(m[1]) - 1].lower()
             if "satie-gymnopedie" in mq or "satie-gnossienne" in mq:
                 problems.append('"tabi" bans melancholic funeral Satie piano BGM on travel, transit & world videos')
+
+    v3_tabi = isinstance(data.get("date"), str) and data["date"] >= TABI_V3_FROM and not data.get("trial")
+    if v3_tabi:
+        if len(l0_text) > 44:
+            problems.append(f'scene 1, line 1: "tabi" v3.0 hook must be <= 44 chars (got {len(l0_text)})')
+        if l0_text and not TABI_HOOK_SHOCK_RE.search(l0_text):
+            problems.append('scene 1, line 1: "tabi" v3.0 hook must open with a hard number or physical/world paradox (数字 / なぜ / 消える / 爆発 / 秘密 / 禁止)')
+        if len(scenes) < 6:
+            problems.append(f'"tabi" v3.0 requires >= 6 brisk scenes (killing 4-scene/9-line slow scripts), got {len(scenes)}')
+        if sum(1 for sc in scenes if str(sc.get("evidence") or "").strip()) < 2:
+            problems.append('"tabi" v3.0 requires >= 2 scenes carrying bottom 【現地データ】 "evidence" tags')
+        pace_tb = data.get("pace") if isinstance(data.get("pace"), dict) else {}
+        spd_tb = float(pace_tb.get("speed", 1.20))
+        if not (1.20 <= spd_tb <= 1.28):
+            problems.append(f'"tabi" v3.0 requires brisk VOICEVOX pace.speed in 1.20..1.28 (got {spd_tb})')
+        tb_spoken: list[str] = []
+        tb_says: list[str] = []
+        for s_i, sc in enumerate(scenes, 1):
+            val_tb = str(sc.get("value") or "").strip()
+            if not val_tb or len(val_tb) > 15 or "｜" in val_tb:
+                problems.append(f'scene {s_i}: "tabi" v3.0 requires concise 1-row top HUD "value" <= 15 chars without "｜" (got {val_tb!r})')
+            for l_i, ln in enumerate(sc.get("lines") or [], 1):
+                t_val = (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
+                s_val = t_val if isinstance(ln, str) else str(ln.get("say") or t_val)
+                tb_spoken.append(t_val)
+                tb_says.append(s_val)
+                if not isinstance(ln, dict) or not isinstance(ln.get("say"), str) or not ln["say"].strip() or PURE_SAY_BAD_CHAR_RE.search(ln["say"]):
+                    problems.append(f'scene {s_i}, line {l_i}: "tabi" v3.0 requires an explicit pure-kana "say" (no Kanji/ASCII digits/letters) for exact VOICEVOX pronunciation & >=60s mora count')
+                if len(t_val) > 46:
+                    problems.append(f'scene {s_i}, line {l_i}: "tabi" v3.0 requires punchy lines <= 46 chars (got {len(t_val)})')
+                for pr_t in TABI_PREACHY_ENDINGS:
+                    if pr_t in t_val:
+                        problems.append(f'scene {s_i}, line {l_i}: "tabi" v3.0 bans travel-brochure cliché {pr_t!r}')
+        for where, txt in text_chunks:
+            for car_ov in TABI_OKANE_OVERLAP:
+                if car_ov in txt:
+                    prefix = "caption: " if where == "caption" else f"{where}: "
+                    problems.append(f'{prefix}"tabi" v3.0 bans personal-car/license topic {car_ov!r} (belongs to Channel 7 okane)')
+            for map_ov in TABI_CHIRI_OVERLAP:
+                if map_ov in txt:
+                    prefix = "caption: " if where == "caption" else f"{where}: "
+                    problems.append(f'{prefix}"tabi" v3.0 bans domestic prefecture-border quiz topic {map_ov!r} (belongs to Channel 14 chiri)')
+        if len(tb_spoken) < 15:
+            problems.append(f'"tabi" v3.0 requires >= 15 brisk spoken lines, got {len(tb_spoken)}')
+        tot_tbc = len("".join(tb_spoken))
+        tot_tbm = _count_say_moras("".join(tb_says))
+        if tot_tbc < 490 or tot_tbm < 620:
+            problems.append(
+                f'"tabi" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
+                f'(got {tot_tbc} chars, {tot_tbm} moras)'
+            )
+        tb_blob = " ".join(tb_spoken)
+        if len(TABI_METRIC_RE.findall(tb_blob)) < 2:
+            problems.append('"tabi" v3.0 requires >= 2 concrete engineering/transit/world metrics (e.g. 時速300キロ, 1ミリ, 上空1万メートル, 6000人, 罰金10万円)')
+        mid_tb = " ".join(tb_spoken[4:-2])
+        if not any(tm in mid_tb for tm in TABI_TWIST_MARKERS):
+            problems.append('"tabi" v3.0 (@koku_zatugaku / @MKITJP viral law) requires a midpoint second-layer twist (実は / さらに / きっかけは / かつて / もし)')
+        if not any(cm in " ".join(tb_spoken[-2:]) for cm in TABI_CTA_MARKERS):
+            problems.append('"tabi" v3.0 requires a next-trip verification or debate trigger in the final 2 spoken lines (次に乗る時 / 探してみて / あなた / ？)')
 
     # 5. Render-stage 0.0s moving 4K B-roll + >=15 rapid cuts + >=45% moving video share
     if data.get("stage") == "render":
@@ -3312,6 +3520,7 @@ def main():
             problems += [f"{caption}: {p}" for p in showa_cinema_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in edo_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in shoku_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
+            problems += [f"{caption}: {p}" for p in jinja_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in tabi_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in jintai_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in kotoba_problems(data, extra_caption=cap_text) if p.startswith("caption:")]

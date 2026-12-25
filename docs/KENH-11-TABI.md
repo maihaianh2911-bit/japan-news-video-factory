@@ -1,84 +1,78 @@
-# Thiết kế Kênh 11 — Du lịch – Phương tiện & Thế giới (`style: "tabi"`)
+# Thiết kế Khóa Cứng Kênh 11 (`tabi` v3.0) — Du Lịch, Phương Tiện Siêu Kỹ Thuật & Nghịch Lý Thế Giới (`旅と乗り物の裏知識`)
 
 > [!IMPORTANT]
-> **Kênh 11** đã được kích hoạt trở lại trong hệ thống 13 kênh vận hành chính thức (`FOCUS = {1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14}`), thay thế slot *Review phim B (ĐÃ NGHỈ)* và được khóa tự động từ khâu mở phiếu (``tools/video_issue.py``), kiểm duyệt kịch bản (``tabi_problems``) cho tới bộ dựng khung (``news/render.py``).
+> **Trạng thái chốt (`26/12/2026`)**: Kênh 11 nâng cấp lên **`"style": "tabi"` v3.0 Safe-Zone (`cx = 486`, `x <= 888 < 920`, `y = 188..1452 < 1480`)**, chấm dứt triệt để lỗi bài 4 cảnh / 9 câu dài lê thê `74` chữ thiếu `value` (như `#381`), bổ sung thẻ đo kỹ thuật trực quan **`scenes[*].tabi.tag`** đi kèm vòng/mũi tên đỏ tự động kẹp trong Safe-Zone `x < 880 < 920`, và khóa cứng **5 Luật Kịch Bản Triệu View** theo nguyên mẫu `@koku_zatugaku` (`9.7M` / `9.1M`), `@MKITJP` (`946K` Aqua-Line · `445K` khách sạn 0 phòng), `@kuruuzudaisuki` (`1.7M`) & `@naruhodo_chiri` (`1.4M–7.7M`).
 
 ---
 
-## 1. Nhận diện Kênh Tiếng Nhật (TikTok / YouTube Shorts)
+## 1. Nhận diện Kênh & Chuẩn Âm Thanh – Hình Ảnh (`0đ` 100%)
 
-| Hạng mục | Thiết kế đề xuất | Lý do chọn theo dữ liệu thực chiến Nhật |
+| Hạng mục | Chuẩn khóa cứng `v3.0` | Lý do & Đối chiếu TikTok/Shorts Nhật |
 | --- | --- | --- |
-| **Tên kênh chính (Khuyên dùng)** | **旅と乗り物の裏知識【世界の謎】** | Phủ trọn cả 3 trụ cột (Du lịch + Tàu bay/Du thuyền + Bí ẩn Thế giới) mà vẫn ghim đúng từ khóa kích thích tò mò `裏知識` (kiến thức hậu trường). |
-| **Tên thay thế ngắn gọn** | **世界と旅の衝撃雑学** / **旅と空港のミステリー** | Dễ nhớ trên thanh hiển thị TikTok di động, mở rộng biên độ sang sân bay, khách sạn và luật lạ quốc tế. |
-| **Bio chuẩn (TikTok & Shorts)** | `飛行機・豪華客船・ホテルの裏側から、世界の衝撃ルールまで1分で解説✈️🌍`<br>`知ると次の旅が10倍面白くなる雑学を毎日配信！` | Nêu rõ giá trị nhận được trong 1 phút, đánh trúng tâm lý thích khám phá hậu trường của tệp khán giả Nhật 25–65+. |
-| **Giọng đọc & Tốc độ** | `VOICEVOX:青山龍星` · `speed: 1.20–1.25` · `"voice": 2.4` (`-9.3 dB`) | Giọng nam trầm uy tín kiểu thuyết minh chương trình truyền hình Nhật, giữ chân tốt ở video `>61s` (TikTok Creator Rewards). |
-| **Bộ 4 Hashtag cố định** | `#雑学 #旅行 #海外 #豆知識` *(+ 1–2 tag chủ đề bài như `#飛行機`, `#豪華客船`, `#ホテル`, `#空港`)* | Cấm `#shorts` và cấm biến tên con dấu khung hình (`#旅と乗り物の裏知識`, `#現地データ`) thành hashtag rác 0 lượt tìm kiếm. |
+| **Tên kênh chuẩn** | **旅と乗り物の裏知識【世界の謎】** | Bao trọn Hàng không + Shinkansen + Du thuyền + Sân bay/Khách sạn + Luật lạ Thế giới. |
+| **Bộ 4 Con dấu (`"kicker"`)** | `旅と乗り物の裏知識` · `ホテルと空港の謎` · `鉄道と新幹線の謎` · `世界の衝撃雑学` | Khóa cứng trong `tools/video_issue.py` & `TABI_SEALS`. |
+| **Giọng đọc & Tốc độ** | `VOICEVOX:青山龍星` · `pace.speed: 1.22–1.26` · `"voice": 2.4` (`-9.3 dB`) | 100% `"say"` thuần kana (`PURE_SAY_BAD_CHAR_RE`), nhịp cắt nhanh `~3.8s/cảnh`. |
+| **Khung Safe-Zone `v3.0`** | Trục **`cx = 486`** (`x = 36..888 < 920`, `y = 188..1452 < 1480`) | Tiêu đề `MPLUS1p-Black`, hộp phụ đề `60px`, thẻ **`【現地データ】`** (`y = 1394`) và vòng/mũi tên đỏ + thẻ đo **`tabi.tag`** (`x = 40..680, y = 416..464`) nằm gọn 100% trong Safe-Zone. |
+| **Tỷ lệ Hình ảnh (`Nhóm B`)** | Frame `0.0s` = Video `.mp4` 4K chuyển động + **`>= 35%` `file:` AI `9:16` mặt cắt kỹ thuật tàu/máy bay** + **`>= 45%` Video `.mp4` thật** (`>= 15` cú cắt) | Cấm mở bài bằng ảnh tĩnh; cấm nhạc piano đám tang `satie-gymnopedie`. |
+| **Hashtag chuẩn** | `#雑学 #旅行 #飛行機 #新幹線 #海外` | Cấm `#shorts` và cấm biến tên con dấu `#旅と乗り物の裏知識` / `#現地データ` thành hashtag rác. |
 
 ---
 
-## 2. Kiến trúc 3 Trụ cột & Tường lửa Chống Đụng Hàng 12 Kênh Còn Lại
+## 2. Kiến Trúc 3 Trụ Cột & Tường Lửa Chống Đụng Hàng (`650+` Đề Tài)
 
-```mermaid
-flowchart TD
-    CH11["Kênh 11: 旅と乗り物の裏知識 (style: tabi)"]
-    P1["Trụ 1 (40%): 旅と乗り物の裏知識<br/>Máy bay thương mại, Sân bay, Siêu du thuyền, Tàu đêm"]
-    P2["Trụ 2 (35%): ホテルと空港の謎<br/>Khách sạn kỳ dị, Sân bay/Nhà ga/Cao tốc vượt biển độc lạ"]
-    P3["Trụ 3 (25%): 世界の衝撃雑学<br/>Vùng cấm hộ chiếu Nhật, Luật phạt sốc & Nghịch lý du lịch quốc tế"]
-    CH11 --> P1
-    CH11 --> P2
-    CH11 --> P3
-```
-
-- **Trụ 1 (`40%` — Con dấu `旅と乗り物の裏知識`)**: Giải mã cơ chế an toàn/hậu trường máy bay thương mại, khoang bí mật của tiếp viên, siêu du thuyền 5.000 khách, tàu hỏa hạng sang *(benchmark thực tế trên YouTube Nhật: `@koku_zatugaku` đạt `9,7M` & `9,1M` view; `@kuruuzudaisuki` đạt `1,7M` view chỉ với 3,3K sub)*.
-- **Trụ 2 (`35%` — Con dấu `ホテルと空港の謎`)**: Khách sạn 0 phòng ngủ, đường cao tốc biến mất giữa biển, nhà ga/sân bay có thiết kế phi lý *(benchmark thực tế: `@MKITJP` đạt `445K` view sau 2 ngày và `946K` view với Aqua-Line)*.
-- **Trụ 3 (`25%` — Con dấu `世界の衝撃雑学`)**: Những nơi hộ chiếu quyền lực số 1 của Nhật cũng không cứu được bạn, luật phạt triệu yên với hành vi đời thường của du khách Nhật ở nước ngoài *(benchmark thực tế: `@naruhodo_chiri` đạt `1,4M – 7,7M` view)*.
+- **Trụ 1 (`40%` · Dấu `旅と乗り物の裏知識` / `鉄道と新幹線の謎`)**: Cơ chế vật lý/an toàn sinh tử của Máy bay thương mại, Tàu cao tốc Shinkansen, Siêu du thuyền 6.000 khách (`@koku_zatugaku` `9.7M`, `@kuruuzudaisuki` `1.7M`).
+- **Trụ 2 (`35%` · Dấu `ホテルと空港の謎`)**: Cao tốc biến mất giữa biển, Sân bay xây trên đảo nhân tạo chống lún, Khách sạn 0 phòng tường gạch, Bí mật hậu trường khách sạn 5 sao & chống thất lạc hành lý sân bay (`@MKITJP` `946K`).
+- **Trụ 3 (`25%` · Dấu `世界の衝撃雑学`)**: Nơi hộ chiếu số 1 thế giới của Nhật cũng bị cấm cửa, thị trấn Bắc Cực cấm chết, luật phạt hàng trăm ngàn Yên ở nước ngoài với thói quen bình thường của người Nhật (`@naruhodo_chiri` `7.7M`).
 
 > [!WARNING]
-> **5 Vùng Cấm Tuyệt Đối (0% chồng lấn với 12 kênh còn lại & tránh sập view)**:
-> 1. **0% Ô tô cá nhân / Bằng lái xe / Tiền xăng điện** → thuộc độc quyền **Kênh 7 (`okane`)**.
-> 2. **0% Giải đố ranh giới tỉnh thành nội địa Nhật trên bản đồ vệ tinh** → thuộc độc quyền **Kênh 14 (`chiri`)**.
-> 3. **0% Review suối nước nóng / cảnh đẹp nội địa kiểu brochure du lịch (`日本の絶景`, `おすすめ温泉`)** → mảng faceless bị vlogger quay thật đè bẹp (`<6.4K` view).
-> 4. **0% Re-up clip TikToker Tây nói chuyện (`海外の反応` talking-head)** → tránh dính gậy `Reused Content` khi bật kiếm tiền `>61s`.
-> 5. **0% Nhạc piano Satie u buồn (`satie-gymnopedie`, `satie-gnossienne`)** → đã chặn cứng bằng code trong ``tabi_problems``.
+> **Tường Lửa Chặn Tự Động Trong `tabi_problems`**:
+> - **0% Ô tô cá nhân / Bằng lái xe / Xăng điện (`TABI_OKANE_OVERLAP`)** → thuộc độc quyền **Kênh 7 (`okane`)**.
+> - **0% Giải đố ranh giới 47 tỉnh thành nội địa Nhật (`TABI_CHIRI_OVERLAP`)** → thuộc độc quyền **Kênh 14 (`chiri`)**.
+> - **0% Slide ảnh đẹp suối nước nóng kiểu brochure du lịch (`日本の美しい絶景を` / `ぜひ訪れてみてください`)**.
 
 ---
 
-## 3. Giải phẫu Khung hình `tabi` & Video Mẫu Đã Kết Xuất (`70,5s`)
+## 3. Năm Luật Kịch Bản Triệu View Khóa Tự Động Trong `tabi_problems` (`v3.0`)
 
-- **File video `.mp4` mẫu hoàn chỉnh**: ``dist/2026-12-16-thu-tabi-hikouki-mado-ana.mp4`` *(bản sao trong thư mục Artifact: ``kenh11_tabi_sample.mp4``)*
-- **Kịch bản & Caption mẫu**: ``docs/examples/2026-12-16-thu-tabi-hikouki-mado-ana.json`` · ``docs/examples/2026-12-16-thu-tabi-hikouki-mado-ana.txt``
-- **Thông số kỹ thuật đo thực tế trên file xuất**:
-  - Thời lượng: **`70,50s`** (`1080×1920 @ 30fps`, bitrate `3,0 Mbps`).
-  - Âm lượng trung bình (`volumedetect`): **`-9,4 dB`** (`max_volume: 0.0 dB`, khớp chuẩn `-9,3 dB` toàn hệ thống).
-  - Nhịp cắt hình: **`17` cảnh cắt** (~`4,1s/cảnh`), gồm **`8` đoạn video `.mp4` chuyển động thật (`47,1%`)** + **`9` ảnh 4K Wikimedia Commons**, mở màn `0.00s` bằng 100% video quay từ cửa sổ khoang hành khách.
+1. **Luật 1 — Hook `0.0s` Nổ Thẳng Con Số / Nghịch Lý Vật Lý (`<= 44` chữ, `"quote": true`)**: Câu 1 bắt buộc chứa con số kỹ thuật hoặc từ khóa nghịch lý (`数字 / なぜ / 消える / 爆発 / 秘密 / 禁止 / ゼロ / 裏側`), cấm rào đón `旅行に行くときに…`. Bài `…選` bắt buộc đếm ngược **`第4位/第3位 → 第1位`**.
+2. **Luật 2 — Diệt Tận Gốc Kịch Bản 4 Cảnh Chậm & Khóa `>= 1 Phút`**: Bắt buộc **`>= 6` cảnh, `>= 15` câu `<= 46` chữ**, tổng **`>= 490` chữ & `>= 620` mora `"say"` thuần kana** (`68–76s` @ `1.24x`), mỗi cảnh đều có `value <= 15` chữ 1 dòng không có `｜`, và **`>= 2` cảnh mang thẻ đáy `【現地データ】` (`"evidence"`)**.
+3. **Luật 3 — Neo Thông Số Kỹ Thuật/Thực Địa (`>= 2` con số thật + `tabi.circle/tag`)**: Bắt buộc có ít nhất 2 thông số đo đạc (`時速270キロ`, `400トン`, `水深60メートル`, `窒素100%`, `罰金10万円`...) để khớp với thẻ `【現地データ】` và khoanh đỏ `scenes[*].tabi`.
+4. **Luật 4 — Cú Bẻ Lái Tầng 2 Ở Giữa Bài (`中盤の驚き`)**: Các câu giữa bài (`lines[4:-2]`) bắt buộc cài cú lật tầng 2 (`実は / さらに / しかも / きっかけは / かつて / もし`) — ví dụ từ lốp máy bay bơm Nitơ → bẻ sang nút chì cầu chì nhiệt tự xì hơi ở `200℃` để cứu cả máy bay khỏi nổ.
+5. **Luật 5 — Kết Bài Kiểm Chứng Chuyến Đi Tiếp Theo (Cấm Kết Brochure Du Lịch)**: Chặn cứng `ぜひ訪れてみてください / 素敵な旅を楽しんで`; 2 câu cuối bắt buộc cài điểm chạm kiểm chứng lần tới đi tàu/máy bay/sân bay hoặc câu hỏi thảo luận (`次に乗る時は… / 探してみてください / あなたは気づいていましたか？`).
 
 ---
 
-## 4. Công thức Kịch bản Chống Rơi View (`62–72s`) & 15 Đề tài Mở màn Cắn View
+## 4. Ngân Hàng 30 Đề Tài Cover Viral Mới (`0%` Trùng 4 Bài Đã Làm Trong `DA-LAM.md`)
 
-### Công thức 4 nhịp bắt buộc cho Kênh 11
-1. **`0.0s – 4.5s` (Hook Nghịch lý + Video `.mp4` thật)**: Nêu thẳng con số/chi tiết kỳ lạ ngay câu đầu (`"quote": true`, `<= 46` chữ), tuyệt đối cấm lời chào hay câu hỏi mồi `ご存知ですか`.
-2. **`4.5s – 28s` (Giải mã cơ chế vật lý / hậu trường + Khoanh đỏ `scenes[*].tabi`)**: Đưa ảnh/video cận cảnh thật kèm thẻ `【現地データ】` ghi thông số thực tế dưới đáy.
-3. **`28s – 55s` (Cú bẻ lái tầng 2 — `中盤の驚き`)**: Chèn một bí mật liên hoàn hoặc thảm kịch/luật lệ lịch sử có thật để chặn đứng điểm rơi view giữa bài *(ví dụ từ lỗ 1mm → thảm kịch cửa sổ vuông Comet 1954 → quy tắc 90 giây mở tấm che cửa sổ)*. Với bài dạng danh sách `…選`, bắt buộc đếm ngược `第4位/第3位 → 第1位`.
-4. **`55s – 70s` (Điểm chạm thực tế cho chuyến đi tiếp theo)**: Khép lại bằng một chi tiết khán giả có thể tự mắt kiểm chứng ngay lần tới bước lên máy bay, tàu cao tốc, khách sạn hoặc sân bay.
-
-### 15 Đề tài Mở màn Sẵn Tư liệu 4K Commons (Chia đều 3 Trụ cột)
-
-| # | Trụ cột | Con dấu (`kicker`) | Đề tài & Câu Hook `0.0s` gợi ý | Nguồn Video/Ảnh 4K Commons |
-| --- | --- | --- | --- | --- |
-| 1 | Trụ 1 | `旅と乗り物の裏知識` | *(Đã dựng mẫu)* Vì sao cửa sổ máy bay có lỗ nhỏ 1mm + vì sao cửa sổ tròn + mở rèm khi hạ cánh | `Airplane takeoff from cabin`, `Ice crystals cabin window`, `Comet panel` |
-| 2 | Trụ 1 | `旅と乗り物の裏知識` | Căn phòng ngủ bí mật không có trên sơ đồ ghế của tiếp viên & phi công trên chuyến bay 14 tiếng (`クルーレスト`) | `Boeing 777/787 crew rest compartment` (rất nhiều ảnh thật rõ nét trên Commons!) |
-| 3 | Trụ 1 | `旅と乗り物の裏知識` | Vì sao lốp máy bay nặng 400 tấn chạm đất ở 270km/h bốc khói trắng mà không nổ? (Bơm khí Nitơ + van chì tự xì) | Video `.mp4` `Airplane landing smoke touchdown` + bánh đáp Boeing 747/777 |
-| 4 | Trụ 1 | `旅と乗り物の裏知識` | Siêu du thuyền 6.000 khách lấy đâu ra hàng triệu lít nước ngọt mỗi ngày và... phòng xác/phòng giam bí mật dưới đáy tàu | Video `.mp4` `Oasis of the Seas` / `Cruise ship` + buồng máy khử mặn |
-| 5 | Trụ 1 | `旅と乗り物の裏知識` | Vì sao ghế máy bay hầu hết đều màu xanh dương và đồ ăn trên độ cao 10.000m luôn phải nêm đậm gấp 1,3 lần? | Nội thất khoang hành khách ANA/JAL/Lufthansa + khay suất ăn hàng không |
-| 6 | Trụ 2 | `ホテルと空港の謎` | Vì sao đường cao tốc Tokyo Bay Aqua-Line đang chạy lại "biến mất" thẳng xuống giữa biển? (`海ほたる` + giếng thông gió `風の塔`) | `wiki:東京湾アクアライン`, `wiki:海ほたるパーキングエリア`, `wiki:風の塔` |
-| 7 | Trụ 2 | `ホテルと空港の謎` | Vì sao Sân bay Kansai (`関西国際空港`) xây trên biển suốt 30 năm lún hơn 11m mà chưa từng ngập đường băng chính? (900 cột kích thủy lực dưới móng) | `wiki:関西国際空港` + ảnh hệ thống kích nâng cột nhà ga |
-| 8 | Trụ 2 | `ホテルと空港の謎` | Khách sạn "0 phòng tường gạch" giữa núi Thụy Sĩ (`Null Stern Hotel`) giá 50.000 yên/đêm vẫn cháy phòng hàng năm | Ảnh dãy Alps Thụy Sĩ + mô hình khách sạn không tường & dịch vụ quản gia |
-| 9 | Trụ 2 | `ホテルと空港の謎` | Vì sao giường khách sạn cao cấp luôn trải tấm vải hẹp ngang chân giường (`ベッドスロー`) và đặt 4 chiếc gối cho 1 người? | Ảnh phòng suite khách sạn 5 sao (`Hotel bed runner`) + video buồng phòng |
-| 10 | Trụ 2 | `ホテルと空港の謎` | Sân bay nguy hiểm nhất hành tinh nơi máy bay sượt ngay sát đầu du khách trên bãi biển (`プリンセス・ジュリアナ国際空港`) | **Rất nhiều video `.mp4` 1080p thật** trên Commons (`Maho Beach landing video`)! |
-| 11 | Trụ 3 | `世界の衝撃雑学` | Đếm ngược 4 hành vi bình thường ở Nhật nhưng bị phạt tiền/bắt giam ngay khi đi du lịch nước ngoài (`第4位 → 第1位`: mang kẹo cao su vào Singapore, cho chim bồ câu ăn ở Venice, chụp ảnh sân bay quân sự, v.v.) | Video `.mp4` Singapore Marina Bay, Quảng trường San Marco Venice, v.v. |
-| 12 | Trụ 3 | `世界の衝撃雑学` | Hòn đảo cấm tuyệt đối người ngoài đặt chân tới dù có hộ chiếu Nhật (`北センチネル島`) — chuyện gì xảy ra khi trực thăng bay qua? | Ảnh vệ tinh NASA/Sentinel-2 đảo Bắc Sentinel & quần đảo Andaman |
-| 13 | Trụ 3 | `世界の衝撃雑学` | Thị trấn Bắc Cực "cấm được chết" và bắt buộc mang súng khi ra khỏi khách sạn (`スヴァールバル諸島・ロングイェールビーン`) | **Rất nhiều ảnh & video 4K Commons** về Longyearbyen, biển báo gấu Bắc Cực, hầm hạt giống toàn cầu |
-| 14 | Trụ 3 | `世界の衝撃雑学` | Quốc gia không có lấy 1 sân bay, 1 đồng tiền riêng hay quân đội nhưng giàu bậc nhất châu Âu (`リヒテンシュタイン` / `モナコ` / `バチカン`) | Video `.mp4` & ảnh 4K Vaduz, Monaco, Vatican trên Commons |
-| 15 | Trụ 3 | `世界の衝撃雑学` | Hộ chiếu Nhật mạnh số 1 thế giới nhưng vẫn có 4 nơi cực kỳ khó hoặc không thể tự do nhập cảnh (`第4位 → 第1位`: Turkmenistan, Bhutan phí du lịch mỗi ngày, Nauru, v.v.) | Ảnh 4K Hố lửa Darvaza (`Door to Hell`), Tu viện Paro Taktsang Bhutan |
+| # | Trụ | Con dấu | Tiêu đề & Góc Hook `0.0s` (Chuẩn `@koku_zatugaku` · `@MKITJP` · `@naruhodo_chiri`) |
+| :---: | :---: | :---: | --- |
+| 1 | Trụ 1 | `旅と乗り物の裏知識` | 時速270キロで着陸する400トンの飛行機…タイヤが白煙を上げても絶対に爆発しない驚異の仕掛け |
+| 2 | Trụ 2 | `ホテルと空港の謎` | 海の上で高速道路が突然消える…東京湾アクアラインの真ん中に浮かぶ「風の塔」と海底トンネルの裏側 |
+| 3 | Trụ 1 | `旅と乗り物の裏知識` | 座席表には一切存在しない「天井裏の隠し部屋」…14時間フライトのCAとパイロットが眠るクルーレストの内部 |
+| 4 | Trụ 1 | `旅と乗り物の裏知識` | 乗客6000人の豪華客船は海の上で毎日200万リットルの真水をどう作っているのか？船底の知られざる裏施設 |
+| 5 | Trụ 2 | `ホテルと空港の謎` | 30年間で11メートル以上も海へ沈んだ関西国際空港…それでも滑走路が一度も水没しない「900本のジャッキ」の秘密 |
+| 6 | Trụ 2 | `ホテルと空港の謎` | 空港の無料USBポートにスマホを直接挿してはいけない理由と、航空職員が実践するロストバゲージ防止策3選 |
+| 7 | Trụ 1 | `鉄道と新幹線の謎` | 時速320キロで走る東北新幹線が「震度6強」の大地震でも数秒で自動停止する…海底地震計とユレダスの超技術 |
+| 8 | Trụ 3 | `世界の衝撃雑学` | 世界最強の日本パスポートでも絶対に上陸できない…インド洋に浮かぶ完全隔離の島「北センチネル島」の掟 |
+| 9 | Trụ 3 | `世界の衝撃雑学` | 日本の感覚でやると即罰金10万円以上…海外旅行で日本人がうっかり違反しがちな世界の衝撃ルール4選 |
+| 10 | Trụ 2 | `ホテルと空港の謎` | 壁も屋根も一切ないのに1泊5万円で予約殺到…スイスアルプスの山頂にベッドだけ置かれた「ゼロ星ホテル」の正体 |
+| 11 | Trụ 1 | `旅と乗り物の裏知識` | なぜ飛行機の座席は世界中ほとんど「青色」で、上空1万メートルの機内食は味が1.3倍濃く作られているのか？ |
+| 12 | Trụ 1 | `鉄道と新幹線の謎` | 青函トンネルはなぜ海面下240メートルを53キロも貫けたのか？竜飛海底駅に隠された緊急避難システムの全貌 |
+| 13 | Trụ 3 | `世界の衝撃雑学` | 法律で「街の中で死ぬこと」が禁止され、外出時に銃の携帯が義務付けられた北極圏の街ロングイェールビーン |
+| 14 | Trụ 2 | `ホテルと空港の謎` | 高級ホテルのベッドの足元に必ず敷いてある「細長い布」の本当の役割と、1人部屋に枕が4つ置かれる理由 |
+| 15 | Trụ 1 | `旅と乗り物の裏知識` | 飛行機の翼の先端が「上にピンと折れ曲がっている」本当の理由…年間数億円の燃料を救うウイングレットの科学 |
+| 16 | Trụ 2 | `ホテルと空港の謎` | 海水浴客の頭上わずか10メートルをジャンボ機がかすめる…世界一スリリングなセントマーチン島空港の着陸映像 |
+| 17 | Trụ 1 | `鉄道と新幹線の謎` | 新幹線の運転席にはなぜ「自動車のようなハンドル」が存在しないのか？ミリ単位で駅に止める職人技とATCの秘密 |
+| 18 | Trụ 3 | `世界の衝撃雑学` | 空港も独自の通貨も軍隊も持たないのに国民所得が世界トップクラス…アルプスの小国リヒテンシュタインの謎 |
+| 19 | Trụ 1 | `旅と乗り物の裏知識` | 上空1万メートルで飛行機のトイレを流すと排泄物はどこへ消えるのか？時速300キロの真空吸引システム |
+| 20 | Trụ 2 | `ホテルと空港の謎` | なぜ空港の手荷物検査でパソコンと液体だけカバンから出させられるのか？X線CT検査機の透過カラーの仕組み |
+| 21 | Trụ 1 | `鉄道と新幹線の謎` | 東海道新幹線の平均遅延が「年間わずか数十秒」に収まる理由…東京駅の折り返し清掃「7分間の奇跡」の裏側 |
+| 22 | Trụ 3 | `世界の衝撃雑学` | 街のカフェの真ん中に「白い十字架の国境線」が引かれている…1軒の家が2つの国にまたがる町バールレ＝ナッサウ |
+| 23 | Trụ 1 | `旅と乗り物の裏知識` | パイロットと副操縦士がフライト中に「絶対に同じメニューの食事を食べない」航空業界の鉄の掟 |
+| 24 | Trụ 2 | `ホテルと空港の謎` | 地下70メートル、ビル22階分の階段を10分登らないと地上に出られない日本一深いモグラ駅「土合駅」の秘密 |
+| 25 | Trụ 1 | `旅と乗り物の裏知識` | 豪華客船にはなぜ「海面より下の窓なし客室」でも閉所恐怖症にならない仕掛けがあるのか？バーチャルバルコニーの進化 |
+| 26 | Trụ 3 | `世界の衝撃雑学` | 1日あたり約1万5千円の滞在税を払わないと入国できない幸福の国ブータンと、日本人がビザなしで入れない国4選 |
+| 27 | Trụ 1 | `旅と乗り物の裏知識` | 飛行機に落雷が直撃しても乗客が感電しない理由…年間1機に1回は雷に打たれるジュラルミン機体の放電構造 |
+| 28 | Trụ 2 | `ホテルと空港の謎` | スーツケースに「古いバーコードシール」を貼ったまま預けると別の国へ誤配送される…空港仕分けレーンの裏側 |
+| 29 | Trụ 1 | `鉄道と新幹線の謎` | なぜ新幹線の線路には「踏切」が日本中にたった1つも存在しないのか？ミニ新幹線との法律上の決定的な違い |
+| 30 | Trụ 3 | `世界の衝撃雑学` | 50年間砂漠の真ん中で燃え続ける「地獄の門」…トルクメニスタンの巨大クレーターが消えない科学的な理由 |
