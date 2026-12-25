@@ -39,21 +39,18 @@ Kênh 1 bao trọn trục **Vận mệnh Quốc gia, Hoàng thất, Ngoại giao
 
 ## 2. Quy Chuẩn 4 Trụ Triệu View: Kịch Bản Đấu Khẩu · Hình Cận Mặt · Voice Jet-Cut · Edit Tuần San Nhấn Đỏ (Đúc Kết Từ 8 Kịch Bản `572K – 5M` Views + Loạt Bài Thắng `91.9K – 172.7K` Của Kênh)
 
-### 2.1. Năm (5) Luật Viết Kịch Bản Triệu View (`62–75 Giây` · `330–400 Chữ` · `14–18 Câu Ngắn`)
-1. **Luật #1 — Dựng "Màn Đấu Khẩu Sống" (`会話劇 >= 50%` kịch bản, khóa `>= 3` câu thoại `「…」` trong `k1_safety_problems`):**
-   - **CẤM TUYỆT ĐỐI** viết văn báo cáo tóm tắt công trạng kiểu SGK (*"Bằng đàm phán kiên trì ông đã xin được lương thực..."*).
-   - Phải dựng nguyên cuộc đối đáp trực diện bằng lời thoại thật (*VD: Xin 450 vạn tấn → Mỹ đưa 70 vạn tấn không ai chết đói → MacArthur đập bàn quát: `「話が違う！どんな統計をとったんだ！」` → Yoshida cười tỉnh bơ đáp: `「日本の統計が正確なら、アメリカと戦争なんてしなかったはずだろ？」`*).
-2. **Luật #2 — Mở đầu bằng Khủng hoảng / Lỗ hổng tò mò (`Curiosity Gap`) & Cấm lộ sạch kết quả ở Câu 1:**
-   - Câu 1 (`0.0s`, `"quote": true`, `<= 52` chữ) ném thẳng người xem vào hạn chót sinh tử, câu hỏi nghịch lý hoặc giấu tên nhân vật đến cuối bài (*VD bài Ertuğrul mở thẳng vào năm 1985: hạn chót 48 giờ bắn rơi máy bay ở Tehran → tại sao máy bay Thổ Nhĩ Kỳ cứu 215 người Nhật trước cả 500 dân ruột của họ? → giây `00:35` mới lật ngược về năm 1890!*).
-   - Giữa bài (`00:28–00:45`) bắt buộc có thêm **`>= 1` điểm nổ `"quote": true`** để câu chốt lớn `74px` (có nhấn Đỏ `#c8102e`) bung toàn trang trắng phá tan sự đơn điệu.
-3. **Luật #3 — Chặt câu ngắn đanh `15–42 chữ/câu` (trần cứng `<= 54` chữ) & Cấm tường văn `〜ました` đều đều:**
-   - Bị `k1_safety_problems` chặn cứng nếu câu nào `> 54` chữ hoặc `> 78%` số câu kết đuôi `〜ました / 〜でした` giống hệt nhau như đọc báo cáo.
-   - Trộn nhịp phim tài liệu đanh thép (`〜であった。`, `〜180度変更した。`, ngắt bằng danh từ `体言止め`, câu hỏi xoáy `一体なぜ〜だったのか？`) với lời thoại trực tiếp `「…！」`.
-4. **Luật #4 — Mỗi cảnh bắt buộc có "Chi tiết vật lý / Con số nhìn thấy được" (`目に見えるディテール`):**
-   - Cấm dùng từ khen trừu tượng (*"tấm lòng chân thành"*, *"rất căng thẳng"*). Thay bằng vật thể thật: *ly cà phê trước mặt Thiên hoàng không chạm môi một giọt*, *tờ giấy bạc 200 yên mặt sau trắng tinh chất cao ngang trần*, *Hoàng hậu đánh đàn piano cho Thiên hoàng Đại Chính đứng cạnh hát theo*.
-5. **Luật #5 — "Cắt Phụt Ở Đỉnh (`ピーク切り`)" trong 3 giây cuối & Khóa từ điển `"say"` chuẩn NHK:**
-   - Vừa nổ câu nói chốt hạ / cú lật cuối cùng là **kết thúc video ngay trong 1 câu (`< 3 giây`)** — **CẤM TUYỆT ĐỐI** bôi thêm vĩ thanh *"về già nghỉ hưu ở đâu, nhà lưu niệm/bức tượng hiện nay vẫn còn lưu giữ, năm bao nhiêu qua đời làm đám tang"* (bị chặn tự động bởi `K1_ABSTRACT_ENDINGS`).
-   - Luôn chạy `python tools/readings.py` khóa `"say"` chuẩn NHK (`良宮 → ながみや`, `香淳皇后 → こうじゅんこうごう`, `貞明皇后 → ていめいこうごう`, `御前会議 → ごぜんかいぎ`, `上奏 → じょうそう`, `叱責 → しっせき`, `内廷費 → ないていひ`, `即位礼正殿の儀 → そくいれいせいでんのぎ`, `大喪の礼 → たいそうのれい`, `占守島 → しゅむしゅとう`, `重光葵 → しげみつまもる`, `近衛文麿 → このえふみまろ`, `東條英機 → とうじょうひでき`, `小村寿太郎 → こむらじゅたろう`).
+### 2.1. Năm (5) Luật Viết Kịch Bản Triệu View (`65–75 Giây` · `515–585 Chữ` · `15–19 Câu Ngắn`)
+1. **Độ dài chuẩn kiếm tiền `>= 1 phút` ở tốc độ Jet-Cut `1.25x` (`515–585 Chữ` · khóa sàn `>= 490` chữ trong `k1_safety_problems`):**
+   - Thực đo trên `VOICEVOX:青山龍星` ở `speed: 1.25` (`~7.6–8.0 chữ/giây`): bài `512` chữ (`#176`) ra đúng `64s`, bài `544` chữ (`#197`) ra đúng `72s`. Tuyệt đối không viết dưới `490` chữ (sẽ bị hụt dưới `60s` mất kiếm tiền Creator Rewards!).
+2. **Luật #1 — Dựng "Màn Đấu Khẩu Sống" & Tách Riêng Dòng Thoại (`会話劇 >= 50%` kịch bản, khóa `>= 3` câu thoại `「…」`):**
+   - **CẤM TUYỆT ĐỐI** viết văn báo cáo tóm tắt công trạng kiểu SGK, và **tách câu dẫn của người kể với câu thoại `「…」` thành 2 dòng `lines` riêng biệt** (để `VOICEVOX` lấy hơi nhấn mạnh đầu câu thoại và thẻ phụ đề `58px` cắt đúng thời điểm đổi mặt nhân vật).
+3. **Luật #2 — Mở `0.0s` bằng Nghịch lý / Lỗ hổng tò mò (`Curiosity Gap`) & Không lặp lại câu cao trào:**
+   - Câu 1 (`0.0s`, `"quote": true`, `<= 50` chữ) đặt ngay giả định chấn động hoặc giấu tên nhân vật (*VD: `「もしこの男が命令を守っていたら、北海道の北半分はソ連領になっていた」`* — giữ câu quát cao trào `「断固、反撃せよ！」` để nổ đúng 1 lần duy nhất ở giây `00:30` với `"quote": true`!).
+4. **Luật #3 — Chặt câu ngắn đanh `18–38 chữ/câu` (trần cứng `<= 54` chữ) & Cấm tường văn `〜ました` đều đều:**
+   - Bị chặn tự động nếu câu `> 54` chữ hoặc `> 78%` câu kết đuôi `〜ました / 〜でした`. Trộn thể phim tài liệu (`〜であった。`, `〜のだ。`, `体言止め`, câu hỏi xoáy `一体なぜ〜のか？`) với lời thoại `「…！」`.
+5. **Luật #4 & #5 — Chi tiết vật lý nhìn thấy được + "Cắt Phụt Ở Đỉnh (`ピーク切り`)" + Khóa `"say"` chuẩn NHK:**
+   - Mỗi cảnh có ít nhất 1 vật thể/con số cụ thể (ly cà phê không chạm môi, tiền 200 yên trắng 1 mặt chất sát trần, Hoàng hậu đàn piano).
+   - Vừa nổ câu chốt hạ cuối cùng là **dừng video ngay trong 1 câu (`< 3 giây`)** — cấm bôi vĩ thanh bảo tàng/tượng đài/đám tang. Luôn chạy `tools/readings.py` khóa `"say"` chuẩn NHK (`良宮 → ながみや`, `香淳皇后 → こうじゅんこうごう`, `貞明皇后 → ていめいこうごう`, `御前会議 → ごぜんかいぎ`, `内廷費 → ないていひ`, `占守島 → しゅむしゅとう`, `重光葵 → しげみつまもる`...).
 
 ### 2.2. Cách Chọn Hình Ảnh (`15–18` Cú Cắt Tư Liệu Thật · `>= 85%` Cận Mặt & Động Tác Con Người)
 1. **Nhịp cắt dày `15–18` ảnh/video `~65s` (`~3.6–4.2s/ảnh`, khóa cứng `>= 15` ảnh trong `k1_safety_problems`):**

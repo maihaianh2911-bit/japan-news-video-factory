@@ -1182,6 +1182,16 @@ def main():
                 {"era": "3", "headline": "題", "lines": [{"text": "これが奇跡の始まりだった。", "quote": True}, "215名が帰還を果たした。"]},
             ],
         }))
+        and any(">= 490 spoken chars" in p for p in custom.k1_safety_problems({
+            **k01_mag_story,
+            "scenes": [
+                {"era": "1", "headline": "題", "lines": [{"text": "「短い一文目」であった。", "quote": True}]},
+                {"era": "2", "headline": "題", "lines": ["「二文目」であった。"]},
+                {"era": "3", "headline": "題", "lines": ["「三文目」であった。"]},
+                {"era": "4", "headline": "題", "lines": [{"text": "「四文目」であった。", "quote": True}]},
+                {"era": "5", "headline": "題", "lines": ["短い結びであった。"]},
+            ],
+        }))
         and not custom.validate(dict(k01_v2_story), name="2026-12-28-kenh01-suzuki")
         and not custom.koshitsu_problems(dict(k01_v2_story), extra_caption=k01_valid_cap)
         and any("Sengoku" in p for p in custom.koshitsu_problems({**k01_v2_story, "title": "織田信長と本能寺の変"}))

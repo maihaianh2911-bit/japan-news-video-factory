@@ -1870,6 +1870,12 @@ def k1_safety_problems(data, extra_text=""):
                     for si, sc in enumerate(scenes, 1)
                     for li, ln in enumerate(sc.get("lines") or [], 1)
                 ]
+                total_k1_chars = sum(len(t) for _, _, t in all_spoken)
+                if len(scenes) >= 5 and total_k1_chars < 490:
+                    problems.append(
+                        f'Channel 1 ("magazine" >= 1-min Creator Rewards spec) requires >= 490 spoken chars '
+                        f'(515–585 chars = ~65–75s at 1.25x speed; got {total_k1_chars} chars which risks falling under 60s)'
+                    )
                 for si, li, ltxt in all_spoken:
                     if len(ltxt) > 54:
                         problems.append(
