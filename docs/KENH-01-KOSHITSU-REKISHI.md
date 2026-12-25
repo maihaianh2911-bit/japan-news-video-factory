@@ -40,8 +40,9 @@
    - Chỉ rõ ngay **thế kẹt con người** bằng con số/thứ bậc cụ thể (nhỏ tuổi nhất trong nhóm, già nhất 77 tuổi đã giải ngũ, vượt mặt đàn anh cùng khóa, hoặc bị trói buộc bởi tiền lệ Hiến pháp 50 năm).
 2. **Nhịp 2 (`00:15 – 00:32` — Giằng co & Câu chốt ngắn đanh):**
    - Nỗ lực từ chối / phản biện của nhân vật → bị chặn đứng bởi **1 câu nói thật cực ngắn (`3–12 chữ`)** phá vỡ tiền lệ.
-3. **Nhịp 3 (`00:32 – 00:52` — Cầu giữ chân giữa video bằng Câu hỏi mở):**
-   - Thay vì kết thúc sớm, mở cú rẽ sang bước tiếp theo với **Hộp câu hỏi giữ chân giữa bài** (*"Người ông tìm đến hỏi ý kiến là ai?"*, *"Kẻ phản đối kịch liệt ngay trước đó là ai?"*) → dẫn vào cuộc chạm mặt thứ hai.
+3. **Nhịp 3 (`00:32 – 00:52` — Câu thoại cao trào tách riêng + Cầu giữ chân Lật Đáp Án tức thì):**
+   - **LUẬT TÁCH RIÊNG CÂU THOẠI CAO TRÀO TRÊN CARD 3 (`"card": "quote_pause"`):** Câu nói kết liễu ở giữa bài (`「…」`, `<= 28 chữ`) **BẮT BUỘC đứng độc lập 1 dòng riêng** (nghỉ `0.32–0.35s` trước–sau để tạo sức nặng), **CẤM TUYỆT ĐỐI** gộp liền với đuôi tường thuật kiểu *`「…」と強い口調で告げ、奥へ入られたのです`* làm phẳng điểm nổ giữa bài.
+   - **LUẬT LẬT ĐÁP ÁN TỨC THÌ Ở HỘP CÂU HỎI (`question` trên Card 4 `"full"`):** Cảnh có hộp câu hỏi (`"question": "廊下にいた人物は？"`) **chỉ được phép chứa đúng `1` câu dẫn mở câu hỏi (`<= 40 chữ`, `~3–4,5s`)**. **CẤM TUYỆT ĐỐI** đọc luôn câu trả lời trong cùng cảnh đó khiến hộp chữ `?` bị treo lố sau khi đã lộ đáp án; câu trả lời bắt buộc phải nhảy ngay sang Cảnh kế tiếp (`"profile"` / `"duel"`) lật thẳng mặt nhân vật vừa nêu tên!
 4. **Nhịp 4 (`00:52 – 01:12` — Sự thật giải mật & Dư vị con người):**
    - Hé lộ lý do thật sự / hệ quả lịch sử lộ ra từ nhật ký nhiều năm sau.
    - **Kết bài bằng 1 nét mặt, ánh mắt hoặc câu hồi tưởng còn ám ảnh sau hàng chục năm** (*"30 năm sau nhớ lại, ông vẫn không quên vẻ mặt khó tả ấy"*). **CẤM TUYỆT ĐỐI** câu kết dạy đời, ca ngợi đạo lý văn mẫu AI.
@@ -92,15 +93,22 @@ Mọi kịch bản và bộ dựng của Kênh 1 bắt buộc tuân thủ trần
   - Biểu đồ chấm tròn (Card 2): Chỉ để hàng chấm tròn + **`1 nhãn 2–4 chữ`** (`最高齢`, `最年少`), **CẤM** viết thêm câu giải thích dài phía trên hàng chấm.
   - Hộp thoại đè ảnh (Card 3): **CẤM TUYỆT ĐỐI** chép cả câu thoại dài 2–3 dòng vào hộp giữa gây đụng độ với hộp phụ đề dưới; chỉ để **Tên nhân vật + `・・・・・・`** (hoặc cụm từ khóa `<= 6 chữ`).
 - **Cấm lặp ý giữa 3 tầng:** Header trên, Hộp câu hỏi giữa và Phụ đề dưới mỗi tầng đi 1 thông tin bổ trợ nhau, cấm nói lặp cùng 1 ý ở cả 3 nơi. Chú thích ảnh địa điểm ở cảnh toàn màn hình chỉ ghi chữ nhỏ gọn (`旧陸軍省・資料写真`), không đóng thêm hộp viền phụ.
-- **Nhịp cắt Phụ đề dưới (`▍`):** Tách câu dài thành từng nhịp ngắn **`2.0–2.8 giây/nhịp`**, mỗi nhịp chỉ **`9–18 chữ`** (ưu tiên **1 dòng ngắn**, tối đa 2 dòng cực gọn).
+- **Nhịp cắt Phụ đề dưới (`▍` — Trọn vế ngữ pháp Nhật, cấm cắt vụn nửa câu):**
+  - Hiển thị **trọn vế mệnh đề tự nhiên `13–23 chữ/thẻ` (`1–2` dòng cân đối trong cùng 1 hộp phụ đề, `~2.4–3.6 giây/thẻ`)**, chỉ tách tại dấu phẩy `、` hoặc ranh giới mệnh đề hoàn chỉnh.
+  - **CẤM TUYỆT ĐỐI** ép cắt vụn `<= 12 chữ` làm đứt đôi câu thoại ngắn (kiểu chẻ `それでは、前と話が` | `違うではないか` hay treo trợ từ `警備上の` | `処分`, hoặc rớt `」と` lẻ loi).
+  - Trong phép tính trần `<= 50 chữ` đồng thời (`simultaneous_char_budget_of_scene`), các thẻ Card giữa bắt buộc chỉ chứa từ khóa ngắn (`role <= 6`, `arrow <= 8`, `dot_label <= 4`, `accent <= 6`, `question <= 12`), để phần phụ đề dưới đáy luôn đủ chỗ hiển thị trọn vế câu rõ nghĩa cho khán giả `50–75+`.
 
 ---
 
 ## 5. Cơ Chế Chống CLT (Chất Lượng Thấp / Không Nguyên Bản) Bắt Buộc Cho Video `>= 1 Phút`
 
 1. **CẤM 100% dùng 1 video stock nền cố định chạy lặp suốt bài hoặc dùng chung giữa các bài:** Không dùng clip thành phố ban đêm hay bất kỳ file `background.mp4` cố định nào lặp lại trên kênh.
-2. **Đổi nền tư liệu theo từng cảnh (`6–9 giây` đổi nền 1 lần):** Lớp nền tối phía sau các Card (`depth blur 4px` + lớp phủ `#050f1c` `72–85%`) phải lấy từ **ảnh địa điểm / kiến trúc / văn kiện lịch sử thật của đúng đoạn đang kể** (Cầu Nijūbashi, Chính môn Hoàng cung, Dinh Thủ tướng, Quốc hội, văn kiện lịch sử...), có chuyển động pan/zoom chậm ngược hướng với khung ảnh phía trước.
-3. **Phá khung cố định (`65% Cảnh Card Sơ đồ` + `35% Cảnh Tư liệu Toàn màn hình`):** Cứ sau `1–2` cảnh Card nhân vật (`10–14 giây`), bắt buộc mở ra **Cảnh Tư liệu Toàn màn hình** (thước phim lịch sử thật Public Domain từ Wikimedia Commons / Internet Archive hoặc ảnh lịch sử toàn cảnh pan/zoom toàn màn hình `9:16` không có khung viền giữa) để phá hoàn toàn dấu hiệu "khung mẫu cố định" của thuật toán quét CLT.
+2. **Nhịp đổi hình nhanh `12–16` cú cắt/video (`~4,5–5,5 giây/nhịp`, trần cứng `<= 6,5 giây/khung`) & Đổi nền tư liệu liên tục:**
+   - **CẤM TUYỆT ĐỐI** giữ 1 khung Card hoặc 1 bức ảnh tĩnh kéo dài `8–11 giây` (bị `koshitsu_problems` chặn tự động nếu bất kỳ cảnh nào giữ 1 hình ước tính `> 6,8 giây` hoặc cả bài `< 11` cú cắt hình).
+   - Lớp nền tối phía sau các Card (`depth blur 5px` + lớp phủ `#050f1c` `76%`) phải lấy từ **ảnh địa điểm / kiến trúc / văn kiện lịch sử thật của đúng đoạn đang kể**, pan/zoom ngược hướng tiền cảnh và đổi liên tục theo từng cảnh (`4,5–6,5 giây/lần`).
+3. **Phá khung cố định (`60–65% Cảnh Card Sơ đồ` + `35–40% Cảnh Tư liệu Toàn màn hình`) + Bắt buộc có Phim tư liệu `.mp4` thật:**
+   - Cứ sau `1–2` cảnh Card nhân vật, bắt buộc mở ra **Cảnh Tư liệu Toàn màn hình (`"card": "full"`)** — hỗ trợ cắt `1–3` ảnh/clip liên tiếp (`"pics": [0, 1]`, `"places": [...]`) ngay trong cảnh `full`.
+   - Mỗi video sản xuất (`stage: "render"`) **bắt buộc chèn tối thiểu `>= 1` thước phim lịch sử `.mp4` chuyển động thật** (`video:` Public Domain từ Wikimedia Commons / NARA / Internet Archive) ở cảnh `"card": "full"` để đạt chuẩn nguyên bản tuyệt đối chống CLT.
 4. **Chuyển động thật bên trong từng Card:** Ảnh chân dung bên trong khung luôn push-in / pan mượt (`1.00x → 1.07x`), kết hợp hiệu ứng vẽ mũi tên vàng và bật sáng chấm tròn theo đúng nhịp giọng đọc (`0 giây` khung hình chết).
 
 ---

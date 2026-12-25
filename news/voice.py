@@ -421,6 +421,10 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
                         query.update(speedScale=speed, pitchScale=-0.015, intonationScale=1.08,
                                      prePhonemeLength=0.07, postPhonemeLength=0.12,
                                      pauseLengthScale=0.80, outputSamplingRate=rate, outputStereo=False)
+                    elif index in beat.quotes:
+                        query.update(speedScale=max(1.04, speed * 0.96), intonationScale=1.10,
+                                     prePhonemeLength=0.09, postPhonemeLength=0.14,
+                                     pauseLengthScale=0.82, outputSamplingRate=rate, outputStereo=False)
                     else:
                         query.update(speedScale=speed, prePhonemeLength=0.07, postPhonemeLength=0.12,
                                      pauseLengthScale=0.72, outputSamplingRate=rate, outputStereo=False)
@@ -441,7 +445,7 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
                         times = spoken_times(plain_text, query, duration)
                     except (AttributeError, KeyError, TypeError, ValueError):
                         times = None
-                    if times is None and warm:
+                    if times is None and (warm or exact):
                         try:
                             times = fallback_spoken_times(plain_text, query, duration)
                         except (AttributeError, KeyError, TypeError, ValueError):

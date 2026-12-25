@@ -982,7 +982,7 @@ def main():
         },
         {
             "era": "重臣会議の記録", "headline": "誰も引き受けぬ\n終戦への重責",
-            "koshitsu": {"card": "full", "pic": 0, "place": "旧総理大臣官邸・資料写真"},
+            "koshitsu": {"card": "full", "pics": [0, 1], "places": ["旧総理大臣官邸・資料写真", "戦時下の東京・記録映像"]},
             "lines": ["重臣会議でも後任を巡り激しい対立が続きます。"],
         },
         {
@@ -993,8 +993,13 @@ def main():
         },
         {
             "era": "深夜の御文庫", "headline": "前例を破った\nたった一言",
-            "koshitsu": {"card": "quote_pause", "pic": 0, "bg_pic": 1, "speaker": "昭和天皇", "accent": "「頼むから」"},
-            "lines": ["その沈黙を破ったのが陛下の異例の一言でした。"],
+            "koshitsu": {"card": "quote_pause", "pic": 0, "bg_pic": 1, "speaker": "昭和天皇", "accent": "・・・・・・"},
+            "lines": [{"text": "「もう他に人はいない。頼むから。」", "quote": True}],
+        },
+        {
+            "era": "異例の言葉の重み", "headline": "沈黙を破られた\n老臣の動揺",
+            "koshitsu": {"card": "full", "pics": [0, 1], "places": ["皇居・当時の記録", "枢密院・資料写真"]},
+            "lines": ["前例のない直接の頼みに、77歳の鈴木は言葉を失います。"],
         },
         {
             "era": "昭和天皇実録", "headline": "最後に頼った\nもう一人の人物",
@@ -1002,13 +1007,19 @@ def main():
             "lines": ["帰宅した鈴木が最後に意見を求めた相手は誰か。"],
         },
         {
-            "era": "孝子夫人の証言", "headline": "覚悟の就任と\n四か月後の終戦",
+            "era": "孝子夫人の証言", "headline": "覚悟を促した\n妻の静かな一言",
             "koshitsu": {"card": "profile", "pic": 0, "bg_pic": 1, "dots_total": 4, "dots_active": 4, "dot_label": "決断", "role": "第42代", "name": "鈴木貫太郎"},
             "lines": ["妻の孝子もまた静かに覚悟を促したといいます。"],
         },
         {
+            "era": "昭和20年8月", "headline": "就任から四か月\n聖断への道筋",
+            "koshitsu": {"card": "duel", "left_pic": 0, "left_role": "44歳", "left_name": "昭和天皇",
+                         "right_pic": 1, "right_role": "首相", "right_name": "鈴木貫太郎", "bg_pic": 2, "arrow": "終戦を決断"},
+            "lines": ["就任から四か月後、二人は終戦の聖断を下しました。"],
+        },
+        {
             "era": "戦後の回想録", "headline": "晩年まで残った\nあの夜の眼差し",
-            "koshitsu": {"card": "full", "pic": 0, "place": "終戦期の東京・資料写真"},
+            "koshitsu": {"card": "full", "pic": 0, "place": "終戦期の東京・記録映像"},
             "lines": ["晩年まで鈴木はあの一言の重みを忘れませんでした。"],
         },
     ]
@@ -1070,6 +1081,19 @@ def main():
                 "koshitsu": {**k01_base_scenes[0]["koshitsu"], "speakers": ["both"], "arrow": "総理大臣就任要請"},
             }, *k01_base_scenes[1:]],
         }))
+        and any("0s stale question box" in p for p in custom.koshitsu_problems({
+            **k01_v2_story,
+            "scenes": [*k01_base_scenes[:6], {**k01_base_scenes[6], "lines": ["誰に相談したのか。", "答えは妻の孝子でした。"]}, *k01_base_scenes[7:]],
+        }))
+        and any("isolate the climax" in p for p in custom.koshitsu_problems({
+            **k01_v2_story,
+            "scenes": [*k01_base_scenes[:4], {**k01_base_scenes[4], "lines": ["「頼むから承知してほしい」と強い口調で告げ、奥へ入られました。"]}, *k01_base_scenes[5:]],
+        }))
+        and any("max hold" in p for p in custom.koshitsu_problems({
+            **k01_v2_story,
+            "scenes": [*k01_base_scenes[:1], {**k01_base_scenes[1], "lines": ["1945年4月、小磯内閣が総辞職した緊迫の夜でした。", "重臣たちが何時間も議論を重ねましたが、誰もこの難局で総理を引き受けようとはしませんでした。"]}, *k01_base_scenes[2:]],
+        }))
+        and k01_mod.split_koshitsu_sub_chunks("それでは、前と話が違うではないか。") == ["それでは、前と話が違うではないか。"]
         and k01_safe_ok,
         "Channel 1 Navy-Gold Archival Infographic v2.0 locks koshitsu style from 2026-12-28, Safe-Zone bounds, <=50-char ceiling, 0% Sengoku/AI, and anti-CLT",
     ))

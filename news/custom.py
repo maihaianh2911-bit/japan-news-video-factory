@@ -2581,7 +2581,7 @@ def load_story(path, pictures=None):
                 if entry["file"].endswith(".mp4"):   # a clip: cut to the picture box of the frame, around its focus
                     from .render import STAGE_4_3_H, W, box_height
                     fh = box_height(release.style)
-                    if (release.style in ("edo", "kagaku", "jintai", "shoku", "jinja", "tabi")
+                    if (release.style in ("koshitsu", "edo", "kagaku", "jintai", "shoku", "jinja", "tabi")
                             and pick.get("fit") != "cover"
                             and float(entry.get("width") or 1920) > float(entry.get("height") or 1080) * 0.88):
                         fh = STAGE_4_3_H

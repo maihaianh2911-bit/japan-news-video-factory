@@ -73,13 +73,15 @@ KOSHITSU_CARD_KEYS = {
     "card", "cold_open",
     "left_pic", "left_role", "left_name", "left_crop",
     "right_pic", "right_role", "right_name", "right_crop",
-    "pic", "bg_pic", "credit",
+    "pic", "pics", "bg_pic", "credit",
     "dots_total", "dots_active", "dot_label",
     "role", "name", "crop",
     "speaker", "accent",
     "arrow", "arrow_dir", "speakers",
-    "place", "question",
+    "place", "places", "question",
 }
+
+GLUED_QUOTE_TAIL_RE = re.compile(r"[」』]と[^、。]{0,14}(?:告げ|述べ|語り|言い|命じ|叱責|一喝|答え|話し|叫び|呟き|漏らし)")
 
 SENGOKU_BANNED_TERMS = (
     "戦国時代", "戦国武将", "織田信長", "豊臣秀吉", "徳川家康", "本能寺の変",
@@ -212,48 +214,89 @@ def _split_headline_two_rows(headline: str) -> tuple[str, str]:
     return raw[:mid], raw[mid:]
 
 
-def split_koshitsu_sub_chunks(line_text: str, max_chars: int = 12) -> list[str]:
-    """Break a natural Japanese narration sentence into crisp `8-12 char` broadcast beats without splitting words."""
+def split_koshitsu_sub_chunks(line_text: str, max_chars: int = 22) -> list[str]:
+    """Segment a Japanese sentence into natural clause-complete broadcast subtitle cards (`13-22` reading chars).
+
+    Never chops short dialogue sentences (`<= 22` reading chars) in half and never leaves dangling modifier `の`
+    or orphan `」と` fragments; splits long sentences strictly at commas `、` or natural clause boundaries.
+    """
     clean = " ".join((line_text or "").strip().splitlines()).strip()
     if not clean:
         return []
     if _clean_char_count(clean) <= max_chars:
         return [clean]
 
-    # First respect natural clause breaks (`、`, `。`, `！`, `？`, closing quotes followed by pause)
-    tokens = atomic_phrases(clean)
-    if not tokens:
-        return [clean]
+    # 1. Prefer splitting at natural Japanese commas / sentence punctuation first
+    clauses: list[str] = []
+    cur = ""
+    depth = 0
+    for ch in clean:
+        cur += ch
+        if ch in "「『（(":
+            depth += 1
+        elif ch in "」』）)" and depth > 0:
+            depth -= 1
+        elif depth == 0 and ch in "、，。！？":
+            clauses.append(cur)
+            cur = ""
+    if cur:
+        clauses.append(cur)
 
-    chunks: list[str] = []
+    # Pack comma-separated clauses greedily up to max_chars (never leave a tiny <=5-char opener like "しかし、" flashing alone)
+    packed: list[str] = []
     buf = ""
-    for tok in tokens:
-        cand = buf + tok
+    for cl in clauses:
         if not buf:
-            buf = tok
-        elif _clean_char_count(cand) <= max_chars:
-            buf = cand
-            if buf.endswith(("、", "。", "！", "？")) and _clean_char_count(buf) >= 7:
-                chunks.append(buf)
-                buf = ""
+            buf = cl
+        elif _clean_char_count(buf + cl) <= max_chars or _clean_char_count(buf) <= 5:
+            buf += cl
         else:
-            chunks.append(buf)
-            buf = tok
+            packed.append(buf)
+            buf = cl
     if buf:
-        # Avoid tiny 1-3 char orphan tail by merging back when safe
-        if chunks and _clean_char_count(buf) <= 4 and _clean_char_count(chunks[-1] + buf) <= max_chars + 3:
-            chunks[-1] += buf
+        if packed and _clean_char_count(buf) <= 6 and _clean_char_count(packed[-1] + buf) <= max_chars + 3:
+            packed[-1] += buf
         else:
-            chunks.append(buf)
+            packed.append(buf)
 
-    # Secondary safety pass if a single atomic span exceeded max_chars + 3
+    # 2. Only split an individual comma-less long clause (> max_chars) via balanced lexical tokens (avoiding trailing `の`)
     final_chunks: list[str] = []
-    for ch in chunks:
-        if _clean_char_count(ch) <= max_chars + 2:
-            final_chunks.append(ch)
-        else:
-            rows = split_balanced_rows(ch, max_rows=2, max_chars_one=max_chars, target_max_chars=max_chars)
-            final_chunks.extend(r for r in rows if r)
+    for seg in packed:
+        if _clean_char_count(seg) <= max_chars + 1:
+            final_chunks.append(seg)
+            continue
+        tokens = atomic_phrases(seg)
+        if len(tokens) <= 1:
+            final_chunks.append(seg)
+            continue
+        total_c = _clean_char_count(seg)
+        n_parts = max(2, math.ceil(total_c / max(12, max_chars - 2)))
+        target_c = total_c / n_parts
+        sub_buf = ""
+        made = 0
+        for t_i, tok in enumerate(tokens):
+            cand = sub_buf + tok
+            rem_tokens = len(tokens) - (t_i + 1)
+            # Never break right after adnominal `の` or bare quote-particle `」と` when avoidable
+            bad_tail = sub_buf.endswith("の") or sub_buf.endswith(("」と", "』と"))
+            if (
+                sub_buf
+                and not bad_tail
+                and made < n_parts - 1
+                and rem_tokens >= (n_parts - 1 - made)
+                and (_clean_char_count(cand) > max_chars or (_clean_char_count(sub_buf) >= target_c and sub_buf[-1] in "はがをにでとへも、"))
+            ):
+                final_chunks.append(sub_buf)
+                sub_buf = tok
+                made += 1
+            else:
+                sub_buf = cand
+        if sub_buf:
+            if final_chunks and _clean_char_count(sub_buf) <= 5 and _clean_char_count(final_chunks[-1] + sub_buf) <= max_chars + 3:
+                final_chunks[-1] += sub_buf
+            else:
+                final_chunks.append(sub_buf)
+
     return [c.strip() for c in final_chunks if c.strip()]
 
 
@@ -302,7 +345,7 @@ def _expand_mora_sub_cues(beats, captions, intervals) -> list[dict]:
 
             for cap in matched:
                 flat = cap.text.replace("\n", "").strip()
-                sub_parts = split_koshitsu_sub_chunks(flat, max_chars=12)
+                sub_parts = split_koshitsu_sub_chunks(flat, max_chars=22)
                 if len(sub_parts) <= 1:
                     cues.append({
                         "start": cap.start,
@@ -842,64 +885,119 @@ def _full_band_feather_mask(stage_h: int) -> Image.Image:
     return Image.fromarray(arr, "L")
 
 
+def _render_single_full_shot(
+    photo,
+    place: str,
+    u: float,
+    dur: float,
+) -> Image.Image:
+    raw_src = _photo_frame_at(photo, u, dur=dur)
+    is_video = getattr(photo, "clip", None) is not None or getattr(photo, "footage", None) is not None
+    # Auto-trim 4.8% outer archive scan border on still scans, or 4:3-in-16:9 black pillarbox bars on archival videos
+    if not is_video:
+        rw0, rh0 = raw_src.size
+        mx0, my0 = int(round(rw0 * 0.048)), int(round(rh0 * 0.048))
+        raw = raw_src.crop((mx0, my0, max(mx0 + 32, rw0 - mx0), max(my0 + 32, rh0 - my0)))
+    else:
+        arr_g = np.asarray(raw_src.convert("L"), dtype=np.uint8)
+        nz_x = np.where(arr_g.mean(axis=0) > 10.0)[0]
+        nz_y = np.where(arr_g.mean(axis=1) > 10.0)[0]
+        if len(nz_x) >= raw_src.width * 0.55 and len(nz_y) >= raw_src.height * 0.55:
+            x0_t = min(int(nz_x[0]) + 6, raw_src.width // 4) if int(nz_x[0]) > 12 else 0
+            x1_t = max(int(nz_x[-1]) - 5, raw_src.width * 3 // 4) if int(nz_x[-1]) < raw_src.width - 13 else raw_src.width
+            y0_t = min(int(nz_y[0]) + 4, raw_src.height // 4) if int(nz_y[0]) > 12 else 0
+            y1_t = max(int(nz_y[-1]) - 3, raw_src.height * 3 // 4) if int(nz_y[-1]) < raw_src.height - 13 else raw_src.height
+            raw = raw_src.crop((x0_t, y0_t, x1_t, y1_t))
+        else:
+            raw = raw_src
+    iw, ih = raw.size
+    fx, fy = _smart_focus(photo, default_fy=0.34)
+    p = ease(u)
+
+    b_key = id(photo.image) if (not is_video and photo is not None) else None
+    if b_key is not None and b_key in _FULL_BG_CACHE:
+        bg = _FULL_BG_CACHE[b_key].copy()
+    else:
+        bg = raw.resize((W, H), Image.Resampling.BILINEAR).filter(ImageFilter.GaussianBlur(radius=18))
+        bg = ImageEnhance.Brightness(bg).enhance(0.32)
+        if b_key is not None:
+            _FULL_BG_CACHE[b_key] = bg.copy()
+
+    zoom = lerp(1.01, 1.05, p) if is_video else lerp(1.02, 1.09, p)
+    if iw > ih * 1.12:
+        stage_h = min(842, max(668, int(round(ih * (W / max(1, iw)) * zoom))))
+        fg_w = max(W, int(round(iw * (stage_h / max(1, ih)))))
+        fg = raw.resize((fg_w, stage_h), Image.Resampling.BICUBIC)
+        pan_x = int(round((fg_w - W) * lerp(max(0.15, fx - 0.15), min(0.85, fx + 0.15), p)))
+        px0 = int(round(clamp(pan_x, 0, max(0, fg_w - W))))
+        fg_crop = fg.crop((px0, 0, px0 + W, stage_h))
+    else:
+        # Tall/square archival photos fill full 1080px width inside the clean y=440..1266 theater band (0% header collision)
+        stage_h = 824
+        sc = max(W / max(1, iw), stage_h / max(1, ih)) * zoom
+        cw, ch = min(float(iw), W / sc), min(float(ih), stage_h / sc)
+        x0 = clamp((iw - cw) * fx, 0.0, max(0.0, iw - cw))
+        y_bias = lerp(max(0.05, fy - 0.05), min(0.95, fy + 0.04), p)
+        y0 = clamp((ih - ch) * y_bias, 0.0, max(0.0, ih - ch))
+        fg_crop = raw.resize((W, stage_h), Image.Resampling.BICUBIC, box=(x0, y0, x0 + cw, y0 + ch))
+
+    mask = _full_band_feather_mask(stage_h)
+    y_put = 442 + max(0, (824 - stage_h) // 2)
+    bg.paste(fg_crop, (0, y_put), mask)
+    base = bg.convert("RGBA")
+
+    base.alpha_composite(_full_bleed_shade())
+    if place:
+        pl_sp = _fit_sprite(place, "gothic", 23, 18, SAFE_W - 40, fill="#dbe6f5", stroke_width=3.2)
+        base.alpha_composite(pl_sp, (SAFE_L + 4, 446))
+    return base
+
+
+def _full_pic_indices(k_spec: dict, sc_photos: list) -> list[int]:
+    if isinstance(k_spec.get("pics"), list) and k_spec["pics"]:
+        return [int(x) for x in k_spec["pics"] if isinstance(x, int) and 0 <= x < max(1, len(sc_photos))]
+    if "pic" in k_spec:
+        return [int(k_spec.get("pic", 0))]
+    if len(sc_photos) > 1:
+        return list(range(len(sc_photos)))
+    return [0]
+
+
 def _render_card_full(
     k_spec: dict,
     sc_photos: list,
     u: float,
     dur: float,
+    active_line_idx: int = 0,
 ) -> Image.Image:
-    """Card 4 (`full`): Unframed full-bleed `1080x1920` archival photo/film + optional mid-video retention question box."""
-    p_i = int(k_spec.get("pic", 0))
-    photo = sc_photos[p_i] if 0 <= p_i < len(sc_photos) else None
-    raw_src = _photo_frame_at(photo, u, dur=dur)
-    # Auto-trim 4.8% outer archive scan border (removes LOC/NARA white margin notes & film sprockets cleanly)
-    rw0, rh0 = raw_src.size
-    mx0, my0 = int(round(rw0 * 0.048)), int(round(rh0 * 0.048))
-    raw = raw_src.crop((mx0, my0, max(mx0 + 32, rw0 - mx0), max(my0 + 32, rh0 - my0)))
-    iw, ih = raw.size
-    fx, fy = _smart_focus(photo, default_fy=0.38)
-    p = ease(u)
+    """Card 4 (`full`): Unframed full-bleed `1080x1920` archival photo/film (supports multi-cut `pics` + question pill)."""
+    indices = _full_pic_indices(k_spec, sc_photos) or [0]
+    places = k_spec.get("places") if isinstance(k_spec.get("places"), list) else []
+    default_place = (k_spec.get("place") or "").strip()
 
-    # Smart aspect framing: preserve wide historical group/building photos without chopping heads off
-    if iw > ih * 1.24:
-        is_static = getattr(photo, "clip", None) is None and getattr(photo, "footage", None) is None
-        b_key = id(photo.image) if (is_static and photo is not None) else None
-        if b_key is not None and b_key in _FULL_BG_CACHE:
-            bg = _FULL_BG_CACHE[b_key].copy()
-        else:
-            bg = raw.resize((W, H), Image.Resampling.BILINEAR).filter(ImageFilter.GaussianBlur(radius=16))
-            bg = ImageEnhance.Brightness(bg).enhance(0.36)
-            if b_key is not None:
-                _FULL_BG_CACHE[b_key] = bg.copy()
-        zoom = lerp(1.02, 1.09, p)
-        stage_h = min(900, max(660, int(round(ih * (W / max(1, iw)) * zoom))))
-        fg_w = max(W, int(round(iw * (stage_h / max(1, ih)))))
-        fg = raw.resize((fg_w, stage_h), Image.Resampling.BICUBIC)
-        pan_x = int(round((fg_w - W) * lerp(max(0.15, fx - 0.18), min(0.85, fx + 0.18), p)))
-        px0 = int(round(clamp(pan_x, 0, max(0, fg_w - W))))
-        fg_crop = fg.crop((px0, 0, px0 + W, stage_h))
-        # Feather top/bottom 44px of foreground archival band so there is ZERO rigid box border (anti-CLT!)
-        mask = _full_band_feather_mask(stage_h)
-        y_put = 446 + max(0, (784 - stage_h) // 2)
-        bg.paste(fg_crop, (0, y_put), mask)
-        base = bg.convert("RGBA")
-    else:
-        zoom = lerp(1.03, 1.11, p)
-        sc = max(W / max(1, iw), H / max(1, ih)) * zoom
-        cw, ch = min(float(iw), W / sc), min(float(ih), H / sc)
-        x0 = clamp((iw - cw) * fx, 0.0, max(0.0, iw - cw))
-        y0 = clamp((ih - ch) * fy, 0.0, max(0.0, ih - ch))
-        base = raw.resize((W, H), Image.Resampling.BICUBIC, box=(x0, y0, x0 + cw, y0 + ch)).convert("RGBA")
+    n_cuts = len(indices)
+    scaled_u = clamp(u) * n_cuts
+    cut_pos = min(n_cuts - 1, int(scaled_u))
+    local_u = clamp(scaled_u - cut_pos)
+    sub_dur = max(1.2, dur / n_cuts)
 
-    base.alpha_composite(_full_bleed_shade())
+    idx_cur = indices[cut_pos]
+    ph_cur = sc_photos[idx_cur] if 0 <= idx_cur < len(sc_photos) else None
+    pl_cur = str(places[cut_pos]).strip() if cut_pos < len(places) and places[cut_pos] else default_place
+    base = _render_single_full_shot(ph_cur, pl_cur, local_u, sub_dur)
 
-    place = (k_spec.get("place") or "").strip()
-    if place:
-        pl_sp = _fit_sprite(place, "gothic", 23, 18, SAFE_W - 40, fill="#dbe6f5", stroke_width=3.2)
-        base.alpha_composite(pl_sp, (SAFE_L + 4, 446))
+    # Crisp 0.18s internal archival cross-cut when a `full` scene cycles 2-3 photos/films
+    t_into_cut = local_u * sub_dur
+    if cut_pos > 0 and t_into_cut < 0.18:
+        idx_prev = indices[cut_pos - 1]
+        ph_prev = sc_photos[idx_prev] if 0 <= idx_prev < len(sc_photos) else None
+        pl_prev = str(places[cut_pos - 1]).strip() if (cut_pos - 1) < len(places) and places[cut_pos - 1] else default_place
+        prev_im = _render_single_full_shot(ph_prev, pl_prev, 1.0, sub_dur)
+        base = Image.blend(prev_im.convert("RGB"), base.convert("RGB"), ease(t_into_cut / 0.18)).convert("RGBA")
 
+    # Never linger question pill past line 0 (and validator locks question scenes to 1 line)
     question = (k_spec.get("question") or "").strip()
-    if question:
+    if question and active_line_idx == 0:
         q_u = ease(clamp(u * 3.0))
         q_sp = _fit_sprite(question, "gothic", 36, 26, SAFE_W - 110, fill=GOLD_TEXT, stroke_width=4.0)
         qw = min(SAFE_W - 20, max(360, q_sp.width + 92))
@@ -909,7 +1007,6 @@ def _render_card_full(
         d = ImageDraw.Draw(base, "RGBA")
         d.rounded_rectangle((qx0 + 3, qy0 + 7, qx0 + qw + 3, qy0 + qh + 7), radius=12, fill=(0, 0, 0, 170))
         d.rounded_rectangle((qx0, qy0, qx0 + qw, qy0 + qh), radius=12, fill=(*NAVY_BOX, 244), outline=(*GOLD_BAR, 250), width=3)
-        # Gold `?` emblem on left
         d.ellipse((qx0 + 18, qy0 + 18, qx0 + 66, qy0 + 66), fill=(230, 193, 90, 245))
         qm = _fit_sprite("？", "gothic", 28, 22, 42, fill="#040e1b", stroke_width=0.0, shadow_alpha=0)
         base.alpha_composite(qm, (qx0 + 42 - qm.width // 2, qy0 + (qh - qm.height) // 2 - 2))
@@ -937,11 +1034,11 @@ def _segment_koshitsu_sub_row(row_text: str) -> tuple[tuple[str, str], ...]:
 
 @lru_cache(maxsize=512)
 def _cached_sub_box(text: str) -> Image.Image:
-    """Pre-render Tier 3 Navy-Gold Subtitle Box (`w = 854`, `h <= 156`, `11px` gold left bar) as RGBA sprite."""
+    """Pre-render Tier 3 Navy-Gold Subtitle Box (`w = 854`, `h <= 156`, `11px` gold left bar) with 1-2 balanced rows."""
     clean = (text or "").strip()
     if not clean:
         return Image.new("RGBA", (SAFE_W, 10), (0, 0, 0, 0))
-    rows = split_balanced_rows(clean, max_rows=2, max_chars_one=16, target_max_chars=15, strip_comma_at_break=False)
+    rows = split_balanced_rows(clean, max_rows=2, max_chars_one=14, target_max_chars=14, strip_comma_at_break=False)
     rows = [r for r in rows if r] or [clean]
 
     fp = _font_path("gothic")
@@ -1066,7 +1163,7 @@ def _compose_scene_frame(
     head_txt = (beat.headline or beat.label or "").strip()
 
     if card == "full":
-        canvas = _render_card_full(k_spec, sc_photos, u_scene, s_dur)
+        canvas = _render_card_full(k_spec, sc_photos, u_scene, s_dur, active_line_idx=active_line_idx)
     else:
         bg_idx = int(k_spec.get("bg_pic", len(sc_photos) - 1 if sc_photos else 0))
         bg_photo = sc_photos[bg_idx] if 0 <= bg_idx < len(sc_photos) else (sc_photos[0] if sc_photos else None)
@@ -1192,15 +1289,25 @@ def stills_koshitsu(beats, release, photos, out: Path) -> None:
             else _default_koshitsu_spec(s_idx, len(beats), beat, sc_photos)
         )
         speakers = ks.get("speakers") if isinstance(ks.get("speakers"), list) else []
-        n_views = max(1, min(len(beat.lines), len(speakers))) if ks.get("card") == "duel" and speakers else 1
+        if ks.get("card") == "duel" and speakers:
+            n_views = max(1, min(len(beat.lines), len(speakers)))
+        elif ks.get("card") == "full":
+            n_views = max(1, len(_full_pic_indices(ks, sc_photos)))
+        else:
+            n_views = 1
         for v_i in range(n_views):
             line_txt = beat.lines[min(v_i, len(beat.lines) - 1)] if beat.lines else ""
-            chunks = split_koshitsu_sub_chunks(line_txt, max_chars=12)
+            chunks = split_koshitsu_sub_chunks(line_txt, max_chars=22)
             sub_txt = chunks[0] if chunks else ""
-            u_val = 0.25 if (v_i == 0 and n_views > 1) else 0.55
+            if ks.get("card") == "full" and n_views > 1:
+                u_val = (v_i + 0.5) / n_views
+                act_ln = min(v_i, max(0, len(beat.lines) - 1))
+            else:
+                u_val = 0.25 if (v_i == 0 and n_views > 1) else 0.55
+                act_ln = v_i
             fr = _compose_scene_frame(
                 s_idx, beat, ks, sc_photos, u_val, s_idx * 5.0 + v_i * 2.0 + 0.6,
-                6.0, v_i, sub_txt, 1.0, crop_sched[s_idx],
+                6.0, act_ln, sub_txt, 1.0, crop_sched[s_idx],
             )
             suffix = f"-{v_i + 1}" if n_views > 1 else ""
             fr.save(out / f"scene-{s_idx + 1:02d}{suffix}.jpg", quality=90)
@@ -1221,7 +1328,12 @@ def stills_koshitsu(beats, release, photos, out: Path) -> None:
 
 
 def simultaneous_char_budget_of_scene(scene: dict) -> tuple[int, dict[str, int]]:
-    """Compute peak simultaneous editorial character count `(tag + headline + card_keywords + max_sub_chunk)`."""
+    """Compute peak simultaneous editorial reading load `(tag + headline + card_keywords + max_sub_clause)`.
+
+    Portrait identity nameplates (`left_name`, `right_name`, `name`, `speaker`) are separately locked to
+    proper names (`<= 8 chars` each, combined duel nameplates `<= 22 chars`) in `koshitsu_problems`, while
+    all dynamic card callouts (`role`, `arrow`, `dot_label`, `accent`, `question`) count against the `<= 50` ceiling.
+    """
     tag = str(scene.get("era") or scene.get("label") or "").strip()
     head = str(scene.get("headline") or "").strip()
     ks = scene.get("koshitsu") if isinstance(scene.get("koshitsu"), dict) else {}
@@ -1231,32 +1343,23 @@ def simultaneous_char_budget_of_scene(scene: dict) -> tuple[int, dict[str, int]]
     head_n = _clean_char_count(head)
 
     if card == "duel":
-        names_n = (
-            _clean_char_count(str(ks.get("left_role") or ""))
-            + _clean_char_count(str(ks.get("left_name") or ""))
-            + _clean_char_count(str(ks.get("right_role") or ""))
-            + _clean_char_count(str(ks.get("right_name") or ""))
-        )
+        left_r = _clean_char_count(str(ks.get("left_role") or ""))
+        right_r = _clean_char_count(str(ks.get("right_role") or ""))
         speakers = ks.get("speakers") if isinstance(ks.get("speakers"), list) else []
         arrow_n = _clean_char_count(str(ks.get("arrow") or "")) if (not speakers or "both" in speakers) else 0
-        card_n = names_n + arrow_n
+        card_n = max(left_r, right_r) + arrow_n
     elif card == "profile":
-        card_n = (
-            _clean_char_count(str(ks.get("dot_label") or ""))
-            + _clean_char_count(str(ks.get("role") or ""))
-            + _clean_char_count(str(ks.get("name") or ""))
-        )
+        card_n = _clean_char_count(str(ks.get("dot_label") or "")) + _clean_char_count(str(ks.get("role") or ""))
     elif card == "quote_pause":
         acc = str(ks.get("accent") or "・・・・・・")
-        acc_n = 0 if set(acc) <= {"・", "…", "."} else _clean_char_count(acc)
-        card_n = _clean_char_count(str(ks.get("speaker") or "")) + acc_n
+        card_n = 0 if set(acc) <= {"・", "…", "."} else _clean_char_count(acc)
     else:  # full
         card_n = _clean_char_count(str(ks.get("question") or ""))
 
     max_sub = 0
     for ln in scene.get("lines") or ():
         txt = ln if isinstance(ln, str) else str(ln.get("text") or "")
-        for ch in split_koshitsu_sub_chunks(txt, max_chars=12):
+        for ch in split_koshitsu_sub_chunks(txt, max_chars=22):
             max_sub = max(max_sub, _clean_char_count(ch))
 
     total = tag_n + head_n + card_n + max_sub
@@ -1319,8 +1422,9 @@ def koshitsu_problems(data: dict, extra_caption: str = "") -> list[str]:
         if vol > 0.26:
             problems.append(f'"koshitsu" requires subtle documentary ambient BGM "music.volume" <= 0.26 (got {vol:g}; recommended 0.12–0.18)')
 
-    # 4. Per-Scene Card Validation & Strict <= 50-Char Simultaneous Budget
+    # 4. Per-Scene Card Validation, Pacing (<=6.8s/cut), Question->Reveal Cut, Isolated Climax Quote & <=50-Char Budget
     full_count = 0
+    total_visual_cuts = 0
     distinct_headlines: set[str] = set()
     for si, sc in enumerate(scenes, 1):
         tag = str(sc.get("era") or sc.get("label") or "").strip()
@@ -1354,12 +1458,62 @@ def koshitsu_problems(data: dict, extra_caption: str = "") -> list[str]:
             continue
         if card == "full":
             full_count += 1
+            raw_ph = sc.get("photo")
+            n_ph_list = len(raw_ph) if isinstance(raw_ph, list) else (1 if raw_ph else 1)
+            sc_cuts = len(ks["pics"]) if isinstance(ks.get("pics"), list) and ks["pics"] else (1 if "pic" in ks else max(1, n_ph_list))
+        else:
+            sc_cuts = 1
+        total_visual_cuts += sc_cuts
+
+        # Rule 1 (Anti-Sluggish Hold Gate): forbid holding 1 static card/photo for > ~6.8s (> 48 reading chars per cut)
+        sc_lines = sc.get("lines") or []
+        sc_line_texts = [(ln if isinstance(ln, str) else str(ln.get("text") or "")).strip() for ln in sc_lines]
+        sc_reading_chars = sum(_clean_char_count(t) for t in sc_line_texts)
+        est_sec_per_cut = (sc_reading_chars * 0.145) / max(1, sc_cuts)
+        if est_sec_per_cut > 6.9:
+            problems.append(
+                f"scene {si}: holds {sc_cuts} visual cut(s) for ~{est_sec_per_cut:.1f}s ({sc_reading_chars} chars > ~6.5s max hold); "
+                'split into 2 dynamic card scenes or use multi-cut "pics" on a "full" scene'
+            )
+
+        # Rule 2 (Instant Question -> Answer Reveal Gate): question scene must be 1 setup line only, then cut immediately to answer scene
+        q_str = str(ks.get("question") or "").strip()
+        if q_str:
+            if len(sc_line_texts) > 1:
+                problems.append(
+                    f'scene {si}: "question" {q_str!r} scene has {len(sc_line_texts)} lines; keep ONLY 1 question-setup line '
+                    "in this scene and move the answer line to the next scene so the reveal portrait flips immediately (0s stale question box)"
+                )
+            if si == len(scenes):
+                problems.append(f'scene {si}: mid-video "question" {q_str!r} cannot be placed on the final scene')
+
+        # Rule 3 (Isolated Climax Quote on Card 3 `quote_pause`): forbid burying the decisive quote in a trailing narrator clause
+        if card == "quote_pause":
+            for li_q, qt in enumerate(sc_line_texts, 1):
+                if GLUED_QUOTE_TAIL_RE.search(qt):
+                    problems.append(
+                        f'scene {si}, line {li_q}: on Card 3 ("quote_pause"), isolate the climax 「quote」 as its own standalone '
+                        f"spoken line instead of gluing trailing narrator commentary ({qt!r})"
+                    )
 
         # Field-level keyword length caps inside Card
         for r_key in ("left_role", "right_role", "role"):
             rv = str(ks.get(r_key) or "").strip()
             if _clean_char_count(rv) > 6:
                 problems.append(f'scene {si}.koshitsu.{r_key} {rv!r} exceeds 6-char keyword limit')
+        for n_key in ("left_name", "right_name", "name", "speaker"):
+            nv = str(ks.get(n_key) or "").strip()
+            if _clean_char_count(nv) > 8:
+                problems.append(f'scene {si}.koshitsu.{n_key} {nv!r} exceeds 8-char proper-name limit')
+        if card == "duel":
+            both_names = (
+                _clean_char_count(str(ks.get("left_role") or ""))
+                + _clean_char_count(str(ks.get("left_name") or ""))
+                + _clean_char_count(str(ks.get("right_role") or ""))
+                + _clean_char_count(str(ks.get("right_name") or ""))
+            )
+            if both_names > 22:
+                problems.append(f"scene {si}.koshitsu: combined duel nameplates ({both_names} chars) exceed 22-char compact limit")
         if _clean_char_count(str(ks.get("arrow") or "")) > 8:
             problems.append(f'scene {si}.koshitsu.arrow {ks.get("arrow")!r} exceeds 8-char limit')
         if _clean_char_count(str(ks.get("dot_label") or "")) > 4:
@@ -1367,8 +1521,8 @@ def koshitsu_problems(data: dict, extra_caption: str = "") -> list[str]:
         acc_v = str(ks.get("accent") or "").strip()
         if acc_v and not (set(acc_v) <= {"・", "…", "."}) and _clean_char_count(acc_v) > 6:
             problems.append(f'scene {si}.koshitsu.accent {acc_v!r} exceeds 6-char limit (never paste long sentences into Card 3)')
-        if _clean_char_count(str(ks.get("question") or "")) > 12:
-            problems.append(f'scene {si}.koshitsu.question {ks.get("question")!r} exceeds 12-char limit')
+        if _clean_char_count(q_str) > 12:
+            problems.append(f'scene {si}.koshitsu.question {q_str!r} exceeds 12-char limit')
 
         tot_chars, breakdown = simultaneous_char_budget_of_scene(sc)
         if tot_chars > 50:
@@ -1399,15 +1553,35 @@ def koshitsu_problems(data: dict, extra_caption: str = "") -> list[str]:
     if full_count < 1:
         problems.append('"koshitsu" requires at least 1 full-screen archival scene ("card": "full") to break fixed-frame CLT')
     elif not is_trial:
-        if len(scenes) < 8:
-            problems.append(f'"koshitsu" full production video requires >= 8 dynamic card/archival scenes (65-78s), got {len(scenes)}')
+        if len(scenes) < 10:
+            problems.append(f'"koshitsu" full production video requires >= 10 dynamic card/archival scenes (~4.5-5.5s/scene), got {len(scenes)}')
+        if total_visual_cuts < 12:
+            problems.append(f'"koshitsu" requires >= 12 visual cuts across the video (~4.5-5.5s/cut; no sluggish 8-cut videos), got {total_visual_cuts}')
         if full_count / len(scenes) < 0.28:
             problems.append(
                 f'"koshitsu" anti-CLT rule requires >= 30% full-screen archival scenes ("card": "full"), '
                 f"got {full_count}/{len(scenes)} ({full_count * 100 // len(scenes)}%)"
             )
-        if len(distinct_headlines) < 7:
-            problems.append(f'"koshitsu" requires >= 7 dynamic 2-line headline changes across the video, got {len(distinct_headlines)}')
+        if len(distinct_headlines) < 8:
+            problems.append(f'"koshitsu" requires >= 8 dynamic 2-line headline changes across the video, got {len(distinct_headlines)}')
+        if data.get("stage") == "render":
+            has_video_pick = False
+            for sc in scenes:
+                raw_ph = sc.get("photo")
+                items = raw_ph if isinstance(raw_ph, list) else ([raw_ph] if raw_ph else [])
+                for it in items:
+                    pk = it if isinstance(it, str) else (it.get("pick") if isinstance(it, dict) else "")
+                    m_pk = re.match(r"^([1-9][0-9]*)-([1-9][0-9]*)$", str(pk or ""))
+                    if m_pk and int(m_pk[1]) <= len(searches):
+                        sq = searches[int(m_pk[1]) - 1].lower()
+                        if sq.startswith("video:") or sq.endswith(".mp4"):
+                            has_video_pick = True
+                            break
+            if not has_video_pick:
+                problems.append(
+                    '"koshitsu" at stage "render" requires >= 1 authentic Public-Domain archival video clip ("video:..." / ".mp4") '
+                    'inside a "full" scene to guarantee genuine motion against CLT'
+                )
 
     # 6. Polite historical reflection question in posting caption (for 50-75+ audience comment engagement)
     if extra_caption and not is_trial:
