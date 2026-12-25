@@ -932,7 +932,7 @@ def main():
         "scenes": [
             {"lines": [
                 {"text": "旦那さんの本音、実はここに全部あります。", "say": "だんなさんのほんね、じつはここにぜんぶあります。"},
-                {"text": "特に第1位は、妻が冗談のつもりで言っています。", "say": "とくにだいいちいは、つまがじょうだんのつもりでいっています。"},
+                {"text": "冗談のつもりの一言で、夫の心は静かに離れていきます。", "say": "じょうだんのつもりのひとことで、おっとのこころはしずかにはなれていきます。"},
             ]},
             {"lines": [
                 {"text": "第5位、帰宅してもスマホを見て挨拶がない。", "say": "だいごい、きたくしてもスマホをみてあいさつがない。", "yellow": True},
@@ -989,14 +989,14 @@ def main():
         and not captions_mod.problems(k12_v2_valid_cap)
         and not custom.kotoba_problems(dict(k12_v2_base), extra_caption=k12_v2_valid_cap)
         and any("Poster Hook" in p for p in custom.kotoba_problems({**k12_v2_base, "masthead": "いい夫婦の物語"}))
-        and any("ranking/progression" in p for p in custom.kotoba_problems({
+        and any("structured progression" in p for p in custom.kotoba_problems({
             **k12_v2_base,
             "scenes": [{"lines": [{"text": "長年連れ添った夫婦の静かな夜。", "say": "ながねんつれそったふうふのしずかなよる。"}, {"text": "ありがとうの一言が大切です。", "say": "ありがとうのひとことがたいせつです。"}]}],
         }))
-        and any("tease the climax" in p for p in custom.kotoba_problems({
+        and any("特に第1位は" in p for p in custom.script_craft_problems({
             **k12_v2_base,
             "scenes": [
-                {"lines": [{"text": "旦那さんの本音、ここにあります。", "say": "だんなさんのほんね、ここにあります。"}]},
+                {"lines": [{"text": "特に第1位は絶対に見てください。", "say": "とくにだいいちいはぜったいにみてください。"}]},
                 *k12_v2_base["scenes"][1:],
             ],
         }))
@@ -1634,9 +1634,13 @@ def main():
         and stops(story("x", style="yasei"), 4, name="2026-12-28-x")
         and not stops(story("x", style="yasei", kicker="深海モンスター図鑑"), 4, name="2026-12-28-x")
         and not custom.validate(dict(k04_v3_story), name="2026-12-28-kenh04-meikai-kurage")
-        and any("contrastive/tsukkomi setup" in p for p in custom.yasei_problems({
+        and any("flat encyclopedic noun hooks" in p for p in custom.yasei_problems({
             **k04_v3_story,
-            "scenes": [{**k04_v3_scenes[0], "lines": [{"text": "水深3000メートルを漂う全長10メートルのクラゲです。", "say": "すいしんさんぜんメートルをただようクラゲです。"}, *k04_v3_scenes[0]["lines"][1:]]}, *k04_v3_scenes[1:]],
+            "scenes": [{**k04_v3_scenes[0], "lines": [{"text": "深海に暮らしているとても珍しいクラゲの生態を説明します。", "say": "しんかいにくらしているとてもめずらしいクラゲのせいたいをせつめいします。"}, *k04_v3_scenes[0]["lines"][1:]]}, *k04_v3_scenes[1:]],
+        }))
+        and any("2 consecutive yellow" in p for p in custom.yasei_problems({
+            **k04_v3_story,
+            "scenes": [{**k04_v3_scenes[0], "lines": [*k04_v3_scenes[0]["lines"], {"text": "設定盛りすぎやろ！", "say": "せっていもりすぎやろ！", "yellow": True}]}, *k04_v3_scenes[1:]],
         }))
         and any(">= 8 real" in p for p in custom.yasei_problems({
             **k04_v3_story, "stage": "render",
@@ -1994,12 +1998,12 @@ def main():
                        {"text": "もし緊急ブレーキでホイールが200度以上に過熱すると、特殊な金属栓がわざと溶け落ちます。", "say": "もしきんきゅうブレーキでホイールがにひゃくどいじょうにかねつすると、とくしゅなきんぞくせんがわざととけおちます。"},
                        {"text": "大爆発して機体を破壊する前に、シューッと窒素を逃がして自分でパンクする設計なのです。", "say": "だいばくはつしてきたいをはかいするまえに、シューッとちっそをにがしてじぶんでパンクするせっけいなのです。"}]},
             {"label": "交換寿命", "value": "溝を6回貼り替える", "headline": "整備の裏側",
-             "lines": [{"text": "これほど過酷な衝撃を受け止めるため、タイヤは約300回の着陸ごとに交換されます。", "say": "これほどかこくなしょうげきをうけとめるため、タイヤはやくさんびゃっかいのちゃくりくごとにこうかんされます。"},
+             "lines": [{"text": "これほど過酷な着陸を受け止めるため、タイヤは約300回のフライトごとに交換されます。", "say": "これほどかこくなちゃくりくをうけとめるため、タイヤはやくさんびゃっかいのフライトごとにこうかんされます。"},
                        {"text": "ただし丸ごと捨てるのではなく、表面のゴムだけを最大6回も貼り替えて再利用しています。", "say": "ただしまるごとすてるのではなく、ひょうめんのゴムだけをさいだいろっかいもはりかえてさいりようしています。"}]},
             {"label": "次回チェック", "value": "着陸の瞬間に注目", "headline": "窓側席の楽しみ",
-             "lines": [{"text": "たった数十センチのゴムの塊が、毎回400人の命を時速270キロの衝撃から守っています。", "say": "たったすうじゅうセンチのゴムのかたまりが、まいかいよんひゃくにんのいのちをじそくにひゃくななじゅっキロのしょうげきからまもっています。"},
+             "lines": [{"text": "たった数十センチのゴムの塊が、毎回400人の命を時速270キロの接地から守っています。", "say": "たったすうじゅうセンチのゴムのかたまりが、まいかいよんひゃくにんのいのちをじそくにひゃくななじゅっキロのせっちからまもっています。"},
                        {"text": "次に飛行機の窓側席に乗る時は、着陸の「ドン」という音と白煙の瞬間をぜひ見てみてください。", "say": "つぎにひこうきのまどがわせきにのるときは、ちゃくりくのドンというおととはくえんのしゅんかんをぜひみてみてください。"},
-                       {"text": "飛行機のタイヤに普通の空気が入っていないこと、あなたは知っていましたか？", "say": "ひこうきのタイヤにふつうのくうきがはいっていないこと、あなたはしっていましたか？"}]},
+                       {"text": "あの白い煙こそが、窒素タイヤが400トンの機体を無傷で受け止めた証なのです。", "say": "あのしろいけむりこそが、ちっそタイヤがよんひゃくトンのきたいをむきずでうけとめたあかしなのです。"}]},
         ],
     }
     checks.append((
@@ -2033,7 +2037,7 @@ def main():
         }))
         and any("second-layer twist" in p for p in custom.tabi_problems({
             **k11_v3_story,
-            "scenes": [{**sc, "lines": [{**ln, "text": ln["text"].replace("さらに", "そして").replace("実は", "ここは").replace("もし", "急な").replace("ただし", "なお").replace("驚", "凄")} for ln in sc["lines"]]} for sc in k11_v3_story["scenes"]],
+            "scenes": [{**sc, "lines": [{**ln, "text": ln["text"].replace("さらに", "そして").replace("実は", "ここは").replace("もし", "急な").replace("ただし", "なお").replace("驚", "凄").replace("しかし", "そして").replace("だが", "また").replace("理由", "点")} for ln in sc["lines"]]} for sc in k11_v3_story["scenes"]],
         })),
         "Batch 3 locks K9 shoku v3.0, K10 jinja v3.0, and K11 tabi v3.0 cx=486 Safe-Zone + 5 Hard Viral Scriptwriting Laws",
     ))
@@ -2099,7 +2103,7 @@ def main():
         "scenes": [
             {"label": "導入", "lines": [
                 {"text": "実は女性が本能で惹かれるのは若さより大人の余裕です。", "say": "じつはじょせいがほんのうでひかれるのはわかさよりおとなのよゆうです。"},
-                {"text": "特に第1位は、本人が無意識でやっている仕草です。", "say": "とくにだいいちいは、ほんにんがむいしきでやっているしぐさです。"},
+                {"text": "言葉ではなく、日常の何気ない余白にその差が表れます。", "say": "ことばではなく、にちじょうのなにげないよはくにそのさがあらわれます。"},
             ]},
             {"label": "5位", "lines": [
                 {"text": "第5位、話すスピードがゆっくりで焦らない。", "say": "だいごい、はなすスピードがゆっくりであせらない。", "yellow": True},
@@ -2315,6 +2319,29 @@ def main():
         and any("anti-bloat viral retention ceiling" in p for p in custom.script_craft_problems({
             "date": "2026-12-28", "style": "kagaku",
             "scenes": [{"lines": [{"text": f"文{i}です。" + "あ" * 35, "say": "あ" * 52} for i in range(20)]}],
+        }))
+        and any("semantic repetition" in p for p in custom.script_craft_problems({
+            "date": "2026-12-28", "style": "tabi",
+            "scenes": [
+                {"lines": [{"text": "飛行機のタイヤには普通の空気ではなく純度99%の窒素が入っています。", "say": "ひこうきのタイヤにはふつうのくうきではなくじゅんどきゅうじゅうきゅうパーセントのちっそがはいっています。"}]},
+                {"lines": [{"text": "飛行機のタイヤに普通の空気が入っていない理由を知っていますか？", "say": "ひこうきのタイヤにふつうのくうきがはいっていないりゆうをしっていますか？"}]},
+            ],
+        }))
+        and any("empty teaser/engagement-bait" in p for p in custom.script_craft_problems({
+            "date": "2026-12-28", "style": "ura",
+            "scenes": [{"lines": [{"text": "本当に残酷なのはここからだ。", "say": "ほんとうにざんこくなのはここからだ。"}]}],
+        }))
+        and any("hollow exclamation cliché" in p for p in custom.script_craft_problems({
+            "date": "2026-12-28", "style": "tabi",
+            "scenes": [{"lines": [{"text": "さらに驚くべきことに床下に隠し通路があります。", "say": "さらにおどろくべきことにゆかしたにかくしつうろがあります。"}]}],
+        }))
+        and any('overused AI filler "実は"' in p for p in custom.script_craft_problems({
+            "date": "2026-12-28", "style": "chiri",
+            "scenes": [{"lines": [
+                {"text": "実は長崎県が一番長いのです。", "say": "じつはながさきけんがいちばんながいのです。"},
+                {"text": "実は島が971もあります。", "say": "じつはしまがきゅうひゃくななじゅういちもあります。"},
+                {"text": "実は北海道を超えています。", "say": "じつはほっかいどうをこえています。"},
+            ]}],
         })),
         "Universal 14-channel script_craft_problems locks NHK counter/Imperial sandhi, 0 copy-paste lines, <=4 ending streak, and 1..N monotonic listicles",
     ))

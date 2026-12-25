@@ -804,20 +804,21 @@ def kotoba_v2_problems(data: dict, extra_caption: str = "") -> list[str]:
     problems: list[str] = []
     scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
 
-    # 1. Mandatory 2-4 row Poster Hook `masthead` (optional leading 【悪用厳禁】 stamp + title + TOP5/4選/3選)
+    # 1. Mandatory 2-4 row Poster Hook `masthead` (supports both TOP5/4選 listicles AND non-listicle contrast/deep-decode titles)
     mh = (data.get("masthead") or "").strip()
     mh_rows = [r.strip() for r in mh.splitlines() if r.strip()]
+    title_is_list = bool(re.search(r"TOP\s*[0-9０-９]+|[0-9０-９]+選|ランキング|ワースト", str(data.get("title") or ""), re.I))
     if not (2 <= len(mh_rows) <= 4):
         problems.append(
-            '"kotoba" v2.0 requires a 2–3 line Poster Hook "masthead" separated by "\\n" '
-            '(e.g. "夫が一瞬で冷める\\n妻の行動\\nTOP5") so Frame 0.0s shows a complete title poster, not a half-sentence'
+            '"kotoba" v2.0 requires a 2–4 line Poster Hook "masthead" separated by "\\n" '
+            '(e.g. "追われる女性と\\n都合のいい女性の\\n決定的な違い" or "大人の男の色気\\nTOP5") so Frame 0.0s shows a complete title poster'
         )
     else:
         for idx, r in enumerate(mh_rows, 1):
             if len(r) > 13:
                 problems.append(f'"kotoba" v2.0 "masthead" line {idx} ({r!r}) must be <= 13 chars for giant poster type (got {len(r)})')
-        if not re.search(r"TOP\s*[0-9０-９]+|[0-9０-９]+選|ランキング|ワースト|[0-9０-９]+段階", mh, re.I):
-            problems.append('"kotoba" v2.0 "masthead" must end with a ranking/progression hook badge (e.g. "TOP5", "5選", "4選", "3段階")')
+        if title_is_list and not re.search(r"TOP\s*[0-9０-９]+|[0-9０-９]+選|ランキング|ワースト|[0-9０-９]+段階", mh, re.I):
+            problems.append('"kotoba" v2.0 listicle "masthead" must include its ranking/list badge (e.g. "TOP5", "5選", "4選")')
 
     # 2. Ultra-punchy card length (<= 32 chars) + TOP 5 / 4選 / 3段階 countdown curiosity + Scene 1 top-item teaser + >=1-min lock
     all_lines: list[tuple[int, int, str]] = []
@@ -847,20 +848,21 @@ def kotoba_v2_problems(data: dict, extra_caption: str = "") -> list[str]:
         )
 
     blob = " ".join(t for _, _, t in all_lines)
+    mh_is_list = title_is_list or bool(re.search(r"TOP\s*[0-9０-９]+|[0-9０-９]+選|ランキング|ワースト", mh, re.I))
     has_top5 = any(tok in blob for tok in ("第1位", "第１位", "1位", "１位", "第一位")) and any(
         tok in blob for tok in ("第3位", "第３位", "3位", "３位", "第5位", "5位")
     )
     has_4sen = any(tok in blob for tok in ("④", "4つ目", "４つ目", "第4位")) and any(tok in blob for tok in ("①", "1つ目", "１つ目"))
     has_3stage = any(tok in blob for tok in ("③", "3つ目", "一番深い", "最大の理由")) and any(tok in blob for tok in ("①", "1つ目"))
-    if not (has_top5 or has_4sen or has_3stage):
+    has_contrast_arc = sum(1 for tok in ("一方で", "逆に", "違い", "しかし", "だが", "サイン", "なぜなら", "本命") if tok in blob) >= 2
+    if mh_is_list and not (has_top5 or has_4sen or has_3stage):
         problems.append(
-            '"kotoba" v2.0 requires structured ranking/progression (第5位→第1位, ①→④ 4選, or 1つ目→3つ目 deep decode) '
-            "and forbids flat one-note U70 moral essays"
+            '"kotoba" v2.0 listicle requires structured progression (第5位→第1位, ①→④ 4選, or 1つ目→3つ目)'
         )
-    if scenes:
-        sc1_blob = " ".join((ln if isinstance(ln, str) else (ln.get("text") or "")).strip() for ln in (scenes[0].get("lines") or []))
-        if not any(tok in sc1_blob for tok in ("第1位", "第１位", "1位", "１位", "一位", "④", "4つ目", "最後", "3つ目")):
-            problems.append('scene 1: "kotoba" v2.0 must tease the climax item ("特に第1位は…" / "特に4つ目は…") in the opening 5s to lock retention')
+    elif not (has_top5 or has_4sen or has_3stage or has_contrast_arc):
+        problems.append(
+            '"kotoba" v2.0 requires either structured progression (TOP5 / 4選 / 3段階) or a clear psychological contrast arc (一方で / 逆に / 違い / サイン) — flat U70 moral essays are banned'
+        )
 
     for u70_bad in KOTOBA_U70_ESSAY_BANNED:
         if u70_bad in ((data.get("title") or "") + " " + blob):

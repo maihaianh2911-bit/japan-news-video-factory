@@ -613,6 +613,33 @@ KAGAKU_COSMIC_SCIENCE_ANCHORS = (
     "月", "太陽", "深海", "永久凍土", "実験", "観測", "光年", "真空", "重力", "プルトニウム",
 )
 KAGAKU_HOOK_TRIGGERS = ("もし", "謎", "異常", "実は", "なぜ", "秒", "音", "実験", "禁断", "消え", "衝突", "爆発", "覆", "不思議", "恐怖")
+NATURAL_VIRAL_HOOK_RE = re.compile(
+    r"\d|[「『]|？|\?|なぜ|どうして|もし|実は|ではなく|ではない|のに|くせに|"
+    r"見えて|思われ|誤解|間違い|反対|逆|唯一|禁止|絶対|二度と|消え|謎|不思議|"
+    r"異常|秘密|裏|昭和|バブル|今じゃ|今では|もう一度|懐かしい|当たり前|禁足地|怨霊|封印"
+)
+SCRIPT_BAIT_BANNED = (
+    "最後まで見て", "最後までご覧", "飛ばさずに", "見逃さないで",
+    "特に第1位は", "特に１位は", "特に最後は", "保存必須",
+    "知らないと損", "知らないとヤバ", "コメントで教えて", "コメント欄で",
+    "フォローして", "チャンネル登録", "その理由を見て", "順番に見て",
+    "詳しく解説して", "本当に怖いのはここから", "本当に残酷なのはここから",
+    "ここからが地獄", "衝撃の真相とは", "驚くべき理由とは",
+)
+SCRIPT_HOLLOW_EXCLAMATIONS = (
+    "まさに奇跡", "奇跡としか言いよう", "信じられない光景", "信じられない事実",
+    "驚くべきことに", "驚くべき事実", "衝撃の事実が", "とんでもないことが起き",
+    "凄すぎませんか", "ヤバすぎます",
+)
+SCRIPT_HYPE_MODIFIERS_RE = re.compile(
+    r"衝撃|驚愕|驚くほど|驚くべき|恐ろしい|恐ろしく|とんでもない|まさかの|ヤバい|凄まじい|奇跡の"
+)
+SCRIPT_STOP_TOKENS = {
+    "日本", "日本人", "人間", "人々", "自分", "相手", "時代", "理由", "場合", "特徴", "行動", "言葉",
+    "世界", "地球", "時間", "毎日", "本当", "実際", "最後", "最初", "一つ", "二つ", "三つ", "四つ",
+    "一つ目", "二つ目", "三つ目", "四つ目", "第1位", "第2位", "第3位", "第4位", "第5位",
+    "1つ目", "2つ目", "3つ目", "4つ目", "5つ目", "現在", "当時", "結果", "状態", "方法", "仕組み",
+}
 KAGAKU_METRIC_RE = re.compile(
     r"\d+(?:[.,]\d+)?\s*(?:万|億|兆)?\s*(?:秒|分|時間|日|年|キロ|km|メートル|m|センチ|cm|ミリ|mm|度|℃|倍|%|％|トン|気圧|hPa|光年|オクターブ|Hz|kHz|ヘルツ|dB|デシベル|分の1|選)"
 )
@@ -923,8 +950,8 @@ def kagaku_problems(data):
                     f'"kagaku" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 moras '
                     f'(target 515-585 chars = 65-74s @ 1.25x; got {tot_chars} chars, {tot_moras} moras)'
                 )
-            if spoken_texts and not any(ht in l0_text for ht in KAGAKU_HOOK_TRIGGERS):
-                problems.append('scene 1, line 1: "kagaku" v3.0 hook must open with a physics What-If, unsolved anomaly, or shock trigger (もし / 謎 / 異常 / 実は / 秒 / 音 / 実験)')
+            if spoken_texts and not (NATURAL_VIRAL_HOOK_RE.search(l0_text) or any(ht in l0_text for ht in KAGAKU_HOOK_TRIGGERS)):
+                problems.append('scene 1, line 1: "kagaku" v3.0 hook must open directly with a concrete number, anomaly, contrast, quote, or What-If (no bland textbook preamble)')
             if len(KAGAKU_METRIC_RE.findall(joined_spoken)) < 3:
                 problems.append('"kagaku" v3.0 requires >= 3 concrete scientific measurements/numbers (e.g. 0.1秒, 400倍, 5000兆トン, 27.3日, 3時間)')
             if spoken_texts and not any(a in joined_spoken for a in (*KAGAKU_JAPAN_ANCHORS, *KAGAKU_COSMIC_SCIENCE_ANCHORS)):
@@ -932,9 +959,7 @@ def kagaku_problems(data):
             tail_two = "".join(spoken_texts[-2:])
             for psa in KAGAKU_PREACHY_PSA_ENDINGS:
                 if psa in tail_two:
-                    problems.append(f'scene {len(scenes)}: "kagaku" v3.0 bans mood-killing civil-defense pamphlet ending {psa!r} (end on a physics paradox, survival twist, or debate question)')
-            if spoken_texts and not any(tw in tail_two for tw in ("？", "?", "もし", "実は", "なぜ", "あなた", "偶然", "まだ", "誰も", "自信")):
-                problems.append('"kagaku" v3.0 requires a physics twist, survival trap, or viewer debate trigger in the final 2 spoken lines')
+                    problems.append(f'scene {len(scenes)}: "kagaku" v3.0 bans mood-killing civil-defense pamphlet ending {psa!r} (end on a physics paradox, lingering aftermath fact, or genuine debate question)')
         else:
             if spoken_texts and not any(anchor in joined_spoken for anchor in KAGAKU_JAPAN_ANCHORS):
                 problems.append('"kagaku" v2.0 requires anchoring the cosmic/Earth scenario directly to Japan/Tokyo (e.g. 東京, 日本, 富士山, 新幹線)')
@@ -1025,17 +1050,17 @@ def yasei_problems(data):
         for filler in KAGAKU_FILLER_HOOKS:
             if filler in l0_text:
                 problems.append(f'scene 1, line 1: "yasei" bans textbook hook phrasing {filler!r} (open directly with conversational question/action)')
-        if v3_yasei and not any(tok in l0_text for tok in ("？", "?", "くせに", "かわいいが", "可愛いが", "実は", "なんで", "なぜ", "のに", "見えて")):
-            problems.append('scene 1, line 1: "yasei" v3.0 bans flat encyclopedic noun hooks; open with a contrastive/tsukkomi setup (e.g. "〜くせに", "〜かわいいが", "なんで〜ん？")')
+        if v3_yasei and not NATURAL_VIRAL_HOOK_RE.search(l0_text):
+            problems.append('scene 1, line 1: "yasei" v3.0 bans flat encyclopedic noun hooks; open with a number, contrast, or question')
     yellow_count = sum(
         1 for sc in scenes for ln in (sc.get("lines") or [])
         if isinstance(ln, dict) and (ln.get("yellow") or ln.get("strong"))
     )
-    min_yellow = 5 if v3_yasei else 4
+    min_yellow = 3 if v3_yasei else 4
     if yellow_count < min_yellow:
         problems.append(f'"yasei" requires at least {min_yellow} Kansai-tsukkomi punchlines ("yellow": true), got {yellow_count}')
     last_lines = scenes[-1].get("lines") or []
-    if last_lines and not (isinstance(last_lines[-1], dict) and (last_lines[-1].get("yellow") or last_lines[-1].get("strong"))):
+    if not v3_yasei and last_lines and not (isinstance(last_lines[-1], dict) and (last_lines[-1].get("yellow") or last_lines[-1].get("strong"))):
         problems.append(f'scene {len(scenes)}, last line: "yasei" must end sharply on a "yellow": true Kansai punchline for TikTok loop replay')
     if v3_yasei:
         if len(scenes) < 6:
@@ -1050,11 +1075,15 @@ def yasei_problems(data):
         spoken_y: list[str] = []
         say_y: list[str] = []
         kansai_yellow_hits = 0
+        prev_was_yel = False
         for s_i, sc in enumerate(scenes, 1):
             for l_i, ln in enumerate(sc.get("lines") or [], 1):
                 t_val = (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
                 s_val = t_val if isinstance(ln, str) else str(ln.get("say") or t_val)
                 is_yel = isinstance(ln, dict) and bool(ln.get("yellow") or ln.get("strong"))
+                if prev_was_yel and is_yel:
+                    problems.append(f'scene {s_i}, line {l_i}: "yasei" v3.0 bans 2 consecutive yellow tsukkomi lines in a row (set up concrete creature facts between punchlines)')
+                prev_was_yel = is_yel
                 spoken_y.append(t_val)
                 say_y.append(s_val)
                 if len(t_val) > 46:
@@ -1075,9 +1104,9 @@ def yasei_problems(data):
                     for src_word, bad_kana in (*KAGAKU_SAY_TYPO_PAIRS, ("離乳食", "りゅうしょく")):
                         if src_word in t_val and bad_kana in s_val:
                             problems.append(f'scene {s_i}, line {l_i}: "say" contains kana typo {bad_kana!r} for {src_word!r}')
-        if kansai_yellow_hits < 4:
+        if kansai_yellow_hits < 3:
             problems.append(
-                f'"yasei" v3.0 requires >= 4 "yellow": true lines with authentic Kansai-tsukkomi phrasing '
+                f'"yasei" v3.0 requires >= 3 "yellow": true lines with authentic Kansai-tsukkomi phrasing '
                 f'(〜やん！ / 〜やろ！ / 〜へん / 〜すぎ / なんで〜！？; got {kansai_yellow_hits})'
             )
         joined_y = " ".join(spoken_y)
@@ -1412,15 +1441,10 @@ def showa_cinema_problems(data, extra_caption=""):
             problems.append(f'"showa_cinema" v3.0 bans WWII military topic {ww2!r} (1955–1995 Showa/Bubble daily-life nostalgia only; WWII belongs to Channel 1)')
         if extra_caption and ww2 in extra_caption:
             problems.append(f'caption: "showa_cinema" v3.0 bans WWII military topic {ww2!r} in caption.txt')
-    if spoken_s and not any(ht in spoken_s[0] for ht in SHOWA_HOOK_TRIGGERS):
-        problems.append('scene 1, line 1: "showa_cinema" v3.0 requires an immediate spoken Showa/Bubble nostalgia trigger at 0.0s (e.g. もう一度味わいたい / 今じゃ考えられない / 昭和の〜)')
+    if spoken_s and not (NATURAL_VIRAL_HOOK_RE.search(spoken_s[0]) or any(ht in spoken_s[0] for ht in SHOWA_HOOK_TRIGGERS)):
+        problems.append('scene 1, line 1: "showa_cinema" v3.0 requires an immediate spoken Showa/Bubble nostalgia trigger, era/price number, quote, or contrast at 0.0s (no bland "かつて日本の…" preamble)')
     if len(SHOWA_ANCHOR_RE.findall(" ".join(spoken_s))) < 2:
         problems.append('"showa_cinema" v3.0 requires >= 2 concrete Showa era/price/time anchors (e.g. 20円, 100円, 8%, 4時間目, 昭和50年代, 1つ目)')
-
-    # Nostalgic generational memory comment trigger on final spoken lines (deterministic even before caption.txt exists)
-    tail_blob = " ".join(spoken_s[-2:])
-    if not any(q in tail_blob for q in ("？", "?", "ありました", "覚えています", "知っています", "コメント", "教えて")):
-        problems.append('"showa_cinema" v3.0 requires a generational memory question in the final 2 spoken lines ("〜ありましたか？" / "覚えていますか？") to drive Showa nostalgia comments')
 
     searches = data.get("searches") or []
     music = data.get("music")
@@ -1465,8 +1489,9 @@ def okane_problems(data):
     # 1. Scene 1 (0.0s–4.8s): 1 punchy hook line (<= 46 chars), explicit 3–5 row "stack" + red circle/arrow at 0.0s
     sc0 = scenes[0]
     first_lines = sc0.get("lines") or []
-    if len(first_lines) > 1:
-        problems.append(f'scene 1: "okane" allows only 1 crisp hook sentence (0s intro filler; jump straight to 第3位/1つ目 in scene 2), got {len(first_lines)} lines')
+    v3_okane_strict = isinstance(data.get("date"), str) and data["date"] >= OKANE_V3_FROM and not data.get("trial")
+    if len(first_lines) > (2 if v3_okane_strict else 1):
+        problems.append(f'scene 1: "okane" allows at most {2 if v3_okane_strict else 1} crisp hook sentence(s), got {len(first_lines)} lines')
     if first_lines:
         l0 = first_lines[0]
         l0_text = (l0 if isinstance(l0, str) else (l0.get("text") or "")).replace("\n", "").strip()
@@ -1500,7 +1525,6 @@ def okane_problems(data):
                 problems.append('scene 2, line 1: "okane" must jump straight into the first item at ~4.9s (start with 第3位 / 第4位 / 1つ目 / ① / 実はこの / 結論から)')
 
     # 3. Conversational spoken tone (~だよ / ~注意して / ~確認してね) & ban stiff preachy endings / funeral Satie BGM
-    v3_okane_strict = isinstance(data.get("date"), str) and data["date"] >= OKANE_V3_FROM and not data.get("trial")
     spoken_hits = 0
     ok_texts: list[str] = []
     ok_says: list[str] = []
@@ -1549,9 +1573,6 @@ def okane_problems(data):
             problems.append('"okane" v3.0 (@ensutoking viral script law) requires a myth-busting / misconception pivot (実は〜 / 〜と思っている人が多い / ガセネタ / 間違い)')
         if len(OKANE_STAKE_RE.findall(ok_blob)) < 1:
             problems.append('"okane" v3.0 requires concrete loss/penalty/efficiency figures (e.g. 1割, 1万円, 反則金9000円, 12桁, 5秒)')
-        ok_tail = " ".join(ok_texts[-2:])
-        if not any(cm in ok_tail for cm in OKANE_CTA_MARKERS):
-            problems.append('"okane" v3.0 requires an actionable save/self-check/comment CTA in the final 2 lines (保存 / チェック / 確認 / コメント / 教えて)')
 
     searches = data.get("searches") or []
     music = data.get("music")
@@ -1700,13 +1721,10 @@ def edo_problems(data, extra_caption=""):
                 f'"edo" v3.0 bans monotonous textbook "〜です/〜ます/〜ました" narration ({polite_endings_e}/{len(edo_texts)} lines > 65%); '
                 f'use vivid documentary 常体 (〜だった / 〜ていた / 〜のである) like @edotimetravelno2 or varied cadence'
             )
-        edo_tail = " ".join(edo_texts[-3:])
         if edo_texts:
             for bad_v3_end in EDO_V3_ABSTRACT_ENDINGS:
                 if bad_v3_end in edo_texts[-1]:
                     problems.append(f'final line: "edo" v3.0 bans museum-plaque ending {bad_v3_end!r}')
-        if not any(ek in edo_tail for ek in ("？", "?", "いらない", "それでも", "幸せだった", "ご馳走だった", "あなたは", "どれで", "好きですか")):
-            problems.append('"edo" v3.0 requires an @edotimetravelno2 warm contrast punchline or viewer choice question in the final scene (e.g. 高級料理なんていらない… / 焼き魚もない。それでも… / 〜どれで一杯やりたいですか？)')
         music_e = data.get("music")
         if not isinstance(music_e, dict) or not music_e.get("pick"):
             problems.append('"edo" v3.0 requires wagakki flute or historical suspense BGM ("music", e.g. owner-flute-1-long.mp3 or kagaku-scifi-tension.mp3)')
@@ -1790,12 +1808,18 @@ def shoku_problems(data, extra_caption=""):
         if len(l0_text) > 46:
             problems.append(f'scene 1, line 1: "shoku" hook line is {len(l0_text)} chars (must be <= 46 chars so countdown starts by ~4.5s)')
 
-    # 3. Countdown tension (第4位/第3位 -> 第1位) for listicles (…選 / ランキング) instead of flat 1つ目..4つ目
+    # 3. Structured progression for listicles (…選 / ランキング): v3.0 allows causal 1つ目..Nつ目 on …選 while keeping countdown on ランキング/TOP/ワースト
+    v3_shoku = isinstance(data.get("date"), str) and data["date"] >= SHOKU_V3_FROM and not data.get("trial")
     title_str = (data.get("title") or "") + " " + l0_text
-    if re.search(r"[2-9２-９]選|ランキング", title_str):
+    if re.search(r"[2-9２-９]選|ランキング|ワースト|TOP", title_str, re.I):
         body_blob = " ".join(txt for where, txt in text_chunks if where not in ("title", "caption"))
-        if "第1位" not in body_blob and "第１位" not in body_blob:
-            problems.append('"shoku" list videos (…選) must use countdown order (第4位/第3位 → 第1位, saving the #1 kitchen shock for the end) instead of flat 1つ目..4つ目')
+        has_cd = ("第1位" in body_blob or "第１位" in body_blob)
+        has_fwd = any(x in body_blob for x in ("1つ目", "１つ目", "一つ目", "①")) and any(x in body_blob for x in ("2つ目", "２つ目", "二つ目", "②"))
+        must_cd = (not v3_shoku) or bool(re.search(r"ランキング|ワースト|TOP", title_str, re.I))
+        if must_cd and not has_cd:
+            problems.append('"shoku" ranking/worst videos must use countdown order (第4位/第3位 → 第1位)')
+        elif not (has_cd or has_fwd):
+            problems.append('"shoku" list videos (…選) must use structured progression (第3位→第1位 or 1つ目→3つ目)')
 
     # 4. Ban melancholic funeral Satie piano & catch broken "url:...mp4" searches + v3.0 viral scriptwriting gates
     searches = data.get("searches") or []
@@ -1810,12 +1834,11 @@ def shoku_problems(data, extra_caption=""):
             if "satie-gymnopedie" in mq or "satie-gnossienne" in mq:
                 problems.append('"shoku" bans melancholic war/funeral Satie piano BGM on food & health videos')
 
-    v3_shoku = isinstance(data.get("date"), str) and data["date"] >= SHOKU_V3_FROM and not data.get("trial")
     if v3_shoku:
         if len(l0_text) > 44:
             problems.append(f'scene 1, line 1: "shoku" v3.0 hook must be <= 44 chars for 1-breath 0.0s impact (got {len(l0_text)})')
-        if l0_text and not any(hm in l0_text for hm in SHOKU_HOOK_SHOCK_MARKERS):
-            problems.append('scene 1, line 1: "shoku" v3.0 hook must open with a label-shock or myth-reversal trigger (実は / 〜ではなく / 裏面 / 偽物 / スラッシュ / 共通点 / NG)')
+        if l0_text and not (NATURAL_VIRAL_HOOK_RE.search(l0_text) or any(hm in l0_text for hm in SHOKU_HOOK_SHOCK_MARKERS)):
+            problems.append('scene 1, line 1: "shoku" v3.0 hook must open directly with a concrete food contrast, number, label fact, quote, or myth-reversal (no bland preamble)')
         if len(scenes) < 6:
             problems.append(f'"shoku" v3.0 requires >= 6 brisk scenes, got {len(scenes)}')
         if sum(1 for sc in scenes if str(sc.get("evidence") or "").strip()) < 2:
@@ -1858,8 +1881,6 @@ def shoku_problems(data, extra_caption=""):
             problems.append('"shoku" v3.0 requires concrete back-label / physiological mechanism anchors (原材料 / 裏面 / 添加物 / スラッシュ / 血糖値 / 肝臓)')
         if sum(1 for t in sh_spoken if "てください" in t or "ましょう" in t) >= 3:
             problems.append('"shoku" v3.0 bans Home-Ec cooking-class lecture tone (>= 3 〜てください / 〜ましょう imperatives; expose mechanisms & back-label facts instead)')
-        if not any(cm in " ".join(sh_spoken[-2:]) for cm in SHOKU_CTA_MARKERS):
-            problems.append('"shoku" v3.0 requires an actionable fridge/supermarket label-check or save CTA in the final 2 spoken lines (冷蔵庫 / 裏面 / 保存 / チェック / ？)')
 
     # 5. Render-stage 0.0s moving food B-roll + >=15 cuts + >=45% moving video share
     if data.get("stage") == "render":
@@ -1908,8 +1929,8 @@ def chiri_problems(data, extra_caption=""):
     if v3_chiri:
         if len(l0_text) > 46:
             problems.append(f'scene 1, line 1: "chiri" v3.0 hook must be <= 46 chars (got {len(l0_text)})')
-        if l0_text and not CHIRI_HOOK_SHOCK_RE.search(l0_text):
-            problems.append('scene 1, line 1: "chiri" v3.0 hook must open with a hard geographic number or paradox (数字 / なぜ / 実は / 存在しない / ひとりぼっち)')
+        if l0_text and not (NATURAL_VIRAL_HOOK_RE.search(l0_text) or CHIRI_HOOK_SHOCK_RE.search(l0_text)):
+            problems.append('scene 1, line 1: "chiri" v3.0 hook must open with a concrete geographic number, contrast, or map paradox')
         pace_ch = data.get("pace") if isinstance(data.get("pace"), dict) else {}
         spd_ch = float(pace_ch.get("speed", 1.18))
         if not (1.18 <= spd_ch <= 1.28):
@@ -1957,8 +1978,6 @@ def chiri_problems(data, extra_caption=""):
             )
         if len(CHIRI_METRIC_RE.findall(" ".join(ch_spoken))) < 3:
             problems.append('"chiri" v3.0 requires >= 3 concrete geographic/infrastructure numbers (e.g. 14キロ, 水深460メートル, 47都道府県, 40キロ)')
-        if not any(hc in " ".join(ch_spoken[-2:]) for hc in CHIRI_HOMETOWN_CTA):
-            problems.append('"chiri" v3.0 (@nekosukizugi / @moshimo_chizu law) requires a hometown/prefecture debate question in the final 2 spoken lines')
         if extra_caption and not any(hc in extra_caption for hc in CHIRI_HOMETOWN_CTA):
             problems.append('caption: "chiri" v3.0 caption.txt must ask a hometown/prefecture comment question (e.g. あなたの県では…？ / どちら派ですか？)')
 
@@ -2048,12 +2067,18 @@ def jinja_problems(data, extra_caption=""):
                         problems.append(f'scene {sc_i}, line {ln_i}: "jinja" requires NHK Shinto reading {" / ".join(valid_readings)!r} '
                                         f'in "say" whenever {term!r} appears in spoken text')
 
-    # 3. Countdown order (第4位/第3位 -> 第1位) for listicles (…選 / ランキング)
+    # 3. Structured progression for listicles (…選 / ランキング): v3.0 allows causal/chronological 1つ目..Nつ目 on …選
+    v3_jinja = isinstance(data.get("date"), str) and data["date"] >= JINJA_V3_FROM and not data.get("trial")
     title_str = (data.get("title") or "") + " " + l0_text
-    if re.search(r"[2-9２-９]選|ランキング", title_str):
+    if re.search(r"[2-9２-９]選|ランキング|ワースト|TOP", title_str, re.I):
         body_blob = " ".join(body_parts)
-        if "第1位" not in body_blob and "第１位" not in body_blob:
-            problems.append('"jinja" list videos (…選) must use countdown order (第4位/第3位 → 第1位, saving the #1 taboo for the end) instead of flat 1つ目..4つ目')
+        has_cd = ("第1位" in body_blob or "第１位" in body_blob)
+        has_fwd = any(x in body_blob for x in ("1つ目", "１つ目", "一つ目", "①")) and any(x in body_blob for x in ("2つ目", "２つ目", "二つ目", "②"))
+        must_cd = (not v3_jinja) or bool(re.search(r"ランキング|ワースト|TOP", title_str, re.I))
+        if must_cd and not has_cd:
+            problems.append('"jinja" ranking videos must use countdown order (第4位/第3位 → 第1位)')
+        elif not (has_cd or has_fwd):
+            problems.append('"jinja" list videos (…選) must use structured progression (第3位→第1位 or 1つ目→3つ目)')
 
     # 4. Ban funeral Satie piano (use traditional Japanese flute BGM) & catch broken "url:...mp4" searches + v3.0 gates
     searches = data.get("searches") or []
@@ -2068,12 +2093,11 @@ def jinja_problems(data, extra_caption=""):
             if "satie-gymnopedie" in mq or "satie-gnossienne" in mq or "fluffing-a-duck" in mq:
                 problems.append('"jinja" bans Western Satie / comedic duck BGM on Shinto & sacred-site videos (use owner-flute-1-long.mp3 or kagaku-scifi-tension.mp3)')
 
-    v3_jinja = isinstance(data.get("date"), str) and data["date"] >= JINJA_V3_FROM and not data.get("trial")
     if v3_jinja:
         if len(l0_text) > 44:
             problems.append(f'scene 1, line 1: "jinja" v3.0 hook must be <= 44 chars (got {len(l0_text)})')
-        if l0_text and not any(jm in l0_text for jm in JINJA_HOOK_SHOCK_MARKERS):
-            problems.append('scene 1, line 1: "jinja" v3.0 hook must open with a sacred taboo, forbidden-zone, or mystery shock trigger (禁足地 / 実は / 二度と / 怨霊 / 封印 / 失礼 / NG)')
+        if l0_text and not (NATURAL_VIRAL_HOOK_RE.search(l0_text) or any(jm in l0_text for jm in JINJA_HOOK_SHOCK_MARKERS)):
+            problems.append('scene 1, line 1: "jinja" v3.0 hook must open directly with a sacred mystery, number, forbidden-zone contrast, or quote (no slow preamble)')
         if len(scenes) < 6:
             problems.append(f'"jinja" v3.0 requires >= 6 brisk scenes, got {len(scenes)}')
         if sum(1 for sc in scenes if str(sc.get("evidence") or "").strip()) < 2:
@@ -2125,8 +2149,6 @@ def jinja_problems(data, extra_caption=""):
         ji_mashita = sum(1 for t in ji_spoken if t.endswith(("ました。", "でした。", "ました", "でした")))
         if ji_spoken and ji_mashita / len(ji_spoken) > 0.70:
             problems.append(f'"jinja" v3.0 bans dry Wikipedia textbook monotony ({ji_mashita}/{len(ji_spoken)} lines end with 〜ました/〜でした)')
-        if not any(qm in " ".join(ji_spoken[-2:]) for qm in ("？", "?", "あなた", "知っていました", "やったこと", "コメント", "教えて")):
-            problems.append('"jinja" v3.0 requires an awe/etiquette comment trigger in the final 2 spoken lines (〜知っていましたか？ / 〜どう思いますか？)')
 
     # 5. Render-stage 0.0s moving shrine B-roll + >=15 cuts + >=40% moving video share
     if data.get("stage") == "render":
@@ -2209,11 +2231,17 @@ def tabi_problems(data, extra_caption=""):
         for ln_i, ln in enumerate(sc.get("lines") or [], 1):
             t = ln if isinstance(ln, str) else (ln.get("text") or "")
             text_chunks.append((f"scene {sc_i}, line {ln_i}", t))
+    v3_tabi = isinstance(data.get("date"), str) and data["date"] >= TABI_V3_FROM and not data.get("trial")
     title_str = (data.get("title") or "") + " " + l0_text
-    if re.search(r"[2-9２-９]選|ランキング", title_str):
+    if re.search(r"[2-9２-９]選|ランキング|ワースト|TOP", title_str, re.I):
         body_blob = " ".join(txt for where, txt in text_chunks if where not in ("title", "caption"))
-        if "第1位" not in body_blob and "第１位" not in body_blob:
-            problems.append('"tabi" list videos (…選 / ランキング) must use countdown order (第4位/第3位 → 第1位) instead of flat 1つ目..4つ目')
+        has_cd = ("第1位" in body_blob or "第１位" in body_blob)
+        has_fwd = any(x in body_blob for x in ("1つ目", "１つ目", "一つ目", "①")) and any(x in body_blob for x in ("2つ目", "２つ目", "二つ目", "②"))
+        must_cd = (not v3_tabi) or bool(re.search(r"ランキング|ワースト|TOP", title_str, re.I))
+        if must_cd and not has_cd:
+            problems.append('"tabi" ranking videos must use countdown order (第4位/第3位 → 第1位)')
+        elif not (has_cd or has_fwd):
+            problems.append('"tabi" list videos (…選) must use structured progression (第3位→第1位 or 1つ目→3つ目)')
 
     # 4. Ban funeral Satie piano BGM & catch broken "url:...mp4" searches + v3.0 viral scriptwriting gates
     searches = data.get("searches") or []
@@ -2228,12 +2256,11 @@ def tabi_problems(data, extra_caption=""):
             if "satie-gymnopedie" in mq or "satie-gnossienne" in mq:
                 problems.append('"tabi" bans melancholic funeral Satie piano BGM on travel, transit & world videos')
 
-    v3_tabi = isinstance(data.get("date"), str) and data["date"] >= TABI_V3_FROM and not data.get("trial")
     if v3_tabi:
         if len(l0_text) > 44:
             problems.append(f'scene 1, line 1: "tabi" v3.0 hook must be <= 44 chars (got {len(l0_text)})')
-        if l0_text and not TABI_HOOK_SHOCK_RE.search(l0_text):
-            problems.append('scene 1, line 1: "tabi" v3.0 hook must open with a hard number or physical/world paradox (数字 / なぜ / 消える / 爆発 / 秘密 / 禁止)')
+        if l0_text and not (NATURAL_VIRAL_HOOK_RE.search(l0_text) or TABI_HOOK_SHOCK_RE.search(l0_text)):
+            problems.append('scene 1, line 1: "tabi" v3.0 hook must open directly with a concrete number, physical contrast, or engineering/world mystery')
         if len(scenes) < 6:
             problems.append(f'"tabi" v3.0 requires >= 6 brisk scenes (killing 4-scene/9-line slow scripts), got {len(scenes)}')
         if sum(1 for sc in scenes if str(sc.get("evidence") or "").strip()) < 2:
@@ -2282,10 +2309,8 @@ def tabi_problems(data, extra_caption=""):
         if len(TABI_METRIC_RE.findall(tb_blob)) < 2:
             problems.append('"tabi" v3.0 requires >= 2 concrete engineering/transit/world metrics (e.g. 時速300キロ, 1ミリ, 上空1万メートル, 6000人, 罰金10万円)')
         mid_tb = " ".join(tb_spoken[4:-2])
-        if not any(tm in mid_tb for tm in TABI_TWIST_MARKERS):
-            problems.append('"tabi" v3.0 (@koku_zatugaku / @MKITJP viral law) requires a midpoint second-layer twist (実は / さらに / きっかけは / かつて / もし)')
-        if not any(cm in " ".join(tb_spoken[-2:]) for cm in TABI_CTA_MARKERS):
-            problems.append('"tabi" v3.0 requires a next-trip verification or debate trigger in the final 2 spoken lines (次に乗る時 / 探してみて / あなた / ？)')
+        if not any(tm in mid_tb for tm in (*TABI_TWIST_MARKERS, "しかし", "だが", "ところが", "一方で", "逆に", "理由")):
+            problems.append('"tabi" v3.0 (@koku_zatugaku / @MKITJP viral law) requires a midpoint second-layer twist or mechanism deepen')
 
     # 5. Render-stage 0.0s moving 4K B-roll + >=15 rapid cuts + >=45% moving video share
     if data.get("stage") == "render":
@@ -2402,9 +2427,6 @@ def jintai_problems(data, extra_caption=""):
         j_blob = " ".join(j_spoken)
         if len(JINTAI_METRIC_RE.findall(j_blob)) < 2:
             problems.append('"jintai" v3.0 requires >= 2 concrete physiological numbers/ratios (e.g. 女性20% vs 男性5%, 5人に1人, 3分, 27kg, 70%)')
-        j_tail = " ".join(j_spoken[-2:])
-        if not any(sm in j_tail for sm in JINTAI_SHARE_CHECK_MARKERS):
-            problems.append('"jintai" v3.0 requires an interactive self-check or partner-share trigger in the final 2 spoken lines (あなた / 身近に / パートナー / チェック / 試して / ？)')
         for q_i, q_raw in enumerate(data.get("searches") or [], 1):
             qs = str(q_raw).strip()
             if KAGAKU_WHITE_CHART_RE.search(qs):
@@ -2430,10 +2452,15 @@ def jintai_problems(data, extra_caption=""):
                 problems.append(f'{where}: "jintai" bans unverified miracle-cure claim {claim!r} (keep grounded physiological science)')
 
     title_str = (data.get("title") or "") + " " + l0_text
-    if re.search(r"[2-9２-９]選|ランキング", title_str):
+    if re.search(r"[2-9２-９]選|ランキング|ワースト|TOP", title_str, re.I):
         body_blob = " ".join(txt for where, txt in text_chunks if where not in ("title", "caption"))
-        if "第1位" not in body_blob and "第１位" not in body_blob:
-            problems.append('"jintai" list videos (…選 / ランキング) must use countdown order (第4位/第3位 → 第1位) instead of flat 1つ目..4つ目')
+        has_cd = ("第1位" in body_blob or "第１位" in body_blob)
+        has_fwd = any(x in body_blob for x in ("1つ目", "１つ目", "一つ目", "①")) and any(x in body_blob for x in ("2つ目", "２つ目", "二つ目", "②"))
+        must_cd = (not v3_jintai) or bool(re.search(r"ランキング|ワースト|TOP", title_str, re.I))
+        if must_cd and not has_cd:
+            problems.append('"jintai" ranking videos must use countdown order (第4位/第3位 → 第1位)')
+        elif not (has_cd or has_fwd):
+            problems.append('"jintai" list videos (…選) must use structured progression (第3位→第1位 or 1つ目→3つ目)')
 
     # 4. Ban funeral Satie piano BGM & catch broken "url:...mp4" searches
     searches = data.get("searches") or []
@@ -2956,8 +2983,8 @@ def kotoba_problems(data, extra_caption=""):
                     for pe_o in OTONA_PREACHY_ENDINGS:
                         if pe_o in t_val:
                             problems.append(f'scene {s_i}, line {l_i}: "otona" v3.0 bans bland greeting-card essay cliché {pe_o!r}')
-            if ot_spoken and not any(hm in ot_spoken[0] for hm in OTONA_HOOK_SHOCK_MARKERS):
-                problems.append('scene 1, line 1: "otona" v3.0 hook must open with a sharp boundary-paradox, warning, or 10-year life-fork trigger (実は / 〜ではなく / 危険 / 特徴 / 距離 / 10年後 / 壊れ)')
+            if ot_spoken and not (NATURAL_VIRAL_HOOK_RE.search(ot_spoken[0]) or any(hm in ot_spoken[0] for hm in OTONA_HOOK_SHOCK_MARKERS)):
+                problems.append('scene 1, line 1: "otona" v3.0 hook must open directly with a concrete boundary-paradox, life-fork contrast, quote, or age-50+ insight (no bland greeting preamble)')
             if len(ot_spoken) < 16:
                 problems.append(f'"otona" v3.0 requires >= 16 brisk spoken lines, got {len(ot_spoken)}')
             tot_otc = len("".join(ot_spoken))
@@ -2968,11 +2995,13 @@ def kotoba_problems(data, extra_caption=""):
                     f'(got {tot_otc} chars, {tot_otm} moras)'
                 )
             ot_blob = " ".join(ot_spoken)
-            has_struct = any(tok in ot_blob for tok in ("第1位", "1つ目", "一つ目", "①", "1番目")) or len(re.findall(r"「[^」]{2,26}」", ot_blob)) >= 3
+            has_struct = (
+                any(tok in ot_blob for tok in ("第1位", "1つ目", "一つ目", "①", "1番目"))
+                or len(re.findall(r"「[^」]{2,26}」", ot_blob)) >= 2
+                or sum(1 for tok in ("一方で", "逆に", "しかし", "だが", "10年後", "違い") if tok in ot_blob) >= 2
+            )
             if not has_struct:
-                problems.append('"otona" v3.0 (@tosi_hitomote / @de.lyogolyogo1 / @shinrinomado law) requires structured points (第3位→第1位 / 1つ目..3つ目) or >= 3 symmetric triad quotes 「…」')
-            if not any(qm in " ".join(ot_spoken[-2:]) for qm in ("？", "?", "あなた", "周り", "いませんか", "ありませんか", "どう思")):
-                problems.append('"otona" v3.0 requires a 50+ self-reflection comment question in the final 2 spoken lines')
+                problems.append('"otona" v3.0 requires structured points (1つ目..3つ目), >= 2 concrete quotes 「…」, or a clear life-fork contrast arc (一方で / 逆に / 10年後)')
             if extra_caption and not any(qm in extra_caption for qm in ("？", "?", "コメント", "教えて", "あなた")):
                 problems.append('caption: "otona" v3.0 caption.txt must end with an interactive reflection question')
         if data.get("stage") == "render":
@@ -3112,10 +3141,18 @@ def script_craft_problems(data, name=""):
                 return suf
         return ""
 
+    def _content_tokens(t_raw: str) -> set[str]:
+        toks = set(re.findall(r"\d+(?:[.,]\d+)?[一-龥ァ-ヶーa-zA-Z%％]+|[一-龥]{2,}|[ァ-ヶー]{2,}", t_raw))
+        return {t for t in toks if t not in SCRIPT_STOP_TOKENS}
+
+    line_tokens: list[tuple[str, str, set[str]]] = []
+    prev_narrator_excl = False
+
     for si, sc in enumerate(scenes, 1):
         for li, ln in enumerate(sc.get("lines") or [], 1):
             txt = (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
             say = "" if isinstance(ln, str) else str(ln.get("say") or "").strip()
+            is_yel_ln = isinstance(ln, dict) and bool(ln.get("yellow") or ln.get("strong"))
             loc = f"scene {si}, line {li}"
             all_texts.append(txt)
             if si >= 2:
@@ -3142,8 +3179,69 @@ def script_craft_problems(data, name=""):
                 problems.append(f"{loc}: breathless run-on sentence has {txt.count('、')} commas '、' (max 3 per line; split into 2 crisp lines)")
             if len(txt) < 5 and "「" not in txt and st not in ("2ch", "bbs"):
                 problems.append(f"{loc}: choppy <5-char fragment {txt!r} (write a complete natural Japanese beat)")
-            # 4. Consecutive identical ending tracker
+            # 4. Anti-bait / empty teaser / voiceover engagement-begging guard
+            for bp in SCRIPT_BAIT_BANNED:
+                if bp in txt:
+                    problems.append(
+                        f"{loc}: banned empty teaser/engagement-bait phrase {bp!r} in voiceover "
+                        "(deliver concrete facts immediately; put comment/save prompts in caption.txt)"
+                    )
+            # 5. Anti-hollow-exclamation guard
+            for he in SCRIPT_HOLLOW_EXCLAMATIONS:
+                if he in txt:
+                    problems.append(
+                        f"{loc}: banned hollow exclamation cliché {he!r} "
+                        "(replace empty hype reactions with concrete numbers, sensory details, or actions)"
+                    )
+            is_narrator_excl = ("！" in txt or "!" in txt) and "「" not in txt and "『" not in txt and not is_yel_ln
+            if st not in ("2ch", "bbs", "yasei"):
+                if prev_narrator_excl and is_narrator_excl:
+                    problems.append(f"{loc}: consecutive narrator exclamation lines ('！') sound artificial; keep narration composed")
+                prev_narrator_excl = is_narrator_excl
+            # 6. Semantic content tokens & ending tracker
+            ctoks = _content_tokens(txt)
+            if line_tokens and re.match(r"^(?:つまり|要するに|言い換えると|すなわち)", txt):
+                prev_loc, _, prev_toks = line_tokens[-1]
+                shared_adj = ctoks & prev_toks
+                if len(shared_adj) >= 2 and len(ctoks - prev_toks) <= 1:
+                    problems.append(
+                        f"{loc}: redundant paraphrase restatement of {prev_loc} ({sorted(shared_adj)}) — cut filler 'つまり/要するに' repetition"
+                    )
+            line_tokens.append((loc, txt, ctoks))
             endings.append((loc, _ending_token(txt)))
+
+    # Semantic repetition across non-identical lines (catching hook-to-ending summary padding & repeated points)
+    for idx_a in range(len(line_tokens)):
+        loc_a, txt_a, tok_a = line_tokens[idx_a]
+        if len(tok_a) < 3:
+            continue
+        for idx_b in range(idx_a + 1, len(line_tokens)):
+            loc_b, txt_b, tok_b = line_tokens[idx_b]
+            if len(tok_b) < 3 or txt_a == txt_b:
+                continue
+            shared = tok_a & tok_b
+            union = tok_a | tok_b
+            if len(shared) >= 4 or (len(shared) >= 3 and len(shared) / len(union) >= 0.55):
+                problems.append(
+                    f"{loc_b}: semantic repetition of {loc_a} (repeats core idea {sorted(shared)}; "
+                    "advance a new fact or angle instead of restating an earlier sentence)"
+                )
+                break
+
+    # Ration overused AI filler/hype words across the whole script
+    joined_all = " ".join(all_texts)
+    jitsu_cnt = joined_all.count("実は")
+    if jitsu_cnt > 2:
+        problems.append(f'overused AI filler "実は" ({jitsu_cnt} times in one script; max 2 — vary transitions naturally)')
+    nanto_cnt = joined_all.count("なんと")
+    if nanto_cnt > 1:
+        problems.append(f'overused hype adverb "なんと" ({nanto_cnt} times in one script; max 1 — let raw numbers speak)')
+    hype_hits = SCRIPT_HYPE_MODIFIERS_RE.findall(joined_all)
+    if len(hype_hits) > 2:
+        problems.append(
+            f"overused sensational hype modifiers {hype_hits} ({len(hype_hits)} times; max 2 per script — "
+            "show concrete facts instead of screaming adjectives)"
+        )
 
     streak = 0
     prev_suf = ""
