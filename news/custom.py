@@ -529,6 +529,7 @@ def validate(data, name=None):
         problems += kotoba_problems(data)
         problems += ai_fleet_problems(data)
         problems += ai_prose_problems(data, name)
+        problems += script_craft_problems(data, name)
     return problems
 
 
@@ -611,6 +612,53 @@ KAGAKU_COSMIC_SCIENCE_ANCHORS = (
     "NASA", "JAXA", "太陽系", "地球", "惑星", "ブラックホール", "銀河", "宇宙",
     "月", "太陽", "深海", "永久凍土", "実験", "観測", "光年", "真空", "重力", "プルトニウム",
 )
+KAGAKU_HOOK_TRIGGERS = ("もし", "謎", "異常", "実は", "なぜ", "秒", "音", "実験", "禁断", "消え", "衝突", "爆発", "覆", "不思議", "恐怖")
+KAGAKU_METRIC_RE = re.compile(
+    r"\d+(?:[.,]\d+)?\s*(?:万|億|兆)?\s*(?:秒|分|時間|日|年|キロ|km|メートル|m|センチ|cm|ミリ|mm|度|℃|倍|%|％|トン|気圧|hPa|光年|オクターブ|Hz|kHz|ヘルツ|dB|デシベル|分の1|選)"
+)
+K1_NHK_READINGS = {
+    "御前会議": ("ごぜんかいぎ",),
+    "聖断": ("せいだん",),
+    "玉音放送": ("ぎょくおんほうそう",),
+    "侍従": ("じじゅう",),
+    "行幸": ("ぎょうこう", "みゆき"),
+    "崩御": ("ほうぎょ",),
+    "詔書": ("しょうしょ",),
+    "側室": ("そくしつ",),
+    "皇太后": ("こうたいごう",),
+    "東條英機": ("とうじょうひでき",),
+    "近衛文麿": ("このえふみまろ",),
+    "幣原喜重郎": ("しではらきじゅうろう",),
+    "皇子": ("こうし", "みこ"),
+    "占守島": ("しゅむしゅとう",),
+    "大本営": ("だいほんえい",),
+    "枢密院": ("すうみついん",),
+}
+K1_EULOGY_ENDINGS = ("墓前に眠っています", "安らかに眠っています", "冥福を祈り", "墓所に眠っています")
+NHK_PHONETIC_SANDHI_RULES: tuple[tuple[re.Pattern[str], str, str], ...] = (
+    (re.compile(r"皇子"), "おうじ", "こうし"),
+    (re.compile(r"[1-9１-９]月1日"), "がついちにち", "がつついたち"),
+    (re.compile(r"(?<![035-9０３５-９])4日"), "よんにち", "よっか"),
+    (re.compile(r"(?<![0-9０-９])8日"), "はちにち", "ようか"),
+    (re.compile(r"(?<![0-9０-９])20日"), "にじゅうにち", "はつか"),
+    (re.compile(r"(?<![0-9０-９])300"), "さんひゃく", "さんびゃく"),
+    (re.compile(r"(?<![0-9０-９])600"), "ろくひゃく", "ろっぴゃく"),
+    (re.compile(r"(?<![0-9０-９])800"), "はちひゃく", "はっぴゃく"),
+    (re.compile(r"(?<![0-9０-９])3000"), "さんせん", "さんぜん"),
+    (re.compile(r"(?<![0-9０-９])8000"), "はちせん", "はっせん"),
+    (re.compile(r"(?<![0-9０-９])1兆"), "いちちょう", "いっちょう"),
+    (re.compile(r"(?<![0-9０-９])8兆"), "はちちょう", "はっちょう"),
+    (re.compile(r"(?<![0-9０-９])1本"), "いちほん", "いっぽん"),
+    (re.compile(r"(?<![0-9０-９])3本"), "さんほん", "さんぼん"),
+    (re.compile(r"(?<![0-9０-９])6本"), "ろくほん", "ろっぽん"),
+    (re.compile(r"(?<![0-9０-９])8本"), "はちほん", "はっぽん"),
+    (re.compile(r"(?<![0-9０-９])1杯"), "いちはい", "いっぱい"),
+    (re.compile(r"(?<![0-9０-９])3杯"), "さんはい", "さんばい"),
+    (re.compile(r"(?<![0-9０-９])3分"), "さんふん", "さんぷん"),
+    (re.compile(r"(?<![0-9０-９])4分"), "よんふん", "よんぷん"),
+    (re.compile(r"(?<![0-9０-９])6分"), "ろくふん", "ろっぷん"),
+    (re.compile(r"(?<![0-9０-９])8分"), "はちふん", "はっぷん"),
+)
 _KAGAKU_SMALL_KANA = set("ゃゅょぁぃぅぇぉゎャュョァィゥェォヮ")
 
 
@@ -648,7 +696,7 @@ CHIRI_POETIC_ENDINGS = (
 )
 CHIRI_NARROW_ENCLAVE_BANNED = ("北山村の飛び地", "田んぼの三県境", "たった3歩で3つの県")
 CHIRI_HOOK_SHOCK_RE = re.compile(r"\d|なぜ|実は|存在しない|消え|唯一|ひとりぼっち|接して|不思議|謎")
-CHIRI_METRIC_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:キロ|km|メートル|m|ミリ|センチ|県|都道府県|国|人|万人|時間|分|秒|倍|%|％|合目|年|本|島)")
+CHIRI_METRIC_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:万|億)?\s*(?:キロ|km|メートル|m|ミリ|センチ|県|都道府県|国|人|時間|分|秒|倍|%|％|合目|年|本|島)")
 CHIRI_HOMETOWN_CTA = ("あなたの県", "あなたの地元", "住んでいる", "お住まい", "どちら", "何県", "コメント", "教えて", "？", "?")
 SHOWA_SEALS = {"昭和レトロ", "昭和の常識", "昭和の学校", "バブル時代"}
 SHOWA_WWII_OVERLAP = (
@@ -732,7 +780,7 @@ TABI_PREACHY_ENDINGS = ("ぜひ訪れてみてください", "素敵な旅を楽
 TABI_OKANE_OVERLAP = ("運転免許証", "ガソリンスタンド", "サイドブレーキ", "車検の見積もり", "軽自動車の燃費")
 TABI_CHIRI_OVERLAP = ("都道府県境", "県境クイズ", "飛び地クイズ", "47都道府県")
 TABI_HOOK_SHOCK_RE = re.compile(r"\d|なぜ|実は|消える|爆発|秘密|禁止|許されない|存在|ゼロ|謎|裏側|NG|絶対")
-TABI_METRIC_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:キロ|km|メートル|m|ミリ|mm|センチ|cm|トン|人|万人|秒|分|時間|年|万円|億円|円|ドル|倍|%|％|度|℃|気圧|階)")
+TABI_METRIC_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:万|億)?\s*(?:キロ|km|メートル|m|ミリ|mm|センチ|cm|トン|人|秒|分|時間|年|円|ドル|倍|%|％|度|℃|気圧|階)")
 TABI_TWIST_MARKERS = ("実は", "さらに", "しかも", "きっかけは", "かつて", "もし", "ただし", "なんと", "驚")
 TABI_CTA_MARKERS = ("次に", "探して", "見てみて", "チェック", "確認", "あなた", "？", "?", "教えて")
 JINTAI_SEALS = {"人体の衝撃科学", "脳と睡眠の謎", "体の不思議チェック", "体内ミクロ科学", "睡眠と男女の科学"}
@@ -855,8 +903,8 @@ def kagaku_problems(data):
                 for cliche in KAGAKU_BANNED_CLICHES:
                     if cliche in txt:
                         problems.append(f'scene {s_idx}, line {l_idx}: "kagaku" v2.0 bans overused cliché {cliche!r}')
-                if v3 and isinstance(ln, dict):
-                    raw_say = ln.get("say")
+                if v3:
+                    raw_say = ln.get("say") if isinstance(ln, dict) else None
                     if not isinstance(raw_say, str) or not raw_say.strip() or PURE_SAY_BAD_CHAR_RE.search(raw_say):
                         problems.append(f'scene {s_idx}, line {l_idx}: "kagaku" v3.0 requires an explicit pure-kana "say" (no Kanji/ASCII digits/letters) for exact VOICEVOX pronunciation & >=60s mora count')
                 if v3 and isinstance(ln, dict) and ln.get("say"):
@@ -875,12 +923,18 @@ def kagaku_problems(data):
                     f'"kagaku" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 moras '
                     f'(target 515-585 chars = 65-74s @ 1.25x; got {tot_chars} chars, {tot_moras} moras)'
                 )
+            if spoken_texts and not any(ht in l0_text for ht in KAGAKU_HOOK_TRIGGERS):
+                problems.append('scene 1, line 1: "kagaku" v3.0 hook must open with a physics What-If, unsolved anomaly, or shock trigger (もし / 謎 / 異常 / 実は / 秒 / 音 / 実験)')
+            if len(KAGAKU_METRIC_RE.findall(joined_spoken)) < 3:
+                problems.append('"kagaku" v3.0 requires >= 3 concrete scientific measurements/numbers (e.g. 0.1秒, 400倍, 5000兆トン, 27.3日, 3時間)')
             if spoken_texts and not any(a in joined_spoken for a in (*KAGAKU_JAPAN_ANCHORS, *KAGAKU_COSMIC_SCIENCE_ANCHORS)):
                 problems.append('"kagaku" v3.0 requires concrete scientific/cosmic or Japan grounding (e.g. NASA, 地球, 太陽系, 東京, 実験)')
             tail_two = "".join(spoken_texts[-2:])
             for psa in KAGAKU_PREACHY_PSA_ENDINGS:
                 if psa in tail_two:
                     problems.append(f'scene {len(scenes)}: "kagaku" v3.0 bans mood-killing civil-defense pamphlet ending {psa!r} (end on a physics paradox, survival twist, or debate question)')
+            if spoken_texts and not any(tw in tail_two for tw in ("？", "?", "もし", "実は", "なぜ", "あなた", "偶然", "まだ", "誰も", "自信")):
+                problems.append('"kagaku" v3.0 requires a physics twist, survival trap, or viewer debate trigger in the final 2 spoken lines')
         else:
             if spoken_texts and not any(anchor in joined_spoken for anchor in KAGAKU_JAPAN_ANCHORS):
                 problems.append('"kagaku" v2.0 requires anchoring the cosmic/Earth scenario directly to Japan/Tokyo (e.g. 東京, 日本, 富士山, 新幹線)')
@@ -984,6 +1038,8 @@ def yasei_problems(data):
     if last_lines and not (isinstance(last_lines[-1], dict) and (last_lines[-1].get("yellow") or last_lines[-1].get("strong"))):
         problems.append(f'scene {len(scenes)}, last line: "yasei" must end sharply on a "yellow": true Kansai punchline for TikTok loop replay')
     if v3_yasei:
+        if len(scenes) < 6:
+            problems.append(f'"yasei" v3.0 requires >= 6 brisk wildlife/deep-sea scenes, got {len(scenes)}')
         seal = str(data.get("kicker") or "").strip()
         if seal not in YASEI_SEALS:
             problems.append(f'"yasei" v3.0 requires "kicker" in {sorted(YASEI_SEALS)!r} (got {seal!r})')
@@ -1011,6 +1067,8 @@ def yasei_problems(data):
                 for pr_y in YASEI_PREACHY_ENDINGS:
                     if pr_y in t_val:
                         problems.append(f'scene {s_i}, line {l_i}: "yasei" v3.0 bans preachy nature-pamphlet cliché {pr_y!r}')
+                if any(stiff_y in t_val for stiff_y in ("ございます", "いたします", "存じております")):
+                    problems.append(f'scene {s_i}, line {l_i}: "yasei" v3.0 bans stiff formal honorifics (keep casual variety setup + Kansai yellow tsukkomi)')
                 if not isinstance(ln, dict) or not isinstance(ln.get("say"), str) or not ln["say"].strip() or PURE_SAY_BAD_CHAR_RE.search(ln["say"]):
                     problems.append(f'scene {s_i}, line {l_i}: "yasei" v3.0 requires an explicit pure-kana "say" (no Kanji/ASCII digits/letters) for exact VOICEVOX pronunciation & >=60s mora count')
                 if isinstance(ln, dict) and ln.get("say"):
@@ -1025,6 +1083,8 @@ def yasei_problems(data):
         joined_y = " ".join(spoken_y)
         if len(YASEI_SCALE_RE.findall(joined_y)) < 2:
             problems.append('"yasei" v3.0 requires >= 2 concrete physical scale numbers (e.g. 3000m, 10メートル, 2トン, 80km, 300気圧) to set up Kansai contrasts')
+        if len(spoken_y) < 15:
+            problems.append(f'"yasei" v3.0 requires >= 15 brisk spoken lines, got {len(spoken_y)}')
         tot_c = len("".join(spoken_y))
         tot_m = _count_say_moras("".join(say_y))
         if tot_c < 490 or tot_m < 620:
@@ -1193,6 +1253,15 @@ def ura_problems(data, extra_caption=""):
             )
         if not any(act in ura_blob for act in URA_ACTOR_ANCHORS):
             problems.append('Channel 5 v2.5 requires a concrete money actor/setting (e.g. 社長, 富豪, 店, 銀行, 税務署, カード)')
+        ura_polite = sum(
+            1 for t in ura_spoken
+            if re.sub(r"[。！？!?」』）)\s]+$", "", t).endswith(("ます", "ました", "です", "でした", "ません"))
+        )
+        if ura_spoken and ura_polite / len(ura_spoken) > 0.40:
+            problems.append(
+                f'Channel 5 v2.5 (KUROMEN insider persona) bans polite customer-service narration ({ura_polite}/{len(ura_spoken)} lines end with 〜です/〜ます); '
+                "use cold authoritative 常体 (〜だ / 〜のだ / 〜ている / 〜である)"
+            )
         searches_u = data.get("searches") or []
         music_u = data.get("music")
         if not isinstance(music_u, dict) or not music_u.get("pick"):
@@ -1460,6 +1529,8 @@ def okane_problems(data):
     if spoken_hits < min_spoken:
         problems.append(f'"okane" requires conversational @ensutoking spoken phrasing (at least {min_spoken} lines using 〜んです / 〜なんですよね / 〜ヤバいです / 〜教えてください / 〜確認して)')
     if v3_okane_strict:
+        if len(scenes) < 6:
+            problems.append(f'"okane" v3.0 requires >= 6 rapid @ensutoking scenes, got {len(scenes)}')
         pace_ok = data.get("pace") if isinstance(data.get("pace"), dict) else {}
         spd_ok = float(pace_ok.get("speed", 1.22))
         if not (1.20 <= spd_ok <= 1.28):
@@ -2659,49 +2730,67 @@ def k1_safety_problems(data, extra_text=""):
                     f'recommended 0.04–0.07 / 0.12–0.16, got {lp:g} / {sp:g})'
                 )
             if scenes:
+                if len(scenes) < 6:
+                    problems.append(f'Channel 1 ("magazine" v3.0) requires >= 6 dramatic scenes, got {len(scenes)}')
                 first_lines = scenes[0].get("lines") or []
                 if not (first_lines and isinstance(first_lines[0], dict) and first_lines[0].get("quote")):
                     problems.append('scene 1, line 1: Channel 1 ("magazine") requires "quote": true on the 0.0s opening hook line')
+                elif len(str(first_lines[0].get("text") or "").strip()) > 48:
+                    problems.append(f'scene 1, line 1: Channel 1 0.0s hook quote must be <= 48 chars (got {len(str(first_lines[0].get("text") or "").strip())})')
                 quote_total = sum(
                     1 for sc in scenes for ln in (sc.get("lines") or [])
                     if isinstance(ln, dict) and ln.get("quote")
                 )
-                if len(scenes) >= 4 and quote_total < 2:
+                if quote_total < 2:
                     problems.append(
                         'Channel 1 ("magazine") requires >= 2 "quote": true lines across the script '
                         '(1 opening 0.0s hook quote + >= 1 mid-video climax quote to break visual monotony)'
                     )
-                all_spoken = [
-                    (si, li, (ln if isinstance(ln, str) else (ln.get("text") or "")).strip())
-                    for si, sc in enumerate(scenes, 1)
-                    for li, ln in enumerate(sc.get("lines") or [], 1)
-                ]
+                all_spoken = []
+                k1_says = []
+                for si, sc in enumerate(scenes, 1):
+                    for li, ln in enumerate(sc.get("lines") or [], 1):
+                        t_k1 = (ln if isinstance(ln, str) else (ln.get("text") or "")).strip()
+                        s_k1 = "" if isinstance(ln, str) else str(ln.get("say") or "")
+                        all_spoken.append((si, li, t_k1))
+                        k1_says.append(s_k1)
+                        if not isinstance(ln, dict) or not s_k1.strip() or PURE_SAY_BAD_CHAR_RE.search(s_k1):
+                            problems.append(f'scene {si}, line {li}: Channel 1 v3.0 requires an explicit pure-kana "say" (no Kanji/ASCII digits/letters) for NHK-grade Imperial pronunciation & >=60s mora lock')
+                        for term_k1, valid_k1 in K1_NHK_READINGS.items():
+                            if term_k1 in t_k1 and s_k1 and not any(vk in s_k1 for vk in valid_k1):
+                                problems.append(f'scene {si}, line {li}: Channel 1 requires NHK Imperial reading {" / ".join(valid_k1)!r} in "say" for {term_k1!r}')
+                if len(all_spoken) < 15:
+                    problems.append(f'Channel 1 ("magazine" v3.0) requires >= 15 crisp spoken lines, got {len(all_spoken)}')
                 total_k1_chars = sum(len(t) for _, _, t in all_spoken)
-                if len(scenes) >= 5 and total_k1_chars < 490:
+                total_k1_moras = _count_say_moras("".join(k1_says))
+                if total_k1_chars < 490 or total_k1_moras < 620:
                     problems.append(
-                        f'Channel 1 ("magazine" >= 1-min Creator Rewards spec) requires >= 490 spoken chars '
-                        f'(515–585 chars = ~65–75s at 1.25x speed; got {total_k1_chars} chars which risks falling under 60s)'
+                        f'Channel 1 ("magazine" >= 1-min Creator Rewards spec) requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
+                        f'(got {total_k1_chars} chars, {total_k1_moras} moras)'
                     )
                 for si, li, ltxt in all_spoken:
-                    if len(ltxt) > 54:
+                    if len(ltxt) > 52:
                         problems.append(
-                            f'scene {si}, line {li}: Channel 1 viral pacing requires short punchy lines <= 54 chars '
+                            f'scene {si}, line {li}: Channel 1 viral pacing requires short punchy lines <= 52 chars '
                             f'(15–38 chars ideal, got {len(ltxt)} chars)'
                         )
-                if len(all_spoken) >= 6:
-                    mashita_cnt = sum(1 for _, _, t in all_spoken if t.endswith(("ました。", "でした。", "ます。", "です。")))
-                    if mashita_cnt / len(all_spoken) > 0.78:
-                        problems.append(
-                            f'Channel 1 bans monotonous textbook report endings ({mashita_cnt}/{len(all_spoken)} lines end in 〜ました/でした); '
-                            'mix direct 「dialogue！」, documentary 〜た。/〜である。/体言止め, or curiosity questions 〜のか？'
-                        )
-                    is_listicle = "選" in (data.get("title") or "")
-                    spoken_dialogue_cnt = sum(1 for _, _, t in all_spoken if ("「" in t or "『" in t))
-                    if not is_listicle and spoken_dialogue_cnt < 3:
-                        problems.append(
-                            f'Channel 1 narrative drama requires >= 3 lines with direct 「dialogue」 exchanges across the script '
-                            f'(got {spoken_dialogue_cnt}; dramatize real spoken clashes instead of textbook summaries)'
-                        )
+                mashita_cnt = sum(1 for _, _, t in all_spoken if t.endswith(("ました。", "でした。", "ます。", "です。")))
+                if all_spoken and mashita_cnt / len(all_spoken) > 0.70:
+                    problems.append(
+                        f'Channel 1 bans monotonous textbook report endings ({mashita_cnt}/{len(all_spoken)} lines end in 〜ました/でした > 70%); '
+                        'mix direct 「dialogue！」, documentary 〜た。/〜である。/体言止め, or curiosity questions 〜のか？'
+                    )
+                if all_spoken and "葬" not in str(data.get("title") or ""):
+                    for eu_bad in K1_EULOGY_ENDINGS:
+                        if eu_bad in all_spoken[-1][2]:
+                            problems.append(f'final line: Channel 1 ピーク切り law bans dragging into cemetery eulogy {eu_bad!r} (cut sharply at the historical climax)')
+                is_listicle = "選" in (data.get("title") or "")
+                spoken_dialogue_cnt = sum(1 for _, _, t in all_spoken if ("「" in t or "『" in t))
+                if not is_listicle and spoken_dialogue_cnt < 3:
+                    problems.append(
+                        f'Channel 1 narrative drama requires >= 3 lines with direct 「dialogue」 exchanges across the script '
+                        f'(got {spoken_dialogue_cnt}; dramatize real spoken clashes instead of textbook summaries)'
+                    )
                 if data.get("stage") == "render":
                     all_picks = [p for sc in scenes for p in picks_of(sc)]
                     if len(all_picks) < 15:
@@ -2991,6 +3080,132 @@ def ai_prose_problems(data, name=""):
             for bad in AI_TRANSLATIONESE_BANNED:
                 if bad in txt:
                     problems.append(f'scene {si}, line {li}: contains banned AI-smelling translationese/cliché {bad!r} (rewrite in natural Japanese broadcast prose)')
+    return problems
+
+
+def script_craft_problems(data, name=""):
+    """Universal v3.0 Japanese Broadcast Script Craft Gates across ALL 14 channels (`date >= 2026-12-28`, `!trial`):
+    1. NHK counter sandhi & Imperial phonetic accuracy (`皇子→こうし`, `300→さんびゃく`, `8月1日→ついたち`, `3分→さんぷん`, etc.).
+    2. Zero copy-paste / duplicate-line padding (`コピペ水増し禁止`).
+    3. Anti-robotic cadence (`>= 5` identical consecutive sentence endings `ます/です/ました/でした/だった` banned).
+    4. Breathability guard (`>= 4` commas `、` in one line or `< 5`-char stub fragments banned).
+    5. Complete listicle & monotonic countdown integrity (`TOP5 / 5選 / 4選 / 3選` must deliver all `1..N` items without skipping ranks).
+    """
+    d_str = data.get("date") if isinstance(data.get("date"), str) else (name[:10] if isinstance(name, str) else "")
+    if not (len(d_str) >= 10 and d_str[:10] >= "2026-12-28" and not data.get("trial")):
+        return []
+    st = str(data.get("style") or "")
+    scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
+    if not scenes:
+        return []
+
+    problems: list[str] = []
+    seen_norm: dict[str, str] = {}
+    endings: list[tuple[str, str]] = []
+    all_texts: list[str] = []
+    body_after_sc1: list[str] = []
+
+    def _ending_token(t_raw: str) -> str:
+        t2 = re.sub(r"[。！？!?」』）)\s]+$", "", t_raw)
+        for suf in ("ました", "でした", "ません", "ます", "です", "だった", "ていた", "である"):
+            if t2.endswith(suf):
+                return suf
+        return ""
+
+    for si, sc in enumerate(scenes, 1):
+        for li, ln in enumerate(sc.get("lines") or [], 1):
+            txt = (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
+            say = "" if isinstance(ln, str) else str(ln.get("say") or "").strip()
+            loc = f"scene {si}, line {li}"
+            all_texts.append(txt)
+            if si >= 2:
+                body_after_sc1.append(txt)
+            if not txt:
+                continue
+            # 1. NHK counter sandhi & phonetic traps
+            if say:
+                for pat, bad_kana, good_kana in NHK_PHONETIC_SANDHI_RULES:
+                    if pat.search(txt) and bad_kana in say:
+                        problems.append(
+                            f'{loc}: "say" mispronounces {pat.pattern!r} as {bad_kana!r} '
+                            f"(NHK Japanese counter sandhi requires {good_kana!r})"
+                        )
+            # 2. Zero duplicate-line padding
+            norm = re.sub(r"[\s、，。．！？!?「」『』（）()…・]", "", txt)
+            if len(norm) >= 6:
+                if norm in seen_norm:
+                    problems.append(f"{loc}: duplicate spoken line repeats {seen_norm[norm]} (copy-paste length padding is strictly banned)")
+                else:
+                    seen_norm[norm] = loc
+            # 3. Breathability & stub guard
+            if txt.count("、") >= 4:
+                problems.append(f"{loc}: breathless run-on sentence has {txt.count('、')} commas '、' (max 3 per line; split into 2 crisp lines)")
+            if len(txt) < 5 and "「" not in txt and st not in ("2ch", "bbs"):
+                problems.append(f"{loc}: choppy <5-char fragment {txt!r} (write a complete natural Japanese beat)")
+            # 4. Consecutive identical ending tracker
+            endings.append((loc, _ending_token(txt)))
+
+    streak = 0
+    prev_suf = ""
+    for loc, suf in endings:
+        if suf and suf == prev_suf:
+            streak += 1
+            if streak >= 5:
+                problems.append(
+                    f'{loc}: robotic cadence — {streak} consecutive spoken lines end with "〜{suf}" '
+                    "(max 4 in a row; vary Japanese sentence endings with 〜のです / 〜た / 体言止め / 「…」 / 〜か？)"
+                )
+                break
+        else:
+            prev_suf = suf
+            streak = 1 if suf else 0
+
+    # 5. Listicle completeness & monotonic countdown order (`TOP5`, `5選`, `4選`, `3選`)
+    l0 = all_texts[0] if all_texts else ""
+    header_blob = " ".join([str(data.get("title") or ""), str(data.get("masthead") or ""), l0])
+    m_list = re.search(r"(?:TOP|ワースト)\s*([3-7３-７])|([3-7３-７])選", header_blob, re.I)
+    if m_list:
+        n_raw = (m_list.group(1) or m_list.group(2)).translate(str.maketrans("３４５６７", "34567"))
+        n_items = int(n_raw)
+        full_blob = " ".join(
+            [
+                *all_texts,
+                *(str(sc.get(k) or "") for sc in scenes for k in ("label", "value", "headline")),
+            ]
+        )
+        kanji_map = {1: "一", 2: "二", 3: "三", 4: "四", 5: "五", 6: "六", 7: "七"}
+        circ_map = {1: "①", 2: "②", 3: "③", 4: "④", 5: "⑤", 6: "⑥", 7: "⑦"}
+        fw_map = {1: "１", 2: "２", 3: "３", 4: "４", 5: "５", 6: "６", 7: "７"}
+        missing_items = []
+        for k in range(1, n_items + 1):
+            tokens = (
+                f"第{k}位", f"第{fw_map[k]}位", f"{k}位", f"{fw_map[k]}位",
+                f"{k}つ目", f"{fw_map[k]}つ目", f"{kanji_map[k]}つ目",
+                f"第{k}の", f"{k}番目", circ_map[k],
+            )
+            if not any(tok in full_blob for tok in tokens):
+                missing_items.append(k)
+        if missing_items:
+            problems.append(
+                f"listicle declares {n_items} items ({m_list.group(0)!r}) but skips item(s) {missing_items} "
+                f"(every item 1..{n_items} must be explicitly delivered)"
+            )
+        # If the script uses countdown ranks 第N位..第1位, enforce descending order in scenes[1:] so #1 is saved for the climax
+        rank_body = " ".join(body_after_sc1)
+        rank_positions: list[tuple[int, int]] = []
+        for k in range(n_items, 0, -1):
+            m_pos = re.search(rf"第[{k}{fw_map[k]}]位", rank_body)
+            if m_pos:
+                rank_positions.append((k, m_pos.start()))
+        if len(rank_positions) >= 3:
+            for (k_hi, p_hi), (k_lo, p_lo) in zip(rank_positions, rank_positions[1:]):
+                if p_hi > p_lo:
+                    problems.append(
+                        f"countdown order broken: 第{k_lo}位 appears before 第{k_hi}位 "
+                        "(save 第1位 for the climax in strict countdown order)"
+                    )
+                    break
+
     return problems
 
 
