@@ -702,6 +702,12 @@ def caption_chunks(line):
             "\n".join(split_balanced_rows(ch, max_rows=2, max_chars_one=14, target_max_chars=14, strip_comma_at_break=False))
             for ch in split_koshitsu_sub_chunks(line, max_chars=22)
         ]
+    if getattr(style, "kotoba", False):
+        from .jp_wrap import split_balanced_rows
+        return ["\n".join(split_balanced_rows(line, max_rows=3, max_chars_one=12, target_max_chars=11, strip_comma_at_break=False))]
+    if getattr(style, "otona", False) or getattr(style, "chiri", False):
+        from .jp_wrap import split_balanced_rows
+        return ["\n".join(split_balanced_rows(line, max_rows=3, max_chars_one=14, target_max_chars=14, strip_comma_at_break=False))]
     if is_clean_2tier_style() or style.yasei:
         return _kagaku_caption_chunks(line)
     cap_size = MAG_CAPTION_SIZE if style.layout == "magazine" else CAPTION_SIZE

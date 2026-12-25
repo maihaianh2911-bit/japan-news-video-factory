@@ -632,6 +632,24 @@ EDO_V3_FROM = "2026-12-28"
 SHOKU_V3_FROM = "2026-12-28"
 JINJA_V3_FROM = "2026-12-28"
 TABI_V3_FROM = "2026-12-28"
+OTONA_V3_FROM = "2026-12-28"
+CHIRI_V3_FROM = "2026-12-28"
+OTONA_HOOK_SHOCK_MARKERS = (
+    "実は", "ではなく", "危険", "特徴", "理由", "違い", "距離", "後悔",
+    "共通点", "10年後", "壊れ", "離れ", "手放", "限界", "サイン", "冷たい",
+)
+OTONA_PREACHY_ENDINGS = (
+    "心地よいご縁だけが残っていきます", "穏やかな毎日を送りましょう", "大切に育てていきたいものです",
+    "いかがでしたか", "いかがでしょうか",
+)
+CHIRI_POETIC_ENDINGS = (
+    "刻まれているのです", "証なのかもしれません", "誇り高く守り続けて",
+    "静かに伝えているのです", "いかがでしたか", "いかがでしょうか",
+)
+CHIRI_NARROW_ENCLAVE_BANNED = ("北山村の飛び地", "田んぼの三県境", "たった3歩で3つの県")
+CHIRI_HOOK_SHOCK_RE = re.compile(r"\d|なぜ|実は|存在しない|消え|唯一|ひとりぼっち|接して|不思議|謎")
+CHIRI_METRIC_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:キロ|km|メートル|m|ミリ|センチ|県|都道府県|国|人|万人|時間|分|秒|倍|%|％|合目|年|本|島)")
+CHIRI_HOMETOWN_CTA = ("あなたの県", "あなたの地元", "住んでいる", "お住まい", "どちら", "何県", "コメント", "教えて", "？", "?")
 SHOWA_SEALS = {"昭和レトロ", "昭和の常識", "昭和の学校", "バブル時代"}
 SHOWA_WWII_OVERLAP = (
     "戦艦大和", "特攻隊", "神風特攻", "原爆投下", "ミッドウェー海戦", "太平洋戦争",
@@ -1793,7 +1811,7 @@ def shoku_problems(data, extra_caption=""):
     return problems
 
 
-def chiri_problems(data):
+def chiri_problems(data, extra_caption=""):
     """Channel 14 ('style': 'chiri') high-impact 0.0s map hook, polygon integrity & anti-22s pacing gates (from 16/12/2026)."""
     if data.get("style") != "chiri":
         return []
@@ -1805,14 +1823,73 @@ def chiri_problems(data):
     if not masthead or len(masthead.replace("\n", "")) > 32:
         problems.append('"chiri" requires a crisp 2-row "masthead" (1–32 non-newline characters) for the 76px top TV headline')
     first_lines = scenes[0].get("lines") or []
+    l0_text = ""
     if first_lines:
         l0 = first_lines[0]
-        l0_text = l0 if isinstance(l0, str) else (l0.get("text") or "")
+        l0_text = (l0 if isinstance(l0, str) else (l0.get("text") or "")).strip()
         for filler in CHIRI_FILLER_HOOKS:
             if filler in l0_text:
                 problems.append(f'scene 1, line 1: "chiri" bans slow filler hook {filler!r} (hit the number/paradox in the first 2.5s)')
     if len(scenes) < 7:
         problems.append(f'"chiri" requires at least 7 rapid scenes (~5–8s/scene) to prevent 22s drop-off, got {len(scenes)}')
+
+    v3_chiri = isinstance(data.get("date"), str) and data["date"] >= CHIRI_V3_FROM and not data.get("trial")
+    if v3_chiri:
+        if len(l0_text) > 46:
+            problems.append(f'scene 1, line 1: "chiri" v3.0 hook must be <= 46 chars (got {len(l0_text)})')
+        if l0_text and not CHIRI_HOOK_SHOCK_RE.search(l0_text):
+            problems.append('scene 1, line 1: "chiri" v3.0 hook must open with a hard geographic number or paradox (数字 / なぜ / 実は / 存在しない / ひとりぼっち)')
+        pace_ch = data.get("pace") if isinstance(data.get("pace"), dict) else {}
+        spd_ch = float(pace_ch.get("speed", 1.18))
+        if not (1.18 <= spd_ch <= 1.28):
+            problems.append(f'"chiri" v3.0 requires brisk VOICEVOX pace.speed in 1.18..1.28 (got {spd_ch:g})')
+        searches_ch = data.get("searches") or []
+        music_ch = data.get("music")
+        if isinstance(music_ch, dict) and isinstance(music_ch.get("pick"), str):
+            m_ch = PICK.match(music_ch["pick"])
+            if m_ch and int(m_ch[1]) <= len(searches_ch):
+                mq_ch = str(searches_ch[int(m_ch[1]) - 1]).lower()
+                if "bach-prelude" in mq_ch or "satie-" in mq_ch or "fluffing-a-duck" in mq_ch:
+                    problems.append('"chiri" v3.0 bans sleepy classical Bach/Satie or comedic BGM on high-impact map videos (use chiri-pulse-discovery.mp3 or kagaku-scifi-tension.mp3)')
+        ch_spoken: list[str] = []
+        ch_says: list[str] = []
+        for s_i, sc in enumerate(scenes, 1):
+            ms_v3 = sc.get("map")
+            if isinstance(ms_v3, dict) and "cross_section" in ms_v3:
+                cs = ms_v3["cross_section"]
+                if not isinstance(cs, dict) or not isinstance(cs.get("points"), list) or len(cs["points"]) < 2:
+                    problems.append(f'scene {s_i}: map "cross_section" requires a dict with >= 2 [x, elevation_m] points')
+            for l_i, ln in enumerate(sc.get("lines") or [], 1):
+                t_val = (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
+                s_val = t_val if isinstance(ln, str) else str(ln.get("say") or t_val)
+                ch_spoken.append(t_val)
+                ch_says.append(s_val)
+                if not isinstance(ln, dict) or not isinstance(ln.get("say"), str) or not ln["say"].strip() or PURE_SAY_BAD_CHAR_RE.search(ln["say"]):
+                    problems.append(f'scene {s_i}, line {l_i}: "chiri" v3.0 requires an explicit pure-kana "say" (no Kanji/ASCII digits/letters) for exact VOICEVOX pronunciation & >=60s mora count')
+                if len(t_val) > 46:
+                    problems.append(f'scene {s_i}, line {l_i}: "chiri" v3.0 requires punchy lines <= 46 chars so subtitles stay >= 52px (got {len(t_val)})')
+                for pe in CHIRI_POETIC_ENDINGS:
+                    if pe in t_val:
+                        problems.append(f'scene {s_i}, line {l_i}: "chiri" v3.0 bans AI lyrical/essay cliché {pe!r}')
+        ch_blob = " ".join([str(data.get("title") or ""), *ch_spoken])
+        for enc_bad in CHIRI_NARROW_ENCLAVE_BANNED:
+            if enc_bad in ch_blob:
+                problems.append(f'"chiri" v3.0 bans narrow already-covered micro-enclave topic {enc_bad!r} (focus on 47都道府県 / 海峡・空港パラドックス / 広域県境)')
+        if len(ch_spoken) < 15:
+            problems.append(f'"chiri" v3.0 requires >= 15 brisk spoken lines, got {len(ch_spoken)}')
+        tot_chc = len("".join(ch_spoken))
+        tot_chm = _count_say_moras("".join(ch_says))
+        if tot_chc < 490 or tot_chm < 620:
+            problems.append(
+                f'"chiri" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
+                f'(got {tot_chc} chars, {tot_chm} moras)'
+            )
+        if len(CHIRI_METRIC_RE.findall(" ".join(ch_spoken))) < 3:
+            problems.append('"chiri" v3.0 requires >= 3 concrete geographic/infrastructure numbers (e.g. 14キロ, 水深460メートル, 47都道府県, 40キロ)')
+        if not any(hc in " ".join(ch_spoken[-2:]) for hc in CHIRI_HOMETOWN_CTA):
+            problems.append('"chiri" v3.0 (@nekosukizugi / @moshimo_chizu law) requires a hometown/prefecture debate question in the final 2 spoken lines')
+        if extra_caption and not any(hc in extra_caption for hc in CHIRI_HOMETOWN_CTA):
+            problems.append('caption: "chiri" v3.0 caption.txt must ask a hometown/prefecture comment question (e.g. あなたの県では…？ / どちら派ですか？)')
 
     chiri_spec = data.get("chiri")
     if data.get("stage") in ("find", "render") or isinstance(chiri_spec, dict):
@@ -2745,15 +2822,75 @@ def kotoba_problems(data, extra_caption=""):
             from .kotoba import kotoba_v2_problems
             problems += kotoba_v2_problems(data, extra_caption=extra_caption)
     elif st == "otona":
-        fam_overlap = ("嫁姑", "義母", "義実家", "夫の一言", "妻の本音", "離婚届", "家政婦じゃない")
+        fam_overlap = ("嫁姑", "義母", "義実家", "夫の一言", "妻の本音", "離婚届", "家政婦じゃない", "夫が一瞬で冷める", "妻が一瞬で冷める")
         blob = (data.get("title") or "") + " " + " ".join(t for _, _, t in all_lines)
         for fw in fam_overlap:
             if fw in blob:
                 problems.append(f'"otona" (Channel 13 50+ social/solitude psychology) bans marital/in-law family topic {fw!r} (0% overlap with Channel 12 kotoba)')
+            if extra_caption and fw in extra_caption:
+                problems.append(f'caption: "otona" bans marital/in-law family topic {fw!r} in caption.txt')
+        v3_otona = isinstance(data.get("date"), str) and data["date"] >= OTONA_V3_FROM and not data.get("trial")
+        if v3_otona:
+            mh_ot = (data.get("masthead") or "").strip()
+            if not mh_ot or len(mh_ot.replace("\n", "")) > 28:
+                problems.append('"otona" v3.0 requires a concise 1–2 row Top Washi-Ivory Card "masthead" (1–28 non-newline chars)')
+            kk_ot = (data.get("kicker") or "").strip()
+            if not (6 <= len(kk_ot) <= 26):
+                problems.append(f'"otona" v3.0 requires a sharp 6–26 char Bottom Washi-Ivory Takeaway Pill "kicker" maxim (got {kk_ot!r})')
+            if len(scenes) < 6:
+                problems.append(f'"otona" v3.0 requires >= 6 brisk scenes (killing 4-scene/12-line slow essays), got {len(scenes)}')
+            pace_ot = data.get("pace") if isinstance(data.get("pace"), dict) else {}
+            spd_ot = float(pace_ot.get("speed", 1.14))
+            lp_ot = float(pace_ot.get("line_pause", 0.12))
+            sp_ot = float(pace_ot.get("scene_pause", 0.20))
+            if not (1.16 <= spd_ot <= 1.26):
+                problems.append(f'"otona" v3.0 requires brisk VOICEVOX pace.speed in 1.16..1.26 (got {spd_ot:g})')
+            if lp_ot > 0.08 or sp_ot > 0.15:
+                problems.append(f'"otona" v3.0 requires tight pauses (line_pause <= 0.08, scene_pause <= 0.15; got {lp_ot:g}/{sp_ot:g})')
+            mus_ot = data.get("music")
+            if not isinstance(mus_ot, dict) or not mus_ot.get("pick"):
+                problems.append('"otona" v3.0 requires ambient BGM ("music", e.g. kotoba-modern-rhodes.mp3 or bach-prelude-c-warm.mp3 at volume <= 0.34)')
+            elif float(mus_ot.get("volume", 0.28)) > 0.34:
+                problems.append(f'"otona" v3.0 caps music.volume at <= 0.34 so BGM never drowns narration (got {mus_ot.get("volume")})')
+            ot_spoken: list[str] = []
+            ot_says: list[str] = []
+            for s_i, sc in enumerate(scenes, 1):
+                for l_i, ln in enumerate(sc.get("lines") or [], 1):
+                    t_val = (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
+                    s_val = t_val if isinstance(ln, str) else str(ln.get("say") or t_val)
+                    ot_spoken.append(t_val)
+                    ot_says.append(s_val)
+                    if not isinstance(ln, dict) or not isinstance(ln.get("say"), str) or not ln["say"].strip() or PURE_SAY_BAD_CHAR_RE.search(ln["say"]):
+                        problems.append(f'scene {s_i}, line {l_i}: "otona" v3.0 requires an explicit pure-kana "say" (no Kanji/ASCII digits/letters) for exact VOICEVOX pronunciation & >=60s mora lock')
+                    if len(t_val) > 38:
+                        problems.append(f'scene {s_i}, line {l_i}: "otona" v3.0 requires crisp lines <= 38 chars so subtitles never tear words (got {len(t_val)})')
+                    for pe_o in OTONA_PREACHY_ENDINGS:
+                        if pe_o in t_val:
+                            problems.append(f'scene {s_i}, line {l_i}: "otona" v3.0 bans bland greeting-card essay cliché {pe_o!r}')
+            if ot_spoken and not any(hm in ot_spoken[0] for hm in OTONA_HOOK_SHOCK_MARKERS):
+                problems.append('scene 1, line 1: "otona" v3.0 hook must open with a sharp boundary-paradox, warning, or 10-year life-fork trigger (実は / 〜ではなく / 危険 / 特徴 / 距離 / 10年後 / 壊れ)')
+            if len(ot_spoken) < 16:
+                problems.append(f'"otona" v3.0 requires >= 16 brisk spoken lines, got {len(ot_spoken)}')
+            tot_otc = len("".join(ot_spoken))
+            tot_otm = _count_say_moras("".join(ot_says))
+            if tot_otc < 470 or tot_otm < 610:
+                problems.append(
+                    f'"otona" v3.0 1-minute monetization lock requires >= 470 spoken chars and >= 610 pure-kana "say" moras '
+                    f'(got {tot_otc} chars, {tot_otm} moras)'
+                )
+            ot_blob = " ".join(ot_spoken)
+            has_struct = any(tok in ot_blob for tok in ("第1位", "1つ目", "一つ目", "①", "1番目")) or len(re.findall(r"「[^」]{2,26}」", ot_blob)) >= 3
+            if not has_struct:
+                problems.append('"otona" v3.0 (@tosi_hitomote / @de.lyogolyogo1 / @shinrinomado law) requires structured points (第3位→第1位 / 1つ目..3つ目) or >= 3 symmetric triad quotes 「…」')
+            if not any(qm in " ".join(ot_spoken[-2:]) for qm in ("？", "?", "あなた", "周り", "いませんか", "ありませんか", "どう思")):
+                problems.append('"otona" v3.0 requires a 50+ self-reflection comment question in the final 2 spoken lines')
+            if extra_caption and not any(qm in extra_caption for qm in ("？", "?", "コメント", "教えて", "あなた")):
+                problems.append('caption: "otona" v3.0 caption.txt must end with an interactive reflection question')
         if data.get("stage") == "render":
             picks = [p for sc in scenes for p in picks_of(sc)]
-            if len(picks) < 12:
-                problems.append(f'"otona" at stage "render" requires >= 12 serene 9:16 Japanese life cuts, got {len(picks)}')
+            min_ot_cuts = 15 if v3_otona else 12
+            if len(picks) < min_ot_cuts:
+                problems.append(f'"otona" at stage "render" requires >= {min_ot_cuts} serene 9:16 Japanese life cuts, got {len(picks)}')
             if v3_cin and picks:
                 ai_cnt = sum(1 for p in picks if _is_custom_ai_pick(p))
                 if not _is_custom_ai_pick(picks[0]):
@@ -3524,6 +3661,7 @@ def main():
             problems += [f"{caption}: {p}" for p in tabi_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in jintai_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in kotoba_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
+            problems += [f"{caption}: {p}" for p in chiri_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in caption_hashtag_problems(cap_text)]
         if problems:
             sys.exit("error: " + "\n  - ".join([f"{len(problems)} caption problem(s):"] + problems))

@@ -1,96 +1,72 @@
-# KÊNH 12 — Tiếng Lòng Vợ Chồng & Tâm Lý Nam Nữ `TOP 5` (`@kazoku_kenko_1` · `style: "kotoba"` v2.0)
+# Thiết kế Khóa Cứng Kênh 12 (`kotoba` v3.0) — Sức Hút Nam Nữ Trưởng Thành, Vũ Khí Tâm Lý Ứng Dụng & Tiếng Lòng Thầm Kín (`@kazoku_kenko_1`)
 
-> **Trạng thái:** ĐÃ ĐẠI TU & CHỐT KHÓA CỨNG (`24/12/2026` — Ưu tiên tuyệt đối, nâng cấp 1:1 theo công thức nổ `300K – 922K` views & `4.200+` shares của `@kano_kotoba`).
-> **Mục tiêu:** Video `>= 1 phút` (`62–68 giây`, `380–450 chữ`, `20–25 thẻ ngắn`) đạt chuẩn kiếm tiền TikTok Creator Rewards, loại bỏ hoàn toàn kiểu *"tản văn cảm động hiền lành của ông bà cụ U70 + nhạc cổ điển Bach chậm ru ngủ"*, chuyển 100% sang **Checklist Đếm Ngược `TOP 5` đánh trúng tự ái / nỗi bất an sát sườn của vợ chồng & nam nữ `32–55 tuổi`** kèm nhân vật AI hiện đại đồng nhất xuyên suốt.
-
----
-
-## 1. Định Vị Chủ Đề, Tệp Khán Giả & 4 Khuôn Đề Tài Xoay Vòng
-
-### 1.1. Thay đổi gốc rễ từ `24/12/2026`
-- **BỎ HẲN** kiểu truyện ngắn cảm động 1 chiều dễ đoán trước kết cục (*cha già đánh giày cưới, chồng 68 tuổi nghỉ hưu tháo giày khóc, mẹ già đứng ngõ vẫy tay...*) vì quá hiền, không có xung đột tâm lý và không tạo động lực bình luận/chia sẻ.
-- **CHUYỂN 100%** sang **Đọc vị tiếng lòng thầm kín, tự ái & vết rạn ngầm trong hôn nhân – tình cảm của người Nhật hiện đại `32–55 tuổi` (`夫婦・男女の本音 TOP5`)**: người xem nhìn thấy phải giật mình tự kiểm tra (*"Chết rồi, mình có đang làm điều này với vợ/chồng không?"*) hoặc lập tức muốn bấm Share / vào Comment chấm điểm.
-- **Tường lửa chống trùng Kênh 13 (`otona`)**:
-  - **Kênh 12 (`kotoba`)** độc quyền mảng **Vợ ⇄ Chồng, Bạn đời, Sức hút & Tâm lý Nam – Nữ (`夫婦・恋愛・男女の本音`)**.
-  - **Kênh 13 (`otona`)** làm riêng mảng **Đọc vị hành vi xã giao bạn bè/công sở & Nghệ thuật sống tĩnh tại tuổi `50–60+`** (`0%` vợ chồng/hẹn hò).
-
-### 1.2. Bốn (4) Khuôn `TOP 5` Cắn View Xoay Vòng
-1. **Khuôn A — Hành vi / Lời nói của Vợ khiến Chồng nguội lạnh tức thì (`夫が一瞬で冷める妻の行動・言葉 TOP5`)**:
-   - *Ví dụ sát thương cao*: Chê bai chồng trước mặt con (`「パパみたいになっちゃダメよ」`), đem lương chồng so với chồng bạn, bắt lỗi cách gấp đồ/rửa bát khiến chồng không bao giờ giúp lần 2, chồng đi làm về không ngẩng mặt nói `「おかえり」` khiến chồng thấy mình chỉ là cây `ATM`...
-2. **Khuôn B — Hành vi / Lời nói vô tâm của Chồng khiến Vợ âm thầm hết yêu & nhớ cả đời (`妻が一瞬で冷める／一生忘れない夫の言動 TOP5`)**:
-   - *Ví dụ sát thương cao*: Vợ sốt nằm bẹp lại hỏi `「俺の晩ご飯どうするの？」`, bênh mẹ ruột trước mặt vợ bằng câu `「母さんに悪気はないんだよ」`, buông câu giả vờ tử tế `「嫌なら俺だけ行こうか？」`, thở dài dằn hắt khi vợ nhờ việc nhỏ...
-3. **Khuôn C — Dấu hiệu Bạn đời vẫn yêu sâu đậm / Khiến nửa kia "đổ gục" trở lại (`結婚して何年たっても愛される／惚れ直す行動 TOP5`)**:
-   - *Tác dụng*: Cân bằng cảm xúc kênh, kích thích lượt Lưu (`Favorites`) và gửi cho vợ/chồng xem.
-4. **Khuôn D — Phản xạ vô thức tố cáo tâm lý thật của Đàn ông / Phụ nữ trưởng thành (`女／男が本命にだけ出すサイン・魅力的／モテないおじさんの特徴 TOP5`)**:
-   - *Tác dụng*: Mở rộng tệp đề xuất ra toàn bộ nam/nữ Nhật `30–55 tuổi` (nhánh tạo các cú nổ `808K – 922K` views trên `@kano_kotoba`).
+> [!IMPORTANT]
+> **Trạng thái chốt (`26/12/2026`)**: Kênh 12 nâng cấp từ `kotoba` v2.0 lên **`"style": "kotoba"` v3.0 Safe-Zone (`cx = 486`, `x = 104..868 < 920`, Poster `0.0s` hạ xuống `y = 975` không che mặt nhân vật + hỗ trợ tem nghiêng `-6°` `【悪用厳禁】`)**, vá dứt điểm lỗi `\n` làm co chữ `64px` xuống `44px`, bổ sung BGM Rhodes hiện đại `kotoba-modern-rhodes.mp3` (`0đ`, không trống) thay thế bản drone vũ trụ rùng rợn, tự động nổ `optical_zoom_transition` khi lật hạng, và **đảo tỷ trọng đề tài sang `75%` Sức hút tuổi trung niên + Chiêu tâm lý chủ động + Giải mã cử chỉ hàng ngày** (theo đúng Top `609K – 994K` views của `@kano_kotoba`, `@renai.karte`, `@true_minty`; ghìm nhánh trách móc NG hôn nhân xuống `<= 25%` để tránh vùng bão hòa `5K` view).
 
 ---
 
-## 2. Kiến Trúc Kịch Bản Đếm Ngược `TOP 5` (`62–68 Giây` · `<= 32 Chữ/Dòng`)
+## 1. Nhận diện Kênh & Chuẩn Kỹ Thuật (`0đ` 100%)
 
-### 2.1. Khung `0.0s` — Bắt buộc khai báo `"masthead"` Poster 3 Dòng (`0%` nửa câu cụt nghĩa!)
-- Trước đây lấy nửa câu văn đầu vẽ lên `0.0s` làm người xem không hiểu chủ đề. Từ nay **bắt buộc khai báo `"masthead"` gồm `2–3` dòng ngắn (`<= 12 chữ/dòng`), dòng cuối là `TOP5` (hoặc `5選`)**:
-  ```json
-  "masthead": "夫が一瞬で冷める\n妻の行動\nTOP5"
-  ```
-- Hệ thống tự động vẽ Poster 3 tầng không hộp nền ngay tại `0.0s` và xuất làm ảnh bìa `cover.jpg`:
-  - Dòng 1 (**Trắng `#ffffff`** viền đen dày): `夫が一瞬で冷める`
-  - Dòng 2 (**Đỏ `#ff3b3b`** viền đen dày): `妻の行動`
-  - Dòng 3 (**Đỏ cỡ đại `#ff2a2a` `96px`** viền đen dày): `TOP5`
-
-### 2.2. Cấu trúc 4 phần giữ chân đến giây cuối (`20–25 dòng`, mỗi dòng `12–32 chữ`)
-1. **Mở màn & Khóa mồi Hạng 1 (`0.0s – 5.0s` — Scene 1, đúng `2` câu ngắn)**:
-   - **Câu 1 (`0.0s`, đọc khi Poster `masthead` đang hiện)**: Đập thẳng vấn đề trong 1 hơi (*`実は妻の何気ない一言で、夫の心は一瞬で冷めています。`*).
-   - **Câu 2 (`~2.5s` — Mồi khóa chân `第1位`, BẮT BUỘC có chữ `第1位` / `1位`)**: Treo sự tò mò lên hạng 1 để khán giả không thể vuốt đi trước giây `55` (*`特に第1位は、奥さんは冗談のつもりで言ってます。`*).
-   - **LƯU Ý AN TOÀN**: Tuyệt đối **KHÔNG** dùng câu mồi spam `ちなみに共有からLINEを開いて…` để bảo vệ uy tín tài khoản TikTok Creator Rewards; dùng câu khóa tò mò `第1位` sạch 100%.
-2. **Đếm ngược `第5位 → 第2位` (`5.0s – 46.0s` — 4 Scene, mỗi hạng `~10 giây` = `3–4` dòng ngắn)**:
-   - Mỗi hạng bắt buộc đi đúng **3 nhịp tâm lý sắc gọn**:
-     - **Nhịp A — Tên hạng (`"yellow": true`)**: `第5位、お帰りの挨拶がない。`
-     - **Nhịp B — Hành vi / Câu thoại cụ thể ai cũng thấy quen**: `疲れて帰ってもスマホを見たまま顔も上げない。`
-     - **Nhịp C — Tiếng lòng thầm kín / Hậu quả phũ phàng (chứa từ khóa sát thương hoặc `"strong": true`)**: `夫は「俺ってATMなのかな」と思ってます。` / `これを言われた夫は、二度と手伝いません。`
-3. **Đỉnh điểm `第1位` (`46.0s – 58.0s` — Scene 6, `4` dòng đắt nhất bài)**:
-   - Đặt hành vi vô thức nhưng gây tổn thương sâu nhất ở `第1位` (*VD: Hạ thấp chồng trước mặt con cái `「パパみたいになっちゃダメよ」` → ngoài mặt cười trừ nhưng cảm thấy không còn chỗ đứng trong chính ngôi nhà mình `そして家に帰りたくなくなる`*).
-4. **Chốt thức tỉnh & Seamless Loop (`58.0s – 65.0s` — `2` câu cuối)**:
-   - 1 câu gợi ý thay đổi nhỏ làm được ngay tối nay (*`子どもの前での「パパすごいね」の一言で、夫は救われます。`*) + 1 câu hỏi chốt dứt khoát (*`あなたはいくつ当てはまりましたか？`*) nối mượt về khung `0.0s`.
+| Hạng mục | Chuẩn khóa cứng `v3.0` | Lý do & Đối chiếu TikTok Nhật |
+| --- | --- | --- |
+| **Tài khoản & Khung** | `@kazoku_kenko_1` · `"style": "kotoba"` (`Nhóm A: 100% file: AI 9:16`) | Khóa đồng nhất 1 nhân vật/cặp đôi Nhật `32–48 tuổi` hiện đại (`v3.2-deplastic`). |
+| **Giọng đọc bắt buộc** | `"speaker": "aivis:まお/おちつき"` · `pace.speed: 1.18–1.24` · `"voice": 2.4` (`-9.3 dB`) | Chặn cứng lỗi rơi về giọng nam `VOICEVOX:青山龍星`; `line_pause <= 0.08`, `scene_pause <= 0.15`. |
+| **BGM chuẩn** | `kotoba-modern-rhodes.mp3` (sức hút/bản năng/tình cảm) hoặc `kagaku-scifi-tension.mp3` (cho bài `【悪用厳禁】` / `NG`) ở `volume: 0.24–0.28` | Cấm cứng nhạc cổ điển buồn ngủ `bach-prelude`, `satie-*`, `owner-flute`. |
+| **Safe-Zone & Chữ `64px`** | Trục **`cx = 486`** (`x = 104..868 < 920`, `y_center = 1075`, Poster `0.0s` tại `y_center = 975`) | Vá sạch lỗi `\n` của `caption_chunks`; chữ Gothic `MPLUS1p-Black` `64px` bật nét tức thì + tô Đỏ `#ff3b3b` / Vàng `#ffd43b` ngay trong câu Trắng. |
+| **Tường lửa chống đụng K13** | Độc quyền **Nam ⇄ Nữ, Sức hút phái mạnh/phái đẹp, Hẹn hò & Vợ chồng `32–55 tuổi`** | `0%` bạn bè công sở / nghỉ hưu cô độc tuổi 50+ (thuộc Kênh 13 `otona`). |
 
 ---
 
-## 3. Quy Chuẩn Sản Xuất Hình Ảnh AI Mới (`100%` `file:` `9:16` — Khóa 1 Nhân Vật Hiện Đại)
+## 2. Ma Trận 4 Khuôn Xoay Vòng Đã Cân Bằng Lại (`75%` Hấp Dẫn & Vũ Khí Tâm Lý / `25%` Phản Tỉnh NG)
 
-1. **Độ tuổi nhân vật & Bối cảnh Nhật hiện đại (`32–48 tuổi`)**:
-   - **Nhân vật**: Người Nhật **`32 – 48 tuổi`**, tóc đen tự nhiên, gương mặt đời thường chân thực (`v3.2-deplastic`, không bóng nhựa, **CẤM vẽ ông bà cụ 68–75 tuổi tóc bạc trắng**). Trang phục sát đời sống: bộ đồ nỉ mặc nhà màu xám `スウェット`, áo vest công sở tháo cà-vạt lúc về khuya, áo len mỏng/tạp dề vải ở bếp.
-   - **Bối cảnh**: **Căn hộ chung cư `マンション` hoặc nhà phố `一戸建て` Nhật Bản hiện đại bình dân** (tường trắng ngà, cửa kính rèm vải nâu, ghế sofa vải, giỏ nhựa đựng đồ giặt chưa gấp trên sàn, bàn ăn gỗ nhỏ có đĩa thức ăn tối bọc màng nilon `ラップ`, tay cầm iPhone, con ngõ nhựa đường cột điện bê tông dưới đèn đường vàng ban đêm — **CẤM vẽ nhà gỗ cổ truyền thời Shōwa**).
-2. **Khóa Đồng Nhất 1 Nhân Vật Xuyên Suốt Bài (`Character Consistency Lock`)**:
-   - Mỗi video (`15–18` shots `9:16`, đổi cảnh mỗi `~3.2–3.8s`) phải xoay quanh **cùng 1 cặp vợ chồng / 1 nhân vật chính đồng nhất gương mặt & trang phục** xuyên suốt các góc máy (cận mặt thở dài trên giường → ngồi ăn cơm nguội một mình → nằm quay lưng trên sofa → bước đi ngoài ngõ đêm).
-   - Khi tạo ảnh AI: Tạo `shot_01.jpg` làm **ảnh gốc khóa nhân vật (`character anchor`)**, sau đó truyền `shot_01.jpg` làm tham chiếu nhân vật cho các shot còn lại (hoặc kết hợp clip AI Image-to-Video `.mp4` cử động nhẹ).
-3. **Bố cục khung hình nhường chỗ cho Hộp chữ tâm màn hình**:
-   - Luôn đặt đầu và gương mặt nhân vật ở **nửa trên khung hình (`y = 220..860`)** để hộp chữ ở tâm dưới (`y_center = 1075`) không bao giờ che mặt nhân vật.
+1. **Khuôn 1 (`30%` — Đỉnh `808.6K` `@kano_kotoba`) — Sức Hút & Khí Chất Đàn Ông / Phụ Nữ Trưởng Thành `35–55 Tuổi` (`モテる大人の特徴 TOP5`)**: Giải mã vì sao người có "khoảng lặng & sự điềm tĩnh (`余裕`)" khiến người khác phái say mê theo cơ chế hormone não bộ (`PEA`, `ドーパミン`, `ハロー効果`).
+2. **Khuôn 2 (`25%` — Đỉnh `608.8K` / `9,783` saves `@renai.karte`) — Vũ Khí Tâm Lý Chủ Động Dùng Được Ngay (`【悪用厳禁】使える恋愛・夫婦テクニック 4選 / TOP5`)**: Gắn tem đỏ nghiêng `【悪用厳禁】` ở `0.0s`, trao kỹ thuật giao tiếp dựa trên thí nghiệm tâm lý thật (`単純接触効果`, `ツァイガルニク効果`, `特別扱い`).
+3. **Khuôn 3 (`25%` — Đỉnh `993.9K` `@true_minty`) — Giải Mã 3–5 Tầng Ẩn Ý Sau 1 Câu Nói / Cử Chỉ Hàng Ngày (`何気ない一言の裏にある本音`)**: Bóc lớp vỏ ngôn từ đời thường (`「なんでもいい」「大丈夫」「忙しい」`) ra 3–5 tầng tâm lý thật.
+4. **Khuôn 4 (`20%` — Tối đa 4 bài làm 1 bài) — Phản Tỉnh Vết Rạn Ngầm Vợ Chồng (`一瞬で冷める言動 TOP5`)**: Chạm đúng câu nói vô tình giết chết tự tôn của vợ/chồng kèm lối thoát chữa lành cuối bài.
 
 ---
 
-## 4. Quy Chuẩn Edit · Chữ Đa Sắc · Tốc Độ Đọc · Nhạc Nền & Caption (`kotoba v2.0`)
+## 3. Năm Luật Kịch Bản Triệu View Khóa Tự Động Trong `kotoba_v2_problems` (`v3.0`)
 
-1. **Typography & Hộp chữ Tâm dưới (`news/kotoba.py` + `news/skia_text.py`)**:
-   - **Font chữ**: Khóa cứng **Gothic dày `MPLUS1p-Black`** (`64px` thân bài, `72–96px` ở Poster `0.0s`) đọc lướt `0.3s` bắt chữ ngay.
-   - **Vị trí Hộp chữ Thân bài**: Đặt tại **`y_center = 1075`** (`~56%` chiều cao màn hình, `x = 152..928` sạch 100% vùng nút phải TikTok), hộp đen bán trong suốt `rgba(8, 10, 14, 184)` bo góc gọn `12px`.
-   - **Bật chữ nét tức thì (`0%` mờ Karaoke)**: Toàn bộ câu hiện rõ 100% độ tương phản ngay khi vào câu (loại bỏ hoàn toàn lớp chữ xám mờ chờ quét karaoke cũ).
-   - **Highlight Đa sắc Ngay Trong Cùng 1 Câu (`Inline Multi-Color Highlight`)**:
-     - Trên dòng chữ **Trắng `#ffffff`**, bộ dựng tự động tô **Đỏ tươi `#ff3b3b`** cho các từ khóa trong `"keywords": [...]` của file JSON và các cụm sát thương tâm lý (`ATM`, `二度と`, `一生忘れ`, `一瞬で冷め`, `居場所がない`, `帰りたくなくな`, `無理`, `ダサい`, `離婚`...), đồng thời tô **Vàng `#ffd43b`** cho thứ hạng (`第5位`..`第2位`) và câu trích dẫn `「…」` (`第1位` tô **Đỏ `#ff3b3b`**).
-2. **Giọng đọc, Tốc độ & Nhạc nền Kịch tính**:
-   - **Giọng đọc**: Khóa cứng giọng nữ tự nhiên **`"speaker": "aivis:まお/おちつき"`** (`"voice": 2.4`, chuẩn `-9.3 dB`).
-   - **Tốc độ nhanh gọn kiểu TikTok (`pace`)**: **`"speed": 1.18 – 1.24`** (chuẩn đẹp nhất `1.20`), **`"line_pause": 0.05`**, **`"scene_pause": 0.12`** (**CẤM** để tốc độ chậm `1.07` cũ).
-   - **Nhạc nền (`music`)**: Dùng BGM căng thẳng / kích thích tò mò **`music:file:stories/media/music/kagaku-scifi-tension.mp3`** (`"volume": 0.24–0.28`) hoặc BGM tâm lý kịch tính không trống (**CẤM TUYỆT ĐỐI** nhạc cổ điển `bach-prelude-c-warm.mp3` hay `satie-*` êm đềm gây buồn ngủ).
-3. **Mẫu Caption Kéo Bình Luận Không Lộ Kết Quả (`captions/<slug>.txt`)**:
-   - **Tuyệt đối KHÔNG tóm tắt lộ đáp án** các hạng trong caption. Chỉ viết đúng **1 dòng tiêu đề + 3 dòng ngắn** (bỏ lửng `第1位` + câu hỏi bảo khán giả gõ con số):
-     ```text
-     夫が一瞬で冷める妻の行動TOP5
-     旦那さんの本音、ここにあります。
-     特に第1位は、奥さんは冗談のつもりで言ってます。
-     何個当てはまった？数字だけでコメント教えて👇
+1. **Luật 1 — Poster Hook `0.0s` `masthead` (`2–4` dòng `<= 13` chữ/dòng + `TOP5 / 4選 / 3段階`) & Nhá Hàng Đỉnh Điểm Ở Scene 1**: Dòng đầu có thể gắn tem `【悪用厳禁】` / `【保存版】`, dòng cuối là `TOP5 / 5選 / 4選`; Scene 1 bắt buộc treo mồi tò mò vào mục cuối (`特に第1位は…` / `特に4つ目は…`).
+2. **Luật 2 — Khóa Thời Lượng `>= 1 Phút` Với Nhịp Thẻ Cực Ngắn**: Bắt buộc **`>= 6` cảnh, `>= 18` câu `<= 32` chữ**, tổng **`>= 420` chữ & `>= 560` mora `"say"` thuần kana** (`63–72s` ở `aivis:まお/おちつき` `1.20x`).
+3. **Luật 3 — Cấu Trúc Đếm Ngược / Phân Tầng Linh Hoạt (`TOP5` / `①→④ 4選` / `1つ目→3つ目`) & Cấm Tản Văn Ông Bà Già U70**: Chặn cứng `定年退職の日 / 38年間 / 老後の夫婦 / 遺言 / お墓`.
+4. **Luật 4 — Thoại Nội Tâm Trực Tiếp `「…」` (`>= 2` câu) + Mỏ Neo Tâm Lý / Hormone Não Bộ**: Bắt buộc có ít nhất 2 câu thoại/tiếng lòng trong ngoặc `「…」` và từ khóa cơ chế tâm lý (`本音 / 心理 / 脳 / ドーパミン / PEA / 効果 / 本能 / 余裕`).
+5. **Luật 5 — Caption Giấu Đáp Án + Xoay Vòng 3 Kiểu Câu Hỏi Tương Tác**: Cấm tóm tắt lộ kết quả trong `caption.txt`; bắt buộc kết đoạn đầu bằng câu hỏi kích bình luận (`？ / 👇 / いくつ / どれ / コメント`).
 
-     ※イメージ画像による映像です。
+---
 
-     #夫婦 #夫婦関係 #恋愛心理学 #本音 #あるある
+## 4. Ngân Hàng 30 Đề Tài Cover Viral Mới (`0%` Trùng Bài Đã Làm Trong `DA-LAM.md`)
 
-     画像出典: オリジナルイメージ画像（写真・音楽の全出典は credits.txt）
-     ```
+| # | Khuôn | `masthead` Poster `0.0s` gợi ý | Chủ đề & Cơ chế Tâm lý / Não bộ đính kèm |
+| :---: | :---: | --- | --- |
+| 1 | Khuôn 1 | `若い子より圧倒的に沼る\n40代50代男性の色気\nTOP5` | Sự điềm tĩnh không vội vàng kích hoạt `ドーパミン` & cảm giác an toàn bản năng |
+| 2 | Khuôn 2 | `【悪用厳禁】\n相手が勝手に意識する\n心理テク4選` | Hiệu ứng `ツァイガルニク` (ngắt cuộc trò chuyện đúng lúc vui nhất) |
+| 3 | Khuôn 3 | `妻が「大丈夫」と言う時\n心の中に隠した本音\nTOP5` | Từ tiếng thở dài cầu cứu đến trạng thái đóng cửa kỳ vọng (`サイレント失望`) |
+| 4 | Khuôn 4 | `夫が一瞬で冷める\n妻の何気ない一言\nTOP5` | Hạ thấp chồng trước mặt con cái (`「パパみたいになっちゃダメ」`) |
+| 5 | Khuôn 1 | `なぜかずっと愛される\n大人の女性の余裕\nTOP5` | Biết nhận sự giúp đỡ bằng câu `「ありがとう、助かる」` thay vì `「すみません」` |
+| 6 | Khuôn 2 | `【保存版】\n夫婦の会話が劇的に増える\n魔法の質問4選` | Quy tắc phản hồi `オウム返し＋感情の言語化` làm não tiết `オキシトシン` |
+| 7 | Khuôn 3 | `男性が本命の女性だけに\n無意識で出すサイン\nTOP5` | Nhớ chi tiết nhỏ cách đây 3 tháng & giọng trầm xuống `1トーン` |
+| 8 | Khuôn 1 | `同性からも異性からも\n一目置かれる大人の男\nTOP5` | Không khoe quá khứ, lắng nghe `7割`, mùi hương & cổ áo phẳng phiu (`ハロー効果`) |
+| 9 | Khuôn 2 | `【悪用厳禁】\n一度離れた相手の心を\n引き戻す行動4選` | Hiệu ứng `希少性の原理` — ngừng đuổi theo để khôi phục giá trị bản thân |
+| 10 | Khuôn 4 | `妻が一生忘れない\n夫の無神経な言動\nTOP5` | Bênh người ngoài/mẹ ruột bằng câu `「悪気はないんだから」` khi vợ tổn thương |
+| 11 | Khuôn 1 | `結婚して10年経っても\n夫が惚れ直す妻の瞬間\nTOP5` | Khoảnh khắc bất ngờ khen tự tôn người đàn ông ở nơi chỉ có 2 người |
+| 12 | Khuôn 3 | `男が急に黙り込む時\n頭の中で起きている事\nTOP5` | Không phải hết yêu mà là cơ chế não đơn nhiệm (`シングルタスク`) đang tự xử lý áp lực |
+| 13 | Khuôn 2 | `【保存版】\n初対面で「また会いたい」と\n思わせる会話術4選` | Hiệu ứng `ネームコーリング` (gọi tên nhẹ nhàng) + câu khen gián tiếp qua người thứ 3 |
+| 14 | Khuôn 1 | `本能レベルで惹かれる\n「聞き上手」な大人の秘密\nTOP5` | Tuyệt đối không cướp lời bằng chữ `「でも」「私なんて」` |
+| 15 | Khuôn 3 | `女性が「なんでもいい」と\n答える時の本当の意味\n4選` | Muốn được thấy sự quan tâm chọn lọc 2 phương án thay vì bị hỏi trống không |
+| 16 | Khuôn 4 | `実は相手が限界な時に\n出している危険サイン\nTOP5` | Khi người hay cằn nhằn bỗng nhiên mỉm cười lịch sự và không còn đòi hỏi gì nữa |
+| 17 | Khuôn 1 | `年齢を重ねるほど\n圧倒的にモテる人の習慣\nTOP5` | Chăm chút đôi giày, hàm răng, tư thế lưng và giữ khoảng cách riêng tư tinh tế |
+| 18 | Khuôn 2 | `【悪用厳禁】\n特別扱いされていると\n錯覚させる言葉4選` | Cụm từ khóa bí mật chung `「〇〇さんにしか言えないんだけど」` (`秘密の共有効果`) |
+| 19 | Khuôn 3 | `LINEの返信スピードで\n見抜ける相手の本気度\nTOP5` | Độ dài và câu hỏi mở ở cuối tin nhắn quan trọng gấp 5 lần tốc độ trả lời |
+| 20 | Khuôn 1 | `一緒にいるだけで癒やされる\n大人の女性の共通点\nTOP5` | Biểu cảm ổn định không bắt đối phương phải đoán tâm trạng (`感情の安定性`) |
+| 21 | Khuôn 4 | `一気に恋愛対象から外れる\n残念なおじさんの行動\nTOP5` | Kể công thời trẻ, chê nhân viên phục vụ, đứng quá sát vùng an toàn `45cm` |
+| 22 | Khuôn 2 | `【保存版】\n喧嘩になりそうな空気を\n3秒で変える返し方4選` | Hạ tốc độ nói xuống `0.8倍` + thừa nhận cảm xúc trước khi bàn đúng sai |
+| 23 | Khuôn 3 | `男性が弱音を吐いた時に\n本当に求めている言葉\nTOP5` | Không cần lời khuyên giải pháp, chỉ cần câu công nhận `「そこまで頑張ってたんだね」` |
+| 24 | Khuôn 1 | `なぜか手放したくなくなる\nパートナーの共通点\nTOP5` | Có thế giới riêng cuốn hút khiến nửa kia luôn thấy mới mẻ (`適度な自立`) |
+| 25 | Khuôn 2 | `【悪用厳禁】\n目が合った瞬間に\nドキッとさせる視線テク4選` | Nhìn thêm `1.5秒` rồi mỉm cười thu ánh mắt ngang thay vì cúi gằm xuống đất |
+| 26 | Khuôn 3 | `「忙しい」が口癖の人が\n隠している本当の心理\nTOP5` | Ưu tiên trong lòng đã thay đổi hoặc nỗi sợ bị đánh giá là người không quan trọng |
+| 27 | Khuôn 4 | `夫婦仲が静かに冷え切る\n寝室と食卓のNG習慣\nTOP5` | Nhìn màn hình điện thoại suốt bữa tối (`ファビング現象` làm giảm `40%` hài lòng hôn nhân) |
+| 28 | Khuôn 1 | `若い頃より40代から\n急に魅力が増す人の特徴\nTOP5` | Biết tự trào nhẹ nhàng về khuyết điểm của mình (`自己開示の余裕`) |
+| 29 | Khuôn 2 | `【保存版】\nパートナーが自ら動きたくなる\n魔法の頼み方4選` | Nhờ cụ thể 1 việc nhỏ kèm lý do dựa vào thế mạnh đối phương (`ラベリング効果`) |
+| 30 | Khuôn 3 | `本当にあなたを大切に思う人が\n絶対にしない行動\nTOP5` | Không bao giờ đem điểm yếu bạn tâm sự riêng ra làm trò đùa trước mặt người khác |

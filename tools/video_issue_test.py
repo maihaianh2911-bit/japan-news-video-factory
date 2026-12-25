@@ -930,10 +930,41 @@ def main():
         "searches": ["music:file:stories/media/music/kagaku-scifi-tension.mp3"],
         "music": {"pick": "1-1", "volume": 0.24},
         "scenes": [
-            {"lines": ["旦那さんの本音、ここにあります。", "特に第1位は、冗談のつもりで言ってます。"]},
-            {"lines": ["第5位、ため息で返事をする。", "「また俺が悪いの？」と心が閉じます。"]},
-            {"lines": ["第3位、手伝った家事にダメ出しする。", "男はそれで二度と手伝いません。"]},
-            {"lines": ["そして第1位、人前で夫をサゲる。", "「俺ってATMなのかな」と一瞬で冷めます。"]},
+            {"lines": [
+                {"text": "旦那さんの本音、実はここに全部あります。", "say": "だんなさんのほんね、じつはここにぜんぶあります。"},
+                {"text": "特に第1位は、妻が冗談のつもりで言っています。", "say": "とくにだいいちいは、つまがじょうだんのつもりでいっています。"},
+            ]},
+            {"lines": [
+                {"text": "第5位、帰宅してもスマホを見て挨拶がない。", "say": "だいごい、きたくしてもスマホをみてあいさつがない。", "yellow": True},
+                {"text": "疲れて帰った玄関で顔も上げてくれない夜。", "say": "つかれてかえったげんかんでかおもあげてくれないよる。"},
+                {"text": "「俺ってただのATMなのかな」と心が閉じます。", "say": "おれってただのエーティーエムなのかなとこころがとじます。"},
+            ]},
+            {"lines": [
+                {"text": "第4位、大きなため息で不機嫌をぶつける。", "say": "だいよんい、おおきなためいきでふきげんをぶつける。", "yellow": True},
+                {"text": "何も言わずに物音で怒りを察してほしがる態度。", "say": "なにもいわずにものおとでいかりをさっしてほしがるたいど。"},
+                {"text": "家の空気が重くなり、寄り道が増え始めます。", "say": "いえのくうきがおもくなり、よりみちがふえはじめます。"},
+            ]},
+            {"lines": [
+                {"text": "第3位、せっかく手伝った家事にダメ出しする。", "say": "だいさんい、せっかくてつだったかじにダメだしする。", "yellow": True},
+                {"text": "洗い方や畳み方をその場で細かくやり直す姿。", "say": "あらいかたやたたみかたをそのばでこまかくやりなおすすがた。"},
+                {"text": "プライドを傷つけられた夫は二度と手伝いません。", "say": "プライドをきずつけられたおっとはにどとてつだいません。"},
+            ]},
+            {"lines": [
+                {"text": "第2位、よその旦那さんと収入や出世を比べる。", "say": "だいにい、よそのだんなさんとしゅうにゅうやしゅっせをくらべる。", "yellow": True},
+                {"text": "「〇〇さんの家はいいよね」という何気ない一言。", "say": "まるまるさんのいえはいいよねというなにげないひとこと。"},
+                {"text": "毎日の頑張りを全否定された気持ちになります。", "say": "まいにちのがんばりをぜんひていされたきもちになります。"},
+            ]},
+            {"lines": [
+                {"text": "そして第1位、子どもの前で夫を見下して笑う。", "say": "そしてだいいちい、こどものまえでおっとをみくだしてわらう。", "strong": True},
+                {"text": "「パパみたいになっちゃダメよ」と軽く言う言葉。", "say": "パパみたいになっちゃダメよとかるくいうことば。"},
+                {"text": "笑って流していても、家での居場所を失います。", "say": "わらってながしていても、いえでのいばしょをうしないます。"},
+                {"text": "逆に「いつもありがとう」の一言で男は救われます。", "say": "ぎゃくにいつもありがとうのひとことでおとこはすくわれます。"},
+                {"text": "小さな敬意がある家庭に夫は真っ直ぐ帰ります。", "say": "ちいさなけいいがあるかていにおっとはまっすぐかえります。"},
+                {"text": "一番の味方でいてくれる妻を男は一生手放しません。", "say": "いちばんのみかたでいてくれるつまをおとこはいっしょうてばなしません。"},
+                {"text": "今夜「お疲れさま」と目を見て伝えてみてください。", "say": "こんやおつかれさまとめをみてつたえてみてください。"},
+                {"text": "何気ない感謝の言葉こそが夫婦の絆を守る鍵です。", "say": "なにげないかんしゃのことばこそがふうふのきずなをまもるかぎです。"},
+                {"text": "あなたはいくつ当てはまっていましたか？", "say": "あなたはいくつあてはまっていましたか？"},
+            ]},
         ],
     }
     k12_v2_valid_cap = (
@@ -958,15 +989,15 @@ def main():
         and not captions_mod.problems(k12_v2_valid_cap)
         and not custom.kotoba_problems(dict(k12_v2_base), extra_caption=k12_v2_valid_cap)
         and any("Poster Hook" in p for p in custom.kotoba_problems({**k12_v2_base, "masthead": "いい夫婦の物語"}))
-        and any("TOP 5" in p for p in custom.kotoba_problems({
+        and any("ranking/progression" in p for p in custom.kotoba_problems({
             **k12_v2_base,
-            "scenes": [{"lines": ["長年連れ添った夫婦の静かな夜。", "ありがとうの一言が大切です。"]}],
+            "scenes": [{"lines": [{"text": "長年連れ添った夫婦の静かな夜。", "say": "ながねんつれそったふうふのしずかなよる。"}, {"text": "ありがとうの一言が大切です。", "say": "ありがとうのひとことがたいせつです。"}]}],
         }))
-        and any("tease Rank #1" in p for p in custom.kotoba_problems({
+        and any("tease the climax" in p for p in custom.kotoba_problems({
             **k12_v2_base,
             "scenes": [
-                {"lines": ["旦那さんの本音、ここにあります。"]},
-                {"lines": ["第5位はため息、第3位はダメ出し、第1位は人前でサゲること。"]},
+                {"lines": [{"text": "旦那さんの本音、ここにあります。", "say": "だんなさんのほんね、ここにあります。"}]},
+                *k12_v2_base["scenes"][1:],
             ],
         }))
         and any("pace.speed" in p for p in custom.kotoba_problems({
@@ -1970,6 +2001,218 @@ def main():
             "scenes": [{**sc, "lines": [{**ln, "text": ln["text"].replace("さらに", "そして").replace("実は", "ここは").replace("もし", "急な").replace("ただし", "なお").replace("驚", "凄")} for ln in sc["lines"]]} for sc in k11_v3_story["scenes"]],
         })),
         "Batch 3 locks K9 shoku v3.0, K10 jinja v3.0, and K11 tabi v3.0 cx=486 Safe-Zone + 5 Hard Viral Scriptwriting Laws",
+    ))
+
+    # 26/12/2026 Batch 4 — Channels 12 ('kotoba' v3.0), 13 ('otona' v3.0 Editorial Washi), 14 ('chiri' v3.0 + cross_section)
+    from news import kotoba as kotoba_mod, chiri as chiri_mod
+    from PIL import ImageChops as _PilChops
+    # 1. K12 kotoba Safe-Zone (Poster Hook + stamp + 64px body pill without \n font shrink)
+    k12_blank = _PilImg.new("RGB", (1080, 1920), "#0a0c12")
+    k12_probe = k12_blank.copy()
+    kotoba_mod._draw_center_hook(k12_probe, "", 1.0, poster_title="【悪用厳禁】\n相手が勝手に意識する\n心理テク4選")
+    k12_hbox = _PilChops.difference(k12_probe, k12_blank).convert("L").point(lambda p: 255 if p > 6 else 0).getbbox() or (0, 0, 0, 0)
+    k12_body = k12_blank.copy()
+    kotoba_mod._draw_glass_pill_caption(k12_body, "特に4つ目は相手の脳にドーパミンが出て勝手に意識し始めます。", "kotoba", "#ffffff", 1.0, keywords=("ドーパミン",))
+    k12_bbox = _PilChops.difference(k12_body, k12_blank).convert("L").point(lambda p: 255 if p > 6 else 0).getbbox() or (0, 0, 0, 0)
+    _, k12_sz, _, _ = kotoba_mod._cached_glass_pill_rows("特に4つ目は相手の脳に\nドーパミンが出て勝手に意識します。", "kotoba", "#ffffff", ("ドーパミン",))
+
+    # 2. K13 otona v3.0 Editorial Washi Top Card + Citation + Body Pill + Bottom Takeaway Pill Safe-Zone
+    k13_hdr = kotoba_mod._top_header_layer("otona", "仲がいい人ほど\n突然壊れやすい本当の理由", "親しき仲にも「踏み込まない礼儀」を", "出典：対人心理学・境界線研究", title_alpha=1.0)
+    k13_hdr_box = k13_hdr.getbbox() or (0, 0, 0, 0)
+    k13_bot_im, k13_bot_xy = kotoba_mod._otona_bottom_pill("親しき仲にも「踏み込まない礼儀」を")
+    k13_body = k12_blank.copy()
+    kotoba_mod._draw_glass_pill_caption(k13_body, "実は関係が壊れるのは嫌いになったからではなく近づきすぎたからです。", "otona", "#f8f5ef", 1.0, keywords=("近づきすぎ",))
+    k13_bbox = _PilChops.difference(k13_body, k12_blank).convert("L").point(lambda p: 255 if p > 6 else 0).getbbox() or (0, 0, 0, 0)
+
+    # 3. K14 chiri v3.0 Top Masthead + Turn Ribbon + Cross-Section + Subtitle + Credit Safe-Zone
+    k14_hdr = chiri_mod._top_header_layer("日本の地図ミステリー", "四国と九州はたった14キロ\nなぜ橋もトンネルもない？", ("14キロ",))
+    # Exclude background top gradient from text measurement by checking drawn strokes via empty alpha helper:
+    k14_turn = chiri_mod.draw_scene_turn_ribbon(_PilImg.new("RGBA", (1080, 1920), (0, 0, 0, 0)), "水深450mの壁", "東京タワーが丸ごと沈む海底の崖", 1.0)
+    k14_tbox = k14_turn.getbbox() or (0, 0, 0, 0)
+    k14_cs = chiri_mod.draw_cross_section_card(
+        _PilImg.new("RGBA", (1080, 1920), (0, 0, 0, 0)),
+        {"title": "豊予海峡の海底断面", "points": [[0, 0], [4, -195], [9, -450], [14, 0]], "marker": {"depth": -333, "label": "東京タワー (-333m)"}},
+        progress=1.0,
+    )
+    k14_cs_box = k14_cs.getbbox() or (0, 0, 0, 0)
+    k14_badge = chiri_mod.draw_map_badge(_PilImg.new("RGBA", (1080, 1920), (0, 0, 0, 0)), (980, 920), "わずか14kmなのに橋ゼロの理由", (255, 214, 46))
+    k14_bd_box = k14_badge.getbbox() or (0, 0, 0, 0)
+
+    b4_safe_ok = (
+        k12_hbox[1] >= 180 and k12_hbox[2] < 920 and k12_hbox[3] < 1480
+        and k12_bbox[1] >= 180 and k12_bbox[2] < 920 and k12_bbox[3] < 1480
+        and k12_sz >= 56
+        and k13_hdr_box[1] >= 180 and k13_hdr_box[2] < 920
+        and k13_bot_xy[1] >= 1360 and (k13_bot_xy[0] + k13_bot_im.width) < 920 and (k13_bot_xy[1] + k13_bot_im.height) < 1480
+        and k13_bbox[1] >= 180 and k13_bbox[2] < 920 and k13_bbox[3] < 1370
+        and k14_tbox[1] >= 365 and k14_tbox[2] < 920
+        and k14_cs_box[1] >= 180 and k14_cs_box[2] < 920 and k14_cs_box[3] < 1480
+        and k14_bd_box[2] < 920
+    )
+
+    k12_v3_story = {
+        "stage": "script", "issue": 994, "date": "2026-12-28",
+        "title": "若い男には絶対に出せない…女性が本能レベルで沼る「40代50代男性の色気」TOP5",
+        "source": "恋愛行動心理学・対人魅力研究", "style": "kotoba",
+        "speaker": "aivis:まお/おちつき",
+        "masthead": "若い男には絶対出せない\n大人の男の色気\nTOP5",
+        "keywords": ["第1位", "ドーパミン", "余裕", "本能"],
+        "pace": {"speed": 1.20, "line_pause": 0.05, "scene_pause": 0.12}, "voice": 2.4,
+        "fx": {"motion": True, "depth": True, "text": True, "face": True, "enhance": True},
+        "searches": ["music:file:stories/media/music/kotoba-modern-rhodes.mp3", "file:stories/media/k12/shot_01.jpg"],
+        "music": {"pick": "1-1", "volume": 0.25},
+        "scenes": [
+            {"label": "導入", "lines": [
+                {"text": "実は女性が本能で惹かれるのは若さより大人の余裕です。", "say": "じつはじょせいがほんのうでひかれるのはわかさよりおとなのよゆうです。"},
+                {"text": "特に第1位は、本人が無意識でやっている仕草です。", "say": "とくにだいいちいは、ほんにんがむいしきでやっているしぐさです。"},
+            ]},
+            {"label": "5位", "lines": [
+                {"text": "第5位、話すスピードがゆっくりで焦らない。", "say": "だいごい、はなすスピードがゆっくりであせらない。", "yellow": True},
+                {"text": "早口でまくし立てず、落ち着いた低音で言葉を置く。", "say": "はやくちでまくしたてず、おちついたていおんでことばをおく。"},
+                {"text": "女性は「この人の隣は安心できる」と感じます。", "say": "じょせいはこのひとのとなりはあんしんできるとかんじます。"},
+            ]},
+            {"label": "4位", "lines": [
+                {"text": "第4位、自分の武勇伝や過去の自慢を一切しない。", "say": "だいよんい、じぶんのぶゆうでんやかこのじまんをいっさいしない。", "yellow": True},
+                {"text": "聞かれるまで黙っている謙虚さが逆に底知れない。", "say": "きかれるまでだまっているけんきょさがぎゃくにそこしれない。"},
+                {"text": "その余白が女性の脳にドーパミンを分泌させます。", "say": "そのよはくがじょせいののうにドーパミンをぶんぴつさせます。"},
+            ]},
+            {"label": "3位", "lines": [
+                {"text": "第3位、店員さんや年下への態度が驚くほど丁寧。", "say": "だいさんい、てんいんさんやとししたへのたいどがおどろくほどていねい。", "yellow": True},
+                {"text": "誰に対しても威張らず「ありがとう」と目を見て言う。", "say": "だれにたいしてもいばらずありがとうとめをみていう。"},
+                {"text": "その品格を見た瞬間、ただのおじさんから抜け出します。", "say": "そのひんかくをみたしゅんかん、ただのおじさんからぬけだします。"},
+            ]},
+            {"label": "2位", "lines": [
+                {"text": "第2位、相手の話を遮らず最後まで笑顔で聴ける。", "say": "だいにい、あいてのはなしをさえぎらずさいごまでえがおできける。", "yellow": True},
+                {"text": "アドバイスを押しつけず「大変だったね」と受け止める。", "say": "アドバイスをおしつけずたいへんだったねとうけとめる。"},
+                {"text": "この包容力に女性は「もっと話したい」と沼ります。", "say": "このほうようりょくにじょせいはもっとはなしたいとぬまります。"},
+            ]},
+            {"label": "1位", "lines": [
+                {"text": "そして第1位、追いかけるのに執着を見せない距離感。", "say": "そしてだいいちい、おいかけるのにしゅうちゃくをみせないきょりかん。", "strong": True},
+                {"text": "一緒にいる時は優しいのに、自分の時間も楽しんでいる。", "say": "いっしょにいるときはやさしいのに、じぶんのじかんもたのしんでいる。"},
+                {"text": "その自立した背中に女性は本能レベルで惹かれます。", "say": "そのじりつしたせなかにじょせいはほんのうレベルでひかれます。"},
+                {"text": "追われない余裕こそが最強の大人の色気なのです。", "say": "おわれないよゆうこそがさいきょうのおとなのいろけなのです。"},
+                {"text": "焦らない男ほど本命として長く愛され続けます。", "say": "あせらないおとこほどほんめいとしてながくあいされつづけます。"},
+                {"text": "清潔感と心の余裕は何歳からでも確実に磨けます。", "say": "せいけつかんとこころのよゆうはなんさいからでもかくじつにみがけます。"},
+                {"text": "あなたの周りにこんな素敵な大人はいますか？", "say": "あなたのまわりにこんなすてきなおとなはいますか？"},
+            ]},
+        ],
+    }
+    k13_v3_story = {
+        "stage": "script", "issue": 995, "date": "2026-12-28",
+        "title": "仲がいい人ほど突然壊れやすい…50代からの人間関係が一生続く人が守っている「3つの距離感」",
+        "source": "対人社会心理学・パーソナルスペース研究", "style": "otona",
+        "masthead": "仲がいい人ほど\n突然壊れやすい本当の理由",
+        "kicker": "親しき仲にも「踏み込まない礼儀」を",
+        "pace": {"speed": 1.19, "line_pause": 0.06, "scene_pause": 0.12}, "voice": 2.4,
+        "fx": {"motion": True, "depth": True, "text": True, "face": True, "enhance": True},
+        "searches": ["music:file:stories/media/music/kotoba-modern-rhodes.mp3", "file:stories/media/k13/shot_01.jpg"],
+        "music": {"pick": "1-1", "volume": 0.25},
+        "scenes": [
+            {"label": "導入", "evidence": "出典：対人社会心理学・境界線（バウンダリー）研究", "lines": [
+                {"text": "実は関係が壊れるのは、嫌いになったからではなく近づきすぎたからです。", "say": "じつはかんけいがこわれるのは、きらいになったからではなくちかづきすぎたからです。"},
+                {"text": "50代からご縁が長く続く人は、親しい相手ほど3つの境界線を守っています。", "say": "ごじゅうだいからごえんがながくつづくひとは、したしいあいてほどみっつのきょうかいせんをまもっています。"},
+            ]},
+            {"label": "1つ目", "lines": [
+                {"text": "1つ目は、相手の家庭やお金の事情に絶対踏み込まないことです。", "say": "ひとつめは、あいてのかていやおかねのじじょうにぜったいふみこまないことです。", "yellow": True},
+                {"text": "「仲がいいから何でも話すべき」と思い込むと、そこから小さな比較が始まります。", "say": "なかがいいからなんでもはなすべきとおもいこむと、そこからちいさなひかくがはじまります。"},
+                {"text": "聞かれない限り詮索しない沈黙こそが、大人同士の最高の思いやりです。", "say": "きかれないかぎりせんさくしないちんもくこそが、おとなどうしのさいこうのおもいやりです。"},
+            ]},
+            {"label": "2つ目", "lines": [
+                {"text": "2つ目は、頼まれてもいないアドバイスを口にしないことです。", "say": "ふたつめは、たのまれてもいないアドバイスをくちにしないことです。", "yellow": True},
+                {"text": "善意の「あなたのためを思って」という言葉は、相手の自尊心を静かに傷つけます。", "say": "ぜんいのあなたのためをおもってということばは、あいてのじそんしんをしずかにきずつけます。"},
+                {"text": "ただ「そうだったんだね」と最後まで聴く人にだけ、人は本音を預けます。", "say": "ただそうだったんだねとさいごまできくひとにだけ、ひとはほんねをあずけます。"},
+            ]},
+            {"label": "3つ目", "lines": [
+                {"text": "3つ目は、誘いを断ることに一切の罪悪感を持たない関係です。", "say": "みっつめは、さそいをことわることにいっさいのざいあくかんをもたないかんけいです。", "yellow": True},
+                {"text": "気が乗らない日に無理して会うと、帰り道にどっと疲れと不満が残ります。", "say": "きがのらないひにむりしてあうと、かえりみちにどっとつかれとふまんがのこります。"},
+                {"text": "「また今度ね」と笑って断れる距離感があってこそ、ご縁は10年続きます。", "say": "またこんどねとわらってことわれるきょりかんがあってこそ、ごえんはじゅうねんつづきます。"},
+            ]},
+            {"label": "冷たい人", "lines": [
+                {"text": "一見あっさりして少し冷たく見える人ほど、実は一番誠実な人です。", "say": "いっけんあっさりしてすこしつめたくみえるひとほど、じつはいちばんせいじつなひとです。"},
+                {"text": "逆に誰とでも急接近する人ほど、少しの誤解で激しい恨みに変わります。", "say": "ぎゃくにだれとでもきゅうせっきんするひとほど、すこしのごかいではげしいうらみにかわります。"},
+                {"text": "適切な距離を保つことは冷たさではなく、ご縁を壊さない知恵なのです。", "say": "てきせつなきょりをたもつことはつめたさではなく、ごえんをこわさないちえなのです。"},
+            ]},
+            {"label": "結び", "lines": [
+                {"text": "腹八分目の食事が体を守るように、腹七分目の距離感が心を守ります。", "say": "はらはちぶんめのしょくじがからだをまもるように、はらななぶんめのきょりかんがこころをまもります。"},
+                {"text": "近づきすぎない風通しの良さが、50代からの人生を驚くほど軽くします。", "say": "ちかづきすぎないかぜとおしのよさが、ごじゅうだいからのじんせいをおどろくほどかるくします。"},
+                {"text": "あなたは友人付き合いで「ここからは踏み込まない」と決めた線はありますか？", "say": "あなたはゆうじんづきあいでここからはふみこまないときめたせんはありますか？"},
+            ]},
+        ],
+    }
+    k14_v3_story = {
+        "stage": "script", "issue": 996, "date": "2026-12-28",
+        "title": "四国と九州の間はたった「14キロ」しかないのに…なぜ橋も海底トンネルも1本も存在しないのか？",
+        "source": "国土地理院 沿岸海域地形図・海上保安庁水路データ", "style": "chiri",
+        "kicker": "日本の地図ミステリー",
+        "masthead": "四国と九州はたった14キロ\nなぜ橋もトンネルもない？",
+        "keywords": ["14キロ", "450メートル", "東京タワー", "中央構造線"],
+        "pace": {"speed": 1.21, "line_pause": 0.05, "scene_pause": 0.11}, "voice": 2.4,
+        "fx": {"motion": True, "text": True, "enhance": True},
+        "searches": ["music:file:stories/media/music/chiri-pulse-discovery.mp3", "wiki:豊予海峡"],
+        "music": {"pick": "1-1", "volume": 0.24},
+        "chiri": {
+            "canvases": {"houyo": {"box": [131.5, 32.9, 132.7, 33.7], "z": 9, "source": "gsi"}},
+            "polygons": {"ehime": {"pref": "愛媛県", "color": "#ff9f0a"}, "oita": {"pref": "大分県", "color": "#38bdf8"}},
+        },
+        "scenes": [
+            {"label": "14kmの空白", "map": {"canvas": "houyo", "from": [132.02, 33.28, 120.0], "to": [132.02, 33.28, 52.0], "zoom_curve": "hook_slam",
+             "layers": [{"poly": "ehime"}, {"poly": "oita"}], "impact": {"kind": "danger_circle", "at": [132.02, 33.28], "big": "橋ゼロ", "sub": "わずか14km"}},
+             "lines": [{"text": "四国と九州の間はたった14キロしかないのに、なぜ橋もトンネルも1本もないのか？", "say": "しこくときゅうしゅうのあいだはたったじゅうよんキロしかないのに、なぜはしもトンネルもいっぽんもないのか？"},
+                       {"text": "本州と四国の間には巨大な橋が3本も架かっているのに、ここだけは完全に途切れています。", "say": "ほんしゅうとしこくのあいだにはきょだいなはしがさんぼんもかかっているのに、ここだけはかんぜんにとぎれています。"}]},
+            {"label": "佐田岬と佐賀関", "value": "手を伸ばせば届く距離", "headline": "愛媛・佐田岬と大分・佐賀関のわずか14km",
+             "map": {"canvas": "houyo", "from": [132.02, 33.28, 52.0], "to": [132.02, 33.28, 34.0], "layers": [{"poly": "ehime"}, {"poly": "oita"}]},
+             "lines": [{"text": "地図を拡大すると、愛媛県の細長い佐田岬と大分県の佐賀関が今にもくっつきそうに迫っています。", "say": "ちずをかくだいすると、えひめけんのほそながいさだみさきとおおいたけんのさがのせきがいまにもくっつきそうにせまっています。"},
+                       {"text": "晴れた日には肉眼で対岸の街並みがはっきり見えるほど近い場所です。", "say": "はれたひにはにくがんでたいがんのまちなみがはっきりみえるほどちかいばしょです。"}]},
+            {"label": "海底450mの崖", "value": "東京タワーが沈む深さ", "headline": "水深450mの巨大海釜が橋脚を拒む",
+             "map": {"canvas": "houyo", "from": [132.02, 33.28, 34.0], "to": [132.02, 33.28, 30.0], "layers": [{"poly": "ehime"}, {"poly": "oita"}],
+                     "cross_section": {"title": "豊予海峡の海底断面", "points": [[0, 0], [4, -195], [9, -450], [14, 0]], "marker": {"depth": -333, "label": "東京タワー (-333m)"}}},
+             "lines": [{"text": "最大の理由は海の底です。実は豊予海峡の海底は深さ450メートルもの巨大な谷になっています。", "say": "さいだいのりゆうはうみのそこです、じつはほうよかいきょうのかいていはふかさよんひゃくごじゅうメートルものきょだいなたにになっています。"},
+                       {"text": "高さ333メートルの東京タワーが丸ごと沈んでしまう深さのため、海に橋の柱を立てられません。", "say": "たかささんびゃくさんじゅうさんメートルのとうきょうタワーがまるごとしずんでしまうふかさのため、うみにはしのはしらをたてられません。"},
+                       {"text": "明石海峡大橋の海ですら水深110メートルほどなので、その4倍以上という異常な深さです。", "say": "あかしかいきょうおおはしのうみですらすいしんひゃくじゅうメートルほどなので、そのよんばいいじょうといういじょうなふかさです。"}]},
+            {"label": "なぜ深いか", "value": "1日2回の猛烈な潮流", "headline": "関サバ・関アジを育む時速13kmの激流",
+             "map": {"canvas": "houyo", "from": [132.02, 33.28, 30.0], "to": [132.02, 33.28, 40.0], "layers": [{"poly": "ehime"}, {"poly": "oita"}]},
+             "lines": [{"text": "瀬戸内海と太平洋の海水が狭い14キロの隙間に押し寄せ、猛烈な激流が海底を削り取りました。", "say": "せとないかいとたいへいようのかいすいがせまいじゅうよんキロのすきまにおしよせ、もうれつなげきりゅうがかいていをけずりとりました。"},
+                       {"text": "この激しい潮流に揉まれるおかげで、日本最高級のブランド魚「関サバ・関アジ」が育ちます。", "say": "このはげしいちょうりゅうにもまれるおかげで、にほんさいこうきゅうのブランドぎょせきサバやせきアジがそだちます。"}]},
+            {"label": "海底トンネルは", "value": "日本最大の活断層", "headline": "中央構造線が海峡の真下を直撃",
+             "lines": [{"text": "では青函トンネルのように、海の底のさらに下へトンネルを掘ればいいと思うかもしれません。", "say": "ではせいかんトンネルのように、うみのそこのさらにしたへトンネルをほればいいとおもうかもしれません。"},
+                       {"text": "ところがこの海峡の真下には、日本最大級の活断層「中央構造線」がど真ん中を走っています。", "say": "ところがこのかいきょうのましたには、にほんさいだいきゅうのかつだんそうちゅうおうこうぞうせんがどまんなかをはしっています。"},
+                       {"text": "しかも深さ450メートルを潜るには、両岸から40キロ以上も緩やかな坂道を掘る必要があります。", "say": "しかもふかさよんひゃくごじゅうメートルをもぐるには、りょうがんからよんじゅっキロいじょうもゆるやかなさかみちをほるひつようがあります。"}]},
+            {"label": "建設費", "value": "総工費は数兆円の壁", "headline": "フェリー70分が担う海の国道197号",
+             "map": {"canvas": "houyo", "from": [132.02, 33.28, 40.0], "to": [132.02, 33.28, 60.0], "layers": [{"poly": "ehime"}, {"poly": "oita"}]},
+             "lines": [{"text": "建設費は少なくとも数兆円に膨れ上がる一方、四国西部の人口では採算が取れないと判断されました。", "say": "けんせつひはすくなくともすうちょうえんにふくれあがるいっぽう、しこくせいぶのじんこうではさいさんがとれないとはんだんされました。"},
+                       {"text": "そのため現在も国道197号の海上区間として、フェリーが70分で両岸を結んでいます。", "say": "そのためげんざいもこくどうひゃくきゅうじゅうななごうのかいじょうくかんとして、フェリーがななじゅっぷんでりょうがんをむすんでいます。"}]},
+            {"label": "議論", "value": "もし繋がれば15分", "headline": "四国新幹線構想の最大の鍵",
+             "map": {"canvas": "houyo", "from": [132.02, 33.28, 60.0], "to": [132.02, 33.28, 95.0], "layers": [{"poly": "ehime"}, {"poly": "oita"}]},
+             "lines": [{"text": "もし将来この14キロが新幹線トンネルで繋がれば、大分と松山はわずか15分で直結します。", "say": "もししょうらいこのじゅうよんキロがしんかんせんトンネルでつながれば、おおいたとまつやまはわずかじゅうごふんでちょっけつします。"},
+                       {"text": "たった14キロの海の下に、東京タワーを超える深海と巨大断層が隠れていました。", "say": "たったじゅうよんキロのうみのしたに、とうきょうタワーをこえるしんかいときょだいだんそうがかくれていました。"},
+                       {"text": "あなたの住んでいる県にも「近いのに橋や鉄道が繋がっていない場所」はありますか？", "say": "あなたのすんでいるけんにもちかいとにはしやてつどうがつながっていないばしょはありますか？".replace("ちかいとに", "ちかいのに")}]},
+        ],
+    }
+
+    checks.append((
+        b4_safe_ok
+        and not custom.validate(dict(k12_v3_story), name="2026-12-28-kenh12-otona-iroki")
+        and not custom.validate(dict(k13_v3_story), name="2026-12-28-kenh13-kyorikan")
+        and not custom.validate(dict(k14_v3_story), name="2026-12-28-kenh14-houyo")
+        and any("elderly U70 sentimental essay" in p for p in kotoba_mod.kotoba_v2_problems({
+            **k12_v3_story, "title": "定年退職の日、38年間無口だった夫の一言",
+        }))
+        and any("music.volume" in p for p in custom.kotoba_problems({
+            **k13_v3_story, "music": {"pick": "1-1", "volume": 0.68},
+        }))
+        and any("marital/in-law family topic" in p for p in custom.kotoba_problems({
+            **k13_v3_story, "title": "50代で夫が一瞬で冷める義母との距離感",
+        }))
+        and any("AI lyrical/essay cliché" in p for p in custom.chiri_problems({
+            **k14_v3_story,
+            "scenes": [*k14_v3_story["scenes"][:-1], {**k14_v3_story["scenes"][-1], "lines": [
+                {"text": "その歴史がくっきりと刻まれているのです。", "say": "そのれきしがくっきりときざまれているのです。"},
+            ]}],
+        }))
+        and any("sleepy classical Bach" in p for p in custom.chiri_problems({
+            **k14_v3_story, "searches": ["music:file:stories/media/music/bach-prelude-c-warm.mp3"],
+        })),
+        "Batch 4 locks K12 kotoba v3.0, K13 otona v3.0 Editorial Washi, and K14 chiri v3.0 + cross_section Safe-Zone & 5 Hard Viral Script Laws",
     ))
 
     failed = [what for passed, what in checks if not passed]

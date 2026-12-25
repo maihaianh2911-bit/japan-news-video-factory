@@ -1,0 +1,3 @@
+Title: Map Discovery Kalimba Pulse (Original Procedural Synthesis)
+Creator: japan-news-video-factory (tools/gen_psych_bgm.py)
+License: CC0 1.0 Public Domain

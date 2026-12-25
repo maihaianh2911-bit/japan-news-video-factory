@@ -52,23 +52,39 @@ FALLBACK_SANS = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
 
 NO_HEAD = set("、，。．」』）】！？!?ー〜…・っゃゅょぁぃぅぇぉゎッャュョァィゥェォヮ")
 NO_TAIL = set("「『（【")
-RANK_RE = re.compile(r"^(?:そして|特に)?(?:第?[0-9０-９一二三四五六七八九十]+位|[1-9１-９]つ目)")
-POSTER_BADGE_RE = re.compile(r"^(?:TOP|ワースト)\s*[0-9０-９]+$|^[0-9０-９]+選$", re.I)
+RANK_RE = re.compile(r"^(?:そして|特に)?(?:第?[0-9０-９一二三四五六七八九十]+位|[1-9１-９]つ目|[①②③④⑤])")
+POSTER_BADGE_RE = re.compile(r"^(?:TOP|ワースト)\s*[0-9０-９]+$|^[0-9０-９]+選$|^[0-9０-９]+段階$", re.I)
+POSTER_STAMP_RE = re.compile(r"^【([^】]{2,8})】$")
+PURE_SAY_BAD_RE = re.compile(r"[\u4e00-\u9fffA-Za-z0-9０-９]")
 
 KOTOBA_V2_FROM = "2026-12-28"
 KOTOBA_BANNED_SLEEPY_BGM = ("bach-prelude", "satie-gymnopedie", "satie-gnossienne", "owner-flute", "fluffing-a-duck")
+KOTOBA_U70_ESSAY_BANNED = ("定年退職の日", "38年間", "老後の夫婦", "遺言", "お墓", "仏壇", "孫が")
+KOTOBA_PSYCH_ANCHORS = (
+    "本音", "心理", "脳", "ドーパミン", "PEA", "効果", "本能", "プライド",
+    "冷め", "惚れ", "余裕", "サイン", "無意識", "オキシトシン", "ホルモン", "愛情",
+)
 KOTOBA_RED_PHRASES = (
-    "第1位", "１位", "1位", "ATMなのかな", "ATM", "家政婦",
+    "第1位", "１位", "1位", "④", "4つ目", "ATMなのかな", "ATM", "家政婦",
     "二度と手伝いません", "二度と", "一生忘れない", "一生忘れ",
     "一瞬で冷め", "心が冷め", "冷めきって", "居場所がなくな", "居場所がない",
     "帰りたくなくなる", "帰りたくなくな", "無理、ダサい", "ダサい", "キモい",
     "絶対にNG", "要注意", "浮気", "離婚", "他人", "地獄", "限界", "アウト",
-    "老けて見", "ドン引き", "嫌われ", "見下し", "プライドを傷",
+    "老けて見", "ドン引き", "嫌われ", "見下し", "プライドを傷", "悪用厳禁", "本能", "色気",
 )
 KOTOBA_GOLD_PHRASES = (
     "第5位", "第4位", "第3位", "第2位", "5位", "4位", "3位", "2位",
+    "①", "②", "③", "1つ目", "2つ目", "3つ目",
     "惚れ直", "100%", "百パーセント", "本命", "沼る", "沼らせ", "沼られ",
-    "いつもありがとう", "おかえり", "手放せない", "愛され", "家に",
+    "いつもありがとう", "おかえり", "手放せない", "愛され",
+    "余裕", "ギャップ", "特別扱い", "ドーパミン", "PEA", "単純接触", "清潔感", "聞き上手",
+)
+OTONA_RED_PHRASES = (
+    "距離を置", "離れる", "壊れやすい", "危険", "要注意", "後悔", "消耗", "限界", "不機嫌", "支配", "見下",
+)
+OTONA_GOLD_RE = re.compile(
+    r"(?:50|60|40|70)代|第[0-9０-９一二三四五]+位|[1-5１-５]つ目|[①②③④⑤]"
+    r"|[0-9０-９,]+(?:万|千)?(?:人|年|歳|割|%|％|倍|選|秒|分)"
 )
 SHOWA_SAFE_CX = 486
 SHOWA_SAFE_RIGHT = 892
@@ -152,7 +168,10 @@ def _wrap_japanese(text: str, max_chars: int = 16, max_rows: int = 3) -> list[st
     from .jp_wrap import split_balanced_rows
     clean = (text or "").strip()
     if "\n" in clean:
-        return [r.strip() for r in clean.splitlines() if r.strip()][:max_rows]
+        pre_rows = [r.strip() for r in clean.splitlines() if r.strip()]
+        if pre_rows and len(pre_rows) <= max_rows and all(len(r) <= max_chars + 1 for r in pre_rows):
+            return pre_rows[:max_rows]
+        clean = "".join(pre_rows)
     if len(clean) <= max_chars:
         return [clean]
     return split_balanced_rows(
@@ -397,13 +416,36 @@ def _cached_glass_pill_rows(clean: str, variant: str, fill_hex: str, keywords: t
     while base_sz > min_sz and any(measure_text(r, font_path, base_sz) > max_row_px for r in rows):
         base_sz -= 2
 
-    if variant in ("kotoba", "showa_cinema"):
-        seg_fn = _segment_kotoba_row if variant == "kotoba" else _segment_showa_row
+    if variant in ("kotoba", "showa_cinema", "otona"):
+        def _segment_otona_row(row_text: str, base_hex: str, kw: tuple[str, ...] = ()) -> tuple[tuple[str, str], ...]:
+            if not row_text:
+                return (("", base_hex),)
+            n = len(row_text)
+            cols = [base_hex] * n
+            for m in re.finditer(r"[「『][^」』]+[」』]", row_text):
+                for i_c in range(m.start(), m.end()):
+                    cols[i_c] = "#f4c87a"
+            for m in OTONA_GOLD_RE.finditer(row_text):
+                for i_c in range(m.start(), m.end()):
+                    cols[i_c] = "#f4c87a"
+            for rp in tuple(k for k in kw if k) + OTONA_RED_PHRASES:
+                for m in re.finditer(re.escape(rp), row_text):
+                    for i_c in range(m.start(), m.end()):
+                        cols[i_c] = "#ff6b6b"
+            segs: list[tuple[str, str]] = []
+            st_i = 0
+            for i_c in range(1, n + 1):
+                if i_c == n or cols[i_c] != cols[st_i]:
+                    segs.append((row_text[st_i:i_c], cols[st_i]))
+                    st_i = i_c
+            return tuple(segs)
+
+        seg_fn = _segment_kotoba_row if variant == "kotoba" else (_segment_otona_row if variant == "otona" else _segment_showa_row)
         active_rows = tuple(
             render_multicolor_line_rgba(
                 seg_fn(r, fill_hex, keywords),
                 font_path, base_sz,
-                stroke_fill="#05070b" if variant == "kotoba" else "#120b06", stroke_width=sw,
+                stroke_fill="#05070b" if variant != "showa_cinema" else "#120b06", stroke_width=sw,
                 shadow_blur=6.0, shadow_offset=(0, 3), shadow_alpha=168, pad=12,
             )
             for r in rows
@@ -445,17 +487,18 @@ def _draw_glass_pill_caption(frame: Image.Image, text: str, variant: str, fill_h
     rows, base_sz, pale_rows, active_rows = _cached_glass_pill_rows(clean, variant, fill_hex, kw_tuple)
     max_rw = max(im.width for im in active_rows)
     line_step = base_sz + (16 if variant == "kotoba" else 18)
-    max_pill_w = 776 if variant == "kotoba" else 764
+    max_pill_w = 764
     pill_w = min(max_pill_w, max(340, max_rw + (44 if variant == "kotoba" else 52)))
     pill_h = len(rows) * line_step + (32 if variant == "kotoba" else 38)
-    y_center = 1075 if variant == "kotoba" else (1210 if variant == "otona" else 1320)
+    y_center = 1075 if variant == "kotoba" else (1170 if variant == "otona" else 1320)
 
     pop_dur = 0.10 if variant == "kotoba" else 0.14
     pop = ease(min(1.0, max(0.0, age / pop_dur)))
     y_shift = int(round((6 if variant == "kotoba" else 8) * (1.0 - pop)))
-    pill_cx = (W // 2) if variant == "kotoba" else SHOWA_SAFE_CX
-    x0 = max(44, min(SHOWA_SAFE_RIGHT - pill_w, pill_cx - pill_w // 2)) if variant != "kotoba" else (W - pill_w) // 2
-    y0 = max(188, min(1456 - pill_h, y_center - pill_h // 2 + y_shift))
+    pill_cx = SHOWA_SAFE_CX
+    x0 = max(44, min(SHOWA_SAFE_RIGHT - pill_w, pill_cx - pill_w // 2))
+    max_y_bot = 1352 if variant == "otona" else 1456
+    y0 = max(188, min(max_y_bot - pill_h, y_center - pill_h // 2 + y_shift))
 
     pill_box = Image.new("RGBA", (pill_w, pill_h), (0, 0, 0, 0))
     d = ImageDraw.Draw(pill_box)
@@ -526,14 +569,21 @@ def _draw_center_hook(frame: Image.Image, text: str, age: float, poster_title: s
     if not rows:
         return
 
+    stamp_txt = ""
+    if rows and POSTER_STAMP_RE.match(rows[0]):
+        stamp_txt = POSTER_STAMP_RE.match(rows[0]).group(1)
+        rows = rows[1:]
+    if not rows:
+        return
+
     has_badge = len(rows) >= 2 and bool(POSTER_BADGE_RE.match(rows[-1]))
     body_rows = rows[:-1] if has_badge else rows
     sz = 72
-    while sz > 46 and any(measure_text(r, font_path, sz) > 728 for r in body_rows):
+    while sz > 46 and any(measure_text(r, font_path, sz) > 712 for r in body_rows):
         sz -= 2
     badge_sz = min(100, sz + 26)
     if has_badge:
-        while badge_sz > 58 and measure_text(rows[-1], font_path, badge_sz) > 728:
+        while badge_sz > 58 and measure_text(rows[-1], font_path, badge_sz) > 712:
             badge_sz -= 2
 
     pop = ease(min(1.0, max(0.0, age / 0.16)))
@@ -566,10 +616,19 @@ def _draw_center_hook(frame: Image.Image, text: str, age: float, poster_title: s
         rendered.append((im, gap))
 
     total_h = sum(g for _, g in rendered)
-    y_cur = max(210, 895 - total_h // 2 + int(round(14 * (1.0 - pop))))
+    y_cur = max(210, min(1450 - total_h, 975 - total_h // 2 + int(round(14 * (1.0 - pop)))))
     rgba = frame.convert("RGBA")
+    if stamp_txt:
+        st_im = render_japanese_line_rgba(stamp_txt, font_path, 34, fill="#fff8eb", stroke_fill="#5c0808", stroke_width=0.0, shadow_blur=0.0, pad=6)
+        sw_box, sh_box = st_im.width + 32, st_im.height + 16
+        stamp_card = Image.new("RGBA", (sw_box + 16, sh_box + 16), (0, 0, 0, 0))
+        sd = ImageDraw.Draw(stamp_card)
+        sd.rounded_rectangle((6, 6, 6 + sw_box, 6 + sh_box), radius=8, fill=(198, 22, 22, 240), outline=(255, 224, 130, 245), width=3)
+        stamp_card.alpha_composite(st_im, (6 + 16, 6 + 8))
+        rot = stamp_card.rotate(6, expand=True, resample=Image.Resampling.BICUBIC)
+        rgba.alpha_composite(rot, (68, max(190, y_cur - rot.height + 8)))
     for im, gap in rendered:
-        px = max(148, min(932 - im.width, (W - im.width) // 2))
+        px = max(48, min(SHOWA_SAFE_RIGHT - im.width, SHOWA_SAFE_CX - im.width // 2))
         rgba.alpha_composite(im, (px, y_cur))
         y_cur += gap
     frame.paste(rgba.convert("RGB"))
@@ -604,21 +663,61 @@ def _top_header_parts(variant: str, masthead: str, kicker: str, era: str) -> tup
                 im = render_japanese_line_rgba(r, font_path, sz, fill="#fff9eb" if idx == 0 else "#ffd966", stroke_fill="#140d07", stroke_width=6.0, shadow_blur=10.0, pad=12)
                 tx = max(42, min(SHOWA_SAFE_RIGHT - im.width, SHOWA_SAFE_CX - im.width // 2))
                 title_lay.alpha_composite(im, (tx, 262 + idx * (sz + 14)))
-    else:  # otona
-        if kicker:
-            k_im = render_japanese_line_rgba(kicker, font_path, 32, fill="#f3cfa4", stroke_fill="#080b12", stroke_width=3.5, shadow_blur=6.0, pad=8)
-            kx = max(42, min(SHOWA_SAFE_RIGHT - k_im.width, SHOWA_SAFE_CX - k_im.width // 2))
-            badge_lay.alpha_composite(k_im, (kx, 194))
-        if masthead:
-            rows = _wrap_japanese(masthead, max_chars=14, max_rows=2)
-            sz = 52
-            while sz > 36 and any(measure_text(r, font_path, sz) > 756 for r in rows):
-                sz -= 2
-            for idx, r in enumerate(rows):
-                im = render_japanese_line_rgba(r, font_path, sz, fill="#f8f5ef" if idx == 0 else "#f4c87a", stroke_fill="#070a10", stroke_width=5.5, shadow_blur=10.0, pad=12)
-                tx = max(42, min(SHOWA_SAFE_RIGHT - im.width, SHOWA_SAFE_CX - im.width // 2))
-                title_lay.alpha_composite(im, (tx, 248 + idx * (sz + 14)))
+    else:  # otona v3.0 Editorial Washi-Ivory Top Card (@tosi_hitomote 514K x @de.lyogolyogo1 571K) — 100% distinct from showa_cinema
+        card_x0, card_y0, card_x1 = 46, 192, SHOWA_SAFE_RIGHT - 4
+        rows = _wrap_japanese(masthead or kicker or "大人の人間心理", max_chars=14, max_rows=2)
+        sz = 46
+        while sz > 32 and any(measure_text(r, font_path, sz) > (card_x1 - card_x0 - 52) for r in rows):
+            sz -= 2
+        card_h = 34 + len(rows) * (sz + 14)
+        td = ImageDraw.Draw(title_lay)
+        td.rounded_rectangle((card_x0 + 3, card_y0 + 5, card_x1 + 3, card_y0 + card_h + 5), radius=16, fill=(0, 0, 0, 118))
+        td.rounded_rectangle((card_x0, card_y0, card_x1, card_y0 + card_h), radius=16, fill=(250, 247, 240, 244), outline=(198, 186, 164, 255), width=3)
+        td.line((card_x0 + 20, card_y0 + 8, card_x1 - 20, card_y0 + 8), fill=(184, 51, 26, 190), width=2)
+        for idx, r in enumerate(rows):
+            segs = []
+            cols = ["#161822"] * len(r)
+            for m in re.finditer(r"[「『][^」』]+[」』]|(?:50|60|40)代|[0-9０-９]+(?:選|つ|年|人|割|%|％)", r):
+                for ic in range(m.start(), m.end()):
+                    cols[ic] = "#b8331a"
+            if idx == 1 and all(c == "#161822" for c in cols):
+                cols = ["#b8331a"] * len(r)
+            s0 = 0
+            for ic in range(1, len(r) + 1):
+                if ic == len(r) or cols[ic] != cols[s0]:
+                    segs.append((r[s0:ic], cols[s0]))
+                    s0 = ic
+            im = render_multicolor_line_rgba(tuple(segs) or ((r, "#161822"),), font_path, sz, stroke_fill="#faf7f0", stroke_width=0.0, shadow_blur=0.0, pad=6)
+            tx = max(card_x0 + 14, min(card_x1 - 14 - im.width, SHOWA_SAFE_CX - im.width // 2))
+            title_lay.alpha_composite(im, (tx, card_y0 + 15 + idx * (sz + 12)))
+        if era:
+            ev_im = render_japanese_line_rgba(era, _pick_font_path("gothic"), 24, fill="#f8fafc", stroke_fill="#090d16", stroke_width=0.0, shadow_blur=0.0, pad=4)
+            ew = min(card_x1 - card_x0, ev_im.width + 32)
+            ey = card_y0 + card_h + 10
+            d.rounded_rectangle((card_x0, ey, card_x0 + ew, ey + 40), radius=10, fill=(15, 23, 42, 224), outline=(212, 195, 163, 210), width=2)
+            badge_lay.alpha_composite(ev_im, (card_x0 + 16, ey + 6))
     return badge_lay, title_lay
+
+
+@lru_cache(maxsize=24)
+def _otona_bottom_pill(takeaway: str) -> tuple[Image.Image, tuple[int, int]]:
+    """Bottom Washi-Ivory Takeaway Pill (`y = 1368..1438, x = 52..884 < 920`) pinning the psychological maxim."""
+    clean = " ".join((takeaway or "").splitlines()).strip()
+    if not clean:
+        return Image.new("RGBA", (1, 1), (0, 0, 0, 0)), (52, 1372)
+    font_path = _pick_font_path("mincho")
+    sz = 31
+    while sz > 21 and measure_text(clean, font_path, sz) > 760:
+        sz -= 2
+    txt_im = render_japanese_line_rgba(clean, font_path, sz, fill="#161822", stroke_fill="#faf7f0", stroke_width=0.0, shadow_blur=0.0, pad=6)
+    pw = min(832, max(360, txt_im.width + 52))
+    ph = 64
+    card = Image.new("RGBA", (pw, ph), (0, 0, 0, 0))
+    d = ImageDraw.Draw(card)
+    d.rounded_rectangle((0, 0, pw - 1, ph - 1), radius=32, fill=(250, 247, 240, 242), outline=(184, 51, 26, 225), width=3)
+    card.alpha_composite(txt_im, ((pw - txt_im.width) // 2, (ph - txt_im.height) // 2))
+    x0 = max(46, min(SHOWA_SAFE_RIGHT - pw, SHOWA_SAFE_CX - pw // 2))
+    return card, (x0, 1374)
 
 
 def _top_header_layer(variant: str, masthead: str, kicker: str, era: str, title_alpha: float = 1.0) -> Image.Image:
@@ -705,7 +804,7 @@ def kotoba_v2_problems(data: dict, extra_caption: str = "") -> list[str]:
     problems: list[str] = []
     scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
 
-    # 1. Mandatory 2-3 row Poster Hook `masthead` (e.g. "夫が一瞬で冷める\n妻の行動\nTOP5")
+    # 1. Mandatory 2-4 row Poster Hook `masthead` (optional leading 【悪用厳禁】 stamp + title + TOP5/4選/3選)
     mh = (data.get("masthead") or "").strip()
     mh_rows = [r.strip() for r in mh.splitlines() if r.strip()]
     if not (2 <= len(mh_rows) <= 4):
@@ -717,30 +816,59 @@ def kotoba_v2_problems(data: dict, extra_caption: str = "") -> list[str]:
         for idx, r in enumerate(mh_rows, 1):
             if len(r) > 13:
                 problems.append(f'"kotoba" v2.0 "masthead" line {idx} ({r!r}) must be <= 13 chars for giant poster type (got {len(r)})')
-        if not re.search(r"TOP\s*[0-9０-９]+|[0-9０-９]+選|ランキング|ワースト", mh, re.I):
-            problems.append('"kotoba" v2.0 "masthead" must end with a ranking hook badge (e.g. "TOP5" or "5選")')
+        if not re.search(r"TOP\s*[0-9０-９]+|[0-9０-９]+選|ランキング|ワースト|[0-9０-９]+段階", mh, re.I):
+            problems.append('"kotoba" v2.0 "masthead" must end with a ranking/progression hook badge (e.g. "TOP5", "5選", "4選", "3段階")')
 
-    # 2. Ultra-punchy card length (<= 32 chars) + TOP 5 countdown curiosity + Scene 1 #1 teaser
+    # 2. Ultra-punchy card length (<= 32 chars) + TOP 5 / 4選 / 3段階 countdown curiosity + Scene 1 top-item teaser + >=1-min lock
     all_lines: list[tuple[int, int, str]] = []
+    say_moras = 0
     for si, sc in enumerate(scenes, 1):
         for li, ln in enumerate(sc.get("lines") or [], 1):
             txt = (ln if isinstance(ln, str) else (ln.get("text") or "")).strip()
             all_lines.append((si, li, txt))
             if len(txt) > 32:
                 problems.append(f'scene {si}, line {li}: "kotoba" v2.0 requires punchy lines <= 32 chars for 64px center box (got {len(txt)} chars)')
+            if not isinstance(ln, dict) or not isinstance(ln.get("say"), str) or not ln["say"].strip() or PURE_SAY_BAD_RE.search(ln["say"]):
+                problems.append(f'scene {si}, line {li}: "kotoba" v2.0 requires an explicit pure-kana "say" (no Kanji/ASCII digits/letters) for exact AivisSpeech pronunciation & >=60s mora lock')
+            else:
+                s_clean = re.sub(r"[\s、。！？!?「」『』（）()…・ー〜,\.\-]", "", ln["say"])
+                say_moras += sum(0 if ch in "ゃゅょぁぃぅぇぉゎャュョァィゥェォヮ" else 1 for ch in s_clean) + ln["say"].count("ー")
+
+    if len(scenes) < 6:
+        problems.append(f'"kotoba" v2.0 requires >= 6 brisk scenes, got {len(scenes)}')
+    if len(all_lines) < 18:
+        problems.append(f'"kotoba" v2.0 requires >= 18 ultra-short lines (<= 32 chars) for high-tempo TikTok retention, got {len(all_lines)}')
+
+    tot_chars = sum(len(t) for _, _, t in all_lines)
+    if tot_chars < 420 or say_moras < 560:
+        problems.append(
+            f'"kotoba" v2.0 1-minute monetization lock requires >= 420 spoken chars and >= 560 pure-kana "say" moras '
+            f'(got {tot_chars} chars, {say_moras} moras)'
+        )
 
     blob = " ".join(t for _, _, t in all_lines)
-    has_rank1 = any(tok in blob for tok in ("第1位", "第１位", "1位", "１位", "第一位"))
-    has_mid_rank = any(tok in blob for tok in ("第3位", "第３位", "3位", "３位", "第三位", "第5位", "5位"))
-    if not (has_rank1 and has_mid_rank):
+    has_top5 = any(tok in blob for tok in ("第1位", "第１位", "1位", "１位", "第一位")) and any(
+        tok in blob for tok in ("第3位", "第３位", "3位", "３位", "第5位", "5位")
+    )
+    has_4sen = any(tok in blob for tok in ("④", "4つ目", "４つ目", "第4位")) and any(tok in blob for tok in ("①", "1つ目", "１つ目"))
+    has_3stage = any(tok in blob for tok in ("③", "3つ目", "一番深い", "最大の理由")) and any(tok in blob for tok in ("①", "1つ目"))
+    if not (has_top5 or has_4sen or has_3stage):
         problems.append(
-            '"kotoba" v2.0 requires TOP 5 / countdown ranking structure (第5位 → 第1位) '
+            '"kotoba" v2.0 requires structured ranking/progression (第5位→第1位, ①→④ 4選, or 1つ目→3つ目 deep decode) '
             "and forbids flat one-note U70 moral essays"
         )
     if scenes:
         sc1_blob = " ".join((ln if isinstance(ln, str) else (ln.get("text") or "")).strip() for ln in (scenes[0].get("lines") or []))
-        if not any(tok in sc1_blob for tok in ("第1位", "第１位", "1位", "１位", "一位")):
-            problems.append('scene 1: "kotoba" v2.0 must tease Rank #1 ("特に第1位は…") in the opening 5s to lock retention')
+        if not any(tok in sc1_blob for tok in ("第1位", "第１位", "1位", "１位", "一位", "④", "4つ目", "最後", "3つ目")):
+            problems.append('scene 1: "kotoba" v2.0 must tease the climax item ("特に第1位は…" / "特に4つ目は…") in the opening 5s to lock retention')
+
+    for u70_bad in KOTOBA_U70_ESSAY_BANNED:
+        if u70_bad in ((data.get("title") or "") + " " + blob):
+            problems.append(f'"kotoba" v2.0 bans elderly U70 sentimental essay motif {u70_bad!r} (focus on 32–55yo attraction, active psychology & inner voice)')
+    if len(re.findall(r"「[^」]{2,28}」", blob)) < 2:
+        problems.append('"kotoba" v2.0 (@kano_kotoba / @true_minty law) requires >= 2 direct spoken inner-voice or dialogue quotes 「…」')
+    if not any(pa in blob for pa in KOTOBA_PSYCH_ANCHORS):
+        problems.append('"kotoba" v2.0 requires psychological / brain-hormone grounding (本音 / 心理 / 脳 / ドーパミン / PEA / 効果 / 本能 / 余裕)')
 
     # 3. Brisk TikTok pacing (ban slow 1.07x sleepy speed)
     pace = data.get("pace") if isinstance(data.get("pace"), dict) else {}
@@ -813,6 +941,8 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
                 prev_im = _render_photo_at(p_ph, parallax_cache, 1.0, moment, sh_i - 1, variant)
                 tr_u = clamp((moment - t_a) / 0.20)
                 cut_kind = (beat.cut or "").strip() if ps_idx != s_idx else ""
+                if not cut_kind and ps_idx != s_idx and variant == "kotoba" and beat.lines and RANK_RE.search(str(beat.lines[0]).strip()):
+                    cut_kind = "zoom"
                 if cut_kind == "zoom":
                     base = optical_zoom_transition(prev_im, base, tr_u)
                 elif cut_kind == "slide":
@@ -822,9 +952,13 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
 
         frame = _grade_frame(base, variant, frame_idx)
         if variant != "kotoba":
-            hdr = _top_header_layer(variant, masthead_top, kicker_top, beat.era or "", title_alpha=1.0)
+            era_or_ev = (beat.evidence or beat.era or "") if variant == "otona" else (beat.era or "")
+            hdr = _top_header_layer(variant, masthead_top, kicker_top, era_or_ev, title_alpha=1.0)
             rgba = frame.convert("RGBA")
             rgba.alpha_composite(hdr, (0, 0))
+            if variant == "otona" and kicker_top and len(kicker_top) >= 6:
+                 b_pill, b_xy = _otona_bottom_pill(kicker_top)
+                 rgba.alpha_composite(b_pill, b_xy)
             frame = rgba.convert("RGB")
 
         if captions:
@@ -887,8 +1021,12 @@ def stills_cinema_v3(beats, release, photos, out: Path) -> None:
             base = _render_photo_at(ph, parallax_cache, 0.5, global_shot * 2.5, global_shot, variant) if ph is not None else Image.new("RGB", (W, H), (16, 18, 26))
             frame = _grade_frame(base, variant, global_shot * 4)
             if variant != "kotoba":
+                era_or_ev = (beat.evidence or beat.era or "") if variant == "otona" else (beat.era or "")
                 rgba = frame.convert("RGBA")
-                rgba.alpha_composite(_top_header_layer(variant, masthead_top, kicker_top, beat.era or "", title_alpha=1.0), (0, 0))
+                rgba.alpha_composite(_top_header_layer(variant, masthead_top, kicker_top, era_or_ev, title_alpha=1.0), (0, 0))
+                if variant == "otona" and kicker_top and len(kicker_top) >= 6:
+                    b_pill, b_xy = _otona_bottom_pill(kicker_top)
+                    rgba.alpha_composite(b_pill, b_xy)
                 frame = rgba.convert("RGB")
             l_idx = min(len(beat.lines) - 1, p_i) if beat.lines else 0
             txt = R.caption_chunks(beat.lines[l_idx])[0] if beat.lines else ""

@@ -1,0 +1,74 @@
+# Thiết kế Khóa Cứng Kênh 14 (`chiri` v3.0) — Bí Ẩn Bản Đồ 47 Tỉnh Thành, Nghịch Lý Eo Biển – Hạ Tầng & Tự Ái Vùng Miền (`@inochi_no_ketsudan`)
+
+> [!IMPORTANT]
+> **Trạng thái chốt (`26/12/2026`)**: Kênh 14 nâng cấp lên **`"style": "chiri"` v3.0 Safe-Zone (`CHIRI_SAFE_CX = 486`, `x <= 888 < 920`, `y = 186..1464 < 1480`)**, vá sạch 4 lỗi tọa độ pixel (dòng 1 `masthead` không còn trồi lên `y = 167`, thanh ribbon chuyển chương `y = 402` không còn đè chân dòng 2 `masthead`, hộp nhãn bản đồ `draw_map_badge` & thẻ ảnh thực địa `_render_inset_photo_card` kẹp gọn bên trái `x < 892`), bổ sung primitive vẽ **Mặt cắt độ sâu đáy biển / độ cao núi 3D (`scenes[*].map.cross_section`)** chuẩn `@moshimo_chizu` (`240K–299K`), thay nhạc cổ điển Bach bằng nhạc nhịp khám phá `chiri-pulse-discovery.mp3` (`0đ`, không trống) + bỏ `fade to black` cuối bài để bật **Seamless Loop**, và khóa cứng **5 Luật Kịch Bản Triệu View** chuẩn `@nekosukizugi` (`470.5K`) × `@moshimo_chizu` (`299K`).
+
+---
+
+## 1. Nhận diện Kênh & Chuẩn Kỹ Thuật (`0đ` 100%)
+
+| Hạng mục | Chuẩn khóa cứng `v3.0` | Lý do & Đối chiếu TikTok Nhật |
+| --- | --- | --- |
+| **Tài khoản & Khung** | `@inochi_no_ketsudan` · `"style": "chiri"` (`Nhóm C: Bản đồ vệ tinh GSI + Ảnh thực địa Nhật 100%`) | Biển xanh cô-ban `#073666` + polygon tỉnh kẹo màu rực rỡ viền trắng + `hook_slam` `1.6s`. |
+| **Khung Safe-Zone `v3.0`** | Trục **`CHIRI_SAFE_CX = 486`** (`x = 40..888 < 920`, `y = 186..1464 < 1480`) | Toàn bộ `masthead` 2 dòng (`y = 186..358`), ribbon `y = 402`, thẻ `cross_section`, `map_badge`, `inset_photo_card`, phụ đề `54px` và dòng `credit` né sạch 100% UI TikTok. |
+| **Mặt cắt Địa hình (`断面図`)** | `scenes[*].map.cross_section` (`points: [[km, depth_m], ...]`, `marker: {"depth": -333, "label": "東京タワー"}`) | Vũ khí trực quan hóa độ sâu eo biển / độ cao đèo núi ăn `240K–299K` view của `@moshimo_chizu`. |
+| **Giọng đọc & BGM** | `VOICEVOX:青山龍星` · `pace.speed: 1.18–1.26` · BGM `chiri-pulse-discovery.mp3` hoặc `kagaku-scifi-tension.mp3` (`volume: 0.20–0.28`) | Cấm cứng nhạc cổ điển buồn ngủ `bach-prelude` / `satie-*`; 100% `"say"` thuần kana. |
+| **Tường lửa Chống Đụng Hàng** | `0%` thảm họa vũ trụ/sóng thần thuần túy (thuộc K2 `kagaku`), `0%` cơ khí tàu/máy bay (thuộc K11 `tabi`) | Mọi bài K14 đều giải mã bằng **Bản đồ vệ tinh, Ranh giới tỉnh, Địa hình đáy biển/núi & Lịch sử phân chia lãnh thổ**. |
+
+---
+
+## 2. Ba Trụ Cột Đề Tài Ăn Lớn (`320K – 470K` Views — Bỏ Bẫy `飛び地` Thôn Nhỏ Lẻ Tẻ)
+
+1. **Trụ 1 (`40%` — Đỉnh `470.5K` `@nekosukizugi`) — Quy Luật & Trò Chơi Quét Toàn Bộ 47 Tỉnh Thành (`47都道府県オール巻き込み謎`)**:
+   - Mọi khán giả Nhật từ Hokkaido đến Okinawa đều bị ghim mắt chờ xem tỉnh quê mình xuất hiện ở đâu (*Ghép cặp 47 tỉnh ai lẻ loi cuối cùng? Tỉnh duy nhất không có..., Bỏ hết đường ranh giới tỉnh xem ai nhận ra...*).
+2. **Trụ 2 (`35%` — Đỉnh `240K – 365.3K` `@nekosukizugi` & `@moshimo_chizu`) — Nghịch Lý Eo Biển Không Cầu, Sân Bay Xa Trung Tâm & Địa Hình Ngầm (`海峡・インフラの地図パラドックス`)**:
+   - Dùng mặt cắt `cross_section` giải mã vì sao hai bờ chỉ cách nhau `14km` mà không thể bắc cầu hay đào hầm (hố sâu đáy biển `460m` nuốt chửng cả Tháp Tokyo `333m`), vì sao sân bay mang tên tỉnh này lại nằm ở tỉnh khác.
+3. **Trụ 3 (`25%` — Đỉnh `290K+`) — Tự Ái Vùng Miền & Ranh Giới Lịch Sử Giữa Các Đại Đô Thị Đông Dân (`広域県境・地域アイデンティティの謎`)**:
+   - Đánh vào các vùng hàng triệu dân (`首都圏・関西・東海・九州`), kích thích hàng trăm bình luận tranh luận quê quán.
+
+---
+
+## 3. Năm Luật Kịch Bản Triệu View Khóa Tự Động Trong `chiri_problems` (`v3.0`)
+
+1. **Luật 1 — Hook Bản Đồ `0.0s` Nổ Con Số / Nghịch Lý (`<= 46` chữ + `hook_slam` + `impact/marks/arrows`)**: Cấm câu dẫn chậm `日本の地図をよく見ると…`, cấm giữ ảnh chụp ở `line: 0`, bắt buộc `masthead` 2 dòng `<= 32` chữ và cấm lặp lại bẫy `飛び地` thôn nhỏ hẹp đã làm (`北山村の飛び地 / 田んぼの三県境`).
+2. **Luật 2 — Khóa Thời Lượng `>= 1 Phút` & Giữ Chữ Phụ Đề Cỡ Đại `54px`**: Bắt buộc **`>= 7` cảnh (`>= 60%` cảnh có `map` sống), `>= 15` câu `<= 46` chữ** (xóa sổ câu dài `68–80` chữ làm co chữ phụ đề), tổng **`>= 490` chữ & `>= 620` mora `"say"` thuần kana** (`68–76s` @ `speed: 1.18–1.26`).
+3. **Luật 3 — Neo Dữ Liệu Địa Lý Thực Chứng (`>= 3` con số thật)**: Phải có ít nhất 3 thông số khoảng cách/độ sâu/diện tích/số tỉnh (`14キロ`, `水深460メートル`, `47都道府県`, `40キロ`...).
+4. **Luật 4 — Cấm Tuyệt Đối Đuôi Trữ Tình Tập Làm Văn AI & Nhạc Bach Buồn Ngủ**: Chặn cứng `刻まれているのです / 証なのかもしれません / 誇り高く守り続けて / 静かに伝えているのです` và chặn nhạc `bach-prelude / satie-*`.
+5. **Luật 5 — Mồi Bình Luận Quê Quán / Tỉnh Thành Ở Cả Câu Cuối Lẫn `caption.txt`**: Bắt buộc châm ngòi thảo luận địa phương ở 2 câu cuối kịch bản và trong `caption.txt` (`あなたの県では…？ / あなたの地元にも…？ / どちら派ですか？`).
+
+---
+
+## 4. Ngân Hàng 30 Đề Tài Cover Viral Mới (`0%` Trùng 13 Bài Đã Làm Trong `DA-LAM.md`)
+
+| # | Trụ | `masthead` 2 dòng gợi ý | Góc Nghịch Lý Bản Đồ & Đồ Họa `cross_section` / `impact` |
+| :---: | :---: | --- | --- |
+| 1 | Trụ 2 | `四国と九州はたった「14キロ」\nなぜ橋もトンネルもない？` | `cross_section` eo biển Hōyo sâu `460m` (sâu hơn chiều cao Tháp Tokyo `333m`!) + đứt gãy địa chất |
+| 2 | Trụ 1 | `47都道府県で隣同士ペアを作ると\n最後に「1県だけ余る」のはどこ？` | Tô màu ghép cặp lần lượt từ Bắc xuống Nam trên bản đồ 47 tỉnh đến cú twist tỉnh lẻ loi cuối cùng |
+| 3 | Trụ 2 | `札幌市の中に空港があるのに\nなぜ「40キロ先の新千歳」を使う？` | Bản đồ Okadama Airport giữa khu dân cư + hướng gió tuyết & đường băng `3000m` kép |
+| 4 | Trụ 3 | `なぜ日本は川1本を境目に\n電気の周波数が「50Hzと60Hz」に割れた？` | Đường ranh giới sông Fujigawa (Shizuoka) & Itoigawa (Niigata) chia đôi nước Nhật từ thời Meiji |
+| 5 | Trụ 3 | `ほぼ東京に食い込んでいるのに埼玉県！？\n「新座・和光・戸田」の県境ミステリー` | Đường sông Arakawa đổi dòng để lại những mũi đất Saitama/Tokyo cài răng lược |
+| 6 | Trụ 1 | `47都道府県で唯一「海に面してるのに\n離島が1つもない県」はどこ？` | Loại trừ dần các tỉnh ven biển trên bản đồ Nhật Bản để tìm ra đáp án bất ngờ |
+| 7 | Trụ 2 | `東京湾の入口はたった「7キロ」なのに\nなぜ千葉と神奈川に橋を架けないのか？` | `cross_section` rãnh ngầm Tokyo Canyon sâu `500m+` ở eo biển Uraga + `1日500隻` tàu siêu trọng |
+| 8 | Trụ 3 | `山梨県は東京のすぐ隣なのに\nなぜ「日本一山に囲まれた要塞」なのか？` | `cross_section` 3 đỉnh núi cao nhất Nhật Bản (`富士山 3776m・北岳 3193m・間ノ岳 3190m`) vây kín 4 phía |
+| 9 | Trụ 1 | `日本の面積の「真ん中（重心）」を測ると\n実は陸の上ですらない衝撃の場所` | 30 thị trấn tự nhận là "Rốn của Nhật Bản" vs tọa độ trọng tâm thật nằm ngoài khơi biển Nhật Bản |
+| 10 | Trụ 2 | `名前は「東京国際空港」ではなく\nなぜ千葉にあるのに「東京ディズニー・成田」？` | Bản đồ vùng đô thị Tokyo – Chiba (Urayasu lấn biển & lịch sử định danh thương hiệu首都圏) |
+| 11 | Trụ 3 | `広島県と愛媛県は海を隔てているのに\n実は「陸続きの県境」が実在する謎` | Đảo瓢箪島 (Hyōtanjima) trên biển nội địa Seto bị đường ranh giới tỉnh cắt đôi ngay giữa đảo |
+| 12 | Trụ 2 | `本州と北海道の間「津軽海峡」は\nなぜ橋ではなく53キロの海底トンネルなのか？` | `cross_section` độ sâu `140m` + dòng hải lưu Tsugaru chảy xiết + bão tuyết mùa đông |
+| 13 | Trụ 1 | `県名と県庁所在地が違う「18道府県」\nなぜ栃木県だけ宇都宮になったのか？` | Tô sáng 18 tỉnh trên bản đồ toàn quốc + cuộc chuyển thủ phủ lịch sử Meiji |
+| 14 | Trụ 3 | `兵庫県はなぜ日本海と瀬戸内海の\n「2つの海と5つの旧国」を持つ巨大県なのか？` | Ghép 5 xứ cổ (`摂津・播磨・但馬・丹波・淡路`) thành "Nhật Bản thu nhỏ" để quản lý cảng Kobe |
+| 15 | Trụ 2 | `伊勢湾の入口はたった「16キロ」なのに\n愛知と三重を結ぶ橋がない意外な理由` | Đường tàu biển quốc tế vào cảng Nagoya + tuyến phà Ise-wan và địa hình bán đảo Atsumi |
+| 16 | Trụ 1 | `47都道府県から「県境の線」を全部消すと\n日本人が絶対に見分けられない境界ワースト3` | Xóa trắng ranh giới vùng Kanto / Tokai trên bản đồ vệ tinh để giải mã sông chia tỉnh |
+| 17 | Trụ 3 | `大阪府は昔「日本で一番小さい都道府県」だった…\n香川県に抜かれた1988年の逆転劇` | Công trình lấn biển sân bay Kansai (`+10km²`) giúp Osaka vượt qua diện tích Kagawa! |
+| 18 | Trụ 2 | `なぜ新幹線は「日本のへそ」京都から大阪まで\nたった14分で異常なほど真っ直ぐ走るのか？` | Bản đồ hành lang đồng bằng Yodo & đường ray song song Hankyu / JR |
+| 19 | Trụ 3 | `千葉県はほぼ「島」だった！？\n利根川と江戸川に360度囲まれた衝撃の地図` | Tô sáng vòng nước khép kín từ vịnh Tokyo → sông Edogawa → sông Tonegawa → Thái Bình Dương |
+| 20 | Trụ 1 | `日本で一番「隣り合う市町村が多い自治体」と\nたった1つとしか接しない半島の謎` | So sánh hình học bản đồ cực đoan giữa đô thị trung tâm và bán đảo khép kín |
+| 21 | Trụ 3 | `なぜ「東北」ではなく新潟は中部地方で\n三重県は東海なのか近畿なのか論争` | Bản đồ chồng lấn 4 hệ phân vùng (khí tượng, điện lực, sách giáo khoa, mã bưu điện) |
+| 22 | Trụ 2 | `琵琶湖の面積は滋賀県の「6分の1」…\nもし琵琶湖の水が全部消えたら現れる地形` | `cross_section` đáy hồ Biwa sâu `104m` (thấp hơn cả mực nước biển ở điểm sâu nhất!) |
+| 23 | Trụ 3 | `北海道が「1つの道」のまま分割されなかった理由…\n実は明治時代に「3県」に分かれていた16年間` | Bản đồ `函館県・札幌県・根室県` (`1882–1886`) ít người Nhật biết |
+| 24 | Trụ 2 | `明石海峡大橋はあるのに、なぜ淡路島から\n和歌山へ渡る「紀淡海峡」には橋がないのか？` | `cross_section` đảo Tomogashima & độ sâu eo biển Kitan + vòng khép kín vịnh Osaka |
+| 25 | Trụ 1 | `47都道府県で「一番海岸線が長い」のは\n北海道ではなく実は長崎県という地図の錯覚` | Phép đo fractal bờ biển khúc khuỷu + `971` hòn đảo của Nagasaki (`4,137km`) thắng cả Hokkaido! |
+| 26 | Trụ 3 | `なぜ福岡市のど真ん中・博多駅のわずか2キロ横に\n国際空港が存在できるのか？` | Bản đồ sân bay Fukuoka nằm lọt giữa trung tâm thành phố & giới hạn chiều cao tòa nhà toàn đô thị |
+| 27 | Trụ 3 | `静岡県が東西に「155キロ」も長すぎる理由…\n浜松・静岡・伊豆で文化も言葉も別世界な地図` | 3 xứ cổ (`遠江・駿河・伊豆`) + 3 con sông lớn chia cắt hành lang Tokaido |
+| 28 | Trụ 1 | `地図で見ると「同じ緯度」なのに気候が真逆…\n新潟の大雪と東京の快晴を分ける2000mの壁` | `cross_section` dãy núi Echigo/Mikuni chặn khối mây ẩm biển Nhật Bản |
+| 29 | Trụ 2 | `瀬戸大橋としまなみ海道と明石海峡…\n本州と四国になぜ「3本も」巨大な橋を架けたのか？` | Bản đồ 3 tuyến Honshu–Shikoku và cuộc chiến ngân sách lịch sử của 4 tỉnh Shikoku |
+| 30 | Trụ 3 | `沖縄本島から東京より台湾の方が「半分以下」の距離…\n日本最西端・与那国島から見える水平線の秘密` | Bản đồ khoảng cách thực tế: Yonaguni → Đài Loan chỉ `111km` vs Yonaguni → Naha `509km`! |

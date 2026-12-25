@@ -30,6 +30,8 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 W, H, FPS = 1080, 1920, 30
+CHIRI_SAFE_CX = 486
+CHIRI_SAFE_RIGHT = 892
 DATA_PATH = Path(__file__).resolve().parent / "data" / "japan_prefs.json.gz"
 TILES_CACHE = Path(os.environ.get("CHIRI_TILE_CACHE", Path.home() / ".cache" / "news-chiri-tiles"))
 
@@ -366,20 +368,20 @@ def draw_glowing_polygons(frame: Image.Image, rings_lonlat, to_screen, color_rgb
 
 
 def draw_map_badge(frame: Image.Image, xy, text: str, border_rgb, size=40, alpha_mul=1.0,
-                   placed_boxes: list | None = None, min_cy: int = 365, max_cy: int = 1295):
+                   placed_boxes: list | None = None, min_cy: int = 386, max_cy: int = 1260):
     if alpha_mul <= 0.02 or not text:
         return frame
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer, "RGBA")
     f = font_bold(size)
-    while size > 26 and d.textlength(text, font=f) > W - 110:
+    while size > 24 and d.textlength(text, font=f) > 780:
         size -= 2
         f = font_bold(size)
     bbox = d.textbbox((0, 0), text, font=f)
     tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
-    pad_x, pad_y = 24, 13
+    pad_x, pad_y = 22, 12
     half_w, half_h = tw / 2 + pad_x, th / 2 + pad_y
-    cx = max(half_w + 20, min(W - half_w - 20, xy[0]))
+    cx = max(half_w + 32, min(CHIRI_SAFE_RIGHT - half_w - 6, xy[0]))
     cy = max(min_cy + half_h, min(max_cy - half_h, xy[1]))
 
     if placed_boxes is not None:
@@ -518,18 +520,88 @@ def draw_impact_overlay(frame: Image.Image, impact: dict, to_screen, t_sec: floa
                    stroke_width=4, stroke_fill=(0, 0, 0, 220))
 
     elif kind == "alert_banner" and big:
-        cx, cy = tuple(impact.get("xy", (540, 385)))
-        fb = font_bold(42)
+        cx, cy = tuple(impact.get("xy", (CHIRI_SAFE_CX, 412)))
+        fb = font_bold(38)
+        while fb.size > 26 and d.textlength(big, font=fb) > 760:
+            fb = font_bold(fb.size - 2)
         tw = d.textlength(big, font=fb)
-        hw = tw / 2 + 34
-        hh = 38
+        hw = tw / 2 + 30
+        hh = 34
+        cx = max(hw + 32, min(CHIRI_SAFE_RIGHT - hw - 4, cx))
+        cy = max(396, cy)
         if placed_boxes is not None:
             placed_boxes.append((cx - hw - 10, cy - hh - 10, cx + hw + 10, cy + hh + 10))
         d.rounded_rectangle((cx - hw, cy - hh, cx + hw, cy + hh), radius=18,
                             fill=(220, 24, 20, 242), outline=(255, 235, 59, 250), width=5)
-        d.text((cx - tw / 2.0, cy + 14), big, font=fb, fill=(255, 255, 255, 255), anchor="ls",
+        d.text((cx - tw / 2.0, cy + 13), big, font=fb, fill=(255, 255, 255, 255), anchor="ls",
                stroke_width=4, stroke_fill=(0, 0, 0, 230))
 
+    return Image.alpha_composite(frame, layer)
+
+
+def draw_cross_section_card(frame: Image.Image, spec: dict, progress: float = 1.0) -> Image.Image:
+    """3D-style Seabed / Terrain Cross-Section Card (`断面図`, `x = 46..886 < 920`, `y = 456..824`) modeled on @moshimo_chizu."""
+    if not isinstance(spec, dict) or not isinstance(spec.get("points"), list) or len(spec["points"]) < 2:
+        return frame
+    pts_raw = [(float(p[0]), float(p[1])) for p in spec["points"] if isinstance(p, (list, tuple)) and len(p) >= 2]
+    if len(pts_raw) < 2:
+        return frame
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer, "RGBA")
+    x0, y0, x1, y1 = 48, 456, 884, 824
+    d.rounded_rectangle((x0 + 4, y0 + 6, x1 + 4, y1 + 6), radius=22, fill=(0, 0, 0, 168))
+    d.rounded_rectangle((x0, y0, x1, y1), radius=22, fill=(7, 17, 34, 236), outline=(56, 189, 248, 235), width=3)
+    title = str(spec.get("title") or "地形・水深断面図").strip()
+    ft = font_bold(28)
+    d.text((x0 + 24, y0 + 38), title, font=ft, fill=(255, 232, 46, 255), anchor="ls", stroke_width=3, stroke_fill=(0, 0, 0, 220))
+
+    gx0, gy0, gx1, gy1 = x0 + 34, y0 + 72, x1 - 34, y1 - 34
+    xs = [p[0] for p in pts_raw]
+    ys = [p[1] for p in pts_raw]
+    marker = spec.get("marker") if isinstance(spec.get("marker"), dict) else None
+    if marker and isinstance(marker.get("depth"), (int, float)):
+        ys.append(float(marker["depth"]))
+    min_x, max_x = min(xs), max(max(xs), min(xs) + 1e-3)
+    min_y, max_y = min(min(ys), -10.0), max(max(ys), 10.0)
+    span_y = max(1.0, max_y - min_y)
+
+    def map_pt(xv: float, yv: float) -> tuple[float, float]:
+        px = gx0 + (xv - min_x) / (max_x - min_x) * (gx1 - gx0)
+        py = gy1 - (yv - min_y) / span_y * (gy1 - gy0)
+        return (px, py)
+
+    zero_y = map_pt(min_x, 0.0)[1]
+    d.rectangle((gx0, zero_y, gx1, gy1), fill=(14, 78, 148, 128))
+    d.line((gx0, zero_y, gx1, zero_y), fill=(125, 211, 252, 215), width=2)
+
+    s_pts = [map_pt(px, py) for px, py in pts_raw]
+    poly = [(s_pts[0][0], zero_y), *s_pts, (s_pts[-1][0], zero_y)]
+    d.polygon(poly, fill=(10, 56, 112, 165))
+    land_poly = [(gx0, gy1), *s_pts, (gx1, gy1)]
+    d.polygon(land_poly, fill=(46, 64, 83, 236))
+    d.line(s_pts, fill=(125, 211, 252, 110), width=3)
+    prog = clamp(progress, 0.35, 1.0)
+    drawn = [s_pts[0]]
+    segs = [math.hypot(b[0] - a[0], b[1] - a[1]) for a, b in zip(s_pts, s_pts[1:])]
+    rem = sum(segs) * prog
+    for (a, b), sl in zip(zip(s_pts, s_pts[1:]), segs):
+        if rem >= sl:
+            drawn.append(b)
+            rem -= sl
+        else:
+            r_u = rem / max(1e-5, sl)
+            drawn.append((a[0] + (b[0] - a[0]) * r_u, a[1] + (b[1] - a[1]) * r_u))
+            break
+    if len(drawn) >= 2:
+        d.line(drawn, fill=(255, 214, 46, 255), width=5)
+
+    if marker and isinstance(marker.get("depth"), (int, float)):
+        my = map_pt(min_x, float(marker["depth"]))[1]
+        d.line((gx0, my, gx1, my), fill=(255, 68, 68, 230), width=3)
+        mlbl = str(marker.get("label") or f"{marker['depth']}m")
+        fm = font_bold(23)
+        d.text((gx0 + 12, max(gy0 + 20, my - 8)), mlbl, font=fm, fill=(255, 138, 128, 255), anchor="ls",
+               stroke_width=3, stroke_fill=(0, 0, 0, 235))
     return Image.alpha_composite(frame, layer)
 
 
@@ -664,23 +736,20 @@ def _best_kinsoku_split(text: str, target: int, lo: int, hi: int, locked: set[in
 
 
 def _wrap_caption(text: str) -> list[str]:
-    """Wrap spoken sentence into 1–3 balanced, lexical- & `kinsoku`-compliant Japanese subtitle rows."""
+    """Wrap spoken sentence into 1–3 balanced, lexical- & `kinsoku`-compliant Japanese subtitle rows (<= 14 chars/row)."""
     from .jp_wrap import split_balanced_rows
     raw_lines = [ln.strip() for ln in (text or "").splitlines() if ln.strip()]
     if not raw_lines:
         return []
-    if len(raw_lines) >= 2 and all(len(r) <= 18 and r[0] not in NO_HEAD_CHARS for r in raw_lines):
-        return raw_lines[:3]
-
     flat = "".join(raw_lines)
-    if len(flat) <= 15:
+    if len(flat) <= 14:
         return [flat]
-    max_r = 2 if len(flat) <= 30 else 3
+    max_r = 2 if len(flat) <= 28 else 3
     return split_balanced_rows(
         flat,
         max_rows=max_r,
-        max_chars_one=15,
-        target_max_chars=15,
+        max_chars_one=14,
+        target_max_chars=14,
         strip_comma_at_break=False,
     )[:3]
 
@@ -732,15 +801,15 @@ def _top_header_layer(kicker: str, masthead: str, keywords: tuple = ()) -> Image
     rows = rows[:2]
 
     for idx, row in enumerate(rows):
-        size = 66 if idx == 0 else 64
-        while size > 42 and d.textlength(row, font=font_bold(size)) > 960:
+        size = 62 if idx == 0 else 60
+        while size > 38 and d.textlength(row, font=font_bold(size)) > 812:
             size -= 2
         f = font_bold(size)
-        y_center = 216 if len(rows) == 2 and idx == 0 else (292 if len(rows) == 2 else 246)
+        y_center = 236 if len(rows) == 2 and idx == 0 else (308 if len(rows) == 2 else 258)
         y_base = y_center + round(size * 0.36)
         char_cols = _headline_char_colors(row, idx, keywords)
         row_w = d.textlength(row, font=f)
-        x0 = (W - row_w) / 2.0
+        x0 = max(44.0, min(CHIRI_SAFE_RIGHT - 12 - row_w, CHIRI_SAFE_CX - row_w / 2.0))
 
         # Pass 1: outer drop-shadow + thick dark stroke on the joined string
         d.text((x0, y_base + 6), row, font=f, fill=(0, 0, 0, 215), anchor="ls",
@@ -775,16 +844,16 @@ def draw_scene_turn_ribbon(frame: Image.Image, tag_text: str, headline_text: str
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer, "RGBA")
     full = f"{tag}｜{head}" if (tag and head and tag != head) else (head or tag)
-    size = 34
-    while size > 24 and d.textlength(full, font=font_bold(size)) > 930:
+    size = 33
+    while size > 22 and d.textlength(full, font=font_bold(size)) > 776:
         size -= 2
     f = font_bold(size)
     tw = d.textlength(full, font=f)
-    pad_x = 28
+    pad_x = 26
     half_w = tw / 2.0 + pad_x
-    half_h = max(26, round(size * 0.74))
-    cy = 368 - round((1.0 - pop) * 10)
-    cx = W / 2.0
+    half_h = max(25, round(size * 0.74))
+    cy = 402 - round((1.0 - pop) * 8)
+    cx = max(half_w + 36, min(CHIRI_SAFE_RIGHT - half_w - 4, float(CHIRI_SAFE_CX)))
     a_mul = pop
 
     x0, y0, x1, y1 = cx - half_w, cy - half_h, cx + half_w, cy + half_h
@@ -831,15 +900,15 @@ def draw_caption_and_credit(frame: Image.Image, text: str, keywords: tuple, cred
     wrapped = _wrap_caption(text)
     if wrapped:
         size = 54
-        while size > 38 and max(d.textlength(ln, font=font_bold(size)) for ln in wrapped) > 748:
+        while size > 38 and max(d.textlength(ln, font=font_bold(size)) for ln in wrapped) > 728:
             size -= 2
         fc = font_bold(size)
         line_h = round(size * 1.38)
-        base_y = min(1352 - (len(wrapped) - 1) * (line_h // 2), 1430 - (len(wrapped) - 1) * line_h)
+        base_y = min(1344 - (len(wrapped) - 1) * (line_h // 2), 1418 - (len(wrapped) - 1) * line_h)
         total_chars = max(1, sum(len(ln) for ln in wrapped))
         revealed = clamp(reveal_share) * total_chars
         g_idx = 0
-        cx_mid = W / 2.0
+        cx_mid = float(CHIRI_SAFE_CX)
 
         for idx, ln in enumerate(wrapped):
             y_center = base_y + idx * line_h
@@ -890,7 +959,7 @@ def draw_caption_and_credit(frame: Image.Image, text: str, keywords: tuple, cred
                 d.text((xi, yb), ch, font=fc, fill=(r_c, g_c, b_c, 255), anchor="ls")
 
     if credit:
-        max_credit_w = 876.0  # x = 40..916 (keeps TikTok right-edge action icons 100% clear)
+        max_credit_w = 836.0  # x = 40..876 < 920 (keeps TikTok right-edge action icons 100% clear)
         cr_txt = credit.strip()
         fcr = font_bold(20)
         for cr_sz in range(20, 13, -1):
@@ -903,7 +972,7 @@ def draw_caption_and_credit(frame: Image.Image, text: str, keywords: tuple, cred
             while len(head_cr) > 4 and d.textlength(head_cr + suffix, font=fcr) > max_credit_w:
                 head_cr = head_cr[:-1]
             cr_txt = head_cr + suffix
-        d.text((40, 1466), cr_txt, font=fcr, fill=(224, 232, 244, 175), anchor="ls",
+        d.text((40, 1460), cr_txt, font=fcr, fill=(224, 232, 244, 175), anchor="ls",
                stroke_width=3, stroke_fill=(0, 0, 0, 205))
     return Image.alpha_composite(frame, layer)
 
@@ -938,16 +1007,16 @@ def _render_inset_photo_card(base_map: Image.Image, photo, progress: float, pop_
 
     ar = src.width / max(1.0, float(src.height))
     if ar >= 1.08:
-        base_cw, base_ch = 984, min(736, max(600, round(984 / min(ar, 1.60))))
-        cy = 856
+        base_cw, base_ch = 832, min(620, max(520, round(832 / min(ar, 1.60))))
+        cy = 836
     else:
-        base_cw, base_ch = 788, 764
-        cy = 856
+        base_cw, base_ch = 720, 696
+        cy = 836
 
     pop_scale = 0.94 + 0.06 * ease_out_cubic(clamp(pop_alpha))
     cw = max(120, round(base_cw * pop_scale))
     ch = max(120, round(base_ch * pop_scale))
-    cx = W // 2
+    cx = 468
     x0, y0 = cx - cw // 2, cy - ch // 2
 
     fx, fy = getattr(photo, "focus", (0.5, 0.46))
@@ -979,7 +1048,7 @@ def _render_inset_photo_card(base_map: Image.Image, photo, progress: float, pop_
 
     note = getattr(photo, "note", "")
     if note:
-        comp = draw_map_badge(comp, (W / 2, min(1258, y0 + ch + 14)), note, (255, 214, 50), size=34, alpha_mul=a_i)
+        comp = draw_map_badge(comp, (CHIRI_SAFE_CX, min(1218, y0 + ch + 14)), note, (255, 214, 50), size=32, alpha_mul=a_i)
     return comp
 
 
@@ -1102,7 +1171,10 @@ class ChiriEngine:
         if mspec.get("impact") and badge_alpha > 0.05:
             frame = draw_impact_overlay(frame, mspec["impact"], to_screen, t_abs, placed_boxes=placed_boxes)
 
-        min_badge_y = 372 if is_hook_scene else 442
+        min_badge_y = 386 if is_hook_scene else 462
+        if isinstance(mspec.get("cross_section"), dict) and badge_alpha > 0.05:
+            frame = draw_cross_section_card(frame, mspec["cross_section"], progress=u)
+            placed_boxes.append((44, 452, 888, 830))
         if badge_alpha > 0.02:
             for badge in mspec.get("badges") or ():
                 fin = 0.0 if is_hook_scene else float(badge.get("fade_in", 0.0))
@@ -1304,9 +1376,6 @@ def encode_chiri(beats, release, photos, demo, intervals, captions, wav, out):
                         vis = Image.blend(p_vis, vis, ease_in_out(local_t / fade_sec))
 
                     frame = engine.compose(vis, cap_txt, cr, reveal_share=share, scene_index=s_idx, local_t=local_t)
-                    if duration - moment < 0.65:
-                        edge = ease_in_out(max(0.0, (duration - moment) / 0.65))
-                        frame = Image.blend(Image.new("RGB", (W, H), "#000000"), frame, edge)
                     process.stdin.write(frame.tobytes())
                     frame_index += 1
         finally:
