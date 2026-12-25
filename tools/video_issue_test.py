@@ -90,8 +90,9 @@ def main():
         (tool.story_name("stories/2026-12-14-x.json") == "2026-12-14-x", "a story's name is its file's"),
         # channel 1 holds all Imperial seals; channel 4 holds 野生と深海の謎 / 生き物の衝撃科学 (& legacy 昭和の物語); K5 & K8 have their seals
         (tool.SEALS["皇室の物語"] == {1} and tool.SEALS["皇室の話題"] == {1}
-         and tool.SEALS["皇室秘話"] == {1} and tool.SEALS["令和の皇室"] == {1},
-         "Imperial seals belong strictly to channel 1"),
+         and tool.SEALS["皇室秘話"] == {1} and tool.SEALS["令和の皇室"] == {1}
+         and tool.SEALS["昭和の秘話"] == {1} and tool.SEALS["近代史秘話"] == {1},
+         "Imperial and Shōwa/Modern History seals belong strictly to channel 1"),
         (tool.SEALS["野生と深海の謎"] == {4} and tool.SEALS["生き物の衝撃科学"] == {4} and tool.SEALS["昭和の物語"] == {4},
          "野生と深海の謎 / 生き物の衝撃科学 belong strictly to channel 4"),
         (tool.SEALS["社会の裏ルール"] == {5} and tool.SEALS["昔ばなし裏録"] == {5} and tool.SEALS["江戸秘録"] == {8},
@@ -103,6 +104,11 @@ def main():
          "皇室秘話 passes on channel 1"),
         (not stops(story("愛子さまは静かに微笑まれました。", style="magazine", kicker="令和の皇室"), 1),
          "令和の皇室 passes on channel 1"),
+        (not stops(story("「全ての責任はこの田中角栄が背負う」と大蔵省で宣言しました。", style="magazine", kicker="昭和の秘話"), 1, name="2026-12-28-x")
+         and stops(story("「全ての責任はこの田中角栄が背負う」と大蔵省で宣言しました。", style="magazine", kicker="昭和の秘話"), 6, name="2026-12-28-x")
+         and not stops(story("1890年、和歌山沖でトルコの軍艦が座礁しました。", style="magazine", kicker="近代史秘話"), 1, name="2026-12-28-x")
+         and stops(story("1890年、和歌山沖でトルコの軍艦が座礁しました。", style="magazine", kicker="近代史秘話"), 8, name="2026-12-28-x"),
+         "昭和の秘話 and 近代史秘話 belong strictly to channel 1 on magazine"),
         (stops(story("愛子さまは静かに微笑まれました。", style="magazine", kicker="皇室秘話"), 4),
          "皇室秘話 stops under channel 4"),
         (stops(story("山口百恵は、マイクをステージに置きました。", style="magazine", kicker="昭和の物語"), 1),

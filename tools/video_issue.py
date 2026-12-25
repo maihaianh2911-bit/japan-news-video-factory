@@ -62,7 +62,7 @@ NEWS, REMIX = "maihaianh2911-bit/japan-news-video-factory", "maihaianh2911-bit/j
 # "The 14 channels since 8/12/2026"). Channel 1 was "Hoàng gia Nhật trước Reiwa" until 11/12/2026, when the owner made it
 # 昭和の物語 ("gộp cả hai, làm 昭和の物語 đi"). The issues opened before keep their old titles and labels.
 CHANNELS = {
-    1: ("Hoàng gia Nhật & Thiên hoàng", NEWS, "b60205", "Thiên hoàng, Bí mật Hoàng cung 3選 & Danh ngôn Nhân vật Shōwa (明治〜令和 — Nhóm 2 55% + Nhóm 4 30% + Nhóm 5 15%, 0% Chiến Quốc, 100% ảnh/phim tư liệu thật trên khung trắng tuần san magazine chuẩn Safe-Zone y=190..1464 x<=912 + mở 0.0s bằng 「quote」 + sáo trúc owner-flute-1-long.mp3); dấu 皇室の物語 / 皇室秘話 / 令和の皇室 / 皇室の話題"),
+    1: ("Hoàng gia Nhật & Thiên hoàng", NEWS, "b60205", "Thiên hoàng, Chính trường Shōwa & Những quyết định cứu nước Nhật Cận hiện đại (明治〜昭和・戦後: 5 mỏ 850+ bài — Hoàng gia 25% + Đấu trí GHQ 25% + Quyết định cứu người WW2 20% + Ngoại giao ân nghĩa 15% + Thủ tướng/Chính khách Shōwa 15%, 0% Chiến Quốc, 100% tư liệu thật trên khung trắng magazine Safe-Zone y=190..1464 x<=912 + mở 0.0s bằng 「quote」); dấu 皇室の物語 / 皇室秘話 / 令和の皇室 / 皇室の話題 / 昭和の秘話 / 近代史秘話"),
     2: ("Khoa học Vũ trụ & Trái Đất", NEWS, "1d76db", "Vũ trụ, Hành tinh & Thiên văn kỳ thú (宇宙と地球の衝撃科学) — video .mp4 & ảnh 4K Public Domain NASA/ESO + vòng tâm điểm & thước đo mảnh không che ảnh; khung kagaku"),
     3: ("Cơ thể người & Não bộ", NEWS, "0f766e", "Giải mã Cơ thể người, Não bộ, Giấc ngủ & Giới hạn Sinh học (人体の衝撃科学 / 脳と睡眠の謎 / 体の不思議チェック; 0% thực phẩm K9, 0% tâm lý giao tiếp K13) — >=40% Video .mp4 sinh học/hiển vi/thực nghiệm + ảnh giải phẫu 4K Commons/NIH + sơ đồ jintai_zu + thẻ 人体データ & vòng ngắm sinh trắc; khung jintai"),
     4: ("Động vật & Sinh vật Biển sâu", NEWS, "0f5132", "Giải mã sự thật hài hước & sinh tồn của Động vật & Sinh vật biển (おもしろ動物・深海の裏生態) — giọng trầm 青山龍星 đọc văn nói bình dân + câu cà khịa Kansai chữ Vàng; nền đen + khung Video 1080x1020 ở giữa (85-95%+ video .mp4, hook 0.0s 100% video); khung yasei"),
@@ -98,7 +98,7 @@ MAKES = {
 }
 
 # Channel 1 is pure Imperial & Shōwa Emperor decisions; Channel 3 is Human Body & Brain (jintai); Channel 4 is Wildlife (yasei).
-SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1}, "令和の皇室": {1},
+SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1}, "令和の皇室": {1}, "昭和の秘話": {1}, "近代史秘話": {1},
          "人体の衝撃科学": {3}, "脳と睡眠の謎": {3}, "体の不思議チェック": {3}, "体内ミクロ科学": {3},
          "野生と深海の謎": {4}, "生き物の衝撃科学": {4}, "昭和の物語": {4},
          "社会の裏ルール": {5}, "裏マネー学": {5}, "昔ばなし裏録": {5},
