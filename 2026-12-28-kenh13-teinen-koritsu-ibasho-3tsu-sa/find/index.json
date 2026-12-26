@@ -1,0 +1,273 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/kotoba-modern-rhodes.mp3",
+  "results": [
+   {
+    "title": "kotoba-modern-rhodes.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Title: Modern Rhodes & Pluck Ambient (Original Procedural Synthesis)",
+    "description": "kept in the repository: stories/media/music/kotoba-modern-rhodes.mp3",
+    "file": "1-1.mp3",
+    "seconds": 96.0
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_01.jpg",
+  "results": [
+   {
+    "title": "shot_01.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_01.jpg",
+    "file": "2-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_02.jpg",
+  "results": [
+   {
+    "title": "shot_02.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_02.jpg",
+    "file": "3-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 4,
+  "query": "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_03.jpg",
+  "results": [
+   {
+    "title": "shot_03.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_03.jpg",
+    "file": "4-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_04.jpg",
+  "results": [
+   {
+    "title": "shot_04.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_04.jpg",
+    "file": "5-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_05.jpg",
+  "results": [
+   {
+    "title": "shot_05.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_05.jpg",
+    "file": "6-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 7,
+  "query": "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_06.jpg",
+  "results": [
+   {
+    "title": "shot_06.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_06.jpg",
+    "file": "7-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 8,
+  "query": "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_07.jpg",
+  "results": [
+   {
+    "title": "shot_07.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_07.jpg",
+    "file": "8-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 9,
+  "query": "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_08.jpg",
+  "results": [
+   {
+    "title": "shot_08.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_08.jpg",
+    "file": "9-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 10,
+  "query": "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_09.jpg",
+  "results": [
+   {
+    "title": "shot_09.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_09.jpg",
+    "file": "10-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 11,
+  "query": "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_10.jpg",
+  "results": [
+   {
+    "title": "shot_10.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_10.jpg",
+    "file": "11-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 12,
+  "query": "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_11.jpg",
+  "results": [
+   {
+    "title": "shot_11.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_11.jpg",
+    "file": "12-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 13,
+  "query": "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_12.jpg",
+  "results": [
+   {
+    "title": "shot_12.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_12.jpg",
+    "file": "13-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 14,
+  "query": "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_13.jpg",
+  "results": [
+   {
+    "title": "shot_13.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_13.jpg",
+    "file": "14-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 15,
+  "query": "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_14.jpg",
+  "results": [
+   {
+    "title": "shot_14.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_14.jpg",
+    "file": "15-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 16,
+  "query": "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_15.jpg",
+  "results": [
+   {
+    "title": "shot_15.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_15.jpg",
+    "file": "16-1.jpg"
+   }
+  ]
+ }
+]
