@@ -1,0 +1,328 @@
+{
+  "demo": false,
+  "duration_seconds": 78.77,
+  "release": {
+    "url": "",
+    "published": "2026-12-28",
+    "publisher": "公衆衛生コホート11万人追跡調査・肝臓専門医飲酒代謝ガイドライン",
+    "title": "11万人の追跡調査で判明…お酒が好きなのに肝臓を壊さず長生きする人の意外な習慣3選"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Sake_set.jpg",
+      "title": "Sake set.jpg",
+      "creator": "The Epopt",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Edamame_on_a_bamboo_bowl_by_yomi955.jpg",
+      "title": "Edamame on a bamboo bowl by yomi955.jpg",
+      "creator": "yomi955",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kurashi-1.mp4",
+      "creator": "オリジナル図解（コードで描画）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Koppu.jpg",
+      "title": "Koppu.jpg",
+      "creator": "Kouchiumi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:3D_Medical_Animation_liver_parts.jpg",
+      "title": "3D Medical Animation liver parts.jpg",
+      "creator": "https://www.scientificanimations.com",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kaiseki_Kai_Tsugaru_Owani_Onsen_Aomori_pref_Japan04s.jpg",
+      "title": "Kaiseki Kai Tsugaru Owani Onsen Aomori pref Japan04s.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tokkuri_sake_and_takowasa.JPG",
+      "title": "Tokkuri sake and takowasa.JPG",
+      "creator": "User:Kentin",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_07.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hiyayakko_with_bonito_flakes_and_welsh_onion_2.jpg",
+      "title": "Hiyayakko with bonito flakes and welsh onion 2.jpg",
+      "creator": "Dllu",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "11万人の追跡データで分かれた肝臓の寿命の差",
+      "lines": [
+        "お酒が好きなのに80代まで肝臓が若い人には、実は3つの明確な共通点があります。",
+        "11万人を追跡した研究で、酒の量以上に「飲み方の順番」が寿命を分けると判明しました。"
+      ],
+      "visual": "photo",
+      "value": "酒好きでも長寿の共通点",
+      "evidence": "大規模追跡データ：飲み方と休肝日の差で肝疾患リスクが約4割変動",
+      "say": [
+        "おさけがすきなのにはちじゅうだいまでかんぞうがわかいひとには、じつはみっつのめいかくなきょうつうてんがあります。",
+        "じゅういちまんにんをついせきしたけんきゅうで、さけのりょういじょうにのみかたのじゅんばんがじゅみょうをわけるとはんめいしました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Sake_set.jpg"
+      ]
+    },
+    {
+      "label": "1つ目 空腹を避ける",
+      "headline": "乾杯の5分前にタンパク質と食物繊維を胃に入れる",
+      "lines": [
+        "1つ目は、空腹で最初の一口を流し込まないことです。",
+        "胃が空っぽだとアルコールが数分で小腸へ直行し、血中濃度が通常の2倍の速さで跳ね上がります。",
+        "乾杯の5分前に枝豆や冷奴を一口入れるだけで、吸収が穏やかになり肝臓の負担が激減します。"
+      ],
+      "visual": "photo",
+      "value": "1つ目 空腹で飲まない",
+      "evidence": "",
+      "say": [
+        "ひとつめは、くうふくでさいしょのひとくちをながしこまないことです。",
+        "いがからっぽだとアルコールがすうふんでしょうちょうへちょっこうし、けっちゅうのうどがつうじょうのにばいのはやさではねあがります。",
+        "かんぱいのごふんまえにえだまめやひややっこをひとくちいれるだけで、きゅうしゅうがおだやかになりかんぞうのふたんがげきげんします。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Edamame_on_a_bamboo_bowl_by_yomi955.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "2つ目 水を1対1",
+      "headline": "アルコール分解で奪われる水分をその場で補う鉄則",
+      "lines": [
+        "2つ目は、お酒と「1対1」の割合で常温の水を交互に飲んでいることです。",
+        "肝臓が毒性のアセトアルデヒドを分解する時、体内の水分が大量に消費されて血液が濃くなります。",
+        "夜間や早朝の血管トラブルを防ぐ人ほど、必ず横に水のグラスを1つ置いているのです。"
+      ],
+      "visual": "photo",
+      "value": "2つ目 同量の水を挟む",
+      "evidence": "分解代謝の原則：アルコール1杯の分解には同量以上の水分が不可欠",
+      "say": [
+        "ふたつめは、おさけといちたいいちのわりあいでじょうおんのみずをこうごにのんでいることです。",
+        "かんぞうがどくせいのアセトアルデヒドをぶんかいするとき、たいないのすいぶんがたいりょうにしょうひされてけつえきがこくなります。",
+        "やかんやそうちょうのけっかんトラブルをふせぐひとほど、かならずよこにみずのグラスをひとつおいているのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Koppu.jpg"
+      ]
+    },
+    {
+      "label": "3つ目 連続48時間",
+      "headline": "バラバラに休むより2日連続で休ませる方が修復が進む",
+      "lines": [
+        "そして3つ目が、週に1回「連続48時間」アルコールを抜く日を作ることです。",
+        "傷ついた肝細胞が中性脂肪を掃除して修復を終えるには、丸2日間の時間が必要になります。",
+        "週2日の休肝日を連続させたグループは、死亡リスクが約4割も低かったと報告されています。"
+      ],
+      "visual": "photo",
+      "value": "3つ目 連続48時間の休肝",
+      "evidence": "",
+      "say": [
+        "そしてみっつめが、しゅうにいっかいれんぞくよんじゅうはちじかんアルコールをぬくひをつくることです。",
+        "きずついたかんさいぼうがちゅうせいしぼうをそうじしてしゅうふくをおえるには、まるふつかかんのじかんがひつようになります。",
+        "しゅうふつかのきゅうかんびをれんぞくさせたグループは、しぼうリスクがやくよんわりもひくかったとほうこくされています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:3D_Medical_Animation_liver_parts.jpg",
+        "https://commons.wikimedia.org/wiki/File:Kaiseki_Kai_Tsugaru_Owani_Onsen_Aomori_pref_Japan04s.jpg"
+      ]
+    },
+    {
+      "label": "裏面チェックの罠",
+      "headline": "裏面の果糖ぶどう糖液糖が脂肪肝を加速させる盲点",
+      "lines": [
+        "さらに注意したいのが、ジュースのように飲みやすい缶入りのお酒の裏面表示です。",
+        "原材料に「果糖ぶどう糖液糖」とある缶は、糖と酒が同時に肝臓へ脂肪を溜め込みます。",
+        "選ぶなら糖類ゼロの蒸留酒を炭酸水で割り、おつまみでビタミンB群を補うのが正解です。"
+      ],
+      "visual": "photo",
+      "value": "甘い缶お酒の果糖に注意",
+      "evidence": "",
+      "say": [
+        "さらにちゅういしたいのが、ジュースのようにのみやすいかんいりのおさけのうらめんひょうじです。",
+        "げんざいりょうにかとうぶどうとうえきとうとあるかんは、とうとさけがどうじにかんぞうへしぼうをためこみます。",
+        "えらぶならとうるいゼロのじょうりゅうしゅをたんさんすいでわり、おつまみでビタミンビーぐんをおぎなうのがせいかいです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Tokkuri_sake_and_takowasa.JPG"
+      ]
+    },
+    {
+      "label": "長く楽しむ秘訣",
+      "headline": "我慢してやめるより肝臓を守る順番で長く味わう",
+      "lines": [
+        "長く味わえるかは、一口目の前に決まります。",
+        "今夜の晩酌の前に冷蔵庫を開けて、まず枝豆か豆腐とコップ1杯の水から始めてみませんか？"
+      ],
+      "visual": "photo",
+      "value": "今夜の食卓から1杯の水",
+      "evidence": "",
+      "say": [
+        "ながくあじわえるかは、ひとくちめのまえにきまります。",
+        "こんやのばんしゃくのまえにれいぞうこをあけて、まずえだまめかとうふとコップいっぱいのみずからはじめてみませんか？"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Hiyayakko_with_bonito_flakes_and_welsh_onion_2.jpg"
+      ]
+    }
+  ]
+}
