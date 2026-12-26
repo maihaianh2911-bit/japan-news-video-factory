@@ -1,39 +1,34 @@
-# Hồ Sơ Bàn Giao Tiến Độ 14 Kênh Khi Đổi Máy Mới (Cập Nhật `26/12/2026`)
+# TIẾN ĐỘ BÀN GIAO & CHECKPOINT LÔ 14 KÊNH (2026-12-28) — 100% CLOUD MAX QUALITY
 
-> **Dành cho Antigravity Agent trên máy tính mới**: Chỉ cần đọc file này + [`CLAUDE.md`](../CLAUDE.md) + [`AGENTS.md`](../AGENTS.md) là nắm trọn 100% những gì chủ kênh và Agent trên máy cũ vừa hoàn thành tới ngày **26/12/2026**.
+Cập nhật: 2026-12-26 14:22 GMT+7
 
----
+## 1. Hạ tầng GitHub Actions Max Quality (Đã nâng cấp & test PASS Run #1456)
+- Commit 04f92d đã mở khóa **100% Max Quality trên GitHub Actions** (ubuntu-24.04):
+  - Tự tải & cache mbg14.onnx + lama_fp32.onnx từ Release cinema-v3-assets (~/.cache/news-models) -> **2-layer Bokeh Parallax** hoạt động 100% trên cloud.
+  - Real-ESRGAN x4 ngưỡng 1150px đồng nhất với máy local.
+  - FFmpeg libx264 -preset medium -crf 18 nét căng chuẩn TikTok 1080×1920 @ 30fps.
 
-## 1. Tóm Tắt Toàn Bộ Công Việc Đã Hoàn Tất & Khóa Trên GitHub (`25–26/12/2026`)
+## 2. Trạng thái 14 Kênh Lô 2026-12-28 (Đã mở đủ 14 Issues #405 → #392 & đẩy 100% lên main)
+Toàn bộ **14 kịch bản JSON**, **14 caption**, **3 sơ đồ động .zu.txt** (K03, K08, K09), **109 khung hình AI 9:16** và **DA-LAM.md** đã được commit đầy đủ lên nhánh main ở "stage": "find" (không còn bất kỳ file nào nằm riêng ở máy local):
 
-1. **Quét thực chiến TikTok Nhật & Đại tu toàn bộ `14/14` kênh lên chuẩn Viral `>= 1 phút` (`305K – 9.7M` views)**:
-   - Đã đăng nhập quét trực tiếp các video tiếng Nhật `>= 1 phút` viral trên TikTok, bóc tách nguyên văn kịch bản, cấu trúc Hook `0.0s`, nhịp cắt hình, Safe-Zone và cách kết bài cho từng kênh một (`K01` → `K14`).
-   - Đã viết và khóa cứng **14 bộ hồ sơ đặc tả riêng biệt** tại `docs/KENH-01-*.md` đến `docs/KENH-14-*.md`.
-   - Mỗi kênh đã có sẵn **Ngân hàng 30 chủ đề cover triệu view bất hủ (`0%` thời sự mau nguội, `0%` trùng lặp với `DA-LAM.md`)** = tổng cộng **420 chủ đề sẵn sàng sản xuất**.
+| Kênh | Issue | Slug (stories/<slug>.json) | Media 9:16 / Sơ đồ trên GitHub | Trạng thái ind & Eye-Audit |
+|---|---:|---|---|---|
+| **K01** (magazine) | #405 | 2026-12-28-kenh01-tanaka-kakuei-okurasho-3pun-kunji | 100% tư liệu lịch sử thật | ind PASS — Đã soi mắt (2-2 đúng ngày nhậm chức 18/7/1962, 8-1, 4-3, 11-1, 8-24, 8-2, 2-4, 11-5, 2-3, 3-1, 6-4, 3-2, 8-4, 9-3, 9-1, 2-15) |
+| **K02** (kagaku) | #404 | 2026-12-28-kenh02-tsuki-400bai-3tsu-no-nazo | 9/9 AI (shot_01..09) | ind PASS — Đã soi mắt (2-1..10-1, NASA video 12-1@16s, 12-4@29s, ảnh 17-1, 15-1, 16-14, 16-9, 16-13) |
+| **K03** (jintai) | #403 | 2026-12-28-kenh03-tekubi-choushoukin-15percent-shinka | 9/9 AI + jintai-1.zu.txt | ind PASS (Run #1459) — Chờ gắn photo picks & chuyển stage: "render" |
+| **K04** (yasei) | #402 | 2026-12-28-kenh04-flamingo-akai-milk-ura-seitai | 100% video & ảnh động vật thật | ind PASS — Đã soi mắt (4-1, 4-2@0s/16s, 4-3@2s/18s, 4-4, 4-5, 4-6, 9-1, 9-2, 9-3 + 10-1, 11-1, 12-1) |
+| **K05** (ura) | #401 | 2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai | 22/22 KUROMEN (panel_01..22) | Đã đẩy đủ 22 panel 9:16 (2-1..23-1) — Sẵn sàng chuyển stage: "render" |
+| **K06** (showa_cinema) | #400 | 2026-12-28-kenh06-showa-shuugaku-ryokou-natsukashii-5sen | 10/10 AI (shot_01..10) | ind PASS (Run #1459) — Chờ soi sheet_12..16.jpg & chuyển stage: "render" |
+| **K07** (okane) | #399 | 2026-12-28-kenh07-kousoku-fukumen-patokaa-miwakekata-3sen | 9/9 AI (shot_01..09 RHD) | ind PASS (Run #1459) — Chờ soi sheet_11..17.jpg & chuyển stage: "render" |
+| **K08** (edo) | #398 | 2026-12-28-kenh08-edo-nagaya-asagohan-30km-3sen | 6/6 AI + kurashi-1.zu.txt | ind PASS (Run #1459) — Chờ soi sheet_9..16.jpg & chuyển stage: "render" |
+| **K09** (shoku) | #397 | 2026-12-28-kenh09-11mannin-osake-kanzou-nagaiki-3sen | 7/7 AI + kurashi-1.zu.txt | Đã sửa BGM sang ach-prelude-c-warm.mp3 & chạy ind |
+| **K10** (jinja) | #396 | 2026-12-28-kenh10-ise-jingu-shin-no-mihashira-kinsokuchi | 7/7 AI (shot_01..07) | ind PASS (Run #1459) — Chờ soi sheet_9..15.jpg & chuyển stage: "render" |
+| **K11** (	abi) | #395 | 2026-12-28-kenh11-hikouki-400ton-chakuriku-taiya-himitsu | 6/6 AI (shot_01..06) | ind PASS — Đã soi mắt (2-1..7-1, video Haneda/747 8-1@6.5s, 10-3@10s, 8-5@14s, ảnh 11-1, 13-1, 11-2, 11-7, 11-5, 12-20, 12-21) |
+| **K12** (kotoba) | #394 | 2026-12-28-kenh12-isogashii-otoko-honmei-3sign | 15/15 AI (shot_01..15) | Đã đẩy đủ 15 shot 9:16 (2-1..16-1) — Sẵn sàng chuyển stage: "render" |
+| **K13** (otona) | #393 | 2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa | 15/15 AI (shot_01..15) | Đã đẩy đủ 15 shot 9:16 (2-1..16-1) — Sẵn sàng chuyển stage: "render" |
+| **K14** (chiri) | #392 | 2026-12-28-kenh14-nihon-50hz-60hz-fujigawa-chizu-nazo | Bản đồ GSI + ảnh thực địa Nhật | ind PASS — Đã soi mắt (Scene 1 chỉ map GSI, Scenes 2–7 gắn ảnh Nhật 2-2, 3-1, 4-1, 7-20, 5-6, 8-3) |
 
-2. **Nâng cấp toàn bộ Code Engine, BGM CC0 & Khóa Safe-Zone TikTok (`1080×1920 @ 30fps`)**:
-   - Đã khóa cứng trục Safe-Zone (`y >= 180`, `y < 1480`, `x < 920` với `SAFE_CX = 486`) trên toàn bộ các bộ dựng: `magazine` (K01 nhấn đỏ `#c8102e`), `kagaku` v3.0 (K02 Telemetry/Spectrum HUD), `jintai` v3.0 (K03), `yasei` v3.0 (K04 Kansai), `ura` v2.5 (K05 KUROMEN), `showa_cinema` v3.0 (K06 Kodachrome), `okane` v3.0 (K07 chồng chữ 4 tầng + khoanh đỏ), `edo` v3.0 (K08), `shoku` v3.0 (K09), `jinja` v3.0 (K10), `tabi` v3.0 (K11), `kotoba` v3.0 (K12 Gothic `64px` + `aivis:まお/おちつき`), `otona` v3.0 (K13 Editorial Washi 3 tầng), `chiri` v3.0 (K14 GSI Map + `cross_section` 3D).
-   - Đã tạo và commit sẵn nhạc nền CC0 mới (`stories/media/music/kotoba-modern-rhodes.mp3`, `chiri-pulse-discovery.mp3` bằng `tools/gen_psych_bgm.py`).
-   - Tuân thủ tuyệt đối nguyên tắc **`0đ` chi phí phát sinh (100% tự làm bằng Python/Skia/FFmpeg/ONNX + AI image-generator có sẵn, không dùng Blender/API trả phí)**, **cấm thanh progress bar chia đoạn**, **cấm tiếng nổ trầm `BOOM/PING/HIT`**.
-
-3. **Khóa cứng Bộ Kiểm Duyệt Kịch Bản Bản Xứ `9.8/10` (`script_craft_problems` trong `news/custom.py` — `128/128` unit tests PASS)**:
-   - Không ép Hook cố định 1 kiểu, không ép chung 1 khuôn mẫu hay 1 kiểu kết bài cho các nội dung khác nhau.
-   - Chặn tự động câu lặp ý (`Semantic Repetition Detector`), câu mồi rỗng (`特に第1位は… / 最後まで見て / コメントで教えて` trong lời đọc), câu cảm thán sáo rỗng & lạm dụng `"実は"` (`<= 2`), `"なんと"` (`<= 1`).
-   - Chặn cứng văn tổng kết "tập làm văn" (`SCRIPT_TEXTBOOK_SUMMARY_BANNED`: `安全思想が詰まって`, `体への負担は確実に`...) và bắt buộc **nhịp câu ngắn–dài bản xứ (`短文パンチの緩急`: `>= 2` câu ngắn `<= 30` chữ, trung bình toàn bài `<= 39.5` chữ/câu)**.
-   - Khóa chặt vùng thời lượng vàng Full-Watch **`61s – 76s` (`490 – 650` chữ, `620 – 820` mora)**.
-
-4. **Đã viết sẵn & kiểm duyệt `14/14 PASS` bộ 14 Kịch Bản + Caption Đầu Tiên (`K01` → `K14`)**:
-   - Toàn bộ 14 file JSON kịch bản (`"stage": "script"`) + `caption.txt` mới tinh (`62.2s – 73.5s`) đã được lưu đầy đủ trên GitHub tại:
-     👉 [`docs/14-KICH-BAN-CHUAN-VIRAL-2026-12-28.md`](14-KICH-BAN-CHUAN-VIRAL-2026-12-28.md)
-
----
-
-## 2. Việc Tiếp Theo Cần Làm Ngay Trên Máy Mới (Chưa Dựng Video Của Bộ Mới)
-
-Tính đến thời điểm bàn giao này (`26/12/2026`), phần **nghiên cứu, đại tu code, khóa luật kịch bản/hình ảnh/edit và viết sẵn 14 kịch bản chuẩn viral đầu tiên** đã hoàn thành **100%**, nhưng **chưa bấm dựng video `.mp4` cho bộ 14 kịch bản mới này** (vì chủ kênh tắt máy/đổi máy).
-
-Khi chủ kênh mở máy mới và yêu cầu bắt đầu sản xuất video:
-1. Chạy `python tools/setup_local.py --check` (nếu máy mới chưa cài đủ `VOICEVOX`, `AivisSpeech`, `FFmpeg`, `ONNX`, `Fonts` thì chạy `python tools/setup_local.py` để tự tải từ GitHub Release `cinema-v3-assets`).
-2. Kiểm tra [`DA-LAM.md`](../DA-LAM.md) và `gh issue list --state open` để đối soát trạng thái mới nhất.
-3. Lấy trực tiếp kịch bản từ [`docs/14-KICH-BAN-CHUAN-VIRAL-2026-12-28.md`](14-KICH-BAN-CHUAN-VIRAL-2026-12-28.md) (hoặc viết mới từ 420 đề tài trong `docs/KENH-01..14-*.md`), mở phiếu Issue đúng kênh (`tools/video_issue.py`), tạo tranh AI `9:16` đúng tỷ lệ từng kênh (Nhóm A/B) + tìm/duyệt mắt ảnh tư liệu Nhật chuẩn 100%, rồi dựng video bằng GPU máy mới hoặc đẩy `"stage": "render"` cho GitHub Actions dựng song song trên mây!
-4. **Lưu ý**: Không dùng lại gói `batches-2-5-workspace.zip` cũ từ ngày `20/12/2026` vì gói đó viết theo luật cũ trước đợt đại tu viral `26/12/2026`.
+## 3. Bước tiếp theo khi làm tiếp ("làm tiếp")
+1. Soi mắt contact sheet enders/<slug>/find/sheet_*.jpg của 5 kênh hybrid còn lại (K03, K06, K07, K08, K09, K10).
+2. Điền mảng scenes[*].photo + "review" và đổi "stage": "render" cho cả **14/14 file stories/2026-12-28-kenh01..14-*.json** trong 1 commit để GitHub Actions dựng song song 14 video .mp4 Max Quality.
+3. Tải 14 tấm enders/<slug>/stills/sheet.jpg về kiểm tra mắt TikTok Safe-Zone (14/14 PASS) và nghiệm thu link trên Issues #405 → #392.

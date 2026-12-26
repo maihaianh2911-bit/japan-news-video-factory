@@ -1,0 +1,157 @@
+{
+    "stage":  "find",
+    "issue":  401,
+    "date":  "2026-12-28",
+    "title":  "客が1人も入っていないのに10年以上絶対に潰れない「街の小さな洋品店」の裏の収支表",
+    "source":  "中小商業施設収益構造・不動産賃貸併用店舗モデル分析",
+    "style":  "ura",
+    "kicker":  "裏マネー学",
+    "keywords":  [
+                     "家賃0円",
+                     "月80万円",
+                     "固定資産税",
+                     "外商",
+                     "大家"
+                 ],
+    "pace":  {
+                 "speed":  1.24,
+                 "line_pause":  0.04,
+                 "scene_pause":  0.1
+             },
+    "voice":  2.4,
+    "fx":  {
+               "motion":  true,
+               "depth":  true,
+               "text":  true,
+               "enhance":  true
+           },
+    "searches":  [
+                     "music:file:stories/media/music/kagaku-scifi-tension.mp3",
+                     "file:stories/media/2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai/panel_01.jpg",
+                     "file:stories/media/2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai/panel_02.jpg",
+                     "file:stories/media/2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai/panel_03.jpg",
+                     "file:stories/media/2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai/panel_04.jpg",
+                     "file:stories/media/2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai/panel_05.jpg",
+                     "file:stories/media/2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai/panel_06.jpg",
+                     "file:stories/media/2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai/panel_07.jpg",
+                     "file:stories/media/2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai/panel_08.jpg",
+                     "file:stories/media/2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai/panel_09.jpg",
+                     "file:stories/media/2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai/panel_10.jpg",
+                     "file:stories/media/2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai/panel_11.jpg",
+                     "file:stories/media/2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai/panel_12.jpg",
+                     "file:stories/media/2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai/panel_13.jpg",
+                     "file:stories/media/2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai/panel_14.jpg",
+                     "file:stories/media/2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai/panel_15.jpg",
+                     "file:stories/media/2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai/panel_16.jpg",
+                     "file:stories/media/2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai/panel_17.jpg",
+                     "file:stories/media/2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai/panel_18.jpg",
+                     "file:stories/media/2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai/panel_19.jpg",
+                     "file:stories/media/2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai/panel_20.jpg",
+                     "file:stories/media/2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai/panel_21.jpg",
+                     "file:stories/media/2026-12-28-kenh05-kyaku-zero-youhinten-10nen-tsuburenai/panel_22.jpg"
+                 ],
+    "music":  {
+                  "pick":  "1-1",
+                  "volume":  0.26
+              },
+    "scenes":  [
+                   {
+                       "label":  "潰れない謎の店",
+                       "ura":  {
+                                   "hook_lead":  "客が1人もいないのに",
+                                   "hook_box":  "なぜあの古い個人店は\n10年も潰れないのか？"
+                               },
+                       "lines":  [
+                                     {
+                                         "text":  "駅前にあるのに客を一度も見たことがない古い洋品店が、なぜ10年も潰れないのか？",
+                                         "say":  "えきまえにあるのにきゃくをいちどもみたことがないふるいようひんてんが、なぜじゅうねんもつぶれないのか？"
+                                     },
+                                     {
+                                         "text":  "赤字を我慢して道楽で開けているわけではない。",
+                                         "say":  "あかじをがまんしてどうらくであけているわけではない。"
+                                     },
+                                     {
+                                         "text":  "そこには商店街の古い店だけが持つ、冷徹な数字の仕組みがある。",
+                                         "say":  "そこにはしょうてんがいのふるいみせだけがもつ、れいてつなすうじのしくみがある。"
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "家賃と人件費ゼロ",
+                       "lines":  [
+                                     {
+                                         "text":  "普通の飲食店がすぐ潰れる原因は、月30万円の家賃とバイト代だ。",
+                                         "say":  "ふつうのいんしょくてんがすぐつぶれるげんいんは、つきさんじゅうまんえんのやちんとバイトだいだ。"
+                                     },
+                                     {
+                                         "text":  "だが古い個人店の多くは、40年前に完済した自社ビルの1階で営業している。",
+                                         "say":  "だがふるいこじんてんのおおくは、よんじゅうねんまえにかんさいしたじしゃビルのいっかいでえいぎょうしている。"
+                                     },
+                                     {
+                                         "text":  "夫婦で店番をすれば固定費は0円になり、月に数万円売れば赤字にはならない。",
+                                         "say":  "ふうふでみせばんをすればこていひはゼロえんになり、つきにすうまんえんうればあかじにはならない。"
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "本当の収入源",
+                       "ura":  {
+                                   "modes":  [
+                                                 "bw_red"
+                                             ]
+                               },
+                       "lines":  [
+                                     {
+                                         "text":  "さらに大きいのが、レジを通らない「外商ルート」の存在だ。",
+                                         "say":  "さらにおおきいのが、レジをとおらないがいしょうルートのそんざいだ。"
+                                     },
+                                     {
+                                         "text":  "地元の学校や病院の制服をまとめて納めれば、年1000万円の安定収入になる。",
+                                         "say":  "じもとのがっこうやびょういんのせいふくをまとめておさめれば、ねんいっせんまんえんのあんていしゅうにゅうになる。"
+                                     },
+                                     {
+                                         "text":  "表の古い看板は客を呼ぶためではなく、取引先への信用の証にすぎない。",
+                                         "say":  "おもてのふるいかんばんはきゃくをよぶためではなく、とりひきさきへのしんようのあかしにすぎない。"
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "上階の家賃と税金",
+                       "lines":  [
+                                     {
+                                         "text":  "そして最大のカラクリが、建物の2階と3階にある。",
+                                         "say":  "そしてさいだいのカラクリが、たてもののにかいとさんかいにある。"
+                                     },
+                                     {
+                                         "text":  "上の階を事務所や住居として貸せば、毎月80万円の不労所得が入ってくる。",
+                                         "say":  "うえのかいをじむしょやじゅうきょとしてかせば、まいつきはちじゅうまんえんのふろうしょとくがはいってくる。"
+                                     },
+                                     {
+                                         "text":  "1階を店舗にしておけば事業用と認められ、土地の固定資産税まで安くなるのだ。",
+                                         "say":  "いっかいをてんぽにしておけばじぎょうようとみとめられ、とちのこていしさんぜいまでやすくなるのだ。"
+                                     },
+                                     {
+                                         "text":  "シャッターを閉めて住宅に戻す方が、かえって税金が高くつくことさえある。",
+                                         "say":  "シャッターをしめてじゅうたくにもどすほうが、かえってぜいきんがたかくつくことさえある。"
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "商売の本質",
+                       "lines":  [
+                                     {
+                                         "text":  "あの店主の正体は小売業ではなく、1階に節税店舗を持つ不動産オーナーである。",
+                                         "say":  "あのてんしゅのしょうたいはこうりぎょうではなく、いっかいにおみせをもつふどうさんオーナーである。"
+                                     },
+                                     {
+                                         "text":  "行列の店が3年で消え、誰もいない店が30年残る理由はここにある。",
+                                         "say":  "ぎょうれつのみせがさんねんできえ、だれもいないみせがさんじゅうねんのこるりゆうはここにある。"
+                                     },
+                                     {
+                                         "text":  "街を見る時は客の数ではなく、誰が土地の権利を握っているかを見るべきなのだ。",
+                                         "say":  "まちをみるときはきゃくのかずではなく、だれがとちのけんりをにぎっているかをみるべきなのだ。"
+                                     }
+                                 ]
+                   }
+               ]
+}

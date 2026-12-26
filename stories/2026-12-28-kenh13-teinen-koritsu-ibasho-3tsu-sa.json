@@ -1,0 +1,153 @@
+{
+    "stage":  "find",
+    "issue":  393,
+    "date":  "2026-12-28",
+    "title":  "定年後に一気に老け込んで孤立する人と、60代から人生が一番楽しくなる人の決定的な3つの違い",
+    "masthead":  "定年後に孤立する人と\n毎日が充実する人の決定的な差",
+    "source":  "内閣府 高齢社会白書（社会的孤立調査）・第一生命経済研究所 定年後の居場所調査",
+    "style":  "otona",
+    "kicker":  "会社の外に「名刺のいらない居場所」を3つ持つ",
+    "keywords":  [
+                     "定年後",
+                     "名刺",
+                     "3つの居場所",
+                     "10年後",
+                     "肩書き"
+                 ],
+    "pace":  {
+                 "speed":  1.2,
+                 "line_pause":  0.05,
+                 "scene_pause":  0.12
+             },
+    "voice":  2.4,
+    "fx":  {
+               "motion":  true,
+               "depth":  true,
+               "text":  true,
+               "enhance":  true
+           },
+    "searches":  [
+                     "music:file:stories/media/music/kotoba-modern-rhodes.mp3",
+                     "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_01.jpg",
+                     "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_02.jpg",
+                     "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_03.jpg",
+                     "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_04.jpg",
+                     "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_05.jpg",
+                     "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_06.jpg",
+                     "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_07.jpg",
+                     "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_08.jpg",
+                     "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_09.jpg",
+                     "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_10.jpg",
+                     "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_11.jpg",
+                     "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_12.jpg",
+                     "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_13.jpg",
+                     "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_14.jpg",
+                     "file:stories/media/2026-12-28-kenh13-teinen-koritsu-ibasho-3tsu-sa/shot_15.jpg"
+                 ],
+    "music":  {
+                  "pick":  "1-1",
+                  "volume":  0.25
+              },
+    "scenes":  [
+                   {
+                       "label":  "導入",
+                       "evidence":  "内閣府調査：60代男性の約3割が「家族以外に相談・雑談する相手がいない」と回答",
+                       "lines":  [
+                                     {
+                                         "text":  "定年を迎えた翌日から急に老け込む人と、60代で輝く人の違いは何か？",
+                                         "say":  "ていねんをむかえたよくじつからきゅうにふけこむひとと、ろくじゅうだいでかがやくひとのちがいはなにか？"
+                                     },
+                                     {
+                                         "text":  "貯金額ではなく、50代の3つの習慣で決まります。",
+                                         "say":  "ちょきんがくではなく、ごじゅうだいのみっつのしゅうかんできまります。"
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "1つ目 名刺のない居場所",
+                       "lines":  [
+                                     {
+                                         "text":  "1つ目は、会社の外に「名刺のいらない小さな居場所」を3つ持つこと。",
+                                         "say":  "ひとつめは、かいしゃのそとにめいしのいらないちいさないばしょをみっつもつこと。"
+                                     },
+                                     {
+                                         "text":  "現役時代に仕事一筋だった人ほど、退職した瞬間に話し相手がゼロになる。",
+                                         "say":  "げんえきじだいにしごといちすじだったひとほど、たいしょくしたしゅんかんにはなしあいてがゼロになる。"
+                                     },
+                                     {
+                                         "text":  "行きつけの喫茶店でも図書館でも、軽い挨拶を交わせる場所が心を守ります。",
+                                         "say":  "いきつけのきっさてんでもとしょかんでも、かるいあいさつをかわせるばしょがこころをまもります。"
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "2つ目 昔の肩書きを捨てる",
+                       "lines":  [
+                                     {
+                                         "text":  "2つ目は、「昔は部長だった」という過去の肩書きを自分から手放すこと。",
+                                         "say":  "ふたつめは、むかしはぶちょうだったというかこのかたがきをじぶんからてばなすこと。"
+                                     },
+                                     {
+                                         "text":  "趣味の集まりでも上から目線で語る人は、あっという間に周りから敬遠される。",
+                                         "say":  "しゅみのあつまりでもうえからめせんでかたるひとは、あっというまにまわりからけいえんされる。"
+                                     },
+                                     {
+                                         "text":  "一方で年下にも「教えてください」と言える人には、自然と人が集まります。",
+                                         "say":  "いっぽうでとししたにもおしえてくださいといえるひとには、しぜんとひとがあつまります。"
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "3つ目 自分の暮らしを回す",
+                       "lines":  [
+                                     {
+                                         "text":  "3つ目は、朝起きる時間を崩さず、自分の食事や身の回りを自分の手で整えること。",
+                                         "say":  "みっつめは、あさおきるじかんをくずさず、じぶんのしょくじやみのまわりをじぶんのてでととのえること。"
+                                     },
+                                     {
+                                         "text":  "予定のない自由な時間は、3か月も経てば「誰にも必要とされない退屈」に変わる。",
+                                         "say":  "よていのないじゆうなじかんは、さんかげつもたてばだれにもひつようとされないたいくつにかわる。"
+                                     },
+                                     {
+                                         "text":  "朝の散歩をして自分で昼食を作る小さな達成感が、前頭葉の若さを保つのです。",
+                                         "say":  "あさのさんぽをしてじぶんでちゅうしょくをつくるちいさなたっせいかんが、ぜんとうようのわかさをたもつのです。"
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "10年後の差",
+                       "evidence":  "第一生命経済研究所調査：地域・趣味など3つ以上の場を持つ層は幸福度が約2倍",
+                       "lines":  [
+                                     {
+                                         "text":  "会社の人間関係は、名刺を返した日に9割が静かに消えていきます。",
+                                         "say":  "かいしゃのにんげんかんけいは、めいしをかえしたひにきゅうわりがしずかにきえていきます。"
+                                     },
+                                     {
+                                         "text":  "その現実に早く気づいた人だけが、10年後に穏やかな笑顔で過ごしている。",
+                                         "say":  "そのげんじつにはやくきづいたひとだけが、じゅうねんごにおだやかなえがおですごしている。"
+                                     },
+                                     {
+                                         "text":  "深い親友を作る必要はなく、名前も知らない緩やかな繋がりで十分なのです。",
+                                         "say":  "ふかいしんゆうをつくるひつようはなく、なまえもしらないゆるやかなつながりでじゅうぶんなのです。"
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "結び",
+                       "lines":  [
+                                     {
+                                         "text":  "肩書きを脱ぎ捨てたただの自分として、心地よく座れる席があるか。",
+                                         "say":  "かたがきをぬぎすてたただのじぶんとして、ここちよくすわれるせきがあるか。"
+                                     },
+                                     {
+                                         "text":  "その準備を始めるのに、50代の今が一番ちょうどいい季節です。",
+                                         "say":  "そのじゅんびをはじめるのに、ごじゅうだいのいまがいちばんちょうどいいきせつです。"
+                                     },
+                                     {
+                                         "text":  "あなたの周りにも、定年後に生き生きと変わった大人はいませんか？",
+                                         "say":  "あなたのまわりにも、ていねんごにいきいきとかわったおとなはいませんか？"
+                                     }
+                                 ]
+                   }
+               ]
+}

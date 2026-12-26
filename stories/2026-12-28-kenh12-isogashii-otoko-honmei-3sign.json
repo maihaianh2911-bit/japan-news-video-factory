@@ -1,0 +1,170 @@
+{
+    "stage":  "find",
+    "issue":  394,
+    "date":  "2026-12-28",
+    "title":  "言葉に騙されないで…本当に忙しい男性でも「本命の女性」にだけ無意識に見せる3つの行動サイン",
+    "source":  "対人行動心理学・非言語コミュニケーション研究",
+    "style":  "kotoba",
+    "speaker":  "aivis:まお/おちつき",
+    "masthead":  "忙しくても男が\n本命の女性にだけ見せる\n3つのサイン",
+    "keywords":  [
+                     "本命",
+                     "代わりの日",
+                     "15分",
+                     "優先順位"
+                 ],
+    "pace":  {
+                 "speed":  1.2,
+                 "line_pause":  0.05,
+                 "scene_pause":  0.12
+             },
+    "voice":  2.4,
+    "fx":  {
+               "motion":  true,
+               "depth":  true,
+               "text":  true,
+               "face":  true,
+               "enhance":  true
+           },
+    "searches":  [
+                     "music:file:stories/media/music/kotoba-modern-rhodes.mp3",
+                     "file:stories/media/2026-12-28-kenh12-isogashii-otoko-honmei-3sign/shot_01.jpg",
+                     "file:stories/media/2026-12-28-kenh12-isogashii-otoko-honmei-3sign/shot_02.jpg",
+                     "file:stories/media/2026-12-28-kenh12-isogashii-otoko-honmei-3sign/shot_03.jpg",
+                     "file:stories/media/2026-12-28-kenh12-isogashii-otoko-honmei-3sign/shot_04.jpg",
+                     "file:stories/media/2026-12-28-kenh12-isogashii-otoko-honmei-3sign/shot_05.jpg",
+                     "file:stories/media/2026-12-28-kenh12-isogashii-otoko-honmei-3sign/shot_06.jpg",
+                     "file:stories/media/2026-12-28-kenh12-isogashii-otoko-honmei-3sign/shot_07.jpg",
+                     "file:stories/media/2026-12-28-kenh12-isogashii-otoko-honmei-3sign/shot_08.jpg",
+                     "file:stories/media/2026-12-28-kenh12-isogashii-otoko-honmei-3sign/shot_09.jpg",
+                     "file:stories/media/2026-12-28-kenh12-isogashii-otoko-honmei-3sign/shot_10.jpg",
+                     "file:stories/media/2026-12-28-kenh12-isogashii-otoko-honmei-3sign/shot_11.jpg",
+                     "file:stories/media/2026-12-28-kenh12-isogashii-otoko-honmei-3sign/shot_12.jpg",
+                     "file:stories/media/2026-12-28-kenh12-isogashii-otoko-honmei-3sign/shot_13.jpg",
+                     "file:stories/media/2026-12-28-kenh12-isogashii-otoko-honmei-3sign/shot_14.jpg",
+                     "file:stories/media/2026-12-28-kenh12-isogashii-otoko-honmei-3sign/shot_15.jpg"
+                 ],
+    "music":  {
+                  "pick":  "1-1",
+                  "volume":  0.25
+              },
+    "scenes":  [
+                   {
+                       "label":  "導入",
+                       "lines":  [
+                                     {
+                                         "text":  "「最近仕事が忙しくて」という言葉に悩んでいませんか？",
+                                         "say":  "さいきんしごとがいそがしくてということばになやんでいませんか？"
+                                     },
+                                     {
+                                         "text":  "男の本音は言葉ではなく、時間の使い方に100%出ます。",
+                                         "say":  "おとこのほんねはことばではなく、じかんのつかいかたにひゃっパーセントでます。"
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "1つ目",
+                       "lines":  [
+                                     {
+                                         "text":  "1つ目、断る時に必ず「代わりの日」を出してくる。",
+                                         "say":  "ひとつめ、ことわるときにかならずかわりのひをだしてくる。",
+                                         "yellow":  true
+                                     },
+                                     {
+                                         "text":  "興味がない相手には「落ち着いたら連絡するね」で終わる。",
+                                         "say":  "きょうみがないあいてにはおちついたられんらくするねでおわる。"
+                                     },
+                                     {
+                                         "text":  "一方で本命には「来週の水曜なら空けられる」と提案します。",
+                                         "say":  "いっぽうでほんめいにはらいしゅうのすいようならあけられるとていあんします。"
+                                     },
+                                     {
+                                         "text":  "他の男に取られたくない心理が脳を動かすからです。",
+                                         "say":  "ほかのおとこにとられたくないしんりがのうをうごかすからです。"
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "2つ目",
+                       "lines":  [
+                                     {
+                                         "text":  "2つ目、たった15分の隙間でも声を聞こうとする。",
+                                         "say":  "ふたつめ、たったじゅうごふんのすきまでもこえをきこうとする。",
+                                         "yellow":  true
+                                     },
+                                     {
+                                         "text":  "「移動中だけど少しだけ声聞きたくて」と電話が来る。",
+                                         "say":  "いどうちゅうだけどすこしだけこえききたくてとでんわがくる。"
+                                     },
+                                     {
+                                         "text":  "男性の脳は本命の声を聞くだけでストレスが減ります。",
+                                         "say":  "だんせいののうはほんめいのこえをきくだけでストレスがへります。"
+                                     },
+                                     {
+                                         "text":  "丸1日会えなくても繋がりを絶対に途切れさせません。",
+                                         "say":  "まるいちにちあえなくてもつながりをぜったいにとぎれさせません。"
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "3つ目",
+                       "lines":  [
+                                     {
+                                         "text":  "そして3つ目、あなたの体調や小さな予定を覚えている。",
+                                         "say":  "そしてみっつめ、あなたのたいちょうやちいさなよていをおぼえている。",
+                                         "strong":  true
+                                     },
+                                     {
+                                         "text":  "「今日大事な会議だったよね、うまくいった？」の一言。",
+                                         "say":  "きょうだいじなかいぎだったよね、うまくいったのひとこと。"
+                                     },
+                                     {
+                                         "text":  "人は関心のない相手のスケジュールを記憶できません。",
+                                         "say":  "ひとはかんしんのないあいてのスケジュールをきおくできません。"
+                                     },
+                                     {
+                                         "text":  "忙しい中でも頭の中にいつもあなたがいる証拠です。",
+                                         "say":  "いそがしいなかでもあたまのなかにいつもあなたがいるしょうこです。"
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "残酷な違い",
+                       "lines":  [
+                                     {
+                                         "text":  "逆に3週間以上「忙しい」だけで予定が決まらない場合。",
+                                         "say":  "ぎゃくにさんしゅうかんいじょういそがしいだけでよていがきまらないばあい。"
+                                     },
+                                     {
+                                         "text":  "それは時間がないのではなく、優先順位が低いだけです。",
+                                         "say":  "それはじかんがないのではなく、ゆうせんじゅんいがひくいだけです。"
+                                     },
+                                     {
+                                         "text":  "どんなに多忙な社長でも、大切な人には時間を作ります。",
+                                         "say":  "どんなにたぼうなしゃちょうでも、たいせつなひとにはじかんをつくります。"
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "結び",
+                       "lines":  [
+                                     {
+                                         "text":  "言い訳を信じて待ち続ける時間は一番もったいない。",
+                                         "say":  "いいわけをしんじてまちつづけるじかんはいちばんもったいない。"
+                                     },
+                                     {
+                                         "text":  "あなたを不安にさせない人こそが本当に優しい人です。",
+                                         "say":  "あなたをふあんにさせないひとこそがほんとうにやさしいひとです。"
+                                     },
+                                     {
+                                         "text":  "言葉ではなく、あなたのために動いた事実だけを見て。",
+                                         "say":  "ことばではなく、あなたのためにうごいたじじつだけをみて。"
+                                     },
+                                     {
+                                         "text":  "自分を後回しにしない選択が、一番幸せな恋を運びます。",
+                                         "say":  "じぶんをあとまわしにしないせんたくが、いちばんしあわせなこいをはこびます。"
+                                     }
+                                 ]
+                   }
+               ]
+}
