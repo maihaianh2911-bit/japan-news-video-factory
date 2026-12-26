@@ -1,0 +1,366 @@
+{
+  "demo": false,
+  "duration_seconds": 67.12,
+  "release": {
+    "url": "",
+    "published": "2026-12-28",
+    "publisher": "中小商業施設収益構造・不動産賃貸併用店舗モデル分析",
+    "title": "客が1人も入っていないのに10年以上絶対に潰れない「街の小さな洋品店」の裏の収支表"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "panel_01.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_02.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_03.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_20.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_04.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_05.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_06.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_18.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_07.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_08.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_09.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_10.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_11.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_12.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_13.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_14.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_15.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_16.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_17.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_19.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_21.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_22.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "潰れない謎の店",
+      "headline": "",
+      "lines": [
+        "駅前にあるのに客を一度も見たことがない古い洋品店が、なぜ10年も潰れないのか？",
+        "赤字を我慢して道楽で開けているわけではない。",
+        "そこには商店街の古い店だけが持つ、冷徹な数字の仕組みがある。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "えきまえにあるのにきゃくをいちどもみたことがないふるいようひんてんが、なぜじゅうねんもつぶれないのか？",
+        "あかじをがまんしてどうらくであけているわけではない。",
+        "そこにはしょうてんがいのふるいみせだけがもつ、れいてつなすうじのしくみがある。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "家賃と人件費ゼロ",
+      "headline": "",
+      "lines": [
+        "普通の飲食店がすぐ潰れる原因は、月30万円の家賃とバイト代だ。",
+        "だが古い個人店の多くは、40年前に完済した自社ビルの1階で営業している。",
+        "夫婦で店番をすれば固定費は0円になり、月に数万円売れば赤字にはならない。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ふつうのいんしょくてんがすぐつぶれるげんいんは、つきさんじゅうまんえんのやちんとバイトだいだ。",
+        "だがふるいこじんてんのおおくは、よんじゅうねんまえにかんさいしたじしゃビルのいっかいでえいぎょうしている。",
+        "ふうふでみせばんをすればこていひはゼロえんになり、つきにすうまんえんうればあかじにはならない。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "本当の収入源",
+      "headline": "",
+      "lines": [
+        "さらに大きいのが、レジを通らない「外商ルート」の存在だ。",
+        "地元の学校や病院の制服をまとめて納めれば、年1000万円の安定収入になる。",
+        "表の古い看板は客を呼ぶためではなく、取引先への信用の証にすぎない。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "さらにおおきいのが、レジをとおらないがいしょうルートのそんざいだ。",
+        "じもとのがっこうやびょういんのせいふくをまとめておさめれば、ねんいっせんまんえんのあんていしゅうにゅうになる。",
+        "おもてのふるいかんばんはきゃくをよぶためではなく、とりひきさきへのしんようのあかしにすぎない。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "上階の家賃と税金",
+      "headline": "",
+      "lines": [
+        "そして最大のカラクリが、建物の2階と3階にある。",
+        "上の階を事務所や住居として貸せば、毎月80万円の不労所得が入ってくる。",
+        "1階を店舗にしておけば事業用と認められ、土地の固定資産税まで安くなるのだ。",
+        "シャッターを閉めて住宅に戻す方が、かえって税金が高くつくことさえある。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そしてさいだいのカラクリが、たてもののにかいとさんかいにある。",
+        "うえのかいをじむしょやじゅうきょとしてかせば、まいつきはちじゅうまんえんのふろうしょとくがはいってくる。",
+        "いっかいをてんぽにしておけばじぎょうようとみとめられ、とちのこていしさんぜいまでやすくなるのだ。",
+        "シャッターをしめてじゅうたくにもどすほうが、かえってぜいきんがたかくつくことさえある。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "商売の本質",
+      "headline": "",
+      "lines": [
+        "あの店主の正体は小売業ではなく、1階に節税店舗を持つ不動産オーナーである。",
+        "行列の店が3年で消え、誰もいない店が30年残る理由はここにある。",
+        "街を見る時は客の数ではなく、誰が土地の権利を握っているかを見るべきなのだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "あのてんしゅのしょうたいはこうりぎょうではなく、いっかいにおみせをもつふどうさんオーナーである。",
+        "ぎょうれつのみせがさんねんできえ、だれもいないみせがさんじゅうねんのこるりゆうはここにある。",
+        "まちをみるときはきゃくのかずではなく、だれがとちのけんりをにぎっているかをみるべきなのだ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  ]
+}
