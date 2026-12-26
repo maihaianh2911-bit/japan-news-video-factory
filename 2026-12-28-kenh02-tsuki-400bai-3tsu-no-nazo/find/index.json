@@ -1,0 +1,1282 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/kagaku-scifi-tension.mp3",
+  "results": [
+   {
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "description": "kept in the repository: stories/media/music/kagaku-scifi-tension.mp3",
+    "file": "1-1.mp3",
+    "seconds": 90.0
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "file:stories/media/2026-12-28-kenh02-tsuki-400bai-3tsu-no-nazo/shot_01.mp4",
+  "results": [
+   {
+    "title": "shot_01.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-28-kenh02-tsuki-400bai-3tsu-no-nazo/shot_01.mp4",
+    "file": "2-1.jpg",
+    "clip": "2-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "file:stories/media/2026-12-28-kenh02-tsuki-400bai-3tsu-no-nazo/shot_02.mp4",
+  "results": [
+   {
+    "title": "shot_02.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-28-kenh02-tsuki-400bai-3tsu-no-nazo/shot_02.mp4",
+    "file": "3-1.jpg",
+    "clip": "3-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 4,
+  "query": "file:stories/media/2026-12-28-kenh02-tsuki-400bai-3tsu-no-nazo/shot_03.mp4",
+  "results": [
+   {
+    "title": "shot_03.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-28-kenh02-tsuki-400bai-3tsu-no-nazo/shot_03.mp4",
+    "file": "4-1.jpg",
+    "clip": "4-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "file:stories/media/2026-12-28-kenh02-tsuki-400bai-3tsu-no-nazo/shot_04.mp4",
+  "results": [
+   {
+    "title": "shot_04.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-28-kenh02-tsuki-400bai-3tsu-no-nazo/shot_04.mp4",
+    "file": "5-1.jpg",
+    "clip": "5-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "file:stories/media/2026-12-28-kenh02-tsuki-400bai-3tsu-no-nazo/shot_05.mp4",
+  "results": [
+   {
+    "title": "shot_05.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-28-kenh02-tsuki-400bai-3tsu-no-nazo/shot_05.mp4",
+    "file": "6-1.jpg",
+    "clip": "6-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 7,
+  "query": "file:stories/media/2026-12-28-kenh02-tsuki-400bai-3tsu-no-nazo/shot_06.mp4",
+  "results": [
+   {
+    "title": "shot_06.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-28-kenh02-tsuki-400bai-3tsu-no-nazo/shot_06.mp4",
+    "file": "7-1.jpg",
+    "clip": "7-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 8,
+  "query": "file:stories/media/2026-12-28-kenh02-tsuki-400bai-3tsu-no-nazo/shot_07.jpg",
+  "results": [
+   {
+    "title": "shot_07.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-28-kenh02-tsuki-400bai-3tsu-no-nazo/shot_07.jpg",
+    "file": "8-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 9,
+  "query": "file:stories/media/2026-12-28-kenh02-tsuki-400bai-3tsu-no-nazo/shot_08.jpg",
+  "results": [
+   {
+    "title": "shot_08.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-28-kenh02-tsuki-400bai-3tsu-no-nazo/shot_08.jpg",
+    "file": "9-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 10,
+  "query": "file:stories/media/2026-12-28-kenh02-tsuki-400bai-3tsu-no-nazo/shot_09.jpg",
+  "results": [
+   {
+    "title": "shot_09.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-28-kenh02-tsuki-400bai-3tsu-no-nazo/shot_09.jpg",
+    "file": "10-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 11,
+  "query": "video:nasa:Moon rotation LRO",
+  "results": []
+ },
+ {
+  "k": 12,
+  "query": "video:nasa:total solar eclipse",
+  "results": [
+   {
+    "title": "2026 Total Solar Eclipse",
+    "page": "https://images.nasa.gov/details/GSFC_20260812_TotalSolarEclipse",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / Lacey Young",
+    "description": "Title: 2026 Total Solar Eclipse Description: NASA’s live coverage of the Aug. 12 total solar eclipse features telescope views, footage from a WB-57 high-altitude research aircraft chasing the Moon's shadow, expert commentary, and much more.",
+    "file": "12-1.mp4",
+    "seconds": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   },
+   {
+    "title": "An EPIC View of the 2017 Total Solar Eclipse",
+    "page": "https://images.nasa.gov/details/GSFC_20170822_Total_m12690_Eclipse",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / Kathryn Mersmann, Joycelyn Thomson Jones, Clare Skelly",
+    "description": "NASA's Earth Polychromatic Imaging Camera (EPIC) tracked the path of the total solar eclipse across North America on Aug. 21, 2017. On board NOAA's Deep Space Climate Observatory (DSCOVR), EPIC collected these natural color images. Scientis",
+    "file": "12-2.mp4",
+    "seconds": 28.0,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   },
+   {
+    "title": "2024 Total Solar Eclipse: Through the Eyes of NASA [Telescope Feed]",
+    "page": "https://images.nasa.gov/details/GSFC_20240408_Solar_Eclipse_Telescopes",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / Rich Melnick",
+    "description": "2024 Total Solar Eclipse: Through the Eyes of NASA [Telescope Feed] on April 8, 2024. Telescope locations: - Mazatlan, Mexico - Torreon, Mexico - Junction, Texas - Kerrville, Texas - Dallas, Texas - Russellville, Arkansas - Carbondale, Illi",
+    "file": "12-3.mp4",
+    "seconds": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   },
+   {
+    "title": "2024 Total Solar Eclipse: Through the Eyes of NASA Official Trailer",
+    "page": "https://images.nasa.gov/details/14520_TSEBroadcastTrailer_YT",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "Credit: NASA Producer: Beth Anthony Music: “Fallout Instrumental” by Christopher James Brett [PRS] v",
+    "description": "On April 8, 2024, a total solar eclipse will travel through Mexico, cross the United States from Texas to Maine, and exit North America along Canada’s Atlantic coast. A total solar eclipse occurs when the Moon passes between the Sun and Ear",
+    "file": "12-4.mp4",
+    "seconds": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   },
+   {
+    "title": "A Total Solar Eclipse Revealed Solar Storms 100 Years Before Satellites",
+    "page": "https://images.nasa.gov/details/GSFC_20170817_m12693_FirstCMEDuringEclipse",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / Joy Ng, Kathalina Tran, Aaron Lepsch, Sten Odenwald, Ryan Milligan, Joseph Davila, Karen Fox",
+    "description": "Eclipses set the stage for historic science. NASA is taking advantage of the Aug. 21, 2017 eclipse by funding 11 ground-based scientific studies. As our scientists prepare their experiments for next week, we're looking back to an historic 1",
+    "file": "12-5.mp4",
+    "seconds": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   },
+   {
+    "title": "NASA Science Live: How to Prepare for the April 8 Total Solar Eclipse [Episode 55]",
+    "page": "https://images.nasa.gov/details/GSFC_20240320_NSL_SolarEclipse_Ep55",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / Emily Furfaro",
+    "description": "A total solar eclipse will cross North America on Monday, April 8 and we want to help you prepare! Find out when and where to look up, learn how to safely view an eclipse and discover ways you can get involved with NASA during this celestia",
+    "file": "12-6.mp4",
+    "seconds": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   }
+  ]
+ },
+ {
+  "k": 13,
+  "query": "video:nasa:Apollo 12 Moon",
+  "results": [
+   {
+    "title": "Artemis I Entry Splashdown Recovery Coverage",
+    "page": "https://images.nasa.gov/details/jsc2023m000058_Artemis_I_Entry_Splashdown_Recovery_Coverage_221211_720",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / JSC",
+    "description": "From launch to splashdown, NASA’s Orion spacecraft completed its first deep-space mission with a splashdown in the Pacific Ocean, west of Baja California, at 9:40 a.m. PST (12:40 p.m. EST) Sunday. The record-breaking Artemis mission travele",
+    "file": "13-1.mp4",
+    "seconds": 42.0,
+    "width": 1280,
+    "height": 720,
+    "kind": "video"
+   },
+   {
+    "title": "Artemis I Mission Highlights",
+    "page": "https://images.nasa.gov/details/jsc2022m000285-Artemis_I_Mission_Highlights_MP4",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / JSC",
+    "description": "",
+    "file": "13-2.mp4",
+    "seconds": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   }
+  ]
+ },
+ {
+  "k": 14,
+  "query": "video:Moon phase",
+  "results": []
+ },
+ {
+  "k": 15,
+  "query": "wiki:皆既日食",
+  "results": [
+   {
+    "title": "File:Solar eclipse 1999 4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_1999_4.jpg",
+    "width": 3543,
+    "height": 3489,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Luc Viatour",
+    "description": "Total Solar eclipse in France.",
+    "source": "commons/wiki",
+    "file": "15-1.jpg",
+    "sharp": 14
+   },
+   {
+    "title": "File:1851 07 28 Berkowski.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:1851_07_28_Berkowski.jpg",
+    "width": 499,
+    "height": 474,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Johann Julius Friedrich Berkowski",
+    "description": "Johann Julius Friedrich Berkowski made the first solar eclipse photograph on July 28, 1851, also using the daguerreotype process, at the Royal Observatory in Königsberg, Prussia (now Kalinigrad in Russia). Berkowski, a local daguerrotypist, observed at the Royal Observatory. A small 6-cm refracting ",
+    "source": "commons/wiki",
+    "file": "15-2.jpg",
+    "sharp": 10
+   },
+   {
+    "title": "File:360-degree eclipse twilight at Orin Junction, Wyoming - 02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:360-degree_eclipse_twilight_at_Orin_Junction,_Wyoming_-_02.jpg",
+    "width": 1920,
+    "height": 1080,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "O'Dea",
+    "description": "A 360-degree twilight occurred at midday during the total solar eclipse on the high prairie at Orin Junction, Wyoming in 2017. While the moon covered the sun, the landscape was dimly lit by the sun's plasma atmosphere, or corona. This gave the illusion of the sun having set below the horizon in ever",
+    "source": "commons/wiki",
+    "file": "15-3.jpg",
+    "sharp": 12
+   },
+   {
+    "title": "File:Annular Solar Eclipse in Jaffna - 26 December 2019 (8).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Annular_Solar_Eclipse_in_Jaffna_-_26_December_2019_(8).jpg",
+    "width": 4608,
+    "height": 3456,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Rehman Abubakr",
+    "description": "The annular solar eclipse of 26 December 2019, as seen from Jaffna, Sri Lanka.",
+    "source": "commons/wiki",
+    "file": "15-4.jpg",
+    "sharp": 11
+   },
+   {
+    "title": "File:Annular eclipse Pyramid Lake Nevada 052012.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Annular_eclipse_Pyramid_Lake_Nevada_052012.jpg",
+    "width": 3584,
+    "height": 2388,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Dextersinister at English Wikipedia",
+    "description": "Sequence of annular eclipse photos taken from Pyramid Lake, Nevada. I used the extreme optical zoom of a Nikon camera and manually held two green glass filters in front of the lens as the photo was taken to provide maximum filtering.",
+    "source": "commons/wiki",
+    "file": "15-5.jpg",
+    "sharp": 13
+   },
+   {
+    "title": "File:Beleuchtung während Sofi.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Beleuchtung_w%C3%A4hrend_Sofi.jpg",
+    "width": 1927,
+    "height": 430,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Thomas Baer, Embrach, Schweiz",
+    "description": "Diese drei Bilder entstanden während der ringförmigen Sonnenfinsternis am 3. Oktober 2005 in Madrid. Sie zeigen deutlich, wie sich die Beleuchtung der Landschaft verändert. Publiziert in der Fachzeitschrift ORION der Schweizerischen Astronomischen Gesellschaft SAG",
+    "source": "commons/wiki",
+    "file": "15-6.jpg",
+    "sharp": 22
+   },
+   {
+    "title": "File:Eclipsbrilletje.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Eclipsbrilletje.JPG",
+    "width": 2560,
+    "height": 1920,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "No machine-readable author provided. Bree~commonswiki assumed (based on copyright claims).",
+    "description": "Sun eclipse glasses.",
+    "source": "commons/wiki",
+    "file": "15-7.jpg",
+    "sharp": 17
+   },
+   {
+    "title": "File:Eclipse fromISS 2006-03-29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eclipse_fromISS_2006-03-29.jpg",
+    "width": 3040,
+    "height": 2016,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "Solar eclipse, as seen from the International Space Station over Turkey and Cyprus. The shadow is centered at approximately 36°42'54\"N 32°18'58\"E",
+    "source": "commons/wiki",
+    "file": "15-8.jpg",
+    "sharp": 19
+   },
+   {
+    "title": "File:Exit Diamond Ring Effect.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Exit_Diamond_Ring_Effect.jpg",
+    "width": 1623,
+    "height": 2047,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Natarajanganesan",
+    "description": "Diamond Ring effect at the end of totality in Oregon during the solar eclipse of August 21, 2017. Some prominences can also be seen along the edges. Location: Polk County Fairgrounds, Rickreall, OR.",
+    "source": "commons/wiki",
+    "file": "15-9.jpg",
+    "sharp": 12
+   },
+   {
+    "title": "File:Solar Eclipse 15 Jan 2010 reflection on floor at pallipalayam.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Solar_Eclipse_15_Jan_2010_reflection_on_floor_at_pallipalayam.jpg",
+    "width": 640,
+    "height": 480,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "பள்ளிபாளையம் கோயில்ராஜ்.",
+    "description": "Reflection of Solar Eclipse in the floor from 2 holes at asbestos roof in Pallipalayam.",
+    "source": "commons/wiki",
+    "file": "15-10.jpg",
+    "sharp": 8
+   },
+   {
+    "title": "File:Solar Eclipse Observation - Kolkata 1220425.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Solar_Eclipse_Observation_-_Kolkata_1220425.JPG",
+    "width": 3648,
+    "height": 2736,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Biswarup Ganguly",
+    "description": "The solar eclipse of January 15, 2010 was an annular eclipse of the Sun with a magnitude of 0.9190, is being observed by employees of a Govt. office, Kolkata.",
+    "source": "commons/wiki",
+    "file": "15-11.jpg",
+    "sharp": 33
+   },
+   {
+    "title": "File:Solar eclipse at kashima Japan May 21 2012.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_at_kashima_Japan_May_21_2012.jpg",
+    "width": 1600,
+    "height": 1600,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Spaceaero2",
+    "description": "Solar eclipse (annular eclipseat) at kashima Japan May 21 2012",
+    "source": "commons/wiki",
+    "file": "15-12.jpg",
+    "sharp": 13
+   },
+   {
+    "title": "File:-Phase of the moon NO.16.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:-Phase_of_the_moon_NO.16.jpg",
+    "width": 1781,
+    "height": 1510,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "阿爾特斯",
+    "description": "NO.16 day phase of the Moon 31/03/2010. To take a picture in Taichung County of Taiwan.",
+    "source": "commons/wiki",
+    "file": "15-13.jpg",
+    "sharp": 21
+   },
+   {
+    "title": "File:1919 eclipse positive.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:1919_eclipse_positive.jpg",
+    "width": 490,
+    "height": 533,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Frank Watson Dyson / Arthur Eddington / Charles Rundle Davidson",
+    "description": "Caption: From the report of Sir Arthur Eddington on the expedition to verify Albert Einstein's prediction of the bending of light around the sun. In Plate 1 is given a half-tone reproduction of one of the negatives taken with the 4-inch lens at Sobral. This shows the position of the stars, and, as f",
+    "source": "commons/wiki",
+    "file": "15-14.jpg",
+    "sharp": 18
+   },
+   {
+    "title": "File:2008-08-01 Solar eclipse progression with timestamps.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2008-08-01_Solar_eclipse_progression_with_timestamps.jpg",
+    "width": 5104,
+    "height": 2904,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "User:Kalan",
+    "description": "The progression of en:Solar eclipse of August 1, 2008 in Novosibirsk, Russia. All times UTC (local time was UTC+7).",
+    "source": "commons/wiki",
+    "file": "15-15.jpg",
+    "sharp": 16
+   },
+   {
+    "title": "File:2023-04-20 Solar Eclipse in Timor-Leste 5.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2023-04-20_Solar_Eclipse_in_Timor-Leste_5.jpg",
+    "width": 1440,
+    "height": 1440,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Direção Nacional Metereologia e Geofisica DNMG",
+    "description": "Rezultadu husi ECLIPSE Solar TOTAL iha TIMOR-LESTE nebe ohin Ekipa DNMG hamutuk ho CIENTISTAS International,Komunidade sira ho entuciasmu ne’ebe nakonu hodi partisipa husi prosesu EVENTU Astronômico inisiu too Remata. História fenomenu Astronômico uniku iha Timor-Leste ho tipu HIBRIDU. Parabéns EKIP",
+    "source": "commons/wiki",
+    "file": "15-16.jpg",
+    "sharp": 13
+   },
+   {
+    "title": "File:2023-04-20 Solar Eclipse in Timor-Leste 6.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2023-04-20_Solar_Eclipse_in_Timor-Leste_6.jpg",
+    "width": 1440,
+    "height": 1440,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Direção Nacional Metereologia e Geofisica DNMG",
+    "description": "Rezultadu husi ECLIPSE Solar TOTAL iha TIMOR-LESTE nebe ohin Ekipa DNMG hamutuk ho CIENTISTAS International,Komunidade sira ho entuciasmu ne’ebe nakonu hodi partisipa husi prosesu EVENTU Astronômico inisiu too Remata. História fenomenu Astronômico uniku iha Timor-Leste ho tipu HIBRIDU. Parabéns EKIP",
+    "source": "commons/wiki",
+    "file": "15-17.jpg",
+    "sharp": 12
+   },
+   {
+    "title": "File:2024 Total Solar Eclipse (NHQ202404080102).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2024_Total_Solar_Eclipse_(NHQ202404080102).jpg",
+    "width": 2709,
+    "height": 2709,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA Headquarters / NASA/Keegan Barber",
+    "description": "A total solar eclipse is seen in Dallas, Texas on Monday, April 8, 2024. A total solar eclipse swept across a narrow portion of the North American continent from Mexico’s Pacific coast to the Atlantic coast of Newfoundland, Canada. A partial solar eclipse was visible across the North American contin",
+    "source": "commons/wiki",
+    "file": "15-18.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "File:Agence Rol, L’éclipse, gare Saint-Lazare, 1921.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Agence_Rol,_L%E2%80%99%C3%A9clipse,_gare_Saint-Lazare,_1921.jpg",
+    "width": 3320,
+    "height": 2400,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Agence Rol",
+    "description": "Three Parisian women watching the solar eclipse of 8 April 1921 on the Cour du Havre, next to the gare Saint-Lazare.",
+    "source": "commons/wiki",
+    "file": "15-19.jpg",
+    "sharp": 29
+   },
+   {
+    "title": "File:Annular Solar Eclipse from Jefferson School Park (2023-10-14) Nicole Sharp IMG 2807 (square crop).png",
+    "page": "https://commons.wikimedia.org/wiki/File:Annular_Solar_Eclipse_from_Jefferson_School_Park_(2023-10-14)_Nicole_Sharp_IMG_2807_(square_crop).png",
+    "width": 4000,
+    "height": 4000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Nicole Sharp",
+    "description": "October 2023 Annular Solar Eclipse photographed within 170 meters (560 feet) of the eclipse centerline and within 1 second of maximum eclipse from Jefferson School Park, Hobbs, New Mexico, USA. Equipment: Sky-Watcher SolarQuest, Omegon MightyMak 90, Astrozap Baader AstroSolar, Canon EOS R10, Phottix",
+    "source": "commons/wiki",
+    "file": "15-20.jpg",
+    "sharp": 11
+   },
+   {
+    "title": "File:Annular Solar Eclipse stage in Ooty (Dec 2019).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Annular_Solar_Eclipse_stage_in_Ooty_(Dec_2019).jpg",
+    "width": 4272,
+    "height": 2848,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Sushant.vale",
+    "description": "Annular solar eclipse stage observed in Ooty, India on 26 Dec 2019",
+    "source": "commons/wiki",
+    "file": "15-21.jpg",
+    "sharp": 13
+   },
+   {
+    "title": "File:Apollo 12 view of Solar Eclipse (5052129615) (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_12_view_of_Solar_Eclipse_(5052129615)_(cropped).jpg",
+    "width": 640,
+    "height": 427,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA on The Commons",
+    "description": "Description: This is one of a series of photographs of the eclipse of the Sun which was taken from the Apollo 12 spacecraft during its trans-Earth journey home from the Moon. This view was created when the Earth moved directly between the Sun and the Apollo 12 spacecraft. Photo ID: S80-37406",
+    "source": "commons/wiki",
+    "file": "15-22.jpg",
+    "sharp": 11
+   },
+   {
+    "title": "File:Course of moon shadow 2.=12. 8. 1654 figured in advance by Erhard Weigel.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Course_of_moon_shadow_2.%3D12._8._1654_figured_in_advance_by_Erhard_Weigel.jpg",
+    "width": 1349,
+    "height": 1037,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Erhard Weigel",
+    "description": "Erhard Weigel, pre-calculated map representation of the lunar shadow course on the 2nd (Jul.) /12. (greg.) August 1654",
+    "source": "commons/wiki",
+    "file": "15-23.jpg",
+    "sharp": 58
+   },
+   {
+    "title": "File:Crab Nebula.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg",
+    "width": 3864,
+    "height": 3864,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA, ESA, J. Hester and A. Loll (Arizona State University)",
+    "description": "This is a mosaic image, one of the largest ever taken by NASA's Hubble Space Telescope, of the Crab Nebula, a six-light-year-wide expanding remnant of a star's supernova explosion. Japanese and Chinese astronomers recorded this violent event in 1054 CE. The orange filaments are the tattered remains ",
+    "source": "commons/wiki",
+    "file": "15-24.jpg",
+    "sharp": 34
+   }
+  ],
+  "wikidata": {
+   "id": "Q3887",
+   "label": "日食",
+   "description": "太陽の全部または一部が月によって覆われる天体現象"
+  }
+ },
+ {
+  "k": 16,
+  "query": "wiki:アポロ12号",
+  "results": [
+   {
+    "title": "File:Apollo 12 crew.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_12_crew.jpg",
+    "width": 4000,
+    "height": 2263,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "Portrait of the prime crew of the Apollo 12 lunar landing mission. From left to right they are: Commander, Charles \"Pete\" Conrad Jr.; Command Module pilot, Richard F. Gordon Jr.; and Lunar Module pilot, Alan L. Bean. The Apollo 12 mission was the second lunar landing mission in which the third and f",
+    "source": "commons/wiki",
+    "file": "16-1.jpg",
+    "sharp": 30
+   },
+   {
+    "title": "File:Surveyor 3-Apollo 12.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Surveyor_3-Apollo_12.jpg",
+    "width": 3000,
+    "height": 2627,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA, Alan L. Bean",
+    "description": "Charles Conrad Jr., Apollo 12 Commander, examines the unmanned Surveyor III spacecraft during the second extravehicular activity (EVA-2). The Lunar Module (LM) \"Intrepid\" is in the right background. This picture was taken by astronaut Alan L. Bean, Lunar Module pilot. The \"Intrepid\" landed on the Mo",
+    "source": "commons/wiki",
+    "file": "16-2.jpg",
+    "sharp": 43
+   },
+   {
+    "title": "File:A12-plaque.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A12-plaque.jpg",
+    "width": 4696,
+    "height": 3660,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "S69-53326 (November 1969) --- Close-up view of a replica of the plaque which the Apollo 12 astronauts will leave on the moon in commemoration of their flight. The plaque will be attached to the ladder on the landing gear strut on the descent stage of the Apollo 12 Lunar Module (LM). Apollo 12 will b",
+    "source": "commons/wiki",
+    "file": "16-3.jpg",
+    "sharp": 24
+   },
+   {
+    "title": "File:Apollo12Visor.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo12Visor.jpg",
+    "width": 4095,
+    "height": 4095,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA/Charles Conrad",
+    "description": "Apollo 12 astronaut Alan Bean holds a special environmental sample container which holds soil collected during the second moonwalk EVA. Commander Charles \"Pete\" Conrad had just put a soil sample in the tube with a shovel. The picture was taken in the vicinity of Sharp Crater. Conrad took the photogr",
+    "source": "commons/wiki",
+    "file": "16-4.jpg",
+    "sharp": 29
+   },
+   {
+    "title": "File:Apollo12 CommandModule Hampton.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo12_CommandModule_Hampton.JPG",
+    "width": 2592,
+    "height": 1944,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "HrAtsuo",
+    "description": "Apollo 12 Command Module in Virginia Air &amp; Space Center, Hampton, VA",
+    "source": "commons/wiki",
+    "file": "16-5.jpg",
+    "sharp": 29
+   },
+   {
+    "title": "File:Apollo 12 landing site 3154 h2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_12_landing_site_3154_h2.jpg",
+    "width": 1800,
+    "height": 1800,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "James Stuby based on NASA image",
+    "description": "Apollo 12 landing site, Oceanus Procellarum, on the moon. The image is centered precisely on the location of the lunar module Intrepid. The area shown is approximately 1.75 km x 1.75 km across.",
+    "source": "commons/wiki",
+    "file": "16-6.jpg",
+    "sharp": 46
+   },
+   {
+    "title": "File:Apollo 12 landing site imaged by LRO, 2011.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_12_landing_site_imaged_by_LRO,_2011.jpg",
+    "width": 2000,
+    "height": 1500,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Aeronautics and Space Administration",
+    "description": "The Apollo 12 landing site imaged by the Lunar Reconnaissance Orbiter in 2011, showing the footprints and hardware left by astronauts Pete Conrad and Alan Bean.",
+    "source": "commons/wiki",
+    "file": "16-7.jpg",
+    "sharp": 19
+   },
+   {
+    "title": "File:Apollo 12 launches from Kennedy Space Center.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_12_launches_from_Kennedy_Space_Center.jpg",
+    "width": 4324,
+    "height": 4324,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "The huge, 363-feet tall Apollo 12 (Spacecraft 108/Lunar Module 6/Saturn 507) space vehicle is launched from Pad A, Launch Complex 39, Kennedy Space Center (KSC), at 11:22 a.m. (EST), Nov. 14, 1969. Aboard the Apollo 12 spacecraft were astronauts Charles Conrad Jr., commander; Richard F. Gordon Jr., ",
+    "source": "commons/wiki",
+    "file": "16-8.jpg",
+    "sharp": 11
+   },
+   {
+    "title": "File:Lunar module AS12-51-7507.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lunar_module_AS12-51-7507.jpg",
+    "width": 4074,
+    "height": 4095,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "The Apollo 12 lunar module Intrepid prior to descent, on November 19, 1969. The coordinates of the center of the lunar surface shown in picture are 4.5°W longitude and 7°S latitude. The view is towards the west and slightly north. The small distinct crater in the bottom left area is Ammonius; it is ",
+    "source": "commons/wiki",
+    "file": "16-9.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "File:Pete Conrad on LM ladder, Apollo 12.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pete_Conrad_on_LM_ladder,_Apollo_12.jpg",
+    "width": 2359,
+    "height": 2374,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA/Alan Bean",
+    "description": "Apollo 12 commander Charles \"Pete\" Conrad prepares to descend the ladder of the Lunar Module to become the third human to walk on the Moon. Apollo 12, the second manned lunar landing, landed on the Ocean of Storms, near the Surveyor III probe. (Apollo 12, AS12-46-6718)",
+    "source": "commons/wiki",
+    "file": "16-10.jpg",
+    "sharp": 16
+   },
+   {
+    "title": "File:SH-3D of HS-4 flies over Apollo 12 command module near USS Hornet (CVS-12) on 24 November 1969.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SH-3D_of_HS-4_flies_over_Apollo_12_command_module_near_USS_Hornet_(CVS-12)_on_24_November_1969.jpg",
+    "width": 687,
+    "height": 483,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "USN",
+    "description": "The recovery of the Apollo 12 crew on 24 November 1969 by a Sikorsky SH-3D Sea King helicopter of Helicopter Anti-Submarine Squadron 4 (HS-4) Black Knights. The aircraft carrier USS Hornet (CVS-12) is visible in the background.",
+    "source": "commons/wiki",
+    "file": "16-11.jpg",
+    "sharp": 26
+   },
+   {
+    "title": "File:20180320 Apollo 12 Virginia Air and Space Center-2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:20180320_Apollo_12_Virginia_Air_and_Space_Center-2.jpg",
+    "width": 4002,
+    "height": 3330,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Balon Greyjoy",
+    "description": "The Apollo 12 spacecraft at the Virginia Air and Space Center in March 2018.",
+    "source": "commons/wiki",
+    "file": "16-12.jpg",
+    "sharp": 34
+   },
+   {
+    "title": "File:ALSEP AS12-47-6917.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ALSEP_AS12-47-6917.jpg",
+    "width": 2340,
+    "height": 2350,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "Apollo 12's Passive Seismic Experiment.",
+    "source": "commons/wiki",
+    "file": "16-13.jpg",
+    "sharp": 44
+   },
+   {
+    "title": "File:A view of one-third of Earth, with Australia on the horizon, as photographed by the three-man crew of Apollo 12.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_view_of_one-third_of_Earth,_with_Australia_on_the_horizon,_as_photographed_by_the_three-man_crew_of_Apollo_12.jpg",
+    "width": 4060,
+    "height": 4060,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "AS12-50-7362 (14 Nov. 1969) --- A view of one-third of Earth, with Australia on the horizon, as photographed by the three-man crew of Apollo 12. The Command and Service Modules, mated to the Lunar Module (yet to be removed and transpositioned for landing) were en route to the moon for man's second m",
+    "source": "commons/wiki",
+    "file": "16-14.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "File:Apollo 12- Pinpoint Landing on the Ocean of Storms (6962456793).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_12-_Pinpoint_Landing_on_the_Ocean_of_Storms_(6962456793).jpg",
+    "width": 2438,
+    "height": 2109,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+    "description": "This image shows the remnants of not one, but two missions to the moon. Apollo 12 astronauts Pete Conrad and Alan Bean demonstrated that a precision lunar landing with the Apollo system was possible, enabling all of the targeted landings that followed. Bean and Conrad collected rock samples and made",
+    "source": "commons/wiki",
+    "file": "16-15.jpg",
+    "sharp": 28
+   },
+   {
+    "title": "File:Apollo 12 Commander Charles \"Pete\" Conrad and Lunar Module Pilot Alan Bean rehearse lunar surface activities.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_12_Commander_Charles_%22Pete%22_Conrad_and_Lunar_Module_Pilot_Alan_Bean_rehearse_lunar_surface_activities.jpg",
+    "width": 2723,
+    "height": 3000,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "S69-55362 (6 Oct. 1969) --- The two assigned moon-walking crew members for the Apollo 12 lunar landing mission participate in lunar surface extravehicular activity simulations in the Kennedy Space Center's Flight Crew Training Building. Here, astronaut Alan L. Bean, lunar module pilot, simulates dri",
+    "source": "commons/wiki",
+    "file": "16-16.jpg",
+    "sharp": 30
+   },
+   {
+    "title": "File:Apollo 12 command and service modules hoisted above test stand.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_12_command_and_service_modules_hoisted_above_test_stand.jpg",
+    "width": 2244,
+    "height": 2835,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "Apollo 12 command and service modules hoisted above test stand. 30 June 1969.",
+    "source": "commons/wiki",
+    "file": "16-17.jpg",
+    "sharp": 20
+   },
+   {
+    "title": "File:Apollo 12 insignia.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_12_insignia.png",
+    "width": 3340,
+    "height": 3340,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "This is the official crew insignia for Apollo 12, the United States' second lunar landing mission. Crew members are astronauts Charles Conrad Jr., commander; Richard F. Gordon Jr., command module pilot; and Alan L. Bean, lunar module pilot. The clipper ship signifies that the crew is all Navy and sy",
+    "source": "commons/wiki",
+    "file": "16-18.jpg",
+    "sharp": 35
+   },
+   {
+    "title": "File:Apollo AS12-47-6897.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_AS12-47-6897.jpg",
+    "width": 2340,
+    "height": 2350,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Alan L. Bean - lunar module pilot",
+    "description": "Charles Conrad Jr. beside the US flag during Apollo 12This is figure 1-17 of the Apollo 12 Preliminary Science Report, which has the following caption:The crew erected the American flag after landing and collecting the contingency sample. The long shadow of the LM and the bleak lunar surface serve a",
+    "source": "commons/wiki",
+    "file": "16-19.jpg",
+    "sharp": 36
+   },
+   {
+    "title": "File:Astronaut Alan L. Bean is about to step off the ladder of the Lunar Module (flopped horizontally).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Astronaut_Alan_L._Bean_is_about_to_step_off_the_ladder_of_the_Lunar_Module_(flopped_horizontally).jpg",
+    "width": 6408,
+    "height": 6408,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "AS12-46-6728 (19 Nov. 1969) --- Astronaut Alan L. Bean, lunar module pilot for the Apollo 12 mission, is about to step off the ladder of the Lunar Module to join astronaut Charles Conrad Jr., mission commander, in extravehicular activity (EVA). Conrad and Bean descended in the Apollo 12 LM to explor",
+    "source": "commons/wiki",
+    "file": "16-20.jpg",
+    "sharp": 44
+   },
+   {
+    "title": "File:Astronaut Richard F. Gordon Jr. during training.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Astronaut_Richard_F._Gordon_Jr._during_training.jpg",
+    "width": 8315,
+    "height": 5616,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "S69-56702 (22 Oct. 1969) --- Astronaut Richard F. Gordon Jr., Apollo 12 command module pilot, participates in simulation training at the Kennedy Space Center (KSC). Apollo 12 will be the National Aeronautics and Space Administration's (NASA) second lunar landing mission. The other two crew men are a",
+    "source": "commons/wiki",
+    "file": "16-21.jpg",
+    "sharp": 30
+   },
+   {
+    "title": "File:Astronauts Pete Conrad (on left) and Alan Bean are shown in the Apollo Lunar Module Mission Simulator.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Astronauts_Pete_Conrad_(on_left)_and_Alan_Bean_are_shown_in_the_Apollo_Lunar_Module_Mission_Simulator.jpg",
+    "width": 8058,
+    "height": 5400,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "S69-56699 (22 Oct. 1969) --- Astronauts Charles Conrad Jr. (on left), commander; and Alan L. Bean, lunar module pilot, are shown in the Apollo Lunar Module Mission Simulator during simulator training at the Kennedy Space Center (KSC). Apollo 12 will be the National Aeronautics and Space Administrati",
+    "source": "commons/wiki",
+    "file": "16-22.jpg",
+    "sharp": 29
+   },
+   {
+    "title": "File:Earth-moon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Earth-moon.jpg",
+    "width": 3000,
+    "height": 2400,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Apollo 8 crewmember Bill Anders",
+    "description": "This view of the rising Earth greeted the Apollo 8 astronauts as they came from behind the Moon after the fourth nearside orbit. Earth is about five degrees above the horizon in the photo. The unnamed surface features in the foreground are near the eastern limb of the Moon as viewed from Earth. The ",
+    "source": "commons/wiki",
+    "file": "16-23.jpg",
+    "sharp": 16
+   },
+   {
+    "title": "File:Putting the Plutonium 238 fuel into the SNAP 27.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Putting_the_Plutonium_238_fuel_into_the_SNAP_27.jpg",
+    "width": 4000,
+    "height": 4164,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Charles Conrad Jr.",
+    "description": "Astronaut Alan L. Bean from Apollo 12, put the Plutonium 238Pu Fuel from the Lunar Module into the SNAP 27 RTG.",
+    "source": "commons/wiki",
+    "file": "16-24.jpg",
+    "sharp": 34
+   }
+  ],
+  "wikidata": {
+   "id": "Q188433",
+   "label": "アポロ12号",
+   "description": "second crewed Moon landing"
+  }
+ },
+ {
+  "k": 17,
+  "query": "wiki:月",
+  "results": [
+   {
+    "title": "File:FullMoon2010.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+    "width": 2580,
+    "height": 2452,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Gregory H. Revera",
+    "description": "Full Moon photograph taken 10-22-2010 from Madison, Alabama, USA. Photographed with a Celestron 9.25 Schmidt-Cassegrain telescope. Acquired with a Canon EOS Rebel T1i (EOS 500D), 20 images stacked to reduce noise. 200 ISO 1/640 sec.",
+    "source": "commons/wiki",
+    "file": "17-1.jpg",
+    "sharp": 31
+   },
+   {
+    "title": "File:Solar eclipse taken from Artemis II - April 2026.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_taken_from_Artemis_II_-_April_2026.jpg",
+    "width": 8256,
+    "height": 5504,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "art002e009301 (April 6, 2026) – Captured by the Artemis II crew during their lunar flyby on April 6, 2026, this image shows the Moon fully eclipsing the Sun. From the crew’s perspective, the Moon appears large enough to completely block the Sun, creating nearly 54 minutes of totality and extending t",
+    "source": "commons/wiki",
+    "file": "17-2.jpg",
+    "sharp": 12
+   },
+   {
+    "title": "File:Night view of THE MOON.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Night_view_of_THE_MOON.jpg",
+    "width": 4096,
+    "height": 2017,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "रोहित साव27",
+    "description": "रात्रि के समय चाँद का दृश्य",
+    "source": "commons/wiki",
+    "file": "17-3.jpg",
+    "sharp": 11
+   },
+   {
+    "title": "File:Full Moon Luc Viatour.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Full_Moon_Luc_Viatour.jpg",
+    "width": 1411,
+    "height": 1424,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Luc Viatour",
+    "description": "Nearly Full Moon view from earth in Belgium (Hamois).",
+    "source": "commons/wiki",
+    "file": "17-4.jpg",
+    "sharp": 20
+   },
+   {
+    "title": "File:Aldrin Apollo 11.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11.jpg",
+    "width": 2700,
+    "height": 2700,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Neil A. Armstrong",
+    "description": "Short description: Astronaut Buzz Aldrin on the Moon Full description: Astronaut Buzz Aldrin, Lunar Module pilot, walks on the surface of the Moon near the leg of the Lunar Module (LM) \"Eagle\" during the Apollo 11 extravehicular activity (EVA). Astronaut Neil A. Armstrong, commander, took this photo",
+    "source": "commons/wiki",
+    "file": "17-5.jpg",
+    "sharp": 57
+   },
+   {
+    "title": "File:Galileo's sketches of the moon.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Galileo%27s_sketches_of_the_moon.png",
+    "width": 2200,
+    "height": 3050,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Galileo Galilei",
+    "description": "Galileo's sketches of the moon from en:Sidereus Nuncius, published in March 1610.",
+    "source": "commons/wiki",
+    "file": "17-6.jpg",
+    "sharp": 65
+   },
+   {
+    "title": "File:Moon Farside LRO.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Moon_Farside_LRO.jpg",
+    "width": 18000,
+    "height": 18000,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA/GSFC/Arizona State University",
+    "description": "Far side of the moon, by NASA's Lunar Reconnaissance Orbiter. Orthographic projection centred at 180° longitude, 0° latitude. Because the moon is tidally locked (meaning the same side always faces Earth), it was not until 1959 that the farside was first imaged by the Soviet Luna 3 spacecraft (hence ",
+    "source": "commons/wiki",
+    "file": "17-7.jpg",
+    "sharp": 51
+   },
+   {
+    "title": "File:Moon South Pole.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Moon_South_Pole.jpg",
+    "width": 7943,
+    "height": 7943,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA/JPL-Caltech",
+    "description": "Lunar mosaic of ~1500 Clementine images of the south polar region of the moon. The projection is orthographic, centered on the south pole, and extends to 70°S. The Schrodinger Basin (320 km in diameter) is located in the lower right of the mosaic. Amundsen-Ganswindt is the more subdued circular basi",
+    "source": "commons/wiki",
+    "file": "17-8.jpg",
+    "sharp": 54
+   },
+   {
+    "title": "File:Moon nearside LRO.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Moon_nearside_LRO.jpg",
+    "width": 1400,
+    "height": 1400,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA/GSFC/Arizona State University",
+    "description": "Nearside of Moon, by Lunar Reconnaissance Orbiter. The images that comprise this mosaic were collected over a two-week period in mid-December 2010.",
+    "source": "commons/wiki",
+    "file": "17-9.jpg",
+    "sharp": 46
+   },
+   {
+    "title": "File:Ptolemaicsystem-small.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Ptolemaicsystem-small.png",
+    "width": 638,
+    "height": 656,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Fastfission",
+    "description": "The scheme of the aforementioned division of spheres. · The empyrean (fiery) heaven, dwelling of God and of all the selected · 10 Tenth heaven, first cause · 9 Ninth heaven, crystalline · 8 Eighth heaven of the firmament · 7 Heaven of Saturn · 6 Jupiter · 5 Mars · 4 Sun · 3 Venus · 2 Mercury · 1 Moo",
+    "source": "commons/wiki",
+    "file": "17-10.jpg",
+    "sharp": 66
+   },
+   {
+    "title": "File:The Moon's North Pole.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Moon%27s_North_Pole.jpg",
+    "width": 1242,
+    "height": 1242,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA/GSFC/Arizona State University",
+    "description": "This image of the moon's north polar region was taken by the Lunar Reconnaissance Orbiter Camera, or LROC. One of the primary scientific objectives of LROC is to identify regions of permanent shadow and near-permanent illumination. Since the start of the mission, LROC has acquired thousands of Wide ",
+    "source": "commons/wiki",
+    "file": "17-11.jpg",
+    "sharp": 61
+   },
+   {
+    "title": "File:The geologic map of the Moon at 1-2.5M scale.png",
+    "page": "https://commons.wikimedia.org/wiki/File:The_geologic_map_of_the_Moon_at_1-2.5M_scale.png",
+    "width": 14999,
+    "height": 6982,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Jinzhu Ji, Dijun Guo, Jianzhong Liu, Shengbo Chen, Zongcheng Ling, Xiaozhong Ding, Kunying Han, Jianping Chen, Weiming C",
+    "description": "1:2,500,000-Scale Geologic Map of the Global Moon",
+    "source": "commons/wiki",
+    "file": "17-12.jpg",
+    "sharp": 37
+   },
+   {
+    "title": "File:20120927 surveyor7-levitating-dust.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:20120927_surveyor7-levitating-dust.jpg",
+    "width": 2251,
+    "height": 901,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "\"SURVEYOR 7 OBSERVES LEVITATING DUST Low-level lunar horizon glow observed by Surveyor 7, thought to be dust particles levitating near the moon's surface.\"",
+    "source": "commons/wiki",
+    "file": "17-13.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:ALSEP AS17-134-20500.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ALSEP_AS17-134-20500.jpg",
+    "width": 2340,
+    "height": 2349,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "",
+    "description": "Apollo 17's LEAM experiment.",
+    "source": "commons/wiki",
+    "file": "17-14.jpg",
+    "sharp": 21
+   },
+   {
+    "title": "File:AS12-48-7133 (21470506269).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:AS12-48-7133_(21470506269).jpg",
+    "width": 4175,
+    "height": 4175,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Project Apollo Archive",
+    "description": "Apollo 12 Hasselblad image from film magazine 48/X - EVA-2This is figure 1-34 of the Apollo 12 Preliminary Science Report, which has the following caption:Astronaut Bean and two U.S. spacecraft on the surface of the Moon. This photograph and figure l-29 clearly show how close Astronaut Conrad landed",
+    "source": "commons/wiki",
+    "file": "17-15.jpg",
+    "sharp": 30
+   },
+   {
+    "title": "File:A Man on the Moon, AS11-40-5903.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Man_on_the_Moon,_AS11-40-5903.jpg",
+    "width": 10553,
+    "height": 12665,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Neil Armstrong",
+    "description": "Apollo 11 Hasselblad image from film magazine 40/S - EVA. The image of astronaut Neil Armstrong photographing astronaut Aldrin is clearly seen in the reflections on the helmet visor of astronaut Aldrin. Astronaut Armstrong, the Lunar Module Eagle, and the shadow cast by Aldrin are mirrored in the re",
+    "source": "commons/wiki",
+    "file": "17-16.jpg",
+    "sharp": 46
+   },
+   {
+    "title": "File:Aldrin Looks Back at Tranquility Base - GPN-2000-001102.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Aldrin_Looks_Back_at_Tranquility_Base_-_GPN-2000-001102.jpg",
+    "width": 3904,
+    "height": 3904,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA Neil A. Armstrong",
+    "description": "Astronaut Edwin E.\"Buzz\" Aldrin Jr., Lunar Module pilot, is photographed during the Apollo 11 extravehicular activity on the Moon. He has just deployed the Early Apollo Scientific Experiments Package (EASEP). In the foreground is the Passive Seismic Experiment Package (PSEP); beyond it is the Laser ",
+    "source": "commons/wiki",
+    "file": "17-17.jpg",
+    "sharp": 41
+   },
+   {
+    "title": "File:Apollo 17 Harrison H. Schmitt and Tracy's Rock - AS17-140-21493+AS17-140-21497 2025.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg",
+    "width": 17758,
+    "height": 8463,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Eugene A. CernanPhotomontage by User:Grunpfnul",
+    "description": "\"Tracy's Rock\" (Split Rock), part of station 6 panorama by Apollo 17 commander Eugene A. Cernan on December 13, 1972 during the third EVA at the Taurus-Littrow landing site. Scientist-astronaut Harrison H. Schmitt is moving behind the boulder at left and the Lunar Roving Vehicle is parked to the rig",
+    "source": "commons/wiki",
+    "file": "17-18.jpg",
+    "sharp": 42
+   },
+   {
+    "title": "File:Archean.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Archean.png",
+    "width": 2510,
+    "height": 1124,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Tim Bertelink",
+    "description": "Artist's impression of the Archean Eon.",
+    "source": "commons/wiki",
+    "file": "17-19.jpg",
+    "sharp": 17
+   },
+   {
+    "title": "File:Daedalus crater AS11-41-6151.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Daedalus_crater_AS11-41-6151.jpg",
+    "width": 3900,
+    "height": 3900,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "Oblique view of the interior of Daedalus crater, on the far side of the moon.",
+    "source": "commons/wiki",
+    "file": "17-20.jpg",
+    "sharp": 36
+   },
+   {
+    "title": "File:Duke on the Craters Edge - GPN-2000-001132.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Duke_on_the_Craters_Edge_-_GPN-2000-001132.jpg",
+    "width": 3000,
+    "height": 3033,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA John W. Young",
+    "description": "Astronaut Charles M. Duke Jr., Lunar Module pilot of the Apollo 16 mission, is photographed collecting lunar samples at Station no. 1 during the first Apollo 16 extravehicular activity at the Descartes landing site. This picture, looking eastward, was taken by Astronaut John W. Young, commander. Duk",
+    "source": "commons/wiki",
+    "file": "17-21.jpg",
+    "sharp": 45
+   },
+   {
+    "title": "File:Earth’s geocorona from the Moon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Earth%E2%80%99s_geocorona_from_the_Moon.jpg",
+    "width": 2631,
+    "height": 2631,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "The Earth and its hydrogen envelope, or geocorona, as seen from the Moon. This ultraviolet picture was taken in 1972 with a camera operated by Apollo 16 astronauts on the Moon.",
+    "source": "commons/wiki",
+    "file": "17-22.jpg",
+    "sharp": 13
+   },
+   {
+    "title": "File:Far side of the moon 4k.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Far_side_of_the_moon_4k.png",
+    "width": 4000,
+    "height": 4000,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Wikideas1",
+    "description": "Far side of the moon",
+    "source": "commons/wiki",
+    "file": "17-23.jpg",
+    "sharp": 17
+   },
+   {
+    "title": "File:Galileo's sketches of the moon (cropped).png",
+    "page": "https://commons.wikimedia.org/wiki/File:Galileo%27s_sketches_of_the_moon_(cropped).png",
+    "width": 2200,
+    "height": 1979,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Galileo",
+    "description": "Galileo's sketches of the moon from en:Sidereus Nuncius, published in March 1610.",
+    "source": "commons/wiki",
+    "file": "17-24.jpg",
+    "sharp": 64
+   }
+  ],
+  "wikidata": {
+   "id": "Q405",
+   "label": "月",
+   "description": "地球の唯一の自然衛星",
+   "coord": [
+    0,
+    0
+   ]
+  }
+ }
+]
