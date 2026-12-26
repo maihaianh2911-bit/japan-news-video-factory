@@ -1,0 +1,326 @@
+{
+  "demo": false,
+  "duration_seconds": 69.42,
+  "release": {
+    "url": "",
+    "published": "2026-12-28",
+    "publisher": "神宮司庁『伊勢神宮式年遷宮記』・延喜式大神宮式史料",
+    "title": "撮影も閲覧も一切許されない…伊勢神宮の正殿の床下に1300年隠され続ける「心の御柱」の秘儀"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Ise-Shrine_Naiku-Ujibashi-Torii.jpg",
+      "title": "Ise-Shrine Naiku-Ujibashi-Torii.jpg",
+      "creator": "MaedaAkihiko",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Chamaecyparis_obtusa_01.jpg",
+      "title": "Chamaecyparis obtusa 01.jpg",
+      "creator": "Σ64",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kanmiso-sai_of_Naiku01.jpg",
+      "title": "Kanmiso-sai of Naiku01.jpg",
+      "creator": "Tawashi2006",
+      "license": "CC BY 2.1 jp",
+      "license_url": "https://creativecommons.org/licenses/by/2.1/jp/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Ise_Shrine_Geku_Sengyo-no-gi_1953.jpg",
+      "title": "Ise Shrine Geku Sengyo-no-gi 1953.jpg",
+      "creator": "有川 保（投稿者がスキャン）",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Naiku_04.jpg",
+      "title": "Naiku 04.jpg",
+      "creator": "N yotarou",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%8B%E5%BE%A1%E4%BA%95%E7%A5%9E%E7%A4%BE.jpg",
+      "title": "下御井神社.jpg",
+      "creator": "竹野和貴",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Isuzu_River_Naiku_Ise-jingu_Grand_Shrine_01-r.jpg",
+      "title": "Isuzu River Naiku Ise-jingu Grand Shrine 01-r.jpg",
+      "creator": "Oilstreet",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_07.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Ise-Shrine_Itagaki-minami-gomon.jpg",
+      "title": "Ise-Shrine Itagaki-minami-gomon.jpg",
+      "creator": "MaedaAkihiko",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "一般参拝客が絶対に見られない床下の聖域",
+      "lines": [
+        "日本の神社の頂点・伊勢神宮には、神職ですら口外を許されない「床下の禁足地」があります。",
+        "正殿の真下に立つ1本の檜、「心の御柱」の秘密は1300年守り抜かれてきました。"
+      ],
+      "visual": "photo",
+      "value": "伊勢神宮・最大の秘匿",
+      "evidence": "心御柱（しんのみはしら）：伊勢神宮で最も神聖視される非公開の柱",
+      "say": [
+        "にほんのじんじゃのちょうてんいせじんぐうには、しんしょくですらこうがいをゆるされないゆかしたのきんそくちがあります。",
+        "しょうでんのましたにたついっぽんのひのき、しんのみはしらのひみつはせんさんびゃくねんまもりぬかれてきました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Ise-Shrine_Naiku-Ujibashi-Torii.jpg"
+      ]
+    },
+    {
+      "label": "建物を支えない柱",
+      "headline": "長さ約1.5メートルで床板にも触れていない構造",
+      "lines": [
+        "この太い柱、実は建物を1ミリも支えていません。",
+        "上の床板には届かず、5色の絹布を巻かれて暗闇にただ立っています。",
+        "建築の柱ではなく、天照大御神が降り立つ「依り代」そのものだからです。"
+      ],
+      "visual": "photo",
+      "value": "建物を支えない謎の柱",
+      "evidence": "",
+      "say": [
+        "このふといはしら、じつはたてものをいちミリもささえていません。",
+        "うえのゆかいたにはとどかず、ごしょくのきぬぬのをまかれてくらやみにただたっています。",
+        "けんちくのはしらではなく、あまてらすおおみかみがおりたつよりしろそのものだからです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Chamaecyparis_obtusa_01.jpg"
+      ]
+    },
+    {
+      "label": "深夜の秘儀",
+      "headline": "松明の火まで消した完全な暗闇で建てられる",
+      "lines": [
+        "20年に一度、隣の敷地へ社殿を建て替える式年遷宮。",
+        "この柱を立てる夜だけは松明まで消し、完全な暗闇で執り行われます。",
+        "選ばれた数名の神職しか、その姿を見ることは許されません。"
+      ],
+      "visual": "photo",
+      "value": "20年に一度の深夜0時",
+      "evidence": "",
+      "say": [
+        "にじゅうねんにいちど、となりのしきちへしゃでんをたてかえるしきねんせんぐう。",
+        "このはしらをたてるよるだけはたいまつまでけし、かんぜんなくらやみでとりおこなわれます。",
+        "えらばれたすうめいのしんしょくしか、そのすがたをみることはゆるされません。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Kanmiso-sai_of_Naiku01.jpg",
+        "https://commons.wikimedia.org/wiki/File:Ise_Shrine_Geku_Sengyo-no-gi_1953.jpg"
+      ]
+    },
+    {
+      "label": "残された古殿地",
+      "headline": "神様が移った後も20年間覆い屋で守られ続ける",
+      "lines": [
+        "参拝した時、正殿の隣にある「広い砂利の敷地」でこの位置がわかります。",
+        "古い社殿を解体した後も、この柱だけは抜かずに木の覆い屋で20年守られます。"
+      ],
+      "visual": "photo",
+      "value": "引っ越し後に残る小山",
+      "evidence": "古殿地（こでんち）の覆屋：旧正殿解体後も心御柱だけは抜かず20年守護",
+      "say": [
+        "さんぱいしたとき、しょうでんのとなりにあるひろいじゃりのしきちでこのいちがわかります。",
+        "ふるいしゃでんをかいたいしたあとも、このはしらだけはぬかずにきのおおいやでにじゅうねんまもられます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Naiku_04.jpg"
+      ]
+    },
+    {
+      "label": "最大の禁忌",
+      "headline": "古殿地の小さな木の囲いにカメラを向けるのは厳禁",
+      "lines": [
+        "砂利の中央にポツンと建つ木の囲いこそ、前の20年間神様を支え続けた聖域の中心です。",
+        "手水舎で清めて石段を上がった先は撮影禁止で、囲いの隙間を覗くのも固く禁じられています。"
+      ],
+      "visual": "photo",
+      "value": "絶対に覗いてはいけない",
+      "evidence": "",
+      "say": [
+        "じゃりのちゅうおうにポツンとたつきのかこいこそ、まえのにじゅうねんかんかみさまをささえつづけたせいいきのちゅうしんです。",
+        "ちょうずやできよめていしだんをあがったさきはさつえいきんしで、かこいのすきまをのぞくのもかたくきんじられています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:%E4%B8%8B%E5%BE%A1%E4%BA%95%E7%A5%9E%E7%A4%BE.jpg",
+        "https://commons.wikimedia.org/wiki/File:Isuzu_River_Naiku_Ise-jingu_Grand_Shrine_01-r.jpg"
+      ]
+    },
+    {
+      "label": "1300年の継承",
+      "headline": "形を壊し続けることで永遠に新しく保つ日本の神秘",
+      "lines": [
+        "持統天皇の御代から戦乱の世も一度も途切れず受け継がれてきた、20年ごとの祈りのリレー。",
+        "形ある建物をあえて壊し続けることで、技術と信仰を永遠に新しく保ってきたのです。",
+        "誰の目にも触れない暗い床下で、白木の柱は今日も静かに日本の中心を守り続けています。"
+      ],
+      "visual": "photo",
+      "value": "飛鳥時代から続く祈り",
+      "evidence": "",
+      "say": [
+        "じとうてんのうのみよからせんらんのよもいちどもとぎれずうけつがれてきた、にじゅうねんごとのいのりのリレー。",
+        "かたちあるたてものをあえてこわしつづけることで、ぎじゅつとしんこうをえいえんにあたらしくたもってきたのです。",
+        "だれのめにもふれないくらいゆかしたで、しらきのはしらはきょうもしずかににほんのちゅうしんをまもりつづけています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Ise-Shrine_Itagaki-minami-gomon.jpg"
+      ]
+    }
+  ]
+}
