@@ -1,0 +1,326 @@
+{
+  "demo": false,
+  "duration_seconds": 67.8,
+  "release": {
+    "url": "",
+    "published": "2026-12-28",
+    "publisher": "解剖学・人類進化形態学アーカイブ（長掌筋欠損率調査）",
+    "title": "親指と小指をくっつけるだけで判明…日本人の「約15%」からすでに消えている謎の筋肉チェック"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Palmaris_longus_tendon2.jpg",
+      "title": "Palmaris longus tendon2.jpg",
+      "creator": "Popocops",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "jintai-1.mp4",
+      "creator": "オリジナル図解（コードで描画）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Magnified_view_of_a_Tendon.jpg",
+      "title": "Magnified view of a Tendon.jpg",
+      "creator": "Manu5",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_07.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nadgarstek_(ubt).jpeg",
+      "title": "Nadgarstek (ubt).jpeg",
+      "creator": "Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com]",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_08.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:3D_Medical_Animation_Depicting_Strain-Tendon.jpg",
+      "title": "3D Medical Animation Depicting Strain-Tendon.jpg",
+      "creator": "https://www.scientificanimations.com",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_09.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:PL_Tendon.png",
+      "title": "PL Tendon.png",
+      "creator": "Hwilms",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "ニュース",
+      "headline": "親指と小指をつけて手首を少し手前に曲げてみてください",
+      "lines": [
+        "今すぐ親指と小指の先をつけて、手首を少し手前に曲げてみてください。",
+        "手首の真ん中に、1本の細い筋が浮き出ますか？"
+      ],
+      "visual": "photo",
+      "value": "3秒でできる手首判定",
+      "evidence": "",
+      "say": [
+        "いますぐおやゆびとこゆびのさきをつけて、てくびをすこしてまえにまげてみてください。",
+        "てくびのまんなかに、いっぽんのほそいすじがうきでますか？"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Palmaris_longus_tendon2.jpg"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "病気ではなく人類の進化の途中で消えつつある長掌筋",
+      "lines": [
+        "実は日本人の約15%、7人に1人にはこの筋が最初からありません。",
+        "出なくても病気ではなく、進化が先に進んでいるサインです。"
+      ],
+      "visual": "photo",
+      "value": "約15%の人には無い",
+      "evidence": "",
+      "say": [
+        "じつはにほんじんのやくじゅうごパーセント、ななにんにひとりにはこのすじがさいしょからありません。",
+        "でなくてもびょうきではなく、しんかがさきにすすんでいるサインです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "枝にぶら下がり爪を引っかけるために発達した筋肉",
+      "lines": [
+        "この筋の正体は「長掌筋」という、遠い祖先が木の上で暮らしていた頃の筋肉です。",
+        "太い枝から枝へ飛び移り、全体重を指先で支えるために欠かせないパーツでした。",
+        "現在も樹上で暮らすオランウータンやテナガザルには、この筋肉が100%残っています。"
+      ],
+      "visual": "photo",
+      "value": "木登り時代の遺物",
+      "evidence": "",
+      "say": [
+        "このすじのしょうたいはちょうしょうきんという、とおいそせんがきのうえでくらしていたころのきんにくです。",
+        "ふといえだからえだへとびうつり、ぜんたいじゅうをゆびさきでささえるためにかかせないパーツでした。",
+        "げんざいもじゅじょうでくらすオランウータンやテナガザルには、このきんにくがひゃっパーセントのこっています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Magnified_view_of_a_Tendon.jpg"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "二足歩行になった現代人には無くても困らない",
+      "lines": [
+        "ところが人類が地面を二足歩行するようになると、この筋肉の出番がなくなりました。",
+        "重い体を腕1本で枝に吊り下げる必要が、地上では完全に消えたからです。",
+        "実際この筋肉が生まれつき無くても、握力や手先の器用さは1%も低下しないのです。"
+      ],
+      "visual": "photo",
+      "value": "握力は1ミリも落ちない",
+      "evidence": "",
+      "say": [
+        "ところがじんるいがじめんをにそくほこうするようになると、このきんにくのでばんがなくなりました。",
+        "おもいからだをうでいっぽんでえだにつりさげるひつようが、ちじょうではかんぜんにきえたからです。",
+        "じっさいこのきんにくがうまれつきなくても、あくりょくやてさきのきようさはいちパーセントもていかしないのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Nadgarstek_(ubt).jpeg"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "切り取っても支障がないため腱の移植手術で大活躍する",
+      "lines": [
+        "さらに面白いのは、現代の医療でこの筋肉が「天然のスペア部品」と呼ばれていることです。",
+        "切り取っても手が普通に動くため、野球選手の肘や指の腱を治す移植手術に使われます。",
+        "体の中に最初から予備のパーツが入っているとは、人間の設計は実に巧妙です。"
+      ],
+      "visual": "photo",
+      "value": "外科手術のスペア部品",
+      "evidence": "",
+      "say": [
+        "さらにおもしろいのは、げんだいのいりょうでこのきんにくがてんねんのスペアぶひんとよばれていることです。",
+        "きりとってもてがふつうにうごくため、やきゅうせんしゅのひじやゆびのけんをなおすいしょくしゅじゅつにつかわれます。",
+        "からだのなかにさいしょからよびのパーツがはいっているとは、にんげんのせっけいはじつにこうみょうです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:3D_Medical_Animation_Depicting_Strain-Tendon.jpg"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "右手にはあるのに左手だけ消えているケースも珍しくない",
+      "lines": [
+        "ちなみに片方の手首にだけ筋があって、反対の手首からは消えている人も少なくありません。",
+        "先ほど確認した手とは反対側の手首も曲げて、左右で筋が揃っているか比べてみてください。"
+      ],
+      "visual": "photo",
+      "value": "左右で違う人も存在",
+      "evidence": "",
+      "say": [
+        "ちなみにかたほうのてくびにだけすじがあって、はんたいのてくびからはきえているひともすくなくありません。",
+        "さきほどかくにんしたてとははんたいがわのてくびもまげて、さゆうですじがそろっているかくらべてみてください。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:PL_Tendon.png"
+      ]
+    }
+  ]
+}
