@@ -51,7 +51,7 @@ def session():
 
 @lru_cache(maxsize=1)
 def _rmbg_session():
-    if os.environ.get("NEWS_SIMPLE_DEPTH") == "1" or os.environ.get("GITHUB_ACTIONS") == "true" or not RMBG_PATH.is_file():
+    if os.environ.get("NEWS_SIMPLE_DEPTH") == "1" or not RMBG_PATH.is_file():
         return None
     try:
         import onnxruntime
@@ -66,7 +66,7 @@ def _rmbg_session():
 
 @lru_cache(maxsize=1)
 def _lama_session():
-    if os.environ.get("NEWS_SIMPLE_DEPTH") == "1" or os.environ.get("GITHUB_ACTIONS") == "true" or not LAMA_PATH.is_file():
+    if os.environ.get("NEWS_SIMPLE_DEPTH") == "1" or not LAMA_PATH.is_file():
         return None
     try:
         import onnxruntime

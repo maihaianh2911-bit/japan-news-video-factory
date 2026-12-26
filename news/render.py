@@ -6202,7 +6202,9 @@ def codec_args(duration, mixed=False):
         v_args = ["-c:v", "h264_nvenc", "-preset", "p6", "-tune", "hq", "-rc", "vbr", "-cq", "18",
                   "-maxrate", f"{kbps}k", "-bufsize", f"{2 * kbps}k", "-pix_fmt", "yuv420p"]
     else:
-        v_args = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
+        preset = os.environ.get("NEWS_X264_PRESET") or "medium"
+        crf = os.environ.get("NEWS_X264_CRF") or "18"
+        v_args = ["-c:v", "libx264", "-preset", preset, "-crf", crf,
                   "-maxrate", f"{kbps}k", "-bufsize", f"{2 * kbps}k", "-pix_fmt", "yuv420p"]
     return [*v_args,
             "-c:a", "aac", "-b:a", f"{AUDIO_KBPS}k", *([] if mixed else ["-af", loudness()]),

@@ -182,7 +182,7 @@ def four_times(image):
 def finer(image):
     """Super-resolve genuinely small archival images (<1150px longest or <680px shortest) without over-processing HD photos."""
     factor = min(4.0, TARGET / min(image.size), LONGEST / max(image.size))
-    if (min(image.size) >= SMALL and max(image.size) >= (960 if _ON_CI else 1150)) or factor < 1.22:
+    if (min(image.size) >= SMALL and max(image.size) >= 1150) or factor < 1.22:
         return image
     size = (round(image.width * factor), round(image.height * factor))
     plain = image.resize(size, Image.Resampling.LANCZOS)

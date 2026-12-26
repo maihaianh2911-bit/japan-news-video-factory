@@ -238,6 +238,12 @@ jobs:
         with:
           path: ~/.cache/news-depth
           key: depth-anything-v2-vits-onnx
+      - name: Mô hình tách nền 2 lớp & Bokeh (Cinema v3.0)
+        if: steps.plan.outputs.fx == 'yes'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/news-models
+          key: cinema-v3-onnx-rmbg-lama-v1
       - name: Phông chữ của hiệu ứng hình
         if: steps.plan.outputs.fx == 'yes'
         uses: actions/cache@v4
@@ -258,6 +264,29 @@ jobs:
             || echo "::warning::không cài được skia-python: dùng bộ vẽ chữ Pillow 2x dự phòng"
           python -c "from news import depth; depth.session()" \
             || echo "::warning::không tải được mô hình chiều sâu: ảnh sẽ phẳng như cũ"
+          MODELS_DIR="$HOME/.cache/news-models"
+          if [[ ! -s "$MODELS_DIR/rmbg14.onnx" || ! -s "$MODELS_DIR/lama_fp32.onnx" ]]; then
+            mkdir -p "$MODELS_DIR"
+            ONNX_ZIP="${RUNNER_TEMP:-/tmp}/onnx-models-v3.zip"
+            if curl -fsSL --retry 4 --retry-delay 5 --max-time 300 -o "$ONNX_ZIP" \
+                "https://github.com/${GITHUB_REPOSITORY}/releases/download/cinema-v3-assets/onnx-models-v3.zip"; then
+              python3 - "$ONNX_ZIP" "$MODELS_DIR" <<'PY' || echo "::warning::không giải nén được RMBG-1.4 / LaMa"
+          import os, shutil, sys, zipfile
+          zpath, outdir = sys.argv[1], sys.argv[2]
+          with zipfile.ZipFile(zpath, "r") as zf:
+              for member in zf.namelist():
+                  base = os.path.basename(member)
+                  if base in ("rmbg14.onnx", "lama_fp32.onnx"):
+                      with zf.open(member) as src, open(os.path.join(outdir, base), "wb") as dst:
+                          shutil.copyfileobj(src, dst)
+          PY
+              rm -f "$ONNX_ZIP"
+            else
+              rm -f "$ONNX_ZIP"
+              echo "::warning::không tải được onnx-models-v3.zip: dùng chiều sâu 1 lớp dự phòng"
+            fi
+          fi
+          python -c "from news import depth; print('Cinema v3.0 2-layer Bokeh models:', bool(depth._rmbg_session()), bool(depth._lama_session()))" || true
           mkdir -p fonts
           FONT=fonts/ShipporiMinchoB1-ExtraBold.ttf
           if [[ ! -s "$FONT" ]]; then
