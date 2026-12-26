@@ -1,0 +1,328 @@
+{
+  "demo": false,
+  "duration_seconds": 73.93,
+  "release": {
+    "url": "",
+    "published": "2026-12-28",
+    "publisher": "内閣府 高齢社会白書（社会的孤立調査）・第一生命経済研究所 定年後の居場所調査",
+    "title": "定年後に一気に老け込んで孤立する人と、60代から人生が一番楽しくなる人の決定的な3つの違い"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_07.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_08.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_09.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_10.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_11.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_12.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_13.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_14.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_15.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "kotoba-modern-rhodes.mp3",
+    "page": "",
+    "creator": "Title: Modern Rhodes & Pluck Ambient (Original Procedural Synthesis)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "",
+      "lines": [
+        "定年を迎えた翌日から急に老け込む人と、60代で輝く人の違いは何か？",
+        "貯金額ではなく、50代の3つの習慣で決まります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "内閣府調査：60代男性の約3割が「家族以外に相談・雑談する相手がいない」と回答",
+      "say": [
+        "ていねんをむかえたよくじつからきゅうにふけこむひとと、ろくじゅうだいでかがやくひとのちがいはなにか？",
+        "ちょきんがくではなく、ごじゅうだいのみっつのしゅうかんできまります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "1つ目 名刺のない居場所",
+      "headline": "",
+      "lines": [
+        "1つ目は、会社の外に「名刺のいらない小さな居場所」を3つ持つこと。",
+        "現役時代に仕事一筋だった人ほど、退職した瞬間に話し相手がゼロになる。",
+        "行きつけの喫茶店でも図書館でも、軽い挨拶を交わせる場所が心を守ります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ひとつめは、かいしゃのそとにめいしのいらないちいさないばしょをみっつもつこと。",
+        "げんえきじだいにしごといちすじだったひとほど、たいしょくしたしゅんかんにはなしあいてがゼロになる。",
+        "いきつけのきっさてんでもとしょかんでも、かるいあいさつをかわせるばしょがこころをまもります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "2つ目 昔の肩書きを捨てる",
+      "headline": "",
+      "lines": [
+        "2つ目は、「昔は部長だった」という過去の肩書きを自分から手放すこと。",
+        "趣味の集まりでも上から目線で語る人は、あっという間に周りから敬遠される。",
+        "一方で年下にも「教えてください」と言える人には、自然と人が集まります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ふたつめは、むかしはぶちょうだったというかこのかたがきをじぶんからてばなすこと。",
+        "しゅみのあつまりでもうえからめせんでかたるひとは、あっというまにまわりからけいえんされる。",
+        "いっぽうでとししたにもおしえてくださいといえるひとには、しぜんとひとがあつまります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "3つ目 自分の暮らしを回す",
+      "headline": "",
+      "lines": [
+        "3つ目は、朝起きる時間を崩さず、自分の食事や身の回りを自分の手で整えること。",
+        "予定のない自由な時間は、3か月も経てば「誰にも必要とされない退屈」に変わる。",
+        "朝の散歩をして自分で昼食を作る小さな達成感が、前頭葉の若さを保つのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "みっつめは、あさおきるじかんをくずさず、じぶんのしょくじやみのまわりをじぶんのてでととのえること。",
+        "よていのないじゆうなじかんは、さんかげつもたてばだれにもひつようとされないたいくつにかわる。",
+        "あさのさんぽをしてじぶんでちゅうしょくをつくるちいさなたっせいかんが、ぜんとうようのわかさをたもつのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "10年後の差",
+      "headline": "",
+      "lines": [
+        "会社の人間関係は、名刺を返した日に9割が静かに消えていきます。",
+        "その現実に早く気づいた人だけが、10年後に穏やかな笑顔で過ごしている。",
+        "深い親友を作る必要はなく、名前も知らない緩やかな繋がりで十分なのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "第一生命経済研究所調査：地域・趣味など3つ以上の場を持つ層は幸福度が約2倍",
+      "say": [
+        "かいしゃのにんげんかんけいは、めいしをかえしたひにきゅうわりがしずかにきえていきます。",
+        "そのげんじつにはやくきづいたひとだけが、じゅうねんごにおだやかなえがおですごしている。",
+        "ふかいしんゆうをつくるひつようはなく、なまえもしらないゆるやかなつながりでじゅうぶんなのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "結び",
+      "headline": "",
+      "lines": [
+        "肩書きを脱ぎ捨てたただの自分として、心地よく座れる席があるか。",
+        "その準備を始めるのに、50代の今が一番ちょうどいい季節です。",
+        "あなたの周りにも、定年後に生き生きと変わった大人はいませんか？"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "かたがきをぬぎすてたただのじぶんとして、ここちよくすわれるせきがあるか。",
+        "そのじゅんびをはじめるのに、ごじゅうだいのいまがいちばんちょうどいいきせつです。",
+        "あなたのまわりにも、ていねんごにいきいきとかわったおとなはいませんか？"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    }
+  ]
+}
