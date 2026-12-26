@@ -1,0 +1,337 @@
+{
+  "demo": false,
+  "duration_seconds": 75.81,
+  "release": {
+    "url": "",
+    "published": "2026-12-28",
+    "publisher": "航空機ランディングギア設計基準・ブリヂストン航空機用タイヤ技術資料",
+    "title": "時速270キロで着陸する400トンの飛行機…タイヤが白煙を上げても絶対に爆発しない驚異の仕掛け"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Landing_aircraft_-_Haneda_-_2021_3_31.webm",
+      "title": "Landing aircraft - Haneda - 2021 3 31.webm",
+      "creator": "Nesnad",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Boeing_747_prototype_main_landing_gear.jpg",
+      "title": "Boeing 747 prototype main landing gear.jpg",
+      "creator": "Clemens Vasters from Viersen, Germany",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Plane_Spotting_Nippon_Cargo_Boeing_747-8_Runway_at_RCTP_with_ATC_%E6%A1%83%E5%9C%92%E6%A9%9F%E5%A0%B4%E8%B5%B7%E9%99%8D.webm",
+      "title": "Plane Spotting Nippon Cargo Boeing 747-8 Runway at RCTP with ATC 桃園機場起降.webm",
+      "creator": "small Jia",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Palm_Springs_International_Airport_photo_Don_Ramey_Logan.jpg",
+      "title": "Palm Springs International Airport photo Don Ramey Logan.jpg",
+      "creator": "Don Ramey Logan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:747-Gear.jpg",
+      "title": "747-Gear.jpg",
+      "creator": "No machine-readable author provided. MichiK assumed (based on copyright claims).",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Airbus_A380_Fahrwerk.jpg",
+      "title": "Airbus A380 Fahrwerk.jpg",
+      "creator": "Florian Lindner",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:A320-Carbon-Brake_Le_Bourget_20110624.jpg",
+      "title": "A320-Carbon-Brake Le Bourget 20110624.jpg",
+      "creator": "Tieum512",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:JA732J_(15356631513).jpg",
+      "title": "JA732J (15356631513).jpg",
+      "creator": "Eric Salard",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:JA779A_in_2017_(cropped).jpg",
+      "title": "JA779A in 2017 (cropped).jpg",
+      "creator": "Masahiro TAKAGI from Ichikawa, Chiba, Japan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Landing_on_Runway_A_at_Tokyo_International_Airport.webm",
+      "title": "Landing on Runway A at Tokyo International Airport.webm",
+      "creator": "Project Kei",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "時速270キロで滑走路に叩きつけられるゴムのタイヤ",
+      "lines": [
+        "重さ400トンの飛行機が時速270キロで地面に落ちて、なぜタイヤが爆発しないのか？",
+        "着陸の瞬間、車輪から真っ白な煙が上がるのを見たことがあるはずです。"
+      ],
+      "visual": "photo",
+      "value": "400トン着陸の衝撃",
+      "evidence": "大型旅客機の着陸速度：約260〜270km/h（総重量は最大約400トン）",
+      "say": [
+        "おもさよんひゃくトンのひこうきがじそくにひゃくななじゅっキロでじめんにおちて、なぜタイヤがばくはつしないのか？",
+        "ちゃくりくのしゅんかん、しゃりんからまっしろなけむりがあがるのをみたことがあるはずです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Landing_aircraft_-_Haneda_-_2021_3_31.webm",
+        "https://commons.wikimedia.org/wiki/File:Boeing_747_prototype_main_landing_gear.jpg"
+      ]
+    },
+    {
+      "label": "白煙の正体",
+      "headline": "ブレーキではなく止まった車輪が引きずられる摩擦煙",
+      "lines": [
+        "あの白煙、実はブレーキをかけた煙ではありません。",
+        "空中で完全に止まっていたタイヤが、接地した0.1秒で時速270キロまで引きずられる摩擦です。",
+        "1回の着陸ごとに溶けたゴムが滑走路へ焼き付き、黒いタイヤ痕になって残ります。"
+      ],
+      "visual": "photo",
+      "value": "0.1秒で時速270キロへ",
+      "evidence": "",
+      "say": [
+        "あのしろけむり、じつはブレーキをかけたけむりではありません。",
+        "くうちゅうでかんぜんにとまっていたタイヤが、せっちしたれいてんいちびょうでじそくにひゃくななじゅっキロまでひきずられるまさつです。",
+        "いっかいのちゃくりくごとにとけたゴムがかっそうろへやきつき、くろいタイヤこんになってのこります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Plane_Spotting_Nippon_Cargo_Boeing_747-8_Runway_at_RCTP_with_ATC_%E6%A1%83%E5%9C%92%E6%A9%9F%E5%A0%B4%E8%B5%B7%E9%99%8D.webm",
+        "https://commons.wikimedia.org/wiki/File:Palm_Springs_International_Airport_photo_Don_Ramey_Logan.jpg"
+      ]
+    },
+    {
+      "label": "車の6倍の空気圧",
+      "headline": "普通の空気を入れると高温で内部発火する危険がある",
+      "lines": [
+        "この衝撃に耐えるため、タイヤの圧力は乗用車の約6倍、14気圧までパンパンに高められています。",
+        "しかも中に入っているのは空気ではなく、100%近い「窒素ガス」です。",
+        "酸素が混ざると、上空マイナス50度から急加熱された時に発火する恐れがあるからです。"
+      ],
+      "visual": "photo",
+      "value": "中身は窒素100%・14気圧",
+      "evidence": "航空機タイヤ充填ガス：酸素を含まない純度99%以上の窒素（約14気圧）",
+      "say": [
+        "このしょうげきにたえるため、タイヤのあつりょくはじょうようしゃのやくろくばい、じゅうよんきあつまでパンパンにたかめられています。",
+        "しかもなかにはいっているのはくうきではなく、ひゃっパーセントちかいちっそガスです。",
+        "さんそがまざると、じょうくうマイナスごじゅうどからきゅうかねつされたときにはっかするおそれがあるからです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:747-Gear.jpg",
+        "https://commons.wikimedia.org/wiki/File:Airbus_A380_Fahrwerk.jpg"
+      ]
+    },
+    {
+      "label": "第2層の仕掛け",
+      "headline": "爆発する前にわざとパンクさせるヒューズプラグの知恵",
+      "lines": [
+        "さらに驚くべき仕掛けが、ホイールの内側に隠されています。",
+        "もし緊急ブレーキで車輪が200度を超えると、金属の栓がわざと溶けてガスを全部抜くのです。",
+        "大爆発して燃料タンクのある主翼を傷つける前に、自ら静かにパンクして乗客を守ります。"
+      ],
+      "visual": "photo",
+      "value": "200度で溶ける安全栓",
+      "evidence": "",
+      "say": [
+        "さらにおどろくべきしかけが、ホイールのうちがわにかくされています。",
+        "もしきんきゅうブレーキでしゃりんがにひゃくどをこえると、きんぞくのせんがわざととけてガスをぜんぶぬくのです。",
+        "だいばくはつしてねんりょうタンクのあるしゅよくをきずつけるまえに、みずからしずかにパンクしてじょうきゃくをまもります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:A320-Carbon-Brake_Le_Bourget_20110624.jpg"
+      ]
+    },
+    {
+      "label": "溝が横になし",
+      "headline": "水だけを逃がしゴムが千切れるのを防ぐ専用設計",
+      "lines": [
+        "よく見ると飛行機のタイヤには、車のような細かい横溝が1本もありません。",
+        "太い縦溝だけを彫り、雨水を逃がしつつ400トンの重さで千切れるのを防いでいます。",
+        "さらに表面のゴムだけを張り替えて、1本のタイヤを最大7回まで再生して使うのです。"
+      ],
+      "visual": "photo",
+      "value": "縦の溝しかない理由",
+      "evidence": "",
+      "say": [
+        "よくみるとひこうきのタイヤには、くるまのようなこまかいよこみぞがいっぽんもありません。",
+        "ふといたてみぞだけをほり、あまみずをにがしつつよんひゃくトンのおもさでちぎれるのをふせいでいます。",
+        "さらにひょうめんのゴムだけをはりかえて、いっぽんのタイヤをさいだいななかいまでさいせいしてつかうのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:JA732J_(15356631513).jpg",
+        "https://commons.wikimedia.org/wiki/File:JA779A_in_2017_(cropped).jpg"
+      ]
+    },
+    {
+      "label": "次の搭乗チェック",
+      "headline": "次に窓側へ座った時に聞こえる0.1秒の職人技",
+      "lines": [
+        "わずか数センチのゴムの層が、400人の命を時速270キロで受け止めています。",
+        "次に飛行機へ乗る時は、着陸の瞬間タイヤが地面を掴む音と白煙に耳を澄ませてみてください。"
+      ],
+      "visual": "photo",
+      "value": "着陸の「ドン」という音",
+      "evidence": "",
+      "say": [
+        "わずかすうセンチのゴムのそうが、よんひゃくにんのいのちをじそくにひゃくななじゅっキロでうけとめています。",
+        "つぎにひこうきへのるときは、ちゃくりくのしゅんかんタイヤがじめんをつかむおととしろけむりにみみをすませてみてください。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Landing_on_Runway_A_at_Tokyo_International_Airport.webm"
+      ]
+    }
+  ]
+}
