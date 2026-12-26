@@ -1,0 +1,339 @@
+{
+  "demo": false,
+  "duration_seconds": 80.01,
+  "release": {
+    "url": "",
+    "published": "2026-12-28",
+    "publisher": "NASA アポロ月震観測記録・太陽系衛星軌道データ",
+    "title": "偶然にしては出来すぎている…NASAも完全には説明できない「月」に隠された3つの異常な一致"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+      "title": "FullMoon2010.jpg",
+      "creator": "Gregory H. Revera",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20260812_TotalSolarEclipse",
+      "title": "2026 Total Solar Eclipse",
+      "creator": "NASA / Lacey Young",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_1999_4.jpg",
+      "title": "Solar eclipse 1999 4.jpg",
+      "creator": "Luc Viatour",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:A_view_of_one-third_of_Earth,_with_Australia_on_the_horizon,_as_photographed_by_the_three-man_crew_of_Apollo_12.jpg",
+      "title": "A view of one-third of Earth, with Australia on the horizon, as photographed by the three-man crew of Apollo 12.jpg",
+      "creator": "NASA",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Lunar_module_AS12-51-7507.jpg",
+      "title": "Lunar module AS12-51-7507.jpg",
+      "creator": "NASA",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:ALSEP_AS12-47-6917.jpg",
+      "title": "ALSEP AS12-47-6917.jpg",
+      "creator": "NASA",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_07.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_08.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_09.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/14520_TSEBroadcastTrailer_YT",
+      "title": "2024 Total Solar Eclipse: Through the Eyes of NASA Official Trailer",
+      "creator": "Credit: NASA Producer: Beth Anthony Music: “Fallout Instrumental” by Christopher James Brett [PRS] v",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "毎晩見上げる月に隠された天文学上の不自然な数字",
+      "lines": [
+        "毎晩見上げている「月」には、偶然では説明がつかない3つの異常な一致があります。",
+        "太陽系の他の惑星と比べても、地球の月だけは物理の常識から外れているのです。"
+      ],
+      "visual": "photo",
+      "value": "月の3つの異常な一致",
+      "evidence": "",
+      "say": [
+        "まいばんみあげているつきには、ぐうぜんではせつめいがつかないみっつのいじょうないっちがあります。",
+        "たいようけいのほかのわくせいとくらべても、ちきゅうのつきだけはぶつりのじょうしきからはずれているのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg"
+      ]
+    },
+    {
+      "label": "400倍の奇跡",
+      "headline": "直径の比と距離の比が小数点近くまで重なる皆既日食",
+      "lines": [
+        "第1の謎は、太陽と月の「400倍」という数字の一致です。",
+        "月の直径は太陽の約400分の1ですが、地球からの距離も太陽の約400分の1にあります。",
+        "だから地上から見た大きさがピタリと重なり、太陽の輪郭だけが光る皆既日食が起きるのです。"
+      ],
+      "visual": "photo",
+      "value": "第1の謎 400倍の一致",
+      "evidence": "",
+      "say": [
+        "だいいちのなぞは、たいようとつきのよんひゃくばいというすうじのいっちです。",
+        "つきのちょっけいはたいようのやくよんひゃくぶんのいちですが、ちきゅうからのきょりもたいようのやくよんひゃくぶんのいちにあります。",
+        "だからちじょうからみたおおきさがピタリとかさなり、たいようのりんかくだけがひかるかいきにっしょくがおきるのです。"
+      ],
+      "cut": "flash",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://images.nasa.gov/details/GSFC_20260812_TotalSolarEclipse",
+        "https://commons.wikimedia.org/wiki/File:Solar_eclipse_1999_4.jpg"
+      ]
+    },
+    {
+      "label": "巨大すぎる衛星",
+      "headline": "惑星に対して不自然なほど巨大なサイズと完全同期",
+      "lines": [
+        "第2の謎は、親である地球に対して月が異常に大きすぎることです。",
+        "木星や土星の衛星は数十分の1以下なのに、月だけは地球の4分の1もの直径があります。",
+        "しかも自転と公転がどちらも約27.3日で一致し、地球には永遠に表側しか見せません。"
+      ],
+      "visual": "photo",
+      "value": "第2の謎 地球の4分の1",
+      "evidence": "",
+      "say": [
+        "だいにのなぞは、おやであるちきゅうにたいしてつきがいじょうにおおきすぎることです。",
+        "もくせいやどせいのえいせいはすうじゅうぶんのいちいかなのに、つきだけはちきゅうのよんぶんのいちものちょっけいがあります。",
+        "しかもじてんとこうてんがどちらもやくにじゅうななてんさんにちでいっちし、ちきゅうにはえいえんにおもてがわしかみせません。"
+      ],
+      "cut": "zoom",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:A_view_of_one-third_of_Earth,_with_Australia_on_the_horizon,_as_photographed_by_the_three-man_crew_of_Apollo_12.jpg"
+      ]
+    },
+    {
+      "label": "アポロ12号の実験",
+      "headline": "1969年にNASAの地震計が捉えた信じがたい振動記録",
+      "lines": [
+        "そして第3の謎が、1969年にNASAのアポロ12号が記録した「月の振動」です。",
+        "使い終えた着陸船を月面に衝突させた瞬間、予想外の現象が起きました。",
+        "月全体がまるで巨大な釣鐘のように、3時間以上も振動し続けたのです。"
+      ],
+      "visual": "photo",
+      "value": "第3の謎 鳴り響く月",
+      "evidence": "",
+      "say": [
+        "そしてだいさんのなぞが、せんきゅうひゃくろくじゅうきゅうねんにナサのアポロじゅうにごうがきろくしたつきのしんどうです。",
+        "つかいおえたちゃくりくせんをげつめんにしょうとつさせたしゅんかん、よそうがいのげんしょうがおきました。",
+        "つきぜんたいがまるできょだいなつりがねのように、さんじかんいじょうもしんどうしつづけたのです。"
+      ],
+      "cut": "hard",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Lunar_module_AS12-51-7507.jpg",
+        "https://commons.wikimedia.org/wiki/File:ALSEP_AS12-47-6917.jpg"
+      ]
+    },
+    {
+      "label": "乾燥した岩石の秘密",
+      "headline": "地球の地震波が数分で消えるのに対し月は減衰しない",
+      "lines": [
+        "地球なら岩石の水分が揺れを吸収するため、数分で振動は収まります。",
+        "ところが月の内部は極限まで乾燥して硬く、波がどこまでも反響し続けたと分析されました。",
+        "もしこの巨大な月が存在しなければ、地球の地軸は暴れて四季すら消えていました。"
+      ],
+      "visual": "photo",
+      "value": "水分ゼロの硬い内部",
+      "evidence": "",
+      "say": [
+        "ちきゅうならがんせきのすいぶんがゆれをきゅうしゅうするため、すうふんでしんどうはおさまります。",
+        "ところがつきのないぶはきょくげんまでかんそうしてかたく、なみがどこまでもはんきょうしつづけたとぶんせきされました。",
+        "もしこのきょだいなつきがそんざいしなければ、ちきゅうのちじくはあばれてしきすらきえていました。"
+      ],
+      "cut": "dip",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "毎年遠ざかる月",
+      "headline": "遠い未来には皆既日食が見られなくなる奇跡の時代",
+      "lines": [
+        "実は今も、月は1年に3.8センチずつ地球から静かに遠ざかっています。",
+        "私たちが完璧な皆既日食を見られるのは、46億年の歴史で今この時代だけなのです。",
+        "この出来すぎた3つの一致、あなたはただの偶然だと思いますか？"
+      ],
+      "visual": "photo",
+      "value": "毎年3.8センチ離れる",
+      "evidence": "",
+      "say": [
+        "じつはいまも、つきはいちねんにさんてんはっセンチずつちきゅうからしずかにとおざかっています。",
+        "わたしたちがかんぺきなかいきにっしょくをみられるのは、よんじゅうろくおくねんのれきしでいまこのじだいだけなのです。",
+        "このできすぎたみっつのいっち、あなたはただのぐうぜんだとおもいますか？"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://images.nasa.gov/details/14520_TSEBroadcastTrailer_YT"
+      ]
+    }
+  ]
+}
