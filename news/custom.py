@@ -415,7 +415,7 @@ def validate(data, name=None):
             problems.append(f'{where}: "points" is a list of 1 to 3 short texts (16 characters at most), got {points!r}')
         # "kiroku": a scene after the title card may go without its red label, as many shots of the sample do
         problems += text_problem(scene.get("headline"), f'{where}: "headline"',
-                                 required=not drawn and data.get("style") not in ("chiri", "ura", "yasei", "okane", "kotoba", "otona", "showa_cinema", "kagaku")
+                                 required=not drawn and data.get("style") not in ("chiri", "ura", "yasei", "okane", "kotoba", "otona", "showa_cinema", "kagaku", "jintai")
                                  and not (data.get("style") in ("kiroku", *UNCOVERED_STYLES) and number > 1))
         if "map" in scene and scene["map"] is not None:
             if data.get("style") != "chiri" or not isinstance(scene["map"], dict):
@@ -2401,15 +2401,13 @@ def jintai_problems(data, extra_caption=""):
         if len(scenes) < 6:
             problems.append(f'"jintai" v3.0 requires >= 6 brisk scenes, got {len(scenes)}')
         pace_j = data.get("pace") if isinstance(data.get("pace"), dict) else {}
-        spd_j = float(pace_j.get("speed", 1.20))
-        if not (1.22 <= spd_j <= 1.28):
-            problems.append(f'"jintai" v3.0 requires brisk VOICEVOX pace.speed in 1.22..1.28 (got {spd_j})')
+        spd_j = float(pace_j.get("speed", 1.15))
+        if not (1.08 <= spd_j <= 1.28):
+            problems.append(f'"jintai" requires VOICEVOX pace.speed in 1.08..1.28 (recommended 1.14-1.16; got {spd_j})')
+        v4_jintai = isinstance(data.get("date"), str) and data["date"] >= "2026-12-29" and not data.get("trial")
         j_spoken: list[str] = []
         j_says: list[str] = []
         for s_i, sc in enumerate(scenes, 1):
-            val_j = str(sc.get("value") or "").strip()
-            if not val_j or len(val_j) > 15 or "｜" in val_j:
-                problems.append(f'scene {s_i}: "jintai" v3.0 requires concise 1-row top HUD "value" <= 15 chars without "｜" (got {val_j!r})')
             for l_i, ln in enumerate(sc.get("lines") or [], 1):
                 t_val = (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
                 s_val = t_val if isinstance(ln, str) else str(ln.get("say") or t_val)
@@ -2422,17 +2420,26 @@ def jintai_problems(data, extra_caption=""):
                 for poetic in JINTAI_POETIC_ENDINGS_V3:
                     if poetic in t_val:
                         problems.append(f'scene {s_i}, line {l_i}: "jintai" v3.0 bans poetic AI essay cliché {poetic!r}; end with a concrete self-check or partner-share trigger')
+                if v4_jintai:
+                    for ai_praise in ("人間の設計は実に巧妙", "人体の神秘", "人体の設計は巧妙"):
+                        if ai_praise in t_val:
+                            problems.append(f'scene {s_i}, line {l_i}: "jintai" v4.0 bans school-essay AI praise {ai_praise!r}')
+                    if t_val.lstrip("「『 ").startswith("ちなみに"):
+                        problems.append(f'scene {s_i}, line {l_i}: "jintai" v4.0 bans momentum-killing "ちなみに…" filler')
                 if isinstance(ln, dict) and ln.get("say"):
                     for src_word, bad_kana in (*KAGAKU_SAY_TYPO_PAIRS, ("ほとんど", "ほどうしなった")):
                         if src_word in t_val and bad_kana in s_val:
                             problems.append(f'scene {s_i}, line {l_i}: "say" contains kana typo {bad_kana!r} for {src_word!r}')
-        if len(j_spoken) < 15:
-            problems.append(f'"jintai" v3.0 requires >= 15 brisk spoken lines, got {len(j_spoken)}')
+        min_j_lines = 14 if spd_j <= 1.18 else 15
+        if len(j_spoken) < min_j_lines:
+            problems.append(f'"jintai" requires >= {min_j_lines} spoken lines, got {len(j_spoken)}')
         tot_jc = len("".join(j_spoken))
         tot_jm = _count_say_moras("".join(j_says))
-        if tot_jc < 490 or tot_jm < 620:
+        min_jc = 440 if spd_j <= 1.18 else 490
+        min_jm = 550 if spd_j <= 1.18 else 620
+        if tot_jc < min_jc or tot_jm < min_jm:
             problems.append(
-                f'"jintai" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
+                f'"jintai" v3.0 1-minute monetization lock requires >= {min_jc} spoken chars and >= {min_jm} pure-kana "say" moras '
                 f'(got {tot_jc} chars, {tot_jm} moras)'
             )
         early_j = " ".join(j_spoken[:5])

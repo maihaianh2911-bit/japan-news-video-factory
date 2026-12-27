@@ -719,6 +719,8 @@ def _kagaku_v4_wrap_beat(beat_txt: str, max_px: int = 708) -> str:
                 continue
             if any(l_s.endswith(ad) for ad in ADNOMINAL_TAILS):
                 continue
+            if ("\u4e00" <= l_s[-1] <= "\u9fff") and ("\u3041" <= r_s[0] <= "\u3096"):
+                continue
             if r_s.startswith(("いう", "けた", "めた", "ている", "ていく", "れた", "れる", "ない")):
                 continue
             d = abs(len(l_s) - tot)
@@ -752,6 +754,8 @@ def _kagaku_v4_split_clause(clause: str) -> list[str]:
         if has_unclosed_quote(l_str, r_str):
             continue
         if any(l_str.endswith(ad) for ad in ADNOMINAL_TAILS):
+            continue
+        if ("\u4e00" <= l_str[-1] <= "\u9fff") and ("\u3041" <= r_str[0] <= "\u3096"):
             continue
         if r_str.startswith(("いう", "けた", "めた", "ている", "ていく", "れた", "れる", "ない")):
             continue
@@ -811,7 +815,7 @@ def caption_chunks(line):
     """Split a spoken line into captions of one or two lines, broken only between Japanese phrases."""
     from .jp_wrap import has_unclosed_quote
     line = re.sub(r"([0-9０-９])パーセント", r"\g<1>％", line)
-    if style.kagaku:
+    if style.kagaku or style.jintai:
         return _kagaku_v4_punch_chunks(line)
     if style.koshitsu:
         from .koshitsu import split_koshitsu_sub_chunks
@@ -2408,28 +2412,24 @@ def meiga_wall():
 
 @lru_cache(maxsize=1)
 def jintai_shade():
-    """"jintai": C1-smooth deep MRI-slate (6, 17, 21) top & bottom veil so white/bio-mint MPLUS1p-Black typography and
-    the 人体データ card stay 100% legible over bright skin, bathwater, white lab coats, or microscopy while keeping y = 485..1185 uncovered."""
+    """"jintai" v4.0: clean minimalist dark-navy vignette leaving the 3D cyan glass organs (y = 260..1090) 100% vivid and unobstructed."""
     col = Image.new("L", (1, H), 0)
     px = col.load()
     for y in range(H):
-        if y <= 158:
-            a = 198
-        elif y < 485:
-            t = (y - 158) / 327.0
-            s = t * t * (3.0 - 2.0 * t)
-            a = round(198 * (1.0 - s))
-        elif y <= 1185:
-            a = 0
-        elif y < 1518:
-            t = (y - 1185) / 333.0
-            s = t * t * (3.0 - 2.0 * t)
-            a = round(214 * s)
-        else:
-            t = (y - 1518) / max(1.0, H - 1 - 1518)
-            a = 214 + round(14 * (t * t * (3.0 - 2.0 * t)))
-        px[0, y] = min(228, a)
-    shade = Image.new("RGBA", (W, H), (6, 17, 21, 255))
+        a = 0.0
+        if y < 230:
+            t = 1.0 - y / 230.0
+            a = 52.0 * (t * t)
+        elif 1090 <= y <= 1450:
+            mid_d = abs(y - 1250.0) / 185.0
+            if mid_d < 1.0:
+                s = 1.0 - mid_d
+                a = 96.0 * (s * s * (3.0 - 2.0 * s))
+        elif y > 1520:
+            t = min(1.0, (y - 1520) / 390.0)
+            a = 104.0 * (t * t)
+        px[0, y] = min(120, round(a))
+    shade = Image.new("RGBA", (W, H), (3, 8, 20, 255))
     shade.putalpha(col.resize((W, H), Image.Resampling.BILINEAR))
     return shade
 
@@ -2844,12 +2844,15 @@ def adaptive_blur_plate(stage_shot: Image.Image, photo=None) -> Image.Image:
         shown = shown.point(_contrast_lut(1.05 if style.kagaku else 1.02))
 
     if style.kagaku or style.jintai:
-        # Seamless deep-space feathering on kagaku (zero HUD reticle lines); Safe-Zone reticle ticks on jintai only
+        # Seamless deep-space / dark-navy feathering on kagaku & jintai v4.0 (zero HUD reticle ticks)
         if style.kagaku:
             star_rgba = starfield(H).convert("RGBA")
             plate = Image.blend(plate, star_rgba, 0.74)
+        else:
+            navy_rgba = Image.new("RGBA", (W, H), (4, 10, 24, 255))
+            plate = Image.blend(plate, navy_rgba, 0.68)
         shown_rgba = shown.convert("RGBA")
-        feather = min(62, max(28, win_h // 10)) if style.kagaku else min(30, max(12, win_h // 18))
+        feather = min(62, max(28, win_h // 10))
         alpha_m = Image.new("L", (W, win_h), 255)
         adraw = ImageDraw.Draw(alpha_m)
         for fy in range(feather):
@@ -2858,15 +2861,6 @@ def adaptive_blur_plate(stage_shot: Image.Image, photo=None) -> Image.Image:
             adraw.line((0, win_h - 1 - fy, W, win_h - 1 - fy), fill=a_val)
         shown_rgba.putalpha(alpha_m)
         plate.alpha_composite(shown_rgba, (0, win_top))
-        if style.jintai:
-            d = ImageDraw.Draw(plate)
-            c_tick = (79, 240, 200, 175)
-            x_l, x_r = 44, KAGAKU_SAFE_RIGHT - 8
-            y_t, y_b = win_top + 10, win_top + win_h - 10
-            for cx_t, dx_t in ((x_l, 22), (x_r, -22)):
-                for cy_t, dy_t in ((y_t, 22), (y_b, -22)):
-                    d.line((cx_t, cy_t, cx_t + dx_t, cy_t), fill=c_tick, width=2)
-                    d.line((cx_t, cy_t, cx_t, cy_t + dy_t), fill=c_tick, width=2)
     else:
         plate.paste(shown, (0, win_top))
         d = ImageDraw.Draw(plate)
@@ -4522,6 +4516,10 @@ class Scene:
             self.background = starfield(H)
             text_layer = Image.new("RGBA", (1, 1), (0, 0, 0, 0))
             self.parts = []
+        elif style.jintai: # jintai v4.0 3D Glass Anatomy Cinema: zero seal badge, zero persistent top HUD across body scenes
+            self.background = Image.new("RGB", (W, H), (4, 10, 24))
+            text_layer = Image.new("RGBA", (1, 1), (0, 0, 0, 0))
+            self.parts = []
         elif style.kiroku:   # the first scene opens on the title card
             self.background, text_layer, self.parts = kiroku_layout(beat, release, bool(self.photos), index == 0,
                                                                     self.photos)
@@ -4800,14 +4798,16 @@ class Scene:
                     if isinstance(t_cfg, dict) and self.shown[0] == int(t_cfg.get("pic", 0)):
                         frame = draw_tabi_callout(frame, t_cfg)
                 elif style.jintai:
-                    j_list = (self.release.extra or {}).get("scene_jintais") or ()
-                    j_cfg = j_list[self.index] if self.index < len(j_list) else None
-                    if isinstance(j_cfg, dict) and ("pic" not in j_cfg or self.shown[0] == int(j_cfg.get("pic", 0))):
-                        frame = draw_jintai_callout(frame, j_cfg)
-                top_note = "" if (style.kagaku or (is_clean_2tier_style() and self.beat.value)) else (photo.note or (
+                    # jintai v4.0 (@buzzskeleton 36.3K-share layout): 2-tier Curiosity Hook Banner ONLY in Scene 1 (0..~4s);
+                    # Scenes 2..N stay 100% clean unobstructed 3D Glass Anatomy with zero red circles or floating tags.
+                    if self.index == 0:
+                        rem = max(0.0, self.end - moment)
+                        alpha_h = clamp(rem / 0.25, 0.0, 1.0) if self.end > 0.5 else 1.0
+                        frame = draw_jintai_v4_hook_banner(frame, self.release, self.beat, alpha=alpha_h)
+                top_note = "" if (style.kagaku or style.jintai or (is_clean_2tier_style() and self.beat.value)) else (photo.note or (
                     self.beat.headline if (not self.beat.value and (style.yasei or style.mukashi
                                                                     or style.okane or style.shoku or style.jinja
-                                                                    or style.edo or style.tabi or style.jintai)) else ""
+                                                                    or style.edo or style.tabi)) else ""
                 ))
                 if style.uchu and top_note:   # "uchu": what the picture shows (or scene headline fallback), big at top
                     art, at = uchu_label(top_note)
@@ -5758,11 +5758,168 @@ def draw_kagaku_v4_cover(base_frame: Image.Image, release, beats) -> Image.Image
     return out.convert("RGB")
 
 
+_JINTAI_DANGER_RE = re.compile(
+    r"強制終了|強制シャットダウン|気絶|危険|要注意|警告|異常|病気|限界|破壊|酸欠|麻痺|ブレーキ異常|負債|崩壊"
+)
+
+
+def _jintai_v4_hook_rows(release, beat=None) -> tuple[str, str]:
+    """Extract 2-tier @buzzskeleton Curiosity Hook rows (Row 1 red symptom pill, Row 2 yellow mystery/diagnosis strip)."""
+    mh = (getattr(release, "masthead", "") or "").strip()
+    if mh and "\n" in mh:
+        r_list = [r.strip() for r in mh.splitlines() if r.strip()]
+        if len(r_list) >= 2:
+            return r_list[0], r_list[1]
+    src = mh or (getattr(release, "title", "") or (beat.value if beat else "")).strip()
+    src = src.split("—")[0].strip()
+    if "…" in src:
+        p0, _, p1 = src.partition("…")
+        if p0.strip() and p1.strip():
+            return p0.strip()[:16], p1.strip()[:17]
+    w, _ = fit(src, 680, 48, 2, smallest=34)
+    rs = [r.strip() for r in w.splitlines() if r.strip()]
+    return (rs[0], rs[1]) if len(rs) >= 2 else (rs[0] if rs else "体の不思議", "実は体内で起きているサイン")
+
+
+def draw_jintai_v4_hook_banner(frame: Image.Image, release, beat=None, y_top: int = 204, alpha: float = 1.0) -> Image.Image:
+    """Draw @buzzskeleton-style 2-tier top hook banner (Row 1 Crimson Pill + Row 2 Dark Strip w/ Vivid Yellow Mystery Text),
+    strictly centered at cx = 540 and clamped inside TikTok Safe-Zone (x = 160..920, y >= 190)."""
+    if alpha <= 0.01:
+        return frame
+    row1, row2 = _jintai_v4_hook_rows(release, beat)
+    overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(overlay)
+    cx = W // 2
+
+    # Row 1: Solid Crimson-Red rounded pill (#e61e32) with crisp white MPLUSRounded1c-ExtraBold
+    sz1 = 54
+    f1 = shoku_font(sz1)
+    while sz1 > 32 and f1.getlength(row1) > 688:
+        sz1 -= 2
+        f1 = shoku_font(sz1)
+    w1 = round(f1.getlength(row1)) + 54
+    h1 = sz1 + 28
+    x1_0 = cx - w1 // 2
+    sh_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    sdraw = ImageDraw.Draw(sh_layer)
+    sdraw.rounded_rectangle((x1_0, y_top + 6, x1_0 + w1, y_top + h1 + 6), radius=15, fill=(0, 0, 0, 175))
+
+    # Row 2: Deep Obsidian-Navy rounded strip with Vivid Yellow #ffe14d text + black stroke
+    sz2 = 56
+    f2 = shoku_font(sz2)
+    while sz2 > 32 and f2.getlength(row2) > 696:
+        sz2 -= 2
+        f2 = shoku_font(sz2)
+    w2 = round(f2.getlength(row2)) + 58
+    h2 = sz2 + 30
+    y2 = y_top + h1 + 10
+    x2_0 = cx - w2 // 2
+    sdraw.rounded_rectangle((x2_0, y2 + 6, x2_0 + w2, y2 + h2 + 6), radius=14, fill=(0, 0, 0, 185))
+    overlay = Image.alpha_composite(overlay, sh_layer.filter(ImageFilter.GaussianBlur(10)))
+    draw = ImageDraw.Draw(overlay)
+
+    draw.rounded_rectangle((x1_0, y_top, x1_0 + w1, y_top + h1), radius=14, fill=(230, 30, 50, 246))
+    draw.text((cx, y_top + h1 // 2), row1, font=f1, fill="#ffffff", anchor="mm", stroke_width=3, stroke_fill="#5c0610")
+
+    draw.rounded_rectangle((x2_0, y2, x2_0 + w2, y2 + h2), radius=14, fill=(5, 10, 22, 236),
+                           outline=(79, 240, 200, 120), width=2)
+    draw.text((cx, y2 + h2 // 2), row2, font=f2, fill="#ffe14d", anchor="mm", stroke_width=7, stroke_fill="#000000")
+
+    if alpha < 0.999:
+        overlay = faded(overlay, alpha)
+    out = frame.convert("RGBA")
+    out.alpha_composite(overlay)
+    return out.convert("RGB")
+
+
+@lru_cache(maxsize=256)
+def _jintai_v4_sub_layer(caption: str, keywords_key: tuple) -> tuple[Image.Image, int]:
+    """Pre-render @buzzskeleton rounded floating subtitle (MPLUSRounded1c-ExtraBold, thick black stroke, zero glass box,
+    cx = 540 Safe-Zone x = 186..894 < 920, bio-yellow numbers/ratios & coral-red alert terms)."""
+    rows = [r.strip() for r in caption.splitlines() if r.strip()] or [""]
+    longest = max((len(r) for r in rows), default=1)
+    size = 72 if (len(rows) == 1 and longest <= 9) else (68 if longest <= 11 else 62)
+    max_row_w = 700
+    face = shoku_font(size)
+    while size > 44 and any(face.getlength(r) > max_row_w for r in rows):
+        size -= 2
+        face = shoku_font(size)
+    step = size + 20
+    pad = 36
+    box_h = step * len(rows) + pad * 2
+    cx = W / 2.0
+
+    auto_nums = tuple(m.group(0) for r in rows for m in KAGAKU_AUTO_NUM_RE.finditer(r))
+    danger_hits = tuple(m.group(0) for r in rows for m in _JINTAI_DANGER_RE.finditer(r))
+    merged_kw = tuple(sorted({*keywords_key, *auto_nums, *danger_hits}, key=len, reverse=True))
+
+    layer = Image.new("RGBA", (W, box_h), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    stroke_w = max(10, round(size * 0.16))
+    global KEYWORDS
+    saved_kw = KEYWORDS
+    KEYWORDS = merged_kw
+    try:
+        for idx, row in enumerate(rows):
+            ry = pad + idx * step
+            rx0 = cx - face.getlength(row) / 2.0
+            rtop = ry - face.getbbox(row, anchor="la")[1]
+            spans = marked_spans(row)
+            cur_x = rx0
+            places = []
+            for seg_w, is_kw in spans:
+                places.append((cur_x, seg_w, is_kw))
+                cur_x += face.getlength(seg_w)
+            for sx, seg_w, _ in places:
+                draw.text((sx, rtop), seg_w, font=face, fill="#000000", anchor="la",
+                          stroke_width=stroke_w, stroke_fill="#000000")
+            for sx, seg_w, is_kw in places:
+                if is_kw and _JINTAI_DANGER_RE.search(seg_w):
+                    col = "#ff4d5e"
+                elif is_kw:
+                    col = "#ffe14d"
+                else:
+                    col = "#ffffff"
+                draw.text((sx, rtop), seg_w, font=face, fill=col, anchor="la")
+    finally:
+        KEYWORDS = saved_kw
+    out = shadowed(layer, spread=9, strength=0.88, drop=5)
+    return out, box_h
+
+
+def draw_jintai_v4_subtitle(image: Image.Image, caption: str, age: float = 1.0):
+    """Draw clean centered rounded floating subtitle for Channel 3 ('jintai' v4.0) at cy = 1304 (zero glass box, leaves glowing heart clear)."""
+    text_clean = _kagaku_v4_wrap_beat(caption) if ("\n" not in caption and len(caption) > 12) else caption
+    art, box_h = _jintai_v4_sub_layer(text_clean, tuple(KEYWORDS))
+    cy = 1304
+    if age < 0.07:
+        u = clamp(age / 0.07, 0.0, 1.0)
+        sc = 1.05 - 0.05 * ease(u)
+        sw, sh = max(2, round(W * sc)), max(2, round(box_h * sc))
+        scaled = art.resize((sw, sh), Image.Resampling.BILINEAR)
+        image.paste(scaled, ((W - sw) // 2, round(cy - sh / 2)), scaled)
+        return
+    image.paste(art, (0, round(cy - box_h / 2)), art)
+
+
+def draw_jintai_v4_cover(base_frame: Image.Image, release, beats) -> Image.Image:
+    """High-CTR @buzzskeleton-style TikTok Cover for Channel 3 ('jintai' v4.0):
+    Vivid 3D Glass Anatomy focal frame + 2-tier Curiosity Hook Banner at top + crisp 1st punch clause at bottom."""
+    cov = ImageEnhance.Contrast(ImageEnhance.Color(base_frame.convert("RGB")).enhance(1.08)).enhance(1.06)
+    cov = draw_jintai_v4_hook_banner(cov, release, beats[0] if beats else None, y_top=210, alpha=1.0)
+    if beats and beats[0].lines:
+        first_c = caption_chunks(beats[0].lines[0])[0]
+        draw_jintai_v4_subtitle(cov, first_c, age=1.0)
+    return cov
+
+
 def draw_captions(image, caption, age=1.0, span=None, marks=()):
     """`span`: how long the caption is spoken; with "fx": text it then darkens as it is read (`marks`: when the
     voice reaches which part of it, see voice.Caption)."""
     if style.kagaku:
         return draw_kagaku_v4_punch(image, caption, age=age, span=span)
+    if style.jintai:
+        return draw_jintai_v4_subtitle(image, caption, age=age)
     if is_clean_2tier_style():
         return draw_kagaku_caption(image, caption, age=age, span=span, marks=marks)
     if style.mochi:
@@ -5987,6 +6144,9 @@ def draw_nazo_quote(image, line, age, hook):
     if style.kagaku:
         first_beat = _kagaku_v4_punch_chunks(line)[0] if line.strip() else line
         return draw_kagaku_v4_punch(image, first_beat, age=age, hook=True)
+    if style.jintai:
+        first_beat = _kagaku_v4_punch_chunks(line)[0] if line.strip() else line
+        return draw_jintai_v4_subtitle(image, first_beat, age=age)
     if is_clean_2tier_style():
         _, bg_rgba, _, _, mark_hex = _clean_2tier_palette()
         is_k2 = bool(style.kagaku or style.jintai or style.edo or style.shoku or style.jinja or style.tabi)
@@ -6523,11 +6683,12 @@ def hit_graph(hits):
 def music_args(music, duration, hits=()):
     """Cinema v3.0 Broadcast Audio Mixer: lays music under voice with automatic `sidechaincompress` ducking
     (music gently dips ~3.5dB while voice speaks and swells softly in pauses; 0% synthetic bass thud SFX)."""
-    if style.kagaku:
-        # kagaku v4.0 Eerie Presence Mix: fixes the -42dB double-VOICE attenuation bug so dark cosmic piano sits clearly
-        # ~13.5 dB under VOICEVOX (-18 LUFS) on smartphone speakers right from 0.0s, swelling naturally in scene pauses.
-        vol_ratio = max(0.35, min(1.8, float(music.volume or 0.35) / 0.32))
-        level = -28.8 + 8.0 * math.log10(vol_ratio)
+    if style.kagaku or style.jintai:
+        # kagaku & jintai v4.0 Presence Mix: fixes the -42dB double-VOICE attenuation bug so atmospheric/discovery BGM sits
+        # ~14–15 dB under VOICEVOX (-18 LUFS) on smartphone speakers right from 0.0s, swelling naturally in scene pauses.
+        base_lufs = -28.8 if style.kagaku else -30.0
+        vol_ratio = max(0.35, min(1.8, float(music.volume or 0.32) / 0.30))
+        level = base_lufs + 8.0 * math.log10(vol_ratio)
         fade_out = max(0.0, duration - 2.4)
         start_sec = float(getattr(music, "start", 0) or 0.0)
         if start_sec <= 0.0 and "kagaku-scifi-tension" in str(getattr(music, "path", "")):
@@ -6665,7 +6826,7 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
         quotes = [None] * len(captions)
     if style.fushi:   # "fushi": the cover tells the hook; no line is printed as a quote
         quotes = [None] * len(captions)
-    if style.kagaku:  # kagaku v4.0: opening line plays as rapid phoneme-synced punch beats + dedicated high-CTR cover
+    if style.kagaku or style.jintai:  # v4.0: opening line plays as full-clause floating subtitles + dedicated high-CTR cover
         quotes = [None] * len(captions)
     QUOTE_ON = bool(quotes[0])
     cover = scenes[0].render(min(1.5, intervals[0][1] * 0.3))
@@ -6674,6 +6835,8 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
     _SCENE_HAS_RIBBON = bool(beats and beats[0].evidence and (style.shoku or style.jinja or style.tabi or style.edo))
     if style.kagaku:
         cover = draw_kagaku_v4_cover(cover, release, beats)
+    elif style.jintai:
+        cover = draw_jintai_v4_cover(scenes[0].photos[0].image if scenes[0].photos else cover, release, beats)
     elif board:
         board.draw(cover, min(1.5, intervals[0][1] * 0.3), captions[0].text, 1.0, *board.BOARD.cues[0])
     elif quotes[0]:
@@ -6788,7 +6951,7 @@ def stills(beats, release, photos, out):
         count = max(1, len(scene.photos))
         if board:   # one still for every line of the scene: the board as it stands when the line has been read
             count = len(beat.lines)
-        quoted = 0 in beat.quotes and not style.fushi and not style.kagaku   # "fushi"/"kagaku": no multi-line quote box
+        quoted = 0 in beat.quotes and not style.fushi and not style.kagaku and not style.jintai   # no multi-line quote box
         held = style.layout == "full" and quoted   # "full": the scene's quote stays over its pictures
         pic_lengths = scene.lengths() if (scene.photos and not board) else [10.0 / count] * count
         pic_starts = [sum(pic_lengths[:i]) for i in range(len(pic_lengths))]
@@ -6814,7 +6977,7 @@ def stills(beats, release, photos, out):
             elif held and number and len(beat.lines) > 1:   # under the quote, a line spoken while this picture is on
                 draw_captions(frame, caption_chunks(beat.lines[min(number, len(beat.lines) - 1)])[0])
             elif not (quoted and (number == 0 or held)):
-                if style.kagaku:
+                if style.kagaku or style.jintai:
                     sc_chunks = [c for ln in beat.lines for c in caption_chunks(ln)] or [""]
                     c_pick = sc_chunks[min(len(sc_chunks) - 1, (number * len(sc_chunks)) // max(1, count))]
                     draw_captions(frame, c_pick, age=1.0)
