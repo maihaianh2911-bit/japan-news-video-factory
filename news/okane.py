@@ -21,8 +21,8 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 W, H, FPS = 1080, 1920, 30
 UPPER_H = 1350
 CAPTION_Y = 1015
-OKANE_SAFE_CX = 486.0
-OKANE_SAFE_RIGHT = 892
+OKANE_SAFE_CX = 540.0
+OKANE_SAFE_RIGHT = 916
 
 BLACK_FONT_PATH = Path(__file__).resolve().parent.parent / "fonts" / "MPLUS1p-Black.ttf"
 ROUNDED_FONT_PATH = Path(__file__).resolve().parent.parent / "fonts" / "MPLUSRounded1c-ExtraBold.ttf"
@@ -156,7 +156,7 @@ def _upper_foot_shade() -> Image.Image:
 
 
 def _clean_text(text: str) -> str:
-    lines = [r.strip().rstrip("。") for r in (text or "").strip().splitlines() if r.strip().rstrip("。")]
+    lines = [r.strip().rstrip("。、，") for r in (text or "").strip().splitlines() if r.strip().rstrip("。、，")]
     return "\n".join(lines)
 
 
@@ -172,6 +172,9 @@ def _bad_split(s: str, idx: int) -> bool:
     if s[idx - 1:idx + 1] in COMPOUND_PAIRS:
         return True
     if idx >= 2 and s[idx - 2:idx + 1] in COMPOUND_PAIRS:
+        return True
+    # Never split a Kanji stem from its Hiragana okurigana (e.g. 見分/ける)
+    if ("\u4e00" <= prev_c <= "\u9fff") and ("\u3041" <= next_c <= "\u3096"):
         return True
     return False
 
@@ -284,7 +287,7 @@ def _caption_layer(rows: tuple[str, ...], extra_reds: tuple[str, ...]) -> Image.
     else:
         size = 86 if max_len <= 9 else (80 if max_len <= 11 else (74 if max_len <= 13 else (66 if max_len <= 15 else 58)))
     font = font_black(size)
-    while size > 46 and any(font.getlength(r) > 716 for r in rows):
+    while size > 38 and any(font.getlength(r) > 684 for r in rows):
         size -= 2
         font = font_black(size)
 
@@ -298,7 +301,7 @@ def _caption_layer(rows: tuple[str, ...], extra_reds: tuple[str, ...]) -> Image.
     for r_i, row in enumerate(rows):
         segs = _tokenize_3color(row, extra_reds)
         total_w = sum(font.getlength(t) for t, _ in segs)
-        x0 = max(48.0, min(OKANE_SAFE_RIGHT - total_w - stroke, cx_mid - total_w / 2.0))
+        x0 = max(172.0, min(OKANE_SAFE_RIGHT - total_w - stroke, cx_mid - total_w / 2.0))
         y_top = 20 + r_i * line_step
 
         draw.text((x0, y_top + 6), row, font=font, fill=(0, 0, 0, 225),
@@ -339,9 +342,10 @@ def _paint_hook_stack(base_rgb: Image.Image, stack_items: list[tuple[str, str]],
     if not stack_items:
         return base_rgb
     max_len = max(len(t) for t, _ in stack_items)
-    size = 126 if max_len <= 6 else (114 if max_len <= 7 else (102 if max_len <= 9 else 90))
+    size = 118 if max_len <= 6 else (108 if max_len <= 7 else (96 if max_len <= 9 else 84))
     font = font_black(size)
-    while size > 54 and any(font.getlength(t) > 716 for t, _ in stack_items):
+    # Keep unscaled width <= 616px so centered at cx=540 even at 1.12x pop-bounce peak right edge stays < 918 (< 920 Safe-Zone!)
+    while size > 52 and any(font.getlength(t) > 616 for t, _ in stack_items):
         size -= 3
         font = font_black(size)
 
@@ -386,7 +390,7 @@ def _paint_hook_stack(base_rgb: Image.Image, stack_items: list[tuple[str, str]],
             rh = max(2, round(row_img.height * scale))
             row_img = row_img.resize((rw, rh), Image.Resampling.BICUBIC)
         cy = start_y + idx * step + size // 2
-        px = max(32, min(OKANE_SAFE_RIGHT - row_img.width, round(OKANE_SAFE_CX - row_img.width / 2.0)))
+        px = max(164, min(OKANE_SAFE_RIGHT - row_img.width, round(OKANE_SAFE_CX - row_img.width / 2.0)))
         py = max(184, min(1462 - row_img.height, round(cy - row_img.height / 2)))
         out.alpha_composite(row_img, (px, py))
     return out.convert("RGB")

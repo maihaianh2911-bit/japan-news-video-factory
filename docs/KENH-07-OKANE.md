@@ -1,7 +1,16 @@
-# KÊNH 7 — Mẹo Ô Tô Tay Lái Phải Nhật, Bằng Lái & Tiết Kiệm Tiền Điện Gia Dụng (`style: "okane"` v3.0)
+# KÊNH 7 — Mẹo Ô Tô Tay Lái Phải Nhật, Bằng Lái & Tiết Kiệm Tiền Điện Gia Dụng (`style: "okane"` v4.0)
 
 > [!IMPORTANT]
-> **ĐÃ ĐẠI TU & KHÓA CỨNG (`26/12/2026` — `okane` v3.0 chuẩn `@ensutoking` `8.3M` view)**: Đối chiếu trực tiếp với kho hit của `@ensutoking` (`8.3M` *国勢調査*, `7.5M` *クラウン覆面パトカー*, `7.3M` & **`96.8K` lượt lưu** *冬のエアコンA/Cボタン*, `3.8M` *黄色センターライン*, `3.1M` *免許証の右端の数字*, `1.9M` *エアコン節約ボタン*, `1.4M` *暖房器具の光熱費*). Khóa cứng **100% TikTok Safe-Zone (`OKANE_SAFE_CX = 486`, `x < 892 < 920`, `y = 184..1450 < 1480`)** cho cả chữ nổ xếp tầng `0.0s` (`stack`) lẫn phụ đề 3 màu Đỏ–Vàng–Trắng tại `y = 1015`, khóa thời lượng kiếm tiền **`>= 490` chữ & `>= 620` mora (`66–75s`)**, và chặn tự động ảnh táp-lô xe tay lái trái / phích cắm 220V Âu–Mỹ.
+> **ĐẠI TU v4.0 (`27/12/2026` — Chuẩn `@ensutoking` `8,3M` Căn Tâm `cx = 540`, Chống Rách Động Từ, Nhịp Rõ `1.16x` & `Presence Mix`)**:
+> 1. **Căn chuẩn trục giữa `OKANE_SAFE_CX = 540.0`** cho cả chồng chữ nổ `0.0s` (`stack`) lẫn phụ đề 3 màu Đỏ–Vàng–Trắng tại `y = 1015` (`x < 916` kể cả ở đỉnh nảy `1.12x`, chấm dứt lỗi lệch trái `cx = 486`).
+> 2. **Chấm dứt lỗi rách động từ (`見分/ける`) & câu đứt ngang:** Đưa `okane` qua bộ tách trọn vế `_kagaku_v4_punch_chunks`, khóa chống tách Kanji–okurigana và xóa sạch dấu `。、` cuối dòng.
+> 3. **Nhịp giọng rõ ràng có khoảng nghỉ giữa các mục + BGM `Presence Mix`:** Hạ tốc độ bắn liên thanh `1.25x / 0.04s` xuống **`speed: 1.16, line_pause: 0.18, scene_pause: 0.32`** và nâng nhạc nền `fluffing-a-duck.mp3` / `kagaku-scifi-tension.mp3` qua bộ trộn `Presence Mix` (`-29.8 LUFS`).
+
+## 📌 Kênh TikTok Viral Đối Chiếu (Lưu Để Rà Lại)
+
+| Kênh TikTok mẫu | Link trực tiếp | Kỷ lục View / Save | Điểm cốt lõi học & đối chiếu |
+| --- | --- | --- | --- |
+| **`@ensutoking`** (`エンスト大王`) | https://www.tiktok.com/@ensutoking | `8,3M` · `7,5M` (`覆面パトカー`) · `7,3M` (**`96,8K` lượt lưu** — `冬のエアコンA/C`) · `3,8M` · `3,1M` (`免許証12桁`) · `1,9M` · `1,4M` | Cảnh 1 full `9:16` nổ chữ 3–5 tầng + khoanh/mũi tên đỏ → Thân bài cửa sổ `1080×1350` đáy đen `#000000` sạch 100% + phụ đề 3 màu Đỏ–Vàng–Trắng + giọng người lớn khẩn cấp `〜んです / 〜なんですよね` + lệnh Lưu bài kiểm tra ngay. |
 
 ---
 
@@ -11,8 +20,8 @@
 | --- | --- | --- |
 | **Tên kênh đề xuất** | **車と暮らしの損しない裏ワザ【1分解説】** | Đánh trực diện nỗi sợ "mất tiền oan / hỏng xe / mất bằng Vàng" (`知らないと大損`). |
 | **Khung hình (`style`)** | `"okane"` (`news/okane.py`) | Cảnh 1 (`0.0–4.8s`) full `1080×1920` chữ nổ 3–5 tầng + khoanh/mũi tên đỏ → Thân bài cửa sổ `1080×1350` đáy đen `#000000` sạch 100%. |
-| **Giọng đọc & Văn phong** | `VOICEVOX:青山龍星` · `speed: 1.24–1.26` (`0.04 / 0.08s`, `"voice": 2.4`) · Văn nói cảnh báo đanh gọn đúng giọng thật `@ensutoking` **`〜んです / 〜なんですよね / で、ここからが重要なんですけど / 〜ヤバいです / 〜ぜひコメント欄で教えてください`** (`>= 3` câu bắt buộc) | Cấm văn mẫu blog sáo rỗng (`いかがでしたか`, `参考になれば幸いです`) và tránh lối nói trẻ con. |
-| **Nhạc nền (BGM)** | `fluffing-a-duck.mp3` (`volume: 0.16–0.20`) hoặc `kagaku-scifi-tension.mp3` (`0.20` cho bài cảnh báo phạt/lừa đảo) | Cấm cứng nhạc cổ điển u ám `satie-gymnopedie` / `satie-gnossienne`. |
+| **Giọng đọc & Văn phong** | `VOICEVOX:青山龍星` · `speed: 1.15–1.18` (`line_pause: 0.18`, `scene_pause: 0.32`, `"voice": 2.4`) · Văn nói cảnh báo đanh gọn đúng giọng thật `@ensutoking` **`〜んです / 〜なんですよね / で、ここからが重要なんですけど / 〜ヤバいです / 〜ぜひコメント欄で教えてください`** (`>= 3` câu bắt buộc) | Có nhịp nghỉ rõ giữa các hạng mục để người xem kịp nhìn khoanh đỏ; cấm văn mẫu blog sáo rỗng (`いかがでしたか`). |
+| **Nhạc nền (BGM)** | `fluffing-a-duck.mp3` (`volume: 0.22`) hoặc `kagaku-scifi-tension.mp3` (`0.24` cho bài cảnh báo phạt/lừa đảo, `Presence Mix` `-29.8 LUFS`) | Cấm cứng nhạc cổ điển u ám `satie-gymnopedie` / `satie-gnossienne`. |
 | **Hashtags chuẩn** | `#車 #車の裏ワザ #運転 #節約 #雑学` *(hoặc `#電気代 #ライフハック`)* | Cấm `#shorts` và cấm hashtag rác. |
 
 ---

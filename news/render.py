@@ -911,7 +911,7 @@ def caption_chunks(line):
     line = re.sub(r"([0-9０-９])パーセント", r"\g<1>％", line)
     if style.jintai:
         return _jintai_v4_single_line_chunks(line)
-    if style.kagaku or style.yasei or style.ura or getattr(style, "showa_cinema", False):
+    if style.kagaku or style.yasei or style.ura or style.okane or getattr(style, "showa_cinema", False):
         return _kagaku_v4_punch_chunks(line)
     if style.koshitsu:
         from .koshitsu import split_koshitsu_sub_chunks

@@ -1632,16 +1632,27 @@ def okane_problems(data):
         if len(scenes) < 6:
             problems.append(f'"okane" v3.0 requires >= 6 rapid @ensutoking scenes, got {len(scenes)}')
         pace_ok = data.get("pace") if isinstance(data.get("pace"), dict) else {}
-        spd_ok = float(pace_ok.get("speed", 1.22))
-        if not (1.20 <= spd_ok <= 1.28):
-            problems.append(f'"okane" v3.0 requires brisk @ensutoking pace.speed in 1.20..1.28 (got {spd_ok})')
+        spd_ok = float(pace_ok.get("speed", 1.16))
+        if not (1.12 <= spd_ok <= 1.28):
+            problems.append(f'"okane" requires VOICEVOX pace.speed in 1.12..1.28 (recommended 1.15-1.18; got {spd_ok})')
+        v4_okane = isinstance(data.get("date"), str) and data["date"] >= "2026-12-29" and not data.get("trial")
+        if v4_okane:
+            lp_ok = float(pace_ok.get("line_pause", 0.18))
+            sp_ok = float(pace_ok.get("scene_pause", 0.32))
+            if spd_ok > 1.20 or lp_ok < 0.14 or sp_ok < 0.24:
+                problems.append(
+                    f'"okane" v4.0 clear lifehack cadence lock requires natural pauses '
+                    f'(speed <= 1.20, line_pause >= 0.14, scene_pause >= 0.24; recommended 1.16 / 0.18 / 0.32, got {spd_ok} / {lp_ok} / {sp_ok})'
+                )
         tot_oc = len("".join(ok_texts))
         tot_om = _count_say_moras("".join(ok_says))
         if len(ok_texts) < 14:
             problems.append(f'"okane" v3.0 requires >= 14 crisp spoken lines, got {len(ok_texts)}')
-        if tot_oc < 490 or tot_om < 620:
+        min_oc = 440 if spd_ok <= 1.19 else 490
+        min_om = 550 if spd_ok <= 1.19 else 620
+        if tot_oc < min_oc or tot_om < min_om:
             problems.append(
-                f'"okane" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
+                f'"okane" 1-minute monetization lock requires >= {min_oc} spoken chars and >= {min_om} pure-kana "say" moras '
                 f'(got {tot_oc} chars, {tot_om} moras)'
             )
         ok_blob = " ".join(ok_texts)
