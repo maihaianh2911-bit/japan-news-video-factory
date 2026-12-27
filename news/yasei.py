@@ -32,10 +32,10 @@ WIN_W, WIN_H = 1080, 880
 WIN_TOP = 382
 WIN_BOT = WIN_TOP + WIN_H  # 1262
 
-YASEI_SAFE_CX = 486.0
-YASEI_MAX_W = 780
-TOP_TEXT_Y = 280
-BOT_TEXT_Y = 1364
+YASEI_SAFE_CX = 540.0
+YASEI_MAX_W = 700
+TOP_TEXT_Y = 278
+BOT_TEXT_Y = 1368
 
 ROUNDED_FONT_PATH = Path(__file__).resolve().parent.parent / "fonts" / "MPLUSRounded1c-ExtraBold.ttf"
 MOVES = ("push", "pan_right", "pull", "pan_left", "push", "pan_up", "pan_down", "pull")
@@ -101,8 +101,8 @@ def font_rounded(size: int):
 
 
 def _clean_display_text(text: str) -> str:
-    """Strip trailing Japanese period 。 (variety/TikTok style keeps ？/！/〜 but never trailing 。)."""
-    lines = [r.strip().rstrip("。") for r in (text or "").strip().splitlines() if r.strip().rstrip("。")]
+    """Strip trailing Japanese period 。 and dangling trailing commas 、 (variety/TikTok style keeps ？/！/〜)."""
+    lines = [r.strip().rstrip("。、，") for r in (text or "").strip().splitlines() if r.strip().rstrip("。、，")]
     return "\n".join(lines)
 
 
@@ -162,36 +162,36 @@ def _colorize_segments(row: str, base_colour: str, accent: bool) -> list[tuple[s
 
 @lru_cache(maxsize=512)
 def _text_block(rows: tuple[str, ...], colour: str, accent: bool = False, safe_right: bool = True) -> Image.Image:
-    """Pre-render a big Safe-Zone 1- or 2-row MPLUSRounded1c-ExtraBold TV-Variety caption block (`cx = 486`, `x < 896`)."""
+    """Pre-render a centered Safe-Zone 1- or 2-row MPLUSRounded1c-ExtraBold TV-Variety caption block (`cx = 540`, `x < 916`)."""
     max_len = max((len(r) for r in rows), default=1)
-    size = 68 if max_len <= 9 else (64 if max_len <= 11 else (58 if max_len <= 13 else 54))
+    size = 72 if max_len <= 9 else (66 if max_len <= 11 else (60 if max_len <= 13 else 54))
     if len(rows) >= 2:
-        size = min(size, 62)
+        size = min(size, 64)
     max_w = YASEI_MAX_W
     font = font_rounded(size)
     while size > 36 and any(font.getlength(r) > max_w for r in rows):
         size -= 2
         font = font_rounded(size)
 
-    line_step = size + 14
-    block_h = line_step * len(rows) + 32
+    line_step = size + 16
+    block_h = line_step * len(rows) + 36
     ink = Image.new("RGBA", (W, block_h), (0, 0, 0, 0))
     draw = ImageDraw.Draw(ink)
-    y0 = 16 + size // 2
+    y0 = 18 + size // 2
     for idx, row in enumerate(rows):
         cy = y0 + idx * line_step
         segs = _colorize_segments(row, colour, accent)
         total_w = sum(font.getlength(txt) for txt, _ in segs)
         cx_mid = YASEI_SAFE_CX
-        x_cur = max(44.0, min(884.0 - total_w, cx_mid - total_w / 2.0))
-        # Pass 1: thick black outer stroke across full row so adjacent segments join seamlessly
+        x_cur = max(176.0, min(892.0 - total_w, cx_mid - total_w / 2.0))
+        # Pass 1: thick black TV-Variety sticker stroke so adjacent segments join seamlessly
         for txt, _ in segs:
             w_seg = font.getlength(txt)
             draw.text((x_cur, cy), txt, font=font, fill="#000000", anchor="lm",
-                      stroke_width=6, stroke_fill="#000000")
+                      stroke_width=9, stroke_fill="#000000")
             x_cur += w_seg
         # Pass 2: crisp coloured fill on top
-        x_cur = max(44.0, min(884.0 - total_w, cx_mid - total_w / 2.0))
+        x_cur = max(176.0, min(892.0 - total_w, cx_mid - total_w / 2.0))
         for txt, seg_col in segs:
             w_seg = font.getlength(txt)
             draw.text((x_cur, cy), txt, font=font, fill=seg_col, anchor="lm",
@@ -202,7 +202,7 @@ def _text_block(rows: tuple[str, ...], colour: str, accent: bool = False, safe_r
     alpha = ink.getchannel("A")
     shadow_a = ImageChops.offset(alpha, 0, 5).filter(ImageFilter.GaussianBlur(4))
     layer = Image.new("RGBA", (W, block_h), (0, 0, 0, 0))
-    shadow = Image.new("RGBA", (W, block_h), (0, 0, 0, 215))
+    shadow = Image.new("RGBA", (W, block_h), (0, 0, 0, 225))
     layer.paste(shadow, (0, 0), shadow_a)
     layer.alpha_composite(ink)
     return layer
@@ -384,14 +384,14 @@ def _is_yellow_line(text: str, explicit_flag: bool, allow_auto: bool = True) -> 
 
 
 def _expand_short_cues(captions, cap_is_yellow: dict):
-    """Split >23-char non-yellow spoken chunks into 2 crisp <=13-char beats so font size never drops below 60px."""
+    """Split >26-char non-yellow spoken chunks into 2 complete clauses so setups stay readable without fragmentary chopping."""
     from .voice import Caption
     cues = []
     cue_yellow = {}
     for c_i, cap in enumerate(captions):
         is_yel = cap_is_yellow.get(c_i, False)
         clean = _clean_display_text(cap.text).replace("\n", "")
-        if not is_yel and len(clean) > 23 and (cap.end - cap.start) >= 1.1:
+        if not is_yel and len(clean) > 26 and (cap.end - cap.start) >= 1.4:
             sp = _find_natural_split(clean)
             p1, p2 = clean[:sp].strip().rstrip("、"), clean[sp:].strip()
             if len(p1) >= 4 and len(p2) >= 4:
@@ -486,7 +486,8 @@ def _build_yasei_timeline(beats, release, photos, intervals, captions):
         for p_i, ph in enumerate(b_photos):
             ln_idx = ph.line if (getattr(ph, "line", -1) >= 0 and ph.line < len(bt)) else (p_i * len(bt) // len(b_photos))
             st = s_start if p_i == 0 else bt[ln_idx][0]
-            fx, fy = ph.focus if getattr(ph, "focus", None) else (0.5, 0.5)
+            # Head-safe default vertical focus (fy=0.34) prevents tall bird/animal necks & heads from being decapitated at WIN_TOP
+            fx, fy = ph.focus if getattr(ph, "focus", None) else (0.5, 0.34)
             fit_m = getattr(ph, "fit", "cover") or "cover"
             mv = _norm_move(getattr(ph, "move", ""), move_cursor)
             shots.append({
@@ -508,6 +509,39 @@ def _build_yasei_timeline(beats, release, photos, intervals, captions):
     return shots, cues, cap_states
 
 
+def _build_yasei_cover_texts(beats, release, cap_states) -> tuple[str, str]:
+    """Build a complete high-CTR @animal_lovers2310 2-zone cover (Top White contrast hook + Bottom Yellow Kansai punchline)
+    so cover.jpg never shows a truncated half-clause like 「フラミンゴは鮮やかな」."""
+    mh = (getattr(release, "masthead", "") or "").strip()
+    if mh and "\n" in mh:
+        rows = [r.strip() for r in mh.splitlines() if r.strip()]
+        if len(rows) >= 2:
+            return rows[0], rows[1]
+    top_cand = ""
+    if beats and beats[0].lines:
+        l0 = _clean_display_text(beats[0].lines[0]).replace("\n", "")
+        if "、" in l0:
+            p0, _, p1 = l0.partition("、")
+            top_cand = p0.strip() if 10 <= len(p0.strip()) <= 24 else l0[:22]
+        else:
+            top_cand = l0[:22]
+    yel_cand = next((yv for _, yv, _ in (cap_states or ()) if yv), "")
+    if not yel_cand and beats:
+        extra = getattr(release, "extra", None) or {}
+        ly = extra.get("line_yellows") or []
+        for bi, b in enumerate(beats):
+            by = ly[bi] if bi < len(ly) else ()
+            for li, ln in enumerate(b.lines):
+                if li < len(by) and by[li]:
+                    yel_cand = _clean_display_text(ln)
+                    break
+            if yel_cand:
+                break
+    if not top_cand:
+        top_cand = cap_states[0][0] if cap_states else (getattr(release, "title", "") or "")[:22]
+    return top_cand, yel_cand
+
+
 def encode_yasei(beats, release, photos, demo, intervals, captions, wav, out):
     from .clips import close_all as close_clips
     from .render import audio_cmd
@@ -516,11 +550,11 @@ def encode_yasei(beats, release, photos, demo, intervals, captions, wav, out):
     if not shots:
         raise RuntimeError("yasei frame requires at least 1 video clip or photo")
 
-    # Save cover.jpg from Shot 0 with opening top white hook text
+    # Save high-CTR cover.jpg from Shot 0 with complete Top White contrast hook + Bottom Yellow Kansai punchline
     sh0 = shots[0]
     cov_bg = _render_yasei_frame(sh0, min(0.5, max(0.1, sh0["end"] - sh0["start"]) * 0.3),
                                  max(0.2, sh0["end"] - sh0["start"]))
-    c_top, c_yel, _ = cap_states[0] if cap_states else (release.title, "", 0.0)
+    c_top, c_yel = _build_yasei_cover_texts(beats, release, cap_states)
     cover = _paint_yasei_texts(cov_bg, c_top, c_yel, yellow_age=1.0)
     cover.save(out / "cover.jpg", quality=92)
 

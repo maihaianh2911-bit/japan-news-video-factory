@@ -2,6 +2,14 @@
 
 > **Trạng thái**: **ĐẠI TU TỐI GIẢN v4.0 (`27/12/2026`)** — Gỡ bỏ toàn bộ rác chữ Dashboard 5 tầng, thanh tiêu đề ghim đỉnh, hộp viền kính lệch trái và hiệu ứng sóng âm câm; chuyển 100% sang khung tối giản chuẩn **`@holermen` (`5,4M` views / `147K` tim)** & **`@toshi_dense2` (`5,8M` views)**: full màn hình vũ trụ tương phản cao + **đúng 1 cụm chữ Punch lớn (`5–13` chữ) chính giữa `cx = 540` nhảy nhanh theo từng nhịp giọng** + nhạc nền piano rùng rợn nghe rõ ngay từ giây `0.0s`.
 
+## 📌 Kênh TikTok Viral Đối Chiếu (Lưu Để Rà Lại)
+
+| Kênh TikTok mẫu | Link trực tiếp | Kỷ lục View / Tương tác | Điểm cốt lõi học & đối chiếu |
+| --- | --- | --- | --- |
+| **`@holermen`** | https://www.tiktok.com/@holermen | `5,4M` views (`147K` likes — Mặt Trăng) · `4,0M` views | `VOICEVOX:青山龍星` nhịp trầm `1.08–1.12x` (`~7,2 mora/s`), văn `常体`, chữ Đen viền Đỏ phát sáng + Trắng/Vàng chính giữa `cx = 540`, `0%` banner đỉnh khi phát. |
+| **`@toshi_dense2`** | https://www.tiktok.com/@toshi_dense2 | `5,8M` views · `3,2M` views | Dẫn chuyện bí ẩn vũ trụ & giả thuyết khoa học rùng rợn, leo thang độ kỳ dị về cuối bài, nhạc piano u ám rõ nét từ `0.0s`. |
+| **`@basuragnews`** | https://www.tiktok.com/@basuragnews | `6,1M` views (Tham khảo đề tài giả định vật lý) | Chỉ tham khảo ý tưởng giả định hành tinh cực đoan (`もしも〜`), không copy hoạt hình 3D Blender khi dùng tư liệu NASA. |
+
 ---
 
 ## 1. Định Vị Cốt Lõi & Tường Lửa Đề Tài (`0%` Ôm Đồm Hoạt Hình 3D / Tờ Rơi Thiên Tai)

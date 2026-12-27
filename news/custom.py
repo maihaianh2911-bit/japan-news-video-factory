@@ -1083,9 +1083,18 @@ def yasei_problems(data):
         if seal not in YASEI_SEALS:
             problems.append(f'"yasei" v3.0 requires "kicker" in {sorted(YASEI_SEALS)!r} (got {seal!r})')
         pace_cfg = data.get("pace") if isinstance(data.get("pace"), dict) else {}
-        spd = float(pace_cfg.get("speed", 1.22))
-        if not (1.20 <= spd <= 1.28):
-            problems.append(f'"yasei" v3.0 requires brisk pace.speed in 1.20..1.28 (got {spd})')
+        spd = float(pace_cfg.get("speed", 1.16))
+        if not (1.12 <= spd <= 1.28):
+            problems.append(f'"yasei" requires VOICEVOX pace.speed in 1.12..1.28 (recommended 1.15-1.18; got {spd})')
+        v4_yasei = isinstance(data.get("date"), str) and data["date"] >= "2026-12-29" and not data.get("trial")
+        if v4_yasei:
+            lp_y = float(pace_cfg.get("line_pause", 0.20))
+            sp_y = float(pace_cfg.get("scene_pause", 0.34))
+            if spd > 1.21 or lp_y < 0.14 or sp_y < 0.24:
+                problems.append(
+                    f'"yasei" v4.0 comedic timing lock requires natural pace (speed <= 1.21, line_pause >= 0.14, '
+                    f'scene_pause >= 0.24; recommended 1.16 / 0.20 / 0.34, got {spd} / {lp_y} / {sp_y})'
+                )
         spoken_y: list[str] = []
         say_y: list[str] = []
         kansai_yellow_hits = 0
@@ -1103,10 +1112,17 @@ def yasei_problems(data):
                 if len(t_val) > 46:
                     problems.append(f'scene {s_i}, line {l_i}: "yasei" v3.0 requires punchy variety lines <= 46 chars so captions never clip Safe-Zone (got {len(t_val)})')
                 if is_yel:
-                    if len(t_val) > 38:
-                        problems.append(f'scene {s_i}, line {l_i}: "yasei" v3.0 yellow Kansai punchline must be crisp <= 38 chars (got {len(t_val)})')
+                    max_yel_len = 28 if v4_yasei else 38
+                    if len(t_val) > max_yel_len:
+                        problems.append(f'scene {s_i}, line {l_i}: "yasei" yellow Kansai punchline must be crisp <= {max_yel_len} chars (got {len(t_val)})')
                     if any(km in t_val for km in YASEI_KANSAI_MARKERS):
                         kansai_yellow_hits += 1
+                elif v4_yasei:
+                    if t_val.lstrip("「『 ").startswith("ちなみに"):
+                        problems.append(f'scene {s_i}, line {l_i}: "yasei" v4.0 bans textbook "ちなみに…" filler; keep punchy variety transitions')
+                    for museum_tail in ("ためとされています", "証拠といえます", "と考えられています", "といわれています"):
+                        if museum_tail in t_val:
+                            problems.append(f'scene {s_i}, line {l_i}: "yasei" v4.0 bans stiff museum-pamphlet hedging {museum_tail!r}')
                 for pr_y in YASEI_PREACHY_ENDINGS:
                     if pr_y in t_val:
                         problems.append(f'scene {s_i}, line {l_i}: "yasei" v3.0 bans preachy nature-pamphlet cliché {pr_y!r}')
@@ -1126,13 +1142,16 @@ def yasei_problems(data):
         joined_y = " ".join(spoken_y)
         if len(YASEI_SCALE_RE.findall(joined_y)) < 2:
             problems.append('"yasei" v3.0 requires >= 2 concrete physical scale numbers (e.g. 3000m, 10メートル, 2トン, 80km, 300気圧) to set up Kansai contrasts')
-        if len(spoken_y) < 15:
-            problems.append(f'"yasei" v3.0 requires >= 15 brisk spoken lines, got {len(spoken_y)}')
+        min_yc_lines = 14 if spd <= 1.19 else 15
+        if len(spoken_y) < min_yc_lines:
+            problems.append(f'"yasei" requires >= {min_yc_lines} spoken lines, got {len(spoken_y)}')
         tot_c = len("".join(spoken_y))
         tot_m = _count_say_moras("".join(say_y))
-        if tot_c < 490 or tot_m < 620:
+        min_yc = 435 if spd <= 1.19 else 490
+        min_ym = 545 if spd <= 1.19 else 620
+        if tot_c < min_yc or tot_m < min_ym:
             problems.append(
-                f'"yasei" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
+                f'"yasei" 1-minute monetization lock requires >= {min_yc} spoken chars and >= {min_ym} pure-kana "say" moras '
                 f'(got {tot_c} chars, {tot_m} moras)'
             )
         searches_v3 = data.get("searches") or []
@@ -1191,13 +1210,24 @@ def yasei_problems(data):
                             problems.append(f'"yasei" v3.0 bans duplicate byte-identical local files ({cand.name!r} duplicates {seen_hashes[h]!r})')
                         seen_hashes[h] = cand.name
         pick_counts = {}
+        query_idx_counts = {}
         for p in all_picks:
             name = p.get("pick") if isinstance(p, dict) else None
             if isinstance(name, str):
                 pick_counts[name] = pick_counts.get(name, 0) + 1
-        overused = [f"{k} ({n}x)" for k, n in pick_counts.items() if n > 2]
+                pm = PICK.match(name)
+                if pm:
+                    q_num = pm[1]
+                    query_idx_counts[q_num] = query_idx_counts.get(q_num, 0) + 1
+        v4_y_r = isinstance(data.get("date"), str) and data["date"] >= "2026-12-29" and not data.get("trial")
+        max_same_pick = 1 if v4_y_r else 2
+        overused = [f"{k} ({n}x)" for k, n in pick_counts.items() if n > max_same_pick]
         if overused:
-            problems.append(f'"yasei" bans slicing the same source video more than 2 times across a video (avoid repetitive zoo shots): {", ".join(overused)}')
+            problems.append(f'"yasei" bans slicing the same source video more than {max_same_pick} times across a video (avoid repetitive zoo shots): {", ".join(overused)}')
+        if v4_y_r:
+            over_q = [f"search #{k} ({n}x)" for k, n in query_idx_counts.items() if n > 3]
+            if over_q:
+                problems.append(f'"yasei" v4.0 bans pulling > 3 clips from a single search query (diversify angles/actions): {", ".join(over_q)}')
     return problems
 
 

@@ -423,9 +423,11 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
                                      prePhonemeLength=0.07, postPhonemeLength=0.12,
                                      pauseLengthScale=0.80, outputSamplingRate=rate, outputStereo=False)
                     elif is_punch_line:
-                        query.update(speedScale=min(1.36, speed * 1.05), intonationScale=1.18,
-                                     prePhonemeLength=0.06, postPhonemeLength=0.10,
-                                     pauseLengthScale=0.68, outputSamplingRate=rate, outputStereo=False)
+                        # Comedic ma (間): distinct pre-beat + expressive intonation without turning into rushed 1.31x chatter
+                        p_spd = min(1.22, speed * 1.03) if speed <= 1.20 else min(1.34, speed * 1.04)
+                        query.update(speedScale=p_spd, intonationScale=1.18,
+                                     prePhonemeLength=0.16, postPhonemeLength=0.22,
+                                     pauseLengthScale=0.76, outputSamplingRate=rate, outputStereo=False)
                     elif index in beat.quotes:
                         query.update(speedScale=max(1.04, speed * 0.96), intonationScale=1.10,
                                      prePhonemeLength=0.09, postPhonemeLength=0.14,

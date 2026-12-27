@@ -7,6 +7,15 @@
 > - **Phụ đề 1 DÒNG TO BẢN (`7–13` chữ / thẻ, `74–84px` `MPLUSRounded1c-ExtraBold`, viền đen sticker dày `16–18px`, xóa sạch dấu `。、` trên màn hình)** căn đúng tâm **`cx = 540`** (`cy = 1346`, `x < 918`), tự tô **Vàng `#ffe02e`** cho số đo/tỷ lệ và **Đỏ san hô `#ff4d5e`** cho từ cảnh báo.
 > - **Giọng văn & Âm thanh**: Văn nói khẳng định thẳng (`常体` / trực diện, cấm đuôi rào đón báo y tế `〜とされています / 〜といえます`) + `VOICEVOX:青山龍星` **`1.15x`** (`line_pause: 0.22s`, `scene_pause: 0.38s`) + BGM khám phá sinh học (`chiri-pulse-discovery.mp3`) rõ nét ở **`-15 dB`**.
 
+## 📌 Kênh TikTok Viral Đối Chiếu (Lưu Để Rà Lại)
+
+| Kênh TikTok mẫu | Link trực tiếp | Kỷ lục View / Share | Điểm cốt lõi học & đối chiếu |
+| --- | --- | --- | --- |
+| **`@buzzskeleton`** (`ガイコツ野郎`) | https://www.tiktok.com/@buzzskeleton | `4,2M` · `3,9M` · `2,9M` views (**`36,3K` shares**) | `100%` cơ thể kính 3D phát sáng Cyan–Cam nền tối; biển Hook 2 tầng (Hộp Đỏ chữ Đen + Dải Đen chữ Vàng ẩn `〇〇`) chỉ hiện `~3,5s` đầu; phụ đề sticker `1` dòng to bản không dấu `。、`. |
+| **`@stream1886`** (`stream`) | https://www.tiktok.com/@stream1886 | `7,7M` views (`166K` likes / **`27,6K` shares**) · `4,3M` views | Công thức đề tài Giấc ngủ × Tỷ lệ Nam/Nữ đối lập (`墜落睡眠`), lật ngộ nhận ngay câu 1 (`実は、…`) kích thích gửi cho người yêu / vợ chồng. |
+| **`@zatsugaku_brain`** (`脳が震える雑学`) | https://www.tiktok.com/@zatsugaku_brain | `2,4M` views (`1.902` comments) · `2,0M` views | Đề tài tự chẩn đoán giác quan & não bộ kích thích bình luận trải nghiệm cá nhân. |
+| **`@skeleton.teacher.543`** (`骸骨先生`) | https://www.tiktok.com/@skeleton.teacher.543 | Hits top tìm kiếm `睡眠 雑学 脳` (`4,6K+` likes) | Thí nghiệm thiếu ngủ / miễn dịch não 3D, phụ đề `1` dòng nhấn từ khóa Vàng. |
+
 ---
 
 ## 1. Nhận Diện Kênh & Thông Số Phát Sóng (`>= 1 Phút` Creator Rewards)

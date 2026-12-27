@@ -1,7 +1,20 @@
-# KÊNH 4 — Động Vật Hoang Dã & Quái Vật Biển Sâu Cà Khịa Kansai (`style: "yasei"` v3.0)
+# KÊNH 4 — Động Vật Hoang Dã & Quái Vật Biển Sâu Cà Khịa Kansai (`style: "yasei"` v4.0)
 
 > [!IMPORTANT]
-> **ĐÃ ĐẠI TU & KHÓA CỨNG (`26/12/2026` — `yasei` v3.0)**: Nâng cấp toàn diện theo công thức triệu view của `@animal_lovers2310` (`8.3M`, `8.2M`, `4.5M`, `4.2M`, `4.0M` — Video thật chính giữa + Trắng trên / Vàng Kansai dưới), `@animal.okiri` (`6.8M`, `6.0M`, `5.8M`, `5.1M` — `VOICEVOX:青山龍星`) và `@gok.animal` (`2.3M`, `1.8M` — Quái vật biển sâu). Khóa cứng **100% TikTok Safe-Zone (`cx = 486`, `x <= 890 < 920`, `y = 184..1464 < 1480`)**, khóa thời lượng kiếm tiền **`>= 490` chữ & `>= 620` mora (`68–76s` @ `1.24–1.26x`)**, và chặn vĩnh viễn lối lách luật ghép ảnh tĩnh `.jpg` thành `.mp4` (bắt buộc **`>= 8` clip `video:` động vật/biển sâu chuyển động thật**).
+> **ĐẠI TU v4.0 (`27/12/2026` — Chuẩn Căn Tâm `cx = 540`, Nhịp Hài Có Khoảng Nghỉ `間` & `Presence Mix` BGM)**: Sửa triệt để 5 lỗi mất view của bản cũ (`#402`):
+> 1. **Đưa toàn bộ chữ Trắng trên & Vàng Kansai dưới về đúng tâm `cx = 540.0`** (`YASEI_MAX_W = 700`, `x < 916` vẫn né sạch nút Like/Share bên phải, chấm dứt lỗi lệch trái `cx = 486`), tăng viền đen sticker lên `9px` và xóa sạch dấu `。、` thừa cuối dòng.
+> 2. **Sửa lỗi cắt mất đầu con vật & ảnh bìa cụt chữ:** Khóa trọng tâm crop an toàn vùng đầu (`fy = 0.34`) và dựng `cover.jpg` đủ **2 tầng (Câu dẫn nghịch lý Trắng trên + Câu chốt Vàng Kansai dưới)**.
+> 3. **Nhịp đọc hài có khoảng nghỉ đắt giá (`間` — *ma*):** Hạ tốc độ bắn liên thanh `1.25x / 0.04s` xuống nhịp tự nhiên **`speed: 1.16, line_pause: 0.20, scene_pause: 0.34`** + thêm nhịp lấy hơi `0.16s` trước câu Vàng Kansai và `0.22s` sau câu đốp trong `news/voice.py`.
+> 4. **Nhạc nền `Presence Mix` rõ nét (`-29.8 LUFS`):** Đưa `style.yasei` vào bộ trộn `Presence Mix` để nhạc hài `fluffing-a-duck.mp3` và nhạc biển sâu `kagaku-scifi-tension.mp3` nghe rõ ngay từ `0.0s`.
+> 5. **Chống cắt lặp 1 bãi nước & siết câu Vàng Kansai ngắn đanh `<= 28` chữ:** Cấm trùng `pick` (`max 1 lần/pick`), cấm rút quá `3` cảnh từ cùng `1` câu tìm kiếm, cấm đệm `ちなみに…` và đuôi văn sách giáo khoa bảo tàng (`〜ためとされています`).
+
+## 📌 Kênh TikTok Viral Đối Chiếu (Lưu Để Rà Lại)
+
+| Kênh TikTok mẫu | Link trực tiếp | Kỷ lục View / Tương tác | Điểm cốt lõi học & đối chiếu |
+| --- | --- | --- | --- |
+| **`@animal_lovers2310`** (`動物ふしぎ発見`) | https://www.tiktok.com/@animal_lovers2310 | `8,3M` · `8,2M` · `4,5M` · `4,2M` · `4,0M` views (`68,4K` followers / `6,7M` likes) | Nền đen `#000000` + cửa sổ video động vật thật chính giữa + **Setup Trắng căn tâm phía trên / Đốp chát Vàng Kansai căn tâm phía dưới** (`〜くせに` → `〜やん！/〜やろ！`). |
+| **`@animal.okiri`** | https://www.tiktok.com/@animal.okiri | `6,8M` · `6,0M` · `5,8M` · `5,1M` views | `VOICEVOX:青山龍星` thuyết minh vũ khí sinh học & sinh vật biển khổng lồ với con số kích thước/lực cắn cực đoan. |
+| **`@gok.animal`** | https://www.tiktok.com/@gok.animal | `2,3M` · `1,8M` views | Tư liệu ROV quái vật biển sâu `300〜4000m` tương phản kích thước khổng lồ vs đặc điểm sinh học kỳ quặc. |
 
 ---
 
@@ -11,8 +24,8 @@
 | --- | --- | --- |
 | **Tên kênh đề xuất** | **深海と野生のウラ図鑑【1分ツッコミ】** | Đánh trúng 2 ngách cắn view khủng nhất: `深海モンスター` + `おもしろ動物ツッコミ`. |
 | **Con dấu (`kicker`)** | `深海モンスター図鑑` · `野生と深海の謎` · `生き物の衝撃科学` | Khóa bắt buộc trong `tools/video_issue.py` & `news/custom.py` từ `2026-12-28`. |
-| **Giọng đọc & Nhịp cà khịa** | `VOICEVOX:青山龍星` · `speed: 1.24–1.26` (`line_pause: 0.04`, `scene_pause: 0.08`, `"voice": 2.4`) + **tự động tăng `speedScale ×1.05` & `intonationScale = 1.18`** ở mọi câu `"yellow": true` (`news/voice.py`) | Tạo độ tương phản gây cười đặc trưng: giọng nam trầm nghiêm túc nhưng đến câu vàng Kansai lại vút nhịp đốp chát! |
-| **Nhạc nền (BGM)** | Bài thú hài hước: `fluffing-a-duck.mp3` (`volume: 0.18–0.22`) · Bài quái vật biển sâu: `kagaku-scifi-tension.mp3` (`0.22`) | Cấm cứng nhạc cổ điển/sáo trúc chậm (`satie-`, `bach-prelude`, `owner-flute`). |
+| **Giọng đọc & Nhịp cà khịa** | `VOICEVOX:青山龍星` · `speed: 1.15–1.18` (`line_pause: 0.20`, `scene_pause: 0.34`, `"voice": 2.4`) + **nhịp khựng lấy hơi `0.16s` trước câu `"yellow": true` & `0.22s` sau câu đốp (`intonationScale = 1.18`)** | Đủ khoảng nghỉ hài (`間`) để câu cà khịa Kansai bật tiếng cười mà không bị bắn liên thanh nghẹt thở! |
+| **Nhạc nền (BGM)** | Bài thú hài hước: `fluffing-a-duck.mp3` (`volume: 0.22–0.26`) · Bài quái vật biển sâu: `kagaku-scifi-tension.mp3` (`0.26`) | Bàn trộn `Presence Mix` (`-29.8 LUFS`) giữ nhạc rõ nét từ `0.0s`; cấm nhạc cổ điển/sáo trúc chậm. |
 | **Hashtags chuẩn** | `#動物雑学 #深海生物 #生き物 #雑学 #面白い` | Cấm `#shorts` và cấm hashtag con dấu rác. |
 
 > [!CAUTION]

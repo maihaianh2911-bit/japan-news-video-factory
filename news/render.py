@@ -911,7 +911,7 @@ def caption_chunks(line):
     line = re.sub(r"([0-9０-９])パーセント", r"\g<1>％", line)
     if style.jintai:
         return _jintai_v4_single_line_chunks(line)
-    if style.kagaku:
+    if style.kagaku or style.yasei:
         return _kagaku_v4_punch_chunks(line)
     if style.koshitsu:
         from .koshitsu import split_koshitsu_sub_chunks
@@ -6784,38 +6784,33 @@ def hit_graph(hits):
 
 
 def music_args(music, duration, hits=()):
-    """Cinema v3.0 Broadcast Audio Mixer: lays music under voice with automatic `sidechaincompress` ducking
-    (music gently dips ~3.5dB while voice speaks and swells softly in pauses; 0% synthetic bass thud SFX)."""
-    if style.kagaku or style.jintai:
-        # kagaku & jintai v4.0 Presence Mix: fixes the -42dB double-VOICE attenuation bug so atmospheric/discovery BGM sits
-        # ~14–15 dB under VOICEVOX (-18 LUFS) on smartphone speakers right from 0.0s, swelling naturally in scene pauses.
-        base_lufs = -28.8 if style.kagaku else -30.0
-        vol_ratio = max(0.35, min(1.8, float(music.volume or 0.32) / 0.30))
-        level = base_lufs + 8.0 * math.log10(vol_ratio)
-        fade_out = max(0.0, duration - 2.4)
-        start_sec = float(getattr(music, "start", 0) or 0.0)
-        if start_sec <= 0.0 and "kagaku-scifi-tension" in str(getattr(music, "path", "")):
-            start_sec = 7.8   # jump straight into the haunting dark piano motif at 0.0s instead of 8s of sub-bass
-        graph = (
-            "[1:a]aformat=sample_rates=44100:channel_layouts=mono,asplit=2[voice][sc];"
-            f"[2:a]aformat=channel_layouts=mono,highpass=f=60,equalizer=f=880:t=q:w=1.15:g=2.4,"
-            f"loudnorm=I={level:.1f}:TP=-6:LRA=11,aresample=44100,"
-            f"afade=t=in:st=0:d=0.25,afade=t=out:st={fade_out:.2f}:d=2.4,atrim=0:{duration:.2f}[bgm_raw];"
-            "[bgm_raw][sc]sidechaincompress=threshold=0.045:ratio=1.75:attack=45:release=460:makeup=1[music];"
-            f"[voice][music]amix=inputs=2:duration=first:normalize=0,{loudness()},aresample=44100[mix]"
-        )
-        skip = ["-ss", f"{start_sec:.2f}"] if start_sec > 0 else []
-        return [*skip, "-stream_loop", "-1", "-i", music.path], ["-filter_complex", graph, "-map", "0:v", "-map", "[mix]"]
-    level = MUSIC_LUFS + 2.2 + 20 * math.log10(max(0.2, music.volume)) - 20 * math.log10(max(1.0, VOICE))
-    fade_out = max(0.0, duration - 2.8)
+    """Cinema v4.0 Presence Broadcast Audio Mixer: fixes the -42dB double-VOICE attenuation bug across all channels so
+    channel-tailored BGM sits ~14–16 dB under VOICEVOX (-18 LUFS) on smartphone speakers from 0.0s, swelling in pauses."""
+    if style.kagaku:
+        base_lufs = -28.8
+    elif style.yasei or style.okane or style.ura:
+        base_lufs = -29.8
+    elif style.jintai or style.chiri or style.tabi or style.shoku:
+        base_lufs = -30.0
+    else:
+        base_lufs = -30.6
+    ref_vol = 0.20 if style.yasei else 0.28
+    vol_ratio = max(0.35, min(1.85, float(music.volume or ref_vol) / ref_vol))
+    level = base_lufs + 7.5 * math.log10(vol_ratio)
+    fade_out = max(0.0, duration - 2.4)
+    start_sec = float(getattr(music, "start", 0) or 0.0)
+    if start_sec <= 0.0 and "kagaku-scifi-tension" in str(getattr(music, "path", "")):
+        start_sec = 7.8   # jump straight into the haunting dark piano motif at 0.0s instead of 8s of sub-bass
+    voice_in = hit_graph(hits)
     graph = (
-        "[1:a]aformat=sample_rates=44100:channel_layouts=mono,asplit=2[voice][sc];"
-        f"[2:a]aformat=channel_layouts=mono,loudnorm=I={level:.1f}:TP=-9:LRA=11,aresample=44100,"
-        f"afade=t=in:st=0:d=1.6,afade=t=out:st={fade_out:.2f}:d=2.8,atrim=0:{duration:.2f}[bgm_raw];"
-        "[bgm_raw][sc]sidechaincompress=threshold=0.025:ratio=3.2:attack=35:release=380:makeup=1[music];"
-        f"[voice][music]amix=inputs=2:duration=first:normalize=0,{loudness()},aresample=44100[mix]"
+        f"{voice_in}[voice]asplit=2[v_main][sc];"
+        f"[2:a]aformat=channel_layouts=mono,highpass=f=60,equalizer=f=880:t=q:w=1.15:g=2.2,"
+        f"loudnorm=I={level:.1f}:TP=-6:LRA=11,aresample=44100,"
+        f"afade=t=in:st=0:d=0.30,afade=t=out:st={fade_out:.2f}:d=2.4,atrim=0:{duration:.2f}[bgm_raw];"
+        "[bgm_raw][sc]sidechaincompress=threshold=0.045:ratio=1.80:attack=45:release=460:makeup=1[music];"
+        f"[v_main][music]amix=inputs=2:duration=first:normalize=0,{loudness()},aresample=44100[mix]"
     )
-    skip = ["-ss", f"{music.start:.2f}"] if getattr(music, "start", 0) else []
+    skip = ["-ss", f"{start_sec:.2f}"] if start_sec > 0 else []
     return [*skip, "-stream_loop", "-1", "-i", music.path], ["-filter_complex", graph, "-map", "0:v", "-map", "[mix]"]
 
 
