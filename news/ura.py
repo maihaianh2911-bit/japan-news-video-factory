@@ -35,8 +35,8 @@ except ImportError:  # pragma: no cover - fallback when opencv-python-headless i
     _cv2 = None
 
 W, H, FPS = 1080, 1920, 30
-HOOK_CX = 494          # Centered left of TikTok right-rail action buttons (`x = 930..1070` stays 100% clear)
-SUB_CY = 1365          # Lower-third subtitle center (`y ~ 1270..1464`, strictly above TikTok `y = 1480` caption line)
+HOOK_CX = 540          # True dead-center symmetry (`x = 170..910 < 920` keeps TikTok right-rail action buttons 100% clear)
+SUB_CY = 1368          # Lower-third subtitle center (`y ~ 1280..1464`, strictly above TikTok `y = 1480` caption line)
 GOTHIC_BLACK_PATH = Path(__file__).resolve().parent.parent / "fonts" / "MPLUS1p-Black.ttf"
 MINCHO_BOLD_PATH = Path(__file__).resolve().parent.parent / "fonts" / "ShipporiMinchoB1-ExtraBold.ttf"
 
@@ -241,22 +241,22 @@ def _auto_mode_for_line(text: str, global_idx: int, total_lines: int) -> str:
 
 
 def _wrap_ura_rows(text: str) -> tuple[str, ...]:
-    """Wrap spoken sentence into 1–3 balanced word- & kinsoku-safe Japanese rows (~11–14 chars per row)."""
+    """Wrap spoken clause into 1–2 balanced word- & kinsoku-safe Japanese rows (~10–13 chars per row, trailing 。/、 stripped)."""
     from .jp_wrap import split_balanced_rows
-    flat = "".join(r.strip() for r in (text or "").strip().splitlines() if r.strip())
+    flat = "".join(r.strip() for r in (text or "").strip().splitlines() if r.strip()).rstrip("。、，")
     if not flat:
         return ()
     if len(flat) <= 13:
         return (flat,)
-    max_r = 2 if len(flat) <= 27 else 3
+    max_r = 2 if len(flat) <= 26 else 3
     rows = split_balanced_rows(
         flat,
         max_rows=max_r,
         max_chars_one=13,
-        target_max_chars=14,
-        strip_comma_at_break=False,
+        target_max_chars=13,
+        strip_comma_at_break=True,
     )
-    return tuple(r for r in rows if r) or (flat,)
+    return tuple(r.rstrip("。、，") for r in rows if r.rstrip("。、，")) or (flat,)
 
 
 def _wrap_hook_rows(text: str, max_rows: int, max_chars: int) -> tuple[str, ...]:
@@ -321,10 +321,10 @@ def _fit_line_sprite(text: str, start_size: int, min_size: int, max_w: int, fill
 
 @lru_cache(maxsize=16)
 def _cached_hook_poster_rgba(lead_rows: tuple[str, ...], box_rows: tuple[str, ...], tag_text: str) -> tuple[Image.Image, int, int]:
-    """Build the crisp 2-Tier Yellow Lead + Deep Crimson Rounded Box Hook Poster as an RGBA canvas."""
-    lead_sprites = [_fit_line_sprite(r, 48, 34, 816, "#FFD83B", 7.0) for r in lead_rows]
-    box_sprites = [_fit_line_sprite(r, 64, 42, 764, "#FFFFFF", 7.8) for r in box_rows]
-    tag_sprite = _fit_line_sprite(tag_text, 43, 32, 740, "#FFD83B", 6.2) if tag_text else None
+    """Build the crisp 2-Tier Yellow Lead + Deep Crimson Rounded Box Hook Poster centered at cx=540 (x <= 912 < 920)."""
+    lead_sprites = [_fit_line_sprite(r.rstrip("、，。"), 52, 36, 736, "#FFD83B", 8.0) for r in lead_rows]
+    box_sprites = [_fit_line_sprite(r.rstrip("、，。"), 64, 42, 696, "#FFFFFF", 8.2) for r in box_rows]
+    tag_sprite = _fit_line_sprite(tag_text, 43, 32, 680, "#FFD83B", 6.5) if tag_text else None
 
     lead_gap = 6
     lead_h = sum(int(s.height * 0.76) for s in lead_sprites) + max(0, len(lead_sprites) - 1) * lead_gap
@@ -332,8 +332,8 @@ def _cached_hook_poster_rgba(lead_rows: tuple[str, ...], box_rows: tuple[str, ..
     tag_h = int(tag_sprite.height * 0.78) + 8 if tag_sprite is not None else 0
     box_pad_y = 26
     box_h = max(176, inner_rows_h + tag_h + box_pad_y * 2)
-    max_inner_w = max([s.width for s in box_sprites] + ([tag_sprite.width] if tag_sprite else [520]))
-    box_w = int(clamp(max_inner_w + 68, 640, 824))  # centered at HOOK_CX=494 -> x in [82..906] (< 925 safe-zone!)
+    max_inner_w = max([s.width for s in box_sprites] + ([tag_sprite.width] if tag_sprite else [500]))
+    box_w = int(clamp(max_inner_w + 56, 580, 740))  # centered at HOOK_CX=540 -> x in [170..910] (< 920 safe-zone!)
 
     total_h = lead_h + 16 + box_h + 32
     canvas = Image.new("RGBA", (W, total_h), (0, 0, 0, 0))
@@ -411,10 +411,10 @@ def _extract_top_banner(beats, release, lead_rows: tuple[str, ...], box_rows: tu
 
 @lru_cache(maxsize=16)
 def _cached_ura_top_banner(top_lead: str, top_box: str) -> Image.Image:
-    """Pre-render @burugori_official-style 2-Tier Red-over-Obsidian Top Topic Banner inside y = 188..312, x = 86..902 (< 915)."""
-    sp_top = _fit_line_sprite(top_lead, 31, 22, 744, "#FFFFFF", 5.2)
-    sp_bot = _fit_line_sprite(top_box, 38, 25, 768, "#FFD83B", 6.2)
-    ban_w = int(clamp(max(sp_top.width, sp_bot.width) + 44, 520, 816))  # HOOK_CX=494 -> x in [86..902] < 915!
+    """Pre-render @burugori_official-style 2-Tier Red-over-Obsidian Top Topic Banner centered at cx=540 (y = 190..316, x < 916)."""
+    sp_top = _fit_line_sprite(top_lead.rstrip("、，。"), 32, 22, 696, "#FFFFFF", 5.5)
+    sp_bot = _fit_line_sprite(top_box.rstrip("、，。"), 39, 25, 704, "#FFD83B", 6.5)
+    ban_w = int(clamp(max(sp_top.width, sp_bot.width) + 38, 500, 740))  # HOOK_CX=540 -> x in [170..910] < 916!
     top_h, bot_h = 50, 68
     ban_h = top_h + bot_h
     bx = int(round(HOOK_CX - ban_w * 0.5))
@@ -592,13 +592,15 @@ def _render_panel_motion(source, fx: float, fy: float, move: str, u: float,
 
 @lru_cache(maxsize=96)
 def _cached_ura_subtitle_card(rows: tuple[str, ...], mode: str) -> Image.Image:
-    """Pre-render lower-third Heavy Gothic (`MPLUS1p-Black`) phrase card inside TikTok Safe-Zone (`x < 918, y < 1470`)."""
+    """Pre-render centered (cx=540) Heavy Gothic (`MPLUS1p-Black`) 1-2 row phrase card (`x < 916, y < 1470`):
+    - Floating clean bold Gothic with thick black stroke on normal/red/bw_red lines (no muddy chest-covering box!)
+    - Crisp gold/crimson callout frame reserved strictly for `gold_box` / `red_box` money-math highlights."""
     is_gold = mode in ("gold_box", "gold")
     is_red_box = mode == "red_box"
     is_red = mode in ("red", "bw_red")
 
     max_chars = max((len(r) for r in rows), default=1)
-    base_sz = 56 if max_chars <= 12 else (53 if max_chars <= 14 else 49)
+    base_sz = 64 if (len(rows) == 1 and max_chars <= 11) else (60 if max_chars <= 12 else (56 if max_chars <= 14 else 52))
 
     sprites: list[Image.Image] = []
     for idx, r in enumerate(rows):
@@ -610,14 +612,14 @@ def _cached_ura_subtitle_card(rows: tuple[str, ...], mode: str) -> Image.Image:
             col = "#FFD83B" if MONEY_NUM_RE.search(r) else "#FFFFFF"
         else:
             col = "#FFD83B" if MONEY_NUM_RE.search(r) else "#FFFFFF"
-        sprites.append(_fit_line_sprite(r, base_sz, 38, 796, col, 7.2))
+        sprites.append(_fit_line_sprite(r, base_sz, 38, 712, col, 9.2))
 
-    row_step = [int(s.height * 0.76) for s in sprites]
+    row_step = [int(s.height * 0.77) for s in sprites]
     text_h = sum(row_step)
     pad_y = 16
-    pill_h = max(92, text_h + pad_y * 2)
+    pill_h = max(88, text_h + pad_y * 2)
     max_sw = max((s.width for s in sprites), default=320)
-    pill_w = int(clamp(max_sw + 44, 340, 836))  # HOOK_CX=494 -> x in [76..912] (< 925 right button rail!)
+    pill_w = int(clamp(max_sw + 36, 340, 744))  # HOOK_CX=540 -> x in [168..912] (< 920 right button rail!)
 
     band_h = pill_h + 24
     card = Image.new("RGBA", (W, band_h), (0, 0, 0, 0))
@@ -628,24 +630,18 @@ def _cached_ura_subtitle_card(rows: tuple[str, ...], mode: str) -> Image.Image:
     if is_gold:
         db.rounded_rectangle(
             (px, py, px + pill_w, py + pill_h),
-            radius=22,
-            fill=(9, 11, 19, 212),
-            outline=(255, 212, 68, 196),
+            radius=18,
+            fill=(8, 10, 18, 224),
+            outline=(255, 212, 68, 208),
             width=3,
         )
     elif is_red_box:
         db.rounded_rectangle(
             (px, py, px + pill_w, py + pill_h),
-            radius=22,
-            fill=(56, 6, 15, 224),
-            outline=(236, 72, 88, 204),
+            radius=18,
+            fill=(56, 6, 15, 228),
+            outline=(236, 72, 88, 212),
             width=3,
-        )
-    else:
-        db.rounded_rectangle(
-            (px, py, px + pill_w, py + pill_h),
-            radius=22,
-            fill=(8, 10, 18, 178),
         )
 
     cy = max(0, py + pad_y - 6)

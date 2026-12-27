@@ -1,7 +1,17 @@
-# KÊNH 5 — Bóc Trần Cơ Chế Đồng Tiền & Luật Ngầm Giới Giàu (`クロメン｜裏マネー学` · `style: "ura"` v2.5)
+# KÊNH 5 — Bóc Trần Cơ Chế Đồng Tiền & Luật Ngầm Giới Giàu (`クロメン｜裏マネー学` · `style: "ura"` v4.0)
 
 > [!IMPORTANT]
-> **ĐÃ ĐẠI TU & KHÓA CỨNG (`26/12/2026` — `Dark Money Cinema v2.5`)**: Kết hợp trọn vẹn kiến trúc Host IP Mặt Nạ Đen `KUROMEN` (`@akamen_money`) với vũ khí giữ chân mạnh nhất của `@burugori_official` (`551K`, `544.7K`, `451.6K`, `398.7K` view — **`1500万円のGクラス` · `謎のたこ焼き屋` · `廃タイヤ` · `コインパーキング`**): **Biển Chủ Đề 2 Tầng Đỏ–Đen Ghim Cố Định Đỉnh Màn Hình (`_paint_ura_top_banner`, `y = 187..332, x < 915`)** xuyên suốt toàn bộ cảnh thân bài + khóa cứng thời lượng kiếm tiền **`>= 490` chữ & `>= 620` mora (`68–76s` @ `1.20–1.24x`)** + bắt buộc cú lật Đen-Trắng `"bw_red"` giữa bài + `100%` TikTok Safe-Zone.
+> **ĐẠI TU v4.0 (`27/12/2026` — `Dark Money Cinema v4.0` Căn Tâm `cx = 540`, Bỏ Hộp Xám Đục, Nhịp Giọng Lạnh `1.14x` & `Presence Mix`)**:
+> 1. **Căn chuẩn trục giữa `HOOK_CX = 540`** cho cả Poster Hook `0.00s`, Biển Đỉnh 2 Tầng Đỏ–Đen và Phụ đề (`x = 168..912 < 920` vẫn né sạch nút TikTok bên phải, chấm dứt lỗi lệch trái `cx = 494`).
+> 2. **Gỡ bỏ hộp nền xám đục 3 dòng che ngực nhân vật:** Chuyển toàn bộ câu thoại thường sang thẻ **1–2 dòng nổi tự do `MPLUS1p-Black` (`56–64px`, viền đen dày `9.2px`, xóa sạch `。、` thừa)**; chỉ đóng khung viền Vàng/Đỏ cho câu chốt số liệu tiền bạc (`"gold_box"` / `"red_box"`).
+> 3. **Nhịp giọng `KUROMEN` trầm lạnh đĩnh đạc + Nhạc nền `Presence Mix`:** Hạ tốc độ gấp `1.24x / 0.04s` xuống **`speed: 1.14, line_pause: 0.22, scene_pause: 0.38`**, khóa **100% văn `常体` (`0` câu `〜です/〜ます`)**, và bật BGM `kagaku-scifi-tension.mp3` ở **`-29.8 LUFS`** nhảy thẳng vào đoạn piano tối từ `7.8s`.
+
+## 📌 Kênh TikTok Viral Đối Chiếu (Lưu Để Rà Lại)
+
+| Kênh TikTok mẫu | Link trực tiếp | Kỷ lục View / Tương tác | Điểm cốt lõi học & đối chiếu |
+| --- | --- | --- | --- |
+| **`@burugori_official`** | https://www.tiktok.com/@burugori_official | `551K` (`1500万円のGクラス`) · `544,7K` (`謎のたこ焼き屋`) · `451,6K` (`廃タイヤ`) · `398,7K` (`コインパーキング`) | Biển chủ đề 2 tầng Đỏ–Đen trên đỉnh + **phép tính tiền Yên / `%` cụ thể qua nhân vật thật** (bài không có phép tính tiền rớt xuống `46K` views). |
+| **`@akamen_money`** | https://www.tiktok.com/@akamen_money | Hệ quy chiếu gốc dòng `裏マネー学` Nhật Bản | Host IP đeo mặt nạ bí ẩn dẫn chuyện ngôi thứ nhất / mệnh đề lạnh `常体` (`見える表面ではなく、裏の資金の流れを見ろ`), hạt sáng vàng kim & cú lật `bw_red`. |
 
 ---
 
@@ -36,8 +46,8 @@
    - **Đỉnh màn hình (`y = 187..332`, `x = 86..902 < 915`):** **Biển Chủ Đề 2 Tầng Đỏ–Đen Ghim Cố Định (`_paint_ura_top_banner`)** theo đúng chuẩn `@burugori_official` (`551K` view) — dải đỏ trên (`top_lead` chữ Trắng, *VD: `なぜ金持ちの社長は`*) + hộp đen viền đỏ dưới (`top_box` chữ Vàng `#FFD83B`, *VD: `1500万円のGクラスに乗るのか？`*). Nếu không khai báo riêng `top_lead`/`top_box`, engine tự trích gọn từ `hook_lead`/`hook_box`.
    - **1/3 dưới (`cx = 494, cy = 1365`, `x < 915, y < 1468`):** Phụ đề `MPLUS1p-Black` (`52–58px`) viền đen dày trên thẻ kính mờ (`"normal"`, `"gold_box"`, `"red_box"`, `"red"`, và bắt buộc có tối thiểu 1 cú lật Đen-Trắng `"bw_red"` ở giữa bài).
 3. **Âm thanh & Thời lượng khóa cứng:**
-   - `VOICEVOX:青山龍星` · `speed: 1.20–1.24` (`line_pause: 0.05`, `scene_pause: 0.12`, `"voice": 2.4` `-9.3 dB`) + BGM căng thẳng `kagaku-scifi-tension.mp3` (`volume: 0.22–0.26`).
-   - Tổng lời đọc **`>= 490` chữ & `>= 620` mora** (`68–76 giây`), mỗi câu gọn đanh **`<= 46 chữ`**.
+   - `VOICEVOX:青山龍星` · `speed: 1.13–1.16` (`line_pause: 0.22`, `scene_pause: 0.38`, `"voice": 2.4` `-9.3 dB`) + BGM căng thẳng `kagaku-scifi-tension.mp3` (`volume: 0.28`, bộ trộn `Presence Mix` `-29.8 LUFS` vào thẳng piano tối ở `7.8s`).
+   - Tổng lời đọc **`>= 440` chữ & `>= 550` mora** (`66–75 giây`), `100%` văn `常体`, mỗi câu gọn đanh **`<= 46 chữ`**.
    - **Caption chuẩn (`captions.problems`):** Dòng 1 tiêu đề `【…】...` + **`2–3` câu ngắn** tóm tắt nghịch lý & đặt câu hỏi bình luận (`0%` link bio/LINE/khóa học) + `#お金の勉強 #お金の心理学 #お金持ち #ビジネス #雑学`.
 
 ---

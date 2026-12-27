@@ -1273,9 +1273,18 @@ def ura_problems(data, extra_caption=""):
         if str(data.get("kicker") or "").strip() != "裏マネー学":
             problems.append(f'Channel 5 v2.0+ requires "kicker": "裏マネー学" (got {data.get("kicker")!r})')
         pace_cfg = data.get("pace") if isinstance(data.get("pace"), dict) else {}
-        spd = float(pace_cfg.get("speed", 1.20))
-        if not (1.18 <= spd <= 1.28):
-            problems.append(f'Channel 5 v2.0+ requires brisk pace.speed in 1.18..1.28 (got {spd})')
+        spd = float(pace_cfg.get("speed", 1.14))
+        if not (1.10 <= spd <= 1.28):
+            problems.append(f'Channel 5 requires VOICEVOX pace.speed in 1.10..1.28 (recommended 1.13-1.16; got {spd})')
+        v4_ura = isinstance(data.get("date"), str) and data["date"] >= "2026-12-29" and not data.get("trial")
+        if v4_ura:
+            lp_u = float(pace_cfg.get("line_pause", 0.22))
+            sp_u = float(pace_cfg.get("scene_pause", 0.38))
+            if spd > 1.19 or lp_u < 0.16 or sp_u < 0.28:
+                problems.append(
+                    f'Channel 5 v4.0 (KUROMEN cold insider cadence) requires calm authoritative pace '
+                    f'(speed <= 1.19, line_pause >= 0.16, scene_pause >= 0.28; recommended 1.14 / 0.22 / 0.38, got {spd} / {lp_u} / {sp_u})'
+                )
         u0 = scenes[0].get("ura") if isinstance(scenes[0].get("ura"), dict) else {}
         lead0 = (u0.get("hook_lead") or "").strip()
         box0 = (u0.get("hook_box") or "").strip()
@@ -1309,13 +1318,18 @@ def ura_problems(data, extra_caption=""):
                 for preach in URA_PREACHY_ENDINGS:
                     if preach in txt:
                         problems.append(f'scene {sc_num}, line {ln_num}: Channel 5 v2.0 bans preachy household-budget moralizing ({preach!r}); close with a cold KUROMEN wealth-rule insight')
+                if v4_ura and txt.lstrip("「『 ").startswith("ちなみに"):
+                    problems.append(f'scene {sc_num}, line {ln_num}: Channel 5 v4.0 bans trivia-style "ちなみに…" filler')
         tot_uc = len("".join(ura_spoken))
         tot_um = _count_say_moras("".join(ura_says))
-        if len(ura_spoken) < 15:
-            problems.append(f'Channel 5 v2.5 requires >= 15 brisk story lines across the money mechanism, got {len(ura_spoken)}')
-        if tot_uc < 490 or tot_um < 620:
+        min_u_lines = 14 if spd <= 1.18 else 15
+        if len(ura_spoken) < min_u_lines:
+            problems.append(f'Channel 5 requires >= {min_u_lines} brisk story lines across the money mechanism, got {len(ura_spoken)}')
+        min_uc = 440 if spd <= 1.18 else 490
+        min_um = 550 if spd <= 1.18 else 620
+        if tot_uc < min_uc or tot_um < min_um:
             problems.append(
-                f'Channel 5 v2.0+ 1-minute monetization lock requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
+                f'Channel 5 1-minute monetization lock requires >= {min_uc} spoken chars and >= {min_um} pure-kana "say" moras '
                 f'(got {tot_uc} chars, {tot_um} moras)'
             )
         ura_blob = " ".join(ura_spoken)
@@ -1330,10 +1344,11 @@ def ura_problems(data, extra_caption=""):
             1 for t in ura_spoken
             if re.sub(r"[。！？!?」』）)\s]+$", "", t).endswith(("ます", "ました", "です", "でした", "ません"))
         )
-        if ura_spoken and ura_polite / len(ura_spoken) > 0.40:
+        max_polite_ratio = 0.0 if v4_ura else 0.40
+        if ura_spoken and ura_polite / len(ura_spoken) > max_polite_ratio:
             problems.append(
-                f'Channel 5 v2.5 (KUROMEN insider persona) bans polite customer-service narration ({ura_polite}/{len(ura_spoken)} lines end with 〜です/〜ます); '
-                "use cold authoritative 常体 (〜だ / 〜のだ / 〜ている / 〜である)"
+                f'Channel 5 (KUROMEN insider persona) bans polite customer-service narration ({ura_polite}/{len(ura_spoken)} lines end with 〜です/〜ます); '
+                "use 100% cold authoritative 常体 (〜だ / 〜のだ / 〜ている / 〜である)"
             )
         searches_u = data.get("searches") or []
         music_u = data.get("music")
