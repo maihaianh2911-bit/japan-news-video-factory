@@ -418,28 +418,33 @@ def _cached_glass_pill_rows(clean: str, variant: str, fill_hex: str, keywords: t
         sw = 8.6
         clean = clean.rstrip("。、，")
 
-    raw_wrapped = _wrap_japanese(clean, max_chars=max_c, max_rows=2 if variant == "showa_cinema" else 3)
+    raw_wrapped = [r.rstrip("。、，") for r in _wrap_japanese(clean, max_chars=max_c, max_rows=2 if variant == "showa_cinema" else 3) if r.rstrip("。、，")]
     if variant in ("kotoba", "otona"):
-        fixed_rows: list[str] = []
-        for rw in raw_wrapped:
-            rw_c = rw.rstrip("。、，")
-            if len(rw_c) > 14 and len(fixed_rows) < 3:
-                mid = len(rw_c) // 2
-                best_k = mid
-                for off in range(0, 5):
-                    for cand in (mid + off, mid - off):
-                        if 4 <= cand <= len(rw_c) - 4 and rw_c[cand] not in NO_HEAD and rw_c[cand - 1] not in NO_TAIL:
+        flat_clean = "".join(raw_wrapped)
+        if any(len(rw) > 14 for rw in raw_wrapped) and len(flat_clean) > 14:
+            n_target = 2 if len(flat_clean) <= 22 else 3
+            rebuilt: list[str] = []
+            rem = flat_clean
+            for rem_rows in range(n_target, 1, -1):
+                ideal = max(4, round(len(rem) / rem_rows))
+                best_k = min(len(rem) - 3, max(3, ideal))
+                for off in range(0, 6):
+                    for cand in (ideal + off, ideal - off):
+                        if 3 <= cand <= len(rem) - 3 and rem[cand] not in NO_HEAD and rem[cand - 1] not in NO_TAIL:
                             best_k = cand
                             break
                     else:
                         continue
                     break
-                fixed_rows.extend([rw_c[:best_k], rw_c[best_k:]])
-            elif rw_c:
-                fixed_rows.append(rw_c)
-        rows = tuple(fixed_rows[:3]) or (clean,)
+                rebuilt.append(rem[:best_k])
+                rem = rem[best_k:]
+            if rem:
+                rebuilt.append(rem)
+            rows = tuple(rebuilt)
+        else:
+            rows = tuple(raw_wrapped) or (clean,)
     else:
-        rows = tuple(r.rstrip("。、，") if variant == "showa_cinema" else r for r in raw_wrapped)
+        rows = tuple(raw_wrapped) or (clean,)
     min_sz = 42 if variant == "kotoba" else 38
     while base_sz > min_sz and any(measure_text(r, font_path, base_sz) > max_row_px for r in rows):
         base_sz -= 2
