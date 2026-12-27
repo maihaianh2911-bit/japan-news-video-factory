@@ -201,12 +201,12 @@ def _cinema_shade(variant: str) -> Image.Image:
                 t = min(1.0, (y - 880.0) / 960.0)
                 a = 128.0 * (t * t * (3.0 - 2.0 * t))
         elif variant == "otona":
-            if y < 440:
-                t = 1.0 - y / 440.0
-                a = 148.0 * (t ** 1.4)
-            elif y > 1020:
-                t = min(1.0, (y - 1020.0) / 820.0)
-                a = 166.0 * (t * t * (3.0 - 2.0 * t))
+            if y < 280:
+                t = 1.0 - y / 280.0
+                a = 72.0 * (t ** 1.5)
+            elif y > 1060:
+                t = min(1.0, (y - 1060.0) / 780.0)
+                a = 148.0 * (t * t * (3.0 - 2.0 * t))
         else:  # showa_cinema
             if y < 340:
                 a = 118.0 * ((1.0 - y / 340.0) ** 1.4)
@@ -405,10 +405,11 @@ def _cached_glass_pill_rows(clean: str, variant: str, fill_hex: str, keywords: t
         clean = clean.rstrip("。、，")
     elif variant == "otona":
         font_path = _pick_font_path("mincho")
-        max_c = 14
-        base_sz = 54
-        max_row_px = 708
-        sw = 4.2
+        max_c = 13
+        base_sz = 58
+        max_row_px = 684
+        sw = 8.2
+        clean = clean.rstrip("。、，")
     else:  # showa_cinema v4.0: floating high-contrast Kodachrome Mincho (58-62px, rich sepia-black stroke, trailing 。/、 stripped)
         font_path = _pick_font_path("mincho")
         max_c = 13
@@ -418,7 +419,7 @@ def _cached_glass_pill_rows(clean: str, variant: str, fill_hex: str, keywords: t
         clean = clean.rstrip("。、，")
 
     raw_wrapped = _wrap_japanese(clean, max_chars=max_c, max_rows=2 if variant == "showa_cinema" else 3)
-    if variant == "kotoba":
+    if variant in ("kotoba", "otona"):
         fixed_rows: list[str] = []
         for rw in raw_wrapped:
             rw_c = rw.rstrip("。、，")
@@ -517,12 +518,12 @@ def _draw_glass_pill_caption(frame: Image.Image, text: str, variant: str, fill_h
     max_pill_w = 764
     pill_w = min(max_pill_w, max(340, max_rw + (44 if variant == "kotoba" else 52)))
     pill_h = len(rows) * line_step + (32 if variant == "kotoba" else 38)
-    y_center = 1075 if variant == "kotoba" else (1170 if variant == "otona" else 1320)
+    y_center = 1075 if variant == "kotoba" else (1228 if variant == "otona" else 1320)
 
     pop_dur = 0.10 if variant == "kotoba" else 0.14
     pop = ease(min(1.0, max(0.0, age / pop_dur)))
     y_shift = int(round((6 if variant == "kotoba" else 8) * (1.0 - pop)))
-    if variant == "showa_cinema":
+    if variant in ("showa_cinema", "otona"):
         max_pill_w = 724
         pill_w = min(max_pill_w, max(320, max_rw + 36))
         pill_cx = 540
@@ -535,7 +536,7 @@ def _draw_glass_pill_caption(frame: Image.Image, text: str, variant: str, fill_h
     else:
         pill_cx = SHOWA_SAFE_CX
         x0 = max(44, min(SHOWA_SAFE_RIGHT - pill_w, pill_cx - pill_w // 2))
-    max_y_bot = 1352 if variant == "otona" else 1456
+    max_y_bot = 1356 if variant == "otona" else 1456
     y0 = max(188, min(max_y_bot - pill_h, y_center - pill_h // 2 + y_shift))
 
     pill_box = Image.new("RGBA", (pill_w, pill_h), (0, 0, 0, 0))
@@ -549,7 +550,7 @@ def _draw_glass_pill_caption(frame: Image.Image, text: str, variant: str, fill_h
             outline=(255, 255, 255, int(round(26 * pop))),
             width=1,
         )
-    elif variant != "showa_cinema":
+    elif variant not in ("showa_cinema", "otona"):
         bg_alpha = int(round(186 * (0.35 + 0.65 * pop)))
         border_col = (
             (255, 86, 86, int(round(138 * pop))) if fill_hex in ("#ff4545", "#ff3b3b")
@@ -703,60 +704,66 @@ def _top_header_parts(variant: str, masthead: str, kicker: str, era: str) -> tup
                 im = render_japanese_line_rgba(r.rstrip("。、"), font_path, sz, fill="#fff9eb" if idx == 0 else "#ffd966", stroke_fill="#140d07", stroke_width=7.2, shadow_blur=10.0, pad=12)
                 tx = max(172, min(908 - im.width, 540 - im.width // 2))
                 title_lay.alpha_composite(im, (tx, 258 + idx * (sz + 14)))
-    else:  # otona v3.0 Editorial Washi-Ivory Top Card (@tosi_hitomote 514K x @de.lyogolyogo1 571K) — 100% distinct from showa_cinema
-        card_x0, card_y0, card_x1 = 46, 192, SHOWA_SAFE_RIGHT - 4
-        rows = _wrap_japanese(masthead or kicker or "大人の人間心理", max_chars=14, max_rows=2)
-        sz = 46
-        while sz > 32 and any(measure_text(r, font_path, sz) > (card_x1 - card_x0 - 52) for r in rows):
-            sz -= 2
-        card_h = 34 + len(rows) * (sz + 14)
-        td = ImageDraw.Draw(title_lay)
-        td.rounded_rectangle((card_x0 + 3, card_y0 + 5, card_x1 + 3, card_y0 + card_h + 5), radius=16, fill=(0, 0, 0, 118))
-        td.rounded_rectangle((card_x0, card_y0, card_x1, card_y0 + card_h), radius=16, fill=(250, 247, 240, 244), outline=(198, 186, 164, 255), width=3)
-        td.line((card_x0 + 20, card_y0 + 8, card_x1 - 20, card_y0 + 8), fill=(184, 51, 26, 190), width=2)
-        for idx, r in enumerate(rows):
-            segs = []
-            cols = ["#161822"] * len(r)
-            for m in re.finditer(r"[「『][^」』]+[」』]|(?:50|60|40)代|[0-9０-９]+(?:選|つ|年|人|割|%|％)", r):
-                for ic in range(m.start(), m.end()):
-                    cols[ic] = "#b8331a"
-            if idx == 1 and all(c == "#161822" for c in cols):
-                cols = ["#b8331a"] * len(r)
-            s0 = 0
-            for ic in range(1, len(r) + 1):
-                if ic == len(r) or cols[ic] != cols[s0]:
-                    segs.append((r[s0:ic], cols[s0]))
-                    s0 = ic
-            im = render_multicolor_line_rgba(tuple(segs) or ((r, "#161822"),), font_path, sz, stroke_fill="#faf7f0", stroke_width=0.0, shadow_blur=0.0, pad=6)
-            tx = max(card_x0 + 14, min(card_x1 - 14 - im.width, SHOWA_SAFE_CX - im.width // 2))
-            title_lay.alpha_composite(im, (tx, card_y0 + 15 + idx * (sz + 12)))
+    else:  # otona v4.0 Centered Editorial Washi-Ivory Top Card (cx = 540, x = 172..908 < 920; shown on cover & Scene 1)
+        card_x0, card_y0, card_x1 = 172, 194, 908
+        card_h = 0
+        if masthead:
+            rows = _wrap_japanese(masthead, max_chars=14, max_rows=2)
+            sz = 44
+            while sz > 30 and any(measure_text(r, font_path, sz) > (card_x1 - card_x0 - 44) for r in rows):
+                sz -= 2
+            card_h = 32 + len(rows) * (sz + 12)
+            td = ImageDraw.Draw(title_lay)
+            td.rounded_rectangle((card_x0 + 3, card_y0 + 5, card_x1 + 3, card_y0 + card_h + 5), radius=16, fill=(0, 0, 0, 118))
+            td.rounded_rectangle((card_x0, card_y0, card_x1, card_y0 + card_h), radius=16, fill=(250, 247, 240, 244), outline=(198, 186, 164, 255), width=3)
+            td.line((card_x0 + 20, card_y0 + 8, card_x1 - 20, card_y0 + 8), fill=(184, 51, 26, 190), width=2)
+            for idx, r in enumerate(rows):
+                segs = []
+                cols = ["#161822"] * len(r)
+                for m in re.finditer(r"[「『][^」』]+[」』]|(?:50|60|40)代|[0-9０-９]+(?:選|つ|年|人|割|%|％)", r):
+                    for ic in range(m.start(), m.end()):
+                        cols[ic] = "#b8331a"
+                if idx == 1 and all(c == "#161822" for c in cols):
+                    cols = ["#b8331a"] * len(r)
+                s0 = 0
+                for ic in range(1, len(r) + 1):
+                    if ic == len(r) or cols[ic] != cols[s0]:
+                        segs.append((r[s0:ic], cols[s0]))
+                        s0 = ic
+                im = render_multicolor_line_rgba(tuple(segs) or ((r, "#161822"),), font_path, sz, stroke_fill="#faf7f0", stroke_width=0.0, shadow_blur=0.0, pad=6)
+                tx = max(card_x0 + 12, min(card_x1 - 12 - im.width, 540 - im.width // 2))
+                title_lay.alpha_composite(im, (tx, card_y0 + 14 + idx * (sz + 11)))
         if era:
-            ev_im = render_japanese_line_rgba(era, _pick_font_path("gothic"), 24, fill="#f8fafc", stroke_fill="#090d16", stroke_width=0.0, shadow_blur=0.0, pad=4)
-            ew = min(card_x1 - card_x0, ev_im.width + 32)
-            ey = card_y0 + card_h + 10
-            d.rounded_rectangle((card_x0, ey, card_x0 + ew, ey + 40), radius=10, fill=(15, 23, 42, 224), outline=(212, 195, 163, 210), width=2)
-            badge_lay.alpha_composite(ev_im, (card_x0 + 16, ey + 6))
+            ev_sz = 23
+            while ev_sz > 18 and measure_text(era, _pick_font_path("gothic"), ev_sz) > 688:
+                ev_sz -= 1
+            ev_im = render_japanese_line_rgba(era, _pick_font_path("gothic"), ev_sz, fill="#f8fafc", stroke_fill="#090d16", stroke_width=0.0, shadow_blur=0.0, pad=4)
+            ew = min(736, ev_im.width + 32)
+            ex0 = 540 - ew // 2
+            ey = (card_y0 + card_h + 10) if card_h > 0 else 198
+            d.rounded_rectangle((ex0, ey, ex0 + ew, ey + 40), radius=10, fill=(15, 23, 42, 228), outline=(212, 195, 163, 210), width=2)
+            badge_lay.alpha_composite(ev_im, (540 - ev_im.width // 2, ey + (40 - ev_im.height) // 2))
     return badge_lay, title_lay
 
 
 @lru_cache(maxsize=24)
 def _otona_bottom_pill(takeaway: str) -> tuple[Image.Image, tuple[int, int]]:
-    """Bottom Washi-Ivory Takeaway Pill (`y = 1368..1438, x = 52..884 < 920`) pinning the psychological maxim."""
+    """Centered (cx = 540, x = 172..908 < 920) Bottom Washi-Ivory Takeaway Pill (`y = 1374..1438`) pinning the maxim."""
     clean = " ".join((takeaway or "").splitlines()).strip()
     if not clean:
-        return Image.new("RGBA", (1, 1), (0, 0, 0, 0)), (52, 1372)
+        return Image.new("RGBA", (1, 1), (0, 0, 0, 0)), (172, 1374)
     font_path = _pick_font_path("mincho")
-    sz = 31
-    while sz > 21 and measure_text(clean, font_path, sz) > 760:
+    sz = 30
+    while sz > 20 and measure_text(clean, font_path, sz) > 684:
         sz -= 2
     txt_im = render_japanese_line_rgba(clean, font_path, sz, fill="#161822", stroke_fill="#faf7f0", stroke_width=0.0, shadow_blur=0.0, pad=6)
-    pw = min(832, max(360, txt_im.width + 52))
+    pw = min(736, max(360, txt_im.width + 44))
     ph = 64
     card = Image.new("RGBA", (pw, ph), (0, 0, 0, 0))
     d = ImageDraw.Draw(card)
     d.rounded_rectangle((0, 0, pw - 1, ph - 1), radius=32, fill=(250, 247, 240, 242), outline=(184, 51, 26, 225), width=3)
     card.alpha_composite(txt_im, ((pw - txt_im.width) // 2, (ph - txt_im.height) // 2))
-    x0 = max(46, min(SHOWA_SAFE_RIGHT - pw, SHOWA_SAFE_CX - pw // 2))
+    x0 = max(172, min(908 - pw, 540 - pw // 2))
     return card, (x0, 1374)
 
 
@@ -1019,14 +1026,32 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
                 rgba = frame.convert("RGBA")
                 rgba.alpha_composite(hdr, (0, 0))
                 frame = rgba.convert("RGB")
+        elif variant == "otona":
+            # otona v4.0: Show Washi-Ivory Title Card ONLY during Opening Scene 1 (0..sc0_end) so middle scenes breathe cleanly;
+            # keep compact survey citation pill whenever a scene explicitly carries `evidence`, and bring in the Bottom Washi
+            # Takeaway Maxim Pill on the opening hook & final climax scene for high-Save bookmarking.
+            sc0_end = intervals[0][1] if intervals else 4.5
+            era_or_ev = (beat.evidence or beat.era or "").strip()
+            rgba = frame.convert("RGBA")
+            if moment < sc0_end + 0.25:
+                h_alpha = clamp((sc0_end + 0.25 - moment) / 0.30, 0.0, 1.0)
+                hdr = _top_header_layer(variant, masthead_top or kicker_top or "大人の人間心理", kicker_top, era_or_ev, title_alpha=1.0)
+                if h_alpha < 0.995:
+                    hdr = hdr.copy()
+                    hdr.putalpha(hdr.getchannel("A").point(lambda v: round(v * h_alpha)))
+                rgba.alpha_composite(hdr, (0, 0))
+            elif era_or_ev:
+                hdr_ev = _top_header_layer(variant, "", kicker_top, era_or_ev, title_alpha=1.0)
+                rgba.alpha_composite(hdr_ev, (0, 0))
+            last_sc_start = intervals[-1][0] if intervals else duration
+            if kicker_top and len(kicker_top) >= 6 and (moment < sc0_end or moment >= last_sc_start):
+                b_pill, b_xy = _otona_bottom_pill(kicker_top)
+                rgba.alpha_composite(b_pill, b_xy)
+            frame = rgba.convert("RGB")
         elif variant != "kotoba":
-            era_or_ev = (beat.evidence or beat.era or "") if variant == "otona" else (beat.era or "")
-            hdr = _top_header_layer(variant, masthead_top, kicker_top, era_or_ev, title_alpha=1.0)
+            hdr = _top_header_layer(variant, masthead_top, kicker_top, beat.era or "", title_alpha=1.0)
             rgba = frame.convert("RGBA")
             rgba.alpha_composite(hdr, (0, 0))
-            if variant == "otona" and kicker_top and len(kicker_top) >= 6:
-                 b_pill, b_xy = _otona_bottom_pill(kicker_top)
-                 rgba.alpha_composite(b_pill, b_xy)
             frame = rgba.convert("RGB")
 
         if captions:
@@ -1093,13 +1118,20 @@ def stills_cinema_v3(beats, release, photos, out: Path) -> None:
                     rgba = frame.convert("RGBA")
                     rgba.alpha_composite(_top_header_layer(variant, masthead_top, kicker_top, beat.era or "", title_alpha=1.0), (0, 0))
                     frame = rgba.convert("RGB")
-            elif variant != "kotoba":
-                era_or_ev = (beat.evidence or beat.era or "") if variant == "otona" else (beat.era or "")
+            elif variant == "otona":
+                era_or_ev = (beat.evidence or beat.era or "").strip()
                 rgba = frame.convert("RGBA")
-                rgba.alpha_composite(_top_header_layer(variant, masthead_top, kicker_top, era_or_ev, title_alpha=1.0), (0, 0))
-                if variant == "otona" and kicker_top and len(kicker_top) >= 6:
+                if s_idx == 0 and p_i == 0:
+                    rgba.alpha_composite(_top_header_layer(variant, masthead_top or kicker_top or "大人の人間心理", kicker_top, era_or_ev, title_alpha=1.0), (0, 0))
+                elif era_or_ev:
+                    rgba.alpha_composite(_top_header_layer(variant, "", kicker_top, era_or_ev, title_alpha=1.0), (0, 0))
+                if kicker_top and len(kicker_top) >= 6 and ((s_idx == 0 and p_i == 0) or s_idx == len(beats) - 1):
                     b_pill, b_xy = _otona_bottom_pill(kicker_top)
                     rgba.alpha_composite(b_pill, b_xy)
+                frame = rgba.convert("RGB")
+            elif variant != "kotoba":
+                rgba = frame.convert("RGBA")
+                rgba.alpha_composite(_top_header_layer(variant, masthead_top, kicker_top, beat.era or "", title_alpha=1.0), (0, 0))
                 frame = rgba.convert("RGB")
             l_idx = min(len(beat.lines) - 1, p_i) if beat.lines else 0
             txt = R.caption_chunks(beat.lines[l_idx])[0] if beat.lines else ""

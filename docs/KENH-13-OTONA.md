@@ -1,4 +1,4 @@
-# Thiết kế Khóa Cứng Kênh 13 (`otona` v3.0) — Tâm Lý Học Ranh Giới Xã Giao, Ngã Rẽ 10 Năm & Nghệ Thuật Sống Độc Lập Tuổi 50+ (`大人の人間心理`)
+# Thiết kế Khóa Cứng Kênh 13 (`otona` v4.0) — Tâm Lý Học Ranh Giới Xã Giao, Ngã Rẽ 10 Năm & Nghệ Thuật Sống Độc Lập Tuổi 50+ (`大人の人間心理`)
 
 > [!CAUTION]
 > **CẢNH BÁO TÀI KHOẢN TIKTOK CẦN ĐỔI TÊN NGAY LẬP TỨC**:
@@ -8,20 +8,32 @@
 > - **Bio chuẩn**: `50代・60代からの人間関係が驚くほどラクになる心理学と距離感の知恵を1分で解説🌿 保存して心の護身術に`
 
 > [!IMPORTANT]
-> **Trạng thái chốt (`26/12/2026`)**: Kênh 13 được đại tu toàn diện lên **`"style": "otona"` v3.0 Safe-Zone (`cx = 486`, `x = 46..888 < 920`, `y = 192..1438 < 1480`)**:
-> 1. **Tách hẳn 100% nhận diện khung hình khỏi K06 `showa_cinema`**: Đưa bộ khung **3 tầng Editorial `@tosi_hitomote` (`514K`) × `@de.lyogolyogo1` (`571K`)** lên nền tranh AI đời sống Nhật 50+ (`100% file:`): **Thẻ Giấy Washi Trắng Ngà Đỉnh (`#FAF7F0` mực đen than + điểm nhấn đỏ đất `#B8331A`)** + **Thẻ trích dẫn nguồn khảo sát (`scenes[*].evidence`)** + **Hộp phụ đề Mincho tô đa sắc tại `y = 1170`** + **Dải Pill Trắng Ngà Chốt Hạ dưới đáy (`kicker` ở `y = 1374`)** để khán giả chụp màn hình & bấm Lưu!
-> 2. **Xóa sổ tản văn uống cà phê hiền lành 4 cảnh / 12 câu dài `60` chữ + nhạc Bach mở to `0.68`**: Khóa cứng **5 Luật Kịch Bản Triệu View** theo đúng nhóm bài nổ `42.6K` tim (`@tetsuyacoach`), `39.5K` tim (`@hiroyuki.miyake`), `514.4K` view (`@tosi_hitomote`), `571K` view (`@de.lyogolyogo1`) và `43.7%` Save (`@shinrinomado`).
+> **Trạng thái chốt (`27/12/2026` — `otona` v4.0 Centered Safe-Zone, Clean Cinema & Serene `50+` Cadence)**:
+> 1. **Căn giữa hoàn hảo `cx = 540.0` (`x = 172..908 < 920`)**: Vá dứt điểm lỗi lệch trái `cx = 486` (`x = 46..888`) trên video `#393`. Toàn bộ Thẻ Washi Đỉnh, Thẻ Nguồn Khảo Sát, Phụ đề nổi Mincho `58px` và Pill Washi Chốt Hạ Đáy đều nằm chính tâm `540px` cân đối tuyệt đối mà vẫn né gọn cột icon phải TikTok (`< 912px`).
+> 2. **Gỡ rối 4 tầng chữ đè kín màn hình suốt 70 giây**: Thẻ Washi Đỉnh chỉ xuất hiện trên `cover.jpg` và Cảnh 1 (`0..~4.5s`) rồi mờ dần để nhường chỗ cho bối cảnh Nhật tuổi 50+ thoáng đãng; bỏ hộp kính đen che ngực/bàn tay nhân vật ở giữa màn hình (chuyển sang chữ `ShipporiMinchoB1-ExtraBold` `58px` nổi viền đen sâu `#0a0d14` + ngắt vế VREW `_kagaku_v4_punch_chunks` chống co chữ `36px`); Pill Washi Chốt Hạ Đáy chỉ ghim ở `cover.jpg` và Cảnh Kết Bài để kích thích bấm Lưu (`Save`).
+> 3. **Trả lại nhịp đọc điềm đạm tuổi `50+` cho `VOICEVOX:青山龍星`**: Khóa nhịp `date >= 2026-12-29` ở **`pace.speed: 1.13` (`1.09–1.18`), `line_pause: 0.24` (`0.18–0.38`), `scene_pause: 0.40` (`0.28–0.54`)** thay cho nhịp gấp gáp `1.20x / 0.05s` cũ; BGM chạy qua `Presence Mix` nghe rõ dịu êm từ giây `0.0s`.
+
+---
+
+## 📌 Kênh TikTok Viral Đối Chiếu (Lưu Để Rà Lại)
+
+| Kênh TikTok Nhật đối chiếu | Link kênh / Tìm kiếm | Kỷ lục View / Save tiêu biểu | Bài học cốt lõi áp dụng vào Kênh 13 (`otona` v4.0) |
+| --- | --- | --- | --- |
+| **`@tosi_hitomote`** *(大人の人間関係・距離感の心理学)* | https://www.tiktok.com/@tosi_hitomote | `514.4K` views | Mở đầu bằng nghịch lý ranh giới xã giao (*"Thân quá dễ vỡ"*, *"Người trông lạnh lùng mới tử tế nhất"*), thẻ giấy Washi trắng ngà chữ Mincho sắc nét. |
+| **`@de.lyogolyogo1`** *(50代からの人生の分岐点)* | https://www.tiktok.com/@de.lyogolyogo1 | `571K` views | So sánh 2 ngã rẽ tuổi `50–60` (`10年後の差`) kèm trích dẫn số liệu khảo sát thật (`内閣府`, `第一生命経済研究所`). |
+| **`@tetsuyacoach`** *(大人の心の護身術)* | https://www.tiktok.com/@tetsuyacoach | `42.6K` likes | Bóc trần 3 kiểu người "ăn cắp năng lượng" (`エネルギー泥棒`) và kỹ thuật giữ khoảng cách `腹七分目` không làm mất lòng. |
+| **`@shinrinomado` / `@50sai_torisetsu`** | https://www.tiktok.com/@50sai_torisetsu | `43.7%` tỷ lệ Save · `3,376` tim | Đúc kết bằng câu châm ngôn đối xứng ngắn đanh ở cảnh kết để khán giả tuổi `50+` bấm Lưu làm kim chỉ nam. |
 
 ---
 
 ## 1. Nhận diện Kênh & Chuẩn Kỹ Thuật (`0đ` 100%)
 
-| Hạng mục | Chuẩn khóa cứng `v3.0` | Lý do & Đối chiếu TikTok Nhật |
+| Hạng mục | Chuẩn khóa cứng `v4.0` | Lý do & Đối chiếu TikTok Nhật |
 | --- | --- | --- |
 | **Tài khoản & Khung** | `@reiwa_gokazoku` *(đổi tên hiển thị!)* · `"style": "otona"` (`Nhóm A: 100% file: AI 9:16`) | `>= 15` tranh AI `9:16` đời sống Nhật tuổi 50–60+ tĩnh tại, sang trọng (`v3.2-deplastic`). |
-| **Bộ Khung 3 Tầng `v3.0`** | **Thẻ Washi Đỉnh (`masthead` `1–28` chữ)** + **Phụ đề `y = 1170`** + **Pill Washi Đáy (`kicker` `6–26` chữ)** | Toàn bộ nằm trong trục Safe-Zone `cx = 486` (`x = 46..888 < 920`, `y = 192..1438 < 1480`). |
-| **Giọng đọc & Tốc độ** | `VOICEVOX:青山龍星` · `pace.speed: 1.16–1.24` · `line_pause <= 0.08, scene_pause <= 0.15` · `"voice": 2.4` | Dứt điểm nhịp lê thê `1.14x / 0.20s` cũ; 100% `"say"` thuần kana. |
-| **BGM chuẩn** | `kotoba-modern-rhodes.mp3` hoặc `bach-prelude-c-warm.mp3` khóa cứng **`music.volume <= 0.34`** (`0.24–0.28` chuẩn) | Chặn tự động lỗi đặt `volume: 0.68` lấn tiếng đọc. |
+| **Khung Thoáng Chính Tâm `cx = 540`** | **Cảnh 1 & Cover**: Thẻ Washi Đỉnh (`masthead`) · **Cảnh 2..N**: Phụ đề nổi Mincho `58px` tại `y = 1228` (+ thẻ `evidence` nếu có) · **Cảnh Kết**: Pill Washi Đáy (`kicker` ở `y = 1374`) | Toàn bộ căn chính tâm **`cx = 540.0`** (`x = 172..908 < 920`, `y = 194..1438 < 1480`), không còn 4 hộp chữ đè kín khung hình suốt 70s. |
+| **Giọng đọc & Nhịp thở** | `VOICEVOX:青山龍星` · **`pace.speed: 1.13` (`1.09–1.18`)** · **`line_pause: 0.24` · `scene_pause: 0.40`** · `"voice": 2.4` | Nhịp đọc trầm tĩnh, chững chạc đúng gu khán giả `50–70` tuổi; 100% `"say"` thuần kana. |
+| **BGM chuẩn (`Presence Mix`)** | `kotoba-modern-rhodes.mp3` hoặc `bach-prelude-c-warm.mp3` khóa cứng **`music.volume <= 0.34`** (`0.24–0.28` chuẩn) | Chặn tự động lỗi đặt `volume: 0.68` lấn tiếng đọc. |
 | **Tường lửa chống đụng K12** | `0%` Vợ chồng / Hẹn hò / Mẹ chồng nàng dâu (`嫁姑 / 義母 / 夫の一言 / 妻の本音 / 離婚届`) | Tập trung 100% vào **Bạn bè, Đồng nghiệp, Hàng xóm, Họ hàng xa & Độc lập tuổi 50+**. |
 
 ---

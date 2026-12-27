@@ -3115,6 +3115,7 @@ def kotoba_problems(data, extra_caption=""):
             if extra_caption and fw in extra_caption:
                 problems.append(f'caption: "otona" bans marital/in-law family topic {fw!r} in caption.txt')
         v3_otona = isinstance(data.get("date"), str) and data["date"] >= OTONA_V3_FROM and not data.get("trial")
+        v4_otona = isinstance(data.get("date"), str) and data["date"] >= "2026-12-29" and not data.get("trial")
         if v3_otona:
             mh_ot = (data.get("masthead") or "").strip()
             if not mh_ot or len(mh_ot.replace("\n", "")) > 28:
@@ -3125,13 +3126,22 @@ def kotoba_problems(data, extra_caption=""):
             if len(scenes) < 6:
                 problems.append(f'"otona" v3.0 requires >= 6 brisk scenes (killing 4-scene/12-line slow essays), got {len(scenes)}')
             pace_ot = data.get("pace") if isinstance(data.get("pace"), dict) else {}
-            spd_ot = float(pace_ot.get("speed", 1.14))
-            lp_ot = float(pace_ot.get("line_pause", 0.12))
-            sp_ot = float(pace_ot.get("scene_pause", 0.20))
-            if not (1.16 <= spd_ot <= 1.26):
-                problems.append(f'"otona" v3.0 requires brisk VOICEVOX pace.speed in 1.16..1.26 (got {spd_ot:g})')
-            if lp_ot > 0.08 or sp_ot > 0.15:
-                problems.append(f'"otona" v3.0 requires tight pauses (line_pause <= 0.08, scene_pause <= 0.15; got {lp_ot:g}/{sp_ot:g})')
+            spd_ot = float(pace_ot.get("speed", 1.13 if v4_otona else 1.14))
+            lp_ot = float(pace_ot.get("line_pause", 0.24 if v4_otona else 0.12))
+            sp_ot = float(pace_ot.get("scene_pause", 0.40 if v4_otona else 0.20))
+            if v4_otona:
+                if not (1.09 <= spd_ot <= 1.18):
+                    problems.append(f'"otona" v4.0 serene 50+ cadence requires VOICEVOX pace.speed in 1.09..1.18 (recommended 1.13; got {spd_ot:g})')
+                if not (0.18 <= lp_ot <= 0.38) or not (0.28 <= sp_ot <= 0.54):
+                    problems.append(
+                        f'"otona" v4.0 serene 50+ cadence requires natural pauses (line_pause in 0.18..0.38, scene_pause in 0.28..0.54; '
+                        f'recommended 0.24 / 0.40, got {lp_ot:g}/{sp_ot:g})'
+                    )
+            else:
+                if not (1.16 <= spd_ot <= 1.26):
+                    problems.append(f'"otona" v3.0 requires brisk VOICEVOX pace.speed in 1.16..1.26 (got {spd_ot:g})')
+                if lp_ot > 0.08 or sp_ot > 0.15:
+                    problems.append(f'"otona" v3.0 requires tight pauses (line_pause <= 0.08, scene_pause <= 0.15; got {lp_ot:g}/{sp_ot:g})')
             mus_ot = data.get("music")
             if not isinstance(mus_ot, dict) or not mus_ot.get("pick"):
                 problems.append('"otona" v3.0 requires ambient BGM ("music", e.g. kotoba-modern-rhodes.mp3 or bach-prelude-c-warm.mp3 at volume <= 0.34)')
@@ -3154,13 +3164,16 @@ def kotoba_problems(data, extra_caption=""):
                             problems.append(f'scene {s_i}, line {l_i}: "otona" v3.0 bans bland greeting-card essay cliché {pe_o!r}')
             if ot_spoken and not (NATURAL_VIRAL_HOOK_RE.search(ot_spoken[0]) or any(hm in ot_spoken[0] for hm in OTONA_HOOK_SHOCK_MARKERS)):
                 problems.append('scene 1, line 1: "otona" v3.0 hook must open directly with a concrete boundary-paradox, life-fork contrast, quote, or age-50+ insight (no bland greeting preamble)')
-            if len(ot_spoken) < 16:
-                problems.append(f'"otona" v3.0 requires >= 16 brisk spoken lines, got {len(ot_spoken)}')
+            min_ot_lines = 14 if (v4_otona and spd_ot <= 1.18) else 16
+            if len(ot_spoken) < min_ot_lines:
+                problems.append(f'"otona" requires >= {min_ot_lines} crisp spoken lines, got {len(ot_spoken)}')
             tot_otc = len("".join(ot_spoken))
             tot_otm = _count_say_moras("".join(ot_says))
-            if tot_otc < 470 or tot_otm < 610:
+            min_otc = 420 if (v4_otona and spd_ot <= 1.18) else 470
+            min_otm = 530 if (v4_otona and spd_ot <= 1.18) else 610
+            if tot_otc < min_otc or tot_otm < min_otm:
                 problems.append(
-                    f'"otona" v3.0 1-minute monetization lock requires >= 470 spoken chars and >= 610 pure-kana "say" moras '
+                    f'"otona" 1-minute monetization lock requires >= {min_otc} spoken chars and >= {min_otm} pure-kana "say" moras '
                     f'(got {tot_otc} chars, {tot_otm} moras)'
                 )
             ot_blob = " ".join(ot_spoken)
