@@ -1457,9 +1457,18 @@ def showa_cinema_problems(data, extra_caption=""):
     if len(scenes) < 6:
         problems.append(f'"showa_cinema" v3.0 requires >= 6 nostalgic story scenes, got {len(scenes)}')
     pace = data.get("pace") if isinstance(data.get("pace"), dict) else {}
-    spd = float(pace.get("speed", 1.18))
-    if not (1.16 <= spd <= 1.28):
-        problems.append(f'"showa_cinema" v3.0 requires brisk VOICEVOX pace.speed in 1.16..1.28 (got {spd})')
+    spd = float(pace.get("speed", 1.14))
+    if not (1.10 <= spd <= 1.28):
+        problems.append(f'"showa_cinema" requires VOICEVOX pace.speed in 1.10..1.28 (recommended 1.13-1.16; got {spd})')
+    v4_showa = d_str[:10] >= "2026-12-29"
+    if v4_showa:
+        lp_s = float(pace.get("line_pause", 0.24))
+        sp_s = float(pace.get("scene_pause", 0.40))
+        if spd > 1.18 or lp_s < 0.18 or sp_s < 0.28:
+            problems.append(
+                f'"showa_cinema" v4.0 nostalgic cadence lock requires warm unhurried pace '
+                f'(speed <= 1.18, line_pause >= 0.18, scene_pause >= 0.28; recommended 1.14 / 0.24 / 0.40, got {spd} / {lp_s} / {sp_s})'
+            )
 
     spoken_s: list[str] = []
     says_s: list[str] = []
@@ -1483,13 +1492,16 @@ def showa_cinema_problems(data, extra_caption=""):
             for dry_et in SHOWA_DRY_ETYMOLOGY:
                 if dry_et in t_val:
                     problems.append(f'scene {sc_i}, line {ln_i}: "showa_cinema" v3.0 bans dry textbook etymology detours ({dry_et!r}); keep 100% sensory Showa nostalgia')
-    if len(spoken_s) < 15:
-        problems.append(f'"showa_cinema" v3.0 requires >= 15 spoken lines, got {len(spoken_s)}')
+    min_s_lines = 14 if spd <= 1.18 else 15
+    if len(spoken_s) < min_s_lines:
+        problems.append(f'"showa_cinema" requires >= {min_s_lines} spoken lines, got {len(spoken_s)}')
     tot_sc = len("".join(spoken_s))
     tot_sm = _count_say_moras("".join(says_s))
-    if tot_sc < 490 or tot_sm < 620:
+    min_sc = 435 if spd <= 1.18 else 490
+    min_sm = 545 if spd <= 1.18 else 620
+    if tot_sc < min_sc or tot_sm < min_sm:
         problems.append(
-            f'"showa_cinema" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
+            f'"showa_cinema" 1-minute monetization lock requires >= {min_sc} spoken chars and >= {min_sm} pure-kana "say" moras '
             f'(got {tot_sc} chars, {tot_sm} moras)'
         )
 
@@ -1506,6 +1518,11 @@ def showa_cinema_problems(data, extra_caption=""):
         problems.append('"showa_cinema" v3.0 requires >= 2 concrete Showa era/price/time anchors (e.g. 20円, 100円, 8%, 4時間目, 昭和50年代, 1つ目)')
 
     searches = data.get("searches") or []
+    if v4_showa:
+        for qi, qs_raw in enumerate(searches, 1):
+            qs_s = str(qs_raw).strip()
+            if qs_s.lower().startswith("wiki:") and any(pre in qs_s for pre in ("明治", "大正", "戦前", "幕末")):
+                problems.append(f'searches[{qi}]: "showa_cinema" v4.0 bans pre-war/Meiji monochrome archive query {qs_s!r} (1955–1995 Showa/Bubble only)')
     music = data.get("music")
     if not isinstance(music, dict) or not music.get("pick"):
         problems.append('"showa_cinema" v3.0 requires nostalgic or suspense BGM ("music")')

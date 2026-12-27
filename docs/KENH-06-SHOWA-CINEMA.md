@@ -1,7 +1,18 @@
-# KÊNH 6 — Hoài Niệm Đời Sống Shōwa & Thời Bong Bóng `1955–1995` (`style: "showa_cinema"` v3.0)
+# KÊNH 6 — Hoài Niệm Đời Sống Shōwa & Thời Bong Bóng `1955–1995` (`style: "showa_cinema"` v4.0)
 
 > [!IMPORTANT]
-> **ĐÃ ĐẠI TU & KHÓA CỨNG (`26/12/2026` — `showa_cinema` v3.0)**: Nâng cấp toàn diện theo công thức triệu view của `@heisei_revengers` (`534.3K` *もう一度味わいたい！昭和の良かったこと*, `479.2K` *昭和のお葬式5選*, `415.2K` *昭和の免許センターは喫煙OK*, `305.8K` *昭和の修学旅行7選*, `287K` *昭和の健康診断5選*, `255.8K` *昭和のガシャポンは20円*), `@unknown_world5` (`146K likes` *今ではありえない昭和の常識*) và `@nandemo_zatsugaku`. Khóa cứng **tường lửa `0%` Thế chiến 2** (nhường trọn WW2 cho Kênh 1), khóa **100% TikTok Safe-Zone (`cx = 486`, `x <= 888 < 920`, `y = 192..1447 < 1480`)**, phụ đề `ShipporiMinchoB1-ExtraBold` bật nét tức thì tự tô **Vàng Hổ Phách `#ffd966` & Đỏ Son `#ff5c5c`**, và khóa thời lượng **`>= 490` chữ & `>= 620` mora (`68–76s`)**.
+> **ĐẠI TU TỐI GIẢN v4.0 (`27/12/2026` — Căn Tâm `cx = 540`, Tắt Tiêu Đề Đè Trán Sau Cảnh 1, Bỏ Hộp Kính & Nhịp Hoài Niệm `1.14x`)**:
+> 1. **Gỡ bỏ tiêu đề đè lên trán nhân vật suốt 70 giây:** Biển tiêu đề `masthead` + niên đại căn đúng trục giữa **`cx = 540`** chỉ hiện trên `cover.jpg` và **Cảnh 1 (`0..~4,2s`)**, từ Cảnh 2 tắt sạch `100%` để giữ trọn khuôn mặt và không gian ấm áp Kodachrome `1955–1995`.
+> 2. **Bỏ hộp kính mờ lệch trái `cx = 486` & sửa lỗi cắt rách chữ (`好きな子の` / `自分の`):** Phụ đề `ShipporiMinchoB1-ExtraBold` (`56–60px`, viền nâu đen `8.6px`, xóa `。、`) nổi tự do đúng tâm **`cx = 540`** (`x < 908`), tách trọn vế câu qua `_kagaku_v4_punch_chunks`.
+> 3. **Nhịp giọng hoài niệm sâu lắng + BGM `Presence Mix`:** Hạ tốc độ gấp `1.22x / 0.05s` xuống **`speed: 1.14, line_pause: 0.24, scene_pause: 0.40`**, nhạc nền `bach-prelude-c-warm.mp3` / `owner-flute-1-long.mp3` rõ ấm ở **`-30.6 LUFS`**, và chặn ảnh đen trắng thời Minh Trị / tiền chiến.
+
+## 📌 Kênh TikTok Viral Đối Chiếu (Lưu Để Rà Lại)
+
+| Kênh TikTok mẫu | Link trực tiếp | Kỷ lục View / Tương tác | Điểm cốt lõi học & đối chiếu |
+| --- | --- | --- | --- |
+| **`@heisei_revengers`** | https://www.tiktok.com/@heisei_revengers | `534,3K` (`昭和の良かったこと`) · `479,2K` (`昭和のお葬式5選`) · `415,2K` (`喫煙OK`) · `305,8K` (`修学旅行7選`) | Cấu trúc `5選〜7選` ký ức giác quan dồn dập `10–12s/mục` kèm giá tiền/niên đại thật (`20円`, `半ドン`), khép bằng câu hỏi mở kích bình luận thế hệ `45–75+`. |
+| **`@unknown_world5`** | https://www.tiktok.com/@unknown_world5 | `146K` likes (`今ではありえない昭和の常識`) | Đối lập cú sốc thế hệ giữa điều bình thường thời Shōwa vs thời Reiwa hiện nay. |
+| **`@nandemo_zatsugaku`** | https://www.tiktok.com/@nandemo_zatsugaku | Top tìm kiếm `昭和レトロ 懐かしい` | Đồ vật gia đình, cửa hàng bánh kẹo `駄菓子屋`, đồ chơi và phố xá Shōwa ấm màu phim nhựa. |
 
 ---
 
@@ -12,7 +23,7 @@
 | **Tài khoản & Tên đề xuất** | `@anohi_showa12` · **あの日見た昭和の記憶【1分レトロ】** | Bám thẳng từ khóa kích thích bình luận thế hệ `40–75+` mạnh nhất: `昭和レトロ`, `懐かしい`, `今じゃ考えられない`. |
 | **Con dấu (`kicker`)** | `昭和レトロ` · `昭和の常識` · `昭和の学校` · `バブル時代` | Khóa bắt buộc trong `tools/video_issue.py` & `news/custom.py` từ `2026-12-28` (ngừng vĩnh viễn khung chiến tranh `kiroku` cũ). |
 | **Tiêu đề đỉnh (`masthead`)** | `1–2` dòng gọn (`1–28` chữ không tính `\n`), kèm nhãn niên đại `scenes[*].era` (`<= 14` chữ) | Cả con dấu, nhãn `era` lẫn `masthead` đều thu gọn vào `x = 46..888 < 920` (không còn tràn sang `x = 1036` như bản cũ). |
-| **Giọng đọc & Nhạc nền** | `VOICEVOX:青山龍星` · `speed: 1.20–1.24` (`0.05 / 0.12s`, `"voice": 2.4`) + BGM `bach-prelude-c-warm.mp3` hoặc `owner-flute-1-long.mp3` | Cấm nhạc vịt hài `fluffing-a-duck` và nhạc đám tang `satie-gymnopedie`. |
+| **Giọng đọc & Nhạc nền** | `VOICEVOX:青山龍星` · `speed: 1.13–1.16` (`line_pause: 0.24`, `scene_pause: 0.40`, `"voice": 2.4`) + BGM `bach-prelude-c-warm.mp3` hoặc `owner-flute-1-long.mp3` (`Presence Mix` `-30.6 LUFS`) | Cấm tua gấp `1.22x / 0.05s`, cấm nhạc vịt hài `fluffing-a-duck` và nhạc đám tang `satie-gymnopedie`. |
 | **Hashtags chuẩn** | `#昭和 #昭和レトロ #懐かしい #昭和あるある #雑学` *(hoặc `#バブル時代`)* | Cấm `#shorts` và cấm biến tên con dấu thành hashtag. |
 
 ---

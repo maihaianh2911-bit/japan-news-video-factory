@@ -404,14 +404,15 @@ def _cached_glass_pill_rows(clean: str, variant: str, fill_hex: str, keywords: t
         base_sz = 54
         max_row_px = 708
         sw = 4.2
-    else:
+    else:  # showa_cinema v4.0: floating high-contrast Kodachrome Mincho (58-62px, rich sepia-black stroke, trailing 。/、 stripped)
         font_path = _pick_font_path("mincho")
-        max_c = 14
-        base_sz = 54
-        max_row_px = 704
-        sw = 4.6
+        max_c = 13
+        base_sz = 60
+        max_row_px = 688
+        sw = 8.6
+        clean = clean.rstrip("。、，")
 
-    rows = tuple(_wrap_japanese(clean, max_chars=max_c, max_rows=3))
+    rows = tuple(r.rstrip("。、，") if variant == "showa_cinema" else r for r in _wrap_japanese(clean, max_chars=max_c, max_rows=2 if variant == "showa_cinema" else 3))
     min_sz = 42 if variant == "kotoba" else 38
     while base_sz > min_sz and any(measure_text(r, font_path, base_sz) > max_row_px for r in rows):
         base_sz -= 2
@@ -495,8 +496,14 @@ def _draw_glass_pill_caption(frame: Image.Image, text: str, variant: str, fill_h
     pop_dur = 0.10 if variant == "kotoba" else 0.14
     pop = ease(min(1.0, max(0.0, age / pop_dur)))
     y_shift = int(round((6 if variant == "kotoba" else 8) * (1.0 - pop)))
-    pill_cx = SHOWA_SAFE_CX
-    x0 = max(44, min(SHOWA_SAFE_RIGHT - pill_w, pill_cx - pill_w // 2))
+    if variant == "showa_cinema":
+        max_pill_w = 724
+        pill_w = min(max_pill_w, max(320, max_rw + 36))
+        pill_cx = 540
+        x0 = max(172, min(908 - pill_w, pill_cx - pill_w // 2))
+    else:
+        pill_cx = SHOWA_SAFE_CX
+        x0 = max(44, min(SHOWA_SAFE_RIGHT - pill_w, pill_cx - pill_w // 2))
     max_y_bot = 1352 if variant == "otona" else 1456
     y0 = max(188, min(max_y_bot - pill_h, y_center - pill_h // 2 + y_shift))
 
@@ -511,7 +518,7 @@ def _draw_glass_pill_caption(frame: Image.Image, text: str, variant: str, fill_h
             outline=(255, 255, 255, int(round(26 * pop))),
             width=1,
         )
-    else:
+    elif variant != "showa_cinema":
         bg_alpha = int(round(186 * (0.35 + 0.65 * pop)))
         border_col = (
             (255, 86, 86, int(round(138 * pop))) if fill_hex in ("#ff4545", "#ff3b3b")
@@ -644,25 +651,22 @@ def _top_header_parts(variant: str, masthead: str, kicker: str, era: str) -> tup
     d = ImageDraw.Draw(badge_lay)
     font_path = _pick_font_path("mincho")
     if variant == "showa_cinema":
-        seal = kicker or "昭和レトロ"
-        seal_im = render_japanese_line_rgba(seal, _pick_font_path("rounded"), 34, fill="#fff6db", stroke_fill="#3b160c", stroke_width=0.0, shadow_blur=0.0, pad=6)
-        bw = seal_im.width + 36
-        d.rounded_rectangle((46, 192, 46 + bw, 250), radius=11, fill=(168, 38, 24, 232), outline=(255, 220, 128, 220), width=2)
-        badge_lay.alpha_composite(seal_im, (64, 196))
-        if era:
-            era_im = render_japanese_line_rgba(era, font_path, 31, fill="#ffe082", stroke_fill="#120b06", stroke_width=4.0, shadow_blur=6.0, pad=8)
-            era_x = max(46 + bw + 14, min(SHOWA_SAFE_RIGHT - era_im.width, SHOWA_SAFE_RIGHT - era_im.width))
-            if era_x + era_im.width <= SHOWA_SAFE_RIGHT:
-                badge_lay.alpha_composite(era_im, (era_x, 196))
+        # showa_cinema v4.0: centered (cx=540, x < 914) Opening Nostalgia Poster Header shown ONLY on cover & Scene 1 (0..~4.2s)
+        seal_txt = f"{kicker or '昭和レトロ'} ・ {era}" if era else (kicker or "昭和レトロ")
+        seal_im = render_japanese_line_rgba(seal_txt, _pick_font_path("rounded"), 31, fill="#fff6db", stroke_fill="#3b160c", stroke_width=0.0, shadow_blur=0.0, pad=6)
+        bw = min(716, seal_im.width + 36)
+        bx0 = 540 - bw // 2
+        d.rounded_rectangle((bx0, 194, bx0 + bw, 248), radius=12, fill=(168, 38, 24, 236), outline=(255, 220, 128, 225), width=2)
+        badge_lay.alpha_composite(seal_im, (540 - seal_im.width // 2, 197))
         if masthead:
             rows = _wrap_japanese(masthead, max_chars=14, max_rows=2)
             sz = 54
-            while sz > 36 and any(measure_text(r, font_path, sz) > 756 for r in rows):
+            while sz > 36 and any(measure_text(r, font_path, sz) > 696 for r in rows):
                 sz -= 2
             for idx, r in enumerate(rows):
-                im = render_japanese_line_rgba(r, font_path, sz, fill="#fff9eb" if idx == 0 else "#ffd966", stroke_fill="#140d07", stroke_width=6.0, shadow_blur=10.0, pad=12)
-                tx = max(42, min(SHOWA_SAFE_RIGHT - im.width, SHOWA_SAFE_CX - im.width // 2))
-                title_lay.alpha_composite(im, (tx, 262 + idx * (sz + 14)))
+                im = render_japanese_line_rgba(r.rstrip("。、"), font_path, sz, fill="#fff9eb" if idx == 0 else "#ffd966", stroke_fill="#140d07", stroke_width=7.2, shadow_blur=10.0, pad=12)
+                tx = max(172, min(908 - im.width, 540 - im.width // 2))
+                title_lay.alpha_composite(im, (tx, 258 + idx * (sz + 14)))
     else:  # otona v3.0 Editorial Washi-Ivory Top Card (@tosi_hitomote 514K x @de.lyogolyogo1 571K) — 100% distinct from showa_cinema
         card_x0, card_y0, card_x1 = 46, 192, SHOWA_SAFE_RIGHT - 4
         rows = _wrap_japanese(masthead or kicker or "大人の人間心理", max_chars=14, max_rows=2)
@@ -953,7 +957,19 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
                     base = Image.blend(prev_im, base, ease(tr_u))
 
         frame = _grade_frame(base, variant, frame_idx)
-        if variant != "kotoba":
+        if variant == "showa_cinema":
+            # Show Opening Poster Header ONLY during Scene 1 (0..scenes[0].end), fading out so body scenes keep faces 100% uncovered
+            sc0_end = intervals[0][1] if intervals else 4.2
+            if moment < sc0_end + 0.25:
+                h_alpha = clamp((sc0_end + 0.25 - moment) / 0.30, 0.0, 1.0)
+                hdr = _top_header_layer(variant, masthead_top, kicker_top, beat.era or "", title_alpha=1.0)
+                if h_alpha < 0.995:
+                    hdr = hdr.copy()
+                    hdr.putalpha(hdr.getchannel("A").point(lambda v: round(v * h_alpha)))
+                rgba = frame.convert("RGBA")
+                rgba.alpha_composite(hdr, (0, 0))
+                frame = rgba.convert("RGB")
+        elif variant != "kotoba":
             era_or_ev = (beat.evidence or beat.era or "") if variant == "otona" else (beat.era or "")
             hdr = _top_header_layer(variant, masthead_top, kicker_top, era_or_ev, title_alpha=1.0)
             rgba = frame.convert("RGBA")
@@ -1022,7 +1038,12 @@ def stills_cinema_v3(beats, release, photos, out: Path) -> None:
         for p_i, ph in enumerate(sc_photos):
             base = _render_photo_at(ph, parallax_cache, 0.5, global_shot * 2.5, global_shot, variant) if ph is not None else Image.new("RGB", (W, H), (16, 18, 26))
             frame = _grade_frame(base, variant, global_shot * 4)
-            if variant != "kotoba":
+            if variant == "showa_cinema":
+                if s_idx == 0 and p_i == 0:
+                    rgba = frame.convert("RGBA")
+                    rgba.alpha_composite(_top_header_layer(variant, masthead_top, kicker_top, beat.era or "", title_alpha=1.0), (0, 0))
+                    frame = rgba.convert("RGB")
+            elif variant != "kotoba":
                 era_or_ev = (beat.evidence or beat.era or "") if variant == "otona" else (beat.era or "")
                 rgba = frame.convert("RGBA")
                 rgba.alpha_composite(_top_header_layer(variant, masthead_top, kicker_top, era_or_ev, title_alpha=1.0), (0, 0))
