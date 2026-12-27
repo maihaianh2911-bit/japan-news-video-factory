@@ -1,7 +1,19 @@
-# Thiết kế Khóa Cứng Kênh 11 (`tabi` v3.0) — Du Lịch, Phương Tiện Siêu Kỹ Thuật & Nghịch Lý Thế Giới (`旅と乗り物の裏知識`)
+# KÊNH 11 — Du Lịch, Phương Tiện Siêu Kỹ Thuật & Nghịch Lý Thế Giới (`style: "tabi"` v4.0 Minimalist Aviation & Transit Cinema)
 
 > [!IMPORTANT]
-> **Trạng thái chốt (`26/12/2026`)**: Kênh 11 nâng cấp lên **`"style": "tabi"` v3.0 Safe-Zone (`cx = 486`, `x <= 888 < 920`, `y = 188..1452 < 1480`)**, chấm dứt triệt để lỗi bài 4 cảnh / 9 câu dài lê thê `74` chữ thiếu `value` (như `#381`), bổ sung thẻ đo kỹ thuật trực quan **`scenes[*].tabi.tag`** đi kèm vòng/mũi tên đỏ tự động kẹp trong Safe-Zone `x < 880 < 920`, và khóa cứng **5 Luật Kịch Bản Triệu View** theo nguyên mẫu `@koku_zatugaku` (`9.7M` / `9.1M`), `@MKITJP` (`946K` Aqua-Line · `445K` khách sạn 0 phòng), `@kuruuzudaisuki` (`1.7M`) & `@naruhodo_chiri` (`1.4M–7.7M`).
+> **ĐẠI TU TỐI GIẢN v4.0 (`27/12/2026` — Gỡ Sạch 6 Tầng Rác HUD, Căn Tâm `cx = 540`, Bỏ Hộp Kính Karaoke & Nhịp Rõ `1.15x`)**:
+> 1. **Gỡ sạch 6 tầng chữ chồng chéo:** Tắt hoàn toàn tem góc trái, tiêu đề `value` ghim đỉnh suốt 70 giây, nhãn đo phụ ở Cảnh 1 và dải chữ li ti `【現地データ】`; chỉ hiện **Biển Mở Màn 2 Tầng Xanh–Vàng căn tâm `cx = 540`** ở `cover.jpg` và **Cảnh 1 (`0..~4s`)**, từ Cảnh 2 nhường trọn màn hình cho cận cảnh máy bay, Shinkansen, siêu du thuyền & công trình ngầm.
+> 2. **Bỏ hộp kính mờ lệch trái `cx = 486` & bỏ quét xám karaoke:** Phụ đề `MPLUS1p-Black` (`56–68px`, viền đen dày `12px`, xóa `。、`) nổi tự do đúng tâm **`cx = 540`** (`x < 910`), tự tô **Vàng Hàng Không `#ffd166`** cho thông số kỹ thuật (`400トン`, `時速270キロ`, `14気圧`) và **Đỏ Tín Hiệu `#ff4d4f`** cho từ cực hạn (`爆発`, `禁止`, `罰金`).
+> 3. **Nhịp thuyết minh kỹ thuật rõ ràng + BGM `Presence Mix`:** Hạ tốc độ gấp `1.24x / 0.04s` xuống **`speed: 1.15, line_pause: 0.22, scene_pause: 0.36`**, nhạc nền khám phá rõ nét qua `Presence Mix` (`-30.0 LUFS`).
+
+## 📌 Kênh TikTok Viral Đối Chiếu (Lưu Để Rà Lại)
+
+| Kênh TikTok mẫu | Link trực tiếp | Kỷ lục View / Tương tác | Điểm cốt lõi học & đối chiếu |
+| --- | --- | --- | --- |
+| **`@koku_zatugaku`** | https://www.tiktok.com/@koku_zatugaku | `9,7M` · `9,1M` views (Bí mật kỹ thuật hàng không) | Cận cảnh chi tiết máy bay + con số vật lý cực đoan ngay giây `0.0s` + cú bẻ lái cơ chế tầng 2 ở giữa bài. |
+| **`@MKITJP`** | https://www.tiktok.com/@mkitjp | `946K` (`東京湾アクアライン`) · `445K` (`ゼロ星ホテル`) | Công trình kỳ dị, cao tốc biến mất giữa biển, hậu trường sân bay & khách sạn lạ. |
+| **`@kuruuzudaisuki`** | https://www.tiktok.com/@kuruuzudaisuki | `1,7M` views (Hậu trường siêu du thuyền) | Hệ thống vận hành ngầm dưới đáy tàu du lịch 6.000 khách. |
+| **`@naruhodo_chiri`** | https://www.tiktok.com/@naruhodo_chiri | `7,7M` · `1,4M` views (Luật lạ & vùng cấm thế giới) | Nơi hộ chiếu Nhật bị cấm cửa, thị trấn Bắc Cực cấm chết & luật phạt quốc tế gây sốc. |
 
 ---
 
@@ -11,8 +23,8 @@
 | --- | --- | --- |
 | **Tên kênh chuẩn** | **旅と乗り物の裏知識【世界の謎】** | Bao trọn Hàng không + Shinkansen + Du thuyền + Sân bay/Khách sạn + Luật lạ Thế giới. |
 | **Bộ 4 Con dấu (`"kicker"`)** | `旅と乗り物の裏知識` · `ホテルと空港の謎` · `鉄道と新幹線の謎` · `世界の衝撃雑学` | Khóa cứng trong `tools/video_issue.py` & `TABI_SEALS`. |
-| **Giọng đọc & Tốc độ** | `VOICEVOX:青山龍星` · `pace.speed: 1.22–1.26` · `"voice": 2.4` (`-9.3 dB`) | 100% `"say"` thuần kana (`PURE_SAY_BAD_CHAR_RE`), nhịp cắt nhanh `~3.8s/cảnh`. |
-| **Khung Safe-Zone `v3.0`** | Trục **`cx = 486`** (`x = 36..888 < 920`, `y = 188..1452 < 1480`) | Tiêu đề `MPLUS1p-Black`, hộp phụ đề `60px`, thẻ **`【現地データ】`** (`y = 1394`) và vòng/mũi tên đỏ + thẻ đo **`tabi.tag`** (`x = 40..680, y = 416..464`) nằm gọn 100% trong Safe-Zone. |
+| **Giọng đọc & Tốc độ** | `VOICEVOX:青山龍星` · `pace.speed: 1.14–1.17` (`line_pause: 0.22`, `scene_pause: 0.36`) · `"voice": 2.4` (`-9.3 dB`) | `100%` `"say"` thuần kana, BGM `Presence Mix` `-30.0 LUFS`, nhịp cắt nhanh `~3.8s/cảnh`. |
+| **Khung Safe-Zone `v4.0`** | Trục chính giữa **`cx = 540`** (`x = 175..905 < 920`, `y = 198..1420 < 1480`) | Biển mở màn 2 tầng chỉ hiện Cảnh 1; thân bài chỉ còn phụ đề nổi tự do `MPLUS1p-Black` `cx = 540` không hộp kính mờ. |
 | **Tỷ lệ Hình ảnh (`Nhóm B`)** | Frame `0.0s` = Video `.mp4` 4K chuyển động + **`>= 35%` `file:` AI `9:16` mặt cắt kỹ thuật tàu/máy bay** + **`>= 45%` Video `.mp4` thật** (`>= 15` cú cắt) | Cấm mở bài bằng ảnh tĩnh; cấm nhạc piano đám tang `satie-gymnopedie`. |
 | **Hashtag chuẩn** | `#雑学 #旅行 #飛行機 #新幹線 #海外` | Cấm `#shorts` và cấm biến tên con dấu `#旅と乗り物の裏知識` / `#現地データ` thành hashtag rác. |
 

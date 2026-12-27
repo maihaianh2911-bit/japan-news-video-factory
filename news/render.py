@@ -920,7 +920,7 @@ def caption_chunks(line):
     line = re.sub(r"([0-9０-９])パーセント", r"\g<1>％", line)
     if style.jintai:
         return _jintai_v4_single_line_chunks(line)
-    if style.kagaku or style.yasei or style.ura or style.okane or style.edo or style.shoku or style.jinja or getattr(style, "showa_cinema", False):
+    if style.kagaku or style.yasei or style.ura or style.okane or style.edo or style.shoku or style.jinja or style.tabi or getattr(style, "showa_cinema", False):
         return _kagaku_v4_punch_chunks(line)
     if style.koshitsu:
         from .koshitsu import split_koshitsu_sub_chunks
@@ -2541,27 +2541,23 @@ def jintai_shade():
 
 @lru_cache(maxsize=1)
 def tabi_shade():
-    """"tabi": C1-smooth deep horizon-navy top & bottom veil so white/gold MPLUS1p-Black typography and the 現地データ card
-    stay 100% legible over bright clouds, white airliner hulls, cruise decks, or sunny skies while keeping central y = 485..1185 vivid."""
+    """"tabi" v4.0: clean minimalist horizon-navy vignette leaving central aircraft, Shinkansen & megastructures vivid."""
     col = Image.new("L", (1, H), 0)
     px = col.load()
     for y in range(H):
-        if y <= 158:
-            a = 198
-        elif y < 485:
-            t = (y - 158) / 327.0
-            s = t * t * (3.0 - 2.0 * t)
-            a = round(198 * (1.0 - s))
-        elif y <= 1185:
-            a = 0
-        elif y < 1518:
-            t = (y - 1185) / 333.0
-            s = t * t * (3.0 - 2.0 * t)
-            a = round(214 * s)
-        else:
-            t = (y - 1518) / max(1.0, H - 1 - 1518)
-            a = 214 + round(14 * (t * t * (3.0 - 2.0 * t)))
-        px[0, y] = min(228, a)
+        a = 0.0
+        if y < 235:
+            t = 1.0 - y / 235.0
+            a = 58.0 * (t * t)
+        elif 1120 <= y <= 1460:
+            mid_d = abs(y - 1315.0) / 180.0
+            if mid_d < 1.0:
+                s = 1.0 - mid_d
+                a = 94.0 * (s * s * (3.0 - 2.0 * s))
+        elif y > 1520:
+            t = min(1.0, (y - 1520) / 390.0)
+            a = 102.0 * (t * t)
+        px[0, y] = min(118, round(a))
     shade = Image.new("RGBA", (W, H), (7, 15, 28, 255))
     shade.putalpha(col.resize((W, H), Image.Resampling.BILINEAR))
     return shade
@@ -4623,6 +4619,10 @@ class Scene:
             self.background = Image.new("RGB", (W, H), (12, 8, 6))
             text_layer = Image.new("RGBA", (1, 1), (0, 0, 0, 0))
             self.parts = []
+        elif style.tabi:   # tabi v4.0 Aviation & Megastructure Cinema: zero persistent top seal/value clutter, zero bottom ribbon
+            self.background = Image.new("RGB", (W, H), (7, 15, 28))
+            text_layer = Image.new("RGBA", (1, 1), (0, 0, 0, 0))
+            self.parts = []
         elif style.kiroku:   # the first scene opens on the title card
             self.background, text_layer, self.parts = kiroku_layout(beat, release, bool(self.photos), index == 0,
                                                                     self.photos)
@@ -4899,7 +4899,12 @@ class Scene:
                     t_list = (self.release.extra or {}).get("scene_tabis") or ()
                     t_cfg = t_list[self.index] if self.index < len(t_list) else None
                     if isinstance(t_cfg, dict) and self.shown[0] == int(t_cfg.get("pic", 0)):
-                        frame = draw_tabi_callout(frame, t_cfg)
+                        clean_t_cfg = {k: v for k, v in t_cfg.items() if k != "tag"} if self.index == 0 else t_cfg
+                        frame = draw_tabi_callout(frame, clean_t_cfg)
+                    if self.index == 0:
+                        rem = max(0.0, self.end - moment)
+                        alpha_h = clamp(rem / 0.25, 0.0, 1.0) if self.end > 0.5 else 1.0
+                        frame = draw_tabi_v4_hook_banner(frame, self.release, self.beat, alpha=alpha_h)
                 elif style.jintai:
                     # jintai v4.0 (@buzzskeleton 36.3K-share layout): 2-tier Curiosity Hook Banner ONLY in Scene 1 (0..~4s);
                     # Scenes 2..N stay 100% clean unobstructed 3D Glass Anatomy with zero red circles or floating tags.
@@ -4922,7 +4927,7 @@ class Scene:
                         rem = max(0.0, self.end - moment)
                         alpha_h = clamp(rem / 0.25, 0.0, 1.0) if self.end > 0.5 else 1.0
                         frame = draw_jinja_v4_hook_banner(frame, self.release, self.beat, alpha=alpha_h)
-                top_note = "" if (style.kagaku or style.jintai or style.edo or style.shoku or style.jinja or (is_clean_2tier_style() and self.beat.value)) else (photo.note or (
+                top_note = "" if (style.kagaku or style.jintai or style.edo or style.shoku or style.jinja or style.tabi or (is_clean_2tier_style() and self.beat.value)) else (photo.note or (
                     self.beat.headline if (not self.beat.value and (style.yasei or style.mukashi
                                                                     or style.okane or style.shoku or style.jinja
                                                                     or style.edo or style.tabi)) else ""
@@ -6396,6 +6401,130 @@ def draw_jinja_v4_cover(base_frame: Image.Image, release, beats) -> Image.Image:
     return cov
 
 
+_TABI_DANGER_RE = re.compile(r"爆発|墜落|水没|禁止|罰金|危険|絶対|消える|緊急|脱線|崩壊|NG")
+
+
+def draw_tabi_v4_hook_banner(frame: Image.Image, release, beat=None, y_top: int = 198, alpha: float = 1.0) -> Image.Image:
+    """Centered (cx=540, x < 914) 2-Tier Aviation/Transit/World Opening Banner shown ONLY on cover.jpg & Scene 1 (0..~4s)."""
+    if alpha <= 0.01:
+        return frame
+    mh = (getattr(release, "masthead", "") or "").strip()
+    if mh and "\n" in mh:
+        r_list = [r.strip().rstrip("。、") for r in mh.splitlines() if r.strip()]
+        row1, row2 = r_list[0], r_list[1] if len(r_list) >= 2 else ""
+    else:
+        row1 = (getattr(release, "kicker", "") or "旅と乗り物の裏知識").strip()
+        src = ((beat.value if beat and beat.value else "") or getattr(release, "title", "") or "乗り物の秘密").split("—")[0]
+        if "…" in src:
+            src = src.split("…")[-1].strip()
+        row2 = src[:15].rstrip("。、")
+    overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(overlay)
+    cx = W // 2
+
+    sz1 = 38
+    f1 = tabi_font(sz1)
+    while sz1 > 28 and f1.getlength(row1) > 650:
+        sz1 -= 2
+        f1 = tabi_font(sz1)
+    w1 = round(f1.getlength(row1)) + 48
+    h1 = sz1 + 22
+    x1_0 = cx - w1 // 2
+    draw.rounded_rectangle((x1_0, y_top, x1_0 + w1, y_top + h1), radius=8, fill=(14, 116, 178, 246))
+    draw.text((cx, y_top + h1 // 2), row1, font=f1, fill="#ffffff", anchor="mm", stroke_width=2, stroke_fill="#04243b")
+
+    if row2:
+        sz2 = 58
+        f2 = tabi_font(sz2)
+        while sz2 > 36 and f2.getlength(row2) > 696:
+            sz2 -= 2
+            f2 = tabi_font(sz2)
+        w2 = round(f2.getlength(row2)) + 46
+        h2 = sz2 + 28
+        y2 = y_top + h1 + 8
+        x2_0 = cx - w2 // 2
+        draw.rounded_rectangle((x2_0, y2, x2_0 + w2, y2 + h2), radius=10, fill=(6, 13, 26, 236))
+        draw.text((cx, y2 + h2 // 2), row2, font=f2, fill="#ffd166", anchor="mm", stroke_width=6, stroke_fill="#000000")
+
+    if alpha < 0.999:
+        overlay = faded(overlay, alpha)
+    out = frame.convert("RGBA")
+    out.alpha_composite(overlay)
+    return out.convert("RGB")
+
+
+@lru_cache(maxsize=256)
+def _tabi_v4_sub_layer(caption: str, keywords_key: tuple) -> tuple[Image.Image, int]:
+    """Pre-render centered (cx=540, x < 914) MPLUS1p-Black transit/world subtitle (zero glass box, zero gray karaoke wipe)."""
+    rows = [r.strip().rstrip("。、，") for r in caption.splitlines() if r.strip().rstrip("。、，")] or [caption.strip()]
+    longest = max((len(r) for r in rows), default=1)
+    size = 68 if (len(rows) == 1 and longest <= 10) else (62 if longest <= 12 else 56)
+    max_row_w = 700
+    face = tabi_font(size)
+    while size > 42 and any(face.getlength(r) > max_row_w for r in rows):
+        size -= 2
+        face = tabi_font(size)
+    step = size + 18
+    pad = 38
+    box_h = step * len(rows) + pad * 2
+    cx = W / 2.0
+
+    auto_nums = tuple(m.group(0) for r in rows for m in KAGAKU_AUTO_NUM_RE.finditer(r))
+    rank_hits = tuple(m.group(0) for r in rows for m in re.finditer(r"[1-5１-５]つ目|第[1-5１-５一二三]位", r))
+    danger_hits = tuple(m.group(0) for r in rows for m in _TABI_DANGER_RE.finditer(r))
+    merged_kw = tuple(sorted({*keywords_key, *auto_nums, *rank_hits, *danger_hits}, key=len, reverse=True))
+
+    layer = Image.new("RGBA", (W, box_h), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    stroke_w = max(12, round(size * 0.18))
+    global KEYWORDS
+    saved_kw = KEYWORDS
+    KEYWORDS = merged_kw
+    try:
+        for idx, row in enumerate(rows):
+            ry = pad + idx * step
+            rx0 = cx - face.getlength(row) / 2.0
+            rtop = ry - face.getbbox(row, anchor="la")[1]
+            spans = marked_spans(row)
+            cur_x = rx0
+            places = []
+            for seg_w, is_kw in spans:
+                places.append((cur_x, seg_w, is_kw))
+                cur_x += face.getlength(seg_w)
+            for sx, seg_w, _ in places:
+                draw.text((sx, rtop), seg_w, font=face, fill="#040812", anchor="la",
+                          stroke_width=stroke_w, stroke_fill="#040812")
+            for sx, seg_w, is_kw in places:
+                col = "#ff4d4f" if (is_kw and _TABI_DANGER_RE.search(seg_w)) else ("#ffd166" if is_kw else "#ffffff")
+                draw.text((sx, rtop), seg_w, font=face, fill=col, anchor="la")
+    finally:
+        KEYWORDS = saved_kw
+    return shadowed(layer, spread=9, strength=0.88, drop=5), box_h
+
+
+def draw_tabi_v4_subtitle(image: Image.Image, caption: str, age: float = 1.0):
+    text_clean = _kagaku_v4_wrap_beat(caption) if ("\n" not in caption and len(caption) > 12) else caption
+    art, box_h = _tabi_v4_sub_layer(text_clean, tuple(KEYWORDS))
+    cy = 1328
+    if age < 0.07:
+        u = clamp(age / 0.07, 0.0, 1.0)
+        sc = 1.04 - 0.04 * ease(u)
+        sw, sh = max(2, round(W * sc)), max(2, round(box_h * sc))
+        scaled = art.resize((sw, sh), Image.Resampling.BILINEAR)
+        image.paste(scaled, ((W - sw) // 2, round(cy - sh / 2)), scaled)
+        return
+    image.paste(art, (0, round(cy - box_h / 2)), art)
+
+
+def draw_tabi_v4_cover(base_frame: Image.Image, release, beats) -> Image.Image:
+    cov = ImageEnhance.Contrast(ImageEnhance.Color(base_frame.convert("RGB")).enhance(1.07)).enhance(1.05)
+    cov = draw_tabi_v4_hook_banner(cov, release, beats[0] if beats else None, y_top=198, alpha=1.0)
+    if beats and beats[0].lines:
+        first_c = caption_chunks(beats[0].lines[0])[0]
+        draw_tabi_v4_subtitle(cov, first_c, age=1.0)
+    return cov
+
+
 def draw_captions(image, caption, age=1.0, span=None, marks=()):
     """`span`: how long the caption is spoken; with "fx": text it then darkens as it is read (`marks`: when the
     voice reaches which part of it, see voice.Caption)."""
@@ -6409,6 +6538,8 @@ def draw_captions(image, caption, age=1.0, span=None, marks=()):
         return draw_shoku_v4_subtitle(image, caption, age=age)
     if style.jinja:
         return draw_jinja_v4_subtitle(image, caption, age=age)
+    if style.tabi:
+        return draw_tabi_v4_subtitle(image, caption, age=age)
     if is_clean_2tier_style():
         return draw_kagaku_caption(image, caption, age=age, span=span, marks=marks)
     if style.mochi:
@@ -6645,6 +6776,9 @@ def draw_nazo_quote(image, line, age, hook):
     if style.jinja:
         first_beat = _kagaku_v4_punch_chunks(line)[0] if line.strip() else line
         return draw_jinja_v4_subtitle(image, first_beat, age=age)
+    if style.tabi:
+        first_beat = _kagaku_v4_punch_chunks(line)[0] if line.strip() else line
+        return draw_tabi_v4_subtitle(image, first_beat, age=age)
     if is_clean_2tier_style():
         _, bg_rgba, _, _, mark_hex = _clean_2tier_palette()
         is_k2 = bool(style.kagaku or style.jintai or style.edo or style.shoku or style.jinja or style.tabi)
@@ -7319,13 +7453,13 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
         quotes = [None] * len(captions)
     if style.fushi:   # "fushi": the cover tells the hook; no line is printed as a quote
         quotes = [None] * len(captions)
-    if style.kagaku or style.jintai or style.edo or style.shoku or style.jinja:  # v4.0: opening line plays as full-clause floating subtitles + dedicated high-CTR cover
+    if style.kagaku or style.jintai or style.edo or style.shoku or style.jinja or style.tabi:  # v4.0: opening line plays as full-clause floating subtitles + dedicated high-CTR cover
         quotes = [None] * len(captions)
     QUOTE_ON = bool(quotes[0])
     cover = scenes[0].render(min(1.5, intervals[0][1] * 0.3))
     QUOTE_ON = False
     scenes[0].__dict__.pop("quiet_until", None)   # the cover must not hold back the first scene's text
-    _SCENE_HAS_RIBBON = bool(beats and beats[0].evidence and style.tabi)
+    _SCENE_HAS_RIBBON = False
     if style.kagaku:
         cover = draw_kagaku_v4_cover(cover, release, beats)
     elif style.jintai:
@@ -7336,6 +7470,8 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
         cover = draw_shoku_v4_cover(cover, release, beats)
     elif style.jinja:
         cover = draw_jinja_v4_cover(cover, release, beats)
+    elif style.tabi:
+        cover = draw_tabi_v4_cover(cover, release, beats)
     elif board:
         board.draw(cover, min(1.5, intervals[0][1] * 0.3), captions[0].text, 1.0, *board.BOARD.cues[0])
     elif quotes[0]:

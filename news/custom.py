@@ -2393,17 +2393,26 @@ def tabi_problems(data, extra_caption=""):
             problems.append('scene 1, line 1: "tabi" v3.0 hook must open directly with a concrete number, physical contrast, or engineering/world mystery')
         if len(scenes) < 6:
             problems.append(f'"tabi" v3.0 requires >= 6 brisk scenes (killing 4-scene/9-line slow scripts), got {len(scenes)}')
-        if sum(1 for sc in scenes if str(sc.get("evidence") or "").strip()) < 2:
+        v4_tabi = isinstance(data.get("date"), str) and data["date"] >= "2026-12-29" and not data.get("trial")
+        if not v4_tabi and sum(1 for sc in scenes if str(sc.get("evidence") or "").strip()) < 2:
             problems.append('"tabi" v3.0 requires >= 2 scenes carrying bottom 【現地データ】 "evidence" tags')
         pace_tb = data.get("pace") if isinstance(data.get("pace"), dict) else {}
-        spd_tb = float(pace_tb.get("speed", 1.20))
-        if not (1.20 <= spd_tb <= 1.28):
-            problems.append(f'"tabi" v3.0 requires brisk VOICEVOX pace.speed in 1.20..1.28 (got {spd_tb})')
+        spd_tb = float(pace_tb.get("speed", 1.15))
+        if not (1.10 <= spd_tb <= 1.28):
+            problems.append(f'"tabi" requires VOICEVOX pace.speed in 1.10..1.28 (recommended 1.14-1.17; got {spd_tb})')
+        if v4_tabi:
+            lp_tb = float(pace_tb.get("line_pause", 0.22))
+            sp_tb = float(pace_tb.get("scene_pause", 0.36))
+            if spd_tb > 1.19 or lp_tb < 0.16 or sp_tb < 0.26:
+                problems.append(
+                    f'"tabi" v4.0 engineering cadence lock requires clear natural pauses '
+                    f'(speed <= 1.19, line_pause >= 0.16, scene_pause >= 0.26; recommended 1.15 / 0.22 / 0.36, got {spd_tb} / {lp_tb} / {sp_tb})'
+                )
         tb_spoken: list[str] = []
         tb_says: list[str] = []
         for s_i, sc in enumerate(scenes, 1):
             val_tb = str(sc.get("value") or "").strip()
-            if not val_tb or len(val_tb) > 15 or "｜" in val_tb:
+            if not v4_tabi and (not val_tb or len(val_tb) > 15 or "｜" in val_tb):
                 problems.append(f'scene {s_i}: "tabi" v3.0 requires concise 1-row top HUD "value" <= 15 chars without "｜" (got {val_tb!r})')
             for l_i, ln in enumerate(sc.get("lines") or [], 1):
                 t_val = (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
@@ -2417,6 +2426,8 @@ def tabi_problems(data, extra_caption=""):
                 for pr_t in TABI_PREACHY_ENDINGS:
                     if pr_t in t_val:
                         problems.append(f'scene {s_i}, line {l_i}: "tabi" v3.0 bans travel-brochure cliché {pr_t!r}')
+                if v4_tabi and t_val.lstrip("「『 ").startswith("ちなみに"):
+                    problems.append(f'scene {s_i}, line {l_i}: "tabi" v4.0 bans momentum-killing "ちなみに…" filler')
         for where, txt in text_chunks:
             for car_ov in TABI_OKANE_OVERLAP:
                 if car_ov in txt:
@@ -2426,13 +2437,16 @@ def tabi_problems(data, extra_caption=""):
                 if map_ov in txt:
                     prefix = "caption: " if where == "caption" else f"{where}: "
                     problems.append(f'{prefix}"tabi" v3.0 bans domestic prefecture-border quiz topic {map_ov!r} (belongs to Channel 14 chiri)')
-        if len(tb_spoken) < 15:
-            problems.append(f'"tabi" v3.0 requires >= 15 brisk spoken lines, got {len(tb_spoken)}')
+        min_tb_lines = 14 if spd_tb <= 1.19 else 15
+        if len(tb_spoken) < min_tb_lines:
+            problems.append(f'"tabi" requires >= {min_tb_lines} spoken lines, got {len(tb_spoken)}')
         tot_tbc = len("".join(tb_spoken))
         tot_tbm = _count_say_moras("".join(tb_says))
-        if tot_tbc < 490 or tot_tbm < 620:
+        min_tbc = 440 if spd_tb <= 1.19 else 490
+        min_tbm = 550 if spd_tb <= 1.19 else 620
+        if tot_tbc < min_tbc or tot_tbm < min_tbm:
             problems.append(
-                f'"tabi" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
+                f'"tabi" 1-minute monetization lock requires >= {min_tbc} spoken chars and >= {min_tbm} pure-kana "say" moras '
                 f'(got {tot_tbc} chars, {tot_tbm} moras)'
             )
         tb_blob = " ".join(tb_spoken)
