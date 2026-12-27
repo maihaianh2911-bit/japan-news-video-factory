@@ -1943,17 +1943,26 @@ def shoku_problems(data, extra_caption=""):
             problems.append('scene 1, line 1: "shoku" v3.0 hook must open directly with a concrete food contrast, number, label fact, quote, or myth-reversal (no bland preamble)')
         if len(scenes) < 6:
             problems.append(f'"shoku" v3.0 requires >= 6 brisk scenes, got {len(scenes)}')
-        if sum(1 for sc in scenes if str(sc.get("evidence") or "").strip()) < 2:
+        v4_shoku = isinstance(data.get("date"), str) and data["date"] >= "2026-12-29" and not data.get("trial")
+        if not v4_shoku and sum(1 for sc in scenes if str(sc.get("evidence") or "").strip()) < 2:
             problems.append('"shoku" v3.0 requires >= 2 scenes carrying bottom 【原材料チェック】 "evidence" tags')
         pace_sh = data.get("pace") if isinstance(data.get("pace"), dict) else {}
-        spd_sh = float(pace_sh.get("speed", 1.20))
-        if not (1.20 <= spd_sh <= 1.28):
-            problems.append(f'"shoku" v3.0 requires brisk VOICEVOX pace.speed in 1.20..1.28 (got {spd_sh})')
+        spd_sh = float(pace_sh.get("speed", 1.15))
+        if not (1.10 <= spd_sh <= 1.28):
+            problems.append(f'"shoku" requires VOICEVOX pace.speed in 1.10..1.28 (recommended 1.14-1.17; got {spd_sh})')
+        if v4_shoku:
+            lp_sh = float(pace_sh.get("line_pause", 0.22))
+            sp_sh = float(pace_sh.get("scene_pause", 0.36))
+            if spd_sh > 1.19 or lp_sh < 0.16 or sp_sh < 0.26:
+                problems.append(
+                    f'"shoku" v4.0 clear 40-75+ health cadence lock requires natural pauses '
+                    f'(speed <= 1.19, line_pause >= 0.16, scene_pause >= 0.26; recommended 1.15 / 0.22 / 0.36, got {spd_sh} / {lp_sh} / {sp_sh})'
+                )
         sh_spoken: list[str] = []
         sh_says: list[str] = []
         for s_i, sc in enumerate(scenes, 1):
             val_sh = str(sc.get("value") or "").strip()
-            if not val_sh or len(val_sh) > 15 or "｜" in val_sh:
+            if not v4_shoku and (not val_sh or len(val_sh) > 15 or "｜" in val_sh):
                 problems.append(f'scene {s_i}: "shoku" v3.0 requires concise 1-row top HUD "value" <= 15 chars without "｜" (got {val_sh!r})')
             for l_i, ln in enumerate(sc.get("lines") or [], 1):
                 t_val = (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
@@ -1967,13 +1976,18 @@ def shoku_problems(data, extra_caption=""):
                 for pr_s in SHOKU_PREACHY_ENDINGS:
                     if pr_s in t_val:
                         problems.append(f'scene {s_i}, line {l_i}: "shoku" v3.0 bans Home-Ec brochure cliché {pr_s!r}')
-        if len(sh_spoken) < 15:
-            problems.append(f'"shoku" v3.0 requires >= 15 brisk spoken lines, got {len(sh_spoken)}')
+                if v4_shoku and t_val.lstrip("「『 ").startswith("ちなみに"):
+                    problems.append(f'scene {s_i}, line {l_i}: "shoku" v4.0 bans momentum-killing "ちなみに…" filler')
+        min_sh_lines = 14 if spd_sh <= 1.19 else 15
+        if len(sh_spoken) < min_sh_lines:
+            problems.append(f'"shoku" requires >= {min_sh_lines} spoken lines, got {len(sh_spoken)}')
         tot_shc = len("".join(sh_spoken))
         tot_shm = _count_say_moras("".join(sh_says))
-        if tot_shc < 490 or tot_shm < 620:
+        min_shc = 440 if spd_sh <= 1.19 else 490
+        min_shm = 550 if spd_sh <= 1.19 else 620
+        if tot_shc < min_shc or tot_shm < min_shm:
             problems.append(
-                f'"shoku" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
+                f'"shoku" 1-minute monetization lock requires >= {min_shc} spoken chars and >= {min_shm} pure-kana "say" moras '
                 f'(got {tot_shc} chars, {tot_shm} moras)'
             )
         sh_blob = " ".join(sh_spoken)

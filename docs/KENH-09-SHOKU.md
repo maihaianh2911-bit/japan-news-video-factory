@@ -1,10 +1,17 @@
-# Thiết kế Khóa Cứng Kênh 9 (`shoku` v3.0) — Soi Nhãn Mặt Sau Siêu Thị, Thực Phẩm "Giả" & Khoa Học Trường Thọ 40–75+ (`食と健康の裏知識`)
+# KÊNH 9 — Soi Nhãn Mặt Sau Siêu Thị, Thực Phẩm "Giả" & Khoa Học Trường Thọ 40–75+ (`style: "shoku"` v4.0 Minimalist Food Cinema)
 
 > [!IMPORTANT]
-> **Trạng thái chốt (`26/12/2026`)**: Kênh 9 được nâng cấp lên **`"style": "shoku"` v3.0 Safe-Zone (`cx = 486`, `x <= 888 < 920`, `y = 188..1452 < 1480`)**, bỏ dứt điểm các bài mẹo nội trợ hiển nhiên kiểu giờ học Gia chính (`ブロッコリー茹で方`, `鶏肉の水洗い` sập full-watch `< 3%`) để dồn 100% hỏa lực vào **3 mỏ triệu view đã kiểm chứng trên TikTok Nhật**:
-> 1. **Lật mặt sau bao bì siêu thị & Thực phẩm "Giả" hợp pháp** (benchmark `#228` của chính kênh đạt `10.7%` full-watch + `Nurse chacha` *絶対買ってはいけない偽物チーズ / フェイク豆腐 / 偽物キムチ / サバ缶* + `みきみき` `9,173` tim *一番危険な添加物*).
-> 2. **Nghiên cứu đoàn hệ 10 vạn người phá vỡ ngộ nhận ăn uống – tuổi thọ** (benchmark `@cutodenhoiiii` **`994.1K` view · `7,002` lượt lưu** *酒飲みでも長生きする人がしてる意外な共通点5つ — 11万人追跡で死亡リスク4割減*).
-> 3. **Phản ứng hóa học & Sai lầm kết hợp thực phẩm phá gan/mạch máu trong bếp Nhật**.
+> **ĐẠI TU TỐI GIẢN v4.0 (`27/12/2026` — Gỡ Rác 5 Tầng, Căn Tâm `cx = 540`, Bỏ Hộp Nâu Karaoke & Nhịp Rõ `1.15x`)**:
+> 1. **Gỡ sạch 5 tầng chữ chen chúc:** Tắt hoàn toàn tem góc trái, tiêu đề `value` ghim đỉnh suốt 70 giây và dải chữ li ti `【原材料チェック】`; chỉ hiện **Biển Mở Màn 2 Tầng Đỏ–Vàng căn tâm `cx = 540`** trên `cover.jpg` và **Cảnh 1 (`0..~4s`)**, từ Cảnh 2 nhường trọn màn hình cho cận cảnh món ăn & nhãn thành phần mặt sau.
+> 2. **Bỏ hộp kính nâu lệch trái `cx = 486`, bỏ quét xám karaoke & gộp cụm dẫn ngắn (`そして3つ目が、`):** Phụ đề tròn đậm `MPLUSRounded1c-ExtraBold` (`58–70px`, viền đen dày `12px`, xóa `。、`) nổi tự do đúng tâm **`cx = 540`** (`x < 910`), tự tô **Vàng Hổ Phách `#ffc53d`** cho số liệu/vạch `／` và **Đỏ San Hô `#ff4d4f`** cho chất phụ gia/cảnh báo.
+> 3. **Nhịp đọc rõ ràng cho tệp `40–75+` + BGM `Presence Mix`:** Hạ tốc độ gấp `1.24x / 0.04s` xuống **`speed: 1.15, line_pause: 0.22, scene_pause: 0.36`** và nâng nhạc nền rõ nét qua `Presence Mix` (`-30.0 LUFS`).
+
+## 📌 Kênh TikTok Viral Đối Chiếu (Lưu Để Rà Lại)
+
+| Kênh TikTok mẫu | Link / Nguồn đối chiếu | Kỷ lục View / Save | Điểm cốt lõi học & đối chiếu |
+| --- | --- | --- | --- |
+| **`@cutodenhoiiii`** | https://www.tiktok.com/@cutodenhoiiii | `994,1K` views (**`7.002` lượt lưu** — `酒飲みでも長生きする人の共通点5つ`) | Nghiên cứu đoàn hệ `10〜11万人` phá vỡ ngộ nhận ăn uống – tuổi thọ (`死亡リスク4割減`), kích thích tệp `40–75+` bấm Lưu cực mạnh. |
+| **`Nurse chacha` / `みきみき`** | Từ khóa TikTok: `スーパー 裏面 偽物食品` / `食品添加物 スラッシュ` | Top hits `9.173+` likes dòng soi nhãn mặt sau | Lật mặt sau bao bì siêu thị (`／`スラッシュ, `乳等を主要原料とする食品`, `無塩せき`), tuyệt đối không nêu tên thương hiệu (`0%` brand name). |
 
 ---
 
@@ -14,8 +21,8 @@
 | --- | --- | --- |
 | **Tên kênh chuẩn** | **食と健康の裏知識【原材料チェック】** | Gắn thẳng hành động "lật mặt sau soi nhãn" (`原材料チェック`) kích thích tỷ lệ Save cực cao ở tệp 35–75+. |
 | **Con dấu (`"kicker"`)** | `食と健康の裏知識` | Khóa cứng trong `tools/video_issue.py` (`SEALS["食と健康の裏知識"] = {9}`). |
-| **Giọng đọc & Tốc độ** | `VOICEVOX:青山龍星` · `pace.speed: 1.22–1.26` · `"voice": 2.4` (`-9.3 dB`) | Nhịp đọc đanh gọn `0.04s / 0.10s`, 100% `"say"` thuần kana (`PURE_SAY_BAD_CHAR_RE`). |
-| **Khung Safe-Zone `v3.0`** | Trục **`cx = 486`** (`x = 36..888 < 920`, `y = 188..1452 < 1480`) | Toàn bộ Tiêu đề `MPLUSRounded1c-ExtraBold`, hộp kính mờ phụ đề `60px` lẫn thẻ **`【原材料チェック】`** (`y = 1394`) né sạch 100% cột nút Like/Save bên phải. |
+| **Giọng đọc & Tốc độ** | `VOICEVOX:青山龍星` · `pace.speed: 1.14–1.17` (`line_pause: 0.22`, `scene_pause: 0.36`) · `"voice": 2.4` (`-9.3 dB`) | Nhịp đọc đĩnh đạc rõ ràng cho khán giả `40–75+` + BGM `Presence Mix` `-30.0 LUFS`, `100%` `"say"` thuần kana. |
+| **Khung Safe-Zone `v4.0`** | Trục chính giữa **`cx = 540`** (`x = 175..905 < 920`, `y = 198..1420 < 1480`) | Biển Hook 2 tầng chỉ hiện Cảnh 1; thân bài chỉ còn phụ đề nổi tự do `MPLUSRounded1c-ExtraBold` `cx = 540` không hộp kính mờ. |
 | **Tỷ lệ Hình ảnh (`Nhóm B`)** | Frame `0.0s` = Video `.mp4` B-roll chuyển động + **`>= 45%` `file:` AI/clip căn bếp & mặt sau nhãn Nhật `9:16`** + ảnh món Nhật thật (`>= 15` cú cắt) | Cấm ảnh bếp Tây Âu/Mỹ, cấm lộ logo/tên thương hiệu thật (`SHOKU_BRAND_TABOO`). |
 | **Hashtag chuẩn** | `#食と健康 #食品添加物 #スーパー #健康雑学 #長寿` | Cấm `#shorts` và cấm biến tên dấu `#食と健康の裏知識` / `#原材料チェック` thành hashtag rác. |
 
