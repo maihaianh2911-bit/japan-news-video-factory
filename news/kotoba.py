@@ -53,7 +53,11 @@ FALLBACK_SANS = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
 NO_HEAD = set("、，。．」』）】！？!?ー〜…・っゃゅょぁぃぅぇぉゎッャュョァィゥェォヮ")
 NO_TAIL = set("「『（【")
 RANK_RE = re.compile(r"^(?:そして|特に)?(?:第?[0-9０-９一二三四五六七八九十]+位|[1-9１-９]つ目|[①②③④⑤])")
-POSTER_BADGE_RE = re.compile(r"^(?:TOP|ワースト)\s*[0-9０-９]+$|^[0-9０-９]+選$|^[0-9０-９]+段階$", re.I)
+POSTER_BADGE_RE = re.compile(
+    r"^(?:TOP|ワースト)\s*[0-9０-９]+$|^[0-9０-９]+選$|^[0-9０-９]+段階$"
+    r"|^[0-9０-９]+つの(?:サイン|特徴|習慣|行動|言葉|共通点|秘密|理由|心理|法則)$|^決定的な違い$",
+    re.I,
+)
 POSTER_STAMP_RE = re.compile(r"^【([^】]{2,8})】$")
 PURE_SAY_BAD_RE = re.compile(r"[\u4e00-\u9fffA-Za-z0-9０-９]")
 
@@ -396,8 +400,9 @@ def _cached_glass_pill_rows(clean: str, variant: str, fill_hex: str, keywords: t
         font_path = _pick_font_path("gothic")
         max_c = 12
         base_sz = 64
-        max_row_px = 708
-        sw = 5.0
+        max_row_px = 684
+        sw = 5.4
+        clean = clean.rstrip("。、，")
     elif variant == "otona":
         font_path = _pick_font_path("mincho")
         max_c = 14
@@ -412,7 +417,28 @@ def _cached_glass_pill_rows(clean: str, variant: str, fill_hex: str, keywords: t
         sw = 8.6
         clean = clean.rstrip("。、，")
 
-    rows = tuple(r.rstrip("。、，") if variant == "showa_cinema" else r for r in _wrap_japanese(clean, max_chars=max_c, max_rows=2 if variant == "showa_cinema" else 3))
+    raw_wrapped = _wrap_japanese(clean, max_chars=max_c, max_rows=2 if variant == "showa_cinema" else 3)
+    if variant == "kotoba":
+        fixed_rows: list[str] = []
+        for rw in raw_wrapped:
+            rw_c = rw.rstrip("。、，")
+            if len(rw_c) > 14 and len(fixed_rows) < 3:
+                mid = len(rw_c) // 2
+                best_k = mid
+                for off in range(0, 5):
+                    for cand in (mid + off, mid - off):
+                        if 4 <= cand <= len(rw_c) - 4 and rw_c[cand] not in NO_HEAD and rw_c[cand - 1] not in NO_TAIL:
+                            best_k = cand
+                            break
+                    else:
+                        continue
+                    break
+                fixed_rows.extend([rw_c[:best_k], rw_c[best_k:]])
+            elif rw_c:
+                fixed_rows.append(rw_c)
+        rows = tuple(fixed_rows[:3]) or (clean,)
+    else:
+        rows = tuple(r.rstrip("。、，") if variant == "showa_cinema" else r for r in raw_wrapped)
     min_sz = 42 if variant == "kotoba" else 38
     while base_sz > min_sz and any(measure_text(r, font_path, base_sz) > max_row_px for r in rows):
         base_sz -= 2
@@ -501,6 +527,11 @@ def _draw_glass_pill_caption(frame: Image.Image, text: str, variant: str, fill_h
         pill_w = min(max_pill_w, max(320, max_rw + 36))
         pill_cx = 540
         x0 = max(172, min(908 - pill_w, pill_cx - pill_w // 2))
+    elif variant == "kotoba":
+        max_pill_w = 736
+        pill_w = min(max_pill_w, max(340, max_rw + 42))
+        pill_cx = 540
+        x0 = max(172, min(908 - pill_w, pill_cx - pill_w // 2))
     else:
         pill_cx = SHOWA_SAFE_CX
         x0 = max(44, min(SHOWA_SAFE_RIGHT - pill_w, pill_cx - pill_w // 2))
@@ -586,11 +617,11 @@ def _draw_center_hook(frame: Image.Image, text: str, age: float, poster_title: s
     has_badge = len(rows) >= 2 and bool(POSTER_BADGE_RE.match(rows[-1]))
     body_rows = rows[:-1] if has_badge else rows
     sz = 72
-    while sz > 46 and any(measure_text(r, font_path, sz) > 712 for r in body_rows):
+    while sz > 46 and any(measure_text(r, font_path, sz) > 684 for r in body_rows):
         sz -= 2
-    badge_sz = min(100, sz + 26)
+    badge_sz = min(98, sz + (26 if len(rows[-1]) <= 5 else 14))
     if has_badge:
-        while badge_sz > 58 and measure_text(rows[-1], font_path, badge_sz) > 712:
+        while badge_sz > 54 and measure_text(rows[-1], font_path, badge_sz) > 684:
             badge_sz -= 2
 
     pop = ease(min(1.0, max(0.0, age / 0.16)))
@@ -598,7 +629,10 @@ def _draw_center_hook(frame: Image.Image, text: str, age: float, poster_title: s
     for idx, r in enumerate(rows):
         is_last_badge = has_badge and idx == len(rows) - 1
         if is_last_badge:
-            r_sz, col, sw = badge_sz, "#ff2a2a", 9.0
+            is_rank_tag = bool(re.match(r"^(?:TOP|ワースト)\s*[0-9０-９]+$|^[0-9０-９]+選$", r, re.I))
+            r_sz = badge_sz
+            col = "#ff2a2a" if is_rank_tag else "#ffd43b"
+            sw = 9.0
             gap = r_sz + 26
         elif has_badge:
             r_sz, sw = sz, 8.0
@@ -625,6 +659,7 @@ def _draw_center_hook(frame: Image.Image, text: str, age: float, poster_title: s
     total_h = sum(g for _, g in rendered)
     y_cur = max(210, min(1450 - total_h, 975 - total_h // 2 + int(round(14 * (1.0 - pop)))))
     rgba = frame.convert("RGBA")
+    max_im_w = max((im.width for im, _ in rendered), default=520)
     if stamp_txt:
         st_im = render_japanese_line_rgba(stamp_txt, font_path, 34, fill="#fff8eb", stroke_fill="#5c0808", stroke_width=0.0, shadow_blur=0.0, pad=6)
         sw_box, sh_box = st_im.width + 32, st_im.height + 16
@@ -633,9 +668,10 @@ def _draw_center_hook(frame: Image.Image, text: str, age: float, poster_title: s
         sd.rounded_rectangle((6, 6, 6 + sw_box, 6 + sh_box), radius=8, fill=(198, 22, 22, 240), outline=(255, 224, 130, 245), width=3)
         stamp_card.alpha_composite(st_im, (6 + 16, 6 + 8))
         rot = stamp_card.rotate(6, expand=True, resample=Image.Resampling.BICUBIC)
-        rgba.alpha_composite(rot, (68, max(190, y_cur - rot.height + 8)))
+        stamp_x = max(172, min(908 - rot.width, 540 - max_im_w // 2))
+        rgba.alpha_composite(rot, (stamp_x, max(190, y_cur - rot.height + 8)))
     for im, gap in rendered:
-        px = max(48, min(SHOWA_SAFE_RIGHT - im.width, SHOWA_SAFE_CX - im.width // 2))
+        px = max(170, min(910 - im.width, 540 - im.width // 2))
         rgba.alpha_composite(im, (px, y_cur))
         y_cur += gap
     frame.paste(rgba.convert("RGB"))
@@ -839,15 +875,24 @@ def kotoba_v2_problems(data: dict, extra_caption: str = "") -> list[str]:
                 s_clean = re.sub(r"[\s、。！？!?「」『』（）()…・ー〜,\.\-]", "", ln["say"])
                 say_moras += sum(0 if ch in "ゃゅょぁぃぅぇぉゎャュョァィゥェォヮ" else 1 for ch in s_clean) + ln["say"].count("ー")
 
+    v4_kotoba = d_str[:10] >= "2026-12-29"
+    pace = data.get("pace") if isinstance(data.get("pace"), dict) else {}
+    spd = float(pace.get("speed", 0.96))
+    lp = float(pace.get("line_pause", 0.0))
+    sp = float(pace.get("scene_pause", 0.0))
+
     if len(scenes) < 6:
         problems.append(f'"kotoba" v2.0 requires >= 6 brisk scenes, got {len(scenes)}')
-    if len(all_lines) < 18:
-        problems.append(f'"kotoba" v2.0 requires >= 18 ultra-short lines (<= 32 chars) for high-tempo TikTok retention, got {len(all_lines)}')
+    min_kt_lines = 16 if (v4_kotoba and spd <= 1.18) else 18
+    if len(all_lines) < min_kt_lines:
+        problems.append(f'"kotoba" requires >= {min_kt_lines} ultra-short lines (<= 32 chars) for high-tempo TikTok retention, got {len(all_lines)}')
 
     tot_chars = sum(len(t) for _, _, t in all_lines)
-    if tot_chars < 420 or say_moras < 560:
+    min_kt_chars = 390 if (v4_kotoba and spd <= 1.18) else 420
+    min_kt_moras = 510 if (v4_kotoba and spd <= 1.18) else 560
+    if tot_chars < min_kt_chars or say_moras < min_kt_moras:
         problems.append(
-            f'"kotoba" v2.0 1-minute monetization lock requires >= 420 spoken chars and >= 560 pure-kana "say" moras '
+            f'"kotoba" 1-minute monetization lock requires >= {min_kt_chars} spoken chars and >= {min_kt_moras} pure-kana "say" moras '
             f'(got {tot_chars} chars, {say_moras} moras)'
         )
 
@@ -876,15 +921,20 @@ def kotoba_v2_problems(data: dict, extra_caption: str = "") -> list[str]:
     if not any(pa in blob for pa in KOTOBA_PSYCH_ANCHORS):
         problems.append('"kotoba" v2.0 requires psychological / brain-hormone grounding (本音 / 心理 / 脳 / ドーパミン / PEA / 効果 / 本能 / 余裕)')
 
-    # 3. Brisk TikTok pacing (ban slow 1.07x sleepy speed)
-    pace = data.get("pace") if isinstance(data.get("pace"), dict) else {}
-    spd = float(pace.get("speed", 0.96))
-    lp = float(pace.get("line_pause", 0.0))
-    sp = float(pace.get("scene_pause", 0.0))
-    if not (1.16 <= spd <= 1.28):
-        problems.append(f'"kotoba" v2.0 requires brisk TikTok "pace.speed" in 1.16–1.28 (got {spd:g}; slow 1.07x causes swipe-away)')
-    if lp > 0.09 or sp > 0.16:
-        problems.append(f'"kotoba" v2.0 requires tight pauses ("line_pause" <= 0.09, "scene_pause" <= 0.16; got {lp:g} / {sp:g})')
+    # 3. Natural human cadence on v4.0 (aivis:まお/おちつき 1.14–1.16x with emotional 間 0.18–0.36s; backward-compatible for <= 2026-12-28)
+    if v4_kotoba:
+        if not (1.10 <= spd <= 1.19):
+            problems.append(f'"kotoba" v4.0 requires natural intimate "pace.speed" in 1.10–1.19 (recommended 1.15; got {spd:g})')
+        if not (0.15 <= lp <= 0.34) or not (0.24 <= sp <= 0.50):
+            problems.append(
+                f'"kotoba" v4.0 emotional 間 lock requires natural pauses ("line_pause" in 0.15–0.34, "scene_pause" in 0.24–0.50; '
+                f'recommended 0.20 / 0.34, got {lp:g} / {sp:g})'
+            )
+    else:
+        if not (1.12 <= spd <= 1.28):
+            problems.append(f'"kotoba" v2.0 requires brisk TikTok "pace.speed" in 1.12–1.28 (got {spd:g}; slow 1.07x causes swipe-away)')
+        if lp > 0.34 or sp > 0.50:
+            problems.append(f'"kotoba" v2.0 requires controlled pauses ("line_pause" <= 0.34, "scene_pause" <= 0.50; got {lp:g} / {sp:g})')
 
     # 4. Psychological tension BGM (ban sleepy classical Bach / Satie / comedic flute)
     searches = data.get("searches") or []
