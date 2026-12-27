@@ -701,12 +701,31 @@ _KAGAKU_BUNSETSU_ENDINGS = (
 
 
 def _kagaku_v4_wrap_beat(beat_txt: str, max_px: int = 708) -> str:
-    """Keep <= 12 char clauses on 1 line; wrap 13..25 char full VREW clauses onto 2 balanced lines (@holermen 2.2-3.2s dwell)."""
+    """Keep <= 12 char clauses on 1 line; wrap 13..25 char full VREW clauses onto 2 balanced lines without breaking fractions."""
     s = beat_txt.strip()
     if not s:
         return ""
     if len(s) <= 12:
         return s
+    face = tabi_font(68)
+    toks = _kagaku_tokens(s, max_px, face)
+    if len(toks) >= 2:
+        from .jp_wrap import has_unclosed_quote
+        tot = len(s) / 2.0
+        best_i, best_d = None, 1e9
+        for i in range(1, len(toks)):
+            l_s, r_s = "".join(toks[:i]).strip(), "".join(toks[i:]).strip()
+            if len(l_s) < 4 or len(r_s) < 4 or has_unclosed_quote(l_s, r_s):
+                continue
+            if any(l_s.endswith(ad) for ad in ADNOMINAL_TAILS):
+                continue
+            if r_s.startswith(("いう", "けた", "めた", "ている", "ていく", "れた", "れる", "ない")):
+                continue
+            d = abs(len(l_s) - tot)
+            if d < best_d:
+                best_d, best_i = d, i
+        if best_i is not None:
+            return "".join(toks[:best_i]).strip() + "\n" + "".join(toks[best_i:]).strip()
     from .jp_wrap import split_balanced_rows
     return "\n".join(split_balanced_rows(s, max_rows=2, max_chars_one=12, target_max_chars=12, strip_comma_at_break=False))
 
