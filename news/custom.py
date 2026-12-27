@@ -2423,9 +2423,14 @@ def jintai_problems(data, extra_caption=""):
                 if v4_jintai:
                     for ai_praise in ("人間の設計は実に巧妙", "人体の神秘", "人体の設計は巧妙"):
                         if ai_praise in t_val:
-                            problems.append(f'scene {s_i}, line {l_i}: "jintai" v4.0 bans school-essay AI praise {ai_praise!r}')
+                            problems.append(f'scene {s_i}, line {l_i}: "jintai" v4.1 bans school-essay AI praise {ai_praise!r}')
+                    for weak_hedge in ("ためとされています", "証拠といえます", "と考えられています", "といわれています", "示唆されています", "見られています"):
+                        if weak_hedge in t_val:
+                            problems.append(f'scene {s_i}, line {l_i}: "jintai" v4.1 bans hesitant medical-article hedging {weak_hedge!r}; state direct spoken assertions')
                     if t_val.lstrip("「『 ").startswith("ちなみに"):
-                        problems.append(f'scene {s_i}, line {l_i}: "jintai" v4.0 bans momentum-killing "ちなみに…" filler')
+                        problems.append(f'scene {s_i}, line {l_i}: "jintai" v4.1 bans momentum-killing "ちなみに…" filler')
+                    if len(t_val) > 42:
+                        problems.append(f'scene {s_i}, line {l_i}: "jintai" v4.1 requires crisp <= 42 char sentences for 1-line giant sticker subtitles (got {len(t_val)})')
                 if isinstance(ln, dict) and ln.get("say"):
                     for src_word, bad_kana in (*KAGAKU_SAY_TYPO_PAIRS, ("ほとんど", "ほどうしなった")):
                         if src_word in t_val and bad_kana in s_val:
@@ -2452,6 +2457,18 @@ def jintai_problems(data, extra_caption=""):
             qs = str(q_raw).strip()
             if KAGAKU_WHITE_CHART_RE.search(qs):
                 problems.append(f'searches[{q_i}]: "jintai" v3.0 bans white-background SVG/PNG schematic {qs!r}; use dark jintai_zu or 9:16 3D glass anatomy')
+            if v4_jintai and qs.lower().startswith("wiki:"):
+                problems.append(f'searches[{q_i}]: "jintai" v4.1 bans Wikipedia image search {qs!r}; use 100% custom close-up 9:16 3D glass anatomy shots compiled to 30fps Parallax .mp4')
+        if v4_jintai:
+            mh_raw = (data.get("masthead") or "").strip()
+            mh_rows = [r.strip() for r in mh_raw.splitlines() if r.strip()]
+            if len(mh_rows) != 2:
+                problems.append('"jintai" v4.1 (@buzzskeleton 2-tier banner law) requires a 2-line "masthead" ("Row1\\nRow2")')
+            else:
+                if len(mh_rows[0]) > 12:
+                    problems.append(f'"jintai" v4.1 masthead Row 1 must be <= 12 chars so the red block renders at giant >=70px font (got {len(mh_rows[0])} chars: {mh_rows[0]!r})')
+                if len(mh_rows[1]) > 16:
+                    problems.append(f'"jintai" v4.1 masthead Row 2 must be <= 16 chars so the yellow strip spans ~88% width at giant font (got {len(mh_rows[1])} chars: {mh_rows[1]!r})')
 
     # 3. Zero-overlap firewall against Channel 9 (shoku supermarket food) + Medical claim safety + Countdown on listicles
     text_chunks = [("title", data.get("title") or "")]
@@ -2511,9 +2528,10 @@ def jintai_problems(data, extra_caption=""):
 
         if all_picks and not is_vid_pick(all_picks[0]):
             problems.append('scene 1, picture 1: "jintai" requires a moving .mp4 clip at 0.0s (static photo hook banned)')
+        min_vid_share = 0.85 if (isinstance(data.get("date"), str) and data["date"] >= "2026-12-29" and not data.get("trial")) else 0.40
         vid_count = sum(1 for p in all_picks if is_vid_pick(p))
-        if all_picks and vid_count / len(all_picks) < 0.40:
-            problems.append(f'"jintai" at stage "render" requires >= 40% moving .mp4 B-roll/diagram clips, got {vid_count}/{len(all_picks)}')
+        if all_picks and vid_count / len(all_picks) < min_vid_share:
+            problems.append(f'"jintai" at stage "render" requires >= {int(min_vid_share * 100)}% moving .mp4 3D Parallax clips (~4.2s/cut), got {vid_count}/{len(all_picks)}')
     return problems
 
 

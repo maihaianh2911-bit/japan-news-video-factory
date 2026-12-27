@@ -1,11 +1,11 @@
 # KÊNH 3 — Cơ Thể Người, Giấc Ngủ & Khoa Học Não Bộ (`style: "jintai"` v4.0 — 3D Glass Anatomy Cinema)
 
 > [!IMPORTANT]
-> **ĐẠI TU TỐI GIẢN v4.0 (`27/12/2026` — `100%` 3D Glass Anatomy Cinema)**: Gỡ bỏ hoàn toàn tem con dấu góc trái, thanh tiêu đề lặp lại ở đỉnh thân bài, hộp viền kính lệch trái `cx=486`, vòng tròn đỏ + nhãn phụ, bảng dữ liệu chữ li ti `jintai_zu` và ảnh Wikipedia nền trắng / ảnh động vật. Chuyển 100% sang khung chuẩn **`@buzzskeleton` (`2,9M–4,2M` views / `36,3K` shares)** × **`@stream1886` (`7,7M` views / `27,6K` shares)**:
-> - **`100%` hình giải phẫu kính 3D phát sáng Cyan–Cam trên nền xanh đen tối (`9:16`) đồng nhất xuyên suốt**.
-> - **Biển Hook 2 tầng (Hộp Đỏ triệu chứng + Dải Đen chữ Vàng ẩn `〇〇`)** chỉ xuất hiện trên **Ảnh bìa (`cover.jpg`) và `3,8 giây` đầu (`Scene 1`)**, sau đó tắt sạch 100% để nhường trọn màn hình cho cơ thể kính 3D.
-> - **Phụ đề thân bài**: 1 cụm chữ tròn đậm `MPLUSRounded1c-ExtraBold` căn đúng tâm **`cx = 540`** (`cy = 1242`, không hộp kính), tự tô **Vàng `#ffe14d`** cho con số/tỷ lệ và **Đỏ san hô `#ff4d5e`** cho từ cảnh báo y sinh.
-> - **Âm thanh & Nhịp đọc**: `VOICEVOX:青山龍星` ở nhịp điềm tĩnh dễ theo dõi **`1.15x`** (`line_pause: 0.22s`, `scene_pause: 0.38s`) + BGM khám phá sinh học (`chiri-pulse-discovery.mp3` / `kotoba-modern-rhodes.mp3`) rõ nét ở **`-15 dB`** ngay từ `0.0s`.
+> **ĐẠI TU TỐI GIẢN v4.1 (`27/12/2026` — `100%` 3D Glass Anatomy Cinema 1:1 `@buzzskeleton`)**: Gỡ bỏ hoàn toàn tem con dấu góc trái, thanh tiêu đề lặp lại ở đỉnh thân bài, hộp viền kính lệch trái `cx=486`, vòng tròn đỏ + nhãn phụ, bảng dữ liệu chữ li ti `jintai_zu` và `100%` ảnh `wiki:` / ảnh động vật. Khóa chuẩn **`@buzzskeleton` (`2,9M–4,2M` views / `36,3K` shares)** × **`@stream1886` (`7,7M` views / `27,6K` shares)**:
+> - **`100%` cảnh cận (`>= 65%` khung hình) giải phẫu kính 3D phát sáng Cyan–Cam trên nền xanh đen tối (`9:16`)**, cắt **`>= 15` góc máy 30fps Depth Parallax `.mp4` (`~4,2s/cảnh`, `>= 85%` `.mp4`, `0% wiki:`)**.
+> - **Biển Hook 2 tầng ĐẠI (`masthead`: Dòng 1 `<= 12` chữ hộp Đỏ tươi chữ Đen đậm `74px` + Dòng 2 `<= 16` chữ dải Đen chữ Vàng `72px` ngang `~88%` khung ẩn `〇〇`)** chỉ xuất hiện trên **Ảnh bìa (`cover.jpg`) và `3,8 giây` đầu (`Scene 1`)**, từ `Scene 2` tắt sạch 100%.
+> - **Phụ đề 1 DÒNG TO BẢN (`7–13` chữ / thẻ, `74–84px` `MPLUSRounded1c-ExtraBold`, viền đen sticker dày `16–18px`, xóa sạch dấu `。、` trên màn hình)** căn đúng tâm **`cx = 540`** (`cy = 1346`, `x < 918`), tự tô **Vàng `#ffe02e`** cho số đo/tỷ lệ và **Đỏ san hô `#ff4d5e`** cho từ cảnh báo.
+> - **Giọng văn & Âm thanh**: Văn nói khẳng định thẳng (`常体` / trực diện, cấm đuôi rào đón báo y tế `〜とされています / 〜といえます`) + `VOICEVOX:青山龍星` **`1.15x`** (`line_pause: 0.22s`, `scene_pause: 0.38s`) + BGM khám phá sinh học (`chiri-pulse-discovery.mp3`) rõ nét ở **`-15 dB`**.
 
 ---
 
@@ -41,10 +41,10 @@
    - Câu thoại đầu tiên (`<= 42` chữ) phá ngay lầm tưởng phổ biến, không rào đón kiểu `〜たことはありませんか？`.
 2. **Cơ Chế Sinh Lý Nhìn Thấy Xuyên Lớp Kính 3D + `>= 2` Số Đo Định Lượng:**
    - Mô tả cụ thể hoạt động của não bộ, dây thần kinh tự chủ, nhịp tim, hormone, đốt sống kèm tối thiểu `2` con số/tỷ lệ thật (`女性20% vs 男性5%`, `5人に1人`, `3分`, `27kg`, `70%`).
-3. **Cấm Văn Khen Ngợi Sách Giáo Khoa AI & Cấm Đệm `ちなみに`:**
-   - Chặn tự động các câu bình luận sáo rỗng kiểu tập làm văn AI (`人間の設計は実に巧妙`, `人体の神秘`, `太古の祖先の記憶`), câu khuyên y tế chung chung (`規則正しい生活を`) và câu nối loãng mạch (`ちなみに…`).
-4. **Nhịp Thở Điềm Tĩnh `1.15x` & Thẻ Chữ Trọn Vế `10–22` Chữ (`2,0–2,8s / thẻ`):**
-   - `14–16` câu (`450–525` chữ = `66–75s` ở `speed: 1.15`, `line_pause: 0.22`, `scene_pause: 0.38`), không bắt buộc khai báo `"value"` hay `"headline"` trên từng cảnh.
+3. **Cấm Văn Khen Ngợi Sách Giáo Khoa AI, Cấm Đuôi Rào Đón Báo Y Tế & Cấm Đệm `ちなみに`:**
+   - Chặn tự động các câu bình luận sáo rỗng kiểu tập làm văn AI (`人間の設計は実に巧妙`, `人体の神秘`, `太古の祖先の記憶`), đuôi văn rào đón rụt rè (`〜ためとされています`, `〜証拠といえます`, `〜と考えられています`), câu khuyên y tế chung chung (`規則正しい生活を`) và câu nối loãng mạch (`ちなみに…`).
+4. **Nhịp Thở Điềm Tĩnh `1.15x`, Phụ Đề 1 Dòng Sticker To Bản `7–13` Chữ (Xóa `。、`) & `>= 15` Góc Ảnh 3D Cận Cảnh:**
+   - `14–16` câu (`<= 42` chữ/câu, tổng `450–515` chữ = `65–73s` ở `speed: 1.15`, `line_pause: 0.22`, `scene_pause: 0.38`), mỗi câu đi kèm 1 góc ảnh 3D kính cận cảnh riêng biên dịch qua `tools/cinema_vfx.py --preset bio_pulse` thành clip 30fps Depth Parallax (tổng `>= 15` cuts = `~4,2s/cut`, `0% wiki:`).
 5. **Kết Bài Kích Tự Soi Chiếu Hoặc Gửi Ngay Cho Người Nằm Cạnh (`27.6K–36.3K Shares`):**
    - Câu cuối hướng thẳng vào biểu hiện tối nay của chính người xem hoặc vợ/chồng/bạn bè (`あなたの身近に「どこでも3分で寝落ちできる」と自慢している人はいませんか？`).
 

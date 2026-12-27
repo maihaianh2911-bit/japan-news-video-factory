@@ -811,11 +811,107 @@ def _kagaku_v4_punch_chunks(line: str) -> list[str]:
     return [_kagaku_v4_wrap_beat(b) for b in (merged or [s])]
 
 
+def _jintai_v4_split_single_card(clause: str) -> list[str]:
+    """Split a clause into crisp 1-line @buzzskeleton cards (7-13 visible chars) without tearing quotes, numbers, or okurigana."""
+    c = clause.strip()
+    if not c:
+        return []
+    vis_len = len(re.sub(r"[、，。]", "", c))
+    if vis_len <= 13:
+        return [c]
+    face = shoku_font(74)
+    toks = _kagaku_tokens(c, 748, face)
+    if len(toks) <= 1:
+        return [c]
+    from .jp_wrap import has_unclosed_quote
+    n_parts = 3 if vis_len >= 27 else 2
+    target = len(c) / float(n_parts)
+    best_i, best_score = None, 1e9
+    for i in range(1, len(toks)):
+        l_str = "".join(toks[:i]).strip()
+        r_str = "".join(toks[i:]).strip()
+        l_vis = len(re.sub(r"[、，。]", "", l_str))
+        r_vis = len(re.sub(r"[、，。]", "", r_str))
+        if l_vis < 4 or r_vis < 4:
+            continue
+        if has_unclosed_quote(l_str, r_str):
+            continue
+        if any(l_str.endswith(ad) for ad in ADNOMINAL_TAILS):
+            continue
+        if ("\u4e00" <= l_str[-1] <= "\u9fff") and ("\u3041" <= r_str[0] <= "\u3096"):
+            continue
+        if r_str.startswith(("いう", "けた", "めた", "ている", "ていく", "れた", "れる", "ない", "です", "ます", "だ", "のだ", "なのだ", "だった")):
+            continue
+        # Keep numeric ranges intact (e.g. 「10分から20分」 never splits into 「10分から」 / 「20分」)
+        if l_str.endswith("から") and re.match(r"^[0-9０-９一二三四五六七八九十百千万]", r_str):
+            continue
+        score = abs(len(l_str) - target)
+        # Penalize stranding bound/formal head nouns (「〜ない / 人は」「〜する / こと」) onto the next card
+        if r_str.startswith(("人は", "人が", "人も", "人の", "こと", "もの", "ため", "わけ", "はず")):
+            score += 7.5
+        if l_vis > 13:
+            score += (l_vis - 13) * 3.5
+        if any(l_str.endswith(suf) for suf in _KAGAKU_BUNSETSU_ENDINGS):
+            score -= 2.4
+        if score < best_score:
+            best_score = score
+            best_i = i
+    if best_i is None:
+        return [c]
+    left_part = "".join(toks[:best_i]).strip()
+    right_part = "".join(toks[best_i:]).strip()
+    out: list[str] = []
+    for sub in (left_part, right_part):
+        if len(re.sub(r"[、，。]", "", sub)) > 13:
+            out.extend(_jintai_v4_split_single_card(sub))
+        else:
+            out.append(sub)
+    return out
+
+
+def _jintai_v4_single_line_chunks(line: str) -> list[str]:
+    """1-line giant sticker subtitle chunker for Channel 3 ('jintai' v4.1, @buzzskeleton 7-13 char rhythm).
+    Preserves exact characters of `line` so `voice.py` phoneme timing stays 100% exact; punctuation is stripped at draw time."""
+    s = line.strip()
+    if not s:
+        return []
+    from .jp_wrap import has_unclosed_quote
+    raw_clauses = [p.strip() for p in _KAGAKU_CLAUSE_SPLIT_RE.split(s) if p.strip()]
+    clauses: list[str] = []
+    idx = 0
+    while idx < len(raw_clauses):
+        cur = raw_clauses[idx]
+        while idx + 1 < len(raw_clauses) and has_unclosed_quote(cur, "".join(raw_clauses[idx + 1:])):
+            idx += 1
+            cur += raw_clauses[idx]
+        clauses.append(cur)
+        idx += 1
+    beats: list[str] = []
+    for cl in clauses:
+        beats.extend(_jintai_v4_split_single_card(cl))
+    merged: list[str] = []
+    i = 0
+    while i < len(beats):
+        b = beats[i]
+        b_vis = len(re.sub(r"[、，。！？!?]", "", b))
+        if b_vis <= 4 and i + 1 < len(beats):
+            nxt_vis = len(re.sub(r"[、，。！？!?]", "", beats[i + 1]))
+            if b_vis + nxt_vis <= 13:
+                beats[i + 1] = b + beats[i + 1]
+                i += 1
+                continue
+        merged.append(b)
+        i += 1
+    return merged or [s]
+
+
 def caption_chunks(line):
     """Split a spoken line into captions of one or two lines, broken only between Japanese phrases."""
     from .jp_wrap import has_unclosed_quote
     line = re.sub(r"([0-9０-９])パーセント", r"\g<1>％", line)
-    if style.kagaku or style.jintai:
+    if style.jintai:
+        return _jintai_v4_single_line_chunks(line)
+    if style.kagaku:
         return _kagaku_v4_punch_chunks(line)
     if style.koshitsu:
         from .koshitsu import split_koshitsu_sub_chunks
@@ -5781,49 +5877,51 @@ def _jintai_v4_hook_rows(release, beat=None) -> tuple[str, str]:
     return (rs[0], rs[1]) if len(rs) >= 2 else (rs[0] if rs else "体の不思議", "実は体内で起きているサイン")
 
 
-def draw_jintai_v4_hook_banner(frame: Image.Image, release, beat=None, y_top: int = 204, alpha: float = 1.0) -> Image.Image:
-    """Draw @buzzskeleton-style 2-tier top hook banner (Row 1 Crimson Pill + Row 2 Dark Strip w/ Vivid Yellow Mystery Text),
-    strictly centered at cx = 540 and clamped inside TikTok Safe-Zone (x = 160..920, y >= 190)."""
+def draw_jintai_v4_hook_banner(frame: Image.Image, release, beat=None, y_top: int = 198, alpha: float = 1.0) -> Image.Image:
+    """Draw @buzzskeleton 1:1 high-impact 2-tier top hook banner:
+    - Row 1: Sharp Vivid-Red rectangular block (#f2352b) with heavy Ink-Black Gothic text (tabi_font 74px)
+    - Row 2: Wide Solid Dark-Navy rectangular bar spanning ~86-90% width with giant Vivid-Yellow #ffe02e Gothic text (72px)."""
     if alpha <= 0.01:
         return frame
     row1, row2 = _jintai_v4_hook_rows(release, beat)
+    row1 = re.sub(r"[、，。]", "", row1).strip()
+    row2 = re.sub(r"[、，。]", "", row2).strip()
     overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    draw = ImageDraw.Draw(overlay)
     cx = W // 2
 
-    # Row 1: Solid Crimson-Red rounded pill (#e61e32) with crisp white MPLUSRounded1c-ExtraBold
-    sz1 = 54
-    f1 = shoku_font(sz1)
-    while sz1 > 32 and f1.getlength(row1) > 688:
+    # Row 1: Sharp Vivid Red block (#f2352b) + Heavy Black Gothic text (#0b0d13), matching @buzzskeleton Column 1
+    sz1 = 74
+    f1 = tabi_font(sz1)
+    while sz1 > 44 and f1.getlength(row1) > 860:
         sz1 -= 2
-        f1 = shoku_font(sz1)
-    w1 = round(f1.getlength(row1)) + 54
-    h1 = sz1 + 28
+        f1 = tabi_font(sz1)
+    w1 = round(f1.getlength(row1)) + 56
+    h1 = sz1 + 32
     x1_0 = cx - w1 // 2
-    sh_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    sdraw = ImageDraw.Draw(sh_layer)
-    sdraw.rounded_rectangle((x1_0, y_top + 6, x1_0 + w1, y_top + h1 + 6), radius=15, fill=(0, 0, 0, 175))
 
-    # Row 2: Deep Obsidian-Navy rounded strip with Vivid Yellow #ffe14d text + black stroke
-    sz2 = 56
-    f2 = shoku_font(sz2)
-    while sz2 > 32 and f2.getlength(row2) > 696:
+    # Row 2: Wide Solid Dark bar + Giant Vivid Yellow #ffe02e Gothic text (~86-90% of 1080px frame width)
+    sz2 = 72
+    f2 = tabi_font(sz2)
+    while sz2 > 44 and f2.getlength(row2) > 904:
         sz2 -= 2
-        f2 = shoku_font(sz2)
-    w2 = round(f2.getlength(row2)) + 58
-    h2 = sz2 + 30
+        f2 = tabi_font(sz2)
+    w2 = round(f2.getlength(row2)) + 56
+    h2 = sz2 + 32
     y2 = y_top + h1 + 10
     x2_0 = cx - w2 // 2
-    sdraw.rounded_rectangle((x2_0, y2 + 6, x2_0 + w2, y2 + h2 + 6), radius=14, fill=(0, 0, 0, 185))
-    overlay = Image.alpha_composite(overlay, sh_layer.filter(ImageFilter.GaussianBlur(10)))
+
+    sh_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    sdraw = ImageDraw.Draw(sh_layer)
+    sdraw.rounded_rectangle((x1_0, y_top + 6, x1_0 + w1, y_top + h1 + 6), radius=5, fill=(0, 0, 0, 185))
+    sdraw.rounded_rectangle((x2_0, y2 + 6, x2_0 + w2, y2 + h2 + 6), radius=5, fill=(0, 0, 0, 195))
+    overlay = Image.alpha_composite(overlay, sh_layer.filter(ImageFilter.GaussianBlur(9)))
     draw = ImageDraw.Draw(overlay)
 
-    draw.rounded_rectangle((x1_0, y_top, x1_0 + w1, y_top + h1), radius=14, fill=(230, 30, 50, 246))
-    draw.text((cx, y_top + h1 // 2), row1, font=f1, fill="#ffffff", anchor="mm", stroke_width=3, stroke_fill="#5c0610")
+    draw.rounded_rectangle((x1_0, y_top, x1_0 + w1, y_top + h1), radius=5, fill=(242, 53, 43, 252))
+    draw.text((cx, y_top + h1 // 2), row1, font=f1, fill="#0b0d13", anchor="mm", stroke_width=1, stroke_fill="#0b0d13")
 
-    draw.rounded_rectangle((x2_0, y2, x2_0 + w2, y2 + h2), radius=14, fill=(5, 10, 22, 236),
-                           outline=(79, 240, 200, 120), width=2)
-    draw.text((cx, y2 + h2 // 2), row2, font=f2, fill="#ffe14d", anchor="mm", stroke_width=7, stroke_fill="#000000")
+    draw.rounded_rectangle((x2_0, y2, x2_0 + w2, y2 + h2), radius=5, fill=(6, 12, 24, 238))
+    draw.text((cx, y2 + h2 // 2), row2, font=f2, fill="#ffe02e", anchor="mm", stroke_width=5, stroke_fill="#000000")
 
     if alpha < 0.999:
         overlay = faded(overlay, alpha)
@@ -5834,18 +5932,24 @@ def draw_jintai_v4_hook_banner(frame: Image.Image, release, beat=None, y_top: in
 
 @lru_cache(maxsize=256)
 def _jintai_v4_sub_layer(caption: str, keywords_key: tuple) -> tuple[Image.Image, int]:
-    """Pre-render @buzzskeleton rounded floating subtitle (MPLUSRounded1c-ExtraBold, thick black stroke, zero glass box,
-    cx = 540 Safe-Zone x = 186..894 < 920, bio-yellow numbers/ratios & coral-red alert terms)."""
-    rows = [r.strip() for r in caption.splitlines() if r.strip()] or [""]
+    """Pre-render @buzzskeleton 1-line giant sticker subtitle (MPLUSRounded1c-ExtraBold 74-84px, chunky 16-18px black sticker
+    outline, punctuation stripped, cx = 540 Safe-Zone x < 918, bio-yellow numbers/ratios & coral-red alert terms)."""
+    cleaned = re.sub(r"[、，。]", "", caption).strip() or caption.strip()
+    if "\n" not in cleaned and len(cleaned) > 14:
+        cleaned = _kagaku_v4_wrap_beat(cleaned, max_px=752)
+    rows = [r.strip() for r in cleaned.splitlines() if r.strip()] or [""]
     longest = max((len(r) for r in rows), default=1)
-    size = 72 if (len(rows) == 1 and longest <= 9) else (68 if longest <= 11 else 62)
-    max_row_w = 700
+    if len(rows) == 1:
+        size = 84 if longest <= 8 else (78 if longest <= 10 else (74 if longest <= 12 else 68))
+    else:
+        size = 68 if longest <= 10 else 62
+    max_row_w = 752  # centered at cx=540 -> x = 164..916 (< 920 TikTok right-icon column!)
     face = shoku_font(size)
-    while size > 44 and any(face.getlength(r) > max_row_w for r in rows):
+    while size > 46 and any(face.getlength(r) > max_row_w for r in rows):
         size -= 2
         face = shoku_font(size)
     step = size + 20
-    pad = 36
+    pad = 42
     box_h = step * len(rows) + pad * 2
     cx = W / 2.0
 
@@ -5855,7 +5959,7 @@ def _jintai_v4_sub_layer(caption: str, keywords_key: tuple) -> tuple[Image.Image
 
     layer = Image.new("RGBA", (W, box_h), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
-    stroke_w = max(10, round(size * 0.16))
+    stroke_w = max(14, round(size * 0.21))
     global KEYWORDS
     saved_kw = KEYWORDS
     KEYWORDS = merged_kw
@@ -5877,21 +5981,20 @@ def _jintai_v4_sub_layer(caption: str, keywords_key: tuple) -> tuple[Image.Image
                 if is_kw and _JINTAI_DANGER_RE.search(seg_w):
                     col = "#ff4d5e"
                 elif is_kw:
-                    col = "#ffe14d"
+                    col = "#ffe02e"
                 else:
                     col = "#ffffff"
                 draw.text((sx, rtop), seg_w, font=face, fill=col, anchor="la")
     finally:
         KEYWORDS = saved_kw
-    out = shadowed(layer, spread=9, strength=0.88, drop=5)
+    out = shadowed(layer, spread=10, strength=0.90, drop=5)
     return out, box_h
 
 
 def draw_jintai_v4_subtitle(image: Image.Image, caption: str, age: float = 1.0):
-    """Draw clean centered rounded floating subtitle for Channel 3 ('jintai' v4.0) at cy = 1304 (zero glass box, leaves glowing heart clear)."""
-    text_clean = _kagaku_v4_wrap_beat(caption) if ("\n" not in caption and len(caption) > 12) else caption
-    art, box_h = _jintai_v4_sub_layer(text_clean, tuple(KEYWORDS))
-    cy = 1304
+    """Draw clean centered 1-line giant sticker subtitle for Channel 3 ('jintai' v4.1) at cy = 1382 (~72% height, matching @buzzskeleton 1:1 while staying < 1480 Safe-Zone and leaving 3D heart/organs completely clear)."""
+    art, box_h = _jintai_v4_sub_layer(caption, tuple(KEYWORDS))
+    cy = 1382
     if age < 0.07:
         u = clamp(age / 0.07, 0.0, 1.0)
         sc = 1.05 - 0.05 * ease(u)
@@ -5903,10 +6006,10 @@ def draw_jintai_v4_subtitle(image: Image.Image, caption: str, age: float = 1.0):
 
 
 def draw_jintai_v4_cover(base_frame: Image.Image, release, beats) -> Image.Image:
-    """High-CTR @buzzskeleton-style TikTok Cover for Channel 3 ('jintai' v4.0):
-    Vivid 3D Glass Anatomy focal frame + 2-tier Curiosity Hook Banner at top + crisp 1st punch clause at bottom."""
+    """High-CTR @buzzskeleton-style TikTok Cover for Channel 3 ('jintai' v4.1):
+    Vivid close-up 3D Glass Anatomy focal frame + giant 2-tier Curiosity Hook Banner at top + 1-line sticker hook at bottom."""
     cov = ImageEnhance.Contrast(ImageEnhance.Color(base_frame.convert("RGB")).enhance(1.08)).enhance(1.06)
-    cov = draw_jintai_v4_hook_banner(cov, release, beats[0] if beats else None, y_top=210, alpha=1.0)
+    cov = draw_jintai_v4_hook_banner(cov, release, beats[0] if beats else None, y_top=198, alpha=1.0)
     if beats and beats[0].lines:
         first_c = caption_chunks(beats[0].lines[0])[0]
         draw_jintai_v4_subtitle(cov, first_c, age=1.0)
