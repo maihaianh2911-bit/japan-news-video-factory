@@ -9,10 +9,18 @@
 > *(Giữ nguyên ID `@` nếu không muốn mất link cũ, chỉ cần đổi Tên hiển thị + Avatar cổng Torii gỗ bách để tỷ lệ Follow tăng gấp 3–5 lần!)*
 
 > [!IMPORTANT]
-> **Trạng thái chốt (`26/12/2026`)**: Kênh 10 nâng cấp lên **`"style": "jinja"` v3.0 Safe-Zone (`cx = 486`, `x <= 888 < 920`, `y = 188..1452 < 1480`)**, **CẤM CỨNG các chủ đề thời vụ 3 ngày Tết (`お年玉`, `ポチ袋`, `鏡餅`, `除夜の鐘`)** vốn chỉ sống được vài ngày cuối năm rồi chết view, chuyển sang **3 trụ cột 365 ngày bất hủ có lượng tương tác cao gấp `20x–50x` trên TikTok Nhật**:
-> 1. **Thánh Địa Cấm Kỵ Có Thật Tại Nhật (`日本の禁足地` — `157.9K` tim *八幡の藪知らず*, `132.8K` tim, `75.1K` tim, `69.4K` tim *禁足地10選*, `14.9K` tim *天皇すら入れない禁足地*)**.
-> 2. **Bí Ẩn Lịch Sử, Phong Ấn Oán Linh & Kiến Trúc Đền Đại Xã (`@zoku.zoku8` `402.2K` view *日本三大怨霊・菅原道真*)**.
-> 3. **Phép Tắc Đền Chùa & Nghi Lễ Quan Hôn Tang Tế Quanh Năm (`#229` `17.1%` full-watch)**.
+> **ĐẠI TU TỐI GIẢN v4.0 (`27/12/2026` — Gỡ Rác 5 Tầng, Căn Tâm `cx = 540`, Bỏ Hộp Nâu Karaoke & Nhịp Trầm Linh Thiêng `1.13x`)**:
+> 1. **Gỡ sạch 5 tầng chữ chen chúc:** Tắt hoàn toàn tem góc trái, tiêu đề `value` ghim đỉnh suốt 70 giây và dải chữ li ti `【正しい作法】`; chỉ hiện **Biển Mở Màn Thánh Địa Đỏ–Vàng căn tâm `cx = 540`** ở `cover.jpg` và **Cảnh 1 (`0..~4s`)**, từ Cảnh 2 nhường trọn màn hình cho rừng thiêng, cổng Torii & kiến trúc đại xã.
+> 2. **Bỏ hộp kính nâu lệch trái `cx = 486` & bỏ quét xám karaoke:** Phụ đề `ShipporiMinchoB1-ExtraBold` (`56–66px`, viền gỗ bách đen `11px`, xóa `。、`) nổi tự do đúng tâm **`cx = 540`** (`x < 910`), tự tô **Vàng Thếp `#ffcf56`** cho niên đại/quy mô (`1300年`, `20年に一度`, `48メートル`) và **Đỏ Chu Sa `#f04438`** cho từ cấm kỵ (`禁足地`, `怨霊`, `封印`, `絶対`).
+> 3. **Nhịp giọng linh thiêng rợn ngợp + BGM `Presence Mix`:** Hạ tốc độ gấp `1.22x` xuống **`speed: 1.13, line_pause: 0.25, scene_pause: 0.42`**, nhạc `owner-flute-1-long.mp3` / `kagaku-scifi-tension.mp3` rõ nét ở **`-30.6 LUFS`**.
+
+## 📌 Kênh TikTok Viral Đối Chiếu (Lưu Để Rà Lại)
+
+| Kênh TikTok mẫu | Link / Từ khóa đối chiếu | Kỷ lục View / Like | Điểm cốt lõi học & đối chiếu |
+| --- | --- | --- | --- |
+| **`@zoku.zoku8`** | https://www.tiktok.com/@zoku.zoku8 | `402,2K` views (`日本三大怨霊・菅原道真`) | Nhịp kể trầm linh thiêng, mở thẳng vào phong ấn oán linh & biến cố lịch sử thật, không liệt kê Wikipedia. |
+| **Cụm hit `#日本の禁足地`** | https://www.tiktok.com/tag/%E7%A6%81%E8%B6%B3%E5%9C%B0 | `157,9K` likes (`八幡の藪知らず`) · `132,8K` likes · `75,1K` likes (`禁足地10選`) | Thánh địa cấm bước chân có thật tại Nhật (`沖ノ島`, `三輪山`, `心の御柱`), ăn đề xuất 365 ngày quanh năm (`0%` bài thời vụ 3 ngày Tết). |
+| **`@sports_meibamen`** *(Kênh nhà Top 1 search)* | https://www.tiktok.com/@sports_meibamen | Top 1 & Top 2 tìm kiếm `神社 雑学 やってはいけない` (`17,1%` full-watch `#229`) | Nhắc đổi Tên hiển thị sang `日本の聖域と神社の裏知識【1分解説】` để chuyển đổi trọn tệp xem thành Follower. |
 
 ---
 
@@ -21,9 +29,9 @@
 | Hạng mục | Chuẩn khóa cứng `v3.0` | Lý do & Đối chiếu TikTok Nhật |
 | --- | --- | --- |
 | **Bộ 5 Con dấu (`"kicker"`)** | `聖域と禁足地` · `神社の裏知識` · `日本の禁忌` · `神社の作法` · `冠婚葬祭の作法` | Khóa cứng trong `tools/video_issue.py` & `JINJA_SEALS`. |
-| **Giọng đọc & Từ điển NHK** | `VOICEVOX:青山龍星` · `pace.speed: 1.20–1.25` · `"voice": 2.4` (`-9.3 dB`) | Bắt buộc `"say"` thuần kana + kiểm tra tự động `JINJA_NHK_READINGS` (`手水舎→ちょうずや`, `御神体→ごしんたい`, `注連縄→しめなわ`, `祝詞→のりと`...). |
-| **BGM bắt buộc** | `owner-flute-1-long.mp3` (sáo trúc Nhật) hoặc `kagaku-scifi-tension.mp3` (cho bài `禁足地 / 怨霊`) | Cấm cứng piano đám tang phương Tây `satie-gymnopedie` và nhạc hài `fluffing-a-duck`. |
-| **Khung Safe-Zone `v3.0`** | Trục **`cx = 486`** (`x = 36..888 < 920`, `y = 188..1452 < 1480`) | Tiêu đề `ShipporiMinchoB1-ExtraBold` thếp vàng `#ffcf56`, hộp phụ đề `60px` và thẻ **`【正しい作法】`** (`y = 1394`) gọn 100% trong vùng an toàn. |
+| **Giọng đọc & Từ điển NHK** | `VOICEVOX:青山龍星` · `pace.speed: 1.12–1.15` (`line_pause: 0.25`, `scene_pause: 0.42`) · `"voice": 2.4` (`-9.3 dB`) | Bắt buộc `"say"` thuần kana + kiểm tra tự động `JINJA_NHK_READINGS` (`手水舎→ちょうずや`, `御神体→ごしんたい`, `注連縄→しめなわ`, `祝詞→のりと`...). |
+| **BGM bắt buộc** | `owner-flute-1-long.mp3` (sáo trúc Nhật) hoặc `kagaku-scifi-tension.mp3` (`Presence Mix` `-30.6 LUFS` vào thẳng piano tối ở `7.8s`) | Cấm cứng piano đám tang phương Tây `satie-gymnopedie` và nhạc hài `fluffing-a-duck`. |
+| **Khung Safe-Zone `v4.0`** | Trục chính giữa **`cx = 540`** (`x = 175..905 < 920`, `y = 198..1415 < 1480`) | Biển mở màn chỉ hiện Cảnh 1; thân bài chỉ còn phụ đề `ShipporiMinchoB1-ExtraBold` nổi tự do `cx = 540` không hộp kính nâu. |
 | **Tỷ lệ Hình ảnh (`Nhóm B`)** | Frame `0.0s` = Video `.mp4` 4K đền chùa/rừng thiêng + **`>= 35%` `file:` AI `9:16` thánh địa/nghi lễ** + ảnh thật đúng ngôi đền đang kể (`>= 15` cú cắt) | `pick_metadata_problems` chặn tự động lỗi lấy cổng đỏ `伏見稲荷` đắp vào bài `伊勢神宮 / 出雲大社`. |
 | **Hashtag chuẩn** | `#神社 #禁足地 #日本の歴史 #神道 #雑学` | Cấm `#shorts` và cấm hashtag tên con dấu (`#神社の作法`, `#聖域と禁足地`). |
 

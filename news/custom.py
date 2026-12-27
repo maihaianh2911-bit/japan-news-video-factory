@@ -2216,19 +2216,28 @@ def jinja_problems(data, extra_caption=""):
             problems.append('scene 1, line 1: "jinja" v3.0 hook must open directly with a sacred mystery, number, forbidden-zone contrast, or quote (no slow preamble)')
         if len(scenes) < 6:
             problems.append(f'"jinja" v3.0 requires >= 6 brisk scenes, got {len(scenes)}')
-        if sum(1 for sc in scenes if str(sc.get("evidence") or "").strip()) < 2:
+        v4_jinja = isinstance(data.get("date"), str) and data["date"] >= "2026-12-29" and not data.get("trial")
+        if not v4_jinja and sum(1 for sc in scenes if str(sc.get("evidence") or "").strip()) < 2:
             problems.append('"jinja" v3.0 requires >= 2 scenes carrying bottom 【正しい作法】 "evidence" tags')
         pace_ji = data.get("pace") if isinstance(data.get("pace"), dict) else {}
-        spd_ji = float(pace_ji.get("speed", 1.20))
-        if not (1.18 <= spd_ji <= 1.28):
-            problems.append(f'"jinja" v3.0 requires brisk VOICEVOX pace.speed in 1.18..1.28 (got {spd_ji})')
+        spd_ji = float(pace_ji.get("speed", 1.13))
+        if not (1.08 <= spd_ji <= 1.28):
+            problems.append(f'"jinja" requires VOICEVOX pace.speed in 1.08..1.28 (recommended 1.12-1.15; got {spd_ji})')
+        if v4_jinja:
+            lp_ji = float(pace_ji.get("line_pause", 0.25))
+            sp_ji = float(pace_ji.get("scene_pause", 0.42))
+            if spd_ji > 1.17 or lp_ji < 0.18 or sp_ji < 0.30:
+                problems.append(
+                    f'"jinja" v4.0 reverent sacred cadence lock requires solemn pauses '
+                    f'(speed <= 1.17, line_pause >= 0.18, scene_pause >= 0.30; recommended 1.13 / 0.25 / 0.42, got {spd_ji} / {lp_ji} / {sp_ji})'
+                )
         if not isinstance(music, dict) or not music.get("pick"):
             problems.append('"jinja" v3.0 requires flute or sacred suspense BGM ("music", e.g. owner-flute-1-long.mp3 or kagaku-scifi-tension.mp3)')
         ji_spoken: list[str] = []
         ji_says: list[str] = []
         for s_i, sc in enumerate(scenes, 1):
             val_ji = str(sc.get("value") or "").strip()
-            if not val_ji or len(val_ji) > 15 or "｜" in val_ji:
+            if not v4_jinja and (not val_ji or len(val_ji) > 15 or "｜" in val_ji):
                 problems.append(f'scene {s_i}: "jinja" v3.0 requires concise 1-row top HUD "value" <= 15 chars without "｜" (got {val_ji!r})')
             for l_i, ln in enumerate(sc.get("lines") or [], 1):
                 t_val = (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
@@ -2242,19 +2251,24 @@ def jinja_problems(data, extra_caption=""):
                 for pr_j in JINJA_PREACHY_ENDINGS:
                     if pr_j in t_val:
                         problems.append(f'scene {s_i}, line {l_i}: "jinja" v3.0 bans seasonal greeting-card cliché {pr_j!r}')
+                if v4_jinja and t_val.lstrip("「『 ").startswith("ちなみに"):
+                    problems.append(f'scene {s_i}, line {l_i}: "jinja" v4.0 bans momentum-killing "ちなみに…" filler')
         ji_story_blob = " ".join([str(data.get("title") or ""), *ji_spoken])
         for ny_bad in JINJA_SEASONAL_NEWYEAR_BANNED:
             if ny_bad in ji_story_blob:
                 problems.append(f'"jinja" v3.0 bans narrow 3-day seasonal New Year topic {ny_bad!r} (focus on 365-day evergreen 禁足地 / 聖域ミステリー / 神社の禁忌)')
             if extra_caption and ny_bad in extra_caption:
                 problems.append(f'caption: "jinja" v3.0 bans narrow 3-day seasonal New Year topic {ny_bad!r} in caption.txt')
-        if len(ji_spoken) < 15:
-            problems.append(f'"jinja" v3.0 requires >= 15 brisk spoken lines, got {len(ji_spoken)}')
+        min_ji_lines = 14 if spd_ji <= 1.18 else 15
+        if len(ji_spoken) < min_ji_lines:
+            problems.append(f'"jinja" requires >= {min_ji_lines} spoken lines, got {len(ji_spoken)}')
         tot_jic = len("".join(ji_spoken))
         tot_jim = _count_say_moras("".join(ji_says))
-        if tot_jic < 490 or tot_jim < 620:
+        min_jic = 435 if spd_ji <= 1.18 else 490
+        min_jim = 545 if spd_ji <= 1.18 else 620
+        if tot_jic < min_jic or tot_jim < min_jim:
             problems.append(
-                f'"jinja" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
+                f'"jinja" 1-minute monetization lock requires >= {min_jic} spoken chars and >= {min_jim} pure-kana "say" moras '
                 f'(got {tot_jic} chars, {tot_jim} moras)'
             )
         ji_blob = " ".join(ji_spoken)
