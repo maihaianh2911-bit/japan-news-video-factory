@@ -2927,18 +2927,31 @@ def k1_safety_problems(data, extra_text=""):
             m = PICK.match(music["pick"])
             if m and int(m[1]) <= len(searches) and "fluffing-a-duck" in searches[int(m[1]) - 1].lower():
                 problems.append('Channel 1 ("magazine") bans comedic BGM fluffing-a-duck.mp3 on Imperial stories (use owner-flute-1-long.mp3 or classical piano)')
+        v4_k1 = isinstance(data.get("date"), str) and data["date"] >= "2026-12-29" and not data.get("trial")
         if v2_k1 and data.get("style") == "magazine":
-            if speed < 1.18:
-                problems.append(
-                    f'Channel 1 ("magazine" viral jet-cut spec) requires brisk "pace.speed" in 1.18–1.28 (recommended 1.24–1.26, got {speed:g})'
-                )
-            lp = float(pace.get("line_pause", 0.06))
-            sp = float(pace.get("scene_pause", 0.15))
-            if lp > 0.14 or sp > 0.24:
-                problems.append(
-                    f'Channel 1 ("magazine" viral jet-cut spec) requires tight pauses ("line_pause" <= 0.14, "scene_pause" <= 0.24; '
-                    f'recommended 0.04–0.07 / 0.12–0.16, got {lp:g} / {sp:g})'
-                )
+            lp = float(pace.get("line_pause", 0.20 if v4_k1 else 0.06))
+            sp = float(pace.get("scene_pause", 0.34 if v4_k1 else 0.15))
+            if v4_k1:
+                if not (1.12 <= speed <= 1.20):
+                    problems.append(
+                        f'Channel 1 ("magazine" v4.0 dignified historical cadence) requires "pace.speed" in 1.12–1.20 '
+                        f'(recommended 1.16, got {speed:g})'
+                    )
+                if not (0.16 <= lp <= 0.34) or not (0.26 <= sp <= 0.48):
+                    problems.append(
+                        f'Channel 1 ("magazine" v4.0 dignified historical cadence) requires natural pauses '
+                        f'("line_pause" in 0.16–0.34, "scene_pause" in 0.26–0.48; recommended 0.20 / 0.34, got {lp:g} / {sp:g})'
+                    )
+            else:
+                if speed < 1.18:
+                    problems.append(
+                        f'Channel 1 ("magazine" viral jet-cut spec) requires brisk "pace.speed" in 1.18–1.28 (recommended 1.24–1.26, got {speed:g})'
+                    )
+                if lp > 0.14 or sp > 0.24:
+                    problems.append(
+                        f'Channel 1 ("magazine" viral jet-cut spec) requires tight pauses ("line_pause" <= 0.14, "scene_pause" <= 0.24; '
+                        f'recommended 0.04–0.07 / 0.12–0.16, got {lp:g} / {sp:g})'
+                    )
             if scenes:
                 if len(scenes) < 6:
                     problems.append(f'Channel 1 ("magazine" v3.0) requires >= 6 dramatic scenes, got {len(scenes)}')
@@ -2969,13 +2982,16 @@ def k1_safety_problems(data, extra_text=""):
                         for term_k1, valid_k1 in K1_NHK_READINGS.items():
                             if term_k1 in t_k1 and s_k1 and not any(vk in s_k1 for vk in valid_k1):
                                 problems.append(f'scene {si}, line {li}: Channel 1 requires NHK Imperial reading {" / ".join(valid_k1)!r} in "say" for {term_k1!r}')
-                if len(all_spoken) < 15:
-                    problems.append(f'Channel 1 ("magazine" v3.0) requires >= 15 crisp spoken lines, got {len(all_spoken)}')
+                min_k1_lines = 14 if (v4_k1 and speed <= 1.20) else 15
+                if len(all_spoken) < min_k1_lines:
+                    problems.append(f'Channel 1 ("magazine") requires >= {min_k1_lines} crisp spoken lines, got {len(all_spoken)}')
                 total_k1_chars = sum(len(t) for _, _, t in all_spoken)
                 total_k1_moras = _count_say_moras("".join(k1_says))
-                if total_k1_chars < 490 or total_k1_moras < 620:
+                min_k1_chars = 445 if (v4_k1 and speed <= 1.20) else 490
+                min_k1_moras = 560 if (v4_k1 and speed <= 1.20) else 620
+                if total_k1_chars < min_k1_chars or total_k1_moras < min_k1_moras:
                     problems.append(
-                        f'Channel 1 ("magazine" >= 1-min Creator Rewards spec) requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
+                        f'Channel 1 ("magazine" >= 1-min Creator Rewards spec) requires >= {min_k1_chars} spoken chars and >= {min_k1_moras} pure-kana "say" moras '
                         f'(got {total_k1_chars} chars, {total_k1_moras} moras)'
                     )
                 for si, li, ltxt in all_spoken:

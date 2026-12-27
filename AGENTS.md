@@ -1,7 +1,8 @@
 # Antigravity Workspace Rules — Japan News Video Factory (14/14 Channels — Updated 26/12/2026)
 
 1. **ĐỌC NGAY KHI MỞ KHO HOẶC ĐỔI MÁY MỚI (`Nguồn quy chuẩn duy nhất 26/12/2026`)**:
-   - Đọc [`docs/TIEN-DO-BAN-GIAO-MAY-MOI.md`](docs/TIEN-DO-BAN-GIAO-MAY-MOI.md) để nắm ngay 100% tiến độ bàn giao mới nhất ngày **26/12/2026**.
+   - Đọc [`docs/DANH-SACH-KENH-TIKTOK-VIRAL-14-KENH.md`](docs/DANH-SACH-KENH-TIKTOK-VIRAL-14-KENH.md) để tra cứu nhanh toàn bộ các kênh TikTok Nhật triệu view đối chiếu, thông số chính tâm `cx = 540.0` (`Cinema v4.0`), nhịp thở giọng đọc `1.11–1.16x` và BGM `Presence Mix` của cả 14/14 kênh.
+   - Đọc [`docs/TIEN-DO-BAN-GIAO-MAY-MOI.md`](docs/TIEN-DO-BAN-GIAO-MAY-MOI.md) để nắm ngay 100% tiến độ bàn giao máy mới.
    - Đọc [`CLAUDE.md`](CLAUDE.md) (mục **26/12/2026** & **24–26/12/2026** ở đầu file) và **14 hồ sơ khóa cứng từng kênh `docs/KENH-01..14-*.md`** (chứa trọn bộ công thức kịch bản viral `305K–9.7M` views, quy tắc hình ảnh/BGM `0đ`, khung Safe-Zone `x < 920, y = 180..1480`, và **420 chủ đề bất hủ = 30 bài/kênh**).
    - **14 kịch bản + caption mới tinh chuẩn `9.8/10` bản xứ (`62.2s – 73.5s`, `14/14 PASS`)** đã được soạn sẵn và lưu tại [`docs/14-KICH-BAN-CHUAN-VIRAL-2026-12-28.md`](docs/14-KICH-BAN-CHUAN-VIRAL-2026-12-28.md) — sẵn sàng tạo hình ảnh và dựng video ngay khi chủ kênh yêu cầu.
    - **CẢNH BÁO QUAN TRỌNG**: Tuyệt đối **KHÔNG** dùng lại gói kịch bản cũ `batches-2-5-workspace.zip` (từ `20/12/2026`, trước đợt đại tu 14 kênh theo TikTok viral `25–26/12/2026`) và không đọc `docs/HISTORY.md` trừ khi tra cứu lịch sử cũ.

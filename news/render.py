@@ -920,7 +920,7 @@ def caption_chunks(line):
     line = re.sub(r"([0-9０-９])パーセント", r"\g<1>％", line)
     if style.jintai:
         return _jintai_v4_single_line_chunks(line)
-    if style.kagaku or style.yasei or style.ura or style.okane or style.edo or style.shoku or style.jinja or style.tabi or getattr(style, "showa_cinema", False) or getattr(style, "kotoba", False) or getattr(style, "otona", False) or getattr(style, "chiri", False):
+    if style.kagaku or style.yasei or style.ura or style.okane or style.edo or style.shoku or style.jinja or style.tabi or getattr(style, "showa_cinema", False) or getattr(style, "kotoba", False) or getattr(style, "otona", False) or getattr(style, "chiri", False) or style.layout == "magazine":
         return _kagaku_v4_punch_chunks(line)
     if style.koshitsu:
         from .koshitsu import split_koshitsu_sub_chunks
@@ -1025,7 +1025,7 @@ SQUARE_CAPTION_CENTRE, SQUARE_QUOTE_CENTRE, SQUARE_TITLE = 1548, 1566, (150, 445
 ALBUM_X, ALBUM_TOP, ALBUM_W, ALBUM_SHOWN = 80, 196, 920, 1000
 ALBUM_HEIGHT = round(ALBUM_SHOWN * W / ALBUM_W)
 MAG_HEIGHT = 1000                      # "magazine": 1080x1000 portrait stage across the top (keeps lower page inside TikTok Safe-Zone y<=1465)
-MAG_SAFE_CX, MAG_CAPTION_WIDTH, MAG_CAPTION_SIZE = 486, 736, 58   # "magazine" 58px short-beat Safe-Zone center & wrap width (x = 90..882 < 918)
+MAG_SAFE_CX, MAG_CAPTION_WIDTH, MAG_CAPTION_SIZE = 540, 708, 58   # "magazine" v4.0 centered Safe-Zone (cx = 540, x = 176..904 < 920)
 MAG_INLINE_RED_RE = re.compile(
     r"(?:明治|大正|昭和|平成|令和)[0-9０-９一二三四五六七八九十元]+年"
     r"|[0-9０-９]+(?:[.,][0-9０-９]+)?(?:億|万|千|百)?(?:年間|年後|年前|年|週間|週|か月|ヶ月|カ月|月|日間|日後|日前|日|時間|分間|分|秒間|秒|歳|名|人|回|度|％|%|トン|円|ページ|通|機|隻|本|行|首|枚|倍|割|キロ|選|つ目|位)"
@@ -4322,29 +4322,29 @@ def magazine_layout(beat, release, has_photo, demo):
     image = Image.new("RGB", (W, H), style.background)
     draw = ImageDraw.Draw(image)
     draw.rectangle((0, MAG_HEIGHT, W, MAG_HEIGHT + 9), fill=style.accent)
-    draw.line((60, 1464, 912, 1464), fill=style.rule, width=2)
+    draw.line((172, 1464, 908, 1464), fill=style.rule, width=2)
     kicker = release.kicker or "日本のニュース"
     parts.append(piece("fixed", lambda d: label(d, 48, 190, kicker, style.tag, style.tag_text)))
     if demo:
-        parts.append(piece("fixed", lambda d: text(d, 912, 204, "動作確認", 24, style.accent, anchor="rt")))
+        parts.append(piece("fixed", lambda d: text(d, 908, 204, "動作確認", 24, style.accent, anchor="rt")))
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
     if not has_photo:   # a text card in the place of the picture
         draw.rectangle((0, 0, W, MAG_HEIGHT), fill=style.card)
-        headline, size = fit(beat.headline, 828, 66, 3, smallest=38)
-        y = text(draw, 64, 280, headline, size, style.card_ink)
+        headline, size = fit(beat.headline, 736, 66, 3, smallest=38)
+        y = text(draw, 172, 280, headline, size, style.card_ink)
         if beat.value:
-            value, value_size = fit(beat.value, 828, 116, 1, smallest=52)
-            y = text(draw, 64, y + 48, value, value_size, style.value)
+            value, value_size = fit(beat.value, 736, 116, 1, smallest=52)
+            y = text(draw, 172, y + 48, value, value_size, style.value)
         if beat.evidence:
-            evidence, evidence_size = fit(beat.evidence, 828, 38, 5, bold=False, smallest=26)
-            text(draw, 64, y + 42, evidence, evidence_size, style.card_ink, bold=False)
+            evidence, evidence_size = fit(beat.evidence, 736, 38, 5, bold=False, smallest=26)
+            text(draw, 172, y + 42, evidence, evidence_size, style.card_ink, bold=False)
         return image, layer, [part for part in parts if part]
 
-    def era(d):   # a red square, then the era in red (y = 1026..1046, x = 60..896)
-        value, size = fit(beat.era, 796, 36, 1, smallest=26)
-        d.rectangle((60, MAG_HEIGHT + 26, 80, MAG_HEIGHT + 46), fill=style.accent)
-        d.text((96, MAG_HEIGHT + 36), value, font=face_of("Sans", size, True), fill=style.accent, anchor="lm")
+    def era(d):   # a red square, then the era in red (y = 1026..1046, x = 120..904 < 920)
+        value, size = fit(beat.era, 748, 36, 1, smallest=26)
+        d.rectangle((120, MAG_HEIGHT + 26, 140, MAG_HEIGHT + 46), fill=style.accent)
+        d.text((154, MAG_HEIGHT + 36), value, font=face_of("Sans", size, True), fill=style.accent, anchor="lm")
 
     if beat.era:
         if animated:
@@ -4352,17 +4352,17 @@ def magazine_layout(beat, release, has_photo, demo):
         else:
             era(draw)
     blocks = []
-    head_largest = 52 if (HOST or beat.value) else 60
-    headline, size = fit(beat.headline, 844, head_largest, 1 if HOST else 2, smallest=36)
+    head_largest = 52 if (HOST or beat.value) else 58
+    headline, size = fit(beat.headline, 784, head_largest, 1 if HOST else 2, smallest=36)
     blocks.append((headline, size, style.text, True, 12))
     if beat.value:
-        value, value_size = fit(beat.value, 844, 62, 1, smallest=42)
+        value, value_size = fit(beat.value, 784, 60, 1, smallest=42)
         blocks.append((value, value_size, style.value, True, 10))
     y = MAG_HEIGHT + 66
     for value, size, colour, bold, spacing in blocks:
         for row, line in enumerate(value.splitlines()):
             at = y + row * (size + spacing)
-            draw.text((60, at), line, font=font(size, bold), fill=colour)
+            draw.text((120, at), line, font=font(size, bold), fill=colour)
         y += block_height(value, size, spacing) + 10
     return image, layer, [part for part in parts if part]
 
@@ -5247,15 +5247,18 @@ def caption_art(caption, key):
     """A caption drawn twice, paler (not yet spoken) and in full ink (spoken), with the x of every character edge
     and the reading weight of every character, line by line. `key`: what the drawing depends on besides the text."""
     is_mag = style.layout == "magazine"
-    face = (face_of("Sans", JIDAI_CAPTION, True) if style.layout == "jidai"
-            else font(MAG_CAPTION_SIZE if is_mag else CAPTION_SIZE))
-    contents = caption.splitlines()
+    contents = [r.rstrip("。、，") or r for r in caption.splitlines()] if is_mag else caption.splitlines()
+    f_sz = MAG_CAPTION_SIZE if is_mag else CAPTION_SIZE
+    face = (face_of("Sans", JIDAI_CAPTION, True) if style.layout == "jidai" else font(f_sz))
+    while is_mag and f_sz > 42 and any(face.getlength(r) > 724 for r in contents):
+        f_sz -= 2
+        face = font(f_sz)
     step = 86 if is_mag else 83
     height = step * len(contents) + 26
     cx = MAG_SAFE_CX if is_mag else W / 2
     bg_mix = style.caption_box or style.background
     palettes = [
-        (mix(style.caption_text, bg_mix, 0.55), mix(style.accent, bg_mix, 0.55)),
+        (style.caption_text, style.accent) if is_mag else (mix(style.caption_text, bg_mix, 0.55), mix(style.accent, bg_mix, 0.55)),
         (style.caption_text, style.accent),
     ]
     layers = []
@@ -6555,9 +6558,12 @@ def draw_captions(image, caption, age=1.0, span=None, marks=()):
     if span and FX.get("text"):
         return draw_spoken_caption(image, caption, age, span, marks)
     is_mag = style.layout == "magazine"
-    face = (face_of("Sans", JIDAI_CAPTION, True) if style.layout == "jidai"
-            else font(MAG_CAPTION_SIZE if is_mag else CAPTION_SIZE))
-    contents = caption.splitlines()
+    contents = [r.rstrip("。、，") or r for r in caption.splitlines()] if is_mag else caption.splitlines()
+    f_sz = MAG_CAPTION_SIZE if is_mag else CAPTION_SIZE
+    face = (face_of("Sans", JIDAI_CAPTION, True) if style.layout == "jidai" else font(f_sz))
+    while is_mag and f_sz > 42 and any(face.getlength(r) > 724 for r in contents):
+        f_sz -= 2
+        face = font(f_sz)
     step = 86 if is_mag else 83
     height = step * len(contents) + 26
     centre = caption_centre()
@@ -6653,9 +6659,13 @@ def draw_quote(image, line, age, hook=False):
             largest = 80
         elif style.square:   # under the square there is room for about 3 rows
             largest = 68
-        q_width = 836 if style.layout == "magazine" else 960
-        q_min = 48 if style.layout == "magazine" else 52
+        q_width = 736 if style.layout == "magazine" else 960
+        q_min = 44 if style.layout == "magazine" else 52
         words, size = fit("".join(pieces), q_width, largest, QUOTE_ROWS, smallest=q_min)
+        if style.layout == "magazine":
+            while size > q_min and any(font(size).getlength(r) > 744 for r in words.splitlines()):
+                size -= 2
+                words, size = fit("".join(pieces), q_width, size, QUOTE_ROWS, smallest=q_min)
     else:
         words, size = fit(joined, 920, 104 if hook and FX.get("text") else 92, min(QUOTE_ROWS, max(len(pieces), 2)),
                           smallest=52)

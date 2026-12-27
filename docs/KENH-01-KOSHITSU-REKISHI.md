@@ -1,9 +1,20 @@
-# KÊNH 1 — Thiên Hoàng, Chính Trường Shōwa & Những Quyết Định Cứu Nước Nhật Cận Hiện Đại (`@user9702932172765`)
+# KÊNH 1 (`magazine` v4.0) — Thiên Hoàng, Chính Trường Shōwa & Những Quyết Định Cứu Nước Nhật Cận Hiện Đại (`@user9702932172765`)
 
-> **Trạng thái:** ĐÃ CHỐT KHÓA CỨNG ĐỊNH VỊ DÀI HẠN `850+` VIDEO (`25/12/2026`) — **`皇室と昭和・近代日本の決断`** trên khung tuần san nền trắng **`"style": "magazine"`** chuẩn Safe-Zone TikTok (`y = 190..1464`, `x <= 912`), mở `0.0s` bằng câu thoại `「…」` (`"quote": true`) + nhạc sáo trúc `owner-flute-1-long.mp3` / piano cổ điển.
-> **Cơ sở thực chiến từ dữ liệu TikTok Nhật & lịch sử kênh `@user9702932172765` (`12.5K` followers, tệp Nhật `45–75+`):**
-> - Khung trắng tuần san `"style": "magazine"` là nhận diện thương hiệu gốc đã tạo hàng loạt video **`10.3K – 172.7K` views** (`#176` `172.7K`, `#28` `134.9K`, `#25` `110.4K`, `#126` `91.9K`, `#232` `24.7K`).
-> - Tệp khán giả xem Hoàng gia Shōwa và tệp xem Chính trị – GHQ – Bí sử cứu nước thời Cận hiện đại (`明治 〜 昭和・戦後`) trên TikTok Nhật (`@wakewakame_na_nichijou` `1.7M–1.9M`, `@__ninnin` `75.5K–314.8K` tim, `@rekishika_kiyomin` `201K`, `@iginkoe` `300+` tập `376K–846.8K` views) là **cùng một tệp `45–75+`**, đồng thời sở hữu hàng vạn bức ảnh/phim tư liệu **`100% Public Domain`** giúp nuôi kênh **`850 – 1.000+` video (2,5 – 3 năm)** không bao giờ cạn nguồn và `0%` phụ thuộc tin thời sự.
+> **Trạng thái (`27/12/2026` — `magazine` v4.0 Centered Safe-Zone & Dignified Historical Cadence):**
+> 1. **Căn chính tâm `MAG_SAFE_CX = 540` (`x = 168..912 < 920`)**: Vá dứt điểm lỗi lệch trái `cx = 486` trên video `#405` khiến 4 dòng `quote` mở đầu, đường kẻ mảnh `y = 1464` và phụ đề `58px` dưới trang giấy trắng bị nghiêng hẳn sang mép trái. Toàn bộ chữ `quote` lớn, phụ đề VREW `_kagaku_v4_punch_chunks` (bật nét 100% mực đen `#111111` + nhấn Đỏ tuần san `#c8102e` ngay từ frame 0, bỏ quét mờ Karaoke và bỏ dấu `。` thừa) đều nằm chính tâm `540px` mà vẫn né sạch cột icon phải TikTok (`< 916px`).
+> 2. **Trả lại nhịp đọc uy nghiêm có khoảng lặng (`威厳と間`) cho `VOICEVOX:青山龍星`**: Khóa nhịp `date >= 2026-12-29` ở **`pace.speed: 1.16` (`1.12–1.20`), `line_pause: 0.20` (`0.16–0.34`), `scene_pause: 0.34` (`0.26–0.48`)** thay cho nhịp gấp gáp `1.25x / 0.05s` cũ; nhạc sáo trúc `owner-flute-1-long.mp3` chạy qua `Presence Mix` nghe rõ sâu lắng từ giây `0.0s`.
+> 3. **Giữ vững nhận diện thương hiệu gốc `10.3K – 172.7K` views** của `@user9702932172765` (`12.5K` followers, tệp Nhật `45–75+`): `100%` tư liệu thật Public Domain (`0%` AI, `0%` Chiến Quốc) nuôi kênh **`850 – 1.000+` video** bất hủ.
+
+---
+
+## 📌 Kênh TikTok Viral Đối Chiếu (Lưu Để Rà Lại)
+
+| Kênh TikTok Nhật đối chiếu | Link kênh / Tìm kiếm | Kỷ lục View / Save tiêu biểu | Bài học cốt lõi áp dụng vào Kênh 1 (`magazine` v4.0) |
+| --- | --- | --- | --- |
+| **`@wakewakame_na_nichijou`** *(近代史・昭和の秘話)* | https://www.tiktok.com/@wakewakame_na_nichijou | `1.7M – 1.9M` views (`392.8K` 栗林忠道 · `236.2K` 堀栄三) | Không kể diễn biến trận đánh khô khan; xoáy thẳng vào quyết định lương tri, bức thư đời thường hoặc màn đấu trí trong phòng kín kèm ảnh cận mặt thật. |
+| **`@__ninnin`** *(皇室・時を超えた恩返し)* | https://www.tiktok.com/@__ninnin | `75.5K – 314.8K` tim · `25.1K` saves (エルトゥールル号 · 吉田茂) | Câu chuyện ân nghĩa xuyên thế kỷ & ngoại giao Hoàng thất chạm lòng tự hào khán giả Nhật `45–75+`, kéo tỷ lệ Lưu và Bình luận cực cao. |
+| **`@iginkoe`** *(昭和政治家・伝説のスピーチ)* | https://www.tiktok.com/@iginkoe | `300+` tập `376K – 846.8K` views (`803.9K` 田中角栄 大蔵省訓示) | Mở `0.0s` bằng câu thoại chấn động `「…」`, cắt đúng 1 màn đối đầu / bài phát biểu 3 phút thay vì tóm tắt tiểu sử 10 năm, giọng đọc đĩnh đạc có khoảng nghỉ. |
+| **`@rekishika_kiyomin`** *(歴史家きよみん｜近代日本史)* | https://www.tiktok.com/@rekishika_kiyomin | `201K+` views | Ngắt vế phụ đề ngắn rõ, nhấn màu đỏ vào niên đại, con số và từ khóa quyết định để người lớn tuổi đọc lướt 1 lần hiểu ngay. |
 
 ---
 
