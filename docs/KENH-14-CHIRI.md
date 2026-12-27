@@ -1,18 +1,32 @@
-# Thiết kế Khóa Cứng Kênh 14 (`chiri` v3.0) — Bí Ẩn Bản Đồ 47 Tỉnh Thành, Nghịch Lý Eo Biển – Hạ Tầng & Tự Ái Vùng Miền (`@inochi_no_ketsudan`)
+# Thiết kế Khóa Cứng Kênh 14 (`chiri` v4.0) — Bí Ẩn Bản Đồ 47 Tỉnh Thành, Nghịch Lý Eo Biển – Hạ Tầng & Tự Ái Vùng Miền (`@inochi_no_ketsudan`)
 
 > [!IMPORTANT]
-> **Trạng thái chốt (`26/12/2026`)**: Kênh 14 nâng cấp lên **`"style": "chiri"` v3.0 Safe-Zone (`CHIRI_SAFE_CX = 486`, `x <= 888 < 920`, `y = 186..1464 < 1480`)**, vá sạch 4 lỗi tọa độ pixel (dòng 1 `masthead` không còn trồi lên `y = 167`, thanh ribbon chuyển chương `y = 402` không còn đè chân dòng 2 `masthead`, hộp nhãn bản đồ `draw_map_badge` & thẻ ảnh thực địa `_render_inset_photo_card` kẹp gọn bên trái `x < 892`), bổ sung primitive vẽ **Mặt cắt độ sâu đáy biển / độ cao núi 3D (`scenes[*].map.cross_section`)** chuẩn `@moshimo_chizu` (`240K–299K`), thay nhạc cổ điển Bach bằng nhạc nhịp khám phá `chiri-pulse-discovery.mp3` (`0đ`, không trống) + bỏ `fade to black` cuối bài để bật **Seamless Loop**, và khóa cứng **5 Luật Kịch Bản Triệu View** chuẩn `@nekosukizugi` (`470.5K`) × `@moshimo_chizu` (`299K`).
+> **Trạng thái chốt (`27/12/2026` — `chiri` v4.0 Centered Safe-Zone, Zero Overlay Collision & Natural `1.15x` Cadence)**:
+> 1. **Căn giữa hoàn hảo `CHIRI_SAFE_CX = 540` (`x = 172..908 < 920`)**: Xóa bỏ hoàn toàn trục lệch trái `cx = 486` và thẻ ảnh thực địa bị lệch gắt về `cx = 468` trên video `#392`. Toàn bộ `masthead` 2 dòng, ribbon nhãn ngắn `33px`, thẻ mặt cắt `cross_section` (`x = 174..906`), thẻ `inset_photo_card` (`cx = 540`), phụ đề `60px` và dòng `credit` đều nằm chính tâm màn hình `540px` mà vẫn né sạch cột icon phải TikTok (`< 912px`).
+> 2. **Diệt tận gốc lỗi vòng tròn đỏ `danger_circle` đâm xuyên vào phụ đề đáy & bỏ quét xám Karaoke**: Khóa vùng an toàn của `danger_circle` trong `y = 445..1060` (tự động nối dây dẫn vàng xuống tọa độ địa lý nếu mục tiêu nằm thấp như sông Fujigawa trên `cover.jpg`), lược gọn ribbon chuyển cảnh chỉ giữ nhãn ngắn `<= 18` chữ thay vì dòng chữ nhỏ li ti 36 chữ, chuyển phụ đề sang VREW `_kagaku_v4_punch_chunks` `60px` Trắng + Vàng `#ffe618` nét 100% từ frame 0 và bỏ dấu `。` thừa cuối thẻ.
+> 3. **Nhịp thuyết minh bản đồ tự nhiên `1.15x` + BGM `Presence Mix`**: Khóa nhịp `date >= 2026-12-29` ở **`pace.speed: 1.15` (`1.11–1.19`), `line_pause: 0.20` (`0.16–0.34`), `scene_pause: 0.34` (`0.26–0.48`)** và kích hoạt `use_style("chiri")` trong `_audio_cmd` để BGM `chiri-pulse-discovery.mp3` chạy đúng chuẩn `-30.0` LUFS Presence Mix.
+
+---
+
+## 📌 Kênh TikTok Viral Đối Chiếu (Lưu Để Rà Lại)
+
+| Kênh TikTok Nhật đối chiếu | Link kênh / Tìm kiếm | Kỷ lục View / Save tiêu biểu | Bài học cốt lõi áp dụng vào Kênh 14 (`chiri` v4.0) |
+| --- | --- | --- | --- |
+| **`@nekosukizugi`** *(日本の地図・47都道府県の謎)* | https://www.tiktok.com/@nekosukizugi | `365.3K – 470.5K` views | Tô màu polygon tỉnh kẹo rực rỡ trên nền biển xanh cô-ban, cuốn cả 47 tỉnh thành vào 1 quy luật/trò chơi loại trừ để khán giả chờ xem tỉnh quê mình. |
+| **`@moshimo_chizu`** *(もしも地図・地形断面ミステリー)* | https://www.tiktok.com/@moshimo_chizu | `240K – 299K` views | Dùng sơ đồ mặt cắt độ sâu đáy biển / độ cao núi (`cross_section` so với Tháp Tokyo `333m`) để giải thích trực quan vì sao eo biển hẹp `14km` không thể bắc cầu. |
+| **`@naruhodo_chiri`** *(なるほど地理・県境とインフラ)* | https://www.tiktok.com/@naruhodo_chiri | `1.5M – 7.7M` views | Phụ đề cỡ lớn chính tâm `cx = 540` bật nét 100% Trắng/Vàng không quét xám mờ, nhịp đọc rõ ràng có khoảng nghỉ để khán giả kịp nhìn bản đồ. |
+| **Cụm `#都道府県雑学` / `#地図ミステリー`** | https://www.tiktok.com/tag/%E9%83%BD%E9%81%93%E5%BA%9C%E7%9C%8C%E9%9B%91%E5%AD%A6 | `300K – 2M+` views | Kết bài bằng câu hỏi khơi mào tự hào/tranh luận vùng miền (`あなたの県では50Hz・60Hzどっちですか？`). |
 
 ---
 
 ## 1. Nhận diện Kênh & Chuẩn Kỹ Thuật (`0đ` 100%)
 
-| Hạng mục | Chuẩn khóa cứng `v3.0` | Lý do & Đối chiếu TikTok Nhật |
+| Hạng mục | Chuẩn khóa cứng `v4.0` | Lý do & Đối chiếu TikTok Nhật |
 | --- | --- | --- |
 | **Tài khoản & Khung** | `@inochi_no_ketsudan` · `"style": "chiri"` (`Nhóm C: Bản đồ vệ tinh GSI + Ảnh thực địa Nhật 100%`) | Biển xanh cô-ban `#073666` + polygon tỉnh kẹo màu rực rỡ viền trắng + `hook_slam` `1.6s`. |
-| **Khung Safe-Zone `v3.0`** | Trục **`CHIRI_SAFE_CX = 486`** (`x = 40..888 < 920`, `y = 186..1464 < 1480`) | Toàn bộ `masthead` 2 dòng (`y = 186..358`), ribbon `y = 402`, thẻ `cross_section`, `map_badge`, `inset_photo_card`, phụ đề `54px` và dòng `credit` né sạch 100% UI TikTok. |
+| **Safe-Zone Chính Tâm `cx = 540`** | Trục **`CHIRI_SAFE_CX = 540`** (`x = 172..908 < 920`, `y = 186..1464 < 1480`) | Toàn bộ `masthead` 2 dòng, ribbon nhãn ngắn `y = 402`, `cross_section`, `danger_circle` (khóa `y <= 1060` + dây dẫn tọa độ), `inset_photo_card`, phụ đề `60px` và `credit` đều chính tâm & né sạch UI TikTok. |
 | **Mặt cắt Địa hình (`断面図`)** | `scenes[*].map.cross_section` (`points: [[km, depth_m], ...]`, `marker: {"depth": -333, "label": "東京タワー"}`) | Vũ khí trực quan hóa độ sâu eo biển / độ cao đèo núi ăn `240K–299K` view của `@moshimo_chizu`. |
-| **Giọng đọc & BGM** | `VOICEVOX:青山龍星` · `pace.speed: 1.18–1.26` · BGM `chiri-pulse-discovery.mp3` hoặc `kagaku-scifi-tension.mp3` (`volume: 0.20–0.28`) | Cấm cứng nhạc cổ điển buồn ngủ `bach-prelude` / `satie-*`; 100% `"say"` thuần kana. |
+| **Giọng đọc & BGM (`Presence Mix`)** | `VOICEVOX:青山龍星` · **`pace.speed: 1.15` (`1.11–1.19`)** · **`line_pause: 0.20` · `scene_pause: 0.34`** · BGM `chiri-pulse-discovery.mp3` (`volume: 0.22–0.28`) | Nhịp đọc vừa đủ để mắt khán giả kịp đọc bản đồ; cấm cứng nhạc cổ điển `bach-prelude` / `satie-*`; 100% `"say"` thuần kana. |
 | **Tường lửa Chống Đụng Hàng** | `0%` thảm họa vũ trụ/sóng thần thuần túy (thuộc K2 `kagaku`), `0%` cơ khí tàu/máy bay (thuộc K11 `tabi`) | Mọi bài K14 đều giải mã bằng **Bản đồ vệ tinh, Ranh giới tỉnh, Địa hình đáy biển/núi & Lịch sử phân chia lãnh thổ**. |
 
 ---

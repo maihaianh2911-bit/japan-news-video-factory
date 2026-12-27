@@ -2042,14 +2042,25 @@ def chiri_problems(data, extra_caption=""):
         problems.append(f'"chiri" requires at least 7 rapid scenes (~5–8s/scene) to prevent 22s drop-off, got {len(scenes)}')
 
     v3_chiri = isinstance(data.get("date"), str) and data["date"] >= CHIRI_V3_FROM and not data.get("trial")
+    v4_chiri = isinstance(data.get("date"), str) and data["date"] >= "2026-12-29" and not data.get("trial")
     if v3_chiri:
         if len(l0_text) > 46:
             problems.append(f'scene 1, line 1: "chiri" v3.0 hook must be <= 46 chars (got {len(l0_text)})')
         if l0_text and not (NATURAL_VIRAL_HOOK_RE.search(l0_text) or CHIRI_HOOK_SHOCK_RE.search(l0_text)):
             problems.append('scene 1, line 1: "chiri" v3.0 hook must open with a concrete geographic number, contrast, or map paradox')
         pace_ch = data.get("pace") if isinstance(data.get("pace"), dict) else {}
-        spd_ch = float(pace_ch.get("speed", 1.18))
-        if not (1.18 <= spd_ch <= 1.28):
+        spd_ch = float(pace_ch.get("speed", 1.15 if v4_chiri else 1.18))
+        lp_ch = float(pace_ch.get("line_pause", 0.20 if v4_chiri else 0.05))
+        sp_ch = float(pace_ch.get("scene_pause", 0.34 if v4_chiri else 0.11))
+        if v4_chiri:
+            if not (1.11 <= spd_ch <= 1.19):
+                problems.append(f'"chiri" v4.0 map-explainer cadence requires VOICEVOX pace.speed in 1.11..1.19 (recommended 1.15; got {spd_ch:g})')
+            if not (0.16 <= lp_ch <= 0.34) or not (0.26 <= sp_ch <= 0.48):
+                problems.append(
+                    f'"chiri" v4.0 map-explainer cadence requires natural pauses (line_pause in 0.16..0.34, scene_pause in 0.26..0.48; '
+                    f'recommended 0.20 / 0.34, got {lp_ch:g}/{sp_ch:g})'
+                )
+        elif not (1.18 <= spd_ch <= 1.28):
             problems.append(f'"chiri" v3.0 requires brisk VOICEVOX pace.speed in 1.18..1.28 (got {spd_ch:g})')
         searches_ch = data.get("searches") or []
         music_ch = data.get("music")
@@ -2083,13 +2094,16 @@ def chiri_problems(data, extra_caption=""):
         for enc_bad in CHIRI_NARROW_ENCLAVE_BANNED:
             if enc_bad in ch_blob:
                 problems.append(f'"chiri" v3.0 bans narrow already-covered micro-enclave topic {enc_bad!r} (focus on 47都道府県 / 海峡・空港パラドックス / 広域県境)')
-        if len(ch_spoken) < 15:
-            problems.append(f'"chiri" v3.0 requires >= 15 brisk spoken lines, got {len(ch_spoken)}')
+        min_ch_lines = 14 if (v4_chiri and spd_ch <= 1.19) else 15
+        if len(ch_spoken) < min_ch_lines:
+            problems.append(f'"chiri" requires >= {min_ch_lines} crisp spoken lines, got {len(ch_spoken)}')
         tot_chc = len("".join(ch_spoken))
         tot_chm = _count_say_moras("".join(ch_says))
-        if tot_chc < 490 or tot_chm < 620:
+        min_chc = 440 if (v4_chiri and spd_ch <= 1.19) else 490
+        min_chm = 550 if (v4_chiri and spd_ch <= 1.19) else 620
+        if tot_chc < min_chc or tot_chm < min_chm:
             problems.append(
-                f'"chiri" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
+                f'"chiri" 1-minute monetization lock requires >= {min_chc} spoken chars and >= {min_chm} pure-kana "say" moras '
                 f'(got {tot_chc} chars, {tot_chm} moras)'
             )
         if len(CHIRI_METRIC_RE.findall(" ".join(ch_spoken))) < 3:
