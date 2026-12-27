@@ -1769,14 +1769,23 @@ def edo_problems(data, extra_caption=""):
         if len(scenes) < 6:
             problems.append(f'"edo" v3.0 requires >= 6 brisk scenes, got {len(scenes)}')
         pace_e = data.get("pace") if isinstance(data.get("pace"), dict) else {}
-        spd_e = float(pace_e.get("speed", 1.22))
-        if not (1.18 <= spd_e <= 1.28):
-            problems.append(f'"edo" v3.0 requires brisk VOICEVOX pace.speed in 1.18..1.28 (got {spd_e})')
+        spd_e = float(pace_e.get("speed", 1.14))
+        if not (1.10 <= spd_e <= 1.28):
+            problems.append(f'"edo" requires VOICEVOX pace.speed in 1.10..1.28 (recommended 1.13-1.16; got {spd_e})')
+        v4_edo = isinstance(data.get("date"), str) and data["date"] >= "2026-12-29" and not data.get("trial")
+        if v4_edo:
+            lp_e = float(pace_e.get("line_pause", 0.24))
+            sp_e = float(pace_e.get("scene_pause", 0.40))
+            if spd_e > 1.18 or lp_e < 0.18 or sp_e < 0.28:
+                problems.append(
+                    f'"edo" v4.0 documentary emaki cadence lock requires unhurried pace '
+                    f'(speed <= 1.18, line_pause >= 0.18, scene_pause >= 0.28; recommended 1.14 / 0.24 / 0.40, got {spd_e} / {lp_e} / {sp_e})'
+                )
         edo_texts: list[str] = []
         edo_says: list[str] = []
         for s_i, sc in enumerate(scenes, 1):
             val_e = str(sc.get("value") or "").strip()
-            if not val_e or len(val_e) > 15 or "｜" in val_e:
+            if not v4_edo and (not val_e or len(val_e) > 15 or "｜" in val_e):
                 problems.append(f'scene {s_i}: "edo" v3.0 requires concise 1-row top HUD "value" <= 15 chars without "｜" (got {val_e!r})')
             for l_i, ln in enumerate(sc.get("lines") or [], 1):
                 t_val = (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
@@ -1787,13 +1796,18 @@ def edo_problems(data, extra_caption=""):
                     problems.append(f'scene {s_i}, line {l_i}: "edo" v3.0 requires an explicit pure-kana "say" (no Kanji/ASCII digits/letters) for exact VOICEVOX pronunciation & >=60s mora count')
                 if len(t_val) > 46:
                     problems.append(f'scene {s_i}, line {l_i}: "edo" v3.0 requires punchy lines <= 46 chars (got {len(t_val)})')
-        if len(edo_texts) < 15:
-            problems.append(f'"edo" v3.0 requires >= 15 spoken lines, got {len(edo_texts)}')
+                if v4_edo and t_val.lstrip("「『 ").startswith("ちなみに"):
+                    problems.append(f'scene {s_i}, line {l_i}: "edo" v4.0 bans momentum-killing "ちなみに…" filler')
+        min_e_lines = 14 if spd_e <= 1.18 else 15
+        if len(edo_texts) < min_e_lines:
+            problems.append(f'"edo" requires >= {min_e_lines} spoken lines, got {len(edo_texts)}')
         tot_ec = len("".join(edo_texts))
         tot_em = _count_say_moras("".join(edo_says))
-        if tot_ec < 490 or tot_em < 620:
+        min_ec = 435 if spd_e <= 1.18 else 490
+        min_em = 545 if spd_e <= 1.18 else 620
+        if tot_ec < min_ec or tot_em < min_em:
             problems.append(
-                f'"edo" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 pure-kana "say" moras '
+                f'"edo" 1-minute monetization lock requires >= {min_ec} spoken chars and >= {min_em} pure-kana "say" moras '
                 f'(got {tot_ec} chars, {tot_em} moras)'
             )
         edo_blob = " ".join(edo_texts)
@@ -1803,10 +1817,11 @@ def edo_problems(data, extra_caption=""):
             1 for t in edo_texts
             if re.sub(r"[。！？!?」』）)\s]+$", "", t).endswith(("ます", "ました", "です", "でした", "ません"))
         )
-        if edo_texts and polite_endings_e / len(edo_texts) > 0.65:
+        max_e_polite = 0.25 if v4_edo else 0.65
+        if edo_texts and polite_endings_e / len(edo_texts) > max_e_polite:
             problems.append(
-                f'"edo" v3.0 bans monotonous textbook "〜です/〜ます/〜ました" narration ({polite_endings_e}/{len(edo_texts)} lines > 65%); '
-                f'use vivid documentary 常体 (〜だった / 〜ていた / 〜のである) like @edotimetravelno2 or varied cadence'
+                f'"edo" bans monotonous textbook "〜です/〜ます/〜ました" narration ({polite_endings_e}/{len(edo_texts)} lines > {int(max_e_polite*100)}%); '
+                f'use vivid documentary 常体 (〜だった / 〜ていた / 〜のである) like @edotimetravelno2'
             )
         if edo_texts:
             for bad_v3_end in EDO_V3_ABSTRACT_ENDINGS:

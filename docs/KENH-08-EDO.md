@@ -1,7 +1,18 @@
-# KÊNH 8 — Đời Sống, Ẩm Thực Vật Giá & Luật Ngầm Thời Edo – Chiến Quốc (`style: "edo"` v3.0)
+# KÊNH 8 — Đời Sống, Ẩm Thực Vật Giá & Luật Ngầm Thời Edo – Chiến Quốc (`style: "edo"` v4.0 Minimalist Emaki)
 
 > [!IMPORTANT]
-> **ĐÃ ĐẠI TU & KHÓA CỨNG (`26/12/2026` — `edo` v3.0)**: Kết hợp công thức giữ chân `28.9%` full-watch của bài thắng `#221` với mỏ lưu lượng triệu view của `@edotimetravelno2` (`1.3M` *江戸っ子が酒と食べた最強つまみ3選* `01:00`, `1.1M` *江戸っ子が朝から食べた朝食3選*, `790.5K` *もどき料理3選*, `493.3K` *食べたら命を落とす食べ物3選*, `347.3K` *江戸庶民の夕食4選*, `280.5K` *力士は1日5升の米*), `@1min.greaterror` (*農民Lv.1の1日ルーティン*) và `@mukashi.ima` (*江戸の冬が死亡レベル*). Khóa cứng **100% TikTok Safe-Zone (`cx = 486`, `x <= 888 < 920`, `y = 188..1452 < 1480`)** trên cả HUD, phụ đề, dải **`【江戸史料】`** lẫn toàn bộ sơ đồ `kurashi` / `chizu` / `kazu` (`x = 44..888`), và khóa thời lượng **`>= 490` chữ & `>= 620` mora (`68–76s`)**.
+> **ĐẠI TU TỐI GIẢN v4.0 (`27/12/2026` — Gỡ Sạch Rác 5 Tầng, Căn Tâm `cx = 540`, Bỏ Hộp Nâu Karaoke & Nhịp Kể `1.14x`)**:
+> 1. **Gỡ sạch 5 tầng chữ chen chúc:** Tắt hoàn toàn tem góc trái, tiêu đề `value｜headline` ghim đỉnh suốt 70 giây và dải chữ li ti `【江戸史料】`; chỉ hiện **Biển Mở Màn Tranh Cuộn Edo căn tâm `cx = 540`** ở `cover.jpg` và **Cảnh 1 (`0..~4s`)**, từ Cảnh 2 nhường trọn màn hình cho tranh khắc gỗ Ukiyo-e & bảng quy đổi tiền đồng `kurashi`.
+> 2. **Bỏ hộp kính nâu lệch trái `cx = 486` & bỏ hiệu ứng quét chữ xám karaoke:** Phụ đề `ShipporiMinchoB1-ExtraBold` (`56–66px`, viền mực đen `11px`, xóa `。、`) nổi tự do đúng tâm **`cx = 540`** (`x < 912`), tự tô **Vàng Edo `#f6c94c`** cho mệnh giá/số lượng (`4文`, `100円`, `1日5合`, `一つ目`) và **Đỏ Chu Sa `#ef4444`** cho từ cấm kỵ/hình phạt.
+> 3. **Nhịp phóng sự trầm đĩnh đạc + Sáo trúc `Presence Mix`:** Hạ tốc độ gấp `1.24x / 0.04s` xuống **`speed: 1.14, line_pause: 0.24, scene_pause: 0.40`**, siết chặt giọng văn phóng sự **`常体` (`<= 25%` câu `〜ました`)**, nhạc nền `owner-flute-1-long.mp3` / `kagaku-scifi-tension.mp3` rõ nét ở **`-30.6 LUFS`**.
+
+## 📌 Kênh TikTok Viral Đối Chiếu (Lưu Để Rà Lại)
+
+| Kênh TikTok mẫu | Link trực tiếp | Kỷ lục View / Tương tác | Điểm cốt lõi học & đối chiếu |
+| --- | --- | --- | --- |
+| **`@edotimetravelno2`** | https://www.tiktok.com/@edotimetravelno2 | `1,3M` (`最強つまみ3選`) · `1,1M` (`朝食3選`) · `790,5K` (`もどき料理3選`) · `493,3K` (`危険な食べ物3選`) · `347,3K` | Cấu trúc `一つ目は → 二つ目は → 三つ目は`, quy đổi tiền đồng `4文＝約100円`, giọng phóng sự `常体` giàu mùi vị đời sống dân thường Edo. |
+| **`@1min.greaterror`** | https://www.tiktok.com/@1min.greaterror | Top viral dòng `江戸の1日ルーティン` | Nhịp kể 1 ngày sinh tồn của nông dân / thợ thủ công / hậu cung Edo chân thực không giáo điều. |
+| **`@mukashi.ima`** | https://www.tiktok.com/@mukashi.ima | Top viral dòng `江戸 vs 現代` | Đối chiếu sự khắc nghiệt đời sống xưa (mùa đông Edo, nhà trọ `裏長屋`) với tiện nghi hiện đại. |
 
 ---
 
@@ -11,7 +22,7 @@
 | --- | --- | --- |
 | **Tài khoản & Tên đề xuất** | `@user5522168588157` (`11.3K`) · **江戸の暮らしと裏歴史【1分絵巻】** | Kết hợp trực diện mỏ triệu view `江戸の食・物価・暮らし` với mỏ kịch tính `江戸秘録` đã thắng ở `#221`. |
 | **Con dấu (`kicker`)** | `江戸の食と物価` · `江戸の暮らし` · `江戸の裏知識` · `江戸秘録` | Đã bổ sung dấu mới **`江戸の食と物価`** và khóa tự động trong `tools/video_issue.py` & `news/custom.py`. |
-| **Giọng đọc & Nhạc nền** | `VOICEVOX:青山龍星` · `speed: 1.22–1.26` (`0.04 / 0.10s`, `"voice": 2.4`) + sáo trúc `owner-flute-1-long.mp3` (`0.60–0.65`) hoặc `kagaku-scifi-tension.mp3` (`0.24` cho bài hình phạt/luật ngầm) | Cấm cứng nhạc phương Tây `satie-gymnopedie` và nhạc vịt hài `fluffing-a-duck`. |
+| **Giọng đọc & Nhạc nền** | `VOICEVOX:青山龍星` · `speed: 1.13–1.16` (`line_pause: 0.24`, `scene_pause: 0.40`, `"voice": 2.4`) + sáo trúc `owner-flute-1-long.mp3` (`0.60`, `Presence Mix` `-30.6 LUFS`) hoặc `kagaku-scifi-tension.mp3` (`0.28`) | Cấm tua gấp `1.24x / 0.04s`, cấm nhạc phương Tây `satie-gymnopedie` và nhạc vịt hài `fluffing-a-duck`. |
 | **Hashtags chuẩn** | `#江戸時代 #日本史 #歴史雑学 #江戸の暮らし #雑学` | Khi bài có dùng tranh AI `file:`, dòng cuối nội dung Caption bắt buộc ghi `※一部イメージ画像を含みます`. |
 
 ---
