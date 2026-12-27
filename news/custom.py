@@ -415,7 +415,7 @@ def validate(data, name=None):
             problems.append(f'{where}: "points" is a list of 1 to 3 short texts (16 characters at most), got {points!r}')
         # "kiroku": a scene after the title card may go without its red label, as many shots of the sample do
         problems += text_problem(scene.get("headline"), f'{where}: "headline"',
-                                 required=not drawn and data.get("style") not in ("chiri", "ura", "yasei", "okane", "kotoba", "otona", "showa_cinema")
+                                 required=not drawn and data.get("style") not in ("chiri", "ura", "yasei", "okane", "kotoba", "otona", "showa_cinema", "kagaku")
                                  and not (data.get("style") in ("kiroku", *UNCOVERED_STYLES) and number > 1))
         if "map" in scene and scene["map"] is not None:
             if data.get("style") != "chiri" or not isinstance(scene["map"], dict):
@@ -900,13 +900,13 @@ def kagaku_problems(data):
         if seal not in KAGAKU_SEALS:
             problems.append(f'"kagaku" v3.0 requires "kicker" in {sorted(KAGAKU_SEALS)!r} (got {seal!r})')
         pace_cfg = data.get("pace") if isinstance(data.get("pace"), dict) else {}
-        spd = float(pace_cfg.get("speed", 1.20))
-        lp = float(pace_cfg.get("line_pause", 0.05))
-        sp = float(pace_cfg.get("scene_pause", 0.12))
-        if not (1.22 <= spd <= 1.28):
-            problems.append(f'"kagaku" v3.0 requires brisk VOICEVOX pace.speed in 1.22..1.28 (got {spd})')
-        if lp > 0.08 or sp > 0.16:
-            problems.append(f'"kagaku" v3.0 requires tight pauses (line_pause <= 0.08, scene_pause <= 0.16; got {lp}, {sp})')
+        spd = float(pace_cfg.get("speed", 1.24))
+        lp = float(pace_cfg.get("line_pause", 0.10))
+        sp = float(pace_cfg.get("scene_pause", 0.26))
+        if not (1.16 <= spd <= 1.30):
+            problems.append(f'"kagaku" requires VOICEVOX pace.speed in 1.16..1.30 (got {spd})')
+        if lp > 0.25 or sp > 0.50:
+            problems.append(f'"kagaku" requires crisp pauses (line_pause <= 0.25, scene_pause <= 0.50; got {lp}, {sp})')
 
     if v2:
         title_txt = str(data.get("title") or "")
@@ -920,11 +920,6 @@ def kagaku_problems(data):
         say_texts: list[str] = []
         line_cap = 46 if v3 else 48
         for s_idx, sc in enumerate(scenes, 1):
-            val = str(sc.get("value") or "").strip()
-            if not val:
-                problems.append(f'scene {s_idx}: "kagaku" v2.0 requires a concise top HUD timeline/impact "value" (e.g. "衝突 0.1秒後", "第1の謎")')
-            elif len(val) > 15 or "｜" in val:
-                problems.append(f'scene {s_idx}: "kagaku" v2.0 top HUD "value" {val!r} must be <= 15 chars with no "｜" sub-clauses (2-tier clean HUD rule)')
             for l_idx, ln in enumerate(sc.get("lines") or [], 1):
                 txt = ln if isinstance(ln, str) else str(ln.get("text") or "")
                 say_val = txt if isinstance(ln, str) else str(ln.get("say") or txt)

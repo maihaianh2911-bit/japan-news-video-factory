@@ -564,9 +564,10 @@ def balanced(parts, fits, size):
 
 
 KAGAKU_ATOMIC_TOKEN_RE = re.compile(
-    r"「[^」]{1,14}」|『[^』]{1,14}』|N700S"
-    r"|(?:マッハ|マグニチュード|マイナス|時速|秒速|直径|半径|高さ|水深)\s*[0-9０-９]+(?:[.,][0-9０-９]+)?(?:億|万|千|百)?(?:キロメートル|キロ|km/s|km|m/s|メートル|m|センチ|cm|ミリ|mm|度|℃|倍)?"
-    r"|[0-9０-９]+(?:[.,][0-9０-９]+)?(?:億|万|千|百)?(?:秒後|分後|時間後|日後|か月後|年後|年前|秒|分|時間|日|年|km/s|km|キロ|m|メートル|センチ|cm|ミリ|mm|倍|度|℃|％|%|G|トン|円|枚|錠|粒|割|選|つ目|席)"
+    r"「[^」]{1,14}」|『[^』]{1,14}』|N700S|アポロ[0-9０-９]+号|第[0-9０-９一二三四五]+(?:の謎|つの謎|位)"
+    r"|(?:約|およそ|わずか|たった)?(?:数十分|[0-9０-９,]+(?:[.,][0-9０-９]+)?(?:億|万|千|百|兆)?)分の[0-9０-９]+(?:以下|以上|ほど|もの)?"
+    r"|(?:マッハ|マグニチュード|マイナス|時速|秒速|直径|半径|高さ|水深)\s*[0-9０-９,]+(?:[.,][0-9０-９]+)?(?:億|万|千|百)?(?:キロメートル|キロ|km²|㎢|km/s|km|m/s|メートル|m|センチ|cm|ミリ|mm|度|℃|倍)?"
+    r"|(?:約)?[0-9０-９,]+(?:[.,][0-9０-９]+)?(?:億|万|千|百|兆)?(?:秒後|分後|時間後|日後|か月後|年後|年前|秒間|秒|分間|分|時間以上|時間|日間|日|年間|年|km²|㎢|km/s|km|キロ|m|メートル|センチ|cm|ミリ|mm|倍|度|℃|％|%|G|トン|hPa|気圧|光年|kHz|Hz|円|枚|錠|粒|割|選|つ目|つの|つ|席)"
 )
 
 ADNOMINAL_TAILS = (
@@ -691,10 +692,110 @@ def _kagaku_caption_chunks(line: str) -> list[str]:
     return ["\n".join(wrap_two(g)) for g in groups]
 
 
+_KAGAKU_CLAUSE_SPLIT_RE = re.compile(r"(?<=[、，…])")
+_KAGAKU_BUNSETSU_ENDINGS = (
+    "に対して", "と比べても", "では説明が", "からは", "には", "では", "とは", "ても",
+    "ですが", "なのに", "けれど", "ため", "から", "ので", "瞬間", "すると",
+    "は", "が", "を", "に", "で", "も", "と", "の",
+)
+
+
+def _kagaku_v4_wrap_beat(beat_txt: str, max_px: int = 696) -> str:
+    """Keep punch beats <= 14 chars on 1 crisp horizontal line; wrap 15+ char beats via jp_wrap without breaking verbs."""
+    s = beat_txt.strip()
+    if not s:
+        return ""
+    if len(s) <= 14:
+        return s
+    from .jp_wrap import split_balanced_rows
+    return "\n".join(split_balanced_rows(s, max_rows=2, max_chars_one=14, target_max_chars=10, strip_comma_at_break=False))
+
+
+def _kagaku_v4_split_clause(clause: str) -> list[str]:
+    """Split one comma-separated Japanese clause into crisp 5-14 char punch flashes (@holermen 5.4M tempo)."""
+    c = clause.strip()
+    if not c:
+        return []
+    if len(c) <= 14:
+        return [c]
+    face = tabi_font(68)
+    toks = _kagaku_tokens(c, 696, face)
+    if len(toks) <= 1:
+        return [c]
+    from .jp_wrap import has_unclosed_quote
+    # Choose 2-way or 3-way split depending on clause length (`15..25` -> 2 beats; `>= 26` -> recursively split)
+    target = len(c) * (0.42 if len(c) >= 26 else 0.50)
+    best_i, best_score = None, 1e9
+    for i in range(1, len(toks)):
+        l_str = "".join(toks[:i]).strip()
+        r_str = "".join(toks[i:]).strip()
+        if len(l_str) < 5 or len(r_str) < 5:
+            continue
+        if has_unclosed_quote(l_str, r_str):
+            continue
+        if any(l_str.endswith(ad) for ad in ADNOMINAL_TAILS):
+            continue
+        if r_str.startswith(("いう", "けた", "めた", "ている", "ていく", "れた", "れる", "ない")):
+            continue
+        score = abs(len(l_str) - target)
+        if any(l_str.endswith(suf) for suf in _KAGAKU_BUNSETSU_ENDINGS):
+            score -= 2.4
+        if score < best_score:
+            best_score = score
+            best_i = i
+    if best_i is None:
+        return [c]
+    left_part = "".join(toks[:best_i]).strip()
+    right_part = "".join(toks[best_i:]).strip()
+    out: list[str] = []
+    for sub in (left_part, right_part):
+        if len(sub) > 15:
+            out.extend(_kagaku_v4_split_clause(sub))
+        else:
+            out.append(sub)
+    return out
+
+
+def _kagaku_v4_punch_chunks(line: str) -> list[str]:
+    """Minimalist viral punch-beat chunker for Channel 2 ('kagaku' v4.0): 5-13 chars per beat, zero broken numbers."""
+    s = line.strip()
+    if not s:
+        return []
+    from .jp_wrap import has_unclosed_quote
+    raw_clauses = [p.strip() for p in _KAGAKU_CLAUSE_SPLIT_RE.split(s) if p.strip()]
+    # Re-join any comma inside an unclosed 「…」 quote
+    clauses: list[str] = []
+    idx = 0
+    while idx < len(raw_clauses):
+        cur = raw_clauses[idx]
+        while idx + 1 < len(raw_clauses) and has_unclosed_quote(cur, "".join(raw_clauses[idx + 1:])):
+            idx += 1
+            cur += raw_clauses[idx]
+        clauses.append(cur)
+        idx += 1
+    beats: list[str] = []
+    for cl in clauses:
+        beats.extend(_kagaku_v4_split_clause(cl))
+    # Merge ultra-short <=3 char fragments into neighbor so beats don't strobe faster than ~0.7s
+    merged: list[str] = []
+    i = 0
+    while i < len(beats):
+        b = beats[i]
+        if len(b.rstrip("、，。！？!?")) <= 3 and i + 1 < len(beats) and len(b) + len(beats[i + 1]) <= 15:
+            beats[i + 1] = b + beats[i + 1]
+            i += 1
+            continue
+        merged.append(b)
+        i += 1
+    return [_kagaku_v4_wrap_beat(b) for b in (merged or [s])]
+
+
 def caption_chunks(line):
     """Split a spoken line into captions of one or two lines, broken only between Japanese phrases."""
     from .jp_wrap import has_unclosed_quote
     line = re.sub(r"([0-9０-９])パーセント", r"\g<1>％", line)
+    if style.kagaku:
+        return _kagaku_v4_punch_chunks(line)
     if style.koshitsu:
         from .koshitsu import split_koshitsu_sub_chunks
         from .jp_wrap import split_balanced_rows
@@ -2432,19 +2533,25 @@ def edo_shade():
 
 @lru_cache(maxsize=1)
 def kagaku_shade():
-    """Smooth C1 deep-space top & lower-third gradient for full-bleed 9:16 'kagaku', leaving center y=390..1210 100% clear."""
+    """Minimalist dark-cinema vignette & subtle center-lower contrast veil for 'kagaku' v4.0 (zero top/bottom HUD bars)."""
     col = Image.new("L", (1, H), 0)
     px = col.load()
     for y in range(H):
         a = 0.0
-        if y < 400:
-            t = 1.0 - y / 400.0
-            a = 188.0 * (t * t * (3.0 - 2.0 * t))
-        elif y > 1210:
-            t = min(1.0, (y - 1210) / 380.0)
-            a = 204.0 * (t * t * (3.0 - 2.0 * t))
-        px[0, y] = min(215, round(a))
-    shade = Image.new("RGBA", (W, H), (3, 6, 14, 255))
+        if y < 220:
+            t = 1.0 - y / 220.0
+            a = 58.0 * (t * t)
+        elif 830 <= y <= 1260:
+            # Gentle soft contrast cushion behind center-stage punch typography (y ~ 1020)
+            mid_d = abs(y - 1030.0) / 215.0
+            if mid_d < 1.0:
+                s = 1.0 - mid_d
+                a = 64.0 * (s * s * (3.0 - 2.0 * s))
+        elif y > 1520:
+            t = min(1.0, (y - 1520) / 390.0)
+            a = 95.0 * (t * t)
+        px[0, y] = min(115, round(a))
+    shade = Image.new("RGBA", (W, H), (2, 4, 10, 255))
     shade.putalpha(col.resize((W, H), Image.Resampling.BILINEAR))
     return shade
 
@@ -2695,16 +2802,18 @@ def adaptive_blur_plate(stage_shot: Image.Image, photo=None) -> Image.Image:
         return nazo_grade(stage_shot)
     shown = stage_shot.convert("RGB")
     win_h = shown.height
-    win_top = max(412, min(492, round(794 - win_h / 2)))
+    win_top = max(310, min(425, round(665 - win_h / 2))) if style.kagaku else max(412, min(492, round(794 - win_h / 2)))
 
-    # Fast live moving blurred 9:16 backdrop from the current camera frame itself (toned down for calm TV studio look)
+    # Fast live moving blurred 9:16 backdrop from the current camera frame itself (pitch-dark space on kagaku)
     sw_small = 96
     sh_small = max(54, round(sw_small * win_h / W))
     small = shown.resize((sw_small, sh_small), Image.Resampling.BILINEAR)
     crop_w = max(16, min(sw_small, round(sh_small * W / H)))
     ox = (sw_small - crop_w) // 2
-    bg_small = small.crop((ox, 0, ox + crop_w, sh_small)).filter(ImageFilter.GaussianBlur(4.2))
-    bg_small = ImageEnhance.Color(ImageEnhance.Brightness(bg_small).enhance(0.32)).enhance(0.72)
+    bg_small = small.crop((ox, 0, ox + crop_w, sh_small)).filter(ImageFilter.GaussianBlur(4.8 if style.kagaku else 4.2))
+    bg_small = ImageEnhance.Color(
+        ImageEnhance.Brightness(bg_small).enhance(0.11 if style.kagaku else 0.32)
+    ).enhance(0.55 if style.kagaku else 0.72)
     plate = bg_small.resize((W, H), Image.Resampling.BICUBIC).convert("RGBA")
 
     # Soft studio shadow behind the moving foreground window
@@ -2715,15 +2824,15 @@ def adaptive_blur_plate(stage_shot: Image.Image, photo=None) -> Image.Image:
     if style.shoku or style.jinja or style.tabi or style.jintai:
         shown = ImageEnhance.Color(shown.point(_contrast_lut(1.03))).enhance(1.02)
     elif style.edo or style.kagaku:
-        shown = shown.point(_contrast_lut(1.04 if style.kagaku else 1.02))
+        shown = shown.point(_contrast_lut(1.05 if style.kagaku else 1.02))
 
     if style.kagaku or style.jintai:
-        # Seamless edge-feathering + Safe-Zone HUD reticle ticks (no jarring 2px white box lines)
+        # Seamless deep-space feathering on kagaku (zero HUD reticle lines); Safe-Zone reticle ticks on jintai only
         if style.kagaku:
             star_rgba = starfield(H).convert("RGBA")
-            plate = Image.blend(plate, star_rgba, 0.36)
+            plate = Image.blend(plate, star_rgba, 0.74)
         shown_rgba = shown.convert("RGBA")
-        feather = min(30, max(12, win_h // 18))
+        feather = min(62, max(28, win_h // 10)) if style.kagaku else min(30, max(12, win_h // 18))
         alpha_m = Image.new("L", (W, win_h), 255)
         adraw = ImageDraw.Draw(alpha_m)
         for fy in range(feather):
@@ -2732,14 +2841,15 @@ def adaptive_blur_plate(stage_shot: Image.Image, photo=None) -> Image.Image:
             adraw.line((0, win_h - 1 - fy, W, win_h - 1 - fy), fill=a_val)
         shown_rgba.putalpha(alpha_m)
         plate.alpha_composite(shown_rgba, (0, win_top))
-        d = ImageDraw.Draw(plate)
-        c_tick = (79, 240, 200, 175) if style.jintai else (56, 189, 248, 175)
-        x_l, x_r = 44, KAGAKU_SAFE_RIGHT - 8
-        y_t, y_b = win_top + 10, win_top + win_h - 10
-        for cx_t, dx_t in ((x_l, 22), (x_r, -22)):
-            for cy_t, dy_t in ((y_t, 22), (y_b, -22)):
-                d.line((cx_t, cy_t, cx_t + dx_t, cy_t), fill=c_tick, width=2)
-                d.line((cx_t, cy_t, cx_t, cy_t + dy_t), fill=c_tick, width=2)
+        if style.jintai:
+            d = ImageDraw.Draw(plate)
+            c_tick = (79, 240, 200, 175)
+            x_l, x_r = 44, KAGAKU_SAFE_RIGHT - 8
+            y_t, y_b = win_top + 10, win_top + win_h - 10
+            for cx_t, dx_t in ((x_l, 22), (x_r, -22)):
+                for cy_t, dy_t in ((y_t, 22), (y_b, -22)):
+                    d.line((cx_t, cy_t, cx_t + dx_t, cy_t), fill=c_tick, width=2)
+                    d.line((cx_t, cy_t, cx_t, cy_t + dy_t), fill=c_tick, width=2)
     else:
         plate.paste(shown, (0, win_top))
         d = ImageDraw.Draw(plate)
@@ -4391,7 +4501,11 @@ class Scene:
         else:
             self.arrival = CUT_SECONDS[beat.cut] if beat.cut else TRANSITION
         self.release = release
-        if style.kiroku:   # the first scene opens on the title card
+        if style.kagaku:   # kagaku v4.0 minimalist cinema: zero top HUD banner, zero seal badge during playback
+            self.background = starfield(H)
+            text_layer = Image.new("RGBA", (1, 1), (0, 0, 0, 0))
+            self.parts = []
+        elif style.kiroku:   # the first scene opens on the title card
             self.background, text_layer, self.parts = kiroku_layout(beat, release, bool(self.photos), index == 0,
                                                                     self.photos)
         elif style.fushi:   # the first scene is the cover
@@ -4657,10 +4771,12 @@ class Scene:
             elif style.layout == "nazo":   # the cinematic grade (or finished 4:3 Center-Stage plate when self.window is True)
                 frame.paste(picture if self.window else nazo_grade(picture), (0, self.top))
                 if style.kagaku:
+                    # kagaku v4.0: draw ONLY an explicit What-If countdown timer if requested; zero callout/mute-spectrum clutter
                     k_list = (self.release.extra or {}).get("scene_kagakus") or ()
                     k_cfg = k_list[self.index] if self.index < len(k_list) else None
-                    if isinstance(k_cfg, dict) and ("pic" not in k_cfg or self.shown[0] == int(k_cfg.get("pic", 0))):
-                        frame = draw_kagaku_hud(frame, k_cfg, moment - self.start, max(0.2, self.end - self.start), moment)
+                    if isinstance(k_cfg, dict) and k_cfg.get("timer") and ("pic" not in k_cfg or self.shown[0] == int(k_cfg.get("pic", 0))):
+                        frame = draw_kagaku_hud(frame, {"timer": k_cfg["timer"], "prefix": k_cfg.get("prefix", ""), "badge": k_cfg.get("badge", "")},
+                                                moment - self.start, max(0.2, self.end - self.start), moment)
                 elif style.tabi:
                     t_list = (self.release.extra or {}).get("scene_tabis") or ()
                     t_cfg = t_list[self.index] if self.index < len(t_list) else None
@@ -4671,8 +4787,8 @@ class Scene:
                     j_cfg = j_list[self.index] if self.index < len(j_list) else None
                     if isinstance(j_cfg, dict) and ("pic" not in j_cfg or self.shown[0] == int(j_cfg.get("pic", 0))):
                         frame = draw_jintai_callout(frame, j_cfg)
-                top_note = "" if (is_clean_2tier_style() and self.beat.value) else (photo.note or (
-                    self.beat.headline if (not self.beat.value and (style.kagaku or style.yasei or style.mukashi
+                top_note = "" if (style.kagaku or (is_clean_2tier_style() and self.beat.value)) else (photo.note or (
+                    self.beat.headline if (not self.beat.value and (style.yasei or style.mukashi
                                                                     or style.okane or style.shoku or style.jinja
                                                                     or style.edo or style.tabi or style.jintai)) else ""
                 ))
@@ -5473,9 +5589,163 @@ def draw_kagaku_caption(image, caption, age=1.0, span=None, marks=()):
     image.paste(full, (0, top), ink)
 
 
+_KAGAKU_EERIE_RE = re.compile(
+    r"謎|異常|不自然|未解明|説明がつかない|偶然|空洞|鳴り響|釣鐘|鐘のよう|常識|消え|衝突|激突|崩壊|爆発|"
+    r"恐怖|不気味|禁断|秘密|なぜ|どうして|まさか|永遠に|一度も|二度と|監視|人工物|？|\?"
+)
+
+
+@lru_cache(maxsize=256)
+def _kagaku_v4_punch_layer(caption: str, keywords_key: tuple, force_eerie: bool = False) -> tuple[Image.Image, int]:
+    """Pre-render minimalist center-stage punch typography (@holermen 5.4M benchmark):
+    - No glass box, dead-centered `cx = 540` with `max_row_w <= 696` (`x = 192..888 < 920` TikTok Safe-Zone).
+    - Eerie/Mystery beats: solid pitch-black core glyphs surrounded by an intense crimson-red neon outer glow.
+    - Factual/Number beats: crisp pure white MPLUS1p-Black with heavy black stroke & cyber-gold `#ffe14d` numbers."""
+    rows = [r.strip() for r in caption.splitlines() if r.strip()] or [""]
+    longest = max((len(r) for r in rows), default=1)
+    size = 78 if longest <= 8 else (74 if longest <= 10 else 68)
+    max_row_w = 696
+    face = tabi_font(size)
+    while size > 48 and any(face.getlength(r) > max_row_w for r in rows):
+        size -= 2
+        face = tabi_font(size)
+    step = size + 22
+    pad = 44
+    box_h = step * len(rows) + pad * 2
+    eerie = force_eerie or bool(_KAGAKU_EERIE_RE.search(caption))
+    cx = W / 2.0
+
+    if eerie:
+        glow_wide = Image.new("RGBA", (W, box_h), (0, 0, 0, 0))
+        glow_hot = Image.new("RGBA", (W, box_h), (0, 0, 0, 0))
+        core = Image.new("RGBA", (W, box_h), (0, 0, 0, 0))
+        dw = ImageDraw.Draw(glow_wide)
+        dh = ImageDraw.Draw(glow_hot)
+        dc = ImageDraw.Draw(core)
+        for idx, row in enumerate(rows):
+            ry = pad + idx * step
+            dw.text((cx, ry), row, font=face, fill="#ff101e", anchor="mt", stroke_width=20, stroke_fill="#e60815")
+            dh.text((cx, ry), row, font=face, fill="#ff424e", anchor="mt", stroke_width=9, stroke_fill="#ff2634")
+            dc.text((cx, ry), row, font=face, fill="#050508", anchor="mt")
+        aura = glow_wide.filter(ImageFilter.GaussianBlur(13))
+        # Boost outer crimson aura so black glyphs read razor-sharp even over pitch-black deep space
+        r_ch, g_ch, b_ch, a_ch = aura.split()
+        aura = Image.merge("RGBA", (r_ch, g_ch, b_ch, a_ch.point(lambda v: min(255, round(v * 1.55)))))
+        rim = glow_hot.filter(ImageFilter.GaussianBlur(1.5))
+        out = Image.alpha_composite(aura, rim)
+        out = Image.alpha_composite(out, core)
+        return out, box_h
+
+    auto_nums = tuple(m.group(0) for r in rows for m in KAGAKU_AUTO_NUM_RE.finditer(r))
+    merged_kw = tuple(sorted({*keywords_key, *auto_nums}, key=len, reverse=True))
+    layer = Image.new("RGBA", (W, box_h), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    stroke_w = max(9, round(size * 0.145))
+    global KEYWORDS
+    saved_kw = KEYWORDS
+    KEYWORDS = merged_kw
+    try:
+        for idx, row in enumerate(rows):
+            ry = pad + idx * step
+            rx0 = cx - face.getlength(row) / 2.0
+            rtop = ry - face.getbbox(row, anchor="la")[1]
+            spans = marked_spans(row)
+            cur_x = rx0
+            places = []
+            for seg_w, is_kw in spans:
+                places.append((cur_x, seg_w, is_kw))
+                cur_x += face.getlength(seg_w)
+            for sx, seg_w, _ in places:
+                draw.text((sx, rtop), seg_w, font=face, fill="#000000", anchor="la",
+                          stroke_width=stroke_w, stroke_fill="#000000")
+            for sx, seg_w, is_kw in places:
+                draw.text((sx, rtop), seg_w, font=face, fill="#ffe14d" if is_kw else "#ffffff", anchor="la")
+    finally:
+        KEYWORDS = saved_kw
+    out = shadowed(layer, spread=9, strength=0.88, drop=5)
+    return out, box_h
+
+
+def draw_kagaku_v4_punch(image: Image.Image, caption: str, age: float = 1.0, span=None, hook: bool = False):
+    """Draw a single centered high-impact punch beat on Channel 2 ('kagaku' v4.0), completely free of boxes or clutter."""
+    text_clean = _kagaku_v4_wrap_beat(caption) if ("\n" not in caption and len(caption) > 12) else caption
+    art, box_h = _kagaku_v4_punch_layer(text_clean, tuple(KEYWORDS), force_eerie=hook)
+    cy = 1020
+    if age < 0.075:
+        u = clamp(age / 0.075, 0.0, 1.0)
+        sc = 1.06 - 0.06 * ease(u)
+        sw, sh = max(2, round(W * sc)), max(2, round(box_h * sc))
+        scaled = art.resize((sw, sh), Image.Resampling.BILINEAR)
+        if u < 0.85:
+            scaled = faded(scaled, 0.55 + 0.45 * (u / 0.85))
+        px = (W - sw) // 2
+        py = round(cy - sh / 2)
+        image.paste(scaled, (px, py), scaled)
+        return
+    top = round(cy - box_h / 2)
+    image.paste(art, (0, top), art)
+
+
+def draw_kagaku_v4_cover(base_frame: Image.Image, release, beats) -> Image.Image:
+    """High-CTR Japanese TikTok Search/Profile Cover for Channel 2 ('kagaku' v4.0):
+    Massive 2-3 row centered title (92-112px) with blazing crimson-red glow over a high-contrast cosmic backdrop."""
+    cover = ImageEnhance.Contrast(ImageEnhance.Brightness(base_frame.convert("RGB")).enhance(0.84)).enhance(1.12)
+    raw_title = (getattr(release, "masthead", "") or "").strip()
+    if not raw_title:
+        t_src = (getattr(release, "title", "") or (beats[0].value if beats else "")).strip()
+        t_src = t_src.split("—")[0].strip()
+        if "…" in t_src:
+            parts = [p.strip() for p in t_src.split("…") if p.strip()]
+            t_src = min(parts, key=lambda p: abs(len(p) - 20))
+        words, _ = fit(t_src, 840, 96, 3, smallest=62)
+        raw_title = words
+    rows = [r.strip() for r in raw_title.splitlines() if r.strip()][:3]
+    size = 104 if max((len(r) for r in rows), default=1) <= 8 else 92
+    face = tabi_font(size)
+    while size > 58 and any(face.getlength(r) > 880 for r in rows):
+        size -= 2
+        face = tabi_font(size)
+    step = size + 26
+    block_h = step * len(rows)
+    y0 = round(900 - block_h / 2)
+    cx = W / 2.0
+
+    veil = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    vdraw = ImageDraw.Draw(veil)
+    vdraw.ellipse((40, y0 - 130, W - 40, y0 + block_h + 130), fill=(2, 4, 12, 148))
+    veil = veil.filter(ImageFilter.GaussianBlur(56))
+
+    glow_w = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    glow_h = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    core = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    dw, dh, dc = ImageDraw.Draw(glow_w), ImageDraw.Draw(glow_h), ImageDraw.Draw(core)
+    for idx, row in enumerate(rows):
+        ry = y0 + idx * step
+        is_gold_row = idx == len(rows) - 1 and bool(re.search(r"選|月|地球|太陽|NASA|[0-9０-９]", row))
+        if is_gold_row:
+            dw.text((cx, ry), row, font=face, fill="#ff1a24", anchor="mt", stroke_width=22, stroke_fill="#990008")
+            dh.text((cx, ry), row, font=face, fill="#000000", anchor="mt", stroke_width=13, stroke_fill="#000000")
+            dc.text((cx, ry), row, font=face, fill="#ffe14d", anchor="mt")
+        else:
+            dw.text((cx, ry), row, font=face, fill="#ff101e", anchor="mt", stroke_width=24, stroke_fill="#e60815")
+            dh.text((cx, ry), row, font=face, fill="#ff424e", anchor="mt", stroke_width=10, stroke_fill="#ff2634")
+            dc.text((cx, ry), row, font=face, fill="#050508", anchor="mt")
+    aura = glow_w.filter(ImageFilter.GaussianBlur(16))
+    r_c, g_c, b_c, a_c = aura.split()
+    aura = Image.merge("RGBA", (r_c, g_c, b_c, a_c.point(lambda v: min(255, round(v * 1.6)))))
+    out = cover.convert("RGBA")
+    out.alpha_composite(veil)
+    out.alpha_composite(aura)
+    out.alpha_composite(glow_h.filter(ImageFilter.GaussianBlur(1.2)))
+    out.alpha_composite(core)
+    return out.convert("RGB")
+
+
 def draw_captions(image, caption, age=1.0, span=None, marks=()):
     """`span`: how long the caption is spoken; with "fx": text it then darkens as it is read (`marks`: when the
     voice reaches which part of it, see voice.Caption)."""
+    if style.kagaku:
+        return draw_kagaku_v4_punch(image, caption, age=age, span=span)
     if is_clean_2tier_style():
         return draw_kagaku_caption(image, caption, age=age, span=span, marks=marks)
     if style.mochi:
@@ -5697,6 +5967,9 @@ def draw_nazo_quote(image, line, age, hook):
         return draw_showa_hook(image, line)
     if style.countdown:   # a hook that is the first part of a sentence does not end on its comma
         line = line.rstrip("、")
+    if style.kagaku:
+        first_beat = _kagaku_v4_punch_chunks(line)[0] if line.strip() else line
+        return draw_kagaku_v4_punch(image, first_beat, age=age, hook=True)
     if is_clean_2tier_style():
         _, bg_rgba, _, _, mark_hex = _clean_2tier_palette()
         is_k2 = bool(style.kagaku or style.jintai or style.edo or style.shoku or style.jinja or style.tabi)
@@ -6233,6 +6506,25 @@ def hit_graph(hits):
 def music_args(music, duration, hits=()):
     """Cinema v3.0 Broadcast Audio Mixer: lays music under voice with automatic `sidechaincompress` ducking
     (music gently dips ~3.5dB while voice speaks and swells softly in pauses; 0% synthetic bass thud SFX)."""
+    if style.kagaku:
+        # kagaku v4.0 Eerie Presence Mix: fixes the -42dB double-VOICE attenuation bug so dark cosmic piano sits clearly
+        # ~13.5 dB under VOICEVOX (-18 LUFS) on smartphone speakers right from 0.0s, swelling naturally in scene pauses.
+        vol_ratio = max(0.35, min(1.8, float(music.volume or 0.35) / 0.32))
+        level = -28.8 + 8.0 * math.log10(vol_ratio)
+        fade_out = max(0.0, duration - 2.4)
+        start_sec = float(getattr(music, "start", 0) or 0.0)
+        if start_sec <= 0.0 and "kagaku-scifi-tension" in str(getattr(music, "path", "")):
+            start_sec = 7.8   # jump straight into the haunting dark piano motif at 0.0s instead of 8s of sub-bass
+        graph = (
+            "[1:a]aformat=sample_rates=44100:channel_layouts=mono,asplit=2[voice][sc];"
+            f"[2:a]aformat=channel_layouts=mono,highpass=f=60,equalizer=f=880:t=q:w=1.15:g=2.4,"
+            f"loudnorm=I={level:.1f}:TP=-6:LRA=11,aresample=44100,"
+            f"afade=t=in:st=0:d=0.25,afade=t=out:st={fade_out:.2f}:d=2.4,atrim=0:{duration:.2f}[bgm_raw];"
+            "[bgm_raw][sc]sidechaincompress=threshold=0.045:ratio=1.75:attack=45:release=460:makeup=1[music];"
+            f"[voice][music]amix=inputs=2:duration=first:normalize=0,{loudness()},aresample=44100[mix]"
+        )
+        skip = ["-ss", f"{start_sec:.2f}"] if start_sec > 0 else []
+        return [*skip, "-stream_loop", "-1", "-i", music.path], ["-filter_complex", graph, "-map", "0:v", "-map", "[mix]"]
     level = MUSIC_LUFS + 2.2 + 20 * math.log10(max(0.2, music.volume)) - 20 * math.log10(max(1.0, VOICE))
     fade_out = max(0.0, duration - 2.8)
     graph = (
@@ -6356,12 +6648,16 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
         quotes = [None] * len(captions)
     if style.fushi:   # "fushi": the cover tells the hook; no line is printed as a quote
         quotes = [None] * len(captions)
+    if style.kagaku:  # kagaku v4.0: opening line plays as rapid phoneme-synced punch beats + dedicated high-CTR cover
+        quotes = [None] * len(captions)
     QUOTE_ON = bool(quotes[0])
     cover = scenes[0].render(min(1.5, intervals[0][1] * 0.3))
     QUOTE_ON = False
     scenes[0].__dict__.pop("quiet_until", None)   # the cover must not hold back the first scene's text
     _SCENE_HAS_RIBBON = bool(beats and beats[0].evidence and (style.shoku or style.jinja or style.tabi or style.edo))
-    if board:
+    if style.kagaku:
+        cover = draw_kagaku_v4_cover(cover, release, beats)
+    elif board:
         board.draw(cover, min(1.5, intervals[0][1] * 0.3), captions[0].text, 1.0, *board.BOARD.cues[0])
     elif quotes[0]:
         draw_quote(cover, quotes[0][0], 1.0, hook=True)
@@ -6475,7 +6771,7 @@ def stills(beats, release, photos, out):
         count = max(1, len(scene.photos))
         if board:   # one still for every line of the scene: the board as it stands when the line has been read
             count = len(beat.lines)
-        quoted = 0 in beat.quotes and not style.fushi   # "fushi": no line is printed as a quote
+        quoted = 0 in beat.quotes and not style.fushi and not style.kagaku   # "fushi"/"kagaku": no multi-line quote box
         held = style.layout == "full" and quoted   # "full": the scene's quote stays over its pictures
         pic_lengths = scene.lengths() if (scene.photos and not board) else [10.0 / count] * count
         pic_starts = [sum(pic_lengths[:i]) for i in range(len(pic_lengths))]
@@ -6501,7 +6797,12 @@ def stills(beats, release, photos, out):
             elif held and number and len(beat.lines) > 1:   # under the quote, a line spoken while this picture is on
                 draw_captions(frame, caption_chunks(beat.lines[min(number, len(beat.lines) - 1)])[0])
             elif not (quoted and (number == 0 or held)):
-                draw_captions(frame, caption_chunks(beat.lines[0])[0])
+                if style.kagaku:
+                    sc_chunks = [c for ln in beat.lines for c in caption_chunks(ln)] or [""]
+                    c_pick = sc_chunks[min(len(sc_chunks) - 1, (number * len(sc_chunks)) // max(1, count))]
+                    draw_captions(frame, c_pick, age=1.0)
+                else:
+                    draw_captions(frame, caption_chunks(beat.lines[0])[0])
             if style.countdown:
                 draw_clock(frame, total * (1 - index / max(1, len(beats))), total)
             if grain:
