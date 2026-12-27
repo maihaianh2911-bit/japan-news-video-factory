@@ -700,36 +700,35 @@ _KAGAKU_BUNSETSU_ENDINGS = (
 )
 
 
-def _kagaku_v4_wrap_beat(beat_txt: str, max_px: int = 696) -> str:
-    """Keep punch beats <= 14 chars on 1 crisp horizontal line; wrap 15+ char beats via jp_wrap without breaking verbs."""
+def _kagaku_v4_wrap_beat(beat_txt: str, max_px: int = 708) -> str:
+    """Keep <= 12 char clauses on 1 line; wrap 13..25 char full VREW clauses onto 2 balanced lines (@holermen 2.2-3.2s dwell)."""
     s = beat_txt.strip()
     if not s:
         return ""
-    if len(s) <= 14:
+    if len(s) <= 12:
         return s
     from .jp_wrap import split_balanced_rows
-    return "\n".join(split_balanced_rows(s, max_rows=2, max_chars_one=14, target_max_chars=10, strip_comma_at_break=False))
+    return "\n".join(split_balanced_rows(s, max_rows=2, max_chars_one=12, target_max_chars=12, strip_comma_at_break=False))
 
 
 def _kagaku_v4_split_clause(clause: str) -> list[str]:
-    """Split one comma-separated Japanese clause into crisp 5-14 char punch flashes (@holermen 5.4M tempo)."""
+    """Keep complete 10-23 char clauses intact so each subtitle rests 2.0-3.2s on screen; split only >23 char stretches."""
     c = clause.strip()
     if not c:
         return []
-    if len(c) <= 14:
+    if len(c) <= 23:
         return [c]
     face = tabi_font(68)
-    toks = _kagaku_tokens(c, 696, face)
+    toks = _kagaku_tokens(c, 708, face)
     if len(toks) <= 1:
         return [c]
     from .jp_wrap import has_unclosed_quote
-    # Choose 2-way or 3-way split depending on clause length (`15..25` -> 2 beats; `>= 26` -> recursively split)
-    target = len(c) * (0.42 if len(c) >= 26 else 0.50)
+    target = len(c) * 0.50
     best_i, best_score = None, 1e9
     for i in range(1, len(toks)):
         l_str = "".join(toks[:i]).strip()
         r_str = "".join(toks[i:]).strip()
-        if len(l_str) < 5 or len(r_str) < 5:
+        if len(l_str) < 8 or len(r_str) < 8:
             continue
         if has_unclosed_quote(l_str, r_str):
             continue
@@ -739,7 +738,7 @@ def _kagaku_v4_split_clause(clause: str) -> list[str]:
             continue
         score = abs(len(l_str) - target)
         if any(l_str.endswith(suf) for suf in _KAGAKU_BUNSETSU_ENDINGS):
-            score -= 2.4
+            score -= 2.6
         if score < best_score:
             best_score = score
             best_i = i
@@ -749,7 +748,7 @@ def _kagaku_v4_split_clause(clause: str) -> list[str]:
     right_part = "".join(toks[best_i:]).strip()
     out: list[str] = []
     for sub in (left_part, right_part):
-        if len(sub) > 15:
+        if len(sub) > 24:
             out.extend(_kagaku_v4_split_clause(sub))
         else:
             out.append(sub)
@@ -757,13 +756,12 @@ def _kagaku_v4_split_clause(clause: str) -> list[str]:
 
 
 def _kagaku_v4_punch_chunks(line: str) -> list[str]:
-    """Minimalist viral punch-beat chunker for Channel 2 ('kagaku' v4.0): 5-13 chars per beat, zero broken numbers."""
+    """Full-clause VREW subtitle chunker for Channel 2 ('kagaku' v4.0): 10-23 chars (1-2 lines) resting 2.0-3.2s per card."""
     s = line.strip()
     if not s:
         return []
     from .jp_wrap import has_unclosed_quote
     raw_clauses = [p.strip() for p in _KAGAKU_CLAUSE_SPLIT_RE.split(s) if p.strip()]
-    # Re-join any comma inside an unclosed 「…」 quote
     clauses: list[str] = []
     idx = 0
     while idx < len(raw_clauses):
@@ -776,12 +774,12 @@ def _kagaku_v4_punch_chunks(line: str) -> list[str]:
     beats: list[str] = []
     for cl in clauses:
         beats.extend(_kagaku_v4_split_clause(cl))
-    # Merge ultra-short <=3 char fragments into neighbor so beats don't strobe faster than ~0.7s
+    # Merge short <=7 char lead-ins (e.g. 「1つ目、」「実は今も、」) into their clause if combined <= 23 chars so cards never flash <1.5s
     merged: list[str] = []
     i = 0
     while i < len(beats):
         b = beats[i]
-        if len(b.rstrip("、，。！？!?")) <= 3 and i + 1 < len(beats) and len(b) + len(beats[i + 1]) <= 15:
+        if len(b.rstrip("、，。！？!?")) <= 7 and i + 1 < len(beats) and len(b) + len(beats[i + 1]) <= 23:
             beats[i + 1] = b + beats[i + 1]
             i += 1
             continue

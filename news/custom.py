@@ -590,6 +590,8 @@ BAD_SAY_MORA = ("ドュ", "トュ", "テュ", "ヴュ")   # malformed foreign mo
 KAGAKU_FILLER_HOOKS = ("ご存じでしょうか", "ご存知でしょうか", "知っていますか", "ご存じですか")
 KAGAKU_V2_FROM = "2026-12-22"
 KAGAKU_V3_FROM = "2026-12-28"
+KAGAKU_V4_JOTAI_FROM = "2026-12-29"
+KAGAKU_POLITE_END_RE = re.compile(r"(?:です|ます|ました|でした|ません|でしょうか)[。！？!?」』）)\s]*$")
 KAGAKU_SEALS = {"宇宙と地球の科学", "もしもの科学検証", "宇宙の未解明ミステリー", "NASA観測ファイル", "禁断の科学実験"}
 KAGAKU_BANNED_CLICHES = ("本当の悪夢はここから", "いかがでしたか", "いかがでしょうか")
 KAGAKU_PREACHY_PSA_ENDINGS = (
@@ -900,13 +902,13 @@ def kagaku_problems(data):
         if seal not in KAGAKU_SEALS:
             problems.append(f'"kagaku" v3.0 requires "kicker" in {sorted(KAGAKU_SEALS)!r} (got {seal!r})')
         pace_cfg = data.get("pace") if isinstance(data.get("pace"), dict) else {}
-        spd = float(pace_cfg.get("speed", 1.24))
-        lp = float(pace_cfg.get("line_pause", 0.10))
-        sp = float(pace_cfg.get("scene_pause", 0.26))
-        if not (1.16 <= spd <= 1.30):
-            problems.append(f'"kagaku" requires VOICEVOX pace.speed in 1.16..1.30 (got {spd})')
-        if lp > 0.25 or sp > 0.50:
-            problems.append(f'"kagaku" requires crisp pauses (line_pause <= 0.25, scene_pause <= 0.50; got {lp}, {sp})')
+        spd = float(pace_cfg.get("speed", 1.11))
+        lp = float(pace_cfg.get("line_pause", 0.26))
+        sp = float(pace_cfg.get("scene_pause", 0.44))
+        if not (1.05 <= spd <= 1.28):
+            problems.append(f'"kagaku" requires VOICEVOX pace.speed in 1.05..1.28 (recommended 1.10-1.14 @holermen cadence; got {spd})')
+        if lp > 0.55 or sp > 0.85:
+            problems.append(f'"kagaku" requires controlled pauses (line_pause <= 0.55, scene_pause <= 0.85; got {lp}, {sp})')
 
     if v2:
         title_txt = str(data.get("title") or "")
@@ -945,11 +947,23 @@ def kagaku_problems(data):
         if v3:
             tot_chars = len(joined_spoken)
             tot_moras = _count_say_moras("".join(say_texts))
-            if tot_chars < 490 or tot_moras < 620:
+            pace_c = data.get("pace") if isinstance(data.get("pace"), dict) else {}
+            spd_c = float(pace_c.get("speed", 1.11))
+            min_chars = 430 if spd_c <= 1.16 else 490
+            min_moras = 540 if spd_c <= 1.16 else 620
+            if tot_chars < min_chars or tot_moras < min_moras:
                 problems.append(
-                    f'"kagaku" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 moras '
-                    f'(target 515-585 chars = 65-74s @ 1.25x; got {tot_chars} chars, {tot_moras} moras)'
+                    f'"kagaku" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 moras at fast speed '
+                    f'(or >= 430 chars / >= 540 moras at 1.08-1.15x @holermen tempo; got {tot_chars} chars, {tot_moras} moras)'
                 )
+            v4_jotai = isinstance(data.get("date"), str) and data["date"] >= KAGAKU_V4_JOTAI_FROM and not data.get("trial")
+            if v4_jotai and spoken_texts:
+                polite_cnt = sum(1 for t in spoken_texts if KAGAKU_POLITE_END_RE.search(t))
+                if polite_cnt / len(spoken_texts) > 0.25:
+                    problems.append(
+                        f'"kagaku" v4.0 dark cosmic mystery requires 常体 (だ・である・体言止め・〜だろうか) storytelling '
+                        f'like @holermen/@toshi_dense2 — ban polite classroom 〜です/〜ます narration ({polite_cnt}/{len(spoken_texts)} lines polite)'
+                    )
             if spoken_texts and not (NATURAL_VIRAL_HOOK_RE.search(l0_text) or any(ht in l0_text for ht in KAGAKU_HOOK_TRIGGERS)):
                 problems.append('scene 1, line 1: "kagaku" v3.0 hook must open directly with a concrete number, anomaly, contrast, quote, or What-If (no bland textbook preamble)')
             if len(KAGAKU_METRIC_RE.findall(joined_spoken)) < 3:

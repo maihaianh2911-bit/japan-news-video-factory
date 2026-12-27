@@ -16,17 +16,20 @@
 
 ---
 
-## 2. Bốn (4) Nguyên Tắc Kịch Bản Gọn Sắc (`61–69s` · Vào Đề Ngay Giây `2.5s`)
+## 2. Năm (5) Luật Kịch Bản Kênh 2 Đã Chốt (`常体` Kể Chuyện Đêm Khuya · Nhịp Trầm `1.11x` Chuẩn `@holermen` 5,4M)
 
-1. **Cấm Mở Bài Câu Giờ 10 Giây — Vào Thẳng Ý 1 Ngay Sau Câu Hook (`~3,5s`)**:
-   - Cảnh 1 chỉ gồm **1 câu Hook sắc lạnh (`<= 38` chữ, `<= 55` mora, `"quote": true`)** rồi cắt thẳng sang `第1の謎` / biến cố đầu tiên. Cấm viết thêm câu đệm chung chung kiểu *「太陽系の他の惑星と比べても…」*.
-2. **Giữ Độ Rợn & Tranh Luận (`都市伝説 × 科学`), Cấm Văn Giải Thích Dập Tắt Bí Ẩn Kiểu SGK**:
-   - Khi kể bí ẩn (như Mặt Trăng ngân vang `3時間以上` ở thí nghiệm tầng đẩy `14トン` tàu `アポロ13号` / `アポロ12号`), phải giữ độ lơ lửng giữa giả thuyết khoa học và sự bất thường (`まるで空洞の金属球のようだ` / `月空洞説`) để kích thích người xem tranh luận dưới bình luận; tuyệt đối không giải thích cụt hứng kiểu sách giáo khoa cấp 2, không kết kiểu tờ rơi phòng chống thiên tai (`点検してください / 備えこそが / 携帯トイレ`).
-3. **Nhịp Thở Có Phanh (`pace`) & Khung Thời Lượng Gọn `61–69s`**:
-   - Tổng chữ đọc **`490 – 545` ký tự** (`620 – 690` mora thuần kana trong `"say"`), `pace`: `{"speed": 1.24, "line_pause": 0.10, "scene_pause": 0.28}` để giọng `青山龍星` có nhịp ngắt đắt giá trước mỗi cú lật và cho nhạc nền rùng rợn dâng lên giữa các chương (không kéo lê tới `80s`).
-   - Không bắt buộc khai báo `"value"` hay `"headline"` trên từng cảnh (bộ dựng v4.0 đã bỏ hẳn thanh tiêu đề đỉnh).
-4. **Chọn Hình Đúng 100% Ý Đang Đọc — Cấm Bản Đồ/Biểu Đồ Tiếng Anh Lạc Quẻ**:
-   - Đổi cảnh nhanh mỗi **`2,0 – 2,8 giây`** (`>= 18` cuts/bài): kết hợp tranh vũ trụ/thảm họa `9:16` sắc nét độ tương phản cao với `>= 2` clip `video:nasa:...` thật; tuyệt đối không chèn bản đồ địa lý tiếng Anh lạc đề (như bản đồ Iceland/Spain cho phép chia 400 lần) hay biểu đồ nền trắng chữ nhỏ.
+1. **Giọng Kể Đêm Khuya Lạnh Lùng `常体 (だ・である・体言止め・〜だろうか)` — Cấm Giọng Phát Thanh Viên `です・ます`**:
+   - Khóa tự động trong `news/custom.py` (`KAGAKU_POLITE_END_RE`): giọng trầm của `VOICEVOX:青山龍星` chỉ phát huy chất rợn tóc gáy khi viết bằng **`常体`** (`〜である / 〜のだ / 〜見せない / 〜起きた`) xen câu đóng đinh danh từ **`体言止め`** (`1つ目、太陽との完璧すぎる「400倍」の一致。`, `人類が存在する今この時代だけ。`) và câu hỏi tu từ lạnh (`〜言えるだろうか？`, `知っているだろうか`). Tuyệt đối không viết `〜です / 〜ます / 〜ました` kiểu giáo viên giảng bài trên lớp.
+2. **Cấm Mở Bài Câu Giờ 10 Giây — Vào Thẳng Mục 1 Ngay Sau Câu Hook (`~3,8s`)**:
+   - Cảnh 1 chỉ gồm **1 câu Hook danh từ (`体言止め`, `<= 38` chữ, `"quote": true`)** rồi cắt thẳng sang `1つ目…` / biến cố đầu tiên. Cấm câu đệm mở bài chung chung.
+3. **Leo Thang Độ Rợn (`都市伝説 × 科学`), Cấm Văn Giải Thích Cụt Hứng & Cấm Đoạn Ấm Áp Kiểu SGK**:
+   - Càng về cuối càng phải tăng độ kỳ dị / sởn gai ốc (ví dụ trích nhận định chấn động của giới khoa học *「月が存在しない方が説明しやすい」* hay tranh cãi *「月空洞説」*). Tuyệt đối không chèn đạo lý sách giáo khoa ấm áp (*"nhờ vậy Trái Đất có 4 mùa hiền hòa"*) hay tờ rơi phòng chống thiên tai (`点検してください / 備えこそが / 携帯トイレ`).
+4. **Nhịp Thở Trầm Đĩnh Đạc Có "Khoảng Lặng Gây Rợn" (`間` — Chuẩn Đo Thực Tế `@holermen` `7,2` mora/giây)**:
+   - `pace`: **`{"speed": 1.11, "line_pause": 0.26, "scene_pause": 0.44}`** (`1.08–1.14x`, tuyệt đối không tua nhanh `1.25x` hay ép nghỉ `0.04s`).
+   - Tổng chữ đọc **`440 – 525` ký tự** (`550 – 655` mora thuần kana trong `"say"` = **`66 – 78 giây`**).
+   - Phụ đề gộp trọn từng vế câu **`10 – 23` chữ (`1–2` dòng cân đối, ~25–30 thẻ/bài)** giữ trên màn hình **`2,0 – 3,2 giây/thẻ`**, không băm vụn 57 mảnh nháy mỏi mắt.
+5. **Chọn Hình Đúng 100% Ý Đang Đọc — Cấm Bản Đồ/Biểu Đồ Tiếng Anh Lạc Quẻ**:
+   - Đổi cảnh mượt mỗi **`2,5 – 4,2 giây`** (`>= 16` cuts/bài): kết hợp tranh vũ trụ/thảm họa `9:16` sắc nét độ tương phản cao với `>= 2` clip `video:nasa:...` không dính chữ tiếng Anh; cấm biểu đồ nền trắng chữ nhỏ.
 
 ---
 
