@@ -48,37 +48,39 @@ Kênh 1 bao trọn trục **Vận mệnh Quốc gia, Hoàng thất, Ngoại giao
 
 ---
 
-## 2. Quy Chuẩn 4 Trụ Triệu View: Kịch Bản Đấu Khẩu · Hình Cận Mặt · Voice Jet-Cut · Edit Tuần San Nhấn Đỏ (Đúc Kết Từ 8 Kịch Bản `572K – 5M` Views + Loạt Bài Thắng `91.9K – 172.7K` Của Kênh)
+## 2. Quy Chuẩn 4 Trụ Triệu View (`Cinema v4.0/v4.1`): Kịch Bản 3 Khuôn · Hình Tư Liệu Có Hồn · Voice Uy Nghiêm `1.16x` · Edit Tuần San Chính Tâm `cx = 540`
 
-### 2.1. Năm (5) Luật Viết Kịch Bản Triệu View (`65–75 Giây` · `515–585 Chữ` · `15–19 Câu Ngắn`)
-1. **Độ dài chuẩn kiếm tiền `>= 1 phút` ở tốc độ Jet-Cut `1.25x` (`515–585 Chữ` · khóa sàn `>= 490` chữ trong `k1_safety_problems`):**
-   - Thực đo trên `VOICEVOX:青山龍星` ở `speed: 1.25` (`~7.6–8.0 chữ/giây`): bài `512` chữ (`#176`) ra đúng `64s`, bài `544` chữ (`#197`) ra đúng `72s`. Tuyệt đối không viết dưới `490` chữ (sẽ bị hụt dưới `60s` mất kiếm tiền Creator Rewards!).
-2. **Luật #1 — Dựng "Màn Đấu Khẩu Sống" & Tách Riêng Dòng Thoại (`会話劇 >= 50%` kịch bản, khóa `>= 3` câu thoại `「…」`):**
-   - **CẤM TUYỆT ĐỐI** viết văn báo cáo tóm tắt công trạng kiểu SGK, và **tách câu dẫn của người kể với câu thoại `「…」` thành 2 dòng `lines` riêng biệt** (để `VOICEVOX` lấy hơi nhấn mạnh đầu câu thoại và thẻ phụ đề `58px` cắt đúng thời điểm đổi mặt nhân vật).
-3. **Luật #2 — Mở `0.0s` bằng Nghịch lý / Lỗ hổng tò mò (`Curiosity Gap`) & Không lặp lại câu cao trào:**
-   - Câu 1 (`0.0s`, `"quote": true`, `<= 50` chữ) đặt ngay giả định chấn động hoặc giấu tên nhân vật (*VD: `「もしこの男が命令を守っていたら、北海道の北半分はソ連領になっていた」`* — giữ câu quát cao trào `「断固、反撃せよ！」` để nổ đúng 1 lần duy nhất ở giây `00:30` với `"quote": true`!).
-4. **Luật #3 — Chặt câu ngắn đanh `18–38 chữ/câu` (trần cứng `<= 54` chữ) & Cấm tường văn `〜ました` đều đều:**
-   - Bị chặn tự động nếu câu `> 54` chữ hoặc `> 78%` câu kết đuôi `〜ました / 〜でした`. Trộn thể phim tài liệu (`〜であった。`, `〜のだ。`, `体言止め`, câu hỏi xoáy `一体なぜ〜のか？`) với lời thoại `「…！」`.
-5. **Luật #4 & #5 — Chi tiết vật lý nhìn thấy được + "Cắt Phụt Ở Đỉnh (`ピーク切り`)" + Khóa `"say"` chuẩn NHK:**
-   - Mỗi cảnh có ít nhất 1 vật thể/con số cụ thể (ly cà phê không chạm môi, tiền 200 yên trắng 1 mặt chất sát trần, Hoàng hậu đàn piano).
-   - Vừa nổ câu chốt hạ cuối cùng là **dừng video ngay trong 1 câu (`< 3 giây`)** — cấm bôi vĩ thanh bảo tàng/tượng đài/đám tang. Luôn chạy `tools/readings.py` khóa `"say"` chuẩn NHK (`良宮 → ながみや`, `香淳皇后 → こうじゅんこうごう`, `貞明皇后 → ていめいこうごう`, `御前会議 → ごぜんかいぎ`, `内廷費 → ないていひ`, `占守島 → しゅむしゅとう`, `重光葵 → しげみつまもる`...).
+### 2.1. Sáu (6) Luật Viết Kịch Bản Chuẩn `Cinema v4.0/v4.1` (`64–72 Giây` · `455–510 Chữ` · `14–16 Câu Ngắn`)
+1. **Độ dài chuẩn kiếm tiền `>= 1 phút` ở tốc độ uy nghiêm `1.16x` (Vùng ngọt `455–510 Chữ` / `560–625 Mora`, biên cứng `445–545` chữ / `560–675` mora):**
+   - Ở nhịp đọc `Cinema v4.0` (`speed: 1.16`, `line_pause: 0.20`, `scene_pause: 0.34`), bài `460–510` chữ (`570–625` mora) cho thời lượng vàng **`64–72 giây`**. Không viết dưới `445` chữ (hụt `< 60s` mất Creator Rewards) và không viết bôi trên `545` chữ / `675` mora (tránh lê thê `> 76s` làm tụt tỷ lệ xem hết).
+2. **Luật #1 — Chọn đúng 1 trong 3 Khuôn theo đề tài & Tách riêng dòng thoại `「…」`:**
+   - *Khuôn 1 (Đấu trí / Phát biểu phòng kín)* · *Khuôn 2 (Quyết định sinh tử / Ân nghĩa xuyên thế kỷ)* · *Khuôn 3 (Giải mã Bí mật & Định chế Hoàng cung — không ép bịa thoại cãi nhau, dùng kính ngữ NHK trong `常体` và bọc `「…」/『…』` cho thuật ngữ định chế)*.
+   - Luôn tách câu dẫn của người kể với câu thoại nguyên văn `「…」` thành 2 phần tử `lines` riêng biệt. Toàn bài có **`>= 2` dòng bật `"quote": true`** (Câu 1 ở `0.0s` + `>= 1` câu cao trào hoặc mệnh đề sự thật đinh giữa bài).
+3. **Luật #2 — Hai Khóa Tương Thích Khung `"magazine"` (`0.0s` Tự Neo Chủ Thể & Cấm `headline` Spoil Lời Thoại):**
+   - **Khóa Mở Màn `0.0s`**: Khi Câu 1 bật `"quote": true` (`<= 45` chữ), code renderer sẽ **tạm ẩn `headline` của Cảnh 1** suốt thời gian đọc Câu 1. Do đó **bản thân Câu 1 phải tự chứa ít nhất 1 mỏ neo cụ thể** (tên nhân vật, chức danh/định chế, địa danh hoặc con số quy mô từ `title`) — tuyệt đối cấm viết câu thoại cụt lủn vô danh kiểu `「ああ、その辺の床に置いておけ」`.
+   - **Khóa Chống `headline` Lặp Thoại**: Trong mọi cảnh, dòng `headline` chỉ tóm tắt **tình thế/bối cảnh căng thẳng**, **cấm chép lại nguyên văn cụm thoại `「…」` (`>= 6` chữ) sắp đọc trong `lines` của cảnh đó** (tránh làm lộ câu chốt trước 4 giây và lặp chữ đúp trên màn hình).
+4. **Luật #3 — Nhất Quán `100%` Văn Thể Lời Dẫn (`文体統一`) & Nhịp Chát Ngắn–Dài (`<= 52` chữ/câu):**
+   - Ưu tiên thống nhất **`常体` phóng sự NHK (`〜た / 〜である / 〜のだ / 体言止め`)** xuyên suốt toàn bộ lời người dẫn (cấm trộn câu dẫn `常体` với câu dẫn `です・ます` trong cùng 1 kịch bản; lời nhân vật trong ngoặc `「…」` giữ nguyên văn phong nhân vật). Giữa bài cài `>= 2–3` câu phanh ngắn `10–30` chữ, độ dài trung bình `<= 38.5` chữ/câu.
+5. **Luật #4 & #5 — Chi Tiết Vật Lý Nhìn Thấy Được + "Cắt Gọn Ở Đỉnh (`ピーク切り`)" + Khóa `"say"` Chuẩn NHK:**
+   - Mỗi cảnh có ít nhất 1 vật thể/con số cụ thể khớp 1:1 với hình ảnh; vừa tung câu chốt cuối cùng là **dừng ngay trong `1–2` câu (`< 3.5 giây`)** — cấm bôi vĩ thanh bảo tàng/tượng đài/đám tang.
+   - `100%` dòng có `"say"` thuần kana chuẩn biến âm số đếm, tháng (`4月→しがつ`, `7月→しちがつ`, `9月→くがつ`) và từ điển Hoàng thất NHK (`良宮→ながみや`, `香淳皇后→こうじゅんこうごう`, `貞明皇后→ていめいこうごう`, `昭憲皇太后→しょうけんこうたいごう`, `御前会議→ごぜんかいぎ`, `内廷費→ないていひ`, `皇統譜→こうとうふ`, `占守島→しゅむしゅとう`, `重光葵→しげみつまもる`...).
 
-### 2.2. Cách Chọn Hình Ảnh (`15–18` Cú Cắt Tư Liệu Thật · `>= 85%` Cận Mặt & Động Tác Con Người)
-1. **Nhịp cắt dày `15–18` ảnh/video `~65s` (`~3.6–4.2s/ảnh`, khóa cứng `>= 15` ảnh trong `k1_safety_problems`):**
-   - Đổi hình liên tục ngay khi lời đọc chuyển người nói hoặc chuyển vế. Cảnh 1 (`Hook 0.0s`) dài `> 34` chữ bắt buộc gắn `2` ảnh để đúng giây `5.0` giật chuyển sang gương mặt đối diện (`"move": "punch-in"`).
-2. **`>= 85%` ảnh trong bài phải là CẬN MẶT / ĐỘNG TÁC CON NGƯỜI CÓ HỒN:**
-   - Ưu tiên ảnh nhân vật đang nắm micro phát biểu, bắt tay, cúi đầu, ngồi đối diện trên bàn họp căng thẳng. **Hạn chế tối đa ảnh kiến trúc/tòa nhà trống rỗng** (tối đa `1–2` ảnh chuyển cảnh trong cả bài).
-3. **Mặc định `"fit": "cover"` bật `3D Parallax` thật + Soi mắt `100%` trên `review-*.jpg`:**
-   - Khung `1080×1000` (`1.08:1`) lấp đầy đẹp cả ảnh `4:3` lẫn chân dung `3:4` NDL với `focus_y = 0.20..0.34` (chỉ dùng `"fit": "contain"` cho tờ báo/văn kiện dọc hoặc ảnh tập thể quá rộng). Kiểm tra mắt bắt buộc: đúng mặt · đúng niên đại · sạch watermark · không trùng ảnh bìa `0.0s` trong 5 bài liên tiếp.
+### 2.2. Cách Chọn Hình Ảnh (`18–24` Cú Cắt Tư Liệu Thật · `65–85%` Con Người Có Hồn + `15–35%` Vật Chứng Phẳng)
+1. **Nhịp cắt dày `18–24` shots/video `~68s` (`~2.8–3.6s/ảnh`, sàn khóa cứng `>= 15` ảnh trong `k1_safety_problems`):**
+   - Không treo 1 ảnh tĩnh quá `4.5s`, cấm lặp lại cùng 1 ảnh/clip 2 lần. Cảnh 1 (`Hook 0.0s`) dài `> 34` chữ bắt buộc gắn `>= 2` ảnh để cắt hình sắc gọn ở mốc `5.0s`.
+2. **`65–85%` Con Người Có Hồn + `15–35%` Đặc Tả Vật Chứng/Văn Kiện Thật (`0%` Tòa Nhà Hiện Đại Rỗng):**
+   - Ưu tiên trung cảnh cận (`MCU`) rõ ánh mắt, phát biểu, bắt tay, bàn họp đối diện; đan xen văn kiện, sắc lệnh, hộ chiếu, tiền cổ thật khai báo **`"fit": "contain", "depth": false`** (chỉ đi với `move` thuộc `"push-in"`, `"pull-back"`, `"hold"`). **Cấm tuyệt đối ảnh mặt tiền trụ sở hiện đại rỗng hoặc sai niên đại** (`財務省`, `国会議事堂 1936` cho sự kiện trước 1936).
+3. **Tọa độ `"focus"` chuẩn cửa sổ `1080×1000` + Soi mắt `100%` trên `sheet.jpg`:**
+   - Đặt chân dung nhân vật tại **`"focus": [0.50..0.56, 0.18..0.26]`** (né dấu đỏ `kicker` góc trên–trái `x = 48..264, y = 190..248`; riêng ảnh đội vương miện `ティアラ` hạ `focus_y = 0.14..0.18`).
 
-### 2.3. Phần Voice (`Jet-Cut` Không Khoảng Trống) & Edit Tuần San Nền Trắng Nhấn Đỏ `#c8102e`
-1. **Voice `VOICEVOX:青山龍星` chạy chuẩn `Jet-Cut` không khoảng chết:**
-   - `"voice": 2.4` (`-9.3 dB`), **`"pace": { "speed": 1.24–1.26, "line_pause": 0.04–0.06, "scene_pause": 0.12–0.16 }`** (khóa tự động `speed >= 1.18`, `line_pause <= 0.14`, `scene_pause <= 0.24`). Câu trước vừa dứt là câu sau vào ngay, kết hợp câu ngắn & thoại `「…！」` giúp ngữ điệu lên xuống tự nhiên đầy uy lực.
-   - Nhạc nền sáo trúc `stories/media/music/owner-flute-1-long.mp3` ở `"volume": 0.62–0.72` (hoặc piano cổ điển `0.48–0.58`).
-2. **Edit Khung Tuần San `"style": "magazine"` Safe-Zone + Tự Động Tô Đỏ `#c8102e` + Phụ Đề `58px` Nhịp Ngắn:**
-   - Giữ trọn nhận diện thương hiệu nền trắng ngà `#fbfaf7` + thanh kẻ đỏ `#c8102e` (`y = 1000..1009`) + dấu đỏ `kicker` tại `(48, 190..248)` dưới thanh tìm kiếm TikTok.
-   - **Tự động tô ĐỎ TUẦN SAN (`#c8102e`) ngay trong câu Đen `#111111` (`_magazine_highlight_spans` trong `news/render.py`):** Cả câu Hook/cao trào `quote` lớn (`74–80px` tại `y = 1264`) lẫn phụ đề Karaoke dưới đáy đều tự động bật màu Đỏ `#c8102e` cho **Niên đại (`昭和37年`), Con số & Đơn vị (`95年前`, `422名`, `450万トン`, `3分`, `1つ目`), Cụm ngoặc ngắn `「…」`, Từ khóa đinh (`全ての責任`, `世界唯一`, `一切口をつけず`...) và danh sách `"keywords"` của kịch bản**!
-   - **Phụ đề nâng lên `58px` đậm nét (`MAG_CAPTION_SIZE = 58`, rộng gói gọn `<= 736px` tại tâm `x = 486, y = 1356`):** Tự động tách thành từng nhịp ngắn `12–22` chữ (`1–2` dòng cân đối), chữ nhảy nhanh khớp tốc độ đọc `1.25x`, to rõ tuyệt đối cho khán giả Nhật `45–75+` và nằm gọn `100%` trong Safe-Zone (`x <= 912`, `y <= 1455`).
+### 2.3. Phần Voice (`Dignified Cadence 1.16x` + `Presence Mix`) & Edit Tuần San Chính Tâm `cx = 540`
+1. **Voice `VOICEVOX:青山龍星` uy nghiêm có khoảng lặng (`威厳と間`) + BGM `Presence Mix`:**
+   - `"voice": 2.4` (`-9.3 dB`), **`"pace": { "speed": 1.16, "line_pause": 0.20, "scene_pause": 0.34 }`** (khung cho phép `speed: 1.12–1.20`, `line_pause: 0.16–0.34`, `scene_pause: 0.26–0.48`).
+   - Nhạc nền sáo trúc `stories/media/music/owner-flute-1-long.mp3` ở `"volume": 0.58–0.68` qua `Presence Broadcast Audio Mixer` (`-30.6 LUFS` + sidechain `1.80:1`, nghe rõ sâu lắng từ `0.0s`).
+2. **Edit Khung Tuần San `"style": "magazine"` `v4.0` Chính Tâm `MAG_SAFE_CX = 540` + Nhấn Đỏ `#c8102e`:**
+   - Giữ trọn nhận diện thương hiệu nền trắng ngà `#fbfaf7` + thanh kẻ đỏ `#c8102e` (`y = 1000..1009`) + dấu đỏ `kicker` tại `(48, 190..248)` dưới thanh tìm kiếm TikTok + kẻ chân trang cân đối `x = 172..908` tại `y = 1464`.
+   - **Tự động tô ĐỎ TUẦN SAN (`#c8102e`) ngay trong câu Đen `#111111` (`_magazine_highlight_spans` trong `news/render.py`):** Cả câu Hook/cao trào `quote` lớn (`44–80px` tại `cx = 540, cy = 1264`) lẫn phụ đề dưới đáy đều bật nét 100% từ frame 0 (bỏ quét xám Karaoke & bỏ dấu `。` thừa) và tự động tô Đỏ `#c8102e` cho **Niên đại (`昭和37年`), Con số & Đơn vị (`95年前`, `215名`, `3分`), Cụm ngoặc ngắn `「…」`, Từ khóa đinh (`全ての責任`, `世界唯一`...) và danh sách `"keywords"` của kịch bản**!
+   - **Phụ đề `58px` chính tâm `cx = 540, cy = 1356` (`MAG_CAPTION_SIZE = 58`, rộng `<= 708–724px`):** Nằm gọn `100%` trong Safe-Zone (`x = 176..904 < 920`, `y <= 1464 < 1480`).
 
 ---
 
@@ -210,38 +212,46 @@ Kênh 1 bao trọn trục **Vận mệnh Quốc gia, Hoàng thất, Ngoại giao
 
 ---
 
-## 5. Mẫu Khai Báo JSON Chuẩn (`"style": "magazine"`, `date >= 2026-12-28`)
+## 5. Mẫu Khai Báo JSON Chuẩn (`"style": "magazine"`, `Cinema v4.0/v4.1` · `date >= 2026-12-30`)
 
 ```json
 {
   "stage": "render",
-  "issue": 405,
-  "title": "「ソ連軍を北海道に一歩も入れるな！」終戦3日後の占守島で、日本の分断を食い止めた樋口季一郎中将の決断",
-  "date": "2026-12-28",
-  "source": "防衛研究所戦史叢書・樋口季一郎回想録",
+  "issue": 420,
+  "title": "「95年前の恩を忘れない」明治天皇が救ったトルコ軍艦エルトゥールル号と戦火のテヘランへ飛んだ奇跡の救出機",
+  "date": "2026-12-30",
+  "source": "外務省外交史料館記録・和歌山県串本町『トルコ軍艦遭難記念誌』",
   "style": "magazine",
-  "kicker": "昭和の秘話",
-  "pace": { "speed": 1.25, "line_pause": 0.05, "scene_pause": 0.14 },
+  "kicker": "皇室の物語",
+  "keywords": ["95年前", "215名", "明治天皇", "エルトゥールル号"],
+  "pace": { "speed": 1.16, "line_pause": 0.20, "scene_pause": 0.34 },
   "voice": 2.4,
   "fx": { "motion": true, "depth": true, "text": true, "face": true, "enhance": true },
   "searches": [
     "music:file:stories/media/music/owner-flute-1-long.mp3",
-    "wiki:樋口季一郎",
-    "wiki:占守島の戦い",
-    "wiki:北海道"
+    "jps:明治天皇",
+    "wiki:エルトゥールル号遭難事件",
+    "wiki:Turkish Airlines"
   ],
-  "music": { "pick": "1-1", "volume": 0.68 },
+  "music": { "pick": "1-1", "volume": 0.64 },
   "scenes": [
     {
-      "era": "昭和20年（1945年）8月18日",
-      "headline": "終戦から3日後の未明に起きた\n北海道分断の危機",
+      "era": "昭和60年3月・戦火のテヘラン",
+      "headline": "攻撃開始まで残りわずか\n空港に取り残された215名の日本人",
       "lines": [
-        { "text": "「断固として反撃せよ。北海道を絶対に渡してはならん！」——日本分断を止めた決断がありました。", "quote": true },
-        "1945年8月18日未明、玉音放送から3日後、北の果ての占守島に突然の砲声が響きました。"
+        {
+          "text": "「95年前の恩を忘れない」——戦火のテヘランへ迷わず飛んだトルコ機があった。",
+          "say": "「きゅうじゅうごねんまえのおんをわすれない」、せんかのテヘランへまよわずとんだトルコきがあった。",
+          "quote": true
+        },
+        {
+          "text": "昭和60年3月、48時間後の無差別攻撃を通告された空港に日本人215名が取り残された。",
+          "say": "しょうわろくじゅうねんさんがつ、よんじゅうはちじかんごのむさべつこうげきをつうこくされたくうこうににほんじんにひゃくじゅうごめいがとりのこされた。"
+        }
       ],
       "photo": [
-        { "pick": "2-1", "focus": [0.5, 0.24], "move": "push-in" },
-        { "pick": "3-1", "focus": [0.5, 0.35], "move": "pan-right" }
+        { "pick": "4-1", "focus": [0.5, 0.32], "move": "push-in" },
+        { "pick": "3-1", "focus": [0.52, 0.24], "move": "pan-right" }
       ]
     }
   ]

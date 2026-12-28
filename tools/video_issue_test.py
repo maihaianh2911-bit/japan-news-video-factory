@@ -2360,6 +2360,125 @@ def main():
         "Universal 14-channel script_craft_problems locks NHK counter/Imperial sandhi, 0 copy-paste lines, <=4 ending streak, and 1..N monotonic listicles",
     ))
 
+    # 28/12/2026 Channel 1 ("magazine" v4.1, date >= 2026-12-30 only — zero impact on <= 2026-12-29 active renders):
+    # NHK month sandhi (4月/7月/9月), expanded Imperial dictionary, anti-headline dialogue spoiler, 0.0s hook context anchor,
+    # 100% consistent narrator 文体統一, and <= 545-char / <= 675-mora 1.16x retention ceiling.
+    k01_v41_base = {
+        **k01_mag_story,
+        "date": "2026-12-30",
+        "pace": {"speed": 1.16, "line_pause": 0.20, "scene_pause": 0.34},
+        "scenes": [
+            {
+                "era": "昭和60年3月・戦火のテヘラン",
+                "headline": "攻撃開始まで残りわずか\n空港に取り残された215名の日本人",
+                "lines": [
+                    {"text": "「48時間後にイラン上空の飛行機を撃ち落とす！」", "say": "「よんじゅうはちじかんごにイランじょうくうのひこうきをうちおとす！」", "quote": True},
+                    {"text": "昭和60年3月、戦火のテヘラン空港に日本人215名が取り残された。", "say": "しょうわろくじゅうねんさんがつ、せんかのテヘランくうこうににほんじんにひゃくじゅうごめいがとりのこされた。"},
+                    {"text": "各国が自国民だけを乗せて脱出する中、日本の救援機は飛べなかった。", "say": "かっこくがじこくみんだけをのせてだっしゅつするなか、にほんのきゅうえんきはとべなかった。"},
+                ],
+            },
+            {
+                "era": "期限1時間前の滑走路",
+                "headline": "自国民500人を陸路へ回し\n日本人を最優先した2機のトルコ機",
+                "lines": [
+                    {"text": "期限の1時間前、絶望の滑走路へ2機のトルコ航空機が舞い降りた。", "say": "きげんのいちじかんまえ、ぜつぼうのかっそうろへにきのトルコこうくうきがまいおりた。"},
+                    {"text": "現地に残るトルコ人500人は陸路を選び、日本人に座席を譲ったのである。", "say": "げんちにのこるトルコじんごひゃくにんはりくろをえらび、にほんじんにざせきをゆずったのである。"},
+                    {"text": "なぜ他国の旅客機が、命がけで日本人を優先したのか。", "say": "なぜたこくのりょかくきが、いのちがけでにほんじんをゆうせんしたのか。"},
+                ],
+            },
+            {
+                "era": "明治23年9月・和歌山県串本沖",
+                "headline": "台風の大島沖で座礁した軍艦と\n非常食を差し出した貧しい漁村",
+                "lines": [
+                    {"text": "理由は95年前、明治23年9月の和歌山県串本沖にあった。", "say": "りゆうはきゅうじゅうごねんまえ、めいじにじゅうさんねんくがつのわかやまけんくしもとおきにあった。"},
+                    {"text": "台風でトルコ軍艦エルトゥールル号が座礁し、500名超が荒波へ消えた。", "say": "たいふうでトルコぐんかんエルトゥールルごうがざしょうし、ごひゃくめいちょうがあらなみへきえた。"},
+                    {"text": "貧しい大島の漁民は非常食をすべて出し、肌で生存者69名を温め抜いた。", "say": "まずしいおおしまのぎょみんはひじょうしょくをすべてだし、はだでせいぞんしゃろくじゅうきゅうめいをあたためぬいた。"},
+                ],
+            },
+            {
+                "era": "明治天皇と昭憲皇太后の即断",
+                "headline": "宮中から現地へ急派された医師団と\n帝国海軍2隻による本国送還",
+                "lines": [
+                    {"text": "明治天皇はただちに医師団を派遣され、昭憲皇太后も義援金を贈られた。", "say": "めいじてんのうはただちにいしだんをはけんされ、しょうけんこうたいごうもぎえんきんをおくられた。"},
+                    {"text": "さらに生存者を日本の軍艦『比叡』と『金剛』に乗せ、祖国まで送り届けたのだ。", "say": "さらにせいぞんしゃをにほんのぐんかん「ひえい」と「こんごう」にのせ、そこくまでおくりとどけたのだ。", "quote": True},
+                ],
+            },
+            {
+                "era": "教科書に刻まれた95年間",
+                "headline": "親から子へ語り継がれた恩義と\nオザル首相が下した決断",
+                "lines": [
+                    {"text": "トルコはこの恩義を小学校の教科書に載せ、95年間語り継いできた。", "say": "トルコはこのおんぎをしょうがっこうのきょうかしょにのせ、きゅうじゅうごねんかんかたりついできた。"},
+                    {"text": "だからこそテヘラン危機の夜、オザル首相は迷わず救出を命じたのである。", "say": "だからこそテヘランききのよる、オザルしゅしょうはまよわずきゅうしゅつをめいじたのである。"},
+                ],
+            },
+            {
+                "era": "時を超えた恩返し",
+                "headline": "世界中が胸を打たれた\n駐日トルコ大使の静かな返答",
+                "lines": [
+                    {"text": "理由を問われた駐日トルコ大使は、ただ静かにこう語っている。", "say": "りゆうをとわれたちゅうにちトルコたいしは、ただしずかにこうかたっている。"},
+                    {"text": "「エルトゥールル号の恩を、私たちはただお返ししただけです」", "say": "「エルトゥールルごうのおんを、わたしたちはただおかえししただけです」"},
+                ],
+            },
+        ],
+    }
+    checks.append((
+        not custom.k1_safety_problems(dict(k01_v41_base), extra_text=k01_valid_cap)
+        and not custom.script_craft_problems(dict(k01_v41_base), name="2026-12-30-kenh01-ertugrul")
+        # 2026-12-28 & 2026-12-29 stories remain 100% exempt from v4.1 month-sandhi & headline-spoiler gates
+        and not custom.script_craft_problems({
+            "date": "2026-12-29", "style": "magazine",
+            "scenes": [{"lines": [{"text": "昭和37年7月に就任した。", "say": "しょうわさんじゅうななねんなながつにしゅうにんした。"}]}],
+        })
+        and any("しちがつ" in p for p in custom.script_craft_problems({
+            "date": "2026-12-30", "style": "magazine",
+            "scenes": [{"lines": [{"text": "昭和37年7月に就任した。", "say": "しょうわさんじゅうななねんなながつにしゅうにんした。"}]}],
+        }))
+        and any("しがつ" in p for p in custom.script_craft_problems({
+            "date": "2026-12-30", "style": "magazine",
+            "scenes": [{"lines": [{"text": "昭和2年4月の朝だった。", "say": "しょうわにねんよんがつのあさだった。"}]}],
+        }))
+        and any("くがつ" in p for p in custom.script_craft_problems({
+            "date": "2026-12-30", "style": "magazine",
+            "scenes": [{"lines": [{"text": "明治23年9月の嵐だった。", "say": "めいじにじゅうさんねんきゅうがつのあらしだった。"}]}],
+        }))
+        and any("contextless anonymous dialogue" in p for p in custom.k1_safety_problems({
+            **k01_v41_base,
+            "title": "「その辺に置いておけ！」天皇陛下の贈り物を床に置かせたマッカーサーと白洲次郎",
+            "scenes": [{
+                **k01_v41_base["scenes"][0],
+                "lines": [{"text": "「ああ、その辺の床にでも置いておいてくれ」", "say": "「ああ、そのへんのゆかにでもおいておいてくれ」", "quote": True}, *k01_v41_base["scenes"][0]["lines"][1:]],
+            }, *k01_v41_base["scenes"][1:]],
+        }))
+        and any("repeating spoken dialogue" in p for p in custom.k1_safety_problems({
+            **k01_v41_base,
+            "scenes": [*k01_v41_base["scenes"][:5], {
+                **k01_v41_base["scenes"][5],
+                "headline": "「エルトゥールル号の恩を」\n駐日トルコ大使の返答",
+            }],
+        }))
+        and any("文体統一" in p for p in custom.k1_safety_problems({
+            **k01_v41_base,
+            "scenes": [*k01_v41_base["scenes"][:4], {
+                **k01_v41_base["scenes"][4],
+                "lines": [
+                    {"text": "トルコはこの恩義を小学校の教科書に載せ、長く語り継いできました。", "say": "トルコはこのおんぎをしょうがっこうのきょうかしょにのせ、ながくかたりついできました。"},
+                    k01_v41_base["scenes"][4]["lines"][1],
+                ],
+            }, k01_v41_base["scenes"][5]],
+        }))
+        and any("こうじゅんこうごう" in p for p in custom.k1_safety_problems({
+            **k01_v41_base,
+            "scenes": [*k01_v41_base["scenes"][:3], {
+                **k01_v41_base["scenes"][3],
+                "lines": [
+                    {"text": "香淳皇后も深く心を寄せられた。", "say": "こうじゅんこうたいごうもふかくこころをよせられた。"},
+                    k01_v41_base["scenes"][3]["lines"][1],
+                ],
+            }, *k01_v41_base["scenes"][4:]],
+        })),
+        "Channel 1 v4.1 (date >= 2026-12-30) locks NHK month/Imperial readings, anti-headline dialogue spoilers, 0.0s context anchor & narrator 文体統一 without touching <= 2026-12-29 stories",
+    ))
+
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")

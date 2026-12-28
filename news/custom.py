@@ -668,6 +668,28 @@ K1_NHK_READINGS = {
     "大本営": ("だいほんえい",),
     "枢密院": ("すうみついん",),
 }
+K1_V4_1_FROM = "2026-12-30"   # Post-batch v4.1 script craft gates (zero impact on <= 2026-12-29 active/completed renders)
+K1_V4_1_NHK_READINGS = {
+    "香淳皇后": ("こうじゅんこうごう",),
+    "貞明皇后": ("ていめいこうごう",),
+    "昭憲皇太后": ("しょうけんこうたいごう",),
+    "良宮": ("ながみや",),
+    "内廷費": ("ないていひ",),
+    "皇統譜": ("こうとうふ",),
+    "重光葵": ("しげみつまもる",),
+    "白洲次郎": ("しらすじろう",),
+    "大蔵省": ("おおくらしょう",),
+    "内奏": ("ないそう",),
+}
+K1_HOOK_GENERIC_TOKENS = {
+    "その辺", "一言", "理由", "秘密", "真実", "決断", "覚悟", "物語", "記録",
+    "歴史", "言葉", "瞬間", "素顔", "日本人", "日本", "男", "人々", "最後", "伝説",
+}
+NHK_V4_1_MONTH_SANDHI_RULES: tuple[tuple[re.Pattern[str], str, str], ...] = (
+    (re.compile(r"(?<![0-9０-９])4月"), "よんがつ", "しがつ"),
+    (re.compile(r"(?<![0-9０-９])7月"), "なながつ", "しちがつ"),
+    (re.compile(r"(?<![0-9０-９])9月"), "きゅうがつ", "くがつ"),
+)
 K1_EULOGY_ENDINGS = ("墓前に眠っています", "安らかに眠っています", "冥福を祈り", "墓所に眠っています")
 NHK_PHONETIC_SANDHI_RULES: tuple[tuple[re.Pattern[str], str, str], ...] = (
     (re.compile(r"皇子"), "おうじ", "こうし"),
@@ -2928,6 +2950,7 @@ def k1_safety_problems(data, extra_text=""):
             if m and int(m[1]) <= len(searches) and "fluffing-a-duck" in searches[int(m[1]) - 1].lower():
                 problems.append('Channel 1 ("magazine") bans comedic BGM fluffing-a-duck.mp3 on Imperial stories (use owner-flute-1-long.mp3 or classical piano)')
         v4_k1 = isinstance(data.get("date"), str) and data["date"] >= "2026-12-29" and not data.get("trial")
+        v4_1_k1 = isinstance(data.get("date"), str) and data["date"] >= K1_V4_1_FROM and not data.get("trial")
         if v2_k1 and data.get("style") == "magazine":
             lp = float(pace.get("line_pause", 0.20 if v4_k1 else 0.06))
             sp = float(pace.get("scene_pause", 0.34 if v4_k1 else 0.15))
@@ -2956,10 +2979,25 @@ def k1_safety_problems(data, extra_text=""):
                 if len(scenes) < 6:
                     problems.append(f'Channel 1 ("magazine" v3.0) requires >= 6 dramatic scenes, got {len(scenes)}')
                 first_lines = scenes[0].get("lines") or []
+                max_h0_chars = 45 if v4_1_k1 else 48
                 if not (first_lines and isinstance(first_lines[0], dict) and first_lines[0].get("quote")):
                     problems.append('scene 1, line 1: Channel 1 ("magazine") requires "quote": true on the 0.0s opening hook line')
-                elif len(str(first_lines[0].get("text") or "").strip()) > 48:
-                    problems.append(f'scene 1, line 1: Channel 1 0.0s hook quote must be <= 48 chars (got {len(str(first_lines[0].get("text") or "").strip())})')
+                else:
+                    h0_txt = str(first_lines[0].get("text") or "").strip()
+                    if len(h0_txt) > max_h0_chars:
+                        problems.append(f'scene 1, line 1: Channel 1 0.0s hook quote must be <= {max_h0_chars} chars (got {len(h0_txt)})')
+                    elif v4_1_k1:
+                        title_rest = re.sub(r"^「[^」]*」\s*", "", str(data.get("title") or "").strip())
+                        topic_toks = {
+                            tok for tok in re.findall(r"[一-龥]{2,}|[ァ-ヴー]{3,}", title_rest)
+                            if tok not in K1_HOOK_GENERIC_TOKENS
+                        }
+                        if topic_toks and not re.search(r"[0-9０-９]", h0_txt) and not any(tok in h0_txt for tok in topic_toks):
+                            problems.append(
+                                'scene 1, line 1: Channel 1 ("magazine" v4.1) opening "quote" hides the scene headline at 0.0s, '
+                                'so line 1 itself must anchor a core figure, institution, place, or number from the title '
+                                '(avoid contextless anonymous dialogue)'
+                            )
                 quote_total = sum(
                     1 for sc in scenes for ln in (sc.get("lines") or [])
                     if isinstance(ln, dict) and ln.get("quote")
@@ -2967,21 +3005,38 @@ def k1_safety_problems(data, extra_text=""):
                 if quote_total < 2:
                     problems.append(
                         'Channel 1 ("magazine") requires >= 2 "quote": true lines across the script '
-                        '(1 opening 0.0s hook quote + >= 1 mid-video climax quote to break visual monotony)'
+                        '(1 opening 0.0s hook quote + >= 1 mid-video climax/key-fact quote to break visual monotony)'
                     )
                 all_spoken = []
                 k1_says = []
                 for si, sc in enumerate(scenes, 1):
+                    sc_texts = []
                     for li, ln in enumerate(sc.get("lines") or [], 1):
                         t_k1 = (ln if isinstance(ln, str) else (ln.get("text") or "")).strip()
                         s_k1 = "" if isinstance(ln, str) else str(ln.get("say") or "")
                         all_spoken.append((si, li, t_k1))
+                        sc_texts.append(t_k1)
                         k1_says.append(s_k1)
                         if not isinstance(ln, dict) or not s_k1.strip() or PURE_SAY_BAD_CHAR_RE.search(s_k1):
                             problems.append(f'scene {si}, line {li}: Channel 1 v3.0 requires an explicit pure-kana "say" (no Kanji/ASCII digits/letters) for NHK-grade Imperial pronunciation & >=60s mora lock')
                         for term_k1, valid_k1 in K1_NHK_READINGS.items():
                             if term_k1 in t_k1 and s_k1 and not any(vk in s_k1 for vk in valid_k1):
                                 problems.append(f'scene {si}, line {li}: Channel 1 requires NHK Imperial reading {" / ".join(valid_k1)!r} in "say" for {term_k1!r}')
+                        if v4_1_k1:
+                            for term_k1, valid_k1 in K1_V4_1_NHK_READINGS.items():
+                                if term_k1 in t_k1 and s_k1 and not any(vk in s_k1 for vk in valid_k1):
+                                    problems.append(f'scene {si}, line {li}: Channel 1 requires NHK Imperial reading {" / ".join(valid_k1)!r} in "say" for {term_k1!r}')
+                    if v4_1_k1:
+                        hl_raw = str(sc.get("headline") or "")
+                        norm_sc_lines = [re.sub(r"[\s、，。．！？!?…・―—-]+", "", x) for x in sc_texts if x]
+                        for hq in re.findall(r"「([^」]{6,})」", hl_raw):
+                            hq_norm = re.sub(r"[\s、，。．！？!?…・―—-]+", "", hq)
+                            if len(hq_norm) >= 6 and any(hq_norm in nl for nl in norm_sc_lines):
+                                problems.append(
+                                    f'scene {si} headline: Channel 1 ("magazine" v4.1) bans repeating spoken dialogue 「{hq}」 '
+                                    'verbatim in the scene headline (spoils & duplicates the subtitle/quote on screen; '
+                                    'write a situational headline instead)'
+                                )
                 min_k1_lines = 14 if (v4_k1 and speed <= 1.20) else 15
                 if len(all_spoken) < min_k1_lines:
                     problems.append(f'Channel 1 ("magazine") requires >= {min_k1_lines} crisp spoken lines, got {len(all_spoken)}')
@@ -2993,6 +3048,11 @@ def k1_safety_problems(data, extra_text=""):
                     problems.append(
                         f'Channel 1 ("magazine" >= 1-min Creator Rewards spec) requires >= {min_k1_chars} spoken chars and >= {min_k1_moras} pure-kana "say" moras '
                         f'(got {total_k1_chars} chars, {total_k1_moras} moras)'
+                    )
+                if v4_1_k1 and speed <= 1.20 and not data.get("max_seconds") and (total_k1_chars > 545 or total_k1_moras > 675):
+                    problems.append(
+                        f'Channel 1 ("magazine" v4.1 1.16x retention ceiling) requires <= 545 spoken chars and <= 675 moras '
+                        f'(sweet spot 455–510 chars / 560–625 moras for 64–72s; got {total_k1_chars} chars, {total_k1_moras} moras)'
                     )
                 for si, li, ltxt in all_spoken:
                     if len(ltxt) > 52:
@@ -3006,6 +3066,19 @@ def k1_safety_problems(data, extra_text=""):
                         f'Channel 1 bans monotonous textbook report endings ({mashita_cnt}/{len(all_spoken)} lines end in 〜ました/でした > 70%); '
                         'mix direct 「dialogue！」, documentary 〜た。/〜である。/体言止め, or curiosity questions 〜のか？'
                     )
+                if v4_1_k1:
+                    narr_lines = [(f"scene {si}, line {li}", t) for si, li, t in all_spoken if "「" not in t and "『" not in t]
+                    polite_narr = [loc for loc, t in narr_lines if KAGAKU_POLITE_END_RE.search(t)]
+                    plain_narr = [
+                        loc for loc, t in narr_lines
+                        if not KAGAKU_POLITE_END_RE.search(t)
+                        and re.search(r"(?:だ|である|だった|ていた|なかった|ない|のだ|る|た)[。！？!?\s]*$", t)
+                    ]
+                    if polite_narr and plain_narr:
+                        problems.append(
+                            f'Channel 1 ("magazine" v4.1 文体統一) bans mixing polite です・ます narrator lines ({polite_narr[0]}) '
+                            f'with plain 常体 narrator lines ({plain_narr[0]}); keep narrator voice 100% consistent'
+                        )
                 if all_spoken and "葬" not in str(data.get("title") or ""):
                     for eu_bad in K1_EULOGY_ENDINGS:
                         if eu_bad in all_spoken[-1][2]:
@@ -3375,7 +3448,11 @@ def script_craft_problems(data, name=""):
                 continue
             # 1. NHK counter sandhi & phonetic traps
             if say:
-                for pat, bad_kana, good_kana in NHK_PHONETIC_SANDHI_RULES:
+                active_sandhi = (
+                    NHK_PHONETIC_SANDHI_RULES + NHK_V4_1_MONTH_SANDHI_RULES
+                    if d_str[:10] >= K1_V4_1_FROM else NHK_PHONETIC_SANDHI_RULES
+                )
+                for pat, bad_kana, good_kana in active_sandhi:
                     if pat.search(txt) and bad_kana in say:
                         problems.append(
                             f'{loc}: "say" mispronounces {pat.pattern!r} as {bad_kana!r} '
