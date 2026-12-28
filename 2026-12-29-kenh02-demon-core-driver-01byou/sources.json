@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 73.66,
+  "duration_seconds": 81.23,
   "release": {
     "url": "",
     "published": "2026-12-29",
@@ -17,11 +17,11 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://archive.org/details/ProjectTower1945",
-      "title": "Project Tower - Trinity A-Bomb Camera",
-      "creator": "United States. Air Force",
-      "license": "Public domain",
-      "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://archive.org/details/de-oldify-oppenheimer-audio-1080p-s-ai-p-3-1945",
+      "title": "Oppenheimer's Manhattan Project: The real thing! Splendedly A.I restored and colorized (1945)",
+      "creator": "Ricks Film Restoration",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -29,6 +29,14 @@
       "title": "shot_03.mp4",
       "creator": "イメージ映像",
       "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Louis_Slotin_%26_Harry_K._Daghlian_Jr.jpg",
+      "title": "Louis Slotin & Harry K. Daghlian Jr.jpg",
+      "creator": "Los Alamos Archive",
+      "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
@@ -105,9 +113,9 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Slotin_accident_mockup-4.jpg",
-      "title": "Slotin accident mockup-4.jpg",
-      "creator": "Richard G. Hewlett",
+      "page": "https://commons.wikimedia.org/wiki/File:Slotin_criticality_map.png",
+      "title": "Slotin criticality map.png",
+      "creator": "unknown member of Los Alamos Laboratory",
       "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
@@ -137,9 +145,9 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Daghlian_assembly_accident.jpg",
-      "title": "Daghlian assembly accident.jpg",
-      "creator": "Made in 1945 under the auspices of the US Army Corps of Engineers (Manhattan Project)",
+      "page": "https://commons.wikimedia.org/wiki/File:Tickling_the_Dragons_Tail.jpg",
+      "title": "Tickling the Dragons Tail.jpg",
+      "creator": "Los Alamos National Laboratory",
       "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
@@ -173,13 +181,13 @@
       "label": "導入",
       "headline": "",
       "lines": [
-        "原爆の核をドライバーで支え、0.1秒滑った禁断の実験。"
+        "街ひとつ消せる原爆の心臓部を、素手のマイナスドライバー1本で支えた男がいた。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "げんばくのかくをドライバーでささえ、れいてんいちびょうすべったきんだんのじっけん。"
+        "まちひとつけせるげんばくのしんぞうぶを、すでのマイナスドライバーいっぽんでささえたおとこがいた。"
       ],
       "cut": "",
       "why": "",
@@ -198,20 +206,20 @@
       ]
     },
     {
-      "label": "第3の核と素手の実験",
+      "label": "9ヶ月前の死とドラゴンの尻尾",
       "headline": "",
       "lines": [
         "日本の終戦で投下を免れた、直径8.9センチ・6.2キロのプルトニウム球。",
-        "1946年、物理学者スローティンは7人の前で金属の半球を被せていた。",
-        "隙間を支えていたのは、素手のマイナスドライバー1本。"
+        "わずか9ヶ月前にも24歳の同僚がこの塊で被曝死したばかりだった。",
+        "それでもスローティンは7人の前で半球を被せ、「ドラゴンの尻尾」をくすぐり続けた。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "にほんのしゅうせんでとうかをまぬがれた、ちょっけいはちてんきゅうセンチろくてんにキロのプルトニウムきゅう。",
-        "せんきゅうひゃくよんじゅうろくねん、ぶつりがくしゃスローティンはななにんのまえできんぞくのはんきゅうをかぶせていた。",
-        "すきまをささえていたのは、すでのマイナスドライバーいっぽん。"
+        "にほんのしゅうせんでとうかをまぬがれた、ちょっけいはちてんきゅうセンチ、ろくてんにキロのプルトニウムきゅう。",
+        "わずかきゅうかげつまえにも、にじゅうよんさいのどうりょうがこのかたまりでひばくししたばかりだった。",
+        "それでもスローティンはななにんのまえではんきゅうをかぶせ、ドラゴンのしっぽをくすぐりつづけた。"
       ],
       "cut": "hard",
       "why": "",
@@ -222,10 +230,11 @@
       "sounds": [],
       "posts": [],
       "voice_roles": [],
-      "image_url": "https://archive.org/details/ProjectTower1945",
+      "image_url": "https://archive.org/details/de-oldify-oppenheimer-audio-1080p-s-ai-p-3-1945",
       "image_urls": [
-        "https://archive.org/details/ProjectTower1945",
+        "https://archive.org/details/de-oldify-oppenheimer-audio-1080p-s-ai-p-3-1945",
         "",
+        "https://commons.wikimedia.org/wiki/File:Louis_Slotin_%26_Harry_K._Daghlian_Jr.jpg",
         "https://commons.wikimedia.org/wiki/File:Slotin_Los_Alamos.jpg",
         ""
       ]
@@ -234,8 +243,8 @@
       "label": "音なき青い閃光",
       "headline": "",
       "lines": [
-        "フェルミが「1年以内に死ぬ」と警告した、臨界寸前の危険な手作業である。",
-        "その瞬間、指先から刃先が外れ、ベリリウムの蓋が完全に閉じた。",
+        "フェルミが「1年以内に死ぬぞ」と警告した、臨界寸前の危険な手作業である。",
+        "1946年5月、指先から刃先が0.1秒滑り、ベリリウムの蓋が完全に閉じた。",
         "爆発音は、一切しない。",
         "空気を電離させた不気味な青い光が走り、口の中に酸っぱい金属の味が広がった。"
       ],
@@ -243,9 +252,9 @@
       "value": "",
       "evidence": "",
       "say": [
-        "フェルミがいちねんいないにしぬとけいこくした、りんかいすんぜんのきけんなてさぎょうである。",
-        "そのしゅんかんゆびさきからはさきがはずれ、ベリリウムのふたがかんぜんにとじた。",
-        "ばくはつおんはいっさいしない。",
+        "フェルミがいちねんいないにしぬぞとけいこくした、りんかいすんぜんのきけんなてさぎょうである。",
+        "せんきゅうひゃくよんじゅうろくねんごがつ、ゆびさきからはさきがれいてんいちびょうすべり、ベリリウムのふたがかんぜんにとじた。",
+        "ばくはつおんは、いっさいしない。",
         "くうきをでんりさせたぶきみなあおいひかりがはしり、くちのなかにすっぱいきんぞくのあじがひろがった。"
       ],
       "cut": "flash",
@@ -271,7 +280,7 @@
       "lines": [
         "彼は熱い蓋を素手で跳ね飛ばし、静かにこう呟いた。",
         "「それでおしまいだ。」",
-        "体で中性子線を遮り、浴びた量は致死量の4倍を超す21シーベルト。"
+        "自らの体で中性子線を遮り、浴びた量は致死量の4倍を超す21シーベルト。"
       ],
       "visual": "photo",
       "value": "",
@@ -279,7 +288,7 @@
       "say": [
         "かれはあついふたをすでではねとばし、しずかにこうつぶやいた。",
         "「それでおしまいだ。」",
-        "からだでちゅうせいしせんをさえぎり、あびたりょうはちしりょうのよんばいをこすにじゅういちシーベルト。"
+        "みずからのからだでちゅうせいしせんをさえぎり、あびたりょうはちしりょうのよんばいをこすにじゅういちシーベルト。"
       ],
       "cut": "hard",
       "why": "",
@@ -303,15 +312,15 @@
       "lines": [
         "死が確定した直後、彼は震える同僚たちへ「誰も動くな」と命じた。",
         "白いチョークを握り、全員の足元の位置を床に描かせたのである。",
-        "距離から被曝量を逆算させる、極限での異常な冷静さだった。"
+        "距離から被曝量を逆算させ、7人全員の命を救い抜く異常な冷静さだった。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "しがかくていしたちょくご、かれはふるえるどうりょうたちへだれもうごくなとめいじた。",
+        "しがかくていしたちょくご、かれはふるえるどうりょうたちへ、だれもうごくなとめいじた。",
         "しろいチョークをにぎり、ぜんいんのあしもとのいちをゆかにえがかせたのである。",
-        "きょりからひばくりょうをぎゃくさんさせる、きょくげんでのいじょうなれいせいさだった。"
+        "きょりからひばくりょうをぎゃくさんさせ、ななにんぜんいんのいのちをすくいぬくいじょうなれいせいさだった。"
       ],
       "cut": "zoom",
       "why": "",
@@ -322,26 +331,26 @@
       "sounds": [],
       "posts": [],
       "voice_roles": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Slotin_accident_mockup-4.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Slotin_criticality_map.png",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Slotin_accident_mockup-4.jpg",
+        "https://commons.wikimedia.org/wiki/File:Slotin_criticality_map.png",
         "",
         ""
       ]
     },
     {
-      "label": "悪魔のコアの行方",
+      "label": "外された安全ストッパー",
       "headline": "",
       "lines": [
-        "9日後、7人を救った彼は35歳で亡くなり、手作業の実験は永遠に禁じられた。",
-        "2人の天才を奪った「悪魔のコア」は溶かされ、別の核兵器の中へと消えていった。"
+        "9日後、彼は35歳で亡くなったが、実は机の横には蓋が閉じない安全ストッパーが置かれていた。",
+        "彼は「手応えが邪魔だ」とそれを外し、いつものドライバーを手に取ったのである。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "ここのかごななにんをすくったかれはさんじゅうごさいでなくなり、てさぎょうのじっけんはえいえんにきんじられた。",
-        "ふたりのてんさいをうばったあくまのコアはとかされ、べつのかくへいきのなかへときえていった。"
+        "ここのかご、かれはさんじゅうごさいでなくなったが、じつはつくえのよこにはふたがとじないあんぜんストッパーがおかれていた。",
+        "かれはてごたえがじゃまだとそれをはずし、いつものドライバーをてにとったのである。"
       ],
       "cut": "dip",
       "why": "",
@@ -355,7 +364,7 @@
       "image_url": "https://commons.wikimedia.org/wiki/File:The_demon_core.jpg",
       "image_urls": [
         "https://commons.wikimedia.org/wiki/File:The_demon_core.jpg",
-        "https://commons.wikimedia.org/wiki/File:Daghlian_assembly_accident.jpg",
+        "https://commons.wikimedia.org/wiki/File:Tickling_the_Dragons_Tail.jpg",
         "https://commons.wikimedia.org/wiki/File:LA-Loading_components_(34823045643).jpg",
         "https://archive.org/details/AtomBomb1946"
       ]
