@@ -49,11 +49,11 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Emmentaler.jpg",
-      "title": "Emmentaler.jpg",
-      "creator": "User:Zerohund~commonswiki",
-      "license": "CC BY-SA 3.0",
-      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "",
+      "title": "shot_cheese_01.jpg",
+      "creator": "イメージ画像",
+      "license": "",
+      "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -241,9 +241,9 @@
       "sounds": [],
       "posts": [],
       "voice_roles": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Emmentaler.jpg",
+      "image_url": "",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Emmentaler.jpg",
+        "",
         "",
         ""
       ]
