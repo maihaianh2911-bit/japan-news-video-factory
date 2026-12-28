@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 76.37,
+  "duration_seconds": 80.51,
   "release": {
     "url": "",
     "published": "2026-12-29",
@@ -33,11 +33,11 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Greenschist-sadamisaki.jpg",
-      "title": "Greenschist-sadamisaki.jpg",
-      "creator": "melvil",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E4%BD%90%E7%94%B0%E5%B2%AC.jpg",
+      "title": "佐田岬.jpg",
+      "creator": "まるちゃん",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -134,7 +134,7 @@
       "headline": "",
       "lines": [
         "瀬戸内海は平均水深38メートルですが、ここは時速11キロの激流が走ります。",
-        "潮が海底を削り、333メートルの東京タワーが沈む水深460メートルの海釜を掘りました。",
+        "潮が海底を削り、333メートルの東京タワーが沈む水深460メートルの海釜を生みました。",
         "明石海峡大橋でも主塔は水深60メートルのため、橋脚が立ちません。"
       ],
       "visual": "photo",
@@ -142,7 +142,7 @@
       "evidence": "",
       "say": [
         "せとないかいはへいきんすいしんさんじゅうはちメートルですが、ここはじそくじゅういちキロのげきりゅうがはしります。",
-        "しおがかいていをけずり、さんびゃくさんじゅうさんメートルのとうきょうタワーがしずむすいしんよんひゃくろくじゅうメートルのかいふをほりました。",
+        "しおがかいていをけずり、さんびゃくさんじゅうさんメートルのとうきょうタワーがしずむ、すいしんよんひゃくろくじゅうメートルのかいふをうみました。",
         "あかしかいきょうおおはしでもしゅとうはすいしんろくじゅうメートルのため、きょうきゃくがたちません。"
       ],
       "cut": "",
@@ -184,9 +184,9 @@
       "sounds": [],
       "posts": [],
       "voice_roles": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Greenschist-sadamisaki.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:%E4%BD%90%E7%94%B0%E5%B2%AC.jpg",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Greenschist-sadamisaki.jpg"
+        "https://commons.wikimedia.org/wiki/File:%E4%BD%90%E7%94%B0%E5%B2%AC.jpg"
       ]
     },
     {
@@ -223,14 +223,14 @@
       "label": "海の国道197号と関あじ・関さば",
       "headline": "",
       "lines": [
-        "今も国道197号は海で途切れ、国道九四フェリーが70分で結んでいます。",
+        "今も国道197号は海で途切れ、フェリーが70分で結んでいます。",
         "逆に速い潮が栄養を運び、大分名物の関あじや関さばを育てました。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "いまもこくどうひゃくきゅうじゅうななごうはうみでとぎれ、こくどうきゅうしフェリーがななじゅっぷんでむすんでいます。",
+        "いまもこくどうひゃくきゅうじゅうななごうはうみでとぎれ、フェリーがななじゅっぷんでむすんでいます。",
         "ぎゃくにはやいしおがえいようをはこび、おおいためいぶつのせきあじやせきさばをそだてました。"
       ],
       "cut": "",
@@ -252,13 +252,15 @@
       "label": "全国の海峡と県境",
       "headline": "",
       "lines": [
-        "あなたの県にも、橋やトンネルでつながってほしい場所はありますか？"
+        "わずか14キロの海に、激流と巨大断層が重なっています。",
+        "あなたの地元にも、地図ではすぐ隣なのに遠回りになる場所はありますか？"
       ],
       "visual": "document",
       "value": "",
       "evidence": "",
       "say": [
-        "あなたのけんにも、はしやトンネルでつながってほしいばしょはありますか？"
+        "わずかじゅうよんキロのうみに、げきりゅうときょだいだんそうがかさなっています。",
+        "あなたのじもとにも、ちずではすぐとなりなのにとおまわりになるばしょはありますか？"
       ],
       "cut": "",
       "why": "",
