@@ -1,7 +1,7 @@
 # Cách edit từng cảnh
 
-- Cảnh 1 · 重量順とスラッシュの法則 · ảnh 1: push-in · ảnh 2: push-in · ảnh 3: push-in · ảnh 4: push-in
-- Cảnh 2 · 第3位 加糖はちみつ · ảnh 1: push-in · ảnh 2: push-in · ảnh 3: push-in · vào cảnh: fade (tự động)
+- Cảnh 1 · 裏面の要注意食品3選 · ảnh 1: push-in
+- Cảnh 2 · 第3位 加糖はちみつ · ảnh 1: push-in · ảnh 2: push-in · ảnh 3: push-in · ảnh 4: push-in · vào cảnh: fade (tự động)
 - Cảnh 3 · 第2位 格安のとろけるチーズ · ảnh 1: push-in · ảnh 2: push-in · ảnh 3: push-in · vào cảnh: fade (tự động)
 - Cảnh 4 · 第1位 減塩タイプの梅干し · ảnh 1: push-in · ảnh 2: push-in · ảnh 3: push-in · vào cảnh: fade (tự động)
 - Cảnh 5 · 調味梅干の裏面と1日半分 · ảnh 1: push-in · ảnh 2: push-in · ảnh 3: push-in · vào cảnh: fade (tự động)

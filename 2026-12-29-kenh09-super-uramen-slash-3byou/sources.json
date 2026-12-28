@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 72.08,
+  "duration_seconds": 67.62,
   "release": {
     "url": "",
     "published": "2026-12-29",
@@ -33,26 +33,10 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "",
-      "title": "card_05.mp4",
-      "creator": "イメージ映像",
-      "license": "",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
       "page": "https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg",
       "title": "Runny hunny.jpg",
       "creator": "Scott Bauer, USDA ARS",
       "license": "Public domain",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "",
-      "title": "card_07.png",
-      "creator": "元動画",
-      "license": "",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
@@ -65,9 +49,9 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Girolle_7910.jpg",
-      "title": "Girolle 7910.jpg",
-      "creator": "Mike Lehmann, Mike Switzerland 09:38, 12 November 2006 (UTC)",
+      "page": "https://commons.wikimedia.org/wiki/File:Emmentaler.jpg",
+      "title": "Emmentaler.jpg",
+      "creator": "User:Zerohund~commonswiki",
       "license": "CC BY-SA 3.0",
       "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
       "edits": "Cropped and animated for the vertical frame"
@@ -170,20 +154,16 @@
   },
   "scenes": [
     {
-      "label": "重量順とスラッシュの法則",
-      "headline": "重量順とスラッシュの法則",
+      "label": "裏面の偽物食品3選",
+      "headline": "裏面の要注意食品3選",
       "lines": [
-        "本物だと思って買っているのに、裏面を見るとほぼ油や糖液の偽物食品が3つあります。",
-        "目印は、原材料の順番と「／」。",
-        "食品表示法では重い順に材料が並び、スラッシュの後ろはすべて添加物になります。"
+        "本物だと思って買っているのに、裏面を見るとほぼ油や糖液の偽物食品が3つあります。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "ほんものだとおもってかっているのに、うらめんをみるとほぼあぶらやとうえきのにせものしょくひんがみっつあります。",
-        "めじるしは、げんざいりょうのじゅんばんとすらっしゅ。",
-        "しょくひんひょうじほうではおもいじゅんにざいりょうがならび、すらっしゅのうしろはすべててんかぶつになります。"
+        "ほんものだとおもってかっているのに、うらめんをみるとほぼあぶらやとうえきのにせものしょくひんがみっつあります。"
       ],
       "cut": "",
       "why": "",
@@ -198,27 +178,26 @@
       "voice_roles": [],
       "image_url": "",
       "image_urls": [
-        "",
-        "",
-        "",
         ""
       ]
     },
     {
-      "label": "第3位 加糖はちみつ",
+      "label": "重量順と第3位・加糖はちみつ",
       "headline": "第3位 加糖はちみつ",
       "lines": [
+        "目印は、重い順に並ぶ原材料と「／」の後ろの添加物。",
         "第3位は、毎朝なめる手頃なはちみつ。",
         "純粋はちみつなら材料は「はちみつ」1種類だけで、スラッシュもゼロです。",
-        "ただ「加糖はちみつ」の容器には、水あめや果糖ぶどう糖液糖が最大4割も混ざっています。"
+        "ただ「加糖はちみつ」には、水あめや果糖ぶどう糖液糖が最大4割も混ざっています。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
+        "めじるしは、おもいじゅんにならぶげんざいりょうとすらっしゅのうしろのてんかぶつ。",
         "だいさんいは、まいあさなめるてごろなはちみつ。",
         "じゅんすいはちみつならざいりょうははちみついっしゅるいだけで、すらっしゅもぜろです。",
-        "ただかとうはちみつのようきには、みずあめやかとうぶどうとうえきとうがさいだいよんわりもまざっています。"
+        "ただかとうはちみつには、みずあめやかとうぶどうとうえきとうがさいだいよんわりもまざっています。"
       ],
       "cut": "",
       "why": "",
@@ -229,10 +208,11 @@
       "sounds": [],
       "posts": [],
       "voice_roles": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg",
+      "image_url": "",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg",
         "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg",
         ""
       ]
     },
@@ -261,9 +241,9 @@
       "sounds": [],
       "posts": [],
       "voice_roles": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Girolle_7910.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Emmentaler.jpg",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Girolle_7910.jpg",
+        "https://commons.wikimedia.org/wiki/File:Emmentaler.jpg",
         "",
         ""
       ]
@@ -304,14 +284,14 @@
       "label": "調味梅干の裏面と1日半分",
       "headline": "調味梅干の裏面と1日半分",
       "lines": [
-        "そこで果糖ぶどう糖液糖に漬けられ、スラッシュの後ろに5種類以上の添加物が入るんです。",
+        "そこで果糖ぶどう糖液糖に漬けられ、スラッシュの後ろに5種類以上の添加物が入ります。",
         "減塩したいなら、無添加の梅干を1日半分にする方が糖分も添加物も防げます。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "そこでかとうぶどうとうえきとうにつけられ、すらっしゅのうしろにごしゅるいいじょうのてんかぶつがはいるんです。",
+        "そこでかとうぶどうとうえきとうにつけられ、すらっしゅのうしろにごしゅるいいじょうのてんかぶつがはいります。",
         "げんえんしたいなら、むてんかのうめぼしをいちにちはんぶんにするほうがとうぶんもてんかぶつもふせげます。"
       ],
       "cut": "",
@@ -335,14 +315,14 @@
       "headline": "裏面の名称チェック",
       "lines": [
         "見る場所は、表ではなく裏面の名称。",
-        "今夜冷蔵庫を開けて、この3つの裏に「／」がないか覗いてみてください。"
+        "今夜冷蔵庫を開けて、この3つの裏に「／」がないか確かめてみてください。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
         "みるばしょは、おもてではなくうらめんのめいしょう。",
-        "こんやれいぞうこをあけて、このみっつのうらにすらっしゅがないかのぞいてみてください。"
+        "こんやれいぞうこをあけて、このみっつのうらにすらっしゅがないかたしかめてみてください。"
       ],
       "cut": "",
       "why": "",
