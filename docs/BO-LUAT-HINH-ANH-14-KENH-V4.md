@@ -210,3 +210,19 @@ Tổng hợp toàn bộ các lỗi thực chiến đã phát hiện và khóa c�
    - **Cấm tuyệt đối xé đôi từ vựng & tên phụ gia thực phẩm**: `はちみつ`, `ではなく`, `ではない`, `から揚げ`, `果糖ぶどう糖液糖`, `ぶどう糖果糖液糖`, `異性化液糖`, `プロセスチーズ`, `ナチュラルチーズ`.
    - **Cấm ký tự Kinsoku & trợ từ phụ đứng đầu dòng 2 (`NO_START`)**: Dấu chấm giữa `・`, dấu câu `、。！？）」』％` và các trợ từ phụ `すら / さえ / だけ / しか / ばかり / なのに / より` (`チーズとすら`, `14キロなのに`, `男の前でだけ`) bắt buộc dính liền vào từ đứng trước, đồng thời mở điểm ngắt tự nhiên ngay sau `〜だけ / 〜すら / 〜さえ` để chia 2 dòng cân đối (`11 / 11` ký tự, không bao giờ lệch `5 / 17`).
 
+---
+
+## PHẦN IV — DÂY CHUYỀN CỔNG HẬU KIỂM TỰ ĐỘNG & VÒNG LẶP DỰNG LẠI ĐẾN KHI `0 LỖI`
+
+Mọi video từ nay bắt buộc đi qua **Vòng lặp Hậu kiểm khép kín 3 bước** — nếu bất kỳ cổng nào báo lỗi, hệ thống **cấm xuất bản / sửa gốc / dựng lại / hậu kiểm lại** cho đến khi đạt `0 lỗi`:
+
+1. **Bước 1 — Cổng Tiền Kiểm Trước Khi Encode (`--pre-render`)**:
+   - Chạy `python tools/post_render_gate.py --pre-render --story stories/<name>.json --pictures <find_dir> --stills <stills_dir>` để kiểm tra toàn bộ thẻ phụ đề dự kiến (`caption_chunks`), âm đọc `"say"` thuần Kana và toàn bộ ảnh tĩnh `1080×1920` trước khi gọi VOICEVOX/FFmpeg.
+2. **Bước 2 — Cổng Hậu Kiểm Cứng Chặn Ngay Trước `Publish` Trên GitHub Actions (`tools/post_render_gate.py`)**:
+   - Được gắn trực tiếp trong `.github/workflows/news-video.yml` (`Verify video and audio (Post-Render Quality Gate)`).
+   - Quét trực tiếp thành phẩm thật trong `dist/` (`video.mp4`, `subtitles.srt`, `credits.txt`, `sources.json`, `cover.jpg`, `stills/shot-*.jpg` & `scene-*.jpg`): hễ còn bất kỳ lỗi ngắt dòng `NO_START` / xé đơn vị / dòng mồ côi `<= 2` chữ / lệch `2` dòng / `(CC)` giả trên `イメージ画像` / thiếu tương phản chữ trắng `otona` / thiếu mặt người ở Hook tiểu sử `0.0s` / chạm trán nhân vật → **CI báo đỏ ngay lập tức và chặn `tools/publish.sh`**.
+3. **Bước 3 — Kiểm Định Độc Lập Full-Res `1080×1920` (`14 Subagent Giám Khảo = 14 Video`) & Vòng Lặp Dựng Lại**:
+   - Dùng `python tools/extract_renders_fullres.py --prefix <YYYY-MM-DD-> --out <audit_dir> --fetch` tải đủ `100%` ảnh thành phẩm gốc `1080×1920` (`stills/shot-*.jpg`, `scene-*.jpg`, `cover.jpg`, `subtitles.srt`, `credits.txt`), không bao giờ chỉ soi qua `sheet.jpg` thu nhỏ.
+   - Chạy `run_workflow` với `tools/fullres_audit_workflow.py` tách **14 Subagent Giám khảo độc lập** (mỗi Subagent chỉ soi duy nhất `1` video ở độ phân giải `1080×1920`). Nếu bất kỳ video nào bị `post_render_gate.py` hoặc Giám khảo đánh `FAIL` → sửa dứt điểm → kích hoạt dựng lại (`gh workflow run news-video.yml -f mode=story -f story=<name>`) → trích xuất & chạy lại hậu kiểm cho tới khi **`14/14 PASS (0 lỗi)`**.
+
+

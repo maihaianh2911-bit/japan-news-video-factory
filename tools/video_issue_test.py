@@ -3663,6 +3663,71 @@ def main():
         "Post-12/29 audit locks compound numbers/dates/kinsoku/enclitic wrapping, clean chiri イメージ画像 credits, ura 1-row top_box gate & 2026-12-30+ metadata firewalls",
     ))
 
+    # Post-Render Quality Gate (`tools/post_render_gate.py`) regression tests:
+    # must pass clean rendered SRT/stills and reject every post-render bug class before publication to `origin/renders`.
+    import tempfile as _tempfile
+    import post_render_gate as prg_mod
+    clean_srt_sample = (
+        "1\n00:00:00,000 --> 00:00:02,800\n四国と九州は\n最短わずか14キロなのに、\n\n"
+        "2\n00:00:02,800 --> 00:00:05,600\n建設費だけで\n1兆5200億円を超え、\n\n"
+        "3\n00:00:05,600 --> 00:00:08,500\n急かさない男の前でだけ\n本能の警戒を解きます。\n"
+    )
+    with _tempfile.TemporaryDirectory() as td_prg:
+        td_p = Path(td_prg)
+        good_srt = td_p / "good.srt"
+        good_srt.write_text(clean_srt_sample, encoding="utf-8")
+        bad_kinsoku_srt = td_p / "bad_kinsoku.srt"
+        bad_kinsoku_srt.write_text("1\n00:00:00,000 --> 00:00:02,500\n総重量8t未満\n・最大積載量5t未満\n", encoding="utf-8")
+        bad_unit_srt = td_p / "bad_unit.srt"
+        bad_unit_srt.write_text("1\n00:00:00,000 --> 00:00:02,500\nしかし塩分5％前\n後の調味梅干は、\n", encoding="utf-8")
+        bad_2t_srt = td_p / "bad_2t.srt"
+        bad_2t_srt.write_text("1\n00:00:00,000 --> 00:00:02,500\n引っ越し用の2t\n車でも4tを超え、\n", encoding="utf-8")
+        bad_enclitic_srt = td_p / "bad_enc.srt"
+        bad_enclitic_srt.write_text("1\n00:00:00,000 --> 00:00:02,500\n安い袋の裏にはチーズと\nすら書けません。\n", encoding="utf-8")
+        bad_imbalance_srt = td_p / "bad_imb.srt"
+        bad_imbalance_srt.write_text("1\n00:00:00,000 --> 00:00:02,500\n急かさない\n男の前でだけ本能の警戒を解きます。\n", encoding="utf-8")
+        bad_orphan_srt = td_p / "bad_orphan.srt"
+        bad_orphan_srt.write_text("1\n00:00:00,000 --> 00:00:02,500\n「何でも言える仲」は\n脆く、\n", encoding="utf-8")
+        bad_cc_dir = td_p / "bad_cc_dist"
+        bad_cc_dir.mkdir()
+        (bad_cc_dir / "credits.txt").write_text("写真：イメージ画像 (CC) / VOICEVOX:青山龍星\n", encoding="utf-8")
+        # Bare white-on-white otona subtitle still must fail contrast check, while charcoal-pill backed subtitle passes
+        otona_bad_dir = td_p / "otona_bad" / "stills"
+        otona_bad_dir.mkdir(parents=True)
+        im_white = _PilImg.new("RGB", (1080, 1920), (205, 208, 212))
+        from PIL import ImageDraw as _IDraw
+        d_w = _IDraw.Draw(im_white)
+        d_w.rectangle((0, 0, 1080, 760), fill=(48, 54, 64))
+        for gy in (1186, 1204, 1222):
+            d_w.rectangle((260, gy, 760, gy + 5), fill=(252, 252, 252))
+        im_white.save(otona_bad_dir / "shot-03.jpg", quality=95)
+        otona_good_dir = td_p / "otona_good" / "stills"
+        otona_good_dir.mkdir(parents=True)
+        im_backed = _PilImg.new("RGB", (1080, 1920), (205, 208, 212))
+        d_b = _IDraw.Draw(im_backed)
+        d_b.rectangle((0, 0, 1080, 760), fill=(48, 54, 64))
+        d_b.rectangle((240, 1170, 780, 1242), fill=(18, 20, 26))
+        for gy in (1186, 1204, 1222):
+            d_b.rectangle((260, gy, 760, gy + 5), fill=(252, 252, 252))
+        im_backed.save(otona_good_dir / "shot-03.jpg", quality=95)
+
+        prg_ok = (
+            not prg_mod.check_subtitles_srt(good_srt)
+            and any("leading kinsoku" in p for p in prg_mod.check_subtitles_srt(bad_kinsoku_srt))
+            and any("5％前後" in p for p in prg_mod.check_subtitles_srt(bad_unit_srt))
+            and any("2t車" in p for p in prg_mod.check_subtitles_srt(bad_2t_srt))
+            and any("detached enclitic" in p for p in prg_mod.check_subtitles_srt(bad_enclitic_srt))
+            and any("2-row imbalance" in p for p in prg_mod.check_subtitles_srt(bad_imbalance_srt))
+            and any("orphan <=2-char" in p for p in prg_mod.check_subtitles_srt(bad_orphan_srt))
+            and any("fake '(CC)'" in p for p in prg_mod.check_credits_and_sources(bad_cc_dir, {"style": "chiri"}))
+            and any("dark backing contrast" in p for p in prg_mod.check_cover_and_stills(td_p / "otona_bad", {"style": "otona"}))
+            and not prg_mod.check_cover_and_stills(td_p / "otona_good", {"style": "otona"})
+        )
+    checks.append((
+        prg_ok,
+        "Post-Render Quality Gate (tools/post_render_gate.py) blocks SRT kinsoku/torn-unit/enclitic/imbalance/orphan bugs, fake (CC) credits & unbacked white-on-white otona subtitles",
+    ))
+
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")

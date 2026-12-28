@@ -373,6 +373,7 @@ jobs:
           [[ -f pictures/index.json ]] || { echo "::error::renders/mau-boj/find is missing: the sample stills need its pictures"; exit 1; }
           python -m news.custom stories/mau-boj.json pictures
           python -m news --story stories/mau-boj.json --pictures pictures --stills dist/stills
+          python tools/post_render_gate.py --pre-render --story stories/mau-boj.json --pictures pictures --stills dist/stills
           # 3 seconds of real video in both frames (no voice engine: silence), so a fault in the encoder shows here
           python tools/encode_test.py stories/mau-boj.json pictures "$RUNNER_TEMP/encode-test"
           # every move and cut of the catalogue (news/edits.py), 1 second each; the two sheets go to the Artifacts
@@ -568,37 +569,24 @@ jobs:
           else
             python -m news
           fi
-      - name: Verify video and audio
+      - name: Verify video and audio (Post-Render Quality Gate)
         if: steps.render.outputs.ready == 'true'
         env:
           MODE: ${{ matrix.mode }}
+          STORY: ${{ matrix.story }}
         run: |
-          ffprobe -v error -show_entries stream=codec_name,codec_type,width,height,r_frame_rate:format=duration -of json dist/video.mp4 > /tmp/japan-news-probe.json
-          python - <<'PY'
-          import json, os
-          from pathlib import Path
-          probe = json.loads(Path('/tmp/japan-news-probe.json').read_text())
-          video = next(stream for stream in probe['streams'] if stream['codec_type'] == 'video')
-          audio = next(stream for stream in probe['streams'] if stream['codec_type'] == 'audio')
-          assert (video['width'], video['height'], video['r_frame_rate'], video['codec_name']) == (1080, 1920, '30/1', 'h264')
-          assert audio['codec_name'] == 'aac'
-          limit = 600 if os.environ['MODE'] == 'story' else 91
-          assert 10 < float(probe['format']['duration']) <= limit
-          print(probe)
-          size = Path('dist/video.mp4').stat().st_size / 1e6
-          print(f'video.mp4: {size:.1f} MB')
-          if size > 98:
-              why = f'video nặng {size:.0f} MB, quá giới hạn 100 MB của GitHub nên không đăng lên được'
-              with open(os.environ['GITHUB_ENV'], 'a', encoding='utf-8') as env:
-                  env.write(f'WHY={why}\n')
-              raise SystemExit(f'::error::{why} (video.mp4 is too large to publish)')
-          PY
+          python tools/credits.py dist/sources.json dist/credits.txt
+          if [[ "$MODE" == "story" ]]; then
+            python tools/post_render_gate.py --dist dist --story "stories/$STORY.json" --pictures pictures --mode "$MODE"
+          else
+            python tools/post_render_gate.py --dist dist --mode "$MODE"
+          fi
       - name: Publish the story video
         if: steps.render.outputs.ready == 'true' && matrix.mode == 'story'
         env:
           STORY: ${{ matrix.story }}
         run: |
-          python tools/credits.py dist/sources.json dist/credits.txt
+          [[ -f dist/credits.txt ]] || python tools/credits.py dist/sources.json dist/credits.txt
           URL="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           if git fetch -q --depth 1 "$URL" "+refs/heads/main:refs/remotes/origin/main" \
               && git cat-file -e "origin/main:captions/$STORY.txt" 2>/dev/null; then
@@ -623,7 +611,7 @@ jobs:
           - Ảnh các cảnh: $B/stills/sheet.jpg
           - Cách edit từng cảnh: $B/stills/edits.md$([[ -f dist/caption.txt ]] && printf '\n- Caption để đăng: %s/caption.txt' "$B")" || true
       - name: Upload the video and sources
-        if: steps.render.outputs.ready == 'true'
+        if: always() && steps.render.outputs.ready == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: japan-news-video-${{ github.run_number }}-${{ strategy.job-index }}
