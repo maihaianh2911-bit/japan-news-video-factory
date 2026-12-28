@@ -1665,5 +1665,22 @@
    "label": "視力",
    "description": "clarity of vision"
   }
+ },
+ {
+  "k": 20,
+  "query": "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/specimen_s18_koushin.png",
+  "results": [
+   {
+    "title": "specimen_s18_koushin.png",
+    "page": "",
+    "width": 1080,
+    "height": 1350,
+    "license": "",
+    "license_url": "",
+    "artist": "道路交通法施行規則に基づく免許更新基準比較図（見本）",
+    "description": "composed from other pictures: stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/specimen_s18_koushin.png",
+    "file": "20-1.jpg"
+   }
+  ]
  }
 ]
