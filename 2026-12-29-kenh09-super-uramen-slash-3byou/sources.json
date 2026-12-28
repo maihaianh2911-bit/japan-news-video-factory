@@ -1,0 +1,364 @@
+{
+  "demo": false,
+  "duration_seconds": 72.08,
+  "release": {
+    "url": "",
+    "published": "2026-12-29",
+    "publisher": "消費者庁 食品表示基準（原材料名の重量順表示・添加物スラッシュ区分・公正競争規約）",
+    "title": "本物だと思って買っているのに裏面を見るとほぼ油や糖液…「／」で見抜くスーパーの要注意食品3選"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_02.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_01.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "card_04.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "card_05.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg",
+      "title": "Runny hunny.jpg",
+      "creator": "Scott Bauer, USDA ARS",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "card_07.png",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "card_09.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Girolle_7910.jpg",
+      "title": "Girolle 7910.jpg",
+      "creator": "Mike Lehmann, Mike Switzerland 09:38, 12 November 2006 (UTC)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "card_11.png",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "card_12.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_14.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_15.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "card_16.png",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_19.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "card_17.png",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "card_20.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Umeboshi_20101209_c.jpg",
+      "title": "Umeboshi 20101209 c.jpg",
+      "creator": "Batholith (talk)",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "card_23.png",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_22.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "重量順とスラッシュの法則",
+      "headline": "重量順とスラッシュの法則",
+      "lines": [
+        "本物だと思って買っているのに、裏面を見るとほぼ油や糖液の偽物食品が3つあります。",
+        "目印は、原材料の順番と「／」。",
+        "食品表示法では重い順に材料が並び、スラッシュの後ろはすべて添加物になります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ほんものだとおもってかっているのに、うらめんをみるとほぼあぶらやとうえきのにせものしょくひんがみっつあります。",
+        "めじるしは、げんざいりょうのじゅんばんとすらっしゅ。",
+        "しょくひんひょうじほうではおもいじゅんにざいりょうがならび、すらっしゅのうしろはすべててんかぶつになります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "第3位 加糖はちみつ",
+      "headline": "第3位 加糖はちみつ",
+      "lines": [
+        "第3位は、毎朝なめる手頃なはちみつ。",
+        "純粋はちみつなら材料は「はちみつ」1種類だけで、スラッシュもゼロです。",
+        "ただ「加糖はちみつ」の容器には、水あめや果糖ぶどう糖液糖が最大4割も混ざっています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "だいさんいは、まいあさなめるてごろなはちみつ。",
+        "じゅんすいはちみつならざいりょうははちみついっしゅるいだけで、すらっしゅもぜろです。",
+        "ただかとうはちみつのようきには、みずあめやかとうぶどうとうえきとうがさいだいよんわりもまざっています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "第2位 格安のとろけるチーズ",
+      "headline": "第2位 格安のとろけるチーズ",
+      "lines": [
+        "第2位は、格安のとろけるチーズ。",
+        "本物は「ナチュラルチーズ」ですが、安い袋の裏にはチーズとすら書けません。",
+        "名称は「乳等を主要原料とする食品」で、主役は植物油脂とリン酸塩などの乳化剤です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "だいにいは、かくやすのとろけるちーず。",
+        "ほんものはなちゅらるちーずですが、やすいふくろのうらにはちーずとすらかけません。",
+        "めいしょうはにゅうとうをしゅようげんりょうとするしょくひんで、しゅやくはしょくぶつゆしとりんさんえんなどのにゅうかざいです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Girolle_7910.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Girolle_7910.jpg",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "第1位 減塩タイプの梅干し",
+      "headline": "第1位 減塩タイプの梅干し",
+      "lines": [
+        "そして第1位は、減塩タイプの梅干し。",
+        "昔ながらの「梅干」は塩分約20％で、材料は梅と塩としそだけです。",
+        "しかし塩分5％前後の「調味梅干」は、そのままではすぐ傷みます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そしてだいいちいは、げんえんたいぷのうめぼし。",
+        "むかしながらのうめぼしはえんぶんやくにじゅっぱーせんとで、ざいりょうはうめとしおとしそだけです。",
+        "しかしえんぶんごぱーせんとぜんごのちょうみうめぼしは、そのままではすぐいたみます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "調味梅干の裏面と1日半分",
+      "headline": "調味梅干の裏面と1日半分",
+      "lines": [
+        "そこで果糖ぶどう糖液糖に漬けられ、スラッシュの後ろに5種類以上の添加物が入るんです。",
+        "減塩したいなら、無添加の梅干を1日半分にする方が糖分も添加物も防げます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そこでかとうぶどうとうえきとうにつけられ、すらっしゅのうしろにごしゅるいいじょうのてんかぶつがはいるんです。",
+        "げんえんしたいなら、むてんかのうめぼしをいちにちはんぶんにするほうがとうぶんもてんかぶつもふせげます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "裏面の名称チェック",
+      "headline": "裏面の名称チェック",
+      "lines": [
+        "見る場所は、表ではなく裏面の名称。",
+        "今夜冷蔵庫を開けて、この3つの裏に「／」がないか覗いてみてください。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "みるばしょは、おもてではなくうらめんのめいしょう。",
+        "こんやれいぞうこをあけて、このみっつのうらにすらっしゅがないかのぞいてみてください。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Umeboshi_20101209_c.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Umeboshi_20101209_c.jpg",
+        "",
+        ""
+      ]
+    }
+  ]
+}
