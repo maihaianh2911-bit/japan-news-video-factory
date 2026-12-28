@@ -1,171 +1,322 @@
 {
-  "stage": "find",
-  "issue": 408,
-  "date": "2026-12-29",
-  "title": "若い男より圧倒的に沼る…女性が本能で惹かれる「40代・50代男性の色気」TOP5",
-  "masthead": "若い子より圧倒的に沼る\n40代50代男性の色気\nTOP5",
-  "source": "対人行動心理学・非言語コミュニケーション研究（ハロー効果・ツァイガルニク効果）",
-  "style": "kotoba",
-  "speaker": "aivis:まお/おちつき",
-  "keywords": [
-    "第5位",
-    "第4位",
-    "45センチ",
-    "第3位",
-    "5秒",
-    "第2位",
-    "第1位",
-    "ツァイガルニク効果"
-  ],
-  "pace": {
-    "speed": 1.15,
-    "line_pause": 0.20,
-    "scene_pause": 0.34
-  },
-  "voice": 2.4,
-  "fx": {
-    "motion": true,
-    "depth": true,
-    "text": true,
-    "face": true,
-    "enhance": true
-  },
-  "searches": [
-    "music:file:stories/media/music/kotoba-modern-rhodes.mp3",
-    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_01.jpg",
-    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_02.jpg",
-    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_03.jpg",
-    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_04.jpg",
-    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_05.jpg",
-    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_06.jpg",
-    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_07.jpg",
-    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_08.jpg",
-    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_09.jpg",
-    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_10.jpg",
-    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_11.jpg",
-    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_12.jpg",
-    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_13.jpg",
-    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_14.jpg",
-    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_15.jpg",
-    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_16.jpg",
-    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_17.jpg"
-  ],
-  "music": {
-    "pick": "1-1",
-    "volume": 0.24
-  },
-  "scenes": [
-    {
-      "label": "導入",
-      "lines": [
-        {
-          "text": "女性が本能で沼る大人の色気は、顔でも年収でもありません。",
-          "say": "じょせいがほんのうでぬまるおとなのいろけは、かおでもねんしゅうでもありません。"
-        }
-      ]
-    },
-    {
-      "label": "第5位 武勇伝を語らない余裕",
-      "lines": [
-        {
-          "text": "第5位、過去の武勇伝を語らない余裕。",
-          "say": "だいごい、かこのぶゆうでんをかたらないよゆう。",
-          "yellow": true
-        },
-        {
-          "text": "「俺の若い頃はさ」を封印し、話を7割聞く男に女性は惹かれます。",
-          "say": "「おれのわかいころはさ」をふういんし、はなしをななわりきくおとこにじょせいはひかれます。"
-        }
-      ]
-    },
-    {
-      "label": "第4位 45センチの手入れ感",
-      "lines": [
-        {
-          "text": "第4位、距離45センチの手入れ感。",
-          "say": "だいよんい、きょりよんじゅうごせんちのていれかん。",
-          "yellow": true
-        },
-        {
-          "text": "高級時計より、袖をまくった手首や整った爪先に目は止まります。",
-          "say": "こうきゅうどけいより、そでをまくったてくびやととのったつまさきにめはとまります。"
-        },
-        {
-          "text": "すれ違う瞬間のほのかな香りが、ハロー効果で色気に変わります。",
-          "say": "すれちがうしゅんかんのほのかなかおりが、はろーこうかでいろけにかわります。"
-        }
-      ]
-    },
-    {
-      "label": "第3位 沈黙5秒の落ち着き",
-      "lines": [
-        {
-          "text": "第3位、会話が5秒止まっても動じない落ち着き。",
-          "say": "だいさんい、かいわがごびょうとまってもどうじないおちつき。",
-          "yellow": true
-        },
-        {
-          "text": "若い男は沈黙を怖がり、すぐスマホを見て埋めようとします。",
-          "say": "わかいおとこはちんもくをこわがり、すぐすまほをみてうめようとします。"
-        },
-        {
-          "text": "でも大人の男はスマホを伏せ、1トーン低い声でゆっくり話します。",
-          "say": "でもおとなのおとこはすまほをふせ、わんとーんひくいこえでゆっくりはなします。"
-        },
-        {
-          "text": "実は女性の脳は、急かさない男の前でだけ本能の警戒を解きます。",
-          "say": "じつはじょせいののうは、せかさないおとこのまえでだけほんのうのけいかいをときます。"
-        }
-      ]
-    },
-    {
-      "label": "第2位 店員さんへの一言",
-      "lines": [
-        {
-          "text": "第2位、トラブル時の店員さんへの一言。",
-          "say": "だいにい、とらぶるじのてんいんさんへのひとこと。",
-          "yellow": true
-        },
-        {
-          "text": "注文ミスにも眉ひとつ動かさず「大丈夫、ゆっくりで」と笑える人。",
-          "say": "ちゅうもんみすにもまゆひとつうごかさず、「だいじょうぶ、ゆっくりで」とわらえるひと。"
-        },
-        {
-          "text": "女性はその背中に、5年後の自分への扱いを重ねて見ています。",
-          "say": "じょせいはそのせなかに、ごねんごのじぶんへのあつかいをかさねてみています。"
-        }
-      ]
-    },
-    {
-      "label": "第1位 一番楽しい夜の引き際",
-      "lines": [
-        {
-          "text": "そして第1位、一番楽しい夜の引き際。",
-          "say": "そしてだいいちい、いちばんたのしいよるのひきぎわ。",
-          "strong": true
-        },
-        {
-          "text": "終電まで粘らず、席を立つ前にそっと会計を済ませておきます。",
-          "say": "しゅうでんまでねばらず、せきをたつまえにそっとかいけいをすませておきます。"
-        },
-        {
-          "text": "改札で「今日はここまで、続きはまた今度」と笑って帰すのです。",
-          "say": "かいさつで、「きょうはここまで、つづきはまたこんど」とわらってかえすのです。"
-        }
-      ]
-    },
-    {
-      "label": "余白のある男",
-      "lines": [
-        {
-          "text": "ツァイガルニク効果で、帰りの電車でも彼の声ばかり思い出します。",
-          "say": "つぁいがるにくこうかで、かえりのでんしゃでもかれのこえばかりおもいだします。"
-        },
-        {
-          "text": "ガツガツ追わない余白のある男だけが、最後に一番深く追われます。",
-          "say": "がつがつおわないよはくのあるおとこだけが、さいごにいちばんふかくおわれます。"
-        }
-      ]
-    }
-  ]
+    "stage":  "render",
+    "issue":  408,
+    "date":  "2026-12-29",
+    "title":  "若い男より圧倒的に沼る…女性が本能で惹かれる「40代・50代男性の色気」TOP5",
+    "masthead":  "若い子より圧倒的に沼る\n40代50代男性の色気\nTOP5",
+    "source":  "対人行動心理学・非言語コミュニケーション研究（ハロー効果・ツァイガルニク効果）",
+    "style":  "kotoba",
+    "speaker":  "aivis:まお/おちつき",
+    "keywords":  [
+                     "第5位",
+                     "第4位",
+                     "45センチ",
+                     "第3位",
+                     "5秒",
+                     "第2位",
+                     "第1位",
+                     "ツァイガルニク効果"
+                 ],
+    "pace":  {
+                 "speed":  1.15,
+                 "line_pause":  0.20,
+                 "scene_pause":  0.34
+             },
+    "voice":  2.4,
+    "fx":  {
+               "motion":  true,
+               "depth":  true,
+               "text":  true,
+               "face":  true,
+               "enhance":  true
+           },
+    "searches":  [
+                     "music:file:stories/media/music/kotoba-modern-rhodes.mp3",
+                     "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_01.jpg",
+                     "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_02.jpg",
+                     "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_03.jpg",
+                     "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_04.jpg",
+                     "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_05.jpg",
+                     "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_06.jpg",
+                     "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_07.jpg",
+                     "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_08.jpg",
+                     "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_09.jpg",
+                     "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_10.jpg",
+                     "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_11.jpg",
+                     "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_12.jpg",
+                     "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_13.jpg",
+                     "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_14.jpg",
+                     "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_15.jpg",
+                     "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_16.jpg",
+                     "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_17.jpg"
+                 ],
+    "music":  {
+                  "pick":  "1-1",
+                  "volume":  0.24
+              },
+    "scenes":  [
+                   {
+                       "label":  "導入",
+                       "lines":  [
+                                     {
+                                         "text":  "女性が本能で沼る大人の色気は、顔でも年収でもありません。",
+                                         "say":  "じょせいがほんのうでぬまるおとなのいろけは、かおでもねんしゅうでもありません。"
+                                     }
+                                 ],
+                       "photo":  [
+                                     {
+                                         "pick":  "2-1",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.28
+                                                   ]
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "第5位 武勇伝を語らない余裕",
+                       "lines":  [
+                                     {
+                                         "text":  "第5位、過去の武勇伝を語らない余裕。",
+                                         "say":  "だいごい、かこのぶゆうでんをかたらないよゆう。",
+                                         "yellow":  true
+                                     },
+                                     {
+                                         "text":  "「俺の若い頃はさ」を封印し、話を7割聞く男に女性は惹かれます。",
+                                         "say":  "「おれのわかいころはさ」をふういんし、はなしをななわりきくおとこにじょせいはひかれます。"
+                                     }
+                                 ],
+                       "photo":  [
+                                     {
+                                         "pick":  "4-1",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.28
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "5-1",
+                                         "move":  "pull-back",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.28
+                                                   ]
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "第4位 45センチの手入れ感",
+                       "lines":  [
+                                     {
+                                         "text":  "第4位、距離45センチの手入れ感。",
+                                         "say":  "だいよんい、きょりよんじゅうごせんちのていれかん。",
+                                         "yellow":  true
+                                     },
+                                     {
+                                         "text":  "高級時計より、袖をまくった手首や整った爪先に目は止まります。",
+                                         "say":  "こうきゅうどけいより、そでをまくったてくびやととのったつまさきにめはとまります。"
+                                     },
+                                     {
+                                         "text":  "すれ違う瞬間のほのかな香りが、ハロー効果で色気に変わります。",
+                                         "say":  "すれちがうしゅんかんのほのかなかおりが、はろーこうかでいろけにかわります。"
+                                     }
+                                 ],
+                       "photo":  [
+                                     {
+                                         "pick":  "3-1",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.28
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "7-1",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.25
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "8-1",
+                                         "move":  "pan-right",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.28
+                                                   ]
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "第3位 沈黙5秒の落ち着き",
+                       "lines":  [
+                                     {
+                                         "text":  "第3位、会話が5秒止まっても動じない落ち着き。",
+                                         "say":  "だいさんい、かいわがごびょうとまってもどうじないおちつき。",
+                                         "yellow":  true
+                                     },
+                                     {
+                                         "text":  "若い男は沈黙を怖がり、すぐスマホを見て埋めようとします。",
+                                         "say":  "わかいおとこはちんもくをこわがり、すぐすまほをみてうめようとします。"
+                                     },
+                                     {
+                                         "text":  "でも大人の男はスマホを伏せ、1トーン低い声でゆっくり話します。",
+                                         "say":  "でもおとなのおとこはすまほをふせ、わんとーんひくいこえでゆっくりはなします。"
+                                     },
+                                     {
+                                         "text":  "実は女性の脳は、急かさない男の前でだけ本能の警戒を解きます。",
+                                         "say":  "じつはじょせいののうは、せかさないおとこのまえでだけほんのうのけいかいをときます。"
+                                     }
+                                 ],
+                       "photo":  [
+                                     {
+                                         "pick":  "9-1",
+                                         "move":  "pull-back",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.28
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "10-1",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.28
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "11-1",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.25
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "18-1",
+                                         "move":  "pull-back",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.3
+                                                   ]
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "第2位 店員さんへの一言",
+                       "lines":  [
+                                     {
+                                         "text":  "第2位、トラブル時の店員さんへの一言。",
+                                         "say":  "だいにい、とらぶるじのてんいんさんへのひとこと。",
+                                         "yellow":  true
+                                     },
+                                     {
+                                         "text":  "注文ミスにも眉ひとつ動かさず「大丈夫、ゆっくりで」と笑える人。",
+                                         "say":  "ちゅうもんみすにもまゆひとつうごかさず、「だいじょうぶ、ゆっくりで」とわらえるひと。"
+                                     },
+                                     {
+                                         "text":  "女性はその背中に、5年後の自分への扱いを重ねて見ています。",
+                                         "say":  "じょせいはそのせなかに、ごねんごのじぶんへのあつかいをかさねてみています。"
+                                     }
+                                 ],
+                       "photo":  [
+                                     {
+                                         "pick":  "12-1",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.3
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "13-1",
+                                         "move":  "pull-back",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.3
+                                                   ]
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "第1位 一番楽しい夜の引き際",
+                       "lines":  [
+                                     {
+                                         "text":  "そして第1位、一番楽しい夜の引き際。",
+                                         "say":  "そしてだいいちい、いちばんたのしいよるのひきぎわ。",
+                                         "strong":  true
+                                     },
+                                     {
+                                         "text":  "終電まで粘らず、席を立つ前にそっと会計を済ませておきます。",
+                                         "say":  "しゅうでんまでねばらず、せきをたつまえにそっとかいけいをすませておきます。"
+                                     },
+                                     {
+                                         "text":  "改札で「今日はここまで、続きはまた今度」と笑って帰すのです。",
+                                         "say":  "かいさつで、「きょうはここまで、つづきはまたこんど」とわらってかえすのです。"
+                                     }
+                                 ],
+                       "photo":  [
+                                     {
+                                         "pick":  "14-1",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.3
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "15-1",
+                                         "move":  "pull-back",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.32
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "16-1",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.3
+                                                   ]
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "余白のある男",
+                       "lines":  [
+                                     {
+                                         "text":  "ツァイガルニク効果で、帰りの電車でも彼の声ばかり思い出します。",
+                                         "say":  "つぁいがるにくこうかで、かえりのでんしゃでもかれのこえばかりおもいだします。"
+                                     },
+                                     {
+                                         "text":  "ガツガツ追わない余白のある男だけが、最後に一番深く追われます。",
+                                         "say":  "がつがつおわないよはくのあるおとこだけが、さいごにいちばんふかくおわれます。"
+                                     }
+                                 ],
+                       "photo":  [
+                                     {
+                                         "pick":  "17-1",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.3
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "6-1",
+                                         "move":  "pull-back",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.28
+                                                   ]
+                                     }
+                                 ]
+                   }
+               ],
+    "review":  "17/17"
 }

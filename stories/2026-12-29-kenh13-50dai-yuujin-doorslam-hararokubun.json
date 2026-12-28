@@ -1,153 +1,302 @@
 {
-  "stage": "find",
-  "issue": 407,
-  "date": "2026-12-29",
-  "title": "仲が良かった人ほど50代で突然壊れる本当の理由…静かに縁を断つ「ドアスラム」と30年続く腹六分の距離感",
-  "masthead": "仲が良かった人ほど\n50代で突然壊れる本当の理由",
-  "source": "対人社会心理学・境界線（バウンダリー）および中高年友人関係継続研究",
-  "style": "otona",
-  "kicker": "親しき仲ほど「腹六分」の礼儀を守る",
-  "keywords": [
-    "50代",
-    "親しすぎる仲",
-    "境界線",
-    "ドアスラム",
-    "腹六分",
-    "30年"
-  ],
-  "pace": {
-    "speed": 1.13,
-    "line_pause": 0.24,
-    "scene_pause": 0.40
-  },
-  "voice": 2.4,
-  "fx": {
-    "motion": true,
-    "depth": true,
-    "text": true,
-    "enhance": true
-  },
-  "searches": [
-    "music:file:stories/media/music/kotoba-modern-rhodes.mp3",
-    "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_01.jpg",
-    "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_02.jpg",
-    "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_03.jpg",
-    "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_04.jpg",
-    "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_05.jpg",
-    "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_06.jpg",
-    "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_07.jpg",
-    "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_08.jpg",
-    "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_09.jpg",
-    "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_10.jpg",
-    "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_11.jpg",
-    "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_12.jpg",
-    "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_13.jpg",
-    "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_14.jpg",
-    "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_15.jpg",
-    "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_16.jpg",
-    "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_17.jpg"
-  ],
-  "music": {
-    "pick": "1-1",
-    "volume": 0.25
-  },
-  "scenes": [
-    {
-      "label": "親しすぎる仲の脆さ",
-      "lines": [
-        {
-          "text": "50代の人間関係が壊れるのは、嫌い合ったからではない。",
-          "say": "ごじゅうだいの、にんげんかんけいがこわれるのは、きらいあったからではない。"
-        },
-        {
-          "text": "一番脆いのは、遠慮が消えた「親しすぎる仲」である。",
-          "say": "いちばんもろいのは、えんりょがきえた、したしすぎるなかである。"
-        }
-      ]
-    },
-    {
-      "label": "1つ目 境界線を踏む甘え",
-      "lines": [
-        {
-          "text": "1つ目の原因は、親しさを「何を聞いてもいい」と履き違える甘えだ。",
-          "say": "ひとつめのげんいんは、したしさを、なにをきいてもいいと、はきちがえるあまえだ。",
-          "yellow": true
-        },
-        {
-          "text": "お茶の席で老後の貯金や年金を尋ね、頼まれもしない助言を口にする。",
-          "say": "おちゃのせきで、ろうごのちょきんやねんきんをたずね、たのまれもしないじょげんをくちにする。"
-        },
-        {
-          "text": "「仲がいいから言うけど」の一言が、相手の境界線を土足で踏み荒らす。",
-          "say": "なかがいいからいうけどのひとことが、あいてのきょうかいせんを、どそくでふみあらす。"
-        }
-      ]
-    },
-    {
-      "label": "2つ目 暮らしと事情のズレ",
-      "lines": [
-        {
-          "text": "2つ目は、50代から一気に広がる「暮らしと事情のズレ」である。",
-          "say": "ふたつめは、ごじゅうだいからいっきにひろがる、くらしとじじょうのずれである。",
-          "yellow": true
-        },
-        {
-          "text": "親の介護、役職定年、体調の変化など、背負う荷物は一人ひとり違う。",
-          "say": "おやのかいご、やくしょくていねん、たいちょうのへんかなど、せおうにもつはひとりひとりちがう。"
-        },
-        {
-          "text": "昔の感覚で正論をぶつければ、どれほど正しい言葉でも凶器に変わる。",
-          "say": "むかしのかんかくでせいろんをぶつければ、どれほどただしいことばでも、きょうきにかわる。"
-        }
-      ]
-    },
-    {
-      "label": "静かなドアスラム",
-      "lines": [
-        {
-          "text": "怒らなくなったのは、許したからではない。",
-          "say": "おこらなくなったのは、ゆるしたからではない。"
-        },
-        {
-          "text": "誠実な大人ほど笑顔で会計を済ませ、帰りの改札で静かに心を閉ざす。",
-          "say": "せいじつなおとなほど、えがおでかいけいをすませ、かえりのかいさつで、しずかにこころをとざす。"
-        },
-        {
-          "text": "我慢が限界を超えた日に予告なく縁を断つ、心理学の「ドアスラム」だ。",
-          "say": "がまんがげんかいをこえたひに、よこくなくえんをたつ、しんりがくのどあすらむだ。"
-        }
-      ]
-    },
-    {
-      "label": "3つ目 礼儀を省く慢心",
-      "lines": [
-        {
-          "text": "3つ目は、「言わなくても分かる」と感謝や気遣いを省く慢心である。",
-          "say": "みっつめは、いわなくてもわかると、かんしゃやきづかいをはぶくまんしんである。",
-          "yellow": true
-        },
-        {
-          "text": "他人には礼儀正しいのに、20年来の友人には愚痴を2時間も浴びせ続ける。",
-          "say": "たにんにはれいぎただしいのに、にじゅうねんらいのゆうじんには、ぐちをにじかんもあびせつづける。"
-        }
-      ]
-    },
-    {
-      "label": "30年続く腹六分",
-      "lines": [
-        {
-          "text": "ご縁を30年保つ大人は、付き合いを10割ではなく「腹六分」で止める。",
-          "say": "ごえんをさんじゅうねんたもつおとなは、つきあいをじゅうわりではなく、はらろくぶでとめる。"
-        },
-        {
-          "text": "詮索しない、助言を押しつけない、礼を省かない。",
-          "say": "せんさくしない、じょげんをおしつけない、れいをはぶかない。"
-        },
-        {
-          "text": "「何でも言える仲」は脆く、「踏み込まない礼儀がある仲」だけが一生残る。",
-          "say": "なんでもいえるなかはもろく、ふみこまないれいぎがあるなかだけが、いっしょうのこる。"
-        }
-      ]
-    }
-  ]
+    "stage":  "render",
+    "issue":  407,
+    "date":  "2026-12-29",
+    "title":  "仲が良かった人ほど50代で突然壊れる本当の理由…静かに縁を断つ「ドアスラム」と30年続く腹六分の距離感",
+    "masthead":  "仲が良かった人ほど\n50代で突然壊れる本当の理由",
+    "source":  "対人社会心理学・境界線（バウンダリー）および中高年友人関係継続研究",
+    "style":  "otona",
+    "kicker":  "親しき仲ほど「腹六分」の礼儀を守る",
+    "keywords":  [
+                     "50代",
+                     "親しすぎる仲",
+                     "境界線",
+                     "ドアスラム",
+                     "腹六分",
+                     "30年"
+                 ],
+    "pace":  {
+                 "speed":  1.13,
+                 "line_pause":  0.24,
+                 "scene_pause":  0.40
+             },
+    "voice":  2.4,
+    "fx":  {
+               "motion":  true,
+               "depth":  true,
+               "text":  true,
+               "enhance":  true
+           },
+    "searches":  [
+                     "music:file:stories/media/music/kotoba-modern-rhodes.mp3",
+                     "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_01.jpg",
+                     "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_02.jpg",
+                     "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_03.jpg",
+                     "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_04.jpg",
+                     "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_05.jpg",
+                     "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_06.jpg",
+                     "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_07.jpg",
+                     "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_08.jpg",
+                     "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_09.jpg",
+                     "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_10.jpg",
+                     "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_11.jpg",
+                     "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_12.jpg",
+                     "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_13.jpg",
+                     "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_14.jpg",
+                     "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_15.jpg",
+                     "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_16.jpg",
+                     "file:stories/media/2026-12-29-kenh13-50dai-yuujin-doorslam-hararokubun/shot_17.jpg"
+                 ],
+    "music":  {
+                  "pick":  "1-1",
+                  "volume":  0.25
+              },
+    "scenes":  [
+                   {
+                       "label":  "親しすぎる仲の脆さ",
+                       "lines":  [
+                                     {
+                                         "text":  "50代の人間関係が壊れるのは、嫌い合ったからではない。",
+                                         "say":  "ごじゅうだいの、にんげんかんけいがこわれるのは、きらいあったからではない。"
+                                     },
+                                     {
+                                         "text":  "一番脆いのは、遠慮が消えた「親しすぎる仲」である。",
+                                         "say":  "いちばんもろいのは、えんりょがきえた、したしすぎるなかである。"
+                                     }
+                                 ],
+                       "photo":  [
+                                     {
+                                         "pick":  "2-1",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.34
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "3-1",
+                                         "move":  "pull-back",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.35
+                                                   ]
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "1つ目 境界線を踏む甘え",
+                       "lines":  [
+                                     {
+                                         "text":  "1つ目の原因は、親しさを「何を聞いてもいい」と履き違える甘えだ。",
+                                         "say":  "ひとつめのげんいんは、したしさを、なにをきいてもいいと、はきちがえるあまえだ。",
+                                         "yellow":  true
+                                     },
+                                     {
+                                         "text":  "お茶の席で老後の貯金や年金を尋ね、頼まれもしない助言を口にする。",
+                                         "say":  "おちゃのせきで、ろうごのちょきんやねんきんをたずね、たのまれもしないじょげんをくちにする。"
+                                     },
+                                     {
+                                         "text":  "「仲がいいから言うけど」の一言が、相手の境界線を土足で踏み荒らす。",
+                                         "say":  "なかがいいからいうけどのひとことが、あいてのきょうかいせんを、どそくでふみあらす。"
+                                     }
+                                 ],
+                       "photo":  [
+                                     {
+                                         "pick":  "4-1",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.3
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "5-1",
+                                         "move":  "pan-right",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.35
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "6-1",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.3
+                                                   ]
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "2つ目 暮らしと事情のズレ",
+                       "lines":  [
+                                     {
+                                         "text":  "2つ目は、50代から一気に広がる「暮らしと事情のズレ」である。",
+                                         "say":  "ふたつめは、ごじゅうだいからいっきにひろがる、くらしとじじょうのずれである。",
+                                         "yellow":  true
+                                     },
+                                     {
+                                         "text":  "親の介護、役職定年、体調の変化など、背負う荷物は一人ひとり違う。",
+                                         "say":  "おやのかいご、やくしょくていねん、たいちょうのへんかなど、せおうにもつはひとりひとりちがう。"
+                                     },
+                                     {
+                                         "text":  "昔の感覚で正論をぶつければ、どれほど正しい言葉でも凶器に変わる。",
+                                         "say":  "むかしのかんかくでせいろんをぶつければ、どれほどただしいことばでも、きょうきにかわる。"
+                                     }
+                                 ],
+                       "photo":  [
+                                     {
+                                         "pick":  "8-1",
+                                         "move":  "pull-back",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.38
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "9-1",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.4
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "10-1",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.32
+                                                   ]
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "静かなドアスラム",
+                       "lines":  [
+                                     {
+                                         "text":  "怒らなくなったのは、許したからではない。",
+                                         "say":  "おこらなくなったのは、ゆるしたからではない。"
+                                     },
+                                     {
+                                         "text":  "誠実な大人ほど笑顔で会計を済ませ、帰りの改札で静かに心を閉ざす。",
+                                         "say":  "せいじつなおとなほど、えがおでかいけいをすませ、かえりのかいさつで、しずかにこころをとざす。"
+                                     },
+                                     {
+                                         "text":  "我慢が限界を超えた日に予告なく縁を断つ、心理学の「ドアスラム」だ。",
+                                         "say":  "がまんがげんかいをこえたひに、よこくなくえんをたつ、しんりがくのどあすらむだ。"
+                                     }
+                                 ],
+                       "photo":  [
+                                     {
+                                         "pick":  "7-1",
+                                         "move":  "pull-back",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.35
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "12-1",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.34
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "13-1",
+                                         "move":  "pull-back",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.4
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "11-1",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.36
+                                                   ]
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "3つ目 礼儀を省く慢心",
+                       "lines":  [
+                                     {
+                                         "text":  "3つ目は、「言わなくても分かる」と感謝や気遣いを省く慢心である。",
+                                         "say":  "みっつめは、いわなくてもわかると、かんしゃやきづかいをはぶくまんしんである。",
+                                         "yellow":  true
+                                     },
+                                     {
+                                         "text":  "他人には礼儀正しいのに、20年来の友人には愚痴を2時間も浴びせ続ける。",
+                                         "say":  "たにんにはれいぎただしいのに、にじゅうねんらいのゆうじんには、ぐちをにじかんもあびせつづける。"
+                                     }
+                                 ],
+                       "photo":  [
+                                     {
+                                         "pick":  "14-1",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.34
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "17-1",
+                                         "move":  "pull-back",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.36
+                                                   ]
+                                     }
+                                 ]
+                   },
+                   {
+                       "label":  "30年続く腹六分",
+                       "lines":  [
+                                     {
+                                         "text":  "ご縁を30年保つ大人は、付き合いを10割ではなく「腹六分」で止める。",
+                                         "say":  "ごえんをさんじゅうねんたもつおとなは、つきあいをじゅうわりではなく、はらろくぶでとめる。"
+                                     },
+                                     {
+                                         "text":  "詮索しない、助言を押しつけない、礼を省かない。",
+                                         "say":  "せんさくしない、じょげんをおしつけない、れいをはぶかない。"
+                                     },
+                                     {
+                                         "text":  "「何でも言える仲」は脆く、「踏み込まない礼儀がある仲」だけが一生残る。",
+                                         "say":  "なんでもいえるなかはもろく、ふみこまないれいぎがあるなかだけが、いっしょうのこる。"
+                                     }
+                                 ],
+                       "photo":  [
+                                     {
+                                         "pick":  "15-1",
+                                         "move":  "pull-back",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.34
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "16-1",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.34
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "18-1",
+                                         "move":  "pull-back",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.34
+                                                   ]
+                                     }
+                                 ]
+                   }
+               ],
+    "review":  "17/17"
 }
