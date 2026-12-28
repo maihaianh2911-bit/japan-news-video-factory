@@ -869,12 +869,14 @@ JINJA_ETIQUETTE_SEALS = {"神社の作法", "冠婚葬祭の作法"}
 TABI_SEALS = {"旅と乗り物の裏知識", "世界の衝撃雑学", "ホテルと空港の謎", "鉄道と新幹線の謎"}
 TABI_SLOW_PREAMBLES = ("旅行に行くときに", "海外旅行が好きな皆さん", "飛行機に乗るときに皆さんは", "日本の美しい絶景を", "死ぬまでに行きたい日本の絶景")
 TABI_PREACHY_ENDINGS = ("ぜひ訪れてみてください", "素敵な旅を楽しんで", "いかがでしたか", "いかがでしょうか")
-TABI_OKANE_OVERLAP = ("運転免許証", "ガソリンスタンド", "サイドブレーキ", "車検の見積もり", "軽自動車の燃費")
+TABI_OKANE_OVERLAP = ("運転免許証", "ガソリンスタンド", "サイドブレーキ", "車検の見積もり", "軽自動車の燃費", "シフトロック", "覆面パトカー")
 TABI_CHIRI_OVERLAP = ("都道府県境", "県境クイズ", "飛び地クイズ", "47都道府県")
-TABI_HOOK_SHOCK_RE = re.compile(r"\d|なぜ|実は|消える|爆発|秘密|禁止|許されない|存在|ゼロ|謎|裏側|NG|絶対")
+TABI_HOOK_SHOCK_RE = re.compile(r"\d|なぜ|実は|消える|爆発|秘密|禁止|許されない|存在|ゼロ|謎|裏側|NG|絶対|罰金|逮捕")
 TABI_METRIC_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:万|億)?\s*(?:キロ|km|メートル|m|ミリ|mm|センチ|cm|トン|人|秒|分|時間|年|円|ドル|倍|%|％|度|℃|気圧|階)")
 TABI_TWIST_MARKERS = ("実は", "さらに", "しかも", "きっかけは", "かつて", "もし", "ただし", "なんと", "驚")
-TABI_CTA_MARKERS = ("次に", "探して", "見てみて", "チェック", "確認", "あなた", "？", "?", "教えて")
+TABI_CTA_MARKERS = ("次に", "次の", "探して", "見てみて", "チェック", "確認", "確かめ", "窓", "足元", "スーツケース", "カバン", "空港", "あなた", "？", "?", "教えて")
+TABI_V4_1_FROM = "2026-12-30"
+TABI_OBSERVABLE_MARKERS = ("次に", "次の", "窓", "足元", "床", "スーツケース", "カバン", "空港", "ホーム", "座席", "探して", "見て", "確かめ", "確認", "チェック")
 JINTAI_SEALS = {"人体の衝撃科学", "脳と睡眠の謎", "体の不思議チェック", "体内ミクロ科学", "睡眠と男女の科学"}
 JINTAI_V4_2_FROM = "2026-12-30"
 JINTAI_SLOW_PREAMBLES = ("人間の体には", "私たちの体には", "健康のために大切な", "皆さんは毎日", "普段何気なく")
@@ -2910,6 +2912,29 @@ def tabi_problems(data, extra_caption=""):
         mid_tb = " ".join(tb_spoken[4:-2])
         if not any(tm in mid_tb for tm in (*TABI_TWIST_MARKERS, "しかし", "だが", "ところが", "一方で", "逆に", "理由")):
             problems.append('"tabi" v3.0 (@koku_zatugaku / @MKITJP viral law) requires a midpoint second-layer twist or mechanism deepen')
+        v4_1_tabi = isinstance(data.get("date"), str) and data["date"] >= TABI_V4_1_FROM and not data.get("trial")
+        if v4_1_tabi:
+            mh_tb = (data.get("masthead") or "").strip()
+            mh_rows_tb = [r.strip() for r in mh_tb.splitlines() if r.strip()]
+            if len(mh_rows_tb) != 2 or len(mh_rows_tb[0]) > 16 or len(mh_rows_tb[1]) > 16:
+                problems.append(
+                    f'"tabi" v4.1 requires explicit 2-row "masthead" (each row <= 16 chars) so 0.0s banner stays inside x < 892 (got {mh_tb!r})'
+                )
+            if len(first_lines) != 1 or len(l0_text) > 42:
+                problems.append(
+                    f'scene 1: "tabi" v4.1 requires a single crisp [QUOTE] hook line <= 42 chars so the opening banner fades cleanly at ~4.0s '
+                    f'(got {len(first_lines)} line(s), {len(l0_text)} chars)'
+                )
+            if tot_tbc > 535 or tot_tbm > 675:
+                problems.append(
+                    f'"tabi" v4.1 mora-expansion ceiling allows <= 535 chars and <= 675 moras at 1.15x (got {tot_tbc} chars, {tot_tbm} moras)'
+                )
+            tail_tb = " ".join(tb_spoken[-2:])
+            if not any(om in tail_tb for om in TABI_OBSERVABLE_MARKERS):
+                problems.append(
+                    '"tabi" v4.1 must close in the final 2 lines on a concrete passenger-observable detail or pre-boarding check '
+                    '(次に / 窓 / 足元 / スーツケース / 空港 / 探して / 確認 / チェック)'
+                )
 
     # 5. Render-stage 0.0s moving 4K B-roll + >=15 rapid cuts + >=45% moving video share
     if data.get("stage") == "render":
@@ -2929,6 +2954,19 @@ def tabi_problems(data, extra_caption=""):
         vid_count = sum(1 for p in all_picks if is_vid_pick(p))
         if all_picks and vid_count / len(all_picks) < 0.45:
             problems.append(f'"tabi" at stage "render" requires >= 45% moving .mp4 B-roll clips, got {vid_count}/{len(all_picks)}')
+        if isinstance(data.get("date"), str) and data["date"] >= TABI_V4_1_FROM and not data.get("trial"):
+            for sc_i, sc in enumerate(scenes, 1):
+                t_cfg = sc.get("tabi")
+                if isinstance(t_cfg, dict) and (t_cfg.get("circle") or t_cfg.get("arrow")):
+                    sc_pks = picks_of(sc)
+                    p_idx = int(t_cfg.get("pic", 0) or 0)
+                    if 0 <= p_idx < len(sc_pks) and isinstance(sc_pks[p_idx], dict):
+                        p_obj = sc_pks[p_idx]
+                        if not is_vid_pick(p_obj) and p_obj.get("depth") is not False:
+                            problems.append(
+                                f'scene {sc_i}, picture {p_idx + 1}: "tabi" v4.1 static pick with tabi.circle/arrow callout '
+                                f'must set "depth": false to prevent 2-layer parallax drift'
+                            )
     return problems
 
 

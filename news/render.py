@@ -2074,14 +2074,20 @@ def _tabi_callout_layer(circ, arr, tag_txt: str = ""):
     resized = overlay.resize((W, H), Image.Resampling.LANCZOS)
     if tag_txt:
         tdraw = ImageDraw.Draw(resized)
-        f_tag = tabi_font(26)
-        tw = min(640, round(f_tag.getlength(tag_txt)) + 44)
-        hx, hy = 40, 416
+        sz_t = 26
+        f_tag = tabi_font(sz_t)
+        while sz_t > 20 and f_tag.getlength(tag_txt) > 620:
+            sz_t -= 2
+            f_tag = tabi_font(sz_t)
+        tw = min(684, round(f_tag.getlength(tag_txt)) + 58)
+        hx = W // 2 - tw // 2
+        hy = 372
+        if circ and abs(circ[1] * H - (hy + 24)) < (circ[3] * H + 46):
+            hy = min(1110, round((circ[1] + circ[3]) * H + 22))
         tdraw.rounded_rectangle((hx, hy, hx + tw, hy + 48), radius=13,
-                                fill=(7, 16, 30, 212), outline=(125, 211, 252, 190), width=2)
-        tdraw.ellipse((hx + 14, hy + 17, hx + 28, hy + 31), fill=(255, 209, 102, 245))
-        t_fit, _ = fit(tag_txt, tw - 46, 26, 1, smallest=20)
-        tdraw.text((hx + 36, hy + 24), t_fit, font=f_tag, fill="#f0f9ff", anchor="lm")
+                                fill=(7, 16, 30, 226), outline=(125, 211, 252, 205), width=2)
+        tdraw.ellipse((hx + 16, hy + 17, hx + 30, hy + 31), fill=(255, 209, 102, 248))
+        tdraw.text((hx + 40, hy + 24), tag_txt, font=f_tag, fill="#f0f9ff", anchor="lm")
     return resized
 
 
@@ -2575,7 +2581,7 @@ def jintai_shade():
 
 @lru_cache(maxsize=1)
 def tabi_shade():
-    """"tabi" v4.0: clean minimalist horizon-navy vignette leaving central aircraft, Shinkansen & megastructures vivid."""
+    """"tabi" v4.1: smooth horizon-navy vignette (zero banding at y=1460..1520) keeping aircraft, Shinkansen & cutaways vivid."""
     col = Image.new("L", (1, H), 0)
     px = col.load()
     for y in range(H):
@@ -2583,15 +2589,14 @@ def tabi_shade():
         if y < 235:
             t = 1.0 - y / 235.0
             a = 58.0 * (t * t)
-        elif 1120 <= y <= 1460:
-            mid_d = abs(y - 1315.0) / 180.0
-            if mid_d < 1.0:
-                s = 1.0 - mid_d
-                a = 94.0 * (s * s * (3.0 - 2.0 * s))
-        elif y > 1520:
-            t = min(1.0, (y - 1520) / 390.0)
-            a = 102.0 * (t * t)
-        px[0, y] = min(118, round(a))
+        elif y >= 1110:
+            if y <= 1360:
+                u = (y - 1110.0) / 250.0
+                a = 102.0 * (u * u * (3.0 - 2.0 * u))
+            else:
+                u = min(1.0, (y - 1360.0) / 560.0)
+                a = 102.0 + 26.0 * (u * u)
+        px[0, y] = min(130, round(a))
     shade = Image.new("RGBA", (W, H), (7, 15, 28, 255))
     shade.putalpha(col.resize((W, H), Image.Resampling.BILINEAR))
     return shade
@@ -6486,11 +6491,13 @@ def draw_jinja_v4_cover(base_frame: Image.Image, release, beats) -> Image.Image:
     return cov
 
 
-_TABI_DANGER_RE = re.compile(r"爆発|墜落|水没|禁止|罰金|危険|絶対|消える|緊急|脱線|崩壊|NG")
+_TABI_DANGER_RE = re.compile(
+    r"爆発|墜落|水没|禁止|罰金|危険|絶対|消える|緊急|脱線|崩壊|NG|逮捕|懲役|没収|拘束|違法|重罪|強制送還|搭乗拒否|破裂|沈下"
+)
 
 
 def draw_tabi_v4_hook_banner(frame: Image.Image, release, beat=None, y_top: int = 198, alpha: float = 1.0) -> Image.Image:
-    """Centered (cx=540, x < 914) 2-Tier Aviation/Transit/World Opening Banner shown ONLY on cover.jpg & Scene 1 (0..~4s)."""
+    """Centered (cx=540, x < 892) 2-Tier Aviation/Transit/World Opening Banner shown ONLY on cover.jpg & Scene 1 (0..~4s)."""
     if alpha <= 0.01:
         return frame
     mh = (getattr(release, "masthead", "") or "").strip()
@@ -6509,19 +6516,20 @@ def draw_tabi_v4_hook_banner(frame: Image.Image, release, beat=None, y_top: int 
 
     sz1 = 38
     f1 = tabi_font(sz1)
-    while sz1 > 28 and f1.getlength(row1) > 650:
+    while sz1 > 28 and f1.getlength(row1) > 624:
         sz1 -= 2
         f1 = tabi_font(sz1)
     w1 = round(f1.getlength(row1)) + 48
     h1 = sz1 + 22
     x1_0 = cx - w1 // 2
     draw.rounded_rectangle((x1_0, y_top, x1_0 + w1, y_top + h1), radius=8, fill=(14, 116, 178, 246))
-    draw.text((cx, y_top + h1 // 2), row1, font=f1, fill="#ffffff", anchor="mm", stroke_width=2, stroke_fill="#04243b")
+    draw.text((cx, y_top + h1 // 2 + 2), row1, font=f1, fill=(4, 28, 48, 185), anchor="mm")
+    draw.text((cx, y_top + h1 // 2), row1, font=f1, fill="#ffffff", anchor="mm")
 
     if row2:
         sz2 = 58
         f2 = tabi_font(sz2)
-        while sz2 > 36 and f2.getlength(row2) > 696:
+        while sz2 > 36 and f2.getlength(row2) > 654:
             sz2 -= 2
             f2 = tabi_font(sz2)
         w2 = round(f2.getlength(row2)) + 46
