@@ -1,5 +1,5 @@
 {
-    "stage":  "find",
+    "stage":  "render",
     "issue":  411,
     "date":  "2026-12-29",
     "title":  "本物だと思って買っているのに裏面を見るとほぼ油や糖液…「／」で見抜くスーパーの要注意食品3選",
@@ -80,7 +80,29 @@
                                          "say":  "しょくひんひょうじほうではおもいじゅんにざいりょうがならび、すらっしゅのうしろはすべててんかぶつになります。"
                                      }
                                  ],
-                       "headline":  "重量順とスラッシュの法則"
+                       "headline":  "重量順とスラッシュの法則",
+                       "photo":  [
+                                     {
+                                         "move":  "push-in",
+                                         "pick":  "3-1"
+                                     },
+                                     {
+                                         "move":  "push-in",
+                                         "pick":  "2-1"
+                                     },
+                                     {
+                                         "pick":  "11-1",
+                                         "move":  "hold",
+                                         "depth":  false,
+                                         "fit":  "contain"
+                                     },
+                                     {
+                                         "pick":  "12-1",
+                                         "move":  "hold",
+                                         "depth":  false,
+                                         "fit":  "contain"
+                                     }
+                                 ]
                    },
                    {
                        "label":  "第3位 加糖はちみつ",
@@ -98,7 +120,29 @@
                                          "say":  "ただかとうはちみつのようきには、みずあめやかとうぶどうとうえきとうがさいだいよんわりもまざっています。"
                                      }
                                  ],
-                       "headline":  "第3位 加糖はちみつ"
+                       "headline":  "第3位 加糖はちみつ",
+                       "photo":  [
+                                     {
+                                         "pick":  "25-1",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.5
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "13-1",
+                                         "move":  "push-in",
+                                         "depth":  false,
+                                         "fit":  "contain"
+                                     },
+                                     {
+                                         "pick":  "14-1",
+                                         "move":  "hold",
+                                         "depth":  false,
+                                         "fit":  "contain"
+                                     }
+                                 ]
                    },
                    {
                        "label":  "第2位 格安のとろけるチーズ",
@@ -116,7 +160,29 @@
                                          "say":  "めいしょうはにゅうとうをしゅようげんりょうとするしょくひんで、しゅやくはしょくぶつゆしとりんさんえんなどのにゅうかざいです。"
                                      }
                                  ],
-                       "headline":  "第2位 格安のとろけるチーズ"
+                       "headline":  "第2位 格安のとろけるチーズ",
+                       "photo":  [
+                                     {
+                                         "pick":  "26-7",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.48
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "15-1",
+                                         "move":  "push-in",
+                                         "depth":  false,
+                                         "fit":  "contain"
+                                     },
+                                     {
+                                         "pick":  "16-1",
+                                         "move":  "hold",
+                                         "depth":  false,
+                                         "fit":  "contain"
+                                     }
+                                 ]
                    },
                    {
                        "label":  "第1位 減塩タイプの梅干し",
@@ -134,7 +200,23 @@
                                          "say":  "しかしえんぶんごぱーせんとぜんごのちょうみうめぼしは、そのままではすぐいたみます。"
                                      }
                                  ],
-                       "headline":  "第1位 減塩タイプの梅干し"
+                       "headline":  "第1位 減塩タイプの梅干し",
+                       "photo":  [
+                                     {
+                                         "move":  "push-in",
+                                         "pick":  "5-1"
+                                     },
+                                     {
+                                         "move":  "push-in",
+                                         "pick":  "6-1"
+                                     },
+                                     {
+                                         "pick":  "17-1",
+                                         "move":  "push-in",
+                                         "depth":  false,
+                                         "fit":  "contain"
+                                     }
+                                 ]
                    },
                    {
                        "label":  "調味梅干の裏面と1日半分",
@@ -148,7 +230,25 @@
                                          "say":  "げんえんしたいなら、むてんかのうめぼしをいちにちはんぶんにするほうがとうぶんもてんかぶつもふせげます。"
                                      }
                                  ],
-                       "headline":  "調味梅干の裏面と1日半分"
+                       "headline":  "調味梅干の裏面と1日半分",
+                       "photo":  [
+                                     {
+                                         "move":  "push-in",
+                                         "pick":  "7-1"
+                                     },
+                                     {
+                                         "pick":  "18-1",
+                                         "move":  "push-in",
+                                         "depth":  false,
+                                         "fit":  "contain"
+                                     },
+                                     {
+                                         "pick":  "19-1",
+                                         "move":  "hold",
+                                         "depth":  false,
+                                         "fit":  "contain"
+                                     }
+                                 ]
                    },
                    {
                        "label":  "裏面の名称チェック",
@@ -162,7 +262,28 @@
                                          "say":  "こんやれいぞうこをあけて、このみっつのうらにすらっしゅがないかのぞいてみてください。"
                                      }
                                  ],
-                       "headline":  "裏面の名称チェック"
+                       "headline":  "裏面の名称チェック",
+                       "photo":  [
+                                     {
+                                         "pick":  "27-2",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.5
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "20-1",
+                                         "move":  "push-in",
+                                         "depth":  false,
+                                         "fit":  "contain"
+                                     },
+                                     {
+                                         "move":  "pull-back",
+                                         "pick":  "9-1"
+                                     }
+                                 ]
                    }
-               ]
+               ],
+    "review":  "19/19"
 }
