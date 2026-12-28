@@ -286,6 +286,8 @@ def _render_photo_at(photo, parallax_cache: dict, u: float, moment: float, fallb
         return bg
 
     p = ease(u)
+    if mv == "punch" and variant == "otona":
+        mv = "push"
     zoom = 1.05
     pan_x = pan_y = push_v = 0.0
     if mv == "push":
@@ -466,7 +468,16 @@ def _cached_glass_pill_rows(clean: str, variant: str, fill_hex: str, keywords: t
             for m in OTONA_GOLD_RE.finditer(row_text):
                 for i_c in range(m.start(), m.end()):
                     cols[i_c] = "#f4c87a"
-            for rp in tuple(k for k in kw if k) + OTONA_RED_PHRASES:
+            otona_gold_keep = {"腹六分", "腹七分", "腹八分", "品性", "知性", "礼儀", "孤独", "自由", "平穏", "余裕"}
+            for gk in otona_gold_keep:
+                for m in re.finditer(re.escape(gk), row_text):
+                    for i_c in range(m.start(), m.end()):
+                        cols[i_c] = "#f4c87a"
+            otona_red_kw = tuple(
+                k for k in kw
+                if k and k not in otona_gold_keep and not OTONA_GOLD_RE.fullmatch(k)
+            )
+            for rp in otona_red_kw + OTONA_RED_PHRASES:
                 for m in re.finditer(re.escape(rp), row_text):
                     for i_c in range(m.start(), m.end()):
                         cols[i_c] = "#ff6b6b"
@@ -515,9 +526,10 @@ def _cached_glass_pill_rows(clean: str, variant: str, fill_hex: str, keywords: t
 
 
 def _draw_glass_pill_caption(frame: Image.Image, text: str, variant: str, fill_hex: str, age: float,
-                             reveal_share: float = 1.0, keywords: tuple[str, ...] = ()) -> None:
+                             reveal_share: float = 1.0, keywords: tuple[str, ...] = (),
+                             has_bottom_pill: bool = True) -> None:
     """Draw centered translucent dark rectangle (`kotoba` at `y_center = 1075` with instant multi-color Gothic type;
-    `otona` at `y_center = 1210`; `showa_cinema` at `y_center = 1320`), clamped strictly inside `x = 150..930`."""
+    `otona` at `y_center = 1228` when bottom pill active else `1288` clearing hands/teacups; `showa_cinema` at `y_center = 1366`), clamped strictly inside `x = 150..930`."""
     clean = (text or "").strip()
     if not clean:
         return
@@ -528,7 +540,8 @@ def _draw_glass_pill_caption(frame: Image.Image, text: str, variant: str, fill_h
     max_pill_w = 764
     pill_w = min(max_pill_w, max(340, max_rw + (44 if variant == "kotoba" else 52)))
     pill_h = len(rows) * line_step + (32 if variant == "kotoba" else 38)
-    y_center = 1075 if variant == "kotoba" else (1228 if variant == "otona" else 1366)
+    otona_yc = 1228 if has_bottom_pill else 1288
+    y_center = 1075 if variant == "kotoba" else (otona_yc if variant == "otona" else 1366)
 
     pop_dur = 0.10 if variant == "kotoba" else 0.14
     pop = ease(min(1.0, max(0.0, age / pop_dur)))
@@ -546,7 +559,7 @@ def _draw_glass_pill_caption(frame: Image.Image, text: str, variant: str, fill_h
     else:
         pill_cx = SHOWA_SAFE_CX
         x0 = max(44, min(SHOWA_SAFE_RIGHT - pill_w, pill_cx - pill_w // 2))
-    max_y_bot = 1356 if variant == "otona" else 1456
+    max_y_bot = (1356 if has_bottom_pill else 1424) if variant == "otona" else 1456
     y0 = max(188, min(max_y_bot - pill_h, y_center - pill_h // 2 + y_shift))
 
     pill_box = Image.new("RGBA", (pill_w, pill_h), (0, 0, 0, 0))
@@ -1051,6 +1064,8 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
                 prev_im = _render_photo_at(p_ph, parallax_cache, 1.0, moment, sh_i - 1, variant)
                 tr_u = clamp((moment - t_a) / 0.20)
                 cut_kind = (beat.cut or "").strip() if ps_idx != s_idx else ""
+                if variant == "otona" and cut_kind in ("zoom", "slide", "flash"):
+                    cut_kind = "fade"
                 if not cut_kind and ps_idx != s_idx and variant == "kotoba" and beat.lines and RANK_RE.search(str(beat.lines[0]).strip()):
                     cut_kind = "zoom"
                 if cut_kind == "zoom":
@@ -1091,15 +1106,19 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
                 hdr_ev = _top_header_layer(variant, "", kicker_top, era_or_ev, title_alpha=1.0)
                 rgba.alpha_composite(hdr_ev, (0, 0))
             last_sc_start = intervals[-1][0] if intervals else duration
-            if kicker_top and len(kicker_top) >= 6 and (moment < sc0_end or moment >= last_sc_start):
+            otona_pill_on = bool(kicker_top and len(kicker_top) >= 6 and (moment < sc0_end or moment >= last_sc_start))
+            if otona_pill_on:
                 b_pill, b_xy = _otona_bottom_pill(kicker_top)
                 rgba.alpha_composite(b_pill, b_xy)
             frame = rgba.convert("RGB")
         elif variant != "kotoba":
+            otona_pill_on = False
             hdr = _top_header_layer(variant, masthead_top, kicker_top, beat.era or "", title_alpha=1.0)
             rgba = frame.convert("RGBA")
             rgba.alpha_composite(hdr, (0, 0))
             frame = rgba.convert("RGB")
+        else:
+            otona_pill_on = False
 
         if captions:
             c_i = 0
@@ -1117,7 +1136,7 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
                 hook_age = moment if raw_masthead else age
                 _draw_center_hook(frame, cap.text, hook_age, poster_title=raw_masthead)
             else:
-                _draw_glass_pill_caption(frame, cap.text, variant, fill_col, age, reveal_share=share, keywords=story_keywords)
+                _draw_glass_pill_caption(frame, cap.text, variant, fill_col, age, reveal_share=share, keywords=story_keywords, has_bottom_pill=otona_pill_on)
         return frame
 
     cover_t = min(0.45, (captions[0].end * 0.5) if captions else 0.45) if variant == "kotoba" else min(1.2, duration * 0.15)
@@ -1172,14 +1191,18 @@ def stills_cinema_v3(beats, release, photos, out: Path) -> None:
                     rgba.alpha_composite(_top_header_layer(variant, masthead_top or kicker_top or "大人の人間心理", kicker_top, era_or_ev, title_alpha=1.0), (0, 0))
                 elif era_or_ev:
                     rgba.alpha_composite(_top_header_layer(variant, "", kicker_top, era_or_ev, title_alpha=1.0), (0, 0))
-                if kicker_top and len(kicker_top) >= 6 and ((s_idx == 0 and p_i == 0) or s_idx == len(beats) - 1):
+                otona_pill_still = bool(kicker_top and len(kicker_top) >= 6 and ((s_idx == 0 and p_i == 0) or s_idx == len(beats) - 1))
+                if otona_pill_still:
                     b_pill, b_xy = _otona_bottom_pill(kicker_top)
                     rgba.alpha_composite(b_pill, b_xy)
                 frame = rgba.convert("RGB")
             elif variant != "kotoba":
+                otona_pill_still = False
                 rgba = frame.convert("RGBA")
                 rgba.alpha_composite(_top_header_layer(variant, masthead_top, kicker_top, beat.era or "", title_alpha=1.0), (0, 0))
                 frame = rgba.convert("RGB")
+            else:
+                otona_pill_still = False
             l_idx = min(len(beat.lines) - 1, p_i) if beat.lines else 0
             txt = R.caption_chunks(beat.lines[l_idx])[0] if beat.lines else ""
             is_y = l_idx < len(by) and bool(by[l_idx])
@@ -1188,7 +1211,7 @@ def stills_cinema_v3(beats, release, photos, out: Path) -> None:
                 _draw_center_hook(frame, txt, 1.0, poster_title=raw_masthead)
             else:
                 col = _kotoba_line_color(txt, is_y, is_s, False) if variant == "kotoba" else ("#ffe066" if (variant == "showa_cinema" and is_y) else "#ffffff")
-                _draw_glass_pill_caption(frame, txt, variant, col, 1.0, keywords=story_keywords)
+                _draw_glass_pill_caption(frame, txt, variant, col, 1.0, keywords=story_keywords, has_bottom_pill=(variant == "otona" and otona_pill_still))
             name = f"scene-{s_idx + 1:02d}" + (f"-{p_i + 1}" if len(sc_photos) > 1 else "")
             frame.save(out / f"{name}.jpg", quality=90)
             tiles.append(frame.resize((405, 720), Image.Resampling.BICUBIC))

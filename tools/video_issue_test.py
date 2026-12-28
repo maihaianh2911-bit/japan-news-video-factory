@@ -3364,6 +3364,78 @@ def main():
         "Channel 12 v4.1 (date >= 2026-12-30) protects Gold rank colors 第5位..第2位, locks 体言止め headers + です・ます body, <=2-line cold cut & K13 firewall",
     ))
 
+    k13_v41_base = {
+        "stage": "script",
+        "issue": 1013,
+        "date": "2026-12-30",
+        "title": "50代で「会社の肩書き」にしがみつく人と、静かに手放す人の10年後の決定的な差",
+        "source": "パーソル総合研究所「役職定年に関する定量調査」・中高年キャリア自律研究",
+        "style": "otona",
+        "masthead": "50代で肩書きに執着する人と\n手放す人の「10年後の差」",
+        "kicker": "名刺が消えた日に残るものがすべて",
+        "keywords": ["50代", "10年後", "孤立", "孤独", "60代"],
+        "pace": {"speed": 1.13, "line_pause": 0.24, "scene_pause": 0.40},
+        "voice": 2.4,
+        "fx": {"motion": True, "depth": True, "text": True, "enhance": True},
+        "searches": [
+            "music:file:stories/media/music/kotoba-modern-rhodes.mp3",
+            "file:stories/media/2026-12-30-kenh13-katagaki/shot_01.jpg",
+        ],
+        "music": {"pick": "1-1", "volume": 0.24},
+        "scenes": [
+            {"label": "肩書きの錯覚", "lines": [
+                {"text": "50代で一番危険なのは収入の減少ではなく、「肩書き＝自分」という錯覚だ。", "say": "ごじゅうだいでいちばんきけんなのはしゅうにゅうのげんしょうではなく、かたがきイコールじぶんというさっかくだ。"},
+                {"text": "役職定年を境に気力を失う人と、軽やかに伸びる人は真っ二つに分かれる。", "say": "やくしょくていねんをさかいにきりょくをうしなうひとと、かろやかにのびるひとはまっぷたつにわかれる。"},
+                {"text": "パーソル総合研究所の調査でも、役職定年後の意欲低下は深刻な課題とされる。", "say": "パーソルそうごうけんきゅうじょのちょうさでも、やくしょくていねんごのいよくていかはしんこくなかだいとされる。"},
+            ]},
+            {"label": "1つ目 年下への言葉の向き", "lines": [
+                {"text": "1つ目の違いは、年下の同僚に対する「言葉の向き」である。", "say": "ひとつめのちがいは、とししたのどうりょうにたいすることばのむきである。", "yellow": True},
+                {"text": "しがみつく人は「俺の若い頃は」と過去の武勇伝で威厳を保とうとする。", "say": "しがみつくひとはおれのわかいころはとかこのぶゆうでんでいげんをたもとうとする。"},
+                {"text": "一方で手放せる人はプライドを脱ぎ、年下から素直に新しい技術を学ぶ。", "say": "いっぽうでてばなせるひとはプライドをぬぎ、とししたからすなおにあたらしいぎじゅつをまなぶ。"},
+            ]},
+            {"label": "2つ目 名刺のいらない居場所", "lines": [
+                {"text": "2つ目の違いは、会社の外にある「名刺のいらない居場所」だ。", "say": "ふたつめのちがいは、かいしゃのそとにあるめいしのいらないいばしょだ。", "yellow": True},
+                {"text": "会社だけの人間関係は、退職した翌日から驚くほど静かに途切れていく。", "say": "かいしゃだけのにんげんかんけいは、たいしょくしたよくじつからおどろくほどしずかにとぎれていく。"},
+                {"text": "損得も肩書きも関係ない小さな繋がりを3つ持つ人は、定年後も孤立しない。", "say": "そんとくもかたがきもかんけいないちいさなつながりをみっつもつひとは、ていねんごもこりつしない。"},
+            ]},
+            {"label": "3つ目 孤立と孤独の差", "lines": [
+                {"text": "3つ目の違いは、「孤立」と「孤独」を決定的に分けていることである。", "say": "みっつめのちがいは、こりつとこどくをけっていてきにわけていることである。", "yellow": True},
+                {"text": "誰にも頼れず取り残される孤立は苦しいが、自立した孤独は最高の贅沢だ。", "say": "だれにもたよれずとりのこされるこりつはくるしいが、じりつしたこどくはさいこうのぜいたくだ。"},
+                {"text": "一人で喫茶店に入り、一人の機嫌を自分で取れる人は他人に依存しない。", "say": "ひとりできっさてんにはいり、ひとりのきげんをじぶんでとれるひとはたにんにいぞんしない。"},
+            ]},
+            {"label": "借り物の制服", "lines": [
+                {"text": "群れて会社の愚痴を言い合う時間より、静かな一人の時間が心を若く保つ。", "say": "むれてかいしゃのぐちをいいあうじかんより、しずかなひとりのじかんがこころをわかくたもつ。"},
+                {"text": "肩書きとは、会社から一時的に借りていた制服のようなものである。", "say": "かたがきとは、かいしゃからいちじてきにかりていたせいふくのようなものである。"},
+            ]},
+            {"label": "二項対立のピーク切り", "lines": [
+                {"text": "過去の肩書きで威張る人は、定年の日にすべての居場所を失う。", "say": "かこのかたがきでいばるひとは、ていねんのひにすべてのいばしょをうしなう。"},
+                {"text": "肩書きを脱いで自分の足で立つ人だけが、60代から一番自由になるのだ。", "say": "かたがきをぬいでじぶんのあしでたつひとだけが、ろくじゅうだいからいちばんじゆうになるのだ。"},
+            ]},
+        ],
+    }
+    k13_body_nobot = k12_blank.copy()
+    kotoba_mod._draw_glass_pill_caption(
+        k13_body_nobot, "2つ目は、50代から一気に広がる", "otona", "#f8f5ef", 1.0,
+        keywords=("50代", "腹六分"), has_bottom_pill=False,
+    )
+    k13_nobot_bbox = _PilChops.difference(k13_body_nobot, k12_blank).convert("L").point(lambda p: 255 if p > 6 else 0).getbbox() or (0, 0, 0, 0)
+    _, _, _, k13_rows_rgba = kotoba_mod._cached_glass_pill_rows("2つ目は、50代と腹六分の距離感", "otona", "#f8f5ef", ("50代", "腹六分"))
+    checks.append((
+        len(k13_rows_rgba) >= 1
+        and k13_nobot_bbox[1] > k13_bbox[1] + 35 and k13_nobot_bbox[2] < 920 and k13_nobot_bbox[3] < 1438
+        and not custom.kotoba_problems(dict(k13_v41_base))
+        and not custom.script_craft_problems(dict(k13_v41_base), name="2026-12-30-kenh13-katagaki")
+        and any("strict 文体統一" in p for p in custom.kotoba_problems({
+            **k13_v41_base,
+            "scenes": [*k13_v41_base["scenes"][:5], {"label": "NG", "lines": [{"text": "60代から自由になれます。", "say": "ろくじゅうだいからじゆうになれます。"}]}],
+        }))
+        and any("binary maxim ピーク切り" in p for p in custom.kotoba_problems({
+            **k13_v41_base,
+            "scenes": [*k13_v41_base["scenes"][:5], {"label": "NG", "lines": [{"text": "あなたの周りにもこういう人はいないか？", "say": "あなたのまわりにもこういうひとはいないか？"}]}],
+        })),
+        "Channel 13 v4.1 (date >= 2026-12-30) protects Literary Gold 50代/腹六分, lowers body subtitles to y=1288 off hands, locks 100% 文体統一 & binary maxim ピーク切り",
+    ))
+
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")

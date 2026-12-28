@@ -3755,6 +3755,9 @@ def kotoba_problems(data, extra_caption=""):
             problems += kotoba_v2_problems(data, extra_caption=extra_caption)
     elif st == "otona":
         fam_overlap = ("嫁姑", "義母", "義実家", "夫の一言", "妻の本音", "離婚届", "家政婦じゃない", "夫が一瞬で冷める", "妻が一瞬で冷める")
+        v4_1_otona = isinstance(data.get("date"), str) and data["date"] >= "2026-12-30" and not data.get("trial")
+        if v4_1_otona:
+            fam_overlap = fam_overlap + ("恋愛心理", "彼氏が", "彼女が", "モテる男", "モテる女", "浮気", "不倫", "プロポーズ")
         blob = (data.get("title") or "") + " " + " ".join(t for _, _, t in all_lines)
         for fw in fam_overlap:
             if fw in blob:
@@ -3833,7 +3836,38 @@ def kotoba_problems(data, extra_caption=""):
                 problems.append('"otona" v3.0 requires structured points (1つ目..3つ目), >= 2 concrete quotes 「…」, or a clear life-fork contrast arc (一方で / 逆に / 10年後)')
             if extra_caption and not any(qm in extra_caption for qm in ("？", "?", "コメント", "教えて", "あなた")):
                 problems.append('caption: "otona" v3.0 caption.txt must end with an interactive reflection question')
+            if v4_1_otona:
+                if tot_otc > 525 or tot_otm > 655:
+                    problems.append(
+                        f'"otona" v4.1 serene 50+ ceiling allows <= 525 chars and <= 655 moras at 1.13x (got {tot_otc} chars, {tot_otm} moras)'
+                    )
+                ot_polite = 0
+                ot_plain = 0
+                for t_ln in ot_spoken:
+                    nq = re.sub(r"[。！？!?」』）)\s]+$", "", re.sub(r"「[^」]*」", "", t_ln))
+                    if nq.endswith(("です", "ます", "ました", "でした", "ません", "ましょう", "ください", "でしょうか")):
+                        ot_polite += 1
+                    elif nq.endswith(("だ", "である", "だった", "のだ", "なのだ", "ない", "いい", "なる", "する", "いく", "くる", "れる", "せる", "える", "う", "く", "す", "つ", "む", "ぶ")):
+                        ot_plain += 1
+                if ot_polite > 0 and ot_plain > 0:
+                    problems.append(
+                        f'"otona" v4.1 strict 文体統一 requires 100% single register across all lines '
+                        f'(found mixed {ot_plain} 常体 line(s) and {ot_polite} です・ます line(s))'
+                    )
+                if ot_spoken and ot_spoken[-1].rstrip().endswith(("？", "?", "いませんか。", "いませんか", "でしょうか。", "でしょうか")):
+                    problems.append(
+                        'final line: "otona" v4.1 must close on a sharp binary maxim ピーク切り synchronized with the Bottom Washi Pill (put questions in caption.txt)'
+                    )
         if data.get("stage") == "render":
+            if v4_1_otona:
+                for si_o, sc_o in enumerate(scenes, 1):
+                    ck_o = str(sc_o.get("cut") or "").strip().lower()
+                    if ck_o in ("zoom", "slide", "flash"):
+                        problems.append(f'scene {si_o}: "otona" v4.1 bans jarring transition cut={ck_o!r} (use serene "fade" or at most 1 "hard" cut)')
+                    for pi_o, p_o in enumerate(picks_of(sc_o), 1):
+                        mv_o = str(p_o.get("move") or "").strip().lower() if isinstance(p_o, dict) else ""
+                        if mv_o in ("punch", "punch-in"):
+                            problems.append(f'scene {si_o}, picture {pi_o}: "otona" v4.1 bans jarring move={mv_o!r} (use serene push-in / pull-back / pan)')
             picks = [p for sc in scenes for p in picks_of(sc)]
             min_ot_cuts = 15 if v3_otona else 12
             if len(picks) < min_ot_cuts:
