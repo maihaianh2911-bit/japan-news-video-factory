@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 77.39,
+  "duration_seconds": 75.04,
   "release": {
     "url": "",
     "published": "2026-12-29",
@@ -25,27 +25,11 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://www.fujibi.or.jp/collection/artwork/04336/",
-      "title": "東海道五拾三次之内 蒲原 夜之雪",
-      "creator": "fujibi.or.jp",
-      "license": "CC0",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
       "page": "https://commons.wikimedia.org/wiki/File:Edo_Fukagawa_3.JPG",
       "title": "Edo Fukagawa 3.JPG",
       "creator": "DryPot",
       "license": "CC BY 2.5",
       "license_url": "https://creativecommons.org/licenses/by/2.5",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_16.jpg",
-      "title": "Fukagawa Edo Museum on the 30th of october 2010 - 16.jpg",
-      "creator": "Lionel Allorge",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -65,11 +49,11 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Charcoal_brazier,hibachi,katori-city,japan.jpg",
-      "title": "Charcoal brazier,hibachi,katori-city,japan.jpg",
-      "creator": "katorisi",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_Edo_Hibachi.JPG",
+      "title": "Japanese Edo Hibachi.JPG",
+      "creator": "DryPot",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -113,27 +97,35 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_54.jpg",
-      "title": "Fukagawa Edo Museum on the 30th of october 2010 - 54.jpg",
-      "creator": "Lionel Allorge",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hiroshige16_kanbara.jpg",
+      "title": "Hiroshige16 kanbara.jpg",
+      "creator": "Utagawa Hiroshige",
+      "license": "Public domain",
+      "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Kaneitsuho.jpg",
-      "title": "Kaneitsuho.jpg",
-      "creator": "Tomomarusan",
+      "page": "https://commons.wikimedia.org/wiki/File:160430_Togakushi_soba_Nagano_Japan02s.jpg",
+      "title": "160430 Togakushi soba Nagano Japan02s.jpg",
+      "creator": "663highland",
       "license": "CC BY 2.5",
       "license_url": "https://creativecommons.org/licenses/by/2.5",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Kodakara-yu.jpg",
-      "title": "Kodakara-yu.jpg",
-      "creator": "Wiiii",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:M4-1857-Kaneitsuho-11NamiAnsei.jpg",
+      "title": "M4-1857-Kaneitsuho-11NamiAnsei.jpg",
+      "creator": "As6022014",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Zakuroguchi.JPG",
+      "title": "Zakuroguchi.JPG",
+      "creator": "平凡社(Heibonsha)、日本国で著作権の保護期間が満了",
+      "license": "Public domain",
+      "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     }
   ],
@@ -146,18 +138,16 @@
   },
   "scenes": [
     {
-      "label": "小氷期と凍る隅田川",
-      "headline": "小氷期と凍る隅田川",
+      "label": "極寒の江戸と火気厳禁",
+      "headline": "極寒の江戸と火気厳禁",
       "lines": [
-        "窓ガラスも暖房もない江戸の冬は、室内でも息が白く凍る過酷な世界だった。",
-        "当時は小氷期の真っただ中で、1773年には隅田川まで凍りついた記録が残る。"
+        "隅田川まで凍る極寒の江戸の裏長屋では、暖を取るため大きな火を焚くことすら重罪だった。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "まどがらすもだんぼうもないえどのふゆは、しつないでもいきがしろくこおるかこくなせかいだった。",
-        "とうじはしょうひょうきのまっただなかで、せんななひゃくななじゅうさんねんにはすみだがわまでこおりついたきろくがのこる。"
+        "すみだがわまでこおるごっかんのえどのうらながやでは、だんをとるためおおきなひをたくことすらじゅうざいだった。"
       ],
       "cut": "",
       "why": "",
@@ -172,24 +162,24 @@
       "voice_roles": [],
       "image_url": "",
       "image_urls": [
-        "",
-        "https://www.fujibi.or.jp/collection/artwork/10184/",
-        "https://www.fujibi.or.jp/collection/artwork/04336/"
+        ""
       ]
     },
     {
-      "label": "障子一枚の4畳半",
-      "headline": "障子一枚の4畳半",
+      "label": "小氷期と障子一枚の4畳半",
+      "headline": "小氷期と障子一枚の4畳半",
       "lines": [
+        "当時は小氷期の真っただ中で、1773年には隅田川が凍結した記録が残る。",
         "庶民が暮らす4畳半の裏長屋は薄い板壁だけで、窓も和紙の障子が一枚あるきりだ。",
-        "日が落ちると乾いた北風が障子を揺らし、畳の隙間から氷のような冷気が吹き上げる。"
+        "日が落ちれば乾いた北風が障子を揺らし、畳の隙間から氷のような冷気が吹き上げる。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
+        "とうじはしょうひょうきのまっただなかで、せんななひゃくななじゅうさんねんにはすみだがわがとうけつしたきろくがのこる。",
         "しょみんがくらすよじょうはんのうらながやはうすいいたかべだけで、まどもわしのしょうじがいちまいあるきりだ。",
-        "ひがおちるとかわいたきたかぜがしょうじをゆらし、たたみのすきまからこおりのようなれいきがふきあげる。"
+        "ひがおちればかわいたきたかぜがしょうじをゆらし、たたみのすきまからこおりのようなれいきがふきあげる。"
       ],
       "cut": "",
       "why": "",
@@ -200,28 +190,28 @@
       "sounds": [],
       "posts": [],
       "voice_roles": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Edo_Fukagawa_3.JPG",
+      "image_url": "https://www.fujibi.or.jp/collection/artwork/10184/",
       "image_urls": [
+        "https://www.fujibi.or.jp/collection/artwork/10184/",
         "https://commons.wikimedia.org/wiki/File:Edo_Fukagawa_3.JPG",
-        "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_16.jpg",
         ""
       ]
     },
     {
-      "label": "火事の掟と2文の炭団",
-      "headline": "火事の掟と2文の炭団",
+      "label": "火事の連座と2文の炭団",
+      "headline": "火事の連座と2文の炭団",
       "lines": [
-        "それでも、大きな火は焚けない。",
-        "長屋で火事を出せば即座に追放され、隣人まで罰せられる厳しい掟があったからだ。",
-        "頼りは火鉢と1個2文、約50円の炭団だけで、指先をかざしても背中は凍えたままだ。"
+        "それでも火事を出せば即追放され、隣人まで罰せられる厳しい掟があった。",
+        "頼りは小さな火鉢と1個2文、約50円の炭団だけである。",
+        "灰に埋めた炭団へ指先をかざしても、背中は氷のように凍えたままだ。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "それでも、おおきなひはたけない。",
-        "ながやでかじをだせばそくざについほうされ、りんじんまでばっせられるきびしいおきてがあったからだ。",
-        "たよりはひばちといっこにもん、やくごじゅうえんのたどんだけで、ゆびさきをかざしてもせなかはこごえたままだ。"
+        "それでもかじをだせばそくついほうされ、りんじんまでばっせられるきびしいおきてがあった。",
+        "たよりはちいさなひばちといっこにもん、やくごじゅうえんのたどんだけである。",
+        "はいにうめたたどんへゆびさきをかざしても、せなかはこおりのようにこごえたままだ。"
       ],
       "cut": "",
       "why": "",
@@ -235,7 +225,7 @@
       "image_url": "https://commons.wikimedia.org/wiki/File:Meireki_fire.JPG",
       "image_urls": [
         "https://commons.wikimedia.org/wiki/File:Meireki_fire.JPG",
-        "https://commons.wikimedia.org/wiki/File:Charcoal_brazier,hibachi,katori-city,japan.jpg",
+        "https://commons.wikimedia.org/wiki/File:Japanese_Edo_Hibachi.JPG",
         ""
       ]
     },
@@ -243,16 +233,14 @@
       "label": "1両の綿布団と紙衾",
       "headline": "1両の綿布団と紙衾",
       "lines": [
-        "布団に入れば温まるわけでもない。",
-        "厚い綿布団は1枚1両、今の約10万円もする贅沢品で、庶民にはとても手が出なかった。",
+        "厚い綿布団は1枚1両、今の約10万円もする高嶺の花で庶民には手が出ない。",
         "そこで庶民が潜り込んだのが、和紙の袋に藁を詰めた「紙衾」という紙の寝具だ。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "ふとんにはいればあたたまるわけでもない。",
-        "あついめんぶとんはいちまいいちりょう、いまのやくじゅうまんえんもするぜいたくひんで、しょみんにはとてもてがでなかった。",
+        "あついめんぶとんはいちまいいちりょう、いまのやくじゅうまんえんもするたかねのはなでしょみんにはてがでない。",
         "そこでしょみんがもぐりこんだのが、わしのふくろにわらをつめた、かみぶすまというかみのしんぐだ。"
       ],
       "cut": "",
@@ -272,18 +260,18 @@
       ]
     },
     {
-      "label": "枕屏風と夜鳴きそば",
-      "headline": "枕屏風と夜鳴きそば",
+      "label": "枕屏風と16文の夜鳴きそば",
+      "headline": "枕屏風と16文の夜鳴きそば",
       "lines": [
-        "枕元に小さな屏風を立てて冷気を防ぎ、ガサガサと鳴る紙衾に丸まって夜をしのぐ。",
-        "凍える深夜の路地に風鈴が鳴り、1杯16文、約400円の夜鳴きそばの湯気が闇に昇る。"
+        "枕元に小さな屏風を立て、ガサガサと鳴る紙衾に丸まって氷点下の夜を耐え抜く。",
+        "深夜の路地に風鈴が鳴り、1杯16文、約400円の夜鳴きそばの湯気が闇に昇った。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "まくらもとにちいさなびょうぶをたててれいきをふせぎ、がさがさとなるかみぶすまにまるまってよるをしのぐ。",
-        "こごえるしんやのろじにふうりんがなり、いっぱいじゅうろくもん、やくよんひゃくえんのよなきそばのゆげがやみにのぼる。"
+        "まくらもとにちいさなびょうぶをたて、がさがさとなるかみぶすまにまるまってひょうてんかのよるをたえぬく。",
+        "しんやのろじにふうりんがなり、いっぱいじゅうろくもん、やくよんひゃくえんのよなきそばのゆげがやみにのぼった。"
       ],
       "cut": "",
       "why": "",
@@ -297,24 +285,25 @@
       "image_url": "",
       "image_urls": [
         "",
-        "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_54.jpg"
+        "https://commons.wikimedia.org/wiki/File:Hiroshige16_kanbara.jpg",
+        "https://commons.wikimedia.org/wiki/File:160430_Togakushi_soba_Nagano_Japan02s.jpg"
       ]
     },
     {
-      "label": "8文の朝湯と江戸の温もり",
-      "headline": "8文の朝湯と江戸の温もり",
+      "label": "8文の朝湯と庶民の知恵",
+      "headline": "8文の朝湯と庶民の知恵",
       "lines": [
-        "夜が明ければ8文、約200円を握りしめ、白く湯気がこもる銭湯の一番風呂へ飛び込む。",
+        "夜が明ければ8文、約200円を握り、湯気を逃がさぬ銭湯の石榴口へ飛び込む。",
         "エアコンも、羽毛布団も、何ひとつない。",
-        "それでも熱い一杯のそばと朝湯があれば、江戸の冬は不思議と温かかったのだ。"
+        "火を禁じられた氷点下の江戸を生かしたのは、紙一枚と湯気を分け合う庶民の知恵だったのだ。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "よがあければはちもん、やくにひゃくえんをにぎりしめ、しろくゆげがこもるせんとうのいちばんぶろへとびこむ。",
+        "よがあければはちもん、やくにひゃくえんをにぎり、ゆげをにがさぬせんとうのざくろぐちへとびこむ。",
         "えあこんも、うもうぶとんも、なにひとつない。",
-        "それでもあついいっぱいのそばとあさゆがあれば、えどのふゆはふしぎとあたたかかったのだ。"
+        "ひをきんじられたひょうてんかのえどをいかしたのは、かみいちまいとゆげをわけあうしょみんのちえだったのだ。"
       ],
       "cut": "",
       "why": "",
@@ -325,10 +314,10 @@
       "sounds": [],
       "posts": [],
       "voice_roles": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Kaneitsuho.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:M4-1857-Kaneitsuho-11NamiAnsei.jpg",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Kaneitsuho.jpg",
-        "https://commons.wikimedia.org/wiki/File:Kodakara-yu.jpg"
+        "https://commons.wikimedia.org/wiki/File:M4-1857-Kaneitsuho-11NamiAnsei.jpg",
+        "https://commons.wikimedia.org/wiki/File:Zakuroguchi.JPG"
       ]
     }
   ]
