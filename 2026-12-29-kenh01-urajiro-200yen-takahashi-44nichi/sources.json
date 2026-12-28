@@ -105,11 +105,11 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_2010.jpg",
-      "title": "Bank of Japan 2010.jpg",
-      "creator": "Wiiii",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nakanoshima_1930.jpg",
+      "title": "Nakanoshima 1930.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -121,9 +121,9 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Hiroshige_le_pont_Nihonbashi_%C3%A0_l%27aube.jpg",
-      "title": "Hiroshige le pont Nihonbashi à l'aube.jpg",
-      "creator": "Utagawa Hiroshige",
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_cabinet_ministers_meeting_on_the_rural_and_commercial_crisis.jpg",
+      "title": "Japanese cabinet ministers meeting on the rural and commercial crisis.jpg",
+      "creator": "Agence de presse Meurisse",
       "license": "Public domain",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
@@ -289,7 +289,7 @@
         "https://commons.wikimedia.org/wiki/File:Series_Otsu_200_Yen_Bank_of_Japan_note_-_obverse.jpg",
         "https://commons.wikimedia.org/wiki/File:Series_Otsu_200_Yen_Bank_of_Japan_note_-_reverse.jpg",
         "https://commons.wikimedia.org/wiki/File:Old_Daiichi_Bank_Head_Office_1930.jpg",
-        "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_2010.jpg"
+        "https://commons.wikimedia.org/wiki/File:Nakanoshima_1930.jpg"
       ]
     },
     {
@@ -318,7 +318,7 @@
       "image_url": "https://commons.wikimedia.org/wiki/File:27th_bank.jpg",
       "image_urls": [
         "https://commons.wikimedia.org/wiki/File:27th_bank.jpg",
-        "https://commons.wikimedia.org/wiki/File:Hiroshige_le_pont_Nihonbashi_%C3%A0_l%27aube.jpg"
+        "https://commons.wikimedia.org/wiki/File:Japanese_cabinet_ministers_meeting_on_the_rural_and_commercial_crisis.jpg"
       ]
     },
     {
