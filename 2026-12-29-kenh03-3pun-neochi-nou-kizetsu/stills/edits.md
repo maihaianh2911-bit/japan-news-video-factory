@@ -1,7 +1,7 @@
 # Cách edit từng cảnh
 
-- Cảnh 1 ·  · ảnh 1: push-in · ảnh 2: punch-in
-- Cảnh 2 ·  · ảnh 1: pull-back · ảnh 2: push-in · ảnh 3: hold · vào cảnh: hard
+- Cảnh 1 ·  · ảnh 1: push-in
+- Cảnh 2 ·  · ảnh 1: punch-in · ảnh 2: pull-back · ảnh 3: push-in · ảnh 4: hold · vào cảnh: hard
 - Cảnh 3 ·  · ảnh 1: push-in · ảnh 2: punch-in · ảnh 3: pan-right · ảnh 4: push-in · vào cảnh: zoom
 - Cảnh 4 ·  · ảnh 1: push-in · ảnh 2: hold · ảnh 3: pull-back · ảnh 4: hold · vào cảnh: hard
 - Cảnh 5 ·  · ảnh 1: hold · ảnh 2: push-in · ảnh 3: pull-back · vào cảnh: hard
