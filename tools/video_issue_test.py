@@ -3293,6 +3293,77 @@ def main():
         "Channel 11 v4.1 (date >= 2026-12-30) locks 1-line <=42c hook, centered tabi.tag pill, static callout depth:false, mora ceiling & passenger-observable closer",
     ))
 
+    from news import kotoba as kotoba_mod
+    k12_v41_base = {
+        "stage": "script",
+        "issue": 1012,
+        "date": "2026-12-30",
+        "title": "言葉通りに信じると手遅れに…女性が「大丈夫」と言う時に隠した本当の本音TOP5",
+        "source": "対人コミュニケーション心理学・非言語シグナル研究",
+        "style": "kotoba",
+        "speaker": "aivis:まお/おちつき",
+        "masthead": "女性が「大丈夫」と言う時\n心の中に隠した本音\nTOP5",
+        "keywords": ["第5位", "第4位", "第3位", "第2位", "第1位", "心のシャッター"],
+        "pace": {"speed": 1.15, "line_pause": 0.20, "scene_pause": 0.34},
+        "voice": 2.4,
+        "fx": {"motion": True, "depth": True, "text": True, "face": True, "enhance": True},
+        "searches": [
+            "music:file:stories/media/music/kotoba-modern-rhodes.mp3",
+            "file:stories/media/2026-12-30-kenh12-daijoubu/shot_01.jpg",
+        ],
+        "music": {"pick": "1-1", "volume": 0.24},
+        "scenes": [
+            {"label": "導入", "lines": [{"text": "女性の「大丈夫」を言葉通りに信じる男は、ある日突然振られます。", "say": "じょせいの「だいじょうぶ」をことばどおりにしんじるおとこは、あるひとつぜんふられます。"}]},
+            {"label": "第5位・第4位", "lines": [
+                {"text": "第5位、場の空気を壊したくない気遣い。", "say": "だいごい、ばのくうきをこわしたくないきづかい。", "yellow": True},
+                {"text": "「ここで不機嫌になったら悪い」と、自分の感情に蓋をしています。", "say": "「ここでふきげんになったらわるい」と、じぶんのかんじょうにふたをしています。"},
+                {"text": "第4位、面倒な女だと思われたくない防衛心。", "say": "だいよんい、めんどうなおんなだとおもわれたくないぼうえいしん。", "yellow": True},
+                {"text": "本当は甘えたいのに、重いと嫌われるのが怖くて強がっています。", "say": "ほんとうはあまえたいのに、おもいといやわれるのがこわくてつよがっています。"},
+            ]},
+            {"label": "第3位 SOS", "lines": [
+                {"text": "第3位、言わなくても異変に気づいてほしいサイン。", "say": "だいさんい、いわなくてもいへんにきづいてほしいサイン。", "yellow": True},
+                {"text": "「本当に大丈夫？」ともう一度だけ聞いてほしい期待があります。", "say": "「ほんとうにだいじょうぶ？」ともういちどだけきいてほしいきたいがあります。"},
+                {"text": "ここで「そっか」とスマホに戻ると、心の温度が一気に下がります。", "say": "ここで「そっか」とスマホにもどると、こころのおんどがいっきにさがります。"},
+            ]},
+            {"label": "第2位 静かな諦め", "lines": [
+                {"text": "第2位、説明しても無駄だという静かな諦め。", "say": "だいにい、せつめいしてもむだというしずかなあきらめ。", "yellow": True},
+                {"text": "過去に本音を話しても「考えすぎ」と流された記憶が言葉を止めます。", "say": "かこにほんねをはなしても「かんがえすぎ」とながされたきおくがことばをとめます。"},
+                {"text": "怒っているのではなく、あなたへの期待を手放し始めた段階です。", "say": "おこっているのではなく、あなたへのきたいをてばなしはじめただんかいです。"},
+            ]},
+            {"label": "第1位 心のシャッター", "lines": [
+                {"text": "そして第1位、心のシャッターが完全に閉じた合図。", "say": "そしてだいいちい、こころのシャッターがかんぜんにとじたあいず。", "strong": True},
+                {"text": "目が笑っていない「大丈夫、気にしないで」は許しではありません。", "say": "めがわらっていない「だいじょうぶ、きにしないで」はゆるしではありません。"},
+                {"text": "「もうこの人に何を言っても無駄」と、別れの準備を終えた通告です。", "say": "「もうこのひとになにをいってもむだ」と、わかれのじゅんびをおえたつうこくです。"},
+                {"text": "連絡も減り、あなたの前で一切わがままを言わなくなります。", "say": "れんらくもへり、あなたのまえでいっさいわがままをいわなくなります。"},
+            ]},
+            {"label": "冷徹な逆説カット", "lines": [
+                {"text": "女性がまだ怒ったり文句を言ったりするうちは、関係は修復できます。", "say": "じょせいがまだおこったりもんくをいったりするうちは、かんけいはしゅうふくできます。"},
+                {"text": "一番怖いのは涙ではなく、何も求めなくなった笑顔の「大丈夫」です。", "say": "いちばんこわいのはなみだではなく、なにももとめなくなったえがおの「だいじょうぶ」です。"},
+            ]},
+        ],
+    }
+    seg_r5 = kotoba_mod._segment_kotoba_row("第5位、過去の武勇伝を語らない余裕", "#ffd43b", ("第5位", "第1位"))
+    checks.append((
+        all(col == "#ffd43b" for _, col in seg_r5)
+        and not custom.kotoba_problems(dict(k12_v41_base))
+        and not custom.script_craft_problems(dict(k12_v41_base), name="2026-12-30-kenh12-daijoubu")
+        and any("体言止め noun ending" in p for p in custom.kotoba_problems({
+            **k12_v41_base,
+            "scenes": [k12_v41_base["scenes"][0], {
+                "label": "NG",
+                "lines": [{"text": "第5位は、空気を壊さない気遣いです。", "say": "だいごいは、くうきをこわさないきづかいです。"}],
+            }, *k12_v41_base["scenes"][2:]],
+        }))
+        and any("1–2 line cold paradox cut" in p for p in custom.kotoba_problems({
+            **k12_v41_base,
+            "scenes": [*k12_v41_base["scenes"][:5], {
+                "label": "NG",
+                "lines": [*k12_v41_base["scenes"][5]["lines"], {"text": "今日から優しくしましょう。", "say": "きょうからやさしくしましょう。"}],
+            }],
+        })),
+        "Channel 12 v4.1 (date >= 2026-12-30) protects Gold rank colors 第5位..第2位, locks 体言止め headers + です・ます body, <=2-line cold cut & K13 firewall",
+    ))
+
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")

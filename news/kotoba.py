@@ -62,11 +62,15 @@ POSTER_STAMP_RE = re.compile(r"^【([^】]{2,8})】$")
 PURE_SAY_BAD_RE = re.compile(r"[\u4e00-\u9fffA-Za-z0-9０-９]")
 
 KOTOBA_V2_FROM = "2026-12-28"
+KOTOBA_V4_1_FROM = "2026-12-30"
 KOTOBA_BANNED_SLEEPY_BGM = ("bach-prelude", "satie-gymnopedie", "satie-gnossienne", "owner-flute", "fluffing-a-duck")
 KOTOBA_U70_ESSAY_BANNED = ("定年退職の日", "38年間", "老後の夫婦", "遺言", "お墓", "仏壇", "孫が")
+KOTOBA_OTONA_OVERLAP = ("定年後の友人", "老後の孤独", "同窓会", "役職定年", "ご近所付き合い")
+KOTOBA_PREACHY_CLOSERS = ("内面を磨いていきましょう", "自分を磨きましょう", "幸せな恋を運びます", "素敵ですね", "いかがでしたか")
 KOTOBA_PSYCH_ANCHORS = (
     "本音", "心理", "脳", "ドーパミン", "PEA", "効果", "本能", "プライド",
     "冷め", "惚れ", "余裕", "サイン", "無意識", "オキシトシン", "ホルモン", "愛情",
+    "優先順位", "防衛", "期待", "沈黙", "距離", "記憶", "特別",
 )
 KOTOBA_RED_PHRASES = (
     "第1位", "１位", "1位", "④", "4つ目", "ATMなのかな", "ATM", "家政婦",
@@ -353,7 +357,12 @@ def _segment_kotoba_row(row_text: str, base_hex: str, keywords: tuple[str, ...] 
 
     n = len(row_text)
     cols = [base_hex] * n
-    red_terms = tuple(k for k in keywords if k) + KOTOBA_RED_PHRASES
+    gold_protected = set(KOTOBA_GOLD_PHRASES)
+    filtered_kw = tuple(
+        k for k in keywords
+        if k and k not in gold_protected and not re.match(r"^(?:第?[2-9２-９二三四五]位|[1-3１-３]つ目|[①②③]|[0-9０-９]+(?:センチ|cm|秒|分|割|%|％|回))$", k)
+    )
+    red_terms = filtered_kw + KOTOBA_RED_PHRASES
     has_red_hit = any(rt in row_text for rt in red_terms)
 
     if base_hex == "#ffffff":
@@ -370,6 +379,11 @@ def _segment_kotoba_row(row_text: str, base_hex: str, keywords: tuple[str, ...] 
         for m in re.finditer(re.escape(rp), row_text):
             for idx in range(m.start(), m.end()):
                 cols[idx] = "#ff3b3b"
+
+    for m in re.finditer(r"[0-9０-９]+(?:センチ|cm|秒|分|時間|日|週間|年|割|%|％|回|トーン)", row_text):
+        for idx in range(m.start(), m.end()):
+            if cols[idx] == "#ffffff":
+                cols[idx] = "#ffd43b"
 
     segs: list[tuple[str, str]] = []
     start = 0
@@ -422,25 +436,16 @@ def _cached_glass_pill_rows(clean: str, variant: str, fill_hex: str, keywords: t
     if variant in ("kotoba", "otona"):
         flat_clean = "".join(raw_wrapped)
         if any(len(rw) > 14 for rw in raw_wrapped) and len(flat_clean) > 14:
-            n_target = 2 if len(flat_clean) <= 22 else 3
-            rebuilt: list[str] = []
-            rem = flat_clean
-            for rem_rows in range(n_target, 1, -1):
-                ideal = max(4, round(len(rem) / rem_rows))
-                best_k = min(len(rem) - 3, max(3, ideal))
-                for off in range(0, 6):
-                    for cand in (ideal + off, ideal - off):
-                        if 3 <= cand <= len(rem) - 3 and rem[cand] not in NO_HEAD and rem[cand - 1] not in NO_TAIL:
-                            best_k = cand
-                            break
-                    else:
-                        continue
-                    break
-                rebuilt.append(rem[:best_k])
-                rem = rem[best_k:]
-            if rem:
-                rebuilt.append(rem)
-            rows = tuple(rebuilt)
+            from .jp_wrap import split_balanced_rows
+            n_target = 2 if len(flat_clean) <= 24 else 3
+            rebuilt = split_balanced_rows(
+                flat_clean,
+                max_rows=n_target,
+                max_chars_one=max_c,
+                target_max_chars=12 if variant == "kotoba" else 13,
+                strip_comma_at_break=False,
+            )
+            rows = tuple(r.rstrip("。、，") for r in rebuilt if r.rstrip("。、，")) or (flat_clean,)
         else:
             rows = tuple(raw_wrapped) or (clean,)
     else:
@@ -964,7 +969,44 @@ def kotoba_v2_problems(data: dict, extra_caption: str = "") -> list[str]:
                         "use psychological suspense/tension BGM (e.g. kagaku-scifi-tension.mp3)"
                     )
 
-    # 5. Interactive non-spoiler comment-magnet caption check
+    # 5. v4.1 (date >= 2026-12-30): 体言止め rank headers + です・ます body consistency, <=2-line cold cut after 第1位, K13 firewall & Upper-Third Framing
+    if d_str[:10] >= KOTOBA_V4_1_FROM:
+        full_kt = (data.get("title") or "") + " " + blob
+        for ot_ov in KOTOBA_OTONA_OVERLAP:
+            if ot_ov in full_kt:
+                problems.append(f'"kotoba" v4.1 bans 50+ non-romantic retirement/friendship topic {ot_ov!r} (belongs to Channel 13 "otona")')
+        for pr_cl in KOTOBA_PREACHY_CLOSERS:
+            if pr_cl in blob:
+                problems.append(f'"kotoba" v4.1 bans preachy self-help lecture closer {pr_cl!r} (cut sharply on a cold emotional truth)')
+        if scenes and len(scenes[-1].get("lines") or []) > 2:
+            problems.append(
+                f'final scene: "kotoba" v4.1 requires a sharp 1–2 line cold paradox cut after the climax (got {len(scenes[-1].get("lines") or [])} lines)'
+            )
+        for si, li, txt in all_lines:
+            stripped_t = re.sub(r"[。！？!?」』）)\s]+$", "", txt)
+            no_quote_t = re.sub(r"[。！？!?」』）)\s]+$", "", re.sub(r"「[^」]*」", "", txt))
+            if RANK_RE.search(txt):
+                if stripped_t.endswith(("です", "ます", "でした", "ました")):
+                    problems.append(
+                        f'scene {si}, line {li}: "kotoba" v4.1 rank header must use crisp 体言止め noun ending instead of 〜です/〜ます ({txt!r})'
+                    )
+            elif no_quote_t.endswith(("だ", "である", "だった", "のだ", "終わる", "来る", "出る", "減る", "もったいない")):
+                problems.append(
+                    f'scene {si}, line {li}: "kotoba" v4.1 body lines must maintain calm です・ます register without abrupt 常体 drift ({txt!r})'
+                )
+        if data.get("stage") == "render":
+            for si, sc in enumerate(scenes, 1):
+                raw_p = sc.get("photo") or []
+                p_list = [raw_p] if isinstance(raw_p, dict) else (raw_p if isinstance(raw_p, list) else [])
+                for pi, p_obj in enumerate(p_list, 1):
+                    foc = p_obj.get("focus") if isinstance(p_obj, dict) else None
+                    if isinstance(foc, (list, tuple)) and len(foc) == 2 and float(foc[1]) > 0.36:
+                        problems.append(
+                            f'scene {si}, picture {pi}: "kotoba" v4.1 Upper-Third Framing requires focus_y <= 0.36 '
+                            f'so faces/hands stay in y=200..780 above the y=1075 caption box (got focus={list(foc)})'
+                        )
+
+    # 6. Interactive non-spoiler comment-magnet caption check
     if extra_caption:
         blocks = [b.strip() for b in re.split(r"\n[ \t　]*\n", extra_caption.strip()) if b.strip()]
         head_block = blocks[0] if blocks else ""
