@@ -1,267 +1,267 @@
 {
-    "stage":  "render",
-    "issue":  416,
-    "date":  "2026-12-29",
-    "title":  "豆大福みたいで可愛い北海道のシマエナガ、体重8グラムの羽毛の下は親指サイズで空中体当たりまでする衝撃の裏生態",
-    "masthead":  "豆大福みたいで可愛いシマエナガ\n裏の生態バグりすぎやろ！",
-    "source":  "鳥類学・バードリサーチ エナガ類繁殖生態およびヘルパー行動調査記録",
-    "style":  "yasei",
-    "kicker":  "生き物の衝撃科学",
-    "keywords":  [
-                     "8グラム",
-                     "1円玉8枚分",
-                     "氷点下20度",
-                     "2000枚",
-                     "エナガ団子",
-                     "パンダ模様"
-                 ],
-    "pace":  {
-                 "speed":  1.16,
-                 "line_pause":  0.20,
-                 "scene_pause":  0.34
-             },
-    "voice":  2.4,
-    "fx":  {
-               "motion":  true,
-               "text":  true,
-               "enhance":  true
-           },
-    "searches":  [
-                     "music:file:stories/media/music/fluffing-a-duck.mp3",
-                     "video:wiki:Aegithalos caudatus",
-                     "video:シマエナガ",
-                     "video:Aegithalos caudatus snow",
-                     "video:Long-tailed tit",
-                     "video:エナガ",
-                     "video:Aegithalos caudatus nest",
-                     "video:Aegithalos caudatus feeding",
-                     "video:pixabay:long tailed tit",
-                     "video:pixabay:white bird snow",
-                     "video:pexels:white bird winter",
-                     "video:pexels:small bird snow branch",
-                     "video:pixabay:caterpillar tree bark",
-                     "video:wiki:Corvus macrorhynchos",
-                     "video:pixabay:bird chicks feeding nest",
-                     "file:stories/media/2026-12-29-kenh04-shimaenaga-8g-minus20do-seitai/ichien_8mai_8g_scale.png",
-                     "wiki:シマエナガ =\u003e living wild white-headed Hokkaido Shima-enaga bird in snow or summer branch, no museum specimen",
-                     "wiki:エナガ =\u003e wild Japanese long-tailed tit fledgling juvenile on branch",
-                     "video:Aegithalos caudatus",
-                     "video:snowfall",
-                     "video:icicle",
-                     "video:caterpillar leaf",
-                     "video:bird nest feeding",
-                     "video:wiki:ハシブトガラス",
-                     "video:wiki:アオダイショウ",
-                     "video:wiki:ジョロウグモ"
-                 ],
-    "music":  {
-                  "pick":  "1-1",
-                  "volume":  0.20
-              },
-    "scenes":  [
-                   {
-                       "label":  "8グラムの着ぶくれ",
-                       "lines":  [
-                                     {
-                                         "text":  "北海道のシマエナガは豆大福みたいで可愛いのに、体重はたった8グラムしかない。",
-                                         "say":  "ほっかいどうのシマエナガはまめだいふくみたいでかわいいのに、たいじゅうはたったはちグラムしかない。"
-                                     },
-                                     {
-                                         "text":  "全長14センチの半分以上は長い尾羽で、本体は1円玉8枚分の重さである。",
-                                         "say":  "ぜんちょうじゅうよんセンチのはんぶんいじょうはながいおばねで、ほんたいはいちえんだまはちまいぶんのおもさである。"
-                                     },
-                                     {
-                                         "text":  "氷点下20度の冬は羽毛を2倍に膨らませるが、夏は親指ほどに細くなる。",
-                                         "say":  "ひょうてんかにじゅうどのふゆはうもうをにばいにふくらませるが、なつはおやゆびほどにほそくなる。"
-                                     },
-                                     {
-                                         "text":  "中身ほぼ空気の着ぶくれ詐欺やん！",
-                                         "say":  "なかみほぼくうきのきぶくれさぎやん！",
-                                         "yellow":  true
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "pick":  "5-4",
-                                         "move":  "push-in",
-                                         "start":  24
-                                     },
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "16-1"
-                                     },
-                                     {
-                                         "pick":  "20-4",
-                                         "move":  "push-in",
-                                         "start":  4.5
-                                     },
-                                     {
-                                         "pick":  "2-1",
-                                         "move":  "push-in",
-                                         "start":  10
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "肉食と空中体当たり",
-                       "lines":  [
-                                     {
-                                         "text":  "甘い木の実ではなく、枝に潜むクモやガの幼虫を狩る肉食系である。",
-                                         "say":  "あまいきのみではなく、えだにひそむクモやガのようちゅうをかるにくしょくけいである。"
-                                     },
-                                     {
-                                         "text":  "春の繁殖期には縄張りへ入った鳥に空中で体当たりし、激しく鳴いて追い払う。",
-                                         "say":  "はるのはんしょくきにはなわばりへはいったとりにくうちゅうでたいあたりし、はげしくないておいはらう。"
-                                     },
-                                     {
-                                         "text":  "妖精ちゃう、地元のヤンキーやないかい！",
-                                         "say":  "ようせいちゃう、じもとのヤンキーやないかい！",
-                                         "yellow":  true
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "pick":  "26-1",
-                                         "move":  "push-in",
-                                         "start":  3.5
-                                     },
-                                     {
-                                         "pick":  "17-3",
-                                         "move":  "push-in",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.46
-                                                   ]
-                                     },
-                                     {
-                                         "pick":  "6-1",
-                                         "move":  "punch-in",
-                                         "start":  26
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "羽根2000枚の巣",
-                       "lines":  [
-                                     {
-                                         "text":  "夫婦は3週間かけてコケをクモの糸で縫い、ゴムのように伸びる袋の巣を作る。",
-                                         "say":  "ふうふはさんしゅうかんかけてコケをクモのいとでぬい、ゴムのようにのびるふくろのすをつくる。"
-                                     },
-                                     {
-                                         "text":  "さらに森を何百往復もして、他の鳥が落とした羽根を最大2000枚も敷き詰める。",
-                                         "say":  "さらにもりをなんびゃくおうふくもして、ほかのとりがおとしたはねをさいだいにせんまいもしきつめる。"
-                                     },
-                                     {
-                                         "text":  "羽毛布団への執念バグっとるやろ！",
-                                         "say":  "うもうぶとんへのしゅうねんバグっとるやろ！",
-                                         "yellow":  true
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "pick":  "5-1",
-                                         "move":  "push-in",
-                                         "start":  17.5
-                                     },
-                                     {
-                                         "pick":  "2-2",
-                                         "move":  "push-in",
-                                         "start":  16
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "失敗7割とヘルパー",
-                       "lines":  [
-                                     {
-                                         "text":  "だがカラスやヘビに狙われ、約7割の巣は子育てに失敗する。",
-                                         "say":  "だがカラスやヘビにねらわれ、やくななわりのすはこそだてにしっぱいする。"
-                                     },
-                                     {
-                                         "text":  "巣を失った親鳥はすぐ親戚の巣へヘルパーとして加わり、大人3羽以上でエサを運ぶ。",
-                                         "say":  "すをうしなったおやどりはすぐしんせきのすへヘルパーとしてくわわり、おとなさんばいじょうでエサをはこぶ。"
-                                     },
-                                     {
-                                         "text":  "切り替え早すぎの保育士やんけ！",
-                                         "say":  "きりかえはやすぎのほいくしやんけ！",
-                                         "yellow":  true
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "pick":  "24-3",
-                                         "move":  "push-in",
-                                         "start":  16
-                                     },
-                                     {
-                                         "pick":  "25-2",
-                                         "move":  "push-in",
-                                         "start":  25
-                                     },
-                                     {
-                                         "pick":  "23-4",
-                                         "move":  "push-in",
-                                         "start":  6
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "密着エナガ団子",
-                       "lines":  [
-                                     {
-                                         "text":  "巣立った直後のヒナは、1本の枝に10羽ほど押し合いながら横一列に並ぶ。",
-                                         "say":  "すだったちょくごのヒナは、いっぽんのえだにじゅっぱほどおしあいながらよこいちれつにならぶ。"
-                                     },
-                                     {
-                                         "text":  "体温を奪われないよう密着する、通称「エナガ団子」。",
-                                         "say":  "たいおんをうばわれないようみっちゃくする、つうしょうエナガだんご。"
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "pick":  "5-2",
-                                         "move":  "push-in",
-                                         "start":  4
-                                     },
-                                     {
-                                         "pick":  "10-3",
-                                         "move":  "pull-back",
-                                         "start":  3
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "ヒナは黒ゴマ大福",
-                       "lines":  [
-                                     {
-                                         "text":  "しかもヒナの顔は真っ白ではなく、最初の冬までは目の周りが黒いパンダ模様だ。",
-                                         "say":  "しかもヒナのかおはまっしろではなく、さいしょのふゆまではめのまわりがくろいパンダもようだ。"
-                                     },
-                                     {
-                                         "text":  "最初は黒ゴマ大福やったんかい！",
-                                         "say":  "さいしょはくろゴマだいふくやったんかい！",
-                                         "yellow":  true
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "pick":  "17-21",
-                                         "move":  "push-in",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.45
-                                                   ]
-                                     },
-                                     {
-                                         "pick":  "18-20",
-                                         "move":  "push-in",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.42
-                                                   ]
-                                     }
-                                 ]
-                   }
-               ],
-    "review":  "16/16"
+  "stage": "render",
+  "issue": 416,
+  "date": "2026-12-29",
+  "title": "豆大福みたいで可愛い北海道のシマエナガ、体重8グラムの羽毛の下は親指サイズで空中体当たりまでする衝撃の裏生態",
+  "masthead": "豆大福みたいで可愛いシマエナガ\n裏の生態がヤンキーすぎやろ！",
+  "source": "鳥類学・バードリサーチ エナガ類繁殖生態およびヘルパー行動調査記録",
+  "style": "yasei",
+  "kicker": "生き物の衝撃科学",
+  "keywords": [
+    "8グラム",
+    "1円玉8枚分",
+    "氷点下20度",
+    "2000枚",
+    "エナガ団子",
+    "パンダ模様"
+  ],
+  "pace": {
+    "speed": 1.16,
+    "line_pause": 0.2,
+    "scene_pause": 0.34
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/fluffing-a-duck.mp3",
+    "video:wiki:Aegithalos caudatus",
+    "video:シマエナガ",
+    "video:Aegithalos caudatus snow",
+    "video:Long-tailed tit",
+    "video:エナガ",
+    "video:Aegithalos caudatus nest",
+    "video:Aegithalos caudatus feeding",
+    "video:pixabay:long tailed tit",
+    "video:pixabay:white bird snow",
+    "video:pexels:white bird winter",
+    "video:pexels:small bird snow branch",
+    "video:pixabay:caterpillar tree bark",
+    "video:wiki:Corvus macrorhynchos",
+    "video:pixabay:bird chicks feeding nest",
+    "file:stories/media/2026-12-29-kenh04-shimaenaga-8g-minus20do-seitai/ichien_8mai_8g_scale.png",
+    "wiki:シマエナガ => living wild white-headed Hokkaido Shima-enaga bird in snow or summer branch, no museum specimen",
+    "wiki:エナガ => wild Japanese long-tailed tit fledgling juvenile on branch",
+    "video:Aegithalos caudatus",
+    "video:snowfall",
+    "video:icicle",
+    "video:caterpillar leaf",
+    "video:bird nest feeding",
+    "video:wiki:ハシブトガラス",
+    "video:wiki:アオダイショウ",
+    "video:wiki:ジョロウグモ"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.2
+  },
+  "scenes": [
+    {
+      "label": "8グラムの着ぶくれ",
+      "lines": [
+        {
+          "text": "北海道のシマエナガは豆大福みたいで可愛いのに、体重はたった8グラムしかない。",
+          "say": "ほっかいどうのシマエナガはまめだいふくみたいでかわいいのに、たいじゅうはたったはちグラムしかない。"
+        },
+        {
+          "text": "全長14センチの半分以上は長い尾羽で、本体は1円玉8枚分の重さである。",
+          "say": "ぜんちょうじゅうよんセンチのはんぶんいじょうはながいおばねで、ほんたいはいちえんだまはちまいぶんのおもさである。"
+        },
+        {
+          "text": "氷点下20度の冬は羽毛を2倍に膨らませるが、夏は親指ほどに細くなる。",
+          "say": "ひょうてんかにじゅうどのふゆはうもうをにばいにふくらませるが、なつはおやゆびほどにほそくなる。"
+        },
+        {
+          "text": "中身ほぼ空気の着ぶくれ詐欺やん！",
+          "say": "なかみほぼくうきのきぶくれさぎやん！",
+          "yellow": true
+        }
+      ],
+      "photo": [
+        {
+          "pick": "2-1",
+          "move": "push-in",
+          "start": 10
+        },
+        {
+          "move": "push-in",
+          "pick": "16-1"
+        },
+        {
+          "pick": "20-2",
+          "move": "push-in",
+          "start": 2.0
+        },
+        {
+          "pick": "17-21",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        }
+      ]
+    },
+    {
+      "label": "肉食と空中体当たり",
+      "lines": [
+        {
+          "text": "甘い木の実ではなく、枝に潜むクモやガの幼虫を狩る肉食系である。",
+          "say": "あまいきのみではなく、えだにひそむクモやガのようちゅうをかるにくしょくけいである。"
+        },
+        {
+          "text": "春の繁殖期には縄張りへ入った鳥に空中で体当たりし、激しく鳴いて追い払う。",
+          "say": "はるのはんしょくきにはなわばりへはいったとりにくうちゅうでたいあたりし、はげしくないておいはらう。"
+        },
+        {
+          "text": "妖精ちゃう、地元のヤンキーやないかい！",
+          "say": "ようせいちゃう、じもとのヤンキーやないかい！",
+          "yellow": true
+        }
+      ],
+      "photo": [
+        {
+          "pick": "26-1",
+          "move": "push-in",
+          "start": 3.5
+        },
+        {
+          "pick": "5-3",
+          "move": "push-in",
+          "start": 8
+        },
+        {
+          "pick": "6-1",
+          "move": "punch-in",
+          "start": 26
+        }
+      ]
+    },
+    {
+      "label": "羽根2000枚の巣",
+      "lines": [
+        {
+          "text": "夫婦は3週間かけてコケをクモの糸で縫い、ゴムのように伸びる袋の巣を作る。",
+          "say": "ふうふはさんしゅうかんかけてコケをクモのいとでぬい、ゴムのようにのびるふくろのすをつくる。"
+        },
+        {
+          "text": "さらに森を何百往復もして、他の鳥が落とした羽根を最大2000枚も敷き詰める。",
+          "say": "さらにもりをなんびゃくおうふくもして、ほかのとりがおとしたはねをさいだいにせんまいもしきつめる。"
+        },
+        {
+          "text": "羽毛布団への執念バグっとるやろ！",
+          "say": "うもうぶとんへのしゅうねんバグっとるやろ！",
+          "yellow": true
+        }
+      ],
+      "photo": [
+        {
+          "pick": "5-1",
+          "move": "push-in",
+          "start": 17.5
+        },
+        {
+          "pick": "9-1",
+          "move": "push-in",
+          "start": 30
+        }
+      ]
+    },
+    {
+      "label": "失敗7割とヘルパー",
+      "lines": [
+        {
+          "text": "だがカラスやヘビに狙われ、約7割の巣は子育てに失敗する。",
+          "say": "だがカラスやヘビにねらわれ、やくななわりのすはこそだてにしっぱいする。"
+        },
+        {
+          "text": "巣を失った親鳥はすぐ親戚の巣へヘルパーとして加わり、大人3羽以上でエサを運ぶ。",
+          "say": "すをうしなったおやどりはすぐしんせきのすへヘルパーとしてくわわり、おとなさんばいじょうでエサをはこぶ。"
+        },
+        {
+          "text": "切り替え早すぎの保育士やんけ！",
+          "say": "きりかえはやすぎのほいくしやんけ！",
+          "yellow": true
+        }
+      ],
+      "photo": [
+        {
+          "pick": "24-3",
+          "move": "push-in",
+          "start": 16
+        },
+        {
+          "pick": "25-1",
+          "move": "push-in",
+          "start": 4
+        },
+        {
+          "pick": "23-2",
+          "move": "push-in",
+          "start": 4
+        }
+      ]
+    },
+    {
+      "label": "密着エナガ団子",
+      "lines": [
+        {
+          "text": "巣立った直後のヒナは、1本の枝に10羽ほど押し合いながら横一列に並ぶ。",
+          "say": "すだったちょくごのヒナは、いっぽんのえだにじゅっぱほどおしあいながらよこいちれつにならぶ。"
+        },
+        {
+          "text": "体温を奪われないよう密着する、通称「エナガ団子」。",
+          "say": "たいおんをうばわれないようみっちゃくする、つうしょうエナガだんご。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "5-2",
+          "move": "push-in",
+          "start": 4
+        },
+        {
+          "pick": "10-3",
+          "move": "pull-back",
+          "start": 3
+        }
+      ]
+    },
+    {
+      "label": "ヒナは黒ゴマ大福",
+      "lines": [
+        {
+          "text": "しかもヒナの顔は真っ白ではなく、最初の冬までは目の周りが黒いパンダ模様だ。",
+          "say": "しかもヒナのかおはまっしろではなく、さいしょのふゆまではめのまわりがくろいパンダもようだ。"
+        },
+        {
+          "text": "最初は黒ゴマ大福やったんかい！",
+          "say": "さいしょはくろゴマだいふくやったんかい！",
+          "yellow": true
+        }
+      ],
+      "photo": [
+        {
+          "pick": "17-22",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        },
+        {
+          "pick": "18-20",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      ]
+    }
+  ],
+  "review": "16/16"
 }

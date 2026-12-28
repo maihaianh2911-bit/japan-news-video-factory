@@ -1,267 +1,273 @@
 {
-    "stage":  "render",
-    "issue":  418,
-    "date":  "2026-12-29",
-    "title":  "原爆の核をマイナスドライバー1本で支え、わずか0.1秒滑った禁断の実験「デーモン・コア」と7人を救った白いチョーク",
-    "masthead":  "原爆の核を\nドライバー1本\n0.1秒の惨劇",
-    "source":  "米国ロスアラモス国立研究所 1946年臨界事故調査報告書（Louis Slotin Criticality Accident）",
-    "style":  "kagaku",
-    "kicker":  "禁断の科学実験",
-    "keywords":  [
-                     "0.1秒",
-                     "マイナスドライバー1本",
-                     "青い光",
-                     "21シーベルト",
-                     "白いチョーク",
-                     "悪魔のコア"
-                 ],
-    "pace":  {
-                 "speed":  1.11,
-                 "line_pause":  0.26,
-                 "scene_pause":  0.44
-             },
-    "voice":  2.4,
-    "fx":  {
-               "motion":  true,
-               "depth":  true,
-               "text":  true,
-               "face":  true,
-               "enhance":  true
-           },
-    "searches":  [
-                     "music:file:stories/media/music/kagaku-scifi-tension.mp3",
-                     "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_01.mp4",
-                     "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_03.mp4",
-                     "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_05.mp4",
-                     "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_08.mp4",
-                     "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_09.mp4",
-                     "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_10.mp4",
-                     "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_11.mp4",
-                     "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_13.mp4",
-                     "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_16.mp4",
-                     "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_18.mp4",
-                     "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_19.mp4",
-                     "video:Trinity nuclear test 1945",
-                     "video:Cherenkov radiation",
-                     "video:Operation Crossroads 1946",
-                     "video:ia:Trinity nuclear test Los Alamos 1945",
-                     "wiki:デーモン・コア =\u003e Demon Core recreation with screwdriver and beryllium hemisphere",
-                     "wiki:ルイス・スローティン =\u003e Louis Slotin portrait",
-                     "wiki:エンリコ・フェルミ =\u003e Enrico Fermi portrait",
-                     "wiki:ロスアラモス国立研究所 =\u003e Los Alamos National Laboratory 1940s archival photograph",
-                     "wiki:ハリー・ダリアン =\u003e Demon Core plutonium assembly tungsten carbide bricks"
-                 ],
-    "music":  {
-                  "pick":  "1-1",
-                  "volume":  0.34
-              },
-    "scenes":  [
-                   {
-                       "label":  "導入",
-                       "lines":  [
-                                     {
-                                         "text":  "原爆の核をドライバーで支え、0.1秒滑った禁断の実験。",
-                                         "say":  "げんばくのかくをドライバーでささえ、れいてんいちびょうすべったきんだんのじっけん。",
-                                         "quote":  true
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "move":  "punch-in",
-                                         "pick":  "2-1"
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "第3の核と素手の実験",
-                       "cut":  "hard",
-                       "lines":  [
-                                     {
-                                         "text":  "日本の終戦で投下を免れた、直径8.9センチ・6.2キロのプルトニウム球。",
-                                         "say":  "にほんのしゅうせんでとうかをまぬがれた、ちょっけいはちてんきゅうセンチろくてんにキロのプルトニウムきゅう。"
-                                     },
-                                     {
-                                         "text":  "1946年、物理学者スローティンは7人の前で金属の半球を被せていた。",
-                                         "say":  "せんきゅうひゃくよんじゅうろくねん、ぶつりがくしゃスローティンはななにんのまえできんぞくのはんきゅうをかぶせていた。"
-                                     },
-                                     {
-                                         "text":  "隙間を支えていたのは、素手のマイナスドライバー1本。",
-                                         "say":  "すきまをささえていたのは、すでのマイナスドライバーいっぽん。"
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "pick":  "16-2",
-                                         "move":  "push-in",
-                                         "start":  23
-                                     },
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "3-1"
-                                     },
-                                     {
-                                         "pick":  "18-1",
-                                         "move":  "push-in",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.34
-                                                   ]
-                                     },
-                                     {
-                                         "move":  "close-up",
-                                         "pick":  "4-1"
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "音なき青い閃光",
-                       "cut":  "flash",
-                       "lines":  [
-                                     {
-                                         "text":  "フェルミが「1年以内に死ぬ」と警告した、臨界寸前の危険な手作業である。",
-                                         "say":  "フェルミがいちねんいないにしぬとけいこくした、りんかいすんぜんのきけんなてさぎょうである。"
-                                     },
-                                     {
-                                         "text":  "その瞬間、指先から刃先が外れ、ベリリウムの蓋が完全に閉じた。",
-                                         "say":  "そのしゅんかんゆびさきからはさきがはずれ、ベリリウムのふたがかんぜんにとじた。"
-                                     },
-                                     {
-                                         "text":  "爆発音は、一切しない。",
-                                         "say":  "ばくはつおんはいっさいしない。"
-                                     },
-                                     {
-                                         "text":  "空気を電離させた不気味な青い光が走り、口の中に酸っぱい金属の味が広がった。",
-                                         "say":  "くうきをでんりさせたぶきみなあおいひかりがはしり、くちのなかにすっぱいきんぞくのあじがひろがった。"
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "pick":  "19-1",
-                                         "move":  "push-in",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.32
-                                                   ]
-                                     },
-                                     {
-                                         "move":  "punch-in",
-                                         "pick":  "9-1"
-                                     },
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "5-1"
-                                     },
-                                     {
-                                         "move":  "reveal",
-                                         "pick":  "6-1"
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "21シーベルトの盾",
-                       "cut":  "hard",
-                       "lines":  [
-                                     {
-                                         "text":  "彼は熱い蓋を素手で跳ね飛ばし、静かにこう呟いた。",
-                                         "say":  "かれはあついふたをすでではねとばし、しずかにこうつぶやいた。"
-                                     },
-                                     {
-                                         "text":  "「それでおしまいだ。」",
-                                         "say":  "「それでおしまいだ。」"
-                                     },
-                                     {
-                                         "text":  "体で中性子線を遮り、浴びた量は致死量の4倍を超す21シーベルト。",
-                                         "say":  "からだでちゅうせいしせんをさえぎり、あびたりょうはちしりょうのよんばいをこすにじゅういちシーベルト。"
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "move":  "punch-in",
-                                         "pick":  "7-1"
-                                     },
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "8-1"
-                                     },
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "10-1"
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "床の白いチョーク",
-                       "cut":  "zoom",
-                       "lines":  [
-                                     {
-                                         "text":  "死が確定した直後、彼は震える同僚たちへ「誰も動くな」と命じた。",
-                                         "say":  "しがかくていしたちょくご、かれはふるえるどうりょうたちへだれもうごくなとめいじた。"
-                                     },
-                                     {
-                                         "text":  "白いチョークを握り、全員の足元の位置を床に描かせたのである。",
-                                         "say":  "しろいチョークをにぎり、ぜんいんのあしもとのいちをゆかにえがかせたのである。"
-                                     },
-                                     {
-                                         "text":  "距離から被曝量を逆算させる、極限での異常な冷静さだった。",
-                                         "say":  "きょりからひばくりょうをぎゃくさんさせる、きょくげんでのいじょうなれいせいさだった。"
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "pick":  "17-13",
-                                         "move":  "pull-back",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     },
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "11-1"
-                                     },
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "12-1"
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "悪魔のコアの行方",
-                       "cut":  "dip",
-                       "lines":  [
-                                     {
-                                         "text":  "9日後、7人を救った彼は35歳で亡くなり、手作業の実験は永遠に禁じられた。",
-                                         "say":  "ここのかごななにんをすくったかれはさんじゅうごさいでなくなり、てさぎょうのじっけんはえいえんにきんじられた。"
-                                     },
-                                     {
-                                         "text":  "2人の天才を奪った「悪魔のコア」は溶かされ、別の核兵器の中へと消えていった。",
-                                         "say":  "ふたりのてんさいをうばったあくまのコアはとかされ、べつのかくへいきのなかへときえていった。"
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "pick":  "17-2",
-                                         "move":  "pull-back",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     },
-                                     {
-                                         "pick":  "17-4",
-                                         "move":  "push-in",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     },
-                                     {
-                                         "pick":  "21-3",
-                                         "move":  "push-in",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     },
-                                     {
-                                         "pick":  "16-1",
-                                         "move":  "pull-back",
-                                         "start":  31
-                                     }
-                                 ]
-                   }
-               ],
-    "review":  "19/19"
+  "stage": "render",
+  "issue": 418,
+  "date": "2026-12-29",
+  "title": "原爆の核をマイナスドライバー1本で支え、わずか0.1秒滑った禁断の実験「デーモン・コア」と7人を救った白いチョーク",
+  "masthead": "原爆の核を\nドライバー1本\n0.1秒の惨劇",
+  "source": "米国ロスアラモス国立研究所 1946年臨界事故調査報告書（Louis Slotin Criticality Accident）",
+  "style": "kagaku",
+  "kicker": "禁断の科学実験",
+  "keywords": [
+    "マイナスドライバー1本",
+    "ドラゴンの尻尾",
+    "青い光",
+    "21シーベルト",
+    "白いチョーク",
+    "安全ストッパー"
+  ],
+  "pace": {
+    "speed": 1.11,
+    "line_pause": 0.26,
+    "scene_pause": 0.44
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/kagaku-scifi-tension.mp3",
+    "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_01.mp4",
+    "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_03.mp4",
+    "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_05.mp4",
+    "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_08.mp4",
+    "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_09.mp4",
+    "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_10.mp4",
+    "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_11.mp4",
+    "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_13.mp4",
+    "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_16.mp4",
+    "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_18.mp4",
+    "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_19.mp4",
+    "video:Trinity nuclear test 1945",
+    "video:Cherenkov radiation",
+    "video:Operation Crossroads 1946",
+    "video:ia:Trinity nuclear test Los Alamos 1945",
+    "wiki:デーモン・コア => Demon Core recreation with screwdriver and beryllium hemisphere",
+    "wiki:ルイス・スローティン => Louis Slotin portrait",
+    "wiki:エンリコ・フェルミ => Enrico Fermi portrait",
+    "wiki:ロスアラモス国立研究所 => Los Alamos National Laboratory 1940s archival photograph",
+    "wiki:ハリー・ダリアン => Demon Core plutonium assembly tungsten carbide bricks"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.34
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "lines": [
+        {
+          "text": "街ひとつ消せる原爆の心臓部を、素手のマイナスドライバー1本で支えた男がいた。",
+          "say": "まちひとつけせるげんばくのしんぞうぶを、すでのマイナスドライバーいっぽんでささえたおとこがいた。",
+          "quote": true
+        }
+      ],
+      "photo": [
+        {
+          "move": "punch-in",
+          "pick": "2-1"
+        }
+      ]
+    },
+    {
+      "label": "9ヶ月前の死とドラゴンの尻尾",
+      "cut": "hard",
+      "lines": [
+        {
+          "text": "日本の終戦で投下を免れた、直径8.9センチ・6.2キロのプルトニウム球。",
+          "say": "にほんのしゅうせんでとうかをまぬがれた、ちょっけいはちてんきゅうセンチ、ろくてんにキロのプルトニウムきゅう。"
+        },
+        {
+          "text": "わずか9ヶ月前にも24歳の同僚がこの塊で被曝死したばかりだった。",
+          "say": "わずかきゅうかげつまえにも、にじゅうよんさいのどうりょうがこのかたまりでひばくししたばかりだった。"
+        },
+        {
+          "text": "それでもスローティンは7人の前で半球を被せ、「ドラゴンの尻尾」をくすぐり続けた。",
+          "say": "それでもスローティンはななにんのまえではんきゅうをかぶせ、ドラゴンのしっぽをくすぐりつづけた。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "16-3",
+          "move": "push-in",
+          "start": 12
+        },
+        {
+          "move": "push-in",
+          "pick": "3-1"
+        },
+        {
+          "pick": "17-1",
+          "move": "push-in",
+          "depth": false,
+          "fit": "contain"
+        },
+        {
+          "pick": "18-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.34
+          ]
+        },
+        {
+          "move": "close-up",
+          "pick": "4-1"
+        }
+      ]
+    },
+    {
+      "label": "音なき青い閃光",
+      "cut": "flash",
+      "lines": [
+        {
+          "text": "フェルミが「1年以内に死ぬぞ」と警告した、臨界寸前の危険な手作業である。",
+          "say": "フェルミがいちねんいないにしぬぞとけいこくした、りんかいすんぜんのきけんなてさぎょうである。"
+        },
+        {
+          "text": "1946年5月、指先から刃先が0.1秒滑り、ベリリウムの蓋が完全に閉じた。",
+          "say": "せんきゅうひゃくよんじゅうろくねんごがつ、ゆびさきからはさきがれいてんいちびょうすべり、ベリリウムのふたがかんぜんにとじた。"
+        },
+        {
+          "text": "爆発音は、一切しない。",
+          "say": "ばくはつおんは、いっさいしない。"
+        },
+        {
+          "text": "空気を電離させた不気味な青い光が走り、口の中に酸っぱい金属の味が広がった。",
+          "say": "くうきをでんりさせたぶきみなあおいひかりがはしり、くちのなかにすっぱいきんぞくのあじがひろがった。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "19-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.32
+          ]
+        },
+        {
+          "move": "punch-in",
+          "pick": "9-1"
+        },
+        {
+          "move": "push-in",
+          "pick": "5-1"
+        },
+        {
+          "move": "reveal",
+          "pick": "6-1"
+        }
+      ]
+    },
+    {
+      "label": "21シーベルトの盾",
+      "cut": "hard",
+      "lines": [
+        {
+          "text": "彼は熱い蓋を素手で跳ね飛ばし、静かにこう呟いた。",
+          "say": "かれはあついふたをすでではねとばし、しずかにこうつぶやいた。"
+        },
+        {
+          "text": "「それでおしまいだ。」",
+          "say": "「それでおしまいだ。」"
+        },
+        {
+          "text": "自らの体で中性子線を遮り、浴びた量は致死量の4倍を超す21シーベルト。",
+          "say": "みずからのからだでちゅうせいしせんをさえぎり、あびたりょうはちしりょうのよんばいをこすにじゅういちシーベルト。"
+        }
+      ],
+      "photo": [
+        {
+          "move": "punch-in",
+          "pick": "7-1"
+        },
+        {
+          "move": "push-in",
+          "pick": "8-1"
+        },
+        {
+          "move": "push-in",
+          "pick": "10-1"
+        }
+      ]
+    },
+    {
+      "label": "床の白いチョーク",
+      "cut": "zoom",
+      "lines": [
+        {
+          "text": "死が確定した直後、彼は震える同僚たちへ「誰も動くな」と命じた。",
+          "say": "しがかくていしたちょくご、かれはふるえるどうりょうたちへ、だれもうごくなとめいじた。"
+        },
+        {
+          "text": "白いチョークを握り、全員の足元の位置を床に描かせたのである。",
+          "say": "しろいチョークをにぎり、ぜんいんのあしもとのいちをゆかにえがかせたのである。"
+        },
+        {
+          "text": "距離から被曝量を逆算させ、7人全員の命を救い抜く異常な冷静さだった。",
+          "say": "きょりからひばくりょうをぎゃくさんさせ、ななにんぜんいんのいのちをすくいぬくいじょうなれいせいさだった。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "17-6",
+          "move": "pull-back",
+          "depth": false,
+          "fit": "contain"
+        },
+        {
+          "move": "push-in",
+          "pick": "11-1"
+        },
+        {
+          "move": "push-in",
+          "pick": "12-1"
+        }
+      ]
+    },
+    {
+      "label": "外された安全ストッパー",
+      "cut": "dip",
+      "lines": [
+        {
+          "text": "9日後、彼は35歳で亡くなったが、実は机の横には蓋が閉じない安全ストッパーが置かれていた。",
+          "say": "ここのかご、かれはさんじゅうごさいでなくなったが、じつはつくえのよこにはふたがとじないあんぜんストッパーがおかれていた。"
+        },
+        {
+          "text": "彼は「手応えが邪魔だ」とそれを外し、いつものドライバーを手に取ったのである。",
+          "say": "かれはてごたえがじゃまだとそれをはずし、いつものドライバーをてにとったのである。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "17-2",
+          "move": "pull-back",
+          "depth": false,
+          "fit": "contain"
+        },
+        {
+          "pick": "17-3",
+          "move": "push-in",
+          "depth": false,
+          "fit": "contain"
+        },
+        {
+          "pick": "21-3",
+          "move": "push-in",
+          "depth": false,
+          "fit": "contain"
+        },
+        {
+          "pick": "16-1",
+          "move": "pull-back",
+          "start": 31
+        }
+      ]
+    }
+  ],
+  "review": "19/19"
 }

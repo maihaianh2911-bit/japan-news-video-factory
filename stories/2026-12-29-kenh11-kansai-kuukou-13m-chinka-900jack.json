@@ -1,266 +1,267 @@
 {
-    "stage":  "render",
-    "issue":  409,
-    "date":  "2026-12-29",
-    "title":  "13メートル以上も海へ沈んだ関西国際空港は、なぜ全長1.7キロの床が傾かないのか？約900本の油圧ジャッキと36万トンの鉄鉱石",
-    "masthead":  "13mも海に沈んだ関西空港\nなぜ床が1ミリも傾かない？",
-    "source":  "関西エアポート 地盤沈下観測データ・第1ターミナルビル不等沈下補正ジャッキアップ記録",
-    "style":  "tabi",
-    "kicker":  "ホテルと空港の謎",
-    "keywords":  [
-                     "13メートル",
-                     "220万本",
-                     "1.7キロ",
-                     "約900本",
-                     "油圧ジャッキ",
-                     "36万トン",
-                     "鉄鉱石"
-                 ],
-    "pace":  {
-                 "speed":  1.15,
-                 "line_pause":  0.22,
-                 "scene_pause":  0.36
-             },
-    "voice":  2.4,
-    "fx":  {
-               "motion":  true,
-               "depth":  true,
-               "text":  true,
-               "enhance":  true
-           },
-    "searches":  [
-                     "music:file:stories/media/music/kagaku-scifi-tension.mp3",
-                     "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/zu_01.mp4",
-                     "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/zu_02.mp4",
-                     "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/zu_03.mp4",
-                     "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/zu_04.mp4",
-                     "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/ai_01.mp4",
-                     "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/ai_02.jpg",
-                     "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/ai_03.jpg",
-                     "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/ai_04.mp4",
-                     "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/ai_05.jpg",
-                     "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/ai_06.jpg",
-                     "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/ai_07.jpg",
-                     "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/ai_08.mp4",
-                     "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/ai_09.jpg",
-                     "video:Kansai International Airport",
-                     "video:pexels:airplane takeoff airport runway ocean",
-                     "video:pixabay:airport terminal interior hall",
-                     "video:pixabay:dredger ship marine construction",
-                     "wiki:関西国際空港 =\u003e Kansai International Airport artificial island aerial view and Terminal 1 curved roof",
-                     "wiki:サンドドレーン工法 =\u003e marine reclamation barge sand drain construction",
-                     "wiki:伸縮継手 =\u003e stainless steel floor expansion joint cover"
-                 ],
-    "music":  {
-                  "pick":  "1-1",
-                  "volume":  0.25
-              },
-    "scenes":  [
-                   {
-                       "label":  "13m沈下しても水平な床",
-                       "lines":  [
-                                     {
-                                         "text":  "13メートル以上も海へ沈んだ関西国際空港は、なぜ床が傾かないのでしょうか。",
-                                         "say":  "じゅうさんめーとるいじょうもうみへしずんだかんさいこくさいくうこうは、なぜゆかがかたむかないのでしょうか。",
-                                         "quote":  true
-                                     }
-                                 ],
-                       "headline":  "13m沈下しても水平な床",
-                       "photo":  [
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "6-1"
-                                     },
-                                     {
-                                         "pick":  "19-1",
-                                         "move":  "push-in",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.48
-                                                   ]
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "海底粘土層と220万本の砂杭",
-                       "lines":  [
-                                     {
-                                         "text":  "13メートルは、ビル4階分の深さです。",
-                                         "say":  "じゅうさんめーとるは、びるよんかいぶんのふかさです。"
-                                     },
-                                     {
-                                         "text":  "水深18メートルの海底には、柔らかい粘土層が数百メートルも続きます。",
-                                         "say":  "すいしんじゅうはちめーとるのかいていには、やわらかいねんどそうがすうひゃくめーとるもつづきます。"
-                                     },
-                                     {
-                                         "text":  "岩盤まで杭が届かないため、砂の杭を220万本も打って粘土の水を絞りました。",
-                                         "say":  "がんばんまでくいがとどかないため、すなのくいをにひゃくにじゅうまんぼんもうってねんどのみずをしぼりました。"
-                                     }
-                                 ],
-                       "headline":  "海底粘土層と220万本の砂杭",
-                       "photo":  [
-                                     {
-                                         "pick":  "2-1",
-                                         "move":  "hold",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     },
-                                     {
-                                         "pick":  "3-1",
-                                         "move":  "hold",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "900本の柱と油圧ジャッキ",
-                       "lines":  [
-                                     {
-                                         "text":  "それでも場所ごとに沈む速さがズレ、全長1.7キロの第1ターミナルは普通に造れば割れます。",
-                                         "say":  "それでもばしょごとにしずむはやさがずれ、ぜんちょういってんななきろのだいいちたーみなるはふつうにつくればわれます。"
-                                     },
-                                     {
-                                         "text":  "そこで1本800トンを支える約900本の柱を、地下の油圧ジャッキで持ち上げます。",
-                                         "say":  "そこでいっぽんはっぴゃくとんをささえるやくきゅうひゃくほんのはしらを、ちかのゆあつじゃっきでもちあげます。"
-                                     },
-                                     {
-                                         "text":  "6ミリや16ミリの鉄板を挟み、水平を守るのです。",
-                                         "say":  "ろくみりやじゅうろくみりのてっぱんをはさみ、すいへいをまもるのです。"
-                                     }
-                                 ],
-                       "headline":  "900本の柱と油圧ジャッキ",
-                       "photo":  [
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "7-1"
-                                     },
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "8-1"
-                                     },
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "9-1"
-                                     },
-                                     {
-                                         "pick":  "4-1",
-                                         "move":  "hold",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "軽すぎた本館と36万トンの鉄鉱石",
-                       "lines":  [
-                                     {
-                                         "text":  "しかし建設中、ジャッキだけでは防げない逆転現象が起きました。",
-                                         "say":  "しかしけんせつちゅう、じゃっきだけではふせげないぎゃくてんげんしょうがおきました。"
-                                     },
-                                     {
-                                         "text":  "地下室を掘った中央の本館が、軽くなりすぎたのです。",
-                                         "say":  "ちかしつをほったちゅうおうのほんかんが、かるくなりすぎたのです。"
-                                     },
-                                     {
-                                         "text":  "掘った土より軽いため、両翼のウイングより沈みにくく折れる恐れがありました。",
-                                         "say":  "ほったつちよりかるいため、りょうよくのういんぐよりしずみにくくおれるおそれがありました。"
-                                     },
-                                     {
-                                         "text":  "そこで本館の地下底に、重りとして36万トンの鉄鉱石を敷き詰めたのです。",
-                                         "say":  "そこでほんかんのちかぞこに、おもりとしてさんじゅうろくまんとんのてっこうせきをしきつめたのです。"
-                                     }
-                                 ],
-                       "headline":  "軽すぎた本館と36万トンの鉄鉱石",
-                       "photo":  [
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "10-1"
-                                     },
-                                     {
-                                         "pick":  "5-1",
-                                         "move":  "hold",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     },
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "11-1"
-                                     },
-                                     {
-                                         "move":  "close-up",
-                                         "pick":  "12-1"
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "伸縮配管と2期島17m沈下",
-                       "lines":  [
-                                     {
-                                         "text":  "地下の水道管や配線も、ジャッキの動きに合わせて伸縮する構造です。",
-                                         "say":  "ちかのすいどうかんやはいせんも、じゃっきのうごきにあわせてしんしゅくするこうぞうです。"
-                                     },
-                                     {
-                                         "text":  "さらに沖合の2期島は累計17メートル以上沈み、今も年20センチ沈下しています。",
-                                         "say":  "さらにおきあいのにきじまはるいけいじゅうななめーとるいじょうしずみ、いまもねんにじゅっせんちちんかしています。"
-                                     }
-                                 ],
-                       "headline":  "伸縮配管と2期島17m沈下",
-                       "photo":  [
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "13-1"
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "足元の金属の継ぎ目",
-                       "tabi":  {
-                                    "pic":  1,
-                                    "arrow":  [
-                                                  0.24,
-                                                  0.27,
-                                                  0.43,
-                                                  0.37
-                                              ],
-                                    "circle":  [
-                                                   0.5,
-                                                   0.41,
-                                                   0.28,
-                                                   0.07
-                                               ],
-                                    "tag":  "床の金属の継ぎ目"
-                                },
-                       "lines":  [
-                                     {
-                                         "text":  "1期島も年5センチ沈みながら、ガラスの壁に歪みはひとつもありません。",
-                                         "say":  "いっきじまもねんごせんちしずみながら、がらすのかべにゆがみはひとつもありません。"
-                                     },
-                                     {
-                                         "text":  "次に関空を歩く時は、沈みのズレを逃がす床の金属の継ぎ目を足元で探してみてください。",
-                                         "say":  "つぎにかんくうをあるくときは、しずみのずれをにがすゆかのきんぞくのつぎめをあしもとでさがしてみてください。"
-                                     }
-                                 ],
-                       "headline":  "足元の金属の継ぎ目",
-                       "photo":  [
-                                     {
-                                         "pick":  "19-23",
-                                         "move":  "push-in",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.5
-                                                   ]
-                                     },
-                                     {
-                                         "pick":  "14-1",
-                                         "move":  "push-in",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.4
-                                                   ]
-                                     }
-                                 ]
-                   }
-               ],
-    "review":  "15/15"
+  "stage": "render",
+  "issue": 409,
+  "date": "2026-12-29",
+  "title": "13メートル以上も海へ沈んだ関西国際空港は、なぜ全長1.7キロの床が傾かないのか？約900本の油圧ジャッキと36万トンの鉄鉱石",
+  "masthead": "13mも海に沈んだ関西空港\nなぜ床が1ミリも傾かない？",
+  "source": "関西エアポート 地盤沈下観測データ・第1ターミナルビル不等沈下補正ジャッキアップ記録",
+  "style": "tabi",
+  "kicker": "ホテルと空港の謎",
+  "keywords": [
+    "13メートル",
+    "220万本",
+    "1.7キロ",
+    "約900本",
+    "油圧ジャッキ",
+    "36万トン",
+    "鉄鉱石"
+  ],
+  "pace": {
+    "speed": 1.15,
+    "line_pause": 0.22,
+    "scene_pause": 0.36
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/kagaku-scifi-tension.mp3",
+    "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/zu_01.mp4",
+    "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/zu_02.mp4",
+    "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/zu_03.mp4",
+    "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/zu_04.mp4",
+    "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/ai_01.mp4",
+    "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/ai_02.jpg",
+    "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/ai_03.jpg",
+    "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/ai_04.mp4",
+    "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/ai_05.jpg",
+    "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/ai_06.jpg",
+    "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/ai_07.jpg",
+    "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/ai_08.mp4",
+    "file:stories/media/2026-12-29-kenh11-kansai-kuukou-13m-chinka-900jack/ai_09.jpg",
+    "video:Kansai International Airport",
+    "video:pexels:airplane takeoff airport runway ocean",
+    "video:pixabay:airport terminal interior hall",
+    "video:pixabay:dredger ship marine construction",
+    "wiki:関西国際空港 => Kansai International Airport artificial island aerial view and Terminal 1 curved roof",
+    "wiki:サンドドレーン工法 => marine reclamation barge sand drain construction",
+    "wiki:伸縮継手 => stainless steel floor expansion joint cover"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.25
+  },
+  "scenes": [
+    {
+      "label": "13m沈下しても水平な床",
+      "lines": [
+        {
+          "text": "13メートル以上も海へ沈んだ関西国際空港は、なぜ床が傾かないのでしょうか。",
+          "say": "じゅうさんめーとるいじょうもうみへしずんだかんさいこくさいくうこうは、なぜゆかがかたむかないのでしょうか。",
+          "quote": true
+        }
+      ],
+      "headline": "13m沈下しても水平な床",
+      "photo": [
+        {
+          "move": "push-in",
+          "pick": "6-1"
+        },
+        {
+          "pick": "19-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.48
+          ]
+        }
+      ]
+    },
+    {
+      "label": "海底粘土層と220万本の砂杭",
+      "lines": [
+        {
+          "text": "13メートルは、ビル4階分の深さです。",
+          "say": "じゅうさんめーとるは、びるよんかいぶんのふかさです。"
+        },
+        {
+          "text": "水深18メートルの海底には、柔らかい粘土層が数百メートルも続きます。",
+          "say": "すいしんじゅうはちめーとるのかいていには、やわらかいねんどそうがすうひゃくめーとるもつづきます。"
+        },
+        {
+          "text": "岩盤まで杭が届かないため、砂の杭を220万本も打って粘土の水を絞りました。",
+          "say": "がんばんまでくいがとどかないため、すなのくいをにひゃくにじゅうまんぼんもうってねんどのみずをしぼりました。"
+        }
+      ],
+      "headline": "海底粘土層と220万本の砂杭",
+      "photo": [
+        {
+          "pick": "2-1",
+          "move": "hold",
+          "depth": false,
+          "fit": "contain"
+        },
+        {
+          "pick": "3-1",
+          "move": "hold",
+          "depth": false,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "label": "900本の柱と油圧ジャッキ",
+      "lines": [
+        {
+          "text": "それでも場所ごとに沈む速さがズレ、全長1.7キロの第1ターミナルは普通に造れば割れます。",
+          "say": "それでもばしょごとにしずむはやさがずれ、ぜんちょういってんななきろのだいいちたーみなるはふつうにつくればわれます。"
+        },
+        {
+          "text": "そこで1本800トンを支える約900本の柱を、地下の油圧ジャッキで持ち上げます。",
+          "say": "そこでいっぽんはっぴゃくとんをささえるやくきゅうひゃくほんのはしらを、ちかのゆあつじゃっきでもちあげます。"
+        },
+        {
+          "text": "6ミリや16ミリの鉄板を挟み、水平を守るのです。",
+          "say": "ろくみりやじゅうろくみりのてっぱんをはさみ、すいへいをまもるのです。"
+        }
+      ],
+      "headline": "900本の柱と油圧ジャッキ",
+      "photo": [
+        {
+          "move": "push-in",
+          "pick": "7-1"
+        },
+        {
+          "move": "push-in",
+          "pick": "8-1"
+        },
+        {
+          "move": "push-in",
+          "pick": "9-1"
+        },
+        {
+          "pick": "4-1",
+          "move": "hold",
+          "depth": false,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "label": "軽すぎた本館と36万トンの鉄鉱石",
+      "lines": [
+        {
+          "text": "しかし建設中、ジャッキだけでは防げない逆転現象が起きました。",
+          "say": "しかしけんせつちゅう、じゃっきだけではふせげないぎゃくてんげんしょうがおきました。"
+        },
+        {
+          "text": "地下室を掘った中央の本館が、軽くなりすぎたのです。",
+          "say": "ちかしつをほったちゅうおうのほんかんが、かるくなりすぎたのです。"
+        },
+        {
+          "text": "掘った土より軽いため、両翼のウイングより沈みにくく折れる恐れがありました。",
+          "say": "ほったつちよりかるいため、りょうよくのういんぐよりしずみにくくおれるおそれがありました。"
+        },
+        {
+          "text": "そこで本館の地下底に、重りとして36万トンの鉄鉱石を敷き詰めたのです。",
+          "say": "そこでほんかんのちかぞこに、おもりとしてさんじゅうろくまんとんのてっこうせきをしきつめたのです。"
+        }
+      ],
+      "headline": "軽すぎた本館と36万トンの鉄鉱石",
+      "photo": [
+        {
+          "move": "push-in",
+          "pick": "10-1"
+        },
+        {
+          "pick": "5-1",
+          "move": "hold",
+          "depth": false,
+          "fit": "contain"
+        },
+        {
+          "move": "push-in",
+          "pick": "11-1"
+        },
+        {
+          "move": "close-up",
+          "pick": "12-1"
+        }
+      ]
+    },
+    {
+      "label": "伸縮配管と2期島17m沈下",
+      "lines": [
+        {
+          "text": "地下の水道管や配線も、ジャッキの動きに合わせて伸縮する構造です。",
+          "say": "ちかのすいどうかんやはいせんも、じゃっきのうごきにあわせてしんしゅくするこうぞうです。"
+        },
+        {
+          "text": "さらに沖合の2期島は累計17メートル以上沈み、今も年20センチ沈下しています。",
+          "say": "さらにおきあいのにきじまはるいけいじゅうななめーとるいじょうしずみ、いまもねんにじゅっせんちちんかしています。"
+        }
+      ],
+      "headline": "伸縮配管と2期島17m沈下",
+      "photo": [
+        {
+          "move": "push-in",
+          "pick": "13-1"
+        }
+      ]
+    },
+    {
+      "label": "足元の金属の継ぎ目",
+      "tabi": {
+        "pic": 1,
+        "arrow": [
+          0.24,
+          0.27,
+          0.43,
+          0.37
+        ],
+        "circle": [
+          0.5,
+          0.41,
+          0.28,
+          0.07
+        ],
+        "tag": "床の金属の継ぎ目"
+      },
+      "lines": [
+        {
+          "text": "1期島も年5センチ沈みながら、ガラスの壁に歪みはひとつもありません。",
+          "say": "いっきじまもねんごせんちしずみながら、がらすのかべにゆがみはひとつもありません。"
+        },
+        {
+          "text": "次に関空を歩く時は、沈みのズレを逃がす床の金属の継ぎ目を足元で探してみてください。",
+          "say": "つぎにかんくうをあるくときは、しずみのずれをにがすゆかのきんぞくのつぎめをあしもとでさがしてみてください。"
+        }
+      ],
+      "headline": "足元の金属の継ぎ目",
+      "photo": [
+        {
+          "pick": "19-2",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "14-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "depth": false
+        }
+      ]
+    }
+  ],
+  "review": "15/15"
 }

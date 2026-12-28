@@ -1,419 +1,402 @@
 {
-    "stage":  "render",
-    "issue":  413,
-    "date":  "2026-12-29",
-    "title":  "財布の運転免許証に「中型車（8t）に限る」がある人、うっかり消すと20万円分の特権を失う理由と限定解除の罠",
-    "source":  "警察庁 道路交通法施行規則（平成19年・平成29年免許区分改正・深視力検査基準）",
-    "style":  "okane",
-    "keywords":  [
-                     "20万円",
-                     "8t未満",
-                     "3.5t未満",
-                     "25点",
-                     "9,000円",
-                     "限定解除",
-                     "深視力検査"
-                 ],
-    "pace":  {
-                 "speed":  1.16,
-                 "line_pause":  0.18,
-                 "scene_pause":  0.32
-             },
-    "voice":  2.4,
-    "fx":  {
-               "motion":  true,
-               "text":  true,
-               "enhance":  true
-           },
-    "searches":  [
-                     "music:file:stories/media/music/fluffing-a-duck.mp3",
-                     "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/specimen_s01.png",
-                     "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/shot_02.jpg",
-                     "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/specimen_s03.png",
-                     "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/specimen_s04.png",
-                     "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/zu_s06.png",
-                     "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/shot_07.jpg",
-                     "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/shot_11.jpg",
-                     "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/specimen_s14.png",
-                     "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/specimen_s17.png",
-                     "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/shot_18.jpg",
-                     "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/specimen_s19.png",
-                     "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/shot_20.jpg",
-                     "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/specimen_s22.png",
-                     "wiki:いすゞ・フォワード =\u003e Japanese Isuzu Forward medium box truck on road",
-                     "wiki:いすゞ・エルフ =\u003e Japanese Isuzu Elf 2-ton white box truck",
-                     "wiki:自動車教習所 =\u003e Japanese driving school practice course",
-                     "wiki:冷蔵車 =\u003e Japanese refrigerated box truck with cooling unit above cab",
-                     "wiki:ランドルト環 =\u003e Japanese Landolt C eye acuity chart"
-                 ],
-    "music":  {
-                  "pick":  "1-1",
-                  "volume":  0.18
-              },
-    "scenes":  [
-                   {
-                       "label":  "8t限定フック",
-                       "okane":  {
-                                     "stack":  [
-                                                   [
-                                                       "免許証の条件欄に",
-                                                       "white"
-                                                   ],
-                                                   [
-                                                       "「中型車(8t)」",
-                                                       "yellow"
-                                                   ],
-                                                   [
-                                                       "うっかり消すと",
-                                                       "white"
-                                                   ],
-                                                   [
-                                                       "20万円の大損！",
-                                                       "red"
-                                                   ]
-                                               ],
-                                     "circle":  [
-                                                    0.41,
-                                                    0.71,
-                                                    0.29,
-                                                    0.054
-                                                ],
-                                     "arrow":  [
-                                                   0.75,
-                                                   0.59,
-                                                   0.58,
-                                                   0.665
-                                               ]
-                                 },
-                       "lines":  [
-                                     {
-                                         "text":  "財布の免許証にこの一文がある人、うっかり消すと20万円分の権利を失うんです！",
-                                         "say":  "さいふのめんきょしょうにこのいちぶんがあるひと、うっかりけすとにじゅうまんえんぶんのけんりをうしなうんです！"
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "pick":  "2-1",
-                                         "move":  "push-in",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "2007年6月以前の特権",
-                       "okane":  {
-                                     "callouts":  [
-                                                      {
-
-                                                      },
-                                                      {
-                                                          "arrow":  [
-                                                                        0.78,
-                                                                        0.21,
-                                                                        0.66,
-                                                                        0.3
-                                                                    ],
-                                                          "circle":  [
-                                                                         0.57,
-                                                                         0.36,
-                                                                         0.34,
-                                                                         0.08
-                                                                     ]
-                                                      },
-                                                      {
-
-                                                      },
-                                                      {
-
-                                                      }
-                                                  ]
-                                 },
-                       "lines":  [
-                                     {
-                                         "text":  "実はこの表記、2007年6月1日までに普通免許を取った人の特権なんですよね。",
-                                         "say":  "じつはこのひょうき、にせんななねんろくがつついたちまでにふつうめんきょをとったひとのとっけんなんですよね。"
-                                     },
-                                     {
-                                         "text":  "制限ではなく、むしろ逆なんです。",
-                                         "say":  "せいげんではなく、むしろぎゃくなんです。"
-                                     },
-                                     {
-                                         "text":  "総重量8t未満・最大積載量5t未満のトラックまで運転できます。",
-                                         "say":  "そうじゅうりょうはちトンみまん、さいだいせきさいりょうごトンみまんのトラックまでうんてんできます。"
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "pick":  "3-1",
-                                         "move":  "push-in",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.35
-                                                   ]
-                                     },
-                                     {
-                                         "pick":  "4-1",
-                                         "move":  "push-in",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     },
-                                     {
-                                         "pick":  "5-1",
-                                         "move":  "hold",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     },
-                                     {
-                                         "pick":  "15-16",
-                                         "move":  "pan-right",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.5
-                                                   ]
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "今の普通免許3.5tとの差",
-                       "lines":  [
-                                     {
-                                         "text":  "一方、2017年3月以降の普通免許は総重量3.5t未満しか乗れません。",
-                                         "say":  "いっぽう、にせんじゅうななねんさんがついこうのふつうめんきょはそうじゅうりょうさんてんごトンみまんしかのれません。"
-                                     },
-                                     {
-                                         "text":  "引っ越し用の2t車でも4tを超え、今の普通免許では無免許の25点です。",
-                                         "say":  "ひっこしようにトンしゃでもよんトンをこえ、いまのふつうめんきょではむめんきょのにじゅうごてんです。"
-                                     },
-                                     {
-                                         "text":  "教習所で中型を取ると20万円以上かかる権利が、最初から付いているんです。",
-                                         "say":  "きょうしゅうじょでちゅうがたをとるとにじゅうまんえんいじょうかかるけんりが、さいしょからついているんです。"
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "pick":  "6-1",
-                                         "move":  "push-in",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     },
-                                     {
-                                         "pick":  "16-21",
-                                         "move":  "pan-left",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.5
-                                                   ]
-                                     },
-                                     {
-                                         "pick":  "7-1",
-                                         "move":  "push-in",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.35
-                                                   ]
-                                     },
-                                     {
-                                         "pick":  "17-2",
-                                         "move":  "pull-back",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.5
-                                                   ]
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "4t冷凍・パワーゲート車の罠",
-                       "okane":  {
-                                     "callouts":  [
-                                                      {
-
-                                                      },
-                                                      {
-
-                                                      },
-                                                      {
-                                                          "arrow":  [
-                                                                        0.46,
-                                                                        0.22,
-                                                                        0.6,
-                                                                        0.31
-                                                                    ],
-                                                          "circle":  [
-                                                                         0.71,
-                                                                         0.37,
-                                                                         0.18,
-                                                                         0.1
-                                                                     ]
-                                                      }
-                                                  ]
-                                 },
-                       "lines":  [
-                                     {
-                                         "text":  "ただし「4tトラックなら全部乗れる」と思うのは超危険です。",
-                                         "say":  "ただしよんトントラックならぜんぶのれるとおもうのはちょうきけんです。"
-                                     },
-                                     {
-                                         "text":  "冷凍機やパワーゲート付きは8tを超え、反則金9,000円と違反2点です。",
-                                         "say":  "れいとうきやパワーゲートつきははちトンをこえ、はんそくきんきゅうせんえんといはんにてんです。"
-                                     },
-                                     {
-                                         "text":  "乗る前に必ず車検証の総重量を見てください。",
-                                         "say":  "のるまえにかならずしゃけんしょうのそうじゅうりょうをみてください。"
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "pick":  "16-2",
-                                         "move":  "push-in",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.48
-                                                   ]
-                                     },
-                                     {
-                                         "pick":  "8-1",
-                                         "move":  "push-in",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.38
-                                                   ]
-                                     },
-                                     {
-                                         "pick":  "9-1",
-                                         "move":  "push-in",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "限定解除と深視力検査の罠",
-                       "okane":  {
-                                     "callouts":  [
-                                                      {
-
-                                                      },
-                                                      {
-
-                                                      },
-                                                      {
-                                                          "arrow":  [
-                                                                        0.75,
-                                                                        0.2,
-                                                                        0.59,
-                                                                        0.27
-                                                                    ],
-                                                          "circle":  [
-                                                                         0.5,
-                                                                         0.31,
-                                                                         0.13,
-                                                                         0.11
-                                                                     ]
-                                                      },
-                                                      {
-
-                                                      }
-                                                  ]
-                                 },
-                       "lines":  [
-                                     {
-                                         "text":  "で、ここからが重要なんですけど、安易な「限定解除」はヤバいです。",
-                                         "say":  "で、ここからがじゅうようなんですけど、あんいなげんていかいじょはやばいです。"
-                                     },
-                                     {
-                                         "text":  "8t限定なら更新は両眼0.7だけで、3本の棒が動く深視力検査は不要です。",
-                                         "say":  "はちトンげんていならこうしんはりょうがんれいてんななだけで、さんぼんのぼうがうごくしんしりょくけんさはふようです。"
-                                     },
-                                     {
-                                         "text":  "一度外すと毎回この検査が必須になり、落ちると3.5t未満へ格下げされるんです。",
-                                         "say":  "いちどはずすとまいかいこのけんさがひっすになり、おちるとさんてんごトンみまんへかくさげされるんです。"
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "pick":  "10-1",
-                                         "move":  "push-in",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     },
-                                     {
-                                         "pick":  "19-1",
-                                         "move":  "push-in",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     },
-                                     {
-                                         "pick":  "11-1",
-                                         "move":  "push-in",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.35
-                                                   ]
-                                     },
-                                     {
-                                         "pick":  "12-1",
-                                         "move":  "hold",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "二度と戻れない特権",
-                       "okane":  {
-                                     "callouts":  [
-                                                      {
-
-                                                      },
-                                                      {
-                                                          "arrow":  [
-                                                                        0.74,
-                                                                        0.26,
-                                                                        0.56,
-                                                                        0.35
-                                                                    ],
-                                                          "circle":  [
-                                                                         0.42,
-                                                                         0.4,
-                                                                         0.24,
-                                                                         0.07
-                                                                     ]
-                                                      }
-                                                  ]
-                                 },
-                       "lines":  [
-                                     {
-                                         "text":  "元の8t限定には、二度と戻れません。",
-                                         "say":  "もとのはちトンげんていには、にどともどれません。"
-                                     },
-                                     {
-                                         "text":  "1年超の失効でも完全に消えてしまいます。",
-                                         "say":  "いちねんちょうのしっこうでもかんぜんにきえてしまいます。"
-                                     },
-                                     {
-                                         "text":  "今すぐ財布の免許証で、左側の条件欄をチェックしてみてください！",
-                                         "say":  "いますぐさいふのめんきょしょうで、ひだりがわのじょうけんらんをチェックしてみてください！"
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "pick":  "13-1",
-                                         "move":  "push-in",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.36
-                                                   ]
-                                     },
-                                     {
-                                         "pick":  "14-1",
-                                         "move":  "push-in",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     }
-                                 ]
-                   }
-               ],
-    "review":  "18/18"
+  "stage": "render",
+  "issue": 413,
+  "date": "2026-12-29",
+  "title": "財布の運転免許証に「中型車（8t）に限る」がある人、うっかり消すと20万円分の特権を失う理由と限定解除の罠",
+  "source": "警察庁 道路交通法施行規則（平成19年・平成29年免許区分改正・深視力検査基準）",
+  "style": "okane",
+  "keywords": [
+    "20万円",
+    "8t未満",
+    "3.5t未満",
+    "25点",
+    "9,000円",
+    "限定解除",
+    "深視力検査"
+  ],
+  "pace": {
+    "speed": 1.16,
+    "line_pause": 0.18,
+    "scene_pause": 0.32
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/fluffing-a-duck.mp3",
+    "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/specimen_s01.png",
+    "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/shot_02.jpg",
+    "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/specimen_s03.png",
+    "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/specimen_s04.png",
+    "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/zu_s06.png",
+    "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/shot_07.jpg",
+    "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/shot_11.jpg",
+    "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/specimen_s14.png",
+    "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/specimen_s17.png",
+    "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/shot_18.jpg",
+    "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/specimen_s19.png",
+    "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/shot_20.jpg",
+    "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/specimen_s22.png",
+    "wiki:いすゞ・フォワード => Japanese Isuzu Forward medium box truck on road",
+    "wiki:いすゞ・エルフ => Japanese Isuzu Elf 2-ton white box truck",
+    "wiki:自動車教習所 => Japanese driving school practice course",
+    "wiki:冷蔵車 => Japanese refrigerated box truck with cooling unit above cab",
+    "wiki:ランドルト環 => Japanese Landolt C eye acuity chart"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.18
+  },
+  "scenes": [
+    {
+      "label": "8t限定フック",
+      "okane": {
+        "stack": [
+          [
+            "免許証の条件欄に",
+            "white"
+          ],
+          [
+            "「中型車(8t)」",
+            "yellow"
+          ],
+          [
+            "うっかり消すと",
+            "white"
+          ],
+          [
+            "20万円の大損！",
+            "red"
+          ]
+        ],
+        "circle": [
+          0.41,
+          0.71,
+          0.29,
+          0.054
+        ],
+        "arrow": [
+          0.75,
+          0.59,
+          0.58,
+          0.665
+        ]
+      },
+      "lines": [
+        {
+          "text": "財布の免許証にこの一文がある人、うっかり消すと20万円分の権利を失うんです！",
+          "say": "さいふのめんきょしょうにこのいちぶんがあるひと、うっかりけすとにじゅうまんえんぶんのけんりをうしなうんです！"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "2-1",
+          "move": "push-in",
+          "depth": false,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "label": "2007年6月以前の特権",
+      "okane": {
+        "callouts": [
+          {},
+          {
+            "arrow": [
+              0.78,
+              0.21,
+              0.66,
+              0.3
+            ],
+            "circle": [
+              0.57,
+              0.36,
+              0.34,
+              0.08
+            ]
+          },
+          {},
+          {}
+        ]
+      },
+      "lines": [
+        {
+          "text": "実はこの表記、2007年6月1日までに普通免許を取った人の特権なんですよね。",
+          "say": "じつはこのひょうき、にせんななねんろくがつついたちまでにふつうめんきょをとったひとのとっけんなんですよね。"
+        },
+        {
+          "text": "制限ではなく、むしろ逆なんです。",
+          "say": "せいげんではなく、むしろぎゃくなんです。"
+        },
+        {
+          "text": "総重量8t未満・最大積載量5t未満のトラックまで運転できます。",
+          "say": "そうじゅうりょうはちトンみまん、さいだいせきさいりょうごトンみまんのトラックまでうんてんできます。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "3-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        },
+        {
+          "pick": "4-1",
+          "move": "push-in",
+          "depth": false,
+          "fit": "contain"
+        },
+        {
+          "pick": "5-1",
+          "move": "hold",
+          "depth": false,
+          "fit": "contain"
+        },
+        {
+          "pick": "15-16",
+          "move": "pan-right",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "label": "今の普通免許3.5tとの差",
+      "lines": [
+        {
+          "text": "一方、2017年3月以降の普通免許は総重量3.5t未満しか乗れません。",
+          "say": "いっぽう、にせんじゅうななねんさんがついこうのふつうめんきょはそうじゅうりょうさんてんごトンみまんしかのれません。"
+        },
+        {
+          "text": "引っ越し用の2t車でも4tを超え、今の普通免許では無免許の25点です。",
+          "say": "ひっこしようにトンしゃでもよんトンをこえ、いまのふつうめんきょではむめんきょのにじゅうごてんです。"
+        },
+        {
+          "text": "教習所で中型を取ると20万円以上かかる権利が、最初から付いているんです。",
+          "say": "きょうしゅうじょでちゅうがたをとるとにじゅうまんえんいじょうかかるけんりが、さいしょからついているんです。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "6-1",
+          "move": "push-in",
+          "depth": false,
+          "fit": "contain"
+        },
+        {
+          "pick": "16-21",
+          "move": "pan-left",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "7-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        },
+        {
+          "pick": "17-2",
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "label": "4t冷凍・パワーゲート車の罠",
+      "okane": {
+        "callouts": [
+          {},
+          {},
+          {
+            "arrow": [
+              0.46,
+              0.22,
+              0.6,
+              0.31
+            ],
+            "circle": [
+              0.71,
+              0.37,
+              0.18,
+              0.1
+            ]
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "ただし「4tトラックなら全部乗れる」と思うのは超危険です。",
+          "say": "ただしよんトントラックならぜんぶのれるとおもうのはちょうきけんです。"
+        },
+        {
+          "text": "冷凍機やパワーゲート付きは8tを超え、反則金9,000円と違反2点です。",
+          "say": "れいとうきやパワーゲートつきははちトンをこえ、はんそくきんきゅうせんえんといはんにてんです。"
+        },
+        {
+          "text": "乗る前に必ず車検証の総重量を見てください。",
+          "say": "のるまえにかならずしゃけんしょうのそうじゅうりょうをみてください。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "16-2",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.48
+          ]
+        },
+        {
+          "pick": "8-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.38
+          ]
+        },
+        {
+          "pick": "9-1",
+          "move": "push-in",
+          "depth": false,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "label": "限定解除と深視力検査の罠",
+      "okane": {
+        "callouts": [
+          {},
+          {},
+          {
+            "arrow": [
+              0.75,
+              0.2,
+              0.59,
+              0.27
+            ],
+            "circle": [
+              0.5,
+              0.31,
+              0.13,
+              0.11
+            ]
+          },
+          {}
+        ]
+      },
+      "lines": [
+        {
+          "text": "さらに最大の落とし穴が、うっかり「限定解除」してしまうことです。",
+          "say": "さらにさいだいのおとしあなが、うっかりげんていかいじょしてしまうことです。"
+        },
+        {
+          "text": "8t限定なら更新は両眼0.7だけで、3本の棒が動く深視力検査は不要です。",
+          "say": "はちトンげんていならこうしんはりょうがんれいてんななだけで、さんぼんのぼうがうごくしんしりょくけんさはふようです。"
+        },
+        {
+          "text": "一度外すと毎回この検査が必須になり、落ちると3.5t未満へ格下げされるんです。",
+          "say": "いちどはずすとまいかいこのけんさがひっすになり、おちるとさんてんごトンみまんへかくさげされるんです。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "10-1",
+          "move": "push-in",
+          "depth": false,
+          "fit": "contain"
+        },
+        {
+          "pick": "19-1",
+          "move": "push-in",
+          "depth": false,
+          "fit": "contain"
+        },
+        {
+          "pick": "11-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ],
+          "depth": false
+        },
+        {
+          "pick": "12-1",
+          "move": "hold",
+          "depth": false,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "label": "二度と戻れない特権",
+      "okane": {
+        "callouts": [
+          {},
+          {
+            "arrow": [
+              0.74,
+              0.26,
+              0.56,
+              0.35
+            ],
+            "circle": [
+              0.42,
+              0.4,
+              0.24,
+              0.07
+            ]
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "元の8t限定には、二度と戻れません。",
+          "say": "もとのはちトンげんていには、にどともどれません。"
+        },
+        {
+          "text": "1年超の失効でも完全に消えてしまいます。",
+          "say": "いちねんちょうのしっこうでもかんぜんにきえてしまいます。"
+        },
+        {
+          "text": "今すぐ財布の免許証で、左側の条件欄をチェックしてみてください！",
+          "say": "いますぐさいふのめんきょしょうで、ひだりがわのじょうけんらんをチェックしてみてください！"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "13-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.36
+          ]
+        },
+        {
+          "pick": "14-1",
+          "move": "push-in",
+          "depth": false,
+          "fit": "contain"
+        }
+      ]
+    }
+  ],
+  "review": "18/18"
 }

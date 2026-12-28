@@ -1,246 +1,248 @@
 {
-    "stage":  "render",
-    "issue":  414,
-    "date":  "2026-12-29",
-    "title":  "土曜日なのに朝から学校も会社もあった昭和の「半ドン」…4時間目のチャイムと母の焼きそば、1回20円のガチャガチャの記憶",
-    "masthead":  "今じゃ考えられない\n昭和の土曜「半ドン」",
-    "source":  "昭和の学校・家庭生活史アーカイブ・全国銀行協会週休二日制移行記録（1989年2月）",
-    "style":  "showa_cinema",
-    "kicker":  "昭和の常識",
-    "keywords":  [
-                     "半ドン",
-                     "4時間目",
-                     "焼きそば",
-                     "1989年",
-                     "100円玉",
-                     "20円"
-                 ],
-    "pace":  {
-                 "speed":  1.14,
-                 "line_pause":  0.24,
-                 "scene_pause":  0.40
-             },
-    "voice":  2.4,
-    "fx":  {
-               "motion":  true,
-               "depth":  true,
-               "text":  true,
-               "enhance":  true
-           },
-    "searches":  [
-                     "music:file:stories/media/music/bach-prelude-c-warm.mp3",
-                     "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_01.mp4",
-                     "wiki:ランドセル =\u003e traditional black and red Japanese leather randoseru school backpacks",
-                     "wiki:ブラウン管 =\u003e vintage Japanese wooden CRT television set with rotary dial",
-                     "wiki:商店街 =\u003e nostalgic Japanese shotengai shopping street daytime",
-                     "wiki:百円硬貨 =\u003e Japanese 100 yen cherry blossom coin macro",
-                     "wiki:カプセルトイ =\u003e retro Japanese capsule toy gachapon vending machine",
-                     "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_02.png",
-                     "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_03.mp4",
-                     "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_05.mp4",
-                     "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_06.mp4",
-                     "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_07.mp4",
-                     "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_08.mp4",
-                     "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_09.png",
-                     "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_10.mp4",
-                     "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_11.mp4",
-                     "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_14.png",
-                     "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_15.mp4"
-                 ],
-    "music":  {
-                  "pick":  "1-1",
-                  "volume":  0.24
-              },
-    "scenes":  [
-                   {
-                       "label":  "4時間目のチャイム",
-                       "era":  "昭和40〜60年代",
-                       "headline":  "土曜の昼に弾けた教室の空気",
-                       "lines":  [
-                                     {
-                                         "text":  "土曜日なのに朝から学校も会社もあった、昭和の「半ドン」を覚えていますか？",
-                                         "say":  "どようびなのにあさからがっこうもかいしゃもあった、しょうわのはんどんをおぼえていますか？"
-                                     },
-                                     {
-                                         "text":  "昼の12時半、4時間目のチャイムと同時に教室の空気が弾けました。",
-                                         "say":  "ひるのじゅうにじはん、よじかんめのチャイムとどうじにきょうしつのくうきがはじけました。"
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "2-1"
-                                     },
-                                     {
-                                         "pick":  "3-15",
-                                         "move":  "push-in",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "給食なしの帰り道",
-                       "era":  "土曜の下校風景",
-                       "headline":  "上履き袋を振り回した帰り道",
-                       "lines":  [
-                                     {
-                                         "text":  "土曜日の学校には、給食がありません。",
-                                         "say":  "どようびのがっこうには、きゅうしょくがありません。"
-                                     },
-                                     {
-                                         "text":  "お腹を空かせた子どもたちが、上履き袋を振り回しながら校門を飛び出します。",
-                                         "say":  "おなかをすかせたこどもたちが、うわばきぶくろをふりまわしながらこうもんをとびだします。"
-                                     },
-                                     {
-                                         "text":  "ランドセルが背中で軽く跳ねる、一週間でいちばん自由な帰り道でした。",
-                                         "say":  "ランドセルがせなかでかるくはねる、いっしゅうかんでいちばんじゆうなかえりみちでした。"
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "pick":  "8-1",
-                                         "move":  "hold",
-                                         "depth":  false
-                                     },
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "9-1"
-                                     },
-                                     {
-                                         "pick":  "3-1",
-                                         "move":  "push-in",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "母の焼きそばと麦茶",
-                       "era":  "土曜昼の茶の間",
-                       "headline":  "粉末ソースの香ばしい匂い",
-                       "lines":  [
-                                     {
-                                         "text":  "玄関を開けると、台所から粉末ソースが焦げる香ばしい匂いが漂ってきます。",
-                                         "say":  "げんかんをあけると、だいどころからふんまつソースがこげるこうばしいにおいがただよってきます。"
-                                     },
-                                     {
-                                         "text":  "食卓の主役は、母が炒めた焼きそばやチャーハン。",
-                                         "say":  "しょくたくのしゅやくは、ははがいためたやきそばやチャーハン。"
-                                     },
-                                     {
-                                         "text":  "お昼のテレビを見ながら、冷たい麦茶と一緒に夢中で頬張りました。",
-                                         "say":  "おひるのテレビをみながら、つめたいむぎちゃといっしょにむちゅうでほおばりました。"
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "10-1"
-                                     },
-                                     {
-                                         "move":  "pull-back",
-                                         "pick":  "11-1"
-                                     },
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "13-1"
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "銀行も正午で閉店",
-                       "era":  "昭和〜1989年",
-                       "headline":  "父と小学生が歩いた商店街",
-                       "lines":  [
-                                     {
-                                         "text":  "実は1989年の冬まで、銀行の窓口さえ土曜の昼12時に閉まっていました。",
-                                         "say":  "じつはせんきゅうひゃくはちじゅうきゅうねんのふゆまで、ぎんこうのまどぐちさえどようのひるじゅうにじにしまっていました。"
-                                     },
-                                     {
-                                         "text":  "正午のシャッターが下りると、スーツ姿の父と小学生が同じ商店街を帰ります。",
-                                         "say":  "しょうごのシャッターがおりると、スーツすがたのちちとしょうがくせいがおなじしょうてんがいをかえります。"
-                                     },
-                                     {
-                                         "text":  "街じゅうが一斉に休日へ切り替わる、あの独特の解放感。",
-                                         "say":  "まちじゅうがいっせいにきゅうじつへきりかわる、あのどくとくのかいほうかん。"
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "pick":  "14-1",
-                                         "move":  "hold",
-                                         "depth":  false
-                                     },
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "15-1"
-                                     },
-                                     {
-                                         "move":  "pan-right",
-                                         "pick":  "16-1"
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "100円玉と駄菓子屋",
-                       "era":  "昭和50年代の午後",
-                       "headline":  "1回20円のガチャガチャ",
-                       "lines":  [
-                                     {
-                                         "text":  "午後には100円玉を握りしめ、近所の駄菓子屋へ走りました。",
-                                         "say":  "ごごにはひゃくえんだまをにぎりしめ、きんじょのだがしやへはしりました。"
-                                     },
-                                     {
-                                         "text":  "店先で1回20円のガチャガチャを回し、10円の当たりくじに一喜一憂した長い午後。",
-                                         "say":  "みせさきでいっかいにじゅうえんのガチャガチャをまわし、じゅうえんのあたりくじにいっきいちゆうしたながいごご。"
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "pick":  "6-18",
-                                         "move":  "push-in",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     },
-                                     {
-                                         "pick":  "7-4",
-                                         "move":  "push-in",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     },
-                                     {
-                                         "pick":  "17-1",
-                                         "move":  "hold",
-                                         "depth":  false
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "土曜昼の定番メニュー",
-                       "era":  "消えた土曜の記憶",
-                       "headline":  "二度と戻らない土曜のワクワク",
-                       "lines":  [
-                                     {
-                                         "text":  "週休二日が当たり前の今、あの土曜日のワクワクは二度と戻ってきません。",
-                                         "say":  "しゅうきゅうふつかがあたりまえのいま、あのどようびのワクワクはにどともどってきません。"
-                                     },
-                                     {
-                                         "text":  "半ドンで走って帰った土曜のお昼、あなたの家の食卓で待っていた定番メニューは何でしたか？",
-                                         "say":  "はんどんではしってかえったどようのおひる、あなたのいえのしょくたくでまっていたていばんメニューはなんでしたか？"
-                                     }
-                                 ],
-                       "photo":  [
-                                     {
-                                         "move":  "pull-back",
-                                         "pick":  "12-1"
-                                     },
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "18-1"
-                                     }
-                                 ]
-                   }
-               ],
-    "review":  "16/16"
+  "stage": "render",
+  "issue": 414,
+  "date": "2026-12-29",
+  "title": "土曜日なのに朝から学校も会社もあった昭和の「半ドン」…4時間目のチャイムと母の焼きそば、1回20円のガチャガチャの記憶",
+  "masthead": "今じゃ考えられない\n昭和の土曜「半ドン」",
+  "source": "昭和の学校・家庭生活史アーカイブ・全国銀行協会週休二日制移行記録（1989年2月）",
+  "style": "showa_cinema",
+  "kicker": "昭和の常識",
+  "keywords": [
+    "半ドン",
+    "4時間目",
+    "焼きそば",
+    "1989年",
+    "100円玉",
+    "20円"
+  ],
+  "pace": {
+    "speed": 1.14,
+    "line_pause": 0.24,
+    "scene_pause": 0.4
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3",
+    "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_01.mp4",
+    "wiki:ランドセル => traditional black and red Japanese leather randoseru school backpacks",
+    "wiki:ブラウン管 => vintage Japanese wooden CRT television set with rotary dial",
+    "wiki:商店街 => nostalgic Japanese shotengai shopping street daytime",
+    "wiki:百円硬貨 => Japanese 100 yen cherry blossom coin macro",
+    "wiki:カプセルトイ => retro Japanese capsule toy gachapon vending machine",
+    "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_02.png",
+    "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_03.mp4",
+    "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_05.mp4",
+    "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_06.mp4",
+    "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_07.mp4",
+    "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_08.mp4",
+    "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_09.png",
+    "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_10.mp4",
+    "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_11.mp4",
+    "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_14.png",
+    "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_15.mp4"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.24
+  },
+  "scenes": [
+    {
+      "label": "昭和の土曜・半ドン",
+      "era": "昭和40〜60年代",
+      "headline": "朝から学校も会社もあった土曜日",
+      "lines": [
+        {
+          "text": "土曜日なのに朝から学校も会社もあった、昭和の「半ドン」を覚えていますか？",
+          "say": "どようびなのにあさからがっこうもかいしゃもあった、しょうわのはんどんをおぼえていますか？"
+        }
+      ],
+      "photo": [
+        {
+          "move": "push-in",
+          "pick": "2-1"
+        }
+      ]
+    },
+    {
+      "label": "4時間目のチャイムと下校",
+      "era": "土曜昼12時半の下校",
+      "headline": "給食なしで飛び出した校門",
+      "lines": [
+        {
+          "text": "昼の12時半、4時間目のチャイムと同時に教室の空気が一斉に弾けました。",
+          "say": "ひるのじゅうにじはん、よじかんめのチャイムとどうじにきょうしつのくうきがいっせいにはじけました。"
+        },
+        {
+          "text": "土曜日の学校には、給食がありません。",
+          "say": "どようびのがっこうには、きゅうしょくがありません。"
+        },
+        {
+          "text": "お腹を空かせた子どもたちが、上履き袋を振り回しながら校門を飛び出します。",
+          "say": "おなかをすかせたこどもたちが、うわばきぶくろをふりまわしながらこうもんをとびだします。"
+        },
+        {
+          "text": "ランドセルが背中で軽く跳ねる、一週間でいちばん自由な帰り道でした。",
+          "say": "ランドセルがせなかでかるくはねる、いっしゅうかんでいちばんじゆうなかえりみちでした。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "8-1",
+          "move": "hold",
+          "depth": false
+        },
+        {
+          "move": "push-in",
+          "pick": "9-1"
+        },
+        {
+          "pick": "3-8",
+          "move": "push-in",
+          "depth": false,
+          "fit": "contain"
+        },
+        {
+          "pick": "3-3",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        }
+      ]
+    },
+    {
+      "label": "母の焼きそばと麦茶",
+      "era": "土曜昼の茶の間",
+      "headline": "粉末ソースの香ばしい匂い",
+      "lines": [
+        {
+          "text": "玄関を開けると、台所から粉末ソースが焦げる香ばしい匂いが漂ってきます。",
+          "say": "げんかんをあけると、だいどころからふんまつソースがこげるこうばしいにおいがただよってきます。"
+        },
+        {
+          "text": "食卓の主役は、母が炒めた焼きそばやチャーハン。",
+          "say": "しょくたくのしゅやくは、ははがいためたやきそばやチャーハン。"
+        },
+        {
+          "text": "お昼のテレビを見ながら、冷たい麦茶と一緒に夢中で頬張りました。",
+          "say": "おひるのテレビをみながら、つめたいむぎちゃといっしょにむちゅうでほおばりました。"
+        }
+      ],
+      "photo": [
+        {
+          "move": "push-in",
+          "pick": "10-1"
+        },
+        {
+          "move": "pull-back",
+          "pick": "11-1"
+        },
+        {
+          "move": "push-in",
+          "pick": "13-1"
+        }
+      ]
+    },
+    {
+      "label": "銀行も正午で閉店",
+      "era": "昭和〜1989年",
+      "headline": "父と小学生が歩いた商店街",
+      "lines": [
+        {
+          "text": "実は1989年の冬まで、銀行の窓口さえ土曜の昼12時に閉まっていました。",
+          "say": "じつはせんきゅうひゃくはちじゅうきゅうねんのふゆまで、ぎんこうのまどぐちさえどようのひるじゅうにじにしまっていました。"
+        },
+        {
+          "text": "正午のシャッターが下りると、スーツ姿の父と小学生が同じ商店街を帰ります。",
+          "say": "しょうごのシャッターがおりると、スーツすがたのちちとしょうがくせいがおなじしょうてんがいをかえります。"
+        },
+        {
+          "text": "街じゅうが一斉に休日へ切り替わる、あの独特の解放感。",
+          "say": "まちじゅうがいっせいにきゅうじつへきりかわる、あのどくとくのかいほうかん。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "14-1",
+          "move": "hold",
+          "depth": false
+        },
+        {
+          "move": "push-in",
+          "pick": "15-1"
+        },
+        {
+          "move": "pan-right",
+          "pick": "16-1"
+        }
+      ]
+    },
+    {
+      "label": "100円玉と駄菓子屋",
+      "era": "昭和50年代の午後",
+      "headline": "1回20円のガチャガチャ",
+      "lines": [
+        {
+          "text": "午後には100円玉を握りしめ、近所の駄菓子屋へ走りました。",
+          "say": "ごごにはひゃくえんだまをにぎりしめ、きんじょのだがしやへはしりました。"
+        },
+        {
+          "text": "店先で1回20円のガチャガチャを回し、10円の当たりくじに一喜一憂した長い午後。",
+          "say": "みせさきでいっかいにじゅうえんのガチャガチャをまわし、じゅうえんのあたりくじにいっきいちゆうしたながいごご。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "6-2",
+          "move": "push-in",
+          "depth": false,
+          "fit": "contain"
+        },
+        {
+          "pick": "7-4",
+          "move": "push-in",
+          "depth": false,
+          "fit": "contain"
+        },
+        {
+          "pick": "17-1",
+          "move": "hold",
+          "depth": false
+        }
+      ]
+    },
+    {
+      "label": "土曜昼の定番メニュー",
+      "era": "消えた土曜の記憶",
+      "headline": "二度と戻らない土曜のワクワク",
+      "lines": [
+        {
+          "text": "夕方まで外で遊び尽くしても、まだ翌日に日曜日が丸ごと残っている贅沢がありました。",
+          "say": "ゆうがたまでそとであそびつくしても、まだよくじつににちようびがまるごとのこっているぜいたくがありました。"
+        },
+        {
+          "text": "半ドンで走って帰った土曜のお昼、あなたの家の食卓で待っていた定番メニューは何でしたか？",
+          "say": "はんどんではしってかえったどようのおひる、あなたのいえのしょくたくでまっていたていばんメニューはなんでしたか？"
+        }
+      ],
+      "photo": [
+        {
+          "move": "pull-back",
+          "pick": "12-1"
+        },
+        {
+          "move": "push-in",
+          "pick": "18-1"
+        }
+      ]
+    }
+  ],
+  "review": "16/16"
 }

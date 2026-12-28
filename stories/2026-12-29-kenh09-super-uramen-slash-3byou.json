@@ -1,279 +1,265 @@
 {
-    "stage":  "render",
-    "issue":  411,
-    "date":  "2026-12-29",
-    "title":  "本物だと思って買っているのに裏面を見るとほぼ油や糖液…「／」で見抜くスーパーの要注意食品3選",
-    "masthead":  "スーパーの原材料3秒チェック\n「／」で見抜く要注意3選",
-    "source":  "消費者庁 食品表示基準（原材料名の重量順表示・添加物スラッシュ区分・公正競争規約）",
-    "style":  "shoku",
-    "kicker":  "食と健康の裏知識",
-    "keywords":  [
-                     "／",
-                     "第3位",
-                     "加糖はちみつ",
-                     "第2位",
-                     "植物油脂",
-                     "第1位",
-                     "調味梅干"
-                 ],
-    "pace":  {
-                 "speed":  1.15,
-                 "line_pause":  0.22,
-                 "scene_pause":  0.36
-             },
-    "voice":  2.4,
-    "fx":  {
-               "motion":  true,
-               "depth":  true,
-               "text":  true,
-               "enhance":  true
-           },
-    "searches":  [
-                     "music:file:stories/media/music/bach-prelude-c-warm.mp3",
-                     "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/shot_01.jpg",
-                     "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/shot_02.mp4",
-                     "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/shot_08.jpg",
-                     "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/shot_14.mp4",
-                     "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/shot_15.jpg",
-                     "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/shot_19.mp4",
-                     "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/shot_21.jpg",
-                     "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/shot_22.mp4",
-                     "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/card_03.png",
-                     "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/card_04.mp4",
-                     "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/card_05.mp4",
-                     "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/card_07.png",
-                     "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/card_09.mp4",
-                     "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/card_11.png",
-                     "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/card_12.mp4",
-                     "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/card_16.png",
-                     "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/card_17.png",
-                     "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/card_20.mp4",
-                     "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/card_23.png",
-                     "video:pixabay:pouring honey glass jar",
-                     "video:pexels:honey dripping wooden dipper",
-                     "video:pixabay:melted cheese toast bread",
-                     "video:pexels:japanese rice chopsticks meal",
-                     "wiki:蜂蜜 =\u003e golden pure honey in plain glass jar with dipper, no brand label",
-                     "wiki:ナチュラルチーズ =\u003e shredded natural cheese on wooden board, no brand package",
-                     "wiki:梅干し =\u003e traditional red shiso Japanese pickled umeboshi plums in ceramic bowl",
-                     "wiki:白米 =\u003e steaming hot white Japanese rice with single umeboshi plum"
-                 ],
-    "music":  {
-                  "pick":  "1-1",
-                  "volume":  0.26
-              },
-    "scenes":  [
-                   {
-                       "label":  "重量順とスラッシュの法則",
-                       "lines":  [
-                                     {
-                                         "text":  "本物だと思って買っているのに、裏面を見るとほぼ油や糖液の偽物食品が3つあります。",
-                                         "say":  "ほんものだとおもってかっているのに、うらめんをみるとほぼあぶらやとうえきのにせものしょくひんがみっつあります。",
-                                         "quote":  true
-                                     },
-                                     {
-                                         "text":  "目印は、原材料の順番と「／」。",
-                                         "say":  "めじるしは、げんざいりょうのじゅんばんとすらっしゅ。"
-                                     },
-                                     {
-                                         "text":  "食品表示法では重い順に材料が並び、スラッシュの後ろはすべて添加物になります。",
-                                         "say":  "しょくひんひょうじほうではおもいじゅんにざいりょうがならび、すらっしゅのうしろはすべててんかぶつになります。"
-                                     }
-                                 ],
-                       "headline":  "重量順とスラッシュの法則",
-                       "photo":  [
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "3-1"
-                                     },
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "2-1"
-                                     },
-                                     {
-                                         "pick":  "11-1",
-                                         "move":  "push-in",
-                                         "depth":  false
-                                     },
-                                     {
-                                         "pick":  "12-1",
-                                         "move":  "push-in",
-                                         "depth":  false
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "第3位 加糖はちみつ",
-                       "lines":  [
-                                     {
-                                         "text":  "第3位は、毎朝なめる手頃なはちみつ。",
-                                         "say":  "だいさんいは、まいあさなめるてごろなはちみつ。"
-                                     },
-                                     {
-                                         "text":  "純粋はちみつなら材料は「はちみつ」1種類だけで、スラッシュもゼロです。",
-                                         "say":  "じゅんすいはちみつならざいりょうははちみついっしゅるいだけで、すらっしゅもぜろです。"
-                                     },
-                                     {
-                                         "text":  "ただ「加糖はちみつ」の容器には、水あめや果糖ぶどう糖液糖が最大4割も混ざっています。",
-                                         "say":  "ただかとうはちみつのようきには、みずあめやかとうぶどうとうえきとうがさいだいよんわりもまざっています。"
-                                     }
-                                 ],
-                       "headline":  "第3位 加糖はちみつ",
-                       "photo":  [
-                                     {
-                                         "pick":  "25-1",
-                                         "move":  "push-in",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.5
-                                                   ]
-                                     },
-                                     {
-                                         "pick":  "13-1",
-                                         "move":  "push-in",
-                                         "depth":  false
-                                     },
-                                     {
-                                         "pick":  "14-1",
-                                         "move":  "push-in",
-                                         "depth":  false
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "第2位 格安のとろけるチーズ",
-                       "lines":  [
-                                     {
-                                         "text":  "第2位は、格安のとろけるチーズ。",
-                                         "say":  "だいにいは、かくやすのとろけるちーず。"
-                                     },
-                                     {
-                                         "text":  "本物は「ナチュラルチーズ」ですが、安い袋の裏にはチーズとすら書けません。",
-                                         "say":  "ほんものはなちゅらるちーずですが、やすいふくろのうらにはちーずとすらかけません。"
-                                     },
-                                     {
-                                         "text":  "名称は「乳等を主要原料とする食品」で、主役は植物油脂とリン酸塩などの乳化剤です。",
-                                         "say":  "めいしょうはにゅうとうをしゅようげんりょうとするしょくひんで、しゅやくはしょくぶつゆしとりんさんえんなどのにゅうかざいです。"
-                                     }
-                                 ],
-                       "headline":  "第2位 格安のとろけるチーズ",
-                       "photo":  [
-                                     {
-                                         "pick":  "26-7",
-                                         "move":  "push-in",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.48
-                                                   ]
-                                     },
-                                     {
-                                         "pick":  "15-1",
-                                         "move":  "push-in",
-                                         "depth":  false
-                                     },
-                                     {
-                                         "pick":  "16-1",
-                                         "move":  "push-in",
-                                         "depth":  false
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "第1位 減塩タイプの梅干し",
-                       "lines":  [
-                                     {
-                                         "text":  "そして第1位は、減塩タイプの梅干し。",
-                                         "say":  "そしてだいいちいは、げんえんたいぷのうめぼし。"
-                                     },
-                                     {
-                                         "text":  "昔ながらの「梅干」は塩分約20％で、材料は梅と塩としそだけです。",
-                                         "say":  "むかしながらのうめぼしはえんぶんやくにじゅっぱーせんとで、ざいりょうはうめとしおとしそだけです。"
-                                     },
-                                     {
-                                         "text":  "しかし塩分5％前後の「調味梅干」は、そのままではすぐ傷みます。",
-                                         "say":  "しかしえんぶんごぱーせんとぜんごのちょうみうめぼしは、そのままではすぐいたみます。"
-                                     }
-                                 ],
-                       "headline":  "第1位 減塩タイプの梅干し",
-                       "photo":  [
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "5-1"
-                                     },
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "6-1"
-                                     },
-                                     {
-                                         "pick":  "17-1",
-                                         "move":  "push-in",
-                                         "depth":  false
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "調味梅干の裏面と1日半分",
-                       "lines":  [
-                                     {
-                                         "text":  "そこで果糖ぶどう糖液糖に漬けられ、スラッシュの後ろに5種類以上の添加物が入るんです。",
-                                         "say":  "そこでかとうぶどうとうえきとうにつけられ、すらっしゅのうしろにごしゅるいいじょうのてんかぶつがはいるんです。"
-                                     },
-                                     {
-                                         "text":  "減塩したいなら、無添加の梅干を1日半分にする方が糖分も添加物も防げます。",
-                                         "say":  "げんえんしたいなら、むてんかのうめぼしをいちにちはんぶんにするほうがとうぶんもてんかぶつもふせげます。"
-                                     }
-                                 ],
-                       "headline":  "調味梅干の裏面と1日半分",
-                       "photo":  [
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "7-1"
-                                     },
-                                     {
-                                         "pick":  "18-1",
-                                         "move":  "push-in",
-                                         "depth":  false
-                                     },
-                                     {
-                                         "pick":  "19-1",
-                                         "move":  "push-in",
-                                         "depth":  false
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "裏面の名称チェック",
-                       "lines":  [
-                                     {
-                                         "text":  "見る場所は、表ではなく裏面の名称。",
-                                         "say":  "みるばしょは、おもてではなくうらめんのめいしょう。"
-                                     },
-                                     {
-                                         "text":  "今夜冷蔵庫を開けて、この3つの裏に「／」がないか覗いてみてください。",
-                                         "say":  "こんやれいぞうこをあけて、このみっつのうらにすらっしゅがないかのぞいてみてください。"
-                                     }
-                                 ],
-                       "headline":  "裏面の名称チェック",
-                       "photo":  [
-                                     {
-                                         "pick":  "27-2",
-                                         "move":  "push-in",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.5
-                                                   ]
-                                     },
-                                     {
-                                         "pick":  "20-1",
-                                         "move":  "push-in",
-                                         "depth":  false
-                                     },
-                                     {
-                                         "move":  "pull-back",
-                                         "pick":  "9-1"
-                                     }
-                                 ]
-                   }
-               ],
-    "review":  "19/19"
+  "stage": "render",
+  "issue": 411,
+  "date": "2026-12-29",
+  "title": "本物だと思って買っているのに裏面を見るとほぼ油や糖液…「／」で見抜くスーパーの要注意食品3選",
+  "masthead": "スーパーの原材料3秒チェック\n「／」で見抜く要注意3選",
+  "source": "消費者庁 食品表示基準（原材料名の重量順表示・添加物スラッシュ区分・公正競争規約）",
+  "style": "shoku",
+  "kicker": "食と健康の裏知識",
+  "keywords": [
+    "／",
+    "第3位",
+    "加糖はちみつ",
+    "第2位",
+    "植物油脂",
+    "第1位",
+    "調味梅干"
+  ],
+  "pace": {
+    "speed": 1.15,
+    "line_pause": 0.22,
+    "scene_pause": 0.36
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3",
+    "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/shot_01.jpg",
+    "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/shot_02.mp4",
+    "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/shot_08.jpg",
+    "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/shot_14.mp4",
+    "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/shot_15.jpg",
+    "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/shot_19.mp4",
+    "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/shot_21.jpg",
+    "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/shot_22.mp4",
+    "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/card_03.png",
+    "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/card_04.mp4",
+    "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/card_05.mp4",
+    "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/card_07.png",
+    "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/card_09.mp4",
+    "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/card_11.png",
+    "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/card_12.mp4",
+    "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/card_16.png",
+    "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/card_17.png",
+    "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/card_20.mp4",
+    "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/card_23.png",
+    "video:pixabay:pouring honey glass jar",
+    "video:pexels:honey dripping wooden dipper",
+    "video:pixabay:melted cheese toast bread",
+    "video:pexels:japanese rice chopsticks meal",
+    "wiki:蜂蜜 => golden pure honey in plain glass jar with dipper, no brand label",
+    "wiki:ナチュラルチーズ => shredded natural cheese on wooden board, no brand package",
+    "wiki:梅干し => traditional red shiso Japanese pickled umeboshi plums in ceramic bowl",
+    "wiki:白米 => steaming hot white Japanese rice with single umeboshi plum"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.26
+  },
+  "scenes": [
+    {
+      "label": "裏面の偽物食品3選",
+      "headline": "裏面の要注意食品3選",
+      "lines": [
+        {
+          "text": "本物だと思って買っているのに、裏面を見るとほぼ油や糖液の偽物食品が3つあります。",
+          "say": "ほんものだとおもってかっているのに、うらめんをみるとほぼあぶらやとうえきのにせものしょくひんがみっつあります。",
+          "quote": true
+        }
+      ],
+      "photo": [
+        {
+          "move": "push-in",
+          "pick": "3-1"
+        }
+      ]
+    },
+    {
+      "label": "重量順と第3位・加糖はちみつ",
+      "headline": "第3位 加糖はちみつ",
+      "lines": [
+        {
+          "text": "目印は、重い順に並ぶ原材料と「／」の後ろの添加物。",
+          "say": "めじるしは、おもいじゅんにならぶげんざいりょうとすらっしゅのうしろのてんかぶつ。"
+        },
+        {
+          "text": "第3位は、毎朝なめる手頃なはちみつ。",
+          "say": "だいさんいは、まいあさなめるてごろなはちみつ。"
+        },
+        {
+          "text": "純粋はちみつなら材料は「はちみつ」1種類だけで、スラッシュもゼロです。",
+          "say": "じゅんすいはちみつならざいりょうははちみついっしゅるいだけで、すらっしゅもぜろです。"
+        },
+        {
+          "text": "ただ「加糖はちみつ」には、水あめや果糖ぶどう糖液糖が最大4割も混ざっています。",
+          "say": "ただかとうはちみつには、みずあめやかとうぶどうとうえきとうがさいだいよんわりもまざっています。"
+        }
+      ],
+      "photo": [
+        {
+          "move": "push-in",
+          "pick": "2-1"
+        },
+        {
+          "pick": "11-1",
+          "move": "push-in",
+          "depth": false
+        },
+        {
+          "pick": "25-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "14-1",
+          "move": "push-in",
+          "depth": false
+        }
+      ]
+    },
+    {
+      "label": "第2位 格安のとろけるチーズ",
+      "headline": "第2位 格安のとろけるチーズ",
+      "lines": [
+        {
+          "text": "第2位は、格安のとろけるチーズ。",
+          "say": "だいにいは、かくやすのとろけるちーず。"
+        },
+        {
+          "text": "本物は「ナチュラルチーズ」ですが、安い袋の裏にはチーズとすら書けません。",
+          "say": "ほんものはなちゅらるちーずですが、やすいふくろのうらにはちーずとすらかけません。"
+        },
+        {
+          "text": "名称は「乳等を主要原料とする食品」で、主役は植物油脂とリン酸塩などの乳化剤です。",
+          "say": "めいしょうはにゅうとうをしゅようげんりょうとするしょくひんで、しゅやくはしょくぶつゆしとりんさんえんなどのにゅうかざいです。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "26-4",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "15-1",
+          "move": "push-in",
+          "depth": false
+        },
+        {
+          "pick": "16-1",
+          "move": "push-in",
+          "depth": false
+        }
+      ]
+    },
+    {
+      "label": "第1位 減塩タイプの梅干し",
+      "headline": "第1位 減塩タイプの梅干し",
+      "lines": [
+        {
+          "text": "そして第1位は、減塩タイプの梅干し。",
+          "say": "そしてだいいちいは、げんえんたいぷのうめぼし。"
+        },
+        {
+          "text": "昔ながらの「梅干」は塩分約20％で、材料は梅と塩としそだけです。",
+          "say": "むかしながらのうめぼしはえんぶんやくにじゅっぱーせんとで、ざいりょうはうめとしおとしそだけです。"
+        },
+        {
+          "text": "しかし塩分5％前後の「調味梅干」は、そのままではすぐ傷みます。",
+          "say": "しかしえんぶんごぱーせんとぜんごのちょうみうめぼしは、そのままではすぐいたみます。"
+        }
+      ],
+      "photo": [
+        {
+          "move": "push-in",
+          "pick": "5-1"
+        },
+        {
+          "move": "push-in",
+          "pick": "6-1"
+        },
+        {
+          "pick": "17-1",
+          "move": "push-in",
+          "depth": false
+        }
+      ]
+    },
+    {
+      "label": "調味梅干の裏面と1日半分",
+      "headline": "調味梅干の裏面と1日半分",
+      "lines": [
+        {
+          "text": "そこで果糖ぶどう糖液糖に漬けられ、スラッシュの後ろに5種類以上の添加物が入ります。",
+          "say": "そこでかとうぶどうとうえきとうにつけられ、すらっしゅのうしろにごしゅるいいじょうのてんかぶつがはいります。"
+        },
+        {
+          "text": "減塩したいなら、無添加の梅干を1日半分にする方が糖分も添加物も防げます。",
+          "say": "げんえんしたいなら、むてんかのうめぼしをいちにちはんぶんにするほうがとうぶんもてんかぶつもふせげます。"
+        }
+      ],
+      "photo": [
+        {
+          "move": "push-in",
+          "pick": "7-1"
+        },
+        {
+          "pick": "18-1",
+          "move": "push-in",
+          "depth": false
+        },
+        {
+          "pick": "19-1",
+          "move": "push-in",
+          "depth": false
+        }
+      ]
+    },
+    {
+      "label": "裏面の名称チェック",
+      "headline": "裏面の名称チェック",
+      "lines": [
+        {
+          "text": "見る場所は、表ではなく裏面の名称。",
+          "say": "みるばしょは、おもてではなくうらめんのめいしょう。"
+        },
+        {
+          "text": "今夜冷蔵庫を開けて、この3つの裏に「／」がないか確かめてみてください。",
+          "say": "こんやれいぞうこをあけて、このみっつのうらにすらっしゅがないかたしかめてみてください。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "27-2",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "20-1",
+          "move": "push-in",
+          "depth": false
+        },
+        {
+          "move": "pull-back",
+          "pick": "9-1"
+        }
+      ]
+    }
+  ],
+  "review": "19/19"
 }

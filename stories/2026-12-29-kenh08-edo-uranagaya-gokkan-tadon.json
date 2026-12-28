@@ -1,270 +1,258 @@
 {
-    "stage":  "render",
-    "issue":  412,
-    "date":  "2026-12-29",
-    "title":  "窓ガラスも暖房もない江戸の極寒の冬…1個2文の炭団と和紙の寝具「紙衾」で氷点下の裏長屋を生き抜いた庶民の知恵",
-    "masthead":  "江戸の暮らし\n極寒の冬を生き抜く",
-    "source":  "喜田川守貞『守貞謾稿』・深川江戸資料館 裏長屋復元記録・江戸気象史料（安永2年隅田川結氷）",
-    "style":  "edo",
-    "kicker":  "江戸の暮らし",
-    "keywords":  [
-                     "1773年",
-                     "4畳半",
-                     "1個2文",
-                     "炭団",
-                     "1枚1両",
-                     "紙衾",
-                     "16文",
-                     "8文"
-                 ],
-    "pace":  {
-                 "speed":  1.14,
-                 "line_pause":  0.24,
-                 "scene_pause":  0.40
-             },
-    "voice":  2.4,
-    "fx":  {
-               "motion":  true,
-               "depth":  true,
-               "text":  true,
-               "enhance":  true
-           },
-    "searches":  [
-                     "music:file:stories/media/music/owner-flute-1-long.mp3",
-                     "file:stories/media/2026-12-29-kenh08-edo-uranagaya-gokkan-tadon/kurashi-1.mp4",
-                     "file:stories/media/2026-12-29-kenh08-edo-uranagaya-gokkan-tadon/shot_01.mp4",
-                     "file:stories/media/2026-12-29-kenh08-edo-uranagaya-gokkan-tadon/shot_03.mp4",
-                     "file:stories/media/2026-12-29-kenh08-edo-uranagaya-gokkan-tadon/shot_06.mp4",
-                     "file:stories/media/2026-12-29-kenh08-edo-uranagaya-gokkan-tadon/shot_10.mp4",
-                     "file:stories/media/2026-12-29-kenh08-edo-uranagaya-gokkan-tadon/shot_11.mp4",
-                     "jps:歌川広重 名所江戸百景 深川木場",
-                     "jps:名所江戸百景 雪",
-                     "wiki:深川江戸資料館 =\u003e reconstructed Edo period nagaya tenement interior room tatami and doma",
-                     "wiki:長屋 =\u003e Edo period wooden nagaya rowhouse interior",
-                     "wiki:障子 =\u003e traditional Japanese wooden lattice shoji paper door",
-                     "wiki:かまど =\u003e traditional Japanese earthen kamado stove in doma",
-                     "wiki:明暦の大火 =\u003e Edo period fire handscroll emaki painting",
-                     "wiki:火鉢 =\u003e traditional Japanese ceramic hibachi charcoal brazier with white ash",
-                     "wiki:小判 =\u003e authentic Edo period gold koban coin",
-                     "jps:守貞謾稿 蕎麦",
-                     "wiki:寛永通宝 =\u003e Edo period Kanei Tsuho copper coins",
-                     "jps:浮世絵 湯屋 銭湯",
-                     "wiki:名所江戸百景 =\u003e Hiroshige One Hundred Famous Views of Edo winter snow ukiyo-e print",
-                     "wiki:歌川広重 =\u003e Hiroshige Edo winter woodblock print",
-                     "wiki:屏風 =\u003e traditional Japanese folding byobu screen",
-                     "wiki:蕎麦 =\u003e traditional Japanese soba noodles in wooden stall or bowl",
-                     "wiki:銭湯 =\u003e traditional Japanese sento bathhouse ukiyo-e print"
-                 ],
-    "music":  {
-                  "pick":  "1-1",
-                  "volume":  0.60
-              },
-    "scenes":  [
-                   {
-                       "label":  "小氷期と凍る隅田川",
-                       "lines":  [
-                                     {
-                                         "text":  "窓ガラスも暖房もない江戸の冬は、室内でも息が白く凍る過酷な世界だった。",
-                                         "say":  "まどがらすもだんぼうもないえどのふゆは、しつないでもいきがしろくこおるかこくなせかいだった。",
-                                         "quote":  true
-                                     },
-                                     {
-                                         "text":  "当時は小氷期の真っただ中で、1773年には隅田川まで凍りついた記録が残る。",
-                                         "say":  "とうじはしょうひょうきのまっただなかで、せんななひゃくななじゅうさんねんにはすみだがわまでこおりついたきろくがのこる。"
-                                     }
-                                 ],
-                       "headline":  "小氷期と凍る隅田川",
-                       "photo":  [
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "3-1"
-                                     },
-                                     {
-                                         "pick":  "9-1",
-                                         "move":  "push-in",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     },
-                                     {
-                                         "pick":  "9-4",
-                                         "move":  "pull-back",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "障子一枚の4畳半",
-                       "lines":  [
-                                     {
-                                         "text":  "庶民が暮らす4畳半の裏長屋は薄い板壁だけで、窓も和紙の障子が一枚あるきりだ。",
-                                         "say":  "しょみんがくらすよじょうはんのうらながやはうすいいたかべだけで、まどもわしのしょうじがいちまいあるきりだ。"
-                                     },
-                                     {
-                                         "text":  "日が落ちると乾いた北風が障子を揺らし、畳の隙間から氷のような冷気が吹き上げる。",
-                                         "say":  "ひがおちるとかわいたきたかぜがしょうじをゆらし、たたみのすきまからこおりのようなれいきがふきあげる。"
-                                     }
-                                 ],
-                       "headline":  "障子一枚の4畳半",
-                       "photo":  [
-                                     {
-                                         "pick":  "10-3",
-                                         "move":  "push-in",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.48
-                                                   ]
-                                     },
-                                     {
-                                         "pick":  "10-4",
-                                         "move":  "pan-right",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.5
-                                                   ]
-                                     },
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "4-1"
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "火事の掟と2文の炭団",
-                       "lines":  [
-                                     {
-                                         "text":  "それでも、大きな火は焚けない。",
-                                         "say":  "それでも、おおきなひはたけない。"
-                                     },
-                                     {
-                                         "text":  "長屋で火事を出せば即座に追放され、隣人まで罰せられる厳しい掟があったからだ。",
-                                         "say":  "ながやでかじをだせばそくざについほうされ、りんじんまでばっせられるきびしいおきてがあったからだ。"
-                                     },
-                                     {
-                                         "text":  "頼りは火鉢と1個2文、約50円の炭団だけで、指先をかざしても背中は凍えたままだ。",
-                                         "say":  "たよりはひばちといっこにもん、やくごじゅうえんのたどんだけで、ゆびさきをかざしてもせなかはこごえたままだ。"
-                                     }
-                                 ],
-                       "headline":  "火事の掟と2文の炭団",
-                       "photo":  [
-                                     {
-                                         "pick":  "14-1",
-                                         "move":  "push-in",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     },
-                                     {
-                                         "pick":  "15-1",
-                                         "move":  "push-in",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.48
-                                                   ]
-                                     },
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "5-1"
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "1両の綿布団と紙衾",
-                       "lines":  [
-                                     {
-                                         "text":  "布団に入れば温まるわけでもない。",
-                                         "say":  "ふとんにはいればあたたまるわけでもない。"
-                                     },
-                                     {
-                                         "text":  "厚い綿布団は1枚1両、今の約10万円もする贅沢品で、庶民にはとても手が出なかった。",
-                                         "say":  "あついめんぶとんはいちまいいちりょう、いまのやくじゅうまんえんもするぜいたくひんで、しょみんにはとてもてがでなかった。"
-                                     },
-                                     {
-                                         "text":  "そこで庶民が潜り込んだのが、和紙の袋に藁を詰めた「紙衾」という紙の寝具だ。",
-                                         "say":  "そこでしょみんがもぐりこんだのが、わしのふくろにわらをつめた、かみぶすまというかみのしんぐだ。"
-                                     }
-                                 ],
-                       "headline":  "1両の綿布団と紙衾",
-                       "photo":  [
-                                     {
-                                         "pick":  "2-1",
-                                         "move":  "hold",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     },
-                                     {
-                                         "pick":  "16-5",
-                                         "move":  "push-in",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     },
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "6-1"
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "枕屏風と夜鳴きそば",
-                       "lines":  [
-                                     {
-                                         "text":  "枕元に小さな屏風を立てて冷気を防ぎ、ガサガサと鳴る紙衾に丸まって夜をしのぐ。",
-                                         "say":  "まくらもとにちいさなびょうぶをたててれいきをふせぎ、がさがさとなるかみぶすまにまるまってよるをしのぐ。"
-                                     },
-                                     {
-                                         "text":  "凍える深夜の路地に風鈴が鳴り、1杯16文、約400円の夜鳴きそばの湯気が闇に昇る。",
-                                         "say":  "こごえるしんやのろじにふうりんがなり、いっぱいじゅうろくもん、やくよんひゃくえんのよなきそばのゆげがやみにのぼる。"
-                                     }
-                                 ],
-                       "headline":  "枕屏風と夜鳴きそば",
-                       "photo":  [
-                                     {
-                                         "move":  "push-in",
-                                         "pick":  "7-1"
-                                     },
-                                     {
-                                         "pick":  "10-6",
-                                         "move":  "pan-left",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.5
-                                                   ]
-                                     }
-                                 ]
-                   },
-                   {
-                       "label":  "8文の朝湯と江戸の温もり",
-                       "lines":  [
-                                     {
-                                         "text":  "夜が明ければ8文、約200円を握りしめ、白く湯気がこもる銭湯の一番風呂へ飛び込む。",
-                                         "say":  "よがあければはちもん、やくにひゃくえんをにぎりしめ、しろくゆげがこもるせんとうのいちばんぶろへとびこむ。"
-                                     },
-                                     {
-                                         "text":  "エアコンも、羽毛布団も、何ひとつない。",
-                                         "say":  "えあこんも、うもうぶとんも、なにひとつない。"
-                                     },
-                                     {
-                                         "text":  "それでも熱い一杯のそばと朝湯があれば、江戸の冬は不思議と温かかったのだ。",
-                                         "say":  "それでもあついいっぱいのそばとあさゆがあれば、えどのふゆはふしぎとあたたかかったのだ。"
-                                     }
-                                 ],
-                       "headline":  "8文の朝湯と江戸の温もり",
-                       "photo":  [
-                                     {
-                                         "pick":  "18-1",
-                                         "move":  "push-in",
-                                         "depth":  false,
-                                         "fit":  "contain"
-                                     },
-                                     {
-                                         "pick":  "24-2",
-                                         "move":  "pull-back",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.46
-                                                   ]
-                                     }
-                                 ]
-                   }
-               ],
-    "review":  "16/16"
+  "stage": "render",
+  "issue": 412,
+  "date": "2026-12-29",
+  "title": "窓ガラスも暖房もない江戸の極寒の冬…1個2文の炭団と和紙の寝具「紙衾」で氷点下の裏長屋を生き抜いた庶民の知恵",
+  "masthead": "江戸の暮らし\n極寒の冬を生き抜く",
+  "source": "喜田川守貞『守貞謾稿』・深川江戸資料館 裏長屋復元記録・江戸気象史料（安永2年隅田川結氷）",
+  "style": "edo",
+  "kicker": "江戸の暮らし",
+  "keywords": [
+    "1773年",
+    "4畳半",
+    "1個2文",
+    "炭団",
+    "1枚1両",
+    "紙衾",
+    "16文",
+    "8文"
+  ],
+  "pace": {
+    "speed": 1.14,
+    "line_pause": 0.24,
+    "scene_pause": 0.4
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/owner-flute-1-long.mp3",
+    "file:stories/media/2026-12-29-kenh08-edo-uranagaya-gokkan-tadon/kurashi-1.mp4",
+    "file:stories/media/2026-12-29-kenh08-edo-uranagaya-gokkan-tadon/shot_01.mp4",
+    "file:stories/media/2026-12-29-kenh08-edo-uranagaya-gokkan-tadon/shot_03.mp4",
+    "file:stories/media/2026-12-29-kenh08-edo-uranagaya-gokkan-tadon/shot_06.mp4",
+    "file:stories/media/2026-12-29-kenh08-edo-uranagaya-gokkan-tadon/shot_10.mp4",
+    "file:stories/media/2026-12-29-kenh08-edo-uranagaya-gokkan-tadon/shot_11.mp4",
+    "jps:歌川広重 名所江戸百景 深川木場",
+    "jps:名所江戸百景 雪",
+    "wiki:深川江戸資料館 => reconstructed Edo period nagaya tenement interior room tatami and doma",
+    "wiki:長屋 => Edo period wooden nagaya rowhouse interior",
+    "wiki:障子 => traditional Japanese wooden lattice shoji paper door",
+    "wiki:かまど => traditional Japanese earthen kamado stove in doma",
+    "wiki:明暦の大火 => Edo period fire handscroll emaki painting",
+    "wiki:火鉢 => traditional Japanese ceramic hibachi charcoal brazier with white ash",
+    "wiki:小判 => authentic Edo period gold koban coin",
+    "jps:守貞謾稿 蕎麦",
+    "wiki:寛永通宝 => Edo period Kanei Tsuho copper coins",
+    "jps:浮世絵 湯屋 銭湯",
+    "wiki:名所江戸百景 => Hiroshige One Hundred Famous Views of Edo winter snow ukiyo-e print",
+    "wiki:歌川広重 => Hiroshige Edo winter woodblock print",
+    "wiki:屏風 => traditional Japanese folding byobu screen",
+    "wiki:蕎麦 => traditional Japanese soba noodles in wooden stall or bowl",
+    "wiki:銭湯 => traditional Japanese sento bathhouse ukiyo-e print"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.26
+  },
+  "scenes": [
+    {
+      "label": "極寒の江戸と火気厳禁",
+      "headline": "極寒の江戸と火気厳禁",
+      "lines": [
+        {
+          "text": "隅田川まで凍る極寒の江戸の裏長屋では、暖を取るため大きな火を焚くことすら重罪だった。",
+          "say": "すみだがわまでこおるごっかんのえどのうらながやでは、だんをとるためおおきなひをたくことすらじゅうざいだった。",
+          "quote": true
+        }
+      ],
+      "photo": [
+        {
+          "move": "push-in",
+          "pick": "3-1"
+        }
+      ]
+    },
+    {
+      "label": "小氷期と障子一枚の4畳半",
+      "headline": "小氷期と障子一枚の4畳半",
+      "lines": [
+        {
+          "text": "当時は小氷期の真っただ中で、1773年には隅田川が凍結した記録が残る。",
+          "say": "とうじはしょうひょうきのまっただなかで、せんななひゃくななじゅうさんねんにはすみだがわがとうけつしたきろくがのこる。"
+        },
+        {
+          "text": "庶民が暮らす4畳半の裏長屋は薄い板壁だけで、窓も和紙の障子が一枚あるきりだ。",
+          "say": "しょみんがくらすよじょうはんのうらながやはうすいいたかべだけで、まどもわしのしょうじがいちまいあるきりだ。"
+        },
+        {
+          "text": "日が落ちれば乾いた北風が障子を揺らし、畳の隙間から氷のような冷気が吹き上げる。",
+          "say": "ひがおちればかわいたきたかぜがしょうじをゆらし、たたみのすきまからこおりのようなれいきがふきあげる。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "9-1",
+          "move": "push-in",
+          "depth": false,
+          "fit": "contain"
+        },
+        {
+          "pick": "10-3",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.48
+          ]
+        },
+        {
+          "move": "push-in",
+          "pick": "4-1"
+        }
+      ]
+    },
+    {
+      "label": "火事の連座と2文の炭団",
+      "headline": "火事の連座と2文の炭団",
+      "lines": [
+        {
+          "text": "それでも火事を出せば即追放され、隣人まで罰せられる厳しい掟があった。",
+          "say": "それでもかじをだせばそくついほうされ、りんじんまでばっせられるきびしいおきてがあった。"
+        },
+        {
+          "text": "頼りは小さな火鉢と1個2文、約50円の炭団だけである。",
+          "say": "たよりはちいさなひばちといっこにもん、やくごじゅうえんのたどんだけである。"
+        },
+        {
+          "text": "灰に埋めた炭団へ指先をかざしても、背中は氷のように凍えたままだ。",
+          "say": "はいにうめたたどんへゆびさきをかざしても、せなかはこおりのようにこごえたままだ。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "14-1",
+          "move": "push-in",
+          "depth": false,
+          "fit": "contain"
+        },
+        {
+          "pick": "15-4",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "move": "push-in",
+          "pick": "5-1"
+        }
+      ]
+    },
+    {
+      "label": "1両の綿布団と紙衾",
+      "headline": "1両の綿布団と紙衾",
+      "lines": [
+        {
+          "text": "厚い綿布団は1枚1両、今の約10万円もする高嶺の花で庶民には手が出ない。",
+          "say": "あついめんぶとんはいちまいいちりょう、いまのやくじゅうまんえんもするたかねのはなでしょみんにはてがでない。"
+        },
+        {
+          "text": "そこで庶民が潜り込んだのが、和紙の袋に藁を詰めた「紙衾」という紙の寝具だ。",
+          "say": "そこでしょみんがもぐりこんだのが、わしのふくろにわらをつめた、かみぶすまというかみのしんぐだ。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "2-1",
+          "move": "hold",
+          "depth": false,
+          "fit": "contain"
+        },
+        {
+          "pick": "16-5",
+          "move": "push-in",
+          "depth": false,
+          "fit": "contain"
+        },
+        {
+          "move": "push-in",
+          "pick": "6-1"
+        }
+      ]
+    },
+    {
+      "label": "枕屏風と16文の夜鳴きそば",
+      "headline": "枕屏風と16文の夜鳴きそば",
+      "lines": [
+        {
+          "text": "枕元に小さな屏風を立て、ガサガサと鳴る紙衾に丸まって氷点下の夜を耐え抜く。",
+          "say": "まくらもとにちいさなびょうぶをたて、がさがさとなるかみぶすまにまるまってひょうてんかのよるをたえぬく。"
+        },
+        {
+          "text": "深夜の路地に風鈴が鳴り、1杯16文、約400円の夜鳴きそばの湯気が闇に昇った。",
+          "say": "しんやのろじにふうりんがなり、いっぱいじゅうろくもん、やくよんひゃくえんのよなきそばのゆげがやみにのぼった。"
+        }
+      ],
+      "photo": [
+        {
+          "move": "push-in",
+          "pick": "7-1"
+        },
+        {
+          "pick": "21-5",
+          "move": "pull-back",
+          "depth": false,
+          "fit": "contain"
+        },
+        {
+          "pick": "23-4",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "label": "8文の朝湯と庶民の知恵",
+      "headline": "8文の朝湯と庶民の知恵",
+      "lines": [
+        {
+          "text": "夜が明ければ8文、約200円を握り、湯気を逃がさぬ銭湯の石榴口へ飛び込む。",
+          "say": "よがあければはちもん、やくにひゃくえんをにぎり、ゆげをにがさぬせんとうのざくろぐちへとびこむ。"
+        },
+        {
+          "text": "エアコンも、羽毛布団も、何ひとつない。",
+          "say": "えあこんも、うもうぶとんも、なにひとつない。"
+        },
+        {
+          "text": "火を禁じられた氷点下の江戸を生かしたのは、紙一枚と湯気を分け合う庶民の知恵だったのだ。",
+          "say": "ひをきんじられたひょうてんかのえどをいかしたのは、かみいちまいとゆげをわけあうしょみんのちえだったのだ。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "18-3",
+          "move": "push-in",
+          "depth": false,
+          "fit": "contain"
+        },
+        {
+          "pick": "24-18",
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    }
+  ],
+  "review": "16/16"
 }
