@@ -62,3 +62,33 @@
 ## 4. Ngân Hàng 30 Đề Tài Cover Viral Bất Hủ (`0%` Trùng Bài Cũ)
 
 *(Giữ trọn 30 đề tài đã kiểm chứng triệu view: 1. `墜落睡眠` Nam 5% vs Nữ 20% · 2. Đột biến gen `DEC2` ngủ 4 tiếng `<1%` · 3. Gen cú đêm `PER3` · 4. Phụ nữ nhớ ác mộng gấp 2 lần nam giới · 5. Ngủ bù cuối tuần 3 tiếng gây `社会的時差ボケ` · 6. Ngủ nướng 10 phút vs >15 phút · 7. Tỉnh giấc đúng 3 giờ sáng do tụt đường huyết đêm · 8. Nghiến răng ban đêm lực 60–80kg · 9. Phụ nữ cần ngủ nhiều hơn 20 phút · 10. Ngủ không gối & đường cong đốt sống cổ · 11. Cúi nhìn điện thoại 60° cổ gánh 27kg · 12. Để điện thoại cạnh gối não vẫn thức canh · 13. 3 tư thế ngủ phá cơ thể nhất · 14. Ở cạnh người yêu/bạn thân tự nhiên buồn ngủ & thả lỏng ruột (hệ đối giao cảm) · 15. Lỗ nhỏ trước vành tai `先天性耳瘻孔` · 16. Điểm mù võng mạc `盲点` · 17. Đốm bay trước mắt `飛蚊症` · 18. Người hay im lặng trong nhóm đông có tốc độ não nhanh · 19. Mặt trong gương khác mặt trong ảnh · 20. Nhạc lặp trong đầu `イヤーワーム` · 21. Ngồi thẫn thờ não vẫn đốt 70% năng lượng `DMN` · 22. Mất sạch ký ức trước 3 tuổi · 23. Bóng đè là lệch pha thức tỉnh 2 phút · 24. Xe chở rác não ban đêm `グリンパティック系` · 25. Thí nghiệm tách cầu não tay trái cãi tay phải · 26. Úp mặt nước lạnh nhịp tim giảm 25% `潜水反射` · 27. Sốt 38.5°C là lệnh của vùng dưới đồi · 28. Axit dạ dày pH 1–2 không ăn thủng dạ dày · 29. Thính giác là giác quan tắt cuối cùng · 30. Mắt tăng độ nhạy sáng 10.000 lần sau 20 phút trong tối).*
+
+---
+
+## 5. Kịch Bản Mẫu Vàng Đã Chốt (`v4.2` — Công Thức 4 Nấc Leo Thang Kích Share Cặp Đôi `@buzzskeleton × @stream1886`)
+
+> **Công thức 4 nấc vượt hẳn lối giảng bài SGK (`500` chữ / `610` mora ≈ `69,5s` ở `1.15x`, `100% 常体`)**:
+> 1. **Nấc 1 (`0.0s–10s`) — Lật định kiến cảm xúc đời thường**: Không mở Cảnh 2 bằng số liệu SGK khô khan (*"não nặng 2% tốn 20% năng lượng"*); đánh thẳng vào đối lập cảm xúc **`ドキドキ（交感神経＝実はまだ警戒モード）` vs `眠くなる（警戒完全解除）`**.
+> 2. **Nấc 2 (`10s–30s`) — Công tắc sinh lý nhìn xuyên kính 3D**: `絶対安全` → tiết `オキシトシン` → chuyển mạch `副交感神経` → hạ nhịp tim & huyết áp.
+> 3. **Nấc 3 (`30s–58s`) — Cú bồi triệu chứng xấu hổ hút Comment + Tầng sâu Gen/Thực nghiệm kích Share**: Nối sang hiện tượng đi kèm ai cũng từng gặp (`お腹がギュルッと鳴る` do ruột tái khởi động) rồi khóa đinh bằng tương thích **`HLA遺伝子`** & thí nghiệm mùi áo người yêu (`睡眠効率+2%`, `深い睡眠+9分`).
+> 4. **Nấc 4 (`58s–69s`) — Câu trích dẫn "minh oan" để cặp đôi gửi thẳng cho nhau**: `ドキドキする相手より、隣で寝落ちできる相手こそ遺伝子が選んだ相性だ。` → hỏi trực diện người đang ở cạnh.
+
+- **`masthead`**:
+  - Dòng 1: `好きな人の隣で眠くなる`
+  - Dòng 2: `実は脳が「〇〇」したサイン`
+- **15 câu chuẩn (`100% 常体`)**:
+  1. `好きな人の隣で急に眠くなるのは、退屈ではなく脳が「警戒解除」した証拠だ。`
+  2. `恋をして胸がドキドキするのは、実は脳が相手をまだ警戒している反応だ。`
+  3. `交感神経が戦闘モードに入り、心拍を上げて脳がブレーキを握っている。`
+  4. `本当に気を許せない人の前では、人間の脳は絶対に眠れない。`
+  5. `だが脳が「絶対安全」と判定した相手の隣だけ、緊急ブレーキが外れる。`
+  6. `愛情ホルモン「オキシトシン」が出て、一気に副交感神経へ切り替わるのだ。`
+  7. `心拍と血圧がスッと落ち、隠れていた疲れが猛烈な眠気として押し寄せる。`
+  8. `さらに同じ相手の隣で、「お腹がギュルッと鳴る」現象もセットで起きる。`
+  9. `緊張で止まっていた胃腸の動きまで、副交感神経が再起動させるからだ。`
+  10. `デート中にお腹が鳴るのは、恥ずかしいどころか心底安心しているサインだ。`
+  11. `しかも人間は「HLA遺伝子」の相性がいい相手の匂いほど、脳が深く休まる。`
+  12. `恋人のシャツの匂いだけで睡眠効率が2%上がり、深い睡眠も9分増えた。`
+  13. `特に女性は嗅覚と感情の中枢が近く、遺伝子が合う匂いで一気に眠くなる。`
+  14. `ドキドキする相手より、隣で寝落ちできる相手こそ遺伝子が選んだ相性だ。`
+  15. `あなたの隣ですぐ寝落ちする人は、今そばにいるだろうか？`
