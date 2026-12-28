@@ -303,5 +303,90 @@
     "file": "18-1.jpg"
    }
   ]
+ },
+ {
+  "k": 19,
+  "query": "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_anchor_10.jpg",
+  "results": [
+   {
+    "title": "shot_anchor_10.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_anchor_10.jpg",
+    "file": "19-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 20,
+  "query": "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_anchor_11.jpg",
+  "results": [
+   {
+    "title": "shot_anchor_11.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_anchor_11.jpg",
+    "file": "20-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 21,
+  "query": "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_anchor_12.jpg",
+  "results": [
+   {
+    "title": "shot_anchor_12.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_anchor_12.jpg",
+    "file": "21-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 22,
+  "query": "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_anchor_13.jpg",
+  "results": [
+   {
+    "title": "shot_anchor_13.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_anchor_13.jpg",
+    "file": "22-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 23,
+  "query": "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_anchor_15.jpg",
+  "results": [
+   {
+    "title": "shot_anchor_15.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_anchor_15.jpg",
+    "file": "23-1.jpg"
+   }
+  ]
  }
 ]
