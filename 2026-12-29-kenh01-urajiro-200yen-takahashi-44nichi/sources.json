@@ -1,19 +1,19 @@
 {
   "demo": false,
-  "duration_seconds": 76.03,
+  "duration_seconds": 77.14,
   "release": {
     "url": "",
     "published": "2026-12-29",
     "publisher": "高橋是清『高橋是清随想録』・日本銀行百年史（昭和2年金融恐慌・乙二百円券記録）",
-    "title": "裏が「真っ白」な200円札で日本崩壊を1日で止めた高橋是清…わずか44日で大臣の椅子を去った潔い引き際"
+    "title": "「銀行が潰れるぞ！」昭和金融恐慌の日本崩壊を72時間で止めた高橋是清と裏白200円札…わずか44日で去った引き際"
   },
   "photos": [
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Series_Otsu_200_Yen_Bank_of_Japan_note_-_obverse.jpg",
-      "title": "Series Otsu 200 Yen Bank of Japan note - obverse.jpg",
-      "creator": "Heavy Frisker",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bank_run_during_the_Showa_Financial_Crisis.JPG",
+      "title": "Bank run during the Showa Financial Crisis.JPG",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -25,8 +25,8 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Bank_run_during_the_Showa_Financial_Crisis.JPG",
-      "title": "Bank run during the Showa Financial Crisis.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Reijiro_Wakatsuki_posing.jpg",
+      "title": "Reijiro Wakatsuki posing.jpg",
       "creator": "Unknown authorUnknown author",
       "license": "Public domain",
       "license_url": "",
@@ -78,6 +78,14 @@
       "creator": "東京番附調査会",
       "license": "Public domain",
       "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Series_Otsu_200_Yen_Bank_of_Japan_note_-_obverse.jpg",
+      "title": "Series Otsu 200 Yen Bank of Japan note - obverse.jpg",
+      "creator": "Heavy Frisker",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -155,19 +163,19 @@
   "scenes": [
     {
       "label": "ニュース",
-      "headline": "裏が真っ白な200円札と\n昭和金融恐慌の衝撃",
+      "headline": "大臣の失言から始まった\n未曽有の昭和金融恐慌",
       "lines": [
-        "裏が「真っ白」な200円札で、日本崩壊をたった1日で止めた男がいた。",
-        "昭和2年春、大臣の失言で全国30以上の銀行が休業し、内閣まで総辞職した。",
-        "預金者が窓口へ殺到した、昭和金融恐慌である。"
+        "「銀行が潰れるぞ！」——昭和2年春、大臣の失言ひとつで日本中がパニックに陥った。",
+        "預金者が窓口へ殺到して全国30以上の銀行が休業し、内閣まで総辞職する。",
+        "日本経済が崩壊の瀬戸際に立たされた、昭和金融恐慌である。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "うらがまっしろなにひゃくえんさつで、にほんほうかいをたったいちにちでとめたおとこがいた。",
-        "しょうわにねんはる、だいじんのしつげんでぜんこくさんじゅういじょうのぎんこうがきゅうぎょうし、ないかくまでそうじしょくした。",
-        "よきんしゃがまどぐちへさっとうした、しょうわきんゆうきょうこうである。"
+        "「ぎんこうがつぶれるぞ！」しょうわにねんはる、だいじんのしつげんひとつでにほんじゅうがぱにっくにおちいった。",
+        "よきんしゃがまどぐちへさっとうしてぜんこくさんじゅういじょうのぎんこうがきゅうぎょうし、ないかくまでそうじしょくする。",
+        "にほんけいざいがほうかいのせとぎわにたたされた、しょうわきんゆうきょうこうである。"
       ],
       "cut": "",
       "why": "",
@@ -180,11 +188,11 @@
       "sounds": [],
       "posts": [],
       "voice_roles": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Series_Otsu_200_Yen_Bank_of_Japan_note_-_obverse.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Bank_run_during_the_Showa_Financial_Crisis.JPG",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Series_Otsu_200_Yen_Bank_of_Japan_note_-_obverse.jpg",
+        "https://commons.wikimedia.org/wiki/File:Bank_run_during_the_Showa_Financial_Crisis.JPG",
         "https://commons.wikimedia.org/wiki/File:Naoharu_kataoka.jpg",
-        "https://commons.wikimedia.org/wiki/File:Bank_run_during_the_Showa_Financial_Crisis.JPG"
+        "https://commons.wikimedia.org/wiki/File:Reijiro_Wakatsuki_posing.jpg"
       ]
     },
     {
@@ -276,8 +284,9 @@
       "sounds": [],
       "posts": [],
       "voice_roles": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Series_Otsu_200_Yen_Bank_of_Japan_note_-_reverse.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Series_Otsu_200_Yen_Bank_of_Japan_note_-_obverse.jpg",
       "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Series_Otsu_200_Yen_Bank_of_Japan_note_-_obverse.jpg",
         "https://commons.wikimedia.org/wiki/File:Series_Otsu_200_Yen_Bank_of_Japan_note_-_reverse.jpg",
         "https://commons.wikimedia.org/wiki/File:Old_Daiichi_Bank_Head_Office_1930.jpg",
         "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_2010.jpg"
