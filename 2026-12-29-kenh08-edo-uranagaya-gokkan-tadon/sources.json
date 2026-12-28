@@ -25,11 +25,11 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Edo_Fukagawa_3.JPG",
-      "title": "Edo Fukagawa 3.JPG",
-      "creator": "DryPot",
-      "license": "CC BY 2.5",
-      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Split_row_house_(munewari_nagaya),_model_of_Late_Edo_period,_scale_1_to_1_-_Edo-Tokyo_Museum_-_Sumida,_Tokyo,_Japan_-_DSC06675.jpg",
+      "title": "Split row house (munewari nagaya), model of Late Edo period, scale 1 to 1 - Edo-Tokyo Museum - Sumida, Tokyo, Japan - DSC06675.jpg",
+      "creator": "Daderot",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -105,9 +105,9 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:160430_Togakushi_soba_Nagano_Japan02s.jpg",
-      "title": "160430 Togakushi soba Nagano Japan02s.jpg",
-      "creator": "663highland",
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_Edo_Soba_Yatai_01.jpg",
+      "title": "Japanese Edo Soba Yatai 01.jpg",
+      "creator": "DryPot",
       "license": "CC BY 2.5",
       "license_url": "https://creativecommons.org/licenses/by/2.5",
       "edits": "Cropped and animated for the vertical frame"
@@ -193,7 +193,7 @@
       "image_url": "https://www.fujibi.or.jp/collection/artwork/10184/",
       "image_urls": [
         "https://www.fujibi.or.jp/collection/artwork/10184/",
-        "https://commons.wikimedia.org/wiki/File:Edo_Fukagawa_3.JPG",
+        "https://commons.wikimedia.org/wiki/File:Split_row_house_(munewari_nagaya),_model_of_Late_Edo_period,_scale_1_to_1_-_Edo-Tokyo_Museum_-_Sumida,_Tokyo,_Japan_-_DSC06675.jpg",
         ""
       ]
     },
@@ -286,7 +286,7 @@
       "image_urls": [
         "",
         "https://commons.wikimedia.org/wiki/File:Hiroshige16_kanbara.jpg",
-        "https://commons.wikimedia.org/wiki/File:160430_Togakushi_soba_Nagano_Japan02s.jpg"
+        "https://commons.wikimedia.org/wiki/File:Japanese_Edo_Soba_Yatai_01.jpg"
       ]
     },
     {
