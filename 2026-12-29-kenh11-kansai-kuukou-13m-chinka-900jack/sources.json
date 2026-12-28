@@ -113,11 +113,11 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Kansai_Airport_Station02s3.jpg",
-      "title": "Kansai Airport Station02s3.jpg",
-      "creator": "663highland",
-      "license": "CC BY 2.5",
-      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Kansai_International_Airport.jpg",
+      "title": "Kansai International Airport.jpg",
+      "creator": "Own work",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -316,9 +316,9 @@
       "sounds": [],
       "posts": [],
       "voice_roles": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Kansai_Airport_Station02s3.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Kansai_International_Airport.jpg",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Kansai_Airport_Station02s3.jpg",
+        "https://commons.wikimedia.org/wiki/File:Kansai_International_Airport.jpg",
         ""
       ]
     }
