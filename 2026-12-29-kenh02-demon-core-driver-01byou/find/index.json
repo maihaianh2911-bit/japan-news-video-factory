@@ -1,0 +1,1344 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/kagaku-scifi-tension.mp3",
+  "results": [
+   {
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "description": "kept in the repository: stories/media/music/kagaku-scifi-tension.mp3",
+    "file": "1-1.mp3",
+    "seconds": 90.0
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_01.mp4",
+  "results": [
+   {
+    "title": "shot_01.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_01.mp4",
+    "file": "2-1.jpg",
+    "clip": "2-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_03.mp4",
+  "results": [
+   {
+    "title": "shot_03.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_03.mp4",
+    "file": "3-1.jpg",
+    "clip": "3-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 4,
+  "query": "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_05.mp4",
+  "results": [
+   {
+    "title": "shot_05.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_05.mp4",
+    "file": "4-1.jpg",
+    "clip": "4-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_08.mp4",
+  "results": [
+   {
+    "title": "shot_08.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_08.mp4",
+    "file": "5-1.jpg",
+    "clip": "5-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_09.mp4",
+  "results": [
+   {
+    "title": "shot_09.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_09.mp4",
+    "file": "6-1.jpg",
+    "clip": "6-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 7,
+  "query": "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_10.mp4",
+  "results": [
+   {
+    "title": "shot_10.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_10.mp4",
+    "file": "7-1.jpg",
+    "clip": "7-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 8,
+  "query": "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_11.mp4",
+  "results": [
+   {
+    "title": "shot_11.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_11.mp4",
+    "file": "8-1.jpg",
+    "clip": "8-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 9,
+  "query": "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_13.mp4",
+  "results": [
+   {
+    "title": "shot_13.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_13.mp4",
+    "file": "9-1.jpg",
+    "clip": "9-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 10,
+  "query": "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_16.mp4",
+  "results": [
+   {
+    "title": "shot_16.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_16.mp4",
+    "file": "10-1.jpg",
+    "clip": "10-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 11,
+  "query": "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_18.mp4",
+  "results": [
+   {
+    "title": "shot_18.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_18.mp4",
+    "file": "11-1.jpg",
+    "clip": "11-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 12,
+  "query": "file:stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_19.mp4",
+  "results": [
+   {
+    "title": "shot_19.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-29-kenh02-demon-core-driver-01byou/shot_19.mp4",
+    "file": "12-1.jpg",
+    "clip": "12-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 13,
+  "query": "video:Trinity nuclear test 1945",
+  "results": []
+ },
+ {
+  "k": 14,
+  "query": "video:Cherenkov radiation",
+  "results": []
+ },
+ {
+  "k": 15,
+  "query": "video:Operation Crossroads 1946",
+  "results": []
+ },
+ {
+  "k": 16,
+  "query": "video:ia:Trinity nuclear test Los Alamos 1945",
+  "results": [
+   {
+    "title": "Atom Bomb [Joe Bonica's Movie of the Month]",
+    "page": "https://archive.org/details/AtomBomb1946",
+    "license": "Public domain",
+    "license_url": "http://creativecommons.org/licenses/publicdomain/",
+    "artist": "Bonica (Joe)",
+    "description": "Atom Bomb [Joe Bonica's Movie of the Month]",
+    "file": "16-1.mp4",
+    "seconds": 42.1,
+    "width": 640,
+    "height": 480,
+    "kind": "video"
+   },
+   {
+    "title": "Project Tower - Trinity A-Bomb Camera",
+    "page": "https://archive.org/details/ProjectTower1945",
+    "license": "Public domain",
+    "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "United States. Air Force",
+    "description": "Project Tower - Trinity A-Bomb Camera",
+    "file": "16-2.mp4",
+    "seconds": 42.0,
+    "width": 1280,
+    "height": 720,
+    "kind": "video"
+   },
+   {
+    "title": "Oppenheimer's Manhattan Project: The real thing! Splendedly A.I restored and colorized (1945)",
+    "page": "https://archive.org/details/de-oldify-oppenheimer-audio-1080p-s-ai-p-3-1945",
+    "license": "CC BY",
+    "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "artist": "Ricks Film Restoration",
+    "description": "Oppenheimer's Manhattan Project: The real thing! Splendedly A.I restored and colorized (1945)",
+    "file": "16-3.mp4",
+    "seconds": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   }
+  ]
+ },
+ {
+  "k": 17,
+  "query": "wiki:デーモン・コア => Demon Core recreation with screwdriver and beryllium hemisphere",
+  "results": [
+   {
+    "title": "File:Louis Slotin & Harry K. Daghlian Jr.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Louis_Slotin_%26_Harry_K._Daghlian_Jr.jpg",
+    "width": 857,
+    "height": 643,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Los Alamos Archive",
+    "description": "The two physicists Louis Slotin &amp; Harry K. Daghlian Jr. during the Trinity Test",
+    "source": "commons/wiki",
+    "file": "17-1.jpg",
+    "sharp": 9
+   },
+   {
+    "title": "File:The demon core.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_demon_core.jpg",
+    "width": 1200,
+    "height": 957,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Los Alamos National Laboratory",
+    "description": "A recreation of Slotin's experiment. Demon core",
+    "source": "commons/wiki",
+    "file": "17-2.jpg",
+    "sharp": 56
+   },
+   {
+    "title": "File:Tickling the Dragons Tail.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tickling_the_Dragons_Tail.jpg",
+    "width": 1200,
+    "height": 957,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Los Alamos National Laboratory",
+    "description": "This image was copied from wikipedia:en. The original description was: Recreation (simulation) of the Slotin incident of \"tickling the dragon's tail\" which shows the configuration of beryllium reflector shells prior to the criticality. Updated caption: Configuration of beryllium reflector shells pri",
+    "source": "commons/wiki",
+    "file": "17-3.jpg",
+    "sharp": 52
+   },
+   {
+    "title": "File:Daghlian assembly accident.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Daghlian_assembly_accident.jpg",
+    "width": 584,
+    "height": 580,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Made in 1945 under the auspices of the US Army Corps of Engineers (Manhattan Project)",
+    "description": "Photograph depicting a recreation of the specific circumstances of the Harry K. Daghlian, Jr. criticality accident with the so-called \"demon core.\" The hand is holding a tungsten carbide brick above a small assembly of tungsten carbide bricks which, in the actual 1945 accident, had a plutonium spher",
+    "source": "commons/wiki",
+    "file": "17-4.jpg",
+    "sharp": 24
+   },
+   {
+    "title": "File:Newton's reflecting telescope.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Newton%27s_reflecting_telescope.jpg",
+    "width": 1140,
+    "height": 1276,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "David Brewster",
+    "description": "The first reflecting telescope, built by British scientist Isaac Newton in 1668. It had a 6 in. aperture and magnified 40 times",
+    "source": "commons/wiki",
+    "file": "17-5.jpg",
+    "sharp": 64
+   },
+   {
+    "title": "File:Slotin criticality map.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Slotin_criticality_map.png",
+    "width": 1774,
+    "height": 2169,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "unknown member of Los Alamos Laboratory",
+    "description": "A sketch of Louis Slotin’s criticality accident (1946-05-21) used by doctors to determine exposure of those in the room at the time.",
+    "source": "commons/wiki",
+    "file": "17-6.jpg",
+    "sharp": 42
+   },
+   {
+    "title": "File:Slotin accident mockup-1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Slotin_accident_mockup-1.jpg",
+    "width": 1226,
+    "height": 948,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Richard G. Hewlett",
+    "description": "A recreation of Slotin's experiment made by the public historian Richard G. Hewlett.",
+    "source": "commons/category",
+    "file": "17-7.jpg",
+    "sharp": 57
+   },
+   {
+    "title": "File:Slotin accident mockup-10.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Slotin_accident_mockup-10.jpg",
+    "width": 1200,
+    "height": 957,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Richard G. Hewlett",
+    "description": "A recreation of Slotin's experiment made by the public historian Richard G. Hewlett.",
+    "source": "commons/category",
+    "file": "17-8.jpg",
+    "sharp": 60
+   },
+   {
+    "title": "File:Slotin accident mockup-11.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Slotin_accident_mockup-11.jpg",
+    "width": 1200,
+    "height": 957,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Richard G. Hewlett",
+    "description": "A recreation of Slotin's experiment made by the public historian Richard G. Hewlett.",
+    "source": "commons/category",
+    "file": "17-9.jpg",
+    "sharp": 53
+   },
+   {
+    "title": "File:Slotin accident mockup-12.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Slotin_accident_mockup-12.jpg",
+    "width": 1200,
+    "height": 957,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Richard G. Hewlett",
+    "description": "A recreation of Slotin's experiment made by the public historian Richard G. Hewlett.",
+    "source": "commons/category",
+    "file": "17-10.jpg",
+    "sharp": 47
+   },
+   {
+    "title": "File:Slotin accident mockup-15.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Slotin_accident_mockup-15.jpg",
+    "width": 1200,
+    "height": 957,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Richard G. Hewlett",
+    "description": "A recreation of Slotin's experiment made by the public historian Richard G. Hewlett.",
+    "source": "commons/category",
+    "file": "17-11.jpg",
+    "sharp": 52
+   },
+   {
+    "title": "File:Slotin accident mockup-2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Slotin_accident_mockup-2.jpg",
+    "width": 1240,
+    "height": 955,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Richard G. Hewlett",
+    "description": "A recreation of Slotin's experiment made by the public historian Richard G. Hewlett.",
+    "source": "commons/category",
+    "file": "17-12.jpg",
+    "sharp": 54
+   },
+   {
+    "title": "File:Slotin accident mockup-4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Slotin_accident_mockup-4.jpg",
+    "width": 1206,
+    "height": 956,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Richard G. Hewlett",
+    "description": "A recreation of Slotin's experiment made by the public historian Richard G. Hewlett.",
+    "source": "commons/category",
+    "file": "17-13.jpg",
+    "sharp": 60
+   },
+   {
+    "title": "File:Slotin accident mockup-5.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Slotin_accident_mockup-5.jpg",
+    "width": 1206,
+    "height": 956,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Richard G. Hewlett",
+    "description": "A recreation of Slotin's experiment made by the public historian Richard G. Hewlett.",
+    "source": "commons/category",
+    "file": "17-14.jpg",
+    "sharp": 60
+   },
+   {
+    "title": "File:Slotin accident mockup-6.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Slotin_accident_mockup-6.jpg",
+    "width": 1206,
+    "height": 956,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Richard G. Hewlett",
+    "description": "A recreation of Slotin's experiment made by the public historian Richard G. Hewlett.",
+    "source": "commons/category",
+    "file": "17-15.jpg",
+    "sharp": 59
+   },
+   {
+    "title": "File:Slotin accident mockup-7.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Slotin_accident_mockup-7.jpg",
+    "width": 1206,
+    "height": 956,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Richard G. Hewlett",
+    "description": "A recreation of Slotin's experiment made by the public historian Richard G. Hewlett.",
+    "source": "commons/category",
+    "file": "17-16.jpg",
+    "sharp": 55
+   },
+   {
+    "title": "File:Slotin accident mockup-8.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Slotin_accident_mockup-8.jpg",
+    "width": 1216,
+    "height": 924,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Richard G. Hewlett",
+    "description": "A recreation of Slotin's experiment made by the public historian Richard G. Hewlett.",
+    "source": "commons/category",
+    "file": "17-17.jpg",
+    "sharp": 59
+   },
+   {
+    "title": "File:Slotin accident mockup-9.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Slotin_accident_mockup-9.jpg",
+    "width": 1200,
+    "height": 957,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Richard G. Hewlett",
+    "description": "A recreation of Slotin's experiment made by the public historian Richard G. Hewlett.",
+    "source": "commons/category",
+    "file": "17-18.jpg",
+    "sharp": 61
+   },
+   {
+    "title": "File:Slotin accident mockup.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Slotin_accident_mockup.jpg",
+    "width": 1240,
+    "height": 955,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Richard G. Hewlett",
+    "description": "A recreation of Slotin's experiment made by the public historian Richard G. Hewlett.",
+    "source": "commons/category",
+    "file": "17-19.jpg",
+    "sharp": 52
+   }
+  ],
+  "want": "Demon Core recreation with screwdriver and beryllium hemisphere",
+  "ranked": false,
+  "wikidata": {
+   "id": "Q1186448",
+   "label": "デーモン・コア",
+   "description": "アメリカで作成されたプルトニウム塊"
+  }
+ },
+ {
+  "k": 18,
+  "query": "wiki:ルイス・スローティン => Louis Slotin portrait",
+  "results": [
+   {
+    "title": "File:Slotin Los Alamos.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Slotin_Los_Alamos.jpg",
+    "width": 746,
+    "height": 878,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Los Alamos National Laboratory",
+    "description": "Louis Slotin's Los Alamos badge mugshot, taken sometime while he was working on the Manhattan Project",
+    "source": "commons/wiki",
+    "file": "18-1.jpg",
+    "sharp": 32
+   },
+   {
+    "title": "File:Nagasakibomb.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nagasakibomb.jpg",
+    "width": 3245,
+    "height": 3877,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Charles Levy",
+    "description": "Mushroom cloud above Nagasaki after atomic bombing on August 9, 1945. Taken from the north west.",
+    "source": "commons/wiki",
+    "file": "18-2.jpg",
+    "sharp": 23
+   },
+   {
+    "title": "File:Louis Slotin and the Gadget Bomb.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Louis_Slotin_and_the_Gadget_Bomb.jpg",
+    "width": 5316,
+    "height": 4388,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown authorUnknown author",
+    "description": "Louis Slotin during the preparation of the first nuclear experiment \"Trinity Test\"",
+    "source": "commons/wiki",
+    "file": "18-3.jpg",
+    "sharp": 34
+   },
+   {
+    "title": "File:LANL Slotin Building.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:LANL_Slotin_Building.jpg",
+    "width": 1600,
+    "height": 900,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Los Alamos National Laboratory",
+    "description": "The Slotin Building bears the name of physicist Louis Slotin, fatally exposed to radiation here.",
+    "source": "commons/category",
+    "file": "18-4.jpg",
+    "sharp": 41
+   }
+  ],
+  "want": "Louis Slotin portrait",
+  "ranked": false,
+  "wikidata": {
+   "id": "Q380171",
+   "label": "ルイス・スローティン",
+   "description": "Canadian physicist and chemist (1910-1946)"
+  }
+ },
+ {
+  "k": 19,
+  "query": "wiki:エンリコ・フェルミ => Enrico Fermi portrait",
+  "results": [
+   {
+    "title": "File:Enrico Fermi 1943-49.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Enrico_Fermi_1943-49.jpg",
+    "width": 2368,
+    "height": 2927,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Department of Energy-Office of Public Affairs, restored by Yann",
+    "description": "Enrico Fermi, Italian-American physicist, received the 1938 Nobel Prize in physics for identifying new elements and discovering nuclear reactions by his method of nuclear irradiation and bombardment. He was born in Rome, Italy, on September 29, 1901, and died in Chicago, Illinois, on November 28, 19",
+    "source": "commons/wiki",
+    "file": "19-1.jpg",
+    "sharp": 59
+   },
+   {
+    "title": "File:Enrico fermi tomb2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Enrico_fermi_tomb2.jpg",
+    "width": 1155,
+    "height": 1620,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Nightryder84",
+    "description": "Resting place of Enrico Fermi, located in Chicago, Illinois, USA",
+    "source": "commons/wiki",
+    "file": "19-2.jpg",
+    "sharp": 77
+   },
+   {
+    "title": "File:Premio nobel de la paz.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Premio_nobel_de_la_paz.png",
+    "width": 900,
+    "height": 600,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "gratispng.com",
+    "description": "Representa el premio nobel de la paz",
+    "source": "commons/wiki",
+    "file": "19-3.jpg",
+    "sharp": 45
+   },
+   {
+    "title": "File:Atomic physicists Ernest O. Lawrence, Enrico Fermi, and Isidor Rabi - NARA - 558595.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Atomic_physicists_Ernest_O._Lawrence,_Enrico_Fermi,_and_Isidor_Rabi_-_NARA_-_558595.jpg",
+    "width": 2344,
+    "height": 2924,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown authorUnknown author or not provided",
+    "description": "Scope and content: * Ernest Orlando Lawrence (* 8. August 1901 in Canton, South Dakota; † 27. August 1958 in Palo Alto, Kalifornien) Enrico Fermi (* 29. September 1901 in Rom, Italien; † 28. November 1954 in Chicago, USA) Isidor Isaac Rabi (* 29. Juli 1898 in Rymanów, Galizien, Österreich-Ungarn; † ",
+    "source": "commons/wiki",
+    "file": "19-4.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:BirthHouseOfEnricoFermi01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:BirthHouseOfEnricoFermi01.jpg",
+    "width": 4608,
+    "height": 3456,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alessandro57",
+    "description": "The birth House of Enrico Fermi in Via Gaeta 19, Rome",
+    "source": "commons/wiki",
+    "file": "19-5.jpg",
+    "sharp": 34
+   },
+   {
+    "title": "File:Enrico Fermi birthplace plaque.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Enrico_Fermi_birthplace_plaque.jpg",
+    "width": 3420,
+    "height": 2456,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Sheila1988",
+    "description": "Enrico Fermi birthplace plaque",
+    "source": "commons/wiki",
+    "file": "19-6.jpg",
+    "sharp": 27
+   },
+   {
+    "title": "File:Enrico Fermi giovane.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Enrico_Fermi_giovane.jpg",
+    "width": 960,
+    "height": 1340,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "G. Cerri",
+    "description": "Young Enrico Fermi, Italian scientist (1901-1954).",
+    "source": "commons/wiki",
+    "file": "19-7.jpg",
+    "sharp": 55
+   },
+   {
+    "title": "File:Enrico Fermi reading.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Enrico_Fermi_reading.jpg",
+    "width": 3000,
+    "height": 2011,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Credit Line: Photograph by Emilio Segrè, courtesy AIP Emilio Segrè Visual Archives, Segrè Collection",
+    "description": "Enrico Fermi sits at his desk reading at Los Alamos in 1945. Scanned July 13, 2007 from the Emilio Segrè Collection. AIP Catalog Number: Fermi Enrico B46",
+    "source": "commons/wiki",
+    "file": "19-8.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:Fermiac.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fermiac.jpg",
+    "width": 783,
+    "height": 2016,
+    "license": "CC BY-SA 1.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/1.0",
+    "artist": "Mark Pellegrini",
+    "description": "The FERMIAC in the Bradbury Museum, Los Alamos, NM",
+    "source": "commons/wiki",
+    "file": "19-9.jpg",
+    "sharp": 17
+   },
+   {
+    "title": "File:Informal Portrait of Enrico Fermi.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Informal_Portrait_of_Enrico_Fermi.jpg",
+    "width": 3002,
+    "height": 1961,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Credit Line: Photograph by Emilio Segrè, courtesy AIP Emilio Segrè Visual Archives, Segrè Collection",
+    "description": "Enrico Fermi at Los Alamos in 1945. Scanned July 13, 2007 from the Emilio Segre Collection. AIP Catalog Number: Fermi Enrico B45",
+    "source": "commons/wiki",
+    "file": "19-10.jpg",
+    "sharp": 23
+   },
+   {
+    "title": "File:Laura and Enrico Fermi 1954.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Laura_and_Enrico_Fermi_1954.jpg",
+    "width": 594,
+    "height": 504,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown (Mondadori Publishers)",
+    "description": "The Italian physicist Enrico Fermi sitting with his wife Laura Capon, in his office at the Institute for Nuclear Studies, Los Alamos, 1954.",
+    "source": "commons/wiki",
+    "file": "19-11.jpg",
+    "sharp": 29
+   },
+   {
+    "title": "File:Memorial plaque in honour of Enrico Fermi in the Basilica Santa Croce, Florence. Italy.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Memorial_plaque_in_honour_of_Enrico_Fermi_in_the_Basilica_Santa_Croce,_Florence._Italy.jpg",
+    "width": 3657,
+    "height": 5294,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ввласенко",
+    "description": "People in Science",
+    "source": "commons/wiki",
+    "file": "19-12.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:Ragazzi di via Panisperna cropped.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ragazzi_di_via_Panisperna_cropped.jpg",
+    "width": 558,
+    "height": 612,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Bruno Pontecorvo",
+    "description": "Enrico Fermi and the Via Panisperna boys in the courtyard of Rome University's Physics Institute in Via Panisperna, circa 1930.From left to right: Oscar D'Agostino, Emilio Segrè, Edoardo Amaldi, Franco Rasetti and Enrico Fermi.",
+    "source": "commons/wiki",
+    "file": "19-13.jpg",
+    "sharp": 22
+   },
+   {
+    "title": "File:Stagg Field reactor.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Stagg_Field_reactor.jpg",
+    "width": 3000,
+    "height": 2352,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Melvin A. Miller of the Argonne National Laboratory",
+    "description": "The first nuclear reactor was erected in 1942 in the West Stands section of Stagg Field at the University of Chicago. On December 2, 1942 a group of scientists achieved the first self-sustaining chain reaction and thereby initiated the controlled release of nuclear energy. The reactor consisted of u",
+    "source": "commons/wiki",
+    "file": "19-14.jpg",
+    "sharp": 58
+   },
+   {
+    "title": "File:Trinity - Explosion 15s.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Trinity_-_Explosion_15s.jpg",
+    "width": 800,
+    "height": 635,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "",
+    "description": "",
+    "source": "commons/wiki",
+    "file": "19-15.jpg",
+    "sharp": 8
+   },
+   {
+    "title": "File:Via Enrico Fermi.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Via_Enrico_Fermi.jpg",
+    "width": 640,
+    "height": 480,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "User:Dantadd",
+    "description": "A street sign in Rome in honour of the Italian physicist Enrico Fermi.",
+    "source": "commons/wiki",
+    "file": "19-16.jpg",
+    "sharp": 20
+   },
+   {
+    "title": "File:Ehrenfeststudents.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ehrenfeststudents.jpg",
+    "width": 588,
+    "height": 464,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Photo by Paul Ehrenfest's (1880-1933) designee",
+    "description": "Ehrenfest's students, Leiden 1924.. People on the picture from left to right: Gerhard Heinrich Dieke, Samuel Abraham Goudsmit, Jan Tinbergen, Paul Ehrenfest, Ralph Kronig, Enrico Fermi.",
+    "source": "commons/category",
+    "file": "19-17.jpg",
+    "sharp": 26
+   },
+   {
+    "title": "File:Nuclear Physics Congress, Rome (October 1931).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nuclear_Physics_Congress,_Rome_(October_1931).jpg",
+    "width": 610,
+    "height": 465,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown authorUnknown author",
+    "description": "Nuclear Physics Congress, Rome, October 1931",
+    "source": "commons/category",
+    "file": "19-18.jpg",
+    "sharp": 39
+   },
+   {
+    "title": "File:Solvay1933Large.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Solvay1933Large.jpg",
+    "width": 2850,
+    "height": 2475,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Benjamin Couprie",
+    "description": "A group of scientists participated in the 7th Solvay Conference, Bruxelles (October 1933). Seated (left to right): Erwin Schrödinger, Irène Joliot-Curie, Niels Henrik David Bohr, Abram Ioffe, Marie Curie, Paul Langevin, Owen Willans Richardson, Lord Ernest Rutherford, Théophile de Donder, Maurice de",
+    "source": "commons/category",
+    "file": "19-19.jpg",
+    "sharp": 40
+   },
+   {
+    "title": "File:Solvay1933Signatures.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Solvay1933Signatures.jpg",
+    "width": 2108,
+    "height": 1662,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Jorge Láscar from Australia",
+    "description": "Solvay conference 1933",
+    "source": "commons/category",
+    "file": "19-20.jpg",
+    "sharp": 19
+   },
+   {
+    "title": "File:Oppenheimer Fermi Lawrence.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Oppenheimer_Fermi_Lawrence.jpeg",
+    "width": 640,
+    "height": 557,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "",
+    "description": "",
+    "source": "commons/category",
+    "file": "19-21.jpg",
+    "sharp": 22
+   },
+   {
+    "title": "File:Agnew MariaMartinezAndEnricoFermi.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Agnew_MariaMartinezAndEnricoFermi.jpg",
+    "width": 1251,
+    "height": 900,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "photo by U.S. Government employee made for U.S. Government",
+    "description": "Artist Maria Martinez shown with physicist Enrico Fermi, winter 1945.",
+    "source": "commons/category",
+    "file": "19-22.jpg",
+    "sharp": 17
+   },
+   {
+    "title": "File:BalleIMG 3203.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:BalleIMG_3203.JPG",
+    "width": 5472,
+    "height": 3648,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Assianir",
+    "description": "Appunti di Enrico Fermi, Thesauros, misurazioni errate sul nickel",
+    "source": "commons/category",
+    "file": "19-23.jpg",
+    "sharp": 11
+   },
+   {
+    "title": "File:Biglietto Enrico Fermi .png",
+    "page": "https://commons.wikimedia.org/wiki/File:Biglietto_Enrico_Fermi_.png",
+    "width": 1936,
+    "height": 1028,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Fsyloslab",
+    "description": "Biglietto Enrico Fermi",
+    "source": "commons/category",
+    "file": "19-24.jpg",
+    "sharp": 22
+   }
+  ],
+  "want": "Enrico Fermi portrait",
+  "ranked": false,
+  "wikidata": {
+   "id": "Q8753",
+   "label": "エンリコ・フェルミ",
+   "description": "イタリアの物理学者、フェルミ統計の提唱者 (1901 - 1954)"
+  }
+ },
+ {
+  "k": 20,
+  "query": "wiki:ロスアラモス国立研究所 => Los Alamos National Laboratory 1940s archival photograph",
+  "results": [
+   {
+    "title": "File:Trinity Test Fireball 16ms.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Trinity_Test_Fireball_16ms.jpg",
+    "width": 1483,
+    "height": 1000,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Berlyn Brixner / Los Alamos National Laboratory",
+    "description": "PA-98-0520 — Trinity Site explosion, 0.016 second after explosion, July 16, 1945. The viewed hemisphere's highest point in this image is about 200 meters high.",
+    "source": "commons/wiki",
+    "file": "20-1.jpg",
+    "sharp": 14
+   },
+   {
+    "title": "File:Charles-Mcmillan-portrait (cropped).JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Charles-Mcmillan-portrait_(cropped).JPG",
+    "width": 2331,
+    "height": 3113,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Los Alamos National Laboratory",
+    "description": "Portrait of Dr. Charles McMillan, director of Los Alamos National Laboratory",
+    "source": "commons/wiki",
+    "file": "20-2.jpg",
+    "sharp": 19
+   },
+   {
+    "title": "File:Don Kerr, official ODNI photo portrait.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Don_Kerr,_official_ODNI_photo_portrait.jpg",
+    "width": 1200,
+    "height": 1500,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "ODNI",
+    "description": "Donald Kerr, Principal Deputy Director of National Intelligence of the United States.",
+    "source": "commons/wiki",
+    "file": "20-3.jpg",
+    "sharp": 27
+   },
+   {
+    "title": "File:HistoricPlacesNationalRegisterPlaque.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:HistoricPlacesNationalRegisterPlaque.JPG",
+    "width": 2498,
+    "height": 1969,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Jonathunder",
+    "description": "Plaque declaring \"this property has been placed on the National Register of Historic Places by the United States Department of the Interior\"",
+    "source": "commons/wiki",
+    "file": "20-4.jpg",
+    "sharp": 64
+   },
+   {
+    "title": "File:Los Alamos Tech Area annotated.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Los_Alamos_Tech_Area_annotated.jpg",
+    "width": 600,
+    "height": 435,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Los Alamos National Laboratory",
+    "description": "Los Alamos Tech Area with names of buildings",
+    "source": "commons/wiki",
+    "file": "20-5.jpg",
+    "sharp": 35
+   },
+   {
+    "title": "File:Mason LANL.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mason_LANL.jpg",
+    "width": 2250,
+    "height": 3000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "HKFk",
+    "description": "A headshot of Thomas Mason",
+    "source": "commons/wiki",
+    "file": "20-6.jpg",
+    "sharp": 20
+   },
+   {
+    "title": "File:Oppenheimer (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Oppenheimer_(cropped).jpg",
+    "width": 1698,
+    "height": 2471,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown authorUnknown author",
+    "description": "J. Robert Oppenheimer",
+    "source": "commons/wiki",
+    "file": "20-7.jpg",
+    "sharp": 16
+   },
+   {
+    "title": "File:Peacekeeper, Minuteman I and Minuteman III ICBMs.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Peacekeeper,_Minuteman_I_and_Minuteman_III_ICBMs.jpg",
+    "width": 633,
+    "height": 433,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Air Force photo by R.J. Oriez",
+    "description": "Peacekeeper, Minuteman I and Minuteman III ICBMs on display near F.E. Warren Air Force Base, Wyo., Gate 1 Feb. 11, 2011. (U.S. Air Force photo by R.J. Oriez)",
+    "source": "commons/wiki",
+    "file": "20-8.jpg",
+    "sharp": 20
+   },
+   {
+    "title": "File:Rear Adm. (upper half) George P. Nanos, Jr., USN.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rear_Adm._(upper_half)_George_P._Nanos,_Jr.,_USN.jpg",
+    "width": 2403,
+    "height": 3000,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Richard L. Oasen",
+    "description": "Rear Adm. (upper half) George P. “Pete” Nanos, Jr., Ph.D.",
+    "source": "commons/wiki",
+    "file": "20-9.jpg",
+    "sharp": 19
+   },
+   {
+    "title": "File:Siegfried Hecker in 2011.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Siegfried_Hecker_in_2011.jpg",
+    "width": 1861,
+    "height": 2332,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Department of State",
+    "description": "Assistant Secretary of State for Arms Control, Verification and Compliance Rose Gottemoeller speaks with Dr. Siegfried S. Hecker about \"Arms Control in the Information Age\" at the Center for International Security and Cooperation (CISAC) in Stanford, California, on October 27, 2011. [State Departmen",
+    "source": "commons/wiki",
+    "file": "20-10.jpg",
+    "sharp": 14
+   },
+   {
+    "title": "File:Terry C. Wallace.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Terry_C._Wallace.jpg",
+    "width": 480,
+    "height": 608,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "HoppiePollie",
+    "description": "Wallace in 2026",
+    "source": "commons/wiki",
+    "file": "20-11.jpg",
+    "sharp": 22
+   },
+   {
+    "title": "File:1000th Shipment of TRU Waste from LANL (7604697458).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:1000th_Shipment_of_TRU_Waste_from_LANL_(7604697458).jpg",
+    "width": 2000,
+    "height": 1364,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "ENERGY.GOV",
+    "description": "1000th Shipment of TRU Waste from LANL",
+    "source": "commons/category",
+    "file": "20-12.jpg",
+    "sharp": 27
+   },
+   {
+    "title": "File:1000th Shipment of TRU Waste from LANL (7604702614).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:1000th_Shipment_of_TRU_Waste_from_LANL_(7604702614).jpg",
+    "width": 3000,
+    "height": 2035,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "ENERGY.GOV",
+    "description": "1000th Shipment of TRU Waste from LANL",
+    "source": "commons/category",
+    "file": "20-13.jpg",
+    "sharp": 36
+   },
+   {
+    "title": "File:1000th Shipment of TRU Waste from LANL (7604703080).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:1000th_Shipment_of_TRU_Waste_from_LANL_(7604703080).jpg",
+    "width": 3000,
+    "height": 2260,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "ENERGY.GOV",
+    "description": "1000th Shipment of TRU Waste from LANL",
+    "source": "commons/category",
+    "file": "20-14.jpg",
+    "sharp": 30
+   },
+   {
+    "title": "File:1000th Shipment of TRU Waste from LANL (7604703322).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:1000th_Shipment_of_TRU_Waste_from_LANL_(7604703322).jpg",
+    "width": 2000,
+    "height": 1419,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "ENERGY.GOV",
+    "description": "1000th Shipment of TRU Waste from LANL",
+    "source": "commons/category",
+    "file": "20-15.jpg",
+    "sharp": 30
+   },
+   {
+    "title": "File:17 mCi Ac-225(NO3)3 at ORNL by Dr Andrew R Burgoyne.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:17_mCi_Ac-225(NO3)3_at_ORNL_by_Dr_Andrew_R_Burgoyne.jpg",
+    "width": 2727,
+    "height": 1818,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Dr Andrew R. Burgoyne",
+    "description": "Actinium-225 is produced by the Tri-Lab effort (Oak Ridge National Laboratory, Brookhaven National Laboratory and Los Alamos National Laboratory) for the US DOE Isotope Program. This medical radioisotope is held in a v-vial at ORNL. Note the Cherenkov blue glow that originates from the ionization of",
+    "source": "commons/category",
+    "file": "20-16.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "File:A gate through the fence surrounding the Tech Area, Los Alamos.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_gate_through_the_fence_surrounding_the_Tech_Area,_Los_Alamos.jpg",
+    "width": 600,
+    "height": 404,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "United States Army Corps of Engineers",
+    "description": "A gate through the fence surrounding the Tech Area, Los Alamos",
+    "source": "commons/category",
+    "file": "20-17.jpg",
+    "sharp": 14
+   },
+   {
+    "title": "File:A Safe End to Cold War Facilities (7507781830).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Safe_End_to_Cold_War_Facilities_(7507781830).jpg",
+    "width": 1000,
+    "height": 667,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "ENERGY.GOV",
+    "description": "The demolition of 24 buildings at Technical Area 21 at Los Alamos National Laboratory was completed six months ahead of schedule. Few buildings remain at what was once a bustling research complex at Los Alamos National Laboratory’s Technical Area 21 (TA-21). The site that once housed 39 buildings is",
+    "source": "commons/category",
+    "file": "20-18.jpg",
+    "sharp": 32
+   },
+   {
+    "title": "File:A Safe End to Cold War Facilities (7507796846).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Safe_End_to_Cold_War_Facilities_(7507796846).jpg",
+    "width": 2000,
+    "height": 1333,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "ENERGY.GOV",
+    "description": "When demolition was complete, crews spread fresh soil at DP West.",
+    "source": "commons/category",
+    "file": "20-19.jpg",
+    "sharp": 52
+   },
+   {
+    "title": "File:A Safe End to Cold War Facilities (7507797312).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Safe_End_to_Cold_War_Facilities_(7507797312).jpg",
+    "width": 2000,
+    "height": 1586,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "ENERGY.GOV",
+    "description": "Once the site of the world’s first plutonium processing facility, the buildings at DP West were demolished to grade.",
+    "source": "commons/category",
+    "file": "20-20.jpg",
+    "sharp": 50
+   },
+   {
+    "title": "File:Angelo Maestas (7442888148).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Angelo_Maestas_(7442888148).jpg",
+    "width": 1200,
+    "height": 1160,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "ENERGY.GOV",
+    "description": "An Española, N.M., native and electrician, Maestas was unemployed for about three months before being hired at the Technical Area 21 (TA-21) Recovery Act project operations center at Los Alamos National Laboratory.",
+    "source": "commons/category",
+    "file": "20-21.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:Angelo Maestas (7442888762).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Angelo_Maestas_(7442888762).jpg",
+    "width": 1200,
+    "height": 970,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "ENERGY.GOV",
+    "description": "An Española, N.M., native and electrician, Maestas was unemployed for about three months before being hired at the Technical Area 21 (TA-21) Recovery Act project operations center at Los Alamos National Laboratory.",
+    "source": "commons/category",
+    "file": "20-22.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:Army-Navy E Award Ceremony 68997.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Army-Navy_E_Award_Ceremony_68997.jpg",
+    "width": 1600,
+    "height": 1233,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown authorUnknown author",
+    "description": "Presentation of Army-Navy E Award at Fuller Lodge, Los Alamos, NM. J Robert Oppenheimer is at left. Colonel Nichols, commander of the MED is in the center, wearing glasses. To the right is Major General Leslie Groves, commander of the Manhattan Project; Robert Gordon Sproul, the President of the Uni",
+    "source": "commons/category",
+    "file": "20-23.jpg",
+    "sharp": 50
+   },
+   {
+    "title": "File:Bandelier satphoto Winter 2015.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bandelier_satphoto_Winter_2015.jpg",
+    "width": 720,
+    "height": 720,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA Earth Observatory image by Jesse Allen, using Landsat data",
+    "description": "On December 5, 2015, the Operational Land Imager (OLI) on Landsat 8 captured a natural-color image of Bandelier (top). The monument area encompasses about 130 square kilometers (50 square miles) of land west of Santa Fe and adjacent to Los Alamos National Laboratory. The second image was acquired by",
+    "source": "commons/category",
+    "file": "20-24.jpg",
+    "sharp": 56
+   }
+  ],
+  "want": "Los Alamos National Laboratory 1940s archival photograph",
+  "ranked": false,
+  "wikidata": {
+   "id": "Q379848",
+   "label": "ロスアラモス国立研究所",
+   "description": "アメリカの研究機関",
+   "coord": [
+    35.87556,
+    -106.32417
+   ]
+  }
+ },
+ {
+  "k": 21,
+  "query": "wiki:ハリー・ダリアン => Demon Core plutonium assembly tungsten carbide bricks",
+  "results": [
+   {
+    "title": "File:Daghlian-hand.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Daghlian-hand.jpg",
+    "width": 800,
+    "height": 590,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S.A. - Manhattan Project",
+    "description": "Harry K. Daghlian’s blistered and burnt hand 9 days after he received his fatal radiation dose from an accident at the Los Alamos National Laboratory. Daghlian would die from radiation poisoning 16 days after this photo was taken.",
+    "source": "commons/wiki",
+    "file": "21-1.jpg",
+    "sharp": 29
+   },
+   {
+    "title": "File:Herbert Lehr and Haroutune Krikor Daghlian, Jr. (a.k.a. Harry Daghlian) with assembled tamper plug containing the plutonium pit and initiator for transport to the shot tower on 13 July 1945. LA-Loading components (34823045643) (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Herbert_Lehr_and_Haroutune_Krikor_Daghlian,_Jr._(a.k.a._Harry_Daghlian)_with_assembled_tamper_plug_containing_the_plutonium_pit_and_initiator_for_transport_to_the_shot_tower_on_13_July_1945._LA-Loading_components_(34823045643)_(cropped).jpg",
+    "width": 765,
+    "height": 961,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown Manhattan Project photographer",
+    "description": "Herbert Lehr (left) and Haroutune Krikor Daghlian, Jr. (a.k.a. Harry Daghlian) (right) loading the assembled tamper plug containing the plutonium pit and initiator into a sedan for transport from the McDonald ranch house to the shot tower.",
+    "source": "commons/wiki",
+    "file": "21-2.jpg",
+    "sharp": 10
+   },
+   {
+    "title": "File:LA-Loading components (34823045643).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:LA-Loading_components_(34823045643).jpg",
+    "width": 3028,
+    "height": 2456,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown Manhattan Project photographer",
+    "description": "Herbert Lehr and Harry Daghlian loading the assembled tamper plug containing the plutonium pit and initiator into a sedan for transport from the McDonald ranch house to the shot tower.",
+    "source": "commons/category",
+    "file": "21-3.jpg",
+    "sharp": 23
+   },
+   {
+    "title": "File:Caulkins Park and Harry K. Daghlian memorial, January 2015.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Caulkins_Park_and_Harry_K._Daghlian_memorial,_January_2015.JPG",
+    "width": 4320,
+    "height": 3240,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Pi.1415926535",
+    "description": "Memorial to Harry K. Daghlian in Caulkins Park in New London, Connecticut. Daghlian lived in New London from shortly after his birth until age 17.",
+    "source": "commons/category",
+    "file": "21-4.jpg",
+    "sharp": 26
+   },
+   {
+    "title": "File:Harry K. Daghlian memorial in Caulkins Park, January 2015.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Harry_K._Daghlian_memorial_in_Caulkins_Park,_January_2015.JPG",
+    "width": 4320,
+    "height": 3240,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Pi.1415926535",
+    "description": "Memorial to Harry K. Daghlian in Caulkins Park in New London, Connecticut. Daghlian lived in New London from shortly after his birth until age 17.",
+    "source": "commons/category",
+    "file": "21-5.jpg",
+    "sharp": 57
+   }
+  ],
+  "want": "Demon Core plutonium assembly tungsten carbide bricks",
+  "ranked": false,
+  "wikidata": {
+   "id": "Q585062",
+   "label": "ハリー・ダリアン",
+   "description": "1940s physicist who died of radiation poisoning (1921–1945)"
+  }
+ }
+]
