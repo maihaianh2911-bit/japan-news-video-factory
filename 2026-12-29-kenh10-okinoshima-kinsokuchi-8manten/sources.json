@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 76.82,
+  "duration_seconds": 76.03,
   "release": {
     "url": "",
     "published": "2026-12-29",
@@ -30,14 +30,6 @@
       "creator": "イメージ映像",
       "license": "",
       "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%97%E5%83%8F%E5%A4%A7%E7%A4%BE%E6%B2%96%E6%B4%A5%E5%AE%AE.JPG",
-      "title": "宗像大社沖津宮.JPG",
-      "creator": "Indiana jo",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -89,11 +81,11 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:%E6%B2%96%E3%83%8E%E5%B3%B6%E7%A5%AD%E7%A5%80%E9%81%BA%E8%B7%A117%E5%8F%B7_%E6%A8%A1%E5%9E%8B.JPG",
-      "title": "沖ノ島祭祀遺跡17号 模型.JPG",
-      "creator": "Saigen Jiro",
-      "license": "Public domain",
-      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:World_Heritage_Okitsumiya,_Okinoshima.jpg",
+      "title": "World Heritage Okitsumiya, Okinoshima.jpg",
+      "creator": "Indiana jo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -129,24 +121,16 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Munakata-taisha_takahata.jpg",
-      "title": "Munakata-taisha takahata.jpg",
-      "creator": "Tsuyoshi chiba",
+      "page": "https://commons.wikimedia.org/wiki/File:Okinoshima_small_island_%26_rocks_03.jpg",
+      "title": "Okinoshima small island & rocks 03.jpg",
+      "creator": "Indiana jo",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Munakata-taisha,_shaden.JPG",
-      "title": "Munakata-taisha, shaden.JPG",
-      "creator": "Saigen Jiro",
-      "license": "CC0",
-      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:Munakata-taisha_sancai.jpg",
-      "title": "Munakata-taisha sancai.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Okinashima_from_iki.jpg",
+      "title": "Okinashima from iki.jpg",
       "creator": "Tsuyoshi chiba",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -165,17 +149,13 @@
       "label": "上陸禁止の世界遺産",
       "headline": "上陸禁止の世界遺産",
       "lines": [
-        "世界遺産なのに一般人は立ち入り禁止、小石ひとつ持ち帰れない禁足地がある。",
-        "九州から約60キロの玄界灘に浮かぶ、宗像大社・沖津宮の沖ノ島だ。",
-        "周囲4キロの島そのものが、神の宿る御神体である。"
+        "世界遺産なのに一般人は立ち入り禁止、小石ひとつ持ち帰れない禁足地がある。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "せかいいさんなのにいっぱんじんはたちいりきんし、こいしひとつもちかえれないきんそくちがある。",
-        "きゅうしゅうからやくろくじっきろのげんかいなだにうかぶ、むなかたたいしゃ、おきつぐうのおきのしまだ。",
-        "しゅういよんきろのしまそのものが、かみのやどるごしんたいである。"
+        "せかいいさんなのにいっぱんじんはたちいりきんし、こいしひとつもちかえれないきんそくちがある。"
       ],
       "cut": "",
       "why": "",
@@ -190,26 +170,26 @@
       "voice_roles": [],
       "image_url": "",
       "image_urls": [
-        "",
-        "https://commons.wikimedia.org/wiki/File:Okinoshima_viewing_01.jpg",
         ""
       ]
     },
     {
-      "label": "女人禁制と毎朝の禊",
+      "label": "島そのものが御神体",
       "headline": "女人禁制と毎朝の禊",
       "lines": [
-        "今も女人禁制が貫かれ、渡れるのは10日交代で一人だけ詰める神職のみ。",
+        "九州から約60キロの玄界灘に浮かぶ、宗像大社・沖津宮の沖ノ島だ。",
+        "島そのものが御神体とされ、渡れるのは10日交代で一人だけ詰める神職のみ。",
         "その神職すら、そのまま森へは入れない。",
-        "毎朝すべての衣を脱ぎ、冷たい海へ身を沈めて穢れを祓う「禊」が課される。"
+        "毎朝すべての衣を脱ぎ、冷たい海で身を清める「禊」が課されるのだ。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "いまもにょにんきんぜいがつらぬかれ、わたれるのはとおかこうたいでひとりだけつめるしんしょくのみ。",
+        "きゅうしゅうからやくろくじっきろのげんかいなだにうかぶ、むなかたたいしゃ、おきつぐうのおきのしまだ。",
+        "しまそのものがごしんたいとされ、わたれるのはとおかこうたいでひとりだけつめるしんしょくのみ。",
         "そのしんしょくすら、そのままもりへははいれない。",
-        "まいあさすべてのころもをぬぎ、つめたいうみへみをしずめてけがれをはらう、みそぎがかされる。"
+        "まいあさすべてのころもをぬぎ、つめたいうみでみをきよめる、みそぎがかされるのだ。"
       ],
       "cut": "",
       "why": "",
@@ -220,9 +200,10 @@
       "sounds": [],
       "posts": [],
       "voice_roles": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:%E5%AE%97%E5%83%8F%E5%A4%A7%E7%A4%BE%E6%B2%96%E6%B4%A5%E5%AE%AE.JPG",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Okinoshima_viewing_01.jpg",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:%E5%AE%97%E5%83%8F%E5%A4%A7%E7%A4%BE%E6%B2%96%E6%B4%A5%E5%AE%AE.JPG",
+        "https://commons.wikimedia.org/wiki/File:Okinoshima_viewing_01.jpg",
+        "",
         "",
         ""
       ]
@@ -233,7 +214,7 @@
       "lines": [
         "島を縛るのは、1000年続く二つの絶対の掟だ。",
         "枝一本、草一本、石ひとつ外へ持ち出せない「一木一草一石」の誓い。",
-        "そして島で見聞きした一切を口外してはならない「不言様」の戒めである。"
+        "そして島で見聞きした一切を口外すれば祟りを受けると恐れられた「不言様」の戒めである。"
       ],
       "visual": "photo",
       "value": "",
@@ -241,7 +222,7 @@
       "say": [
         "しまをしばるのは、せんねんつづくふたつのぜったいのおきてだ。",
         "えだいっぽん、くさいっぽん、いしひとつそとへもちだせない、いちぼくいっそういっせきのちかい。",
-        "そしてしまでみききしたいっさいをこうがいしてはならない、おいわずさまのいましめである。"
+        "そしてしまでみききしたいっさいをこうがいすればたたりをうけるとおそれられた、おいわずさまのいましめである。"
       ],
       "cut": "",
       "why": "",
@@ -264,14 +245,14 @@
       "headline": "1954年調査と岩の上の黄金",
       "lines": [
         "1954年、初の学術調査が入った日、研究者たちは巨岩の前で息を呑んだ。",
-        "4世紀に捧げられた純金の指輪や銅鏡が、岩の上にむき出しで眠っていたのだ。"
+        "4世紀に捧げられた純金の指輪や銅鏡が、土にも埋まらず岩の上にむき出しで眠っていたのだ。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
         "せんきゅうひゃくごじゅうよねん、はつのがくじゅつちょうさがはいったひ、けんきゅうしゃたちはきょがんのまえでいきをのんだ。",
-        "よんせいきにささげられたじゅんきんのゆびわやどうきょうが、いわのうえにむきだしでねむっていたのだ。"
+        "よんせいきにささげられたじゅんきんのゆびわやどうきょうが、つちにもうまらずいわのうえにむきだしでねむっていたのだ。"
       ],
       "cut": "",
       "why": "",
@@ -285,7 +266,7 @@
       "image_url": "",
       "image_urls": [
         "",
-        "https://commons.wikimedia.org/wiki/File:%E6%B2%96%E3%83%8E%E5%B3%B6%E7%A5%AD%E7%A5%80%E9%81%BA%E8%B7%A117%E5%8F%B7_%E6%A8%A1%E5%9E%8B.JPG",
+        "https://commons.wikimedia.org/wiki/File:World_Heritage_Okitsumiya,_Okinoshima.jpg",
         ""
       ]
     },
@@ -293,15 +274,15 @@
       "label": "8万点の国宝・海の正倉院",
       "headline": "8万点の国宝・海の正倉院",
       "lines": [
-        "1000年もの間、嵐で漂着した漁師さえ神の黄金に指一本触れなかった。",
-        "出土した約8万点の神宝はすべて国宝となり、「海の正倉院」と称される。"
+        "1000年もの間、嵐で漂着した船乗りさえ神の祟りを恐れて黄金に指一本触れなかった。",
+        "見つかった約8万点の神宝はすべて国宝となり、「海の正倉院」と称される。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "せんねんものあいだ、あらしでひょうちゃくしたりょうしさえかみのおうごんにゆびいっぽんふれなかった。",
-        "しゅつどしたやくはちまんてんのしんぽうはすべてこくほうとなり、うみのしょうそういんとしょうされる。"
+        "せんねんものあいだ、あらしでひょうちゃくしたふなのりさえかみのたたりをおそれておうごんにゆびいっぽんふれなかった。",
+        "みつかったやくはちまんてんのしんぽうはすべてこくほうとなり、うみのしょうそういんとしょうされる。"
       ],
       "cut": "",
       "why": "",
@@ -316,23 +297,22 @@
       "image_urls": [
         "",
         "https://commons.wikimedia.org/wiki/File:Munakata-taisha_ryutou.jpg",
-        "https://commons.wikimedia.org/wiki/File:Mirror_with_triangular_rim_and_dragon_and_tiger_design,_11_of_12,_Japan,_Kofun_period,_200s-300s_AD,_bronze_-_Tokyo_National_Museum_-_Tokyo,_Japan_-_DSC09185.jpg",
-        "https://commons.wikimedia.org/wiki/File:Munakata-taisha_takahata.jpg"
+        "https://commons.wikimedia.org/wiki/File:Mirror_with_triangular_rim_and_dragon_and_tiger_design,_11_of_12,_Japan,_Kofun_period,_200s-300s_AD,_bronze_-_Tokyo_National_Museum_-_Tokyo,_Japan_-_DSC09185.jpg"
       ]
     },
     {
       "label": "一般参拝廃止と神の領域",
       "headline": "一般参拝廃止と神の領域",
       "lines": [
-        "2017年の世界遺産登録後、宗像大社は年1回の一般参拝すら廃止した。",
-        "観光の波を断ち切った孤島で、今もたった一人の神職が神の領域を守り続けている。"
+        "2017年の世界遺産登録後、宗像大社は年1回の一般参拝すら永久に廃止した。",
+        "観光の波を断ち切った絶海の孤島で、今もたった一人の神職が神の領域を守り続けている。"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "にせんじゅうななねんのせかいいさんとうろくご、むなかたたいしゃはねんいっかいのいっぱんさんぱいすらはいしした。",
-        "かんこうのなみをたちきったことうで、いまもたったひとりのしんしょくがかみのりょういきをまもりつづけている。"
+        "にせんじゅうななねんのせかいいさんとうろくご、むなかたたいしゃはねんいっかいのいっぱんさんぱいすらえいきゅうにはいしした。",
+        "かんこうのなみをたちきったぜっかいのことうで、いまもたったひとりのしんしょくがかみのりょういきをまもりつづけている。"
       ],
       "cut": "",
       "why": "",
@@ -343,10 +323,10 @@
       "sounds": [],
       "posts": [],
       "voice_roles": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Munakata-taisha,_shaden.JPG",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Okinoshima_small_island_%26_rocks_03.jpg",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Munakata-taisha,_shaden.JPG",
-        "https://commons.wikimedia.org/wiki/File:Munakata-taisha_sancai.jpg"
+        "https://commons.wikimedia.org/wiki/File:Okinoshima_small_island_%26_rocks_03.jpg",
+        "https://commons.wikimedia.org/wiki/File:Okinashima_from_iki.jpg"
       ]
     }
   ]
