@@ -3436,6 +3436,115 @@ def main():
         "Channel 13 v4.1 (date >= 2026-12-30) protects Literary Gold 50代/腹六分, lowers body subtitles to y=1288 off hands, locks 100% 文体統一 & binary maxim ピーク切り",
     ))
 
+    # Channel 14 ("chiri" v4.1, date >= 2026-12-30): cross_section tunnel inside card, emoji tofu strip, danger_circle fit, NHK place readings & <=530c/670m ceiling
+    k14_cs_tun = chiri_mod.draw_cross_section_card(
+        _PilImg.new("RGBA", (1080, 1920), (0, 0, 0, 0)),
+        {
+            "mode": "hero",
+            "title": "海底トンネル案を阻む活断層と30気圧",
+            "banks": ["九州側", "四国側"],
+            "points": [[0, 20], [3.0, -80], [7.0, -220], [11.0, -90], [14, 20]],
+            "fault": {"x_frac": 0.56, "label": "⚡ 活断層・中央構造線"},
+            "tunnel": {"depth": -300, "label": "海面下-300m（水圧30気圧）"},
+        },
+        progress=1.0,
+    )
+    # Exclude full-frame hero dimming by measuring card+label pixels below y=1162: zero tunnel leak outside y1=1156!
+    k14_cs_tun_diff = _PilImg.new("RGBA", (1080, 1920), (0, 0, 0, 118))
+    k14_tun_leaked = any(
+        k14_cs_tun.getpixel((x, y))[:3] != (3, 9, 20)
+        for y in range(1168, 1340, 4)
+        for x in range(170, 910, 12)
+    )
+    k14_dc = chiri_mod.draw_impact_overlay(
+        _PilImg.new("RGBA", (1080, 1920), (0, 0, 0, 0)),
+        {"kind": "danger_circle", "xy": (860, 820), "big": "橋・トンネル0", "sub": "わずか14km"},
+        lambda lon, lat: (lon, lat),
+        t_sec=0.5,
+    )
+    k14_dc_box = k14_dc.getbbox() or (0, 0, 0, 0)
+    k14_v41_base = {
+        "stage": "script",
+        "issue": 1015,
+        "date": "2026-12-30",
+        "title": "47都道府県で「県名と県庁所在地が違う」19道県の地図ミステリー…なぜ九州7県だけは100%一致するのか？",
+        "source": "国土地理院地図・帝国書院 都道府県庁所在地変遷資料・明治4年廃藩置県記録",
+        "style": "chiri",
+        "kicker": "日本の地図ミステリー",
+        "masthead": "県名と県庁所在地が違う「19道県」\nなぜ九州だけゼロなのか？",
+        "keywords": ["47都道府県", "19道県", "九州", "7県", "廃藩置県", "戊辰戦争"],
+        "pace": {"speed": 1.15, "line_pause": 0.20, "scene_pause": 0.34},
+        "voice": 2.4,
+        "fx": {"motion": True, "text": True, "enhance": True},
+        "searches": ["music:file:stories/media/music/chiri-pulse-discovery.mp3", "wiki:廃藩置県"],
+        "music": {"pick": "1-1", "volume": 0.24},
+        "chiri": {
+            "canvases": {"japan": {"box": [129.0, 31.0, 145.8, 45.6], "z": 6, "source": "gsi"}},
+            "polygons": {
+                "kyushu_match": {"prefs": ["福岡県", "佐賀県", "長崎県", "熊本県", "大分県", "宮崎県", "鹿児島県"], "color": "#14b8a6"},
+                "diff_sample": {"prefs": ["愛知県", "石川県", "岩手県", "宮城県", "栃木県", "神奈川県", "兵庫県"], "color": "#ff5733"},
+            },
+        },
+        "scenes": [
+            {"label": "19道県の謎", "map": {"canvas": "japan", "from": [137.0, 36.5, 1300.0], "to": [136.5, 36.2, 950.0], "zoom_curve": "hook_slam",
+             "layers": [{"poly": "diff_sample"}, {"poly": "kyushu_match"}], "impact": {"kind": "counter_circle", "xy": [300, 960], "big": "19道県", "sub": "県名≠県庁"}},
+             "lines": [
+                 {"text": "47都道府県で県名と県庁所在地が違うのは、北海道を含め19道県あります。", "say": "よんじゅうななとどうふけんでけんめいとけんちょうしょざいちがちがうのは、ほっかいどうをふくめじゅうきゅうどうけんあります。"},
+                 {"text": "ところが日本地図を色分けすると、九州の7県だけは1つ残らず全員一致しています。", "say": "ところがにほんちずをいろわけすると、きゅうしゅうのななけんだけはひとつのこらずぜんいんいっちしています。"},
+             ]},
+            {"label": "明治4年の廃藩置県", "map": {"canvas": "japan", "from": [136.5, 36.2, 950.0], "to": [136.9, 35.4, 340.0], "layers": [{"poly": "diff_sample"}]},
+             "lines": [
+                 {"text": "なぜ地域でここまで偏ったのでしょうか。", "say": "なぜちいきでここまでかたよったのでしょうか。"},
+                 {"text": "カギは明治4年の廃藩置県にあります。", "say": "カギはめいじよねんのはいはんちけんにあります。"},
+                 {"text": "複数の藩を合併した県で1つの城下町を県名にすると、他の旧藩が猛反発しました。", "say": "ふくすうのはんをがっぺいしたけんでひとつのじょうかまちをけんめいにすると、ほかのきゅうはんがもうはんぱつしました。"},
+             ]},
+            {"label": "郡の名前のルール", "map": {"canvas": "japan", "from": [136.9, 35.4, 340.0], "to": [136.8, 35.8, 260.0], "layers": [{"poly": "diff_sample"}]},
+             "lines": [
+                 {"text": "そこで明治政府は町の名ではなく、県庁がある「郡の名前」を県名に採用したのです。", "say": "そこでめいじせいふはまちのなではなく、けんちょうがあるぐんのなまえをけんめいにさいようしたのです。"},
+                 {"text": "名古屋城は愛知郡にあったため愛知県、金沢の周辺は石川郡から石川県になりました。", "say": "なごやじょうはあいちぐんにあったためあいちけん、かなざわのしゅうへんはいしかわぐんからいしかわけんになりました。"},
+             ]},
+            {"label": "戊辰戦争と東北", "map": {"canvas": "japan", "from": [140.8, 38.8, 420.0], "to": [140.9, 39.0, 320.0], "layers": [{"poly": "diff_sample"}]},
+             "lines": [
+                 {"text": "さらに地図で見逃せないのが、戊辰戦争との関係です。", "say": "さらにちずでみのがせないのが、ぼしんせんそうとのかんけいです。"},
+                 {"text": "新政府と戦った仙台藩は宮城郡から宮城県へ、盛岡藩も岩手郡から岩手県に変わりました。", "say": "しんせいふとたたかったせんだいはんはみやぎぐんからみやぎけんへ、もりおかはんもいわてぐんからいわてけんにかわりました。"},
+             ]},
+            {"label": "九州7県が一致した理由", "map": {"canvas": "japan", "from": [130.8, 32.6, 380.0], "to": [130.8, 32.6, 300.0], "layers": [{"poly": "kyushu_match"}]},
+             "lines": [
+                 {"text": "一方、薩摩の鹿児島や肥前の佐賀など九州7県は城下町名が県名になりました。", "say": "いっぽう、さつまのかごしまやひぜんのさがなどきゅうしゅうななけんはじょうかまちめいがけんめいになりました。"},
+             ]},
+            {"label": "引っ越し組と開港場", "map": {"canvas": "japan", "from": [139.6, 35.8, 320.0], "to": [139.8, 36.2, 260.0], "layers": [{"poly": "diff_sample"}]},
+             "lines": [
+                 {"text": "もちろん戦争と無関係な「引っ越し組」もあります。", "say": "もちろんせんそうとむかんけいなひっこしぐみもあります。"},
+                 {"text": "栃木県は最初の11年間、栃木町に県庁があり、後に北の宇都宮へ移りました。", "say": "とちぎけんはさいしょのじゅういちねんかん、とちぎまちにけんちょうがあり、のちにきたのうつのみやへうつりました。"},
+                 {"text": "神奈川の横浜や兵庫の神戸は、開港場に近い宿場や港の名が残った例です。", "say": "かながわのよこはまやひょうごのこうべは、かいこうじょうにちかいしゅくばやみなとのながのこったれいです。"},
+             ]},
+            {"label": "28都府県と19道県", "map": {"canvas": "japan", "from": [136.5, 36.2, 950.0], "to": [137.0, 36.5, 1250.0], "layers": [{"poly": "diff_sample"}, {"poly": "kyushu_match"}]},
+             "lines": [
+                 {"text": "たった1枚の日本地図に、明治の合併と引っ越しの歴史がそのまま残っています。", "say": "たったいちまいのにほんちずに、めいじのがっぺいとひっこしのれきしがそのままのこっています。"},
+                 {"text": "一致する28都府県と、名前の違う19道県。", "say": "いっちするにじゅうはちとふけんと、なまえのちがうじゅうきゅうどうけん。"},
+                 {"text": "あなたの地元は一致する側と違う側のどちらに入っていますか？", "say": "あなたのじもとはいっちするがわとちがうがわのどちらにはいっていますか？"},
+             ]},
+        ],
+    }
+    checks.append((
+        not k14_tun_leaked
+        and chiri_mod._clean_cjk_label("⚡ 活断層・中央構造線") == "活断層・中央構造線"
+        and k14_dc_box[0] >= 172 and k14_dc_box[2] < 920
+        and not custom.chiri_problems(dict(k14_v41_base))
+        and not custom.script_craft_problems(dict(k14_v41_base), name="2026-12-30-kenh14-19douken")
+        and any("NHK geographic reading" in p for p in custom.chiri_problems({
+            **k14_v41_base,
+            "scenes": [k14_v41_base["scenes"][0], {
+                "label": "NG",
+                "lines": [{"text": "水深460メートルの海釜があります。", "say": "すいしんよんひゃくろくじゅうメートルのうみがまがあります。"}],
+            }, *k14_v41_base["scenes"][2:]],
+        }))
+        and any("fx.depth" in p for p in custom.chiri_problems({
+            **k14_v41_base, "fx": {"motion": True, "depth": True, "text": True, "enhance": True},
+        })),
+        "Channel 14 v4.1 (date >= 2026-12-30) keeps cross_section tunnel inside card, strips emoji tofu, fits danger_circle <920, locks NHK place readings & <=530c/670m ceiling",
+    ))
+
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")

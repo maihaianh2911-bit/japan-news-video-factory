@@ -50,9 +50,15 @@ COMPOUND_PAIRS = frozenset((
     "だけ", "しか", "でも", "のに", "ので", "ため", "って", "という", "として",
 ))
 TOKEN_SPAN_RE = re.compile(
-    r"[0-9A-Za-z.,]+(?:分|秒|時間|つ|本|ミリ|キロ|km|m|%|％|倍|県|国|人|年|歳|区|選|位)?"
+    r"\d[\d,.]*(?:兆|億|万)?\d*(?:都道府県|道府県|都府県|道県|市町村|平方キロ|メートル|ヘルツ|時間|ミリ|センチ|キロ|気圧|km²|km|m|%|％|Hz|倍|県|国|人|年|歳|区|選|位|つ|本|円|度|℃|割|隻|藩)?"
     r"|「[^」]{1,9}」"
 )
+_UNSUPPORTED_EMOJI_RE = re.compile(r"[\u2600-\u27bf\U0001f300-\U0001faff\ufe0f]+")
+
+
+def _clean_cjk_label(text: str) -> str:
+    """Strip unsupported emoji codepoints (e.g. ⚡/⚠) that render as tofu boxes in NotoSansCJK."""
+    return _UNSUPPORTED_EMOJI_RE.sub("", str(text or "")).strip()
 
 
 @lru_cache(maxsize=1)
@@ -369,7 +375,8 @@ def draw_glowing_polygons(frame: Image.Image, rings_lonlat, to_screen, color_rgb
 
 
 def draw_map_badge(frame: Image.Image, xy, text: str, border_rgb, size=40, alpha_mul=1.0,
-                   placed_boxes: list | None = None, min_cy: int = 386, max_cy: int = 1260):
+                   placed_boxes: list | None = None, min_cy: int = 386, max_cy: int = 1188):
+    text = _clean_cjk_label(text)
     if alpha_mul <= 0.02 or not text:
         return frame
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -475,20 +482,31 @@ def draw_impact_overlay(frame: Image.Image, impact: dict, to_screen, t_sec: floa
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer, "RGBA")
     kind = impact.get("kind", "danger_circle")
-    big = str(impact.get("big", ""))
-    sub = str(impact.get("sub", ""))
+    big = _clean_cjk_label(impact.get("big", ""))
+    sub = _clean_cjk_label(impact.get("sub", ""))
 
     if kind == "danger_circle":
         raw_cx, raw_cy = to_screen(*impact["at"]) if "at" in impact else tuple(impact.get("xy", (540, 860)))
         base_r = float(impact.get("radius", 118))
-        # Clamp circle inside (172..908, 445..1060) so it NEVER collides with top masthead or bottom subtitles
-        cx = max(CHIRI_SAFE_LEFT + base_r + 8, min(CHIRI_SAFE_RIGHT - base_r - 8, raw_cx))
+        if len(big) >= 5 and "radius" not in impact:
+            base_r = min(146.0, base_r + (len(big) - 4) * 9.0)
+        b_sz = int(impact.get("size", 76))
+        fb = font_bold(b_sz)
+        if big:
+            max_big_w = base_r * 1.84
+            while b_sz > 34 and d.textlength(big, font=fb) > max_big_w:
+                b_sz -= 2
+                fb = font_bold(b_sz)
+        tw_big = d.textlength(big, font=fb) if big else 0.0
+        half_x = max(base_r * 1.45 + 6.0, tw_big / 2.0 + 8.0)
+        # Clamp circle, pulse ripples & text inside (172..908, 445..1060) so it NEVER collides with top masthead, right icons, or bottom subtitles
+        cx = max(CHIRI_SAFE_LEFT + half_x, min(CHIRI_SAFE_RIGHT - half_x, raw_cx))
         cy = max(445.0 + base_r, min(1060.0 - base_r, raw_cy))
         if placed_boxes is not None:
-            placed_boxes.append((cx - base_r - 16, cy - base_r - 16, cx + base_r + 16, cy + base_r + 16))
+            placed_boxes.append((cx - base_r - 20, cy - base_r - 16, cx + base_r + 20, cy + base_r + 16))
         col = hex_rgb(impact.get("color", "#ff261b"))
         dist = math.hypot(raw_cx - cx, raw_cy - cy)
-        if dist > 26.0 and 0 <= raw_cx <= W and 0 <= raw_cy <= H:
+        if dist > 26.0 and 0 <= raw_cx <= CHIRI_SAFE_RIGHT and 0 <= raw_cy <= 1220:
             ux, uy = (raw_cx - cx) / dist, (raw_cy - cy) / dist
             sx, sy = cx + ux * base_r, cy + uy * base_r
             d.line((sx, sy, raw_cx, raw_cy), fill=(0, 0, 0, 210), width=9)
@@ -503,21 +521,22 @@ def draw_impact_overlay(frame: Image.Image, impact: dict, to_screen, t_sec: floa
         d.ellipse((cx - pulse_r, cy - pulse_r, cx + pulse_r, cy + pulse_r),
                   fill=(*col, 136), outline=(255, 255, 255, 235), width=5)
         if big:
-            b_sz = int(impact.get("size", 76))
-            fb = font_bold(b_sz)
-            ty = (cy - 22 if sub else cy + 2) + round(b_sz * 0.35)
-            tw = d.textlength(big, font=fb)
-            d.text((cx - tw / 2.0, ty), big, font=fb, fill=(255, 255, 255, 255), anchor="ls",
-                   stroke_width=8, stroke_fill=(150, 12, 10, 250))
+            ty = (cy - 20 if sub else cy + 2) + round(b_sz * 0.35)
+            d.text((cx - tw_big / 2.0, ty), big, font=fb, fill=(255, 255, 255, 255), anchor="ls",
+                   stroke_width=max(6, round(b_sz * 0.11)), stroke_fill=(150, 12, 10, 250))
         if sub:
             fs = font_bold(30)
+            while fs.size > 22 and d.textlength(sub, font=fs) > base_r * 1.76:
+                fs = font_bold(fs.size - 2)
             tws = d.textlength(sub, font=fs)
-            d.text((cx - tws / 2.0, cy + 58), sub, font=fs, fill=(255, 238, 85, 255), anchor="ls",
+            d.text((cx - tws / 2.0, cy + 56), sub, font=fs, fill=(255, 238, 85, 255), anchor="ls",
                    stroke_width=5, stroke_fill=(0, 0, 0, 240))
 
     elif kind == "counter_circle":
-        cx, cy = tuple(impact.get("xy", (186, 1145)))
+        raw_cx, raw_cy = tuple(impact.get("xy", (284, 1042)))
         r = float(impact.get("radius", 104))
+        cx = max(CHIRI_SAFE_LEFT + r + 6.0, min(CHIRI_SAFE_RIGHT - r - 6.0, float(raw_cx)))
+        cy = max(445.0 + r, min(1152.0 - r, float(raw_cy)))
         if placed_boxes is not None:
             placed_boxes.append((cx - r - 12, cy - r - 12, cx + r + 12, cy + r + 12))
         bg_col = hex_rgb(impact.get("color", "#0b2e59"))
@@ -526,12 +545,17 @@ def draw_impact_overlay(frame: Image.Image, impact: dict, to_screen, t_sec: floa
         if big:
             b_sz = int(impact.get("size", 92))
             fb = font_bold(b_sz)
+            while b_sz > 34 and d.textlength(big, font=fb) > r * 1.82:
+                b_sz -= 2
+                fb = font_bold(b_sz)
             tw = d.textlength(big, font=fb)
             ty = (cy - 18 if sub else cy + 4) + round(b_sz * 0.35)
             d.text((cx - tw / 2.0, ty), big, font=fb, fill=(255, 234, 45, 255), anchor="ls",
                    stroke_width=6, stroke_fill=(0, 0, 0, 235))
         if sub:
             fs = font_bold(32)
+            while fs.size > 22 and d.textlength(sub, font=fs) > r * 1.76:
+                fs = font_bold(fs.size - 2)
             tws = d.textlength(sub, font=fs)
             d.text((cx - tws / 2.0, cy + 56), sub, font=fs, fill=(255, 255, 255, 255), anchor="ls",
                    stroke_width=4, stroke_fill=(0, 0, 0, 220))
@@ -571,16 +595,24 @@ def draw_cross_section_card(frame: Image.Image, spec: dict, progress: float = 1.
     x0, y0, x1, y1 = (168, 448, 912, 1156) if hero else (174, 456, 906, 824)
     d.rounded_rectangle((x0 + 4, y0 + 6, x1 + 4, y1 + 6), radius=24, fill=(0, 0, 0, 185))
     d.rounded_rectangle((x0, y0, x1, y1), radius=24, fill=(7, 17, 34, 244 if hero else 236), outline=(56, 189, 248, 240), width=4 if hero else 3)
-    title = str(spec.get("title") or "地形・水深断面図").strip()
+    title = _clean_cjk_label(spec.get("title") or "地形・水深断面図") or "地形・水深断面図"
     ft = font_bold(34 if hero else 28)
+    while ft.size > 22 and d.textlength(title, font=ft) > (x1 - x0 - 44):
+        ft = font_bold(ft.size - 2)
     d.text((x0 + 26, y0 + (46 if hero else 38)), title, font=ft, fill=(255, 232, 46, 255), anchor="ls", stroke_width=4, stroke_fill=(0, 0, 0, 230))
 
-    gx0, gy0, gx1, gy1 = x0 + 36, y0 + (96 if hero else 72), x1 - 36, y1 - (42 if hero else 34)
+    gx0, gy0, gx1, gy1 = x0 + 36, y0 + (112 if hero else 78), x1 - 36, y1 - (42 if hero else 34)
     xs = [p[0] for p in pts_raw]
     ys = [p[1] for p in pts_raw]
     marker = spec.get("marker") if isinstance(spec.get("marker"), dict) else None
     if marker and isinstance(marker.get("depth"), (int, float)):
         ys.append(float(marker["depth"]))
+    ref_pier = spec.get("ref_pier") if isinstance(spec.get("ref_pier"), dict) else None
+    if ref_pier and isinstance(ref_pier.get("depth"), (int, float)):
+        ys.append(float(ref_pier["depth"]))
+    tunnel = spec.get("tunnel") if isinstance(spec.get("tunnel"), dict) else None
+    if tunnel and isinstance(tunnel.get("depth"), (int, float)):
+        ys.append(float(tunnel["depth"]) - (38.0 if hero else 22.0))
     min_x, max_x = min(xs), max(max(xs), min(xs) + 1e-3)
     min_y, max_y = min(min(ys), -10.0), max(max(ys), 35.0 if hero else 10.0)
     span_y = max(1.0, max_y - min_y)
@@ -603,12 +635,18 @@ def draw_cross_section_card(frame: Image.Image, spec: dict, progress: float = 1.
 
     banks = spec.get("banks")
     if isinstance(banks, (list, tuple)) and len(banks) >= 2:
-        fb_bank = font_bold(26 if hero else 21)
-        d.text((gx0 + 6, max(y0 + 78, zero_y - 12)), str(banks[0]), font=fb_bank, fill=(255, 255, 255, 250),
-               anchor="ls", stroke_width=3, stroke_fill=(0, 0, 0, 230))
-        rw_b = d.textlength(str(banks[1]), font=fb_bank)
-        d.text((gx1 - 6 - rw_b, max(y0 + 78, zero_y - 12)), str(banks[1]), font=fb_bank, fill=(255, 255, 255, 250),
-               anchor="ls", stroke_width=3, stroke_fill=(0, 0, 0, 230))
+        fb_bank = font_bold(28 if hero else 21)
+        b0_txt = _clean_cjk_label(banks[0])
+        b1_txt = _clean_cjk_label(banks[1])
+        b0_y = max(y0 + 86, min(zero_y, s_pts[0][1]) - 10)
+        b1_y = max(y0 + 86, min(zero_y, s_pts[-1][1]) - 10)
+        if b0_txt:
+            d.text((gx0 + 4, b0_y), b0_txt, font=fb_bank, fill=(255, 255, 255, 252),
+                   anchor="ls", stroke_width=4, stroke_fill=(0, 0, 0, 235))
+        if b1_txt:
+            rw_b = d.textlength(b1_txt, font=fb_bank)
+            d.text((gx1 - 4 - rw_b, b1_y), b1_txt, font=fb_bank, fill=(255, 255, 255, 252),
+                   anchor="ls", stroke_width=4, stroke_fill=(0, 0, 0, 235))
 
     prog = clamp(progress, 0.35, 1.0)
     drawn = [s_pts[0]]
@@ -624,6 +662,21 @@ def draw_cross_section_card(frame: Image.Image, spec: dict, progress: float = 1.
             break
     if len(drawn) >= 2:
         d.line(drawn, fill=(255, 214, 46, 255), width=6 if hero else 5)
+
+    pier_box = None
+    if ref_pier and isinstance(ref_pier.get("depth"), (int, float)):
+        p_dep = float(ref_pier["depth"])
+        px_p = gx0 + (gx1 - gx0) * float(ref_pier.get("x_frac", 0.22))
+        _, py_p = map_pt(min_x, p_dep)
+        d.rectangle((px_p - 12, zero_y - 18, px_p + 12, py_p), fill=(235, 242, 250, 242), outline=(15, 23, 42, 240), width=2)
+        fp_l = font_bold(26 if hero else 20)
+        p_lbl = _clean_cjk_label(ref_pier.get("label") or f"橋脚 {int(p_dep)}m")
+        pw_l = d.textlength(p_lbl, font=fp_l)
+        px_lbl = clamp(px_p - 12, gx0 + 8, gx1 - pw_l - 10)
+        py_lbl = min(gy1 - 16, py_p + 32)
+        d.text((px_lbl, py_lbl), p_lbl,
+               font=fp_l, fill=(224, 242, 254, 255), anchor="ls", stroke_width=4, stroke_fill=(0, 0, 0, 240))
+        pier_box = (px_lbl - 6, py_lbl - 30, px_lbl + pw_l + 10, py_lbl + 8)
 
     tower = str(spec.get("landmark_tower") or "").strip().lower()
     if tower in ("tokyo_tower", "skytree"):
@@ -648,54 +701,58 @@ def draw_cross_section_card(frame: Image.Image, spec: dict, progress: float = 1.
             yb = by_base - th_px * band_f
             hw_b = bw_t * (1.0 - band_f * 0.78)
             d.line((bx_t - hw_b, yb, bx_t + hw_b, yb), fill=(255, 255, 255, 250), width=4)
-        ft_lbl = font_bold(28 if hero else 21)
+        ft_lbl = font_bold(29 if hero else 21)
         t_name = "東京タワー 333m" if tower == "tokyo_tower" else "スカイツリー 634m"
         tw_n = d.textlength(t_name, font=ft_lbl)
-        d.text((clamp(bx_t - tw_n / 2.0, gx0 + 8, gx1 - tw_n - 8), max(zero_y + 28, by_top - 10)),
+        tx_n = clamp(bx_t - tw_n / 2.0, gx0 + 10, gx1 - tw_n - 10)
+        ty_n = max(zero_y + 32, by_top - 8)
+        if pier_box and tx_n < pier_box[2] and tx_n + tw_n > pier_box[0] and abs(ty_n - pier_box[3]) < 32:
+            tx_n = clamp(pier_box[2] + 14, gx0 + 10, gx1 - tw_n - 10)
+        d.text((tx_n, ty_n),
                t_name, font=ft_lbl, fill=(255, 255, 255, 255), anchor="ls", stroke_width=4, stroke_fill=(0, 0, 0, 240))
         head_water = round(-deepest_y - t_h)
         if hero and head_water >= 30 and by_top > zero_y + 38:
-            d.line((bx_t, zero_y + 4, bx_t, by_top - 34), fill=(255, 232, 56, 235), width=3)
+            d.line((bx_t, zero_y + 4, bx_t, by_top - 36), fill=(255, 232, 56, 235), width=3)
             hw_txt = f"頭上にまだ海{head_water}m！"
-            f_hw = font_bold(26)
+            f_hw = font_bold(27)
             tw_hw = d.textlength(hw_txt, font=f_hw)
-            d.text((clamp(bx_t - tw_hw / 2.0, gx0 + 10, gx1 - tw_hw - 10), (zero_y + by_top) / 2.0 + 6),
+            hx_n = clamp(bx_t - tw_hw / 2.0, gx0 + 10, gx1 - tw_hw - 10)
+            hy_n = min(ty_n - 34, max(zero_y + 30, (zero_y + by_top) / 2.0 + 4))
+            if pier_box and hx_n < pier_box[2] and hx_n + tw_hw > pier_box[0] and hy_n - 28 < pier_box[3] and hy_n + 6 > pier_box[1]:
+                hx_n = clamp(pier_box[2] + 14, gx0 + 10, gx1 - tw_hw - 10)
+            d.text((hx_n, hy_n),
                    hw_txt, font=f_hw, fill=(255, 235, 59, 255), anchor="ls", stroke_width=4, stroke_fill=(0, 0, 0, 240))
 
-    ref_pier = spec.get("ref_pier") if isinstance(spec.get("ref_pier"), dict) else None
-    if ref_pier and isinstance(ref_pier.get("depth"), (int, float)):
-        p_dep = float(ref_pier["depth"])
-        px_p = gx0 + (gx1 - gx0) * float(ref_pier.get("x_frac", 0.22))
-        _, py_p = map_pt(min_x, p_dep)
-        d.rectangle((px_p - 12, zero_y - 18, px_p + 12, py_p), fill=(235, 242, 250, 242), outline=(15, 23, 42, 240), width=2)
-        fp_l = font_bold(25 if hero else 20)
-        d.text((px_p + 18, py_p + 8), str(ref_pier.get("label") or f"橋脚 {int(p_dep)}m"),
-               font=fp_l, fill=(224, 242, 254, 255), anchor="ls", stroke_width=3, stroke_fill=(0, 0, 0, 235))
-
+    fault_y = None
     fault = spec.get("fault") if isinstance(spec.get("fault"), dict) else None
     if fault:
         fx_f = gx0 + (gx1 - gx0) * float(fault.get("x_frac", 0.56))
-        zig = [(fx_f + ((-1) ** k) * 10, zero_y + 24 + k * ((gy1 - zero_y - 30) / 7.0)) for k in range(8)]
+        fault_bot = gy1 - (76 if tunnel else 18)
+        zig = [(fx_f + ((-1) ** k) * 10, zero_y + 20 + k * (max(42.0, fault_bot - zero_y - 24) / 7.0)) for k in range(8)]
         d.line(zig, fill=(255, 38, 38, 250), width=6)
-        ff_l = font_bold(28 if hero else 21)
-        fl_txt = str(fault.get("label") or "活断層・中央構造線")
-        d.text((min(gx1 - d.textlength(fl_txt, font=ff_l) - 8, fx_f + 16), gy1 - 54),
-               fl_txt, font=ff_l, fill=(255, 110, 110, 255), anchor="ls", stroke_width=4, stroke_fill=(0, 0, 0, 240))
+        ff_l = font_bold(29 if hero else 21)
+        fl_txt = _clean_cjk_label(fault.get("label") or "活断層・中央構造線") or "活断層・中央構造線"
+        fault_y = (fault_bot - 18) if tunnel else (gy1 - 46)
+        d.text((clamp(fx_f + 16, gx0 + 12, gx1 - d.textlength(fl_txt, font=ff_l) - 10), fault_y),
+               fl_txt, font=ff_l, fill=(255, 118, 118, 255), anchor="ls", stroke_width=4, stroke_fill=(0, 0, 0, 240))
 
-    tunnel = spec.get("tunnel") if isinstance(spec.get("tunnel"), dict) else None
     if tunnel and isinstance(tunnel.get("depth"), (int, float)):
         _, ty_t = map_pt(min_x, float(tunnel["depth"]))
+        ty_t = clamp(ty_t, zero_y + 44, gy1 - 14)
         for seg_x in range(int(gx0 + 16), int(gx1 - 24), 28):
-            d.line((seg_x, ty_t, min(gx1 - 12, seg_x + 16), ty_t), fill=(56, 228, 255, 245), width=6)
-        ftu = font_bold(28 if hero else 21)
-        tu_lbl = str(tunnel.get("label") or f"海底下 {abs(int(tunnel['depth']))}m")
-        d.text((gx0 + 14, max(zero_y + 34, ty_t - 12)), tu_lbl, font=ftu, fill=(125, 242, 255, 255),
+            d.line((seg_x, ty_t, min(gx1 - 12, seg_x + 16), ty_t), fill=(56, 228, 255, 248), width=6)
+        ftu = font_bold(29 if hero else 21)
+        tu_lbl = _clean_cjk_label(tunnel.get("label") or f"海底下 {abs(int(tunnel['depth']))}m")
+        tu_y = max(zero_y + 34, ty_t - 12)
+        if fault_y is not None and abs(tu_y - fault_y) < 32:
+            tu_y = min(gy1 - 8, ty_t + 30) if ty_t + 32 <= gy1 else max(zero_y + 34, fault_y - 34)
+        d.text((gx0 + 14, tu_y), tu_lbl, font=ftu, fill=(125, 242, 255, 255),
                anchor="ls", stroke_width=4, stroke_fill=(0, 0, 0, 240))
 
     if marker and isinstance(marker.get("depth"), (int, float)):
-        my = map_pt(min_x, float(marker["depth"]))[1]
+        my = clamp(map_pt(min_x, float(marker["depth"]))[1], zero_y + 24, gy1)
         d.line((gx0, my, gx1, my), fill=(255, 68, 68, 235), width=4 if hero else 3)
-        mlbl = str(marker.get("label") or f"{marker['depth']}m")
+        mlbl = _clean_cjk_label(marker.get("label") or f"{marker['depth']}m")
         fm = font_bold(34 if hero else 23)
         d.text((gx0 + 14, max(gy0 + 26, my - 10)), mlbl, font=fm, fill=(255, 152, 138, 255), anchor="ls",
                stroke_width=4 if hero else 3, stroke_fill=(0, 0, 0, 240))
@@ -871,7 +928,7 @@ def _headline_char_colors(row: str, row_idx: int, keywords: tuple) -> list[tuple
                 cols[k] = c_use
             pos = idx + len(kw)
 
-    for m in re.finditer(r"(\d+[.,]?\d*(?:分|秒|時間|つ|本|ミリ|キロ|km|m|%|％|倍|県|国|人|年)?|「[^」]+」)", row):
+    for m in re.finditer(r"(\d[\d,.]*(?:兆|億|万)?\d*(?:都道府県|道府県|都府県|道県|市町村|平方キロ|メートル|ヘルツ|時間|ミリ|キロ|気圧|km²|km|m|%|％|Hz|倍|県|国|人|年|つ|本|円|度|℃|割|選|位|隻|藩)?|「[^」]+」)", row):
         for k in range(m.start(), m.end()):
             cols[k] = red
     return cols
@@ -929,9 +986,9 @@ def _top_header_layer(kicker: str, masthead: str, keywords: tuple = ()) -> Image
 
 
 def draw_scene_turn_ribbon(frame: Image.Image, tag_text: str, headline_text: str, local_t: float) -> Image.Image:
-    """Dynamic TV-variety chapter/turn pill at `y=302` on Scene 2..N so the upper screen evolves on every scene cut."""
-    tag = (tag_text or "").strip().replace("\n", " ")
-    head = (headline_text or "").strip().replace("\n", " ")
+    """Dynamic TV-variety chapter/turn pill at `y=402` on Scene 2..N so the upper screen evolves on every scene cut."""
+    tag = _clean_cjk_label((tag_text or "").replace("\n", " "))
+    head = _clean_cjk_label((headline_text or "").replace("\n", " "))
     if not tag and not head:
         return frame
     pop = ease_out_cubic(clamp(local_t / 0.24))
@@ -1020,7 +1077,7 @@ def draw_caption_and_credit(frame: Image.Image, text: str, keywords: tuple, cred
                     for k in range(found, found + len(kw)):
                         hl_mask[k] = 1
                     pos = found + len(kw)
-            for m in re.finditer(r"\d+[.,]?\d*(?:分|秒|時間|つ|本|ミリ|センチ|キロ|km|m|%|％|倍|県|国|人|年|Hz)?", ln):
+            for m in re.finditer(r"\d[\d,.]*(?:兆|億|万)?\d*(?:都道府県|道府県|都府県|道県|市町村|平方キロ|メートル|ヘルツ|時間|ミリ|センチ|キロ|気圧|km²|km|m|%|％|Hz|倍|県|国|人|年|分|秒|つ|本|円|度|℃|割|選|位|隻|藩)?", ln):
                 for k in range(m.start(), m.end()):
                     hl_mask[k] = 1
 
@@ -1078,12 +1135,12 @@ def _render_inset_photo_card(base_map: Image.Image, photo, progress: float, pop_
         zoom = 1.0 + 0.07 * clamp(progress)
         scale = max(W / max(1, src.width), H / max(1, src.height)) * zoom
         sw, sh = max(W, round(src.width * scale)), max(H, round(src.height * scale))
-        resized = src.resize((sw, sh), Image.Resampling.BICUBIC)
+        resized = src.resize((sw, sh), Image.Resampling.LANCZOS)
         ox = int(round((sw - W) * clamp(fx)))
         oy = int(round((sh - H) * clamp(fy)))
         cropped = resized.crop((ox, oy, ox + W, oy + H)).convert("RGBA")
         if getattr(photo, "note", ""):
-            cropped = draw_map_badge(cropped, (W / 2, 1265), photo.note, (255, 214, 50), size=36)
+            cropped = draw_map_badge(cropped, (W / 2, 1184), photo.note, (255, 214, 50), size=36)
         return Image.blend(base_map, cropped, clamp(pop_alpha)) if pop_alpha < 0.99 else cropped
 
     # Dim map slightly so the colored prefecture context stays visible around the framed photo card
@@ -1107,7 +1164,7 @@ def _render_inset_photo_card(base_map: Image.Image, photo, progress: float, pop_
     zoom = 1.0 + 0.065 * clamp(progress)
     scale = max(cw / max(1, src.width), ch / max(1, src.height)) * zoom
     sw, sh = max(cw, round(src.width * scale)), max(ch, round(src.height * scale))
-    resized = src.resize((sw, sh), Image.Resampling.BICUBIC)
+    resized = src.resize((sw, sh), Image.Resampling.LANCZOS)
     ox = int(round((sw - cw) * clamp(fx)))
     oy = int(round((sh - ch) * clamp(fy)))
     card_rgb = resized.crop((ox, oy, ox + cw, oy + ch))
@@ -1132,7 +1189,7 @@ def _render_inset_photo_card(base_map: Image.Image, photo, progress: float, pop_
 
     note = getattr(photo, "note", "")
     if note:
-        comp = draw_map_badge(comp, (CHIRI_SAFE_CX, min(1218, y0 + ch + 14)), note, (255, 214, 50), size=32, alpha_mul=a_i)
+        comp = draw_map_badge(comp, (CHIRI_SAFE_CX, min(1184, y0 + ch + 14)), note, (255, 214, 50), size=32, alpha_mul=a_i)
     return comp
 
 

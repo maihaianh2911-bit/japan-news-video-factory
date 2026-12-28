@@ -80,9 +80,35 @@
 | 22 | Trụ 2 | `琵琶湖の面積は滋賀県の「6分の1」…\nもし琵琶湖の水が全部消えたら現れる地形` | `cross_section` đáy hồ Biwa sâu `104m` (thấp hơn cả mực nước biển ở điểm sâu nhất!) |
 | 23 | Trụ 3 | `北海道が「1つの道」のまま分割されなかった理由…\n実は明治時代に「3県」に分かれていた16年間` | Bản đồ `函館県・札幌県・根室県` (`1882–1886`) ít người Nhật biết |
 | 24 | Trụ 2 | `明石海峡大橋はあるのに、なぜ淡路島から\n和歌山へ渡る「紀淡海峡」には橋がないのか？` | `cross_section` đảo Tomogashima & độ sâu eo biển Kitan + vòng khép kín vịnh Osaka |
-| 25 | Trụ 1 | `47都道府県で「一番海岸線が長い」のは\n北海道ではなく実は長崎県という地図の錯覚` | Phép đo fractal bờ biển khúc khuỷu + `971` hòn đảo của Nagasaki (`4,137km`) thắng cả Hokkaido! |
+| 25 | Trụ 1 | `北海道の20分の1の面積なのに\n長崎県の海岸線が「4183キロ」ある謎` | Phép đo fractal bờ biển ria + `971` hòn đảo của Nagasaki (`4,183km` — đứng số 1 nếu tính ngoài Bắc Phương Lãnh Thổ, ngang ngửa Hokkaido `4,447km`!) |
 | 26 | Trụ 3 | `なぜ福岡市のど真ん中・博多駅のわずか2キロ横に\n国際空港が存在できるのか？` | Bản đồ sân bay Fukuoka nằm lọt giữa trung tâm thành phố & giới hạn chiều cao tòa nhà toàn đô thị |
 | 27 | Trụ 3 | `静岡県が東西に「155キロ」も長すぎる理由…\n浜松・静岡・伊豆で文化も言葉も別世界な地図` | 3 xứ cổ (`遠江・駿河・伊豆`) + 3 con sông lớn chia cắt hành lang Tokaido |
 | 28 | Trụ 1 | `地図で見ると「同じ緯度」なのに気候が真逆…\n新潟の大雪と東京の快晴を分ける2000mの壁` | `cross_section` dãy núi Echigo/Mikuni chặn khối mây ẩm biển Nhật Bản |
 | 29 | Trụ 2 | `瀬戸大橋としまなみ海道と明石海峡…\n本州と四国になぜ「3本も」巨大な橋を架けたのか？` | Bản đồ 3 tuyến Honshu–Shikoku và cuộc chiến ngân sách lịch sử của 4 tỉnh Shikoku |
 | 30 | Trụ 3 | `沖縄本島から東京より台湾の方が「半分以下」の距離…\n日本最西端・与那国島から見える水平線の秘密` | Bản đồ khoảng cách thực tế: Yonaguni → Đài Loan chỉ `111km` vs Yonaguni → Naha `509km`! |
+
+---
+
+## 5. Kịch Bản Mẫu Vàng Đã Chốt (`v4.1` — Công Thức `@nekosukizugi` `470,5K` × `@naruhodo_chiri` `1,5M` Quét Toàn Bộ `47都道府県`)
+
+> **Nâng cấp `v4.1` (`date >= 2026-12-30` — `7` cảnh / `16` câu / `498` chữ / `643` mora ≈ `70,1s` ở `1.15x`, sửa dứt điểm lỗi `tunnel` `-300m` tràn khỏi thẻ `cross_section`, xóa ô vuông tofu `☒`, tách va chạm nhãn `ref_pier` / `東京タワー 333m`, tự co chữ trong `danger_circle`, khóa từ điển phát âm địa danh NHK & nhịp phanh `<= 25` chữ trước khi đổi lớp bản đồ)**:
+> - Thay vì chỉ liệt kê rời rạc vài tỉnh khác tên thủ phủ dễ gây cãi vã `18 hay 19 tỉnh`, bản `V2` chốt chính xác **`19道県` (tính cả `北海道・札幌市`, trừ `東京都`)**, rồi tung cú lật bản đồ cực mạnh khiến cả nước Nhật phải dừng lại soi: **tại sao `九州7県` trùng tên `100%` tuyệt đối, trong khi `東北・中部・四国` lại lệch hàng loạt** — bóc tách trọn vẹn 3 tầng lịch sử (`郡名ルール` thời `廃藩置県` · dấu vết các phiên đối lập thời `戊辰戦争` · cuộc dời tỉnh lỵ `25km` của `栃木→宇都宮` và bến cảng mở cửa `神奈川・兵庫`).
+
+- **`masthead` (2 dòng `<= 17` chữ/dòng)**: `県名と県庁所在地が違う「19道県」\nなぜ九州だけゼロなのか？`
+- **16 câu chuẩn (`100% です・ます` + `>= 2` câu phanh nhịp `<= 25` chữ, `503` chữ / `643` mora ≈ `69,8s`)**:
+  1. `47都道府県で県名と県庁所在地が違うのは、北海道を含め19道県あります。`
+  2. `ところが日本地図を色分けすると、九州の7県だけは1つ残らず全員一致しています。`
+  3. `なぜ地域でここまで偏ったのでしょうか。`
+  4. `カギは明治4年の廃藩置県にあります。`
+  5. `複数の藩を合併した県で1つの城下町を県名にすると、他の旧藩が猛反発しました。`
+  6. `そこで明治政府は町の名ではなく、県庁がある「郡の名前」を県名に採用したのです。`
+  7. `名古屋城は愛知郡にあったため愛知県、金沢の周辺は石川郡から石川県になりました。`
+  8. `さらに地図で見逃せないのが、戊辰戦争との関係です。`
+  9. `新政府と戦った仙台藩は宮城郡から宮城県へ、盛岡藩も岩手郡から岩手県に変わりました。`
+  10. `一方、薩摩の鹿児島や肥前の佐賀など九州7県は城下町名が県名になりました。`
+  11. `もちろん戦争と無関係な「引っ越し組」もあります。`
+  12. `栃木県は最初の11年間、栃木町に県庁があり、後に北の宇都宮へ移りました。`
+  13. `神奈川の横浜や兵庫の神戸は、開港場に近い宿場や港の名が残った例です。`
+  14. `たった1枚の日本地図に、明治の合併と引っ越しの歴史がそのまま残っています。`
+  15. `一致する28都府県と、名前の違う19道県。`
+  16. `あなたの地元は一致する側と違う側のどちらに入っていますか？`

@@ -757,8 +757,32 @@ CHIRI_POETIC_ENDINGS = (
 )
 CHIRI_NARROW_ENCLAVE_BANNED = ("北山村の飛び地", "田んぼの三県境", "たった3歩で3つの県")
 CHIRI_HOOK_SHOCK_RE = re.compile(r"\d|なぜ|実は|存在しない|消え|唯一|ひとりぼっち|接して|不思議|謎")
-CHIRI_METRIC_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:万|億)?\s*(?:キロ|km|メートル|m|ミリ|センチ|県|都道府県|国|人|時間|分|秒|倍|%|％|合目|年|本|島)")
+CHIRI_METRIC_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:万|億|兆)?\s*(?:キロ|km|メートル|m|ミリ|センチ|県|都道府県|道府県|道県|国|人|時間|分|秒|倍|%|％|合目|年|本|島|気圧|隻)")
 CHIRI_HOMETOWN_CTA = ("あなたの県", "あなたの地元", "住んでいる", "お住まい", "どちら", "何県", "コメント", "教えて", "？", "?")
+CHIRI_V4_1_FROM = "2026-12-30"
+CHIRI_NHK_READINGS = {
+    "海釜": ("かいふ",),
+    "伊方町": ("いかたちょう",),
+    "佐賀関": ("さがのせき",),
+    "佐田岬": ("さだみさき",),
+    "糸魚川": ("いといがわ",),
+    "豊予海峡": ("ほうよかいきょう",),
+    "関門海峡": ("かんもんかいきょう",),
+    "紀淡海峡": ("きたんかいきょう",),
+    "津軽海峡": ("つがるかいきょう",),
+    "浦賀水道": ("うらがすいどう",),
+    "観音崎": ("かんのんざき",),
+    "富津岬": ("ふっつみさき",),
+    "中央構造線": ("ちゅうおうこうぞうせん",),
+    "廃藩置県": ("はいはんちけん",),
+    "戊辰戦争": ("ぼしんせんそう",),
+    "県庁所在地": ("けんちょうしょざいち",),
+}
+CHIRI_OFF_CHANNEL_OVERLAP = (
+    "ブラックホール", "太陽系外", "何億光年", "銀河系", "超新星爆発",
+    "飛行機の窓の小さな穴", "電車の座席シート",
+)
+CHIRI_EMOJI_TOFU_RE = re.compile(r"[\u2600-\u27bf\U0001f300-\U0001faff]")
 SHOWA_SEALS = {"昭和レトロ", "昭和の常識", "昭和の学校", "バブル時代"}
 SHOWA_WWII_OVERLAP = (
     "戦艦大和", "特攻隊", "神風特攻", "原爆投下", "ミッドウェー海戦", "太平洋戦争",
@@ -2437,6 +2461,16 @@ def chiri_problems(data, extra_caption=""):
 
     v3_chiri = isinstance(data.get("date"), str) and data["date"] >= CHIRI_V3_FROM and not data.get("trial")
     v4_chiri = isinstance(data.get("date"), str) and data["date"] >= "2026-12-29" and not data.get("trial")
+    v4_1_chiri = isinstance(data.get("date"), str) and data["date"] >= CHIRI_V4_1_FROM and not data.get("trial")
+    if v4_1_chiri:
+        mh_rows_ch = [r.strip() for r in masthead.splitlines() if r.strip()]
+        if len(mh_rows_ch) != 2 or max(len(r) for r in mh_rows_ch) > 17:
+            problems.append(
+                f'"chiri" v4.1 requires an explicit 2-row "masthead" (each row <= 17 chars) so both 60px rows fit inside x < 908 (got {masthead!r})'
+            )
+        fx_ch = data.get("fx") if isinstance(data.get("fx"), dict) else {}
+        if fx_ch.get("depth") is True:
+            problems.append('"chiri" v4.1 forbids "fx.depth": true (3D depth parallax warps flat map borders and cross_section diagrams)')
     if v3_chiri:
         if len(l0_text) > 46:
             problems.append(f'scene 1, line 1: "chiri" v3.0 hook must be <= 46 chars (got {len(l0_text)})')
@@ -2504,6 +2538,35 @@ def chiri_problems(data, extra_caption=""):
             problems.append('"chiri" v3.0 requires >= 3 concrete geographic/infrastructure numbers (e.g. 14キロ, 水深460メートル, 47都道府県, 40キロ)')
         if extra_caption and not any(hc in extra_caption for hc in CHIRI_HOMETOWN_CTA):
             problems.append('caption: "chiri" v3.0 caption.txt must ask a hometown/prefecture comment question (e.g. あなたの県では…？ / どちら派ですか？)')
+        if v4_1_chiri:
+            if tot_chc > 530 or tot_chm > 670:
+                problems.append(
+                    f'"chiri" v4.1 geographic-number mora ceiling allows <= 530 chars and <= 670 moras at 1.15x (got {tot_chc} chars, {tot_chm} moras)'
+                )
+            short_ch_brakes = sum(1 for t in ch_spoken if len(t) <= 25)
+            if short_ch_brakes < 2:
+                problems.append(
+                    f'"chiri" v4.1 map-switch rhythm lock requires >= 2 short <= 25-char pivot/brake lines so viewers can read the map/cross_section (got {short_ch_brakes})'
+                )
+            for ov_ch in CHIRI_OFF_CHANNEL_OVERLAP:
+                if ov_ch in ch_blob:
+                    problems.append(f'"chiri" v4.1 bans off-channel astrophysics/vehicle topic {ov_ch!r} (belongs to Channel 2 "kagaku" or Channel 11 "tabi")')
+            for s_i, sc in enumerate(scenes, 1):
+                ms_chk = sc.get("map")
+                if isinstance(ms_chk, dict):
+                    map_json_str = json.dumps(ms_chk, ensure_ascii=False)
+                    if CHIRI_EMOJI_TOFU_RE.search(map_json_str):
+                        problems.append(f'scene {s_i}: "chiri" v4.1 forbids raw emoji symbols in map/cross_section labels (renders as tofu box in CJK fonts)')
+                for l_i, ln in enumerate(sc.get("lines") or [], 1):
+                    t_v = (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
+                    s_v = "" if isinstance(ln, str) else str(ln.get("say") or "")
+                    for term_ch, valid_rds in CHIRI_NHK_READINGS.items():
+                        if term_ch in t_v and s_v and not any(rd in s_v for rd in valid_rds):
+                            problems.append(
+                                f'scene {s_i}, line {l_i}: "chiri" v4.1 NHK geographic reading for {term_ch!r} must use {valid_rds[0]!r} in "say"'
+                            )
+            if ch_spoken and any(ex_c in ch_spoken[-1] for ex_c in ("あなたの県の海", "あなたの県の海峡")):
+                problems.append('final line: "chiri" v4.1 hometown prompt must include Japan\'s 8 landlocked prefectures (海なし県), avoiding coastal-only phrasing')
 
     chiri_spec = data.get("chiri")
     if data.get("stage") in ("find", "render") or isinstance(chiri_spec, dict):
