@@ -824,6 +824,16 @@ def _kagaku_v4_punch_chunks(line: str) -> list[str]:
     return [_kagaku_v4_wrap_beat(b) for b in (merged or [s])]
 
 
+_JINTAI_NUM_TAIL_RE = re.compile(
+    r"[0-9０-９一二三四五六七八九十百千万%％分秒時間歳倍割度℃人回個本枚つkgキロミリセンチm]$"
+)
+_JINTAI_POST_NUM_MODS = (
+    "以上", "以下", "未満", "超え", "超", "ほど", "近く", "多く", "少なく",
+    "長く", "短く", "高く", "低く", "速く", "遅く", "前後", "連続", "ぶり",
+    "ずつ", "だけ", "しか", "も",
+)
+
+
 def _jintai_v4_split_single_card(clause: str) -> list[str]:
     """Split a clause into crisp 1-line @buzzskeleton cards (7-13 visible chars) without tearing quotes, numbers, or okurigana."""
     c = clause.strip()
@@ -833,7 +843,7 @@ def _jintai_v4_split_single_card(clause: str) -> list[str]:
     if vis_len <= 13:
         return [c]
     face = shoku_font(74)
-    toks = _kagaku_tokens(c, 748, face)
+    toks = _kagaku_tokens(c, 674, face)
     if len(toks) <= 1:
         return [c]
     from .jp_wrap import has_unclosed_quote
@@ -845,7 +855,8 @@ def _jintai_v4_split_single_card(clause: str) -> list[str]:
         r_str = "".join(toks[i:]).strip()
         l_vis = len(re.sub(r"[、，。]", "", l_str))
         r_vis = len(re.sub(r"[、，。]", "", r_str))
-        if l_vis < 4 or r_vis < 4:
+        allow_3char_topic = (l_vis == 3 and l_str.endswith(("は", "で", "に", "も", "と")) and 7 <= r_vis <= 12)
+        if (l_vis < 4 and not allow_3char_topic) or r_vis < 4:
             continue
         if has_unclosed_quote(l_str, r_str):
             continue
@@ -858,10 +869,18 @@ def _jintai_v4_split_single_card(clause: str) -> list[str]:
         # Keep numeric ranges intact (e.g. 「10分から20分」 never splits into 「10分から」 / 「20分」)
         if l_str.endswith("から") and re.match(r"^[0-9０-９一二三四五六七八九十百千万]", r_str):
             continue
+        # Keep numbers/units bound to post-numeric quantifiers/comparatives (「20分多く」「90分以上」「8分未満」)
+        if _JINTAI_NUM_TAIL_RE.search(l_str) and r_str.startswith(_JINTAI_POST_NUM_MODS):
+            continue
         score = abs(len(l_str) - target)
+        # Penalize stranding adnominal 「の」 at the end of a card (「睡眠の / 質」)
+        if l_str.endswith("の") and not l_str.endswith(("もの", "ことなの", "なの")):
+            score += 9.0
         # Penalize stranding bound/formal head nouns (「〜ない / 人は」「〜する / こと」) onto the next card
         if r_str.startswith(("人は", "人が", "人も", "人の", "こと", "もの", "ため", "わけ", "はず")):
             score += 7.5
+        if l_vis <= 4 or r_vis <= 4:
+            score += 5.5
         if l_vis > 13:
             score += (l_vis - 13) * 3.5
         if any(l_str.endswith(suf) for suf in _KAGAKU_BUNSETSU_ENDINGS):
@@ -911,6 +930,12 @@ def _jintai_v4_single_line_chunks(line: str) -> list[str]:
             nxt_vis = len(re.sub(r"[、，。！？!?]", "", beats[i + 1]))
             if b_vis + nxt_vis <= 13:
                 beats[i + 1] = b + beats[i + 1]
+                i += 1
+                continue
+        if b_vis <= 4 and merged and not merged[-1].endswith(("、", "，", "。")):
+            prev_vis = len(re.sub(r"[、，。！？!?]", "", merged[-1]))
+            if prev_vis + b_vis <= 14:
+                merged[-1] = merged[-1] + b
                 i += 1
                 continue
         merged.append(b)
@@ -5924,22 +5949,23 @@ def draw_jintai_v4_hook_banner(frame: Image.Image, release, beat=None, y_top: in
     cx = W // 2
 
     # Row 1: Sharp Vivid Red block (#f2352b) + Heavy Black Gothic text (#0b0d13), matching @buzzskeleton Column 1
+    # Note: zero extra stroke on MPLUS1p-Black so dense Kanji (e.g. 寝/鬱/驚) stay razor-sharp instead of crushing into ink blobs.
     sz1 = 74
     f1 = tabi_font(sz1)
-    while sz1 > 44 and f1.getlength(row1) > 860:
+    while sz1 > 44 and f1.getlength(row1) > 820:
         sz1 -= 2
         f1 = tabi_font(sz1)
-    w1 = round(f1.getlength(row1)) + 56
+    w1 = round(f1.getlength(row1)) + 52
     h1 = sz1 + 32
     x1_0 = cx - w1 // 2
 
-    # Row 2: Wide Solid Dark bar + Giant Vivid Yellow #ffe02e Gothic text (~86-90% of 1080px frame width)
+    # Row 2: Wide Solid Dark bar + Giant Vivid Yellow #ffe02e Gothic text (~83% of 1080px frame width, clean 92px side margins)
     sz2 = 72
     f2 = tabi_font(sz2)
-    while sz2 > 44 and f2.getlength(row2) > 904:
+    while sz2 > 44 and f2.getlength(row2) > 844:
         sz2 -= 2
         f2 = tabi_font(sz2)
-    w2 = round(f2.getlength(row2)) + 56
+    w2 = round(f2.getlength(row2)) + 52
     h2 = sz2 + 32
     y2 = y_top + h1 + 10
     x2_0 = cx - w2 // 2
@@ -5952,7 +5978,7 @@ def draw_jintai_v4_hook_banner(frame: Image.Image, release, beat=None, y_top: in
     draw = ImageDraw.Draw(overlay)
 
     draw.rounded_rectangle((x1_0, y_top, x1_0 + w1, y_top + h1), radius=5, fill=(242, 53, 43, 252))
-    draw.text((cx, y_top + h1 // 2), row1, font=f1, fill="#0b0d13", anchor="mm", stroke_width=1, stroke_fill="#0b0d13")
+    draw.text((cx, y_top + h1 // 2), row1, font=f1, fill="#0b0d13", anchor="mm")
 
     draw.rounded_rectangle((x2_0, y2, x2_0 + w2, y2 + h2), radius=5, fill=(6, 12, 24, 238))
     draw.text((cx, y2 + h2 // 2), row2, font=f2, fill="#ffe02e", anchor="mm", stroke_width=5, stroke_fill="#000000")
@@ -5967,17 +5993,18 @@ def draw_jintai_v4_hook_banner(frame: Image.Image, release, beat=None, y_top: in
 @lru_cache(maxsize=256)
 def _jintai_v4_sub_layer(caption: str, keywords_key: tuple) -> tuple[Image.Image, int]:
     """Pre-render @buzzskeleton 1-line giant sticker subtitle (MPLUSRounded1c-ExtraBold 74-84px, chunky 16-18px black sticker
-    outline, punctuation stripped, cx = 540 Safe-Zone x < 918, bio-yellow numbers/ratios & coral-red alert terms)."""
+    outline, punctuation stripped, cx = 540 Safe-Zone x < 918 including stroke+shadow, bio-yellow numbers/ratios & coral-red alert terms)."""
     cleaned = re.sub(r"[、，。]", "", caption).strip() or caption.strip()
     if "\n" not in cleaned and len(cleaned) > 14:
-        cleaned = _kagaku_v4_wrap_beat(cleaned, max_px=752)
+        cleaned = _kagaku_v4_wrap_beat(cleaned, max_px=674)
     rows = [r.strip() for r in cleaned.splitlines() if r.strip()] or [""]
     longest = max((len(r) for r in rows), default=1)
     if len(rows) == 1:
         size = 84 if longest <= 8 else (78 if longest <= 10 else (74 if longest <= 12 else 68))
     else:
         size = 68 if longest <= 10 else 62
-    max_row_w = 752  # centered at cx=540 -> x = 164..916 (< 920 TikTok right-icon column!)
+    # Reserve ~33px per side for chunky 14-18px sticker stroke + 10px drop-shadow blur so outer bbox stays strictly < 918 (< 920 Share icon!)
+    max_row_w = 674
     face = shoku_font(size)
     while size > 46 and any(face.getlength(r) > max_row_w for r in rows):
         size -= 2

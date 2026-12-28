@@ -2583,6 +2583,121 @@ def main():
         "Channel 2 v4.1 (date >= 2026-12-30) locks @holermen 1.11x pace, 100% 常体 narrator, <=9-char masthead, 1-line hook, anti-まとめ落ち climax & no-stranded-の chunking",
     ))
 
+    # 131. Channel 3 ('jintai' v4.2, date >= 2026-12-30): Safe-Zone < 920px sticker subtitles, intact post-numeric modifiers,
+    # 1.15x bio-pulse pace + BGM lock, 1-line hook + non-spoiling curiosity masthead, 文体統一, anti-ら抜き言葉 & anti-まとめ落ち.
+    render_mod.use_style("jintai")
+    k03_chunks_num = render_mod.caption_chunks("英ラフバラ大学の研究で、女性の脳は男性より20分多く睡眠が必要です。")
+    k03_chunks_90 = render_mod.caption_chunks("休日に平日より90分以上長く眠る人も、完全な危険信号です。")
+    k03_chunks_stub = render_mod.caption_chunks("日本でこの気絶睡眠が多いのは、実は男性ではなく女性です。")
+    k03_sub_img, _ = render_mod._jintai_v4_sub_layer("20分多く睡眠が必要です。", ("20分",))
+    k03_sub_bb = k03_sub_img.getbbox()
+    render_mod.use_style("news")
+    k03_v42_base = {
+        "stage": "script",
+        "issue": 9903,
+        "date": "2026-12-30",
+        "title": "特定の人の隣でだけ急に眠くなるのは退屈ではなく脳が「警戒」を解いた証拠…お腹まで鳴る自律神経の科学",
+        "masthead": "特定の人の隣で眠くなる\n実は脳が「〇〇」を解いた証拠",
+        "source": "カナダ・ブリティッシュコロンビア大学 睡眠研究（155名パートナー臭実験）・自律神経生理学",
+        "style": "jintai",
+        "kicker": "睡眠と男女の科学",
+        "keywords": ["警戒", "2%", "20%", "オキシトシン", "副交感神経", "155人", "9分"],
+        "pace": {"speed": 1.15, "line_pause": 0.22, "scene_pause": 0.38},
+        "voice": 2.4,
+        "fx": {"motion": True, "depth": True, "text": True, "enhance": True},
+        "searches": [
+            "music:file:stories/media/music/chiri-pulse-discovery.mp3",
+            "file:stories/media/2026-12-30-kenh03-sukinahito/shot_01.mp4",
+            "file:stories/media/2026-12-30-kenh03-sukinahito/shot_02.mp4",
+        ],
+        "music": {"pick": "1-1", "volume": 0.34},
+        "scenes": [
+            {"label": "警戒解除", "lines": [{"text": "特定の人の隣で急に眠くなるのは、退屈ではなく脳が「警戒」を解いた証拠だ。", "say": "とくていのひとのとなりできゅうにねむくなるのは、たいくつではなくのうがけいかいをといたしょうこだ。", "quote": True}]},
+            {"label": "脳20%消費", "lines": [
+                {"text": "脳は体重のわずか2%なのに、全身のエネルギーの20%を消費する。", "say": "のうはたいじゅうのわずかにパーセントなのに、ぜんしんのエネルギーのにじゅっパーセントをしょうひする。"},
+                {"text": "他人の前では扁桃体が周囲を監視し、交感神経を張り詰めさせている。", "say": "たにんのまえではへんとうたいがしゅういをかんしし、こうかんしんけいをはりつめさせている。"},
+                {"text": "気を使う相手の前では、脳がブレーキをかけて眠らせない。", "say": "きをつかうあいてのまえでは、のうがブレーキをかけてねむらせない。"},
+            ]},
+            {"label": "オキシトシン", "lines": [
+                {"text": "だが脳が「絶対安全」と認めた相手の隣だけ、この警戒が外れる。", "say": "だがのうがぜったいあんぜんとみとめたあいてのとなりだけ、このけいかいがはずれる。"},
+                {"text": "安心ホルモン「オキシトシン」が出て、一気に副交感神経へ切り替わる。", "say": "あんしんホルモンオキシトシンがでて、いっきにふくこうかんしんけいへきりかわる。"},
+                {"text": "心拍と血圧がスッと下がり、隠れていた疲れが強烈な眠気として出る。", "say": "しんぱくとけつあつがスッとさがり、かくれていたつかれがきょうれつなねむけとしてでる。"},
+            ]},
+            {"label": "お腹が鳴る理由", "lines": [
+                {"text": "さらに同じ相手の隣で、「お腹がギュルッと鳴る」現象も起きやすい。", "say": "さらにおなじあいてのとなりで、おなかがギュルッとなるげんしょうもおきやすい。"},
+                {"text": "緊張で止まっていた胃腸の動きまで、副交感神経が再起動させるからだ。", "say": "きんちょうでとまっていたいちょうのうごきまで、ふくこうかんしんけいがさいきどうさせるからだ。"},
+                {"text": "静かな部屋でお腹が鳴るのも、心底安心しているサインなのだ。", "say": "しずかなへやでおなかがなるのも、しんそこあんしんしているサインなのだ。"},
+            ]},
+            {"label": "155人匂い実験", "lines": [
+                {"text": "カナダの大学が155人で行った実験でも、恋人の匂いで睡眠が変わった。", "say": "カナダのだいがくがひゃくごじゅうごにんでおこなったじっけんでも、こいびとのにおいですいみんがかわった。"},
+                {"text": "シャツの匂いだけで寝返りが減り、深い睡眠が1晩で9分以上増えたのだ。", "say": "シャツのにおいだけでねがえりがへり、ふかいすいみんがひとばんできゅうふんいじょうふえたのだ。"},
+                {"text": "特に女性は嗅覚と感情の中枢が近く、安心できる匂いに強く反応する。", "say": "とくにじょせいはきゅうかくとかんじょうのちゅうすうがちかく、あんしんできるにおいにつよくはんのうする。"},
+            ]},
+            {"label": "脳の信頼サイン", "lines": [
+                {"text": "隣でのあくびや寝落ちは、言葉以上に嘘をつけない「脳の信頼サイン」だ。", "say": "となりでのあくびやねおちは、ことばいじょうにうそをつけないのうのしんらいサインだ。"},
+                {"text": "隣にいるだけで、不思議とまぶたが重くなる相手は思い当たるだろうか？", "say": "となりにいるだけで、ふしぎとまぶたがおもくなるあいてはおもいあたるだろうか？"},
+            ]},
+        ],
+    }
+    checks.append((
+        any("20分多く" in c for c in k03_chunks_num)
+        and any("90分以上" in c for c in k03_chunks_90)
+        and all(len(c.strip("、。")) > 4 for c in k03_chunks_stub)
+        and k03_sub_bb is not None and k03_sub_bb[2] < 920
+        and not custom.jintai_problems(dict(k03_v42_base))
+        and not custom.script_craft_problems(dict(k03_v42_base), name="2026-12-30-kenh03-sukinahito")
+        and any("bio-discovery pulse BGM" in p for p in custom.jintai_problems({
+            **k03_v42_base,
+            "searches": ["music:file:stories/media/music/kagaku-scifi-tension.mp3", *k03_v42_base["searches"][1:]],
+        }))
+        and any("1.12..1.18" in p for p in custom.jintai_problems({
+            **k03_v42_base,
+            "pace": {"speed": 1.25, "line_pause": 0.04, "scene_pause": 0.10},
+        }))
+        and any("spoils the 0.0s hook reveal" in p for p in custom.jintai_problems({
+            **k03_v42_base,
+            "masthead": "特定の人の隣で眠くなる\n実は脳が「警戒」を解いた証拠",
+        }))
+        and any("single crisp 0.0s hook line" in p for p in custom.jintai_problems({
+            **k03_v42_base,
+            "scenes": [{
+                **k03_v42_base["scenes"][0],
+                "lines": [*k03_v42_base["scenes"][0]["lines"], {"text": "余計な2行目である。", "say": "よけいなにぎょうめである。"}],
+            }, *k03_v42_base["scenes"][1:]],
+        }))
+        and any("文体統一" in p for p in custom.jintai_problems({
+            **k03_v42_base,
+            "scenes": [*k03_v42_base["scenes"][:5], {
+                **k03_v42_base["scenes"][5],
+                "lines": [
+                    {"text": "隣でのあくびや寝落ちは、嘘をつけない信頼サインです。", "say": "となりでのあくびやねおちは、うそをつけないしんらいサインです。"},
+                    k03_v42_base["scenes"][5]["lines"][1],
+                ],
+            }],
+        }))
+        and any("ら抜き言葉" in p for p in custom.jintai_problems({
+            **k03_v42_base,
+            "scenes": [*k03_v42_base["scenes"][:5], {
+                **k03_v42_base["scenes"][5],
+                "lines": [
+                    k03_v42_base["scenes"][5]["lines"][0],
+                    {"text": "あなたの隣ですぐ寝れる人は思い当たるだろうか？", "say": "あなたのとなりですぐねれるひとはおもいあたるだろうか？"},
+                ],
+            }],
+        }))
+        and any("まとめ落ち" in p for p in custom.jintai_problems({
+            **k03_v42_base,
+            "scenes": [*k03_v42_base["scenes"][:5], {
+                **k03_v42_base["scenes"][5],
+                "lines": [
+                    {"text": "つまり隣での寝落ちは、脳の信頼サインなのだ。", "say": "つまりとなりでのねおちは、のうのしんらいサインなのだ。"},
+                    k03_v42_base["scenes"][5]["lines"][1],
+                ],
+            }],
+        })),
+        "Channel 3 v4.2 (date >= 2026-12-30) locks <920px sticker Safe-Zone, intact numeric-modifier chunks, 1.15x bio-pulse BGM/pace, non-spoiling masthead, 文体統一, anti-ら抜き言葉 & anti-まとめ落ち",
+    ))
+
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")

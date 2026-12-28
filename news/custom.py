@@ -845,6 +845,7 @@ TABI_METRIC_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:万|億)?\s*(?:キロ|km|メ�
 TABI_TWIST_MARKERS = ("実は", "さらに", "しかも", "きっかけは", "かつて", "もし", "ただし", "なんと", "驚")
 TABI_CTA_MARKERS = ("次に", "探して", "見てみて", "チェック", "確認", "あなた", "？", "?", "教えて")
 JINTAI_SEALS = {"人体の衝撃科学", "脳と睡眠の謎", "体の不思議チェック", "体内ミクロ科学", "睡眠と男女の科学"}
+JINTAI_V4_2_FROM = "2026-12-30"
 JINTAI_SLOW_PREAMBLES = ("人間の体には", "私たちの体には", "健康のために大切な", "皆さんは毎日", "普段何気なく")
 JINTAI_SOFT_HOOKS_V3 = ("たことはありませんか", "感じたことはありませんか", "経験はありませんか")
 JINTAI_POETIC_ENDINGS_V3 = (
@@ -852,8 +853,30 @@ JINTAI_POETIC_ENDINGS_V3 = (
     "規則正しい生活を", "バランスの良い食事", "適度な運動を心がけ", "いかがでしたか", "いかがでしょうか",
 )
 JINTAI_MYTH_MARKERS = ("実は", "ではなく", "勘違い", "思われがち", "普通", "通常", "本当は", "逆に", "意外")
+JINTAI_HOOK_CONTRAST_V4_2 = JINTAI_MYTH_MARKERS + (
+    "試して", "見て", "チェック", "人に1人", "%", "％", "倍", "kg", "キロ", "℃", "度", "秒", "分",
+)
 JINTAI_METRIC_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:%|％|割|人に1人|分|秒|時間|倍|kg|キロ|g|℃|度|歳|万|億|m|ミリ|センチ|cm|Hz)")
-JINTAI_SHARE_CHECK_MARKERS = ("あなた", "身近に", "パートナー", "周り", "家族", "チェック", "試して", "確かめて", "何分", "いくつ", "？", "?")
+JINTAI_SHARE_CHECK_MARKERS = (
+    "あなた", "身近に", "パートナー", "周り", "家族", "チェック", "試して", "確かめて", "何分", "いくつ", "？", "?",
+    "隣", "そば", "誰", "思い当た", "右手", "左手", "今夜", "今すぐ",
+)
+JINTAI_V4_2_WEAK_HEDGES = (
+    "ためとされています", "とされています", "とされます", "証拠といえます",
+    "と考えられています", "と考えられます", "といわれています", "といわれます",
+    "示唆されています", "見られています", "可能性があります", "かもしれません",
+)
+JINTAI_V4_2_RANUKI = (
+    "寝れる", "寝れない", "見れる", "見れない", "食べれる", "食べれない",
+    "起きれる", "起きれない", "出れる", "出れない", "来れる", "来れない",
+)
+JINTAI_V4_2_BANNED_MUSIC = (
+    "satie-", "kagaku-scifi-tension", "ura-dark-cello", "edo-shamisen",
+    "fluffing-a-duck", "owner-flute", "bach-prelude",
+)
+JINTAI_V4_2_SUMMARY_OUTRO_BANNED = ("つまり", "要するに", "まとめると", "このように", "こうして見ると", "改めて")
+JINTAI_POLITE_END_RE = re.compile(r"(?:です|ます|ました|でした|ません|でしょうか|ませんか|ください)[。！？!?」』）)\s]*$")
+JINTAI_CURIOSITY_MASTHEAD_MARKERS = ("〇〇", "○○", "◯◯", "？", "?", "なぜ", "正体", "サイン", "警告", "理由", "チェック", "裏側", "秘密")
 JINTAI_BANNED_META_RE = re.compile(
     r"(?<![A-Za-z])(?:goosebumps[\s_-]*in[\s_-]*cat|cat|kitten|dog|puppy|monkey|chimpanzee|klangfigur|chladni"
     r"|otoscop[A-Za-z]*|tympanic[\s_-]*membrane|eardrum|histolog[A-Za-z]*|h&e[\s_-]*stain|cadaver|autopsy)(?![A-Za-z])",
@@ -2626,9 +2649,27 @@ def jintai_problems(data, extra_caption=""):
             problems.append(f'"jintai" v3.0 requires >= 6 brisk scenes, got {len(scenes)}')
         pace_j = data.get("pace") if isinstance(data.get("pace"), dict) else {}
         spd_j = float(pace_j.get("speed", 1.15))
-        if not (1.08 <= spd_j <= 1.28):
-            problems.append(f'"jintai" requires VOICEVOX pace.speed in 1.08..1.28 (recommended 1.14-1.16; got {spd_j})')
         v4_jintai = isinstance(data.get("date"), str) and data["date"] >= "2026-12-29" and not data.get("trial")
+        v42_jintai = isinstance(data.get("date"), str) and data["date"] >= JINTAI_V4_2_FROM and not data.get("trial")
+        if v42_jintai:
+            if not (1.12 <= spd_j <= 1.18):
+                problems.append(f'"jintai" v4.2 (@buzzskeleton 1.15x bio-pulse cadence) requires VOICEVOX pace.speed in 1.12..1.18, got {spd_j}')
+            lp_j = float(pace_j.get("line_pause", 0.22))
+            sp_j = float(pace_j.get("scene_pause", 0.38))
+            if not (0.16 <= lp_j <= 0.32) or not (0.28 <= sp_j <= 0.50):
+                problems.append(
+                    f'"jintai" v4.2 requires composed physiological breathing pauses (line_pause 0.16..0.32, scene_pause 0.28..0.50; '
+                    f'got line_pause={lp_j}, scene_pause={sp_j})'
+                )
+            if len(first_lines) != 1:
+                problems.append(
+                    f'scene 1: "jintai" v4.2 requires a single crisp 0.0s hook line in Scene 1 '
+                    f'(got {len(first_lines)} lines; keep Scene 1 to 1 line <= 40 chars so the 2-tier Hook Banner turns off at ~3.8s)'
+                )
+            elif len(l0_text) > 40:
+                problems.append(f'scene 1, line 1: "jintai" v4.2 hook line is {len(l0_text)} chars (must be <= 40 chars)')
+        elif not (1.08 <= spd_j <= 1.28):
+            problems.append(f'"jintai" requires VOICEVOX pace.speed in 1.08..1.28 (recommended 1.14-1.16; got {spd_j})')
         j_spoken: list[str] = []
         j_says: list[str] = []
         for s_i, sc in enumerate(scenes, 1):
@@ -2648,13 +2689,24 @@ def jintai_problems(data, extra_caption=""):
                     for ai_praise in ("人間の設計は実に巧妙", "人体の神秘", "人体の設計は巧妙"):
                         if ai_praise in t_val:
                             problems.append(f'scene {s_i}, line {l_i}: "jintai" v4.1 bans school-essay AI praise {ai_praise!r}')
-                    for weak_hedge in ("ためとされています", "証拠といえます", "と考えられています", "といわれています", "示唆されています", "見られています"):
+                    active_hedges = JINTAI_V4_2_WEAK_HEDGES if v42_jintai else (
+                        "ためとされています", "証拠といえます", "と考えられています", "といわれています", "示唆されています", "見られています",
+                    )
+                    for weak_hedge in active_hedges:
                         if weak_hedge in t_val:
                             problems.append(f'scene {s_i}, line {l_i}: "jintai" v4.1 bans hesitant medical-article hedging {weak_hedge!r}; state direct spoken assertions')
                     if t_val.lstrip("「『 ").startswith("ちなみに"):
                         problems.append(f'scene {s_i}, line {l_i}: "jintai" v4.1 bans momentum-killing "ちなみに…" filler')
-                    if len(t_val) > 42:
-                        problems.append(f'scene {s_i}, line {l_i}: "jintai" v4.1 requires crisp <= 42 char sentences for 1-line giant sticker subtitles (got {len(t_val)})')
+                    max_j_line = 40 if v42_jintai else 42
+                    if len(t_val) > max_j_line:
+                        problems.append(f'scene {s_i}, line {l_i}: "jintai" v4.1 requires crisp <= {max_j_line} char sentences for 1-line giant sticker subtitles (got {len(t_val)})')
+                if v42_jintai:
+                    for ranuki in JINTAI_V4_2_RANUKI:
+                        if ranuki in t_val:
+                            problems.append(
+                                f'scene {s_i}, line {l_i}: "jintai" v4.2 bans colloquial ら抜き言葉 {ranuki!r}; '
+                                f'use broadcast-standard potential form (e.g. 寝られる / 見られる)'
+                            )
                 if isinstance(ln, dict) and ln.get("say"):
                     for src_word, bad_kana in (*KAGAKU_SAY_TYPO_PAIRS, ("ほとんど", "ほどうしなった")):
                         if src_word in t_val and bad_kana in s_val:
@@ -2671,9 +2723,39 @@ def jintai_problems(data, extra_caption=""):
                 f'"jintai" v3.0 1-minute monetization lock requires >= {min_jc} spoken chars and >= {min_jm} pure-kana "say" moras '
                 f'(got {tot_jc} chars, {tot_jm} moras)'
             )
+        if v42_jintai and (tot_jc > 525 or tot_jm > 650):
+            problems.append(
+                f'"jintai" v4.2 tight retention lock caps scripts at <= 525 spoken chars and <= 650 moras '
+                f'(~64-74s at 1.15x; got {tot_jc} chars, {tot_jm} moras)'
+            )
+        if v42_jintai and j_spoken:
+            polite_cnt = sum(1 for t in j_spoken if JINTAI_POLITE_END_RE.search(t))
+            if 0 < polite_cnt < len(j_spoken):
+                problems.append(
+                    f'"jintai" v4.2 requires 100% narrator 文体統一 (either 100% 常体 clinical assertions or 100% です・ます; '
+                    f'got {polite_cnt}/{len(j_spoken)} です・ます lines mixed with 常体/体言止め)'
+                )
+            last_sc_lines = [
+                (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
+                for ln in (scenes[-1].get("lines") or [])
+            ]
+            for l_idx_end, end_t in enumerate(last_sc_lines, 1):
+                for sum_bad in JINTAI_V4_2_SUMMARY_OUTRO_BANNED:
+                    if end_t.lstrip("「『 ").startswith(sum_bad):
+                        problems.append(
+                            f'scene {len(scenes)}, line {l_idx_end}: "jintai" v4.2 bans まとめ落ち summary starter {sum_bad!r}; '
+                            f'deliver the final physiological insight directly into a self-check or partner-share trigger'
+                        )
+            last_sc_blob = " ".join(last_sc_lines)
+            if not any(sm in last_sc_blob for sm in JINTAI_SHARE_CHECK_MARKERS):
+                problems.append(
+                    f'scene {len(scenes)}: "jintai" v4.2 (@stream1886/@buzzskeleton share law) requires a concrete '
+                    f'self-check or partner-share trigger in the closing scene (あなた / 隣 / 身近に / 右手・左手 / ？)'
+                )
         early_j = " ".join(j_spoken[:5])
-        if not any(mm in early_j for mm in JINTAI_MYTH_MARKERS):
-            problems.append('"jintai" v3.0 (@stream1886 7.7M viral script law) requires a myth-reversal / counter-intuitive contrast in the opening scenes (実は / 〜ではなく / 勘違い / 思われがち)')
+        active_open_markers = JINTAI_HOOK_CONTRAST_V4_2 if v42_jintai else JINTAI_MYTH_MARKERS
+        if not any(mm in early_j for mm in active_open_markers):
+            problems.append('"jintai" v3.0 (@stream1886 7.7M viral script law) requires a myth-reversal, 3-second body test, or quantitative paradox in the opening scenes')
         j_blob = " ".join(j_spoken)
         if len(JINTAI_METRIC_RE.findall(j_blob)) < 2:
             problems.append('"jintai" v3.0 requires >= 2 concrete physiological numbers/ratios (e.g. 女性20% vs 男性5%, 5人に1人, 3分, 27kg, 70%)')
@@ -2691,8 +2773,24 @@ def jintai_problems(data, extra_caption=""):
             else:
                 if len(mh_rows[0]) > 12:
                     problems.append(f'"jintai" v4.1 masthead Row 1 must be <= 12 chars so the red block renders at giant >=70px font (got {len(mh_rows[0])} chars: {mh_rows[0]!r})')
-                if len(mh_rows[1]) > 16:
-                    problems.append(f'"jintai" v4.1 masthead Row 2 must be <= 16 chars so the yellow strip spans ~88% width at giant font (got {len(mh_rows[1])} chars: {mh_rows[1]!r})')
+                max_mh_r2 = 15 if v42_jintai else 16
+                if len(mh_rows[1]) > max_mh_r2:
+                    problems.append(f'"jintai" v4.1 masthead Row 2 must be <= {max_mh_r2} chars so the yellow strip renders cleanly inside frame margins (got {len(mh_rows[1])} chars: {mh_rows[1]!r})')
+                if v42_jintai:
+                    if not any(cm in mh_raw for cm in JINTAI_CURIOSITY_MASTHEAD_MARKERS):
+                        problems.append(
+                            f'"jintai" v4.2 masthead must preserve a curiosity gap (e.g. 「〇〇」 / サイン / 警告 / 正体 / 理由), got {mh_raw!r}'
+                        )
+                    revealed_terms = [
+                        t for t in re.findall(r"(?:ではなく|正体は|実は)[^「]{0,14}「([^」]{2,14})」", l0_text)
+                        if not any(ph in t for ph in ("〇〇", "○○", "◯◯"))
+                    ]
+                    for r_term in revealed_terms:
+                        if r_term in mh_raw:
+                            problems.append(
+                                f'"jintai" v4.2 masthead spoils the 0.0s hook reveal {r_term!r} right on the top banner; '
+                                f'hide it as 「〇〇」 on masthead Row 2 to maximize curiosity retention'
+                            )
 
     # 3. Zero-overlap firewall against Channel 9 (shoku supermarket food) + Medical claim safety + Countdown on listicles
     text_chunks = [("title", data.get("title") or "")]
@@ -2730,12 +2828,22 @@ def jintai_problems(data, extra_caption=""):
         if isinstance(q, str) and q.strip().startswith("url:") and q.strip().lower().endswith(".mp4"):
             problems.append(f'searches[{s_idx}]: video URL must use "video:" prefix instead of "url:" ({q!r})')
     music = data.get("music")
+    v42_bgm = isinstance(data.get("date"), str) and data["date"] >= JINTAI_V4_2_FROM and not data.get("trial")
     if isinstance(music, dict) and isinstance(music.get("pick"), str):
         m = PICK.match(music["pick"])
         if m and int(m[1]) <= len(searches):
             mq = searches[int(m[1]) - 1].lower()
             if "satie-gymnopedie" in mq or "satie-gnossienne" in mq:
                 problems.append('"jintai" bans melancholic funeral Satie piano BGM on human body & brain science videos')
+            elif v42_bgm and any(bm in mq for bm in JINTAI_V4_2_BANNED_MUSIC):
+                problems.append(
+                    f'"jintai" v4.2 bans off-brand cosmic-horror/funeral/comedic BGM {searches[int(m[1]) - 1]!r}; '
+                    f'use bio-discovery pulse BGM (chiri-pulse-discovery.mp3 or kotoba-modern-rhodes.mp3)'
+                )
+        if v42_bgm:
+            m_vol = float(music.get("volume", 0.32))
+            if not (0.24 <= m_vol <= 0.42):
+                problems.append(f'"jintai" v4.2 requires Presence Mix music.volume in 0.24..0.42 (-15 dB target; got {m_vol})')
 
     # 5. Render-stage 0.0s moving .mp4 clip + >=15 rapid cuts + >=40% moving video/diagram share
     if data.get("stage") == "render":
