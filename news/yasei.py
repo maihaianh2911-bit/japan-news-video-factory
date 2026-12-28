@@ -493,7 +493,7 @@ def _build_yasei_timeline(beats, release, photos, intervals, captions):
         seen_per_line: dict[int, int] = {}
         for p_i, ph in enumerate(b_photos):
             ln_idx = resolved_lines[p_i]
-            l_st, l_en = bt[ln_idx] if bt else (s_start, s_end)
+            l_st, l_en = bt[ln_idx][:2] if bt else (s_start, s_end)
             if ln_idx == 0:
                 l_st = s_start
             cnt_ln = max(1, line_counts.get(ln_idx, 1))

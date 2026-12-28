@@ -1,0 +1,149 @@
+{
+  "stage": "find",
+  "issue": 410,
+  "date": "2026-12-29",
+  "title": "世界遺産なのに一般人は立ち入り禁止…小石ひとつ持ち帰れない禁足地「沖ノ島」と約8万点の国宝",
+  "masthead": "聖域と禁足地\n上陸禁止の神の島・沖ノ島",
+  "source": "宗像大社『沖ノ島祭祀遺跡調査報告書』・文化庁世界文化遺産「『神宿る島』宗像・沖ノ島と関連遺産群」史料",
+  "style": "jinja",
+  "kicker": "聖域と禁足地",
+  "keywords": [
+    "沖ノ島",
+    "禁足地",
+    "禊",
+    "一木一草一石",
+    "不言様",
+    "8万点",
+    "海の正倉院"
+  ],
+  "pace": {
+    "speed": 1.13,
+    "line_pause": 0.25,
+    "scene_pause": 0.42
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/owner-flute-1-long.mp3",
+    "file:stories/media/2026-12-29-kenh10-okinoshima-kinsokuchi-8manten/shot_01.mp4",
+    "file:stories/media/2026-12-29-kenh10-okinoshima-kinsokuchi-8manten/shot_02.mp4",
+    "file:stories/media/2026-12-29-kenh10-okinoshima-kinsokuchi-8manten/shot_07.mp4",
+    "file:stories/media/2026-12-29-kenh10-okinoshima-kinsokuchi-8manten/shot_08.mp4",
+    "file:stories/media/2026-12-29-kenh10-okinoshima-kinsokuchi-8manten/shot_09.mp4",
+    "file:stories/media/2026-12-29-kenh10-okinoshima-kinsokuchi-8manten/shot_10.mp4",
+    "file:stories/media/2026-12-29-kenh10-okinoshima-kinsokuchi-8manten/shot_11.mp4",
+    "file:stories/media/2026-12-29-kenh10-okinoshima-kinsokuchi-8manten/shot_12.mp4",
+    "file:stories/media/2026-12-29-kenh10-okinoshima-kinsokuchi-8manten/shot_13.mp4",
+    "video:pixabay:ocean waves rocky coast mist",
+    "video:pexels:misty ancient forest trees",
+    "wiki:沖ノ島 => Okinoshima sacred island in Genkai Sea seen from distance",
+    "wiki:宗像大社 => Munakata Taisha Okitsugu shrine and sacred treasures",
+    "jps:沖ノ島 国宝",
+    "jps:宗像大社 沖津宮",
+    "wiki:三角縁神獣鏡 => ancient Japanese bronze mirror National Treasure",
+    "wiki:勾玉 => ancient Japanese jade magatama curved beads",
+    "wiki:大島_(福岡県) => Okitsugu Yohaisho distant worship hall overlooking sea"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.58
+  },
+  "scenes": [
+    {
+      "label": "上陸禁止の世界遺産",
+      "lines": [
+        {
+          "text": "世界遺産なのに一般人は立ち入り禁止、小石ひとつ持ち帰れない禁足地がある。",
+          "say": "せかいいさんなのにいっぱんじんはたちいりきんし、こいしひとつもちかえれないきんそくちがある。",
+          "quote": true
+        },
+        {
+          "text": "九州から約60キロの玄界灘に浮かぶ、宗像大社・沖津宮の沖ノ島だ。",
+          "say": "きゅうしゅうからやくろくじっきろのげんかいなだにうかぶ、むなかたたいしゃ、おきつぐうのおきのしまだ。"
+        },
+        {
+          "text": "周囲4キロの島そのものが、神の宿る御神体である。",
+          "say": "しゅういよんきろのしまそのものが、かみのやどるごしんたいである。"
+        }
+      ]
+    },
+    {
+      "label": "女人禁制と毎朝の禊",
+      "lines": [
+        {
+          "text": "今も女人禁制が貫かれ、渡れるのは10日交代で一人だけ詰める神職のみ。",
+          "say": "いまもにょにんきんぜいがつらぬかれ、わたれるのはとおかこうたいでひとりだけつめるしんしょくのみ。"
+        },
+        {
+          "text": "その神職すら、そのまま森へは入れない。",
+          "say": "そのしんしょくすら、そのままもりへははいれない。"
+        },
+        {
+          "text": "毎朝すべての衣を脱ぎ、冷たい海へ身を沈めて穢れを祓う「禊」が課される。",
+          "say": "まいあさすべてのころもをぬぎ、つめたいうみへみをしずめてけがれをはらう、みそぎがかされる。"
+        }
+      ]
+    },
+    {
+      "label": "一木一草一石と不言様",
+      "lines": [
+        {
+          "text": "島を縛るのは、1000年続く二つの絶対の掟だ。",
+          "say": "しまをしばるのは、せんねんつづくふたつのぜったいのおきてだ。"
+        },
+        {
+          "text": "枝一本、草一本、石ひとつ外へ持ち出せない「一木一草一石」の誓い。",
+          "say": "えだいっぽん、くさいっぽん、いしひとつそとへもちだせない、いちぼくいっそういっせきのちかい。"
+        },
+        {
+          "text": "そして島で見聞きした一切を口外してはならない「不言様」の戒めである。",
+          "say": "そしてしまでみききしたいっさいをこうがいしてはならない、おいわずさまのいましめである。"
+        }
+      ]
+    },
+    {
+      "label": "1954年調査と岩の上の黄金",
+      "lines": [
+        {
+          "text": "1954年、初の学術調査が入った日、研究者たちは巨岩の前で息を呑んだ。",
+          "say": "せんきゅうひゃくごじゅうよねん、はつのがくじゅつちょうさがはいったひ、けんきゅうしゃたちはきょがんのまえでいきをのんだ。"
+        },
+        {
+          "text": "4世紀に捧げられた純金の指輪や銅鏡が、岩の上にむき出しで眠っていたのだ。",
+          "say": "よんせいきにささげられたじゅんきんのゆびわやどうきょうが、いわのうえにむきだしでねむっていたのだ。"
+        }
+      ]
+    },
+    {
+      "label": "8万点の国宝・海の正倉院",
+      "lines": [
+        {
+          "text": "1000年もの間、嵐で漂着した漁師さえ神の黄金に指一本触れなかった。",
+          "say": "せんねんものあいだ、あらしでひょうちゃくしたりょうしさえかみのおうごんにゆびいっぽんふれなかった。"
+        },
+        {
+          "text": "出土した約8万点の神宝はすべて国宝となり、「海の正倉院」と称される。",
+          "say": "しゅつどしたやくはちまんてんのしんぽうはすべてこくほうとなり、うみのしょうそういんとしょうされる。"
+        }
+      ]
+    },
+    {
+      "label": "一般参拝廃止と神の領域",
+      "lines": [
+        {
+          "text": "2017年の世界遺産登録後、宗像大社は年1回の一般参拝すら廃止した。",
+          "say": "にせんじゅうななねんのせかいいさんとうろくご、むなかたたいしゃはねんいっかいのいっぱんさんぱいすらはいしした。"
+        },
+        {
+          "text": "観光の波を断ち切った孤島で、今もたった一人の神職が神の領域を守り続けている。",
+          "say": "かんこうのなみをたちきったことうで、いまもたったひとりのしんしょくがかみのりょういきをまもりつづけている。"
+        }
+      ]
+    }
+  ]
+}
