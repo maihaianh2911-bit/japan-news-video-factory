@@ -2559,8 +2559,28 @@ def main():
                     k02_v41_base["scenes"][5]["lines"][1],
                 ],
             }],
+        }))
+        and any("まとめ落ち禁止" in p for p in custom.kagaku_problems({
+            **k02_v41_base,
+            "scenes": [*k02_v41_base["scenes"][:5], {
+                **k02_v41_base["scenes"][5],
+                "lines": [
+                    {"text": "つまりこの電波は、今も宇宙の謎なのである。", "say": "つまりこのでんぱは、いまもうちゅうのなぞなのである。"},
+                    k02_v41_base["scenes"][5]["lines"][1],
+                ],
+            }],
+        }))
+        and any("> 34 chars essay question" in p for p in custom.kagaku_problems({
+            **k02_v41_base,
+            "scenes": [*k02_v41_base["scenes"][:5], {
+                **k02_v41_base["scenes"][5],
+                "lines": [
+                    k02_v41_base["scenes"][5]["lines"][0],
+                    {"text": "なぜ生命に欠かせないこの物質だけが、これほど都合よく物理法則を破っているのだろうか？", "say": "なぜせいめいにかかせないこのぶっしつだけが、これほどつごうよくぶつりほうそくをやぶっているのだろうか？"},
+                ],
+            }],
         })),
-        "Channel 2 v4.1 (date >= 2026-12-30) locks @holermen 1.11x pace, 100% 常体 narrator, <=9-char masthead, 1-line hook & no-stranded-の chunking",
+        "Channel 2 v4.1 (date >= 2026-12-30) locks @holermen 1.11x pace, 100% 常体 narrator, <=9-char masthead, 1-line hook, anti-まとめ落ち climax & no-stranded-の chunking",
     ))
 
     failed = [what for passed, what in checks if not passed]

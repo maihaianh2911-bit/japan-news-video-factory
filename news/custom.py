@@ -599,6 +599,10 @@ KAGAKU_PREACHY_PSA_ENDINGS = (
     "点検してください", "備えこそが", "携帯トイレ", "非常食", "ハザードマップ",
     "避難場所を確認", "防災グッズ", "備蓄を見直", "家具の転倒防止",
 )
+KAGAKU_SUMMARY_OUTRO_BANNED = (
+    "つまり", "要するに", "まとめると", "このように", "こうして見ると",
+    "改めて", "不思議ですね", "ロマンが", "都合よく法則を",
+)
 KAGAKU_SAY_TYPO_PAIRS = (
     ("わずか", "わすか"),
     ("地球", "ちきゆ"),
@@ -1037,6 +1041,19 @@ def kagaku_problems(data):
             for psa in KAGAKU_PREACHY_PSA_ENDINGS:
                 if psa in tail_two:
                     problems.append(f'scene {len(scenes)}: "kagaku" v3.0 bans mood-killing civil-defense pamphlet ending {psa!r} (end on a physics paradox, lingering aftermath fact, or genuine debate question)')
+            if v4_1 and len(spoken_texts) >= 4:
+                for sm in KAGAKU_SUMMARY_OUTRO_BANNED:
+                    if sm in tail_two:
+                        problems.append(
+                            f'scene {len(scenes)}: "kagaku" v4.1 bans essay-summary outro phrase {sm!r} '
+                            '(まとめ落ち禁止: drop a final cosmic/origin bomb in the last 10s and cut sharply into a 0.0s loop)'
+                        )
+                last_ln = spoken_texts[-1].strip()
+                if ("？" in last_ln or "?" in last_ln or last_ln.rstrip("。！？!?」』").endswith("だろうか")) and len(last_ln) > 34:
+                    problems.append(
+                        f'scene {len(scenes)}, last line: "kagaku" v4.1 outro question is {len(last_ln)} chars (> 34 chars essay question); '
+                        'keep final rhetorical questions razor-sharp <= 34 chars or end on a declarative cosmic/second-person bomb'
+                    )
         else:
             if spoken_texts and not any(anchor in joined_spoken for anchor in KAGAKU_JAPAN_ANCHORS):
                 problems.append('"kagaku" v2.0 requires anchoring the cosmic/Earth scenario directly to Japan/Tokyo (e.g. 東京, 日本, 富士山, 新幹線)')

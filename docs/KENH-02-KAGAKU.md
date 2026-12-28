@@ -28,10 +28,11 @@
 
 1. **Giọng Kể Đêm Khuya Lạnh Lùng `常体 (だ・である・体言止め・〜だろうか)` — Cấm Giọng Phát Thanh Viên `です・ます`**:
    - Khóa tự động trong `news/custom.py` (`KAGAKU_POLITE_END_RE`): giọng trầm của `VOICEVOX:青山龍星` chỉ phát huy chất rợn tóc gáy khi viết bằng **`常体`** (`〜である / 〜のだ / 〜見せない / 〜起きた`) xen câu đóng đinh danh từ **`体言止め`** (`1つ目、太陽との完璧すぎる「400倍」の一致。`, `人類が存在する今この時代だけ。`) và câu hỏi tu từ lạnh (`〜言えるだろうか？`, `知っているだろうか`). Tuyệt đối không viết `〜です / 〜ます / 〜ました` kiểu giáo viên giảng bài trên lớp.
-2. **Cấm Mở Bài Câu Giờ 10 Giây — Vào Thẳng Mục 1 Ngay Sau Câu Hook (`~3,8s`)**:
-   - Cảnh 1 chỉ gồm **1 câu Hook danh từ (`体言止め`, `<= 38` chữ, `"quote": true`)** rồi cắt thẳng sang `1つ目…` / biến cố đầu tiên. Cấm câu đệm mở bài chung chung.
-3. **Leo Thang Độ Rợn (`都市伝説 × 科学`), Cấm Văn Giải Thích Cụt Hứng & Cấm Đoạn Ấm Áp Kiểu SGK**:
-   - Càng về cuối càng phải tăng độ kỳ dị / sởn gai ốc (ví dụ trích nhận định chấn động của giới khoa học *「月が存在しない方が説明しやすい」* hay tranh cãi *「月空洞説」*). Tuyệt đối không chèn đạo lý sách giáo khoa ấm áp (*"nhờ vậy Trái Đất có 4 mùa hiền hòa"*) hay tờ rơi phòng chống thiên tai (`点検してください / 備えこそが / 携帯トイレ`).
+2. **Cấm Mở Bài Câu Giờ 10 Giây — Đập Thẳng Cảm Giác "Lỗi Hệ Thống" (`違和感・バグ感`) Ở `0.0s`**:
+   - Cảnh 1 chỉ gồm **1 câu Hook danh từ (`体言止め`, `<= 38–42` chữ, `"quote": true`)** dùng từ ngữ trực diện tạo cảm giác nghịch lý/cấm kỵ (*VD: `物理法則をことごとく無視している異常物質、「水」の謎3選。`*) rồi cắt thẳng sang `1つ目…` ở `~3,8s`. Cấm câu đệm mở bài hiền lành chung chung.
+3. **Đồ Thị Leo Thang 3 Nấc (`身近 → 直感バグ → 宇宙の謎`) & Chốt Hạ "Ném Bom Tầng Cuối + Cắt Phụt Nối Loop" (`禁・まとめ落ち`)**:
+   - **Né sạch mùi SGK Hóa/Lý cấp 3 ở giữa bài**: Không giảng công thức/tên chất khô khan khó hình dung hình ảnh (như *khối lượng phân tử, khí hydro sunfua*). Sắp 3 mục theo độ sốc tăng dần: *① Hiện tượng quen thuộc nhưng ngược quy luật vũ trụ → ② "Lỗi game" ngược trực giác ngay trong đời thực → ③ Phóng thẳng ra quy mô Vũ trụ / Nguồn gốc ngoài Trái Đất*.
+   - **Cấm tuyệt đối `まとめ落ち` (Cấm đứng tổng kết lặp lại mở bài hay hỏi triết lý dài dòng `> 34` chữ ở Cảnh 6)**: Khán giả nghe mùi tổng kết ở câu 13–14 sẽ lướt bỏ ngay trước khi hết video. Ở **10 giây cuối (Cảnh 6)**, bắt buộc tung ra **quả bom dữ kiện tầng sâu nhất** rồi kéo thẳng vào cơ thể/đời thực người xem và cắt phụt tạo vòng lặp về `0.0s` (*VD: `あなたの体を流れるその水も、元々は地球のものではないのかもしれない。`*; nếu kết bằng câu hỏi tu từ thì phải đanh gọn `<= 34` chữ). Cấm đạo lý ấm áp kiểu SGK và cấm tờ rơi phòng thiên tai (`非常食 / ハザードマップ`).
 4. **Nhịp Thở Trầm Đĩnh Đạc Có "Khoảng Lặng Gây Rợn" (`間` — Chuẩn Đo Thực Tế `@holermen` `7,2` mora/giây)**:
    - `pace`: **`{"speed": 1.11, "line_pause": 0.26, "scene_pause": 0.44}`** (khóa `1.08–1.15x`, `line_pause: 0.18–0.38`, `scene_pause: 0.32–0.56` từ `date >= 2026-12-30`; tuyệt đối không tua nhanh `1.25x` hay ép nghỉ `0.04s`).
    - Vùng chữ ngọt **`450 – 485` ký tự / `555 – 595` mora** (`65 – 74 giây`); biên cứng **`430 – 520` ký tự / `540 – 640` mora** để không đội thời lượng vượt `80s`.
@@ -97,3 +98,88 @@
 28. **Hố khoan sâu nhất lịch sử nhân loại `12.262m` (`コラ半島超深度掘削坑`)**: Vì sao Liên Xô phải dừng mũi khoan ở nhiệt độ `180°C` khi đá rắn hóa dẻo như nhựa đường.
 29. **Bi kịch tàu `ソユーズ11号` ở độ cao `168km` năm 1971**: Vụ tử nạn duy nhất của con người bên ngoài ranh giới vũ trụ.
 30. **Thí nghiệm thả rơi chiếc búa và chiếc lông chim đại bàng trên Mặt Trăng của tàu `アポロ15号`**: Khoảnh khắc chứng minh nghịch lý rơi tự do 2.000 năm ngay trước ống kính NASA.
+
+---
+
+## 5. Kịch Bản Mẫu Chuẩn Vàng `@holermen` (`Cinema v4.1` — Leo Thang 3 Nấc + Chốt Ném Bom Nối Loop)
+
+- **Thực đo**: `6` cảnh · `15` câu · **`484` chữ / `590` mora** (`~69 giây` ở `1.11x`) · `0%` mùi SGK Hóa học · Cảnh 5–6 giấu quả bom *"Nước là vật chất ngoại lai từ vũ trụ"* kéo thẳng vào cơ thể người xem rồi cắt phụt nối Loop về `0.0s`.
+
+```json
+{
+  "stage": "script",
+  "date": "2026-12-30",
+  "title": "物理法則をことごとく無視している異常物質…科学者も説明しきれない「水」の謎3選",
+  "masthead": "物理法則を無視する\n宇宙一異常な物質\n「水」の謎3選",
+  "source": "JAXA リュウグウ水起源解析・ロンドンサウスバンク大学 水の異常物性記録",
+  "style": "kagaku",
+  "kicker": "宇宙の未解明ミステリー",
+  "keywords": ["約9％", "4度", "100度", "60年", "140京トン", "外来物質"],
+  "pace": { "speed": 1.11, "line_pause": 0.26, "scene_pause": 0.44 },
+  "voice": 2.4,
+  "fx": { "motion": true, "depth": true, "text": true, "face": true, "enhance": true },
+  "searches": [
+    "music:file:stories/media/music/kagaku-scifi-tension.mp3",
+    "video:nasa:water sphere zero gravity ISS",
+    "video:nasa:Earth ocean from space",
+    "wiki:氷山"
+  ],
+  "music": { "pick": "1-1", "volume": 0.36 },
+  "scenes": [
+    {
+      "label": "導入",
+      "lines": [
+        {
+          "text": "物理法則をことごとく無視している異常物質、「水」の謎3選。",
+          "say": "ぶつりほうそくをことごとくむししているいじょうぶっしつ、みずのなぞさんせん。",
+          "quote": true
+        }
+      ]
+    },
+    {
+      "label": "凍ると膨らむ逆転現象",
+      "cut": "hard",
+      "lines": [
+        { "text": "1つ目、凍ると逆に膨張して海に浮くこと。", "say": "ひとつめ、こおるとぎゃくにぼうちょうしてうみにうくこと。" },
+        { "text": "普通の物質は冷えて固まると縮み、重くなって底へ沈む。", "say": "ふつうのぶっしつはひえてかたまるとちぢみ、おもくなってそこへしずむ。" },
+        { "text": "だが水だけは4度を境に約9％も膨らみ、氷の蓋となって海面を覆うのだ。", "say": "だがみずだけはよんどをさかいにやくきゅうパーセントもふくらみ、こおりのふたとなってかいめんをおおうのだ。" }
+      ]
+    },
+    {
+      "label": "生命を救った唯一の例外",
+      "cut": "zoom",
+      "lines": [
+        { "text": "もし氷が鉄や岩のように沈んでいたら、地球の海は底からすべて凍りついていた。", "say": "もしこおりがてつやいわのようにしずんでいたら、ちきゅうのうみはそこからすべてこおりついていた。" },
+        { "text": "この異常な性質が1つ欠けただけで、地球に生命は誕生していない。", "say": "このいじょうなせいしつがひとつかけただけで、ちきゅうにせいめいはたんじょうしていない。" }
+      ]
+    },
+    {
+      "label": "熱湯が先に凍るバグ",
+      "cut": "flash",
+      "lines": [
+        { "text": "2つ目、水より熱いお湯の方が先に凍りつく未解明現象。", "say": "ふたつめ、みずよりあついおゆのほうがさきにこおりつくみかいめいげんしょう。" },
+        { "text": "同じ冷凍庫に入れると、ぬるま湯より100度近い熱湯が先に凍ることがある。", "say": "おなじれいとうこにいれると、ぬるまゆよりひゃくどちかいねっとうがさきにこおることがある。" },
+        { "text": "「ムペンバ効果」と呼ばれ60年以上研究されているが、今も完全には解明されていない。", "say": "ムペンバこうかとよばれろくじゅうねんいじょうけんきゅうされているが、いまもかんぜんにはかいめいされていない。" }
+      ]
+    },
+    {
+      "label": "地球に水がある矛盾",
+      "cut": "hard",
+      "lines": [
+        { "text": "そして3つ目、そもそも地球に海が存在すること自体の矛盾。", "say": "そしてみっつめ、そもそもちきゅうにうみがそんざいすることじたいのむじゅん。" },
+        { "text": "誕生直後の地球は灼熱のマグマに覆われ、水分はすべて蒸発していたはずである。", "say": "たんじょうちょくごのちきゅうはしゃくねつのマグマにおおわれ、すいぶんはすべてじょうはつしていたはずである。" },
+        { "text": "にもかかわらず、今の地表には140京トンもの莫大な水が満ちている。", "say": "にもかかわらず、いまのちひょうにはひゃくよんじゅっけいトンものばくだいなみずがみちている。" }
+      ]
+    },
+    {
+      "label": "宇宙から来た外来物質",
+      "cut": "dip",
+      "lines": [
+        { "text": "NASAや日本の探査機が小惑星から見つけたのは、地球の海とそっくりな水の痕跡だった。", "say": "ナサやにほんのたんさきがしょうわくせいからみつけたのは、ちきゅうのうみとそっくりなみずのこんせきだった。" },
+        { "text": "海を満たす水は、宇宙の彼方から隕石が運び込んだ可能性が高い。", "say": "うみをみたすみずは、うちゅうのかなたからいんせきがはこびこんだかのうせいがたかい。" },
+        { "text": "あなたの体を流れるその水も、元々は地球のものではないのかもしれない。", "say": "あなたのからだをながれるそのみずも、もともとはちきゅうのものではないのかもしれない。" }
+      ]
+    }
+  ]
+}
+```

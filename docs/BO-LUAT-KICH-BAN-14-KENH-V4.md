@@ -64,9 +64,9 @@ Bất kỳ câu nào xóa đi mà người xem **không mất một dữ kiện,
 
 ### Kênh 2 (`kagaku`) — Bí Ẩn Vũ Trụ, Hành Tinh Cực Đoan & Giả Định Vật Lý
 - **Ranh giới**: `0%` động vật sống thông thường (K04), `0%` địa giới 47 tỉnh Nhật (K14), `0%` sinh lý giấc ngủ thường ngày (K03).
-- **Văn thể**: **`常体` đêm khuya lạnh lùng (`〜だ / 〜である / 体言止め / 〜だろうか`, `1.11x`, `15–17` câu, điểm ngọt `450–485` chữ / `555–595` mora)** — không viết giọng giáo viên giảng bài `です・ます`. Mỗi mệnh đề ngăn bởi dấu `、` nên dài **`9 – 23` chữ** để thẻ chữ Punch trung tâm hiện trọn vế `~2.4s/thẻ` mà không bị cắt cưỡng bức.
+- **Văn thể & Cấm `まとめ落ち` (`date >= 2026-12-30`)**: **`100% 常体` đêm khuya lạnh lùng (`〜だ / 〜である / 体言止め / 〜だろうか`, `1.11x`, `15–17` câu, điểm ngọt `450–485` chữ / `555–595` mora, trần cứng `<= 520` chữ / `<= 640` mora)** — `0` câu giảng bài `です・ます`, `0%` giảng công thức Hóa/Lý SGK cấp 3 khô khan. Mỗi mệnh đề ngăn bởi dấu `、` dài **`9 – 23` chữ** để thẻ Punch trung tâm hiện trọn vế `~2.4s/thẻ`. **Cấm tuyệt đối `まとめ落ち` (cấm tóm tắt nhai lại mở bài hoặc đặt câu hỏi triết lý dài `> 34` chữ ở Cảnh 6)**: 10 giây cuối bắt buộc tung ra **quả bom dữ kiện cấp Vũ trụ / Nguồn gốc tầng cuối** rồi kéo thẳng về bản thân người xem và cắt phụt tạo vòng lặp về `0.0s` (nếu kết bằng câu hỏi tu từ thì phải đanh gọn `<= 34` chữ).
 - **3 Khuôn linh hoạt theo đề tài**:
-  1. *Khuôn Bí ẩn Vũ trụ chưa lời giải (`単発 / 3選`)*: Đi từ số liệu đo đạc thật của NASA/JAXA → leo thang độ kỳ dị về cuối bài → chốt bằng giả thuyết rợn người hoặc câu hỏi bỏ ngỏ (cấm chèn đoạn giải thích hiền hòa kiểu SGK làm tụt mood).
+  1. *Khuôn Bí ẩn Vũ trụ & Vật chất chưa lời giải (`単発 / 3選`)*: Leo thang 3 nấc **`① Nghịch lý quen thuộc → ② Lỗi game ngược trực giác → ③ Quả bom cấp Vũ trụ / Nguồn gốc ngoại lai`** ở Cảnh 5–6 rồi cắt lạnh nối Loop (cấm đoạn giải thích hiền hòa kiểu SGK).
   2. *Khuôn Giả định Vật lý cực đoan (`もしも〜`)*: Biến cố nổ ngay giây `0.0s` → leo thang theo mốc thời gian (`0.1秒 → 3時間 → 1年後`) → chốt bằng cú bẫy vật lý ngược trực giác (cấm kết kiểu tờ rơi khuyên tích trữ đồ phòng thiên tai).
   3. *Khuôn Thí nghiệm tử thần & Sự cố không gian có thật* (Demon Core, buồng chân không NASA, Soyuz 11): Tập trung vào khoảnh khắc vật lý định mệnh `0.1 giây`, tín hiệu giác quan thật và cú cắt lạnh tạo vòng lặp về `0.0s`.
 
