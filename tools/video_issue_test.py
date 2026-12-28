@@ -2862,7 +2862,7 @@ def main():
         ],
     }
     checks.append((
-        k05_ban_bb is not None and k05_ban_bb[2] < 920 and k05_ban_bb[3] <= 364
+        k05_ban_bb is not None and k05_ban_bb[2] < 920 and k05_ban_bb[3] <= 376
         and ura_v41_mod._is_ledger_source("stories/media/k05/ledger_01.png")
         and not custom.ura_problems(dict(k05_v41_khuon1))
         and not custom.script_craft_problems(dict(k05_v41_khuon1), name="2026-12-30-kenh05-haitaiya")
@@ -2891,6 +2891,80 @@ def main():
             }],
         })),
         "Channel 5 v4.1 (date >= 2026-12-30) locks 2-row readable top banner, uncropped Ledger PNGs, optional/capped bw_red, dry tax-jargon bans & cold KUROMEN closer",
+    ))
+
+    # 135. Channel 6 ('showa_cinema' v4.1, date >= 2026-12-30): lowered cy=1366 subtitle clearing chabudai props,
+    # 1-line Scene 1 hook, anti-MC-filler intro, regional 関東/関西 barrier, anachronism guard, and 0.5s memory-reflex closer.
+    k06_v41_base = {
+        "stage": "script",
+        "issue": 9906,
+        "date": "2026-12-30",
+        "title": "今では絶対に考えられない昭和の「駅と電車」の懐かしい光景4選…改札鋏のリズムと伝言板、80円のポリ茶瓶の記憶",
+        "masthead": "今では考えられない\n昭和の「駅と電車」4選",
+        "source": "国鉄・昭和鉄道生活史アーカイブ",
+        "style": "showa_cinema",
+        "kicker": "昭和の常識",
+        "keywords": ["昭和", "改札鋏", "伝言板", "80円", "ポリ茶瓶"],
+        "pace": {"speed": 1.14, "line_pause": 0.24, "scene_pause": 0.40},
+        "voice": 2.4,
+        "fx": {"motion": True, "depth": True, "text": True, "enhance": True},
+        "searches": ["music:file:stories/media/music/bach-prelude-c-warm.mp3", "file:stories/media/k06/shot_01.mp4"],
+        "music": {"pick": "1-1", "volume": 0.24},
+        "scenes": [
+            {"label": "昭和の駅", "era": "昭和45〜60年代", "headline": "人間味にあふれた駅の音", "lines": [
+                {"text": "今では絶対に考えられない、昭和の「駅と電車」の懐かしい光景を4つ覚えていますか？", "say": "いまではぜったいにかんがえられない、しょうわのえきとでんしゃのなつかしいこうけいをよっつおぼえていますか？"},
+            ]},
+            {"label": "1. 改札鋏", "era": "1つ目の記憶", "headline": "硬券とハサミのリズム", "lines": [
+                {"text": "1つ目は、駅の改札に一日中響いていた「改札鋏」のリズミカルな金属音です。", "say": "ひとつめは、えきのかいさつにいちにちじゅうひびいていたかいさつきょうのリズミカルなきんぞくおんです。"},
+                {"text": "駅員さんが分厚い硬券を受け取り、目にも留まらぬ速さでパチンと切り込みを入れました。", "say": "えきいんさんがぶあついこうけんをうけとり、めにもとまらぬはやさでパチンときりこみをいれました。"},
+                {"text": "切符がない瞬間もハサミをカチカチ鳴らして、リズムを保つ職人技に見惚れたものです。", "say": "きっぷがないしゅんかんもハサミをカチカチならして、リズムをたもつしょくにんわざにみとれたものです。"},
+            ]},
+            {"label": "2. 座席の灰皿", "era": "2つ目の記憶", "headline": "ボックス席と白い煙", "lines": [
+                {"text": "2つ目は、電車の座席の肘掛けに当たり前のようについていた「小さな灰皿」です。", "say": "ふたつめは、でんしゃのざせきのひじかけにあたりまえのようについていたちいさなはいざらです。"},
+                {"text": "ボックス席で大人たちがタバコに火をつけ、窓から差し込む西日に白い煙が揺れていました。", "say": "ボックスせきでおとなたちがタバコにひをつけ、まどからさしこむにしびにしろいけむりがゆれていました。"},
+            ]},
+            {"label": "3. 伝言板", "era": "3つ目の記憶", "headline": "白チョークの待ち合わせ", "lines": [
+                {"text": "3つ目は、スマホのない時代に待ち合わせを救った改札横の「伝言板」です。", "say": "みっつめは、スマホのないじだいにまちあわせをすくったかいさつよこのでんごんばんです。"},
+                {"text": "黒い板に短い白チョークで、「先に行きます」「喫茶店で待つ」と必死に書き残しました。", "say": "くろいいたにみじかいしろチョークで、さきにいきます、きっさてんでまつとひっしにかきのこしました。"},
+                {"text": "自分の名前を見つけた瞬間の、胸がホッと温かくなる感覚は忘れられません。", "say": "じぶんのなまえをみつけたしゅんかんの、むねがホッとあたたかくなるかんかくはわすれられません。"},
+            ]},
+            {"label": "4. 窓買いとポリ茶瓶", "era": "4つ目の記憶", "headline": "80円の温かいお茶", "lines": [
+                {"text": "そして4つ目が、電車の重い窓をガチャンと持ち上げてホームから買う駅弁とお茶です。", "say": "そしてよっつめが、でんしゃのおもいまどをガチャンともちあげてホームからかうえきべんとおちゃです。"},
+                {"text": "網棚の下で飲んだ、「80円のポリ茶瓶」の温かさ。", "say": "あみだなのしたでのんだ、はちじゅうえんのポリちゃびんのあたたかさ。"},
+                {"text": "発車のベルが鳴る中、窓越しにお釣りを受け取るスリルも旅の醍醐味でした。", "say": "はっしゃのベルがなるなか、まどごしにおつりをうけとるスリルもたびのだいごみでした。"},
+            ]},
+            {"label": "駅の売店のおやつ", "era": "消えた鉄道の記憶", "headline": "キヨスクの定番おやつ", "lines": [
+                {"text": "自動改札とスマホで便利になった今、あの人間味あふれる駅の音はもう聴けません。", "say": "じどうかいさつとスマホでべんりになったいま、あのにんげんみあふれるえきのおとはもうきけません。"},
+                {"text": "不器用でも温かかった、昭和ならではの鉄道の記憶。", "say": "ぶきようでもあたたかかった、しょうわならではのてつどうのきおく。"},
+                {"text": "昭和の駅の売店で、電車に乗る前につい買ってしまった定番のおやつは何でしたか？", "say": "しょうわのえきのばいてんで、でんしゃにのるまえについかってしまったていばんのおやつはなんでしたか？"},
+            ]},
+        ],
+    }
+    checks.append((
+        not custom.showa_cinema_problems(dict(k06_v41_base))
+        and not custom.script_craft_problems(dict(k06_v41_base), name="2026-12-30-kenh06-showa-eki")
+        and any("single crisp opening hook line" in p for p in custom.showa_cinema_problems({
+            **k06_v41_base,
+            "scenes": [{
+                **k06_v41_base["scenes"][0],
+                "lines": [*k06_v41_base["scenes"][0]["lines"], {"text": "懐かしい4つの光景を振り返ります。", "say": "なつかしいよっつのこうけいをふりかえります。"}],
+            }, *k06_v41_base["scenes"][1:]],
+        }))
+        and any("regional barrier" in p for p in custom.showa_cinema_problems({
+            **k06_v41_base,
+            "scenes": [*k06_v41_base["scenes"][:2], {
+                **k06_v41_base["scenes"][2],
+                "lines": [{"text": "日本中の家庭で土曜の昼は吉本新喜劇を見ていました。", "say": "にほんじゅうのかていでどようのひるはよしもとしんきげきをみていました。"}],
+            }, *k06_v41_base["scenes"][3:]],
+        }))
+        and any("memory-reflex question closer" in p for p in custom.showa_cinema_problems({
+            **k06_v41_base,
+            "scenes": [*k06_v41_base["scenes"][:5], {
+                **k06_v41_base["scenes"][5],
+                "lines": [k06_v41_base["scenes"][5]["lines"][0], k06_v41_base["scenes"][5]["lines"][1]],
+            }],
+        })),
+        "Channel 6 v4.1 (date >= 2026-12-30) locks cy=1366 chabudai-safe subtitle, 1-line hook, anti-MC filler, 関東/関西 barrier & memory-reflex closer",
     ))
 
     failed = [what for passed, what in checks if not passed]

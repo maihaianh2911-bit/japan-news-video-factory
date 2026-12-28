@@ -421,10 +421,10 @@ def _cached_ura_top_banner(top_lead: str, top_box: str) -> Image.Image:
     max_bot_w = max((s.width for s in sp_bots), default=320)
     ban_w = int(clamp(max(sp_top.width, max_bot_w) + 38, 500, 740))  # HOOK_CX=540 -> x in [170..910] < 916!
     top_h = 48
-    bot_h = 100 if len(sp_bots) >= 2 else 68
+    bot_h = 114 if len(sp_bots) >= 2 else 68
     ban_h = top_h + bot_h
     bx = int(round(HOOK_CX - ban_w * 0.5))
-    by = 194
+    by = 192
 
     layer = Image.new("RGBA", (W, by + ban_h + 18), (0, 0, 0, 0))
     sh = Image.new("RGBA", layer.size, (0, 0, 0, 0))
@@ -454,13 +454,12 @@ def _cached_ura_top_banner(top_lead: str, top_box: str) -> Image.Image:
         ty1 = by + top_h + (bot_h - sp_bots[0].height) // 2 - 2
         layer.alpha_composite(sp_bots[0], (tx1, max(0, ty1)))
     else:
-        step_b = int(sp_bots[0].height * 0.72)
-        tot_bh = step_b + sp_bots[1].height
-        cur_by = by + top_h + (bot_h - tot_bh) // 2 - 1
-        for sp_b in sp_bots:
+        step_b = 46
+        mid_b0 = by + top_h + bot_h // 2 - step_b // 2
+        for idx_b, sp_b in enumerate(sp_bots):
             tx_b = int(round(HOOK_CX - sp_b.width * 0.5))
-            layer.alpha_composite(sp_b, (tx_b, max(0, cur_by)))
-            cur_by += step_b
+            cy_b = mid_b0 + idx_b * step_b - sp_b.height // 2 - 2
+            layer.alpha_composite(sp_b, (tx_b, max(0, cy_b)))
     return layer
 
 

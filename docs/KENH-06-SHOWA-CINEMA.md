@@ -57,7 +57,7 @@
   - Hook `0.0s` + `>= 65%` cảnh là tranh AI `9:16` tả thực ấm áp màu phim nhựa Kodachrome (`_grade_frame` ấm vàng + hạt phim 35mm hữu cơ + nắng `komorebi` 30fps, `0%` chữ viết trong tranh), đan xen `2–4` ảnh đồ vật/tàu điện Nhật Bản thật sạch watermark.
 - **Khóa cứng `100%` TikTok Safe-Zone (`SHOWA_SAFE_CX = 486`, `x <= 888 < 920`, `y = 192..1447 < 1480`):**
   - Con dấu đỏ viền vàng tại `(46, 192)` + nhãn niên đại `era` đặt gọn bên trong `x <= 892` + tiêu đề `masthead` 2 dòng Trắng/Vàng căn trục `cx = 486`.
-  - Hộp phụ đề kính mờ tại `y_center = 1320` (`x = 102..870 < 920`), bật nét tức thì `100%` (`0%` karaoke xám mờ), tự động tô **Vàng Hổ Phách `#ffd966`** cho niên đại/giá tiền/lời thoại `「…」` và tô **Đỏ Son `#ff5c5c`** cho cụm từ nhấn mạnh (`今じゃ考えられない`, `第1位`...).
+  - Hộp phụ đề kính mờ tại `y_center = 1366` (`x = 102..870 < 920`, hạ khỏi mặt bàn `ちゃぶ台` trung tâm và giữ khoảng cách an toàn `< 1480`), bật nét tức thì `100%` (`0%` karaoke xám mờ), tự động tô **Vàng Hổ Phách `#ffd966`** cho niên đại/giá tiền/lời thoại `「…」` và tô **Đỏ Son `#ff5c5c`** cho cụm từ nhấn mạnh (`今じゃ考えられない`, `第1位`...).
 
 ---
 
@@ -102,3 +102,30 @@
 28. **冬になると日本中の若者がマイカーにスキー板を積んで走った「昭和末期スキーブーム」**: Ga tàu đêm chật kín người ôm ván trượt, khu nghỉ dưỡng sáng đèn suốt 24 giờ không ngủ.
 29. **山手線の内側だけで「アメリカ全土が買える」と言われたバブル地価の狂乱**: 1 tsubo đất Ginza chạm hàng chục triệu yên và những tòa nhà lát đá cẩm thạch nhập nguyên khối từ châu Âu.
 30. **肩パッド入りのスーツと太眉・ソバージュ…バブル時代の金曜夜の街が放っていた異常なエネルギー**: Vì sao những ai từng sống qua 5 năm rực rỡ ấy vẫn nói "cả nước Nhật lúc đó như một lễ hội không bao giờ tắt đèn"?
+
+---
+
+## 6. Kịch Bản Mẫu Vàng Đã Chốt (`v4.1` — Công Thức Đánh Thức 5 Giác Quan Vi Mô `@heisei_revengers` `415K–534K` × `@unknown_world5`)
+
+> **Công thức vượt hẳn bài liệt kê hoài niệm bề mặt (`516` chữ / `632` mora ≈ `71,2s` ở `1.14x`, `0` câu dẫn MC thừa ở Cảnh 1, hạ phụ đề `y_center = 1366` né mặt bàn `ちゃぶ台`)**:
+> - Cảnh 1 chỉ dùng **1 câu Hook `< 4.0s`** để Biển Tiêu Đề Đỉnh tắt gọn ngay khi Cảnh 2 vào thẳng **`1つ目は`** (cấm câu MC *"hãy cùng điểm lại 4 khung cảnh..."*).
+> - Mỗi mục không kể tên đồ vật suông mà gắn **1 chi tiết giác quan vi mô** (tiếng kìm thép `カチカチッ` gõ không khí giữ nhịp, chiếc gạt tàn inox xoay ra ở tay vịn ghế `ボックス席`, bụi phấn trắng & chữ `先に行きます` trên `伝言板`, bình trà nhựa cam nắp chén `80円のポリ茶瓶` nóng ấm qua cửa sổ tàu mở chốt sắt).
+> - Khép bài bằng **câu hỏi phản xạ ký ức `0.5 giây`** (món ăn vặt mua ở quầy `キヨスク` sân ga trước khi lên tàu).
+
+- **`masthead`**: `今では考えられない\n昭和の「駅と電車」4選` (`kicker: "昭和の常識"`, `era: "昭和45〜60年代"`)
+- **15 câu chuẩn**:
+  1. `今では絶対に考えられない、昭和の「駅と電車」の懐かしい光景を4つ覚えていますか？`
+  2. `1つ目は、駅の改札に一日中響いていた「改札鋏」のリズミカルな金属音です。`
+  3. `駅員さんが分厚い硬券を受け取り、目にも留まらぬ速さでパチンと切り込みを入れました。`
+  4. `切符がない瞬間もハサミをカチカチ鳴らして、リズムを保つ職人技に見惚れたものです。`
+  5. `2つ目は、電車の座席の肘掛けに当たり前のようについていた「小さな灰皿」です。`
+  6. `ボックス席で大人たちがタバコに火をつけ、窓から差し込む西日に白い煙が揺れていました。`
+  7. `3つ目は、スマホのない時代に待ち合わせを救った改札横の「伝言板」です。`
+  8. `黒い板に短い白チョークで、「先に行きます」「喫茶店で待つ」と必死に書き残しました。`
+  9. `自分の名前を見つけた瞬間の、胸がホッと温かくなる感覚は忘れられません。`
+  10. `そして4つ目が、電車の重い窓をガチャンと持ち上げてホームから買う駅弁とお茶です。`
+  11. `網棚の下で飲んだ、「80円のポリ茶瓶」の温かさ。`
+  12. `発車のベルが鳴る中、窓越しにお釣りを受け取るスリルも旅の醍醐味でした。`
+  13. `自動改札とスマホで便利になった今、あの人間味あふれる駅の音はもう聴けません。`
+  14. `不器用でも温かかった、昭和ならではの鉄道の記憶。`
+  15. `昭和の駅の売店で、電車に乗る前につい買ってしまった定番のおやつは何でしたか？`

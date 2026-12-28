@@ -765,7 +765,12 @@ SHOWA_WWII_OVERLAP = (
     "東京大空襲", "終戦の聖断", "東條英機", "山本五十六", "ガダルカナル", "インパール",
 )
 SHOWA_DRY_ETYMOLOGY = ("語源は", "語源をたどると", "統計によると", "調査データによると")
-SHOWA_HOOK_TRIGGERS = ("もう一度味わいたい", "今じゃ考えられない", "今ではありえない", "昭和", "バブル", "覚えています", "知っています", "当たり前", "懐かしい")
+SHOWA_HOOK_TRIGGERS = ("もう一度味わいたい", "今じゃ考えられない", "今では考えられない", "今ではありえない", "昭和", "バブル", "覚えています", "知っています", "当たり前", "懐かしい")
+SHOWA_V4_1_FROM = "2026-12-30"
+SHOWA_MC_FILLER_INTROS = ("光景を振り返ります", "記憶を振り返ります", "今回は", "紹介していきます", "見ていきましょう")
+SHOWA_REGIONAL_ONLY_ITEMS = ("吉本新喜劇", "ソフト麺")
+SHOWA_NATIONWIDE_CLAIMS = ("日本中", "全国の", "誰もが必ず", "日本全国")
+SHOWA_ANACHRONISMS = ("ペットボトルのお茶", "スマホで撮影", "Suicaで", "PayPay")
 SHOWA_ANCHOR_RE = re.compile(r"(?:\d+\s*(?:円|万円|%|％|年代|年|時間目|時|分|歳|回|選|つ目)|昭和\d+|バブル)")
 YASEI_SEALS = {"野生と深海の謎", "生き物の衝撃科学", "深海モンスター図鑑"}
 YASEI_V4_1_FROM = "2026-12-30"
@@ -1656,6 +1661,7 @@ def showa_cinema_problems(data, extra_caption=""):
     if not (1.10 <= spd <= 1.28):
         problems.append(f'"showa_cinema" requires VOICEVOX pace.speed in 1.10..1.28 (recommended 1.13-1.16; got {spd})')
     v4_showa = d_str[:10] >= "2026-12-29"
+    v41_showa = d_str[:10] >= SHOWA_V4_1_FROM
     if v4_showa:
         lp_s = float(pace.get("line_pause", 0.24))
         sp_s = float(pace.get("scene_pause", 0.40))
@@ -1663,6 +1669,13 @@ def showa_cinema_problems(data, extra_caption=""):
             problems.append(
                 f'"showa_cinema" v4.0 nostalgic cadence lock requires warm unhurried pace '
                 f'(speed <= 1.18, line_pause >= 0.18, scene_pause >= 0.28; recommended 1.14 / 0.24 / 0.40, got {spd} / {lp_s} / {sp_s})'
+            )
+    if v41_showa:
+        sc0_lines = scenes[0].get("lines") or []
+        if len(sc0_lines) != 1:
+            problems.append(
+                f'scene 1: "showa_cinema" v4.1 requires a single crisp opening hook line in Scene 1 '
+                f'(got {len(sc0_lines)} lines; keep Scene 1 to 1 line <= 44 chars so the top nostalgic poster fades out cleanly at ~4.0s)'
             )
 
     spoken_s: list[str] = []
@@ -1687,6 +1700,26 @@ def showa_cinema_problems(data, extra_caption=""):
             for dry_et in SHOWA_DRY_ETYMOLOGY:
                 if dry_et in t_val:
                     problems.append(f'scene {sc_i}, line {ln_i}: "showa_cinema" v3.0 bans dry textbook etymology detours ({dry_et!r}); keep 100% sensory Showa nostalgia')
+            if v41_showa:
+                for mc_bad in SHOWA_MC_FILLER_INTROS:
+                    if mc_bad in t_val:
+                        problems.append(
+                            f'scene {sc_i}, line {ln_i}: "showa_cinema" v4.1 bans slow MC filler intro {mc_bad!r}; '
+                            f'jump straight into sensory Showa memories (1つ目は… on Scene 2)'
+                        )
+                for anach in SHOWA_ANACHRONISMS:
+                    if anach in t_val:
+                        problems.append(f'scene {sc_i}, line {ln_i}: "showa_cinema" v4.1 bans post-Showa anachronism {anach!r}')
+                if any(rg in t_val for rg in SHOWA_REGIONAL_ONLY_ITEMS) and any(nw in t_val for nw in SHOWA_NATIONWIDE_CLAIMS):
+                    problems.append(
+                        f'scene {sc_i}, line {ln_i}: "showa_cinema" v4.1 regional barrier (関東 vs 関西) bans claiming regional memory '
+                        f'(吉本新喜劇 / ソフト麺) was universal across all of Japan'
+                    )
+                if re.search(r"(?:である|なのだ|だったのだ)[。！？!?]*$", t_val):
+                    problems.append(
+                        f'scene {sc_i}, line {ln_i}: "showa_cinema" v4.1 bans stiff essay endings (〜である / 〜なのだ); '
+                        f'keep warm nostalgic です・ます + evocative 体言止め'
+                    )
     min_s_lines = 14 if spd <= 1.18 else 15
     if len(spoken_s) < min_s_lines:
         problems.append(f'"showa_cinema" requires >= {min_s_lines} spoken lines, got {len(spoken_s)}')
@@ -1699,6 +1732,17 @@ def showa_cinema_problems(data, extra_caption=""):
             f'"showa_cinema" 1-minute monetization lock requires >= {min_sc} spoken chars and >= {min_sm} pure-kana "say" moras '
             f'(got {tot_sc} chars, {tot_sm} moras)'
         )
+    if v41_showa:
+        if tot_sc > 550 or tot_sm > 675:
+            problems.append(
+                f'"showa_cinema" v4.1 nostalgic pacing lock caps scripts at <= 550 spoken chars and <= 675 moras '
+                f'(~66-75s at 1.14x; got {tot_sc} chars, {tot_sm} moras)'
+            )
+        if spoken_s and not (spoken_s[-1].endswith(("？", "?")) or any(q in spoken_s[-1] for q in ("ましたか", "でしたか", "覚えていますか", "ありましたか"))):
+            problems.append(
+                f'scene {len(scenes)}, last line: "showa_cinema" v4.1 requires a concrete 0.5-second memory-reflex question closer '
+                f'(〜何でしたか？ / 〜覚えていますか？) to turn comments into a generational reunion'
+            )
 
     # Zero-WWII firewall (WWII & Emperor wartime decisions belong strictly to Channel 1!)
     story_blob = " ".join([str(data.get("title") or ""), mh, *spoken_s])

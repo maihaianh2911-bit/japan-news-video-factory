@@ -278,7 +278,7 @@ def _render_photo_at(photo, parallax_cache: dict, u: float, moment: float, fallb
         fg = raw_im.convert("RGB").resize((fg_w_z, fg_h), Image.Resampling.LANCZOS)
         left = (fg_w_z - W) // 2
         fg = fg.crop((max(0, left), 0, min(fg_w_z, left + W), fg_h))
-        bg.paste(fg, ((W - fg.width) // 2, max(250, (1320 - fg_h) // 2 + 120)))
+        bg.paste(fg, ((W - fg.width) // 2, max(230, min(1210 - fg_h, (1200 - fg_h) // 2 + 115))))
         return bg
 
     p = ease(u)
@@ -329,7 +329,7 @@ def _render_photo_at(photo, parallax_cache: dict, u: float, moment: float, fallb
     cw, ch = min(iw, W / sc), min(ih, H / sc)
     x0 = max(0.0, (iw - cw) * vx)
     y0 = max(0.0, (ih - ch) * vy)
-    return raw_im.convert("RGB").resize((W, H), Image.Resampling.BICUBIC, box=(x0, y0, x0 + cw, y0 + ch))
+    return raw_im.convert("RGB").resize((W, H), Image.Resampling.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch))
 
 
 def _kotoba_line_color(text: str, is_yellow: bool, is_strong: bool, prev_was_rank: bool) -> str:
@@ -523,7 +523,7 @@ def _draw_glass_pill_caption(frame: Image.Image, text: str, variant: str, fill_h
     max_pill_w = 764
     pill_w = min(max_pill_w, max(340, max_rw + (44 if variant == "kotoba" else 52)))
     pill_h = len(rows) * line_step + (32 if variant == "kotoba" else 38)
-    y_center = 1075 if variant == "kotoba" else (1228 if variant == "otona" else 1320)
+    y_center = 1075 if variant == "kotoba" else (1228 if variant == "otona" else 1366)
 
     pop_dur = 0.10 if variant == "kotoba" else 0.14
     pop = ease(min(1.0, max(0.0, age / pop_dur)))
