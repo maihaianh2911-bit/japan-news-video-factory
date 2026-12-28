@@ -1178,7 +1178,7 @@ ON_PICTURE = ("story", "ink", "full")   # frames whose headline and quote are pr
 def box_height(name):
     """Height of the picture in the frame of the style `name` (for what is cut to fit it: a clip)."""
     if name == "yasei":
-        return 928
+        return 880
     if name == "okane":
         return 1350
     if name == "kiroku":
@@ -2525,8 +2525,8 @@ def jintai_shade():
         if y < 230:
             t = 1.0 - y / 230.0
             a = 52.0 * (t * t)
-        elif 1090 <= y <= 1450:
-            mid_d = abs(y - 1250.0) / 185.0
+        elif 1180 <= y <= 1520:
+            mid_d = abs(y - 1375.0) / 185.0
             if mid_d < 1.0:
                 s = 1.0 - mid_d
                 a = 96.0 * (s * s * (3.0 - 2.0 * s))
@@ -4660,7 +4660,7 @@ class Scene:
         of the video stays at most HOOK_SECONDS and the others share the rest (owner, 21/11/2026: "ảnh hook đầu
         không quá 5s")."""
         count, total = len(self.photos), self.end - self.start
-        if ((style.kiroku or style.talk == "2ch" or style.meiga or style.kagaku or style.shoku or style.jinja or style.edo or style.tabi or style.jintai)
+        if ((style.kiroku or style.layout == "magazine" or style.talk == "2ch" or style.meiga or style.kagaku or style.shoku or style.jinja or style.edo or style.tabi or style.jintai)
                 and any(photo.line > 0 for photo in self.photos[1:])):
             # "kiroku": a picture that names its line ("line") comes in as the voice reaches that line (a map, a
             # figure drawn in code starts with the words it shows); the pictures between two such share the time
@@ -6775,7 +6775,7 @@ def draw_nazo_quote(image, line, age, hook):
         first_beat = _kagaku_v4_punch_chunks(line)[0] if line.strip() else line
         return draw_kagaku_v4_punch(image, first_beat, age=age, hook=True)
     if style.jintai:
-        first_beat = _kagaku_v4_punch_chunks(line)[0] if line.strip() else line
+        first_beat = caption_chunks(line)[0] if line.strip() else line
         return draw_jintai_v4_subtitle(image, first_beat, age=age)
     if style.edo:
         first_beat = _kagaku_v4_punch_chunks(line)[0] if line.strip() else line
@@ -7448,7 +7448,7 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
         board.setup(release, photos)
         photos = {} if style.talk == "xpost" else photos   # "xpost" draws its pictures itself, in its card
     scenes = scenes_for(beats, release, photos, demo, intervals)
-    if (style.kiroku or style.talk == "2ch" or style.meiga or style.kagaku or style.shoku or style.jinja or style.edo or style.tabi or style.jintai) and sum(len(caption_chunks(line)) for beat in beats for line in beat.lines) == len(captions):
+    if (style.kiroku or style.layout == "magazine" or style.talk == "2ch" or style.meiga or style.kagaku or style.shoku or style.jinja or style.edo or style.tabi or style.jintai) and sum(len(caption_chunks(line)) for beat in beats for line in beat.lines) == len(captions):
         number = 0   # the summary's cards come in with their lines: when each line starts
         for scene, beat in zip(scenes, beats):
             scene.line_starts = []

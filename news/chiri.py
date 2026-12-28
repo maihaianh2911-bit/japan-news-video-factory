@@ -382,8 +382,9 @@ def draw_map_badge(frame: Image.Image, xy, text: str, border_rgb, size=40, alpha
     tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
     pad_x, pad_y = 22, 12
     half_w, half_h = tw / 2 + pad_x, th / 2 + pad_y
-    cx = max(CHIRI_SAFE_LEFT + half_w + 4, min(CHIRI_SAFE_RIGHT - half_w - 4, xy[0]))
-    cy = max(min_cy + half_h, min(max_cy - half_h, xy[1]))
+    orig_x, orig_y = float(xy[0]), float(xy[1])
+    cx = max(CHIRI_SAFE_LEFT + half_w + 4, min(CHIRI_SAFE_RIGHT - half_w - 4, orig_x))
+    cy = max(min_cy + half_h, min(max_cy - half_h, orig_y))
 
     if placed_boxes is not None:
         margin = 14
@@ -412,6 +413,11 @@ def draw_map_badge(frame: Image.Image, xy, text: str, border_rgb, size=40, alpha
     x1, y1 = cx + half_w, cy + half_h
     if placed_boxes is not None:
         placed_boxes.append((x0, y0, x1, y1))
+    if math.hypot(cx - orig_x, cy - orig_y) > 28.0 and 120 <= orig_x <= 960 and 360 <= orig_y <= 1260:
+        d.line((cx, cy, orig_x, orig_y), fill=(0, 0, 0, int(195 * alpha_mul)), width=7)
+        d.line((cx, cy, orig_x, orig_y), fill=(255, 255, 255, int(245 * alpha_mul)), width=3)
+        d.ellipse((orig_x - 7, orig_y - 7, orig_x + 7, orig_y + 7),
+                  fill=(*border_rgb, int(255 * alpha_mul)), outline=(255, 255, 255, int(250 * alpha_mul)), width=2)
     d.rounded_rectangle((x0 + 3, y0 + 5, x1 + 3, y1 + 5), radius=16, fill=(0, 0, 0, int(160 * alpha_mul)))
     d.rounded_rectangle((x0 - 2, y0 - 2, x1 + 2, y1 + 2), radius=18, fill=(255, 255, 255, int(246 * alpha_mul)))
     d.rounded_rectangle((x0, y0, x1, y1), radius=16,
@@ -551,29 +557,32 @@ def draw_impact_overlay(frame: Image.Image, impact: dict, to_screen, t_sec: floa
 
 
 def draw_cross_section_card(frame: Image.Image, spec: dict, progress: float = 1.0) -> Image.Image:
-    """3D-style Seabed / Terrain Cross-Section Card (`断面図`, centered `cx = 540`, `x = 174..906 < 920`, `y = 456..824`)."""
+    """3D-style Seabed / Terrain Cross-Section Card (`断面図`, centered `cx = 540`, `x = 168..912 < 920`; supports `mode="hero"` `y = 448..1156` with Tokyo Tower `333m` scale silhouette, `banks`, `fault`, and `tunnel`)."""
     if not isinstance(spec, dict) or not isinstance(spec.get("points"), list) or len(spec["points"]) < 2:
         return frame
     pts_raw = [(float(p[0]), float(p[1])) for p in spec["points"] if isinstance(p, (list, tuple)) and len(p) >= 2]
     if len(pts_raw) < 2:
         return frame
+    hero = str(spec.get("mode") or "").strip().lower() == "hero"
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer, "RGBA")
-    x0, y0, x1, y1 = 174, 456, 906, 824
-    d.rounded_rectangle((x0 + 4, y0 + 6, x1 + 4, y1 + 6), radius=22, fill=(0, 0, 0, 168))
-    d.rounded_rectangle((x0, y0, x1, y1), radius=22, fill=(7, 17, 34, 236), outline=(56, 189, 248, 235), width=3)
+    if hero:
+        d.rectangle((0, 0, W, H), fill=(3, 9, 20, 118))
+    x0, y0, x1, y1 = (168, 448, 912, 1156) if hero else (174, 456, 906, 824)
+    d.rounded_rectangle((x0 + 4, y0 + 6, x1 + 4, y1 + 6), radius=24, fill=(0, 0, 0, 185))
+    d.rounded_rectangle((x0, y0, x1, y1), radius=24, fill=(7, 17, 34, 244 if hero else 236), outline=(56, 189, 248, 240), width=4 if hero else 3)
     title = str(spec.get("title") or "地形・水深断面図").strip()
-    ft = font_bold(28)
-    d.text((x0 + 24, y0 + 38), title, font=ft, fill=(255, 232, 46, 255), anchor="ls", stroke_width=3, stroke_fill=(0, 0, 0, 220))
+    ft = font_bold(34 if hero else 28)
+    d.text((x0 + 26, y0 + (46 if hero else 38)), title, font=ft, fill=(255, 232, 46, 255), anchor="ls", stroke_width=4, stroke_fill=(0, 0, 0, 230))
 
-    gx0, gy0, gx1, gy1 = x0 + 34, y0 + 72, x1 - 34, y1 - 34
+    gx0, gy0, gx1, gy1 = x0 + 36, y0 + (96 if hero else 72), x1 - 36, y1 - (42 if hero else 34)
     xs = [p[0] for p in pts_raw]
     ys = [p[1] for p in pts_raw]
     marker = spec.get("marker") if isinstance(spec.get("marker"), dict) else None
     if marker and isinstance(marker.get("depth"), (int, float)):
         ys.append(float(marker["depth"]))
     min_x, max_x = min(xs), max(max(xs), min(xs) + 1e-3)
-    min_y, max_y = min(min(ys), -10.0), max(max(ys), 10.0)
+    min_y, max_y = min(min(ys), -10.0), max(max(ys), 35.0 if hero else 10.0)
     span_y = max(1.0, max_y - min_y)
 
     def map_pt(xv: float, yv: float) -> tuple[float, float]:
@@ -582,15 +591,25 @@ def draw_cross_section_card(frame: Image.Image, spec: dict, progress: float = 1.
         return (px, py)
 
     zero_y = map_pt(min_x, 0.0)[1]
-    d.rectangle((gx0, zero_y, gx1, gy1), fill=(14, 78, 148, 128))
-    d.line((gx0, zero_y, gx1, zero_y), fill=(125, 211, 252, 215), width=2)
+    d.rectangle((gx0, zero_y, gx1, gy1), fill=(12, 72, 142, 152 if hero else 128))
+    d.line((gx0, zero_y, gx1, zero_y), fill=(125, 211, 252, 235), width=3 if hero else 2)
 
     s_pts = [map_pt(px, py) for px, py in pts_raw]
     poly = [(s_pts[0][0], zero_y), *s_pts, (s_pts[-1][0], zero_y)]
-    d.polygon(poly, fill=(10, 56, 112, 165))
+    d.polygon(poly, fill=(8, 48, 102, 185 if hero else 165))
     land_poly = [(gx0, gy1), *s_pts, (gx1, gy1)]
-    d.polygon(land_poly, fill=(46, 64, 83, 236))
-    d.line(s_pts, fill=(125, 211, 252, 110), width=3)
+    d.polygon(land_poly, fill=(44, 62, 82, 244))
+    d.line(s_pts, fill=(125, 211, 252, 120), width=3)
+
+    banks = spec.get("banks")
+    if isinstance(banks, (list, tuple)) and len(banks) >= 2:
+        fb_bank = font_bold(26 if hero else 21)
+        d.text((gx0 + 6, max(y0 + 78, zero_y - 12)), str(banks[0]), font=fb_bank, fill=(255, 255, 255, 250),
+               anchor="ls", stroke_width=3, stroke_fill=(0, 0, 0, 230))
+        rw_b = d.textlength(str(banks[1]), font=fb_bank)
+        d.text((gx1 - 6 - rw_b, max(y0 + 78, zero_y - 12)), str(banks[1]), font=fb_bank, fill=(255, 255, 255, 250),
+               anchor="ls", stroke_width=3, stroke_fill=(0, 0, 0, 230))
+
     prog = clamp(progress, 0.35, 1.0)
     drawn = [s_pts[0]]
     segs = [math.hypot(b[0] - a[0], b[1] - a[1]) for a, b in zip(s_pts, s_pts[1:])]
@@ -604,15 +623,82 @@ def draw_cross_section_card(frame: Image.Image, spec: dict, progress: float = 1.
             drawn.append((a[0] + (b[0] - a[0]) * r_u, a[1] + (b[1] - a[1]) * r_u))
             break
     if len(drawn) >= 2:
-        d.line(drawn, fill=(255, 214, 46, 255), width=5)
+        d.line(drawn, fill=(255, 214, 46, 255), width=6 if hero else 5)
+
+    tower = str(spec.get("landmark_tower") or "").strip().lower()
+    if tower in ("tokyo_tower", "skytree"):
+        t_h = 333.0 if tower == "tokyo_tower" else 634.0
+        deepest_x, deepest_y = min(pts_raw, key=lambda p: p[1])
+        bx_t, by_base = map_pt(deepest_x, deepest_y)
+        _, by_top = map_pt(deepest_x, deepest_y + t_h)
+        th_px = max(28.0, by_base - by_top)
+        bw_t = max(16.0, th_px * 0.28)
+        # Red-and-white Tokyo Tower silhouette inside the seabed trench!
+        t_col = (245, 52, 38, 248) if tower == "tokyo_tower" else (180, 228, 255, 245)
+        t_poly = [
+            (bx_t - bw_t, by_base),
+            (bx_t - bw_t * 0.28, by_base - th_px * 0.55),
+            (bx_t - 3.0, by_top),
+            (bx_t + 3.0, by_top),
+            (bx_t + bw_t * 0.28, by_base - th_px * 0.55),
+            (bx_t + bw_t, by_base),
+        ]
+        d.polygon(t_poly, fill=t_col, outline=(255, 255, 255, 245), width=2)
+        for band_f in (0.32, 0.62, 0.82):
+            yb = by_base - th_px * band_f
+            hw_b = bw_t * (1.0 - band_f * 0.78)
+            d.line((bx_t - hw_b, yb, bx_t + hw_b, yb), fill=(255, 255, 255, 250), width=4)
+        ft_lbl = font_bold(28 if hero else 21)
+        t_name = "東京タワー 333m" if tower == "tokyo_tower" else "スカイツリー 634m"
+        tw_n = d.textlength(t_name, font=ft_lbl)
+        d.text((clamp(bx_t - tw_n / 2.0, gx0 + 8, gx1 - tw_n - 8), max(zero_y + 28, by_top - 10)),
+               t_name, font=ft_lbl, fill=(255, 255, 255, 255), anchor="ls", stroke_width=4, stroke_fill=(0, 0, 0, 240))
+        head_water = round(-deepest_y - t_h)
+        if hero and head_water >= 30 and by_top > zero_y + 38:
+            d.line((bx_t, zero_y + 4, bx_t, by_top - 34), fill=(255, 232, 56, 235), width=3)
+            hw_txt = f"頭上にまだ海{head_water}m！"
+            f_hw = font_bold(26)
+            tw_hw = d.textlength(hw_txt, font=f_hw)
+            d.text((clamp(bx_t - tw_hw / 2.0, gx0 + 10, gx1 - tw_hw - 10), (zero_y + by_top) / 2.0 + 6),
+                   hw_txt, font=f_hw, fill=(255, 235, 59, 255), anchor="ls", stroke_width=4, stroke_fill=(0, 0, 0, 240))
+
+    ref_pier = spec.get("ref_pier") if isinstance(spec.get("ref_pier"), dict) else None
+    if ref_pier and isinstance(ref_pier.get("depth"), (int, float)):
+        p_dep = float(ref_pier["depth"])
+        px_p = gx0 + (gx1 - gx0) * float(ref_pier.get("x_frac", 0.22))
+        _, py_p = map_pt(min_x, p_dep)
+        d.rectangle((px_p - 12, zero_y - 18, px_p + 12, py_p), fill=(235, 242, 250, 242), outline=(15, 23, 42, 240), width=2)
+        fp_l = font_bold(25 if hero else 20)
+        d.text((px_p + 18, py_p + 8), str(ref_pier.get("label") or f"橋脚 {int(p_dep)}m"),
+               font=fp_l, fill=(224, 242, 254, 255), anchor="ls", stroke_width=3, stroke_fill=(0, 0, 0, 235))
+
+    fault = spec.get("fault") if isinstance(spec.get("fault"), dict) else None
+    if fault:
+        fx_f = gx0 + (gx1 - gx0) * float(fault.get("x_frac", 0.56))
+        zig = [(fx_f + ((-1) ** k) * 10, zero_y + 24 + k * ((gy1 - zero_y - 30) / 7.0)) for k in range(8)]
+        d.line(zig, fill=(255, 38, 38, 250), width=6)
+        ff_l = font_bold(28 if hero else 21)
+        fl_txt = str(fault.get("label") or "活断層・中央構造線")
+        d.text((min(gx1 - d.textlength(fl_txt, font=ff_l) - 8, fx_f + 16), gy1 - 54),
+               fl_txt, font=ff_l, fill=(255, 110, 110, 255), anchor="ls", stroke_width=4, stroke_fill=(0, 0, 0, 240))
+
+    tunnel = spec.get("tunnel") if isinstance(spec.get("tunnel"), dict) else None
+    if tunnel and isinstance(tunnel.get("depth"), (int, float)):
+        _, ty_t = map_pt(min_x, float(tunnel["depth"]))
+        for seg_x in range(int(gx0 + 16), int(gx1 - 24), 28):
+            d.line((seg_x, ty_t, min(gx1 - 12, seg_x + 16), ty_t), fill=(56, 228, 255, 245), width=6)
+        ftu = font_bold(28 if hero else 21)
+        tu_lbl = str(tunnel.get("label") or f"海底下 {abs(int(tunnel['depth']))}m")
+        d.text((gx0 + 14, max(zero_y + 34, ty_t - 12)), tu_lbl, font=ftu, fill=(125, 242, 255, 255),
+               anchor="ls", stroke_width=4, stroke_fill=(0, 0, 0, 240))
 
     if marker and isinstance(marker.get("depth"), (int, float)):
         my = map_pt(min_x, float(marker["depth"]))[1]
-        d.line((gx0, my, gx1, my), fill=(255, 68, 68, 230), width=3)
+        d.line((gx0, my, gx1, my), fill=(255, 68, 68, 235), width=4 if hero else 3)
         mlbl = str(marker.get("label") or f"{marker['depth']}m")
-        fm = font_bold(23)
-        d.text((gx0 + 12, max(gy0 + 20, my - 8)), mlbl, font=fm, fill=(255, 138, 128, 255), anchor="ls",
-               stroke_width=3, stroke_fill=(0, 0, 0, 235))
+        fm = font_bold(34 if hero else 23)
+        d.text((gx0 + 14, max(gy0 + 26, my - 10)), mlbl, font=fm, fill=(255, 152, 138, 255), anchor="ls",
+               stroke_width=4 if hero else 3, stroke_fill=(0, 0, 0, 240))
     return Image.alpha_composite(frame, layer)
 
 
@@ -1172,7 +1258,8 @@ class ChiriEngine:
         min_badge_y = 386 if is_hook_scene else 462
         if isinstance(mspec.get("cross_section"), dict) and badge_alpha > 0.05:
             frame = draw_cross_section_card(frame, mspec["cross_section"], progress=u)
-            placed_boxes.append((170, 452, 910, 830))
+            cs_bot = 1160 if str(mspec["cross_section"].get("mode") or "").lower() == "hero" else 830
+            placed_boxes.append((166, 446, 914, cs_bot))
         if badge_alpha > 0.02:
             for badge in mspec.get("badges") or ():
                 fin = 0.0 if is_hook_scene else float(badge.get("fade_in", 0.0))

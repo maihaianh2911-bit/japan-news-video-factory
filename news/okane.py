@@ -420,8 +420,12 @@ def _draw_callouts(img: Image.Image, circle=None, arrow=None, t_local: float = 1
     xs: list[float] = []
     ys: list[float] = []
 
-    if circle and len(circle) == 4:
-        cx, cy, rx, ry = circle
+    if circle and len(circle) in (3, 4):
+        if len(circle) == 3:
+            cx, cy, r_raw = circle
+            rx, ry = float(r_raw), float(r_raw) * (iw / max(1.0, float(ih)))
+        else:
+            cx, cy, rx, ry = circle
         prx, pry = rx * pulse, ry * pulse
         box_out = (round((cx - prx) * sw), round((cy - pry) * sh), round((cx + prx) * sw), round((cy + pry) * sh))
         pad_c = 16 * SS
@@ -825,10 +829,24 @@ def _build_okane_timeline(beats, release, photos, intervals, captions):
             continue
 
         first_real_idx = next((idx for idx, cand in enumerate(b_photos) if not _is_diagram_photo(cand)), None)
+        resolved_lines = [
+            ph.line if (getattr(ph, "line", -1) >= 0 and ph.line < len(bt)) else (p_i * len(bt) // len(b_photos))
+            for p_i, ph in enumerate(b_photos)
+        ]
+        line_counts: dict[int, int] = {}
+        for li_r in resolved_lines:
+            line_counts[li_r] = line_counts.get(li_r, 0) + 1
+        seen_per_line: dict[int, int] = {}
 
         for p_i, ph in enumerate(b_photos):
-            ln_idx = ph.line if (getattr(ph, "line", -1) >= 0 and ph.line < len(bt)) else (p_i * len(bt) // len(b_photos))
-            st = s_start if p_i == 0 else bt[ln_idx][0]
+            ln_idx = resolved_lines[p_i]
+            l_st, l_en = bt[ln_idx] if bt else (s_start, s_end)
+            if ln_idx == 0:
+                l_st = s_start
+            cnt_ln = max(1, line_counts.get(ln_idx, 1))
+            sub_i = seen_per_line.get(ln_idx, 0)
+            seen_per_line[ln_idx] = sub_i + 1
+            st = s_start if p_i == 0 else (l_st + max(0.0, l_en - l_st) * (sub_i / cnt_ln))
             fx, fy = ph.focus if getattr(ph, "focus", None) else (0.5, 0.45)
             fit_m = getattr(ph, "fit", "cover") or "cover"
             mv = _resolve_move(getattr(ph, "move", ""), move_cursor)

@@ -3012,9 +3012,10 @@ def k1_safety_problems(data, extra_text=""):
                             problems.append(f'final line: Channel 1 ピーク切り law bans dragging into cemetery eulogy {eu_bad!r} (cut sharply at the historical climax)')
                 is_listicle = "選" in (data.get("title") or "")
                 spoken_dialogue_cnt = sum(1 for _, _, t in all_spoken if ("「" in t or "『" in t))
-                if not is_listicle and spoken_dialogue_cnt < 3:
+                min_k1_quotes = 1 if v4_k1 else 3
+                if not is_listicle and spoken_dialogue_cnt < min_k1_quotes:
                     problems.append(
-                        f'Channel 1 narrative drama requires >= 3 lines with direct 「dialogue」 exchanges across the script '
+                        f'Channel 1 narrative drama requires >= {min_k1_quotes} line(s) with direct 「dialogue」/『document』 quotes across the script '
                         f'(got {spoken_dialogue_cnt}; dramatize real spoken clashes instead of textbook summaries)'
                     )
                 if data.get("stage") == "render":
@@ -4115,17 +4116,22 @@ def load_story(path, pictures=None):
                             and pick.get("fit") != "cover"
                             and float(entry.get("width") or 1920) > float(entry.get("height") or 1080) * 0.88):
                         fh = STAGE_4_3_H
+                    def_foc = (0.5, 0.34) if release.style == "yasei" else (0.5, 0.5)
+                    foc_t = tuple(pick.get("focus", def_foc))
+                    is_yasei_contain = (release.style == "yasei" and pick.get("fit") == "contain")
                     footage = Footage(Path(pictures) / entry["file"], float(pick.get("start", 0.0)),
                                       float(pick.get("seconds", 6.0)) + 0.6, W, fh,
-                                      tuple(pick.get("focus", (0.5, 0.5))),
-                                      None if tone == "color" else lambda picture, tone=tone: toned(picture, tone))
+                                      foc_t,
+                                      None if tone == "color" else lambda picture, tone=tone: toned(picture, tone),
+                                      contain=is_yasei_contain)
                     f_img = footage.frame(len(footage.files) // 2)
                     if "fit" in pick:
                         f_img.info["explicit_fit"] = pick["fit"]
                     photos[index].append(Photo(f_img, entry["page"],
                                                entry["title"].removeprefix("File:"),
                                                entry.get("artist") or "Wikimedia Commons", entry.get("license", ""),
-                                               entry.get("license_url", ""), (0.5, 0.5), pick.get("fit", "cover"), "hold", False,
+                                               entry.get("license_url", ""), foc_t, pick.get("fit", "cover"),
+                                               pick.get("move", "") if release.style in ("yasei", "okane") else "hold", False,
                                                footage, role=pick.get("role", ""), line=line, note=pick.get("note", "")))
                     continue
                 with Image.open(Path(pictures) / entry["file"]) as original:

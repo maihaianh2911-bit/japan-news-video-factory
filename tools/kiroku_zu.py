@@ -719,22 +719,22 @@ def kurashi(spec):
         page = base.copy()
         layer = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0))
         d = ImageDraw.Draw(layer)
-        # Safe-Zone locked Washi-and-Sumi scroll panel inside x = 44..888 (< 920 right-rail), y = 478..1172
-        px0, py0, px1, py1 = 44 * S, 478 * S, 888 * S, 1172 * S
+        # Cinema v4.0 centered Washi-and-Sumi scroll panel at cx = 540 inside x = 166..914 (< 920 right-rail), y = 478..1172
+        px0, py0, px1, py1 = 166 * S, 478 * S, 914 * S, 1172 * S
         cx_ku = (px0 + px1) // 2
-        ix0, ix1 = 68 * S, 864 * S
-        tx_l, tx_r = 88 * S, 844 * S
+        ix0, ix1 = 186 * S, 894 * S
+        tx_l, tx_r = 204 * S, 876 * S
         d.rounded_rectangle((px0, py0, px1, py1), 22 * S, fill=(28, 22, 16, 238), outline=(*GOLD, 215), width=3 * S)
         d.rounded_rectangle((px0 + 10 * S, py0 + 10 * S, px1 - 10 * S, py1 - 10 * S), 16 * S,
                             outline=(220, 184, 108, 95), width=2 * S)
         # Heading banner at top of panel
         hy = 528 * S
         d.rounded_rectangle((ix0, 496 * S, ix1, 560 * S), 10 * S, fill=(146, 26, 20, 245))
-        h_sz = next((sz for sz in range(40, 24, -2) if display(sz * S).getlength(heading) <= 756 * S), 24)
+        h_sz = next((sz for sz in range(40, 22, -2) if display(sz * S).getlength(heading) <= 680 * S), 22)
         d.text((cx_ku, hy), heading, font=display(h_sz * S), fill=(255, 248, 231, 255), anchor="mm")
 
         if mode == "madori" and rooms:
-            rx0, ry0, rx1, ry1 = 76 * S, 586 * S, 856 * S, (1096 if foot_note else 1134) * S
+            rx0, ry0, rx1, ry1 = 194 * S, 586 * S, 886 * S, (1096 if foot_note else 1134) * S
             rw, rh = rx1 - rx0, ry1 - ry0
             for idx, rm in enumerate(rooms):
                 appear = out_cubic((moment - 0.12 - idx * 0.28) / 0.45)
@@ -786,11 +786,11 @@ def kurashi(spec):
                 edo_txt = row.get("edo", "")
                 mod_txt = row.get("modern", "")
                 mid_y = (cy0 + cy1) // 2 - (12 * S if "share" in row else 0)
-                lsz = next((sz for sz in range(36, 23, -2) if display(sz * S).getlength(lbl_txt) <= 350 * S), 23)
+                lsz = next((sz for sz in range(36, 22, -2) if display(sz * S).getlength(lbl_txt) <= 316 * S), 22)
                 d.text((tx_l, mid_y), lbl_txt, font=display(lsz * S),
                        fill=(*IVORY, round(255 * appear)), anchor="lm", stroke_width=3 * S, stroke_fill=(12, 9, 7, round(245 * appear)))
                 val_str = f"{edo_txt} → {mod_txt}" if edo_txt and mod_txt else (mod_txt or edo_txt)
-                vsz = next((sz for sz in range(40, 23, -2) if display(sz * S).getlength(val_str) <= 390 * S), 23)
+                vsz = next((sz for sz in range(38, 22, -2) if display(sz * S).getlength(val_str) <= 332 * S), 22)
                 vcol = (255, 214, 92) if accent else (246, 228, 178)
                 d.text((tx_r, mid_y), val_str, font=display(vsz * S),
                        fill=(*vcol, round(255 * appear)), anchor="rm", stroke_width=4 * S, stroke_fill=(12, 9, 7, round(245 * appear)))
@@ -807,7 +807,7 @@ def kurashi(spec):
         if foot_note:
             f_ap = ease((moment - 0.55) / 0.4)
             if f_ap > 0:
-                fsz = next((sz for sz in range(29, 20, -1) if display(sz * S).getlength(foot_note) <= 780 * S), 20)
+                fsz = next((sz for sz in range(28, 19, -1) if display(sz * S).getlength(foot_note) <= 696 * S), 19)
                 d.text((cx_ku, 1134 * S), foot_note, font=display(fsz * S),
                        fill=(242, 222, 168, round(245 * f_ap)), anchor="mm")
 
@@ -839,16 +839,16 @@ def jintai_zu(spec):
         page = base.copy()
         layer = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0))
         d = ImageDraw.Draw(layer)
-        # Safe-Zone locked clinical biometric grid panel inside x = 44..888 (< 920 right-rail), y = 478..1172
-        px0, py0, px1, py1 = 44 * S, 478 * S, 888 * S, 1172 * S
+        # Cinema v4.0 centered clinical biometric grid panel at cx = 540 inside x = 166..914 (< 920 right-rail), y = 478..1172
+        px0, py0, px1, py1 = 166 * S, 478 * S, 914 * S, 1172 * S
         cx_zu = (px0 + px1) // 2
-        ix0, ix1 = 68 * S, 864 * S
-        tx_l, tx_r = 88 * S, 844 * S
+        ix0, ix1 = 186 * S, 894 * S
+        tx_l, tx_r = 204 * S, 876 * S
         d.rounded_rectangle((px0, py0, px1, py1), 22 * S, fill=(9, 25, 32, 242), outline=(79, 240, 200, 215), width=3 * S)
         for gx in range(px0 + 88 * S, px1, 88 * S):
             d.line((gx, py0 + 70 * S, gx, py1 - 14 * S), fill=(79, 240, 200, 22), width=2)
         d.rounded_rectangle((ix0, 496 * S, ix1, 560 * S), 10 * S, fill=(15, 118, 110, 248))
-        h_sz = next((sz for sz in range(40, 24, -2) if gothic(sz * S).getlength(heading) <= 756 * S), 24)
+        h_sz = next((sz for sz in range(40, 22, -2) if gothic(sz * S).getlength(heading) <= 680 * S), 22)
         d.text((cx_zu, 528 * S), heading, font=gothic(h_sz * S), fill=(236, 254, 255, 255), anchor="mm")
 
         count = max(1, min(4, len(rows)))

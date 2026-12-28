@@ -54,7 +54,7 @@ class Footage:
     denoising and crispness, 30 a second, loaded on demand."""
     RATE, ROOM = 30, 1.14
 
-    def __init__(self, source, start, seconds, width, height, focus=(0.5, 0.5), tone=None):
+    def __init__(self, source, start, seconds, width, height, focus=(0.5, 0.5), tone=None, contain=False):
         import re
         import subprocess
         import tempfile
@@ -86,9 +86,14 @@ class Footage:
                         seconds = max(1.6, (best_b - best_a) - pad_a - pad_b)
 
         wide, tall = round(width * self.ROOM / 2) * 2, round(height * self.ROOM / 2) * 2
-        grade = (f"scale={wide}:{tall}:force_original_aspect_ratio=increase,"
-                 f"crop={wide}:{tall}:(iw-{wide})*{focus[0]:.3f}:(ih-{tall})*{focus[1]:.3f},"
-                 "hqdn3d=1.2:1.2:2.5:2.5,unsharp=3:3:0.45")
+        if contain:
+            grade = (f"scale={width}:{height}:force_original_aspect_ratio=decrease,"
+                     f"pad={width}:{height}:(ow-iw)/2:(oh-ih)/2:color=0x060a10,"
+                     "hqdn3d=1.2:1.2:2.5:2.5,unsharp=3:3:0.45")
+        else:
+            grade = (f"scale={wide}:{tall}:force_original_aspect_ratio=increase,"
+                     f"crop={wide}:{tall}:(iw-{wide})*{focus[0]:.3f}:(ih-{tall})*{focus[1]:.3f},"
+                     "hqdn3d=1.2:1.2:2.5:2.5,unsharp=3:3:0.45")
         subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", f"{start:.2f}", "-t",
                         f"{seconds:.2f}", "-i", str(source),
                         "-vf", f"framerate=fps={self.RATE}:interp_start=0:interp_end=255:scene=8.2,{grade}", "-q:v", "3",

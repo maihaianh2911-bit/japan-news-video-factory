@@ -483,9 +483,23 @@ def _build_yasei_timeline(beats, release, photos, intervals, captions):
             photo_cursor += n_pics
         if not b_photos:
             continue
+        resolved_lines = [
+            ph.line if (getattr(ph, "line", -1) >= 0 and ph.line < len(bt)) else (p_i * len(bt) // len(b_photos))
+            for p_i, ph in enumerate(b_photos)
+        ]
+        line_counts: dict[int, int] = {}
+        for li_r in resolved_lines:
+            line_counts[li_r] = line_counts.get(li_r, 0) + 1
+        seen_per_line: dict[int, int] = {}
         for p_i, ph in enumerate(b_photos):
-            ln_idx = ph.line if (getattr(ph, "line", -1) >= 0 and ph.line < len(bt)) else (p_i * len(bt) // len(b_photos))
-            st = s_start if p_i == 0 else bt[ln_idx][0]
+            ln_idx = resolved_lines[p_i]
+            l_st, l_en = bt[ln_idx] if bt else (s_start, s_end)
+            if ln_idx == 0:
+                l_st = s_start
+            cnt_ln = max(1, line_counts.get(ln_idx, 1))
+            sub_i = seen_per_line.get(ln_idx, 0)
+            seen_per_line[ln_idx] = sub_i + 1
+            st = s_start if p_i == 0 else (l_st + max(0.0, l_en - l_st) * (sub_i / cnt_ln))
             # Head-safe default vertical focus (fy=0.34) prevents tall bird/animal necks & heads from being decapitated at WIN_TOP
             fx, fy = ph.focus if getattr(ph, "focus", None) else (0.5, 0.34)
             fit_m = getattr(ph, "fit", "cover") or "cover"
