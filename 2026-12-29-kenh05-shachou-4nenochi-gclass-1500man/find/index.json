@@ -1,0 +1,188 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/kagaku-scifi-tension.mp3",
+  "results": [
+   {
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "description": "kept in the repository: stories/media/music/kagaku-scifi-tension.mp3",
+    "file": "1-1.mp3",
+    "seconds": 90.0
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "file:stories/media/2026-12-29-kenh05-shachou-4nenochi-gclass-1500man/shot_01.jpg",
+  "results": [
+   {
+    "title": "shot_01.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-29-kenh05-shachou-4nenochi-gclass-1500man/shot_01.jpg",
+    "file": "2-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "file:stories/media/2026-12-29-kenh05-shachou-4nenochi-gclass-1500man/shot_02.jpg",
+  "results": [
+   {
+    "title": "shot_02.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-29-kenh05-shachou-4nenochi-gclass-1500man/shot_02.jpg",
+    "file": "3-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 4,
+  "query": "file:stories/media/2026-12-29-kenh05-shachou-4nenochi-gclass-1500man/shot_03.png",
+  "results": [
+   {
+    "title": "shot_03.png",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-29-kenh05-shachou-4nenochi-gclass-1500man/shot_03.png",
+    "file": "4-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "file:stories/media/2026-12-29-kenh05-shachou-4nenochi-gclass-1500man/shot_05.png",
+  "results": [
+   {
+    "title": "shot_05.png",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-29-kenh05-shachou-4nenochi-gclass-1500man/shot_05.png",
+    "file": "5-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "file:stories/media/2026-12-29-kenh05-shachou-4nenochi-gclass-1500man/shot_07.jpg",
+  "results": [
+   {
+    "title": "shot_07.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-29-kenh05-shachou-4nenochi-gclass-1500man/shot_07.jpg",
+    "file": "6-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 7,
+  "query": "file:stories/media/2026-12-29-kenh05-shachou-4nenochi-gclass-1500man/shot_10.png",
+  "results": [
+   {
+    "title": "shot_10.png",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-29-kenh05-shachou-4nenochi-gclass-1500man/shot_10.png",
+    "file": "7-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 8,
+  "query": "file:stories/media/2026-12-29-kenh05-shachou-4nenochi-gclass-1500man/shot_11.png",
+  "results": [
+   {
+    "title": "shot_11.png",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-29-kenh05-shachou-4nenochi-gclass-1500man/shot_11.png",
+    "file": "8-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 9,
+  "query": "file:stories/media/2026-12-29-kenh05-shachou-4nenochi-gclass-1500man/shot_15.png",
+  "results": [
+   {
+    "title": "shot_15.png",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-29-kenh05-shachou-4nenochi-gclass-1500man/shot_15.png",
+    "file": "9-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 10,
+  "query": "file:stories/media/2026-12-29-kenh05-shachou-4nenochi-gclass-1500man/shot_19.png",
+  "results": [
+   {
+    "title": "shot_19.png",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-29-kenh05-shachou-4nenochi-gclass-1500man/shot_19.png",
+    "file": "10-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 11,
+  "query": "file:stories/media/2026-12-29-kenh05-shachou-4nenochi-gclass-1500man/shot_20.png",
+  "results": [
+   {
+    "title": "shot_20.png",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-29-kenh05-shachou-4nenochi-gclass-1500man/shot_20.png",
+    "file": "11-1.jpg"
+   }
+  ]
+ }
+]
