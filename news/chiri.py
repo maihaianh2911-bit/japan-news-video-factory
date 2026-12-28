@@ -1406,6 +1406,7 @@ class ChiriEngine:
                                                 is_hook_scene=(index == 0), badge_alpha=1.0 - fade_in)
                 cr_raw = (getattr(p, "creator", "") or "Wikimedia Commons").strip()
                 pg_raw = str(getattr(p, "page", "") or "")
+                lic_raw = str(getattr(p, "license", "") or "").strip()
                 if (
                     pg_raw.startswith("local:")
                     or cr_raw in ("Local", "Cinema v3.1", "Cinema v3.2")
@@ -1413,10 +1414,12 @@ class ChiriEngine:
                     or "オリジナル図解" in cr_raw
                 ):
                     credit = f"図解・映像：編集部作成 / {voice_cr}"
+                elif cr_raw in ("イメージ画像", "イメージ映像", "元動画") or (not pg_raw and not lic_raw):
+                    credit = f"写真：{cr_raw} / {voice_cr}"
                 else:
                     if len(cr_raw) > 26:
                         cr_raw = cr_raw[:25].rstrip() + "…"
-                    credit = f"写真：{cr_raw} ({p.license or 'CC'}) / {voice_cr}"
+                    credit = f"写真：{cr_raw} ({lic_raw or 'CC'}) / {voice_cr}"
                 return _render_inset_photo_card(base_map, p, pu, pop_alpha=fade_in), credit
 
         base_map = self.render_map_view(effective_mspec or {}, map_u, t_abs, is_hook_scene=(index == 0))

@@ -183,3 +183,30 @@ Toàn bộ giao diện `Cinema v4.0` căn tâm `cx = 540` (`x < 914..920px` né 
      - Thực thi **`Binary Polygon Reset`** (mỗi cảnh chỉ bật tối đa `2` màu đối cực, tắt các tỉnh ngoài câu đọc về nền trầm) và khi vẽ mũi tên `arrows` nối 2 điểm gần nhau `< 10km` (`神奈川宿 ➔ 横浜`) bắt buộc zoom cận `z >= 10, km <= 25` để mũi tên dài `>= 150px`: Đỏ hồng cho 3 tỉnh cổ biến mất (`仙台県・名古屋県・金沢県`) + `inset_photo_card` thành cổ → Đối cực **Vàng Tây Nam `薩長土肥`** vs **Đỏ Đông Bắc `戊辰戦争`** → **`九州 7/7` Xanh ngọc trùng tên `100%`** đối lập **`関東` chỉ duy nhất `千葉県` Xanh ngọc** → Shot cuối mở lại `47都道府県`!
   2. *Khuôn Nghịch lý Eo biển / Hạ tầng (`豊予海峡 14km`)*: Tam giác vàng **`50–55%` 2D GIS + `20–25%` `Hero Cross-Section` (`y = 448..1156`, dựng silhouette Tháp Tokyo `333m` / lớp `fault` & `tunnel`, chữ `>= 38px`) + `20–25%` `inset_photo_card` thực địa**; khe hẹp `< 20km` ghim `<= 2` badges lùi sâu vào đất liền chống đè chữ.
   3. *Khuôn Ranh giới chia đôi Đô thị / Nước Nhật (`50Hz/60Hz`)*: Vệt ranh giới phát sáng cắt đôi bản đồ + nhấp nháy 2 miền màu đối cực + `inset_photo_card` vật chứng thực địa tại biên giới.
+
+---
+
+## PHẦN III — BẢNG KHÓA CHỐNG TÁI PHẠM THỰC CHIẾN (KHÓA CỨNG TỪ `date >= 2026-12-30`)
+
+Tổng hợp toàn bộ các lỗi thực chiến đã phát hiện và khóa cứng vào code (`news/jp_wrap.py`, `news/render.py`, `news/kotoba.py`, `news/ura.py`, `news/chiri.py`, `news/custom.py` và `tools/video_issue_test.py`) để mọi video tương lai không bao giờ lặp lại:
+
+1. **Khóa Ảnh Mở Đầu `0.0s` & Lọc Niên Đại / Thương Hiệu Thực Địa (`custom.py` + Luật Tìm Ảnh)**
+   - **Kênh 1 (`magazine`) & các kênh nhân vật**: Shot mở đầu `0.0s` (`cover.jpg`) của bài về nhân vật/đời người **bắt buộc phải có con người/chân dung chủ thể** (tuyệt đối cấm mở đầu bằng tờ tiền hay đồ vật vô tri); bài thời **Chiêu Hòa (`昭和`)** cấm tuyệt đối kéo nhầm tranh khắc gỗ `浮世絵 / 広重 / 北斎` thời Edo.
+   - **Kênh 3 (`jintai`)**: Cấm ảnh mô hình não màu pastel sặc sỡ kiểu sách giáo khoa thiếu nhi; `100%` giải phẫu khóa thẩm mỹ **`3D Translucent Blue-Cyan Glass Anatomy`** nền đen `#050a14` đồng nhất toàn bài.
+   - **Kênh 4 (`yasei`)**: Với loài đặc hữu nhạy cảm ngoại hình (như **`シマエナガ`** Hokkaido — đầu trắng muốt `100%` như viên bánh dày tuyết), cấm kéo nhầm clip loài họ hàng có sọc đen trên trán (`エナガ` Honshu) hoặc dùng ảnh crop phóng đại bị bệt lông.
+   - **Kênh 6 (`showa_cinema`)**: Cấm lọt ảnh đường phố hiện đại thập niên `2010s–2020s` (như tình nguyện viên mặc áo phản quang xanh nõn chuối `crossing guards`, xe hơi đời mới) và cấm máy Gacha có bảng giá số giả/sai mệnh giá với lời thoại (`20円` vs `100円`).
+   - **Kênh 8 (`edo`)**: Bài món nóng ban đêm (`夜鳴きそば / 温そば`) cấm kéo nhầm ảnh mì lạnh hiện đại trên mẹt tre (`ざるそば / 戸隠そば`).
+   - **Kênh 9 (`shoku`)**: Cấm lọt bao bì thương hiệu siêu thị nước ngoài (`BIO-EMMENTALER`, `REWE`, `Carrefour`...) và cấm giao AI vẽ nhãn thực phẩm có chữ Nhật (bắt buộc dùng macro thực phẩm trơn `無文字構図` `5200K` + thẻ `JAS` vẽ bằng code `depth: false`).
+
+2. **Khóa Safe-Zone, Bố Cục Đầu Nhân Vật & Độ Tương Phản Chữ (`ura.py`, `kotoba.py`, `chiri.py`, `okane.py`)**
+   - **Kênh 5 (`ura`)**: Bắt buộc khai báo rõ **`top_lead` (`<= 22` ký tự, 1 dòng)** và **`top_box` (`<= 19` ký tự, 1 dòng)** trong `scenes[0].ura` khi vào `stage: "find" / "render"` để biển đỏ–đen ghim gọn 1 hàng ở `y = 192..308`, kết hợp `body_panel=True` hạ khung tranh Cảnh 2..6 xuống `+58px` để không bao giờ chạm trán nhân vật.
+   - **Kênh 7 (`okane`)**: Mọi thẻ mẫu vật giấy tờ (`運転免許証`, bảng biểu) bắt buộc dựng full-bleed `9:16` (`1080×1920`) bằng Pillow/Skia; tọa độ vòng khoanh đỏ `okane.circle` phải khớp chính xác ô dữ liệu đang đọc (`中型車は中型車(8t)に限る`, `旧普通免許`), nằm gọn trong 2 vùng sạch `y = 260..540` hoặc `y = 580..1080`.
+   - **Kênh 12 (`kotoba`)**: Khóa cứng `Character Anchor` đồng nhất độ tuổi/ngoại hình xuyên suốt toàn bài (bài quý ông `40代・50代` không được lọt nhân vật thanh niên `20代` ở các cảnh giữa/cuối) và đặt `100%` gương mặt + đạo cụ trong **`Upper-Third y = 200..780`**.
+   - **Kênh 13 (`otona`)**: Phụ đề Mincho trắng ở Cảnh 2..6 luôn có lớp đệm mờ màu mực tàu `炭色` bán trong suốt (`kotoba.py`), đảm bảo đọc sắc nét `100%` kể cả khi nền là áo sơ-mi trắng hay giấy Washi sáng.
+   - **Kênh 14 (`chiri`)**: Trên `Hero Cross-Section` có silhouette Tháp Tokyo `333m`, nhãn `東京タワー 333m` đặt ngang thân tháp đỏ còn nhãn khoảng nước dư (`頭上にまだ海127m！`) tách riêng lên vùng nước phía trên đỉnh tháp; với ảnh minh họa local `イメージ画像`, ghi sạch `写真：イメージ画像 / VOICEVOX:青山龍星` (**cấm in giả `(CC)`** khi không phải ảnh giấy phép Creative Commons).
+
+3. **Khóa Luật Ngắt Dòng Phụ Đề Tiếng Nhật Chuẩn Đài Truyền Hình (`jp_wrap.py` & `render.py`)**
+   - **Cấm tuyệt đối xé đôi cụm số + đơn vị + hậu tố**: `5％前後`, `2t車`, `4t車`, `1兆5200億円`, `20万円分`, `1円玉8枚分`, `100円玉`, `4時間目`, `2017年3月以降`, `2007年6月1日`, `3年10ヶ月`.
+   - **Cấm tuyệt đối xé đôi từ vựng & tên phụ gia thực phẩm**: `はちみつ`, `ではなく`, `ではない`, `から揚げ`, `果糖ぶどう糖液糖`, `ぶどう糖果糖液糖`, `異性化液糖`, `プロセスチーズ`, `ナチュラルチーズ`.
+   - **Cấm ký tự Kinsoku & trợ từ phụ đứng đầu dòng 2 (`NO_START`)**: Dấu chấm giữa `・`, dấu câu `、。！？）」』％` và các trợ từ phụ `すら / さえ / だけ / しか / ばかり / なのに / より` (`チーズとすら`, `14キロなのに`, `男の前でだけ`) bắt buộc dính liền vào từ đứng trước, đồng thời mở điểm ngắt tự nhiên ngay sau `〜だけ / 〜すら / 〜さえ` để chia 2 dòng cân đối (`11 / 11` ký tự, không bao giờ lệch `5 / 17`).
+

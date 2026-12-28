@@ -22,27 +22,32 @@ LOCKED_SPAN_RE = re.compile(
     r"「[^」\n]{1,14}」|『[^』\n]{1,14}』"
     # Kana words whose internal syllables (`の/や/と/が/は/に`) trick BudouX or particle heuristics
     r"|きのこ|キノコ|たくあん|タクアン|たけのこ|タケノコ|たまご|タマゴ|たらこ|タラコ|たばこ|タバコ"
-    r"|はちみつ|ハチミツ|しょうゆ|みりん|わさび|からし|とうふ|うどん|そば|ではなく|ではない"
+    r"|はちみつ|ハチミツ|しょうゆ|みりん|わさび|からし|とうふ|うどん|そば|から揚げ|唐揚げ|ではなく|ではない"
+    r"|果糖ぶどう糖液糖|ぶどう糖果糖液糖|高果糖液糖|異性化液糖|プロセスチーズ|ナチュラルチーズ"
     r"|みかん|ミカン|りんご|リンゴ|いちご|イチゴ|しめじ|えのき|まいたけ|なめこ|わかめ|ひじき|きなこ|あんこ"
     r"|おやつ|おなか|からだ|こころ|いのち|ひとり|ふたり|ふるさと|てのひら|手のひら|足の裏|目の前|女の子|男の子"
     r"|子ども(?:たち|達)?|子供(?:たち|達)?|おとな|大人(?:たち|達)?"
     r"|うっかり|しっかり|ゆっくり|はっきり|ぴったり|そっくり|ぎっしり|すっきり|たっぷり|こっそり|ばっちり"
-    r"|やっぱり|やはり|いきなり|そのまま|このまま|あのまま|どのくらい|どれくらい"
+    r"|やっぱり|やはり|いきなり|そのまま|このまま|あのまま|どのくらい|どれくらい|わずか|およそ|たった"
     r"|ひとつ|ふたつ|みっつ|よっつ|いつつ|むっつ|ななつ|やっつ|ここのつ|いくつ"
     # Pronouns / human nouns + plural or polite suffixes (`子どもたち`, `私たち`, `人たち`, `家族たち`)
     r"|(?:私|僕|俺|彼|彼女|人|親|母|父|妻|夫|家族|若者|年寄り|高齢者|先輩|後輩|同僚|住民|国民|日本人|女性|男性)(?:たち|達|ら)"
     r"|[一-龥々]{1,5}(?:たち|達|さん|ちゃん|くん|君|さま|様)"
-    # Compound Japanese calendar dates (`2007年6月1日`, `平成19年6月`, `2017年3月以降`) & comma-grouped numbers (`9,000円`)
-    r"|(?:(?:昭和|平成|令和|明治|大正)?[0-9０-９元]+年[0-9０-９]+月(?:[0-9０-９]+日)?|[0-9０-９]+月[0-9０-９]+日)(?:前|後|先|以降|以前|まで|から|間)?"
-    # Numbers / counters + temporal or degree suffixes (`90年前`, `3日後`, `20年ぶり`, `100円玉`, `1円玉8枚分`, `20万円分`, `4時間目`)
+    # Compound Japanese calendar dates (`2007年6月1日`, `平成19年6月`, `2017年3月以降`) & compound large units (`1兆5200億円`, `3年10ヶ月`)
+    r"|(?:(?:昭和|平成|令和|明治|大正)?[0-9０-９元]+年[0-9０-９]+月(?:[0-9０-９]+日)?|[0-9０-９]+月[0-9０-９]+日)(?:前後|以降|以前|前|後|先|まで|から|間)?"
+    r"|[0-9０-９]+兆[0-9０-９,]+(?:億|万)?円?|[0-9０-９]+億[0-9０-９,]+万円?"
+    r"|[0-9０-９]+年[0-9０-９]+(?:か月|ヶ月|カ月|箇月)(?:前後|以降|以前|前|後|先|ぶり|間|半|弱|強|超|未満|以内|以上|以下|ほど|くらい|ぐらい)?"
+    r"|[0-9０-９]+時間[0-9０-９]+分(?:前後|前|後|間|半|弱|強|超|未満|以内|以上|以下|ほど)?"
+    r"|[0-9０-９]+分[0-9０-９]+秒(?:前後|前|後|間|半|弱|強|超|未満|以内|以上|以下|ほど)?"
+    # Numbers / counters + temporal or degree suffixes (`90年前`, `5％前後`, `2t車`, `100円玉`, `1円玉8枚分`, `20万円分`, `4時間目`)
     r"|[0-9０-９]+円玉[0-9０-９]+枚分"
     r"|[0-9０-９]+(?:,[0-9０-９]{3})*(?:[.,．][0-9０-９]+)?"
     r"(?:億|万|千|百)?"
     r"(?:年間|か年|年|か月|ヶ月|カ月|箇月|月|週間|週|日間|日|時間|分|秒|世紀|世代|歳|才|代|回|度|倍|割|％|%|G"
-    r"|円玉|円|万円|億円|兆円|人|万人|千人|匹|頭|羽|本|枚|個|つ目|つ|位|選|階|軒|台|両|錠|粒|席|桁目|桁|番目"
-    r"|キロメートル|キロ|km/s|km|m/s|メートル|m|センチ|cm|ミリ|mm|g|グラム|kg|t|トン|W|ワット|℃)"
-    r"(?:前|後|先|ぶり|目|玉|分|間|半|弱|強|超|未満|以内|以上|以下|ほど|くらい|ぐらい|ごと|近く)?"
-    r"|(?:第[0-9０-９一二三四五六七八九十]+位|[一二三四五六七八九十]+つ目|(?:数|何|幾|半)(?:十|百|千|万)?(?:年|日|時間|分|秒|回|人|世紀)(?:前|後|先|ぶり|間|以上|以下)?)"
+    r"|円玉|円|万円|億円|兆円|人|万人|千人|匹|頭|羽|本|枚|個|つ目|つ|位|選|階|軒|台|両|錠|粒|席|桁目|桁|番目|点"
+    r"|キロメートル|キロ|km/s|km|m/s|メートル|m|センチ|cm|ミリ|mm|g|グラム|kg|t車|トン車|t|トン|W|ワット|℃)"
+    r"(?:前後|以降|以前|前|後|先|ぶり|目|玉|分|間|半|弱|強|超|未満|以内|以上|以下|ほど|くらい|ぐらい|ごと|近く)?"
+    r"|(?:第[0-9０-９一二三四五六七八九十]+位|[一二三四五六七八九十]+つ目|(?:数|何|幾|半)(?:十|百|千|万)?(?:年|日|時間|分|秒|回|人|世紀)(?:前後|以降|以前|前|後|先|ぶり|間|以上|以下)?)"
     # Transitive `-asu` / `-osu` verbs whose okurigana begins with `と/や/が/わ/こ` (`落とす`, `冷やしたり`, `逃がす`, `起こす`)
     r"|[一-龥々][かがさたなばまらわやこごとどのほぼもろよ][すさしせそ](?:んや|たり|たら|て|た|ない|なく|ず|ます|ました|ません|れる|れば)?"
     # Compound verbs & verbal nouns (`切り替える`, `吸い込む`, `滑り止め`, `乗り換える`, `建て替える`, `見分ける`, `立ち続ける`)
@@ -50,7 +55,7 @@ LOCKED_SPAN_RE = re.compile(
     r"[一-龥々]{1,2}[ぁ-ん]{0,5}"
     r"|[一-龥々]{1,2}[いきぎしちびみり][一-龥々]{1,2}[ぁ-ん]{0,5}"
     # Consecutive kanji compounds + optional polite prefix & okurigana (`お味噌汁`, `笑顔`, `仕組み`, `食べると`)
-    r"|[おご御]?[一-龥々]{2,8}(?:[ぁ-ん]{1,3})?"
+    r"|[おご御]?[一-龥々]{2,8}(?![はがも](?:わずか|およそ|たった|さらに|しかも|ほとんど))(?:[ぁ-ん]{1,3})?"
 )
 
 NUMBER_END_RE = re.compile(r"[0-9０-９.,．，]$")
@@ -101,6 +106,11 @@ def atomic_phrases(value: str) -> list[str]:
 
     boundaries = set(budoux_pts)
     illegal: set[int] = set()
+    post_particle_breaks = (
+        "だけ", "すら", "さえ", "こそ", "ばかり", "くらい", "ぐらい",
+        "には", "では", "とは", "にも", "なのに", "けれど", "ながら",
+    )
+    enclitic_particles = ("すら", "さえ", "だけ", "しか", "ほど", "ばかり", "くらい", "ぐらい", "なのに", "より")
     for s, e in spans:
         had_internal_split = any(s < pt < e for pt in budoux_pts)
         for idx in range(s + 1, e):
@@ -108,6 +118,18 @@ def atomic_phrases(value: str) -> list[str]:
         if had_internal_split and s > 0 and (
             value[s - 1] in "はがをにへでとやも、。！？」』）"
             or not ("\u4e00" <= value[s - 1] <= "\u9fff" and "\u4e00" <= value[s] <= "\u9fff")
+        ):
+            boundaries.add(s)
+        elif s > 0 and value[s:e] in ("わずか", "およそ", "たった") and value[s - 1] in "はがも、":
+            boundaries.add(s)
+        elif (
+            s >= 3
+            and (
+                "\u4e00" <= value[s] <= "\u9fff"
+                or "\u30a1" <= value[s] <= "\u30fa"
+                or value[s] in "「『0123456789０１２３４５６７８９"
+            )
+            and value[:s].endswith(post_particle_breaks)
         ):
             boundaries.add(s)
         # Keep trailing punctuation / closing brackets / single case particle glued to the span
@@ -123,16 +145,28 @@ def atomic_phrases(value: str) -> list[str]:
     clean_pts = sorted(b for b in boundaries if b == 0 or b == len(value) or b not in illegal)
     pieces = [value[a:b] for a, b in zip(clean_pts, clean_pts[1:]) if b > a]
 
-    # 2. Enforce opening/closing bracket kinsoku, numbers+units, and `4か月` / `お願い事` gluing
+    # 2. Enforce opening/closing bracket kinsoku, numbers+units, enclitic particles (`とすら`, `14キロなのに`, `前でだけ`), and `4か月` / `お願い事` gluing
     parts: list[str] = []
     for piece in pieces:
         for sub in re.split(f"(?=[{re.escape(NO_END)}])", piece):
             if not sub:
                 continue
+            is_enclitic = (
+                bool(parts)
+                and not parts[-1].endswith(("、", "，", "。", "！", "？", "」", "』", "）", ")"))
+                and (
+                    sub in enclitic_particles
+                    or any(
+                        sub.startswith(ep) and (len(sub) == len(ep) or sub[len(ep)] in "はがもをにへと、，。！？・")
+                        for ep in ("すら", "さえ", "だけ", "しか", "ばかり", "なのに", "より")
+                    )
+                )
+            )
             if parts and (
                 sub[0] in NO_START
                 or parts[-1][-1] in NO_END
                 or sub.isspace()
+                or is_enclitic
                 or (NUMBER_END_RE.search(parts[-1]) and NUMBER_TAIL_RE.match(sub))
                 or (MONTHS_RE.search(parts[-1]) and sub.startswith("月"))
                 or (parts[-1].endswith("お願い") and sub.startswith("事"))
@@ -214,6 +248,8 @@ def split_balanced_rows(
                         continue
                     left_all = "".join(tokens[:i])
                     right_all = "".join(tokens[i:])
+                    if seg[0] in NO_START or (r < k_rows and right_all and (right_all[0] in NO_START or seg[-1] in NO_END)):
+                        continue
                     c = dp[r - 1][p][0] + (len(seg) - ideal) ** 2
                     if len(seg) > target_max_chars:
                         c += (len(seg) - target_max_chars) * 28.0
@@ -223,7 +259,7 @@ def split_balanced_rows(
                         c += 45.0
                     if r < k_rows and seg.endswith("の") and not seg.endswith(("もの", "ことなの", "なの")):
                         c += 36.0
-                    if r < k_rows and right_all.startswith(("なく", "ない", "なかった", "ちみつ")):
+                    if r < k_rows and right_all.startswith(("なく", "ない", "なかった", "ちみつ", "すら", "さえ", "だけ", "しか", "ばかり", "なのに")):
                         c += 140.0
                     if r < k_rows and "".join(tokens[p:i]).endswith(("、", "，")):
                         c -= 26.0

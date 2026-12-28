@@ -3560,6 +3560,109 @@ def main():
         "Channel 14 v4.1 (date >= 2026-12-30) keeps cross_section tunnel inside card, strips emoji tofu, fits danger_circle <920, locks NHK place readings & <=530c/670m ceiling",
     ))
 
+    # Post-12/29 Audit Anti-Regression Locks (date >= 2026-12-30): Japanese lexical/kinsoku subtitle wrapping,
+    # chiri non-CC local photo credits, ura 1-row top_lead/top_box gate, and Showa/Shoku/Edo metadata firewalls.
+    from types import SimpleNamespace as _SNS
+    render_mod.use_style("shoku")
+    w_5pct = "\n".join(render_mod.caption_chunks("実は果汁の割合はわずか5％前後しかありません。"))
+    w_kato = "\n".join(render_mod.caption_chunks("果糖ぶどう糖液糖や植物油脂が先頭なら要注意です。"))
+    w_sura = "\n".join(render_mod.caption_chunks("これはプロセスチーズとすら呼べない別の食品です。"))
+    render_mod.use_style("okane")
+    w_2t = "\n".join(render_mod.caption_chunks("いわゆる2t車まで運転できるんです。"))
+    w_8t_dot = "\n".join(render_mod.caption_chunks("総重量8t未満・最大積載量5t未満の車を運転できるという意味です。"))
+    w_2017 = "\n".join(render_mod.caption_chunks("2017年3月以降の今の普通免許だと総重量3.5t未満までなので、"))
+    ok_rows_dot = okane_mod._wrap_rows("総重量8t未満・最大積載量5t未満")
+    render_mod.use_style("chiri")
+    w_14km = "\n".join(render_mod.caption_chunks("九州と四国は最短わずか14キロなのに、"))
+    w_1cho = "\n".join(render_mod.caption_chunks("建設費だけで1兆5200億円を超え、"))
+    render_mod.use_style("kotoba")
+    w_dake = render_mod.caption_chunks("急かさない男の前でだけ本能の警戒を解きます。")
+    render_mod.use_style("news")
+
+    chiri_dummy_photo = _PilImg.new("RGB", (800, 600), (30, 60, 90))
+    chiri_local_p = _SNS(
+        image=chiri_dummy_photo,
+        creator="イメージ画像",
+        page="",
+        license="",
+        focus=(0.5, 0.5),
+        line=-1,
+        note="",
+    )
+    chiri_rel = _SNS(
+        kicker="日本の地図ミステリー",
+        masthead="豊予海峡14kmの謎",
+        title="豊予海峡14kmの謎",
+        keywords=("14キロ",),
+        extra={"chiri": {}, "scene_maps": [{"from": [132.0, 33.3, 40.0], "to": [132.0, 33.3, 30.0]}]},
+    )
+    chiri_stage = chiri_mod.ChiriEngine(
+        [_SNS(label="関アジ", headline="速吸の瀬戸", value="", era="", lines=("速吸の瀬戸の関アジです。",))],
+        chiri_rel,
+        photos={0: [chiri_local_p]},
+        offline=True,
+    )
+    _, chiri_img_credit = chiri_stage.render_scene_visual(
+        0, 4.5, 6.0, 4.5, line_starts=[0.0],
+    )
+
+    checks.append((
+        "5％前後" in w_5pct and "5％前\n後" not in w_5pct
+        and "果糖ぶどう糖液糖" in w_kato
+        and "チーズとすら" in w_sura and not any(r.startswith("すら") for r in w_sura.splitlines())
+        and "2t車" in w_2t and "2t\n車" not in w_2t
+        and "8t未満" in w_8t_dot and not any(r.startswith("・") for r in w_8t_dot.splitlines())
+        and not any(r.startswith("・") for r in ok_rows_dot)
+        and "2017年3月以降" in w_2017
+        and "14キロなのに" in w_14km and not any(r.startswith("なのに") for r in w_14km.splitlines())
+        and "1兆5200億円" in w_1cho
+        and w_dake == ["急かさない男の前でだけ\n本能の警戒を解きます。"]
+        and chiri_img_credit == "写真：イメージ画像 / VOICEVOX:青山龍星"
+        and "(CC)" not in chiri_img_credit
+        and any("top_lead" in p and "top_box" in p for p in custom.ura_problems({**k05_v41_khuon1, "stage": "find"}))
+        and any("top_box" in p for p in custom.ura_problems({
+            **k05_v41_khuon1,
+            "scenes": [{
+                **k05_v41_khuon1["scenes"][0],
+                "ura": {**k05_v41_khuon1["scenes"][0]["ura"], "top_lead": "廃タイヤ回収の裏側", "top_box": "なぜ裏で月1000万円もの金の山に化けるのか"},
+            }, *k05_v41_khuon1["scenes"][1:]],
+        }))
+        and not custom.ura_problems({
+            **k05_v41_khuon1,
+            "stage": "find",
+            "scenes": [{
+                **k05_v41_khuon1["scenes"][0],
+                "ura": {**k05_v41_khuon1["scenes"][0]["ura"], "top_lead": "500円で捨てる廃タイヤ", "top_box": "裏で月1000万円のカラクリ"},
+            }, *k05_v41_khuon1["scenes"][1:]],
+        })
+        and bool(custom.pick_metadata_problems(
+            k06_v41_base,
+            {"title": "File:Schoolkids with crossing guards in Shinagawa, 2018.jpg", "page": "https://commons.wikimedia.org"},
+            "2-1", 2,
+        ))
+        and bool(custom.pick_metadata_problems(
+            {"style": "magazine", "date": "2026-12-30", "title": "昭和の銀座と路面電車の記憶", "scenes": []},
+            {"title": "File:Hiroshige Meisho Edo Hyakkei Nihonbashi.jpg", "page": "https://commons.wikimedia.org"},
+            "2-1", 2,
+        ))
+        and bool(custom.pick_metadata_problems(
+            {"style": "shoku", "date": "2026-12-30", "title": "日本のスーパーで買える本物チーズの見分け方", "scenes": []},
+            {"title": "File:Bio-Emmentaler cheese package Migros.jpg", "page": "https://commons.wikimedia.org"},
+            "2-1", 1,
+        ))
+        and bool(custom.pick_metadata_problems(
+            {"style": "edo", "date": "2026-12-30", "title": "江戸の夜鳴きそば屋台と二八そば", "scenes": []},
+            {"title": "File:Togakushi soba on bamboo zaru.jpg", "page": "https://commons.wikimedia.org"},
+            "2-1", 2,
+        ))
+        and not custom.pick_metadata_problems(
+            {"style": "shoku", "date": "2026-12-29", "title": "日本のスーパーで買える本物チーズの見分け方", "scenes": []},
+            {"title": "File:Bio-Emmentaler cheese package Migros.jpg", "page": "https://commons.wikimedia.org"},
+            "2-1", 1,
+        ),
+        "Post-12/29 audit locks compound numbers/dates/kinsoku/enclitic wrapping, clean chiri イメージ画像 credits, ura 1-row top_box gate & 2026-12-30+ metadata firewalls",
+    ))
+
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")

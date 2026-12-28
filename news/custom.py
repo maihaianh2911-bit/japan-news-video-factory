@@ -1533,6 +1533,20 @@ def ura_problems(data, extra_caption=""):
                 problems.append(f'scene 1.ura.hook_lead: keep <= 26 chars so yellow lead-in stays punchy above the crimson box (got {len(lead0.replace(chr(10), ""))} chars)')
             if len(box0.replace("\n", "")) > 34:
                 problems.append(f'scene 1.ura.hook_box: keep <= 34 chars inside the crimson hook box (got {len(box0.replace(chr(10), ""))} chars)')
+        if v41_ura:
+            raw_tlead = u0.get("top_lead")
+            raw_tbox = u0.get("top_box")
+            tlead_s = (raw_tlead or "").strip() if isinstance(raw_tlead, str) else ""
+            tbox_s = (raw_tbox or "").strip() if isinstance(raw_tbox, str) else ""
+            if raw_tlead is not None and ("\n" in tlead_s or not (1 <= len(tlead_s) <= 22)):
+                problems.append(f'scene 1.ura.top_lead: Channel 5 v4.1 requires a single-line 1..22 char header lead so the top banner stays compact above character heads (got {raw_tlead!r})')
+            if raw_tbox is not None and ("\n" in tbox_s or not (1 <= len(tbox_s) <= 19)):
+                problems.append(f'scene 1.ura.top_box: Channel 5 v4.1 requires a single-line 1..19 char persistent banner title (y = 192..308, never 2 rows over foreheads; got {raw_tbox!r})')
+            if data.get("stage") in ("find", "render") and (not tlead_s or not tbox_s):
+                problems.append(
+                    'scene 1.ura: Channel 5 v4.1 (date >= 2026-12-30) at stage "find"/"render" requires explicit single-line '
+                    '"top_lead" (<= 22 chars) and "top_box" (<= 19 chars) so body panels keep a 1-row y=192..308 header above character heads'
+                )
         if first_lines:
             l0_v2 = first_lines[0] if isinstance(first_lines[0], str) else (first_lines[0].get("text") or "")
             for weak in URA_WEAK_TRIVIA_HOOKS:
@@ -4570,6 +4584,25 @@ WRONG_ANTIDEPRESSANT_RE = re.compile(
     r"|パロキセチン|パキシル",
     re.I,
 )
+SHOWA_MODERN_STREET_META_RE = re.compile(
+    r"\bcrossing[\s_-]*guards?\b"
+    r"|\b(?:schoolkids?|randoseru|elementary[\s_-]*school)[^\n]{0,45}\b20[12][0-9]\b"
+    r"|\b20[12][0-9]\b[^\n]{0,45}\b(?:schoolkids?|randoseru|crossing[\s_-]*guards?)\b",
+    re.I,
+)
+EDO_WOODBLOCK_META_RE = re.compile(
+    r"\b(?:hiroshige|hokusai|kuniyoshi|utamaro|ukiyo-?e|edo[\s_-]*period|meisho[\s_-]*edo[\s_-]*hyakkei)\b"
+    r"|歌川広重|葛飾北斎|名所江戸百景",
+    re.I,
+)
+SHOKU_FOREIGN_PACK_META_RE = re.compile(
+    r"\b(?:bio[-_\s]*emmentaler|emmentaler|migros|rewe|edeka|aldi|lidl|carrefour|tesco|sainsbury|waitrose|monoprix|coop[\s_-]*naturaplan)\b",
+    re.I,
+)
+EDO_COLD_ZARUSOBA_META_RE = re.compile(
+    r"\b(?:togakushi[\s_-]*soba|zaru[\s_-]*soba|mori[\s_-]*soba)\b|戸隠そば|ざるそば",
+    re.I,
+)
 
 
 def _story_text_blob(data: dict) -> str:
@@ -4659,6 +4692,37 @@ def pick_metadata_problems(data: dict, res: dict, pick_id: str, scene_num: int, 
                 out.append(
                     f"scene {scene_num}: picture {pick_id} ({title!r}) shows antidepressant/psychotropic drug "
                     f"{dm.group(0)!r} on a painkiller/headache script; use a generic Japanese painkiller diagram or custom AI shot"
+                )
+
+    v41_meta = isinstance(data.get("date"), str) and data["date"] >= "2026-12-30" and not data.get("trial")
+    if v41_meta:
+        if style_name == "showa_cinema" and not any(k in blob for k in ("令和", "2010年代", "2020年代")):
+            sm = SHOWA_MODERN_STREET_META_RE.search(meta)
+            if sm:
+                out.append(
+                    f"scene {scene_num}: picture {pick_id} ({title!r}) is a modern 2010s/2020s street/crossing-guard photo "
+                    f"({sm.group(0)!r}) on Shōwa nostalgia style 'showa_cinema'; use authentic Shōwa archival media or a custom 9:16 Shōwa cinema shot (file:)"
+                )
+        if style_name in ("magazine", "showa_cinema") and "昭和" in blob and not any(k in blob for k in ("江戸", "浮世絵", "広重", "北斎", "明治")):
+            em = EDO_WOODBLOCK_META_RE.search(meta)
+            if em:
+                out.append(
+                    f"scene {scene_num}: picture {pick_id} ({title!r}) is an Edo-period ukiyo-e woodblock print "
+                    f"({em.group(0)!r}) on a Shōwa-era {style_name!r} story; use Shōwa-era photography or a custom Shōwa illustration (file:)"
+                )
+        if style_name == "shoku" and not any(k in blob for k in ("スイス", "フランス", "ドイツ", "ヨーロッパ", "欧州", "海外スーパー")):
+            fm = SHOKU_FOREIGN_PACK_META_RE.search(meta)
+            if fm:
+                out.append(
+                    f"scene {scene_num}: picture {pick_id} ({title!r}) shows foreign European retail food packaging "
+                    f"({fm.group(0)!r}) on Japanese supermarket style 'shoku'; use unbranded 5200K Japanese food macro (file:) or a JAS back-label card"
+                )
+        if style_name == "edo" and any(k in blob for k in ("夜鳴きそば", "夜鷹そば", "温そば", "かけそば")) and not any(k in blob for k in ("ざるそば", "戸隠", "盛りそば")):
+            zm = EDO_COLD_ZARUSOBA_META_RE.search(meta)
+            if zm:
+                out.append(
+                    f"scene {scene_num}: picture {pick_id} ({title!r}) shows modern cold zaru/Togakushi soba ({zm.group(0)!r}) "
+                    f"on an Edo hot 夜鳴きそば story; use hot broth yatai soba imagery or a custom Edo illustration (file:)"
                 )
 
     return out

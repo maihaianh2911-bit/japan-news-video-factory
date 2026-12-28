@@ -565,11 +565,16 @@ def balanced(parts, fits, size):
 
 KAGAKU_ATOMIC_TOKEN_RE = re.compile(
     r"「[^」]{1,14}」|『[^』]{1,14}』|N700S|アポロ[0-9０-９]+号|第[0-9０-９一二三四五]+(?:の謎|つの謎|位)"
-    r"|はちみつ|ハチミツ|ではなく|ではない|[0-9０-９]+円玉[0-9０-９]+枚分"
+    r"|はちみつ|ハチミツ|ではなく|ではない|から揚げ|唐揚げ"
+    r"|果糖ぶどう糖液糖|ぶどう糖果糖液糖|高果糖液糖|異性化液糖|プロセスチーズ|ナチュラルチーズ"
+    r"|[0-9０-９]+円玉[0-9０-９]+枚分"
+    r"|(?:(?:昭和|平成|令和|明治|大正)?[0-9０-９元]+年[0-9０-９]+月(?:[0-9０-９]+日)?|[0-9０-９]+月[0-9０-９]+日)(?:前後|以降|以前|前|後|先|まで|から|間)?"
+    r"|(?:約|およそ|わずか|たった)?(?:[0-9０-９]+兆[0-9０-９,]+(?:億|万)?円?|[0-9０-９]+億[0-9０-９,]+万円?)"
+    r"|(?:約|およそ|わずか|たった)?[0-9０-９]+年[0-9０-９]+(?:か月|ヶ月|カ月|箇月)(?:前後|以降|以前|前|後|先|ぶり|間|半|弱|強|超|未満|以内|以上|以下|ほど|くらい|ぐらい)?"
     r"|(?:約|およそ|わずか|たった)?(?:数十分|[0-9０-９,]+(?:[.,][0-9０-９]+)?(?:億|万|千|百|兆)?)分の[0-9０-９]+(?:以下|以上|ほど|もの)?"
     r"|(?:マッハ|マグニチュード|マイナス|時速|秒速|直径|半径|高さ|水深)\s*[0-9０-９,]+(?:[.,][0-9０-９]+)?(?:億|万|千|百)?(?:キロメートル|キロ|km²|㎢|km/s|km|m/s|メートル|m|センチ|cm|ミリ|mm|度|℃|倍)?"
-    r"|(?:約)?[0-9０-９,]+(?:[.,][0-9０-９]+)?(?:億|万|千|百|兆)?(?:秒後|分後|時間後|日後|か月後|年後|年前|秒間|秒|分間|分|時間以上|時間|日間|日|年間|年|か月|ヶ月|カ月|月|週間|週|歳|才|代|回|km²|㎢|km/s|km|キロ|m|メートル|センチ|cm|ミリ|mm|倍|度|℃|％|%|G|トン|t|グラム|g|kg|hPa|気圧|光年|kHz|Hz|円玉|万円|億円|兆円|円|万人|千人|人|匹|頭|羽|本|枚|個|錠|粒|割|選|つ目|つの|つ|席|番目)"
-    r"(?:前|後|先|ぶり|目|玉|分|間|半|弱|強|超|未満|以内|以上|以下|ほど|くらい|ぐらい|ごと|近く)?"
+    r"|(?:約)?[0-9０-９,]+(?:[.,][0-9０-９]+)?(?:億|万|千|百|兆)?(?:秒後|分後|時間後|日後|か月後|年後|年前|秒間|秒|分間|分|時間以上|時間|日間|日|年間|年|か月|ヶ月|カ月|月|週間|週|歳|才|代|回|km²|㎢|km/s|km|キロ|m|メートル|センチ|cm|ミリ|mm|倍|度|℃|％|%|G|トン車|t車|トン|t|グラム|g|kg|hPa|気圧|光年|kHz|Hz|円玉|万円|億円|兆円|円|万人|千人|人|匹|頭|羽|本|枚|個|錠|粒|割|選|つ目|つの|つ|席|番目|点)"
+    r"(?:前後|以降|以前|前|後|先|ぶり|目|玉|分|間|半|弱|強|超|未満|以内|以上|以下|ほど|くらい|ぐらい|ごと|近く)?"
 )
 
 ADNOMINAL_TAILS = (
@@ -592,7 +597,8 @@ def _clean_2tier_font(size: int):
 
 
 def _kagaku_tokens(seg: str, width: int, face) -> list[str]:
-    """Tokenize Japanese text while keeping short quoted terms, numbers+units, and adnominal determiners unbreakable."""
+    """Tokenize Japanese text while keeping short quoted terms, numbers+units, kinsoku marks, and adnominal determiners unbreakable."""
+    enclitic_tails = ("なのに", "より", "すら", "さえ", "だけ", "しか", "ほど", "ばかり", "くらい", "ぐらい", "まで", "から")
     raw: list[str] = []
     pos = 0
     for m in KAGAKU_ATOMIC_TOKEN_RE.finditer(seg):
@@ -600,29 +606,65 @@ def _kagaku_tokens(seg: str, width: int, face) -> list[str]:
             for part in phrases(seg[pos:m.start()]):
                 raw.extend(split_wide(part, width, face))
         atom = m.group(0)
-        # Attach trailing Japanese particle/comma so particles never wrap onto the start of the next row,
-        # without tearing words starting with particle-lookalike kana (ではなく / ではない / はちみつ).
+        # Attach trailing Japanese particles, enclitics (`なのに`, `とすら`, `しか`), and kinsoku marks (`・`, `、`, `）`)
+        # so punctuation or postpositions never wrap onto the start of the next row.
         end = m.end()
-        while end < len(seg) and seg[end] in "のはがをにへでとやも、。！？":
-            if seg[end:].startswith(("ではなく", "ではない", "はちみつ", "ハチミツ")):
+        while end < len(seg):
+            if seg[end:].startswith(("ではなく", "ではない", "はちみつ", "ハチミツ", "から揚げ")):
                 break
-            atom += seg[end]
-            end += 1
-            if atom[-1] in "、。！？":
+            if seg[end] in NO_START:
+                atom += seg[end]
+                end += 1
+                if atom[-1] in "、，。！？・":
+                    break
+                continue
+            matched_enc = next(
+                (ep for ep in enclitic_tails if seg[end:].startswith(ep) and face.getlength(atom + ep) <= width),
+                None,
+            )
+            if matched_enc:
+                atom += matched_enc
+                end += len(matched_enc)
+                while end < len(seg) and seg[end] in NO_START:
+                    atom += seg[end]
+                    end += 1
+                    if atom[-1] in "、，。！？・":
+                        break
                 break
+            if seg[end] in "のはがをにへでとやも":
+                atom += seg[end]
+                end += 1
+                continue
+            break
         raw.extend(split_wide(atom, width, face))
         pos = end
     if pos < len(seg):
         for part in phrases(seg[pos:]):
             raw.extend(split_wide(part, width, face))
     tokens = [t for t in raw if t]
+    # First glue any leading kinsoku/enclitic fragments backward onto their host token
+    kinsoku_fixed: list[str] = []
+    for tok in tokens:
+        if kinsoku_fixed and (
+            tok[0] in NO_START
+            or (
+                not kinsoku_fixed[-1].endswith(("、", "，", "。", "！", "？", "・", "」", "』", "）"))
+                and any(
+                    tok == ep or (tok.startswith(ep) and len(tok) > len(ep) and tok[len(ep)] in "はがもをにへと、，。！？・")
+                    for ep in ("すら", "さえ", "だけ", "しか", "ばかり", "なのに", "より")
+                )
+            )
+        ) and face.getlength(kinsoku_fixed[-1] + tok) <= width:
+            kinsoku_fixed[-1] += tok
+        else:
+            kinsoku_fixed.append(tok)
     # Merge standalone adnominal determiners (この / その / あの / 約 / たった ...) forward into the noun they modify
     merged: list[str] = []
     idx = 0
-    while idx < len(tokens):
-        cur = tokens[idx]
-        if cur in ADNOMINAL_TAILS and idx + 1 < len(tokens) and face.getlength(cur + tokens[idx + 1]) <= width:
-            tokens[idx + 1] = cur + tokens[idx + 1]
+    while idx < len(kinsoku_fixed):
+        cur = kinsoku_fixed[idx]
+        if cur in ADNOMINAL_TAILS and idx + 1 < len(kinsoku_fixed) and face.getlength(cur + kinsoku_fixed[idx + 1]) <= width:
+            kinsoku_fixed[idx + 1] = cur + kinsoku_fixed[idx + 1]
             idx += 1
             continue
         merged.append(cur)
@@ -724,11 +766,13 @@ def _kagaku_v4_wrap_beat(beat_txt: str, max_px: int = 708) -> str:
                 continue
             if any(l_s.endswith(ad) for ad in ADNOMINAL_TAILS):
                 continue
+            if r_s[0] in NO_START or l_s[-1] in NO_END:
+                continue
             if ("\u4e00" <= l_s[-1] <= "\u9fff") and ("\u3041" <= r_s[0] <= "\u3096"):
                 continue
             if (l_s.endswith("年") and re.match(r"^[0-9０-９]+月", r_s)) or (l_s.endswith("月") and re.match(r"^[0-9０-９]+日", r_s)):
                 continue
-            if r_s.startswith(("いう", "けた", "めた", "ている", "ていく", "れた", "れる", "ない", "なく", "なかった", "ちみつ")):
+            if r_s.startswith(("いう", "けた", "めた", "ている", "ていく", "れた", "れる", "ない", "なく", "なかった", "ちみつ", "すら", "さえ", "だけ", "しか", "ばかり", "なのに")):
                 continue
             d = abs(len(l_s) - tot)
             if l_s.endswith("の") and not l_s.endswith(("もの", "こと", "なの")):
@@ -737,6 +781,8 @@ def _kagaku_v4_wrap_beat(beat_txt: str, max_px: int = 708) -> str:
                 best_d, best_i = d, i
         if best_i is not None:
             return "".join(toks[:best_i]).strip() + "\n" + "".join(toks[best_i:]).strip()
+        if len(s) <= 14:
+            return s
     from .jp_wrap import split_balanced_rows
     return "\n".join(split_balanced_rows(s, max_rows=2, max_chars_one=12, target_max_chars=12, strip_comma_at_break=False))
 
@@ -764,11 +810,13 @@ def _kagaku_v4_split_clause(clause: str) -> list[str]:
             continue
         if any(l_str.endswith(ad) for ad in ADNOMINAL_TAILS):
             continue
+        if r_str[0] in NO_START or l_str[-1] in NO_END:
+            continue
         if ("\u4e00" <= l_str[-1] <= "\u9fff") and ("\u3041" <= r_str[0] <= "\u3096"):
             continue
         if (l_str.endswith("年") and re.match(r"^[0-9０-９]+月", r_str)) or (l_str.endswith("月") and re.match(r"^[0-9０-９]+日", r_str)):
             continue
-        if r_str.startswith(("いう", "けた", "めた", "ている", "ていく", "れた", "れる", "ない", "なく", "なかった", "ちみつ")):
+        if r_str.startswith(("いう", "けた", "めた", "ている", "ていく", "れた", "れる", "ない", "なく", "なかった", "ちみつ", "すら", "さえ", "だけ", "しか", "ばかり", "なのに")):
             continue
         score = abs(len(l_str) - target)
         if l_str.endswith("の") and not l_str.endswith(("もの", "こと", "なの")):
@@ -872,9 +920,11 @@ def _jintai_v4_split_single_card(clause: str) -> list[str]:
             continue
         if any(l_str.endswith(ad) for ad in ADNOMINAL_TAILS):
             continue
+        if r_str[0] in NO_START or l_str[-1] in NO_END:
+            continue
         if ("\u4e00" <= l_str[-1] <= "\u9fff") and ("\u3041" <= r_str[0] <= "\u3096"):
             continue
-        if r_str.startswith(("いう", "けた", "めた", "ている", "ていく", "れた", "れる", "ない", "です", "ます", "だ", "のだ", "なのだ", "だった")):
+        if r_str.startswith(("いう", "けた", "めた", "ている", "ていく", "れた", "れる", "ない", "です", "ます", "だ", "のだ", "なのだ", "だった", "すら", "さえ", "だけ", "しか", "ばかり", "なのに")):
             continue
         # Keep numeric ranges intact (e.g. 「10分から20分」 never splits into 「10分から」 / 「20分」)
         if l_str.endswith("から") and re.match(r"^[0-9０-９一二三四五六七八九十百千万]", r_str):
