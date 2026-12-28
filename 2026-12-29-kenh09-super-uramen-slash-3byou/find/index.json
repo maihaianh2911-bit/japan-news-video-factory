@@ -1533,5 +1533,22 @@
    "label": "白米",
    "description": "玄米を精米した米"
   }
+ },
+ {
+  "k": 29,
+  "query": "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/shot_cheese_01.jpg",
+  "results": [
+   {
+    "title": "shot_cheese_01.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/shot_cheese_01.jpg",
+    "file": "29-1.jpg"
+   }
+  ]
  }
 ]
