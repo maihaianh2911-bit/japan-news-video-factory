@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 80.51,
+  "duration_seconds": 77.85,
   "release": {
     "url": "",
     "published": "2026-12-29",
@@ -57,11 +57,11 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Oita_sekiaji.jpg",
-      "title": "Oita sekiaji.jpg",
-      "creator": "大分帰省中",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "",
+      "title": "sekiaji_plate.jpg",
+      "creator": "イメージ画像",
+      "license": "",
+      "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
     }
   ],
@@ -245,7 +245,7 @@
       "image_url": "https://commons.wikimedia.org/wiki/File:Kokudo_kyushi_ferry_new_hoyo2_misaki_Route197.jpg",
       "image_urls": [
         "https://commons.wikimedia.org/wiki/File:Kokudo_kyushi_ferry_new_hoyo2_misaki_Route197.jpg",
-        "https://commons.wikimedia.org/wiki/File:Oita_sekiaji.jpg"
+        ""
       ]
     },
     {
