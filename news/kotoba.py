@@ -1076,6 +1076,7 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
                     base = Image.blend(prev_im, base, ease(tr_u))
 
         frame = _grade_frame(base, variant, frame_idx)
+        otona_pill_on = False
         if variant == "showa_cinema":
             # Show Opening Poster Header ONLY during Scene 1 (0..scenes[0].end), fading out so body scenes keep faces 100% uncovered
             sc0_end = intervals[0][1] if intervals else 4.2
@@ -1179,6 +1180,7 @@ def stills_cinema_v3(beats, release, photos, out: Path) -> None:
         for p_i, ph in enumerate(sc_photos):
             base = _render_photo_at(ph, parallax_cache, 0.5, global_shot * 2.5, global_shot, variant) if ph is not None else Image.new("RGB", (W, H), (16, 18, 26))
             frame = _grade_frame(base, variant, global_shot * 4)
+            otona_pill_still = False
             if variant == "showa_cinema":
                 if s_idx == 0 and p_i == 0:
                     rgba = frame.convert("RGBA")
