@@ -1658,5 +1658,208 @@
    "label": "カプセルトイ",
    "description": "Small toy dispensed from a vending machine"
   }
+ },
+ {
+  "k": 8,
+  "query": "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_02.png",
+  "results": [
+   {
+    "title": "shot_02.png",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_02.png",
+    "file": "8-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 9,
+  "query": "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_03.mp4",
+  "results": [
+   {
+    "title": "shot_03.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_03.mp4",
+    "file": "9-1.jpg",
+    "clip": "9-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 10,
+  "query": "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_05.mp4",
+  "results": [
+   {
+    "title": "shot_05.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_05.mp4",
+    "file": "10-1.jpg",
+    "clip": "10-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 11,
+  "query": "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_06.mp4",
+  "results": [
+   {
+    "title": "shot_06.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_06.mp4",
+    "file": "11-1.jpg",
+    "clip": "11-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 12,
+  "query": "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_07.mp4",
+  "results": [
+   {
+    "title": "shot_07.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_07.mp4",
+    "file": "12-1.jpg",
+    "clip": "12-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 13,
+  "query": "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_08.mp4",
+  "results": [
+   {
+    "title": "shot_08.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_08.mp4",
+    "file": "13-1.jpg",
+    "clip": "13-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 14,
+  "query": "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_09.png",
+  "results": [
+   {
+    "title": "shot_09.png",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_09.png",
+    "file": "14-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 15,
+  "query": "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_10.mp4",
+  "results": [
+   {
+    "title": "shot_10.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_10.mp4",
+    "file": "15-1.jpg",
+    "clip": "15-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 16,
+  "query": "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_11.mp4",
+  "results": [
+   {
+    "title": "shot_11.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_11.mp4",
+    "file": "16-1.jpg",
+    "clip": "16-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 17,
+  "query": "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_14.png",
+  "results": [
+   {
+    "title": "shot_14.png",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_14.png",
+    "file": "17-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 18,
+  "query": "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_15.mp4",
+  "results": [
+   {
+    "title": "shot_15.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip from the source video: stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_15.mp4",
+    "file": "18-1.jpg",
+    "clip": "18-1.mp4",
+    "seconds": 5.6
+   }
+  ]
  }
 ]
