@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 71.15,
+  "duration_seconds": 72.63,
   "release": {
     "url": "",
     "published": "2026-12-29",
@@ -14,14 +14,6 @@
       "creator": "イメージ映像",
       "license": "",
       "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:3%E4%BA%BA%E3%81%AE%E6%95%99%E5%AE%A4_(7191716708).jpg",
-      "title": "3人の教室 (7191716708).jpg",
-      "creator": "Kohei Fujii",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -41,11 +33,19 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:%E3%82%B8%E3%83%A3%E3%83%9D%E3%83%8B%E3%82%AB%E5%AD%A6%E7%BF%92%E5%B8%B3_(49957434508).jpg",
-      "title": "ジャポニカ学習帳 (49957434508).jpg",
-      "creator": "Tatsuo Yamashita from Tokyo, Japan",
+      "page": "https://commons.wikimedia.org/wiki/File:Schoolkids_wearing_hats_and_randoseru_in_Kugayama,_Japan;_January_2010.jpg",
+      "title": "Schoolkids wearing hats and randoseru in Kugayama, Japan; January 2010.jpg",
+      "creator": "Mr. Brian",
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Schoolkid_wearing_yellow_hat_and_randoseru_in_Japan;_April_2011.jpg",
+      "title": "Schoolkid wearing yellow hat and randoseru in Japan; April 2011.jpg",
+      "creator": "hiro",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -97,11 +97,11 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:100yen-S42.jpg",
-      "title": "100yen-S42.jpg",
-      "creator": "As6673",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:100%E5%86%86%E7%A1%AC%E8%B2%A8.jpg",
+      "title": "100円硬貨.jpg",
+      "creator": "新幹線沿線民",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -146,18 +146,16 @@
   },
   "scenes": [
     {
-      "label": "4時間目のチャイム",
-      "headline": "土曜の昼に弾けた教室の空気",
+      "label": "昭和の土曜・半ドン",
+      "headline": "朝から学校も会社もあった土曜日",
       "lines": [
-        "土曜日なのに朝から学校も会社もあった、昭和の「半ドン」を覚えていますか？",
-        "昼の12時半、4時間目のチャイムと同時に教室の空気が弾けました。"
+        "土曜日なのに朝から学校も会社もあった、昭和の「半ドン」を覚えていますか？"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "どようびなのにあさからがっこうもかいしゃもあった、しょうわのはんどんをおぼえていますか？",
-        "ひるのじゅうにじはん、よじかんめのチャイムとどうじにきょうしつのくうきがはじけました。"
+        "どようびなのにあさからがっこうもかいしゃもあった、しょうわのはんどんをおぼえていますか？"
       ],
       "cut": "",
       "why": "",
@@ -170,14 +168,14 @@
       "voice_roles": [],
       "image_url": "",
       "image_urls": [
-        "",
-        "https://commons.wikimedia.org/wiki/File:3%E4%BA%BA%E3%81%AE%E6%95%99%E5%AE%A4_(7191716708).jpg"
+        ""
       ]
     },
     {
-      "label": "給食なしの帰り道",
-      "headline": "上履き袋を振り回した帰り道",
+      "label": "4時間目のチャイムと下校",
+      "headline": "給食なしで飛び出した校門",
       "lines": [
+        "昼の12時半、4時間目のチャイムと同時に教室の空気が一斉に弾けました。",
         "土曜日の学校には、給食がありません。",
         "お腹を空かせた子どもたちが、上履き袋を振り回しながら校門を飛び出します。",
         "ランドセルが背中で軽く跳ねる、一週間でいちばん自由な帰り道でした。"
@@ -186,13 +184,14 @@
       "value": "",
       "evidence": "",
       "say": [
+        "ひるのじゅうにじはん、よじかんめのチャイムとどうじにきょうしつのくうきがいっせいにはじけました。",
         "どようびのがっこうには、きゅうしょくがありません。",
         "おなかをすかせたこどもたちが、うわばきぶくろをふりまわしながらこうもんをとびだします。",
         "ランドセルがせなかでかるくはねる、いっしゅうかんでいちばんじゆうなかえりみちでした。"
       ],
       "cut": "",
       "why": "",
-      "era": "土曜の下校風景",
+      "era": "土曜昼12時半の下校",
       "quotes": [],
       "speaker": "",
       "points": [],
@@ -203,7 +202,8 @@
       "image_urls": [
         "",
         "",
-        "https://commons.wikimedia.org/wiki/File:%E3%82%B8%E3%83%A3%E3%83%9D%E3%83%8B%E3%82%AB%E5%AD%A6%E7%BF%92%E5%B8%B3_(49957434508).jpg"
+        "https://commons.wikimedia.org/wiki/File:Schoolkids_wearing_hats_and_randoseru_in_Kugayama,_Japan;_January_2010.jpg",
+        "https://commons.wikimedia.org/wiki/File:Schoolkid_wearing_yellow_hat_and_randoseru_in_Japan;_April_2011.jpg"
       ]
     },
     {
@@ -293,9 +293,9 @@
       "sounds": [],
       "posts": [],
       "voice_roles": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:100yen-S42.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/File:100%E5%86%86%E7%A1%AC%E8%B2%A8.jpg",
       "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:100yen-S42.jpg",
+        "https://commons.wikimedia.org/wiki/File:100%E5%86%86%E7%A1%AC%E8%B2%A8.jpg",
         "https://commons.wikimedia.org/wiki/File:%E3%82%B3%E3%82%B9%E3%83%A2%E3%82%B9%E3%81%AE%E3%82%AC%E3%83%81%E3%83%A3%E3%82%AC%E3%83%81%E3%83%A3_%E6%A8%AA%E4%BA%8C%E5%8F%B0%E9%80%A3%E7%B5%90%E3%82%BF%E3%82%A4%E3%83%97.jpg",
         ""
       ]
@@ -304,14 +304,14 @@
       "label": "土曜昼の定番メニュー",
       "headline": "二度と戻らない土曜のワクワク",
       "lines": [
-        "週休二日が当たり前の今、あの土曜日のワクワクは二度と戻ってきません。",
+        "夕方まで外で遊び尽くしても、まだ翌日に日曜日が丸ごと残っている贅沢がありました。",
         "半ドンで走って帰った土曜のお昼、あなたの家の食卓で待っていた定番メニューは何でしたか？"
       ],
       "visual": "photo",
       "value": "",
       "evidence": "",
       "say": [
-        "しゅうきゅうふつかがあたりまえのいま、あのどようびのワクワクはにどともどってきません。",
+        "ゆうがたまでそとであそびつくしても、まだよくじつににちようびがまるごとのこっているぜいたくがありました。",
         "はんどんではしってかえったどようのおひる、あなたのいえのしょくたくでまっていたていばんメニューはなんでしたか？"
       ],
       "cut": "",
