@@ -22,7 +22,10 @@ from pathlib import Path
 import sys
 import subprocess
 
-import cv2
+try:
+    import cv2
+except ImportError:  # pragma: no cover - optional fallback when opencv-python is absent on light dev hosts
+    cv2 = None  # type: ignore[assignment]
 import numpy as np
 from PIL import Image
 
@@ -40,7 +43,10 @@ def _natural_film_grain(arr: np.ndarray, frame_idx: int, sigma: float = 1.6) -> 
     """Subtle 35mm organic luminance grain (zero fake particle circles, streaks, or face-warping shimmer)."""
     rng = np.random.default_rng(202612 + (frame_idx // 2) % 24)
     g_half = rng.normal(0.0, sigma, (H // 2, W // 2)).astype(np.float32)
-    g_full = cv2.resize(g_half, (W, H), interpolation=cv2.INTER_LINEAR)[..., None]
+    if cv2 is not None:
+        g_full = cv2.resize(g_half, (W, H), interpolation=cv2.INTER_LINEAR)[..., None]
+    else:
+        g_full = np.repeat(np.repeat(g_half, 2, axis=0), 2, axis=1)[:H, :W, None]
     return np.clip(arr.astype(np.float32) + g_full, 0, 255).astype(np.uint8)
 
 
@@ -59,8 +65,28 @@ def _add_komorebi(arr: np.ndarray, t: float, rng_seed: int) -> np.ndarray:
 
 
 def _add_bio_pulse(arr: np.ndarray, t: float, rng_seed: int) -> np.ndarray:
-    """Clean medical documentary image pass-through — zero neon green OpenCV circles."""
-    return _natural_film_grain(arr, int(t * FPS) + rng_seed * 5, sigma=1.2)
+    """True physiological bioluminescent cardiac/neural glow pulse on existing Cyan (#00E5FF, ~66 BPM calm parasympathetic)
+    and Coral-Red (#FF3B30, ~105 BPM sympathetic alert) organ pixels — zero fake OpenCV circles and zero background drift."""
+    f = arr.astype(np.float32)
+    r, g, b = f[..., 0], f[..., 1], f[..., 2]
+    cyan_mask = (
+        np.clip((np.minimum(g, b) - r - 28.0) / 110.0, 0.0, 1.0)
+        * np.clip((b - 95.0) / 120.0, 0.0, 1.0)
+    )
+    red_mask = (
+        np.clip((r - np.maximum(g, b) - 34.0) / 110.0, 0.0, 1.0)
+        * np.clip((r - 105.0) / 120.0, 0.0, 1.0)
+    )
+    ph_c = (t * 1.10 + rng_seed * 0.17) % 1.0
+    lub_c = math.exp(-((ph_c - 0.18) / 0.085) ** 2) + 0.45 * math.exp(-((ph_c - 0.34) / 0.075) ** 2)
+    ph_r = (t * 1.75 + rng_seed * 0.23) % 1.0
+    lub_r = math.exp(-((ph_r - 0.16) / 0.080) ** 2) + 0.55 * math.exp(-((ph_r - 0.31) / 0.070) ** 2)
+    boost = (
+        cyan_mask[..., None] * (0.24 * lub_c) * np.array([28.0, 185.0, 235.0], dtype=np.float32)
+        + red_mask[..., None] * (0.26 * lub_r) * np.array([245.0, 68.0, 52.0], dtype=np.float32)
+    )
+    pulsed = np.clip(f + boost, 0, 255).astype(np.uint8)
+    return _natural_film_grain(pulsed, int(t * FPS) + rng_seed * 5, sigma=1.2)
 
 
 def _add_rain_glass(arr: np.ndarray, t: float, rng_seed: int) -> np.ndarray:

@@ -2698,6 +2698,31 @@ def main():
         "Channel 3 v4.2 (date >= 2026-12-30) locks <920px sticker Safe-Zone, intact numeric-modifier chunks, 1.15x bio-pulse BGM/pace, non-spoiling masthead, 文体統一, anti-ら抜き言葉 & anti-まとめ落ち",
     ))
 
+    # 132. Channel 3 ('jintai' v4.2) visual VFX upgrade: _add_bio_pulse genuinely pulses Cyan/Coral-Red glowing organs
+    # without drifting dark background pixels, and _jintai_v4_foot_veil protects cy=1382 sticker readability while leaving y<1080 clear.
+    import numpy as np
+    from tools import cinema_vfx
+    vfx_probe = np.zeros((1920, 1080, 3), dtype=np.uint8)
+    vfx_probe[:, :] = (8, 19, 32)            # dark slate background (#081320)
+    vfx_probe[500:600, 400:500] = (30, 200, 225)   # glowing Cyan organ region
+    vfx_probe[650:750, 400:500] = (210, 65, 55)    # glowing Coral-Red organ region
+    p_peak_c = cinema_vfx._add_bio_pulse(vfx_probe, t=0.18 / 1.10, rng_seed=0)
+    p_trough_c = cinema_vfx._add_bio_pulse(vfx_probe, t=0.78 / 1.10, rng_seed=0)
+    p_peak_r = cinema_vfx._add_bio_pulse(vfx_probe, t=0.16 / 1.75, rng_seed=0)
+    p_trough_r = cinema_vfx._add_bio_pulse(vfx_probe, t=0.78 / 1.75, rng_seed=0)
+    cyan_delta = float(p_peak_c[520:580, 420:480, 2].mean()) - float(p_trough_c[520:580, 420:480, 2].mean())
+    red_delta = float(p_peak_r[670:730, 420:480, 0].mean()) - float(p_trough_r[670:730, 420:480, 0].mean())
+    bg_drift = abs(float(p_peak_c[100:200, 100:200].mean()) - float(p_trough_c[100:200, 100:200].mean()))
+    j_veil = render_mod._jintai_v4_foot_veil()
+    checks.append((
+        cyan_delta >= 18.0
+        and red_delta >= 18.0
+        and bg_drift < 2.0
+        and j_veil.getpixel((540, 800))[3] == 0
+        and j_veil.getpixel((540, 1382))[3] >= 180,
+        "Channel 3 v4.2 _add_bio_pulse pulses Cyan (66 BPM) & Coral-Red (105 BPM) organs while _jintai_v4_foot_veil shades y>=1080 behind cy=1382 subtitle",
+    ))
+
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")

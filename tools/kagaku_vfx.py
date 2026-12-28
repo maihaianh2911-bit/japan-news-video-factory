@@ -16,7 +16,10 @@ import shutil
 import subprocess
 import sys
 
-import cv2
+try:
+    import cv2
+except ImportError:  # pragma: no cover - optional fallback when opencv-python is absent on light dev hosts
+    cv2 = None  # type: ignore[assignment]
 import numpy as np
 from PIL import Image
 

@@ -4935,8 +4935,10 @@ class Scene:
                         alpha_h = clamp(rem / 0.25, 0.0, 1.0) if self.end > 0.5 else 1.0
                         frame = draw_tabi_v4_hook_banner(frame, self.release, self.beat, alpha=alpha_h)
                 elif style.jintai:
-                    # jintai v4.0 (@buzzskeleton 36.3K-share layout): 2-tier Curiosity Hook Banner ONLY in Scene 1 (0..~4s);
-                    # Scenes 2..N stay 100% clean unobstructed 3D Glass Anatomy with zero red circles or floating tags.
+                    # jintai v4.2 (@buzzskeleton 36.3K-share layout): smooth bottom dark-slate vignette dissolves lower torso edges
+                    # behind cy=1382 sticker; 2-tier Curiosity Hook Banner appears ONLY in Scene 1 (0..~3.8s).
+                    veil = _jintai_v4_foot_veil()
+                    frame.paste(veil, (0, 0), veil)
                     if self.index == 0:
                         rem = max(0.0, self.end - moment)
                         alpha_h = clamp(rem / 0.25, 0.0, 1.0) if self.end > 0.5 else 1.0
@@ -6066,10 +6068,33 @@ def draw_jintai_v4_subtitle(image: Image.Image, caption: str, age: float = 1.0):
     image.paste(art, (0, round(cy - box_h / 2)), art)
 
 
+@lru_cache(maxsize=2)
+def _jintai_v4_foot_veil() -> Image.Image:
+    """Silky dark-slate (#040812) lower vignette (y = 1080..1920) for Channel 3 ('jintai' v4.2):
+    leaves 100% of the upper/middle 3D organ stage (y = 0..1080) crystal-clear while softly dissolving lower torso/rib edges
+    behind the cy = 1382 1-line sticker subtitle."""
+    veil = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    px = veil.load()
+    y0, y1 = 1080, 1360
+    for y in range(y0, H):
+        if y <= y1:
+            u = (y - y0) / float(y1 - y0)
+            a = round(188 * (u * u * (3.0 - 2.0 * u)))
+        else:
+            u2 = min(1.0, (y - y1) / float(H - y1))
+            a = round(188 + 42 * u2)
+        row_px = (4, 8, 18, a)
+        for x in range(W):
+            px[x, y] = row_px
+    return veil
+
+
 def draw_jintai_v4_cover(base_frame: Image.Image, release, beats) -> Image.Image:
     """High-CTR @buzzskeleton-style TikTok Cover for Channel 3 ('jintai' v4.1):
     Vivid close-up 3D Glass Anatomy focal frame + giant 2-tier Curiosity Hook Banner at top + 1-line sticker hook at bottom."""
     cov = ImageEnhance.Contrast(ImageEnhance.Color(base_frame.convert("RGB")).enhance(1.08)).enhance(1.06)
+    veil = _jintai_v4_foot_veil()
+    cov.paste(veil, (0, 0), veil)
     cov = draw_jintai_v4_hook_banner(cov, release, beats[0] if beats else None, y_top=198, alpha=1.0)
     if beats and beats[0].lines:
         first_c = caption_chunks(beats[0].lines[0])[0]
