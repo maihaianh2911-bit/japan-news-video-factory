@@ -781,6 +781,10 @@ URA_DRY_LAW_LECTURES = (
     "経費として計上", "利益を圧縮", "法人口座", "キャッシュフロー", "損金算入", "減価償却", "課税所得", "B2B",
     "モチベーション", "ポジティブ思考", "引き寄せの法則", "朝活で人生", "成功マインド",
 )
+URA_V4_1_FROM = "2026-12-30"
+URA_V4_1_DRY_JARGON = ("法定耐用年数", "定率法", "定額法", "青色申告特別控除", "減価償却費")
+URA_OKANE_OVERLAP = ("エアコンの設定温度", "電気代を節約", "運転免許証", "サイドブレーキ", "ガソリンスタンド", "セラミックヒーター")
+URA_SUMMARY_OUTRO_BANNED = ("つまり", "要するに", "まとめると", "いかがでしたか", "いかがでしょうか")
 URA_MONEY_MATH_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:万円|億円|兆円|円|%|％|割|倍)")
 URA_ACTOR_ANCHORS = ("社長", "富豪", "金持ち", "店", "オーナー", "銀行", "税務署", "会社", "カード", "家賃", "客", "男", "プロ", "素人", "資産", "税金")
 URA_WEAK_TRIVIA_HOOKS = ("見たことはないだろうか", "見たことないだろうか", "ご存じだろうか", "ご存知だろうか")
@@ -1422,8 +1426,22 @@ def ura_problems(data, extra_caption=""):
                     problems.append(f'scene {sc_num}, line {ln_num}: "ura" strictly bans course/funnel/bio-link spam {spam!r}')
     v3 = isinstance(data.get("date"), str) and data["date"] >= CINEMA_V3_FROM and not data.get("trial")
     v2_dark = isinstance(data.get("date"), str) and data["date"] >= URA_V2_FROM and not data.get("trial")
-    if not has_bw_twist and (v2_dark or not v3):
+    v41_ura = isinstance(data.get("date"), str) and data["date"] >= URA_V4_1_FROM and not data.get("trial")
+    if not has_bw_twist and not v41_ura and (v2_dark or not v3):
         problems.append('"ura" requires a midpoint B&W cliffhanger twist ("bw_red" in scene.ura.modes)')
+    if v41_ura:
+        if len(scenes) < 6:
+            problems.append(f'Channel 5 v4.1 requires >= 6 structured money-flow scenes, got {len(scenes)}')
+        bw_mode_cnt = sum(
+            1 for sc in scenes
+            for m_val in (((sc.get("ura") or {}).get("modes") or []) if isinstance(sc.get("ura"), dict) else [])
+            if m_val == "bw_red"
+        )
+        if bw_mode_cnt > 2:
+            problems.append(
+                f'Channel 5 v4.1 1-Shot Impact Rule caps "bw_red" at <= 2 lines per video '
+                f'(keep Yen Ledger Cards in vivid gold/crimson; got {bw_mode_cnt} bw_red entries)'
+            )
     if v2_dark:
         if str(data.get("kicker") or "").strip() != "裏マネー学":
             problems.append(f'Channel 5 v2.0+ requires "kicker": "裏マネー学" (got {data.get("kicker")!r})')
@@ -1467,9 +1485,13 @@ def ura_problems(data, extra_caption=""):
                     problems.append(f'scene {sc_num}, line {ln_num}: Channel 5 v2.5 requires an explicit pure-kana "say" (no Kanji/ASCII digits/letters) for exact VOICEVOX pronunciation & >=60s mora count')
                 if len(txt) > 46:
                     problems.append(f'scene {sc_num}, line {ln_num}: Channel 5 v2.0+ requires punchy sentences <= 46 chars (got {len(txt)})')
-                for dry in URA_DRY_LAW_LECTURES:
+                for dry in URA_DRY_LAW_LECTURES + (URA_V4_1_DRY_JARGON if v41_ura else ()):
                     if dry in txt:
                         problems.append(f'scene {sc_num}, line {ln_num}: Channel 5 v2.0 bans dry textbook statute lectures ({dry!r}); explain the money flow through concrete story numbers instead')
+                if v41_ura:
+                    for ok_ov in URA_OKANE_OVERLAP:
+                        if ok_ov in txt:
+                            problems.append(f'scene {sc_num}, line {ln_num}: Channel 5 v4.1 bans household/car-switch tip {ok_ov!r} (0% overlap with Channel 7 okane)')
                 for preach in URA_PREACHY_ENDINGS:
                     if preach in txt:
                         problems.append(f'scene {sc_num}, line {ln_num}: Channel 5 v2.0 bans preachy household-budget moralizing ({preach!r}); close with a cold KUROMEN wealth-rule insight')
@@ -1487,6 +1509,24 @@ def ura_problems(data, extra_caption=""):
                 f'Channel 5 1-minute monetization lock requires >= {min_uc} spoken chars and >= {min_um} pure-kana "say" moras '
                 f'(got {tot_uc} chars, {tot_um} moras)'
             )
+        if v41_ura and (tot_uc > 560 or tot_um > 675):
+            problems.append(
+                f'Channel 5 v4.1 tight retention lock caps scripts at <= 560 spoken chars and <= 675 moras '
+                f'(~65-75s at 1.14x; got {tot_uc} chars, {tot_um} moras)'
+            )
+        if v41_ura and ura_spoken:
+            last_u = ura_spoken[-1].strip()
+            if last_u.endswith(("？", "?")):
+                problems.append(
+                    'scene ' + str(len(scenes)) + ', last line: Channel 5 v4.1 (KUROMEN cold closer law) bans weak question endings on the final spoken line; '
+                    'close with an authoritative declarative wealth maxim (put comment questions in caption.txt)'
+                )
+            for s_bad in URA_SUMMARY_OUTRO_BANNED:
+                if last_u.lstrip("「『 ").startswith(s_bad):
+                    problems.append(
+                        f'scene {len(scenes)}, last line: Channel 5 v4.1 bans まとめ落ち starter {s_bad!r}; '
+                        f'close with a sharp KUROMEN contrast maxim (e.g. 素人は〜、プロは〜)'
+                    )
         ura_blob = " ".join(ura_spoken)
         if len(URA_MONEY_MATH_RE.findall(ura_blob)) < 3:
             problems.append(

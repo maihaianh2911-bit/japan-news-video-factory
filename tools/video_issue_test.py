@@ -2812,6 +2812,87 @@ def main():
         "Channel 4 v4.1 (date >= 2026-12-30) locks comma-safe 2-row wrapping, yellow loop ending, 2-line masthead, 100% 常体 White Setup & anti-説明ツッコミ",
     ))
 
+    # 134. Channel 5 ('ura' v4.1, date >= 2026-12-30): 2-row readable top_box banner, uncropped vivid Ledger PNG motion,
+    # optional bw_red for Khuôn 1 + <=2 bw_red 1-Shot Impact cap, expanded tax-jargon & K07 overlap bans, and cold KUROMEN closer.
+    from news import ura as ura_v41_mod
+    k05_ban_2row = ura_v41_mod._cached_ura_top_banner("小さな会社の社長たちが揃って", "新車ではなく「4年落ち」の1500万円Gクラスを買う理由")
+    k05_ban_bb = k05_ban_2row.getbbox()
+    k05_v41_khuon1 = {
+        "stage": "script",
+        "issue": 9905,
+        "date": "2026-12-30",
+        "title": "なぜ他人が500円払って捨てる「廃タイヤ」の回収業者が、裏で月1000万円も稼ぎ出せるのか？",
+        "source": "日本自動車タイヤ協会（JATMA）統計",
+        "style": "ura",
+        "kicker": "裏マネー学",
+        "keywords": ["500円", "1億本", "月1000万円", "600万円", "3000円"],
+        "pace": {"speed": 1.14, "line_pause": 0.22, "scene_pause": 0.38},
+        "voice": 2.4,
+        "fx": {"motion": True, "depth": True, "text": True, "enhance": True},
+        "searches": ["music:file:stories/media/music/kagaku-scifi-tension.mp3", "file:stories/media/k05/shot_01.jpg"],
+        "music": {"pick": "1-1", "volume": 0.28},
+        "scenes": [
+            {"label": "1億本", "ura": {"hook_lead": "他人が500円払って捨てるゴミが", "hook_box": "なぜ裏で「月1000万円」の\n金の山に化けるのか？"}, "lines": [
+                {"text": "あなたが1本500円を払って処分した古いタイヤが、裏でいくらに化けているか知っているか？", "say": "あなたがいっぽんごひゃくえんをはらってしょぶんしたふるいタイヤが、うらでいくらにばけているかしっているか？"},
+                {"text": "日本では毎年およそ1億本もの廃タイヤが、ゴミとして吐き出されている。", "say": "にほんではまいとしおよそいちおくほんものはいタイヤが、ゴミとしてはきだされている。"},
+            ]},
+            {"label": "入口処分料", "lines": [
+                {"text": "普通の商売は商品を仕入れる段階でお金が出ていき、売れ残れば赤字になる。", "say": "ふつうのしょうばいはしょうひんをしいれるだんかいでおかねがでていき、うれのこればあかじになる。"},
+                {"text": "だが廃タイヤ回収業者は、整備工場から1本300円の処分料をもらって引き取る。", "say": "だがはいタイヤかいしゅうぎょうしゃは、せいびこうじょうからいっぽんさんびゃくえんのしょぶんりょうをもらってひきとる。"},
+                {"text": "月に2万本を集めるだけで、売る前から600万円の現金が転がり込む計算だ。", "say": "つきににまんぼんをあつめるだけで、うるまえからろっぴゃくまんえんのげんきんがころがりこむけいさんだ。"},
+            ]},
+            {"label": "海外輸出", "lines": [
+                {"text": "さらに本当の錬金術は、集めた山を選別する「出口」から始まる。", "say": "さらにほんとうのれんきんじゅつは、あつめたやまをせんべつするでぐちからはじまる。"},
+                {"text": "日本の道路は舗装が綺麗なため、溝が減ったタイヤでも側面は新品同様に生きている。", "say": "にほんのどうろはほそうがきれいなため、みぞがへったタイヤでもそくめんはしんぴんどうようにいきている。"},
+                {"text": "これを東南アジアや中東へ輸出すると、1本1500円から3000円で飛ぶように売れる。", "say": "これをとうなんアジアやちゅうとうへゆしゅつすると、いっぽんせんごひゃくえんからさんぜんえんでとぶようにうれる。"},
+            ]},
+            {"label": "燃料化", "lines": [
+                {"text": "では、完全に裂けて走れないボロボロのタイヤはどうなるのか？", "say": "では、かんぜんにさけてはしれないボロボロのタイヤはどうなるのか？"},
+                {"text": "細かく砕いてゴムチップにすれば、石炭を超える高火力のボイラー燃料に変わる。", "say": "こまかくくだいてゴムチップにすれば、せきたんをこえるこうかりょくのボイラーねんりょうにかわる。"},
+                {"text": "製紙工場やセメント工場が燃料として買い取るため、廃棄ロスはほぼゼロだ。", "say": "せいしこうじょうやセメントこうじょうがねんりょうとしてかいとるため、はいきロスはほぼゼロだ。"},
+            ]},
+            {"label": "鉄ワイヤー", "lines": [
+                {"text": "しかもタイヤの内部から抜き取った鉄のワイヤーまで、スクラップとして売れる。", "say": "しかもタイヤのないぶからぬきとったてつのワイヤーまで、スクラップとしてうれる。"},
+                {"text": "入口で処分料をもらい、出口で中古輸出と燃料の二重に売れば月1000万円を超える。", "say": "いりぐちでしょぶんりょうをもらい、でぐちでちゅうこゆしゅつとねんりょうのにじゅうにうればつきいっせんまんえんをこえる。"},
+            ]},
+            {"label": "結論", "lines": [
+                {"text": "もちろん無許可で空き地に積み上げれば違法だが、正規の許可を持つ業者には独占市場だ。", "say": "もちろんむきょかであきちにつみあげればいほうだが、せいきのきょかをもつぎょうしゃにはどくせんしじょうだ。"},
+                {"text": "素人は綺麗な商品を仕入れて値下げ競争に負け、プロは他人が嫌がるゴミの出口を握る。", "say": "しろうとはきれいなしょうひんをしいれてねさげきょうそうにまけ、プロはたにんがいやがるゴミのでぐちをにぎる。"},
+            ]},
+        ],
+    }
+    checks.append((
+        k05_ban_bb is not None and k05_ban_bb[2] < 920 and k05_ban_bb[3] <= 364
+        and ura_v41_mod._is_ledger_source("stories/media/k05/ledger_01.png")
+        and not custom.ura_problems(dict(k05_v41_khuon1))
+        and not custom.script_craft_problems(dict(k05_v41_khuon1), name="2026-12-30-kenh05-haitaiya")
+        and any("1-Shot Impact Rule" in p for p in custom.ura_problems({
+            **k05_v41_khuon1,
+            "scenes": [{**k05_v41_khuon1["scenes"][0], "ura": {**k05_v41_khuon1["scenes"][0]["ura"], "modes": ["bw_red", "bw_red", "bw_red"]}}, *k05_v41_khuon1["scenes"][1:]],
+        }))
+        and any("法定耐用年数" in p for p in custom.ura_problems({
+            **k05_v41_khuon1,
+            "scenes": [*k05_v41_khuon1["scenes"][:5], {
+                "label": "専門用語",
+                "lines": [
+                    {"text": "法定耐用年数を過ぎた資産は定率法で償却する。", "say": "ほうていたいようねんすうをすぎたしさんはていりつほうでしょうきゃくする。"},
+                    k05_v41_khuon1["scenes"][5]["lines"][1],
+                ],
+            }],
+        }))
+        and any("KUROMEN cold closer law" in p for p in custom.ura_problems({
+            **k05_v41_khuon1,
+            "scenes": [*k05_v41_khuon1["scenes"][:5], {
+                "label": "疑問終わり",
+                "lines": [
+                    k05_v41_khuon1["scenes"][5]["lines"][0],
+                    {"text": "あなたの周りにも不思議な商売はあるだろうか？", "say": "あなたのまわりにもふしぎなしょうばいはあるだろうか？"},
+                ],
+            }],
+        })),
+        "Channel 5 v4.1 (date >= 2026-12-30) locks 2-row readable top banner, uncropped Ledger PNGs, optional/capped bw_red, dry tax-jargon bans & cold KUROMEN closer",
+    ))
+
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")

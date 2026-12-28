@@ -411,14 +411,20 @@ def _extract_top_banner(beats, release, lead_rows: tuple[str, ...], box_rows: tu
 
 @lru_cache(maxsize=16)
 def _cached_ura_top_banner(top_lead: str, top_box: str) -> Image.Image:
-    """Pre-render @burugori_official-style 2-Tier Red-over-Obsidian Top Topic Banner centered at cx=540 (y = 190..316, x < 916)."""
-    sp_top = _fit_line_sprite(top_lead.rstrip("、，。"), 32, 22, 696, "#FFFFFF", 5.5)
-    sp_bot = _fit_line_sprite(top_box.rstrip("、，。"), 39, 25, 704, "#FFD83B", 6.5)
-    ban_w = int(clamp(max(sp_top.width, sp_bot.width) + 38, 500, 740))  # HOOK_CX=540 -> x in [170..910] < 916!
-    top_h, bot_h = 50, 68
+    """Pre-render @burugori_official-style 2-Tier Red-over-Obsidian Top Topic Banner centered at cx=540 (y = 194..346, x < 916).
+    Wraps >19-char `top_box` cleanly onto 2 bold rows (34-38px) so the main yellow title never shrinks smaller than `top_lead`."""
+    sp_top = _fit_line_sprite(top_lead.rstrip("、，。"), 31, 22, 696, "#FFFFFF", 5.5)
+    clean_box = top_box.rstrip("、，。")
+    box_lines = _wrap_hook_rows(clean_box, 2, 16) if len(clean_box) > 19 else (clean_box,)
+    start_b_sz = 36 if len(box_lines) >= 2 else 40
+    sp_bots = [_fit_line_sprite(r.rstrip("、，。"), start_b_sz, 28, 704, "#FFD83B", 6.5) for r in box_lines]
+    max_bot_w = max((s.width for s in sp_bots), default=320)
+    ban_w = int(clamp(max(sp_top.width, max_bot_w) + 38, 500, 740))  # HOOK_CX=540 -> x in [170..910] < 916!
+    top_h = 48
+    bot_h = 100 if len(sp_bots) >= 2 else 68
     ban_h = top_h + bot_h
     bx = int(round(HOOK_CX - ban_w * 0.5))
-    by = 196
+    by = 194
 
     layer = Image.new("RGBA", (W, by + ban_h + 18), (0, 0, 0, 0))
     sh = Image.new("RGBA", layer.size, (0, 0, 0, 0))
@@ -442,10 +448,19 @@ def _cached_ura_top_banner(top_lead: str, top_box: str) -> Image.Image:
 
     tx0 = int(round(HOOK_CX - sp_top.width * 0.5))
     ty0 = by + (top_h - sp_top.height) // 2 - 2
-    tx1 = int(round(HOOK_CX - sp_bot.width * 0.5))
-    ty1 = by + top_h + (bot_h - sp_bot.height) // 2 - 2
     layer.alpha_composite(sp_top, (tx0, max(0, ty0)))
-    layer.alpha_composite(sp_bot, (tx1, max(0, ty1)))
+    if len(sp_bots) == 1:
+        tx1 = int(round(HOOK_CX - sp_bots[0].width * 0.5))
+        ty1 = by + top_h + (bot_h - sp_bots[0].height) // 2 - 2
+        layer.alpha_composite(sp_bots[0], (tx1, max(0, ty1)))
+    else:
+        step_b = int(sp_bots[0].height * 0.72)
+        tot_bh = step_b + sp_bots[1].height
+        cur_by = by + top_h + (bot_h - tot_bh) // 2 - 1
+        for sp_b in sp_bots:
+            tx_b = int(round(HOOK_CX - sp_b.width * 0.5))
+            layer.alpha_composite(sp_b, (tx_b, max(0, cur_by)))
+            cur_by += step_b
     return layer
 
 
@@ -495,19 +510,27 @@ def _paint_ura_hook_poster(
 _PANEL_CACHE: dict[tuple, tuple[object, Image.Image, Image.Image]] = {}
 
 
-def _load_oversized_panel(source, fx: float, fy: float, cacheable: bool = True) -> tuple[Image.Image, Image.Image]:
-    """Pre-trim outer edge margin and scale panel to 1.20x full-bleed 9:16 (1296x2304) in vivid dark-cinema & gritty B&W."""
+def _is_ledger_source(source, ph=None) -> bool:
+    if isinstance(source, (str, Path)) and str(source).lower().endswith(".png"):
+        return True
+    if ph is not None and (getattr(ph, "depth", True) is False or getattr(ph, "fit", "") == "contain"):
+        return True
+    return False
+
+
+def _load_oversized_panel(source, fx: float, fy: float, cacheable: bool = True, is_ledger: bool = False) -> tuple[Image.Image, Image.Image]:
+    """Pre-trim outer edge margin (skipped on flat `.png` Yen Ledger Cards) and scale panel to 1.20x full-bleed 9:16."""
     is_pil = isinstance(source, Image.Image)
-    key = (("pil", id(source), source.size) if is_pil else ("path", str(source)), round(fx, 3), round(fy, 3))
+    key = (("pil", id(source), source.size) if is_pil else ("path", str(source)), round(fx, 3), round(fy, 3), is_ledger)
     if cacheable and key in _PANEL_CACHE:
         _, cached_color, cached_bw = _PANEL_CACHE[key]
         return cached_color, cached_bw
 
-    tw, th = int(W * 1.20), int(H * 1.20)
+    tw, th = (W, H) if is_ledger else (int(W * 1.20), int(H * 1.20))
     raw = source.convert("RGB") if is_pil else Image.open(source).convert("RGB")
     rw, rh = raw.size
-    mx, my = round(rw * 0.035), round(rh * 0.035)
-    src = raw.crop((mx, my, rw - mx, rh - my))
+    mx, my = (0, 0) if is_ledger else (round(rw * 0.035), round(rh * 0.035))
+    src = raw if is_ledger else raw.crop((mx, my, rw - mx, rh - my))
     sw, sh = src.size
     scale = max(tw / max(1, sw), th / max(1, sh))
     nw, nh = max(tw, round(sw * scale)), max(th, round(sh * scale))
@@ -536,8 +559,20 @@ def _resolve_shot_image(sh: dict, t_local: float, s_dur: float) -> tuple[object,
 
 
 def _render_panel_motion(source, fx: float, fy: float, move: str, u: float,
-                         bw: bool = False, t_local: float = 0.0, cacheable: bool = True) -> Image.Image:
-    color_img, bw_img = _load_oversized_panel(source, fx, fy, cacheable=cacheable)
+                         bw: bool = False, t_local: float = 0.0, cacheable: bool = True, is_ledger: bool = False) -> Image.Image:
+    if is_ledger or _is_ledger_source(source):
+        # Ura Yen Ledger Cards stay 100% vivid color (1-Shot Impact Rule) & centered cx=540 without edge-cropping or lateral pan
+        color_img, _ = _load_oversized_panel(source, 0.5, 0.5, cacheable=cacheable, is_ledger=True)
+        ez = ease(u)
+        z_l = lerp(1.00, 1.018, ez)
+        cw, ch = W / z_l, H / z_l
+        x0, y0 = (W - cw) * 0.5, (H - ch) * 0.5
+        patch = color_img.resize((W, H), Image.Resampling.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch))
+        arr = np.asarray(patch, dtype=np.float32) * _LOWER_VIGNETTE
+        grained = np.clip(np.round(arr).astype(np.int16) + _GRAIN, 0, 255).astype(np.uint8)
+        return Image.fromarray(grained, mode="RGB")
+
+    color_img, bw_img = _load_oversized_panel(source, fx, fy, cacheable=cacheable, is_ledger=False)
     src = bw_img if bw else color_img
     sw, sh = src.size  # 1296 x 2304
     ez = ease(u)

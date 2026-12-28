@@ -93,3 +93,31 @@
 28. **宝くじの還元率「約46%」という残酷な算数**: Nộp `1000円` thì ngay từ giây mua vé đã mất đứt `540円` cho nhà tổ chức — trò chơi duy nhất mà người càng thiếu tiền càng mua nhiều.
 29. **賃貸マンションの初期費用に紛れ込む「消毒代・安心サポート・鍵交換」の裏値札**: Những dòng phí in sẵn trên báo giá như thể bắt buộc theo luật nhưng thực chất là khoản lãi thuần tự kê của khâu môi giới.
 30. **値段は据え置き「送料無料・実質値下げ」の裏でグラム数が2割消えるステルス値上げ**: Giữ nguyên con số `198円` ngoài vỏ hộp để não người mua không bật còi cảnh báo, nhưng đáy hộp được dập lõm cao lên giảm `20%` ruột bên trong.
+
+---
+
+## 4. Kịch Bản Mẫu Vàng Đã Chốt (`v4.1` — Công Thức Đào Tới Cái Bẫy Tầng 2 `@burugori_official × @akamen_money`)
+
+> **Công thức 4 nấc vượt hẳn video tài chính hời hợt (`498` chữ / `612` mora ≈ `69,8s` ở `1.14x`, `100% 常体`)**:
+> 1. **Nấc 1 (`0.0s–12s`) — Nghịch lý tài sản ai đi ngoài phố Nhật cũng thấy**: Đất vàng ngay cạnh nhà ga nhưng chủ đất không xây tòa nhà nào, chỉ kẻ vạch trắng đặt máy khóa bánh xe thu `月60万円`.
+> 2. **Nấc 2 (`12s–32s`) — Phép tính Tầng 1 (`一括借り上げ` Vốn `0円`)**: So trực diện với vay `1億円` xây chung cư gánh rủi ro `30年` vs cho công ty bãi xe thuê trọn gói vốn `0円`, mùng 1 hàng tháng nhận cứng `60万円`.
+> 3. **Nấc 3 (`32s–54s`) — Cú lật Tầng 2 (`"bw_red"` `1-Shot Impact` — Cái bẫy thuế đất gấp `6倍` & Quyền bán đất hàng trăm triệu yên)**: Lật tẩy điểm mù mà kênh BĐS nghiệp dư bỏ sót: phá nhà làm bãi đỗ xe khiến thuế đất tăng gấp `6倍` (`住宅用地の特例` biến mất) — giới địa chủ cố tình chịu thuế này để tránh bị luật bảo vệ người thuê nhà (`借地借家法`) khóa chân, giữ quyền tháo máy trong `2週間` bán gọn khu đất giá đỉnh `数億円`!
+> 4. **Nấc 4 (`54s–69s`) — Mệnh đề kết lạnh `KUROMEN` (`素人は〜、プロは〜`)**: Khép bằng quy luật đối xứng sắc lạnh, không hỏi vuốt đuôi.
+
+- **`hook_lead` / `hook_box`**: `駅前の一等地なのに建物を建てず` / `白線を引くだけの駐車場で\n地主が裏で狙う「数億円」の出口`
+- **15 câu chuẩn (`100% 常体`)**:
+  1. `駅前の一等地にアパートを建てず、白線を引くだけの駐車場にする地主の裏計算を知っているか？`
+  2. `普通に考えれば、10階建てのビルやマンションを建てた方が家賃は遥かに高い。`
+  3. `だが建物を建てれば銀行から1億円の借金を背負い、空室や修繕のリスクが30年続く。`
+  4. `一方コインパーキングなら、運営会社が機械代を全額出して土地を一括で借り上げる。`
+  5. `地主の初期費用は0円で、車が1台も止まらなくても毎月60万円の固定賃料が振り込まれるのだ。`
+  6. `ただし、ここには素人が絶対に気づかない税金の罠がある。` *(bật `1-Shot "bw_red"`)*
+  7. `住宅を壊して駐車場にした瞬間、土地の優遇が消えて固定資産税が最大6倍に跳ね上がる。`
+  8. `月60万円をもらっても、半分近くが税金で消えてしまう計算だ。`
+  9. `それでも大物地主が駐車場を選ぶ本当の狙いは、目先の小銭ではない。`
+  10. `一度アパートを建てて人が住むと、日本の強い法律で入居者を簡単に立ち退かせられない。`
+  11. `再開発で「5億円で買いたい」という大企業が来ても、建物があるせいで売り時を逃すのだ。`
+  12. `だがコインパーキングなら、機械を外すだけでわずか2週間で真っ白な更地に戻せる。`
+  13. `つまりあの駐車場の正体は、税金を払ってでも「最高値で売る権利」を守る待機装置である。`
+  14. `維持費を稼ぎながら、街の値段が跳ね上がる瞬間だけを静かに待っているのだ。`
+  15. `素人は目先の家賃収入に縛られ、プロはいつでも数億円に換えられる自由な更地を握り続ける。`
