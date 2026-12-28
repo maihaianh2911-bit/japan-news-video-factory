@@ -812,10 +812,13 @@ OKANE_V4_1_FROM = "2026-12-30"
 OKANE_TABI_OVERLAP = ("新幹線の", "飛行機の", "旅客機", "滑走路", "豪華客船", "クルーズ船", "パスポートの", "空港の地下")
 OKANE_URA_OVERLAP = ("減価償却", "損金算入", "役員報酬", "タックスヘイブン", "法人税の抜け穴")
 EDO_SEALS = {"江戸秘録", "江戸の暮らし", "江戸の裏知識", "江戸の食と物価"}
-EDO_UNIT_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:文|両|分|朱|合|升|俵|石|円|万円|人|万人|倍|年|時間|キロ|km|m|メートル|センチ|cm|割|%|％|選)")
+EDO_UNIT_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:文|両|分|朱|合|升|俵|石|貫|匁|畳|円|万円|人|万人|倍|年|時間|キロ|km|m|メートル|センチ|cm|割|%|％|選)")
 EDO_SLOW_PREAMBLES = ("江戸時代の人々は", "江戸時代の暮らしは", "かつての日本では", "歴史の授業では", "昔の人々は")
 EDO_ABSTRACT_ENDINGS = ("裏で縛り続けていたのです", "今に伝えているのです", "歴史に刻まれているのです", "考えさせられます", "いかがでしたか", "いかがでしょうか")
 EDO_V3_ABSTRACT_ENDINGS = ("今に伝えています", "受け継がれているのです", "語り継がれています", "伝えられています")
+EDO_V4_1_FROM = "2026-12-30"
+EDO_MODERN_OVERLAP = ("明治時代の", "大正時代の", "昭和の", "太平洋戦争", "第二次世界大戦", "GHQ", "高度経済成長", "バブル時代")
+EDO_MON_CONV_RE = re.compile(r"([1-9][0-9]{0,2})文[、，はがで＝=（(\s]*(?:今の|現在の|現代の)?約?([0-9,]+)円")
 SHOKU_BRAND_TABOO = (
     "スジャータ", "ベターハーフ", "パスコ", "山崎製パン", "ヤマザキ", "フジパン", "シャウエッセン",
     "伊藤ハム", "日本ハム", "丸大ハム", "明治ブルガリア", "森永乳業", "ヤクルト", "カルビー", "フルグラ",
@@ -2107,14 +2110,42 @@ def edo_problems(data, extra_caption=""):
             problems.append('"edo" v3.0 (@edotimetravelno2 viral script law) requires >= 2 concrete Edo money/quantity conversions (e.g. 4文, 100円, 1日5合, 200年, 3000人)')
         polite_endings_e = sum(
             1 for t in edo_texts
-            if re.sub(r"[。！？!?」』）)\s]+$", "", t).endswith(("ます", "ました", "です", "でした", "ません"))
+            if re.sub(r"[。！？!?」』）)\s]+$", "", re.sub(r"「[^」]*」", "", t)).endswith(("ます", "ました", "です", "でした", "ません", "でしょうか"))
         )
-        max_e_polite = 0.25 if v4_edo else 0.65
+        v4_1_edo = isinstance(data.get("date"), str) and data["date"] >= EDO_V4_1_FROM and not data.get("trial")
+        max_e_polite = 0.0 if v4_1_edo else (0.25 if v4_edo else 0.65)
         if edo_texts and polite_endings_e / len(edo_texts) > max_e_polite:
             problems.append(
                 f'"edo" bans monotonous textbook "〜です/〜ます/〜ました" narration ({polite_endings_e}/{len(edo_texts)} lines > {int(max_e_polite*100)}%); '
-                f'use vivid documentary 常体 (〜だった / 〜ていた / 〜のである) like @edotimetravelno2'
+                f'use 100% vivid documentary 常体 (〜だった / 〜ていた / 〜である / 〜のだ) like @edotimetravelno2'
             )
+        if v4_1_edo:
+            mh_e = (data.get("masthead") or "").strip()
+            mh_rows_e = [r.strip() for r in mh_e.splitlines() if r.strip()]
+            if len(mh_rows_e) != 2 or len(mh_rows_e[0]) > 16 or len(mh_rows_e[1]) > 18:
+                problems.append(
+                    f'"edo" v4.1 requires explicit 2-row "masthead" (row 1 <= 16 chars, row 2 <= 18 chars) for clean Emaki banner (got {mh_e!r})'
+                )
+            if tot_ec > 555 or tot_em > 680:
+                problems.append(
+                    f'"edo" v4.1 tight Emaki documentary ceiling allows <= 555 chars and <= 680 moras at 1.14x (got {tot_ec} chars, {tot_em} moras)'
+                )
+            full_edo_scope = (data.get("title") or "") + " " + edo_blob
+            for mod_ov in EDO_MODERN_OVERLAP:
+                if mod_ov in full_edo_scope:
+                    problems.append(f'"edo" v4.1 bans post-1868 modern history topic {mod_ov!r} (belongs to Channel 1 "magazine" or Channel 6 "showa_cinema")')
+            for m_mon in EDO_MON_CONV_RE.finditer(edo_blob):
+                mon_n = int(m_mon.group(1))
+                yen_n = int(m_mon.group(2).replace(",", ""))
+                rate = yen_n / max(1, mon_n)
+                if not (12.0 <= rate <= 45.0):
+                    problems.append(
+                        f'"edo" v4.1 currency conversion error: {mon_n}文 -> {yen_n}円 ({rate:.1f}円/文) violates Edo standard 1文≒20〜30円 (25円 benchmark)'
+                    )
+            if edo_texts and edo_texts[-1].rstrip().endswith(("？", "?", "か。", "か")):
+                problems.append(
+                    'final line: "edo" v4.1 must close voiceover on a resonant contrasting 常体 statement over bamboo flute (put interactive questions in caption.txt)'
+                )
         if edo_texts:
             for bad_v3_end in EDO_V3_ABSTRACT_ENDINGS:
                 if bad_v3_end in edo_texts[-1]:

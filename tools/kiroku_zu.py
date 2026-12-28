@@ -786,11 +786,13 @@ def kurashi(spec):
                 edo_txt = row.get("edo", "")
                 mod_txt = row.get("modern", "")
                 mid_y = (cy0 + cy1) // 2 - (12 * S if "share" in row else 0)
-                lsz = next((sz for sz in range(36, 22, -2) if display(sz * S).getlength(lbl_txt) <= 316 * S), 22)
+                val_str = f"{edo_txt} → {mod_txt}" if edo_txt and mod_txt else (mod_txt or edo_txt)
+                vsz = next((sz for sz in range(38, 20, -2) if display(sz * S).getlength(val_str) <= 336 * S), 20)
+                v_w = display(vsz * S).getlength(val_str)
+                max_lbl_w = max(180 * S, (tx_r - tx_l) - v_w - 28 * S)
+                lsz = next((sz for sz in range(36, 18, -2) if display(sz * S).getlength(lbl_txt) <= min(326 * S, max_lbl_w)), 18)
                 d.text((tx_l, mid_y), lbl_txt, font=display(lsz * S),
                        fill=(*IVORY, round(255 * appear)), anchor="lm", stroke_width=3 * S, stroke_fill=(12, 9, 7, round(245 * appear)))
-                val_str = f"{edo_txt} → {mod_txt}" if edo_txt and mod_txt else (mod_txt or edo_txt)
-                vsz = next((sz for sz in range(38, 22, -2) if display(sz * S).getlength(val_str) <= 332 * S), 22)
                 vcol = (255, 214, 92) if accent else (246, 228, 178)
                 d.text((tx_r, mid_y), val_str, font=display(vsz * S),
                        fill=(*vcol, round(255 * appear)), anchor="rm", stroke_width=4 * S, stroke_fill=(12, 9, 7, round(245 * appear)))

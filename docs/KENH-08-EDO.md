@@ -95,3 +95,28 @@
 28. **戦国武将が戦場へ持っていった「携帯食（兵糧丸・干し飯・味噌玉）」が現代のサバイバル食顔負けだった**: Viên lương khô trộn bột gạo nếp, hạt sen, nhân sâm và mật ong đeo ngang hông giữ sức hành quân suốt 3 ngày không cần nhóm lửa lộ khói.
 29. **徳川家康が天下を取れた最大の理由は「健康オタク」だったから！？自ら薬を調合し麦飯を食べて75歳まで生きた執念**: Trong thời đại tuổi thọ trung bình dưới 40, Ieyasu tự nghiền thảo dược, ăn cơm lúa mạch `麦飯` giàu vitamin B1 và bơi lội cưỡi ngựa để sống lâu hơn toàn bộ đối thủ.
 30. **なぜ江戸時代は「260年間」も大きな戦争が一度も起きなかったのか？世界史でも奇跡と呼ばれる徳川の3重ロック装置**: Kết hợp thu hồi vũ khí, chuyển lãnh địa `国替え`, kiểm soát mỏ vàng bạc và khóa đường giao thương khiến không một lãnh chúa nào tích đủ lương thảo gây chiến.
+
+---
+
+## 5. Kịch Bản Mẫu Vàng Đã Chốt (`v4.1` — Phóng Sự Điện Ảnh `100% 常体` Chuẩn `@edotimetravelno2` × `江戸秘録` `#221`)
+
+> **Nâng cấp `v4.1` (`date >= 2026-12-30` — `503` chữ / `628` mora ≈ `70,6s` ở `1.14x`, khóa `100% 常体` `0` câu `です・ます`, kiểm toán tỷ giá `1文≒25円 / 1両≒10万円`, chống đè 2 cột trên thẻ `kurashi` & khép bằng mệnh đề dư vị trên tiếng sáo trúc)**:
+> - Khác hẳn các kênh lịch sử sơ sài chép Wikipedia kiểu *"Truyền Mã Đinh là nhà tù thời Edo, trưởng buồng gọi là Rōnanushi"* hay vẽ sai song sắt/nến cháy trong buồng giam, bản `V2` phục dựng chính xác sử liệu `『牢獄秘録』・『公事方御定書』`: **song gỗ vuông ghép kép `二重の角材` tối đen vì luật `火気厳禁` → tháp quyền lực `12枚重ねの畳` của `牢名主` & tiền thông cửa `ツル 1両＝約10万円` → cú lật nhân tính `切り放ち` mở toang cửa ngục đêm đại hỏa hoạn chỉ bằng một lời hứa miệng → cơ chế tâm lý giảm án `罪が一段階軽くなる` khiến đoàn tù nhân tự giác nối hàng đi xuyên làn khói tro tàn quay về ngục**.
+
+- **`masthead`**: `江戸秘録\n火事の夜に囚人を逃がす掟` (`kicker: "江戸秘録"`)
+- **15 câu chuẩn**:
+  1. `[QUOTE]` `江戸の牢獄には、大火事の夜だけ囚人を全員外へ逃がす信じがたい掟があった。`
+  2. `伝馬町牢屋敷は鉄格子ではなく、太い角材を二重に組んだ暗闇の木造牢である。`
+  3. `火気厳禁の牢内には役人すら入らず、囚人のボス「牢名主」が全てを支配していた。`
+  4. `平の囚人が板の間に身を縮める横で、牢名主だけは12枚重ねの畳に座っていたのだ。`
+  5. `新入りは「ツル」と呼ばれる金品を渡さなければ、息も詰まる隅へ追いやられる。`
+  6. `差し入れの相場は1両、今の約10万円にのぼり、金がそのまま命綱になった。`
+  7. `だが、そんな地獄の牢にも一つだけ人間の情けが残されていた。`
+  8. `江戸の大火が迫ると、奉行所は鍵を開けて囚人を逃がす「切り放ち」を行ったのである。`
+  9. `条件はただ一つ、「火が消えたら必ず戻れ」という口約束だけだった。`
+  10. `そのまま逃げ切れば自由にも見えるが、実際は大半の囚人が自ら戻ってきた。`
+  11. `約束を守って帰れば罪が一段階軽くなり、死罪すら免れる特例があったからだ。`
+  12. `逆に逃げ続ければ、捕まった瞬間に問答無用の極刑が待っていた。`
+  13. `監視カメラも手錠もない時代である。`
+  14. `幕府は鉄の鎖ではなく、「助かりたい」という人間の本音で囚人を繋ぎ止めた。`
+  15. `焼け跡の煙の中へ囚人が列をなして戻る光景こそ、江戸の法の恐ろしさと粋だったのだ。`

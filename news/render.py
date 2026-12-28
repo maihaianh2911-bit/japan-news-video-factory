@@ -2647,23 +2647,22 @@ def shoku_shade():
 
 @lru_cache(maxsize=1)
 def edo_shade():
-    """"edo" v4.0: clean minimalist warm sumi-ink vignette leaving central Ukiyo-e artwork & kurashi cards vivid."""
+    """"edo" v4.1: smooth minimalist warm sumi-ink vignette (zero banding at y=1460..1520) keeping Ukiyo-e & kurashi vivid."""
     col = Image.new("L", (1, H), 0)
     px = col.load()
     for y in range(H):
         a = 0.0
-        if y < 240:
-            t = 1.0 - y / 240.0
-            a = 58.0 * (t * t)
-        elif 1120 <= y <= 1460:
-            mid_d = abs(y - 1310.0) / 180.0
-            if mid_d < 1.0:
-                s = 1.0 - mid_d
-                a = 94.0 * (s * s * (3.0 - 2.0 * s))
-        elif y > 1520:
-            t = min(1.0, (y - 1520) / 390.0)
-            a = 102.0 * (t * t)
-        px[0, y] = min(118, round(a))
+        if y < 245:
+            t = 1.0 - y / 245.0
+            a = 62.0 * (t * t)
+        elif y >= 1110:
+            if y <= 1360:
+                u = (y - 1110.0) / 250.0
+                a = 104.0 * (u * u * (3.0 - 2.0 * u))
+            else:
+                u = min(1.0, (y - 1360.0) / 560.0)
+                a = 104.0 + 26.0 * (u * u)
+        px[0, y] = min(132, round(a))
     shade = Image.new("RGBA", (W, H), (10, 7, 5, 255))
     shade.putalpha(col.resize((W, H), Image.Resampling.BILINEAR))
     return shade
@@ -6107,7 +6106,9 @@ def draw_jintai_v4_cover(base_frame: Image.Image, release, beats) -> Image.Image
     return cov
 
 
-_EDO_DANGER_RE = re.compile(r"重罪|死罪|処刑|命を落とす|禁止|猛毒|危険|地獄|極刑|罠|追放|島流し")
+_EDO_DANGER_RE = re.compile(
+    r"重罪|死罪|処刑|命を落とす|禁止|猛毒|危険|地獄|極刑|罠|追放|島流し|獄門|打ち首|火あぶり|入墨|連座|火気厳禁|厳禁|切腹"
+)
 
 
 def draw_edo_v4_hook_banner(frame: Image.Image, release, beat=None, y_top: int = 198, alpha: float = 1.0) -> Image.Image:
@@ -6128,8 +6129,12 @@ def draw_edo_v4_hook_banner(frame: Image.Image, release, beat=None, y_top: int =
     draw = ImageDraw.Draw(overlay)
     cx = W // 2
 
-    f1 = mincho_font(34)
-    w1 = min(680, round(f1.getlength(row1)) + 44)
+    sz1 = 34
+    f1 = mincho_font(sz1)
+    while sz1 > 24 and f1.getlength(row1) > 636:
+        sz1 -= 2
+        f1 = mincho_font(sz1)
+    w1 = min(684, round(f1.getlength(row1)) + 44)
     h1 = 52
     x1_0 = cx - w1 // 2
     draw.rounded_rectangle((x1_0, y_top, x1_0 + w1, y_top + h1), radius=10,
@@ -6170,7 +6175,10 @@ def _edo_v4_sub_layer(caption: str, keywords_key: tuple) -> tuple[Image.Image, i
     cx = W / 2.0
 
     auto_nums = tuple(m.group(0) for r in rows for m in KAGAKU_AUTO_NUM_RE.finditer(r))
-    edo_ranks = tuple(m.group(0) for r in rows for m in re.finditer(r"(?:一|二|三|四|五|[1-5１-５])つ目|第[1-5１-５一二三]位|[0-9０-９]+(?:文|両|合|升|里)", r))
+    edo_ranks = tuple(
+        m.group(0) for r in rows
+        for m in re.finditer(r"(?:一|二|三|四|五|[1-5１-５])つ目|第[1-5１-５一二三]位|[0-9０-９]+(?:文|両|分|朱|合|升|石|俵|貫|匁|里|畳(?:半)?)", r)
+    )
     danger_hits = tuple(m.group(0) for r in rows for m in _EDO_DANGER_RE.finditer(r))
     merged_kw = tuple(sorted({*keywords_key, *auto_nums, *edo_ranks, *danger_hits}, key=len, reverse=True))
 
@@ -6370,8 +6378,12 @@ def draw_jinja_v4_hook_banner(frame: Image.Image, release, beat=None, y_top: int
     draw = ImageDraw.Draw(overlay)
     cx = W // 2
 
-    f1 = mincho_font(34)
-    w1 = min(680, round(f1.getlength(row1)) + 46)
+    sz1 = 34
+    f1 = mincho_font(sz1)
+    while sz1 > 24 and f1.getlength(row1) > 636:
+        sz1 -= 2
+        f1 = mincho_font(sz1)
+    w1 = min(684, round(f1.getlength(row1)) + 46)
     h1 = 52
     x1_0 = cx - w1 // 2
     draw.rounded_rectangle((x1_0, y_top, x1_0 + w1, y_top + h1), radius=10,

@@ -3053,6 +3053,67 @@ def main():
         "Channel 7 v4.1 (date >= 2026-12-30) locks comma/unit YELLOW_REGEX, compound-date atomicity, 2-zone callout Safe-Zone & K11/K05 firewalls",
     ))
 
+    k08_v41_base = {
+        "stage": "script",
+        "issue": 1008,
+        "date": "2026-12-30",
+        "title": "囚人が支配した江戸の牢獄「伝馬町牢屋敷」…大火事の夜だけ全員を解き放つ衝撃の掟「切り放ち」",
+        "masthead": "江戸秘録\n火事の夜に囚人を逃がす掟",
+        "source": "『牢獄秘録』・徳川幕府『公事方御定書』伝馬町牢屋敷および切り放ち記録",
+        "style": "edo",
+        "kicker": "江戸秘録",
+        "keywords": ["伝馬町牢屋敷", "12枚", "1両", "約10万円", "切り放ち", "死罪", "極刑"],
+        "pace": {"speed": 1.14, "line_pause": 0.24, "scene_pause": 0.40},
+        "voice": 2.4,
+        "fx": {"motion": True, "depth": True, "text": True, "enhance": True},
+        "searches": [
+            "music:file:stories/media/music/owner-flute-1-long.mp3",
+            "wiki:伝馬町牢屋敷 => Edo period Denmacho prison historical diagram",
+        ],
+        "music": {"pick": "1-1", "volume": 0.60},
+        "scenes": [
+            {"label": "大火事の夜の掟", "lines": [{"text": "江戸の牢獄には、大火事の夜だけ囚人を全員外へ逃がす信じがたい掟があった。", "say": "えどのろうごくには、おおかじのよるだけしゅうじんをぜんいんそとへにがすしんじがたいおきてがあった。", "quote": True}]},
+            {"label": "木造牢と牢名主12枚畳", "lines": [
+                {"text": "伝馬町牢屋敷は鉄格子ではなく、太い角材を二重に組んだ暗闇の木造牢である。", "say": "でんまちょうろうやしきはてつごうしではなく、ふといかくざいをにじゅうにくんだくらやみのもくぞうろうである。"},
+                {"text": "火気厳禁の牢内には役人すら入らず、囚人のボス「牢名主」が全てを支配していた。", "say": "かきげんきんのろうないにはやくにんすらはいらず、しゅうじんのボス、ろうなぬしがすべてをしはいしていた。"},
+                {"text": "平の囚人が板の間に身を縮める横で、牢名主だけは12枚重ねの畳に座っていたのだ。", "say": "ひらのしゅうじんがいたのまにみをちぢめるよこで、ろうなぬしだけはじゅうにまいがさねのたたみにすわっていたのだ。"},
+            ]},
+            {"label": "ツル1両10万円", "lines": [
+                {"text": "新入りは「ツル」と呼ばれる金品を渡さなければ、息も詰まる隅へ追いやられる。", "say": "しんいりはツルとよばれるきんぴんをわたさなければ、いきもつまるすみへおいやられる。"},
+                {"text": "差し入れの相場は1両、今の約10万円にのぼり、金がそのまま命綱になった。", "say": "さしいれのそうばはいちりょう、いまのやくじゅうまんえんにのぼり、かねがそのままいのちづなになった。"},
+            ]},
+            {"label": "切り放ちの口約束", "lines": [
+                {"text": "だが、そんな地獄の牢にも一つだけ人間の情けが残されていた。", "say": "だが、そんなじごくのろうにもひとつだけにんげんのなさけがのこされていた。"},
+                {"text": "江戸の大火が迫ると、奉行所は鍵を開けて囚人を逃がす「切り放ち」を行ったのである。", "say": "えどのおおかじがせまると、ぶぎょうしょはかぎをあけてしゅうじんをにがすきりはなちをおこなったのである。"},
+                {"text": "条件はただ一つ、「火が消えたら必ず戻れ」という口約束だけだった。", "say": "じょうけんはただひとつ、ひがきえたらかならずもどれというくちやくそくだけだった。"},
+            ]},
+            {"label": "減刑の特例と極刑", "lines": [
+                {"text": "そのまま逃げ切れば自由にも見えるが、実際は大半の囚人が自ら戻ってきた。", "say": "そのままにげきればじゆうにもみえるが、じっさいはたいはんのしゅうじんがみずからもどってきた。"},
+                {"text": "約束を守って帰れば罪が一段階軽くなり、死罪すら免れる特例があったからだ。", "say": "やくそくをまもってかえればつみがいちだんかいかるくなり、しざいすらまぬがれるとくれいがあったからだ。"},
+                {"text": "逆に逃げ続ければ、捕まった瞬間に問答無用の極刑が待っていた。", "say": "ぎゃくににげつづければ、つかまったしゅんかんにもんどうむようのきょっけいがまっていた。"},
+            ]},
+            {"label": "江戸の法の恐ろしさと粋", "lines": [
+                {"text": "監視カメラも手錠もない時代である。", "say": "かんしカメラもてじょうもないじだいである。"},
+                {"text": "幕府は鉄の鎖ではなく、「助かりたい」という人間の本音で囚人を繋ぎ止めた。", "say": "ばくふはてつのくさりではなく、たすかりたいというにんげんのほんねでしゅうじんをつなぎとめた。"},
+                {"text": "焼け跡の煙の中へ囚人が列をなして戻る光景こそ、江戸の法の恐ろしさと粋だったのだ。", "say": "やけあとのけむりのなかへしゅうじんがれつをなしてもどるこうけいこそ、えどのほうのおそろしさといきだったのだ。"},
+            ]},
+        ],
+    }
+    checks.append((
+        not custom.edo_problems(dict(k08_v41_base))
+        and not custom.script_craft_problems(dict(k08_v41_base), name="2026-12-30-kenh08-denmacho")
+        and any("100% vivid documentary 常体" in p for p in custom.edo_problems({
+            **k08_v41_base,
+            "scenes": [*k08_v41_base["scenes"][:5], {"label": "NG", "lines": [{"text": "江戸の牢屋は不思議な場所でした。", "say": "えどのろうやはふしぎなばしょでした。"}]}],
+        }))
+        and any("currency conversion error" in p for p in custom.edo_problems({
+            **k08_v41_base,
+            "scenes": [*k08_v41_base["scenes"][:2], {"label": "NG", "lines": [{"text": "そば1杯は4文、今の約5000円もした。", "say": "そばいっぱいはよんもん、いまのやくごせんえんもした。"}]}, *k08_v41_base["scenes"][3:]],
+        }))
+        and any("post-1868 modern history" in p for p in custom.edo_problems({**k08_v41_base, "title": "太平洋戦争の東京と長屋"})),
+        "Channel 8 v4.1 (date >= 2026-12-30) locks 100% 常体 narration, 1文≒25円 conversion check, pre-1868 firewall & non-question flute closer",
+    ))
+
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")
