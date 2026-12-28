@@ -60,16 +60,16 @@
 
 ---
 
-## 4. Kiến Trúc Khung Hình Safe-Zone `news/yasei.py` v3.0 (`1080×1920 @ 30fps`)
+## 4. Kiến Trúc Khung Hình Safe-Zone `news/yasei.py` v4.1 (`1080×1920 @ 30fps` — Chống Mờ Nhoè HD)
 
-- **Nền đen Cinema `#000000` + Cửa sổ Video Động vật `1080×880` (`y = 382..1262`):**
-  - Toàn bộ mặt và chuyển động của con vật hiển thị trọn vẹn ở chính giữa màn hình, **0% chữ đè lên người con vật**.
-- **2 vùng chữ khóa cứng 100% trong TikTok Safe-Zone (`YASEI_SAFE_CX = 486`, `YASEI_MAX_W = 780`, `x <= 890 < 920`):**
-  - **Vùng Trắng trên (`TOP_TEXT_Y = 280`, `y = 184..364`):** Font `MPLUSRounded1c-ExtraBold` `50px` viền đen dày `7px`, tự động tô **Xanh Cyan `#38bdf8`** cho mọi con số/đơn vị (`3000m`, `10メートル`, `2トン`, `95%`).
-  - **Vùng Vàng Kansai dưới (`BOT_TEXT_Y = 1364`, kẹp cứng `y <= 1464 < 1480` kể cả khi nảy `1.035x`):** Font `MPLUSRounded1c-ExtraBold` `54px` màu Vàng `#ffe600` viền đen dày `7.5px`, nằm hoàn toàn phía trên vùng `@username`/caption của TikTok (`y >= 1480`).
-- **Luật Video Thật `100%` (Chống Fake Video & Chống Watermark):**
-  - Bắt buộc `>= 14` cú cắt, Hook `0.0s` là video chuyển động thật, `>= 75%` thời lượng là video `.mp4` thật, và **tối thiểu `>= 8` nguồn `video:` thật** (`video:noaa:`, `video:wiki:`, `video:ia:`).
-  - `news/custom.py` tự động chặn cứng việc lấy ảnh tĩnh `.jpg/.png` biên dịch thành `.mp4`, chặn file local trùng mã băm `SHA-256`, chặn cắt quá `2` đoạn từ cùng 1 clip, và chặn mọi ảnh dính URL watermark (`OpenCage.info`, `Getty`, `Shutterstock`...).
+- **Nền đen Cinema `#000000` + Cửa sổ Video Động vật `1080×880` (`y = 382..1262`, phóng nét `LANCZOS`):**
+  - Toàn bộ mặt và chuyển động của con vật hiển thị trọn vẹn ở chính giữa màn hình (`fy = 0.34`), **0% chữ đè lên người con vật**. Thẻ đồ họa phẳng `file:*.png` tự động khóa `fit: "contain", depth: false`.
+- **2 vùng chữ khóa cứng 100% chính tâm TikTok Safe-Zone (`YASEI_SAFE_CX = 540.0`, `YASEI_MAX_W = 700`, `x < 916`):**
+  - **Vùng Trắng trên (`TOP_TEXT_Y = 278`, `y = 184..376`):** Font `MPLUSRounded1c-ExtraBold` `60–72px` viền đen dày `9px`, `100% 常体` tỉnh bơ, tự động tô **Xanh Cyan `#3df5ff`** cho mọi con số/đơn vị và **Đỏ `#ff5e5e`** cho từ nguy hiểm.
+  - **Vùng Vàng Kansai dưới (`BOT_TEXT_Y = 1368`, kẹp cứng `y <= 1464 < 1480` kể cả khi nảy `1.035x`):** Font `MPLUSRounded1c-ExtraBold` `60–72px` màu Vàng `#ffe600` viền đen dày `9px`, nổ trọn 1 phát đốp `1–2` dòng (`<= 13` chữ giữ nguyên 1 dòng, không nuốt dấu `、` hay ngắt lẻ chữ `の`), nằm hoàn toàn phía trên vùng caption TikTok (`y >= 1480`).
+- **Luật Video Thật Nét Căng HD (`0%` Nhoè Bóng Ma `framerate` · `0%` Clip Rác `360p/480p`):**
+  - `news/find.py` dùng `fps=30 -crf 18 -preset fast` (tắt hẳn bộ trộn bóng ma `interp_start=0:interp_end=255` trên cánh chim/thú chạy nhanh) và loại bỏ toàn bộ clip `< 700p` `.ia.mp4` mờ nhoè trên `archive.org` / Commons khi có nguồn HD.
+  - Bắt buộc `>= 14` cú cắt, Hook `0.0s` là video chuyển động thật, `>= 75%` thời lượng là video `.mp4` thật, và **tối thiểu `>= 8` nguồn `video:` thật** (`max 1 lần/pick`, `max 3 clips/search`).
 
 ---
 

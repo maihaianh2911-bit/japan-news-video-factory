@@ -101,9 +101,9 @@ def font_rounded(size: int):
 
 
 def _clean_display_text(text: str) -> str:
-    """Strip trailing Japanese period 。 and dangling trailing commas 、 (variety/TikTok style keeps ？/！/〜)."""
-    lines = [r.strip().rstrip("。、，") for r in (text or "").strip().splitlines() if r.strip().rstrip("。、，")]
-    return "\n".join(lines)
+    """Strip ONLY trailing sentence-end Japanese period 。/、 (preserve internal commas across pre-wrapped `\\n` boundaries!)."""
+    collapsed = "".join(r.strip() for r in (text or "").strip().splitlines() if r.strip())
+    return collapsed.rstrip("。、，")
 
 
 def _find_natural_split(flat: str) -> int:
@@ -115,8 +115,8 @@ def _find_natural_split(flat: str) -> int:
     return max(1, len(flat) // 2)
 
 
-def _wrap_two_rows(text: str, max_chars_one: int = 10) -> tuple[str, ...]:
-    """Wrap a short spoken phrase chunk into 1 or 2 punchy balanced rows (`<= 12–13` chars/row) without chopping words."""
+def _wrap_two_rows(text: str, max_chars_one: int = 13) -> tuple[str, ...]:
+    """Wrap a short spoken phrase chunk into 1 or 2 punchy balanced rows (`<= 13` chars stays 1 bold row; 2 rows never strand `の` or eat commas)."""
     from .jp_wrap import split_balanced_rows
     clean = _clean_display_text(text)
     if not clean:
@@ -128,7 +128,7 @@ def _wrap_two_rows(text: str, max_chars_one: int = 10) -> tuple[str, ...]:
         flat,
         max_rows=2,
         max_chars_one=max_chars_one,
-        target_max_chars=13,
+        target_max_chars=14,
         strip_comma_at_break=True,
     )
     return tuple(r for r in rows if r) or (flat,)
@@ -336,9 +336,9 @@ def _crop_window_motion(raw: Image.Image, fx: float, fy: float, fit_mode: str, m
     cx = clamp(fx + dx) * max(0.0, iw - cw)
     cy = clamp(fy + dy) * max(0.0, ih - ch)
     if is_video:
-        cropped = raw.resize((WIN_W, WIN_H), Image.Resampling.BICUBIC, box=(cx, cy, cx + cw, cy + ch))
+        cropped = raw.resize((WIN_W, WIN_H), Image.Resampling.LANCZOS, box=(cx, cy, cx + cw, cy + ch))
         return _grade_vivid(cropped, is_video=True)
-    return _graded_static_yasei(raw).resize((WIN_W, WIN_H), Image.Resampling.BICUBIC, box=(cx, cy, cx + cw, cy + ch))
+    return _graded_static_yasei(raw).resize((WIN_W, WIN_H), Image.Resampling.LANCZOS, box=(cx, cy, cx + cw, cy + ch))
 
 
 def _render_yasei_frame(sh: dict, t_local: float, s_dur: float) -> Image.Image:
@@ -352,15 +352,18 @@ def _render_yasei_frame(sh: dict, t_local: float, s_dur: float) -> Image.Image:
         win = _crop_window_motion(raw, sh["fx"], sh["fy"], sh["fit"], sh["move"], u, is_video=True)
     else:
         if hasattr(ph, "image"):
-            try:
-                from . import render as R
-                depth_move = {"push": "push-in", "pull": "pull-back", "pan_right": "pan-right",
-                              "pan_left": "pan-left", "pan_up": "rise", "pan_down": "fall",
-                              "punch": "punch-in"}.get(sh["move"], "push-in")
-                d_im = R.with_depth(ph, depth_move, ease(u))
-                raw = d_im if d_im.mode == "RGB" else d_im.convert("RGB")
-            except Exception:
+            if sh["fit"] == "contain":
                 raw = ph.image if ph.image.mode == "RGB" else ph.image.convert("RGB")
+            else:
+                try:
+                    from . import render as R
+                    depth_move = {"push": "push-in", "pull": "pull-back", "pan_right": "pan-right",
+                                  "pan_left": "pan-left", "pan_up": "rise", "pan_down": "fall",
+                                  "punch": "punch-in"}.get(sh["move"], "push-in")
+                    d_im = R.with_depth(ph, depth_move, ease(u))
+                    raw = d_im if d_im.mode == "RGB" else d_im.convert("RGB")
+                except Exception:
+                    raw = ph.image if ph.image.mode == "RGB" else ph.image.convert("RGB")
         else:
             raw = Image.open(ph).convert("RGB")
         win = _crop_window_motion(raw, sh["fx"], sh["fy"], sh["fit"], sh["move"], u, is_video=False)
@@ -452,7 +455,41 @@ def _build_yasei_timeline(beats, release, photos, intervals, captions):
             bt.append((st, en, is_yel))
         line_intervals_by_beat.append(bt)
 
-    cues, cue_yellow = _expand_short_cues(captions, raw_is_yellow)
+    # Merge multi-chunk Yellow tsukkomi punchlines belonging to the same spoken line so the full 2-row Kansai punchline
+    # slams onto the bottom zone in ONE unified comedic beat instead of flickering half-by-half.
+    merged_caps = []
+    merged_yel = {}
+    raw_owner = {}
+    cur_c = 0
+    for b_idx2, beat2 in enumerate(beats):
+        for l_idx2, ln2 in enumerate(beat2.lines):
+            for _ in range(len(R.caption_chunks(ln2))):
+                raw_owner[cur_c] = (b_idx2, l_idx2)
+                cur_c += 1
+    from .voice import Caption as _YCap
+    c_idx = 0
+    while c_idx < len(captions):
+        is_y = raw_is_yellow.get(c_idx, False)
+        own = raw_owner.get(c_idx)
+        if is_y and own is not None:
+            j_idx = c_idx + 1
+            parts_t = [captions[c_idx].text]
+            end_t = captions[c_idx].end
+            while j_idx < len(captions) and raw_is_yellow.get(j_idx, False) and raw_owner.get(j_idx) == own:
+                parts_t.append(captions[j_idx].text)
+                end_t = captions[j_idx].end
+                j_idx += 1
+            out_i = len(merged_caps)
+            merged_caps.append(_YCap(captions[c_idx].start, end_t, "".join(parts_t), ()))
+            merged_yel[out_i] = True
+            c_idx = j_idx
+        else:
+            out_i = len(merged_caps)
+            merged_caps.append(captions[c_idx])
+            merged_yel[out_i] = is_y
+            c_idx += 1
+
+    cues, cue_yellow = _expand_short_cues(merged_caps, merged_yel)
 
     # Precompute `(top_white, bot_yellow, yel_appear_time)` for every expanded cue
     cap_states = []
@@ -631,11 +668,14 @@ def stills_yasei(beats, release, photos, out):
         b_yel = line_yellows[b_i] if b_i < len(line_yellows) else ()
         b_pairs = []
         for l_i, ln in enumerate(b.lines):
-            chunk = R.caption_chunks(ln)[0]
-            clean = _clean_display_text(chunk).replace("\n", "")
-            if len(clean) > 23:
-                chunk = clean[:_find_natural_split(clean)].strip().rstrip("、")
             is_y = _is_yellow_line(ln, l_i < len(b_yel) and bool(b_yel[l_i]))
+            if is_y:
+                chunk = _clean_display_text(ln)
+            else:
+                chunk = R.caption_chunks(ln)[0]
+                clean = _clean_display_text(chunk).replace("\n", "")
+                if len(clean) > 23:
+                    chunk = clean[:_find_natural_split(clean)].strip().rstrip("、")
             if is_y and held:
                 b_pairs.append((held, chunk))
             else:

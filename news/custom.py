@@ -768,9 +768,11 @@ SHOWA_DRY_ETYMOLOGY = ("語源は", "語源をたどると", "統計によると
 SHOWA_HOOK_TRIGGERS = ("もう一度味わいたい", "今じゃ考えられない", "今ではありえない", "昭和", "バブル", "覚えています", "知っています", "当たり前", "懐かしい")
 SHOWA_ANCHOR_RE = re.compile(r"(?:\d+\s*(?:円|万円|%|％|年代|年|時間目|時|分|歳|回|選|つ目)|昭和\d+|バブル)")
 YASEI_SEALS = {"野生と深海の謎", "生き物の衝撃科学", "深海モンスター図鑑"}
+YASEI_V4_1_FROM = "2026-12-30"
 YASEI_KANSAI_MARKERS = (
     "やん", "やろ", "やで", "ねん", "へん", "かい", "やないか", "すぎ", "なんで",
-    "！？", "!?", "バグ", "ツッコミ", "無理", "おる", "とる", "わ！", "や！", "ぞ！",
+    "！？", "!?", "バグ", "ツッコミ", "無理", "おる", "とる", "とん", "なや", "すな",
+    "せえ", "やんけ", "んか！", "んかい", "わ！", "や！", "ぞ！",
 )
 YASEI_SCALE_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:m|メートル|cm|センチ|mm|ミリ|トン|kg|キロ|g|グラム|倍|%|％|万|億|年|秒|分|時間|日|℃|度|気圧|ボルト|V|km)")
 YASEI_PREACHY_ENDINGS = ("自然を大切に", "環境を守り", "地球環境について", "いかがでしたか", "いかがでしょうか")
@@ -1177,7 +1179,7 @@ def yasei_problems(data):
     if yellow_count < min_yellow:
         problems.append(f'"yasei" requires at least {min_yellow} Kansai-tsukkomi punchlines ("yellow": true), got {yellow_count}')
     last_lines = scenes[-1].get("lines") or []
-    if not v3_yasei and last_lines and not (isinstance(last_lines[-1], dict) and (last_lines[-1].get("yellow") or last_lines[-1].get("strong"))):
+    if last_lines and not (isinstance(last_lines[-1], dict) and (last_lines[-1].get("yellow") or last_lines[-1].get("strong"))):
         problems.append(f'scene {len(scenes)}, last line: "yasei" must end sharply on a "yellow": true Kansai punchline for TikTok loop replay')
     if v3_yasei:
         if len(scenes) < 6:
@@ -1190,18 +1192,31 @@ def yasei_problems(data):
         if not (1.12 <= spd <= 1.28):
             problems.append(f'"yasei" requires VOICEVOX pace.speed in 1.12..1.28 (recommended 1.15-1.18; got {spd})')
         v4_yasei = isinstance(data.get("date"), str) and data["date"] >= "2026-12-29" and not data.get("trial")
+        v41_yasei = isinstance(data.get("date"), str) and data["date"] >= YASEI_V4_1_FROM and not data.get("trial")
         if v4_yasei:
             lp_y = float(pace_cfg.get("line_pause", 0.20))
             sp_y = float(pace_cfg.get("scene_pause", 0.34))
-            if spd > 1.21 or lp_y < 0.14 or sp_y < 0.24:
+            if spd > (1.19 if v41_yasei else 1.21) or lp_y < 0.14 or sp_y < 0.24:
                 problems.append(
-                    f'"yasei" v4.0 comedic timing lock requires natural pace (speed <= 1.21, line_pause >= 0.14, '
+                    f'"yasei" v4.0 comedic timing lock requires natural pace (speed <= {1.19 if v41_yasei else 1.21}, line_pause >= 0.14, '
                     f'scene_pause >= 0.24; recommended 1.16 / 0.20 / 0.34, got {spd} / {lp_y} / {sp_y})'
                 )
+        if v41_yasei:
+            mh_y = (data.get("masthead") or "").strip()
+            mh_y_rows = [r.strip() for r in mh_y.splitlines() if r.strip()]
+            if len(mh_y_rows) != 2:
+                problems.append('"yasei" v4.1 requires a 2-line "masthead" ("TopWhiteSetup<=18c\\nBottomYellowKansai<=16c") for cover.jpg')
+            else:
+                if len(mh_y_rows[0]) > 18:
+                    problems.append(f'"yasei" v4.1 masthead Row 1 (White Setup) must be <= 18 chars, got {len(mh_y_rows[0])}: {mh_y_rows[0]!r}')
+                if len(mh_y_rows[1]) > 16:
+                    problems.append(f'"yasei" v4.1 masthead Row 2 (Yellow Kansai) must be <= 16 chars, got {len(mh_y_rows[1])}: {mh_y_rows[1]!r}')
         spoken_y: list[str] = []
         say_y: list[str] = []
         kansai_yellow_hits = 0
         prev_was_yel = False
+        prev_setup_nouns: set[str] = set()
+        white_streak = 0
         for s_i, sc in enumerate(scenes, 1):
             for l_i, ln in enumerate(sc.get("lines") or [], 1):
                 t_val = (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
@@ -1215,17 +1230,49 @@ def yasei_problems(data):
                 if len(t_val) > 46:
                     problems.append(f'scene {s_i}, line {l_i}: "yasei" v3.0 requires punchy variety lines <= 46 chars so captions never clip Safe-Zone (got {len(t_val)})')
                 if is_yel:
-                    max_yel_len = 28 if v4_yasei else 38
+                    white_streak = 0
+                    max_yel_len = 25 if v41_yasei else (28 if v4_yasei else 38)
                     if len(t_val) > max_yel_len:
                         problems.append(f'scene {s_i}, line {l_i}: "yasei" yellow Kansai punchline must be crisp <= {max_yel_len} chars (got {len(t_val)})')
                     if any(km in t_val for km in YASEI_KANSAI_MARKERS):
                         kansai_yellow_hits += 1
-                elif v4_yasei:
-                    if t_val.lstrip("「『 ").startswith("ちなみに"):
-                        problems.append(f'scene {s_i}, line {l_i}: "yasei" v4.0 bans textbook "ちなみに…" filler; keep punchy variety transitions')
-                    for museum_tail in ("ためとされています", "証拠といえます", "と考えられています", "といわれています"):
-                        if museum_tail in t_val:
-                            problems.append(f'scene {s_i}, line {l_i}: "yasei" v4.0 bans stiff museum-pamphlet hedging {museum_tail!r}')
+                    if v41_yasei:
+                        if any(ex_k in t_val for ex_k in ("なんやで", "やで。", "やねん。")):
+                            problems.append(
+                                f'scene {s_i}, line {l_i}: "yasei" v4.1 bans explanatory fake-Kansai (説明ツッコミ) {t_val!r}; '
+                                f'deliver a sharp everyday Osaka metaphor punchline instead'
+                            )
+                        yel_nouns = {
+                            w for w in re.findall(r"[一-龥]{2,}|[ァ-ヶー]{3,}", t_val)
+                            if w not in ("バグ", "ツッコミ", "レベル", "サイズ", "モード")
+                        }
+                        overlap_nouns = sorted(yel_nouns & prev_setup_nouns)
+                        if len(overlap_nouns) >= 2:
+                            problems.append(
+                                f'scene {s_i}, line {l_i}: "yasei" v4.1 bans 説明ツッコミ repeating >= 2 nouns {overlap_nouns!r} '
+                                f'from the preceding White setup line; jump to a fresh everyday metaphor'
+                            )
+                    prev_setup_nouns = set()
+                else:
+                    white_streak += 1
+                    if v41_yasei and white_streak >= 5:
+                        problems.append(
+                            f'scene {s_i}, line {l_i}: "yasei" v4.1 bans >= 5 consecutive White setup lines without a Yellow Kansai punchline '
+                            f'(keep brisk Manzai tempo without dead comedy gaps)'
+                        )
+                    prev_setup_nouns = {w for w in re.findall(r"[一-龥]{2,}|[ァ-ヶー]{3,}", t_val)}
+                    if v4_yasei:
+                        if t_val.lstrip("「『 ").startswith("ちなみに"):
+                            problems.append(f'scene {s_i}, line {l_i}: "yasei" v4.0 bans textbook "ちなみに…" filler; keep punchy variety transitions')
+                        for museum_tail in ("ためとされています", "証拠といえます", "と考えられています", "といわれています"):
+                            if museum_tail in t_val:
+                                problems.append(f'scene {s_i}, line {l_i}: "yasei" v4.0 bans stiff museum-pamphlet hedging {museum_tail!r}')
+                    if v41_yasei:
+                        if KAGAKU_POLITE_END_RE.search(t_val) or "てしまう" in t_val or "てしまいます" in t_val or "ではありません" in t_val:
+                            problems.append(
+                                f'scene {s_i}, line {l_i}: "yasei" v4.1 requires 100% deadpan 常体 on White Setup lines '
+                                f'(banning です・ます / 〜てしまう / 〜ではありません so Osaka Yellow punchlines pop in sharp Manzai contrast)'
+                            )
                 for pr_y in YASEI_PREACHY_ENDINGS:
                     if pr_y in t_val:
                         problems.append(f'scene {s_i}, line {l_i}: "yasei" v3.0 bans preachy nature-pamphlet cliché {pr_y!r}')
@@ -1256,6 +1303,11 @@ def yasei_problems(data):
             problems.append(
                 f'"yasei" 1-minute monetization lock requires >= {min_yc} spoken chars and >= {min_ym} pure-kana "say" moras '
                 f'(got {tot_c} chars, {tot_m} moras)'
+            )
+        if v41_yasei and (tot_c > 545 or tot_m > 670):
+            problems.append(
+                f'"yasei" v4.1 tight comedic retention lock caps scripts at <= 545 spoken chars and <= 670 moras '
+                f'(~65-75s at 1.16x including 間 pauses; got {tot_c} chars, {tot_m} moras)'
             )
         searches_v3 = data.get("searches") or []
         music_cfg = data.get("music")
@@ -4387,10 +4439,17 @@ def load_story(path, pictures=None):
                 image = toned(image, tone)
                 if "fit" in pick:
                     image.info["explicit_fit"] = pick["fit"]
+                is_local_png_card = (
+                    release.style == "yasei"
+                    and str(entry.get("file") or "").lower().endswith(".png")
+                    and "kept in the repository:" in str(entry.get("description") or "")
+                )
+                def_fit = "contain" if is_local_png_card else "cover"
+                def_depth = False if is_local_png_card else True
                 photos[index].append(Photo(image, entry["page"], entry["title"].removeprefix("File:"),
                                            entry.get("artist") or "Wikimedia Commons", entry.get("license", ""),
                                            entry.get("license_url", ""), tuple(pick.get("focus", (0.5, 0.5))),
-                                           pick.get("fit", "cover"), pick.get("move", ""), pick.get("depth", True),
+                                           pick.get("fit", def_fit), pick.get("move", ""), pick.get("depth", def_depth),
                                            source=source, role=pick.get("role", ""), note=pick.get("note", ""),
                                            line=line))
     return release, beats, photos

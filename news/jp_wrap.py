@@ -210,10 +210,16 @@ def split_balanced_rows(
                     c = dp[r - 1][p][0] + (len(seg) - ideal) ** 2
                     if len(seg) > target_max_chars:
                         c += (len(seg) - target_max_chars) * 28.0
-                    if len(seg) < 3:
+                    if len(seg) <= 2:
+                        c += 85.0
+                    elif len(seg) < 3:
                         c += 45.0
-                    if r < k_rows and "".join(tokens[p:i]).endswith(("、", "，", "」", "』", "！", "？")):
-                        c -= 6.5
+                    if r < k_rows and seg.endswith("の") and not seg.endswith(("もの", "ことなの", "なの")):
+                        c += 36.0
+                    if r < k_rows and "".join(tokens[p:i]).endswith(("、", "，")):
+                        c -= 26.0
+                    elif r < k_rows and "".join(tokens[p:i]).endswith(("」", "』", "！", "？")):
+                        c -= 10.0
                     if r < k_rows and has_unclosed_quote(left_all, right_all):
                         c += 22.0
                     if c < best_c:

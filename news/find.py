@@ -867,10 +867,10 @@ def video_search(query):
                  "_eff_h": eff_h}
         scored.append(((tier, modern, -order), entry))
     scored.sort(key=lambda item: item[0], reverse=True)
-    has_hd = sum(1 for (tier, _, _), _ in scored if tier >= 1) >= 3
+    has_hd = any(tier >= 1 for (tier, _, _), _ in scored)
     for (tier, _, _), entry in scored:
         eff_h = entry.pop("_eff_h", 0)
-        if has_hd and 0 < eff_h < 480:
+        if has_hd and 0 < eff_h < 700:
             continue
         yield entry
 
@@ -926,11 +926,13 @@ def video_cut(address, path, agent):
     import subprocess
     length, _, _ = probe(address, agent)
     start = 0.0 if length <= VIDEO_SECONDS + 10 else min(length * 0.12, 20.0)
+    # Note: use crisp `fps=30` frame pacing + CRF 18 instead of `framerate=...interp_start=0:interp_end=255`
+    # frame-blending, which caused double-image ghosting/motion-smear on fast 24/25fps bird wings & wildlife action!
     subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-user_agent", agent, "-ss", f"{start:.2f}",
                     "-t", str(VIDEO_SECONDS), "-i", address, "-an",
-                    "-vf", f"scale=-2:'min({VIDEO_HEIGHT},ih)',framerate=fps=30:interp_start=0:interp_end=255:scene=8.2",
-                    "-c:v", "libx264", "-preset", "veryfast",
-                    "-crf", "21", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(path)],
+                    "-vf", f"scale=-2:'min({VIDEO_HEIGHT},ih)',fps=30",
+                    "-c:v", "libx264", "-preset", "fast",
+                    "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(path)],
                    capture_output=True, timeout=600, check=True)
     return probe(path)
 
@@ -1029,6 +1031,10 @@ def ia_video_search(words):
         if not mp4s:
             continue
         best = max(mp4s, key=lambda f: int(f.get("height") or 0) if str(f.get("height", "")).isdigit() else 0)
+        best_h = int(best.get("height") or 0) if str(best.get("height", "")).isdigit() else 0
+        # Reject blurry 360p/480p archive.org `.ia.mp4` transcodes so Channel 4 wildlife window stays razor-sharp HD!
+        if 0 < best_h < 700 or (best_h == 0 and str(best.get("name", "")).lower().endswith(".ia.mp4")):
+            continue
         fname = best["name"].lstrip("/")
         creator = doc.get("creator")
         if isinstance(creator, list):
@@ -1109,7 +1115,7 @@ def video_find(words, k, out):
             continue
         finally:
             time.sleep(1.0 if is_wiki else 0.15)
-        if seconds < 2 or min(width, height) < 360:
+        if seconds < 2 or min(width, height) < 540:
             (out / name).unlink(missing_ok=True)
             continue
         kept.append({**entry, "file": name, "seconds": round(seconds, 1), "width": width, "height": height,

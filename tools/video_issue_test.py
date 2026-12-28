@@ -2723,6 +2723,95 @@ def main():
         "Channel 3 v4.2 _add_bio_pulse pulses Cyan (66 BPM) & Coral-Red (105 BPM) organs while _jintai_v4_foot_veil shades y>=1080 behind cy=1382 subtitle",
     ))
 
+    # 133. Channel 4 ('yasei' v4.1, date >= 2026-12-30): comma-safe & no-stranded-の 2-row wrapping, yellow loop ending restored,
+    # 2-line masthead, 100% deadpan 常体 White Setup, anti-説明ツッコミ everyday metaphors, and anti-dead-gap Manzai tempo.
+    from news import yasei as yasei_v41_mod
+    k04_wrap_comma = yasei_v41_mod._wrap_two_rows("妖精ちゃう、\n地元のヤンキーやないかい！")
+    k04_wrap_1line = yasei_v41_mod._wrap_two_rows("裏の生態バグりすぎやろ！")
+    k04_v41_base = {
+        "stage": "script",
+        "issue": 9904,
+        "date": "2026-12-30",
+        "title": "ぬいぐるみみたいに短足なウォンバット、お尻で敵を潰して毎晩100個の「四角いフン」を積むカオスすぎる裏生態",
+        "masthead": "ぬいぐるみみたいなウォンバット\n裏の生態ツッコミ所しかない！",
+        "source": "豪タスマニア大学ウォンバット生態研究・2019年イグノーベル物理学賞",
+        "style": "yasei",
+        "kicker": "野生と深海の謎",
+        "keywords": ["時速40キロ", "30キロ", "100個", "9メートル", "四角いフン"],
+        "pace": {"speed": 1.16, "line_pause": 0.20, "scene_pause": 0.34},
+        "voice": 2.4,
+        "fx": {"motion": True, "text": True, "enhance": True},
+        "searches": ["music:file:stories/media/music/fluffing-a-duck.mp3", "video:wiki:Vombatus ursinus"],
+        "music": {"pick": "1-1", "volume": 0.24},
+        "scenes": [
+            {"label": "短足40km", "lines": [
+                {"text": "ウォンバットはぬいぐるみみたいに短足なくせに、本気を出すと時速40キロで爆走する。", "say": "ウォンバットはぬいぐるみみたいにたんそくなくせに、ほんきをだすとじそくよんじゅっキロでばくそうする。"},
+                {"text": "体重30キロのずんぐり体型で、人間が全力で走っても絶対に追いつけない。", "say": "たいじゅうさんじゅっキロのずんぐりたいけいで、にんげんがぜんりょくではしってもぜったいにおいつけない。"},
+                {"text": "その短い足でボルト並みに走るんかい！", "say": "そのみじかいあしでボルトなみにはしるんかい！", "yellow": True},
+            ]},
+            {"label": "お尻プレス", "lines": [
+                {"text": "さらにヤバいのが戦い方で、敵に追われると巣穴へ逃げ込んでお尻で入口を塞ぐ。", "say": "さらにヤバいのがたたかいかたで、てきにおわれるとすあなへにげこんでおしりでいりぐちをふさぐ。"},
+                {"text": "お尻は分厚い軟骨の盾になっており、噛みつかれても痛みを感じない。", "say": "おしりはぶあついなんこつのたてになっており、かみつかれてもいたみをかんじない。"},
+                {"text": "そのままお尻を天井へ叩きつけ、侵入した肉食獣の頭を押し潰して撃退する。", "say": "そのままおしりをてんじょうへたたきつけ、しんにゅうしたにくしょくじゅうのあたまをおしつぶしてげきたいする。"},
+                {"text": "お尻で頭カチ割る肉弾戦やん！", "say": "おしりであたまカチわるにくだんせんやん！", "yellow": True},
+            ]},
+            {"label": "四角いフン", "lines": [
+                {"text": "極めつけはトイレ事情で、世界で唯一「サイコロ型の四角いフン」を出す。", "say": "きわめつけはトイレじじょうで、せかいでゆいいつサイコロがたのしかくいフンをだす。"},
+                {"text": "長さ9メートルの腸が2週間かけて水分を絞り、毎晩80個から100個も量産する。", "say": "ながさきゅうメートルのちょうがにしゅうかんかけてすいぶんをしぼり、まいばんはちじっこからひゃっこもりょうさんする。"},
+                {"text": "体の中に金型でも仕込んどるんかい！", "say": "からだのなかにかながたでもしこんどるんかい！", "yellow": True},
+            ]},
+            {"label": "岩の上に積む", "lines": [
+                {"text": "しかも出しっぱなしではなく、縄張りの目印として高い岩や丸太の上に並べる。", "say": "しかもだしっぱなしではなく、なわばりのめじるしとしてたかいいわやまるたのうえにならべる。"},
+                {"text": "坂道でも転がり落ちないよう、わざわざ角のある四角形に進化したのだ。", "say": "さかみちでもころがりおちないよう、わざわざかどのあるしかっけいにしんかしたのだ。"},
+                {"text": "レゴブロック感覚で綺麗に積むなや！", "say": "レゴブロックかんかくできれいにつむなや！", "yellow": True},
+            ]},
+            {"label": "後ろ向き袋", "lines": [
+                {"text": "そんなウォンバットはカンガルーと同じ有袋類で、お腹の袋で赤ちゃんを育てる。", "say": "そんなウォンバットはカンガルーとおなじゆうたいるいで、おなかのふくろであかちゃんをそだてる。"},
+                {"text": "だが穴掘りで土が入らないよう、袋の口だけお尻側へ向かって開いている。", "say": "だがあなほりでつちがはいらないよう、ふくろのくちだけおしりがわへむかってひらいている。"},
+            ]},
+            {"label": "工場の出口", "lines": [
+                {"text": "袋から顔を出す赤ちゃんは、毎晩100個の四角いフンが出る真後ろで暮らすのだ。", "say": "ふくろからかおをだすあかちゃんは、まいばんひゃっこのしかくいフンがでるまうしろでくらすのだ。"},
+                {"text": "我が子の目の前が工場の出口やんけ！", "say": "わがこのめのまえがこうじょうのでぐちやんけ！", "yellow": True},
+            ]},
+        ],
+    }
+    checks.append((
+        k04_wrap_comma == ("妖精ちゃう", "地元のヤンキーやないかい！")
+        and k04_wrap_1line == ("裏の生態バグりすぎやろ！",)
+        and not custom.yasei_problems(dict(k04_v41_base))
+        and not custom.script_craft_problems(dict(k04_v41_base), name="2026-12-30-kenh04-wombat")
+        and any('2-line "masthead"' in p for p in custom.yasei_problems({**k04_v41_base, "masthead": ""}))
+        and any("end sharply on a \"yellow\": true" in p for p in custom.yasei_problems({
+            **k04_v41_base,
+            "scenes": [*k04_v41_base["scenes"][:5], {
+                "label": "最後が白",
+                "lines": [{"text": "最後は普通の解説文で終わる。", "say": "さいごはふつうのかいせつぶんでおわる。"}],
+            }],
+        }))
+        and any("100% deadpan 常体" in p for p in custom.yasei_problems({
+            **k04_v41_base,
+            "scenes": [{
+                "label": "敬語混入",
+                "lines": [
+                    {"text": "ウォンバットは短足なくせに、時速40キロで爆走します。", "say": "ウォンバットはたんそくなくせに、じそくよんじゅっキロでばくそうします。"},
+                    *k04_v41_base["scenes"][0]["lines"][1:],
+                ],
+            }, *k04_v41_base["scenes"][1:]],
+        }))
+        and any("説明ツッコミ" in p for p in custom.yasei_problems({
+            **k04_v41_base,
+            "scenes": [*k04_v41_base["scenes"][:2], {
+                "label": "説明ツッコミ",
+                "lines": [
+                    k04_v41_base["scenes"][2]["lines"][0],
+                    k04_v41_base["scenes"][2]["lines"][1],
+                    {"text": "水分を絞って量産しすぎやろ！", "say": "すいぶんをしぼってりょうさんしすぎやろ！", "yellow": True},
+                ],
+            }, *k04_v41_base["scenes"][3:]],
+        })),
+        "Channel 4 v4.1 (date >= 2026-12-30) locks comma-safe 2-row wrapping, yellow loop ending, 2-line masthead, 100% 常体 White Setup & anti-説明ツッコミ",
+    ))
+
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")
