@@ -1,5 +1,5 @@
 {
-  "stage": "find",
+  "stage": "render",
   "issue": 414,
   "date": "2026-12-29",
   "title": "土曜日なのに朝から学校も会社もあった昭和の「半ドン」…4時間目のチャイムと母の焼きそば、1回20円のガチャガチャの記憶",
@@ -104,10 +104,8 @@
           "pick": "9-1"
         },
         {
-          "pick": "3-8",
           "move": "push-in",
-          "depth": false,
-          "fit": "contain"
+          "pick": "19-1"
         },
         {
           "pick": "3-3",
@@ -208,10 +206,8 @@
           "fit": "contain"
         },
         {
-          "pick": "7-4",
           "move": "push-in",
-          "depth": false,
-          "fit": "contain"
+          "pick": "20-1"
         },
         {
           "pick": "17-1",

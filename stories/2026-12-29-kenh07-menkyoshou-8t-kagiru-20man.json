@@ -1,5 +1,5 @@
 {
-  "stage": "find",
+  "stage": "render",
   "issue": 413,
   "date": "2026-12-29",
   "title": "財布の運転免許証に「中型車（8t）に限る」がある人、うっかり消すと20万円分の特権を失う理由と限定解除の罠",
@@ -324,7 +324,7 @@
           "fit": "contain"
         },
         {
-          "pick": "19-1",
+          "pick": "20-1",
           "move": "push-in",
           "depth": false,
           "fit": "contain"
