@@ -1654,7 +1654,7 @@ def main():
     ))
 
     # 26/12/2026 Batch 2 — Channel 6 ('showa_cinema' v3.0), Channel 7 ('okane' v3.0), Channel 8 ('edo' v3.0) Viral + Safe-Zone Gates
-    from news import okane as okane_mod
+    from news import okane as okane_mod, render as render_mod
     k06_v3_scenes = [
         {
             "label": "土曜の魔法の言葉", "era": "昭和50年代", "headline": "午前中で学校が終わる特別な土曜日",
@@ -2965,6 +2965,92 @@ def main():
             }],
         })),
         "Channel 6 v4.1 (date >= 2026-12-30) locks cy=1366 chabudai-safe subtitle, 1-line hook, anti-MC filler, 関東/関西 barrier & memory-reflex closer",
+    ))
+
+    from news import okane as okane_mod, render as render_mod
+    k07_v41_base = {
+        "stage": "script",
+        "issue": 1007,
+        "date": "2026-12-30",
+        "title": "運転席にあるのに使い方を間違えると「ガソリン代とレッカー代」で大損する車のスイッチ3選",
+        "source": "JAF（日本自動車連盟）ユーザーテスト・自動車取扱説明書（A/C・ブレーキホールド・シフトロック解除仕様）",
+        "style": "okane",
+        "keywords": ["年間1万円", "レッカー代2万円", "A/Cボタン", "第1位", "修理代10万円"],
+        "pace": {"speed": 1.16, "line_pause": 0.18, "scene_pause": 0.32},
+        "voice": 2.4,
+        "fx": {"motion": True, "text": True, "enhance": True},
+        "searches": [
+            "music:file:stories/media/music/fluffing-a-duck.mp3",
+            "file:stories/media/2026-12-30-kenh07-switch/shot_01.png",
+        ],
+        "music": {"pick": "1-1", "volume": 0.20},
+        "scenes": [
+            {
+                "label": "スイッチ大損フック",
+                "okane": {
+                    "stack": [["運転席のスイッチ", "white"], ["間違ったままだと", "white"], ["年間1万円以上", "yellow"], ["大損してます！", "red"]],
+                    "circle": [0.48, 0.70, 0.24, 0.06],
+                },
+                "lines": [{"text": "車のこのスイッチ、使い方を間違えたままだとガソリン代やレッカー代で大損するんです！", "say": "くるまのこのスイッチ、つかいかたをまちがえたままだとガソリンだいやレッカーだいでおおぞんするんです！"}],
+            },
+            {
+                "label": "第3位 HOLDボタン",
+                "okane": {"circle": [0.50, 0.36, 0.20, 0.08]},
+                "lines": [
+                    {"text": "第3位は、信号待ちで足が楽になる「HOLDボタン」の落とし穴です。", "say": "だいさんいは、しんごうまちであしがらくになるホールドボタンのおとしあなです。"},
+                    {"text": "便利な機能ですが、凍結した雪道や自走式の洗車機では絶対に切ってください。", "say": "べんりなきのうですが、とうけつしたゆきみちやじそうしきのせんしゃきではぜったいにきってください。"},
+                    {"text": "予期せぬタイミングでタイヤがロックし、スリップや接触事故の原因になるんです。", "say": "よきせぬタイミングでタイヤがロックし、スリップやせっしょくじこのげんいんになるんです。"},
+                ],
+            },
+            {
+                "label": "第2位 シフトロック解除",
+                "lines": [
+                    {"text": "第2位は、シフトレバーの横にある小さなフタ「シフトロック解除」です。", "say": "だいにいは、シフトレバーのよこにあるちいさなフタ、シフトロックかいじょです。"},
+                    {"text": "ただの飾りだと思っている人が多いんですが、実は緊急脱出ボタンなんですよね。", "say": "ただのかざりだとおもっているひとがおおいんですが、じつはきんきゅうだっしゅつボタンなんですよね。"},
+                    {"text": "バッテリー上がりでPから動かない時も、ここを押せばNに入れて車を手で押せます。", "say": "バッテリーあがりでピーからうごかないときも、ここをおせばエヌにいれてくるまをてでおせます。"},
+                    {"text": "レッカー代2万円を払う前に必ず知っておきたい機能です。", "say": "レッカーだいにまんえんをはらうまえにかならずしっておきたいきのうです。"},
+                ],
+            },
+            {
+                "label": "第1位 冬のA/Cボタン",
+                "okane": {"circle": [0.50, 0.34, 0.22, 0.08]},
+                "lines": [
+                    {"text": "そして第1位が、冬でも緑に光りっぱなしの「A/Cボタン」です。", "say": "そしてだいいちいが、ふゆでもみどりにひかりっぱなしのエーシーボタンです。"},
+                    {"text": "車の暖房はエンジンの熱を使うので、晴れた冬にA/Cは要りません。", "say": "くるまのだんぼうはエンジンのねつをつかうので、はれたふゆにエーシーはいりません。"},
+                    {"text": "つけっぱなしだとコンプレッサーが回り続け、燃費が約1割悪化して年間1万円の損です。", "say": "つけっぱなしだとコンプレッサーがまわりつづけ、ねんぴがやくいちわりあっかしてねんかんいちまんえんのそんです。"},
+                ],
+            },
+            {
+                "label": "曇り除湿と月1メンテ",
+                "lines": [
+                    {"text": "で、ここからが重要なんですけど、冬にずっと切りっぱなしもNGなんです。", "say": "で、ここからがじゅうようなんですけど、ふゆにずっときりっぱなしもエヌジーなんです。"},
+                    {"text": "雨や雪で窓が曇った時はA/Cで除湿し、月1回は5分動かしてオイル切れを防ぎます。", "say": "あめやゆきでまどがくもったときはエーシーでじょしつし、つきいっかいはごふんうごかしてオイルぎれをふせぎます。"},
+                    {"text": "これだけで修理代10万円の故障まで防げるんですよね。", "say": "これだけでしゅうりだいじゅうまんえんのこしょうまでふせげるんですよね。"},
+                ],
+            },
+            {
+                "label": "確認と保存CTA",
+                "lines": [
+                    {"text": "次にエンジンをかけた時、晴れた日にA/Cが光っていないか確認してみてください。", "say": "つぎにエンジンをかけたとき、はれたひにエーシーがひかっていないかかくにんしてみてください。"},
+                    {"text": "損しないよう保存して、愛車のスイッチを今すぐチェックしてみてください！", "say": "そんしないようほぞんして、あいしゃのスイッチをいますぐチェックしてみてください！"},
+                ],
+            },
+        ],
+    }
+    tok_9k = okane_mod._tokenize_3color("反則金9,000円と違反2点", ())
+    date_chunks = render_mod._kagaku_v4_punch_chunks("実はこの表記、2007年6月1日までに普通免許を取った人の特権なんですよね。")
+    checks.append((
+        ("9,000円", "#ffe600") in tok_9k
+        and ("2点", "#ffe600") in tok_9k
+        and any("2007年6月1日" in ch.replace("\n", "") for ch in date_chunks)
+        and not custom.okane_problems(dict(k07_v41_base))
+        and not custom.script_craft_problems(dict(k07_v41_base), name="2026-12-30-kenh07-switch")
+        and any("Channel 11" in p for p in custom.okane_problems({**k07_v41_base, "title": "新幹線の運転席スイッチ3選"}))
+        and any("Safe-Zone" in p for p in custom.okane_problems({
+            **k07_v41_base,
+            "scenes": [k07_v41_base["scenes"][0], {**k07_v41_base["scenes"][1], "okane": {"circle": [0.5, 0.72, 0.2, 0.1]}}, *k07_v41_base["scenes"][2:]],
+        })),
+        "Channel 7 v4.1 (date >= 2026-12-30) locks comma/unit YELLOW_REGEX, compound-date atomicity, 2-zone callout Safe-Zone & K11/K05 firewalls",
     ))
 
     failed = [what for passed, what in checks if not passed]

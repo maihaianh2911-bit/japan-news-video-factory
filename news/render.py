@@ -721,6 +721,8 @@ def _kagaku_v4_wrap_beat(beat_txt: str, max_px: int = 708) -> str:
                 continue
             if ("\u4e00" <= l_s[-1] <= "\u9fff") and ("\u3041" <= r_s[0] <= "\u3096"):
                 continue
+            if (l_s.endswith("年") and re.match(r"^[0-9０-９]+月", r_s)) or (l_s.endswith("月") and re.match(r"^[0-9０-９]+日", r_s)):
+                continue
             if r_s.startswith(("いう", "けた", "めた", "ている", "ていく", "れた", "れる", "ない")):
                 continue
             d = abs(len(l_s) - tot)
@@ -758,6 +760,8 @@ def _kagaku_v4_split_clause(clause: str) -> list[str]:
         if any(l_str.endswith(ad) for ad in ADNOMINAL_TAILS):
             continue
         if ("\u4e00" <= l_str[-1] <= "\u9fff") and ("\u3041" <= r_str[0] <= "\u3096"):
+            continue
+        if (l_str.endswith("年") and re.match(r"^[0-9０-９]+月", r_str)) or (l_str.endswith("月") and re.match(r"^[0-9０-９]+日", r_str)):
             continue
         if r_str.startswith(("いう", "けた", "めた", "ている", "ていく", "れた", "れる", "ない")):
             continue
@@ -813,12 +817,13 @@ def _kagaku_v4_punch_chunks(line: str) -> list[str]:
                 beats[i + 1] = comb
                 i += 1
                 continue
-            resplit = _kagaku_v4_split_clause(comb)
-            if len(resplit) >= 2 and all(len(x.rstrip("、，。！？!?")) >= 8 for x in resplit):
-                merged.append(resplit[0])
-                beats[i + 1] = "".join(resplit[1:])
-                i += 1
-                continue
+            if not (b_core >= 5 and b.endswith(("、", "，", "。"))):
+                resplit = _kagaku_v4_split_clause(comb)
+                if len(resplit) >= 2 and all(len(x.rstrip("、，。！？!?")) >= 8 for x in resplit):
+                    merged.append(resplit[0])
+                    beats[i + 1] = "".join(resplit[1:])
+                    i += 1
+                    continue
         merged.append(b)
         i += 1
     return [_kagaku_v4_wrap_beat(b) for b in (merged or [s])]

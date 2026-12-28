@@ -79,7 +79,7 @@ YELLOW_REGEX = re.compile(
     r"(第[0-9０-９一二三四五六七八九十]+位"
     r"|[1-9１-９]つ目"
     r"|中型車\([0-9.]+t\)|中型車（[0-9.]+t）|[0-9.]+t限定"
-    r"|[0-9０-９]+(?:\.[0-9]+)?(?:万|千|億)?(?:円|桁目|桁|番目|回|年|ヶ月|か月|月|日|時間|分|秒|歳|%|％|パーセント|つ|選|個|倍以上|倍|t|トン|キロ|km|m|W|ワット)?"
+    r"|[0-9０-９]+(?:,[0-9０-９]{3})*(?:\.[0-9]+)?(?:万|千|億)?(?:円|桁目|桁|番目|回|年間|年|ヶ月|か月|月|日|時間|分|秒|歳|%|％|パーセント|割|点|℃|度|つ|選|個|台|枚|本|倍以上|倍|t|トン|km/h|キロ|km|m|L|リットル|W|ワット)?"
     r"|ゴールド免許|一発で|一発|ガラッと|無料|0円|ゼロ|半額|お得)"
 )
 
@@ -223,7 +223,7 @@ def _wrap_rows(text: str, max_chars_one: int = 11) -> tuple[str, ...]:
         return ()
     if "\n" in clean:
         explicit = tuple(r.strip() for r in clean.splitlines() if r.strip())
-        if 1 <= len(explicit) <= 3 and all(r[0] not in NO_START for r in explicit):
+        if 1 <= len(explicit) <= 3 and max(len(r) for r in explicit) <= 13 and all(r[0] not in NO_START for r in explicit):
             return explicit
     flat = clean.replace("\n", "")
     if len(flat) <= max_chars_one:
@@ -427,7 +427,12 @@ def _draw_callouts(img: Image.Image, circle=None, arrow=None, t_local: float = 1
         else:
             cx, cy, rx, ry = circle
         prx, pry = rx * pulse, ry * pulse
-        box_out = (round((cx - prx) * sw), round((cy - pry) * sh), round((cx + prx) * sw), round((cy + pry) * sh))
+        x0_ss = round((cx - prx) * sw)
+        x1_ss = round((cx + prx) * sw)
+        safe_r_ss = (OKANE_SAFE_RIGHT + 6) * SS
+        if cx < 0.82 and x1_ss > safe_r_ss:
+            x1_ss = safe_r_ss
+        box_out = (x0_ss, round((cy - pry) * sh), max(x0_ss + 24 * SS, x1_ss), round((cy + pry) * sh))
         pad_c = 16 * SS
         xs.extend((box_out[0] - pad_c, box_out[2] + pad_c))
         ys.extend((box_out[1] - pad_c, box_out[3] + pad_c))
@@ -676,7 +681,7 @@ def _crop_box(raw: Image.Image, tf: dict, is_vid: bool = False) -> Image.Image:
         cropped = raw.resize((target_w, target_h), Image.Resampling.BICUBIC, box=(cx, cy, cx + cw, cy + ch))
         return _grade(cropped)
     src_g = _graded_source(raw, False)
-    return src_g.resize((target_w, target_h), Image.Resampling.BICUBIC, box=(cx, cy, cx + cw, cy + ch))
+    return src_g.resize((target_w, target_h), Image.Resampling.LANCZOS, box=(cx, cy, cx + cw, cy + ch))
 
 
 def _default_hook_stack(beat, release, okane_spec: dict) -> list[tuple[str, str]]:
@@ -864,7 +869,8 @@ def _build_okane_timeline(beats, release, photos, intervals, captions):
                 space = "screen"
             is_hook = (b_idx == 0 and p_i == 0)
             line_txt = beat.lines[min(len(beat.lines) - 1, max(0, ln_idx))] if beat.lines else ""
-            chunk_txt = R.caption_chunks(line_txt)[0] if line_txt and R.caption_chunks(line_txt) else line_txt
+            ok_chunks = R._kagaku_v4_punch_chunks(line_txt) if line_txt else []
+            chunk_txt = ok_chunks[0] if ok_chunks else line_txt
 
             shots.append({
                 "start": st,

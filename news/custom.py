@@ -805,9 +805,12 @@ OKANE_V3_ENSUTOKING_MARKERS = (
 )
 OKANE_V3_CHILDSPEAK_RE = re.compile(r"(?:だよ|だね|するよ|なるよ|でるよ|ちゃうよ|動くんだ|食うんだ|みてね|してね)[。！？!?」』）)\s]*$")
 PURE_SAY_BAD_CHAR_RE = re.compile(r"[\u4e00-\u9fffA-Za-z0-9０-９]")
-OKANE_MYTH_MARKERS = ("実は", "違", "ガセ", "間違い", "間違え", "勘違い", "思っている人", "思われがち", "知らない", "損")
-OKANE_STAKE_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:万円|億円|円|%|％|割|点|倍|秒|分|時間|年|桁|度|℃|W|ワット)")
+OKANE_MYTH_MARKERS = ("実は", "違", "ガセ", "間違い", "間違え", "勘違い", "思っている人", "思われがち", "思って", "知らない", "逆効果", "落とし穴", "損")
+OKANE_STAKE_RE = re.compile(r"\d+(?:,\d{3})*(?:[.,]\d+)?\s*(?:万円|億円|円|%|％|割|点|倍|秒|分|時間|年|桁|度|℃|W|ワット)")
 OKANE_CTA_MARKERS = ("保存", "コメント", "教えて", "チェック", "確認", "見てみて")
+OKANE_V4_1_FROM = "2026-12-30"
+OKANE_TABI_OVERLAP = ("新幹線の", "飛行機の", "旅客機", "滑走路", "豪華客船", "クルーズ船", "パスポートの", "空港の地下")
+OKANE_URA_OVERLAP = ("減価償却", "損金算入", "役員報酬", "タックスヘイブン", "法人税の抜け穴")
 EDO_SEALS = {"江戸秘録", "江戸の暮らし", "江戸の裏知識", "江戸の食と物価"}
 EDO_UNIT_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:文|両|分|朱|合|升|俵|石|円|万円|人|万人|倍|年|時間|キロ|km|m|メートル|センチ|cm|割|%|％|選)")
 EDO_SLOW_PREAMBLES = ("江戸時代の人々は", "江戸時代の暮らしは", "かつての日本では", "歴史の授業では", "昔の人々は")
@@ -1805,8 +1808,10 @@ def okane_problems(data):
     sc0 = scenes[0]
     first_lines = sc0.get("lines") or []
     v3_okane_strict = isinstance(data.get("date"), str) and data["date"] >= OKANE_V3_FROM and not data.get("trial")
-    if len(first_lines) > (2 if v3_okane_strict else 1):
-        problems.append(f'scene 1: "okane" allows at most {2 if v3_okane_strict else 1} crisp hook sentence(s), got {len(first_lines)} lines')
+    v4_1_okane = isinstance(data.get("date"), str) and data["date"] >= OKANE_V4_1_FROM and not data.get("trial")
+    max_sc0_lines = 1 if v4_1_okane else (2 if v3_okane_strict else 1)
+    if len(first_lines) > max_sc0_lines:
+        problems.append(f'scene 1: "okane" allows at most {max_sc0_lines} crisp hook sentence(s), got {len(first_lines)} lines')
     if first_lines:
         l0 = first_lines[0]
         l0_text = (l0 if isinstance(l0, str) else (l0.get("text") or "")).replace("\n", "").strip()
@@ -1823,8 +1828,12 @@ def okane_problems(data):
     else:
         for r_i, item in enumerate(stack0, 1):
             r_txt = str(item[0] if isinstance(item, (list, tuple)) and item else item).strip()
-            if not r_txt or len(r_txt) > 11:
-                problems.append(f'scene 1: "okane.stack" row {r_i} ({r_txt!r}) must be 1–11 chars so giant 108–132px type fits')
+            max_stack_c = 10 if v4_1_okane else 11
+            min_stack_c = 3 if v4_1_okane else 1
+            if not r_txt or not (min_stack_c <= len(r_txt) <= max_stack_c):
+                problems.append(
+                    f'scene 1: "okane.stack" row {r_i} ({r_txt!r}) must be {min_stack_c}–{max_stack_c} chars so giant 96–118px type bursts cleanly'
+                )
     if _count_okane_callouts(sc0) < 1:
         problems.append('scene 1: "okane" requires a red "circle" or "arrow" callout at 0.0s pointing directly at the key detail')
 
@@ -1899,6 +1908,41 @@ def okane_problems(data):
             problems.append('"okane" v3.0 (@ensutoking viral script law) requires a myth-busting / misconception pivot (実は〜 / 〜と思っている人が多い / ガセネタ / 間違い)')
         if len(OKANE_STAKE_RE.findall(ok_blob)) < 1:
             problems.append('"okane" v3.0 requires concrete loss/penalty/efficiency figures (e.g. 1割, 1万円, 反則金9000円, 12桁, 5秒)')
+        if v4_1_okane:
+            if tot_oc > 565 or tot_om > 700:
+                problems.append(
+                    f'"okane" v4.1 tight retention ceiling allows <= 565 chars and <= 700 moras at 1.16x (got {tot_oc} chars, {tot_om} moras)'
+                )
+            full_ok_scope = (data.get("title") or "") + " " + ok_blob
+            for tb_ov in OKANE_TABI_OVERLAP:
+                if tb_ov in full_ok_scope:
+                    problems.append(f'"okane" v4.1 bans railway/aviation/cruise topic {tb_ov!r} (belongs exclusively to Channel 11 "tabi")')
+            for ur_ov in OKANE_URA_OVERLAP:
+                if ur_ov in full_ok_scope:
+                    problems.append(f'"okane" v4.1 bans corporate accounting/tax-scheme jargon {ur_ov!r} (belongs exclusively to Channel 5 "ura")')
+            tail_two = " ".join(ok_texts[-2:])
+            if not any(cm in tail_two for cm in OKANE_CTA_MARKERS):
+                problems.append(
+                    '"okane" v4.1 requires a concrete Save / Check-Now / Comment trigger in the final 2 lines '
+                    '(保存 / チェック / 確認 / コメント / 教えて)'
+                )
+            for sc_i, sc in enumerate(scenes, 1):
+                ok_s = sc.get("okane") if isinstance(sc.get("okane"), dict) else {}
+                c_entries = [ok_s] + [x for x in (ok_s.get("callouts") or []) if isinstance(x, dict)]
+                for ce in c_entries:
+                    cir = ce.get("circle")
+                    if cir is not None:
+                        if not isinstance(cir, list) or len(cir) != 4 or not all(isinstance(v, (int, float)) for v in cir):
+                            problems.append(f'scene {sc_i}: "okane" v4.1 requires 4-float "circle": [cx, cy, rx, ry] (got {cir!r})')
+                        else:
+                            sp_mode = str(ce.get("space") or ok_s.get("space") or "screen").strip().lower()
+                            if sp_mode == "screen":
+                                max_cy = 0.80 if sc_i == 1 else 0.60
+                                if cir[1] + cir[3] > max_cy:
+                                    problems.append(
+                                        f'scene {sc_i}: "okane" v4.1 screen-space circle bottom (cy+ry={cir[1]+cir[3]:.2f}) exceeds '
+                                        f'Safe-Zone {max_cy:.2f} ({"TikTok bottom UI y>=1480" if sc_i == 1 else "y=1015 3-color subtitle zone"})'
+                                    )
 
     searches = data.get("searches") or []
     music = data.get("music")
@@ -1933,9 +1977,18 @@ def okane_problems(data):
                 c_list = ok_s.get("callouts") if isinstance(ok_s.get("callouts"), list) else []
                 for p_idx, p_obj in enumerate(sc_picks):
                     c_sp = c_list[p_idx] if p_idx < len(c_list) and isinstance(c_list[p_idx], dict) else {}
-                    if (c_sp.get("circle") or c_sp.get("arrow")) and _is_zu_pick(p_obj):
+                    has_c = bool(c_sp.get("circle") or c_sp.get("arrow"))
+                    if has_c and _is_zu_pick(p_obj):
                         problems.append(f'scene {sc_i}, picture {p_idx + 1}: "okane" red circle/arrow callout must not be placed '
                                         f'on a programmatic text diagram card ({p_obj.get("pick")})')
+                    if v4_1_okane and (has_c or (p_idx == 0 and (ok_s.get("circle") or ok_s.get("arrow")))) and isinstance(p_obj, dict):
+                        m_pk = PICK.match(p_obj.get("pick", ""))
+                        q_pk = searches[int(m_pk[1]) - 1].lower() if (m_pk and int(m_pk[1]) <= len(searches)) else ""
+                        if not q_pk.endswith(".mp4") and not q_pk.startswith("video:") and p_obj.get("depth") is not False:
+                            problems.append(
+                                f'scene {sc_i}, picture {p_idx + 1}: "okane" v4.1 static pick with red circle/arrow callout '
+                                f'must set "depth": false to prevent 2-layer parallax drift'
+                            )
                 if (ok_s.get("circle") or ok_s.get("arrow")) and all(_is_zu_pick(p_obj) for p_obj in sc_picks):
                     problems.append(f'scene {sc_i}: "okane" scene-level red circle/arrow callout has only programmatic text '
                                     f'diagram pick(s); place red callouts only on real object/document photos')
