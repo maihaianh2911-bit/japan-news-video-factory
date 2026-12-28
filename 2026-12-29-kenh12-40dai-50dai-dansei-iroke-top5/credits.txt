@@ -11,12 +11,12 @@
 - shot_08.jpg — 元動画 — 
 - shot_09.jpg — 元動画 — 
 - shot_10.jpg — 元動画 — 
-- shot_17.jpg — 元動画 — 
-- shot_11.jpg — 元動画 — 
-- shot_12.jpg — 元動画 — 
-- shot_13.jpg — 元動画 — 
+- shot_anchor_10.jpg — 元動画 — 
+- shot_anchor_11.jpg — 元動画 — 
+- shot_anchor_12.jpg — 元動画 — 
+- shot_anchor_13.jpg — 元動画 — 
 - shot_14.jpg — 元動画 — 
-- shot_15.jpg — 元動画 — 
+- shot_anchor_15.jpg — 元動画 — 
 - shot_16.jpg — 元動画 — 
 - shot_05.jpg — 元動画 — 
 

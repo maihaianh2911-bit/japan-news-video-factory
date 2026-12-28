@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 86.78,
+  "duration_seconds": 82.35,
   "release": {
     "url": "",
     "published": "2026-12-29",
@@ -82,7 +82,7 @@
     },
     {
       "page": "",
-      "title": "shot_17.jpg",
+      "title": "shot_anchor_10.jpg",
       "creator": "元動画",
       "license": "",
       "license_url": "",
@@ -90,7 +90,7 @@
     },
     {
       "page": "",
-      "title": "shot_11.jpg",
+      "title": "shot_anchor_11.jpg",
       "creator": "元動画",
       "license": "",
       "license_url": "",
@@ -98,7 +98,7 @@
     },
     {
       "page": "",
-      "title": "shot_12.jpg",
+      "title": "shot_anchor_12.jpg",
       "creator": "元動画",
       "license": "",
       "license_url": "",
@@ -106,7 +106,7 @@
     },
     {
       "page": "",
-      "title": "shot_13.jpg",
+      "title": "shot_anchor_13.jpg",
       "creator": "元動画",
       "license": "",
       "license_url": "",
@@ -122,7 +122,7 @@
     },
     {
       "page": "",
-      "title": "shot_15.jpg",
+      "title": "shot_anchor_15.jpg",
       "creator": "元動画",
       "license": "",
       "license_url": "",
@@ -312,7 +312,7 @@
       "lines": [
         "そして第1位、一番楽しい夜の引き際。",
         "終電まで粘らず、席を立つ前にそっと会計を済ませておきます。",
-        "帰り際に「今日はここまで、続きはまた今度」と笑って見送るのです。"
+        "「続きはまた今度」と笑って先に見送るのです。"
       ],
       "visual": "photo",
       "value": "",
@@ -320,7 +320,7 @@
       "say": [
         "そしてだいいちい、いちばんたのしいよるのひきぎわ。",
         "しゅうでんまでねばらず、せきをたつまえにそっとかいけいをすませておきます。",
-        "かえりぎわに、「きょうはここまで、つづきはまたこんど」とわらってみおくるのです。"
+        "「つづきはまたこんど」とわらってさきにみおくるのです。"
       ],
       "cut": "",
       "why": "",
