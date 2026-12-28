@@ -66,7 +66,8 @@ Kênh 1 bao trọn trục **Vận mệnh Quốc gia, Hoàng thất, Ngoại giao
    - `100%` dòng có `"say"` thuần kana chuẩn biến âm số đếm, tháng (`4月→しがつ`, `7月→しちがつ`, `9月→くがつ`) và từ điển Hoàng thất NHK (`良宮→ながみや`, `香淳皇后→こうじゅんこうごう`, `貞明皇后→ていめいこうごう`, `昭憲皇太后→しょうけんこうたいごう`, `御前会議→ごぜんかいぎ`, `内廷費→ないていひ`, `皇統譜→こうとうふ`, `占守島→しゅむしゅとう`, `重光葵→しげみつまもる`...).
 
 ### 2.2. Cách Chọn Hình Ảnh (`18–24` Cú Cắt Tư Liệu Thật · `65–85%` Con Người Có Hồn + `15–35%` Vật Chứng Phẳng)
-1. **Nhịp cắt dày `18–24` shots/video `~68s` (`~2.8–3.6s/ảnh`, sàn khóa cứng `>= 15` ảnh trong `k1_safety_problems`):**
+1. **Nhịp cắt dày `18–24` shots/video `~68s` (`~2.8–3.6s/ảnh`, sàn khóa cứng `>= 15` ảnh trong `k1_safety_problems`) & Khóa Sắt Ảnh Hook `0.0s` Bắt Buộc Có Người:**
+   - **Ảnh mở đầu `0.0s` (`Scene 1, picture 1` = `cover.jpg`) BẮT BUỘC `100%` phải có con người thật** (chân dung cận mặt nhân vật trung tâm hoặc đám đông người dân tại hiện trường lịch sử — tuyệt đối cấm đặt tờ tiền, văn kiện, đồ vật phẳng `"fit": "contain"` / `"depth": false` không bóng người ở `Scene 1, picture 1`).
    - Không treo 1 ảnh tĩnh quá `4.5s`, cấm lặp lại cùng 1 ảnh/clip 2 lần. Cảnh 1 (`Hook 0.0s`) dài `> 34` chữ bắt buộc gắn `>= 2` ảnh để cắt hình sắc gọn ở mốc `5.0s`.
 2. **`65–85%` Con Người Có Hồn + `15–35%` Đặc Tả Vật Chứng/Văn Kiện Thật (`0%` Tòa Nhà Hiện Đại Rỗng):**
    - Ưu tiên trung cảnh cận (`MCU`) rõ ánh mắt, phát biểu, bắt tay, bàn họp đối diện; đan xen văn kiện, sắc lệnh, hộ chiếu, tiền cổ thật khai báo **`"fit": "contain", "depth": false`** (chỉ đi với `move` thuộc `"push-in"`, `"pull-back"`, `"hold"`). **Cấm tuyệt đối ảnh mặt tiền trụ sở hiện đại rỗng hoặc sai niên đại** (`財務省`, `国会議事堂 1936` cho sự kiện trước 1936).

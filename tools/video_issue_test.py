@@ -2475,8 +2475,17 @@ def main():
                     k01_v41_base["scenes"][3]["lines"][1],
                 ],
             }, *k01_v41_base["scenes"][4:]],
+        }))
+        and any("0.0s hook picture must show a real person or crowd" in p for p in custom.k1_safety_problems({
+            **k01_v41_base,
+            "stage": "render",
+            "searches": [*k01_v41_base["searches"], "wiki:二百円紙幣 => blank banknote"],
+            "scenes": [{
+                **k01_v41_base["scenes"][0],
+                "photo": [{"pick": "9-1", "fit": "contain", "depth": False, "move": "push-in"}, {"pick": "2-1", "move": "push-in"}],
+            }, *[{**sc, "photo": [{"pick": "2-1", "move": "push-in"}, {"pick": "3-1", "move": "pull-back"}, {"pick": "4-1", "move": "push-in"}]} for sc in k01_v41_base["scenes"][1:]]],
         })),
-        "Channel 1 v4.1 (date >= 2026-12-30) locks NHK month/Imperial readings, anti-headline dialogue spoilers, 0.0s context anchor & narrator 文体統一 without touching <= 2026-12-29 stories",
+        "Channel 1 v4.1 (date >= 2026-12-30) locks NHK month/Imperial readings, anti-headline dialogue spoilers, 0.0s human-hook & context anchor & narrator 文体統一 without touching <= 2026-12-29 stories",
     ))
 
     # 28/12/2026 Channel 2 ("kagaku" v4.1, date >= 2026-12-30 + render.py punch/cover refinements):

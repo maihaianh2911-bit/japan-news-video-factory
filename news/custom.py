@@ -3703,6 +3703,19 @@ def k1_safety_problems(data, extra_text=""):
                         problems.append(
                             f'Channel 1 ("magazine" viral pacing) at stage "render" requires >= 15 archival visual cuts (~3.6–4.3s/cut), got {len(all_picks)}'
                         )
+                    if v4_1_k1 and all_picks:
+                        p0 = all_picks[0] if isinstance(all_picks[0], dict) else {}
+                        m0 = PICK.match(str(p0.get("pick") or ""))
+                        q0 = str(searches[int(m0[1]) - 1]).strip() if (m0 and int(m0[1]) <= len(searches)) else ""
+                        if (
+                            p0.get("fit") == "contain"
+                            or p0.get("depth") is False
+                            or any(tok in q0 for tok in ("紙幣", "二百円", "百円", "千円", "万円", "券", "文書", "官報", "条約書", "旅券"))
+                        ):
+                            problems.append(
+                                'scene 1, picture 1: Channel 1 ("magazine" v4.1) 0.0s hook picture must show a real person or crowd '
+                                '(ban flat documents, banknotes, or fit="contain"/depth=false object stills on Frame 0 / cover.jpg)'
+                            )
                     s1_chars = sum(
                         len((ln if isinstance(ln, str) else (ln.get("text") or "")).strip())
                         for ln in first_lines
