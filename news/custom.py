@@ -3014,8 +3014,9 @@ def k1_safety_problems(data, extra_text=""):
                 spoken_dialogue_cnt = sum(1 for _, _, t in all_spoken if ("「" in t or "『" in t))
                 min_k1_quotes = 1 if v4_k1 else 3
                 if not is_listicle and spoken_dialogue_cnt < min_k1_quotes:
+                    q_unit = "line" if min_k1_quotes == 1 else "lines"
                     problems.append(
-                        f'Channel 1 narrative drama requires >= {min_k1_quotes} line(s) with direct 「dialogue」/『document』 quotes across the script '
+                        f'Channel 1 narrative drama requires >= {min_k1_quotes} {q_unit} with direct 「dialogue」/『document』 quotes across the script '
                         f'(got {spoken_dialogue_cnt}; dramatize real spoken clashes instead of textbook summaries)'
                     )
                 if data.get("stage") == "render":
