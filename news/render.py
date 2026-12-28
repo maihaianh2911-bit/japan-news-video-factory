@@ -2599,23 +2599,22 @@ def tabi_shade():
 
 @lru_cache(maxsize=1)
 def jinja_shade():
-    """"jinja" v4.0: solemn minimalist dark-cypress vignette leaving central sacred architecture & forests vivid."""
+    """"jinja" v4.1: smooth solemn dark-cypress vignette (zero banding at y=1460..1520) keeping sacred architecture vivid."""
     col = Image.new("L", (1, H), 0)
     px = col.load()
     for y in range(H):
         a = 0.0
         if y < 240:
             t = 1.0 - y / 240.0
-            a = 60.0 * (t * t)
-        elif 1120 <= y <= 1460:
-            mid_d = abs(y - 1312.0) / 180.0
-            if mid_d < 1.0:
-                s = 1.0 - mid_d
-                a = 96.0 * (s * s * (3.0 - 2.0 * s))
-        elif y > 1520:
-            t = min(1.0, (y - 1520) / 390.0)
-            a = 104.0 * (t * t)
-        px[0, y] = min(120, round(a))
+            a = 62.0 * (t * t)
+        elif y >= 1110:
+            if y <= 1360:
+                u = (y - 1110.0) / 250.0
+                a = 104.0 * (u * u * (3.0 - 2.0 * u))
+            else:
+                u = min(1.0, (y - 1360.0) / 560.0)
+                a = 104.0 + 26.0 * (u * u)
+        px[0, y] = min(132, round(a))
     shade = Image.new("RGBA", (W, H), (12, 8, 6, 255))
     shade.putalpha(col.resize((W, H), Image.Resampling.BILINEAR))
     return shade
@@ -6143,7 +6142,7 @@ def draw_edo_v4_hook_banner(frame: Image.Image, release, beat=None, y_top: int =
     if row2:
         sz2 = 58
         f2 = mincho_font(sz2)
-        while sz2 > 36 and f2.getlength(row2) > 696:
+        while sz2 > 36 and f2.getlength(row2) > 660:
             sz2 -= 2
             f2 = mincho_font(sz2)
         y2 = y_top + h1 + 14 + sz2 // 2
@@ -6362,7 +6361,9 @@ def draw_shoku_v4_cover(base_frame: Image.Image, release, beats) -> Image.Image:
     return cov
 
 
-_JINJA_TABOO_RE = re.compile(r"禁足地|怨霊|封印|禁忌|二度と|絶対|開かず|失礼|NG|祟り|呪い|立ち入り禁止|非公開")
+_JINJA_TABOO_RE = re.compile(
+    r"禁足地|怨霊|封印|禁忌|二度と|絶対|開かず|失礼|NG|祟り|呪い|立ち入り禁止|上陸禁止|撮影禁止|口外禁止|女人禁制|男子禁制|非公開|マナー違反|厳禁"
+)
 
 
 def draw_jinja_v4_hook_banner(frame: Image.Image, release, beat=None, y_top: int = 198, alpha: float = 1.0) -> Image.Image:
@@ -6398,7 +6399,7 @@ def draw_jinja_v4_hook_banner(frame: Image.Image, release, beat=None, y_top: int
     if row2:
         sz2 = 58
         f2 = mincho_font(sz2)
-        while sz2 > 36 and f2.getlength(row2) > 696:
+        while sz2 > 36 and f2.getlength(row2) > 660:
             sz2 -= 2
             f2 = mincho_font(sz2)
         y2 = y_top + h1 + 14 + sz2 // 2
@@ -6429,7 +6430,10 @@ def _jinja_v4_sub_layer(caption: str, keywords_key: tuple) -> tuple[Image.Image,
     cx = W / 2.0
 
     auto_nums = tuple(m.group(0) for r in rows for m in KAGAKU_AUTO_NUM_RE.finditer(r))
-    sacred_ranks = tuple(m.group(0) for r in rows for m in re.finditer(r"[1-5１-５]つ目|第[1-5１-５一二三]位|御神体|心御柱|式年遷宮", r))
+    sacred_ranks = tuple(
+        m.group(0) for r in rows
+        for m in re.finditer(r"[1-5１-５]つ目|第[1-5１-５一二三]位|御神体|心御柱|心の御柱|式年遷宮|国宝|世界遺産|磐座|注連縄|御霊前|御仏前|玉串料|初穂料|四十九日|薄墨|濃墨|袱紗", r)
+    )
     taboo_hits = tuple(m.group(0) for r in rows for m in _JINJA_TABOO_RE.finditer(r))
     merged_kw = tuple(sorted({*keywords_key, *auto_nums, *sacred_ranks, *taboo_hits}, key=len, reverse=True))
 

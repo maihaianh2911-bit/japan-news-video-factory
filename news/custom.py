@@ -856,11 +856,16 @@ JINJA_METRIC_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:年|世紀|メートル|m|�
 JINJA_SACRED_ANCHORS = (
     "神社", "鳥居", "参道", "御神体", "禁足地", "神職", "天皇", "神様", "伊勢", "出雲",
     "三輪山", "八幡", "天満宮", "怨霊", "お守り", "御札", "賽銭", "手水舎", "聖域", "結界",
+    "御霊前", "御仏前", "香典", "玉串", "神葬祭", "四十九日",
 )
 JINJA_HOOK_SHOCK_MARKERS = (
     "実は", "絶対", "二度と", "禁足地", "許されない", "失礼", "NG", "怨霊", "封印",
-    "謎", "禁忌", "やってはいけない", "入ってはいけない", "天皇すら", "神様", "開かず",
+    "謎", "禁忌", "やってはいけない", "入ってはいけない", "天皇すら", "神様", "開かず", "間違える",
 )
+JINJA_V4_1_FROM = "2026-12-30"
+JINJA_CHEAP_SLANG_BANNED = ("心霊スポット", "呪いの掟", "ヤバい", "やばい", "マジで", "ガチで")
+JINJA_SACRED_SEALS = {"聖域と禁足地", "日本の禁忌", "神社の裏知識"}
+JINJA_ETIQUETTE_SEALS = {"神社の作法", "冠婚葬祭の作法"}
 TABI_SEALS = {"旅と乗り物の裏知識", "世界の衝撃雑学", "ホテルと空港の謎", "鉄道と新幹線の謎"}
 TABI_SLOW_PREAMBLES = ("旅行に行くときに", "海外旅行が好きな皆さん", "飛行機に乗るときに皆さんは", "日本の美しい絶景を", "死ぬまでに行きたい日本の絶景")
 TABI_PREACHY_ENDINGS = ("ぜひ訪れてみてください", "素敵な旅を楽しんで", "いかがでしたか", "いかがでしょうか")
@@ -913,7 +918,7 @@ JINTAI_MEDICAL_CLAIMS = ("絶対に治る", "がんが消える", "100%治る", 
 JINJA_NHK_READINGS = {
     "手水舎": ("ちょうずや",),
     "御札": ("おふだ",),
-    "お札": ("おふだ",),
+    "お札": ("おふだ", "おさつ"),
     "古札納所": ("こさつおさめしょ", "こさつのうしょ"),
     "納札所": ("のうさつしょ", "おさめふだしょ"),
     "御神体": ("ごしんたい",),
@@ -923,6 +928,20 @@ JINJA_NHK_READINGS = {
     "御神酒": ("おみき", "ごしんしゅ"),
     "大祓": ("おおはらえ",),
     "玉串": ("たまぐし",),
+    "一木一草一石": ("いちぼくいっそういっせき",),
+    "不言様": ("おいわずさま",),
+    "沖津宮": ("おきつぐう",),
+    "心の御柱": ("しんのみはしら",),
+    "心御柱": ("しんのみはしら",),
+    "式年遷宮": ("しきねんせんぐう",),
+    "禊": ("みそぎ",),
+    "磐座": ("いわくら",),
+    "柏手": ("かしわで",),
+    "御霊前": ("ごれいぜん", "みたままえ"),
+    "御仏前": ("ごぶつぜん",),
+    "袱紗": ("ふくさ",),
+    "薄墨": ("うすずみ",),
+    "斎場御嶽": ("せーふぁうたき", "せーふぁーうたき"),
 }
 TWOCH_SEALS = {"2chスカッと", "家族の修羅場", "遺産相続スカッと"}
 FIGURE_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*(万円|億円|円|万人|千人|百人|人|年間|か年|年|歳|か月|ヶ月|カ月|時間|キロ|km|倍|%|％)")
@@ -2666,6 +2685,55 @@ def jinja_problems(data, extra_caption=""):
         ji_mashita = sum(1 for t in ji_spoken if t.endswith(("ました。", "でした。", "ました", "でした")))
         if ji_spoken and ji_mashita / len(ji_spoken) > 0.70:
             problems.append(f'"jinja" v3.0 bans dry Wikipedia textbook monotony ({ji_mashita}/{len(ji_spoken)} lines end with 〜ました/〜でした)')
+        v4_1_jinja = isinstance(data.get("date"), str) and data["date"] >= JINJA_V4_1_FROM and not data.get("trial")
+        if v4_1_jinja:
+            mh_ji = (data.get("masthead") or "").strip()
+            mh_rows_ji = [r.strip() for r in mh_ji.splitlines() if r.strip()]
+            if len(mh_rows_ji) != 2 or len(mh_rows_ji[0]) > 16 or len(mh_rows_ji[1]) > 18:
+                problems.append(
+                    f'"jinja" v4.1 requires explicit 2-row "masthead" (row 1 <= 16 chars, row 2 <= 18 chars) (got {mh_ji!r})'
+                )
+            if len(first_lines) != 1:
+                problems.append(
+                    f'scene 1: "jinja" v4.1 requires a single crisp [QUOTE] hook line in scene 1 so the sacred header fades cleanly at ~4.5s (got {len(first_lines)})'
+                )
+            if tot_jic > 555 or tot_jim > 685:
+                problems.append(
+                    f'"jinja" v4.1 tight solemn ceiling allows <= 555 chars and <= 685 moras at 1.13x (got {tot_jic} chars, {tot_jim} moras)'
+                )
+            for sl_bad in JINJA_CHEAP_SLANG_BANNED:
+                if sl_bad in ji_story_blob:
+                    problems.append(
+                        f'"jinja" v4.1 bans cheap street-horror / casual slang {sl_bad!r} (maintain broadcast Shinto reverence 畏怖)'
+                    )
+            if kicker in JINJA_SACRED_SEALS:
+                polite_ji = sum(
+                    1 for t in ji_spoken
+                    if re.sub(r"[。！？!?」』）)\s]+$", "", re.sub(r"「[^」]*」", "", t)).endswith(
+                        ("ます", "ました", "です", "でした", "ません", "でしょうか", "ください")
+                    )
+                )
+                if polite_ji > 0:
+                    problems.append(
+                        f'"jinja" v4.1 sacred/禁足地 branch (kicker={kicker!r}) requires 100% solemn 常体 narration '
+                        f'({polite_ji} polite です/ます line(s) found)'
+                    )
+                if ji_spoken and ji_spoken[-1].rstrip().endswith(("？", "?", "か。", "か")):
+                    problems.append(
+                        'final line: "jinja" v4.1 sacred/禁足地 branch must close on a resonant 常体 ピーク切り・余韻止め statement (no trailing question)'
+                    )
+            elif kicker in JINJA_ETIQUETTE_SEALS:
+                plain_ji = sum(
+                    1 for t in ji_spoken
+                    if re.sub(r"[。！？!?」』）)\s]+$", "", re.sub(r"「[^」]*」", "", t)).endswith(
+                        ("だ", "である", "だった", "のだ", "なのだ")
+                    )
+                )
+                if plain_ji > 0:
+                    problems.append(
+                        f'"jinja" v4.1 etiquette branch (kicker={kicker!r}) requires calm 100% です・ます (or 体言止め) register '
+                        f'({plain_ji} plain 〜だ/〜である line(s) found)'
+                    )
 
     # 5. Render-stage 0.0s moving shrine B-roll + >=15 cuts + >=40% moving video share
     if data.get("stage") == "render":

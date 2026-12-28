@@ -3174,6 +3174,63 @@ def main():
         "Channel 9 v4.1 (date >= 2026-12-30) bans hidden kitchen trademarks (タッパー/ジップロック), unblocks non-label food toxins, locks >=3 brake beats & fridge-check closer",
     ))
 
+    k10_v41_etiquette = {
+        "stage": "script",
+        "issue": 1010,
+        "date": "2026-12-30",
+        "title": "お葬式の香典袋で「御霊前」と「御仏前」を間違えると大恥…浄土真宗・神葬祭・薄墨の決定的な境界線",
+        "masthead": "冠婚葬祭の作法\n「御霊前」と「御仏前」の境界",
+        "source": "全日本冠婚葬祭互助協会 弔事マナー指針・神社本庁 神葬祭および仏教各宗派表書き基準",
+        "style": "jinja",
+        "kicker": "冠婚葬祭の作法",
+        "keywords": ["御霊前", "御仏前", "四十九日", "絶対NG", "薄墨", "袱紗"],
+        "pace": {"speed": 1.13, "line_pause": 0.25, "scene_pause": 0.42},
+        "voice": 2.4,
+        "fx": {"motion": True, "depth": True, "text": True, "enhance": True},
+        "searches": [
+            "music:file:stories/media/music/owner-flute-1-long.mp3",
+            "wiki:香典 => Japanese condolence envelope kodenbukuro etiquette",
+        ],
+        "music": {"pick": "1-1", "volume": 0.56},
+        "scenes": [
+            {"label": "表書きの境界フック", "lines": [{"text": "お葬式で「御霊前」と「御仏前」を間違えると、ご遺族に大変な失礼になります。", "say": "おそうしきでごれいぜんとごぶつぜんをまちがえると、ごいぞくにたいへんなしつれいになります。", "quote": True}]},
+            {"label": "四十九日の基本", "lines": [
+                {"text": "基本の境目は、亡くなってから49日目の「四十九日」です。", "say": "きほんのさかいめは、なくなってからよんじゅうくにちめのしじゅうくにちです。"},
+                {"text": "多くの仏教では、この日までは霊として留まり、法要を終えて仏様になると考えます。", "say": "おおくのぶっきょうでは、このひまではれいとしてとどまり、ほうようをおえてほとけさまになるとかんがえます。"},
+                {"text": "そのため通夜や葬儀では「御霊前」、四十九日の後は「御仏前」を使うのが基本です。", "say": "そのためつややそうぎではごれいぜん、しじゅうくにちのあとはごぶつぜんをつかうのがきほんです。"},
+            ]},
+            {"label": "浄土真宗と神葬祭の例外", "lines": [
+                {"text": "ただし、ここには大人が一番間違えやすい「2つの例外」があります。", "say": "ただし、ここにはおとながいちばんまちがえやすいふたつのれいがいがあります。"},
+                {"text": "1つ目の浄土真宗では、亡くなった瞬間に仏様になる教えのため、通夜から「御仏前」です。", "say": "ひとつめのじょうどしんしゅうでは、なくなったしゅんかんにほとけさまになるおしえのため、つやからごぶつぜんです。"},
+                {"text": "2つ目の神式の葬儀「神葬祭」では、そもそも仏様にならないため御仏前は絶対NGです。", "say": "ふたつめのしんしきのそうぎ、しんそうさいでは、そもそもほとけさまにならないためごぶつぜんはぜったいエヌジーです。"},
+            ]},
+            {"label": "蓮の花と玉串料", "lines": [
+                {"text": "神道では「御霊前」か「御玉串料」を選び、蓮の花が描かれた袋も避けてください。", "say": "しんとうではごれいぜんかおたまぐしりょうをえらび、はすのはながえがかれたふくろもさけてください。"},
+                {"text": "蓮の花は仏教だけの象徴だからです。", "say": "はすのはなはぶっきょうだけのしょうちょうだからです。"},
+            ]},
+            {"label": "薄墨とお札・袱紗", "lines": [
+                {"text": "さらに筆ペンにも明確な決まりがあります。", "say": "さらにふでペンにもめいかくなきまりがあります。"},
+                {"text": "四十九日までは悲しみの涙を表す「薄墨」で書き、それ以降の法要では濃い墨に戻します。", "say": "しじゅうくにちまではかなしみのなみだをあらわすうすずみでかき、それいこうのほうようではこいすみにもどします。"},
+                {"text": "中に入れるお札は肖像画を伏せて下向きに揃え、濃い紫の袱紗に左開きで包みます。", "say": "なかにいれるおさつはしょうぞうがをふせてしたむきにそろえ、こいむらさきのふくさにひだりびらきでつつみます。"},
+            ]},
+            {"label": "短冊セットと事前確認", "lines": [
+                {"text": "宗派が事前にわからない場合は、白無地の袋と3種類の短冊が入ったセットが安心です。", "say": "しゅうはがじぜんにわからないばあいは、しろむじのふくろとさんしゅるいのたんざくがはいったセットがあんしんです。"},
+                {"text": "いざという日に慌てないよう、自宅の引き出しにある香典袋と筆ペンの色を確かめておきましょう。", "say": "いざというひにあわてないよう、じたくのひきだしにあるこうでんぶくろとふでペンのいろをたしかめておきましょう。"},
+            ]},
+        ],
+    }
+    checks.append((
+        not custom.jinja_problems(dict(k10_v41_etiquette))
+        and not custom.script_craft_problems(dict(k10_v41_etiquette), name="2026-12-30-kenh10-goreizen")
+        and any("100% solemn 常体 narration" in p for p in custom.jinja_problems({**k10_v41_etiquette, "kicker": "聖域と禁足地"}))
+        and any("cheap street-horror" in p for p in custom.jinja_problems({**k10_v41_etiquette, "title": "マジでヤバい心霊スポットの神社"}))
+        and any("calm 100% です・ます" in p for p in custom.jinja_problems({
+            **k10_v41_etiquette,
+            "scenes": [*k10_v41_etiquette["scenes"][:5], {"label": "NG", "lines": [{"text": "これが葬儀の絶対ルールである。", "say": "これがそうぎのぜったいルールである。"}]}],
+        })),
+        "Channel 10 v4.1 (date >= 2026-12-30) locks dual-register (禁足地 100% 常体 vs 作法 100% です・ます), expanded NHK readings (お札=おふだ/おさつ, 薄墨, 袱紗) & anti-slang guard",
+    ))
+
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")
