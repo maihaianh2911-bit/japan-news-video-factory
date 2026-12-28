@@ -1,5 +1,5 @@
 {
-  "stage": "render",
+  "stage": "find",
   "issue": 411,
   "date": "2026-12-29",
   "title": "健康のために買っているのに裏面を見るとほぼ糖液や油…「／」で見抜くスーパーの要注意食品3選",
@@ -56,7 +56,8 @@
     "wiki:蜂蜜 => golden pure honey in plain glass jar with dipper, no brand label",
     "wiki:ナチュラルチーズ => shredded natural cheese on wooden board, no brand package",
     "wiki:梅干し => traditional red shiso Japanese pickled umeboshi plums in ceramic bowl",
-    "wiki:白米 => steaming hot white Japanese rice with single umeboshi plum"
+    "wiki:白米 => steaming hot white Japanese rice with single umeboshi plum",
+    "file:stories/media/2026-12-29-kenh09-super-uramen-slash-3byou/shot_cheese_01.jpg"
   ],
   "music": {
     "pick": "1-1",

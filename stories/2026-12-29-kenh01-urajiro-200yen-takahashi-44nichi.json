@@ -96,7 +96,7 @@
           "move": "push-in",
           "focus": [
             0.5,
-            0.26
+            0.2
           ]
         },
         {
@@ -104,7 +104,7 @@
           "move": "pull-back",
           "focus": [
             0.5,
-            0.24
+            0.2
           ]
         }
       ]
@@ -223,8 +223,9 @@
           "fit": "contain"
         },
         {
-          "pick": "12-4",
+          "pick": "25-7",
           "move": "pull-back",
+          "tone": "mono",
           "depth": false,
           "fit": "contain"
         }
@@ -253,10 +254,12 @@
           ]
         },
         {
-          "pick": "27-2",
+          "pick": "9-20",
           "move": "pull-back",
-          "depth": false,
-          "fit": "contain"
+          "focus": [
+            0.5,
+            0.26
+          ]
         }
       ]
     },

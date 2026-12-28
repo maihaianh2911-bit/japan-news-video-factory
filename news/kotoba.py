@@ -573,7 +573,16 @@ def _draw_glass_pill_caption(frame: Image.Image, text: str, variant: str, fill_h
             outline=(255, 255, 255, int(round(26 * pop))),
             width=1,
         )
-    elif variant not in ("showa_cinema", "otona"):
+    elif variant == "otona":
+        bg_alpha = int(round(172 * (0.45 + 0.55 * pop)))
+        d.rounded_rectangle(
+            (0, 0, pill_w - 1, pill_h - 1),
+            radius=14,
+            fill=(10, 12, 18, bg_alpha),
+            outline=(212, 195, 163, int(round(52 * pop))),
+            width=1,
+        )
+    elif variant != "showa_cinema":
         bg_alpha = int(round(186 * (0.35 + 0.65 * pop)))
         border_col = (
             (255, 86, 86, int(round(138 * pop))) if fill_hex in ("#ff4545", "#ff3b3b")

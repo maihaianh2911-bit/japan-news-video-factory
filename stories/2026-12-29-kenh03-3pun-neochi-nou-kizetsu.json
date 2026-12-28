@@ -1,5 +1,5 @@
 {
-  "stage": "render",
+  "stage": "find",
   "issue": 417,
   "date": "2026-12-29",
   "title": "布団に入って3分で寝落ちするのは快眠ではなく脳の「気絶」…睡眠医学が警告する墜落睡眠と男女の睡眠負債",
@@ -47,7 +47,11 @@
     "file:stories/media/2026-12-29-kenh03-3pun-neochi-nou-kizetsu/shot_18.mp4",
     "file:stories/media/2026-12-29-kenh03-3pun-neochi-nou-kizetsu/shot_19.mp4",
     "file:stories/media/2026-12-29-kenh03-3pun-neochi-nou-kizetsu/shot_20.mp4",
-    "file:stories/media/2026-12-29-kenh03-3pun-neochi-nou-kizetsu/shot_21.mp4"
+    "file:stories/media/2026-12-29-kenh03-3pun-neochi-nou-kizetsu/shot_21.mp4",
+    "file:stories/media/2026-12-29-kenh03-3pun-neochi-nou-kizetsu/glass_01.mp4",
+    "file:stories/media/2026-12-29-kenh03-3pun-neochi-nou-kizetsu/glass_10.mp4",
+    "file:stories/media/2026-12-29-kenh03-3pun-neochi-nou-kizetsu/glass_20.mp4",
+    "file:stories/media/2026-12-29-kenh03-3pun-neochi-nou-kizetsu/glass_21.mp4"
   ],
   "music": {
     "pick": "1-1",

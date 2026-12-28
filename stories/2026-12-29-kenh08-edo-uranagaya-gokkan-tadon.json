@@ -102,12 +102,10 @@
           "fit": "contain"
         },
         {
-          "pick": "10-3",
+          "pick": "11-17",
           "move": "push-in",
-          "focus": [
-            0.5,
-            0.48
-          ]
+          "depth": false,
+          "fit": "contain"
         },
         {
           "move": "push-in",
@@ -210,12 +208,10 @@
           "fit": "contain"
         },
         {
-          "pick": "23-4",
+          "pick": "23-18",
           "move": "push-in",
-          "focus": [
-            0.5,
-            0.5
-          ]
+          "depth": false,
+          "fit": "contain"
         }
       ]
     },

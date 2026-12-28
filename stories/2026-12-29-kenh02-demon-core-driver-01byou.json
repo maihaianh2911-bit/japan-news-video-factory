@@ -16,9 +16,9 @@
     "安全ストッパー"
   ],
   "pace": {
-    "speed": 1.11,
-    "line_pause": 0.26,
-    "scene_pause": 0.44
+    "speed": 1.14,
+    "line_pause": 0.2,
+    "scene_pause": 0.34
   },
   "voice": 2.4,
   "fx": {
@@ -214,10 +214,12 @@
       ],
       "photo": [
         {
-          "pick": "17-6",
+          "pick": "18-3",
           "move": "pull-back",
-          "depth": false,
-          "fit": "contain"
+          "focus": [
+            0.5,
+            0.32
+          ]
         },
         {
           "move": "push-in",

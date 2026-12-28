@@ -22,6 +22,7 @@ LOCKED_SPAN_RE = re.compile(
     r"「[^」\n]{1,14}」|『[^』\n]{1,14}』"
     # Kana words whose internal syllables (`の/や/と/が/は/に`) trick BudouX or particle heuristics
     r"|きのこ|キノコ|たくあん|タクアン|たけのこ|タケノコ|たまご|タマゴ|たらこ|タラコ|たばこ|タバコ"
+    r"|はちみつ|ハチミツ|しょうゆ|みりん|わさび|からし|とうふ|うどん|そば|ではなく|ではない"
     r"|みかん|ミカン|りんご|リンゴ|いちご|イチゴ|しめじ|えのき|まいたけ|なめこ|わかめ|ひじき|きなこ|あんこ"
     r"|おやつ|おなか|からだ|こころ|いのち|ひとり|ふたり|ふるさと|てのひら|手のひら|足の裏|目の前|女の子|男の子"
     r"|子ども(?:たち|達)?|子供(?:たち|達)?|おとな|大人(?:たち|達)?"
@@ -33,13 +34,14 @@ LOCKED_SPAN_RE = re.compile(
     r"|[一-龥々]{1,5}(?:たち|達|さん|ちゃん|くん|君|さま|様)"
     # Compound Japanese calendar dates (`2007年6月1日`, `平成19年6月`, `2017年3月以降`) & comma-grouped numbers (`9,000円`)
     r"|(?:(?:昭和|平成|令和|明治|大正)?[0-9０-９元]+年[0-9０-９]+月(?:[0-9０-９]+日)?|[0-9０-９]+月[0-9０-９]+日)(?:前|後|先|以降|以前|まで|から|間)?"
-    # Numbers / counters + temporal or degree suffixes (`90年前`, `3日後`, `20年ぶり`, `第1位`, `1つ目`, `0.1ミリ`, `9,000円`)
+    # Numbers / counters + temporal or degree suffixes (`90年前`, `3日後`, `20年ぶり`, `100円玉`, `1円玉8枚分`, `20万円分`, `4時間目`)
+    r"|[0-9０-９]+円玉[0-9０-９]+枚分"
     r"|[0-9０-９]+(?:,[0-9０-９]{3})*(?:[.,．][0-9０-９]+)?"
     r"(?:億|万|千|百)?"
     r"(?:年間|か年|年|か月|ヶ月|カ月|箇月|月|週間|週|日間|日|時間|分|秒|世紀|世代|歳|才|代|回|度|倍|割|％|%|G"
-    r"|円|万円|億円|兆円|人|万人|千人|匹|頭|羽|本|枚|個|つ目|つ|位|選|階|軒|台|両|錠|粒|席|桁目|桁|番目"
+    r"|円玉|円|万円|億円|兆円|人|万人|千人|匹|頭|羽|本|枚|個|つ目|つ|位|選|階|軒|台|両|錠|粒|席|桁目|桁|番目"
     r"|キロメートル|キロ|km/s|km|m/s|メートル|m|センチ|cm|ミリ|mm|g|グラム|kg|t|トン|W|ワット|℃)"
-    r"(?:前|後|先|ぶり|目|間|半|弱|強|超|未満|以内|以上|以下|ほど|くらい|ぐらい|ごと|近く)?"
+    r"(?:前|後|先|ぶり|目|玉|分|間|半|弱|強|超|未満|以内|以上|以下|ほど|くらい|ぐらい|ごと|近く)?"
     r"|(?:第[0-9０-９一二三四五六七八九十]+位|[一二三四五六七八九十]+つ目|(?:数|何|幾|半)(?:十|百|千|万)?(?:年|日|時間|分|秒|回|人|世紀)(?:前|後|先|ぶり|間|以上|以下)?)"
     # Transitive `-asu` / `-osu` verbs whose okurigana begins with `と/や/が/わ/こ` (`落とす`, `冷やしたり`, `逃がす`, `起こす`)
     r"|[一-龥々][かがさたなばまらわやこごとどのほぼもろよ][すさしせそ](?:んや|たり|たら|て|た|ない|なく|ず|ます|ました|ません|れる|れば)?"
@@ -103,7 +105,10 @@ def atomic_phrases(value: str) -> list[str]:
         had_internal_split = any(s < pt < e for pt in budoux_pts)
         for idx in range(s + 1, e):
             illegal.add(idx)
-        if had_internal_split and s > 0 and value[s - 1] in "はがをにへでとやも、。！？」』）":
+        if had_internal_split and s > 0 and (
+            value[s - 1] in "はがをにへでとやも、。！？」』）"
+            or not ("\u4e00" <= value[s - 1] <= "\u9fff" and "\u4e00" <= value[s] <= "\u9fff")
+        ):
             boundaries.add(s)
         # Keep trailing punctuation / closing brackets / single case particle glued to the span
         p_end = e
@@ -218,6 +223,8 @@ def split_balanced_rows(
                         c += 45.0
                     if r < k_rows and seg.endswith("の") and not seg.endswith(("もの", "ことなの", "なの")):
                         c += 36.0
+                    if r < k_rows and right_all.startswith(("なく", "ない", "なかった", "ちみつ")):
+                        c += 140.0
                     if r < k_rows and "".join(tokens[p:i]).endswith(("、", "，")):
                         c -= 26.0
                     elif r < k_rows and "".join(tokens[p:i]).endswith(("」", "』", "！", "？")):

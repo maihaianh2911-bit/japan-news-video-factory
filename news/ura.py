@@ -558,7 +558,8 @@ def _resolve_shot_image(sh: dict, t_local: float, s_dur: float) -> tuple[object,
 
 
 def _render_panel_motion(source, fx: float, fy: float, move: str, u: float,
-                         bw: bool = False, t_local: float = 0.0, cacheable: bool = True, is_ledger: bool = False) -> Image.Image:
+                         bw: bool = False, t_local: float = 0.0, cacheable: bool = True,
+                         is_ledger: bool = False, body_panel: bool = False) -> Image.Image:
     if is_ledger or _is_ledger_source(source):
         # Ura Yen Ledger Cards stay 100% vivid color (1-Shot Impact Rule) & centered cx=540 without edge-cropping or lateral pan
         color_img, _ = _load_oversized_panel(source, 0.5, 0.5, cacheable=cacheable, is_ledger=True)
@@ -608,11 +609,23 @@ def _render_panel_motion(source, fx: float, fy: float, move: str, u: float,
         zoom = 1.09
         cx, cy = lerp(sw * 0.55, sw * 0.45, ez), sh * 0.49
 
+    cx += (clamp(fx) - 0.50) * sw * 0.16
+    cy += (clamp(fy) - 0.45) * sh * 0.22
+
     cw = W / zoom * 1.20
     ch = H / zoom * 1.20
     x0 = clamp(cx - cw * 0.5, 0.0, sw - cw)
     y0 = clamp(cy - ch * 0.5, 0.0, sh - ch)
     patch = src.resize((W, H), Image.Resampling.BICUBIC, box=(x0, y0, x0 + cw, y0 + ch))
+    if body_panel:
+        # Lower non-hook character panels by +58px so character heads clear the y=192..308 top topic banner cleanly
+        shift_y = 58
+        top_strip = ImageOps.flip(patch.crop((0, 0, W, shift_y + 16))).filter(ImageFilter.GaussianBlur(14))
+        top_strip = ImageEnhance.Brightness(top_strip).enhance(0.45)
+        shifted = Image.new("RGB", (W, H))
+        shifted.paste(top_strip.crop((0, 0, W, shift_y)), (0, 0))
+        shifted.paste(patch.crop((0, 0, W, H - shift_y)), (0, shift_y))
+        patch = shifted
 
     if _cv2 is not None:
         buf = np.array(patch, dtype=np.uint8, copy=True)
@@ -865,14 +878,16 @@ def encode_ura(beats, release, photos, demo, intervals, captions, wav, out):
                 t_loc = max(0.0, moment - sh["start"])
                 src_cur, cur_cache = _resolve_shot_image(sh, t_loc, s_dur)
                 frame = _render_panel_motion(src_cur, sh["fx"], sh["fy"], sh["move"],
-                                             clamp(t_loc / s_dur), bw=is_bw, t_local=t_loc, cacheable=cur_cache)
+                                             clamp(t_loc / s_dur), bw=is_bw, t_local=t_loc,
+                                             cacheable=cur_cache, body_panel=(not in_hook))
                 if shot_idx > 0 and t_loc < fade and not is_bw:
                     psh = shots[shot_idx - 1]
                     pdur = max(0.2, psh["end"] - psh["start"])
                     pt_loc = max(0.0, moment - psh["start"])
                     psrc, p_cache = _resolve_shot_image(psh, pt_loc, pdur)
                     pframe = _render_panel_motion(psrc, psh["fx"], psh["fy"], psh["move"],
-                                                  clamp(pt_loc / pdur), bw=False, cacheable=p_cache)
+                                                  clamp(pt_loc / pdur), bw=False,
+                                                  cacheable=p_cache, body_panel=(not in_hook))
                     frame = skia_text.optical_zoom_transition(pframe, frame, t_loc / fade)
 
                 if not is_bw:
@@ -930,7 +945,7 @@ def stills_ura(beats, release, photos, out):
         src_cur, cur_cache = _resolve_shot_image(sh, 0.5 * s_dur, s_dur)
         is_bw = (idx > 0) and (mode == "bw_red")
         bg = _render_panel_motion(src_cur, sh["fx"], sh["fy"], sh["move"], 0.5,
-                                  bw=is_bw, t_local=0.5, cacheable=cur_cache)
+                                  bw=is_bw, t_local=0.5, cacheable=cur_cache, body_panel=(idx > 0))
         if not is_bw:
             bg = _apply_gold_particles(bg, idx * 1.1 + 0.6)
         if idx == 0:

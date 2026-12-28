@@ -705,21 +705,29 @@ def draw_cross_section_card(frame: Image.Image, spec: dict, progress: float = 1.
         t_name = "東京タワー 333m" if tower == "tokyo_tower" else "スカイツリー 634m"
         tw_n = d.textlength(t_name, font=ft_lbl)
         tx_n = clamp(bx_t - tw_n / 2.0, gx0 + 10, gx1 - tw_n - 10)
-        ty_n = max(zero_y + 32, by_top - 8)
+        head_water = round(-deepest_y - t_h)
+        has_head_water = bool(hero and head_water >= 30 and by_top > zero_y + 42)
+        if has_head_water:
+            # Place tower label cleanly across the red tower mid-lower body so the water-gap above by_top is 100% clear
+            ty_n = min(by_base - 22.0, by_top + max(48.0, th_px * 0.58))
+        else:
+            ty_n = max(zero_y + 32, by_top - 8)
         if pier_box and tx_n < pier_box[2] and tx_n + tw_n > pier_box[0] and abs(ty_n - pier_box[3]) < 32:
             tx_n = clamp(pier_box[2] + 14, gx0 + 10, gx1 - tw_n - 10)
         d.text((tx_n, ty_n),
                t_name, font=ft_lbl, fill=(255, 255, 255, 255), anchor="ls", stroke_width=4, stroke_fill=(0, 0, 0, 240))
-        head_water = round(-deepest_y - t_h)
-        if hero and head_water >= 30 and by_top > zero_y + 38:
-            d.line((bx_t, zero_y + 4, bx_t, by_top - 36), fill=(255, 232, 56, 235), width=3)
+        if has_head_water:
             hw_txt = f"頭上にまだ海{head_water}m！"
             f_hw = font_bold(27)
             tw_hw = d.textlength(hw_txt, font=f_hw)
             hx_n = clamp(bx_t - tw_hw / 2.0, gx0 + 10, gx1 - tw_hw - 10)
-            hy_n = min(ty_n - 34, max(zero_y + 30, (zero_y + by_top) / 2.0 + 4))
+            hy_n = clamp((zero_y + by_top) * 0.5 + 10.0, zero_y + 34.0, by_top - 12.0)
             if pier_box and hx_n < pier_box[2] and hx_n + tw_hw > pier_box[0] and hy_n - 28 < pier_box[3] and hy_n + 6 > pier_box[1]:
                 hx_n = clamp(pier_box[2] + 14, gx0 + 10, gx1 - tw_hw - 10)
+            if hy_n - 32.0 > zero_y + 6.0:
+                d.line((bx_t, zero_y + 4.0, bx_t, hy_n - 32.0), fill=(255, 232, 56, 235), width=3)
+            if by_top - 6.0 > hy_n + 8.0:
+                d.line((bx_t, hy_n + 8.0, bx_t, by_top - 6.0), fill=(255, 232, 56, 235), width=3)
             d.text((hx_n, hy_n),
                    hw_txt, font=f_hw, fill=(255, 235, 59, 255), anchor="ls", stroke_width=4, stroke_fill=(0, 0, 0, 240))
 

@@ -1,5 +1,5 @@
 {
-  "stage": "render",
+  "stage": "find",
   "issue": 408,
   "date": "2026-12-29",
   "title": "若い男より圧倒的に沼る…女性が本能で惹かれる「40代・50代男性の色気」TOP5",
@@ -18,9 +18,9 @@
     "ツァイガルニク効果"
   ],
   "pace": {
-    "speed": 1.15,
-    "line_pause": 0.2,
-    "scene_pause": 0.34
+    "speed": 1.18,
+    "line_pause": 0.16,
+    "scene_pause": 0.28
   },
   "voice": 2.4,
   "fx": {
@@ -48,7 +48,12 @@
     "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_14.jpg",
     "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_15.jpg",
     "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_16.jpg",
-    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_17.jpg"
+    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_17.jpg",
+    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_anchor_10.jpg",
+    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_anchor_11.jpg",
+    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_anchor_12.jpg",
+    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_anchor_13.jpg",
+    "file:stories/media/2026-12-29-kenh12-40dai-50dai-dansei-iroke-top5/shot_anchor_15.jpg"
   ],
   "music": {
     "pick": "1-1",
@@ -255,8 +260,8 @@
           "say": "しゅうでんまでねばらず、せきをたつまえにそっとかいけいをすませておきます。"
         },
         {
-          "text": "帰り際に「今日はここまで、続きはまた今度」と笑って見送るのです。",
-          "say": "かえりぎわに、「きょうはここまで、つづきはまたこんど」とわらってみおくるのです。"
+          "text": "「続きはまた今度」と笑って先に見送るのです。",
+          "say": "「つづきはまたこんど」とわらってさきにみおくるのです。"
         }
       ],
       "photo": [

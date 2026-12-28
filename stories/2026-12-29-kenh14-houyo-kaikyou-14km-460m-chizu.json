@@ -1,5 +1,5 @@
 {
-  "stage": "render",
+  "stage": "find",
   "issue": 406,
   "date": "2026-12-29",
   "title": "四国と九州はたった14キロなのに、なぜ橋も海底トンネルも1本も存在しないのか？水深460メートルの海釜と中央構造線の謎",
@@ -17,9 +17,9 @@
     "1兆5200億円"
   ],
   "pace": {
-    "speed": 1.15,
-    "line_pause": 0.2,
-    "scene_pause": 0.34
+    "speed": 1.18,
+    "line_pause": 0.17,
+    "scene_pause": 0.28
   },
   "voice": 2.4,
   "fx": {
@@ -34,7 +34,8 @@
     "wiki:佐田岬半島 => aerial view of narrow Sadamisaki Peninsula ridge between seas",
     "wiki:国道九四フェリー => Kokudo Kyushi Ferry crossing Hoyo Strait",
     "wiki:豊予海峡 => Hoyo Strait ocean current view from cape",
-    "wiki:関あじ => Seki-aji and Seki-saba horse mackerel specialty of Oita Saganoseki"
+    "wiki:関あじ => Seki-aji and Seki-saba horse mackerel specialty of Oita Saganoseki",
+    "file:stories/media/2026-12-29-kenh14-houyo-kaikyou-14km-460m-chizu/sekiaji_plate.jpg"
   ],
   "music": {
     "pick": "1-1",

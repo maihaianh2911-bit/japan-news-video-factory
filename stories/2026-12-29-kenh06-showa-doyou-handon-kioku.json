@@ -1,5 +1,5 @@
 {
-  "stage": "render",
+  "stage": "find",
   "issue": 414,
   "date": "2026-12-29",
   "title": "土曜日なのに朝から学校も会社もあった昭和の「半ドン」…4時間目のチャイムと母の焼きそば、1回20円のガチャガチャの記憶",
@@ -45,7 +45,9 @@
     "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_10.mp4",
     "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_11.mp4",
     "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_14.png",
-    "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_15.mp4"
+    "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_15.mp4",
+    "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_gekou04.mp4",
+    "file:stories/media/2026-12-29-kenh06-showa-doyou-handon-kioku/shot_gacha20.mp4"
   ],
   "music": {
     "pick": "1-1",

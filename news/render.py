@@ -565,9 +565,11 @@ def balanced(parts, fits, size):
 
 KAGAKU_ATOMIC_TOKEN_RE = re.compile(
     r"「[^」]{1,14}」|『[^』]{1,14}』|N700S|アポロ[0-9０-９]+号|第[0-9０-９一二三四五]+(?:の謎|つの謎|位)"
+    r"|はちみつ|ハチミツ|ではなく|ではない|[0-9０-９]+円玉[0-9０-９]+枚分"
     r"|(?:約|およそ|わずか|たった)?(?:数十分|[0-9０-９,]+(?:[.,][0-9０-９]+)?(?:億|万|千|百|兆)?)分の[0-9０-９]+(?:以下|以上|ほど|もの)?"
     r"|(?:マッハ|マグニチュード|マイナス|時速|秒速|直径|半径|高さ|水深)\s*[0-9０-９,]+(?:[.,][0-9０-９]+)?(?:億|万|千|百)?(?:キロメートル|キロ|km²|㎢|km/s|km|m/s|メートル|m|センチ|cm|ミリ|mm|度|℃|倍)?"
-    r"|(?:約)?[0-9０-９,]+(?:[.,][0-9０-９]+)?(?:億|万|千|百|兆)?(?:秒後|分後|時間後|日後|か月後|年後|年前|秒間|秒|分間|分|時間以上|時間|日間|日|年間|年|km²|㎢|km/s|km|キロ|m|メートル|センチ|cm|ミリ|mm|倍|度|℃|％|%|G|トン|hPa|気圧|光年|kHz|Hz|円|枚|錠|粒|割|選|つ目|つの|つ|席)"
+    r"|(?:約)?[0-9０-９,]+(?:[.,][0-9０-９]+)?(?:億|万|千|百|兆)?(?:秒後|分後|時間後|日後|か月後|年後|年前|秒間|秒|分間|分|時間以上|時間|日間|日|年間|年|か月|ヶ月|カ月|月|週間|週|歳|才|代|回|km²|㎢|km/s|km|キロ|m|メートル|センチ|cm|ミリ|mm|倍|度|℃|％|%|G|トン|t|グラム|g|kg|hPa|気圧|光年|kHz|Hz|円玉|万円|億円|兆円|円|万人|千人|人|匹|頭|羽|本|枚|個|錠|粒|割|選|つ目|つの|つ|席|番目)"
+    r"(?:前|後|先|ぶり|目|玉|分|間|半|弱|強|超|未満|以内|以上|以下|ほど|くらい|ぐらい|ごと|近く)?"
 )
 
 ADNOMINAL_TAILS = (
@@ -598,9 +600,12 @@ def _kagaku_tokens(seg: str, width: int, face) -> list[str]:
             for part in phrases(seg[pos:m.start()]):
                 raw.extend(split_wide(part, width, face))
         atom = m.group(0)
-        # Attach trailing Japanese particle/comma so particles never wrap onto the start of the next row
+        # Attach trailing Japanese particle/comma so particles never wrap onto the start of the next row,
+        # without tearing words starting with particle-lookalike kana (ではなく / ではない / はちみつ).
         end = m.end()
         while end < len(seg) and seg[end] in "のはがをにへでとやも、。！？":
+            if seg[end:].startswith(("ではなく", "ではない", "はちみつ", "ハチミツ")):
+                break
             atom += seg[end]
             end += 1
             if atom[-1] in "、。！？":
@@ -723,7 +728,7 @@ def _kagaku_v4_wrap_beat(beat_txt: str, max_px: int = 708) -> str:
                 continue
             if (l_s.endswith("年") and re.match(r"^[0-9０-９]+月", r_s)) or (l_s.endswith("月") and re.match(r"^[0-9０-９]+日", r_s)):
                 continue
-            if r_s.startswith(("いう", "けた", "めた", "ている", "ていく", "れた", "れる", "ない")):
+            if r_s.startswith(("いう", "けた", "めた", "ている", "ていく", "れた", "れる", "ない", "なく", "なかった", "ちみつ")):
                 continue
             d = abs(len(l_s) - tot)
             if l_s.endswith("の") and not l_s.endswith(("もの", "こと", "なの")):
@@ -763,7 +768,7 @@ def _kagaku_v4_split_clause(clause: str) -> list[str]:
             continue
         if (l_str.endswith("年") and re.match(r"^[0-9０-９]+月", r_str)) or (l_str.endswith("月") and re.match(r"^[0-9０-９]+日", r_str)):
             continue
-        if r_str.startswith(("いう", "けた", "めた", "ている", "ていく", "れた", "れる", "ない")):
+        if r_str.startswith(("いう", "けた", "めた", "ている", "ていく", "れた", "れる", "ない", "なく", "なかった", "ちみつ")):
             continue
         score = abs(len(l_str) - target)
         if l_str.endswith("の") and not l_str.endswith(("もの", "こと", "なの")):

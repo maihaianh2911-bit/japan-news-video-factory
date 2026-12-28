@@ -1,5 +1,5 @@
 {
-  "stage": "render",
+  "stage": "find",
   "issue": 416,
   "date": "2026-12-29",
   "title": "豆大福みたいで可愛い北海道のシマエナガ、体重8グラムの羽毛の下は親指サイズで空中体当たりまでする衝撃の裏生態",
@@ -52,7 +52,13 @@
     "video:bird nest feeding",
     "video:wiki:ハシブトガラス",
     "video:wiki:アオダイショウ",
-    "video:wiki:ジョロウグモ"
+    "video:wiki:ジョロウグモ",
+    "file:stories/media/2026-12-29-kenh04-shimaenaga-8g-minus20do-seitai/shima_v01.mp4",
+    "file:stories/media/2026-12-29-kenh04-shimaenaga-8g-minus20do-seitai/shima_v02.mp4",
+    "file:stories/media/2026-12-29-kenh04-shimaenaga-8g-minus20do-seitai/shima_dango.mp4",
+    "video:caterpillar eating leaf",
+    "video:wiki:アオガラ",
+    "video:Суоярвский"
   ],
   "music": {
     "pick": "1-1",

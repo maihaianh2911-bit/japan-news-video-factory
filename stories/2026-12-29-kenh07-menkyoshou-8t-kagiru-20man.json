@@ -1,5 +1,5 @@
 {
-  "stage": "render",
+  "stage": "find",
   "issue": 413,
   "date": "2026-12-29",
   "title": "財布の運転免許証に「中型車（8t）に限る」がある人、うっかり消すと20万円分の特権を失う理由と限定解除の罠",
@@ -44,7 +44,8 @@
     "wiki:いすゞ・エルフ => Japanese Isuzu Elf 2-ton white box truck",
     "wiki:自動車教習所 => Japanese driving school practice course",
     "wiki:冷蔵車 => Japanese refrigerated box truck with cooling unit above cab",
-    "wiki:ランドルト環 => Japanese Landolt C eye acuity chart"
+    "wiki:ランドルト環 => Japanese Landolt C eye acuity chart",
+    "file:stories/media/2026-12-29-kenh07-menkyoshou-8t-kagiru-20man/specimen_s18_koushin.png"
   ],
   "music": {
     "pick": "1-1",
@@ -286,16 +287,16 @@
           {},
           {
             "arrow": [
-              0.75,
-              0.2,
-              0.59,
-              0.27
+              0.52,
+              0.13,
+              0.41,
+              0.21
             ],
             "circle": [
-              0.5,
-              0.31,
-              0.13,
-              0.11
+              0.24,
+              0.28,
+              0.2,
+              0.13
             ]
           },
           {}
