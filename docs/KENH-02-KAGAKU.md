@@ -33,11 +33,12 @@
 3. **Leo Thang Độ Rợn (`都市伝説 × 科学`), Cấm Văn Giải Thích Cụt Hứng & Cấm Đoạn Ấm Áp Kiểu SGK**:
    - Càng về cuối càng phải tăng độ kỳ dị / sởn gai ốc (ví dụ trích nhận định chấn động của giới khoa học *「月が存在しない方が説明しやすい」* hay tranh cãi *「月空洞説」*). Tuyệt đối không chèn đạo lý sách giáo khoa ấm áp (*"nhờ vậy Trái Đất có 4 mùa hiền hòa"*) hay tờ rơi phòng chống thiên tai (`点検してください / 備えこそが / 携帯トイレ`).
 4. **Nhịp Thở Trầm Đĩnh Đạc Có "Khoảng Lặng Gây Rợn" (`間` — Chuẩn Đo Thực Tế `@holermen` `7,2` mora/giây)**:
-   - `pace`: **`{"speed": 1.11, "line_pause": 0.26, "scene_pause": 0.44}`** (`1.08–1.14x`, tuyệt đối không tua nhanh `1.25x` hay ép nghỉ `0.04s`).
-   - Tổng chữ đọc **`440 – 525` ký tự** (`550 – 655` mora thuần kana trong `"say"` = **`66 – 78 giây`**).
-   - Phụ đề gộp trọn từng vế câu **`10 – 23` chữ (`1–2` dòng cân đối, ~25–30 thẻ/bài)** giữ trên màn hình **`2,0 – 3,2 giây/thẻ`**, không băm vụn 57 mảnh nháy mỏi mắt.
-5. **Chọn Hình Đúng 100% Ý Đang Đọc — Cấm Bản Đồ/Biểu Đồ Tiếng Anh Lạc Quẻ**:
-   - Đổi cảnh mượt mỗi **`2,5 – 4,2 giây`** (`>= 16` cuts/bài): kết hợp tranh vũ trụ/thảm họa `9:16` sắc nét độ tương phản cao với `>= 2` clip `video:nasa:...` không dính chữ tiếng Anh; cấm biểu đồ nền trắng chữ nhỏ.
+   - `pace`: **`{"speed": 1.11, "line_pause": 0.26, "scene_pause": 0.44}`** (khóa `1.08–1.15x`, `line_pause: 0.18–0.38`, `scene_pause: 0.32–0.56` từ `date >= 2026-12-30`; tuyệt đối không tua nhanh `1.25x` hay ép nghỉ `0.04s`).
+   - Vùng chữ ngọt **`450 – 485` ký tự / `555 – 595` mora** (`65 – 74 giây`); biên cứng **`430 – 520` ký tự / `540 – 640` mora** để không đội thời lượng vượt `80s`.
+   - Phụ đề gộp trọn từng vế câu **`10 – 23` chữ (`1–2` dòng cân đối, ~25–30 thẻ/bài)** giữ trên màn hình **`2,0 – 3,2 giây/thẻ`**, tự bỏ dấu `。、` thừa cuối thẻ khi vẽ và không cắt rời trợ từ định ngữ `の` ở cuối thẻ.
+5. **Chọn Hình Đúng 100% Ý Đang Đọc & Đặt Chủ Thể Sáng Ở Sân Khấu Nửa Trên (`y = 260..820`)**:
+   - Đổi cảnh mượt mỗi **`2,5 – 4,0 giây`** (`>= 16` cuts/bài): kết hợp `>= 55%` tranh/clip vũ trụ `9:16` nền tối `#03060e` với `>= 2` clip `video:` khoa học thật (tổng `>= 3` tư liệu NASA/đài thiên văn thật); cấm biểu đồ nền trắng. Đặt hành tinh/vật chứng sáng ở **`y = 260..820` (`focus: [0.50, 0.30..0.38]`)** để dải `y = 850..1350` là nền tối sâu đỡ cụm chữ Punch tại `cy = 1020`.
+   - Bắt buộc khai báo `"masthead"` (`2–3` dòng, mỗi dòng **`<= 8–9` chữ**) để `draw_kagaku_v4_cover` xuất `cover.jpg` gọn trong `x = 172..908 < 920`.
 
 ---
 

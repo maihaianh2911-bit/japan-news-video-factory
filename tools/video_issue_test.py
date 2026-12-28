@@ -2479,6 +2479,90 @@ def main():
         "Channel 1 v4.1 (date >= 2026-12-30) locks NHK month/Imperial readings, anti-headline dialogue spoilers, 0.0s context anchor & narrator 文体統一 without touching <= 2026-12-29 stories",
     ))
 
+    # 28/12/2026 Channel 2 ("kagaku" v4.1, date >= 2026-12-30 + render.py punch/cover refinements):
+    # - _kagaku_v4_split_clause never strands adnominal 「の」 (e.g. 「7人の」 | 「前で...」 -> 「スローティンは」 | 「7人の前で...」).
+    # - _kagaku_v4_punch_layer strips trailing 「。、，」 at draw time while keeping caption_chunks() intact for voice.py.
+    # - draw_kagaku_v4_cover fits rows inside <= 736px (x = 172..908 < 920 Safe-Zone).
+    # - kagaku_problems (>= 2026-12-30) locks @holermen 1.08-1.15x pace + pauses, 100% 常体 narrator, 1-line Scene 1 hook,
+    #   explicit 2-3 row <=9-char masthead, and <=520-char / <=640-mora 1.11x retention ceiling.
+    render_mod.use_style("kagaku")
+    k02_split_demo = render_mod.caption_chunks("1946年、物理学者スローティンは7人の前で金属の半球を被せていた。")
+    k02_no_stranded_no = not any(c.replace("\n", "").strip().endswith("7人の") for c in k02_split_demo)
+    k02_v41_base = {
+        "stage": "script",
+        "date": "2026-12-30",
+        "title": "深宇宙から72秒間だけ届き二度と繰り返されない怪電波…天文学者が赤ペンで囲んだ「Wow! シグナル」の謎",
+        "masthead": "深宇宙から届いた\n72秒の怪電波\n「Wow!」の謎",
+        "source": "オハイオ州立大学ビッグイヤー電波望遠鏡観測記録",
+        "style": "kagaku",
+        "kicker": "宇宙の未解明ミステリー",
+        "keywords": ["72秒", "30倍", "6EQUJ5", "1420メガヘルツ"],
+        "pace": {"speed": 1.11, "line_pause": 0.26, "scene_pause": 0.44},
+        "voice": 2.4,
+        "fx": {"motion": True, "depth": True, "text": True, "face": True, "enhance": True},
+        "searches": [
+            "music:file:stories/media/music/kagaku-scifi-tension.mp3",
+            "wiki:File:Wow signal.jpg",
+            "video:nasa:Milky Way Sagittarius starfield",
+            "video:nasa:Deep Space Network radio antenna",
+        ],
+        "music": {"pick": "1-1", "volume": 0.36},
+        "scenes": [
+            {"label": "導入", "lines": [{"text": "深宇宙から72秒だけ届き、二度と鳴らない謎の電波。", "say": "しんうちゅうからななじゅうにびょうだけとどき、にどとならないなぞのでんぱ。", "quote": True}]},
+            {"label": "6EQUJ5", "lines": [
+                {"text": "1977年8月、米国の電波望遠鏡が異常な信号を捉えた。", "say": "せんきゅうひゃくななじゅうななねんはちがつ、べいこくのでんぱぼうえんきょうがいじょうなしんごうをとらえた。"},
+                {"text": "宇宙の雑音の30倍という強度が、72秒間だけ続いたのである。", "say": "うちゅうのざつおんのさんじゅうばいというきょうどが、ななじゅうにびょうかんだけつづいたのである。"},
+                {"text": "記録紙の「6EQUJ5」を赤ペンで囲み、学者は「ワオ！」と書き残した。", "say": "きろくしのシックスイーキュージェイファイブをあかペンでかこみ、がくしゃはワオとかきのこした。"},
+            ]},
+            {"label": "1420MHz", "lines": [
+                {"text": "背筋が凍るのは、その電波が選んだ「1420メガヘルツ」という周波数だ。", "say": "せすじがこおるのは、そのでんぱがえらんだせんよんひゃくにじゅうメガヘルツというしゅうはすうだ。"},
+                {"text": "宇宙に最も多い水素の周波数で、地球上の通信では使用が禁じられている。", "say": "うちゅうにもっともおおいすいそのしゅうはすうで、ちきゅうじょうのつうしんではしようがきんじられている。"},
+                {"text": "地球の混線ではありえない、知的生命体が選ぶ合図そのものだった。", "say": "ちきゅうのこんせんではありえない、ちてきせいめいたいがえらぶあいずそのものだった。"},
+            ]},
+            {"label": "72秒の一致", "lines": [
+                {"text": "さらに不気味なのが、信号が途切れるまでの「72秒」という時間である。", "say": "さらにぶきみなのが、しんごうがとぎれるまでのななじゅうにびょうというじかんである。"},
+                {"text": "固定望遠鏡が自転で空の1点を追える限界が、ぴったり72秒だった。", "say": "こていぼうえんきょうがじてんでそらのいってんをおえるげんかいが、ぴったりななじゅうにびょうだった。"},
+                {"text": "発信源は人工衛星ではなく、遥か彼方の「いて座」の暗闇で静止していた。", "say": "はっしんげんはじんこうえいせいではなく、はるかかなたのいてざのくらやみでせいししていた。"},
+            ]},
+            {"label": "沈黙", "lines": [
+                {"text": "世界中の学者が同じ座標へ100回以上も望遠鏡を向け、捜索を続けた。", "say": "せかいじゅうのがくしゃがおなじざひょうへひゃっかいいじょうもぼうえんきょうをむけ、そうさくをつづけた。"},
+                {"text": "そこには惑星も恒星もない、何もない虚空が広がっているだけ。", "say": "そこにはわくせいもこうせいもない、なにもないこくうがひろがっているだけ。"},
+                {"text": "自然現象なら必ず繰り返すはずの電波は、二度と観測されなかった。", "say": "しぜんげんしょうならかならずくりかえすはずのでんぱは、にどとかんそくされなかった。"},
+            ]},
+            {"label": "50年の謎", "lines": [
+                {"text": "あれから約50年、NASAの最新観測でも正体は謎のままだ。", "say": "あれからやくごじゅうねん、ナサのさいしんかんそくでもしょうたいはなぞのままだ。"},
+                {"text": "暗闇の向こうから、誰かが一度だけこちらを照らしたのだろうか？", "say": "くらやみのむこうから、だれかがいちどだけこちらをてらしたのだろうか？"},
+            ]},
+        ],
+    }
+    render_mod.use_style("news")
+    checks.append((
+        k02_no_stranded_no
+        and not custom.kagaku_problems(dict(k02_v41_base))
+        and not custom.script_craft_problems(dict(k02_v41_base), name="2026-12-30-kenh02-wow-signal")
+        and any("1.08–1.15" in p for p in custom.kagaku_problems({**k02_v41_base, "pace": {"speed": 1.25, "line_pause": 0.04, "scene_pause": 0.10}}))
+        and any("masthead" in p for p in custom.kagaku_problems({**k02_v41_base, "masthead": ""}))
+        and any("<= 9 chars/row" in p for p in custom.kagaku_problems({**k02_v41_base, "masthead": "偶然で片付けるにはあまりに\n謎すぎる天体"}))
+        and any("single crisp 0.0s hook line" in p for p in custom.kagaku_problems({
+            **k02_v41_base,
+            "scenes": [{
+                **k02_v41_base["scenes"][0],
+                "lines": [*k02_v41_base["scenes"][0]["lines"], {"text": "余計な前置きである。", "say": "よけいなまえおきである。"}],
+            }, *k02_v41_base["scenes"][1:]],
+        }))
+        and any("100% 常体 narrator" in p for p in custom.kagaku_problems({
+            **k02_v41_base,
+            "scenes": [*k02_v41_base["scenes"][:5], {
+                **k02_v41_base["scenes"][5],
+                "lines": [
+                    {"text": "あれから約50年、正体は謎のままです。", "say": "あれからやくごじゅうねん、しょうたいはなぞのままです。"},
+                    k02_v41_base["scenes"][5]["lines"][1],
+                ],
+            }],
+        })),
+        "Channel 2 v4.1 (date >= 2026-12-30) locks @holermen 1.11x pace, 100% 常体 narrator, <=9-char masthead, 1-line hook & no-stranded-の chunking",
+    ))
+
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")

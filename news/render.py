@@ -696,7 +696,7 @@ _KAGAKU_CLAUSE_SPLIT_RE = re.compile(r"(?<=[、，…])")
 _KAGAKU_BUNSETSU_ENDINGS = (
     "に対して", "と比べても", "では説明が", "からは", "には", "では", "とは", "ても",
     "ですが", "なのに", "けれど", "ため", "から", "ので", "瞬間", "すると",
-    "は", "が", "を", "に", "で", "も", "と", "の",
+    "は", "が", "を", "に", "で", "も", "と",
 )
 
 
@@ -724,6 +724,8 @@ def _kagaku_v4_wrap_beat(beat_txt: str, max_px: int = 708) -> str:
             if r_s.startswith(("いう", "けた", "めた", "ている", "ていく", "れた", "れる", "ない")):
                 continue
             d = abs(len(l_s) - tot)
+            if l_s.endswith("の") and not l_s.endswith(("もの", "こと", "なの")):
+                d += 5.5
             if d < best_d:
                 best_d, best_i = d, i
         if best_i is not None:
@@ -760,6 +762,8 @@ def _kagaku_v4_split_clause(clause: str) -> list[str]:
         if r_str.startswith(("いう", "けた", "めた", "ている", "ていく", "れた", "れる", "ない")):
             continue
         score = abs(len(l_str) - target)
+        if l_str.endswith("の") and not l_str.endswith(("もの", "こと", "なの")):
+            score += 6.5
         if any(l_str.endswith(suf) for suf in _KAGAKU_BUNSETSU_ENDINGS):
             score -= 2.6
         if score < best_score:
@@ -5744,10 +5748,10 @@ def _kagaku_v4_punch_layer(caption: str, keywords_key: tuple, force_eerie: bool 
     - No glass box, dead-centered `cx = 540` with `max_row_w <= 696` (`x = 192..888 < 920` TikTok Safe-Zone).
     - Eerie/Mystery beats: solid pitch-black core glyphs surrounded by an intense crimson-red neon outer glow.
     - Factual/Number beats: crisp pure white MPLUS1p-Black with heavy black stroke & cyber-gold `#ffe14d` numbers."""
-    rows = [r.strip() for r in caption.splitlines() if r.strip()] or [""]
+    rows = [r.strip().rstrip("。、，") or r.strip() for r in caption.splitlines() if r.strip()] or [""]
     longest = max((len(r) for r in rows), default=1)
     size = 78 if longest <= 8 else (74 if longest <= 10 else 68)
-    max_row_w = 696
+    max_row_w = 668
     face = tabi_font(size)
     while size > 48 and any(face.getlength(r) > max_row_w for r in rows):
         size -= 2
@@ -5843,9 +5847,9 @@ def draw_kagaku_v4_cover(base_frame: Image.Image, release, beats) -> Image.Image
         words, _ = fit(t_src, 840, 96, 3, smallest=62)
         raw_title = words
     rows = [r.strip() for r in raw_title.splitlines() if r.strip()][:3]
-    size = 104 if max((len(r) for r in rows), default=1) <= 8 else 92
+    size = 104 if max((len(r) for r in rows), default=1) <= 7 else 92
     face = tabi_font(size)
-    while size > 58 and any(face.getlength(r) > 880 for r in rows):
+    while size > 56 and any(face.getlength(r) > 736 for r in rows):
         size -= 2
         face = tabi_font(size)
     step = size + 26

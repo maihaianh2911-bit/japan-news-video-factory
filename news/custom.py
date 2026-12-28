@@ -591,6 +591,7 @@ KAGAKU_FILLER_HOOKS = ("ご存じでしょうか", "ご存知でしょうか", "
 KAGAKU_V2_FROM = "2026-12-22"
 KAGAKU_V3_FROM = "2026-12-28"
 KAGAKU_V4_JOTAI_FROM = "2026-12-29"
+KAGAKU_V4_1_FROM = "2026-12-30"   # Post-batch v4.1 strict @holermen cadence, masthead & anti-bloat gates
 KAGAKU_POLITE_END_RE = re.compile(r"(?:です|ます|ました|でした|ません|でしょうか)[。！？!?」』）)\s]*$")
 KAGAKU_SEALS = {"宇宙と地球の科学", "もしもの科学検証", "宇宙の未解明ミステリー", "NASA観測ファイル", "禁断の科学実験"}
 KAGAKU_BANNED_CLICHES = ("本当の悪夢はここから", "いかがでしたか", "いかがでしょうか")
@@ -899,6 +900,7 @@ def kagaku_problems(data):
         return problems
     v2 = isinstance(data.get("date"), str) and data["date"] >= KAGAKU_V2_FROM and not data.get("trial")
     v3 = isinstance(data.get("date"), str) and data["date"] >= KAGAKU_V3_FROM and not data.get("trial")
+    v4_1 = isinstance(data.get("date"), str) and data["date"] >= KAGAKU_V4_1_FROM and not data.get("trial")
     searches = data.get("searches") or []
 
     first_lines = scenes[0].get("lines") or []
@@ -911,9 +913,23 @@ def kagaku_problems(data):
         for filler in KAGAKU_FILLER_HOOKS:
             if filler in l0_text:
                 problems.append(f'scene 1, line 1: "kagaku" bans textbook museum hook phrasing {filler!r} (open directly with the shock/twist)')
-        hook_cap = 44 if v3 else 46
+        hook_cap = 42 if v4_1 else (44 if v3 else 46)
         if v2 and len(l0_text) > hook_cap:
             problems.append(f'scene 1, line 1: "kagaku" hook must be <= {hook_cap} chars for 1-breath 0.0s impact (got {len(l0_text)})')
+        if v4_1 and len(first_lines) > 1:
+            problems.append(
+                f'scene 1: "kagaku" v4.1 requires a single crisp 0.0s hook line in scene 1 (got {len(first_lines)} lines); '
+                'jump straight into item 1 / the first anomaly in scene 2'
+            )
+
+    if v4_1:
+        mh_raw = str(data.get("masthead") or "").strip()
+        mh_rows = [r.strip() for r in mh_raw.splitlines() if r.strip()]
+        if not (2 <= len(mh_rows) <= 3):
+            problems.append('"kagaku" v4.1 requires an explicit 2–3 line "masthead" (<= 9 chars/row) for centered cover.jpg Safe-Zone framing')
+        elif any(len(r) > 9 for r in mh_rows):
+            bad_r = next(r for r in mh_rows if len(r) > 9)
+            problems.append(f'"kagaku" v4.1 "masthead" row {bad_r!r} is {len(bad_r)} chars (keep <= 9 chars/row so cover.jpg stays inside x < 920)')
 
     fx = data.get("fx")
     if isinstance(fx, dict) and fx.get("enhance") is False:
@@ -927,10 +943,22 @@ def kagaku_problems(data):
         spd = float(pace_cfg.get("speed", 1.11))
         lp = float(pace_cfg.get("line_pause", 0.26))
         sp = float(pace_cfg.get("scene_pause", 0.44))
-        if not (1.05 <= spd <= 1.28):
-            problems.append(f'"kagaku" requires VOICEVOX pace.speed in 1.05..1.28 (recommended 1.10-1.14 @holermen cadence; got {spd})')
-        if lp > 0.55 or sp > 0.85:
-            problems.append(f'"kagaku" requires controlled pauses (line_pause <= 0.55, scene_pause <= 0.85; got {lp}, {sp})')
+        if v4_1:
+            if not (1.08 <= spd <= 1.15):
+                problems.append(
+                    f'"kagaku" v4.1 (@holermen eerie cadence) requires "pace.speed" in 1.08–1.15 '
+                    f'(recommended 1.11, got {spd:g})'
+                )
+            if not (0.18 <= lp <= 0.38) or not (0.32 <= sp <= 0.56):
+                problems.append(
+                    f'"kagaku" v4.1 (@holermen eerie pauses) requires "line_pause" in 0.18–0.38 and "scene_pause" in 0.32–0.56 '
+                    f'(recommended 0.26 / 0.44, got {lp:g} / {sp:g})'
+                )
+        else:
+            if not (1.05 <= spd <= 1.28):
+                problems.append(f'"kagaku" requires VOICEVOX pace.speed in 1.05..1.28 (recommended 1.10-1.14 @holermen cadence; got {spd})')
+            if lp > 0.55 or sp > 0.85:
+                problems.append(f'"kagaku" requires controlled pauses (line_pause <= 0.55, scene_pause <= 0.85; got {lp}, {sp})')
 
     if v2:
         title_txt = str(data.get("title") or "")
@@ -978,14 +1006,27 @@ def kagaku_problems(data):
                     f'"kagaku" v3.0 1-minute monetization lock requires >= 490 spoken chars and >= 620 moras at fast speed '
                     f'(or >= 430 chars / >= 540 moras at 1.08-1.15x @holermen tempo; got {tot_chars} chars, {tot_moras} moras)'
                 )
+            if v4_1 and spd_c <= 1.15 and not data.get("max_seconds") and (tot_chars > 520 or tot_moras > 640):
+                problems.append(
+                    f'"kagaku" v4.1 (1.11x retention ceiling) requires <= 520 spoken chars and <= 640 moras '
+                    f'(sweet spot 450–485 chars / 555–595 moras for 65–74s; got {tot_chars} chars, {tot_moras} moras)'
+                )
             v4_jotai = isinstance(data.get("date"), str) and data["date"] >= KAGAKU_V4_JOTAI_FROM and not data.get("trial")
             if v4_jotai and spoken_texts:
-                polite_cnt = sum(1 for t in spoken_texts if KAGAKU_POLITE_END_RE.search(t))
-                if polite_cnt / len(spoken_texts) > 0.25:
-                    problems.append(
-                        f'"kagaku" v4.0 dark cosmic mystery requires 常体 (だ・である・体言止め・〜だろうか) storytelling '
-                        f'like @holermen/@toshi_dense2 — ban polite classroom 〜です/〜ます narration ({polite_cnt}/{len(spoken_texts)} lines polite)'
-                    )
+                if v4_1:
+                    narr_polite = [t for t in spoken_texts if "「" not in t and "『" not in t and KAGAKU_POLITE_END_RE.search(t)]
+                    if narr_polite:
+                        problems.append(
+                            f'"kagaku" v4.1 dark cosmic mystery requires 100% 常体 narrator lines (だ・である・体言止め・〜だろうか) — '
+                            f'ban polite classroom 〜です/〜ます narrator line {narr_polite[0]!r}'
+                        )
+                else:
+                    polite_cnt = sum(1 for t in spoken_texts if KAGAKU_POLITE_END_RE.search(t))
+                    if polite_cnt / len(spoken_texts) > 0.25:
+                        problems.append(
+                            f'"kagaku" v4.0 dark cosmic mystery requires 常体 (だ・である・体言止め・〜だろうか) storytelling '
+                            f'like @holermen/@toshi_dense2 — ban polite classroom 〜です/〜ます narration ({polite_cnt}/{len(spoken_texts)} lines polite)'
+                        )
             if spoken_texts and not (NATURAL_VIRAL_HOOK_RE.search(l0_text) or any(ht in l0_text for ht in KAGAKU_HOOK_TRIGGERS)):
                 problems.append('scene 1, line 1: "kagaku" v3.0 hook must open directly with a concrete number, anomaly, contrast, quote, or What-If (no bland textbook preamble)')
             if len(KAGAKU_METRIC_RE.findall(joined_spoken)) < 3:
