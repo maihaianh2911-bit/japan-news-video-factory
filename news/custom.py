@@ -833,12 +833,21 @@ SHOKU_METRIC_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:g|グラム|mg|ミリグラ�
 SHOKU_LABEL_MARKERS = (
     "原材料", "裏面", "表示", "添加物", "成分", "植物油", "果糖", "砂糖", "塩分", "無塩せき",
     "肝臓", "血糖値", "腸", "菌", "吸収", "スラッシュ", "見分ける", "選ぶ",
+    "芽胞", "ウェルシュ菌", "食中毒", "毒素", "ソラニン", "ヒスタミン", "発酵", "死亡リスク", "血管",
 )
 SHOKU_CTA_MARKERS = ("冷蔵庫", "スーパー", "裏面", "選ぶ", "選んで", "保存", "チェック", "確認", "教えて", "あなた", "？", "?")
 SHOKU_HOOK_SHOCK_MARKERS = (
     "実は", "ではなく", "本物", "偽物", "裏面", "原材料", "絶対", "危険", "損",
-    "ワースト", "NG", "共通点", "意外", "勘違い", "知らない", "スラッシュ",
+    "ワースト", "NG", "共通点", "意外", "勘違い", "知らない", "スラッシュ", "食中毒", "沸騰", "死なない",
 )
+SHOKU_V4_1_FROM = "2026-12-30"
+SHOKU_HIDDEN_KITCHEN_BRANDS = (
+    "タッパー", "ジップロック", "サランラップ", "クレラップ",
+    "バーモントカレー", "ジャワカレー", "ゴールデンカレー", "ほんだし", "キッチンハイター",
+)
+SHOKU_TEACHER_IMPERATIVES = ("選びましょう", "心がけましょう", "気をつけましょう", "意識しましょう", "見直しましょう")
+SHOKU_JINTAI_OVERLAP = ("スマホ首", "寝相", "HLA遺伝子", "耳鳴りのツボ")
+SHOKU_KITCHEN_CHECK_MARKERS = ("冷蔵庫", "キッチン", "台所", "裏面", "鍋", "保存容器", "確かめ", "チェック", "確認")
 JINJA_SEALS = {"神社の作法", "日本の禁忌", "神社の裏知識", "冠婚葬祭の作法", "聖域と禁足地"}
 JINJA_SLOW_PREAMBLES = ("初詣やお参りで良かれと思って", "年末年始や初詣の前にぜひ", "お参りに行くときに知っておきたい")
 JINJA_SEASONAL_NEWYEAR_BANNED = ("お年玉", "ポチ袋", "鏡餅", "除夜の鐘", "温かいお正月をお迎え", "良いお年をお迎え")
@@ -2213,11 +2222,20 @@ def shoku_problems(data, extra_caption=""):
         for ln_i, ln in enumerate(sc.get("lines") or [], 1):
             t = ln if isinstance(ln, str) else (ln.get("text") or "")
             text_chunks.append((f"scene {sc_i}, line {ln_i}", t))
+    v4_1_shoku = isinstance(data.get("date"), str) and data["date"] >= SHOKU_V4_1_FROM and not data.get("trial")
     for where, txt in text_chunks:
         for brand in SHOKU_BRAND_TABOO:
             if brand in txt:
                 prefix = "caption: " if where == "caption" else f"{where}: "
                 problems.append(f'{prefix}"shoku" bans specific trademark/brand name {brand!r} (use generic food categories only, e.g. コーヒーフレッシュ / フルーツグラノーラ / 飲むヨーグルト)')
+        if v4_1_shoku:
+            for h_brand in SHOKU_HIDDEN_KITCHEN_BRANDS:
+                if h_brand in txt:
+                    prefix = "caption: " if where == "caption" else f"{where}: "
+                    problems.append(
+                        f'{prefix}"shoku" v4.1 bans hidden kitchen trademark {h_brand!r} '
+                        f'(use NHK generic terms: 保存容器 / 保存袋 / 食品用ラップ / カレールウ)'
+                    )
 
     # 2. Scene 1 (0.0s): "quote": true, <= 46 chars, direct shock ingredient (ban 3s slow preamble)
     first_lines = scenes[0].get("lines") or []
@@ -2320,6 +2338,38 @@ def shoku_problems(data, extra_caption=""):
             problems.append('"shoku" v3.0 requires concrete back-label / physiological mechanism anchors (原材料 / 裏面 / 添加物 / スラッシュ / 血糖値 / 肝臓)')
         if sum(1 for t in sh_spoken if "てください" in t or "ましょう" in t) >= 3:
             problems.append('"shoku" v3.0 bans Home-Ec cooking-class lecture tone (>= 3 〜てください / 〜ましょう imperatives; expose mechanisms & back-label facts instead)')
+        if v4_1_shoku:
+            mh_sh = (data.get("masthead") or "").strip()
+            mh_rows_sh = [r.strip() for r in mh_sh.splitlines() if r.strip()]
+            if len(mh_rows_sh) != 2 or len(mh_rows_sh[0]) > 16 or len(mh_rows_sh[1]) > 16:
+                problems.append(
+                    f'"shoku" v4.1 requires explicit 2-row "masthead" (each row <= 16 chars) so 0.0s banner stays inside x < 892 (got {mh_sh!r})'
+                )
+            if tot_shc > 555 or tot_shm > 685:
+                problems.append(
+                    f'"shoku" v4.1 tight 40-75+ retention ceiling allows <= 555 chars and <= 685 moras at 1.15x (got {tot_shc} chars, {tot_shm} moras)'
+                )
+            short_brakes = sum(1 for t in sh_spoken if len(t) <= 25)
+            if short_brakes < 3:
+                problems.append(
+                    f'"shoku" v4.1 rhythm lock requires >= 3 short <=25-char brake/体言止め lines to break monotonous narration (got {short_brakes})'
+                )
+            for s_idx, t_line in enumerate(sh_spoken, 1):
+                for t_imp in SHOKU_TEACHER_IMPERATIVES:
+                    if t_imp in t_line:
+                        problems.append(
+                            f'line {s_idx}: "shoku" v4.1 bans preachy Home-Ec teacher imperative {t_imp!r} (pull viewer to check their own fridge/kitchen tonight instead)'
+                        )
+            full_sh_scope = (data.get("title") or "") + " " + sh_blob
+            for jt_ov in SHOKU_JINTAI_OVERLAP:
+                if jt_ov in full_sh_scope:
+                    problems.append(f'"shoku" v4.1 bans non-food anatomy topic {jt_ov!r} (belongs to Channel 3 "jintai")')
+            tail_sh = " ".join(sh_spoken[-2:])
+            if not any(km in tail_sh for km in SHOKU_KITCHEN_CHECK_MARKERS):
+                problems.append(
+                    '"shoku" v4.1 must close in the final 2 lines with a concrete tonight kitchen/fridge/back-label check '
+                    '(冷蔵庫 / キッチン / 台所 / 裏面 / 鍋 / 保存容器 / 確かめ / チェック)'
+                )
 
     # 5. Render-stage 0.0s moving food B-roll + >=15 cuts + >=45% moving video share
     if data.get("stage") == "render":

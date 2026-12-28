@@ -2623,23 +2623,22 @@ def jinja_shade():
 
 @lru_cache(maxsize=1)
 def shoku_shade():
-    """"shoku" v4.0: clean warm dark-espresso vignette keeping central Japanese food & ingredient labels bright and appetizing."""
+    """"shoku" v4.1: smooth warm dark-espresso vignette (zero banding at y=1460..1520) keeping food & JAS labels vivid."""
     col = Image.new("L", (1, H), 0)
     px = col.load()
     for y in range(H):
         a = 0.0
         if y < 235:
             t = 1.0 - y / 235.0
-            a = 56.0 * (t * t)
-        elif 1120 <= y <= 1460:
-            mid_d = abs(y - 1315.0) / 180.0
-            if mid_d < 1.0:
-                s = 1.0 - mid_d
-                a = 94.0 * (s * s * (3.0 - 2.0 * s))
-        elif y > 1520:
-            t = min(1.0, (y - 1520) / 390.0)
-            a = 102.0 * (t * t)
-        px[0, y] = min(118, round(a))
+            a = 58.0 * (t * t)
+        elif y >= 1110:
+            if y <= 1360:
+                u = (y - 1110.0) / 250.0
+                a = 102.0 * (u * u * (3.0 - 2.0 * u))
+            else:
+                u = min(1.0, (y - 1360.0) / 560.0)
+                a = 102.0 + 26.0 * (u * u)
+        px[0, y] = min(130, round(a))
     shade = Image.new("RGBA", (W, H), (14, 9, 6, 255))
     shade.putalpha(col.resize((W, H), Image.Resampling.BILINEAR))
     return shade
@@ -6232,12 +6231,14 @@ def draw_edo_v4_cover(base_frame: Image.Image, release, beats) -> Image.Image:
 
 
 _SHOKU_DANGER_RE = re.compile(
-    r"偽物|フェイク|添加物|危険|要注意|NG|ワースト|発色剤|亜硝酸|果糖ぶどう糖液糖|ショートニング|マーガリン|リン酸塩|食中毒|毒素|ソラニン|ヒスタミン"
+    r"偽物|フェイク|添加物|危険|要注意|NG|ワースト|発色剤|亜硝酸|果糖ぶどう糖液糖|ショートニング|マーガリン|リン酸塩"
+    r"|食中毒|毒素|ソラニン|ヒスタミン|ウェルシュ菌|芽胞|ボツリヌス|カンピロバクター|サルモネラ|アニサキス"
+    r"|常温放置|一晩放置|植物油脂|水あめ|着色料|保存料|甘味料"
 )
 
 
 def draw_shoku_v4_hook_banner(frame: Image.Image, release, beat=None, y_top: int = 198, alpha: float = 1.0) -> Image.Image:
-    """Centered (cx=540, x < 914) 2-Tier Food & Label Check Opening Banner shown ONLY on cover.jpg & Scene 1 (0..~4s)."""
+    """Centered (cx=540, x < 892) 2-Tier Food & Label Check Opening Banner shown ONLY on cover.jpg & Scene 1 (0..~4s)."""
     if alpha <= 0.01:
         return frame
     mh = (getattr(release, "masthead", "") or "").strip()
@@ -6256,19 +6257,20 @@ def draw_shoku_v4_hook_banner(frame: Image.Image, release, beat=None, y_top: int
 
     sz1 = 40
     f1 = shoku_font(sz1)
-    while sz1 > 28 and f1.getlength(row1) > 650:
+    while sz1 > 28 and f1.getlength(row1) > 624:
         sz1 -= 2
         f1 = shoku_font(sz1)
     w1 = round(f1.getlength(row1)) + 48
     h1 = sz1 + 22
     x1_0 = cx - w1 // 2
     draw.rounded_rectangle((x1_0, y_top, x1_0 + w1, y_top + h1), radius=10, fill=(214, 34, 34, 248))
-    draw.text((cx, y_top + h1 // 2), row1, font=f1, fill="#ffffff", anchor="mm", stroke_width=2, stroke_fill="#520808")
+    draw.text((cx, y_top + h1 // 2 + 2), row1, font=f1, fill=(72, 6, 6, 185), anchor="mm")
+    draw.text((cx, y_top + h1 // 2), row1, font=f1, fill="#ffffff", anchor="mm")
 
     if row2:
         sz2 = 58
         f2 = shoku_font(sz2)
-        while sz2 > 36 and f2.getlength(row2) > 696:
+        while sz2 > 36 and f2.getlength(row2) > 654:
             sz2 -= 2
             f2 = shoku_font(sz2)
         w2 = round(f2.getlength(row2)) + 46
@@ -6302,7 +6304,10 @@ def _shoku_v4_sub_layer(caption: str, keywords_key: tuple) -> tuple[Image.Image,
     cx = W / 2.0
 
     auto_nums = tuple(m.group(0) for r in rows for m in KAGAKU_AUTO_NUM_RE.finditer(r))
-    label_hits = tuple(m.group(0) for r in rows for m in re.finditer(r"スラッシュ|／|[1-5１-５]つ目|第[1-5１-５一二三]位|裏面|無塩せき|純粋", r))
+    label_hits = tuple(
+        m.group(0) for r in rows
+        for m in re.finditer(r"スラッシュ|／|[1-5１-５]つ目|第[1-5１-５一二三]位|裏面|無塩せき|純粋|名称|種類別|原材料名|保存容器|小分け|急冷|保冷剤|一汁三菜", r)
+    )
     danger_hits = tuple(m.group(0) for r in rows for m in _SHOKU_DANGER_RE.finditer(r))
     merged_kw = tuple(sorted({*keywords_key, *auto_nums, *label_hits, *danger_hits}, key=len, reverse=True))
 

@@ -3114,6 +3114,66 @@ def main():
         "Channel 8 v4.1 (date >= 2026-12-30) locks 100% 常体 narration, 1文≒25円 conversion check, pre-1868 firewall & non-question flute closer",
     ))
 
+    k09_v41_base = {
+        "stage": "script",
+        "issue": 1009,
+        "date": "2026-12-30",
+        "title": "グツグツ沸騰させたのに食中毒！？「2日目のカレー」に潜む100℃でも死なないウェルシュ菌の罠",
+        "masthead": "冬の作り置き要注意チェック\n100℃で死なないカレーの菌",
+        "source": "厚生労働省 ウェルシュ菌食中毒予防指針・東京都保健医療局 食品衛生データ",
+        "style": "shoku",
+        "kicker": "食と健康の裏知識",
+        "keywords": ["ウェルシュ菌", "芽胞", "100℃", "45℃", "10分に1回", "保存容器"],
+        "pace": {"speed": 1.15, "line_pause": 0.22, "scene_pause": 0.36},
+        "voice": 2.4,
+        "fx": {"motion": True, "depth": True, "text": True, "enhance": True},
+        "searches": [
+            "music:file:stories/media/music/bach-prelude-c-warm.mp3",
+            "wiki:カレーライス => Japanese home-cooked curry simmering in plain pot, unbranded",
+        ],
+        "music": {"pick": "1-1", "volume": 0.26},
+        "scenes": [
+            {"label": "沸騰の過信", "lines": [{"text": "「しっかり沸騰させたから安心」が大間違いな、一晩置いたカレーの食中毒リスク。", "say": "しっかりふっとうさせたからあんしんがおおまちがいな、ひとばんおいたカレーのしょくちゅうどくリスク。", "quote": True}]},
+            {"label": "ウェルシュ菌と芽胞", "lines": [
+                {"text": "原因は、肉や土の野菜に潜む「ウェルシュ菌」。", "say": "げんいんは、にくやつちのやさいにひそむウェルシュきん。"},
+                {"text": "この菌は熱を感じると「芽胞」という硬い殻を作り、100℃で1時間煮ても死にません。", "say": "このきんはねつをかんじるとがほうというかたいからをつくり、ひゃくどでいちじかんにてもしにません。"},
+                {"text": "他の菌が熱で全滅するため、鍋の中はこの菌だけの独占状態になります。", "say": "ほかのきんがねつでぜんめつするため、なべのなかはこのきんだけのどくせんじょうたいになります。"},
+            ]},
+            {"label": "無酸素と45℃の罠", "lines": [
+                {"text": "しかも皮肉なことに、最初の沸騰が増殖のスイッチになるのです。", "say": "しかもひにくなことに、さいしょのふっとうがぞうしょくのスイッチになるのです。"},
+                {"text": "グツグツ煮込むことでカレーの中の酸素が追い出され、鍋の底が無酸素に変わります。", "say": "グツグツにこむことでカレーのなかのさんそがおいだされ、なべのそこがむさんそにかわります。"},
+                {"text": "一番危険な温度帯は、冷めかけの「45℃前後」。", "say": "いちばんきけんなおんどたいは、さめかけのよんじゅうごどぜんご。"},
+            ]},
+            {"label": "10分分裂と無臭の恐怖", "lines": [
+                {"text": "深い鍋のままコンロに置くと、このぬるい温度が何時間も続いてしまいます。", "say": "ふかいなべのままコンロにおくと、このぬるいおんどがなんじかんもつづいてしまいます。"},
+                {"text": "殻を破った菌はわずか10分に1回の猛スピードで分裂し、一晩で数百万個に激増します。", "say": "からをやぶったきんはわずかじゅっぷんにいっかいのもうスピードでぶんれつし、ひとばんですうひゃくまんこにげきぞうします。"},
+                {"text": "恐ろしいのは、腐敗臭も酸味も一切出ないこと。", "say": "おそろしいのは、ふはいしゅうもさんみもいっさいでないこと。"},
+            ]},
+            {"label": "1時間以内の小分け急冷", "lines": [
+                {"text": "翌日に温め直しても、再び殻にこもるだけで生き残り、腸の中で毒素を出します。", "say": "よくじつにあたためなおしても、ふたたびからにこもるだけでいきのこり、ちょうのなかでどくそをだします。"},
+                {"text": "鉄則は、鍋のまま放置せず「1時間以内の急冷」。", "say": "てっそくは、なべのままほうちせずいちじかんいないのきゅうれい。"},
+                {"text": "浅い保存容器に小分けして保冷剤の上に置き、20℃以下まで一気に下げて冷蔵庫へ入れます。", "say": "あさいほぞんようきにこわけしてほれいざいのうえにおき、にじゅうどいかまでいっきにさげてれいぞうこへいれます。"},
+            ]},
+            {"label": "冬の室温と今夜確認", "lines": [
+                {"text": "暖房が効いた冬のキッチンも室温は20℃を超え、夏と同じくらい危険です。", "say": "だんぼうがきいたふゆのキッチンもしつおんはにじゅうどをこえ、なつとおなじくらいきけんです。"},
+                {"text": "今夜カレーやシチューを作ったら、鍋のまま置かず浅い保存容器と冷蔵庫を確かめてください。", "say": "こんやカレーやシチューをつくったら、なべのままおかずあさいほぞんようきとれいぞうこをたしかめてください。"},
+            ]},
+        ],
+    }
+    checks.append((
+        not custom.shoku_problems(dict(k09_v41_base))
+        and not custom.script_craft_problems(dict(k09_v41_base), name="2026-12-30-kenh09-curry-welchii")
+        and any("hidden kitchen trademark" in p for p in custom.shoku_problems({
+            **k09_v41_base,
+            "scenes": [*k09_v41_base["scenes"][:4], {"label": "NG", "lines": [{"text": "浅いタッパーに小分けして冷やします。", "say": "あさいタッパーにこわけしてひやします。"}]}, k09_v41_base["scenes"][5]],
+        }))
+        and any("preachy Home-Ec teacher imperative" in p for p in custom.shoku_problems({
+            **k09_v41_base,
+            "scenes": [*k09_v41_base["scenes"][:5], {"label": "NG", "lines": [{"text": "本物の食品を賢く選びましょう。", "say": "ほんもののしょくひんをかしこくえらびましょう。"}]}],
+        })),
+        "Channel 9 v4.1 (date >= 2026-12-30) bans hidden kitchen trademarks (タッパー/ジップロック), unblocks non-label food toxins, locks >=3 brake beats & fridge-check closer",
+    ))
+
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")
