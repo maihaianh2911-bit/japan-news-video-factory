@@ -289,9 +289,9 @@
                                                                     ],
                                                          "landmark_tower":  "tokyo_tower",
                                                          "ref_pier":  {
-                                                                          "depth":  -60,
-                                                                          "x_frac":  0.18,
-                                                                          "label":  "明石海峡主塔 -60m"
+                                                                          "label":  "明石主塔-60m",
+                                                                          "x_frac":  0.13,
+                                                                          "depth":  -60
                                                                       },
                                                          "marker":  {
                                                                         "depth":  -460,

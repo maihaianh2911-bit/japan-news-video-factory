@@ -125,10 +125,8 @@
                                      {
                                          "pick":  "7-2",
                                          "move":  "push-in",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.3
-                                                   ]
+                                         "depth":  false,
+                                         "fit":  "contain"
                                      },
                                      {
                                          "pick":  "7-7",
@@ -179,12 +177,10 @@
                                                    ]
                                      },
                                      {
-                                         "pick":  "16-1",
-                                         "move":  "pan-right",
-                                         "focus":  [
-                                                       0.5,
-                                                       0.48
-                                                   ]
+                                         "pick":  "30-5",
+                                         "move":  "push-in",
+                                         "depth":  false,
+                                         "fit":  "contain"
                                      }
                                  ]
                    },

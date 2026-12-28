@@ -1,5 +1,5 @@
 {
-    "stage":  "find",
+    "stage":  "render",
     "issue":  416,
     "date":  "2026-12-29",
     "title":  "豆大福みたいで可愛い北海道のシマエナガ、体重8グラムの羽毛の下は親指サイズで空中体当たりまでする衝撃の裏生態",
@@ -79,6 +79,27 @@
                                          "say":  "なかみほぼくうきのきぶくれさぎやん！",
                                          "yellow":  true
                                      }
+                                 ],
+                       "photo":  [
+                                     {
+                                         "pick":  "5-4",
+                                         "move":  "push-in",
+                                         "start":  24
+                                     },
+                                     {
+                                         "move":  "push-in",
+                                         "pick":  "16-1"
+                                     },
+                                     {
+                                         "pick":  "20-4",
+                                         "move":  "push-in",
+                                         "start":  4.5
+                                     },
+                                     {
+                                         "pick":  "2-1",
+                                         "move":  "push-in",
+                                         "start":  10
+                                     }
                                  ]
                    },
                    {
@@ -96,6 +117,26 @@
                                          "text":  "妖精ちゃう、地元のヤンキーやないかい！",
                                          "say":  "ようせいちゃう、じもとのヤンキーやないかい！",
                                          "yellow":  true
+                                     }
+                                 ],
+                       "photo":  [
+                                     {
+                                         "pick":  "26-1",
+                                         "move":  "push-in",
+                                         "start":  3.5
+                                     },
+                                     {
+                                         "pick":  "17-3",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.46
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "6-1",
+                                         "move":  "punch-in",
+                                         "start":  26
                                      }
                                  ]
                    },
@@ -115,6 +156,18 @@
                                          "say":  "うもうぶとんへのしゅうねんバグっとるやろ！",
                                          "yellow":  true
                                      }
+                                 ],
+                       "photo":  [
+                                     {
+                                         "pick":  "5-1",
+                                         "move":  "push-in",
+                                         "start":  17.5
+                                     },
+                                     {
+                                         "pick":  "2-2",
+                                         "move":  "push-in",
+                                         "start":  16
+                                     }
                                  ]
                    },
                    {
@@ -133,6 +186,23 @@
                                          "say":  "きりかえはやすぎのほいくしやんけ！",
                                          "yellow":  true
                                      }
+                                 ],
+                       "photo":  [
+                                     {
+                                         "pick":  "24-3",
+                                         "move":  "push-in",
+                                         "start":  16
+                                     },
+                                     {
+                                         "pick":  "25-2",
+                                         "move":  "push-in",
+                                         "start":  25
+                                     },
+                                     {
+                                         "pick":  "23-4",
+                                         "move":  "push-in",
+                                         "start":  6
+                                     }
                                  ]
                    },
                    {
@@ -145,6 +215,18 @@
                                      {
                                          "text":  "体温を奪われないよう密着する、通称「エナガ団子」。",
                                          "say":  "たいおんをうばわれないようみっちゃくする、つうしょうエナガだんご。"
+                                     }
+                                 ],
+                       "photo":  [
+                                     {
+                                         "pick":  "5-2",
+                                         "move":  "push-in",
+                                         "start":  4
+                                     },
+                                     {
+                                         "pick":  "10-3",
+                                         "move":  "pull-back",
+                                         "start":  3
                                      }
                                  ]
                    },
@@ -160,7 +242,26 @@
                                          "say":  "さいしょはくろゴマだいふくやったんかい！",
                                          "yellow":  true
                                      }
+                                 ],
+                       "photo":  [
+                                     {
+                                         "pick":  "17-21",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.45
+                                                   ]
+                                     },
+                                     {
+                                         "pick":  "18-20",
+                                         "move":  "push-in",
+                                         "focus":  [
+                                                       0.5,
+                                                       0.42
+                                                   ]
+                                     }
                                  ]
                    }
-               ]
+               ],
+    "review":  "16/16"
 }

@@ -92,15 +92,13 @@
                                      },
                                      {
                                          "pick":  "11-1",
-                                         "move":  "hold",
-                                         "depth":  false,
-                                         "fit":  "contain"
+                                         "move":  "push-in",
+                                         "depth":  false
                                      },
                                      {
                                          "pick":  "12-1",
-                                         "move":  "hold",
-                                         "depth":  false,
-                                         "fit":  "contain"
+                                         "move":  "push-in",
+                                         "depth":  false
                                      }
                                  ]
                    },
@@ -133,14 +131,12 @@
                                      {
                                          "pick":  "13-1",
                                          "move":  "push-in",
-                                         "depth":  false,
-                                         "fit":  "contain"
+                                         "depth":  false
                                      },
                                      {
                                          "pick":  "14-1",
-                                         "move":  "hold",
-                                         "depth":  false,
-                                         "fit":  "contain"
+                                         "move":  "push-in",
+                                         "depth":  false
                                      }
                                  ]
                    },
@@ -173,14 +169,12 @@
                                      {
                                          "pick":  "15-1",
                                          "move":  "push-in",
-                                         "depth":  false,
-                                         "fit":  "contain"
+                                         "depth":  false
                                      },
                                      {
                                          "pick":  "16-1",
-                                         "move":  "hold",
-                                         "depth":  false,
-                                         "fit":  "contain"
+                                         "move":  "push-in",
+                                         "depth":  false
                                      }
                                  ]
                    },
@@ -213,8 +207,7 @@
                                      {
                                          "pick":  "17-1",
                                          "move":  "push-in",
-                                         "depth":  false,
-                                         "fit":  "contain"
+                                         "depth":  false
                                      }
                                  ]
                    },
@@ -239,14 +232,12 @@
                                      {
                                          "pick":  "18-1",
                                          "move":  "push-in",
-                                         "depth":  false,
-                                         "fit":  "contain"
+                                         "depth":  false
                                      },
                                      {
                                          "pick":  "19-1",
-                                         "move":  "hold",
-                                         "depth":  false,
-                                         "fit":  "contain"
+                                         "move":  "push-in",
+                                         "depth":  false
                                      }
                                  ]
                    },
@@ -275,8 +266,7 @@
                                      {
                                          "pick":  "20-1",
                                          "move":  "push-in",
-                                         "depth":  false,
-                                         "fit":  "contain"
+                                         "depth":  false
                                      },
                                      {
                                          "move":  "pull-back",
