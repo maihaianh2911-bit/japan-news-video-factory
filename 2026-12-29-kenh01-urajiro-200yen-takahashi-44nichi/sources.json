@@ -1,0 +1,346 @@
+{
+  "demo": false,
+  "duration_seconds": 72.15,
+  "release": {
+    "url": "",
+    "published": "2026-12-29",
+    "publisher": "高橋是清『高橋是清随想録』・日本銀行百年史（昭和2年金融恐慌・乙二百円券記録）",
+    "title": "裏が「真っ白」な200円札で日本崩壊を1日で止めた高橋是清…わずか44日で大臣の椅子を去った潔い引き際"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Series_Otsu_200_Yen_Bank_of_Japan_note_-_obverse.jpg",
+      "title": "Series Otsu 200 Yen Bank of Japan note - obverse.jpg",
+      "creator": "Heavy Frisker",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Naoharu_kataoka.jpg",
+      "title": "Naoharu kataoka.jpg",
+      "creator": "濱口内閣編纂所",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Bank_run_during_the_Showa_Financial_Crisis.JPG",
+      "title": "Bank run during the Showa Financial Crisis.JPG",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Giichi_Tanaka_on_the_day_he_was_appointed_Prime_Minister.jpg",
+      "title": "Giichi Tanaka on the day he was appointed Prime Minister.jpg",
+      "creator": "毎日新聞社",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Takahashi_Korekiyo.jpg",
+      "title": "Takahashi Korekiyo.jpg",
+      "creator": "Bain News Service, publisher",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Korekiyo_Takahashi_2.jpg",
+      "title": "Korekiyo Takahashi 2.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nippon_Bank_at_Tokyo_(NYPL_Hades-2360397-4044196).jpg",
+      "title": "Nippon Bank at Tokyo (NYPL Hades-2360397-4044196).jpg",
+      "creator": "Scan by NYPL",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:27th_bank.jpg",
+      "title": "27th bank.jpg",
+      "creator": "Tokyo, \"The Liberal news agency\"",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kyodo_News_(former_head_office).jpg",
+      "title": "Kyodo News (former head office).jpg",
+      "creator": "Lombroso",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Series_Otsu_200_Yen_Bank_of_Japan_note_-_reverse.jpg",
+      "title": "Series Otsu 200 Yen Bank of Japan note - reverse.jpg",
+      "creator": "Heavy Frisker",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Old_Daiichi_Bank_Head_Office_1930.jpg",
+      "title": "Old Daiichi Bank Head Office 1930.jpg",
+      "creator": "建築學會（公表後50年経過により、著作権の保護期間が満了。）",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Series_Tei_200_Yen_Bank_of_Japan_note_-_obverse.jpg",
+      "title": "Series Tei 200 Yen Bank of Japan note - obverse.jpg",
+      "creator": "Heavy Frisker",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%97%A7%E7%AC%AC%E4%B8%80%E9%8A%80%E8%A1%8C%E9%87%9C%E5%B1%B1%E6%94%AF%E5%BA%97.jpg",
+      "title": "旧第一銀行釜山支店.jpg",
+      "creator": "Wikimedia Commons",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Series_Tei_200_Yen_Bank_of_Japan_note_-_reverse.jpg",
+      "title": "Series Tei 200 Yen Bank of Japan note - reverse.jpg",
+      "creator": "Heavy Frisker",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Korekiyo_Takahashi_5.jpg",
+      "title": "Korekiyo Takahashi 5.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:The_old_house_of_TAKAHASHI_Korekiyo_at_Edo-Tokyo_Open_Air_Architectural_Museum,_Koganei_City.jpg",
+      "title": "The old house of TAKAHASHI Korekiyo at Edo-Tokyo Open Air Architectural Museum, Koganei City.jpg",
+      "creator": "ウィキ太郎(Wiki Taro)",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Edo-Tokyo_Open_Air_Architectural_Museum-insideabuilding.jpg",
+      "title": "Edo-Tokyo Open Air Architectural Museum-insideabuilding.jpg",
+      "creator": "Nesnad",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "ニュース",
+      "headline": "裏が真っ白な200円札と\n昭和金融恐慌の衝撃",
+      "lines": [
+        "裏が「真っ白」な200円札で、日本崩壊を1日で止めた男がいた。",
+        "昭和2年春、大臣の失言で全国30以上の銀行が休業し、内閣まで総辞職した。",
+        "預金者が窓口へ殺到した、昭和金融恐慌である。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "うらがまっしろなにひゃくえんさつで、にほんほうかいをいちにちでとめたおとこがいた。",
+        "しょうわにねんはる、だいじんのしつげんでぜんこくさんじゅういじょうのぎんこうがきゅうぎょうしないかくまでそうじしょくした。",
+        "よきんしゃがまどぐちへさっとうしたしょうわきんゆうきょうこうである。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "昭和2年（1927年）春",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Series_Otsu_200_Yen_Bank_of_Japan_note_-_obverse.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Series_Otsu_200_Yen_Bank_of_Japan_note_-_obverse.jpg",
+        "https://commons.wikimedia.org/wiki/File:Naoharu_kataoka.jpg",
+        "https://commons.wikimedia.org/wiki/File:Bank_run_during_the_Showa_Financial_Crisis.JPG"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "72歳の高橋是清が出した\n「たった1つの条件」",
+      "lines": [
+        "夜更けに新首相が頭を下げて頼ったのは、隠居していた72歳の高橋是清。",
+        "「混乱の始末だけはつけよう。ただし、三、四十日間だけだよ」"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "よふけにしんしゅしょうがあたまをさげてたよったのは、いんきょしていたななじゅうにさいのたかはしこれきよ。",
+        "「こんらんのしまつだけはつけよう。ただし、さんしじゅうにちかんだけだよ」"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "昭和2年（1927年）4月19日夜",
+      "quotes": [
+        1
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Giichi_Tanaka_on_the_day_he_was_appointed_Prime_Minister.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Giichi_Tanaka_on_the_day_he_was_appointed_Prime_Minister.jpg",
+        "https://commons.wikimedia.org/wiki/File:Takahashi_Korekiyo.jpg",
+        "https://commons.wikimedia.org/wiki/File:Korekiyo_Takahashi_2.jpg"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "銀行閉鎖わずか72時間\n内閣印刷局の徹夜作戦",
+      "lines": [
+        "大蔵大臣となった高橋は3週間の支払猶予令を出し、全国の銀行を金曜から3日間だけ閉めさせた。",
+        "残された時間は、わずか72時間。",
+        "両面を刷る暇はないと見た内閣印刷局は、徹夜で異例の紙幣を刷り上げる。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "おおくらだいじんとなったたかはしはさんしゅうかんのしはらいゆうよれいをだし、ぜんこくのぎんこうをきんようからみっかかんだけしめさせた。",
+        "のこされたじかんは、わずかななじゅうにじかん。",
+        "りょうめんをするひまはないとみたないかくいんさつきょくは、てつやでいれいのしへいをすりあげる。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "昭和2年（1927年）4月22日〜24日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Nippon_Bank_at_Tokyo_(NYPL_Hades-2360397-4044196).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Nippon_Bank_at_Tokyo_(NYPL_Hades-2360397-4044196).jpg",
+        "https://commons.wikimedia.org/wiki/File:27th_bank.jpg",
+        "https://commons.wikimedia.org/wiki/File:Kyodo_News_(former_head_office).jpg"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "天井まで積まれた札束の山と\n511万枚の「裏白200円札」",
+      "lines": [
+        "肖像画も番号もない、裏が白紙の「裏白200円札」511万枚だった。",
+        "4月25日の朝、再開した窓口には天井に届くほどの札束が壁のように積まれた。",
+        "その山を見た群衆は「これだけ現金があるなら安心だ」と息をつき、次々と帰っていく。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しょうぞうがもばんごうもない、うらがはくしのうらじろにひゃくえんさつごひゃくじゅういちまんまいだった。",
+        "しがつにじゅうごにちのあさ、さいかいしたまどぐちにはてんじょうにとどくほどのさつたばがかべのようにつまれた。",
+        "そのやまをみたぐんしゅうはこれだけげんきんがあるならあんしんだといきをつき、つぎつぎとかえっていく。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "昭和2年（1927年）4月25日朝",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Series_Otsu_200_Yen_Bank_of_Japan_note_-_reverse.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Series_Otsu_200_Yen_Bank_of_Japan_note_-_reverse.jpg",
+        "https://commons.wikimedia.org/wiki/File:Old_Daiichi_Bank_Head_Office_1930.jpg",
+        "https://commons.wikimedia.org/wiki/File:Series_Tei_200_Yen_Bank_of_Japan_note_-_obverse.jpg"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "1日で鎮まった取り付け騒ぎと\n偽札騒動による幻の回収",
+      "lines": [
+        "取り付け騒ぎは、たった1日で鎮まった。",
+        "だが簡素すぎる裏白札は街で「偽札だ」と警察騒ぎになり、わずか2週間で回収される。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "とりつけさわぎは、たったいちにちでしずまった。",
+        "だがかんそすぎるうらじろさつはまちでにせさつだとけいさつざわぎになり、わずかにしゅうかんでかいしゅうされる。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "昭和2年（1927年）5月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:%E6%97%A7%E7%AC%AC%E4%B8%80%E9%8A%80%E8%A1%8C%E9%87%9C%E5%B1%B1%E6%94%AF%E5%BA%97.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:%E6%97%A7%E7%AC%AC%E4%B8%80%E9%8A%80%E8%A1%8C%E9%87%9C%E5%B1%B1%E6%94%AF%E5%BA%97.jpg",
+        "https://commons.wikimedia.org/wiki/File:Series_Tei_200_Yen_Bank_of_Japan_note_-_reverse.jpg"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "就任からわずか44日後\n約束を守り抜いた潔い引き際",
+      "lines": [
+        "そして危機が去った6月2日、就任からわずか44日後。",
+        "高橋は約束通り、未練ひとつなく大臣の椅子を去った。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そしてききがさったろくがつふつか、しゅうにんからわずかよんじゅうよっかご。",
+        "たかはしはやくそくどおり、みれんひとつなくだいじんのいすをさった。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "昭和2年（1927年）6月2日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Korekiyo_Takahashi_5.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Korekiyo_Takahashi_5.jpg",
+        "https://commons.wikimedia.org/wiki/File:The_old_house_of_TAKAHASHI_Korekiyo_at_Edo-Tokyo_Open_Air_Architectural_Museum,_Koganei_City.jpg",
+        "https://commons.wikimedia.org/wiki/File:Edo-Tokyo_Open_Air_Architectural_Museum-insideabuilding.jpg"
+      ]
+    }
+  ]
+}
