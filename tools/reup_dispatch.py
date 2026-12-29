@@ -136,12 +136,16 @@ def ensure_staging_release(repo: str) -> None:
     )
 
 
-def list_staging_assets(repo: str) -> set[str]:
+def list_staging_asset_sizes(repo: str) -> dict[str, int]:
     res = _run_gh(["release", "view", STAGING_TAG, "--json", "assets"], repo=repo, check=False)
     if res.returncode != 0:
-        return set()
+        return {}
     data = json.loads(res.stdout or "{}")
-    return {str(a.get("name", "")) for a in (data.get("assets") or [])}
+    return {str(a.get("name", "")): int(a.get("size") or 0) for a in (data.get("assets") or [])}
+
+
+def list_staging_assets(repo: str) -> set[str]:
+    return set(list_staging_asset_sizes(repo).keys())
 
 
 def delete_staging_assets(repo: str, names: list[str]) -> None:
@@ -298,7 +302,12 @@ def cmd_transcribe(args: argparse.Namespace) -> int:
     out_dir = Path(args.out_dir).resolve() if args.out_dir else (REPO_ROOT / "work" / "reup" / job_id)
     ensure_staging_release(args.repo)
     delete_staging_assets(args.repo, [f"{job_id}_transcript.json", f"{job_id}_frames.jpg", f"{job_id}_timeline.jpg"])
-    upload_named_asset(args.repo, src, f"{job_id}_raw.mp4")
+    raw_asset = f"{job_id}_raw.mp4"
+    existing_sizes = list_staging_asset_sizes(args.repo)
+    if existing_sizes.get(raw_asset) == src.stat().st_size:
+        print(f"[staging] {raw_asset} ({src.stat().st_size / (1024 * 1024):.2f} MB) already staged; skipping re-upload.", flush=True)
+    else:
+        upload_named_asset(args.repo, src, raw_asset)
 
     extra = {}
     if args.start is not None:

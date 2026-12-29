@@ -2199,9 +2199,9 @@ def run_transcribe(
             out_jpg=frames_jpg,
         )
 
-        # Also build a dense 36-frame 4x9 scene timeline sheet (`<job_id>_timeline.jpg`) for clips >= 45s
+        # Also build a dense 48-frame 4x12 scene timeline sheet (`<job_id>_timeline.jpg`) for clips >= 45s
         if trimmed_dur >= 45.0:
-            n_tl = 36 if trimmed_dur >= 120.0 else 16
+            n_tl = 48 if trimmed_dur >= 180.0 else (36 if trimmed_dur >= 90.0 else 16)
             tl_files: list[Path] = []
             tl_times: list[float] = []
             for k in range(n_tl):
@@ -2238,13 +2238,18 @@ def run_transcribe(
                 check=True,
             )
 
+            import numpy as np
             from faster_whisper import WhisperModel
+
+            with wave.open(str(wav_16k), "rb") as wf_in:
+                pcm_raw = wf_in.readframes(wf_in.getnframes())
+            audio_f32 = np.frombuffer(pcm_raw, dtype=np.int16).astype(np.float32) / 32768.0
 
             lang_arg = language.strip().lower() if language and language.strip().lower() not in ("auto", "") else None
             cpu_threads = max(2, min(8, os.cpu_count() or 4))
             model = WhisperModel(model_size, device="cpu", compute_type="int8", cpu_threads=cpu_threads)
             raw_segs, tr_info = model.transcribe(
-                str(wav_16k),
+                audio_f32,
                 language=lang_arg,
                 beam_size=3,
                 vad_filter=True,
