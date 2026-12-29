@@ -1475,10 +1475,12 @@ def render_3d_relief_map_scene(
     x0m, y0m = _lonlat_to_merc_xy(west, north, 10)
     x1m, y1m = _lonlat_to_merc_xy(east, south, 10)
 
+    plate_w, plate_h = pw, ph
+
     def to_screen(lon: float, lat: float) -> tuple[float, float]:
         xm, ym = _lonlat_to_merc_xy(float(lon), float(lat), 10)
-        px = (xm - x0m) / max(1e-9, x1m - x0m) * pw
-        py = (ym - y0m) / max(1e-9, y1m - y0m) * ph
+        px = (xm - x0m) / max(1e-9, x1m - x0m) * plate_w
+        py = (ym - y0m) / max(1e-9, y1m - y0m) * plate_h
         v = H_fwd @ np.array([px, py, 1.0], dtype=np.float64)
         w_div = v[2] if abs(v[2]) > 1e-9 else 1.0
         return (float(v[0] / w_div), float(v[1] / w_div))
@@ -1557,9 +1559,9 @@ def render_3d_relief_map_scene(
         bx, by = to_screen(*pls["at"])
         pcol = hex_rgb(pls.get("color"), default=theme["accent"])
         for ring_k in range(3):
-            ph = ((t_abs * 0.95) + ring_k / 3.0) % 1.0
-            rr = 14.0 + 78.0 * ph
-            al = int(175 * ((1.0 - ph) ** 1.45))
+            ring_phase = ((t_abs * 0.95) + ring_k / 3.0) % 1.0
+            rr = 14.0 + 78.0 * ring_phase
+            al = int(175 * ((1.0 - ring_phase) ** 1.45))
             vd.ellipse((bx - rr, by - rr, bx + rr, by + rr), outline=(*pcol, al), width=2)
 
     frame = Image.alpha_composite(frame, vec)
