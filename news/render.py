@@ -79,6 +79,7 @@ class Style:
     otona: bool = False            # "otona": channel 13's serene 50+ Japanese life & adult psychology cinema frame
     showa_cinema: bool = False     # "showa_cinema": channel 6's full-bleed 1955-1995 Showa & Bubble Kodachrome cinema frame
     koshitsu: bool = False         # "koshitsu": channel 1's Navy-Gold Archival Infographic frame (news/koshitsu.py)
+    rekishi: bool = False          # "rekishi": 16:9 (1920x1080) Long-Form History Documentary frame (news/rekishi.py)
 
 
 STYLES = {
@@ -285,6 +286,7 @@ STYLES["kotoba"] = replace(STYLES["nazo"], family="Sans", kotoba=True)
 STYLES["otona"] = replace(STYLES["nazo"], family="Serif", otona=True)
 STYLES["showa_cinema"] = replace(STYLES["nazo"], family="Serif", showa_cinema=True)
 STYLES["koshitsu"] = replace(STYLES["nazo"], family="Serif", koshitsu=True)
+STYLES["rekishi"] = replace(STYLES["nazo"], family="Serif", rekishi=True)
 style = STYLES["news"]
 KEYWORDS = ()   # "nazo": the words printed in colour in the captions and the hook (the story's "keywords")
 
@@ -1007,6 +1009,9 @@ def caption_chunks(line):
     """Split a spoken line into captions of one or two lines, broken only between Japanese phrases."""
     from .jp_wrap import has_unclosed_quote
     line = re.sub(r"([0-9０-９])パーセント", r"\g<1>％", line)
+    if getattr(style, "rekishi", False):
+        from .rekishi import rekishi_caption_chunks
+        return rekishi_caption_chunks(line)
     if style.jintai:
         return _jintai_v4_single_line_chunks(line)
     if style.kagaku or style.yasei or style.ura or style.okane or style.edo or style.shoku or style.jinja or style.tabi or getattr(style, "showa_cinema", False) or getattr(style, "kotoba", False) or getattr(style, "otona", False) or getattr(style, "chiri", False) or style.layout == "magazine":
@@ -1266,6 +1271,8 @@ ON_PICTURE = ("story", "ink", "full")   # frames whose headline and quote are pr
 
 def box_height(name):
     """Height of the picture in the frame of the style `name` (for what is cut to fit it: a clip)."""
+    if name == "rekishi":
+        return 1080
     if name == "yasei":
         return 880
     if name == "okane":
@@ -2260,6 +2267,9 @@ def _kagaku_fast_grade(picture: Image.Image) -> Image.Image:
 
 
 def nazo_grade(picture):
+    if getattr(style, "rekishi", False):
+        from .rekishi import rekishi_caption_chunks
+        return rekishi_caption_chunks(line)
     if style.jintai:   # "jintai": natural clinical clarity, zero plastic oversharpening, deep MRI-slate top/foot veil
         if picture.info.get("zu_exact"):
             graded = picture.convert("RGBA")
@@ -2802,6 +2812,9 @@ def uchu_mark():
         return IKIMONO_YELLOW
     if style.yasei:
         return "#ffd43b"
+    if getattr(style, "rekishi", False):
+        from .rekishi import rekishi_caption_chunks
+        return rekishi_caption_chunks(line)
     if style.jintai:
         return "#4ff0c8"
     if style.tabi:
@@ -5709,6 +5722,9 @@ def draw_kagaku_hud(frame: Image.Image, cfg: dict, scene_age: float, scene_span:
 
 
 def _clean_2tier_palette():
+    if getattr(style, "rekishi", False):
+        from .rekishi import rekishi_caption_chunks
+        return rekishi_caption_chunks(line)
     if style.jintai:
         return "jintai", (6, 18, 24, 198), (79, 240, 200, 145), (153, 246, 228, 170), "#4ff0c8"
     if style.tabi:
@@ -6698,6 +6714,9 @@ def draw_captions(image, caption, age=1.0, span=None, marks=()):
     voice reaches which part of it, see voice.Caption)."""
     if style.kagaku:
         return draw_kagaku_v4_punch(image, caption, age=age, span=span)
+    if getattr(style, "rekishi", False):
+        from .rekishi import rekishi_caption_chunks
+        return rekishi_caption_chunks(line)
     if style.jintai:
         return draw_jintai_v4_subtitle(image, caption, age=age)
     if style.edo:
@@ -6947,6 +6966,9 @@ def draw_nazo_quote(image, line, age, hook):
     if style.kagaku:
         first_beat = _kagaku_v4_punch_chunks(line)[0] if line.strip() else line
         return draw_kagaku_v4_punch(image, first_beat, age=age, hook=True)
+    if getattr(style, "rekishi", False):
+        from .rekishi import rekishi_caption_chunks
+        return rekishi_caption_chunks(line)
     if style.jintai:
         first_beat = caption_chunks(line)[0] if line.strip() else line
         return draw_jintai_v4_subtitle(image, first_beat, age=age)
@@ -7597,6 +7619,9 @@ def draw_clock(frame, left, total):
 
 
 def encode(beats, release, photos, demo, intervals, captions, wav, out):
+    if getattr(style, "rekishi", False):
+        from . import rekishi
+        return rekishi.encode_rekishi(beats, release, photos, demo, intervals, captions, wav, out)
     if style.koshitsu:
         from . import koshitsu
         return koshitsu.encode_koshitsu(beats, release, photos, demo, intervals, captions, wav, out)
@@ -7738,6 +7763,9 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
 
 def stills(beats, release, photos, out):
     """One frame per picture, without the voice, to check pictures and text before rendering."""
+    if getattr(style, "rekishi", False):
+        from . import rekishi
+        return rekishi.stills_rekishi(beats, release, photos, out)
     if style.koshitsu:
         from . import koshitsu
         return koshitsu.stills_koshitsu(beats, release, photos, out)

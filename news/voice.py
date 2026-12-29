@@ -329,8 +329,37 @@ def fallback_spoken_times(text, query, duration):
     return times
 
 
+def _chapter_chime_pcm(seconds: float, rate: int) -> bytes:
+    """Soft, refined documentary harmonic chime (-30 dBFS crystal/temple overtone, 0% bass thud) for 1.7s Chapter Cards."""
+    import array
+    import math
+
+    frames = max(0, round(rate * seconds))
+    if frames <= 0:
+        return b""
+    buf = array.array("h", [0] * frames)
+    attack = max(1, round(rate * 0.038))
+    tail_fade = max(1, round(rate * 0.16))
+    for i in range(frames):
+        t = i / rate
+        env = math.exp(-2.45 * t)
+        if i < attack:
+            env *= 0.5 * (1.0 - math.cos(math.pi * i / attack))
+        if i > frames - tail_fade:
+            env *= max(0.0, (frames - i) / tail_fade)
+        # Warm C5 (528 Hz) + G5 (792 Hz) + soft C6 (1056 Hz) documentary bell harmonic
+        sig = (
+            0.62 * math.sin(2.0 * math.pi * 528.0 * t)
+            + 0.26 * math.sin(2.0 * math.pi * 792.0 * t) * math.exp(-1.2 * t)
+            + 0.12 * math.sin(2.0 * math.pi * 1056.0 * t) * math.exp(-2.8 * t)
+        )
+        val = int(round(32767.0 * 0.032 * env * sig))
+        buf[i] = max(-32767, min(32767, val))
+    return buf.tobytes()
+
+
 def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, exact=False, speaker_choice="",
-              warm=False, multi_voice=False, punchlines=()):
+              warm=False, multi_voice=False, punchlines=(), chapter_leads=()):
     """The voice of every line, one after the other, with `line_pause` seconds of silence after each line (a quote
     also gets one before it and a longer one after it) and `scene_pause` more at the end of each scene.
     `exact` ("fx": text): a caption starts when the voice reaches it, not at its share of the characters.
@@ -401,6 +430,12 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
 
         for b_idx, beat in enumerate(beats):
             start = position
+            chap_sec = float(chapter_leads[b_idx]) if b_idx < len(chapter_leads) and chapter_leads[b_idx] else 0.0
+            if chap_sec > 0.0:
+                chime_raw = _chapter_chime_pcm(chap_sec, rate)
+                if chime_raw:
+                    output.writeframesraw(chime_raw)
+                    position += (len(chime_raw) // 2) / rate
             b_punch = punchlines[b_idx] if b_idx < len(punchlines) else ()
             for index, line in enumerate(beat.lines):
                 speaker = line_voice_id(beat, index)

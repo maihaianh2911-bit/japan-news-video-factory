@@ -23,7 +23,7 @@ ALL_STYLES = (
     "news", "paper", "story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken",
     "square", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch",
     "kiroku", "chiri", "neon", "edo", "kagaku", "yasei", "mukashi", "okane", "shoku", "jinja", "ura",
-    "tabi", "jintai", "kotoba", "otona", "showa_cinema",
+    "tabi", "jintai", "kotoba", "otona", "showa_cinema", "rekishi",
 )
 
 
@@ -43,7 +43,7 @@ def _encode_one(args: tuple[str, str, str, str]) -> str:
     if name in ("story", "full", "band", "album", "magazine", "jidai", "kami", "nazo", "jiken", "square", "showa",
                 "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "history", "bbs", "2ch", "kiroku", "chiri",
                 "neon", "edo", "kagaku", "yasei", "mukashi", "okane", "shoku", "jinja", "ura",
-                "tabi", "jintai", "kotoba", "otona", "showa_cinema"):
+                "tabi", "jintai", "kotoba", "otona", "showa_cinema", "rekishi"):
         tone = folder / "tone.ogg"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "sine=frequency=330:duration=2",
                         "-c:a", "libvorbis", str(tone)], check=True)
@@ -81,6 +81,15 @@ def _encode_one(args: tuple[str, str, str, str]) -> str:
         if name in ("edo", "kagaku", "mukashi", "okane", "shoku", "jinja", "tabi", "jintai", "kotoba", "otona", "showa_cinema"):
             scene_beats = [scene_beats[0], replace(scene_beats[1], value="1つ目", evidence="要点チェック：重要データ"), *scene_beats[2:]]
             scene_release = replace(scene_release, kicker="特集アーカイブ")
+        if name == "rekishi":
+            scene_release = replace(
+                scene_release,
+                kicker="幕末ドキュメント",
+                masthead="新選組",
+                extra={"rekishi": {"theme": "nihonshi", "topic": "新選組", "years": "1863–1869"},
+                       "scene_rekishis": [{"kind": "hook"}, {"stamp": "1863年 京都"}],
+                       "line_rubies": [(), ()]},
+            )
         if name in ("square", "mochi"):
             scene_release = replace(scene_release, masthead="もし私がアレクサンドロスでなかったら、ディオゲネスになりたかった")
     wav = folder / "silence.wav"
@@ -97,7 +106,8 @@ def _encode_one(args: tuple[str, str, str, str]) -> str:
     audio = next(stream for stream in probe["streams"] if stream["codec_type"] == "audio")
     found = (video["width"], video["height"], video["r_frame_rate"], video["codec_name"], audio["codec_name"])
     duration = float(probe["format"]["duration"])
-    if found != (1080, 1920, "30/1", "h264", "aac") or not SECONDS - 0.3 <= duration <= SECONDS + 0.3:
+    exp_dims = (1920, 1080) if name == "rekishi" else (1080, 1920)
+    if found != (*exp_dims, "30/1", "h264", "aac") or not SECONDS - 0.3 <= duration <= SECONDS + 0.3:
         raise RuntimeError(f"error: encode test ({name}): unexpected video {found}, {duration:.2f} s")
     return f"encode test ({name}): OK, {duration:.2f} s, {(folder / 'video.mp4').stat().st_size // 1000} kB"
 

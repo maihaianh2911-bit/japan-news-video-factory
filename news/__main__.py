@@ -34,12 +34,12 @@ UCHU_MINIMUM = 60.0
 # "meiga" (channel 14's secrets of famous paintings since 12/12/2026): as "fushi" was, no ceiling, the floor of 61 s.
 NO_CEILING = ("uchu", "fushi", "xpost", "kiroku", "meiga", "chiri", "neon", "edo",
               "kagaku", "mukashi", "okane", "shoku", "jinja", "ura", "yasei", "tabi", "jintai",
-              "kotoba", "otona", "showa_cinema", "koshitsu")
+              "kotoba", "otona", "showa_cinema", "koshitsu", "rekishi")
 # Every video since 11/12/2026 (owner, asked whether the 聖断 script of #205, 82 s, was kept or cut to 64 s: "đã bỏ luật
 # cũ rồi cơ mà, giờ chỉ cần trên 60s là đc"): no ceiling for any style; the floors above stay.
 ANY_CEILING = False
 SIXTY = ("uchu", "kiroku", "chiri", "edo", "kagaku", "mukashi", "okane", "shoku", "jinja", "ura", "yasei", "tabi", "jintai",
-         "kotoba", "otona", "showa_cinema", "koshitsu")   # floor is 60 s
+         "kotoba", "otona", "showa_cinema", "koshitsu", "rekishi")   # floor is 60 s
 
 
 def refuse(why, message):
@@ -137,14 +137,19 @@ def main():
     args.out.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix="news-") as scratch:
         wav = Path(scratch) / "voice.wav"
+        chap_leads = ()
+        if release.style == "rekishi":
+            from .rekishi import chapter_leads_of
+            chap_leads = chapter_leads_of(release)
         intervals, captions = narration(
             beats, wav, speed=release.speed, line_pause=release.line_pause,
-            exact=bool((getattr(release, "fx", None) or {}).get("text")) or release.style in ("neon", "ura", "chiri", "yasei", "kotoba", "otona", "showa_cinema", "koshitsu"),
+            exact=bool((getattr(release, "fx", None) or {}).get("text")) or release.style in ("neon", "ura", "chiri", "yasei", "kotoba", "otona", "showa_cinema", "koshitsu", "rekishi"),
             scene_pause=release.scene_pause,
             speaker_choice=getattr(release, "speaker", ""),
             warm=(release.style in ("neon", "kotoba", "otona")),
             multi_voice=(release.style == "2ch"),
             punchlines=((getattr(release, "extra", None) or {}).get("line_yellows") or ()) if release.style == "yasei" else (),
+            chapter_leads=chap_leads,
         )
         duration = intervals[-1][1]
         if duration > 90 and not args.story:

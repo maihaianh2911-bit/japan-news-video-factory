@@ -338,18 +338,19 @@ def check_video_mp4(video_path: Path, story_data: dict | None = None, mode: str 
         streams = probe.get("streams") or []
         v_stream = next((s for s in streams if s.get("codec_type") == "video"), None)
         a_stream = next((s for s in streams if s.get("codec_type") == "audio"), None)
+        style_name = str((story_data or {}).get("style") or "")
+        exp_w, exp_h = (1920, 1080) if style_name == "rekishi" else (1080, 1920)
         if not v_stream:
             problems.append("video.mp4 has no video stream")
         else:
             got = (v_stream.get("width"), v_stream.get("height"), v_stream.get("r_frame_rate"), v_stream.get("codec_name"))
-            if got != (1080, 1920, "30/1", "h264"):
-                problems.append(f"video.mp4 stream mismatch: expected (1080, 1920, '30/1', 'h264'), got {got!r}")
+            if got != (exp_w, exp_h, "30/1", "h264"):
+                problems.append(f"video.mp4 stream mismatch: expected ({exp_w}, {exp_h}, '30/1', 'h264'), got {got!r}")
         if not a_stream or a_stream.get("codec_name") != "aac":
             problems.append(f"video.mp4 audio stream mismatch: expected 'aac', got {(a_stream or {}).get('codec_name')!r}")
         duration = float((probe.get("format") or {}).get("duration") or 0.0)
-        limit = 600.0 if mode == "story" else 91.0
+        limit = (960.0 if style_name == "rekishi" else 600.0) if mode == "story" else 91.0
         is_trial = bool(story_data and custom.is_trial(story_data, Path(story_name or "story")))
-        style_name = str((story_data or {}).get("style") or "")
         floor = 10.0 if (mode != "story" or is_trial) else (60.0 if style_name != "magazine" else 60.0)
         if not (floor <= duration <= limit):
             problems.append(f"video.mp4 duration {duration:.2f}s outside allowed [{floor:.1f}s, {limit:.1f}s]")
@@ -485,17 +486,34 @@ def check_cover_and_stills(
     style_name = str((story_data or {}).get("style") or "")
     title_blob = f"{(story_data or {}).get('title', '')} {(story_data or {}).get('masthead', '')}"
 
+    exp_frame_size = (1920, 1080) if style_name == "rekishi" else (1080, 1920)
     cover_path = dist_dir / "cover.jpg"
     if cover_path.is_file():
         try:
             with Image.open(cover_path) as cov:
-                if cov.size != (1080, 1920):
-                    problems.append(f"cover.jpg size must be (1080, 1920), got {cov.size}")
+                if cov.size != exp_frame_size:
+                    problems.append(f"cover.jpg size must be {exp_frame_size}, got {cov.size}")
                 arr = np.asarray(cov.convert("L"), dtype=np.float32)
                 if float(arr.std()) < 10.0:
                     problems.append(f"cover.jpg looks blank or flat (luma std={arr.std():.1f} < 10.0)")
         except Exception as exc:
             problems.append(f"cover.jpg unreadable: {exc}")
+
+    if style_name == "rekishi" and (dist_dir / "video.mp4").is_file():
+        for cname, csize in (("cover_9x16.png", (1080, 1920)), ("cover_16x9.png", (1920, 1080))):
+            cp = dist_dir / cname
+            if not cp.is_file():
+                problems.append(f"missing {cname} in {dist_dir}")
+            else:
+                try:
+                    with Image.open(cp) as cim:
+                        if cim.size != csize:
+                            problems.append(f"{cname} size must be {csize}, got {cim.size}")
+                        carr = np.asarray(cim.convert("L"), dtype=np.float32)
+                        if float(carr.std()) < 10.0:
+                            problems.append(f"{cname} looks blank or flat (luma std={carr.std():.1f} < 10.0)")
+                except Exception as exc:
+                    problems.append(f"{cname} unreadable: {exc}")
 
     # Biographical / character-led opening hook guard: forbid opening 0.0s with a flat banknote/specimen object
     if story_data and style_name in ("magazine", "koshitsu", "kotoba", "otona", "ura"):
@@ -538,8 +556,8 @@ def check_cover_and_stills(
         for sf in still_files:
             try:
                 with Image.open(sf) as im:
-                    if im.size != (1080, 1920):
-                        problems.append(f"stills/{sf.name}: expected (1080, 1920), got {im.size}")
+                    if im.size != exp_frame_size:
+                        problems.append(f"stills/{sf.name}: expected {exp_frame_size}, got {im.size}")
                         continue
                     gray = np.asarray(im.convert("L"), dtype=np.float32)
                     if float(gray.std()) < 8.0:

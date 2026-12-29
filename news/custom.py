@@ -22,14 +22,14 @@ from .visuals import Footage, Photo
 
 STORY_KEYS = {"stage", "title", "date", "source", "source_url", "searches", "scenes", "issue", "style", "kicker",
               "music", "pace", "fx", "voice", "masthead", "speaker", "host", "keywords", "trial", "cast", "clock",
-              "max_seconds", "review", "chiri"}
+              "max_seconds", "review", "chiri", "rekishi"}
 STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide", "album", "magazine", "jidai", "goods",
           "kami", "nazo", "jiken", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "bbs", "2ch",
           "countdown", "kiroku", "uchu", "xpost", "fushi", "ikimono", "meiga", "chiri", "neon", "edo",
           "kagaku", "mukashi", "okane", "shoku", "jinja", "ura", "yasei", "tabi", "jintai",
-          "kotoba", "otona", "showa_cinema", "koshitsu")
+          "kotoba", "otona", "showa_cinema", "koshitsu", "rekishi")
 UNCOVERED_STYLES = ("edo", "kagaku", "mukashi", "okane", "shoku", "jinja", "ura", "yasei", "tabi", "jintai",
-                    "kotoba", "otona", "showa_cinema", "koshitsu")
+                    "kotoba", "otona", "showa_cinema", "koshitsu", "rekishi")
 # "fushi" (channel 14, owner 9/12/2026: "chốt kênh này vào kênh 14", then "Ok chốt, đẩy lên nhánh main thay cho luật
 # cũ"): harsh truths about money and life over drawn Showa caricatures. The first scene is the cover: the "masthead"
 # (the title, FUSHI_TITLE characters at most) in a grey box, the "kicker" (「残酷な理由3選」) under it; a scene's "value"
@@ -57,8 +57,8 @@ STAGES = ("script", "find", "render")
 NEW_RULES = "2026-12-09"   # stories dated from this day: no picture or cut twice in a video, source cuts apart
 COLOUR = re.compile(r"^#[0-9a-fA-F]{6}$")
 SCENE_KEYS = {"label", "headline", "lines", "value", "evidence", "photo", "cut", "why", "era", "speaker", "points",
-              "product", "map", "neon", "ura", "yasei", "okane", "tabi", "jintai", "koshitsu", "kagaku"}
-LINE_KEYS = {"text", "say", "quote", "sound", "who", "post", "reply", "tag", "strong", "yellow", "voice_role"}
+              "product", "map", "neon", "ura", "yasei", "okane", "tabi", "jintai", "koshitsu", "kagaku", "rekishi"}
+LINE_KEYS = {"text", "say", "quote", "sound", "who", "post", "reply", "tag", "strong", "yellow", "voice_role", "ruby"}
 QUOTE_MOST = 56   # characters of a quote line: 4 rows (owner, 21/11/2026: 3 rows, 42; 25/11/2026: "Cho phép kể hết ý chứ k ép xuống 3 dòng")
 PHOTO_KEYS = {"pick", "focus", "fit", "move", "tone", "depth", "start", "seconds", "enhance", "note", "line"}
 FX_KEYS = {"motion", "depth", "text", "face", "enhance", "gentle", "window"}
@@ -452,6 +452,9 @@ def validate(data, name=None):
         if "koshitsu" in scene and scene["koshitsu"] is not None:
             if data.get("style") != "koshitsu" or not isinstance(scene["koshitsu"], dict):
                 problems.append(f'{where}: "koshitsu" must be an object on a "style": "koshitsu" scene')
+        if "rekishi" in scene and scene["rekishi"] is not None:
+            if data.get("style") != "rekishi" or not isinstance(scene["rekishi"], dict):
+                problems.append(f'{where}: "rekishi" must be an object on a "style": "rekishi" scene')
         for key in ("label", "value", "evidence", "era"):
             problems += text_problem(scene.get(key), f'{where}: "{key}"', required=False)
         lines = scene.get("lines")
@@ -506,6 +509,9 @@ def validate(data, name=None):
                             f'(wall-of-text banned; missing on scene(s) {missing_2ch})')
     if data.get("style") == "koshitsu":
         problems += koshitsu_problems(data)
+    if data.get("style") == "rekishi":
+        from .rekishi import rekishi_problems
+        problems += rekishi_problems(data)
     if isinstance(data.get("date"), str) and data["date"] >= "2026-12-16" and not data.get("trial"):
         if data.get("style") in TEN_CHANNEL_STYLES:
             v_val = data.get("voice")
@@ -4300,7 +4306,7 @@ def script_craft_problems(data, name=""):
                 f"scene 1, line 1: 0.0s hook takes {h0_moras} moras (> 5.3s spoken wind-up); "
                 "trim to <= 60 moras so the first retention punch lands within 3–4.8 seconds like 1M+ viral videos"
             )
-    if len(all_texts) >= 12 and st not in ("2ch", "bbs"):
+    if len(all_texts) >= 12 and st not in ("2ch", "bbs", "rekishi"):
         short_beats = sum(1 for t in all_texts if len(t) <= 30)
         avg_line_len = sum(len(t) for t in all_texts) / len(all_texts)
         if short_beats < 2 or avg_line_len > 39.5:
@@ -4308,7 +4314,7 @@ def script_craft_problems(data, name=""):
                 f"flat wall-of-prose cadence (avg {avg_line_len:.1f} chars/line, only {short_beats} short <=30-char beats); "
                 "require >= 2 crisp <=30-char spoken punch beats and avg <= 39.5 chars/line for native Japanese TikTok tempo (緩急)"
             )
-    if not data.get("max_seconds") and st not in ("2ch", "bbs"):
+    if not data.get("max_seconds") and st not in ("2ch", "bbs", "rekishi"):
         tot_craft_chars = sum(len(t) for t in all_texts)
         tot_craft_moras = sum(
             _count_say_moras("" if isinstance(ln, str) else str(ln.get("say") or ""))
@@ -4857,9 +4863,12 @@ def found_pictures(data, pictures):
 
 def without_picture(data):
     is_chiri = data.get("style") == "chiri"
+    is_rekishi = data.get("style") == "rekishi"
     return [(number, scene.get("label", ""), "value" in scene)
             for number, scene in enumerate(data["scenes"], 1)
-            if "photo" not in scene and not (is_chiri and scene.get("map"))]
+            if "photo" not in scene
+            and not (is_chiri and scene.get("map"))
+            and not (is_rekishi and isinstance(scene.get("rekishi"), dict) and scene["rekishi"].get("map"))]
 
 
 def report_without_picture(data):
@@ -4906,15 +4915,20 @@ def load_story(path, pictures=None):
                       entry.get("artist") or "Wikimedia Commons", entry.get("license", ""),
                       float(data["music"].get("volume", 1.0)), float(data["music"].get("start", 0.0)))
     pace = data.get("pace") or {}
+    eff_speaker = data.get("speaker", "")
+    if data.get("style") == "rekishi" and not eff_speaker:
+        from .rekishi import get_theme as _rekishi_theme
+        eff_speaker = _rekishi_theme(data).get("default_speaker", "")
     release = Release(data.get("source_url", ""), data["title"], date.fromisoformat(data["date"]),
                       data.get("source", ""), (), data.get("style", "news"), data.get("kicker", ""), music,
                       float(pace.get("speed", 0.96)), float(pace.get("line_pause", 0.0)),
                       float(pace.get("scene_pause", 0.0)), data.get("fx"), float(data.get("voice", 1.0)),
-                      data.get("masthead", ""), data.get("speaker", ""), data.get("host"),
+                      data.get("masthead", ""), eff_speaker, data.get("host"),
                       tuple(data.get("keywords") or ()), is_trial(data, path),
                       {"cast": dict(data.get("cast") or {}), "clock": data.get("clock"),
                        "max_seconds": data.get("max_seconds"),
                        "chiri": data.get("chiri"),
+                       "rekishi": data.get("rekishi"),
                        "scene_maps": [s.get("map") for s in data["scenes"]],
                        "scene_neons": [s.get("neon") for s in data["scenes"]],
                        "scene_uras": [s.get("ura") for s in data["scenes"]],
@@ -4924,6 +4938,9 @@ def load_story(path, pictures=None):
                        "scene_kagakus": [s.get("kagaku") for s in data["scenes"]],
                        "scene_jintais": [s.get("jintai") for s in data["scenes"]],
                        "scene_koshitsus": [s.get("koshitsu") for s in data["scenes"]],
+                       "scene_rekishis": [s.get("rekishi") for s in data["scenes"]],
+                       "line_rubies": [tuple(str(ln.get("ruby") or "") if isinstance(ln, dict) else ""
+                                             for ln in s["lines"]) for s in data["scenes"]],
                        "line_yellows": [tuple(bool(isinstance(ln, dict) and (ln.get("yellow") or ln.get("strong")))
                                               for ln in s["lines"]) for s in data["scenes"]],
                        "line_strongs": [tuple(bool(isinstance(ln, dict) and ln.get("strong"))
@@ -4972,6 +4989,7 @@ def load_story(path, pictures=None):
                     continue
                 if entry["file"].endswith(".mp4"):   # a clip: cut to the picture box of the frame, around its focus
                     from .render import STAGE_4_3_H, W, box_height
+                    fw = 1920 if release.style == "rekishi" else W
                     fh = box_height(release.style)
                     if (release.style in ("koshitsu", "edo", "kagaku", "jintai", "shoku", "jinja", "tabi")
                             and pick.get("fit") != "cover"
@@ -4981,7 +4999,7 @@ def load_story(path, pictures=None):
                     foc_t = tuple(pick.get("focus", def_foc))
                     is_yasei_contain = (release.style == "yasei" and pick.get("fit") == "contain")
                     footage = Footage(Path(pictures) / entry["file"], float(pick.get("start", 0.0)),
-                                      float(pick.get("seconds", 6.0)) + 0.6, W, fh,
+                                      float(pick.get("seconds", 6.0)) + 0.6, fw, fh,
                                       foc_t,
                                       None if tone == "color" else lambda picture, tone=tone: toned(picture, tone),
                                       contain=is_yasei_contain)
