@@ -1409,8 +1409,8 @@ def draw_caption_and_credit(frame: Image.Image, text: str, keywords: tuple, cred
         while size > 38 and max(d.textlength(ln, font=font_bold(size)) for ln in wrapped) > 700:
             size -= 2
         fc = font_bold(size)
-        line_h = round(size * 1.36)
-        base_y = min(1346 - (len(wrapped) - 1) * (line_h // 2), 1416 - (len(wrapped) - 1) * line_h)
+        line_h = round(size * 1.34)
+        base_y = min(1332 - (len(wrapped) - 1) * (line_h // 2), 1394 - (len(wrapped) - 1) * line_h)
         cx_mid = float(CHIRI_SAFE_CX)
 
         for idx, ln in enumerate(wrapped):
@@ -1640,7 +1640,10 @@ class ChiriEngine:
             drag_cfg = layer.get("drag")
             if isinstance(drag_cfg, dict) and drag_cfg.get("from") and drag_cfg.get("to"):
                 d_span = drag_cfg.get("span") or [0.22, 0.78]
-                d_prog = ease_in_out(clamp((u - float(d_span[0])) / max(0.05, float(d_span[1]) - float(d_span[0]))))
+                if drag_cfg.get("locked") or float(d_span[1]) <= 0.005:
+                    d_prog = 1.0
+                else:
+                    d_prog = ease_in_out(clamp((u - float(d_span[0])) / max(0.05, float(d_span[1]) - float(d_span[0]))))
                 if drag_cfg.get("ghost", True) and d_prog > 0.02:
                     frame = draw_glowing_polygons(
                         frame, rings_draw, to_screen, color,

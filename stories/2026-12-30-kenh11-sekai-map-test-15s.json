@@ -242,9 +242,10 @@
                 47.2
               ],
               "rotate": -67.0,
+              "locked": true,
               "span": [
                 0.0,
-                0.001
+                0.0
               ],
               "ghost": false
             }
@@ -405,9 +406,10 @@
                 47.2
               ],
               "rotate": -67.0,
+              "locked": true,
               "span": [
                 0.0,
-                0.001
+                0.0
               ],
               "ghost": false
             }
