@@ -2821,8 +2821,8 @@ def run_render(raw_video: Path, spec_path: Path, out_dir: Path, job_id_override:
         raise ValueError(f"Invalid trim window [{trim_start}, {trim_end}] on raw duration {raw_dur}s")
     clip_dur = trim_end - trim_start
 
-    # Enforce <= 36% source footage ratio even when `clips` isn't used if `enforce_max_usage` is True (default True on narration >= 150s)
-    if raw_dur >= 150.0 and not spec.get("clips") and bool(spec.get("enforce_anti_dedup", spec["audio_mode"] == "narration")):
+    # Enforce <= 36% source footage ratio when neither non-linear `beats` nor `clips` is provided
+    if raw_dur >= 150.0 and not (spec.get("clips") or spec.get("beats")) and bool(spec.get("enforce_anti_dedup", spec["audio_mode"] == "narration")):
         max_ratio = float(spec.get("max_source_usage_ratio", 0.36))
         if (clip_dur / raw_dur) > max_ratio + 1e-4:
             raise ValueError(
