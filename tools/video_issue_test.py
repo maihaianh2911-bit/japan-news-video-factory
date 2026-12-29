@@ -3682,8 +3682,10 @@ def main():
     )
     k10_sub_diff = _PilChops.difference(k10_sub_im, k10_base_im).convert("L").point(lambda p: 255 if p > 8 else 0)
     k10_sub_box = k10_sub_diff.getbbox() or (0, 0, 0, 0)
-    k10_shot_ph = _SNS(image=_PilImg.new("RGB", (900, 1600), (26, 32, 42)), focus=(0.5, 0.48), move="push-in")
-    k10_warped = misuteri_mod._render_shot_at(k10_shot_ph, 0.5, 0)
+    k10_shot_ph = _SNS(image=_PilImg.open(Path("stories/media/2026-12-30-kenh10-misuteri-test-15s/shot_00.jpg")), focus=(0.5, 0.48), move="push-in")
+    k10_warped_0 = misuteri_mod._render_shot_at(k10_shot_ph, 0.0, 0, moment=0.0)
+    k10_warped = misuteri_mod._render_shot_at(k10_shot_ph, 1.0, 0, moment=4.2)
+    k10_motion_delta = float(np.abs(np.asarray(k10_warped, dtype=np.float32) - np.asarray(k10_warped_0, dtype=np.float32)).mean())
 
     k10_mis_story = {
         "stage": "script", "date": "2026-12-31", "title": "日本最大の禁足地「仁徳天皇陵」と空白の4世紀",
@@ -3722,6 +3724,7 @@ def main():
 
     checks.append((
         k10_warped.size == (1080, 1920)
+        and k10_motion_delta >= 12.0
         and k10_rev_box[0] >= 120 and k10_rev_box[2] < 920 and 620 <= k10_rev_box[1] <= 940
         and k10_sub_box[0] >= 120 and k10_sub_box[2] < 920 and k10_sub_box[3] < 1460
         and "。" not in misuteri_mod._strip_subtitle_punct("全長486メートル。実は、謎がある。")

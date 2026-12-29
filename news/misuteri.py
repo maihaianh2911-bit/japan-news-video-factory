@@ -1,10 +1,13 @@
 """Channel 10 ("misuteri"): Dark Historical-Mystery, Forbidden Relics & Taboo Lands 9:16 Cinema Renderer.
 
 Modeled 1:1 on `@yofukashi_misuteri` (`夜更かしミステリー`, 94.7K–2.5M views):
-1. 100% Full-Bleed `9:16` (`1080x1920`) Dark Historical-Mystery Cinema:
+1. 100% Full-Bleed `9:16` (`1080x1920`) Dark Historical-Mystery Living Cinema:
    - Subtle dark atmospheric color grading (deep rich shadows, radial mist/corner vignette, 35mm film grain)
-   - Single-pass float32 `cv2.warpAffine(..., flags=cv2.INTER_CUBIC | cv2.WARP_INVERSE_MAP)` strong-push Ken Burns
-     (`9.5–12.8%` smooth zoom/pan across each shot, strong-reference cache, ZERO jitter, ZERO cut-boundary blink).
+   - Bold 3x subpixel-smooth float32 `cv2.warpAffine(..., flags=cv2.INTER_CUBIC | cv2.WARP_INVERSE_MAP)` camera motion
+     (`+28% .. +34%` dramatic push-in / pull-back zoom + `11% .. 16%` diagonal/vertical pan, strong immediate frame-0
+     velocity, strong-reference cache, ZERO jitter, ZERO cut-boundary blink).
+   - Procedural live volumetric counter-drifting eerie mist banks + floating antique-gold & crimson spirit/ember motes
+     so dark historical shots play as living 30fps cinema rather than static stills.
 2. Signature `@yofukashi_misuteri` Typography (ZERO solid top banner boxes):
    - Scene 0 / Key Term Reveal Overlay (`中央大見出し` with Furigana Ruby `ルビ`):
      Dramatic blood-crimson bold Mincho (`ShipporiMinchoB1-ExtraBold`, `#E11D24`) + crisp ivory-white Mincho (`#F8FAFC`)
@@ -91,6 +94,23 @@ _MISUTERI_GRAIN = np.clip(
 # Strong-reference cache: key -> (raw_im_ref, oversized_uint8_rgb_ndarray)
 _OVERSIZED_CACHE: dict[tuple, tuple[Image.Image, np.ndarray]] = {}
 
+# Precomputed deterministic spirit/ember particles: (x0, y0, vy, amp_x, freq, phase, radius, kind, peak_alpha)
+_EMBER_RNG = np.random.default_rng(20261011)
+_MISUTERI_PARTICLES: tuple[tuple[float, float, float, float, float, float, int, str, float], ...] = tuple(
+    (
+        float(_EMBER_RNG.uniform(75.0, 1005.0)),
+        float(_EMBER_RNG.uniform(140.0, 1820.0)),
+        float(_EMBER_RNG.uniform(48.0, 96.0)),
+        float(_EMBER_RNG.uniform(22.0, 48.0)),
+        float(_EMBER_RNG.uniform(0.75, 1.55)),
+        float(_EMBER_RNG.uniform(0.0, math.tau)),
+        int(_EMBER_RNG.choice((4, 5, 6, 7, 9))),
+        "crimson" if i % 3 == 0 else "gold",
+        float(_EMBER_RNG.uniform(0.24, 0.48)),
+    )
+    for i in range(22)
+)
+
 
 def clamp(v: float, lo: float = 0.0, hi: float = 1.0) -> float:
     return max(lo, min(hi, float(v)))
@@ -99,6 +119,12 @@ def clamp(v: float, lo: float = 0.0, hi: float = 1.0) -> float:
 def ease(v: float) -> float:
     v = clamp(v)
     return v * v * (3.0 - 2.0 * v)
+
+
+def _motion_curve(u: float) -> float:
+    """Immediate strong-launch C1 camera curve (de/du = 1.35 at u=0, smooth settle, zero sluggish start)."""
+    t = clamp(u)
+    return 0.68 * t + 0.32 * (1.0 - ((1.0 - t) ** 2.1))
 
 
 @lru_cache(maxsize=1)
@@ -123,19 +149,132 @@ def _vignette_and_shade_arrays() -> tuple[np.ndarray, np.ndarray]:
     foot_t = np.clip((yy - 1040.0) / 840.0, 0.0, 1.0)
     foot_e = foot_t * foot_t * (3.0 - 2.0 * foot_t)
     top_t = np.clip(1.0 - yy / 240.0, 0.0, 1.0)
-    veil = np.clip(1.0 - 0.52 * foot_e - 0.18 * (top_t ** 1.5), 0.38, 1.0)[..., None].astype(np.float32)
+    veil = np.clip(1.0 - 0.50 * foot_e - 0.18 * (top_t ** 1.5), 0.38, 1.0)[..., None].astype(np.float32)
     return vig, veil
+
+
+@lru_cache(maxsize=1)
+def _mist_banks_lowres() -> tuple[np.ndarray, np.ndarray, np.ndarray]:
+    """Generate 2 seamlessly periodic organic wispy fog banks (`270x480` float32) + vertical mist envelope."""
+    mw, mh = 270, 480
+    yy, xx = np.mgrid[0:mh, 0:mw].astype(np.float32)
+    ux = (xx / float(mw)) * math.tau
+    uy = (yy / float(mh)) * math.tau
+
+    rng = np.random.default_rng(20261010)
+    bank_a = np.zeros((mh, mw), dtype=np.float32)
+    bank_b = np.zeros((mh, mw), dtype=np.float32)
+    for kx, ky, amp in ((1, 1, 0.42), (2, 1, 0.30), (3, 2, 0.22), (1, 3, 0.18), (4, 2, 0.12), (2, 4, 0.10)):
+        ph1, ph2 = float(rng.uniform(0, math.tau)), float(rng.uniform(0, math.tau))
+        ph3, ph4 = float(rng.uniform(0, math.tau)), float(rng.uniform(0, math.tau))
+        bank_a += amp * np.sin(kx * ux + ky * uy + ph1) * np.cos(kx * ux * 0.5 - ky * uy + ph2)
+        bank_b += amp * np.cos(kx * ux - ky * uy + ph3) * np.sin(kx * ux + ky * uy * 0.5 + ph4)
+
+    def _shape(b: np.ndarray) -> np.ndarray:
+        lo, hi = float(b.min()), float(b.max())
+        n = (b - lo) / max(1e-5, hi - lo)
+        # Carve clear dark air pockets between billowing fog tendrils
+        return (np.clip((n - 0.34) / 0.66, 0.0, 1.0) ** 1.45).astype(np.float32)
+
+    # Vertical envelope: eerie low/mid rolling mist (strongest across y = 380..1760)
+    yn = yy[:, 0] / float(mh)
+    env_1d = np.clip(np.sin(np.clip((yn - 0.12) / 0.84, 0.0, 1.0) * math.pi), 0.0, 1.0) ** 1.15
+    env_2d = env_1d[:, None].astype(np.float32)
+    return _shape(bank_a), _shape(bank_b), env_2d
+
+
+def _subpixel_roll_2d(arr: np.ndarray, dx: float, dy: float) -> np.ndarray:
+    """Sub-pixel bilinear periodic scroll of a 2D float32 mist bank (0.00px stepping jitter)."""
+    h, w = arr.shape
+    sx = dx % w
+    sy = dy % h
+    ix, iy = int(math.floor(sx)), int(math.floor(sy))
+    fx, fy = float(sx - ix), float(sy - iy)
+    r00 = np.roll(np.roll(arr, iy, axis=0), ix, axis=1)
+    r01 = np.roll(r00, 1, axis=1)
+    r10 = np.roll(r00, 1, axis=0)
+    r11 = np.roll(r10, 1, axis=1)
+    top = r00 * (1.0 - fx) + r01 * fx
+    bot = r10 * (1.0 - fx) + r11 * fx
+    return top * (1.0 - fy) + bot * fy
+
+
+@lru_cache(maxsize=24)
+def _particle_sprite(radius: int, kind: str) -> Image.Image:
+    sz = radius * 6 + 6
+    c = sz * 0.5
+    yy, xx = np.mgrid[0:sz, 0:sz].astype(np.float32)
+    d2 = ((xx - c) ** 2 + (yy - c) ** 2) / max(1.0, float(radius * radius))
+    core = np.exp(-0.5 * d2 * 2.1)
+    halo = 0.48 * np.exp(-0.5 * d2 * 0.36)
+    alpha = np.clip((core + halo) * 255.0, 0.0, 255.0).astype(np.uint8)
+    rgba = np.zeros((sz, sz, 4), dtype=np.uint8)
+    if kind == "crimson":
+        rgba[..., 0] = 255
+        rgba[..., 1] = np.clip(82.0 + 115.0 * core, 0, 255).astype(np.uint8)
+        rgba[..., 2] = np.clip(64.0 + 95.0 * core, 0, 255).astype(np.uint8)
+    else:  # antique gold spirit mote
+        rgba[..., 0] = 255
+        rgba[..., 1] = np.clip(206.0 + 44.0 * core, 0, 255).astype(np.uint8)
+        rgba[..., 2] = np.clip(118.0 + 105.0 * core, 0, 255).astype(np.uint8)
+    rgba[..., 3] = alpha
+    return Image.fromarray(rgba, "RGBA")
+
+
+def _apply_live_mist_and_embers(comp_u8: np.ndarray, moment: float, shot_idx: int) -> Image.Image:
+    """Composite volumetric counter-drifting eerie mist + rising spirit/ember particles onto `1080x1920` RGB."""
+    bank_a, bank_b, env_2d = _mist_banks_lowres()
+    # Low-res bank is 1/4 screen size (270x480 -> 1080x1920), so 16.5 lowres px/s = 66 full-res px/s!
+    dir_sign = 1.0 if (shot_idx % 2 == 0) else -1.0
+    m1 = _subpixel_roll_2d(bank_a, dx=moment * 16.5 * dir_sign + shot_idx * 47.0, dy=-moment * 3.4)
+    m2 = _subpixel_roll_2d(bank_b, dx=-moment * 11.8 * dir_sign + shot_idx * 83.0, dy=-moment * 5.1)
+    pulse = 0.90 + 0.10 * math.sin(moment * 1.25 + shot_idx)
+    mist_low = np.clip((0.62 * m1 + 0.52 * m2) * env_2d * pulse, 0.0, 1.0).astype(np.float32)
+
+    if _cv2 is not None:
+        mist_full = _cv2.resize(mist_low, (W, H), interpolation=_cv2.INTER_LINEAR)[..., None]
+    else:
+        mist_full = np.asarray(
+            Image.fromarray(np.clip(mist_low * 255.0, 0, 255).astype(np.uint8), "L").resize((W, H), Image.Resampling.BILINEAR),
+            dtype=np.float32,
+        )[..., None] / 255.0
+
+    # Moonlit slate-silver eerie fog screen blend (peak ~21% opacity in fog tendrils)
+    fog_alpha = mist_full * 0.21
+    fog_color = np.array([184.0, 204.0, 226.0], dtype=np.float32)
+    blended = comp_u8.astype(np.float32) * (1.0 - fog_alpha) + fog_color * fog_alpha
+    frame_rgba = Image.fromarray(np.clip(np.round(blended), 0, 255).astype(np.uint8), "RGB").convert("RGBA")
+
+    # Composite rising antique-gold & crimson spirit/ember motes
+    p_lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    span_y = 1740.0
+    for idx_p, (x0, y0, vy, amp_x, freq, ph, rad, kind, peak_a) in enumerate(_MISUTERI_PARTICLES):
+        y = 90.0 + ((y0 - 90.0 - vy * moment + shot_idx * 137.0) % span_y)
+        x = x0 + math.sin(moment * freq + ph + idx_p * 0.4) * amp_x
+        twinkle = 0.72 + 0.28 * math.sin(moment * (freq * 1.9) + ph)
+        edge_fade = min(clamp((y - 90.0) / 140.0), clamp((1830.0 - y) / 140.0))
+        eff_a = peak_a * twinkle * edge_fade
+        if eff_a <= 0.02:
+            continue
+        sp = _particle_sprite(rad, kind)
+        sp_arr = np.array(sp, dtype=np.uint8, copy=True)
+        sp_arr[..., 3] = (sp_arr[..., 3].astype(np.float32) * eff_a).astype(np.uint8)
+        mote = Image.fromarray(sp_arr, "RGBA")
+        dx = max(0, min(W - mote.width, int(round(x - mote.width * 0.5))))
+        dy = max(0, min(H - mote.height, int(round(y - mote.height * 0.5))))
+        p_lay.alpha_composite(mote, (dx, dy))
+
+    frame_rgba.alpha_composite(p_lay)
+    return frame_rgba.convert("RGB")
 
 
 def _grade_dark_mystery(img: Image.Image) -> Image.Image:
     """Subtle `@yofukashi_misuteri` dark atmospheric color grading (deep shadows, slate-cool mist undertone, rich gold)."""
     rgb = img.convert("RGB")
     arr = np.asarray(rgb, dtype=np.float32)
-    # Gentle S-curve shadow deepening while keeping highlights (lanterns, moonlight, moats) crisp
     norm = arr / 255.0
     curved = np.clip(norm * (0.88 + 0.16 * norm) - 0.015, 0.0, 1.0)
     out = curved * 255.0
-    # Subtle atmospheric dark-cinema color balance: slightly cool deep shadows, natural warm highlights
     luma = 0.299 * out[..., 0] + 0.587 * out[..., 1] + 0.114 * out[..., 2]
     shadow_w = np.clip(1.0 - luma / 145.0, 0.0, 1.0)
     out[..., 0] = np.clip(out[..., 0] - 2.5 * shadow_w, 0.0, 255.0)
@@ -153,8 +292,8 @@ def _grade_dark_mystery(img: Image.Image) -> Image.Image:
 
 def _get_oversized_graded(raw_im: Image.Image, fx_x: float = 0.5, fx_y: float = 0.48,
                           cacheable: bool = True) -> np.ndarray:
-    """Grade once & LANCZOS-scale once to 1.24x (`1340x2380`), caching `(raw_im, ndarray)` with strong ref."""
-    tw, th = int(round(W * 1.24)), int(round(H * 1.24))
+    """Grade once & LANCZOS-scale once to 1.42x (`1534x2726`) for bold `+28..34%` zoom + diagonal pan headroom."""
+    tw, th = int(round(W * 1.42)), int(round(H * 1.42))
     key = (id(raw_im), raw_im.size, tw, th, round(fx_x, 3), round(fx_y, 3))
     if cacheable and key in _OVERSIZED_CACHE:
         cached_src, cached_arr = _OVERSIZED_CACHE[key]
@@ -178,8 +317,9 @@ def _get_oversized_graded(raw_im: Image.Image, fx_x: float = 0.5, fx_y: float = 
     return arr
 
 
-def _render_shot_at(photo, u: float, shot_idx: int) -> Image.Image:
-    """Render 100% full-bleed `1080x1920` dark-cinema frame with single-pass float32 `cv2.warpAffine` Ken Burns."""
+def _render_shot_at(photo, u: float, shot_idx: int, moment: float | None = None) -> Image.Image:
+    """Render 100% full-bleed `1080x1920` dark-cinema frame with bold `+28..34%` single-pass float32 `cv2.warpAffine`
+    camera motion + live drifting eerie mist & floating spirit/ember motes."""
     if photo is None:
         return Image.new("RGB", (W, H), (8, 10, 15))
 
@@ -193,7 +333,7 @@ def _render_shot_at(photo, u: float, shot_idx: int) -> Image.Image:
     else:
         raw_im = photo.image
 
-    fx_x, fx_y = getattr(photo, "focus", (0.5, 0.46))
+    fx_x, fx_y = getattr(photo, "focus", (0.5, 0.48))
     over_arr = _get_oversized_graded(raw_im, fx_x, fx_y, cacheable=not is_live)
     sh_h, sw_w = over_arr.shape[:2]
     sw, sh = float(sw_w), float(sh_h)
@@ -201,26 +341,34 @@ def _render_shot_at(photo, u: float, shot_idx: int) -> Image.Image:
     mv_raw = (getattr(photo, "move", "") or "").strip().lower()
     mv = MOVE_ALIASES.get(mv_raw) or MOVES_CYCLE[shot_idx % len(MOVES_CYCLE)]
 
-    # Smooth C1 velocity blend (9.5% - 12.8% strong push/pan, zero start/end stutter)
-    ez = 0.26 * clamp(u) + 0.74 * ease(u)
+    # Strong immediate-velocity motion curve (`+28% .. +34%` zoom + `11% .. 16%` diagonal/vertical pan)
+    ez = _motion_curve(u)
     if mv == "pull":
-        z_a, z_b = 1.124, 1.000
-        ax, ay, bx, by = 0.500, 0.480, 0.500, 0.506
+        # Dramatic 33.5% high-altitude pull-back reveal + 12% vertical/diagonal glide
+        z_a, z_b = 1.335, 1.000
+        ax, ay, bx, by = 0.522, 0.432, 0.490, 0.548
     elif mv == "pan_right":
-        z_a, z_b = 1.096, 1.128
-        ax, ay, bx, by = 0.456, 0.494, 0.544, 0.486
+        # Bold +29% zoom combined with 16% diagonal left-to-right sweep
+        z_a, z_b = 1.045, 1.335
+        ax, ay, bx, by = 0.415, 0.548, 0.585, 0.436
     elif mv == "pan_left":
-        z_a, z_b = 1.096, 1.128
-        ax, ay, bx, by = 0.544, 0.494, 0.456, 0.486
+        z_a, z_b = 1.045, 1.335
+        ax, ay, bx, by = 0.585, 0.548, 0.415, 0.436
     elif mv == "rise":
-        z_a, z_b = 1.095, 1.125
-        ax, ay, bx, by = 0.500, 0.538, 0.500, 0.462
+        z_a, z_b = 1.035, 1.325
+        ax, ay, bx, by = 0.482, 0.582, 0.518, 0.418
     elif mv == "fall":
-        z_a, z_b = 1.095, 1.125
-        ax, ay, bx, by = 0.500, 0.462, 0.500, 0.538
-    else:  # "push" (+12.4% strong-push Ken Burns)
-        z_a, z_b = 1.000, 1.124
-        ax, ay, bx, by = 0.500, 0.508, 0.500, 0.478
+        z_a, z_b = 1.035, 1.325
+        ax, ay, bx, by = 0.518, 0.418, 0.482, 0.582
+    else:  # "push" (+31.5% .. +33.0% deep dramatic push-in + 12.5% vertical/diagonal pan!)
+        if shot_idx % 2 == 1:
+            # Diagonal deep push onto focal relic/chamber (e.g. golden armor & lantern)
+            z_a, z_b = 1.000, 1.330
+            ax, ay, bx, by = 0.458, 0.442, 0.548, 0.554
+        else:
+            # Deep overhead/frontal plunge into forbidden sanctuary
+            z_a, z_b = 1.000, 1.315
+            ax, ay, bx, by = 0.506, 0.558, 0.488, 0.434
 
     cw_a, ch_a = sw / z_a, sh / z_a
     cw_b, ch_b = sw / z_b, sh / z_b
@@ -253,8 +401,9 @@ def _render_shot_at(photo, u: float, shot_idx: int) -> Image.Image:
         )
 
     vig, veil = _vignette_and_shade_arrays()
-    comp = np.clip(np.round(warped.astype(np.float32) * vig * veil), 0, 255).astype(np.uint8)
-    return Image.fromarray(comp, "RGB")
+    comp_u8 = np.clip(np.round(warped.astype(np.float32) * vig * veil), 0, 255).astype(np.uint8)
+    eff_t = float(moment) if moment is not None else (shot_idx * 4.5 + u * 4.2)
+    return _apply_live_mist_and_embers(comp_u8, eff_t, shot_idx)
 
 
 def _normalize_ruby_pairs(title: str, ruby_spec) -> tuple[tuple[str, str], ...]:
@@ -289,12 +438,10 @@ def _cached_center_reveal_layer(lead: str, title: str, ruby_pairs: tuple[tuple[s
         return layer
 
     font_path = _mincho_font_path()
-    # 1. Fit main blood-crimson title (84–94px) strictly inside SAFE_MAX_W (cx=540 -> x within 140..915 < 920)
     t_sz = 92 if len(title) <= 6 else (82 if len(title) <= 8 else 70)
     while t_sz > 46 and title and measure_text(title, font_path, t_sz) > SAFE_MAX_W - 24:
         t_sz -= 2
 
-    # 2. Fit optional ivory-white upper lead (48–54px)
     l_sz = 50
     while l_sz > 34 and lead and measure_text(lead, font_path, l_sz) > SAFE_MAX_W - 16:
         l_sz -= 2
@@ -317,12 +464,10 @@ def _cached_center_reveal_layer(lead: str, title: str, ruby_pairs: tuple[tuple[s
             shadow_blur=8.0, shadow_offset=(0, 3), shadow_alpha=195, pad=20,
         )
 
-    # Vertical anchor centered in y ~ 755..915 (`final_step_15.png` exact center-stage hook zone)
     has_ruby = bool(ruby_pairs and title)
     title_yc = 874 if lead_im is not None else 846
     lead_yc = (title_yc - (124 if has_ruby else 96)) if lead_im is not None else 756
 
-    # 3. Soft dark radial shadow glow (`final_step_15.png` eerie dark crimson-black halo behind text)
     glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     gd = ImageDraw.Draw(glow, "RGBA")
     glow_w = max(
@@ -339,22 +484,18 @@ def _cached_center_reveal_layer(lead: str, title: str, ruby_pairs: tuple[tuple[s
     glow = glow.filter(ImageFilter.GaussianBlur(radius=22.0))
     layer = Image.alpha_composite(layer, glow)
 
-    # 4. Composite optional upper lead
     if lead_im is not None:
         lx = int(round(SAFE_CX - lead_im.width * 0.5))
         ly = int(round(lead_yc - lead_im.height * 0.5))
         layer.alpha_composite(lead_im, (lx, ly))
 
-    # 5. Composite main blood-crimson title & precision Furigana Ruby (`ルビ`) above matching Kanji spans
     if title_im is not None:
         tx = int(round(SAFE_CX - title_im.width * 0.5))
         ty = int(round(title_yc - title_im.height * 0.5))
         layer.alpha_composite(title_im, (tx, ty))
 
         if has_ruby:
-            # Exact glyph origin inside `title_im` matches `pad + stroke_width` in `skia_text.render_japanese_line_rgba`
             glyph_x0 = tx + float(title_pad + title_sw)
-            # Tight top visible pixel of `title_im` so Furigana sits cleanly 4px above the Kanji strokes
             tbbox = title_im.getbbox()
             kanji_top_y = ty + (tbbox[1] if tbbox else title_pad)
             base_r_sz = max(25, min(33, int(round(t_sz * 0.35))))
@@ -373,7 +514,6 @@ def _cached_center_reveal_layer(lead: str, title: str, ruby_pairs: tuple[tuple[s
                     r_sz -= 1
 
                 raw_rw = measure_text(ruby_txt, font_path, r_sz)
-                # Japanese typographic ruby alignment (均等割り付け): gently space furigana across multi-kanji compounds
                 if len(ruby_txt) >= 2 and raw_rw < span_w * 0.84:
                     extra_gap = min(r_sz * 0.30, (span_w * 0.86 - raw_rw) / max(1, len(ruby_txt) - 1))
                     char_ims = []
@@ -428,12 +568,10 @@ def _segment_misuteri_row(row_text: str, keywords: tuple[str, ...]) -> tuple[tup
     n = len(row_text)
     cols = [IVORY_WHITE] * n
 
-    # 1. Antique gold `#FFCF56` on numbers, years, eras, measurements
     for m in MISUTERI_GOLD_RE.finditer(row_text):
         for i in range(m.start(), m.end()):
             cols[i] = GOLD_NUM
 
-    # 2. Crimson `#F04438` on mystery/taboo keywords (keeping pure-numeric keywords in antique gold)
     crimson_terms = list(MISUTERI_DEFAULT_CRIMSON_TERMS)
     for kw in keywords:
         k_clean = (kw or "").strip()
@@ -459,7 +597,6 @@ def _segment_misuteri_row(row_text: str, keywords: tuple[str, ...]) -> tuple[tup
 def _cached_subtitle_rows(raw_caption: str, keywords: tuple[str, ...]) -> tuple[int, tuple[Image.Image, ...]]:
     """Wrap via `jp_wrap` without `。、`, auto-fit `58–62px` `ShipporiMinchoB1-ExtraBold` inside `x = 120..920`."""
     font_path = _mincho_font_path()
-    # Split mid-chunk sentence periods into separate rows before stripping punctuation so sentences never glue together
     expanded_raw = re.sub(r"[。．]+(?=\S)", "\n", raw_caption or "")
     pre_rows = [_strip_subtitle_punct(r) for r in expanded_raw.splitlines() if _strip_subtitle_punct(r)]
     flat = " ".join(pre_rows).strip()
@@ -486,7 +623,6 @@ def _cached_subtitle_rows(raw_caption: str, keywords: tuple[str, ...]) -> tuple[
     while sz > 42 and any(measure_text(r, font_path, sz) > SAFE_MAX_W - 20 for r in rows):
         sz -= 2
 
-    # stroke_width=6.0 in skia_text -> 12.0px round-join outer black stroke!
     row_ims = tuple(
         render_multicolor_line_rgba(
             _segment_misuteri_row(r, keywords),
@@ -507,7 +643,6 @@ def draw_misuteri_subtitle(frame_rgb: Image.Image, caption_text: str, keywords: 
 
     line_step = sz + 18
     n_rows = len(row_ims)
-    # Keep bottom strictly < 1445 (< 1460 safe zone) and well below center reveal (y ~ 760..920)
     block_yc = 1286 if n_rows <= 2 else 1272
     first_yc = block_yc - int(round((n_rows - 1) * line_step * 0.5))
 
@@ -576,7 +711,6 @@ def _build_shot_timeline(beats, photos: dict, intervals: list[tuple[float, float
             shots.append((ta, max(ta + 0.05, tb), ph, s_idx, global_sh_idx))
             global_sh_idx += 1
 
-    # Close inter-shot/inter-scene gaps so frames never blink black or jump on pauses
     closed = []
     for i, (ta, tb, ph, s_idx, g_idx) in enumerate(shots):
         if i == 0:
@@ -610,9 +744,8 @@ def encode_misuteri(beats, release, photos, demo, intervals, captions, wav: Path
                 break
         ta, tb, ph, s_idx, g_idx = shots[sh_i]
         u = clamp((moment - ta) / max(0.08, tb - ta))
-        frame = _render_shot_at(ph, u, g_idx)
+        frame = _render_shot_at(ph, u, g_idx, moment=moment)
 
-        # Scene 0 / Major Artifact Reveal Center Overlay (`中央大見出し` + Furigana `ルビ`), auto-fading cleanly
         lead, title, ruby_pairs = _resolve_scene_reveal(s_idx, scene_misuteris, release)
         if lead or title:
             sc_start, sc_end = intervals[s_idx] if s_idx < len(intervals) else (ta, tb)
@@ -626,7 +759,6 @@ def encode_misuteri(beats, release, photos, demo, intervals, captions, wav: Path
                 rgba.alpha_composite(rev_lay)
                 frame = rgba.convert("RGB")
 
-        # 100% solid-opacity narration subtitles (ZERO fade-in alpha blink, ZERO vertical bounce, held across pauses)
         if captions:
             c_i = 0
             for idx, cap in enumerate(captions):
@@ -674,7 +806,7 @@ def stills_misuteri(beats, release, photos, out: Path) -> None:
         sphotos = (photos or {}).get(s_idx) or [None]
         lead, title, ruby_pairs = _resolve_scene_reveal(s_idx, scene_misuteris, release)
         for p_i, ph in enumerate(sphotos):
-            frame = _render_shot_at(ph, 0.45, shot_num)
+            frame = _render_shot_at(ph, 0.45, shot_num, moment=shot_num * 4.2 + 1.8)
             if lead or title:
                 rgba = frame.convert("RGBA")
                 rgba.alpha_composite(_cached_center_reveal_layer(lead, title, ruby_pairs))
@@ -695,6 +827,6 @@ def stills_misuteri(beats, release, photos, out: Path) -> None:
     close_clips()
     sheet.save(out / "sheet.jpg", quality=88)
     (out / "edits.md").write_text(
-        "# Dark Historical-Mystery 9:16 Cinema + Furigana Ruby Reveal (style: misuteri — Kênh 10)\n",
+        "# Dark Historical-Mystery 9:16 Living Cinema (+30% warpAffine + Mist & Embers, style: misuteri — Kênh 10)\n",
         encoding="utf-8",
     )
