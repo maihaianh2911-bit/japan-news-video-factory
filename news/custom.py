@@ -3752,7 +3752,8 @@ def k1_safety_problems(data, extra_text=""):
                 if len(scenes) < 6:
                     problems.append(f'Channel 1 ("magazine" v3.0) requires >= 6 dramatic scenes, got {len(scenes)}')
                 first_lines = scenes[0].get("lines") or []
-                max_h0_chars = 45 if v4_1_k1 else 48
+                v5_k1 = str(data.get("date") or "") >= "2026-12-31"
+                max_h0_chars = 56 if v5_k1 else (45 if v4_1_k1 else 48)
                 if not (first_lines and isinstance(first_lines[0], dict) and first_lines[0].get("quote")):
                     problems.append('scene 1, line 1: Channel 1 ("magazine") requires "quote": true on the 0.0s opening hook line')
                 else:

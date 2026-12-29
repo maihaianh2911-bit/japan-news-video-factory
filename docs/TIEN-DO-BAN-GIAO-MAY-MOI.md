@@ -17,7 +17,7 @@ python tools/setup_local.py --check
 
 ## 2. Danh Mục 14 Kênh `Cinema v5.0` Đã Khóa Cứng & Dọn Sạch Tài Liệu Cũ
 
-Toàn bộ tài liệu của 7 kênh tạp học cũ đã nghỉ hưu (`KENH-02..04`, `KENH-06..09`, cùng bản cũ `URA-MONEY`, `JINJA`, `TABI`, `14-KICH-BAN-CHUAN-VIRAL-2026-12-28`) đã được `git rm` sạch `100%`. Hệ thống vận hành chính thức gồm:
+Toàn bộ tài liệu của 7 kênh tạp học cũ đã nghỉ hưu (`KENH-02..04`, `KENH-06..09`, cùng bản cũ `URA-MONEY`, `JINJA`, `TABI`, `14-KICH-BAN-CHUAN-VIRAL-2026-12-28`) đã được `git rm` sạch `100%`. Nguyên văn **14 kịch bản mẫu chuẩn Vàng đã duyệt trực tiếp** cho toàn bộ 14 kênh được khóa cứng tại [`docs/14-KICH-BAN-MAU-DA-DUYET-V5.md`](14-KICH-BAN-MAU-DA-DUYET-V5.md). Hệ thống vận hành chính thức gồm:
 
 ### A. 7 Kênh Short Content Tự Xây (`9:16` `1080×1920 @ 30fps`, `62 – 74s`)
 1. **K01 (`style: "magazine"`, `VOICEVOX:青山龍星`)** — [`docs/KENH-01-KOSHITSU-SEIJIKA.md`](KENH-01-KOSHITSU-SEIJIKA.md): Hoàng thất & Toàn bộ Thủ tướng – Chính trị gia Nhật Bản từ thời có máy ảnh (`1860s – 2020s`); mở `0.0s` cận mặt + thẻ định danh đỏ `era` + câu dẫn dựng xung đột quyền lực → tung `「quote」` knock-out ở Cảnh 2/3.

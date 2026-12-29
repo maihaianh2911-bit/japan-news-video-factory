@@ -15,6 +15,7 @@ Từ ngày **29/12/2026**, toàn bộ hệ thống sản xuất được tinh g�
 - **7 Kênh Short Tự Xây (`9:16` `1080×1920 @ 30fps`, `62 – 74 giây`)**: `K01`, `K05`, `K10`, `K11`, `K12`, `K13`, `K14`.
 - **2 Kênh Phim Tài Liệu Lịch Sử Dài Tự Xây (`16:9` `1920×1080 @ 30fps`, `7.5 – 8.5 phút` + Bìa Dọc `9:16`)**: `Long-01 日本史`, `Long-02 世界史`.
 - **5 Kênh Transformative Commentary Reup (`9:16` `1080×1920 @ 30fps`, Cloud/Local `reup_pipeline.py`)**: `Reup 1..5`.
+- **14 Kịch Bản Mẫu Chuẩn Vàng Đã Duyệt (`9 Content + 5 Reup`)**: [`docs/14-KICH-BAN-MAU-DA-DUYET-V5.md`](docs/14-KICH-BAN-MAU-DA-DUYET-V5.md).
 
 > **CẢNH BÁO QUAN TRỌNG**: Toàn bộ tài liệu của 7 kênh tự xây cũ đã nghỉ hưu (`KENH-02-KAGAKU`, `KENH-03-JINTAI`, `KENH-04-YASEI`, `KENH-06-SHOWA-CINEMA`, `KENH-07-OKANE`, `KENH-08-EDO`, `KENH-09-SHOKU` cùng các bản cũ `KENH-05-URA-MONEY`, `KENH-10-JINJA`, `KENH-11-TABI`, `14-KICH-BAN-CHUAN-VIRAL-2026-12-28`) đã được xóa sạch khỏi `docs/` để AI không bao giờ đọc nhầm luật cũ.
 

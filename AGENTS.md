@@ -6,7 +6,7 @@
    - Đọc bộ tài liệu gốc trước khi làm việc:
      1. [`CLAUDE.md`](CLAUDE.md) — Kiến trúc kỹ thuật tổng thể `Cinema v5.0`, lệnh cài đặt GPU 1 lệnh `python tools/setup_local.py`, quy trình dựng Cloud & Local.
      2. [`docs/DANH-SACH-KENH-TIKTOK-VIRAL-14-KENH.md`](docs/DANH-SACH-KENH-TIKTOK-VIRAL-14-KENH.md) — Bảng tổng hợp 14 kênh (`9 Content + 5 Reup`), kênh TikTok Nhật triệu view đối chiếu, giọng đọc và thông số Safe-Zone.
-     3. [`docs/BO-LUAT-KICH-BAN-14-KENH-V4.md`](docs/BO-LUAT-KICH-BAN-14-KENH-V4.md) & [`docs/BO-LUAT-HINH-ANH-14-KENH-V4.md`](docs/BO-LUAT-HINH-ANH-14-KENH-V4.md) — Bộ luật viết kịch bản bản xứ & đạo diễn khung hình chuẩn `Cinema v5.0`.
+     3. [`docs/BO-LUAT-KICH-BAN-14-KENH-V4.md`](docs/BO-LUAT-KICH-BAN-14-KENH-V4.md), [`docs/BO-LUAT-HINH-ANH-14-KENH-V4.md`](docs/BO-LUAT-HINH-ANH-14-KENH-V4.md) & [`docs/14-KICH-BAN-MAU-DA-DUYET-V5.md`](docs/14-KICH-BAN-MAU-DA-DUYET-V5.md) — Bộ luật viết kịch bản bản xứ, đạo diễn khung hình & **14 kịch bản mẫu chuẩn Vàng đã được chủ kênh duyệt khóa cứng (`29/12/2026`)**.
      4. [`docs/TIEN-DO-BAN-GIAO-MAY-MOI.md`](docs/TIEN-DO-BAN-GIAO-MAY-MOI.md) — Trạng thái bàn giao hạ tầng `Cinema v5.0`.
 
 2. **Danh Mục 9 Kênh Content Tự Xây (`7 Short 9:16` + `2 Long 16:9` — `270` Chủ Đề Bất Hủ = `30` Bài/Kênh)**:
