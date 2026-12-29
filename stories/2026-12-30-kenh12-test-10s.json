@@ -1,0 +1,97 @@
+{
+  "stage": "render",
+  "trial": true,
+  "date": "2026-12-30",
+  "title": "【10秒テスト】ケンカしない夫婦ほど、ある日突然別れる本当の理由",
+  "source": "家族・夫婦関係心理学（サイレント失望・ゴットマン夫婦研究）",
+  "style": "kotoba",
+  "kicker": "心理の窓",
+  "speaker": "aivis:まお/おちつき",
+  "masthead": "ケンカしない夫婦ほど\nある日突然別れる\n本当の理由",
+  "keywords": [
+    "危険です",
+    "生返事",
+    "共通点"
+  ],
+  "pace": {
+    "speed": 1.15,
+    "line_pause": 0.2,
+    "scene_pause": 0.34
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": false,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/kotoba-modern-rhodes.mp3",
+    "file:stories/media/assets/kotoba_book_base.jpg",
+    "file:stories/media/2026-12-30-kenh12-test-10s/shot_01.jpg",
+    "file:stories/media/2026-12-30-kenh12-test-10s/shot_02.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.26
+  },
+  "scenes": [
+    {
+      "label": "本の表紙フック",
+      "lines": [
+        {
+          "text": "「うちはケンカしないから円満」と思う人ほど危険です。",
+          "say": "うちはケンカしないからえんまんと、おもうひとほどきけんです。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "2-1",
+          "move": "push-in",
+          "depth": false
+        }
+      ]
+    },
+    {
+      "label": "食卓のスマホと生返事",
+      "lines": [
+        {
+          "text": "夫がスマホを見ながら生返事をしても、妻は黙っています。",
+          "say": "おっとがスマホをみながらなまへんじをしても、つまはだまっています。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "3-1",
+          "move": "push-in",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "label": "台所の小さなため息",
+      "lines": [
+        {
+          "text": "ただ静かに皿を下げ、台所で小さく息を吐くだけです。",
+          "say": "ただしずかにさらをさげ、だいどころでちいさくいきをはくだけです。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "4-1",
+          "move": "pull-back",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.3
+          ]
+        }
+      ]
+    }
+  ],
+  "review": "3/3"
+}
