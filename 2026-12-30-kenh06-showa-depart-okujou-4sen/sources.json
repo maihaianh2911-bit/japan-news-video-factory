@@ -1,0 +1,324 @@
+{
+  "demo": false,
+  "duration_seconds": 69.49,
+  "release": {
+    "url": "",
+    "published": "2026-12-30",
+    "publisher": "昭和の百貨店文化史アーカイブ・屋上遊園地および大食堂記録資料",
+    "title": "日曜のお出かけが特別だった「昭和のデパート」…屋上の100円パンダカーと旗が立ったお子様ランチの記憶4選"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.mp4",
+      "creator": "Roger W / Wikimedia Commons (CC BY-SA 2.0)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:100yen-S32.jpg",
+      "title": "100yen-S32.jpg",
+      "creator": "As6673",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_13.mp4",
+      "creator": "Kawagoeleo / Wikimedia Commons (CC BY-SA 3.0)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Food_samples_1.jpg",
+      "title": "Food samples 1.jpg",
+      "creator": "Lombroso",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_09.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Creamsoda_Ueshima1.jpg",
+      "title": "Creamsoda Ueshima1.jpg",
+      "creator": "Totti",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_10.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_11.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Foodsample2.jpg",
+      "title": "Foodsample2.jpg",
+      "creator": "C121749n",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Food_samples_3.jpg",
+      "title": "Food samples 3.jpg",
+      "creator": "Lombroso",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_12.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "よそ行きの服の日曜日",
+      "headline": "家族でおめかしして向かった夢の百貨店",
+      "lines": [
+        "日曜日に一番いい服を着て出かけた、昭和の「デパート」の空気を覚えていますか？"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "にちようびにいちばんいいふくをきてでかけた、しょうわのデパートのくうきをおぼえていますか？"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "昭和45〜60年代",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "1. エレベーターガール",
+      "headline": "白い手袋と澄んだ案内アナウンス",
+      "lines": [
+        "1つ目は、帽子と白い手袋姿で迎えてくれたエレベーターガールのお姉さんです。",
+        "扉の上の半円の針がゆっくり動くのを、背伸びして見上げていました。",
+        "「上へ参ります」という澄んだ声が合図でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ひとつめは、ぼうしとしろいてぶくろすがたでむかえてくれたエレベーターガールのおねえさんです。",
+        "とびらのうえのはんえんのはりがゆっくりうごくのを、せのびしてみあげていました。",
+        "うえへまいりますというすんだこえがあいずでした。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "1つ目の記憶",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "2. 屋上遊園地と100円遊具",
+      "headline": "青空の下のミニ観覧車とパンダカー",
+      "lines": [
+        "2つ目は、重たい扉を開けると青空が広がっていた「屋上遊園地」です。",
+        "100円玉を1枚入れると、音楽と一緒にパンダの乗り物がゆっくり動き出します。",
+        "小さな観覧車やポップコーンの甘い匂いに、時間を忘れてはしゃぎました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ふたつめは、おもたいとびらをあけるとあおぞらがひろがっていたおくじょうゆうえんちです。",
+        "ひゃくえんだまをいちまいいれると、おんがくといっしょにパンダのりものがゆっくりうごきだします。",
+        "ちいさなかんらんしゃやポップコーンのあまいにおいに、じかんをわすれてはしゃぎました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "2つ目の記憶",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:100yen-S32.jpg",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "3. 大食堂のサンプルケース",
+      "headline": "ガラス越しに顔をくっつけた蝋サンプル",
+      "lines": [
+        "3つ目は、最上階の大食堂にずらりと並んだガラスの食品サンプルです。",
+        "空中に浮いたフォークのナポリタンや、緑色のクリームソーダに目を奪われました。",
+        "先にレジで色とりどりの食券を買う瞬間から、胸が高鳴っていたものです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "みっつめは、さいじょうかいのだいしょくどうにずらりとならんだガラスのしょくひんサンプルです。",
+        "くうちゅうにういたフォークのナポリタンや、みどりいろのクリームソーダにめをうばわれました。",
+        "さきにレジでいろとりどりのしょっけんをかうしゅんかんから、むねがたかなっていたものです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "3つ目の記憶",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Food_samples_1.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Food_samples_1.jpg",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Creamsoda_Ueshima1.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "4. 旗が立ったお子様ランチ",
+      "headline": "銀色の皿と小さな日の丸の旗",
+      "lines": [
+        "そして4つ目が、チキンライスの山に小さな旗が立った「お子様ランチ」です。",
+        "ハンバーグと赤いウインナー、おまけの小さなおもちゃが宝物に見えました。",
+        "銀色のコップの冷たいお水さえ、特別に感じた不思議。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そしてよっつめが、チキンライスのやまにちいさなはたがたったおこさまランチです。",
+        "ハンバーグとあかいウインナー、おまけのちいさなおもちゃがたからものにみえました。",
+        "ぎんいろのコップのつめたいおみずさえ、とくべつにかんじたふしぎ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "4つ目の記憶",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Foodsample2.jpg",
+        "https://commons.wikimedia.org/wiki/File:Food_samples_3.jpg"
+      ]
+    },
+    {
+      "label": "紙袋を抱えた帰り道",
+      "headline": "1階の量り売りお菓子と帰り道",
+      "lines": [
+        "帰り際に1階の回るお菓子売り場で、100グラムだけ買ってもらうのも楽しみでした。",
+        "家族でデパートへ出かけた日曜日、あなたが一番ワクワクした売り場は何階でしたか？"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "かえりぎわにいっかいのまわるおかしうりばで、ひゃくグラムだけかってもらうのもたのしみでした。",
+        "かぞくでデパートへでかけたにちようび、あなたがいちばんワクワクしたうりばはなんかいでしたか？"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "日曜夕方の記憶",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    }
+  ]
+}
