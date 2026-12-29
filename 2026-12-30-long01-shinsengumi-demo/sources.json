@@ -34,6 +34,14 @@
     },
     {
       "page": "",
+      "title": "04_toba_fushimi_nishikie.jpg",
+      "creator": "『山城国伏見下鳥羽合戦之図』LACMA蔵 / Public Domain (Wikimedia Commons)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
       "title": "06_kyoto_toba_3d_relief.jpg",
       "creator": "国土地理院 数値標高モデル（DEM）・航空写真より立体地形図作成",
       "license": "",
@@ -100,6 +108,7 @@
       "voice_roles": [],
       "image_url": "",
       "image_urls": [
+        "",
         "",
         ""
       ]
