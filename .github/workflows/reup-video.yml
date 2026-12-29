@@ -1,0 +1,264 @@
+name: Reup Cloud Video
+
+run-name: "reup ${{ inputs.mode }} · ${{ inputs.job_id }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      job_id:
+        description: 'Unique ASCII job slug (e.g. 2026-12-30-reup1-good-doctor-01)'
+        required: true
+        type: string
+      mode:
+        description: 'transcribe (fast pass ~40-60s) or render (1080x1920 Japanese render ~60-120s)'
+        required: true
+        type: choice
+        options: [transcribe, render]
+        default: transcribe
+      start_sec:
+        description: 'Optional trim start in seconds (for transcribe)'
+        required: false
+        type: string
+        default: ''
+      end_sec:
+        description: 'Optional trim end in seconds (for transcribe)'
+        required: false
+        type: string
+        default: ''
+      language:
+        description: 'Optional source language hint (en, ko, zh, auto)'
+        required: false
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reup-${{ inputs.mode }}-${{ inputs.job_id }}
+  cancel-in-progress: true
+
+jobs:
+  reup:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Cache Noto CJK fonts
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/noto-cjk
+          key: noto-cjk-ttc-v1
+
+      - name: Ensure FFmpeg & Noto CJK fonts
+        run: bash tools/install_deps.sh
+
+      # =====================================================================
+      # MODE 1: TRANSCRIBE (~40-60s fast pass)
+      # =====================================================================
+      - name: Cache faster-whisper small model
+        if: inputs.mode == 'transcribe'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: reup-faster-whisper-small-v1
+
+      - name: Install transcribe dependencies
+        if: inputs.mode == 'transcribe'
+        run: |
+          python -m pip install -q faster-whisper Pillow numpy budoux
+
+      - name: Download raw video & run faster-whisper transcribe
+        if: inputs.mode == 'transcribe'
+        env:
+          JOB_ID: ${{ inputs.job_id }}
+          START_SEC: ${{ inputs.start_sec }}
+          END_SEC: ${{ inputs.end_sec }}
+          LANGUAGE: ${{ inputs.language }}
+        run: |
+          mkdir -p work dist
+          gh release view reup-staging >/dev/null 2>&1 || \
+            gh release create reup-staging --prerelease --title "Reup Cloud Staging" --notes "Temporary staging assets"
+          gh release download reup-staging -p "${JOB_ID}_raw.mp4" -D work --clobber
+          python tools/reup_pipeline.py transcribe \
+            --raw "work/${JOB_ID}_raw.mp4" \
+            --job-id "$JOB_ID" \
+            --out-dir dist \
+            --start-sec "$START_SEC" \
+            --end-sec "$END_SEC" \
+            --language "$LANGUAGE"
+          gh release upload reup-staging \
+            "dist/${JOB_ID}_transcript.json" \
+            "dist/${JOB_ID}_frames.jpg" \
+            $( [[ -f "dist/${JOB_ID}_timeline.jpg" ]] && echo "dist/${JOB_ID}_timeline.jpg" ) \
+            --clobber
+
+      # =====================================================================
+      # MODE 2: RENDER (~60-120s 1080x1920 Japanese broadcast pass)
+      # =====================================================================
+      - name: Download raw video & spec from reup-staging
+        id: spec
+        if: inputs.mode == 'render'
+        env:
+          JOB_ID: ${{ inputs.job_id }}
+        run: |
+          mkdir -p work dist
+          gh release download reup-staging -p "${JOB_ID}_raw.mp4" -p "${JOB_ID}_spec.json" -D work --clobber
+          python -m pip install -q -r requirements.txt
+          python tools/reup_pipeline.py inspect-spec --spec "work/${JOB_ID}_spec.json" | tee -a "$GITHUB_OUTPUT"
+
+      - name: Cache Japanese display fonts
+        if: inputs.mode == 'render'
+        uses: actions/cache@v4
+        with:
+          path: fonts
+          key: fonts-shippori-noto-mplus-v2
+
+      - name: Install render dependencies & display fonts
+        if: inputs.mode == 'render'
+        run: |
+          python -m pip install -q opencv-python-headless skia-python edge-tts
+          mkdir -p fonts
+          for pair in \
+            "ShipporiMinchoB1-ExtraBold.ttf|https://raw.githubusercontent.com/google/fonts/main/ofl/shipporiminchob1/ShipporiMinchoB1-ExtraBold.ttf" \
+            "MPLUSRounded1c-ExtraBold.ttf|https://raw.githubusercontent.com/google/fonts/main/ofl/mplusrounded1c/MPLUSRounded1c-ExtraBold.ttf" \
+            "MPLUS1p-Black.ttf|https://raw.githubusercontent.com/google/fonts/main/ofl/mplus1p/MPLUS1p-Black.ttf"; do
+            FNAME="${pair%%|*}"
+            FURL="${pair#*|}"
+            if [[ ! -s "fonts/$FNAME" ]]; then
+              curl -fsSL --retry 3 --max-time 90 -o "fonts/$FNAME.part" "$FURL" && mv "fonts/$FNAME.part" "fonts/$FNAME" || rm -f "fonts/$FNAME.part"
+            fi
+          done
+
+      - name: Cache Demucs htdemucs vocal isolation checkpoint
+        if: inputs.mode == 'render' && steps.spec.outputs.need_demucs == 'yes'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/torch/hub/checkpoints
+          key: reup-htdemucs-v1
+
+      - name: Install Demucs CPU vocal separator (with automatic FFmpeg fallback)
+        if: inputs.mode == 'render' && steps.spec.outputs.need_demucs == 'yes'
+        run: |
+          { python -m pip install -q "torch>=2.4,<2.8" "torchaudio>=2.4,<2.8" --index-url https://download.pytorch.org/whl/cpu \
+            && python -m pip install -q soundfile demucs; } \
+            || echo "::warning::Demucs install skipped; pipeline will use fast FFmpeg speech-band isolation"
+
+      - name: Cache VOICEVOX 0.26.1
+        if: inputs.mode == 'render' && steps.spec.outputs.need_voicevox == 'yes'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/voicevox-0.26.1
+          key: voicevox-linux-cpu-x64-0.26.1
+
+      - name: Start VOICEVOX Japanese narrator engine
+        if: inputs.mode == 'render' && steps.spec.outputs.need_voicevox == 'yes'
+        run: |
+          VV_DIR="$HOME/.cache/voicevox-0.26.1"
+          if [[ ! -x "$VV_DIR/linux-cpu-x64/run" && ! -f "$VV_DIR/linux-cpu-x64/run" ]]; then
+            command -v 7z >/dev/null 2>&1 || { sudo apt-get update -qq && sudo apt-get install -y -qq p7zip-full; }
+            mkdir -p "$VV_DIR"
+            curl -fsSL --retry 4 --retry-delay 5 -o "$VV_DIR/vv.7z.001" \
+              "https://github.com/VOICEVOX/voicevox_engine/releases/download/0.26.1/voicevox_engine-linux-cpu-x64-0.26.1.7z.001"
+            7z x -y -bd -o"$VV_DIR" "$VV_DIR/vv.7z.001" >/dev/null
+            rm -f "$VV_DIR/vv.7z.001"
+          fi
+          chmod +x "$VV_DIR/linux-cpu-x64/run"
+          RUNNER_TRACKING_ID="" nohup "$VV_DIR/linux-cpu-x64/run" --host 127.0.0.1 --port 50021 \
+            </dev/null >"${RUNNER_TEMP:-/tmp}/voicevox.log" 2>&1 &
+          for attempt in $(seq 1 40); do
+            if curl --fail --silent --max-time 4 http://127.0.0.1:50021/version; then
+              exit 0
+            fi
+            sleep 2
+          done
+          cat "${RUNNER_TEMP:-/tmp}/voicevox.log" || true
+          exit 1
+
+      - name: Cache AivisSpeech 1.3.1
+        if: inputs.mode == 'render' && steps.spec.outputs.need_aivis == 'yes'
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/aivisspeech-1.3.1
+            ~/.local/share/AivisSpeech-Engine
+          key: aivisspeech-linux-x64-1.3.1-mao-v1
+
+      - name: Start AivisSpeech female narrator engine
+        if: inputs.mode == 'render' && steps.spec.outputs.need_aivis == 'yes'
+        run: |
+          export XDG_DATA_HOME="$HOME/.local/share"
+          AV_DIR="$HOME/.cache/aivisspeech-1.3.1"
+          AV_DATA="$XDG_DATA_HOME/AivisSpeech-Engine"
+          command -v 7z >/dev/null 2>&1 || { sudo apt-get update -qq && sudo apt-get install -y -qq p7zip-full; }
+          AV_BIN=$(find "$AV_DIR" -maxdepth 3 -type f -name "run" 2>/dev/null | head -n1 || true)
+          if [[ -z "$AV_BIN" ]]; then
+            mkdir -p "$AV_DIR"
+            curl -fsSL --retry 4 --retry-delay 5 -o "$AV_DIR/aivis.7z.001" \
+              "https://github.com/Aivis-Project/AivisSpeech-Engine/releases/download/1.3.1/AivisSpeech-Engine-Linux-x64-1.3.1.7z.001"
+            7z x -y -bd -o"$AV_DIR" "$AV_DIR/aivis.7z.001" >/dev/null
+            rm -f "$AV_DIR/aivis.7z.001"
+            AV_BIN=$(find "$AV_DIR" -maxdepth 3 -type f -name "run" | head -n1)
+          fi
+          chmod +x "$AV_BIN"
+          if ! find "$AV_DATA" -name "*.aivmx" 2>/dev/null | grep -q .; then
+            mkdir -p "$AV_DATA"
+            REL_BASE="https://github.com/${GITHUB_REPOSITORY}/releases/download/cinema-v3-assets"
+            for part in aivisspeech-voices-appdata-part1.zip aivisspeech-voices-appdata-part2.zip; do
+              curl -fsSL --retry 4 --retry-delay 5 -o "${RUNNER_TEMP:-/tmp}/$part" "$REL_BASE/$part"
+              python3 -m zipfile -e "${RUNNER_TEMP:-/tmp}/$part" "$AV_DATA"
+              rm -f "${RUNNER_TEMP:-/tmp}/$part"
+            done
+            rm -f "$AV_DATA/aivm_infos_cache.json"
+          elif grep -q 'C:\\' "$AV_DATA/aivm_infos_cache.json" 2>/dev/null; then
+            rm -f "$AV_DATA/aivm_infos_cache.json"
+          fi
+          RUNNER_TRACKING_ID="" XDG_DATA_HOME="$XDG_DATA_HOME" nohup "$AV_BIN" --host 127.0.0.1 --port 10101 \
+            </dev/null >"${RUNNER_TEMP:-/tmp}/aivisspeech.log" 2>&1 &
+          for attempt in $(seq 1 75); do
+            if curl --fail --silent --max-time 5 http://127.0.0.1:10101/speakers | grep -q 'まお'; then
+              exit 0
+            fi
+            sleep 2
+          done
+          cat "${RUNNER_TEMP:-/tmp}/aivisspeech.log" || true
+          exit 1
+
+      - name: Render 1080x1920 Japanese video & upload to reup-staging
+        if: inputs.mode == 'render'
+        env:
+          JOB_ID: ${{ inputs.job_id }}
+        run: |
+          python tools/reup_pipeline.py render \
+            --raw "work/${JOB_ID}_raw.mp4" \
+            --spec "work/${JOB_ID}_spec.json" \
+            --job-id "$JOB_ID" \
+            --out-dir dist
+          gh release upload reup-staging \
+            "dist/${JOB_ID}_jp.mp4" \
+            "dist/${JOB_ID}_sheet.jpg" \
+            "dist/${JOB_ID}_meta.json" \
+            --clobber
+
+      - name: Upload workflow artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reup-${{ inputs.mode }}-${{ inputs.job_id }}-${{ github.run_number }}
+          path: dist/
+          if-no-files-found: warn
+          retention-days: 7
