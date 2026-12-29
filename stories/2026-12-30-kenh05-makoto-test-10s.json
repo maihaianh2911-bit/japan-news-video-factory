@@ -1,0 +1,107 @@
+{
+  "stage": "render",
+  "trial": true,
+  "date": "2026-12-30",
+  "title": "【10秒テスト】なぜ真面目に働く9割は一生楽になれないのか？怖すぎる「時間売りの法則」",
+  "source": "資産形成・レバレッジ経済学（労働収入の天井と資本収益の法則）",
+  "style": "fushi",
+  "masthead": "なぜ真面目に働く9割は\n一生楽になれないのか？\n「怖すぎる」\n[時間売りの法則]",
+  "pace": {
+    "speed": 1.16,
+    "line_pause": 0.18,
+    "scene_pause": 0.28
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": false,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/kagaku-scifi-tension.mp3",
+    "file:stories/media/2026-12-30-kenh05-makoto-test-10s/shot_00.jpg",
+    "file:stories/media/2026-12-30-kenh05-makoto-test-10s/shot_01.jpg",
+    "file:stories/media/2026-12-30-kenh05-makoto-test-10s/shot_02.jpg",
+    "file:stories/media/2026-12-30-kenh05-makoto-test-10s/shot_03.jpg",
+    "file:stories/media/2026-12-30-kenh05-makoto-test-10s/shot_04.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.26
+  },
+  "scenes": [
+    {
+      "label": "白バナー表紙フック（タイトル読み切り＋下部イラスト24.5%ズーム）",
+      "lines": [
+        {
+          "text": "なぜ真面目に働く9割は、一生楽になれないのか？怖すぎる「時間売りの法則」。",
+          "say": "なぜまじめにはたらくきゅうわりは、いっしょうらくになれないのか？こわすぎる、じかんうりのほうそく。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "2-1",
+          "move": "push-in",
+          "depth": false
+        }
+      ]
+    },
+    {
+      "label": "毎日残業しても貯金が増えない穴あきバケツ（2アングル連続カット）",
+      "lines": [
+        {
+          "text": "ある会社に、毎日残業して必死に働く男がいた。",
+          "say": "あるかいしゃに、まいにちざんぎょうしてひっしにはたらくおとこがいた。"
+        },
+        {
+          "text": "だが10年経っても、蓄えはほとんど増えなかった。",
+          "say": "だがじゅうねんたっても、たくわえはほとんどふえなかった。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "3-1",
+          "move": "push-in",
+          "depth": false,
+          "line": 0
+        },
+        {
+          "pick": "4-1",
+          "move": "pull-back",
+          "depth": false,
+          "line": 1
+        }
+      ]
+    },
+    {
+      "label": "定時で帰る同期の仕組みと天井の法則（分割対比→赤発光パンチライン）",
+      "lines": [
+        {
+          "text": "一方で、定時で帰る同期の男は資産を何倍にも増やしていた。",
+          "say": "いっぽうで、ていじでかえるどうきのおとこはしさんをなんばいにもふやしていた。"
+        },
+        {
+          "text": "時間を切り売りする限り、収入には必ず天井が来る。",
+          "say": "じかんをきりうりするかぎり、しゅうにゅうにはかならずてんじょうがくる。",
+          "yellow": true
+        }
+      ],
+      "photo": [
+        {
+          "pick": "5-1",
+          "move": "pan-right",
+          "depth": false,
+          "line": 0
+        },
+        {
+          "pick": "6-1",
+          "move": "punch-in",
+          "depth": false,
+          "line": 1
+        }
+      ]
+    }
+  ],
+  "review": "5/5"
+}

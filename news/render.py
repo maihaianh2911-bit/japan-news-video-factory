@@ -7583,6 +7583,9 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
     if style.okane:
         from . import okane
         return okane.encode_okane(beats, release, photos, demo, intervals, captions, wav, out)
+    if style.fushi:
+        from . import fushi
+        return fushi.encode_fushi(beats, release, photos, demo, intervals, captions, wav, out)
     if style.kotoba or style.otona or style.showa_cinema:
         from . import kotoba
         return kotoba.encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav, out)
@@ -7721,6 +7724,9 @@ def stills(beats, release, photos, out):
     if style.okane:
         from . import okane
         return okane.stills_okane(beats, release, photos, out)
+    if style.fushi:
+        from . import fushi
+        return fushi.stills_fushi(beats, release, photos, out)
     if style.kotoba or style.otona or style.showa_cinema:
         from . import kotoba
         return kotoba.stills_cinema_v3(beats, release, photos, out)

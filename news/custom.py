@@ -34,7 +34,7 @@ UNCOVERED_STYLES = ("edo", "kagaku", "mukashi", "okane", "shoku", "jinja", "ura"
 # cũ"): harsh truths about money and life over drawn Showa caricatures. The first scene is the cover: the "masthead"
 # (the title, FUSHI_TITLE characters at most) in a grey box, the "kicker" (「残酷な理由3選」) under it; a scene's "value"
 # is the card of its turn (「1つ目」 as its "evidence"), FUSHI_VALUE characters at most.
-FUSHI_TITLE, FUSHI_KICKER, FUSHI_VALUE = 28, 12, 14
+FUSHI_TITLE, FUSHI_KICKER, FUSHI_VALUE = 52, 24, 36
 # "uchu" (channel 4, owner 9/12/2026, sending two space shorts: "dạng này dựng đc ko, nếu đc thì làm cho kênh 4"): the
 # planet over a starfield; a picture's "note" (or a scene's "value") stands big at the top: a name, a figure.
 # "kiroku" (channel 6, owner 9/12/2026: "dựng kiểu này nhưng nhanh hơn, thế này lâu quá, bỏ luật dựng cũ"): the calm
@@ -228,7 +228,7 @@ def line_problems(picks, scene, frame, where):
              and not isinstance(pick.get("line"), bool)]
     if not lines:
         return []
-    if frame not in ("xpost", "2ch", "kiroku", "chiri", *UNCOVERED_STYLES):
+    if frame not in ("xpost", "2ch", "kiroku", "chiri", "fushi", *UNCOVERED_STYLES):
         return [f'{where}: "line" (the line a picture comes in with) is for the "xpost", "2ch", "kiroku", "chiri" and uncovered channel frames only']
     problems = []
     count = len(scene.get("lines") or [])
@@ -308,18 +308,20 @@ def validate(data, name=None):
         if isinstance(data.get("masthead"), str) and len(data["masthead"]) > 45:
             problems.append(f'"masthead": the title on top of the "{data.get("style")}" frame, 45 characters at most, got '
                             f'{len(data["masthead"])}')
-    elif data.get("style") == "fushi":   # the cover: the title in a grey box (2 rows), the kicker big under it
+    elif data.get("style") == "fushi":   # `@makotosan1.3` white-banner cover (`masthead` 2–4 rows with optional `[...]` grey box)
         masthead, kicker = data.get("masthead"), data.get("kicker")
         if not isinstance(masthead, str) or not masthead.strip() or len(masthead) > FUSHI_TITLE:
-            problems.append(f'"masthead": the title on the cover of the "fushi" frame, 1–{FUSHI_TITLE} characters '
-                            f'(two rows), got {masthead!r}')
-        if not isinstance(kicker, str) or not kicker.strip() or len(kicker) > FUSHI_KICKER:
+            problems.append(f'"masthead": the title on the cover of the "fushi" frame, 1–{FUSHI_TITLE} characters, got {masthead!r}')
+        has_multi_cover = isinstance(masthead, str) and ("\n" in masthead.strip() and (len(masthead.strip().splitlines()) >= 3 or "[" in masthead))
+        if not has_multi_cover and (not isinstance(kicker, str) or not kicker.strip() or len(kicker) > FUSHI_KICKER):
             problems.append(f'"kicker": the line under the title on the cover of the "fushi" frame (「残酷な理由3選」), '
                             f'1–{FUSHI_KICKER} characters, got {kicker!r}')
+        elif isinstance(kicker, str) and len(kicker) > FUSHI_KICKER:
+            problems.append(f'"kicker": 1–{FUSHI_KICKER} characters, got {kicker!r}')
         for number, scene in enumerate(data.get("scenes") or [], 1):
             value = scene.get("value") if isinstance(scene, dict) else None
             if isinstance(value, str) and len(value) > FUSHI_VALUE:
-                problems.append(f'scene {number}: "value" is the big word of the card in the "fushi" frame, '
+                problems.append(f'scene {number}: "value" is the law banner of the "fushi" frame, '
                                 f'{FUSHI_VALUE} characters at most, got {len(value)}')
     elif isinstance(data.get("masthead"), str) and len(data["masthead"]) > 12:
         problems.append(f'"masthead": the big title at the top of the "band" frame, 12 characters at most (9 keep '
@@ -415,7 +417,7 @@ def validate(data, name=None):
             problems.append(f'{where}: "points" is a list of 1 to 3 short texts (16 characters at most), got {points!r}')
         # "kiroku": a scene after the title card may go without its red label, as many shots of the sample do
         problems += text_problem(scene.get("headline"), f'{where}: "headline"',
-                                 required=not drawn and data.get("style") not in ("chiri", "ura", "yasei", "okane", "kotoba", "otona", "showa_cinema", "kagaku", "jintai")
+                                 required=not drawn and data.get("style") not in ("chiri", "fushi", "ura", "yasei", "okane", "kotoba", "otona", "showa_cinema", "kagaku", "jintai")
                                  and not (data.get("style") in ("kiroku", *UNCOVERED_STYLES) and number > 1))
         if "map" in scene and scene["map"] is not None:
             if data.get("style") != "chiri" or not isinstance(scene["map"], dict):
