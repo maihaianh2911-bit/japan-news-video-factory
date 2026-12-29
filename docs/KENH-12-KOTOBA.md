@@ -30,7 +30,7 @@
 | **Giọng đọc độc quyền** | `"speaker": "aivis:まお/おちつき"` · `"pace": {"speed": 1.15, "line_pause": 0.20, "scene_pause": 0.34}` · `"voice": 2.4` |
 | **BGM chuẩn (`Presence Mix`)** | • `kotoba-modern-rhodes.mp3` (`volume: 0.24–0.26`) — Piano Rhodes trầm ấm cảm xúc cho truyện Đối chiếu Gia đình / Vợ chồng / Cha mẹ–Con cái sâu lắng.<br>• `kagaku-scifi-tension.mp3` (`volume: 0.25`) — cho bài `【悪用厳禁】` / Giải mã dấu hiệu nguy hiểm. |
 | **Vùng vàng BKT `1分以上`** | **`63s – 69s`** (`16 – 19` câu ngắn `<= 30` chữ/câu · tổng **`405 – 505` chữ** · **`520 – 635` mora `"say"` thuần kana**) |
-| **Tọa độ & Nhịp dựng 1:1 `@shinrinomado` (`news/kotoba.py` v5.1)** | • **Mở màn `0.00s – 0.78s` & `cover.jpg` (Nhá Trang Sách Mở Chữ Dọc `縦書き`)**: Shot 0 trỏ vào `file:stories/media/assets/kotoba_book_base.jpg` (`"depth": false`), khắc chữ dọc `縦書き` mực tàu mảnh in chìm trên giấy cotton (`stroke_width: 0.2`, `#25211e`) trong đúng **`0.78s`** để khóa `cover.jpg` đồng bộ lưới Profile rồi **cắt thẳng vào cảnh truyện ở `0.78s`** ngay khi giọng đọc đang cất lên câu 1 (`0%` treo bìa sách tĩnh 4 giây).<br>• **Thân bài Đa góc máy tràn khung `9:16` (`~1.8s – 2.2s / shot`, bỏ màn sương tối `_cinema_shade`)**: Mỗi cảnh cắt liên hoàn `2–3` góc máy anime màu nước sáng rõ tràn `100%` khung dọc (`Toàn cảnh thiết lập → Trung cảnh 2 người → Cận cảnh cảm xúc gương mặt/ánh sáng điện thoại`), cắt gắt `0.08s` trong cùng cảnh và chuyển cảnh tương phản bằng **`0.46s` `暗転フェード` (Dip-to-Black)** chuẩn điện ảnh.<br>• **Phụ đề trắng tuyết chính tâm (`cx = 540, cy = 960`)**: `100%` chữ trắng thuần `#FFFFFF` `ShipporiMinchoB1` `50px`, viền than mảnh sắc `3.8px` (`0%` tô đỏ/vàng kiểu tạp kỹ), tự tách câu dài thành từng nhịp thở ngắn `6–12` chữ đổi liên tục mỗi `~1.3s – 1.6s` giữ nguyên dấu `、` `。` `「」`. |
+| **Tọa độ & Nhịp dựng 1:1 `@shinrinomado` (`news/kotoba.py` v5.1)** | • **Mở màn Scene 1 (`0.00s – ~3.1s`) & `cover.jpg` (Đọc Trọn Câu Tiêu Đề Trên Trang Sách Mở `縦書き`)**: Scene 1 bắt buộc có `lines[0]` **đọc đúng nguyên văn câu tiêu đề `"masthead"` in dọc trên trang sách mở** (`file:stories/media/assets/kotoba_book_base.jpg`, `"depth": false`, chữ mực mảnh `#25211e` in trên giấy cotton, không đè phụ đề ngang). Giữ trang sách mở xuyên suốt `~3.0s` cho đến khi giọng `まお` đọc dứt câu tiêu đề trong sách + nhịp nghỉ `0.34s` để người xem kịp đọc trọn chữ trên trang sách, rồi mới chuyển mượt `0.26s` sang cảnh truyện.<br>• **Thân bài Đa góc máy tràn khung `9:16` (`~1.8s – 2.2s / shot`, bỏ màn sương tối `_cinema_shade`)**: Mỗi cảnh cắt liên hoàn `2–3` góc máy anime màu nước sáng rõ tràn `100%` khung dọc (`Toàn cảnh thiết lập → Trung cảnh 2 người → Cận cảnh cảm xúc gương mặt/ánh sáng điện thoại`), cắt gắt `0.08s` trong cùng cảnh và chuyển cảnh tương phản bằng **`0.46s` `暗転フェード` (Dip-to-Black)** chuẩn điện ảnh.<br>• **Phụ đề trắng tuyết chính tâm (`cx = 540, cy = 960`)**: `100%` chữ trắng thuần `#FFFFFF` `ShipporiMinchoB1` `50px`, viền than mảnh sắc `3.8px` (`0%` tô đỏ/vàng kiểu tạp kỹ), tự tách câu dài thành từng nhịp thở ngắn `6–12` chữ đổi liên tục mỗi `~1.3s – 1.6s` giữ nguyên dấu `、` `。` `「」`. |
 
 ---
 
@@ -56,8 +56,9 @@
 - **`title`**: `「うちはケンカしないから円満」が一番危ない…ある日突然別れを切り出される夫婦に共通する食卓の沈黙`
 - **`masthead` (`0.0s` Poster)**: `ケンカしない夫婦ほど\nある日突然別れる\n本当の理由`
 - **`speaker`**: `"aivis:まお/おちつき"` (`speed: 1.15`, `line_pause: 0.20`, `scene_pause: 0.34`, BGM `kotoba-modern-rhodes.mp3`)
-- **18 câu ngắn đanh (`<= 30` chữ/câu · `481` chữ · `568` mora ≈ `65,8 giây`)**:
-  1. `「うちはケンカしないから円満」と思う人ほど危険です。`
+- **19 câu ngắn đanh (Câu 1 đọc trọn chữ in trên trang sách mở · `501` chữ ≈ `67,8 giây`)**:
+  1. *(Trang sách mở `0.0s – 3.1s`)* `ケンカしない夫婦ほど、ある日突然別れる本当の理由。`
+  2. `「うちはケンカしないから円満」と思う人ほど危険です。`
   2. `突然別れを切り出される家には、ある共通点があります。`
   3. `隣のAさん夫婦は、小さなことでよく言い合いをします。`
   4. `「また靴下を裏返しのまま出してる」と妻が怒ります。`

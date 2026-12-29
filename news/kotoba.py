@@ -1284,25 +1284,12 @@ def _build_shot_timeline(beats, photos, intervals, captions, kicker: str = ""):
             continue
         n_p = len(sc_photos)
         starts = [s0]
-        if s_idx == 0 and n_p >= 2 and _is_book_hook_photo(sc_photos[0], kicker):
-            # `@shinrinomado` 1:1 opening: flash the vertical book cover for ~0.78s (securing cover.jpg & grid uniformity),
-            # then cut immediately into the story visuals while Sentence 1 is spoken!
-            book_end = min(s0 + 0.78, s0 + max(0.35, (s1 - s0) * 0.34))
-            starts.append(book_end)
-            rem_n = n_p - 1
-            for p_i in range(2, n_p):
-                ln_ref = getattr(sc_photos[p_i], "line", -1)
-                if isinstance(ln_ref, int) and 0 < ln_ref < len(line_starts) and line_starts[ln_ref] > book_end + 0.25:
-                    starts.append(max(starts[-1] + 0.25, min(s1 - 0.25, line_starts[ln_ref])))
-                else:
-                    starts.append(book_end + (s1 - book_end) * ((p_i - 1) / max(1, rem_n)))
-        else:
-            for p_i in range(1, n_p):
-                ln_ref = getattr(sc_photos[p_i], "line", -1)
-                if isinstance(ln_ref, int) and 0 < ln_ref < len(line_starts):
-                    starts.append(max(starts[-1] + 0.2, min(s1 - 0.2, line_starts[ln_ref])))
-                else:
-                    starts.append(s0 + (s1 - s0) * (p_i / n_p))
+        for p_i in range(1, n_p):
+            ln_ref = getattr(sc_photos[p_i], "line", -1)
+            if isinstance(ln_ref, int) and 0 < ln_ref < len(line_starts):
+                starts.append(max(starts[-1] + 0.2, min(s1 - 0.2, line_starts[ln_ref])))
+            else:
+                starts.append(s0 + (s1 - s0) * (p_i / n_p))
         for p_i, ph in enumerate(sc_photos):
             t_a = starts[p_i]
             t_b = starts[p_i + 1] if p_i + 1 < n_p else s1
@@ -1565,13 +1552,15 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
             prev_s_idx = shots[sh_i - 1][3] if sh_i > 0 else s_idx
             next_s_idx = shots[sh_i + 1][3] if (sh_i + 1) < len(shots) else s_idx
             # `@shinrinomado` 1:1 editing grammar:
-            # - Intra-scene angle cuts (Wide -> Medium -> Close-Up) & 0.78s Book -> Shot 1: crisp 0.08s cut (zero mushy ghosting)
+            # - Scene 1 (Book Cover): held cleanly for the full spoken book-title sentence (~3.0s), then 0.26s smooth dissolve into Scene 2
+            # - Intra-scene angle cuts (Wide -> Medium -> Close-Up): crisp 0.08s cut (zero mushy ghosting)
             # - Inter-scene emotional turns (e.g. Dining Room -> Kitchen): smooth 0.46s Dip-to-Black (`暗転フェード`)
+            book_tr = 0.26 if prev_is_book else 0.08
             if not is_book_shot and next_s_idx != s_idx and (t_b - moment) < 0.22:
                 frame = _apply_dip_to_black(frame, ease(clamp(1.0 - (t_b - moment) / 0.22)))
             elif sh_i > 0 and not prev_is_book and prev_s_idx != s_idx and (moment - t_a) < 0.24:
                 frame = _apply_dip_to_black(frame, ease(clamp(1.0 - (moment - t_a) / 0.24)))
-            elif sh_i > 0 and (moment - t_a) < 0.08:
+            elif sh_i > 0 and (moment - t_a) < book_tr:
                 p_ph = shots[sh_i - 1][2]
                 if p_ph is not None:
                     prev_raw = _render_photo_at(p_ph, parallax_cache, 1.0, moment, sh_i - 1, variant)
@@ -1580,7 +1569,7 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
                         _draw_tategaki_book_hook(prev_frame, "", poster_title=raw_masthead or (beats[0].lines[0] if beats and beats[0].lines else ""))
                     else:
                         prev_frame = _grade_frame(prev_raw, variant, max(0, frame_idx - 1), book_story=True)
-                    frame = Image.blend(prev_frame, frame, ease(clamp((moment - t_a) / 0.08)))
+                    frame = Image.blend(prev_frame, frame, ease(clamp((moment - t_a) / book_tr)))
         else:
             tr_dur = 0.20
             if sh_i > 0 and (moment - t_a) < tr_dur:
@@ -1668,8 +1657,8 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
                 hook_age = moment if raw_masthead else age
                 _draw_center_hook(frame, cap.text, hook_age, poster_title=raw_masthead)
             elif story_has_book:
-                if moment >= cap.start - 0.02:
-                    min_vis = max(0.0, book_cut_end - cap.start) if c_i == 0 else 0.0
+                if moment >= cap.start - 0.02 and moment <= cap.end + 0.28 and cap.end > book_cut_end + 0.05:
+                    min_vis = max(0.0, book_cut_end - cap.start) if cap.start < book_cut_end else 0.0
                     _draw_book_story_caption(frame, cap.text, fill_col, age, keywords=story_keywords, span=span, min_visible_start=min_vis)
             else:
                 _draw_glass_pill_caption(frame, cap.text, variant, fill_col, age, reveal_share=share, keywords=story_keywords, has_bottom_pill=otona_pill_on)
