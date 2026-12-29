@@ -812,61 +812,10 @@ def _widescreen_vignette_mul() -> np.ndarray:
     return mul[..., None].astype(np.float32)
 
 
-def _get_portrait_super_stage(raw: Image.Image, theme: dict, for_hook: bool) -> Image.Image:
-    """Build & cache a `2560x1440` museum stage so `cv2.warpAffine` can drive +30% zoom & 15% pan smoothly across the whole frame."""
-    key = (id(raw), raw.size, theme["name"], for_hook)
-    if key in _PORTRAIT_STAGE_CACHE and _PORTRAIT_STAGE_CACHE[key][0] is raw:
-        return _PORTRAIT_STAGE_CACHE[key][1]
-
-    sw, sh = 2560, 1440
-    iw, ih = raw.size
-    small = raw.convert("RGB").resize((sw // 6, sh // 6), Image.Resampling.BILINEAR).filter(ImageFilter.GaussianBlur(11))
-    bg = small.resize((sw, sh), Image.Resampling.BICUBIC)
-    arr = np.asarray(bg, dtype=np.float32) * 0.28 + np.array(theme["bg"], dtype=np.float32) * 0.72
-    stage = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8), "RGB").convert("RGBA")
-
-    if for_hook:
-        box_w, box_h = 1040, 1360
-        sc_fit = min(box_w / max(1.0, float(iw)), box_h / max(1.0, float(ih)))
-        pw, ph = max(160, round(iw * sc_fit)), max(160, round(ih * sc_fit))
-        port = raw.resize((pw, ph), Image.Resampling.LANCZOS)
-        yy, xx = np.mgrid[0:ph, 0:pw].astype(np.float32)
-        ex = np.minimum(xx / (pw * 0.22), (pw - 1 - xx) / (pw * 0.16))
-        ey = np.minimum(yy / (ph * 0.09), (ph - 1 - yy) / (ph * 0.16))
-        af = np.clip(np.minimum(ex, ey), 0.0, 1.0)
-        af = af * af * (3.0 - 2.0 * af)
-        port_rgba = port.convert("RGBA")
-        port_rgba.putalpha(Image.fromarray((af * 255.0).astype(np.uint8), "L"))
-        stage.alpha_composite(port_rgba, (1960 - pw // 2, (sh - ph) // 2))
-    else:
-        aspect = iw / max(1.0, float(ih))
-        plate_h = 1090
-        plate_w = max(600, min(1180, round(plate_h * aspect)))
-        port = raw.resize((plate_w, plate_h), Image.Resampling.LANCZOS)
-        px0 = (sw - plate_w) // 2
-        py0 = 48
-        deco = Image.new("RGBA", (sw, sh), (0, 0, 0, 0))
-        ImageDraw.Draw(deco, "RGBA").rounded_rectangle(
-            (px0 + 8, py0 + 14, px0 + plate_w + 8, py0 + plate_h + 14), radius=10, fill=(0, 0, 0, 180)
-        )
-        stage = Image.alpha_composite(stage, deco)
-        stage.paste(port.convert("RGBA"), (px0, py0))
-        rim = Image.new("RGBA", (sw, sh), (0, 0, 0, 0))
-        gr, gg, gb = theme["gold"]
-        ImageDraw.Draw(rim, "RGBA").rectangle(
-            (px0 - 2, py0 - 2, px0 + plate_w + 1, py0 + plate_h + 1), outline=(gr, gg, gb, 180), width=3
-        )
-        stage = Image.alpha_composite(stage, rim)
-
-    made = stage.convert("RGB")
-    if len(_PORTRAIT_STAGE_CACHE) >= 20:
-        _PORTRAIT_STAGE_CACHE.pop(next(iter(_PORTRAIT_STAGE_CACHE)))
-    _PORTRAIT_STAGE_CACHE[key] = (raw, made)
-    return made
-
-
-def _convex_subpixel_glide(
+def _convex_subpixel_box(
     src_rgb: Image.Image,
+    out_w: int,
+    out_h: int,
     z_a: float,
     z_b: float,
     fx_a: float,
@@ -876,9 +825,9 @@ def _convex_subpixel_glide(
     ez: float,
     head_top_norm: float | None = None,
 ) -> Image.Image:
-    """Convex-safe `(cx, cy, z)` float32 `cv2.warpAffine(..., INTER_CUBIC)` camera drive with zero border-clamp stalls."""
+    """Single-pass unbroken `(cx, cy, z)` float32 `cv2.warpAffine(..., INTER_CUBIC)` into `(out_w, out_h)`."""
     iw, ih = float(src_rgb.width), float(src_rgb.height)
-    target_ar = W / float(H)
+    target_ar = out_w / float(out_h)
     aspect = iw / max(1.0, ih)
     if aspect >= target_ar:
         base_ch = ih
@@ -906,7 +855,33 @@ def _convex_subpixel_glide(
     cy = cy_a + (cy_b - cy_a) * ez
     x0 = clamp(cx - cw * 0.5, 0.0, max(0.0, iw - cw))
     y0 = clamp(cy - ch * 0.5, 0.0, max(0.0, ih - ch))
-    return _warp_subpixel_box(src_rgb, x0, y0, cw, ch, W, H)
+    return _warp_subpixel_box(src_rgb, x0, y0, cw, ch, out_w, out_h)
+
+
+def _convex_subpixel_glide(
+    src_rgb: Image.Image,
+    z_a: float,
+    z_b: float,
+    fx_a: float,
+    fy_a: float,
+    fx_b: float,
+    fy_b: float,
+    ez: float,
+    head_top_norm: float | None = None,
+) -> Image.Image:
+    return _convex_subpixel_box(src_rgb, W, H, z_a, z_b, fx_a, fy_a, fx_b, fy_b, ez, head_top_norm=head_top_norm)
+
+
+@lru_cache(maxsize=4)
+def _hook_right_portrait_alpha(vp_w: int, vp_h: int) -> Image.Image:
+    """Smooth left-edge cinema feather mask so right-anchored hook portraits blend seamlessly into left text stage."""
+    yy, xx = np.mgrid[0:vp_h, 0:vp_w].astype(np.float32)
+    lx = np.clip(xx / (vp_w * 0.26), 0.0, 1.0)
+    lx = lx * lx * (3.0 - 2.0 * lx)
+    ty = np.clip(yy / 32.0, 0.0, 1.0)
+    by = np.clip((vp_h - 1 - yy) / 44.0, 0.0, 1.0)
+    af = np.clip(lx * np.minimum(ty, by) * 255.0, 0.0, 255.0).astype(np.uint8)
+    return Image.fromarray(af, "L")
 
 
 def render_archival_shot(
@@ -916,107 +891,114 @@ def render_archival_shot(
     fallback_idx: int = 0,
     frame_idx: int = 0,
     for_hook: bool = False,
-    angle_stage: int = 0,
 ) -> Image.Image:
-    """Render one archival photograph or woodblock print into `1920x1080` with bold +28..34% zoom & 14..18% pan."""
+    """Render one archival photograph or woodblock print into `1920x1080` with ONE unbroken bold camera move (ZERO double-zoom)."""
     raw = _extract_photo_image(photo, u)
     iw, ih = raw.size
     aspect = iw / max(1.0, float(ih))
     fit_mode = str(getattr(photo, "fit", "cover") or "cover").strip().lower()
     raw_move = str(getattr(photo, "move", "") or "").strip().lower()
     moves = ("push-in", "pan-right", "pull-back", "pan-left")
-    mv = raw_move if raw_move else moves[(fallback_idx + angle_stage) % len(moves)]
+    mv = raw_move if raw_move else moves[fallback_idx % len(moves)]
     ez = cinema_drive(u)
     fmeta = _detect_top_face(raw)
     head_top = fmeta[2] if fmeta is not None else None
 
     is_vertical_portrait = (aspect < 1.04) or (fit_mode == "contain")
     if is_vertical_portrait and for_hook:
-        if angle_stage == 0:
-            super_stage = _get_portrait_super_stage(raw, theme, for_hook=True)
-            # Bold +31% push-in + 14% horizontal/vertical sweep toward the right-side historical portrait
-            warped = _convex_subpixel_glide(
-                super_stage,
-                z_a=1.00, z_b=1.31,
-                fx_a=0.47, fy_a=0.51,
-                fx_b=0.61, fy_b=0.39,
-                ez=ez,
-            )
-            return _grade_archival_widescreen(warped, theme, frame_idx=frame_idx, add_vignette=True)
-        # Angle stage 1 on long hooks: tight widescreen upper-body close-up pushing into portrait eyes
-        fy_eye = clamp(fmeta[1] if fmeta is not None else 0.28, 0.20, 0.36)
-        warped = _convex_subpixel_glide(
-            raw,
-            z_a=1.06, z_b=1.36,
-            fx_a=0.42, fy_a=fy_eye + 0.04,
-            fx_b=0.58, fy_b=fy_eye - 0.02,
+        # Stationary right-half cinema viewport (`x = 880..1920`) so subject NEVER slides left behind hook headline
+        # and NEVER gets sliced by 16:9 vertical cropping, paired with ONE continuous +30% inner subpixel push-in!
+        bg_blur = _get_blurred_museum_bg(raw, theme)
+        stage = _convex_subpixel_box(bg_blur, W, H, 1.00, 1.10, 0.50, 0.50, 0.55, 0.47, ez).convert("RGBA")
+        dark_left = Image.new("RGBA", (W, H), (*theme["bg"], 220))
+        stage = Image.alpha_composite(stage, dark_left)
+
+        vp_w, vp_h = 920, H
+        fx_t, fy_t = getattr(photo, "focus", (0.50, 0.32)) or (0.50, 0.32)
+        if aspect < 1.04 and fmeta is not None:
+            fy_t = clamp(fmeta[1], 0.22, 0.38)
+        inner = _convex_subpixel_box(
+            raw, vp_w, vp_h,
+            z_a=1.00, z_b=1.30,
+            fx_a=clamp(fx_t - 0.03, 0.35, 0.65), fy_a=clamp(fy_t + 0.06, 0.20, 0.56),
+            fx_b=clamp(fx_t + 0.02, 0.35, 0.65), fy_b=clamp(fy_t - 0.02, 0.16, 0.48),
             ez=ez,
             head_top_norm=head_top,
-        )
-        return _grade_archival_widescreen(warped, theme, frame_idx=frame_idx, add_vignette=True)
+        ).convert("RGBA")
+        inner.putalpha(_hook_right_portrait_alpha(vp_w, vp_h))
+        stage.alpha_composite(inner, (W - vp_w, 0))
+        return _grade_archival_widescreen(stage.convert("RGB"), theme, frame_idx=frame_idx, add_vignette=True)
 
     if is_vertical_portrait:
-        if angle_stage == 0:
-            super_stage = _get_portrait_super_stage(raw, theme, for_hook=False)
-            dir_s = -1.0 if (fallback_idx % 2 == 1) else 1.0
-            if mv in ("pull", "pull-back", "reveal"):
-                z_a, z_b = 1.32, 1.01
-                fx_a, fx_b = 0.50 + 0.07 * dir_s, 0.50 - 0.07 * dir_s
-                fy_a, fy_b = 0.36, 0.49
-            else:
-                z_a, z_b = 1.01, 1.32
-                fx_a, fx_b = 0.50 - 0.07 * dir_s, 0.50 + 0.07 * dir_s
-                fy_a, fy_b = 0.49, 0.36
-            warped = _convex_subpixel_glide(super_stage, z_a, z_b, fx_a, fy_a, fx_b, fy_b, ez)
-            return _grade_archival_widescreen(warped, theme, frame_idx=frame_idx, add_vignette=True)
-        # Angle stage 1: Dramatic full-bleed 16:9 widescreen close-up on the portrait's face & upper shoulders
-        fy_eye = clamp(fmeta[1] if fmeta is not None else 0.27, 0.18, 0.36)
-        warped = _convex_subpixel_glide(
-            raw,
-            z_a=1.04, z_b=1.34,
-            fx_a=0.43, fy_a=fy_eye + 0.04,
-            fx_b=0.57, fy_b=fy_eye - 0.02,
+        # Wide cinema upper-body museum plate (`980x796` centered above subtitle bar — fills widescreen boldly,
+        # border stays 100% stationary & intact) + ONE continuous +32% subpixel push-in INSIDE the portrait plate!
+        bg_blur = _get_blurred_museum_bg(raw, theme)
+        stage = _convex_subpixel_box(bg_blur, W, H, 1.00, 1.12, 0.46, 0.50, 0.54, 0.46, ez).convert("RGBA")
+
+        vp_w, vp_h = 980, 796
+        px0 = (W - vp_w) // 2
+        py0 = 40
+
+        fy_eye = clamp(fmeta[1] if fmeta is not None else 0.30, 0.20, 0.38)
+        if mv in ("pull", "pull-back", "reveal"):
+            z_a, z_b = 1.32, 1.00
+            fy_a, fy_b = fy_eye - 0.02, fy_eye + 0.06
+        else:
+            z_a, z_b = 1.00, 1.32
+            fy_a, fy_b = fy_eye + 0.06, fy_eye - 0.02
+
+        inner = _convex_subpixel_box(
+            raw, vp_w, vp_h,
+            z_a=z_a, z_b=z_b,
+            fx_a=0.48, fy_a=fy_a,
+            fx_b=0.52, fy_b=fy_b,
             ez=ez,
             head_top_norm=head_top,
         )
-        return _grade_archival_widescreen(warped, theme, frame_idx=frame_idx, add_vignette=True)
 
-    # Landscape / 4:3 Archival Photo or Woodblock Triptych -> Bold +28..34% Zoom + 14..20% Horizontal/Diagonal Pan
-    fx, fy = getattr(photo, "focus", (0.5, 0.40)) or (0.5, 0.40)
+        deco = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        dd = ImageDraw.Draw(deco, "RGBA")
+        dd.rounded_rectangle((px0 + 8, py0 + 12, px0 + vp_w + 8, py0 + vp_h + 12), radius=8, fill=(0, 0, 0, 185))
+        stage = Image.alpha_composite(stage, deco)
+        stage.paste(inner.convert("RGBA"), (px0, py0))
+
+        rim = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        gr, gg, gb = theme["gold"]
+        ImageDraw.Draw(rim, "RGBA").rectangle(
+            (px0 - 2, py0 - 2, px0 + vp_w + 1, py0 + vp_h + 1), outline=(gr, gg, gb, 195), width=2
+        )
+        stage = Image.alpha_composite(stage, rim)
+        return _grade_archival_widescreen(stage.convert("RGB"), theme, frame_idx=frame_idx, add_vignette=True)
+
+    # Landscape / 4:3 Archival Photo or Wide Panoramic Triptych -> ONE continuous +28..32% camera move
+    fx, fy = getattr(photo, "focus", (0.5, 0.38)) or (0.5, 0.38)
     if (fx, fy) == (0.5, 0.5) and fmeta is not None:
         fx, fy = fmeta[0], clamp(fmeta[1] * 0.85, 0.18, 0.46)
 
-    dir_pan = -1.0 if ((fallback_idx + angle_stage) % 2 == 1) else 1.0
-    if angle_stage >= 1:
-        # Tight Second-Angle Detail Shot (+28% zoom + 16% pan on distinct focal quadrant)
-        fx2 = clamp(fx + 0.14 * dir_pan, 0.22, 0.78)
-        if mv in ("pull", "pull-back", "reveal"):
-            z_a, z_b = 1.62, 1.26
-            fx_a, fx_b = fx2, clamp(fx2 - 0.18 * dir_pan, 0.15, 0.85)
-            fy_a, fy_b = clamp(fy - 0.05, 0.12, 0.75), clamp(fy + 0.04, 0.15, 0.80)
-        else:
-            z_a, z_b = 1.26, 1.62
-            fx_a, fx_b = clamp(fx2 - 0.18 * dir_pan, 0.15, 0.85), fx2
-            fy_a, fy_b = clamp(fy + 0.05, 0.15, 0.80), clamp(fy - 0.05, 0.12, 0.75)
-    elif mv in ("pull", "pull-back", "reveal"):
-        z_a, z_b = 1.36, 1.03
-        fx_a, fx_b = fx, clamp(fx - 0.22 * dir_pan, 0.12, 0.88)
-        fy_a, fy_b = clamp(fy - 0.06, 0.12, 0.75), clamp(fy + 0.06, 0.18, 0.82)
+    dir_pan = -1.0 if (fallback_idx % 2 == 1) else 1.0
+    is_wide_scroll = aspect >= 1.80
+
+    if for_hook:
+        # Opening Hook on landscape photo: confident single +28% push-in without violently swinging subjects sideways behind text
+        z_a, z_b = 1.00, 1.28
+        fx_a, fx_b = 0.50, clamp(fx, 0.42, 0.58)
+        fy_a, fy_b = clamp(fy + 0.05, 0.22, 0.52), clamp(fy - 0.03, 0.18, 0.46)
     elif mv in ("pan-right", "pan_right"):
-        z_a, z_b = 1.18, 1.49
-        fx_a, fx_b = 0.14, 0.86
-        fy_a, fy_b = clamp(fy + 0.04, 0.15, 0.78), clamp(fy - 0.04, 0.14, 0.75)
+        z_a, z_b = (1.08, 1.34) if is_wide_scroll else (1.12, 1.36)
+        fx_a, fx_b = (0.16, 0.84) if is_wide_scroll else (0.34, 0.66)
+        fy_a, fy_b = clamp(fy + 0.03, 0.18, 0.72), clamp(fy - 0.03, 0.16, 0.68)
     elif mv in ("pan-left", "pan_left"):
-        z_a, z_b = 1.48, 1.18
-        fx_a, fx_b = 0.86, 0.14
-        fy_a, fy_b = clamp(fy - 0.04, 0.14, 0.75), clamp(fy + 0.04, 0.15, 0.78)
-    else:  # bold documentary push-in (+31% zoom + 15% diagonal camera sweep)
-        z_a, z_b = 1.03, 1.35
-        start_x = clamp(fx - 0.24 * dir_pan, 0.12, 0.88)
-        if abs(start_x - fx) < 0.12:
-            start_x = clamp(fx + 0.24 * dir_pan, 0.12, 0.88)
-        fx_a, fx_b = start_x, fx
-        fy_a, fy_b = clamp(fy + 0.08, 0.18, 0.84), clamp(fy - 0.04, 0.12, 0.72)
+        z_a, z_b = (1.34, 1.08) if is_wide_scroll else (1.36, 1.12)
+        fx_a, fx_b = (0.84, 0.16) if is_wide_scroll else (0.66, 0.34)
+        fy_a, fy_b = clamp(fy - 0.03, 0.16, 0.68), clamp(fy + 0.03, 0.18, 0.72)
+    elif mv in ("pull", "pull-back", "reveal"):
+        z_a, z_b = 1.30, 1.01
+        fx_a, fx_b = clamp(fx, 0.35, 0.65), 0.50
+        fy_a, fy_b = clamp(fy - 0.03, 0.16, 0.62), clamp(fy + 0.05, 0.22, 0.68)
+    else:  # bold single push-in (+30% zoom)
+        z_a, z_b = 1.01, 1.31
+        fx_a, fx_b = clamp(0.50 - 0.08 * dir_pan, 0.36, 0.64), clamp(fx, 0.34, 0.66)
+        fy_a, fy_b = clamp(fy + 0.05, 0.20, 0.68), clamp(fy - 0.03, 0.15, 0.60)
 
     warped = _convex_subpixel_glide(raw, z_a, z_b, fx_a, fy_a, fx_b, fy_b, ez, head_top_norm=head_top)
     return _grade_archival_widescreen(warped, theme, frame_idx=frame_idx, add_vignette=True)
@@ -2067,23 +2049,16 @@ class RekishiEngine:
         sphotos = self.photos.get(s_idx) or []
         kind = str(cfg.get("kind") or ("hook" if s_idx == 0 else ("map" if cfg.get("map") else "archive"))).strip().lower()
 
-        # 1. Scene 0 Opening Paradox Hook (supports multi-photo or automatic 2-angle split when > 4.6s)
+        # 1. Scene 0 Opening Paradox Hook — strictly ONE unbroken continuous camera move per photo (ZERO double-zoom!)
         if kind == "hook":
             if sphotos:
                 n_hp = len(sphotos)
                 h_seg = max(0.2, s_dur) / n_hp
                 hp_i = min(n_hp - 1, int(local_t / h_seg))
-                hp_loc = local_t - hp_i * h_seg
-                if h_seg > 4.65:
-                    split_t = h_seg * 0.52
-                    a_st = 0 if hp_loc < split_t else 1
-                    sub_u = (hp_loc / split_t) if a_st == 0 else ((hp_loc - split_t) / max(0.1, h_seg - split_t))
-                else:
-                    a_st = 0
-                    sub_u = hp_loc / h_seg
+                sub_u = (local_t - hp_i * h_seg) / max(0.1, h_seg)
                 base = render_archival_shot(
                     sphotos[hp_i], clamp(sub_u), self.theme,
-                    fallback_idx=hp_i, frame_idx=frame_idx, for_hook=True, angle_stage=a_st,
+                    fallback_idx=hp_i, frame_idx=frame_idx, for_hook=True,
                 )
             else:
                 base = Image.new("RGB", (W, H), self.theme["bg"])
@@ -2092,7 +2067,7 @@ class RekishiEngine:
 
         # 2. Optional Tight `1.5–1.8s` Cinema Chapter Card lead-in before scene's spoken body
         chap_dur = self.chapter_lead_seconds(s_idx)
-        dissolve = 0.24
+        dissolve = 0.20
         body_t = max(0.0, local_t - chap_dur)
         body_dur = max(0.2, s_dur - chap_dur)
         u_body = clamp(body_t / body_dur)
@@ -2101,7 +2076,7 @@ class RekishiEngine:
             bg_p = sphotos[0] if sphotos else None
             return draw_chapter_card(bg_p, cfg, self.theme, local_t, chap_dur), False, True
 
-        # 3. Render main scene body (3D Shaded Relief Map OR multi-photo / multi-angle Archival Ken Burns)
+        # 3. Render main scene body (3D Shaded Relief Map OR crisp hard-cut multi-photo Archival Ken Burns — ZERO double-zoom, ZERO ghost crossfade!)
         if kind == "map" or isinstance(cfg.get("map"), dict):
             mspec = cfg.get("map") or {}
             body_rgb = render_3d_relief_map_scene(mspec, sphotos, u_body, t_abs, self.theme, frame_idx=frame_idx)
@@ -2110,35 +2085,10 @@ class RekishiEngine:
             seg_len = body_dur / n_p
             p_i = min(n_p - 1, int(body_t / max(0.05, seg_len)))
             p_local = body_t - p_i * seg_len
-
-            def _shot_at(idx_p: int, loc_t: float) -> Image.Image:
-                if seg_len > 4.65:
-                    split_t = seg_len * 0.52
-                    if loc_t < split_t:
-                        return render_archival_shot(
-                            sphotos[idx_p], clamp(loc_t / split_t), self.theme,
-                            fallback_idx=s_idx * 3 + idx_p, frame_idx=frame_idx, for_hook=False, angle_stage=0,
-                        )
-                    a1 = render_archival_shot(
-                        sphotos[idx_p], clamp((loc_t - split_t) / max(0.1, seg_len - split_t)), self.theme,
-                        fallback_idx=s_idx * 3 + idx_p, frame_idx=frame_idx, for_hook=False, angle_stage=1,
-                    )
-                    if loc_t - split_t < 0.14:
-                        a0_end = render_archival_shot(
-                            sphotos[idx_p], 1.0, self.theme,
-                            fallback_idx=s_idx * 3 + idx_p, frame_idx=frame_idx, for_hook=False, angle_stage=0,
-                        )
-                        return Image.blend(a0_end, a1, ease((loc_t - split_t) / 0.14))
-                    return a1
-                return render_archival_shot(
-                    sphotos[idx_p], clamp(loc_t / max(0.1, seg_len)), self.theme,
-                    fallback_idx=s_idx * 3 + idx_p, frame_idx=frame_idx, for_hook=False, angle_stage=0,
-                )
-
-            body_rgb = _shot_at(p_i, p_local)
-            if p_i > 0 and p_local < 0.18:
-                prev_rgb = _shot_at(p_i - 1, seg_len)
-                body_rgb = Image.blend(prev_rgb, body_rgb, ease(p_local / 0.18))
+            body_rgb = render_archival_shot(
+                sphotos[p_i], clamp(p_local / max(0.1, seg_len)), self.theme,
+                fallback_idx=s_idx * 3 + p_i, frame_idx=frame_idx, for_hook=False,
+            )
         else:
             body_rgb = Image.new("RGB", (W, H), self.theme["bg"])
 
