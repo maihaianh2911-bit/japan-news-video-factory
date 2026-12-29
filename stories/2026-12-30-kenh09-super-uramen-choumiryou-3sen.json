@@ -1,0 +1,153 @@
+{
+  "stage": "find",
+  "issue": 425,
+  "date": "2026-12-30",
+  "title": "毎日使っているのに別物だった…スーパーの裏面表示で「本物と偽物」が分かれる調味料ワースト3選",
+  "masthead": "キッチンの裏面3秒チェック\n別物だった調味料ワースト3選",
+  "source": "消費者庁 食品表示基準（しょうゆ・みりん・料理酒品質表示規定）",
+  "style": "shoku",
+  "kicker": "食と健康の裏知識",
+  "keywords": [
+    "第1位",
+    "裏面",
+    "／",
+    "14%",
+    "3つだけ"
+  ],
+  "pace": {
+    "speed": 1.15,
+    "line_pause": 0.22,
+    "scene_pause": 0.36
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/chiri-pulse-discovery.mp3",
+    "file:stories/media/2026-12-30-kenh09-super-uramen-choumiryou-3sen/shot_01.mp4",
+    "file:stories/media/2026-12-30-kenh09-super-uramen-choumiryou-3sen/shot_02.mp4",
+    "file:stories/media/2026-12-30-kenh09-super-uramen-choumiryou-3sen/shot_03.mp4",
+    "file:stories/media/2026-12-30-kenh09-super-uramen-choumiryou-3sen/shot_04.mp4",
+    "file:stories/media/2026-12-30-kenh09-super-uramen-choumiryou-3sen/card_01.mp4",
+    "file:stories/media/2026-12-30-kenh09-super-uramen-choumiryou-3sen/card_02.mp4",
+    "file:stories/media/2026-12-30-kenh09-super-uramen-choumiryou-3sen/card_03.mp4",
+    "file:stories/media/2026-12-30-kenh09-super-uramen-choumiryou-3sen/card_04.mp4",
+    "file:stories/media/2026-12-30-kenh09-super-uramen-choumiryou-3sen/card_05.mp4",
+    "file:stories/media/2026-12-30-kenh09-super-uramen-choumiryou-3sen/card_06.mp4",
+    "file:stories/media/2026-12-30-kenh09-super-uramen-choumiryou-3sen/card_07.mp4",
+    "video:pexels:pouring soy sauce japanese dish",
+    "video:pixabay:japanese cooking pan steam",
+    "wiki:醤油 => dark Japanese soy sauce poured into small white ceramic dish, unbranded",
+    "wiki:みりん => golden Japanese mirin sweet rice wine poured in bowl, unbranded",
+    "wiki:米麹 => white Japanese malted rice kome-koji grains closeup",
+    "wiki:大豆 => Japanese dried soybeans and wheat grains in wooden bowl",
+    "wiki:日本酒 => clear pure Japanese rice sake poured into glass cup, unbranded"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.24
+  },
+  "scenes": [
+    {
+      "label": "調味料の裏面フック",
+      "headline": "値段の差は原材料と熟成期間の差",
+      "lines": [
+        {
+          "text": "毎日料理に使うのに、裏面を見ると実は別物だった調味料ワースト3選。",
+          "say": "まいにちりょうりにつかうのに、うらめんをみるとじつはべつものだったちょうみりょうワーストさんせん。",
+          "quote": true
+        }
+      ]
+    },
+    {
+      "label": "第3位 食塩入りの料理酒",
+      "headline": "酒税を避けるために足された約2%の塩",
+      "lines": [
+        {
+          "text": "第3位は、塩分過多になりやすい「食塩入りの料理酒」。",
+          "say": "だいさんいは、えんぶんかたになりやすいしょくえんいりのりょうりしゅ。"
+        },
+        {
+          "text": "飲用を防ぐため約2%の塩が足されており、大さじ1杯で0.4グラムの塩分が入ります。",
+          "say": "いんようをふせぐためやくにパーセントのしおがたされており、おおさじいっぱいでれいてんよんグラムのえんぶんがはいります。"
+        },
+        {
+          "text": "素材の味を引き出す本物は、「米と米こうじ」だけの純米料理酒です。",
+          "say": "そざいのあじをひきだすほんものは、こめとこめこうじだけのじゅんまいりょうりしゅです。"
+        }
+      ]
+    },
+    {
+      "label": "第2位 みりん風調味料",
+      "headline": "60日熟成の本みりんとアルコール1%未満の糖液",
+      "lines": [
+        {
+          "text": "第2位は、半額近くで並ぶ「みりん風調味料」。",
+          "say": "だいにいは、はんがくちかくでならぶみりんふうちょうみりょう。"
+        },
+        {
+          "text": "本みりんはもち米と焼酎を60日以上熟成させ、アルコールが約14%含まれます。",
+          "say": "ほんみりんはもちごめとしょうちゅうをろくじゅうにちいじょうじゅくせいさせ、アルコールがやくじゅうよんパーセントふくまれます。"
+        },
+        {
+          "text": "一方みりん風は水あめと糖液が主役で、魚の臭みを消す力がありません。",
+          "say": "いっぽうみりんふうはみずあめととうえきがしゅやくで、さかなのくさみをけすちからがありません。"
+        }
+      ]
+    },
+    {
+      "label": "第1位 混合タイプの醤油",
+      "headline": "大豆・小麦・食塩の3つだけで造る本来の醤油",
+      "lines": [
+        {
+          "text": "そして第1位が、スラッシュ以降に添加物が並ぶ「混合タイプの醤油」です。",
+          "say": "そしてだいいちいが、スラッシュいこうにてんかぶつがならぶこんごうタイプのしょうゆです。"
+        },
+        {
+          "text": "本来の醤油は「大豆、小麦、食塩」の3つだけで1年発酵させます。",
+          "say": "ほんらいのしょうゆはだいず、こむぎ、しょくえんのみっつだけでいちねんはっこうさせます。"
+        },
+        {
+          "text": "しかし特売品の多くは脱脂加工大豆にアミノ酸液と甘味料を足した別物です。",
+          "say": "しかしとくばいひんのおおくはだっしかこうだいずにアミノさんえきとかんみりょうをたしたべつものです。"
+        }
+      ]
+    },
+    {
+      "label": "3秒の裏面チェック",
+      "headline": "スラッシュゼロと材料3つ以内の法則",
+      "lines": [
+        {
+          "text": "見分け方は、たった3秒の「裏面チェック」。",
+          "say": "みわけかたは、たったさんびょうのうらめんチェック。"
+        },
+        {
+          "text": "原材料欄に「／」が1つもなく、材料が3つ以内のボトルが本物の証です。",
+          "say": "げんざいりょうらんにスラッシュがひとつもなく、ざいりょうがみっついないのボトルがほんもののあかしです。"
+        }
+      ]
+    },
+    {
+      "label": "1日2.5円の差と今夜確認",
+      "headline": "今夜キッチンの棚を開けて裏面を確認",
+      "lines": [
+        {
+          "text": "特売品との差額は、1本わずか150円ほど。",
+          "say": "とくばいひんとのさがくは、いっぽんわずかひゃくごじゅうえんほど。"
+        },
+        {
+          "text": "2か月使えば、1日たった2.5円の差で毎日の料理が変わります。",
+          "say": "にかげつつかえば、いちにちたったにいてんごえんのさでまいにちのりょうりがかわります。"
+        },
+        {
+          "text": "今夜キッチンの棚を開けて、自宅のボトルの裏面を確かめてみてください。",
+          "say": "こんやキッチンのたなをあけて、じたくのボトルのうらめんをたしかめてみてください。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "stage": "find",
+  "issue": 428,
+  "date": "2026-12-30",
+  "title": "日曜のお出かけが特別だった「昭和のデパート」…屋上の100円パンダカーと旗が立ったお子様ランチの記憶4選",
+  "masthead": "もう一度味わいたい\n昭和のデパート記憶4選",
+  "source": "昭和の百貨店文化史アーカイブ・屋上遊園地および大食堂記録資料",
+  "style": "showa_cinema",
+  "kicker": "昭和レトロ",
+  "keywords": [
+    "昭和",
+    "屋上遊園地",
+    "100円",
+    "お子様ランチ",
+    "デパート"
+  ],
+  "pace": {
+    "speed": 1.14,
+    "line_pause": 0.24,
+    "scene_pause": 0.4
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/bach-prelude-c-warm.mp3",
+    "file:stories/media/2026-12-30-kenh06-showa-depart-okujou-4sen/shot_01.mp4",
+    "file:stories/media/2026-12-30-kenh06-showa-depart-okujou-4sen/shot_02.mp4",
+    "file:stories/media/2026-12-30-kenh06-showa-depart-okujou-4sen/shot_03.mp4",
+    "file:stories/media/2026-12-30-kenh06-showa-depart-okujou-4sen/shot_05.mp4",
+    "file:stories/media/2026-12-30-kenh06-showa-depart-okujou-4sen/shot_06.mp4",
+    "file:stories/media/2026-12-30-kenh06-showa-depart-okujou-4sen/shot_09.mp4",
+    "file:stories/media/2026-12-30-kenh06-showa-depart-okujou-4sen/shot_10.mp4",
+    "file:stories/media/2026-12-30-kenh06-showa-depart-okujou-4sen/shot_11.mp4",
+    "file:stories/media/2026-12-30-kenh06-showa-depart-okujou-4sen/shot_12.mp4",
+    "file:stories/media/2026-12-30-kenh06-showa-depart-okujou-4sen/shot_13.mp4",
+    "wiki:お子様ランチ => nostalgic Japanese department store okosama lunch plate with small flag",
+    "wiki:クリームソーダ => retro Japanese emerald green melon cream soda with ice cream and cherry",
+    "wiki:食品サンプル => traditional Japanese wax food sample display case Napolitan spaghetti",
+    "wiki:百円硬貨 => Japanese 100 yen cherry blossom coin macro",
+    "wiki:屋上遊園地 => nostalgic Japanese department store rooftop amusement park kiddie rides",
+    "jps:百貨店 屋上 昭和"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.24
+  },
+  "scenes": [
+    {
+      "label": "よそ行きの服の日曜日",
+      "era": "昭和45〜60年代",
+      "headline": "家族でおめかしして向かった夢の百貨店",
+      "lines": [
+        {
+          "text": "日曜日に一番いい服を着て出かけた、昭和の「デパート」の空気を覚えていますか？",
+          "say": "にちようびにいちばんいいふくをきてでかけた、しょうわのデパートのくうきをおぼえていますか？"
+        }
+      ]
+    },
+    {
+      "label": "1. エレベーターガール",
+      "era": "1つ目の記憶",
+      "headline": "白い手袋と澄んだ案内アナウンス",
+      "lines": [
+        {
+          "text": "1つ目は、帽子と白い手袋姿で迎えてくれたエレベーターガールのお姉さんです。",
+          "say": "ひとつめは、ぼうしとしろいてぶくろすがたでむかえてくれたエレベーターガールのおねえさんです。"
+        },
+        {
+          "text": "扉の上の半円の針がゆっくり動くのを、背伸びして見上げていました。",
+          "say": "とびらのうえのはんえんのはりがゆっくりうごくのを、せのびしてみあげていました。"
+        },
+        {
+          "text": "「上へ参ります」という澄んだ声が合図でした。",
+          "say": "うえへまいりますというすんだこえがあいずでした。"
+        }
+      ]
+    },
+    {
+      "label": "2. 屋上遊園地と100円遊具",
+      "era": "2つ目の記憶",
+      "headline": "青空の下のミニ観覧車とパンダカー",
+      "lines": [
+        {
+          "text": "2つ目は、重たい扉を開けると青空が広がっていた「屋上遊園地」です。",
+          "say": "ふたつめは、おもたいとびらをあけるとあおぞらがひろがっていたおくじょうゆうえんちです。"
+        },
+        {
+          "text": "100円玉を1枚入れると、音楽と一緒にパンダの乗り物がゆっくり動き出します。",
+          "say": "ひゃくえんだまをいちまいいれると、おんがくといっしょにパンダのりものがゆっくりうごきだします。"
+        },
+        {
+          "text": "小さな観覧車やポップコーンの甘い匂いに、時間を忘れてはしゃぎました。",
+          "say": "ちいさなかんらんしゃやポップコーンのあまいにおいに、じかんをわすれてはしゃぎました。"
+        }
+      ]
+    },
+    {
+      "label": "3. 大食堂のサンプルケース",
+      "era": "3つ目の記憶",
+      "headline": "ガラス越しに顔をくっつけた蝋サンプル",
+      "lines": [
+        {
+          "text": "3つ目は、最上階の大食堂にずらりと並んだガラスの食品サンプルです。",
+          "say": "みっつめは、さいじょうかいのだいしょくどうにずらりとならんだガラスのしょくひんサンプルです。"
+        },
+        {
+          "text": "空中に浮いたフォークのナポリタンや、緑色のクリームソーダに目を奪われました。",
+          "say": "くうちゅうにういたフォークのナポリタンや、みどりいろのクリームソーダにめをうばわれました。"
+        },
+        {
+          "text": "先にレジで色とりどりの食券を買う瞬間から、胸が高鳴っていたものです。",
+          "say": "さきにレジでいろとりどりのしょっけんをかうしゅんかんから、むねがたかなっていたものです。"
+        }
+      ]
+    },
+    {
+      "label": "4. 旗が立ったお子様ランチ",
+      "era": "4つ目の記憶",
+      "headline": "銀色の皿と小さな日の丸の旗",
+      "lines": [
+        {
+          "text": "そして4つ目が、チキンライスの山に小さな旗が立った「お子様ランチ」です。",
+          "say": "そしてよっつめが、チキンライスのやまにちいさなはたがたったおこさまランチです。"
+        },
+        {
+          "text": "ハンバーグと赤いウインナー、おまけの小さなおもちゃが宝物に見えました。",
+          "say": "ハンバーグとあかいウインナー、おまけのちいさなおもちゃがたからものにみえました。"
+        },
+        {
+          "text": "銀色のコップの冷たいお水さえ、特別に感じた不思議。",
+          "say": "ぎんいろのコップのつめたいおみずさえ、とくべつにかんじたふしぎ。"
+        }
+      ]
+    },
+    {
+      "label": "紙袋を抱えた帰り道",
+      "era": "日曜夕方の記憶",
+      "headline": "1階の量り売りお菓子と帰り道",
+      "lines": [
+        {
+          "text": "帰り際に1階の回るお菓子売り場で、100グラムだけ買ってもらうのも楽しみでした。",
+          "say": "かえりぎわにいっかいのまわるおかしうりばで、ひゃくグラムだけかってもらうのもたのしみでした。"
+        },
+        {
+          "text": "家族でデパートへ出かけた日曜日、あなたが一番ワクワクした売り場は何階でしたか？",
+          "say": "かぞくでデパートへでかけたにちようび、あなたがいちばんワクワクしたうりばはなんかいでしたか？"
+        }
+      ]
+    }
+  ]
+}

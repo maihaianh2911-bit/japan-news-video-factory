@@ -1,0 +1,161 @@
+{
+  "stage": "find",
+  "issue": 429,
+  "date": "2026-12-30",
+  "title": "なぜ他人が500円払って捨てる「廃タイヤ」の回収業者が、裏で月1000万円も稼ぎ出せるのか？入口と出口で二重に抜く錬金術",
+  "source": "日本自動車タイヤ協会（JATMA）廃タイヤリサイクル統計・資源循環ビジネス収支モデル",
+  "style": "ura",
+  "kicker": "裏マネー学",
+  "keywords": [
+    "500円",
+    "1億本",
+    "月1000万円",
+    "600万円",
+    "3000円",
+    "仕入れマイナス"
+  ],
+  "pace": {
+    "speed": 1.14,
+    "line_pause": 0.22,
+    "scene_pause": 0.38
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/kagaku-scifi-tension.mp3",
+    "file:stories/media/2026-12-30-kenh05-haitaiya-1000man-ura/shot_01.jpg",
+    "file:stories/media/2026-12-30-kenh05-haitaiya-1000man-ura/shot_02.jpg",
+    "file:stories/media/2026-12-30-kenh05-haitaiya-1000man-ura/shot_04.jpg",
+    "file:stories/media/2026-12-30-kenh05-haitaiya-1000man-ura/shot_05.jpg",
+    "file:stories/media/2026-12-30-kenh05-haitaiya-1000man-ura/shot_06.jpg",
+    "file:stories/media/2026-12-30-kenh05-haitaiya-1000man-ura/shot_07.jpg",
+    "file:stories/media/2026-12-30-kenh05-haitaiya-1000man-ura/shot_08.jpg",
+    "file:stories/media/2026-12-30-kenh05-haitaiya-1000man-ura/shot_09.jpg",
+    "file:stories/media/2026-12-30-kenh05-haitaiya-1000man-ura/shot_11.jpg",
+    "file:stories/media/2026-12-30-kenh05-haitaiya-1000man-ura/shot_12.jpg",
+    "file:stories/media/2026-12-30-kenh05-haitaiya-1000man-ura/shot_13.jpg",
+    "file:stories/media/2026-12-30-kenh05-haitaiya-1000man-ura/shot_14.jpg",
+    "file:stories/media/2026-12-30-kenh05-haitaiya-1000man-ura/shot_15.jpg",
+    "file:stories/media/2026-12-30-kenh05-haitaiya-1000man-ura/shot_16.jpg",
+    "file:stories/media/2026-12-30-kenh05-haitaiya-1000man-ura/shot_17.jpg",
+    "file:stories/media/2026-12-30-kenh05-haitaiya-1000man-ura/ledger_00.png",
+    "file:stories/media/2026-12-30-kenh05-haitaiya-1000man-ura/ledger_01.png",
+    "file:stories/media/2026-12-30-kenh05-haitaiya-1000man-ura/ledger_02.png",
+    "file:stories/media/2026-12-30-kenh05-haitaiya-1000man-ura/ledger_03.png",
+    "file:stories/media/2026-12-30-kenh05-haitaiya-1000man-ura/ledger_04.png",
+    "file:stories/media/2026-12-30-kenh05-haitaiya-1000man-ura/ledger_05.png",
+    "file:stories/media/2026-12-30-kenh05-haitaiya-1000man-ura/ledger_06.png"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.28
+  },
+  "scenes": [
+    {
+      "label": "捨てられる1億本の山",
+      "ura": {
+        "hook_lead": "他人が500円払って捨てるゴミが",
+        "hook_box": "なぜ裏で「月1000万円」の\n金の山に化けるのか？",
+        "top_lead": "他人がお金を払って捨てる廃タイヤ",
+        "top_box": "月1000万円を生む二重の財布"
+      },
+      "lines": [
+        {
+          "text": "あなたが500円を払って捨てた古いタイヤが、裏でいくらに化けているか知っているか？",
+          "say": "あなたがごひゃくえんをはらってすてたふるいタイヤが、うらでいくらにばけているかしっているか？"
+        },
+        {
+          "text": "日本では毎年1億本もの廃タイヤが、ゴミとして吐き出されている。",
+          "say": "にほんではまいとしいちおくほんものはいタイヤが、ゴミとしてはきだされている。"
+        }
+      ]
+    },
+    {
+      "label": "入口で稼ぐマイナス仕入れ",
+      "lines": [
+        {
+          "text": "普通の商売は仕入れでお金が出ていき、売れ残れば赤字になる。",
+          "say": "ふつうのしょうばいはしいれでおかねがでていき、うれのこればあかじになる。"
+        },
+        {
+          "text": "だが廃タイヤ回収業者は、整備工場から1本300円の処分料をもらって引き取る。",
+          "say": "だがはいタイヤかいしゅうぎょうしゃは、せいびこうじょうからいっぽんさんびゃくえんのしょぶんりょうをもらってひきとる。"
+        },
+        {
+          "text": "月に2万本を集めるだけで、売る前から600万円の現金が入る計算だ。",
+          "say": "つきににまんぼんをあつめるだけで、うるまえからろっぴゃくまんえんのげんきんがはいるけいさんだ。"
+        }
+      ]
+    },
+    {
+      "label": "第2の財布・海外輸出",
+      "lines": [
+        {
+          "text": "さらに本当の錬金術は、集めた山を選別する「出口」から始まる。",
+          "say": "さらにほんとうのれんきんじゅつは、あつめたやまをせんべつするでぐちからはじまる。"
+        },
+        {
+          "text": "日本の道路は綺麗なため、溝が減っても側面は新品同様に生きている。",
+          "say": "にほんのどうろはきれいなため、みぞがへってもそくめんはしんぴんどうようにいきている。"
+        },
+        {
+          "text": "これを東南アジアや中東へ出せば、1本3000円で飛ぶように売れるのだ。",
+          "say": "これをとうなんアジアやちゅうとうへだせば、いっぽんさんぜんえんでとぶようにうれるのだ。"
+        }
+      ]
+    },
+    {
+      "label": "ボロボロでも燃料に化ける",
+      "lines": [
+        {
+          "text": "では、裂けて走れないボロボロのタイヤはどうなるのか？",
+          "say": "では、さけてはしれないボロボロのタイヤはどうなるのか？"
+        },
+        {
+          "text": "細かく砕いてゴムチップにすれば、石炭を超える高火力の燃料に変わる。",
+          "say": "こまかくくだいてゴムチップにすれば、せきたんをこえるこうかりょくのねんりょうにかわる。"
+        },
+        {
+          "text": "製紙工場がボイラー燃料として買い取るため、売れ残りはゼロだ。",
+          "say": "せいしこうじょうがボイラーねんりょうとしてかいとるため、うれのこりはゼロだ。"
+        }
+      ]
+    },
+    {
+      "label": "鉄ワイヤーと二重の財布",
+      "lines": [
+        {
+          "text": "内部から抜いた鉄ワイヤーまでスクラップとして換金できる。",
+          "say": "ないぶからぬいたてつワイヤーまでスクラップとしてかんきんできる。"
+        },
+        {
+          "text": "入口で処分料を受け取り、出口で輸出と燃料に売れば月1000万円を超える。",
+          "say": "いりぐちでしょぶんりょうをうけとり、でぐちでゆしゅつとねんりょうにうればつきいっせんまんえんをこえる。"
+        }
+      ]
+    },
+    {
+      "label": "許可の壁とプロの選択",
+      "ura": {
+        "modes": [
+          "bw_red"
+        ]
+      },
+      "lines": [
+        {
+          "text": "ただし無許可で積めば即逮捕されるため、正規の許可業者だけの独占市場だ。",
+          "say": "ただしむきょかでつめばそくたいほされるため、せいきのきょかぎょうしゃだけのどくせんしじょうだ。"
+        },
+        {
+          "text": "素人は綺麗な商品を仕入れて競争に負け、プロは他人が捨てるゴミの出口を握る。",
+          "say": "しろうとはきれいなしょうひんをしいれてきょうそうにまけ、プロはたにんがすてるゴミのでぐちをにぎる。"
+        }
+      ]
+    }
+  ]
+}

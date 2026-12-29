@@ -1,0 +1,153 @@
+{
+  "stage": "find",
+  "issue": 426,
+  "date": "2026-12-30",
+  "title": "わずか100円の小銭で職人が熱狂した…仕事帰りの江戸っ子が酒と味わった「最強の屋台つまみ」3選",
+  "masthead": "江戸の食と物価\n100円で酔える屋台つまみ3選",
+  "source": "喜田川守貞『守貞謾稿』・江戸後期屋台および居酒屋食文化史料",
+  "style": "edo",
+  "kicker": "江戸の食と物価",
+  "keywords": [
+    "100円",
+    "一つ目",
+    "二つ目",
+    "三つ目",
+    "4文",
+    "8文"
+  ],
+  "pace": {
+    "speed": 1.14,
+    "line_pause": 0.24,
+    "scene_pause": 0.4
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/owner-flute-1-long.mp3",
+    "file:stories/media/2026-12-30-kenh08-edo-yatai-tsumami-3sen/kurashi-1.mp4",
+    "file:stories/media/2026-12-30-kenh08-edo-yatai-tsumami-3sen/shot_01.mp4",
+    "file:stories/media/2026-12-30-kenh08-edo-yatai-tsumami-3sen/shot_02.mp4",
+    "file:stories/media/2026-12-30-kenh08-edo-yatai-tsumami-3sen/shot_03.mp4",
+    "file:stories/media/2026-12-30-kenh08-edo-yatai-tsumami-3sen/shot_04.mp4",
+    "file:stories/media/2026-12-30-kenh08-edo-yatai-tsumami-3sen/shot_05.mp4",
+    "file:stories/media/2026-12-30-kenh08-edo-yatai-tsumami-3sen/shot_06.mp4",
+    "file:stories/media/2026-12-30-kenh08-edo-yatai-tsumami-3sen/shot_10.mp4",
+    "jps:浮世絵 屋台 江戸",
+    "jps:歌川広重 名所江戸百景 日本橋",
+    "jps:守貞謾稿 屋台",
+    "wiki:寛永通宝 => authentic Edo period Kanei Tsuho copper coins",
+    "wiki:田楽 => traditional grilled tofu miso dengaku skewers",
+    "wiki:柳川鍋 => traditional Japanese loach dojo hot pot dish",
+    "wiki:どじょう => Japanese loach dojo miso soup or traditional dish",
+    "wiki:日本酒 => traditional Japanese ceramic sake cup and tokkuri",
+    "wiki:蕎麦 => traditional hot Japanese soba dashi bowl"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.3
+  },
+  "scenes": [
+    {
+      "label": "100円の江戸の夜",
+      "headline": "小銭で職人が熱狂した江戸の酒の肴",
+      "lines": [
+        {
+          "text": "わずか100円の小銭で職人が熱狂した、江戸の夜を彩る「最強の酒のつまみ」3選。",
+          "say": "わずかひゃくえんのこぜにでしょくにんがねっきょうした、えどのよるをいろどるさいきょうのさけのつまみさんせん。",
+          "quote": true
+        }
+      ]
+    },
+    {
+      "label": "一つ目 焼き味噌と天ぬき",
+      "headline": "蕎麦屋で酒を嗜む江戸っ子の粋な肴",
+      "lines": [
+        {
+          "text": "一つ目は、蕎麦屋の粋な定番だった「焼き味噌」と「天ぬき」である。",
+          "say": "ひとつめは、そばやのいきなていばんだったやきみそとてんぬきである。"
+        },
+        {
+          "text": "しゃもじに味噌とネギを塗って火で炙るだけで、極上の肴になった。",
+          "say": "しゃもじにみそとネギをぬってひであぶるだけで、ごくじょうのさかなになった。"
+        },
+        {
+          "text": "天ぷら蕎麦から麺だけを抜いた天ぬきも、江戸っ子が愛した通の頼み方だった。",
+          "say": "てんぷらそばからめんだけをぬいたてんぬきも、えどっこがあいしたつうのたのみかただった。"
+        }
+      ]
+    },
+    {
+      "label": "二つ目 4文の味噌田楽",
+      "headline": "煮込みではなく炭火で炙った串豆腐",
+      "lines": [
+        {
+          "text": "二つ目は、夕暮れの屋台から甘い香りを漂わせる「味噌田楽」だ。",
+          "say": "ふたつめは、ゆうぐれのやたいからあまいかおりをただよわせるみそでんがくだ。"
+        },
+        {
+          "text": "今のおでんは煮込み料理だが、江戸では串に刺した豆腐を炭火で焼いていた。",
+          "say": "いまのおでんはにこみりょうりだが、えどではくしにさしたとうふをすみびでやいていた。"
+        },
+        {
+          "text": "甘辛い赤味噌が焦げる1本がわずか4文、今の約100円という安さである。",
+          "say": "あまからいあかみそがこげるいっぽんがわずかよんもん、いまのやくひゃくえんというやすさである。"
+        }
+      ]
+    },
+    {
+      "label": "三つ目 熱々のどじょう汁",
+      "headline": "冷蔵技術のない時代の貴重な栄養源",
+      "lines": [
+        {
+          "text": "三つ目は、肉体労働の疲れを吹き飛ばした熱々の「どじょう汁」である。",
+          "say": "みっつめは、にくたいろうどうのつかれをふきとばしたあつあつのどじょうじるである。"
+        },
+        {
+          "text": "丸ごと味噌で煮込んだ濃厚な一杯も、たった4文、約100円で食べられた。",
+          "say": "まるごとみそでにこんだのうこうないっぱいも、たったよんもん、やくひゃくえんでたべられた。"
+        },
+        {
+          "text": "骨まで柔らかい小魚は、冷蔵技術のない江戸で最高の栄養源だったのである。",
+          "say": "ほねまでやわらかいこざかなは、れいぞうぎじゅつのないえどでさいこうのえいようげんだったのである。"
+        }
+      ]
+    },
+    {
+      "label": "8文の冷や酒と300円の極楽",
+      "headline": "長居せずサッと暖簾を出る江戸の粋",
+      "lines": [
+        {
+          "text": "これに合わせる酒は、茶碗になみなみ注ぐ1杯8文、約200円の冷や酒だ。",
+          "say": "これにあわせるさけは、ちゃわんになみなみそそぐいっぱいはちもん、やくにひゃくえんのひやざけだ。"
+        },
+        {
+          "text": "合計たった300円の小銭で、大工や左官は一日の汗を笑い飛ばした。",
+          "say": "ごうけいたったさんびゃくえんのこぜにで、だいくやさかんはいちにちのあせをわらいとばした。"
+        },
+        {
+          "text": "長居は野暮とされ、サッと飲んで暖簾を出るのが江戸の流儀である。",
+          "say": "ながいはやぼとされ、サッとのんでのれんをでるのがえどのりゅうぎである。"
+        }
+      ]
+    },
+    {
+      "label": "炭火の煙と江戸の幸福",
+      "headline": "小銭と湯気だけで満たされた夜",
+      "lines": [
+        {
+          "text": "高級な器もなければ、気取った作法も何ひとつない。",
+          "say": "こうきゅうなうつわもなければ、きどったさほうもなにひとつない。"
+        },
+        {
+          "text": "それでも炭火の煙と小銭で買える一杯があれば、江戸の夜は十分に幸せだったのだ。",
+          "say": "それでもすみびのけむりとこぜにでかえるいっぱいがあれば、えどのよるはじゅうぶんにしあわせだったのだ。"
+        }
+      ]
+    }
+  ]
+}

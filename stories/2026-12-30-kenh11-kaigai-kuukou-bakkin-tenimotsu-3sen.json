@@ -1,0 +1,152 @@
+{
+  "stage": "find",
+  "issue": 423,
+  "date": "2026-12-30",
+  "title": "日本では普通の持ち物なのに海外の空港で罰金や逮捕になる危険な手荷物3選",
+  "masthead": "海外空港の手荷物要注意\n日本の常識で罰金になる3選",
+  "source": "外務省 海外安全ホームページ（バルバドス迷彩服禁止規定・シンガポールガム持込規制・タイ電子タバコ禁止法）",
+  "style": "tabi",
+  "kicker": "世界の衝撃雑学",
+  "keywords": [
+    "第3位",
+    "30万円",
+    "第2位",
+    "1992年",
+    "10万円以上",
+    "第1位",
+    "50万円"
+  ],
+  "pace": {
+    "speed": 1.15,
+    "line_pause": 0.22,
+    "scene_pause": 0.36
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/chiri-pulse-discovery.mp3",
+    "file:stories/media/2026-12-30-kenh11-kaigai-kuukou-bakkin-tenimotsu-3sen/ai_01.mp4",
+    "file:stories/media/2026-12-30-kenh11-kaigai-kuukou-bakkin-tenimotsu-3sen/ai_02.mp4",
+    "file:stories/media/2026-12-30-kenh11-kaigai-kuukou-bakkin-tenimotsu-3sen/ai_03.mp4",
+    "file:stories/media/2026-12-30-kenh11-kaigai-kuukou-bakkin-tenimotsu-3sen/ai_05.mp4",
+    "file:stories/media/2026-12-30-kenh11-kaigai-kuukou-bakkin-tenimotsu-3sen/ai_06.mp4",
+    "file:stories/media/2026-12-30-kenh11-kaigai-kuukou-bakkin-tenimotsu-3sen/ai_08.mp4",
+    "file:stories/media/2026-12-30-kenh11-kaigai-kuukou-bakkin-tenimotsu-3sen/ai_09.mp4",
+    "file:stories/media/2026-12-30-kenh11-kaigai-kuukou-bakkin-tenimotsu-3sen/zu_01.mp4",
+    "file:stories/media/2026-12-30-kenh11-kaigai-kuukou-bakkin-tenimotsu-3sen/zu_02.mp4",
+    "file:stories/media/2026-12-30-kenh11-kaigai-kuukou-bakkin-tenimotsu-3sen/zu_03.mp4",
+    "file:stories/media/2026-12-30-kenh11-kaigai-kuukou-bakkin-tenimotsu-3sen/zu_04.mp4",
+    "video:pexels:airport terminal departure suitcase passengers",
+    "video:pixabay:airport security luggage conveyor",
+    "wiki:電子たばこ => sleek metallic unbranded electronic cigarette vape device closeup",
+    "wiki:グラントレー・アダムス国際空港 => Grantley Adams International Airport Barbados Caribbean",
+    "wiki:バルバドス => Barbados Caribbean turquoise coast and Bridgetown",
+    "wiki:シンガポール・マス・ラピッド・トランジット => Singapore MRT subway train and platform screen doors",
+    "wiki:チャンギ国際空港 => Singapore Changi Airport terminal interior",
+    "wiki:スワンナプーム空港 => Suvarnabhumi International Airport Bangkok terminal hall"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.25
+  },
+  "scenes": [
+    {
+      "label": "海外空港の手荷物フック",
+      "headline": "日本の常識で持ち込むと違法になる3選",
+      "lines": [
+        {
+          "text": "日本では普通の持ち物なのに、海外の空港で罰金や逮捕になる物が3つあります。",
+          "say": "にほんではふつうのもちものなのに、かいがいのくうこうでばっきんやたいほになるものがみっつあります。",
+          "quote": true
+        }
+      ]
+    },
+    {
+      "label": "第3位 カリブ海の迷彩柄",
+      "headline": "第3位 迷彩柄の服やバッグ（最大30万円）",
+      "lines": [
+        {
+          "text": "第3位は、カリブ海の島国へ行く時の「迷彩柄の服や帽子」です。",
+          "say": "だいさんいは、カリブかいのしまぐにへいくときのめいさいがらのふくやぼうしです。"
+        },
+        {
+          "text": "バルバドスなどでは軍人以外の着用が法律で禁じられ、子どものカバンでも対象になります。",
+          "say": "バルバドスなどではぐんじんいがいのちゃくようがほうりつできんじられ、こどものカバンでもたいしょうになります。"
+        },
+        {
+          "text": "なりすまし防止のため空港で即没収され、最大30万円ほどの罰金が科されます。",
+          "say": "なりすましぼうしのためくうこうでそくぼっしゅうされ、さいだいさんじゅうまんえんほどのばっきんがかされます。"
+        }
+      ]
+    },
+    {
+      "label": "第2位 シンガポールのガム",
+      "headline": "第2位 チューインガムの持ち込み（1992年事件）",
+      "lines": [
+        {
+          "text": "第2位は、シンガポールへの「チューインガムの持ち込み」です。",
+          "say": "だいにいは、シンガポールへのチューインガムのもちこみです。"
+        },
+        {
+          "text": "道に捨てるだけでなく、スーツケースに入れて持ち込むこと自体が原則禁止です。",
+          "say": "みちにすてるだけでなく、スーツケースにいれてもちこむことじたいがげんそくきんしです。"
+        },
+        {
+          "text": "実はきっかけは1992年、地下鉄のドアセンサーにガムが貼られ運行が止まった事件でした。",
+          "say": "じつはきっかけはせんきゅうひゃくきゅうじゅうにねん、ちかてつのドアセンサーにガムがはられうんこうがとまったじけんでした。"
+        },
+        {
+          "text": "違反すると10万円以上の高額な罰金になるケースがあります。",
+          "say": "いはんするとじゅうまんえんいじょうのこうがくなばっきんになるケースがあります。"
+        }
+      ]
+    },
+    {
+      "label": "第1位 タイの電子・加熱式タバコ",
+      "headline": "第1位 タイでの電子タバコ・加熱式タバコ",
+      "lines": [
+        {
+          "text": "そして第1位が、日本人に人気のタイでの「電子タバコと加熱式タバコ」です。",
+          "say": "そしてだいいちいが、にほんじんににんきのタイでのでんしタバコとかねつしきタバコです。"
+        },
+        {
+          "text": "「街で吸わなければ大丈夫」と思う人が多いですが、実はカバンにあるだけで違法です。",
+          "say": "まちですわなければだいじょうぶとおもうひとがおおいですが、じつはカバンにあるだけでいほうです。"
+        }
+      ]
+    },
+    {
+      "label": "最大50万円の罰金と拘束",
+      "headline": "持ち込み自体が厳禁・最大50万円や拘束も",
+      "lines": [
+        {
+          "text": "タイでは持ち込み自体が厳禁で、最大50万円ほどの罰金や拘束の対象になります。",
+          "say": "タイではもちこみじたいがげんきんで、さいだいごじゅうまんえんほどのばっきんやこうそくのたいしょうになります。"
+        },
+        {
+          "text": "実際に日本人旅行者が空港や街頭で摘発される被害が相次いでいます。",
+          "say": "じっさいににほんじんりょこうしゃがくうこうやがいとうでてきはつされるひがいがあいついでいます。"
+        }
+      ]
+    },
+    {
+      "label": "出発前のスーツケース確認",
+      "headline": "到着した瞬間に現地の法律が適用される",
+      "lines": [
+        {
+          "text": "日本の空港売店で買えても、到着した瞬間にその国の法律が適用されます。",
+          "say": "にほんのくうこうばいてんでかえても、とうちゃくしたしゅんかんにそのくにのほうりつがてきようされます。"
+        },
+        {
+          "text": "次の海外旅行でスーツケースを閉じる前に、迷彩柄や電子タバコがないか必ず確認してください。",
+          "say": "つぎのかいがいりょこうでスーツケースをとじるまえに、めいさいがらやでんしタバコがないかかならずかくにんしてください。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "stage": "find",
+  "issue": 424,
+  "date": "2026-12-30",
+  "title": "駅前の大通りにあるのに1000年間誰も入れない…一歩入れば二度と出られない禁足地「八幡の藪知らず」",
+  "masthead": "聖域と禁足地\n街の真ん中に残る開かずの森",
+  "source": "千葉県市川市史・葛飾八幡宮および『江戸名所図会』不知森（八幡の藪知らず）史料",
+  "style": "jinja",
+  "kicker": "聖域と禁足地",
+  "keywords": [
+    "禁足地",
+    "1000年間",
+    "八幡の藪知らず",
+    "18メートル",
+    "二度と",
+    "怨霊"
+  ],
+  "pace": {
+    "speed": 1.13,
+    "line_pause": 0.25,
+    "scene_pause": 0.42
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/owner-flute-1-long.mp3",
+    "file:stories/media/2026-12-30-kenh10-yawata-no-yabushirazu-kinsokuchi/shot_01.mp4",
+    "file:stories/media/2026-12-30-kenh10-yawata-no-yabushirazu-kinsokuchi/shot_05.mp4",
+    "file:stories/media/2026-12-30-kenh10-yawata-no-yabushirazu-kinsokuchi/shot_06.mp4",
+    "file:stories/media/2026-12-30-kenh10-yawata-no-yabushirazu-kinsokuchi/shot_07.mp4",
+    "file:stories/media/2026-12-30-kenh10-yawata-no-yabushirazu-kinsokuchi/shot_08.mp4",
+    "file:stories/media/2026-12-30-kenh10-yawata-no-yabushirazu-kinsokuchi/shot_09.mp4",
+    "file:stories/media/2026-12-30-kenh10-yawata-no-yabushirazu-kinsokuchi/shot_10.mp4",
+    "wiki:八幡の藪知らず => Yawata no Yabushirazu sacred forbidden bamboo grove stone fence and small shrine in Ichikawa Chiba",
+    "wiki:葛飾八幡宮 => Katsushika Hachimangu Shinto shrine in Ichikawa Chiba",
+    "jps:八幡不知森 江戸名所図会",
+    "jps:葛飾八幡宮",
+    "wiki:平将門の首塚 => Taira no Masakado Kubizuka stone monument in central Tokyo",
+    "video:pexels:bamboo forest wind mist",
+    "video:pixabay:bamboo grove japan"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.3
+  },
+  "scenes": [
+    {
+      "label": "駅前1000年の禁足地",
+      "headline": "大通り沿いに残された不可侵の竹藪",
+      "lines": [
+        {
+          "text": "駅前の大通りに面しているのに、1000年間誰も足を踏み入れない禁足地がある。",
+          "say": "えきまえのおおどおりにめんしているのに、せんねんかんだれもあしをふみいれないきんそくちがある。",
+          "quote": true
+        }
+      ]
+    },
+    {
+      "label": "18メートル四方の謎",
+      "headline": "向こう側が透けて見えるほど小さな森",
+      "lines": [
+        {
+          "text": "千葉県市川市に実在する、「八幡の藪知らず」だ。",
+          "say": "ちばけんいちかわしにじつざいする、やわたのやぶしらずだ。"
+        },
+        {
+          "text": "広さはわずか18メートル四方で、外から向こう側の道路が透けて見えるほど小さい。",
+          "say": "ひろさはわずかじゅうはちメートルしほうで、そとからむこうがわのどうろがすけてみえるほどちいさい。"
+        },
+        {
+          "text": "それなのに「一度入れば二度と出られない」と、江戸時代から固く恐れられてきた。",
+          "say": "それなのにいちどはいればにどとでられないと、えどじだいからかたくおそれられてきた。"
+        }
+      ]
+    },
+    {
+      "label": "平将門と古地図の不知森",
+      "headline": "幕府ですら手を出せなかった聖域",
+      "lines": [
+        {
+          "text": "由来には、平将門の怨霊が宿るという説や、古代の貴人の墓という伝承が残る。",
+          "say": "ゆらいには、たいらのまさかどのおんりょうがやどるというせつや、こだいのきじんのはかというでんしょうがのこる。"
+        },
+        {
+          "text": "江戸の古地図にも「不知森」と記され、幕府ですら手を出せない聖域だった。",
+          "say": "えどのこちずにもしらずのもりとしるされ、ばくふですらてをだせないせいいきだった。"
+        }
+      ]
+    },
+    {
+      "label": "神職すら入らない掟",
+      "headline": "倒れた竹も切らず自然に土へ還す",
+      "lines": [
+        {
+          "text": "最も異様なのは、管理する神社の神職すら中へ入らないことだ。",
+          "say": "もっともいようなのは、かんりするじんじゃのしんしょくすらなかへはいらないことだ。"
+        },
+        {
+          "text": "台風で竹が倒れても人の手では切らず、自然に朽ちて土へ還るまで見守られる。",
+          "say": "たいふうでたけがたおれてもひとのてではきらず、しぜんにくちてつちへかえるまでみまもられる。"
+        },
+        {
+          "text": "藪の縁に建つ小さな社も、森の奥ではなく道路の境界ギリギリに祀られているのだ。",
+          "say": "やぶのふちにたつちいさなやしろも、もりのおくではなくどうろのきょうかいギリギリにまつられているのだ。"
+        }
+      ]
+    },
+    {
+      "label": "都市開発が避けた結界",
+      "headline": "物理的な柵を超えた日本人の畏怖",
+      "lines": [
+        {
+          "text": "かつては底なし沼や、窪地に溜まる有毒ガスが原因ではないかとも推測された。",
+          "say": "かつてはそこなしぬまや、くぼちにたまるゆうどくガスがげんいんではないかともすいそくされた。"
+        },
+        {
+          "text": "だが真の理由は、物理的な柵ではなく日本人が守り抜いた「心の結界」にある。",
+          "say": "だがしんのりゆうは、ぶつりてきなさくではなくにほんじんがまもりぬいたこころのけっかいにある。"
+        },
+        {
+          "text": "都市開発の波も、この18メートルだけは避けて通った。",
+          "say": "としかいはつのなみも、このじゅうはちメートルだけはさけてとおった。"
+        }
+      ]
+    },
+    {
+      "label": "止まった1000年の時間",
+      "headline": "踏み込まないことで守られる聖域",
+      "lines": [
+        {
+          "text": "市役所と車の騒音に囲まれながら、石柵の内側だけ1000年前の時間が止まっている。",
+          "say": "しやくしょとくるまのそうおんにかこまれながら、いしさくのうちがわだけせんねんまえのじかんがとまっている。"
+        },
+        {
+          "text": "踏み込まないことで神聖さを守るこの小さな竹藪は、今も静かに街を見つめているのだ。",
+          "say": "ふみこまないことでしんせいさをまもるこのちいさなたけやぶは、いまもしずかにまちをみつめているのだ。"
+        }
+      ]
+    }
+  ]
+}

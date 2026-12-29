@@ -1,0 +1,153 @@
+{
+  "stage": "find",
+  "issue": 433,
+  "date": "2026-12-30",
+  "title": "「95年前の恩を忘れない」明治天皇が救ったトルコ軍艦エルトゥールル号と戦火のテヘランへ飛んだ奇跡の救出機",
+  "source": "外務省外交史料館記録・和歌山県串本町『トルコ軍艦遭難記念誌』",
+  "style": "magazine",
+  "kicker": "皇室の物語",
+  "keywords": [
+    "95年前",
+    "215名",
+    "明治天皇",
+    "エルトゥールル号"
+  ],
+  "pace": {
+    "speed": 1.16,
+    "line_pause": 0.2,
+    "scene_pause": 0.34
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/owner-flute-1-long.mp3",
+    "jps:明治天皇 肖像",
+    "wiki:明治天皇 => Portrait photograph of Emperor Meiji in ceremonial uniform",
+    "jps:昭憲皇太后 肖像",
+    "wiki:昭憲皇太后 => Portrait photograph of Empress Shoken",
+    "wiki:エルトゥールル号遭難事件 => Ottoman frigate Ertugrul historical photograph and survivors in Japan 1890",
+    "wiki:エルトゥールル号 => Ertugrul frigate historic naval photograph 1890",
+    "wiki:トルコ軍艦遭難慰霊碑 => Ertugrul Memorial monument in Kushimoto Wakayama",
+    "wiki:樫野埼灯台 => Kashinozaki Lighthouse rocky coast in Kushimoto Oshima Wakayama",
+    "wiki:串本町 => Kushimoto Oshima rocky Pacific coastline in Wakayama",
+    "wiki:比叡 (コルベット) => Imperial Japanese Navy corvette Hiei historical photograph",
+    "wiki:金剛 (コルベット) => Imperial Japanese Navy corvette Kongo historical photograph",
+    "wiki:Turkish Airlines => Turkish Airlines McDonnell Douglas DC-10 passenger aircraft historical photo",
+    "wiki:マクドネル・ダグラス DC-10 => McDonnell Douglas DC-10 widebody airliner on runway",
+    "wiki:トゥルグト・オザル => Prime Minister Turgut Ozal of Turkey portrait photograph",
+    "wiki:メヘラーバード国際空港 => Mehrabad International Airport Tehran terminal and runway",
+    "wiki:イラン・イラク戦争 => Iran-Iraq War 1980s historical archival photograph",
+    "wiki:日本赤十字社 => Japanese Red Cross historical Meiji era medical relief nurses and doctors",
+    "wiki:トルコと日本の関係 => Japan Turkey friendship monument and historical diplomatic photograph"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.58
+  },
+  "scenes": [
+    {
+      "era": "昭和60年3月・戦火のテヘラン",
+      "headline": "攻撃開始まで残りわずか\n空港に取り残された215名の日本人",
+      "lines": [
+        {
+          "text": "「95年前の恩を忘れない」——戦火のテヘランへ迷わず飛んだトルコ機があった。",
+          "say": "「きゅうじゅうごねんまえのおんをわすれない」、せんかのテヘランへまよわずとんだトルコきがあった。",
+          "quote": true
+        },
+        {
+          "text": "昭和60年3月、48時間後の無差別攻撃を通告された空港に日本人215名が取り残された。",
+          "say": "しょうわろくじゅうねんさんがつ、よんじゅうはちじかんごのむさべつこうげきをつうこくされたくうこうににほんじんにひゃくじゅうごめいがとりのこされた。"
+        },
+        {
+          "text": "各国が自国民だけを乗せて脱出する中、日本の救援機は飛べなかった。",
+          "say": "かっこくがじこくみんだけをのせてだっしゅつするなか、にほんのきゅうえんきはとべなかった。"
+        }
+      ]
+    },
+    {
+      "era": "期限1時間前の滑走路",
+      "headline": "自国民500人を陸路へ回し\n日本人を最優先した2機のトルコ機",
+      "lines": [
+        {
+          "text": "期限の1時間前、絶望の滑走路へ2機のトルコ航空機が舞い降りた。",
+          "say": "きげんのいちじかんまえ、ぜつぼうのかっそうろへにきのトルコこうくうきがまいおりた。"
+        },
+        {
+          "text": "現地に残るトルコ人500人は陸路を選び、日本人に座席を譲ったのである。",
+          "say": "げんちにのこるトルコじんごひゃくにんはりくろをえらび、にほんじんにざせきをゆずったのである。"
+        },
+        {
+          "text": "なぜ他国の旅客機が、命がけで日本人を優先したのか。",
+          "say": "なぜたこくのりょかくきが、いのちがけでにほんじんをゆうせんしたのか。"
+        }
+      ]
+    },
+    {
+      "era": "明治23年9月・和歌山県串本沖",
+      "headline": "台風の大島沖で座礁した軍艦と\n非常食を差し出した貧しい漁村",
+      "lines": [
+        {
+          "text": "理由は95年前、明治23年9月の和歌山県串本沖にあった。",
+          "say": "りゆうはきゅうじゅうごねんまえ、めいじにじゅうさんねんくがつのわかやまけんくしもとおきにあった。"
+        },
+        {
+          "text": "台風でトルコ軍艦エルトゥールル号が座礁し、500名超が荒波へ消えた。",
+          "say": "たいふうでトルコぐんかんエルトゥールルごうがざしょうし、ごひゃくめいちょうがあらなみへきえた。"
+        },
+        {
+          "text": "貧しい大島の漁民は非常食をすべて出し、肌で生存者69名を温め抜いた。",
+          "say": "まずしいおおしまのぎょみんはひじょうしょくをすべてだし、はだでせいぞんしゃろくじゅうきゅうめいをあたためぬいた。"
+        }
+      ]
+    },
+    {
+      "era": "明治天皇と昭憲皇太后の即断",
+      "headline": "宮中から現地へ急派された医師団と\n帝国海軍2隻による本国送還",
+      "lines": [
+        {
+          "text": "明治天皇はただちに医師団を派遣され、昭憲皇太后も義援金を贈られた。",
+          "say": "めいじてんのうはただちにいしだんをはけんされ、しょうけんこうたいごうもぎえんきんをおくられた。"
+        },
+        {
+          "text": "さらに生存者を日本の軍艦『比叡』と『金剛』に乗せ、祖国まで送り届けたのだ。",
+          "say": "さらにせいぞんしゃをにほんのぐんかん「ひえい」と「こんごう」にのせ、そこくまでおくりとどけたのだ。",
+          "quote": true
+        }
+      ]
+    },
+    {
+      "era": "教科書に刻まれた95年間",
+      "headline": "親から子へ語り継がれた恩義と\nオザル首相が下した決断",
+      "lines": [
+        {
+          "text": "トルコはこの恩義を小学校の教科書に載せ、95年間語り継いできた。",
+          "say": "トルコはこのおんぎをしょうがっこうのきょうかしょにのせ、きゅうじゅうごねんかんかたりついできた。"
+        },
+        {
+          "text": "だからこそテヘラン危機の夜、オザル首相は迷わず救出を命じたのである。",
+          "say": "だからこそテヘランききのよる、オザルしゅしょうはまよわずきゅうしゅつをめいじたのである。"
+        }
+      ]
+    },
+    {
+      "era": "時を超えた恩返し",
+      "headline": "世界中が胸を打たれた\n駐日トルコ大使の静かな返答",
+      "lines": [
+        {
+          "text": "理由を問われた駐日トルコ大使は、ただ静かにこう語っている。",
+          "say": "りゆうをとわれたちゅうにちトルコたいしは、ただしずかにこうかたっている。"
+        },
+        {
+          "text": "「エルトゥールル号の恩を、私たちはただお返ししただけです」",
+          "say": "「エルトゥールルごうのおんを、わたしたちはただおかえししただけです」"
+        }
+      ]
+    }
+  ]
+}

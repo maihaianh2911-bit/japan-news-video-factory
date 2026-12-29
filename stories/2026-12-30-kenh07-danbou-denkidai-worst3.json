@@ -1,0 +1,185 @@
+{
+  "stage": "find",
+  "issue": 427,
+  "date": "2026-12-30",
+  "title": "【暖房1時間いくら？】「小さいから安い」は大間違い…部屋の暖房器具で電気代が高いワーストランキング3選",
+  "source": "経済産業省 資源エネルギー庁 省エネポータル・全国家庭電気製品公正取引協議会 電力料金目安単価31円/kWh試算",
+  "style": "okane",
+  "keywords": [
+    "電気代",
+    "月8,800円",
+    "1200W",
+    "第1位",
+    "約37円"
+  ],
+  "pace": {
+    "speed": 1.16,
+    "line_pause": 0.18,
+    "scene_pause": 0.32
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/fluffing-a-duck.mp3",
+    "file:stories/media/2026-12-30-kenh07-danbou-denkidai-worst3/specimen_s01.png",
+    "file:stories/media/2026-12-30-kenh07-danbou-denkidai-worst3/zu_s02.png",
+    "file:stories/media/2026-12-30-kenh07-danbou-denkidai-worst3/zu_s03.png",
+    "file:stories/media/2026-12-30-kenh07-danbou-denkidai-worst3/zu_s04.png",
+    "file:stories/media/2026-12-30-kenh07-danbou-denkidai-worst3/specimen_s05.png",
+    "file:stories/media/2026-12-30-kenh07-danbou-denkidai-worst3/shot_01.jpg",
+    "file:stories/media/2026-12-30-kenh07-danbou-denkidai-worst3/shot_02.jpg",
+    "file:stories/media/2026-12-30-kenh07-danbou-denkidai-worst3/shot_04.jpg",
+    "file:stories/media/2026-12-30-kenh07-danbou-denkidai-worst3/shot_05.jpg",
+    "file:stories/media/2026-12-30-kenh07-danbou-denkidai-worst3/shot_06.jpg",
+    "file:stories/media/2026-12-30-kenh07-danbou-denkidai-worst3/shot_07.jpg",
+    "file:stories/media/2026-12-30-kenh07-danbou-denkidai-worst3/shot_08.jpg",
+    "file:stories/media/2026-12-30-kenh07-danbou-denkidai-worst3/shot_09.jpg",
+    "wiki:こたつ => traditional Japanese living room kotatsu table with quilt",
+    "wiki:電気毛布 => electric heating blanket folded on bed or sofa",
+    "wiki:エア・コンディショナー => Japanese white wall-mounted split room air conditioner indoor unit",
+    "wiki:ファンヒーター => compact white ceramic fan heater in Japanese room",
+    "wiki:ヘアドライヤー => handheld electric hair dryer closeup"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.22
+  },
+  "scenes": [
+    {
+      "label": "小型暖房の電気代フック",
+      "okane": {
+        "stack": [
+          [
+            "暖房の電気代",
+            "white"
+          ],
+          [
+            "小さい器具ほど",
+            "white"
+          ],
+          [
+            "実は月8000円",
+            "yellow"
+          ],
+          [
+            "大損してます！",
+            "red"
+          ]
+        ],
+        "circle": [
+          0.48,
+          0.7,
+          0.26,
+          0.06
+        ]
+      },
+      "lines": [
+        {
+          "text": "部屋の暖房器具、「小さいから安い」と思って使うと電気代で大損するんです！",
+          "say": "へやのだんぼうきぐ、ちいさいからやすいとおもってつかうとでんきだいでおおぞんするんです！"
+        }
+      ]
+    },
+    {
+      "label": "第3位 こたつと電気毛布",
+      "okane": {
+        "circle": [
+          0.5,
+          0.36,
+          0.22,
+          0.08
+        ]
+      },
+      "lines": [
+        {
+          "text": "第3位は、冬のリビングの定番「こたつ」と「電気毛布」です。",
+          "say": "だいさんいは、ふゆのリビングのていばん、こたつとでんきもうふです。"
+        },
+        {
+          "text": "実はこの2つ、全暖房の中で圧倒的に電気代が安いんですよね。",
+          "say": "じつはこのふたつ、ぜんだんぼうのなかで、あっとうてきにでんきだいがやすいんですよね。"
+        },
+        {
+          "text": "電気毛布は1時間たった約1.5円、こたつでも弱なら約3円で済みます。",
+          "say": "でんきもうふはいちじかんたったやくいってんごえん、こたつでもじゃくならやくさんえんですみます。"
+        }
+      ]
+    },
+    {
+      "label": "第2位 エアコン風量自動",
+      "lines": [
+        {
+          "text": "第2位は、部屋全体を温める「エアコンの暖房」で1時間約15円です。",
+          "say": "だいにいは、へやぜんたいをあたためるエアコンのだんぼうで、いちじかんやくじゅうごえんです。"
+        },
+        {
+          "text": "節電しようと風量を「弱」にしている人が多いんですが、実は逆効果なんです。",
+          "say": "せつでんしようとふうりょうをじゃくにしているひとがおおいんですが、じつはぎゃくこうかなんです。"
+        },
+        {
+          "text": "温まるまでモーターが全力で回り続けるため、風量は「自動」が一番安くなります。",
+          "say": "あたたまるまでモーターがぜんりょくでまわりつづけるため、ふうりょうはじどうがいちばんやすくなります。"
+        }
+      ]
+    },
+    {
+      "label": "第1位 セラミックヒーター",
+      "okane": {
+        "circle": [
+          0.5,
+          0.35,
+          0.26,
+          0.08
+        ]
+      },
+      "lines": [
+        {
+          "text": "そして電気代ワースト第1位が、「セラミックファンヒーター」です。",
+          "say": "そしてでんきだいワーストだいいちいが、セラミックファンヒーターです。"
+        },
+        {
+          "text": "小さくて手軽なのに、1時間の電気代は約37円もかかるんです。",
+          "say": "ちいさくててがるなのに、いちじかんのでんきだいはやくさんじゅうななえんもかかるんです。"
+        },
+        {
+          "text": "1200Wは、ドライヤーを強風でつけっぱなしにするのと同じなんですよね。",
+          "say": "せんにひゃくワットは、ドライヤーをきょうふうでつけっぱなしにするのとおなじなんですよね。"
+        },
+        {
+          "text": "部屋で毎日8時間使うと、これ1台で月8,800円を超えてしまいます。",
+          "say": "へやでまいにちはちじかんつかうと、これいちだいでつきはっせんはっぴゃくえんをこえてしまいます。"
+        }
+      ]
+    },
+    {
+      "label": "脱衣所15分の賢い使い分け",
+      "lines": [
+        {
+          "text": "で、ここからが重要なんですけど、小型ヒーターがダメなわけではありません。",
+          "say": "で、ここからがじゅうようなんですけど、こがたヒーターがダメなわけではありません。"
+        },
+        {
+          "text": "脱衣所やトイレで「15分だけ」使うなら、1回9円でヒートショックも防げます。",
+          "say": "だついじょやトイレでじゅうごふんだけつかうなら、いっかいきゅうえんでヒートショックもふせげます。"
+        }
+      ]
+    },
+    {
+      "label": "裏面のW数確認と保存CTA",
+      "lines": [
+        {
+          "text": "広い部屋はエアコン自動と電気毛布、狭い場所だけ小型ヒーターと使い分けましょう。",
+          "say": "ひろいへやはエアコンじどうとでんきもうふ、せまいばしょだけこがたヒーターとつかいわけましょう。"
+        },
+        {
+          "text": "今すぐ保存して、家のヒーターの裏にある「消費電力W数」をチェックしてみてください！",
+          "say": "いますぐほぞんして、いえのヒーターのうらにあるしょうひでんりょくワットすうをチェックしてみてください！"
+        }
+      ]
+    }
+  ]
+}

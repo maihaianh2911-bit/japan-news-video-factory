@@ -1,0 +1,150 @@
+{
+  "stage": "find",
+  "issue": 421,
+  "date": "2026-12-30",
+  "title": "一見とても親切に見えて…実は50代から静かに距離を置くべき人の特徴3選",
+  "source": "対人ストレス心理学・中高年世代の境界線（バウンダリー）研究",
+  "style": "otona",
+  "masthead": "一見とても親切に見えて\n50代から距離を置くべき人",
+  "kicker": "違和感を覚えたら「静かにフェードアウト」でいい",
+  "keywords": [
+    "50代",
+    "距離",
+    "支配",
+    "違和感"
+  ],
+  "pace": {
+    "speed": 1.13,
+    "line_pause": 0.24,
+    "scene_pause": 0.4
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": true,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/kotoba-modern-rhodes.mp3",
+    "file:stories/media/2026-12-30-kenh13-50dai-kyori-oku-hito-3sen/shot_01.jpg",
+    "file:stories/media/2026-12-30-kenh13-50dai-kyori-oku-hito-3sen/shot_02.jpg",
+    "file:stories/media/2026-12-30-kenh13-50dai-kyori-oku-hito-3sen/shot_03.jpg",
+    "file:stories/media/2026-12-30-kenh13-50dai-kyori-oku-hito-3sen/shot_04.jpg",
+    "file:stories/media/2026-12-30-kenh13-50dai-kyori-oku-hito-3sen/shot_05.jpg",
+    "file:stories/media/2026-12-30-kenh13-50dai-kyori-oku-hito-3sen/shot_06.jpg",
+    "file:stories/media/2026-12-30-kenh13-50dai-kyori-oku-hito-3sen/shot_07.jpg",
+    "file:stories/media/2026-12-30-kenh13-50dai-kyori-oku-hito-3sen/shot_08.jpg",
+    "file:stories/media/2026-12-30-kenh13-50dai-kyori-oku-hito-3sen/shot_10.jpg",
+    "file:stories/media/2026-12-30-kenh13-50dai-kyori-oku-hito-3sen/shot_11.jpg",
+    "file:stories/media/2026-12-30-kenh13-50dai-kyori-oku-hito-3sen/shot_12.jpg",
+    "file:stories/media/2026-12-30-kenh13-50dai-kyori-oku-hito-3sen/shot_13.jpg",
+    "file:stories/media/2026-12-30-kenh13-50dai-kyori-oku-hito-3sen/shot_14.jpg",
+    "file:stories/media/2026-12-30-kenh13-50dai-kyori-oku-hito-3sen/shot_15.jpg",
+    "file:stories/media/2026-12-30-kenh13-50dai-kyori-oku-hito-3sen/shot_16.jpg",
+    "file:stories/media/2026-12-30-kenh13-50dai-kyori-oku-hito-3sen/shot_17.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.25
+  },
+  "scenes": [
+    {
+      "label": "一見いい人の罠",
+      "lines": [
+        {
+          "text": "50代から心をすり減らす原因は、嫌な人ではなく「一見いい人」である。",
+          "say": "ごじゅうだいからこころをすりへらすげんいんは、いやなひとではなくいっけんいいひとである。"
+        },
+        {
+          "text": "笑顔の裏であなたの気力を奪う人には、3つの共通点がある。",
+          "say": "えがおのうらであなたのきりょくをうばうひとには、みっつのきょうつうてんがある。"
+        }
+      ]
+    },
+    {
+      "label": "1つ目 心配を装う噂話",
+      "lines": [
+        {
+          "text": "1つ目は、「心配だから」と言いながら他人の噂話を持ってくる人だ。",
+          "say": "ひとつめは、しんぱいだからといいながらたにんのうわさばなしをもってくるひとだ。",
+          "yellow": true
+        },
+        {
+          "text": "「ここだけの話だけど」と親しげに誰かの不幸を打ち明けてくる。",
+          "say": "ここだけのはなしだけどとしたしげにだれかのふこうをうちあけてくる。"
+        },
+        {
+          "text": "その人は別の席へ行けば、あなたの秘密も同じ笑顔で語っているのだ。",
+          "say": "そのひとはべつのせきへいけば、あなたのひみつもおなじえがおでかたっているのだ。"
+        }
+      ]
+    },
+    {
+      "label": "2つ目 見返りを求める親切",
+      "lines": [
+        {
+          "text": "2つ目は、頼んでいない親切を押しつけて見返りを求める人である。",
+          "say": "ふたつめは、たのんでいないしんせつをおしつけてみかえりをもとめるひとである。",
+          "yellow": true
+        },
+        {
+          "text": "最初は世話を焼くのに、思い通りに動かないと途端に不機嫌になる。",
+          "say": "さいしょはせわをやくのに、おもいどおりにうごかないととたんにふきげんになる。"
+        },
+        {
+          "text": "「せっかくしてあげたのに」が出る人は、善意で相手を支配している。",
+          "say": "せっかくしてあげたのにがでるひとは、ぜんいであいてをしはいしている。"
+        }
+      ]
+    },
+    {
+      "label": "3つ目 慢性的な愚痴と被害者意識",
+      "lines": [
+        {
+          "text": "3つ目は、どんな話題でも最後は「自分が一番不幸だ」と嘆く人だ。",
+          "say": "みっつめは、どんなわだいでもさいごはじぶんがいちばんふこうだとなげくひとだ。",
+          "yellow": true
+        },
+        {
+          "text": "会うたびに愚痴を2時間も聞かされ、帰り道でどっと疲れが出る。",
+          "say": "あうたびにぐちをにじかんもきかされ、かえりみちでどっとつかれがでる。"
+        },
+        {
+          "text": "優しい聞き役を見つけて、感情の捨て場にしているだけなのである。",
+          "say": "やさしいききやくをみつけて、かんじょうのすてばにしているだけなのである。"
+        }
+      ]
+    },
+    {
+      "label": "戦わずに距離を置く技術",
+      "lines": [
+        {
+          "text": "こういう相手と正面から話し合って理解を求めるのは逆効果だ。",
+          "say": "こういうあいてとしょうめんからはなしあってりかいをもとめるのはぎゃっこうかだ。"
+        },
+        {
+          "text": "相手は悪気がないため、指摘すると被害者になって攻撃してくる。",
+          "say": "あいてはわるぎがないため、してきするとひがいしゃになってこうげきしてくる。"
+        },
+        {
+          "text": "正解は戦うことではなく、返信を遅らせて会う回数を静かに減らすこと。",
+          "say": "せいかいはたたかうことではなく、へんしんをおくらせてあうかいすうをしずかにへらすこと。"
+        }
+      ]
+    },
+    {
+      "label": "直感を信じるピーク切り",
+      "lines": [
+        {
+          "text": "全員に好かれるために自分を削る人は、後半の人生で消耗していく。",
+          "say": "ぜんいんにすかれるためにじぶんをけずるひとは、こうはんのじんせいでしょうもうしていく。"
+        },
+        {
+          "text": "「なんだか疲れる」という直感を信じて離れる人だけが、心の平穏を守り抜く。",
+          "say": "なんだかつかれるというちょっかんをしんじてはなれるひとだけが、こころのへいおんをまもりぬく。"
+        }
+      ]
+    }
+  ]
+}
