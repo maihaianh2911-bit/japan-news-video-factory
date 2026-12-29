@@ -1,0 +1,275 @@
+{
+  "demo": false,
+  "duration_seconds": 76.81,
+  "release": {
+    "url": "",
+    "published": "2026-12-30",
+    "publisher": "国土地理院 沿岸海域地形図・海上保安庁 東京湾海上交通センター統計・東京湾口道路調査資料",
+    "title": "東京湾の入口はたった「7キロ」しかないのに…なぜ千葉と神奈川に橋を架けないのか？水深500メートルの東京海底谷と1日500隻の壁"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Bay_Aqua-Line.jpg",
+      "title": "Tokyo Bay Aqua-Line.jpg",
+      "creator": "Hideyuki KAMON from Takarazuka, Hyogo, Japan",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kannonzaki_Lighthouse.jpg",
+      "title": "Kannonzaki Lighthouse.jpg",
+      "creator": "Quercus acuta",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Cape_Futsu_aerial.jpg",
+      "title": "Cape Futsu aerial.jpg",
+      "creator": "Graeme Bartlett",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:ISS064-E-40707_-_View_of_Japan_-_Tokyo_Bay_-_Boso_Peninsula_-_Greater_Tokyo_Area_-_Ichihara_-_Sodegaura_-_Kimitsu,_Chiba_-_Cape_Futtsu_-_Tateyama_-_Chikuracho_(cropped).jpg",
+      "title": "ISS064-E-40707 - View of Japan - Tokyo Bay - Boso Peninsula - Greater Tokyo Area - Ichihara - Sodegaura - Kimitsu, Chiba - Cape Futtsu - Tateyama - Chikuracho (cropped).jpg",
+      "creator": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Uragasuido_01.jpg",
+      "title": "Uragasuido 01.jpg",
+      "creator": "Aimaimyi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Yokohama_Bay_Bridge.jpg",
+      "title": "Yokohama Bay Bridge.jpg",
+      "creator": "DeepSkyBlue",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E8%88%AA%E8%A1%8C%E4%B8%AD%E3%81%AE%E6%9D%B1%E4%BA%AC%E6%B9%BE%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC%E3%80%8C%E3%81%8F%E3%82%8A%E3%81%AF%E3%81%BE%E4%B8%B8%E3%80%8DP1010138.jpg",
+      "title": "航行中の東京湾フェリー「くりはま丸」P1010138.jpg",
+      "creator": "白蛇の騎士",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "chiri-pulse-discovery.mp3",
+    "page": "",
+    "creator": "Title: Map Discovery Kalimba Pulse (Original Procedural Synthesis)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "わずか7キロの入口",
+      "headline": "",
+      "lines": [
+        "東京湾の入口はたった7キロなのに、なぜ橋もトンネルも1本もないのでしょうか？",
+        "北側を走るアクアラインの15キロより、半分以下の近さです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "とうきょうわんのいりぐちはたったななキロなのに、なぜはしもトンネルもいっぽんもないのでしょうか？",
+        "きたがわをはしるアクアラインのじゅうごキロより、はんぶんいかのちかさです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Tokyo_Bay_Aqua-Line.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Tokyo_Bay_Aqua-Line.jpg"
+      ]
+    },
+    {
+      "label": "観音崎と富津岬",
+      "headline": "神奈川県横須賀市と千葉県富津市が向き合う浦賀水道",
+      "lines": [
+        "神奈川県の観音崎と千葉県の富津岬が迫る、この海峡を浦賀水道と呼びます。",
+        "最大の壁は、海の底の地形です。"
+      ],
+      "visual": "photo",
+      "value": "観音崎と富津岬の7km",
+      "evidence": "",
+      "say": [
+        "かながわけんのかんのんざきとちばけんのふっつみさきがせまる、このかいきょうをうらがすいどうとよびます。",
+        "さいだいのかべは、うみのそこのちけいです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Kannonzaki_Lighthouse.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kannonzaki_Lighthouse.jpg",
+        "https://commons.wikimedia.org/wiki/File:Cape_Futsu_aerial.jpg"
+      ]
+    },
+    {
+      "label": "水深500mの海底谷",
+      "headline": "氷河期の川が削った巨大渓谷が東京タワーを飲み込む",
+      "lines": [
+        "アクアライン付近は水深30メートルほどで、人工島も造れました。",
+        "しかし湾の出口には、水深500メートルを超える東京海底谷が口を開けています。",
+        "333メートルの東京タワーが丸ごと沈む深い谷で、橋脚が立ちません。"
+      ],
+      "visual": "data",
+      "value": "水深500mの東京海底谷",
+      "evidence": "",
+      "say": [
+        "アクアラインふきんはすいしんさんじゅうメートルほどで、じんこうとうもつくれました。",
+        "しかしわんのでぐちには、すいしんごひゃくメートルをこえるとうきょうかいていこくがくちをあけています。",
+        "さんびゃくさんじゅうさんメートルのとうきょうタワーがまるごとしずむふかいたにで、きょうきゃくがたちません。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "1日500隻の過密航路",
+      "headline": "世界屈指の過密航路を大型タンカーや護衛艦が通過",
+      "lines": [
+        "2つ目の壁は、船の凄まじい交通量です。",
+        "この7キロの隙間を、巨大タンカーや貨物船が1日に約500隻も通ります。",
+        "計算すると約3分に1隻という、世界でも指折りの過密ルートです。"
+      ],
+      "visual": "photo",
+      "value": "約3分に1隻の巨大船",
+      "evidence": "",
+      "say": [
+        "ふたつめのかべは、ふねのすさまじいこうつうりょうです。",
+        "このななキロのすきまを、きょだいタンカーやかもつせんがいちにちにやくごひゃくせきもとおります。",
+        "けいさんするとやくさんぷんにいっせきという、せかいでもゆびおりのかみつルートです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:ISS064-E-40707_-_View_of_Japan_-_Tokyo_Bay_-_Boso_Peninsula_-_Greater_Tokyo_Area_-_Ichihara_-_Sodegaura_-_Kimitsu,_Chiba_-_Cape_Futtsu_-_Tateyama_-_Chikuracho_(cropped).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:ISS064-E-40707_-_View_of_Japan_-_Tokyo_Bay_-_Boso_Peninsula_-_Greater_Tokyo_Area_-_Ichihara_-_Sodegaura_-_Kimitsu,_Chiba_-_Cape_Futtsu_-_Tateyama_-_Chikuracho_(cropped).jpg",
+        "https://commons.wikimedia.org/wiki/File:Uragasuido_01.jpg"
+      ]
+    },
+    {
+      "label": "首都封鎖のリスク",
+      "headline": "万一の崩落で東京・横浜・千葉・横須賀の港が全滅",
+      "lines": [
+        "大型船を通すには海面から70メートル以上の超高層ブリッジが欠かせません。",
+        "もし大地震で橋が落ちれば、東京港も横浜港も横須賀基地も一瞬で封鎖されます。"
+      ],
+      "visual": "photo",
+      "value": "橋が落ちれば首都麻痺",
+      "evidence": "",
+      "say": [
+        "おおがたせんをとおすにはかいめんからななじゅうメートルいじょうのちょうこうそうブリッジがかかせません。",
+        "もしだいじしんではしがおちれば、とうきょうこうもよこはまこうもよこすかきちもいっしゅんでふうさされます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Yokohama_Bay_Bridge.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Yokohama_Bay_Bridge.jpg"
+      ]
+    },
+    {
+      "label": "凍結された1兆円構想",
+      "headline": "東京湾口道路構想は2008年に調査休止へ",
+      "lines": [
+        "事業費1兆円の東京湾口道路も計画されましたが、2008年に凍結されました。",
+        "今は久里浜と金谷を、東京湾フェリーが40分で結んでいます。"
+      ],
+      "visual": "photo",
+      "value": "総事業費1兆円で凍結",
+      "evidence": "",
+      "say": [
+        "じぎょうひいっちょうえんのとうきょうわんこうどうろもけいかくされましたが、にせんはちねんにとうけつされました。",
+        "いまはくりはまとかなやを、とうきょうわんフェリーがよんじゅっぷんでむすんでいます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:%E8%88%AA%E8%A1%8C%E4%B8%AD%E3%81%AE%E6%9D%B1%E4%BA%AC%E6%B9%BE%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC%E3%80%8C%E3%81%8F%E3%82%8A%E3%81%AF%E3%81%BE%E4%B8%B8%E3%80%8DP1010138.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:%E8%88%AA%E8%A1%8C%E4%B8%AD%E3%81%AE%E6%9D%B1%E4%BA%AC%E6%B9%BE%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC%E3%80%8C%E3%81%8F%E3%82%8A%E3%81%AF%E3%81%BE%E4%B8%B8%E3%80%8DP1010138.jpg"
+      ]
+    },
+    {
+      "label": "全国の近くて遠い場所",
+      "headline": "山や川や海に阻まれた全国のルート",
+      "lines": [
+        "あえて倍以上の15キロ地点にアクアラインを掘ったのは、浅くて安全な選択でした。",
+        "あなたの住む都道府県にも、地図ではすぐ近くなのに遠回りになる場所はありますか？"
+      ],
+      "visual": "data",
+      "value": "近くて遠い県境の謎",
+      "evidence": "",
+      "say": [
+        "あえてばいいじょうのじゅうごキロちてんにアクアラインをほったのは、あさくてあんぜんなせんたくでした。",
+        "あなたのすむとどうふけんにも、ちずではすぐちかくなのにとおまわりになるばしょはありますか？"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    }
+  ]
+}
