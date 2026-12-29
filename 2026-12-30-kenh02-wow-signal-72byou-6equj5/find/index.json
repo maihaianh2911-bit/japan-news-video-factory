@@ -1,0 +1,383 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/kagaku-scifi-tension.mp3",
+  "results": [
+   {
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "description": "kept in the repository: stories/media/music/kagaku-scifi-tension.mp3",
+    "file": "1-1.mp3",
+    "seconds": 90.0
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "file:stories/media/2026-12-30-kenh02-wow-signal-72byou-6equj5/shot_01.mp4",
+  "results": [
+   {
+    "title": "shot_01.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip drawn in code: stories/media/2026-12-30-kenh02-wow-signal-72byou-6equj5/shot_01.mp4",
+    "file": "2-1.jpg",
+    "clip": "2-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "file:stories/media/2026-12-30-kenh02-wow-signal-72byou-6equj5/shot_02.mp4",
+  "results": [
+   {
+    "title": "shot_02.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip drawn in code: stories/media/2026-12-30-kenh02-wow-signal-72byou-6equj5/shot_02.mp4",
+    "file": "3-1.jpg",
+    "clip": "3-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 4,
+  "query": "file:stories/media/2026-12-30-kenh02-wow-signal-72byou-6equj5/shot_03.mp4",
+  "results": [
+   {
+    "title": "shot_03.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip drawn in code: stories/media/2026-12-30-kenh02-wow-signal-72byou-6equj5/shot_03.mp4",
+    "file": "4-1.jpg",
+    "clip": "4-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "file:stories/media/2026-12-30-kenh02-wow-signal-72byou-6equj5/shot_04.mp4",
+  "results": [
+   {
+    "title": "shot_04.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip drawn in code: stories/media/2026-12-30-kenh02-wow-signal-72byou-6equj5/shot_04.mp4",
+    "file": "5-1.jpg",
+    "clip": "5-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "file:stories/media/2026-12-30-kenh02-wow-signal-72byou-6equj5/shot_06.mp4",
+  "results": [
+   {
+    "title": "shot_06.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip drawn in code: stories/media/2026-12-30-kenh02-wow-signal-72byou-6equj5/shot_06.mp4",
+    "file": "6-1.jpg",
+    "clip": "6-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 7,
+  "query": "file:stories/media/2026-12-30-kenh02-wow-signal-72byou-6equj5/shot_07.mp4",
+  "results": [
+   {
+    "title": "shot_07.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip drawn in code: stories/media/2026-12-30-kenh02-wow-signal-72byou-6equj5/shot_07.mp4",
+    "file": "7-1.jpg",
+    "clip": "7-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 8,
+  "query": "file:stories/media/2026-12-30-kenh02-wow-signal-72byou-6equj5/shot_08.mp4",
+  "results": [
+   {
+    "title": "shot_08.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip drawn in code: stories/media/2026-12-30-kenh02-wow-signal-72byou-6equj5/shot_08.mp4",
+    "file": "8-1.jpg",
+    "clip": "8-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 9,
+  "query": "file:stories/media/2026-12-30-kenh02-wow-signal-72byou-6equj5/shot_09.mp4",
+  "results": [
+   {
+    "title": "shot_09.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip drawn in code: stories/media/2026-12-30-kenh02-wow-signal-72byou-6equj5/shot_09.mp4",
+    "file": "9-1.jpg",
+    "clip": "9-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 10,
+  "query": "file:stories/media/2026-12-30-kenh02-wow-signal-72byou-6equj5/shot_10.mp4",
+  "results": [
+   {
+    "title": "shot_10.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ映像",
+    "description": "clip drawn in code: stories/media/2026-12-30-kenh02-wow-signal-72byou-6equj5/shot_10.mp4",
+    "file": "10-1.jpg",
+    "clip": "10-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 11,
+  "query": "file:stories/media/2026-12-30-kenh02-wow-signal-72byou-6equj5/zu_01.mp4",
+  "results": [
+   {
+    "title": "zu_01.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナル図解（コードで描画）",
+    "description": "clip drawn in code: stories/media/2026-12-30-kenh02-wow-signal-72byou-6equj5/zu_01.mp4",
+    "file": "11-1.jpg",
+    "clip": "11-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 12,
+  "query": "file:stories/media/2026-12-30-kenh02-wow-signal-72byou-6equj5/zu_02.mp4",
+  "results": [
+   {
+    "title": "zu_02.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナル図解（コードで描画）",
+    "description": "clip drawn in code: stories/media/2026-12-30-kenh02-wow-signal-72byou-6equj5/zu_02.mp4",
+    "file": "12-1.jpg",
+    "clip": "12-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 13,
+  "query": "wiki:File:Wow signal.jpg",
+  "results": [],
+  "error": "RuntimeError: wiki: no Wikidata item named 'File:Wow signal.jpg' (try the title of its Wikipedia article, its Wikidata item Q…, or a web: search); ja.wikipedia.org and en.wikipedia.org did not answer"
+ },
+ {
+  "k": 14,
+  "query": "video:nasa:Milky Way Sagittarius starfield",
+  "results": []
+ },
+ {
+  "k": 15,
+  "query": "video:nasa:Deep Space Network radio antenna night",
+  "results": []
+ },
+ {
+  "k": 16,
+  "query": "video:nasa:nebula deep space stars",
+  "results": []
+ },
+ {
+  "k": 17,
+  "query": "video:nasa:James Webb deep field galaxies",
+  "results": []
+ },
+ {
+  "k": 18,
+  "query": "wiki:Wow! シグナル => 1977 Wow signal 6EQUJ5 computer printout circled in red pen",
+  "results": [
+   {
+    "title": "File:Wow signal.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wow_signal.jpg",
+    "width": 1024,
+    "height": 578,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Credit: Big Ear Radio Observatory and North American AstroPhysical Observatory (NAAPO).",
+    "description": "A scan of a color copy of the original computer printout, taken several years after the 1977 arrival of the Wow! signal.",
+    "source": "commons/wiki",
+    "file": "18-1.jpg",
+    "sharp": 20
+   },
+   {
+    "title": "File:Wow signal location.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wow_signal_location.jpg",
+    "width": 2056,
+    "height": 1151,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Benjamin Crowell",
+    "description": "Location of the Wow! signal on a star map. I made the background star fields using yoursky, www.fourmilab.ch, which states that \"Images produced by Your Sky are in the public domain and may be used in any manner without permission, restriction, attribution, or compensation. Back links to Your Sky ar",
+    "source": "commons/wiki",
+    "file": "18-2.jpg",
+    "sharp": 39
+   },
+   {
+    "title": "File:Crab Nebula.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg",
+    "width": 3864,
+    "height": 3864,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA, ESA, J. Hester and A. Loll (Arizona State University)",
+    "description": "This is a mosaic image, one of the largest ever taken by NASA's Hubble Space Telescope, of the Crab Nebula, a six-light-year-wide expanding remnant of a star's supernova explosion. Japanese and Chinese astronomers recorded this violent event in 1054 CE. The orange filaments are the tattered remains ",
+    "source": "commons/wiki",
+    "file": "18-3.jpg",
+    "sharp": 34
+   },
+   {
+    "title": "File:Earth-moon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Earth-moon.jpg",
+    "width": 3000,
+    "height": 2400,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Apollo 8 crewmember Bill Anders",
+    "description": "This view of the rising Earth greeted the Apollo 8 astronauts as they came from behind the Moon after the fourth nearside orbit. Earth is about five degrees above the horizon in the photo. The unnamed surface features in the foreground are near the eastern limb of the Moon as viewed from Earth. The ",
+    "source": "commons/wiki",
+    "file": "18-4.jpg",
+    "sharp": 16
+   },
+   {
+    "title": "File:Wow signal (large).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wow_signal_(large).jpg",
+    "width": 1024,
+    "height": 846,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Credit: Big Ear Radio Observatory and North American AstroPhysical Observatory (NAAPO).",
+    "description": "A scan of a copy of the original computer printout, taken several years after the 1977 arrival of the Wow! signal.",
+    "source": "commons/wiki",
+    "file": "18-5.jpg",
+    "sharp": 62
+   },
+   {
+    "title": "File:Miitary Secret by Robert David Graham page 306.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Miitary_Secret_by_Robert_David_Graham_page_306.jpg",
+    "width": 1520,
+    "height": 2265,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Thebobweb",
+    "description": "This is an excerpt from a Navy biolgraphy wherein the author refers anecdotally to his involvement in a paranormal event that coincides with the SETI report of the 1977 Wow Signal.",
+    "source": "commons/category",
+    "file": "18-6.jpg",
+    "sharp": 78
+   },
+   {
+    "title": "File:Wow signal location star field.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wow_signal_location_star_field.jpg",
+    "width": 1424,
+    "height": 799,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Fashionslide (talk)",
+    "description": "background bitmap image needed for File:Wow signal location.svg, which is the source file for File:Wow signal location.jpg",
+    "source": "commons/category",
+    "file": "18-7.jpg",
+    "sharp": 37
+   },
+   {
+    "title": "File:Wow signal profile (2).png",
+    "page": "https://commons.wikimedia.org/wiki/File:Wow_signal_profile_(2).png",
+    "width": 800,
+    "height": 682,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Maxrossomachin",
+    "description": "Gráfico da intensidade do sinal em função do tempo equipado com uma função gaussiana.",
+    "source": "commons/category",
+    "file": "18-8.jpg",
+    "sharp": 35
+   },
+   {
+    "title": "File:Wow signal profile.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Wow_signal_profile.png",
+    "width": 512,
+    "height": 512,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Cmglee",
+    "description": "Plot of Wow! signal strength vs time",
+    "source": "commons/category",
+    "file": "18-9.jpg",
+    "sharp": 50
+   }
+  ],
+  "want": "1977 Wow signal 6EQUJ5 computer printout circled in red pen",
+  "ranked": false,
+  "wikidata": {
+   "id": "Q33297",
+   "label": "Wow! シグナル",
+   "description": "1977年にSETIプロジェクトが受信した電波信号"
+  }
+ }
+]
