@@ -1,5 +1,5 @@
 {
-  "stage": "render",
+  "stage": "find",
   "issue": 430,
   "date": "2026-12-30",
   "title": "ぬいぐるみみたいに短足なウォンバット、お尻で敵を潰して毎晩100個の「四角いフン」を積むカオスすぎる裏生態",
@@ -27,28 +27,21 @@
   },
   "searches": [
     "music:file:stories/media/music/fluffing-a-duck.mp3",
-    "video:wiki:Vombatus ursinus",
-    "video:wiki:ウォンバット",
-    "video:Common wombat",
-    "video:Wombat",
-    "video:Lasiorhinus latifrons",
-    "video:pixabay:wombat",
-    "video:pexels:wombat",
-    "video:pixabay:marsupial australia",
-    "video:wiki:Tasmanian devil",
-    "video:wiki:Sarcophilus harrisii",
-    "video:wiki:Canis lupus dingo",
-    "video:wiki:Phascolarctos cinereus",
-    "video:wiki:Macropus giganteus",
+    "video:peertube:wombat",
+    "video:wiki:Wombat",
+    "video:wiki:Common wombat",
+    "video:Wombats Maria Island",
+    "video:Wombat Mount Buller",
+    "video:Common wombat eating",
+    "video:wiki:Vombatidae",
+    "video:wiki:Lasiorhinus",
+    "video:Wombat Tasmania",
+    "video:peertube:marsupial wombat",
+    "video:wiki:Eastern grey kangaroo",
     "file:stories/media/2026-12-30-kenh04-wombat-oshiri-shikakui-fun/wombat_40kmh_scale.png",
     "file:stories/media/2026-12-30-kenh04-wombat-oshiri-shikakui-fun/wombat_cube_100_zu.png",
     "wiki:ウォンバット => living wild wombat walking in natural habitat or cube droppings, no museum taxidermy specimen",
-    "wiki:ヒメウォンバット => living wild common wombat Vombatus ursinus closeup fur and nose, no skeleton or specimen",
-    "video:marsupial",
-    "video:wiki:有袋類",
-    "video:Tasmania",
-    "video:wiki:カンガルー科",
-    "video:wiki:タスマニアデビル"
+    "wiki:ヒメウォンバット => living wild common wombat Vombatus ursinus closeup fur and nose, no skeleton or specimen"
   ],
   "music": {
     "pick": "1-1",
@@ -70,18 +63,6 @@
           "text": "その短い足でボルト並みに走るんかい！",
           "say": "そのみじかいあしでボルトなみにはしるんかい！",
           "yellow": true
-        }
-      ],
-      "photo": [
-        {
-          "pick": "5-2",
-          "move": "push-in",
-          "start": 1.5
-        },
-        {
-          "pick": "2-1",
-          "move": "push-in",
-          "start": 1.5
         }
       ]
     },
@@ -105,18 +86,6 @@
           "say": "おしりであたまカチわるにくだんせんやん！",
           "yellow": true
         }
-      ],
-      "photo": [
-        {
-          "pick": "3-1",
-          "move": "punch-in",
-          "start": 14.0
-        },
-        {
-          "pick": "15-1",
-          "move": "hold",
-          "depth": false
-        }
       ]
     },
     {
@@ -134,30 +103,6 @@
           "text": "体の中に金型でも仕込んどるんかい！",
           "say": "からだのなかにかながたでもしこんどるんかい！",
           "yellow": true
-        }
-      ],
-      "photo": [
-        {
-          "pick": "10-3",
-          "move": "push-in",
-          "start": 1.5,
-          "focus": [
-            0.0,
-            0.5
-          ]
-        },
-        {
-          "pick": "18-16",
-          "move": "push-in",
-          "focus": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "pick": "5-1",
-          "move": "punch-in",
-          "start": 27.0
         }
       ]
     },
@@ -177,23 +122,6 @@
           "say": "レゴブロックかんかくできれいにつむなや！",
           "yellow": true
         }
-      ],
-      "photo": [
-        {
-          "pick": "21-5",
-          "move": "push-in",
-          "start": 0.5
-        },
-        {
-          "pick": "16-1",
-          "move": "hold",
-          "depth": false
-        },
-        {
-          "pick": "13-3",
-          "move": "push-in",
-          "start": 18.0
-        }
       ]
     },
     {
@@ -206,18 +134,6 @@
         {
           "text": "だが穴掘りで土が入らないよう、袋の口だけお尻側へ向かって開いている。",
           "say": "だがあなほりでつちがはいらないよう、ふくろのくちだけおしりがわへむかってひらいている。"
-        }
-      ],
-      "photo": [
-        {
-          "pick": "14-1",
-          "move": "push-in",
-          "start": 16.5
-        },
-        {
-          "pick": "21-4",
-          "move": "push-in",
-          "start": 0.5
         }
       ]
     },
@@ -233,20 +149,7 @@
           "say": "わがこのめのまえがこうじょうのでぐちやんけ！",
           "yellow": true
         }
-      ],
-      "photo": [
-        {
-          "pick": "21-3",
-          "move": "push-in",
-          "start": 0.5
-        },
-        {
-          "pick": "14-2",
-          "move": "pull-back",
-          "start": 4.0
-        }
       ]
     }
-  ],
-  "review": "23/23"
+  ]
 }

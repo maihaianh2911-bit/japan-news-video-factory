@@ -828,15 +828,21 @@ def music_find(query, k, out):
     return kept
 
 
-def video_search(query):
-    """Videos on Commons with a licence that allows use, HD (1080p/4K -> 720p) prioritized ahead of legacy low-res
-    transcodes, never downgrading a 720p/1080p original down to a 240p/480p preview derivative."""
-    params = urlencode({
-        "action": "query", "format": "json", "generator": "search", "gsrsearch": f"{query} filetype:video",
-        "gsrnamespace": 6, "gsrlimit": 35, "prop": "videoinfo", "viprop": "url|size|mime|derivatives|extmetadata",
-    })
-    data = json.loads(get(f"https://commons.wikimedia.org/w/api.php?{params}"))
-    pages = sorted(data.get("query", {}).get("pages", {}).values(), key=lambda page: page.get("index", 0))
+VIDEO_FILE_RE = re.compile(r"\.(?:webm|mp4|ogv|mov)$", re.I)
+PEERTUBE_SEARCH = "https://search.joinpeertube.org/api/v1/search/videos"
+PEERTUBE_LICENSES = {
+    1: ("CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/"),
+    2: ("CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/"),
+    7: ("CC0 1.0", "https://creativecommons.org/publicdomain/zero/1.0/"),
+}
+PEERTUBE_NOISE_RE = re.compile(
+    r"\b(?:podcast|gameplay|let'?s\s*play|minecraft|roblox|fortnite|music\s*video|lyric|karaoke|vtuber|livestream)\b",
+    re.I,
+)
+
+
+def _score_commons_video_pages(pages):
+    """Rank open-licensed Commons videoinfo pages (1080p/4K -> 720p -> 480p fallback when < VIDEO_KEEP HD clips exist)."""
     scored = []
     for order, page in enumerate(pages):
         info = (page.get("videoinfo") or [{}])[0]
@@ -846,6 +852,7 @@ def video_search(query):
         if not mime.startswith("video/") or not ALLOWED.search(licence):
             continue
         orig_h = int(info.get("height") or 0)
+        orig_w = int(info.get("width") or 0)
         orig_size = int(info.get("size") or 0)
         versions = [version for version in info.get("derivatives") or []
                     if str(version.get("type", "")).startswith("video/") and version.get("src")
@@ -858,6 +865,9 @@ def video_search(query):
             chosen_url, eff_h = best["src"], max(best_h, min(1080, orig_h) if best_h >= 720 else best_h)
         else:
             chosen_url, eff_h = info["url"], (orig_h or best_h)
+        eff_min = min(orig_w, eff_h) if (orig_w > 0 and eff_h > 0) else eff_h
+        if 0 < eff_min < 460:
+            continue
         tier = 2 if eff_h >= 1000 else (1 if eff_h >= 700 else 0)
         modern = 1 if ("webm" in mime or "mp4" in mime) else 0
         entry = {"title": page["title"], "page": info["descriptionurl"], "url": chosen_url,
@@ -867,46 +877,244 @@ def video_search(query):
                  "_eff_h": eff_h}
         scored.append(((tier, modern, -order), entry))
     scored.sort(key=lambda item: item[0], reverse=True)
-    has_hd = any(tier >= 1 for (tier, _, _), _ in scored)
+    hd_count = sum(1 for (tier, _, _), _ in scored if tier >= 1)
     for (tier, _, _), entry in scored:
         eff_h = entry.pop("_eff_h", 0)
-        if has_hd and 0 < eff_h < 700:
+        if hd_count >= VIDEO_KEEP and 0 < eff_h < 700:
             continue
         yield entry
 
 
+def commons_video_titles(titles):
+    """Fetch & rank Commons videoinfo records for explicit File:... video titles."""
+    clean = [t if t.startswith("File:") else f"File:{t}" for t in dict.fromkeys(titles) if VIDEO_FILE_RE.search(t)]
+    for chunk in chunks(clean, most=25):
+        params = urlencode({
+            "action": "query", "format": "json", "titles": "|".join(chunk),
+            "prop": "videoinfo", "viprop": "url|size|mime|derivatives|extmetadata",
+        })
+        try:
+            data = json.loads(get(f"https://commons.wikimedia.org/w/api.php?{params}"))
+        except Exception:
+            continue
+        place = {title.replace("_", " "): idx for idx, title in enumerate(chunk)}
+        pages = sorted(data.get("query", {}).get("pages", {}).values(),
+                       key=lambda page: place.get(page.get("title", ""), len(chunk)))
+        yield from _score_commons_video_pages(pages)
+
+
+def commons_category_video_search(category_name):
+    """Direct SQL category traversal for Commons videos (immune to CirrusSearch full-text throttling)."""
+    cat = (category_name or "").strip().removeprefix("Category:").strip()
+    if not cat:
+        return
+    try:
+        data = api(action="query", list="categorymembers", cmtitle=f"Category:{cat}",
+                   cmtype="file|subcat", cmlimit=100)
+    except Exception:
+        return
+    members = data.get("query", {}).get("categorymembers", [])
+    files = [m["title"] for m in members if m.get("title", "").startswith("File:") and VIDEO_FILE_RE.search(m["title"])]
+    subcats = [m["title"] for m in members if m.get("title", "").startswith("Category:")]
+    # Prioritize subcategories explicitly dedicated to videos (e.g. Category:Videos of wombats)
+    subcats.sort(key=lambda s: (0 if "video" in s.lower() else 1, s))
+    for sub in subcats[:4]:
+        if len(files) >= 24:
+            break
+        if "video" not in sub.lower() and len(files) >= 8:
+            continue
+        try:
+            sub_data = api(action="query", list="categorymembers", cmtitle=sub, cmtype="file", cmlimit=60)
+        except Exception:
+            continue
+        for m in sub_data.get("query", {}).get("categorymembers", []):
+            t = m.get("title", "")
+            if t.startswith("File:") and VIDEO_FILE_RE.search(t) and t not in files:
+                files.append(t)
+    if files:
+        yield from commons_video_titles(files[:30])
+
+
+def video_search(query):
+    """Videos on Commons with a licence that allows use, HD (1080p/4K -> 720p) prioritized ahead of legacy low-res
+    transcodes, never downgrading a 720p/1080p original down to a 240p/480p preview derivative."""
+    params = urlencode({
+        "action": "query", "format": "json", "generator": "search", "gsrsearch": f"{query} filetype:video",
+        "gsrnamespace": 6, "gsrlimit": 35, "prop": "videoinfo", "viprop": "url|size|mime|derivatives|extmetadata",
+    })
+    data = json.loads(get(f"https://commons.wikimedia.org/w/api.php?{params}"))
+    pages = sorted(data.get("query", {}).get("pages", {}).values(), key=lambda page: page.get("index", 0))
+    yield from _score_commons_video_pages(pages)
+
+
+def _query_match_tokens(words: str) -> list[str]:
+    tokens = []
+    for tok in re.findall(r"[A-Za-z0-9]{3,}|[\u3040-\u30ff\u4e00-\u9fff]{2,}", words or ""):
+        low = tok.lower()
+        if low not in ("video", "videos", "footage", "clip", "clips", "wild", "animal", "animals", "the", "and", "for"):
+            tokens.append(low)
+    return tokens
+
+
+def peertube_video_search(words):
+    """Zero-API-key open-license (CC-BY / CC-BY-SA / CC0) HD video search via official Framasoft SepiaSearch API."""
+    q = (words or "").strip()
+    if not q:
+        return
+    url = PEERTUBE_SEARCH + "?" + urlencode({
+        "search": q,
+        "licenceOneOf": [1, 2, 7],  # 1=CC BY, 2=CC BY-SA, 7=CC0 / Public Domain (strictly commercial-allowed)
+        "isLive": "false",
+        "nsfw": "false",
+        "count": 14,
+        "sort": "-match",
+    }, doseq=True)
+    try:
+        payload = json.loads(web_get(url, timeout=20))
+    except Exception:
+        return
+    tokens = _query_match_tokens(q)
+    for item in payload.get("data") or []:
+        dur = int(item.get("duration") or 0)
+        if dur < 4 or dur > 900:
+            continue
+        lic_id = int((item.get("licence") or {}).get("id") or 0)
+        if lic_id not in PEERTUBE_LICENSES:
+            continue
+        title = plain(str(item.get("name") or ""))
+        desc = plain(str(item.get("description") or ""))
+        tags = " ".join(str(t) for t in (item.get("tags") or []))
+        blob = f"{title} {desc} {tags}".lower()
+        if PEERTUBE_NOISE_RE.search(blob):
+            continue
+        if tokens and not any((tok in blob or (len(tok) >= 5 and tok[:4] in blob)) for tok in tokens):
+            continue
+        uuid = str(item.get("uuid") or item.get("shortUUID") or "").strip()
+        host = str((item.get("account") or {}).get("host") or urlsplit(str(item.get("url") or "")).hostname or "").strip()
+        if not uuid or not host:
+            continue
+        try:
+            vdata = json.loads(web_get(f"https://{host}/api/v1/videos/{quote(uuid)}", timeout=12))
+        except Exception:
+            continue
+        streams = list(vdata.get("files") or [])
+        for sp in vdata.get("streamingPlaylists") or []:
+            if isinstance(sp, dict):
+                streams.extend(sp.get("files") or [])
+        mp4s = []
+        for st in streams:
+            if not isinstance(st, dict):
+                continue
+            furl = str(st.get("fileDownloadUrl") or st.get("fileUrl") or "").strip()
+            res = int(((st.get("resolution") or {}).get("id")) or 0)
+            if furl.startswith("https://") and (".mp4" in furl.lower() or "download" in furl.lower()) and (res == 0 or res >= 460):
+                mp4s.append((res, furl))
+        if not mp4s:
+            continue
+        hd_mp4s = [(r, u) for r, u in mp4s if 480 <= r <= 1080]
+        best_res, best_url = max(hd_mp4s or mp4s, key=lambda pair: pair[0])
+        lic_name, lic_url = PEERTUBE_LICENSES[lic_id]
+        creator = plain(str((item.get("account") or {}).get("displayName") or (item.get(" account") or {}).get("name") or host))
+        page_url = str(item.get("url") or f"https://{host}/w/{uuid}")
+        yield {
+            "title": (title or f"peertube-{uuid}")[:140],
+            "page": page_url,
+            "url": best_url,
+            "license": lic_name,
+            "license_url": lic_url,
+            "artist": f"{creator} ({host})"[:120],
+            "description": (desc or f"PeerTube open-license video ({best_res}p)")[:240],
+            "_agent": BROWSER,
+        }
+
+
 def taxon_video_search(words):
-    """Zero-API-key 1080p/4K wildlife & marine video discovery via Wikidata scientific taxon (P225) + English label +
-    Commons HD + Internet Archive USFWS/NOAA Public Domain collections (video:wiki:<species>)."""
+    """Zero-API-key wildlife, science & documentary video discovery combining:
+    1) Wikidata P10 direct videos + P373 / 'Videos of ...' Commons SQL categories,
+    2) Spaced Wikimedia CirrusSearch (P225 scientific taxon + English label),
+    3) Official PeerTube SepiaSearch (CC-BY / CC-BY-SA / CC0),
+    4) Title/subject-locked Internet Archive Public Domain / CC-BY collections."""
     queries = []
+    categories = []
+    p10_files = []
+    en_lbl, p225, p373 = "", "", ""
     lang = "ja" if re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", words) else "en"
     try:
         hit = (api(WIKIDATA, action="wbsearchentities", search=words, language=lang, limit=1).get("search") or [{}])[0]
         qid = hit.get("id")
         if qid:
             ent = api(WIKIDATA, action="wbgetentities", ids=qid, props="claims|labels", languages="en|ja")["entities"][qid]
-            p225 = ((ent.get("claims") or {}).get("P225") or [{}])[0].get("mainsnak", {}).get("datavalue", {}).get("value", "")
-            en_lbl = ((ent.get("labels") or {}).get("en") or {}).get("value", "")
-            p373 = ((ent.get("claims") or {}).get("P373") or [{}])[0].get("mainsnak", {}).get("datavalue", {}).get("value", "")
+            claims = ent.get("claims") or {}
+            p225 = ((claims.get("P225") or [{}])[0].get("mainsnak", {}).get("datavalue", {}).get("value", "")) or ""
+            en_lbl = ((ent.get("labels") or {}).get("en") or {}).get("value", "") or ""
+            p373 = ((claims.get("P373") or [{}])[0].get("mainsnak", {}).get("datavalue", {}).get("value", "")) or ""
+            for cl in claims.get("P10") or []:
+                val = (cl.get("mainsnak") or {}).get("datavalue", {}).get("value")
+                if isinstance(val, str) and VIDEO_FILE_RE.search(val):
+                    p10_files.append(val)
             for cand in (p225, en_lbl, p373):
                 if isinstance(cand, str) and cand.strip() and cand.strip() not in queries:
                     queries.append(cand.strip())
+            if en_lbl.strip():
+                el = en_lbl.strip().lower()
+                for c_try in (f"Videos of {el}s", f"Videos of {el}", en_lbl.strip()):
+                    if c_try not in categories:
+                        categories.append(c_try)
+            for c_try in (p373, p225):
+                if isinstance(c_try, str) and c_try.strip() and c_try.strip() not in categories:
+                    categories.append(c_try.strip())
     except Exception:
         pass
     if words.strip() and words.strip() not in queries:
         queries.append(words.strip())
+    if words.strip().isascii() and words.strip() not in categories:
+        w_low = words.strip().lower()
+        categories.extend([c for c in (f"Videos of {w_low}s", f"Videos of {w_low}", words.strip()) if c not in categories])
 
-    seen = set()
-    for q in queries[:3]:
-        for entry in video_search(q):
-            if entry["title"] not in seen:
-                seen.add(entry["title"])
+    seen_titles, seen_urls = set(), set()
+
+    def _emit(entry):
+        t_key = entry.get("title", "")
+        u_key = entry.get("url", "")
+        if t_key in seen_titles or (u_key and u_key in seen_urls):
+            return False
+        seen_titles.add(t_key)
+        if u_key:
+            seen_urls.add(u_key)
+        return True
+
+    if p10_files:
+        for entry in commons_video_titles(p10_files):
+            if _emit(entry):
                 yield entry
+
+    for cat in categories[:4]:
+        for entry in commons_category_video_search(cat):
+            if _emit(entry):
+                yield entry
+
+    for idx, q in enumerate(queries[:3]):
+        if idx > 0:
+            time.sleep(0.35)
+        for entry in video_search(q):
+            if _emit(entry):
+                yield entry
+
+    ascii_queries = [q for q in (en_lbl, p225, words.strip()) if isinstance(q, str) and q.strip() and q.isascii()]
+    seen_aq = []
+    for aq in ascii_queries:
+        if aq.lower() not in seen_aq:
+            seen_aq.append(aq.lower())
+            for entry in peertube_video_search(aq):
+                if _emit(entry):
+                    yield entry
+            if len(seen_titles) >= VIDEO_KEEP * 2:
+                break
+
     for q in queries[:2]:
-        if re.isascii(q) if hasattr(re, "isascii") else q.isascii():
+        if q.isascii():
             for entry in ia_video_search(q):
-                if entry["title"] not in seen:
-                    seen.add(entry["title"])
+                if _emit(entry):
                     yield entry
 
 
@@ -1009,19 +1217,31 @@ def pexels_video_search(words):
 
 
 def ia_video_search(words):
-    """Internet Archive Public Domain / CC-BY wildlife & ocean HD footage (video:ia:<words>, NOAA/USFWS/MBARI)."""
-    q = (f"({words}) AND mediatype:movies AND "
-         f"(licenseurl:*publicdomain* OR licenseurl:*zero* OR licenseurl:*by* OR collection:noaa* OR collection:usfws)")
+    """Internet Archive Public Domain / CC-BY wildlife & ocean HD footage (video:ia:<words>, NOAA/USFWS/MBARI),
+    strictly locked to title/subject so full-text cartoons or unrelated collections never leak in."""
+    clean_w = re.sub(r'["()]', " ", (words or "")).strip()
+    if not clean_w:
+        return
+    q = (f"(title:({clean_w}) OR subject:({clean_w})) AND mediatype:movies AND "
+         f"(licenseurl:*publicdomain* OR licenseurl:*zero* OR licenseurl:*by* OR collection:noaa* OR collection:usfws) AND "
+         f"NOT collection:(animationandcartoons OR classic_cartoons OR podcasts OR audio_tech)")
     url = "https://archive.org/advancedsearch.php?" + urlencode({
-        "q": q, "fl[]": ["identifier", "title", "creator", "licenseurl"], "rows": 12, "output": "json",
+        "q": q, "fl[]": ["identifier", "title", "subject", "creator", "licenseurl"], "rows": 12, "output": "json",
     }, doseq=True)
     try:
         docs = ((json.loads(web_get(url, timeout=25)).get("response") or {}).get("docs")) or []
     except Exception:
         return
+    tokens = _query_match_tokens(clean_w)
     for doc in docs:
         ident = (doc.get("identifier") or "").strip()
         if not ident:
+            continue
+        subj = doc.get("subject")
+        if isinstance(subj, list):
+            subj = " ".join(str(x) for x in subj)
+        blob = f"{doc.get('title') or ''} {subj or ''} {ident}".lower()
+        if tokens and not any((tok in blob or (len(tok) >= 5 and tok[:4] in blob)) for tok in tokens):
             continue
         try:
             meta = json.loads(web_get(f"https://archive.org/metadata/{quote(ident)}", timeout=20))
@@ -1049,6 +1269,7 @@ def ia_video_search(words):
             "license_url": lic_url,
             "artist": plain(str(creator or "Internet Archive / Public Domain"))[:120],
             "description": plain(str(doc.get("title") or ""))[:240],
+            "_agent": BROWSER,
         }
 
 
@@ -1068,9 +1289,82 @@ def noaa_video_search(words):
         yield entry
 
 
+def _split_multi_angle_clips(kept: list[dict], k: int, out: Path) -> None:
+    """When a zero-key search returns fewer than VIDEO_KEEP files, split long (>= 15.5s) documentary/wildlife clips
+    at detected FFmpeg `scdet` camera cuts (or >= 8.5s-spaced action windows) into distinct `<k>-<n>.mp4` candidates
+    so `sheet_<k>.jpg` displays every angle individually for visual selection."""
+    import subprocess
+    if not (0 < len(kept) < VIDEO_KEEP):
+        return
+    parents = [dict(item) for item in kept if float(item.get("seconds") or 0) >= 15.5]
+    for parent in parents:
+        if len(kept) >= VIDEO_KEEP:
+            break
+        src_path = out / parent["file"]
+        dur = float(parent["seconds"])
+        if not src_path.is_file():
+            continue
+        cut_points: list[float] = []
+        try:
+            res = subprocess.run(
+                ["ffmpeg", "-hide_banner", "-i", str(src_path), "-vf", "scdet=threshold=11", "-an", "-f", "null", "-"],
+                capture_output=True, text=True, timeout=45, check=False,
+            )
+            for m in re.finditer(r"lavfi\.scd\.time:\s*([0-9]+(?:\.[0-9]+)?)", res.stderr or ""):
+                t_val = float(m.group(1))
+                if 6.5 <= t_val <= dur - 5.5:
+                    cut_points.append(t_val)
+        except (OSError, ValueError, subprocess.SubprocessError):
+            pass
+
+        chosen_starts: list[float] = []
+        for pt in cut_points:
+            if all(abs(pt - prev) >= 7.0 for prev in (0.0, *chosen_starts)):
+                chosen_starts.append(pt)
+            if len(chosen_starts) >= 2:
+                break
+        if len(chosen_starts) < 2:
+            for step_t in (8.5, 17.0, 25.5):
+                if step_t <= dur - 6.0 and all(abs(step_t - prev) >= 7.0 for prev in (0.0, *chosen_starts)):
+                    chosen_starts.append(step_t)
+                if len(chosen_starts) >= 2:
+                    break
+
+        for seg_st in chosen_starts:
+            if len(kept) >= VIDEO_KEEP:
+                break
+            seg_len = min(9.5, max(4.5, dur - seg_st - 0.5))
+            sub_name = f"{k}-{len(kept) + 1}.mp4"
+            sub_path = out / sub_name
+            try:
+                subprocess.run(
+                    ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", f"{seg_st:.2f}",
+                     "-t", f"{seg_len:.2f}", "-i", str(src_path), "-an",
+                     "-c:v", "libx264", "-preset", "fast", "-crf", "18",
+                     "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(sub_path)],
+                    capture_output=True, timeout=120, check=True,
+                )
+                sec_s, w_s, h_s = probe(sub_path)
+            except (OSError, ValueError, KeyError, IndexError, subprocess.SubprocessError):
+                sub_path.unlink(missing_ok=True)
+                continue
+            if sec_s < 3.0 or min(w_s, h_s) < 460:
+                sub_path.unlink(missing_ok=True)
+                continue
+            kept.append({
+                **parent,
+                "title": f"{parent['title'][:118]} [angle @{seg_st:.1f}s]",
+                "file": sub_name,
+                "seconds": round(sec_s, 1),
+                "width": w_s,
+                "height": h_s,
+                "kind": "video",
+            })
+
+
 def video_find(words, k, out):
-    """The clips of a video: search — zero-key Commons 1080p/4K, Wikidata scientific taxon (video:wiki:), NOAA,
-    NASA, or Internet Archive HD — saved as <k>-<n>.mp4 (no sound)."""
+    """The clips of a video: search — zero-key Commons 1080p/4K + SQL categories, Wikidata scientific taxon (video:wiki:),
+    PeerTube SepiaSearch CC-BY/CC0 (video:peertube:), NOAA, NASA, or Internet Archive HD — saved as <k>-<n>.mp4 (no sound)."""
     import subprocess
     if re.match(r"https?://\S+$", words):
         parts = urlsplit(words)
@@ -1078,35 +1372,52 @@ def video_find(words, k, out):
             raise Unusable(f"video: unsupported address {words}")
         candidates = [({"title": Path(parts.path).name, "page": words, "url": words, "license": "",
                         "license_url": "", "artist": site(words), "description": ""}, BROWSER)]
+    elif words.startswith("peertube:"):
+        candidates = [(entry, BROWSER) for entry in peertube_video_search(words[9:].strip())]
     elif words.startswith("wiki:"):
-        candidates = [(entry, USER_AGENT) for entry in taxon_video_search(words[5:].strip())]
+        candidates = [(entry, entry.pop("_agent", USER_AGENT)) for entry in taxon_video_search(words[5:].strip())]
     elif words.startswith("pixabay:"):
-        candidates = [(entry, BROWSER) for entry in pixabay_video_search(words[8:].strip())]
+        candidates = [(entry, entry.pop("_agent", BROWSER)) for entry in pixabay_video_search(words[8:].strip())]
     elif words.startswith("pexels:"):
-        candidates = [(entry, BROWSER) for entry in pexels_video_search(words[7:].strip())]
+        candidates = [(entry, entry.pop("_agent", BROWSER)) for entry in pexels_video_search(words[7:].strip())]
     elif words.startswith("ia:"):
-        candidates = [(entry, BROWSER) for entry in ia_video_search(words[3:].strip())]
+        candidates = [(entry, entry.pop("_agent", BROWSER)) for entry in ia_video_search(words[3:].strip())]
     elif words.startswith("nasa:"):
         candidates = [(entry, USER_AGENT) for entry in nasa_video_search(words[5:].strip())]
     elif words.startswith("noaa:"):
-        candidates = [(entry, USER_AGENT) for entry in noaa_video_search(words[5:].strip())]
+        candidates = [(entry, entry.pop("_agent", USER_AGENT)) for entry in noaa_video_search(words[5:].strip())]
     elif re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", words):
-        candidates = [(entry, USER_AGENT) for entry in taxon_video_search(words)]
+        candidates = [(entry, entry.pop("_agent", USER_AGENT)) for entry in taxon_video_search(words)]
     else:
-        candidates = [(entry, USER_AGENT) for entry in video_search(words)]
+        raw_entries = list(video_search(words))
+        if len(raw_entries) < 3:
+            seen_u = {e.get("url") for e in raw_entries}
+            for cat_e in commons_category_video_search(f"Videos of {words.strip().lower()}s"):
+                if cat_e.get("url") not in seen_u:
+                    seen_u.add(cat_e.get("url"))
+                    raw_entries.append(cat_e)
+            for pt_e in peertube_video_search(words):
+                if pt_e.get("url") not in seen_u:
+                    seen_u.add(pt_e.get("url"))
+                    raw_entries.append(pt_e)
+                if len(raw_entries) >= VIDEO_KEEP:
+                    break
+        candidates = [(entry, entry.pop("_agent", USER_AGENT)) for entry in raw_entries]
     kept = []
     for entry, agent in candidates:
         if len(kept) == VIDEO_KEEP:
             break
+        entry.pop("_agent", None)
         name = f"{k}-{len(kept) + 1}.mp4"
         url_str = entry.pop("url")
         is_wiki = "wikimedia.org" in url_str
+        eff_agent = USER_AGENT if is_wiki else agent
         try:
             if is_wiki:
                 with GATE:
-                    seconds, width, height = video_cut(url_str, out / name, agent)
+                    seconds, width, height = video_cut(url_str, out / name, eff_agent)
             else:
-                seconds, width, height = video_cut(url_str, out / name, agent)
+                seconds, width, height = video_cut(url_str, out / name, eff_agent)
         except (OSError, ValueError, KeyError, IndexError, subprocess.SubprocessError) as error:
             detail = getattr(error, "stderr", "") or ""
             detail = detail.decode("utf-8", "replace") if isinstance(detail, bytes) else str(detail)
@@ -1115,13 +1426,14 @@ def video_find(words, k, out):
             continue
         finally:
             time.sleep(1.0 if is_wiki else 0.15)
-        if seconds < 2 or min(width, height) < 540:
+        if seconds < 2 or min(width, height) < 460:
             (out / name).unlink(missing_ok=True)
             continue
         kept.append({**entry, "file": name, "seconds": round(seconds, 1), "width": width, "height": height,
                      "kind": "video"})
     if not kept and len(candidates) == 1 and candidates[0][1] == BROWSER:
         raise Unusable(f"video: could not load {words}")
+    _split_multi_angle_clips(kept, k, out)
     return kept
 
 
@@ -1544,6 +1856,8 @@ def search_lane(query: str) -> str:
         return "nasa"
     if kind == "jps":
         return "jps"
+    if kind == "video" and words.startswith("peertube:"):
+        return "peertube"
     if kind == "video" and words.startswith("ia:"):
         return "ia"
     if kind == "web":

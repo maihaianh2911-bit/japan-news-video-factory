@@ -22,7 +22,7 @@
   "voice": 2.4,
   "fx": {
     "motion": true,
-    "depth": true,
+    "depth": false,
     "text": true,
     "enhance": true
   },
@@ -213,7 +213,7 @@
       "photo": [
         {
           "pick": "10-1",
-          "move": "punch-in",
+          "move": "push-in",
           "focus": [
             0.5,
             0.46
@@ -298,7 +298,7 @@
       "photo": [
         {
           "pick": "15-1",
-          "move": "punch-in",
+          "move": "push-in",
           "focus": [
             0.5,
             0.46

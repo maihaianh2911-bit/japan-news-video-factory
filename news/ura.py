@@ -195,14 +195,14 @@ def _gold_bokeh_sprite(radius: int) -> Image.Image:
 
 
 def _apply_gold_particles(frame_rgb: Image.Image, moment: float) -> Image.Image:
-    """Composite subtle 30fps upward-drifting golden wealth sparkles onto dark-money manga scenes."""
+    """Composite calm, silky 30fps upward-drifting golden wealth bokeh onto dark-money manga scenes."""
     overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     span_y = 1420.0
-    for x0, y0, vy, amp, freq, ph, rad, peak_a in _GOLD_PARTICLES:
-        y = 120.0 + ((y0 - 120.0 - vy * moment) % span_y)
-        x = x0 + math.sin(moment * freq + ph) * amp
-        twinkle = 0.62 + 0.38 * math.sin(moment * (freq * 1.9) + ph * 1.3)
-        a_scale = clamp(peak_a * twinkle, 0.05, 0.65)
+    for x0, y0, vy, amp, freq, ph, rad, peak_a in _GOLD_PARTICLES[:14]:
+        y = 120.0 + ((y0 - 120.0 - (vy * 0.48) * moment) % span_y)
+        x = x0 + math.sin(moment * (freq * 0.55) + ph) * (amp * 0.65)
+        twinkle = 0.80 + 0.20 * math.sin(moment * (freq * 0.75) + ph)
+        a_scale = clamp(peak_a * 0.72 * twinkle, 0.05, 0.42)
         sp = _gold_bokeh_sprite(rad)
         arr = np.array(sp, dtype=np.uint8, copy=True)
         arr[..., 3] = (arr[..., 3].astype(np.float32) * a_scale).astype(np.uint8)
@@ -487,20 +487,11 @@ def _paint_ura_hook_poster(
     darkened = Image.fromarray(np.clip(np.round(arr), 0, 255).astype(np.uint8), "RGB").convert("RGBA")
 
     poster, top_y, total_h = _cached_hook_poster_rgba(lead_rows, box_rows, tag_text)
-    u = ease(clamp(pop_u))
-    if u < 0.999:
-        scale = lerp(0.93, 1.00, u)
-        alpha_mul = lerp(0.90, 1.00, u)
-        nw = max(16, int(round(W * scale)))
-        nh = max(16, int(round(total_h * scale)))
-        scaled = poster.resize((nw, nh), Image.Resampling.BICUBIC)
-        if alpha_mul < 0.999:
-            sa = np.array(scaled, dtype=np.uint8, copy=True)
-            sa[..., 3] = (sa[..., 3].astype(np.float32) * alpha_mul).astype(np.uint8)
-            scaled = Image.fromarray(sa, "RGBA")
-        ox = max(0, min(W - nw, int(round(HOOK_CX * (1.0 - scale)))))
-        oy = max(0, min(H - nh, int(round(top_y + (total_h - nh) * 0.5))))
-        darkened.alpha_composite(scaled, (ox, oy))
+    if pop_u < 0.999:
+        alpha_mul = lerp(0.82, 1.00, ease(clamp(pop_u)))
+        sa = np.array(poster, dtype=np.uint8, copy=True)
+        sa[..., 3] = (sa[..., 3].astype(np.float32) * alpha_mul).astype(np.uint8)
+        darkened.alpha_composite(Image.fromarray(sa, "RGBA"), (0, max(0, min(H - total_h, top_y))))
     else:
         darkened.alpha_composite(poster, (0, max(0, min(H - total_h, top_y))))
     return darkened.convert("RGB")
@@ -512,23 +503,30 @@ _PANEL_CACHE: dict[tuple, tuple[object, Image.Image, Image.Image]] = {}
 def _is_ledger_source(source, ph=None) -> bool:
     if isinstance(source, (str, Path)) and str(source).lower().endswith(".png"):
         return True
-    if ph is not None and (getattr(ph, "depth", True) is False or getattr(ph, "fit", "") == "contain"):
-        return True
+    if ph is not None:
+        if getattr(ph, "depth", True) is False or getattr(ph, "fit", "") == "contain":
+            return True
+        for attr in ("title", "file", "page"):
+            val = str(getattr(ph, attr, "") or "").lower()
+            if val.endswith(".png") or "ledger_" in val:
+                return True
     return False
 
 
-def _load_oversized_panel(source, fx: float, fy: float, cacheable: bool = True, is_ledger: bool = False) -> tuple[Image.Image, Image.Image]:
-    """Pre-trim outer edge margin (skipped on flat `.png` Yen Ledger Cards) and scale panel to 1.20x full-bleed 9:16."""
+def _load_oversized_panel(source, fx: float, fy: float, cacheable: bool = True, is_ledger: bool = False,
+                          body_panel: bool = False) -> tuple[Image.Image, Image.Image]:
+    """Pre-trim outer edge margin (skipped on flat `.png` Yen Ledger Cards) and scale panel to 1.14x full-bleed 9:16.
+    Applies the `+54px` top-banner headroom shift ONCE here before sub-pixel camera motion so motion stays 100% jitter-free."""
     is_pil = isinstance(source, Image.Image)
-    key = (("pil", id(source), source.size) if is_pil else ("path", str(source)), round(fx, 3), round(fy, 3), is_ledger)
+    key = (("pil", id(source), source.size) if is_pil else ("path", str(source)), round(fx, 3), round(fy, 3), is_ledger, body_panel)
     if cacheable and key in _PANEL_CACHE:
         _, cached_color, cached_bw = _PANEL_CACHE[key]
         return cached_color, cached_bw
 
-    tw, th = (W, H) if is_ledger else (int(W * 1.20), int(H * 1.20))
+    tw, th = (W, H) if is_ledger else (int(W * 1.14), int(H * 1.14))
     raw = source.convert("RGB") if is_pil else Image.open(source).convert("RGB")
     rw, rh = raw.size
-    mx, my = (0, 0) if is_ledger else (round(rw * 0.035), round(rh * 0.035))
+    mx, my = (0, 0) if is_ledger else (round(rw * 0.025), round(rh * 0.025))
     src = raw if is_ledger else raw.crop((mx, my, rw - mx, rh - my))
     sw, sh = src.size
     scale = max(tw / max(1, sw), th / max(1, sh))
@@ -537,11 +535,19 @@ def _load_oversized_panel(source, fx: float, fy: float, cacheable: bool = True, 
     ox = int(round((nw - tw) * clamp(fx)))
     oy = int(round((nh - th) * clamp(fy)))
     cropped = scaled.crop((ox, oy, ox + tw, oy + th))
-    color_img = ImageEnhance.Contrast(cropped).enhance(1.06)
+    if body_panel and not is_ledger:
+        shift_y = round(54 * (th / H))
+        top_strip = ImageOps.flip(cropped.crop((0, 0, tw, shift_y + 18))).filter(ImageFilter.GaussianBlur(14))
+        top_strip = ImageEnhance.Brightness(top_strip).enhance(0.45)
+        shifted = Image.new("RGB", (tw, th))
+        shifted.paste(top_strip.crop((0, 0, tw, shift_y)), (0, 0))
+        shifted.paste(cropped.crop((0, 0, tw, th - shift_y)), (0, shift_y))
+        cropped = shifted
+    color_img = ImageEnhance.Contrast(cropped).enhance(1.05)
     gray = ImageOps.grayscale(cropped)
-    bw_img = ImageEnhance.Contrast(gray).enhance(1.30).convert("RGB")
+    bw_img = ImageEnhance.Contrast(gray).enhance(1.26).convert("RGB")
     if cacheable:
-        if len(_PANEL_CACHE) >= 36:
+        if len(_PANEL_CACHE) >= 40:
             _PANEL_CACHE.pop(next(iter(_PANEL_CACHE)))
         _PANEL_CACHE[key] = (source if is_pil else None, color_img, bw_img)
     return color_img, bw_img
@@ -559,81 +565,84 @@ def _resolve_shot_image(sh: dict, t_local: float, s_dur: float) -> tuple[object,
 
 def _render_panel_motion(source, fx: float, fy: float, move: str, u: float,
                          bw: bool = False, t_local: float = 0.0, cacheable: bool = True,
-                         is_ledger: bool = False, body_panel: bool = False) -> Image.Image:
-    if is_ledger or _is_ledger_source(source):
-        # Ura Yen Ledger Cards stay 100% vivid color (1-Shot Impact Rule) & centered cx=540 without edge-cropping or lateral pan
-        color_img, _ = _load_oversized_panel(source, 0.5, 0.5, cacheable=cacheable, is_ledger=True)
-        ez = ease(u)
-        z_l = lerp(1.00, 1.018, ez)
-        cw, ch = W / z_l, H / z_l
-        x0, y0 = (W - cw) * 0.5, (H - ch) * 0.5
-        patch = color_img.resize((W, H), Image.Resampling.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch))
-        arr = np.asarray(patch, dtype=np.float32) * _LOWER_VIGNETTE
-        grained = np.clip(np.round(arr).astype(np.int16) + _GRAIN, 0, 255).astype(np.uint8)
+                         is_ledger: bool = False, body_panel: bool = False, ph=None) -> Image.Image:
+    if is_ledger or _is_ledger_source(source, ph=ph) or not cacheable:
+        # Ura Yen Ledger Cards and pre-animated video/depth clips stay at rock-steady 1.000x (zero double-motion or border shimmer)
+        color_img, bw_img = _load_oversized_panel(
+            source, 0.5, 0.5, cacheable=cacheable, is_ledger=True, body_panel=False
+        )
+        base_img = bw_img if (bw and not is_ledger and not _is_ledger_source(source, ph=ph)) else color_img
+        if _cv2 is not None:
+            buf = np.array(base_img, dtype=np.uint8, copy=True)
+            buf[_VIG_Y0:_VIG_Y1] = _VIG_BAND_LUT[_VIG_BAND_ROWS, buf[_VIG_Y0:_VIG_Y1]]
+            grained = _cv2.subtract(_cv2.add(buf, _GRAIN_POS_RGB), _GRAIN_NEG_RGB)
+        else:
+            arr = np.asarray(base_img, dtype=np.float32) * _LOWER_VIGNETTE
+            grained = np.clip(np.round(arr).astype(np.int16) + _GRAIN, 0, 255).astype(np.uint8)
         return Image.fromarray(grained, mode="RGB")
 
-    color_img, bw_img = _load_oversized_panel(source, fx, fy, cacheable=cacheable, is_ledger=False)
+    color_img, bw_img = _load_oversized_panel(source, fx, fy, cacheable=cacheable, is_ledger=False, body_panel=body_panel)
     src = bw_img if bw else color_img
-    sw, sh = src.size  # 1296 x 2304
+    sw, sh = src.size  # 1231 x 2188 (1.14x oversized; fx/fy already applied in _load_oversized_panel)
     ez = ease(u)
 
+    # Pure C1-continuous convex box interpolation between pre-clamped start & end viewports:
+    # guarantees zero mid-shot clamp-wall kinks and zero keyframe velocity discontinuities!
     if bw:
-        zoom = lerp(1.04, 1.18, clamp(u * 1.40))
-        shake_amp = max(0.0, (0.24 - t_local) / 0.24) * 11.0
-        jx = math.sin(t_local * 68.0) * shake_amp
-        jy = math.cos(t_local * 54.0) * shake_amp
-        cx, cy = sw * 0.5 + jx, sh * 0.48 + jy
-    elif move == "push":
-        zoom = lerp(1.01, 1.15, ez)
-        cx, cy = sw * 0.5, lerp(sh * 0.49, sh * 0.46, ez)
-    elif move == "punch":
-        quick = clamp(u * 3.6)
-        zoom = lerp(1.01, 1.18, quick * quick * (3.0 - 2.0 * quick))
-        cx, cy = sw * 0.5, sh * 0.47
+        z_a, z_b = 1.015, 1.075
+        ax, ay, bx, by = 0.50, 0.505, 0.50, 0.485
+    elif move in ("push", "punch"):
+        z_a, z_b = 1.012, (1.075 if move == "punch" else 1.065)
+        ax, ay, bx, by = 0.50, 0.505, 0.50, 0.485
     elif move == "pull":
-        zoom = lerp(1.15, 1.01, ez)
-        cx, cy = sw * 0.5, lerp(sh * 0.46, sh * 0.50, ez)
+        z_a, z_b = 1.070, 1.012
+        ax, ay, bx, by = 0.50, 0.485, 0.50, 0.505
     elif move == "pan_down":
-        zoom = 1.08
-        cx, cy = sw * 0.5, lerp(sh * 0.44, sh * 0.56, ez)
+        z_a, z_b = 1.060, 1.060
+        ax, ay, bx, by = 0.50, 0.478, 0.50, 0.522
     elif move == "pan_up":
-        zoom = 1.08
-        cx, cy = sw * 0.5, lerp(sh * 0.56, sh * 0.44, ez)
+        z_a, z_b = 1.060, 1.060
+        ax, ay, bx, by = 0.50, 0.522, 0.50, 0.478
     elif move == "pan_right":
-        zoom = 1.09
-        cx, cy = lerp(sw * 0.45, sw * 0.55, ez), sh * 0.49
+        z_a, z_b = 1.060, 1.060
+        ax, ay, bx, by = 0.478, 0.50, 0.522, 0.50
     elif move == "hold":
-        zoom = lerp(1.01, 1.05, ez)
-        cx, cy = sw * 0.5, sh * 0.48
+        z_a, z_b = 1.012, 1.032
+        ax, ay, bx, by = 0.50, 0.50, 0.50, 0.494
     else:  # pan_left
-        zoom = 1.09
-        cx, cy = lerp(sw * 0.55, sw * 0.45, ez), sh * 0.49
+        z_a, z_b = 1.060, 1.060
+        ax, ay, bx, by = 0.522, 0.50, 0.478, 0.50
 
-    cx += (clamp(fx) - 0.50) * sw * 0.16
-    cy += (clamp(fy) - 0.45) * sh * 0.22
+    cw_a, ch_a = sw / z_a, sh / z_a
+    cw_b, ch_b = sw / z_b, sh / z_b
+    x0_a = clamp(sw * ax - cw_a * 0.5, 0.0, max(0.0, sw - cw_a))
+    y0_a = clamp(sh * ay - ch_a * 0.5, 0.0, max(0.0, sh - ch_a))
+    x0_b = clamp(sw * bx - cw_b * 0.5, 0.0, max(0.0, sw - cw_b))
+    y0_b = clamp(sh * by - ch_b * 0.5, 0.0, max(0.0, sh - ch_b))
 
-    cw = W / zoom * 1.20
-    ch = H / zoom * 1.20
-    x0 = clamp(cx - cw * 0.5, 0.0, sw - cw)
-    y0 = clamp(cy - ch * 0.5, 0.0, sh - ch)
-    patch = src.resize((W, H), Image.Resampling.BICUBIC, box=(x0, y0, x0 + cw, y0 + ch))
-    if body_panel:
-        # Lower non-hook character panels by +58px so character heads clear the y=192..308 top topic banner cleanly
-        shift_y = 58
-        top_strip = ImageOps.flip(patch.crop((0, 0, W, shift_y + 16))).filter(ImageFilter.GaussianBlur(14))
-        top_strip = ImageEnhance.Brightness(top_strip).enhance(0.45)
-        shifted = Image.new("RGB", (W, H))
-        shifted.paste(top_strip.crop((0, 0, W, shift_y)), (0, 0))
-        shifted.paste(patch.crop((0, 0, W, H - shift_y)), (0, shift_y))
-        patch = shifted
+    cw = lerp(cw_a, cw_b, ez)
+    ch = lerp(ch_a, ch_b, ez)
+    x0 = lerp(x0_a, x0_b, ez)
+    y0 = lerp(y0_a, y0_b, ez)
 
     if _cv2 is not None:
-        buf = np.array(patch, dtype=np.uint8, copy=True)
+        # True C++ floating-point affine sub-pixel resampling (eliminates 1px keyframe stepping completely)
+        src_arr = np.asarray(src, dtype=np.uint8)
+        sx = cw / float(W)
+        sy = ch / float(H)
+        mat = np.array([[sx, 0.0, x0], [0.0, sy, y0]], dtype=np.float32)
+        buf = _cv2.warpAffine(
+            src_arr, mat, (W, H),
+            flags=_cv2.INTER_CUBIC | _cv2.WARP_INVERSE_MAP,
+            borderMode=_cv2.BORDER_REPLICATE,
+        )
         buf[_VIG_Y0:_VIG_Y1] = _VIG_BAND_LUT[_VIG_BAND_ROWS, buf[_VIG_Y0:_VIG_Y1]]
         grained = _cv2.subtract(_cv2.add(buf, _GRAIN_POS_RGB), _GRAIN_NEG_RGB)
-    else:
-        arr = np.asarray(patch, dtype=np.float32) * _LOWER_VIGNETTE
-        grained = np.clip(np.round(arr).astype(np.int16) + _GRAIN, 0, 255).astype(np.uint8)
+        return Image.fromarray(grained, mode="RGB")
+
+    patch = src.resize((W, H), Image.Resampling.BICUBIC, box=(x0, y0, x0 + cw, y0 + ch))
+    arr = np.asarray(patch, dtype=np.float32) * _LOWER_VIGNETTE
+    grained = np.clip(np.round(arr).astype(np.int16) + _GRAIN, 0, 255).astype(np.uint8)
     return Image.fromarray(grained, mode="RGB")
 
 
@@ -700,7 +709,7 @@ def _cached_ura_subtitle_card(rows: tuple[str, ...], mode: str) -> Image.Image:
 
 
 def _paint_ura_subtitle(frame_rgb: Image.Image, rows: tuple[str, ...], mode: str, reveal_share: float) -> Image.Image:
-    """Composite lower-third Heavy Gothic subtitle card with crisp phrase pop-in (strictly above y = 1480)."""
+    """Composite lower-third Heavy Gothic subtitle card at rock-steady 1.000x coordinates (zero scale-pop jitter, y <= 1468)."""
     if not rows or reveal_share <= 0.001:
         return frame_rgb
 
@@ -708,22 +717,6 @@ def _paint_ura_subtitle(frame_rgb: Image.Image, rows: tuple[str, ...], mode: str
     band_h = card.height
     # Clamp bottom strictly <= y = 1468 so subtitles never touch TikTok's y = 1480 bottom caption zone
     y_top = max(0, min(min(H - band_h, 1468 - band_h), int(round(SUB_CY - band_h * 0.5))))
-
-    pop = clamp(reveal_share / 0.14) if reveal_share < 0.14 else 1.0
-    if pop < 0.999:
-        ez = ease(pop)
-        scale = lerp(0.95, 1.00, ez)
-        nw = max(16, int(round(W * scale)))
-        nh = max(16, int(round(band_h * scale)))
-        scaled = card.resize((nw, nh), Image.Resampling.BICUBIC)
-        sa = np.array(scaled, dtype=np.uint8, copy=True)
-        sa[..., 3] = (sa[..., 3].astype(np.float32) * lerp(0.75, 1.0, ez)).astype(np.uint8)
-        scaled = Image.fromarray(sa, "RGBA")
-        ox = max(0, min(W - nw, int(round(HOOK_CX * (1.0 - scale)))))
-        oy = max(0, min(H - nh, y_top + (band_h - nh) // 2))
-        rgba = frame_rgb.convert("RGBA")
-        rgba.alpha_composite(scaled, (ox, oy))
-        return rgba.convert("RGB")
 
     sub_patch = Image.alpha_composite(frame_rgb.crop((0, y_top, W, y_top + band_h)).convert("RGBA"), card)
     out = frame_rgb.copy()
@@ -790,12 +783,57 @@ def _build_ura_timeline(beats, release, photos, intervals, captions):
             photo_cursor += n_pics
         if not b_photos:
             continue
+        m_pics = len(b_photos)
+        n_lines = len(bt)
+        # Allocate photos across spoken lines without duplicate timestamps (prevents 0.15s / 4-frame strobe flashes
+        # whenever a scene has more panels than spoken lines, e.g. 22 panels across 15 lines).
+        slot_starts: list[tuple[float, int]] = []
+        if n_lines > 0 and m_pics >= n_lines:
+            if b_idx == 0 and n_lines >= 2 and m_pics > n_lines:
+                # Keep Shot 0 whole across Line 0 (the 0.00s..hook_end Hook Poster), distribute remaining panels across Lines 1..N-1
+                per_line = [1] + [1] * (n_lines - 1)
+                extra_left = m_pics - n_lines
+                rem_durs = [max(0.1, bt[i][1] - bt[i][0]) for i in range(1, n_lines)]
+                while extra_left > 0:
+                    best_rel = max(range(len(rem_durs)), key=lambda idx: rem_durs[idx] / per_line[1 + idx])
+                    per_line[1 + best_rel] += 1
+                    extra_left -= 1
+            else:
+                per_line = [1] * n_lines
+                extra_left = m_pics - n_lines
+                line_durs = [max(0.1, bt[i][1] - bt[i][0]) for i in range(n_lines)]
+                while extra_left > 0:
+                    best_l = max(range(n_lines), key=lambda idx: line_durs[idx] / per_line[idx])
+                    per_line[best_l] += 1
+                    extra_left -= 1
+            for l_i, k_sub in enumerate(per_line):
+                l_st = s_start if l_i == 0 else bt[l_i][0]
+                l_en = s_end if l_i == n_lines - 1 else bt[l_i + 1][0]
+                span_l = max(0.2, l_en - l_st)
+                for sub_i in range(k_sub):
+                    slot_starts.append((l_st + span_l * sub_i / k_sub, l_i))
+        else:
+            span_s = max(0.2, s_end - s_start)
+            for p_i in range(m_pics):
+                l_i = (p_i * n_lines // m_pics) if n_lines else 0
+                slot_starts.append((s_start + span_s * p_i / max(1, m_pics), l_i))
+
         for p_i, ph in enumerate(b_photos):
-            ln_idx = ph.line if (getattr(ph, "line", -1) >= 0 and ph.line < len(bt)) else (p_i * len(bt) // len(b_photos))
-            st = s_start if p_i == 0 else bt[ln_idx][0]
+            auto_st, auto_ln = slot_starts[p_i]
+            if getattr(ph, "line", -1) >= 0 and ph.line < n_lines:
+                cand_st = s_start if p_i == 0 else bt[ph.line][0]
+                prev_st = shots[-1]["start"] if (p_i > 0 and shots) else -99.0
+                if cand_st >= prev_st + 1.2:
+                    st, ln_idx = cand_st, ph.line
+                else:
+                    st, ln_idx = auto_st, ph.line
+            else:
+                st, ln_idx = auto_st, auto_ln
             fx, fy = ph.focus if getattr(ph, "focus", None) else (0.5, 0.45)
             src_img = ph.path if getattr(ph, "path", None) else (ph.image if hasattr(ph, "image") else ph)
             mv = _norm_move(getattr(ph, "move", ""), move_cursor)
+            ln_mode = bt[ln_idx][2] if (0 <= ln_idx < len(bt)) else "normal"
+            shot_bw = (len(shots) > 0) and (ln_mode == "bw_red") and (not _is_ledger_source(src_img, ph=ph))
             shots.append({
                 "start": st,
                 "end": s_end,
@@ -803,6 +841,7 @@ def _build_ura_timeline(beats, release, photos, intervals, captions):
                 "photo": ph,
                 "beat_idx": b_idx,
                 "line_idx": ln_idx,
+                "bw": shot_bw,
                 "fx": float(fx),
                 "fy": float(fy),
                 "move": mv,
@@ -810,7 +849,9 @@ def _build_ura_timeline(beats, release, photos, intervals, captions):
             move_cursor += 1
 
     for i in range(len(shots) - 1):
-        shots[i]["end"] = max(shots[i]["start"] + 0.15, shots[i + 1]["start"])
+        shots[i]["end"] = max(shots[i]["start"] + 0.50, shots[i + 1]["start"])
+        if shots[i + 1]["start"] < shots[i]["end"]:
+            shots[i + 1]["start"] = shots[i]["end"]
     if shots:
         shots[0]["start"] = 0.0
         shots[-1]["end"] = intervals[-1][1]
@@ -842,7 +883,7 @@ def encode_ura(beats, release, photos, demo, intervals, captions, wav, out):
     cue = 0
     shot_idx = 0
     frame_index = 0
-    fade = 0.14  # snappy optical zoom cut transition
+    fade = 0.12  # calm 4-frame broadcast crossfade (zero radial zoom-blur flash on cuts)
 
     with subprocess.Popen(cmd, stdin=subprocess.PIPE) as process:
         try:
@@ -859,7 +900,10 @@ def encode_ura(beats, release, photos, demo, intervals, captions, wav, out):
                 if captions and not in_hook:
                     if cue and moment < captions[cue].start:
                         shown = cue - 1
-                        if moment - captions[shown].end <= 0.16 and captions[shown].end > hook_end + 0.02:
+                        gap = captions[cue].start - captions[shown].end
+                        # Hold previous line seamlessly across short line_pause (<= 0.30s) so subtitles NEVER blink off for 1-2 frames!
+                        hold_lim = gap if gap <= 0.30 else 0.12
+                        if moment - captions[shown].end <= hold_lim and captions[shown].end > hook_end + 0.02:
                             cap_txt = captions[shown].text
                             share = 1.0
                             mode = line_modes_by_cap.get(shown, "normal")
@@ -868,27 +912,26 @@ def encode_ura(beats, release, photos, demo, intervals, captions, wav, out):
                         mode = line_modes_by_cap.get(cue, "normal")
                         if moment >= cap.start - 0.02:
                             cap_txt = cap.text
-                            span = max(0.08, cap.end - cap.start)
-                            u_cap = clamp((moment - cap.start + 0.04) / span)
-                            share = max(0.06, _read_share(getattr(cap, "marks", ()), u_cap)) if moment < cap.end else 1.0
+                            share = 1.0
 
-                is_bw = (not in_hook) and (mode == "bw_red")
                 sh = shots[shot_idx]
+                is_bw = (not in_hook) and bool(sh.get("bw", False))
                 s_dur = max(0.2, sh["end"] - sh["start"])
                 t_loc = max(0.0, moment - sh["start"])
                 src_cur, cur_cache = _resolve_shot_image(sh, t_loc, s_dur)
                 frame = _render_panel_motion(src_cur, sh["fx"], sh["fy"], sh["move"],
                                              clamp(t_loc / s_dur), bw=is_bw, t_local=t_loc,
-                                             cacheable=cur_cache, body_panel=(not in_hook))
-                if shot_idx > 0 and t_loc < fade and not is_bw:
+                                             cacheable=cur_cache, body_panel=(not in_hook), ph=sh.get("photo"))
+                if shot_idx > 0 and t_loc < fade:
                     psh = shots[shot_idx - 1]
                     pdur = max(0.2, psh["end"] - psh["start"])
                     pt_loc = max(0.0, moment - psh["start"])
                     psrc, p_cache = _resolve_shot_image(psh, pt_loc, pdur)
+                    p_in_hook = (psh["start"] < hook_end * 0.5) and (shot_idx == 1)
                     pframe = _render_panel_motion(psrc, psh["fx"], psh["fy"], psh["move"],
-                                                  clamp(pt_loc / pdur), bw=False,
-                                                  cacheable=p_cache, body_panel=(not in_hook))
-                    frame = skia_text.optical_zoom_transition(pframe, frame, t_loc / fade)
+                                                  clamp(pt_loc / pdur), bw=(not p_in_hook) and bool(psh.get("bw", False)),
+                                                  cacheable=p_cache, body_panel=(not p_in_hook), ph=psh.get("photo"))
+                    frame = Image.blend(pframe, frame, ease(t_loc / fade))
 
                 if not is_bw:
                     frame = _apply_gold_particles(frame, moment)
@@ -945,7 +988,7 @@ def stills_ura(beats, release, photos, out):
         src_cur, cur_cache = _resolve_shot_image(sh, 0.5 * s_dur, s_dur)
         is_bw = (idx > 0) and (mode == "bw_red")
         bg = _render_panel_motion(src_cur, sh["fx"], sh["fy"], sh["move"], 0.5,
-                                  bw=is_bw, t_local=0.5, cacheable=cur_cache, body_panel=(idx > 0))
+                                  bw=is_bw, t_local=0.5, cacheable=cur_cache, body_panel=(idx > 0), ph=sh.get("photo"))
         if not is_bw:
             bg = _apply_gold_particles(bg, idx * 1.1 + 0.6)
         if idx == 0:
