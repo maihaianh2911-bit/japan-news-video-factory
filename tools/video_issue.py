@@ -71,8 +71,8 @@ CHANNELS = {
     7: ("Mẹo Ô tô & Đời sống", NEWS, "0e8a16", "Mẹo Ô tô/Bằng lái xe, Tiền điện gia dụng & Luật mới/Lừa đảo sát sườn người Nhật (chuẩn @ensutoking) — 0.0s vật thật full 9:16 + vòng/mũi tên đỏ + chữ nổ xếp tầng (vào thẳng 第3位 ở ~4.9s, 0s câu mồi), thân bài khung 1080x1350 đáy đen 17-22 cảnh nhanh + phụ đề 3 màu Đỏ-Vàng-Trắng; khung okane"),
     8: ("Giai thoại Edo – Chiến Quốc", NEWS, "3a3a3a", "Đời sống dân thường thời Edo (江戸の暮らし: nhà trọ 長屋, vật giá, ăn uống 屋台, nghề lạ, tái chế 下肥) & Luật ngầm/Hình phạt Edo – Chiến Quốc (江戸秘録 / 江戸の裏知識) — tranh khắc gỗ ukiyo-e thật, ảnh di tích/bảo tàng, sơ đồ/bản đồ kiroku_zu (kurashi/chizu/kazu) và tranh AI cùng nét ukiyo-e bù cảnh thiếu; khung edo"),
     9: ("Thực phẩm & Sức khỏe", NEWS, "fbca04", "Soi nhãn Thực phẩm Siêu thị, Phụ gia & Ăn đúng sống thọ tuổi 40+ (食と健康の裏知識) — ~50% Video B-roll thực phẩm + ~50% ảnh hàng Nhật thật + thẻ soi nhãn 原材料チェック; khung shoku"),
-    10: ("Đền chùa & Lễ nghi Nhật", NEWS, "0052cc", "Bí ẩn Đền chùa, Tâm linh Thần đạo & Phép tắc truyền thống (神社・風習と日本の禁忌) — ảnh 4K & Video B-roll đền Thần đạo Nhật lộ 100% không khung che + chữ Mincho sơn son thếp vàng; khung jinja"),
-    11: ("Du lịch – Phương tiện & Thế giới", NEWS, "0b4f8a", "Bí ẩn Máy bay/Siêu du thuyền, Khách sạn/Sân bay/Công trình kỳ dị & Luật lạ/Vùng cấm Du lịch Thế giới (旅と乗り物の裏知識 / 世界の衝撃雑学 / ホテルと空港の謎) — >=45% Video .mp4 4K + ảnh thật Commons + thẻ 現地データ & khoanh đỏ chi tiết; khung tabi"),
+    10: ("Đền chùa & Lễ nghi Nhật", NEWS, "0052cc", "Bí ẩn Lịch sử Cấm kỵ, Cổ vật (オーパーツ) & Đất cấm Nhật Bản (chuẩn @yofukashi_misuteri 夜更かしミステリー) — điện ảnh tối 9:16 100% full-bleed zoom mượt warpAffine + 中央大見出し đỏ huyết #E11D24 kèm Furigana ルビ trắng nét + phụ đề Shippori Mincho không hộp đen (news/misuteri.py); khung misuteri"),
+    11: ("Du lịch – Phương tiện & Thế giới", NEWS, "0b4f8a", "Bí ẩn Bản đồ Thế giới, Ảo giác Mercator & Địa chính trị Quốc tế (chuẩn @nekosukizugi World Map) — bản đồ vệ tinh thế giới tối + đường biên giới quốc gia nét + kéo/so sánh diện tích quốc gia tỷ lệ cầu thật (geodesic km²) + thẻ kính mờ frosted-glass (news/chiri.py scope=world); khung chiri"),
     12: ("Tâm lý Vợ chồng & Gia đình", NEWS, "006b75", "Tâm lý thực chiến Gia đình, Vợ chồng & Quan hệ người trưởng thành Nhật Bản (chuẩn @shinrinomado, docs/KENH-12-KOTOBA.md) — Scene 1 mở trang sách dọc 縦書き (kotoba_book_base.jpg) zoom +24.5% đọc trọn tiêu đề + thân bài đa góc máy anime màu nước sáng tràn khung 9:16 (+21.5..+24.5% camera motion, chuyển cảnh 暗転) + phụ đề trắng tuyết #FFFFFF Mincho 50px chính tâm cy=960 tách nhịp thở ngắn; khung kotoba"),
     13: ("Tâm lý người trưởng thành", NEWS, "d11f1f", "Tâm lý Gia đình, Vợ chồng, Cha mẹ già & Con cái trưởng thành Nhật Bản (実家・親子・夫婦・50代からの家族心理, chuẩn @true_minty × @de.lyogolyogo1) — hình ảnh 35mm tả thực điện ảnh gia đình Nhật đời thường 9:16 + Thẻ Washi Đỉnh Cảnh 1 + Pill Washi Đáy Cảnh Kết; khung otona"),
     14: ("Bí ẩn Bản đồ & Địa lý", NEWS, "4b0082", "Bản đồ vệ tinh 47 tỉnh Nhật Bản chuẩn @nekosukizugi — nền vệ tinh tối + biển đêm sâu + polygon nổi khối 3D tách vùng/kéo tỉnh đè so kích thước ngay giây 1.5 + tự ẩn tiêu đề trên sau Cảnh 1 + thẻ kính mờ frosted-glass (0% ảnh vuông Wikipedia che bản đồ); khung chiri"),
@@ -90,8 +90,8 @@ MAKES = {
     7: ("okane", "0.0s vật thật full 9:16 + vòng/mũi tên đỏ + chữ nổ xếp tầng (vào thẳng 第3位 ở ~4.9s) + thân bài 1080x1350 đáy đen 17-22 cảnh nhanh + phụ đề 3 màu MPLUS1p-Black (news/okane.py)"),
     8: ("edo", "tranh khắc gỗ ukiyo-e / emaki thật (jps:, wiki:) + sơ đồ đời sống/vật giá/bản đồ kiroku_zu (kurashi/chizu/kazu) + ảnh di tích/bảo tàng + thẻ 江戸史料"),
     9: ("shoku", "~50% Video B-roll thực phẩm thật + ~50% ảnh hàng Nhật thật + thẻ soi nhãn mặt sau 原材料チェック"),
-    10: ("jinja", "ảnh 4K & Video B-roll đền Thần đạo Nhật lộ 100% không khung che + chữ Shippori Mincho sơn son thếp vàng"),
-    11: ("tabi", ">=45% Video .mp4 4K (mở 0.0s 100% Video) + ảnh thật Commons + chữ MPLUS1p-Black trên nền tabi_shade + thẻ 現地データ & vòng khoanh đỏ tùy chọn"),
+    10: ("misuteri", "điện ảnh tối 9:16 lịch sử cấm kỵ/cổ vật @yofukashi_misuteri + 中央大見出し đỏ huyết #E11D24 kèm Furigana ルビ + phụ đề Shippori Mincho không hộp đen (news/misuteri.py)"),
+    11: ("chiri", "bản đồ vệ tinh thế giới tối @nekosukizugi (scope=world, Natural Earth 50m) + kéo quốc gia tỷ lệ cầu thật geodesic km² + thẻ kính mờ frosted-glass (news/chiri.py)"),
     12: ("kotoba", "Scene 1 trang sách mở chữ dọc 縦書き (kotoba_book_base.jpg) zoom +24.5% đọc trọn tiêu đề + >=18 góc máy anime màu nước sáng tràn 9:16 (+21.5..+24.5% motion, chuyển cảnh 暗転) + phụ đề trắng tuyết Mincho 50px tại cy=960 + giọng nữ aivis:まお/おちつき speed 1.15x (news/kotoba.py)"),
     13: ("otona", "hình ảnh 35mm tả thực điện ảnh gia đình/vợ chồng/cha mẹ Nhật 9:16 zoom C1 mượt + Thẻ Washi Đỉnh Cảnh 1 + phụ đề Mincho cố định không giật (news/kotoba.py)"),
     14: ("chiri", "bản đồ vệ tinh tối @nekosukizugi + polygon nổi khối 3D kéo/tách vùng ở 1.5s + thẻ kính mờ frosted-glass + tự tắt tiêu đề trên sau Cảnh 1 (news/chiri.py)"),
@@ -106,13 +106,15 @@ SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1}, "�
          "昭和レトロ": {6}, "昭和の常識": {6}, "昭和の学校": {6}, "バブル時代": {6},
          "江戸秘録": {8}, "江戸の暮らし": {8}, "江戸の裏知識": {8}, "江戸の食と物価": {8},
          "食と健康の裏知識": {9}, "神社の作法": {10}, "日本の禁忌": {10}, "神社の裏知識": {10}, "冠婚葬祭の作法": {10}, "聖域と禁足地": {10},
+         "歴史ミステリー": {10}, "封印された歴史": {10}, "古代のオーパーツ": {10},
          "旅と乗り物の裏知識": {11}, "世界の衝撃雑学": {11}, "ホテルと空港の謎": {11}, "鉄道と新幹線の謎": {11},
+         "世界の地図ミステリー": {11}, "地政学ミステリー": {11},
          "2chスカッと": {12}, "家族の修羅場": {12}, "遺産相続スカッと": {12},
          "夫婦の物語": {3, 4}, "家族の物語": {3, 4}, "昭和のスター": {3, 4}, "あの人の今": {3, 4}, "人物伝": {3, 4}}
 SEALED_CHANNELS = {1}   # channel 1 requires an Imperial seal; channels 2..14 each have dedicated FRAMES
 FRAMES = {"koshitsu": {1}, "kagaku": {2}, "jintai": {3}, "yasei": {4}, "fushi": {5, 14}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "showa_cinema": {6},
-          "okane": {7}, "bbs": {7}, "edo": {8}, "shoku": {9}, "showa": {9}, "jinja": {10}, "tabi": {11},
-          "2ch": {12}, "kotoba": {12}, "neon": {13}, "otona": {13}, "chiri": {14}}
+          "okane": {7}, "bbs": {7}, "edo": {8}, "shoku": {9}, "showa": {9}, "jinja": {10}, "misuteri": {10}, "tabi": {11},
+          "2ch": {12}, "kotoba": {12}, "neon": {13}, "otona": {13}, "chiri": {11, 14}}
 SPLIT = "2026-12-04"    # the seal of channel 1 is asked for since that day
 K1_MAGAZINE_FROM = "2026-12-16"   # channel 1 locks strictly to the "magazine" frame from 16/12/2026 (and locks strictly to "koshitsu" from 28/12/2026)
 K1_KOSHITSU_FROM = "2026-12-28"
@@ -289,19 +291,35 @@ def kind_problems(story, name, number, repo):
             hard.append((f'channel 9 requires "kicker": "食と健康の裏知識" (got {story.get("kicker")!r})',
                          f'kênh 9 bắt buộc gắn con dấu "kicker": "食と健康の裏知識" (hiện là {story.get("kicker")!r})'))
     if number == 10 and story_date >= K1_MAGAZINE_FROM and not story.get("trial"):
-        if story.get("style") != "jinja":
-            hard.append((f'channel 10 requires "style": "jinja" (got {story.get("style")!r})',
-                         f'kênh 10 bắt buộc dùng khung "style": "jinja" (hiện là {story.get("style")!r})'))
-        if (story.get("kicker") or "").strip() not in ("神社の作法", "日本の禁忌", "神社の裏知識", "冠婚葬祭の作法", "聖域と禁足地"):
-            hard.append((f'channel 10 requires Shinto/ceremony "kicker" (got {story.get("kicker")!r})',
-                         f'kênh 10 bắt buộc gắn con dấu lễ nghi/thánh địa (hiện là {story.get("kicker")!r})'))
+        if story_date >= "2026-12-31":
+            if story.get("style") != "misuteri":
+                hard.append((f'channel 10 requires "style": "misuteri" from 2026-12-31 (got {story.get("style")!r})',
+                             f'kênh 10 bắt buộc dùng khung "style": "misuteri" từ 31/12/2026 (hiện là {story.get("style")!r})'))
+        else:
+            if story.get("style") != "jinja":
+                hard.append((f'channel 10 requires "style": "jinja" (got {story.get("style")!r})',
+                             f'kênh 10 bắt buộc dùng khung "style": "jinja" (hiện là {story.get("style")!r})'))
+            if (story.get("kicker") or "").strip() not in ("神社の作法", "日本の禁忌", "神社の裏知識", "冠婚葬祭の作法", "聖域と禁足地"):
+                hard.append((f'channel 10 requires Shinto/ceremony "kicker" (got {story.get("kicker")!r})',
+                             f'kênh 10 bắt buộc gắn con dấu lễ nghi/thánh địa (hiện là {story.get("kicker")!r})'))
     if number == 11 and story_date >= K1_MAGAZINE_FROM and not story.get("trial"):
-        if story.get("style") != "tabi":
-            hard.append((f'channel 11 requires "style": "tabi" (got {story.get("style")!r})',
-                         f'kênh 11 bắt buộc dùng khung "style": "tabi" (hiện là {story.get("style")!r})'))
-        if (story.get("kicker") or "").strip() not in ("旅と乗り物の裏知識", "世界の衝撃雑学", "ホテルと空港の謎", "鉄道と新幹線の謎"):
-            hard.append((f'channel 11 requires transit/world "kicker" (got {story.get("kicker")!r})',
-                         f'kênh 11 bắt buộc gắn con dấu phương tiện/thế giới (hiện là {story.get("kicker")!r})'))
+        if story_date >= "2026-12-31":
+            ch_obj = story.get("chiri") if isinstance(story.get("chiri"), dict) else {}
+            if story.get("style") != "chiri" or str(ch_obj.get("scope") or "").strip().lower() != "world":
+                hard.append((f'channel 11 requires "style": "chiri" with chiri.scope="world" from 2026-12-31 (got style={story.get("style")!r}, scope={ch_obj.get("scope")!r})',
+                             f'kênh 11 bắt buộc dùng khung "style": "chiri" (chiri.scope="world") từ 31/12/2026'))
+        else:
+            if story.get("style") != "tabi":
+                hard.append((f'channel 11 requires "style": "tabi" (got {story.get("style")!r})',
+                             f'kênh 11 bắt buộc dùng khung "style": "tabi" (hiện là {story.get("style")!r})'))
+            if (story.get("kicker") or "").strip() not in ("旅と乗り物の裏知識", "世界の衝撃雑学", "ホテルと空港の謎", "鉄道と新幹線の謎"):
+                hard.append((f'channel 11 requires transit/world "kicker" (got {story.get("kicker")!r})',
+                             f'kênh 11 bắt buộc gắn con dấu phương tiện/thế giới (hiện là {story.get("kicker")!r})'))
+    if number == 14 and story_date >= "2026-12-31" and not story.get("trial"):
+        ch_obj14 = story.get("chiri") if isinstance(story.get("chiri"), dict) else {}
+        if story.get("style") != "chiri" or str(ch_obj14.get("scope") or "").strip().lower() == "world":
+            hard.append((f'channel 14 requires domestic Japan "style": "chiri" (world map scope belongs to channel 11)',
+                         f'kênh 14 bắt buộc dùng khung bản đồ Nhật Bản "style": "chiri" (bản đồ thế giới scope="world" thuộc kênh 11)'))
     if number == 12 and story_date >= K1_MAGAZINE_FROM and not story.get("trial"):
         allowed_k12 = ("kotoba",) if story_date >= "2026-12-28" else (("kotoba", "2ch") if v3 else ("2ch",))
         if story.get("style") not in allowed_k12:

@@ -80,6 +80,7 @@ class Style:
     showa_cinema: bool = False     # "showa_cinema": channel 6's full-bleed 1955-1995 Showa & Bubble Kodachrome cinema frame
     koshitsu: bool = False         # "koshitsu": channel 1's Navy-Gold Archival Infographic frame (news/koshitsu.py)
     rekishi: bool = False          # "rekishi": 16:9 (1920x1080) Long-Form History Documentary frame (news/rekishi.py)
+    misuteri: bool = False         # "misuteri": channel 10's @yofukashi_misuteri dark historical-mystery 9:16 cinema frame (news/misuteri.py)
 
 
 STYLES = {
@@ -287,6 +288,7 @@ STYLES["otona"] = replace(STYLES["nazo"], family="Serif", otona=True)
 STYLES["showa_cinema"] = replace(STYLES["nazo"], family="Serif", showa_cinema=True)
 STYLES["koshitsu"] = replace(STYLES["nazo"], family="Serif", koshitsu=True)
 STYLES["rekishi"] = replace(STYLES["nazo"], family="Serif", rekishi=True)
+STYLES["misuteri"] = replace(STYLES["nazo"], family="Serif", misuteri=True)
 style = STYLES["news"]
 KEYWORDS = ()   # "nazo": the words printed in colour in the captions and the hook (the story's "keywords")
 
@@ -1014,7 +1016,7 @@ def caption_chunks(line):
         return rekishi_caption_chunks(line)
     if style.jintai:
         return _jintai_v4_single_line_chunks(line)
-    if style.kagaku or style.yasei or style.ura or style.okane or style.edo or style.shoku or style.jinja or style.tabi or getattr(style, "showa_cinema", False) or getattr(style, "kotoba", False) or getattr(style, "otona", False) or getattr(style, "chiri", False) or style.layout == "magazine":
+    if style.kagaku or style.yasei or style.ura or style.okane or style.edo or style.shoku or style.jinja or style.tabi or getattr(style, "showa_cinema", False) or getattr(style, "kotoba", False) or getattr(style, "otona", False) or getattr(style, "chiri", False) or getattr(style, "misuteri", False) or style.layout == "magazine":
         return _kagaku_v4_punch_chunks(line)
     if style.koshitsu:
         from .koshitsu import split_koshitsu_sub_chunks
@@ -7526,6 +7528,8 @@ def music_args(music, duration, hits=()):
     channel-tailored BGM sits ~14–16 dB under VOICEVOX (-18 LUFS) on smartphone speakers from 0.0s, swelling in pauses."""
     if style.kagaku:
         base_lufs = -28.8
+    elif style.misuteri:
+        base_lufs = -29.2
     elif style.yasei or style.okane or style.ura:
         base_lufs = -29.8
     elif style.jintai or style.chiri or style.tabi or style.shoku:
@@ -7625,6 +7629,9 @@ def encode(beats, release, photos, demo, intervals, captions, wav, out):
     if style.koshitsu:
         from . import koshitsu
         return koshitsu.encode_koshitsu(beats, release, photos, demo, intervals, captions, wav, out)
+    if style.misuteri:
+        from . import misuteri
+        return misuteri.encode_misuteri(beats, release, photos, demo, intervals, captions, wav, out)
     if style.chiri:
         from . import chiri
         return chiri.encode_chiri(beats, release, photos, demo, intervals, captions, wav, out)
@@ -7769,6 +7776,9 @@ def stills(beats, release, photos, out):
     if style.koshitsu:
         from . import koshitsu
         return koshitsu.stills_koshitsu(beats, release, photos, out)
+    if style.misuteri:
+        from . import misuteri
+        return misuteri.stills_misuteri(beats, release, photos, out)
     if style.chiri:
         from . import chiri
         return chiri.stills_chiri(beats, release, photos, out)

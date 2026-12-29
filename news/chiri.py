@@ -34,7 +34,40 @@ CHIRI_SAFE_LEFT = 172
 CHIRI_SAFE_CX = 540
 CHIRI_SAFE_RIGHT = 908
 DATA_PATH = Path(__file__).resolve().parent / "data" / "japan_prefs.json.gz"
+WORLD_DATA_PATH = Path(__file__).resolve().parent / "data" / "world_countries.json.gz"
 TILES_CACHE = Path(os.environ.get("CHIRI_TILE_CACHE", Path.home() / ".cache" / "news-chiri-tiles"))
+
+WORLD_COUNTRY_ALIASES = {
+    "日本": "JPN", "日本列島": "JPN", "japan": "JPN",
+    "イギリス": "GBR", "英国": "GBR", "uk": "GBR", "united kingdom": "GBR", "great britain": "GBR",
+    "フランス": "FRA", "france": "FRA",
+    "ドイツ": "DEU", "germany": "DEU",
+    "イタリア": "ITA", "italy": "ITA",
+    "スペイン": "ESP", "spain": "ESP",
+    "ポルトガル": "PRT", "portugal": "PRT",
+    "スイス": "CHE", "switzerland": "CHE",
+    "オーストリア": "AUT", "austria": "AUT",
+    "オランダ": "NLD", "netherlands": "NLD",
+    "ベルギー": "BEL", "belgium": "BEL",
+    "ポーランド": "POL", "poland": "POL",
+    "ノルウェー": "NOR", "norway": "NOR",
+    "スウェーデン": "SWE", "sweden": "SWE",
+    "フィンランド": "FIN", "finland": "FIN",
+    "デンマーク": "DNK", "denmark": "DNK",
+    "アイルランド": "IRL", "ireland": "IRL",
+    "ギリシャ": "GRC", "greece": "GRC",
+    "トルコ": "TUR", "turkey": "TUR",
+    "アメリカ": "USA", "米国": "USA", "アメリカ合衆国": "USA", "usa": "USA", "united states": "USA",
+    "カナダ": "CAN", "canada": "CAN",
+    "中国": "CHN", "china": "CHN",
+    "韓国": "KOR", "south korea": "KOR",
+    "台湾": "TWN", "taiwan": "TWN",
+    "ロシア": "RUS", "russia": "RUS",
+    "インド": "IND", "india": "IND",
+    "オーストラリア": "AUS", "豪州": "AUS", "australia": "AUS",
+    "ブラジル": "BRA", "brazil": "BRA",
+    "エジプト": "EGY", "egypt": "EGY",
+}
 
 TTC_BOLD = "/usr/share/fonts/opentype/noto/noto-cjk/NotoSansCJK-Bold.ttc"
 TTC_BOLD_ALT = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
@@ -136,6 +169,58 @@ def load_japan_prefs() -> dict:
         return json.loads(f.read().decode("utf-8"))
 
 
+@lru_cache(maxsize=1)
+def load_world_countries() -> dict:
+    if not WORLD_DATA_PATH.exists():
+        return {}
+    with gzip.open(WORLD_DATA_PATH, "rb") as f:
+        return json.loads(f.read().decode("utf-8"))
+
+
+@lru_cache(maxsize=1)
+def _world_country_lookup() -> dict[str, str]:
+    countries = load_world_countries()
+    lut: dict[str, str] = {}
+    for code, info in countries.items():
+        lut[code.upper()] = code
+        lut[code.lower()] = code
+        en = str(info.get("name") or "").strip().lower()
+        ja = str(info.get("name_ja") or "").strip()
+        if en:
+            lut[en] = code
+        if ja:
+            lut[ja] = code
+    for alias, code in WORLD_COUNTRY_ALIASES.items():
+        if code in countries:
+            lut[alias] = code
+            lut[alias.lower()] = code
+    return lut
+
+
+def resolve_world_country_rings(key_name: str) -> list:
+    countries = load_world_countries()
+    raw = str(key_name or "").strip()
+    if not raw:
+        return []
+    lut = _world_country_lookup()
+    code = lut.get(raw) or lut.get(raw.upper()) or lut.get(raw.lower())
+    if not code or code not in countries:
+        return []
+    return countries[code].get("rings") or []
+
+
+def world_rings_in_box(west: float, south: float, east: float, north: float) -> list:
+    countries = load_world_countries()
+    found = []
+    for info in countries.values():
+        for ring in info.get("rings") or ():
+            lons = [p[0] for p in ring]
+            lats = [p[1] for p in ring]
+            if max(lons) >= west and min(lons) <= east and max(lats) >= south and min(lats) <= north:
+                found.append(ring)
+    return found
+
+
 def lonlat_to_tile_xy(lon: float, lat: float, z: int):
     n = 2 ** z
     x = (lon + 180.0) / 360.0 * n
@@ -199,7 +284,7 @@ def rings_in_box(west: float, south: float, east: float, north: float) -> list:
 
 
 def resolve_polygons(poly_specs: dict) -> dict:
-    """Resolve named polygon specs against compressed Japan prefectures or custom rings."""
+    """Resolve named polygon specs against compressed Japan prefectures, Natural Earth 50m world countries, or custom rings."""
     prefs = load_japan_prefs()
     out = {}
     for key, spec in (poly_specs or {}).items():
@@ -207,34 +292,44 @@ def resolve_polygons(poly_specs: dict) -> dict:
         if "rings" in spec:
             out[key] = {"rings": spec["rings"], "color": color, "custom": True}
             continue
+        country_names = spec.get("countries") or ([spec["country"]] if spec.get("country") else [])
         pref_names = spec.get("prefs") or ([spec["pref"]] if spec.get("pref") else [])
         bbox = spec.get("bbox")
         ex_bbox = spec.get("exclude_bbox")
         min_pts = int(spec.get("min_points", 4))
         rings = []
+        source_rings = []
+        for cname in country_names:
+            source_rings.extend(resolve_world_country_rings(cname))
         for pname in pref_names:
-            for ring in prefs.get(pname, []):
-                if len(ring) < min_pts:
-                    continue
-                lons = [p[0] for p in ring]
-                lats = [p[1] for p in ring]
-                cx, cy = (min(lons) + max(lons)) / 2.0, (min(lats) + max(lats)) / 2.0
-                if bbox and not (bbox[0] <= cx <= bbox[2] and bbox[1] <= cy <= bbox[3]):
-                    continue
-                if ex_bbox and (ex_bbox[0] <= cx <= ex_bbox[2] and ex_bbox[1] <= cy <= ex_bbox[3]):
-                    continue
-                rings.append(ring)
-        out[key] = {"rings": rings, "color": color}
+            if pname in prefs:
+                source_rings.extend(prefs.get(pname, []))
+            else:
+                source_rings.extend(resolve_world_country_rings(pname))
+        for ring in source_rings:
+            if len(ring) < min_pts:
+                continue
+            lons = [p[0] for p in ring]
+            lats = [p[1] for p in ring]
+            cx, cy = (min(lons) + max(lons)) / 2.0, (min(lats) + max(lats)) / 2.0
+            if bbox and not (bbox[0] <= cx <= bbox[2] and bbox[1] <= cy <= bbox[3]):
+                continue
+            if ex_bbox and (ex_bbox[0] <= cx <= ex_bbox[2] and ex_bbox[1] <= cy <= ex_bbox[3]):
+                continue
+            rings.append(ring)
+        out[key] = {"rings": rings, "color": color, "world": bool(country_names)}
     return out
 
 
 class SatelliteCanvas:
-    """Pre-stitched satellite or offline vector map canvas with cobalt ocean, shelf glow & neighboring pref borders."""
+    """Pre-stitched satellite or offline vector map canvas with cobalt ocean, shelf glow & neighboring pref/country borders."""
 
     def __init__(self, west: float, south: float, east: float, north: float, z: int,
-                 local_rings: list, source: str = "gsi", offline: bool = False, theme: str = "classic"):
+                 local_rings: list, source: str = "gsi", offline: bool = False, theme: str = "classic",
+                 scope: str = "japan"):
         self.z = z
         self.theme = theme
+        self.scope = scope
         x0f, y0f = lonlat_to_tile_xy(west, north, z)
         x1f, y1f = lonlat_to_tile_xy(east, south, z)
         self.tx0, self.ty0 = int(math.floor(x0f)), int(math.floor(y0f))
@@ -266,25 +361,28 @@ class SatelliteCanvas:
         canvas = ImageEnhance.Color(canvas).enhance(1.06 if theme == "nekosuki" else 1.20)
         canvas = ImageEnhance.Contrast(canvas).enhance(1.14 if theme == "nekosuki" else 1.08)
 
-        if local_rings and source != "esri":
+        if local_rings and (source != "esri" or scope == "world"):
             land_mask = Image.new("L", canvas.size, 0)
             ldraw = ImageDraw.Draw(land_mask)
             for ring in local_rings:
                 pts = [self.lonlat_to_px(pt[0], pt[1]) for pt in ring]
                 if len(pts) >= 3:
                     ldraw.polygon(pts, fill=255)
-            land_smooth = land_mask.filter(ImageFilter.GaussianBlur(radius=1.8))
-            coast_shelf = land_mask.filter(ImageFilter.GaussianBlur(radius=10.5 if theme == "nekosuki" else 9.0))
+            blur_r = 1.2 if scope == "world" else 1.8
+            shelf_r = 8.5 if scope == "world" else (10.5 if theme == "nekosuki" else 9.0)
+            land_smooth = land_mask.filter(ImageFilter.GaussianBlur(radius=blur_r))
+            coast_shelf = land_mask.filter(ImageFilter.GaussianBlur(radius=shelf_r))
             arr = np.asarray(canvas, dtype=np.float32)
             m = np.asarray(land_smooth, dtype=np.float32)[..., None] / 255.0
             shelf = np.clip(np.asarray(coast_shelf, dtype=np.float32)[..., None] / 255.0 * 1.45, 0.0, 1.0)
             if theme == "nekosuki":
-                deep_sea = np.array([7.0, 31.0, 64.0], dtype=np.float32)
-                shallow_sea = np.array([22.0, 82.0, 138.0], dtype=np.float32)
+                deep_sea = np.array([6.0, 25.0, 54.0] if scope == "world" else [7.0, 31.0, 64.0], dtype=np.float32)
+                shallow_sea = np.array([20.0, 78.0, 134.0] if scope == "world" else [22.0, 82.0, 138.0], dtype=np.float32)
                 sea_base = deep_sea * (1.0 - shelf) + shallow_sea * shelf
                 sea_mix = 0.94 if z <= 10 else 0.62
                 sea_tinted = arr * (1.0 - sea_mix) + sea_base * sea_mix
-                land_bright = np.clip((arr - 10.0) * 0.76, 0.0, 255.0)
+                land_gain = 0.80 if scope == "world" else 0.76
+                land_bright = np.clip((arr - 8.0) * land_gain, 0.0, 255.0)
             else:
                 deep_sea = np.array([8.0, 44.0, 92.0], dtype=np.float32)
                 shallow_sea = np.array([24.0, 108.0, 172.0], dtype=np.float32)
@@ -296,12 +394,21 @@ class SatelliteCanvas:
             if z <= 10:
                 b_layer = Image.new("RGBA", comp.size, (0, 0, 0, 0))
                 b_draw = ImageDraw.Draw(b_layer, "RGBA")
-                bw = 2 if (theme == "nekosuki" or z <= 9) else 3
-                b_alpha = 64 if theme == "nekosuki" else 118
-                for ring in local_rings:
-                    if len(ring) >= 6:
-                        pts = [self.lonlat_to_px(pt[0], pt[1]) for pt in ring]
-                        b_draw.line(pts + [pts[0]], fill=(224, 240, 255, b_alpha), width=bw, joint="curve")
+                if scope == "world":
+                    # Crisp unmistakable national borders (`国境線`) over dark satellite relief
+                    bw_inner = 2 if z <= 6 else 3
+                    for ring in local_rings:
+                        if len(ring) >= 5:
+                            pts = [self.lonlat_to_px(pt[0], pt[1]) for pt in ring]
+                            b_draw.line(pts + [pts[0]], fill=(4, 12, 24, 132), width=bw_inner + 2, joint="curve")
+                            b_draw.line(pts + [pts[0]], fill=(216, 236, 255, 136), width=bw_inner, joint="curve")
+                else:
+                    bw = 2 if (theme == "nekosuki" or z <= 9) else 3
+                    b_alpha = 64 if theme == "nekosuki" else 118
+                    for ring in local_rings:
+                        if len(ring) >= 6:
+                            pts = [self.lonlat_to_px(pt[0], pt[1]) for pt in ring]
+                            b_draw.line(pts + [pts[0]], fill=(224, 240, 255, b_alpha), width=bw, joint="curve")
                 self.base = Image.alpha_composite(comp, b_layer).convert("RGB")
             else:
                 self.base = comp.convert("RGB")
@@ -344,20 +451,80 @@ class SatelliteCanvas:
 
 
 def _shift_rings_equal_area(rings_lonlat: list, src_center: tuple[float, float],
-                            dst_center: tuple[float, float], prog: float) -> list:
-    """Translate geographic rings from `src_center` to `dst_center` preserving true physical `km²` area (compensates Web-Mercator latitude cosine)."""
+                            dst_center: tuple[float, float], prog: float,
+                            rotate_deg: float = 0.0) -> list:
+    """Transport geographic rings on the Earth sphere from `src_center` to `dst_center` preserving exact geodesic
+    ground scale (true km length and true spherical km² area across latitudes, correcting Web-Mercator distortion),
+    with optional azimuthal rotation `rotate_deg`."""
     if prog <= 1e-4 or not rings_lonlat:
         return rings_lonlat
     slon, slat = float(src_center[0]), float(src_center[1])
     clon = slon + (float(dst_center[0]) - slon) * prog
     clat = slat + (float(dst_center[1]) - slat) * prog
-    cos_src = max(0.25, math.cos(math.radians(slat)))
-    cos_cur = max(0.25, math.cos(math.radians(clat)))
-    lon_scale = cos_src / cos_cur
+    rot_rad = math.radians(float(rotate_deg) * prog)
+
+    lat1 = math.radians(slat)
+    lon1 = math.radians(slon)
+    sin_lat1, cos_lat1 = math.sin(lat1), math.cos(lat1)
+
+    lat_d = math.radians(clat)
+    sin_latd, cos_latd = math.sin(lat_d), math.cos(lat_d)
+
     shifted = []
     for ring in rings_lonlat:
-        shifted.append([(clon + (pt[0] - slon) * lon_scale, clat + (pt[1] - slat)) for pt in ring])
+        out_ring = []
+        for pt in ring:
+            lat2 = math.radians(float(pt[1]))
+            lon2 = math.radians(float(pt[0]))
+            dlon = lon2 - lon1
+            sin_lat2, cos_lat2 = math.sin(lat2), math.cos(lat2)
+            cos_c = max(-1.0, min(1.0, sin_lat1 * sin_lat2 + cos_lat1 * cos_lat2 * math.cos(dlon)))
+            c = math.acos(cos_c)
+            if c < 1e-9:
+                out_ring.append((clon, clat))
+                continue
+            sin_c = math.sin(c)
+            y = math.sin(dlon) * cos_lat2
+            x = cos_lat1 * sin_lat2 - sin_lat1 * cos_lat2 * math.cos(dlon)
+            brng = math.atan2(y, x) + rot_rad
+            sin_out_lat = max(-1.0, min(1.0, sin_latd * cos_c + cos_latd * sin_c * math.cos(brng)))
+            out_lat = math.asin(sin_out_lat)
+            dlon_out = math.atan2(
+                math.sin(brng) * sin_c * cos_latd,
+                cos_c - sin_latd * sin_out_lat,
+            )
+            out_ring.append((clon + math.degrees(dlon_out), math.degrees(out_lat)))
+        shifted.append(out_ring)
     return shifted
+
+
+def draw_basemap_labels(frame: Image.Image, labels: list, to_screen) -> Image.Image:
+    """Draw subtle crisp country/city reference labels directly on the satellite basemap underneath 3D polygons."""
+    if not labels:
+        return frame
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer, "RGBA")
+    for item in labels:
+        if not isinstance(item, dict):
+            continue
+        txt = _clean_cjk_label(item.get("text", ""))
+        if not txt:
+            continue
+        xy = to_screen(*item["at"]) if "at" in item else tuple(item.get("xy", (540.0, 860.0)))
+        cx, cy = float(xy[0]), float(xy[1])
+        if not (130.0 <= cx <= 930.0 and 180.0 <= cy <= 1280.0):
+            continue
+        sz = int(item.get("size", 27))
+        f = font_bold(sz)
+        tw = d.textlength(txt, font=f)
+        tx0 = clamp(cx - tw * 0.5, float(CHIRI_SAFE_LEFT), float(CHIRI_SAFE_RIGHT) - tw)
+        ty_b = cy + round(sz * 0.36)
+        alpha = int(item.get("alpha", 214))
+        col = hex_rgb(item.get("color", "#e2f1ff"))
+        d.text((tx0, ty_b + 2), txt, font=f, fill=(0, 0, 0, int(alpha * 0.88)), anchor="ls",
+               stroke_width=5, stroke_fill=(4, 10, 22, int(alpha * 0.92)))
+        d.text((tx0, ty_b), txt, font=f, fill=(*col, alpha), anchor="ls")
+    return Image.alpha_composite(frame, layer)
 
 
 def draw_glowing_polygons(frame: Image.Image, rings_lonlat, to_screen, color_rgb,
@@ -510,8 +677,9 @@ def draw_frosted_glass_card(frame: Image.Image, spec: dict, to_screen, u: float,
 
         rim_lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         rd = ImageDraw.Draw(rim_lay, "RGBA")
-        # Glass pointer wedge toward pin `(px, py)`
+        # Glass pointer wedge toward pin `(px, py)` strictly when pin lies outside the card rectangle
         dist_p = math.hypot(px - cx, py - cy)
+        tri = None
         if 24.0 < dist_p < 460.0:
             if py > y1 + 8:
                 ax_b = clamp(px, x0 + 36, x1 - 36)
@@ -522,9 +690,10 @@ def draw_frosted_glass_card(frame: Image.Image, spec: dict, to_screen, u: float,
             elif px < x0 - 8:
                 ay_b = clamp(py, y0 + 28, y1 - 28)
                 tri = [(x0 + 1, ay_b - 13), (x0 + 1, ay_b + 13), (px + 9, py)]
-            else:
+            elif px > x1 + 8:
                 ay_b = clamp(py, y0 + 28, y1 - 28)
                 tri = [(x1 - 1, ay_b - 13), (x1 - 1, ay_b + 13), (px - 9, py)]
+        if tri is not None:
             rd.polygon(tri, fill=(210, 224, 242, int(112 * pop)), outline=(255, 255, 255, int(175 * pop)))
 
         rd.rounded_rectangle((x0, y0, x1 - 1, y1 - 1), radius=26, outline=(255, 255, 255, int(208 * pop)), width=2)
@@ -1385,10 +1554,11 @@ class ChiriEngine:
         extra = getattr(release, "extra", None) or {}
         spec = extra.get("chiri") or {}
         self.scene_maps = extra.get("scene_maps") or [None] * len(beats)
-        self.kicker = release.kicker or "日本の地図ミステリー"
+        self.kicker = release.kicker or ("世界の地図ミステリー" if str(spec.get("scope") or "").lower() == "world" else "日本の地図ミステリー")
         self.masthead = release.masthead or (beats[0].headline if beats else release.title)
         self.keywords = tuple(sorted({w for w in (release.keywords or ()) if w}, key=len, reverse=True))
-        self.theme = str(spec.get("theme") or "classic").strip().lower()
+        self.scope = str(spec.get("scope") or "japan").strip().lower()
+        self.theme = str(spec.get("theme") or ("nekosuki" if self.scope == "world" else "classic")).strip().lower()
         self.nekosuki = (self.theme == "nekosuki")
 
         canvases_spec = spec.get("canvases") or {}
@@ -1399,12 +1569,17 @@ class ChiriEngine:
         self.canvases = {}
         for cname, cinfo in canvases_spec.items():
             w, s, e, n = cinfo["box"]
-            z = int(cinfo.get("z", 9))
-            source = cinfo.get("source", "gsi")
-            lrings = rings_in_box(w - 0.3, s - 0.3, e + 0.3, n + 0.3) if source != "esri" else []
+            z = int(cinfo.get("z", 5 if self.scope == "world" else 9))
+            c_scope = str(cinfo.get("scope") or self.scope).strip().lower()
+            source = cinfo.get("source") or ("esri" if c_scope == "world" else "gsi")
+            if c_scope == "world":
+                lrings = world_rings_in_box(w - 2.0, s - 2.0, e + 2.0, n + 2.0)
+            else:
+                lrings = rings_in_box(w - 0.3, s - 0.3, e + 0.3, n + 0.3) if source != "esri" else []
             self.canvases[cname] = SatelliteCanvas(
                 w, s, e, n, z=z, local_rings=lrings, source=source, offline=offline,
                 theme="nekosuki" if self.nekosuki else "classic",
+                scope=c_scope,
             )
         self.default_canvas = next(iter(self.canvases))
         self.polygons = resolve_polygons(spec.get("polygons") or {})
@@ -1437,6 +1612,8 @@ class ChiriEngine:
         km = math.exp(math.log(km0) + (math.log(km1) - math.log(km0)) * ez)
 
         frame, to_screen = canvas.crop_view(lon, lat, km)
+        if mspec.get("map_labels"):
+            frame = draw_basemap_labels(frame, mspec["map_labels"], to_screen)
 
         for layer in mspec.get("layers") or ():
             pinfo = self.polygons.get(layer.get("poly", ""))
@@ -1474,7 +1651,28 @@ class ChiriEngine:
                         white_rim=True,
                         extrude_3d=False,
                     )
-                rings_draw = _shift_rings_equal_area(rings_draw, tuple(drag_cfg["from"]), tuple(drag_cfg["to"]), d_prog)
+                if drag_cfg.get("src_ref"):
+                    # Polygon originates at true geographic `src_ref` (e.g. Japan [137.5, 37.2]) and glides from `from` -> `to` on target map!
+                    cur_dst = (
+                        float(drag_cfg["from"][0]) + (float(drag_cfg["to"][0]) - float(drag_cfg["from"][0])) * d_prog,
+                        float(drag_cfg["from"][1]) + (float(drag_cfg["to"][1]) - float(drag_cfg["from"][1])) * d_prog,
+                    )
+                    rot_now = float(drag_cfg.get("rotate_from", -35.0)) + (float(drag_cfg.get("rotate", 0.0)) - float(drag_cfg.get("rotate_from", -35.0))) * d_prog
+                    rings_draw = _shift_rings_equal_area(
+                        rings_draw,
+                        tuple(drag_cfg["src_ref"]),
+                        cur_dst,
+                        1.0,
+                        rotate_deg=rot_now,
+                    )
+                else:
+                    rings_draw = _shift_rings_equal_area(
+                        rings_draw,
+                        tuple(drag_cfg["from"]),
+                        tuple(drag_cfg["to"]),
+                        d_prog,
+                        rotate_deg=float(drag_cfg.get("rotate", 0.0)),
+                    )
 
             use_3d = bool(layer.get("extrude_3d", self.nekosuki))
             frame = draw_glowing_polygons(
@@ -1595,7 +1793,11 @@ class ChiriEngine:
         mspec = self.scene_maps[index] if index < len(self.scene_maps) else None
         sphotos = self.photos.get(index) or []
         voice_cr = "VOICEVOX:青山龍星"
-        map_credit = f"地図・航空写真：国土地理院 / {voice_cr}"
+        map_credit = (
+            f"地図データ：Natural Earth・Esri / {voice_cr}"
+            if self.scope == "world"
+            else f"地図・航空写真：国土地理院 / {voice_cr}"
+        )
 
         has_own_map = isinstance(mspec, dict) and bool(mspec)
         effective_mspec = mspec if has_own_map else self._fallback_map_spec(index)

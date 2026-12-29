@@ -125,8 +125,8 @@ def main():
          "an imperial seal stops under other channels"),
         # the frames made for dedicated channels
         (tool.FRAMES == {"koshitsu": {1}, "kagaku": {2}, "jintai": {3}, "yasei": {4}, "fushi": {5, 14}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "showa_cinema": {6},
-                         "okane": {7}, "bbs": {7}, "edo": {8}, "shoku": {9}, "showa": {9}, "jinja": {10}, "tabi": {11},
-                         "2ch": {12}, "kotoba": {12}, "neon": {13}, "otona": {13}, "chiri": {14}},
+                         "okane": {7}, "bbs": {7}, "edo": {8}, "shoku": {9}, "showa": {9}, "jinja": {10}, "misuteri": {10}, "tabi": {11},
+                         "2ch": {12}, "kotoba": {12}, "neon": {13}, "otona": {13}, "chiri": {11, 14}},
          "dedicated frames guard all specialized channels"),
         (not stops(kagaku, 2) and stops(kagaku, 6) and stops(kagaku, 14), "kagaku is channel 2's"),
         (not stops(jintai, 3) and stops(jintai, 9) and stops(jintai, 13), "jintai is channel 3's"),
@@ -3664,6 +3664,81 @@ def main():
     checks.append((
         prg_ok,
         "Post-Render Quality Gate (tools/post_render_gate.py) blocks SRT kinsoku/torn-unit/enclitic/imbalance/orphan bugs, fake (CC) credits & unbacked white-on-white otona subtitles",
+    ))
+
+    # Channel 10 ("misuteri" @yofukashi_misuteri dark historical-mystery cinema from 2026-12-31)
+    # and Channel 11 ("chiri" scope="world" @nekosukizugi Natural Earth 50m geodesic world map from 2026-12-31)
+    from news import misuteri as misuteri_mod
+    import math as _math
+    k10_mis_rev = misuteri_mod._cached_center_reveal_layer(
+        "国が調査を禁じる禁足地", "仁徳天皇陵", (("仁徳天皇陵", "にんとくてんのうりょう"),),
+    )
+    k10_rev_box = k10_mis_rev.getbbox() or (0, 0, 0, 0)
+    k10_base_im = _PilImg.new("RGB", (1080, 1920), (14, 18, 24))
+    k10_sub_im = misuteri_mod.draw_misuteri_subtitle(
+        k10_base_im,
+        "全長486メートル、実は明治5年に崩れた石室から黄金の甲冑が見つかりました。",
+        ("黄金の甲冑", "486メートル"),
+    )
+    k10_sub_diff = _PilChops.difference(k10_sub_im, k10_base_im).convert("L").point(lambda p: 255 if p > 8 else 0)
+    k10_sub_box = k10_sub_diff.getbbox() or (0, 0, 0, 0)
+    k10_shot_ph = _SNS(image=_PilImg.new("RGB", (900, 1600), (26, 32, 42)), focus=(0.5, 0.48), move="push-in")
+    k10_warped = misuteri_mod._render_shot_at(k10_shot_ph, 0.5, 0)
+
+    k10_mis_story = {
+        "stage": "script", "date": "2026-12-31", "title": "日本最大の禁足地「仁徳天皇陵」と空白の4世紀",
+        "style": "misuteri", "kicker": "歴史ミステリー",
+        "pace": {"speed": 1.12, "line_pause": 0.24, "scene_pause": 0.30}, "voice": 2.4,
+        "fx": {"motion": True, "depth": False, "text": True, "face": True, "enhance": False},
+        "searches": ["music:file:stories/media/music/owner-flute-1-long.mp3"],
+        "music": {"pick": "1-1", "volume": 0.42},
+        "scenes": [
+            {"misuteri": {"lead": "国が調査を禁じる禁足地", "title": "仁徳天皇陵", "ruby": [["仁徳天皇陵", "にんとくてんのうりょう"]]},
+             "lines": [{"text": "ピラミッドを超える巨大墓なのに、立ち入りを禁じる禁足地「仁徳天皇陵」。", "say": "ピラミッドをこえるきょだいばかなのに、たちいりをきんじるきんそくち、にんとくてんのうりょう。"}]},
+            *[{"lines": [
+                {"text": f"全長{480 + i}メートルの敷地には今も調査が許されない謎の石室が眠る。", "say": "ぜんちょうよんひゃくはちじゅうろくメートルのしきちにはいまもちょうさがゆるされないなぞのせきしつがねむる。"},
+                {"text": f"明治{i + 1}年の記録には黄金の甲冑が記されていたが直後に封鎖された。", "say": "めいじごねんのきろくにはおうごんのかっちゅうがしるされていたがちょくごにふうさされた。"},
+            ]} for i in range(1, 8)],
+        ],
+    }
+
+    world_countries = chiri_mod.load_world_countries()
+    world_polys = chiri_mod.resolve_polygons({
+        "japan": {"country": "JPN", "bbox": [127.0, 26.0, 146.2, 45.8], "color": "#f43f5e"},
+        "germany": {"country": "DEU", "color": "#38bdf8"},
+        "uk": {"country": "英国", "color": "#38bdf8"},
+    })
+    # Verify exact geodesic distance preservation when transporting Hokkaido->Kyushu across latitudes onto Europe
+    jp_arc = [[(141.93, 45.52), (130.66, 31.00)]]
+    eu_arc = chiri_mod._shift_rings_equal_area(jp_arc, (137.5, 37.2), (6.3, 46.9), 1.0, rotate_deg=-56.0)
+
+    def _hav_km(p1, p2):
+        la1, lo1, la2, lo2 = map(_math.radians, (p1[1], p1[0], p2[1], p2[0]))
+        a = _math.sin((la2 - la1) / 2) ** 2 + _math.cos(la1) * _math.cos(la2) * _math.sin((lo2 - lo1) / 2) ** 2
+        return 2 * 6371.0 * _math.asin(_math.sqrt(a))
+
+    d_jp_km = _hav_km(jp_arc[0][0], jp_arc[0][1])
+    d_eu_km = _hav_km(eu_arc[0][0], eu_arc[0][1])
+
+    checks.append((
+        k10_warped.size == (1080, 1920)
+        and k10_rev_box[0] >= 120 and k10_rev_box[2] < 920 and 620 <= k10_rev_box[1] <= 940
+        and k10_sub_box[0] >= 120 and k10_sub_box[2] < 920 and k10_sub_box[3] < 1460
+        and "。" not in misuteri_mod._strip_subtitle_punct("全長486メートル。実は、謎がある。")
+        and "、" not in misuteri_mod._strip_subtitle_punct("全長486メートル。実は、謎がある。")
+        and not custom.misuteri_problems(k10_mis_story)
+        and any("fx.depth" in p for p in custom.misuteri_problems({**k10_mis_story, "fx": {"depth": True}}))
+        and not stops(story("禁足地「仁徳天皇陵」の謎。", style="misuteri", kicker="歴史ミステリー"), 10, name="2026-12-31-x")
+        and stops(story("神社の作法。", style="jinja", kicker="神社の作法"), 10, name="2026-12-31-x")
+        and not stops(story("神社の作法。", style="jinja", kicker="神社の作法"), 10, name="2026-12-30-x")
+        and not stops(story("世界地図の錯覚。", style="chiri", kicker="世界の地図ミステリー", chiri={"scope": "world"}), 11, name="2026-12-31-x")
+        and stops(story("飛行機の謎。", style="tabi", kicker="世界の衝撃雑学"), 11, name="2026-12-31-x")
+        and stops(story("世界地図の錯覚。", style="chiri", chiri={"scope": "world"}), 14, name="2026-12-31-x")
+        and not stops(story("岩手県の広さ。", style="chiri", chiri={"theme": "nekosuki"}), 14, name="2026-12-31-x")
+        and len(world_countries) >= 200
+        and all(len(world_polys[k]["rings"]) >= 1 for k in ("japan", "germany", "uk"))
+        and abs(d_jp_km - d_eu_km) < 3.0,
+        "Channel 10 misuteri (@yofukashi_misuteri Furigana Ruby + warpAffine) & Channel 11 chiri world scope (Natural Earth 50m geodesic spherical projection) pass all locks from 2026-12-31",
     ))
 
     failed = [what for passed, what in checks if not passed]

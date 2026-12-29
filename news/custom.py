@@ -27,9 +27,9 @@ STYLES = ("news", "paper", "story", "history", "full", "band", "square", "slide"
           "kami", "nazo", "jiken", "showa", "sengoku", "shinen", "dagashi", "omotenashi", "mochi", "bbs", "2ch",
           "countdown", "kiroku", "uchu", "xpost", "fushi", "ikimono", "meiga", "chiri", "neon", "edo",
           "kagaku", "mukashi", "okane", "shoku", "jinja", "ura", "yasei", "tabi", "jintai",
-          "kotoba", "otona", "showa_cinema", "koshitsu", "rekishi")
+          "kotoba", "otona", "showa_cinema", "koshitsu", "rekishi", "misuteri")
 UNCOVERED_STYLES = ("edo", "kagaku", "mukashi", "okane", "shoku", "jinja", "ura", "yasei", "tabi", "jintai",
-                    "kotoba", "otona", "showa_cinema", "koshitsu", "rekishi")
+                    "kotoba", "otona", "showa_cinema", "koshitsu", "rekishi", "misuteri")
 # "fushi" (channel 14, owner 9/12/2026: "chốt kênh này vào kênh 14", then "Ok chốt, đẩy lên nhánh main thay cho luật
 # cũ"): harsh truths about money and life over drawn Showa caricatures. The first scene is the cover: the "masthead"
 # (the title, FUSHI_TITLE characters at most) in a grey box, the "kicker" (「残酷な理由3選」) under it; a scene's "value"
@@ -57,7 +57,7 @@ STAGES = ("script", "find", "render")
 NEW_RULES = "2026-12-09"   # stories dated from this day: no picture or cut twice in a video, source cuts apart
 COLOUR = re.compile(r"^#[0-9a-fA-F]{6}$")
 SCENE_KEYS = {"label", "headline", "lines", "value", "evidence", "photo", "cut", "why", "era", "speaker", "points",
-              "product", "map", "neon", "ura", "yasei", "okane", "tabi", "jintai", "koshitsu", "kagaku", "rekishi"}
+              "product", "map", "neon", "ura", "yasei", "okane", "tabi", "jintai", "koshitsu", "kagaku", "rekishi", "misuteri"}
 LINE_KEYS = {"text", "say", "quote", "sound", "who", "post", "reply", "tag", "strong", "yellow", "voice_role", "ruby"}
 QUOTE_MOST = 56   # characters of a quote line: 4 rows (owner, 21/11/2026: 3 rows, 42; 25/11/2026: "Cho phép kể hết ý chứ k ép xuống 3 dòng")
 PHOTO_KEYS = {"pick", "focus", "fit", "move", "tone", "depth", "start", "seconds", "enhance", "note", "line"}
@@ -417,7 +417,7 @@ def validate(data, name=None):
             problems.append(f'{where}: "points" is a list of 1 to 3 short texts (16 characters at most), got {points!r}')
         # "kiroku": a scene after the title card may go without its red label, as many shots of the sample do
         problems += text_problem(scene.get("headline"), f'{where}: "headline"',
-                                 required=not drawn and data.get("style") not in ("chiri", "fushi", "ura", "yasei", "okane", "kotoba", "otona", "showa_cinema", "kagaku", "jintai")
+                                 required=not drawn and data.get("style") not in ("chiri", "fushi", "ura", "yasei", "okane", "kotoba", "otona", "showa_cinema", "kagaku", "jintai", "misuteri")
                                  and not (data.get("style") in ("kiroku", *UNCOVERED_STYLES) and number > 1))
         if "map" in scene and scene["map"] is not None:
             if data.get("style") != "chiri" or not isinstance(scene["map"], dict):
@@ -455,6 +455,11 @@ def validate(data, name=None):
         if "rekishi" in scene and scene["rekishi"] is not None:
             if data.get("style") != "rekishi" or not isinstance(scene["rekishi"], dict):
                 problems.append(f'{where}: "rekishi" must be an object on a "style": "rekishi" scene')
+        if "misuteri" in scene and scene["misuteri"] is not None:
+            if data.get("style") != "misuteri" or not isinstance(scene["misuteri"], dict):
+                problems.append(f'{where}: "misuteri" must be an object on a "style": "misuteri" scene')
+            else:
+                problems += unknown(scene["misuteri"], {"lead", "title", "ruby", "hold"}, where + ".misuteri")
         for key in ("label", "value", "evidence", "era"):
             problems += text_problem(scene.get(key), f'{where}: "{key}"', required=False)
         lines = scene.get("lines")
@@ -530,6 +535,7 @@ def validate(data, name=None):
         problems += edo_problems(data)
         problems += shoku_problems(data)
         problems += jinja_problems(data)
+        problems += misuteri_problems(data)
         problems += tabi_problems(data)
         problems += jintai_problems(data)
         problems += twoch_problems(data)
@@ -542,11 +548,11 @@ def validate(data, name=None):
     return problems
 
 
-TEN_CHANNEL_STYLES = ("magazine", "koshitsu", "kagaku", "jintai", "yasei", "ura", "kiroku", "okane", "edo", "shoku", "jinja", "tabi", "2ch",
+TEN_CHANNEL_STYLES = ("magazine", "koshitsu", "kagaku", "jintai", "yasei", "ura", "kiroku", "okane", "edo", "shoku", "jinja", "misuteri", "tabi", "2ch",
                       "kotoba", "otona", "showa_cinema")
 CINEMA_V3_FROM = "2026-12-23"
 AI_FLEET_LOCK_FROM = "2026-12-26"
-AI_TIER_A_STYLES = ("ura", "kotoba", "otona")
+AI_TIER_A_STYLES = ("ura", "kotoba", "otona", "misuteri")
 AI_TIER_B_MIN_RATIOS = {
     "showa_cinema": 0.65,
     "kagaku": 0.55,
@@ -557,7 +563,7 @@ AI_TIER_B_MIN_RATIOS = {
     "tabi": 0.35,
     "edo": 0.30,
 }
-AI_HOOK_REQUIRED_STYLES = ("ura", "kotoba", "otona", "showa_cinema", "jintai")
+AI_HOOK_REQUIRED_STYLES = ("ura", "kotoba", "otona", "showa_cinema", "jintai", "misuteri")
 AI_TRANSLATIONESE_BANNED = (
     "文字どおり",
     "文字通り",
@@ -766,7 +772,7 @@ CHIRI_POETIC_ENDINGS = (
 )
 CHIRI_NARROW_ENCLAVE_BANNED = ("北山村の飛び地", "田んぼの三県境", "たった3歩で3つの県")
 CHIRI_HOOK_SHOCK_RE = re.compile(r"\d|なぜ|実は|存在しない|消え|唯一|ひとりぼっち|接して|不思議|謎")
-CHIRI_METRIC_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:万|億|兆)?\s*(?:キロ|km|メートル|m|ミリ|センチ|県|都道府県|道府県|道県|国|人|時間|分|秒|倍|%|％|合目|年|本|島|気圧|隻)")
+CHIRI_METRIC_RE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:万|億|兆)?\s*(?:平方キロ|km²|㎢|キロ|km|メートル|m|ミリ|センチ|県|都道府県|道府県|道県|国|人|時間|分|秒|倍|%|％|合目|年|本|島|気圧|隻)")
 CHIRI_HOMETOWN_CTA = ("あなたの県", "あなたの地元", "住んでいる", "お住まい", "どちら", "何県", "コメント", "教えて", "？", "?")
 CHIRI_V4_1_FROM = "2026-12-30"
 CHIRI_NHK_READINGS = {
@@ -2652,8 +2658,14 @@ def chiri_problems(data, extra_caption=""):
         m0 = scenes[0].get("map")
         if not isinstance(m0, dict) or not (m0.get("layers") or ()):
             problems.append('scene 1: "chiri" requires "map" with colored "layers" at 0.0s (gray/uncolored opening banned)')
-        elif not (m0.get("impact") or m0.get("marks") or m0.get("arrows")):
-            problems.append('scene 1: "chiri" requires a 0.0s focal hook on the opening map ("impact", "marks", or "arrows")')
+        elif not (
+            m0.get("impact")
+            or m0.get("marks")
+            or m0.get("arrows")
+            or m0.get("glass_cards")
+            or any(isinstance(ly, dict) and ly.get("drag") for ly in (m0.get("layers") or ()))
+        ):
+            problems.append('scene 1: "chiri" requires a 0.0s focal hook on the opening map ("impact", "marks", "arrows", "drag", or "glass_cards")')
 
         for p0 in picks_of(scenes[0]):
             if isinstance(p0, dict) and p0.get("line") == 0:
@@ -2674,6 +2686,73 @@ def chiri_problems(data, extra_caption=""):
                     problems.append(f'scene {idx}: map layer "poly" {pname!r} not found in chiri.polygons ({sorted(polys)})')
         if scenes and map_count / len(scenes) < 0.60:
             problems.append(f'"chiri" requires >= 60% of scenes to carry live "map" views, got {map_count}/{len(scenes)}')
+    return problems
+
+
+def misuteri_problems(data, extra_caption=""):
+    """Channel 10 ('style': 'misuteri', from 31/12/2026) @yofukashi_misuteri dark historical-mystery quality gates."""
+    if data.get("style") != "misuteri":
+        return []
+    problems = []
+    scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
+    if not scenes:
+        return problems
+    fx_m = data.get("fx") if isinstance(data.get("fx"), dict) else {}
+    if fx_m.get("depth") is True:
+        problems.append('"misuteri" forbids "fx.depth": true (uses single-pass float32 cv2.warpAffine Ken Burns without 2-layer tearing)')
+
+    sc0_rev = scenes[0].get("misuteri") if isinstance(scenes[0].get("misuteri"), dict) else {}
+    if not (sc0_rev.get("title") or (data.get("masthead") or "").strip()):
+        problems.append('scene 1: "misuteri" requires a center key-term reveal ("misuteri.title" with Furigana "ruby", or "masthead")')
+
+    pace_m = data.get("pace") if isinstance(data.get("pace"), dict) else {}
+    spd_m = float(pace_m.get("speed", 1.12))
+    lp_m = float(pace_m.get("line_pause", 0.24))
+    sp_m = float(pace_m.get("scene_pause", 0.32))
+    if not (1.06 <= spd_m <= 1.20):
+        problems.append(f'"misuteri" eerie authoritative cadence requires VOICEVOX pace.speed in 1.06..1.20 (recommended 1.12; got {spd_m:g})')
+    if not (0.16 <= lp_m <= 0.40) or not (0.20 <= sp_m <= 0.48):
+        problems.append(f'"misuteri" requires composed pauses (line_pause in 0.16..0.40, scene_pause in 0.20..0.48; got {lp_m:g}/{sp_m:g})')
+
+    searches = data.get("searches") or []
+    music = data.get("music")
+    if not isinstance(music, dict) or not music.get("pick"):
+        problems.append('"misuteri" requires eerie Shinto flute or dark tension BGM ("music", e.g. owner-flute-1-long.mp3 or kagaku-scifi-tension.mp3)')
+    else:
+        mm = PICK.match(str(music.get("pick") or ""))
+        if mm and int(mm[1]) <= len(searches):
+            mq = str(searches[int(mm[1]) - 1]).lower()
+            if "fluffing-a-duck" in mq or "satie-" in mq or "bach-prelude" in mq:
+                problems.append('"misuteri" bans comedic/Satie/Bach BGM (use owner-flute-1-long.mp3 or kagaku-scifi-tension.mp3)')
+
+    spoken_lines: list[str] = []
+    say_lines: list[str] = []
+    for s_i, sc in enumerate(scenes, 1):
+        for l_i, ln in enumerate(sc.get("lines") or [], 1):
+            t_val = (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
+            s_val = "" if isinstance(ln, str) else str(ln.get("say") or "").strip()
+            spoken_lines.append(t_val)
+            say_lines.append(s_val)
+            if not s_val or PURE_SAY_BAD_CHAR_RE.search(s_val):
+                problems.append(f'scene {s_i}, line {l_i}: "misuteri" requires an explicit pure-kana "say" (no Kanji/ASCII digits/letters)')
+            if len(t_val) > 46:
+                problems.append(f'scene {s_i}, line {l_i}: "misuteri" requires crisp lines <= 46 chars (got {len(t_val)})')
+    if spoken_lines:
+        for filler in KAGAKU_FILLER_HOOKS:
+            if filler in spoken_lines[0]:
+                problems.append(f'scene 1, line 1: "misuteri" bans slow preamble {filler!r} (hit the taboo artifact/place hook at 0.0s)')
+
+    if not data.get("trial"):
+        if len(scenes) < 6:
+            problems.append(f'"misuteri" requires >= 6 dark-cinema scenes on full 60s stories, got {len(scenes)}')
+        tot_c = len("".join(spoken_lines))
+        tot_m = _count_say_moras("".join(say_lines))
+        if tot_c < 430 or tot_m < 540:
+            problems.append(f'"misuteri" 1-minute monetization lock requires >= 430 spoken chars and >= 540 moras (got {tot_c} chars, {tot_m} moras)')
+        if data.get("stage") == "render":
+            all_picks = [p for sc in scenes for p in picks_of(sc)]
+            if len(all_picks) < 14:
+                problems.append(f'"misuteri" at stage "render" requires >= 14 dark-cinema 9:16 cuts, got {len(all_picks)}')
     return problems
 
 
@@ -4584,7 +4663,7 @@ def read(path):
 
 JAPAN_DOMESTIC_STYLES = frozenset((
     "magazine", "koshitsu", "story", "jintai", "showa_cinema", "kiroku",
-    "okane", "edo", "shoku", "jinja", "kotoba", "otona", "chiri",
+    "okane", "edo", "shoku", "jinja", "misuteri", "kotoba", "otona", "chiri",
 ))
 META_WATERMARK_RE = re.compile(
     r"\b(?:pixta|shutterstock|getty\s*images|gettyimages|istock(?:photo)?|123rf|alamy|depositphotos|dreamstime)\b"
@@ -4718,7 +4797,8 @@ def pick_metadata_problems(data: dict, res: dict, pick_id: str, scene_num: int, 
             f"pick a clean Japanese asset or use a custom 9:16 AI illustration (file:)"
         )
 
-    if style_name in JAPAN_DOMESTIC_STYLES:
+    is_world_chiri = style_name == "chiri" and str((data.get("chiri") or {}).get("scope") or "").strip().lower() == "world"
+    if style_name in JAPAN_DOMESTIC_STYLES and not is_world_chiri:
         for region_label, jp_allow, pat in FOREIGN_GEO_RULES:
             m = pat.search(meta)
             if m and not any(kw in blob for kw in jp_allow):
@@ -4939,6 +5019,7 @@ def load_story(path, pictures=None):
                        "scene_jintais": [s.get("jintai") for s in data["scenes"]],
                        "scene_koshitsus": [s.get("koshitsu") for s in data["scenes"]],
                        "scene_rekishis": [s.get("rekishi") for s in data["scenes"]],
+                       "scene_misuteris": [s.get("misuteri") for s in data["scenes"]],
                        "line_rubies": [tuple(str(ln.get("ruby") or "") if isinstance(ln, dict) else ""
                                              for ln in s["lines"]) for s in data["scenes"]],
                        "line_yellows": [tuple(bool(isinstance(ln, dict) and (ln.get("yellow") or ln.get("strong")))
@@ -5113,6 +5194,7 @@ def main():
             problems += [f"{caption}: {p}" for p in edo_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in shoku_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in jinja_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
+            problems += [f"{caption}: {p}" for p in misuteri_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in tabi_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in jintai_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in kotoba_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
