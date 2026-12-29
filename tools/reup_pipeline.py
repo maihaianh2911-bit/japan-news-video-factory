@@ -305,6 +305,7 @@ def compute_layout_geometry(
     crop_top_pct: float = 0.0,
     crop_bottom_pct: float = 0.0,
     video_center_y: int | None = None,
+    box_aspect: float | None = None,
 ) -> LayoutGeometry:
     """Compute exact source crop and `1080x1920` canvas placement."""
     w = max(16, int(src_w))
@@ -405,6 +406,12 @@ def compute_layout_geometry(
         )
 
     # Default: `cinema_box` — crisp 1080-wide video centered on pure #000000 around y = 840 (y ~ 480..1200)
+    if box_aspect is not None and float(box_aspect) > 0.5:
+        max_asp = float(box_aspect)
+        if (base_w / max(1.0, float(base_h))) > max_asp + 0.02:
+            new_w = even_int(base_h * max_asp, 16)
+            base_x0 = base_x0 + (base_w - new_w) // 2
+            base_w = new_w
     dst_w = CANVAS_W
     dst_h = even_int(CANVAS_W * (base_h / max(1.0, float(base_w))), 16)
     if dst_h > 1040:
@@ -2398,6 +2405,7 @@ def run_render(raw_video: Path, spec_path: Path, out_dir: Path, job_id_override:
             crop_top_pct=spec["crop_top_pct"],
             crop_bottom_pct=spec["crop_bottom_pct"],
             video_center_y=spec.get("video_center_y"),
+            box_aspect=spec.get("box_aspect"),
         )
 
         # Scene cut detection (needed only for `micro_cut: true` or `face_crop_4x3`)
