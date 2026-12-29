@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 23.41,
+  "duration_seconds": 23.18,
   "release": {
     "url": "https://ja.wikipedia.org/wiki/%E6%9C%9D%E9%AE%AE%E6%88%A6%E4%BA%89",
     "published": "2026-12-30",
@@ -8,6 +8,14 @@
     "title": "朝鮮戦争 — なぜ同じ民族が北緯38度線で引き裂かれ、今も休戦のままなのか（1950–1953）"
   },
   "photos": [
+    {
+      "page": "",
+      "title": "03_macarthur_inchon.jpg",
+      "creator": "U.S. Army Signal Corps / NARA (仁川上陸を視察するマッカーサー, Public Domain)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
     {
       "page": "",
       "title": "01_seoul_barricade_1950.jpg",
@@ -26,8 +34,8 @@
     },
     {
       "page": "",
-      "title": "03_macarthur_inchon.jpg",
-      "creator": "U.S. Army Signal Corps / NARA (仁川上陸を視察するマッカーサー, Public Domain)",
+      "title": "04_inchon_seawall_ladders.jpg",
+      "creator": "U.S. Marine Corps / NARA (HD-SN-99-03078, Public Domain)",
       "license": "",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
@@ -100,6 +108,7 @@
       "voice_roles": [],
       "image_url": "",
       "image_urls": [
+        "",
         "",
         ""
       ]
