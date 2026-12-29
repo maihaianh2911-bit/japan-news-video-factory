@@ -1,0 +1,94 @@
+{
+  "demo": false,
+  "duration_seconds": 17.99,
+  "release": {
+    "url": "",
+    "published": "2026-12-30",
+    "publisher": "国土地理院・Natural Earth 地球球面面積統計（日本 37.8万km²・全長約3,000km ／ ドイツ 35.7万km² ／ イギリス 24.2万km²）",
+    "title": "【15秒テスト】世界地図の錯覚！小さく見える日本列島をヨーロッパに重ねるとロンドンからローマまで丸ごと飲み込む衝撃サイズ"
+  },
+  "photos": [],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "chiri-pulse-discovery.mp3",
+    "page": "",
+    "creator": "Title: Map Discovery Kalimba Pulse (Original Procedural Synthesis)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "メルカトル世界地図の錯覚フック＋0.0秒から日本列島がヨーロッパ上へ球面等積スライド",
+      "headline": "",
+      "lines": [
+        "世界地図の錯覚で小さく見える日本を、ヨーロッパに重ねてみましょう。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "せかいちずのさっかくでちいさくみえるにほんを、ヨーロッパにかさねてみましょう。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "上部タイトル消去＋ロンドンからローマまで約3,000km縦断＋すりガラスカード3枚",
+      "headline": "",
+      "lines": [
+        "北海道をロンドンに置くと、本州はパリとアルプスを越え、九州はローマまで届きます。",
+        "その全長は、なんと約3000キロ。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ほっかいどうをロンドンにおくと、ほんしゅうはパリとアルプスをこえ、きゅうしゅうはローマまでとどきます。",
+        "そのぜんちょうは、なんとやくさんぜんキロ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "日本37.8万km²とドイツ35.7万km²・イギリス24.2万km²の面積比較すりガラスカード",
+      "headline": "",
+      "lines": [
+        "面積も37万8000平方キロあり、実はドイツやイギリスより広い大国なのです。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "めんせきもさんじゅうななまんはっせんへいほうキロあり、じつはドイツやイギリスよりひろいたいこくなのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    }
+  ]
+}
