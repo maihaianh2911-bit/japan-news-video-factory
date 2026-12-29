@@ -1,0 +1,387 @@
+{
+  "demo": false,
+  "duration_seconds": 69.69,
+  "release": {
+    "url": "",
+    "published": "2026-12-30",
+    "publisher": "日本自動車タイヤ協会（JATMA）廃タイヤリサイクル統計・資源循環ビジネス収支モデル",
+    "title": "なぜ他人が500円払って捨てる「廃タイヤ」の回収業者が、裏で月1000万円も稼ぎ出せるのか？入口と出口で二重に抜く錬金術"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.jpg",
+      "creator": "編集部オリジナル・イメージイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.jpg",
+      "creator": "編集部オリジナル・イメージイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "ledger_00.png",
+      "creator": "オリジナル図解（コードで描画）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.jpg",
+      "creator": "編集部オリジナル・イメージイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.jpg",
+      "creator": "編集部オリジナル・イメージイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "ledger_01.png",
+      "creator": "オリジナル図解（コードで描画）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.jpg",
+      "creator": "編集部オリジナル・イメージイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_07.jpg",
+      "creator": "編集部オリジナル・イメージイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_08.jpg",
+      "creator": "編集部オリジナル・イメージイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "ledger_02.png",
+      "creator": "オリジナル図解（コードで描画）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_09.jpg",
+      "creator": "編集部オリジナル・イメージイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_11.jpg",
+      "creator": "編集部オリジナル・イメージイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_12.jpg",
+      "creator": "編集部オリジナル・イメージイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "ledger_03.png",
+      "creator": "オリジナル図解（コードで描画）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_13.jpg",
+      "creator": "編集部オリジナル・イメージイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_14.jpg",
+      "creator": "編集部オリジナル・イメージイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_15.jpg",
+      "creator": "編集部オリジナル・イメージイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "ledger_04.png",
+      "creator": "オリジナル図解（コードで描画）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_16.jpg",
+      "creator": "編集部オリジナル・イメージイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "ledger_05.png",
+      "creator": "オリジナル図解（コードで描画）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "ledger_06.png",
+      "creator": "オリジナル図解（コードで描画）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_17.jpg",
+      "creator": "編集部オリジナル・イメージイラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "捨てられる1億本の山",
+      "headline": "",
+      "lines": [
+        "あなたが500円を払って捨てた古いタイヤが、裏でいくらに化けているか知っているか？",
+        "日本では毎年1億本もの廃タイヤが、ゴミとして吐き出されている。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "あなたがごひゃくえんをはらってすてたふるいタイヤが、うらでいくらにばけているかしっているか？",
+        "にほんではまいとしいちおくほんものはいタイヤが、ゴミとしてはきだされている。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "入口で稼ぐマイナス仕入れ",
+      "headline": "",
+      "lines": [
+        "普通の商売は仕入れでお金が出ていき、売れ残れば赤字になる。",
+        "だが廃タイヤ回収業者は、整備工場から1本300円の処分料をもらって引き取る。",
+        "月に2万本を集めるだけで、売る前から600万円の現金が入る計算だ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ふつうのしょうばいはしいれでおかねがでていき、うれのこればあかじになる。",
+        "だがはいタイヤかいしゅうぎょうしゃは、せいびこうじょうからいっぽんさんびゃくえんのしょぶんりょうをもらってひきとる。",
+        "つきににまんぼんをあつめるだけで、うるまえからろっぴゃくまんえんのげんきんがはいるけいさんだ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "第2の財布・海外輸出",
+      "headline": "",
+      "lines": [
+        "さらに本当の錬金術は、集めた山を選別する「出口」から始まる。",
+        "日本の道路は綺麗なため、溝が減っても側面は新品同様に生きている。",
+        "これを東南アジアや中東へ出せば、1本3000円で飛ぶように売れるのだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "さらにほんとうのれんきんじゅつは、あつめたやまをせんべつするでぐちからはじまる。",
+        "にほんのどうろはきれいなため、みぞがへってもそくめんはしんぴんどうようにいきている。",
+        "これをとうなんアジアやちゅうとうへだせば、いっぽんさんぜんえんでとぶようにうれるのだ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "ボロボロでも燃料に化ける",
+      "headline": "",
+      "lines": [
+        "では、裂けて走れないボロボロのタイヤはどうなるのか？",
+        "細かく砕いてゴムチップにすれば、石炭を超える高火力の燃料に変わる。",
+        "製紙工場がボイラー燃料として買い取るため、売れ残りはゼロだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "では、さけてはしれないボロボロのタイヤはどうなるのか？",
+        "こまかくくだいてゴムチップにすれば、せきたんをこえるこうかりょくのねんりょうにかわる。",
+        "せいしこうじょうがボイラーねんりょうとしてかいとるため、うれのこりはゼロだ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "鉄ワイヤーと二重の財布",
+      "headline": "",
+      "lines": [
+        "内部から抜いた鉄ワイヤーまでスクラップとして換金できる。",
+        "入口で処分料を受け取り、出口で輸出と燃料に売れば月1000万円を超える。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ないぶからぬいたてつワイヤーまでスクラップとしてかんきんできる。",
+        "いりぐちでしょぶんりょうをうけとり、でぐちでゆしゅつとねんりょうにうればつきいっせんまんえんをこえる。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "許可の壁とプロの選択",
+      "headline": "",
+      "lines": [
+        "ただし無許可で積めば即逮捕されるため、正規の許可業者だけの独占市場だ。",
+        "素人は綺麗な商品を仕入れて競争に負け、プロは他人が捨てるゴミの出口を握る。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ただしむきょかでつめばそくたいほされるため、せいきのきょかぎょうしゃだけのどくせんしじょうだ。",
+        "しろうとはきれいなしょうひんをしいれてきょうそうにまけ、プロはたにんがすてるゴミのでぐちをにぎる。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  ]
+}
