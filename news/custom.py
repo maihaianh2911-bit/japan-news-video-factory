@@ -565,7 +565,7 @@ AI_TRANSLATIONESE_BANNED = (
     "笑顔で生きられるのだ",
 )
 BANNED_CAPTION_HASHTAGS = {
-    "#皇室の物語", "#皇室秘話", "#令和の皇室", "#皇室の話題", "#昭和の秘話", "#近代史秘話", "#昭和の物語",
+    "#皇室の物語", "#皇室秘話", "#令和の皇室", "#皇室の話題", "#昭和の秘話", "#近代史秘話", "#昭和の物語", "#政治家の決断", "#日本政治秘話",
     "#人体の衝撃科学", "#脳と睡眠の謎", "#体の不思議チェック", "#体内ミクロ科学", "#睡眠と男女の科学", "#人体データ",
     "#野生と深海の謎", "#生き物の衝撃科学", "#深海モンスター図鑑",
     "#社会の裏ルール", "#裏マネー学", "#昔ばなし裏録",
@@ -576,7 +576,7 @@ BANNED_CAPTION_HASHTAGS = {
     "#旅と乗り物の裏知識", "#世界の衝撃雑学", "#ホテルと空港の謎", "#鉄道と新幹線の謎", "#現地データ",
     "#2chスカッと", "#家族の修羅場", "#遺産相続スカッと",
 }
-K1_SEALS = {"皇室の物語", "皇室の話題", "皇室秘話", "令和の皇室", "昭和の秘話", "近代史秘話"}
+K1_SEALS = {"皇室の物語", "皇室の話題", "皇室秘話", "令和の皇室", "昭和の秘話", "近代史秘話", "政治家の決断", "日本政治秘話"}
 K1_TABOO = ("暗殺", "銃撃", "虐殺", "殺戮", "死体", "血まみれ", "焼けただれた", "処刑", "自決", "自殺", "洗脳")
 K1_ABSTRACT_ENDINGS = (
     "今も空に静かに息づいて",
@@ -3780,6 +3780,15 @@ def k1_safety_problems(data, extra_text=""):
                                 'scene 1, picture 1: Channel 1 ("magazine" v4.1) 0.0s hook picture must show a real person or crowd '
                                 '(ban flat documents, banknotes, or fit="contain"/depth=false object stills on Frame 0 / cover.jpg)'
                             )
+                        if isinstance(data.get("date"), str) and data["date"] >= "2026-12-31" and not data.get("trial"):
+                            if any(
+                                tok in q0
+                                for tok in ("銀行取付", "取付騒ぎ", "空港", "海岸", "灯台", "国会議事堂", "財務省", "大蔵省", "風景", "外観", "客席")
+                            ):
+                                problems.append(
+                                    'scene 1, picture 1: Channel 1 ("magazine" v4.2) 0.0s hook picture must be a recognizable '
+                                    'close-up face/portrait of the central figure (ban anonymous scenery/building queries on Frame 0)'
+                                )
                     s1_chars = sum(
                         len((ln if isinstance(ln, str) else (ln.get("text") or "")).strip())
                         for ln in first_lines
@@ -3787,6 +3796,12 @@ def k1_safety_problems(data, extra_text=""):
                     if s1_chars > 34 and len(picks_of(scenes[0])) < 2:
                         problems.append(
                             f'scene 1: hook narration is {s1_chars} chars (> 5.0s HOOK_SECONDS); attach >= 2 photos to scene 1 so the hook cuts sharply at 5.0s'
+                        )
+                if isinstance(data.get("date"), str) and data["date"] >= "2026-12-31" and not data.get("trial"):
+                    if len(str(scenes[0].get("era") or "").strip()) < 4:
+                        problems.append(
+                            'scene 1 era: Channel 1 ("magazine" v4.2) requires an explicit named figure/role badge '
+                            '(>= 4 chars, e.g. "第87代首相・小泉純一郎") on scene 1 "era" at 0.0s'
                         )
         if v2_k1:
             for idx, raw_q in enumerate(searches, 1):

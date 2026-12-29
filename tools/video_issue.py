@@ -62,7 +62,7 @@ NEWS, REMIX = "maihaianh2911-bit/japan-news-video-factory", "maihaianh2911-bit/j
 # "The 14 channels since 8/12/2026"). Channel 1 was "Hoàng gia Nhật trước Reiwa" until 11/12/2026, when the owner made it
 # 昭和の物語 ("gộp cả hai, làm 昭和の物語 đi"). The issues opened before keep their old titles and labels.
 CHANNELS = {
-    1: ("Hoàng gia Nhật & Thiên hoàng", NEWS, "b60205", "Thiên hoàng, Chính trường Shōwa & Những quyết định cứu nước Nhật Cận hiện đại (明治〜昭和・戦後: 5 mỏ 850+ bài — Hoàng gia 25% + Đấu trí GHQ 25% + Quyết định cứu người WW2 20% + Ngoại giao ân nghĩa 15% + Thủ tướng/Chính khách Shōwa 15%, 0% Chiến Quốc, 100% tư liệu thật trên khung trắng magazine Safe-Zone y=190..1464 x<=912 + mở 0.0s bằng 「quote」); dấu 皇室の物語 / 皇室秘話 / 令和の皇室 / 皇室の話題 / 昭和の秘話 / 近代史秘話"),
+    1: ("Hoàng gia Nhật & Thiên hoàng", NEWS, "b60205", "Hoàng thất & Các Thủ tướng – Chính trị gia Nhật Bản từ thời có máy ảnh đến nay (幕末・明治 1860s 〜 昭和・平成・令和: Hoàng gia, Thủ tướng, Ngoại trưởng & Quyết định lịch sử — 0% Chiến Quốc, 0% AI; Hook 0.0s bắt buộc cận mặt nhân vật nhận ra ngay + thẻ tên đỏ + câu quote nét từ frame 0 trên khung trắng magazine cx=540); dấu 皇室の物語 / 皇室秘話 / 令和の皇室 / 皇室の話題 / 昭和の秘話 / 近代史秘話 / 政治家の決断 / 日本政治秘話"),
     2: ("Khoa học Vũ trụ & Trái Đất", NEWS, "1d76db", "Vũ trụ, Hành tinh & Thiên văn kỳ thú (宇宙と地球の衝撃科学) — video .mp4 & ảnh 4K Public Domain NASA/ESO + vòng tâm điểm & thước đo mảnh không che ảnh; khung kagaku"),
     3: ("Cơ thể người & Não bộ", NEWS, "0f766e", "Giải mã Cơ thể người, Não bộ, Giấc ngủ & Giới hạn Sinh học (人体の衝撃科学 / 脳と睡眠の謎 / 体の不思議チェック; 0% thực phẩm K9, 0% tâm lý giao tiếp K13) — >=40% Video .mp4 sinh học/hiển vi/thực nghiệm + ảnh giải phẫu 4K Commons/NIH + sơ đồ jintai_zu + thẻ 人体データ & vòng ngắm sinh trắc; khung jintai"),
     4: ("Động vật & Sinh vật Biển sâu", NEWS, "0f5132", "Giải mã sự thật hài hước & sinh tồn của Động vật & Sinh vật biển (おもしろ動物・深海の裏生態) — giọng trầm 青山龍星 đọc văn nói bình dân + câu cà khịa Kansai chữ Vàng; nền đen + khung Video 1080x1020 ở giữa (85-95%+ video .mp4, hook 0.0s 100% video); khung yasei"),
@@ -81,7 +81,7 @@ CHANNELS = {
 RETIRED = set()
 FOCUS = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14}
 MAKES = {
-    1: ("magazine", "khung tuần san nền trắng magazine chuẩn Safe-Zone (ảnh 1080x1000 trên + chữ đen/đỏ y=1026..1450 x<=912): 100% ảnh/phim tư liệu thật (0% AI, 0% Chiến Quốc), mở 0.0s bằng 「quote」 + giọng Nam trầm 青山龍星 1.18-1.24x + BGM owner-flute-1-long.mp3 / piano cổ điển"),
+    1: ("magazine", "khung tuần san nền trắng magazine chính tâm cx=540 (ảnh 1080x1000 trên cận mặt nhân vật nhận ra ngay ở 0.0s + thẻ định danh đỏ + quote/phụ đề đen-đỏ #c8102e hiện nét 100% từ frame 0, 0% AI, 0% Chiến Quốc) + giọng Nam trầm 青山龍星 1.16x"),
     2: ("kagaku", "video .mp4 & ảnh 4K Public Domain NASA/ESO + vòng khoanh tâm điểm & thước đo mảnh không che ảnh"),
     3: ("jintai", ">=40% Video .mp4 (mở 0.0s 100% Video/sơ đồ động) + ảnh giải phẫu/hiển vi 4K Commons/NIH + chữ MPLUS1p-Black trên nền jintai_shade + thẻ 人体データ & vòng ngắm sinh trắc tùy chọn"),
     4: ("yasei", "nền đen + khung Video 1080x1020 ở giữa (85-95%+ video .mp4 Commons/NOAA, hook 0.0s 100% video) + chữ tròn Trắng trên / Vàng cà khịa dưới (news/yasei.py)"),
@@ -98,7 +98,7 @@ MAKES = {
 }
 
 # Channel 1 is pure Imperial & Shōwa Emperor decisions; Channel 3 is Human Body & Brain (jintai); Channel 4 is Wildlife (yasei).
-SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1}, "令和の皇室": {1}, "昭和の秘話": {1}, "近代史秘話": {1},
+SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1}, "令和の皇室": {1}, "昭和の秘話": {1}, "近代史秘話": {1}, "政治家の決断": {1}, "日本政治秘話": {1},
          "宇宙と地球の科学": {2}, "もしもの科学検証": {2}, "宇宙の未解明ミステリー": {2}, "NASA観測ファイル": {2}, "禁断の科学実験": {2},
          "人体の衝撃科学": {3}, "脳と睡眠の謎": {3}, "体の不思議チェック": {3}, "体内ミクロ科学": {3}, "睡眠と男女の科学": {3},
          "野生と深海の謎": {4}, "生き物の衝撃科学": {4}, "深海モンスター図鑑": {4}, "昭和の物語": {4},

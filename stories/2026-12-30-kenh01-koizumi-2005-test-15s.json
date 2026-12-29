@@ -1,0 +1,117 @@
+{
+  "stage": "render",
+  "trial": true,
+  "date": "2026-12-30",
+  "title": "【15秒テスト】「自民党をぶっ壊す！」味方の大臣まで罷免して国民に問うた小泉純一郎・2005年郵政解散の決断",
+  "source": "首相官邸アーカイブ・衆議院議事録（平成17年8月8日 郵政解散・第44回衆議院議員総選挙）",
+  "style": "magazine",
+  "kicker": "政治家の決断",
+  "keywords": [
+    "小泉純一郎",
+    "自民党をぶっ壊す",
+    "郵政解散",
+    "即座に罷免",
+    "296議席"
+  ],
+  "pace": {
+    "speed": 1.16,
+    "line_pause": 0.18,
+    "scene_pause": 0.28
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": false,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/owner-flute-1-long.mp3",
+    "wiki:小泉純一郎 => close up portrait photograph of Prime Minister Junichiro Koizumi speaking",
+    "wiki:Junichiro Koizumi => official portrait or speech photograph of Japanese Prime Minister Junichiro Koizumi",
+    "wiki:第1次小泉内閣 => Japanese Prime Minister Junichiro Koizumi Cabinet meeting or residence",
+    "wiki:麻生太郎 => Japanese politician Taro Aso or Cabinet minister portrait",
+    "wiki:国会議事堂 => National Diet Building of Japan Tokyo"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.62
+  },
+  "review": "5/5",
+  "scenes": [
+    {
+      "label": "小泉純一郎の顔アップ＋伝説の「自民党をぶっ壊す」開幕フック",
+      "era": "第87代首相・小泉純一郎（2005年8月）",
+      "headline": "参議院で郵政法案が否決された運命の夜",
+      "photo": [
+        {
+          "pick": "2-1",
+          "move": "push-in",
+          "focus": [0.38, 0.12]
+        }
+      ],
+      "lines": [
+        {
+          "text": "「郵政民営化に反対なら、この小泉が自民党をぶっ壊す！」",
+          "say": "ゆうせいみんえいかにはんたいなら、このこいずみがじみんとうをぶっこわす！",
+          "quote": true
+        }
+      ]
+    },
+    {
+      "label": "解散署名を拒む大臣をその場で罷免した官邸の決断",
+      "era": "平成17年8月8日・首相官邸",
+      "headline": "解散に反対する味方の大臣を\nその場で即座に罷免",
+      "photo": [
+        {
+          "pick": "2-16",
+          "move": "push-in",
+          "focus": [0.5, 0.52]
+        },
+        {
+          "pick": "2-17",
+          "move": "pull-back",
+          "focus": [0.42, 0.10]
+        }
+      ],
+      "lines": [
+        {
+          "text": "2005年8月、法案が否決された夜、閣内の大臣まで解散に猛反対した。",
+          "say": "にせんごねんはちがつ、ほうあんがひけつされたよる、かくないのだいじんまでかいさんにもうはんたいした。"
+        },
+        {
+          "text": "署名を拒んだ大臣を、小泉首相はその場で迷わず罷免した。",
+          "say": "しょめいをこばんだだいじんを、こいずみしゅしょうはそのばでまよわずひめんした。"
+        }
+      ]
+    },
+    {
+      "label": "国民への直球勝負と296議席の歴史的圧勝",
+      "era": "2005年9月・郵政総選挙",
+      "headline": "惨敗予想を覆した\n歴史的「296議席」の圧勝",
+      "photo": [
+        {
+          "pick": "3-4",
+          "move": "push-in",
+          "focus": [0.5, 0.10]
+        },
+        {
+          "pick": "3-14",
+          "move": "pull-back",
+          "focus": [0.42, 0.11]
+        }
+      ],
+      "lines": [
+        {
+          "text": "「賛成か反対か、国民に直接問う！」と衆議院を解散。",
+          "say": "さんせいかはんたいか、こくみんにちょくせつとう！としゅうぎいんをかいさん。",
+          "quote": true
+        },
+        {
+          "text": "惨敗の予想を覆し、歴史的な296議席の圧勝を収めたのである。",
+          "say": "ざんぱいのよそうをくつがえし、れきしてきなにひゃくきゅうじゅうろくぎせきのあっしょうをおさめたのである。"
+        }
+      ]
+    }
+  ]
+}

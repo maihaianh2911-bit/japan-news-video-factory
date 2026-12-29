@@ -1,9 +1,12 @@
-# KÊNH 1 (`magazine` v4.0) — Thiên Hoàng, Chính Trường Shōwa & Những Quyết Định Cứu Nước Nhật Cận Hiện Đại (`@user9702932172765`)
+# KÊNH 1 (`magazine` v4.2) — Hoàng Thất & Toàn Bộ Thủ Tướng – Chính Trị Gia Nhật Bản Từ Thời Có Máy Ảnh Đến Nay (`1860s – 2020s` · `@user9702932172765`)
 
-> **Trạng thái (`27/12/2026` — `magazine` v4.0 Centered Safe-Zone & Dignified Historical Cadence):**
-> 1. **Căn chính tâm `MAG_SAFE_CX = 540` (`x = 168..912 < 920`)**: Vá dứt điểm lỗi lệch trái `cx = 486` trên video `#405` khiến 4 dòng `quote` mở đầu, đường kẻ mảnh `y = 1464` và phụ đề `58px` dưới trang giấy trắng bị nghiêng hẳn sang mép trái. Toàn bộ chữ `quote` lớn, phụ đề VREW `_kagaku_v4_punch_chunks` (bật nét 100% mực đen `#111111` + nhấn Đỏ tuần san `#c8102e` ngay từ frame 0, bỏ quét mờ Karaoke và bỏ dấu `。` thừa) đều nằm chính tâm `540px` mà vẫn né sạch cột icon phải TikTok (`< 916px`).
-> 2. **Trả lại nhịp đọc uy nghiêm có khoảng lặng (`威厳と間`) cho `VOICEVOX:青山龍星`**: Khóa nhịp `date >= 2026-12-29` ở **`pace.speed: 1.16` (`1.12–1.20`), `line_pause: 0.20` (`0.16–0.34`), `scene_pause: 0.34` (`0.26–0.48`)** thay cho nhịp gấp gáp `1.25x / 0.05s` cũ; nhạc sáo trúc `owner-flute-1-long.mp3` chạy qua `Presence Mix` nghe rõ sâu lắng từ giây `0.0s`.
-> 3. **Giữ vững nhận diện thương hiệu gốc `10.3K – 172.7K` views** của `@user9702932172765` (`12.5K` followers, tệp Nhật `45–75+`): `100%` tư liệu thật Public Domain (`0%` AI, `0%` Chiến Quốc) nuôi kênh **`850 – 1.000+` video** bất hủ.
+> **Trạng thái (`30/12/2026` — `magazine` v4.2 Politician Overhaul, Centered `MAG_SAFE_CX = 540` & Instant `0.0s` Face + Identity Badge):**
+> 1. **Mở rộng đề tài ra toàn bộ Thủ tướng & Chính trị gia có thật, dễ nhận diện từ buổi bình minh nhiếp ảnh (`幕末・明治 1860s` → `大正・昭和・平成・令和 2020s`)**: Không bó hẹp trong thời Shōwa; bao phủ mọi Thủ tướng, Bộ trưởng, Ngoại trưởng và chính khách lịch sử có ảnh chụp thật sắc nét (từ Itō Hirobumi, Ōkuma Shigenobu, Takahashi Korekiyo, Yoshida Shigeru, Tanaka Kakuei, Nakasone Yasuhiro đến Koizumi Junichirō, Asō Tarō, Abe Shinzō...), song hành cùng mạch Hoàng thất bất hủ (`0%` Chiến Quốc trước thời có máy ảnh, `0%` AI).
+> 2. **Luật Sắt Mở Màn `0.0s` — Cận Mặt Nhận Ra Ngay + Thẻ Định Danh Đỏ `era` + Quote Nét `100%` Từ Frame 0**:
+>    - `Scene 1, picture 1` (`0.0s` / `cover.jpg`) **BẮT BUỘC** là ảnh chân dung cận mặt/bán thân rõ mặt nhân vật trung tâm (`focus_y = 0.18..0.28`, né dấu đỏ góc trên–trái `x = 48..264, y = 190..248`); **cấm tuyệt đối** mở `0.0s` bằng ảnh tòa nhà/phong cảnh/đám đông vô danh (`国会議事堂`, `財務省`, `大蔵省`, `空港`, `銀行取付`...).
+>    - `Scene 1` bắt buộc khai báo `"era"` `>= 4` ký tự nêu rõ chức danh + tên nhân vật (VD: `"第87代首相・小泉純一郎（2005年8月）"`) hiển thị chính tâm `MAG_SAFE_CX = 540` ngay từ `0.0s`.
+>    - Toàn bộ `era`, `headline` và `quote` đều căn chính tâm `MAG_SAFE_CX = 540` (`x = 168..912 < 920`), ngắt dòng chống xé từ tiếng Nhật qua `jp_wrap.split_balanced_rows`, và bật nét `100%` độ tương phản ngay từ Frame 0 (`0px` nảy dọc).
+> 3. **Nhịp đọc uy nghiêm có khoảng lặng (`威厳と間`) cho `VOICEVOX:青山龍星`**: Khóa nhịp ở **`pace.speed: 1.16` (`1.12–1.20`), `line_pause: 0.20` (`0.16–0.34`), `scene_pause: 0.34` (`0.26–0.48`)**; nhạc sáo trúc `owner-flute-1-long.mp3` chạy qua `Presence Mix` nghe rõ sâu lắng từ giây `0.0s`.
 
 ---
 
@@ -20,12 +23,13 @@
 
 ## 1. Kiến Trúc 5 Mỏ Đề Tài Dài Hạn (`850+` Video · `100%` Bất Hủ · `0%` Giẫm Chân 13 Kênh Còn Lại)
 
-Kênh 1 bao trọn trục **Vận mệnh Quốc gia, Hoàng thất, Ngoại giao, Thế chiến 2, GHQ & Chính trường Cận hiện đại Nhật Bản (`1868 – 1989+`)** — không đụng Kênh 8 (`Edo – Chiến Quốc` trước 1868) và không đụng Kênh 6 (`đồ vật/phố xá đời sống gia đình hoài niệm Shōwa`).
+Kênh 1 bao trọn trục **Hoàng thất, Thủ tướng – Chính trị gia Nhật Bản từ thời có máy ảnh đến nay (`幕末・明治 1860s – 平成・令和 2020s`), Ngoại giao, Thế chiến 2 & GHQ** — không đụng Kênh 8 (`Edo – Chiến Quốc` chưa có ảnh chụp thật) và không đụng Kênh 6 (`đồ vật/phố xá đời sống gia đình hoài niệm Shōwa`).
 
-### 1.1. Bộ 6 Con Dấu Đỏ Góc Trên Trái (`kicker` — Gắn Đúng Bản Chất Từng Mỏ, Không Bao Giờ Lệch Nhãn)
+### 1.1. Bộ 8 Con Dấu Đỏ Góc Trên Trái (`kicker` — Gắn Đúng Bản Chất Từng Mỏ, Không Bao Giờ Lệch Nhãn)
 - **Khi nhân vật trung tâm là Thiên hoàng / Hoàng hậu / Hoàng thất:** dùng **`皇室の物語`** · **`皇室秘話`** · **`令和の皇室`** · **`皇室の話題`**.
-- **Khi nhân vật trung tâm là Thủ tướng / Chính khách / Tướng lĩnh / Đấu trí GHQ thời Shōwa:** dùng **`昭和の秘話`** (*Bí sử thời Shōwa*).
-- **Khi câu chuyện thuộc Ngoại giao & Ân nghĩa Quốc tế thời Minh Trị – Đại Chính – Đầu Shōwa:** dùng **`近代史秘話`** (*Bí sử cận đại*).
+- **Khi nhân vật trung tâm là Thủ tướng / Bộ trưởng / Chính trị gia Nhật Bản mọi thời đại có ảnh chụp thật (`1860s – 2020s`, đặc biệt Heisei – Reiwa hoặc quyết định chính trường nghẹt thở):** dùng **`政治家の決断`** (*Quyết định của chính trị gia*) · **`日本政治秘話`** (*Bí sử chính trường Nhật*).
+- **Khi nhân vật trung tâm là Chính khách / Tướng lĩnh / Đấu trí GHQ gắn đặc trưng niên đại Shōwa:** dùng **`昭和の秘話`** (*Bí sử thời Shōwa*).
+- **Khi câu chuyện thuộc Ngoại giao & Ân nghĩa Quốc tế thời Bakumatsu – Minh Trị – Đại Chính – Đầu Shōwa:** dùng **`近代史秘話`** (*Bí sử cận đại*).
 
 ### 1.2. Tỷ Lệ Xoay Vòng 5 Mỏ Đề Tài (`850+` Chủ Đề Bất Hủ)
 1. **Mỏ 1 (`25%` · `~150` bài — Giữ chặt fan Hoàng gia gốc): Thiên hoàng Minh Trị – Đại Chính – Chiêu Hòa – Thượng hoàng & Bí mật Hoàng cung**

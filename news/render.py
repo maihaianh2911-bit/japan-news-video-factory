@@ -4432,10 +4432,15 @@ def magazine_layout(beat, release, has_photo, demo):
             text(draw, 172, y + 42, evidence, evidence_size, style.card_ink, bold=False)
         return image, layer, [part for part in parts if part]
 
-    def era(d):   # a red square, then the era in red (y = 1026..1046, x = 120..904 < 920)
-        value, size = fit(beat.era, 748, 36, 1, smallest=26)
-        d.rectangle((120, MAG_HEIGHT + 26, 140, MAG_HEIGHT + 46), fill=style.accent)
-        d.text((154, MAG_HEIGHT + 36), value, font=face_of("Sans", size, True), fill=style.accent, anchor="lm")
+    def era(d):   # centered crimson identity/era tag (`■ 第87代首相・小泉純一郎`, y = 1026..1046, x = 172..908 < 920)
+        value, size = fit(beat.era, 696, 35, 1, smallest=25)
+        f_era = face_of("Sans", size, True)
+        tw_e = f_era.getlength(value)
+        sq_sz = 18
+        tot_w = sq_sz + 12 + tw_e
+        x_start = max(172.0, min(908.0 - tot_w, MAG_SAFE_CX - tot_w / 2.0))
+        d.rectangle((x_start, MAG_HEIGHT + 27, x_start + sq_sz, MAG_HEIGHT + 27 + sq_sz), fill=style.accent)
+        d.text((x_start + sq_sz + 12, MAG_HEIGHT + 36), value, font=f_era, fill=style.accent, anchor="lm")
 
     if beat.era:
         if animated:
@@ -4443,17 +4448,29 @@ def magazine_layout(beat, release, has_photo, demo):
         else:
             era(draw)
     blocks = []
-    head_largest = 52 if (HOST or beat.value) else 58
-    headline, size = fit(beat.headline, 784, head_largest, 1 if HOST else 2, smallest=36)
+    head_largest = 50 if (HOST or beat.value) else 54
+    raw_hl = (beat.headline or "").strip()
+    if raw_hl and not HOST:
+        from .jp_wrap import split_balanced_rows
+        hl_rows = [r.strip() for r in raw_hl.splitlines() if r.strip()] if "\n" in raw_hl else (
+            [raw_hl] if len(raw_hl) <= 15 else split_balanced_rows(raw_hl, max_rows=2, max_chars_one=15, target_max_chars=15)
+        )
+        headline = "\n".join(hl_rows[:2])
+        size = head_largest
+        while size > 36 and any(font(size, True).getlength(r) > 728 for r in headline.splitlines()):
+            size -= 2
+    else:
+        headline, size = fit(beat.headline, 728, head_largest, 1 if HOST else 2, smallest=36)
     blocks.append((headline, size, style.text, True, 12))
     if beat.value:
-        value, value_size = fit(beat.value, 784, 60, 1, smallest=42)
+        value, value_size = fit(beat.value, 728, 56, 1, smallest=40)
         blocks.append((value, value_size, style.value, True, 10))
-    y = MAG_HEIGHT + 66
+    y = MAG_HEIGHT + 68
     for value, size, colour, bold, spacing in blocks:
+        f_blk = font(size, bold)
         for row, line in enumerate(value.splitlines()):
             at = y + row * (size + spacing)
-            draw.text((120, at), line, font=font(size, bold), fill=colour)
+            _draw_magazine_row(draw, MAG_SAFE_CX, at, line, f_blk, colour, style.accent, stroke_w=0)
         y += block_height(value, size, spacing) + 10
     return image, layer, [part for part in parts if part]
 
@@ -5097,9 +5114,12 @@ class Scene:
                 self.draw_parts(frame, age, only="tag")
         else:
             age = moment - max(self.start, getattr(self, "quiet_until", self.start))
-            amount = ease(age / TEXT_IN) if age < TEXT_IN else 1.0
-            layer = faded(self.text, amount) if amount < 1 else self.text
-            frame.paste(layer, (self.text_at[0], self.text_at[1] + round(36 * (1 - amount))), layer)
+            if style.layout == "magazine":
+                frame.paste(self.text, self.text_at, self.text)
+            else:
+                amount = ease(age / TEXT_IN) if age < TEXT_IN else 1.0
+                layer = faded(self.text, amount) if amount < 1 else self.text
+                frame.paste(layer, (self.text_at[0], self.text_at[1] + round(36 * (1 - amount))), layer)
             if self.card:   # "kiroku": the year and the label come once the card has gone
                 age = moment - self.start - (KIROKU_CARD_SECONDS - 0.35)
             self.draw_parts(frame, age)
@@ -6806,11 +6826,19 @@ def draw_quote(image, line, age, hook=False):
             largest = 68
         q_width = 736 if style.layout == "magazine" else 960
         q_min = 44 if style.layout == "magazine" else 52
-        words, size = fit("".join(pieces), q_width, largest, QUOTE_ROWS, smallest=q_min)
         if style.layout == "magazine":
-            while size > q_min and any(font(size).getlength(r) > 744 for r in words.splitlines()):
+            from .jp_wrap import split_balanced_rows
+            raw_q = "".join(pieces).strip()
+            n_q_rows = 1 if len(raw_q) <= 12 else (2 if len(raw_q) <= 24 else (3 if len(raw_q) <= 36 else 4))
+            q_rows = split_balanced_rows(raw_q, max_rows=n_q_rows, max_chars_one=13, target_max_chars=12, strip_comma_at_break=False)
+            words = "\n".join(r.strip() for r in q_rows if r.strip()) or raw_q
+            size = min(largest, 68 if len(words.splitlines()) >= 3 else 74)
+            while size > q_min and any(font(size).getlength(r) > 732 for r in words.splitlines()):
                 size -= 2
-                words, size = fit("".join(pieces), q_width, size, QUOTE_ROWS, smallest=q_min)
+            if any(font(size).getlength(r) > 744 for r in words.splitlines()):
+                words, size = fit(raw_q, q_width, size, QUOTE_ROWS, smallest=q_min)
+        else:
+            words, size = fit("".join(pieces), q_width, largest, QUOTE_ROWS, smallest=q_min)
     else:
         words, size = fit(joined, 920, 104 if hook and FX.get("text") else 92, min(QUOTE_ROWS, max(len(pieces), 2)),
                           smallest=52)
@@ -7267,7 +7295,10 @@ def draw_page_quote(image, rows, size, block, age):
                 row_spans_list[r_i] = _spans_from_mask(r_txt, char_mask[pos:pos + r_len])
             pos += r_len
     for index, row in enumerate(rows):
-        shown = ease((age - 0.1 - 0.22 * index) / 0.42) if FX.get("text") else ease(age / QUOTE_IN)
+        if is_mag:
+            shown = 1.0
+        else:
+            shown = ease((age - 0.1 - 0.22 * index) / 0.42) if FX.get("text") else ease(age / QUOTE_IN)
         if shown <= 0:
             continue
         strip = Image.new("RGBA", (W, size + 64), (0, 0, 0, 0))
@@ -7278,7 +7309,8 @@ def draw_page_quote(image, rows, size, block, age):
         else:
             sdraw.text((cx, 24), row, font=q_face, fill=style.text, anchor="mt")
         strip = faded(strip, shown) if shown < 1 else strip
-        image.paste(strip, (0, y - 24 + index * (size + 22) + round(30 * (1 - shown))), strip)
+        y_off = 0 if is_mag else round(30 * (1 - shown))
+        image.paste(strip, (0, y - 24 + index * (size + 22) + y_off), strip)
 
 
 def quote_lines(beats, captions):

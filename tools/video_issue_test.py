@@ -91,8 +91,9 @@ def main():
         # channel 1 holds all Imperial seals; channel 4 holds 野生と深海の謎 / 生き物の衝撃科学 (& legacy 昭和の物語); K5 & K8 have their seals
         (tool.SEALS["皇室の物語"] == {1} and tool.SEALS["皇室の話題"] == {1}
          and tool.SEALS["皇室秘話"] == {1} and tool.SEALS["令和の皇室"] == {1}
-         and tool.SEALS["昭和の秘話"] == {1} and tool.SEALS["近代史秘話"] == {1},
-         "Imperial and Shōwa/Modern History seals belong strictly to channel 1"),
+         and tool.SEALS["昭和の秘話"] == {1} and tool.SEALS["近代史秘話"] == {1}
+         and tool.SEALS["政治家の決断"] == {1} and tool.SEALS["日本政治秘話"] == {1},
+         "Imperial, Shōwa/Modern History, and Politician seals belong strictly to channel 1"),
         (tool.SEALS["野生と深海の謎"] == {4} and tool.SEALS["生き物の衝撃科学"] == {4} and tool.SEALS["昭和の物語"] == {4},
          "野生と深海の謎 / 生き物の衝撃科学 belong strictly to channel 4"),
         (tool.SEALS["社会の裏ルール"] == {5} and tool.SEALS["昔ばなし裏録"] == {5} and tool.SEALS["江戸秘録"] == {8},
@@ -2415,6 +2416,12 @@ def main():
     }
     checks.append((
         not custom.k1_safety_problems(dict(k01_v41_base), extra_text=k01_valid_cap)
+        and not custom.k1_safety_problems({**k01_v41_base, "kicker": "政治家の決断"}, extra_text=k01_valid_cap)
+        and not custom.k1_safety_problems({**k01_v41_base, "kicker": "日本政治秘話"}, extra_text=k01_valid_cap)
+        and any("scene 1 era" in p for p in custom.k1_safety_problems({
+            **k01_v41_base, "date": "2026-12-31",
+            "scenes": [{**k01_v41_base["scenes"][0], "era": ""}, *k01_v41_base["scenes"][1:]],
+        }))
         and not custom.script_craft_problems(dict(k01_v41_base), name="2026-12-30-kenh01-ertugrul")
         # 2026-12-28 & 2026-12-29 stories remain 100% exempt from v4.1 month-sandhi & headline-spoiler gates
         and not custom.script_craft_problems({
