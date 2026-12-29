@@ -311,6 +311,14 @@ class ReupPipelineUnitTests(unittest.TestCase):
         med_live = reup_pipeline.compute_frames_median_motion_l1(moving)
         self.assertGreater(med_live, 10.0)
 
+        # Tripod dark-lit medium close-up (actor moving in 15% of frame against static dark wall) -> passes >= 1.2!
+        tripod = []
+        for k in range(4):
+            arr = np.full((180, 320, 3), 24, dtype=np.uint8)
+            arr[50:140, 120 + k * 4:175 + k * 4, :] = 140
+            tripod.append(Image.fromarray(arr))
+        self.assertGreater(reup_pipeline.compute_frames_median_motion_l1(tripod), 1.5)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

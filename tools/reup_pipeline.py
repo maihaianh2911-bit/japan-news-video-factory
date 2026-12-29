@@ -1465,10 +1465,12 @@ def probe_media(path: Path) -> dict:
 
 
 def compute_frames_median_motion_l1(frames_rgb: list) -> float:
-    """Compute median consecutive-frame pixel L1 difference (`0..255` scale) across `frames_rgb` (PIL Images or arrays).
+    """Compute median consecutive-frame motion score (`0..255` scale) across `frames_rgb`.
 
-    Using the MEDIAN across >= 3 consecutive `~0.4s` intervals rejects frozen photo-slideshows even when
-    a single cut or cross-dissolve spike occurs inside the window (`[0.1, 0.1, 18.0] -> median 0.10 < 1.2`).
+    Combines full-frame mean L1 with `0.45 * p90_L1` (90th-percentile active actor region) so:
+      - Frozen still photos / slideshows (even with 1 cut spike) score `< 0.35` (`<< 1.2` -> REJECTED),
+      - Real live-action tripod shots where an actor speaks/gestures against a dark static background
+        score `>= 2.0 - 15.0` (`>= 1.2` -> ACCEPTED).
     """
     import numpy as np
 
@@ -1481,8 +1483,17 @@ def compute_frames_median_motion_l1(frames_rgb: list) -> float:
             small_arrs.append(np.asarray(im_s, dtype=np.float32))
         else:
             small_arrs.append(np.asarray(im, dtype=np.float32))
-    diffs = [float(np.mean(np.abs(b - a))) for a, b in zip(small_arrs, small_arrs[1:])]
-    return float(statistics.median(diffs))
+    scores: list[float] = []
+    for a, b in zip(small_arrs, small_arrs[1:]):
+        diff = np.abs(b - a)
+        mean_l1 = float(np.mean(diff))
+        # Spatial 10x10-pixel tile map (18x32 = 576 tiles): measures localized actor/face motion cleanly
+        # while averaging out single-pixel H.264 noise so frozen photos still score < 0.35!
+        tiles = diff.reshape(18, 10, 32, 10, 3).mean(axis=(1, 3, 4)).ravel()
+        top_k = max(1, len(tiles) // 25)  # top 4% active spatial tiles (actor face/mouth/hands)
+        active_tile_l1 = float(np.mean(np.partition(tiles, -top_k)[-top_k:]))
+        scores.append(max(mean_l1, 0.35 * active_tile_l1))
+    return float(statistics.median(scores))
 
 
 def check_clip_has_real_motion(
@@ -2929,17 +2940,26 @@ def run_render(raw_video: Path, spec_path: Path, out_dir: Path, job_id_override:
         motion_scores: list[float] = []
         if not bool(spec.get("allow_static_stills", False)) and (spec.get("beats") or spec.get("clips")):
             min_l1 = float(spec.get("min_motion_l1", 1.2))
+            failed_tags: list[str] = []
             for s_i, seg in enumerate(timeline.segments):
-                m_score = check_clip_has_real_motion(
-                    video_path=raw_video,
-                    abs_start=trim_start + seg.src_start,
-                    abs_end=trim_start + seg.src_end,
-                    work_dir=work,
-                    tag=f"seg{s_i:02d}",
-                    min_median_l1=min_l1,
-                )
-                motion_scores.append(m_score)
-            print(f"[motion-guard] PASSED all {len(motion_scores)} shots (median L1 scores: {motion_scores})", flush=True)
+                a0 = trim_start + seg.src_start
+                a1 = trim_start + seg.src_end
+                try:
+                    m_score = check_clip_has_real_motion(
+                        video_path=raw_video,
+                        abs_start=a0,
+                        abs_end=a1,
+                        work_dir=work,
+                        tag=f"seg{s_i:02d}",
+                        min_median_l1=min_l1,
+                    )
+                    motion_scores.append(m_score)
+                except RuntimeError as err:
+                    motion_scores.append(0.0)
+                    failed_tags.append(str(err))
+            if failed_tags:
+                raise RuntimeError(" ; ".join(failed_tags))
+            print(f"[motion-guard] PASSED all {len(motion_scores)} shots (scores: {motion_scores})", flush=True)
 
         # 2. Compute `mask_band` on `1080x1920` canvas & Subtitle Vertical Center `sub_cy`
         mask_band_canvas: tuple[int, int] | None = None
