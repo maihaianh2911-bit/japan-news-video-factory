@@ -60,7 +60,7 @@ _FUSHI_GRAIN = np.clip(
     np.round(np.random.default_rng(20261229).normal(0.0, 1.25, (H, W, 1))), -4, 4
 ).astype(np.int16)
 
-_OVERSIZED_CACHE: dict[tuple, Image.Image] = {}
+_OVERSIZED_CACHE: dict[tuple, tuple[Image.Image, Image.Image]] = {}
 
 
 def clamp(v: float, lo: float = 0.0, hi: float = 1.0) -> float:
@@ -93,35 +93,52 @@ def _grade_caricature(img: Image.Image) -> Image.Image:
     return ImageEnhance.Color(ImageEnhance.Contrast(Image.fromarray(arr, "RGB")).enhance(1.04)).enhance(1.03)
 
 
-def _get_oversized(raw_im: Image.Image, tw: int, th: int, fx_x: float = 0.5, fx_y: float = 0.5) -> Image.Image:
+def _get_oversized_graded(raw_im: Image.Image, tw: int, th: int, fx_x: float = 0.5, fx_y: float = 0.5,
+                          cacheable: bool = True) -> Image.Image:
+    """Grade once and LANCZOS-upscale once per persistent source image.
+    Stores `(raw_im, cropped)` so `raw_im` stays alive while cached — eliminating any `id()` reuse collision."""
     key = (id(raw_im), raw_im.size, tw, th, round(fx_x, 3), round(fx_y, 3))
-    if key in _OVERSIZED_CACHE:
-        return _OVERSIZED_CACHE[key]
-    rgb = raw_im.convert("RGB")
-    iw, ih = rgb.size
+    if cacheable and key in _OVERSIZED_CACHE:
+        cached_src, cached_crop = _OVERSIZED_CACHE[key]
+        if cached_src is raw_im:
+            return cached_crop
+    graded = _grade_caricature(raw_im)
+    iw, ih = graded.size
     sc = max(tw / max(1, iw), th / max(1, ih))
     nw, nh = max(tw, round(iw * sc)), max(th, round(ih * sc))
-    scaled = rgb.resize((nw, nh), Image.Resampling.LANCZOS)
+    scaled = graded.resize((nw, nh), Image.Resampling.LANCZOS)
     ox = int(round((nw - tw) * clamp(fx_x)))
     oy = int(round((nh - th) * clamp(fx_y)))
     cropped = scaled.crop((ox, oy, ox + tw, oy + th))
-    if len(_OVERSIZED_CACHE) >= 32:
-        _OVERSIZED_CACHE.pop(next(iter(_OVERSIZED_CACHE)))
-    _OVERSIZED_CACHE[key] = cropped
+    if cacheable:
+        if len(_OVERSIZED_CACHE) >= 32:
+            _OVERSIZED_CACHE.pop(next(iter(_OVERSIZED_CACHE)))
+        _OVERSIZED_CACHE[key] = (raw_im, cropped)
     return cropped
 
 
 def _warp_viewport(over: Image.Image, out_w: int, out_h: int, z_a: float, z_b: float,
                    ax: float, ay: float, bx: float, by: float, ez: float) -> Image.Image:
-    sw, sh = over.size
+    """Single-pass C1-continuous sub-pixel affine viewport interpolation with exact pixel-center alignment."""
+    sw, sh = float(over.width), float(over.height)
     cw_a, ch_a = sw / z_a, sh / z_a
     cw_b, ch_b = sw / z_b, sh / z_b
-    x0 = clamp(sw * ax - cw_a * 0.5, 0.0, max(0.0, sw - cw_a)) * (1.0 - ez) + clamp(sw * bx - cw_b * 0.5, 0.0, max(0.0, sw - cw_b)) * ez
-    y0 = clamp(sh * ay - ch_a * 0.5, 0.0, max(0.0, sh - ch_a)) * (1.0 - ez) + clamp(sh * by - ch_b * 0.5, 0.0, max(0.0, sh - ch_b)) * ez
-    cw = cw_a * (1.0 - ez) + cw_b * ez
-    ch = ch_a * (1.0 - ez) + ch_b * ez
+    x0_a = clamp(sw * ax - cw_a * 0.5, 0.0, max(0.0, sw - cw_a))
+    y0_a = clamp(sh * ay - ch_a * 0.5, 0.0, max(0.0, sh - ch_a))
+    x0_b = clamp(sw * bx - cw_b * 0.5, 0.0, max(0.0, sw - cw_b))
+    y0_b = clamp(sh * by - ch_b * 0.5, 0.0, max(0.0, sh - ch_b))
+
+    x0 = x0_a + (x0_b - x0_a) * ez
+    y0 = y0_a + (y0_b - y0_a) * ez
+    cw = cw_a + (cw_b - cw_a) * ez
+    ch = ch_a + (ch_b - ch_a) * ez
+
     if _cv2 is not None:
-        mat = np.array([[cw / float(out_w), 0.0, x0], [0.0, ch / float(out_h), y0]], dtype=np.float32)
+        sx = cw / float(out_w)
+        sy = ch / float(out_h)
+        tx = x0 + 0.5 * (sx - 1.0)
+        ty = y0 + 0.5 * (sy - 1.0)
+        mat = np.array([[sx, 0.0, tx], [0.0, sy, ty]], dtype=np.float32)
         warped = _cv2.warpAffine(
             np.asarray(over, dtype=np.uint8), mat, (out_w, out_h),
             flags=_cv2.INTER_CUBIC | _cv2.WARP_INVERSE_MAP,
@@ -207,62 +224,60 @@ def _cached_white_cover_header(masthead: str, kicker: str) -> Image.Image:
 
 
 def _render_cover_at(photo, masthead: str, kicker: str, u: float) -> Image.Image:
-    """Compose `@makotosan1.3` White-Banner Hook with `+24.5%` inner caricature zoom + `+7.5%` living card push-in."""
-    page = _cached_white_cover_header(masthead, kicker).convert("RGB")
+    """Compose `@makotosan1.3` White-Banner Hook:
+    - White page + black Heavy Mincho title + grey box locked 100% stationary at integer pixels (0.0px text shimmer).
+    - Framed bottom caricature zooms smoothly `+21.5%` via single-pass C1 sub-pixel `warpAffine`."""
+    page = _cached_white_cover_header(masthead, kicker).convert("RGB").copy()
     box_w, box_h = 868, 816
     box_x, box_y = (W - box_w) // 2, 854
 
-    ez = 0.38 * clamp(u) + 0.62 * ease(u)
+    ez = 0.24 * clamp(u) + 0.76 * ease(u)
     if photo is not None and getattr(photo, "image", None) is not None:
         fx_x, fx_y = getattr(photo, "focus", (0.5, 0.5))
-        over_pic = _get_oversized(_grade_caricature(photo.image), int(box_w * 1.28), int(box_h * 1.28), fx_x, fx_y)
-        inner = _warp_viewport(over_pic, box_w, box_h, 1.000, 1.245, 0.50, 0.50, 0.50, 0.48, ez)
+        over_pic = _get_oversized_graded(photo.image, int(box_w * 1.28), int(box_h * 1.28), fx_x, fx_y, cacheable=True)
+        inner = _warp_viewport(over_pic, box_w, box_h, 1.000, 1.215, 0.50, 0.50, 0.50, 0.480, ez)
         page.paste(inner, (box_x, box_y))
         d = ImageDraw.Draw(page)
         d.rectangle((box_x - 1, box_y - 1, box_x + box_w, box_y + box_h), outline=(214, 210, 202), width=2)
-
-    # +11% whole-page living push-in paired with +25% inner illustration zoom (100% text stays inside x < 918 safe zone)
-    if ez <= 0.002:
-        return page
-    over_page = _get_oversized(page, int(W * 1.16), int(H * 1.16), 0.5, 0.5)
-    return _warp_viewport(over_page, W, H, 1.000, 1.110, 0.50, 0.50, 0.50, 0.495, ez)
+    return page
 
 
 def _render_body_shot_at(photo, u: float, fallback_idx: int) -> Image.Image:
     if photo is None:
         return Image.new("RGB", (W, H), (22, 20, 18))
+    is_live = False
     if getattr(photo, "clip", None) is not None:
         raw_im = photo.clip.at(u * max(1.5, getattr(photo.clip, "length", lambda: 3.5)()))
+        is_live = True
     elif getattr(photo, "footage", None) is not None:
         raw_im = photo.footage.at(u * 3.6, 3.6)
+        is_live = True
     else:
         raw_im = photo.image
 
-    graded = _grade_caricature(raw_im)
     fx_x, fx_y = getattr(photo, "focus", (0.5, 0.5))
-    over = _get_oversized(graded, int(W * 1.28), int(H * 1.28), fx_x, fx_y)
+    over = _get_oversized_graded(raw_im, int(W * 1.28), int(H * 1.28), fx_x, fx_y, cacheable=(not is_live))
     mv = MOVE_MAP.get((getattr(photo, "move", "") or "").strip().lower()) or MOVES[fallback_idx % len(MOVES)]
-    ez = 0.38 * clamp(u) + 0.62 * ease(u)
+    ez = 0.24 * clamp(u) + 0.76 * ease(u)
 
     if mv == "punch":
-        ez = 1.0 - ((1.0 - clamp(u)) ** 2.3)
-        z_a, z_b = 1.000, 1.245
-        ax, ay, bx, by = 0.500, 0.515, 0.500, 0.455
-    elif mv == "push":
         z_a, z_b = 1.000, 1.215
-        ax, ay, bx, by = 0.500, 0.515, 0.500, 0.460
+        ax, ay, bx, by = 0.500, 0.510, 0.500, 0.462
+    elif mv == "push":
+        z_a, z_b = 1.000, 1.195
+        ax, ay, bx, by = 0.500, 0.510, 0.500, 0.466
     elif mv == "pull":
-        z_a, z_b = 1.215, 1.000
-        ax, ay, bx, by = 0.500, 0.460, 0.500, 0.510
+        z_a, z_b = 1.195, 1.000
+        ax, ay, bx, by = 0.500, 0.466, 0.500, 0.510
     elif mv == "pan_right":
-        z_a, z_b = 1.150, 1.210
-        ax, ay, bx, by = 0.435, 0.490, 0.565, 0.480
+        z_a, z_b = 1.145, 1.195
+        ax, ay, bx, by = 0.442, 0.490, 0.558, 0.482
     elif mv == "pan_left":
-        z_a, z_b = 1.150, 1.210
-        ax, ay, bx, by = 0.565, 0.490, 0.435, 0.480
+        z_a, z_b = 1.145, 1.195
+        ax, ay, bx, by = 0.558, 0.490, 0.442, 0.482
     else:
-        z_a, z_b = 1.000, 1.180
-        ax, ay, bx, by = 0.500, 0.510, 0.500, 0.470
+        z_a, z_b = 1.000, 1.170
+        ax, ay, bx, by = 0.500, 0.508, 0.500, 0.474
     return _warp_viewport(over, W, H, z_a, z_b, ax, ay, bx, by, ez)
 
 
@@ -394,56 +409,78 @@ def _cached_law_banner(law_text: str) -> Image.Image:
 
 
 def _draw_fushi_caption(frame: Image.Image, text: str, red_glow: bool, age: float, span: float = 0.0) -> None:
+    """Draw instant 100%-opacity Heavy Mincho subtitle (`0` opacity-dip blink between consecutive spoken clauses!)."""
     clean = (text or "").strip()
     if not clean:
         return
     clauses = _split_fushi_clauses(clean)
     active = clauses[0]
-    c_age = max(0.0, age)
     if len(clauses) > 1 and span > 0.15:
         weights = [_clause_weight(c) for c in clauses]
         tot_w = sum(weights)
         acc = 0.0
         for idx, (cl, w) in enumerate(zip(clauses, weights)):
-            t0 = span * (acc / tot_w)
             t1 = span * ((acc + w) / tot_w)
             acc += w
             if age < t1 or idx == len(clauses) - 1:
                 active = cl
-                c_age = max(0.0, age - t0)
                 break
 
     _, sz, row_ims = _cached_fushi_rows(active, red_glow=red_glow)
     line_step = sz + 16
     total_h = len(row_ims) * line_step
     y_top = 1135 - total_h // 2
-    fade_u = ease(clamp(c_age / 0.12)) if span > 0.0 else 1.0
 
     rgba = frame.convert("RGBA")
     cur_y = y_top
     for im in row_ims:
         rx = max(164, min(916 - im.width, 540 - im.width // 2))
-        if fade_u >= 0.995:
-            rgba.alpha_composite(im, (rx, cur_y))
-        elif fade_u > 0.01:
-            arr = np.array(im, dtype=np.uint8, copy=True)
-            arr[..., 3] = np.round(arr[..., 3].astype(np.float32) * fade_u).astype(np.uint8)
-            rgba.alpha_composite(Image.fromarray(arr, "RGBA"), (rx, cur_y))
+        rgba.alpha_composite(im, (rx, cur_y))
         cur_y += line_step
     frame.paste(rgba.convert("RGB"))
 
 
-def _build_shot_timeline(beats, photos, intervals, captions):
-    from . import render as R
+def _match_line_starts_and_red_flags(beats, release, intervals, captions) -> tuple[list[list[float]], list[bool]]:
+    """Map each scene's spoken lines to exact `captions` timestamps by character matching (100% font-independent)."""
+    extra = getattr(release, "extra", None) or {}
+    yellows = extra.get("line_yellows") or ()
+    strongs = extra.get("line_strongs") or ()
+
+    def _norm(s: str) -> str:
+        return re.sub(r"\s+", "", (s or ""))
+
+    cap_ptr = 0
+    n_caps = len(captions)
+    scene_line_starts: list[list[float]] = []
+    red_flags: list[bool] = [False] * n_caps
+
+    for b_idx, (beat, (s0, s1)) in enumerate(zip(beats, intervals)):
+        by = yellows[b_idx] if b_idx < len(yellows) else ()
+        bs = strongs[b_idx] if b_idx < len(strongs) else ()
+        l_starts: list[float] = []
+        for l_idx, ln in enumerate(beat.lines):
+            is_red = (l_idx < len(by) and bool(by[l_idx])) or (l_idx < len(bs) and bool(bs[l_idx]))
+            target = _norm(ln)
+            l_starts.append(captions[cap_ptr].start if cap_ptr < n_caps else s0)
+            consumed = ""
+            while cap_ptr < n_caps:
+                c_txt = _norm(captions[cap_ptr].text)
+                red_flags[cap_ptr] = is_red
+                consumed += c_txt
+                cap_ptr += 1
+                if len(consumed) >= len(target) or (cap_ptr < n_caps and captions[cap_ptr].start >= s1 - 0.02):
+                    break
+        scene_line_starts.append(l_starts)
+    return scene_line_starts, red_flags
+
+
+def _build_shot_timeline(beats, photos, intervals, scene_line_starts: list[list[float]]):
     shots = []
-    cap_idx = 0
     for s_idx, (beat, (s0, s1)) in enumerate(zip(beats, intervals)):
         sc_photos = list((photos or {}).get(s_idx) or [])
-        line_starts = []
-        for ln in beat.lines:
-            chunks = R.caption_chunks(ln)
-            line_starts.append(captions[cap_idx].start if cap_idx < len(captions) else s0)
-            cap_idx += len(chunks)
+        line_starts = scene_line_starts[s_idx] if s_idx < len(scene_line_starts) else []
+        if line_starts:
+            s0 = line_starts[0] if s_idx > 0 else s0
         if not sc_photos:
             shots.append((s0, s1, None, s_idx, 0, beat))
             continue
@@ -459,23 +496,14 @@ def _build_shot_timeline(beats, photos, intervals, captions):
             t_a = starts[p_i]
             t_b = starts[p_i + 1] if p_i + 1 < n_p else s1
             shots.append((t_a, max(t_a + 0.05, t_b), ph, s_idx, p_i, beat))
-    return shots
-
-
-def _line_red_flags(beats, release) -> list[bool]:
-    from . import render as R
-    extra = getattr(release, "extra", None) or {}
-    yellows = extra.get("line_yellows") or ()
-    strongs = extra.get("line_strongs") or ()
-    flags: list[bool] = []
-    for b_idx, beat in enumerate(beats):
-        by = yellows[b_idx] if b_idx < len(yellows) else ()
-        bs = strongs[b_idx] if b_idx < len(strongs) else ()
-        for l_idx, ln in enumerate(beat.lines):
-            is_red = (l_idx < len(by) and bool(by[l_idx])) or (l_idx < len(bs) and bool(bs[l_idx]))
-            for _ in R.caption_chunks(ln):
-                flags.append(is_red)
-    return flags
+    # Close any gap between consecutive scenes so previous shot holds cleanly right up to the next shot's first word
+    closed = []
+    for i, sh in enumerate(shots):
+        t_a, t_b, ph, s_idx, p_i, beat = sh
+        if i + 1 < len(shots):
+            t_b = shots[i + 1][0]
+        closed.append((t_a, max(t_a + 0.05, t_b), ph, s_idx, p_i, beat))
+    return closed
 
 
 def encode_fushi(beats, release, photos, demo, intervals, captions, wav: Path, out: Path) -> None:
@@ -483,8 +511,8 @@ def encode_fushi(beats, release, photos, demo, intervals, captions, wav: Path, o
     duration = intervals[-1][1]
     raw_masthead = (release.masthead or "").strip()
     raw_kicker = (release.kicker or "").strip()
-    shots = _build_shot_timeline(beats, photos, intervals, captions)
-    red_flags = _line_red_flags(beats, release)
+    scene_line_starts, red_flags = _match_line_starts_and_red_flags(beats, release, intervals, captions)
+    shots = _build_shot_timeline(beats, photos, intervals, scene_line_starts)
     cover_end = shots[0][1] if shots else 0.0
 
     def compose_at(moment: float, frame_idx: int) -> Image.Image:
@@ -501,13 +529,8 @@ def encode_fushi(beats, release, photos, demo, intervals, captions, wav: Path, o
         if is_cover_shot:
             frame = _render_cover_at(ph, raw_masthead, raw_kicker, u)
         else:
+            # Pure 0-frame hard cut between caricature shots (eliminates 1-frame 50/50 double-exposure ghost flash!)
             frame = _render_body_shot_at(ph, u, sh_i)
-            # Crisp 0.04s anti-pop editorial cut between body shots
-            if sh_i > 1 and (moment - t_a) < 0.04:
-                prev_ph = shots[sh_i - 1][2]
-                if prev_ph is not None:
-                    prev_fr = _render_body_shot_at(prev_ph, 1.0, sh_i - 1)
-                    frame = Image.blend(prev_fr, frame, clamp((moment - t_a) / 0.04))
 
         if not is_cover_shot:
             law_val = (beat.value or "").strip()
@@ -518,23 +541,21 @@ def encode_fushi(beats, release, photos, demo, intervals, captions, wav: Path, o
                 rgba = frame.convert("RGBA")
                 rgba.alpha_composite(card, (cx0, cy0))
                 frame = rgba.convert("RGB")
-            elif captions:
-                c_i = 0
-                for idx, cap in enumerate(captions):
-                    if moment >= cap.start or idx == 0:
-                        c_i = idx
-                    if moment < cap.end:
-                        break
-                if c_i > 0 and moment < captions[c_i].start:
-                    prev_c = captions[c_i - 1]
-                    if captions[c_i].start - prev_c.end <= 0.24 and prev_c.end > cover_end + 0.05:
-                        c_i = c_i - 1
-                cap = captions[c_i]
-                if moment >= cap.start - 0.02 and moment <= cap.end + 0.24 and cap.end > cover_end + 0.05:
-                    is_red = red_flags[c_i] if c_i < len(red_flags) else False
-                    age = max(0.0, moment - cap.start)
-                    span = max(0.10, cap.end - cap.start)
-                    _draw_fushi_caption(frame, cap.text, is_red, age, span=span)
+            elif captions and moment >= cover_end - 0.005:
+                first_body = next((i for i, cp in enumerate(captions) if cp.end > cover_end + 0.05), len(captions))
+                if first_body < len(captions):
+                    c_i = first_body
+                    for idx in range(first_body, len(captions)):
+                        if moment >= captions[idx].start - 0.005:
+                            c_i = idx
+                        else:
+                            break
+                    cap = captions[c_i]
+                    if moment <= cap.end + 0.65:
+                        is_red = red_flags[c_i] if c_i < len(red_flags) else False
+                        age = max(0.0, moment - cap.start)
+                        span = max(0.10, cap.end - cap.start)
+                        _draw_fushi_caption(frame, cap.text, is_red, age, span=span)
         return frame
 
     cover = compose_at(0.04, 1)
