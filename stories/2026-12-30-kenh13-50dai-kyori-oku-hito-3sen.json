@@ -230,14 +230,6 @@
           ]
         },
         {
-          "pick": "13-1",
-          "move": "push-in",
-          "focus": [
-            0.5,
-            0.34
-          ]
-        },
-        {
           "pick": "14-1",
           "move": "pull-back",
           "focus": [
