@@ -1,0 +1,159 @@
+{
+  "demo": false,
+  "duration_seconds": 24.33,
+  "release": {
+    "url": "",
+    "published": "2026-12-30",
+    "publisher": "宮内庁 陵墓管理資料・堺市博物館 大山古墳（仁徳天皇陵・全長486m）解説および明治5年石室崩落伝承記録",
+    "title": "【15秒テスト】ピラミッドを超える世界最大級の巨大墳墓なのに国が調査を禁じる禁足地「仁徳天皇陵」と空白の4世紀"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_00.jpg",
+      "creator": "イメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_01.jpg",
+      "creator": "イメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.jpg",
+      "creator": "イメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.jpg",
+      "creator": "イメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "仁徳天皇陵の不気味な夕暮れ空撮＋ルビ付き中央大見出しフック",
+      "headline": "",
+      "lines": [
+        "ピラミッドを超える巨大墓なのに、国が立ち入りを禁じる禁足地「仁徳天皇陵」。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ピラミッドをこえるきょだいばかなのに、くにがたちいりをきんじるきんそくち、にんとくてんのうりょう。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "明治5年の石室崩落と謎の黄金の甲冑の発見伝承",
+      "headline": "",
+      "lines": [
+        "全長486メートル、実は明治5年に崩れた石室から謎の黄金の甲冑が見つかりました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ぜんちょうよんひゃくはちじゅうろくメートル、じつはめいじごねんにくずれたせきしつからなぞのおうごんのかっちゅうがみつかりました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "宮内庁による完全封鎖と空白の4世紀の謎",
+      "headline": "",
+      "lines": [
+        "しかし直後に埋め戻され、宮内庁が完全封鎖。",
+        "消された「空白の4世紀」の秘密が眠ると囁かれます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しかしちょくごにうめもどされ、くないちょうがかんぜんふうさ。",
+        "けされたくうはくのよんせいきのひみつがねむるとささやかれます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "現代の大阪の夜景に浮かぶ巨大な闇の鍵穴",
+      "headline": "",
+      "lines": [
+        "歴史が覆るその扉は、今も大阪のど真ん中で固く閉ざされています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "れきしがくつがえるそのとびらは、いまもおおさかのどまんなかでかたくとざされています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    }
+  ]
+}
