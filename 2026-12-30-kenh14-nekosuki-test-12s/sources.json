@@ -1,0 +1,92 @@
+{
+  "demo": false,
+  "duration_seconds": 15.94,
+  "release": {
+    "url": "",
+    "published": "2026-12-30",
+    "publisher": "国土地理院 全国都道府県市区町村別面積調（岩手県15,275km²・1都3県合計13,565km²）",
+    "title": "【15秒テスト】岩手県の広さは実は「1都3県」よりデカい！？東京・神奈川・埼玉・千葉が丸ごと入る衝撃のサイズ感"
+  },
+  "photos": [],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "chiri-pulse-discovery.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "1.5秒で岩手県が東京・1都3県の上へ移動して丸ごと飲み込むフック",
+      "headline": "",
+      "lines": [
+        "岩手県って、実は東京・神奈川・埼玉・千葉を合わせたより広いんです。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "いわてけんって、じつはとうきょう、かながわ、さいたま、ちばをあわせたよりひろいんです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "上部タイトル消去＋すりガラス面積比較カード2枚",
+      "headline": "",
+      "lines": [
+        "3700万人が暮らす首都圏4つが、たった1つの県に丸ごと収まります。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "さんぜんななひゃくまんにんがくらすしゅとけんよっつが、たったひとつのけんにまるごとおさまります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "岩手県へ縦断ズーム＋新幹線ルート＋人口差すりガラスカード",
+      "headline": "",
+      "lines": [
+        "新幹線で端から端まで走っても、1時間以上かかる怪物県です。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しんかんせんで、はしからはしまではしっても、いちじかんいじょうかかるかいぶつけんです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    }
+  ]
+}
