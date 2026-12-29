@@ -2377,6 +2377,20 @@ def rekishi_problems(data: dict) -> list[str]:
 
     _chk_flag_val(rk.get("stamp_flag"), "story.rekishi.stamp_flag")
 
+    scenes_list = [s for s in (data.get("scenes") or ()) if isinstance(s, dict)]
+    d_str = str(data.get("date") or "")
+    if theme_name == "sekaishi" and len(d_str) >= 10 and d_str[:10] >= "2026-12-31" and not data.get("trial") and scenes_list:
+        sc0_lines = scenes_list[0].get("lines") or []
+        if sc0_lines:
+            l0_raw = sc0_lines[0]
+            l0_txt = (l0_raw if isinstance(l0_raw, str) else str(l0_raw.get("text") or "")).strip()
+            if len(l0_txt) > 58 or not re.search(r"(?:なぜ|どうして|いかに|のか|？|\?)", l0_txt):
+                problems.append(
+                    'scene 1, line 1: Long-02 ("rekishi" theme="sekaishi" Cinema v5.0) requires firing a 1-sentence '
+                    'direct paradox question at 0.0s (<= 58 chars, e.g. "なぜ中国史上初の統一王朝『秦』は、わずか15年で滅び去ったのか。"); '
+                    'multi-sentence preambles before the collapse question are banned'
+                )
+
     for s_i, sc in enumerate(data.get("scenes") or (), 1):
         if not isinstance(sc, dict):
             continue

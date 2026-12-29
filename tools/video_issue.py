@@ -62,39 +62,43 @@ NEWS, REMIX = "maihaianh2911-bit/japan-news-video-factory", "maihaianh2911-bit/j
 # "The 14 channels since 8/12/2026"). Channel 1 was "Hoàng gia Nhật trước Reiwa" until 11/12/2026, when the owner made it
 # 昭和の物語 ("gộp cả hai, làm 昭和の物語 đi"). The issues opened before keep their old titles and labels.
 CHANNELS = {
-    1: ("Hoàng gia Nhật & Thiên hoàng", NEWS, "b60205", "Hoàng thất & Các Thủ tướng – Chính trị gia Nhật Bản từ thời có máy ảnh đến nay (幕末・明治 1860s 〜 昭和・平成・令和: Hoàng gia, Thủ tướng, Ngoại trưởng & Quyết định lịch sử — 0% Chiến Quốc, 0% AI; Hook 0.0s bắt buộc cận mặt nhân vật nhận ra ngay + thẻ tên đỏ + câu quote nét từ frame 0 trên khung trắng magazine cx=540); dấu 皇室の物語 / 皇室秘話 / 令和の皇室 / 皇室の話題 / 昭和の秘話 / 近代史秘話 / 政治家の決断 / 日本政治秘話"),
-    2: ("Khoa học Vũ trụ & Trái Đất", NEWS, "1d76db", "Vũ trụ, Hành tinh & Thiên văn kỳ thú (宇宙と地球の衝撃科学) — video .mp4 & ảnh 4K Public Domain NASA/ESO + vòng tâm điểm & thước đo mảnh không che ảnh; khung kagaku"),
-    3: ("Cơ thể người & Não bộ", NEWS, "0f766e", "Giải mã Cơ thể người, Não bộ, Giấc ngủ & Giới hạn Sinh học (人体の衝撃科学 / 脳と睡眠の謎 / 体の不思議チェック; 0% thực phẩm K9, 0% tâm lý giao tiếp K13) — >=40% Video .mp4 sinh học/hiển vi/thực nghiệm + ảnh giải phẫu 4K Commons/NIH + sơ đồ jintai_zu + thẻ 人体データ & vòng ngắm sinh trắc; khung jintai"),
-    4: ("Động vật & Sinh vật Biển sâu", NEWS, "0f5132", "Giải mã sự thật hài hước & sinh tồn của Động vật & Sinh vật biển (おもしろ動物・深海の裏生態) — giọng trầm 青山龍星 đọc văn nói bình dân + câu cà khịa Kansai chữ Vàng; nền đen + khung Video 1080x1020 ở giữa (85-95%+ video .mp4, hook 0.0s 100% video); khung yasei"),
-    5: ("Quy luật ngầm Xã hội & Tiền bạc", NEWS, "b8860b", "Kinh tế, Thuế, Dòng tiền & Mô hình kiếm tiền thực chiến Nhật Bản (chuẩn vỏ tranh biếm họa màu nước @makotosan1.3 × ruột toán tiền Yên thật @burugori_official, 0% đạo lý lò AI) — Bìa trắng Heavy Mincho + hộp xám highlight + tranh biếm họa màu nước 9:16 zoom mượt C1 (news/fushi.py); khung fushi"),
-    6: ("Hoài niệm Shōwa & Bong Bóng", NEWS, "c5a572", "Hoài niệm & Chuyện lạ Đời sống Shōwa – Thời Bong Bóng (1955–1995: 昭和レトロ / バブル時代) — ảnh đồ vật/phố xá Shōwa thật kết hợp đại cảnh Kodachrome 9:16 30fps Living VFX, khung showa_cinema"),
-    7: ("Mẹo Ô tô & Đời sống", NEWS, "0e8a16", "Mẹo Ô tô/Bằng lái xe, Tiền điện gia dụng & Luật mới/Lừa đảo sát sườn người Nhật (chuẩn @ensutoking) — 0.0s vật thật full 9:16 + vòng/mũi tên đỏ + chữ nổ xếp tầng (vào thẳng 第3位 ở ~4.9s, 0s câu mồi), thân bài khung 1080x1350 đáy đen 17-22 cảnh nhanh + phụ đề 3 màu Đỏ-Vàng-Trắng; khung okane"),
-    8: ("Giai thoại Edo – Chiến Quốc", NEWS, "3a3a3a", "Đời sống dân thường thời Edo (江戸の暮らし: nhà trọ 長屋, vật giá, ăn uống 屋台, nghề lạ, tái chế 下肥) & Luật ngầm/Hình phạt Edo – Chiến Quốc (江戸秘録 / 江戸の裏知識) — tranh khắc gỗ ukiyo-e thật, ảnh di tích/bảo tàng, sơ đồ/bản đồ kiroku_zu (kurashi/chizu/kazu) và tranh AI cùng nét ukiyo-e bù cảnh thiếu; khung edo"),
-    9: ("Thực phẩm & Sức khỏe", NEWS, "fbca04", "Soi nhãn Thực phẩm Siêu thị, Phụ gia & Ăn đúng sống thọ tuổi 40+ (食と健康の裏知識) — ~50% Video B-roll thực phẩm + ~50% ảnh hàng Nhật thật + thẻ soi nhãn 原材料チェック; khung shoku"),
-    10: ("Đền chùa & Lễ nghi Nhật", NEWS, "0052cc", "Bí ẩn Lịch sử Cấm kỵ, Cổ vật (オーパーツ) & Đất cấm Nhật Bản (chuẩn @yofukashi_misuteri 夜更かしミステリー) — điện ảnh tối 9:16 100% full-bleed zoom mượt warpAffine + 中央大見出し đỏ huyết #E11D24 kèm Furigana ルビ trắng nét + phụ đề Shippori Mincho không hộp đen (news/misuteri.py); khung misuteri"),
-    11: ("Du lịch – Phương tiện & Thế giới", NEWS, "0b4f8a", "Bí ẩn Bản đồ Thế giới, Ảo giác Mercator & Địa chính trị Quốc tế (chuẩn @nekosukizugi World Map) — bản đồ vệ tinh thế giới tối + đường biên giới quốc gia nét + huy hiệu quốc kỳ chính chủ sắc nét (flag/flags) trên map_labels & thẻ kính mờ frosted-glass + kéo/so sánh diện tích quốc gia tỷ lệ cầu thật (geodesic km², news/chiri.py scope=world); khung chiri"),
-    12: ("Tâm lý Vợ chồng & Gia đình", NEWS, "006b75", "Tâm lý thực chiến Gia đình, Vợ chồng & Quan hệ người trưởng thành Nhật Bản (chuẩn @shinrinomado, docs/KENH-12-KOTOBA.md) — Scene 1 mở trang sách dọc 縦書き (kotoba_book_base.jpg) zoom +24.5% đọc trọn tiêu đề + thân bài đa góc máy anime màu nước sáng tràn khung 9:16 (+21.5..+24.5% camera motion, chuyển cảnh 暗転) + phụ đề trắng tuyết #FFFFFF Mincho 50px chính tâm cy=960 tách nhịp thở ngắn; khung kotoba"),
-    13: ("Tâm lý người trưởng thành", NEWS, "d11f1f", "Tâm lý Gia đình, Vợ chồng, Cha mẹ già & Con cái trưởng thành Nhật Bản (実家・親子・夫婦・50代からの家族心理, chuẩn @true_minty × @de.lyogolyogo1) — hình ảnh 35mm tả thực điện ảnh gia đình Nhật đời thường 9:16 + Thẻ Washi Đỉnh Cảnh 1 + Pill Washi Đáy Cảnh Kết; khung otona"),
-    14: ("Bí ẩn Bản đồ & Địa lý", NEWS, "4b0082", "Bản đồ vệ tinh 47 tỉnh Nhật Bản chuẩn @nekosukizugi — nền vệ tinh tối + biển đêm sâu + polygon nổi khối 3D tách vùng/kéo tỉnh đè so kích thước ngay giây 1.5 + tự ẩn tiêu đề trên sau Cảnh 1 + thẻ kính mờ frosted-glass (0% ảnh vuông Wikipedia che bản đồ); khung chiri"),
+    1: ("Hoàng thất & Chính trị gia Nhật", NEWS, "b60205", "Hoàng thất & Các Thủ tướng – Chính trị gia Nhật Bản từ thời có máy ảnh đến nay (1860s–2020s: 0% Chiến Quốc, 0% AI; Mở 0.0s cận mặt nhân vật nhận ra ngay + thẻ định danh đỏ era + câu dẫn dựng xung đột quyền lực nghẹt thở -> tung quote nguyên văn làm đòn knock-out ở Cảnh 2/3); dấu 皇室の物語 / 皇室秘話 / 令和の皇室 / 皇室の話題 / 昭和の秘話 / 近代史秘話 / 政治家の決断 / 日本政治秘話"),
+    2: ("Khoa học Vũ trụ & Trái Đất", NEWS, "1d76db", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP] Chỉ giữ mã kênh lịch sử để đối soát phiếu cũ trước 29/12/2026"),
+    3: ("Cơ thể người & Não bộ", NEWS, "0f766e", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP] Chỉ giữ mã kênh lịch sử để đối soát phiếu cũ trước 29/12/2026"),
+    4: ("Động vật & Sinh vật Biển sâu", NEWS, "0f5132", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP] Chỉ giữ mã kênh lịch sử để đối soát phiếu cũ trước 29/12/2026"),
+    5: ("Kinh tế & Thuế Nhật thực chiến", NEWS, "b8860b", "Kinh tế, Thuế, BHXH & Toán dòng tiền Yên thật Nhật Bản (vỏ bìa trắng Heavy Mincho + hộp xám highlight + tranh biếm họa màu nước @makotosan1.3, >=3 con số Yên/% thật, 0% đạo lý lò AI; news/fushi.py); khung fushi"),
+    6: ("Hoài niệm Shōwa & Bong Bóng", NEWS, "c5a572", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP] Chỉ giữ mã kênh lịch sử để đối soát phiếu cũ trước 29/12/2026"),
+    7: ("Mẹo Ô tô & Đời sống", NEWS, "0e8a16", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP] Chỉ giữ mã kênh lịch sử để đối soát phiếu cũ trước 29/12/2026"),
+    8: ("Giai thoại Edo – Chiến Quốc", NEWS, "3a3a3a", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP] Chỉ giữ mã kênh lịch sử để đối soát phiếu cũ trước 29/12/2026"),
+    9: ("Thực phẩm & Sức khỏe", NEWS, "fbca04", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP] Chỉ giữ mã kênh lịch sử để đối soát phiếu cũ trước 29/12/2026"),
+    10: ("Bí ẩn Lịch sử & Đất cấm Nhật Bản", NEWS, "0052cc", "Bí ẩn Lịch sử Cấm kỵ, Cổ vật (オーパーツ) & Đất cấm Nhật Bản (chuẩn @yofukashi_misuteri, Subject-First Hook nổ tên chủ thể ngay 0.0–1.8s) — điện ảnh tối 9:16 zoom +30% warpAffine + sương đêm/tàn lửa + 中央大見出し đỏ huyết #E11D24 kèm Furigana ルビ (news/misuteri.py); khung misuteri"),
+    11: ("Bí ẩn Bản đồ Thế giới", NEWS, "0b4f8a", "Bí ẩn Bản đồ Thế giới, Ảo giác Mercator & Địa chính trị Quốc tế (chuẩn @nekosukizugi World Map) — bản đồ vệ tinh thế giới tối + 250 quốc kỳ offline (world_flags.zip) trên map_labels & glass_cards + kéo quốc gia tỷ lệ cầu thật geodesic km² (0% ảnh vuông Wikipedia; news/chiri.py scope=world); khung chiri"),
+    12: ("Triết lý Sách mở & Chữa lành", NEWS, "006b75", "Tâm lý thực chiến & Chữa lành qua Trang sách mở chữ dọc 縦書き (chuẩn @shinrinomado, giọng aivis:まお/おちつき) — Scene 1 mở trang sách zoom +24.5% giữ tới hết câu tiêu đề + >=18 góc máy anime màu nước sáng tràn 9:16 (+22..26% motion, chuyển cảnh 暗転; news/kotoba.py); khung kotoba"),
+    13: ("Tâm lý Gia đình & Vợ chồng", NEWS, "d11f1f", "Tâm lý Gia đình, Vợ chồng lâu năm & Cha mẹ – Con cái trưởng thành Nhật Bản (実家・親子・熟年夫婦) — nhiếp ảnh tả thực 35mm gia đình Nhật 9:16 mượt warpAffine + Thẻ Washi Đỉnh Cảnh 1 + Pill Washi Đáy Cảnh Kết (news/kotoba.py); khung otona"),
+    14: ("Bí ẩn Bản đồ Nhật Bản", NEWS, "4b0082", "Bản đồ vệ tinh tối 47 tỉnh thành Nhật Bản chuẩn @nekosukizugi — polygon nổi khối 3D kéo tỉnh đè so kích thước thật ở 1.5s + glass_cards & cross_section + tự ẩn tiêu đề trên sau Cảnh 1 (0% ảnh vuông Wikipedia; news/chiri.py scope=japan); khung chiri"),
+    15: ("Bước ngoặt Lịch sử Nhật Bản (Long 16:9)", NEWS, "8b1e1e", "Phim tài liệu Lịch sử Nhật Bản 16:9 (1920x1080, 7.5–8.5 phút, 8分でわかる日本史, VOICEVOX:青山龍星 ~360 chữ/phút) — Sumi-Black + Vermilion + Gold, 1 cú trượt +30% liền mạch/ảnh, sa bàn 3D GSI DEM gắn cờ JP/MAKOTO/KINKI, phụ đề Furigana ルビ + bìa dọc 9:16 cận mặt (news/rekishi.py theme=nihonshi); khung rekishi"),
+    16: ("Đại chiến & Đế chế Thế giới (Long 16:9)", NEWS, "1e3a5f", "Phim tài liệu Chiến tranh hiện đại & Đế chế Thế giới sụp đổ 16:9 (1920x1080, 7.5–8.5 phút, 8分でわかる世界史, aivis:まお/おちつき ~355 chữ/phút) — Mở 0.0s bằng 1 câu hỏi nghịch lý trực diện, Midnight-Navy + Amber-Bronze, ảnh NARA + sa bàn 3D toàn cầu gắn 250 quốc kỳ ISO + bìa dọc 9:16 cận mặt (news/rekishi.py theme=sekaishi); khung rekishi"),
 }
-# All 14 production accounts active as of 16/12/2026 (channel 11 revived as tabi; channel 3 revived as jintai).
-RETIRED = set()
-FOCUS = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14}
+# Cinema v5.0 (29/12/2026): 9 active self-built content channels (7 Short + 2 Long 16:9); 7 old trivia channels retired (5 accounts converted to Reup pipeline).
+RETIRED = {2, 3, 4, 6, 7, 8, 9}
+FOCUS = {1, 5, 10, 11, 12, 13, 14, 15, 16}
 MAKES = {
-    1: ("magazine", "khung tuần san nền trắng magazine chính tâm cx=540 (ảnh 1080x1000 trên cận mặt nhân vật nhận ra ngay ở 0.0s + thẻ định danh đỏ + quote/phụ đề đen-đỏ #c8102e hiện nét 100% từ frame 0, 0% AI, 0% Chiến Quốc) + giọng Nam trầm 青山龍星 1.16x"),
-    2: ("kagaku", "video .mp4 & ảnh 4K Public Domain NASA/ESO + vòng khoanh tâm điểm & thước đo mảnh không che ảnh"),
-    3: ("jintai", ">=40% Video .mp4 (mở 0.0s 100% Video/sơ đồ động) + ảnh giải phẫu/hiển vi 4K Commons/NIH + chữ MPLUS1p-Black trên nền jintai_shade + thẻ 人体データ & vòng ngắm sinh trắc tùy chọn"),
-    4: ("yasei", "nền đen + khung Video 1080x1020 ở giữa (85-95%+ video .mp4 Commons/NOAA, hook 0.0s 100% video) + chữ tròn Trắng trên / Vàng cà khịa dưới (news/yasei.py)"),
-    5: ("fushi", "Bìa trắng Heavy Mincho + hộp xám highlight + tranh biếm họa màu nước châm biếm 9:16 zoom C1 mượt + phụ đề Mincho trắng/đỏ phát sáng, kịch bản toán tiền Yên/thuế thật Nhật Bản (news/fushi.py)"),
-    6: ("showa_cinema", "ảnh đồ vật/phố xá Shōwa–Bubble thật + đại cảnh 9:16 màu phim Kodachrome 30fps Living VFX (news/kotoba.py)"),
-    7: ("okane", "0.0s vật thật full 9:16 + vòng/mũi tên đỏ + chữ nổ xếp tầng (vào thẳng 第3位 ở ~4.9s) + thân bài 1080x1350 đáy đen 17-22 cảnh nhanh + phụ đề 3 màu MPLUS1p-Black (news/okane.py)"),
-    8: ("edo", "tranh khắc gỗ ukiyo-e / emaki thật (jps:, wiki:) + sơ đồ đời sống/vật giá/bản đồ kiroku_zu (kurashi/chizu/kazu) + ảnh di tích/bảo tàng + thẻ 江戸史料"),
-    9: ("shoku", "~50% Video B-roll thực phẩm thật + ~50% ảnh hàng Nhật thật + thẻ soi nhãn mặt sau 原材料チェック"),
-    10: ("misuteri", "điện ảnh tối 9:16 lịch sử cấm kỵ/cổ vật @yofukashi_misuteri + 中央大見出し đỏ huyết #E11D24 kèm Furigana ルビ + phụ đề Shippori Mincho không hộp đen (news/misuteri.py)"),
-    11: ("chiri", "bản đồ vệ tinh thế giới tối @nekosukizugi (scope=world, Natural Earth 50m) + huy hiệu quốc kỳ sắc nét (world_flags.zip) + kéo quốc gia tỷ lệ cầu thật geodesic km² + thẻ kính mờ frosted-glass (news/chiri.py)"),
-    12: ("kotoba", "Scene 1 trang sách mở chữ dọc 縦書き (kotoba_book_base.jpg) zoom +24.5% đọc trọn tiêu đề + >=18 góc máy anime màu nước sáng tràn 9:16 (+21.5..+24.5% motion, chuyển cảnh 暗転) + phụ đề trắng tuyết Mincho 50px tại cy=960 + giọng nữ aivis:まお/おちつき speed 1.15x (news/kotoba.py)"),
-    13: ("otona", "hình ảnh 35mm tả thực điện ảnh gia đình/vợ chồng/cha mẹ Nhật 9:16 zoom C1 mượt + Thẻ Washi Đỉnh Cảnh 1 + phụ đề Mincho cố định không giật (news/kotoba.py)"),
-    14: ("chiri", "bản đồ vệ tinh tối @nekosukizugi + polygon nổi khối 3D kéo/tách vùng ở 1.5s + thẻ kính mờ frosted-glass + tự tắt tiêu đề trên sau Cảnh 1 (news/chiri.py)"),
+    1: ("magazine", "khung tuần san nền trắng magazine cx=540 (0.0s cận mặt nhân vật nhận ra ngay + thẻ định danh đỏ era + câu dẫn dựng xung đột quyền lực -> tung quote knock-out ở Cảnh 2/3, 0% AI, 0% Chiến Quốc) + VOICEVOX:青山龍星 1.16x"),
+    2: ("kagaku", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP]"),
+    3: ("jintai", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP]"),
+    4: ("yasei", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP]"),
+    5: ("fushi", "Bìa trắng Heavy Mincho + hộp xám highlight + tranh biếm họa màu nước @makotosan1.3 zoom C1 mượt + toán tiền Yên/thuế thật Nhật Bản (news/fushi.py)"),
+    6: ("showa_cinema", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP]"),
+    7: ("okane", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP]"),
+    8: ("edo", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP]"),
+    9: ("shoku", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP]"),
+    10: ("misuteri", "điện ảnh tối 9:16 @yofukashi_misuteri zoom +30% warpAffine + sương đêm/tàn lửa + 中央大見出し đỏ huyết #E11D24 kèm Furigana ルビ + Subject-First Hook (news/misuteri.py)"),
+    11: ("chiri", "bản đồ vệ tinh thế giới tối @nekosukizugi (scope=world) + 250 quốc kỳ offline (world_flags.zip) + kéo quốc gia tỷ lệ cầu thật geodesic km² + glass_cards (news/chiri.py)"),
+    12: ("kotoba", "Scene 1 trang sách mở chữ dọc 縦書き zoom +24.5% giữ hết câu tiêu đề + >=18 góc máy anime màu nước sáng tràn 9:16 (+22..26% motion, 暗転) + aivis:まお/おちつき 1.15x (news/kotoba.py)"),
+    13: ("otona", "nhiếp ảnh 35mm tả thực gia đình/vợ chồng/cha mẹ Nhật 9:16 warpAffine mượt + Thẻ Washi Đỉnh Cảnh 1 + Pill Washi Đáy Cảnh Kết (news/kotoba.py)"),
+    14: ("chiri", "bản đồ vệ tinh tối 47 tỉnh Nhật @nekosukizugi (scope=japan) + polygon 3D kéo tỉnh đè ở 1.5s + glass_cards & cross_section + tự tắt tiêu đề trên sau Cảnh 1 (news/chiri.py)"),
+    15: ("rekishi", "phim tài liệu lịch sử Nhật Bản 16:9 (1920x1080, 7.5–8.5 phút, theme=nihonshi) + 1 cú trượt +30%/ảnh + sa bàn 3D GSI DEM gắn cờ JP/MAKOTO/KINKI + Furigana ルビ + bìa dọc 9:16 (news/rekishi.py)"),
+    16: ("rekishi", "phim tài liệu đại chiến & đế chế thế giới 16:9 (1920x1080, 7.5–8.5 phút, theme=sekaishi) + mở 0.0s câu hỏi nghịch lý + ảnh NARA + sa bàn 3D toàn cầu gắn 250 quốc kỳ ISO + bìa dọc 9:16 (news/rekishi.py)"),
 }
 
 # Channel 1 is pure Imperial & Shōwa Emperor decisions; Channel 3 is Human Body & Brain (jintai); Channel 4 is Wildlife (yasei).
@@ -114,11 +118,12 @@ SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1}, "�
 SEALED_CHANNELS = {1}   # channel 1 requires an Imperial seal; channels 2..14 each have dedicated FRAMES
 FRAMES = {"koshitsu": {1}, "kagaku": {2}, "jintai": {3}, "yasei": {4}, "fushi": {5, 14}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "showa_cinema": {6},
           "okane": {7}, "bbs": {7}, "edo": {8}, "shoku": {9}, "showa": {9}, "jinja": {10}, "misuteri": {10}, "tabi": {11},
-          "2ch": {12}, "kotoba": {12}, "neon": {13}, "otona": {13}, "chiri": {11, 14}}
+          "2ch": {12}, "kotoba": {12}, "neon": {13}, "otona": {13}, "chiri": {11, 14}, "rekishi": {15, 16}}
 SPLIT = "2026-12-04"    # the seal of channel 1 is asked for since that day
-K1_MAGAZINE_FROM = "2026-12-16"   # channel 1 locks strictly to the "magazine" frame from 16/12/2026 (and locks strictly to "koshitsu" from 28/12/2026)
+K1_MAGAZINE_FROM = "2026-12-16"   # channel 1 locks strictly to the "magazine" frame from 16/12/2026
 K1_KOSHITSU_FROM = "2026-12-28"
 CINEMA_V3_FROM = "2026-12-23"
+CINEMA_V5_FROM = "2026-12-31"
 BUSY = {NEWS: "jnews-busy", REMIX: "remix-busy"}
 EXTRA = {NEWS: ["jnews"], REMIX: ["remix"]}   # the kind label of each repo's issues
 FOOTER = ""
@@ -232,7 +237,13 @@ def kind_problems(story, name, number, repo):
     dated = re.search(r"\d{4}-\d{2}-\d{2}", name)
     story_date = story.get("date") if isinstance(story.get("date"), str) else (dated[0] if dated else "")
     v3 = story_date >= CINEMA_V3_FROM
-    allowed_k1 = ("magazine", "koshitsu") if story_date >= K1_KOSHITSU_FROM else (("magazine", "story", "koshitsu") if v3 else ("magazine", "koshitsu"))
+    v5 = story_date >= CINEMA_V5_FROM
+    if v5 and not story.get("trial") and number in RETIRED:
+        hard.append((
+            f"channel {number} ({CHANNELS[number][0]}) was retired on 29/12/2026 (Cinema v5.0) and converted to Reup; active self-built channels are {sorted(FOCUS)}",
+            f"kênh {number} ({CHANNELS[number][0]}) đã dừng tự xây từ 29/12/2026 (chuyển sang Reup); chỉ mở phiếu cho các kênh tự xây {sorted(FOCUS)}",
+        ))
+    allowed_k1 = ("magazine",) if v5 else (("magazine", "koshitsu") if story_date >= K1_KOSHITSU_FROM else (("magazine", "story", "koshitsu") if v3 else ("magazine", "koshitsu")))
     if number == 1 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") not in allowed_k1:
         hard.append((f'channel 1 requires "style" in {allowed_k1!r} (got {story.get("style")!r})',
                      f'kênh 1 bắt buộc dùng khung {allowed_k1!r} (hiện là {story.get("style")!r})'))
@@ -328,10 +339,22 @@ def kind_problems(story, name, number, repo):
         if story.get("style") == "2ch" and (story.get("kicker") or "").strip() not in ("2chスカッと", "家族の修羅場", "遺産相続スカッと"):
             hard.append((f'channel 12 ("2ch") requires "kicker" in 2chスカッと / 家族の修羅場 / 遺産相続スカッと (got {story.get("kicker")!r})',
                          f'kênh 12 ("2ch") bắt buộc gắn con dấu 2chスカッと / 家族の修羅場 / 遺産相続スカッと (hiện là {story.get("kicker")!r})'))
-    allowed_k13 = ("otona", "neon") if v3 else ("neon",)
+    allowed_k13 = ("otona",) if v5 else (("otona", "neon") if v3 else ("neon",))
     if number == 13 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") not in allowed_k13:
         hard.append((f'channel 13 requires "style" in {allowed_k13!r} (got {story.get("style")!r})',
                      f'kênh 13 bắt buộc dùng khung {allowed_k13!r} (hiện là {story.get("style")!r})'))
+    if number == 15 and not story.get("trial"):
+        rek15 = story.get("rekishi") if isinstance(story.get("rekishi"), dict) else {}
+        th15 = str(rek15.get("theme") or "nihonshi").strip().lower()
+        if story.get("style") != "rekishi" or th15 != "nihonshi":
+            hard.append((f'channel 15 (Long-01 Japanese History 16:9) requires "style": "rekishi" with theme="nihonshi" (got style={story.get("style")!r}, theme={th15!r})',
+                         f'kênh 15 (Long-01 Lịch sử Nhật 16:9) bắt buộc dùng "style": "rekishi" và theme="nihonshi"'))
+    if number == 16 and not story.get("trial"):
+        rek16 = story.get("rekishi") if isinstance(story.get("rekishi"), dict) else {}
+        th16 = str(rek16.get("theme") or "").strip().lower()
+        if story.get("style") != "rekishi" or th16 != "sekaishi":
+            hard.append((f'channel 16 (Long-02 World History 16:9) requires "style": "rekishi" with theme="sekaishi" (got style={story.get("style")!r}, theme={th16!r})',
+                         f'kênh 16 (Long-02 Lịch sử Thế giới 16:9) bắt buộc dùng "style": "rekishi" và theme="sekaishi"'))
     if story.get("channel") == "k10":
         hard.append(("it is a story of the British-royal engine (k10), a kind that stopped on 8/12/2026",
                      "đây là kịch bản của máy dựng Hoàng gia Anh (k10), dạng đã dừng ngày 8/12/2026"))
@@ -461,7 +484,7 @@ def main(argv):
         deliver(argv[1], argv[2])
         return
     if argv[:1] == ["--list"]:
-        print("★ = 14 kênh vận hành chính thức (chốt 16/12/2026; mở đủ 14/14 kênh): " + ", ".join(map(str, sorted(FOCUS))) + "\n")
+        print("★ = 9 kênh tự xây Content Cinema v5.0 (7 Short 9:16 + 2 Long 16:9; 5 kênh còn lại chạy qua reup_dispatch.py): " + ", ".join(map(str, sorted(FOCUS))) + "\n")
         for number, (name, repo, _, about) in sorted(CHANNELS.items()):
             frame, material = MAKES[number]
             where = "repo news " if repo == NEWS else "repo remix"
@@ -477,7 +500,7 @@ def main(argv):
         sys.exit(__doc__)
     number, japanese, vietnamese = int(argv[0]), argv[1], argv[2]
     if number not in CHANNELS:
-        sys.exit(f"there is no channel {number}: the channels are 1–14 (python tools/video_issue.py --list)")
+        sys.exit(f"there is no channel {number}: the channels are 1–16 (python tools/video_issue.py --list)")
     if number in RETIRED:
         sys.exit(f"channel {number} ({CHANNELS[number][0]}) is retired: only the active channels {sorted(FOCUS)} open new issues")
     if not japanese.strip() or not vietnamese.strip():

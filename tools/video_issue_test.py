@@ -36,18 +36,19 @@ def main():
     edo_hist = story("江戸時代には、罪人たちが泣いて震えた刑罰がありました。", style="edo", kicker="江戸秘録")
     film = story("愛子さまは静かに微笑まれました。", style="band")
     checks = [
-        # the table: 14 active production channels, all consolidated in the news repo since 16/12/2026
-        (sorted(tool.CHANNELS) == list(range(1, 15)), "the table has channels 1 to 14"),
-        (sorted(tool.MAKES) == list(range(1, 15)), "every channel has its frame and material for --list"),
-        (tool.RETIRED == set(), "all 14 channels are active as of 16/12/2026 (channels 3 and 11 reactivated)"),
-        (tool.FOCUS == set(range(1, 15)), "all 14 active accounts are locked"),
-        (tool.FOCUS & tool.RETIRED == set() and len(tool.FOCUS) == 14, "14 active + 0 retired = 14"),
+        # the table: Cinema v5.0 (29/12/2026) — 9 active self-built content channels (7 Short + 2 Long 16:9) + 7 retired self-built channels
+        (sorted(tool.CHANNELS) == list(range(1, 17)), "the table has channels 1 to 16 (including Long-01=15 & Long-02=16)"),
+        (sorted(tool.MAKES) == list(range(1, 17)), "every channel has its frame and material for --list"),
+        (tool.RETIRED == {2, 3, 4, 6, 7, 8, 9}, "7 old trivia self-built channels are retired in Cinema v5.0 (converted to Reup)"),
+        (tool.FOCUS == {1, 5, 10, 11, 12, 13, 14, 15, 16}, "9 active self-built content accounts (7 Short + 2 Long 16:9) are locked"),
+        (tool.FOCUS & tool.RETIRED == set() and len(tool.FOCUS) + len(tool.RETIRED) == 16, "9 active + 7 retired = 16"),
         (all(entry[1] == NEWS for entry in tool.CHANNELS.values()), "all channels are consolidated in the news repo"),
-        (tool.CHANNELS[1][0] == "Hoàng gia Nhật & Thiên hoàng", "channel 1 is Hoàng gia Nhật & Thiên hoàng"),
-        (tool.CHANNELS[3][0] == "Cơ thể người & Não bộ", "channel 3 is Cơ thể người & Não bộ"),
-        (tool.CHANNELS[4][0] == "Động vật & Sinh vật Biển sâu", "channel 4 is Động vật & Sinh vật Biển sâu"),
-        (tool.CHANNELS[11][0] == "Du lịch – Phương tiện & Thế giới", "channel 11 is Du lịch – Phương tiện & Thế giới"),
-        (len({entry[0] for entry in tool.CHANNELS.values()}) == 14, "no two channels share a name"),
+        (tool.CHANNELS[1][0] == "Hoàng thất & Chính trị gia Nhật", "channel 1 is Hoàng thất & Chính trị gia Nhật"),
+        (tool.CHANNELS[10][0] == "Bí ẩn Lịch sử & Đất cấm Nhật Bản", "channel 10 is Bí ẩn Lịch sử & Đất cấm Nhật Bản"),
+        (tool.CHANNELS[11][0] == "Bí ẩn Bản đồ Thế giới", "channel 11 is Bí ẩn Bản đồ Thế giới"),
+        (tool.CHANNELS[15][0] == "Bước ngoặt Lịch sử Nhật Bản (Long 16:9)", "channel 15 is Long-01 Japanese History 16:9"),
+        (tool.CHANNELS[16][0] == "Đại chiến & Đế chế Thế giới (Long 16:9)", "channel 16 is Long-02 World History 16:9"),
+        (len({entry[0] for entry in tool.CHANNELS.values()}) == 16, "no two channels share a name"),
         (all(len(f"Kênh {n}: {entry[3]}"[:100]) > 20 for n, entry in tool.CHANNELS.items()), "every channel says what it makes"),
         (tool.FOOTER == "", "Claude footer is removed"),
         # issue titles: the name of today, and older names of the same account
@@ -61,32 +62,36 @@ def main():
          "older channel-11 Review phim B issues remain recognized as channel 11"),
         (tool.channel_of("[1. 昭和の物語] x — y") == 1 and not tool.named_now("[1. 昭和の物語] x — y", 1),
          "older channel-1 昭和の物語 issues remain recognized as channel 1"),
+        (tool.channel_of("[1. Hoàng gia Nhật & Thiên hoàng] x — y") == 1 and not tool.named_now("[1. Hoàng gia Nhật & Thiên hoàng] x — y", 1),
+         "older channel-1 Hoàng gia Nhật & Thiên hoàng issues remain recognized as channel 1"),
         (tool.channel_of("[4. 昭和の物語] x — y") == 4 and not tool.named_now("[4. 昭和の物語] x — y", 4),
          "older channel-4 昭和の物語 issues remain recognized as channel 4"),
-        (tool.channel_of("[Tin Nhật] x") is None and tool.channel_of("[15. x] y") is None, "no channel in other titles"),
+        (tool.channel_of("[Tin Nhật] x") is None and tool.channel_of("[17. x] y") is None, "no channel in other titles"),
         (tool.named_now("[7. Mẹo Ô tô & Đời sống] x — y", 7), "the name of today is known as such"),
         (not tool.named_now("[7. Tiền bạc & Chế độ] x — y", 7), "previous Tiền bạc & Chế độ name is recognized as older"),
         (not tool.named_now("[7. Truyện bảng tin] x — y", 7), "an older name is known as older"),
-        (tool.title_of(1, "題", "ý") == "[1. Hoàng gia Nhật & Thiên hoàng] 題 — ý", "channel 1 writes its imperial & emperor title"),
-        (tool.title_of(2, "題", "ý") == "[2. Khoa học Vũ trụ & Trái Đất] 題 — ý", "channel 2 writes its space & Earth science title"),
-        (tool.title_of(3, "題", "ý") == "[3. Cơ thể người & Não bộ] 題 — ý", "channel 3 writes its human body & brain title"),
-        (tool.title_of(4, "題", "ý") == "[4. Động vật & Sinh vật Biển sâu] 題 — ý", "channel 4 writes its wildlife & deep-sea title"),
-        (tool.title_of(5, "題", "ý") == "[5. Quy luật ngầm Xã hội & Tiền bạc] 題 — ý", "channel 5 writes its hidden society rules title"),
-        (tool.title_of(7, "題", "ý") == "[7. Mẹo Ô tô & Đời sống] 題 — ý", "channel 7 writes its car & everyday lifehack title"),
+        (tool.title_of(1, "題", "ý") == "[1. Hoàng thất & Chính trị gia Nhật] 題 — ý", "channel 1 writes its Cinema v5.0 imperial & politician title"),
+        (tool.title_of(2, "題", "ý") == "[2. Khoa học Vũ trụ & Trái Đất] 題 — ý", "channel 2 keeps its historical label"),
+        (tool.title_of(3, "題", "ý") == "[3. Cơ thể người & Não bộ] 題 — ý", "channel 3 keeps its historical label"),
+        (tool.title_of(4, "題", "ý") == "[4. Động vật & Sinh vật Biển sâu] 題 — ý", "channel 4 keeps its historical label"),
+        (tool.title_of(5, "題", "ý") == "[5. Kinh tế & Thuế Nhật thực chiến] 題 — ý", "channel 5 writes its Cinema v5.0 economy & tax title"),
+        (tool.title_of(7, "題", "ý") == "[7. Mẹo Ô tô & Đời sống] 題 — ý", "channel 7 keeps its historical label"),
         (tool.channel_of("[5. Cổ tích & Truyền thuyết] x — y") == 5
          and not tool.named_now("[5. Cổ tích & Truyền thuyết] x — y", 5),
          "older channel-5 folklore issues remain recognized as channel 5"),
-        (tool.title_of(8, "題", "ý") == "[8. Giai thoại Edo – Chiến Quốc] 題 — ý", "channel 8 writes its Edo–Sengoku title"),
+        (tool.title_of(8, "題", "ý") == "[8. Giai thoại Edo – Chiến Quốc] 題 — ý", "channel 8 keeps its historical label"),
         (tool.channel_of("[8. Chuyện người nổi tiếng thế giới] x — y") == 8
          and not tool.named_now("[8. Chuyện người nổi tiếng thế giới] x — y", 8),
          "older channel-8 issues are recognized as older"),
-        (tool.title_of(9, "題", "ý") == "[9. Thực phẩm & Sức khỏe] 題 — ý", "channel 9 writes its food & health title"),
-        (tool.title_of(10, "題", "ý") == "[10. Đền chùa & Lễ nghi Nhật] 題 — ý", "channel 10 writes its Shinto shrine title"),
-        (tool.title_of(11, "題", "ý") == "[11. Du lịch – Phương tiện & Thế giới] 題 — ý", "channel 11 writes its travel, transit & world title"),
-        (tool.title_of(6, "題", "ý") == "[6. Hoài niệm Shōwa & Bong Bóng] 題 — ý", "channel 6 writes its Shōwa & Bubble nostalgia title"),
-        (tool.title_of(12, "題", "ý") == "[12. Tâm lý Vợ chồng & Gia đình] 題 — ý", "channel 12 writes its marital & family psychology title"),
-        (tool.title_of(13, "題", "ý") == "[13. Tâm lý người trưởng thành] 題 — ý", "channel 13 writes its adult psychology title"),
-        (tool.title_of(14, "題", "ý") == "[14. Bí ẩn Bản đồ & Địa lý] 題 — ý", "channel 14 writes its geography mystery title"),
+        (tool.title_of(9, "題", "ý") == "[9. Thực phẩm & Sức khỏe] 題 — ý", "channel 9 keeps its historical label"),
+        (tool.title_of(10, "題", "ý") == "[10. Bí ẩn Lịch sử & Đất cấm Nhật Bản] 題 — ý", "channel 10 writes its Cinema v5.0 dark mystery title"),
+        (tool.title_of(11, "題", "ý") == "[11. Bí ẩn Bản đồ Thế giới] 題 — ý", "channel 11 writes its Cinema v5.0 world map title"),
+        (tool.title_of(6, "題", "ý") == "[6. Hoài niệm Shōwa & Bong Bóng] 題 — ý", "channel 6 keeps its historical label"),
+        (tool.title_of(12, "題", "ý") == "[12. Triết lý Sách mở & Chữa lành] 題 — ý", "channel 12 writes its Cinema v5.0 open-book healing title"),
+        (tool.title_of(13, "題", "ý") == "[13. Tâm lý Gia đình & Vợ chồng] 題 — ý", "channel 13 writes its Cinema v5.0 family psychology title"),
+        (tool.title_of(14, "題", "ý") == "[14. Bí ẩn Bản đồ Nhật Bản] 題 — ý", "channel 14 writes its Cinema v5.0 domestic Japan map title"),
+        (tool.title_of(15, "題", "ý") == "[15. Bước ngoặt Lịch sử Nhật Bản (Long 16:9)] 題 — ý", "channel 15 writes its Long-01 Japanese history 16:9 title"),
+        (tool.title_of(16, "題", "ý") == "[16. Đại chiến & Đế chế Thế giới (Long 16:9)] 題 — ý", "channel 16 writes its Long-02 world history 16:9 title"),
         (tool.story_name("stories/2026-12-14-x.json") == "2026-12-14-x", "a story's name is its file's"),
         # channel 1 holds all Imperial seals; channel 4 holds 野生と深海の謎 / 生き物の衝撃科学 (& legacy 昭和の物語); K5 & K8 have their seals
         (tool.SEALS["皇室の物語"] == {1} and tool.SEALS["皇室の話題"] == {1}
@@ -126,7 +131,7 @@ def main():
         # the frames made for dedicated channels
         (tool.FRAMES == {"koshitsu": {1}, "kagaku": {2}, "jintai": {3}, "yasei": {4}, "fushi": {5, 14}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "showa_cinema": {6},
                          "okane": {7}, "bbs": {7}, "edo": {8}, "shoku": {9}, "showa": {9}, "jinja": {10}, "misuteri": {10}, "tabi": {11},
-                         "2ch": {12}, "kotoba": {12}, "neon": {13}, "otona": {13}, "chiri": {11, 14}},
+                         "2ch": {12}, "kotoba": {12}, "neon": {13}, "otona": {13}, "chiri": {11, 14}, "rekishi": {15, 16}},
          "dedicated frames guard all specialized channels"),
         (not stops(kagaku, 2) and stops(kagaku, 6) and stops(kagaku, 14), "kagaku is channel 2's"),
         (not stops(jintai, 3) and stops(jintai, 9) and stops(jintai, 13), "jintai is channel 3's"),
@@ -3696,7 +3701,7 @@ def main():
         "music": {"pick": "1-1", "volume": 0.42},
         "scenes": [
             {"misuteri": {"lead": "国が調査を禁じる禁足地", "title": "仁徳天皇陵", "ruby": [["仁徳天皇陵", "にんとくてんのうりょう"]]},
-             "lines": [{"text": "ピラミッドを超える巨大墓なのに、立ち入りを禁じる禁足地「仁徳天皇陵」。", "say": "ピラミッドをこえるきょだいばかなのに、たちいりをきんじるきんそくち、にんとくてんのうりょう。"}]},
+             "lines": [{"text": "日本最大の禁足地「仁徳天皇陵」。ピラミッドを超える巨大墓なのに今も立ち入りが禁じられている。", "say": "にほんさいだいのきんそくち、にんとくてんのうりょう。ピラミッドをこえるきょだいばかなのにいまもたちいりがきんじられている。"}]},
             *[{"lines": [
                 {"text": f"全長{480 + i}メートルの敷地には今も調査が許されない謎の石室が眠る。", "say": "ぜんちょうよんひゃくはちじゅうろくメートルのしきちにはいまもちょうさがゆるされないなぞのせきしつがねむる。"},
                 {"text": f"明治{i + 1}年の記録には黄金の甲冑が記されていたが直後に封鎖された。", "say": "めいじごねんのきろくにはおうごんのかっちゅうがしるされていたがちょくごにふうさされた。"},
@@ -3777,6 +3782,71 @@ def main():
         and auto_dom_off == ()
         and bad_flag_caught,
         "Channel 11 chiri world maps bundle >=240 offline official national flags, render rounded badges on glass_cards/map_labels, auto-detect on scope=world, and reject unknown codes",
+    ))
+
+    # Cinema v5.0 Firewall (2026-12-31+): retired styles/channels blocked, K01 conflict-setup hook allowed, K10 Subject-First, Long-01/02 gates
+    from news import rekishi as rekishi_mod
+    v5_k01_conflict = {
+        **k01_v41_base,
+        "date": "2026-12-31",
+        "title": "小学校卒の大蔵大臣・田中角栄が東大エリート官僚を一瞬で心服させた伝説の1分訓示",
+        "kicker": "政治家の決断",
+        "scenes": [
+            {
+                "era": "大蔵大臣・田中角栄",
+                "headline": "東大エリート官僚が\n冷笑した小学校卒の大臣",
+                "lines": [
+                    {
+                        "text": "小学校卒の田中角栄が大蔵大臣として乗り込んだ日、東大出身の官僚たちは冷ややかな視線で彼を見下していた。",
+                        "say": "しょうがっこうそつのたなかかくえいがおおくらだいじんとしてのりこんだひ、とうだいしゅっしんのかんりょうたちはひややかなしせんでかれをみくだしていた。",
+                    },
+                    {
+                        "text": "学歴のない大臣に国家予算がわかるはずがないと誰もが値踏みしていたのである。",
+                        "say": "がくれきのないだいじんにこっかよさんがわかるはずがないとだれもがねぶみしていたのである。",
+                    },
+                ],
+            },
+            *k01_v41_base["scenes"][1:],
+        ],
+    }
+    checks.append((
+        all(
+            any("Cinema v5.0 firewall" in p for p in custom.validate({
+                "stage": "script", "date": "2026-12-31", "title": "旧チャンネル遮断テスト",
+                "style": old_st, "voice": 2.4, "searches": [],
+                "scenes": [{"headline": "旧", "lines": [{"text": "テストです。", "say": "テストです。"}]}],
+            }))
+            for old_st in ("kagaku", "jintai", "yasei", "ura", "showa_cinema", "okane", "edo", "shoku", "jinja", "tabi", "koshitsu", "neon", "2ch")
+        )
+        and all(
+            stops(story("旧チャンネル遮断。", style=old_st), ch_num, name="2026-12-31-retired-test")
+            for ch_num, old_st in ((2, "kagaku"), (3, "jintai"), (4, "yasei"), (6, "showa_cinema"), (7, "okane"), (8, "edo"), (9, "shoku"))
+        )
+        and stops(story("旧皇室フレーム遮断。", style="koshitsu", kicker="皇室の物語"), 1, name="2026-12-31-x")
+        and stops(story("旧ネオン遮断。", style="neon"), 13, name="2026-12-31-x")
+        and not stops(story("日本史長尺。", style="rekishi", rekishi={"theme": "nihonshi"}), 15, name="2026-12-31-long01")
+        and stops(story("世界史誤配。", style="rekishi", rekishi={"theme": "sekaishi"}), 15, name="2026-12-31-long01")
+        and not stops(story("世界史長尺。", style="rekishi", rekishi={"theme": "sekaishi"}), 16, name="2026-12-31-long02")
+        and not custom.k1_safety_problems(v5_k01_conflict, extra_text=k01_valid_cap)
+        and any("Subject-First Hook" in p for p in custom.misuteri_problems({
+            **k10_mis_story,
+            "scenes": [
+                {
+                    **k10_mis_story["scenes"][0],
+                    "lines": [{"text": "ピラミッドを超える世界最大級の巨大な墓でありながら今も調査を禁じる禁足地「仁徳天皇陵」。", "say": "ピラミッドをこえるきょだいばかなのにたちいりをきんじるきんそくちにんとくてんのうりょう。"}],
+                },
+                *k10_mis_story["scenes"][1:],
+            ],
+        }))
+        and not rekishi_mod.rekishi_problems({
+            "style": "rekishi", "date": "2026-12-31", "rekishi": {"theme": "sekaishi"},
+            "scenes": [{"lines": [{"text": "なぜ中国史上初の統一王朝『秦』は、わずか15年で滅び去ったのか。", "say": "なぜちゅうごくしじょうはつのとういつおうちょうしんは、わずかじゅうごねんでほろびさったのか。"}]}],
+        })
+        and any("1-sentence direct paradox question" in p for p in rekishi_mod.rekishi_problems({
+            "style": "rekishi", "date": "2026-12-31", "rekishi": {"theme": "sekaishi"},
+            "scenes": [{"lines": [{"text": "紀元前221年、始皇帝はついに中華全土を統一し巨大な帝国を築き上げた。", "say": "きげんぜんにひゃくにじゅういちねん、しこうていはいだいなるていこくをきずきあげた。"}]}],
+        })),
+        "Cinema v5.0 firewall blocks all 13 retired styles & 7 retired channels from 2026-12-31, allows K01 narrative conflict setup hook, and enforces K10 Subject-First & Long-02 0.0s paradox question",
     ))
 
     failed = [what for passed, what in checks if not passed]

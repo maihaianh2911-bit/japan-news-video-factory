@@ -2,7 +2,7 @@
 
 1. **NGUỒN QUY CHUẨN DUY NHẤT `CINEMA v5.0` (`29/12/2026` — ĐỌC NGAY KHI MỞ KHO HOẶC ĐỔI MÁY MỚI)**:
    - Toàn bộ hệ thống **14 Kênh** đã chuyển chính thức sang kiến trúc **`9 Kênh Content Tự Xây (7 Short 9:16 + 2 Long 16:9) + 5 Kênh Transformative Commentary Reup (9:16)`**.
-   - **Toàn bộ tài liệu kênh cũ đã nghỉ hưu (`K02 kagaku, K03 jintai, K04 yasei, K06 showa_cinema, K07 okane, K08 edo, K09 shoku, ura, jinja, tabi`) đã được `git rm` sạch 100%**. Tuyệt đối không dùng lại bất kỳ quy tắc cũ nào hay đọc `docs/HISTORY.md`.
+   - **Toàn bộ tài liệu, ví dụ mẫu và lịch sử kênh cũ đã nghỉ hưu (`K02 kagaku, K03 jintai, K04 yasei, K06 showa_cinema, K07 okane, K08 edo, K09 shoku, ura, jinja, tabi, koshitsu`, cùng `docs/HISTORY.md` và `docs/examples/*`) đã được `git rm` sạch 100% và khóa chặn bằng tường lửa mã nguồn (`CINEMA_V5_ACTIVE_STYLES`)**. Tuyệt đối không dùng lại bất kỳ quy tắc cũ nào.
    - Đọc bộ tài liệu gốc trước khi làm việc:
      1. [`CLAUDE.md`](CLAUDE.md) — Kiến trúc kỹ thuật tổng thể `Cinema v5.0`, lệnh cài đặt GPU 1 lệnh `python tools/setup_local.py`, quy trình dựng Cloud & Local.
      2. [`docs/DANH-SACH-KENH-TIKTOK-VIRAL-14-KENH.md`](docs/DANH-SACH-KENH-TIKTOK-VIRAL-14-KENH.md) — Bảng tổng hợp 14 kênh (`9 Content + 5 Reup`), kênh TikTok Nhật triệu view đối chiếu, giọng đọc và thông số Safe-Zone.

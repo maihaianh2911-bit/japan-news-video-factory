@@ -518,6 +518,13 @@ def validate(data, name=None):
         from .rekishi import rekishi_problems
         problems += rekishi_problems(data)
     if isinstance(data.get("date"), str) and data["date"] >= "2026-12-16" and not data.get("trial"):
+        v5_firewall = data["date"] >= CINEMA_V5_FROM
+        if v5_firewall and data.get("style") not in CINEMA_V5_ACTIVE_STYLES:
+            problems.append(
+                f'Cinema v5.0 firewall: style {data.get("style")!r} is retired and permanently banned from {CINEMA_V5_FROM}; '
+                f'active content styles are strictly {", ".join(CINEMA_V5_ACTIVE_STYLES)}'
+            )
+            return problems
         if data.get("style") in TEN_CHANNEL_STYLES:
             v_val = data.get("voice")
             if not isinstance(v_val, (int, float)) or isinstance(v_val, bool) or float(v_val) < 2.0:
@@ -525,34 +532,37 @@ def validate(data, name=None):
         problems += k1_safety_problems(data)
         problems += number_problems(data)
         problems += bad_kana_problems(data)
-        problems += kagaku_problems(data)
-        problems += yasei_problems(data)
-        problems += ura_problems(data)
         problems += fushi_economy_problems(data)
-        problems += kiroku_problems(data)
-        problems += showa_cinema_problems(data)
-        problems += okane_problems(data)
-        problems += edo_problems(data)
-        problems += shoku_problems(data)
-        problems += jinja_problems(data)
         problems += misuteri_problems(data)
-        problems += tabi_problems(data)
-        problems += jintai_problems(data)
-        problems += twoch_problems(data)
-        problems += neon_problems(data)
         problems += chiri_problems(data)
         problems += kotoba_problems(data)
+        if not v5_firewall:
+            problems += kagaku_problems(data)
+            problems += yasei_problems(data)
+            problems += ura_problems(data)
+            problems += kiroku_problems(data)
+            problems += showa_cinema_problems(data)
+            problems += okane_problems(data)
+            problems += edo_problems(data)
+            problems += shoku_problems(data)
+            problems += jinja_problems(data)
+            problems += tabi_problems(data)
+            problems += jintai_problems(data)
+            problems += twoch_problems(data)
+            problems += neon_problems(data)
         problems += ai_fleet_problems(data)
         problems += ai_prose_problems(data, name)
         problems += script_craft_problems(data, name)
     return problems
 
 
-TEN_CHANNEL_STYLES = ("magazine", "koshitsu", "kagaku", "jintai", "yasei", "ura", "kiroku", "okane", "edo", "shoku", "jinja", "misuteri", "tabi", "2ch",
+CINEMA_V5_FROM = "2026-12-31"
+CINEMA_V5_ACTIVE_STYLES = ("magazine", "fushi", "misuteri", "chiri", "kotoba", "otona", "rekishi")
+TEN_CHANNEL_STYLES = ("magazine", "koshitsu", "kagaku", "jintai", "yasei", "ura", "fushi", "kiroku", "okane", "edo", "shoku", "jinja", "misuteri", "tabi", "2ch",
                       "kotoba", "otona", "showa_cinema")
 CINEMA_V3_FROM = "2026-12-23"
 AI_FLEET_LOCK_FROM = "2026-12-26"
-AI_TIER_A_STYLES = ("ura", "kotoba", "otona", "misuteri")
+AI_TIER_A_STYLES = ("ura", "fushi", "kotoba", "otona", "misuteri")
 AI_TIER_B_MIN_RATIOS = {
     "showa_cinema": 0.65,
     "kagaku": 0.55,
@@ -2595,9 +2605,12 @@ def chiri_problems(data, extra_caption=""):
                     if pe in t_val:
                         problems.append(f'scene {s_i}, line {l_i}: "chiri" v3.0 bans AI lyrical/essay cliché {pe!r}')
         ch_blob = " ".join([str(data.get("title") or ""), *ch_spoken])
-        for enc_bad in CHIRI_NARROW_ENCLAVE_BANNED:
-            if enc_bad in ch_blob:
-                problems.append(f'"chiri" v3.0 bans narrow already-covered micro-enclave topic {enc_bad!r} (focus on 47都道府県 / 海峡・空港パラドックス / 広域県境)')
+        ch_scope_now = str((data.get("chiri") if isinstance(data.get("chiri"), dict) else {}).get("scope") or "").strip().lower()
+        v5_chiri = isinstance(data.get("date"), str) and data["date"] >= CINEMA_V5_FROM and not data.get("trial")
+        if ch_scope_now != "world" and not v5_chiri:
+            for enc_bad in CHIRI_NARROW_ENCLAVE_BANNED:
+                if enc_bad in ch_blob:
+                    problems.append(f'"chiri" v3.0 bans narrow already-covered micro-enclave topic {enc_bad!r} (focus on 47都道府県 / 海峡・空港パラドックス / 広域県境)')
         min_ch_lines = 14 if (v4_chiri and spd_ch <= 1.19) else 15
         if len(ch_spoken) < min_ch_lines:
             problems.append(f'"chiri" requires >= {min_ch_lines} crisp spoken lines, got {len(ch_spoken)}')
@@ -2641,7 +2654,7 @@ def chiri_problems(data, extra_caption=""):
                             problems.append(
                                 f'scene {s_i}, line {l_i}: "chiri" v4.1 NHK geographic reading for {term_ch!r} must use {valid_rds[0]!r} in "say"'
                             )
-            if ch_spoken and any(ex_c in ch_spoken[-1] for ex_c in ("あなたの県の海", "あなたの県の海峡")):
+            if ch_scope_now != "world" and ch_spoken and any(ex_c in ch_spoken[-1] for ex_c in ("あなたの県の海", "あなたの県の海峡")):
                 problems.append('final line: "chiri" v4.1 hometown prompt must include Japan\'s 8 landlocked prefectures (海なし県), avoiding coastal-only phrasing')
 
     chiri_spec = data.get("chiri")
@@ -2760,6 +2773,20 @@ def misuteri_problems(data, extra_caption=""):
         for filler in KAGAKU_FILLER_HOOKS:
             if filler in spoken_lines[0]:
                 problems.append(f'scene 1, line 1: "misuteri" bans slow preamble {filler!r} (hit the taboo artifact/place hook at 0.0s)')
+        if isinstance(data.get("date"), str) and data["date"] >= CINEMA_V5_FROM and not data.get("trial"):
+            subj_raw = str(sc0_rev.get("title") or "").strip()
+            subj_clean = re.sub(r"[「」『』【】\s・―—-]+", "", subj_raw)
+            if len(subj_clean) >= 2:
+                pos_subj = spoken_lines[0].find(subj_clean)
+                if pos_subj < 0:
+                    core_toks = [t for t in re.findall(r"[一-龥ァ-ヴー]{2,}", subj_clean) if len(t) >= 2]
+                    positions = [spoken_lines[0].find(t) for t in core_toks if spoken_lines[0].find(t) >= 0]
+                    pos_subj = min(positions) if positions else -1
+                if pos_subj < 0 or pos_subj > 24:
+                    problems.append(
+                        f'scene 1, line 1: "misuteri" Cinema v5.0 Subject-First Hook requires naming the forbidden site/artifact '
+                        f'{subj_raw!r} upfront within the first 24 chars (0.0–1.8s), never buried after a long relative clause'
+                    )
 
     if not data.get("trial"):
         if len(scenes) < 6:
@@ -3752,14 +3779,14 @@ def k1_safety_problems(data, extra_text=""):
                 if len(scenes) < 6:
                     problems.append(f'Channel 1 ("magazine" v3.0) requires >= 6 dramatic scenes, got {len(scenes)}')
                 first_lines = scenes[0].get("lines") or []
-                v5_k1 = str(data.get("date") or "") >= "2026-12-31"
-                max_h0_chars = 56 if v5_k1 else (45 if v4_1_k1 else 48)
-                if not (first_lines and isinstance(first_lines[0], dict) and first_lines[0].get("quote")):
+                v5_k1 = str(data.get("date") or "") >= CINEMA_V5_FROM
+                max_h0_chars = 60 if v5_k1 else (45 if v4_1_k1 else 48)
+                if not v5_k1 and not (first_lines and isinstance(first_lines[0], dict) and first_lines[0].get("quote")):
                     problems.append('scene 1, line 1: Channel 1 ("magazine") requires "quote": true on the 0.0s opening hook line')
-                else:
+                elif first_lines and isinstance(first_lines[0], dict):
                     h0_txt = str(first_lines[0].get("text") or "").strip()
                     if len(h0_txt) > max_h0_chars:
-                        problems.append(f'scene 1, line 1: Channel 1 0.0s hook quote must be <= {max_h0_chars} chars (got {len(h0_txt)})')
+                        problems.append(f'scene 1, line 1: Channel 1 0.0s hook line must be <= {max_h0_chars} chars (got {len(h0_txt)})')
                     elif v4_1_k1:
                         title_rest = re.sub(r"^「[^」]*」\s*", "", str(data.get("title") or "").strip())
                         topic_toks = {
@@ -3768,18 +3795,18 @@ def k1_safety_problems(data, extra_text=""):
                         }
                         if topic_toks and not re.search(r"[0-9０-９]", h0_txt) and not any(tok in h0_txt for tok in topic_toks):
                             problems.append(
-                                'scene 1, line 1: Channel 1 ("magazine" v4.1) opening "quote" hides the scene headline at 0.0s, '
-                                'so line 1 itself must anchor a core figure, institution, place, or number from the title '
-                                '(avoid contextless anonymous dialogue)'
+                                'scene 1, line 1: Channel 1 ("magazine") 0.0s opening must anchor a core figure, institution, '
+                                'place, or number from the title (avoid contextless anonymous dialogue)'
                             )
                 quote_total = sum(
                     1 for sc in scenes for ln in (sc.get("lines") or [])
                     if isinstance(ln, dict) and ln.get("quote")
                 )
-                if quote_total < 2:
+                min_quote_cards = 1 if v5_k1 else 2
+                if quote_total < min_quote_cards:
                     problems.append(
-                        'Channel 1 ("magazine") requires >= 2 "quote": true lines across the script '
-                        '(1 opening 0.0s hook quote + >= 1 mid-video climax/key-fact quote to break visual monotony)'
+                        f'Channel 1 ("magazine") requires >= {min_quote_cards} "quote": true knock-out quote card(s) across the script '
+                        f'(got {quote_total})'
                     )
                 all_spoken = []
                 k1_says = []
@@ -3828,10 +3855,11 @@ def k1_safety_problems(data, extra_text=""):
                         f'Channel 1 ("magazine" v4.1 1.16x retention ceiling) requires <= 545 spoken chars and <= 675 moras '
                         f'(sweet spot 455–510 chars / 560–625 moras for 64–72s; got {total_k1_chars} chars, {total_k1_moras} moras)'
                     )
+                max_k1_line_chars = 60 if v5_k1 else 52
                 for si, li, ltxt in all_spoken:
-                    if len(ltxt) > 52:
+                    if len(ltxt) > max_k1_line_chars:
                         problems.append(
-                            f'scene {si}, line {li}: Channel 1 viral pacing requires short punchy lines <= 52 chars '
+                            f'scene {si}, line {li}: Channel 1 viral pacing requires short punchy lines <= {max_k1_line_chars} chars '
                             f'(15–38 chars ideal, got {len(ltxt)} chars)'
                         )
                 mashita_cnt = sum(1 for _, _, t in all_spoken if t.endswith(("ました。", "でした。", "ます。", "です。")))
@@ -4346,11 +4374,13 @@ def script_craft_problems(data, name=""):
             endings.append((loc, _ending_token(txt)))
 
     # Semantic repetition across non-identical lines (catching hook-to-ending summary padding & repeated points)
+    is_long_rekishi = (st == "rekishi")
     for idx_a in range(len(line_tokens)):
         loc_a, txt_a, tok_a = line_tokens[idx_a]
         if len(tok_a) < 3:
             continue
-        for idx_b in range(idx_a + 1, len(line_tokens)):
+        upper_b = min(len(line_tokens), idx_a + 4) if is_long_rekishi else len(line_tokens)
+        for idx_b in range(idx_a + 1, upper_b):
             loc_b, txt_b, tok_b = line_tokens[idx_b]
             if len(tok_b) < 3 or txt_a == txt_b:
                 continue
@@ -4363,18 +4393,21 @@ def script_craft_problems(data, name=""):
                 )
                 break
 
-    # Ration overused AI filler/hype words across the whole script
+    # Ration overused AI filler/hype words across the whole script (scaled 4x for 8-minute rekishi documentaries)
     joined_all = " ".join(all_texts)
+    max_jitsu = 8 if is_long_rekishi else 2
+    max_nanto = 4 if is_long_rekishi else 1
+    max_hype = 8 if is_long_rekishi else 2
     jitsu_cnt = joined_all.count("実は")
-    if jitsu_cnt > 2:
-        problems.append(f'overused AI filler "実は" ({jitsu_cnt} times in one script; max 2 — vary transitions naturally)')
+    if jitsu_cnt > max_jitsu:
+        problems.append(f'overused AI filler "実は" ({jitsu_cnt} times in one script; max {max_jitsu} — vary transitions naturally)')
     nanto_cnt = joined_all.count("なんと")
-    if nanto_cnt > 1:
-        problems.append(f'overused hype adverb "なんと" ({nanto_cnt} times in one script; max 1 — let raw numbers speak)')
+    if nanto_cnt > max_nanto:
+        problems.append(f'overused hype adverb "なんと" ({nanto_cnt} times in one script; max {max_nanto} — let raw numbers speak)')
     hype_hits = SCRIPT_HYPE_MODIFIERS_RE.findall(joined_all)
-    if len(hype_hits) > 2:
+    if len(hype_hits) > max_hype:
         problems.append(
-            f"overused sensational hype modifiers {hype_hits} ({len(hype_hits)} times; max 2 per script — "
+            f"overused sensational hype modifiers {hype_hits} ({len(hype_hits)} times; max {max_hype} per script — "
             "show concrete facts instead of screaming adjectives)"
         )
 
@@ -4393,17 +4426,18 @@ def script_craft_problems(data, name=""):
             prev_suf = suf
             streak = 1 if suf else 0
 
-    # 5. Viral 0.0s hook speed (< 5.3s = <= 60 moras), Short-Beat Cadence Variance (短文の緩急), & 61–77s anti-bloat ceiling
+    # 5. Viral 0.0s hook speed (< 5.3s = <= 60 moras on Short, <= 75 moras on Long), Short-Beat Cadence Variance (短文の緩急), & 61–77s anti-bloat ceiling
     first_say = ""
     if scenes[0].get("lines"):
         ln0 = scenes[0]["lines"][0]
         first_say = "" if isinstance(ln0, str) else str(ln0.get("say") or "").strip()
+    max_h0_moras = 75 if is_long_rekishi else 60
     if first_say and st not in ("2ch", "bbs"):
         h0_moras = _count_say_moras(first_say)
-        if h0_moras > 60:
+        if h0_moras > max_h0_moras:
             problems.append(
-                f"scene 1, line 1: 0.0s hook takes {h0_moras} moras (> 5.3s spoken wind-up); "
-                "trim to <= 60 moras so the first retention punch lands within 3–4.8 seconds like 1M+ viral videos"
+                f"scene 1, line 1: 0.0s hook takes {h0_moras} moras (> {max_h0_moras} mora limit); "
+                f"trim to <= {max_h0_moras} moras so the first retention punch lands immediately"
             )
     if len(all_texts) >= 12 and st not in ("2ch", "bbs", "rekishi"):
         short_beats = sum(1 for t in all_texts if len(t) <= 30)
