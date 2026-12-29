@@ -30,6 +30,7 @@ import concurrent.futures
 from functools import lru_cache
 from io import BytesIO
 import math
+import os
 from pathlib import Path
 import re
 import subprocess
@@ -1310,6 +1311,10 @@ def _draw_frosted_tactical_callout(
         return frame_rgba
 
     px, py = pin_xy
+    edge_vis = clamp(min((px - 12.0) / 72.0, (W - 12.0 - px) / 72.0, (py - 28.0) / 72.0, (900.0 - py) / 88.0))
+    pop *= edge_vis
+    if pop <= 0.03:
+        return frame_rgba
     accent = hex_rgb(spec.get("color"), default=theme["accent"])
     title = str(spec.get("title") or "").strip()
     sub = str(spec.get("sub") or "").strip()

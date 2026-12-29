@@ -355,7 +355,8 @@ jobs:
             echo "::error::Could not fetch the renders branch after 3 attempts"; exit 1
           fi
           ls pictures | head -50 || true
-          if [[ "$MODE" == "story" && ! -f pictures/index.json ]] && python -c "import json,sys; s=json.load(open(sys.argv[1],encoding='utf-8')).get('searches') or []; sys.exit(0 if s and all(str(q).strip().startswith(('file:','music:file:')) for q in s) else 1)" "stories/$STORY.json"; then
+          if [[ "$MODE" == "story" ]] && python -c "import json,sys; s=json.load(open(sys.argv[1],encoding='utf-8')).get('searches') or []; sys.exit(0 if s and all(str(q).strip().startswith(('file:','music:file:')) for q in s) else 1)" "stories/$STORY.json"; then
+            rm -rf pictures && mkdir -p pictures
             python -m news.find "stories/$STORY.json" pictures
           fi
       - name: Offline check (code push)

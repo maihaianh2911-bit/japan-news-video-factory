@@ -132,6 +132,8 @@ def test_rendering_and_covers():
         c16 = rekishi.generate_rekishi_cover_16x9(rel, beats, photos, rekishi.THEMES["sekaishi"])
         assert c9.size == (1080, 1920)
         assert c16.size == (1920, 1080)
+        ff_cmd = rekishi._rekishi_ffmpeg_cmd(out / "v.wav", rel, 20.0, out / "video.mp4")
+        assert "1920x1080" in ff_cmd and str(out / "video.mp4") == ff_cmd[-1]
 
 
 def test_chapter_chime_narration():
