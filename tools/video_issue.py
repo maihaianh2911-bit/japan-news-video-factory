@@ -73,7 +73,7 @@ CHANNELS = {
     9: ("Thực phẩm & Sức khỏe", NEWS, "fbca04", "Soi nhãn Thực phẩm Siêu thị, Phụ gia & Ăn đúng sống thọ tuổi 40+ (食と健康の裏知識) — ~50% Video B-roll thực phẩm + ~50% ảnh hàng Nhật thật + thẻ soi nhãn 原材料チェック; khung shoku"),
     10: ("Đền chùa & Lễ nghi Nhật", NEWS, "0052cc", "Bí ẩn Đền chùa, Tâm linh Thần đạo & Phép tắc truyền thống (神社・風習と日本の禁忌) — ảnh 4K & Video B-roll đền Thần đạo Nhật lộ 100% không khung che + chữ Mincho sơn son thếp vàng; khung jinja"),
     11: ("Du lịch – Phương tiện & Thế giới", NEWS, "0b4f8a", "Bí ẩn Máy bay/Siêu du thuyền, Khách sạn/Sân bay/Công trình kỳ dị & Luật lạ/Vùng cấm Du lịch Thế giới (旅と乗り物の裏知識 / 世界の衝撃雑学 / ホテルと空港の謎) — >=45% Video .mp4 4K + ảnh thật Commons + thẻ 現地データ & khoanh đỏ chi tiết; khung tabi"),
-    12: ("Tâm lý Vợ chồng & Gia đình", NEWS, "006b75", "Tiếng lòng thầm kín Vợ chồng & Tâm lý Nam Nữ hiện đại TOP 5 (chuẩn @kano_kotoba v2.0, docs/KENH-12-KOTOBA.md) — Poster Hook 0.0s 3 tầng Trắng/Đỏ/TOP5 + AI tả thực 9:16 khóa đồng nhất 1 nhân vật 32-48 tuổi hiện đại + hộp Gothic 64px tại y=1075 tô Đỏ/Vàng ngay trong câu Trắng; khung kotoba"),
+    12: ("Tâm lý Vợ chồng & Gia đình", NEWS, "006b75", "Tâm lý thực chiến Gia đình, Vợ chồng & Quan hệ người trưởng thành Nhật Bản (chuẩn @shinrinomado, docs/KENH-12-KOTOBA.md) — Scene 1 mở trang sách dọc 縦書き (kotoba_book_base.jpg) zoom +24.5% đọc trọn tiêu đề + thân bài đa góc máy anime màu nước sáng tràn khung 9:16 (+21.5..+24.5% camera motion, chuyển cảnh 暗転) + phụ đề trắng tuyết #FFFFFF Mincho 50px chính tâm cy=960 tách nhịp thở ngắn; khung kotoba"),
     13: ("Tâm lý người trưởng thành", NEWS, "d11f1f", "Tâm lý học đọc vị hành vi xã hội & Nghệ thuật sống độc lập thanh thản tuổi 50+ (0% trùng gia đình K12) — cảnh đời thường Nhật 50+ tĩnh tại 9:16 30fps + chữ Shippori Mincho sang trọng; khung otona"),
     14: ("Bí ẩn Bản đồ & Địa lý", NEWS, "4b0082", "Bản đồ sốc / sinh tồn thiên tai / nghịch lý địa lý Nhật — mở 0.0s bằng mảng màu tỉnh tương phản cao viền trắng trên biển xanh cô-ban + vòng tâm chấn/con số to + slam-zoom; khung chiri"),
 }
@@ -92,7 +92,7 @@ MAKES = {
     9: ("shoku", "~50% Video B-roll thực phẩm thật + ~50% ảnh hàng Nhật thật + thẻ soi nhãn mặt sau 原材料チェック"),
     10: ("jinja", "ảnh 4K & Video B-roll đền Thần đạo Nhật lộ 100% không khung che + chữ Shippori Mincho sơn son thếp vàng"),
     11: ("tabi", ">=45% Video .mp4 4K (mở 0.0s 100% Video) + ảnh thật Commons + chữ MPLUS1p-Black trên nền tabi_shade + thẻ 現地データ & vòng khoanh đỏ tùy chọn"),
-    12: ("kotoba", "100% file: AI tả thực 9:16 khóa 1 nhân vật 32-48 tuổi trong nhà/chung cư Nhật hiện đại + Poster Hook 0.0s 3 tầng masthead (TOP5) + hộp Gothic 64px ở y=1075 highlight Đỏ/Vàng ngay trong câu Trắng + giọng nữ aivis:まお/おちつき speed 1.20x (news/kotoba.py)"),
+    12: ("kotoba", "Scene 1 trang sách mở chữ dọc 縦書き (kotoba_book_base.jpg) zoom +24.5% đọc trọn tiêu đề + >=18 góc máy anime màu nước sáng tràn 9:16 (+21.5..+24.5% motion, chuyển cảnh 暗転) + phụ đề trắng tuyết Mincho 50px tại cy=960 + giọng nữ aivis:まお/おちつき speed 1.15x (news/kotoba.py)"),
     13: ("otona", "đại cảnh đời thường Nhật Bản tuổi 50+ tĩnh tại full 9:16 30fps + chữ Shippori Mincho sâu lắng không người que cắt giấy (news/kotoba.py)"),
     14: ("chiri", "bản đồ 0.0s tô mảng màu tương phản cao viền trắng + vòng tâm chấn/con số lớn + slam-zoom + phụ đề trượt không hộp (news/chiri.py)"),
 }

@@ -3795,14 +3795,14 @@ def number_problems(data):
 
 
 def kotoba_problems(data, extra_caption=""):
-    """Cinema v3.0 / v2.0 quality gates for `kotoba` (Channel 12 @kano_kotoba TOP 5), `otona` (Channel 13 50+ psych), and `showa_cinema` (Channel 6 Showa/Bubble)."""
+    """Quality gates for `kotoba` (Channel 12 Open-Book Psychological Story Cinema), `otona` (Channel 13 50+ psych), and `showa_cinema` (Channel 6 Showa/Bubble)."""
     st = data.get("style")
     if st not in ("kotoba", "otona", "showa_cinema"):
         return []
     problems = []
     fx = data.get("fx") if isinstance(data.get("fx"), dict) else {}
     if fx.get("enhance") is False:
-        problems.append(f'"{st}" must not set "fx.enhance": false (keep Cinema v3.0 visuals crisp)')
+        problems.append(f'"{st}" must not set "fx.enhance": false (keep Cinema visuals crisp)')
     scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
     if not scenes:
         return problems
@@ -3810,7 +3810,6 @@ def kotoba_problems(data, extra_caption=""):
     all_lines = [(si, li, (ln if isinstance(ln, str) else (ln.get("text") or "")).strip())
                  for si, sc in enumerate(scenes, 1) for li, ln in enumerate(sc.get("lines") or [], 1)]
     v3_cin = isinstance(data.get("date"), str) and data["date"] >= CINEMA_V3_FROM and not data.get("trial")
-    v2_kotoba = isinstance(data.get("date"), str) and data["date"] >= "2026-12-28" and not data.get("trial")
     searches = data.get("searches") or []
 
     def _is_custom_ai_pick(p_obj):
@@ -3821,28 +3820,25 @@ def kotoba_problems(data, extra_caption=""):
         return q.startswith("file:") and not KIROKU_ZU_RE.search(q)
 
     if st == "kotoba":
-        share_bait = ("LINEで共有", "LINEで送って", "シェアしてね", "プロフから", "リンクから")
-        if v2_kotoba:
-            share_bait = share_bait + ("共有からLINE", "LINEを開いて")
+        share_bait = ("LINEで共有", "LINEで送って", "シェアしてね", "プロフから", "リンクから", "共有からLINE", "LINEを開いて")
         for si, li, txt in all_lines:
             if len(txt) > 40:
-                problems.append(f'scene {si}, line {li}: "kotoba" (@kano_kotoba style) requires ultra-short emotional lines <= 40 chars (got {len(txt)} chars)')
+                problems.append(f'scene {si}, line {li}: "kotoba" requires concise storytelling lines <= 40 chars (got {len(txt)} chars)')
             for bait in share_bait:
                 if bait in txt:
                     problems.append(f'scene {si}, line {li}: "kotoba" strictly bans share-bait filler {bait!r}')
         if data.get("stage") == "render":
             picks = [p for sc in scenes for p in picks_of(sc)]
             if len(picks) < 14:
-                problems.append(f'"kotoba" at stage "render" requires >= 14 realistic 9:16 Japanese family shots (~3.5s/cut), got {len(picks)}')
+                problems.append(f'"kotoba" at stage "render" requires >= 14 custom 9:16 shots, got {len(picks)}')
             if v3_cin and picks:
                 ai_cnt = sum(1 for p in picks if _is_custom_ai_pick(p))
                 if not _is_custom_ai_pick(picks[0]):
-                    problems.append('scene 1, picture 1: "kotoba" 0.0s hook must be a custom "file:" 9:16 Japanese family/couple AI storyboard shot (generic Wikimedia fallback banned)')
+                    problems.append('scene 1, picture 1: "kotoba" 0.0s hook must be a custom "file:" 9:16 open-book/storyboard asset (generic Wikimedia fallback banned)')
                 if ai_cnt / len(picks) < 0.80:
-                    problems.append(f'"kotoba" requires >= 80% custom "file:" 9:16 Japanese family/couple AI storyboard shots (never replace character emotion scenes with random Wikimedia photos; got {ai_cnt}/{len(picks)})')
-        if v2_kotoba:
-            from .kotoba import kotoba_v2_problems
-            problems += kotoba_v2_problems(data, extra_caption=extra_caption)
+                    problems.append(f'"kotoba" requires >= 80% custom "file:" 9:16 Japanese storyboard shots (got {ai_cnt}/{len(picks)})')
+        from .kotoba import kotoba_book_problems
+        problems += kotoba_book_problems(data, extra_caption=extra_caption)
     elif st == "otona":
         fam_overlap = ("嫁姑", "義母", "義実家", "夫の一言", "妻の本音", "離婚届", "家政婦じゃない", "夫が一瞬で冷める", "妻が一瞬で冷める")
         v4_1_otona = isinstance(data.get("date"), str) and data["date"] >= "2026-12-30" and not data.get("trial")

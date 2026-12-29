@@ -924,120 +924,111 @@ def main():
         "Channel 5 Dark Money Cinema v2.5 locks 0.00s Hook Poster, Persistent 2-Tier Top Banner, >=22 panels, >=490c/>=620m, 裏マネー学 seal, and lower-third Gothic cards",
     ))
 
-    # 24/12/2026 Channel 12 @kano_kotoba v2.0 lock (TOP 5 Poster Hook, inline multi-color Gothic y=1075, brisk pace, tension BGM, interactive caption)
-    from news import captions as captions_mod, skia_text as skia_mod
-    k12_v2_base = {
-        "style": "kotoba", "date": "2026-12-28", "stage": "script",
-        "title": "夫が一瞬で冷める妻の行動TOP5",
-        "masthead": "夫が一瞬で冷める\n妻の行動\nTOP5",
+    # Channel 12 Open-Book Psychological Story Cinema lock (@shinrinomado format: vertical book hook +24.5% zoom, full-bleed anime cuts, center white Mincho)
+    from news import captions as captions_mod
+    from types import SimpleNamespace as _SNS
+    k12_book_base = {
+        "style": "kotoba", "date": "2026-12-31", "stage": "script",
+        "title": "「うちはケンカしないから円満」が一番危ない…ある日突然別れを切り出される夫婦に共通する食卓の沈黙",
+        "masthead": "ケンカしない夫婦ほど\nある日突然別れる\n本当の理由",
+        "kicker": "心理の窓",
         "speaker": "aivis:まお/おちつき",
         "voice": 2.4,
-        "pace": {"speed": 1.20, "line_pause": 0.05, "scene_pause": 0.12},
-        "searches": ["music:file:stories/media/music/kagaku-scifi-tension.mp3"],
-        "music": {"pick": "1-1", "volume": 0.24},
+        "pace": {"speed": 1.15, "line_pause": 0.20, "scene_pause": 0.34},
+        "searches": [
+            "music:file:stories/media/music/kotoba-modern-rhodes.mp3",
+            "file:stories/media/assets/kotoba_book_base.jpg",
+            "file:stories/media/k12/shot_01.jpg",
+        ],
+        "music": {"pick": "1-1", "volume": 0.26},
         "scenes": [
+            {"lines": [{"text": "ケンカしない夫婦ほど、ある日突然別れる本当の理由。", "say": "ケンカしないふうふほど、あるひとつぜんわかれるほんとうのりゆう。"}]},
             {"lines": [
-                {"text": "旦那さんの本音、実はここに全部あります。", "say": "だんなさんのほんね、じつはここにぜんぶあります。"},
-                {"text": "冗談のつもりの一言で、夫の心は静かに離れていきます。", "say": "じょうだんのつもりのひとことで、おっとのこころはしずかにはなれていきます。"},
+                {"text": "「うちはケンカしないから円満」と思う人ほど危険です。", "say": "うちはケンカしないからえんまんと、おもうひとほどきけんです。"},
+                {"text": "突然別れを切り出される家には、ある共通点があります。", "say": "とつぜんわかれをきりだされるいえには、あるきょうつうてんがあります。"},
             ]},
             {"lines": [
-                {"text": "第5位、帰宅してもスマホを見て挨拶がない。", "say": "だいごい、きたくしてもスマホをみてあいさつがない。", "yellow": True},
-                {"text": "疲れて帰った玄関で顔も上げてくれない夜。", "say": "つかれてかえったげんかんでかおもあげてくれないよる。"},
-                {"text": "「俺ってただのATMなのかな」と心が閉じます。", "say": "おれってただのエーティーエムなのかなとこころがとじます。"},
+                {"text": "隣のAさん夫婦は、小さなことでよく言い合いをします。", "say": "となりのエーさんふうふは、ちいさなことでよくいいあいをします。"},
+                {"text": "「また靴下を裏返しのまま出してる」と妻が怒ります。", "say": "またくつしたをうらがえしのままだしてるとつまがおこります。"},
+                {"text": "夫も「今やろうと思ってたよ」と返し、食卓は賑やかです。", "say": "おっともいまやろうとおもってたよとかえし、しょくたくはにぎやかです。"},
+                {"text": "文句を言うのは「言えば伝わる」と信じている証拠です。", "say": "もんくをいうのはいえばつたわるとしんじているしょうこです。"},
             ]},
             {"lines": [
-                {"text": "第4位、大きなため息で不機嫌をぶつける。", "say": "だいよんい、おおきなためいきでふきげんをぶつける。", "yellow": True},
-                {"text": "何も言わずに物音で怒りを察してほしがる態度。", "say": "なにもいわずにものおとでいかりをさっしてほしがるたいど。"},
-                {"text": "家の空気が重くなり、寄り道が増え始めます。", "say": "いえのくうきがおもくなり、よりみちがふえはじめます。"},
+                {"text": "一方でBさんの家には、怒鳴り声が一切ありませんでした。", "say": "いっぽうでビーさんのいえには、どなりごえがいっさいありませんでした。"},
+                {"text": "夫がスマホを見ながら生返事をしても、妻は黙っています。", "say": "おっとがスマホをみながらなまへんじをしても、つまはだまっています。"},
+                {"text": "ただ静かに皿を下げ、台所で小さく息を吐くだけです。", "say": "ただしずかにさらをさげ、だいどころでちいさくいきをはくだけです。"},
             ]},
             {"lines": [
-                {"text": "第3位、せっかく手伝った家事にダメ出しする。", "say": "だいさんい、せっかくてつだったかじにダメだしする。", "yellow": True},
-                {"text": "洗い方や畳み方をその場で細かくやり直す姿。", "say": "あらいかたやたたみかたをそのばでこまかくやりなおすすがた。"},
-                {"text": "プライドを傷つけられた夫は二度と手伝いません。", "say": "プライドをきずつけられたおっとはにどとてつだいません。"},
+                {"text": "頼んで嫌な顔をされるのがつらくて、一人で片づけます。", "say": "たのんでいやなかおをされるのがつらくて、ひとりでかたづけます。"},
+                {"text": "やがて妻は愚痴一つ言わず、穏やかに微笑むようになりました。", "say": "やがてつまはぐちひとついわず、おだやかにほほえむようになりました。"},
+                {"text": "夫はそれを「妻が丸くなった」と勘違いします。", "say": "おっとはそれをつまがまるくなったとかんちがいします。"},
             ]},
             {"lines": [
-                {"text": "第2位、よその旦那さんと収入や出世を比べる。", "say": "だいにい、よそのだんなさんとしゅうにゅうやしゅっせをくらべる。", "yellow": True},
-                {"text": "「〇〇さんの家はいいよね」という何気ない一言。", "say": "まるまるさんのいえはいいよねというなにげないひとこと。"},
-                {"text": "毎日の頑張りを全否定された気持ちになります。", "say": "まいにちのがんばりをぜんひていされたきもちになります。"},
+                {"text": "しかし一番危険なサインは、怒りではなく無関心です。", "say": "しかしいちばんきけんなサインは、いかりではなくむかんしんです。"},
+                {"text": "「何を言っても無駄」と悟った瞬間、人は黙ります。", "say": "なにをいってもむだとさとったしゅんかん、ひとはだまります。"},
+                {"text": "静かなのは仲が良いからではなく、心の引っ越しを終えたからです。", "say": "しずかなのはなかがいいからではなく、こころのひっこしをおえたからです。"},
             ]},
             {"lines": [
-                {"text": "そして第1位、子どもの前で夫を見下して笑う。", "say": "そしてだいいちい、こどものまえでおっとをみくだしてわらう。", "strong": True},
-                {"text": "「パパみたいになっちゃダメよ」と軽く言う言葉。", "say": "パパみたいになっちゃダメよとかるくいうことば。"},
-                {"text": "笑って流していても、家での居場所を失います。", "say": "わらってながしていても、いえでのいばしょをうしないます。"},
-                {"text": "逆に「いつもありがとう」の一言で男は救われます。", "say": "ぎゃくにいつもありがとうのひとことでおとこはすくわれます。"},
-                {"text": "小さな敬意がある家庭に夫は真っ直ぐ帰ります。", "say": "ちいさなけいいがあるかていにおっとはまっすぐかえります。"},
-                {"text": "一番の味方でいてくれる妻を男は一生手放しません。", "say": "いちばんのみかたでいてくれるつまをおとこはいっしょうてばなしません。"},
-                {"text": "今夜「お疲れさま」と目を見て伝えてみてください。", "say": "こんやおつかれさまとめをみてつたえてみてください。"},
-                {"text": "何気ない感謝の言葉こそが夫婦の絆を守る鍵です。", "say": "なにげないかんしゃのことばこそがふうふのきずなをまもるかぎです。"},
-                {"text": "あなたはいくつ当てはまっていましたか？", "say": "あなたはいくつあてはまっていましたか？"},
+                {"text": "相手がまだ文句をぶつけてくるうちは、関係は直せます。", "say": "あいてがまだもんくをぶつけてくるうちは、かんけいはなおせます。"},
+                {"text": "本当に怖いのは口論ではなく、テレビの音だけが響く沈黙です。", "say": "ほんとうにこわいのはこうろんではなく、テレビのおとだけがひびくちんもくです。"},
             ]},
         ],
     }
-    k12_v2_valid_cap = (
-        "夫が一瞬で冷める妻の行動TOP5\n"
-        "旦那さんの本音、ここにあります。\n"
-        "特に第1位は、奥さんは冗談のつもりで言ってます。\n"
-        "何個当てはまった？数字だけでコメント教えて👇\n\n"
-        "#夫婦 #夫婦関係 #恋愛心理学 #本音 #あるある\n\n"
+    k12_valid_cap = (
+        "ケンカしない夫婦ほど、ある日突然別れる本当の理由\n"
+        "怒鳴り声のない食卓ほど、心の中では引っ越しが終わっています。\n"
+        "あなたの家の食卓はどちらに近いですか？コメントで教えて👇\n\n"
+        "#夫婦 #家族心理 #人間関係 #心理学 #本音\n\n"
         "画像出典: オリジナルイメージ画像（credits.txt）"
     )
-    k12_v2_passive_cap = (
-        "夫が一瞬で冷める妻の行動TOP5\n"
-        "第1位は人前で夫を見下す発言をすることです。\n"
-        "毎日の言葉に気をつけましょう。\n\n"
-        "#夫婦 #夫婦関係 #恋愛心理学 #本音 #あるある\n\n"
+    k12_passive_cap = (
+        "ケンカしない夫婦ほど、ある日突然別れる本当の理由\n"
+        "毎日の会話を大切にしましょう。\n\n"
+        "#夫婦 #家族心理 #人間関係 #心理学 #本音\n\n"
         "画像出典: オリジナルイメージ画像（credits.txt）"
     )
-    k12_v2_gates_ok = (
+    k12_book_gates_ok = (
         stops(story("x", style="2ch", kicker="2chスカッと"), 12, name="2026-12-28-x")
         and not stops(story("x", style="kotoba"), 12, name="2026-12-28-x")
-        and not custom.validate(dict(k12_v2_base), name="2026-12-28-kenh12-otto-top5")
-        and not captions_mod.problems(k12_v2_valid_cap)
-        and not custom.kotoba_problems(dict(k12_v2_base), extra_caption=k12_v2_valid_cap)
-        and any("Poster Hook" in p for p in custom.kotoba_problems({**k12_v2_base, "masthead": "いい夫婦の物語"}))
-        and any("structured progression" in p for p in custom.kotoba_problems({
-            **k12_v2_base,
-            "scenes": [{"lines": [{"text": "長年連れ添った夫婦の静かな夜。", "say": "ながねんつれそったふうふのしずかなよる。"}, {"text": "ありがとうの一言が大切です。", "say": "ありがとうのひとことがたいせつです。"}]}],
+        and not custom.validate(dict(k12_book_base), name="2026-12-31-kenh12-fuufu-chinmoku")
+        and not captions_mod.problems(k12_valid_cap)
+        and not custom.kotoba_problems(dict(k12_book_base), extra_caption=k12_valid_cap)
+        and any("masthead" in p for p in custom.kotoba_problems({**k12_book_base, "masthead": "いい夫婦の物語"}))
+        and any("read the exact title printed on the open book" in p for p in custom.kotoba_problems({
+            **k12_book_base,
+            "scenes": [{"lines": [{"text": "今日は夫婦の話をします。", "say": "きょうはふうふのはなしをします。"}]}, *k12_book_base["scenes"][1:]],
         }))
-        and any("特に第1位は" in p for p in custom.script_craft_problems({
-            **k12_v2_base,
-            "scenes": [
-                {"lines": [{"text": "特に第1位は絶対に見てください。", "say": "とくにだいいちいはぜったいにみてください。"}]},
-                *k12_v2_base["scenes"][1:],
-            ],
+        and any("animal-fable" in p for p in custom.kotoba_problems({
+            **k12_book_base, "title": "ある街のパン屋に白猫のシロがいました",
         }))
         and any("pace.speed" in p for p in custom.kotoba_problems({
-            **k12_v2_base, "pace": {"speed": 1.07, "line_pause": 0.14, "scene_pause": 0.30},
+            **k12_book_base, "pace": {"speed": 1.04, "line_pause": 0.20, "scene_pause": 0.34},
         }))
         and any("bach-prelude" in p for p in custom.kotoba_problems({
-            **k12_v2_base, "searches": ["music:file:stories/media/music/bach-prelude-c-warm.mp3"],
+            **k12_book_base, "searches": ["music:file:stories/media/music/bach-prelude-c-warm.mp3"],
         }))
         and any("共有からLINE" in p for p in custom.kotoba_problems({
-            **k12_v2_base,
-            "scenes": [*k12_v2_base["scenes"], {"lines": ["共有からLINEを開いて確認して。"]}],
+            **k12_book_base,
+            "scenes": [*k12_book_base["scenes"], {"lines": [{"text": "共有からLINEを開いて確認して。", "say": "きょうゆうからラインをひらいてかくにんして。"}]}],
         }))
-        and any("caption:" in p for p in custom.kotoba_problems(dict(k12_v2_base), extra_caption=k12_v2_passive_cap))
+        and any("caption:" in p for p in custom.kotoba_problems(dict(k12_book_base), extra_caption=k12_passive_cap))
     )
-    segs_atm = kotoba_mod._segment_kotoba_row("「俺ってATMなのかな」と思ってます", "#ffffff", ())
-    segs_rank = kotoba_mod._segment_kotoba_row("第3位、家事にダメ出しする", "#ffffff", ())
-    mc_im = skia_mod.render_multicolor_line_rgba(segs_atm, kotoba_mod._pick_font_path("gothic"), 56)
-    k12_canvas = _PilImg.new("RGB", (1080, 1920), (24, 28, 36))
-    kotoba_mod._draw_center_hook(k12_canvas, "旦那さんの本音", 0.5, poster_title="夫が一瞬で冷める\n妻の行動\nTOP5")
+    bk_ph = _SNS(image=kotoba_mod._default_kotoba_book_image(), title="kotoba_book_base.jpg", file="kotoba_book_base.jpg", page="", move="push-in", focus=(0.5, 0.5), depth=False, clip=None, footage=None)
+    k12_book_u0 = kotoba_mod._render_photo_at(bk_ph, {}, 0.0, 0.0, 0, "kotoba", book_title=k12_book_base["masthead"])
+    k12_book_u1 = kotoba_mod._render_photo_at(bk_ph, {}, 1.0, 3.0, 0, "kotoba", book_title=k12_book_base["masthead"])
     k12_body = _PilImg.new("RGB", (1080, 1920), (24, 28, 36))
-    kotoba_mod._draw_glass_pill_caption(k12_body, "「俺ってATMなのかな」と一瞬で冷めます", "kotoba", "#ffffff", 0.5)
-    k12_right_clean = (
-        all(k12_canvas.getpixel((x, 895)) == (24, 28, 36) for x in range(936, 1080))
-        and all(k12_body.getpixel((x, 1075)) == (24, 28, 36) for x in range(936, 1080))
-        and any(k12_body.getpixel((x, 1075)) != (24, 28, 36) for x in range(380, 700, 8))
-        and all(k12_body.getpixel((x, 1360)) == (24, 28, 36) for x in range(380, 700, 16))
+    kotoba_mod._draw_book_story_caption(k12_body, "夫がスマホを見ながら生返事をしても、妻は黙っています。", "#ffffff", 0.4, span=3.6)
+    clauses_chk = kotoba_mod._split_book_breath_clauses("夫がスマホを見ながら生返事をしても、妻は黙っています。")
+    k12_center_clean = (
+        k12_book_u0.size == (1080, 1920) and k12_book_u1.size == (1080, 1920)
+        and k12_book_u0.tobytes() != k12_book_u1.tobytes()
+        and clauses_chk == ("夫がスマホを見ながら", "生返事をしても、", "妻は黙っています。")
+        and all(k12_body.getpixel((x, 960)) == (24, 28, 36) for x in range(930, 1080))
+        and any(k12_body.getpixel((x, 960)) != (24, 28, 36) for x in range(360, 720, 6))
     )
     checks.append((
-        k12_v2_gates_ok
-        and any(t == "ATMなのかな" and c == "#ff3b3b" for t, c in segs_atm)
-        and any("第3位" in t and c == "#ffd43b" for t, c in segs_rank)
-        and mc_im.width > 40 and mc_im.height > 20
-        and k12_right_clean,
-        "kotoba v2.0 locks @kano_kotoba TOP 5 Poster Hook, inline Red/Gold phrase highlights at y=1075, 1.16–1.28x speed, tension BGM, and interactive captions",
+        k12_book_gates_ok and k12_center_clean,
+        "kotoba locks @shinrinomado Open-Book vertical hook (+24.5% baked page zoom & spoken title sync), pure-white center Mincho breath clauses at cy=960, and 63–69s retention window",
     ))
 
     # 25/12/2026 Channel 1 Navy-Gold Archival Infographic v2.0 (news/koshitsu.py: Safe-Zone y=182..1438 x=64..918, 4 Cards, <=50-char ceiling, anti-CLT)
@@ -2052,18 +2043,16 @@ def main():
         "Batch 3 locks K9 shoku v3.0, K10 jinja v3.0, and K11 tabi v3.0 cx=486 Safe-Zone + 5 Hard Viral Scriptwriting Laws",
     ))
 
-    # 26/12/2026 Batch 4 — Channels 12 ('kotoba' v3.0), 13 ('otona' v3.0 Editorial Washi), 14 ('chiri' v3.0 + cross_section)
+    # 26/12/2026 Batch 4 — Channels 12 ('kotoba' Open-Book Safe-Zone), 13 ('otona' v3.0 Editorial Washi), 14 ('chiri' v3.0 + cross_section)
     from news import kotoba as kotoba_mod, chiri as chiri_mod
     from PIL import ImageChops as _PilChops
-    # 1. K12 kotoba Safe-Zone (Poster Hook + stamp + 64px body pill without \n font shrink)
+    # 1. K12 kotoba Open-Book vertical overlay + dead-center white Mincho Safe-Zone
     k12_blank = _PilImg.new("RGB", (1080, 1920), "#0a0c12")
-    k12_probe = k12_blank.copy()
-    kotoba_mod._draw_center_hook(k12_probe, "", 1.0, poster_title="【悪用厳禁】\n相手が勝手に意識する\n心理テク4選")
-    k12_hbox = _PilChops.difference(k12_probe, k12_blank).convert("L").point(lambda p: 255 if p > 6 else 0).getbbox() or (0, 0, 0, 0)
+    k12_hbox = kotoba_mod._cached_tategaki_book_overlay("ケンカしない夫婦ほど\nある日突然別れる\n本当の理由").getbbox() or (0, 0, 0, 0)
     k12_body = k12_blank.copy()
-    kotoba_mod._draw_glass_pill_caption(k12_body, "特に4つ目は相手の脳にドーパミンが出て勝手に意識し始めます。", "kotoba", "#ffffff", 1.0, keywords=("ドーパミン",))
+    kotoba_mod._draw_book_story_caption(k12_body, "「うちはケンカしないから円満」と思う人ほど危険です。", "#ffffff", 0.3, span=3.6)
     k12_bbox = _PilChops.difference(k12_body, k12_blank).convert("L").point(lambda p: 255 if p > 6 else 0).getbbox() or (0, 0, 0, 0)
-    _, k12_sz, _, _ = kotoba_mod._cached_glass_pill_rows("特に4つ目は相手の脳に\nドーパミンが出て勝手に意識します。", "kotoba", "#ffffff", ("ドーパミン",))
+    _, k12_sz, _ = kotoba_mod._cached_book_story_rows("夫がスマホを見ながら")
 
     # 2. K13 otona v3.0 Editorial Washi Top Card + Citation + Body Pill + Bottom Takeaway Pill Safe-Zone
     k13_hdr = kotoba_mod._top_header_layer("otona", "仲がいい人ほど\n突然壊れやすい本当の理由", "親しき仲にも「踏み込まない礼儀」を", "出典：対人心理学・境界線研究", title_alpha=1.0)
@@ -2088,9 +2077,9 @@ def main():
     k14_bd_box = k14_badge.getbbox() or (0, 0, 0, 0)
 
     b4_safe_ok = (
-        k12_hbox[1] >= 180 and k12_hbox[2] < 920 and k12_hbox[3] < 1480
+        k12_hbox[1] >= 180 and k12_hbox[2] < 920 and k12_hbox[3] < 1650
         and k12_bbox[1] >= 180 and k12_bbox[2] < 920 and k12_bbox[3] < 1480
-        and k12_sz >= 56
+        and k12_sz == 50
         and k13_hdr_box[1] >= 180 and k13_hdr_box[2] < 920
         and k13_bot_xy[1] >= 1360 and (k13_bot_xy[0] + k13_bot_im.width) < 920 and (k13_bot_xy[1] + k13_bot_im.height) < 1480
         and k13_bbox[1] >= 180 and k13_bbox[2] < 920 and k13_bbox[3] < 1370
@@ -2242,9 +2231,6 @@ def main():
         and not custom.validate(dict(k12_v3_story), name="2026-12-28-kenh12-otona-iroki")
         and not custom.validate(dict(k13_v3_story), name="2026-12-28-kenh13-kyorikan")
         and not custom.validate(dict(k14_v3_story), name="2026-12-28-kenh14-houyo")
-        and any("elderly U70 sentimental essay" in p for p in kotoba_mod.kotoba_v2_problems({
-            **k12_v3_story, "title": "定年退職の日、38年間無口だった夫の一言",
-        }))
         and any("music.volume" in p for p in custom.kotoba_problems({
             **k13_v3_story, "music": {"pick": "1-1", "volume": 0.68},
         }))
@@ -2260,7 +2246,7 @@ def main():
         and any("sleepy classical Bach" in p for p in custom.chiri_problems({
             **k14_v3_story, "searches": ["music:file:stories/media/music/bach-prelude-c-warm.mp3"],
         })),
-        "Batch 4 locks K12 kotoba v3.0, K13 otona v3.0 Editorial Washi, and K14 chiri v3.0 + cross_section Safe-Zone & 5 Hard Viral Script Laws",
+        "Batch 4 locks K12 kotoba Open-Book Safe-Zone, K13 otona v3.0 Editorial Washi, and K14 chiri v3.0 + cross_section Safe-Zone",
     ))
 
     # 26/12/2026 Universal 14-Channel Script Craft Gates (script_craft_problems: NHK counter sandhi, 0 duplicate padding, <=4 ending streak, complete listicles)
@@ -3309,74 +3295,19 @@ def main():
     ))
 
     from news import kotoba as kotoba_mod
-    k12_v41_base = {
-        "stage": "script",
-        "issue": 1012,
-        "date": "2026-12-30",
-        "title": "言葉通りに信じると手遅れに…女性が「大丈夫」と言う時に隠した本当の本音TOP5",
-        "source": "対人コミュニケーション心理学・非言語シグナル研究",
-        "style": "kotoba",
-        "speaker": "aivis:まお/おちつき",
-        "masthead": "女性が「大丈夫」と言う時\n心の中に隠した本音\nTOP5",
-        "keywords": ["第5位", "第4位", "第3位", "第2位", "第1位", "心のシャッター"],
-        "pace": {"speed": 1.15, "line_pause": 0.20, "scene_pause": 0.34},
-        "voice": 2.4,
-        "fx": {"motion": True, "depth": True, "text": True, "face": True, "enhance": True},
-        "searches": [
-            "music:file:stories/media/music/kotoba-modern-rhodes.mp3",
-            "file:stories/media/2026-12-30-kenh12-daijoubu/shot_01.jpg",
-        ],
-        "music": {"pick": "1-1", "volume": 0.24},
-        "scenes": [
-            {"label": "導入", "lines": [{"text": "女性の「大丈夫」を言葉通りに信じる男は、ある日突然振られます。", "say": "じょせいの「だいじょうぶ」をことばどおりにしんじるおとこは、あるひとつぜんふられます。"}]},
-            {"label": "第5位・第4位", "lines": [
-                {"text": "第5位、場の空気を壊したくない気遣い。", "say": "だいごい、ばのくうきをこわしたくないきづかい。", "yellow": True},
-                {"text": "「ここで不機嫌になったら悪い」と、自分の感情に蓋をしています。", "say": "「ここでふきげんになったらわるい」と、じぶんのかんじょうにふたをしています。"},
-                {"text": "第4位、面倒な女だと思われたくない防衛心。", "say": "だいよんい、めんどうなおんなだとおもわれたくないぼうえいしん。", "yellow": True},
-                {"text": "本当は甘えたいのに、重いと嫌われるのが怖くて強がっています。", "say": "ほんとうはあまえたいのに、おもいといやわれるのがこわくてつよがっています。"},
-            ]},
-            {"label": "第3位 SOS", "lines": [
-                {"text": "第3位、言わなくても異変に気づいてほしいサイン。", "say": "だいさんい、いわなくてもいへんにきづいてほしいサイン。", "yellow": True},
-                {"text": "「本当に大丈夫？」ともう一度だけ聞いてほしい期待があります。", "say": "「ほんとうにだいじょうぶ？」ともういちどだけきいてほしいきたいがあります。"},
-                {"text": "ここで「そっか」とスマホに戻ると、心の温度が一気に下がります。", "say": "ここで「そっか」とスマホにもどると、こころのおんどがいっきにさがります。"},
-            ]},
-            {"label": "第2位 静かな諦め", "lines": [
-                {"text": "第2位、説明しても無駄だという静かな諦め。", "say": "だいにい、せつめいしてもむだというしずかなあきらめ。", "yellow": True},
-                {"text": "過去に本音を話しても「考えすぎ」と流された記憶が言葉を止めます。", "say": "かこにほんねをはなしても「かんがえすぎ」とながされたきおくがことばをとめます。"},
-                {"text": "怒っているのではなく、あなたへの期待を手放し始めた段階です。", "say": "おこっているのではなく、あなたへのきたいをてばなしはじめただんかいです。"},
-            ]},
-            {"label": "第1位 心のシャッター", "lines": [
-                {"text": "そして第1位、心のシャッターが完全に閉じた合図。", "say": "そしてだいいちい、こころのシャッターがかんぜんにとじたあいず。", "strong": True},
-                {"text": "目が笑っていない「大丈夫、気にしないで」は許しではありません。", "say": "めがわらっていない「だいじょうぶ、きにしないで」はゆるしではありません。"},
-                {"text": "「もうこの人に何を言っても無駄」と、別れの準備を終えた通告です。", "say": "「もうこのひとになにをいってもむだ」と、わかれのじゅんびをおえたつうこくです。"},
-                {"text": "連絡も減り、あなたの前で一切わがままを言わなくなります。", "say": "れんらくもへり、あなたのまえでいっさいわがままをいわなくなります。"},
-            ]},
-            {"label": "冷徹な逆説カット", "lines": [
-                {"text": "女性がまだ怒ったり文句を言ったりするうちは、関係は修復できます。", "say": "じょせいがまだおこったりもんくをいったりするうちは、かんけいはしゅうふくできます。"},
-                {"text": "一番怖いのは涙ではなく、何も求めなくなった笑顔の「大丈夫」です。", "say": "いちばんこわいのはなみだではなく、なにももとめなくなったえがおの「だいじょうぶ」です。"},
-            ]},
-        ],
-    }
-    seg_r5 = kotoba_mod._segment_kotoba_row("第5位、過去の武勇伝を語らない余裕", "#ffd43b", ("第5位", "第1位"))
+    dip_probe = kotoba_mod._apply_dip_to_black(_PilImg.new("RGB", (1080, 1920), (200, 180, 160)), 1.0)
+    dip_luma = float(np.asarray(dip_probe.convert("L"), dtype=np.float32).mean())
     checks.append((
-        all(col == "#ffd43b" for _, col in seg_r5)
-        and not custom.kotoba_problems(dict(k12_v41_base))
-        and not custom.script_craft_problems(dict(k12_v41_base), name="2026-12-30-kenh12-daijoubu")
-        and any("体言止め noun ending" in p for p in custom.kotoba_problems({
-            **k12_v41_base,
-            "scenes": [k12_v41_base["scenes"][0], {
-                "label": "NG",
-                "lines": [{"text": "第5位は、空気を壊さない気遣いです。", "say": "だいごいは、くうきをこわさないきづかいです。"}],
-            }, *k12_v41_base["scenes"][2:]],
-        }))
-        and any("1–2 line cold paradox cut" in p for p in custom.kotoba_problems({
-            **k12_v41_base,
-            "scenes": [*k12_v41_base["scenes"][:5], {
-                "label": "NG",
-                "lines": [*k12_v41_base["scenes"][5]["lines"], {"text": "今日から優しくしましょう。", "say": "きょうからやさしくしましょう。"}],
-            }],
+        12.0 <= dip_luma <= 28.0
+        and any(">= 18 rapid multi-angle 9:16 shots" in p for p in kotoba_mod.kotoba_book_problems({
+            **k12_book_base,
+            "stage": "render",
+            "scenes": [
+                {**k12_book_base["scenes"][0], "photo": [{"pick": "2-1", "depth": False}]},
+                *[{**sc, "photo": [{"pick": "3-1", "depth": False}]} for sc in k12_book_base["scenes"][1:]],
+            ],
         })),
-        "Channel 12 v4.1 (date >= 2026-12-30) protects Gold rank colors 第5位..第2位, locks 体言止め headers + です・ます body, <=2-line cold cut & K13 firewall",
+        "Channel 12 kotoba enforces >= 18 multi-angle 9:16 storyboard shots at render stage and cinematic Dip-to-Black transitions",
     ))
 
     k13_v41_base = {

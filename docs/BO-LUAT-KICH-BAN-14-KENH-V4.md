@@ -141,14 +141,9 @@ Bất kỳ câu nào xóa đi mà người xem **không mất một dữ kiện,
   2. *Khuôn Hậu trường Siêu công trình & Vận hành ngầm* (sân bay trên biển `関西国際空港`, đáy du thuyền 6.000 khách, ga ngầm sâu 70m).
   3. *Khuôn Vùng cấm & Luật lệ kỳ lạ trên thế giới* (nơi hộ chiếu Nhật bị cấm, luật phạt gây sốc với thói quen bình thường ở Nhật).
 
-### Kênh 12 (`kotoba`) — Sức Hút Nam Nữ Trưởng Thành, Tâm Lý Ứng Dụng & Tiếng Lòng (`32–55 Tuổi`)
-- **Ranh giới**: Độc quyền quan hệ Nam ⇄ Nữ, hẹn hò & vợ chồng `32–55t` (`0%` cô độc nghỉ hưu/bạn bè tuổi 50+ của K13, `0%` tản văn ông bà già U70).
-- **Văn thể**: Giọng nữ `aivis:まお/おちつき` (`1.15x` có khoảng lặng `間`), câu cực ngắn **`<= 32` chữ** (`17–20` câu/bài). Chuẩn hóa công thức **`体言止め` cho mọi dòng xướng hạng (`第5位〜第1位`, `16–24` chữ) + `敬体 です・ます` cho lời giải mã** để vừa đanh nhịp vừa `0%` lệch văn thể. Mở `0.0s` bằng nhát cắt phá ngộ nhận trực diện; **sau cú chốt sự thật ở `第1位` là cắt đứt gọn trong `1–2` câu nghịch lý lạnh** (cấm tuyệt đối kéo thêm 3–4 câu vỗ về `内面を磨いていきましょう`). `caption.txt` giấu đáp án + hỏi đếm số mục trúng.
-- **4 Khuôn linh hoạt** *(gỡ bỏ lệnh ép mọi bài phải nhét chữ `ドーパミン / 脳`)*:
-  1. *Khuôn Khí chất & Sức hút người trưởng thành (`TOP5 / 5選`)*.
-  2. *Khuôn Vũ khí tâm lý ứng dụng (`【悪用厳禁】 / 【保存版】 4選`)* *(neo hiệu ứng tâm lý học thực nghiệm)*.
-  3. *Khuôn Giải mã tiếng lòng ẩn sau 1 câu nói/hành động (`「忙しい」「大丈夫」「なんでもいい」`)* *(neo vào hành vi & thứ tự ưu tiên đời thực, không ép nhét tên hormone)*.
-  4. *Khuôn Vết rạn ngầm & tự tôn trong hôn nhân* *(tối đa 20–25% số bài)*.
+### Kênh 12 (`kotoba`) — Kể Chuyện Tâm Lý Gia Đình, Vợ Chồng & Quan Hệ Người Trưởng Thành (Chuẩn `@shinrinomado`, [`docs/KENH-12-KOTOBA.md`](KENH-12-KOTOBA.md))
+- **Ranh giới & Chống Flop**: Vào thẳng đời sống thật trong gia đình/công sở Nhật Bản (`0%` ngụ ngôn động vật/cổ tích trẻ con, `0%` self-help hiển nhiên bôi dài 2 phút).
+- **Văn thể & Cấu trúc**: Giọng nữ `aivis:まお/おちつき` (`1.15x`, nghỉ `0.20s / 0.34s`, BGM `kotoba-modern-rhodes.mp3`). **Scene 1 chỉ gồm đúng `1` câu đọc nguyên văn tiêu đề in dọc trên trang sách mở**; thân bài `>= 6` cảnh (`>= 16` câu ngắn `<= 34` chữ, tổng **`400 – 520` chữ / `510 – 650` mora = `63 – 69s`**), phụ đề trắng tuyết chính tâm `cy = 960` tự tách nhịp thở ngắn `6 – 12` chữ.
 
 ### Kênh 13 (`otona`) — Tâm Lý Học Ranh Giới Xã Giao, Ngã Rẽ 10 Năm & Sống Độc Lập Tuổi `50+`
 - **Ranh giới**: Bạn bè, đồng nghiệp, họ hàng, hàng xóm & nghệ thuật sống tự chủ tuổi `50–70` (`0%` tình yêu/vợ chồng/mẹ chồng nàng dâu thuộc K12).
