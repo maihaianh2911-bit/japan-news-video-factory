@@ -1,0 +1,145 @@
+{
+  "demo": false,
+  "duration_seconds": 21.74,
+  "release": {
+    "url": "",
+    "published": "2026-12-30",
+    "publisher": "家族社会学・成人親子関係と帰省頻度に関する意識調査",
+    "title": "【15秒テスト】お盆や正月だけでなく、子どもが大人になっても「ふらっと帰ってくる実家」の決定的な共通点"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_00.jpg",
+      "creator": "イメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_01.jpg",
+      "creator": "イメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.jpg",
+      "creator": "イメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.jpg",
+      "creator": "イメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.jpg",
+      "creator": "イメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "kotoba-modern-rhodes.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "玄関で娘を温かく迎える母（和紙カード開幕フック）",
+      "headline": "",
+      "lines": [
+        "大人になっても子どもがふらっと帰ってくる実家には、ある共通点があります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "おとなになってもこどもがふらっとかえってくるじっかには、あるきょうつうてんがあります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "詮索される食卓と玄関前で重くなる足（2カット連続）",
+      "headline": "",
+      "lines": [
+        "1つ目は、「結婚は？」「仕事はどう？」と根掘り葉掘り聞かないこと。",
+        "詮索される家ほど、玄関の前で足が重くなります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ひとつめは、けっこんは、しごとはどう、とねほりはほりきかないこと。",
+        "せんさくされるいえほど、げんかんのまえであしがおもくなります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "親の機嫌が安定した穏やかな食卓と和紙格言ピル",
+      "headline": "",
+      "lines": [
+        "そして一番大きいのは、親自身の機嫌がいつも安定していることです。",
+        "豪華な食事より、「ただいま」と笑える空気が一番の帰省理由なのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そしていちばんおおきいのは、おやじしんのきげんがいつもあんていしていることです。",
+        "ごうかなしょくじより、ただいまとわらえるくうきがいちばんのきせいりゆうなのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    }
+  ]
+}
