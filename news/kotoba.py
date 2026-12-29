@@ -336,12 +336,25 @@ def _apply_kotoba_warm_motes(frame_rgb: Image.Image, moment: float) -> Image.Ima
 _KOTOBA_OVERSIZED_CACHE: dict[tuple, Image.Image] = {}
 
 
-def _get_kotoba_oversized(raw_im: Image.Image, fx_x: float, fx_y: float, is_book: bool) -> Image.Image:
-    tw, th = (int(W * 1.04), int(H * 1.04)) if is_book else (int(W * 1.14), int(H * 1.14))
-    key = (id(raw_im), raw_im.size, round(fx_x, 3), round(fx_y, 3), is_book)
+def _get_kotoba_oversized(raw_im: Image.Image, fx_x: float, fx_y: float, is_book: bool, book_title: str = "") -> Image.Image:
+    tw, th = int(W * 1.28), int(H * 1.28)
+    clean_bt = (book_title or "").strip() if is_book else ""
+    key = (id(raw_im), raw_im.size, round(fx_x, 3), round(fx_y, 3), is_book, clean_bt)
     if key in _KOTOBA_OVERSIZED_CACHE:
         return _KOTOBA_OVERSIZED_CACHE[key]
     rgb = raw_im.convert("RGB")
+    if is_book and clean_bt:
+        # Bake the vertical sumi-ink calligraphy & slate-blue page margin directly onto the 1080x1920 book page
+        # BEFORE oversampling so the printed text zooms 1:1 with the cotton paper!
+        if rgb.size != (W, H):
+            iw0, ih0 = rgb.size
+            sc0 = max(W / max(1, iw0), H / max(1, ih0))
+            nw0, nh0 = max(W, round(iw0 * sc0)), max(H, round(ih0 * sc0))
+            s0 = rgb.resize((nw0, nh0), Image.Resampling.LANCZOS)
+            rgb = s0.crop(((nw0 - W) // 2, (nh0 - H) // 2, (nw0 - W) // 2 + W, (nh0 - H) // 2 + H))
+        rgba_bk = rgb.convert("RGBA")
+        rgba_bk.alpha_composite(_cached_tategaki_book_overlay(clean_bt), (0, 0))
+        rgb = rgba_bk.convert("RGB")
     iw, ih = rgb.size
     sc = max(tw / max(1, iw), th / max(1, ih))
     nw, nh = max(tw, round(iw * sc)), max(th, round(ih * sc))
@@ -355,7 +368,15 @@ def _get_kotoba_oversized(raw_im: Image.Image, fx_x: float, fx_y: float, is_book
     return cropped
 
 
-def _render_photo_at(photo, parallax_cache: dict, u: float, moment: float, fallback_idx: int, variant: str) -> Image.Image:
+def _render_photo_at(
+    photo,
+    parallax_cache: dict,
+    u: float,
+    moment: float,
+    fallback_idx: int,
+    variant: str,
+    book_title: str = "",
+) -> Image.Image:
     """Render moving clip or C1-smooth sub-pixel Ken Burns / 2-layer 3D Parallax to `1080x1920`."""
     mv = MOVE_MAP.get((getattr(photo, "move", "") or "").strip().lower()) or MOVES[fallback_idx % len(MOVES)]
     fx_x, fx_y = getattr(photo, "focus", (0.5, 0.32 if variant == "kotoba" else 0.38))
@@ -376,30 +397,37 @@ def _render_photo_at(photo, parallax_cache: dict, u: float, moment: float, fallb
 
     if variant == "kotoba" and not is_live_video and not getattr(photo, "depth", True):
         is_bk = _is_book_hook_photo(photo)
-        over = _get_kotoba_oversized(raw_im, fx_x, fx_y, is_book=is_bk)
+        over = _get_kotoba_oversized(raw_im, fx_x, fx_y, is_book=is_bk, book_title=book_title if is_bk else "")
         sw, sh = over.size
-        ez = ease(u)
+        # Continuous-momentum C1 curve: immediate visible travel from frame 1 without sluggish dead-ends
+        ez = 0.38 * clamp(u) + 0.62 * ease(u)
         if is_bk:
-            z_a, z_b = 1.000, 1.028
-            ax, ay, bx, by = 0.50, 0.50, 0.50, 0.50
-        elif mv in ("push", "punch"):
-            z_a, z_b = 1.012, 1.068
-            ax, ay, bx, by = 0.50, 0.505, 0.50, 0.485
+            # +24.5% dramatic push-in zoom diving from the walnut desk right into the vertical Japanese book page,
+            # keeping 100% of the vertical calligraphy, blue margin rule, and cat mascot safely inside the frame!
+            z_a, z_b = 1.000, 1.245
+            ax, ay, bx, by = 0.500, 0.500, 0.508, 0.488
+        elif mv == "punch":
+            ez = 1.0 - ((1.0 - clamp(u)) ** 2.3)
+            z_a, z_b = 1.000, 1.245
+            ax, ay, bx, by = 0.500, 0.512, 0.500, 0.448
+        elif mv == "push":
+            z_a, z_b = 1.000, 1.215
+            ax, ay, bx, by = 0.500, 0.515, 0.500, 0.455
         elif mv == "pull":
-            z_a, z_b = 1.068, 1.012
-            ax, ay, bx, by = 0.50, 0.485, 0.50, 0.505
+            z_a, z_b = 1.215, 1.000
+            ax, ay, bx, by = 0.500, 0.455, 0.500, 0.510
         elif mv == "pan_right":
-            z_a, z_b = 1.058, 1.058
-            ax, ay, bx, by = 0.478, 0.50, 0.522, 0.50
+            z_a, z_b = 1.150, 1.210
+            ax, ay, bx, by = 0.436, 0.488, 0.564, 0.474
         elif mv == "pan_left":
-            z_a, z_b = 1.058, 1.058
-            ax, ay, bx, by = 0.522, 0.50, 0.478, 0.50
+            z_a, z_b = 1.150, 1.210
+            ax, ay, bx, by = 0.564, 0.488, 0.436, 0.474
         elif mv == "hold":
-            z_a, z_b = 1.008, 1.028
-            ax, ay, bx, by = 0.50, 0.50, 0.50, 0.495
+            z_a, z_b = 1.000, 1.120
+            ax, ay, bx, by = 0.500, 0.505, 0.500, 0.480
         else:
-            z_a, z_b = 1.015, 1.062
-            ax, ay, bx, by = 0.50, 0.505, 0.50, 0.485
+            z_a, z_b = 1.000, 1.210
+            ax, ay, bx, by = 0.500, 0.515, 0.500, 0.455
         cw_a, ch_a = sw / z_a, sh / z_a
         cw_b, ch_b = sw / z_b, sh / z_b
         x0 = clamp(sw * ax - cw_a * 0.5, 0.0, max(0.0, sw - cw_a)) * (1.0 - ez) + clamp(sw * bx - cw_b * 0.5, 0.0, max(0.0, sw - cw_b)) * ez
@@ -1523,6 +1551,7 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
     story_keywords = tuple(getattr(release, "keywords", ()) or ())
     story_has_book = (variant == "kotoba" and bool(shots) and _is_book_hook_photo(shots[0][2], kicker_top))
     book_cut_end = shots[0][1] if story_has_book else 0.0
+    book_poster_title = raw_masthead or (beats[0].lines[0] if beats and beats[0].lines else "")
 
     def compose_at(moment: float, frame_idx: int) -> Image.Image:
         sh_i = 0
@@ -1533,15 +1562,17 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
                 break
         t_a, t_b, ph, s_idx, p_i, beat = shots[sh_i]
         u = clamp((moment - t_a) / max(0.1, t_b - t_a))
+        is_book_shot = (variant == "kotoba" and sh_i == 0 and _is_book_hook_photo(ph, kicker_top))
         if ph is not None:
-            base = _render_photo_at(ph, parallax_cache, u, moment, sh_i, variant)
+            base = _render_photo_at(
+                ph, parallax_cache, u, moment, sh_i, variant,
+                book_title=book_poster_title if is_book_shot else "",
+            )
         else:
             base = Image.new("RGB", (W, H), (16, 18, 26))
 
-        is_book_shot = (variant == "kotoba" and sh_i == 0 and _is_book_hook_photo(ph, kicker_top))
         if is_book_shot:
             frame = base.convert("RGB")
-            _draw_tategaki_book_hook(frame, "", poster_title=raw_masthead or (beats[0].lines[0] if beats and beats[0].lines else ""))
         else:
             frame = _grade_frame(base, variant, frame_idx, book_story=story_has_book)
             if story_has_book:
@@ -1552,7 +1583,7 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
             prev_s_idx = shots[sh_i - 1][3] if sh_i > 0 else s_idx
             next_s_idx = shots[sh_i + 1][3] if (sh_i + 1) < len(shots) else s_idx
             # `@shinrinomado` 1:1 editing grammar:
-            # - Scene 1 (Book Cover): held cleanly for the full spoken book-title sentence (~3.0s), then 0.26s smooth dissolve into Scene 2
+            # - Scene 1 (Book Cover): held cleanly for the full spoken book-title sentence (~3.0s) with +24.5% push-in zoom, then 0.26s smooth dissolve into Scene 2
             # - Intra-scene angle cuts (Wide -> Medium -> Close-Up): crisp 0.08s cut (zero mushy ghosting)
             # - Inter-scene emotional turns (e.g. Dining Room -> Kitchen): smooth 0.46s Dip-to-Black (`暗転フェード`)
             book_tr = 0.26 if prev_is_book else 0.08
@@ -1563,10 +1594,12 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
             elif sh_i > 0 and (moment - t_a) < book_tr:
                 p_ph = shots[sh_i - 1][2]
                 if p_ph is not None:
-                    prev_raw = _render_photo_at(p_ph, parallax_cache, 1.0, moment, sh_i - 1, variant)
+                    prev_raw = _render_photo_at(
+                        p_ph, parallax_cache, 1.0, moment, sh_i - 1, variant,
+                        book_title=book_poster_title if prev_is_book else "",
+                    )
                     if prev_is_book:
                         prev_frame = prev_raw.convert("RGB")
-                        _draw_tategaki_book_hook(prev_frame, "", poster_title=raw_masthead or (beats[0].lines[0] if beats and beats[0].lines else ""))
                     else:
                         prev_frame = _grade_frame(prev_raw, variant, max(0, frame_idx - 1), book_story=True)
                     frame = Image.blend(prev_frame, frame, ease(clamp((moment - t_a) / book_tr)))
@@ -1665,7 +1698,8 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
         return frame
 
     if story_has_book:
-        cover_t = min(0.32, max(0.10, shots[0][1] * 0.45))
+        # Capture cover.jpg near t=0.04s so the profile grid cover shows the full wide book + walnut desk + pen at 1.00x
+        cover_t = 0.04
     elif variant == "kotoba":
         cover_t = min(0.45, (captions[0].end * 0.5) if captions else 0.45)
     else:
@@ -1712,8 +1746,13 @@ def stills_cinema_v3(beats, release, photos, out: Path) -> None:
         by = yellows[s_idx] if s_idx < len(yellows) else ()
         bs = strongs[s_idx] if s_idx < len(strongs) else ()
         for p_i, ph in enumerate(sc_photos):
-            base = _render_photo_at(ph, parallax_cache, 0.5, global_shot * 2.5, global_shot, variant) if ph is not None else Image.new("RGB", (W, H), (16, 18, 26))
             is_book_still = (variant == "kotoba" and s_idx == 0 and p_i == 0 and _is_book_hook_photo(ph, kicker_top))
+            bk_title_still = (raw_masthead or (beats[0].lines[0] if beats and beats[0].lines else "")) if is_book_still else ""
+            still_u = 0.0 if is_book_still else 0.5
+            base = (
+                _render_photo_at(ph, parallax_cache, still_u, global_shot * 2.5, global_shot, variant, book_title=bk_title_still)
+                if ph is not None else Image.new("RGB", (W, H), (16, 18, 26))
+            )
             frame = base.convert("RGB") if is_book_still else _grade_frame(base, variant, global_shot * 4, book_story=story_has_book)
             if story_has_book and not is_book_still:
                 frame = _apply_kotoba_warm_motes(frame, global_shot * 1.4 + 0.5)
@@ -1747,9 +1786,7 @@ def stills_cinema_v3(beats, release, photos, out: Path) -> None:
             is_y = l_idx < len(by) and bool(by[l_idx])
             is_s = l_idx < len(bs) and bool(bs[l_idx])
             if variant == "kotoba" and s_idx == 0 and p_i == 0:
-                if is_book_still:
-                    _draw_tategaki_book_hook(frame, txt, poster_title=raw_masthead)
-                else:
+                if not is_book_still:
                     _draw_center_hook(frame, txt, 1.0, poster_title=raw_masthead)
             elif story_has_book:
                 raw_line = beat.lines[l_idx] if beat.lines else txt

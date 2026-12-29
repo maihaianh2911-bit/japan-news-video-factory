@@ -95,7 +95,7 @@
         },
         {
           "pick": "5-1",
-          "move": "push-in",
+          "move": "punch-in",
           "depth": false,
           "focus": [
             0.5,
