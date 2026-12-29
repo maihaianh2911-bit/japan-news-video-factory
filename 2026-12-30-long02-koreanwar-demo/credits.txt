@@ -6,8 +6,6 @@
 - 02_seoul_tanks_1950.jpg — U.S. Defense Imagery / NARA (Seoul 1950, Public Domain) — 
 - 03_macarthur_inchon.jpg — U.S. Army Signal Corps / NARA (仁川上陸を視察するマッカーサー, Public Domain) — 
 - 06_korea_peninsula_3d_relief.jpg — 地球地図全球版標高（DEM）・衛星地形データより立体地形図作成 — 
-- 04_inchon_seawall_ladders.jpg — U.S. Marine Corps / NARA (HD-SN-99-03078, Public Domain) — 
-- 05_panmunjom_armistice.jpg — U.S. Navy / NARA (80-G-436371 板門店休戦会談, Public Domain) — 
 
 音楽 / Nhạc nền
 - satie-gnossienne-1.ogg — Erik Satie / Public domain — 
