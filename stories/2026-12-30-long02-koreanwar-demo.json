@@ -106,6 +106,7 @@
         "chapter_sub": "1950年6月〜9月 ソウル陥落と仁川への大逆転",
         "chapter_seconds": 1.5,
         "stamp": "1950年6月〜9月 ソウル・黄海",
+        "stamp_flag": ["KP", "KR", "US"],
         "credit": "出典：米国立公文書館（NARA / U.S. Signal Corps）"
       },
       "photo": [
@@ -145,6 +146,7 @@
       "rekishi": {
         "kind": "map",
         "stamp": "1950年9月15日 朝鮮半島・仁川",
+        "stamp_flag": ["KP", "KR", "US"],
         "credit": "立体地形図：地球地図全球版標高（DEM）・衛星地形データ",
         "map": {
           "title": "朝鮮半島・北緯38度線と仁川上陸作戦",
@@ -208,26 +210,29 @@
           "callouts": [
             {
               "at": [126.98, 37.56],
+              "flags": ["KR", "KP"],
               "title": "ソウル",
               "sub": "開戦3日で陥落・9月末に奪還",
               "color": "#EF4444",
-              "offset": [210, -54],
+              "offset": [215, -54],
               "fade_in": 0.0
             },
             {
               "at": [129.04, 35.15],
+              "flags": ["KR", "US"],
               "title": "釜山橋頭堡",
               "sub": "洛東江・国連軍最後の防衛線",
               "color": "#38BDF8",
-              "offset": [195, -72],
+              "offset": [205, -72],
               "fade_in": 0.08
             },
             {
               "at": [126.63, 37.46],
+              "flag": "US",
               "title": "仁川（インチョン）上陸作戦",
               "sub": "1950年9月15日 敵背後への奇襲上陸",
               "color": "#DF9B38",
-              "offset": [-280, -108],
+              "offset": [-290, -108],
               "fade_in": 0.18
             }
           ]

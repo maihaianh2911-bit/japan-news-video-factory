@@ -99,11 +99,15 @@ def test_rendering_and_covers():
                 {
                     "kind": "map",
                     "stamp": "1868年1月 鳥羽・伏見",
+                    "stamp_flag": ["MAKOTO", "KINKI"],
                     "map": {
                         "title": "京都〜鳥羽・伏見",
                         "box": [135.53, 34.85, 135.93, 35.05],
                         "routes": [{"path": [[135.75, 35.01], [135.75, 34.94]], "color": "#D63826"}],
-                        "callouts": [{"at": [135.75, 34.94], "title": "鳥羽・伏見", "sub": "薩長軍砲兵陣地"}],
+                        "callouts": [
+                            {"at": [135.769, 35.011], "flag": "MAKOTO", "title": "池田屋", "sub": "新選組白兵戦"},
+                            {"at": [135.75, 34.94], "flag": "KINKI", "title": "鳥羽・伏見", "sub": "薩長軍砲兵陣地"},
+                        ],
                     },
                 },
             ],

@@ -2684,6 +2684,25 @@ def chiri_problems(data, extra_caption=""):
                 pname = layer.get("poly") if isinstance(layer, dict) else None
                 if pname and polys and pname not in polys:
                     problems.append(f'scene {idx}: map layer "poly" {pname!r} not found in chiri.polygons ({sorted(polys)})')
+            for list_key in ("glass_cards", "map_labels"):
+                for item_i, item in enumerate(ms.get(list_key) or (), 1):
+                    if not isinstance(item, dict):
+                        continue
+                    from . import chiri as _chiri_mod
+                    f_val = item.get("flag")
+                    if isinstance(f_val, str) and f_val.strip() and f_val.strip().lower() not in ("none", "off", "false", "no"):
+                        for part in re.split(r"[,/|+\s]+", f_val.strip()):
+                            if part and not _chiri_mod.normalize_flag_code(part):
+                                problems.append(f'scene {idx}, {list_key}[{item_i}]: unknown national flag code {part!r}')
+                    for seq_key in ("flags", "line_flags"):
+                        if seq_key in item:
+                            seq = item[seq_key]
+                            if not isinstance(seq, list):
+                                problems.append(f'scene {idx}, {list_key}[{item_i}]: "{seq_key}" must be a list of ISO flag codes')
+                            else:
+                                for code_raw in seq:
+                                    if code_raw and not _chiri_mod.normalize_flag_code(code_raw):
+                                        problems.append(f'scene {idx}, {list_key}[{item_i}]: unknown national flag code {code_raw!r} in "{seq_key}"')
         if scenes and map_count / len(scenes) < 0.60:
             problems.append(f'"chiri" requires >= 60% of scenes to carry live "map" views, got {map_count}/{len(scenes)}')
     return problems

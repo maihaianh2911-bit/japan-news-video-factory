@@ -94,10 +94,10 @@ THEMES: dict[str, dict] = {
 
 REKISHI_TOP_KEYS = {
     "theme", "series", "topic", "years", "hook_headline", "hook_highlights",
-    "hook_sub", "cover_9x16", "cover_16x9", "canvases",
+    "hook_sub", "cover_9x16", "cover_16x9", "canvases", "stamp_flag",
 }
 REKISHI_SCENE_KEYS = {
-    "kind", "stamp", "credit", "hook_headline", "hook_highlights", "hook_sub", "hook_layout",
+    "kind", "stamp", "stamp_flag", "flag", "flags", "credit", "hook_headline", "hook_highlights", "hook_sub", "hook_layout",
     "chapter", "chapter_title", "chapter_sub", "chapter_seconds",
     "map",
 }
@@ -1303,13 +1303,25 @@ def _draw_frosted_tactical_callout(
     if not title and not sub:
         return frame_rgba
 
+    from . import chiri as _chiri_flags
+    flag_codes = _chiri_flags.resolve_flag_codes(spec, title, sub, max_flags=2, auto_detect=True)
+    fw_fl, fh_fl, fpad_fl = 39, 26, 4
+    flag_gap = 6.0
+    text_gap = 10.0
+    flag_imgs = [
+        im for c in flag_codes
+        if (im := _chiri_flags.render_flag_badge_rgba(c, width=fw_fl, height=fh_fl, radius=5, pad=fpad_fl)) is not None
+    ]
+    flags_w = (len(flag_imgs) * fw_fl + (len(flag_imgs) - 1) * flag_gap) if flag_imgs else 0.0
+
     f_t = get_font(int(spec.get("size", 28)), "gothic")
     f_s = get_font(int(spec.get("sub_size", 20)), "mincho")
     dm = ImageDraw.Draw(frame_rgba)
     tw_t = dm.textlength(title, font=f_t) if title else 0.0
     tw_s = dm.textlength(sub, font=f_s) if sub else 0.0
-    cw = int(round(max(180.0, max(tw_t, tw_s) + 48.0)))
-    ch = int(round((46 if title else 12) + (32 if sub else 0) + 18))
+    title_row_w = (flags_w + (text_gap if (flag_imgs and title) else 0.0) + tw_t) if (title or flag_imgs) else 0.0
+    cw = int(round(max(180.0, max(title_row_w, tw_s) + 50.0)))
+    ch = int(round((50 if (title and flag_imgs) else (46 if title else 12)) + (32 if sub else 0) + 18))
 
     off = spec.get("offset") or [0.0, -(ch * 0.5 + 48.0)]
     cx = clamp(px + float(off[0]), 90.0 + cw * 0.5, W - 90.0 - cw * 0.5)
@@ -1373,9 +1385,17 @@ def _draw_frosted_tactical_callout(
 
     ty = y0 + 14
     if title:
-        fd.text((x0 + 27, ty + round(f_t.size * 0.84)), title, font=f_t, fill=(255, 255, 255, int(255 * pop)),
+        hx_cur = x0 + 27.0
+        row_h = max(fh_fl if flag_imgs else 0, f_t.size)
+        row_cy = ty + row_h * 0.5 + 1.0
+        if flag_imgs:
+            for f_im in flag_imgs:
+                _chiri_flags._paste_flag_badge(fg, f_im, round(hx_cur), round(row_cy - fh_fl * 0.5), pad=fpad_fl, opacity=pop)
+                hx_cur += fw_fl + flag_gap
+            hx_cur = hx_cur - flag_gap + text_gap
+        fd.text((hx_cur, round(row_cy + f_t.size * 0.36)), title, font=f_t, fill=(255, 255, 255, int(255 * pop)),
                 anchor="ls", stroke_width=3, stroke_fill=(0, 0, 0, int(215 * pop)))
-        ty += round(f_t.size * 1.24)
+        ty += round(row_h * 1.18) + (3 if flag_imgs else 0)
     if sub:
         gr, gg, gb = theme["gold"]
         fd.text((x0 + 27, ty + round(f_s.size * 0.86)), sub, font=f_s, fill=(gr, gg, gb, int(248 * pop)),
@@ -1774,8 +1794,10 @@ def draw_chrono_stamp_and_credit(
     stamp: str,
     credit: str,
     theme: dict,
+    stamp_flag=None,
+    topic_hint: str = "",
 ) -> Image.Image:
-    """Draw refined top-right chronological & location stamp + subtle archival credit caption."""
+    """Draw refined top-right chronological & location stamp (with sleek mini national/faction flag badges) + archival credit."""
     stamp_clean = (stamp or "").strip()
     credit_clean = (credit or "").strip()
     if not stamp_clean and not credit_clean:
@@ -1786,18 +1808,46 @@ def draw_chrono_stamp_and_credit(
     d = ImageDraw.Draw(lay, "RGBA")
 
     if stamp_clean:
+        from . import chiri as _chiri_flags
+        flag_spec: dict = {}
+        if isinstance(stamp_flag, (list, tuple)):
+            flag_spec["flags"] = list(stamp_flag)
+        elif stamp_flag is False or (isinstance(stamp_flag, str) and stamp_flag.strip()):
+            flag_spec["flag"] = stamp_flag
+        s_codes = _chiri_flags.resolve_flag_codes(flag_spec, stamp_clean, topic_hint, max_flags=3, auto_detect=True)
+        if not s_codes and stamp_flag is not False and theme.get("name") == "nihonshi":
+            s_codes = ("jp",)
+        fw_s, fh_s, fpad_s = 30, 20, 3
+        fgap_s = 5
+        s_imgs = [
+            im for c in s_codes[:3]
+            if (im := _chiri_flags.render_flag_badge_rgba(c, width=fw_s, height=fh_s, radius=4, pad=fpad_s)) is not None
+        ]
+        flags_w = (len(s_imgs) * fw_s + (len(s_imgs) - 1) * fgap_s) if s_imgs else 0
+
         fs = get_font(25, "mincho")
         tw = d.textlength(stamp_clean, font=fs)
-        bw = int(round(tw + 44))
+        extra_w = (flags_w + 18) if s_imgs else 0
+        bw = int(round(tw + 44 + extra_w))
         bh = 48
         x1 = W - 56
         x0 = x1 - bw
         y0 = 40
         y1 = y0 + bh
         d.rounded_rectangle((x0 + 2, y0 + 4, x1 + 2, y1 + 4), radius=8, fill=(0, 0, 0, 130))
-        d.rounded_rectangle((x0, y0, x1, y1), radius=8, fill=(*theme["bg"], 212), outline=(*theme["gold"], 165), width=1)
+        d.rounded_rectangle((x0, y0, x1, y1), radius=8, fill=(*theme["bg"], 216), outline=(*theme["gold"], 172), width=1)
         d.rounded_rectangle((x1 - 13, y0 + 10, x1 - 8, y1 - 10), radius=2, fill=(*theme["accent"], 245))
-        d.text((x0 + 18, y0 + 34), stamp_clean, font=fs, fill=(*theme["text"], 250), anchor="ls",
+        tx_s = x0 + 18
+        if s_imgs:
+            fx_cur = x0 + 15
+            fy_top = y0 + (bh - fh_s) // 2
+            for s_im in s_imgs:
+                _chiri_flags._paste_flag_badge(lay, s_im, fx_cur, fy_top, pad=fpad_s, opacity=1.0)
+                fx_cur += fw_s + fgap_s
+            sep_x = fx_cur - fgap_s + 8
+            d.line((sep_x, y0 + 11, sep_x, y1 - 11), fill=(*theme["gold"], 128), width=1)
+            tx_s = sep_x + 10
+        d.text((tx_s, y0 + 34), stamp_clean, font=fs, fill=(*theme["text"], 250), anchor="ls",
                stroke_width=2, stroke_fill=(0, 0, 0, 210))
 
     if credit_clean:
@@ -2099,7 +2149,15 @@ class RekishiEngine:
             cr_artist = str(getattr(p0, "creator", "") or "").strip()
             if cr_artist and cr_artist not in ("元動画", "Wikimedia Commons"):
                 credit = f"出典：{cr_artist.split(' / ')[0]}"
-        body_rgb = draw_chrono_stamp_and_credit(body_rgb, stamp, credit, self.theme)
+        s_flag = cfg.get("stamp_flag")
+        if s_flag is None:
+            s_flag = cfg.get("flags") if "flags" in cfg else cfg.get("flag")
+        if s_flag is None:
+            s_flag = self.rk_top.get("stamp_flag")
+        topic_hint = str(self.rk_top.get("topic") or self.release.masthead or self.release.title or "")
+        body_rgb = draw_chrono_stamp_and_credit(
+            body_rgb, stamp, credit, self.theme, stamp_flag=s_flag, topic_hint=topic_hint,
+        )
 
         if chap_dur > 0.0 and local_t < chap_dur:
             card_rgb = draw_chapter_card(sphotos[0] if sphotos else None, cfg, self.theme, local_t, chap_dur)
@@ -2299,6 +2357,26 @@ def rekishi_problems(data: dict) -> list[str]:
     if theme_name not in THEMES:
         problems.append(f'story.rekishi.theme must be one of {sorted(THEMES)}, got {rk.get("theme")!r}')
 
+    from . import chiri as _chiri_flags
+
+    def _chk_flag_val(val, loc_str: str) -> None:
+        if val is None or val is False:
+            return
+        if isinstance(val, str):
+            s = val.strip()
+            if s and s.lower() not in ("none", "off", "false", "no"):
+                for part in re.split(r"[,/|+\s]+", s):
+                    if part and not _chiri_flags.normalize_flag_code(part):
+                        problems.append(f"{loc_str}: unknown flag code {part!r}")
+        elif isinstance(val, list):
+            for item_c in val:
+                if not isinstance(item_c, str) or not _chiri_flags.normalize_flag_code(item_c):
+                    problems.append(f"{loc_str}: unknown flag code {item_c!r}")
+        else:
+            problems.append(f"{loc_str}: must be a flag code string or list of flag codes, got {val!r}")
+
+    _chk_flag_val(rk.get("stamp_flag"), "story.rekishi.stamp_flag")
+
     for s_i, sc in enumerate(data.get("scenes") or (), 1):
         if not isinstance(sc, dict):
             continue
@@ -2310,6 +2388,16 @@ def rekishi_problems(data: dict) -> list[str]:
                 bad_sk = set(srk) - REKISHI_SCENE_KEYS
                 if bad_sk:
                     problems.append(f'scene {s_i}.rekishi: unknown key(s) {sorted(bad_sk)}')
+                for fk in ("stamp_flag", "flag", "flags"):
+                    if fk in srk:
+                        _chk_flag_val(srk[fk], f"scene {s_i}.rekishi.{fk}")
+                mp = srk.get("map")
+                if isinstance(mp, dict):
+                    for ci, co in enumerate(mp.get("callouts") or (), 1):
+                        if isinstance(co, dict):
+                            for fk in ("flag", "flags"):
+                                if fk in co:
+                                    _chk_flag_val(co[fk], f"scene {s_i}.rekishi.map.callouts[{ci}].{fk}")
         for l_i, ln in enumerate(sc.get("lines") or (), 1):
             if isinstance(ln, dict) and "ruby" in ln:
                 rb = ln["ruby"]

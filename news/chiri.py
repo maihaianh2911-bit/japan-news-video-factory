@@ -18,6 +18,7 @@ Upgraded (16/12/2026) for zero typographic/framing defects and high viewer reten
 import concurrent.futures
 from functools import lru_cache
 import gzip
+import io
 import json
 import math
 import os
@@ -25,6 +26,7 @@ from pathlib import Path
 import re
 import subprocess
 from urllib.request import Request, urlopen
+import zipfile
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
@@ -35,7 +37,62 @@ CHIRI_SAFE_CX = 540
 CHIRI_SAFE_RIGHT = 908
 DATA_PATH = Path(__file__).resolve().parent / "data" / "japan_prefs.json.gz"
 WORLD_DATA_PATH = Path(__file__).resolve().parent / "data" / "world_countries.json.gz"
+WORLD_FLAGS_PATH = Path(__file__).resolve().parent / "data" / "world_flags.zip"
 TILES_CACHE = Path(os.environ.get("CHIRI_TILE_CACHE", Path.home() / ".cache" / "news-chiri-tiles"))
+
+ISO3_TO_ISO2 = {
+    "JPN": "jp", "GBR": "gb", "DEU": "de", "FRA": "fr", "ITA": "it", "ESP": "es", "PRT": "pt",
+    "CHE": "ch", "AUT": "at", "NLD": "nl", "BEL": "be", "LUX": "lu", "POL": "pl", "CZE": "cz",
+    "SVK": "sk", "HUN": "hu", "ROU": "ro", "BGR": "bg", "GRC": "gr", "TUR": "tr", "NOR": "no",
+    "SWE": "se", "FIN": "fi", "DNK": "dk", "ISL": "is", "IRL": "ie", "UKR": "ua", "RUS": "ru",
+    "BLR": "by", "EST": "ee", "LVA": "lv", "LTU": "lt", "HRV": "hr", "SRB": "rs", "SVN": "si",
+    "USA": "us", "CAN": "ca", "MEX": "mx", "BRA": "br", "ARG": "ar", "CHL": "cl", "PER": "pe",
+    "COL": "co", "VEN": "ve", "URY": "uy", "PRY": "py", "BOL": "bo", "ECU": "ec", "CUB": "cu",
+    "CHN": "cn", "KOR": "kr", "PRK": "kp", "TWN": "tw", "HKG": "hk", "MNG": "mn", "VNM": "vn",
+    "THA": "th", "IDN": "id", "PHL": "ph", "MYS": "my", "SGP": "sg", "MMR": "mm", "KHM": "kh",
+    "LAO": "la", "IND": "in", "PAK": "pk", "BGD": "bd", "LKA": "lk", "NPL": "np", "KAZ": "kz",
+    "UZB": "uz", "SAU": "sa", "ARE": "ae", "QAT": "qa", "KWT": "kw", "OMN": "om", "ISR": "il",
+    "IRN": "ir", "IRQ": "iq", "SYR": "sy", "JOR": "jo", "LBN": "lb", "EGY": "eg", "MAR": "ma",
+    "DZA": "dz", "TUN": "tn", "LBY": "ly", "ZAF": "za", "NGA": "ng", "KEN": "ke", "ETH": "et",
+    "AUS": "au", "NZL": "nz", "PNG": "pg", "FJI": "fj",
+}
+
+# Ordered longest-match Japanese country/region/capital keywords -> ISO-3166-1 alpha-2 flag code
+JP_FLAG_KEYWORDS: tuple[tuple[str, str], ...] = tuple(
+    sorted(
+        (
+            ("日本列島", "jp"), ("日本", "jp"), ("北海道", "jp"), ("本州", "jp"), ("四国", "jp"), ("九州", "jp"), ("沖縄", "jp"), ("東京", "jp"),
+            ("イギリス", "gb"), ("英国", "gb"), ("ロンドン", "gb"), ("スコットランド", "gb"), ("イングランド", "gb"),
+            ("ドイツ", "de"), ("ベルリン", "de"),
+            ("フランス", "fr"), ("パリ", "fr"),
+            ("イタリア", "it"), ("ローマ", "it"), ("シチリア", "it"),
+            ("スペイン", "es"), ("マドリード", "es"),
+            ("ポルトガル", "pt"), ("リスボン", "pt"),
+            ("スイス", "ch"), ("オーストリア", "at"), ("ウィーン", "at"),
+            ("オランダ", "nl"), ("アムステルダム", "nl"), ("ベルギー", "be"), ("ブリュッセル", "be"),
+            ("ポーランド", "pl"), ("ワルシャワ", "pl"), ("チェコ", "cz"), ("ハンガリー", "hu"),
+            ("ノルウェー", "no"), ("スウェーデン", "se"), ("フィンランド", "fi"), ("デンマーク", "dk"), ("アイスランド", "is"),
+            ("アイルランド", "ie"), ("ギリシャ", "gr"), ("アテネ", "gr"), ("トルコ", "tr"), ("イスタンブール", "tr"),
+            ("ウクライナ", "ua"), ("キーウ", "ua"), ("ロシア", "ru"), ("モスクワ", "ru"),
+            ("アメリカ合衆国", "us"), ("アメリカ", "us"), ("米国", "us"), ("ニューヨーク", "us"), ("ワシントン", "us"), ("アラスカ", "us"), ("ハワイ", "us"),
+            ("カナダ", "ca"), ("メキシコ", "mx"), ("ブラジル", "br"), ("アルゼンチン", "ar"), ("チリ", "cl"), ("ペルー", "pe"),
+            ("中華人民共和国", "cn"), ("中国", "cn"), ("北京", "cn"), ("上海", "cn"),
+            ("大韓民国", "kr"), ("韓国", "kr"), ("ソウル", "kr"), ("北朝鮮", "kp"), ("台湾", "tw"), ("台北", "tw"), ("モンゴル", "mn"),
+            ("インドネシア", "id"), ("ジャカルタ", "id"), ("インド", "in"), ("ニューデリー", "in"),
+            ("ベトナム", "vn"), ("タイ", "th"), ("バンコク", "th"), ("フィリピン", "ph"), ("マレーシア", "my"), ("シンガポール", "sg"),
+            ("ネパール", "np"), ("パキスタン", "pk"), ("バングラデシュ", "bd"),
+            ("サウジアラビア", "sa"), ("アラブ首長国連邦", "ae"), ("ドバイ", "ae"), ("イスラエル", "il"), ("イラン", "ir"), ("イラク", "iq"),
+            ("エジプト", "eg"), ("カイロ", "eg"), ("南アフリカ", "za"), ("ナイジェリア", "ng"), ("ケニア", "ke"), ("モロッコ", "ma"),
+            ("オーストラリア", "au"), ("豪州", "au"), ("シドニー", "au"), ("ニュージーランド", "nz"),
+            ("欧州連合", "eu"), ("EU", "eu"), ("国連軍", "un"), ("国連", "un"),
+            ("新選組", "makoto"), ("誠の旗", "makoto"), ("錦の御旗", "kinki"), ("薩長軍", "kinki"), ("新政府軍", "kinki"), ("官軍", "kinki"),
+        ),
+        key=lambda kv: len(kv[0]),
+        reverse=True,
+    )
+)
+
+HISTORICAL_FACTION_FLAGS = frozenset(("makoto", "kinki"))
 
 WORLD_COUNTRY_ALIASES = {
     "日本": "JPN", "日本列島": "JPN", "japan": "JPN",
@@ -219,6 +276,237 @@ def world_rings_in_box(west: float, south: float, east: float, north: float) -> 
             if max(lons) >= west and min(lons) <= east and max(lats) >= south and min(lats) <= north:
                 found.append(ring)
     return found
+
+
+@lru_cache(maxsize=1)
+def _world_flags_bytes() -> dict[str, bytes]:
+    """Load bundled offline official `w160` PNG flags (`news/data/world_flags.zip`, ~250 ISO codes)."""
+    if not WORLD_FLAGS_PATH.exists():
+        return {}
+    out: dict[str, bytes] = {}
+    with zipfile.ZipFile(WORLD_FLAGS_PATH, "r") as zf:
+        for name in zf.namelist():
+            base = name.rsplit("/", 1)[-1].lower()
+            if base.endswith(".png"):
+                out[base[:-4]] = zf.read(name)
+    return out
+
+
+def normalize_flag_code(raw: str) -> str:
+    """Normalize an ISO-2 (`JP`/`uk`), ISO-3 (`JPN`/`GBR`), or Japanese/English country name into a valid bundled flag code."""
+    s = str(raw or "").strip()
+    if not s:
+        return ""
+    flags = _world_flags_bytes()
+    low = s.lower()
+    if low == "uk":
+        low = "gb"
+    if low in HISTORICAL_FACTION_FLAGS or low in flags:
+        return low
+    up = s.upper()
+    if up in ISO3_TO_ISO2 and ISO3_TO_ISO2[up] in flags:
+        return ISO3_TO_ISO2[up]
+    lut = _world_country_lookup()
+    iso3 = lut.get(s) or lut.get(up) or lut.get(low)
+    if iso3 and iso3 in ISO3_TO_ISO2 and ISO3_TO_ISO2[iso3] in flags:
+        return ISO3_TO_ISO2[iso3]
+    for kw, code in JP_FLAG_KEYWORDS:
+        if s == kw and (code in flags or code in HISTORICAL_FACTION_FLAGS):
+            return code
+    return ""
+
+
+def _detect_flags_in_text(text: str, max_flags: int = 2) -> tuple[str, ...]:
+    """Detect national flag codes left-to-right from Japanese country/region/capital mentions without substring overlap."""
+    src = str(text or "")
+    if not src:
+        return ()
+    flags = _world_flags_bytes()
+    hits: list[tuple[int, int, str]] = []
+    occupied = [False] * len(src)
+    for kw, code in JP_FLAG_KEYWORDS:
+        if code not in flags and code not in HISTORICAL_FACTION_FLAGS:
+            continue
+        start = 0
+        klen = len(kw)
+        while True:
+            idx = src.find(kw, start)
+            if idx == -1:
+                break
+            if not any(occupied[idx:idx + klen]):
+                for pos in range(idx, idx + klen):
+                    occupied[pos] = True
+                hits.append((idx, klen, code))
+            start = idx + klen
+    hits.sort(key=lambda item: item[0])
+    ordered: list[str] = []
+    for _, _, code in hits:
+        if code not in ordered:
+            ordered.append(code)
+            if len(ordered) >= max_flags:
+                break
+    return tuple(ordered)
+
+
+def resolve_flag_codes(spec: dict, *texts: str, max_flags: int = 2, auto_detect: bool = False) -> tuple[str, ...]:
+    """Resolve explicit `"flag"` / `"flags"` on a `glass_card` or `map_label`, with optional left-to-right Japanese fallback."""
+    if not isinstance(spec, dict):
+        return ()
+    raw_flag = spec.get("flag")
+    if raw_flag is False or (isinstance(raw_flag, str) and raw_flag.strip().lower() in ("none", "off", "false", "no")):
+        return ()
+    if "flags" in spec:
+        raw_list = spec["flags"]
+        if isinstance(raw_list, (list, tuple)):
+            if not raw_list:
+                return ()
+            out: list[str] = []
+            for item in raw_list:
+                c = normalize_flag_code(item)
+                if c and c not in out:
+                    out.append(c)
+            return tuple(out[:max(max_flags, len(out), 1)][:3])
+    if isinstance(raw_flag, str) and raw_flag.strip():
+        out = []
+        for part in re.split(r"[,/|+\s]+", raw_flag.strip()):
+            c = normalize_flag_code(part)
+            if c and c not in out:
+                out.append(c)
+        return tuple(out[:3])
+    if auto_detect:
+        joined = "\n".join(str(t or "") for t in texts if t)
+        return _detect_flags_in_text(joined, max_flags=max_flags)
+    return ()
+
+
+def _synthesize_historical_flag_hi(norm: str, sw: int, sh: int) -> Image.Image | None:
+    """Synthesize 4x-supersampled authentic Bakumatsu historical banners:
+    - `makoto`: Shinsengumi Asagi-iro (`#2AA8B8`) banner with white `だんだら` sawtooth band & crisp `誠` character.
+    - `kinki`: Imperial Satchō crimson-brocade `錦の御旗` (`#A8181E`) with gleaming 16-petal gold chrysanthemum/sun disc.
+    """
+    if norm == "makoto":
+        im = Image.new("RGBA", (sw, sh), (42, 168, 184, 255))
+        d = ImageDraw.Draw(im, "RGBA")
+        # White dandara sawtooth (山形模様) along lower band
+        n_peaks = 5
+        step_x = sw / float(n_peaks)
+        peak_y = round(sh * 0.67)
+        base_y = round(sh * 0.90)
+        poly = [(0.0, float(sh)), (0.0, float(base_y))]
+        for i in range(n_peaks):
+            x_l = i * step_x
+            x_m = (i + 0.5) * step_x
+            x_r = (i + 1.0) * step_x
+            poly.extend([(x_l, float(base_y)), (x_m, float(peak_y)), (x_r, float(base_y))])
+        poly.append((float(sw), float(sh)))
+        d.polygon(poly, fill=(248, 251, 255, 255))
+        d.rectangle((0, round(sh * 0.91), sw, sh), fill=(42, 168, 184, 255))
+        # Crisp bold Mincho '誠' character centered in upper Asagi field
+        mincho_p = Path(__file__).resolve().parent.parent / "fonts" / "ShipporiMinchoB1-ExtraBold.ttf"
+        f_sz = max(24, round(sh * 0.52))
+        f_m = ImageFont.truetype(str(mincho_p), f_sz) if mincho_p.is_file() else font_bold(f_sz)
+        tw = d.textlength("誠", font=f_m)
+        tx = (sw - tw) * 0.5
+        ty = round(sh * 0.53)
+        d.text((tx, ty + 2), "誠", font=f_m, fill=(10, 52, 64, 210), anchor="ls", stroke_width=4, stroke_fill=(10, 52, 64, 210))
+        d.text((tx, ty), "誠", font=f_m, fill=(255, 255, 255, 255), anchor="ls")
+        return im
+    if norm == "kinki":
+        im = Image.new("RGBA", (sw, sh), (156, 22, 28, 255))
+        d = ImageDraw.Draw(im, "RGBA")
+        # Subtle gold brocade lattice
+        step = max(14, sw // 9)
+        for gx in range(-sh, sw + sh, step):
+            d.line((gx, 0, gx + sh, sh), fill=(218, 170, 74, 42), width=2)
+            d.line((gx + sh, 0, gx, sh), fill=(218, 170, 74, 42), width=2)
+        cx, cy = sw * 0.5, sh * 0.5
+        r_outer = sh * 0.33
+        r_inner = sh * 0.16
+        # 16-petal Imperial gold chrysanthemum / radiant sun emblem
+        for k in range(16):
+            ang = k * (math.tau / 16.0)
+            px = cx + math.cos(ang) * (r_outer * 0.62)
+            py = cy + math.sin(ang) * (r_outer * 0.62)
+            pr = r_outer * 0.36
+            d.ellipse((px - pr, py - pr, px + pr, py + pr), fill=(238, 192, 78, 252), outline=(120, 16, 20, 215), width=2)
+        d.ellipse((cx - r_outer, cy - r_outer, cx + r_outer, cy + r_outer), outline=(252, 224, 132, 240), width=3)
+        d.ellipse((cx - r_inner, cy - r_inner, cx + r_inner, cy + r_inner), fill=(250, 212, 98, 255), outline=(132, 20, 22, 235), width=3)
+        return im
+    return None
+
+
+@lru_cache(maxsize=128)
+def render_flag_badge_rgba(code: str, width: int = 45, height: int = 30, radius: int = 6, pad: int = 5) -> Image.Image | None:
+    """Render a gleaming supersampled rounded-corner national/historical flag badge with subtle glass sheen, 1.5px pearl-white rim,
+    1px dark outer keyline, and soft drop shadow (total returned RGBA size is `(width + 2*pad, height + 2*pad)`)."""
+    norm = normalize_flag_code(code)
+    if not norm:
+        return None
+    sw, sh = width * 4, height * 4
+    hist_hi = _synthesize_historical_flag_hi(norm, sw, sh)
+    if hist_hi is not None:
+        face_hi = hist_hi
+    else:
+        raw = _world_flags_bytes().get(norm)
+        if not raw:
+            return None
+        src = Image.open(io.BytesIO(raw)).convert("RGBA")
+        ar = src.width / max(1.0, float(src.height))
+        if ar >= 1.22:
+            face_hi = src.resize((sw, sh), Image.Resampling.LANCZOS)
+        else:
+            # Square/non-rectangular flags (e.g. Switzerland 1:1, Nepal): preserve true emblem proportions centered on 3:2 field
+            sample_px = src.getpixel((min(2, src.width - 1), src.height // 2))
+            bg_col = sample_px if sample_px[3] >= 240 else (16, 26, 44, 242)
+            face_hi = Image.new("RGBA", (sw, sh), bg_col)
+            fit_h = sh
+            fit_w = max(1, min(sw, round(fit_h * ar)))
+            scaled = src.resize((fit_w, fit_h), Image.Resampling.LANCZOS)
+            face_hi.alpha_composite(scaled, ((sw - fit_w) // 2, (sh - fit_h) // 2))
+
+    # Subtle top-to-bottom silky glass sheen so flags gleam cleanly on frosted cards & dark satellite maps
+    arr = np.asarray(face_hi, dtype=np.float32).copy()
+    yy = np.linspace(0.0, 1.0, sh, dtype=np.float32)[:, None, None]
+    sheen = 1.06 - 0.10 * yy
+    arr[..., :3] = np.clip(arr[..., :3] * sheen + np.maximum(0.0, 0.32 - yy) * 18.0, 0.0, 255.0)
+    face_hi = Image.fromarray(arr.astype(np.uint8), "RGBA")
+
+    mask_hi = Image.new("L", (sw, sh), 0)
+    ImageDraw.Draw(mask_hi).rounded_rectangle((0, 0, sw - 1, sh - 1), radius=radius * 4, fill=255)
+    clipped_hi = Image.new("RGBA", (sw, sh), (0, 0, 0, 0))
+    clipped_hi.paste(face_hi, (0, 0), mask_hi)
+
+    # Crisp 1.5px (6px at 4x) pearl-white inner glass border
+    rim_hi = Image.new("RGBA", (sw, sh), (0, 0, 0, 0))
+    ImageDraw.Draw(rim_hi, "RGBA").rounded_rectangle(
+        (2, 2, sw - 3, sh - 3), radius=max(4, radius * 4 - 2),
+        outline=(255, 255, 255, 242), width=6,
+    )
+    clipped_hi = Image.alpha_composite(clipped_hi, rim_hi)
+    badge = clipped_hi.resize((width, height), Image.Resampling.LANCZOS)
+
+    cw, ch = width + pad * 2, height + pad * 2
+    out = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+    sd = ImageDraw.Draw(out, "RGBA")
+    sd.rounded_rectangle((pad, pad + 2, pad + width - 1, pad + height + 1), radius=radius, fill=(0, 0, 0, 185))
+    out = out.filter(ImageFilter.GaussianBlur(radius=2.2))
+    # Subtle 1px dark outer keyline so white-background flags (JP/KR) pop crisply on milky frosted glass
+    ImageDraw.Draw(out, "RGBA").rounded_rectangle(
+        (pad - 1, pad - 1, pad + width, pad + height), radius=radius + 1,
+        outline=(6, 12, 24, 138), width=1,
+    )
+    out.alpha_composite(badge, (pad, pad))
+    return out
+
+
+def _paste_flag_badge(target: Image.Image, badge: Image.Image, x: int, y: int, pad: int, opacity: float = 1.0) -> None:
+    if opacity <= 0.02:
+        return
+    if opacity < 0.995:
+        b_arr = np.array(badge, dtype=np.uint8, copy=True)
+        b_arr[..., 3] = np.clip(np.round(b_arr[..., 3].astype(np.float32) * opacity), 0, 255).astype(np.uint8)
+        badge = Image.fromarray(b_arr, "RGBA")
+    target.alpha_composite(badge, (int(x - pad), int(y - pad)))
 
 
 def lonlat_to_tile_xy(lon: float, lat: float, z: int):
@@ -498,8 +786,8 @@ def _shift_rings_equal_area(rings_lonlat: list, src_center: tuple[float, float],
     return shifted
 
 
-def draw_basemap_labels(frame: Image.Image, labels: list, to_screen) -> Image.Image:
-    """Draw subtle crisp country/city reference labels directly on the satellite basemap underneath 3D polygons."""
+def draw_basemap_labels(frame: Image.Image, labels: list, to_screen, auto_flags: bool = False) -> Image.Image:
+    """Draw crisp country/city reference labels (with sleek mini national flag pills on world maps) directly on the satellite basemap."""
     if not labels:
         return frame
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -512,18 +800,46 @@ def draw_basemap_labels(frame: Image.Image, labels: list, to_screen) -> Image.Im
             continue
         xy = to_screen(*item["at"]) if "at" in item else tuple(item.get("xy", (540.0, 860.0)))
         cx, cy = float(xy[0]), float(xy[1])
-        if not (130.0 <= cx <= 930.0 and 180.0 <= cy <= 1280.0):
+        if not (120.0 <= cx <= 940.0 and 180.0 <= cy <= 1280.0):
             continue
         sz = int(item.get("size", 27))
         f = font_bold(sz)
         tw = d.textlength(txt, font=f)
-        tx0 = clamp(cx - tw * 0.5, float(CHIRI_SAFE_LEFT), float(CHIRI_SAFE_RIGHT) - tw)
-        ty_b = cy + round(sz * 0.36)
-        alpha = int(item.get("alpha", 214))
-        col = hex_rgb(item.get("color", "#e2f1ff"))
-        d.text((tx0, ty_b + 2), txt, font=f, fill=(0, 0, 0, int(alpha * 0.88)), anchor="ls",
-               stroke_width=5, stroke_fill=(4, 10, 22, int(alpha * 0.92)))
-        d.text((tx0, ty_b), txt, font=f, fill=(*col, alpha), anchor="ls")
+        alpha = int(item.get("alpha", 228 if auto_flags else 214))
+        col = hex_rgb(item.get("color", "#eef6ff" if auto_flags else "#e2f1ff"))
+
+        flag_codes = resolve_flag_codes(item, txt, max_flags=1, auto_detect=auto_flags)
+        flag_im = render_flag_badge_rgba(flag_codes[0], width=33, height=22, radius=5, pad=4) if flag_codes else None
+        if flag_im is not None:
+            fw, fh, fpad = 33, 22, 4
+            gap = 9.0
+            tot_w = fw + gap + tw
+            gx0 = clamp(cx - tot_w * 0.5, float(CHIRI_SAFE_LEFT + 12), float(CHIRI_SAFE_RIGHT - 12) - tot_w)
+            pill_x0, pill_y0 = gx0 - 11.0, cy - 18.0
+            pill_x1, pill_y1 = gx0 + tot_w + 13.0, cy + 18.0
+            d.rounded_rectangle(
+                (pill_x0 + 1, pill_y0 + 3, pill_x1 + 1, pill_y1 + 3),
+                radius=15, fill=(0, 0, 0, int(alpha * 0.46)),
+            )
+            d.rounded_rectangle(
+                (pill_x0, pill_y0, pill_x1, pill_y1),
+                radius=15,
+                fill=(7, 17, 34, int(alpha * 0.66)),
+                outline=(214, 236, 255, int(alpha * 0.50)),
+                width=1,
+            )
+            _paste_flag_badge(layer, flag_im, round(gx0), round(cy - fh * 0.5), pad=fpad, opacity=clamp(alpha / 255.0))
+            tx0 = gx0 + fw + gap
+            ty_b = cy + round(sz * 0.35)
+            d.text((tx0, ty_b + 2), txt, font=f, fill=(0, 0, 0, int(alpha * 0.90)), anchor="ls",
+                   stroke_width=4, stroke_fill=(4, 10, 22, int(alpha * 0.92)))
+            d.text((tx0, ty_b), txt, font=f, fill=(*col, alpha), anchor="ls")
+        else:
+            tx0 = clamp(cx - tw * 0.5, float(CHIRI_SAFE_LEFT), float(CHIRI_SAFE_RIGHT) - tw)
+            ty_b = cy + round(sz * 0.36)
+            d.text((tx0, ty_b + 2), txt, font=f, fill=(0, 0, 0, int(alpha * 0.88)), anchor="ls",
+                   stroke_width=5, stroke_fill=(4, 10, 22, int(alpha * 0.92)))
+            d.text((tx0, ty_b), txt, font=f, fill=(*col, alpha), anchor="ls")
     return Image.alpha_composite(frame, layer)
 
 
@@ -585,9 +901,11 @@ def draw_glowing_polygons(frame: Image.Image, rings_lonlat, to_screen, color_rgb
 
 
 def draw_frosted_glass_card(frame: Image.Image, spec: dict, to_screen, u: float, t_sec: float,
-                            placed_boxes: list | None = None, min_cy: int = 230, max_cy: int = 1175) -> Image.Image:
+                            placed_boxes: list | None = None, min_cy: int = 230, max_cy: int = 1175,
+                            auto_flags: bool = False) -> Image.Image:
     """`@nekosukizugi` Apple-style frosted-glass translucent map callout card with live GaussianBlur backdrop,
-    colored accent divider, glass pointer triangle, and pulsing radar target pin (`final_step_50.png`)."""
+    optional gleaming rounded-corner national flag badges (`flag` / `flags` / `line_flags`), colored accent divider,
+    glass pointer triangle, and pulsing radar target pin."""
     if not isinstance(spec, dict):
         return frame
     fin = float(spec.get("fade_in", 0.0))
@@ -605,19 +923,54 @@ def draw_frosted_glass_card(frame: Image.Image, spec: dict, to_screen, u: float,
     if not title and not body_lines:
         return frame
 
-    f_title = font_bold(int(spec.get("title_size", 28)))
+    raw_line_flags = spec.get("line_flags") if isinstance(spec.get("line_flags"), (list, tuple)) else ()
+    line_flag_imgs: list[Image.Image | None] = []
+    for idx_l in range(len(body_lines)):
+        lf_code = normalize_flag_code(raw_line_flags[idx_l]) if idx_l < len(raw_line_flags) and raw_line_flags[idx_l] else ""
+        line_flag_imgs.append(render_flag_badge_rgba(lf_code, width=39, height=26, radius=5, pad=4) if lf_code else None)
+    has_line_flags = any(im is not None for im in line_flag_imgs)
+
+    hdr_flag_codes = resolve_flag_codes(
+        spec, title, *body_lines, max_flags=2,
+        auto_detect=(auto_flags and not has_line_flags),
+    )
+    hdr_flag_imgs = [im for c in hdr_flag_codes if (im := render_flag_badge_rgba(c, width=45, height=30, radius=6, pad=5)) is not None]
+
+    d_meas = ImageDraw.Draw(frame)
+    fw_hdr, fh_hdr, fpad_hdr = 45, 30, 5
+    flag_gap_hdr = 7.0
+    text_gap_hdr = 12.0
+    hdr_flags_w = (len(hdr_flag_imgs) * fw_hdr + (len(hdr_flag_imgs) - 1) * flag_gap_hdr) if hdr_flag_imgs else 0.0
+
+    t_sz = int(spec.get("title_size", 28))
+    f_title = font_bold(t_sz)
+    while title and t_sz > 22 and (hdr_flags_w + (text_gap_hdr if hdr_flag_imgs else 0.0) + d_meas.textlength(title, font=f_title)) > 524.0:
+        t_sz -= 2
+        f_title = font_bold(t_sz)
+
+    fw_ln, fh_ln, fpad_ln = 39, 26, 4
+    text_gap_ln = 11.0
     b_sz = int(spec.get("size", 46 if len(body_lines) <= 2 else 42))
     f_body = font_bold(b_sz)
-    while b_sz > 28 and any(ImageDraw.Draw(frame).textlength(ln, font=f_body) > 460 for ln in body_lines):
+
+    def _body_row_w(idx_b: int, fb_cur) -> float:
+        w_txt = d_meas.textlength(body_lines[idx_b], font=fb_cur)
+        if idx_b < len(line_flag_imgs) and line_flag_imgs[idx_b] is not None:
+            return fw_ln + text_gap_ln + w_txt
+        if not title and idx_b == 0 and hdr_flag_imgs:
+            return hdr_flags_w + text_gap_hdr + w_txt
+        return w_txt
+
+    while b_sz > 26 and any(_body_row_w(i_b, f_body) > 516.0 for i_b in range(len(body_lines))):
         b_sz -= 2
         f_body = font_bold(b_sz)
 
-    d_meas = ImageDraw.Draw(frame)
     tw_t = d_meas.textlength(title, font=f_title) if title else 0.0
-    tw_b = max((d_meas.textlength(ln, font=f_body) for ln in body_lines), default=0.0)
-    card_w = int(round(min(540.0, max(230.0, max(tw_t, tw_b) + 64.0))))
+    hdr_total_w = (hdr_flags_w + (text_gap_hdr if (hdr_flag_imgs and title) else 0.0) + tw_t) if title else 0.0
+    tw_b = max((_body_row_w(i_b, f_body) for i_b in range(len(body_lines))), default=0.0)
+    card_w = int(round(min(584.0, max(236.0, max(hdr_total_w, tw_b) + 60.0))))
     line_step = round(b_sz * 1.28)
-    title_block = 54 if title else 10
+    title_block = (60 if hdr_flag_imgs else 54) if title else 10
     card_h = int(round(title_block + len(body_lines) * line_step + 28))
 
     off = spec.get("offset") or [0.0, -(card_h * 0.5 + 82.0)]
@@ -665,19 +1018,17 @@ def draw_frosted_glass_card(frame: Image.Image, spec: dict, to_screen, u: float,
     bx1, by1 = min(W, x1), min(H, y1)
     if bx1 > bx0 + 4 and by1 > by0 + 4:
         patch = out.crop((bx0, by0, bx1, by1)).convert("RGB").filter(ImageFilter.GaussianBlur(radius=13.5)).convert("RGBA")
-        tint = Image.new("RGBA", patch.size, (18, 28, 46, 92))
-        milk = Image.new("RGBA", patch.size, (235, 244, 255, 66))
+        tint = Image.new("RGBA", patch.size, (18, 28, 46, 96))
+        milk = Image.new("RGBA", patch.size, (235, 244, 255, 64))
         frosted = Image.alpha_composite(Image.alpha_composite(patch, tint), milk)
         mask = Image.new("L", patch.size, 0)
         ImageDraw.Draw(mask).rounded_rectangle((0, 0, patch.width - 1, patch.height - 1), radius=26, fill=int(255 * pop))
-        # Subtle drop shadow behind glass card
-        pd.rounded_rectangle((x0 + 3, y0 + 8, x1 + 3, y1 + 8), radius=27, fill=(0, 0, 0, int(108 * pop)))
+        pd.rounded_rectangle((x0 + 3, y0 + 8, x1 + 3, y1 + 8), radius=27, fill=(0, 0, 0, int(112 * pop)))
         out = Image.alpha_composite(out, pin_lay)
         out.paste(frosted, (bx0, by0), mask)
 
         rim_lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         rd = ImageDraw.Draw(rim_lay, "RGBA")
-        # Glass pointer wedge toward pin `(px, py)` strictly when pin lies outside the card rectangle
         dist_p = math.hypot(px - cx, py - cy)
         tri = None
         if 24.0 < dist_p < 460.0:
@@ -696,22 +1047,56 @@ def draw_frosted_glass_card(frame: Image.Image, spec: dict, to_screen, u: float,
         if tri is not None:
             rd.polygon(tri, fill=(210, 224, 242, int(112 * pop)), outline=(255, 255, 255, int(175 * pop)))
 
-        rd.rounded_rectangle((x0, y0, x1 - 1, y1 - 1), radius=26, outline=(255, 255, 255, int(208 * pop)), width=2)
-        cur_y = y0 + 18
+        rd.rounded_rectangle((x0, y0, x1 - 1, y1 - 1), radius=26, outline=(255, 255, 255, int(212 * pop)), width=2)
+        cur_y = y0 + 16
         if title:
             tw_ti = rd.textlength(title, font=f_title)
-            ty_b = cur_y + round(f_title.size * 0.80)
-            rd.text((cx - tw_ti / 2.0, ty_b + 2), title, font=f_title, fill=(0, 0, 0, int(165 * pop)), anchor="ls")
-            rd.text((cx - tw_ti / 2.0, ty_b), title, font=f_title, fill=(255, 255, 255, int(252 * pop)), anchor="ls")
-            div_y = ty_b + 13
+            if hdr_flag_imgs:
+                hdr_h = max(fh_hdr, f_title.size)
+                hdr_cy = cur_y + hdr_h * 0.5 + 1.0
+                tot_hdr_w = hdr_flags_w + text_gap_hdr + tw_ti
+                hx_cur = cx - tot_hdr_w * 0.5
+                for f_im in hdr_flag_imgs:
+                    _paste_flag_badge(rim_lay, f_im, round(hx_cur), round(hdr_cy - fh_hdr * 0.5), pad=fpad_hdr, opacity=pop)
+                    hx_cur += fw_hdr + flag_gap_hdr
+                tx_t = hx_cur - flag_gap_hdr + text_gap_hdr
+                ty_b = round(hdr_cy + f_title.size * 0.36)
+                rd.text((tx_t, ty_b + 2), title, font=f_title, fill=(0, 0, 0, int(172 * pop)), anchor="ls")
+                rd.text((tx_t, ty_b), title, font=f_title, fill=(255, 255, 255, int(252 * pop)), anchor="ls")
+                div_y = round(cur_y + hdr_h + 13)
+            else:
+                ty_b = cur_y + 2 + round(f_title.size * 0.80)
+                rd.text((cx - tw_ti / 2.0, ty_b + 2), title, font=f_title, fill=(0, 0, 0, int(165 * pop)), anchor="ls")
+                rd.text((cx - tw_ti / 2.0, ty_b), title, font=f_title, fill=(255, 255, 255, int(252 * pop)), anchor="ls")
+                div_y = ty_b + 13
             rd.line((x0 + 26, div_y, x1 - 26, div_y), fill=(*accent, int(235 * pop)), width=3)
             cur_y = div_y + 12
 
-        for ln in body_lines:
+        for idx_b, ln in enumerate(body_lines):
             tw_l = rd.textlength(ln, font=f_body)
             ly_b = cur_y + round(b_sz * 0.86)
-            rd.text((cx - tw_l / 2.0, ly_b + 3), ln, font=f_body, fill=(0, 0, 0, int(182 * pop)), anchor="ls")
-            rd.text((cx - tw_l / 2.0, ly_b), ln, font=f_body, fill=(255, 255, 255, int(255 * pop)), anchor="ls")
+            row_cy = ly_b - round(b_sz * 0.36)
+            lf_im = line_flag_imgs[idx_b] if idx_b < len(line_flag_imgs) else None
+            if lf_im is not None:
+                row_w = fw_ln + text_gap_ln + tw_l
+                rx0 = cx - row_w * 0.5
+                _paste_flag_badge(rim_lay, lf_im, round(rx0), round(row_cy - fh_ln * 0.5), pad=fpad_ln, opacity=pop)
+                tx_l = rx0 + fw_ln + text_gap_ln
+                rd.text((tx_l, ly_b + 3), ln, font=f_body, fill=(0, 0, 0, int(185 * pop)), anchor="ls")
+                rd.text((tx_l, ly_b), ln, font=f_body, fill=(255, 255, 255, int(255 * pop)), anchor="ls")
+            elif not title and idx_b == 0 and hdr_flag_imgs:
+                row_w = hdr_flags_w + text_gap_hdr + tw_l
+                rx0 = cx - row_w * 0.5
+                hx_cur = rx0
+                for f_im in hdr_flag_imgs:
+                    _paste_flag_badge(rim_lay, f_im, round(hx_cur), round(row_cy - fh_hdr * 0.5), pad=fpad_hdr, opacity=pop)
+                    hx_cur += fw_hdr + flag_gap_hdr
+                tx_l = hx_cur - flag_gap_hdr + text_gap_hdr
+                rd.text((tx_l, ly_b + 3), ln, font=f_body, fill=(0, 0, 0, int(185 * pop)), anchor="ls")
+                rd.text((tx_l, ly_b), ln, font=f_body, fill=(255, 255, 255, int(255 * pop)), anchor="ls")
+            else:
+                rd.text((cx - tw_l / 2.0, ly_b + 3), ln, font=f_body, fill=(0, 0, 0, int(182 * pop)), anchor="ls")
+                rd.text((cx - tw_l / 2.0, ly_b), ln, font=f_body, fill=(255, 255, 255, int(255 * pop)), anchor="ls")
             cur_y += line_step
         out = Image.alpha_composite(out, rim_lay)
     return out
@@ -1611,9 +1996,10 @@ class ChiriEngine:
         km0, km1 = max(1.0, float(p_from[2])), max(1.0, float(p_to[2]))
         km = math.exp(math.log(km0) + (math.log(km1) - math.log(km0)) * ez)
 
+        is_world_view = (getattr(canvas, "scope", self.scope) == "world" or self.scope == "world")
         frame, to_screen = canvas.crop_view(lon, lat, km)
-        if mspec.get("map_labels"):
-            frame = draw_basemap_labels(frame, mspec["map_labels"], to_screen)
+        if mspec.get("map_labels") and not is_world_view:
+            frame = draw_basemap_labels(frame, mspec["map_labels"], to_screen, auto_flags=False)
 
         for layer in mspec.get("layers") or ():
             pinfo = self.polygons.get(layer.get("poly", ""))
@@ -1688,6 +2074,9 @@ class ChiriEngine:
                 extrude_3d=use_3d,
             )
 
+        if mspec.get("map_labels") and is_world_view:
+            frame = draw_basemap_labels(frame, mspec["map_labels"], to_screen, auto_flags=True)
+
         for route in mspec.get("routes") or ():
             span = route.get("span") or [0.05, 0.80]
             prog = clamp((u - span[0]) / max(0.05, span[1] - span[0]))
@@ -1742,6 +2131,7 @@ class ChiriEngine:
                     frame, gcard, to_screen, u=u, t_sec=t_abs,
                     placed_boxes=placed_boxes,
                     min_cy=360 if is_hook_scene else 224,
+                    auto_flags=is_world_view,
                 )
         return frame
 

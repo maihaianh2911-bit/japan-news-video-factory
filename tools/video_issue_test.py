@@ -3744,6 +3744,41 @@ def main():
         "Channel 10 misuteri (@yofukashi_misuteri Furigana Ruby + warpAffine) & Channel 11 chiri world scope (Natural Earth 50m geodesic spherical projection) pass all locks from 2026-12-31",
     ))
 
+    # Channel 11 offline national flag badges (`news/data/world_flags.zip`, `glass_cards` + `map_labels` + auto-detection)
+    flags_map = chiri_mod._world_flags_bytes()
+    jp_badge = chiri_mod.render_flag_badge_rgba("JP", width=45, height=30, radius=6, pad=5)
+    gb_badge = chiri_mod.render_flag_badge_rgba("GBR", width=33, height=22, radius=5, pad=4)
+    auto_world_flags = chiri_mod.resolve_flag_codes({}, "北端：北海道", "ロンドン（英国）", max_flags=2, auto_detect=True)
+    auto_dom_off = chiri_mod.resolve_flag_codes({}, "北端：北海道", max_flags=2, auto_detect=False)
+    bad_flag_caught = any(
+        "unknown national flag code" in p
+        for p in custom.chiri_problems({
+            "style": "chiri", "trial": True, "date": "2026-12-30", "masthead": "世界地図の錯覚\n日本と欧州",
+            "chiri": {
+                "scope": "world", "theme": "nekosuki",
+                "canvases": {"eu": {"box": [-10, 35, 25, 60], "z": 5}},
+                "polygons": {"jp": {"country": "JPN", "color": "#f43f5e"}},
+            },
+            "scenes": [{
+                "map": {
+                    "canvas": "eu", "from": [6, 47, 2200],
+                    "layers": [{"poly": "jp"}],
+                    "glass_cards": [{"at": [6, 47], "flag": "ZZ", "title": "テスト", "lines": ["100km"]}],
+                },
+                "lines": ["テストです。"],
+            }],
+        })
+    )
+    checks.append((
+        len(flags_map) >= 240
+        and jp_badge is not None and jp_badge.size == (55, 40)
+        and gb_badge is not None and gb_badge.size == (41, 30)
+        and auto_world_flags == ("jp", "gb")
+        and auto_dom_off == ()
+        and bad_flag_caught,
+        "Channel 11 chiri world maps bundle >=240 offline official national flags, render rounded badges on glass_cards/map_labels, auto-detect on scope=world, and reject unknown codes",
+    ))
+
     failed = [what for passed, what in checks if not passed]
     for what in failed:
         print(f"FAILED: {what}")
