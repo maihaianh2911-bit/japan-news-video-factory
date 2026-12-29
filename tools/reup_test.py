@@ -208,6 +208,47 @@ class ReupPipelineUnitTests(unittest.TestCase):
             reup_pipeline.build_inspection_contact_sheet([f0, f0, f0, f0], [5.0, 15.0, 25.0, 35.0], 0.0, 1920, 1080, ruler_jpg)
             self.assertTrue(ruler_jpg.is_file() and ruler_jpg.stat().st_size > 10000)
 
+    def test_anti_dedup_non_linear_clips_guard(self):
+        # Valid non-linear scrambled micro-clips (< 36% of 300s source, each <= 3.8s, >= 40% non-monotonic)
+        good_clips = [
+            {"src_start": 210.0, "src_end": 213.0},
+            {"src_start": 45.0, "src_end": 48.2},
+            {"src_start": 130.0, "src_end": 133.4},
+            {"src_start": 28.0, "src_end": 31.0},
+            {"src_start": 260.0, "src_end": 263.5},
+            {"src_start": 88.0, "src_end": 91.2},
+        ]
+        res = reup_pipeline.validate_anti_dedup_clips(good_clips, source_duration=300.0)
+        self.assertEqual(len(res), 6)
+        reup_dispatch.validate_spec_stdlib({"audio_mode": "narration", "narration": ["テスト"], "clips": good_clips})
+
+        # Reject clip > 3.8s
+        with self.assertRaises(ValueError):
+            reup_pipeline.validate_anti_dedup_clips(
+                [{"src_start": 100.0, "src_end": 104.5}, {"src_start": 20.0, "src_end": 23.0}, {"src_start": 80.0, "src_end": 83.0}],
+                source_duration=300.0,
+            )
+
+        # Reject monotonic linear sequence
+        with self.assertRaises(ValueError):
+            reup_pipeline.validate_anti_dedup_clips(
+                [
+                    {"src_start": 10.0, "src_end": 13.0},
+                    {"src_start": 13.5, "src_end": 16.5},
+                    {"src_start": 17.0, "src_end": 20.0},
+                    {"src_start": 20.5, "src_end": 23.5},
+                ],
+                source_duration=300.0,
+            )
+
+        # Reject > 36% total source footage ratio on a 180s source (e.g. 25 clips * 3.0s = 75s = 41.6% > 36%)
+        too_much = [
+            {"src_start": float((i * 47) % 170), "src_end": float((i * 47) % 170) + 3.0}
+            for i in range(25)
+        ]
+        with self.assertRaises(ValueError):
+            reup_pipeline.validate_anti_dedup_clips(too_much, source_duration=180.0)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

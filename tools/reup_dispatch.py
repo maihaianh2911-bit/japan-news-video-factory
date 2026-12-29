@@ -79,6 +79,28 @@ def validate_spec_stdlib(spec: dict) -> None:
             raise ValueError(f"subtitles[{idx}] missing 'text'")
         if float(s.get("end", 0)) <= float(s.get("start", 0)):
             raise ValueError(f"subtitles[{idx}] has end <= start")
+    clips = spec.get("clips")
+    if clips is not None:
+        if not isinstance(clips, list) or len(clips) < 3:
+            raise ValueError("'clips' must be a list of >= 3 non-linear micro-clips")
+        max_c = float(spec.get("max_clip_sec", 3.8))
+        non_mono = 0
+        backwards = 0
+        parsed: list[tuple[float, float]] = []
+        for i, c in enumerate(clips):
+            s0 = float(c["src_start"] if "src_start" in c else c.get("start", -1))
+            s1 = float(c["src_end"] if "src_end" in c else c.get("end", -1))
+            if s0 < 0 or s1 <= s0 + 0.35 or (s1 - s0) > max_c + 1e-4:
+                raise ValueError(f"clips[{i}] ({s0}..{s1}) must have duration in [0.35s, {max_c}s]")
+            parsed.append((s0, s1))
+        for (p0, p1), (n0, _) in zip(parsed, parsed[1:]):
+            if n0 < p0:
+                non_mono += 1
+                backwards += 1
+            elif (n0 - p1) > 12.0:
+                non_mono += 1
+        if non_mono / max(1, len(parsed) - 1) < 0.40 - 1e-6 or (len(parsed) >= 4 and backwards == 0):
+            raise ValueError("'clips' must be genuinely non-monotonic (>=40% backward jumps or >12s skips, >=1 backward jump)")
 
 
 def _run_gh(args: list[str], repo: str, check: bool = True, retries: int = 1) -> subprocess.CompletedProcess:

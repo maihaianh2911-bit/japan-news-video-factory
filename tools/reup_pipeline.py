@@ -637,7 +637,80 @@ def prepare_output_subtitles(
     return cleaned
 
 
-def validate_and_normalize_spec(spec: dict) -> dict:
+def validate_anti_dedup_clips(
+    clips: list[dict],
+    source_duration: float | None = None,
+    max_usage_ratio: float = 0.36,
+    max_clip_sec: float = 3.8,
+    min_non_monotonic_ratio: float = 0.40,
+) -> list[dict]:
+    """Validate strict Anti-Deduplication Visual Restructuring rules on `clips`:
+      a) Total used source duration <= `max_usage_ratio * source_duration` (when `source_duration >= 150s`),
+      b) Every individual clip slice has `0.4 <= (src_end - src_start) <= max_clip_sec` (`3.8s`),
+      c) Timestamp sequence is genuinely non-monotonic: >= 40% of adjacent transitions jump backwards
+         (`next.src_start < prev.src_start`) or skip `> 12.0s`, AND at least one backward temporal jump exists
+         whenever `len(clips) >= 4`.
+    Returns normalized `[{'src_start': float, 'src_end': float, ...}, ...]`.
+    """
+    if not isinstance(clips, list) or len(clips) < 3:
+        raise ValueError("Anti-dedup 'clips' must be a list of at least 3 non-linear micro-clips")
+
+    norm_clips: list[dict] = []
+    total_used = 0.0
+    for idx, item in enumerate(clips):
+        if not isinstance(item, dict):
+            raise ValueError(f"clips[{idx}] must be an object with 'src_start' and 'src_end'")
+        s0 = float(item["src_start"] if "src_start" in item else item.get("start", -1.0))
+        s1 = float(item["src_end"] if "src_end" in item else item.get("end", -1.0))
+        if s0 < 0.0 or s1 <= s0 + 0.35:
+            raise ValueError(f"clips[{idx}] invalid timestamps src_start={s0}, src_end={s1} (min duration 0.35s)")
+        dur = s1 - s0
+        if dur > max_clip_sec + 1e-4:
+            raise ValueError(
+                f"clips[{idx}] duration {dur:.2f}s exceeds anti-Content-ID max_clip_sec={max_clip_sec:.2f}s "
+                f"(src_start={s0}, src_end={s1})"
+            )
+        if source_duration is not None and source_duration > 1.0 and s1 > source_duration + 0.5:
+            raise ValueError(f"clips[{idx}] src_end={s1:.2f}s exceeds source_duration={source_duration:.2f}s")
+        entry = dict(item)
+        entry["src_start"] = round(s0, 3)
+        entry["src_end"] = round(s1, 3)
+        norm_clips.append(entry)
+        total_used += dur
+
+    if source_duration is not None and source_duration >= 150.0:
+        ratio = total_used / source_duration
+        if ratio > max_usage_ratio + 1e-4:
+            raise ValueError(
+                f"Anti-dedup violation: total used footage {total_used:.1f}s is {ratio * 100:.1f}% of "
+                f"source_duration {source_duration:.1f}s (must be <= {max_usage_ratio * 100:.0f}% / ~1/3)"
+            )
+
+    n_trans = len(norm_clips) - 1
+    if n_trans >= 1:
+        non_mono = 0
+        backwards = 0
+        for prev, nxt in zip(norm_clips, norm_clips[1:]):
+            if nxt["src_start"] < prev["src_start"]:
+                non_mono += 1
+                backwards += 1
+            elif (nxt["src_start"] - prev["src_end"]) > 12.0:
+                non_mono += 1
+        nm_ratio = non_mono / float(n_trans)
+        if nm_ratio < min_non_monotonic_ratio - 1e-6:
+            raise ValueError(
+                f"Anti-dedup violation: clip sequence is too linear ({nm_ratio * 100:.1f}% non-monotonic transitions; "
+                f"require >= {min_non_monotonic_ratio * 100:.0f}% jumping backwards or skipping >12s)"
+            )
+        if len(norm_clips) >= 4 and backwards == 0:
+            raise ValueError(
+                "Anti-dedup violation: 'clips' has 0 backward timestamp jumps; must shuffle temporal order non-linearly!"
+            )
+
+    return norm_clips
+
+
+def validate_and_normalize_spec(spec: dict, source_duration: float | None = None) -> dict:
     """Validate `<job_id>_spec.json` and fill channel-aware defaults. Raises `ValueError` on bad schema."""
     if not isinstance(spec, dict):
         raise ValueError("spec must be a JSON object")
@@ -718,6 +791,17 @@ def validate_and_normalize_spec(spec: dict) -> dict:
             raise ValueError(f"subtitles[{idx}] must be an object with non-empty 'text'")
         if float(sub.get("end", 0)) <= float(sub.get("start", 0)):
             raise ValueError(f"subtitles[{idx}] has end <= start ({sub})")
+
+    raw_clips = norm.get("clips")
+    if raw_clips is not None:
+        max_ratio = float(norm.get("max_source_usage_ratio", 0.36))
+        max_c_sec = float(norm.get("max_clip_sec", 3.8))
+        norm["clips"] = validate_anti_dedup_clips(
+            raw_clips,
+            source_duration=source_duration,
+            max_usage_ratio=max_ratio,
+            max_clip_sec=max_c_sec,
+        )
 
     return norm
 
@@ -1935,13 +2019,57 @@ def build_narration_track_and_timeline(
     )
 
     # Align video segments cleanly to `total_voice_dur`
+    explicit_clips = spec.get("clips") or []
     broll_shots = spec.get("broll_shots") or []
-    max_shot_sec = float(spec.get("max_shot_sec") or 0.0)
+    max_shot_sec = float(spec.get("max_clip_sec") or spec.get("max_shot_sec") or 3.8)
     base_spd = float(spec.get("speed_factor") or 1.04)
     has_explicit_v = any("video_start" in b and "video_end" in b for b in beats)
     t_segments: list[TimelineSegment] = []
 
-    if broll_shots:
+    if explicit_clips:
+        # Non-linear shuffled micro-clips (`clips: [{"src_start": ..., "src_end": ...}, ...]`).
+        # Note: `clips` timestamps are relative to `trim_start` (with default `start_sec: 0.0`, exact raw video seconds!).
+        pool: list[TimelineSegment] = []
+        for cl in explicit_clips:
+            s0 = max(0.0, min(clip_dur - 0.35, float(cl["src_start"]) - trim_start))
+            s1 = max(s0 + 0.35, min(clip_dur, float(cl["src_end"]) - trim_start))
+            spd = float(cl.get("speed") or base_spd)
+            pool.append(TimelineSegment(s0, s1, spd))
+
+        pool_out_dur = sum(s.out_duration for s in pool)
+        if pool_out_dur >= total_voice_dur:
+            # Trim tail of clip sequence to match `total_voice_dur` to 0.0001s
+            rem = total_voice_dur
+            for seg in pool:
+                if rem <= 0.02:
+                    break
+                if seg.out_duration <= rem + 0.03:
+                    t_segments.append(seg)
+                    rem -= seg.out_duration
+                else:
+                    t_segments.append(TimelineSegment(seg.src_start, seg.src_start + rem * seg.speed, seg.speed))
+                    rem = 0.0
+                    break
+        elif pool_out_dur >= total_voice_dur * 0.72:
+            # Adjust per-clip playback speed gently within cinema bounds so the exact non-linear sequence fills `total_voice_dur` without repeating!
+            scale_spd = pool_out_dur / total_voice_dur  # < 1.0 -> slightly slower micro-clips, 0 repeats!
+            for seg in pool:
+                t_segments.append(TimelineSegment(seg.src_start, seg.src_end, max(0.72, seg.speed * scale_spd)))
+        else:
+            # Cycle through shuffled pool in reverse/interleaved order if voiceover is longer than pool
+            rem = total_voice_dur
+            order = list(pool) + list(reversed(pool[:-1]))
+            p_idx = 0
+            while rem > 0.04:
+                cand = order[p_idx % len(order)]
+                p_idx += 1
+                if cand.out_duration <= rem + 0.04:
+                    t_segments.append(cand)
+                    rem -= cand.out_duration
+                else:
+                    t_segments.append(TimelineSegment(cand.src_start, cand.src_start + rem * cand.speed, cand.speed))
+                    rem = 0.0
+    elif broll_shots:
         # Curated anti-Content-ID B-roll shot pool (`[{"start": s0, "end": s1}, ...]`),
         # automatically sub-sliced so NO continuous uncut shot exceeds `max_shot_sec` (e.g. 3.8s)!
         cap_out = max_shot_sec if max_shot_sec >= 1.5 else 3.8
@@ -2227,19 +2355,28 @@ def run_render(raw_video: Path, spec_path: Path, out_dir: Path, job_id_override:
         raise FileNotFoundError(f"Spec JSON not found: {spec_path}")
 
     raw_spec = json.loads(spec_path.read_text(encoding="utf-8"))
-    spec = validate_and_normalize_spec(raw_spec)
+    meta = probe_media(raw_video)
+    raw_dur = max(0.5, float(meta["duration"]))
+    spec = validate_and_normalize_spec(raw_spec, source_duration=raw_dur)
     job_id = (job_id_override or spec.get("job_id") or spec_path.stem.removesuffix("_spec")).strip()
     if not JOB_ID_RE.match(job_id):
         raise ValueError(f"Unsafe job_id: {job_id!r}")
 
     out_dir.mkdir(parents=True, exist_ok=True)
-    meta = probe_media(raw_video)
-    raw_dur = max(0.5, float(meta["duration"]))
     trim_start = max(0.0, float(spec["start_sec"]))
     trim_end = min(raw_dur, float(spec["end_sec"])) if spec["end_sec"] is not None else raw_dur
     if trim_end <= trim_start + 0.35:
         raise ValueError(f"Invalid trim window [{trim_start}, {trim_end}] on raw duration {raw_dur}s")
     clip_dur = trim_end - trim_start
+
+    # Enforce <= 36% source footage ratio even when `clips` isn't used if `enforce_max_usage` is True (default True on narration >= 150s)
+    if raw_dur >= 150.0 and not spec.get("clips") and bool(spec.get("enforce_anti_dedup", spec["audio_mode"] == "narration")):
+        max_ratio = float(spec.get("max_source_usage_ratio", 0.36))
+        if (clip_dur / raw_dur) > max_ratio + 1e-4:
+            raise ValueError(
+                f"Anti-dedup violation: linear trim [{trim_start:.1f}s..{trim_end:.1f}s] uses {clip_dur / raw_dur * 100:.1f}% "
+                f"of {raw_dur:.1f}s source (> {max_ratio * 100:.0f}%). Provide non-linear 'clips' (<= 3.8s each, <= 35% total)!"
+            )
 
     with tempfile.TemporaryDirectory(prefix="reup_rn_") as tmp:
         work = Path(tmp)
