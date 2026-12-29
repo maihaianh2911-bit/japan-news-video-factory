@@ -1,0 +1,326 @@
+{
+  "demo": false,
+  "duration_seconds": 70.68,
+  "release": {
+    "url": "",
+    "published": "2026-12-30",
+    "publisher": "米ニューヨーク脊椎外科 ケネス・ハンスラジ博士『Surgical Technology International』頸椎荷重論文",
+    "title": "下を向いてスマホを見るだけで首に「27kg」…8歳児1人分が頸椎を潰すスマホ首の衝撃解剖学"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.mp4",
+      "creator": "3D解剖イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.mp4",
+      "creator": "3D解剖イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.mp4",
+      "creator": "3D解剖イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.mp4",
+      "creator": "3D解剖イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.mp4",
+      "creator": "3D解剖イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_07.mp4",
+      "creator": "3D解剖イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_08.mp4",
+      "creator": "3D解剖イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_09.mp4",
+      "creator": "3D解剖イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_10.mp4",
+      "creator": "3D解剖イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_11.mp4",
+      "creator": "3D解剖イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_12.mp4",
+      "creator": "3D解剖イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_13.mp4",
+      "creator": "3D解剖イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_14.mp4",
+      "creator": "3D解剖イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_15.mp4",
+      "creator": "3D解剖イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_16.mp4",
+      "creator": "3D解剖イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "chiri-pulse-discovery.mp3",
+    "page": "",
+    "creator": "Title: Map Discovery Kalimba Pulse (Original Procedural Synthesis)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "首に27キロの衝撃",
+      "headline": "",
+      "lines": [
+        "下を向いてスマホを見る瞬間、あなたの首には「27キロ」の重りが乗っている。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "したをむいてスマホをみるしゅんかん、あなたのくびにはにじゅうななキロのおもりがのっている。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "本来の頭5キロとてこの原理",
+      "headline": "",
+      "lines": [
+        "人間の頭は本来、ボウリングの球と同じ約5キロの重さしかない。",
+        "背骨の真上に乗っていれば、7つの首の骨が無理なく支えられる。",
+        "だが頭が前に傾いた途端、首の骨にはてこの原理で負荷が跳ね上がる。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "にんげんのあたまはほんらい、ボウリングのたまとおなじやくごキロのおもさしかない。",
+        "せぼねのまうえにのっていれば、ななつのくびのほねがむりなくささえられる。",
+        "だがあたまがまえにかたむいたとたん、くびのほねにはてこのげんりでふかがはねあがる。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "15度12kgから60度27kgへ",
+      "headline": "",
+      "lines": [
+        "米国の脊椎外科医の計測では、わずか15度傾くだけで負荷は12キロ。",
+        "30度で18キロに達し、画面を覗き込む60度では実に27キロになる。",
+        "8歳の子ども1人を首の後ろに肩車したまま、画面を見ている計算だ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "べいこくのせきついげかいのけいそくでは、わずかじゅうごどかたむくだけでふかはじゅうにキロ。",
+        "さんじゅうどでじゅうはちキロにたっし、がめんをのぞきこむろくじゅうどではじつににじゅうななキロになる。",
+        "はっさいのこどもひとりをくびのうしろにかたぐるましたまま、がめんをみているけいさんだ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "カーブ消失と自律神経圧迫",
+      "headline": "",
+      "lines": [
+        "この重さに耐え続けると、衝撃を逃がす首の緩やかなカーブが消える。",
+        "骨の隙間を通る太い血管と、自律神経の束がじわじわ圧迫されていく。",
+        "肩こりだけでなく、原因不明の頭痛や浅い呼吸まで引き起こすのだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "このおもさにたえつづけると、しょうげきをにがすくびのゆるやかなカーブがきえる。",
+        "ほねのすきまをとおるふといけっかんと、じりつしんけいのたばがじわじわあっぱくされていく。",
+        "かたこりだけでなく、げんいんふめいのずつうやあさいこきゅうまでひきおこすのだ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "肺活量30%減と脳疲労",
+      "headline": "",
+      "lines": [
+        "さらに下向き姿勢は胸郭を潰し、肺に入る酸素を最大30%も減らす。",
+        "脳へ届く酸素まで不足し、休んでいるつもりが脳の疲労は逆に溜まる。",
+        "対策は首を起こすのではなく、スマホ側を目の高さへ持ち上げることだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "さらにしたむきしせいはきょうかくをつぶし、はいにはいるさんそをさいだいさんじゅっパーセントもへらす。",
+        "のうへとどくさんそまでふそくし、やすんでいるつもりがのうのひろうはぎゃくにたまる。",
+        "たいさくはくびをおこすのではなく、スマホがわをめのたかさへもちあげることだ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "今この瞬間の角度確認",
+      "headline": "",
+      "lines": [
+        "今この動画を見ている瞬間、あなたの首は何度に曲がっているだろうか？",
+        "鎖骨の上に指を当て、あごが前に出ていないか今すぐ確かめてほしい。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "いまこのどうがをみているしゅんかん、あなたのくびはなんどにまがっているだろうか？",
+        "さこつのうえにゆびをあて、あごがまえにでていないかいますぐたしかめてほしい。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    }
+  ]
+}
