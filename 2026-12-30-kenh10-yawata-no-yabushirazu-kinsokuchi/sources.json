@@ -1,0 +1,324 @@
+{
+  "demo": false,
+  "duration_seconds": 70.63,
+  "release": {
+    "url": "",
+    "published": "2026-12-30",
+    "publisher": "千葉県市川市史・葛飾八幡宮および『江戸名所図会』不知森（八幡の藪知らず）史料",
+    "title": "駅前の大通りにあるのに1000年間誰も入れない…一歩入れば二度と出られない禁足地「八幡の藪知らず」"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Yawatano-yabusirazu.jpg",
+      "title": "Yawatano-yabusirazu.jpg",
+      "creator": "Namazu-tron",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Yawatano-yabusirazu_Motoyawata.jpg",
+      "title": "Yawatano-yabusirazu Motoyawata.jpg",
+      "creator": "しんぎんぐきゃっと",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Yawatano-yabusirazu_Bush.jpg",
+      "title": "Yawatano-yabusirazu Bush.jpg",
+      "creator": "しんぎんぐきゃっと",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Taira_no_masakado_kubiduka_Tokyo.JPG",
+      "title": "Taira no masakado kubiduka Tokyo.JPG",
+      "creator": "Kakidai",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:NDL-DC_762376_0124_0021crd-ShirazuHachimannoMori.jpg",
+      "title": "NDL-DC 762376 0124 0021crd-ShirazuHachimannoMori.jpg",
+      "creator": "田山宗尭",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_07.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Katsushika_Hachiman-g%C5%AB_6.jpg",
+      "title": "Katsushika Hachiman-gū 6.jpg",
+      "creator": "掬茶",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_08.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Katsushika-hachimangu,_zuishinmon.jpg",
+      "title": "Katsushika-hachimangu, zuishinmon.jpg",
+      "creator": "Saigen Jiro",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_09.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Taira_no_Masakado_Kubizuka.jpg",
+      "title": "Taira no Masakado Kubizuka.jpg",
+      "creator": "菊竹若狭",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_10.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "駅前1000年の禁足地",
+      "headline": "大通り沿いに残された不可侵の竹藪",
+      "lines": [
+        "駅前の大通りに面しているのに、1000年間誰も足を踏み入れない禁足地がある。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "えきまえのおおどおりにめんしているのに、せんねんかんだれもあしをふみいれないきんそくちがある。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "18メートル四方の謎",
+      "headline": "向こう側が透けて見えるほど小さな森",
+      "lines": [
+        "千葉県市川市に実在する、「八幡の藪知らず」だ。",
+        "広さはわずか18メートル四方で、外から向こう側の道路が透けて見えるほど小さい。",
+        "それなのに「一度入れば二度と出られない」と、江戸時代から固く恐れられてきた。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ちばけんいちかわしにじつざいする、やわたのやぶしらずだ。",
+        "ひろさはわずかじゅうはちメートルしほうで、そとからむこうがわのどうろがすけてみえるほどちいさい。",
+        "それなのにいちどはいればにどとでられないと、えどじだいからかたくおそれられてきた。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Yawatano-yabusirazu.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Yawatano-yabusirazu.jpg",
+        "https://commons.wikimedia.org/wiki/File:Yawatano-yabusirazu_Motoyawata.jpg",
+        "https://commons.wikimedia.org/wiki/File:Yawatano-yabusirazu_Bush.jpg"
+      ]
+    },
+    {
+      "label": "平将門と古地図の不知森",
+      "headline": "幕府ですら手を出せなかった聖域",
+      "lines": [
+        "由来には、平将門の怨霊が宿るという説や、古代の貴人の墓という伝承が残る。",
+        "江戸の古地図にも「不知森」と記され、幕府ですら手を出せない聖域だった。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ゆらいには、たいらのまさかどのおんりょうがやどるというせつや、こだいのきじんのはかというでんしょうがのこる。",
+        "えどのこちずにもしらずのもりとしるされ、ばくふですらてをだせないせいいきだった。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Taira_no_masakado_kubiduka_Tokyo.JPG",
+        "https://commons.wikimedia.org/wiki/File:NDL-DC_762376_0124_0021crd-ShirazuHachimannoMori.jpg"
+      ]
+    },
+    {
+      "label": "神職すら入らない掟",
+      "headline": "倒れた竹も切らず自然に土へ還す",
+      "lines": [
+        "最も異様なのは、管理する神社の神職すら中へ入らないことだ。",
+        "台風で竹が倒れても人の手では切らず、自然に朽ちて土へ還るまで見守られる。",
+        "藪の縁に建つ小さな社も、森の奥ではなく道路の境界ギリギリに祀られているのだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "もっともいようなのは、かんりするじんじゃのしんしょくすらなかへはいらないことだ。",
+        "たいふうでたけがたおれてもひとのてではきらず、しぜんにくちてつちへかえるまでみまもられる。",
+        "やぶのふちにたつちいさなやしろも、もりのおくではなくどうろのきょうかいギリギリにまつられているのだ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Katsushika_Hachiman-g%C5%AB_6.jpg"
+      ]
+    },
+    {
+      "label": "都市開発が避けた結界",
+      "headline": "物理的な柵を超えた日本人の畏怖",
+      "lines": [
+        "かつては底なし沼や、窪地に溜まる有毒ガスが原因ではないかとも推測された。",
+        "だが真の理由は、物理的な柵ではなく日本人が守り抜いた「心の結界」にある。",
+        "都市開発の波も、この18メートルだけは避けて通った。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "かつてはそこなしぬまや、くぼちにたまるゆうどくガスがげんいんではないかともすいそくされた。",
+        "だがしんのりゆうは、ぶつりてきなさくではなくにほんじんがまもりぬいたこころのけっかいにある。",
+        "としかいはつのなみも、このじゅうはちメートルだけはさけてとおった。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Katsushika-hachimangu,_zuishinmon.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "止まった1000年の時間",
+      "headline": "踏み込まないことで守られる聖域",
+      "lines": [
+        "市役所と車の騒音に囲まれながら、石柵の内側だけ1000年前の時間が止まっている。",
+        "踏み込まないことで神聖さを守るこの小さな竹藪は、今も静かに街を見つめているのだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しやくしょとくるまのそうおんにかこまれながら、いしさくのうちがわだけせんねんまえのじかんがとまっている。",
+        "ふみこまないことでしんせいさをまもるこのちいさなたけやぶは、いまもしずかにまちをみつめているのだ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Taira_no_Masakado_Kubizuka.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Taira_no_Masakado_Kubizuka.jpg",
+        ""
+      ]
+    }
+  ]
+}
