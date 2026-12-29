@@ -299,7 +299,7 @@ def _apply_kotoba_warm_motes(frame_rgb: Image.Image, moment: float) -> Image.Ima
     return Image.alpha_composite(frame_rgb.convert("RGBA"), overlay).convert("RGB")
 
 
-_KOTOBA_OVERSIZED_CACHE: dict[tuple, Image.Image] = {}
+_KOTOBA_OVERSIZED_CACHE: dict[tuple, tuple[Image.Image, Image.Image]] = {}
 
 
 def _get_kotoba_oversized(raw_im: Image.Image, fx_x: float, fx_y: float, is_book: bool, book_title: str = "") -> Image.Image:
@@ -307,11 +307,11 @@ def _get_kotoba_oversized(raw_im: Image.Image, fx_x: float, fx_y: float, is_book
     clean_bt = (book_title or "").strip() if is_book else ""
     key = (id(raw_im), raw_im.size, round(fx_x, 3), round(fx_y, 3), is_book, clean_bt)
     if key in _KOTOBA_OVERSIZED_CACHE:
-        return _KOTOBA_OVERSIZED_CACHE[key]
+        cached_src, cached_crop = _KOTOBA_OVERSIZED_CACHE[key]
+        if cached_src is raw_im:
+            return cached_crop
     rgb = raw_im.convert("RGB")
     if is_book and clean_bt:
-        # Bake the vertical sumi-ink calligraphy & slate-blue page margin directly onto the 1080x1920 book page
-        # BEFORE oversampling so the printed text zooms 1:1 with the cotton paper!
         if rgb.size != (W, H):
             iw0, ih0 = rgb.size
             sc0 = max(W / max(1, iw0), H / max(1, ih0))
@@ -330,7 +330,7 @@ def _get_kotoba_oversized(raw_im: Image.Image, fx_x: float, fx_y: float, is_book
     cropped = scaled.crop((ox, oy, ox + tw, oy + th))
     if len(_KOTOBA_OVERSIZED_CACHE) >= 32:
         _KOTOBA_OVERSIZED_CACHE.pop(next(iter(_KOTOBA_OVERSIZED_CACHE)))
-    _KOTOBA_OVERSIZED_CACHE[key] = cropped
+    _KOTOBA_OVERSIZED_CACHE[key] = (raw_im, cropped)
     return cropped
 
 
@@ -347,8 +347,8 @@ def _render_photo_at(
     mv = MOVE_MAP.get((getattr(photo, "move", "") or "").strip().lower()) or MOVES[fallback_idx % len(MOVES)]
     fx_x, fx_y = getattr(photo, "focus", (0.5, 0.32 if variant == "kotoba" else 0.38))
 
-    breath_x = 0.0 if variant == "kotoba" else (0.008 * math.sin(moment * 1.35 + fallback_idx * 1.7))
-    breath_y = 0.0 if variant == "kotoba" else (0.006 * math.cos(moment * 1.05 + fallback_idx * 2.3))
+    breath_x = 0.0 if variant in ("kotoba", "otona") else (0.008 * math.sin(moment * 1.35 + fallback_idx * 1.7))
+    breath_y = 0.0 if variant in ("kotoba", "otona") else (0.006 * math.cos(moment * 1.05 + fallback_idx * 2.3))
 
     raw_im = None
     is_live_video = False
@@ -361,18 +361,28 @@ def _render_photo_at(
     else:
         raw_im = photo.image
 
-    if variant == "kotoba" and not is_live_video and (bool(book_title) or not getattr(photo, "depth", True)):
-        is_bk = bool(book_title) or _is_book_hook_photo(photo)
+    if variant in ("kotoba", "otona") and not is_live_video and (variant == "otona" or bool(book_title) or not getattr(photo, "depth", True)):
+        is_bk = (variant == "kotoba") and (bool(book_title) or _is_book_hook_photo(photo))
         src_im = raw_im if (not is_bk or _is_book_hook_photo(photo)) else _default_kotoba_book_image()
         over = _get_kotoba_oversized(src_im, fx_x, fx_y, is_book=is_bk, book_title=book_title if is_bk else "")
-        sw, sh = over.size
-        # Continuous-momentum C1 curve: immediate visible travel from frame 1 without sluggish dead-ends
-        ez = 0.38 * clamp(u) + 0.62 * ease(u)
+        sw, sh = float(over.width), float(over.height)
+        ez = (0.24 * clamp(u) + 0.76 * ease(u)) if variant == "otona" else (0.38 * clamp(u) + 0.62 * ease(u))
         if is_bk:
-            # +24.5% dramatic push-in zoom diving from the walnut desk right into the vertical Japanese book page,
-            # keeping 100% of the vertical calligraphy, blue margin rule, and cat mascot safely inside the frame!
             z_a, z_b = 1.000, 1.245
             ax, ay, bx, by = 0.500, 0.500, 0.508, 0.488
+        elif variant == "otona":
+            if mv == "pull":
+                z_a, z_b = 1.195, 1.000
+                ax, ay, bx, by = 0.500, 0.468, 0.500, 0.508
+            elif mv == "pan_right":
+                z_a, z_b = 1.145, 1.195
+                ax, ay, bx, by = 0.445, 0.490, 0.555, 0.482
+            elif mv == "pan_left":
+                z_a, z_b = 1.145, 1.195
+                ax, ay, bx, by = 0.555, 0.490, 0.445, 0.482
+            else:
+                z_a, z_b = 1.000, 1.195
+                ax, ay, bx, by = 0.500, 0.508, 0.500, 0.468
         elif mv == "punch":
             ez = 1.0 - ((1.0 - clamp(u)) ** 2.3)
             z_a, z_b = 1.000, 1.245
@@ -402,7 +412,11 @@ def _render_photo_at(
         cw = cw_a * (1.0 - ez) + cw_b * ez
         ch = ch_a * (1.0 - ez) + ch_b * ez
         if _cv2 is not None:
-            mat = np.array([[cw / float(W), 0.0, x0], [0.0, ch / float(H), y0]], dtype=np.float32)
+            sx = cw / float(W)
+            sy = ch / float(H)
+            tx = x0 + 0.5 * (sx - 1.0)
+            ty = y0 + 0.5 * (sy - 1.0)
+            mat = np.array([[sx, 0.0, tx], [0.0, sy, ty]], dtype=np.float32)
             warped = _cv2.warpAffine(
                 np.asarray(over, dtype=np.uint8), mat, (W, H),
                 flags=_cv2.INTER_CUBIC | _cv2.WARP_INVERSE_MAP,
@@ -583,8 +597,8 @@ def _draw_glass_pill_caption(frame: Image.Image, text: str, variant: str, fill_h
     otona_yc = 1228 if has_bottom_pill else 1288
     y_center = otona_yc if variant == "otona" else 1366
 
-    pop = ease(min(1.0, max(0.0, age / 0.14)))
-    y_shift = int(round(8 * (1.0 - pop)))
+    pop = 1.0 if variant == "otona" else ease(min(1.0, max(0.0, age / 0.14)))
+    y_shift = 0 if variant == "otona" else int(round(8 * (1.0 - pop)))
     x0 = max(172, min(908 - pill_w, 540 - pill_w // 2))
     max_y_bot = (1356 if has_bottom_pill else 1424) if variant == "otona" else 1456
     y0 = max(188, min(max_y_bot - pill_h, y_center - pill_h // 2 + y_shift))
@@ -592,12 +606,12 @@ def _draw_glass_pill_caption(frame: Image.Image, text: str, variant: str, fill_h
     pill_box = Image.new("RGBA", (pill_w, pill_h), (0, 0, 0, 0))
     d = ImageDraw.Draw(pill_box)
     if variant == "otona":
-        bg_alpha = int(round(172 * (0.45 + 0.55 * pop)))
+        bg_alpha = 186
         d.rounded_rectangle(
             (0, 0, pill_w - 1, pill_h - 1),
             radius=14,
             fill=(10, 12, 18, bg_alpha),
-            outline=(212, 195, 163, int(round(52 * pop))),
+            outline=(212, 195, 163, 62),
             width=1,
         )
 
@@ -1015,17 +1029,28 @@ def _top_header_layer(variant: str, masthead: str, kicker: str, era: str, title_
 
 
 def _build_shot_timeline(beats, photos, intervals, captions, kicker: str = ""):
-    """Map every visual pick (`photo`) to its exact `[t_start, t_end]` interval across the full video."""
+    """Map every visual pick (`photo`) to its exact `[t_start, t_end]` interval across the full video (font-independent character sync)."""
     shots = []
-    cap_idx = 0
-    from . import render as R
+    cap_ptr = 0
+    n_caps = len(captions)
+
+    def _norm_c(s: str) -> str:
+        return re.sub(r"\s+", "", (s or ""))
+
     for s_idx, (beat, (s0, s1)) in enumerate(zip(beats, intervals)):
         sc_photos = list((photos or {}).get(s_idx) or [])
         line_starts = []
         for ln in beat.lines:
-            chunks = R.caption_chunks(ln)
-            line_starts.append(captions[cap_idx].start if cap_idx < len(captions) else s0)
-            cap_idx += len(chunks)
+            target = _norm_c(ln)
+            line_starts.append(captions[cap_ptr].start if cap_ptr < n_caps else s0)
+            consumed = ""
+            while cap_ptr < n_caps:
+                consumed += _norm_c(captions[cap_ptr].text)
+                cap_ptr += 1
+                if len(consumed) >= len(target) or (cap_ptr < n_caps and captions[cap_ptr].start >= s1 - 0.02):
+                    break
+        if line_starts and s_idx > 0:
+            s0 = line_starts[0]
         if not sc_photos:
             shots.append((s0, s1, None, s_idx, 0, beat))
             continue
@@ -1041,7 +1066,13 @@ def _build_shot_timeline(beats, photos, intervals, captions, kicker: str = ""):
             t_a = starts[p_i]
             t_b = starts[p_i + 1] if p_i + 1 < n_p else s1
             shots.append((t_a, max(t_a + 0.05, t_b), ph, s_idx, p_i, beat))
-    return shots
+    closed = []
+    for i, sh in enumerate(shots):
+        t_a, t_b, ph, s_idx, p_i, beat = sh
+        if i + 1 < len(shots):
+            t_b = shots[i + 1][0]
+        closed.append((t_a, max(t_a + 0.05, t_b), ph, s_idx, p_i, beat))
+    return closed
 
 
 def _line_style_table(beats, release):
@@ -1258,10 +1289,11 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
                     prev_frame = prev_raw.convert("RGB") if prev_is_book else _grade_frame(prev_raw, variant, max(0, frame_idx - 1))
                     frame = Image.blend(prev_frame, frame, ease(clamp((moment - t_a) / book_tr)))
         else:
-            tr_dur = 0.20
-            if sh_i > 0 and (moment - t_a) < tr_dur:
+            if sh_i > 0:
                 pt_a, pt_b, p_ph, ps_idx, _, p_beat = shots[sh_i - 1]
-                if p_ph is not None:
+                # Pure 0-frame crisp angle cut inside the same scene on `otona`; gentle 0.16s dissolve only across scenes
+                tr_dur = (0.0 if ps_idx == s_idx else 0.16) if variant == "otona" else 0.20
+                if tr_dur > 0.0 and (moment - t_a) < tr_dur and p_ph is not None:
                     prev_raw = _render_photo_at(p_ph, parallax_cache, 1.0, moment, sh_i - 1, variant)
                     prev_frame = _grade_frame(prev_raw, variant, max(0, frame_idx - 1))
                     tr_u = clamp((moment - t_a) / tr_dur)
@@ -1319,9 +1351,10 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
                     c_i = idx
                 if moment < cap.end:
                     break
-            if is_kotoba and c_i > 0 and moment < captions[c_i].start:
+            if c_i > 0 and moment < captions[c_i].start:
                 prev_c = captions[c_i - 1]
-                if captions[c_i].start - prev_c.end <= 0.28 and prev_c.end > book_cut_end + 0.05:
+                max_hold = 0.55 if variant == "otona" else 0.28
+                if captions[c_i].start - prev_c.end <= max_hold and (not is_kotoba or prev_c.end > book_cut_end + 0.05):
                     c_i = c_i - 1
             cap = captions[c_i]
             _, fill_col = cap_styles[c_i] if c_i < len(cap_styles) else (False, "#ffffff")

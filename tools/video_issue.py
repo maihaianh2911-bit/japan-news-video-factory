@@ -66,7 +66,7 @@ CHANNELS = {
     2: ("Khoa học Vũ trụ & Trái Đất", NEWS, "1d76db", "Vũ trụ, Hành tinh & Thiên văn kỳ thú (宇宙と地球の衝撃科学) — video .mp4 & ảnh 4K Public Domain NASA/ESO + vòng tâm điểm & thước đo mảnh không che ảnh; khung kagaku"),
     3: ("Cơ thể người & Não bộ", NEWS, "0f766e", "Giải mã Cơ thể người, Não bộ, Giấc ngủ & Giới hạn Sinh học (人体の衝撃科学 / 脳と睡眠の謎 / 体の不思議チェック; 0% thực phẩm K9, 0% tâm lý giao tiếp K13) — >=40% Video .mp4 sinh học/hiển vi/thực nghiệm + ảnh giải phẫu 4K Commons/NIH + sơ đồ jintai_zu + thẻ 人体データ & vòng ngắm sinh trắc; khung jintai"),
     4: ("Động vật & Sinh vật Biển sâu", NEWS, "0f5132", "Giải mã sự thật hài hước & sinh tồn của Động vật & Sinh vật biển (おもしろ動物・深海の裏生態) — giọng trầm 青山龍星 đọc văn nói bình dân + câu cà khịa Kansai chữ Vàng; nền đen + khung Video 1080x1020 ở giữa (85-95%+ video .mp4, hook 0.0s 100% video); khung yasei"),
-    5: ("Quy luật ngầm Xã hội & Tiền bạc", NEWS, "b8860b", "Bóc trần cơ chế ngầm đồng tiền, mánh giữ tài sản giới giàu & mô hình kinh doanh ngược đời (クロメン｜裏マネー学 / 社会の裏ルール, chuẩn @akamen_money) — Host IP Mặt Nạ Đen KUROMEN + nhân vật tình huống Gray Mannequin viền trắng + Biển Hook 2 tầng Vàng/Hộp Đỏ Đô 0.00s + phụ đề MPLUS1p-Black 1/3 dưới (>=22 cảnh 9:16); khung ura"),
+    5: ("Quy luật ngầm Xã hội & Tiền bạc", NEWS, "b8860b", "Kinh tế, Thuế, Dòng tiền & Mô hình kiếm tiền thực chiến Nhật Bản (chuẩn vỏ tranh biếm họa màu nước @makotosan1.3 × ruột toán tiền Yên thật @burugori_official, 0% đạo lý lò AI) — Bìa trắng Heavy Mincho + hộp xám highlight + tranh biếm họa màu nước 9:16 zoom mượt C1 (news/fushi.py); khung fushi"),
     6: ("Hoài niệm Shōwa & Bong Bóng", NEWS, "c5a572", "Hoài niệm & Chuyện lạ Đời sống Shōwa – Thời Bong Bóng (1955–1995: 昭和レトロ / バブル時代) — ảnh đồ vật/phố xá Shōwa thật kết hợp đại cảnh Kodachrome 9:16 30fps Living VFX, khung showa_cinema"),
     7: ("Mẹo Ô tô & Đời sống", NEWS, "0e8a16", "Mẹo Ô tô/Bằng lái xe, Tiền điện gia dụng & Luật mới/Lừa đảo sát sườn người Nhật (chuẩn @ensutoking) — 0.0s vật thật full 9:16 + vòng/mũi tên đỏ + chữ nổ xếp tầng (vào thẳng 第3位 ở ~4.9s, 0s câu mồi), thân bài khung 1080x1350 đáy đen 17-22 cảnh nhanh + phụ đề 3 màu Đỏ-Vàng-Trắng; khung okane"),
     8: ("Giai thoại Edo – Chiến Quốc", NEWS, "3a3a3a", "Đời sống dân thường thời Edo (江戸の暮らし: nhà trọ 長屋, vật giá, ăn uống 屋台, nghề lạ, tái chế 下肥) & Luật ngầm/Hình phạt Edo – Chiến Quốc (江戸秘録 / 江戸の裏知識) — tranh khắc gỗ ukiyo-e thật, ảnh di tích/bảo tàng, sơ đồ/bản đồ kiroku_zu (kurashi/chizu/kazu) và tranh AI cùng nét ukiyo-e bù cảnh thiếu; khung edo"),
@@ -74,8 +74,8 @@ CHANNELS = {
     10: ("Đền chùa & Lễ nghi Nhật", NEWS, "0052cc", "Bí ẩn Đền chùa, Tâm linh Thần đạo & Phép tắc truyền thống (神社・風習と日本の禁忌) — ảnh 4K & Video B-roll đền Thần đạo Nhật lộ 100% không khung che + chữ Mincho sơn son thếp vàng; khung jinja"),
     11: ("Du lịch – Phương tiện & Thế giới", NEWS, "0b4f8a", "Bí ẩn Máy bay/Siêu du thuyền, Khách sạn/Sân bay/Công trình kỳ dị & Luật lạ/Vùng cấm Du lịch Thế giới (旅と乗り物の裏知識 / 世界の衝撃雑学 / ホテルと空港の謎) — >=45% Video .mp4 4K + ảnh thật Commons + thẻ 現地データ & khoanh đỏ chi tiết; khung tabi"),
     12: ("Tâm lý Vợ chồng & Gia đình", NEWS, "006b75", "Tâm lý thực chiến Gia đình, Vợ chồng & Quan hệ người trưởng thành Nhật Bản (chuẩn @shinrinomado, docs/KENH-12-KOTOBA.md) — Scene 1 mở trang sách dọc 縦書き (kotoba_book_base.jpg) zoom +24.5% đọc trọn tiêu đề + thân bài đa góc máy anime màu nước sáng tràn khung 9:16 (+21.5..+24.5% camera motion, chuyển cảnh 暗転) + phụ đề trắng tuyết #FFFFFF Mincho 50px chính tâm cy=960 tách nhịp thở ngắn; khung kotoba"),
-    13: ("Tâm lý người trưởng thành", NEWS, "d11f1f", "Tâm lý học đọc vị hành vi xã hội & Nghệ thuật sống độc lập thanh thản tuổi 50+ (0% trùng gia đình K12) — cảnh đời thường Nhật 50+ tĩnh tại 9:16 30fps + chữ Shippori Mincho sang trọng; khung otona"),
-    14: ("Bí ẩn Bản đồ & Địa lý", NEWS, "4b0082", "Bản đồ sốc / sinh tồn thiên tai / nghịch lý địa lý Nhật — mở 0.0s bằng mảng màu tỉnh tương phản cao viền trắng trên biển xanh cô-ban + vòng tâm chấn/con số to + slam-zoom; khung chiri"),
+    13: ("Tâm lý người trưởng thành", NEWS, "d11f1f", "Tâm lý Gia đình, Vợ chồng, Cha mẹ già & Con cái trưởng thành Nhật Bản (実家・親子・夫婦・50代からの家族心理, chuẩn @true_minty × @de.lyogolyogo1) — hình ảnh 35mm tả thực điện ảnh gia đình Nhật đời thường 9:16 + Thẻ Washi Đỉnh Cảnh 1 + Pill Washi Đáy Cảnh Kết; khung otona"),
+    14: ("Bí ẩn Bản đồ & Địa lý", NEWS, "4b0082", "Bản đồ vệ tinh 47 tỉnh Nhật Bản chuẩn @nekosukizugi — nền vệ tinh tối + biển đêm sâu + polygon nổi khối 3D tách vùng/kéo tỉnh đè so kích thước ngay giây 1.5 + tự ẩn tiêu đề trên sau Cảnh 1 + thẻ kính mờ frosted-glass (0% ảnh vuông Wikipedia che bản đồ); khung chiri"),
 }
 # All 14 production accounts active as of 16/12/2026 (channel 11 revived as tabi; channel 3 revived as jintai).
 RETIRED = set()
@@ -85,7 +85,7 @@ MAKES = {
     2: ("kagaku", "video .mp4 & ảnh 4K Public Domain NASA/ESO + vòng khoanh tâm điểm & thước đo mảnh không che ảnh"),
     3: ("jintai", ">=40% Video .mp4 (mở 0.0s 100% Video/sơ đồ động) + ảnh giải phẫu/hiển vi 4K Commons/NIH + chữ MPLUS1p-Black trên nền jintai_shade + thẻ 人体データ & vòng ngắm sinh trắc tùy chọn"),
     4: ("yasei", "nền đen + khung Video 1080x1020 ở giữa (85-95%+ video .mp4 Commons/NOAA, hook 0.0s 100% video) + chữ tròn Trắng trên / Vàng cà khịa dưới (news/yasei.py)"),
-    5: ("ura", "Dark Money Cinema v2.0 (クロメン｜裏マネー学): Host IP KUROMEN + Gray Mannequin 9:16 + Biển Hook Vàng/Hộp Đỏ Đô 0.00s + phụ đề MPLUS1p-Black 1/3 dưới (news/ura.py)"),
+    5: ("fushi", "Bìa trắng Heavy Mincho + hộp xám highlight + tranh biếm họa màu nước châm biếm 9:16 zoom C1 mượt + phụ đề Mincho trắng/đỏ phát sáng, kịch bản toán tiền Yên/thuế thật Nhật Bản (news/fushi.py)"),
     6: ("showa_cinema", "ảnh đồ vật/phố xá Shōwa–Bubble thật + đại cảnh 9:16 màu phim Kodachrome 30fps Living VFX (news/kotoba.py)"),
     7: ("okane", "0.0s vật thật full 9:16 + vòng/mũi tên đỏ + chữ nổ xếp tầng (vào thẳng 第3位 ở ~4.9s) + thân bài 1080x1350 đáy đen 17-22 cảnh nhanh + phụ đề 3 màu MPLUS1p-Black (news/okane.py)"),
     8: ("edo", "tranh khắc gỗ ukiyo-e / emaki thật (jps:, wiki:) + sơ đồ đời sống/vật giá/bản đồ kiroku_zu (kurashi/chizu/kazu) + ảnh di tích/bảo tàng + thẻ 江戸史料"),
@@ -93,8 +93,8 @@ MAKES = {
     10: ("jinja", "ảnh 4K & Video B-roll đền Thần đạo Nhật lộ 100% không khung che + chữ Shippori Mincho sơn son thếp vàng"),
     11: ("tabi", ">=45% Video .mp4 4K (mở 0.0s 100% Video) + ảnh thật Commons + chữ MPLUS1p-Black trên nền tabi_shade + thẻ 現地データ & vòng khoanh đỏ tùy chọn"),
     12: ("kotoba", "Scene 1 trang sách mở chữ dọc 縦書き (kotoba_book_base.jpg) zoom +24.5% đọc trọn tiêu đề + >=18 góc máy anime màu nước sáng tràn 9:16 (+21.5..+24.5% motion, chuyển cảnh 暗転) + phụ đề trắng tuyết Mincho 50px tại cy=960 + giọng nữ aivis:まお/おちつき speed 1.15x (news/kotoba.py)"),
-    13: ("otona", "đại cảnh đời thường Nhật Bản tuổi 50+ tĩnh tại full 9:16 30fps + chữ Shippori Mincho sâu lắng không người que cắt giấy (news/kotoba.py)"),
-    14: ("chiri", "bản đồ 0.0s tô mảng màu tương phản cao viền trắng + vòng tâm chấn/con số lớn + slam-zoom + phụ đề trượt không hộp (news/chiri.py)"),
+    13: ("otona", "hình ảnh 35mm tả thực điện ảnh gia đình/vợ chồng/cha mẹ Nhật 9:16 zoom C1 mượt + Thẻ Washi Đỉnh Cảnh 1 + phụ đề Mincho cố định không giật (news/kotoba.py)"),
+    14: ("chiri", "bản đồ vệ tinh tối @nekosukizugi + polygon nổi khối 3D kéo/tách vùng ở 1.5s + thẻ kính mờ frosted-glass + tự tắt tiêu đề trên sau Cảnh 1 (news/chiri.py)"),
 }
 
 # Channel 1 is pure Imperial & Shōwa Emperor decisions; Channel 3 is Human Body & Brain (jintai); Channel 4 is Wildlife (yasei).
@@ -110,7 +110,7 @@ SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1}, "�
          "2chスカッと": {12}, "家族の修羅場": {12}, "遺産相続スカッと": {12},
          "夫婦の物語": {3, 4}, "家族の物語": {3, 4}, "昭和のスター": {3, 4}, "あの人の今": {3, 4}, "人物伝": {3, 4}}
 SEALED_CHANNELS = {1}   # channel 1 requires an Imperial seal; channels 2..14 each have dedicated FRAMES
-FRAMES = {"koshitsu": {1}, "kagaku": {2}, "jintai": {3}, "yasei": {4}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "showa_cinema": {6},
+FRAMES = {"koshitsu": {1}, "kagaku": {2}, "jintai": {3}, "yasei": {4}, "fushi": {5, 14}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "showa_cinema": {6},
           "okane": {7}, "bbs": {7}, "edo": {8}, "shoku": {9}, "showa": {9}, "jinja": {10}, "tabi": {11},
           "2ch": {12}, "kotoba": {12}, "neon": {13}, "otona": {13}, "chiri": {14}}
 SPLIT = "2026-12-04"    # the seal of channel 1 is asked for since that day
@@ -252,12 +252,17 @@ def kind_problems(story, name, number, repo):
             hard.append((f'channel 4 requires "kicker" in 野生と深海の謎 / 生き物の衝撃科学 / 深海モンスター図鑑 (got {story.get("kicker")!r})',
                          f'kênh 4 bắt buộc gắn con dấu 野生と深海の謎 / 生き物の衝撃科学 / 深海モンスター図鑑 (hiện là {story.get("kicker")!r})'))
     if number == 5 and story_date >= K1_MAGAZINE_FROM and not story.get("trial"):
-        if story.get("style") != "ura":
-            hard.append((f'channel 5 requires "style": "ura" (got {story.get("style")!r})',
-                         f'kênh 5 bắt buộc dùng khung "style": "ura" (hiện là {story.get("style")!r})'))
-        if story_date >= K1_KOSHITSU_FROM and (story.get("kicker") or "").strip() != "裏マネー学":
-            hard.append((f'channel 5 requires "kicker": "裏マネー学" (got {story.get("kicker")!r})',
-                         f'kênh 5 bắt buộc gắn con dấu "裏マネー学" (hiện là {story.get("kicker")!r})'))
+        if story_date >= "2026-12-31":
+            if story.get("style") != "fushi":
+                hard.append((f'channel 5 requires "style": "fushi" from 2026-12-31 (got {story.get("style")!r})',
+                             f'kênh 5 bắt buộc dùng khung "style": "fushi" từ 31/12/2026 (hiện là {story.get("style")!r})'))
+        else:
+            if story.get("style") not in ("ura", "fushi"):
+                hard.append((f'channel 5 requires "style" in ("ura", "fushi") (got {story.get("style")!r})',
+                             f'kênh 5 bắt buộc dùng khung "ura" hoặc "fushi" (hiện là {story.get("style")!r})'))
+            if story.get("style") == "ura" and story_date >= K1_KOSHITSU_FROM and (story.get("kicker") or "").strip() != "裏マネー学":
+                hard.append((f'channel 5 ("ura") requires "kicker": "裏マネー学" (got {story.get("kicker")!r})',
+                             f'kênh 5 ("ura") bắt buộc gắn con dấu "裏マネー学" (hiện là {story.get("kicker")!r})'))
     allowed_k6 = ("showa_cinema",) if story_date >= K1_KOSHITSU_FROM else (("showa_cinema", "kiroku") if v3 else ("kiroku",))
     if number == 6 and story_date >= K1_MAGAZINE_FROM and not story.get("trial"):
         if story.get("style") not in allowed_k6:

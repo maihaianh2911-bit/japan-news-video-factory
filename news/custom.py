@@ -517,6 +517,7 @@ def validate(data, name=None):
         problems += kagaku_problems(data)
         problems += yasei_problems(data)
         problems += ura_problems(data)
+        problems += fushi_economy_problems(data)
         problems += kiroku_problems(data)
         problems += showa_cinema_problems(data)
         problems += okane_problems(data)
@@ -1454,6 +1455,46 @@ def yasei_problems(data):
             over_q = [f"search #{k} ({n}x)" for k, n in query_idx_counts.items() if n > 3]
             if over_q:
                 problems.append(f'"yasei" v4.0 bans pulling > 3 clips from a single search query (diversify angles/actions): {", ".join(over_q)}')
+    return problems
+
+
+def fushi_economy_problems(data, extra_caption=""):
+    """Channel 5 (`style: "fushi"`, `date >= 2026-12-31`) Real Japanese Economy & Money-Flow Satirical Caricature gate.
+    Locks `@makotosan1.3` white-banner + watercolor caricature visuals paired strictly with real Yen/% economy math (banning recycled AI farm self-help clichés)."""
+    if data.get("style") != "fushi" or data.get("trial"):
+        return []
+    d_str = data.get("date") if isinstance(data.get("date"), str) else ""
+    if len(d_str) < 10 or d_str[:10] < "2026-12-31":
+        return []
+    problems: list[str] = []
+    scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
+    if len(scenes) < 6:
+        problems.append(f'Channel 5 "fushi" requires >= 6 structured economy scenes, got {len(scenes)}')
+    farm_banned = ("部屋が汚い人は一生貧乏", "引き寄せの法則", "スポンジの法則", "ハイエナ理論", "ザリガニ理論", "人間バンパイア", "モチベーション")
+    spoken: list[str] = []
+    says: list[str] = []
+    for si, sc in enumerate(scenes, 1):
+        for li, ln in enumerate(sc.get("lines") or [], 1):
+            t_v = (ln if isinstance(ln, str) else str(ln.get("text") or "")).strip()
+            s_v = "" if isinstance(ln, str) else str(ln.get("say") or "").strip()
+            spoken.append(t_v)
+            says.append(s_v)
+            if not s_v or PURE_SAY_BAD_CHAR_RE.search(s_v):
+                problems.append(f'scene {si}, line {li}: "fushi" requires explicit pure-kana "say"')
+    blob = (data.get("title") or "") + " " + " ".join(spoken)
+    for bad in farm_banned:
+        if bad in blob:
+            problems.append(f'Channel 5 "fushi" bans recycled AI-farm self-help trope {bad!r} (focus on real Japanese tax/economy/business Yen math)')
+    if len(re.findall(r"[0-9０-９一二三四五六七八九十百千万億]+(?:万円|億円|兆円|円|%|％|割|年)", blob)) < 3:
+        problems.append('Channel 5 "fushi" requires >= 3 concrete Yen / % / year economy numbers so scripts never degenerate into vague self-help')
+    tot_c = len("".join(spoken))
+    tot_m = _count_say_moras("".join(says))
+    if not (420 <= tot_c <= 560) or not (530 <= tot_m <= 710):
+        problems.append(f'Channel 5 "fushi" 63–73s BKT window requires 420–560 chars and 530–710 moras (got {tot_c} chars, {tot_m} moras)')
+    if data.get("stage") == "render":
+        picks = [p for sc in scenes for p in picks_of(sc)]
+        if len(picks) < 14:
+            problems.append(f'Channel 5 "fushi" at stage "render" requires >= 14 custom 9:16 satirical caricature shots, got {len(picks)}')
     return problems
 
 
@@ -2472,8 +2513,15 @@ def chiri_problems(data, extra_caption=""):
         for filler in CHIRI_FILLER_HOOKS:
             if filler in l0_text:
                 problems.append(f'scene 1, line 1: "chiri" bans slow filler hook {filler!r} (hit the number/paradox in the first 2.5s)')
-    if len(scenes) < 7:
+    if not data.get("trial") and len(scenes) < 7:
         problems.append(f'"chiri" requires at least 7 rapid scenes (~5–8s/scene) to prevent 22s drop-off, got {len(scenes)}')
+    if isinstance(data.get("date"), str) and data["date"] >= "2026-12-31" and not data.get("trial"):
+        for si_c, sc_c in enumerate(scenes, 1):
+            if picks_of(sc_c):
+                problems.append(
+                    f'scene {si_c}: "chiri" (@nekosukizugi mode from 2026-12-31) forbids rectangular Wikipedia "photo" popups over the map; '
+                    f'use "glass_cards", 3D polygon "drag"/splits, and routes directly on the satellite canvas'
+                )
 
     v3_chiri = isinstance(data.get("date"), str) and data["date"] >= CHIRI_V3_FROM and not data.get("trial")
     v4_chiri = isinstance(data.get("date"), str) and data["date"] >= "2026-12-29" and not data.get("trial")
@@ -3842,16 +3890,22 @@ def kotoba_problems(data, extra_caption=""):
         from .kotoba import kotoba_book_problems
         problems += kotoba_book_problems(data, extra_caption=extra_caption)
     elif st == "otona":
-        fam_overlap = ("嫁姑", "義母", "義実家", "夫の一言", "妻の本音", "離婚届", "家政婦じゃない", "夫が一瞬で冷める", "妻が一瞬で冷める")
+        v_family_k13 = isinstance(data.get("date"), str) and data["date"] >= "2026-12-31" and not data.get("trial")
+        if v_family_k13:
+            fam_overlap = ("恋愛心理", "彼氏が", "彼女が", "モテる男", "モテる女")
+        else:
+            fam_overlap = ("嫁姑", "義母", "義実家", "夫の一言", "妻の本音", "離婚届", "家政婦じゃない", "夫が一瞬で冷める", "妻が一瞬で冷める")
+            v4_1_otona_chk = isinstance(data.get("date"), str) and data["date"] >= "2026-12-30" and not data.get("trial")
+            if v4_1_otona_chk:
+                fam_overlap = fam_overlap + ("恋愛心理", "彼氏が", "彼女が", "モテる男", "モテる女", "浮気", "不倫", "プロポーズ")
         v4_1_otona = isinstance(data.get("date"), str) and data["date"] >= "2026-12-30" and not data.get("trial")
-        if v4_1_otona:
-            fam_overlap = fam_overlap + ("恋愛心理", "彼氏が", "彼女が", "モテる男", "モテる女", "浮気", "不倫", "プロポーズ")
         blob = (data.get("title") or "") + " " + " ".join(t for _, _, t in all_lines)
         for fw in fam_overlap:
+            msg_kind = "off-niche dating topic" if v_family_k13 else "marital/in-law family topic"
             if fw in blob:
-                problems.append(f'"otona" (Channel 13 50+ social/solitude psychology) bans marital/in-law family topic {fw!r} (0% overlap with Channel 12 kotoba)')
+                problems.append(f'"otona" (Channel 13) bans {msg_kind} {fw!r}')
             if extra_caption and fw in extra_caption:
-                problems.append(f'caption: "otona" bans marital/in-law family topic {fw!r} in caption.txt')
+                problems.append(f'caption: "otona" bans {msg_kind} {fw!r} in caption.txt')
         v3_otona = isinstance(data.get("date"), str) and data["date"] >= OTONA_V3_FROM and not data.get("trial")
         v4_otona = isinstance(data.get("date"), str) and data["date"] >= "2026-12-29" and not data.get("trial")
         if v3_otona:

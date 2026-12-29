@@ -1,0 +1,114 @@
+{
+  "stage": "render",
+  "trial": true,
+  "date": "2026-12-30",
+  "title": "【15秒テスト】お盆や正月だけでなく、子どもが大人になっても「ふらっと帰ってくる実家」の決定的な共通点",
+  "source": "家族社会学・成人親子関係と帰省頻度に関する意識調査",
+  "style": "otona",
+  "masthead": "子どもが大人になっても\n「よく帰ってくる実家」の共通点",
+  "kicker": "親の「機嫌の安定」が一番の帰省理由",
+  "keywords": [
+    "1つ目",
+    "機嫌",
+    "詮索",
+    "玄関"
+  ],
+  "pace": {
+    "speed": 1.15,
+    "line_pause": 0.18,
+    "scene_pause": 0.28
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": false,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/kotoba-modern-rhodes.mp3",
+    "file:stories/media/2026-12-30-kenh13-kazoku-test-12s/shot_00.jpg",
+    "file:stories/media/2026-12-30-kenh13-kazoku-test-12s/shot_01.jpg",
+    "file:stories/media/2026-12-30-kenh13-kazoku-test-12s/shot_02.jpg",
+    "file:stories/media/2026-12-30-kenh13-kazoku-test-12s/shot_03.jpg",
+    "file:stories/media/2026-12-30-kenh13-kazoku-test-12s/shot_04.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.25
+  },
+  "scenes": [
+    {
+      "label": "玄関で娘を温かく迎える母（和紙カード開幕フック）",
+      "lines": [
+        {
+          "text": "大人になっても子どもがふらっと帰ってくる実家には、ある共通点があります。",
+          "say": "おとなになってもこどもがふらっとかえってくるじっかには、あるきょうつうてんがあります。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "2-1",
+          "move": "push-in",
+          "depth": false
+        }
+      ]
+    },
+    {
+      "label": "詮索される食卓と玄関前で重くなる足（2カット連続）",
+      "lines": [
+        {
+          "text": "1つ目は、「結婚は？」「仕事はどう？」と根掘り葉掘り聞かないこと。",
+          "say": "ひとつめは、けっこんは、しごとはどう、とねほりはほりきかないこと。"
+        },
+        {
+          "text": "詮索される家ほど、玄関の前で足が重くなります。",
+          "say": "せんさくされるいえほど、げんかんのまえであしがおもくなります。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "3-1",
+          "move": "pan-right",
+          "depth": false,
+          "line": 0
+        },
+        {
+          "pick": "4-1",
+          "move": "pull-back",
+          "depth": false,
+          "line": 1
+        }
+      ]
+    },
+    {
+      "label": "親の機嫌が安定した穏やかな食卓と和紙格言ピル",
+      "lines": [
+        {
+          "text": "そして一番大きいのは、親自身の機嫌がいつも安定していることです。",
+          "say": "そしていちばんおおきいのは、おやじしんのきげんがいつもあんていしていることです。"
+        },
+        {
+          "text": "豪華な食事より、「ただいま」と笑える空気が一番の帰省理由なのです。",
+          "say": "ごうかなしょくじより、ただいまとわらえるくうきがいちばんのきせいりゆうなのです。",
+          "yellow": true
+        }
+      ],
+      "photo": [
+        {
+          "pick": "5-1",
+          "move": "pan-left",
+          "depth": false,
+          "line": 0
+        },
+        {
+          "pick": "6-1",
+          "move": "push-in",
+          "depth": false,
+          "line": 1
+        }
+      ]
+    }
+  ],
+  "review": "5/5"
+}

@@ -232,8 +232,9 @@ class SatelliteCanvas:
     """Pre-stitched satellite or offline vector map canvas with cobalt ocean, shelf glow & neighboring pref borders."""
 
     def __init__(self, west: float, south: float, east: float, north: float, z: int,
-                 local_rings: list, source: str = "gsi", offline: bool = False):
+                 local_rings: list, source: str = "gsi", offline: bool = False, theme: str = "classic"):
         self.z = z
+        self.theme = theme
         x0f, y0f = lonlat_to_tile_xy(west, north, z)
         x1f, y1f = lonlat_to_tile_xy(east, south, z)
         self.tx0, self.ty0 = int(math.floor(x0f)), int(math.floor(y0f))
@@ -242,24 +243,28 @@ class SatelliteCanvas:
         rows = max(1, self.ty1 - self.ty0 + 1)
 
         if offline:
-            canvas = Image.new("RGB", (cols * 256, rows * 256), (9, 48, 96))
+            canvas = Image.new("RGB", (cols * 256, rows * 256), (7, 33, 68) if theme == "nekosuki" else (9, 48, 96))
             cdraw = ImageDraw.Draw(canvas)
             for ring in local_rings:
                 pts = [self.lonlat_to_px(pt[0], pt[1]) for pt in ring]
                 if len(pts) >= 3:
-                    cdraw.polygon(pts, fill=(48, 94, 58), outline=(145, 200, 160))
+                    cdraw.polygon(
+                        pts,
+                        fill=(34, 54, 38) if theme == "nekosuki" else (48, 94, 58),
+                        outline=(165, 195, 215) if theme == "nekosuki" else (145, 200, 160),
+                    )
             self.base = canvas
             return
 
-        canvas = Image.new("RGB", (cols * 256, rows * 256), (9, 48, 96))
+        canvas = Image.new("RGB", (cols * 256, rows * 256), (7, 33, 68) if theme == "nekosuki" else (9, 48, 96))
         coords = [(tx, ty) for ty in range(self.ty0, self.ty1 + 1) for tx in range(self.tx0, self.tx1 + 1)]
         with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex:
             tiles = list(ex.map(lambda c: fetch_aerial_tile(z, c[0], c[1], source=source), coords))
         for (tx, ty), im in zip(coords, tiles):
             canvas.paste(im, ((tx - self.tx0) * 256, (ty - self.ty0) * 256))
 
-        canvas = ImageEnhance.Color(canvas).enhance(1.20)
-        canvas = ImageEnhance.Contrast(canvas).enhance(1.08)
+        canvas = ImageEnhance.Color(canvas).enhance(1.06 if theme == "nekosuki" else 1.20)
+        canvas = ImageEnhance.Contrast(canvas).enhance(1.14 if theme == "nekosuki" else 1.08)
 
         if local_rings and source != "esri":
             land_mask = Image.new("L", canvas.size, 0)
@@ -269,27 +274,34 @@ class SatelliteCanvas:
                 if len(pts) >= 3:
                     ldraw.polygon(pts, fill=255)
             land_smooth = land_mask.filter(ImageFilter.GaussianBlur(radius=1.8))
-            coast_shelf = land_mask.filter(ImageFilter.GaussianBlur(radius=9.0))
+            coast_shelf = land_mask.filter(ImageFilter.GaussianBlur(radius=10.5 if theme == "nekosuki" else 9.0))
             arr = np.asarray(canvas, dtype=np.float32)
             m = np.asarray(land_smooth, dtype=np.float32)[..., None] / 255.0
             shelf = np.clip(np.asarray(coast_shelf, dtype=np.float32)[..., None] / 255.0 * 1.45, 0.0, 1.0)
-            deep_sea = np.array([8.0, 44.0, 92.0], dtype=np.float32)
-            shallow_sea = np.array([24.0, 108.0, 172.0], dtype=np.float32)
-            sea_base = deep_sea * (1.0 - shelf) + shallow_sea * shelf
-            # At z>=11 (close strait/town zoom), keep 48% real aerial water/bridge/sandbar detail so 800m isthmuses & bridges stay crisp
-            sea_mix = 0.90 if z <= 10 else 0.52
-            sea_tinted = arr * (1.0 - sea_mix) + sea_base * sea_mix
-            land_bright = np.clip(arr * 1.08 + 6.0, 0.0, 255.0)
+            if theme == "nekosuki":
+                deep_sea = np.array([7.0, 31.0, 64.0], dtype=np.float32)
+                shallow_sea = np.array([22.0, 82.0, 138.0], dtype=np.float32)
+                sea_base = deep_sea * (1.0 - shelf) + shallow_sea * shelf
+                sea_mix = 0.94 if z <= 10 else 0.62
+                sea_tinted = arr * (1.0 - sea_mix) + sea_base * sea_mix
+                land_bright = np.clip((arr - 10.0) * 0.76, 0.0, 255.0)
+            else:
+                deep_sea = np.array([8.0, 44.0, 92.0], dtype=np.float32)
+                shallow_sea = np.array([24.0, 108.0, 172.0], dtype=np.float32)
+                sea_base = deep_sea * (1.0 - shelf) + shallow_sea * shelf
+                sea_mix = 0.90 if z <= 10 else 0.52
+                sea_tinted = arr * (1.0 - sea_mix) + sea_base * sea_mix
+                land_bright = np.clip(arr * 1.08 + 6.0, 0.0, 255.0)
             comp = Image.fromarray(np.clip(land_bright * m + sea_tinted * (1.0 - m), 0, 255).astype(np.uint8)).convert("RGBA")
-            # Subtle neighboring prefecture boundary lines (県境線) on regional views (z<=10)
             if z <= 10:
                 b_layer = Image.new("RGBA", comp.size, (0, 0, 0, 0))
                 b_draw = ImageDraw.Draw(b_layer, "RGBA")
-                bw = 2 if z <= 9 else 3
+                bw = 2 if (theme == "nekosuki" or z <= 9) else 3
+                b_alpha = 64 if theme == "nekosuki" else 118
                 for ring in local_rings:
                     if len(ring) >= 6:
                         pts = [self.lonlat_to_px(pt[0], pt[1]) for pt in ring]
-                        b_draw.line(pts + [pts[0]], fill=(230, 244, 255, 118), width=bw, joint="curve")
+                        b_draw.line(pts + [pts[0]], fill=(224, 240, 255, b_alpha), width=bw, joint="curve")
                 self.base = Image.alpha_composite(comp, b_layer).convert("RGB")
             else:
                 self.base = comp.convert("RGB")
@@ -331,14 +343,34 @@ class SatelliteCanvas:
         return frame.convert("RGBA"), to_screen
 
 
+def _shift_rings_equal_area(rings_lonlat: list, src_center: tuple[float, float],
+                            dst_center: tuple[float, float], prog: float) -> list:
+    """Translate geographic rings from `src_center` to `dst_center` preserving true physical `km²` area (compensates Web-Mercator latitude cosine)."""
+    if prog <= 1e-4 or not rings_lonlat:
+        return rings_lonlat
+    slon, slat = float(src_center[0]), float(src_center[1])
+    clon = slon + (float(dst_center[0]) - slon) * prog
+    clat = slat + (float(dst_center[1]) - slat) * prog
+    cos_src = max(0.25, math.cos(math.radians(slat)))
+    cos_cur = max(0.25, math.cos(math.radians(clat)))
+    lon_scale = cos_src / cos_cur
+    shifted = []
+    for ring in rings_lonlat:
+        shifted.append([(clon + (pt[0] - slon) * lon_scale, clat + (pt[1] - slat)) for pt in ring])
+    return shifted
+
+
 def draw_glowing_polygons(frame: Image.Image, rings_lonlat, to_screen, color_rgb,
-                          fill_alpha=172, border_alpha=252, border_w=6, glow_r=11, white_rim=True):
-    """Render high-contrast candy-vivid prefecture/zone blocks with crisp white inner border & glowing halo."""
+                          fill_alpha=172, border_alpha=252, border_w=6, glow_r=11, white_rim=True,
+                          extrude_3d: bool = False):
+    """Render high-contrast candy-vivid prefecture/zone blocks with optional `@nekosukizugi` 3D floating extrusion & crisp white border."""
     if (fill_alpha <= 0 and border_alpha <= 0) or not rings_lonlat:
         return frame
+    shadow_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0)) if extrude_3d else None
     fill_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     stroke_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     white_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    shdraw = ImageDraw.Draw(shadow_layer, "RGBA") if shadow_layer is not None else None
     fdraw = ImageDraw.Draw(fill_layer, "RGBA")
     sdraw = ImageDraw.Draw(stroke_layer, "RGBA")
     wdraw = ImageDraw.Draw(white_layer, "RGBA")
@@ -351,27 +383,169 @@ def draw_glowing_polygons(frame: Image.Image, rings_lonlat, to_screen, color_rgb
         if max(xs) < -60 or min(xs) > W + 60 or max(ys) < -60 or min(ys) > H + 60:
             continue
         drawn = True
+        if shdraw is not None and fill_alpha > 20:
+            sh_pts = [(p[0] + 7.0, p[1] + 10.0) for p in pts]
+            shdraw.polygon(sh_pts, fill=(3, 8, 18, min(204, int(fill_alpha * 1.05))))
         if fill_alpha > 0:
             fdraw.polygon(pts, fill=(*color_rgb, int(fill_alpha)))
         if border_alpha > 0:
-            sdraw.line(pts + [pts[0]], fill=(*color_rgb, int(border_alpha)), width=border_w, joint="curve")
-            if white_rim:
-                wdraw.line(pts + [pts[0]], fill=(255, 255, 255, min(245, int(border_alpha * 0.94))),
-                           width=max(2, border_w // 2), joint="curve")
+            if extrude_3d:
+                wdraw.line(pts + [pts[0]], fill=(255, 255, 255, min(252, int(border_alpha))),
+                           width=max(3, border_w), joint="curve")
+            else:
+                sdraw.line(pts + [pts[0]], fill=(*color_rgb, int(border_alpha)), width=border_w, joint="curve")
+                if white_rim:
+                    wdraw.line(pts + [pts[0]], fill=(255, 255, 255, min(245, int(border_alpha * 0.94))),
+                               width=max(2, border_w // 2), joint="curve")
 
     if not drawn:
         return frame
-    if glow_r > 0:
+    if shadow_layer is not None:
+        shadow_blur = shadow_layer.filter(ImageFilter.GaussianBlur(radius=4.2))
+        frame = Image.alpha_composite(frame, shadow_blur)
+    if glow_r > 0 and not extrude_3d:
         sw, sh = W // 3, H // 3
         glow = stroke_layer.resize((sw, sh), Image.Resampling.BILINEAR).filter(
             ImageFilter.GaussianBlur(radius=max(1.2, glow_r / 2.8))
         ).resize((W, H), Image.Resampling.BILINEAR)
         frame = Image.alpha_composite(frame, glow)
     frame = Image.alpha_composite(frame, fill_layer)
-    frame = Image.alpha_composite(frame, stroke_layer)
-    if white_rim:
+    if not extrude_3d:
+        frame = Image.alpha_composite(frame, stroke_layer)
+    if white_rim or extrude_3d:
         frame = Image.alpha_composite(frame, white_layer)
     return frame
+
+
+def draw_frosted_glass_card(frame: Image.Image, spec: dict, to_screen, u: float, t_sec: float,
+                            placed_boxes: list | None = None, min_cy: int = 230, max_cy: int = 1175) -> Image.Image:
+    """`@nekosukizugi` Apple-style frosted-glass translucent map callout card with live GaussianBlur backdrop,
+    colored accent divider, glass pointer triangle, and pulsing radar target pin (`final_step_50.png`)."""
+    if not isinstance(spec, dict):
+        return frame
+    fin = float(spec.get("fade_in", 0.0))
+    pop = ease_out_cubic(clamp((u - fin) / 0.20)) if fin > 0.0 else 1.0
+    if pop <= 0.02:
+        return frame
+
+    pin_xy = to_screen(*spec["at"]) if "at" in spec else tuple(spec.get("xy", (540.0, 860.0)))
+    px, py = float(pin_xy[0]), float(pin_xy[1])
+    accent = hex_rgb(spec.get("accent", "#ff6b6b"))
+
+    title = _clean_cjk_label(spec.get("title", ""))
+    raw_lines = spec.get("lines") or ([spec["text"]] if spec.get("text") else [])
+    body_lines = [_clean_cjk_label(x) for x in raw_lines if _clean_cjk_label(x)][:4]
+    if not title and not body_lines:
+        return frame
+
+    f_title = font_bold(int(spec.get("title_size", 28)))
+    b_sz = int(spec.get("size", 46 if len(body_lines) <= 2 else 42))
+    f_body = font_bold(b_sz)
+    while b_sz > 28 and any(ImageDraw.Draw(frame).textlength(ln, font=f_body) > 460 for ln in body_lines):
+        b_sz -= 2
+        f_body = font_bold(b_sz)
+
+    d_meas = ImageDraw.Draw(frame)
+    tw_t = d_meas.textlength(title, font=f_title) if title else 0.0
+    tw_b = max((d_meas.textlength(ln, font=f_body) for ln in body_lines), default=0.0)
+    card_w = int(round(min(540.0, max(230.0, max(tw_t, tw_b) + 64.0))))
+    line_step = round(b_sz * 1.28)
+    title_block = 54 if title else 10
+    card_h = int(round(title_block + len(body_lines) * line_step + 28))
+
+    off = spec.get("offset") or [0.0, -(card_h * 0.5 + 82.0)]
+    cx = clamp(px + float(off[0]), CHIRI_SAFE_LEFT + card_w / 2.0 + 6.0, CHIRI_SAFE_RIGHT - card_w / 2.0 - 6.0)
+    cy = clamp(py + float(off[1]), min_cy + card_h / 2.0, max_cy - card_h / 2.0)
+
+    if placed_boxes is not None:
+        margin = 16.0
+        for _ in range(6):
+            conflict = next(
+                (pb for pb in placed_boxes
+                 if cx - card_w / 2.0 - margin < pb[2] and cx + card_w / 2.0 + margin > pb[0]
+                 and cy - card_h / 2.0 - margin < pb[3] and cy + card_h / 2.0 + margin > pb[1]),
+                None,
+            )
+            if conflict is None:
+                break
+            up_y = conflict[1] - margin - card_h / 2.0
+            dn_y = conflict[3] + margin + card_h / 2.0
+            if up_y >= min_cy + card_h / 2.0:
+                cy = up_y
+            elif dn_y <= max_cy - card_h / 2.0:
+                cy = dn_y
+            else:
+                break
+        placed_boxes.append((cx - card_w / 2.0, cy - card_h / 2.0, cx + card_w / 2.0, cy + card_h / 2.0))
+
+    x0 = int(round(cx - card_w / 2.0))
+    y0 = int(round(cy - card_h / 2.0 + (1.0 - pop) * 10.0))
+    x1, y1 = x0 + card_w, y0 + card_h
+
+    out = frame.copy()
+    # 1. Pulsing `@nekosukizugi` radar pin on the map target
+    pin_lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    pd = ImageDraw.Draw(pin_lay, "RGBA")
+    if 60 <= px <= W - 60 and 160 <= py <= H - 220:
+        phase = (t_sec * 1.15) % 1.0
+        rr = 14.0 + 54.0 * phase
+        r_al = int(170 * ((1.0 - phase) ** 1.35) * pop)
+        pd.ellipse((px - rr, py - rr, px + rr, py + rr), outline=(255, 255, 255, r_al), width=3)
+        pd.ellipse((px - 6, py - 6, px + 6, py - 6 + 12), fill=(255, 255, 255, int(252 * pop)))
+
+    # 2. Frosted-glass blurred backdrop inside rounded card + pointer triangle
+    bx0, by0 = max(0, x0), max(0, y0)
+    bx1, by1 = min(W, x1), min(H, y1)
+    if bx1 > bx0 + 4 and by1 > by0 + 4:
+        patch = out.crop((bx0, by0, bx1, by1)).convert("RGB").filter(ImageFilter.GaussianBlur(radius=13.5)).convert("RGBA")
+        tint = Image.new("RGBA", patch.size, (18, 28, 46, 92))
+        milk = Image.new("RGBA", patch.size, (235, 244, 255, 66))
+        frosted = Image.alpha_composite(Image.alpha_composite(patch, tint), milk)
+        mask = Image.new("L", patch.size, 0)
+        ImageDraw.Draw(mask).rounded_rectangle((0, 0, patch.width - 1, patch.height - 1), radius=26, fill=int(255 * pop))
+        # Subtle drop shadow behind glass card
+        pd.rounded_rectangle((x0 + 3, y0 + 8, x1 + 3, y1 + 8), radius=27, fill=(0, 0, 0, int(108 * pop)))
+        out = Image.alpha_composite(out, pin_lay)
+        out.paste(frosted, (bx0, by0), mask)
+
+        rim_lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        rd = ImageDraw.Draw(rim_lay, "RGBA")
+        # Glass pointer wedge toward pin `(px, py)`
+        dist_p = math.hypot(px - cx, py - cy)
+        if 24.0 < dist_p < 460.0:
+            if py > y1 + 8:
+                ax_b = clamp(px, x0 + 36, x1 - 36)
+                tri = [(ax_b - 15, y1 - 1), (ax_b + 15, y1 - 1), (px, py - 9)]
+            elif py < y0 - 8:
+                ax_b = clamp(px, x0 + 36, x1 - 36)
+                tri = [(ax_b - 15, y0 + 1), (ax_b + 15, y0 + 1), (px, py + 9)]
+            elif px < x0 - 8:
+                ay_b = clamp(py, y0 + 28, y1 - 28)
+                tri = [(x0 + 1, ay_b - 13), (x0 + 1, ay_b + 13), (px + 9, py)]
+            else:
+                ay_b = clamp(py, y0 + 28, y1 - 28)
+                tri = [(x1 - 1, ay_b - 13), (x1 - 1, ay_b + 13), (px - 9, py)]
+            rd.polygon(tri, fill=(210, 224, 242, int(112 * pop)), outline=(255, 255, 255, int(175 * pop)))
+
+        rd.rounded_rectangle((x0, y0, x1 - 1, y1 - 1), radius=26, outline=(255, 255, 255, int(208 * pop)), width=2)
+        cur_y = y0 + 18
+        if title:
+            tw_ti = rd.textlength(title, font=f_title)
+            ty_b = cur_y + round(f_title.size * 0.80)
+            rd.text((cx - tw_ti / 2.0, ty_b + 2), title, font=f_title, fill=(0, 0, 0, int(165 * pop)), anchor="ls")
+            rd.text((cx - tw_ti / 2.0, ty_b), title, font=f_title, fill=(255, 255, 255, int(252 * pop)), anchor="ls")
+            div_y = ty_b + 13
+            rd.line((x0 + 26, div_y, x1 - 26, div_y), fill=(*accent, int(235 * pop)), width=3)
+            cur_y = div_y + 12
+
+        for ln in body_lines:
+            tw_l = rd.textlength(ln, font=f_body)
+            ly_b = cur_y + round(b_sz * 0.86)
+            rd.text((cx - tw_l / 2.0, ly_b + 3), ln, font=f_body, fill=(0, 0, 0, int(182 * pop)), anchor="ls")
+            rd.text((cx - tw_l / 2.0, ly_b), ln, font=f_body, fill=(255, 255, 255, int(255 * pop)), anchor="ls")
+            cur_y += line_step
+        out = Image.alpha_composite(out, rim_lay)
+    return out
 
 
 def draw_map_badge(frame: Image.Image, xy, text: str, border_rgb, size=40, alpha_mul=1.0,
@@ -1214,6 +1388,8 @@ class ChiriEngine:
         self.kicker = release.kicker or "日本の地図ミステリー"
         self.masthead = release.masthead or (beats[0].headline if beats else release.title)
         self.keywords = tuple(sorted({w for w in (release.keywords or ()) if w}, key=len, reverse=True))
+        self.theme = str(spec.get("theme") or "classic").strip().lower()
+        self.nekosuki = (self.theme == "nekosuki")
 
         canvases_spec = spec.get("canvases") or {}
         if not canvases_spec:
@@ -1226,7 +1402,10 @@ class ChiriEngine:
             z = int(cinfo.get("z", 9))
             source = cinfo.get("source", "gsi")
             lrings = rings_in_box(w - 0.3, s - 0.3, e + 0.3, n + 0.3) if source != "esri" else []
-            self.canvases[cname] = SatelliteCanvas(w, s, e, n, z=z, local_rings=lrings, source=source, offline=offline)
+            self.canvases[cname] = SatelliteCanvas(
+                w, s, e, n, z=z, local_rings=lrings, source=source, offline=offline,
+                theme="nekosuki" if self.nekosuki else "classic",
+            )
         self.default_canvas = next(iter(self.canvases))
         self.polygons = resolve_polygons(spec.get("polygons") or {})
 
@@ -1275,17 +1454,37 @@ class ChiriEngine:
             if km < 52.0 and raw_fill > 148:
                 raw_fill = 148
             b_alpha = int(layer.get("border", 252))
-            if km < 28.0 and not pinfo.get("custom"):
+            if km < 28.0 and not pinfo.get("custom") and not self.nekosuki:
                 close_taper = clamp((km - 9.0) / 19.0, 0.16, 1.0)
                 raw_fill = int(raw_fill * close_taper)
                 b_alpha = int(b_alpha * clamp((km - 11.0) / 17.0, 0.0, 1.0))
+
+            rings_draw = pinfo["rings"]
+            drag_cfg = layer.get("drag")
+            if isinstance(drag_cfg, dict) and drag_cfg.get("from") and drag_cfg.get("to"):
+                d_span = drag_cfg.get("span") or [0.22, 0.78]
+                d_prog = ease_in_out(clamp((u - float(d_span[0])) / max(0.05, float(d_span[1]) - float(d_span[0]))))
+                if drag_cfg.get("ghost", True) and d_prog > 0.02:
+                    frame = draw_glowing_polygons(
+                        frame, rings_draw, to_screen, color,
+                        fill_alpha=int(36 * mul),
+                        border_alpha=int(128 * mul),
+                        border_w=2,
+                        glow_r=0,
+                        white_rim=True,
+                        extrude_3d=False,
+                    )
+                rings_draw = _shift_rings_equal_area(rings_draw, tuple(drag_cfg["from"]), tuple(drag_cfg["to"]), d_prog)
+
+            use_3d = bool(layer.get("extrude_3d", self.nekosuki))
             frame = draw_glowing_polygons(
-                frame, pinfo["rings"], to_screen, color,
-                fill_alpha=int(raw_fill * mul),
+                frame, rings_draw, to_screen, color,
+                fill_alpha=int((layer.get("fill", 190) if self.nekosuki else raw_fill) * mul),
                 border_alpha=int(b_alpha * mul),
-                border_w=int(layer.get("width", 6)),
-                glow_r=int(layer.get("glow", 11)),
+                border_w=int(layer.get("width", 4 if use_3d else 6)),
+                glow_r=int(layer.get("glow", 0 if use_3d else 11)),
                 white_rim=bool(layer.get("white_rim", True)),
+                extrude_3d=use_3d,
             )
 
         for route in mspec.get("routes") or ():
@@ -1336,6 +1535,12 @@ class ChiriEngine:
                     alpha_mul=alpha,
                     placed_boxes=placed_boxes,
                     min_cy=min_badge_y,
+                )
+            for gcard in mspec.get("glass_cards") or ():
+                frame = draw_frosted_glass_card(
+                    frame, gcard, to_screen, u=u, t_sec=t_abs,
+                    placed_boxes=placed_boxes,
+                    min_cy=360 if is_hook_scene else 224,
                 )
         return frame
 
@@ -1437,14 +1642,38 @@ class ChiriEngine:
         return (tag, head)
 
     def compose(self, visual: Image.Image, caption_text: str, credit: str, reveal_share: float = 1.0,
-                scene_index: int = 0, local_t: float = 1.0) -> Image.Image:
-        frame = Image.alpha_composite(visual, _top_header_layer(self.kicker, self.masthead, self.keywords))
-        if scene_index > 0:
+                scene_index: int = 0, local_t: float = 1.0, header_alpha: float = 1.0) -> Image.Image:
+        frame = visual
+        eff_h_alpha = header_alpha
+        if self.nekosuki and scene_index > 0:
+            eff_h_alpha = 0.0
+        if eff_h_alpha > 0.01:
+            hdr = _top_header_layer(self.kicker, self.masthead, self.keywords)
+            if eff_h_alpha < 0.995:
+                hdr = hdr.copy()
+                hdr.putalpha(hdr.getchannel("A").point(lambda v: int(round(v * eff_h_alpha))))
+            frame = Image.alpha_composite(frame, hdr)
+        if scene_index > 0 and not self.nekosuki:
             tag, head = self._turn_texts(scene_index)
             concise_turn = tag if (tag and len(tag) <= 18) else (head[:18] if head else "")
             if concise_turn:
                 frame = draw_scene_turn_ribbon(frame, concise_turn, "", local_t)
-        frame = draw_caption_and_credit(frame, caption_text, self.keywords, credit, reveal_share=reveal_share)
+        cap_draw = caption_text
+        if self.nekosuki and cap_draw:
+            # `@nekosukizugi` clean single-line / short-clause subtitle style (<= 14 chars per beat)
+            from .jp_wrap import split_balanced_rows
+            clean_c = cap_draw.strip().rstrip("。、，")
+            if len(clean_c) > 15:
+                parts = [p.strip().rstrip("。、，") for p in re.split(r"[、，。！？!?]+", cap_draw) if p.strip().rstrip("。、，")]
+                if len(parts) >= 2:
+                    tot_w = sum(max(3, len(p)) for p in parts)
+                    acc = 0.0
+                    for idx_p, p in enumerate(parts):
+                        acc += max(3, len(p))
+                        if reveal_share <= (acc / tot_w) + 0.02 or idx_p == len(parts) - 1:
+                            cap_draw = p
+                            break
+        frame = draw_caption_and_credit(frame, cap_draw, () if self.nekosuki else self.keywords, credit, reveal_share=1.0)
         return frame.convert("RGB")
 
 
@@ -1522,15 +1751,20 @@ def encode_chiri(beats, release, photos, demo, intervals, captions, wav, out):
                                 share = _read_share(getattr(cap, "marks", ()), u_cap) if moment < cap.end else 1.0
 
                     vis, cr = engine.render_scene_visual(s_idx, local_t, s_dur, moment, scene_line_starts[s_idx])
-                    if s_idx > 0 and local_t < fade_sec:
+                    eff_fade = 0.0 if engine.nekosuki else fade_sec
+                    if s_idx > 0 and eff_fade > 0.0 and local_t < eff_fade:
                         prev_start, prev_end = intervals[s_idx - 1]
                         p_vis, _ = engine.render_scene_visual(
                             s_idx - 1, moment - prev_start, max(0.1, prev_end - prev_start), moment,
                             scene_line_starts[s_idx - 1]
                         )
-                        vis = Image.blend(p_vis, vis, ease_in_out(local_t / fade_sec))
+                        vis = Image.blend(p_vis, vis, ease_in_out(local_t / eff_fade))
 
-                    frame = engine.compose(vis, cap_txt, cr, reveal_share=share, scene_index=s_idx, local_t=local_t)
+                    h_al = 1.0
+                    if engine.nekosuki:
+                        sc0_end = intervals[0][1] if intervals else 4.5
+                        h_al = clamp((sc0_end - moment) / 0.28, 0.0, 1.0) if s_idx == 0 else 0.0
+                    frame = engine.compose(vis, cap_txt, cr, reveal_share=share, scene_index=s_idx, local_t=local_t, header_alpha=h_al)
                     process.stdin.write(frame.tobytes())
                     frame_index += 1
         finally:

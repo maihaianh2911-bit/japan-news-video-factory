@@ -123,7 +123,7 @@ def main():
         (stops(story("雅子さまは静かに答えました。", style="magazine", kicker="皇室秘話"), 7),
          "an imperial seal stops under other channels"),
         # the frames made for dedicated channels
-        (tool.FRAMES == {"koshitsu": {1}, "kagaku": {2}, "jintai": {3}, "yasei": {4}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "showa_cinema": {6},
+        (tool.FRAMES == {"koshitsu": {1}, "kagaku": {2}, "jintai": {3}, "yasei": {4}, "fushi": {5, 14}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "showa_cinema": {6},
                          "okane": {7}, "bbs": {7}, "edo": {8}, "shoku": {9}, "showa": {9}, "jinja": {10}, "tabi": {11},
                          "2ch": {12}, "kotoba": {12}, "neon": {13}, "otona": {13}, "chiri": {14}},
          "dedicated frames guard all specialized channels"),
