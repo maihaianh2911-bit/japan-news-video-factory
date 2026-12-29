@@ -1,0 +1,149 @@
+{
+  "demo": false,
+  "duration_seconds": 23.97,
+  "release": {
+    "url": "",
+    "published": "2026-12-30",
+    "publisher": "首相官邸アーカイブ・衆議院議事録（平成17年8月8日 郵政解散・第44回衆議院議員総選挙）",
+    "title": "【15秒テスト】「自民党をぶっ壊す！」味方の大臣まで罷免して国民に問うた小泉純一郎・2005年郵政解散の決断"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Junichiro_Koizumi_20010426.jpg",
+      "title": "Junichiro Koizumi 20010426.jpg",
+      "creator": "内閣官房内閣広報室",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Junichir%C5%8D_Koizumi_Cabinet_20010426.jpg",
+      "title": "Junichirō Koizumi Cabinet 20010426.jpg",
+      "creator": "内閣官房内閣広報室",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Koizumi_Junichiro_200104.jpg",
+      "title": "Koizumi Junichiro 200104.jpg",
+      "creator": "Cabinet Public Affairs Office, Cabinet Secretariat",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Junichiro_Koizumi,_Brasilia,_September_2004.jpg",
+      "title": "Junichiro Koizumi, Brasilia, September 2004.jpg",
+      "creator": "Roberto Barroso/ABr",
+      "license": "CC BY 3.0 br",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Koizumi_2010_cropped_(2).jpg",
+      "title": "Koizumi 2010 cropped (2).jpg",
+      "creator": "Fabio Rodrigues Pozzebom/ABr",
+      "license": "CC BY 3.0 br",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "小泉純一郎の顔アップ＋伝説の「自民党をぶっ壊す」開幕フック",
+      "headline": "参議院で郵政法案が否決された運命の夜",
+      "lines": [
+        "「郵政民営化に反対なら、この小泉が自民党をぶっ壊す！」"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ゆうせいみんえいかにはんたいなら、このこいずみがじみんとうをぶっこわす！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "第87代首相・小泉純一郎（2005年8月）",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Junichiro_Koizumi_20010426.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Junichiro_Koizumi_20010426.jpg"
+      ]
+    },
+    {
+      "label": "解散署名を拒む大臣をその場で罷免した官邸の決断",
+      "headline": "解散に反対する味方の大臣を\nその場で即座に罷免",
+      "lines": [
+        "2005年8月、法案が否決された夜、閣内の大臣まで解散に猛反対した。",
+        "署名を拒んだ大臣を、小泉首相はその場で迷わず罷免した。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "にせんごねんはちがつ、ほうあんがひけつされたよる、かくないのだいじんまでかいさんにもうはんたいした。",
+        "しょめいをこばんだだいじんを、こいずみしゅしょうはそのばでまよわずひめんした。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "平成17年8月8日・首相官邸",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Junichir%C5%8D_Koizumi_Cabinet_20010426.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Junichir%C5%8D_Koizumi_Cabinet_20010426.jpg",
+        "https://commons.wikimedia.org/wiki/File:Koizumi_Junichiro_200104.jpg"
+      ]
+    },
+    {
+      "label": "国民への直球勝負と296議席の歴史的圧勝",
+      "headline": "惨敗予想を覆した\n歴史的「296議席」の圧勝",
+      "lines": [
+        "「賛成か反対か、国民に直接問う！」と衆議院を解散。",
+        "惨敗の予想を覆し、歴史的な296議席の圧勝を収めたのである。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "さんせいかはんたいか、こくみんにちょくせつとう！としゅうぎいんをかいさん。",
+        "ざんぱいのよそうをくつがえし、れきしてきなにひゃくきゅうじゅうろくぎせきのあっしょうをおさめたのである。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "2005年9月・郵政総選挙",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Junichiro_Koizumi,_Brasilia,_September_2004.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Junichiro_Koizumi,_Brasilia,_September_2004.jpg",
+        "https://commons.wikimedia.org/wiki/File:Koizumi_2010_cropped_(2).jpg"
+      ]
+    }
+  ]
+}
