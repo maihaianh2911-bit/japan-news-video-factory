@@ -39,8 +39,8 @@
    {
     "title": "shot_01.jpg",
     "page": "",
-    "width": 1080,
-    "height": 1920,
+    "width": 756,
+    "height": 1344,
     "license": "",
     "license_url": "",
     "artist": "イメージ画像",
@@ -56,13 +56,64 @@
    {
     "title": "shot_02.jpg",
     "page": "",
-    "width": 1080,
-    "height": 1920,
+    "width": 756,
+    "height": 1344,
     "license": "",
     "license_url": "",
     "artist": "イメージ画像",
     "description": "composed from other pictures: stories/media/2026-12-30-kenh12-test-10s/shot_02.jpg",
     "file": "4-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "file:stories/media/2026-12-30-kenh12-test-10s/shot_03.jpg",
+  "results": [
+   {
+    "title": "shot_03.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-30-kenh12-test-10s/shot_03.jpg",
+    "file": "5-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "file:stories/media/2026-12-30-kenh12-test-10s/shot_04.jpg",
+  "results": [
+   {
+    "title": "shot_04.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-30-kenh12-test-10s/shot_04.jpg",
+    "file": "6-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 7,
+  "query": "file:stories/media/2026-12-30-kenh12-test-10s/shot_05.jpg",
+  "results": [
+   {
+    "title": "shot_05.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "from the source video: stories/media/2026-12-30-kenh12-test-10s/shot_05.jpg",
+    "file": "7-1.jpg"
    }
   ]
  }
