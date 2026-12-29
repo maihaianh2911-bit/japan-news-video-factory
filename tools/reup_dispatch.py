@@ -69,11 +69,12 @@ def validate_spec_stdlib(spec: dict) -> None:
         if not isinstance(mb, (list, tuple)) or len(mb) != 2 or not (0.0 <= float(mb[0]) < float(mb[1]) <= 1.0):
             raise ValueError(f"Invalid mask_band {mb!r}: expected [y1_pct, y2_pct] in 0..1")
     subs = spec.get("subtitles") or []
+    beats = spec.get("beats") or []
     narr = spec.get("narration_segments") or spec.get("narration") or []
     if mode == "sub_vocal" and not subs:
         raise ValueError("sub_vocal spec requires non-empty 'subtitles'")
-    if mode == "narration" and not (narr or subs):
-        raise ValueError("narration spec requires 'narration_segments', 'narration', or 'subtitles'")
+    if mode == "narration" and not (beats or narr or subs):
+        raise ValueError("narration spec requires 'beats', 'narration_segments', 'narration', or 'subtitles'")
     for idx, s in enumerate(subs):
         if not isinstance(s, dict) or not str(s.get("text") or "").strip():
             raise ValueError(f"subtitles[{idx}] missing 'text'")
@@ -366,7 +367,7 @@ def cmd_render(args: argparse.Namespace) -> int:
             f"{job_id}_raw.mp4 is not on '{STAGING_TAG}' release yet; run 'transcribe' first or pass --input"
         )
 
-    delete_staging_assets(args.repo, [f"{job_id}_jp.mp4", f"{job_id}_sheet.jpg", f"{job_id}_meta.json"])
+    delete_staging_assets(args.repo, [f"{job_id}_jp.mp4", f"{job_id}_sheet.jpg", f"{job_id}_beats_qc.jpg", f"{job_id}_meta.json"])
 
     with tempfile.TemporaryDirectory(prefix="reup_sp_") as tmp:
         staged_spec = Path(tmp) / f"{job_id}_spec.json"
@@ -376,14 +377,22 @@ def cmd_render(args: argparse.Namespace) -> int:
     trigger_and_wait_workflow(args.repo, job_id=job_id, mode="render")
 
     out_mp4, out_sheet = resolve_render_outputs(args.out, job_id)
+    out_beats_qc = out_mp4.with_name(f"{out_mp4.stem}_beats_qc.jpg")
     with tempfile.TemporaryDirectory(prefix="reup_dl_") as dl_tmp:
         dl_dir = Path(dl_tmp)
-        download_staging_assets(args.repo, [f"{job_id}_jp.mp4", f"{job_id}_sheet.jpg"], dl_dir)
+        pats = [f"{job_id}_jp.mp4", f"{job_id}_sheet.jpg"]
+        if f"{job_id}_beats_qc.jpg" in list_staging_assets(args.repo):
+            pats.append(f"{job_id}_beats_qc.jpg")
+        download_staging_assets(args.repo, pats, dl_dir)
         shutil.move(str(dl_dir / f"{job_id}_jp.mp4"), str(out_mp4))
         shutil.move(str(dl_dir / f"{job_id}_sheet.jpg"), str(out_sheet))
+        if (dl_dir / f"{job_id}_beats_qc.jpg").is_file():
+            shutil.move(str(dl_dir / f"{job_id}_beats_qc.jpg"), str(out_beats_qc))
 
     print(f"[done] Rendered MP4 : {out_mp4} ({out_mp4.stat().st_size / (1024 * 1024):.2f} MB)", flush=True)
     print(f"[done] QC Sheet 3x3 : {out_sheet}", flush=True)
+    if out_beats_qc.is_file():
+        print(f"[done] Beats Sync QC: {out_beats_qc}", flush=True)
     return 0
 
 

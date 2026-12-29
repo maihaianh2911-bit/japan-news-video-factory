@@ -249,6 +249,48 @@ class ReupPipelineUnitTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             reup_pipeline.validate_anti_dedup_clips(too_much, source_duration=180.0)
 
+    def test_beat_locked_frame_exact_voice_to_shot_sync(self):
+        # Verify Beat-Locked schema & frame-exact sub-shot allocation (0-frame drift, never overruns src_end!)
+        beat_spec = {
+            "channel": 4,
+            "audio_mode": "narration",
+            "beats": [
+                {
+                    "say": "映画『パラサイト』で9割が見落とした、「階段と匂い」の残酷な伏線。",
+                    "shots": [{"src_start": 611.8, "src_end": 614.4}, {"src_start": 555.5, "src_end": 558.3}],
+                },
+                {
+                    "say": "富豪は常に太陽へ向かって階段を上り、貧しい一家は地下へと下り続ける。",
+                    "shots": [{"src_start": 476.8, "src_end": 479.5}, {"src_start": 218.2, "src_end": 220.8}],
+                },
+                {
+                    "say": "半地下の家ではトイレさえ一番高い段に置かれ、彼らの低い立場を突きつける。",
+                    "shots": [{"src_start": 439.8, "src_end": 442.6}, {"src_start": 522.0, "src_end": 525.0}],
+                },
+            ],
+        }
+        norm = reup_pipeline.validate_and_normalize_spec(beat_spec, source_duration=995.0)
+        self.assertEqual(len(norm["beats"]), 3)
+        reup_dispatch.validate_spec_stdlib(beat_spec)
+
+        # Allocate 133 frames (4.4333s) across 2 narrow 1.8s source windows -> must sum to exact 133 frames AND never exceed src_end!
+        segs = reup_pipeline.allocate_beat_subshots(
+            [{"src_start": 100.0, "src_end": 101.8}, {"src_start": 50.0, "src_end": 51.8}],
+            beat_frames=133,
+            trim_start=0.0,
+            clip_dur=300.0,
+            base_spd=1.04,
+            max_clip_sec=3.5,
+        )
+        self.assertEqual(sum(s.exact_frames or 0 for s in segs), 133)
+        self.assertLessEqual(segs[0].src_end, 101.8 + 1e-6)
+        self.assertLessEqual(segs[1].src_end, 51.8 + 1e-6)
+
+        # Sample-exact PCM normalizer must preserve exact byte length
+        raw_pcm = (b"\x10\x04\xf0\xfb" * 800)  # 1600 samples = 3200 bytes
+        norm_pcm = reup_pipeline.normalize_pcm_s16le_exact(raw_pcm)
+        self.assertEqual(len(norm_pcm), len(raw_pcm))
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

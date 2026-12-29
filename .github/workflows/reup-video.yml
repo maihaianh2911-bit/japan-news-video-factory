@@ -252,6 +252,7 @@ jobs:
             "dist/${JOB_ID}_jp.mp4" \
             "dist/${JOB_ID}_sheet.jpg" \
             "dist/${JOB_ID}_meta.json" \
+            $( [[ -f "dist/${JOB_ID}_beats_qc.jpg" ]] && echo "dist/${JOB_ID}_beats_qc.jpg" ) \
             --clobber
 
       - name: Upload workflow artifacts

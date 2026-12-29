@@ -169,6 +169,7 @@ class TimelineSegment:
     src_start: float
     src_end: float
     speed: float = 1.0
+    exact_frames: int | None = None
 
     @property
     def src_duration(self) -> float:
@@ -176,6 +177,8 @@ class TimelineSegment:
 
     @property
     def out_duration(self) -> float:
+        if self.exact_frames is not None and self.exact_frames > 0:
+            return float(self.exact_frames) / float(OUT_FPS)
         return self.src_duration / max(0.05, self.speed)
 
 
@@ -241,7 +244,9 @@ class TimelineMap:
         return cls(segs) if segs else cls.uniform(dur, speed_factor)
 
     def is_monotonic_uniform_speed(self) -> bool:
-        """True when segments are strictly increasing in source time and share one uniform speed."""
+        """True when segments are strictly increasing in source time, share one uniform speed, and have no per-shot frame locks."""
+        if any(s.exact_frames is not None for s in self.segments):
+            return False
         if len(self.segments) <= 1:
             return True
         spd0 = self.segments[0].speed
@@ -786,18 +791,58 @@ def validate_and_normalize_spec(spec: dict, source_duration: float | None = None
     norm["hook_lines"] = [str(ln).strip() for ln in hook_lines if str(ln).strip()]
 
     subs = norm.get("subtitles") or []
+    beats_spec = norm.get("beats") or []
     narr_segs = norm.get("narration_segments") or []
     narr_lines = norm.get("narration") or []
     if audio_mode == "sub_vocal" and not subs:
         raise ValueError("sub_vocal mode requires a non-empty 'subtitles' list")
-    if audio_mode == "narration" and not (narr_segs or narr_lines or subs):
-        raise ValueError("narration mode requires 'narration_segments', 'narration', or 'subtitles'")
+    if audio_mode == "narration" and not (beats_spec or narr_segs or narr_lines or subs):
+        raise ValueError("narration mode requires 'beats', 'narration_segments', 'narration', or 'subtitles'")
 
     for idx, sub in enumerate(subs):
         if not isinstance(sub, dict) or not str(sub.get("text") or "").strip():
             raise ValueError(f"subtitles[{idx}] must be an object with non-empty 'text'")
         if float(sub.get("end", 0)) <= float(sub.get("start", 0)):
             raise ValueError(f"subtitles[{idx}] has end <= start ({sub})")
+
+    if beats_spec:
+        if not isinstance(beats_spec, list):
+            raise ValueError("'beats' must be a list of beat objects")
+        flat_beat_shots: list[dict] = []
+        norm_beats: list[dict] = []
+        for b_i, b_obj in enumerate(beats_spec):
+            if not isinstance(b_obj, dict):
+                raise ValueError(f"beats[{b_i}] must be an object")
+            say_txt = str(b_obj.get("say") or b_obj.get("text") or "").strip()
+            disp_txt = str(b_obj.get("text") or say_txt).strip()
+            if not say_txt:
+                raise ValueError(f"beats[{b_i}] requires non-empty 'say' or 'text'")
+            b_shots = b_obj.get("shots") or []
+            if not isinstance(b_shots, list) or not b_shots:
+                raise ValueError(f"beats[{b_i}] requires a non-empty 'shots' list")
+            clean_b_shots: list[dict] = []
+            for s_i, sh in enumerate(b_shots):
+                if not isinstance(sh, dict):
+                    raise ValueError(f"beats[{b_i}].shots[{s_i}] must be an object")
+                s0 = float(sh["src_start"] if "src_start" in sh else sh.get("start", -1.0))
+                s1 = float(sh["src_end"] if "src_end" in sh else sh.get("end", -1.0))
+                if s0 < 0.0 or s1 <= s0 + 0.35:
+                    raise ValueError(f"beats[{b_i}].shots[{s_i}] invalid range {s0}..{s1}")
+                sh_norm = dict(sh, src_start=round(s0, 3), src_end=round(s1, 3))
+                clean_b_shots.append(sh_norm)
+                flat_beat_shots.append(sh_norm)
+            nb = dict(b_obj, say=say_txt, text=disp_txt, shots=clean_b_shots)
+            norm_beats.append(nb)
+        # Validate anti-dedup non-linearity & <=36% total window usage across all beat shots
+        # (individual candidate windows may offer up to 5.5s headroom; rendered sub-shots are capped at max_clip_sec)
+        if len(flat_beat_shots) >= 3:
+            validate_anti_dedup_clips(
+                flat_beat_shots,
+                source_duration=source_duration,
+                max_usage_ratio=float(norm.get("max_source_usage_ratio", 0.36)),
+                max_clip_sec=max(5.5, float(norm.get("max_clip_sec", 3.5))),
+            )
+        norm["beats"] = norm_beats
 
     raw_clips = norm.get("clips")
     if raw_clips is not None:
@@ -1008,6 +1053,98 @@ def build_dense_timeline_sheet_4x4(
 
     out_jpg.parent.mkdir(parents=True, exist_ok=True)
     sheet.save(out_jpg, "JPEG", quality=88, optimize=True)
+
+
+def build_beats_qc_sheet(
+    rendered_mp4: Path,
+    beat_records: list[dict],
+    work_dir: Path,
+    out_jpg: Path,
+) -> None:
+    """Build `<job_id>_beats_qc.jpg`: a Beat-by-Beat Visual Sync Audit Sheet extracting Start & End
+    frames of EVERY sub-shot directly from `<job_id>_jp.mp4` alongside the exact Japanese spoken text."""
+    from PIL import Image, ImageDraw, ImageFont
+
+    if not beat_records:
+        return
+    font_path = resolve_japanese_font("gothic")
+    f_hdr = ImageFont.truetype(font_path, 20) if font_path else ImageFont.load_default()
+    f_txt = ImageFont.truetype(font_path, 17) if font_path else ImageFont.load_default()
+    f_sm = ImageFont.truetype(font_path, 14) if font_path else ImageFont.load_default()
+
+    max_shots = max(len(b.get("sub_shots") or []) for b in beat_records)
+    n_thumbs = max(2, min(6, max_shots * 2))
+    tw, th = 200, 356
+    info_w = 420
+    row_h = th + 34
+    hdr_h = 50
+    sheet_w = info_w + n_thumbs * (tw + 10) + 16
+    sheet_h = hdr_h + len(beat_records) * row_h + 12
+
+    sheet = Image.new("RGB", (sheet_w, sheet_h), (12, 14, 20))
+    draw = ImageDraw.Draw(sheet)
+    draw.rectangle((0, 0, sheet_w, hdr_h), fill=(24, 28, 40))
+    draw.text(
+        (16, 13),
+        "BEAT-LOCKED VOICE-TO-SHOT SYNC AUDIT  |  Every Beat Row = Spoken Japanese + Start/End Frames of Each Sub-Shot",
+        fill=(110, 240, 200),
+        font=f_hdr,
+    )
+
+    qc_dir = work_dir / "beats_qc_frames"
+    qc_dir.mkdir(parents=True, exist_ok=True)
+    render_dur = float(probe_media(rendered_mp4)["duration"])
+
+    for r_i, b in enumerate(beat_records):
+        ry = hdr_h + r_i * row_h
+        draw.rectangle((8, ry + 4, sheet_w - 8, ry + row_h - 4), fill=(18, 21, 30), outline=(46, 54, 72), width=1)
+        bt0, bt1 = float(b["start_sec"]), float(b["end_sec"])
+        draw.text(
+            (20, ry + 14),
+            f"BEAT #{b['beat_index']}  [{bt0:05.2f}s -> {bt1:05.2f}s]  ({b['frames']}f)",
+            fill=(255, 220, 95),
+            font=f_hdr,
+        )
+        # Wrap spoken text neatly inside info column
+        say_str = str(b.get("say") or "")
+        y_txt = ry + 48
+        for chunk_i in range(0, len(say_str), 20):
+            draw.text((20, y_txt), say_str[chunk_i:chunk_i + 20], fill=(240, 244, 252), font=f_txt)
+            y_txt += 24
+
+        y_sh = max(y_txt + 10, ry + 150)
+        for s_idx, sh in enumerate(b.get("sub_shots") or []):
+            draw.text(
+                (20, y_sh),
+                f"Shot {s_idx + 1}: raw {sh['src_start']:.1f}..{sh['src_end']:.1f}s -> out {sh['out_start']:.2f}..{sh['out_end']:.2f}s ({sh['frames']}f)",
+                fill=(150, 210, 245),
+                font=f_sm,
+            )
+            y_sh += 20
+
+        # Extract Start & End frames of each sub-shot in this beat
+        sample_points: list[tuple[str, float]] = []
+        for s_idx, sh in enumerate(b.get("sub_shots") or []):
+            os0, os1 = float(sh["out_start"]), float(sh["out_end"])
+            span = max(0.1, os1 - os0)
+            t_in = min(render_dur - 0.05, os0 + min(0.22, span * 0.22))
+            t_out = min(render_dur - 0.05, max(t_in, os1 - min(0.22, span * 0.22)))
+            sample_points.append((f"S{s_idx + 1}-IN {t_in:.2f}s", t_in))
+            sample_points.append((f"S{s_idx + 1}-OUT {t_out:.2f}s", t_out))
+
+        for t_i, (lbl, ts) in enumerate(sample_points[:n_thumbs]):
+            tx = info_w + t_i * (tw + 10)
+            ty = ry + 26
+            f_jpg = qc_dir / f"b{r_i}_t{t_i}.jpg"
+            extract_frame_jpg(rendered_mp4, ts, f_jpg)
+            with Image.open(f_jpg) as im:
+                thumb = im.convert("RGB").resize((tw, th), Image.Resampling.LANCZOS)
+            sheet.paste(thumb, (tx, ty))
+            draw.rectangle((tx, ty, tx + tw - 1, ty + th - 1), outline=(65, 75, 96), width=1)
+            draw.text((tx + 4, ry + 7), lbl, fill=(220, 230, 245), font=f_sm)
+
+    out_jpg.parent.mkdir(parents=True, exist_ok=True)
+    sheet.save(out_jpg, "JPEG", quality=90, optimize=True)
 
 
 def build_verification_sheet_3x3(frame_paths: list[Path], timestamps: list[float], title: str, out_jpg: Path) -> None:
@@ -1876,19 +2013,249 @@ def synthesize_japanese_line_pcm(
     return pcm, dur, query_obj
 
 
+def normalize_pcm_s16le_exact(pcm_bytes: bytes, target_dbfs: float = -16.0, peak_limit: float = 0.92) -> bytes:
+    """Sample-exact broadcast loudness normalizer (0-sample latency, preserves exact byte length!)."""
+    import numpy as np
+
+    if not pcm_bytes:
+        return pcm_bytes
+    samples = np.frombuffer(pcm_bytes, dtype=np.int16).astype(np.float32) / 32768.0
+    active = samples[np.abs(samples) > 0.008]
+    if active.size < 100:
+        return pcm_bytes
+    rms = float(np.sqrt(np.mean(active * active)))
+    target_rms = 10.0 ** (float(target_dbfs) / 20.0)
+    gain = min(6.0, target_rms / max(1e-5, rms))
+    boosted = samples * gain
+    # Smooth soft-knee peak ceiling so transients never hard-clip
+    lim = float(peak_limit)
+    over = np.abs(boosted) > lim
+    if np.any(over):
+        sign = np.sign(boosted[over])
+        excess = (np.abs(boosted[over]) - lim) / max(0.02, 1.0 - lim)
+        boosted[over] = sign * (lim + (1.0 - lim) * np.tanh(excess))
+    pcm_out = np.clip(boosted * 32767.0, -32767.0, 32767.0).astype(np.int16)
+    return pcm_out.tobytes()
+
+
+def allocate_beat_subshots(
+    beat_shots: list[dict],
+    beat_frames: int,
+    trim_start: float,
+    clip_dur: float,
+    base_spd: float = 1.04,
+    max_clip_sec: float = 3.5,
+) -> list[TimelineSegment]:
+    """Allocate `beat_frames` (`30fps` output frames) across `beat_shots` so `sum(exact_frames) == beat_frames`
+    TO THE SINGLE FRAME, while NEVER reading past any shot's `src_end`!"""
+    max_sub_frames = max(15, int(round(max_clip_sec * OUT_FPS)))
+    expanded: list[tuple[float, float, float]] = []
+    for sh in beat_shots:
+        s0 = max(0.0, min(clip_dur - 0.35, float(sh["src_start"]) - trim_start))
+        s1 = max(s0 + 0.35, min(clip_dur, float(sh["src_end"]) - trim_start))
+        spd = float(sh.get("speed") or base_spd)
+        expanded.append((s0, s1, spd))
+
+    # If fewer shots were supplied than needed to stay <= max_clip_sec, sub-slice long windows cleanly
+    while len(expanded) * max_sub_frames < beat_frames:
+        # Sub-divide the widest available window
+        widest_i = max(range(len(expanded)), key=lambda i: expanded[i][1] - expanded[i][0])
+        a, b, sp = expanded[widest_i]
+        if b - a < 1.2:
+            max_sub_frames = beat_frames  # fallback if window cannot split further
+            break
+        mid = 0.5 * (a + b)
+        expanded[widest_i:widest_i + 1] = [(a, mid, sp), (min(b - 0.35, mid + 0.12), b, sp)]
+
+    weights = [max(0.2, b - a) for a, b, _ in expanded]
+    w_sum = sum(weights)
+    raw_f = [max(6, int(round(beat_frames * (w / w_sum)))) for w in weights]
+    # Clamp any sub-shot exceeding max_sub_frames and redistribute remainder
+    for idx in range(len(raw_f)):
+        if raw_f[idx] > max_sub_frames and len(raw_f) > 1:
+            raw_f[idx] = max_sub_frames
+    diff = beat_frames - sum(raw_f)
+    step = 1 if diff > 0 else -1
+    k = 0
+    while diff != 0 and k < 500:
+        idx = k % len(raw_f)
+        cand = raw_f[idx] + step
+        if 6 <= cand <= max(max_sub_frames, beat_frames // len(raw_f) + 2):
+            raw_f[idx] = cand
+            diff -= step
+        k += 1
+    if diff != 0:
+        raw_f[-1] = max(1, raw_f[-1] + diff)
+
+    segs: list[TimelineSegment] = []
+    for (s0, s1, desired_spd), f_cnt in zip(expanded, raw_f):
+        out_dur = f_cnt / float(OUT_FPS)
+        avail = s1 - s0
+        needed = out_dur * desired_spd
+        if avail >= needed:
+            used_s1 = s0 + needed
+            eff_spd = desired_spd
+        else:
+            # NEVER read past `s1` into an adjacent scene cut or graphic card!
+            used_s1 = s1
+            eff_spd = max(0.55, avail / max(0.05, out_dur))
+        segs.append(TimelineSegment(src_start=round(s0, 4), src_end=round(used_s1, 4), speed=eff_spd, exact_frames=f_cnt))
+    return segs
+
+
 def build_narration_track_and_timeline(
     spec: dict,
     raw_video: Path,
     trim_start: float,
     trim_end: float,
     work_dir: Path,
-) -> tuple[Path, TimelineMap, list[dict]]:
-    """Build Japanese narration WAV, aligned `TimelineMap`, and output `subtitles` for `audio_mode == 'narration'`."""
+) -> tuple[Path, TimelineMap, list[dict], list[dict]]:
+    """Build Japanese narration WAV, aligned `TimelineMap`, output `subtitles`, and `beat_audit_records`."""
     speaker = str(spec.get("speaker") or "青山龍星")
     v_speed = float(spec.get("voice_speed") or 1.12)
     sr = 24000
+    samples_per_frame = sr // OUT_FPS  # 24000 / 30 = 800 exact integer PCM samples per 30fps video frame!
     clip_dur = max(0.5, trim_end - trim_start)
     out_voice_wav = work_dir / "narration_raw.wav"
+
+    # =========================================================================
+    # CASE 0 (PREFERRED): BEAT-LOCKED VOICE-TO-SHOT SYNC (`spec["beats"]`)
+    # Every beat's audio, visual cut, and subtitle start/end lock to the EXACT 30fps frame (`0.000s` drift)!
+    # =========================================================================
+    beats_spec = spec.get("beats") or []
+    if beats_spec:
+        line_pause = float(spec.get("line_pause", 0.16))
+        base_spd = float(spec.get("speed_factor") or 1.04)
+        max_clip_sec = float(spec.get("max_clip_sec") or 3.5)
+
+        all_pcm_parts: list[bytes] = []
+        all_t_segments: list[TimelineSegment] = []
+        locked_subs: list[dict] = []
+        beat_records: list[dict] = []
+        cur_frame = 0
+
+        for b_idx, b in enumerate(beats_spec):
+            spk = str(b.get("speaker") or speaker)
+            say_txt = str(b["say"])
+            disp_txt = str(b.get("text") or say_txt)
+            pcm_raw, _, query_obj = synthesize_japanese_line_pcm(say_txt, spk, v_speed, sr, work_dir)
+            pcm_norm = normalize_pcm_s16le_exact(pcm_raw)
+            n_speech_samples = len(pcm_norm) // 2
+
+            # 2-frame (0.067s) gentle lead-in on Beat 0 only
+            pre_samples = (2 * samples_per_frame) if b_idx == 0 else 0
+            pause_sec = 0.22 if b_idx == len(beats_spec) - 1 else line_pause
+            want_samples = pre_samples + n_speech_samples + int(round(pause_sec * sr))
+            beat_frames = max(15, int(round(want_samples / float(samples_per_frame))))
+            while beat_frames * samples_per_frame < (pre_samples + n_speech_samples):
+                beat_frames += 1
+            post_samples = (beat_frames * samples_per_frame) - (pre_samples + n_speech_samples)
+
+            beat_pcm = (b"\x00\x00" * pre_samples) + pcm_norm + (b"\x00\x00" * post_samples)
+            assert len(beat_pcm) == beat_frames * samples_per_frame * 2
+            all_pcm_parts.append(beat_pcm)
+
+            b_start_frame = cur_frame
+            b_end_frame = cur_frame + beat_frames
+            bt0 = b_start_frame / float(OUT_FPS)
+            bt1 = b_end_frame / float(OUT_FPS)
+
+            # Allocate exact `beat_frames` across `b["shots"]`
+            sub_segs = allocate_beat_subshots(
+                b["shots"],
+                beat_frames=beat_frames,
+                trim_start=trim_start,
+                clip_dur=clip_dur,
+                base_spd=base_spd,
+                max_clip_sec=max_clip_sec,
+            )
+            assert sum(s.exact_frames or 0 for s in sub_segs) == beat_frames
+            all_t_segments.extend(sub_segs)
+
+            # Build frame-snapped subtitles strictly inside `[bt0, bt1]` (ZERO bleed across beat cuts!)
+            sub_cards = _split_long_japanese_card(disp_txt, max_card_chars=25)
+            if len(sub_cards) <= 1:
+                locked_subs.append({"start": round(bt0, 4), "end": round(bt1, 4), "text": disp_txt})
+            else:
+                speech_offset_s = pre_samples / float(sr)
+                speech_dur_s = n_speech_samples / float(sr)
+                card_frames: list[int] | None = None
+                if query_obj is not None:
+                    try:
+                        from news.voice import fallback_spoken_times
+                        plain_all = "".join(parse_styled_chars(c)[0] for c in sub_cards)
+                        ct = fallback_spoken_times(plain_all, query_obj, speech_dur_s)
+                        if ct and len(ct) == len(plain_all):
+                            cuts_f = [b_start_frame]
+                            ch_off = 0
+                            for c_str in sub_cards[:-1]:
+                                ch_off += len(parse_styled_chars(c_str)[0])
+                                split_t = bt0 + speech_offset_s + ct[min(len(ct) - 1, ch_off)][0]
+                                sf = max(cuts_f[-1] + 6, min(b_end_frame - 6, int(round(split_t * OUT_FPS))))
+                                cuts_f.append(sf)
+                            cuts_f.append(b_end_frame)
+                            card_frames = cuts_f
+                    except Exception:
+                        card_frames = None
+                if card_frames is None:
+                    wts = [max(1, len(parse_styled_chars(c)[0])) for c in sub_cards]
+                    w_tot = float(sum(wts))
+                    cuts_f = [b_start_frame]
+                    acc_w = 0.0
+                    for wt in wts[:-1]:
+                        acc_w += wt
+                        sf = max(cuts_f[-1] + 6, min(b_end_frame - 6, b_start_frame + int(round(beat_frames * (acc_w / w_tot)))))
+                        cuts_f.append(sf)
+                    cuts_f.append(b_end_frame)
+                    card_frames = cuts_f
+                for c_str, fa, fb in zip(sub_cards, card_frames, card_frames[1:]):
+                    if fb > fa:
+                        locked_subs.append({
+                            "start": round(fa / float(OUT_FPS), 4),
+                            "end": round(fb / float(OUT_FPS), 4),
+                            "text": c_str,
+                        })
+
+            # Audit metadata for `<job_id>_beats_qc.jpg`
+            sub_cursor_f = b_start_frame
+            sub_audit = []
+            for seg in sub_segs:
+                sf_n = seg.exact_frames or 0
+                sub_audit.append({
+                    "src_start": round(trim_start + seg.src_start, 2),
+                    "src_end": round(trim_start + seg.src_end, 2),
+                    "out_start": round(sub_cursor_f / float(OUT_FPS), 3),
+                    "out_end": round((sub_cursor_f + sf_n) / float(OUT_FPS), 3),
+                    "frames": sf_n,
+                })
+                sub_cursor_f += sf_n
+            beat_records.append({
+                "beat_index": b_idx + 1,
+                "start_sec": round(bt0, 3),
+                "end_sec": round(bt1, 3),
+                "frames": beat_frames,
+                "say": say_txt,
+                "sub_shots": sub_audit,
+            })
+            cur_frame = b_end_frame
+
+        full_pcm = b"".join(all_pcm_parts)
+        with wave.open(str(out_voice_wav), "wb") as wf:
+            wf.setparams((1, 2, sr, 0, "NONE", "not compressed"))
+            wf.writeframesraw(full_pcm)
+
+        # Upsample cleanly 24kHz -> 48kHz stereo WITHOUT loudnorm lookahead delay so 0.000s sample lock holds!
+        norm_wav = work_dir / "narration_norm.wav"
+        subprocess.run(
+            [
+                "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+                "-i", str(out_voice_wav),
+                "-ac", "2", "-ar", "48000", "-c:a", "pcm_s16le",
+                str(norm_wav),
+            ],
+            check=True,
+        )
+        return norm_wav, TimelineMap(all_t_segments), locked_subs, beat_records
 
     narr_segs = spec.get("narration_segments") or []
     narr_lines = spec.get("narration") or []
@@ -1948,7 +2315,7 @@ def build_narration_track_and_timeline(
             check=True,
         )
         final_subs = prepare_output_subtitles(display_subs, TimelineMap.uniform(out_dur, 1.0), out_dur, pre_scaled=True)
-        return norm_wav, timeline, final_subs
+        return norm_wav, timeline, final_subs, []
 
     # Case A (`narration_segments`) or Case B (`narration` list of strings)
     beats: list[dict] = []
@@ -2150,7 +2517,7 @@ def build_narration_track_and_timeline(
         pre_scaled=True,
         max_card_chars=26,
     )
-    return norm_wav, timeline, final_subs
+    return norm_wav, timeline, final_subs, []
 
 
 # ---------------------------------------------------------------------------
@@ -2419,6 +2786,7 @@ def run_render(raw_video: Path, spec_path: Path, out_dir: Path, job_id_override:
         isolation_used = "none"
 
         if spec["audio_mode"] == "sub_vocal":
+            beat_records = []
             if spec.get("micro_cut"):
                 mc_sec = float(spec.get("micro_cut_sec", 0.18))
                 timeline = TimelineMap.with_micro_cuts(
@@ -2457,8 +2825,8 @@ def run_render(raw_video: Path, spec_path: Path, out_dir: Path, job_id_override:
                 pre_scaled=bool(spec.get("subtitles_pre_scaled", False)),
             )
         else:
-            # `audio_mode == "narration"` (Reup 4 Movie Recap & Reup 5 Animal Rescue)
-            narr_wav, timeline, out_subtitles = build_narration_track_and_timeline(
+            # `audio_mode == "narration"` (Reup 4 Movie Recap / 映画考察 & Reup 5 Animal Rescue)
+            narr_wav, timeline, out_subtitles, beat_records = build_narration_track_and_timeline(
                 spec=spec,
                 raw_video=raw_video,
                 trim_start=trim_start,
@@ -2577,6 +2945,12 @@ def run_render(raw_video: Path, spec_path: Path, out_dir: Path, job_id_override:
             vseg_files: list[Path] = []
             for idx, seg in enumerate(timeline.segments):
                 ts_out = vseg_dir / f"v_{idx:03d}.ts"
+                vf_expr = f"setpts=(PTS-STARTPTS)/{seg.speed:.6f},fps={OUT_FPS}"
+                extra_frame_args: list[str] = []
+                if seg.exact_frames is not None and seg.exact_frames > 0:
+                    # Clone final clean frame if 24->30fps rounding needs 1 frame, and lock exact output frame count!
+                    vf_expr = f"setpts=(PTS-STARTPTS)/{seg.speed:.6f},tpad=stop_mode=clone:stop_duration=0.30,fps={OUT_FPS}"
+                    extra_frame_args = ["-frames:v", str(seg.exact_frames)]
                 subprocess.run(
                     [
                         "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
@@ -2584,7 +2958,8 @@ def run_render(raw_video: Path, spec_path: Path, out_dir: Path, job_id_override:
                         "-to", f"{trim_start + seg.src_end:.4f}",
                         "-i", str(raw_video),
                         "-an",
-                        "-vf", f"setpts=(PTS-STARTPTS)/{seg.speed:.6f},fps={OUT_FPS}",
+                        "-vf", vf_expr,
+                        *extra_frame_args,
                         "-r", str(OUT_FPS),
                         "-c:v", "libx264", "-preset", "ultrafast", "-crf", "14", "-pix_fmt", "yuv420p",
                         str(ts_out),
@@ -2714,6 +3089,9 @@ def run_render(raw_video: Path, spec_path: Path, out_dir: Path, job_id_override:
         sheet_jpg = out_dir / f"{job_id}_sheet.jpg"
         title_str = str(spec.get("title") or (" / ".join(spec["hook_lines"]) if spec["hook_lines"] else job_id))
         build_verification_sheet_3x3(qc_frames, qc_times, title_str, sheet_jpg)
+
+        if beat_records:
+            build_beats_qc_sheet(out_mp4, beat_records, work, out_dir / f"{job_id}_beats_qc.jpg")
 
     report = {
         "job_id": job_id,
