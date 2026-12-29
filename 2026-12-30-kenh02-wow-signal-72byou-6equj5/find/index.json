@@ -226,29 +226,259 @@
  },
  {
   "k": 13,
-  "query": "wiki:File:Wow signal.jpg",
-  "results": [],
-  "error": "RuntimeError: wiki: no Wikidata item named 'File:Wow signal.jpg' (try the title of its Wikipedia article, its Wikidata item Q…, or a web: search); ja.wikipedia.org and en.wikipedia.org did not answer"
+  "query": "wiki:21cm線 => 21 cm hydrogen line radio astronomy diagram",
+  "results": [
+   {
+    "title": "File:Green Banks - Ewen-Purcell Horn Antenna.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Green_Banks_-_Ewen-Purcell_Horn_Antenna.jpg",
+    "width": 2592,
+    "height": 3872,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Jarek Tuszyński",
+    "description": "Horn antena used by Harold L. Ewen and Edward M. Purcell at the Lyman Laboratory of Physics at Harvard University in 1951 for the first detection of radio radiation from nuclear atomic hydrogen gas in the milky Way at a wevelength of 21 centimeters. Now at National Radio Astronomy Observatory in Gre",
+    "source": "commons/wiki",
+    "file": "13-1.jpg",
+    "sharp": 35
+   },
+   {
+    "title": "File:21cm emission.png",
+    "page": "https://commons.wikimedia.org/wiki/File:21cm_emission.png",
+    "width": 553,
+    "height": 570,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Shijualex at Malayalam Wikipedia",
+    "description": "21cm emission",
+    "source": "commons/category",
+    "file": "13-2.jpg",
+    "sharp": 38
+   },
+   {
+    "title": "File:Annotated HI line in terms of radial velocity.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Annotated_HI_line_in_terms_of_radial_velocity.png",
+    "width": 1600,
+    "height": 800,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "IndyRishi",
+    "description": "A baseline-subtracted graph that shows the structure of the Milky Way",
+    "source": "commons/category",
+    "file": "13-3.jpg",
+    "sharp": 36
+   },
+   {
+    "title": "File:Green Banks - Ewen-Purcell Horn Antenna info.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Green_Banks_-_Ewen-Purcell_Horn_Antenna_info.jpg",
+    "width": 3665,
+    "height": 2455,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Jarek Tuszyński",
+    "description": "Plaque next to Ewen-Purcell Horn Antenna now at National Radio Astronomy Observatory in Green Bank, West Virginia. Text of Plaque: This Horn antenna was used by Harold L. Ewen and Edward M. Purcell at the Lyman Laboratory of Physics at Harvard University in 1951 for the first detection of radio radi",
+    "source": "commons/category",
+    "file": "13-4.jpg",
+    "sharp": 48
+   },
+   {
+    "title": "File:XRISM Spots Iron Fingerprints in Nearby Active Galaxy (SVS14584 - n4151 lg).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:XRISM_Spots_Iron_Fingerprints_in_Nearby_Active_Galaxy_(SVS14584_-_n4151_lg).jpg",
+    "width": 3600,
+    "height": 3600,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA's Scientific Visualization Studio - null",
+    "description": "This composite image shows the central region of the spiral galaxy NGC 4151. In the center, X-rays (blue) from the Chandra X-ray Observatory are combined with optical data (yellow) showing positively charged hydrogen from observations with the 1-meter Jacobus Kapteyn Telescope on La Palma in the Can",
+    "source": "commons/category",
+    "file": "13-5.jpg",
+    "sharp": 11
+   }
+  ],
+  "want": "21 cm hydrogen line radio astronomy diagram",
+  "ranked": false,
+  "wikidata": {
+   "id": "Q1406191",
+   "label": "21cm線",
+   "description": "中性水素原子のエネルギー状態の変化によって放射されるスペクトル線。SETIへ応用される。周波数1420.40575MHz。"
+  }
  },
  {
   "k": 14,
-  "query": "video:nasa:Milky Way Sagittarius starfield",
-  "results": []
+  "query": "video:nasa:Earth rotation from space",
+  "results": [
+   {
+    "title": "Orion Camera Views of Artemis II Apogee Raise Burn",
+    "page": "https://images.nasa.gov/details/art002m1200920011_Apogee_Raise_Burn",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / JSC",
+    "description": "A view from cameras on the exterior of the Orion spacecraft before, during, and after the apogee raise burn performed one hour and 46 minutes after launch on April 1, 2026. This 18-minute engine firing was performed by the upper stage of th",
+    "file": "14-1.mp4",
+    "seconds": 42.0,
+    "width": 900,
+    "height": 720,
+    "kind": "video"
+   },
+   {
+    "title": "Dream Chaser Ground Support Equipment Testing",
+    "page": "https://images.nasa.gov/details/KSC-20220207-MH-GEB01-0001-Dream_Chaser_GSE_Testing-3293842",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / KSC",
+    "description": "Sierra Space recently performed a test of ground support equipment with a mass simulator for the Dream Chaser spacecraft. The team practiced lifting and rotating the simulator in the Rotation, Processing, and Surge Facility at Kennedy Space",
+    "file": "14-2.mp4",
+    "seconds": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   },
+   {
+    "title": "Orion Camera Views of Artemis II Perigee Raise Maneuver",
+    "page": "https://images.nasa.gov/details/art002m1200912324",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / JSC",
+    "description": "art002m1200912324 (April 1, 2026) - A view from cameras on the exterior of the Orion spacecraft before, during, and after the PRM (perigee raise maneuver) that will increase the lowest and highest points of the Orion spacecraft’s orbit and ",
+    "file": "14-3.mp4",
+    "seconds": 42.0,
+    "width": 1440,
+    "height": 1080,
+    "kind": "video"
+   },
+   {
+    "title": "Orion Camera Views of Artemis II Perigee Raise Maneuver",
+    "page": "https://images.nasa.gov/details/art002m1200912311",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / JSC",
+    "description": "art002m1200912311 (April 1, 2026) - A view from cameras on the exterior of the Orion spacecraft before, during, and after the PRM (perigee raise maneuver) that will increase the lowest and highest points of the Orion spacecraft’s orbit and ",
+    "file": "14-4.mp4",
+    "seconds": 42.0,
+    "width": 1440,
+    "height": 1080,
+    "kind": "video"
+   },
+   {
+    "title": "NASA’s SpaceX Crew-7 Leaders Preview Mission",
+    "page": "https://images.nasa.gov/details/iss069m262061629_SpaceX_Crew-7_Mission_Overview_230725",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / JSC",
+    "description": "Leaders from NASA, SpaceX, ESA (European Space Agency), and JAXA (Japan Aerospace Exploration Agency) presented an overview of NASA’s SpaceX Crew-7 mission to the International Space Station on July 25, 2023. The mission will carry NASA ast",
+    "file": "14-5.mp4",
+    "seconds": 42.0,
+    "width": 1280,
+    "height": 720,
+    "kind": "video"
+   },
+   {
+    "title": "NASA's SpaceX Crew-2 Flight Day 1 Highlights",
+    "page": "https://images.nasa.gov/details/jsc2021m000142_NASA%27s_SpaceX_Crew-2_Flight_Day_1_Highlights",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / JSC",
+    "description": "NASA’s SpaceX Crew-2 astronauts lifted off at 5:49 a.m. EDT Friday from Launch Complex 39A at NASA’s Kennedy Space Center in Florida, bound for the International Space Station for the second commercial crew rotation mission aboard the micro",
+    "file": "14-6.mp4",
+    "seconds": 42.0,
+    "width": 1280,
+    "height": 720,
+    "kind": "video"
+   }
+  ]
  },
  {
   "k": 15,
-  "query": "video:nasa:Deep Space Network radio antenna night",
+  "query": "video:nasa:Earth night ISS",
   "results": []
  },
  {
   "k": 16,
-  "query": "video:nasa:nebula deep space stars",
+  "query": "video:Milky Way",
   "results": []
  },
  {
   "k": 17,
-  "query": "video:nasa:James Webb deep field galaxies",
-  "results": []
+  "query": "video:Radio telescope",
+  "results": [
+   {
+    "title": "File:Radio telescope Effelsberg in motion.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Radio_telescope_Effelsberg_in_motion.webm",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Raimond Spekking",
+    "description": "Radio telescope Effelsberg in motion",
+    "file": "17-1.mp4",
+    "seconds": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   },
+   {
+    "title": "File:Goldstone Apple Valley Radio Telescope (GAVRT) Solar Patrol (SVS14530).webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Goldstone_Apple_Valley_Radio_Telescope_(GAVRT)_Solar_Patrol_(SVS14530).webm",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA's Scientific Visualization Studio - Beth Anthony",
+    "description": "Music Credit: “Fly Beyond Instrumental” Magnum Opus [ASCAP] via Universal Production MusicComplete transcript available.",
+    "file": "17-2.mp4",
+    "seconds": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   },
+   {
+    "title": "File:Goldstone Apple Valley Radio Telescope (GAVRT) Solar Patrol (SVS14530 - 7).webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Goldstone_Apple_Valley_Radio_Telescope_(GAVRT)_Solar_Patrol_(SVS14530_-_7).webm",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA's Scientific Visualization Studio - KBR Wyle Services, LLC/Beth Anthony",
+    "description": "Animation of GAVRT Solar Patrol observations during the October 14, 2023, annular solar eclipse. Animation credit: Thangasamy Velusamy",
+    "file": "17-3.mp4",
+    "seconds": 14.7,
+    "width": 832,
+    "height": 1080,
+    "kind": "video"
+   },
+   {
+    "title": "File:2025年11月21日にみさと天文台にて観測された流星クラスター.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:2025%E5%B9%B411%E6%9C%8821%E6%97%A5%E3%81%AB%E3%81%BF%E3%81%95%E3%81%A8%E5%A4%A9%E6%96%87%E5%8F%B0%E3%81%AB%E3%81%A6%E8%A6%B3%E6%B8%AC%E3%81%95%E3%82%8C%E3%81%9F%E6%B5%81%E6%98%9F%E3%82%AF%E3%83%A9%E3%82%B9%E3%82%BF%E3%83%BC.webm",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Misato.obs",
+    "description": "2025年11月21日にみさと天文台にて観測された流星クラスター",
+    "file": "17-4.mp4",
+    "seconds": 10.1,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   },
+   {
+    "title": "File:Connecting Classrooms to Space- Ham Radio Explainer by NASA Astronaut Nichole Ayers (jsc2025m000040).webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Connecting_Classrooms_to_Space-_Ham_Radio_Explainer_by_NASA_Astronaut_Nichole_Ayers_(jsc2025m000040).webm",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA Johnson Space Center",
+    "description": "ARISS (Amateur Radio on the ISS). In this video, NASA astronaut Nichole Ayers walks through the step-by-step p rocess of setting up a live ham radio contact, showing how schools and organizations bridge the gap between Earth and orbit. Learn how amateur radio technology makes these inspiring convers",
+    "file": "17-5.mp4",
+    "seconds": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   },
+   {
+    "title": "File:Radio Signal Reflection & Refraction on a Simple Ionosphere Model (SVS5240 - portrait polar propagation parallel 1920p30).webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Radio_Signal_Reflection_%26_Refraction_on_a_Simple_Ionosphere_Model_(SVS5240_-_portrait_polar_propagation_parallel_1920p30).webm",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA's Scientific Visualization Studio - null",
+    "description": "A simple animated plotting of radio wave reflection on a simplified ionosphere model; all waves reflected, no altitude scale, portrait format.",
+    "file": "17-6.mp4",
+    "seconds": 5.0,
+    "width": 608,
+    "height": 1080,
+    "kind": "video"
+   }
+  ]
  },
  {
   "k": 18,
