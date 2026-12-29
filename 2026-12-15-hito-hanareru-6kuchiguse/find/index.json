@@ -1,0 +1,18 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/satie-gymnopedie-3.mp3",
+  "results": [
+   {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Erik Satie / Public domain",
+    "description": "kept in the repository: stories/media/music/satie-gymnopedie-3.mp3",
+    "file": "1-1.mp3",
+    "seconds": 91.1
+   }
+  ]
+ }
+]

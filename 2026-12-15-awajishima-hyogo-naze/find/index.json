@@ -1,0 +1,431 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/satie-gymnopedie-3.mp3",
+  "results": [
+   {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Erik Satie / Public domain",
+    "description": "kept in the repository: stories/media/music/satie-gymnopedie-3.mp3",
+    "file": "1-1.mp3",
+    "seconds": 91.1
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "明石海峡大橋",
+  "results": [
+   {
+    "title": "File:Akashi Bridge.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Akashi_Bridge.JPG",
+    "width": 3008,
+    "height": 2000,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Tysto",
+    "description": "Picture of the Akashi Bridge in Kobe on December 2005 Picture taken by Kim Rötzel from an aircraft",
+    "file": "2-1.jpg",
+    "sharp": 42
+   },
+   {
+    "title": "File:Akashi Kaikyō Bridge, 2004-08-27.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Akashi_Kaiky%C5%8D_Bridge,_2004-08-27.jpg",
+    "width": 1600,
+    "height": 1200,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alankang",
+    "description": "​明石海峽大橋，攝於2004-08-27",
+    "file": "2-2.jpg",
+    "sharp": 35
+   },
+   {
+    "title": "File:Akashi-Kaikyō Bridge (明石海峡大橋).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Akashi-Kaiky%C5%8D_Bridge_(%E6%98%8E%E7%9F%B3%E6%B5%B7%E5%B3%A1%E5%A4%A7%E6%A9%8B).jpg",
+    "width": 10702,
+    "height": 3844,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Alexey Kopytko",
+    "description": "Akashi-Kaikyō Bridge (明石海峡大橋) panoramic view",
+    "file": "2-3.jpg",
+    "sharp": 45
+   },
+   {
+    "title": "File:Akashi Kaikyo Bridge, Japan (ASTER).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Akashi_Kaikyo_Bridge,_Japan_(ASTER).jpg",
+    "width": 1200,
+    "height": 1000,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+    "description": "The Akashi Kaikyo Bridge (also called the Pearl Bridge), has the longest central span of any suspension bridge in the world, at 1991 meters. Located in Japan, and completed in 1998, it connects the city of Kobe with Iwaja on Awaji Island by crossing the busy Akashi Strait. The ASTER image was acquir",
+    "file": "2-4.jpg",
+    "sharp": 64
+   },
+   {
+    "title": "File:Akashi-Kaikyo Bridge, Japan (ASTER).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Akashi-Kaikyo_Bridge,_Japan_(ASTER).jpg",
+    "width": 540,
+    "height": 749,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+    "description": "The Akashi Kaikyo Bridge in Japan has the longest central span of any suspension bridge in the world at 1991 m. The total length of the bridge is 3911 m. It links the city of Kobe on the mainland of Honshu to Iwaya on Awaji Island, crossing the busy Akashi Strait. The image was acquired April 26, 20",
+    "file": "2-5.jpg",
+    "sharp": 39
+   },
+   {
+    "title": "File:Akashi Kaikyō Bridge - 明石海峡大橋 - panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Akashi_Kaiky%C5%8D_Bridge_-_%E6%98%8E%E7%9F%B3%E6%B5%B7%E5%B3%A1%E5%A4%A7%E6%A9%8B_-_panoramio.jpg",
+    "width": 12290,
+    "height": 1600,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "z tanuki",
+    "description": "Akashi Kaikyō Bridge / 明石海峡大橋",
+    "file": "2-6.jpg",
+    "sharp": 18
+   },
+   {
+    "title": "File:Akashi Kaikyō Bridge - 明石海峡大橋 - panoramio (7).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Akashi_Kaiky%C5%8D_Bridge_-_%E6%98%8E%E7%9F%B3%E6%B5%B7%E5%B3%A1%E5%A4%A7%E6%A9%8B_-_panoramio_(7).jpg",
+    "width": 2400,
+    "height": 1600,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "z tanuki",
+    "description": "Akashi Kaikyō Bridge / 明石海峡大橋",
+    "file": "2-7.jpg",
+    "sharp": 55
+   },
+   {
+    "title": "File:Akashi Kaikyō Bridge in March 2014.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Akashi_Kaiky%C5%8D_Bridge_in_March_2014.jpg",
+    "width": 2400,
+    "height": 800,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Windmemories",
+    "description": "Akashi Kaikyō Bridge in March 2014",
+    "file": "2-8.jpg",
+    "sharp": 43
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "大鳴門橋 渦潮",
+  "results": []
+ },
+ {
+  "k": 4,
+  "query": "洲本城",
+  "results": [
+   {
+    "title": "File:Sumoto Castle Awaji Island Japan03n.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sumoto_Castle_Awaji_Island_Japan03n.jpg",
+    "width": 4800,
+    "height": 3200,
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "artist": "663highland",
+    "description": "Sumoto Castle in Sumoto, Hyogo prefecture, Japan.",
+    "file": "4-1.jpg",
+    "sharp": 71
+   },
+   {
+    "title": "File:Sumoto Castle 洲本城 (3781666874).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sumoto_Castle_%E6%B4%B2%E6%9C%AC%E5%9F%8E_(3781666874).jpg",
+    "width": 1280,
+    "height": 853,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Yamaguchi Yoshiaki from Japan",
+    "description": "洲本バスターミナルから洲本城を撮りました。",
+    "file": "4-2.jpg",
+    "sharp": 10
+   },
+   {
+    "title": "File:Sumoto Castle 02.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Sumoto_Castle_02.JPG",
+    "width": 1024,
+    "height": 681,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "by Reggaeman",
+    "description": "Mt.Mikuma(mountain castle) and flat castle",
+    "file": "4-3.jpg",
+    "sharp": 41
+   },
+   {
+    "title": "File:Sumoto Castle 18.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sumoto_Castle_18.jpg",
+    "width": 2560,
+    "height": 1522,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "投稿者が撮影",
+    "description": "井戸跡",
+    "file": "4-4.jpg",
+    "sharp": 41
+   },
+   {
+    "title": "File:Sumoto Castle 07.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sumoto_Castle_07.jpg",
+    "width": 2560,
+    "height": 1920,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "投稿者が撮影",
+    "description": "東二の門跡",
+    "file": "4-5.jpg",
+    "sharp": 51
+   },
+   {
+    "title": "File:Sumoto Castle 06.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sumoto_Castle_06.jpg",
+    "width": 2560,
+    "height": 1920,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "投稿者が撮影",
+    "description": "日月の池",
+    "file": "4-6.jpg",
+    "sharp": 41
+   },
+   {
+    "title": "File:Sumoto Castle 10.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sumoto_Castle_10.jpg",
+    "width": 2317,
+    "height": 1774,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "投稿者が撮影",
+    "description": "本丸下の石垣",
+    "file": "4-7.jpg",
+    "sharp": 50
+   },
+   {
+    "title": "File:Sumoto Castle 16.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sumoto_Castle_16.jpg",
+    "width": 2560,
+    "height": 1920,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "投稿者が撮影",
+    "description": "石垣",
+    "file": "4-8.jpg",
+    "sharp": 49
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "淡路島",
+  "results": [
+   {
+    "title": "File:Awaji-island 1.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Awaji-island_1.png",
+    "width": 903,
+    "height": 995,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Pinqui",
+    "description": "the view of Awaji-shima(island), from Landsat, generated on NASA World Wind.",
+    "file": "5-1.jpg",
+    "sharp": 36
+   },
+   {
+    "title": "File:Awaji Island milk.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Awaji_Island_milk.JPG",
+    "width": 1536,
+    "height": 2304,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mti",
+    "description": "淡路島牛乳",
+    "file": "5-2.jpg",
+    "sharp": 16
+   },
+   {
+    "title": "File:Awaji island.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Awaji_island.jpg",
+    "width": 639,
+    "height": 639,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "Awaji Island, Japan",
+    "file": "5-3.jpg",
+    "sharp": 32
+   },
+   {
+    "title": "File:Awaji chicken Bajiru Sand.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Awaji_chicken_Bajiru_Sand.jpg",
+    "width": 3264,
+    "height": 2448,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mti",
+    "description": "淡路鶏のバジルサンド",
+    "file": "5-4.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:Location-of-Awaji-island-en.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Location-of-Awaji-island-en.png",
+    "width": 640,
+    "height": 480,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "created by LERK",
+    "description": "The location of Awaji Island",
+    "file": "5-5.jpg",
+    "sharp": 38
+   },
+   {
+    "title": "File:Awajishima Island from Bridge World Akashi.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Awajishima_Island_from_Bridge_World_Akashi.jpg",
+    "width": 4592,
+    "height": 3056,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Manish Prabhune",
+    "description": "View of Awaji Island from the Bridge World Akashi.",
+    "file": "5-6.jpg",
+    "sharp": 29
+   },
+   {
+    "title": "File:Awaji Onion.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Awaji_Onion.JPG",
+    "width": 3264,
+    "height": 2448,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mti",
+    "description": "淡路タマネギ",
+    "file": "5-7.jpg",
+    "sharp": 28
+   },
+   {
+    "title": "File:Awaji, Japan.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Awaji,_Japan.jpg",
+    "width": 2048,
+    "height": 1280,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Axelspace Corporation",
+    "description": "Awaji island, Japan, as viewed by Hodoyoshi-1 satellite.",
+    "file": "5-8.jpg",
+    "sharp": 38
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "鳴門海峡",
+  "results": [
+   {
+    "title": "File:2016-11-12 Naruto Strait 鳴門海峡 DSCF3833.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2016-11-12_Naruto_Strait_%E9%B3%B4%E9%96%80%E6%B5%B7%E5%B3%A1_DSCF3833.jpg",
+    "width": 2304,
+    "height": 1536,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "松岡明芳",
+    "description": "2016-11-12 Naruto Strait 鳴門海峡",
+    "file": "6-1.jpg",
+    "sharp": 36
+   },
+   {
+    "title": "File:2016-11-12 Naruto Strait 鳴門海峡 DSCF3890☆彡.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2016-11-12_Naruto_Strait_%E9%B3%B4%E9%96%80%E6%B5%B7%E5%B3%A1_DSCF3890%E2%98%86%E5%BD%A1.jpg",
+    "width": 2304,
+    "height": 1536,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "松岡明芳",
+    "description": "2016-11-12 Naruto Strait 鳴門海峡",
+    "file": "6-2.jpg",
+    "sharp": 38
+   },
+   {
+    "title": "File:2016-11-12 Naruto Strait 鳴門海峡 DSCF3855☆彡.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2016-11-12_Naruto_Strait_%E9%B3%B4%E9%96%80%E6%B5%B7%E5%B3%A1_DSCF3855%E2%98%86%E5%BD%A1.jpg",
+    "width": 2304,
+    "height": 1536,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "松岡明芳",
+    "description": "2016-11-12 Naruto Strait 鳴門海峡",
+    "file": "6-3.jpg",
+    "sharp": 54
+   },
+   {
+    "title": "File:2016-11-12 Naruto Strait 鳴門海峡 DSCF3884☆彡.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2016-11-12_Naruto_Strait_%E9%B3%B4%E9%96%80%E6%B5%B7%E5%B3%A1_DSCF3884%E2%98%86%E5%BD%A1.jpg",
+    "width": 2304,
+    "height": 1536,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "松岡明芳",
+    "description": "2016-11-12 Naruto Strait 鳴門海峡",
+    "file": "6-4.jpg",
+    "sharp": 47
+   },
+   {
+    "title": "File:Naruto strait aerial photo.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Naruto_strait_aerial_photo.jpg",
+    "width": 2059,
+    "height": 1544,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Tdk",
+    "description": "Aerial Photograph of Naruto strait at JAPAN in 2007.",
+    "file": "6-5.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "File:Naruto-Strait 1.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Naruto-Strait_1.png",
+    "width": 1156,
+    "height": 873,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Pinqui",
+    "description": "the view of Naruto Strait in Japan, from Landsat, generated on NASA World Wind.",
+    "file": "6-6.jpg",
+    "sharp": 33
+   },
+   {
+    "title": "File:Naruto Strait from Uzunomichi Promenade.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Naruto_Strait_from_Uzunomichi_Promenade.jpg",
+    "width": 3264,
+    "height": 2448,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "そらみみ (Soramimi)",
+    "description": "渦の道より望む大鳴門橋北側の鳴門海峡",
+    "file": "6-7.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "File:Naruto Strait near Kameura Port.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Naruto_Strait_near_Kameura_Port.JPG",
+    "width": 3264,
+    "height": 2448,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "そらみみ (Soramimi)",
+    "description": "亀浦港付近の鳴門海峡。左端は島田島の思崎付近",
+    "file": "6-8.jpg",
+    "sharp": 16
+   }
+  ]
+ }
+]

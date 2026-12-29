@@ -1,0 +1,328 @@
+{
+  "demo": false,
+  "duration_seconds": 71.02,
+  "release": {
+    "url": "",
+    "published": "2026-12-28",
+    "publisher": "喜田川守貞『守貞謾稿』・江戸庶民食生活史料",
+    "title": "おかずが殆どないのに1日30キロ歩けた…江戸の長屋で庶民が食べていた「リアルな朝ごはん」3選"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Edo_Fukagawa_3.JPG",
+      "title": "Edo Fukagawa 3.JPG",
+      "creator": "DryPot",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kurashi-1.mp4",
+      "creator": "オリジナル図解（コードで描画）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Edo_Kamado.JPG",
+      "title": "Edo Kamado.JPG",
+      "creator": "DryPot",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Miso_soup_of_shizimi(corbicula_japonica)_2014.jpg",
+      "title": "Miso soup of shizimi(corbicula japonica) 2014.jpg",
+      "creator": "Kentin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Miso_Soup_001.jpg",
+      "title": "Miso Soup 001.jpg",
+      "creator": "Ocdp",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Takuan.jpg",
+      "title": "Takuan.jpg",
+      "creator": "Alice Wiegand, (Lyzzy)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hikiwari_natto.jpg",
+      "title": "Hikiwari natto.jpg",
+      "creator": "Muyo",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_Edo_Nagaya.jpg",
+      "title": "Japanese Edo Nagaya.jpg",
+      "creator": "DryPot",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://jmapps.ne.jp/arakawa/det.html?data_id=19259",
+      "title": "名所江戸百景 千住の大はし",
+      "creator": "jmapps.ne.jp",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "長屋の朝",
+      "headline": "現代の旅館の朝食とは全く違う長屋のリアルな食卓",
+      "lines": [
+        "焼き魚も卵焼きも並ばないのに、1日30キロ歩けた「江戸庶民のリアルな朝ごはん」3選。",
+        "夜明けとともに井戸端が賑わう長屋では、驚くほど質素で力強い朝食が湯気を立てていた。"
+      ],
+      "visual": "photo",
+      "value": "江戸の朝ごはん3選",
+      "evidence": "江戸成人の平均米消費量：1日約5合（約750g・現代人の約3倍）",
+      "say": [
+        "やきざかなもたまごやきもならばないのに、いちにちさんじゅっキロあるけたえどしょみんのリアルなあさごはんさんせん。",
+        "よあけとともにいどばたがにぎわうながやでは、おどろくほどしっそでちからづよいちょうしょくがゆげをたてていた。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Edo_Fukagawa_3.JPG"
+      ]
+    },
+    {
+      "label": "一つ目 炊きたて5合飯",
+      "headline": "火事を防ぐためご飯を炊くのは1日のうち朝だけだった",
+      "lines": [
+        "一つ目は、かまどで朝一番にまとめて炊き上げる山盛りの「白米」である。",
+        "火事が何より怖かった江戸の長屋では、薪を使って火を起こすのは朝の1回だけと決まっていた。",
+        "大人は1日5合食べ、昼夜は冷や飯のため朝の炊きたてが最高のご馳走だった。"
+      ],
+      "visual": "photo",
+      "value": "一つ目 朝の炊きたて飯",
+      "evidence": "",
+      "say": [
+        "ひとつめは、かまどであさいちばんにまとめてたきあげるやまもりのしろめしである。",
+        "かじがなによりこわかったえどのながやでは、まきをつかってひをおこすのはあさのいっかいだけときまっていた。",
+        "おとなはいちにちごごうたべ、ちゅうやはひやめしのためあさのたきたてがさいこうのごちそうだった。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Edo_Kamado.JPG"
+      ]
+    },
+    {
+      "label": "二つ目 振り売りの味噌汁",
+      "headline": "路地を歩くしじみ売りや豆腐屋から朝の具材を買う",
+      "lines": [
+        "二つ目は、朝靄の路地に響く売り声から買う「しじみと豆腐の味噌汁」だ。",
+        "毎朝天秤棒を担いだ行商人が長屋を回り、わずか4文、今の約100円で新鮮なしじみが買えた。",
+        "塩分とミネラルがたっぷり溶けた熱々の汁が、肉体労働に向かう職人の汗を支えていたのである。"
+      ],
+      "visual": "photo",
+      "value": "二つ目 具沢山の味噌汁",
+      "evidence": "",
+      "say": [
+        "ふたつめは、あさもやのろじにひびくうりごえからかうしじみととうふのみそしるだ。",
+        "まいあさてんびんぼうをかついだぎょうしょうにんがながやをまわり、わずかよんもん、いまのやくひゃくえんでしんせんなしじみがかえた。",
+        "えんぶんとミネラルがたっぷりとけたあつあつのしるが、にくたいろうどうにむかうしょくにんのあせをささえていたのである。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Miso_soup_of_shizimi(corbicula_japonica)_2014.jpg",
+        "https://commons.wikimedia.org/wiki/File:Miso_Soup_001.jpg"
+      ]
+    },
+    {
+      "label": "三つ目 ぬか漬けと納豆",
+      "headline": "各家庭のぬか床が競い合った発酵食品の知恵",
+      "lines": [
+        "三つ目は、どの長屋にも必ず樽があった「古漬けの沢庵」と「納豆」である。",
+        "白米ばかり食べて脚気になりやすかった江戸っ子を救ったのが、ぬか漬けと大豆のビタミンだった。",
+        "包丁で細かく叩いた納豆を味噌汁に落とす「納豆汁」も、寒い冬の朝には欠かせない一品だった。"
+      ],
+      "visual": "photo",
+      "value": "三つ目 沢庵と叩き納豆",
+      "evidence": "",
+      "say": [
+        "みっつめは、どのながやにもかならずたるがあったふるづけのたくあんとなっとうである。",
+        "はくまいばかりたべてかっけになりやすかったえどっこをすくったのが、ぬかづけとだいずのビタミンだった。",
+        "ほうちょうでこまかくたたいたなっとうをみそしるにおとすなっとうじるも、さむいふゆのあさにはかかせないいっぴんだった。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Takuan.jpg",
+        "https://commons.wikimedia.org/wiki/File:Hikiwari_natto.jpg"
+      ]
+    },
+    {
+      "label": "10分で完食",
+      "headline": "最後に白湯と沢庵で茶碗を洗って仕事へ飛び出す粋",
+      "lines": [
+        "食後の茶碗には熱い番茶を注ぎ、沢庵で内側を拭って飲み干す。",
+        "洗い物は、何ひとつ出ない。",
+        "わずか10分で膳を片づけ、職人たちは朝の江戸へ飛び出していった。"
+      ],
+      "visual": "photo",
+      "value": "洗い物ゼロのお茶締め",
+      "evidence": "",
+      "say": [
+        "しょくごのちゃわんにはあついばんちゃをそそぎ、たくあんでうちがわをぬぐってのみほす。",
+        "あらいものは、なにひとつでない。",
+        "わずかじゅっぷんでぜんをかたづけ、しょくにんたちはあさのえどへとびだしていった。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Japanese_Edo_Nagaya.jpg"
+      ]
+    },
+    {
+      "label": "江戸の幸福",
+      "headline": "一汁一菜でも満たされていた長屋の暮らし",
+      "lines": [
+        "華やかな皿数もなければ、肉もバターもない一汁一菜の膳である。",
+        "それでも白い湯気と味噌の香りだけで、江戸の朝は十分に幸せだったのだ。"
+      ],
+      "visual": "photo",
+      "value": "素朴で豊かな朝の湯気",
+      "evidence": "",
+      "say": [
+        "はなやかなさらかずもなければ、にくもバターもないいちじゅういっさいのぜんである。",
+        "それでもしろいゆげとみそのかおりだけで、えどのあさはじゅうぶんにしあわせだったのだ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://jmapps.ne.jp/arakawa/det.html?data_id=19259"
+      ]
+    }
+  ]
+}

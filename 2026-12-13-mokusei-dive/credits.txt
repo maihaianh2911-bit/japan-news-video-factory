@@ -1,0 +1,33 @@
+写真 / Ảnh
+- tobikomu.mp4 — 木星の地図（Cassini, NASA/JPL/Space Science Institute, PIA07782, Public domain）と宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion） — 
+- jikan.mp4 — 木星の地図（Cassini, NASA/JPL/Space Science Institute, PIA07782, Public domain）と宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion） — 
+- eien.mp4 — 宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion） — 
+- Hubble View of Jupiter and Europa.jpg — NASA, ESA, A. Simon (Goddard Space Flight Center), and M. H. Wong (University of California, Berkeley) and the OPAL team, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Hubble_View_of_Jupiter_and_Europa.jpg
+- kumo.mp4 — 木星の地図（Cassini, NASA/JPL/Space Science Institute, PIA07782, Public domain）と宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion） — 
+- 木星の北半球の渦巻く雲 ジュノー探査機が撮影 | アストロピクス — astropics.bookbright.co.jp — https://astropics.bookbright.co.jp/chaotic-clouds-of-jupiter
+- Great red spot juno 20170712.jpg — NASA / SwRI / MSSS / Gerald Eichstädt / Seán Doran, Public domain — https://commons.wikimedia.org/wiki/File:Great_red_spot_juno_20170712.jpg
+- kurayami.mp4 — 宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion） — 
+- sumi.mp4 — 宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion） — 
+- inazuma.mp4 — コードで描いた動き（Remotion） — 
+- Lightning over Oradea Romania 3.jpg — Mircea Madau, Public domain — https://commons.wikimedia.org/wiki/File:Lightning_over_Oradea_Romania_3.jpg
+- kyodai.mp4 — 宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion） — 
+- gyakuten.mp4 — 宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion） — 
+- ondo2.mp4 — コードで描いた動き（Remotion） — 
+- atsuryoku.mp4 — 宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion） — 
+- sakaime.mp4 — 宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion） — 
+- kiri.mp4 — 宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion） — 
+- nimankm.mp4 — 木星の地図（Cassini, NASA/JPL/Space Science Institute, PIA07782, Public domain）をもとにコードで描いた動き（Remotion） — 
+- kyokugen.mp4 — コードで描いた動き（Remotion） — 
+- Highest resolution photo of Sun (NSF) as of January 20, 2020.jpg — NSO/AURA/NSF, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Highest_resolution_photo_of_Sun_(NSF)_as_of_January_20,_2020.jpg
+- oshitsubusu2.mp4 — コードで描いた動き（Remotion） — 
+- kinzoku.mp4 — コードで描いた動き（Remotion） — 
+- suigin.jpg — Bionerd「Pouring liquid mercury」（Wikimedia Commons, CC BY 3.0）の一部を切り抜き — 
+- EdWhiteFirstAmericanSpacewalker.1965.ws.jpg — NASA / James McDivitt, Public domain — https://commons.wikimedia.org/wiki/File:EdWhiteFirstAmericanSpacewalker.1965.ws.jpg
+- oshikaesu.mp4 — 宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion） — 
+- tadayou.mp4 — 宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion） — 
+- kyojin.mp4 — 木星の地図（Cassini, NASA/JPL/Space Science Institute, PIA07782, Public domain）をもとにコードで描いた動き（Remotion） — 
+
+音楽 / Nhạc nền
+- satie-gymnopedie-3.mp3 — Erik Satie / Public domain — 
+
+VOICEVOX:青山龍星

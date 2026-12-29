@@ -1,0 +1,107 @@
+[
+ {
+  "k": 1,
+  "query": "file:stories/media/2026-12-12-thu-ikimono-guso/01-kao.jpg",
+  "results": [
+   {
+    "title": "01-kao.jpg",
+    "page": "",
+    "width": 1920,
+    "height": 1275,
+    "license": "",
+    "license_url": "",
+    "artist": "Muséum national d'Histoire naturelle（MNHN-IU-2013-2922, CC BY 4.0, Wikimedia Commons）",
+    "description": "composed from other pictures: stories/media/2026-12-12-thu-ikimono-guso/01-kao.jpg",
+    "file": "1-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "file:stories/media/2026-12-12-thu-ikimono-guso/02-shinkai.jpg",
+  "results": [
+   {
+    "title": "02-shinkai.jpg",
+    "page": "",
+    "width": 1920,
+    "height": 1080,
+    "license": "",
+    "license_url": "",
+    "artist": "NOAA Office of Ocean Exploration and Research（パブリックドメイン, Wikimedia Commons）",
+    "description": "composed from other pictures: stories/media/2026-12-12-thu-ikimono-guso/02-shinkai.jpg",
+    "file": "2-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "file:stories/media/2026-12-12-thu-ikimono-guso/03-50cm.mp4",
+  "results": [
+   {
+    "title": "03-50cm.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 720,
+    "license": "",
+    "license_url": "",
+    "artist": "コードで描いた比較（写真: Muséum national d'Histoire naturelle, MNHN-IU-2013-2920, CC BY 4.0）",
+    "description": "clip drawn in code: stories/media/2026-12-12-thu-ikimono-guso/03-50cm.mp4",
+    "file": "3-1.jpg",
+    "clip": "3-1.mp4",
+    "seconds": 4.6
+   }
+  ]
+ },
+ {
+  "k": 4,
+  "query": "file:stories/media/2026-12-12-thu-ikimono-guso/04-kaitei.mp4",
+  "results": [
+   {
+    "title": "04-kaitei.mp4",
+    "page": "",
+    "width": 854,
+    "height": 480,
+    "license": "",
+    "license_url": "",
+    "artist": "NOAA Office of Ocean Exploration and Research, ROV Deep Discoverer, 水深816m, メキシコ湾, 2017年（パブリックドメイン, Wikimedia Commons）",
+    "description": "clip drawn in code: stories/media/2026-12-12-thu-ikimono-guso/04-kaitei.mp4",
+    "file": "4-1.jpg",
+    "clip": "4-1.mp4",
+    "seconds": 4.6
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "file:stories/media/2026-12-12-thu-ikimono-guso/05-toba.jpg",
+  "results": [
+   {
+    "title": "05-toba.jpg",
+    "page": "",
+    "width": 1170,
+    "height": 702,
+    "license": "",
+    "license_url": "",
+    "artist": "鳥羽水族館（aquarium.co.jp）",
+    "description": "composed from other pictures: stories/media/2026-12-12-thu-ikimono-guso/05-toba.jpg",
+    "file": "5-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "music:file:stories/media/music/satie-gymnopedie-3.mp3",
+  "results": [
+   {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Erik Satie / Public domain",
+    "description": "kept in the repository: stories/media/music/satie-gymnopedie-3.mp3",
+    "file": "6-1.mp3",
+    "seconds": 91.1
+   }
+  ]
+ }
+]

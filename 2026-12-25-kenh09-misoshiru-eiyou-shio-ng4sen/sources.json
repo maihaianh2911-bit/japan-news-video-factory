@@ -1,0 +1,290 @@
+{
+  "demo": false,
+  "duration_seconds": 69.82,
+  "release": {
+    "url": "",
+    "published": "2026-12-25",
+    "publisher": "文部科学省 日本食品標準成分表・発酵食品栄養学研究データ",
+    "title": "毎朝飲んでいるのに栄養を逃して塩分だけ増える…「お味噌汁」の本当にもったいないNGな作り方4選"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Miso_Soup_001.jpg",
+      "title": "Miso Soup 001.jpg",
+      "creator": "Ocdp",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:202407171821_IMG_7134.jpg",
+      "title": "202407171821 IMG 7134.jpg",
+      "creator": "ウィ貴公子",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Boiled_wakame.jpg",
+      "title": "Boiled wakame.jpg",
+      "creator": "えむかとー",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_SilkyTofu_(Kinugoshi_Tofu).JPG",
+      "title": "Japanese SilkyTofu (Kinugoshi Tofu).JPG",
+      "creator": "DryPot",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Miso_Soup_(12396643945).jpg",
+      "title": "Miso Soup (12396643945).jpg",
+      "creator": "City Foodsters",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Miso_soup_with_nameko_and_tofu_by_-puamelia-.jpg",
+      "title": "Miso soup with nameko and tofu by -puamelia-.jpg",
+      "creator": "[puamelia]",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kurashi-2.mp4",
+      "creator": "日本食品標準成分表に基づきコードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:JapaneseKatsuobushiAndKombu.jpg",
+      "title": "JapaneseKatsuobushiAndKombu.jpg",
+      "creator": "サフィル",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Katsuobushi_02.jpg",
+      "title": "Katsuobushi 02.jpg",
+      "creator": "Sakurai Midori",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kurashi-1.mp4",
+      "creator": "発酵食品栄養学データに基づきコードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "栄養を逃して塩分だけ増える\n「お味噌汁」のNGな作り方4選",
+      "lines": [
+        "体にいいはずが、栄養を逃して塩分だけ増える「お味噌汁」のNGな作り方4選。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "具だくさんでカリウムを補う｜火を止めて少し冷ましてから味噌を溶く",
+      "say": [
+        "からだにいいはずが、えいようをのがしてえんぶんだけふえるおみそしるのエヌジーなつくりかたよんせん。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Miso_Soup_001.jpg"
+      ]
+    },
+    {
+      "label": "第4位：具がほとんどない汁だけ味噌汁",
+      "headline": "具を少ししか入れず「汁ばかり」たっぷり飲む",
+      "lines": [
+        "第4位は、具をほんの少ししか入れず「お汁ばかり」をたっぷり飲んでしまうことです。",
+        "わかめやきのこ、豆腐や青菜をたっぷり入れると、豊富なカリウムが余分な塩分を外へ出すのを助け、お汁の量も自然に減らせます。"
+      ],
+      "visual": "photo",
+      "value": "第4位",
+      "evidence": "わかめ・きのこ・ほうれん草・豆腐のカリウムが余分な塩分排出を助ける",
+      "say": [
+        "だいよんいは、ぐをほんのすこししかいれずおつゆばかりをたっぷりのんでしまうことです。",
+        "わかめやきのこ、とうふやあおなをたっぷりいれると、ほうふなカリウムがよぶんなえんぶんをそとへだすのをたすけ、おつゆのりょうもしぜんにへらせます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:202407171821_IMG_7134.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:202407171821_IMG_7134.jpg",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Boiled_wakame.jpg",
+        "https://commons.wikimedia.org/wiki/File:Japanese_SilkyTofu_(Kinugoshi_Tofu).JPG"
+      ]
+    },
+    {
+      "label": "第3位：何度もグラグラ温め直す",
+      "headline": "作り置きを鍋で「何度もグラグラ沸騰」させる",
+      "lines": [
+        "第3位は、鍋に残ったお味噌汁を食事のたびに「何度もグラグラ沸騰させて」温め直すことです。",
+        "沸騰させるたびに心を落ち着かせる発酵の香りが飛び、水分が蒸発して塩分ばかり濃くなります。飲む分だけ温めるのがコツです。"
+      ],
+      "visual": "photo",
+      "value": "第3位",
+      "evidence": "再沸騰のたびに発酵の香り成分が揮発し煮詰まって塩分濃度が上昇",
+      "say": [
+        "だいさんいは、なべにのこったおみそしるをしょくじのたびになんどもグラグラふっとうさせてあたためなおすことです。",
+        "ふっとうさせるたびにこころをおちつかせるはっこうのかおりがとび、すいぶんがじょうはつしてえんぶんばかりこくなります。のむぶんだけあたためるのがコツです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Miso_Soup_(12396643945).jpg",
+        "https://commons.wikimedia.org/wiki/File:Miso_soup_with_nameko_and_tofu_by_-puamelia-.jpg"
+      ]
+    },
+    {
+      "label": "第2位：塩入りだしの素＋いつもの味噌量",
+      "headline": "食塩入りの「顆粒だし」に普段通りの味噌を足す",
+      "lines": [
+        "第2位は、食塩が入った「顆粒のだしの素」を多めに入れたうえ、味噌も普段通りの量を溶かすことです。",
+        "原材料表示を見ると食塩が一番多い商品もあり、気づかないうちに塩分過多になります。昆布や鰹節の旨味を効かせると少量の味噌で驚くほど美味しくなります。"
+      ],
+      "visual": "photo",
+      "value": "第2位",
+      "evidence": "顆粒だし自体に食塩が含まれる商品が多い｜天然だし又は減塩で調整",
+      "say": [
+        "だいにいは、しょくえんがはいったかりゅうのだしのもとをおおめにいれたうえ、みそもふだんどおりのりょうをとかすことです。",
+        "げんざいりょうひょうじをみるとしょくえんがいちばんおおいしょうひんもあり、きづかないうちにえんぶんかたになります。こんぶやかつおぶしのうまみをきかせるとしょうりょうのみそでおどろくほどおいしくなります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:JapaneseKatsuobushiAndKombu.jpg",
+        "https://commons.wikimedia.org/wiki/File:Katsuobushi_02.jpg"
+      ]
+    },
+    {
+      "label": "第1位：100度で沸騰中に味噌を溶く",
+      "headline": "100度で「沸騰している鍋」へそのまま味噌を入れる",
+      "lines": [
+        "そして第1位は、100度でボコボコ沸騰している鍋の中へ、そのまま味噌を溶かし入れることです。",
+        "生きた味噌に含まれる乳酸菌や酵素は熱に弱く、強火のまま煮立てると風味も善玉菌の力も一気に弱まってしまいます。",
+        "具材に火が通ったら必ず先に火を止め、一呼吸おいて「50度から60度ほど」に落ち着いてから優しく味噌を溶いてみてください。",
+        "仕上げに刻みねぎや生姜をひとつまみ添えるだけで、減塩でも体が芯から温まる極上の一杯になります。"
+      ],
+      "visual": "photo",
+      "value": "第1位",
+      "evidence": "高温沸騰で生きた酵母・乳酸菌・酵素が失活｜火を止め50〜60度目安で溶く",
+      "say": [
+        "そしてだいいちいは、ひゃくどでボコボコふっとうしているなべのなかへ、そのままみそをとかしいれることです。",
+        "いきたみそにふくまれるにゅうさんきんやこうそはねつによわく、つよびのままにたてるとふうみもぜんだまきんのちからもいっきによわまってしまいます。",
+        "ぐざいにひがとおったらかならずさきにひをとめ、ひとこきゅうおいてごじゅうどからろくじゅうどほどにおちついてからやさしくみそをといてみてください。",
+        "しあげにきざみねぎやしょうがをひとつまみそえるだけで、げんえんでもからだがしんからあたたまるごくじょうのいっぱいになります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    }
+  ]
+}

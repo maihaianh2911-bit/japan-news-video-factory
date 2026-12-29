@@ -1,0 +1,324 @@
+{
+  "demo": false,
+  "duration_seconds": 72.19,
+  "release": {
+    "url": "",
+    "published": "2026-12-16",
+    "publisher": "",
+    "title": "もし太陽が突然消えたら…8分20秒後の東京を襲う“衝撃の結末”"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "01_hook_tokyo_sun_8m20s.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K",
+      "title": "NASA’s SDO Captures Stunning 4K View of April 17 Solar Flare",
+      "creator": "NASA / Genna Duberstein, Tom Bridgman, Sarah Frazier",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "02_light_travel_150m_km.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Mt.Fuji_from_Mierula.jpg",
+      "title": "Mt.Fuji from Mierula.jpg",
+      "creator": "Gifu-sizu",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "03_tokyo_fuji_blackout.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001859",
+      "title": "Third Quarter",
+      "creator": "NASA / GSFC",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "04_gravity_snap_30kms.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Night_in_the_Greater_Tokyo_Area_ISS054.jpg",
+      "title": "Night in the Greater Tokyo Area ISS054.jpg",
+      "creator": "Image Science and Analysis Laboratory, NASA - Johnson Space Center. \"The Gateway to Astronaut Photography of Earth.\"",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/S39-25-006",
+      "title": "Aurora Australis, Spiked, Sinuous Green Airglow",
+      "creator": "NASA / JSC",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "05_earth_cooling_0c.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Bay_by_Sentinel-2,_2018-10-30.jpg",
+      "title": "Tokyo Bay by Sentinel-2, 2018-10-30.jpg",
+      "creator": "Copernicus Sentinel-2, ESA",
+      "license": "CC BY-SA 3.0 igo",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "06_ocean_freeze_minus73c.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/iss040e007403",
+      "title": "Earth Observation",
+      "creator": "NASA / JSC",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "07_air_snow_minus200c.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "08_deepsea_geothermal_vent.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archive.org/details/noaa-oe-video-edu-themes-vents-and-volcanoes-media-video-multimedia-hydrothermal",
+      "title": "Hydrothermal Vent - NOAA Ocean Exploration",
+      "creator": "United States. National Oceanic and Atmospheric Administration. Ocean Exploration",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archive.org/details/noaa-oe-video-video-shorts-ex1104-ventshrimp",
+      "title": "Vent Shrimp - NOAA Ocean Exploration",
+      "creator": "United States. National Oceanic and Atmospheric Administration. Ocean Exploration",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20140211_SDO_m11460_Year4",
+      "title": "SDO: Year 4",
+      "creator": "NASA / Scott Wiessinger, Tom Bridgman, Genna Duberstein, Karen Fox",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "09_past_sunlight_50oku.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Diamond_Fuji_(from_Mount_Ryu_2015-12-05_s3).JPG",
+      "title": "Diamond Fuji (from Mount Ryu 2015-12-05 s3).JPG",
+      "creator": "Alpsdake",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "空白の8分20秒",
+      "headline": "太陽が消えても8分間は気づかない",
+      "lines": [
+        "もし今この瞬間、太陽が消えても東京は8分間まったく気づきません。",
+        "太陽の光は地球へ届くまでに8分20秒かかるため、消えたあとも東京の空には幻の太陽が輝き続けます。"
+      ],
+      "visual": "photo",
+      "value": "空白の8分20秒",
+      "evidence": "太陽〜地球の距離：約1億5000万km（光速で8分20秒）",
+      "say": [],
+      "cut": "",
+      "why": "0.0sは東京タワー上空の太陽が黒い輪へ消滅しても幻の太陽光が街を照らし続けるシミュレーション動画で即座に掴み、NASA SDOの4K太陽フレア実写動画、1億5000万kmを疾走する最後の光の側面図動画へ繋ぐ",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K",
+        ""
+      ]
+    },
+    {
+      "label": "秒速30kmで脱線",
+      "headline": "",
+      "lines": [
+        "しかし8分20秒後、最後の光が届いた瞬間に真昼の東京や富士山は一瞬で真っ暗闇に包まれます。",
+        "太陽の光を反射していた月も同時に夜空から消え、さらに太陽の重力まで失われます。",
+        "つなぎ止める綱が切れた地球は、秒速30キロという猛スピードで暗黒の宇宙へまっすぐ放り出されるのです。"
+      ],
+      "visual": "photo",
+      "value": "8分20秒後",
+      "evidence": "光と重力が同時に消滅｜秒速30kmで宇宙へ放り出される",
+      "say": [],
+      "cut": "fade",
+      "why": "青空にそびえる富士山と街並みの実写から、最後の光の境界が通過して真昼の東京と富士山が一瞬で星空の闇へ落ちる動画、反射光を失うNASA LROの月、重力が切れて秒速30kmで接線方向へ飛び出す軌道シミュレーション、ISS撮影の漆黒に浮かぶ首都圏夜景へ展開",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Mt.Fuji_from_Mierula.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Mt.Fuji_from_Mierula.jpg",
+        "",
+        "https://images.nasa.gov/details/GSFC_20171208_Archive_e001859",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Night_in_the_Greater_Tokyo_Area_ISS054.jpg"
+      ]
+    },
+    {
+      "label": "マイナス73度",
+      "headline": "",
+      "lines": [
+        "それでも大気が毛布の役割を果たすため、私たちがその日のうちに凍りつくことはありません。",
+        "1週間で地球の平均気温は0度まで下がり、光合成が止まってほとんどの植物が枯れ始めます。",
+        "そして1年後にはマイナス73度へ突入し、東京湾も太平洋も海面から分厚い氷で閉ざされてしまいます。"
+      ],
+      "visual": "photo",
+      "value": "マイナス73度",
+      "evidence": "1週間で平均0度｜1年後には東京湾も太平洋も氷結",
+      "say": [],
+      "cut": "fade",
+      "why": "地球を包む大気の輝きを捉えたNASA軌道写真から、1週間で平均0度へ冷え植物が枯れ始めるシミュレーション動画、Sentinel-2衛星が捉えた東京湾と太平洋の6K実写、1年後にマイナス73度で東京湾から太平洋まで分厚い氷に閉ざされる凍結動画へ繋ぐ",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://images.nasa.gov/details/S39-25-006",
+      "image_urls": [
+        "https://images.nasa.gov/details/S39-25-006",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Tokyo_Bay_by_Sentinel-2,_2018-10-30.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "マイナス200度",
+      "headline": "",
+      "lines": [
+        "静かな氷の星に見えますが、本当の悪夢はここからです。",
+        "数年後には地上はマイナス200度を下回り、なんと空気中の酸素や窒素までが凍って雪のように東京のビル街へ降り積もります。",
+        "ところが厚い氷の下の深海だけは地球自身の地熱で凍らず、海底の熱水噴出孔の周りでは何億年も生命が生き延びるのです。"
+      ],
+      "visual": "photo",
+      "value": "マイナス200度",
+      "evidence": "空気が凍って雪になる地上｜深海の熱水噴出孔では生命が存続",
+      "say": [
+        "静かな氷の星に見えますが、本当の悪夢はここからです。",
+        "数年後には地上はマイナス200度を下回り、なんと空気中の酸素や窒素までが凍って雪のように東京のビル街へ降り積もります。",
+        "ところが厚い氷の下の深海だけは地球自身のちねつで凍らず、海底のねっすいふんしゅつこうの周りでは何億年も生命が生き延びるのです。"
+      ],
+      "cut": "fade",
+      "why": "冷たく静まり返った氷の惑星を思わせるNASA薄明の地球実写から、マイナス200度以下で酸素と窒素が凍って東京のビル街へ雪のように降り積もる動画へ落とし、一転して氷の下の深海断面図動画、NOAA深海探査の噴き上がる熱水噴出孔1080p実写動画、熱水噴出孔に群がる無数の深海エビ実写動画で生命の存続を鮮烈に示す",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://images.nasa.gov/details/iss040e007403",
+      "image_urls": [
+        "https://images.nasa.gov/details/iss040e007403",
+        "",
+        "",
+        "https://archive.org/details/noaa-oe-video-edu-themes-vents-and-volcanoes-media-video-multimedia-hydrothermal",
+        "https://archive.org/details/noaa-oe-video-video-shorts-ex1104-ventshrimp"
+      ]
+    },
+    {
+      "label": "8分20秒前の姿",
+      "headline": "今浴びている日差しは8分20秒前の光",
+      "lines": [
+        "ちなみに本物の太陽はあと50億年も燃え続けますが、私たちが今浴びている日差しは、実は8分20秒前に太陽を出発した過去の光なのです。"
+      ],
+      "visual": "photo",
+      "value": "8分20秒前の光",
+      "evidence": "実際の太陽の寿命：あと約50億年も安定して輝き続ける",
+      "say": [],
+      "cut": "fade",
+      "why": "激しく燃え盛るNASA SDOのプロミネンス実写動画から、寿命あと50億年の太陽が8分20秒前の過去の光を東京へ届けるシミュレーション動画、富士山頂に太陽が輝くダイヤモンド富士の実写で温かく締める",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://images.nasa.gov/details/GSFC_20140211_SDO_m11460_Year4",
+      "image_urls": [
+        "https://images.nasa.gov/details/GSFC_20140211_SDO_m11460_Year4",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Diamond_Fuji_(from_Mount_Ryu_2015-12-05_s3).JPG"
+      ]
+    }
+  ]
+}

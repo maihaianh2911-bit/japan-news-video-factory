@@ -1,0 +1,337 @@
+{
+  "demo": false,
+  "duration_seconds": 65.77,
+  "release": {
+    "url": "",
+    "published": "2026-12-28",
+    "publisher": "交通機動隊車両装備仕様・高速道路交通警察隊公開データ",
+    "title": "【高速道路で9割が見落とす】一般車にそっくりな「覆面パトカー」を後ろから見分ける特徴3選"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:170Crown-unmarkedcarrear.jpg",
+      "title": "170Crown-unmarkedcarrear.jpg",
+      "creator": "Ypy31",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Overtaking_lane%26Driving_lane_1(Tohoku_Expressway).jpg",
+      "title": "Overtaking lane&Driving lane 1(Tohoku Expressway).jpg",
+      "creator": "Ebiebi2",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_07.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:180Crown-unmarkedcar.jpg",
+      "title": "180Crown-unmarkedcar.jpg",
+      "creator": "Ypy31",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Electronic_display_board_of_Japanese_police_car.jpg",
+      "title": "Electronic display board of Japanese police car.jpg",
+      "creator": "W.CC",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:180Crown-unmarkedcarLED.jpg",
+      "title": "180Crown-unmarkedcarLED.jpg",
+      "creator": "Ypy31",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_08.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Police_Department_Nissan_Fairlady_Z_NISMO_Z34.jpg",
+      "title": "Tokyo Metropolitan Police Department Nissan Fairlady Z NISMO Z34.jpg",
+      "creator": "Ypy31",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_09.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Toyota_CROWN_ATHLETE_(S210)_Osaka_Prefectural_Police_Automobile.jpg",
+      "title": "Toyota CROWN ATHLETE (S210) Osaka Prefectural Police Automobile.jpg",
+      "creator": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "fluffing-a-duck.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "覆面フック",
+      "headline": "",
+      "lines": [
+        "高速道路でうっかり追い抜くと一発で赤色灯が回る「覆面パトカー」の見分け方3選！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "こうそくどうろでうっかりおいぬくといっぱつであかいろとうがまわるふくめんパトカーのみわけかたさんせん！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "第3位 リアガラス",
+      "headline": "",
+      "lines": [
+        "第3位は、後部ガラスが真っ黒でエンブレムが外されたセダンです。",
+        "「トランクのアンテナで見分ける」という噂、実はもう古いんです。",
+        "最近のクラウン覆面は市販車と同じアンテナなので外見では見抜けません。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "だいさんいは、こうぶガラスがまっくろでエンブレムがはずされたセダンです。",
+        "トランクのアンテナでみわけるといううわさ、じつはもうふるいんです。",
+        "さいきんのクラウンふくめんはしはんしゃとおなじアンテナなのでがいけんではみぬけません。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:170Crown-unmarkedcarrear.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "第2位 左車線の走り方",
+      "headline": "",
+      "lines": [
+        "第2位は、左車線を制限速度きっかりで走りながら後ろを伺う車です。",
+        "追い越し車線を猛スピードで抜いた瞬間、真後ろについて計測します。",
+        "300メートル追尾で反則金1万8000円が確定するんですね。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "だいにいは、ひだりしゃせんをせいげんそくどきっかりではしりながらうしろをうかがうくるまです。",
+        "おいこししゃせんをもうスピードでぬいたしゅんかん、まうしろについてけいそくします。",
+        "さんびゃくメートルついびではんそくきんいちまんはっせんえんがかくていするんですね。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Overtaking_lane%26Driving_lane_1(Tohoku_Expressway).jpg",
+        ""
+      ]
+    },
+    {
+      "label": "第1位 車内の2人組",
+      "headline": "",
+      "lines": [
+        "そして第1位。これ、後ろから一発で見抜けます。",
+        "車内に青い服の男性が2人乗り、ルームミラーが上下2段ある車です。",
+        "交通機動隊は必ず2人1組で乗務し、白いヘルメット姿のことも多いんです。",
+        "助手席の隊員用にもう1つ鏡が付いているのが決定的な特徴なんですよね。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そしてだいいちい、これ、うしろからいっぱつでみぬけます。",
+        "しゃないにあおいふくのだんせいがふたりのり、ルームミラーがじょうげにだんあるくるまです。",
+        "こうつうきどうたいはかならずふたりひとくみでじょうむし、しろいヘルメットすがたのこともおおいんです。",
+        "じょしゅせきのたいいんようにもうひとつかがみがついているのがけっていてきなとくちょうなんですよね。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:180Crown-unmarkedcar.jpg",
+        "https://commons.wikimedia.org/wiki/File:Electronic_display_board_of_Japanese_police_car.jpg"
+      ]
+    },
+    {
+      "label": "他県ナンバーの盲点",
+      "headline": "",
+      "lines": [
+        "で、ここからが重要なんですけど、県境では隣県ナンバーも走っています。",
+        "地元ナンバーしか見ない運転手ほど、この罠に引っかかるんですよね。",
+        "最近はSUV型の覆面まで導入されているので油断できないんです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "で、ここからがじゅうようなんですけど、けんざかいではりんけんナンバーもはしっています。",
+        "じもとナンバーしかみないうんてんしゅほど、このわなにひっかかるんですよね。",
+        "さいきんはエスユーブイがたのふくめんまでどうにゅうされているのでゆだんできないんです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:180Crown-unmarkedcarLED.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:180Crown-unmarkedcarLED.jpg",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Police_Department_Nissan_Fairlady_Z_NISMO_Z34.jpg"
+      ]
+    },
+    {
+      "label": "安全運転の鉄則",
+      "headline": "",
+      "lines": [
+        "一番の対策はシンプルです。",
+        "覆面を探すより、最初から流れに合わせて制限速度を守って走ること。",
+        "長距離運転の前に保存して、車線変更の時はミラーを確認してみてください。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "いちばんのたいさくはシンプルです。",
+        "ふくめんをさがすより、さいしょからながれにあわせてせいげんそくどをまもってはしること。",
+        "ちょうきょりうんてんのまえにほぞんして、しゃせんへんこうのときはミラーをかくにんしてみてください。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Toyota_CROWN_ATHLETE_(S210)_Osaka_Prefectural_Police_Automobile.jpg"
+      ]
+    }
+  ]
+}

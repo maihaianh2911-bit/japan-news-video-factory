@@ -1,0 +1,323 @@
+{
+  "demo": false,
+  "duration_seconds": 62.83,
+  "release": {
+    "url": "",
+    "published": "2026-12-14",
+    "publisher": "",
+    "title": "死刑を免れたはずの罪人が泣いて震えた、江戸の「島流し」の過酷すぎる真実"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "edo-shirasu.jpg",
+      "creator": "AI生成イラスト（浮世絵風イメージ）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "chizu-shimanagashi.mp4",
+      "creator": "コードで描いた地図：江戸から伊豆諸島・八丈島への流刑航路（海岸線: Natural Earth, public domain）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.jiji.com/jc/d4?p=edt907-keijizufu029&d=d4_soc",
+      "title": "徳川刑事図譜「旧江戸伝馬町牢獄内昼の図」＝明治大…：江戸捕物 ...",
+      "creator": "jiji.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.jiji.com/jc/d4?p=edt907-keijizufu030&d=d4_soc",
+      "title": "徳川刑事図譜「旧江戸伝馬町牢獄内夜中の図」＝明治…：江戸捕物 ...",
+      "creator": "jiji.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "edo-funade.jpg",
+      "creator": "AI生成イラスト（浮世絵風イメージ）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://tabi-mag.jp/tk0194/",
+      "title": "南原千畳岩 | ニッポン旅マガジン",
+      "creator": "tabi-mag.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:080430_Miike_Miyakejima.JPG",
+      "title": "080430 Miike Miyakejima.JPG",
+      "creator": "名古屋太郎",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://hatijo.tokyo/asobu/tamaisi.html",
+      "title": "玉石垣・ふるさと村。八丈島の観光スポットをご紹介【アクロス】",
+      "creator": "hatijo.tokyo",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://mag.japaaan.com/archives/68230/sc186563",
+      "title": "英一蝶「月次風俗図屏風」 | - Japaaan",
+      "creator": "mag.japaaan.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://intojapanwaraku.com/rock/art-rock/255656/",
+      "title": "波乱の人生を歩んだ英一蝶はなぜ「雨宿り」を絵にしたのか ...",
+      "creator": "intojapanwaraku.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://mathconnect.tokyo-shoseki.co.jp/photo/20250303-01/",
+      "title": "ガッチリ組まれた玉石垣 | math connect | 東京書籍 | 先生の ...",
+      "creator": "mathconnect.tokyo-shoseki.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://exsenses.jp/kantou/post-46464/",
+      "title": "三宅島」を2日間で楽しむ旅：火山が生んだ絶景いっぱいの大自然 ...",
+      "creator": "exsenses.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "edo-kuroshio.jpg",
+      "creator": "AI生成イラスト（浮世絵風イメージ）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "chizu-kuroshio.mp4",
+      "creator": "コードで描いた地図：八丈島を隔てる黒潮と江戸の方角（海岸線: Natural Earth, public domain）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.jalan.net/kankou/spt_13363aj2200023466/",
+      "title": "流人墓地】アクセス・営業時間・料金情報 - じゃらんnet",
+      "creator": "jalan.net",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.jalan.net/kankou/air_030000000000053/g2_30/",
+      "title": "八丈島空港周辺の文化史跡・遺跡ランキングTOP10 - じゃらんnet",
+      "creator": "jalan.net",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gnossienne-1.ogg",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "死刑より恐れられた刑罰",
+      "lines": [
+        "江戸時代には、罪人たちが「いっそ死刑にしてくれ」と泣いて震えた刑罰がありました。",
+        "命だけは助けられるはずの、島流しです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "えどじだいには、ざいにんたちが「いっそしけいにしてくれ」とないてふるえたけいばつがありました。",
+        "いのちだけはたすけられるはずの、しまながしです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "出航待ち",
+      "headline": "家族との強制離縁と牢獄",
+      "lines": [
+        "判決が出た瞬間、財産はすべて没収され、江戸に残す家族とも強制的に縁を切られます。",
+        "しかも年に数回しか出ない船を暗い牢屋で何ヶ月も待たされ、出航の日には、川岸に駆けつけた家族が今生の別れだと泣き崩れました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "はんけつがでたしゅんかん、ざいさんはすべてぼっしゅうされ、えどにのこすかぞくともきょうせいてきにえんをきられます。",
+        "しかもねんに数回しかでないふねをくらいろうやでなんかげつもまたされ、しゅっこうのひには、かわぎしにかけつけたかぞくがこんじょうのわかれだと泣きくずれました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://www.jiji.com/jc/d4?p=edt907-keijizufu029&d=d4_soc",
+      "image_urls": [
+        "https://www.jiji.com/jc/d4?p=edt907-keijizufu029&d=d4_soc",
+        "https://www.jiji.com/jc/d4?p=edt907-keijizufu030&d=d4_soc",
+        ""
+      ]
+    },
+    {
+      "label": "現地",
+      "headline": "食料も田畑も与えられない",
+      "lines": [
+        "八丈島や三宅島に置き去りにされた瞬間から、さらなる地獄が始まります。",
+        "幕府から食料はほとんど支給されず、自分の田畑を持つことさえ許されなかったのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "はちじょうじまやみやけじまにおきざりにされたしゅんかんから、さらなるじごくがはじまります。",
+        "ばくふからしょくりょうはほとんどしきゅうされず、じぶんのたはたをもつことさえゆるされなかったのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://tabi-mag.jp/tk0194/",
+      "image_urls": [
+        "https://tabi-mag.jp/tk0194/",
+        "https://commons.wikimedia.org/wiki/File:080430_Miike_Miyakejima.JPG",
+        "https://hatijo.tokyo/asobu/tamaisi.html"
+      ]
+    },
+    {
+      "label": "生死の差",
+      "headline": "生き残れる者と餓死する者",
+      "lines": [
+        "医者や大工、あるいは貝殻や岩を砕いて絵を描き続けた絵師の英一蝶のように、技術がある者は島民に重宝されて生き延びました。",
+        "しかし何の技もない者は水汲みや薪拾いでわずかな雑穀をもらうしかなく、飢饉が来れば真っ先に餓死していきました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "いしゃやだいく、あるいはかいがらやいわをくだいてえをかきつづけたえしのはなぶさいっちょうのように、ぎじゅつがあるものはとうみんにちょうほうされていきのびました。",
+        "しかしなんのわざもないものはみずくみやまきひろいでわずかなざっこくをもらうしかなく、ききんがくればまっさきにがししていきました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://mag.japaaan.com/archives/68230/sc186563",
+      "image_urls": [
+        "https://mag.japaaan.com/archives/68230/sc186563",
+        "https://intojapanwaraku.com/rock/art-rock/255656/",
+        "https://mathconnect.tokyo-shoseki.co.jp/photo/20250303-01/"
+      ]
+    },
+    {
+      "label": "脱出不能",
+      "headline": "黒潮という天然の牢獄",
+      "lines": [
+        "夜に浜辺で火を焚くことや、漁船に近づくことすら固く禁じられていました。",
+        "小舟で逃げようにも、島の周りは激しい黒潮が渦巻いており、万が一捕まれば死罪となります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "よるにはまべでひをたくことや、ぎょせんにちかづくことすらかたくきんじられていました。",
+        "こぶねでにげようにも、しまのまわりははげしいくろしおがうずまいており、まんがいちつかまればしざいとなります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://exsenses.jp/kantou/post-46464/",
+      "image_urls": [
+        "https://exsenses.jp/kantou/post-46464/",
+        ""
+      ]
+    },
+    {
+      "label": "結末",
+      "headline": "江戸の方角を向いた墓石",
+      "lines": [
+        "許されて江戸に戻れるまで平均20年以上。",
+        "半数以上が故郷の土を踏めぬまま息を引き取り、八丈島には今も、江戸の方角を向いて建てられた流人たちの丸い墓石が静かに並んでいます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ゆるされてえどにもどれるまでへいきんにじゅうねんいじょう。",
+        "はんすういじょうがこきょうのつちをふめぬままいきをひきとり、はちじょうじまにはいまも、えどのほうがくをむいてたてられたるにんたちのまるいぼせきがしずかにならんでいます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://www.jalan.net/kankou/spt_13363aj2200023466/",
+        "https://www.jalan.net/kankou/air_030000000000053/g2_30/"
+      ]
+    }
+  ]
+}

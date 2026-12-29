@@ -1,0 +1,259 @@
+{
+  "demo": false,
+  "duration_seconds": 68.86,
+  "release": {
+    "url": "",
+    "published": "2026-12-18",
+    "publisher": "",
+    "title": "本州と九州の境目はたった「600メートル」…徒歩15分で海の底を歩いて県境を越えられる関門海峡の謎"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:View_from_roof_of_Hinoyama_Station_(south)_4.jpg",
+      "title": "View from roof of Hinoyama Station (south) 4.jpg",
+      "creator": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:2014-09-01_stele_of_the_site_of_Battle_of_Dan-no-ura_in_Mimosusogawa_Park_with_Kanmon_Bridge_in_background.jpg",
+      "title": "2014-09-01 stele of the site of Battle of Dan-no-ura in Mimosusogawa Park with Kanmon Bridge in background.jpg",
+      "creator": "Cheng-en Cheng",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Crossing_the_Kanmon_Bridge_towards_Kyushu.jpg",
+      "title": "Crossing the Kanmon Bridge towards Kyushu.jpg",
+      "creator": "Benlisquare",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kammon_Pedestrian_Tunnel_20170811-1.jpg",
+      "title": "Kammon Pedestrian Tunnel 20170811-1.jpg",
+      "creator": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%96%A2%E9%96%80%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB_%E7%9C%8C%E5%A2%83.jpg",
+      "title": "関門トンネル 県境.jpg",
+      "creator": "ほっきー",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "衝撃の600m",
+      "headline": "",
+      "lines": [
+        "本州と九州を隔てる海は、最も狭い場所でたった「600メートル」しかなく、しかも歩いて渡ることができます。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ほんしゅうときゅうしゅうを隔てる海は、最も狭い場所でたった600メートルしかなく、しかも歩いて渡ることができます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "下関と門司",
+      "headline": "山口県下関市と福岡県門司区が向かい合う海峡",
+      "lines": [
+        "場所は山口県の下関と、福岡県の門司が向かい合う「関門海峡」です。川のように見えるほど対岸が目の前に迫っています。"
+      ],
+      "visual": "photo",
+      "value": "最狭部600m",
+      "evidence": "",
+      "say": [
+        "場所は山口県のしものせきと、福岡県のもじが向かい合う、かんもんかいきょうです。川のように見えるほど対岸が目の前に迫っています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:View_from_roof_of_Hinoyama_Station_(south)_4.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:View_from_roof_of_Hinoyama_Station_(south)_4.jpg"
+      ]
+    },
+    {
+      "label": "早鞆の瀬戸",
+      "headline": "日本海と瀬戸内海の潮がぶつかる激流の難所",
+      "lines": [
+        "一番狭い「早鞆の瀬戸」は日本海と瀬戸内海の潮がぶつかり、潮の向きが1日に4回も逆転する海の難所です。",
+        "源平合戦の「壇ノ浦の戦い」が起きたのも、この激しい潮流が渦巻く海峡でした。"
+      ],
+      "visual": "photo",
+      "value": "1日4回逆流",
+      "evidence": "",
+      "say": [
+        "一番狭い、ハヤトモノセトは日本海と瀬戸内海の潮がぶつかり、潮の向きがいちにちに4回も逆転する海の難所です。",
+        "げんぺいかっせんのだんのうらの戦いが起きたのも、この激しいちょうりゅうが渦巻くかいきょうでした。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:2014-09-01_stele_of_the_site_of_Battle_of_Dan-no-ura_in_Mimosusogawa_Park_with_Kanmon_Bridge_in_background.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:2014-09-01_stele_of_the_site_of_Battle_of_Dan-no-ura_in_Mimosusogawa_Park_with_Kanmon_Bridge_in_background.jpg"
+      ]
+    },
+    {
+      "label": "関門橋は車専用",
+      "headline": "高さ61mの関門橋は高速道路で歩行者立入禁止",
+      "lines": [
+        "大型船がくぐるため海面から61メートルの高さに「関門橋」が架かっていますが、高速道路なので人は歩けません。"
+      ],
+      "visual": "photo",
+      "value": "橋は歩けない",
+      "evidence": "",
+      "say": [
+        "大型船がくぐるため海面から61メートルの高さにかんもんきょうが架かっていますが、高速道路なので人は歩けません。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Crossing_the_Kanmon_Bridge_towards_Kyushu.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Crossing_the_Kanmon_Bridge_towards_Kyushu.jpg"
+      ]
+    },
+    {
+      "label": "海の底の歩道",
+      "headline": "1958年開通の「関門トンネル人道」全長780m",
+      "lines": [
+        "その代わり、海の底を掘って1958年に造られたのが、全長780メートルの歩行者用トンネル「関門トンネル人道」です。",
+        "上が車道、真下が歩行者用の通路という、珍しい上下2階建ての海底トンネルになっています。"
+      ],
+      "visual": "photo",
+      "value": "海面下58m",
+      "evidence": "",
+      "say": [
+        "その代わり、海の底を掘って1958年に造られたのが、全長780メートルの歩行者用トンネル、かんもんトンネルじんどうです。",
+        "上がしゃどう、真下が歩行者用の通路という、珍しい上下にかいだての海底トンネルになっています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Kammon_Pedestrian_Tunnel_20170811-1.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kammon_Pedestrian_Tunnel_20170811-1.jpg"
+      ]
+    },
+    {
+      "label": "エレベーターで海底へ",
+      "headline": "エレベーターで海面下約58mへ降りて歩いて横断",
+      "lines": [
+        "両岸のエレベーターで海面下およそ58メートルまで降りると、歩行者は無料で、わずか徒歩15分ほどで向こう岸へ着きます。"
+      ],
+      "visual": "data",
+      "value": "徒歩わずか15分",
+      "evidence": "",
+      "say": [
+        "りょうがんのエレベーターで海面下およそ58メートルまで降りると、歩行者は無料で、わずか徒歩15分ほどで向こう岸へ着きます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "海底の県境ライン",
+      "headline": "頭上を大型船が通る真下に「山口県｜福岡県」の線",
+      "lines": [
+        "ちょうど中間地点の床には「山口県・福岡県」の県境ラインが描かれ、海の底で本州と九州をまたぐ珍しい体験ができます。"
+      ],
+      "visual": "photo",
+      "value": "海底の県境線",
+      "evidence": "",
+      "say": [
+        "ちょうど中間地点の床には山口県、福岡県のけんざかいラインが描かれ、海の底でほんしゅうときゅうしゅうをまたぐ珍しい体験ができます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:%E9%96%A2%E9%96%80%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB_%E7%9C%8C%E5%A2%83.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:%E9%96%A2%E9%96%80%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB_%E7%9C%8C%E5%A2%83.jpg"
+      ]
+    },
+    {
+      "label": "5本の動脈が集中",
+      "headline": "鉄道・国道・新幹線・橋の計5本が結ぶ日本の要衝",
+      "lines": [
+        "新幹線や在来線の海底トンネルも含め、この600メートルの海峡は今も日本の大動脈を静かに支え続けています。"
+      ],
+      "visual": "data",
+      "value": "大動脈の海峡",
+      "evidence": "",
+      "say": [
+        "新幹線やざいらいせんの海底トンネルも含め、この600メートルのかいきょうは今もにほんの大動脈を静かに支え続けています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    }
+  ]
+}

@@ -1,0 +1,961 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/kagaku-scifi-tension.mp3",
+  "results": [
+   {
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "description": "kept in the repository: stories/media/music/kagaku-scifi-tension.mp3",
+    "file": "1-1.mp3",
+    "seconds": 90.0
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "file:stories/media/2026-12-26-kenh02-kyodai-taiyou-flare-tokyo-teiden/shot_01.mp4",
+  "results": [
+   {
+    "title": "shot_01.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "clip drawn in code: stories/media/2026-12-26-kenh02-kyodai-taiyou-flare-tokyo-teiden/shot_01.mp4",
+    "file": "2-1.jpg",
+    "clip": "2-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "file:stories/media/2026-12-26-kenh02-kyodai-taiyou-flare-tokyo-teiden/shot_02.mp4",
+  "results": [
+   {
+    "title": "shot_02.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "clip drawn in code: stories/media/2026-12-26-kenh02-kyodai-taiyou-flare-tokyo-teiden/shot_02.mp4",
+    "file": "3-1.jpg",
+    "clip": "3-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 4,
+  "query": "file:stories/media/2026-12-26-kenh02-kyodai-taiyou-flare-tokyo-teiden/shot_03.mp4",
+  "results": [
+   {
+    "title": "shot_03.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "clip drawn in code: stories/media/2026-12-26-kenh02-kyodai-taiyou-flare-tokyo-teiden/shot_03.mp4",
+    "file": "4-1.jpg",
+    "clip": "4-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "file:stories/media/2026-12-26-kenh02-kyodai-taiyou-flare-tokyo-teiden/shot_04.mp4",
+  "results": [
+   {
+    "title": "shot_04.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "clip drawn in code: stories/media/2026-12-26-kenh02-kyodai-taiyou-flare-tokyo-teiden/shot_04.mp4",
+    "file": "5-1.jpg",
+    "clip": "5-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "file:stories/media/2026-12-26-kenh02-kyodai-taiyou-flare-tokyo-teiden/shot_05.mp4",
+  "results": [
+   {
+    "title": "shot_05.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "clip drawn in code: stories/media/2026-12-26-kenh02-kyodai-taiyou-flare-tokyo-teiden/shot_05.mp4",
+    "file": "6-1.jpg",
+    "clip": "6-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 7,
+  "query": "file:stories/media/2026-12-26-kenh02-kyodai-taiyou-flare-tokyo-teiden/shot_06.mp4",
+  "results": [
+   {
+    "title": "shot_06.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "clip drawn in code: stories/media/2026-12-26-kenh02-kyodai-taiyou-flare-tokyo-teiden/shot_06.mp4",
+    "file": "7-1.jpg",
+    "clip": "7-1.mp4",
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "k": 8,
+  "query": "file:stories/media/2026-12-26-kenh02-kyodai-taiyou-flare-tokyo-teiden/shot_07.jpg",
+  "results": [
+   {
+    "title": "shot_07.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-26-kenh02-kyodai-taiyou-flare-tokyo-teiden/shot_07.jpg",
+    "file": "8-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 9,
+  "query": "file:stories/media/2026-12-26-kenh02-kyodai-taiyou-flare-tokyo-teiden/shot_08.jpg",
+  "results": [
+   {
+    "title": "shot_08.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-26-kenh02-kyodai-taiyou-flare-tokyo-teiden/shot_08.jpg",
+    "file": "9-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 10,
+  "query": "file:stories/media/2026-12-26-kenh02-kyodai-taiyou-flare-tokyo-teiden/shot_09.jpg",
+  "results": [
+   {
+    "title": "shot_09.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナルイメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-26-kenh02-kyodai-taiyou-flare-tokyo-teiden/shot_09.jpg",
+    "file": "10-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 11,
+  "query": "video:nasa:solar flare SDO",
+  "results": [
+   {
+    "title": "NASA’s SDO Captures Stunning 4K View of April 17 Solar Flare",
+    "page": "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / Genna Duberstein, Tom Bridgman, Sarah Frazier",
+    "description": "On April 17, 2016, an active region on the sun’s right side released a mid-level solar flare, captured here by NASA’s Solar Dynamics Observatory. This solar flare caused moderate radio blackouts, according to NOAA’s Space Weather Prediction",
+    "file": "11-1.mp4",
+    "seconds": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   },
+   {
+    "title": "NASA’s SDO Captures Stunning View of April 17 Solar Flare",
+    "page": "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / Genna Duberstein, Tom Bridgman, Sarah Frazier",
+    "description": "On April 17, 2016, an active region on the sun’s right side released a mid-level solar flare, captured here by NASA’s Solar Dynamics Observatory. This solar flare caused moderate radio blackouts, according to NOAA’s Space Weather Prediction",
+    "file": "11-2.mp4",
+    "seconds": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   },
+   {
+    "title": "Firework Flare",
+    "page": "https://images.nasa.gov/details/GSFC_20140709_SDO_m11605_Firework_Flare",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / Genna Duberstein, Tom Bridgman",
+    "description": "This movie from NASA’s SDO shows a solar flare — the bright light on the left side of the sun — on July 8, 2014. An eruption of solar material can also be seen arcing up and away. After it left the sun, this became a coronal mass ejection, ",
+    "file": "11-3.mp4",
+    "seconds": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   },
+   {
+    "title": "SDO Lunar Transit, Prominence Eruption, and M-Class Flare",
+    "page": "https://images.nasa.gov/details/GSFC_20140130_SDO_m11463_Eclipse-Flare",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / Genna Duberstein, Tom Bridgman, Karen Fox, Scott Wiessinger",
+    "description": "On Jan 30, 2014, beginning at 8:31 a.m EST, the moon moved between NASA’s Solar Dynamics Observatory, or SDO, and the sun, giving the observatory a view of a partial solar eclipse from space. Such a lunar transit happens two to three times ",
+    "file": "11-4.mp4",
+    "seconds": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   },
+   {
+    "title": "SDO: Year 5",
+    "page": "https://images.nasa.gov/details/GSFC_20150211_SDO_m11742_Year5",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / Scott Wiessinger, Tom Bridgman, Karen Fox, Eric Sokolowsky",
+    "description": "February 11, 2015 marks five years in space for NASA's Solar Dynamics Observatory, which provides incredibly detailed images of the whole sun 24 hours a day. Capturing an image more than once per second, SDO has provided an unprecedentedly ",
+    "file": "11-5.mp4",
+    "seconds": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   },
+   {
+    "title": "SDO: Year 4",
+    "page": "https://images.nasa.gov/details/GSFC_20140211_SDO_m11460_Year4",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / Scott Wiessinger, Tom Bridgman, Genna Duberstein, Karen Fox",
+    "description": "The sun is always changing and NASA's Solar Dynamics Observatory is always watching. Launched on Feb. 11, 2010, SDO keeps a 24-hour eye on the entire disk of the sun, with a prime view of the graceful dance of solar material coursing throug",
+    "file": "11-6.mp4",
+    "seconds": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   }
+  ]
+ },
+ {
+  "k": 12,
+  "query": "video:nasa:coronal mass ejection",
+  "results": [
+   {
+    "title": "Firework Flare",
+    "page": "https://images.nasa.gov/details/GSFC_20140709_SDO_m11605_Firework_Flare",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / Genna Duberstein, Tom Bridgman",
+    "description": "This movie from NASA’s SDO shows a solar flare — the bright light on the left side of the sun — on July 8, 2014. An eruption of solar material can also be seen arcing up and away. After it left the sun, this became a coronal mass ejection, ",
+    "file": "12-1.mp4",
+    "seconds": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   },
+   {
+    "title": "Space Weather Vocabulary",
+    "page": "https://images.nasa.gov/details/GSFC_20130226_SDO_m11179_Vocab",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / Genna Duberstein, Chris Smith, Maria-Jose Vinas Garcia, Scott Wiessinger, Karen Fox",
+    "description": "We are all familiar with weather on Earth, but how much do you know about weather in space? Suitable for all ages, this introduction to space weather covers vocabulary like coronal mass ejection (CME), solar wind, and solar flare. It also o",
+    "file": "12-2.mp4",
+    "seconds": 42.0,
+    "width": 1280,
+    "height": 720,
+    "kind": "video"
+   },
+   {
+    "title": "Arching Eruption",
+    "page": "https://images.nasa.gov/details/GSFC_20150630_SDO_m11908_ArchingEruption",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / Genna Duberstein, Tom Bridgman, Karen Fox",
+    "description": "NASA’s Solar Dynamics Observatory caught this image of an eruption on the side of the sun over June 18, 2015. The eruption ultimately escaped the sun, growing into a substantial coronal mass ejection, or CME — a giant cloud of solar materia",
+    "file": "12-3.mp4",
+    "seconds": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   },
+   {
+    "title": "A First for NASA's IRIS: Observing a Gigantic Eruption of Solar Material",
+    "page": "https://images.nasa.gov/details/GSFC_20140530_IRIS_m11556_FirstCME",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / Genna Duberstein, Karen Fox, Bart De Pontieu",
+    "description": "A coronal mass ejection, or CME, surged off the side of the sun on May 9, 2014, and NASA's newest solar observatory caught it in extraordinary detail. This was the first CME observed by the Interface Region Imaging Spectrograph, or IRIS, wh",
+    "file": "12-4.mp4",
+    "seconds": 41.8,
+    "width": 1280,
+    "height": 720,
+    "kind": "video"
+   },
+   {
+    "title": "First X-Class Solar Flares of 2013",
+    "page": "https://images.nasa.gov/details/GSFC_20130513_SDO_m11285_X_Flares",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / Genna Duberstein, Scott Wiessinger, Tom Bridgman, Karen Fox",
+    "description": "On May 13, 2013, the sun emitted an X2.8-class flare, peaking at 12:05 p.m. EDT. This is the the strongest X-class flare of 2013 so far, surpassing in strength the X1.7-class flare that occurred 14 hours earlier. It is the 16th X-class flar",
+    "file": "12-5.mp4",
+    "seconds": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   },
+   {
+    "title": "A Total Solar Eclipse Revealed Solar Storms 100 Years Before Satellites",
+    "page": "https://images.nasa.gov/details/GSFC_20170817_m12693_FirstCMEDuringEclipse",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "artist": "NASA / Joy Ng, Kathalina Tran, Aaron Lepsch, Sten Odenwald, Ryan Milligan, Joseph Davila, Karen Fox",
+    "description": "Eclipses set the stage for historic science. NASA is taking advantage of the Aug. 21, 2017 eclipse by funding 11 ground-based scientific studies. As our scientists prepare their experiments for next week, we're looking back to an historic 1",
+    "file": "12-6.mp4",
+    "seconds": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "kind": "video"
+   }
+  ]
+ },
+ {
+  "k": 13,
+  "query": "video:nasa:aurora from ISS",
+  "results": []
+ },
+ {
+  "k": 14,
+  "query": "video:nasa:Earth night ISS",
+  "results": []
+ },
+ {
+  "k": 15,
+  "query": "nasa:solar flare",
+  "results": [
+   {
+    "title": "Major Solar Flare",
+    "page": "https://images.nasa.gov/details/PIA21958",
+    "image": "https://images-assets.nasa.gov/image/PIA21958/PIA21958~orig.jpg",
+    "width": 1800,
+    "height": 1600,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA/GSFC/Solar Dynamics Observatory",
+    "description": "Major Solar Flare",
+    "file": "15-1.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "Major Solar Flare",
+    "page": "https://images.nasa.gov/details/PIA21949",
+    "image": "https://images-assets.nasa.gov/image/PIA21949/PIA21949~orig.jpg",
+    "width": 1800,
+    "height": 1800,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA/GSFC/Solar Dynamics Observatory",
+    "description": "Major Solar Flare",
+    "file": "15-2.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "Mid-level Solar Flare",
+    "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000963",
+    "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000963/GSFC_20171208_Archive_e000963~orig.jpg",
+    "width": 946,
+    "height": 946,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA / GSFC",
+    "description": "Mid-level Solar Flare",
+    "file": "15-3.jpg",
+    "sharp": 18
+   },
+   {
+    "title": "Mid-level Solar Flare",
+    "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000962",
+    "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000962/GSFC_20171208_Archive_e000962~orig.jpg",
+    "width": 1312,
+    "height": 1768,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA / GSFC",
+    "description": "Mid-level Solar Flare",
+    "file": "15-4.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "NASA's SDO Shows Images of Significant Solar Flare",
+    "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001209",
+    "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001209/GSFC_20171208_Archive_e001209~large.jpg",
+    "width": 1920,
+    "height": 1920,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA / GSFC",
+    "description": "NASA's SDO Shows Images of Significant Solar Flare",
+    "file": "15-5.jpg",
+    "sharp": 19
+   },
+   {
+    "title": "NASA's SDO Shows Images of Significant Solar Flare",
+    "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001208",
+    "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001208/GSFC_20171208_Archive_e001208~large.jpg",
+    "width": 1920,
+    "height": 1080,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA / GSFC",
+    "description": "NASA's SDO Shows Images of Significant Solar Flare",
+    "file": "15-6.jpg",
+    "sharp": 18
+   },
+   {
+    "title": "NASA's SDO Sees Solar Flares",
+    "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001057",
+    "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001057/GSFC_20171208_Archive_e001057~orig.jpg",
+    "width": 2048,
+    "height": 1536,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA / GSFC",
+    "description": "NASA's SDO Sees Solar Flares",
+    "file": "15-7.jpg",
+    "sharp": 17
+   },
+   {
+    "title": "Bright Solar Flare",
+    "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002110",
+    "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002110/GSFC_20171208_Archive_e002110~orig.jpg",
+    "width": 1000,
+    "height": 1000,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA / GSFC",
+    "description": "Bright Solar Flare",
+    "file": "15-8.jpg",
+    "sharp": 12
+   },
+   {
+    "title": "NASA's SDO Sees Solar Flares",
+    "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001058",
+    "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001058/GSFC_20171208_Archive_e001058~large.jpg",
+    "width": 1920,
+    "height": 1920,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA / GSFC",
+    "description": "NASA's SDO Sees Solar Flares",
+    "file": "15-9.jpg",
+    "sharp": 16
+   },
+   {
+    "title": "X-class Solar Flare on March 29, 2014",
+    "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001163",
+    "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001163/GSFC_20171208_Archive_e001163~large.jpg",
+    "width": 1920,
+    "height": 1920,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA / GSFC",
+    "description": "X-class Solar Flare on March 29, 2014",
+    "file": "15-10.jpg",
+    "sharp": 16
+   },
+   {
+    "title": "X-class Solar Flare on March 29, 2014",
+    "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001164",
+    "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001164/GSFC_20171208_Archive_e001164~orig.jpg",
+    "width": 673,
+    "height": 505,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA / GSFC",
+    "description": "X-class Solar Flare on March 29, 2014",
+    "file": "15-11.jpg",
+    "sharp": 9
+   },
+   {
+    "title": "NASA's SDO Sees a Solar Flare and a Lunar Transit",
+    "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001245",
+    "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001245/GSFC_20171208_Archive_e001245~large.jpg",
+    "width": 1920,
+    "height": 1920,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA / GSFC",
+    "description": "NASA's SDO Sees a Solar Flare and a Lunar Transit",
+    "file": "15-12.jpg",
+    "sharp": 19
+   }
+  ]
+ },
+ {
+  "k": 16,
+  "query": "wiki:太陽フレア",
+  "results": [
+   {
+    "title": "File:Magnificent CME Erupts on the Sun - August 31.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Magnificent_CME_Erupts_on_the_Sun_-_August_31.jpg",
+    "width": 1920,
+    "height": 1080,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "NASA Goddard Space Flight Center",
+    "description": "On August 31, 2012 a long filament of solar material that had been hovering in the sun's atmosphere, the corona, erupted out into space at 4:36 p.m. EDT. The coronal mass ejection, or CME, traveled at over 900 miles per second. The CME did not travel directly toward Earth, but did connect with Earth",
+    "source": "commons/wiki",
+    "file": "16-1.jpg",
+    "sharp": 12
+   },
+   {
+    "title": "File:Flare and after-flare prominence.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flare_and_after-flare_prominence.jpg",
+    "width": 777,
+    "height": 583,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Brocken Inaglory",
+    "description": "The flare and so called after-flare Solar Prominence.The solar disk was blocked in PS for a better visual effect.",
+    "source": "commons/wiki",
+    "file": "16-2.jpg",
+    "sharp": 14
+   },
+   {
+    "title": "File:X Class Solar Flare Sends ‘Shockwaves’ on The Sun (6819094556).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:X_Class_Solar_Flare_Sends_%E2%80%98Shockwaves%E2%80%99_on_The_Sun_(6819094556).jpg",
+    "width": 2104,
+    "height": 2108,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+    "description": "NASA image captured March 6, 2012 To view a video of this event go to: www.flickr.com/photos/gsfc/6815861366 The sun erupted with one of the largest solar flares of this solar cycle on March 6, 2012 at 7PM ET. This flare was categorized as an X5.4, making it the second largest flare -- after an X6.9",
+    "source": "commons/wiki",
+    "file": "16-3.jpg",
+    "sharp": 13
+   },
+   {
+    "title": "File:Carrington Richard drawing of 1859 sunspots.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Carrington_Richard_drawing_of_1859_sunspots.jpeg",
+    "width": 3504,
+    "height": 2273,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Richard Christopher Carrington",
+    "description": "Drawing of sunspots by Richard Carrington (1826-1875), the English astronomer",
+    "source": "commons/wiki",
+    "file": "16-4.jpg",
+    "sharp": 47
+   },
+   {
+    "title": "File:Coronal arcade.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Coronal_arcade.png",
+    "width": 635,
+    "height": 463,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA/TRACE",
+    "description": "TRACE image of the coronal arcade structure in flare on Bastille Day, 14 July 2000",
+    "source": "commons/wiki",
+    "file": "16-5.jpg",
+    "sharp": 14
+   },
+   {
+    "title": "File:Crab Nebula.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg",
+    "width": 3864,
+    "height": 3864,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA, ESA, J. Hester and A. Loll (Arizona State University)",
+    "description": "This is a mosaic image, one of the largest ever taken by NASA's Hubble Space Telescope, of the Crab Nebula, a six-light-year-wide expanding remnant of a star's supernova explosion. Japanese and Chinese astronomers recorded this violent event in 1054 CE. The orange filaments are the tattered remains ",
+    "source": "commons/wiki",
+    "file": "16-6.jpg",
+    "sharp": 34
+   },
+   {
+    "title": "File:Cumulus clouds in fair weather.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cumulus_clouds_in_fair_weather.jpeg",
+    "width": 800,
+    "height": 600,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Michael Jastremski",
+    "description": "Cumulus clouds in fair weather. Photograph taken by Michael Jastremski.",
+    "source": "commons/wiki",
+    "file": "16-7.jpg",
+    "sharp": 16
+   },
+   {
+    "title": "File:Earth-moon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Earth-moon.jpg",
+    "width": 3000,
+    "height": 2400,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Apollo 8 crewmember Bill Anders",
+    "description": "This view of the rising Earth greeted the Apollo 8 astronauts as they came from behind the Moon after the fourth nearside orbit. Earth is about five degrees above the horizon in the photo. The unnamed surface features in the foreground are near the eastern limb of the Moon as viewed from Earth. The ",
+    "source": "commons/wiki",
+    "file": "16-8.jpg",
+    "sharp": 16
+   },
+   {
+    "title": "File:ExtremeEvent 20031026-00h 20031106-24h.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ExtremeEvent_20031026-00h_20031106-24h.jpg",
+    "width": 2144,
+    "height": 1658,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Daniel Wilkinson",
+    "description": "Extreme space weather event October 2003.",
+    "source": "commons/wiki",
+    "file": "16-9.jpg",
+    "sharp": 50
+   },
+   {
+    "title": "File:Solar system.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Solar_system.jpg",
+    "width": 4500,
+    "height": 5600,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA/JPL",
+    "description": "This is a montage of planetary images taken by spacecraft managed by the Jet Propulsion Laboratory in Pasadena, CA. Included are (from top to bottom) images of Mercury, Venus, Earth (and Moon), Mars, Jupiter, Saturn, Uranus and Neptune. The spacecraft responsible for these images are as follows: the",
+    "source": "commons/wiki",
+    "file": "16-10.jpg",
+    "sharp": 20
+   },
+   {
+    "title": "File:The Blue Marble, AS17-148-22727.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg",
+    "width": 6750,
+    "height": 6750,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Harrison Schmitt / Apollo 17",
+    "description": "The Blue Marble, by Apollo 17, AS17-148-22727.",
+    "source": "commons/wiki",
+    "file": "16-11.jpg",
+    "sharp": 40
+   },
+   {
+    "title": "File:The Sun in white light.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg",
+    "width": 3648,
+    "height": 3648,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Matúš Motlo",
+    "description": "The Sun photographed on the 8th of May, 2019 in white light (true color). Sunspots AR2740 (to the right) and AR2741 (to the left) visible. Some other interesting features include faculae, white spots near AR2741, limb darkening, and tiny convection cells called granules all across its surface.",
+    "source": "commons/wiki",
+    "file": "16-12.jpg",
+    "sharp": 16
+   },
+   {
+    "title": "File:X3.2 Solar flare on 2013-05-14 at four wavelengths.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:X3.2_Solar_flare_on_2013-05-14_at_four_wavelengths.jpg",
+    "width": 2048,
+    "height": 1152,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA/SDO",
+    "description": "Солнечная вспышка класса X3.2, произошедшая 14 мая 2013 года, снятая на четырёх длинах волнах Обсерваторией солнечной динамики (SDO) НАСА",
+    "source": "commons/wiki",
+    "file": "16-13.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:06 Major Solar Flare (2820012601).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:06_Major_Solar_Flare_(2820012601).jpg",
+    "width": 1919,
+    "height": 1065,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Hinode JAXA/NASA",
+    "description": "Hinode's Solar Optical Telescope (SOT) provides crystal-clear images of features on the sun's surface. This video shows a whirl of a new developing sunspot colliding with an existing spot that explodes into a major solar flare. The solar flare shown in this movie was captured on December 13, 2006. T",
+    "source": "commons/category",
+    "file": "16-14.jpg",
+    "sharp": 26
+   },
+   {
+    "title": "File:133 Days on the Sun (SVS14263).png",
+    "page": "https://commons.wikimedia.org/wiki/File:133_Days_on_the_Sun_(SVS14263).png",
+    "width": 3840,
+    "height": 2160,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA's Scientific Visualization Studio - Tom Bridgman, Scott Wiessinger",
+    "description": "This 133-day time lapse of the Sun at 17.1nm shows brilliant active regions, dynamic loops of plasma and numerous solar eruptions.Music (in order): Concave Hexagon, Heptagon, Tetrahedron, Triangular Prism, Square-based Pyramid, Irregular Quadrilateral, Equilateral Triangle, Dodecahedron, Icosahedron",
+    "source": "commons/category",
+    "file": "16-15.jpg",
+    "sharp": 20
+   },
+   {
+    "title": "File:171879main LimbFlareJan12 lg.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:171879main_LimbFlareJan12_lg.jpg",
+    "width": 1014,
+    "height": 712,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Hinode JAXA/NASA",
+    "description": "Taken by Hinode's Solar Optical Telescope on Jan. 12, 2007, this image of the sun reveals the filamentary nature of the plasma connecting regions of different magnetic polarity. Hinode captures these very dynamic pictures of the chromosphere. The chromosphere is a thin \"layer\" of solar atmosphere \"s",
+    "source": "commons/category",
+    "file": "16-16.jpg",
+    "sharp": 10
+   },
+   {
+    "title": "File:2012-03-10 17-06-13-sun-halpha.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2012-03-10_17-06-13-sun-halpha.jpg",
+    "width": 1171,
+    "height": 2211,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Thomas Bresson",
+    "description": "This file was uploaded with Commonist. Le Soleil. Photo prise avec un Nikon Coolpix P7000 en afocal derrière un PST Coronado équipé d'un oculaire.",
+    "source": "commons/category",
+    "file": "16-17.jpg",
+    "sharp": 8
+   },
+   {
+    "title": "File:28102003 halpha.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:28102003_halpha.jpg",
+    "width": 541,
+    "height": 592,
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "artist": "",
+    "description": "",
+    "source": "commons/category",
+    "file": "16-18.jpg",
+    "sharp": 8
+   },
+   {
+    "title": "File:A Busy Day of flares at Active Region 13615 - March 28, 2024 (SVS5255 - 20240328 AR13615many AIA131 PSF stamped 000428 print).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Busy_Day_of_flares_at_Active_Region_13615_-_March_28,_2024_(SVS5255_-_20240328_AR13615many_AIA131_PSF_stamped_000428_print).jpg",
+    "width": 1024,
+    "height": 1024,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA's Scientific Visualization Studio - Global Science and Technology, Inc./Tom Bridgman, KBR Wyle Services, LLC/Scott ",
+    "description": "Active Region 13615 (near the lower right limb) erupts with multiple M-class and an X-class solar flares on March 28, 2024 in this view through the SDO AIA 131 angstrom filter.",
+    "source": "commons/category",
+    "file": "16-19.jpg",
+    "sharp": 24
+   },
+   {
+    "title": "File:A small flare 2015 04 06 (16867826299).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_small_flare_2015_04_06_(16867826299).jpg",
+    "width": 1002,
+    "height": 1091,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "john.purvis",
+    "description": "A new and un-named sunspot announces its presence with a small solar flare. Celestron 1000/102mm refractor with Solarscope DSF 70mm filter",
+    "source": "commons/category",
+    "file": "16-20.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:Aditya L1 sun image11.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Aditya_L1_sun_image11.png",
+    "width": 1500,
+    "height": 1500,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "ISRO",
+    "description": "Images of sun taken by Aditya L1 SUIT instrument in different wavelengths",
+    "source": "commons/category",
+    "file": "16-21.jpg",
+    "sharp": 30
+   },
+   {
+    "title": "File:Astrophysics- Observing the Universe Vertical Video (SVS14799 - COBE WMAP detail still).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Astrophysics-_Observing_the_Universe_Vertical_Video_(SVS14799_-_COBE_WMAP_detail_still).jpg",
+    "width": 1080,
+    "height": 1080,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA's Scientific Visualization Studio - Business Integra/Kelly Ramos, University of Maryland College Park/Sara Mitchell",
+    "description": "Astrophysics- Observing the Universe Vertical Video",
+    "source": "commons/category",
+    "file": "16-22.jpg",
+    "sharp": 5
+   },
+   {
+    "title": "File:Astrophysics- Observing the Universe Vertical Video (SVS14799 - NICER QPE Still).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Astrophysics-_Observing_the_Universe_Vertical_Video_(SVS14799_-_NICER_QPE_Still).jpg",
+    "width": 1080,
+    "height": 1920,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA's Scientific Visualization Studio - Business Integra/Kelly Ramos, University of Maryland College Park/Sara Mitchell",
+    "description": "Astrophysics- Observing the Universe Vertical Video",
+    "source": "commons/category",
+    "file": "16-23.jpg",
+    "sharp": 9
+   },
+   {
+    "title": "File:Astrophysics- Observing the Universe Vertical Video (SVS14799 - Perseus Reel Still Sim).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Astrophysics-_Observing_the_Universe_Vertical_Video_(SVS14799_-_Perseus_Reel_Still_Sim).jpg",
+    "width": 1080,
+    "height": 1920,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA's Scientific Visualization Studio - Business Integra/Kelly Ramos, University of Maryland College Park/Sara Mitchell",
+    "description": "Astrophysics- Observing the Universe Vertical Video",
+    "source": "commons/category",
+    "file": "16-24.jpg",
+    "sharp": 10
+   }
+  ],
+  "wikidata": {
+   "id": "Q119830",
+   "label": "太陽フレア",
+   "description": "太陽における爆発現象"
+  }
+ },
+ {
+  "k": 17,
+  "query": "wiki:磁気嵐",
+  "results": [
+   {
+    "title": "File:Magnetosphere rendition.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Magnetosphere_rendition.jpg",
+    "width": 1200,
+    "height": 656,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA",
+    "description": "Artist's rendition of Earth's magnetosphere.",
+    "source": "commons/wiki",
+    "file": "17-1.jpg",
+    "sharp": 14
+   },
+   {
+    "title": "File:Aurora borealis2, Churchill, MB.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Aurora_borealis2,_Churchill,_MB.JPG",
+    "width": 4000,
+    "height": 3000,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "anonymous donor",
+    "description": "Aurora Borealis viewed during a geomagnetic storm, viewed east of Churchill, Manitoba near the shore of Hudson Bay",
+    "source": "commons/wiki",
+    "file": "17-2.jpg",
+    "sharp": 12
+   },
+   {
+    "title": "File:ExtremeEvent 19890310-00h 19890315-24h.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ExtremeEvent_19890310-00h_19890315-24h.jpg",
+    "width": 2144,
+    "height": 1658,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Daniel Wilkinson",
+    "description": "GOES-7 monitors the space weather conditions during the Great Geomagnetic storm of March 1989.",
+    "source": "commons/wiki",
+    "file": "17-3.jpg",
+    "sharp": 51
+   },
+   {
+    "title": "File:ExtremeEvent 19890926-00h 19890931-24h.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ExtremeEvent_19890926-00h_19890931-24h.jpg",
+    "width": 2144,
+    "height": 1686,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Daniel Wilkinson",
+    "description": "Extreme space weather event September 1989 as seen by GOES Space Environment Monitor and Moscow neutron monitor",
+    "source": "commons/category",
+    "file": "17-4.jpg",
+    "sharp": 48
+   },
+   {
+    "title": "File:ExtremeEvent 19891018-00h 19891031-24h.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ExtremeEvent_19891018-00h_19891031-24h.jpg",
+    "width": 2144,
+    "height": 1658,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Daniel Wilkinson",
+    "description": "Extreme space weather event -- October 1989.",
+    "source": "commons/category",
+    "file": "17-5.jpg",
+    "sharp": 50
+   },
+   {
+    "title": "File:Carrington Event in The Cahaba Gazette of Cahaba, Alabama on September 9, 1859.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Carrington_Event_in_The_Cahaba_Gazette_of_Cahaba,_Alabama_on_September_9,_1859.jpg",
+    "width": 547,
+    "height": 1231,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "AnonymousUnknown author",
+    "description": "Carrington Event in The Cahaba Gazette of Cahaba, Alabama on September 9, 1859",
+    "source": "commons/category",
+    "file": "17-6.jpg",
+    "sharp": 73
+   },
+   {
+    "title": "File:Carrington Event in the New York Times on August 30, 1859.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Carrington_Event_in_the_New_York_Times_on_August_30,_1859.png",
+    "width": 1222,
+    "height": 5331,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "AnonymousUnknown author",
+    "description": "Carrington Event in the New York Times on August 30, 1859",
+    "source": "commons/category",
+    "file": "17-7.jpg",
+    "sharp": 83
+   },
+   {
+    "title": "File:The Carrington Event -- Increased Exposure Variant.png",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Carrington_Event_--_Increased_Exposure_Variant.png",
+    "width": 1980,
+    "height": 1050,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "WhirligigGirl",
+    "description": "The September 1859 Carrington Event was the most intense geomagnetic storm ever recorded on Earth, the result of an eruption of solar plasma towards the Earth. The geomagnetic storm resulted in low-latitude daytime auroras, and caused telegraph operators to get electric shocks and to be able to oper",
+    "source": "commons/category",
+    "file": "17-8.jpg",
+    "sharp": 17
+   }
+  ],
+  "wikidata": {
+   "id": "Q130011",
+   "label": "磁気嵐",
+   "description": "地磁気が通常の状態から変化し、乱れが生じること"
+  }
+ }
+]

@@ -1,0 +1,685 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/satie-gymnopedie-3.mp3",
+  "results": [
+   {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Erik Satie / Public domain",
+    "description": "kept in the repository: stories/media/music/satie-gymnopedie-3.mp3",
+    "file": "1-1.mp3",
+    "seconds": 91.1
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "video:Shinto shrine",
+  "results": [
+   {
+    "title": "File:2019 Danjiri Festival at Otori Shrine in Sakai, Osaka 001.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:2019_Danjiri_Festival_at_Otori_Shrine_in_Sakai,_Osaka_001.webm",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Naokijp",
+    "description": "だんじり祭の宮入神事。大阪府堺市鳳北町の和泉国一宮大鳥大社で行われた。",
+    "file": "2-1.mp4",
+    "seconds": 14.5,
+    "width": 640,
+    "height": 480,
+    "kind": "video"
+   },
+   {
+    "title": "File:Kinomiya jinja - March 7 2021.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Kinomiya_jinja_-_March_7_2021.webm",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Nesnad",
+    "description": "来宮神社 (Kinomiya jinja Shinto shrine)",
+    "file": "2-2.mp4",
+    "seconds": 15.8,
+    "width": 1706,
+    "height": 960,
+    "kind": "video"
+   },
+   {
+    "title": "File:Traditional Shinto Wedding Procession and Ceremony.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Traditional_Shinto_Wedding_Procession_and_Ceremony.webm",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "JapanCultureNYC",
+    "description": "www.JapanCulture-NYC.com The traditional Shinto wedding procession and ceremony of Masato Sadahiro and Mayuka Inaba took place on Sunday, June 19, 2016, in New York City. The procession began at Madison Square Park, with Shinto priests, ritual musicians, and maidens from Miyajidake Shrine in Fukuoka",
+    "file": "2-3.mp4",
+    "seconds": 30.0,
+    "width": 1706,
+    "height": 960,
+    "kind": "video"
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "Omamori",
+  "results": [
+   {
+    "title": "File:Tachiki-Kannon Omamori.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tachiki-Kannon_Omamori.jpg",
+    "width": 2211,
+    "height": 5752,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown authorUnknown author",
+    "description": "A Buddhist omamori (amulet) of Tachiki-Kannon, from Anyo-Ji in Otsu, Japan. It consists of several layers of washi folded and sealed at the back, concealing a secret inscription inside (not visible). Unknown date, perhaps 19th – early 20th century?",
+    "file": "3-1.jpg",
+    "sharp": 17
+   },
+   {
+    "title": "File:Variousomamori.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Variousomamori.jpg",
+    "width": 1600,
+    "height": 1200,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Leongboy1",
+    "description": "Various omamori from different shrine in America, Japan",
+    "file": "3-2.jpg",
+    "sharp": 28
+   },
+   {
+    "title": "File:Omamori charm2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Omamori_charm2.jpg",
+    "width": 591,
+    "height": 474,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Shin-Chan at English Wikipedia",
+    "description": "This is an Omamori, a Japanese charm of protection I think. I own this omamori and I am the original creator and owner of this image. I wanted this image to be added to the \"Omamori\" page. Thank you.",
+    "file": "3-3.jpg",
+    "sharp": 29
+   },
+   {
+    "title": "File:Omamori of Fujisan Hongu Sengen Taisha.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Omamori_of_Fujisan_Hongu_Sengen_Taisha.jpg",
+    "width": 1280,
+    "height": 960,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "jetalone",
+    "description": "Omamori of Fujisan Hongu Sengen Taisha",
+    "file": "3-4.jpg",
+    "sharp": 48
+   },
+   {
+    "title": "File:Omamori of Sanjusangen-do.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Omamori_of_Sanjusangen-do.jpg",
+    "width": 640,
+    "height": 480,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Kanko*",
+    "description": "Omamori of Sanjusangen-do",
+    "file": "3-5.jpg",
+    "sharp": 54
+   },
+   {
+    "title": "File:Omamori Koshien Shrine.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Omamori_Koshien_Shrine.JPG",
+    "width": 1425,
+    "height": 1069,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "FlipTable",
+    "description": "Omamori (Japanese Amulet)",
+    "file": "3-6.jpg",
+    "sharp": 5
+   },
+   {
+    "title": "File:Omamori Meiji Shrine.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Omamori_Meiji_Shrine.JPG",
+    "width": 1035,
+    "height": 1600,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "FlipTable",
+    "description": "Omamori (Japanese Amulet)",
+    "file": "3-7.jpg",
+    "sharp": 13
+   },
+   {
+    "title": "File:Omamori Kinkaku-ji.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Omamori_Kinkaku-ji.JPG",
+    "width": 889,
+    "height": 1575,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "FlipTable",
+    "description": "Omamori (Japanese Amulet)",
+    "file": "3-8.jpg",
+    "sharp": 10
+   }
+  ]
+ },
+ {
+  "k": 4,
+  "query": "お守り",
+  "results": [
+   {
+    "title": "File:Dicoo bienvenue.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Dicoo_bienvenue.png",
+    "width": 1870,
+    "height": 2410,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Myriam Thomas",
+    "description": "Dicoo, mascotte officielle du Dico des Ados, vous souhaite la bienvenue",
+    "file": "4-1.jpg",
+    "sharp": 17
+   },
+   {
+    "title": "File:お守り (2895042886).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E3%81%8A%E5%AE%88%E3%82%8A_(2895042886).jpg",
+    "width": 3072,
+    "height": 2304,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Jeremy Hall",
+    "description": "Several different types of good luck charms.",
+    "file": "4-2.jpg",
+    "sharp": 30
+   },
+   {
+    "title": "File:Omamori Kiyomizu-dera.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Omamori_Kiyomizu-dera.JPG",
+    "width": 1453,
+    "height": 1090,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "FlipTable",
+    "description": "Omamori (Japanese Amulet)",
+    "file": "4-3.jpg",
+    "sharp": 7
+   },
+   {
+    "title": "File:Omamori Heian Shrine 1.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Omamori_Heian_Shrine_1.JPG",
+    "width": 1140,
+    "height": 1520,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "FlipTable",
+    "description": "Omamori (Japanese Amulet)",
+    "file": "4-4.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "File:Omamori and Sensu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Omamori_and_Sensu.jpg",
+    "width": 800,
+    "height": 765,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "sakura_chihaya+",
+    "description": "The amulet which prays the improvement of art. and The fan which is used in the Japanese dance.",
+    "file": "4-5.jpg",
+    "sharp": 22
+   },
+   {
+    "title": "File:Omamori - Hibisus, Stars & Stripes.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Omamori_-_Hibisus,_Stars_%26_Stripes.jpg",
+    "width": 1605,
+    "height": 1065,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Igor1045",
+    "description": "Omamori - Hibiscus Traffic Sfety, Hibiscus Personal protection and Stars and Stripes Personal Protection",
+    "file": "4-6.jpg",
+    "sharp": 50
+   },
+   {
+    "title": "File:Omamori of Dazaifu Tenman-gu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Omamori_of_Dazaifu_Tenman-gu.jpg",
+    "width": 640,
+    "height": 480,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Kanko*",
+    "description": "The good luck charms for various types of wish and circumstance on sale at one of the most famous of shrines, the Tenmangu shrine in Dazaifu, Fukuoka. The pencils in the centre are said to be good for those taking exams, since one is more likely to get a higher score.",
+    "file": "4-7.jpg",
+    "sharp": 58
+   },
+   {
+    "title": "File:Omamori vending machine.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Omamori_vending_machine.jpg",
+    "width": 1664,
+    "height": 2496,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Corpse Reviver",
+    "description": "姫路市内で撮影した写真。 お守りの自動販売機。",
+    "file": "4-8.jpg",
+    "sharp": 21
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "古札納所",
+  "results": [
+   {
+    "title": "File:皇大神宮古札納所.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE%E5%8F%A4%E6%9C%AD%E7%B4%8D%E6%89%80.jpg",
+    "width": 3060,
+    "height": 2384,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "教派研究 (Sectarian research)",
+    "description": "Place to return the old Ofuda in Naiku of Ise Grand Shrine.",
+    "file": "5-1.jpg",
+    "sharp": 41
+   },
+   {
+    "title": "File:古札納所（白山神社）.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%8F%A4%E6%9C%AD%E7%B4%8D%E6%89%80%EF%BC%88%E7%99%BD%E5%B1%B1%E7%A5%9E%E7%A4%BE%EF%BC%89.jpg",
+    "width": 2048,
+    "height": 2731,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "KKPCW",
+    "description": "愛知県春日井市白山町にある白山神社の古札納所。",
+    "file": "5-2.jpg",
+    "sharp": 26
+   },
+   {
+    "title": "File:小津神社-神符古札納所.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E6%B4%A5%E7%A5%9E%E7%A4%BE-%E7%A5%9E%E7%AC%A6%E5%8F%A4%E6%9C%AD%E7%B4%8D%E6%89%80.jpg",
+    "width": 2432,
+    "height": 1824,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "運動会プロテインパワー",
+    "description": "小津神社（滋賀県守山市）。神符古札納所。",
+    "file": "5-3.jpg",
+    "sharp": 36
+   },
+   {
+    "title": "File:Library of Sumiyoshi Grand Shrine.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Library_of_Sumiyoshi_Grand_Shrine.jpg",
+    "width": 4017,
+    "height": 3013,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "そらみみ",
+    "description": "住吉大社の御文庫と古札納所",
+    "file": "5-4.jpg",
+    "sharp": 61
+   },
+   {
+    "title": "File:Kosatsu Osamesho Hall in Ko Grand Shrine.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kosatsu_Osamesho_Hall_in_Ko_Grand_Shrine.jpg",
+    "width": 3969,
+    "height": 2977,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "そらみみ",
+    "description": "皇大神宮の古札納所",
+    "file": "5-5.jpg",
+    "sharp": 55
+   },
+   {
+    "title": "File:Nassho Hall for old ofuda in Oasahiko Shrine.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Nassho_Hall_for_old_ofuda_in_Oasahiko_Shrine.JPG",
+    "width": 3201,
+    "height": 2401,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "そらみみ (Soramimi)",
+    "description": "大麻比古神社の古神札納所",
+    "file": "5-6.jpg",
+    "sharp": 50
+   },
+   {
+    "title": "File:Miwa Shrine 20220320 03.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Miwa_Shrine_20220320_03.jpg",
+    "width": 4608,
+    "height": 3072,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "先従隗始",
+    "description": "揖斐郡揖斐川町三輪にある三輪神社。社務所と古札納所。",
+    "file": "5-7.jpg",
+    "sharp": 50
+   },
+   {
+    "title": "File:Dazaifu Tenman-gū 20230225 26.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dazaifu_Tenman-g%C5%AB_20230225_26.jpg",
+    "width": 4608,
+    "height": 3072,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "先従隗始",
+    "description": "太宰府市宰府にある太宰府天満宮。警備員詰所・古札納所。",
+    "file": "5-8.jpg",
+    "sharp": 47
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "どんど焼き",
+  "results": [
+   {
+    "title": "File:どんど焼き.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:%E3%81%A9%E3%82%93%E3%81%A9%E7%84%BC%E3%81%8D.JPG",
+    "width": 1152,
+    "height": 864,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "田頭寛",
+    "description": "どんど焼き",
+    "file": "6-1.jpg",
+    "sharp": 49
+   },
+   {
+    "title": "File:信州中野市一栗竹どんど焼き.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E4%BF%A1%E5%B7%9E%E4%B8%AD%E9%87%8E%E5%B8%82%E4%B8%80%E6%A0%97%E7%AB%B9%E3%81%A9%E3%82%93%E3%81%A9%E7%84%BC%E3%81%8D.jpg",
+    "width": 3456,
+    "height": 5184,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "黒崎一男",
+    "description": "毎年、八ヶ郷用水取入れ口にある夜間瀬川水防小屋横で一本木・栗和田・竹原地区の有志によりドンドン焼き行われています。ここは農林水産省の疏水百選・八ヶ郷用水（長野県）で「八ヶ郷用水」水土里の路ウォーキングコースとして紹介されています・https://www.maff.go.jp/j/nousin/sekkei/midori/m_walk/course3/044yat/index.html",
+    "file": "6-2.jpg",
+    "sharp": 43
+   },
+   {
+    "title": "File:どんど焼き2009年１月 - panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E3%81%A9%E3%82%93%E3%81%A9%E7%84%BC%E3%81%8D2009%E5%B9%B4%EF%BC%91%E6%9C%88_-_panoramio.jpg",
+    "width": 2048,
+    "height": 1536,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "hasano_jp",
+    "description": "どんど焼き2009年１月",
+    "file": "6-3.jpg",
+    "sharp": 32
+   },
+   {
+    "title": "File:Donto19.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Donto19.JPG",
+    "width": 1600,
+    "height": 1200,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Jnn",
+    "description": "どんと 兵庫県たつの市にて",
+    "file": "6-4.jpg",
+    "sharp": 20
+   },
+   {
+    "title": "File:多摩市にある諏訪神社のどんど焼き140117.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%9A%E6%91%A9%E5%B8%82%E3%81%AB%E3%81%82%E3%82%8B%E8%AB%8F%E8%A8%AA%E7%A5%9E%E7%A4%BE%E3%81%AE%E3%81%A9%E3%82%93%E3%81%A9%E7%84%BC%E3%81%8D140117.jpg",
+    "width": 2592,
+    "height": 1944,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Konaine",
+    "description": "多摩市にある諏訪神社のどんど焼き（2014/01/17撮影）",
+    "file": "6-5.jpg",
+    "sharp": 29
+   },
+   {
+    "title": "File:調布市佐須町のどんど焼きの前日 - panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E8%AA%BF%E5%B8%83%E5%B8%82%E4%BD%90%E9%A0%88%E7%94%BA%E3%81%AE%E3%81%A9%E3%82%93%E3%81%A9%E7%84%BC%E3%81%8D%E3%81%AE%E5%89%8D%E6%97%A5_-_panoramio.jpg",
+    "width": 1936,
+    "height": 2592,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Hiroyuki Sato",
+    "description": "調布市佐須町のどんど焼きの前日",
+    "file": "6-6.jpg",
+    "sharp": 20
+   },
+   {
+    "title": "File:留辺蘂神社 どんど焼き.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E7%95%99%E8%BE%BA%E8%98%82%E7%A5%9E%E7%A4%BE_%E3%81%A9%E3%82%93%E3%81%A9%E7%84%BC%E3%81%8D.jpg",
+    "width": 4160,
+    "height": 3120,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "田頭寛",
+    "description": "留辺蘂神社 どんど焼き",
+    "file": "6-7.jpg",
+    "sharp": 35
+   },
+   {
+    "title": "File:大須観音のどんど焼きの準備IMG 20220107 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E9%A0%88%E8%A6%B3%E9%9F%B3%E3%81%AE%E3%81%A9%E3%82%93%E3%81%A9%E7%84%BC%E3%81%8D%E3%81%AE%E6%BA%96%E5%82%99IMG_20220107_01.jpg",
+    "width": 2160,
+    "height": 3840,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "経済特区",
+    "description": "大須観音のどんど焼きの準備の画像",
+    "file": "6-8.jpg",
+    "sharp": 59
+   }
+  ]
+ },
+ {
+  "k": 7,
+  "query": "神棚",
+  "results": [
+   {
+    "title": "File:Megurotei Kamidana-1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Megurotei_Kamidana-1.jpg",
+    "width": 3696,
+    "height": 2448,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "ゑぬぽい",
+    "description": "目黒邸の神棚",
+    "file": "7-1.jpg",
+    "sharp": 29
+   },
+   {
+    "title": "File:Typical-kamidana-tokyoarea-2017-12-22.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Typical-kamidana-tokyoarea-2017-12-22.jpg",
+    "width": 3682,
+    "height": 3238,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Nesnad",
+    "description": "Kamidana (神棚)",
+    "file": "7-2.jpg",
+    "sharp": 21
+   },
+   {
+    "title": "File:Kamidana for sale at Hakata.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kamidana_for_sale_at_Hakata.jpg",
+    "width": 4032,
+    "height": 3024,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Immanuelle",
+    "description": "Photo taken in Kyushu of an unknown location",
+    "file": "7-3.jpg",
+    "sharp": 32
+   },
+   {
+    "title": "File:Kamidana for sale 2022 Dec 11 05-19PM.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kamidana_for_sale_2022_Dec_11_05-19PM.jpeg",
+    "width": 4032,
+    "height": 3024,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Nesnad",
+    "description": "神棚 (Kamidana)",
+    "file": "7-4.jpg",
+    "sharp": 29
+   },
+   {
+    "title": "File:Ikoidou-kamidana.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ikoidou-kamidana.jpg",
+    "width": 5184,
+    "height": 3888,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "melvil",
+    "description": "憩亭の神棚。広島県府中市中須町",
+    "file": "7-5.jpg",
+    "sharp": 23
+   },
+   {
+    "title": "File:神棚に飾られただるま - 江戸東京たてもの園で撮影 Pcs34560 IMG1773.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E7%A5%9E%E6%A3%9A%E3%81%AB%E9%A3%BE%E3%82%89%E3%82%8C%E3%81%9F%E3%81%A0%E3%82%8B%E3%81%BE_-_%E6%B1%9F%E6%88%B8%E6%9D%B1%E4%BA%AC%E3%81%9F%E3%81%A6%E3%82%82%E3%81%AE%E5%9C%92%E3%81%A7%E6%92%AE%E5%BD%B1_Pcs34560_IMG1773.jpg",
+    "width": 5472,
+    "height": 3648,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "pcs34560",
+    "description": "神棚に飾られただるま. 江戸東京たてもの園で撮影.",
+    "file": "7-6.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "File:Kamidana - Kanagawa 2026 April 26.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kamidana_-_Kanagawa_2026_April_26.jpg",
+    "width": 3121,
+    "height": 1830,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Nesnad",
+    "description": "Kamidana",
+    "file": "7-7.jpg",
+    "sharp": 33
+   },
+   {
+    "title": "File:Kamidana2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kamidana2.jpg",
+    "width": 1600,
+    "height": 1200,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Leongboy1",
+    "description": "A personal Kamidana",
+    "file": "7-8.jpg",
+    "sharp": 20
+   }
+  ]
+ },
+ {
+  "k": 8,
+  "query": "御札 神棚",
+  "results": []
+ },
+ {
+  "k": 9,
+  "query": "日本の寺院 本堂",
+  "results": []
+ },
+ {
+  "k": 10,
+  "query": "神社 授与所",
+  "results": [
+   {
+    "title": "File:猿田彦神社 - 授与所.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E7%8C%BF%E7%94%B0%E5%BD%A6%E7%A5%9E%E7%A4%BE_-_%E6%8E%88%E4%B8%8E%E6%89%80.jpg",
+    "width": 4128,
+    "height": 3096,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Yanajin33",
+    "description": "猿田彦神社 - 授与所",
+    "file": "10-1.jpg",
+    "sharp": 28
+   },
+   {
+    "title": "File:常磐神社の授与所.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%B8%B8%E7%A3%90%E7%A5%9E%E7%A4%BE%E3%81%AE%E6%8E%88%E4%B8%8E%E6%89%80.jpg",
+    "width": 6000,
+    "height": 4000,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "AT@wiki",
+    "description": "IMG_6771",
+    "file": "10-2.jpg",
+    "sharp": 49
+   },
+   {
+    "title": "File:浅間神社の授与所.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E6%B5%85%E9%96%93%E7%A5%9E%E7%A4%BE%E3%81%AE%E6%8E%88%E4%B8%8E%E6%89%80.jpg",
+    "width": 6000,
+    "height": 4000,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "AT@wiki",
+    "description": "浅間神社の授与所",
+    "file": "10-3.jpg",
+    "sharp": 49
+   },
+   {
+    "title": "File:岩木山神社 守札授与所.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%B2%A9%E6%9C%A8%E5%B1%B1%E7%A5%9E%E7%A4%BE_%E5%AE%88%E6%9C%AD%E6%8E%88%E4%B8%8E%E6%89%80.jpg",
+    "width": 6000,
+    "height": 4000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "AT@wiki",
+    "description": "岩木山神社 守札授与所",
+    "file": "10-4.jpg",
+    "sharp": 48
+   },
+   {
+    "title": "File:御上神社 社務所 授与所 祈祷受付.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%BE%A1%E4%B8%8A%E7%A5%9E%E7%A4%BE_%E7%A4%BE%E5%8B%99%E6%89%80_%E6%8E%88%E4%B8%8E%E6%89%80_%E7%A5%88%E7%A5%B7%E5%8F%97%E4%BB%98.jpg",
+    "width": 6000,
+    "height": 4000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "AT@wiki",
+    "description": "御上神社 社務所 授与所 祈祷受付",
+    "file": "10-5.jpg",
+    "sharp": 44
+   },
+   {
+    "title": "File:長田神社 神符授与所及び附属屋.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E9%95%B7%E7%94%B0%E7%A5%9E%E7%A4%BE_%E7%A5%9E%E7%AC%A6%E6%8E%88%E4%B8%8E%E6%89%80%E5%8F%8A%E3%81%B3%E9%99%84%E5%B1%9E%E5%B1%8B.jpg",
+    "width": 6000,
+    "height": 4000,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "AT@wiki",
+    "description": "長田神社 神符授与所及び附属屋",
+    "file": "10-6.jpg",
+    "sharp": 49
+   },
+   {
+    "title": "File:白山神社（春日井市）の神符守札授与所.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E5%B1%B1%E7%A5%9E%E7%A4%BE%EF%BC%88%E6%98%A5%E6%97%A5%E4%BA%95%E5%B8%82%EF%BC%89%E3%81%AE%E7%A5%9E%E7%AC%A6%E5%AE%88%E6%9C%AD%E6%8E%88%E4%B8%8E%E6%89%80.jpg",
+    "width": 3648,
+    "height": 2736,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "KKPCW",
+    "description": "愛知県春日井市にある白山神社の神符守札授与所。",
+    "file": "10-7.jpg",
+    "sharp": 37
+   },
+   {
+    "title": "File:来宮神社の御神札・御守り授与所.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E6%9D%A5%E5%AE%AE%E7%A5%9E%E7%A4%BE%E3%81%AE%E5%BE%A1%E7%A5%9E%E6%9C%AD%E3%83%BB%E5%BE%A1%E5%AE%88%E3%82%8A%E6%8E%88%E4%B8%8E%E6%89%80.jpg",
+    "width": 6000,
+    "height": 4000,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "AT@wiki",
+    "description": "IMG_7356",
+    "file": "10-8.jpg",
+    "sharp": 26
+   }
+  ]
+ }
+]

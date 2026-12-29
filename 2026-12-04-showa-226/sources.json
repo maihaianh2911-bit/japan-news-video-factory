@@ -1,0 +1,414 @@
+{
+  "demo": false,
+  "duration_seconds": 64.05,
+  "release": {
+    "url": "",
+    "published": "2026-12-05",
+    "publisher": "本庄繁『本庄日記』、鈴木貫太郎『鈴木貫太郎自伝』ほか",
+    "title": "二・二六事件「自ら近衛師団を率いる」と言った昭和天皇"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "dress-uniform-portrait.jpg",
+      "creator": "Unknown authorUnknown author / Public domain",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://note.com/tyuio_2015/n/nca796f6adbff",
+      "title": "今日は何の日】7月28日｜中学受験塾講師の頭の中",
+      "creator": "note.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.sankei.com/article/20260222-6JSHPYOWZRBHRCW25RBYVTT6T4/",
+      "title": "昭和11年二・二六事件 異常気象の中で起きたクーデター、日本は ...",
+      "creator": "sankei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://digital.kyodonews.jp/static/feature_226/index.html",
+      "title": "二・二六事件】世紀のクーデターはなぜ失敗したか",
+      "creator": "digital.kyodonews.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kantar%C5%8D_Suzuki_1931.jpg",
+      "title": "Kantarō Suzuki 1931.jpg",
+      "creator": "Agence de presse Meurisse",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.tokyo-np.co.jp/article/293112",
+      "title": "鈴木貫太郎の事績伝えたい 少年期過ごし、終戦時の首相に 前橋市 ...",
+      "creator": "tokyo-np.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shigeru_Honjo,_genera%C5%82.jpg",
+      "title": "Shigeru Honjo, generał.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Lt_Nibu_Masatada_Rebels_Feb_26_Incident_1936.png",
+      "title": "Lt Nibu Masatada Rebels Feb 26 Incident 1936.png",
+      "creator": "Chosakai (?)",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "1930s-uniform-portrait-close.jpg",
+      "creator": "jp.wsj.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Korekiyo_Takahashi_2.jpg",
+      "title": "Korekiyo Takahashi 2.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Makoto_Saito_2.jpg",
+      "title": "Makoto Saito 2.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://aucview.aucfan.com/yahoo/r1236269351/",
+      "title": "JJ-7746 昭和天皇 軍服 軍装 勲章 皇太子 皇族 皇室 天皇 宮家 ...",
+      "creator": "aucview.aucfan.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:226_Imperial_Command.jpg",
+      "title": "226 Imperial Command.jpg",
+      "creator": "Prince Kan'in Kotohito",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Balloon_with_the_message_to_the_rebelion_in_2%E3%83%BB26_Incident_-_1936_-_Kageyama_K%C5%8Dy%C5%8D.png",
+      "title": "Balloon with the message to the rebelion in 2・26 Incident - 1936 - Kageyama Kōyō.png",
+      "creator": "Kageyama Kōyō (ja)",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:226_Returning_Troops.JPG",
+      "title": "226 Returning Troops.JPG",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kantaro_Suzuki_c._1944.jpg",
+      "title": "Kantaro Suzuki c. 1944.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.yomiuri.co.jp/sengo/war-responsibility/chapter4/chapter4-9.html",
+      "title": "鈴木貫太郎内閣の発足 昭和天皇の信認が厚い海軍大将 : 読売新聞",
+      "creator": "yomiuri.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://mainichi.jp/articles/20240424/ddl/k13/010/005000c",
+      "title": "永遠の平和」二度 命かけ終戦遂げる 鈴木貫太郎元首相の逝去直前 ...",
+      "creator": "mainichi.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.nikkan-gendai.com/articles/view/news/340810",
+      "title": "鈴木貫太郎首相はポツダム宣言を「黙殺するだけ」と答えた｜日刊 ...",
+      "creator": "nikkan-gendai.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kantaro_Suzuki_suit.jpg",
+      "title": "Kantaro Suzuki suit.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "一度の激怒",
+      "headline": "生涯で一度の\n激怒",
+      "lines": [
+        "穏やかだった昭和天皇が、生涯でただ一度だけ激怒したのは、信頼していた老臣たちが銃で撃たれた朝でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Mở đầu: chân dung Thiên hoàng Chiêu Hòa thập niên 1930 nét mặt rõ ở nửa trên; tiếp theo là Thị tùng trưởng Suzuki Kantarō.",
+      "era": "1936年",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://note.com/tyuio_2015/n/nca796f6adbff"
+      ]
+    },
+    {
+      "label": "雪の反乱",
+      "headline": "雪の東京を襲った\n千四百人の兵",
+      "lines": [
+        "1936年2月26日、雪の東京で千四百人もの若い兵士が反乱を起こし、重臣たちの屋敷を襲います。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "せんきゅうひゃくさんじゅうろくねんにがつにじゅうろくにち、ゆきのとうきょうでせんよんひゃくにんものわかいへいしがはんらんをおこし、じゅうしんたちのやしきをおそいます。"
+      ],
+      "cut": "hard",
+      "why": "Binh lính nổi loạn cầm súng giữa tuyết trắng Tokyo sáng 26/2/1936 và cảnh bao vây dinh thự.",
+      "era": "1936年2月26日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.sankei.com/article/20260222-6JSHPYOWZRBHRCW25RBYVTT6T4/",
+      "image_urls": [
+        "https://www.sankei.com/article/20260222-6JSHPYOWZRBHRCW25RBYVTT6T4/",
+        "https://digital.kyodonews.jp/static/feature_226/index.html"
+      ]
+    },
+    {
+      "label": "鈴木貫太郎と妻",
+      "headline": "四発の銃弾と\n身を挺した妻",
+      "lines": [
+        "侍従長の鈴木貫太郎も四発の銃弾を浴びて倒れ、妻が身を挺して、とどめの一撃だけを食い止めました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "じじゅうちょうのすずきかんたろうもよんぱつのじゅうだんをあびてたおれ、つまがみをていして、とどめのいちげきだけをくいとめました。"
+      ],
+      "cut": "flash",
+      "why": "Cú giật cận mặt Thị tùng trưởng Suzuki khi trúng 4 phát đạn; rồi ảnh vợ chồng ông Suzuki và bà Taka.",
+      "era": "1936年2月26日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Kantar%C5%8D_Suzuki_1931.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kantar%C5%8D_Suzuki_1931.jpg",
+        "https://www.tokyo-np.co.jp/article/293112"
+      ]
+    },
+    {
+      "label": "陸軍のかばい立て",
+      "headline": "反乱軍をかばう\n陸軍首脳",
+      "lines": [
+        "ところが宮中へ来た陸軍の首脳は、反乱軍を責めるどころか、「国を思う気持ちは認めてほしい」とかばい始めたのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "slide",
+      "why": "Thị tùng Vũ quan trưởng Honjō Shigeru vào cung tâu bày và đội quân nổi loạn mà phe lục quân bênh vực.",
+      "era": "宮中",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Shigeru_Honjo,_genera%C5%82.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Shigeru_Honjo,_genera%C5%82.jpg",
+        "https://commons.wikimedia.org/wiki/File:Lt_Nibu_Masatada_Rebels_Feb_26_Incident_1936.png"
+      ]
+    },
+    {
+      "label": "真綿で首を",
+      "headline": "真綿でわたしの\n首を締めるのか",
+      "lines": [
+        "その瞬間、三十四歳の天皇は、陸軍大臣をまっすぐ見据えて言い放ちました。",
+        "「わたしが最も信頼する老臣を倒すのは、真綿でわたしの首を締めるのと同じだ」。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そのしゅんかん、さんじゅうよんさいのてんのうは、りくぐんだいじんをまっすぐみすえていいはなちました。",
+        "「わたしが最も信頼する老臣を倒すのは、真綿でわたしの首を締めるのと同じだ」。"
+      ],
+      "cut": "fade",
+      "why": "Cận mặt Thiên hoàng 34 tuổi nghiêm nghị, tiếp nối bằng chân dung hai trọng thần Takahashi Korekiyo và Saitō Makoto bị sát hại.",
+      "era": "34歳の天皇",
+      "quotes": [
+        1
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Korekiyo_Takahashi_2.jpg",
+        "https://commons.wikimedia.org/wiki/File:Makoto_Saito_2.jpg"
+      ]
+    },
+    {
+      "label": "自ら鎮圧へ",
+      "headline": "自ら近衛師団を\n率いて行く",
+      "lines": [
+        "それでも軍が討伐をためらうと、天皇はさらに言い切ります。",
+        "「それなら、わたしが自ら近衛師団を率いて鎮圧に行く」。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "それでも軍が討伐をためらうと、天皇はさらに言い切ります。",
+        "「それなら、わたしがみずからこのえしだんをひきいてちんあつにいく」。"
+      ],
+      "cut": "flash",
+      "why": "Thiên hoàng trong quân phục dứt khoát tuyên bố tự dẫn Sư đoàn Cận vệ, rồi văn bản Phụng sắc mệnh lệnh dẹp loạn.",
+      "era": "1936年2月",
+      "quotes": [
+        1
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://aucview.aucfan.com/yahoo/r1236269351/",
+      "image_urls": [
+        "https://aucview.aucfan.com/yahoo/r1236269351/",
+        "https://commons.wikimedia.org/wiki/File:226_Imperial_Command.jpg"
+      ]
+    },
+    {
+      "label": "四日で鎮圧",
+      "headline": "わずか四日で\n崩れ去った反乱",
+      "lines": [
+        "その気迫に押されて軍は動き出し、反乱はわずか四日で崩れ去りました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そのきはくにおされてぐんはうごきだし、はんらんはわずかよっかでくずれさりました。"
+      ],
+      "cut": "slide",
+      "why": "Khinh khí cầu treo biểu ngữ 'Sắc mệnh đã ban, chớ chống quân kỳ' trên bầu trời Tokyo và cảnh quân nổi loạn hạ vũ khí quay về.",
+      "era": "1936年2月29日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Balloon_with_the_message_to_the_rebelion_in_2%E3%83%BB26_Incident_-_1936_-_Kageyama_K%C5%8Dy%C5%8D.png",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Balloon_with_the_message_to_the_rebelion_in_2%E3%83%BB26_Incident_-_1936_-_Kageyama_K%C5%8Dy%C5%8D.png",
+        "https://commons.wikimedia.org/wiki/File:226_Returning_Troops.JPG"
+      ]
+    },
+    {
+      "label": "九年後の総理",
+      "headline": "銃弾を胸に残した\n七十七歳の首相",
+      "lines": [
+        "それから九年後の夏、敗戦の瀬戸際で、天皇が総理大臣に呼び戻した人物がいます。",
+        "あの雪の朝に撃ち込まれた銃弾を胸に残したまま、七十七歳で立ち上がった鈴木貫太郎でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "それからきゅうねんごのなつ、はいせんのせとぎわで、てんのうがそうりだいじんによびもどしたじんぶつがいます。",
+        "あのゆきのあさにうちこまれたじゅうだんをむねにのこしたまま、ななじゅうななさいでたちあがったすずきかんたろうでした。"
+      ],
+      "cut": "dip",
+      "why": "Chuyển 9 năm sau (1945): Suzuki Kantarō tuổi 77 nhận chức Thủ tướng, ra mắt nội các và ngồi xe công vụ đi họp kết thúc chiến tranh.",
+      "era": "1945年 夏",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Kantaro_Suzuki_c._1944.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kantaro_Suzuki_c._1944.jpg",
+        "https://www.yomiuri.co.jp/sengo/war-responsibility/chapter4/chapter4-9.html",
+        "https://mainichi.jp/articles/20240424/ddl/k13/010/005000c"
+      ]
+    },
+    {
+      "label": "地下の防空壕",
+      "headline": "天皇のすぐ隣に\n座っていた老臣",
+      "lines": [
+        "終戦を決める地下の防空壕で、天皇のすぐ隣に座っていたのは、あの日、天皇が怒りで守り抜いた老臣でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "zoom",
+      "why": "Bàn họp nội các thời khắc quyết định đầu hàng và chân dung vị lão thần Suzuki Kantarō mà Thiên hoàng từng bảo vệ năm xưa.",
+      "era": "1945年8月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.nikkan-gendai.com/articles/view/news/340810",
+      "image_urls": [
+        "https://www.nikkan-gendai.com/articles/view/news/340810",
+        "https://commons.wikimedia.org/wiki/File:Kantaro_Suzuki_suit.jpg"
+      ]
+    }
+  ]
+}

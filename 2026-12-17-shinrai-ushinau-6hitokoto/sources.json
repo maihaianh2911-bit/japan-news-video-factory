@@ -1,0 +1,142 @@
+{
+  "demo": false,
+  "duration_seconds": 69.11,
+  "release": {
+    "url": "",
+    "published": "2026-12-17",
+    "publisher": "",
+    "title": "どんなに仲が良くても、一瞬で信頼を失う6つの一言"
+  },
+  "photos": [],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "",
+      "lines": [
+        "人は悪意のある言葉より、「親しさ」に甘えた何気ない一言で静かに心を閉ざす。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "1と2",
+      "headline": "",
+      "lines": [
+        "1つ目、「悪気はないんだけど」と前置きして傷つける言葉だ。",
+        "その一言は配慮ではなく、自分が悪者にならないための言い訳に聞こえる。",
+        "2つ目、「ここだけの話だけど」と誰かの秘密を話すのは控えよう。",
+        "他の人の秘密を漏らす人には、誰も自分の本音を預けられなくなる。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "1つ目、「悪気はないんだけど」と前置きして傷つける言葉だ。",
+        "その一言は配慮ではなく、自分が悪者にならないための言い訳に聞こえる。",
+        "2つ目、「ここだけの話だけど」と誰かの秘密を話すのは控えよう。",
+        "ほかのひとの秘密を漏らす人には、誰も自分の本音を預けられなくなる。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "3と4",
+      "headline": "",
+      "lines": [
+        "3つ目、「前にも言ったよね？」と人前で上から見下ろす一言だ。",
+        "正しさよりも先に誇りを傷つけられた記憶は、何年経っても消えない。",
+        "4つ目、「暇そうで羨ましいね」と相手の暮らしを軽く見る言葉だ。",
+        "穏やかな日常の裏にも、口に出さない苦労と努力が隠れている。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "5と6",
+      "headline": "",
+      "lines": [
+        "5つ目、「冗談だよ、怒った？」と傷ついた側を悪者にするのはやめよう。",
+        "笑えない冗談のあとに必要なのは、ごまかしではなく「ごめん」の一言だ。",
+        "そして最も深い溝を作る6つ目は、「どうせ言っても分からない」と突き放すことだ。",
+        "理解し合うことを諦めた瞬間、どれほど長い付き合いでも心の扉は閉じてしまう。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "本音と核心",
+      "headline": "",
+      "lines": [
+        "気づいただろうか。",
+        "6つとも、「親しいから許される」という小さな甘えから生まれている。",
+        "大人の信頼が長く続くのは、近づきすぎず敬意の距離を守れる関係だ。",
+        "大切な人が話してくれた時は、「話してくれてありがとう」と受け止めてみよう。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "demo": false,
+  "duration_seconds": 76.03,
+  "release": {
+    "url": "",
+    "published": "2026-12-29",
+    "publisher": "宗像大社『沖ノ島祭祀遺跡調査報告書』・文化庁世界文化遺産「『神宿る島』宗像・沖ノ島と関連遺産群」史料",
+    "title": "世界遺産なのに一般人は立ち入り禁止…小石ひとつ持ち帰れない禁足地「沖ノ島」と約8万点の国宝"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Okinoshima_viewing_01.jpg",
+      "title": "Okinoshima viewing 01.jpg",
+      "creator": "Indiana jo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_08.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_07.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_09.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Yamanokami_Site_(Sakurai),_iwakura.jpg",
+      "title": "Yamanokami Site (Sakurai), iwakura.jpg",
+      "creator": "Saigen Jiro",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_10.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_11.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:World_Heritage_Okitsumiya,_Okinoshima.jpg",
+      "title": "World Heritage Okitsumiya, Okinoshima.jpg",
+      "creator": "Indiana jo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_12.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_13.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Munakata-taisha_ryutou.jpg",
+      "title": "Munakata-taisha ryutou.jpg",
+      "creator": "Tsuyoshi chiba",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Mirror_with_triangular_rim_and_dragon_and_tiger_design,_11_of_12,_Japan,_Kofun_period,_200s-300s_AD,_bronze_-_Tokyo_National_Museum_-_Tokyo,_Japan_-_DSC09185.jpg",
+      "title": "Mirror with triangular rim and dragon and tiger design, 11 of 12, Japan, Kofun period, 200s-300s AD, bronze - Tokyo National Museum - Tokyo, Japan - DSC09185.jpg",
+      "creator": "Daderot",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Okinoshima_small_island_%26_rocks_03.jpg",
+      "title": "Okinoshima small island & rocks 03.jpg",
+      "creator": "Indiana jo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Okinashima_from_iki.jpg",
+      "title": "Okinashima from iki.jpg",
+      "creator": "Tsuyoshi chiba",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "上陸禁止の世界遺産",
+      "headline": "上陸禁止の世界遺産",
+      "lines": [
+        "世界遺産なのに一般人は立ち入り禁止、小石ひとつ持ち帰れない禁足地がある。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "せかいいさんなのにいっぱんじんはたちいりきんし、こいしひとつもちかえれないきんそくちがある。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "島そのものが御神体",
+      "headline": "女人禁制と毎朝の禊",
+      "lines": [
+        "九州から約60キロの玄界灘に浮かぶ、宗像大社・沖津宮の沖ノ島だ。",
+        "島そのものが御神体とされ、渡れるのは10日交代で一人だけ詰める神職のみ。",
+        "その神職すら、そのまま森へは入れない。",
+        "毎朝すべての衣を脱ぎ、冷たい海で身を清める「禊」が課されるのだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "きゅうしゅうからやくろくじっきろのげんかいなだにうかぶ、むなかたたいしゃ、おきつぐうのおきのしまだ。",
+        "しまそのものがごしんたいとされ、わたれるのはとおかこうたいでひとりだけつめるしんしょくのみ。",
+        "そのしんしょくすら、そのままもりへははいれない。",
+        "まいあさすべてのころもをぬぎ、つめたいうみでみをきよめる、みそぎがかされるのだ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Okinoshima_viewing_01.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Okinoshima_viewing_01.jpg",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "一木一草一石と不言様",
+      "headline": "一木一草一石と不言様",
+      "lines": [
+        "島を縛るのは、1000年続く二つの絶対の掟だ。",
+        "枝一本、草一本、石ひとつ外へ持ち出せない「一木一草一石」の誓い。",
+        "そして島で見聞きした一切を口外すれば祟りを受けると恐れられた「不言様」の戒めである。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しまをしばるのは、せんねんつづくふたつのぜったいのおきてだ。",
+        "えだいっぽん、くさいっぽん、いしひとつそとへもちだせない、いちぼくいっそういっせきのちかい。",
+        "そしてしまでみききしたいっさいをこうがいすればたたりをうけるとおそれられた、おいわずさまのいましめである。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Yamanokami_Site_(Sakurai),_iwakura.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "1954年調査と岩の上の黄金",
+      "headline": "1954年調査と岩の上の黄金",
+      "lines": [
+        "1954年、初の学術調査が入った日、研究者たちは巨岩の前で息を呑んだ。",
+        "4世紀に捧げられた純金の指輪や銅鏡が、土にも埋まらず岩の上にむき出しで眠っていたのだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "せんきゅうひゃくごじゅうよねん、はつのがくじゅつちょうさがはいったひ、けんきゅうしゃたちはきょがんのまえでいきをのんだ。",
+        "よんせいきにささげられたじゅんきんのゆびわやどうきょうが、つちにもうまらずいわのうえにむきだしでねむっていたのだ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:World_Heritage_Okitsumiya,_Okinoshima.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "8万点の国宝・海の正倉院",
+      "headline": "8万点の国宝・海の正倉院",
+      "lines": [
+        "1000年もの間、嵐で漂着した船乗りさえ神の祟りを恐れて黄金に指一本触れなかった。",
+        "見つかった約8万点の神宝はすべて国宝となり、「海の正倉院」と称される。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "せんねんものあいだ、あらしでひょうちゃくしたふなのりさえかみのたたりをおそれておうごんにゆびいっぽんふれなかった。",
+        "みつかったやくはちまんてんのしんぽうはすべてこくほうとなり、うみのしょうそういんとしょうされる。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Munakata-taisha_ryutou.jpg",
+        "https://commons.wikimedia.org/wiki/File:Mirror_with_triangular_rim_and_dragon_and_tiger_design,_11_of_12,_Japan,_Kofun_period,_200s-300s_AD,_bronze_-_Tokyo_National_Museum_-_Tokyo,_Japan_-_DSC09185.jpg"
+      ]
+    },
+    {
+      "label": "一般参拝廃止と神の領域",
+      "headline": "一般参拝廃止と神の領域",
+      "lines": [
+        "2017年の世界遺産登録後、宗像大社は年1回の一般参拝すら永久に廃止した。",
+        "観光の波を断ち切った絶海の孤島で、今もたった一人の神職が神の領域を守り続けている。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "にせんじゅうななねんのせかいいさんとうろくご、むなかたたいしゃはねんいっかいのいっぱんさんぱいすらえいきゅうにはいしした。",
+        "かんこうのなみをたちきったぜっかいのことうで、いまもたったひとりのしんしょくがかみのりょういきをまもりつづけている。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Okinoshima_small_island_%26_rocks_03.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Okinoshima_small_island_%26_rocks_03.jpg",
+        "https://commons.wikimedia.org/wiki/File:Okinashima_from_iki.jpg"
+      ]
+    }
+  ]
+}

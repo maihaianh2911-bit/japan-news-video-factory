@@ -1,0 +1,243 @@
+{
+  "demo": false,
+  "duration_seconds": 62.66,
+  "release": {
+    "url": "",
+    "published": "2026-12-14",
+    "publisher": "",
+    "title": "「そなたの首をチョンと切るぞ」童謡『てるてる坊主』から消された3番の歌詞と本当の由来"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "washi_teruteru.jpg",
+      "creator": "イメージ図（昔ばなし裏録）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Farmhouse_of_Yoshino_Family_20130323-08.jpg",
+      "title": "Farmhouse of Yoshino Family 20130323-08.jpg",
+      "creator": "Kentaro Ohno",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "washi_suzu_sake.jpg",
+      "creator": "イメージ図（昔ばなし裏録）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "washi_hasami_kage.jpg",
+      "creator": "イメージ図（昔ばなし裏録）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "washi_monk.jpg",
+      "creator": "イメージ図（昔ばなし裏録）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Teruterubozu_Sugae_Masumi.jpg",
+      "title": "Teruterubozu Sugae Masumi.jpg",
+      "creator": "菅江真澄",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "washi_tonosama_hare.jpg",
+      "creator": "イメージ図（昔ばなし裏録）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "washi_fude_kao.jpg",
+      "creator": "イメージ図（昔ばなし裏録）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "washi_kawa_nagashi.jpg",
+      "creator": "イメージ図（昔ばなし裏録）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E3%81%A6%E3%82%8B%E3%81%A6%E3%82%8B%E5%9D%8A%E4%B8%BB_(526273199).jpg",
+      "title": "てるてる坊主 (526273199).jpg",
+      "creator": "Jun OHWADA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "消された3番",
+      "headline": "教科書から消された\n『てるてる坊主』3番",
+      "lines": [
+        "「それでも曇って泣いてたら、そなたの首をチョンと切るぞ」——",
+        "誰もが子どもの頃に歌った童謡『てるてる坊主』に、あまりに残酷だとして多くの本から消された3番の歌詞があるのをご存じでしょうか。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "大正10年（1921年）『少女の友』発表（浅原鏡村 作詞）",
+      "say": [
+        "「それでもくもってないてたら、そなたのくびをチョンときるぞ」——",
+        "だれもがこどものころにうたったどうよう『てるてるぼうず』に、あまりにざんこくだとしておおくのほんからけされたさんばんのかしがあるのをごぞんじでしょうか。"
+      ],
+      "cut": "",
+      "why": "雨の軒先に揺れる和紙水墨画と無地のてるてる坊主実写で消された3番の謎を引き込む",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Farmhouse_of_Yoshino_Family_20130323-08.jpg"
+      ]
+    },
+    {
+      "label": "大正10年の原詩",
+      "headline": "甘い褒美の裏にある恐ろしい警告",
+      "lines": [
+        "大正10年に発表された元の歌では、晴れたら「金の鈴」や「甘いお酒」をあげると優しく語りかけます。",
+        "ところが3番になると一転し、もし雨を降らせたら首を切るという恐ろしい脅しに変わるのです。"
+      ],
+      "visual": "photo",
+      "value": "大正10年の原詩",
+      "evidence": "1番：金の鈴｜2番：甘いお酒｜3番：首をチョンと切るぞ",
+      "say": [
+        "たいしょうじゅうねんにはっぴょうされたもとのうたでは、はれたら「きんのすず」や「あまいおさけ」をあげるとやさしくかたりかけます。",
+        "ところがさんばんになるといってんし、もしあめをふらせたらくびをきるというおそろしいおどしにかわるのです。"
+      ],
+      "cut": "fade",
+      "why": "金の鈴と徳利の和紙画からハサミの影が迫る水墨画へ切り替え1・2番と3番の落差を表現",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "僧侶の伝説",
+      "headline": "雨を止められなかったお坊さんの悲劇",
+      "lines": [
+        "その背景には、古くから伝わるある僧侶の悲しい伝説があるといわれています。",
+        "長雨で作物が腐り村人が苦しんでいたとき、一人のお坊さんが「必ず晴れにしてみせる」と経を唱え続けましたが、翌日も雨はやみませんでした。",
+        "怒った殿様はお坊さんの首をはね、白い布に包んで軒先に吊るしたところ、翌朝うそのように晴れ渡ったというのです。"
+      ],
+      "visual": "photo",
+      "value": "日和坊主の伝承",
+      "evidence": "民間伝承：長雨を鎮めるため命を懸けて祈祷した僧侶の物語",
+      "say": [
+        "そのはいけいには、ふるくからつたわるあるそうりょのかなしいでんせつがあるといわれています。",
+        "ながあめでさくもつがくさりむらびとがくるしんでいたとき、ひとりのおぼうさんが「かならずはれにしてみせる」ときょうをとなえつづけましたが、よくじつもあめはやみませんでした。",
+        "おこったとのさまはおぼうさんのくびをはね、しろいぬのにつつんでのきさきにつるしたところ、よくあさうそのようにはれわたったというのです。"
+      ],
+      "cut": "fade",
+      "why": "豪雨の中で祈祷する僧侶の和紙画・古版画・翌朝晴れ渡る軒先の和紙画で伝承を物語る",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Teruterubozu_Sugae_Masumi.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "顔を描かない掟",
+      "headline": "最初から「顔」を描いてはいけない理由",
+      "lines": [
+        "だからこそ本来の作法では、吊るすときに最初から目や口を描いてはいけません。",
+        "先に顔を描くと雨で墨がにじんで泣き顔になり、さらに雨を呼ぶと恐れられたため、見事に晴れたあとでお礼に顔を描いて川へ流すのが習わしでした。"
+      ],
+      "visual": "photo",
+      "value": "本来の作法",
+      "evidence": "作法：無地のまま吊るし、晴れた後にお礼に顔を描いて流す",
+      "say": [
+        "だからこそほんらいのさほうでは、つるすときにさいしょからめやくちをかいてはいけません。",
+        "さきにかおをかくとあめですみがにじんでなきがおになり、さらにあめをよぶとおそれられたため、みごとにはれたあとでおれいにかおをかいてかわへながすのがならわしでした。"
+      ],
+      "cut": "fade",
+      "why": "墨筆と無地の人形の和紙画と晴天の小川へ流す和紙画で本来の習わしを丁寧に伝える",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "逆さ吊り",
+      "headline": "窓辺の人形に宿る\n昔の人々の祈り",
+      "lines": [
+        "何気なく窓辺に吊るしていた可愛らしい白い人形には、天気に命を懸けていた昔の人々の切実な祈りが封じ込められているのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "※頭を下にして逆さに吊るすと雨乞い「ふれふれ坊主」になる",
+      "say": [
+        "なにげなくまどべにつるしていたかわいらしいしろいにんぎょうには、てんきにいのちをかけていたむかしのひとびとのせつじつないのりがふうじこめられているのです。"
+      ],
+      "cut": "fade",
+      "why": "窓辺の白いてるてる坊主の実写で日常の風景と昔の人々の祈りをつなげて余韻を残す",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:%E3%81%A6%E3%82%8B%E3%81%A6%E3%82%8B%E5%9D%8A%E4%B8%BB_(526273199).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:%E3%81%A6%E3%82%8B%E3%81%A6%E3%82%8B%E5%9D%8A%E4%B8%BB_(526273199).jpg"
+      ]
+    }
+  ]
+}

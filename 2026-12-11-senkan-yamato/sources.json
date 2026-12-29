@@ -1,0 +1,539 @@
+{
+  "demo": false,
+  "duration_seconds": 85.63,
+  "release": {
+    "url": "",
+    "published": "2026-12-11",
+    "publisher": "",
+    "title": "世界最大の戦艦は、なぜわずか2時間で沈んだのか"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "hook-yamato-1941.jpg",
+      "creator": "reddit.com (r/WorldOfWarships, colourised by the poster)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "yamato-koshi-1941.jpg",
+      "creator": "x.com (むぎねこ提督 @muginekosikikan, colourised)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Yamato_46cm_bullet.JPG",
+      "title": "Yamato 46cm bullet.JPG",
+      "creator": "メルビル",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "yamato-teihaku.jpg",
+      "creator": "x.com (むぎねこ提督 @muginekosikikan, colourised)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "yamato-kogeki.jpg",
+      "creator": "Wikimedia Commons (U.S. Navy 80-G-320642, public domain)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Explosion_of_the_Japanese_battleship_Yamato,_on_7_April_1945_(NH_62582).jpg",
+      "title": "Explosion of the Japanese battleship Yamato, on 7 April 1945 (NH 62582).jpg",
+      "creator": "Wikimedia Commons",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_battleship_Yamato_fitting_out_at_the_Kure_Naval_Base,_Japan,_20_September_1941_(NH_63433).jpg",
+      "title": "Japanese battleship Yamato fitting out at the Kure Naval Base, Japan, 20 September 1941 (NH 63433).jpg",
+      "creator": "Wikimedia Commons",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://whiteorder.net/battleship-yamato-guide/",
+      "title": "戦艦大和とは｜46cm砲・最期・なぜ最強になれなかったかを解説 ...",
+      "creator": "whiteorder.net",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://jbpress.ismedia.jp/articles/-/85214",
+      "title": "零式」「九九式」「九七式」真珠湾トリオで最古参なのは？昭和12 ...",
+      "creator": "jbpress.ismedia.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kaga_B5N_Pearl_Harbor_departure.jpg",
+      "title": "Kaga B5N Pearl Harbor departure.jpg",
+      "creator": "Not stated",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "truk-yamato-musashi-1943.jpg",
+      "creator": "reddit.com (r/WorldOfWarships, colourised by Irootoko Jr.)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "yamato-musashi-teihaku.jpg",
+      "creator": "reddit r/WarshipPorn",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "yamato-kanjo-shireibu.jpg",
+      "creator": "Wikimedia Commons (public domain)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_aircraft_carrier_Hiryu_adrift_and_burning_on_5_June_1942_(NH_73065).jpg",
+      "title": "Japanese aircraft carrier Hiryu adrift and burning on 5 June 1942 (NH 73065).jpg",
+      "creator": "Special Service Ensign Oniwa Kiyoshi",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:SBD-3_Dauntless_bombers_of_VS-8_over_the_burning_Japanese_cruiser_Mikuma_on_6_June_1942.jpg",
+      "title": "SBD-3 Dauntless bombers of VS-8 over the burning Japanese cruiser Mikuma on 6 June 1942.jpg",
+      "creator": "Scouting Squadron 8 (VS-8), U.S. Navy; The original uploader was Palm dogg at English Wikipedia., 2006-01-30 (first vers",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Corsair_fighter_firing_on_Okinawa.jpg",
+      "title": "Corsair fighter firing on Okinawa.jpg",
+      "creator": "U.S. Marine Corps photo 127-GR-97-126420",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "yamato-kantai-0407.jpg",
+      "creator": "Wikimedia Commons (public domain)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "yamato-kuchikukan-0407.jpg",
+      "creator": "Wikimedia Commons (U.S. Navy 80-G-313714, public domain)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "helldiver.jpg",
+      "creator": "reddit r/WWIIplanes",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "yamato-kogeki-joku.jpg",
+      "creator": "Wikimedia Commons (public domain)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "yamato-kogeki-color.jpg",
+      "creator": "livedoor blog MONOCHROME SPECTER (irootoko_jr, colourised)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Explosion_of_the_Japanese_battleship_Yamato,_7_April_1945_(NH_62584).jpg",
+      "title": "Explosion of the Japanese battleship Yamato, 7 April 1945 (NH 62584).jpg",
+      "creator": "Wikimedia Commons",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "yamato-norikumiin.jpg",
+      "creator": "news.yahoo.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "yamato-shikan.jpg",
+      "creator": "saga-rian.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_battleship_Yamato_underway_during_the_Battle_off_Samar,_25_October_1944_(80-G-48888).jpg",
+      "title": "Japanese battleship Yamato underway during the Battle off Samar, 25 October 1944 (80-G-48888).jpg",
+      "creator": "Wikimedia Commons",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_battleship_Yamato_underway_during_the_Battle_of_the_Sibuyan_Sea,_24_October_1944_(80-G-325953).jpg",
+      "title": "Japanese battleship Yamato underway during the Battle of the Sibuyan Sea, 24 October 1944 (80-G-325953).jpg",
+      "creator": "Wikimedia Commons",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_battleship_Yamato_underway_with_four_destroyers_on_7_April_1945_(L42-09.06.04).jpg",
+      "title": "Japanese battleship Yamato underway with four destroyers on 7 April 1945 (L42-09.06.04).jpg",
+      "creator": "Wikimedia Commons",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_battleship_Yamato_and_her_escorts_steam_towards_Okinawa_on_7_April_1945_(NNAM.1983.046.010.124).jpg",
+      "title": "Japanese battleship Yamato and her escorts steam towards Okinawa on 7 April 1945 (NNAM.1983.046.010.124).jpg",
+      "creator": "Wikimedia Commons",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://wadaphoto.jp/japan/yamato2.htm",
+      "title": "戦艦大和の故郷（大和）",
+      "creator": "wadaphoto.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_battleship_Yamato_explodes,_7_April_1945_(NH_62579).jpg",
+      "title": "Japanese battleship Yamato explodes, 7 April 1945 (NH 62579).jpg",
+      "creator": "Wikimedia Commons",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.constec.co.jp/news/technical/10116",
+      "title": "戦艦大和慰霊塔（犬田布岬慰霊塔） 老朽化調査から改修工事まで ...",
+      "creator": "constec.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "Chopin, Nocturne in C-sharp minor, Op. Posth.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chopin,_Nocturne_in_C-sharp_minor,_Op._Posth.ogg",
+    "creator": "Frédéric Chopin",
+    "license": "CC BY 3.0"
+  },
+  "scenes": [
+    {
+      "label": "戦艦大和",
+      "headline": "世界最大の戦艦は\nなぜわずか2時間で沈んだのか",
+      "lines": [
+        "1941年、日本は世界最大の戦艦を完成させました。",
+        "戦艦大和です。",
+        "全長263メートル、主砲の射程は40キロ超え。",
+        "しかしこの巨大な戦艦は、ほとんど活躍できぬまま、わずか2時間で海に沈みます。",
+        "なぜ世界最強のはずの戦艦は、あっけなく終わったのか。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1941",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Yamato_46cm_bullet.JPG",
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Explosion_of_the_Japanese_battleship_Yamato,_on_7_April_1945_(NH_62582).jpg"
+      ]
+    },
+    {
+      "label": "極秘建造",
+      "headline": "極秘建造",
+      "lines": [
+        "大和は広島の呉で、徹底した秘密のもと建造されました。",
+        "狙いは、アメリカの数に「圧倒的な火力」で勝つこと。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1937年〜1941年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Japanese_battleship_Yamato_fitting_out_at_the_Kure_Naval_Base,_Japan,_20_September_1941_(NH_63433).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Japanese_battleship_Yamato_fitting_out_at_the_Kure_Naval_Base,_Japan,_20_September_1941_(NH_63433).jpg",
+        "https://whiteorder.net/battleship-yamato-guide/"
+      ]
+    },
+    {
+      "label": "飛行機の時代",
+      "headline": "主役はすでに飛行機へ",
+      "lines": [
+        "しかし完成した1941年、海戦の主役はすでに戦艦から、空母と飛行機へと変わっていたのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1937年〜1941年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://jbpress.ismedia.jp/articles/-/85214",
+      "image_urls": [
+        "https://jbpress.ismedia.jp/articles/-/85214",
+        "https://commons.wikimedia.org/wiki/File:Kaga_B5N_Pearl_Harbor_departure.jpg"
+      ]
+    },
+    {
+      "label": "大和ホテル",
+      "headline": "あだ名は「大和ホテル」",
+      "lines": [
+        "莫大な燃料を食う大和は前線に出られず、基地にとどまり続けました。",
+        "設備の良さから、兵士の間でついたあだ名は「大和ホテル」。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1942年〜1944年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "制空権",
+      "headline": "制空権を失う",
+      "lines": [
+        "その間にも日本の空母は次々と沈み、制空権は完全に失われていきます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そのあいだにも日本の空母は次々と沈み、制空権は完全に失われていきます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "1942年〜1944年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Japanese_aircraft_carrier_Hiryu_adrift_and_burning_on_5_June_1942_(NH_73065).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Japanese_aircraft_carrier_Hiryu_adrift_and_burning_on_5_June_1942_(NH_73065).jpg",
+        "https://commons.wikimedia.org/wiki/File:SBD-3_Dauntless_bombers_of_VS-8_over_the_burning_Japanese_cruiser_Mikuma_on_6_June_1942.jpg"
+      ]
+    },
+    {
+      "label": "海上特攻",
+      "headline": "片道燃料の海上特攻",
+      "lines": [
+        "1945年4月、沖縄戦。",
+        "大和に下ったのは、片道分の燃料での「海上特攻」でした。",
+        "味方の戦闘機は一機もなし。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1945年4月7日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Corsair_fighter_firing_on_Okinawa.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Corsair_fighter_firing_on_Okinawa.jpg",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "米軍機",
+      "headline": "米軍機 約380機",
+      "lines": [
+        "4月7日、鹿児島沖で約380機のアメリカ軍機が襲いかかります。",
+        "魚雷と爆弾を次々と受け、大和はわずか2時間で横転、大爆発。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1945年4月7日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Explosion_of_the_Japanese_battleship_Yamato,_7_April_1945_(NH_62584).jpg"
+      ]
+    },
+    {
+      "label": "戦死",
+      "headline": "3000人以上が戦死",
+      "lines": [
+        "乗組員およそ3300人のうち、3000人以上が命を落としました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "1945年4月7日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "3つの理由",
+      "headline": "戦艦大和が沈んだ3つの理由",
+      "lines": [
+        "世界最大の戦艦は、なぜ沈んだのか。",
+        "一つ目は、大艦巨砲という発想そのものが時代遅れだったこと。",
+        "二つ目は、空を守る戦闘機が一機もなかったこと。",
+        "三つ目は、勝算のないまま海軍の意地で出撃させられたことです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "まとめ",
+      "quotes": [],
+      "speaker": "",
+      "points": [
+        "時代遅れの\n戦術｜大艦巨砲の時代は終わっていた",
+        "護衛ゼロの\n出撃｜味方の戦闘機が一機もなかった",
+        "勝算のない\n特攻｜海軍の意地で送られた"
+      ],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Japanese_battleship_Yamato_underway_during_the_Battle_off_Samar,_25_October_1944_(80-G-48888).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Japanese_battleship_Yamato_underway_during_the_Battle_off_Samar,_25_October_1944_(80-G-48888).jpg",
+        "https://commons.wikimedia.org/wiki/File:Japanese_battleship_Yamato_underway_during_the_Battle_of_the_Sibuyan_Sea,_24_October_1944_(80-G-325953).jpg",
+        "https://commons.wikimedia.org/wiki/File:Japanese_battleship_Yamato_underway_with_four_destroyers_on_7_April_1945_(L42-09.06.04).jpg",
+        "https://commons.wikimedia.org/wiki/File:Japanese_battleship_Yamato_and_her_escorts_steam_towards_Okinawa_on_7_April_1945_(NNAM.1983.046.010.124).jpg"
+      ]
+    },
+    {
+      "label": "最期",
+      "headline": "",
+      "lines": [
+        "日本の技術のすべてを注ぎ込んだ戦艦大和。",
+        "その最期は、「時代の変化を見誤った組織」がどうなるのかを、今も問いかけています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "まとめ",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://wadaphoto.jp/japan/yamato2.htm",
+      "image_urls": [
+        "https://wadaphoto.jp/japan/yamato2.htm",
+        "https://commons.wikimedia.org/wiki/File:Japanese_battleship_Yamato_explodes,_7_April_1945_(NH_62579).jpg",
+        "https://www.constec.co.jp/news/technical/10116"
+      ]
+    }
+  ]
+}

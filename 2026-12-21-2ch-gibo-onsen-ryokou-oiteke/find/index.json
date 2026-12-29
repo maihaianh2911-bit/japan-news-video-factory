@@ -1,0 +1,113 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/fluffing-a-duck.mp3",
+  "results": [
+   {
+    "title": "fluffing-a-duck.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "description": "kept in the repository: stories/media/music/fluffing-a-duck.mp3",
+    "file": "1-1.mp3",
+    "seconds": 67.4
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "file:stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s01.jpg",
+  "results": [
+   {
+    "title": "s01.jpg",
+    "page": "",
+    "width": 1248,
+    "height": 832,
+    "license": "",
+    "license_url": "",
+    "artist": "いらすとや風オリジナルイラスト",
+    "description": "composed from other pictures: stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s01.jpg",
+    "file": "2-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "file:stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s02.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s02.jpg'"
+ },
+ {
+  "k": 4,
+  "query": "file:stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s03.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s03.jpg'"
+ },
+ {
+  "k": 5,
+  "query": "file:stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s04.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s04.jpg'"
+ },
+ {
+  "k": 6,
+  "query": "file:stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s05.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s05.jpg'"
+ },
+ {
+  "k": 7,
+  "query": "file:stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s06.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s06.jpg'"
+ },
+ {
+  "k": 8,
+  "query": "file:stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s07.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s07.jpg'"
+ },
+ {
+  "k": 9,
+  "query": "file:stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s08.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s08.jpg'"
+ },
+ {
+  "k": 10,
+  "query": "file:stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s09.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s09.jpg'"
+ },
+ {
+  "k": 11,
+  "query": "file:stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s10.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s10.jpg'"
+ },
+ {
+  "k": 12,
+  "query": "file:stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s11.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s11.jpg'"
+ },
+ {
+  "k": 13,
+  "query": "file:stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s12.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s12.jpg'"
+ },
+ {
+  "k": 14,
+  "query": "file:stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s13.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s13.jpg'"
+ },
+ {
+  "k": 15,
+  "query": "file:stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s14.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-2ch-gibo-onsen-ryokou-oiteke/s14.jpg'"
+ }
+]

@@ -1,0 +1,180 @@
+{
+  "demo": false,
+  "duration_seconds": 16.0,
+  "release": {
+    "url": "",
+    "published": "2026-12-12",
+    "publisher": "",
+    "title": "5年以上、何も食べずに生きたダイオウグソクムシ（枠の試作・仮のナレーション）"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "01-kao.jpg",
+      "creator": "Muséum national d'Histoire naturelle（MNHN-IU-2013-2922, CC BY 4.0, Wikimedia Commons）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "02-shinkai.jpg",
+      "creator": "NOAA Office of Ocean Exploration and Research（パブリックドメイン, Wikimedia Commons）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "03-50cm.mp4",
+      "creator": "コードで描いた比較（写真: Muséum national d'Histoire naturelle, MNHN-IU-2013-2920, CC BY 4.0）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "04-kaitei.mp4",
+      "creator": "NOAA Office of Ocean Exploration and Research, ROV Deep Discoverer, 水深816m, メキシコ湾, 2017年（パブリックドメイン, Wikimedia Commons）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "05-toba.jpg",
+      "creator": "鳥羽水族館（aquarium.co.jp）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "絶食",
+      "headline": "何も食べない生き物",
+      "lines": [
+        "5年以上、何も食べずに生き続けた生き物がいます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "Mở bằng mặt con vật nhìn thẳng.",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "深海",
+      "headline": "深海に暮らす",
+      "lines": [
+        "深海に暮らす、ダイオウグソクムシです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Con vật thật dưới đáy biển sâu.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "大きさ",
+      "headline": "体長50センチ",
+      "lines": [
+        "体長は、なんと50センチ近くにもなります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Thước kẻ vẽ bằng code cho thấy độ dài.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "海底",
+      "headline": "海の底を歩く",
+      "lines": [
+        "暗い海の底を、ゆっくりと歩き回ります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Video thật của NOAA, con vật đi trên cát.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "鳥羽水族館",
+      "headline": "5年の絶食",
+      "lines": [
+        "三重県の鳥羽水族館の1匹は、2009年から一度もエサを食べませんでした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "みえけんのとばすいぞくかんのいっぴきは、にせんきゅうねんから、いちどもエサをたべませんでした。"
+      ],
+      "cut": "fade",
+      "why": "Con vật ở thủy cung Toba, nơi có kỷ lục nhịn ăn.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    }
+  ]
+}

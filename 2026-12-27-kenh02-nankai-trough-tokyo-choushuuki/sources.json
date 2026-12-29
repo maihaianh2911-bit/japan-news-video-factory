@@ -1,0 +1,353 @@
+{
+  "demo": false,
+  "duration_seconds": 74.3,
+  "release": {
+    "url": "",
+    "published": "2026-12-27",
+    "publisher": "内閣府 南海トラフ巨大地震被害想定・気象庁 長周期地震動観測データ",
+    "title": "もし今「南海トラフ巨大地震」が発生したら…3分後の大津波と400キロ離れた東京の超高層ビルを揺さぶる衝撃タイムライン"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:RuptureAreasNankaiMegathrust_2013.png",
+      "title": "RuptureAreasNankaiMegathrust 2013.png",
+      "creator": "Map:Lincun Area:Pekachu",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Time_predictable_model_of_Nankai_Trouph_earthquake.png",
+      "title": "Time predictable model of Nankai Trouph earthquake.png",
+      "creator": "As6022014",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%B5%B7%E3%83%88%E3%83%A9%E3%83%95%E5%9C%B0%E9%9C%87%E8%87%A8%E6%99%82%E6%83%85%E5%A0%B1.png",
+      "title": "南海トラフ地震臨時情報.png",
+      "creator": "内閣府",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Murotsu_port,_muroto,_Koch.jpg",
+      "title": "Murotsu port, muroto, Koch.jpg",
+      "creator": "As6022014",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%83%BD%E5%BA%81%E4%B8%8A%E7%A9%BA_1400Ft_-_panoramio.jpg",
+      "title": "都庁上空 1400Ft - panoramio.jpg",
+      "creator": "ger531",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_07.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Government_Building_2022-03-02.jpg",
+      "title": "Tokyo Metropolitan Government Building 2022-03-02.jpg",
+      "creator": "Asanagi",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_08.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Government_Building_2024.jpg",
+      "title": "Tokyo Metropolitan Government Building 2024.jpg",
+      "creator": "Kakidai",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_09.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "海底プレート崩壊",
+      "headline": "駿河湾から九州沖まで700kmが一気に破壊",
+      "lines": [
+        "もし今この瞬間に「南海トラフ巨大地震」が発生したらどうなるのか？",
+        "静岡沖から九州沖まで長さ700キロの海底プレートが一気に跳ね上がります。",
+        "マグニチュード9クラスの破壊エネルギーが日本列島を襲います。"
+      ],
+      "visual": "photo",
+      "value": "海底プレート崩壊",
+      "evidence": "",
+      "say": [
+        "もしいまこのしゅんかんに、なんかいトラフきょだいじしんがはっせいしたらどうなるのか？",
+        "しずおかおきからきゅうしゅうおきまでながさななひゃっキロのかいていプレートがいっきにはねあがります。",
+        "マグニチュードきゅうクラスの破壊エネルギーがにほんれっとうをおそいます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:RuptureAreasNankaiMegathrust_2013.png",
+        "https://commons.wikimedia.org/wiki/File:Time_predictable_model_of_Nankai_Trouph_earthquake.png"
+      ]
+    },
+    {
+      "label": "発生90秒後",
+      "headline": "緊急地震速報が鳴り響き新幹線が緊急停止",
+      "lines": [
+        "発生から90秒以内、日本中のスマホから緊急地震速報が一斉に鳴り響きます。",
+        "時速285キロで走る東海道新幹線も送電を絶ち、非常ブレーキをかけます。"
+      ],
+      "visual": "photo",
+      "value": "発生 90秒後",
+      "evidence": "",
+      "say": [
+        "はっせいからきゅうじゅうびょういない、にほんじゅうのスマホからきんきゅうじしんそくほうがいっせいになりひびきます。",
+        "じそくにひゃくはちじゅうごキロではしるとうかいどうしんかんせんもそうでんをたち、ひじょうブレーキをかけます。"
+      ],
+      "cut": "flash",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%B5%B7%E3%83%88%E3%83%A9%E3%83%95%E5%9C%B0%E9%9C%87%E8%87%A8%E6%99%82%E6%83%85%E5%A0%B1.png"
+      ]
+    },
+    {
+      "label": "発生3分後",
+      "headline": "太平洋沿岸へ高さ30m級の大津波が最短到達",
+      "lines": [
+        "わずか3分後、静岡や和歌山の沿岸に最初の大津波が押し寄せます。",
+        "場所によってはビル10階に迫る30メートルの水の壁が街を呑み込みます。"
+      ],
+      "visual": "photo",
+      "value": "発生 3分後",
+      "evidence": "",
+      "say": [
+        "わずかさんぷんご、しずおかやわかやまのえんがんにさいしょのおおつなみがおしよせます。",
+        "ばしょによってはビルじゅっかいせまるさんじゅうメートルのみずのかべがまちをのみこみます。"
+      ],
+      "cut": "hard",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Murotsu_port,_muroto,_Koch.jpg"
+      ]
+    },
+    {
+      "label": "発生5分後",
+      "headline": "400キロ離れた東京の超高層ビルが大きく共振",
+      "lines": [
+        "5分後、震源から400キロ離れた東京を「長周期地震動」が襲います。",
+        "ゆっくり大きな波が関東平野で増幅し、超高層ビルと激しく共振します。",
+        "高層階では左右に3メートル近く揺れ続け、固定していない家具が凶器と化します。"
+      ],
+      "visual": "photo",
+      "value": "発生 5分後",
+      "evidence": "",
+      "say": [
+        "ごふんご、しんげんからよんひゃっキロはなれたとうきょうをちょうしゅうきじしんどうがおそいます。",
+        "ゆっくりおおきななみがかんとうへいやでぞうふくし、ちょうこうそうビルとはげしくきょうしんします。",
+        "こうそうかいではさゆうにさんメートルちかくゆれつづけ、こていしていないかぐがきょうきとかします。"
+      ],
+      "cut": "zoom",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:%E9%83%BD%E5%BA%81%E4%B8%8A%E7%A9%BA_1400Ft_-_panoramio.jpg"
+      ]
+    },
+    {
+      "label": "発生6時間後",
+      "headline": "エレベーター閉じ込めと450万人の帰宅困難者",
+      "lines": [
+        "首都圏の鉄道網は安全確認で完全停止し、エレベーターも自動ロックされます。",
+        "東京だけで450万人を超える帰宅困難者が、暗い幹線道路を埋め尽くします。"
+      ],
+      "visual": "photo",
+      "value": "発生 6時間後",
+      "evidence": "",
+      "say": [
+        "しゅとけんのてつどうもうはあんぜんかくにんでかんぜんていしし、エレベーターもじどうロックされます。",
+        "とうきょうだけでよんひゃくごじゅうまんにんをこえるきたくこんなんしゃが、くらいかんせんどうろをうめつくします。"
+      ],
+      "cut": "hard",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Government_Building_2022-03-02.jpg"
+      ]
+    },
+    {
+      "label": "発生3日後",
+      "headline": "東西の大動脈が寸断され都市の物流がストップ",
+      "lines": [
+        "3日後、東名高速や太平洋側の港湾が寸断され、東西の物流が止まります。",
+        "東京のスーパーやコンビニからも、水や食料が瞬く間に消え去ります。"
+      ],
+      "visual": "photo",
+      "value": "発生 3日後",
+      "evidence": "",
+      "say": [
+        "みっかご、とうめいこうそくやたいへいようがわのこうわんがすんだんされ、とうざいのぶつりゅうがとまります。",
+        "とうきょうのスーパーやコンビニからも、みずやしょくりょうがまたたくまにきえさります。"
+      ],
+      "cut": "dip",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Government_Building_2024.jpg"
+      ]
+    },
+    {
+      "label": "高層階と家庭の備え",
+      "headline": "家具の固定と1週間分の水・携帯トイレが生死を分ける",
+      "lines": [
+        "30年以内に高い確率で迫る巨大地震から命を守るのは、今日の備えだけです。",
+        "家具の転倒防止と1週間分の水と携帯トイレを、今すぐ自宅で点検してください。"
+      ],
+      "visual": "photo",
+      "value": "命を守る家具固定",
+      "evidence": "",
+      "say": [
+        "さんじゅうねんいないにたかいかくりつでせまるきょだいじしんからいのちをまもるのは、きょうのそなえだけです。",
+        "かぐのてんとうぼうしといっしゅうかんぶんのみずとけいたいトイレを、いますぐじたくでてんけんしてください。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "demo": false,
+  "duration_seconds": 77.65,
+  "release": {
+    "url": "",
+    "published": "2026-12-29",
+    "publisher": "米国ロスアラモス国立研究所 1946年臨界事故調査報告書（Louis Slotin Criticality Accident）",
+    "title": "原爆の核をマイナスドライバー1本で支え、わずか0.1秒滑った禁断の実験「デーモン・コア」と7人を救った白いチョーク"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archive.org/details/de-oldify-oppenheimer-audio-1080p-s-ai-p-3-1945",
+      "title": "Oppenheimer's Manhattan Project: The real thing! Splendedly A.I restored and colorized (1945)",
+      "creator": "Ricks Film Restoration",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Louis_Slotin_%26_Harry_K._Daghlian_Jr.jpg",
+      "title": "Louis Slotin & Harry K. Daghlian Jr.jpg",
+      "creator": "Los Alamos Archive",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Slotin_Los_Alamos.jpg",
+      "title": "Slotin Los Alamos.jpg",
+      "creator": "Los Alamos National Laboratory",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Enrico_Fermi_1943-49.jpg",
+      "title": "Enrico Fermi 1943-49.jpg",
+      "creator": "Department of Energy-Office of Public Affairs, restored by Yann",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_13.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_08.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_09.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_10.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_11.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_16.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Louis_Slotin_and_the_Gadget_Bomb.jpg",
+      "title": "Louis Slotin and the Gadget Bomb.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_18.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_19.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:The_demon_core.jpg",
+      "title": "The demon core.jpg",
+      "creator": "Los Alamos National Laboratory",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tickling_the_Dragons_Tail.jpg",
+      "title": "Tickling the Dragons Tail.jpg",
+      "creator": "Los Alamos National Laboratory",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:LA-Loading_components_(34823045643).jpg",
+      "title": "LA-Loading components (34823045643).jpg",
+      "creator": "Unknown Manhattan Project photographer",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archive.org/details/AtomBomb1946",
+      "title": "Atom Bomb [Joe Bonica's Movie of the Month]",
+      "creator": "Bonica (Joe)",
+      "license": "Public domain",
+      "license_url": "http://creativecommons.org/licenses/publicdomain/",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "",
+      "lines": [
+        "街ひとつ消せる原爆の心臓部を、素手のマイナスドライバー1本で支えた男がいた。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "まちひとつけせるげんばくのしんぞうぶを、すでのマイナスドライバーいっぽんでささえたおとこがいた。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "9ヶ月前の死とドラゴンの尻尾",
+      "headline": "",
+      "lines": [
+        "日本の終戦で投下を免れた、直径8.9センチ・6.2キロのプルトニウム球。",
+        "わずか9ヶ月前にも24歳の同僚がこの塊で被曝死したばかりだった。",
+        "それでもスローティンは7人の前で半球を被せ、「ドラゴンの尻尾」をくすぐり続けた。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "にほんのしゅうせんでとうかをまぬがれた、ちょっけいはちてんきゅうセンチ、ろくてんにキロのプルトニウムきゅう。",
+        "わずかきゅうかげつまえにも、にじゅうよんさいのどうりょうがこのかたまりでひばくししたばかりだった。",
+        "それでもスローティンはななにんのまえではんきゅうをかぶせ、ドラゴンのしっぽをくすぐりつづけた。"
+      ],
+      "cut": "hard",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://archive.org/details/de-oldify-oppenheimer-audio-1080p-s-ai-p-3-1945",
+      "image_urls": [
+        "https://archive.org/details/de-oldify-oppenheimer-audio-1080p-s-ai-p-3-1945",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Louis_Slotin_%26_Harry_K._Daghlian_Jr.jpg",
+        "https://commons.wikimedia.org/wiki/File:Slotin_Los_Alamos.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "音なき青い閃光",
+      "headline": "",
+      "lines": [
+        "フェルミが「1年以内に死ぬぞ」と警告した、臨界寸前の危険な手作業である。",
+        "1946年5月、指先から刃先が0.1秒滑り、ベリリウムの蓋が完全に閉じた。",
+        "爆発音は、一切しない。",
+        "空気を電離させた不気味な青い光が走り、口の中に酸っぱい金属の味が広がった。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "フェルミがいちねんいないにしぬぞとけいこくした、りんかいすんぜんのきけんなてさぎょうである。",
+        "せんきゅうひゃくよんじゅうろくねんごがつ、ゆびさきからはさきがれいてんいちびょうすべり、ベリリウムのふたがかんぜんにとじた。",
+        "ばくはつおんは、いっさいしない。",
+        "くうきをでんりさせたぶきみなあおいひかりがはしり、くちのなかにすっぱいきんぞくのあじがひろがった。"
+      ],
+      "cut": "flash",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Enrico_Fermi_1943-49.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Enrico_Fermi_1943-49.jpg",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "21シーベルトの盾",
+      "headline": "",
+      "lines": [
+        "彼は熱い蓋を素手で跳ね飛ばし、静かにこう呟いた。",
+        "「それでおしまいだ。」",
+        "自らの体で中性子線を遮り、浴びた量は致死量の4倍を超す21シーベルト。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "かれはあついふたをすでではねとばし、しずかにこうつぶやいた。",
+        "「それでおしまいだ。」",
+        "みずからのからだでちゅうせいしせんをさえぎり、あびたりょうはちしりょうのよんばいをこすにじゅういちシーベルト。"
+      ],
+      "cut": "hard",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "床の白いチョーク",
+      "headline": "",
+      "lines": [
+        "死が確定した直後、彼は震える同僚たちへ「誰も動くな」と命じた。",
+        "白いチョークを握り、全員の足元の位置を床に描かせたのである。",
+        "距離から被曝量を逆算させ、7人全員の命を救い抜く異常な冷静さだった。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しがかくていしたちょくご、かれはふるえるどうりょうたちへ、だれもうごくなとめいじた。",
+        "しろいチョークをにぎり、ぜんいんのあしもとのいちをゆかにえがかせたのである。",
+        "きょりからひばくりょうをぎゃくさんさせ、ななにんぜんいんのいのちをすくいぬくいじょうなれいせいさだった。"
+      ],
+      "cut": "zoom",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Louis_Slotin_and_the_Gadget_Bomb.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Louis_Slotin_and_the_Gadget_Bomb.jpg",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "外された安全ストッパー",
+      "headline": "",
+      "lines": [
+        "9日後、彼は35歳で亡くなったが、実は机の横には蓋が閉じない安全ストッパーが置かれていた。",
+        "彼は「手応えが邪魔だ」とそれを外し、いつものドライバーを手に取ったのである。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ここのかご、かれはさんじゅうごさいでなくなったが、じつはつくえのよこにはふたがとじないあんぜんストッパーがおかれていた。",
+        "かれはてごたえがじゃまだとそれをはずし、いつものドライバーをてにとったのである。"
+      ],
+      "cut": "dip",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:The_demon_core.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:The_demon_core.jpg",
+        "https://commons.wikimedia.org/wiki/File:Tickling_the_Dragons_Tail.jpg",
+        "https://commons.wikimedia.org/wiki/File:LA-Loading_components_(34823045643).jpg",
+        "https://archive.org/details/AtomBomb1946"
+      ]
+    }
+  ]
+}

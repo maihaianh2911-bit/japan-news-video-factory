@@ -1,0 +1,269 @@
+{
+  "demo": false,
+  "duration_seconds": 68.26,
+  "release": {
+    "url": "",
+    "published": "2026-12-28",
+    "publisher": "電気事業連合会・経済産業省 電力周波数境界史料・国土地理院地図",
+    "title": "同じ日本なのに「川1本」を境目に電気が変わる…日本列島を50ヘルツと60ヘルツに真っ二つに割った地図の謎"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Mt.Iwamoto.jpg",
+      "title": "Mt.Iwamoto.jpg",
+      "creator": "Mocchy",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%B2%A9%E6%B4%A5%E7%99%BA%E9%9B%BB%E6%89%80.jpg",
+      "title": "岩津発電所.jpg",
+      "creator": "おはぐろ蜻蛉",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hokuriku_Expressway_and_Route_8_Oyashirazu_Niigata_JPN_001.jpg",
+      "title": "Hokuriku Expressway and Route 8 Oyashirazu Niigata JPN 001.jpg",
+      "creator": "Ignis",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:N700A-Fujikawa-Bridge.jpg",
+      "title": "N700A-Fujikawa-Bridge.jpg",
+      "creator": "MaedaAkihiko",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_Transmission_tower_2022-05.jpg",
+      "title": "Japanese Transmission tower 2022-05.jpg",
+      "creator": "Minirexs",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Fukushima-tokyo_high_voltage_power_line_4.jpg",
+      "title": "Fukushima-tokyo high voltage power line 4.jpg",
+      "creator": "Dcmick",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "chiri-pulse-discovery.mp3",
+    "page": "",
+    "creator": "Title: Map Discovery Kalimba Pulse (Original Procedural Synthesis)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "列島真っ二つ",
+      "headline": "",
+      "lines": [
+        "1つの国の中で電気が真っ二つに割れている国は、世界でも日本くらいです。",
+        "しかも境目は県境ですらありません。",
+        "ある2本の川を境に、東が50ヘルツ、西が60ヘルツに変わるのです。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ひとつのくにのなかででんきがまっぷたつにわれているくには、せかいでもにほんくらいです。",
+        "しかもさかいめはけんざかいですらありません。",
+        "あるにほんのかわをさかいに、ひがしがごじゅうヘルツ、にしがろくじゅうヘルツにかわるのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "境界の2本の川",
+      "headline": "静岡県と新潟県の途中に引かれた見えない境界線",
+      "lines": [
+        "太平洋側の境目は、静岡県の真ん中を流れる「富士川」です。",
+        "日本海側は新潟県の糸魚川で、同じ静岡県でも東と西で電気が違います。"
+      ],
+      "visual": "photo",
+      "value": "静岡・富士川と新潟・糸魚川",
+      "evidence": "",
+      "say": [
+        "たいへいようがわのさかいめは、しずおかけんのまんなかをながれるふじかわです。",
+        "にほんかいがわはにいがたけんのいといがわで、おなじしずおかけんでもひがしとにしででんきがちがいます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Mt.Iwamoto.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Mt.Iwamoto.jpg"
+      ]
+    },
+    {
+      "label": "明治の輸入競争",
+      "headline": "明治時代に東京と大阪が別々の国から発電機を輸入",
+      "lines": [
+        "原因は、130年前の明治時代にあります。",
+        "東京はドイツから50ヘルツ、大阪は米国から60ヘルツの発電機を買いました。"
+      ],
+      "visual": "photo",
+      "value": "東京はドイツ・大阪は米国",
+      "evidence": "",
+      "say": [
+        "げんいんは、ひゃくさんじゅうねんまえのめいじじだいにあります。",
+        "とうきょうはドイツからごじゅうヘルツ、おおさかはべいこくからろくじゅうヘルツのはつでんきをかいました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:%E5%B2%A9%E6%B4%A5%E7%99%BA%E9%9B%BB%E6%89%80.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:%E5%B2%A9%E6%B4%A5%E7%99%BA%E9%9B%BB%E6%89%80.jpg"
+      ]
+    },
+    {
+      "label": "富士川で衝突",
+      "headline": "東と西から広がった電気がちょうど富士川でぶつかった",
+      "lines": [
+        "そのまま東と西から別々に電線が伸びていきました。",
+        "やがて両方がぶつかった場所が、大河の富士川と糸魚川だったのです。"
+      ],
+      "visual": "photo",
+      "value": "両側から伸びた送電網",
+      "evidence": "",
+      "say": [
+        "そのままひがしとにしからべつべつにでんせんがのびていきました。",
+        "やがてりょうほうがぶつかったばしょが、たいがのふじかわといといがわだったのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Hokuriku_Expressway_and_Route_8_Oyashirazu_Niigata_JPN_001.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Hokuriku_Expressway_and_Route_8_Oyashirazu_Niigata_JPN_001.jpg"
+      ]
+    },
+    {
+      "label": "混在する町",
+      "headline": "静岡・富士宮市や長野の一部にある珍しい混在エリア",
+      "lines": [
+        "だから静岡県の富士市では、橋を1本渡るだけで電気が切り替わります。",
+        "昔は引っ越しで洗濯機が使えず、買い替える家庭が続出しました。",
+        "古い電気時計に至っては、川を越えると1時間で12分も狂ったのです。"
+      ],
+      "visual": "photo",
+      "value": "町の中で周波数が変わる",
+      "evidence": "",
+      "say": [
+        "だからしずおかけんのふじしでは、はしをいっぽんわたるだけででんきがきりかわります。",
+        "むかしはひっこしでせんたくきがつかえず、かいかえるかていがぞくしゅつしました。",
+        "ふるいでんきどけいにいたっては、かわをこえるといちじかんでじゅうにふんもくるったのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:N700A-Fujikawa-Bridge.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:N700A-Fujikawa-Bridge.jpg"
+      ]
+    },
+    {
+      "label": "なぜ統一しない",
+      "headline": "全国の発電所と工場を止めることができず現在も維持",
+      "lines": [
+        "戦後に統一しようとしましたが、改修費は数兆円にのぼります。",
+        "全国の工場を止めることもできず、変換所で繋ぐ道を選びました。"
+      ],
+      "visual": "photo",
+      "value": "統一コストは数兆円以上",
+      "evidence": "",
+      "say": [
+        "せんごにとういつしようとしましたが、かいしゅうひはすうちょうえんにのぼります。",
+        "ぜんこくのこうじょうをとめることもできず、へんかんじょでつなぐみちをえらびました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Japanese_Transmission_tower_2022-05.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Japanese_Transmission_tower_2022-05.jpg"
+      ]
+    },
+    {
+      "label": "災害時の盲点",
+      "headline": "東日本大震災でも注目された周波数変換所の限界",
+      "lines": [
+        "その結果、災害時に東と西で電気を大量に融通できない弱点も残っています。",
+        "130年前の買い物が、47都道府県の電気を今も2つに分けているのです。",
+        "あなたの住む県は50と60のどちら側か、即答できますか？"
+      ],
+      "visual": "photo",
+      "value": "東と西で融通しにくい壁",
+      "evidence": "",
+      "say": [
+        "そのけっか、さいがいじにひがしとにしででんきをたいりょうにゆうずうできないじゃくてんものこっています。",
+        "ひゃくさんじゅうねんまえのかいものが、よんじゅうななとどうふけんのでんきをいまもふたつにわけているのです。",
+        "あなたのすむけんはごじゅうとろくじゅうのどちらがわか、そくとうできますか？"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Fukushima-tokyo_high_voltage_power_line_4.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Fukushima-tokyo_high_voltage_power_line_4.jpg"
+      ]
+    }
+  ]
+}

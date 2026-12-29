@@ -1,0 +1,543 @@
+{
+  "demo": false,
+  "duration_seconds": 66.97,
+  "release": {
+    "url": "",
+    "published": "2026-12-13",
+    "publisher": "",
+    "title": "もし宇宙服を着て木星に飛び込んだら"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "tobikomu.mp4",
+      "creator": "木星の地図（Cassini, NASA/JPL/Space Science Institute, PIA07782, Public domain）と宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "jikan.mp4",
+      "creator": "木星の地図（Cassini, NASA/JPL/Space Science Institute, PIA07782, Public domain）と宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "eien.mp4",
+      "creator": "宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hubble_View_of_Jupiter_and_Europa.jpg",
+      "title": "Hubble View of Jupiter and Europa.jpg",
+      "creator": "NASA, ESA, A. Simon (Goddard Space Flight Center), and M. H. Wong (University of California, Berkeley) and the OPAL team",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kumo.mp4",
+      "creator": "木星の地図（Cassini, NASA/JPL/Space Science Institute, PIA07782, Public domain）と宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://astropics.bookbright.co.jp/chaotic-clouds-of-jupiter",
+      "title": "木星の北半球の渦巻く雲 ジュノー探査機が撮影 | アストロピクス",
+      "creator": "astropics.bookbright.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Great_red_spot_juno_20170712.jpg",
+      "title": "Great red spot juno 20170712.jpg",
+      "creator": "NASA / SwRI / MSSS / Gerald Eichstädt / Seán Doran",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kurayami.mp4",
+      "creator": "宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "sumi.mp4",
+      "creator": "宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "inazuma.mp4",
+      "creator": "コードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Lightning_over_Oradea_Romania_3.jpg",
+      "title": "Lightning over Oradea Romania 3.jpg",
+      "creator": "Mircea Madau",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kyodai.mp4",
+      "creator": "宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "gyakuten.mp4",
+      "creator": "宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "ondo2.mp4",
+      "creator": "コードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "atsuryoku.mp4",
+      "creator": "宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "sakaime.mp4",
+      "creator": "宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kiri.mp4",
+      "creator": "宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "nimankm.mp4",
+      "creator": "木星の地図（Cassini, NASA/JPL/Space Science Institute, PIA07782, Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kyokugen.mp4",
+      "creator": "コードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Highest_resolution_photo_of_Sun_(NSF)_as_of_January_20,_2020.jpg",
+      "title": "Highest resolution photo of Sun (NSF) as of January 20, 2020.jpg",
+      "creator": "NSO/AURA/NSF",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "oshitsubusu2.mp4",
+      "creator": "コードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kinzoku.mp4",
+      "creator": "コードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "suigin.jpg",
+      "creator": "Bionerd「Pouring liquid mercury」（Wikimedia Commons, CC BY 3.0）の一部を切り抜き",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:EdWhiteFirstAmericanSpacewalker.1965.ws.jpg",
+      "title": "EdWhiteFirstAmericanSpacewalker.1965.ws.jpg",
+      "creator": "NASA / James McDivitt",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "oshikaesu.mp4",
+      "creator": "宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "tadayou.mp4",
+      "creator": "宇宙飛行士の写真（NASA, Bruce McCandless II, STS-41-B, 1984, Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kyojin.mp4",
+      "creator": "木星の地図（Cassini, NASA/JPL/Space Science Institute, PIA07782, Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "もしも",
+      "headline": "木星に飛び込んだら",
+      "lines": [
+        "もし宇宙服を着て、木星にまっすぐ飛び込んだら、",
+        "地面に着くまで、何分かかると思いますか？"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0,
+        1
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "答え",
+      "headline": "地面がない",
+      "lines": [
+        "答えは、「永遠にたどり着かない」。",
+        "そもそも木星には、地面がないからです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Hubble_View_of_Jupiter_and_Europa.jpg"
+      ]
+    },
+    {
+      "label": "雲と嵐",
+      "headline": "アンモニアの雲と暴風",
+      "lines": [
+        "落ち始めてすぐ、あなたを襲うのは、マイナス150度のアンモニアの雲と、",
+        "時速500キロを超える暴風です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://astropics.bookbright.co.jp/chaotic-clouds-of-jupiter",
+        "https://commons.wikimedia.org/wiki/File:Great_red_spot_juno_20170712.jpg"
+      ]
+    },
+    {
+      "label": "暗闇",
+      "headline": "真っ暗闇",
+      "lines": [
+        "さらに深く落ちていくと、太陽の光は完全に消え、",
+        "あたりは墨を流したような真っ暗闇になります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "稲妻",
+      "headline": "巨大な稲妻",
+      "lines": [
+        "その中で一瞬だけ光るのは、",
+        "地球の雷の数百倍ものエネルギーを持つ、巨大な稲妻です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Lightning_over_Oradea_Romania_3.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "逆転",
+      "headline": "すべてが逆転",
+      "lines": [
+        "ところが、ここからすべてが逆転します。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "熱と圧力",
+      "headline": "温度と圧力",
+      "lines": [
+        "深く落ちるほど、凍えるようだった温度は急上昇し、",
+        "すさまじい圧力が、あなたの体を締めつけ始めます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "水素の霧",
+      "headline": "灼熱の水素の霧",
+      "lines": [
+        "深さ数千キロになると、気体と液体の境目が消え、",
+        "灼熱の水素の霧の中を泳いでいるような感覚になります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "2万キロ",
+      "headline": "深さ2万キロ",
+      "lines": [
+        "そして深さ2万キロ。",
+        "圧力は地球の200万倍を超え、温度は1万度。",
+        "太陽の表面よりも熱い世界です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Highest_resolution_photo_of_Sun_(NSF)_as_of_January_20,_2020.jpg"
+      ]
+    },
+    {
+      "label": "液体の金属",
+      "headline": "液体の金属",
+      "lines": [
+        "その極限の圧力に押しつぶされ、",
+        "水素は、電気を通す「液体の金属」に姿を変えます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "押し返され",
+      "headline": "液体金属の海",
+      "lines": [
+        "たとえ不死身の宇宙服を着ていても、",
+        "あなたはこの液体金属の海に押し返され、そこで止まってしまいます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:EdWhiteFirstAmericanSpacewalker.1965.ws.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:EdWhiteFirstAmericanSpacewalker.1965.ws.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "永遠に",
+      "headline": "永遠に漂う",
+      "lines": [
+        "地面のない巨人の奥深くで、",
+        "あなたは惑星の一部となり、永遠に漂い続けるのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    }
+  ]
+}

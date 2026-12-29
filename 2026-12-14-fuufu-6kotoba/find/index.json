@@ -1,0 +1,18 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/satie-gnossienne-1.ogg",
+  "results": [
+   {
+    "title": "satie-gnossienne-1.ogg",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Erik Satie / Public domain",
+    "description": "kept in the repository: stories/media/music/satie-gnossienne-1.ogg",
+    "file": "1-1.ogg",
+    "seconds": 218.0
+   }
+  ]
+ }
+]

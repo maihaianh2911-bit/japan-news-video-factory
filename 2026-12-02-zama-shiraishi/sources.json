@@ -1,0 +1,405 @@
+{
+  "demo": false,
+  "duration_seconds": 64.49,
+  "release": {
+    "url": "",
+    "published": "2026-12-02",
+    "publisher": "",
+    "title": "座間9人殺害事件 「死にたい」若者を狙った男"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "hook-shiraishi-apartment.jpg",
+      "creator": "朝日新聞（asahi.com）の写真とWikimedia Commonsの写真（パブリックドメイン）を合成",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.sankei.com/article/20200930-CJ3UYGGCANL2VGV6SAHJESTWEY/",
+      "title": "座間9人殺害 初公判詳報】（4）「あの子はここです」自白の ...",
+      "creator": "sankei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.tokyo-np.co.jp/article/415114",
+      "title": "白石隆浩死刑囚、同級生の記憶「自殺願望あったかも」 SNSで ...",
+      "creator": "tokyo-np.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.nikkei.com/article/DGXZQOGN2657U0W6A121C2000000/",
+      "title": "AIとの会話データ売却、破産企業に中止求める 全米42の司法長官 ...",
+      "creator": "nikkei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.tokyo-np.co.jp/article/59879",
+      "title": "検察側、被害者の生きる意思主張 弁護側は「殺害承諾」反論 ...",
+      "creator": "tokyo-np.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.tokyo-np.co.jp/article/70529",
+      "title": "座間事件裁判＞「この世から消えてほしい」白石被告に遺族が ...",
+      "creator": "tokyo-np.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.nikkei.com/article/DGXZQOGN2657U0W6A121C2000000/",
+      "title": "AIとの会話データ売却、破産企業に中止求める 全米42の司法長官 ...",
+      "creator": "nikkei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.tokyo-np.co.jp/article/74248",
+      "title": "死刑判決の白石被告 公判で見せた母親への執着、損得勘定で他人 ...",
+      "creator": "tokyo-np.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.tokyo-np.co.jp/article/415125",
+      "title": "白石隆浩死刑囚が漏らした「生きていても意味がない」 風俗 ...",
+      "creator": "tokyo-np.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.tokyo-np.co.jp/article/415126",
+      "title": "逮捕直後の白石隆浩死刑囚は「はきはきと受け答え」 捜査幹部 ...",
+      "creator": "tokyo-np.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://t-cw.co.jp/project/%E6%9D%B1%E4%BA%AC%E5%9C%B0%E6%96%B9%EF%BD%A5%E5%AE%B6%E5%BA%AD%E8%A3%81%E5%88%A4%E6%89%80%E7%AB%8B%E5%B7%9D%E6%94%AF%E9%83%A8%E5%BA%81%E8%88%8E/",
+      "title": "東京地方・家庭裁判所立川支部庁舎 | 高橋カーテンウォール工業",
+      "creator": "t-cw.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://yoshitakaworks.com/houteiga06/",
+      "title": "報道番組用法廷画06（TOKYO MX/TOKYO MX NEWS）-榎本よしたか ...",
+      "creator": "yoshitakaworks.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://yoshitakaworks.com/houteiga06/",
+      "title": "報道番組用法廷画06（TOKYO MX/TOKYO MX NEWS）-榎本よしたか ...",
+      "creator": "yoshitakaworks.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.sankei.com/article/20201215-LBM5HSBA55ONBKSNSJPRKVWEL4/",
+      "title": "座間9人殺害、白石被告に厳刑か 判決公判、主文後回し - 産経 ...",
+      "creator": "sankei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.chunichi.co.jp/article/161094",
+      "title": "週イチ＞ 座間9人殺害 死刑求刑：中日新聞Web",
+      "creator": "chunichi.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.kanaloco.jp/news/social/article-1184877.html",
+      "title": "座間9人殺害、死刑囚に刑執行 神奈川の野党議員からは抗議や ...",
+      "creator": "kanaloco.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "tokyo-detention-house-2018.jpg",
+      "creator": "Kakidai / CC BY-SA 4.0",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "2008-kato-car-glasses.jpg",
+      "creator": "sankei.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "Ivan Ilić-Chopin Prelude Opus 28 n.4.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ivan_Ili%C4%87-Chopin_Prelude_Opus_28_n.4.ogg",
+    "creator": "Wikimedia Commons",
+    "license": "CC BY 3.0"
+  },
+  "scenes": [
+    {
+      "label": "フック",
+      "headline": "2か月で\n9人を殺害",
+      "lines": [
+        "2017年、白石隆浩は、ツイッターで「死にたい」とつぶやいた若者を部屋に誘い込み、2か月で9人を殺しました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "2017年、しらいしたかひろは、ツイッターで「死にたい」とつぶやいた若者を部屋に誘い込み、2か月で9人を殺しました。"
+      ],
+      "cut": "",
+      "why": "Mở bằng ảnh ghép: Shiraishi tách nền đặt trên căn hộ ở Zama bị cảnh sát phong tỏa, rồi dải băng của cảnh sát trước căn hộ.",
+      "era": "2017年",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://www.sankei.com/article/20200930-CJ3UYGGCANL2VGV6SAHJESTWEY/"
+      ]
+    },
+    {
+      "label": "動機",
+      "headline": "理由は\n金と性欲",
+      "lines": [
+        "そして、その理由はぞっとするものでした。",
+        "お金と性欲のためだけに、自分も死にたいふりをして、近づいていたのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "flash",
+      "why": "Lóe sáng khi nói lý do rợn người: mặt Shiraishi, rồi chiếc điện thoại mạng xã hội.",
+      "era": "動機",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.tokyo-np.co.jp/article/415114",
+      "image_urls": [
+        "https://www.tokyo-np.co.jp/article/415114",
+        "https://www.nikkei.com/article/DGXZQOGN2657U0W6A121C2000000/"
+      ]
+    },
+    {
+      "label": "現場",
+      "headline": "アパートの\n一室",
+      "lines": [
+        "誘い込んだ先は、神奈川県座間市のアパートの一室でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Căn hộ ở Zama nhìn từ trên cao, tấm bạt xanh của cảnh sát.",
+      "era": "神奈川県座間市",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.tokyo-np.co.jp/article/59879",
+      "image_urls": [
+        "https://www.tokyo-np.co.jp/article/59879"
+      ]
+    },
+    {
+      "label": "被害者",
+      "headline": "8人が女性\n最年少は15歳",
+      "lines": [
+        "殺された9人のうち8人は女性で、最年少は、15歳の高校生でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "dip",
+      "why": "Tối rồi sáng: hoa và đồ cúng bên đường cạnh căn hộ.",
+      "era": "被害者",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.tokyo-np.co.jp/article/70529",
+      "image_urls": [
+        "https://www.tokyo-np.co.jp/article/70529"
+      ]
+    },
+    {
+      "label": "発覚",
+      "headline": "兄が調べた\n妹のツイッター",
+      "lines": [
+        "事件は、行方不明になった女性の兄が、妹のツイッターを調べたことから発覚します。",
+        "そのやり取りから、警察は白石の部屋を突き止めます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "slide",
+      "why": "Điện thoại mạng xã hội, rồi căn hộ nhìn từ trên cao với xe cảnh sát.",
+      "era": "2017年10月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.nikkei.com/article/DGXZQOGN2657U0W6A121C2000000/",
+      "image_urls": [
+        "https://www.nikkei.com/article/DGXZQOGN2657U0W6A121C2000000/",
+        "https://www.tokyo-np.co.jp/article/74248"
+      ]
+    },
+    {
+      "label": "逮捕",
+      "headline": "9人の遺体\n白石を逮捕",
+      "lines": [
+        "部屋のクーラーボックスなどから9人の遺体が見つかり、10月31日、白石は逮捕されました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "Cắt gắt: căn hộ bị phong tỏa, rồi giật gần Shiraishi che mặt trong xe cảnh sát.",
+      "era": "2017年10月31日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.tokyo-np.co.jp/article/415125",
+      "image_urls": [
+        "https://www.tokyo-np.co.jp/article/415125",
+        "https://www.tokyo-np.co.jp/article/415126"
+      ]
+    },
+    {
+      "label": "裁判",
+      "headline": "弁護側は\n「承諾殺人」",
+      "lines": [
+        "裁判で弁護側は、被害者は殺されることを承諾していたと訴えます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "zoom",
+      "why": "Ba năm sau: tòa nhà Tòa án Tokyo chi nhánh Tachikawa.",
+      "era": "東京地裁立川支部",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://t-cw.co.jp/project/%E6%9D%B1%E4%BA%AC%E5%9C%B0%E6%96%B9%EF%BD%A5%E5%AE%B6%E5%BA%AD%E8%A3%81%E5%88%A4%E6%89%80%E7%AB%8B%E5%B7%9D%E6%94%AF%E9%83%A8%E5%BA%81%E8%88%8E/",
+      "image_urls": [
+        "https://t-cw.co.jp/project/%E6%9D%B1%E4%BA%AC%E5%9C%B0%E6%96%B9%EF%BD%A5%E5%AE%B6%E5%BA%AD%E8%A3%81%E5%88%A4%E6%89%80%E7%AB%8B%E5%B7%9D%E6%94%AF%E9%83%A8%E5%BA%81%E8%88%8E/"
+      ]
+    },
+    {
+      "label": "証言",
+      "headline": "白石が\n語ったこと",
+      "lines": [
+        "ところが白石は、ある被害者について、法廷でこう語っています。",
+        "「強く自殺願望を持ってもらい、殺害しようと思っていました」"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "flash",
+      "why": "Lóe sáng khi Shiraishi khai: tranh vẽ phiên tòa, rồi cận Shiraishi.",
+      "era": "法廷",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://yoshitakaworks.com/houteiga06/",
+      "image_urls": [
+        "https://yoshitakaworks.com/houteiga06/",
+        "https://yoshitakaworks.com/houteiga06/"
+      ]
+    },
+    {
+      "label": "判決",
+      "headline": "承諾はなかった\n死刑判決",
+      "lines": [
+        "判決は、承諾はなかったとして、2020年12月、死刑を言い渡しました。",
+        "白石は自ら控訴を取り下げ、死刑が確定します。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Hàng người xếp hàng xin vào nghe tuyên án, rồi tranh vẽ Shiraishi trước tòa.",
+      "era": "2020年12月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.sankei.com/article/20201215-LBM5HSBA55ONBKSNSJPRKVWEL4/",
+      "image_urls": [
+        "https://www.sankei.com/article/20201215-LBM5HSBA55ONBKSNSJPRKVWEL4/",
+        "https://www.chunichi.co.jp/article/161094"
+      ]
+    },
+    {
+      "label": "執行",
+      "headline": "死刑執行\n3年ぶり",
+      "lines": [
+        "2025年6月27日、白石隆浩の死刑が執行されました。",
+        "秋葉原事件の加藤智大から、3年ぶりの執行でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "2025年6月27日、しらいしたかひろの死刑が執行されました。",
+        "秋葉原事件のかとうともひろから、3年ぶりの執行でした。"
+      ],
+      "cut": "dip",
+      "why": "Tối rồi sáng: Bộ trưởng Tư pháp công bố, trại giam Tokyo, rồi Katō của vụ Akihabara.",
+      "era": "2025年6月27日",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.kanaloco.jp/news/social/article-1184877.html",
+      "image_urls": [
+        "https://www.kanaloco.jp/news/social/article-1184877.html",
+        "",
+        ""
+      ]
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "demo": false,
+  "duration_seconds": 67.08,
+  "release": {
+    "url": "",
+    "published": "2026-12-19",
+    "publisher": "宮内庁公文書（皇室会議記録・昭和33年11月27日）、小泉信三手記、『天皇陛下と美智子さま』ほか",
+    "title": "「平民の娘など認めない」旧華族の猛反対で破談寸前だった美智子さま…父の拒絶を動かした皇太子さまの直談判"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "1959-wedding-carriage.jpg",
+      "creator": "jprime.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:031164_-_Crown_Prince_and_Empress_meet_teams_Tokyo_Games_-_3b_-_Scan.jpg",
+      "title": "031164 - Crown Prince and Empress meet teams Tokyo Games - 3b - Scan.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Crown_Prince_%26_Princess_%26_Emperor_Showa_%26_Empress_Kojun_wedding_1959-4.jpg",
+      "title": "Crown Prince & Princess & Emperor Showa & Empress Kojun wedding 1959-4.jpg",
+      "creator": "宮内庁（投稿者がスキャン）",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "1958-shoda-family.jpg",
+      "creator": "jisin.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Koizumi_Sinz%C5%8D_photographed_by_Shigeru_Tamura.jpg",
+      "title": "Koizumi Sinzō photographed by Shigeru Tamura.jpg",
+      "creator": "Shigeru Tamura",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "1958-at-home-flower.jpg",
+      "creator": "x.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "1958-portrait-standing-vertical.jpg",
+      "creator": "x.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shoda_Michiko1958.jpg",
+      "title": "Shoda Michiko1958.jpg",
+      "creator": "毎日新聞社",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "1958-engagement-press-conference.jpg",
+      "creator": "nippon.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "1957-tennis-match.jpg",
+      "creator": "number.bunshun.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "1958-tennis-walking-rackets.jpg",
+      "creator": "fujingaho.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "1958-imperial-house-council.jpg",
+      "creator": "jiji.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.fujingaho.jp/culture/royal-family/a43153227/archive-yorisoi-no-ipponmichi-goseikon-no-hi-no-dekigoto-230323/",
+      "title": "上皇・上皇后両陛下｜ご成婚の日の出来事（シリーズ2）",
+      "creator": "fujingaho.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.yomiuri.co.jp/topics/20230414-OYT8T50054/",
+      "title": "上皇さま・美智子さまご成婚、1959年の「世紀の祝典」を ...",
+      "creator": "yomiuri.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "1984-laughing-together.jpg",
+      "creator": "fujingaho.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "2013-tennis-karuizawa-elderly.jpg",
+      "creator": "jiji.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "旧華族の猛反対",
+      "headline": "「平民の娘など認めない」\n伝統の壁と破談の危機",
+      "lines": [
+        "昭和33年、皇太子さまだった上皇さまがお妃に正田美智子さんを選ばれたとき、旧華族の一部から激しい反対が起こりました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "昭和さんじゅうさんねん、皇太子さまだったじょうこうさまがおきさきにショーダミチコさんを選ばれたとき、きゅうかぞくの一部から激しい反対が起こりました。"
+      ],
+      "cut": "fade",
+      "why": "Mở đầu bằng bức ảnh lịch sử tại sân tennis Karuizawa và chân dung bà Shoda Michiko năm 1958 trước làn sóng phản đối dữ dội từ giới cựu quý tộc.",
+      "era": "1958年（昭和33年）",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:031164_-_Crown_Prince_and_Empress_meet_teams_Tokyo_Games_-_3b_-_Scan.jpg",
+        "https://commons.wikimedia.org/wiki/File:Crown_Prince_%26_Princess_%26_Emperor_Showa_%26_Empress_Kojun_wedding_1959-4.jpg"
+      ]
+    },
+    {
+      "label": "正田家の固辞",
+      "headline": "「民間の娘には重すぎる」\n何度も辞退した父の親心",
+      "lines": [
+        "代々お妃は皇族や華族から選ばれてきたため、「民間からなど前例がない」と厳しい声が上がったのです。",
+        "娘を案じた父・正田英三郎氏も、「民間の娘には荷が重すぎます」と、教育係の小泉信三氏を通じて何度も固辞しました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "代々おきさきは皇族や華族から選ばれてきたため、「民間からなど前例がない」と厳しい声が上がったのです。",
+        "娘を案じた父・ショーダヒデサブロウ氏も、「民間の娘には荷が重すぎます」と、教育係のコイズミシンゾウ氏を通じて何度も固辞しました。"
+      ],
+      "cut": "fade",
+      "why": "Gia đình ông Shoda Hidesaburo và học giả Koizumi Shinzo trong giai đoạn ông Shoda nhiều lần từ chối lời cầu hôn vì thương con gái.",
+      "era": "父・英三郎氏の苦悩",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Koizumi_Sinz%C5%8D_photographed_by_Shigeru_Tamura.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "欧州への旅立ち",
+      "headline": "冷却期間として渡欧した\n美智子さまと破談の噂",
+      "lines": [
+        "その秋、正田家は冷却期間を置くため、美智子さんをヨーロッパへの旅へ送り出します。",
+        "約2か月の不在のあいだに破談寸前とささやかれましたが、皇太子さまのご決意は少しも揺らぎませんでした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "その秋、しょうだけは冷却期間を置くため、ミチコさんをヨーロッパへの旅へ送り出します。",
+        "やくにかげつの不在のあいだに破談寸前とささやかれましたが、皇太子さまのご決意は少しも揺らぎませんでした。"
+      ],
+      "cut": "dip",
+      "why": "Chuyển cảnh dip sang chân dung trầm tư của Michiko-sama và Hoàng thái tử Akihito khi cuộc hôn nhân tưởng chừng đã tan vỡ.",
+      "era": "1958年9月〜10月",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Shoda_Michiko1958.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "運命の直談判",
+      "headline": "父の拒絶を動かした\n皇太子さまの誠実な直談判",
+      "lines": [
+        "帰国直後、皇太子さまは自ら電話をかけ、不安を抱く美智子さんに「柳行李ひとつで来てください。私が守ります」と伝えられました。",
+        "昭和天皇も「皇太子がそこまで決心しているなら」と後押しされ、誠実な直談判に父・英三郎氏はついに承諾したのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "帰国直後、皇太子さまは自ら電話をかけ、不安をいだくミチコさんに「やなぎごうりひとつで来てください。私が守ります」と伝えられました。",
+        "昭和天皇も「皇太子がそこまで決心しているなら」と後押しされ、誠実なじかだんぱんに父・ヒデサブロウ氏はついに承諾したのです。"
+      ],
+      "cut": "fade",
+      "why": "Khoảnh khắc Hội nghị Hoàng thất nhất trí thông qua lễ đính hôn lịch sử sau cuộc trò chuyện trực tiếp đầy chân thành của Hoàng thái tử.",
+      "era": "帰国後の直通電話",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "53万人の歓声",
+      "headline": "2600年の壁を越えて\n国民と歩まれた60年余の道",
+      "lines": [
+        "こうして昭和34年4月、2600年の歴史で初となる民間出身のお妃が誕生し、馬車パレードは53万人の歓声に包まれました。",
+        "あの一本の電話から始まったお二人の歩みは、60年以上を経た今も、国民に寄り添う象徴皇室の礎となっています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "こうして昭和さんじゅうよねん4月、にせんろっぴゃくねんの歴史で初となる民間出身のおきさきが誕生し、馬車パレードはごじゅうさんまんにんの歓声に包まれました。",
+        "あの一本の電話から始まったおふたりの歩みは、ろくじゅうねん以上を経た今も、国民に寄り添う象徴皇室のいしずえとなっています。"
+      ],
+      "cut": "fade",
+      "why": "Khép lại bằng đoàn xe ngựa rước dâu giữa biển người 53 vạn dân năm 1959 nối tiếp nụ cười hiền hậu của Thượng hoàng và Thượng hoàng hậu khi về già.",
+      "era": "1959年4月10日〜現在",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://www.fujingaho.jp/culture/royal-family/a43153227/archive-yorisoi-no-ipponmichi-goseikon-no-hi-no-dekigoto-230323/",
+      "image_urls": [
+        "https://www.fujingaho.jp/culture/royal-family/a43153227/archive-yorisoi-no-ipponmichi-goseikon-no-hi-no-dekigoto-230323/",
+        "https://www.yomiuri.co.jp/topics/20230414-OYT8T50054/",
+        "",
+        ""
+      ]
+    }
+  ]
+}

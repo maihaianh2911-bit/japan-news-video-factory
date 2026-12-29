@@ -1,0 +1,273 @@
+{
+  "demo": false,
+  "duration_seconds": 64.09,
+  "release": {
+    "url": "",
+    "published": "2026-12-05",
+    "publisher": "Full-Count、J SPORTS、スポニチ（2024年4月27日 ドジャース対ブルージェイズ戦報道）ほか",
+    "title": "敵地4万人の大ブーイングを一瞬で黙らせた大谷翔平の振る舞い"
+  },
+  "photos": [
+    {
+      "page": "https://hochi.news/articles/20240427-OHT1T51037.html",
+      "title": "大谷翔平、9回に代打送られて交代 ブーイングのトロント黙らす ...",
+      "creator": "hochi.news",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.sponichi.co.jp/baseball/news/2024/04/27/kiji/20240427s00001007180000c.html",
+      "title": "ド軍公式X 「Booooooooom」大谷翔平への大ブーイングに皮肉 ...",
+      "creator": "sponichi.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Toronto_-_ON_-_Rogers_Centre_(Nacht).jpg",
+      "title": "Toronto - ON - Rogers Centre (Nacht).jpg",
+      "creator": "Wladyslaw",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://news.yahoo.co.jp/expert/articles/e0fe60092d112bc8397f9a1c6e364326c498ac52",
+      "title": "国民的球団・ブルージェイズの陰で100年の歴史を紡ぎ続ける ...",
+      "creator": "news.yahoo.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.sponichi.co.jp/baseball/news/2024/04/27/kiji/20240427s00001007118000c.html",
+      "title": "大谷翔平 先制7号ソロ！“因縁の地”大ブーイング黙らせた 日本 ...",
+      "creator": "sponichi.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.tv-tokyo.co.jp/sports/articles/2024/04/033747.html",
+      "title": "大谷翔平 ブーイングへのアンサーは第7号本塁打！チームは12対2 ...",
+      "creator": "tv-tokyo.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.sponichi.co.jp/baseball/news/2026/10/07/gazo/20261007s10001007099000p.html",
+      "title": "ナ・リーグ地区シリーズ＜ブレーブス・ドジャース＞ベンチで笑顔 ...",
+      "creator": "sponichi.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Dave_Roberts_(7671446)_(cropped).jpg",
+      "title": "Dave Roberts (7671446) (cropped).jpg",
+      "creator": "U.S. Air Force photo by Airman 1st Class Elias Carrero)",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.chunichi.co.jp/article/1153936",
+      "title": "大谷翔平、大一番を前に少年のような笑顔… MLB公式SNSの動画が ...",
+      "creator": "chunichi.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.sponichi.co.jp/baseball/news/2026/07/11/gazo/20260711s10001007236000p.html",
+      "title": "試合後、取材に応じるドジャースの大谷翔平（撮影・柳原 直之 ...",
+      "creator": "sponichi.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.destinationontario.com/ja-jp/articles/the-toronto-blue-jays-and-baseball-season-ontario",
+      "title": "オンタリオ州の野球 | Destination Ontario",
+      "creator": "destinationontario.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://full-count.jp/2024/03/06/post1520921/",
+      "title": "大谷翔平をニッコリ笑顔にさせる「ただの陽キャラ」 ベンチに ...",
+      "creator": "full-count.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "4万人のブーイング",
+      "headline": "敵地4万人のブーイングと\n直後の振る舞い",
+      "lines": [
+        "敵地の4万人から激しいブーイングを浴びた大谷翔平が、直後に見せた振る舞いにアメリカ中が静まり返りました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "敵地のヨンマンニンから激しいブーイングを浴びたオオタニショウヘイが、直後に見せた振る舞いにアメリカジュウが静まり返りました。"
+      ],
+      "cut": "",
+      "why": "Ảnh bài tường thuật trận Toronto ngày 26/4 nối sang khán đài.",
+      "era": "2024年 トロント",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://hochi.news/articles/20240427-OHT1T51037.html",
+      "image_urls": [
+        "https://hochi.news/articles/20240427-OHT1T51037.html",
+        "https://www.sponichi.co.jp/baseball/news/2024/04/27/kiji/20240427s00001007180000c.html"
+      ]
+    },
+    {
+      "label": "誤報と怒号",
+      "headline": "裏切られたと感じた\n満員の客席",
+      "lines": [
+        "移籍騒動のさなかにトロント行きの誤報が出たことで、ブルージェイズのファンは大谷の加入をすっかり信じ込んでいました。",
+        "そのためドジャースの一員として初めて敵地に立った瞬間、裏切られたと感じた客席から、地鳴りのようなブーイングが降り注ぎます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Toàn cảnh Rogers Centre rồi tới đám đông trên khán đài.",
+      "era": "移籍騒動の余波",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Toronto_-_ON_-_Rogers_Centre_(Nacht).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Toronto_-_ON_-_Rogers_Centre_(Nacht).jpg",
+        "https://news.yahoo.co.jp/expert/articles/e0fe60092d112bc8397f9a1c6e364326c498ac52"
+      ]
+    },
+    {
+      "label": "第1打席の一撃",
+      "headline": "ライトスタンドへ突き刺す\n先制ホームラン",
+      "lines": [
+        "しかし第1打席に入った大谷は、表情ひとつ変えません。",
+        "内角へ食い込む変化球を完璧に振り抜くと、打球はそのままライトスタンドへ突き刺さる先制ホームランになったのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しかしダイイチダセキに入った大谷は、表情ひとつ変えません。",
+        "内角へ食い込む変化球を完璧に振り抜くと、打球はそのままライトスタンドへ突き刺さる先制ホームランになったのです。"
+      ],
+      "cut": "fade",
+      "why": "Hai góc trong các bài tường thuật đúng trận đánh home run.",
+      "era": "第1打席",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.sponichi.co.jp/baseball/news/2024/04/27/kiji/20240427s00001007118000c.html",
+      "image_urls": [
+        "https://www.sponichi.co.jp/baseball/news/2024/04/27/kiji/20240427s00001007118000c.html",
+        "https://www.tv-tokyo.co.jp/sports/articles/2024/04/033747.html"
+      ]
+    },
+    {
+      "label": "静まり返る球場",
+      "headline": "ただ打つだけだと\n舌を巻いた監督",
+      "lines": [
+        "騒然としていた球場が一瞬で静まり返り、ベンチへ戻った大谷は、わざとブーイングする仲間たちと無邪気に笑い合いました。",
+        "ロバーツ監督も、「彼はブーイングを聞いた。そして打席に立てば、ただ打つだけだ」と舌を巻きます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Băng ghế Dodgers và chân dung HLV Dave Roberts.",
+      "era": "ベンチの笑顔",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.sponichi.co.jp/baseball/news/2026/10/07/gazo/20261007s10001007099000p.html",
+      "image_urls": [
+        "https://www.sponichi.co.jp/baseball/news/2026/10/07/gazo/20261007s10001007099000p.html",
+        "https://commons.wikimedia.org/wiki/File:Dave_Roberts_(7671446)_(cropped).jpg"
+      ]
+    },
+    {
+      "label": "試合後の言葉",
+      "headline": "ブーイングへの\n予想外の答え",
+      "lines": [
+        "さらに現地メディアを心から驚かせたのは、試合後のインタビューでした。",
+        "記者から容赦ないブーイングについて聞かれると、大谷は穏やかな笑顔でこう答えたのです。",
+        "「自分のチームが好きだからこそ、相手の選手にブーイングをするんだと思います」。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Hai tư liệu về Ohtani trước micro.",
+      "era": "試合後の取材",
+      "quotes": [
+        2
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.chunichi.co.jp/article/1153936",
+      "image_urls": [
+        "https://www.chunichi.co.jp/article/1153936",
+        "https://www.sponichi.co.jp/baseball/news/2026/07/11/gazo/20260711s10001007236000p.html"
+      ]
+    },
+    {
+      "label": "器の大きさ",
+      "headline": "4万人さえ称えた\n器の大きさ",
+      "lines": [
+        "「その熱量に、野球が好きなんだというリスペクトを逆に感じましたし、ファンが楽しいのが一番です」。",
+        "自分を叩いた4万人さえ称えてみせた器の大きさに、翌日の地元メディアやファンからも最大級の賛辞が送られました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "「その熱量に、野球が好きなんだというリスペクトを逆に感じましたし、ファンが楽しいのが一番です」。",
+        "自分を叩いたヨンマンニンさえ称えてみせた器の大きさに、翌日の地元メディアやファンからも、最大級の賛辞が送られました。"
+      ],
+      "cut": "dip",
+      "why": "Khán đài Toronto và nụ cười của Ohtani để khép câu đáp.",
+      "era": "最大級の賛辞",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.destinationontario.com/ja-jp/articles/the-toronto-blue-jays-and-baseball-season-ontario",
+      "image_urls": [
+        "https://www.destinationontario.com/ja-jp/articles/the-toronto-blue-jays-and-baseball-season-ontario",
+        "https://full-count.jp/2024/03/06/post1520921/"
+      ]
+    }
+  ]
+}

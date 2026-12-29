@@ -1,0 +1,368 @@
+{
+  "demo": false,
+  "duration_seconds": 65.05,
+  "release": {
+    "url": "",
+    "published": "2026-12-05",
+    "publisher": "日光市公式記録（旧松木村・足尾銅山）、水資源機構（徳山ダム・旧徳山村）、長崎市世界遺産『端島（軍艦島）』公式資料ほか",
+    "title": "日本に実在した、地図から人が消えた場所3選"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Battle-Ship_Island_Nagasaki_Japan.jpg",
+      "title": "Battle-Ship Island Nagasaki Japan.jpg",
+      "creator": "Flickr user: kntrty https://www.flickr.com/photos/kntrty/",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.gunkanjima-museum.jp/data/1208/detail/",
+      "title": "30号棟の奇跡｜軍艦島デジタルミュージアム",
+      "creator": "gunkanjima-museum.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.rinya.maff.go.jp/kanto/policy/business/santi-saigai/ashio/asiokouhaiti.html",
+      "title": "足尾荒廃地の緑化：関東森林管理局",
+      "creator": "rinya.maff.go.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://tanken.com/ashio.html",
+      "title": "足尾銅山が作った日本の技術",
+      "creator": "tanken.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "http://nippon.nation.jp/GENPATSU/matsuki/index.htm",
+      "title": "足尾銅山鉱毒（松木渓谷）",
+      "creator": "nippon.nation.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://old.shoai.ne.jp/tochigi/topgazou/015/asio_matsukimura.html",
+      "title": "足尾松木村跡",
+      "creator": "old.shoai.ne.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tokuyama_Dam_from_Mount_Hanabusa.jpg",
+      "title": "Tokuyama Dam from Mount Hanabusa.jpg",
+      "creator": "Alpsdake",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.chunichi.co.jp/article/86410",
+      "title": "ダムに沈んだ村の激動の記録 写真家・大西暢夫さんが出版：中日 ...",
+      "creator": "chunichi.co.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tokuyama_Dam.jpg",
+      "title": "Tokuyama Dam.jpg",
+      "creator": "Qurren",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "http://blog.livedoor.jp/meteor63/archives/51659630.html",
+      "title": "徳山ダム完成前の旧徳山村門入集落 : Blue Stars",
+      "creator": "blog.livedoor.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nagasaki_Hashima_01-1.png",
+      "title": "Nagasaki Hashima 01-1.png",
+      "creator": "Hisagi (氷鷺)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://serai.jp/hobby/131489",
+      "title": "貴重な記録に！作業員として働きながらカメラに収めた「軍艦島 ...",
+      "creator": "serai.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.gunkanjima-museum.jp/data/1208/detail/",
+      "title": "30号棟の奇跡｜軍艦島デジタルミュージアム",
+      "creator": "gunkanjima-museum.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Gunkanjima_Island.jpg",
+      "title": "Gunkanjima Island.jpg",
+      "creator": "Jordy Meow",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://president.jp/articles/-/87298",
+      "title": "軍艦島で生まれ育った人が｢本当に楽しかった｣と追憶…炭鉱労働者 ...",
+      "creator": "president.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.gltjp.com/ja/article/item/11129/",
+      "title": "世界文化遺産「軍艦島」。船に乗らずに眺められるスポットを紹介 ...",
+      "creator": "gltjp.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "消えた場所3選",
+      "headline": "地図から人が消えた場所3選",
+      "lines": [
+        "日本に実在した、地図から人が消えた場所3選。",
+        "特に3つ目は、かつて東京の9倍もの人口密度がありました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "日本に実在した、地図から人が消えた場所、サンセン。",
+        "特に3つ目は、かつて東京の9倍もの人口密度がありました。"
+      ],
+      "cut": "",
+      "why": "Toàn đảo Hashima, rồi ảnh cũ của khu dân cư.",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Battle-Ship_Island_Nagasaki_Japan.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Battle-Ship_Island_Nagasaki_Japan.jpg",
+        "https://www.gunkanjima-museum.jp/data/1208/detail/"
+      ]
+    },
+    {
+      "label": "1",
+      "headline": "煙で枯れ果てた村",
+      "lines": [
+        "1つ目。"
+      ],
+      "visual": "photo",
+      "value": "1",
+      "evidence": "",
+      "say": [
+        "ひとつめ。"
+      ],
+      "cut": "hard",
+      "why": "Tư liệu vùng mỏ mở mục đầu tiên.",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.rinya.maff.go.jp/kanto/policy/business/santi-saigai/ashio/asiokouhaiti.html",
+      "image_urls": [
+        "https://www.rinya.maff.go.jp/kanto/policy/business/santi-saigai/ashio/asiokouhaiti.html"
+      ]
+    },
+    {
+      "label": "1つ目・松木村",
+      "headline": "墓石だけが残る渓谷",
+      "lines": [
+        "明治時代、日本一の銅山から流れ出た有毒な煙で、周りの山の木が1本残らず枯れ果てた村がありました。",
+        "田んぼも畑も作れなくなり、400年続いた村は1902年にすべて買い上げられて地図から姿を消します。",
+        "いまも岩肌がむき出しの渓谷に墓石だけが残るその村は、栃木の松木村。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "明治時代、日本一の銅山から流れ出た有毒な煙で、周りの山の木が1本残らず枯れ果てた村がありました。",
+        "田んぼも畑も作れなくなり、400年続いた村は1902年にすべて買い上げられて地図から姿を消します。",
+        "いまも岩肌がむき出しの渓谷にボセキだけが残るその村は、栃木のマツキムラ。"
+      ],
+      "cut": "fade",
+      "why": "Từ mỏ đồng qua núi trọc, kết ở bia đá của chính làng Matsuki.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://tanken.com/ashio.html",
+      "image_urls": [
+        "https://tanken.com/ashio.html",
+        "http://nippon.nation.jp/GENPATSU/matsuki/index.htm",
+        "https://old.shoai.ne.jp/tochigi/topgazou/015/asio_matsukimura.html"
+      ]
+    },
+    {
+      "label": "2",
+      "headline": "水の底へ沈んだ村",
+      "lines": [
+        "2つ目。"
+      ],
+      "visual": "photo",
+      "value": "2",
+      "evidence": "",
+      "say": [
+        "ふたつめ。"
+      ],
+      "cut": "hard",
+      "why": "Mặt hồ Tokuyama giới thiệu địa danh thứ hai.",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Tokuyama_Dam_from_Mount_Hanabusa.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Tokuyama_Dam_from_Mount_Hanabusa.jpg"
+      ]
+    },
+    {
+      "label": "2つ目・徳山村",
+      "headline": "渇水の夏に現れる橋",
+      "lines": [
+        "浜名湖の3倍もの水をためる日本最大のダムを造るため、1500人の住民が1000年受け継いだ土地を離れた岐阜の山奥の村です。",
+        "1987年に村は合併。ダムが水をため始めたのは2006年。渇水の夏だけ、昔の橋や石垣が湖の底から姿を現します。",
+        "その村の名前は、徳山村。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ハマナコの3倍もの水をためる日本最大のダムを造るため、1500人の住民が1000年受け継いだ土地を離れた、岐阜の山奥の村です。",
+        "1987年に村は合併。ダムが水をため始めたのは2006年。渇水の夏だけ、昔の橋や石垣が湖の底から姿を現します。",
+        "その村の名前は、トクヤマムラ。"
+      ],
+      "cut": "fade",
+      "why": "Người dân làng cũ, đập và cây cầu ở địa phận Tokuyama trước khi tích nước.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.chunichi.co.jp/article/86410",
+      "image_urls": [
+        "https://www.chunichi.co.jp/article/86410",
+        "https://commons.wikimedia.org/wiki/File:Tokuyama_Dam.jpg",
+        "http://blog.livedoor.jp/meteor63/archives/51659630.html"
+      ]
+    },
+    {
+      "label": "3",
+      "headline": "海に浮かぶ小さな岩島",
+      "lines": [
+        "3つ目。"
+      ],
+      "visual": "photo",
+      "value": "3",
+      "evidence": "",
+      "say": [
+        "みっつめ。"
+      ],
+      "cut": "hard",
+      "why": "Dáng đảo Hashima giữa biển mở mục thứ ba.",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Nagasaki_Hashima_01-1.png",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Nagasaki_Hashima_01-1.png"
+      ]
+    },
+    {
+      "label": "3つ目・端島",
+      "headline": "5200人が暮らした島",
+      "lines": [
+        "長崎の海に浮かぶ小さな岩の島に、かつて5200人もの炭鉱の家族が肩を寄せ合って暮らしていました。",
+        "日本初の鉄筋アパートや映画館、学校まで並びましたが、1974年の閉山で全員が島を去り、無人島になりました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Đời sống cư dân, khu chung cư và hành lang bỏ trống.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://serai.jp/hobby/131489",
+      "image_urls": [
+        "https://serai.jp/hobby/131489",
+        "https://www.gunkanjima-museum.jp/data/1208/detail/",
+        "https://commons.wikimedia.org/wiki/File:Gunkanjima_Island.jpg"
+      ]
+    },
+    {
+      "label": "端島の記憶",
+      "headline": "確かにあった温かい暮らし",
+      "lines": [
+        "その島の名前は、端島、通称・軍艦島。",
+        "かつてそこには、確かに人々の温かい暮らしがありました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "その島の名前は、ハシマ、通称・グンカンジマ。",
+        "かつてそこには、確かに人々の温かい暮らしがありました。"
+      ],
+      "cut": "dip",
+      "why": "Nối ảnh đời thường với toàn đảo nhìn từ biển.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://president.jp/articles/-/87298",
+      "image_urls": [
+        "https://president.jp/articles/-/87298",
+        "https://www.gltjp.com/ja/article/item/11129/"
+      ]
+    }
+  ]
+}

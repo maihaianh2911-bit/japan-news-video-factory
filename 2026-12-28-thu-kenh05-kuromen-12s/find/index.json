@@ -1,0 +1,86 @@
+[
+    {
+        "query":  "music:file:stories/media/music/kagaku-scifi-tension.mp3",
+        "k":  1,
+        "results":  [
+                        {
+                            "seconds":  90,
+                            "license":  "",
+                            "file":  "1-1.mp3",
+                            "title":  "kagaku-scifi-tension.mp3",
+                            "license_url":  "",
+                            "description":  "kept in the repository: stories/media/music/kagaku-scifi-tension.mp3",
+                            "page":  "",
+                            "artist":  "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)"
+                        }
+                    ]
+    },
+    {
+        "query":  "file:stories/media/2026-12-28-thu-kenh05-kuromen-12s/panel_01.jpg",
+        "k":  2,
+        "results":  [
+                        {
+                            "width":  1080,
+                            "height":  1920,
+                            "artist":  "オリジナルイメージ画像",
+                            "description":  "composed from other pictures: stories/media/2026-12-28-thu-kenh05-kuromen-12s/panel_01.jpg",
+                            "page":  "",
+                            "license":  "",
+                            "license_url":  "",
+                            "title":  "panel_01.jpg",
+                            "file":  "2-1.jpg"
+                        }
+                    ]
+    },
+    {
+        "query":  "file:stories/media/2026-12-28-thu-kenh05-kuromen-12s/panel_02.jpg",
+        "k":  3,
+        "results":  [
+                        {
+                            "width":  1080,
+                            "height":  1920,
+                            "artist":  "オリジナルイメージ画像",
+                            "description":  "composed from other pictures: stories/media/2026-12-28-thu-kenh05-kuromen-12s/panel_02.jpg",
+                            "page":  "",
+                            "license":  "",
+                            "license_url":  "",
+                            "title":  "panel_02.jpg",
+                            "file":  "3-1.jpg"
+                        }
+                    ]
+    },
+    {
+        "query":  "file:stories/media/2026-12-28-thu-kenh05-kuromen-12s/panel_03.jpg",
+        "k":  4,
+        "results":  [
+                        {
+                            "width":  1080,
+                            "height":  1920,
+                            "artist":  "オリジナルイメージ画像",
+                            "description":  "composed from other pictures: stories/media/2026-12-28-thu-kenh05-kuromen-12s/panel_03.jpg",
+                            "page":  "",
+                            "license":  "",
+                            "license_url":  "",
+                            "title":  "panel_03.jpg",
+                            "file":  "4-1.jpg"
+                        }
+                    ]
+    },
+    {
+        "query":  "file:stories/media/2026-12-28-thu-kenh05-kuromen-12s/panel_04.jpg",
+        "k":  5,
+        "results":  [
+                        {
+                            "width":  1080,
+                            "height":  1920,
+                            "artist":  "オリジナルイメージ画像",
+                            "description":  "composed from other pictures: stories/media/2026-12-28-thu-kenh05-kuromen-12s/panel_04.jpg",
+                            "page":  "",
+                            "license":  "",
+                            "license_url":  "",
+                            "title":  "panel_04.jpg",
+                            "file":  "5-1.jpg"
+                        }
+                    ]
+    }
+]

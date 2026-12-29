@@ -1,0 +1,557 @@
+{
+  "demo": false,
+  "duration_seconds": 67.58,
+  "release": {
+    "url": "",
+    "published": "2026-12-11",
+    "publisher": "",
+    "title": "（試作）もし今、地球が太陽の引力から外れて宇宙へ放り出されたら"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "hajime.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "tobidasu.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shibuya-ue.jpg",
+      "creator": "Sei F（CC BY-SA 2.0）、文字の後ろを暗く調整 — https://commons.wikimedia.org/wiki/File:Scramble_from_above,_SHIBUYA_SKY_(49367160502)_(cropped).jpg",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "hikari.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kieru.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.pakutaso.com/20171034277post-13529.html",
+      "title": "岡山県笠菅峠で撮影した満天の星空と天の川の写真素材 - フリー ...",
+      "creator": "pakutaso.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "countdown.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kooru1.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Icebreaker_Aurora_on_drift_ice_at_Sea_of_Okhost.jpg",
+      "title": "Icebreaker Aurora on drift ice at Sea of Okhost.jpg",
+      "creator": "Lkj12344321",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kooru2.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "ten.mp4",
+      "creator": "コードで描画（Remotion）：遠ざかって光の点になった太陽と、凍った地平線のイメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.andtrip.jp/article/002586.html",
+      "title": "スノーモンスター現る！！【蔵王の樹氷】｜*and trip. たびびと",
+      "creator": "andtrip.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.reddit.com/r/interestingasfuck/comments/1qjr4d1/that_is_what_siberias_largest_city_looks_like_at/?tl=ja",
+      "title": "that-is-what-siberias-largest- ...",
+      "creator": "reddit.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kooru3.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "taiki.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Mountainous_Shoreline_of_Sputnik_Planum_(PIA20198).png",
+      "title": "Mountainous Shoreline of Sputnik Planum (PIA20198).png",
+      "creator": "NASA",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "yuki.mp4",
+      "creator": "コードで描画（Remotion）：凍った空気が雪になって降るイメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "koori.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Europa_-_Perijove_45_(53255790801).png",
+      "title": "Europa - Perijove 45 (53255790801).png",
+      "creator": "Kevin M. Gill",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "naka.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Brothers_blacksmoker_hires.jpg",
+      "title": "Brothers blacksmoker hires.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "netsu.mp4",
+      "creator": "コードで描画（Remotion）：氷の下の海と熱水噴出孔のイメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "thermococcus-dark.jpg",
+      "creator": "Angels Tapias（顕微鏡撮影: Jeril）(CC BY 3.0)、明暗を反転して暗い背景に変換 — https://commons.wikimedia.org/wiki/File:Thermococcus_gammatolerans.jpg",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "samayou.mp4",
+      "creator": "NASA Earth Observatory の地図（Blue Marble: Next Generation, Reto Stöckli／Earth's City Lights, Craig Mayhew・Robert Simmon, NASA GSFC／Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "ginga.mp4",
+      "creator": "天の川の写真（2MASS/G. Kopan, R. Hurt, Public domain）と NASA Earth Observatory の地図（Blue Marble: Next Generation, Public domain）をもとにコードで描いた動き（Remotion）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "もしも",
+      "headline": "地球が太陽から\n放り出されたら",
+      "lines": [
+        "もし今この瞬間、地球が太陽の引力から外れて、",
+        "宇宙へ放り出されたら、何が起こると思いますか？"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0,
+        1
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "最初の8分",
+      "headline": "最初の8分間",
+      "lines": [
+        "最初の8分間、私たちは何も気づきません。",
+        "太陽の光が地球に届くまで、8分かかるからです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "8分後",
+      "headline": "空が真っ暗に",
+      "lines": [
+        "しかし8分後、空は一瞬で真っ暗になり、",
+        "真昼の空に満天の星が現れます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://www.pakutaso.com/20171034277post-13529.html"
+      ]
+    },
+    {
+      "label": "カウントダウン",
+      "headline": "終末へのカウントダウン",
+      "lines": [
+        "そこから、",
+        "終末へのカウントダウンが始まります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "1週間後",
+      "headline": "海が凍り始める",
+      "lines": [
+        "わずか1週間で、地球の平均気温は0度を下回り、",
+        "世界中の海が凍り始めます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "わずか1週間で、地球の平均気温はれいどを下回り、",
+        "世界中の海が凍り始めます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Icebreaker_Aurora_on_drift_ice_at_Sea_of_Okhost.jpg"
+      ]
+    },
+    {
+      "label": "1年後",
+      "headline": "マイナス70度",
+      "lines": [
+        "1年後には、マイナス70度。",
+        "このころ太陽は、もう小さな光の点にしか見えません。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "氷の下",
+      "headline": "森も都市も氷の下",
+      "lines": [
+        "光合成は完全に止まり、",
+        "森も都市も、",
+        "分厚い氷の下に沈んでいきます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://www.andtrip.jp/article/002586.html",
+      "image_urls": [
+        "https://www.andtrip.jp/article/002586.html",
+        "https://www.reddit.com/r/interestingasfuck/comments/1qjr4d1/that_is_what_siberias_largest_city_looks_like_at/?tl=ja"
+      ]
+    },
+    {
+      "label": "数百年後",
+      "headline": "マイナス200度以下",
+      "lines": [
+        "さらに数百年が過ぎると、",
+        "気温はマイナス200度以下まで急降下します。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "空気の雪",
+      "headline": "空気が雪になる",
+      "lines": [
+        "ここまで冷えると、",
+        "私たちが吸っている空気そのものが凍りつき、",
+        "窒素と酸素の「雪」になって、",
+        "空から降ってきます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Mountainous_Shoreline_of_Sputnik_Planum_(PIA20198).png",
+        ""
+      ]
+    },
+    {
+      "label": "氷の塊",
+      "headline": "大気のない氷の塊",
+      "lines": [
+        "こうして地球は、",
+        "大気すら残らない、完全な氷の塊になります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Europa_-_Perijove_45_(53255790801).png"
+      ]
+    },
+    {
+      "label": "それでも",
+      "headline": "生命は消えない",
+      "lines": [
+        "それでも、すべての生命が消えるわけではありません。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "海の底",
+      "headline": "熱水噴出孔の微生物",
+      "lines": [
+        "凍った海の底、熱水噴出孔のまわりでは、",
+        "地球の中心から届く熱だけを頼りに、",
+        "微生物が何十億年も生き延びると考えられています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "凍った海の底、ねっすいふんしゅつこうのまわりでは、",
+        "地球の中心から届く熱だけを頼りに、",
+        "微生物が何十億年も生き延びると考えられています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Brothers_blacksmoker_hires.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Brothers_blacksmoker_hires.jpg",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "さまよう地球",
+      "headline": "暗い銀河をさまよう",
+      "lines": [
+        "太陽を失った地球は、その小さな命の芽を乗せたまま、暗い銀河を永遠にさまよい続けるのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    }
+  ]
+}

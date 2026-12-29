@@ -1,0 +1,333 @@
+{
+  "demo": false,
+  "duration_seconds": 72.63,
+  "release": {
+    "url": "",
+    "published": "2026-12-29",
+    "publisher": "昭和の学校・家庭生活史アーカイブ・全国銀行協会週休二日制移行記録（1989年2月）",
+    "title": "土曜日なのに朝から学校も会社もあった昭和の「半ドン」…4時間目のチャイムと母の焼きそば、1回20円のガチャガチャの記憶"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.png",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_gekou04.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Schoolkid_wearing_yellow_hat_and_randoseru_in_Japan;_April_2011.jpg",
+      "title": "Schoolkid wearing yellow hat and randoseru in Japan; April 2011.jpg",
+      "creator": "hiro",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_08.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_09.png",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_10.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_11.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:100%E5%86%86%E7%A1%AC%E8%B2%A8.jpg",
+      "title": "100円硬貨.jpg",
+      "creator": "新幹線沿線民",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_gacha20.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_14.png",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_07.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_15.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "昭和の土曜・半ドン",
+      "headline": "朝から学校も会社もあった土曜日",
+      "lines": [
+        "土曜日なのに朝から学校も会社もあった、昭和の「半ドン」を覚えていますか？"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "どようびなのにあさからがっこうもかいしゃもあった、しょうわのはんどんをおぼえていますか？"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "昭和40〜60年代",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "4時間目のチャイムと下校",
+      "headline": "給食なしで飛び出した校門",
+      "lines": [
+        "昼の12時半、4時間目のチャイムと同時に教室の空気が一斉に弾けました。",
+        "土曜日の学校には、給食がありません。",
+        "お腹を空かせた子どもたちが、上履き袋を振り回しながら校門を飛び出します。",
+        "ランドセルが背中で軽く跳ねる、一週間でいちばん自由な帰り道でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ひるのじゅうにじはん、よじかんめのチャイムとどうじにきょうしつのくうきがいっせいにはじけました。",
+        "どようびのがっこうには、きゅうしょくがありません。",
+        "おなかをすかせたこどもたちが、うわばきぶくろをふりまわしながらこうもんをとびだします。",
+        "ランドセルがせなかでかるくはねる、いっしゅうかんでいちばんじゆうなかえりみちでした。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "土曜昼12時半の下校",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Schoolkid_wearing_yellow_hat_and_randoseru_in_Japan;_April_2011.jpg"
+      ]
+    },
+    {
+      "label": "母の焼きそばと麦茶",
+      "headline": "粉末ソースの香ばしい匂い",
+      "lines": [
+        "玄関を開けると、台所から粉末ソースが焦げる香ばしい匂いが漂ってきます。",
+        "食卓の主役は、母が炒めた焼きそばやチャーハン。",
+        "お昼のテレビを見ながら、冷たい麦茶と一緒に夢中で頬張りました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "げんかんをあけると、だいどころからふんまつソースがこげるこうばしいにおいがただよってきます。",
+        "しょくたくのしゅやくは、ははがいためたやきそばやチャーハン。",
+        "おひるのテレビをみながら、つめたいむぎちゃといっしょにむちゅうでほおばりました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "土曜昼の茶の間",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "銀行も正午で閉店",
+      "headline": "父と小学生が歩いた商店街",
+      "lines": [
+        "実は1989年の冬まで、銀行の窓口さえ土曜の昼12時に閉まっていました。",
+        "正午のシャッターが下りると、スーツ姿の父と小学生が同じ商店街を帰ります。",
+        "街じゅうが一斉に休日へ切り替わる、あの独特の解放感。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "じつはせんきゅうひゃくはちじゅうきゅうねんのふゆまで、ぎんこうのまどぐちさえどようのひるじゅうにじにしまっていました。",
+        "しょうごのシャッターがおりると、スーツすがたのちちとしょうがくせいがおなじしょうてんがいをかえります。",
+        "まちじゅうがいっせいにきゅうじつへきりかわる、あのどくとくのかいほうかん。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "昭和〜1989年",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "100円玉と駄菓子屋",
+      "headline": "1回20円のガチャガチャ",
+      "lines": [
+        "午後には100円玉を握りしめ、近所の駄菓子屋へ走りました。",
+        "店先で1回20円のガチャガチャを回し、10円の当たりくじに一喜一憂した長い午後。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ごごにはひゃくえんだまをにぎりしめ、きんじょのだがしやへはしりました。",
+        "みせさきでいっかいにじゅうえんのガチャガチャをまわし、じゅうえんのあたりくじにいっきいちゆうしたながいごご。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "昭和50年代の午後",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:100%E5%86%86%E7%A1%AC%E8%B2%A8.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:100%E5%86%86%E7%A1%AC%E8%B2%A8.jpg",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "土曜昼の定番メニュー",
+      "headline": "二度と戻らない土曜のワクワク",
+      "lines": [
+        "夕方まで外で遊び尽くしても、まだ翌日に日曜日が丸ごと残っている贅沢がありました。",
+        "半ドンで走って帰った土曜のお昼、あなたの家の食卓で待っていた定番メニューは何でしたか？"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ゆうがたまでそとであそびつくしても、まだよくじつににちようびがまるごとのこっているぜいたくがありました。",
+        "はんどんではしってかえったどようのおひる、あなたのいえのしょくたくでまっていたていばんメニューはなんでしたか？"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "消えた土曜の記憶",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    }
+  ]
+}

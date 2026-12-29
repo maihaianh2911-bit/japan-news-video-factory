@@ -1,0 +1,237 @@
+{
+  "demo": false,
+  "duration_seconds": 68.62,
+  "release": {
+    "url": "",
+    "published": "2026-12-15",
+    "publisher": "",
+    "title": "なぜ男ではなく「江戸から出る女性」ばかりが髪の中まで調べられたのか？箱根関所の恐るべき真実"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "ukiyoe_kami_kensa.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hakone_Checkpoint.jpg",
+      "title": "Hakone Checkpoint.jpg",
+      "creator": "Christophe95",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "chizu-hakone-sekisho.mp4",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hakone_Checkpoint_Museum,_weapons,_May_2017.jpg",
+      "title": "Hakone Checkpoint Museum, weapons, May 2017.jpg",
+      "creator": "Celuici",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Map_of_Hakone_no_Seki_-_Hakone_Checkpoint_Exhibition_Hall_-_Hakone_no_Seki_(barrier_station)_-_Hakone,_Japan_-_DSC06020.jpg",
+      "title": "Map of Hakone no Seki - Hakone Checkpoint Exhibition Hall - Hakone no Seki (barrier station) - Hakone, Japan - DSC06020.jpg",
+      "creator": "Daderot",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "ukiyoe_hitomi_machi.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E5%8D%81%E4%B8%89%E6%AC%A1%E4%B9%8B%E5%86%85_%E7%AE%B1%E6%A0%B9_%E6%B9%96%E6%B0%B4%E5%9B%B3-Hakone;_Kosui_MET_DP122184.jpg",
+      "title": "東海道五十三次之内 箱根 湖水図-Hakone; Kosui MET DP122184.jpg",
+      "creator": "Utagawa Hiroshige",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:View_above_Hakone_Checkpoint_Museum,_May_2017.jpg",
+      "title": "View above Hakone Checkpoint Museum, May 2017.jpg",
+      "creator": "Celuici",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E5%8D%81%E4%B8%89%E6%AC%A1_%E7%AE%B1%E6%A0%B9_%E5%A4%9C%E4%B8%AD%E6%9D%BE%E6%98%8E%E3%81%A8%E3%82%8A-Hakone_MET_DP122891.jpg",
+      "title": "東海道五十三次 箱根 夜中松明とり-Hakone MET DP122891.jpg",
+      "creator": "Utagawa Hiroshige",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Lake_Ashi_%26_Mt_Fuji_%26_Hakone_Shrine.jpg",
+      "title": "Lake Ashi & Mt Fuji & Hakone Shrine.jpg",
+      "creator": "Charlie fong",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gnossienne-1.ogg",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "男は通れるのに「江戸を出る女」は\n髪の中まで調べられた箱根関所",
+      "lines": [
+        "江戸時代の箱根関所では、一般の男性は比較的すぐに通れたのに、江戸から外へ出る女性だけは髪の毛の中まで徹底的に調べられていました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "東海道最大の難所：幕府が直轄で監視した「箱根関所」",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Hakone_Checkpoint.jpg"
+      ]
+    },
+    {
+      "label": "人質制度",
+      "headline": "幕府が最も恐れた二つの脅威\n「入り鉄砲に出女」の真実",
+      "lines": [
+        "その理由は、徳川幕府が最も恐れた「入り鉄砲に出女」という鉄の掟にあります。",
+        "当時、全国の大名の妻や子どもは事実上の「人質」として江戸に住まわされており、もし妻たちが領地へ逃げ帰れば、大名が幕府に反乱を起こす恐れがあったのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "参勤交代の掟：全国の大名の妻子を「人質」として江戸屋敷に居住させた",
+      "say": [
+        "その理由は、徳川幕府が最も恐れた「いりでっぽうにでおんな」という鉄の掟にあります。",
+        "当時、全国の大名の妻や子どもは事実上の「人質」として江戸に住まわされており、もし妻たちが領地へ逃げ帰れば、大名が幕府に反乱を起こす恐れがあったのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Hakone_Checkpoint_Museum,_weapons,_May_2017.jpg"
+      ]
+    },
+    {
+      "label": "女手形",
+      "headline": "ほくろの数まで書かれた「女手形」と\n関所に潜む「人見女」",
+      "lines": [
+        "そのため女性が関所を通るには、幕府が発行する「女手形」という特別な通行証が必要で、そこには顔立ちや傷跡、ほくろの位置まで細かく書かれていました。",
+        "そして箱根関所の奥で待ち構えていたのが、「人見女」と呼ばれる幕府雇いのベテラン女性検査官です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "通行許可証『女手形』：髪型・ほくろ・傷跡・背丈まで詳細に記載",
+      "say": [
+        "そのため女性が関所を通るには、幕府が発行する「おんなてがた」という特別な通行証が必要で、そこには顔立ちや傷跡、ほくろの位置まで細かく書かれていました。",
+        "そして箱根関所の奥で待ち構えていたのが、「ひとみおんな」と呼ばれる幕府雇いのベテラン女性検査官です。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Map_of_Hakone_no_Seki_-_Hakone_Checkpoint_Exhibition_Hall_-_Hakone_no_Seki_(barrier_station)_-_Hakone,_Japan_-_DSC06020.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Map_of_Hakone_no_Seki_-_Hakone_Checkpoint_Exhibition_Hall_-_Hakone_no_Seki_(barrier_station)_-_Hakone,_Japan_-_DSC06020.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "身体検査",
+      "headline": "結った黒髪をほどかせる検査\n一文字の違いで何週間も足止め",
+      "lines": [
+        "人見女は旅の女性を別室へ連れて行き、綺麗に結った髪をほどかせて隠し物がないか確かめ、手形の特徴と一箇所でも違っていないか厳しく見比べました。",
+        "もし手形に一文字でも書き間違いがあればその場で足止めとなり、江戸から新しい手形が届くまで何週間も宿で待たされたと記録されています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "人見女の検分：髪を解き、手形の記載と一箇所でも違えば通行不可",
+      "say": [
+        "ひとみおんなは旅の女性を別室へ連れて行き、綺麗に結った髪をほどかせてかくしものがないか確かめ、手形の特徴と一箇所でも違っていないか厳しく見比べました。",
+        "もし手形に一文字でも書き間違いがあればその場で足止めとなり、江戸から新しい手形が届くまで何週間も宿で待たされたと記録されています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E5%8D%81%E4%B8%89%E6%AC%A1%E4%B9%8B%E5%86%85_%E7%AE%B1%E6%A0%B9_%E6%B9%96%E6%B0%B4%E5%9B%B3-Hakone;_Kosui_MET_DP122184.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E5%8D%81%E4%B8%89%E6%AC%A1%E4%B9%8B%E5%86%85_%E7%AE%B1%E6%A0%B9_%E6%B9%96%E6%B0%B4%E5%9B%B3-Hakone;_Kosui_MET_DP122184.jpg",
+        "https://commons.wikimedia.org/wiki/File:View_above_Hakone_Checkpoint_Museum,_May_2017.jpg"
+      ]
+    },
+    {
+      "label": "関所破り",
+      "headline": "山を越える「関所破り」は極刑\n260年の平和を守った鉄の鍵",
+      "lines": [
+        "険しい箱根の山や芦ノ湖に阻まれて脇道もなく、万が一山へ分け入って「関所破り」をすれば、幕府の法律で最も重い極刑が待っていました。",
+        "旅する女性たちを震え上がらせた箱根の厳しい目こそが、260年続く江戸の平和を裏で縛り続けていたのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "御定書百箇条：関所破りは最も重い刑罰が科された（史料に基づく解説）",
+      "say": [
+        "険しい箱根のやまやあしのこに阻まれて脇道もなく、まんがいち山へわけいって「せきしょやぶり」をすれば、幕府の法律で最も重い極刑が待っていました。",
+        "旅する女性たちを震え上がらせた箱根の厳しい目こそが、260年続く江戸の平和を裏で縛り続けていたのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E5%8D%81%E4%B8%89%E6%AC%A1_%E7%AE%B1%E6%A0%B9_%E5%A4%9C%E4%B8%AD%E6%9D%BE%E6%98%8E%E3%81%A8%E3%82%8A-Hakone_MET_DP122891.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E5%8D%81%E4%B8%89%E6%AC%A1_%E7%AE%B1%E6%A0%B9_%E5%A4%9C%E4%B8%AD%E6%9D%BE%E6%98%8E%E3%81%A8%E3%82%8A-Hakone_MET_DP122891.jpg",
+        "https://commons.wikimedia.org/wiki/File:Lake_Ashi_%26_Mt_Fuji_%26_Hakone_Shrine.jpg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "demo": false,
+  "duration_seconds": 65.9,
+  "release": {
+    "url": "",
+    "published": "2026-12-21",
+    "publisher": "",
+    "title": "ゴミゼロの100万人都市・江戸を支えた驚きの職業…紙くずから「抜けた髪・ろうそくの垂れ」まで現金で買い取った究極の循環社会"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "ukiyoe_01.jpg",
+      "creator": "浮世絵風イラスト ／ AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hiroshige_le_pont_Nihonbashi_%C3%A0_l%27aube.jpg",
+      "title": "Hiroshige le pont Nihonbashi à l'aube.jpg",
+      "creator": "Utagawa Hiroshige",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%94%BB%E8%A7%A3%E4%BA%94%E5%8D%81%E4%BD%99%E7%AE%87%E6%9D%A1_%E5%9B%9B%E4%B8%80%E6%9D%A1.png",
+      "title": "画解五十余箇条 四一条.png",
+      "creator": "Shōsai Ikkei",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "chizu-map.mp4",
+      "creator": "図解アニメーション ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Couple_under_umbrella_in_snow.jpg",
+      "title": "Couple under umbrella in snow.jpg",
+      "creator": "Suzuki Harunobu",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_16.jpg",
+      "title": "Fukagawa Edo Museum on the 30th of october 2010 - 16.jpg",
+      "creator": "Lionel Allorge",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Edo_Fukagawa_3.JPG",
+      "title": "Edo Fukagawa 3.JPG",
+      "creator": "DryPot",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_61.jpg",
+      "title": "Fukagawa Edo Museum on the 30th of october 2010 - 61.jpg",
+      "creator": "Lionel Allorge",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Gakiuri.jpg",
+      "title": "Gakiuri.jpg",
+      "creator": "喜田川季荘（1810年生、没年不詳）",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Naniwaya_Okita.jpg",
+      "title": "Naniwaya Okita.jpg",
+      "creator": "Kitagawa Utamaro (1750 - 1806).",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kazu-chart.mp4",
+      "creator": "図解アニメーション ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Gladstone_sanitary_ware_night_soil_containers_3928.JPG",
+      "title": "Gladstone sanitary ware night soil containers 3928.JPG",
+      "creator": "Photograph by Clem Rutter, Rochester, Kent. (www.clemrutter.net).",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "ukiyoe_02.jpg",
+      "creator": "浮世絵風イラスト ／ AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:China;_a_woman_carrying_buckets_of_night-soil._Wellcome_L0056427.jpg",
+      "title": "China; a woman carrying buckets of night-soil. Wellcome L0056427.jpg",
+      "creator": "Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hanging_daikon_by_rumpleteaser.jpg",
+      "title": "Hanging daikon by rumpleteaser.jpg",
+      "creator": "rumpleteaser",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%A0%BD%E5%9F%B9%E4%B8%AD%E3%81%AE%E7%B7%B4%E9%A6%AC%E5%A4%A7%E6%A0%B9.jpg",
+      "title": "栽培中の練馬大根.jpg",
+      "creator": "海獺",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Water_Vender(Harunobu).jpg",
+      "title": "Water Vender(Harunobu).jpg",
+      "creator": "Suzuki Harunobu",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_09.jpg",
+      "title": "Fukagawa Edo Museum on the 30th of october 2010 - 09.jpg",
+      "creator": "Lionel Allorge",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_54.jpg",
+      "title": "Fukagawa Edo Museum on the 30th of october 2010 - 54.jpg",
+      "creator": "Lionel Allorge",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_Edo_Soba_Yatai_03.jpg",
+      "title": "Japanese Edo Soba Yatai 03.jpg",
+      "creator": "DryPot",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "ゴミゼロの100万人都市・江戸\n何でも現金で買う循環社会",
+      "lines": [
+        "人口100万人を超えた巨大都市・江戸には、道端にゴミがほとんど落ちていませんでした。",
+        "紙くずから抜けた髪まで現金で買い取った、究極の循環社会です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "じんこうひゃくまんにんを超えた巨大都市・江戸には、みちばたにゴミがほとんど落ちていませんでした。",
+        "かみくずから抜けたかみまで現金で買い取った、究極のじゅんかんしゃかいです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Hiroshige_le_pont_Nihonbashi_%C3%A0_l%27aube.jpg",
+        "https://commons.wikimedia.org/wiki/File:%E7%94%BB%E8%A7%A3%E4%BA%94%E5%8D%81%E4%BD%99%E7%AE%87%E6%9D%A1_%E5%9B%9B%E4%B8%80%E6%9D%A1.png"
+      ]
+    },
+    {
+      "label": "修理と再生の職人網",
+      "headline": "使い捨てゼロを支えた修理と買い取り職人",
+      "lines": [
+        "当時の江戸には割れた茶碗を直す「焼き継ぎ師」や、破れた古傘を買い取る職人が毎日長屋を回りました。",
+        "着物も古着屋から子ども服や雑巾へと仕立て直され、燃やした灰になるまで使い切られたのです。"
+      ],
+      "visual": "photo",
+      "value": "茶碗も和傘も徹底再生",
+      "evidence": "割れた陶器を直す焼き継ぎ師・古傘買い・数千軒の古着屋が日用品を徹底循環",
+      "say": [
+        "当時の江戸には割れたちゃわんを直すやきつぎしや、破れたふるがさを買い取る職人がまいにちながやを回りました。",
+        "着物もふるぎやから子ども服やぞうきんへとしたてなおされ、燃やしたはいになるまで使い切られたのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Couple_under_umbrella_in_snow.jpg",
+        "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_16.jpg",
+        "https://commons.wikimedia.org/wiki/File:Edo_Fukagawa_3.JPG"
+      ]
+    },
+    {
+      "label": "抜け毛やロウまで買取",
+      "headline": "かまどの灰やろうそくの垂れまで買う専門商",
+      "lines": [
+        "かまどの灰を集めて売る「灰買い」や、燭台から垂れたろうそくの塊だけを買う専門商まで存在しました。",
+        "櫛で抜けた髪の毛さえも商人が買い取り、日本髪のかつらや添え髪へと生まれ変わらせたのです。"
+      ],
+      "visual": "photo",
+      "value": "抜け毛も灰も現金化",
+      "evidence": "灰買い（染色・肥料用）・蝋燭の流れ買い・抜け毛から髷を作る「かもじ屋」",
+      "say": [
+        "かまどのはいを集めて売るはいかいや、しょくだいからたれたろうそくのかたまりだけを買うせんもんしょうまで存在しました。",
+        "くしで抜けたかみのけさえもしょうにんが買い取り、にほんがみのかつらやそえがみへと生まれ変わらせたのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_61.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_61.jpg",
+        "https://commons.wikimedia.org/wiki/File:Gakiuri.jpg",
+        "https://commons.wikimedia.org/wiki/File:Naniwaya_Okita.jpg"
+      ]
+    },
+    {
+      "label": "黄金の資源「下肥」",
+      "headline": "100万人の排泄物を近郊農家が船で買い付け",
+      "lines": [
+        "さらに最大の資源となったのが、100万人の住民が出す排泄物、すなわち有機肥料の「下肥」でした。",
+        "世界の都市が汚物の処理に苦しむ中、江戸では近郊の農家が小舟で乗り入れ、銀や新鮮な野菜を払って競うように買い取ったのです。"
+      ],
+      "visual": "photo",
+      "value": "下肥を銀と野菜で買取",
+      "evidence": "汚物の河川投棄で疫病が流行した欧州と対照的／江戸近郊の農家が銀や大根と交換",
+      "say": [
+        "さらに最大の資源となったのが、ひゃくまんにんの住民が出すはいせつぶつ、すなわちゆうきひりょうの、しもごえでした。",
+        "世界の都市がおぶつの処理に苦しむなか、江戸ではきんこうの農家がこぶねで乗り入れ、ぎんや新鮮な野菜を払って競うように買い取ったのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Gladstone_sanitary_ware_night_soil_containers_3928.JPG",
+        "",
+        "https://commons.wikimedia.org/wiki/File:China;_a_woman_carrying_buckets_of_night-soil._Wellcome_L0056427.jpg"
+      ]
+    },
+    {
+      "label": "都市と農村の完全循環",
+      "headline": "清潔な川と豊かな野菜を生んだ経済の知恵",
+      "lines": [
+        "下肥は捨てれば損になる商品だったため川は清潔に保たれ、練馬大根などの野菜となって江戸の食卓へ戻りました。",
+        "現代が目指す循環型社会を、江戸の人々は200年以上前に商売の力で完成させていたのです。"
+      ],
+      "visual": "photo",
+      "value": "江戸と農村の完全循環",
+      "evidence": "川へ捨てれば損になる商品価値が衛生を維持／練馬大根や小松菜となって江戸へ還元",
+      "say": [
+        "しもごえは捨てれば損になる商品だったため川は清潔に保たれ、ねりまだいこんなどの野菜となって江戸の食卓へ戻りました。",
+        "現代が目指すじゅんかんがたしゃかいを、江戸の人々はにひゃくねんいじょうまえに商売の力で完成させていたのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Hanging_daikon_by_rumpleteaser.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Hanging_daikon_by_rumpleteaser.jpg",
+        "https://commons.wikimedia.org/wiki/File:%E6%A0%BD%E5%9F%B9%E4%B8%AD%E3%81%AE%E7%B7%B4%E9%A6%AC%E5%A4%A7%E6%A0%B9.jpg",
+        "https://commons.wikimedia.org/wiki/File:Water_Vender(Harunobu).jpg"
+      ]
+    },
+    {
+      "label": "深川江戸資料館の展示",
+      "headline": "東京・江東区の深川江戸資料館に\n再現された江戸の暮らしと天秤棒",
+      "lines": [
+        "東京・江東区の深川江戸資料館では、今もゴミを出さずに暮らした長屋の町並みや行商人の天秤棒を間近に見ることができます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "東京都江東区白河・深川江戸資料館／長屋の暮らしと当時の行商人の道具を実物大展示",
+      "say": [
+        "東京・こうとうくのふかがわえどしりょうかんでは、今もゴミを出さずに暮らしたながやのまちなみやぎょうしょうにんのてんびんぼうをまぢかに見ることができます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_09.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_09.jpg",
+        "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_54.jpg",
+        "https://commons.wikimedia.org/wiki/File:Japanese_Edo_Soba_Yatai_03.jpg"
+      ]
+    }
+  ]
+}

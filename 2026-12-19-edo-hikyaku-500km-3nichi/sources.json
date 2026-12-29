@@ -1,0 +1,330 @@
+{
+  "demo": false,
+  "duration_seconds": 68.66,
+  "release": {
+    "url": "",
+    "published": "2026-12-19",
+    "publisher": "",
+    "title": "江戸から京都まで約500キロをたった「3日」で走破！？昼夜リレーで書状を運んだ江戸「飛脚」の超人すぎる真実"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "ukiyoe_01.jpg",
+      "creator": "浮世絵風イラスト ／ AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_postman._Image_from_book_of_1902.jpg",
+      "title": "Japanese postman. Image from book of 1902.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kusakabe_Kimbei_88_Post_Runner.JPG",
+      "title": "Kusakabe Kimbei 88 Post Runner.JPG",
+      "creator": "Kusakabe Kimbei",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "chizu-map.mp4",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Changing_Horses_and_Porters_at_Fujieda_Station_LACMA_M.71.100.26.jpg",
+      "title": "Changing Horses and Porters at Fujieda Station LACMA M.71.100.26.jpg",
+      "creator": "Utagawa Hiroshige",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kanayazaka1.jpg",
+      "title": "Kanayazaka1.jpg",
+      "creator": "Own work",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hikyaku_(%E9%A3%9B%E8%84%9A)_japanese_Courier.jpg",
+      "title": "Hikyaku (飛脚) japanese Courier.jpg",
+      "creator": "Humbert, Aimé, 1819-1900",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kyoto_Gion_Matsuri_J09_129.jpg",
+      "title": "Kyoto Gion Matsuri J09 129.jpg",
+      "creator": "Corpse Reviver",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "ukiyoe_02.jpg",
+      "creator": "浮世絵風イラスト ／ AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kazu-chart.mp4",
+      "creator": "図解アニメーション ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:T%C5%8Dkaid%C5%8D_goj%C5%ABsan_tsugi_saiken_zu%27e,_Shinagawa_by_Hiroshige.jpg",
+      "title": "Tōkaidō gojūsan tsugi saiken zu'e, Shinagawa by Hiroshige.jpg",
+      "creator": "Utagawa Hiroshige",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shono_(5758995475).jpg",
+      "title": "Shono (5758995475).jpg",
+      "creator": "Utagawa Hiroshige",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Beato_courier_or_postman.jpg",
+      "title": "Beato courier or postman.jpg",
+      "creator": "Felice Beato",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Rickshaw_and_postal_service_(1870-1871)_by_Maekawa_Senpan,_Honolulu_Museum_of_Art.jpg",
+      "title": "Rickshaw and postal service (1870-1871) by Maekawa Senpan, Honolulu Museum of Art.jpg",
+      "creator": "Senpan Maekawa",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hiroshige_le_pont_Nihonbashi_%C3%A0_l%27aube.jpg",
+      "title": "Hiroshige le pont Nihonbashi à l'aube.jpg",
+      "creator": "Utagawa Hiroshige",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:1_Chome_Nihonbashimuromachi,_Ch%C5%AB%C5%8D-ku,_T%C5%8Dky%C5%8D-to_103-0022,_Japan_-_panoramio_(7).jpg",
+      "title": "1 Chome Nihonbashimuromachi, Chūō-ku, Tōkyō-to 103-0022, Japan - panoramio (7).jpg",
+      "creator": "kiwa dokokano",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nihonbashi_12.jpg",
+      "title": "Nihonbashi 12.jpg",
+      "creator": "Aimaimyi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "約500キロを3日で走破した\n江戸「飛脚」の超人リレー",
+      "lines": [
+        "車もない江戸時代、江戸から京都までの約500キロをたった3日で走破する男たちがいました。",
+        "昼も夜も止まらず書状をつないだ超人リレー、江戸「飛脚」の真実です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "車もない江戸時代、江戸から京都までのやくごひゃっキロをたったみっかで走破する男たちがいました。",
+        "昼も夜も止まらずしょじょうをつないだ超人リレー、江戸ひきゃくの真実です。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Japanese_postman._Image_from_book_of_1902.jpg",
+        "https://commons.wikimedia.org/wiki/File:Kusakabe_Kimbei_88_Post_Runner.JPG"
+      ]
+    },
+    {
+      "label": "昼夜不眠の宿場リレー",
+      "headline": "宿場ごとに走者を交代する昼夜リレー",
+      "lines": [
+        "旅人が歩いて2週間かかる約500キロの東海道を、最速の飛脚はわずか3日、約72時間で駆け抜けました。",
+        "東海道五十三次の宿場ごとに次の走者が待ち構え、真夜中でも松明を掲げて書状をリレーしていたのです。"
+      ],
+      "visual": "photo",
+      "value": "東海道五十三次",
+      "evidence": "1人で走るのではなく宿場ごとにバトン交代／夜間も松明や提灯を掲げて峠を疾走",
+      "say": [
+        "旅人が歩いてにしゅうかんかかるやくごひゃっキロのとうかいどうを、最速のひきゃくはわずかみっか、やくななじゅうにじかんで駆け抜けました。",
+        "とうかいどうごじゅうさんつぎのしゅくばごとに次のそうしゃが待ち構え、真夜中でもたいまつを掲げてしょじょうをリレーしていたのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Changing_Horses_and_Porters_at_Fujieda_Station_LACMA_M.71.100.26.jpg",
+        "https://commons.wikimedia.org/wiki/File:Kanayazaka1.jpg"
+      ]
+    },
+    {
+      "label": "驚異の装備と携帯食",
+      "headline": "握り飯と梅干しで走り続けた超人",
+      "lines": [
+        "飛脚は体力の消耗を防ぐため、ふんどし一丁に草鞋という極限まで身軽な姿で風を切りました。",
+        "腰に結んだ握り飯と梅干しで素早く塩分を補い、草鞋を何足も履き潰して山道を走り抜けたのです。"
+      ],
+      "visual": "photo",
+      "value": "ふんどし姿に草鞋",
+      "evidence": "空気抵抗と発汗を抑える極限の軽装／塩分とエネルギーを補う握り飯と梅干し",
+      "say": [
+        "ひきゃくは体力のしょうもうを防ぐため、ふんどしいっちょうにわらじという極限まで身軽な姿で風を切りました。",
+        "腰に結んだにぎりめしとうめぼしで素早く塩分を補い、わらじをなんぞくも履き潰してやまみちを走り抜けたのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Hikyaku_(%E9%A3%9B%E8%84%9A)_japanese_Courier.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Hikyaku_(%E9%A3%9B%E8%84%9A)_japanese_Courier.jpg",
+        "https://commons.wikimedia.org/wiki/File:Kyoto_Gion_Matsuri_J09_129.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "1通数十万円の特急便",
+      "headline": "大坂の米相場を競った豪商の特別便",
+      "lines": [
+        "民間の町飛脚による3日半の特急便は、1回につき金4両から5両、現在の価値で数十万円もの高額料金でした。",
+        "それでも大坂の米相場をライバルより半日早く知るため、豪商たちは競って大金を払ったのです。"
+      ],
+      "visual": "photo",
+      "value": "1通で数十万円相当",
+      "evidence": "町飛脚の最速仕立便は金4〜5両／現代価値で数十万円でも商人が競って利用",
+      "say": [
+        "民間のまちびきゃくによるみっかはんの特急便は、いっかいにつききんよんりょうからごりょう、現在の価値ですうじゅうまんえんもの高額料金でした。",
+        "それでもおおさかのこめそうばをライバルよりはんにち早く知るため、豪商たちは競ってたいきんを払ったのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:T%C5%8Dkaid%C5%8D_goj%C5%ABsan_tsugi_saiken_zu%27e,_Shinagawa_by_Hiroshige.jpg",
+        "https://commons.wikimedia.org/wiki/File:Shono_(5758995475).jpg"
+      ]
+    },
+    {
+      "label": "小判も運ぶ絶対の信用",
+      "headline": "日本の正確な郵便・宅配のルーツ",
+      "lines": [
+        "飛脚は手紙だけでなく小判の輸送まで請け負い、万が一紛失すれば問屋が全額を弁償する固い信用を誇りました。",
+        "日本の郵便や宅配便が世界屈指の正確さを持つ土台は、すでに江戸の街道で築かれていたのです。"
+      ],
+      "visual": "photo",
+      "value": "現金も運ぶ信用網",
+      "evidence": "手紙だけでなく金銀や為替も確実に輸送／万一の紛失時は飛脚問屋が全額補償",
+      "say": [
+        "ひきゃくは手紙だけでなくこばんの輸送まで請け負い、まんがいち紛失すればとんやが全額を弁償する固い信用を誇りました。",
+        "にほんの郵便や宅配便がせかいくっしの正確さを持つ土台は、すでに江戸の街道で築かれていたのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Beato_courier_or_postman.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Beato_courier_or_postman.jpg",
+        "https://commons.wikimedia.org/wiki/File:Rickshaw_and_postal_service_(1870-1871)_by_Maekawa_Senpan,_Honolulu_Museum_of_Art.jpg"
+      ]
+    },
+    {
+      "label": "日本橋に残る出発点",
+      "headline": "東京・日本橋のたもとに残る\n五街道の起点と郵便発祥の碑",
+      "lines": [
+        "飛脚たちが駆け出した東京・日本橋のたもとには、今も五街道の起点「日本国道路元標」と郵便発祥の碑が残されています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "東京都中央区日本橋／飛脚が駆け出した五街道の起点に道路元標と記念碑が現存",
+      "say": [
+        "ひきゃくたちが駆け出した東京・にほんばしのたもとには、今もごかいどうの起点、にほんこくどうろげんぴょうと郵便発祥のひが残されています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Hiroshige_le_pont_Nihonbashi_%C3%A0_l%27aube.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Hiroshige_le_pont_Nihonbashi_%C3%A0_l%27aube.jpg",
+        "https://commons.wikimedia.org/wiki/File:1_Chome_Nihonbashimuromachi,_Ch%C5%AB%C5%8D-ku,_T%C5%8Dky%C5%8D-to_103-0022,_Japan_-_panoramio_(7).jpg",
+        "https://commons.wikimedia.org/wiki/File:Nihonbashi_12.jpg"
+      ]
+    }
+  ]
+}

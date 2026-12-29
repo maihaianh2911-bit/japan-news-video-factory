@@ -1,0 +1,428 @@
+{
+  "demo": false,
+  "duration_seconds": 63.02,
+  "release": {
+    "url": "",
+    "published": "2026-12-02",
+    "publisher": "",
+    "title": "アレクサンドロス大王がうらやんだ男、ディオゲネス"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Alexander_the_Great_mosaic.jpg",
+      "title": "Alexander the Great mosaic.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Diogenes_-_Walters_37131.jpg",
+      "title": "Gerome - Diogenes.jpg",
+      "creator": "Jean-Léon Gérôme",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Gaspar_de_Crayer_-_Alexander_and_Diogenes_-_WGA5739.jpg",
+      "title": "Gaspar de Crayer - Alexander and Diogenes - WGA5739.jpg",
+      "creator": "Gaspar de Crayer",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.meisterdrucke.jp/fine-art-prints/Gaetano-Gandolfi/1429354/%E3%82%A2%E3%83%AC%E3%82%AF%E3%82%B5%E3%83%B3%E3%83%89%E3%83%AD%E3%82%B9%E3%81%A8%E3%83%87%E3%82%A3%E3%82%AA%E3%82%B2%E3%83%8D%E3%82%B9.html",
+      "title": "アレクサンドロスとディオゲネス",
+      "creator": "meisterdrucke.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "monsiau.jpg",
+      "creator": "artmuseum.jpn.org",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.meisterdrucke.jp/fine-art-prints/Ivan-Philippovich-Tupylev/84238/%E3%82%A2%E3%83%AC%E3%82%AF%E3%82%B5%E3%83%B3%E3%83%89%E3%83%AD%E3%82%B9%E5%A4%A7%E7%8E%8B%E3%80%81%E3%82%B3%E3%83%AA%E3%83%B3%E3%83%88%E3%82%B9%E3%81%A7%E3%83%87%E3%82%A3%E3%82%AA%E3%82%B2%E3%83%8D%E3%82%B9%E3%82%92%E8%A8%AA%E3%82%8C%E3%82%8B%E3%80%811787%E5%B9%B4.html",
+      "title": "アレクサンドロス大王、コリントスでディオゲネスを訪れる、1787年",
+      "creator": "meisterdrucke.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Bust_of_Alexander_the_Great.jpg",
+      "title": "Bust of Alexander the Great.jpg",
+      "creator": "Satdeep Gill",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Bastein-Lepage_Diogenes.jpg",
+      "title": "Bastein-Lepage Diogenes.jpg",
+      "creator": "Jules Bastien-Lepage",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Edwin_Henry_Landseer_(1802-1873)_-_Alexander_and_Diogenes_-_N00608_-_National_Gallery.jpg",
+      "title": "Edwin Henry Landseer (1802-1873) - Alexander and Diogenes - N00608 - National Gallery.jpg",
+      "creator": "Edwin Landseer",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Salvator_Rosa_-_Diogenes_Casting_Away_His_Cup_-_BF.2004.10_-_Museum_of_Fine_Arts.jpg",
+      "title": "Salvator Rosa - Diogenes Casting Away His Cup - BF.2004.10 - Museum of Fine Arts.jpg",
+      "creator": "Salvator Rosa",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Salvator_Rosa_-_Diogenes_Casting_Away_His_Cup_-_BF.2004.10_-_Museum_of_Fine_Arts.jpg",
+      "title": "Salvator Rosa - Diogenes Casting Away His Cup - BF.2004.10 - Museum of Fine Arts.jpg",
+      "creator": "Salvator Rosa",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:(Toulouse)_Diog%C3%A8ne_%C3%A0_la_lanterne_-_Mattia_Preti_-_Montauban,_Mus%C3%A9e_ingres-Bourdelle.jpg",
+      "title": "(Toulouse) Diogène à la lanterne - Mattia Preti - Montauban, Musée ingres-Bourdelle.jpg",
+      "creator": "Didier Descouens",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://www.meisterdrucke.jp/fine-art-prints/Jacques-Grasset-de-Saint-Sauveur/1110799/%E3%83%AD%E3%83%BC%E3%83%9E%E3%81%AE%E8%BB%8D%E8%88%B9%E3%82%AC%E3%83%AC%E3%83%BC%E8%88%B9%E3%81%AB%E6%90%AD%E8%BC%89%E3%81%95%E3%82%8C%E3%81%9F%E3%83%89%E3%82%A5%E3%82%A4%E3%83%AA%E3%82%A6%E3%82%B9%E3%81%AE%E3%82%B3%E3%83%AB%E3%82%A6%E3%82%B9%EF%BC%88%E6%8E%A5%E8%88%B7%E8%A3%85%E7%BD%AE%EF%BC%89%E3%80%81%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B0%E3%83%A9%E3%83%83%E3%82%BB%E3%83%BB%E3%83%89%E3%83%BB%E3%82%B5%E3%83%B3%EF%BC%9D%E3%82%BD%E3%83%B4%E3%83%BC%E3%83%AB%EF%BC%881757-1810%E5%B9%B4%EF%BC%89%E4%BD%9C%E3%80%81%E5%8F%A4%E4%BB%A3%E3%83%AD%E3%83%BC%E3%83%9E%E3%81%AE%E7%89%88%E7%94%BB.html",
+      "title": "ローマの軍船ガレー船に搭載されたドゥイリウスのコルウス（接舷 ...",
+      "creator": "meisterdrucke.jp",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kassel,_Gem%C3%A4ldegalerie_Alte_Meister,_Giuseppe_Antonio_Petrini,_Diogenes_mit_der_Laterne.jpg",
+      "title": "Kassel, Gemäldegalerie Alte Meister, Giuseppe Antonio Petrini, Diogenes mit der Laterne.jpg",
+      "creator": "Dguendel",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:The_Death_of_Alexander_the_Great_after_the_painting_by_Karl_von_Piloty_(1886).jpg",
+      "title": "The Death of Alexander the Great after the painting by Karl von Piloty (1886).jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://ancientcorinthos.com/ja-JP/",
+      "title": "古代コリントス遺跡 チケット · 優先入場 · 2026",
+      "creator": "ancientcorinthos.com",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Waterhouse-Diogenes.jpg",
+      "title": "Waterhouse-Diogenes.jpg",
+      "creator": "John William Waterhouse",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "Clair de Lune by Claude Debussy (1905, piano solo).opus",
+    "page": "https://commons.wikimedia.org/wiki/File:Clair_de_Lune_by_Claude_Debussy_(1905,_piano_solo).opus",
+    "creator": "Claude Debussy",
+    "license": "Public domain"
+  },
+  "scenes": [
+    {
+      "label": "放浪者",
+      "headline": "放浪者",
+      "lines": [
+        "アレクサンドロス大王が、ただ一人うらやんだのは、樽の中で暮らす、一人の放浪者でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Mở đầu: gương mặt Alexander trong tranh khảm nổi tiếng, rồi Diogenes trong cái chum (Gérôme).",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Alexander_the_Great_mosaic.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Alexander_the_Great_mosaic.jpg",
+        "https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Diogenes_-_Walters_37131.jpg"
+      ]
+    },
+    {
+      "label": "若き王",
+      "headline": "若き王",
+      "lines": [
+        "ギリシャを従え、名声の頂点にあった若き王は、自らその男、ディオゲネスを訪ね、こう申し出ます。「望みを何でも言うがよい」"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Vị vua trẻ oai vệ giữa quân lính, rồi cúi xuống ngỏ lời với Diogenes.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Gaspar_de_Crayer_-_Alexander_and_Diogenes_-_WGA5739.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Gaspar_de_Crayer_-_Alexander_and_Diogenes_-_WGA5739.jpg",
+        "https://www.meisterdrucke.jp/fine-art-prints/Gaetano-Gandolfi/1429354/%E3%82%A2%E3%83%AC%E3%82%AF%E3%82%B5%E3%83%B3%E3%83%89%E3%83%AD%E3%82%B9%E3%81%A8%E3%83%87%E3%82%A3%E3%82%AA%E3%82%B2%E3%83%8D%E3%82%B9.html"
+      ]
+    },
+    {
+      "label": "日なた",
+      "headline": "日なた",
+      "lines": [
+        "日なたで寝そべっていたディオゲネスは、顔も上げずに答えました。「そこをどいてくれ。日が当たらない」"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "Diogenes nằm phơi nắng, giơ tay xua Alexander: 'tránh ra, che nắng của tôi' (tranh Monsiau).",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "家来",
+      "headline": "家来",
+      "lines": [
+        "家来たちは笑いましたが、王だけは笑いませんでした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Đám tùy tùng đứng sau lưng vua, nhìn Diogenes nằm dưới đất (tranh 1787).",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.meisterdrucke.jp/fine-art-prints/Ivan-Philippovich-Tupylev/84238/%E3%82%A2%E3%83%AC%E3%82%AF%E3%82%B5%E3%83%B3%E3%83%89%E3%83%AD%E3%82%B9%E5%A4%A7%E7%8E%8B%E3%80%81%E3%82%B3%E3%83%AA%E3%83%B3%E3%83%88%E3%82%B9%E3%81%A7%E3%83%87%E3%82%A3%E3%82%AA%E3%82%B2%E3%83%8D%E3%82%B9%E3%82%92%E8%A8%AA%E3%82%8C%E3%82%8B%E3%80%811787%E5%B9%B4.html",
+      "image_urls": [
+        "https://www.meisterdrucke.jp/fine-art-prints/Ivan-Philippovich-Tupylev/84238/%E3%82%A2%E3%83%AC%E3%82%AF%E3%82%B5%E3%83%B3%E3%83%89%E3%83%AD%E3%82%B9%E5%A4%A7%E7%8E%8B%E3%80%81%E3%82%B3%E3%83%AA%E3%83%B3%E3%83%88%E3%82%B9%E3%81%A7%E3%83%87%E3%82%A3%E3%82%AA%E3%82%B2%E3%83%8D%E3%82%B9%E3%82%92%E8%A8%AA%E3%82%8C%E3%82%8B%E3%80%811787%E5%B9%B4.html"
+      ]
+    },
+    {
+      "label": "王の言葉",
+      "headline": "王の言葉",
+      "lines": [
+        "「もし私がアレクサンドロスでなかったら、ディオゲネスになりたかった」"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "dip",
+      "why": "Tượng Alexander khi nói câu 'ta muốn được làm Diogenes'.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Bust_of_Alexander_the_Great.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Bust_of_Alexander_the_Great.jpg"
+      ]
+    },
+    {
+      "label": "持ち物",
+      "headline": "持ち物",
+      "lines": [
+        "この男は、家も財産も持たず、持ち物は、マントと杖と、水を飲む茶わん一つだけでした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "slide",
+      "why": "Sang đời Diogenes: ông ngồi trần trụi, không gì trong tay.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Bastein-Lepage_Diogenes.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Bastein-Lepage_Diogenes.jpg"
+      ]
+    },
+    {
+      "label": "犬",
+      "headline": "犬",
+      "lines": [
+        "人々は彼を「犬」と呼び、本人も平気でそう名乗りました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Tranh Landseer vẽ chó tên 'Alexander và Diogenes': người ta gọi ông là chó.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Edwin_Henry_Landseer_(1802-1873)_-_Alexander_and_Diogenes_-_N00608_-_National_Gallery.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Edwin_Henry_Landseer_(1802-1873)_-_Alexander_and_Diogenes_-_N00608_-_National_Gallery.jpg"
+      ]
+    },
+    {
+      "label": "茶わん",
+      "headline": "茶わん",
+      "lines": [
+        "ある日、子どもが両手で水をすくって飲むのを見ると、「子どもに負けた」と言って、その茶わんまで捨ててしまいます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Tranh Salvator Rosa: đứa trẻ vốc nước uống, rồi Diogenes nhìn xuống — ông vứt luôn cái chén.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Salvator_Rosa_-_Diogenes_Casting_Away_His_Cup_-_BF.2004.10_-_Museum_of_Fine_Arts.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Salvator_Rosa_-_Diogenes_Casting_Away_His_Cup_-_BF.2004.10_-_Museum_of_Fine_Arts.jpg",
+        "https://commons.wikimedia.org/wiki/File:Salvator_Rosa_-_Diogenes_Casting_Away_His_Cup_-_BF.2004.10_-_Museum_of_Fine_Arts.jpg"
+      ]
+    },
+    {
+      "label": "ランプ",
+      "headline": "ランプ",
+      "lines": [
+        "昼間からランプをともして町を歩き、「人間を探しているのだ」と言ったこともあります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Diogenes cầm đèn đi giữa ban ngày.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:(Toulouse)_Diog%C3%A8ne_%C3%A0_la_lanterne_-_Mattia_Preti_-_Montauban,_Mus%C3%A9e_ingres-Bourdelle.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:(Toulouse)_Diog%C3%A8ne_%C3%A0_la_lanterne_-_Mattia_Preti_-_Montauban,_Mus%C3%A9e_ingres-Bourdelle.jpg"
+      ]
+    },
+    {
+      "label": "奴隷",
+      "headline": "奴隷",
+      "lines": [
+        "海賊にさらわれ、奴隷として売られたときも、「何ができる」と聞かれて、「人を治めることだ。主人が要る者に、私を売れ」と答えました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "slide",
+      "why": "Thuyền chiến cổ trên biển (bị cướp biển bắt), rồi Diogenes đáp 'cai trị người'.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://www.meisterdrucke.jp/fine-art-prints/Jacques-Grasset-de-Saint-Sauveur/1110799/%E3%83%AD%E3%83%BC%E3%83%9E%E3%81%AE%E8%BB%8D%E8%88%B9%E3%82%AC%E3%83%AC%E3%83%BC%E8%88%B9%E3%81%AB%E6%90%AD%E8%BC%89%E3%81%95%E3%82%8C%E3%81%9F%E3%83%89%E3%82%A5%E3%82%A4%E3%83%AA%E3%82%A6%E3%82%B9%E3%81%AE%E3%82%B3%E3%83%AB%E3%82%A6%E3%82%B9%EF%BC%88%E6%8E%A5%E8%88%B7%E8%A3%85%E7%BD%AE%EF%BC%89%E3%80%81%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B0%E3%83%A9%E3%83%83%E3%82%BB%E3%83%BB%E3%83%89%E3%83%BB%E3%82%B5%E3%83%B3%EF%BC%9D%E3%82%BD%E3%83%B4%E3%83%BC%E3%83%AB%EF%BC%881757-1810%E5%B9%B4%EF%BC%89%E4%BD%9C%E3%80%81%E5%8F%A4%E4%BB%A3%E3%83%AD%E3%83%BC%E3%83%9E%E3%81%AE%E7%89%88%E7%94%BB.html",
+      "image_urls": [
+        "https://www.meisterdrucke.jp/fine-art-prints/Jacques-Grasset-de-Saint-Sauveur/1110799/%E3%83%AD%E3%83%BC%E3%83%9E%E3%81%AE%E8%BB%8D%E8%88%B9%E3%82%AC%E3%83%AC%E3%83%BC%E8%88%B9%E3%81%AB%E6%90%AD%E8%BC%89%E3%81%95%E3%82%8C%E3%81%9F%E3%83%89%E3%82%A5%E3%82%A4%E3%83%AA%E3%82%A6%E3%82%B9%E3%81%AE%E3%82%B3%E3%83%AB%E3%82%A6%E3%82%B9%EF%BC%88%E6%8E%A5%E8%88%B7%E8%A3%85%E7%BD%AE%EF%BC%89%E3%80%81%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B0%E3%83%A9%E3%83%83%E3%82%BB%E3%83%BB%E3%83%89%E3%83%BB%E3%82%B5%E3%83%B3%EF%BC%9D%E3%82%BD%E3%83%B4%E3%83%BC%E3%83%AB%EF%BC%881757-1810%E5%B9%B4%EF%BC%89%E4%BD%9C%E3%80%81%E5%8F%A4%E4%BB%A3%E3%83%AD%E3%83%BC%E3%83%9E%E3%81%AE%E7%89%88%E7%94%BB.html",
+        "https://commons.wikimedia.org/wiki/File:Kassel,_Gem%C3%A4ldegalerie_Alte_Meister,_Giuseppe_Antonio_Petrini,_Diogenes_mit_der_Laterne.jpg"
+      ]
+    },
+    {
+      "label": "同じ日",
+      "headline": "同じ日",
+      "lines": [
+        "それから十数年後、王はバビロンで、ディオゲネスはコリントスで、同じ日にこの世を去りました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "dip",
+      "why": "Alexander chết ở Babylon, rồi tàn tích Corinth nơi Diogenes chết cùng ngày.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:The_Death_of_Alexander_the_Great_after_the_painting_by_Karl_von_Piloty_(1886).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:The_Death_of_Alexander_the_Great_after_the_painting_by_Karl_von_Piloty_(1886).jpg",
+        "https://ancientcorinthos.com/ja-JP/"
+      ]
+    },
+    {
+      "label": "教え",
+      "headline": "教え",
+      "lines": [
+        "何も欲しがらない人を、世界の王でさえ、動かすことはできないのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "dip",
+      "why": "Khép lại: Diogenes trong cái chum giữa phố (Waterhouse).",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Waterhouse-Diogenes.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Waterhouse-Diogenes.jpg"
+      ]
+    }
+  ]
+}

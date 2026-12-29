@@ -1,0 +1,136 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/bach-prelude-c-warm.mp3",
+  "results": [
+   {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "description": "kept in the repository: stories/media/music/bach-prelude-c-warm.mp3",
+    "file": "1-1.mp3",
+    "seconds": 161.5
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "file:stories/media/2026-12-21-ura-100en-tamago-jikan/01.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-ura-100en-tamago-jikan/01.jpg'"
+ },
+ {
+  "k": 3,
+  "query": "file:stories/media/2026-12-21-ura-100en-tamago-jikan/02.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-ura-100en-tamago-jikan/02.jpg'"
+ },
+ {
+  "k": 4,
+  "query": "file:stories/media/2026-12-21-ura-100en-tamago-jikan/03.jpg",
+  "results": [
+   {
+    "title": "03.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナル風刺漫画",
+    "description": "composed from other pictures: stories/media/2026-12-21-ura-100en-tamago-jikan/03.jpg",
+    "file": "4-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "file:stories/media/2026-12-21-ura-100en-tamago-jikan/04.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-ura-100en-tamago-jikan/04.jpg'"
+ },
+ {
+  "k": 6,
+  "query": "file:stories/media/2026-12-21-ura-100en-tamago-jikan/05.jpg",
+  "results": [
+   {
+    "title": "05.jpg",
+    "page": "",
+    "width": 756,
+    "height": 1344,
+    "license": "",
+    "license_url": "",
+    "artist": "オリジナル風刺漫画",
+    "description": "composed from other pictures: stories/media/2026-12-21-ura-100en-tamago-jikan/05.jpg",
+    "file": "6-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 7,
+  "query": "file:stories/media/2026-12-21-ura-100en-tamago-jikan/06.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-ura-100en-tamago-jikan/06.jpg'"
+ },
+ {
+  "k": 8,
+  "query": "file:stories/media/2026-12-21-ura-100en-tamago-jikan/07.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-ura-100en-tamago-jikan/07.jpg'"
+ },
+ {
+  "k": 9,
+  "query": "file:stories/media/2026-12-21-ura-100en-tamago-jikan/08.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-ura-100en-tamago-jikan/08.jpg'"
+ },
+ {
+  "k": 10,
+  "query": "file:stories/media/2026-12-21-ura-100en-tamago-jikan/09.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-ura-100en-tamago-jikan/09.jpg'"
+ },
+ {
+  "k": 11,
+  "query": "file:stories/media/2026-12-21-ura-100en-tamago-jikan/10.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-ura-100en-tamago-jikan/10.jpg'"
+ },
+ {
+  "k": 12,
+  "query": "file:stories/media/2026-12-21-ura-100en-tamago-jikan/11.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-ura-100en-tamago-jikan/11.jpg'"
+ },
+ {
+  "k": 13,
+  "query": "file:stories/media/2026-12-21-ura-100en-tamago-jikan/12.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-ura-100en-tamago-jikan/12.jpg'"
+ },
+ {
+  "k": 14,
+  "query": "file:stories/media/2026-12-21-ura-100en-tamago-jikan/13.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-ura-100en-tamago-jikan/13.jpg'"
+ },
+ {
+  "k": 15,
+  "query": "file:stories/media/2026-12-21-ura-100en-tamago-jikan/14.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-ura-100en-tamago-jikan/14.jpg'"
+ },
+ {
+  "k": 16,
+  "query": "file:stories/media/2026-12-21-ura-100en-tamago-jikan/15.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-ura-100en-tamago-jikan/15.jpg'"
+ },
+ {
+  "k": 17,
+  "query": "file:stories/media/2026-12-21-ura-100en-tamago-jikan/16.jpg",
+  "results": [],
+  "error": "ValueError: file: must name a picture under stories/media/, got 'stories/media/2026-12-21-ura-100en-tamago-jikan/16.jpg'"
+ }
+]

@@ -1,0 +1,670 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/satie-gymnopedie-3.mp3",
+  "results": [
+   {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Erik Satie / Public domain",
+    "description": "kept in the repository: stories/media/music/satie-gymnopedie-3.mp3",
+    "file": "1-1.mp3",
+    "seconds": 91.1
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "file:stories/media/2026-12-15-kiska-kiseki/chizu-kiska-tettai.mp4",
+  "results": [
+   {
+    "title": "chizu-kiska-tettai.mp4",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "元動画",
+    "description": "clip from the source video: stories/media/2026-12-15-kiska-kiseki/chizu-kiska-tettai.mp4",
+    "file": "2-1.jpg",
+    "clip": "2-1.mp4",
+    "seconds": 5.0
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "Masatomi Kimura",
+  "results": [
+   {
+    "title": "File:Masatomi Kimura.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Masatomi_Kimura.jpg",
+    "width": 688,
+    "height": 1000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Yamatonadesiko1942",
+    "description": "Masatomi Kimura as captain of Shiretoko",
+    "file": "3-1.jpg",
+    "sharp": 27
+   }
+  ]
+ },
+ {
+  "k": 4,
+  "query": "Kiska World War II",
+  "results": [
+   {
+    "title": "File:Kiska bombed 1942.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kiska_bombed_1942.jpg",
+    "width": 3941,
+    "height": 3194,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "USAAF",
+    "description": "Aerial photo of a U.S. Army Air Forces attack on Kiska island, Alaska (USA), in 1942.Original caption: \"Kiska, Aleutian Islands. Bombs dropping in train from a United States Army Air Force plane on a Jap objective. Our flyers in Alaska relentlessly pursue their assignment to blast the Japs from thei",
+    "file": "4-1.jpg",
+    "sharp": 26
+   },
+   {
+    "title": "File:Burning Japanese ships at Kiska c1943.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Burning_Japanese_ships_at_Kiska_c1943.jpg",
+    "width": 1800,
+    "height": 1029,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "USAF",
+    "description": "Japanese shipping is left burning in a Kiska harbor following a raid by U.S. Army Air Force 11th Air Force aircraft.",
+    "file": "4-2.jpg",
+    "sharp": 46
+   },
+   {
+    "title": "File:Kiska island bombed 1943.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kiska_island_bombed_1943.jpg",
+    "width": 3681,
+    "height": 3448,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "USAAF",
+    "description": "Aerial photo of a U.S. Army Air Forces attack on Kiska island, Alaska (USA), circa 1943.Original caption: \"A train of bombs drops from United States Army Air forces plane on territory in the Aleutians held by the Japanese. Our fighting forces harass the enemy at this important outpost daily.\"",
+    "file": "4-3.jpg",
+    "sharp": 35
+   },
+   {
+    "title": "File:Kiska recon photo NAN12-2-43.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kiska_recon_photo_NAN12-2-43.jpg",
+    "width": 936,
+    "height": 737,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "USN",
+    "description": "Aerial reconnaissance photo of the Japanese-held Aleutian Island of Kiska, taken in 1943.",
+    "file": "4-4.jpg",
+    "sharp": 32
+   },
+   {
+    "title": "File:Japanese cruiser attacked Kiska Island 1943.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Japanese_cruiser_attacked_Kiska_Island_1943.jpg",
+    "width": 3561,
+    "height": 3462,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "USAAF",
+    "description": "Aerial photo of a U.S. Army Air Forces attack on a Japanese cruiser at Kiska Harbor, Kiska island, Alaska (USA), circa 1943. The cruiser is protected by torpedo nets.Original caption: \"A train of bombs drops from United States Army Air forces plane on territory in the Aleutians held by the Japanese.",
+    "file": "4-5.jpg",
+    "sharp": 48
+   },
+   {
+    "title": "File:Japanese decoy aircraft on Kiska in June 1942.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Japanese_decoy_aircraft_on_Kiska_in_June_1942.jpg",
+    "width": 960,
+    "height": 665,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "USN",
+    "description": "Decoy aircraft are laid out by occupying Japanese forces on a shoreline on Kiska Island, Alaska, on 18 June 1942.",
+    "file": "4-6.jpg",
+    "sharp": 12
+   },
+   {
+    "title": "File:Abandoned Japanese submarines on Kiska 3599747.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Abandoned_Japanese_submarines_on_Kiska_3599747.jpg",
+    "width": 600,
+    "height": 628,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Canada. Dept. of National Defence / Library and Archives Canada / PA-213572",
+    "description": "Canadian and American soldiers examining abandoned Japanese submarines on Kiska, Aleutian Islands, September 1, 1943.",
+    "file": "4-7.jpg",
+    "sharp": 48
+   },
+   {
+    "title": "File:Kiska Reconnaissance Photo - 11 October 1942.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kiska_Reconnaissance_Photo_-_11_October_1942.jpg",
+    "width": 1824,
+    "height": 1283,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "United States Air Force",
+    "description": "Kiska Reconnaissance Photo - 11 October 1942",
+    "file": "4-8.jpg",
+    "sharp": 40
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "Operation Cottage Kiska",
+  "results": [
+   {
+    "title": "File:Troops marching up beach during loading for Kiska operation, 13 August 1943 (80-G-475421).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Troops_marching_up_beach_during_loading_for_Kiska_operation,_13_August_1943_(80-G-475421).jpg",
+    "width": 4618,
+    "height": 4410,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lt. Horace Bristol, USNR, Steichen photographic unit",
+    "description": "80-G-475421: Aleutian Island Campaign, June 1942-August 1943. Kiska Operation, 13 August 1943. Troops march up the beach at Adak, during pre-invasion loading for the Kiska Operation, 13 August 1943. LCM behind the soldiers is from USS Zeilin (APA-3). USS Pennsylvania (BB-38) is in the far right dist",
+    "file": "5-1.jpg",
+    "sharp": 38
+   },
+   {
+    "title": "File:US landings on Kiska.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:US_landings_on_Kiska.jpg",
+    "width": 720,
+    "height": 572,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "US Navy",
+    "description": "LSTs unloading on Kiska after the landings, USN Combat Narrative: The Aleutians Campaign, The Public's Library and Digital Archive",
+    "file": "5-2.jpg",
+    "sharp": 37
+   },
+   {
+    "title": "File:Planning the Kiska Expedition during Aleutian Islands Campaign (22431162748).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Planning_the_Kiska_Expedition_during_Aleutian_Islands_Campaign_(22431162748).jpg",
+    "width": 2406,
+    "height": 1761,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Museum of the U.S. Navy",
+    "description": "Lot-803-3: Aleutian Islands Campaign, June 1942 - August 1943. Planning for the Kiska Expedition. American and Canadian military leaders in the North Pacific are shown here holding a final conference at the Aleutian headquarters of Vice Admiral Thomas C. Kinkaid, Commander, North Pacific Force, befo",
+    "file": "5-3.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:SC 337257 - Men hauling guns up the slopes of Lily Beach. Kiska. 16 August, 1943.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SC_337257_-_Men_hauling_guns_up_the_slopes_of_Lily_Beach._Kiska._16_August,_1943.jpg",
+    "width": 5465,
+    "height": 4168,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Signal Corps Archive",
+    "description": "Photographer not credited. Photo Source: U.S. National Archives. Digitized by Signal Corps Archive.",
+    "file": "5-4.jpg",
+    "sharp": 35
+   },
+   {
+    "title": "File:Troops loading on transports for the invasion of Kiska - NARA - 195306.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Troops_loading_on_transports_for_the_invasion_of_Kiska_-_NARA_-_195306.jpg",
+    "width": 3000,
+    "height": 2404,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown authorUnknown author or not provided",
+    "description": "",
+    "file": "5-5.jpg",
+    "sharp": 37
+   },
+   {
+    "title": "File:Kiska Expedition Planning Meeting View 2, circa 1943 (48233305572).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kiska_Expedition_Planning_Meeting_View_2,_circa_1943_(48233305572).jpg",
+    "width": 2806,
+    "height": 2215,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "USMC Archives from Quantico, USA",
+    "description": "Planning for the Kiska Expedition. American and Canadian military leaders in the North Pacific are shown here holding a final conference at the Aleutian headquarters of Vice Admiral Thomas C. Kinkaid, Commander, North Pacific Force, before the Allied landing on Kiska, August 15, 1943. Seated (left t",
+    "file": "5-6.jpg",
+    "sharp": 23
+   },
+   {
+    "title": "File:Kiska Expedition Planning Meeting View 1, circa 1943 (48233305652).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kiska_Expedition_Planning_Meeting_View_1,_circa_1943_(48233305652).jpg",
+    "width": 2806,
+    "height": 2215,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "USMC Archives from Quantico, USA",
+    "description": "American and Canadian military leaders in the North Pacific are shown here holding a final conference at the Aleutian headquarters of Vice Admiral Thomas C. Kinkaid, Commander, North Pacific Force, before the Allied landing on Kiska, August 15, 1943. Seated from left: Holland Smith, Unidentified, Un",
+    "file": "5-7.jpg",
+    "sharp": 23
+   },
+   {
+    "title": "File:Allied Landing on Kiska Island, Aleutian Islands, Alaska, August 15, 1943 (22228539173).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Allied_Landing_on_Kiska_Island,_Aleutian_Islands,_Alaska,_August_15,_1943_(22228539173).jpg",
+    "width": 2702,
+    "height": 2062,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Museum of the U.S. Navy",
+    "description": "Lot-803-5: Aleutian Islands Campaign, June 1942 - August 1943. Allied Landing on Kiska Island, August 15, 1943. Coordinating the job on the Kiska beach. Each member of the landing party with his specified job to do, the problem of occupying Kiska goes forward. Men in foreground (before megaphone) di",
+    "file": "5-8.jpg",
+    "sharp": 37
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "Japanese cruiser Abukuma",
+  "results": [
+   {
+    "title": "File:Abukuma cl1941.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Abukuma_cl1941.jpg",
+    "width": 2560,
+    "height": 1680,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown authorUnknown author",
+    "description": "Imperial Japanese Navy photograph of light cruiser Abukuma in 1941, shortly before sailing on the Pearl Harbor raid. This photo clearly shows the seaplane catapult with E7K (\"Alf\") floatplane mounted and ready to launch. It was originally published with permission in the 1941 edition of Jane's Fight",
+    "file": "6-1.jpg",
+    "sharp": 18
+   },
+   {
+    "title": "File:Abukuma-19411207-1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Abukuma-19411207-1.jpg",
+    "width": 902,
+    "height": 1262,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown authorUnknown author",
+    "description": "A view of the bridge of the Japanese light cruiser Abukuma during the attack on Pearl Harbor",
+    "file": "6-2.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "File:G3qq2CzWYAAOrLB.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:G3qq2CzWYAAOrLB.jpg",
+    "width": 1079,
+    "height": 555,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown authorUnknown author",
+    "description": "The Japanese light cruisers Naka and Abukuma",
+    "file": "6-3.jpg",
+    "sharp": 47
+   },
+   {
+    "title": "File:HEBnq5Ra0AAqTP4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:HEBnq5Ra0AAqTP4.jpg",
+    "width": 924,
+    "height": 578,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown authorUnknown author",
+    "description": "The communication room of the Japanese light cruiser Abukuma.",
+    "file": "6-4.jpg",
+    "sharp": 18
+   },
+   {
+    "title": "File:KdB Staring Bay1942 1 copy.png",
+    "page": "https://commons.wikimedia.org/wiki/File:KdB_Staring_Bay1942_1_copy.png",
+    "width": 1202,
+    "height": 500,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown authorUnknown author",
+    "description": "A view of the Japanese fleet anchored in Staring Bay taken from the floatplane of the heavy cruiser Atago. Several Japanese ships are labeled, including the aircraft carriers Akagi and Kaga, the battleships Kongo, Hiei, and Kirishima, the heavy cruisers Takao, Atago, Tone, and Chikuma, and the light",
+    "file": "6-5.jpg",
+    "sharp": 9
+   },
+   {
+    "title": "File:GG23eSobYAA2NPj.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:GG23eSobYAA2NPj.jpg",
+    "width": 1246,
+    "height": 799,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown authorUnknown author",
+    "description": "Japanese light cruiser Abukuma under attack by land based aircraft during the battle of Leyte Gulf",
+    "file": "6-6.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:HEKGCwHaIAMVF u.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:HEKGCwHaIAMVF_u.jpg",
+    "width": 1024,
+    "height": 820,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown authorUnknown author",
+    "description": "The Japanese light cruiser Abukuma and the battleship Hyuga underway shortly before the Pacific War",
+    "file": "6-7.jpg",
+    "sharp": 42
+   },
+   {
+    "title": "File:Gyb-sKza4AA QXG (1).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gyb-sKza4AA_QXG_(1).jpg",
+    "width": 2048,
+    "height": 937,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown authorUnknown author",
+    "description": "Japanese light cruisers Kinu (left) and Abukuma (right) anchored in Sukumo Bay, taken from the heavy cruiser Mikuma",
+    "file": "6-8.jpg",
+    "sharp": 7
+   }
+  ]
+ },
+ {
+  "k": 7,
+  "query": "Japanese destroyer Hibiki",
+  "results": [
+   {
+    "title": "File:Hibiki II (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hibiki_II_(cropped).jpg",
+    "width": 1559,
+    "height": 884,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Shizuo Fukui",
+    "description": "Imperial Japanese Navy destroyer Hibiki as seen from Atago, the second Japanese warship to bear that name. (Image has been digitally retouched and repaired.",
+    "file": "7-1.jpg",
+    "sharp": 47
+   },
+   {
+    "title": "File:Destroyer Hibiki in dry dock.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Destroyer_Hibiki_in_dry_dock.jpg",
+    "width": 1698,
+    "height": 1195,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown",
+    "description": "Destroyer Hibiki in dry dock Date: July 11, 1942 Location: Port of Ominato photograph Situation: The ship is on a floating dock with a temporary bow attached.",
+    "file": "7-2.jpg",
+    "sharp": 23
+   },
+   {
+    "title": "File:Imperial Japanese Navy destroyer Hibiki (Fubuki-class type-III or Akatsuki-class) in Yokosuka.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Imperial_Japanese_Navy_destroyer_Hibiki_(Fubuki-class_type-III_or_Akatsuki-class)_in_Yokosuka.jpg",
+    "width": 1161,
+    "height": 442,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown authorUnknown author",
+    "description": "This image of the Imperial Japanese Navy destroyer Hibiki (Fubuki-class type-III or Akatsuki-class) in Yokosuka, is believed to be copyright-free, as it is a Japanese photograph older than 50 years. If copyright exists in this image, use here is asserted to be fair use.",
+    "file": "7-3.jpg",
+    "sharp": 28
+   },
+   {
+    "title": "File:Hibiki II.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hibiki_II.jpg",
+    "width": 3108,
+    "height": 2068,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Shizuo Fukui",
+    "description": "Imperial Japanese Navy destroyer Hibiki as seen from Atago, the second Japanese warship to bear that name.",
+    "file": "7-4.jpg",
+    "sharp": 29
+   },
+   {
+    "title": "File:NH 111746 HIBIKI (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:NH_111746_HIBIKI_(cropped).jpg",
+    "width": 2738,
+    "height": 985,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Presumed official US Navy photographer",
+    "description": "Title: Japanese New Destroyer Types: HATSUYUKI, KONAMI or ISONAMI, SAZANAMI, HIBIKI Caption: Japanese New Destroyer Types: HATSUYUKI, KONAMI or ISONAMI, SAZANAMI, HIBIKI. Description: Japanese Ships: Destroyers Catalog #: NH 111746 Copyright Owner: Naval History and Heritage Command Original Creator",
+    "file": "7-5.jpg",
+    "sharp": 73
+   },
+   {
+    "title": "File:NH 111746 Japanese New Destroyer Types, HATSUYUKI, KONAMI or ISONAMI, SAZANAMI, HIBIKI.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:NH_111746_Japanese_New_Destroyer_Types,_HATSUYUKI,_KONAMI_or_ISONAMI,_SAZANAMI,_HIBIKI.jpg",
+    "width": 5786,
+    "height": 4744,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Presumed official US Navy photographer",
+    "description": "Title: Japanese New Destroyer Types: HATSUYUKI, KONAMI or ISONAMI, SAZANAMI, HIBIKI Caption: Japanese New Destroyer Types: HATSUYUKI, KONAMI or ISONAMI, SAZANAMI, HIBIKI. Description: Japanese Ships: Destroyers Catalog #: NH 111746 Copyright Owner: Naval History and Heritage Command Original Creator",
+    "file": "7-6.jpg",
+    "sharp": 31
+   },
+   {
+    "title": "File:NH 96184 HIBIKI (Japanese DD, 1932).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:NH_96184_HIBIKI_(Japanese_DD,_1932).jpg",
+    "width": 5583,
+    "height": 3866,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Presumed official US Navy photographer",
+    "description": "Title: HIBIKI (Japanese DD, 1932) Caption: Photographed off the China coast during the late 1930s. She was the Japanese Navy's first all welded ship. Description: Catalog #: NH 96184 Copyright Owner: Naval History and Heritage Command Original Creator: After this Year: 1930 Before this Year: 1939 Or",
+    "file": "7-7.jpg",
+    "sharp": 22
+   },
+   {
+    "title": "File:Hibiki post war, in Magong, Taiwan.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hibiki_post_war,_in_Magong,_Taiwan.jpg",
+    "width": 1200,
+    "height": 760,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown",
+    "description": "On September 6, 1945, Hibiki was assigned to escort a convoy bound for Manila. During this time, the officer's cabin exploded due to a torpedo strike from a US submarine, resulting in numerous casualties. The Hibiki is being towed by a tugboat and docked in Magong, Taiwan, where emergency repairs ar",
+    "file": "7-8.jpg",
+    "sharp": 25
+   }
+  ]
+ },
+ {
+  "k": 8,
+  "query": "Imperial Japanese Navy destroyer World War II",
+  "results": [
+   {
+    "title": "File:The Royal Navy during the Second World War A23249.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Royal_Navy_during_the_Second_World_War_A23249.jpg",
+    "width": 800,
+    "height": 591,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "USS SARATOGA",
+    "description": "The Royal Navy during the Second World War A surprise raid on Sabang in northern Sumatra. A general view from one of the attacking planes showing a blazing oil tank with oil spreading out over the harbour area, burning docks, warehouses and ships. In the foreground is a Japanese destroyer which was ",
+    "file": "8-1.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "File:The Royal Navy during the Second World War A30363.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Royal_Navy_during_the_Second_World_War_A30363.jpg",
+    "width": 1300,
+    "height": 950,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Royal Navy official photographer",
+    "description": "The Royal Navy during the Second World War Aerial photograph of HMS FORMIDABLE and HMS IMPLACABLE followed by destroyers as they passed through the boom on their return to Sydney after the defeat of Japan.",
+    "file": "8-2.jpg",
+    "sharp": 17
+   },
+   {
+    "title": "File:HMS Quilliam burial at sea WWII IWM A 25109.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:HMS_Quilliam_burial_at_sea_WWII_IWM_A_25109.jpg",
+    "width": 800,
+    "height": 595,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Royal Navy official photographer, Trusler, C (Lt)",
+    "description": "The Royal Navy during the Second World War The crew of HMS QUILLIAM gather on the quarterdeck for the burial at sea of a shipmate killed during recent bombardment of Japanese held positions around Sebang. They stand under the shadow of one of the destroyers 4.7 inch guns.",
+    "file": "8-3.jpg",
+    "sharp": 12
+   },
+   {
+    "title": "File:Tamotsu Ema.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tamotsu_Ema.jpg",
+    "width": 632,
+    "height": 857,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Not stated.",
+    "description": "Imperial Japanese Navy Lieutenant Tamotsu Ema, commander of aircraft carrier Zuikaku's dive bomber squadron, rests aboard the carrier in April 1942, shortly before participating in the Battle of the Coral Sea. In the battle, the dive bombers under Ema's command helped sink the US Navy destroyer Sims",
+    "file": "8-4.jpg",
+    "sharp": 77
+   },
+   {
+    "title": "File:IJN 6th division of destroyers Fubuki-class type-III or Akatsuki-class.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:IJN_6th_division_of_destroyers_Fubuki-class_type-III_or_Akatsuki-class.jpg",
+    "width": 819,
+    "height": 529,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown authorUnknown author",
+    "description": "This image of the 6th division Imperial Japanese Navy destroyers Fubuki-class type-III or Akatsuki-class is believed to be copyright-free, as it is a Japanese photograph older than 50 years. If copyright exists in this image, use here is asserted to be fair use.",
+    "file": "8-5.jpg",
+    "sharp": 45
+   },
+   {
+    "title": "File:Japanese Navy 4 (5045465535).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Japanese_Navy_4_(5045465535).jpg",
+    "width": 3648,
+    "height": 2736,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Bill Ward from El Cerrito, CA, USA",
+    "description": "Marcello De Cicco's Imperial Japanese Navy ships (Battleship Yamato and Destroyer Yukikaze) on display at World War II ships on display at &lt;a href=\"http://www.brickcon.org/\" rel=\"nofollow\"&gt;BrickCon&lt;/a&gt; 2010 in Seattle.",
+    "file": "8-6.jpg",
+    "sharp": 50
+   },
+   {
+    "title": "File:Japanese Navy 6 (5046089024).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Japanese_Navy_6_(5046089024).jpg",
+    "width": 3648,
+    "height": 2736,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Bill Ward from El Cerrito, CA, USA",
+    "description": "Marcello De Cicco's Imperial Japanese Navy ships (Battleship Yamato and Destroyer Yukikaze) on display at World War II ships on display at &lt;a href=\"http://www.brickcon.org/\" rel=\"nofollow\"&gt;BrickCon&lt;/a&gt; 2010 in Seattle.",
+    "file": "8-7.jpg",
+    "sharp": 41
+   },
+   {
+    "title": "File:Japanese Navy 8 (5045467085).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Japanese_Navy_8_(5045467085).jpg",
+    "width": 3648,
+    "height": 2736,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Bill Ward from El Cerrito, CA, USA",
+    "description": "Marcello De Cicco's Imperial Japanese Navy ships (Battleship Yamato and Destroyer Yukikaze) on display at World War II ships on display at &lt;a href=\"http://www.brickcon.org/\" rel=\"nofollow\"&gt;BrickCon&lt;/a&gt; 2010 in Seattle.",
+    "file": "8-8.jpg",
+    "sharp": 42
+   }
+  ]
+ },
+ {
+  "k": 9,
+  "query": "video:Aleutian Islands World War II",
+  "results": []
+ },
+ {
+  "k": 10,
+  "query": "video:US Navy Pacific World War II",
+  "results": []
+ },
+ {
+  "k": 11,
+  "query": "video:World War II Pacific",
+  "results": [
+   {
+    "title": "File:Central Illinois World War II Stories - Oral History Interview- Hale Burge of Hoopeston.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Central_Illinois_World_War_II_Stories_-_Oral_History_Interview-_Hale_Burge_of_Hoopeston.webm",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Illinois Public Media",
+    "description": "Hale Burge started his career in the Air Force (then the Army Air Force) when he was drafted into World War II as a teenager in rural Illinois. Like all inductees, he was tested in a lot of areas in order to best match his skills to the job he would be assigned. For him, that meant that he would be ",
+    "file": "11-1.mp4",
+    "seconds": 30.1,
+    "width": 720,
+    "height": 480,
+    "kind": "video"
+   },
+   {
+    "title": "File:Attack in the Pacific (1944).webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Attack_in_the_Pacific_(1944).webm",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Frank Capra",
+    "description": "Description from Archive.org: A documentary made in 1944 The cartoon arrows take us from Guadalcanal through Midway to Iwo Jima, without spending any particular time on any of these conflicts. No mention of one of the most blood-soaked, Okinawa, because it was yet to come.",
+    "file": "11-2.mp4",
+    "seconds": 30.0,
+    "width": 600,
+    "height": 480,
+    "kind": "video"
+   },
+   {
+    "title": "File:Today in History - MAG-24 Lands in Philippines January 11, 1945.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Today_in_History_-_MAG-24_Lands_in_Philippines_January_11,_1945.webm",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Sgt. Laura Gauna",
+    "description": "CAMP FOSTER, OKINAWA, JAPAN 01.12.2018 Video by Sgt. Laura Gauna 1st Marine Aircraft Wing On Jan. 11, 1945 the first elements of Marine Aircraft Group 24 landed on the south shore of the Lingayen Gulf on the western coast of the Luzon Islands in the Philippines. They provided close air support to ne",
+    "file": "11-3.mp4",
+    "seconds": 30.0,
+    "width": 854,
+    "height": 480,
+    "kind": "video"
+   }
+  ]
+ },
+ {
+  "k": 12,
+  "query": "video:Destroyer World War II",
+  "results": [
+   {
+    "title": "File:Japans journaal over oorlogshandelingen in Zuidoost-Azië.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Japans_journaal_over_oorlogshandelingen_in_Zuidoost-Azi%C3%AB.webm",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "onbekend (producer)",
+    "description": "Japans journaal over oorlogshandelingen in Zuidoost-Azië; Japanse propagandafilm (1941-1945). De film toont Japanse (propaganda) opname m.b.t. de Japanse opmars in Zuid-Oost Azië op vele locaties, waarbij het niet duidelijk is of de aangeduide locaties correct zijn.; \"NB: Deze film is onderdeel van ",
+    "file": "12-1.mp4",
+    "seconds": 30.0,
+    "width": 1024,
+    "height": 576,
+    "kind": "video"
+   },
+   {
+    "title": "File:111-adc-2447.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:111-adc-2447.webm",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "US Signal Corps",
+    "description": "FILM: ARCH &amp; APC MP, 641' ea Silent LIB 56 - AACHEN, GERMANY 13 Oct 1944 ADC 2447 Card 1 of 2 SOURCE: AFCF (0-1009) MSs, wrecked bldgs of city. MS, follow shot, German prisoners carry wounded prisoner on litter. Pan, MSs, wrecked bridges and bldgs of city. MS, artillery shell strikes bldg. MCU, ",
+    "file": "12-2.mp4",
+    "seconds": 30.0,
+    "width": 656,
+    "height": 480,
+    "kind": "video"
+   },
+   {
+    "title": "File:111-adc-2654 Aachen Germany.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:111-adc-2654_Aachen_Germany.webm",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Department of Defense. Department of the Army. Office of the Chief Signal Officer. (9/18/1947 - 3/1/1964)",
+    "description": ".11Signal CorpsADC 2654ADC SOURCE: AFCF (M-747)2654 FILM: ARCH &amp; APC MP 622' ea SilentLIB 112AACHEN, GERMANY15 October 1944RV CUs, soldiers in street fire 30 cal heavy MG.CU, officer observes fire thru binoculars.CU, soldier fires 50 cal MG on M-10 motor carriage.MSs, M-10 fires point blank into",
+    "file": "12-3.mp4",
+    "seconds": 30.0,
+    "width": 1706,
+    "height": 960,
+    "kind": "video"
+   }
+  ]
+ },
+ {
+  "k": 13,
+  "query": "キスカ島",
+  "results": []
+ }
+]

@@ -1,0 +1,13 @@
+# Cách edit từng cảnh
+
+- Cảnh 1 · 戦勝国が強く迫った 昭和天皇の起訴 · ảnh 1: push-in · ảnh 2: push-in · vì: Mở 0.0s bằng chân dung chính diện sắc nét của Thiên hoàng Chiêu Hòa, rồi chuyển sang hàng ghế thẩm phán Đồng minh dưới 11 lá cờ (Chánh án Webb của Úc ngồi giữa, thẩm phán Liên Xô ngồi bên phải) tại Tòa án Tokyo.
+- Cảnh 2 · 「部下に責任を 押しつけられない」 · ảnh 1: push-in · ảnh 2: pan-right · ảnh 3: hold · ảnh 4: push-in · vào cảnh: fade · vì: Đẩy vào chân dung Nội đại thần Kido Kōichi (cận thần thân cận nhất của Thiên hoàng); lia qua hàng tướng lĩnh và nội các thời chiến khi nhắc đến giới quân sự; chuyển sang Thiên hoàng Chiêu Hòa mặc âu phục đứng trước micro và chân dung cận mặt cương nghị khi Ngài dứt khoát từ chối đổ trách nhiệm cho cấp dưới.
+- Cảnh 3 · マッカーサーが打った 一通の極秘電報 · ảnh 1: push-in · ảnh 2: push-in · vào cảnh: dip · vì: Bức ảnh lịch sử cuộc gặp đầu tiên giữa Tướng MacArthur và Thiên hoàng Chiêu Hòa nơi MacArthur chứng kiến sự quyết tâm của Ngài; đẩy cận vào chân dung sắc nét của Tướng MacArthur ngay mốc giây 22 khi ông gửi bức điện tối mật về Mỹ.
+- Cảnh 4 · 「新たに100万人の 軍隊が必要になる」 · ảnh 1: pan-right · ảnh 2: pull-back · ảnh 3: push-in · ảnh 4: hold · vào cảnh: fade · vì: Đám đông người dân Nhật tụ tập dày đặc trước cổng Hoàng cung minh họa nguy cơ hỗn loạn toàn quốc; quân nhân Mỹ đứng trước tòa Tổng hành dinh GHQ Dai-ichi Seimei ở Tokyo; không ảnh đen trắng Lầu Năm Góc tại Washington và Tham mưu trưởng Lục quân Mỹ Eisenhower (người trực tiếp nhận bức điện mật ngày 25/1/1946) họp bàn cùng các tướng lĩnh Mỹ.
+- Cảnh 5 · 東京裁判の証言台で 再び訪れた最大の危機 · ảnh 1: pan-right · ảnh 2: punch-in · vào cảnh: dip · vì: Toàn cảnh phòng xử án Phiên tòa Tokyo với dãy thẩm phán Đồng minh; giật cận vào Tōjō Hideki ngồi trước ba chiếc micro trên bục nhân chứng khi phát ngôn gây chấn động.
+- Cảnh 6 · 「陛下は最後まで 平和を望んでおられた」 · ảnh 1: push-in · ảnh 2: push-in · ảnh 3: push-in · vào cảnh: fade · vì: Trưởng công tố viên Mỹ Joseph Keenan khẩn trương làm việc bên bàn hồ sơ; chân dung Tōjō Hideki trong trang phục dân sự thời gian xét xử tại Tòa án Tokyo khi ông đính chính lời khai ngày 6/1/1948; Thiên hoàng Chiêu Hòa mặc áo khoác dân sự ngả mũ chào người dân tháng 2/1946, thể hiện ước nguyện hòa bình.
+- Cảnh 7 · 一度も呼ばれなかった 昭和天皇の名 · ảnh 1: push-in, hiện cả ảnh · ảnh 2: hold · vào cảnh: fade · vì: Bức ảnh chân dung tập thể chính thức hiển thị trọn vẹn đủ 11 vị thẩm phán Đồng minh tại Tòa án Tokyo; kết bằng cảnh Thiên hoàng Chiêu Hòa cầm ô ngả mũ bước đi bình yên trước những cụ già Nhật Bản chắp tay cúi chào xúc động.
+
+Các kiểu chuyển động của ảnh: push-in, pull-back, pan-right, pan-left, rise, fall, close-up, reveal, punch-in, hold.
+Các kiểu vào cảnh: fade, page, hard, dip, flash, flip, slide, zoom.
+Muốn đổi: bình luận, ví dụ "cảnh 5 đổi sang kiểu pull-back".

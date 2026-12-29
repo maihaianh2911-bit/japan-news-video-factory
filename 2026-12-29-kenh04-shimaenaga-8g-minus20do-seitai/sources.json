@@ -1,0 +1,337 @@
+{
+  "demo": false,
+  "duration_seconds": 70.92,
+  "release": {
+    "url": "",
+    "published": "2026-12-29",
+    "publisher": "鳥類学・バードリサーチ エナガ類繁殖生態およびヘルパー行動調査記録",
+    "title": "豆大福みたいで可愛い北海道のシマエナガ、体重8グラムの羽毛の下は親指サイズで空中体当たりまでする衝撃の裏生態"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shima_v01.mp4",
+      "creator": "北海道野生動物フィールド映像アーカイブ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "ichien_8mai_8g_scale.png",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Berlin_Karow_lub_2025-01-10_Snowfall.webm",
+      "title": "Berlin Karow lub 2025-01-10 Snowfall.webm",
+      "creator": "Lukas Beck",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shima_v02.mp4",
+      "creator": "北海道野生動物フィールド映像アーカイブ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Staartmees_in_struik-4961915.webm",
+      "title": "Staartmees in struik-4961915.webm",
+      "creator": "Marc Plomp",
+      "license": "CC BY-SA 3.0 nl",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:2022-01-26_LJUBLJANA_Krajinski_park_Tivoli_PASSERIFORMES_Parus_caeruleus_PLAV%C4%8CEK.webm",
+      "title": "2022-01-26 LJUBLJANA Krajinski park Tivoli PASSERIFORMES Parus caeruleus PLAVČEK.webm",
+      "creator": "NaIzletuSi ™",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Cyanistes_caeruleus_sings_-_01.webm",
+      "title": "Cyanistes caeruleus sings - 01.webm",
+      "creator": "Jolanta Dyr",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81_%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%B0_%D0%B3%D0%BD%D0%B5%D0%B7%D0%B4%D0%B0.WebM",
+      "title": "Процесс строительства гнезда.WebM",
+      "creator": "Ekytza",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Aegithalos_caudatus_collect_nest_materials_20240314-_YAS6311.jpg",
+      "title": "Aegithalos caudatus collect nest materials 20240314- YAS6311.jpg",
+      "creator": "Yasuo Hamashima",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_calling.webm",
+      "title": "Jungle crow (Corvus macrorhynchos) calling.webm",
+      "creator": "The Nature Box",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Elaphe_climacophora_-_Japanese_rat_snake_-_2015_10_4.webm",
+      "title": "Elaphe climacophora - Japanese rat snake - 2015 10 4.webm",
+      "creator": "Nesnad",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Black-naped_Monarch_nurturing_nestlings,_Panvel,_Maharashtra,_India.webm",
+      "title": "Black-naped Monarch nurturing nestlings, Panvel, Maharashtra, India.webm",
+      "creator": "Shiv's fotografia",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Jonge_staartmezen-4961867.webm",
+      "title": "Jonge staartmezen-4961867.webm",
+      "creator": "Marc Plomp",
+      "license": "CC BY-SA 3.0 nl",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shima_dango.mp4",
+      "creator": "北海道野生動物フィールド映像アーカイブ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%27Aegithalos_caudatus_chick%27.JPG",
+      "title": "'Aegithalos caudatus chick'.JPG",
+      "creator": "Dumi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Long-tailed_tit_(Aegithalos_caudatus)_juvenile_2.jpg",
+      "title": "Long-tailed tit (Aegithalos caudatus) juvenile 2.jpg",
+      "creator": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "fluffing-a-duck.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "8グラムの着ぶくれ",
+      "headline": "",
+      "lines": [
+        "北海道のシマエナガは豆大福みたいで可愛いのに、体重はたった8グラムしかない。",
+        "全長14センチの半分以上は長い尾羽で、本体は1円玉8枚分の重さである。",
+        "氷点下20度の冬は羽毛を2倍に膨らませるが、夏は親指ほどに細くなる。",
+        "中身ほぼ空気の着ぶくれ詐欺やん！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ほっかいどうのシマエナガはまめだいふくみたいでかわいいのに、たいじゅうはたったはちグラムしかない。",
+        "ぜんちょうじゅうよんセンチのはんぶんいじょうはながいおばねで、ほんたいはいちえんだまはちまいぶんのおもさである。",
+        "ひょうてんかにじゅうどのふゆはうもうをにばいにふくらませるが、なつはおやゆびほどにほそくなる。",
+        "なかみほぼくうきのきぶくれさぎやん！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Berlin_Karow_lub_2025-01-10_Snowfall.webm",
+        ""
+      ]
+    },
+    {
+      "label": "肉食と空中体当たり",
+      "headline": "",
+      "lines": [
+        "甘い木の実ではなく、枝に潜むクモやガの幼虫を狩る肉食系である。",
+        "春の繁殖期には縄張りへ入った鳥に空中で体当たりし、激しく鳴いて追い払う。",
+        "妖精ちゃう、地元のヤンキーやないかい！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "あまいきのみではなく、えだにひそむクモやガのようちゅうをかるにくしょくけいである。",
+        "はるのはんしょくきにはなわばりへはいったとりにくうちゅうでたいあたりし、はげしくないておいはらう。",
+        "ようせいちゃう、じもとのヤンキーやないかい！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Staartmees_in_struik-4961915.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Staartmees_in_struik-4961915.webm",
+        "https://commons.wikimedia.org/wiki/File:2022-01-26_LJUBLJANA_Krajinski_park_Tivoli_PASSERIFORMES_Parus_caeruleus_PLAV%C4%8CEK.webm",
+        "https://commons.wikimedia.org/wiki/File:Cyanistes_caeruleus_sings_-_01.webm"
+      ]
+    },
+    {
+      "label": "羽根2000枚の巣",
+      "headline": "",
+      "lines": [
+        "夫婦は3週間かけてコケをクモの糸で縫い、ゴムのように伸びる袋の巣を作る。",
+        "さらに森を何百往復もして、他の鳥が落とした羽根を最大2000枚も敷き詰める。",
+        "羽毛布団への執念バグっとるやろ！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ふうふはさんしゅうかんかけてコケをクモのいとでぬい、ゴムのようにのびるふくろのすをつくる。",
+        "さらにもりをなんびゃくおうふくもして、ほかのとりがおとしたはねをさいだいにせんまいもしきつめる。",
+        "うもうぶとんへのしゅうねんバグっとるやろ！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81_%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%B0_%D0%B3%D0%BD%D0%B5%D0%B7%D0%B4%D0%B0.WebM",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81_%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%B0_%D0%B3%D0%BD%D0%B5%D0%B7%D0%B4%D0%B0.WebM",
+        "https://commons.wikimedia.org/wiki/File:Aegithalos_caudatus_collect_nest_materials_20240314-_YAS6311.jpg"
+      ]
+    },
+    {
+      "label": "失敗7割とヘルパー",
+      "headline": "",
+      "lines": [
+        "だがカラスやヘビに狙われ、約7割の巣は子育てに失敗する。",
+        "巣を失った親鳥はすぐ親戚の巣へヘルパーとして加わり、大人3羽以上でエサを運ぶ。",
+        "切り替え早すぎの保育士やんけ！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "だがカラスやヘビにねらわれ、やくななわりのすはこそだてにしっぱいする。",
+        "すをうしなったおやどりはすぐしんせきのすへヘルパーとしてくわわり、おとなさんばいじょうでエサをはこぶ。",
+        "きりかえはやすぎのほいくしやんけ！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_calling.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Jungle_crow_(Corvus_macrorhynchos)_calling.webm",
+        "https://commons.wikimedia.org/wiki/File:Elaphe_climacophora_-_Japanese_rat_snake_-_2015_10_4.webm",
+        "https://commons.wikimedia.org/wiki/File:Black-naped_Monarch_nurturing_nestlings,_Panvel,_Maharashtra,_India.webm"
+      ]
+    },
+    {
+      "label": "密着エナガ団子",
+      "headline": "",
+      "lines": [
+        "巣立った直後のヒナは、1本の枝に10羽ほど押し合いながら横一列に並ぶ。",
+        "体温を奪われないよう密着する、通称「エナガ団子」。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "すだったちょくごのヒナは、いっぽんのえだにじゅっぱほどおしあいながらよこいちれつにならぶ。",
+        "たいおんをうばわれないようみっちゃくする、つうしょうエナガだんご。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Jonge_staartmezen-4961867.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Jonge_staartmezen-4961867.webm",
+        ""
+      ]
+    },
+    {
+      "label": "ヒナは黒ゴマ大福",
+      "headline": "",
+      "lines": [
+        "しかもヒナの顔は真っ白ではなく、最初の冬までは目の周りが黒いパンダ模様だ。",
+        "最初は黒ゴマ大福やったんかい！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しかもヒナのかおはまっしろではなく、さいしょのふゆまではめのまわりがくろいパンダもようだ。",
+        "さいしょはくろゴマだいふくやったんかい！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:%27Aegithalos_caudatus_chick%27.JPG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:%27Aegithalos_caudatus_chick%27.JPG",
+        "https://commons.wikimedia.org/wiki/File:Long-tailed_tit_(Aegithalos_caudatus)_juvenile_2.jpg"
+      ]
+    }
+  ]
+}

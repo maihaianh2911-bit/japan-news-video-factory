@@ -1,0 +1,321 @@
+{
+  "demo": false,
+  "duration_seconds": 65.3,
+  "release": {
+    "url": "",
+    "published": "2026-12-18",
+    "publisher": "",
+    "title": "もし地球から「海の水」がすべて消えたら…富士山より深い“1万1000メートルの大渓谷”が現れ人類が生き残れる日数"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "sim_01.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archive.org/details/noaa-pmel-acoustics-challengerdeeprecovery-mp4",
+      "title": "Recovery of Challenger Deep hydrophone in the Mariana Trench (March 2015): Movie version - NOAA PMEL Acoustics Program",
+      "creator": "United States. National Oceanic and Atmospheric Administration. Pacific Marine Environmental Laboratory. Acoustics Progr",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/iss065m262071028_Expedition_65_Progress_77_and_Pirs_Undocking_210726",
+      "title": "iss065m262071028_Expedition_65_Progress_77_and_Pirs_Undocking_210726",
+      "creator": "NASA / JSC",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Bay_by_Sentinel-2,_2018-10-30.jpg",
+      "title": "Tokyo Bay by Sentinel-2, 2018-10-30.jpg",
+      "creator": "Copernicus Sentinel-2, ESA",
+      "license": "CC BY-SA 3.0 igo",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japan_Trench.jpg",
+      "title": "Japan Trench.jpg",
+      "creator": "Wikimedia Commons",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_-_aerial_view_-_1394.JPG",
+      "title": "Mount Fuji - aerial view - 1394.JPG",
+      "creator": "XIIIfromTOKYO",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "sim_02.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://archive.org/details/noaa-oe-video-video-shorts-ex1605l3-isopod2",
+      "title": "Isopod - NOAA Ocean Exploration",
+      "creator": "United States. National Oceanic and Atmospheric Administration. Ocean Exploration",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20120827_GPM_m11091_2Much_2Little",
+      "title": "GPM Applications: Too Much Too Little",
+      "creator": "NASA / Ryan Fitzgibbons, Candace C. Carlisle, Trent L. Schindler, Walt Feimer, Chris Meaney, Scott B",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "sim_03.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20130412_GPM_m11221_Wet_Wide_World",
+      "title": "GPM: Our Wet Wide World",
+      "creator": "NASA / Ryan Fitzgibbons, Walt Feimer, Chris Meaney, Trent L. Schindler, Ernie Wright, Arthur Hou, Ga",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20190711_Fires_m13257_Kickoff",
+      "title": "Through Smoke and Fire, NASA Searches for Answers",
+      "creator": "NASA / Lauren Ward, Samson K. Reiny, Aaron Lepsch",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "sim_04.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Night_in_the_Greater_Tokyo_Area_ISS054.jpg",
+      "title": "Night in the Greater Tokyo Area ISS054.jpg",
+      "creator": "Image Science and Analysis Laboratory, NASA - Johnson Space Center. \"The Gateway to Astronaut Photography of Earth.\"",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "sim_05.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/PIA18175",
+      "title": "Magellan Orbit Artist Concept",
+      "creator": "NASA/JPL-Caltech",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/PIA00477",
+      "title": "Venus - Possible Remnants of a Meteoroid in Lakshmi Region",
+      "creator": "NASA/JPL",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "sim_06.mp4",
+      "creator": "物理シミュレーション映像 ／ コードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002130",
+      "title": "NASA Blue Marble 2007 East",
+      "creator": "NASA / GSFC",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "地球の7割が消滅",
+      "headline": "船の墜落より怖い数日後の地球崩壊",
+      "lines": [
+        "もし地球から海の水がすべて消えたら、人類はわずか数日しか生き残れません。",
+        "航行中の船が海底へ落ちるだけでなく、地球の7割を覆う水が消えた瞬間に惑星の生命維持装置がすべて止まるからです。"
+      ],
+      "visual": "photo",
+      "value": "海の水が完全消滅",
+      "evidence": "地表の約70％を覆う海｜地球最大の気候・生命維持装置が停止",
+      "say": [],
+      "cut": "",
+      "why": "0.0sは地球の海水71％が一気にゼロへ減少するsim_01.mp4で即座に掴み、太平洋上を航行する観測船の1080p実写動画、ISSから地球を見下ろすNASA軌道実写動画へ繋ぐ",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://archive.org/details/noaa-pmel-acoustics-challengerdeeprecovery-mp4",
+        "https://images.nasa.gov/details/iss065m262071028_Expedition_65_Progress_77_and_Pirs_Undocking_210726"
+      ]
+    },
+    {
+      "label": "深さ1万1000mの谷",
+      "headline": "東京湾が干上がり富士山の3倍深い大渓谷が出現",
+      "lines": [
+        "まず東京湾は巨大な砂の盆地に変わり、日本列島の沖合には深さ8000メートルを超える日本海溝の断崖絶壁が姿を現します。",
+        "さらに太平洋の底には、富士山を3つ重ねても届かない深さ1万1000メートルのマリアナ海溝が大渓谷となって口を開けます。",
+        "しかも今まで上から押さえつけていた莫大な海水の重みが消えるため、世界中の海底火山が一斉に噴火を始めます。"
+      ],
+      "visual": "photo",
+      "value": "深さ1万1000m",
+      "evidence": "マリアナ海溝：深さ約1万1000m｜水圧が消え海底火山も連鎖噴火",
+      "say": [
+        "まず東京湾は巨大な砂のぼんちに変わり、にほんれっとうの沖合には深さはっせんメートルを超えるにほんかいこうのだんがいぜっぺきが姿を現します。",
+        "さらに太平洋の底には、ふじさんをみっつ重ねても届かない深さいちまんいっせんメートルのマリアナかいこうがだいけいこくとなって口を開けます。",
+        "しかも今まで上から押さえつけていた莫大な海水の重みが消えるため、世界中の海底火山が一斉に噴火を始めます。"
+      ],
+      "cut": "fade",
+      "why": "Sentinel-2衛星の東京湾6K実写から日本列島沖の日本海溝3D海底地形図へ繋ぎ、雲上にそびえる富士山実写、富士山とマリアナ海溝1万1000mを比較するsim_02.mp4、NOAAマリアナ海溝深海探査1080p動画へ展開",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Tokyo_Bay_by_Sentinel-2,_2018-10-30.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Tokyo_Bay_by_Sentinel-2,_2018-10-30.jpg",
+        "https://commons.wikimedia.org/wiki/File:Japan_Trench.jpg",
+        "https://commons.wikimedia.org/wiki/File:Mount_Fuji_-_aerial_view_-_1394.JPG",
+        "",
+        "https://archive.org/details/noaa-oe-video-video-shorts-ex1605l3-isopod2"
+      ]
+    },
+    {
+      "label": "雨が消え森が炎上",
+      "headline": "雲が作られず世界中の森林が一斉に大火災へ",
+      "lines": [
+        "同時に海からの水蒸気がゼロになるため数日で空から雲と雨が消え、日本の川もダムも次々と干上がっていきます。",
+        "乾ききった世界中の森林では巨大な山火事が連鎖し、呼吸する酸素が奪われるうえに大量の煙が空を覆い尽くします。"
+      ],
+      "visual": "photo",
+      "value": "数日で雨が完全停止",
+      "evidence": "水蒸気の供給がゼロに｜雨雲が消滅し大陸規模の山火事が連鎖",
+      "say": [
+        "同時に海からの水蒸気がゼロになるため数日で空から雲と雨が消え、にほんの川もダムも次々と干上がっていきます。",
+        "乾ききった世界中の森林では巨大な山火事が連鎖し、呼吸する酸素が奪われるうえに大量の煙が空を覆い尽くします。"
+      ],
+      "cut": "fade",
+      "why": "NASA雨雲動画から水蒸気ゼロで雲と雨が停止するsim_03.mp4、ダムと河川のNASA動画へ繋ぎ、激しく燃え上がる森林火災のNASA 1080p実写動画と火災拡大グラフsim_04.mp4で視覚化する",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://images.nasa.gov/details/GSFC_20120827_GPM_m11091_2Much_2Little",
+      "image_urls": [
+        "https://images.nasa.gov/details/GSFC_20120827_GPM_m11091_2Much_2Little",
+        "",
+        "https://images.nasa.gov/details/GSFC_20130412_GPM_m11221_Wet_Wide_World",
+        "https://images.nasa.gov/details/GSFC_20190711_Fires_m13257_Kickoff",
+        ""
+      ]
+    },
+    {
+      "label": "灼熱の金星と化す地球",
+      "headline": "海という吸収源を失い地球が金星のような灼熱地獄へ",
+      "lines": [
+        "しかし、本当の悪夢は海が吸収していた二酸化炭素の暴走です。",
+        "熱を逃がす海を失った地球は温室効果が一気に加速し、やがて地表が100度を超える金星のような灼熱の星へと変わってしまいます。"
+      ],
+      "visual": "photo",
+      "value": "CO2暴走で灼熱化",
+      "evidence": "海洋のCO2吸収と冷却が消失｜温室効果の暴走で地表100度超へ",
+      "say": [
+        "しかし、本当の悪夢は海が吸収していた二酸化炭素の暴走です。",
+        "熱を逃がす海を失った地球はおんしつこうかが一気に加速し、やがてちひょうがひゃくどを超えるきんせいのようなしゃくねつの星へと変わってしまいます。"
+      ],
+      "cut": "fade",
+      "why": "ISSが捉えた首都圏・東京湾の夜景実写から、CO2暴走で地表気温が100度を超えて金星化するsim_05.mp4、灼熱の大気に包まれた金星のNASA画像と金星地表レーダー画像へ畳みかける",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Night_in_the_Greater_Tokyo_Area_ISS054.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Night_in_the_Greater_Tokyo_Area_ISS054.jpg",
+        "",
+        "https://images.nasa.gov/details/PIA18175",
+        "https://images.nasa.gov/details/PIA00477"
+      ]
+    },
+    {
+      "label": "直径1385kmの水球",
+      "headline": "すべての水を集めても小さな青い球ひとつ分",
+      "lines": [
+        "ちなみに地球の海はこれほど巨大に見えますが、すべての水を1つの玉に集めると直径わずか1385キロの小さな青い球にしかなりません。"
+      ],
+      "visual": "photo",
+      "value": "地球の水は直径1385km",
+      "evidence": "地球の全水量：1つの球に集めると直径約1385km（地球の約10分の1）",
+      "say": [
+        "ちなみに地球の海はこれほど巨大に見えますが、すべての水をひとつの玉に集めると直径わずかせんさんびゃくはちじゅうごキロの小さな青い球にしかなりません。"
+      ],
+      "cut": "fade",
+      "why": "地球の水の97.5％を海が蓄えるsim_06.mp4から、日本列島と青い太平洋が輝くNASAブルーマーブル地球実写で鮮やかに締める",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://images.nasa.gov/details/GSFC_20171208_Archive_e002130"
+      ]
+    }
+  ]
+}

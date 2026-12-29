@@ -1,0 +1,290 @@
+{
+  "demo": false,
+  "duration_seconds": 91.51,
+  "release": {
+    "url": "",
+    "published": "2026-12-26",
+    "publisher": "金融庁 保険代理店手数料開示資料・厚生労働省 高額療養費制度",
+    "title": "なぜ駅前の「保険の無料相談窓口」は何度相談してもタダなのか？絶対に言わない「販売手数料最大90％」の裏ルール"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "panel_01.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_02.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_03.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_04.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_05.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_06.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_07.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_08.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_09.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_11.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_12.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_10.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_13.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_14.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_15.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_16.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "駅前一等地なのに相談0円",
+      "headline": "",
+      "lines": [
+        "なぜ駅前や商業施設の「保険の無料相談窓口」は、何度通っても相談料が0円なのか？",
+        "高い家賃を払い、綺麗な店舗でプロが2時間も親身に話を聞いてくれる不思議な空間。",
+        "ボランティアで成り立つ商売などこの世にない。あなたが払わないなら裏で誰かが払っている。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "不安を煽るシミュレーション",
+      "headline": "",
+      "lines": [
+        "席に座るとまず見せられるのが、老後や入院で何千万円も足りなくなる真っ赤なグラフだ。",
+        "「このままではご家族が路頭に迷います」と言われれば、真面目な人ほど冷静な判断力を失う。",
+        "そこへ救世主のように差し出されるのが、貯蓄と保障を兼ねた毎月数万円の大型プランだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "初年度手数料最大90％の衝撃",
+      "headline": "",
+      "lines": [
+        "だが、本当に残酷なのは契約書にサインした裏側で動くお金のルールだ。",
+        "窓口の利益は保険会社からの販売手数料で、商品によっては初年度保険料の50％から最大90％にも達する。",
+        "月2000円のシンプルな掛け捨てより、月3万円の外貨建てや積立保険を売る方が何十倍も儲かる仕組みなのだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "だが、ほんとうにざんこくなのはけいやくしょにサインしたうらがわでうごくおかねのルールだ。",
+        "まどぐちのりえきはほけんがいしゃからのはんばいてすうりょうで、しょうひんによってはしょねんどほけんりょうのごじゅっパーセントからさいだいきゅうじゅっパーセントにもたっする。",
+        "つきにせんえんのシンプルなかけすてより、つきさんまんえんのがいかだてやつみたてほけんをうるほうがなんじゅうばいももうかるしくみなのだ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "日本最強の公的保険という盾",
+      "headline": "",
+      "lines": [
+        "しかも窓口ではあまり強調されないが、日本人はすでに世界最強クラスの公的保険に入っている。",
+        "健康保険の「高額療養費制度」があるから、100万円の手術をしても自己負担は月9万円前後に抑えられる。",
+        "公的制度で足りる部分を隠したまま民間保険を積み増せば、毎月の固定費だけが家計を削り続ける。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "無料の裏側を見抜く防衛術",
+      "headline": "",
+      "lines": [
+        "もちろん良心的な担当者もいるが、構造上「手数料の高い商品」が勧められやすい事実は変わらない。",
+        "保険と貯蓄は絶対に混ぜず、本当に自力で払えない大損失だけを掛け捨てで最小限に備えるのが鉄則だ。",
+        "「無料」という言葉の裏には、必ず形を変えたコストが商品の値段に埋め込まれている。",
+        "契約する前に一度家に持ち帰り、まず公的保険でいくら出るのかを自分の目で計算してみよう。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "demo": false,
+  "duration_seconds": 63.98,
+  "release": {
+    "url": "",
+    "published": "2026-12-05",
+    "publisher": "訪日外国人旅行者のSNS投稿記録・海外メディア反応まとめほか",
+    "title": "「これが本当の先進国なんだよ」日本の路線バスでイタリア人男性が見た光景"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "16.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "12.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "02.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "03.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "04.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "05.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "06.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "08.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "11.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "09.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "10.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "07.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "12.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "13.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "14.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "15.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "11.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "16.jpg",
+      "creator": "AI生成イメージ",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": null,
+  "scenes": [
+    {
+      "label": "路線バスの光景",
+      "headline": "これが本当の先進国なんだよ",
+      "lines": [
+        "「これが本当の先進国なんだよ」。日本の路線バスでイタリア人男性が目撃した光景に、世界が感動しました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Mở bằng toàn cảnh xe buýt rồi sang phố có xe buýt; vùng chữ đầu bài không che mặt nhân vật.",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "普通のバス停",
+      "headline": "駆け寄った運転手",
+      "lines": [
+        "日本の街中にあるごく普通のバス停に、一台の路線バスが止まったときのことです。",
+        "車椅子の乗客が乗り込もうとすると、運転手は迷わず席を立ち、外へ駆け寄りました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "日本のまちなかにあるごく普通のバス停に、一台の路線バスが止まったときのことです。",
+        "車椅子の乗客が乗り込もうとすると、運転手は迷わず席を立ち、外へ駆け寄りました。"
+      ],
+      "cut": "slide",
+      "why": "Một bến xe buýt bình thường giữa phố, rồi người tài xế bước xuống chạy tới chỗ hành khách ngồi xe lăn.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "およそ3分の時間",
+      "headline": "丁寧な固定と3分間",
+      "lines": [
+        "運転手は慣れた手つきでスロープを歩道に渡し、付き添いの人と一緒にゆっくり車内へ案内します。",
+        "座席のベルトをしっかり固定し終えるまで、バスが止まったままおよそ3分の時間が流れました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Cận cảnh tấm dốc được đặt xuống vỉa hè, tài xế cùng người đi kèm dìu vào xe, rồi cúi xuống thắt dây cố định.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "乗客たちの姿",
+      "headline": "誰一人ため息をつかない車内",
+      "lines": [
+        "しかし撮影していた男性が本当に息をのんだのは、運転手の丁寧さ以上に、周りの乗客たちの姿でした。",
+        "バスが止まっている間、車内の誰一人として不満そうにため息をつく人がいません。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しかし撮影していた男性が本当に息をのんだのは、運転手の丁寧さ以上に、周りの乗客たちの姿でした。",
+        "バスが止まっている間、車内のダレヒトリとして不満そうにため息をつく人がいません。"
+      ],
+      "cut": "zoom",
+      "why": "Bước ngoặt: người đàn ông sững sờ không phải vì tài xế mà vì hành khách — cả khoang xe ngồi yên, không ai thở dài.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "当たり前の静けさ",
+      "headline": "静かに待つ普通のバス",
+      "lines": [
+        "イライラして腕時計やスマホを気にする素振りさえ見せず、全員が当たり前のように静かに待っていたのです。",
+        "特別な予約が必要な福祉車両ではなく、誰もが毎日乗る普通のバスでの出来事でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "fade",
+      "why": "Hành khách đứng bình thản không nhìn đồng hồ, tài xế làm nốt phần cố định, rồi chiếc xe buýt bình thường trên con phố mỗi ngày.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "男性の言葉",
+      "headline": "何気ない数分間に現れる豊かさ",
+      "lines": [
+        "イタリアから訪れた男性は、胸を打たれた様子で動画にこう言葉を添えました。",
+        "「社会の成熟や本当の豊かさは、こうした何気ない数分間にこそ現れる」。",
+        "「自分の母国で、これほど自然で穏やかな光景を見たことがあっただろうか」。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "イタリアから訪れた男性は、胸を打たれた様子で動画にこう言葉を添えました。",
+        "「社会の成熟や本当の豊かさは、こうした何気ないスウフンカンにこそ現れる」。",
+        "「自分の母国で、これほど自然で穏やかな光景を見たことがあっただろうか」。"
+      ],
+      "cut": "slide",
+      "why": "Người đàn ông Ý mỉm cười xúc động khi viết lời bình, cụ ông ngồi xe lăn nhẹ nhõm, rồi anh đứng lặng trên phố lá vàng.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "静かな思いやり",
+      "headline": "海を越えた思いやり",
+      "lines": [
+        "名もなき運転手と乗客たちの静かな思いやりが、海を越えて多くの人の胸を打ちました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "dip",
+      "why": "Kết: người tài xế không tên và các hành khách trong khoang xe, rồi chiếc xe buýt lăn bánh trong nắng chiều.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    }
+  ]
+}

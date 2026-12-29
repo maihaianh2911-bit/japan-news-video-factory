@@ -1,0 +1,249 @@
+{
+  "demo": false,
+  "duration_seconds": 74.34,
+  "release": {
+    "url": "",
+    "published": "2026-12-15",
+    "publisher": "",
+    "title": "48歳で全財産を失い、裏庭の小屋から世界中の食卓を変えた安藤百福の執念"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E8%97%A4%E7%99%BE%E7%A6%8F%E8%82%96%E5%83%8F.jpg",
+      "title": "安藤百福肖像.jpg",
+      "creator": "日本網",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nissin_Chicken_Ramen_002.jpg",
+      "title": "Nissin Chicken Ramen 002.jpg",
+      "creator": "Ocdp",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shinjuku_omoide_yokocho.jpg",
+      "title": "Shinjuku omoide yokocho.jpg",
+      "creator": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shina_soba_yatai.jpg",
+      "title": "Shina soba yatai.jpg",
+      "creator": "塚崎進 (Susumu Tzukazaki)",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Laboratory_of_Momofuku_(1).jpg",
+      "title": "Laboratory of Momofuku (1).jpg",
+      "creator": "Mr.ちゅらさん",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Laboratory_of_Momofuku_(2).jpg",
+      "title": "Laboratory of Momofuku (2).jpg",
+      "creator": "Mr.ちゅらさん",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Frying_tempura_2014.jpg",
+      "title": "Frying tempura 2014.jpg",
+      "creator": "Kentin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nissin_Chicken_Ramen_001.jpg",
+      "title": "Nissin Chicken Ramen 001.jpg",
+      "creator": "Ocdp",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Cup_Noodles.jpg",
+      "title": "Cup Noodles.jpg",
+      "creator": "Yumi Kimura from Yokohama, JAPAN",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Discovery_Over_Tarfaya_in_Morocco_-_NASA_International_Space_Station_03-07-11.jpg",
+      "title": "Space Shuttle Discovery Over Tarfaya in Morocco - NASA International Space Station 03-07-11.jpg",
+      "creator": "NASA, International Space Station.",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Vertical_tiers_of_instant_noodles_from_around_the_world.jpg",
+      "title": "Vertical tiers of instant noodles from around the world.jpg",
+      "creator": "OKJaguar",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "48歳の転落",
+      "headline": "48歳で全財産を失い\n裏庭の小屋から世界を変えた男",
+      "lines": [
+        "48歳で全財産と仕事を失いながら、自宅の裏庭に建てた小さな小屋から世界中の食卓を変えた日本人がいます。",
+        "世界初のインスタントラーメンを生んだ日清食品の創業者、安藤百福です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "48歳で全財産と仕事を失いながら、自宅の裏庭に建てた小さな小屋から世界中の食卓を変えた日本人がいます。",
+        "世界初のインスタントラーメンを生んだ日清食品の創業者、あんどうももふくです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E8%97%A4%E7%99%BE%E7%A6%8F%E8%82%96%E5%83%8F.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E8%97%A4%E7%99%BE%E7%A6%8F%E8%82%96%E5%83%8F.jpg",
+        "https://commons.wikimedia.org/wiki/File:Nissin_Chicken_Ramen_002.jpg"
+      ]
+    },
+    {
+      "label": "屋台の行列",
+      "headline": "無一文の冬に思い出した\n闇市のラーメン屋台の行列",
+      "lines": [
+        "昭和32年、関わっていた信用組合が破綻し、安藤は大阪府池田市の小さな自宅だけを残して無一文になりました。",
+        "絶望の淵で思い出したのは、戦後の寒い闇市で、一杯の温かいラーメンを求めて震えながら並んでいた人々の姿でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Shinjuku_omoide_yokocho.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Shinjuku_omoide_yokocho.jpg",
+        "https://commons.wikimedia.org/wiki/File:Shina_soba_yatai.jpg"
+      ]
+    },
+    {
+      "label": "研究小屋",
+      "headline": "睡眠4時間で1年間\n失敗続きの裏庭の研究小屋",
+      "lines": [
+        "「お湯さえあれば、家庭ですぐに食べられるラーメンを作ろう」。安藤は裏庭にわずか三坪ほどの木造小屋を建て、一人で研究にこもります。",
+        "睡眠時間は毎日4時間、丸1年休まず麺をこね続けましたが、乾かすと味が落ち、お湯をかけても戻らない失敗の連続でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "「お湯さえあれば、家庭ですぐに食べられるラーメンを作ろう」。安藤は裏庭にわずかさんつぼほどのもくぞうごやを建て、一人で研究にこもります。",
+        "睡眠時間は毎日4時間、丸1年休まず麺をこね続けましたが、乾かすと味が落ち、お湯をかけても戻らない失敗の連続でした。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Laboratory_of_Momofuku_(1).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Laboratory_of_Momofuku_(1).jpg",
+        "https://commons.wikimedia.org/wiki/File:Laboratory_of_Momofuku_(2).jpg"
+      ]
+    },
+    {
+      "label": "妻の天ぷら",
+      "headline": "妻・仁子が揚げる「天ぷら」から\n世紀の大発明が誕生",
+      "lines": [
+        "転機はある晩の台所でした。妻の仁子が天ぷらを油に入れた瞬間、衣の水分が弾けて無数の小さな穴が開くのを見て、安藤は「これだ！」と叫びます。",
+        "熱い油で麺の水分を一気に飛ばす「瞬間油熱乾燥法」によって、昭和33年、世界初の「チキンラーメン」が誕生したのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "転機はある晩の台所でした。妻のまさこが天ぷらを油に入れた瞬間、衣の水分がはじけて無数の小さな穴があくのを見て、安藤は「これだ！」と叫びます。",
+        "熱い油で麺の水分を一気に飛ばす「しゅんかんゆねつかんそうほう」によって、昭和33年、世界初の「チキンラーメン」が誕生したのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Frying_tempura_2014.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Frying_tempura_2014.jpg",
+        "https://commons.wikimedia.org/wiki/File:Nissin_Chicken_Ramen_001.jpg"
+      ]
+    },
+    {
+      "label": "95歳の挑戦",
+      "headline": "61歳でカップヌードル、95歳で宇宙食\n「人生に遅すぎることはない」",
+      "lines": [
+        "安藤はその後も61歳で「カップヌードル」を発明し、なんと95歳で宇宙飛行士が食べる宇宙食ラーメンまで完成させました。",
+        "「人生に遅すぎるということはない」。48歳のどん底から始まった挑戦は、今も年間1200億食を超えて世界中の人を温めています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "安藤はその後も61歳で「カップヌードル」を発明し、なんと95歳で宇宙飛行士が食べる宇宙食ラーメンまで完成させました。",
+        "「人生に遅すぎるということはない」。48歳のどん底から始まった挑戦は、今も年間いっせんにひゃくおくしょくを超えて世界中の人を温めています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Cup_Noodles.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Cup_Noodles.jpg",
+        "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Discovery_Over_Tarfaya_in_Morocco_-_NASA_International_Space_Station_03-07-11.jpg",
+        "https://commons.wikimedia.org/wiki/File:Vertical_tiers_of_instant_noodles_from_around_the_world.jpg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "demo": false,
+  "duration_seconds": 88.25,
+  "release": {
+    "url": "",
+    "published": "2026-12-27",
+    "publisher": "日本年金機構 標準賞与額保険料規定・国税庁 賞与源泉徴収税額表",
+    "title": "なぜ会社の「ボーナス」は明細を開けた瞬間に約3割も消えているのか？基本給を抑えて賞与で払う“会社と社会保険料”の裏ルール"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "panel_01.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_02.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_03.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_04.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_05.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_06.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_07.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_09.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_08.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_10.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_11.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_12.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_13.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_14.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_15.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_16.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "明細を開けた瞬間に消える約3割",
+      "headline": "",
+      "lines": [
+        "なぜ会社の「ボーナス」は、喜んで明細を開けた瞬間に手取りの約3割も消えているのか？",
+        "額面50万円と書かれているのに、口座に振り込まれるのは36万円前後という現実。",
+        "半年間の苦労へのご褒美のはずが、最初から巨大な穴の開いたバケツで渡されている。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "なぜかいしゃのボーナスは、よろこんでめいさいをあけたしゅんかんにてどりのやくさんわりもきえているのか？",
+        "がくめんごじゅうまんえんとかかれているのに、こうざにふりこまれるのはさんじゅうろくまんえんぜんごというげんじつ。",
+        "半年間の苦労へのご褒美のはずが、最初から巨大な穴の開いたバケツで渡されている。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "総報酬制という静かな大増税",
+      "headline": "",
+      "lines": [
+        "昔のボーナスは社会保険料がほとんどかからない、働く人にとって本当のご褒美だった。",
+        "しかし平成15年のルール改正から、毎月の給料とまったく同じ約15％の社会保険料が賞与にも課された。",
+        "さらに先月の残業が多いほど所得税の天引き率まで跳ね上がり、手取りがごっそり削り取られる。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "昔のボーナスは社会保険料がほとんどかからない、働く人にとって本当のご褒美だった。",
+        "しかしへいせいじゅうごねんのルールかいせいから、まいつきのきゅうりょうとまったくおなじやくじゅうごパーセントのしゃかいほけんりょうがしょうよにもかされた。",
+        "さらに先月の残業が多いほど所得税の天引き率まで跳ね上がり、手取りがごっそり削り取られる。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "会社が基本給を上げない本当の理由",
+      "headline": "",
+      "lines": [
+        "では、なぜ日本の会社は毎月の「基本給」を上げずにボーナスで払いたがるのか？",
+        "日本の労働法では一度上げた基本給を後から下げることは極めて難しく、会社の固定コストになる。",
+        "だがボーナスなら業績悪化を理由にいつでも合法的にカットできる、経営側に都合のいい調整弁なのだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "残業代と退職金まで抑える二重構造",
+      "headline": "",
+      "lines": [
+        "しかも基本給を低く抑えておけば、それを基準に計算される「1時間あたりの残業代」まで安く済む。",
+        "さらに基本給をベースに倍率をかける退職金まで自動的に低く抑えられる、見事な二重の仕組みだ。",
+        "「ボーナスが何ヶ月分出た」と喜ばせながら、生涯の総賃金を静かにコントロールしている。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "ボーナス払いという最大の罠",
+      "headline": "",
+      "lines": [
+        "一番危険なのは、この不確実なボーナスを当てにして家や車の「ボーナス払い」を組むことだ。",
+        "会社のさじ加減ひとつで賞与が減った瞬間、家計のキャッシュフローは一気に破綻へ向かう。",
+        "ボーナスは最初から「出たらラッキーな臨時収入」と考え、生活費は毎月の手取りだけで完結させる。",
+        "明細の引かれた金額を嘆くより、お金が削られるルールを知って自分の資産を守り抜こう。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "demo": false,
+  "duration_seconds": 72.76,
+  "release": {
+    "url": "",
+    "published": "2026-12-25",
+    "publisher": "神社本庁『神社と神道』・國學院大學神道文化学部 狛犬変遷史料",
+    "title": "神社の「狛犬」はなぜ右が口を開け、左が口を閉じているのか？普段素通りしている「阿吽」に隠された1000年の秘密"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nyakuichiojigu.JPG",
+      "title": "Nyakuichiojigu.JPG",
+      "creator": "Reggaeman",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:A-un-pair.jpg",
+      "title": "A-un-pair.jpg",
+      "creator": "Urashimataro",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Iwaya_Jinja_Komainu_1.JPG",
+      "title": "Iwaya Jinja Komainu 1.JPG",
+      "creator": "Tomomarusan",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kurashi-1.mp4",
+      "creator": "神社本庁・狛犬変遷史料に基づきコードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Ninnaji_Kyoto34s4592.jpg",
+      "title": "Ninnaji Kyoto34s4592.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Ninnaji_Kyoto33s4592.jpg",
+      "title": "Ninnaji Kyoto33s4592.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Komainu_bunan-gosokui-chodo.jpg",
+      "title": "Komainu bunan-gosokui-chodo.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Inari_Okami.jpg",
+      "title": "Inari Okami.jpg",
+      "creator": "Netherzone",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Le_Temple_Shint%C3%B4_Kitano-Ten%27man-g%C3%BB_-_La_statue_en_bronze_d%27une_vache_couch%C3%A9e.jpg",
+      "title": "Le Temple Shintô Kitano-Ten'man-gû - La statue en bronze d'une vache couchée.jpg",
+      "creator": "Yanajin33",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kurashi-2.mp4",
+      "creator": "狛犬変遷史料に基づきコードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Izumo-taisha22s3200.jpg",
+      "title": "Izumo-taisha22s3200.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "素通りしがちな左右の口元",
+      "headline": "なぜ右の狛犬は口を開け\n左の狛犬は口を閉じている？",
+      "lines": [
+        "神社の参道で迎えてくれる2体の「狛犬」は、なぜ右が口を開け、左が口を閉じているのでしょうか。",
+        "何気なく通り過ぎているあの口元には、私たちが日常で使う「ある言葉」の語源が隠されています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "向かって右が口を開いた「阿形」・向かって左が口を結んだ「吽形」",
+      "say": [
+        "じんじゃのさんどうでむかえてくれるにたいのこまいぬは、なぜみぎがくちをあけ、ひだりがくちをとじているのでしょうか。",
+        "なにげなくとおりすぎているあのくちもとには、わたしたちがにちじょうでつかうあることばのごげんがかくされています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Nyakuichiojigu.JPG",
+        "https://commons.wikimedia.org/wiki/File:A-un-pair.jpg"
+      ]
+    },
+    {
+      "label": "宇宙の始まりと終わり「阿吽」",
+      "headline": "宇宙の始まり「阿」と終わり「吽」で聖域を守る",
+      "lines": [
+        "向かって右側で大きく口を開けているのが「阿形」、左側でぐっと口を結んでいるのが「吽形」です。",
+        "古代インドの文字で最初の音「あ」と最後の音「ん」、つまりこの世の始まりから終わりまで2体で呼吸を合わせて神様をお守りする姿が、「阿吽の呼吸」の語源になりました。"
+      ],
+      "visual": "photo",
+      "value": "「阿吽の呼吸」の語源",
+      "evidence": "サンスクリット語の最初の音「あ」と最後の音「ん」＝万物の始まりと終わり",
+      "say": [
+        "むかってみぎがわでおおきくくちをあけているのがあぎょう、ひだりがわでぐっとくちをむすんでいるのがうんぎょうです。",
+        "こだいインドのもじでさいしょのおとあとさいごのおとん、つまりこのよのはじまりからおわりまでにたいでこきゅうをあわせてかみさまをおまもりするすがたが、あうんのこきゅうのごげんになりました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Iwaya_Jinja_Komainu_1.JPG",
+        ""
+      ]
+    },
+    {
+      "label": "実は右は獅子・左だけが狛犬",
+      "headline": "右はツノのない「獅子」・左は1本ツノの「狛犬」",
+      "lines": [
+        "さらに意外なことに、古い時代の正式な姿では2体とも同じ動物ではありませんでした。",
+        "口を開けた右側はライオンがモデルの「獅子」、そして口を閉じた左側だけが頭に1本のツノを持つ幻の霊獣「狛犬」だったのです。"
+      ],
+      "visual": "photo",
+      "value": "本来は「獅子」と「狛犬」",
+      "evidence": "平安時代の宮中では右に獅子・左に一角の霊獣「狛犬」を対で配置",
+      "say": [
+        "さらにいがいないことに、ふるいじだいのせいしきなすがたではにたいともおなじどうぶつではありませんでした。",
+        "くちをあけたみぎがわはライオンがモデルのしし、そしてくちをとじたひだりがわだけがあたまにいっぽんのツノをもつまぼろしのれいじゅう、こまいぬだったのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Ninnaji_Kyoto34s4592.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Ninnaji_Kyoto34s4592.jpg",
+        "https://commons.wikimedia.org/wiki/File:Ninnaji_Kyoto33s4592.jpg",
+        "https://commons.wikimedia.org/wiki/File:Komainu_bunan-gosokui-chodo.jpg"
+      ]
+    },
+    {
+      "label": "お狐様や牛が守る神社との違い",
+      "headline": "稲荷神社は「狐」・天満宮は「牛」が守る理由",
+      "lines": [
+        "また、お祀りされている御神体や神様のご縁によって、参道を守る神の使いも変わります。",
+        "お米と商売の稲荷神社では鍵や巻物をくわえた「お狐様」、学問の天満宮では菅原道真公と縁の深い「牛」が聖域を守っています。"
+      ],
+      "visual": "photo",
+      "value": "神様ごとの使い「神使」",
+      "evidence": "豊作の神・稲荷は穀物を守る狐、菅原道真公を祀る天満宮は縁の深い牛",
+      "say": [
+        "また、おまつりされているごしんたいやかみさまのごえんによって、さんどうをまもるかみのつかいもかわります。",
+        "おこめとしょうばいのいなりじんじゃではかぎやまきものをくわえたおきつねさま、がくもんのてんまんぐうではすがわらのみちざねこうとえんのふかいうしがせいいきをまもっています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Inari_Okami.jpg",
+        "https://commons.wikimedia.org/wiki/File:Le_Temple_Shint%C3%B4_Kitano-Ten%27man-g%C3%BB_-_La_statue_en_bronze_d%27une_vache_couch%C3%A9e.jpg"
+      ]
+    },
+    {
+      "label": "次の参拝で見てみたい頭の上",
+      "headline": "古い神社では今も左の狛犬に「小さなツノ」が残る",
+      "lines": [
+        "江戸時代から石造りの狛犬が全国へ広まるうちにツノは省略されましたが、歴史の古い神社では今も左の頭に小さなツノが残っています。",
+        "次に神社へお参りする時は、ぜひ鳥居をくぐったあと左右の口元と頭の上をそっと見比べてみてください。",
+        "手水舎で心と手を清める前の一瞬でも、1000年変わらず参道を守り続ける狛犬の姿がきっと違って見えてくるはずです。"
+      ],
+      "visual": "photo",
+      "value": "古い神社の頭上に注目",
+      "evidence": "参拝時は鳥居で一礼したあと左右の口元と頭上のツノを静かに観察",
+      "say": [
+        "えどじだいからいしづくりのこまいぬがぜんこくへひろまるうちにツノはしょうりゃくされましたが、れきしのふるいじんじゃではいまもひだりのあたまにちいさなツノがのこっています。",
+        "つぎにじんじゃへおまいりするときは、ぜひとりいをくぐったあとさゆうのくちもととあたまのうえをそっとみくらべてみてください。",
+        "ちょうずやでこころとてをきよめるまえのいっしゅんでも、せんねんかわらずさんどうをまもりつづけるこまいぬのすがたがきっとちがってみえてくるはずです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Izumo-taisha22s3200.jpg"
+      ]
+    }
+  ]
+}

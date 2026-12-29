@@ -1,0 +1,244 @@
+{
+  "demo": false,
+  "duration_seconds": 64.13,
+  "release": {
+    "url": "",
+    "published": "2026-12-27",
+    "publisher": "国土地理院 地形図データ・最高裁判所昭和49年富士山山頂所有権判決史料",
+    "title": "日本一の「富士山」の山頂には…なんと県境が存在しない！？静岡と山梨の境界線が8合目で突然消えている地図ミステリーと“本当の持ち主”"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_-_aerial_view_-_1394.JPG",
+      "title": "Mount Fuji - aerial view - 1394.JPG",
+      "creator": "XIIIfromTOKYO",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kodaki_fuji_frm_shojinko_refurb.jpg",
+      "title": "Kodaki fuji frm shojinko refurb.jpg",
+      "creator": "名古屋太郎, (edited by Hannes_24)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%AF%8C%E5%A3%AB%E5%B1%B1%E9%A0%82%E9%83%B5%E4%BE%BF%E5%B1%80_(3763835928).jpg",
+      "title": "富士山頂郵便局 (3763835928).jpg",
+      "creator": "Sig.",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Fujisan_Hong%C5%AB_Sengen_Taisha_daitorii.jpg",
+      "title": "Fujisan Hongū Sengen Taisha daitorii.jpg",
+      "creator": "Ennui",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tokugawa_Ieyasu2.JPG",
+      "title": "Tokugawa Ieyasu2.JPG",
+      "creator": "Kanō Tan'yū",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kengamine_(Mount_Fuji_s2).jpg",
+      "title": "Kengamine (Mount Fuji s2).jpg",
+      "creator": "Alpsdake",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "山頂から消えた県境線",
+      "headline": "",
+      "lines": [
+        "日本一の象徴である「富士山」の山頂は、実は静岡県でも山梨県でもなく、地図上に県境が存在しません。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "にほんいちのしょうちょうであるふじさんのさんちょうは、じつはしずおかけんでもやまなしけんでもなく、ちずじょうにけんざかいがそんざいしません。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "8合目で突然途切れる境界線",
+      "headline": "国土地理院の公式地図でも標高3360m付近で線がプツリと途切れる",
+      "lines": [
+        "国土地理院の公式地図を拡大すると、麓から登ってきた静岡県と山梨県の境界線が「8合目」付近でプツリと消えています。"
+      ],
+      "visual": "photo",
+      "value": "8合目で県境が突然消滅",
+      "evidence": "",
+      "say": [
+        "こくどちりいんのこうしきちずをかくだいすると、ふもとからのぼってきたしずおかけんとやまなしけんのきょうかいせんがはちごうめふきんでプツリときえています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_-_aerial_view_-_1394.JPG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Mount_Fuji_-_aerial_view_-_1394.JPG"
+      ]
+    },
+    {
+      "label": "両県が一歩も譲らない理由",
+      "headline": "「山頂はうちのもの！」明治時代から決着がつかない境界問題",
+      "lines": [
+        "明治時代から静岡と山梨の双方が「山頂は自分たちの県だ」と誇りを持って譲らず、現在まで県境の線を引けずにいるのです。"
+      ],
+      "visual": "photo",
+      "value": "静岡と山梨が長年主張",
+      "evidence": "",
+      "say": [
+        "めいじじだいからしずおかとやまなしのそうほうが、さんちょうはじぶんたちのけんだとほこりをもってゆずらず、げんざいまでけんざかいのせんをひけずにいるのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Kodaki_fuji_frm_shojinko_refurb.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kodaki_fuji_frm_shojinko_refurb.jpg"
+      ]
+    },
+    {
+      "label": "郵便番号は静岡県・警察は分担",
+      "headline": "山頂の郵便局は静岡の番号・警察は登山道ごとに両県が分担",
+      "lines": [
+        "ところが実用面では不思議なルールがあり、富士山頂郵便局には静岡県の郵便番号が割り当てられ、警察の警備は両県が登山道ごとに分担しています。"
+      ],
+      "visual": "photo",
+      "value": "郵便番号は「静岡側」",
+      "evidence": "",
+      "say": [
+        "ところがじつようめんではふしぎなルールがあり、ふじさんちょうゆうびんきょくにはしずおかけんのゆうびんばんごうがわりあてられ、けいさつのけいびはりょうけんがとざんどうごとにぶんたんしています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:%E5%AF%8C%E5%A3%AB%E5%B1%B1%E9%A0%82%E9%83%B5%E4%BE%BF%E5%B1%80_(3763835928).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:%E5%AF%8C%E5%A3%AB%E5%B1%B1%E9%A0%82%E9%83%B5%E4%BE%BF%E5%B1%80_(3763835928).jpg"
+      ]
+    },
+    {
+      "label": "実は国の土地ではなく神社の私有地",
+      "headline": "衝撃！8合目から上は国ではなく「浅間大社」の私有地だった",
+      "lines": [
+        "さらに驚くのが山頂の「本当の持ち主」で、実は8合目から上の土地は日本国の国有地ですらなく、富士山本宮浅間大社の「神社の私有地」なのです。"
+      ],
+      "visual": "photo",
+      "value": "国の土地ではなく私有地！",
+      "evidence": "",
+      "say": [
+        "さらにおどろくのがさんちょうのほんとうのもちぬしで、じつははちごうめからうえのとちはにほんこくのこくゆうちですらなく、ふじさんほんぐうせんげんたいしゃのじんじゃのしゆうちなのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Fujisan_Hong%C5%AB_Sengen_Taisha_daitorii.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Fujisan_Hong%C5%AB_Sengen_Taisha_daitorii.jpg"
+      ]
+    },
+    {
+      "label": "徳川家康の寄進と最高裁判決",
+      "headline": "1606年に徳川家康が寄進し、昭和49年の最高裁判決で正式返還",
+      "lines": [
+        "江戸時代の初めに徳川家康が8合目以上を浅間大社へ寄進したのが始まりで、戦後に国と争った裁判でも最高裁が正式に神社の境内と認めました。"
+      ],
+      "visual": "photo",
+      "value": "徳川家康が神社へ寄進",
+      "evidence": "",
+      "say": [
+        "えどじだいのはじめにとくがわいえやすがはちごうめいじょうをせんげんたいしゃへきしんしたのがはじまりで、せんごにくにとあらそったさいばんでもさいこうさいがせいしきにじんじゃのけいだいとみとめました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Tokugawa_Ieyasu2.JPG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Tokugawa_Ieyasu2.JPG"
+      ]
+    },
+    {
+      "label": "日本人みんなの聖なる頂",
+      "headline": "どちらの県にも縛られない「日本全体の聖域」として守られる頂",
+      "lines": [
+        "そのため山頂の火口や最高峰の剣ヶ峰は今も「県名のない住所」のまま、神聖な神様の境内として大切に守られています。",
+        "1つの県に縛られないあの空白の地図こそ、富士山が日本人みんなの宝である証なのかもしれません。"
+      ],
+      "visual": "photo",
+      "value": "両県を越えた日本の宝",
+      "evidence": "",
+      "say": [
+        "そのためさんちょうのかこうやさいこうほうのけんがみねはいまもけんめいのないじゅうしょのまま、しんせいなかみさまのけいだいとしてたいせつにまもられています。",
+        "ひとつのけんにしばられないあのくうはくのちずこそ、ふじさんがにほんじんみんなのたからであるあかしなのかもしれません。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Kengamine_(Mount_Fuji_s2).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kengamine_(Mount_Fuji_s2).jpg"
+      ]
+    }
+  ]
+}

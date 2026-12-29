@@ -1,0 +1,296 @@
+{
+  "demo": false,
+  "duration_seconds": 66.36,
+  "release": {
+    "url": "",
+    "published": "2026-12-27",
+    "publisher": "オーストラリア野生動物保護局・有袋類消化生理学研究",
+    "title": "なんでコアラは1日22時間も木の上で寝てるん？猛毒のユーカリを食べるために「脳みそまでツルツルに省エネ化」したヤバすぎる裏生態"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "wiki_01.mp4",
+      "creator": "Wikimedia Commons / See a Koala scratch, yawn and sleep (CC BY-SA 4.0)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "wiki_02.mp4",
+      "creator": "Wikimedia Commons / See a Koala scratch, yawn and sleep (CC BY-SA 4.0)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Australia_Cairns_Koala.jpg",
+      "title": "Australia Cairns Koala.jpg",
+      "creator": "Guillaume Blanchard at French Wikipedia",
+      "license": "CC BY-SA 1.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/1.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "wiki_03.mp4",
+      "creator": "Wikimedia Commons / See a Koala scratch, yawn and sleep (CC BY-SA 4.0)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "wiki_04.mp4",
+      "creator": "Wikimedia Commons / Koala Feeding (Public Domain)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Koala-ag1.jpg",
+      "title": "Koala-ag1.jpg",
+      "creator": "Arnaud Gaillard (arnaud () amarys.com)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "wiki_05.mp4",
+      "creator": "Wikimedia Commons / Koala Feeding (Public Domain)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "wiki_06.mp4",
+      "creator": "Wikimedia Commons / Koala Conservation Centre eating (CC0 1.0)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "wiki_07.mp4",
+      "creator": "Wikimedia Commons / Koala Conservation Centre moving (CC0 1.0)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "wiki_08.mp4",
+      "creator": "Wikimedia Commons / Koala in motion (CC BY 3.0)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "wiki_09.mp4",
+      "creator": "Wikimedia Commons / Koala with young joey (Public Domain)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Koala_and_joey.jpg",
+      "title": "Koala and joey.jpg",
+      "creator": "Benjamint444",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "wiki_10.mp4",
+      "creator": "Wikimedia Commons / Koala grooming (CC BY-SA 3.0)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "wiki_11.mp4",
+      "creator": "Wikimedia Commons / Koala climbing tree Adelaide (CC BY-SA 4.0)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "wiki_12.mp4",
+      "creator": "Wikimedia Commons / PLOS ONE Male Koala Caller (CC BY 2.5)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "fluffing-a-duck.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "1日22時間寝るぬいぐるみ",
+      "headline": "",
+      "lines": [
+        "動物園でいつ見ても木に抱きついて爆睡してる人気者、コアラ。",
+        "なんと1日22時間も眠り続けて、起きてる時間はたった2時間しかありません。",
+        "いやほぼ一日中気絶してるだけやないかい！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "どうぶつえんでいつみてもきにだきついてばくすいしてるにんきもの、コアラ。",
+        "なんといちにちにじゅうにじかんもねむりつづけて、おきてるじかんはたったにじかんしかありません。",
+        "いやほぼいちにちじゅうきぜつしてるだけやないかい！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Australia_Cairns_Koala.jpg"
+      ]
+    },
+    {
+      "label": "わざわざ猛毒の葉っぱを選択",
+      "headline": "",
+      "lines": [
+        "でもコイツが寝てばかりおるのは怠け者やからやなくて、主食の「ユーカリ」が原因です。",
+        "ユーカリの葉っぱは青酸系の猛毒を含んでるうえに、栄養がスカスカで他の動物は絶対食べません。",
+        "ライバルおらんからって毒草をメインディッシュにすな！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "でもコイツがねてばかりおるのはなまけものやからやなくて、しゅしょくのユーカリがげんいんです。",
+        "ユーカリのはっぱはせいさんけいのもうどくをふくんでるうえに、えいようがスカスカでほかのどうぶつはぜったいたべません。",
+        "ライバルおらんからってどくそうをメインディッシュにすな！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Koala-ag1.jpg"
+      ]
+    },
+    {
+      "label": "2mの盲腸とツルツルの脳みそ",
+      "headline": "",
+      "lines": [
+        "その猛毒を分解するために、体長70センチの体になんと2メートルもの巨大な盲腸を詰め込んでいます。",
+        "しかも解毒にエネルギーを使いすぎるせいで、一番電気を食う「脳みそ」を小さく縮めてシワまでツルツルに減らしました。",
+        "毒を消すために脳みそまで省エネモードにするんかい！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そのもうどくをぶんかいするために、たいちょうななじゅっセンチのからだになんとにメートルものきょだいなもうちょうをつめこんでいます。",
+        "しかもげどくにエネルギーをつかいすぎるせいで、いちばんでんきをくうのうみそをちいさくちぢめてシワまでツルツルにへらしました。",
+        "どくをけすためにのうみそまでしょうエネモードにするんかい！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "衝撃の離乳食「パップ」",
+      "headline": "",
+      "lines": [
+        "さらに生まれたばかりの赤ちゃんコアラのお腹には、まだユーカリの毒を分解する細菌がいません。",
+        "そこで赤ちゃんはお母さんのお尻から出る「パップ」という特別な柔らかいフンを食べて解毒菌を受け継ぎます。",
+        "人生最初の離乳食が母ちゃんの特製ウンチって過酷すぎるやろ！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "さらにうまれたばかりのあかちゃんコアラのおなかには、まだユーカリのどくをぶんかいするさいきんがいません。",
+        "そこであかちゃんはおかあさんのおしりからでるパップというとくべつなやわらかいフンをたべてげどくきんをうけつぎます。",
+        "じんせいさいしょのりゅうしょくがかあちゃんのとくせいウンチってかこくすぎるやろ！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Koala_and_joey.jpg"
+      ]
+    },
+    {
+      "label": "顔は天使で鳴き声は怪獣",
+      "headline": "",
+      "lines": [
+        "そんな癒やし系の顔をしたオスのコアラやのに、繁殖期になると低音で森中に響く凄い声で吠えまくります。",
+        "見た目はおっとりしたぬいぐるみでも、実は誰にも真似できへん究極のサバイバル戦略で生き抜いとるんです。",
+        "顔は天使で中身ハードモードすぎて応援したくなるわ！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そんないやしけいのかおをしたオスのコアラやのに、はんしょくきになるとていおんでもりじゅうにひびくすごいこえでほえまくります。",
+        "みためはおっとりしたぬいぐるみでも、じつはだれにもまねできへんきゅうきょくのサバイバルせんりゃくでいきぬいとるんです。",
+        "かおはてんしでなかみハードモードすぎておうえんしたくなるわ！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    }
+  ]
+}

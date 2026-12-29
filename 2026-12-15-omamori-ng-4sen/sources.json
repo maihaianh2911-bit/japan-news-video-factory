@@ -1,0 +1,250 @@
+{
+  "demo": false,
+  "duration_seconds": 67.49,
+  "release": {
+    "url": "",
+    "published": "2026-12-15",
+    "publisher": "",
+    "title": "古いお守りをそのままにしていませんか？実は神様に失礼になる「お守り・御札」のNGな扱い方4選"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Variousomamori.jpg",
+      "title": "Variousomamori.jpg",
+      "creator": "Leongboy1",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kinomiya_jinja_-_March_7_2021.webm",
+      "title": "Kinomiya jinja - March 7 2021.webm",
+      "creator": "Nesnad",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E3%81%8A%E5%AE%88%E3%82%8A_(2895042886).jpg",
+      "title": "お守り (2895042886).jpg",
+      "creator": "Jeremy Hall",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE%E5%8F%A4%E6%9C%AD%E7%B4%8D%E6%89%80.jpg",
+      "title": "皇大神宮古札納所.jpg",
+      "creator": "教派研究 (Sectarian research)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Omamori_of_Fujisan_Hongu_Sengen_Taisha.jpg",
+      "title": "Omamori of Fujisan Hongu Sengen Taisha.jpg",
+      "creator": "jetalone",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Omamori_Heian_Shrine_1.JPG",
+      "title": "Omamori Heian Shrine 1.JPG",
+      "creator": "FlipTable",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Omamori_Kiyomizu-dera.JPG",
+      "title": "Omamori Kiyomizu-dera.JPG",
+      "creator": "FlipTable",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%95%99%E8%BE%BA%E8%98%82%E7%A5%9E%E7%A4%BE_%E3%81%A9%E3%82%93%E3%81%A9%E7%84%BC%E3%81%8D.jpg",
+      "title": "留辺蘂神社 どんど焼き.jpg",
+      "creator": "田頭寛",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Megurotei_Kamidana-1.jpg",
+      "title": "Megurotei Kamidana-1.jpg",
+      "creator": "ゑぬぽい",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kamidana2.jpg",
+      "title": "Kamidana2.jpg",
+      "creator": "Leongboy1",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%9D%A5%E5%AE%AE%E7%A5%9E%E7%A4%BE%E3%81%AE%E5%BE%A1%E7%A5%9E%E6%9C%AD%E3%83%BB%E5%BE%A1%E5%AE%88%E3%82%8A%E6%8E%88%E4%B8%8E%E6%89%80.jpg",
+      "title": "来宮神社の御神札・御守り授与所.jpg",
+      "creator": "AT@wiki",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "実は神様に失礼になる\nお守りのNGな扱い方4選",
+      "lines": [
+        "年末年始や初詣の前にぜひ知っておきたい、実は神様に失礼になってしまう「お守りや御札のNGな扱い方4選」。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "年末年始の心得：初詣の前に知っておきたい「お守り・御札」の作法",
+      "say": [
+        "年末年始や初詣の前にぜひ知っておきたい、実は神様に失礼になってしまう「お守りやおふだのNGな扱い方4選」。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Variousomamori.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Variousomamori.jpg",
+        "https://commons.wikimedia.org/wiki/File:Kinomiya_jinja_-_March_7_2021.webm"
+      ]
+    },
+    {
+      "label": "1つ目",
+      "headline": "【1つ目】古いお守りの放置や\n家庭ゴミにそのまま捨てる",
+      "lines": [
+        "1つ目、何年も前のお守りを引き出しに放置したり、家庭ゴミにそのまま捨ててしまうこと。",
+        "お守りは1年間あなたの代わりに厄を引き受けてくれた大切な授与品です。1年を目安に神社の「古札納所」へお礼を伝えてお返ししましょう。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "作法：授かってから1年を目安に神社の「古札納所」へ感謝して納める",
+      "say": [
+        "1つ目、何年も前のお守りを引き出しに放置したり、家庭ゴミにそのまま捨ててしまうこと。",
+        "お守りは1年間あなたの代わりに厄を引き受けてくれた大切な授与品です。1年を目安に神社の「こさつおさめしょ」へお礼を伝えてお返ししましょう。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:%E3%81%8A%E5%AE%88%E3%82%8A_(2895042886).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:%E3%81%8A%E5%AE%88%E3%82%8A_(2895042886).jpg",
+        "https://commons.wikimedia.org/wiki/File:%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE%E5%8F%A4%E6%9C%AD%E7%B4%8D%E6%89%80.jpg"
+      ]
+    },
+    {
+      "label": "2つ目",
+      "headline": "【2つ目】お守りの袋を開けて\n中身を覗いてしまう",
+      "lines": [
+        "2つ目、お守りの紐をほどいて袋の中身を覗いてしまうこと。",
+        "袋の中には神様の力が宿る「御神体」が納められており、興味本位で開けるのは神様に対して大変失礼にあたるとされています。汚さないよう大切に身につけましょう。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "作法：袋の中の「内符（ないふ）」は神様の御分霊のため絶対に開けない",
+      "say": [
+        "2つ目、お守りの紐をほどいて袋の中身を覗いてしまうこと。",
+        "袋の中には神様の力が宿る「ごしんたい」が納められており、興味本位で開けるのは神様に対して大変失礼にあたるとされています。汚さないよう大切に身につけましょう。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Omamori_of_Fujisan_Hongu_Sengen_Taisha.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Omamori_of_Fujisan_Hongu_Sengen_Taisha.jpg",
+        "https://commons.wikimedia.org/wiki/File:Omamori_Heian_Shrine_1.JPG"
+      ]
+    },
+    {
+      "label": "3つ目",
+      "headline": "【3つ目】神社のお守りを\n「お寺」に返してしまう",
+      "lines": [
+        "3つ目、神社でいただいたお守りを「お寺」の納札所に返してしまうこと。",
+        "神社とお寺では信仰の対象が異なるため、神社のお守りは神社へ、お寺のお守りは必ずお寺へお返しするのが礼儀です。遠方の場合は郵送で返納を受け付けている神社も多くあります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "作法：神社で授かったものは神社へ、お寺のものは必ずお寺へ返納する",
+      "say": [
+        "3つ目、神社でいただいたお守りを「お寺」ののうさつしょに返してしまうこと。",
+        "神社とお寺では信仰の対象が異なるため、神社のお守りは神社へ、お寺のお守りは必ずお寺へお返しするのが礼儀です。遠方の場合は郵送で返納を受け付けている神社も多くあります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Omamori_Kiyomizu-dera.JPG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Omamori_Kiyomizu-dera.JPG",
+        "https://commons.wikimedia.org/wiki/File:%E7%95%99%E8%BE%BA%E8%98%82%E7%A5%9E%E7%A4%BE_%E3%81%A9%E3%82%93%E3%81%A9%E7%84%BC%E3%81%8D.jpg"
+      ]
+    },
+    {
+      "label": "4つ目",
+      "headline": "【4つ目】御札を北向きや\n目線より低い場所に置く",
+      "lines": [
+        "4つ目、家に飾る御札を北向きや、目線より低い場所に置いてしまうこと。",
+        "神棚がないご家庭でも、タンスや本棚の上など大人の目線より高い清潔な場所に白い紙を敷き、太陽の光が差す「南向き」か「東向き」にお祀りしましょう。",
+        "新しい年を迎える前に、カバンや引き出しの中を一度そっと見直してみてください。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "作法：目線より高い清潔な場所に「南向き」または「東向き」にお祀りする",
+      "say": [
+        "4つ目、家に飾るおふだを北向きや、目線より低い場所に置いてしまうこと。",
+        "神棚がないご家庭でも、タンスや本棚の上など大人の目線より高い清潔な場所に白い紙を敷き、太陽の光が差す「南向き」か「東向き」にお祀りしましょう。",
+        "新しい年を迎える前に、カバンや引き出しの中を一度そっと見直してみてください。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Megurotei_Kamidana-1.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Megurotei_Kamidana-1.jpg",
+        "https://commons.wikimedia.org/wiki/File:Kamidana2.jpg",
+        "https://commons.wikimedia.org/wiki/File:%E6%9D%A5%E5%AE%AE%E7%A5%9E%E7%A4%BE%E3%81%AE%E5%BE%A1%E7%A5%9E%E6%9C%AD%E3%83%BB%E5%BE%A1%E5%AE%88%E3%82%8A%E6%8E%88%E4%B8%8E%E6%89%80.jpg"
+      ]
+    }
+  ]
+}

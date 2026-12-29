@@ -1,0 +1,335 @@
+{
+  "demo": false,
+  "duration_seconds": 78.27,
+  "release": {
+    "url": "",
+    "published": "2026-12-28",
+    "publisher": "NASA アポロ月震観測記録・太陽系衛星軌道データ",
+    "title": "偶然にしては出来すぎている…NASAも完全には説明できない「月」に隠された3つの異常な一致"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/14520_TSEBroadcastTrailer_YT",
+      "title": "2024 Total Solar Eclipse: Through the Eyes of NASA Official Trailer",
+      "creator": "Credit: NASA Producer: Beth Anthony Music: “Fallout Instrumental” by Christopher James Brett [PRS] v",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20260812_TotalSolarEclipse",
+      "title": "2026 Total Solar Eclipse",
+      "creator": "NASA / Lacey Young",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Exit_Diamond_Ring_Effect.jpg",
+      "title": "Exit Diamond Ring Effect.jpg",
+      "creator": "Natarajanganesan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20170817_m12693_FirstCMEDuringEclipse",
+      "title": "A Total Solar Eclipse Revealed Solar Storms 100 Years Before Satellites",
+      "creator": "NASA / Joy Ng, Kathalina Tran, Aaron Lepsch, Sten Odenwald, Ryan Milligan, Joseph Davila, Karen Fox",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.mp4",
+      "creator": "イメージ映像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Lunar_module_AS12-51-7507.jpg",
+      "title": "Lunar module AS12-51-7507.jpg",
+      "creator": "NASA",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:ALSEP_AS12-47-6917.jpg",
+      "title": "ALSEP AS12-47-6917.jpg",
+      "creator": "NASA",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_08.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_07.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_09.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Moon_Farside_LRO.jpg",
+      "title": "Moon Farside LRO.jpg",
+      "creator": "NASA/GSFC/Arizona State University",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "",
+      "lines": [
+        "偶然で片付けるにはあまりに不自然すぎる天体、「月」の謎3選。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ぐうぜんでかたづけるにはあまりにふしぜんすぎるてんたい、つきのなぞさんせん。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://images.nasa.gov/details/14520_TSEBroadcastTrailer_YT"
+      ]
+    },
+    {
+      "label": "400倍の一致",
+      "headline": "",
+      "lines": [
+        "1つ目、太陽との完璧すぎる「400倍」の一致。",
+        "月の直径は太陽の約400分の1だが、地球からの距離もぴったり約400分の1にある。",
+        "だからこそ空の上で寸分違わず重なり、太陽系で地球だけに完璧な皆既日食が起きる。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ひとつめ、たいようとのかんぺきすぎるよんひゃくばいのいっち。",
+        "つきのちょっけいはたいようのやくよんひゃくぶんのいちだが、ちきゅうからのきょりもぴったりやくよんひゃくぶんのいちにある。",
+        "だからこそそらのうえですんぶんたがわずかさなり、たいようけいでちきゅうだけにかんぺきなかいきにっしょくがおきる。"
+      ],
+      "cut": "flash",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://images.nasa.gov/details/GSFC_20260812_TotalSolarEclipse",
+        "https://commons.wikimedia.org/wiki/File:Exit_Diamond_Ring_Effect.jpg"
+      ]
+    },
+    {
+      "label": "巨大すぎる衛星",
+      "headline": "",
+      "lines": [
+        "2つ目、衛星としてありえない巨大さと完全同期。",
+        "木星や土星の衛星は数十分の1以下なのに、月だけは地球の4分の1もの大きさがある。",
+        "しかも自転と公転が約27.3日でピタリと一致し、地球には永遠に裏側を見せない。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ふたつめ、えいせいとしてありえないきょだいさとかんぜんどうき。",
+        "もくせいやどせいのえいせいはすうじゅうぶんのいちいかなのに、つきだけはちきゅうのよんぶんのいちものおおきさがある。",
+        "しかもじてんとこうてんがやくにじゅうななてんさんにちでピタリといっちし、ちきゅうにはえいえんにうらがわをみせない。"
+      ],
+      "cut": "zoom",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://images.nasa.gov/details/GSFC_20170817_m12693_FirstCMEDuringEclipse"
+      ]
+    },
+    {
+      "label": "3時間鳴り響く月",
+      "headline": "",
+      "lines": [
+        "そして3つ目、アポロ計画が記録した不気味な振動データ。",
+        "NASAが役目を終えた14トンのロケットを月面に激突させた瞬間、異変が起きた。",
+        "月全体が巨大な金属の鐘のように、なんと3時間以上も鳴り響き続けたのだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そしてみっつめ、アポロけいかくがきろくしたぶきみなしんどうデータ。",
+        "ナサがやくめをおえたじゅうよんトンのロケットをげつめんにげきとつさせたしゅんかん、いへんがおきた。",
+        "つきぜんたいがきょだいなきんぞくのかねのように、なんとさんじかんいじょうもなりひびきつづけたのだ。"
+      ],
+      "cut": "hard",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Lunar_module_AS12-51-7507.jpg"
+      ]
+    },
+    {
+      "label": "月空洞説の衝撃",
+      "headline": "",
+      "lines": [
+        "水分ゼロの硬い岩盤が原因とされたが、「まるで空洞の球体だ」と議論を呼んだ。",
+        "科学者の中には「月が存在しない方が説明しやすい」と語る者すらいたほどだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "すいぶんゼロのかたいがんばんがげんいんとされたが、まるでくうどうのきゅうたいだとぎろんをよんだ。",
+        "かがくしゃのなかには、つきがそんざいしないほうがせつめいしやすいとかたるものすらいたほどだ。"
+      ],
+      "cut": "dip",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:ALSEP_AS12-47-6917.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:ALSEP_AS12-47-6917.jpg",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "46億年のピンポイント",
+      "headline": "",
+      "lines": [
+        "さらに月は毎年3.8センチずつ遠ざかっており、やがて皆既日食は見られなくなる。",
+        "46億年の歴史で完璧に重なるのは、人類が存在する今この時代だけ。",
+        "これほど出来すぎた3つの一致、本当にただの偶然だと言えるだろうか？"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "さらにつきはまいとしさんてんはっセンチずつとおざかっており、やがてかいきにっしょくはみられなくなる。",
+        "よんじゅうろくおくねんのれきしでかんぺきにかさなるのは、じんるいがそんざいするいまこのじだいだけ。",
+        "これほどできすぎたみっつのいっち、ほんとうにただのぐうぜんだといえるだろうか？"
+      ],
+      "cut": "flash",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Moon_Farside_LRO.jpg"
+      ]
+    }
+  ]
+}

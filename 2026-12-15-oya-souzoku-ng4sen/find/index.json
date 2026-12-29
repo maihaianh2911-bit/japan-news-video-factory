@@ -1,0 +1,834 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/satie-gymnopedie-3.mp3",
+  "results": [
+   {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Erik Satie / Public domain",
+    "description": "kept in the repository: stories/media/music/satie-gymnopedie-3.mp3",
+    "file": "1-1.mp3",
+    "seconds": 91.1
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "預金通帳",
+  "results": [
+   {
+    "title": "File:Sparbuch Spar- und Darlehenskasse Vrasselt, Emmerich - Umschlagseite 1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sparbuch_Spar-_und_Darlehenskasse_Vrasselt,_Emmerich_-_Umschlagseite_1.jpg",
+    "width": 1241,
+    "height": 1728,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Spar- und Darlehenskasse Vrasselt",
+    "description": "Sparbuch der Spar- und Darlehenskasse Vrasselt, Emmerich (später umbenannt in Raiffeisenbank Emmerich). Umschlagseite 1",
+    "file": "2-1.jpg",
+    "sharp": 33
+   },
+   {
+    "title": "File:Sparbuch Spar- und Darlehenskasse Vrasselt, Emmerich - Umschlagseite 2 und Seite 1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sparbuch_Spar-_und_Darlehenskasse_Vrasselt,_Emmerich_-_Umschlagseite_2_und_Seite_1.jpg",
+    "width": 2556,
+    "height": 1785,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Spar- und Darlehenskasse Vrasselt",
+    "description": "Sparbuch der Spar- und Darlehenskasse Vrasselt, Emmerich (später umbenannt in Raiffeisenbank Emmerich). Umschlagseite 2 mit den Kündigungsfristen und Seite 1",
+    "file": "2-2.jpg",
+    "sharp": 47
+   },
+   {
+    "title": "File:Книжка сберегательная почтово-телеграфной государственной сберегательной кассы. С. 16–17--moneymuseum-by.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE%D1%87%D1%82%D0%BE%D0%B2%D0%BE-%D1%82%D0%B5%D0%BB%D0%B5%D0%B3%D1%80%D0%B0%D1%84%D0%BD%D0%BE%D0%B9_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9_%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D0%BA%D0%B0%D1%81%D1%81%D1%8B._%D0%A1._16%E2%80%9317--moneymuseum-by.jpg",
+    "width": 3000,
+    "height": 2278,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "State postal and telegraph savings administration; individual form and control-stamp designers, printer and writing offi",
+    "description": "Passbook no. 1378/174 of State Post and Telegraph Savings Office no. 6 in Vishnevo, Oshmyany district, Vilna Governorate, issued to the depositor entered as “Круцько Алексѣй Антоновъ”. Printed paper form with handwritten entries, seals and savings-bank control stamps. A financial document of the Rus",
+    "file": "2-3.jpg",
+    "sharp": 51
+   },
+   {
+    "title": "File:Книжка сберегательная № 0815322. Лист 3--moneymuseum-by.png",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%E2%84%96_0815322._%D0%9B%D0%B8%D1%81%D1%82_3--moneymuseum-by.png",
+    "width": 1119,
+    "height": 3000,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown authorUnknown author (printed form and handwritten entries)",
+    "description": "Savings passbook no. 0815322, series Ж, of the USSR State Labour Savings Banks. A printed financial document on paper from the museum’s exhibition on the history of banking in Belarus. Unfolded leaf bearing the printed number 3. The violet entry “Выдано” records a withdrawal of 10 rubles and a balan",
+    "file": "2-4.jpg",
+    "sharp": 31
+   },
+   {
+    "title": "File:Книжка сберегательная почтово-телеграфной государственной сберегательной кассы. С. 18–19--moneymuseum-by.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE%D1%87%D1%82%D0%BE%D0%B2%D0%BE-%D1%82%D0%B5%D0%BB%D0%B5%D0%B3%D1%80%D0%B0%D1%84%D0%BD%D0%BE%D0%B9_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9_%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D0%BA%D0%B0%D1%81%D1%81%D1%8B._%D0%A1._18%E2%80%9319--moneymuseum-by.jpg",
+    "width": 3000,
+    "height": 2277,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "State postal and telegraph savings administration; individual form and control-stamp designers, printer and writing offi",
+    "description": "Passbook no. 1378/174 of State Post and Telegraph Savings Office no. 6 in Vishnevo, Oshmyany district, Vilna Governorate, issued to the depositor entered as “Круцько Алексѣй Антоновъ”. Printed paper form with handwritten entries, seals and savings-bank control stamps. A financial document of the Rus",
+    "file": "2-5.jpg",
+    "sharp": 69
+   },
+   {
+    "title": "File:Книжка сберегательная № 880054 польской почтово-сберегательной кассы. Правила, страницы 8–9--moneymuseum-by.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%E2%84%96_880054_%D0%BF%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B9_%D0%BF%D0%BE%D1%87%D1%82%D0%BE%D0%B2%D0%BE-%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D0%BA%D0%B0%D1%81%D1%81%D1%8B._%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0,_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B_8%E2%80%939--moneymuseum-by.jpg",
+    "width": 3000,
+    "height": 2297,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Pocztowa Kasa Oszczędności (issuing institution); regulations authorised by its president, H. Gruber; faithful museum di",
+    "description": "Savings book no. 880054 of the Polish Postal Savings Bank (Pocztowa Kasa Oszczędności, PKO), Polish Republic. Printed paper financial document from the Documents collection of the Money Museum of the National Bank of the Republic of Belarus; the catalogue places it in the exhibition on the history o",
+    "file": "2-6.jpg",
+    "sharp": 59
+   },
+   {
+    "title": "File:Книжка сберегательная на счет № 38355. Внутренняя сторона--moneymuseum-by.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BD%D0%B0_%D1%81%D1%87%D0%B5%D1%82_%E2%84%96_38355._%D0%92%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D1%8F%D1%8F_%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D0%B0--moneymuseum-by.jpg",
+    "width": 3000,
+    "height": 2180,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Main Administration of State Labour Savings Banks and State Credit, USSR People’s Commissariat of Finance (official form",
+    "description": "Passbook of the USSR State Labour Savings Banks for account no. 38355. The paper form, no. 2, was issued by the Main Administration of State Labour Savings Banks and State Credit of the USSR People’s Commissariat of Finance and printed by Goznak; its imprint reads “ГОЗНАК. 1936.” The stamps associat",
+    "file": "2-7.jpg",
+    "sharp": 52
+   },
+   {
+    "title": "File:Книжка сберегательная № 290228 Петроградской государственной сберегательной кассы. С. 2–3--moneymuseum-by.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%E2%84%96_290228_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9_%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D0%BA%D0%B0%D1%81%D1%81%D1%8B._%D0%A1._2%E2%80%933--moneymuseum-by.jpg",
+    "width": 3000,
+    "height": 2255,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Saint Petersburg/Petrograd State Savings Bank; printed form by the Expedition for the Preparation of State Papers (Э. З.",
+    "description": "Passbook no. 290228 of the Petrograd State Savings Bank, branch 40 at 64 Sadovaya Street. Printed paper form 17 of the Expedition for the Preparation of State Papers (Э. З. Г. Б.), with handwritten account entries. A financial document of the Russian Empire in the Documents collection of the Museum ",
+    "file": "2-8.jpg",
+    "sharp": 53
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "10000 yen bill",
+  "results": [
+   {
+    "title": "File:New Japan Notes and Coins (Screenshot).png",
+    "page": "https://commons.wikimedia.org/wiki/File:New_Japan_Notes_and_Coins_(Screenshot).png",
+    "width": 886,
+    "height": 560,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Bank of Japan",
+    "description": "The Japanese Ministry of Finance has announced that a new version of the yen banknotes and 500 yen coins [1] are due to go on circulating for banknotes in 2024 and coins in 2021, replacing the current version except for the 2,000-yen banknote. The redesigned yen bill boasts icons of science and ukiy",
+    "file": "3-1.jpg",
+    "sharp": 26
+   },
+   {
+    "title": "File:Stack of bills bath 2020-01-03.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Stack_of_bills_bath_2020-01-03.jpg",
+    "width": 967,
+    "height": 656,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Asanagi",
+    "description": "A man in the bathtab filled with stack of bills is a popular icon of commercial photography for good-luck charm in Japan",
+    "file": "3-2.jpg",
+    "sharp": 31
+   }
+  ]
+ },
+ {
+  "k": 4,
+  "query": "Japanese yen banknotes",
+  "results": [
+   {
+    "title": "File:JAPAN-10-Constitutional Monarchy-One Yen (1873).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:JAPAN-10-Constitutional_Monarchy-One_Yen_(1873).jpg",
+    "width": 6292,
+    "height": 5529,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Museum of American History",
+    "description": "Japanese Constitutional Monarchy, One Yen (1873). Second year of issue for Yen banknotes.",
+    "file": "4-1.jpg",
+    "sharp": 71
+   },
+   {
+    "title": "File:Series A 10 Yen Bank of Japan note - front.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Series_A_10_Yen_Bank_of_Japan_note_-_front.jpg",
+    "width": 1280,
+    "height": 694,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Eclipse2009",
+    "description": "Series A 10 Yen Bank of Japan note. The National Diet building &amp; Fenghuang (Phoenix). First issued in 1946. Issue suspended in 1955. Legal tender. 140mm x 76mm,",
+    "file": "4-2.jpg",
+    "sharp": 67
+   },
+   {
+    "title": "File:Japanese WWII Ten Yen Note.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Japanese_WWII_Ten_Yen_Note.jpg",
+    "width": 4433,
+    "height": 4336,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Bigwumpus",
+    "description": "Japanese WWII Ten Yen Note",
+    "file": "4-3.jpg",
+    "sharp": 64
+   },
+   {
+    "title": "File:10 Yen Modified banknote in Japan - reverse.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:10_Yen_Modified_banknote_in_Japan_-_reverse.jpg",
+    "width": 4754,
+    "height": 2607,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Heavy Frisker",
+    "description": "10 Yen Modified banknote in Japan. Portrait: Empress Jingū. First issued in 1883. Demonetized in 1899.",
+    "file": "4-4.jpg",
+    "sharp": 14
+   },
+   {
+    "title": "File:10 Yen Modified banknote in Japan - obverse.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:10_Yen_Modified_banknote_in_Japan_-_obverse.jpg",
+    "width": 4853,
+    "height": 2747,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Heavy Frisker",
+    "description": "10 Yen Modified banknote in Japan. Portrait: Empress Jingū. First issued in 1883. Demonetized in 1899.",
+    "file": "4-5.jpg",
+    "sharp": 40
+   },
+   {
+    "title": "File:10 yen note 1885 obverse.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:10_yen_note_1885_obverse.jpg",
+    "width": 729,
+    "height": 452,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown authorUnknown author",
+    "description": "Japanese 10 yen note (series 1885) showing the obverse.",
+    "file": "4-6.jpg",
+    "sharp": 42
+   },
+   {
+    "title": "File:10 yen note 1885 reverse.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:10_yen_note_1885_reverse.jpg",
+    "width": 729,
+    "height": 452,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown authorUnknown author",
+    "description": "Japanese 10 yen note (series 1885) showing the reverse.",
+    "file": "4-7.jpg",
+    "sharp": 43
+   },
+   {
+    "title": "File:Bank of Japan gold convertible yen banknote 1900.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_gold_convertible_yen_banknote_1900.jpg",
+    "width": 2530,
+    "height": 1576,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "PHGCOM",
+    "description": "Bank of Japan gold convertible yen banknote 1900; images are of Go-ou Shrine (left) and Wake no Kiyomaro (right)",
+    "file": "4-8.jpg",
+    "sharp": 37
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "印鑑 書類",
+  "results": []
+ },
+ {
+  "k": 6,
+  "query": "Hanko seal",
+  "results": [
+   {
+    "title": "File:Hanko, japanese seal.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hanko,_japanese_seal.jpg",
+    "width": 5184,
+    "height": 3888,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Culture Japon",
+    "description": "Hanko, japanese seal (here, a seal made by an artist living in Occitania, France)",
+    "file": "6-1.jpg",
+    "sharp": 9
+   },
+   {
+    "title": "File:Chinese seal and paste.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinese_seal_and_paste.JPG",
+    "width": 606,
+    "height": 662,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "No machine-readable author provided. Jiang assumed (based on copyright claims).",
+    "description": "Photo taken by User:Jiang.",
+    "file": "6-2.jpg",
+    "sharp": 8
+   },
+   {
+    "title": "File:Hanko-Japon.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Hanko-Japon.png",
+    "width": 1000,
+    "height": 1000,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cangjie6",
+    "description": "Japanese sceal wrote in katakana caracters. Furederikku (フレデリック) is Japanese spelling of Frederick.",
+    "file": "6-3.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:Hanko-Japon.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Hanko-Japon.JPG",
+    "width": 530,
+    "height": 549,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "utilisateur Freddyz de wikipédia",
+    "description": "japanese sceal wrote in katakana caracters",
+    "file": "6-4.jpg",
+    "sharp": 16
+   },
+   {
+    "title": "File:Hanko 2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hanko_2.jpg",
+    "width": 1000,
+    "height": 750,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Angie from Sawara, Chiba-ken, Japan",
+    "description": "Japanese seals",
+    "file": "6-5.jpg",
+    "sharp": 29
+   },
+   {
+    "title": "File:Hanko 1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hanko_1.jpg",
+    "width": 750,
+    "height": 1000,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Angie from Sawara, Chiba-ken, Japan",
+    "description": "Japanese seals",
+    "file": "6-6.jpg",
+    "sharp": 46
+   },
+   {
+    "title": "File:Hanko Stamp Vendor at Donki Sennichimae.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hanko_Stamp_Vendor_at_Donki_Sennichimae.jpg",
+    "width": 3456,
+    "height": 4608,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Mr.ちゅらさん",
+    "description": "Hanko Stamp Vendor at Donki Sennichimae",
+    "file": "6-7.jpg",
+    "sharp": 46
+   },
+   {
+    "title": "File:Hanko 3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hanko_3.jpg",
+    "width": 1000,
+    "height": 750,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Angie from Sawara, Chiba-ken, Japan",
+    "description": "Japanese seals",
+    "file": "6-8.jpg",
+    "sharp": 30
+   }
+  ]
+ },
+ {
+  "k": 7,
+  "query": "年金手帳",
+  "results": [
+   {
+    "title": "File:Japanese Pension handbook back cover.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Japanese_Pension_handbook_back_cover.jpg",
+    "width": 1613,
+    "height": 2293,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Yappakoredesho",
+    "description": "Back cover of Japanese Pension handbook",
+    "file": "7-1.jpg",
+    "sharp": 23
+   },
+   {
+    "title": "File:Japanese Pension handbook front cover.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Japanese_Pension_handbook_front_cover.jpg",
+    "width": 1605,
+    "height": 2297,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Yappakoredesho",
+    "description": "Front cover of Japanese Pension handbook",
+    "file": "7-2.jpg",
+    "sharp": 16
+   },
+   {
+    "title": "File:Pension handbook-2 (Japan).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pension_handbook-2_(Japan).jpg",
+    "width": 1221,
+    "height": 1073,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Katamakura",
+    "description": "Pension handbooks of Japan",
+    "file": "7-3.jpg",
+    "sharp": 17
+   }
+  ]
+ },
+ {
+  "k": 8,
+  "query": "年金事務所",
+  "results": [
+   {
+    "title": "File:竜王年金事務所 - panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E7%AB%9C%E7%8E%8B%E5%B9%B4%E9%87%91%E4%BA%8B%E5%8B%99%E6%89%80_-_panoramio.jpg",
+    "width": 2816,
+    "height": 2112,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "浅野ます道",
+    "description": "竜王年金事務所",
+    "file": "8-1.jpg",
+    "sharp": 22
+   },
+   {
+    "title": "File:鷹巣年金事務所.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:%E9%B7%B9%E5%B7%A3%E5%B9%B4%E9%87%91%E4%BA%8B%E5%8B%99%E6%89%80.JPG",
+    "width": 2560,
+    "height": 1920,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ko010",
+    "description": "「鷹巣年金事務所」 所在地 〒018-3312 北秋田市花園町18-1 JR奥羽本線「鷹ノ巣駅」下車徒歩 10分",
+    "file": "8-2.jpg",
+    "sharp": 26
+   },
+   {
+    "title": "File:中央年金事務所 (54844294136).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%A4%AE%E5%B9%B4%E9%87%91%E4%BA%8B%E5%8B%99%E6%89%80_(54844294136).jpg",
+    "width": 2850,
+    "height": 3800,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Tatsuo Yamashita from Tokyo, Japan",
+    "description": "中央年金事務所",
+    "file": "8-3.jpg",
+    "sharp": 34
+   },
+   {
+    "title": "File:Japan-Pension-Service-Seto.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Japan-Pension-Service-Seto.jpg",
+    "width": 4032,
+    "height": 2268,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "B.Wisp",
+    "description": "日本年金機構 瀬戸年金事務所の写真です。",
+    "file": "8-4.jpg",
+    "sharp": 47
+   },
+   {
+    "title": "File:Japan Pension Service Nishi-fukuoka Branch Office 3-7 Uchihama-1-chōme Nishi-ku Fukuoka City 20220927.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Japan_Pension_Service_Nishi-fukuoka_Branch_Office_3-7_Uchihama-1-ch%C5%8Dme_Nishi-ku_Fukuoka_City_20220927.jpg",
+    "width": 4000,
+    "height": 2000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Hirho",
+    "description": "Japan Pension Service, Nishi-fukuoka Branch Office (3-7, Uchihama 1-chōme, Nishi-ku, Fukuoka City, Japan)",
+    "file": "8-5.jpg",
+    "sharp": 55
+   },
+   {
+    "title": "File:Japan Pension Service Kurume Office.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Japan_Pension_Service_Kurume_Office.jpg",
+    "width": 3900,
+    "height": 2600,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Peka",
+    "description": "Japan Pension Service Kurume Office. Suwanomachi, Kurume City, Fukuoka Prefecture, Japan.",
+    "file": "8-6.jpg",
+    "sharp": 43
+   },
+   {
+    "title": "File:Japan Pension Service Naka-fukuoka Branch Office 8-25 Ōtemon-2-chōme Chūō-ku Fukuoka City 20220908.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Japan_Pension_Service_Naka-fukuoka_Branch_Office_8-25_%C5%8Ctemon-2-ch%C5%8Dme_Ch%C5%AB%C5%8D-ku_Fukuoka_City_20220908.jpg",
+    "width": 4000,
+    "height": 2000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Hirho",
+    "description": "Japan Pension Service Naka-fukuoka Branch Office (8-25, Ōtemon-2-chōme, Chūō-ku, Fukuoka City, Japan)",
+    "file": "8-7.jpg",
+    "sharp": 57
+   },
+   {
+    "title": "File:Japan Pension Service Higashi-fukuoka Branch Office 12-32 Maidashi-3-chōme Higashi-ku Fukuoka City 20221118.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Japan_Pension_Service_Higashi-fukuoka_Branch_Office_12-32_Maidashi-3-ch%C5%8Dme_Higashi-ku_Fukuoka_City_20221118.jpg",
+    "width": 4000,
+    "height": 3000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Hirho",
+    "description": "Japan Pension Service, Higashi-fukuoka Branch Office (12-32, Maidashi 3-chōme, Higashi-ku, Fukuoka City, Japan)",
+    "file": "8-8.jpg",
+    "sharp": 34
+   }
+  ]
+ },
+ {
+  "k": 9,
+  "query": "郵便ポスト 手紙",
+  "results": []
+ },
+ {
+  "k": 10,
+  "query": "Credit cards",
+  "results": []
+ },
+ {
+  "k": 11,
+  "query": "ATM Japan",
+  "results": [
+   {
+    "title": "File:ATM cards by banks in Japan.png",
+    "page": "https://commons.wikimedia.org/wiki/File:ATM_cards_by_banks_in_Japan.png",
+    "width": 1032,
+    "height": 1986,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Tatawidepine",
+    "description": "ゆうちょ銀行、三菱東京UFJ銀行、福岡銀行のキャッシュカード",
+    "file": "11-1.jpg",
+    "sharp": 26
+   },
+   {
+    "title": "File:E-net ATM at FamilyMart.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:E-net_ATM_at_FamilyMart.jpg",
+    "width": 3072,
+    "height": 4080,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Momiji.Takinogawa",
+    "description": "E-net ATM operated by Mizuho Bank in a FamilyMart store located in Toshima City, Tokyo.",
+    "file": "11-2.jpg",
+    "sharp": 38
+   },
+   {
+    "title": "File:Ada ATM in Japan.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ada_ATM_in_Japan.jpg",
+    "width": 669,
+    "height": 960,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Silviutanase",
+    "description": "ADA (Cardano) ATM in Japan (2017).",
+    "file": "11-3.jpg",
+    "sharp": 20
+   },
+   {
+    "title": "File:Seven Bank ATM Japan 2013 (9357150708).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Seven_Bank_ATM_Japan_2013_(9357150708).jpg",
+    "width": 2444,
+    "height": 3278,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Stefan Krasowski",
+    "description": "Seven Bank ATM Japan",
+    "file": "11-4.jpg",
+    "sharp": 27
+   },
+   {
+    "title": "File:Atm in Wadayama apr2018.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Atm_in_Wadayama_apr2018.jpg",
+    "width": 3792,
+    "height": 2722,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Chacmool",
+    "description": "JAたじま、但馬銀行、但陽信用金庫のATMが設置されている建物。",
+    "file": "11-5.jpg",
+    "sharp": 44
+   },
+   {
+    "title": "File:Tono Shinyobank ATM Koizumi.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Tono_Shinyobank_ATM_Koizumi.JPG",
+    "width": 640,
+    "height": 480,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "nacsaha",
+    "description": "Toshin ATM at Koizumi-sta",
+    "file": "11-6.jpg",
+    "sharp": 21
+   },
+   {
+    "title": "File:Servicing an ATM in Kanagawa Japan 2014 July 02 2024.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Servicing_an_ATM_in_Kanagawa_Japan_2014_July_02_2024.jpeg",
+    "width": 2388,
+    "height": 2702,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Nesnad",
+    "description": "ATM",
+    "file": "11-7.jpg",
+    "sharp": 34
+   },
+   {
+    "title": "File:ATM truck JA NOTO.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ATM_truck_JA_NOTO.jpg",
+    "width": 4032,
+    "height": 3024,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "ナイトキャビン",
+    "description": "合併前のJAすずし正院店の前の敷地にて営業しています。石川県珠洲市正院町。",
+    "file": "11-8.jpg",
+    "sharp": 50
+   }
+  ]
+ },
+ {
+  "k": 12,
+  "query": "スマートフォン 携帯電話",
+  "results": []
+ },
+ {
+  "k": 13,
+  "query": "一万円札",
+  "results": []
+ },
+ {
+  "k": 14,
+  "query": "家庭裁判所",
+  "results": []
+ },
+ {
+  "k": 15,
+  "query": "郵便ポスト",
+  "results": [
+   {
+    "title": "File:Post box Nordbrief, Ribnitz-Damgarten (DSC04840).JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Post_box_Nordbrief,_Ribnitz-Damgarten_(DSC04840).JPG",
+    "width": 2592,
+    "height": 3456,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Matti Blume",
+    "description": "Post box of Nordbrief in Ribnitz-Damgarten",
+    "file": "15-1.jpg",
+    "sharp": 30
+   },
+   {
+    "title": "File:Katoomba (AU), Echo Point Road, Post Box -- 2019 -- 1981.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Katoomba_(AU),_Echo_Point_Road,_Post_Box_--_2019_--_1981.jpg",
+    "width": 3418,
+    "height": 5127,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Dietmar Rabich",
+    "description": "Post box at Echo Point, Katoomba, New South Wales, Australia",
+    "file": "15-2.jpg",
+    "sharp": 26
+   },
+   {
+    "title": "File:Post box at 81 Coombe Road, Irby.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Post_box_at_81_Coombe_Road,_Irby.jpg",
+    "width": 3456,
+    "height": 4608,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Rodhullandemu",
+    "description": "QEII lamp box CH61 529 by Machan, Scotland next to No. 81 Coombe Road, Irby. Formerly located on Glenwood Drive.",
+    "file": "15-3.jpg",
+    "sharp": 57
+   },
+   {
+    "title": "File:郵便ポスト (57039).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E9%83%B5%E4%BE%BF%E3%83%9D%E3%82%B9%E3%83%88_(57039).jpg",
+    "width": 1080,
+    "height": 1920,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "sakamoto.takaichi",
+    "description": "どこにでもある縦型筒状のポスト",
+    "file": "15-4.jpg",
+    "sharp": 35
+   },
+   {
+    "title": "File:Old post box Maiduguri.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_post_box_Maiduguri.jpg",
+    "width": 4240,
+    "height": 2832,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ifeatu Nnaobi",
+    "description": "Old post box Maiduguri. Probably inspired by British Colonial rule. The location of this picture is near Maiduguri Railway Station.",
+    "file": "15-5.jpg",
+    "sharp": 33
+   },
+   {
+    "title": "File:郵便ポスト 東千石町 302031.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E9%83%B5%E4%BE%BF%E3%83%9D%E3%82%B9%E3%83%88_%E6%9D%B1%E5%8D%83%E7%9F%B3%E7%94%BA_302031.jpg",
+    "width": 4284,
+    "height": 5712,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "あじさか",
+    "description": "郵便ポスト 東千石町 302031",
+    "file": "15-6.jpg",
+    "sharp": 49
+   },
+   {
+    "title": "File:郵便ポスト 湧水町木場 122399.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E9%83%B5%E4%BE%BF%E3%83%9D%E3%82%B9%E3%83%88_%E6%B9%A7%E6%B0%B4%E7%94%BA%E6%9C%A8%E5%A0%B4_122399.jpg",
+    "width": 4284,
+    "height": 5712,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "あじさか",
+    "description": "湧水町木場の栗野リバーサイドモールにある郵便ポスト",
+    "file": "15-7.jpg",
+    "sharp": 39
+   },
+   {
+    "title": "File:郵便ポスト 鹿児島市中央町 000236.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E9%83%B5%E4%BE%BF%E3%83%9D%E3%82%B9%E3%83%88_%E9%B9%BF%E5%85%90%E5%B3%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E7%94%BA_000236.jpg",
+    "width": 4284,
+    "height": 5712,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "あじさか",
+    "description": "鹿児島市中央町の鹿児島中央駅にある郵便ポスト",
+    "file": "15-8.jpg",
+    "sharp": 47
+   }
+  ]
+ },
+ {
+  "k": 16,
+  "query": "スマートフォン",
+  "results": [
+   {
+    "title": "File:Smartphone display screen.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Smartphone_display_screen.jpg",
+    "width": 3798,
+    "height": 2407,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Skitterphoto",
+    "description": "Smartphone display screen with time and icons",
+    "file": "16-1.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "File:Smartphone ownership in 2013.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Smartphone_ownership_in_2013.jpg",
+    "width": 1414,
+    "height": 1590,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Maps.interlude",
+    "description": "Countries where more than 50 percent of population owned a smartphone",
+    "file": "16-2.jpg",
+    "sharp": 39
+   },
+   {
+    "title": "File:Smartphone di varie marche.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Smartphone_di_varie_marche.png",
+    "width": 1938,
+    "height": 860,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "The Tech Cheat",
+    "description": "smartphones di varie marche",
+    "file": "16-3.jpg",
+    "sharp": 9
+   },
+   {
+    "title": "File:5 different Smartphones.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:5_different_Smartphones.jpg",
+    "width": 6016,
+    "height": 4000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kskhh",
+    "description": "A picture of 5 different Smartphones. 1. Samsung Galaxy S III 2,3. HTC Desire 500 Dual SIM 4. Samsung Galaxy Note 3 5. iPhone 4s",
+    "file": "16-4.jpg",
+    "sharp": 29
+   },
+   {
+    "title": "File:Smartphone Use.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Smartphone_Use.jpg",
+    "width": 1280,
+    "height": 853,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Océanos y dados",
+    "description": "Foto: bohed, Pixabay.",
+    "file": "16-5.jpg",
+    "sharp": 14
+   },
+   {
+    "title": "File:Leaflet at Narita arrival. Requirement to have a smartphone to enter Japan during COVID-19 pandemic.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Leaflet_at_Narita_arrival._Requirement_to_have_a_smartphone_to_enter_Japan_during_COVID-19_pandemic.jpg",
+    "width": 4032,
+    "height": 3024,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Syced",
+    "description": "Leaflet at Narita arrival. Requirement to have a smartphone to enter Japan during COVID-19 pandemic",
+    "file": "16-6.jpg",
+    "sharp": 21
+   },
+   {
+    "title": "File:SAKIKO. (50892523163) smartphone detail.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SAKIKO._(50892523163)_smartphone_detail.jpg",
+    "width": 2405,
+    "height": 2992,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "MIKI Yoshihito from Sapporo City,Hokkaido., JAPAN",
+    "description": "enfant (japonaise) utilisant un smartphone",
+    "file": "16-7.jpg",
+    "sharp": 11
+   },
+   {
+    "title": "File:スマートフォンの不具合(バグ)によって偶然作成された画像.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3%E3%81%AE%E4%B8%8D%E5%85%B7%E5%90%88(%E3%83%90%E3%82%B0)%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E5%81%B6%E7%84%B6%E4%BD%9C%E6%88%90%E3%81%95%E3%82%8C%E3%81%9F%E7%94%BB%E5%83%8F.jpg",
+    "width": 415,
+    "height": 1679,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "かにかくに愚かなる信天翁",
+    "description": "スマートフォンの容量不足によって引き起こされた不具合によって正常に保存されなかった画像",
+    "file": "16-8.jpg",
+    "sharp": 49
+   }
+  ]
+ }
+]

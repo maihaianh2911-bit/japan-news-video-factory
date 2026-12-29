@@ -1,0 +1,290 @@
+{
+  "demo": false,
+  "duration_seconds": 73.23,
+  "release": {
+    "url": "",
+    "published": "2026-12-26",
+    "publisher": "全日本仏教会『除夜の鐘と煩悩』・日本宗教民俗学史料",
+    "title": "大晦日の「除夜の鐘」はなぜ108回つき、最後の1回だけ年が明けてから鳴らすのか？意外と知らない年越しの秘密"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_01.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%99%A4%E5%A4%9C%E3%81%AE%E9%90%98%EF%BC%882016%E5%B9%B41%E6%9C%881%E6%97%A5%E6%96%BD%E8%A1%8C)_232617147_org.v1557176442.jpg",
+      "title": "除夜の鐘（2016年1月1日施行) 232617147 org.v1557176442.jpg",
+      "creator": "Photozou（フォト蔵） user karesansui",
+      "license": "CC BY 2.1 jp",
+      "license_url": "https://creativecommons.org/licenses/by/2.1/jp/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japan_Chion-in_Temple_19-20_New_year_(side).jpg",
+      "title": "Japan Chion-in Temple 19-20 New year (side).jpg",
+      "creator": "Leung Ming Ho (Michael) (MHLeung)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "kurashi-1.mp4",
+      "creator": "全日本仏教会『除夜の鐘と煩悩』を基にコードで描画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:RyoanJi-Kane.jpg",
+      "title": "RyoanJi-Kane.jpg",
+      "creator": "Syohei Arai",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Chion-in_daishoro1.jpg",
+      "title": "Chion-in daishoro1.jpg",
+      "creator": "KENPEI",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Byodoin-Bell-M1271.jpg",
+      "title": "Byodoin-Bell-M1271.jpg",
+      "creator": "No machine-readable author provided. Fg2 assumed (based on copyright claims).",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japan_Chion-in_Temple_19-20_New_year_(front).jpg",
+      "title": "Japan Chion-in Temple 19-20 New year (front).jpg",
+      "creator": "Leung Ming Ho (Michael) (MHLeung)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shinnyo-do_11.jpg",
+      "title": "Shinnyo-do 11.jpg",
+      "creator": "Haruo.takagi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Haiden_of_Kasuga_Shrine_in_Kasuga,_Fukuoka_20170101.jpg",
+      "title": "Haiden of Kasuga Shrine in Kasuga, Fukuoka 20170101.jpg",
+      "creator": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "年越しの鐘の謎",
+      "headline": "なぜ大晦日に108回つき\n最後の1回だけ新年につく？",
+      "lines": [
+        "大晦日の「除夜の鐘」はなぜ108回つき、最後の1回だけ年明けに鳴らすのでしょうか。",
+        "冬の夜空に深く響くあの鐘の音には、日本人が大切にしてきた年越しの祈りが込められています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "旧年中に107回・年が明けた午前0時以降に最後の108回目をつく伝統",
+      "say": [
+        "おおみそかのじょやのかねはなぜひゃくはっかいにつき、さいごのいっかいだけとしあけにならすのでしょうか。",
+        "ふゆのよぞらにふかくひびくあのかねのおとには、にほんじんがたいせつにしてきたとしこしのいのりがこめられています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:%E9%99%A4%E5%A4%9C%E3%81%AE%E9%90%98%EF%BC%882016%E5%B9%B41%E6%9C%881%E6%97%A5%E6%96%BD%E8%A1%8C)_232617147_org.v1557176442.jpg",
+        "https://commons.wikimedia.org/wiki/File:Japan_Chion-in_Temple_19-20_New_year_(side).jpg"
+      ]
+    },
+    {
+      "label": "人間の108の煩悩の数え方",
+      "headline": "目・耳・鼻・舌・身・意が生む「108の心の迷い」",
+      "lines": [
+        "一番有名な由来は、人間の心を乱す迷いや執着である「煩悩」の数、108をひとつずつ祓うという教えです。",
+        "目や耳や心など6つの感覚に、好き嫌いや過去・現在・未来を掛け合わせると、ちょうど108通りの迷いが生まれると説かれました。"
+      ],
+      "visual": "photo",
+      "value": "六根×3×2×3＝108",
+      "evidence": "6つの感覚×好・悪・平の3種×浄・染の2種×過去・現在・未来の3世＝108",
+      "say": [
+        "いちばんゆうめいなゆらいは、にんげんのこころをみだすまよいやしゅうちゃくであるぼんのうのかず、ひゃくはちをひとつずつはらうというおしえです。",
+        "めやみみやこころなどむっつのかんかくに、すききらいやかこ・げんざい・みらいをかけあわせると、ちょうどひゃくはちとおりのまよいがうまれるととかれました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:RyoanJi-Kane.jpg"
+      ]
+    },
+    {
+      "label": "1年の暦を表すもう1つの説",
+      "headline": "実は「1年間の季節の巡り」すべてに感謝する数字",
+      "lines": [
+        "さらに興味深いことに、1年の「12か月」と季節の節目である「二十四節気」「七十二候」をすべて足しても108になります。",
+        "つまり108という数字には、無事に1年の四季を巡り終えられたことへの深い感謝も重なっているのです。"
+      ],
+      "visual": "photo",
+      "value": "12か月＋24節気＋72候",
+      "evidence": "12か月＋二十四節気（24）＋七十二候（72）を足し合わせると合計108",
+      "say": [
+        "さらにきょうみぶかいことに、いちねんのじゅうにかげつときせつのふしめであるにじゅうしせっき、しちじゅうにこうをすべてたしてもひゃくはちになります。",
+        "つまりひゃくはちというすうじには、ぶじにいちねんのしきをめぐりおえられたことへのふかいかんしゃもかさなっているのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Chion-in_daishoro1.jpg",
+        "https://commons.wikimedia.org/wiki/File:Byodoin-Bell-M1271.jpg"
+      ]
+    },
+    {
+      "label": "なぜ107回で年を越すのか",
+      "headline": "新しい1年も迷いに振り回されないための「108打目」",
+      "lines": [
+        "そして多くの寺院では、大晦日の夜のうちに107回までをつき終え、最後の1回だけを午前0時を過ぎてから鳴らします。",
+        "去りゆく年の後悔を107回で手放し、新しく始まる1年も心穏やかに生きられるよう願いを込めて最後の1打を響かせるためです。"
+      ],
+      "visual": "photo",
+      "value": "107回は旧年・1回は新年",
+      "evidence": "去りゆく年の迷いを107回で鎮め、新年最初の1打で清らかな心を誓う",
+      "say": [
+        "そしておおくのじいんでは、おおみそかのよるのうちにひゃくななかいまでをつきおえ、さいごのいっかいだけをごぜんれいじをすぎてからならします。",
+        "さりゆくとしのこうかいをひゃくななかいでてばなし、あたらしくはじまるいちねんもこころおだやかにいきられるようねがいをこめてさいごのいちだをひびかせるためです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Japan_Chion-in_Temple_19-20_New_year_(front).jpg",
+        "https://commons.wikimedia.org/wiki/File:Shinnyo-do_11.jpg"
+      ]
+    },
+    {
+      "label": "鐘をつく前後の美しい作法",
+      "headline": "力任せに叩かず、余韻が消えるまで静かに手を合わせる",
+      "lines": [
+        "もし大晦日にお寺で鐘をつかせてもらう時は、力任せに鳴らさず、つく前とついた後に鐘へ向かって静かに合掌してみてください。",
+        "その足で神社の初詣へ向かい、手水舎で冷たい水に手を清める頃には、不思議と背筋がすっと伸びていることに気づきます。",
+        "今年の大晦日、遠くから聞こえてくる除夜の鐘の余韻に耳を澄ませながら、穏やかな新年をお迎えください。"
+      ],
+      "visual": "photo",
+      "value": "つく前後に静かに合掌",
+      "evidence": "一般参拝で鐘をつく際は鐘に一礼・合掌し、音の波紋を心で聴き届ける",
+      "say": [
+        "もしおおみそかにおてらでかねをつかせてもらうときは、ちからまかせにならさず、つくまえとついたあとにかねへむかってしずかにがっしょうしてみてください。",
+        "そのあしでじんじゃのはつもうでへむかい、ちょうずやでつめたいみずにてをきよめるころには、ふしぎとせすじがすっとのびていることにきづきます。",
+        "ことしのおおみそか、とおくからきこえてくるじょやのかねのよいんにみみをすませながら、おだやかなしんねんをおむかえください。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Haiden_of_Kasuga_Shrine_in_Kasuga,_Fukuoka_20170101.jpg"
+      ]
+    }
+  ]
+}

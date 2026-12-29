@@ -1,0 +1,252 @@
+{
+  "demo": false,
+  "duration_seconds": 68.05,
+  "release": {
+    "url": "",
+    "published": "2026-12-16",
+    "publisher": "",
+    "title": "南海トラフ地震からわずか「1分」で津波が到達する町…本州最南端・串本町が下した命の決断"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shiono_Misaki_and_Shiono_Misaki_Lighthouse_20100214.jpg",
+      "title": "Shiono Misaki and Shiono Misaki Lighthouse 20100214.jpg",
+      "creator": "玄史生",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:180429_Hashiguiiwa_Kushimoto_Wakayama_pref_Japan02bs.jpg",
+      "title": "180429 Hashiguiiwa Kushimoto Wakayama pref Japan02bs.jpg",
+      "creator": "663highland",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kiihanto_20140814150005_(15072735588).jpg",
+      "title": "Kiihanto 20140814150005 (15072735588).jpg",
+      "creator": "inunami",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kushimototyouyakuba.jpg",
+      "title": "Kushimototyouyakuba.jpg",
+      "creator": "Hykw-a4",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:ShionoMisakiMonument2.JPG",
+      "title": "ShionoMisakiMonument2.JPG",
+      "creator": "Ippukucho",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "bach-prelude-c-warm.mp3",
+    "page": "",
+    "creator": "J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "衝撃の1分",
+      "headline": "",
+      "lines": [
+        "南海トラフ巨大地震が起きた瞬間、揺れからわずか「1分」で巨大な津波が押し寄せる町が日本にあります。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "南海トラフ巨大地震が起きた瞬間、揺れからわずか1分で巨大な津波が押し寄せる町がにほんにあります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "本州最南端",
+      "headline": "揺れが収まる前に最大17mの津波",
+      "lines": [
+        "本州の最南端、和歌山県の串本町です。国の想定では最大17メートルの津波が、日本中で最も早く到達します。"
+      ],
+      "visual": "photo",
+      "value": "日本で最短",
+      "evidence": "",
+      "say": [
+        "本州の最南端、和歌山県のくしもとちょうです。国の想定では最大17メートルの津波が、にほんじゅうで最も早く到達します。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Shiono_Misaki_and_Shiono_Misaki_Lighthouse_20100214.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Shiono_Misaki_and_Shiono_Misaki_Lighthouse_20100214.jpg"
+      ]
+    },
+    {
+      "label": "海に突き出た地形",
+      "headline": "南海トラフ震源域へ突き出た半島",
+      "lines": [
+        "理由は、紀伊半島の先端が太平洋へ鋭く突き出し、すぐ目の前の海底が南海トラフの震源域になっているからです。"
+      ],
+      "visual": "photo",
+      "value": "なぜ1分なのか？",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:180429_Hashiguiiwa_Kushimoto_Wakayama_pref_Japan02bs.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:180429_Hashiguiiwa_Kushimoto_Wakayama_pref_Japan02bs.jpg"
+      ]
+    },
+    {
+      "label": "両側から挟み撃ち",
+      "headline": "東西の海から挟まれる細長い市街地",
+      "lines": [
+        "しかも町の中心部は、本土と潮岬をつなぐ幅わずか800メートルの細く低い土地に集中しています。",
+        "激しい横揺れが2分以上続くため、揺れが収まるのを待っていたら、もう足元まで海が迫っている計算です。"
+      ],
+      "visual": "photo",
+      "value": "わずか幅800m",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Kiihanto_20140814150005_(15072735588).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kiihanto_20140814150005_(15072735588).jpg"
+      ]
+    },
+    {
+      "label": "過去の教訓",
+      "headline": "海沿いの平地に並んでいた中枢施設",
+      "lines": [
+        "かつてこの町は、役場も病院も消防署もすべて、津波が直撃する海沿いの平地に並んでいました。"
+      ],
+      "visual": "photo",
+      "value": "昭和21年の記憶",
+      "evidence": "",
+      "say": [
+        "かつてこの町は、役場も病院も消防署もすべて、津波が直撃する海沿いのへいちに並んでいました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Kushimototyouyakuba.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kushimototyouyakuba.jpg"
+      ]
+    },
+    {
+      "label": "町ごとの大移動",
+      "headline": "役場も病院も標高30m超の山へ移転",
+      "lines": [
+        "そこで串本町は「1分で来るなら、最初から高い場所へ町を動かすしかない」と前例のない決断を下します。",
+        "なんと町役場、公立病院、消防本部、さらに防災拠点まで、すべて標高30メートル以上の高台へ丸ごと移転させたのです。"
+      ],
+      "visual": "data",
+      "value": "前例なき決断",
+      "evidence": "",
+      "say": [
+        "そこで、くしもとちょうは、1分で来るなら、最初から高い場所へ町を動かすしかない、と前例のない決断を下します。",
+        "なんと町役場、公立病院、消防本部、さらに防災拠点まで、すべて標高30メートル以上の高台へ丸ごと移転させたのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "60秒の避難路",
+      "headline": "裏山へ直結する避難階段とタワー",
+      "lines": [
+        "さらに海辺には避難タワーと裏山へ直結する階段を整備し、揺れている最中でも数十秒で逃げ込める町をつくりました。"
+      ],
+      "visual": "photo",
+      "value": "秒単位の備え",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:ShionoMisakiMonument2.JPG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:ShionoMisakiMonument2.JPG"
+      ]
+    },
+    {
+      "label": "命を守る地図",
+      "headline": "宿命の地図を「生き抜く地図」へ",
+      "lines": [
+        "日本で一番早く津波が来るという過酷な地図の宿命を、この町は自らの手で「生き抜く地図」へと塗り替えています。"
+      ],
+      "visual": "data",
+      "value": "最前線の町",
+      "evidence": "",
+      "say": [
+        "にほんで一番早く津波が来るという過酷な地図の宿命を、この町は自らの手で、生き抜く地図へと塗り替えています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": null,
+      "image_urls": []
+    }
+  ]
+}

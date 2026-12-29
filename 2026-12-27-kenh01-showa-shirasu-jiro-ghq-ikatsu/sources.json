@@ -1,0 +1,263 @@
+{
+  "demo": false,
+  "duration_seconds": 76.76,
+  "release": {
+    "url": "",
+    "published": "2026-12-27",
+    "publisher": "白洲次郎『プリンシプルのない日本』・終戦連絡中央事務局記録",
+    "title": "占領下のGHQで「陛下からの贈り物を床に置けとは何事だ」とマッカーサーを英語で一喝した白洲次郎と昭和天皇の誇り"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Emperor_Showa_1956-11-face.jpg",
+      "title": "Emperor Showa 1956-11-face.jpg",
+      "creator": "投稿者が編集",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kokyo0057.jpg",
+      "title": "Kokyo0057.jpg",
+      "creator": "Fg2",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Dai_ichi_building,_Tokyo,_1953.jpg",
+      "title": "Dai ichi building, Tokyo, 1953.jpg",
+      "creator": "ChrisHamby",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:MacArthur_Manila_(cropped2).jpg",
+      "title": "MacArthur Manila (cropped2).jpg",
+      "creator": "Photographer not credited.",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Mac111.jpg",
+      "title": "Mac111.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Jiro_Shirasu.jpeg",
+      "title": "Jiro Shirasu.jpeg",
+      "creator": "（作者名）",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Clare_College,_Scholars%27_Garden.jpg",
+      "title": "Clare College, Scholars' Garden.jpg",
+      "creator": "Ed g2s",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Emperor_Hirohito_and_General_MacArthur.jpg",
+      "title": "Emperor Hirohito and General MacArthur.jpg",
+      "creator": "Gaetano Faillace",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:DouglasMacArthur1945.jpg",
+      "title": "DouglasMacArthur1945.jpg",
+      "creator": "US Army",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Yoshida_visits_McArthur_1954.jpg",
+      "title": "Yoshida visits McArthur 1954.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Treaty_of_peace_with_japan.jpg",
+      "title": "Treaty of peace with japan.jpg",
+      "creator": "U.S. Department of State",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Buaiso_museum.jpg",
+      "title": "Buaiso museum.jpg",
+      "creator": "photo: Qurren (talk) Taken with Canon IXY 430F (Digital IXUS 245 HS)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "昭和20年12月の贈り物",
+      "headline": "占領下のGHQ本部へ届けられた昭和天皇からの贈り物",
+      "lines": [
+        "昭和20年12月、占領下の東京で昭和天皇からマッカーサー元帥へクリスマスの贈り物が届けられました。",
+        "皇居からの使者として日比谷の第一生命館へ向かったのは、終戦連絡中央事務局の参与・白洲次郎でした。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しょうわにじゅうねんじゅうにがつ、せんりょうかのとうきょうでしょうわてんのうからマッカーサーげんすいへクリスマスのおくりものがとどけられました。",
+        "こうきょからのししゃとしてひびやのだいいちせいめいかんへむかったのは、しゅうせんれんらくちゅうおうじむきょくのさんよ・しらすじろうでした。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "昭和20年12月",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Emperor_Showa_1956-11-face.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Emperor_Showa_1956-11-face.jpg",
+        "https://commons.wikimedia.org/wiki/File:Kokyo0057.jpg",
+        "https://commons.wikimedia.org/wiki/File:Dai_ichi_building,_Tokyo,_1953.jpg"
+      ]
+    },
+    {
+      "label": "床を指さした最高司令官",
+      "headline": "部屋中に積まれた品々の横で床を指さしたマッカーサー",
+      "lines": [
+        "当時の執務室には日本各地から届いた贈り物が床に山積みになっており、マッカーサーは顎で床を指さします。",
+        "「その辺の床に置いておいてくれ」と軽く言い放った瞬間、白洲の表情が一変しました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "とうじのしつむしつにはにほんかくちからとどいたおくりものがゆかにやまづみになっており、マッカーサーはあごでゆかをゆびさします。",
+        "そのへんのゆかにおいておいてくれとかるくいいはなったしゅんかん、しらすのひょうじょうがいっぺんしました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "日比谷・第一生命館",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:MacArthur_Manila_(cropped2).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:MacArthur_Manila_(cropped2).jpg",
+        "https://commons.wikimedia.org/wiki/File:Mac111.jpg"
+      ]
+    },
+    {
+      "label": "ケンブリッジ仕込みの一喝",
+      "headline": "「陛下からの贈り物を床に置けとは何事だ！」と英語で一喝",
+      "lines": [
+        "英国ケンブリッジ大学で学んだ白洲は、完璧な英語で最高司令官を真っ正面から睨み据えて怒鳴り返します。",
+        "「敗れたりとはいえ、日本の天皇陛下からの贈り物を床に置けとは何事だ！それなら今すぐ持ち帰る！」"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "えいこくケンブリッジだいがくでまなんだしらすは、かんぺきなえいごでさいこうしれいかんをまっしょうめんからにらみすえてどなりかえします。",
+        "やぶれたりとはいえ、にほんのてんのうへいかからのおくりものをゆかにおけとはなにごとだ！それならいますぐもちかえる！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "一歩も引かぬ誇り",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Jiro_Shirasu.jpeg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Jiro_Shirasu.jpeg",
+        "https://commons.wikimedia.org/wiki/File:Clare_College,_Scholars%27_Garden.jpg"
+      ]
+    },
+    {
+      "label": "マッカーサーの謝罪と敬意",
+      "headline": "最高司令官が自ら非礼を詫びてテーブルを用意した瞬間",
+      "lines": [
+        "誰もが恐れひれ伏す占領軍トップを前に一歩も引かない気迫に圧倒され、マッカーサーは慌てて非礼を詫びました。",
+        "自ら新しくテーブルを片付けさせ、昭和天皇からの贈り物を丁重に両手で受け取ったのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "だれもがおそれひれふすせんりょうぐんトップをまえにいっぽもひかないきはくにあっとうされ、マッカーサーはあわててひれいをわびました。",
+        "みずからあたらしくテーブルをかたづけさせ、しょうわてんのうからのおくりものをていちょうにりょうてでうけとったのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "従順ならざる唯一の男",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Emperor_Hirohito_and_General_MacArthur.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Emperor_Hirohito_and_General_MacArthur.jpg",
+        "https://commons.wikimedia.org/wiki/File:DouglasMacArthur1945.jpg"
+      ]
+    },
+    {
+      "label": "武相荘に貫いた生涯",
+      "headline": "独立回復を見届けて茅葺きの農家で静かに暮らした晩年",
+      "lines": [
+        "この一件以来GHQは白洲を「従順ならざる唯一の日本人」と呼んで一目置き、吉田茂首相の右腕として講和への道を切り開きました。",
+        "日本の独立を見届けた後は一切の勲章や名誉を辞退し、東京郊外の茅葺き屋根の農家「武相荘」で土を耕して暮らします。",
+        "昭和60年に83歳で旅立った際も遺言は「葬式無用、戒名不用」のわずか二行だけで、最後の瞬間まで潔い生き様を貫きました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "このいっけんいらいジーエイチキューはしらすをじゅうじゅんならざるゆいいつのにほんじんとよんでいちもくおき、よしだしげるしゅしょうのみぎうでとしてこうわへのみちをきりひらきました。",
+        "にほんのどくりつをみとどけたあとはいっさいのくんしょうやめいよをじたいし、とうきょうこうがいのかやぶきやねののうか・ぶあいそうでつちをたがやしてくらします。",
+        "しょうわろくじゅうねんにはちじゅうさんさいでたびだったさいもゆいごんはそうしきむよう、かいみょうふようのわずかにぎょうだけで、さいごのしゅんかんまでいさぎよいいきざまをつらぬきました。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "吉田茂の右腕から大磯・町田へ",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Yoshida_visits_McArthur_1954.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Yoshida_visits_McArthur_1954.jpg",
+        "https://commons.wikimedia.org/wiki/File:Treaty_of_peace_with_japan.jpg",
+        "https://commons.wikimedia.org/wiki/File:Buaiso_museum.jpg"
+      ]
+    }
+  ]
+}

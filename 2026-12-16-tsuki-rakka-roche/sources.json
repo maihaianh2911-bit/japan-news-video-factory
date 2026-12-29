@@ -1,0 +1,350 @@
+{
+  "demo": false,
+  "duration_seconds": 65.99,
+  "release": {
+    "url": "",
+    "published": "2026-12-16",
+    "publisher": "",
+    "title": "もし月が地球に落ちてきたら…衝突する前に空の上で砕け散る“衝撃の結末”"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "01_hook_tokyo_moon.mp4",
+      "creator": "シミュレーション映像（NASA / Apollo 17・LRO 公開天体画像をもとに作成）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "02_hook_midair_crack.mp4",
+      "creator": "シミュレーション映像（NASA / Apollo 17・LRO 公開天体画像をもとに作成）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "03_moon_4x_compare.mp4",
+      "creator": "シミュレーション映像（NASA / Apollo 17・LRO 公開天体画像をもとに作成）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Night_in_the_Greater_Tokyo_Area_ISS054.jpg",
+      "title": "Night in the Greater Tokyo Area ISS054.jpg",
+      "creator": "Image Science and Analysis Laboratory, NASA - Johnson Space Center. \"The Gateway to Astronaut Photography of Earth.\"",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "04_tsunami_1000m_tokyo.mp4",
+      "creator": "シミュレーション映像（NASA / Apollo 17・LRO 公開天体画像をもとに作成）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "05_crust_magma_flex.mp4",
+      "creator": "シミュレーション映像（NASA / Apollo 17・LRO 公開天体画像をもとに作成）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:01_Fujisan_from_Yamanakako_2004-2-7.jpg",
+      "title": "01 Fujisan from Yamanakako 2004-2-7.jpg",
+      "creator": "Alpsdake",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_-_aerial_view_-_1394.JPG",
+      "title": "Mount Fuji - aerial view - 1394.JPG",
+      "creator": "XIIIfromTOKYO",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "06_roche_himawari_radar.mp4",
+      "creator": "シミュレーション映像（NASA / Apollo 17・LRO 公開天体画像をもとに作成）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "07_roche_shatter.mp4",
+      "creator": "シミュレーション映像（NASA / Apollo 17・LRO 公開天体画像をもとに作成）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "08_earth_saturn_ring.mp4",
+      "creator": "シミュレーション映像（NASA / Apollo 17・LRO 公開天体画像をもとに作成）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/PIA06193",
+      "title": "The Greatest Saturn Portrait ...Yet",
+      "creator": "NASA/JPL/Space Science Institute",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "09_tokyo_ring_sky.mp4",
+      "creator": "シミュレーション映像（NASA / Apollo 17・LRO 公開天体画像をもとに作成）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "10_meteor_rain_ring.mp4",
+      "creator": "シミュレーション映像（NASA / Apollo 17・LRO 公開天体画像をもとに作成）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20160512_Volcanic_m12221_Ash",
+      "title": "Tracking Volcanic Ash With Satellites",
+      "creator": "NASA / Matthew R. Radcliff, Kel Elkins, Nicholay Krotkov, Eric J. Hughes, Jefferson Beck, Audrey Haa",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "11_earth_ice_age.mp4",
+      "creator": "シミュレーション映像（NASA / Apollo 17・LRO 公開天体画像をもとに作成）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/as11-40-5948",
+      "title": "Astronaut Edwin Aldrin after deployment of EASEP on surface of moon",
+      "creator": "NASA / JSC",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "12_laser_38mm_recede.mp4",
+      "creator": "シミュレーション映像（NASA / Apollo 17・LRO 公開天体画像をもとに作成）",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/art002e021278",
+      "title": "A Breathtaking Earthset from Orion",
+      "creator": "NASA",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gnossienne-1.ogg",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "衝撃の結末",
+      "headline": "地面にぶつかる前に起きる異変",
+      "lines": [
+        "もし今、夜空の月が地球に向かって落ちてきたら——。",
+        "実は地面にぶつかる前に、月は空の上で粉々に引き裂かれます。"
+      ],
+      "visual": "photo",
+      "value": "もし月が落下したら",
+      "evidence": "現在の月までの距離：約38万km（新幹線で約60日分）",
+      "say": [
+        "もし今、夜空の月が地球に向かって落ちてきたら——。",
+        "実は地面にぶつかる前に、月は空の上でこなごなに引き裂かれます。"
+      ],
+      "cut": "",
+      "why": "0.0sは東京タワー背後に迫る超巨大月の動画で即座に状況を提示し、3秒目で衝突前に空中崩壊する月のシミュレーションへ切り替える",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "1000mの大津波",
+      "headline": "1日に2回、東京湾が飲み込まれる",
+      "lines": [
+        "まず月が今の4分の1、10万キロまで近づくと、夜空の月は4倍もの不気味な大きさになります。",
+        "強まった引力で海が引っ張り上げられ、東京湾には高さ1000メートルを超える大津波が1日に2回も押し寄せます。"
+      ],
+      "visual": "photo",
+      "value": "高さ1000mの大津波",
+      "evidence": "距離10万km到達時：月の潮汐力は現在の約55倍に急増",
+      "say": [
+        "まず月が今のよんぶんのいち、十万キロまで近づくと、夜空の月は四倍もの不気味な大きさになります。",
+        "強まった引力で海が引っ張り上げられ、東京湾には高さ千メートルを超えるおおつなみがいちにちに二回も押し寄せます。"
+      ],
+      "cut": "fade",
+      "why": "現在の月と10万km接近時の4倍サイズ比較動画から、ISS撮影の東京湾夜景、東京タワー333mの3倍に達する1000m超巨大津波の比較動画へ繋ぐ",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Night_in_the_Greater_Tokyo_Area_ISS054.jpg",
+        ""
+      ]
+    },
+    {
+      "label": "大地の歪み",
+      "headline": "海だけでなく硬い地面まで波打つ",
+      "lines": [
+        "引っ張られるのは海だけではありません。硬い地面まで波のように歪み、日本中で巨大地震が止まらなくなります。",
+        "地下のマグマも激しくかき回され、富士山をはじめ世界中の火山が一斉に火を噴き始めるのです。"
+      ],
+      "visual": "photo",
+      "value": "日本中の火山が噴火",
+      "evidence": "潮汐加熱：強大な引力で地殻とマントルが摩擦過熱",
+      "say": [
+        "引っ張られるのは海だけではありません。硬い地面まで波のようにゆがみ、にほんじゅうで巨大地震が止まらなくなります。",
+        "地下のマグマも激しくかき回され、富士山をはじめ世界中の火山が一斉に火をふき始めるのです。"
+      ],
+      "cut": "fade",
+      "why": "潮汐力で歪む地殻・マグマ上昇のシミュレーションから、夜景に浮かぶ富士山と山頂火口の5K空撮へ展開",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:01_Fujisan_from_Yamanakako_2004-2-7.jpg",
+        "https://commons.wikimedia.org/wiki/File:Mount_Fuji_-_aerial_view_-_1394.JPG"
+      ]
+    },
+    {
+      "label": "ロシュ限界",
+      "headline": "月が空中で砕け散る「ロシュ限界」",
+      "lines": [
+        "そして気象衛星ひまわりより低い、高度1万8000キロの「ロシュ限界」を越えた瞬間です。",
+        "地球に近い側と遠い側で引っ張る力の差に耐えきれず、月は空中でバラバラに砕け散ります。",
+        "砕けた無数の岩は赤道の周りに広がり、地球の空に“土星のような巨大な光の輪”が生まれるのです。"
+      ],
+      "visual": "photo",
+      "value": "高度1万8000km",
+      "evidence": "比較：気象衛星ひまわりの軌道（約3万6000km）の半分",
+      "say": [
+        "そして気象衛星ひまわりより低い、高度一万八千キロの「ロシュげんかい」を越えた瞬間です。",
+        "地球に近い側と遠い側で引っ張る力の差に耐えきれず、月は空中でバラバラに砕け散ります。",
+        "砕けた無数の岩は赤道の周りに広がり、地球の空に“土星のような巨大な光の輪”が生まれるのです。"
+      ],
+      "cut": "fade",
+      "why": "気象衛星ひまわり軌道とロシュ限界の軌道比較動画、引力の差で月が空中分解する動画、地球周囲に光のリングが広がる3D動画、カッシーニ撮影の土星リング実写を連続提示",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        "https://images.nasa.gov/details/PIA06193"
+      ]
+    },
+    {
+      "label": "本当の悪夢",
+      "headline": "美しい輪が招く灼熱と氷河期",
+      "lines": [
+        "空に巨大な輪が輝く美しい光景に見えますが、本当の悪夢はここからです。",
+        "輪から落ちた岩が何百年も隕石の雨となって降り注ぎ、空を覆った塵が太陽を遮って、地球は長い氷河期へと凍りつきます。"
+      ],
+      "visual": "photo",
+      "value": "100年続く隕石の雨",
+      "evidence": "リングの破片が地上へ連続落下｜粉塵が太陽光を遮断",
+      "say": [
+        "空に巨大な輪が輝く美しい光景に見えますが、本当の悪夢はここからです。",
+        "輪から落ちた岩が何百年も隕石の雨となって降り注ぎ、空をおおったちりが太陽をさえぎって、地球は長い氷河期へと凍りつきます。"
+      ],
+      "cut": "fade",
+      "why": "東京の空を貫く巨大リングの光景から一転、リングから降り注ぐ隕石の豪雨、地球全体を覆う粉塵のNASA衛星動画、氷河期へ凍りつく地球の動画を繋ぐ",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://images.nasa.gov/details/GSFC_20160512_Volcanic_m12221_Ash",
+        ""
+      ]
+    },
+    {
+      "label": "現実の月",
+      "headline": "爪が伸びる速さで離れていく月",
+      "lines": [
+        "ちなみに現実の月は落ちてくるどころか、毎年3.8センチ、爪が伸びるのと同じ速さで地球から少しずつ遠ざかっています。"
+      ],
+      "visual": "photo",
+      "value": "毎年3.8cmずつ後退",
+      "evidence": "アポロ計画のレーザー反射鏡による実測：年3.8cm遠ざかる",
+      "say": [
+        "ちなみに現実の月は落ちてくるどころか、毎年三点八センチ、爪が伸びるのと同じ速さで地球から少しずつ遠ざかっています。"
+      ],
+      "cut": "fade",
+      "why": "アポロ11号が月面に設置したレーザー反射鏡の実写と、年3.8cmずつ遠ざかるレーザー計測動画、アポロ8号の地球の出で鮮やかに締める",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://images.nasa.gov/details/as11-40-5948",
+      "image_urls": [
+        "https://images.nasa.gov/details/as11-40-5948",
+        "",
+        "https://images.nasa.gov/details/art002e021278"
+      ]
+    }
+  ]
+}

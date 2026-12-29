@@ -1,0 +1,364 @@
+{
+  "demo": false,
+  "duration_seconds": 77.53,
+  "release": {
+    "url": "",
+    "published": "2026-12-25",
+    "publisher": "NASA 地球自転力学モデル・国立天文台 地球回転観測データ",
+    "title": "もし地球の「自転」がたった1秒だけ突然止まったら…時速1400キロで吹き飛ぶ東京の衝撃タイムライン"
+  },
+  "photos": [
+    {
+      "page": "https://images.nasa.gov/details/art002m1200920011_Apogee_Raise_Burn",
+      "title": "Orion Camera Views of Artemis II Apogee Raise Burn",
+      "creator": "NASA / JSC",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/iss073e0918643",
+      "title": "Tokyo, Japan, the world’s most populated urban center with over 39 million people",
+      "creator": "NASA / JSC",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_01.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Rainbow_Bridge,Tokyo_Bay_from_Odaiba.jpg",
+      "title": "Rainbow Bridge,Tokyo Bay from Odaiba.jpg",
+      "creator": "Javachan",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Kawasaki.jpg",
+      "title": "Tokyo Kawasaki.jpg",
+      "creator": "Pyzhou",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/iss064e014965",
+      "title": "iss064e014965",
+      "creator": "NASA / JSC",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/iss065e001158",
+      "title": "Earth observation taken by Expedition 65 crew",
+      "creator": "NASA / Soichi Noguchi",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.mp4",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Izu_Islands_and_Zenisu_Ridge_500m_mesh_bathymetry.png",
+      "title": "Izu Islands and Zenisu Ridge 500m mesh bathymetry.png",
+      "creator": "Land topography and viewer by 国土地理院 (Geospatial Information Authority of Japan), Bathymetry by 海上保安庁海洋情報部 (Hydrographic ",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_07.jpg",
+      "creator": "オリジナルイメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Earth-moon.jpg",
+      "title": "Earth-moon.jpg",
+      "creator": "Apollo 8 crewmember Bill Anders",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://images.nasa.gov/details/GSFC_20190419_Earth_m13188_Orbit",
+      "title": "Earth from Orbit 2019: How NASA Satellites #PictureEarth",
+      "creator": "NASA / Katie Jepson, Kathryn Mersmann",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Mount_Nokogiri_-_Chiba_2022_Dec_12_various_15_44_00_080000.jpeg",
+      "title": "Mount Nokogiri - Chiba 2022 Dec 12 various 15 44 00 080000.jpeg",
+      "creator": "Nesnad",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "自転が急停止",
+      "headline": "時速1400キロで回る東京が急ブレーキ",
+      "lines": [
+        "もし地球の自転が、たった1秒だけ突然ピタッと止まったら？",
+        "実は今この瞬間も、東京の大地は時速1400キロで東へ回っています。",
+        "地面だけが急停止した瞬間、地上のすべてが音速を超えて横へ飛びます。"
+      ],
+      "visual": "photo",
+      "value": "自転が1秒停止",
+      "evidence": "",
+      "say": [
+        "もしちきゅうのじてんが、たったいちびょうだけとつぜんピタッととまったら？",
+        "じつはいまこのしゅんかんも、とうきょうのだいちはじそくせんよんひゃっキロでひがしへまわっています。",
+        "じめんだけがきゅうていししたしゅんかん、ちじょうのすべてがおんそくをこえてよこへとびます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://images.nasa.gov/details/art002m1200920011_Apogee_Raise_Burn",
+      "image_urls": [
+        "https://images.nasa.gov/details/art002m1200920011_Apogee_Raise_Burn",
+        "https://images.nasa.gov/details/iss073e0918643",
+        ""
+      ]
+    },
+    {
+      "label": "停止0.01秒後",
+      "headline": "マッハ1.1の慣性で都心が東へ吹き飛ぶ",
+      "lines": [
+        "停止0.01秒後、東京の人や車がマッハ1.1で東へ投げ出されます。",
+        "走行中の新幹線も高架橋ごと横向きに強烈な慣性を受けます。"
+      ],
+      "visual": "photo",
+      "value": "停止 0.01秒後",
+      "evidence": "",
+      "say": [
+        "ていしれいてんれいいちびょうご、とうきょうのひとやくるまがマッハイッテンイチでひがしへなげだされます。",
+        "そうこうちゅうのしんかんせんもこうかきょうごとよこむきにきょうれつなかんせいをうけます。"
+      ],
+      "cut": "flash",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Rainbow_Bridge,Tokyo_Bay_from_Odaiba.jpg"
+      ]
+    },
+    {
+      "label": "停止0.5秒後",
+      "headline": "大気は止まらず超音速の暴風に変わる",
+      "lines": [
+        "0.5秒後、地球を包む空気だけは時速1400キロで動き続けます。",
+        "台風の20倍を超える衝撃波の暴風が、東京の高層ビル群をなぎ倒します。"
+      ],
+      "visual": "photo",
+      "value": "停止 0.5秒後",
+      "evidence": "",
+      "say": [
+        "れいてんごびょうご、ちきゅうをつつむくうきだけはじそくせんよんひゃっキロでうごきつづけます。",
+        "たいふうのにじゅうばいをこえるしょうげきはのぼうふうが、とうきょうのこうそうビルぐんをなぎたおします。"
+      ],
+      "cut": "hard",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Tokyo_Kawasaki.jpg"
+      ]
+    },
+    {
+      "label": "停止1秒〜30秒後",
+      "headline": "太平洋の海水が慣性で列島へ押し寄せる",
+      "lines": [
+        "1秒後に自転が戻っても、動き出した海の巨大エネルギーは止まりません。",
+        "30秒後、太平洋と東京湾の海水が高さ数キロの壁となって陸地を呑み込みます。",
+        "猛烈な大気の摩擦熱で、富士山の周囲の空まで赤く焦げつきます。"
+      ],
+      "visual": "photo",
+      "value": "停止 30秒後",
+      "evidence": "",
+      "say": [
+        "いちびょうごにじてんがもどっても、うごきだしたうみのきょだいエネルギーはとまりません。",
+        "さんじゅうびょうご、たいへいようととうきょうわんのかいすいがたかさすうキロのかべとなってりくちをのみこみます。",
+        "もうれつなたいきのまさつねつで、ふじさんのしゅういのそらまであかくこげつきます。"
+      ],
+      "cut": "zoom",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://images.nasa.gov/details/iss064e014965",
+        "https://images.nasa.gov/details/iss065e001158"
+      ]
+    },
+    {
+      "label": "停止10分後",
+      "headline": "地殻のひずみで日本列島の火山が連鎖噴火",
+      "lines": [
+        "10分後、急ブレーキの衝撃が地下のプレートとマグマを激しく揺さぶります。",
+        "日本列島の活断層が一斉にずれ動き、各地の火山が噴煙を上げ始めます。"
+      ],
+      "visual": "photo",
+      "value": "停止 10分後",
+      "evidence": "",
+      "say": [
+        "じゅっぷんご、きゅうブレーキのしょうげきがちかのプレートとマグマをはげしくゆさぶります。",
+        "にほんれっとうのかつだんそうがいっせいにずれうごき、かくちのかざんがふんえんをあげはじめます。"
+      ],
+      "cut": "hard",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "https://commons.wikimedia.org/wiki/File:Izu_Islands_and_Zenisu_Ridge_500m_mesh_bathymetry.png"
+      ]
+    },
+    {
+      "label": "停止24時間後",
+      "headline": "遠心力の乱れで赤道の海が北と南へ大移動",
+      "lines": [
+        "24時間後、遠心力のバランスが崩れた海水が北極と南極へ押し寄せます。",
+        "赤道付近には巨大な新しい大陸が現れ、日本の海岸線も完全に変わります。",
+        "空を覆う水蒸気と粉塵で太陽の光が遮られ、急激な寒冷化が始まります。"
+      ],
+      "visual": "photo",
+      "value": "24時間後の地球",
+      "evidence": "",
+      "say": [
+        "にじゅうよじかんご、えんしんりょくのバランスがくずれたかいすいがほっきょくとなんきょくへおしよせます。",
+        "せきどうふきんにはきょだいなあたらしいたいりくがあらわれ、にほんのかいがんせんもかんぜんにかわります。",
+        "そらをおおうすいじょうきとふんじんでたいようのひかりがさえぎられ、きゅうげきなかんれいかがはじまります。"
+      ],
+      "cut": "dip",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "https://commons.wikimedia.org/wiki/File:Earth-moon.jpg"
+      ]
+    },
+    {
+      "label": "静かな自転の奇跡",
+      "headline": "音も振動もなく回り続ける宇宙の精密時計",
+      "lines": [
+        "時速1400キロで回りながら、コップの水ひとつ揺らさない地球の自転。",
+        "私たちが静かな朝を迎えられるのは、46億年一度も止まらない回転のおかげです。"
+      ],
+      "visual": "photo",
+      "value": "46億年の奇跡",
+      "evidence": "",
+      "say": [
+        "じそくせんよんひゃっキロでまわりながら、コップのみずひとつゆらさないちきゅうのじてん。",
+        "わたしたちがしずかなあさをむかえられるのは、よんじゅうろくおくねんいちどもとまらないかいてんのおかげです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://images.nasa.gov/details/GSFC_20190419_Earth_m13188_Orbit",
+      "image_urls": [
+        "https://images.nasa.gov/details/GSFC_20190419_Earth_m13188_Orbit",
+        "https://commons.wikimedia.org/wiki/File:Mount_Nokogiri_-_Chiba_2022_Dec_12_various_15_44_00_080000.jpeg"
+      ]
+    }
+  ]
+}

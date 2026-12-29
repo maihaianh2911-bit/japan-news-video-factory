@@ -1,0 +1,290 @@
+{
+  "demo": false,
+  "duration_seconds": 86.92,
+  "release": {
+    "url": "",
+    "published": "2026-12-25",
+    "publisher": "日本貸金業協会・経済産業省 クレジットカード手数料実態統計",
+    "title": "なぜカード会社はポイントを配ってまで「月々定額のリボ払い」を勧めるのか？元本が減らない“年率15％”の裏ルール"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "panel_01.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_02.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_03.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_04.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_05.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_06.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_07.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_08.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_09.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_10.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_11.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_12.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_13.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_14.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_15.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "panel_16.jpg",
+      "creator": "オリジナル風刺漫画イラスト",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "ポイントを配る本当の理由",
+      "headline": "",
+      "lines": [
+        "なぜカード会社は5000ポイントも配って「月々定額のリボ払い」を勧めてくるのか？",
+        "「いくら買っても毎月の引き落としは1万円だけで安心ですよ」という甘い言葉。",
+        "企業が自腹でポイントを配る時は、必ずそれ以上の利益を回収するカラクリがある。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "気づかぬうちに膨らむ残高",
+      "headline": "",
+      "lines": [
+        "毎月の口座から消えるのが1万円だけだと、人間の脳は「お金が減っていない」と錯覚する。",
+        "旅行や家電や日々の買い物でカードを切るたび、見えない水面下で利用残高だけが積み上がる。",
+        "これこそが人間の金銭感覚を麻痺させる「定額払い」という名の裏ルールだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "年率15％の地獄の計算式",
+      "headline": "",
+      "lines": [
+        "だが、本当に残酷なのは利用残高が50万円に達したここからだ。",
+        "リボ払いの手数料は実質年率15％前後、銀行預金の何十倍もの金利が毎月乗ってくる。",
+        "残高50万円で月1万円を払うと、なんと約6250円が手数料に消えて元本は3750円しか減らない。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "だが、ほんとうにざんこくなのはりようざんだかがごじゅうまんえんにたっしたここからだ。",
+        "リボばらいのてすうりょうはじっしつねんりつじゅうごパーセントぜんご、ぎんこうよきんのなんじゅうばいものきんりがまいつきのってくる。",
+        "ざんだかごじゅうまんえんでつきいちまんえんをはらうと、なんとやくろくせんにひゃくごじゅうえんがてすうりょうにきえて、がんぽんはさんぜんななひゃくごじゅうえんしかへらない。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "一生終わらない手数料マシン",
+      "headline": "",
+      "lines": [
+        "毎月ちゃんと1万円払っているつもりでも、半分以上はカード会社への場所代に消えている。",
+        "そこに毎月たった4000円分の買い物を足しただけで、借金の元本は一生ゼロにならない。",
+        "カード会社にとって一番都合がいい客とは、破産せず毎月手数料だけを払い続ける人間だ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "自動リボ設定を今すぐ確認",
+      "headline": "",
+      "lines": [
+        "特に怖いのが、カード作成時に初期設定でオンになっている「自動リボ」のチェック欄だ。",
+        "店頭で「一括払いで」と伝えたのに、裏で自動的にリボ払いへ切り替わっているケースが後を絶たない。",
+        "仕組みを知らない側は毎月金利を吸い上げられ、仕組みを知る側は一括払いで信用だけを使う。",
+        "今夜必ず自分のカード明細を開き、「リボ残高ゼロ・一括設定」になっているか自分の目で確かめよう。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  ]
+}

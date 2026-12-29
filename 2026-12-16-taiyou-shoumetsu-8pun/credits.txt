@@ -1,0 +1,26 @@
+写真 / Ảnh
+- 01_hook_tokyo_sun_8m20s.mp4 — 物理シミュレーション映像 ／ コードで描画 — 
+- NASA’s SDO Captures Stunning 4K View of April 17 Solar Flare — NASA / Genna Duberstein, Tom Bridgman, Sarah Frazier, Public domain (https://www.nasa.gov/nasa-brand-center/images-and-media/) — https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K
+- 02_light_travel_150m_km.mp4 — 物理シミュレーション映像 ／ コードで描画 — 
+- Mt.Fuji from Mierula.jpg — Gifu-sizu, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:Mt.Fuji_from_Mierula.jpg
+- 03_tokyo_fuji_blackout.mp4 — 物理シミュレーション映像 ／ コードで描画 — 
+- Third Quarter — NASA / GSFC, Public domain — https://images.nasa.gov/details/GSFC_20171208_Archive_e001859
+- 04_gravity_snap_30kms.mp4 — 物理シミュレーション映像 ／ コードで描画 — 
+- Night in the Greater Tokyo Area ISS054.jpg — Image Science and Analysis Laboratory, NASA - Johnson Space Center. "The Gateway to Astronaut Photography of Earth.", Public domain — https://commons.wikimedia.org/wiki/File:Night_in_the_Greater_Tokyo_Area_ISS054.jpg
+- Aurora Australis, Spiked, Sinuous Green Airglow — NASA / JSC, Public domain — https://images.nasa.gov/details/S39-25-006
+- 05_earth_cooling_0c.mp4 — 物理シミュレーション映像 ／ コードで描画 — 
+- Tokyo Bay by Sentinel-2, 2018-10-30.jpg — Copernicus Sentinel-2, ESA, CC BY-SA 3.0 igo (https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en) — https://commons.wikimedia.org/wiki/File:Tokyo_Bay_by_Sentinel-2,_2018-10-30.jpg
+- 06_ocean_freeze_minus73c.mp4 — 物理シミュレーション映像 ／ コードで描画 — 
+- Earth Observation — NASA / JSC, Public domain — https://images.nasa.gov/details/iss040e007403
+- 07_air_snow_minus200c.mp4 — 物理シミュレーション映像 ／ コードで描画 — 
+- 08_deepsea_geothermal_vent.mp4 — 物理シミュレーション映像 ／ コードで描画 — 
+- Hydrothermal Vent - NOAA Ocean Exploration — United States. National Oceanic and Atmospheric Administration. Ocean Exploration, Public domain (https://creativecommons.org/publicdomain/mark/1.0/) — https://archive.org/details/noaa-oe-video-edu-themes-vents-and-volcanoes-media-video-multimedia-hydrothermal
+- Vent Shrimp - NOAA Ocean Exploration — United States. National Oceanic and Atmospheric Administration. Ocean Exploration, Public domain (https://creativecommons.org/publicdomain/mark/1.0/) — https://archive.org/details/noaa-oe-video-video-shorts-ex1104-ventshrimp
+- SDO: Year 4 — NASA / Scott Wiessinger, Tom Bridgman, Genna Duberstein, Karen Fox, Public domain (https://www.nasa.gov/nasa-brand-center/images-and-media/) — https://images.nasa.gov/details/GSFC_20140211_SDO_m11460_Year4
+- 09_past_sunlight_50oku.mp4 — 物理シミュレーション映像 ／ コードで描画 — 
+- Diamond Fuji (from Mount Ryu 2015-12-05 s3).JPG — Alpsdake, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Diamond_Fuji_(from_Mount_Ryu_2015-12-05_s3).JPG
+
+音楽 / Nhạc nền
+- bach-prelude-c-warm.mp3 — J.S. Bach / Kimiko Ishizaka (CC0 1.0 Public Domain) — 
+
+VOICEVOX:青山龍星

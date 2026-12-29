@@ -1,0 +1,892 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/fluffing-a-duck.mp3",
+  "results": [
+   {
+    "title": "fluffing-a-duck.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "description": "kept in the repository: stories/media/music/fluffing-a-duck.mp3",
+    "file": "1-1.mp3",
+    "seconds": 67.4
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "file:stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_01.mp4",
+  "results": [
+   {
+    "title": "wiki_01.mp4",
+    "page": "",
+    "width": 1280,
+    "height": 720,
+    "license": "",
+    "license_url": "",
+    "artist": "Wikimedia Commons / See a Koala scratch, yawn and sleep (CC BY-SA 4.0)",
+    "description": "clip drawn in code: stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_01.mp4",
+    "file": "2-1.jpg",
+    "clip": "2-1.mp4",
+    "seconds": 6.47
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "file:stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_02.mp4",
+  "results": [
+   {
+    "title": "wiki_02.mp4",
+    "page": "",
+    "width": 1280,
+    "height": 720,
+    "license": "",
+    "license_url": "",
+    "artist": "Wikimedia Commons / See a Koala scratch, yawn and sleep (CC BY-SA 4.0)",
+    "description": "clip drawn in code: stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_02.mp4",
+    "file": "3-1.jpg",
+    "clip": "3-1.mp4",
+    "seconds": 6.5
+   }
+  ]
+ },
+ {
+  "k": 4,
+  "query": "file:stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_03.mp4",
+  "results": [
+   {
+    "title": "wiki_03.mp4",
+    "page": "",
+    "width": 1280,
+    "height": 720,
+    "license": "",
+    "license_url": "",
+    "artist": "Wikimedia Commons / See a Koala scratch, yawn and sleep (CC BY-SA 4.0)",
+    "description": "clip drawn in code: stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_03.mp4",
+    "file": "4-1.jpg",
+    "clip": "4-1.mp4",
+    "seconds": 3.8
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "file:stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_04.mp4",
+  "results": [
+   {
+    "title": "wiki_04.mp4",
+    "page": "",
+    "width": 1280,
+    "height": 2276,
+    "license": "",
+    "license_url": "",
+    "artist": "Wikimedia Commons / Koala Feeding (Public Domain)",
+    "description": "clip drawn in code: stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_04.mp4",
+    "file": "5-1.jpg",
+    "clip": "5-1.mp4",
+    "seconds": 6.5
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "file:stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_05.mp4",
+  "results": [
+   {
+    "title": "wiki_05.mp4",
+    "page": "",
+    "width": 1280,
+    "height": 2276,
+    "license": "",
+    "license_url": "",
+    "artist": "Wikimedia Commons / Koala Feeding (Public Domain)",
+    "description": "clip drawn in code: stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_05.mp4",
+    "file": "6-1.jpg",
+    "clip": "6-1.mp4",
+    "seconds": 6.5
+   }
+  ]
+ },
+ {
+  "k": 7,
+  "query": "file:stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_06.mp4",
+  "results": [
+   {
+    "title": "wiki_06.mp4",
+    "page": "",
+    "width": 1280,
+    "height": 720,
+    "license": "",
+    "license_url": "",
+    "artist": "Wikimedia Commons / Koala Conservation Centre eating (CC0 1.0)",
+    "description": "clip drawn in code: stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_06.mp4",
+    "file": "7-1.jpg",
+    "clip": "7-1.mp4",
+    "seconds": 6.5
+   }
+  ]
+ },
+ {
+  "k": 8,
+  "query": "file:stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_07.mp4",
+  "results": [
+   {
+    "title": "wiki_07.mp4",
+    "page": "",
+    "width": 1280,
+    "height": 720,
+    "license": "",
+    "license_url": "",
+    "artist": "Wikimedia Commons / Koala Conservation Centre moving (CC0 1.0)",
+    "description": "clip drawn in code: stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_07.mp4",
+    "file": "8-1.jpg",
+    "clip": "8-1.mp4",
+    "seconds": 6.5
+   }
+  ]
+ },
+ {
+  "k": 9,
+  "query": "file:stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_08.mp4",
+  "results": [
+   {
+    "title": "wiki_08.mp4",
+    "page": "",
+    "width": 1280,
+    "height": 720,
+    "license": "",
+    "license_url": "",
+    "artist": "Wikimedia Commons / Koala in motion (CC BY 3.0)",
+    "description": "clip drawn in code: stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_08.mp4",
+    "file": "9-1.jpg",
+    "clip": "9-1.mp4",
+    "seconds": 6.47
+   }
+  ]
+ },
+ {
+  "k": 10,
+  "query": "file:stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_09.mp4",
+  "results": [
+   {
+    "title": "wiki_09.mp4",
+    "page": "",
+    "width": 440,
+    "height": 480,
+    "license": "",
+    "license_url": "",
+    "artist": "Wikimedia Commons / Koala with young joey (Public Domain)",
+    "description": "clip drawn in code: stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_09.mp4",
+    "file": "10-1.jpg",
+    "clip": "10-1.mp4",
+    "seconds": 6.5
+   }
+  ]
+ },
+ {
+  "k": 11,
+  "query": "file:stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_10.mp4",
+  "results": [
+   {
+    "title": "wiki_10.mp4",
+    "page": "",
+    "width": 720,
+    "height": 576,
+    "license": "",
+    "license_url": "",
+    "artist": "Wikimedia Commons / Koala grooming (CC BY-SA 3.0)",
+    "description": "clip drawn in code: stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_10.mp4",
+    "file": "11-1.jpg",
+    "clip": "11-1.mp4",
+    "seconds": 6.5
+   }
+  ]
+ },
+ {
+  "k": 12,
+  "query": "file:stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_11.mp4",
+  "results": [
+   {
+    "title": "wiki_11.mp4",
+    "page": "",
+    "width": 640,
+    "height": 480,
+    "license": "",
+    "license_url": "",
+    "artist": "Wikimedia Commons / Koala climbing tree Adelaide (CC BY-SA 4.0)",
+    "description": "clip drawn in code: stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_11.mp4",
+    "file": "12-1.jpg",
+    "clip": "12-1.mp4",
+    "seconds": 6.5
+   }
+  ]
+ },
+ {
+  "k": 13,
+  "query": "file:stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_12.mp4",
+  "results": [
+   {
+    "title": "wiki_12.mp4",
+    "page": "",
+    "width": 720,
+    "height": 576,
+    "license": "",
+    "license_url": "",
+    "artist": "Wikimedia Commons / PLOS ONE Male Koala Caller (CC BY 2.5)",
+    "description": "clip drawn in code: stories/media/2026-12-27-kenh04-koala-22jikan-moudo-yukari-seitai/wiki_12.mp4",
+    "file": "13-1.jpg",
+    "clip": "13-1.mp4",
+    "seconds": 6.5
+   }
+  ]
+ },
+ {
+  "k": 14,
+  "query": "wiki:コアラ",
+  "results": [
+   {
+    "title": "File:Koala climbing tree.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg",
+    "width": 1132,
+    "height": 1113,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Diliff",
+    "description": "A koala climbing up a tree, Great Otway National Park, Victoria, Australia. Canon 10D, 70-200mm f/2.8L @ f/3.2 1/200s",
+    "source": "commons/wiki",
+    "file": "14-1.jpg",
+    "sharp": 43
+   },
+   {
+    "title": "File:Australia Cairns Koala.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Australia_Cairns_Koala.jpg",
+    "width": 1231,
+    "height": 1536,
+    "license": "CC BY-SA 1.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/1.0",
+    "artist": "Guillaume Blanchard at French Wikipedia",
+    "description": "Koala (Phascolarctos cinereus) in a park at Cairns (Australia).",
+    "source": "commons/wiki",
+    "file": "14-2.jpg",
+    "sharp": 59
+   },
+   {
+    "title": "File:Koala (Phascolarctos cinereus) (3).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Koala_(Phascolarctos_cinereus)_(3).jpg",
+    "width": 3648,
+    "height": 5472,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Gzen92",
+    "description": "Koala (Phascolarctos cinereus) at zooParc in Beauval (Saint-Aignan, Loir-et-Cher, France).",
+    "source": "commons/wiki",
+    "file": "14-3.jpg",
+    "sharp": 36
+   },
+   {
+    "title": "File:Koala and joey.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Koala_and_joey.jpg",
+    "width": 1200,
+    "height": 1347,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Benjamint444",
+    "description": "Koala and baby on back.",
+    "source": "commons/wiki",
+    "file": "14-4.jpg",
+    "sharp": 57
+   },
+   {
+    "title": "File:A koala at Featherdale Wildlife Park 2025 (6).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_koala_at_Featherdale_Wildlife_Park_2025_(6).jpg",
+    "width": 3860,
+    "height": 5309,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Sadopaul",
+    "description": "A koala at Featherdale Wildlife Park 2025 Byron",
+    "source": "commons/wiki",
+    "file": "14-5.jpg",
+    "sharp": 27
+   },
+   {
+    "title": "File:191109 Koalas at Higashiyama Zoo.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:191109_Koalas_at_Higashiyama_Zoo.jpg",
+    "width": 7360,
+    "height": 4140,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "名古屋太郎",
+    "description": "Koalas at Higashiyama Zoo, Nagoya city",
+    "source": "commons/wiki",
+    "file": "14-6.jpg",
+    "sharp": 30
+   },
+   {
+    "title": "File:Friendly Female Koala.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Friendly_Female_Koala.JPG",
+    "width": 2568,
+    "height": 3512,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Quartl",
+    "description": "Female Koala (Phascolarctos cinereus) at Billabong Koala and Aussie Wildlife Park, Port Macquarie, New South Wales, Australia.",
+    "source": "commons/wiki",
+    "file": "14-7.jpg",
+    "sharp": 35
+   },
+   {
+    "title": "File:Koala.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Koala.jpg",
+    "width": 1000,
+    "height": 967,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "",
+    "description": "",
+    "source": "commons/wiki",
+    "file": "14-8.jpg",
+    "sharp": 21
+   },
+   {
+    "title": "File:Koala Foetus Almost At Birth.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Koala_Foetus_Almost_At_Birth.jpg",
+    "width": 2431,
+    "height": 4348,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Bjørn Christian Tørrissen",
+    "description": "A preserved koala joey, still in the stage where it spends its time in the mother's pouch. Photographed at a display at the Koala Hospital in Port Macquarie, New South Wales, Australia.",
+    "source": "commons/wiki",
+    "file": "14-9.jpg",
+    "sharp": 14
+   },
+   {
+    "title": "File:Koala Jump.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Koala_Jump.jpg",
+    "width": 800,
+    "height": 573,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Rainbow606",
+    "description": "The picture of a koala jumping to another branch at the Lone Pine Koala Sanctuary",
+    "source": "commons/wiki",
+    "file": "14-10.jpg",
+    "sharp": 23
+   },
+   {
+    "title": "File:Koala dist map.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Koala_dist_map.png",
+    "width": 2190,
+    "height": 1577,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Koolah re-made this map.",
+    "description": "Koala distribution map",
+    "source": "commons/wiki",
+    "file": "14-11.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:Koala skeleton1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Koala_skeleton1.jpg",
+    "width": 581,
+    "height": 877,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Sklmsta",
+    "description": "Koala Skeleton prepared by Skulls Unlimited International.",
+    "source": "commons/wiki",
+    "file": "14-12.jpg",
+    "sharp": 30
+   },
+   {
+    "title": "File:Koala with young.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Koala_with_young.JPG",
+    "width": 1563,
+    "height": 1937,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Brian Dell Bdell555",
+    "description": "Koala with young on Hamilton Island, Australia",
+    "source": "commons/wiki",
+    "file": "14-13.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "File:Ojizoo-koara.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ojizoo-koara.jpg",
+    "width": 3008,
+    "height": 2000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "小倉商事",
+    "description": "2020年10月撮影",
+    "source": "commons/wiki",
+    "file": "14-14.jpg",
+    "sharp": 25
+   },
+   {
+    "title": "File:Phascolarctos cinereus peau de koala.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Phascolarctos_cinereus_peau_de_koala.jpg",
+    "width": 2060,
+    "height": 1234,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Phascolarctos_cinereus_fur_skin.jpg: Mickey Bohnacker, Presse-Fotograf, Frankfurt/Main derivative work: Saint amand (tal",
+    "description": "Koala fur skins (Phascolarctos cinereus). Fur skin collection, Bundes-Pelzfachschule, Frankfurt/Main, Germany",
+    "source": "commons/wiki",
+    "file": "14-15.jpg",
+    "sharp": 54
+   },
+   {
+    "title": "File:Amy and Oliver (5156253878).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Amy_and_Oliver_(5156253878).jpg",
+    "width": 912,
+    "height": 753,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Brisbane City Council",
+    "description": "Amy and Oliver the bronze koalas (by artist Glenys Lindsay) act as guardians of the Exotic Rainforest at the Brisbane Botanic Gardens Mt Coot-tha.",
+    "source": "commons/wiki",
+    "file": "14-16.jpg",
+    "sharp": 39
+   },
+   {
+    "title": "File:Koala (Phascolarctos cinereus) female Mount Lofty 4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Koala_(Phascolarctos_cinereus)_female_Mount_Lofty_4.jpg",
+    "width": 5152,
+    "height": 3435,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Charles J. Sharp",
+    "description": "Koala (Phascolarctos cinereus) female with joey, Mount Lofty, South Australia",
+    "source": "commons/wiki",
+    "file": "14-17.jpg",
+    "sharp": 34
+   },
+   {
+    "title": "File:Koala Range.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Koala_Range.jpg",
+    "width": 3841,
+    "height": 3133,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Nrg800",
+    "description": "The Distribution of the Koala",
+    "source": "commons/wiki",
+    "file": "14-18.jpg",
+    "sharp": 20
+   },
+   {
+    "title": "File:Koala eating.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Koala_eating.jpg",
+    "width": 1632,
+    "height": 1224,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "(--Pumpmeup)",
+    "description": "A wild Koala I found on the edge of the carpark atop Mt Macedon. He was not in any sort of captivity, but was still tolerant of us giving him a quick pat and taking pictures. Everyone else was too busy rushing to the cafe to notice the Koala. He was first sitting on the ground, then over a half hour",
+    "source": "commons/wiki",
+    "file": "14-19.jpg",
+    "sharp": 37
+   },
+   {
+    "title": "File:Koala souvenirs.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Koala_souvenirs.JPG",
+    "width": 4032,
+    "height": 3024,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Bahudhara",
+    "description": "Koala souvenirs - soft toys - in a Chinatown shop in Moonta Street, Adelaide Original filename=P6072623.JPG",
+    "source": "commons/wiki",
+    "file": "14-20.jpg",
+    "sharp": 37
+   },
+   {
+    "title": "File:Koalo.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Koalo.jpg",
+    "width": 438,
+    "height": 618,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Cruikshanks (unidentified[1]), book by George Perry",
+    "description": "T.L. Busby. Koalo. Plate from Perry, George, fl. 1810-1811. Arcana, or, The Museum of natural history : containing the most recent discovered objects embellished with coloured plates ... combining a general survey of nature. This 1810s engraving was the first or one of the first illustrations of Koa",
+    "source": "commons/wiki",
+    "file": "14-21.jpg",
+    "sharp": 65
+   },
+   {
+    "title": "File:Nimiokoala Litokoala.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Nimiokoala_Litokoala.JPG",
+    "width": 431,
+    "height": 600,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Apokryltaros",
+    "description": "Reconstructions of the koalas Nimiokoala (larger), and Litokoala (smaller), from the Miocene Riversleigh Fauna",
+    "source": "commons/wiki",
+    "file": "14-22.jpg",
+    "sharp": 20
+   },
+   {
+    "title": "File:Phascolarctos cinereus Bonorong.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Phascolarctos_cinereus_Bonorong.jpg",
+    "width": 1121,
+    "height": 1732,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
+    "description": "Koala (Phascolarctos cinereus), Bonorong Wildlife Park, Tasmania, Australia",
+    "source": "commons/wiki",
+    "file": "14-23.jpg",
+    "sharp": 42
+   },
+   {
+    "title": "File:Phascolarctus cinereus 2 Gould.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Phascolarctus_cinereus_2_Gould.jpg",
+    "width": 544,
+    "height": 810,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "John Gould",
+    "description": "Phascolarctos cinereus",
+    "source": "commons/wiki",
+    "file": "14-24.jpg",
+    "sharp": 21
+   }
+  ],
+  "wikidata": {
+   "id": "Q36101",
+   "label": "コアラ",
+   "description": "双前歯目コアラ科の動物"
+  }
+ },
+ {
+  "k": 15,
+  "query": "wiki:ユーカリ",
+  "results": [
+   {
+    "title": "File:Eucalyptus tereticornis flowers, capsules, buds and foliage.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eucalyptus_tereticornis_flowers,_capsules,_buds_and_foliage.jpeg",
+    "width": 2118,
+    "height": 1341,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Ethel Aardvark",
+    "description": "Eucalyptus tereticornis buds, capsules, flowers and foliage, Rockhampton, Queensland",
+    "source": "commons/wiki",
+    "file": "15-1.jpg",
+    "sharp": 21
+   },
+   {
+    "title": "File:Eucalyptus flowers2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eucalyptus_flowers2.jpg",
+    "width": 1024,
+    "height": 720,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "",
+    "description": "",
+    "source": "commons/wiki",
+    "file": "15-2.jpg",
+    "sharp": 38
+   },
+   {
+    "title": "File:00 4937 Eucalyptus salubris - tree (Australia).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:00_4937_Eucalyptus_salubris_-_tree_(Australia).jpg",
+    "width": 1466,
+    "height": 2200,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "W. Bulach",
+    "description": "Australia: Eucalyptus salubris is an evergreen, mostly multi-stemmed, shrub-like tree with a spreading crown: it can reach a height of 8 to 25 metres. The bark is smooth and copper or reddish brown. The tree species is native to Australia and is usually called \"Gimlet Gum\" or Fluted Gum Tree\". Seen ",
+    "source": "commons/wiki",
+    "file": "15-3.jpg",
+    "sharp": 80
+   },
+   {
+    "title": "File:Eucalyptus Larousse Extracted.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Eucalyptus_Larousse_Extracted.png",
+    "width": 530,
+    "height": 1094,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Arbres d'ornement-1 - ornamental trees in colour- Public domain book illustration (visual explanation, informative drawi",
+    "description": "Eucalyptus from Larousse du XXème siècle 1932. Extracted from previous image.",
+    "source": "commons/wiki",
+    "file": "15-4.jpg",
+    "sharp": 64
+   },
+   {
+    "title": "File:Eucalipto (Eucalyptus sp.) na zona rural de Bagé.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eucalipto_(Eucalyptus_sp.)_na_zona_rural_de_Bag%C3%A9.jpg",
+    "width": 6120,
+    "height": 8160,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Gabriel Collares",
+    "description": "Eucalipto, árvore exótica muito presente na zona rural de Bagé, no pampa gaúcho.",
+    "source": "commons/wiki",
+    "file": "15-5.jpg",
+    "sharp": 62
+   },
+   {
+    "title": "File:Distribution.eucalyptus.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Distribution.eucalyptus.png",
+    "width": 1357,
+    "height": 628,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Sarefo",
+    "description": "Natural world distribution of Eucalyptus, according to the book \"Plant\" (2005) ISBN 075660589X",
+    "source": "commons/wiki",
+    "file": "15-6.jpg",
+    "sharp": 15
+   },
+   {
+    "title": "File:Eucalyptus camaldulensis CapsulasFlorales 2010-6-17 DehesaBoyaldePuertollano.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eucalyptus_camaldulensis_CapsulasFlorales_2010-6-17_DehesaBoyaldePuertollano.jpg",
+    "width": 3648,
+    "height": 2736,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Javier martin",
+    "description": "Eucalyptus camaldulensis blossom close up, Dehesa Boyal de Puertollano, Spain",
+    "source": "commons/wiki",
+    "file": "15-7.jpg",
+    "sharp": 14
+   },
+   {
+    "title": "File:Eucalyptus deglupta-base.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eucalyptus_deglupta-base.jpg",
+    "width": 864,
+    "height": 648,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "",
+    "description": "",
+    "source": "commons/wiki",
+    "file": "15-8.jpg",
+    "sharp": 29
+   },
+   {
+    "title": "File:Eucalyptus grandis Kerewong State Forest 55 metres tall.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eucalyptus_grandis_Kerewong_State_Forest_55_metres_tall.jpg",
+    "width": 900,
+    "height": 1200,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Poyt448 Peter Woodard",
+    "description": "Eucalyptus grandis, Kerewong State Forest, NSW, Australia. 55 metres tall, photographed at the edge of a logging area. To one side was clear felled logging, the other side tall forest. Tree height measured with a Nikon forestry Laser Range finder 550.",
+    "source": "commons/wiki",
+    "file": "15-9.jpg",
+    "sharp": 46
+   },
+   {
+    "title": "File:Eucalyptus obliqua 1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eucalyptus_obliqua_1.jpg",
+    "width": 3888,
+    "height": 2592,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Arthur Chapman from Australia",
+    "description": "Messmate Stringybark (Eucalyptus obliqua) at Blackburn Lake, Box Hill, Melbourne, Victoria, Australia. Photographed on 30 May 2009.",
+    "source": "commons/wiki",
+    "file": "15-10.jpg",
+    "sharp": 69
+   },
+   {
+    "title": "File:Eucalyptus obliqua L'Hér. (BM000081839).png",
+    "page": "https://commons.wikimedia.org/wiki/File:Eucalyptus_obliqua_L%27H%C3%A9r._(BM000081839).png",
+    "width": 6718,
+    "height": 10259,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "The Trustees of the Natural History Museum, London",
+    "description": "Holotype of Eucalyptus obliqua L'Hér. Collector: David Nelson Collection number: s.n. Collection date: 26-30 January 1777 Location: Adventure Bay, Tasmania, Australia",
+    "source": "commons/wiki",
+    "file": "15-11.jpg",
+    "sharp": 26
+   },
+   {
+    "title": "File:Eucalyptus radiata.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eucalyptus_radiata.jpg",
+    "width": 768,
+    "height": 1024,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "HelloMojo at English Wikipedia (Original text: Photographed at Maranoa Gardens, Melbourne, Victoria, Australia by HelloM",
+    "description": "Eucalyptus radiata",
+    "source": "commons/wiki",
+    "file": "15-12.jpg",
+    "sharp": 57
+   },
+   {
+    "title": "File:Eucalyptus siderophloia bark.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Eucalyptus_siderophloia_bark.JPG",
+    "width": 900,
+    "height": 1200,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Poyt448 Peter Woodard",
+    "description": "Eucalyptus siderophloia, labeled at the Royal Botanic Gardens, Sydney",
+    "source": "commons/wiki",
+    "file": "15-13.jpg",
+    "sharp": 53
+   },
+   {
+    "title": "File:Eucalyptus tereticornis - buds.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eucalyptus_tereticornis_-_buds.jpg",
+    "width": 1280,
+    "height": 957,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Geekstreet",
+    "description": "Buds of Eucalyptus tereticornis (forest red gum)",
+    "source": "commons/wiki",
+    "file": "15-14.jpg",
+    "sharp": 9
+   },
+   {
+    "title": "File:Koala-ag1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Koala-ag1.jpg",
+    "width": 1000,
+    "height": 682,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Arnaud Gaillard (arnaud () amarys.com)",
+    "description": "Koala. Photo taken in Australia in March 1995.",
+    "source": "commons/wiki",
+    "file": "15-15.jpg",
+    "sharp": 19
+   },
+   {
+    "title": "File:Apple box bark.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Apple_box_bark.jpg",
+    "width": 1024,
+    "height": 1365,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Benjamint444",
+    "description": "Bark detail of the Eucalyptus angophoroides, Apple-topped Box",
+    "source": "commons/wiki",
+    "file": "15-16.jpg",
+    "sharp": 72
+   },
+   {
+    "title": "File:Applebox.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Applebox.JPG",
+    "width": 2048,
+    "height": 1536,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Matilda at English Wikipedia",
+    "description": "en:Eucalyptus bridgesiana (Apple box ) tree photographed on en:Red Hill, Australian Capital Territory. Family: Myrtaceae Origin/Habitat: NSW to NE Vic, and Gippsland. Foliage: Adult leaves 12-24cm, tapering to a fine point, green both sides, veins widely spaced. Juvenile leaves heart-shaped and stal",
+    "source": "commons/wiki",
+    "file": "15-17.jpg",
+    "sharp": 57
+   },
+   {
+    "title": "File:Bach dan.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bach_dan.jpg",
+    "width": 800,
+    "height": 600,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Silviculture",
+    "description": "Eucalyptus",
+    "source": "commons/wiki",
+    "file": "15-18.jpg",
+    "sharp": 65
+   },
+   {
+    "title": "File:CPonte Eucalyptus.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:CPonte_Eucalyptus.jpg",
+    "width": 1280,
+    "height": 960,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Calyponte at English Wikipedia",
+    "description": "Eucalyptus grandis. Province of Buenos Aires, Argentina. Author: Carlos Ponte",
+    "source": "commons/wiki",
+    "file": "15-19.jpg",
+    "sharp": 64
+   },
+   {
+    "title": "File:Close-up Eucalyptus Flower Ooty Sep25 A7CR 07608-22 zsp.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Close-up_Eucalyptus_Flower_Ooty_Sep25_A7CR_07608-22_zsp.jpg",
+    "width": 5983,
+    "height": 5983,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Timothy A. Gonsalves",
+    "description": "Eucalyptus flower, about 4.5 cm (1.8 in) diameter; centre about 1 cm (0.39 in) diameter; stamens about 1 cm (0.39 in) length. Focus stack of 15 images. Ooty, Nilgiris, Tamil Nadu, India.",
+    "source": "commons/wiki",
+    "file": "15-20.jpg",
+    "sharp": 45
+   },
+   {
+    "title": "File:Dean-Nicolle-Deanei.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Dean-Nicolle-Deanei.JPG",
+    "width": 1200,
+    "height": 900,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Poyt448 Peter Woodard",
+    "description": "Dr. Dean Nicolle, (eucalyptus scientist) and Eucalyptus deanei, measured at 71 metres tall. Woodford, Blue Mountains National Park, Australia",
+    "source": "commons/wiki",
+    "file": "15-21.jpg",
+    "sharp": 41
+   },
+   {
+    "title": "File:E.sideroxylon, branchlets, stems, leaves, capsules & buds.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:E.sideroxylon,_branchlets,_stems,_leaves,_capsules_%26_buds.jpg",
+    "width": 768,
+    "height": 1024,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "MyName (HelloMojo)",
+    "description": "Eucalyptus sideroxylon, leaves, stems, petioles, branchlets, buds &amp; capsules",
+    "source": "commons/wiki",
+    "file": "15-22.jpg",
+    "sharp": 20
+   },
+   {
+    "title": "File:Eucalipto Galicia.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Eucalipto_Galicia.JPG",
+    "width": 1704,
+    "height": 2272,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Martin253",
+    "description": "Eucalyptus plantation in Galicia (Spain) near Viveiro",
+    "source": "commons/wiki",
+    "file": "15-23.jpg",
+    "sharp": 63
+   },
+   {
+    "title": "File:Eucalyptus Chapmaniana 5198.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Eucalyptus_Chapmaniana_5198.JPG",
+    "width": 3648,
+    "height": 2736,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Patche99z",
+    "description": "Eucalyptus Chapmaniana (Bogong Gum) in Kew Gardens, London",
+    "source": "commons/wiki",
+    "file": "15-24.jpg",
+    "sharp": 54
+   }
+  ],
+  "wikidata": {
+   "id": "Q45669",
+   "label": "ユーカリ",
+   "description": "フトモモ目フトモモ科の植物"
+  }
+ }
+]

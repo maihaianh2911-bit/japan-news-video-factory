@@ -1,0 +1,544 @@
+{
+  "demo": false,
+  "duration_seconds": 89.94,
+  "release": {
+    "url": "",
+    "published": "2026-12-14",
+    "publisher": "",
+    "title": "ムンク「叫び」の人は、実は叫んでいない"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "01-zentai.mp4",
+      "creator": "エドヴァルド・ムンク「叫び」1893年（ノルウェー国立美術館, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "02-kuchi.mp4",
+      "creator": "エドヴァルド・ムンク「叫び」1893年（ノルウェー国立美術館, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "03-munch.mp4",
+      "creator": "エドヴァルド・ムンクの写真（1889年ごろ, ノルウェー国立図書館, CC BY 2.0）を「叫び」1893年（ノルウェー国立美術館, パブリックドメイン）の上で額に入れてコードで合成",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "04-michi.mp4",
+      "creator": "エドヴァルド・ムンク「叫び」1893年（ノルウェー国立美術館, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "05-sora.mp4",
+      "creator": "エドヴァルド・ムンク「叫び」1893年（ノルウェー国立美術館, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "06-yujin.mp4",
+      "creator": "エドヴァルド・ムンク「叫び」1893年（ノルウェー国立美術館, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "07-nikki.mp4",
+      "creator": "エドヴァルド・ムンク「叫び」リトグラフ 1895年、下に本人の手書き「Ich fühlte das grosse Geschrei durch die Natur」（メトロポリタン美術館, CC0, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "08-mimi.mp4",
+      "creator": "エドヴァルド・ムンク「叫び」1893年（ノルウェー国立美術館, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "09-byoki.mp4",
+      "creator": "エドヴァルド・ムンク「病める子」1885–1886年（ノルウェー国立美術館, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "10-shi.mp4",
+      "creator": "エドヴァルド・ムンク「病室での死」1893年（パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "11-hidariue.mp4",
+      "creator": "エドヴァルド・ムンク「叫び」1893年（ノルウェー国立美術館, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "12-moji.mp4",
+      "creator": "エドヴァルド・ムンク「叫び」1893年（ノルウェー国立美術館, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "13-kyaku.mp4",
+      "creator": "エドヴァルド・ムンク「叫び」1893年（ノルウェー国立美術館, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "14-sekigai.mp4",
+      "creator": "エドヴァルド・ムンク「叫び」1893年（ノルウェー国立美術館, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "15-sain.mp4",
+      "creator": "エドヴァルド・ムンク「叫び」1893年（ノルウェー国立美術館, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "16-jigazo.mp4",
+      "creator": "エドヴァルド・ムンク「煙草を持つ自画像」1895年（ノルウェー国立美術館, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "17-jigazo-kao.mp4",
+      "creator": "エドヴァルド・ムンク「煙草を持つ自画像」1895年（ノルウェー国立美術館, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "18-kakikomi.mp4",
+      "creator": "エドヴァルド・ムンク「煙草を持つ自画像」1895年（ノルウェー国立美術館, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "19-medal.mp4",
+      "creator": "1994年リレハンメル冬季オリンピックのメダル（撮影: Renhour48, CC0, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "20-nusumu.mp4",
+      "creator": "エドヴァルド・ムンク「叫び」1893年（ノルウェー国立美術館, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "21-bijutsukan.mp4",
+      "creator": "オスロの旧国立美術館（ナショナル・ギャラリー）、2018年1月（撮影: Øyvind Holmstad, CC BY-SA 4.0, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "22-mukizu.mp4",
+      "creator": "エドヴァルド・ムンク「叫び」1893年（ノルウェー国立美術館, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "23-owari.mp4",
+      "creator": "エドヴァルド・ムンク「叫び」1893年（ノルウェー国立美術館, パブリックドメイン, Wikimedia Commons）をコードで拡大",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "叫び",
+      "headline": "叫んでいない",
+      "lines": [
+        "ムンクの「叫び」で、両手で顔をはさみ、口を開けたこの人は、実は、叫んでいません。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "hard",
+      "why": "Cả bức tranh trên nền đen, trong 2 giây tiến vào người đang áp tay lên mặt; rồi sát khuôn mặt và cái miệng há.",
+      "era": "",
+      "quotes": [
+        0
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "ムンク",
+      "headline": "ムンク 1893年",
+      "lines": [
+        "描いたのは、ノルウェーの画家エドヴァルド・ムンク。1893年のことです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Ảnh thật của Munch (khoảng 1889) trong khung gỗ cũ trên nền bức tranh mờ, nhãn 1893.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "夕暮れ",
+      "headline": "丘の道",
+      "lines": [
+        "ある夕暮れ、ムンクは二人の友人と、フィヨルドを見下ろす丘の道を歩いていました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Từ chân cầu có lan can, máy đi lên con đường tới vịnh hẹp và hai người bạn.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "赤い空",
+      "headline": "赤い空",
+      "lines": [
+        "突然、空が、血のように赤く染まります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Bầu trời đỏ cuộn sóng, lia ngang.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "友人",
+      "headline": "立ちつくす",
+      "lines": [
+        "友人たちはそのまま歩いていき、ムンクだけが、不安に震えて立ちつくしました。",
+        "そのとき、自然をつらぬく、果てしない叫びを聞いたと、彼は日記に書いています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Hai người bạn đi xa trên cầu, máy theo lan can xuống người đứng một mình. Bản in đá 1895: từ khuôn mặt xuống dòng chữ tay của Munch dưới tranh, 「Ich fühlte das grosse Geschrei durch die Natur」 (tôi cảm thấy tiếng thét lớn xuyên qua thiên nhiên).",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "耳",
+      "headline": "耳をふさぐ",
+      "lines": [
+        "この人は、その叫びに、思わず両手で耳をふさいでいるのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Hai bàn tay ép vào hai bên đầu, quanh đầu sáng lên, xung quanh tối đi.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "家族",
+      "headline": "黒い天使",
+      "lines": [
+        "ムンクは子どものころ、母と姉を、同じ結核で亡くしています。",
+        "「病と狂気と死が、私のゆりかごを見守る黒い天使だった」。のちに、彼はそう書き残しました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "「Đứa trẻ ốm」 (1885–86): Munch vẽ chị Sophie, mất vì lao năm 15 tuổi, và người ngồi cúi đầu bên giường. 「Cái chết trong phòng bệnh」 (1893): cả nhà quanh giường Sophie.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "文字",
+      "headline": "鉛筆の文字",
+      "lines": [
+        "そしてこの絵の左上、赤い空の中には、肉眼ではほとんど見えない、鉛筆の小さな文字があります。",
+        "「狂人にしか描けない」。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Từ cả bức tranh, máy đi lên góc trái trên của bầu trời đỏ. Sát góc ấy, chỗ dòng chữ bút chì, góc sáng lên, xung quanh tối đi.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "いたずら書き",
+      "headline": "客のいたずら",
+      "lines": [
+        "長いあいだ、怒った客のいたずら書きだと思われてきました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Từ góc trời kéo xuống, thấy lại người trong tranh.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "筆跡",
+      "headline": "本人の筆跡",
+      "lines": [
+        "ところが2021年、赤外線で調べた結果、ムンク本人の筆跡だとわかったのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Kéo ra cả bức tranh, tối dần, chỉ góc trái trên còn sáng (chỗ ảnh hồng ngoại soi). Chữ ký 「E. Munch 1893」 ở góc trái dưới: nét chữ của chính Munch.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "1895年",
+      "headline": "心を病んでいる",
+      "lines": [
+        "1895年、この絵がオスロで初めて飾られたとき、ある医学生が、「この画家は心を病んでいる」と言い放ちました。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "「Chân dung tự hoạ với điếu thuốc」 năm 1895: chính Munch, năm bức tranh được treo ở Oslo. Máy tiến sát khuôn mặt ông.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "書きこむ",
+      "headline": "自分の手で",
+      "lines": [
+        "傷ついたムンクは、自分の手で、この一文を書きこんだのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Từ khuôn mặt Munch trong bức tự hoạ hạ xuống bàn tay ông (「自分の手で」).",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "盗難",
+      "headline": "1994年",
+      "lines": [
+        "1994年2月、リレハンメル冬季オリンピックの開会式の日。",
+        "二人の男が、はしごで美術館の窓を破り、わずか50秒で、この絵を盗み出しました。",
+        "残されていたのは、「手薄な警備に感謝する」と書かれた、一枚のメモでした。",
+        "絵は3か月後、オスロの南のホテルで、無傷のまま見つかります。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Huy chương Thế vận hội mùa đông Lillehammer 1994. Bức tranh rời xa vào bóng tối (bị lấy đi). Toà nhà cũ của Bảo tàng Quốc gia ở Oslo, nơi bức tranh bị lấy. Từ thân người trong tranh kéo ra cả bức tranh, nguyên vẹn.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "今",
+      "headline": "今も",
+      "lines": [
+        "130年以上たった今も、この人は赤い空の下で、耳をふさぎ続けています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [],
+      "cut": "",
+      "why": "Kéo ra cả bức tranh trên nền đen.",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    }
+  ]
+}

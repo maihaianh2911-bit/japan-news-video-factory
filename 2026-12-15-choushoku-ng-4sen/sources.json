@@ -1,0 +1,251 @@
+{
+  "demo": false,
+  "duration_seconds": 66.78,
+  "release": {
+    "url": "",
+    "published": "2026-12-15",
+    "publisher": "",
+    "title": "健康のために毎朝食べているのに…実は“糖分・塩分・添加物”が多すぎる要注意な朝食4選"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Melonpan.jpg",
+      "title": "Melonpan.jpg",
+      "creator": "Sakurai Midori",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Yogurt,_fruit,_granola_bowl_(34999358091).jpg",
+      "title": "Yogurt, fruit, granola bowl (34999358091).jpg",
+      "creator": "T.Tseng",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Fruit_and_Honey_French_Oatmeal_2.jpg",
+      "title": "Fruit and Honey French Oatmeal 2.jpg",
+      "creator": "Bajinra",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Granola_oatmeal_with_soymilk_flickr_user_daisybush.jpg",
+      "title": "Granola oatmeal with soymilk flickr user daisybush.jpg",
+      "creator": "daisybush",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Breakfast_Fruit_Oatmeal_(45842057685).jpg",
+      "title": "Breakfast Fruit Oatmeal (45842057685).jpg",
+      "creator": "Ella Olsson from Stockholm, Sweden",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Morning_meal_with_coffee_yogurt_bowl_and_water_in_a_cozy_cafe_setting.jpg",
+      "title": "Morning meal with coffee yogurt bowl and water in a cozy cafe setting.jpg",
+      "creator": "Shixart1985",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Yogurt_fruit_bowl.jpg",
+      "title": "Yogurt fruit bowl.jpg",
+      "creator": "Jumbocombo0811",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Grilling_Sausages_(Unsplash).jpg",
+      "title": "Grilling Sausages (Unsplash).jpg",
+      "creator": "The Digital Marketing Collaboration thedmcsa",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Sliced_cooked_ham.jpg",
+      "title": "Sliced cooked ham.jpg",
+      "creator": "Anna.Massini",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E3%83%A1%E3%83%AD%E3%83%B3%E3%83%91%E3%83%B3.JPG",
+      "title": "メロンパン.JPG",
+      "creator": "ja:User:Nnn",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Natto_TamagokakeGohan_04.jpg",
+      "title": "Natto TamagokakeGohan 04.jpg",
+      "creator": "ノボホショコロトソ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Miso_Soup_1.JPG",
+      "title": "Miso Soup 1.JPG",
+      "creator": "Brücke-Osteuropa",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gymnopedie-3.mp3",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "実は体に負担をかける\n要注意な朝食4選",
+      "lines": [
+        "健康や手軽さのために毎朝食べているのに、実は“糖分や塩分、添加物”が多すぎる要注意な朝食メニュー4選。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "朝食の盲点：空腹時の「隠れ糖質・脂質・添加物」に要注意",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Melonpan.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Melonpan.jpg",
+        "https://commons.wikimedia.org/wiki/File:Yogurt,_fruit,_granola_bowl_(34999358091).jpg"
+      ]
+    },
+    {
+      "label": "1つ目",
+      "headline": "【1つ目】甘い市販の\nフルーツグラノーラ",
+      "lines": [
+        "1つ目、甘くて食べやすい市販のフルーツグラノーラ。",
+        "食物繊維が豊富に見えますが、多くは砂糖や水あめ、植物油を絡めて焼き上げており、寝起きの空腹で食べると血糖値が急上昇しやすくなります。",
+        "朝に食べるなら、砂糖や油を使っていない「無糖のオートミール」に生の果物を添えるのが安心です。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "選び方：砂糖・植物油不使用の「無糖オートミール」＋生の果物",
+      "say": [
+        "1つ目、甘くて食べやすい市販のフルーツグラノーラ。",
+        "食物繊維が豊富に見えますが、多くは砂糖や水あめ、しょくぶつゆを絡めて焼き上げており、寝起きの空腹で食べると血糖値が急上昇しやすくなります。",
+        "朝に食べるなら、砂糖や油を使っていない「無糖のオートミール」に生の果物を添えるのが安心です。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Fruit_and_Honey_French_Oatmeal_2.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Fruit_and_Honey_French_Oatmeal_2.jpg",
+        "https://commons.wikimedia.org/wiki/File:Granola_oatmeal_with_soymilk_flickr_user_daisybush.jpg",
+        "https://commons.wikimedia.org/wiki/File:Breakfast_Fruit_Oatmeal_(45842057685).jpg"
+      ]
+    },
+    {
+      "label": "2つ目",
+      "headline": "【2つ目】加糖タイプの\n飲むヨーグルト・乳酸菌飲料",
+      "lines": [
+        "2つ目、甘い加糖タイプの飲むヨーグルトや乳酸菌飲料。",
+        "腸に良さそうですが、飲みやすくするためにジュース並みの砂糖や果糖ブドウ糖液糖が入っているものが少なくありません。毎日とるなら「無糖のプレーンヨーグルト」を選びましょう。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "選び方：原材料が「生乳のみ」の無糖プレーンヨーグルト",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Morning_meal_with_coffee_yogurt_bowl_and_water_in_a_cozy_cafe_setting.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Morning_meal_with_coffee_yogurt_bowl_and_water_in_a_cozy_cafe_setting.jpg",
+        "https://commons.wikimedia.org/wiki/File:Yogurt_fruit_bowl.jpg"
+      ]
+    },
+    {
+      "label": "3つ目",
+      "headline": "【3つ目】激安ウインナーや\nハムの「毎日食べ」",
+      "lines": [
+        "3つ目、安すぎるウインナーやハムを毎朝欠かさず食べること。",
+        "鮮やかなピンク色を保つ発色剤やリン酸塩、強い塩分が含まれるものが多いため、発色剤を使わない「無塩せき」と書かれた商品を選ぶか、さっとお湯でボイルしてから焼くだけで余分な添加物を減らせます。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "選び方：発色剤不使用の「無塩せき」表記、または下茹でして調理",
+      "say": [
+        "3つ目、安すぎるウインナーやハムを毎朝欠かさず食べること。",
+        "鮮やかなピンク色を保つ発色剤やりんさんえん、強い塩分が含まれるものが多いため、発色剤を使わない「むえんせき」と書かれた商品を選ぶか、さっとお湯でボイルしてから焼くだけで余分な添加物を減らせます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Grilling_Sausages_(Unsplash).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Grilling_Sausages_(Unsplash).jpg",
+        "https://commons.wikimedia.org/wiki/File:Sliced_cooked_ham.jpg"
+      ]
+    },
+    {
+      "label": "4つ目",
+      "headline": "【4つ目】菓子パン1個だけで\n済ませる朝食",
+      "lines": [
+        "4つ目、甘い菓子パン1個だけで朝食を済ませてしまうこと。",
+        "糖質と脂質ばかりでタンパク質が足りず、昼前に強いだるさや眠気を招く原因になります。温かいご飯に納豆や卵、具だくさんの味噌汁こそが、50代からの体を守る一番の朝ごはんです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "理想の和朝食：ご飯・納豆・卵・具だくさんの味噌汁",
+      "say": [],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:%E3%83%A1%E3%83%AD%E3%83%B3%E3%83%91%E3%83%B3.JPG",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:%E3%83%A1%E3%83%AD%E3%83%B3%E3%83%91%E3%83%B3.JPG",
+        "https://commons.wikimedia.org/wiki/File:Natto_TamagokakeGohan_04.jpg",
+        "https://commons.wikimedia.org/wiki/File:Miso_Soup_1.JPG"
+      ]
+    }
+  ]
+}

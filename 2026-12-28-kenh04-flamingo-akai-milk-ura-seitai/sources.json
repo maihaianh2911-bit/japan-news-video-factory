@@ -1,0 +1,319 @@
+{
+  "demo": false,
+  "duration_seconds": 69.6,
+  "release": {
+    "url": "",
+    "published": "2026-12-28",
+    "publisher": "鳥類生理学・フラミンゴ類カロテノイド代謝および素嚢乳研究記録",
+    "title": "優雅に見えるフラミンゴは生まれつき灰色やのに、子育てで「真っ赤なミルク」を吐き出して親まで白くなる衝撃の裏生態"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_ruber_in_the_Indianapolis_Zoo_-_June_2022_-_Sarah_Stierch_04.webm",
+      "title": "Phoenicopterus ruber in the Indianapolis Zoo - June 2022 - Sarah Stierch 04.webm",
+      "creator": "Missvain",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Flamingo_and_offspring.jpg",
+      "title": "Flamingo and offspring.jpg",
+      "creator": "Steve from washington, dc, usa",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:2022-05-21_IZLIV_SO%C4%8CE_Phoenicopterus_roseus_PLAMENEC.webm",
+      "title": "2022-05-21 IZLIV SOČE Phoenicopterus roseus PLAMENEC.webm",
+      "creator": "NaIzletuSi ™",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:2022-05-21_LAGUNSKA_RIBOGOJNICA_Phoenicopterus_roseus_PLAMENEC.webm",
+      "title": "2022-05-21 LAGUNSKA RIBOGOJNICA Phoenicopterus roseus PLAMENEC.webm",
+      "creator": "NaIzletuSi ™",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:043_Greater_flamingo_vocalizing_in_the_Camargue_during_mating_season_(slow_motion)_Video_by_Giles_Laurent.webm",
+      "title": "043 Greater flamingo vocalizing in the Camargue during mating season (slow motion) Video by Giles Laurent.webm",
+      "creator": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Chilean_Flamingo_Feeding.jpg",
+      "title": "Chilean Flamingo Feeding.jpg",
+      "creator": "Sanjay Acharya",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:2022-03-12_LAGUNSKA_RIBOGOJNICA_Phoenicopterus_roseus_PLAMENEC.webm",
+      "title": "2022-03-12 LAGUNSKA RIBOGOJNICA Phoenicopterus roseus PLAMENEC.webm",
+      "creator": "NaIzletuSi ™",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:046_Greater_flamingos_courtship_display_in_the_Camargue_during_mating_season_(normal_speed)_Video_by_Giles_Laurent.webm",
+      "title": "046 Greater flamingos courtship display in the Camargue during mating season (normal speed) Video by Giles Laurent.webm",
+      "creator": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:2022-03-12_LAGUNSKA_RIBOGOJNICA_Phoenicopterus_roseus_PLAMENEC_2.webm",
+      "title": "2022-03-12 LAGUNSKA RIBOGOJNICA Phoenicopterus roseus PLAMENEC 2.webm",
+      "creator": "NaIzletuSi ™",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:2022-05-21_LAGUNSKA_RIBOGOJNICA_Phoenicopterus_roseus_PLAMENEC_2.webm",
+      "title": "2022-05-21 LAGUNSKA RIBOGOJNICA Phoenicopterus roseus PLAMENEC 2.webm",
+      "creator": "NaIzletuSi ™",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%89%87%E8%B6%B3%E3%81%A7%E7%9D%A1%E7%9C%A0%E4%B8%AD%E3%81%AE%E3%83%95%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B4.jpg",
+      "title": "片足で睡眠中のフラミンゴ.jpg",
+      "creator": "投稿者本人",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:2022-05-21_IZLIV_SO%C4%8CE_Phoenicopterus_roseus_PLAMENEC.webm",
+      "title": "2022-05-21 IZLIV SOČE Phoenicopterus roseus PLAMENEC.webm",
+      "creator": "NaIzletuSi ™",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:2022-05-21_LAGUNSKA_RIBOGOJNICA_Phoenicopterus_roseus_PLAMENEC.webm",
+      "title": "2022-05-21 LAGUNSKA RIBOGOJNICA Phoenicopterus roseus PLAMENEC.webm",
+      "creator": "NaIzletuSi ™",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:044_Greater_flamingo_vocalizing_in_the_Camargue_during_mating_season_(normal_speed)_Video_by_Giles_Laurent.webm",
+      "title": "044 Greater flamingo vocalizing in the Camargue during mating season (normal speed) Video by Giles Laurent.webm",
+      "creator": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "fluffing-a-duck.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "生まれつき灰色",
+      "headline": "",
+      "lines": [
+        "フラミンゴは鮮やかなピンク色で優雅に見えるくせに、生まれた時はただの灰色のヒナです。",
+        "生まれつき赤い羽の遺伝子を1ミリも持っていません。",
+        "最初の見た目、完全にハトの親戚やん！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "フラミンゴはあざやかなピンクいろでゆうがにみえるくせに、うまれたときはただのはいいろのヒナです。",
+        "うまれつきあかいはねのいでんしをいちミリももっていません。",
+        "さいしょのみため、かんぜんにハトのしんせきやん！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_ruber_in_the_Indianapolis_Zoo_-_June_2022_-_Sarah_Stierch_04.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Phoenicopterus_ruber_in_the_Indianapolis_Zoo_-_June_2022_-_Sarah_Stierch_04.webm",
+        "https://commons.wikimedia.org/wiki/File:Flamingo_and_offspring.jpg"
+      ]
+    },
+    {
+      "label": "食べ物の色素",
+      "headline": "",
+      "lines": [
+        "あのド派手な色は、湖の赤い藻やプランクトンを毎日300グラム食べ続けた色素です。",
+        "動物園で普通のエサだけにすると、数か月で全身真っ白に色落ちしてしまいます。",
+        "食べへんかったらただの白い鳥に戻るんかい！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "あのドはでないろは、みずうみのあかいもやプランクトンをまいにちさんびゃくグラムたべつづけたしきそです。",
+        "どうぶつえんでふつうのエサだけにすると、すうかげつでぜんしんまっしろにいろおちしてしまいます。",
+        "たべへんかったらただのしろいとりにもどるんかい！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:2022-05-21_IZLIV_SO%C4%8CE_Phoenicopterus_roseus_PLAMENEC.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:2022-05-21_IZLIV_SO%C4%8CE_Phoenicopterus_roseus_PLAMENEC.webm",
+        "https://commons.wikimedia.org/wiki/File:2022-05-21_LAGUNSKA_RIBOGOJNICA_Phoenicopterus_roseus_PLAMENEC.webm"
+      ]
+    },
+    {
+      "label": "真っ赤なミルク",
+      "headline": "",
+      "lines": [
+        "さらにヤバいのが子育てで、喉の奥から血のように真っ赤なミルクを吐き出してヒナに飲ませます。",
+        "しかも母親だけでなく、父親まで同じ赤いミルクを出して2羽がかりで授乳します。",
+        "頭の上から赤い液体垂らすの、傍から見たら事件現場やろ！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "さらにヤバいのがこそだてで、のどのおくからちのようにまっかなミルクをはきだしてヒナにのませます。",
+        "しかもははおやだけでなく、ちちおやまでおなじあかいミルクをだしてにわがかりでじゅにゅうします。",
+        "あたまのうえからあかいえきたいたらすの、はたからみたらじけんげんばやろ！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:043_Greater_flamingo_vocalizing_in_the_Camargue_during_mating_season_(slow_motion)_Video_by_Giles_Laurent.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:043_Greater_flamingo_vocalizing_in_the_Camargue_during_mating_season_(slow_motion)_Video_by_Giles_Laurent.webm",
+        "https://commons.wikimedia.org/wiki/File:Chilean_Flamingo_Feeding.jpg",
+        "https://commons.wikimedia.org/wiki/File:2022-03-12_LAGUNSKA_RIBOGOJNICA_Phoenicopterus_roseus_PLAMENEC.webm"
+      ]
+    },
+    {
+      "label": "親が白く色落ち",
+      "headline": "",
+      "lines": [
+        "栄養と色素を全部ヒナに注ぎ込むため、育児が終わる頃には親の羽が白く色褪せてしまいます。",
+        "白っぽくなったフラミンゴは病気ではなく、全力で子育てをやり切った親の勲章です。",
+        "育児がハードすぎて親の色まで抜けるんかい！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "えいようとしきそをぜんぶヒナにそそぎこむため、いくじがおわるころにはおやのはねがしろくいろあせてしまいます。",
+        "しろっぽくなったフラミンゴはびょうきではなく、ぜんりょくでこそだてをやりきったおやのくんしょうです。",
+        "いくじがハードすぎておやのいろまでぬけるんかい！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:046_Greater_flamingos_courtship_display_in_the_Camargue_during_mating_season_(normal_speed)_Video_by_Giles_Laurent.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:046_Greater_flamingos_courtship_display_in_the_Camargue_during_mating_season_(normal_speed)_Video_by_Giles_Laurent.webm",
+        "https://commons.wikimedia.org/wiki/File:2022-03-12_LAGUNSKA_RIBOGOJNICA_Phoenicopterus_roseus_PLAMENEC_2.webm"
+      ]
+    },
+    {
+      "label": "片足立ちの省エネ",
+      "headline": "",
+      "lines": [
+        "ちなみに水温5度の冷たい湖で何時間も片足立ちしているのも、バランス自慢ではありません。",
+        "両足を水につけると体温が2倍奪われるため、片足を羽の中に収納して温めているのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ちなみにすいおんごどのつめたいみずうみでなんじかんもかたあしだちしているのも、バランスじまんではありません。",
+        "りょうあしをみずにつけるとたいおんがにばいうばわれるため、かたあしをはねのなかにしゅうのうしてあたためているのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:2022-05-21_LAGUNSKA_RIBOGOJNICA_Phoenicopterus_roseus_PLAMENEC_2.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:2022-05-21_LAGUNSKA_RIBOGOJNICA_Phoenicopterus_roseus_PLAMENEC_2.webm",
+        "https://commons.wikimedia.org/wiki/File:%E7%89%87%E8%B6%B3%E3%81%A7%E7%9D%A1%E7%9C%A0%E4%B8%AD%E3%81%AE%E3%83%95%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B4.jpg"
+      ]
+    },
+    {
+      "label": "筋肉ゼロで熟睡",
+      "headline": "",
+      "lines": [
+        "しかも足首の関節が自動でロックされる構造になっており、片足のまま筋肉を使わず熟睡できます。",
+        "標本にした死後でさえ、片足だけで体重4キロを支えて自立できるほどです。",
+        "優雅に見えて全身ほぼ気合と食事の色だけで生きとるやないか！"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しかもあしくびのかんせつがじどうでロックされるこうぞうになっており、かたあしのままきんにくをつかわずじゅくすいできます。",
+        "ひょうほんにしたしごでさえ、かたあしだけでたいじゅうよんキロをささえてじりつできるほどです。",
+        "ゆうがにみえてぜんしんほぼきあいとしょくじのいろだけでいきとるやないか！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:2022-05-21_IZLIV_SO%C4%8CE_Phoenicopterus_roseus_PLAMENEC.webm",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:2022-05-21_IZLIV_SO%C4%8CE_Phoenicopterus_roseus_PLAMENEC.webm",
+        "https://commons.wikimedia.org/wiki/File:2022-05-21_LAGUNSKA_RIBOGOJNICA_Phoenicopterus_roseus_PLAMENEC.webm",
+        "https://commons.wikimedia.org/wiki/File:044_Greater_flamingo_vocalizing_in_the_Camargue_during_mating_season_(normal_speed)_Video_by_Giles_Laurent.webm"
+      ]
+    }
+  ]
+}
