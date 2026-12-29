@@ -1,0 +1,18 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/chiri-pulse-discovery.mp3",
+  "results": [
+   {
+    "title": "chiri-pulse-discovery.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Kevin MacLeod / CC BY 3.0",
+    "description": "kept in the repository: stories/media/music/chiri-pulse-discovery.mp3",
+    "file": "1-1.mp3",
+    "seconds": null
+   }
+  ]
+ }
+]

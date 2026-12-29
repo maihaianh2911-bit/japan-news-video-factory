@@ -1,0 +1,103 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/kotoba-modern-rhodes.mp3",
+  "results": [
+   {
+    "title": "kotoba-modern-rhodes.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Kevin MacLeod / CC BY 3.0",
+    "description": "kept in the repository: stories/media/music/kotoba-modern-rhodes.mp3",
+    "file": "1-1.mp3",
+    "seconds": null
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "file:stories/media/2026-12-30-kenh13-kazoku-test-12s/shot_00.jpg",
+  "results": [
+   {
+    "title": "shot_00.jpg",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ画像",
+    "description": "kept in the repository: stories/media/2026-12-30-kenh13-kazoku-test-12s/shot_00.jpg",
+    "file": "2-1.jpg",
+    "width": 756,
+    "height": 1344
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "file:stories/media/2026-12-30-kenh13-kazoku-test-12s/shot_01.jpg",
+  "results": [
+   {
+    "title": "shot_01.jpg",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ画像",
+    "description": "kept in the repository: stories/media/2026-12-30-kenh13-kazoku-test-12s/shot_01.jpg",
+    "file": "3-1.jpg",
+    "width": 756,
+    "height": 1344
+   }
+  ]
+ },
+ {
+  "k": 4,
+  "query": "file:stories/media/2026-12-30-kenh13-kazoku-test-12s/shot_02.jpg",
+  "results": [
+   {
+    "title": "shot_02.jpg",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ画像",
+    "description": "kept in the repository: stories/media/2026-12-30-kenh13-kazoku-test-12s/shot_02.jpg",
+    "file": "4-1.jpg",
+    "width": 756,
+    "height": 1344
+   }
+  ]
+ },
+ {
+  "k": 5,
+  "query": "file:stories/media/2026-12-30-kenh13-kazoku-test-12s/shot_03.jpg",
+  "results": [
+   {
+    "title": "shot_03.jpg",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ画像",
+    "description": "kept in the repository: stories/media/2026-12-30-kenh13-kazoku-test-12s/shot_03.jpg",
+    "file": "5-1.jpg",
+    "width": 756,
+    "height": 1344
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "query": "file:stories/media/2026-12-30-kenh13-kazoku-test-12s/shot_04.jpg",
+  "results": [
+   {
+    "title": "shot_04.jpg",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ画像",
+    "description": "kept in the repository: stories/media/2026-12-30-kenh13-kazoku-test-12s/shot_04.jpg",
+    "file": "6-1.jpg",
+    "width": 756,
+    "height": 1344
+   }
+  ]
+ }
+]
