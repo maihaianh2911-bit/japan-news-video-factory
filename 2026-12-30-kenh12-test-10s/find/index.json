@@ -1,0 +1,69 @@
+[
+ {
+  "k": 1,
+  "query": "music:file:stories/media/music/kotoba-modern-rhodes.mp3",
+  "results": [
+   {
+    "title": "kotoba-modern-rhodes.mp3",
+    "page": "",
+    "license": "",
+    "license_url": "",
+    "artist": "Title: Modern Rhodes & Pluck Ambient (Original Procedural Synthesis)",
+    "description": "kept in the repository: stories/media/music/kotoba-modern-rhodes.mp3",
+    "file": "1-1.mp3",
+    "seconds": null
+   }
+  ]
+ },
+ {
+  "k": 2,
+  "query": "file:stories/media/assets/kotoba_book_base.jpg",
+  "results": [
+   {
+    "title": "kotoba_book_base.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ画像",
+    "description": "composed from other pictures: stories/media/assets/kotoba_book_base.jpg",
+    "file": "2-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 3,
+  "query": "file:stories/media/2026-12-30-kenh12-test-10s/shot_01.jpg",
+  "results": [
+   {
+    "title": "shot_01.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-30-kenh12-test-10s/shot_01.jpg",
+    "file": "3-1.jpg"
+   }
+  ]
+ },
+ {
+  "k": 4,
+  "query": "file:stories/media/2026-12-30-kenh12-test-10s/shot_02.jpg",
+  "results": [
+   {
+    "title": "shot_02.jpg",
+    "page": "",
+    "width": 1080,
+    "height": 1920,
+    "license": "",
+    "license_url": "",
+    "artist": "イメージ画像",
+    "description": "composed from other pictures: stories/media/2026-12-30-kenh12-test-10s/shot_02.jpg",
+    "file": "4-1.jpg"
+   }
+  ]
+ }
+]
