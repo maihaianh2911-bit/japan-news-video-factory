@@ -1,0 +1,181 @@
+{
+  "demo": false,
+  "duration_seconds": 47.84,
+  "release": {
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E9%81%B8%E7%B5%84",
+    "published": "2026-12-30",
+    "publisher": "国立国会図書館・Wikimedia Commons 幕末史料アーカイブ",
+    "title": "新選組 — 最強の剣客集団は、なぜたった6年で散ったのか（1863–1869）"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "01_hijikata_toshizo.jpg",
+      "creator": "田本研造撮影（1868年・箱館） / Public Domain (Wikimedia Commons)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "02_kondo_isami.jpg",
+      "creator": "幕末古写真（近藤勇肖像） / Public Domain (Wikimedia Commons)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "03_kyoto_hamaguri_nishikie.jpg",
+      "creator": "幕末京都・禁門の変錦絵 / Public Domain (Wikimedia Commons)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "06_kyoto_toba_3d_relief.jpg",
+      "creator": "国土地理院 数値標高モデル（DEM）・航空写真より立体地形図作成",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "04_toba_fushimi_nishikie.jpg",
+      "creator": "『山城国伏見下鳥羽合戦之図』LACMA蔵 / Public Domain (Wikimedia Commons)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "05_hakodate_nishikie.jpg",
+      "creator": "永島孟斎画『函館戦争の図』 / Public Domain (Wikimedia Commons)",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "最強の剣客集団は、\nなぜたった6年で散ったのか",
+      "lines": [
+        "幕末の京都を震え上がらせた最強の剣客集団・新選組は、なぜたった6年で散ったのか。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ばくまつのきょうとをふるえあがらせたさいきょうのけんかくしゅうだん、しんせんぐみは、なぜたったろくねんでちったのか。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "1863–1869",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "第一章",
+      "headline": "京都を染めた浅葱色の剣",
+      "lines": [
+        "1863年、武州多摩から上洛した近藤勇と土方歳三は、鉄の掟で浪士を束ねた。",
+        "池田屋事件ではわずか数人で討幕派を斬り伏せ、浅葱色の羽織は京の恐怖の象徴となる。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "せんはっぴゃくろくじゅうさんねん、ぶしゅうたまからじょうらくしたこんどういさみとひじかたとしぞうは、てつのおきてでろうしをたばねた。",
+        "いけだやじけんではわずかすうにんでとうばくはをきりふせ、あさぎいろのはおりはきょうのきょうふのしょうちょうとなる。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "1863年（文久3年）京都",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "立体地図",
+      "headline": "鳥羽・伏見の地形と砲火",
+      "lines": [
+        "だが1868年1月、京都南部の鳥羽・伏見で戦いのルールそのものが激変した。",
+        "三つの川に挟まれた狭い一本道で、新選組の刀を待ち受けていたのは薩長軍の最新大砲だった。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "だがせんはっぴゃくろくじゅうはちねんいちがつ、きょうとなんぶのとばふしみでたたかいのるーるそのものがげきへんした。",
+        "みっつのかわにはさまれたせまいいっぽんみちで、しんせんぐみのかたなをまちうけていたのはさっちょうぐんのさいしんたいほうだった。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "1868年1月 鳥羽・伏見",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "終焉",
+      "headline": "刀の時代の終わりと箱館",
+      "lines": [
+        "剣術では日本一でも、連発銃と大砲の弾幕の前には一歩も近づくことさえ許されない。",
+        "近藤勇が処刑された後も、土方歳三は北の大地・箱館まで戦い抜き、35歳で銃弾に散ったのである。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "けんじゅつではにほんいちでも、れんぱつじゅうとたいほうのだんまくのまえにはいっぽもちかづくことさえゆるされない。",
+        "こんどういさみがしょけいされたのちも、ひじかたとしぞうはきたのだいち、はこだてまでたたかいぬき、さんじゅうごさいでじゅうだんにちったのである。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "1868〜1869年 箱館・五稜郭",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    }
+  ]
+}
