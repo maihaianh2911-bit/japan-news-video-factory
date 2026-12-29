@@ -1464,6 +1464,66 @@ def probe_media(path: Path) -> dict:
     }
 
 
+def compute_frames_median_motion_l1(frames_rgb: list) -> float:
+    """Compute median consecutive-frame pixel L1 difference (`0..255` scale) across `frames_rgb` (PIL Images or arrays).
+
+    Using the MEDIAN across >= 3 consecutive `~0.4s` intervals rejects frozen photo-slideshows even when
+    a single cut or cross-dissolve spike occurs inside the window (`[0.1, 0.1, 18.0] -> median 0.10 < 1.2`).
+    """
+    import numpy as np
+
+    if len(frames_rgb) < 2:
+        return 0.0
+    small_arrs = []
+    for im in frames_rgb:
+        if hasattr(im, "convert"):
+            im_s = im.convert("RGB").resize((320, 180))
+            small_arrs.append(np.asarray(im_s, dtype=np.float32))
+        else:
+            small_arrs.append(np.asarray(im, dtype=np.float32))
+    diffs = [float(np.mean(np.abs(b - a))) for a, b in zip(small_arrs, small_arrs[1:])]
+    return float(statistics.median(diffs))
+
+
+def check_clip_has_real_motion(
+    video_path: Path,
+    abs_start: float,
+    abs_end: float,
+    work_dir: Path,
+    tag: str = "shot",
+    min_median_l1: float = 1.2,
+) -> float:
+    """Sample 4 frames `~0.35-0.45s` apart inside `[abs_start, abs_end]` and verify real live-action motion."""
+    from PIL import Image
+
+    span = max(0.35, abs_end - abs_start)
+    # Sample 4 interior timestamps (avoiding the exact boundary cut frames at 0% and 100%)
+    if span >= 1.5:
+        center = 0.5 * (abs_start + abs_end)
+        offsets = (-0.60, -0.20, 0.20, 0.60)
+        ts_list = [max(abs_start + 0.04, min(abs_end - 0.04, center + off)) for off in offsets]
+    else:
+        pcts = (0.14, 0.38, 0.62, 0.86)
+        ts_list = [abs_start + span * p for p in pcts]
+
+    mdir = work_dir / "motion_probe"
+    mdir.mkdir(parents=True, exist_ok=True)
+    imgs = []
+    for k, ts in enumerate(ts_list):
+        fp = mdir / f"{tag}_{k}.jpg"
+        extract_frame_jpg(video_path, ts, fp)
+        with Image.open(fp) as im:
+            imgs.append(im.convert("RGB").resize((320, 180)))
+    med_l1 = compute_frames_median_motion_l1(imgs)
+    if med_l1 < min_median_l1:
+        raise RuntimeError(
+            f"Live-Motion Guard FAILED on {tag} [{abs_start:.2f}s..{abs_end:.2f}s]: "
+            f"median inter-frame pixel motion L1={med_l1:.2f} < {min_median_l1:.2f} "
+            f"(frozen still image / photo-slideshow detected! Pick real moving live-action footage.)"
+        )
+    return round(med_l1, 3)
+
+
 def extract_frame_jpg(video_path: Path, timestamp_sec: float, out_jpg: Path) -> tuple[int, int]:
     """Extract a single auto-rotated frame at `timestamp_sec` and return its actual `(width, height)`."""
     from PIL import Image
@@ -2563,6 +2623,17 @@ def run_transcribe(
                 actual_w, actual_h = fw, fh
             frame_files.append(f_path)
 
+        # Sample 4 consecutive 0.45s frames near 35% of trimmed clip to flag static photo-slideshows early!
+        probe_base = t0 + trimmed_dur * 0.35
+        m_imgs = []
+        from PIL import Image as _PILImage
+        for mk in range(4):
+            mf = work / f"mprobe_{mk}.jpg"
+            extract_frame_jpg(raw_video, min(t1 - 0.05, probe_base + mk * 0.45), mf)
+            with _PILImage.open(mf) as mim:
+                m_imgs.append(mim.convert("RGB").resize((320, 180)))
+        clip_motion_l1 = round(compute_frames_median_motion_l1(m_imgs), 3)
+
         frames_jpg = out_dir / f"{job_id}_frames.jpg"
         build_inspection_contact_sheet(
             frame_paths=frame_files,
@@ -2574,8 +2645,8 @@ def run_transcribe(
         )
 
         # Also build a dense 48-frame 4x12 scene timeline sheet (`<job_id>_timeline.jpg`) for clips >= 45s
-        if trimmed_dur >= 45.0:
-            n_tl = 48 if trimmed_dur >= 180.0 else (36 if trimmed_dur >= 90.0 else 16)
+        if trimmed_dur >= 30.0:
+            n_tl = 48 if trimmed_dur >= 90.0 else 24
             tl_files: list[Path] = []
             tl_times: list[float] = []
             for k in range(n_tl):
@@ -2688,6 +2759,8 @@ def run_transcribe(
         "recommended_layout": "cinema_box" if actual_w > actual_h else "vertical_cover",
         "fps": meta["fps"],
         "has_audio": meta["has_audio"],
+        "sample_motion_l1": clip_motion_l1,
+        "is_live_action_sample": bool(clip_motion_l1 >= 1.2),
         "raw_duration_sec": raw_dur,
         "trim_start_sec": round(t0, 3),
         "trim_end_sec": round(t1, 3),
@@ -2851,6 +2924,22 @@ def run_render(raw_video: Path, spec_path: Path, out_dir: Path, job_id_override:
                 ambient_duck_pct=ambient_duck,
             )
             isolation_used = "narration_tts"
+
+        # 1b. Hard Live-Motion Guard: verify every sub-shot in `beats`/`clips` has real moving actors/camera!
+        motion_scores: list[float] = []
+        if not bool(spec.get("allow_static_stills", False)) and (spec.get("beats") or spec.get("clips")):
+            min_l1 = float(spec.get("min_motion_l1", 1.2))
+            for s_i, seg in enumerate(timeline.segments):
+                m_score = check_clip_has_real_motion(
+                    video_path=raw_video,
+                    abs_start=trim_start + seg.src_start,
+                    abs_end=trim_start + seg.src_end,
+                    work_dir=work,
+                    tag=f"seg{s_i:02d}",
+                    min_median_l1=min_l1,
+                )
+                motion_scores.append(m_score)
+            print(f"[motion-guard] PASSED all {len(motion_scores)} shots (median L1 scores: {motion_scores})", flush=True)
 
         # 2. Compute `mask_band` on `1080x1920` canvas & Subtitle Vertical Center `sub_cy`
         mask_band_canvas: tuple[int, int] | None = None
@@ -3103,6 +3192,7 @@ def run_render(raw_video: Path, spec_path: Path, out_dir: Path, job_id_override:
         "output_resolution": f"{CANVAS_W}x{CANVAS_H}",
         "output_duration_sec": out_meta["duration"],
         "subtitle_count": len(out_subtitles),
+        "shot_motion_l1_scores": motion_scores,
         "mp4_bytes": out_mp4.stat().st_size,
         "elapsed_sec": round(time.monotonic() - t_begin, 2),
     }

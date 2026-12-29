@@ -291,6 +291,26 @@ class ReupPipelineUnitTests(unittest.TestCase):
         norm_pcm = reup_pipeline.normalize_pcm_s16le_exact(raw_pcm)
         self.assertEqual(len(norm_pcm), len(raw_pcm))
 
+    def test_live_motion_guard_rejects_static_slideshow_even_with_single_cut_spike(self):
+        from PIL import Image
+        import numpy as np
+
+        # 3 frozen frames + 1 cut spike at the end -> median L1 must be ~0.0 (< 1.2) -> caught as static photo!
+        still_a = Image.fromarray(np.full((180, 320, 3), 80, dtype=np.uint8))
+        still_b = Image.fromarray(np.full((180, 320, 3), 200, dtype=np.uint8))
+        med_static = reup_pipeline.compute_frames_median_motion_l1([still_a, still_a, still_a, still_b])
+        self.assertLess(med_static, 0.5)
+
+        # 4 genuinely moving frames -> median L1 >> 1.2 -> passes Live-Motion Guard!
+        moving = []
+        for k in range(4):
+            arr = np.zeros((180, 320, 3), dtype=np.uint8)
+            x0 = 30 + k * 35
+            arr[40:150, x0:x0 + 90, :] = 220
+            moving.append(Image.fromarray(arr))
+        med_live = reup_pipeline.compute_frames_median_motion_l1(moving)
+        self.assertGreater(med_live, 10.0)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
