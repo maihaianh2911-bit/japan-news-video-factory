@@ -562,7 +562,11 @@ def check_cover_and_stills(
                                 )
                     # YuNet face-overlap guard on future renders (date >= 2026-12-30) when OpenCV face detector is available
                     story_date = str((story_data or {}).get("date") or "")
-                    if story_date >= "2026-12-30" and style_name in ("ura", "kotoba") and not sf.name.endswith(("01.jpg", "scene-01.jpg")):
+                    is_book_kotoba = style_name == "kotoba" and (
+                        str((story_data or {}).get("kicker") or "").strip().lower() in ("book", "心理の窓", "心の処方箋")
+                        or any("book_base" in str(q).lower() for q in ((story_data or {}).get("searches") or ()))
+                    )
+                    if story_date >= "2026-12-30" and style_name in ("ura", "kotoba") and not is_book_kotoba and not sf.name.endswith(("01.jpg", "scene-01.jpg")):
                         det_boxes = faces.find(im)
                         for fb in faces.main_faces(det_boxes or []):
                             fx_mid = 0.5 * (fb[0] + fb[2])
