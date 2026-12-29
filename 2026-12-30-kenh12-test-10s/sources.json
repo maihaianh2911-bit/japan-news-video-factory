@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 13.87,
+  "duration_seconds": 13.69,
   "release": {
     "url": "",
     "published": "2026-12-30",
@@ -31,6 +31,30 @@
       "license": "",
       "license_url": "",
       "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
     }
   ],
   "voice_credit": "AivisSpeech:まお",
@@ -42,7 +66,7 @@
   },
   "scenes": [
     {
-      "label": "本の表紙フック",
+      "label": "本の表紙フラッシュ＋静かな夕暮れの食卓",
       "headline": "",
       "lines": [
         "「うちはケンカしないから円満」と思う人ほど危険です。"
@@ -64,11 +88,12 @@
       "voice_roles": [],
       "image_url": "",
       "image_urls": [
+        "",
         ""
       ]
     },
     {
-      "label": "食卓のスマホと生返事",
+      "label": "食卓のスマホと生返事（2アングル連続カット）",
       "headline": "",
       "lines": [
         "夫がスマホを見ながら生返事をしても、妻は黙っています。"
@@ -90,11 +115,12 @@
       "voice_roles": [],
       "image_url": "",
       "image_urls": [
+        "",
         ""
       ]
     },
     {
-      "label": "台所の小さなため息",
+      "label": "暗転→台所の小さなため息（2アングル連続カット）",
       "headline": "",
       "lines": [
         "ただ静かに皿を下げ、台所で小さく息を吐くだけです。"
@@ -116,6 +142,7 @@
       "voice_roles": [],
       "image_url": "",
       "image_urls": [
+        "",
         ""
       ]
     }
