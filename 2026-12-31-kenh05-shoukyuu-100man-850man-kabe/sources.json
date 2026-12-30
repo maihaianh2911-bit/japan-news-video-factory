@@ -1,0 +1,347 @@
+{
+  "demo": false,
+  "duration_seconds": 75.46,
+  "release": {
+    "url": "",
+    "published": "2026-12-31",
+    "publisher": "国税庁 給与所得控除および所得税率表・全国健康保険協会（協会けんぽ）社会保険料率データ",
+    "title": "昇給100万円でも手取りが半分消える残酷な罠！会社員だけを狙い撃ちする「年収850万円の壁」と社会保険30％の算数"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_00.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_01.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_07.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_08.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_09.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_10.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_11.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_12.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_13.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_14.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "kagaku-scifi-tension.mp3",
+    "page": "",
+    "creator": "Kevin MacLeod / CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "昇給100万円なのに手取りが消える理由、会社員だけが陥る「年収850万円の罠」。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しょうきゅうひゃくまんえんなのにてどりがきえるりゆう、かいしゃいんだけがおちいるねんしゅうはっぴゃくごじゅうまんえんのわな。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "年収が800万円から900万円へ上がっても、残るお金は半分近く消えてしまう。",
+        "口座に振り込まれた手取りを見て、多くの会社員が言葉を失うのだ。"
+      ],
+      "visual": "photo",
+      "value": "1. 昇給しても半分が消える現実",
+      "evidence": "",
+      "say": [
+        "ねんしゅうがはっぴゃくまんえんからきゅうひゃくまんえんへあがっても、のこるおかねははんぶんちかくきえてしまう。",
+        "こうざにふりこまれたてどりをみて、おおくのかいしゃいんがことばをうしなうのだ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "日本の給与明細には、会社が裏で払う約15％の社会保険料が最初から載っていない。",
+        "本人負担と合わせれば、実は給料の約30％が税金より先に抜かれている。"
+      ],
+      "visual": "photo",
+      "value": "2. 明細に書かれない「裏の15％」",
+      "evidence": "",
+      "say": [
+        "にほんのきゅうよめいさいには、かいしゃがうらではらうやくじゅうごパーセントのしゃかいほけんりょうがさいしょからのっていない。",
+        "ほんにんふたんとあわせれば、じつはきゅうりょうのやくさんじゅっパーセントがぜいきんよりさきにぬかれている。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "さらに残酷なのが「年収850万円の壁」だ。",
+        "会社員の経費にあたる給与所得控除は、850万円を超えた瞬間に195万円で頭打ちになる。"
+      ],
+      "visual": "photo",
+      "value": "3. 会社員を阻む「年収850万円の壁」",
+      "evidence": "",
+      "say": [
+        "さらにざんこくなのが、ねんしゅうはっぴゃくごじゅうまんえんのかべだ。",
+        "かいしゃいんのけいひにあたるきゅうよしょとくこうじょは、はっぴゃくごじゅうまんえんをこえたしゅんかんにひゃくきゅうじゅうごまんえんであたまうちになる。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "そこから先は昇給分が丸ごと課税され、所得税23％と住民税10％が襲いかかる。",
+        "しかも年収910万円を超えれば、高校授業料の支援金約12万円まで打ち切られる。",
+        "夜遅くまで働いて昇給した人ほど、実質の手取りを二重に削り取られるのだ。"
+      ],
+      "visual": "photo",
+      "value": "4. 税金33％と支援金打ち切りの二重苦",
+      "evidence": "",
+      "say": [
+        "そこからさきはしょうきゅうぶんがまるごとかぜいされ、しょとくぜいにじゅうさんパーセントとじゅうみんぜいじゅっパーセントがおそいかかる。",
+        "しかもねんしゅうきゅうひゃくじゅうまんえんをこえれば、こうこうじゅぎょうりょうのしえんきんやくじゅうにまんえんまでうちきられる。",
+        "よるおそくまではたらいてしょうきゅうしたひとほど、じっしつのてどりをにじゅうにけずりとられるのだ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "一方で法人を持つ経営者は、事業に必要な支出を先に経費として差し引く。",
+        "そして最後に残った利益にだけ税金を払う仕組みになっている。"
+      ],
+      "visual": "photo",
+      "value": "5. 会社員と法人経営者の逆転構造",
+      "evidence": "",
+      "say": [
+        "いっぽうでほうじんをもつけいえいしゃは、じぎょうにひつようなししゅつをさきにけいひとしてさしひく。",
+        "そしてさいごにのこったりえきにだけぜいきんをはらうしくみになっている。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "稼いだ瞬間に抜かれる会社員と、使った残りに課税される経営者。",
+        "同じ100万円でも、立つ場所が違うだけで残る額は別世界なのである。",
+        "これが日本の税制の冷酷な現実だ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "かせいだしゅんかんにぬかれるかいしゃいんと、つかったのこりに、かぜいされるけいえいしゃ。",
+        "おなじひゃくまんえんでも、たつばしょがちがうだけでのこるがくはべっせかいなのである。",
+        "これがにほんのぜいせいのれいこくなげんじつだ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    }
+  ]
+}
