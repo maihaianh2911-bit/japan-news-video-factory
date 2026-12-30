@@ -31,6 +31,7 @@
    - **Reup 5**: **True Stories & Humanist Courtroom** (`実話・人情法廷ドラマ考察`)
    - **5 Khóa Kỹ Thuật Chống Trùng Lặp & Bản Quyền Reup**: ① **Beat-Locked frame-exact voice-to-shot sync** (`beats` khớp `0.000s` drift); ② **`<= 1/3` (`<= 33–35%`) tổng thời lượng nguồn**; ③ **Trộn micro-clips phi tuyến `<= 3.5s/shot`**; ④ **Tắt `100%` âm thanh gốc + Thuyết minh bình luận tiếng Nhật mới 100%** + BGM sạch; ⑤ **Hard `10×10`-tile Live-Motion Guard** (`check_clip_has_real_motion` chặn ảnh tĩnh giả video) + xuất bảng kiểm định **`_beats_qc.jpg`**.
 
-4. **Kiểm Định Bắt Buộc Trước Mọi Lần Push**:
+4. **Kiểm Định Bắt Buộc Trước Mọi Lần Push & Hệ Thống Kiểm Chứng `Tokyo Studio v6.0`**:
    - Tra [`DA-LAM.md`](DA-LAM.md) (cho 9 kênh Content) và [`DA-LAM-REUP.md`](DA-LAM-REUP.md) (cho 5 kênh Reup) để chống trùng đề tài 100%.
    - Luôn chạy `python -m news.custom stories/<slug>.json` + `python tools/video_issue_test.py` + `python tools/tiktok_preflight.py` (tích hợp tự động trong `post_render_gate.py`) đạt `100% PASS` trước khi `git push`.
+   - **Hệ Thống Giả Lập Khán Giả Nhật & Tự Hiệu Chuẩn `Tokyo Studio v6.0`**: Đọc [`docs/PHUONG-AN-TOKYO-STUDIO-V6.md`](docs/PHUONG-AN-TOKYO-STUDIO-V6.md), [`docs/SCORECARD-9-KENH.md`](docs/SCORECARD-9-KENH.md) & [`docs/CALIBRATION-MEMORY.json`](docs/CALIBRATION-MEMORY.json); dùng `tools/jp_panel_kit.py`, `tools/tokyo_studio_workflow.py` và `tools/side_by_side_qc.py` để chấm mù đa phương thức (`8` Khán giả Nhật cụ thể + Đạo diễn `黒田誠`) và xuất bảng duyệt 60 giây trước khi đăng bất kỳ lô 9 kênh nào.

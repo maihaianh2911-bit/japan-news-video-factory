@@ -376,6 +376,8 @@ jobs:
           python tools/phase2_test.py
           # 16:9 (1920x1080) Long-Form History Documentary Engine unit checks
           python tools/rekishi_test.py
+          # Tokyo Studio v6.0 Japanese Audience Panel, Calibration Memory & 60s QC Board checks
+          python tools/tokyo_studio_test.py
           [[ -f pictures/index.json ]] || python -m news.find stories/mau-boj.json pictures
           [[ -f pictures/index.json ]] || { echo "::error::renders/mau-boj/find is missing: the sample stills need its pictures"; exit 1; }
           python -m news.custom stories/mau-boj.json pictures

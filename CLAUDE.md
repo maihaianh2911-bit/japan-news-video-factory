@@ -65,10 +65,12 @@ Vận hành qua `.github/workflows/reup-video.yml`, `tools/reup_pipeline.py` và
    - Hai lệnh cấm vĩnh viễn trên mọi kênh: **① Cấm thanh tiến trình chia đoạn (`segmented progress bar`)**; **② Cấm tiếng nổ trầm SFX (`BOOM/HIT/PING`) và nhạc nền có tiếng tim đập (`heartbeat sub-bass`)**.
 2. **Quy Trình Kiểm Tra Lệnh Chuẩn**:
    ```powershell
-   # Kiểm tra kịch bản & toàn bộ cổng an toàn kênh Short (7 kênh) + Preflight v5.1:
+   # Kiểm tra kịch bản & toàn bộ cổng an toàn kênh Short (7 kênh) + Preflight v5.1 + Tokyo Studio v6.0:
    python -m news.custom stories/<slug>.json
    python tools/video_issue_test.py
    python tools/tiktok_preflight.py --dist dist --story stories/<slug>.json --caption captions/<slug>.txt
+   python tools/jp_panel_kit.py measure --dir <packet_dir>
+   python tools/side_by_side_qc.py --packets-dir <packets_dir> --out qc_board.png
 
    # Kiểm tra & dựng phim tài liệu lịch sử dài 16:9 (Long-01 / Long-02):
    python tools/rekishi_test.py

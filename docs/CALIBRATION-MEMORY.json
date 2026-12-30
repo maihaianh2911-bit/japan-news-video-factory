@@ -1,0 +1,280 @@
+{
+  "schema_version": "6.0",
+  "system_name": "Tokyo Studio v6.0 — Japanese Audience Simulator & Multimodal Calibration Engine",
+  "updated_at": "2026-12-31",
+  "pass_thresholds": {
+    "short_9x16": {
+      "median_overall_score_min": 7.8,
+      "director_score_min": 7.5,
+      "watch_past_3s_rate_min": 0.75,
+      "predicted_avg_watch_s_min": 18.0,
+      "organic_comment_or_save_rate_min": 0.4,
+      "max_ai_smell_score": 3.5,
+      "max_critical_audio_visual_flags": 0
+    },
+    "long_16x9": {
+      "median_overall_score_min": 8.0,
+      "director_score_min": 7.8,
+      "watch_past_15s_rate_min": 0.75,
+      "predicted_avg_watch_s_min": 120.0,
+      "organic_comment_or_save_rate_min": 0.45,
+      "max_ai_smell_score": 3.0,
+      "max_critical_audio_visual_flags": 0
+    }
+  },
+  "empirical_laws": [
+    {
+      "id": "LAW-01-AUDIO-NOISE-FLAG",
+      "source_batch": "batch_0_2026_12_30",
+      "channel": "K10",
+      "observation": "#436 Nintoku achieved #2 retention (14.67s avg, 11.5% full watch) yet stalled at 165 views with 0 likes because TikTok Quality Advisor flagged '背景のノイズを減らす' due to noisy dark drone BGM bed.",
+      "rule": "Any audible hiss/hum/drone competing with voice or Speech-to-Bed SNR < 14 dB or integrated loudness outside [-17.5, -12.0] LUFS is an automatic CRITICAL REJECT."
+    },
+    {
+      "id": "LAW-02-FRAME0-MOTION",
+      "source_batch": "batch_0_2026_12_30",
+      "channel": "K14",
+      "observation": "#440 Iwate plunged at 0:01 because map drag started at span[0]=0.16 (1.3s dead static freeze) and cross_section showed an unlabeled bare triangle.",
+      "rule": "Frame-0 visual motion (t=0.04s->0.60s pixel delta) MUST be >= 0.85 and all charts/cross-sections MUST carry native Japanese unit/peak labels."
+    },
+    {
+      "id": "LAW-03-MOBILE-35PCT-LEGIBILITY",
+      "source_batch": "batch_0_2026_12_30",
+      "channel": "K05",
+      "observation": "#435 850-man tax wall plunged at 0:02 (3.42s avg, 1.5% full) because cover text was tiny 50px floating in white void and law banner rendered white text on white background.",
+      "rule": "Headline must read instantly at 35% mobile thumbnail scale with high contrast (>= 70px cover or bold crimson pill); any washed-out or same-color text-on-background is CRITICAL REJECT."
+    },
+    {
+      "id": "LAW-04-SCENE1-CLUTTER-AND-GLOOM",
+      "source_batch": "batch_0_2026_12_30",
+      "channel": "K13",
+      "observation": "#439 Fuufu achieved 4.5% like rate (5 likes/111 views — strongest emotional resonance!) yet died at 3.15s avg (0.8% full) because Scene 1 stacked 3 colliding text blocks and all 16 scenes were murky dark.",
+      "rule": "Zero overlapping/triple-stacked text blocks in Scene 1; warm readable midtones (mean luma >= 95 for family/healing genres); protect emotional hook clarity in first 2.0s."
+    },
+    {
+      "id": "LAW-05-BLOAT-AND-WASHED-SUBS",
+      "source_batch": "batch_0_2026_12_30",
+      "channel": "K12",
+      "observation": "#438 Yasashii Hito stalled at 71 views / 5.30s avg (26% @ 0:03) due to a 3.8s static book opener, 50px washed subtitles with fade blink, and bloated 79s runtime.",
+      "rule": "Shorts must target 60-69s tight pacing, subtitles >= 60px with feathered contrast scrim, and zero static book/title holds > 2.2s."
+    },
+    {
+      "id": "LAW-06-NATIVE-CAPTION-CLEAN",
+      "source_batch": "batch_0_2026_12_30",
+      "channel": "K11",
+      "observation": "#437 World Map held 41% @ 0:03 (325 views) but leaked copy-pasted 'あなたの県では' caption from Japan prefecture template and slowed down mid-video.",
+      "rule": "Captions must match exact channel scope (zero 'あなたの県では' on world maps, zero credits.txt bot-text, 4-6 native JP hashtags + debate question)."
+    },
+    {
+      "id": "LAW-07-FACE-CONFLICT-WINNER",
+      "source_batch": "batch_0_2026_12_30",
+      "channel": "K01",
+      "observation": "#434 Koizumi 2005 led all 7 channels (1,064 views, 20.88s avg, 18.4% full, 55% @ 0:02, 11 likes, 3 saves, 2 shares, +1 follow) via instant close-up real face + red era badge + conflict hook + crisp voice.",
+      "rule": "Real human face / immediate visual subject + clear red anchor badge + conflict-first sentence at 0.0s is the proven retention baseline."
+    },
+    {
+      "id": "LAW-08-TTS-HOMOPHONE-AND-TYPO-GUARD",
+      "source_batch": "batch_0_2026_12_30_blind_backtest",
+      "channel": "ALL",
+      "observation": "Blind Japanese audio listen-back uncovered catastrophic TTS misreadings & typos missed by text checks: K10 0:05 '巨大墓だ'->'きょだいバカだ' (0 likes!), K01 0:24 '島村農水大臣'->'しまむらの薄い大臣' + typo '罷権', K14 0:21 '人口は約'->'じんこう はやく', K13 0:36 subtitle typo '無駄だ'->'無職だ'.",
+      "rule": "Every rendered MP4 MUST pass multimodal Japanese audio listen-back before upload; in kana 'say' fields, always separate particles before やく ('じんこうは、やく'), avoid ambiguous compound kanji ('巨大な墓だ'), and proofread every subtitle against script."
+    },
+    {
+      "id": "LAW-09-K12-VOICE-MATURITY",
+      "source_batch": "batch_0_2026_12_30_blind_backtest",
+      "channel": "K12",
+      "observation": "All 3 blind Japanese female personas (23F, 38F, 56F) + Director Kuroda flagged that high-pitched (~360Hz) anime-girl TTS clashed with mature adult human-relationship essays.",
+      "rule": "Verify voice warmth/maturity for K12 adult essays via multimodal Japanese audio review; avoid juvenile high-pitched squeak on serious adult psychology themes."
+    },
+    {
+      "id": "LAW-10-K05-ZERO-SUBTITLE-BLACKOUT",
+      "source_batch": "batch_0_2026_12_30_blind_backtest",
+      "channel": "K05",
+      "observation": "Blind audit caught >25s of missing spoken subtitles whenever chapter banners appeared on K05, blinding muted commuter viewers on Japanese trains.",
+      "rule": "Never suppress narration subtitles during section banners; keep core Yen/% figures visible for muted mobile viewers."
+    },
+    {
+      "id": "LAW-11-PCM-SNR05-GATE",
+      "source_batch": "batch_0_2026_12_30_blind_backtest",
+      "channel": "ALL",
+      "observation": "Calibrated 5th-percentile PCM Speech-to-Bed SNR cleanly separated old Cinema v5.0 noisy mixes (5.9-11.0 dB) from Cinema v5.1 Broadcast -14.5 LUFS (16.2 dB).",
+      "rule": "Objective preflight enforces SNR05 >= 13.0 dB alongside [-17.5, -12.0] LUFS and TP <= -0.5 dBTP."
+    }
+  ],
+  "persona_calibration": {
+    "sato_kenichi": {
+      "weight": 1.0,
+      "score_bias_offset": 0.0,
+      "notes": "Calibrated via 2026-12-30 blind multimodal backtest (mean_err=-1.23 across n=2)"
+    },
+    "takahashi_misaki": {
+      "weight": 1.0,
+      "score_bias_offset": 0.0,
+      "notes": "Calibrated via 2026-12-30 blind multimodal backtest (mean_err=+0.33 across n=3)"
+    },
+    "nakamura_shota": {
+      "weight": 1.0,
+      "score_bias_offset": 0.0,
+      "notes": "Calibrated via 2026-12-30 blind multimodal backtest (mean_err=-0.06 across n=3)"
+    },
+    "watanabe_kazuko": {
+      "weight": 1.0,
+      "score_bias_offset": 0.0,
+      "notes": "Calibrated via 2026-12-30 blind multimodal backtest (mean_err=-1.34 across n=2)"
+    },
+    "suzuki_hina": {
+      "weight": 1.0,
+      "score_bias_offset": 0.0,
+      "notes": "Calibrated via 2026-12-30 blind multimodal backtest (mean_err=-1.20 across n=2)"
+    },
+    "yamamoto_koji": {
+      "weight": 1.0,
+      "score_bias_offset": 0.0,
+      "notes": "Calibrated via 2026-12-30 blind multimodal backtest (mean_err=-0.85 across n=3)"
+    },
+    "kobayashi_naomi": {
+      "weight": 1.0,
+      "score_bias_offset": 0.0,
+      "notes": "Calibrated via 2026-12-30 blind multimodal backtest (mean_err=+0.36 across n=2)"
+    },
+    "tanaka_daisuke": {
+      "weight": 1.0,
+      "score_bias_offset": 0.0,
+      "notes": "Calibrated via 2026-12-30 blind multimodal backtest (mean_err=+0.42 across n=4)"
+    },
+    "director_kuroda": {
+      "weight": 1.35,
+      "score_bias_offset": 0.0,
+      "notes": "Technical/Editorial Multimodal Director"
+    }
+  },
+  "batches": [
+    {
+      "batch_id": "batch_0_2026_12_30",
+      "label": "Đợt 0 (Pre-v5.1 Baseline — 7 kênh Short đăng 30/12/2026)",
+      "engine_version": "Cinema v5.0",
+      "records": [
+        {
+          "issue": 434,
+          "channel": "K01",
+          "slug": "2026-12-31-kenh01-koizumi-2005-yusei-kaisan",
+          "views": 1064,
+          "avg_watch_s": 20.88,
+          "full_watch_pct": 18.4,
+          "hold_3s_pct": 55.0,
+          "likes": 11,
+          "comments": 0,
+          "shares": 2,
+          "saves": 3,
+          "follows": 1,
+          "quality_flags": []
+        },
+        {
+          "issue": 436,
+          "channel": "K10",
+          "slug": "2026-12-31-kenh10-nintoku-tennouryou-kinsokuchi",
+          "views": 165,
+          "avg_watch_s": 14.67,
+          "full_watch_pct": 11.5,
+          "hold_3s_pct": 35.0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "follows": 0,
+          "quality_flags": [
+            "背景のノイズを減らす"
+          ]
+        },
+        {
+          "issue": 437,
+          "channel": "K11",
+          "slug": "2026-12-31-kenh11-sekai-chizu-nihon-europe-russia",
+          "views": 325,
+          "avg_watch_s": 8.84,
+          "full_watch_pct": 3.6,
+          "hold_3s_pct": 41.0,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "follows": 0,
+          "quality_flags": []
+        },
+        {
+          "issue": 440,
+          "channel": "K14",
+          "slug": "2026-12-31-kenh14-iwate-1to3ken-kyodai-menseki",
+          "views": 126,
+          "avg_watch_s": 7.89,
+          "full_watch_pct": 3.2,
+          "hold_3s_pct": 28.0,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "follows": 0,
+          "quality_flags": []
+        },
+        {
+          "issue": 438,
+          "channel": "K12",
+          "slug": "2026-12-31-kenh12-yasashii-hito-totsuzen-inakunaru",
+          "views": 71,
+          "avg_watch_s": 5.3,
+          "full_watch_pct": 2.2,
+          "hold_3s_pct": 26.0,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "follows": 0,
+          "quality_flags": []
+        },
+        {
+          "issue": 435,
+          "channel": "K05",
+          "slug": "2026-12-31-kenh05-shoukyuu-100man-850man-kabe",
+          "views": 136,
+          "avg_watch_s": 3.42,
+          "full_watch_pct": 1.5,
+          "hold_3s_pct": 18.0,
+          "likes": 2,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "follows": 0,
+          "quality_flags": []
+        },
+        {
+          "issue": 439,
+          "channel": "K13",
+          "slug": "2026-12-31-kenh13-fuufu-tanin-nichijou-zatsudan",
+          "views": 111,
+          "avg_watch_s": 3.15,
+          "full_watch_pct": 0.8,
+          "hold_3s_pct": 16.0,
+          "likes": 5,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "follows": 0,
+          "quality_flags": []
+        }
+      ]
+    }
+  ],
+  "backtest_history": [
+    {
+      "date": "2026-12-31",
+      "batch_id": "batch_0_2026_12_30",
+      "mode": "100% Blind Multimodal (video.mp4 frames+audio + cover + script + caption)",
+      "spearman_rho_score_vs_retention": 0.8214,
+      "spearman_rho_watch_vs_retention": 0.75,
+      "top1_hit": true,
+      "flaw_recall_pct": 100.0,
+      "avg_watch_mae_s": 3.88,
+      "hold_3s_mae_pct": 15.6
+    }
+  ]
+}

@@ -46,6 +46,7 @@ Hệ thống sản xuất tự động **14 Kênh Video Nhật Bản** chuẩn *
 3. [`docs/BO-LUAT-KICH-BAN-14-KENH-V4.md`](docs/BO-LUAT-KICH-BAN-14-KENH-V4.md) — Bộ luật kịch bản `Cinema v5.0`.
 4. [`docs/BO-LUAT-HINH-ANH-14-KENH-V4.md`](docs/BO-LUAT-HINH-ANH-14-KENH-V4.md) — Bộ luật hình ảnh, camera `warpAffine` & Safe-Zone `Cinema v5.0`.
 5. [`DA-LAM.md`](DA-LAM.md) & [`DA-LAM-REUP.md`](DA-LAM-REUP.md) — Sổ đối soát chống trùng đề tài.
+6. [`docs/PHUONG-AN-TOKYO-STUDIO-V6.md`](docs/PHUONG-AN-TOKYO-STUDIO-V6.md), [`docs/SCORECARD-9-KENH.md`](docs/SCORECARD-9-KENH.md) & [`docs/CALIBRATION-MEMORY.json`](docs/CALIBRATION-MEMORY.json) — Hệ thống giả lập **8 Khán giả Nhật + Đạo diễn `黒田誠`** (`tools/jp_panel_kit.py`, `tools/tokyo_studio_workflow.py`, `tools/side_by_side_qc.py`).
 
 ---
 
