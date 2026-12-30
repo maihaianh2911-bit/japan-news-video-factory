@@ -1,0 +1,358 @@
+{
+  "demo": false,
+  "duration_seconds": 70.59,
+  "release": {
+    "url": "",
+    "published": "2026-12-31",
+    "publisher": "家族社会学・熟年夫婦の日常会話（呼びかけへの応答）と関係満足度に関する調査",
+    "title": "長年連れ添った夫婦が同じ家で「他人」になる本当の分岐点…意味のない日常の雑談に隠された心の合図"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "shot_00.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_01.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_07.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_08.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_09.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_10.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_11.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_12.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_13.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_14.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_15.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "kotoba-modern-rhodes.mp3",
+    "page": "",
+    "creator": "Title: Modern Rhodes & Pluck Ambient (Original Procedural Synthesis)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "長年連れ添った夫婦が同じ家で「他人」になるのは、大きな喧嘩をした日ではない。",
+        "本当の分かれ道は、もっと静かな日常の中に潜んでいる。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ながねんつれそったふうふがおなじいえでたにんになるのは、おおきなけんかをしたひではない。",
+        "ほんとうのわかれみちは、もっとしずかなにちじょうのなかにひそんでいる。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "すれ違いは、どうでもいい日常の雑談をしなくなった瞬間から始まる。",
+        "「駅前のパン屋が閉まっていた」「庭の花が少し咲いた」。",
+        "そんな何気ない一言には、「今日を共有したい」という合図が込められている。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "すれちがいは、どうでもいいにちじょうのざつだんをしなくなったしゅんかんからはじまる。",
+        "えきまえのパンやがしまっていた、にわのはながすこしさいた。",
+        "そんななにげないひとことには、きょうをきょうゆうしたい、というあいずがこめられている。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "ところが相手がスマホを見たまま、「それで？用件は何？」と切り捨ててしまう。",
+        "その瞬間、話しかけた側は静かに心の扉を閉ざすのだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ところがあいてがスマホをみたまま、それで、ようけんはなに、ときりすててしまう。",
+        "そのしゅんかん、はなしかけたがわはしずかにこころのとびらをとざすのだ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "一度や二度なら、笑って受け流せるかもしれない。",
+        "だが10年積み重なると、「この人に話しても無駄だ」という諦めに変わる。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "いちどやにどなら、わらってうけながせるかもしれない。",
+        "だがじゅうねんつみかさなると、このひとにはなしてもむだだ、というあきらめにかわる。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "やがて食卓にはテレビの音だけが流れ、必要な連絡しか交わさなくなる。",
+        "子どもが巣立ったあと、家に残るのは重たい沈黙だけだ。",
+        "同じ屋根の下にいながら、二人の心は何キロも離れてしまうのである。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "やがてしょくたくにはテレビのおとだけがながれ、ひつようなれんらくしかかわさなくなる。",
+        "こどもがすだったあと、いえにのこるのはおもたいちんもくだけだ。",
+        "おなじやねのしたにいながら、ふたりのこころはなんキロもはなれてしまうのである。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "一方でいくつになっても仲が良い夫婦は、小さな雑談を決して笑わない。",
+        "手を止めて顔を上げ、「そうか」と穏やかに耳を傾ける。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "いっぽうでいくつになってもなかがよいふうふは、ちいさなざつだんをけっしてわらわない。",
+        "てをとめてかおをあげ、そうか、とおだやかにみみをかたむける。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "最後に二人をつなぎ止めるのは、立派な正論ではない。",
+        "意味のない話を顔を上げて聞けるかどうか、夫婦の温度はその数秒で決まるのだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "さいごにふたりをつなぎとめるのは、りっぱなせいろんではない。",
+        "いみのないはなしをかおをあげてきけるかどうか、ふうふのおんどはそのすうびょうできまるのだ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    }
+  ]
+}
