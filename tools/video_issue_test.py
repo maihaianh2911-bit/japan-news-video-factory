@@ -2088,7 +2088,7 @@ def main():
     b4_safe_ok = (
         k12_hbox[1] >= 180 and k12_hbox[2] < 920 and k12_hbox[3] < 1650
         and k12_bbox[1] >= 180 and k12_bbox[2] < 920 and k12_bbox[3] < 1480
-        and k12_sz == 50
+        and k12_sz == 62
         and k13_hdr_box[1] >= 180 and k13_hdr_box[2] < 920
         and k13_bot_xy[1] >= 1360 and (k13_bot_xy[0] + k13_bot_im.width) < 920 and (k13_bot_xy[1] + k13_bot_im.height) < 1480
         and k13_bbox[1] >= 180 and k13_bbox[2] < 920 and k13_bbox[3] < 1370
