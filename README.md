@@ -26,8 +26,8 @@ Hệ thống sản xuất tự động **14 Kênh Video Nhật Bản** chuẩn *
 
 | Kênh | Định vị nội dung | Style Engine | Giọng đọc | Hồ sơ & 30 Chủ đề |
 | :---: | :--- | :---: | :--- | :--- |
-| **K08 (`Long-01`)** | Bước ngoặt Lịch sử Nhật Bản (`8分でわかる日本史`) | `rekishi` (`theme: "nihonshi"`) | `VOICEVOX:青山龍星` (`~360 chữ/phút`) | [`docs/KENH-LONG-01-NIHONSHI.md`](docs/KENH-LONG-01-NIHONSHI.md) |
-| **K06 (`Long-02`)** | Đại chiến & Đế chế Thế giới sụp đổ (`8分でわかる世界史`) | `rekishi` (`theme: "sekaishi"`) | `aivis:まお/おちつき` (`~355 chữ/phút`) | [`docs/KENH-LONG-02-SEKAISHI.md`](docs/KENH-LONG-02-SEKAISHI.md) |
+| **K08 (`Long-01`)** | Bước ngoặt Lịch sử Nhật Bản (`8分でわかる日本史`) | `rekishi` (`theme: "nihonshi"`) | `aivis:阿井田 茂/Calm` (`1.04x`) | [`docs/KENH-LONG-01-NIHONSHI.md`](docs/KENH-LONG-01-NIHONSHI.md) |
+| **K06 (`Long-02`)** | Đại chiến & Đế chế Thế giới sụp đổ (`8分でわかる世界史`) | `rekishi` (`theme: "sekaishi"`) | `aivis:Shinjou Tomoharu/ノーマル` (`1.05x`) | [`docs/KENH-LONG-02-SEKAISHI.md`](docs/KENH-LONG-02-SEKAISHI.md) |
 
 ### C. 5 Kênh Reup Bình Luận Khóa Phách Video (`K02, K03, K04, K07, K09` · `9:16` · `.github/workflows/reup-video.yml`)
 

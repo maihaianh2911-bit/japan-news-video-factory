@@ -2,7 +2,7 @@
   "stage": "render",
   "issue": 442,
   "style": "rekishi",
-  "speaker": "aivis:まお/おちつき",
+  "speaker": "aivis:Shinjou Tomoharu/ノーマル",
   "title": "秦の滅亡 — なぜ中国史上初の統一王朝「秦」は、わずか15年で滅び去ったのか（紀元前221–206）",
   "masthead": "秦帝国の滅亡",
   "kicker": "帝国興亡アーカイブ",
@@ -10,9 +10,9 @@
   "source": "司馬遷『史記』秦始皇本紀・陳渉世家・睡虎地秦簡考古学アーカイブ",
   "voice": 2.4,
   "pace": {
-    "speed": 1.29,
-    "line_pause": 0.28,
-    "scene_pause": 0.08
+    "speed": 1.05,
+    "line_pause": 0.45,
+    "scene_pause": 0.55
   },
   "fx": {
     "face": true
@@ -92,7 +92,7 @@
   ],
   "music": {
     "pick": "1-1",
-    "volume": 0.24
+    "volume": 0.16
   },
   "scenes": [
     {
@@ -527,12 +527,11 @@
           ]
         },
         {
-          "pick": "12-1",
+          "pick": "11-3",
           "move": "push-in",
-          "fit": "contain",
           "focus": [
             0.5,
-            0.5
+            0.46
           ]
         },
         {
@@ -797,11 +796,11 @@
           ]
         },
         {
-          "pick": "15-1",
+          "pick": "7-2",
           "move": "push-in",
           "focus": [
-            0.35,
-            0.35
+            0.5,
+            0.45
           ]
         },
         {
@@ -1179,11 +1178,11 @@
           ]
         },
         {
-          "pick": "23-1",
+          "pick": "32-3",
           "move": "pull-back",
           "focus": [
             0.5,
-            0.45
+            0.42
           ]
         }
       ],

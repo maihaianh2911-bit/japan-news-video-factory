@@ -2,7 +2,7 @@
   "stage": "render",
   "issue": 441,
   "style": "rekishi",
-  "speaker": "",
+  "speaker": "aivis:阿井田 茂/Calm",
   "title": "西南戦争 — 明治を創った英雄・西郷隆盛と最強の薩摩士族3万人は、なぜ農民の徴兵軍に7か月で壊滅したのか（1877）",
   "masthead": "西南戦争",
   "kicker": "近代日本史",
@@ -10,9 +10,9 @@
   "source": "国立国会図書館デジタルコレクション・防衛研究所戦史史料・熊本城および田原坂資料館記録",
   "voice": 2.4,
   "pace": {
-    "speed": 1.14,
-    "line_pause": 0.28,
-    "scene_pause": 0.08
+    "speed": 1.04,
+    "line_pause": 0.45,
+    "scene_pause": 0.55
   },
   "fx": {
     "face": true
@@ -91,7 +91,7 @@
   ],
   "music": {
     "pick": "1-1",
-    "volume": 0.24
+    "volume": 0.16
   },
   "scenes": [
     {

@@ -152,8 +152,100 @@ def request(path, *, params=None, data=None):
         return response.read()
 
 
-SPEAKER, STYLE = "青山龍星", "ノーマル"   # default flagship narrator; "aivis:<name>/<style>" selects AivisSpeech 1.3.1
+SPEAKER, STYLE = "青山龍星", "ノーマル"   # default Short narrator; "aivis:<name>/<style>" selects AivisSpeech 1.3.1
 KOSHITSU_BARITONE_B_CANDIDATES = (("麒ヶ島宗麟", "ノーマル"), ("剣崎雌雄", "ノーマル"), ("玄野武宏", "ノーマル"))
+
+# Selective rare/historical proper-noun reading overrides for 16:9 `rekishi` documentaries on AivisSpeech
+# (Style-Bert-VITS2): keeps 95%+ of each sentence in natural Kanji+Kana so DeBERTa generates authentic human
+# documentary prosody while preventing pyopenjtalk from misreading rare historical compounds (e.g. 徴兵軍 -> ちょうへいぐん).
+REKISHI_AIVIS_RARE_READINGS: tuple[tuple[str, str], ...] = tuple(
+    sorted(
+        {
+            "睡虎地秦簡": "すいこちしんかん",
+            "焚書坑儒": "ふんしょこうじゅ",
+            "指鹿為馬": "しろくいば",
+            "破釜沈船": "はふちんせん",
+            "二世皇帝": "にせいこうてい",
+            "始皇帝陵": "しこうていりょう",
+            "秩禄処分": "ちつろくしょぶん",
+            "大久保利通": "おおくぼとしみち",
+            "篠原国幹": "しのはらくにもと",
+            "西郷隆盛": "さいごうたかもり",
+            "桐野利秋": "きりのとしあき",
+            "村田新八": "むらたしんぱち",
+            "別府晋介": "べっぷしんすけ",
+            "乃木希典": "のぎまれすけ",
+            "山縣有朋": "やまがたありとも",
+            "川路利良": "かわじとしよし",
+            "土方歳三": "ひじかたとしぞう",
+            "武者返し": "むしゃがえし",
+            "熊本鎮台": "くまもとちんだい",
+            "東京鎮台": "とうきょうちんだい",
+            "鳥羽・伏見": "とば・ふしみ",
+            "戊辰戦争": "ぼしんせんそう",
+            "西南戦争": "せいなんせんそう",
+            "徴兵軍": "ちょうへいぐん",
+            "徴兵令": "ちょうへいれい",
+            "廃刀令": "はいとうれい",
+            "田原坂": "たばるざか",
+            "谷干城": "たにたてき",
+            "抜刀隊": "ばっとうたい",
+            "私学校": "しがっこう",
+            "近衛兵": "このえへい",
+            "神風連": "しんぷうれん",
+            "可愛岳": "えのだけ",
+            "新選組": "しんせんぐみ",
+            "近藤勇": "こんどういさみ",
+            "五稜郭": "ごりょうかく",
+            "大沢郷": "だいたくごう",
+            "阿房宮": "あぼうきゅう",
+            "兵馬俑": "へいばよう",
+            "秦直道": "しんちょくどう",
+            "函谷関": "かんこくかん",
+            "法三章": "ほうさんしょう",
+            "旧六国": "きゅうりっこく",
+            "家禄": "かろく",
+            "下野": "げや",
+            "城山": "しろやま",
+            "陳勝": "ちんしょう",
+            "呉広": "ごこう",
+            "漁陽": "ぎょよう",
+            "焚書": "ふんしょ",
+            "霊渠": "れいきょ",
+            "鉅鹿": "きょろく",
+            "咸陽": "かんよう",
+            "関中": "かんちゅう",
+            "武関": "ぶかん",
+            "趙高": "ちょうこう",
+            "李斯": "りし",
+            "胡亥": "こがい",
+            "扶蘇": "ふそ",
+            "蒙恬": "もうてん",
+            "章邯": "しょうかん",
+            "子嬰": "しえい",
+            "項羽": "こうう",
+            "劉邦": "りゅうほう",
+            "蕭何": "しょうか",
+            "匈奴": "きょうど",
+            "南越": "なんえつ",
+            "傀儡": "かいらい",
+            "宦官": "かんがん",
+            "組紐": "くみひも",
+        }.items(),
+        key=lambda kv: len(kv[0]),
+        reverse=True,
+    )
+)
+
+
+def _rekishi_aivis_spoken(line: str, fallback_say: str = "") -> str:
+    text = (line or "").strip()
+    if not text:
+        return fallback_say
+    for kanji, reading in REKISHI_AIVIS_RARE_READINGS:
+        if kanji in text:
+            text = text.replace(kanji, reading)
+    return text
 
 
 def resolve_koshitsu_role_voice(role: str, speakers_cache=None) -> tuple[str, str]:
@@ -418,6 +510,7 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
             ids[v_key] = speaker_id_for(v_key[0], v_key[1], speakers_list)
         return ids[v_key]
 
+    is_rekishi_doc = len(chapter_leads) > 0
     captions = []
     intervals = []
     position = 0.0
@@ -453,22 +546,33 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
                     output.writeframesraw(frames)
                     times = None
                 else:
-                    spoken = beat.say[index] if beat.say else line
+                    if is_rekishi_doc and use_aivis:
+                        raw_say = beat.say[index] if beat.say and index < len(beat.say) else ""
+                        spoken = _rekishi_aivis_spoken(line, raw_say)
+                    else:
+                        spoken = beat.say[index] if beat.say else line
                     is_punch_line = index < len(b_punch) and bool(b_punch[index])
                     query = json.loads(request("/audio_query", params={"text": spoken, "speaker": speaker},
                                                data=b""))
-                    if warm:
+                    if is_rekishi_doc:
+                        # NHK documentary ma (間): full human comma breathing (0.96) & pure native Style-Bert-VITS2
+                        # neural waveform (pitchScale=0.0, intonationScale=1.0 avoids PyWorld vocoder artifacts).
+                        q_spd = max(1.00, speed * 0.98) if index in beat.quotes else speed
+                        query.update(speedScale=q_spd, pitchScale=0.0, intonationScale=1.0,
+                                     prePhonemeLength=0.08, postPhonemeLength=0.14,
+                                     pauseLengthScale=0.96, outputSamplingRate=rate, outputStereo=False)
+                    elif warm:
                         query.update(speedScale=speed, pitchScale=-0.015, intonationScale=1.08,
                                      prePhonemeLength=0.07, postPhonemeLength=0.12,
                                      pauseLengthScale=0.80, outputSamplingRate=rate, outputStereo=False)
                     elif is_punch_line:
                         # Comedic ma (間): distinct pre-beat + expressive intonation without turning into rushed 1.31x chatter
                         p_spd = min(1.22, speed * 1.03) if speed <= 1.20 else min(1.34, speed * 1.04)
-                        query.update(speedScale=p_spd, intonationScale=1.18,
+                        query.update(speedScale=p_spd, intonationScale=1.0 if use_aivis else 1.18,
                                      prePhonemeLength=0.16, postPhonemeLength=0.22,
                                      pauseLengthScale=0.76, outputSamplingRate=rate, outputStereo=False)
                     elif index in beat.quotes:
-                        query.update(speedScale=max(1.04, speed * 0.96), intonationScale=1.10,
+                        query.update(speedScale=max(1.04, speed * 0.96), intonationScale=1.0 if use_aivis else 1.10,
                                      prePhonemeLength=0.09, postPhonemeLength=0.14,
                                      pauseLengthScale=0.82, outputSamplingRate=rate, outputStereo=False)
                     else:

@@ -164,7 +164,7 @@ jobs:
             # a story with picture effects ("fx") or display-font frames gets libraries and display fonts
             if [[ "$STAGE" == "render" ]] && python -c "import json,sys; d=json.load(open(sys.argv[1], encoding='utf-8')); sys.exit(0 if any((d.get('fx') or {}).values()) or d.get('style') in ('neon','chiri','edo','yasei','okane','ura','shoku','jinja','misuteri','tabi','jintai','2ch','kiroku','kagaku','magazine','story','kotoba','otona','showa_cinema','koshitsu','rekishi') else 1)" "stories/$STORY.json"; then echo "fx=yes" >> "$GITHUB_OUTPUT"; fi
             if [[ "$STAGE" == "render" ]] && python -c "import json,sys; sys.exit(0 if json.load(open(sys.argv[1], encoding='utf-8')).get('style') in ('chiri','rekishi') else 1)" "stories/$STORY.json"; then echo "chiri=yes" >> "$GITHUB_OUTPUT"; fi
-            if [[ "$STAGE" == "render" ]] && python -c "import json,sys; d=json.load(open(sys.argv[1], encoding='utf-8')); sp=str(d.get('speaker') or '').strip().lower(); th=str((d.get('rekishi') or {}).get('theme') or '').strip().lower(); sys.exit(0 if sp.startswith('aivis') or (d.get('style')=='rekishi' and th=='sekaishi' and not sp) else 1)" "stories/$STORY.json"; then echo "aivis=yes" >> "$GITHUB_OUTPUT"; fi
+            if [[ "$STAGE" == "render" ]] && python -c "import json,sys; d=json.load(open(sys.argv[1], encoding='utf-8')); sp=str(d.get('speaker') or '').strip().lower(); sys.exit(0 if sp.startswith('aivis') or (d.get('style')=='rekishi' and not sp) else 1)" "stories/$STORY.json"; then echo "aivis=yes" >> "$GITHUB_OUTPUT"; fi
           fi
           # the offline check draws the sample with every effect on (tools/fx_test.py)
           if [[ "$MODE" == "check" ]]; then echo "fx=yes" >> "$GITHUB_OUTPUT"; fi
@@ -516,8 +516,10 @@ jobs:
           path: |
             ~/.cache/aivisspeech-1.3.1
             ~/.local/share/AivisSpeech-Engine
-          key: aivisspeech-linux-x64-1.3.1-mao-v1
-      - name: Start AivisSpeech female voice engine (Channel 12)
+          key: aivisspeech-linux-x64-1.3.1-narrators-v2
+          restore-keys: |
+            aivisspeech-linux-x64-1.3.1-
+      - name: Start AivisSpeech voice engine (K12 まお + K08 阿井田 茂 + K06 Shinjou Tomoharu)
         if: steps.plan.outputs.aivis == 'yes'
         run: |
           export XDG_DATA_HOME="$HOME/.local/share"
@@ -542,16 +544,33 @@ jobs:
               python3 -m zipfile -e "${RUNNER_TEMP:-/tmp}/$part" "$AV_DATA"
               rm -f "${RUNNER_TEMP:-/tmp}/$part"
             done
-            # Remove Windows path cache so AivisSpeech scans Linux .aivmx paths cleanly on boot
             rm -f "$AV_DATA/aivm_infos_cache.json"
           elif grep -q 'C:\\' "$AV_DATA/aivm_infos_cache.json" 2>/dev/null; then
             rm -f "$AV_DATA/aivm_infos_cache.json"
           fi
+          # Ensure mature documentary male narrators (Mẫu 1: 阿井田 茂 & Mẫu 2: Shinjou Tomoharu) sit beside まお
+          EXISTING_AIVMX=$(find "$AV_DATA" -name "*.aivmx" 2>/dev/null | head -n1 || true)
+          MODELS_DIR="${EXISTING_AIVMX:+$(dirname "$EXISTING_AIVMX")}"
+          MODELS_DIR="${MODELS_DIR:-$AV_DATA/Models}"
+          mkdir -p "$MODELS_DIR"
+          ADDED_NARRATOR=""
+          for UUID in 47e53151-a378-46f3-abee-ce13aa07feb1 098d4e66-2faf-4a00-889c-a1d2f05bde78; do
+            if [[ ! -s "$MODELS_DIR/$UUID.aivmx" ]]; then
+              curl -fsSL --retry 4 --retry-delay 5 --max-time 300 \
+                -o "$MODELS_DIR/$UUID.aivmx.part" \
+                "https://api.aivis-project.com/v1/aivm-models/$UUID/download?model_type=AIVMX"
+              mv "$MODELS_DIR/$UUID.aivmx.part" "$MODELS_DIR/$UUID.aivmx"
+              ADDED_NARRATOR=yes
+            fi
+          done
+          if [[ -n "$ADDED_NARRATOR" ]]; then
+            find "$AV_DATA" -name "aivm_infos_cache.json" -delete 2>/dev/null || true
+          fi
           RUNNER_TRACKING_ID="" XDG_DATA_HOME="$XDG_DATA_HOME" nohup "$AV_BIN" --host 127.0.0.1 --port 10101 \
             </dev/null >"${RUNNER_TEMP:-/tmp}/aivisspeech.log" 2>&1 &
-          for attempt in $(seq 1 75); do
-            if curl --fail --silent --max-time 5 http://127.0.0.1:10101/speakers | grep -q 'まお'; then
-              echo "AivisSpeech 1.3.1 ready with speaker まお on 127.0.0.1:10101"
+          for attempt in $(seq 1 90); do
+            if curl --fail --silent --max-time 5 http://127.0.0.1:10101/speakers | python3 -c "import json,sys; names={s.get('name','') for s in json.load(sys.stdin)}; sys.exit(0 if {'まお','阿井田 茂','Shinjou Tomoharu'}.issubset(names) else 1)" 2>/dev/null; then
+              echo "AivisSpeech 1.3.1 ready with まお, 阿井田 茂, Shinjou Tomoharu on 127.0.0.1:10101"
               exit 0
             fi
             sleep 2

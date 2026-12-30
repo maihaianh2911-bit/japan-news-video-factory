@@ -59,10 +59,10 @@ def test_themes_and_schema():
     d_sekai = {"style": "rekishi", "rekishi": {"theme": "sekaishi"}}
     assert rekishi.get_theme(d_nihon)["bg_hex"] == "#0B0A0A"
     assert rekishi.get_theme(d_nihon)["accent_hex"] == "#D63826"
-    assert rekishi.get_theme(d_nihon)["default_speaker"] == ""
+    assert rekishi.get_theme(d_nihon)["default_speaker"] == "aivis:阿井田 茂/Calm"
     assert rekishi.get_theme(d_sekai)["bg_hex"] == "#07101D"
     assert rekishi.get_theme(d_sekai)["accent_hex"] == "#DF9B38"
-    assert rekishi.get_theme(d_sekai)["default_speaker"] == "aivis:まお/おちつき"
+    assert rekishi.get_theme(d_sekai)["default_speaker"] == "aivis:Shinjou Tomoharu/ノーマル"
 
     bad = {
         "style": "rekishi",

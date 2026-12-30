@@ -73,7 +73,7 @@ THEMES: dict[str, dict] = {
         "muted_hex": "#C4B9A5",
         "muted": (196, 185, 165),
         "series": "8分でわかる日本史",
-        "default_speaker": "",
+        "default_speaker": "aivis:阿井田 茂/Calm",
     },
     "sekaishi": {
         "name": "sekaishi",
@@ -88,7 +88,7 @@ THEMES: dict[str, dict] = {
         "muted_hex": "#A3B4C8",
         "muted": (163, 180, 200),
         "series": "8分でわかる世界史",
-        "default_speaker": "aivis:まお/おちつき",
+        "default_speaker": "aivis:Shinjou Tomoharu/ノーマル",
     },
 }
 
