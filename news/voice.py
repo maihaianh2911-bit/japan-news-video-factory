@@ -115,16 +115,20 @@ def line_captions(chunks, position, duration, times, exact):
     texts = [chunk.replace("\n", "") for chunk in chunks]
     length = sum(map(len, texts))
     offsets = [sum(map(len, texts[:number])) for number in range(len(texts) + 1)]
-    if times and exact:
+    if times and exact and len(times) >= length:
         cuts = [position]
         for offset in offsets[1:-1]:
             begins = next((begin for begin, end in times[offset:] if end > begin), times[offset][0])
             cuts.append(position + max(times[offset - 1][1], begins - LEAD))
         cuts.append(position + duration)
+        if any(cuts[i + 1] <= cuts[i] + 0.04 for i in range(len(cuts) - 1)):
+            cuts = None
     else:
+        cuts = None
+    if cuts is None:
         cuts = [position]
         for text in texts:
-            cuts.append(cuts[-1] + duration * len(text) / length)
+            cuts.append(cuts[-1] + duration * len(text) / max(1, length))
     captions = []
     for number, chunk in enumerate(chunks):
         start, end = cuts[number], cuts[number + 1]
