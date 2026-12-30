@@ -1,5 +1,5 @@
 {
-  "stage": "script",
+  "stage": "render",
   "issue": 439,
   "date": "2026-12-31",
   "title": "長年連れ添った夫婦が同じ家で「他人」になる本当の分岐点…意味のない日常の雑談に隠された心の合図",
@@ -16,7 +16,7 @@
   "pace": {
     "speed": 1.13,
     "line_pause": 0.24,
-    "scene_pause": 0.40
+    "scene_pause": 0.4
   },
   "voice": 2.4,
   "fx": {
@@ -61,8 +61,26 @@
         }
       ],
       "photo": [
-        { "pick": "2-1", "move": "push-in", "depth": false, "focus": [0.50, 0.43], "line": 0 },
-        { "pick": "3-1", "move": "pull-back", "depth": false, "focus": [0.50, 0.42], "line": 1 }
+        {
+          "pick": "2-1",
+          "move": "push-in",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.43
+          ],
+          "line": 0
+        },
+        {
+          "pick": "3-1",
+          "move": "pull-back",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.42
+          ],
+          "line": 1
+        }
       ]
     },
     {
@@ -81,10 +99,42 @@
         }
       ],
       "photo": [
-        { "pick": "4-1", "move": "push-in", "depth": false, "focus": [0.50, 0.42] },
-        { "pick": "5-1", "move": "pan-right", "depth": false, "focus": [0.50, 0.42] },
-        { "pick": "6-1", "move": "pull-back", "depth": false, "focus": [0.50, 0.42] },
-        { "pick": "7-1", "move": "push-in", "depth": false, "focus": [0.50, 0.42] }
+        {
+          "pick": "4-1",
+          "move": "push-in",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        },
+        {
+          "pick": "5-1",
+          "move": "pan-right",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        },
+        {
+          "pick": "6-1",
+          "move": "pull-back",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        },
+        {
+          "pick": "7-1",
+          "move": "push-in",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
       ]
     },
     {
@@ -99,9 +149,33 @@
         }
       ],
       "photo": [
-        { "pick": "8-1", "move": "pan-left", "depth": false, "focus": [0.50, 0.42] },
-        { "pick": "9-1", "move": "push-in", "depth": false, "focus": [0.50, 0.42] },
-        { "pick": "10-1", "move": "pull-back", "depth": false, "focus": [0.50, 0.45] }
+        {
+          "pick": "8-1",
+          "move": "pan-left",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        },
+        {
+          "pick": "9-1",
+          "move": "push-in",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        },
+        {
+          "pick": "10-1",
+          "move": "pull-back",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.45
+          ]
+        }
       ]
     },
     {
@@ -117,8 +191,26 @@
         }
       ],
       "photo": [
-        { "pick": "11-1", "move": "pan-right", "depth": false, "focus": [0.50, 0.42], "line": 0 },
-        { "pick": "12-1", "move": "push-in", "depth": false, "focus": [0.50, 0.42], "line": 1 }
+        {
+          "pick": "11-1",
+          "move": "pan-right",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.42
+          ],
+          "line": 0
+        },
+        {
+          "pick": "12-1",
+          "move": "push-in",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.42
+          ],
+          "line": 1
+        }
       ]
     },
     {
@@ -137,8 +229,26 @@
         }
       ],
       "photo": [
-        { "pick": "13-1", "move": "pan-left", "depth": false, "focus": [0.50, 0.43], "line": 0 },
-        { "pick": "14-1", "move": "pull-back", "depth": false, "focus": [0.50, 0.44], "line": 1 }
+        {
+          "pick": "13-1",
+          "move": "pan-left",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.43
+          ],
+          "line": 0
+        },
+        {
+          "pick": "14-1",
+          "move": "pull-back",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.44
+          ],
+          "line": 1
+        }
       ]
     },
     {
@@ -153,8 +263,26 @@
         }
       ],
       "photo": [
-        { "pick": "15-1", "move": "push-in", "depth": false, "focus": [0.50, 0.42], "line": 0 },
-        { "pick": "16-1", "move": "pan-right", "depth": false, "focus": [0.50, 0.42], "line": 1 }
+        {
+          "pick": "15-1",
+          "move": "push-in",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.42
+          ],
+          "line": 0
+        },
+        {
+          "pick": "16-1",
+          "move": "pan-right",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.42
+          ],
+          "line": 1
+        }
       ]
     },
     {
@@ -170,8 +298,17 @@
         }
       ],
       "photo": [
-        { "pick": "17-1", "move": "pull-back", "depth": false, "focus": [0.50, 0.42] }
+        {
+          "pick": "17-1",
+          "move": "pull-back",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
       ]
     }
-  ]
+  ],
+  "review": "16/16"
 }

@@ -1,5 +1,5 @@
 {
-  "stage": "script",
+  "stage": "render",
   "issue": 436,
   "date": "2026-12-31",
   "title": "国の禁足地「仁徳天皇陵」――ピラミッドを超える全長486メートルの巨大古墳と明治5年に封印された黄金の甲冑",
@@ -56,12 +56,33 @@
         "lead": "国が調査を禁じる禁足地",
         "title": "仁徳天皇陵",
         "ruby": [
-          ["仁徳天皇陵", "にんとくてんのうりょう"]
+          [
+            "仁徳天皇陵",
+            "にんとくてんのうりょう"
+          ]
         ]
       },
       "photo": [
-        { "pick": "2-1", "move": "push-in", "depth": false, "focus": [0.5, 0.48], "line": 0 },
-        { "pick": "3-1", "move": "pan-right", "depth": false, "focus": [0.5, 0.50], "line": 1 }
+        {
+          "pick": "2-1",
+          "move": "push-in",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.48
+          ],
+          "line": 0
+        },
+        {
+          "pick": "3-1",
+          "move": "pan-right",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "line": 1
+        }
       ],
       "lines": [
         {
@@ -76,9 +97,36 @@
     },
     {
       "photo": [
-        { "pick": "4-1", "move": "push-in", "depth": false, "focus": [0.5, 0.48], "line": 0 },
-        { "pick": "5-1", "move": "pan-left", "depth": false, "focus": [0.5, 0.50], "line": 1 },
-        { "pick": "6-1", "move": "pull-back", "depth": false, "focus": [0.5, 0.48], "line": 2 }
+        {
+          "pick": "4-1",
+          "move": "push-in",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.48
+          ],
+          "line": 0
+        },
+        {
+          "pick": "5-1",
+          "move": "pan-left",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "line": 1
+        },
+        {
+          "pick": "6-1",
+          "move": "pull-back",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.48
+          ],
+          "line": 2
+        }
       ],
       "lines": [
         {
@@ -100,14 +148,47 @@
         "lead": "明治5年・崩落した石室の記録",
         "title": "黄金の甲冑",
         "ruby": [
-          ["黄金", "おうごん"],
-          ["甲冑", "かっちゅう"]
+          [
+            "黄金",
+            "おうごん"
+          ],
+          [
+            "甲冑",
+            "かっちゅう"
+          ]
         ]
       },
       "photo": [
-        { "pick": "7-1", "move": "push-in", "depth": false, "focus": [0.5, 0.50], "line": 0 },
-        { "pick": "8-1", "move": "pan-right", "depth": false, "focus": [0.5, 0.50], "line": 1 },
-        { "pick": "9-1", "move": "push-in", "depth": false, "focus": [0.5, 0.50], "line": 2 }
+        {
+          "pick": "7-1",
+          "move": "push-in",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "line": 0
+        },
+        {
+          "pick": "8-1",
+          "move": "pan-right",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "line": 1
+        },
+        {
+          "pick": "9-1",
+          "move": "push-in",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "line": 2
+        }
       ],
       "lines": [
         {
@@ -126,9 +207,36 @@
     },
     {
       "photo": [
-        { "pick": "10-1", "move": "push-in", "depth": false, "focus": [0.5, 0.50], "line": 0 },
-        { "pick": "11-1", "move": "pan-left", "depth": false, "focus": [0.5, 0.48], "line": 1 },
-        { "pick": "12-1", "move": "pull-back", "depth": false, "focus": [0.5, 0.50], "line": 2 }
+        {
+          "pick": "10-1",
+          "move": "push-in",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "line": 0
+        },
+        {
+          "pick": "11-1",
+          "move": "pan-left",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.48
+          ],
+          "line": 1
+        },
+        {
+          "pick": "12-1",
+          "move": "pull-back",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "line": 2
+        }
       ],
       "lines": [
         {
@@ -150,13 +258,37 @@
         "lead": "中国史書から消えた時代",
         "title": "空白の4世紀",
         "ruby": [
-          ["空白", "くうはく"],
-          ["世紀", "せいき"]
+          [
+            "空白",
+            "くうはく"
+          ],
+          [
+            "世紀",
+            "せいき"
+          ]
         ]
       },
       "photo": [
-        { "pick": "13-1", "move": "push-in", "depth": false, "focus": [0.5, 0.46], "line": 0 },
-        { "pick": "14-1", "move": "pan-right", "depth": false, "focus": [0.5, 0.50], "line": 1 }
+        {
+          "pick": "13-1",
+          "move": "push-in",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.46
+          ],
+          "line": 0
+        },
+        {
+          "pick": "14-1",
+          "move": "pan-right",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "line": 1
+        }
       ],
       "lines": [
         {
@@ -171,8 +303,26 @@
     },
     {
       "photo": [
-        { "pick": "15-1", "move": "pull-back", "depth": false, "focus": [0.5, 0.48], "line": 0 },
-        { "pick": "16-1", "move": "push-in", "depth": false, "focus": [0.5, 0.50], "line": 1 }
+        {
+          "pick": "15-1",
+          "move": "pull-back",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.48
+          ],
+          "line": 0
+        },
+        {
+          "pick": "16-1",
+          "move": "push-in",
+          "depth": false,
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "line": 1
+        }
       ],
       "lines": [
         {
@@ -185,5 +335,6 @@
         }
       ]
     }
-  ]
+  ],
+  "review": "15/15"
 }

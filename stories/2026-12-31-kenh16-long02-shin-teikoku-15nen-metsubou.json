@@ -1,5 +1,5 @@
 {
-  "stage": "find",
+  "stage": "render",
   "issue": 442,
   "style": "rekishi",
   "speaker": "aivis:まお/おちつき",
@@ -41,7 +41,7 @@
       "photo_index": 0,
       "focus": [
         0.5,
-        0.26
+        0.3
       ],
       "zoom": 1.08,
       "series": "8分でわかる世界史",
@@ -111,11 +111,11 @@
       },
       "photo": [
         {
-          "pick": "2-1",
+          "pick": "2-2",
           "move": "push-in",
           "focus": [
             0.5,
-            0.26
+            0.3
           ]
         },
         {
@@ -123,15 +123,15 @@
           "move": "pan-right",
           "focus": [
             0.5,
-            0.42
+            0.45
           ]
         },
         {
-          "pick": "5-1",
+          "pick": "5-11",
           "move": "pull-back",
           "focus": [
             0.5,
-            0.42
+            0.45
           ]
         }
       ],
@@ -176,7 +176,7 @@
       },
       "photo": [
         {
-          "pick": "3-1",
+          "pick": "2-1",
           "move": "push-in",
           "focus": [
             0.5,
@@ -184,47 +184,31 @@
           ]
         },
         {
-          "pick": "6-1",
+          "pick": "7-5",
           "move": "pan-right",
           "focus": [
             0.5,
-            0.42
+            0.5
           ]
         },
         {
-          "pick": "7-1",
-          "move": "pull-back",
-          "focus": [
-            0.5,
-            0.45
-          ]
-        },
-        {
-          "pick": "8-1",
+          "pick": "3-5",
           "move": "push-in",
           "focus": [
             0.5,
-            0.42
-          ]
-        },
-        {
-          "pick": "9-1",
-          "move": "pan-left",
-          "focus": [
-            0.5,
-            0.42
-          ]
-        },
-        {
-          "pick": "10-1",
-          "move": "push-in",
-          "focus": [
-            0.5,
-            0.45
+            0.48
           ]
         },
         {
           "pick": "11-1",
+          "move": "pan-left",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "3-9",
           "move": "pull-back",
           "focus": [
             0.5,
@@ -232,8 +216,24 @@
           ]
         },
         {
-          "pick": "23-1",
+          "pick": "8-2",
           "move": "pan-right",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        },
+        {
+          "pick": "22-3",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.48
+          ]
+        },
+        {
+          "pick": "24-2",
+          "move": "pull-back",
           "focus": [
             0.5,
             0.42
@@ -461,11 +461,11 @@
       },
       "photo": [
         {
-          "pick": "12-1",
+          "pick": "8-8",
           "move": "push-in",
           "focus": [
             0.5,
-            0.45
+            0.48
           ]
         }
       ],
@@ -505,51 +505,52 @@
       },
       "photo": [
         {
-          "pick": "13-1",
+          "pick": "11-8",
           "move": "push-in",
           "focus": [
             0.5,
-            0.38
+            0.48
           ]
         },
         {
-          "pick": "14-1",
+          "pick": "4-24",
           "move": "pan-right",
           "focus": [
             0.5,
-            0.4
-          ]
-        },
-        {
-          "pick": "11-2",
-          "move": "pull-back",
-          "focus": [
-            0.5,
             0.42
           ]
         },
         {
-          "pick": "4-2",
+          "pick": "7-15",
           "move": "push-in",
           "focus": [
             0.5,
-            0.42
+            0.48
           ]
         },
         {
-          "pick": "5-2",
+          "pick": "2-6",
           "move": "pan-left",
           "focus": [
             0.5,
-            0.42
+            0.45
           ]
         },
         {
-          "pick": "12-2",
+          "pick": "12-1",
+          "move": "push-in",
+          "fit": "contain",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "pick": "7-10",
           "move": "pull-back",
           "focus": [
             0.5,
-            0.42
+            0.45
           ]
         }
       ],
@@ -756,11 +757,11 @@
       },
       "photo": [
         {
-          "pick": "15-1",
+          "pick": "30-2",
           "move": "push-in",
           "focus": [
             0.5,
-            0.4
+            0.45
           ]
         }
       ],
@@ -800,39 +801,7 @@
       },
       "photo": [
         {
-          "pick": "16-1",
-          "move": "push-in",
-          "focus": [
-            0.5,
-            0.3
-          ]
-        },
-        {
-          "pick": "17-1",
-          "move": "pan-left",
-          "focus": [
-            0.5,
-            0.32
-          ]
-        },
-        {
-          "pick": "10-2",
-          "move": "pull-back",
-          "focus": [
-            0.5,
-            0.45
-          ]
-        },
-        {
-          "pick": "21-1",
-          "move": "push-in",
-          "focus": [
-            0.5,
-            0.42
-          ]
-        },
-        {
-          "pick": "6-2",
+          "pick": "4-12",
           "move": "pan-right",
           "focus": [
             0.5,
@@ -840,11 +809,43 @@
           ]
         },
         {
-          "pick": "4-3",
+          "pick": "10-3",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        },
+        {
+          "pick": "15-1",
+          "move": "push-in",
+          "focus": [
+            0.35,
+            0.35
+          ]
+        },
+        {
+          "pick": "14-9",
+          "move": "pan-left",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        },
+        {
+          "pick": "10-1",
           "move": "pull-back",
           "focus": [
             0.5,
-            0.42
+            0.45
+          ]
+        },
+        {
+          "pick": "27-1",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.45
           ]
         }
       ],
@@ -914,51 +915,51 @@
       },
       "photo": [
         {
+          "pick": "16-2",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.36
+          ]
+        },
+        {
           "pick": "18-1",
           "move": "push-in",
           "focus": [
             0.5,
-            0.28
+            0.36
           ]
         },
         {
-          "pick": "19-1",
+          "pick": "20-2",
           "move": "pan-right",
           "focus": [
             0.5,
-            0.32
+            0.4
           ]
         },
         {
-          "pick": "20-1",
-          "move": "pull-back",
-          "focus": [
-            0.5,
-            0.42
-          ]
-        },
-        {
-          "pick": "22-1",
+          "pick": "16-1",
           "move": "push-in",
           "focus": [
             0.5,
-            0.28
+            0.38
           ]
         },
         {
-          "pick": "24-1",
-          "move": "pan-left",
+          "pick": "5-10",
+          "move": "pull-back",
           "focus": [
             0.5,
             0.32
           ]
         },
         {
-          "pick": "21-2",
-          "move": "pull-back",
+          "pick": "21-7",
+          "move": "pan-left",
           "focus": [
             0.5,
-            0.42
+            0.45
           ]
         }
       ],
@@ -1132,11 +1133,11 @@
       },
       "photo": [
         {
-          "pick": "25-1",
+          "pick": "30-1",
           "move": "push-in",
           "focus": [
             0.5,
-            0.42
+            0.45
           ]
         }
       ],
@@ -1176,43 +1177,43 @@
       },
       "photo": [
         {
-          "pick": "26-1",
+          "pick": "18-9",
           "move": "push-in",
           "focus": [
             0.5,
-            0.28
+            0.34
           ]
         },
         {
-          "pick": "27-1",
+          "pick": "21-22",
+          "move": "push-in",
+          "focus": [
+            0.5,
+            0.48
+          ]
+        },
+        {
+          "pick": "31-3",
           "move": "pan-right",
           "focus": [
             0.5,
-            0.3
+            0.45
           ]
         },
         {
-          "pick": "28-1",
-          "move": "pull-back",
-          "focus": [
-            0.5,
-            0.42
-          ]
-        },
-        {
-          "pick": "29-1",
-          "move": "pan-left",
-          "focus": [
-            0.5,
-            0.42
-          ]
-        },
-        {
-          "pick": "30-1",
+          "pick": "32-5",
           "move": "push-in",
           "focus": [
             0.5,
-            0.26
+            0.38
+          ]
+        },
+        {
+          "pick": "23-1",
+          "move": "pull-back",
+          "focus": [
+            0.5,
+            0.45
           ]
         }
       ],
@@ -1249,5 +1250,6 @@
         }
       ]
     }
-  ]
+  ],
+  "review": "37/37"
 }

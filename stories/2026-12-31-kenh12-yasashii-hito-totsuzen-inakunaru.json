@@ -1,5 +1,5 @@
 {
-  "stage": "script",
+  "stage": "render",
   "issue": 438,
   "date": "2026-12-31",
   "title": "優しい人ほど、ある日突然いなくなる本当の理由",
@@ -10,7 +10,7 @@
   "masthead": "優しい人ほど\nある日突然いなくなる\n本当の理由",
   "pace": {
     "speed": 1.15,
-    "line_pause": 0.20,
+    "line_pause": 0.2,
     "scene_pause": 0.34
   },
   "voice": 2.4,
@@ -55,7 +55,11 @@
         }
       ],
       "photo": [
-        { "pick": "2-1", "move": "push-in", "depth": false }
+        {
+          "pick": "2-1",
+          "move": "push-in",
+          "depth": false
+        }
       ]
     },
     {
@@ -70,8 +74,18 @@
         }
       ],
       "photo": [
-        { "pick": "3-1", "move": "push-in", "depth": false, "line": 0 },
-        { "pick": "4-1", "move": "pull-back", "depth": false, "line": 1 }
+        {
+          "pick": "3-1",
+          "move": "push-in",
+          "depth": false,
+          "line": 0
+        },
+        {
+          "pick": "4-1",
+          "move": "pull-back",
+          "depth": false,
+          "line": 1
+        }
       ]
     },
     {
@@ -90,9 +104,24 @@
         }
       ],
       "photo": [
-        { "pick": "5-1", "move": "push-in", "depth": false, "line": 0 },
-        { "pick": "6-1", "move": "pan-right", "depth": false, "line": 1 },
-        { "pick": "7-1", "move": "pull-back", "depth": false, "line": 2 }
+        {
+          "pick": "5-1",
+          "move": "push-in",
+          "depth": false,
+          "line": 0
+        },
+        {
+          "pick": "6-1",
+          "move": "pan-right",
+          "depth": false,
+          "line": 1
+        },
+        {
+          "pick": "7-1",
+          "move": "pull-back",
+          "depth": false,
+          "line": 2
+        }
       ]
     },
     {
@@ -111,9 +140,24 @@
         }
       ],
       "photo": [
-        { "pick": "8-1", "move": "push-in", "depth": false, "line": 0 },
-        { "pick": "9-1", "move": "pan-left", "depth": false, "line": 1 },
-        { "pick": "10-1", "move": "pan-right", "depth": false, "line": 2 }
+        {
+          "pick": "8-1",
+          "move": "push-in",
+          "depth": false,
+          "line": 0
+        },
+        {
+          "pick": "9-1",
+          "move": "pan-left",
+          "depth": false,
+          "line": 1
+        },
+        {
+          "pick": "10-1",
+          "move": "pan-right",
+          "depth": false,
+          "line": 2
+        }
       ]
     },
     {
@@ -128,8 +172,18 @@
         }
       ],
       "photo": [
-        { "pick": "11-1", "move": "punch-in", "depth": false, "line": 0 },
-        { "pick": "12-1", "move": "pull-back", "depth": false, "line": 1 }
+        {
+          "pick": "11-1",
+          "move": "punch-in",
+          "depth": false,
+          "line": 0
+        },
+        {
+          "pick": "12-1",
+          "move": "pull-back",
+          "depth": false,
+          "line": 1
+        }
       ]
     },
     {
@@ -148,9 +202,24 @@
         }
       ],
       "photo": [
-        { "pick": "13-1", "move": "push-in", "depth": false, "line": 0 },
-        { "pick": "14-1", "move": "pan-right", "depth": false, "line": 1 },
-        { "pick": "15-1", "move": "pull-back", "depth": false, "line": 2 }
+        {
+          "pick": "13-1",
+          "move": "push-in",
+          "depth": false,
+          "line": 0
+        },
+        {
+          "pick": "14-1",
+          "move": "pan-right",
+          "depth": false,
+          "line": 1
+        },
+        {
+          "pick": "15-1",
+          "move": "pull-back",
+          "depth": false,
+          "line": 2
+        }
       ]
     },
     {
@@ -165,8 +234,18 @@
         }
       ],
       "photo": [
-        { "pick": "16-1", "move": "pan-left", "depth": false, "line": 0 },
-        { "pick": "17-1", "move": "push-in", "depth": false, "line": 1 }
+        {
+          "pick": "16-1",
+          "move": "pan-left",
+          "depth": false,
+          "line": 0
+        },
+        {
+          "pick": "17-1",
+          "move": "push-in",
+          "depth": false,
+          "line": 1
+        }
       ]
     },
     {
@@ -181,10 +260,23 @@
         }
       ],
       "photo": [
-        { "pick": "18-1", "move": "pull-back", "depth": false },
-        { "pick": "19-1", "move": "push-in", "depth": false },
-        { "pick": "20-1", "move": "pull-back", "depth": false }
+        {
+          "pick": "18-1",
+          "move": "pull-back",
+          "depth": false
+        },
+        {
+          "pick": "19-1",
+          "move": "push-in",
+          "depth": false
+        },
+        {
+          "pick": "20-1",
+          "move": "pull-back",
+          "depth": false
+        }
       ]
     }
-  ]
+  ],
+  "review": "19/19"
 }
