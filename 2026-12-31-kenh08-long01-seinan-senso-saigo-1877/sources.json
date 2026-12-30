@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "duration_seconds": 419.33,
+  "duration_seconds": 490.86,
   "release": {
     "url": "",
     "published": "2026-12-31",
@@ -305,7 +305,7 @@
       "edits": "Cropped and animated for the vertical frame"
     }
   ],
-  "voice_credit": "VOICEVOX:青山龍星",
+  "voice_credit": "AivisSpeech:阿井田 茂",
   "music": {
     "title": "satie-gnossienne-1.ogg",
     "page": "",

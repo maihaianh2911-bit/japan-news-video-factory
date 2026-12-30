@@ -43,4 +43,4 @@
 音楽 / Nhạc nền
 - satie-gnossienne-1.ogg — Erik Satie / Public domain — 
 
-VOICEVOX:青山龍星
+AivisSpeech:阿井田 茂
