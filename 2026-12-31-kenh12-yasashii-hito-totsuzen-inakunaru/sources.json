@@ -1,0 +1,412 @@
+{
+  "demo": false,
+  "duration_seconds": 79.23,
+  "release": {
+    "url": "",
+    "published": "2026-12-31",
+    "publisher": "対人心理学・感情抑制とバーンアウト（ドアスラム現象）に関する臨床知見",
+    "title": "優しい人ほど、ある日突然いなくなる本当の理由"
+  },
+  "photos": [
+    {
+      "page": "",
+      "title": "kotoba_book_base.jpg",
+      "creator": "イメージ画像",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_01.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_02.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_03.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_04.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_05.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_06.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_07.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_08.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_09.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_10.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_11.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_12.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_13.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_14.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_15.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_16.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_17.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "",
+      "title": "shot_18.jpg",
+      "creator": "元動画",
+      "license": "",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "AivisSpeech:まお",
+  "music": {
+    "title": "kotoba-modern-rhodes.mp3",
+    "page": "",
+    "creator": "Title: Modern Rhodes & Pluck Ambient (Original Procedural Synthesis)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "優しい人ほど、ある日突然いなくなる本当の理由。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "やさしいひとほど、あるひとつぜんいなくなるほんとうのりゆう。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        ""
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "怒ったり不満をぶつけたりする人は、まだ相手に期待しています。",
+        "「わかってほしい」と願うからこそ、声を荒らげるのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "おこったりふまんをぶつけたりするひとは、まだあいてにきたいしています。",
+        "わかってほしい、とねがうからこそ、こえをあらげるのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "けれどいつも笑顔で「大丈夫だよ」と受け流す人がいます。",
+        "その人は決して、傷ついていないわけではありません。",
+        "言葉にしない代わり、心の中で静かに減点を重ねています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "けれどいつもえがおで、だいじょうぶだよ、とうけながすひとがいます。",
+        "そのひとはけっして、きずついていないわけではありません。",
+        "ことばにしないかわり、こころのなかでしずかにげんてんをかさねています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "大切な約束を軽く扱われた日。",
+        "小さな気遣いを当たり前だと思われた夜。",
+        "周囲には昨日と同じ穏やかな顔に見えても、心は削れています。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "たいせつなやくそくをかるくあつかわれたひ。",
+        "ちいさなきづかいをあたりまえだとおもわれたよる。",
+        "しゅういにはきのうとおなじおだやかなかおにみえても、こころはけずれています。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "見えない心の糸が、音もなく一本ずつ切れていくのです。",
+        "それでも優しい人は、限界まで誰にも弱音を吐きません。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "みえないこころのいとが、おともなくいっぽんずつきれていくのです。",
+        "それでもやさしいひとは、げんかいまでだれにもよわねをはきません。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "そして持ち点がゼロになった瞬間、静かに決断します。",
+        "相手を責めることも、言い訳を聞くこともしません。",
+        "ただ連絡を絶ち、あなたの前からそっと姿を消すのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そしてもちてんがゼロになったしゅんかん、しずかにけつだんします。",
+        "あいてをせめることも、いいわけをきくこともしません。",
+        "ただれんらくをたち、あなたのまえからそっとすがたをけすのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "残された側は「なぜ急に」と戸惑うかもしれません。",
+        "けれど突然変わったのではなく、ずっと一人で耐えていただけです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "のこされたがわは、なぜきゅうに、ととまどうかもしれません。",
+        "けれどとつぜんかわったのではなく、ずっとひとりでたえていただけです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "一度閉じたその扉が、二度と開くことはありません。",
+        "何も言わずに微笑んでいる人の沈黙ほど、重いものはないのです。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "いちどとじたそのとびらが、にどとひらくことはありません。",
+        "なにもいわずにほほえんでいるひとのちんもくほど、おもいものはないのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "",
+      "image_urls": [
+        "",
+        "",
+        ""
+      ]
+    }
+  ]
+}
