@@ -1,0 +1,228 @@
+{
+  "demo": false,
+  "duration_seconds": 65.7,
+  "release": {
+    "url": "",
+    "published": "2026-12-31",
+    "publisher": "国土地理院・Natural Earth 地球球面面積統計（日本 37.8万km²・全長約3,000km ／ ドイツ 35.7万km² ／ 英国 24.2万km² ／ ロシア 1,710万km² ／ アフリカ大陸 3,037万km²）",
+    "title": "世界地図の巨大な面積の錯覚！日本列島をヨーロッパとアメリカに重ね、ロシアを赤道アフリカへ引き下ろす衝撃の真実"
+  },
+  "photos": [],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "chiri-pulse-discovery.mp3",
+    "page": "",
+    "creator": "Title: Map Discovery Kalimba Pulse (Original Procedural Synthesis)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "世界地図で小さく見える日本列島は、実はヨーロッパの大国より広い面積を持っています。",
+        "そのままヨーロッパの上に重ねてみましょう。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "せかいちずでちいさくみえるにほんれっとうは、じつはヨーロッパのたいこくよりひろいめんせきをもっています。",
+        "そのままヨーロッパのうえにかさねてみましょう。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "北の北海道がイギリスのロンドンなら、南の九州はイタリアのローマまで届きます。",
+        "その全長は約3000キロもあります。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "きたのほっかいどうがイギリスのロンドンなら、みなみのきゅうしゅうはイタリアのローマまでとどきます。",
+        "そのぜんちょうはやくさんぜんキロもあります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "面積も37万8000平方キロあり、ドイツやイギリスより広いのです。",
+        "イギリスの約1.5倍もの国土があります。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "めんせきもさんじゅうななまんはっせんへいほうキロあり、ドイツやイギリスよりひろいのです。",
+        "イギリスのやくいってんごばいものこくどがあります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "さらにアメリカ東海岸へ動かしてみましょう。",
+        "カナダ国境からフロリダ半島の先端まで丸ごと並びます。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "さらにアメリカひがしかいがんへうごかしてみましょう。",
+        "カナダこっきょうからフロリダはんとうのせんたんまでまるごとならびます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "逆に最も大きく描かれているのが、北極に近いロシアです。",
+        "地図の上ではアフリカ大陸より巨大に見えます。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ぎゃくにもっともおおきくえがかれているのが、ほっきょくにちかいロシアです。",
+        "ちずのうえではアフリカたいりくよりきょだいにみえます。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "ところがロシアを赤道のアフリカへ引き下ろすと、一気に半分以下に縮みます。",
+        "アフリカ大陸は3037万平方キロあり、ロシアの約1.8倍も広いのです。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ところがロシアをせきどうのアフリカへひきおろすと、いっきにはんぶんいかにちぢみます。",
+        "アフリカたいりくはさんぜんさんじゅうななまんへいほうキロあり、ロシアのやくいってんはちばいもひろいのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "なぜこんな現象が起きるのでしょうか。",
+        "16世紀の航海用に作られたメルカトル図法は、北や南の端ほど面積が3倍以上に膨張するからです。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "なぜこんなげんしょうがおきるのでしょうか。",
+        "じゅうろくせいきのこうかいようにつくられたメルカトルずほうは、きたやみなみのはしほどめんせきがさんばいいじょうにぼうちょうするからです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "赤道から離れた国ほど巨大に歪んで描かれていたのです。",
+        "日本は決して極東の小さな島国などではなく、世界有数の海洋大国なのです。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "せきどうからはなれたくにほどきょだいにゆがんでえがかれていたのです。",
+        "にほんはけっしてきょくとうのちいさなしまぐになどではなく、せかいゆうすうのかいようたいこくなのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    }
+  ]
+}
