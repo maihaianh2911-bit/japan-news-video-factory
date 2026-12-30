@@ -1,0 +1,244 @@
+{
+  "stage": "script",
+  "issue": 435,
+  "date": "2026-12-31",
+  "title": "昇給100万円でも手取りが半分消える残酷な罠！会社員だけを狙い撃ちする「年収850万円の壁」と社会保険30％の算数",
+  "source": "国税庁 給与所得控除および所得税率表・全国健康保険協会（協会けんぽ）社会保険料率データ",
+  "style": "fushi",
+  "masthead": "昇給100万円なのに\n手取りが消える理由\n会社員だけが陥る\n[年収850万円の罠]",
+  "pace": {
+    "speed": 1.15,
+    "line_pause": 0.18,
+    "scene_pause": 0.28
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": false,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/kagaku-scifi-tension.mp3",
+    "file:stories/media/2026-12-31-kenh05-shoukyuu-100man-850man-kabe/shot_00.jpg",
+    "file:stories/media/2026-12-31-kenh05-shoukyuu-100man-850man-kabe/shot_01.jpg",
+    "file:stories/media/2026-12-31-kenh05-shoukyuu-100man-850man-kabe/shot_02.jpg",
+    "file:stories/media/2026-12-31-kenh05-shoukyuu-100man-850man-kabe/shot_03.jpg",
+    "file:stories/media/2026-12-31-kenh05-shoukyuu-100man-850man-kabe/shot_04.jpg",
+    "file:stories/media/2026-12-31-kenh05-shoukyuu-100man-850man-kabe/shot_05.jpg",
+    "file:stories/media/2026-12-31-kenh05-shoukyuu-100man-850man-kabe/shot_06.jpg",
+    "file:stories/media/2026-12-31-kenh05-shoukyuu-100man-850man-kabe/shot_07.jpg",
+    "file:stories/media/2026-12-31-kenh05-shoukyuu-100man-850man-kabe/shot_08.jpg",
+    "file:stories/media/2026-12-31-kenh05-shoukyuu-100man-850man-kabe/shot_09.jpg",
+    "file:stories/media/2026-12-31-kenh05-shoukyuu-100man-850man-kabe/shot_10.jpg",
+    "file:stories/media/2026-12-31-kenh05-shoukyuu-100man-850man-kabe/shot_11.jpg",
+    "file:stories/media/2026-12-31-kenh05-shoukyuu-100man-850man-kabe/shot_12.jpg",
+    "file:stories/media/2026-12-31-kenh05-shoukyuu-100man-850man-kabe/shot_13.jpg",
+    "file:stories/media/2026-12-31-kenh05-shoukyuu-100man-850man-kabe/shot_14.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.26
+  },
+  "scenes": [
+    {
+      "lines": [
+        {
+          "text": "昇給100万円なのに手取りが消える理由、会社員だけが陥る「年収850万円の罠」。",
+          "say": "しょうきゅうひゃくまんえんなのにてどりがきえるりゆう、かいしゃいんだけがおちいるねんしゅうはっぴゃくごじゅうまんえんのわな。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "2-1",
+          "move": "push-in",
+          "depth": false
+        }
+      ]
+    },
+    {
+      "value": "1. 昇給しても半分が消える現実",
+      "lines": [
+        {
+          "text": "年収が800万円から900万円へ上がっても、残るお金は半分近く消えてしまう。",
+          "say": "ねんしゅうがはっぴゃくまんえんからきゅうひゃくまんえんへあがっても、のこるおかねははんぶんちかくきえてしまう。"
+        },
+        {
+          "text": "口座に振り込まれた手取りを見て、多くの会社員が言葉を失うのだ。",
+          "say": "こうざにふりこまれたてどりをみて、おおくのかいしゃいんがことばをうしなうのだ。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "3-1",
+          "move": "push-in",
+          "depth": false,
+          "line": 0
+        },
+        {
+          "pick": "4-1",
+          "move": "pull-back",
+          "depth": false,
+          "line": 1
+        }
+      ]
+    },
+    {
+      "value": "2. 明細に書かれない「裏の15％」",
+      "lines": [
+        {
+          "text": "日本の給与明細には、会社が裏で払う約15％の社会保険料が最初から載っていない。",
+          "say": "にほんのきゅうよめいさいには、かいしゃがうらではらうやくじゅうごパーセントのしゃかいほけんりょうがさいしょからのっていない。"
+        },
+        {
+          "text": "本人負担と合わせれば、実は給料の約30％が税金より先に抜かれている。",
+          "say": "ほんにんふたんとあわせれば、じつはきゅうりょうのやくさんじゅっパーセントがぜいきんよりさきにぬかれている。",
+          "yellow": true
+        }
+      ],
+      "photo": [
+        {
+          "pick": "5-1",
+          "move": "pan-right",
+          "depth": false,
+          "line": 0
+        },
+        {
+          "pick": "6-1",
+          "move": "punch-in",
+          "depth": false,
+          "line": 1
+        }
+      ]
+    },
+    {
+      "value": "3. 会社員を阻む「年収850万円の壁」",
+      "lines": [
+        {
+          "text": "さらに残酷なのが「年収850万円の壁」だ。",
+          "say": "さらにざんこくなのが、ねんしゅうはっぴゃくごじゅうまんえんのかべだ。"
+        },
+        {
+          "text": "会社員の経費にあたる給与所得控除は、850万円を超えた瞬間に195万円で頭打ちになる。",
+          "say": "かいしゃいんのけいひにあたるきゅうよしょとくこうじょは、はっぴゃくごじゅうまんえんをこえたしゅんかんにひゃくきゅうじゅうごまんえんであたまうちになる。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "7-1",
+          "move": "push-in",
+          "depth": false,
+          "line": 0
+        },
+        {
+          "pick": "8-1",
+          "move": "pull-back",
+          "depth": false,
+          "line": 1
+        }
+      ]
+    },
+    {
+      "value": "4. 税金33％と支援金打ち切りの二重苦",
+      "lines": [
+        {
+          "text": "そこから先は昇給分が丸ごと課税され、所得税23％と住民税10％が襲いかかる。",
+          "say": "そこからさきはしょうきゅうぶんがまるごとかぜいされ、しょとくぜいにじゅうさんパーセントとじゅうみんぜいじゅっパーセントがおそいかかる。",
+          "yellow": true
+        },
+        {
+          "text": "しかも年収910万円を超えれば、高校授業料の支援金約12万円まで打ち切られる。",
+          "say": "しかもねんしゅうきゅうひゃくじゅうまんえんをこえれば、こうこうじゅぎょうりょうのしえんきんやくじゅうにまんえんまでうちきられる。"
+        },
+        {
+          "text": "夜遅くまで働いて昇給した人ほど、実質の手取りを二重に削り取られるのだ。",
+          "say": "よるおそくまではたらいてしょうきゅうしたひとほど、じっしつのてどりをにじゅうにけずりとられるのだ。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "9-1",
+          "move": "pan-left",
+          "depth": false,
+          "line": 0
+        },
+        {
+          "pick": "10-1",
+          "move": "push-in",
+          "depth": false,
+          "line": 1
+        },
+        {
+          "pick": "11-1",
+          "move": "pull-back",
+          "depth": false,
+          "line": 2
+        }
+      ]
+    },
+    {
+      "value": "5. 会社員と法人経営者の逆転構造",
+      "lines": [
+        {
+          "text": "一方で法人を持つ経営者は、事業に必要な支出を先に経費として差し引く。",
+          "say": "いっぽうでほうじんをもつけいえいしゃは、じぎょうにひつようなししゅつをさきにけいひとしてさしひく。"
+        },
+        {
+          "text": "そして最後に残った利益にだけ税金を払う仕組みになっている。",
+          "say": "そしてさいごにのこったりえきにだけぜいきんをはらうしくみになっている。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "12-1",
+          "move": "pan-right",
+          "depth": false,
+          "line": 0
+        },
+        {
+          "pick": "13-1",
+          "move": "push-in",
+          "depth": false,
+          "line": 1
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "text": "稼いだ瞬間に抜かれる会社員と、使った残りに課税される経営者。",
+          "say": "かせいだしゅんかんにぬかれるかいしゃいんと、つかったのこりに、かぜいされるけいえいしゃ。"
+        },
+        {
+          "text": "同じ100万円でも、立つ場所が違うだけで残る額は別世界なのである。",
+          "say": "おなじひゃくまんえんでも、たつばしょがちがうだけでのこるがくはべっせかいなのである。",
+          "yellow": true
+        },
+        {
+          "text": "これが日本の税制の冷酷な現実だ。",
+          "say": "これがにほんのぜいせいのれいこくなげんじつだ。"
+        }
+      ],
+      "photo": [
+        {
+          "pick": "14-1",
+          "move": "pan-left",
+          "depth": false,
+          "line": 0
+        },
+        {
+          "pick": "15-1",
+          "move": "punch-in",
+          "depth": false,
+          "line": 1
+        },
+        {
+          "pick": "16-1",
+          "move": "push-in",
+          "depth": false,
+          "line": 2
+        }
+      ]
+    }
+  ]
+}

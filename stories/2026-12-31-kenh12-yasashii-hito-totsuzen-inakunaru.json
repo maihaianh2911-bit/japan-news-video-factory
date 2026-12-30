@@ -1,0 +1,190 @@
+{
+  "stage": "script",
+  "issue": 438,
+  "date": "2026-12-31",
+  "title": "優しい人ほど、ある日突然いなくなる本当の理由",
+  "source": "対人心理学・感情抑制とバーンアウト（ドアスラム現象）に関する臨床知見",
+  "style": "kotoba",
+  "kicker": "心理の窓",
+  "speaker": "aivis:まお/おちつき",
+  "masthead": "優しい人ほど\nある日突然いなくなる\n本当の理由",
+  "pace": {
+    "speed": 1.15,
+    "line_pause": 0.20,
+    "scene_pause": 0.34
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": false,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/kotoba-modern-rhodes.mp3",
+    "file:stories/media/assets/kotoba_book_base.jpg",
+    "file:stories/media/2026-12-31-kenh12-yasashii-hito-totsuzen-inakunaru/shot_01.jpg",
+    "file:stories/media/2026-12-31-kenh12-yasashii-hito-totsuzen-inakunaru/shot_02.jpg",
+    "file:stories/media/2026-12-31-kenh12-yasashii-hito-totsuzen-inakunaru/shot_03.jpg",
+    "file:stories/media/2026-12-31-kenh12-yasashii-hito-totsuzen-inakunaru/shot_04.jpg",
+    "file:stories/media/2026-12-31-kenh12-yasashii-hito-totsuzen-inakunaru/shot_05.jpg",
+    "file:stories/media/2026-12-31-kenh12-yasashii-hito-totsuzen-inakunaru/shot_06.jpg",
+    "file:stories/media/2026-12-31-kenh12-yasashii-hito-totsuzen-inakunaru/shot_07.jpg",
+    "file:stories/media/2026-12-31-kenh12-yasashii-hito-totsuzen-inakunaru/shot_08.jpg",
+    "file:stories/media/2026-12-31-kenh12-yasashii-hito-totsuzen-inakunaru/shot_09.jpg",
+    "file:stories/media/2026-12-31-kenh12-yasashii-hito-totsuzen-inakunaru/shot_10.jpg",
+    "file:stories/media/2026-12-31-kenh12-yasashii-hito-totsuzen-inakunaru/shot_11.jpg",
+    "file:stories/media/2026-12-31-kenh12-yasashii-hito-totsuzen-inakunaru/shot_12.jpg",
+    "file:stories/media/2026-12-31-kenh12-yasashii-hito-totsuzen-inakunaru/shot_13.jpg",
+    "file:stories/media/2026-12-31-kenh12-yasashii-hito-totsuzen-inakunaru/shot_14.jpg",
+    "file:stories/media/2026-12-31-kenh12-yasashii-hito-totsuzen-inakunaru/shot_15.jpg",
+    "file:stories/media/2026-12-31-kenh12-yasashii-hito-totsuzen-inakunaru/shot_16.jpg",
+    "file:stories/media/2026-12-31-kenh12-yasashii-hito-totsuzen-inakunaru/shot_17.jpg",
+    "file:stories/media/2026-12-31-kenh12-yasashii-hito-totsuzen-inakunaru/shot_18.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.25
+  },
+  "scenes": [
+    {
+      "lines": [
+        {
+          "text": "優しい人ほど、ある日突然いなくなる本当の理由。",
+          "say": "やさしいひとほど、あるひとつぜんいなくなるほんとうのりゆう。"
+        }
+      ],
+      "photo": [
+        { "pick": "2-1", "move": "push-in", "depth": false }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "text": "怒ったり不満をぶつけたりする人は、まだ相手に期待しています。",
+          "say": "おこったりふまんをぶつけたりするひとは、まだあいてにきたいしています。"
+        },
+        {
+          "text": "「わかってほしい」と願うからこそ、声を荒らげるのです。",
+          "say": "わかってほしい、とねがうからこそ、こえをあらげるのです。"
+        }
+      ],
+      "photo": [
+        { "pick": "3-1", "move": "push-in", "depth": false, "line": 0 },
+        { "pick": "4-1", "move": "pull-back", "depth": false, "line": 1 }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "text": "けれどいつも笑顔で「大丈夫だよ」と受け流す人がいます。",
+          "say": "けれどいつもえがおで、だいじょうぶだよ、とうけながすひとがいます。"
+        },
+        {
+          "text": "その人は決して、傷ついていないわけではありません。",
+          "say": "そのひとはけっして、きずついていないわけではありません。"
+        },
+        {
+          "text": "言葉にしない代わり、心の中で静かに減点を重ねています。",
+          "say": "ことばにしないかわり、こころのなかでしずかにげんてんをかさねています。"
+        }
+      ],
+      "photo": [
+        { "pick": "5-1", "move": "push-in", "depth": false, "line": 0 },
+        { "pick": "6-1", "move": "pan-right", "depth": false, "line": 1 },
+        { "pick": "7-1", "move": "pull-back", "depth": false, "line": 2 }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "text": "大切な約束を軽く扱われた日。",
+          "say": "たいせつなやくそくをかるくあつかわれたひ。"
+        },
+        {
+          "text": "小さな気遣いを当たり前だと思われた夜。",
+          "say": "ちいさなきづかいをあたりまえだとおもわれたよる。"
+        },
+        {
+          "text": "周囲には昨日と同じ穏やかな顔に見えても、心は削れています。",
+          "say": "しゅういにはきのうとおなじおだやかなかおにみえても、こころはけずれています。"
+        }
+      ],
+      "photo": [
+        { "pick": "8-1", "move": "push-in", "depth": false, "line": 0 },
+        { "pick": "9-1", "move": "pan-left", "depth": false, "line": 1 },
+        { "pick": "10-1", "move": "pan-right", "depth": false, "line": 2 }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "text": "見えない心の糸が、音もなく一本ずつ切れていくのです。",
+          "say": "みえないこころのいとが、おともなくいっぽんずつきれていくのです。"
+        },
+        {
+          "text": "それでも優しい人は、限界まで誰にも弱音を吐きません。",
+          "say": "それでもやさしいひとは、げんかいまでだれにもよわねをはきません。"
+        }
+      ],
+      "photo": [
+        { "pick": "11-1", "move": "punch-in", "depth": false, "line": 0 },
+        { "pick": "12-1", "move": "pull-back", "depth": false, "line": 1 }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "text": "そして持ち点がゼロになった瞬間、静かに決断します。",
+          "say": "そしてもちてんがゼロになったしゅんかん、しずかにけつだんします。"
+        },
+        {
+          "text": "相手を責めることも、言い訳を聞くこともしません。",
+          "say": "あいてをせめることも、いいわけをきくこともしません。"
+        },
+        {
+          "text": "ただ連絡を絶ち、あなたの前からそっと姿を消すのです。",
+          "say": "ただれんらくをたち、あなたのまえからそっとすがたをけすのです。"
+        }
+      ],
+      "photo": [
+        { "pick": "13-1", "move": "push-in", "depth": false, "line": 0 },
+        { "pick": "14-1", "move": "pan-right", "depth": false, "line": 1 },
+        { "pick": "15-1", "move": "pull-back", "depth": false, "line": 2 }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "text": "残された側は「なぜ急に」と戸惑うかもしれません。",
+          "say": "のこされたがわは、なぜきゅうに、ととまどうかもしれません。"
+        },
+        {
+          "text": "けれど突然変わったのではなく、ずっと一人で耐えていただけです。",
+          "say": "けれどとつぜんかわったのではなく、ずっとひとりでたえていただけです。"
+        }
+      ],
+      "photo": [
+        { "pick": "16-1", "move": "pan-left", "depth": false, "line": 0 },
+        { "pick": "17-1", "move": "push-in", "depth": false, "line": 1 }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "text": "一度閉じたその扉が、二度と開くことはありません。",
+          "say": "いちどとじたそのとびらが、にどとひらくことはありません。"
+        },
+        {
+          "text": "何も言わずに微笑んでいる人の沈黙ほど、重いものはないのです。",
+          "say": "なにもいわずにほほえんでいるひとのちんもくほど、おもいものはないのです。"
+        }
+      ],
+      "photo": [
+        { "pick": "18-1", "move": "pull-back", "depth": false },
+        { "pick": "19-1", "move": "push-in", "depth": false },
+        { "pick": "20-1", "move": "pull-back", "depth": false }
+      ]
+    }
+  ]
+}

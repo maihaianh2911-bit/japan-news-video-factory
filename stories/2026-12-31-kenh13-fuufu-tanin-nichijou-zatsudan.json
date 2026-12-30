@@ -1,0 +1,177 @@
+{
+  "stage": "script",
+  "issue": 439,
+  "date": "2026-12-31",
+  "title": "長年連れ添った夫婦が同じ家で「他人」になる本当の分岐点…意味のない日常の雑談に隠された心の合図",
+  "source": "家族社会学・熟年夫婦の日常会話（呼びかけへの応答）と関係満足度に関する調査",
+  "style": "otona",
+  "masthead": "長年連れ添った夫婦が\n同じ家で「他人」になる分岐点",
+  "kicker": "夫婦の温度は雑談を聞く数秒で決まる",
+  "keywords": [
+    "他人",
+    "日常の雑談",
+    "心の合図",
+    "数秒"
+  ],
+  "pace": {
+    "speed": 1.13,
+    "line_pause": 0.24,
+    "scene_pause": 0.40
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": false,
+    "text": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/kotoba-modern-rhodes.mp3",
+    "file:stories/media/2026-12-31-kenh13-fuufu-tanin-nichijou-zatsudan/shot_00.jpg",
+    "file:stories/media/2026-12-31-kenh13-fuufu-tanin-nichijou-zatsudan/shot_01.jpg",
+    "file:stories/media/2026-12-31-kenh13-fuufu-tanin-nichijou-zatsudan/shot_02.jpg",
+    "file:stories/media/2026-12-31-kenh13-fuufu-tanin-nichijou-zatsudan/shot_03.jpg",
+    "file:stories/media/2026-12-31-kenh13-fuufu-tanin-nichijou-zatsudan/shot_04.jpg",
+    "file:stories/media/2026-12-31-kenh13-fuufu-tanin-nichijou-zatsudan/shot_05.jpg",
+    "file:stories/media/2026-12-31-kenh13-fuufu-tanin-nichijou-zatsudan/shot_06.jpg",
+    "file:stories/media/2026-12-31-kenh13-fuufu-tanin-nichijou-zatsudan/shot_07.jpg",
+    "file:stories/media/2026-12-31-kenh13-fuufu-tanin-nichijou-zatsudan/shot_08.jpg",
+    "file:stories/media/2026-12-31-kenh13-fuufu-tanin-nichijou-zatsudan/shot_09.jpg",
+    "file:stories/media/2026-12-31-kenh13-fuufu-tanin-nichijou-zatsudan/shot_10.jpg",
+    "file:stories/media/2026-12-31-kenh13-fuufu-tanin-nichijou-zatsudan/shot_11.jpg",
+    "file:stories/media/2026-12-31-kenh13-fuufu-tanin-nichijou-zatsudan/shot_12.jpg",
+    "file:stories/media/2026-12-31-kenh13-fuufu-tanin-nichijou-zatsudan/shot_13.jpg",
+    "file:stories/media/2026-12-31-kenh13-fuufu-tanin-nichijou-zatsudan/shot_14.jpg",
+    "file:stories/media/2026-12-31-kenh13-fuufu-tanin-nichijou-zatsudan/shot_15.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.25
+  },
+  "scenes": [
+    {
+      "lines": [
+        {
+          "text": "長年連れ添った夫婦が同じ家で「他人」になるのは、大きな喧嘩をした日ではない。",
+          "say": "ながねんつれそったふうふがおなじいえでたにんになるのは、おおきなけんかをしたひではない。"
+        },
+        {
+          "text": "本当の分かれ道は、もっと静かな日常の中に潜んでいる。",
+          "say": "ほんとうのわかれみちは、もっとしずかなにちじょうのなかにひそんでいる。"
+        }
+      ],
+      "photo": [
+        { "pick": "2-1", "move": "push-in", "depth": false, "focus": [0.50, 0.43], "line": 0 },
+        { "pick": "3-1", "move": "pull-back", "depth": false, "focus": [0.50, 0.42], "line": 1 }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "text": "すれ違いは、どうでもいい日常の雑談をしなくなった瞬間から始まる。",
+          "say": "すれちがいは、どうでもいいにちじょうのざつだんをしなくなったしゅんかんからはじまる。"
+        },
+        {
+          "text": "「駅前のパン屋が閉まっていた」「庭の花が少し咲いた」。",
+          "say": "えきまえのパンやがしまっていた、にわのはながすこしさいた。"
+        },
+        {
+          "text": "そんな何気ない一言には、「今日を共有したい」という合図が込められている。",
+          "say": "そんななにげないひとことには、きょうをきょうゆうしたい、というあいずがこめられている。"
+        }
+      ],
+      "photo": [
+        { "pick": "4-1", "move": "push-in", "depth": false, "focus": [0.50, 0.42] },
+        { "pick": "5-1", "move": "pan-right", "depth": false, "focus": [0.50, 0.42] },
+        { "pick": "6-1", "move": "pull-back", "depth": false, "focus": [0.50, 0.42] },
+        { "pick": "7-1", "move": "push-in", "depth": false, "focus": [0.50, 0.42] }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "text": "ところが相手がスマホを見たまま、「それで？用件は何？」と切り捨ててしまう。",
+          "say": "ところがあいてがスマホをみたまま、それで、ようけんはなに、ときりすててしまう。"
+        },
+        {
+          "text": "その瞬間、話しかけた側は静かに心の扉を閉ざすのだ。",
+          "say": "そのしゅんかん、はなしかけたがわはしずかにこころのとびらをとざすのだ。"
+        }
+      ],
+      "photo": [
+        { "pick": "8-1", "move": "pan-left", "depth": false, "focus": [0.50, 0.42] },
+        { "pick": "9-1", "move": "push-in", "depth": false, "focus": [0.50, 0.42] },
+        { "pick": "10-1", "move": "pull-back", "depth": false, "focus": [0.50, 0.45] }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "text": "一度や二度なら、笑って受け流せるかもしれない。",
+          "say": "いちどやにどなら、わらってうけながせるかもしれない。"
+        },
+        {
+          "text": "だが10年積み重なると、「この人に話しても無駄だ」という諦めに変わる。",
+          "say": "だがじゅうねんつみかさなると、このひとにはなしてもむだだ、というあきらめにかわる。",
+          "yellow": true
+        }
+      ],
+      "photo": [
+        { "pick": "11-1", "move": "pan-right", "depth": false, "focus": [0.50, 0.42], "line": 0 },
+        { "pick": "12-1", "move": "push-in", "depth": false, "focus": [0.50, 0.42], "line": 1 }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "text": "やがて食卓にはテレビの音だけが流れ、必要な連絡しか交わさなくなる。",
+          "say": "やがてしょくたくにはテレビのおとだけがながれ、ひつようなれんらくしかかわさなくなる。"
+        },
+        {
+          "text": "子どもが巣立ったあと、家に残るのは重たい沈黙だけだ。",
+          "say": "こどもがすだったあと、いえにのこるのはおもたいちんもくだけだ。"
+        },
+        {
+          "text": "同じ屋根の下にいながら、二人の心は何キロも離れてしまうのである。",
+          "say": "おなじやねのしたにいながら、ふたりのこころはなんキロもはなれてしまうのである。"
+        }
+      ],
+      "photo": [
+        { "pick": "13-1", "move": "pan-left", "depth": false, "focus": [0.50, 0.43], "line": 0 },
+        { "pick": "14-1", "move": "pull-back", "depth": false, "focus": [0.50, 0.44], "line": 1 }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "text": "一方でいくつになっても仲が良い夫婦は、小さな雑談を決して笑わない。",
+          "say": "いっぽうでいくつになってもなかがよいふうふは、ちいさなざつだんをけっしてわらわない。"
+        },
+        {
+          "text": "手を止めて顔を上げ、「そうか」と穏やかに耳を傾ける。",
+          "say": "てをとめてかおをあげ、そうか、とおだやかにみみをかたむける。"
+        }
+      ],
+      "photo": [
+        { "pick": "15-1", "move": "push-in", "depth": false, "focus": [0.50, 0.42], "line": 0 },
+        { "pick": "16-1", "move": "pan-right", "depth": false, "focus": [0.50, 0.42], "line": 1 }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "text": "最後に二人をつなぎ止めるのは、立派な正論ではない。",
+          "say": "さいごにふたりをつなぎとめるのは、りっぱなせいろんではない。"
+        },
+        {
+          "text": "意味のない話を顔を上げて聞けるかどうか、夫婦の温度はその数秒で決まるのだ。",
+          "say": "いみのないはなしをかおをあげてきけるかどうか、ふうふのおんどはそのすうびょうできまるのだ。",
+          "yellow": true
+        }
+      ],
+      "photo": [
+        { "pick": "17-1", "move": "pull-back", "depth": false, "focus": [0.50, 0.42] }
+      ]
+    }
+  ]
+}

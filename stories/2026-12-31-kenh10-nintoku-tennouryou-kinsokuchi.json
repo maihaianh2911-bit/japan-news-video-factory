@@ -1,0 +1,189 @@
+{
+  "stage": "script",
+  "issue": 436,
+  "date": "2026-12-31",
+  "title": "国の禁足地「仁徳天皇陵」――ピラミッドを超える全長486メートルの巨大古墳と明治5年に封印された黄金の甲冑",
+  "source": "宮内庁 陵墓管理資料・堺市博物館 大山古墳（仁徳天皇陵・全長486m）解説および明治5年石室崩落記録",
+  "style": "misuteri",
+  "kicker": "歴史ミステリー",
+  "keywords": [
+    "禁足地",
+    "仁徳天皇陵",
+    "486メートル",
+    "黄金の甲冑",
+    "ペルシャ",
+    "空白の4世紀",
+    "明治5年"
+  ],
+  "pace": {
+    "speed": 1.12,
+    "line_pause": 0.22,
+    "scene_pause": 0.28
+  },
+  "voice": 2.4,
+  "fx": {
+    "motion": true,
+    "depth": false,
+    "text": true,
+    "face": true,
+    "enhance": true
+  },
+  "searches": [
+    "music:file:stories/media/music/owner-flute-1-long.mp3",
+    "file:stories/media/2026-12-31-kenh10-nintoku-tennouryou-kinsokuchi/shot_00.jpg",
+    "file:stories/media/2026-12-31-kenh10-nintoku-tennouryou-kinsokuchi/shot_01.jpg",
+    "file:stories/media/2026-12-31-kenh10-nintoku-tennouryou-kinsokuchi/shot_02.jpg",
+    "file:stories/media/2026-12-31-kenh10-nintoku-tennouryou-kinsokuchi/shot_03.jpg",
+    "file:stories/media/2026-12-31-kenh10-nintoku-tennouryou-kinsokuchi/shot_04.jpg",
+    "file:stories/media/2026-12-31-kenh10-nintoku-tennouryou-kinsokuchi/shot_05.jpg",
+    "file:stories/media/2026-12-31-kenh10-nintoku-tennouryou-kinsokuchi/shot_06.jpg",
+    "file:stories/media/2026-12-31-kenh10-nintoku-tennouryou-kinsokuchi/shot_07.jpg",
+    "file:stories/media/2026-12-31-kenh10-nintoku-tennouryou-kinsokuchi/shot_08.jpg",
+    "file:stories/media/2026-12-31-kenh10-nintoku-tennouryou-kinsokuchi/shot_09.jpg",
+    "file:stories/media/2026-12-31-kenh10-nintoku-tennouryou-kinsokuchi/shot_10.jpg",
+    "file:stories/media/2026-12-31-kenh10-nintoku-tennouryou-kinsokuchi/shot_11.jpg",
+    "file:stories/media/2026-12-31-kenh10-nintoku-tennouryou-kinsokuchi/shot_12.jpg",
+    "file:stories/media/2026-12-31-kenh10-nintoku-tennouryou-kinsokuchi/shot_13.jpg",
+    "file:stories/media/2026-12-31-kenh10-nintoku-tennouryou-kinsokuchi/shot_14.jpg"
+  ],
+  "music": {
+    "pick": "1-1",
+    "volume": 0.44
+  },
+  "scenes": [
+    {
+      "misuteri": {
+        "lead": "国が調査を禁じる禁足地",
+        "title": "仁徳天皇陵",
+        "ruby": [
+          ["仁徳天皇陵", "にんとくてんのうりょう"]
+        ]
+      },
+      "photo": [
+        { "pick": "2-1", "move": "push-in", "depth": false, "focus": [0.5, 0.48], "line": 0 },
+        { "pick": "3-1", "move": "pan-right", "depth": false, "focus": [0.5, 0.50], "line": 1 }
+      ],
+      "lines": [
+        {
+          "text": "国の禁足地「仁徳天皇陵」。令和の今も一般人の立ち入りと発掘が固く禁じられている巨大墓だ。",
+          "say": "くにのきんそくち、にんとくてんのうりょう。れいわのいまもいっぱんじんのたちいりとはっくつがかたくきんじられているきょだいばかだ。"
+        },
+        {
+          "text": "三重の深い濠に囲まれた森の奥へは、研究者でさえ一歩も踏み込めない。",
+          "say": "さんじゅうのふかいほりにかこまれたもりのおくへは、けんきゅうしゃでさえいっぽもふみこめない。"
+        }
+      ]
+    },
+    {
+      "photo": [
+        { "pick": "4-1", "move": "push-in", "depth": false, "focus": [0.5, 0.48], "line": 0 },
+        { "pick": "5-1", "move": "pan-left", "depth": false, "focus": [0.5, 0.50], "line": 1 },
+        { "pick": "6-1", "move": "pull-back", "depth": false, "focus": [0.5, 0.48], "line": 2 }
+      ],
+      "lines": [
+        {
+          "text": "大阪府堺市に横たわるこの前方後円墳は、全長486メートルに達する。",
+          "say": "おおさかふさかいしによこたわるこのぜんぽうこうえんふんは、ぜんちょうよんひゃくはちじゅうろくメートルにたっする。"
+        },
+        {
+          "text": "クフ王のピラミッドをも凌ぐ世界最大級の墓だ。",
+          "say": "クフおうのピラミッドをもしのぐせかいさいだいきゅうのはかだ。"
+        },
+        {
+          "text": "延べ680万人を動員し、16年近い歳月をかけて築かれたと推計されている。",
+          "say": "のべろっぴゃくはちじゅうまんにんをどういんし、じゅうろくねんちかいさいげつをかけてきずかれたとすいけいされている。"
+        }
+      ]
+    },
+    {
+      "misuteri": {
+        "lead": "明治5年・崩落した石室の記録",
+        "title": "黄金の甲冑",
+        "ruby": [
+          ["黄金", "おうごん"],
+          ["甲冑", "かっちゅう"]
+        ]
+      },
+      "photo": [
+        { "pick": "7-1", "move": "push-in", "depth": false, "focus": [0.5, 0.50], "line": 0 },
+        { "pick": "8-1", "move": "pan-right", "depth": false, "focus": [0.5, 0.50], "line": 1 },
+        { "pick": "9-1", "move": "push-in", "depth": false, "focus": [0.5, 0.50], "line": 2 }
+      ],
+      "lines": [
+        {
+          "text": "だが明治5年、激しい風雨で墳丘の一部が崩れ、地下の石室が露出した記録が残る。",
+          "say": "だがめいじごねん、はげしいふううでふんきゅうのいちぶがくずれ、ちかのせきしつがろしゅつしたきろくがのこる。"
+        },
+        {
+          "text": "駆けつけた役人が暗闇を覗き込むと、巨大な石棺の横に異様な光が浮かび上がった。",
+          "say": "かけつけたやくにんがくらやみをのぞきこむと、きょだいなせっかんのよこにいようなひかりがうかびあがった。"
+        },
+        {
+          "text": "そこに眠っていたのは、まばゆい「黄金の甲冑」だった。",
+          "say": "そこにねむっていたのは、まばゆいおうごんのかっちゅうだった。"
+        }
+      ]
+    },
+    {
+      "photo": [
+        { "pick": "10-1", "move": "push-in", "depth": false, "focus": [0.5, 0.50], "line": 0 },
+        { "pick": "11-1", "move": "pan-left", "depth": false, "focus": [0.5, 0.48], "line": 1 },
+        { "pick": "12-1", "move": "pull-back", "depth": false, "focus": [0.5, 0.50], "line": 2 }
+      ],
+      "lines": [
+        {
+          "text": "さらに古代ペルシャ製のガラス器や鋭い鉄刀まで並んでいたと伝えられている。",
+          "say": "さらにこだいペルシャせいのガラスきやするどいてっとうまでならんでいたとつたえられている。"
+        },
+        {
+          "text": "当時の絵師が極秘に模写を残した直後、石室は再び厚い土の下へ埋め戻された。",
+          "say": "とうじのえしがごくひにもしゃをのこしたちょくご、せきしつはふたたびあついつちのしたへうめもどされた。"
+        },
+        {
+          "text": "なぜ数千キロ離れた西方の至宝が、古代の日本に眠っていたのか。",
+          "say": "なぜすうせんキロはなれたせいほうのしほうが、こだいのにほんにねむっていたのか。"
+        }
+      ]
+    },
+    {
+      "misuteri": {
+        "lead": "中国史書から消えた時代",
+        "title": "空白の4世紀",
+        "ruby": [
+          ["空白", "くうはく"],
+          ["世紀", "せいき"]
+        ]
+      },
+      "photo": [
+        { "pick": "13-1", "move": "push-in", "depth": false, "focus": [0.5, 0.46], "line": 0 },
+        { "pick": "14-1", "move": "pan-right", "depth": false, "focus": [0.5, 0.50], "line": 1 }
+      ],
+      "lines": [
+        {
+          "text": "この時代は中国の歴史書からも日本の記録が消えた「空白の4世紀」にあたる。",
+          "say": "このじだいはちゅうごくのれきししょからもにほんのきろくがきえた、くうはくのよんせいきにあたる。"
+        },
+        {
+          "text": "内部を本格調査すれば、日本古代史の定説が根底から覆るとも囁かれてきた。",
+          "say": "ないぶをほんかくちょうさすれば、にほんこだいしのていせつがこんていからくつがえるともささやかれてきた。"
+        }
+      ]
+    },
+    {
+      "photo": [
+        { "pick": "15-1", "move": "pull-back", "depth": false, "focus": [0.5, 0.48], "line": 0 },
+        { "pick": "16-1", "move": "push-in", "depth": false, "focus": [0.5, 0.50], "line": 1 }
+      ],
+      "lines": [
+        {
+          "text": "世界遺産となった今も、鉄の扉は固く閉ざされたままだ。",
+          "say": "せかいいさんとなったいまも、てつのとびらはかたくとざされたままだ。"
+        },
+        {
+          "text": "大都市の真ん中に浮かぶ漆黒の森は、1600年の秘密を今も静かに封印している。",
+          "say": "だいとしのまんなかにうかぶしっこくのもりは、せんろっぴゃくねんのひみつをいまもしずかにふういんしている。"
+        }
+      ]
+    }
+  ]
+}
