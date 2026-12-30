@@ -7528,11 +7528,13 @@ def hit_graph(hits):
 
 
 def music_args(music, duration, hits=()):
-    """Cinema v5.1 Broadcast Vocal-First Audio Mixer:
-    1. Normalizes & EQs voice BEFORE mixing (-14.5 LUFS, TP -1.5 dBTP) so pauses never pump BGM up by +13 dB.
+    """Cinema v5.1 Broadcast Vocal-First Audio Mixer (100% FFmpeg 6.1+ safe):
+    1. Applies NHK Voice EQ + zero-latency vocal compressor (+3 dB makeup at 44.1 kHz) BEFORE asplit/sidechain so
+       voice enters amix near -15.5 LUFS with zero sample-rate mismatch or 3s loudnorm lookahead deadlock.
     2. Applies Vocal Pocket EQ (-3.5 dB @ 1.1 kHz, -2.5 dB @ 2.6 kHz, HPF 90 Hz, LPF 9.5 kHz) to BGM.
-    3. Keeps BGM cleanly 19-22 dB below voice (-36.5 to -34.5 LUFS, hard-capped <= -32.5 LUFS) with smooth
-       sidechain ducking (ratio 2.6, attack 35 ms, release 320 ms) so TikTok Quality Advisor NEVER flags noise."""
+    3. Keeps BGM cleanly 20-25 dB below voice (-36.5 to -35.0 LUFS, hard-capped <= -32.5 LUFS) with smooth
+       sidechain ducking (ratio 2.6, attack 35 ms, release 320 ms), followed by transparent -14.5 LUFS
+       broadcast polish (~+1 dB trim, zero +13.3 dB brickwall noise pump)."""
     if style.misuteri:
         base_lufs = -36.5
     elif style.kotoba or style.otona or style.fushi:
@@ -7549,22 +7551,23 @@ def music_args(music, duration, hits=()):
     if start_sec <= 0.0 and "kagaku-scifi-tension" in str(getattr(music, "path", "")):
         start_sec = 7.8   # jump straight into the haunting dark piano motif at 0.0s instead of 8s of sub-bass
     voice_in = hit_graph(hits)
-    voice_eq_norm = (
+    voice_pre_eq = (
         "highpass=f=75,equalizer=f=145:t=q:w=1.1:g=1.8,equalizer=f=4200:t=q:w=1.8:g=-2.4,"
-        "loudnorm=I=-14.5:TP=-1.5:LRA=6"
+        "acompressor=threshold=-20dB:ratio=2.2:attack=15:release=180:makeup=3dB,"
+        "aformat=sample_rates=44100:channel_layouts=mono"
     )
     bgm_pocket_eq = (
         "aformat=channel_layouts=mono,highpass=f=90,lowpass=f=9500,"
         "equalizer=f=1100:t=q:w=1.2:g=-3.5,equalizer=f=2600:t=q:w=1.4:g=-2.5"
     )
     graph = (
-        f"{voice_in}[voice]{voice_eq_norm},asplit=2[v_main][sc];"
+        f"{voice_in}[voice]{voice_pre_eq},asplit=2[v_main][sc];"
         f"[2:a]{bgm_pocket_eq},"
-        f"loudnorm=I={level:.1f}:TP=-8:LRA=9,aresample=44100,"
+        f"loudnorm=I={level:.1f}:TP=-8:LRA=9,aresample=44100,aformat=sample_rates=44100:channel_layouts=mono,"
         f"afade=t=in:st=0:d=0.30,afade=t=out:st={fade_out:.2f}:d=2.4,atrim=0:{duration:.2f}[bgm_raw];"
         "[bgm_raw][sc]sidechaincompress=threshold=0.03:ratio=2.6:attack=35:release=320:makeup=1[music];"
         "[v_main][music]amix=inputs=2:duration=first:normalize=0,"
-        "alimiter=limit=0.95:attack=5:release=50:level=disabled,aresample=44100[mix]"
+        "loudnorm=I=-14.5:TP=-1.5:LRA=6,alimiter=limit=0.95:attack=5:release=50:level=disabled,aresample=44100[mix]"
     )
     skip = ["-ss", f"{start_sec:.2f}"] if start_sec > 0 else []
     return [*skip, "-stream_loop", "-1", "-i", music.path], ["-filter_complex", graph, "-map", "0:v", "-map", "[mix]"]

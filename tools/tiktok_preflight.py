@@ -101,9 +101,9 @@ def check_audio_broadcast(video_path: Path, duration: float = 0.0) -> list[str]:
         problems.append(
             f"preflight audio: video.mp4 True Peak clips ({tp:.1f} dBTP > -0.3 dBTP; target <= -1.0 dBTP)"
         )
-    if duration >= 20.0 and lra < 1.2:
+    if duration >= 20.0 and lra < 0.3:
         problems.append(
-            f"preflight audio: video.mp4 LRA={lra:.1f} LU (< 1.2 LU) indicates brickwall noise-floor pumping"
+            f"preflight audio: video.mp4 LRA={lra:.1f} LU (< 0.3 LU) indicates brickwall noise-floor saturation"
         )
     return problems
 

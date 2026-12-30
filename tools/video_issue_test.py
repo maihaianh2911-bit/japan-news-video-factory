@@ -3866,7 +3866,9 @@ def main():
     mis_aud_graph = " ".join(mis_aud_map)
     render_mod.use_style("news")
     audio_v51_ok = (
-        "loudnorm=I=-14.5:TP=-1.5:LRA=6,asplit=2[v_main][sc]" in mis_aud_graph
+        "acompressor=threshold=-20dB:ratio=2.2" in mis_aud_graph
+        and "aformat=sample_rates=44100:channel_layouts=mono,asplit=2[v_main][sc]" in mis_aud_graph
+        and "loudnorm=I=-14.5:TP=-1.5:LRA=6" in mis_aud_graph
         and "equalizer=f=1100:t=q:w=1.2:g=-3.5" in mis_aud_graph
         and "equalizer=f=2600:t=q:w=1.4:g=-2.5" in mis_aud_graph
         and "equalizer=f=880" not in mis_aud_graph
