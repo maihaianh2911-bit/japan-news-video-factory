@@ -1,0 +1,641 @@
+{
+  "demo": false,
+  "duration_seconds": 441.32,
+  "release": {
+    "url": "",
+    "published": "2026-12-31",
+    "publisher": "司馬遷『史記』秦始皇本紀・陳渉世家・睡虎地秦簡考古学アーカイブ",
+    "title": "秦の滅亡 — なぜ中国史上初の統一王朝「秦」は、わずか15年で滅び去ったのか（紀元前221–206）"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:QinShiHuang19century.jpg",
+      "title": "QinShiHuang19century.jpg",
+      "creator": "Unknown (18??–18??)",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Terracotta_Army,_View_of_Pit_1.jpg",
+      "title": "Terracotta Army, View of Pit 1.jpg",
+      "creator": "Jmhullot",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tomb_Terracotta_Group_of_Figurines,_Northern_Wei_(tomb_of_Sima_Jinlong).jpg",
+      "title": "Tomb Terracotta Group of Figurines, Northern Wei (tomb of Sima Jinlong).jpg",
+      "creator": "BY Chu",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Qinshihuang.jpg",
+      "title": "Qinshihuang.jpg",
+      "creator": "Unknown artistUnknown artist",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:026_S-83_Qin_Ban_Liang,_221-208_BC,_30mm.jpg",
+      "title": "026 S-83 Qin Ban Liang, 221-208 BC, 30mm.jpg",
+      "creator": "Gary Lee Todd, Ph.D.",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%A7%A6%E4%BB%A3%E9%90%B5%E6%AC%8A.jpg",
+      "title": "秦代鐵權.jpg",
+      "creator": "Vitsuha",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Bamboo_Slips_of_Qin_Dynasty_Unearthed_from_Shuihudi_2013-01.JPG",
+      "title": "Bamboo Slips of Qin Dynasty Unearthed from Shuihudi 2013-01.JPG",
+      "creator": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Burning_of_books_and_burying_of_scholars.jpg",
+      "title": "Burning of books and burying of scholars.jpg",
+      "creator": "Unknown (18??–18??)",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+      "title": "The Great Wall of China at Jinshanling-edit.jpg",
+      "creator": "Severin.stalder",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:GDSC_%E5%B2%AD%E5%8D%97%E7%A7%91%E6%8A%80%E7%BA%B5%E6%A8%AA_02.jpg",
+      "title": "GDSC 岭南科技纵横 02.jpg",
+      "creator": "TONY LU",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Fire_Destroying_the_Epang_Palace_by_Kimura_Buzan_(MOMA_Ibaraki).jpg",
+      "title": "Fire Destroying the Epang Palace by Kimura Buzan (MOMA Ibaraki).jpg",
+      "creator": "Kimura Buzan",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Qin_Bamboo_Slips,_Copy_(10195098963).jpg",
+      "title": "Qin Bamboo Slips, Copy (10195098963).jpg",
+      "creator": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Terracota_Warriors_-_Guardians_of_China%27s_First_Emperor_at_the_National_Geographic_Museum_-_4116782456.jpg",
+      "title": "Terracota Warriors - Guardians of China's First Emperor at the National Geographic Museum - 4116782456.jpg",
+      "creator": "ShashiBellamkonda",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hillebard_Kina.JPG",
+      "title": "Hillebard Kina.JPG",
+      "creator": "Bairuilong",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Jin_Ke_assassination_attempt_Wu_Family_Shrine.jpg",
+      "title": "Jin Ke assassination attempt Wu Family Shrine.jpg",
+      "creator": "ReijiYamashina777",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Qin_Uprisings.png",
+      "title": "Qin Uprisings.png",
+      "creator": "SY",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%98%BF%E6%88%BF%E5%AE%AB%E5%89%8D%E6%AE%BF%E9%81%97%E5%9D%80%E5%A4%AF%E5%9C%9F%E5%8F%B0%E8%A5%BF%E4%BE%A7_2023-10-01_11.jpg",
+      "title": "阿房宫前殿遗址夯土台西侧 2023-10-01 11.jpg",
+      "creator": "Kcx36",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Funerary_figurines_from_the_mausoleum_of_Lu_Wu,_Prince_of_Liang.jpg",
+      "title": "Funerary figurines from the mausoleum of Lu Wu, Prince of Liang.jpg",
+      "creator": "Flickr user Gary Todd",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_(Dennis)_-_China-7252.jpg",
+      "title": "Flickr - archer10 (Dennis) - China-7252.jpg",
+      "creator": "Dennis G. Jarvis",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:YuuzhoufengWXM.jpg",
+      "title": "YuuzhoufengWXM.jpg",
+      "creator": "Huangchenhai",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%90%85%E7%90%8A%E5%8F%B0%E5%88%BB%E7%9F%B3%E6%8B%93%E7%89%87.jpg",
+      "title": "琅琊台刻石拓片.jpg",
+      "creator": "UnknownUnknown ，可能是zh:李斯",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Qin_dynasty_bronze_chariot_and_horses.jpg",
+      "title": "Qin dynasty bronze chariot and horses.jpg",
+      "creator": "No machine-readable author provided. Robin Chen assumed (based on copyright claims).",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%A7%A6%E4%BA%8C%E4%B8%96%E8%83%A1%E4%BA%A5%E5%A2%93.JPG",
+      "title": "秦二世胡亥墓.JPG",
+      "creator": "Violaynz",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Xiang_Yu.png",
+      "title": "Xiang Yu.png",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Liu-bang.jpg",
+      "title": "Liu-bang.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%B7%A8%E9%B9%BF%E4%B9%8B%E6%88%B0_%E9%82%A2%E5%8F%B0%E5%8D%9A%E7%89%A9%E9%A4%A8.jpg",
+      "title": "巨鹿之戰 邢台博物館.jpg",
+      "creator": "Vitsuha",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Xiang_Yu.jpg",
+      "title": "Xiang Yu.jpg",
+      "creator": "ShangGuan Zhou（上官周）",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Terrakottaarm%C3%A9n-13.jpg",
+      "title": "Terrakottaarmén-13.jpg",
+      "creator": "This image was produced by me, David Castor (user:dcastor). The pictures I submit to the Wikipedia Project are released ",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Fenghuang_Tai_in_Xianyang_04_2012-09.JPG",
+      "title": "Fenghuang Tai in Xianyang 04 2012-09.JPG",
+      "creator": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Portraits_of_Famous_Men_-_Liu_Bang.jpg",
+      "title": "Portraits of Famous Men - Liu Bang.jpg",
+      "creator": "Unknown Chinese artist",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%22%E7%9A%87%E5%90%8E%E4%B9%8B%E7%8E%BA%22%E7%8E%89%E5%8D%B0.jpg",
+      "title": "\"皇后之玺\"玉印.jpg",
+      "creator": "Antolavoasio",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Dahuting_tomb_banquet_scene,_mural_detail,_Eastern_Han_Dynasty.jpg",
+      "title": "Dahuting tomb banquet scene, mural detail, Eastern Han Dynasty.jpg",
+      "creator": "Ancient Chinese artists of the late Eastern Han period",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:ChangXingongdeng.jpg",
+      "title": "ChangXingongdeng.jpg",
+      "creator": "User Refrain on zh.wikipedia",
+      "license": "CC BY 1.0",
+      "license_url": "https://creativecommons.org/licenses/by/1.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%A7%A6%E5%A7%8B%E7%9A%87%E5%B8%9D%E9%99%B5%C2%B7%E7%A7%A6%E5%A7%8B%E7%9A%87%E9%99%B5%C2%B7%E8%A5%BF%E5%AE%89%E8%87%A8%E6%BD%BC%C2%B7%EF%BC%88%E5%B0%81%E5%9C%9F%E6%AD%A3%E5%8C%97%E5%81%B4%EF%BC%89.jpg",
+      "title": "秦始皇帝陵·秦始皇陵·西安臨潼·（封土正北側）.jpg",
+      "creator": "Legolas1024",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "AivisSpeech:まお",
+  "music": {
+    "title": "satie-gnossienne-1.ogg",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "なぜ中国史上初の統一王朝「秦」は、\nわずか15年で滅び去ったのか",
+      "lines": [
+        "なぜ中国史上初の統一王朝「秦」は、わずか15年で滅び去ったのか。",
+        "500年続いた戦乱を終わらせ、100万の大軍と鉄の法律で全土を支配した史上最強の帝国だった。",
+        "だがその巨大帝国を内側から打ち砕いたのは、隣国の王でも大将軍でもなく、泥にまみれたたった900人の農民だったのである。",
+        "始皇帝は「一世から万世まで永遠に続く」と宣言したにもかかわらず、なぜ最強のシステムは自らの厳しさによって自滅したのか。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "なぜちゅうごくしじょうはつのとういつおうちょう、しんは、わずかじゅうごねんでほろびさったのか。",
+        "ごひゃくねんつづいたせんらんをおわらせ、ひゃくまんのたいぐんとてつのほうりつでぜんどをしはいしたしじょうさいきょうのていこくだった。",
+        "だがそのきょだいていこくをうちがわからうちくだいたのは、りんごくのおうでもだいしょうぐんでもなく、どろにまみれたたったきゅうひゃくにんののうみんだったのである。",
+        "しこうていは、いっせいからばんせいまでえいえんにつづく、とせんげんしたにもかかわらず、なぜさいきょうのシステムはみずからのきびしさによってじめつしたのか。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "紀元前221〜前206年 秦帝国",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:QinShiHuang19century.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:QinShiHuang19century.jpg",
+        "https://commons.wikimedia.org/wiki/File:Terracotta_Army,_View_of_Pit_1.jpg",
+        "https://commons.wikimedia.org/wiki/File:Tomb_Terracotta_Group_of_Figurines,_Northern_Wei_(tomb_of_Sima_Jinlong).jpg"
+      ]
+    },
+    {
+      "label": "第一章",
+      "headline": "休むことを許されなかった巨大帝国",
+      "lines": [
+        "紀元前221年、秦王・政は6つの大国をすべて滅ぼし、初めて「皇帝」を名乗った。",
+        "始皇帝はバラバラだった文字、貨幣、重さの単位、さらには馬車の車輪の幅まで全国一律に統一する。",
+        "この驚異的な効率を生み出したのが、一切の例外を許さない「法家」の法律システムだった。",
+        "1975年に発掘された竹簡『睡虎地秦簡』には、役人が種の数や牛の体重をわずかに誤っただけで罰金や労役を科される細かな規定がびっしりと記されていた。",
+        "さらに思想まで統制するため民間の書物を焼き払う『焚書』を断行し、異議を唱える学者たちを厳しく弾圧した。",
+        "だが統一後も、始皇帝は長い戦乱で疲弊した民衆に一日たりとも休息を与えなかった。",
+        "北の匈奴を防ぐ万里の長城に30万人、南の南越遠征と霊渠の運河掘削に50万人を動員する。",
+        "さらに巨大宮殿・阿房宮と、地下に8000体もの兵馬俑を並べた始皇帝陵の建設に70万人以上が駆り出された。",
+        "当時の総人口およそ2000万人のうち、働き盛りの成人男性の大半が常に戦場か工事現場へ連れ去られていたのである。",
+        "戦時用の極限動員エンジンを平時にも全開で回し続けたことで、帝国の大地には静かに怒りのマグマが溜まり始めていた。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "きげんぜんにひゃくにじゅういちねん、しんおう、せいはむっつのたいこくをすべてほろぼし、はじめてこうていをなのった。",
+        "しこうていはバラバラだったもじ、かへい、おもさのたんい、さらにはばしゃのしゃりんのはばまでぜんこくいちりつにとういつする。",
+        "このきょういてきなこうりつをうみだしたのが、いっさいのれいがをゆるさないほうかのほうりつシステムだった。",
+        "せんきゅうひゃくななじゅうごねんにはっくつされたちくかん、すいこちしんかんには、やくにんがたねのかずやうしのたいじゅうをわずかにあやまっただけでばっきんやろうえきをかされるこまかなきていがびっしりとしるされていた。",
+        "さらにしそうまでとうせいするためみんかんのしょもつをやきはらうふんしょをだんこうし、いぎをとなえるがくしゃたちをきびしくだんあつした。",
+        "だがとういつごも、しこうていはながいせんらんでひへいしたみんしゅうにいちにちたりともきゅうそくをあたえなかった。",
+        "きたのきょうどをふせぐばんりのちょうじょうにさんじゅうまんにん、みなみのなんえつえんせいとれいきょのうんがくっさくにごじゅうまんにんをどういんする。",
+        "さらにきょだいきゅうでん、あぼうきゅうと、ちかにはっせんたいものへいばようをならべたしこうていりょうのけんせつにななじゅうまんにんいじょうがかりだされた。",
+        "とうじのそうじんこうおよそにせんまんにんのうち、はたらきざかりのせいじんだんせいのたいはんがつねにせんじょうかこうじげんばへつれさられていたのである。",
+        "せんじようのきょくげんどういんエンジンをへいじにもぜんかいでまわしつづけたことで、ていこくのだいちにはしずかにいかりのマグマがたまりはじめていた。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "紀元前221〜前210年 始皇帝の国家改造",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Qinshihuang.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Qinshihuang.jpg",
+        "https://commons.wikimedia.org/wiki/File:026_S-83_Qin_Ban_Liang,_221-208_BC,_30mm.jpg",
+        "https://commons.wikimedia.org/wiki/File:%E7%A7%A6%E4%BB%A3%E9%90%B5%E6%AC%8A.jpg",
+        "https://commons.wikimedia.org/wiki/File:Bamboo_Slips_of_Qin_Dynasty_Unearthed_from_Shuihudi_2013-01.JPG",
+        "https://commons.wikimedia.org/wiki/File:Burning_of_books_and_burying_of_scholars.jpg",
+        "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+        "https://commons.wikimedia.org/wiki/File:GDSC_%E5%B2%AD%E5%8D%97%E7%A7%91%E6%8A%80%E7%BA%B5%E6%A8%AA_02.jpg",
+        "https://commons.wikimedia.org/wiki/File:Fire_Destroying_the_Epang_Palace_by_Kimura_Buzan_(MOMA_Ibaraki).jpg"
+      ]
+    },
+    {
+      "label": "立体地図",
+      "headline": "南北3000キロを貫いた極限の国家動員",
+      "lines": [
+        "北の砂漠から南の熱帯雨林まで南北3000キロにわたる戦線へ、何百万もの農民が徒歩で送り込まれた。",
+        "そして彼らの首を絞めていたのが、「天災であっても期日に遅れれば厳罰に処す」という冷酷無比な法律だった。",
+        "道路網である『秦直道』は軍隊を素早く送るために建設されたが、同時に民衆の体力を限界まで奪い尽くしていた。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "きたのさばくからみなみのねったいうりんまでなんぼくさんぜんキロにわたるせんせんへ、なんびゃくまんもののうみんがとほでおくりこまれた。",
+        "そしてかれらのくびをしめていたのが、てんさいであってもきじつにおくれればげんばつにしょす、というれいこくむひなほうりつだった。",
+        "どうろもうであるしんちょくどうはぐんたいをすばやくおくるためにけんせつされたが、どうじにみんしゅうのたいりょくをげんかいまでうばいつくしていた。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "紀元前215〜前210年 長城・秦直道・霊渠",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "第二章",
+      "headline": "遅刻すれば死刑――大沢郷の豪雨と900人の反乱",
+      "lines": [
+        "運命の歯車が狂い始めたのは、始皇帝が旅先で急死した翌年、紀元前209年の夏だった。",
+        "北辺の漁陽を守備するため駆り出された900人の貧しい農民たちが、大沢郷という村で記録的な豪雨に足止めされた。",
+        "道は濁流に沈み、どう計算しても到着期限には間に合わない。",
+        "農民の班長だった陳勝と呉広は、恐るべき二者択一を突きつけられた。",
+        "このまま進んで遅刻しても法律によって斬首、逃亡しても斬首、そして反乱を起こしても死罪だったのである。",
+        "「どうせ死ぬなら、大義名分を掲げて国を奪うために死のうではないか。」",
+        "彼らは魚の腹に「陳勝王」と書いた布を忍ばせ、夜の森で狐の鳴き真似をして兵士たちの恐怖を熱狂へと変えた。",
+        "陳勝は泥の中で立ち上がり、「王侯将相いずくんぞ種あらんや」、王や将軍に血筋など決まっているものかと叫んだ。",
+        "竹と木を削って武器にしたたった900人の蜂起は、わずか1か月で数万人の大軍へと膨れ上がり、中国全土へ野火のように燃え広がった。",
+        "陳勝自身はわずか半年で部下に裏切られて倒れたものの、一度開いた反乱の風穴は二度と塞がらなかった。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "うんめいのはぐるまがくるいはじめたのは、しこうていがたびさきできゅうししたよくねん、きげんぜんにひゃくくねんのなつだった。",
+        "ほくへんのぎょようをしゅびするためかりだされたきゅうひゃくにんのまずしいのうみんたちが、だいたくごうというむらできろくてきなごううにあしどめされた。",
+        "みちはだくりゅうにしずみ、どうけいさんしてもとうちゃくきげんにはまにあわない。",
+        "のうみんのはんちょうだったちんしょうとごこうは、おそるべきにしゃたくいつをつきつけられた。",
+        "このままですすんでちこくしてもほうりつによってざんしゅ、とうぼうしてもざんしゅ、そしてはんらんをおこしてもしざいだったのである。",
+        "どうせしぬなら、たいぎめいぶんをかかげてくにをうばうためにしのうではないか。",
+        "かれらはさかなのはらにちんしょうおうとかいたぬのをしのばせ、よるのもりできつねのなきまねをしてへいしたちのきょうふをねっきょうへとかえた。",
+        "ちんしょうはどろのなかでたちあがり、おうこうしょうしょういずくんぞしゅあらんや、おうやしょうぐんにちすじなどきまっているものかとさけんだ。",
+        "たけときをけずってぶきにしたたったきゅうひゃくにんのほうきは、わずかいっかげつですうまんにんのたいぐんへとふくれあがり、ちゅうごくぜんどへのびのようにもえひろがった。",
+        "ちんしょうじしんはわずかはんとしでぶかにうらぎられてたおれたものの、いちどあいたはんらんのかざあなはにどとふさがらなかった。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "紀元前209年7月 陳勝・呉広の蜂起",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Qin_Bamboo_Slips,_Copy_(10195098963).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Qin_Bamboo_Slips,_Copy_(10195098963).jpg",
+        "https://commons.wikimedia.org/wiki/File:Terracota_Warriors_-_Guardians_of_China%27s_First_Emperor_at_the_National_Geographic_Museum_-_4116782456.jpg",
+        "https://commons.wikimedia.org/wiki/File:Hillebard_Kina.JPG",
+        "https://commons.wikimedia.org/wiki/File:Jin_Ke_assassination_attempt_Wu_Family_Shrine.jpg",
+        "https://commons.wikimedia.org/wiki/File:Qin_Uprisings.png",
+        "https://commons.wikimedia.org/wiki/File:%E9%98%BF%E6%88%BF%E5%AE%AB%E5%89%8D%E6%AE%BF%E9%81%97%E5%9D%80%E5%A4%AF%E5%9C%9F%E5%8F%B0%E8%A5%BF%E4%BE%A7_2023-10-01_11.jpg"
+      ]
+    },
+    {
+      "label": "立体地図",
+      "headline": "大沢郷の火花から全国一斉蜂起へ",
+      "lines": [
+        "本来なら北の漁陽へ向かうはずだった900人は進路を西へ転じ、瞬く間に帝都の関門・函谷関へと迫った。",
+        "失敗を一切許さない完璧な厳罰ルールが、逆に人々から「従う理由」を奪い去った瞬間だった。",
+        "かつて秦に滅ぼされた楚や趙、斉といった旧六国の遺臣たちも一斉に武器を取り、帝国の支配はわずか数か月で瓦解していった。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ほんらいならきたのぎょようへむかうはずだったきゅうひゃくにんはしんろをにしへてんじ、またたくまにていとのかんもん、かんこくかんへとせまった。",
+        "しっぱいをいっさいゆるさないかんぺきなげんばつルールが、ぎゃくにひとびとからしたがうりゆうをうばいさったしゅんかんだった。",
+        "かつてしんにほろぼされたそやちょう、せいといったきゅうりっこくのいしんたちもいっせいにぶきをとり、ていこくのしはいはわずかすうかげつでがかいしていった。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "紀元前209年 大沢郷から函谷関への衝撃波",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "第三章",
+      "headline": "馬を鹿と呼ばせた宮廷の狂気",
+      "lines": [
+        "それでも秦の軍事力はまだ圧倒的であり、名将・章邯が囚人を率いて出撃すると陳勝の反乱軍を次々と撃破した。",
+        "帝国に致命傷を与えたもう一つの毒は、外の反乱軍ではなく帝都・咸陽の宮廷内部にあった。",
+        "真夏の巡幸中に始皇帝が息を引き取ると、趙高は死臭をごまかすため塩漬けの魚を馬車に積んで2か月も死を隠し通した。",
+        "始皇帝が急死した際、宦官の趙高は宰相の李斯と共謀して遺言を書き換え、優秀な長男・扶蘇と北辺の名将・蒙恬を自害へ追い込んでいた。",
+        "傀儡の二世皇帝・胡亥を操った趙高は、やがて李斯をも処刑して権力を独占する。",
+        "ある日、趙高は宮廷に一頭の鹿を引き出し、皇帝に向かって「見事な馬でございます」と献上した。",
+        "正直に「鹿です」と答えた家臣たちが次々と処罰されたことで、宮廷では誰一人として反乱の真実を報告できなくなった。",
+        "これが現代の日本語「馬鹿」の語源とも伝えられる『指鹿為馬』の恐怖政治である。",
+        "二世皇帝は宮殿の奥で快楽に溺れ、増税と処刑だけを繰り返した末、やがてその趙高自身の手によって自害させられることになる。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "それでもしんのぐんじりょくはまだあっとうてきであり、めいしょう、しょうかんがしゅうじんをひきいてしゅつげきするとちんしょうのはんらんぐんをつぎつぎとげきはした。",
+        "ていこくにちめいしょうをあたえたもうひとつのどくは、そとのはんらんぐんではなくていと、かんようのきゅうていないぶにあった。",
+        "まなつのじゅんこうちゅうにしこうていがいきをひきとると、ちょうこうはししゅうをごまかすためしおづけのさかなをばしゃにつんでにかげつもしをかくしとおした。",
+        "しこうていがきゅうししたさい、かんがんのちょうこうはさいしょうのりしときょうぼうしてゆいごんをかきかえ、ゆうしゅうなちょうなん、ふそとほくへんのめいしょう、もうてんをじがいへおいこんでいた。",
+        "かいらいのにせいこうてい、こがいをあやつったちょうこうは、やがてりしをもしょけいしてけんりょくをどくせんする。",
+        "あるひ、ちょうこうはきゅうていにいっとうのしかをひきだし、こうていにむかって、みごとなうまでございます、とけんじょうした。",
+        "しょうじきにしかですとこたえたかしんたちがつぎつぎとしょばつされたことで、きゅうていではだれひとりとしてはんらんのしんじつをほうこくできなくなった。",
+        "これがげんだいのにほんご、ばかのごげんともつたえられるしろくいばのきょうふせいじである。",
+        "にせいこうていはきゅうでんのおくでかいらくにおぼれ、ぞうぜいとしょけいだけをくりかえしたすえ、やがてそのちょうこうじしんのてによってじがいさせられることになる。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "紀元前210〜前207年 趙高の専横と機能不全",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Funerary_figurines_from_the_mausoleum_of_Lu_Wu,_Prince_of_Liang.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Funerary_figurines_from_the_mausoleum_of_Lu_Wu,_Prince_of_Liang.jpg",
+        "https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_(Dennis)_-_China-7252.jpg",
+        "https://commons.wikimedia.org/wiki/File:YuuzhoufengWXM.jpg",
+        "https://commons.wikimedia.org/wiki/File:%E7%90%85%E7%90%8A%E5%8F%B0%E5%88%BB%E7%9F%B3%E6%8B%93%E7%89%87.jpg",
+        "https://commons.wikimedia.org/wiki/File:Qin_dynasty_bronze_chariot_and_horses.jpg",
+        "https://commons.wikimedia.org/wiki/File:%E7%A7%A6%E4%BA%8C%E4%B8%96%E8%83%A1%E4%BA%A5%E5%A2%93.JPG"
+      ]
+    },
+    {
+      "label": "第四章",
+      "headline": "項羽と劉邦――鉅鹿の決戦と咸陽陥落",
+      "lines": [
+        "紀元前207年、反乱軍の中から二つの巨星が躍り出た。",
+        "楚の名門武将の血を引く圧倒的武力の項羽と、市井の役人出身で人の心を掴む天才・劉邦である。",
+        "黄河の北・鉅鹿では、秦の主力軍40万に対して諸侯の軍が恐れをなして城壁の陰に震えていた。",
+        "そこへ現れた26歳の項羽は、河を渡ると乗ってきた船をすべて沈め、飯を炊く釜を叩き割り、わずか3日分の食糧だけを持たせて突撃を命じた。",
+        "退路を断たれた楚軍は一人で十人に当たる鬼神の戦いぶりで9度激突し、ついに秦の北方軍を壊滅させる。",
+        "さらに残る秦の名将・章邯も、敗戦を報告すれば趙高に一族皆殺しにされると悟り、20万の兵ごと項羽に降伏したのである。",
+        "最強の軍隊が敵ではなく味方の宮廷を恐れて武器を捨てたこの瞬間、秦帝国の命運は完全に尽きた。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "きげんぜんにひゃくななねん、はんらんぐんのなかからふたつのきょせいがおどりでた。",
+        "そのめいもんぶしょうのちをひくあっとうてきぶりょくのこううと、しせいのやくにんしゅっしんでひとのこころをつかむてんさい、りゅうほうである。",
+        "こうがのきた、きょろくでは、しんのしゅりょくぐんよんじゅうまんにたいしてしょこうのぐんがおそれをなしてじょうへきのかげにふるえていた。",
+        "そこへあらわれたにじゅうろくさいのこううは、かわをわたるとのってきたふねをすべてしずめ、めしをたくかまをたたきわり、わずかみっかぶんのしょくりょうだけをもたせてとつげきをめいじた。",
+        "たいろをたたれたそぐんはひとりでじゅうにんにあたるきしんのたたかいぶりでくどげきとつし、ついにしんのほっぽうぐんをかいめつさせる。",
+        "さらにのこるしんのめいしょう、しょうかんも、はいせんをほうこくすればちょうこうにいちぞくみなごろしにされるとさとり、にじゅうまんのへいごとこううにこうふくしたのである。",
+        "さいきょうのぐんたいがてきではなくみかたのきゅうていをおそれてぶきをすてたこのしゅんかん、しんていこくのめいうんはかんぜんにつきた。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "紀元前207〜前206年 船を沈め釜を割った死闘",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Xiang_Yu.png",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Xiang_Yu.png",
+        "https://commons.wikimedia.org/wiki/File:Liu-bang.jpg",
+        "https://commons.wikimedia.org/wiki/File:%E5%B7%A8%E9%B9%BF%E4%B9%8B%E6%88%B0_%E9%82%A2%E5%8F%B0%E5%8D%9A%E7%89%A9%E9%A4%A8.jpg",
+        "https://commons.wikimedia.org/wiki/File:Xiang_Yu.jpg",
+        "https://commons.wikimedia.org/wiki/File:Terrakottaarm%C3%A9n-13.jpg",
+        "https://commons.wikimedia.org/wiki/File:Fenghuang_Tai_in_Xianyang_04_2012-09.JPG"
+      ]
+    },
+    {
+      "label": "立体地図",
+      "headline": "鉅鹿の主力壊滅と劉邦の咸陽一番乗り",
+      "lines": [
+        "項羽が北の鉅鹿で秦の主力軍を釘付けにしている間、南の迂回路を進んだ劉邦は戦わずして降伏を受け入れながら関中へ入った。",
+        "紀元前206年10月、最後の秦王・子嬰が首に組紐をかけて城門を出、統一からわずか15年で秦帝国は地上から消滅したのである。",
+        "どれほど強大な城壁も100万の軍勢も、人々の心が離れた帝国を守り抜くことはできなかったのである。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "こううがきたのきょろくでしんのしゅりょくぐんをくぎづけにしているあいだ、みなみのうかいろをすすんだりゅうほうはたたかわずしてこうふくをうけいれながらかんちゅうへはいった。",
+        "きげんぜんにひゃくろくねんじゅうがつ、さいごのしんおう、しえいがくびにくみひもをかけてじょうもんをで、とういつからわずかじゅうごねんでしんていこくはちじょうからしょうめつしたのである。",
+        "どれほどきょうだいなじょうへきもひゃくまんのぐんぜいも、ひとびとのこころがはなれたていこくをまもりぬくことはできなかったのである。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "紀元前207〜前206年 帝国の終焉",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "第五章",
+      "headline": "厳しすぎた法が遺した400年の教訓",
+      "lines": [
+        "咸陽に入った劉邦は略奪を一切禁じ、人々を苦しめた複雑怪奇な秦の法律をすべて廃止すると宣言した。",
+        "諸将が金銀財宝に群がる中、部下の蕭何だけは秦の役所から全国の地図と戸籍台帳を押収し、次の天下統治の礎を手に入れた。",
+        "残したルールは「人を殺した者は死刑、傷つけた者と盗んだ者は処罰する」というたった3つの『法三章』だけだった。",
+        "長年の恐怖から解放された関中の人々は涙を流して歓喜し、この人心掌握こそが後に項羽を破って漢帝国を築く最大の原動力となる。",
+        "戦乱を勝ち抜くために研ぎ澄まされた「一切の失敗を許さない刃」は、平時に人々を治める瞬間、帝国自身の首を絞める凶器へと変わった。",
+        "だが始皇帝が創った郡県制と統一文字という骨格の上に、秦の失敗を反面教師とした寛容さを重ねたことで、その後400年続く漢王朝の繁栄が生まれたのである。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "かんようにはいったりゅうほうはりゃくだつをいっさいきんじ、ひとびとをくるしめたふくざつかいきなしんのほうりつをすべてはいしするとせんげんした。",
+        "しょしょうがきんぎんざいほうにむらがるなか、ぶかのしょうかだけはしんのやくしょからぜんこくのちずとこせきだいちょうをおうしゅうし、つぎのてんかとうちのいしずえをてにいれた。",
+        "のこしたルールは、ひとをころしたものはしけい、きずつけたものとぬすんだものはしょばつする、というたったみっつのほうさんしょうだけだった。",
+        "ながねんのきょうふからかいほうされたかんちゅうのひとびとはなみだをながしてかんきし、このじんしんしょうあくこそがのちにこううをやぶってかんていこくをきずくさいだいのげんどうりょくとなる。",
+        "せんらんをかちぬくためにとぎすまされたいっさいのしっぱいをゆるさないやいばは、へいじにひとびとをおさめるしゅんかん、ていこくじしんのくびをしめるきょうきへとかわった。",
+        "だがしこうていがつくったぐんけんせいととういつもじというこっかくのうえに、しんのしっぱいをはんめんきょうしとしたかんようさをかさねたことで、そのごよんひゃくねんつづくかんおうちょうのはんえいがうまれたのである。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "紀元前206年〜漢帝国 法三章と歴史の逆説",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Portraits_of_Famous_Men_-_Liu_Bang.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Portraits_of_Famous_Men_-_Liu_Bang.jpg",
+        "https://commons.wikimedia.org/wiki/File:%22%E7%9A%87%E5%90%8E%E4%B9%8B%E7%8E%BA%22%E7%8E%89%E5%8D%B0.jpg",
+        "https://commons.wikimedia.org/wiki/File:Dahuting_tomb_banquet_scene,_mural_detail,_Eastern_Han_Dynasty.jpg",
+        "https://commons.wikimedia.org/wiki/File:ChangXingongdeng.jpg",
+        "https://commons.wikimedia.org/wiki/File:%E7%A7%A6%E5%A7%8B%E7%9A%87%E5%B8%9D%E9%99%B5%C2%B7%E7%A7%A6%E5%A7%8B%E7%9A%87%E9%99%B5%C2%B7%E8%A5%BF%E5%AE%89%E8%87%A8%E6%BD%BC%C2%B7%EF%BC%88%E5%B0%81%E5%9C%9F%E6%AD%A3%E5%8C%97%E5%81%B4%EF%BC%89.jpg"
+      ]
+    }
+  ]
+}
