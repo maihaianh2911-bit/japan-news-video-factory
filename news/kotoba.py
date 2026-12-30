@@ -126,6 +126,12 @@ def ease(v: float) -> float:
     return v * v * (3.0 - 2.0 * v)
 
 
+def _motion_curve(u: float) -> float:
+    """Immediate strong-launch C1 camera curve (de/du = 1.35 at u=0, smooth settle, zero Frame-0 freeze)."""
+    t = clamp(u)
+    return 0.68 * t + 0.32 * (1.0 - ((1.0 - t) ** 2.1))
+
+
 def _pick_font_path(prefer: str) -> str:
     if prefer == "gothic":
         order = (BLACK_FONT, ROUNDED_FONT, MINCHO_FONT)
@@ -366,7 +372,7 @@ def _render_photo_at(
         src_im = raw_im if (not is_bk or _is_book_hook_photo(photo)) else _default_kotoba_book_image()
         over = _get_kotoba_oversized(src_im, fx_x, fx_y, is_book=is_bk, book_title=book_title if is_bk else "")
         sw, sh = float(over.width), float(over.height)
-        ez = (0.24 * clamp(u) + 0.76 * ease(u)) if variant == "otona" else (0.38 * clamp(u) + 0.62 * ease(u))
+        ez = _motion_curve(u)
         if is_bk:
             z_a, z_b = 1.000, 1.245
             ax, ay, bx, by = 0.500, 0.500, 0.508, 0.488

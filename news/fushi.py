@@ -72,6 +72,12 @@ def ease(v: float) -> float:
     return v * v * (3.0 - 2.0 * v)
 
 
+def _motion_curve(u: float) -> float:
+    """Immediate strong-launch C1 camera curve (de/du = 1.35 at u=0, smooth settle, zero Frame-0 freeze)."""
+    t = clamp(u)
+    return 0.68 * t + 0.32 * (1.0 - ((1.0 - t) ** 2.1))
+
+
 def _pick_mincho_path() -> str:
     for p in (MINCHO_FONT, NOTO_SERIF_FONT, ROUNDED_FONT, BLACK_FONT):
         if p.is_file():
@@ -231,7 +237,7 @@ def _render_cover_at(photo, masthead: str, kicker: str, u: float) -> Image.Image
     box_w, box_h = 868, 816
     box_x, box_y = (W - box_w) // 2, 854
 
-    ez = 0.24 * clamp(u) + 0.76 * ease(u)
+    ez = _motion_curve(u)
     if photo is not None and getattr(photo, "image", None) is not None:
         fx_x, fx_y = getattr(photo, "focus", (0.5, 0.5))
         over_pic = _get_oversized_graded(photo.image, int(box_w * 1.28), int(box_h * 1.28), fx_x, fx_y, cacheable=True)
@@ -258,7 +264,7 @@ def _render_body_shot_at(photo, u: float, fallback_idx: int) -> Image.Image:
     fx_x, fx_y = getattr(photo, "focus", (0.5, 0.5))
     over = _get_oversized_graded(raw_im, int(W * 1.28), int(H * 1.28), fx_x, fx_y, cacheable=(not is_live))
     mv = MOVE_MAP.get((getattr(photo, "move", "") or "").strip().lower()) or MOVES[fallback_idx % len(MOVES)]
-    ez = 0.24 * clamp(u) + 0.76 * ease(u)
+    ez = _motion_curve(u)
 
     if mv == "punch":
         z_a, z_b = 1.000, 1.215

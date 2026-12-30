@@ -536,8 +536,9 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
             b_punch = punchlines[b_idx] if b_idx < len(punchlines) else ()
             for index, line in enumerate(beat.lines):
                 speaker = line_voice_id(beat, index)
+                eff_lp_pre = line_pause if is_rekishi_doc else min(line_pause, 0.10 if use_aivis else 0.14)
                 if index in beat.quotes and index:
-                    silence(line_pause)
+                    silence(eff_lp_pre)
                 chunks = caption_chunks(line)
                 sound = beat.sounds[index] if index < len(beat.sounds) else ""
                 if sound:   # the ghost-story channel: the source's own sound (a line of its dialogue, the hook)
@@ -546,7 +547,7 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
                     output.writeframesraw(frames)
                     times = None
                 else:
-                    if is_rekishi_doc and use_aivis:
+                    if use_aivis and (is_rekishi_doc or warm):
                         raw_say = beat.say[index] if beat.say and index < len(beat.say) else ""
                         spoken = _rekishi_aivis_spoken(line, raw_say)
                     else:
@@ -561,23 +562,32 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
                         query.update(speedScale=q_spd, pitchScale=0.0, intonationScale=1.0,
                                      prePhonemeLength=0.08, postPhonemeLength=0.14,
                                      pauseLengthScale=0.96, outputSamplingRate=rate, outputStereo=False)
+                    elif use_aivis:
+                        # Short-form AivisSpeech (`kotoba` まお/おちつき etc.): keep pitchScale=0.0 & intonationScale=1.0
+                        # for pure Style-Bert-VITS2 neural prosody, tighten phoneme tails, and lift まお's slow base tempo.
+                        sp_aivis, _ = parse_aivis_voice(speaker_choice)
+                        base_spd = min(1.26, speed * 1.08) if sp_aivis == "まお" else speed
+                        q_spd = max(1.06, base_spd * 0.97) if index in beat.quotes else base_spd
+                        query.update(speedScale=q_spd, pitchScale=0.0, intonationScale=1.0,
+                                     prePhonemeLength=0.03, postPhonemeLength=0.06,
+                                     pauseLengthScale=0.68, outputSamplingRate=rate, outputStereo=False)
                     elif warm:
                         query.update(speedScale=speed, pitchScale=-0.015, intonationScale=1.08,
-                                     prePhonemeLength=0.07, postPhonemeLength=0.12,
-                                     pauseLengthScale=0.80, outputSamplingRate=rate, outputStereo=False)
+                                     prePhonemeLength=0.035, postPhonemeLength=0.065,
+                                     pauseLengthScale=0.68, outputSamplingRate=rate, outputStereo=False)
                     elif is_punch_line:
                         # Comedic ma (間): distinct pre-beat + expressive intonation without turning into rushed 1.31x chatter
                         p_spd = min(1.22, speed * 1.03) if speed <= 1.20 else min(1.34, speed * 1.04)
-                        query.update(speedScale=p_spd, intonationScale=1.0 if use_aivis else 1.18,
-                                     prePhonemeLength=0.16, postPhonemeLength=0.22,
-                                     pauseLengthScale=0.76, outputSamplingRate=rate, outputStereo=False)
+                        query.update(speedScale=p_spd, intonationScale=1.18,
+                                     prePhonemeLength=0.10, postPhonemeLength=0.14,
+                                     pauseLengthScale=0.70, outputSamplingRate=rate, outputStereo=False)
                     elif index in beat.quotes:
-                        query.update(speedScale=max(1.04, speed * 0.96), intonationScale=1.0 if use_aivis else 1.10,
-                                     prePhonemeLength=0.09, postPhonemeLength=0.14,
-                                     pauseLengthScale=0.82, outputSamplingRate=rate, outputStereo=False)
-                    else:
-                        query.update(speedScale=speed, prePhonemeLength=0.07, postPhonemeLength=0.12,
+                        query.update(speedScale=max(1.04, speed * 0.96), intonationScale=1.10,
+                                     prePhonemeLength=0.05, postPhonemeLength=0.09,
                                      pauseLengthScale=0.72, outputSamplingRate=rate, outputStereo=False)
+                    else:
+                        query.update(speedScale=speed, prePhonemeLength=0.035, postPhonemeLength=0.065,
+                                     pauseLengthScale=0.66, outputSamplingRate=rate, outputStereo=False)
                     wav = request("/synthesis", params={"speaker": speaker}, data=json.dumps(query).encode())
                     with wave.open(BytesIO(wav)) as segment:
                         ch_n, sw_n, sr_n = segment.getnchannels(), segment.getsampwidth(), segment.getframerate()
@@ -604,12 +614,14 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
                 position += duration
                 is_last = (b_idx == len(beats) - 1 and index == len(beat.lines) - 1)
                 is_punch = index < len(b_punch) and bool(b_punch[index])
+                eff_lp = line_pause if is_rekishi_doc else min(line_pause, 0.10 if use_aivis else 0.14)
                 if is_punch and not is_last:
-                    silence(max(0.25, line_pause * 2.5))
+                    silence(max(0.22, eff_lp * 2.2))
                 elif not is_last:
-                    silence(line_pause * (1.6 if index in beat.quotes else 1.0))
+                    silence(eff_lp * (1.35 if index in beat.quotes else 1.0))
             if b_idx < len(beats) - 1 or not b_punch or not b_punch[-1]:
-                silence(scene_pause)
+                eff_sp = scene_pause if is_rekishi_doc else min(scene_pause, 0.18 if use_aivis else 0.24)
+                silence(eff_sp)
             intervals.append((start, position))
     finally:
         _ACTIVE_BASE_URL = prev_base

@@ -7501,7 +7501,7 @@ def codec_args(duration, mixed=False):
                   "-maxrate", f"{kbps}k", "-bufsize", f"{2 * kbps}k", "-pix_fmt", "yuv420p"]
     return [*v_args,
             "-c:a", "aac", "-b:a", f"{AUDIO_KBPS}k", *([] if mixed else ["-af", loudness()]),
-            "-movflags", "+faststart", "-shortest"]
+            "-map_metadata", "-1", "-movflags", "+faststart", "-shortest"]
 
 
 HIT = ("aevalsrc=exprs='0.9*sin(2*PI*(46*t+6*(1-exp(-t/0.08))))*exp(-7*t)+0.25*(2*random(0)-1)*exp(-45*t)'"

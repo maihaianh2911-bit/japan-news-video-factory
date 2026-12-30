@@ -2362,7 +2362,7 @@ def _rekishi_ffmpeg_cmd(wav: Path, release, duration: float, out_mp4: Path) -> l
         v_args = ["-c:v", "libx264", "-preset", preset, "-crf", crf,
                   "-maxrate", f"{kbps}k", "-bufsize", f"{2 * kbps}k", "-pix_fmt", "yuv420p"]
     c_args = [*v_args, "-c:a", "aac", "-b:a", f"{R.AUDIO_KBPS}k",
-              *([] if music else ["-af", R.loudness()]), "-movflags", "+faststart", "-shortest"]
+              *([] if music else ["-af", R.loudness()]), "-map_metadata", "-1", "-movflags", "+faststart", "-shortest"]
     return [
         "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
         "-f", "rawvideo", "-pixel_format", "rgb24", "-video_size", f"{W}x{H}", "-framerate", str(FPS), "-i", "-",

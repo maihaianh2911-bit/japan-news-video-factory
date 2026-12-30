@@ -1,7 +1,7 @@
 # KÊNH 6 (`Long-02` · `style: "rekishi"`, `theme: "sekaishi"` — `Cinema v5.0`) — Phim Tài Liệu Lịch Sử Thế Giới, Chiến Tranh Hiện Đại & Sự Sụp Đổ Của Các Đế Chế Khổ Ngang `16:9` (`8分でわかる世界史` · `1920×1080` · `7.5 – 8.5 Phút`)
 
 > [!IMPORTANT]
-> **Trạng thái Khóa Cứng `Cinema v5.0` (`29/12/2026` — `KENH-LONG-02-SEKAISHI` · Phim Tài Liệu `16:9` `1920×1080 @ 30fps` · Bảng Màu Xanh Đêm Đại Dương – Đồng Hổ Phách · Kho Tư Liệu NARA / Public Domain + Bản Đồ Địa Hình 3D Toàn Cầu Gắn `250` Quốc Kỳ ISO + Giọng Nữ Điềm Đạm `aivis:まお/おちつき` Chuẩn *NHK 映像の世紀*):**
+> **Trạng thái Khóa Cứng `Cinema v5.0` (`30/12/2026` — `KENH-LONG-02-SEKAISHI` · Phim Tài Liệu `16:9` `1920×1080 @ 30fps` · Bảng Màu Xanh Đêm Đại Dương – Đồng Hổ Phách · Kho Tư Liệu NARA / Public Domain + Bản Đồ Địa Hình 3D Toàn Cầu Gắn `250` Quốc Kỳ ISO + Giọng Nam Phóng Sự `aivis:Shinjou Tomoharu/ノーマル` Chuẩn *NHK 映像の世紀*):**
 > 1. **Định dạng Điện Ảnh Khổ Ngang `16:9` (`1920×1080 @ 30fps`, Thời lượng vàng `7.5 – 8.5 phút`)**:
 >    - Tối ưu cho **TikTok Long-Form Landscape Fullscreen (`16:9`)** và **YouTube World History Documentary**, tự động xuất song song **Bìa dọc `9:16` (`1080×1920` `cover_9x16.png` — bắt buộc chân dung cận mặt nhân vật/chỉ huy lịch sử nhận ra ngay)** và **Thumbnail ngang `16:9` (`1920×1080` `cover_16x9.png`)**.
 > 2. **Bảng Màu & Ngôn Ngữ Thị Giác `theme: "sekaishi"` (`news/rekishi.py`)**:
@@ -9,8 +9,8 @@
 >    - **Kho Ảnh Lưu Trữ Độ Phân Giải Cao (`US NARA / Signal Corps / Library of Congress / Imperial War Museum / Wikimedia Public Domain`)**: Mỗi bức ảnh chạy đúng **1 cú trượt float32 `cv2.warpAffine` (`+30%..+45%` zoom/pan) liền mạch không đứt quãng** (`0` double-zoom, `0` ghost crossfade).
 >    - **`2 – 3` Bản Đồ Địa Hình Nổi 3D Toàn Cầu (`立体地形図`, `rekishi.kind: "map"`, `region: "global"`) + `250` Quốc Kỳ Offline (`world_flags.zip`)**: Sa bàn độ cao DEM toàn cầu nghiêng phối cảnh 3D + mũi tên đổ bộ/bao vây + **huy hiệu 250 quốc kỳ ISO sắc nét (`US`, `KR`, `KP`, `CN`, `RU`, `DE`, `GB`, `FR`, `VN`, `IT`, `TR`, `UN`, `EU`...)** tự động hiển thị trên dấu niên đại góc trên–phải (`stamp_flag`) và thẻ chiến thuật kính mờ (`callouts[*].flag / flags`).
 >    - **Phụ Đề Shippori Mincho Kèm Furigana `ルビ`** trong thanh kính tối điện ảnh dưới đáy (`100%` độ tương phản từ Frame 0).
-> 3. **Giọng Đọc Nữ Trầm Tĩnh Phong Cách *NHK 映像の世紀*, Luật Sắt Mở Màn `0.0s` 1 Câu Nghịch Lý Trực Diện & Kịch Bản 5 Hồi**:
->    - `"speaker": "aivis:まお/おちつき"` ở nhịp đọc tài liệu sắc gọn **`~355 chữ/phút`** (`pace: {"speed": 1.29, "line_pause": 0.28, "scene_pause": 0.08}`), tổng **`2,650 – 3,050` chữ = `7.5 – 8.5 phút`**.
+> 3. **Giọng Đọc Nam Phóng Sự Người Thật Phong Cách *NHK 映像の世紀*, Luật Sắt Mở Màn `0.0s` 1 Câu Nghịch Lý Trực Diện & Kịch Bản 5 Hồi**:
+>    - `"speaker": "aivis:Shinjou Tomoharu/ノーマル"` (Mẫu 2) ở nhịp đọc tài liệu sắc gọn **`~355 chữ/phút`** (`pace: {"speed": 1.10, "line_pause": 0.28, "scene_pause": 0.08}`), tổng **`2,650 – 3,050` chữ = `7.5 – 8.5 phút`**.
 >    - **LUẬT SẮT MỞ KỊCH BẢN `0.0s` — `1-SENTENCE DIRECT PARADOX-QUESTION HOOK` (Chốt trực tiếp từ Chủ kênh `29/12/2026`):**
 >      - **CẤM TUYỆT ĐỐI** rào đón 2–3 câu giới thiệu công trạng/lịch sử đế chế dài dòng rồi tận giây `0:14s` mới hé lộ sự sụp đổ!
 >      - **BẮT BUỘC Câu 1 (`0.0s`) phải bắn thẳng câu hỏi nghịch lý cốt lõi trong ĐÚNG 1 HƠI THỞ NGẮN ĐANH**, xướng ngay tên đế chế / cuộc chiến cùng tuổi thọ ngắn ngủi gây sốc hoặc mâu thuẫn chí mạng của nó; và ngay **Câu 2** lập tức bồi cú tương phản quy mô cực đại:
@@ -23,11 +23,11 @@
 
 | Hạng mục | Chuẩn khóa cứng `Cinema v5.0` |
 | --- | --- |
-| **Style, Theme & Giọng đọc** | `"style": "rekishi"` · `"speaker": "aivis:まお/おちつき"` · `"rekishi": {"theme": "sekaishi", "series": "8分でわかる世界史", ...}` |
+| **Style, Theme & Giọng đọc** | `"style": "rekishi"` · `"speaker": "aivis:Shinjou Tomoharu/ノーマル"` (mặc định Mẫu 2) · `"rekishi": {"theme": "sekaishi", "series": "8分でわかる世界史", ...}` |
 | **Khung hình & Bìa `9:16` / `16:9`** | Video `1920×1080` (`16:9 @ 30fps`) · Tự xuất `cover_9x16.png` (`1080×1920` — **bắt buộc cận mặt nhân vật lịch sử thật** như MacArthur, Napoleon, Churchill, Gorbachev, Tần Thủy Hoàng...) & `cover_16x9.png`. |
 | **Quốc kỳ `250` nước trên 3D Map** | Gắn trực tiếp mã ISO-2 (`"stamp_flag": ["KP", "KR", "US"]`, `"callouts": [{"flag": "US", ...}, {"flags": ["KR", "KP"], ...}]`) từ gói `news/data/world_flags.zip` offline 100%. |
 | **Phụ đề Furigana (`ruby`)** | Mọi dòng `lines` có `"text"`, `"ruby"` (chú âm đầy đủ tên địa danh chiến trường, nhân vật, thuật ngữ quân sự như `仁川上陸作戦[いんちょんじょうりくさくせん]`, `北緯[ほくい]38度線[さんじゅうはちどせん]`) và `"say"` thuần kana. |
-| **Nhịp độ & Thời lượng `7.5–8.5m`** | `pace: {"speed": 1.29, "line_pause": 0.28, "scene_pause": 0.08}` (`~355 chars/min`) · Tổng **`2,650 – 3,050` chữ** theo **Hook + 5 Chương (`第一章` → `第五章`)** · `45 – 65` bức ảnh tư liệu NARA/Commons + `2 – 3` bản đồ 3D DEM toàn cầu. |
+| **Nhịp độ & Thời lượng `7.5–8.5m`** | `pace: {"speed": 1.10, "line_pause": 0.28, "scene_pause": 0.08}` (`~355 chars/min`) · Tổng **`2,650 – 3,050` chữ** theo **Hook + 5 Chương (`第一章` → `第五章`)** · `45 – 65` bức ảnh tư liệu NARA/Commons + `2 – 3` bản đồ 3D DEM toàn cầu. |
 
 ---
 

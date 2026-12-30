@@ -9,8 +9,8 @@
 >    - **1 Cú Trượt Camera `+30%` Liền Mạch Không Gãy Cho Mỗi Bức Ảnh (`1 Unbroken Bold +30% Camera Glide per Photo`)**: Đã khóa bỏ hoàn toàn `angle_stage` double-zoom giữa chừng và bóng mờ ghost crossfade; mỗi bức ảnh cổ/tranh Nishiki-e/tư liệu thật chạy đúng **1 cú trượt float32 `cv2.warpAffine` (`+30%..+45%` zoom/pan) mượt liền mạch từ đầu tới cuối shot** kèm bụi sáng/tàn lửa lịch sử tinh tế.
 >    - **`2 – 3` Bản Đồ Địa Hình Chiến Địa 3D Nổi Khối (`立体地形図`, `rekishi.kind: "map"`, `region: "japan"`)**: Dựng trực tiếp từ dữ liệu độ cao số **GSI DEM (`国土地理院 数値標高モデル`)** + đổ bóng đồi núi đa hướng Lambertian + nghiêng phối cảnh sa bàn 3D sống động (`zoom_from/to`, `tilt_from/to`) + mũi tên tiến quân phát sáng + **huy hiệu cờ quốc gia & cờ phe phái lịch sử (`JP`, `MAKOTO` 誠の旗, `KINKI` 錦の御旗, `US`, `RU`, `GB`...)** trên cả dấu niên đại góc trên–phải (`stamp_flag`) lẫn thẻ chiến thuật kính mờ (`callouts[*].flag / flags`).
 >    - **Phụ Đề Shippori Mincho Có Chữ Furigana `ルビ` Trên Đỉnh**: Đặt trong thanh kính tối điện ảnh dưới đáy (`100%` độ tương phản tức thì, `0px` nảy dọc, giữ liền mạch qua nhịp thở ngắn giữa hai câu).
-> 3. **Giọng Đọc & Cấu Trúc 5 Hồi Chuẩn NHK Taiga / `歴史秘話ヒストリア`**:
->    - `VOICEVOX:青山龍星` nhịp phóng sự cuốn hút **`~360 chữ/phút`** (`pace: {"speed": 1.14, "line_pause": 0.28, "scene_pause": 0.08}`), tổng **`2,700 – 3,100` chữ = `7.5 – 8.5 phút`**.
+> 3. **Giọng Đọc Người Thật & Cấu Trúc 5 Hồi Chuẩn NHK Taiga / `歴史秘話ヒストリア`**:
+>    - **`aivis:阿井田 茂/Calm` (Mẫu 1)** — giọng nam trung niên trầm ấm truyền cảm nhịp phóng sự **`~360 chữ/phút`** (`pace: {"speed": 1.10, "line_pause": 0.28, "scene_pause": 0.08}`), tổng **`2,700 – 3,100` chữ = `7.5 – 8.5 phút`**.
 
 ---
 
@@ -18,11 +18,11 @@
 
 | Hạng mục | Chuẩn khóa cứng `Cinema v5.0` |
 | --- | --- |
-| **Style & Theme** | `"style": "rekishi"` · `"speaker": ""` (mặc định `VOICEVOX:青山龍星`) · `"rekishi": {"theme": "nihonshi", "series": "8分でわかる日本史", ...}` |
+| **Style & Theme** | `"style": "rekishi"` · `"speaker": "aivis:阿井田 茂/Calm"` (mặc định Mẫu 1) · `"rekishi": {"theme": "nihonshi", "series": "8分でわかる日本史", ...}` |
 | **Khung hình & Bìa tự động** | Video `1920×1080` (`16:9 @ 30fps`) · Tự xuất `cover_9x16.png` (`1080×1920` — **bắt buộc trỏ vào ảnh chân dung cận mặt con người** qua `cover_9x16.scene_index / photo_index / focus / zoom`) & `cover_16x9.png` (`1920×1080`). |
 | **3 Loại Scene (`rekishi.kind`)** | 1. **`"hook"`** (`0.0s – ~7s`): Chân dung/tư liệu mở màn + đại tiêu đề nghịch lý (`hook_headline`, `hook_highlights`, `hook_sub`).<br>2. **`"archive"`**: Mở bằng thẻ chương `1.5–1.8s` (`chapter`: `"第一章".."第五章"`, `chapter_title`, `chapter_sub` kèm tiếng chuông âm hưởng nhẹ) → chuỗi ảnh tư liệu thật/Nishiki-e (`1` cú trượt `+30%` liền mạch/ảnh) + dấu niên đại góc phải `stamp` kèm cờ `stamp_flag` + `credit`.<br>3. **`"map"`** (`2 – 3` cảnh/bài): Sa bàn địa hình 3D GSI DEM (`region: "japan"`, `box: [lon1, lat1, lon2, lat2]`, `routes`, `arrows`, `lines`, `pulses`, `callouts` gắn `flag`/`flags`). |
 | **Phụ đề Furigana (`ruby`)** | Mỗi dòng `lines` khai báo `"text"`, `"ruby"` (cú pháp `"新選組[しんせんぐみ]は..."` — tự fallback qua từ điển `AUTO_RUBY_DICT` nếu lược bớt) và `"say"` thuần kana. |
-| **Nhịp độ & Thời lượng `7.5–8.5m`** | `pace: {"speed": 1.14, "line_pause": 0.28, "scene_pause": 0.08}` (`~360 chars/min`) · Tổng **`2,700 – 3,100` chữ** chia làm **Hook + 5 Chương (`第一章` → `第五章`)** · `45 – 65` bức ảnh tư liệu/bản vẽ lịch sử độ phân giải cao + `2 – 3` bản đồ 3D DEM. |
+| **Nhịp độ & Thời lượng `7.5–8.5m`** | `pace: {"speed": 1.10, "line_pause": 0.28, "scene_pause": 0.08}` (`~360 chars/min`) · Tổng **`2,700 – 3,100` chữ** chia làm **Hook + 5 Chương (`第一章` → `第五章`)** · `45 – 65` bức ảnh tư liệu/bản vẽ lịch sử độ phân giải cao + `2 – 3` bản đồ 3D DEM. |
 
 ---
 
