@@ -67,38 +67,34 @@ CHANNELS = {
     3: ("Cơ thể người & Não bộ", NEWS, "0f766e", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP] Chỉ giữ mã kênh lịch sử để đối soát phiếu cũ trước 29/12/2026"),
     4: ("Động vật & Sinh vật Biển sâu", NEWS, "0f5132", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP] Chỉ giữ mã kênh lịch sử để đối soát phiếu cũ trước 29/12/2026"),
     5: ("Kinh tế & Thuế Nhật thực chiến", NEWS, "b8860b", "Kinh tế, Thuế, BHXH & Toán dòng tiền Yên thật Nhật Bản (vỏ bìa trắng Heavy Mincho + hộp xám highlight + tranh biếm họa màu nước @makotosan1.3, >=3 con số Yên/% thật, 0% đạo lý lò AI; news/fushi.py); khung fushi"),
-    6: ("Hoài niệm Shōwa & Bong Bóng", NEWS, "c5a572", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP] Chỉ giữ mã kênh lịch sử để đối soát phiếu cũ trước 29/12/2026"),
+    6: ("Đại chiến & Đế chế Thế giới (Long 16:9)", NEWS, "1e3a5f", "Phim tài liệu Chiến tranh hiện đại & Đế chế Thế giới sụp đổ 16:9 (1920x1080, 7.5–8.5 phút, 8分でわかる世界史, aivis:まお/おちつき ~355 chữ/phút) — Mở 0.0s bằng 1 câu hỏi nghịch lý trực diện, Midnight-Navy + Amber-Bronze, ảnh NARA + sa bàn 3D toàn cầu gắn 250 quốc kỳ ISO + bìa dọc 9:16 cận mặt (news/rekishi.py theme=sekaishi); khung rekishi"),
     7: ("Mẹo Ô tô & Đời sống", NEWS, "0e8a16", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP] Chỉ giữ mã kênh lịch sử để đối soát phiếu cũ trước 29/12/2026"),
-    8: ("Giai thoại Edo – Chiến Quốc", NEWS, "3a3a3a", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP] Chỉ giữ mã kênh lịch sử để đối soát phiếu cũ trước 29/12/2026"),
+    8: ("Bước ngoặt Lịch sử Nhật Bản (Long 16:9)", NEWS, "8b1e1e", "Phim tài liệu Lịch sử Nhật Bản 16:9 (1920x1080, 7.5–8.5 phút, 8分でわかる日本史, VOICEVOX:青山龍星 ~360 chữ/phút) — Sumi-Black + Vermilion + Gold, 1 cú trượt +30% liền mạch/ảnh, sa bàn 3D GSI DEM gắn cờ JP/MAKOTO/KINKI, phụ đề Furigana ルビ + bìa dọc 9:16 cận mặt (news/rekishi.py theme=nihonshi); khung rekishi"),
     9: ("Thực phẩm & Sức khỏe", NEWS, "fbca04", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP] Chỉ giữ mã kênh lịch sử để đối soát phiếu cũ trước 29/12/2026"),
     10: ("Bí ẩn Lịch sử & Đất cấm Nhật Bản", NEWS, "0052cc", "Bí ẩn Lịch sử Cấm kỵ, Cổ vật (オーパーツ) & Đất cấm Nhật Bản (chuẩn @yofukashi_misuteri, Subject-First Hook nổ tên chủ thể ngay 0.0–1.8s) — điện ảnh tối 9:16 zoom +30% warpAffine + sương đêm/tàn lửa + 中央大見出し đỏ huyết #E11D24 kèm Furigana ルビ (news/misuteri.py); khung misuteri"),
     11: ("Bí ẩn Bản đồ Thế giới", NEWS, "0b4f8a", "Bí ẩn Bản đồ Thế giới, Ảo giác Mercator & Địa chính trị Quốc tế (chuẩn @nekosukizugi World Map) — bản đồ vệ tinh thế giới tối + 250 quốc kỳ offline (world_flags.zip) trên map_labels & glass_cards + kéo quốc gia tỷ lệ cầu thật geodesic km² (0% ảnh vuông Wikipedia; news/chiri.py scope=world); khung chiri"),
     12: ("Triết lý Sách mở & Chữa lành", NEWS, "006b75", "Tâm lý thực chiến & Chữa lành qua Trang sách mở chữ dọc 縦書き (chuẩn @shinrinomado, giọng aivis:まお/おちつき) — Scene 1 mở trang sách zoom +24.5% giữ tới hết câu tiêu đề + >=18 góc máy anime màu nước sáng tràn 9:16 (+22..26% motion, chuyển cảnh 暗転; news/kotoba.py); khung kotoba"),
     13: ("Tâm lý Gia đình & Vợ chồng", NEWS, "d11f1f", "Tâm lý Gia đình, Vợ chồng lâu năm & Cha mẹ – Con cái trưởng thành Nhật Bản (実家・親子・熟年夫婦) — nhiếp ảnh tả thực 35mm gia đình Nhật 9:16 mượt warpAffine + Thẻ Washi Đỉnh Cảnh 1 + Pill Washi Đáy Cảnh Kết (news/kotoba.py); khung otona"),
     14: ("Bí ẩn Bản đồ Nhật Bản", NEWS, "4b0082", "Bản đồ vệ tinh tối 47 tỉnh thành Nhật Bản chuẩn @nekosukizugi — polygon nổi khối 3D kéo tỉnh đè so kích thước thật ở 1.5s + glass_cards & cross_section + tự ẩn tiêu đề trên sau Cảnh 1 (0% ảnh vuông Wikipedia; news/chiri.py scope=japan); khung chiri"),
-    15: ("Bước ngoặt Lịch sử Nhật Bản (Long 16:9)", NEWS, "8b1e1e", "Phim tài liệu Lịch sử Nhật Bản 16:9 (1920x1080, 7.5–8.5 phút, 8分でわかる日本史, VOICEVOX:青山龍星 ~360 chữ/phút) — Sumi-Black + Vermilion + Gold, 1 cú trượt +30% liền mạch/ảnh, sa bàn 3D GSI DEM gắn cờ JP/MAKOTO/KINKI, phụ đề Furigana ルビ + bìa dọc 9:16 cận mặt (news/rekishi.py theme=nihonshi); khung rekishi"),
-    16: ("Đại chiến & Đế chế Thế giới (Long 16:9)", NEWS, "1e3a5f", "Phim tài liệu Chiến tranh hiện đại & Đế chế Thế giới sụp đổ 16:9 (1920x1080, 7.5–8.5 phút, 8分でわかる世界史, aivis:まお/おちつき ~355 chữ/phút) — Mở 0.0s bằng 1 câu hỏi nghịch lý trực diện, Midnight-Navy + Amber-Bronze, ảnh NARA + sa bàn 3D toàn cầu gắn 250 quốc kỳ ISO + bìa dọc 9:16 cận mặt (news/rekishi.py theme=sekaishi); khung rekishi"),
 }
-# Cinema v5.0 (29/12/2026): 9 active self-built content channels (7 Short + 2 Long 16:9); 7 old trivia channels retired (5 accounts converted to Reup pipeline).
-RETIRED = {2, 3, 4, 6, 7, 8, 9}
-FOCUS = {1, 5, 10, 11, 12, 13, 14, 15, 16}
+# Cinema v5.0 (29/12/2026): strictly 14 accounts (1..14) = 9 active self-built content channels (7 Short: 1,5,10,11,12,13,14 + 2 Long 16:9: 6,8) + 5 Reup accounts (2,3,4,7,9).
+RETIRED = {2, 3, 4, 7, 9}
+FOCUS = {1, 5, 6, 8, 10, 11, 12, 13, 14}
 MAKES = {
     1: ("magazine", "khung tuần san nền trắng magazine cx=540 (0.0s cận mặt nhân vật nhận ra ngay + thẻ định danh đỏ era + câu dẫn dựng xung đột quyền lực -> tung quote knock-out ở Cảnh 2/3, 0% AI, 0% Chiến Quốc) + VOICEVOX:青山龍星 1.16x"),
     2: ("kagaku", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP]"),
     3: ("jintai", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP]"),
     4: ("yasei", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP]"),
     5: ("fushi", "Bìa trắng Heavy Mincho + hộp xám highlight + tranh biếm họa màu nước @makotosan1.3 zoom C1 mượt + toán tiền Yên/thuế thật Nhật Bản (news/fushi.py)"),
-    6: ("showa_cinema", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP]"),
+    6: ("rekishi", "phim tài liệu đại chiến & đế chế thế giới 16:9 (1920x1080, 7.5–8.5 phút, theme=sekaishi) + mở 0.0s câu hỏi nghịch lý + ảnh NARA + sa bàn 3D toàn cầu gắn 250 quốc kỳ ISO + bìa dọc 9:16 (news/rekishi.py)"),
     7: ("okane", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP]"),
-    8: ("edo", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP]"),
+    8: ("rekishi", "phim tài liệu lịch sử Nhật Bản 16:9 (1920x1080, 7.5–8.5 phút, theme=nihonshi) + 1 cú trượt +30%/ảnh + sa bàn 3D GSI DEM gắn cờ JP/MAKOTO/KINKI + Furigana ルビ + bìa dọc 9:16 (news/rekishi.py)"),
     9: ("shoku", "[ĐÃ DỪNG 29/12/2026 — CHUYỂN SANG REUP]"),
     10: ("misuteri", "điện ảnh tối 9:16 @yofukashi_misuteri zoom +30% warpAffine + sương đêm/tàn lửa + 中央大見出し đỏ huyết #E11D24 kèm Furigana ルビ + Subject-First Hook (news/misuteri.py)"),
     11: ("chiri", "bản đồ vệ tinh thế giới tối @nekosukizugi (scope=world) + 250 quốc kỳ offline (world_flags.zip) + kéo quốc gia tỷ lệ cầu thật geodesic km² + glass_cards (news/chiri.py)"),
     12: ("kotoba", "Scene 1 trang sách mở chữ dọc 縦書き zoom +24.5% giữ hết câu tiêu đề + >=18 góc máy anime màu nước sáng tràn 9:16 (+22..26% motion, 暗転) + aivis:まお/おちつき 1.15x (news/kotoba.py)"),
     13: ("otona", "nhiếp ảnh 35mm tả thực gia đình/vợ chồng/cha mẹ Nhật 9:16 warpAffine mượt + Thẻ Washi Đỉnh Cảnh 1 + Pill Washi Đáy Cảnh Kết (news/kotoba.py)"),
     14: ("chiri", "bản đồ vệ tinh tối 47 tỉnh Nhật @nekosukizugi (scope=japan) + polygon 3D kéo tỉnh đè ở 1.5s + glass_cards & cross_section + tự tắt tiêu đề trên sau Cảnh 1 (news/chiri.py)"),
-    15: ("rekishi", "phim tài liệu lịch sử Nhật Bản 16:9 (1920x1080, 7.5–8.5 phút, theme=nihonshi) + 1 cú trượt +30%/ảnh + sa bàn 3D GSI DEM gắn cờ JP/MAKOTO/KINKI + Furigana ルビ + bìa dọc 9:16 (news/rekishi.py)"),
-    16: ("rekishi", "phim tài liệu đại chiến & đế chế thế giới 16:9 (1920x1080, 7.5–8.5 phút, theme=sekaishi) + mở 0.0s câu hỏi nghịch lý + ảnh NARA + sa bàn 3D toàn cầu gắn 250 quốc kỳ ISO + bìa dọc 9:16 (news/rekishi.py)"),
 }
 
 # Channel 1 is pure Imperial & Shōwa Emperor decisions; Channel 3 is Human Body & Brain (jintai); Channel 4 is Wildlife (yasei).
@@ -118,7 +114,7 @@ SEALS = {"皇室の物語": {1}, "皇室の話題": {1}, "皇室秘話": {1}, "�
 SEALED_CHANNELS = {1}   # channel 1 requires an Imperial seal; channels 2..14 each have dedicated FRAMES
 FRAMES = {"koshitsu": {1}, "kagaku": {2}, "jintai": {3}, "yasei": {4}, "fushi": {5, 14}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "showa_cinema": {6},
           "okane": {7}, "bbs": {7}, "edo": {8}, "shoku": {9}, "showa": {9}, "jinja": {10}, "misuteri": {10}, "tabi": {11},
-          "2ch": {12}, "kotoba": {12}, "neon": {13}, "otona": {13}, "chiri": {11, 14}, "rekishi": {15, 16}}
+          "2ch": {12}, "kotoba": {12}, "neon": {13}, "otona": {13}, "chiri": {11, 14}, "rekishi": {6, 8}}
 SPLIT = "2026-12-04"    # the seal of channel 1 is asked for since that day
 K1_MAGAZINE_FROM = "2026-12-16"   # channel 1 locks strictly to the "magazine" frame from 16/12/2026
 K1_KOSHITSU_FROM = "2026-12-28"
@@ -278,22 +274,36 @@ def kind_problems(story, name, number, repo):
                              f'kênh 5 ("ura") bắt buộc gắn con dấu "裏マネー学" (hiện là {story.get("kicker")!r})'))
     allowed_k6 = ("showa_cinema",) if story_date >= K1_KOSHITSU_FROM else (("showa_cinema", "kiroku") if v3 else ("kiroku",))
     if number == 6 and story_date >= K1_MAGAZINE_FROM and not story.get("trial"):
-        if story.get("style") not in allowed_k6:
-            hard.append((f'channel 6 requires "style" in {allowed_k6!r} (got {story.get("style")!r})',
-                         f'kênh 6 bắt buộc dùng khung {allowed_k6!r} (hiện là {story.get("style")!r})'))
-        if story_date >= K1_KOSHITSU_FROM and (story.get("kicker") or "").strip() not in ("昭和レトロ", "昭和の常識", "昭和の学校", "バブル時代"):
-            hard.append((f'channel 6 requires "kicker" in 昭和レトロ / 昭和の常識 / 昭和の学校 / バブル時代 (got {story.get("kicker")!r})',
-                         f'kênh 6 bắt buộc gắn con dấu 昭和レトロ / 昭和の常識 / 昭和の学校 / バブル時代 (hiện là {story.get("kicker")!r})'))
+        if v5:
+            rek6 = story.get("rekishi") if isinstance(story.get("rekishi"), dict) else {}
+            th6 = str(rek6.get("theme") or "").strip().lower()
+            if story.get("style") != "rekishi" or th6 != "sekaishi":
+                hard.append((f'channel 6 (Long-02 World History 16:9) requires "style": "rekishi" with theme="sekaishi" from 2026-12-31 (got style={story.get("style")!r}, theme={th6!r})',
+                             f'kênh 6 (Long-02 Đại chiến & Đế chế Thế giới 16:9) bắt buộc dùng "style": "rekishi" và theme="sekaishi" từ 31/12/2026'))
+        else:
+            if story.get("style") not in allowed_k6:
+                hard.append((f'channel 6 requires "style" in {allowed_k6!r} (got {story.get("style")!r})',
+                             f'kênh 6 bắt buộc dùng khung {allowed_k6!r} (hiện là {story.get("style")!r})'))
+            if story_date >= K1_KOSHITSU_FROM and (story.get("kicker") or "").strip() not in ("昭和レトロ", "昭和の常識", "昭和の学校", "バブル時代"):
+                hard.append((f'channel 6 requires "kicker" in 昭和レトロ / 昭和の常識 / 昭和の学校 / バブル時代 (got {story.get("kicker")!r})',
+                             f'kênh 6 bắt buộc gắn con dấu 昭和レトロ / 昭和の常識 / 昭和の学校 / バブル時代 (hiện là {story.get("kicker")!r})'))
     if number == 7 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") != "okane":
         hard.append((f'channel 7 requires "style": "okane" (got {story.get("style")!r})',
                      f'kênh 7 bắt buộc dùng khung "style": "okane" (hiện là {story.get("style")!r})'))
     if number == 8 and story_date >= K1_MAGAZINE_FROM and not story.get("trial"):
-        if story.get("style") != "edo":
-            hard.append((f'channel 8 requires "style": "edo" (got {story.get("style")!r})',
-                         f'kênh 8 bắt buộc dùng khung "style": "edo" (hiện là {story.get("style")!r})'))
-        if (story.get("kicker") or "").strip() not in ("江戸秘録", "江戸の暮らし", "江戸の裏知識", "江戸の食と物価"):
-            hard.append((f'channel 8 requires "kicker" in 江戸秘録 / 江戸の暮らし / 江戸の裏知識 / 江戸の食と物価 (got {story.get("kicker")!r})',
-                         f'kênh 8 bắt buộc gắn con dấu 江戸秘録 / 江戸の暮らし / 江戸の裏知識 / 江戸の食と物価 (hiện là {story.get("kicker")!r})'))
+        if v5:
+            rek8 = story.get("rekishi") if isinstance(story.get("rekishi"), dict) else {}
+            th8 = str(rek8.get("theme") or "nihonshi").strip().lower()
+            if story.get("style") != "rekishi" or th8 != "nihonshi":
+                hard.append((f'channel 8 (Long-01 Japanese History 16:9) requires "style": "rekishi" with theme="nihonshi" from 2026-12-31 (got style={story.get("style")!r}, theme={th8!r})',
+                             f'kênh 8 (Long-01 Bước ngoặt Lịch sử Nhật Bản 16:9) bắt buộc dùng "style": "rekishi" và theme="nihonshi" từ 31/12/2026'))
+        else:
+            if story.get("style") != "edo":
+                hard.append((f'channel 8 requires "style": "edo" (got {story.get("style")!r})',
+                             f'kênh 8 bắt buộc dùng khung "style": "edo" (hiện là {story.get("style")!r})'))
+            if (story.get("kicker") or "").strip() not in ("江戸秘録", "江戸の暮らし", "江戸の裏知識", "江戸の食と物価"):
+                hard.append((f'channel 8 requires "kicker" in 江戸秘録 / 江戸の暮らし / 江戸の裏知識 / 江戸の食と物価 (got {story.get("kicker")!r})',
+                             f'kênh 8 bắt buộc gắn con dấu 江戸秘録 / 江戸の暮らし / 江戸の裏知識 / 江戸の食と物価 (hiện là {story.get("kicker")!r})'))
     if number == 9 and story_date >= K1_MAGAZINE_FROM and not story.get("trial"):
         if story.get("style") != "shoku":
             hard.append((f'channel 9 requires "style": "shoku" (got {story.get("style")!r})',
@@ -343,18 +353,6 @@ def kind_problems(story, name, number, repo):
     if number == 13 and story_date >= K1_MAGAZINE_FROM and not story.get("trial") and story.get("style") not in allowed_k13:
         hard.append((f'channel 13 requires "style" in {allowed_k13!r} (got {story.get("style")!r})',
                      f'kênh 13 bắt buộc dùng khung {allowed_k13!r} (hiện là {story.get("style")!r})'))
-    if number == 15 and not story.get("trial"):
-        rek15 = story.get("rekishi") if isinstance(story.get("rekishi"), dict) else {}
-        th15 = str(rek15.get("theme") or "nihonshi").strip().lower()
-        if story.get("style") != "rekishi" or th15 != "nihonshi":
-            hard.append((f'channel 15 (Long-01 Japanese History 16:9) requires "style": "rekishi" with theme="nihonshi" (got style={story.get("style")!r}, theme={th15!r})',
-                         f'kênh 15 (Long-01 Lịch sử Nhật 16:9) bắt buộc dùng "style": "rekishi" và theme="nihonshi"'))
-    if number == 16 and not story.get("trial"):
-        rek16 = story.get("rekishi") if isinstance(story.get("rekishi"), dict) else {}
-        th16 = str(rek16.get("theme") or "").strip().lower()
-        if story.get("style") != "rekishi" or th16 != "sekaishi":
-            hard.append((f'channel 16 (Long-02 World History 16:9) requires "style": "rekishi" with theme="sekaishi" (got style={story.get("style")!r}, theme={th16!r})',
-                         f'kênh 16 (Long-02 Lịch sử Thế giới 16:9) bắt buộc dùng "style": "rekishi" và theme="sekaishi"'))
     if story.get("channel") == "k10":
         hard.append(("it is a story of the British-royal engine (k10), a kind that stopped on 8/12/2026",
                      "đây là kịch bản của máy dựng Hoàng gia Anh (k10), dạng đã dừng ngày 8/12/2026"))
@@ -500,7 +498,7 @@ def main(argv):
         sys.exit(__doc__)
     number, japanese, vietnamese = int(argv[0]), argv[1], argv[2]
     if number not in CHANNELS:
-        sys.exit(f"there is no channel {number}: the channels are 1–16 (python tools/video_issue.py --list)")
+        sys.exit(f"there is no channel {number}: the channels are 1–14 (python tools/video_issue.py --list)")
     if number in RETIRED:
         sys.exit(f"channel {number} ({CHANNELS[number][0]}) is retired: only the active channels {sorted(FOCUS)} open new issues")
     if not japanese.strip() or not vietnamese.strip():

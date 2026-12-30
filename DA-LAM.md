@@ -240,23 +240,23 @@ Bản đồ vệ tinh tối 47 tỉnh thành Nhật Bản `@nekosukizugi`.
 | 13/12/2026 | ダ・ヴィンチ「最後の晩餐」から、イエスの足が消えた理由 | Bữa tiệc ly của Leonardo: đôi chân Chúa mất năm 1652 khi tu sĩ khoét cửa | #209 | `2026-12-13-saigo-no-bansan` |
 | 14/12/2026 | ムンク「叫び」の人は、実は叫んでいない | Tiếng thét của Munch: người bịt tai trước tiếng thét thiên nhiên, dòng bút chì 2021, vụ trộm 1994 | #217 | `2026-12-14-sakebi` |
 
-### Kênh 15 — Bước ngoặt Lịch sử Nhật Bản (`Long-01` `16:9` · `style: "rekishi"` `theme: "nihonshi"`)
+### Kênh 8 — Bước ngoặt Lịch sử Nhật Bản (`Long-01` `16:9` · `style: "rekishi"` `theme: "nihonshi"`)
 
-Phim tài liệu lịch sử Nhật Bản `16:9` (`7.5–8.5 phút`, `8分でわかる日本史`).
+Phim tài liệu lịch sử Nhật Bản `16:9` (`7.5–8.5 phút`, `8分でわかる日本史` — nâng cấp trực tiếp từ tài khoản Kênh 8 lịch sử Edo – Chiến Quốc).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 30/12/2026 | 新選組と池田屋事件〜鳥羽・伏見の戦い（デモ） | Bản mẫu visual 16:9 + sa bàn 3D GSI DEM gắn cờ `MAKOTO / KINKI / JP` | demo | `2026-12-30-long01-shinsengumi-demo` |
-| 31/12/2026 | 西南戦争 — 明治を創った英雄・西郷隆盛と最強の薩摩士族3万人は、なぜ農民の徴兵軍に7か月で壊滅したのか（1877） | Phim tài liệu Lịch sử Nhật Bản 16:9 (8分でわかる日本史 · 8 phút + 3 sa bàn địa hình 3D GSI DEM): bi kịch nội chiến cuối cùng 1877 của Saigō Takamori và 3 vạn võ sĩ Satsuma trước thành Kumamoto, 32 vạn viên đạn/ngày ở đèo Tabaruzaka và mạng lưới điện tín – tàu hơi nước của nhà nước cận đại | #441 | `2026-12-31-kenh15-long01-seinan-senso-saigo-1877` |
+| 31/12/2026 | 西南戦争 — 明治を創った英雄・西郷隆盛と最強の薩摩士族3万人は、なぜ農民の徴兵軍に7か月で壊滅したのか（1877） | Phim tài liệu Lịch sử Nhật Bản 16:9 (8分でわかる日本史 · 8 phút + 3 sa bàn địa hình 3D GSI DEM): bi kịch nội chiến cuối cùng 1877 của Saigō Takamori và 3 vạn võ sĩ Satsuma trước thành Kumamoto, 32 vạn viên đạn/ngày ở đèo Tabaruzaka và mạng lưới điện tín – tàu hơi nước của nhà nước cận đại | #441 | `2026-12-31-kenh08-long01-seinan-senso-saigo-1877` |
 
-### Kênh 16 — Đại chiến & Đế chế Thế giới (`Long-02` `16:9` · `style: "rekishi"` `theme: "sekaishi"`)
+### Kênh 6 — Đại chiến & Đế chế Thế giới (`Long-02` `16:9` · `style: "rekishi"` `theme: "sekaishi"`)
 
-Phim tài liệu chiến tranh hiện đại & sự sụp đổ các đại đế chế thế giới `16:9` (`7.5–8.5 phút`, `8分でわかる世界史`).
+Phim tài liệu chiến tranh hiện đại & sự sụp đổ các đại đế chế thế giới `16:9` (`7.5–8.5 phút`, `8分でわかる世界史` — nâng cấp trực tiếp từ tài khoản Kênh 6 hồ sơ Thế chiến & lịch sử cận đại).
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
 | 30/12/2026 | 朝鮮戦争1950――仁川上陸作戦と38度線の分断（デモ） | Bản mẫu visual 16:9 + sa bàn 3D bán đảo Triều Tiên gắn quốc kỳ `US / KR / KP` | demo | `2026-12-30-long02-koreanwar-demo` |
-| 31/12/2026 | 秦の滅亡 — なぜ中国史上初の統一王朝「秦」は、わずか15年で滅び去ったのか（紀元前221–206） | Phim tài liệu Đại chiến & Đế chế Thế giới 16:9 (8分でわかる世界史 · giọng nữ AivisSpeech まお · 8 phút + 3 sa bàn 3D toàn cầu): giải mã đế chế Tần 100 vạn quân tự hủy diệt sau 15 năm bởi bộ luật xử tử người trễ hẹn dưới cơn mưa Đại Trạch Hương của 900 nông dân Trần Thắng – Ngô Quảng tới trận Cự Lộc và Hàm Dương sụp đổ | #442 | `2026-12-31-kenh16-long02-shin-teikoku-15nen-metsubou` |
+| 31/12/2026 | 秦の滅亡 — なぜ中国史上初の統一王朝「秦」は、わずか15年で滅び去ったのか（紀元前221–206） | Phim tài liệu Đại chiến & Đế chế Thế giới 16:9 (8分でわかる世界史 · giọng nữ AivisSpeech まお · 8 phút + 3 sa bàn 3D toàn cầu): giải mã đế chế Tần 100 vạn quân tự hủy diệt sau 15 năm bởi bộ luật xử tử người trễ hẹn dưới cơn mưa Đại Trạch Hương của 900 nông dân Trần Thắng – Ngô Quảng tới trận Cự Lộc và Hàm Dương sụp đổ | #442 | `2026-12-31-kenh06-long02-shin-teikoku-15nen-metsubou` |
 
 ---
 
@@ -331,7 +331,7 @@ Phim tài liệu chiến tranh hiện đại & sự sụp đổ các đại đ�
 | 13/12/2026 | もし宇宙服を着て木星に飛び込んだら | Nhảy vào sao Mộc trong bộ đồ phi hành gia: mây amoniac, sét, hydro kim loại lỏng | #207 | `2026-12-13-mokusei-dive` |
 | 14/12/2026 | もし地球の回転が止まったら | Nếu Trái Đất ngừng quay: gió vượt tốc độ âm thanh, một ngày dài một năm, biển dồn về hai cực | #216 | `2026-12-14-jiten-teishi` |
 
-### Kênh 6 — Hoài niệm Shōwa & Bong Bóng (ĐÃ DỪNG VĨNH VIỄN 29/12/2026 — CHUYỂN SANG REUP, không ghi video mới vào đây)
+### Kênh 6 (Hồ sơ cũ trước 29/12/2026) — Hoài niệm Shōwa & Hồ sơ Thế chiến (ĐÃ DỪNG DẠNG SHORT — TỪ 31/12/2026 CHUYỂN THÀNH KÊNH 6 LONG-02 ĐẠI CHIẾN & ĐẾ CHẾ THẾ GIỚI 16:9 Ở MỤC I)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |
@@ -377,7 +377,7 @@ Phim tài liệu chiến tranh hiện đại & sự sụp đổ các đại đ�
 | 29/12/2026 | 財布の運転免許証に「中型車（8t）に限る」がある人、うっかり消すと20万円分の特権を失う理由と限定解除の罠 | Giải phẫu dòng chữ 中型車は中型車（8t）に限る trên bằng lái xe Nhật cấp trước 1/6/2007: đặc quyền tương đương 20 vạn yên lái xe dưới 8 tấn, bẫy xe tải 4 tấn gắn thùng lạnh vượt 8 tấn và rủi ro rớt kiểm tra thị lực chiều sâu 深視力検査 khi tự ý gỡ giới hạn | #413 | `2026-12-29-kenh07-menkyoshou-8t-kagiru-20man` |
 | 30/12/2026 | 【暖房1時間いくら？】「小さいから安い」は大間違い…部屋の暖房器具で電気代が高いワーストランキング3選 | So kèo tiền điện thực tế 1 giờ của các thiết bị sưởi mùa đông gia đình Nhật (đơn giá 31 yên/kWh): chăn điện chỉ ~1,5 yên/giờ và bàn sưởi Kotatsu ~3 yên/giờ, điều hòa sưởi cả phòng ~15 yên/giờ (để gió Tự động rẻ hơn gió Yếu), trong khi quạt sưởi gốm mini Ceramic Fan Heater nhỏ gọn nhưng ngốn 1200W (~37 yên/giờ, bật phòng khách 8 tiếng/ngày tốn trên 8.800 yên/tháng) chỉ nên bật 15 phút (9 yên) chống sốc nhiệt ở phòng thay đồ | #427 | `2026-12-30-kenh07-danbou-denkidai-worst3` |
 
-### Kênh 8 — Giai thoại Edo – Chiến Quốc (ĐÃ DỪNG VĨNH VIỄN 29/12/2026 — CHUYỂN SANG REUP, không ghi video mới vào đây)
+### Kênh 8 (Hồ sơ cũ trước 29/12/2026) — Giai thoại Edo – Chiến Quốc (ĐÃ DỪNG DẠNG SHORT — TỪ 31/12/2026 CHUYỂN THÀNH KÊNH 8 LONG-01 BƯỚC NGOẶT LỊCH SỬ NHẬT BẢN 16:9 Ở MỤC I)
 
 | Ngày | Chuyện (tiếng Nhật) | Ý chính | Phiếu | Tên kịch bản |
 | --- | --- | --- | --- | --- |

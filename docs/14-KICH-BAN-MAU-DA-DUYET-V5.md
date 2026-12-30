@@ -199,7 +199,7 @@ Tài liệu này lưu trữ nguyên văn **14 kịch bản mẫu chuẩn Vàng (
 
 ## PHẦN B — 2 KÊNH DÀI `7.5 – 8.5 PHÚT` (`16:9` `1920×1080` + BÌA DỌC `9:16` CHÂN DUNG + QUỐC KỲ/CỜ HIỆU)
 
-### 8. Kênh Dài 1 (`rekishi` · `theme: "nihonshi"`) — Bước Ngoặt Lịch Sử Nhật Bản (`西南戦争 1877` Mẫu 5 Hồi)
+### 8. Kênh 8 (`Long-01` · `rekishi` · `theme: "nihonshi"`) — Bước Ngoặt Lịch Sử Nhật Bản (`西南戦争 1877` Mẫu 5 Hồi)
 - **Hồi Mở Màn (`0:00 – 0:42`):**
   > 明治政府を創り上げた最大の英雄・西郷隆盛が、わずか10年後、「逆賊」の汚名を着てその政府に銃口を向けられた。1877年、日本最後の内戦「西南戦争」である。西郷が率いたのは、薩摩の誇り高き最強の士族3万人。対する政府軍は、昨日まで鍬を握っていた農民や町人からなる徴兵軍だった。誰もが薩摩の圧勝を信じて疑わなかったこの戦いは、なぜわずか7か月で侍たちの壊滅に終わったのか。そこには、刀と誇りだけでは決して越えられない「近代国家」という冷酷な壁があった。
 - **4 Chương Domino + 3 Bản Đồ Địa Hình 3D GSI (`JP / MAKOTO / KINKI` flags):**
@@ -207,7 +207,7 @@ Tài liệu này lưu trữ nguyên văn **14 kịch bản mẫu chuẩn Vàng (
 - **Hồi Kết (`30s`):**
   > 1877年9月24日、故郷・桜島を望む城山で西郷隆盛は銃弾に倒れ、700年続いた武士の時代は完全に幕を閉じた。だが皮肉にも、農民の徴兵軍が最強の薩摩士族を破ったこの残酷な勝利こそが、日本が欧米列強に飲み込まれず近代国家として生き残る決定的な証明となったのである。
 
-### 9. Kênh Dài 2 (`rekishi` · `theme: "sekaishi"`) — Chiến Tranh Hiện Đại & Sự Sụp Đổ Các Đại Đế Chế (`秦の滅亡` Mẫu 5 Hồi)
+### 9. Kênh 6 (`Long-02` · `rekishi` · `theme: "sekaishi"`) — Chiến Tranh Hiện Đại & Sự Sụp Đổ Các Đại Đế Chế (`秦の滅亡` Mẫu 5 Hồi)
 - **Luật mở `0.0s` bắt buộc:** Câu 1 nổ thẳng **1 câu hỏi nghịch lý trực diện** nêu tên triều đại/cuộc chiến + con số sụp đổ thần tốc ngay hơi thở đầu tiên (cấm dạo đầu 3 câu mới vào câu hỏi chính).
 - **Hồi Mở Màn (`0:00 – 0:38`):**
   > なぜ中国史上初の統一王朝「秦」は、わずか15年で滅び去ったのか。500年の戦乱を終わらせ、100万の大軍と鉄の法律で全土を支配した最強の帝国を内側から打ち砕いたのは、他国の王ではなく、泥にまみれたたった900人の農民だった。最強のシステムは、なぜ自らの厳しさによって自滅したのか。

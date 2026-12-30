@@ -26,10 +26,10 @@ Hệ thống sản xuất tự động **14 Kênh Video Nhật Bản** chuẩn *
 
 | Kênh | Định vị nội dung | Style Engine | Giọng đọc | Hồ sơ & 30 Chủ đề |
 | :---: | :--- | :---: | :--- | :--- |
-| **Long-01 (K15)** | Bước ngoặt Lịch sử Nhật Bản (`8分でわかる日本史`) | `rekishi` (`theme: "nihonshi"`) | `VOICEVOX:青山龍星` (`~360 chữ/phút`) | [`docs/KENH-LONG-01-NIHONSHI.md`](docs/KENH-LONG-01-NIHONSHI.md) |
-| **Long-02 (K16)** | Đại chiến & Đế chế Thế giới sụp đổ (`8分でわかる世界史`) | `rekishi` (`theme: "sekaishi"`) | `aivis:まお/おちつき` (`~355 chữ/phút`) | [`docs/KENH-LONG-02-SEKAISHI.md`](docs/KENH-LONG-02-SEKAISHI.md) |
+| **K08 (`Long-01`)** | Bước ngoặt Lịch sử Nhật Bản (`8分でわかる日本史`) | `rekishi` (`theme: "nihonshi"`) | `VOICEVOX:青山龍星` (`~360 chữ/phút`) | [`docs/KENH-LONG-01-NIHONSHI.md`](docs/KENH-LONG-01-NIHONSHI.md) |
+| **K06 (`Long-02`)** | Đại chiến & Đế chế Thế giới sụp đổ (`8分でわかる世界史`) | `rekishi` (`theme: "sekaishi"`) | `aivis:まお/おちつき` (`~355 chữ/phút`) | [`docs/KENH-LONG-02-SEKAISHI.md`](docs/KENH-LONG-02-SEKAISHI.md) |
 
-### C. 5 Kênh Reup Bình Luận Khóa Phách Video (`9:16` · `.github/workflows/reup-video.yml`)
+### C. 5 Kênh Reup Bình Luận Khóa Phách Video (`K02, K03, K04, K07, K09` · `9:16` · `.github/workflows/reup-video.yml`)
 
 1. **Reup 1 — Hollywood 考察 (`洋画・海外ドラマ考察`)**
 2. **Reup 2 — K-Drama / Netflix 考察 (`韓ドラ・Netflix考察`)**
@@ -61,7 +61,7 @@ python tools/video_issue_test.py
 python tools/rekishi_test.py
 python tools/reup_test.py
 
-# Kiểm tra kịch bản mới & mở phiếu kênh tự xây (1, 5, 10, 11, 12, 13, 14, 15, 16):
+# Kiểm tra kịch bản mới & mở phiếu 9 kênh tự xây trong 14 kênh (1, 5, 6, 8, 10, 11, 12, 13, 14):
 python -m news.custom stories/<slug>.json
 python tools/video_issue.py --list
 

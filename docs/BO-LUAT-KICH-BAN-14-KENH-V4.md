@@ -64,11 +64,11 @@
 - **Chi tiết & 30 đề tài**: [`docs/KENH-14-NIHON-CHIRI.md`](KENH-14-NIHON-CHIRI.md)
 - **Nhịp câu**: Câu ngắn gãy gọn (**mục tiêu `<= 32` chữ**, trần cứng `<= 46` chữ, `>= 2` câu phanh `<= 25` chữ dẫn mắt nhìn polygon tỉnh trượt đè ở giây `1.5s` hoặc mặt cắt `cross_section`), chuẩn hóa âm đọc địa danh NHK, câu cuối cuốn cả **47 tỉnh thành (bao gồm 8 tỉnh không giáp biển `海なし県`)** vào bình luận quê quán (`speed: 1.15`, `440–530` chữ).
 
-### 8. Kênh Dài 1 (`style: "rekishi"`, `theme: "nihonshi"`, `16:9`) — Phim Tài Liệu Lịch Sử Nhật Bản (`7.5 – 8.5 Phút`)
+### 8. Kênh 8 (`Long-01` · `style: "rekishi"`, `theme: "nihonshi"`, `16:9`) — Phim Tài Liệu Lịch Sử Nhật Bản (`7.5 – 8.5 Phút`)
 - **Chi tiết & 30 đề tài**: [`docs/KENH-LONG-01-NIHONSHI.md`](KENH-LONG-01-NIHONSHI.md)
 - **Cấu trúc 5 Hồi**: `VOICEVOX:青山龍星` nhịp `~360 chữ/phút` (`speed: 1.14`, tổng **`2,700 – 3,100` chữ**). Mở bằng **導入 (Câu hỏi nghịch lý lịch sử)** → **第一章..第五章** đan cài `2–3` cảnh thuyết minh địa hình chiến thuật trên sa bàn 3D GSI DEM; mọi dòng khai báo đầy đủ `"ruby"` Furigana và `"say"` thuần kana.
 
-### 9. Kênh Dài 2 (`style: "rekishi"`, `theme: "sekaishi"`, `16:9`) — Chiến Tranh Hiện Đại & Đế Chế Thế Giới Sụp Đổ (`7.5 – 8.5 Phút`)
+### 9. Kênh 6 (`Long-02` · `style: "rekishi"`, `theme: "sekaishi"`, `16:9`) — Chiến Tranh Hiện Đại & Đế Chế Thế Giới Sụp Đổ (`7.5 – 8.5 Phút`)
 - **Chi tiết & 30 đề tài**: [`docs/KENH-LONG-02-SEKAISHI.md`](KENH-LONG-02-SEKAISHI.md)
 - **LUẬT SẮT MỞ MÀN `0.0s` — `1-SENTENCE DIRECT PARADOX-QUESTION HOOK` (Chốt `29/12/2026` — Cấm Dạo Đầu 2–3 Câu Tới `0:14s` Mới Vào Đề!)**:
   - **CẤM TUYỆT ĐỐI** tốn 2–3 câu mào đầu giới thiệu đế chế rồi tận giây `0:14s` mới nhắc tới sự sụp đổ.

@@ -36,19 +36,19 @@ def main():
     edo_hist = story("江戸時代には、罪人たちが泣いて震えた刑罰がありました。", style="edo", kicker="江戸秘録")
     film = story("愛子さまは静かに微笑まれました。", style="band")
     checks = [
-        # the table: Cinema v5.0 (29/12/2026) — 9 active self-built content channels (7 Short + 2 Long 16:9) + 7 retired self-built channels
-        (sorted(tool.CHANNELS) == list(range(1, 17)), "the table has channels 1 to 16 (including Long-01=15 & Long-02=16)"),
-        (sorted(tool.MAKES) == list(range(1, 17)), "every channel has its frame and material for --list"),
-        (tool.RETIRED == {2, 3, 4, 6, 7, 8, 9}, "7 old trivia self-built channels are retired in Cinema v5.0 (converted to Reup)"),
-        (tool.FOCUS == {1, 5, 10, 11, 12, 13, 14, 15, 16}, "9 active self-built content accounts (7 Short + 2 Long 16:9) are locked"),
-        (tool.FOCUS & tool.RETIRED == set() and len(tool.FOCUS) + len(tool.RETIRED) == 16, "9 active + 7 retired = 16"),
+        # the table: Cinema v5.0 (29/12/2026) — strictly 14 channels (1..14): 9 active self-built (7 Short + 2 Long 16:9 on K8 & K6) + 5 Reup accounts (K2, K3, K4, K7, K9)
+        (sorted(tool.CHANNELS) == list(range(1, 15)), "the table has strictly channels 1 to 14 (no channel 15 or 16)"),
+        (sorted(tool.MAKES) == list(range(1, 15)), "every channel 1..14 has its frame and material for --list"),
+        (tool.RETIRED == {2, 3, 4, 7, 9}, "5 old trivia self-built channels are retired in Cinema v5.0 (converted to 5 Reup accounts)"),
+        (tool.FOCUS == {1, 5, 6, 8, 10, 11, 12, 13, 14}, "9 active self-built content accounts (7 Short + 2 Long 16:9 on K8 & K6) are locked"),
+        (tool.FOCUS & tool.RETIRED == set() and len(tool.FOCUS) + len(tool.RETIRED) == 14, "9 active + 5 Reup = 14 channels"),
         (all(entry[1] == NEWS for entry in tool.CHANNELS.values()), "all channels are consolidated in the news repo"),
         (tool.CHANNELS[1][0] == "Hoàng thất & Chính trị gia Nhật", "channel 1 is Hoàng thất & Chính trị gia Nhật"),
         (tool.CHANNELS[10][0] == "Bí ẩn Lịch sử & Đất cấm Nhật Bản", "channel 10 is Bí ẩn Lịch sử & Đất cấm Nhật Bản"),
         (tool.CHANNELS[11][0] == "Bí ẩn Bản đồ Thế giới", "channel 11 is Bí ẩn Bản đồ Thế giới"),
-        (tool.CHANNELS[15][0] == "Bước ngoặt Lịch sử Nhật Bản (Long 16:9)", "channel 15 is Long-01 Japanese History 16:9"),
-        (tool.CHANNELS[16][0] == "Đại chiến & Đế chế Thế giới (Long 16:9)", "channel 16 is Long-02 World History 16:9"),
-        (len({entry[0] for entry in tool.CHANNELS.values()}) == 16, "no two channels share a name"),
+        (tool.CHANNELS[8][0] == "Bước ngoặt Lịch sử Nhật Bản (Long 16:9)", "channel 8 is Long-01 Japanese History 16:9"),
+        (tool.CHANNELS[6][0] == "Đại chiến & Đế chế Thế giới (Long 16:9)", "channel 6 is Long-02 World History 16:9"),
+        (len({entry[0] for entry in tool.CHANNELS.values()}) == 14, "no two channels share a name"),
         (all(len(f"Kênh {n}: {entry[3]}"[:100]) > 20 for n, entry in tool.CHANNELS.items()), "every channel says what it makes"),
         (tool.FOOTER == "", "Claude footer is removed"),
         # issue titles: the name of today, and older names of the same account
@@ -66,7 +66,7 @@ def main():
          "older channel-1 Hoàng gia Nhật & Thiên hoàng issues remain recognized as channel 1"),
         (tool.channel_of("[4. 昭和の物語] x — y") == 4 and not tool.named_now("[4. 昭和の物語] x — y", 4),
          "older channel-4 昭和の物語 issues remain recognized as channel 4"),
-        (tool.channel_of("[Tin Nhật] x") is None and tool.channel_of("[17. x] y") is None, "no channel in other titles"),
+        (tool.channel_of("[Tin Nhật] x") is None and tool.channel_of("[15. x] y") is None and tool.channel_of("[16. x] y") is None, "no channel in non-1..14 titles"),
         (tool.named_now("[7. Mẹo Ô tô & Đời sống] x — y", 7), "the name of today is known as such"),
         (not tool.named_now("[7. Tiền bạc & Chế độ] x — y", 7), "previous Tiền bạc & Chế độ name is recognized as older"),
         (not tool.named_now("[7. Truyện bảng tin] x — y", 7), "an older name is known as older"),
@@ -79,19 +79,22 @@ def main():
         (tool.channel_of("[5. Cổ tích & Truyền thuyết] x — y") == 5
          and not tool.named_now("[5. Cổ tích & Truyền thuyết] x — y", 5),
          "older channel-5 folklore issues remain recognized as channel 5"),
-        (tool.title_of(8, "題", "ý") == "[8. Giai thoại Edo – Chiến Quốc] 題 — ý", "channel 8 keeps its historical label"),
-        (tool.channel_of("[8. Chuyện người nổi tiếng thế giới] x — y") == 8
+        (tool.title_of(8, "題", "ý") == "[8. Bước ngoặt Lịch sử Nhật Bản (Long 16:9)] 題 — ý", "channel 8 writes its Long-01 Japanese history 16:9 title"),
+        (tool.channel_of("[8. Giai thoại Edo – Chiến Quốc] x — y") == 8
+         and not tool.named_now("[8. Giai thoại Edo – Chiến Quốc] x — y", 8)
+         and tool.channel_of("[8. Chuyện người nổi tiếng thế giới] x — y") == 8
          and not tool.named_now("[8. Chuyện người nổi tiếng thế giới] x — y", 8),
-         "older channel-8 issues are recognized as older"),
+         "older channel-8 Edo & celebrity issues are recognized as older"),
         (tool.title_of(9, "題", "ý") == "[9. Thực phẩm & Sức khỏe] 題 — ý", "channel 9 keeps its historical label"),
         (tool.title_of(10, "題", "ý") == "[10. Bí ẩn Lịch sử & Đất cấm Nhật Bản] 題 — ý", "channel 10 writes its Cinema v5.0 dark mystery title"),
         (tool.title_of(11, "題", "ý") == "[11. Bí ẩn Bản đồ Thế giới] 題 — ý", "channel 11 writes its Cinema v5.0 world map title"),
-        (tool.title_of(6, "題", "ý") == "[6. Hoài niệm Shōwa & Bong Bóng] 題 — ý", "channel 6 keeps its historical label"),
+        (tool.title_of(6, "題", "ý") == "[6. Đại chiến & Đế chế Thế giới (Long 16:9)] 題 — ý", "channel 6 writes its Long-02 world history 16:9 title"),
+        (tool.channel_of("[6. Hoài niệm Shōwa & Bong Bóng] x — y") == 6
+         and not tool.named_now("[6. Hoài niệm Shōwa & Bong Bóng] x — y", 6),
+         "older channel-6 Showa issues remain recognized as channel 6"),
         (tool.title_of(12, "題", "ý") == "[12. Triết lý Sách mở & Chữa lành] 題 — ý", "channel 12 writes its Cinema v5.0 open-book healing title"),
         (tool.title_of(13, "題", "ý") == "[13. Tâm lý Gia đình & Vợ chồng] 題 — ý", "channel 13 writes its Cinema v5.0 family psychology title"),
         (tool.title_of(14, "題", "ý") == "[14. Bí ẩn Bản đồ Nhật Bản] 題 — ý", "channel 14 writes its Cinema v5.0 domestic Japan map title"),
-        (tool.title_of(15, "題", "ý") == "[15. Bước ngoặt Lịch sử Nhật Bản (Long 16:9)] 題 — ý", "channel 15 writes its Long-01 Japanese history 16:9 title"),
-        (tool.title_of(16, "題", "ý") == "[16. Đại chiến & Đế chế Thế giới (Long 16:9)] 題 — ý", "channel 16 writes its Long-02 world history 16:9 title"),
         (tool.story_name("stories/2026-12-14-x.json") == "2026-12-14-x", "a story's name is its file's"),
         # channel 1 holds all Imperial seals; channel 4 holds 野生と深海の謎 / 生き物の衝撃科学 (& legacy 昭和の物語); K5 & K8 have their seals
         (tool.SEALS["皇室の物語"] == {1} and tool.SEALS["皇室の話題"] == {1}
@@ -131,7 +134,7 @@ def main():
         # the frames made for dedicated channels
         (tool.FRAMES == {"koshitsu": {1}, "kagaku": {2}, "jintai": {3}, "yasei": {4}, "fushi": {5, 14}, "ura": {5}, "mukashi": {5}, "kiroku": {6}, "showa_cinema": {6},
                          "okane": {7}, "bbs": {7}, "edo": {8}, "shoku": {9}, "showa": {9}, "jinja": {10}, "misuteri": {10}, "tabi": {11},
-                         "2ch": {12}, "kotoba": {12}, "neon": {13}, "otona": {13}, "chiri": {11, 14}, "rekishi": {15, 16}},
+                         "2ch": {12}, "kotoba": {12}, "neon": {13}, "otona": {13}, "chiri": {11, 14}, "rekishi": {6, 8}},
          "dedicated frames guard all specialized channels"),
         (not stops(kagaku, 2) and stops(kagaku, 6) and stops(kagaku, 14), "kagaku is channel 2's"),
         (not stops(jintai, 3) and stops(jintai, 9) and stops(jintai, 13), "jintai is channel 3's"),
@@ -3824,9 +3827,10 @@ def main():
         )
         and stops(story("旧皇室フレーム遮断。", style="koshitsu", kicker="皇室の物語"), 1, name="2026-12-31-x")
         and stops(story("旧ネオン遮断。", style="neon"), 13, name="2026-12-31-x")
-        and not stops(story("日本史長尺。", style="rekishi", rekishi={"theme": "nihonshi"}), 15, name="2026-12-31-long01")
-        and stops(story("世界史誤配。", style="rekishi", rekishi={"theme": "sekaishi"}), 15, name="2026-12-31-long01")
-        and not stops(story("世界史長尺。", style="rekishi", rekishi={"theme": "sekaishi"}), 16, name="2026-12-31-long02")
+        and not stops(story("日本史長尺。", style="rekishi", rekishi={"theme": "nihonshi"}), 8, name="2026-12-31-long01")
+        and stops(story("世界史誤配。", style="rekishi", rekishi={"theme": "sekaishi"}), 8, name="2026-12-31-long01")
+        and not stops(story("世界史長尺。", style="rekishi", rekishi={"theme": "sekaishi"}), 6, name="2026-12-31-long02")
+        and stops(story("日本史誤配。", style="rekishi", rekishi={"theme": "nihonshi"}), 6, name="2026-12-31-long02")
         and not custom.k1_safety_problems(v5_k01_conflict, extra_text=k01_valid_cap)
         and any("Subject-First Hook" in p for p in custom.misuteri_problems({
             **k10_mis_story,

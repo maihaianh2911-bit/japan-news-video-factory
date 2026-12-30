@@ -28,11 +28,11 @@ Toàn bộ tài liệu của 7 kênh tạp học cũ đã nghỉ hưu (`KENH-02.
 6. **K13 (`style: "otona"`, `VOICEVOX:青山龍星`)** — [`docs/KENH-13-OTONA-KAZOKU.md`](KENH-13-OTONA-KAZOKU.md): Điện ảnh nhiếp ảnh tả thực `35mm` Gia đình, Vợ chồng lâu năm & Cha mẹ – Con cái Nhật (`0` lắc `breath`, `0` nảy phụ đề, Thẻ Washi Đỉnh + Pill Washi Đáy).
 7. **K14 (`style: "chiri"`, `scope: "japan"`, `theme: "nekosuki"`)** — [`docs/KENH-14-NIHON-CHIRI.md`](KENH-14-NIHON-CHIRI.md): Bản đồ vệ tinh tối 47 tỉnh thành Nhật Bản `@nekosukizugi`, kéo polygon 3D tỉnh đè so diện tích thật ở `1.5s` + `glass_cards` & `cross_section`, `0%` ảnh vuông Wikipedia.
 
-### B. 2 Kênh Phim Tài Liệu Lịch Sử Dài Tự Xây (`16:9` `1920×1080 @ 30fps`, `7.5 – 8.5 Phút`)
-8. **Long-01 (`style: "rekishi"`, `theme: "nihonshi"`, `VOICEVOX:青山龍星` `~360 chars/min`)** — [`docs/KENH-LONG-01-NIHONSHI.md`](KENH-LONG-01-NIHONSHI.md): Bước ngoặt lớn Lịch sử Nhật Bản (`8分でわかる日本史`, Sumi-Black + Vermilion + Gold, `1` cú trượt `+30%`/ảnh, sa bàn 3D GSI DEM gắn cờ `JP / MAKOTO / KINKI`, phụ đề Furigana `ルビ`, bìa dọc `cover_9x16.png` cận mặt nhân vật).
-9. **Long-02 (`style: "rekishi"`, `theme: "sekaishi"`, `aivis:まお/おちつき` `~355 chars/min`)** — [`docs/KENH-LONG-02-SEKAISHI.md`](KENH-LONG-02-SEKAISHI.md): Chiến tranh hiện đại, Chiến tranh Lạnh & Sự sụp đổ các Đế chế Thế giới (`8分でわかる世界史`, Midnight-Navy + Amber-Bronze, ảnh NARA/Public Domain + sa bàn 3D DEM toàn cầu gắn `250` quốc kỳ ISO, phụ đề Furigana `ルビ`, bìa dọc `cover_9x16.png` cận mặt nhân vật).
+### B. 2 Kênh Phim Tài Liệu Lịch Sử Dài Tự Xây (`K08` & `K06` · `16:9` `1920×1080 @ 30fps`, `7.5 – 8.5 Phút`)
+8. **K08 (`Long-01`, `style: "rekishi"`, `theme: "nihonshi"`, `VOICEVOX:青山龍星` `~360 chars/min`)** — [`docs/KENH-LONG-01-NIHONSHI.md`](KENH-LONG-01-NIHONSHI.md): Bước ngoặt lớn Lịch sử Nhật Bản (`8分でわかる日本史`, Sumi-Black + Vermilion + Gold, `1` cú trượt `+30%`/ảnh, sa bàn 3D GSI DEM gắn cờ `JP / MAKOTO / KINKI`, phụ đề Furigana `ルビ`, bìa dọc `cover_9x16.png` cận mặt nhân vật).
+9. **K06 (`Long-02`, `style: "rekishi"`, `theme: "sekaishi"`, `aivis:まお/おちつき` `~355 chars/min`)** — [`docs/KENH-LONG-02-SEKAISHI.md`](KENH-LONG-02-SEKAISHI.md): Chiến tranh hiện đại, Chiến tranh Lạnh & Sự sụp đổ các Đế chế Thế giới (`8分でわかる世界史`, Midnight-Navy + Amber-Bronze, ảnh NARA/Public Domain + sa bàn 3D DEM toàn cầu gắn `250` quốc kỳ ISO, phụ đề Furigana `ルビ`, bìa dọc `cover_9x16.png` cận mặt nhân vật).
 
-### C. 5 Kênh Transformative Commentary Reup (`9:16` `1080×1920`, `reup-video.yml` / `reup_pipeline.py`)
+### C. 5 Kênh Transformative Commentary Reup (`K02, K03, K04, K07, K09` · `9:16` `1080×1920`, `reup-video.yml` / `reup_pipeline.py`)
 10. **Reup 1 — Hollywood 考察**
 11. **Reup 2 — K-Drama / Netflix 考察**
 12. **Reup 3 — Western / Pixar Animation 考察** (**`0%` Japanese Anime!**)

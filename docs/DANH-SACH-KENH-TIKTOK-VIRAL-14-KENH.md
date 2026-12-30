@@ -22,12 +22,12 @@
 
 | Kênh | Hồ sơ đặc tả & Theme | Chuẩn Phim Tài Liệu Đối Chiếu | Giọng đọc & Nhịp tài liệu | Hệ thống Đồ họa, Bản đồ 3D & Bìa Dọc `9:16` |
 | :---: | --- | --- | --- | --- |
-| **Long-01** | `"style": "rekishi"`<br>`theme: "nihonshi"`<br>[KENH-LONG-01-NIHONSHI](KENH-LONG-01-NIHONSHI.md) | `NHK 歴史秘話ヒストリア` · `8分でわかる日本史` (TikTok Landscape 16:9 + YouTube) | `VOICEVOX:青山龍星`<br>`speed: 1.14` (`~360 chars/min`)<br>`2,700 – 3,100` chữ (5 Hồi) | Sumi-Black `#0B0A0A` + Vermilion `#D63826` + Gold · `1` cú trượt `+30%` liền mạch/ảnh · `2–3` sa bàn địa hình 3D GSI DEM gắn cờ `JP / MAKOTO / KINKI` · Phụ đề Mincho có Furigana `ルビ` · Bìa `cover_9x16.png` cận mặt nhân vật. |
-| **Long-02** | `"style": "rekishi"`<br>`theme: "sekaishi"`<br>[KENH-LONG-02-SEKAISHI](KENH-LONG-02-SEKAISHI.md) | `NHK 映像の世紀` · `8分でわかる世界史` (TikTok Landscape 16:9 + YouTube) | **`aivis:まお/おちつき`**<br>`speed: 1.29` (`~355 chars/min`)<br>`2,650 – 3,050` chữ (5 Hồi) | Midnight-Navy `#07101D` + Amber-Bronze `#DF9B38` · Kho ảnh NARA/Public Domain (`1` cú trượt `+30%`/ảnh) + `2–3` sa bàn 3D DEM toàn cầu gắn `250` quốc kỳ ISO (`world_flags.zip`) · Phụ đề Furigana `ルビ` · Bìa `cover_9x16.png` cận mặt nhân vật. |
+| **K08 (`Long-01`)** | `"style": "rekishi"`<br>`theme: "nihonshi"`<br>[KENH-LONG-01-NIHONSHI](KENH-LONG-01-NIHONSHI.md) | `NHK 歴史秘話ヒストリア` · `8分でわかる日本史` (TikTok Landscape 16:9 + YouTube) | `VOICEVOX:青山龍星`<br>`speed: 1.14` (`~360 chars/min`)<br>`2,700 – 3,100` chữ (5 Hồi) | Sumi-Black `#0B0A0A` + Vermilion `#D63826` + Gold · `1` cú trượt `+30%` liền mạch/ảnh · `2–3` sa bàn địa hình 3D GSI DEM gắn cờ `JP / MAKOTO / KINKI` · Phụ đề Mincho có Furigana `ルビ` · Bìa `cover_9x16.png` cận mặt nhân vật. |
+| **K06 (`Long-02`)** | `"style": "rekishi"`<br>`theme: "sekaishi"`<br>[KENH-LONG-02-SEKAISHI](KENH-LONG-02-SEKAISHI.md) | `NHK 映像の世紀` · `8分でわかる世界史` (TikTok Landscape 16:9 + YouTube) | **`aivis:まお/おちつき`**<br>`speed: 1.29` (`~355 chars/min`)<br>`2,650 – 3,050` chữ (5 Hồi) | Midnight-Navy `#07101D` + Amber-Bronze `#DF9B38` · Kho ảnh NARA/Public Domain (`1` cú trượt `+30%`/ảnh) + `2–3` sa bàn 3D DEM toàn cầu gắn `250` quốc kỳ ISO (`world_flags.zip`) · Phụ đề Furigana `ルビ` · Bìa `cover_9x16.png` cận mặt nhân vật. |
 
 ---
 
-## 3. Nhóm C — 5 Kênh Transformative Commentary Reup (`9:16` `1080×1920` · `reup-video.yml` / `reup_pipeline.py`)
+## 3. Nhóm C — 5 Kênh Transformative Commentary Reup (`K02, K03, K04, K07, K09` · `9:16` `1080×1920` · `reup-video.yml` / `reup_pipeline.py`)
 
 | Kênh Reup | Ngách Nội Dung Bình Luận (`考察・実話`) | Quy Tắc Nguồn & Tường Lửa Bản Quyền | Chuẩn Kỹ Thuật `Beat-Locked` + `Live-Motion Guard` |
 | :---: | --- | --- | --- |

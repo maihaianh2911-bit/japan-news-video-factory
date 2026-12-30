@@ -1,4 +1,4 @@
-# KÊNH DÀI 2 (`style: "rekishi"`, `theme: "sekaishi"` — `Cinema v5.0`) — Phim Tài Liệu Lịch Sử Thế Giới, Chiến Tranh Hiện Đại & Sự Sụp Đổ Của Các Đế Chế Khổ Ngang `16:9` (`8分でわかる世界史` · `1920×1080` · `7.5 – 8.5 Phút`)
+# KÊNH 6 (`Long-02` · `style: "rekishi"`, `theme: "sekaishi"` — `Cinema v5.0`) — Phim Tài Liệu Lịch Sử Thế Giới, Chiến Tranh Hiện Đại & Sự Sụp Đổ Của Các Đế Chế Khổ Ngang `16:9` (`8分でわかる世界史` · `1920×1080` · `7.5 – 8.5 Phút`)
 
 > [!IMPORTANT]
 > **Trạng thái Khóa Cứng `Cinema v5.0` (`29/12/2026` — `KENH-LONG-02-SEKAISHI` · Phim Tài Liệu `16:9` `1920×1080 @ 30fps` · Bảng Màu Xanh Đêm Đại Dương – Đồng Hổ Phách · Kho Tư Liệu NARA / Public Domain + Bản Đồ Địa Hình 3D Toàn Cầu Gắn `250` Quốc Kỳ ISO + Giọng Nữ Điềm Đạm `aivis:まお/おちつき` Chuẩn *NHK 映像の世紀*):**

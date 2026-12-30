@@ -1,4 +1,4 @@
-# KÊNH DÀI 1 (`style: "rekishi"`, `theme: "nihonshi"` — `Cinema v5.0`) — Phim Tài Liệu Lịch Sử Nhật Bản Khổ Ngang `16:9` (`8分でわかる日本史` · `1920×1080` · `7.5 – 8.5 Phút`)
+# KÊNH 8 (`Long-01` · `style: "rekishi"`, `theme: "nihonshi"` — `Cinema v5.0`) — Phim Tài Liệu Lịch Sử Nhật Bản Khổ Ngang `16:9` (`8分でわかる日本史` · `1920×1080` · `7.5 – 8.5 Phút`)
 
 > [!IMPORTANT]
 > **Trạng thái Khóa Cứng `Cinema v5.0` (`29/12/2026` — `KENH-LONG-01-NIHONSHI` · Phim Tài Liệu `16:9` `1920×1080 @ 30fps` · Bảng Màu Mực Tàu – Chu Sa – Vàng Cổ · `1` Cú Trượt Camera `+30%` Liền Mạch/Ảnh + Bản Đồ Chiến Địa Nổi 3D GSI DEM Kèm Cờ Quốc Gia/Phe Phái `JP / MAKOTO / KINKI` + Phụ Đề Furigana `ルビ` + Bìa Dọc `9:16` Chân Dung Cận Mặt):**

@@ -50,11 +50,11 @@
 ### 7. Kênh 14 (`style: "chiri"`, `scope: "japan"`, `9:16`) — Bản Đồ Vệ Tinh 47 Tỉnh Thành `@nekosukizugi`
 - **Vệ tinh tối GSI + `japan_prefs.json.gz` + Biển đêm sâu**: Polygon tỉnh nổi khối 3D phát sáng, kéo tỉnh đè so diện tích thật ngay giây `1.5s` (`"zoom_curve": "hook_slam"`, khóa `"locked": true` ở cảnh sau), kết hợp `glass_cards`, `routes` và mặt cắt `cross_section` (đối chiếu `東京タワー 333m`). **`0%` ảnh vuông Wikipedia (`photo` bị cấm cứng)**; `masthead` 2 dòng tự ẩn sau Cảnh 1.
 
-### 8. Kênh Dài 1 (`style: "rekishi"`, `theme: "nihonshi"`, `16:9` `1920×1080`) — Tài Liệu Lịch Sử Nhật Bản
+### 8. Kênh 8 (`Long-01` · `style: "rekishi"`, `theme: "nihonshi"`, `16:9` `1920×1080`) — Tài Liệu Lịch Sử Nhật Bản
 - **Bảng màu**: Sumi-Black `#0B0A0A` + Vermilion `#D63826` + Antique Gold `#D8B15B`.
 - **Chuyển động & Sa bàn 3D**: Mỗi ảnh cổ/Nishiki-e chạy đúng **1 cú trượt `+30%` liền mạch không gãy** (`0` double-zoom, `0` ghost crossfade) + `2–3` **sa bàn địa hình 3D GSI DEM (`region: "japan"`)** bay nghiêng phối cảnh 3D kèm cờ quốc gia & phe phái (`JP`, `MAKOTO` 誠の旗, `KINKI` 錦の御旗) trên `stamp_flag` và `callouts`. Phụ đề Mincho có Furigana `ルビ`; bắt buộc xuất bìa dọc **`cover_9x16.png` cận mặt nhân vật lịch sử**.
 
-### 9. Kênh Dài 2 (`style: "rekishi"`, `theme: "sekaishi"`, `16:9` `1920×1080`) — Tài Liệu Lịch Sử Thế Giới & Đại Chiến
+### 9. Kênh 6 (`Long-02` · `style: "rekishi"`, `theme: "sekaishi"`, `16:9` `1920×1080`) — Tài Liệu Lịch Sử Thế Giới & Đại Chiến
 - **Bảng màu**: Midnight-Navy `#07101D` + Amber-Bronze `#DF9B38` + Ice-Silver `#EDF2F7`.
 - **Tư liệu & Sa bàn 3D Toàn cầu**: Ảnh lưu trữ độ phân giải cao NARA / U.S. Signal Corps / Commons (`1` cú trượt `+30%` liền mạch/ảnh) + `2–3` **sa bàn 3D DEM toàn cầu (`region: "global"`)** tích hợp **`250` quốc kỳ ISO (`world_flags.zip`)** trên `stamp_flag` & `callouts`. Phụ đề Furigana `ルビ`; bắt buộc xuất bìa dọc **`cover_9x16.png` cận mặt nhân vật lịch sử**.
 
