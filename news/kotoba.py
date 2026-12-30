@@ -54,6 +54,7 @@ NO_TAIL = set("「『（【")
 PURE_SAY_BAD_RE = re.compile(r"[\u4e00-\u9fffA-Za-z0-9０-９]")
 
 KOTOBA_BOOK_FROM = "2026-12-31"
+KOTOBA_V5_1_FROM = "2027-01-01"
 KOTOBA_BOOK_ASSET = ROOT / "stories" / "media" / "assets" / "kotoba_book_base.jpg"
 KOTOBA_BANNED_BGM = ("bach-prelude", "satie-gymnopedie", "satie-gnossienne", "owner-flute", "fluffing-a-duck")
 KOTOBA_FABLE_BANNED = ("ある街のパン屋", "ある牧場に", "一匹の子羊", "白猫の", "黒猫の", "昔あるところに", "むかしむかし")
@@ -175,12 +176,10 @@ def _cinema_shade(variant: str) -> Image.Image:
     for y in range(H):
         a = 0.0
         if variant == "otona":
-            if y < 280:
-                t = 1.0 - y / 280.0
-                a = 72.0 * (t ** 1.5)
-            elif y > 1060:
-                t = min(1.0, (y - 1060.0) / 780.0)
-                a = 148.0 * (t * t * (3.0 - 2.0 * t))
+            # Cinema v5.1: bright Kodak Portra 35mm look (zero heavy top curtain, gentle lower readability veil only)
+            if y > 1180:
+                t = min(1.0, (y - 1180.0) / 700.0)
+                a = 92.0 * (t * t * (3.0 - 2.0 * t))
         else:  # showa_cinema
             if y < 340:
                 a = 118.0 * ((1.0 - y / 340.0) ** 1.4)
@@ -224,8 +223,14 @@ def _grade_frame(img: Image.Image, variant: str, frame_idx: int = 0) -> Image.Im
     elif variant == "kotoba":
         arr = np.clip(np.asarray(rgb, dtype=np.int16) + _KOTOBA_GRAIN, 0, 255).astype(np.uint8)
         return ImageEnhance.Color(ImageEnhance.Contrast(Image.fromarray(arr, "RGB")).enhance(1.03)).enhance(1.02)
-    else:  # otona
-        rgb = ImageEnhance.Color(ImageEnhance.Contrast(rgb).enhance(1.03)).enhance(0.96)
+    else:  # otona: Cinema v5.1 warm bright Kodak Portra 35mm Japanese family cinematography
+        arr_o = np.asarray(rgb, dtype=np.float32)
+        arr_o[..., 0] = np.clip(arr_o[..., 0] * 1.02 + 2.5, 0, 255)
+        arr_o[..., 1] = np.clip(arr_o[..., 1] * 1.01 + 1.5, 0, 255)
+        arr_o[..., 2] = np.clip(arr_o[..., 2] * 0.98, 0, 255)
+        rgb = Image.fromarray(np.round(arr_o).astype(np.uint8), "RGB")
+        rgb = ImageEnhance.Brightness(rgb).enhance(1.07)
+        rgb = ImageEnhance.Color(ImageEnhance.Contrast(rgb).enhance(1.04)).enhance(1.06)
     rgba = rgb.convert("RGBA")
     rgba.alpha_composite(_cinema_shade(variant))
     return rgba.convert("RGB")
@@ -612,12 +617,12 @@ def _draw_glass_pill_caption(frame: Image.Image, text: str, variant: str, fill_h
     pill_box = Image.new("RGBA", (pill_w, pill_h), (0, 0, 0, 0))
     d = ImageDraw.Draw(pill_box)
     if variant == "otona":
-        bg_alpha = 186
+        bg_alpha = 200
         d.rounded_rectangle(
             (0, 0, pill_w - 1, pill_h - 1),
             radius=14,
             fill=(10, 12, 18, bg_alpha),
-            outline=(212, 195, 163, 62),
+            outline=(212, 195, 163, 76),
             width=1,
         )
 
@@ -845,8 +850,8 @@ def _clause_speech_weight(cl: str) -> float:
 
 @lru_cache(maxsize=256)
 def _cached_book_story_rows(clean: str):
-    """Pure snow-white `#FFFFFF` dead-center literary Mincho (`50px`, crisp `3.8px` charcoal outline, `0%` variety colors),
-    matching `@shinrinomado`'s centered storytelling subtitles (`<= 12` chars single-line; `> 12` chars 2 short balanced lines)."""
+    """Cinema v5.1 snow-white `#FFFFFF` dead-center literary Mincho (`62px`, bold `5.8px` charcoal outline + soft dark
+    scrim pillow, `0%` variety colors) so subtitles remain razor-sharp on bright watercolor-anime scenes."""
     font_path = _pick_font_path("mincho")
     if len(clean) <= 12:
         rows = (clean,)
@@ -855,7 +860,7 @@ def _cached_book_story_rows(clean: str):
         rebuilt = split_balanced_rows(clean, max_rows=2, max_chars_one=12, target_max_chars=10, strip_comma_at_break=False)
         rows = tuple(r.strip() for r in rebuilt if r and r.strip()) or (clean,)
         if len(rows) == 1 and len(clean) >= 14:
-            # Long indivisible quote `「...」`: split gracefully at an internal particle near midpoint so 50px font never shrinks
+            # Long indivisible quote `「...」`: split gracefully at an internal particle near midpoint so 62px font never shrinks
             mid = len(clean) // 2
             best_k = None
             for m in re.finditer(r"(?:から|けど|のに|ても|ながら|ほど|とは|には|では|は|が|を|に|で|と|も)", clean):
@@ -868,14 +873,14 @@ def _cached_book_story_rows(clean: str):
                         best_k = k
             if best_k is not None:
                 rows = (clean[:best_k], clean[best_k:])
-    sz = 50
-    while sz > 42 and any(measure_text(r, font_path, sz) > 712 for r in rows):
+    sz = 62
+    while sz > 46 and any(measure_text(r, font_path, sz) > 736 for r in rows):
         sz -= 2
     rendered = tuple(
         render_japanese_line_rgba(
             r, font_path, sz,
-            fill="#ffffff", stroke_fill="#0b0d12", stroke_width=3.8,
-            shadow_blur=6.5, shadow_offset=(0, 2), shadow_alpha=192, pad=12,
+            fill="#ffffff", stroke_fill="#080a0f", stroke_width=5.8,
+            shadow_blur=10.0, shadow_offset=(0, 3), shadow_alpha=232, pad=14,
         )
         for r in rows
     )
@@ -891,42 +896,52 @@ def _draw_book_story_caption(
     span: float = 0.0,
     min_visible_start: float = 0.0,
 ) -> None:
-    """Draw `@shinrinomado` 1:1 dead-center (`cx = 540, cy = 960`) pure snow-white Mincho breath-clause subtitles."""
+    """Draw Cinema v5.1 dead-center (`cx = 540, cy = 960`) pure snow-white Mincho breath-clause subtitles
+    backed by a localized feathered shadow scrim (clamped inside x=132..916) with 100% solid instant switches (zero blink)."""
     clean = (text or "").strip()
     if not clean:
         return
     clauses = _split_book_breath_clauses(clean)
     active_clause = clauses[0]
-    clause_age = max(0.0, age - min_visible_start)
     if len(clauses) > 1 and span > 0.15:
         weights = [_clause_speech_weight(c) for c in clauses]
         tot_w = sum(weights)
         acc = 0.0
         for idx, (cl, w) in enumerate(zip(clauses, weights)):
-            t0 = span * (acc / tot_w)
             t1 = span * ((acc + w) / tot_w)
             acc += w
             if age < t1 or idx == len(clauses) - 1:
                 active_clause = cl
-                clause_age = max(0.0, age - max(t0, min_visible_start))
                 break
 
     _, sz, row_ims = _cached_book_story_rows(active_clause)
-    line_step = sz + 14
+    line_step = sz + 16
     total_h = len(row_ims) * line_step
     y_top = 960 - total_h // 2
-    fade_u = ease(clamp(clause_age / 0.14)) if span > 0.0 else 1.0
+
+    # Localized feathered dark scrim strictly inside safe zone (x <= 916, keeping x >= 930 right rail 100% untouched)
+    max_w = max((im.width for im in row_ims), default=320)
+    sc_w = min(784, max(360, max_w + 88))
+    sc_h = total_h + 64
+    sx0 = max(132, min(916 - sc_w, 540 - sc_w // 2))
+    sy0 = max(200, y_top - 32)
+    sx1 = min(916, sx0 + sc_w)
+    sy1 = min(1440, sy0 + sc_h)
+    pw, ph = sx1 - sx0, sy1 - sy0
+    if pw > 40 and ph > 30:
+        scrim = Image.new("RGBA", (pw, ph), (0, 0, 0, 0))
+        sd = ImageDraw.Draw(scrim)
+        sd.rounded_rectangle((18, 16, pw - 18, ph - 16), radius=34, fill=(8, 10, 16, 128))
+        scrim = scrim.filter(ImageFilter.GaussianBlur(radius=14.0))
+        patch = frame.crop((sx0, sy0, sx1, sy1)).convert("RGBA")
+        patch.alpha_composite(scrim)
+        frame.paste(patch.convert("RGB"), (sx0, sy0))
 
     rgba = frame.convert("RGBA")
     cur_y = y_top
     for im in row_ims:
-        rx = max(164, min(916 - im.width, 540 - im.width // 2))
-        if fade_u >= 0.995:
-            rgba.alpha_composite(im, (rx, cur_y))
-        elif fade_u > 0.01:
-            arr = np.array(im, dtype=np.uint8, copy=True)
-            arr[..., 3] = np.round(arr[..., 3].astype(np.float32) * fade_u).astype(np.uint8)
-            rgba.alpha_composite(Image.fromarray(arr, "RGBA"), (rx, cur_y))
+        rx = max(148, min(916 - im.width, 540 - im.width // 2))
+        rgba.alpha_composite(im, (rx, cur_y))
         cur_y += line_step
     frame.paste(rgba.convert("RGB"))
 
@@ -957,19 +972,19 @@ def _top_header_parts(variant: str, masthead: str, kicker: str, era: str) -> tup
                 im = render_japanese_line_rgba(r.rstrip("。、"), font_path, sz, fill="#fff9eb" if idx == 0 else "#ffd966", stroke_fill="#140d07", stroke_width=7.2, shadow_blur=10.0, pad=12)
                 tx = max(172, min(908 - im.width, 540 - im.width // 2))
                 title_lay.alpha_composite(im, (tx, 258 + idx * (sz + 14)))
-    else:  # otona v4.0 Centered Editorial Washi-Ivory Top Card (cx = 540, x = 172..908 < 920; shown on cover & Scene 1)
-        card_x0, card_y0, card_x1 = 172, 194, 908
+    else:  # otona Cinema v5.1 Centered Editorial Washi-Ivory Top Card (bold 58px title, x=128..912 < 920; cover & Scene 1)
+        card_x0, card_y0, card_x1 = 128, 194, 912
         card_h = 0
         if masthead:
             rows = _wrap_japanese(masthead, max_chars=14, max_rows=2)
-            sz = 44
-            while sz > 30 and any(measure_text(r, font_path, sz) > (card_x1 - card_x0 - 44) for r in rows):
+            sz = 58
+            while sz > 40 and any(measure_text(r, font_path, sz) > (card_x1 - card_x0 - 44) for r in rows):
                 sz -= 2
-            card_h = 32 + len(rows) * (sz + 12)
+            card_h = 38 + len(rows) * (sz + 14)
             td = ImageDraw.Draw(title_lay)
-            td.rounded_rectangle((card_x0 + 3, card_y0 + 5, card_x1 + 3, card_y0 + card_h + 5), radius=16, fill=(0, 0, 0, 118))
-            td.rounded_rectangle((card_x0, card_y0, card_x1, card_y0 + card_h), radius=16, fill=(250, 247, 240, 244), outline=(198, 186, 164, 255), width=3)
-            td.line((card_x0 + 20, card_y0 + 8, card_x1 - 20, card_y0 + 8), fill=(184, 51, 26, 190), width=2)
+            td.rounded_rectangle((card_x0 + 3, card_y0 + 6, card_x1 + 3, card_y0 + card_h + 6), radius=18, fill=(0, 0, 0, 128))
+            td.rounded_rectangle((card_x0, card_y0, card_x1, card_y0 + card_h), radius=18, fill=(250, 247, 240, 248), outline=(198, 186, 164, 255), width=3)
+            td.line((card_x0 + 22, card_y0 + 10, card_x1 - 22, card_y0 + 10), fill=(184, 51, 26, 220), width=4)
             for idx, r in enumerate(rows):
                 segs = []
                 cols = ["#161822"] * len(r)
@@ -985,7 +1000,7 @@ def _top_header_parts(variant: str, masthead: str, kicker: str, era: str) -> tup
                         s0 = ic
                 im = render_multicolor_line_rgba(tuple(segs) or ((r, "#161822"),), font_path, sz, stroke_fill="#faf7f0", stroke_width=0.0, shadow_blur=0.0, pad=6)
                 tx = max(card_x0 + 12, min(card_x1 - 12 - im.width, 540 - im.width // 2))
-                title_lay.alpha_composite(im, (tx, card_y0 + 14 + idx * (sz + 11)))
+                title_lay.alpha_composite(im, (tx, card_y0 + 18 + idx * (sz + 12)))
         if era:
             ev_sz = 23
             while ev_sz > 18 and measure_text(era, _pick_font_path("gothic"), ev_sz) > 688:
@@ -1119,21 +1134,24 @@ def kotoba_book_problems(data: dict, extra_caption: str = "") -> list[str]:
     problems: list[str] = []
     scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
     searches = data.get("searches") or []
+    v5_1 = d_str[:10] >= KOTOBA_V5_1_FROM
+    uses_book_asset = any("book_base" in str(q).lower() or "open_book" in str(q).lower() for q in searches)
 
-    # 1. Vertical Open-Book Title (`masthead` 2–4 columns, <= 13 chars/col) + Scene 1 spoken book-title sync
+    # 1. Vertical Open-Book Title (`masthead` 2–4 columns) when opening on book page (v5.1 also permits direct 9:16 anime opener)
     mh = (data.get("masthead") or "").strip()
     mh_rows = [r.strip() for r in mh.splitlines() if r.strip()]
-    if not (2 <= len(mh_rows) <= 4):
-        problems.append(
-            '"kotoba" requires a 2–4 column vertical book-page "masthead" separated by "\\n" '
-            '(e.g. "ケンカしない夫婦ほど\\nある日突然別れる\\n本当の理由")'
-        )
-    else:
-        for idx, r in enumerate(mh_rows, 1):
-            if len(r) > 13:
-                problems.append(f'"kotoba" "masthead" column {idx} ({r!r}) must be <= 13 chars for the open-book page (got {len(r)})')
+    if not v5_1 or uses_book_asset or mh:
+        if not (2 <= len(mh_rows) <= 4):
+            problems.append(
+                '"kotoba" requires a 2–4 column vertical book-page "masthead" separated by "\\n" '
+                '(e.g. "ケンカしない夫婦ほど\\nある日突然別れる\\n本当の理由")'
+            )
+        else:
+            for idx, r in enumerate(mh_rows, 1):
+                if len(r) > 13:
+                    problems.append(f'"kotoba" "masthead" column {idx} ({r!r}) must be <= 13 chars for the open-book page (got {len(r)})')
 
-    if scenes:
+    if scenes and (not v5_1 or uses_book_asset):
         sc0_lines = scenes[0].get("lines") or []
         if len(sc0_lines) != 1:
             problems.append(
@@ -1145,8 +1163,12 @@ def kotoba_book_problems(data: dict, extra_caption: str = "") -> list[str]:
                 problems.append(
                     f'scene 1, line 1 ({l0_txt!r}) must read the exact title printed on the open book ("masthead": {mh!r})'
                 )
+            if v5_1 and len(_norm_book_text(l0_txt)) > 20:
+                problems.append(
+                    f'scene 1, line 1 ({l0_txt!r}): Cinema v5.1 caps open-book spoken title at <= 20 chars (~2.2s max hold before cutting to anime)'
+                )
 
-    # 2. Pure-kana `say` + tight 63–69s BKT retention window (400–520 chars, 510–650 moras) + anti-fable opening
+    # 2. Pure-kana `say` + tight retention window (v5.1: 360-520c / 460-650m ~52-65s; legacy 2026-12-31: 400-520c / 510-650m)
     all_lines: list[tuple[int, int, str]] = []
     say_moras = 0
     for si, sc in enumerate(scenes, 1):
@@ -1161,15 +1183,18 @@ def kotoba_book_problems(data: dict, extra_caption: str = "") -> list[str]:
                 s_clean = re.sub(r"[\s、。！？!?「」『』（）()…・ー〜,\.\-]", "", ln["say"])
                 say_moras += sum(0 if ch in "ゃゅょぁぃぅぇぉゎャュョァィゥェォヮ" else 1 for ch in s_clean) + ln["say"].count("ー")
 
-    if len(scenes) < 7:
-        problems.append(f'"kotoba" requires >= 7 scenes (Scene 1 Open-Book Hook + >= 6 story scenes), got {len(scenes)}')
-    if len(all_lines) < 16:
-        problems.append(f'"kotoba" requires >= 16 short storytelling lines for brisk pacing, got {len(all_lines)}')
+    min_scenes = 6 if v5_1 else 7
+    min_lines = 14 if v5_1 else 16
+    if len(scenes) < min_scenes:
+        problems.append(f'"kotoba" requires >= {min_scenes} scenes, got {len(scenes)}')
+    if len(all_lines) < min_lines:
+        problems.append(f'"kotoba" requires >= {min_lines} short storytelling lines for brisk pacing, got {len(all_lines)}')
 
     tot_chars = sum(len(t) for _, _, t in all_lines)
-    if not (400 <= tot_chars <= 520) or not (510 <= say_moras <= 650):
+    min_c, min_m = (360, 460) if v5_1 else (400, 510)
+    if not (min_c <= tot_chars <= 520) or not (min_m <= say_moras <= 650):
         problems.append(
-            f'"kotoba" 63–69s BKT retention window requires 400–520 spoken chars and 510–650 pure-kana "say" moras '
+            f'"kotoba" retention window requires {min_c}–520 spoken chars and {min_m}–650 pure-kana "say" moras '
             f'(got {tot_chars} chars, {say_moras} moras)'
         )
 
@@ -1203,19 +1228,20 @@ def kotoba_book_problems(data: dict, extra_caption: str = "") -> list[str]:
                 if bad_bgm in mq:
                     problems.append(f'"kotoba" bans sleepy/comedic BGM {bad_bgm!r}; use kotoba-modern-rhodes.mp3')
 
-    # 4. Render-stage Open-Book Shot 0 + Multi-Angle Full-Bleed 9:16 Storyboard Density (>= 18 shots)
+    # 4. Render-stage Shot 0 + Multi-Angle Full-Bleed 9:16 Storyboard Density (>= 18 shots; v5.1 allows direct 9:16 anime opener)
     if data.get("stage") == "render" and scenes:
         raw_p0 = scenes[0].get("photo") or []
         p0_list = [raw_p0] if isinstance(raw_p0, dict) else (raw_p0 if isinstance(raw_p0, list) else [])
-        if len(p0_list) != 1:
-            problems.append('scene 1: "kotoba" open-book hook must have 1 photo pick pointing to kotoba_book_base.jpg')
-        else:
-            pm0 = re.match(r"^([1-9][0-9]*)-([1-9][0-9]*)$", str(p0_list[0].get("pick") or ""))
-            q0 = str(searches[int(pm0[1]) - 1]).lower() if (pm0 and int(pm0[1]) <= len(searches)) else ""
-            if "book_base" not in q0 and "open_book" not in q0:
-                problems.append(f'scene 1, picture 1: "kotoba" Shot 0 must use stories/media/assets/kotoba_book_base.jpg (got {q0!r})')
-            if p0_list[0].get("depth", True) is not False:
-                problems.append('scene 1, picture 1: "kotoba" open-book Shot 0 must set "depth": false for clean +24.5% baked page zoom')
+        if not v5_1 or uses_book_asset:
+            if len(p0_list) != 1:
+                problems.append('scene 1: "kotoba" open-book hook must have 1 photo pick pointing to kotoba_book_base.jpg')
+            else:
+                pm0 = re.match(r"^([1-9][0-9]*)-([1-9][0-9]*)$", str(p0_list[0].get("pick") or ""))
+                q0 = str(searches[int(pm0[1]) - 1]).lower() if (pm0 and int(pm0[1]) <= len(searches)) else ""
+                if "book_base" not in q0 and "open_book" not in q0:
+                    problems.append(f'scene 1, picture 1: "kotoba" Shot 0 must use stories/media/assets/kotoba_book_base.jpg (got {q0!r})')
+                if p0_list[0].get("depth", True) is not False:
+                    problems.append('scene 1, picture 1: "kotoba" open-book Shot 0 must set "depth": false for clean +24.5% baked page zoom')
         total_shots = sum(
             len([sc.get("photo")] if isinstance(sc.get("photo"), dict) else (sc.get("photo") or []))
             for sc in scenes
@@ -1244,7 +1270,8 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
 
     story_keywords = tuple(getattr(release, "keywords", ()) or ())
     is_kotoba = (variant == "kotoba")
-    book_cut_end = shots[0][1] if (is_kotoba and shots) else 0.0
+    kotoba_uses_book = bool(is_kotoba and shots and (shots[0][2] is None or _is_book_hook_photo(shots[0][2], kicker_top)))
+    book_cut_end = shots[0][1] if (kotoba_uses_book and shots) else 0.0
     book_poster_title = raw_masthead or (beats[0].lines[0] if beats and beats[0].lines else "")
 
     def compose_at(moment: float, frame_idx: int) -> Image.Image:
@@ -1256,7 +1283,7 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
                 break
         t_a, t_b, ph, s_idx, p_i, beat = shots[sh_i]
         u = clamp((moment - t_a) / max(0.1, t_b - t_a))
-        is_book_shot = (is_kotoba and sh_i == 0)
+        is_book_shot = (kotoba_uses_book and sh_i == 0)
         if ph is not None:
             base = _render_photo_at(
                 ph, parallax_cache, u, moment, sh_i, variant,
@@ -1270,21 +1297,24 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
             base = Image.new("RGB", (W, H), (16, 18, 26))
 
         if is_book_shot:
-            frame = base.convert("RGB")
+            frame = _apply_kotoba_warm_motes(base.convert("RGB"), moment)
         else:
             frame = _grade_frame(base, variant, frame_idx)
             if is_kotoba:
                 frame = _apply_kotoba_warm_motes(frame, moment)
 
         if is_kotoba:
-            prev_is_book = (sh_i == 1)
+            prev_is_book = (kotoba_uses_book and sh_i == 1)
             prev_s_idx = shots[sh_i - 1][3] if sh_i > 0 else s_idx
             next_s_idx = shots[sh_i + 1][3] if (sh_i + 1) < len(shots) else s_idx
-            book_tr = 0.26 if prev_is_book else 0.08
-            if not is_book_shot and next_s_idx != s_idx and (t_b - moment) < 0.22:
-                frame = _apply_dip_to_black(frame, ease(clamp(1.0 - (t_b - moment) / 0.22)))
-            elif sh_i > 0 and not prev_is_book and prev_s_idx != s_idx and (moment - t_a) < 0.24:
-                frame = _apply_dip_to_black(frame, ease(clamp(1.0 - (moment - t_a) / 0.24)))
+            book_tr = 0.22 if prev_is_book else 0.08
+            # Cinema v5.1: crisp 0.16s Dip-to-Black only at major narrative turns (skip when beat.cut == "hard")
+            allow_dip_out = (not is_book_shot and next_s_idx != s_idx and (beat.cut or "").strip().lower() != "hard" and s_idx >= 1)
+            allow_dip_in = (sh_i > 0 and not prev_is_book and prev_s_idx != s_idx and (beat.cut or "").strip().lower() != "hard" and s_idx >= 2)
+            if allow_dip_out and (t_b - moment) < 0.16:
+                frame = _apply_dip_to_black(frame, ease(clamp(1.0 - (t_b - moment) / 0.16)))
+            elif allow_dip_in and (moment - t_a) < 0.16:
+                frame = _apply_dip_to_black(frame, ease(clamp(1.0 - (moment - t_a) / 0.16)))
             elif sh_i > 0 and (moment - t_a) < book_tr:
                 p_ph = shots[sh_i - 1][2]
                 if p_ph is not None:
@@ -1339,7 +1369,8 @@ def encode_cinema_v3(beats, release, photos, demo, intervals, captions, wav: Pat
                 hdr_ev = _top_header_layer(variant, "", kicker_top, era_or_ev, title_alpha=1.0)
                 rgba.alpha_composite(hdr_ev, (0, 0))
             last_sc_start = intervals[-1][0] if intervals else duration
-            otona_pill_on = bool(kicker_top and len(kicker_top) >= 6 and (moment < sc0_end or moment >= last_sc_start))
+            # Cinema v5.1 bugfix: show bottom Washi takeaway pill ONLY on closing scene (eliminates Scene-1 3-block text pileup!)
+            otona_pill_on = bool(kicker_top and len(kicker_top) >= 6 and moment >= last_sc_start)
             if otona_pill_on:
                 b_pill, b_xy = _otona_bottom_pill(kicker_top)
                 rgba.alpha_composite(b_pill, b_xy)
@@ -1414,7 +1445,7 @@ def stills_cinema_v3(beats, release, photos, out: Path) -> None:
         sc_photos = list((photos or {}).get(s_idx) or [None])
         by = yellows[s_idx] if s_idx < len(yellows) else ()
         for p_i, ph in enumerate(sc_photos):
-            is_book_still = (is_kotoba and s_idx == 0 and p_i == 0)
+            is_book_still = (is_kotoba and s_idx == 0 and p_i == 0 and (ph is None or _is_book_hook_photo(ph, kicker_top)))
             bk_title_still = (raw_masthead or (beats[0].lines[0] if beats and beats[0].lines else "")) if is_book_still else ""
             still_u = 0.0 if is_book_still else 0.5
             if ph is not None:
@@ -1441,7 +1472,7 @@ def stills_cinema_v3(beats, release, photos, out: Path) -> None:
                     rgba.alpha_composite(_top_header_layer(variant, masthead_top or kicker_top or "大人の人間心理", kicker_top, era_or_ev, title_alpha=1.0), (0, 0))
                 elif era_or_ev:
                     rgba.alpha_composite(_top_header_layer(variant, "", kicker_top, era_or_ev, title_alpha=1.0), (0, 0))
-                otona_pill_still = bool(kicker_top and len(kicker_top) >= 6 and ((s_idx == 0 and p_i == 0) or s_idx == len(beats) - 1))
+                otona_pill_still = bool(kicker_top and len(kicker_top) >= 6 and s_idx == len(beats) - 1)
                 if otona_pill_still:
                     b_pill, b_xy = _otona_bottom_pill(kicker_top)
                     rgba.alpha_composite(b_pill, b_xy)

@@ -182,7 +182,8 @@ def _parse_cover_rows(masthead: str, kicker: str) -> list[tuple[str, bool]]:
 
 @lru_cache(maxsize=16)
 def _cached_white_cover_header(masthead: str, kicker: str) -> Image.Image:
-    """Render `@makotosan1.3` pure-white `#FFFFFF` top title header with pale-grey `#EAEAEA` highlight box (`1080x1920` RGBA)."""
+    """Cinema v5.1 high-impact K05 White-Banner Cover (`1080x1920` RGBA): bold 76-82px black Heavy Mincho title
+    with a high-contrast Editorial Crimson `#C8102E` highlight pill (white bold lettering) strictly inside x=128..912."""
     layer = Image.new("RGBA", (W, H), (255, 255, 255, 255))
     d = ImageDraw.Draw(layer)
     rows = _parse_cover_rows(masthead, kicker)
@@ -190,39 +191,44 @@ def _cached_white_cover_header(masthead: str, kicker: str) -> Image.Image:
         return layer
 
     font_path = _pick_mincho_path()
-    base_sz = 62 if len(rows) >= 4 else 66
-    box_sz = base_sz + 12
-    while base_sz > 42 and any(
-        measure_text(txt, font_path, box_sz if is_box else base_sz) > 692
+    base_sz = 74 if len(rows) >= 4 else 82
+    box_sz = base_sz + 8
+    while base_sz > 48 and any(
+        measure_text(txt, font_path, box_sz if is_box else base_sz) > 764
         for txt, is_box in rows
     ):
         base_sz -= 2
-        box_sz = base_sz + 10
+        box_sz = base_sz + 8
 
     rendered: list[tuple[Image.Image, bool, int]] = []
     for txt, is_box in rows:
         sz = box_sz if is_box else base_sz
+        fill_col = "#ffffff" if is_box else "#111111"
+        stroke_col = "#ffffff" if is_box else "#111111"
         im = render_japanese_line_rgba(
             txt, font_path, sz,
-            fill="#111111", stroke_fill="#111111", stroke_width=1.3,
+            fill=fill_col, stroke_fill=stroke_col, stroke_width=1.4,
             shadow_blur=0.0, shadow_offset=(0, 0), shadow_alpha=0, pad=8,
         )
         bbox = im.getbbox()
         if bbox:
             im = im.crop(bbox)
-        gap = sz + (42 if is_box else 32)
+        gap = sz + (42 if is_box else 28)
         rendered.append((im, is_box, gap))
 
     total_h = sum(g for _, _, g in rendered)
-    # Center the 3–4 title lines cleanly in the upper white zone (y = 220..825), strictly inside x = 180..900
-    cur_y = max(226, min(820 - total_h, 526 - total_h // 2))
+    # Center boldly in upper editorial zone (y = 200..752), strictly inside x = 128..912
+    cur_y = max(202, min(752 - total_h, 478 - total_h // 2))
     for im, is_box, gap in rendered:
-        rx = 540 - im.width // 2
+        rx = max(136, min(908 - im.width, 540 - im.width // 2))
         if is_box:
-            pad_x, pad_y = 28, 15
-            d.rectangle(
-                (rx - pad_x, cur_y - pad_y, rx + im.width + pad_x, cur_y + im.height + pad_y),
-                fill=(235, 235, 235, 255),
+            pad_x, pad_y = 30, 14
+            bx0 = max(124, rx - pad_x)
+            bx1 = min(918, rx + im.width + pad_x)
+            d.rounded_rectangle(
+                (bx0, cur_y - pad_y, bx1, cur_y + im.height + pad_y),
+                radius=12,
+                fill=(200, 16, 46, 255),
             )
         layer.alpha_composite(im, (rx, cur_y))
         cur_y += gap
@@ -230,21 +236,21 @@ def _cached_white_cover_header(masthead: str, kicker: str) -> Image.Image:
 
 
 def _render_cover_at(photo, masthead: str, kicker: str, u: float) -> Image.Image:
-    """Compose `@makotosan1.3` White-Banner Hook:
-    - White page + black Heavy Mincho title + grey box locked 100% stationary at integer pixels (0.0px text shimmer).
-    - Framed bottom caricature zooms smoothly `+21.5%` via single-pass C1 sub-pixel `warpAffine`."""
+    """Compose Cinema v5.1 K05 White-Banner Hook:
+    - White page + oversized 76-82px Heavy Mincho title + crimson highlight box locked stationary (0.0px text shimmer).
+    - Large framed bottom caricature (`912x864`) zooms smoothly `+22.5%` via single-pass C1 sub-pixel `warpAffine`."""
     page = _cached_white_cover_header(masthead, kicker).convert("RGB").copy()
-    box_w, box_h = 868, 816
-    box_x, box_y = (W - box_w) // 2, 854
+    box_w, box_h = 912, 864
+    box_x, box_y = (W - box_w) // 2, 774
 
     ez = _motion_curve(u)
     if photo is not None and getattr(photo, "image", None) is not None:
         fx_x, fx_y = getattr(photo, "focus", (0.5, 0.5))
         over_pic = _get_oversized_graded(photo.image, int(box_w * 1.28), int(box_h * 1.28), fx_x, fx_y, cacheable=True)
-        inner = _warp_viewport(over_pic, box_w, box_h, 1.000, 1.215, 0.50, 0.50, 0.50, 0.480, ez)
+        inner = _warp_viewport(over_pic, box_w, box_h, 1.000, 1.225, 0.50, 0.50, 0.50, 0.478, ez)
         page.paste(inner, (box_x, box_y))
         d = ImageDraw.Draw(page)
-        d.rectangle((box_x - 1, box_y - 1, box_x + box_w, box_y + box_h), outline=(214, 210, 202), width=2)
+        d.rectangle((box_x - 2, box_y - 2, box_x + box_w + 1, box_y + box_h + 1), outline=(36, 34, 32), width=3)
     return page
 
 
@@ -349,8 +355,8 @@ def _cached_fushi_rows(clean: str, red_glow: bool = False):
             if best_k is not None:
                 rows = (clean[:best_k], clean[best_k:])
 
-    sz = 58
-    while sz > 42 and any(measure_text(r, font_path, sz) > 708 for r in rows):
+    sz = 62
+    while sz > 46 and any(measure_text(r, font_path, sz) > 736 for r in rows):
         sz -= 2
 
     rendered: list[Image.Image] = []
@@ -358,19 +364,19 @@ def _cached_fushi_rows(clean: str, red_glow: bool = False):
         if red_glow:
             fg = render_japanese_line_rgba(
                 r, font_path, sz,
-                fill="#ffffff", stroke_fill="#c40e14", stroke_width=5.0,
+                fill="#ffffff", stroke_fill="#b91018", stroke_width=6.4,
                 shadow_blur=0.0, shadow_offset=(0, 0), shadow_alpha=0, pad=18,
             )
             alpha = fg.getchannel("A")
-            halo_a = alpha.filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.GaussianBlur(8.5))
-            halo = Image.new("RGBA", fg.size, (224, 18, 24, 0))
-            halo.putalpha(halo_a.point(lambda v: min(255, int(round(v * 0.90)))))
+            halo_a = alpha.filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.GaussianBlur(9.5))
+            halo = Image.new("RGBA", fg.size, (215, 16, 26, 0))
+            halo.putalpha(halo_a.point(lambda v: min(255, int(round(v * 0.94)))))
             im = Image.alpha_composite(halo, fg)
         else:
             im = render_japanese_line_rgba(
                 r, font_path, sz,
-                fill="#ffffff", stroke_fill="#08090c", stroke_width=4.8,
-                shadow_blur=9.5, shadow_offset=(0, 3), shadow_alpha=218, pad=14,
+                fill="#ffffff", stroke_fill="#06070a", stroke_width=6.6,
+                shadow_blur=10.5, shadow_offset=(0, 3), shadow_alpha=235, pad=16,
             )
         rendered.append(im)
     return rows, sz, tuple(rendered)
@@ -378,44 +384,104 @@ def _cached_fushi_rows(clean: str, red_glow: bool = False):
 
 @lru_cache(maxsize=32)
 def _cached_law_banner(law_text: str) -> Image.Image:
-    """`@makotosan1.3` semi-transparent white rectangular law banner (`1. 実は安定を求めるほど / 人生は不安定になる`)
-    with white-fill + vivid red-outlined bold Heavy Mincho (`step_10_shot_1_v1_clean_0.png`)."""
+    """Cinema v5.1 high-contrast Editorial Law Banner: solid crimson `#B91C1C` & sumi-black `#141418` Heavy Mincho
+    on crisp cream-white `#FAF8F4` card with a bold crimson top bar (fixes white-on-white legibility bug)."""
     clean = (law_text or "").strip()
     if not clean:
         return Image.new("RGBA", (1, 1), (0, 0, 0, 0))
+    font_path = _pick_mincho_path()
     if "\n" in clean:
         raw_rows = [r.strip() for r in clean.splitlines() if r.strip()][:2]
-        font_path = _pick_mincho_path()
-        sz = 48
-        while sz > 38 and any(measure_text(r, font_path, sz) > 676 for r in raw_rows):
-            sz -= 2
-        row_ims = []
-        for r in raw_rows:
-            fg = render_japanese_line_rgba(
-                r, font_path, sz,
-                fill="#ffffff", stroke_fill="#cc1118", stroke_width=4.6,
-                shadow_blur=4.0, shadow_offset=(0, 1), shadow_alpha=120, pad=12,
-            )
-            row_ims.append(fg)
     else:
-        _, sz, row_ims = _cached_fushi_rows(clean, red_glow=True)
+        from .jp_wrap import split_balanced_rows
+        raw_rows = [r.strip() for r in split_balanced_rows(clean, max_rows=2, max_chars_one=14, target_max_chars=13) if r.strip()][:2] or [clean]
+
+    sz = 52
+    while sz > 38 and any(measure_text(r, font_path, sz) > 688 for r in raw_rows):
+        sz -= 2
+
+    row_ims = []
+    for idx, r in enumerate(raw_rows):
+        ink = "#b91c1c" if idx == 0 else "#141418"
+        fg = render_japanese_line_rgba(
+            r, font_path, sz,
+            fill=ink, stroke_fill=ink, stroke_width=0.9,
+            shadow_blur=0.0, shadow_offset=(0, 0), shadow_alpha=0, pad=10,
+        )
+        row_ims.append(fg)
 
     line_step = sz + 14
     max_w = max(im.width for im in row_ims)
-    bw = min(744, max(420, max_w + 48))
-    bh = len(row_ims) * line_step + 28
-    card = Image.new("RGBA", (bw, bh), (246, 246, 246, 224))
+    bw = min(764, max(440, max_w + 56))
+    bh = len(row_ims) * line_step + 44
+    card = Image.new("RGBA", (bw + 8, bh + 10), (0, 0, 0, 0))
     d = ImageDraw.Draw(card)
-    d.rectangle((0, 0, bw - 1, bh - 1), outline=(255, 255, 255, 245), width=2)
-    cur_y = 14
+    d.rounded_rectangle((4, 6, bw + 4, bh + 6), radius=16, fill=(0, 0, 0, 145))
+    d.rounded_rectangle((0, 0, bw - 1, bh - 1), radius=16, fill=(250, 248, 244, 246), outline=(185, 28, 28, 255), width=4)
+    d.rectangle((4, 4, bw - 5, 14), fill=(185, 28, 28, 255))
+    cur_y = 26
     for im in row_ims:
         card.alpha_composite(im, ((bw - im.width) // 2, cur_y - 6))
         cur_y += line_step
     return card
 
 
+def _render_fushi_stat_card(card_spec: dict) -> Image.Image:
+    """Optional K05 Yen Comparison / Save-Worthy Ledger Card (`scene.fushi.card`) locked inside K05's cream/crimson shell."""
+    if not isinstance(card_spec, dict) or not (card_spec.get("rows") or ()):
+        return Image.new("RGBA", (1, 1), (0, 0, 0, 0))
+    font_path = _pick_mincho_path()
+    title = str(card_spec.get("title") or "").strip()
+    rows = [r for r in (card_spec.get("rows") or ()) if isinstance(r, dict)][:5]
+    if not rows:
+        return Image.new("RGBA", (1, 1), (0, 0, 0, 0))
+
+    bw = 760
+    row_h = 84
+    hdr_h = 86 if title else 24
+    bh = hdr_h + len(rows) * row_h + 28
+    card = Image.new("RGBA", (bw + 10, bh + 12), (0, 0, 0, 0))
+    d = ImageDraw.Draw(card)
+    d.rounded_rectangle((5, 7, bw + 5, bh + 7), radius=20, fill=(0, 0, 0, 155))
+    d.rounded_rectangle((0, 0, bw - 1, bh - 1), radius=20, fill=(250, 248, 244, 246), outline=(185, 28, 28, 255), width=4)
+
+    if title:
+        d.rounded_rectangle((0, 0, bw - 1, hdr_h), radius=18, fill=(185, 28, 28, 255))
+        d.rectangle((0, hdr_h - 18, bw - 1, hdr_h), fill=(185, 28, 28, 255))
+        t_sz = 38
+        while t_sz > 26 and measure_text(title, font_path, t_sz) > bw - 48:
+            t_sz -= 2
+        t_im = render_japanese_line_rgba(title, font_path, t_sz, fill="#ffffff", stroke_fill="#ffffff", stroke_width=0.7, shadow_blur=0.0, pad=6)
+        card.alpha_composite(t_im, ((bw - t_im.width) // 2, (hdr_h - t_im.height) // 2))
+
+    cur_y = hdr_h + 14
+    for idx, r in enumerate(rows):
+        lbl = str(r.get("label") or "").strip()
+        val = str(r.get("value") or "").strip()
+        accent = bool(r.get("accent") or r.get("red"))
+        if accent:
+            d.rounded_rectangle((22, cur_y, bw - 22, cur_y + row_h - 10), radius=12, fill=(254, 226, 226, 240))
+        elif idx % 2 == 1:
+            d.rounded_rectangle((22, cur_y, bw - 22, cur_y + row_h - 10), radius=12, fill=(241, 238, 230, 220))
+        l_sz = 34
+        while l_sz > 24 and measure_text(lbl, font_path, l_sz) > 390:
+            l_sz -= 2
+        v_sz = 40 if accent else 36
+        while v_sz > 26 and measure_text(val, font_path, v_sz) > 290:
+            v_sz -= 2
+        if lbl:
+            lim = render_japanese_line_rgba(lbl, font_path, l_sz, fill="#1f2329", stroke_fill="#1f2329", stroke_width=0.6, shadow_blur=0.0, pad=6)
+            card.alpha_composite(lim, (38, cur_y + (row_h - 10 - lim.height) // 2))
+        if val:
+            v_col = "#b91c1c" if accent else "#111111"
+            vim = render_japanese_line_rgba(val, font_path, v_sz, fill=v_col, stroke_fill=v_col, stroke_width=0.9, shadow_blur=0.0, pad=6)
+            card.alpha_composite(vim, (bw - 38 - vim.width, cur_y + (row_h - 10 - vim.height) // 2))
+        cur_y += row_h
+    return card
+
+
 def _draw_fushi_caption(frame: Image.Image, text: str, red_glow: bool, age: float, span: float = 0.0) -> None:
-    """Draw instant 100%-opacity Heavy Mincho subtitle (`0` opacity-dip blink between consecutive spoken clauses!)."""
+    """Draw instant 100%-opacity Heavy Mincho subtitle backed by a soft dark contrast pillow (never washes out on gold art)."""
     clean = (text or "").strip()
     if not clean:
         return
@@ -437,10 +503,27 @@ def _draw_fushi_caption(frame: Image.Image, text: str, red_glow: bool, age: floa
     total_h = len(row_ims) * line_step
     y_top = 1135 - total_h // 2
 
+    max_w = max((im.width for im in row_ims), default=320)
+    sc_w = min(784, max(360, max_w + 84))
+    sc_h = total_h + 58
+    sx0 = max(132, min(916 - sc_w, 540 - sc_w // 2))
+    sy0 = max(200, y_top - 28)
+    sx1 = min(916, sx0 + sc_w)
+    sy1 = min(1450, sy0 + sc_h)
+    pw, ph = sx1 - sx0, sy1 - sy0
+    if pw > 40 and ph > 30:
+        scrim = Image.new("RGBA", (pw, ph), (0, 0, 0, 0))
+        sd = ImageDraw.Draw(scrim)
+        sd.rounded_rectangle((16, 14, pw - 16, ph - 14), radius=30, fill=(10, 12, 16, 134))
+        scrim = scrim.filter(ImageFilter.GaussianBlur(radius=14.0))
+        patch = frame.crop((sx0, sy0, sx1, sy1)).convert("RGBA")
+        patch.alpha_composite(scrim)
+        frame.paste(patch.convert("RGB"), (sx0, sy0))
+
     rgba = frame.convert("RGBA")
     cur_y = y_top
     for im in row_ims:
-        rx = max(164, min(916 - im.width, 540 - im.width // 2))
+        rx = max(148, min(916 - im.width, 540 - im.width // 2))
         rgba.alpha_composite(im, (rx, cur_y))
         cur_y += line_step
     frame.paste(rgba.convert("RGB"))
@@ -520,6 +603,13 @@ def encode_fushi(beats, release, photos, demo, intervals, captions, wav: Path, o
     scene_line_starts, red_flags = _match_line_starts_and_red_flags(beats, release, intervals, captions)
     shots = _build_shot_timeline(beats, photos, intervals, scene_line_starts)
     cover_end = shots[0][1] if shots else 0.0
+    scene_fushis = (getattr(release, "extra", None) or {}).get("scene_fushis") or ()
+    rendered_stat_cards: dict[int, Image.Image] = {}
+    for si_f, fspec in enumerate(scene_fushis):
+        if isinstance(fspec, dict) and isinstance(fspec.get("card"), dict):
+            sc_im = _render_fushi_stat_card(fspec["card"])
+            if sc_im.width > 10:
+                rendered_stat_cards[si_f] = sc_im
 
     def compose_at(moment: float, frame_idx: int) -> Image.Image:
         sh_i = 0
@@ -539,10 +629,17 @@ def encode_fushi(beats, release, photos, demo, intervals, captions, wav: Path, o
             frame = _render_body_shot_at(ph, u, sh_i)
 
         if not is_cover_shot:
+            stat_card = rendered_stat_cards.get(s_idx)
+            if stat_card is not None:
+                sc_x = max(144, min(916 - stat_card.width, 540 - stat_card.width // 2))
+                sc_y = max(220, 680 - stat_card.height // 2)
+                rgba_sc = frame.convert("RGBA")
+                rgba_sc.alpha_composite(stat_card, (sc_x, sc_y))
+                frame = rgba_sc.convert("RGB")
             law_val = (beat.value or "").strip()
-            if law_val and p_i == 0:
+            if law_val and p_i == 0 and stat_card is None:
                 card = _cached_law_banner(law_val)
-                cx0 = max(164, min(916 - card.width, 540 - card.width // 2))
+                cx0 = max(144, min(916 - card.width, 540 - card.width // 2))
                 cy0 = 1115 - card.height // 2
                 rgba = frame.convert("RGBA")
                 rgba.alpha_composite(card, (cx0, cy0))
@@ -589,6 +686,7 @@ def stills_fushi(beats, release, photos, out: Path) -> None:
     extra = getattr(release, "extra", None) or {}
     yellows = extra.get("line_yellows") or ()
     strongs = extra.get("line_strongs") or ()
+    scene_fushis = extra.get("scene_fushis") or ()
 
     tiles = []
     global_shot = 0
@@ -596,16 +694,24 @@ def stills_fushi(beats, release, photos, out: Path) -> None:
         sc_photos = list((photos or {}).get(s_idx) or [None])
         by = yellows[s_idx] if s_idx < len(yellows) else ()
         bs = strongs[s_idx] if s_idx < len(strongs) else ()
+        fspec = scene_fushis[s_idx] if s_idx < len(scene_fushis) else None
+        stat_card = _render_fushi_stat_card(fspec["card"]) if (isinstance(fspec, dict) and isinstance(fspec.get("card"), dict)) else None
         for p_i, ph in enumerate(sc_photos):
             is_cover = (s_idx == 0 and p_i == 0)
             if is_cover:
                 frame = _render_cover_at(ph, raw_masthead, raw_kicker, 0.0)
             else:
                 frame = _render_body_shot_at(ph, 0.5, global_shot)
+                if stat_card is not None and stat_card.width > 10:
+                    sc_x = max(144, min(916 - stat_card.width, 540 - stat_card.width // 2))
+                    sc_y = max(220, 680 - stat_card.height // 2)
+                    rgba_sc = frame.convert("RGBA")
+                    rgba_sc.alpha_composite(stat_card, (sc_x, sc_y))
+                    frame = rgba_sc.convert("RGB")
                 law_val = (beat.value or "").strip()
-                if law_val and p_i == 0:
+                if law_val and p_i == 0 and stat_card is None:
                     card = _cached_law_banner(law_val)
-                    cx0 = max(164, min(916 - card.width, 540 - card.width // 2))
+                    cx0 = max(144, min(916 - card.width, 540 - card.width // 2))
                     cy0 = 1115 - card.height // 2
                     rgba = frame.convert("RGBA")
                     rgba.alpha_composite(card, (cx0, cy0))

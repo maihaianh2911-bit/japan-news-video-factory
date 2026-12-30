@@ -1492,6 +1492,29 @@ def draw_cross_section_card(frame: Image.Image, spec: dict, progress: float = 1.
         fm = font_bold(34 if hero else 23)
         d.text((gx0 + 14, max(gy0 + 26, my - 10)), mlbl, font=fm, fill=(255, 152, 138, 255), anchor="ls",
                stroke_width=4 if hero else 3, stroke_fill=(0, 0, 0, 240))
+    elif not (tower or fault or tunnel or ref_pier):
+        # Cinema v5.1: prevent bare unlabeled grey triangles when only `points` are supplied — auto-annotate peak/trough & sea level
+        f_auto = font_bold(24 if hero else 21)
+        sea_lbl = "海面 0m"
+        if gy0 + 28 < zero_y < gy1 - 18:
+            d.text((gx0 + 8, zero_y - 6), sea_lbl, font=f_auto, fill=(186, 230, 253, 245), anchor="ls",
+                   stroke_width=3, stroke_fill=(0, 0, 0, 230))
+        peak_pt = max(pts_raw, key=lambda p: p[1])
+        low_pt = min(pts_raw, key=lambda p: p[1])
+        if peak_pt[1] >= 100.0:
+            pkx, pky = map_pt(peak_pt[0], peak_pt[1])
+            pk_lbl = f"最高標高 {int(round(peak_pt[1])):,}m"
+            pw_pk = d.textlength(pk_lbl, font=f_auto)
+            d.ellipse((pkx - 7, pky - 7, pkx + 7, pky + 7), fill=(255, 232, 46, 255), outline=(0, 0, 0, 240), width=2)
+            d.text((clamp(pkx - pw_pk * 0.5, gx0 + 10, gx1 - pw_pk - 10), max(gy0 + 26, pky - 12)),
+                   pk_lbl, font=f_auto, fill=(255, 235, 59, 255), anchor="ls", stroke_width=3, stroke_fill=(0, 0, 0, 235))
+        elif low_pt[1] <= -20.0:
+            lwx, lwy = map_pt(low_pt[0], low_pt[1])
+            lw_lbl = f"最深 {int(round(low_pt[1])):,}m"
+            pw_lw = d.textlength(lw_lbl, font=f_auto)
+            d.ellipse((lwx - 7, lwy - 7, lwx + 7, lwy + 7), fill=(255, 92, 92, 255), outline=(0, 0, 0, 240), width=2)
+            d.text((clamp(lwx - pw_lw * 0.5, gx0 + 10, gx1 - pw_lw - 10), min(gy1 - 12, lwy - 10)),
+                   lw_lbl, font=f_auto, fill=(255, 165, 150, 255), anchor="ls", stroke_width=3, stroke_fill=(0, 0, 0, 235))
     return Image.alpha_composite(frame, layer)
 
 
@@ -2025,11 +2048,14 @@ class ChiriEngine:
             rings_draw = pinfo["rings"]
             drag_cfg = layer.get("drag")
             if isinstance(drag_cfg, dict) and drag_cfg.get("from") and drag_cfg.get("to"):
-                d_span = drag_cfg.get("span") or [0.22, 0.78]
+                d_span = drag_cfg.get("span") or ([0.0, 0.72] if is_hook_scene else [0.10, 0.76])
                 if drag_cfg.get("locked") or float(d_span[1]) <= 0.005:
                     d_prog = 1.0
                 else:
-                    d_prog = ease_in_out(clamp((u - float(d_span[0])) / max(0.05, float(d_span[1]) - float(d_span[0]))))
+                    # Cinema v5.1: hook-scene polygon drag starts IMMEDIATELY at Frame 0 (zero 1.3s static freeze!)
+                    d_start = min(float(d_span[0]), 0.02) if is_hook_scene else float(d_span[0])
+                    d_end = max(d_start + 0.15, float(d_span[1]))
+                    d_prog = ease_in_out(clamp((u - d_start) / max(0.05, d_end - d_start)))
                 if drag_cfg.get("ghost", True) and d_prog > 0.02:
                     frame = draw_glowing_polygons(
                         frame, rings_draw, to_screen, color,

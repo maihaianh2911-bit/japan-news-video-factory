@@ -47,7 +47,7 @@ W, H, FPS = 1080, 1920, 30
 SAFE_LEFT = 140
 SAFE_CX = 540
 SAFE_RIGHT = 916
-SAFE_MAX_W = 708  # centered at cx=540 -> x in [186 - pad, 894 + pad], strictly inside 120..920!
+SAFE_MAX_W = 732  # centered at cx=540 -> x in [174 - pad, 906 + pad], strictly inside 120..920!
 
 ROOT = Path(__file__).resolve().parent.parent
 MINCHO_FONT = ROOT / "fonts" / "ShipporiMinchoB1-ExtraBold.ttf"
@@ -56,7 +56,7 @@ FALLBACK_SANS_LINUX = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
 FALLBACK_SERIF_WIN = "C:/Windows/Fonts/yuminb.ttf"
 FALLBACK_SANS_WIN = "C:/Windows/Fonts/YuGothB.ttc"
 
-CRIMSON_HEAD = "#E11D24"
+CRIMSON_HEAD = "#FF1E27"
 IVORY_WHITE = "#F8FAFC"
 GOLD_NUM = "#FFCF56"
 CRIMSON_KW = "#F04438"
@@ -143,13 +143,13 @@ def _vignette_and_shade_arrays() -> tuple[np.ndarray, np.ndarray]:
     nx = (xx - W * 0.5) / (W * 0.56)
     ny = (yy - H * 0.46) / (H * 0.58)
     r2 = nx * nx + ny * ny
-    vig = np.clip(1.0 - 0.24 * np.clip(r2 - 0.32, 0.0, 1.6), 0.64, 1.0)[..., None].astype(np.float32)
+    vig = np.clip(1.0 - 0.19 * np.clip(r2 - 0.36, 0.0, 1.5), 0.72, 1.0)[..., None].astype(np.float32)
 
-    # Smooth C1 lower veil (y = 1040..1920) so crisp Mincho subtitles read effortlessly with ZERO opaque box
-    foot_t = np.clip((yy - 1040.0) / 840.0, 0.0, 1.0)
+    # Smooth C1 lower veil (y = 1080..1920) so crisp Mincho subtitles read effortlessly without muddying dark scenes
+    foot_t = np.clip((yy - 1080.0) / 800.0, 0.0, 1.0)
     foot_e = foot_t * foot_t * (3.0 - 2.0 * foot_t)
-    top_t = np.clip(1.0 - yy / 240.0, 0.0, 1.0)
-    veil = np.clip(1.0 - 0.50 * foot_e - 0.18 * (top_t ** 1.5), 0.38, 1.0)[..., None].astype(np.float32)
+    top_t = np.clip(1.0 - yy / 220.0, 0.0, 1.0)
+    veil = np.clip(1.0 - 0.42 * foot_e - 0.12 * (top_t ** 1.5), 0.46, 1.0)[..., None].astype(np.float32)
     return vig, veil
 
 
@@ -269,11 +269,11 @@ def _apply_live_mist_and_embers(comp_u8: np.ndarray, moment: float, shot_idx: in
 
 
 def _grade_dark_mystery(img: Image.Image) -> Image.Image:
-    """Subtle `@yofukashi_misuteri` dark atmospheric color grading (deep shadows, slate-cool mist undertone, rich gold)."""
+    """Cinema v5.1 `@yofukashi_misuteri` crisp atmospheric color grading (preserves aerial & night detail on mobile)."""
     rgb = img.convert("RGB")
     arr = np.asarray(rgb, dtype=np.float32)
     norm = arr / 255.0
-    curved = np.clip(norm * (0.88 + 0.16 * norm) - 0.015, 0.0, 1.0)
+    curved = np.clip(norm * (0.97 + 0.06 * norm) - 0.005, 0.0, 1.0)
     out = curved * 255.0
     luma = 0.299 * out[..., 0] + 0.587 * out[..., 1] + 0.114 * out[..., 2]
     shadow_w = np.clip(1.0 - luma / 145.0, 0.0, 1.0)
@@ -438,12 +438,13 @@ def _cached_center_reveal_layer(lead: str, title: str, ruby_pairs: tuple[tuple[s
         return layer
 
     font_path = _mincho_font_path()
-    t_sz = 92 if len(title) <= 6 else (82 if len(title) <= 8 else 70)
-    while t_sz > 46 and title and measure_text(title, font_path, t_sz) > SAFE_MAX_W - 24:
+    # Cinema v5.1 oversized 0.0s mobile hook typography (122px <= 5c, 106px 6-7c, 88px 8+c)
+    t_sz = 122 if len(title) <= 5 else (106 if len(title) <= 7 else 88)
+    while t_sz > 48 and title and measure_text(title, font_path, t_sz) > SAFE_MAX_W - 12:
         t_sz -= 2
 
-    l_sz = 50
-    while l_sz > 34 and lead and measure_text(lead, font_path, l_sz) > SAFE_MAX_W - 16:
+    l_sz = 54
+    while l_sz > 36 and lead and measure_text(lead, font_path, l_sz) > SAFE_MAX_W - 12:
         l_sz -= 2
 
     title_im = None

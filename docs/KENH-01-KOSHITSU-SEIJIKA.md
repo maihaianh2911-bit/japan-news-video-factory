@@ -10,7 +10,8 @@
 >      - **TUYỆT ĐỐI KHÔNG** mở `0.0s` bằng một câu thoại trực tiếp khô khốc chưa có bối cảnh kiểu `「私が田中角栄だ。小学校高等科卒業である。」` khi người xem chưa biết thế đối đầu hay rủi ro ngàn cân treo sợi tóc là gì! Không ép Câu 1 của `scenes[0]` phải đặt `"quote": true`.
 >      - **BẮT BUỘC mở `0.0s` bằng CẢNH XUNG ĐỘT QUYỀN LỰC / ĐỐI ĐẦU KỊCH TÍNH của người dẫn chuyện** (đi kèm `headline` tình thế nổi rõ trên khung tuần san), nêu đích danh nhân vật dễ nhận diện và thế lực đứng đối diện họ — **RỒI MỚI TUNG câu thoại nguyên văn bất hủ `「…」` (`"quote": true`) ở Cảnh 2/3 làm đòn kết liễu hạ gục** ngay khi sức ép đã lên tới đỉnh điểm!
 >      - *Ví dụ CHUẨN (`GOOD`)*: Mở `0.0s` bằng lời dẫn căng thẳng `「小学校卒の田中角栄が大蔵大臣として乗り込んだ日、東大出身の官僚たちは冷ややかな視線で彼を見下していた。」` → rồi sang Cảnh 2 mới nổ đòn `quote` 100% tương phản: `「諸君は日本最高の頭脳だ。だが、全ての責任はこの田中角栄が背負う！」`.
-> 3. **Giọng đọc & Nhạc nền chuẩn uy nghiêm**: `VOICEVOX:青山龍星` (`pace: {"speed": 1.16, "line_pause": 0.20, "scene_pause": 0.34}`, `"voice": 2.4`) + sáo trúc `owner-flute-1-long.mp3` (`Presence Mix` `-30.6 LUFS`, nghe rõ sâu lắng từ `0.0s`).
+> 3. **Giọng đọc & Nhạc nền chuẩn uy nghiêm (`Cinema v5.1` Broadcast `-14.5 LUFS`)**: `VOICEVOX:青山龍星` (`pace: {"speed": 1.16, "line_pause": 0.20, "scene_pause": 0.34}`, `"voice": 2.4`) + sáo trúc `owner-flute-1-long.mp3` (Vocal-First Mixer `-14.5 LUFS`, BGM `-35.0 LUFS` kèm Vocal Pocket EQ cắt `-3.5dB @ 1.1kHz`, `0%` tiếng bơm nền).
+> 4. **Luật Caption Bản Xứ `Cinema v5.1` (`date >= 2027-01-01`)**: `4–6` hashtag tiếng Nhật chuẩn tìm kiếm + `1` câu hỏi tranh luận ở cuối body (`「小泉改革は成功だったと思いますか？」`); dòng cuối ghi nguồn tự nhiên (VD: `画像出典: 首相官邸・Wikimedia Commons・公的アーカイブ`), **CẤM rò rỉ tên file nội bộ `credits.txt`**! Giữ **1 vỏ nhận diện duy nhất `magazine`** cho K01, xoay vòng biến hóa nhịp kể (đối đầu quyền lực / câu hỏi phản trực giác / danh ngôn bất hủ) ngay trong cùng 1 vỏ.
 
 ---
 
@@ -22,6 +23,7 @@
 | **`@wakewakame_na_nichijou`** *(近代史・政治と決断)* | https://www.tiktok.com/@wakewakame_na_nichijou | `1.7M – 1.9M` views | Xoáy thẳng vào quyết định lương tri, đấu trí hậu trường quyền lực và văn kiện lịch sử thật. |
 | **`@__ninnin`** *(皇室・外交の恩返し)* | https://www.tiktok.com/@__ninnin | `314.8K` tim · `25.1K` saves | Câu chuyện Hoàng thất & ngoại giao ân nghĩa xuyên thế kỷ kéo tỷ lệ Save và Comment cực cao ở tệp `40–75+`. |
 | **`@rekishika_kiyomin`** *(近代日本史解説)* | https://www.tiktok.com/@rekishika_kiyomin | `201K+` views | Phụ đề vế ngắn, nhấn đỏ `#c8102e` vào niên đại, con số và từ khóa quyết định trên nền giấy tuần san sáng rõ. |
+| **`@koushitsu_channel` · `@nihonshi_zatsugaku` · `@seiji_meigen`** *(55-Video Audit v5.1)* | YouTube Shorts / TikTok JP (`8` creators đối chiếu) | `540K – 5.92M` views | Cùng 1 vỏ kênh nhưng đa dạng cấu trúc câu chuyện (tình huống đối đầu nghị trường, diễn văn truyền hình thực tế, quyết định lịch sử Hoàng thất) + câu hỏi mở thảo luận kéo bình luận. |
 
 ---
 

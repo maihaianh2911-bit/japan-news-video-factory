@@ -1,18 +1,15 @@
-# KÊNH 10 (`style: "misuteri"` — `Cinema v5.0`) — Bí Ẩn Lịch Sử Nhật Bản, Thánh Địa Cấm Bước Chân (`禁足地`), Cổ Vật (`オーパーツ`) & Lịch Sử Bị Phong Ấn (`@sports_meibamen` → `夜更かし歴史ミステリー`)
+# KÊNH 10 (`style: "misuteri"` — `Cinema v5.1`) — Bí Ẩn Lịch Sử Nhật Bản, Thánh Địa Cấm Bước Chân (`禁足地`), Cổ Vật (`オーパーツ`) & Lịch Sử Bị Phong Ấn (`@sports_meibamen` → `夜更かし歴史ミステリー`)
 
 > [!IMPORTANT]
-> **Trạng thái Khóa Cứng `Cinema v5.0` (`29/12/2026` — `KENH-10-MISUTERI` · Chuẩn 1:1 `@yofukashi_misuteri` `2.5M` Views · Điện Ảnh Tối `9:16` `+30%` `warpAffine` + Sương Đêm & Đốm Lửa Linh Hồn + `中央大見出し` Đỏ Huyết Kèm Furigana `ルビ`):**
-> 1. **Đại tu 100% từ khung đền chùa/phép tắc cũ (`jinja`) sang Điện Ảnh Bí Ẩn Lịch Sử Đêm Khuya (`news/misuteri.py`)**:
->    - **`100%` Full-Bleed `9:16` (`1080×1920`) Dark-Cinema AI Visuals**: Bầu không khí u tịch huyền bí, góc tối vignette điện ảnh + hạt phim `35mm`, kết hợp **sương mù đa lớp trôi ngược chiều (`volumetric counter-drifting mist banks`)** và **đốm tàn lửa/linh quang vàng cổ & đỏ thẫm (`antique-gold & crimson spirit/ember motes`)** sống động ở 30fps.
->    - **Chuyển động Camera `+28% .. +34%` (`~+30%`) Mạnh Mẽ & Mượt Tuyệt Đối**: Dùng 1 lượt float32 `cv2.warpAffine(..., flags=cv2.INTER_CUBIC | cv2.WARP_INVERSE_MAP)` kết hợp pan chéo/dọc `11%..16%`, vận tốc mở ngay từ Frame 0 (`_motion_curve` `de/du = 1.35`), khóa `"fx": {"depth": false}` (`0` rách viền 2 lớp, `0` rung giật, `0` chớp biên cắt).
-> 2. **Typography Đặc Trưng `@yofukashi_misuteri` (`0` Hộp Băng-rôn Đỉnh Che Tranh)**:
->    - **Đại Tiêu Đề Giữa Màn Hình (`中央大見出し` + Furigana `ルビ`)**: Khai báo qua `scenes[*].misuteri: {"lead": "...", "title": "...", "ruby": [["仁徳天皇陵", "にんとくてんのうりょう"]]}`. Chữ `ShipporiMinchoB1-ExtraBold` **Đỏ Huyết `#E11D24`** + dòng dẫn **Trắng Ngà `#F8FAFC`** chính tâm `cx = 540` (`y ~ 760..910`), viền đen dày `12–14px` + bóng tỏa tối sâu, chữ **Furigana `ルビ` trắng viền đen** đặt chuẩn xác phía trên từng cụm Hán tự khó đọc; tự mờ sạch sau Cảnh 1 hoặc chỉ bật lại khi lật mở cổ vật/từ khóa chấn động mới.
->    - **Phụ Đề Thuyết Minh Đáy (`cx = 540, y ~ 1250..1345`)**: `ShipporiMinchoB1-ExtraBold` `58–62px` viền đen `12px` (`0` hộp nền đục, `0` dấu `。、` thừa, nét `100%` ngay từ Frame 0 trong Safe-Zone `x = 120..920, y < 1460`), tự động tô **Vàng Cổ `#FFCF56`** cho niên đại/kích thước và **Đỏ Thẫm `#F04438`** cho từ khóa cấm địa/bí ẩn.
-> 3. **LUẬT SẮT MỞ KỊCH BẢN `0.0s` — ĐẶT TÊN ĐẤT CẤM / CỔ VẬT LÊN NGAY VẾ ĐẦU (`Subject-First Hook`, Chốt `29/12/2026`):**
->    - **CẤM TUYỆT ĐỐI cấu trúc mệnh đề định ngữ rào trước `30+` chữ rồi mới nhả tên chủ thể ở cuối Câu 1**!
->      - ❌ **SAI (`BAD` — giấu tên chủ thể suốt 4 giây đầu):** `島そのものが神の体とされ、令和の今も上陸が禁じられている絶海の禁足地、沖ノ島。`
->    - **BẮT BUỘC xướng thẳng tên Vùng Đất Cấm / Cổ Vật / Bí Ẩn ngay trong vế đầu tiên (`0.0 – 1.8s`)**, khớp 1:1 với dòng chữ Đỏ Huyết `中央大見出し` đang nổ giữa màn hình, rồi lập tức bồi lý do vì sao nó đáng sợ / bị nhà nước phong tỏa / chưa thể giải mã:
->      - ✅ **CHUẨN (`GOOD` — khớp mắt nhìn & tai nghe ngay giây `0.0s`):** `絶海の禁足地『沖ノ島』――島そのものが神の体とされ、令和の今も一般人の上陸が固く禁じられている場所だ。`
+> **Trạng thái Khóa Cứng `Cinema v5.1` (`31/12/2026` — `KENH-10-MISUTERI` · Broadcast `-14.5 LUFS` Sạch Sẽ Tuyệt Đối Không Bị Cờ Nhiễu TikTok + `中央大見出し` Đỏ Rực `122px` + Cho Phép Ảnh Không Ảnh Thật Mở Màn `0.0s` & Dạng `3選`):**
+> 1. **Triệt Tiêu Hoàn Toàn Cờ TikTok `背景のノイズを減らす` (`news/render.py` v5.1 Audio Mixer)**:
+>    - Chuyển sang Vocal-First Broadcast Mixer (`-14.5 LUFS` chuẩn hóa giọng TRƯỚC khi trộn, BGM sáo/tension khóa **`-36.5 LUFS`** — thấp hơn giọng **`22 dB`** + Vocal Pocket EQ cắt `-3.5dB @ 1.1kHz` & `-2.5dB @ 2.6kHz`, sidechain duck mượt `ratio=2.6`, xóa sổ hoàn toàn cú đẩy `+13.3 dB` sau trộn). Khuyến nghị đặt `"music": {"volume": 0.24–0.28}`.
+> 2. **Nâng Cấp Thị Giác Điện Ảnh `news/misuteri.py` v5.1 (Giữ Nguyên 1 Vỏ K10 Sắc Nét Hơn Trên Màn Hình Điện Thoại)**:
+>    - **Đại tiêu đề `中央大見出し` phóng lớn `122px` (`<= 5` chữ) / `106px` (`6–7` chữ) màu Đỏ Tươi `#FF1E27`** kèm Furigana `ルビ`, đọc rõ ngay từ khung hình thu nhỏ `0.0s`.
+>    - **Gỡ bỏ lớp đè midtone tối xỉn (`0.97 + 0.06*norm`)** và hạ nhẹ màn veil đáy để ảnh vệ tinh/không ảnh thật và cảnh tối lên chi tiết sắc nét trên điện thoại.
+>    - **Mở khóa Hybrid Không Ảnh Thật + AI Dark-Cinema (`date >= 2027-01-01`, `>= 50%` AI `file:`)**: Cảnh 1 (`0.0s`) được phép mở bằng **ảnh vệ tinh/không ảnh thật của vùng đất cấm giữa khu dân cư** (học trực tiếp từ 8 video viral `379K – 4.3M` như `八幡の藪知らず` và `仁徳天皇陵`) kết hợp `>= 50%` cảnh tái hiện AI `9:16` dark-cinema + sương đêm/tàn lửa 30fps, hỗ trợ cả **đào sâu 1 bí ẩn** lẫn **tuyển tập `日本の禁足地3選`** trong đúng 1 vỏ K10!
+> 3. **LUẬT SẮT MỞ KỊCH BẢN `0.0s` — `Subject-First Hook` + Caption Sạch Bản Xứ**:
+>    - Xướng thẳng tên Vùng Đất Cấm / Cổ Vật ngay trong `24` chữ đầu (`0.0–1.8s`), khớp 1:1 với `中央大見出し`; Câu 2 lao thẳng vào sự kiện/vật thể bị phong ấn. Caption `4–6` hashtag + câu hỏi tương tác, **CẤM `credits.txt`** (`date >= 2027-01-01`)!
 
 ---
 
@@ -30,9 +27,9 @@
 | Hạng mục | Chuẩn khóa cứng `Cinema v5.0` |
 | --- | --- |
 | **Khung & Con Dấu (`kicker`)** | `"style": "misuteri"` · `"kicker"` thuộc: **`歴史ミステリー`** · **`封印された歴史`** · **`古代のオーパーツ`** · **`聖域と禁足地`** |
-| **Chuyển động & VFX** | `"fx": {"motion": true, "depth": false, "text": true, "face": true}` (`misuteri_problems` chặn cứng `fx.depth: true`). Bài `64–72s` bắt buộc **`>= 6` scenes** và **`>= 14` cú cắt `file:` AI `9:16` dark-cinema** (`18–22` shots khuyến nghị, `strictly zero text/kanji inside artwork`). |
-| **Đại tiêu đề `misuteri`** | `scenes[0].misuteri` bắt buộc có `"title"` (Đỏ Huyết `#E11D24`) + `"lead"` (Trắng Ngà) + `"ruby": [["漢字", "よみ"], ...]`. Có thể điểm thêm `misuteri` ở 1–2 cảnh cao trào lật mở cổ vật giữa bài. |
-| **Giọng đọc & Nhịp thở** | `VOICEVOX:青山龍星` · `"pace": {"speed": 1.12, "line_pause": 0.22, "scene_pause": 0.28}` (khung cho phép `speed: 1.06–1.20`) · `"voice": 2.4` · BGM `owner-flute-1-long.mp3` hoặc `kagaku-scifi-tension.mp3` (`"volume": 0.38–0.46`, cấm nhạc hài/Satie/Bach). |
+| **Chuyển động & VFX** | `"fx": {"motion": true, "depth": false, "text": true, "face": true}` (`misuteri_problems` chặn cứng `fx.depth: true`). Bài `61–69s` có **`>= 6` scenes** và **`>= 14` cú cắt `9:16`** (`>= 50%` AI `file:` dark-cinema, cho phép ảnh vệ tinh/không ảnh thật `wiki:`/`file:` ở Cảnh 1 & các cảnh định vị thực địa). |
+| **Đại tiêu đề `misuteri`** | `scenes[0].misuteri` bắt buộc có `"title"` (`122px` Đỏ Tươi `#FF1E27`) + `"lead"` (Trắng Ngà) + `"ruby": [["漢字", "よみ"], ...]`. Có thể điểm thêm `misuteri` ở 1–2 cảnh cao trào hoặc từng mục trong bài `3選`. |
+| **Giọng đọc, Audio & Caption** | `VOICEVOX:青山龍星` · `"pace": {"speed": 1.12, "line_pause": 0.22, "scene_pause": 0.28}` · `"voice": 2.4` · BGM `owner-flute-1-long.mp3` hoặc `kagaku-scifi-tension.mp3` (`"volume": 0.24–0.28`, Broadcast `-14.5 LUFS` / BGM `-36.5 LUFS`, `0%` cờ nhiễu TikTok!). Caption `4–6` hashtag + câu hỏi, **CẤM `credits.txt`**. |
 | **Văn thể & Thời lượng** | **Câu 1 (`0.0s`) bắt buộc tuân thủ `Subject-First Hook`** (xướng tên cấm địa/cổ vật ngay `0.0–1.8s` đầu câu khớp `misuteri.title`, cấm mệnh đề bổ ngữ dài đẩy tên chủ thể xuống cuối câu!). Câu gọn đanh `<= 46` chữ, `100%` có `"say"` thuần kana chuẩn phát âm sử học/Thần đạo NHK, tổng **`>= 430` chữ & `>= 540` mora** (vùng ngọt `455–510` chữ = `64–72s`). **Tường lửa đề tài**: `0%` phép tắc lễ Tết 3 ngày / bao phong bì thông thường — tập trung `100%` vào **Bí ẩn lịch sử, Đất cấm `禁足地`, Cổ mộ `古墳`, Cổ vật `オーパーツ` & Thế kỷ trống `空白の4世紀`**. |
 
 ---

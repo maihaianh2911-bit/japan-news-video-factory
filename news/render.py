@@ -7454,20 +7454,24 @@ def use_speaker(choice):
 
 
 def loudness():
-    """NHK Broadcast Voice EQ (warm 145Hz chest + soft -2.4dB 4.2kHz TTS de-harsh) + -9.3 dB broadcast limiter."""
+    """Cinema v5.1 Broadcast Voice Chain (-14.5 LUFS, TP -1.5 dBTP, gentle safety limiter — zero +13.3dB noise pump).
+    Applies NHK Broadcast Voice EQ (warm 145Hz chest + soft -2.4dB 4.2kHz TTS de-harsh) before EBU R128 normalization."""
     eq = "highpass=f=75,equalizer=f=145:t=q:w=1.1:g=1.8,equalizer=f=4200:t=q:w=1.8:g=-2.4,"
-    chain = eq + "loudnorm=I=-16:TP=-1.5:LRA=7"
-    gain = min(14.0, 1.75 * 20 * math.log10(max(0.3, VOICE)))
-    if abs(gain) > 0.05:
-        chain += f",volume={gain:.1f}dB"
-    if VOICE > 2.0:
-        chain += ",alimiter=limit=0.89:attack=1:release=20:level=disabled"
-    elif gain > 0.05:
-        chain += ",alimiter=limit=0.89:attack=3:release=60:level=disabled"
+    chain = eq + "loudnorm=I=-14.5:TP=-1.5:LRA=6"
+    # Keep slight intentional boost (+0.0..+1.0 dB) when story sets voice > 1.0, never +13.3 dB brickwall slam
+    if VOICE > 1.05:
+        trim = min(1.0, 0.85 * math.log10(max(1.0, VOICE)) * 2.5)
+        if trim > 0.05:
+            chain += f",volume={trim:.1f}dB"
+    elif VOICE < 0.95:
+        trim = max(-6.0, 12.0 * math.log10(max(0.3, VOICE)))
+        if abs(trim) > 0.05:
+            chain += f",volume={trim:.1f}dB"
+    chain += ",alimiter=limit=0.95:attack=5:release=50:level=disabled"
     return chain
 
 
-MUSIC_LUFS = -35   # the music sits about 17 dB under the voice (VOICEVOX speaks at about -18 LUFS)
+MUSIC_LUFS = -35.5   # Cinema v5.1: BGM sits 19-22 dB under normalized -14.5 LUFS voice (zero TikTok noise flag)
 
 
 @lru_cache(maxsize=1)
@@ -7524,33 +7528,43 @@ def hit_graph(hits):
 
 
 def music_args(music, duration, hits=()):
-    """Cinema v4.0 Presence Broadcast Audio Mixer: fixes the -42dB double-VOICE attenuation bug across all channels so
-    channel-tailored BGM sits ~14–16 dB under VOICEVOX (-18 LUFS) on smartphone speakers from 0.0s, swelling in pauses."""
-    if style.kagaku:
-        base_lufs = -28.8
-    elif style.misuteri:
-        base_lufs = -29.2
-    elif style.yasei or style.okane or style.ura:
-        base_lufs = -29.8
-    elif style.jintai or style.chiri or style.tabi or style.shoku:
-        base_lufs = -30.0
+    """Cinema v5.1 Broadcast Vocal-First Audio Mixer:
+    1. Normalizes & EQs voice BEFORE mixing (-14.5 LUFS, TP -1.5 dBTP) so pauses never pump BGM up by +13 dB.
+    2. Applies Vocal Pocket EQ (-3.5 dB @ 1.1 kHz, -2.5 dB @ 2.6 kHz, HPF 90 Hz, LPF 9.5 kHz) to BGM.
+    3. Keeps BGM cleanly 19-22 dB below voice (-36.5 to -34.5 LUFS, hard-capped <= -32.5 LUFS) with smooth
+       sidechain ducking (ratio 2.6, attack 35 ms, release 320 ms) so TikTok Quality Advisor NEVER flags noise."""
+    if style.misuteri:
+        base_lufs = -36.5
+    elif style.kotoba or style.otona or style.fushi:
+        base_lufs = -35.5
+    elif style.chiri or style.kagaku or style.rekishi:
+        base_lufs = -35.0
     else:
-        base_lufs = -30.6
+        base_lufs = -35.0
     ref_vol = 0.20 if style.yasei else 0.28
-    vol_ratio = max(0.35, min(1.85, float(music.volume or ref_vol) / ref_vol))
-    level = base_lufs + 7.5 * math.log10(vol_ratio)
+    vol_ratio = max(0.40, min(1.50, float(music.volume or ref_vol) / ref_vol))
+    level = min(-32.5, max(-40.0, base_lufs + 5.0 * math.log10(vol_ratio)))
     fade_out = max(0.0, duration - 2.4)
     start_sec = float(getattr(music, "start", 0) or 0.0)
     if start_sec <= 0.0 and "kagaku-scifi-tension" in str(getattr(music, "path", "")):
         start_sec = 7.8   # jump straight into the haunting dark piano motif at 0.0s instead of 8s of sub-bass
     voice_in = hit_graph(hits)
+    voice_eq_norm = (
+        "highpass=f=75,equalizer=f=145:t=q:w=1.1:g=1.8,equalizer=f=4200:t=q:w=1.8:g=-2.4,"
+        "loudnorm=I=-14.5:TP=-1.5:LRA=6"
+    )
+    bgm_pocket_eq = (
+        "aformat=channel_layouts=mono,highpass=f=90,lowpass=f=9500,"
+        "equalizer=f=1100:t=q:w=1.2:g=-3.5,equalizer=f=2600:t=q:w=1.4:g=-2.5"
+    )
     graph = (
-        f"{voice_in}[voice]asplit=2[v_main][sc];"
-        f"[2:a]aformat=channel_layouts=mono,highpass=f=60,equalizer=f=880:t=q:w=1.15:g=2.2,"
-        f"loudnorm=I={level:.1f}:TP=-6:LRA=11,aresample=44100,"
+        f"{voice_in}[voice]{voice_eq_norm},asplit=2[v_main][sc];"
+        f"[2:a]{bgm_pocket_eq},"
+        f"loudnorm=I={level:.1f}:TP=-8:LRA=9,aresample=44100,"
         f"afade=t=in:st=0:d=0.30,afade=t=out:st={fade_out:.2f}:d=2.4,atrim=0:{duration:.2f}[bgm_raw];"
-        "[bgm_raw][sc]sidechaincompress=threshold=0.045:ratio=1.80:attack=45:release=460:makeup=1[music];"
-        f"[v_main][music]amix=inputs=2:duration=first:normalize=0,{loudness()},aresample=44100[mix]"
+        "[bgm_raw][sc]sidechaincompress=threshold=0.03:ratio=2.6:attack=35:release=320:makeup=1[music];"
+        "[v_main][music]amix=inputs=2:duration=first:normalize=0,"
+        "alimiter=limit=0.95:attack=5:release=50:level=disabled,aresample=44100[mix]"
     )
     skip = ["-ss", f"{start_sec:.2f}"] if start_sec > 0 else []
     return [*skip, "-stream_loop", "-1", "-i", music.path], ["-filter_complex", graph, "-map", "0:v", "-map", "[mix]"]

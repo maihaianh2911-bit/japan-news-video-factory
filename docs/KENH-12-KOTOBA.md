@@ -1,16 +1,14 @@
-# KÊNH 12 (`style: "kotoba"` — `Cinema v5.0`) — Mở Trang Sách Dọc `縦書き` & Storyboard Anime Màu Nước Tâm Lý Chữa Lành (`心理の窓` · `@kazoku_kenko_1`)
+# KÊNH 12 (`style: "kotoba"` — `Cinema v5.1`) — Anime Màu Nước Tâm Lý Chữa Lành & Trang Sách Mở Nhanh (`心理の窓` · `@kazoku_kenko_1`)
 
 > [!IMPORTANT]
-> **Trạng thái Khóa Cứng `Cinema v5.0` (`29/12/2026` — `KENH-12-KOTOBA` · Chuẩn 1:1 `@shinrinomado` `394K` Views / `43.5%` Save · `0%` Rác Poster `TOP5` & Hộp Chữ Cũ):**
-> 1. **Scene 1 — Hook Trang Sách Mở Chữ Dọc `縦書き` (`0.0s – ~3.5s` & `cover.jpg`)**:
->    - In trực tiếp tiêu đề chữ dọc mực tàu mảnh (`#25211e`) + khung mảnh xanh đá + mascot mèo góc trái lên phôi trang sách mở `stories/media/assets/kotoba_book_base.jpg` (`"depth": false`).
->    - **Zoom đẩy mượt mạnh mẽ `+24.5%` từ mặt bàn gỗ sát vào đầy trang sách và giữ liền mạch cho đến đúng khoảnh khắc giọng nữ `aivis:まお/おちつき` đọc dứt trọn vẹn câu tiêu đề in trên sách** (`0` phụ đề ngang đè lên mặt sách, `cover.jpg` tự trích ở `t = 0.04s` đồng bộ `100%` lưới Profile kênh).
-> 2. **Scenes 2..N — Storyboard Đa Góc Máy Anime Màu Nước Sáng Tràn `100%` Khung `9:16` (`>= 18` Shots)**:
->    - `100%` `file:` tranh anime màu nước Nhật Bản trong trẻo, giàu cảm xúc đời thường (`0%` màn sương tối `_cinema_shade`, `0%` ảnh Wikimedia, `0%` chữ/logo/biển hiệu trong tranh).
->    - **Chuyển động camera mượt và rõ nét `+22% – +26%` (`+21.5%..+24.5%` C1 smooth motion)**: luân chuyển `push-in`, `punch-in`, `pull-back`, `pan-right`, `pan-left`, cắt gắt `0.08s` giữa các góc máy trong cùng một cảnh (*Toàn cảnh → Trung cảnh → Cận cảnh ánh mắt/đôi tay*) và chuyển cảnh tâm lý tương phản bằng **`0.46s` `暗転` (Dip-to-Black)**.
-> 3. **Phụ Đề Trắng Tuyết Chính Tâm (`cx = 540, cy = 960`) & Hoàn Toàn Sạch Rác `TOP5`/Pill**:
->    - Đã xóa sạch `100%` Poster `TOP5` đỏ–vàng, câu mồi `特に第1位は` và hộp kính đen dưới đáy cũ.
->    - Chỉ giữ chữ trắng tuyết `#FFFFFF` `ShipporiMinchoB1-ExtraBold` `50px` viền than mảnh `3.8px` đặt ngay chính tâm màn hình (`cx = 540, cy = 960`), tự động tách câu thành từng nhịp thở ngắn `6 – 12` chữ đổi mỗi `~1.3s – 1.6s`.
+> **Trạng thái Khóa Cứng `Cinema v5.1` (`31/12/2026` — `KENH-12-KOTOBA` · PA2 BKT-Safe `aivis:まお/おちつき` + Phụ Đề `62px` Có Nền Mờ Chống Chói + Cắt Sạch Nhấp Nháy Fade + Giảm Đen `暗転` + Không Bao Giờ Dài Lê Thê `79s`):**
+> 1. **Giữ 1 Vỏ Nhận Diện Duy Nhất `kotoba` (Anime Màu Nước Dịu Sáng + Mincho Trắng Chính Tâm), Vá Toàn Bộ 4 Điểm Chết Từ Số Liệu Thực Chiến (`#438`)**:
+>    - **Phụ đề Mincho `62px` (`stroke 5.8px`) + Gối Nền Mờ Mềm Lông Vũ (`localized feathered scrim`, `x = 132..916`)**: Chữ trắng tuyết `#FFFFFF` đọc sắc lẹm ngay trên cảnh bếp/phòng khách anime sáng rực mà vẫn giữ trọn nét thanh tao (không hộp đen thô cứng). **Khóa `fade_u = 1.0` tức thì** — diệt sạch hiện tượng chữ chớp mờ mỗi `1.3s`!
+>    - **Mở Màn `0.0s` Nhanh Gọn Có Hạt Nắng Chuyển Động**:
+>      - Dùng trang sách mở `kotoba_book_base.jpg` thì câu tiêu đề **khóa `<= 20` chữ (`<= 2.2s` tối đa)** kèm hạt nắng ấm bay ngay từ `0.0s` rồi cắt thẳng vào cảnh anime — **tuyệt đối không treo sách tĩnh `3.8–4.5s`**!
+>      - Từ `2027-01-01`, v5.1 **cho phép mở thẳng `0.0s` bằng cảnh cận mặt anime giàu cảm xúc** (`direct anime opener`) để giữ nhịp dừng ngón tay tối đa khi không cần bìa sách.
+>    - **Tiết Chế `暗転` Dip-to-Black & Nén Thời Lượng Vàng `60–66s`**: Giảm nhịp nhúng tối xuống `0.16s` chỉ ở chuyển cảnh lớn (`beat.cut != "hard"`), siết kịch bản gọn sắc **`400–480` chữ (`510–610` mora) = `60–66s`** chuẩn BKT (`0%` lê thê `79s`!).
+>    - **Broadcast Audio `-14.5 LUFS` & Caption Sạch**: Giọng `aivis:まお/おちつき` chuẩn hóa `-14.5 LUFS`, BGM `kotoba-modern-rhodes.mp3` `-35.5 LUFS` cắt Vocal Pocket. Caption `4–6` hashtag + câu hỏi đồng cảm, **CẤM `credits.txt`**!
 
 ---
 
@@ -29,9 +27,9 @@
 | --- | --- |
 | **Tài khoản & Khung** | `@kazoku_kenko_1` · `"style": "kotoba"` · `"kicker": "心理の窓"` · `1080×1920 @ 30fps` |
 | **Giọng đọc & Nhạc nền** | `"speaker": "aivis:まお/おちつき"` (bắt buộc khai báo tường minh!) · `"pace": {"speed": 1.15, "line_pause": 0.20, "scene_pause": 0.34}` · `"voice": 2.4` · BGM `"music:file:stories/media/music/kotoba-modern-rhodes.mp3"` (`"volume": 0.25–0.26`). |
-| **Scene 1 — Trang Sách Mở** | `"masthead"`: `2–4` cột ngắn cách nhau bởi `\n` (`<= 13` chữ/cột) · `scenes[0].lines`: **Đúng `1` câu đọc khớp nguyên văn chữ in trên trang sách** · `scenes[0].photo`: `[{"pick": "2-1", "move": "push-in", "depth": false}]` trỏ tới `file:stories/media/assets/kotoba_book_base.jpg`. |
-| **Scenes 2..N — Storyboard Anime** | Tối thiểu **`>= 7` scenes** và **`>= 18` cú cắt góc máy `file:` anime màu nước `9:16`** (`"depth": false`, `"focus": [0.5, 0.5]`, `0%` chữ trong tranh, mỗi scene `2–3` góc máy đổi hướng camera mượt `+22..26%`). |
-| **Kịch bản & Thời lượng vàng** | **`63s – 69s`** (`>= 16` câu ngắn `<= 34` chữ/câu, trần cứng `<= 40` chữ · tổng **`400 – 520` chữ** · **`510 – 650` mora `"say"` thuần kana** · `>= 1` câu thoại/tiếng lòng `「…」` · `0%` ngụ ngôn động vật · `0%` câu mồi share LINE). |
+| **Scene 1 — Mở Màn Nhanh `<= 2.2s`** | Lựa chọn A (Sách mở nhanh): `kotoba_book_base.jpg` (`depth: false`, hạt nắng bay từ `0.0s`) + tiêu đề **`<= 20` chữ (`<= 2.2s`)** khớp `masthead`. Lựa chọn B (v5.1 từ `2027-01-01`): mở thẳng `0.0s` bằng cảnh cận anime `9:16` giàu cảm xúc (không cần `kotoba_book_base.jpg`). |
+| **Scenes 2..N — Storyboard Anime** | Tối thiểu **`>= 6–7` scenes** và **`>= 18` cú cắt góc máy `file:` anime màu nước `9:16`** (`"depth": false`, `"focus": [0.5, 0.5]`, `0%` chữ trong tranh). Phụ đề `62px` có gối nền mờ mềm `x = 132..916`, chuyển vế tức thì `0` chớp fade. |
+| **Kịch bản & Thời lượng vàng** | **`60s – 66s`** chuẩn BKT (`>= 14–16` câu ngắn `<= 34` chữ/câu · tổng **`390 – 480` chữ** · **`500 – 610` mora `"say"` thuần kana** · `>= 1` câu thoại/tiếng lòng `「…」` · `0%` ngụ ngôn động vật · `0%` share-bait). Caption `4–6` hashtag + câu hỏi cuối, **CẤM `credits.txt`**. |
 
 ---
 

@@ -1,13 +1,11 @@
-# KÊNH 11 (`style: "chiri"`, `scope: "world"` — `Cinema v5.0`) — Bí Ẩn Bản Đồ Thế Giới, Ảo Giác Mercator (Kéo Nhật Bản Đè Châu Âu/Mỹ Tỷ Lệ Cầu Thật) & Eo Biển Địa Chính Trị (`世界の地図ミステリー`)
+# KÊNH 11 (`style: "chiri"`, `scope: "world"` — `Cinema v5.1`) — Bí Ẩn Bản Đồ Thế Giới, Ảo Giác Mercator (Kéo Nhật Bản Đè Châu Âu/Mỹ Tỷ Lệ Cầu Thật) & Eo Biển Địa Chính Trị (`世界の地図ミステリー`)
 
 > [!IMPORTANT]
-> **Trạng thái Khóa Cứng `Cinema v5.0` (`29/12/2026` — `KENH-11-SEKAI-CHIRI` · Chuẩn `@nekosukizugi` World Map · Kéo Polygon Tỷ Lệ Cầu Thật `Geodesic Equal-Area` + `250` Quốc Kỳ Offline `world_flags.zip` · `0%` Ảnh Vuông Wikipedia Che Bản Đồ):**
-> 1. **Đại tu 100% từ khung tàu xe cũ (`tabi`) sang Bản Đồ Vệ Tinh Thế Giới Đêm Sâu (`news/chiri.py`, `chiri.scope: "world"`, `chiri.theme: "nekosuki"`)**:
->    - **Dữ liệu Vector & Quốc Kỳ Offline `100%` Chính Xác**: Tích hợp trực tiếp `news/data/world_countries.json.gz` (ranh giới toàn cầu Natural Earth 50m) + `news/data/world_flags.zip` (**250 quốc kỳ ISO chính chủ & cờ quốc tế `EU / UN`** gắn sắc nét ngay trên nhãn bản đồ `map_labels[*].flag` lẫn thẻ kính mờ `glass_cards[*].flag / flags / line_flags`) trên nền vệ tinh tối Esri + đại dương đêm sâu.
->    - **Kéo Quốc Gia Đè So Diện Tích Tỷ Lệ Mặt Cầu Thật (`Spherical Geodesic Equal-Area Drag`)**: Đập tan ảo giác bản đồ phẳng Mercator bằng hiệu ứng kéo polygon quần đảo Nhật Bản (`37.8万km²`, dài `3,000km`) trượt mượt đè lên châu Âu (từ London tới Rome), bờ Đông nước Mỹ hay châu Phi ở **đúng tỷ lệ diện tích cầu thật**, khóa `"locked": true` qua các cú cắt cảnh (`0.0px` giật lùi về Frame 0!).
->    - **`0%` Ảnh Chụp Vuông Wikipedia (`photo` Bị Cấm Cứng)**: Toàn bộ thông tin diện tích, khoảng cách, tuyến hàng hải và độ sâu eo biển hiển thị trực tiếp bằng **Polygon 3D phát sáng + Đường tuyến `routes`/`arrows` + Thẻ kính mờ `glass_cards` gắn Quốc kỳ + Mặt cắt `cross_section`**. Tiêu đề đỉnh 2 dòng `masthead` tự ẩn sạch sau Cảnh 1 để nhường `100%` màn hình cho bản đồ thế giới.
-> 2. **Nhịp Câu Ngắn Gãy Gọn Chuẩn Giải Mã Bản Đồ (`<= 32` Chữ Mục Tiêu · Trần Cứng `<= 46` Chữ)**:
->    - Ưu tiên các câu ngắn đanh `14 – 32` chữ (`>= 2` câu phanh nhịp `<= 25` chữ trước khi kéo polygon hoặc bật `glass_cards`), giọng `VOICEVOX:青山龍星` `1.15x` + BGM `chiri-pulse-discovery.mp3` (`Presence Mix`).
+> **Trạng thái Khóa Cứng `Cinema v5.1` (`31/12/2026` — `KENH-11-SEKAI-CHIRI` · Khóa Chuyển Động Ngay `0.0s` + Nhịp Cắt `10–14` Cảnh Sắc Bén + Tự Động Chặn Lỗi Copy Caption K14 `あなたの県では`):**
+> 1. **1 Vỏ Nhận Diện Duy Nhất `chiri` World Satellite (`news/chiri.py`, `scope: "world"`, `theme: "nekosuki"`)**:
+>    - **Chuyển động ngay từ Frame `0.0s`**: Renderer tự kẹp `drag.span[0] <= 0.02` trên Cảnh 1 (và validator chặn cứng `drag.span[0] > 0.05` từ `2027-01-01`) để polygon Nhật Bản / quốc gia **bật di chuyển tức thì ở `0.0s–0.3s`**, triệt tiêu hoàn toàn khoảng đóng băng tĩnh `1.3s` đầu video.
+>    - **Mật độ thị giác cao (`>= 9` cảnh bắt buộc, khuyến nghị `10–14` cảnh bản đồ đổi góc/thẻ/tuyến mỗi `~4.5–5.5s`)**: Chặn đứt hiện tượng tụt retention giữa video do treo `8.3s`/cảnh. Hỗ trợ đa dạng dạng bài ngay trong đúng 1 vỏ K11: *Kéo Mercator True-Size*, *Câu đố biên giới kỳ dị*, *Eo biển yết hầu `cross_section`*, *Giả thuyết `もしも〇〇国が…`*.
+>    - **Broadcast Audio `-14.5 LUFS` & Caption Thế Giới Sạch**: BGM `chiri-pulse-discovery.mp3` (`-35.0 LUFS` kèm Vocal Pocket EQ). **CHẶN CỨNG lỗi copy-paste `あなたの県では` trên K11** (bắt buộc hỏi câu hỏi quốc gia/thế giới như `どの国が一番意外でしたか？`), `4–6` hashtag chuẩn tìm kiếm, **CẤM `credits.txt`**!
 
 ---
 
@@ -28,8 +26,8 @@
 | **Khung & Khai báo `chiri`** | `"style": "chiri"` · `"kicker"`: **`世界の地図ミステリー`** hoặc **`地政学ミステリー`** · `"chiri": {"scope": "world", "theme": "nekosuki", "canvases": {..., "source": "esri"}, "polygons": {...}}` · `"fx": {"motion": true, "depth": false, "text": true, "enhance": true}`. |
 | **Quốc kỳ `250` nước (`world_flags.zip`)** | Hỗ trợ mọi mã ISO-2 / ISO-3 hoặc tên Nhật tự động (`"flag": "JP"`, `"flags": ["JP", "GB"]`, `"line_flags": ["DE", "GB"]`) trên cả `map_labels` (nhãn ghim trên lãnh thổ nền) lẫn `glass_cards` (thẻ kính mờ so sánh số liệu). |
 | **Cấm `photo` & Khóa `masthead`** | **`0` phần tử `"photo"`** trong mọi scene (`chiri_problems` chặn cứng mọi popup ảnh vuông che bản đồ). `"masthead"` bắt buộc đúng **2 dòng, mỗi dòng `<= 17` chữ** (`x < 908`), tự tắt sau Cảnh 1. |
-| **Kéo Polygon (`drag`) không giật** | Cảnh 1 kéo từ vị trí A sang vị trí B (`"span": [0.08, 0.86]`); các cảnh tiếp theo giữ nguyên vị trí đã đè bằng `"drag": {"from": [lon0, lat0], "to": [lon1, lat1], "rotate": deg, "locked": true, "span": [0.0, 0.0], "ghost": false}`. |
-| **Kịch bản, Giọng đọc & BGM** | `>= 7` cảnh (`100%` cảnh có `map`), `>= 14` câu gọn (mục tiêu `<= 32` chữ, trần cứng `<= 46` chữ, `>= 2` câu phanh `<= 25` chữ), `>= 3` số liệu địa lý thật, tổng **`440 – 530` chữ (`550 – 670` mora `"say"` thuần kana) = `63 – 72s`**. `VOICEVOX:青山龍星` `speed: 1.15` (`line_pause: 0.18–0.20, scene_pause: 0.24–0.34`) + BGM `chiri-pulse-discovery.mp3` (`volume: 0.26–0.28`). |
+| **Kéo Polygon (`drag`) ngay `0.0s`** | Cảnh 1 bắt buộc kéo ngay từ Frame 0 (`"span": [0.00, 0.78]`, khóa `span[0] <= 0.05` từ `2027-01-01`); các cảnh tiếp theo giữ nguyên vị trí bằng `"locked": true, "span": [0.0, 0.0], "ghost": false`. |
+| **Kịch bản, Giọng đọc & Caption** | **`>= 9` cảnh** (`10–14` khuyến nghị, `100%` cảnh có `map`), `>= 14` câu gọn (`<= 32` chữ mục tiêu, `>= 2` câu phanh `<= 25` chữ), `>= 3` số liệu địa lý thật, tổng **`440 – 530` chữ (`550 – 670` mora) = `61 – 70s`**. `VOICEVOX:青山龍星` `1.15x` + BGM `chiri-pulse-discovery.mp3` (Broadcast `-14.5 LUFS`). Caption hỏi về **quốc gia/thế giới** (`0%` `あなたの県では`, `0%` `credits.txt`, `4–6` hashtag). |
 
 ---
 
@@ -87,7 +85,7 @@
               "to": [6.8, 47.2],
               "src_ref": [137.5, 37.2],
               "rotate": -67.0,
-              "span": [0.08, 0.86],
+              "span": [0.00, 0.78],
               "ghost": false
             }
           }

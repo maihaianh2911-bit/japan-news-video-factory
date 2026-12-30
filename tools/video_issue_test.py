@@ -576,8 +576,8 @@ def main():
          and bool(custom.caption_hashtag_problems("題\n文です。文です。\n\n#歴史 #日本 #shorts #雑学\n\n画像出典: credits.txt"))
          and not custom.caption_hashtag_problems("題\n文です。文です。\n\n#皇室 #天皇 #歴史 #日本 #昭和天皇\n\n画像出典: credits.txt"),
          "caption checks block ura bio-link funnel spam in caption.txt, #shorts, and dead frame-seal hashtags (#皇室の物語, #原材料チェック, #旅と乗り物の裏知識)"),
-        ("alimiter" in acmd and "loudnorm=I=-16" in acmd and hook_has_ink,
-         "render.audio_cmd produces -9.3 dB broadcast limiter args and draw_quote renders Frame-0 hook text even without fx.text"),
+        ("alimiter" in acmd and "loudnorm=I=-14.5" in acmd and hook_has_ink,
+         "render.audio_cmd produces Broadcast -14.5 LUFS limiter args and draw_quote renders Frame-0 hook text even without fx.text"),
         # Channel 11 travel, transit & world wonders gates (style+seal lock, tabi_problems & draw_tabi_callout)
         (stops(story("x", style="tabi"), 11, name="2026-12-16-x")
          and stops(story("x", style="magazine", kicker="旅と乗り物の裏知識"), 11, name="2026-12-16-x")
@@ -3851,6 +3851,139 @@ def main():
             "scenes": [{"lines": [{"text": "紀元前221年、始皇帝はついに中華全土を統一し巨大な帝国を築き上げた。", "say": "きげんぜんにひゃくにじゅういちねん、しこうていはいだいなるていこくをきずきあげた。"}]}],
         })),
         "Cinema v5.0 firewall blocks all 13 retired styles & 7 retired channels from 2026-12-31, allows K01 narrative conflict setup hook, and enforces K10 Subject-First & Long-02 0.0s paradox question",
+    ))
+
+    # Cinema v5.1 Master Upgrade tests (Broadcast -14.5 LUFS Vocal-First mixer, K05 crimson cover/dark-ink law/stat_card,
+    # K10 hybrid aerial+122px title, K12 62px scrim, K13 Scene-1 pill fix + 2-role dialogue, K11/K14 Frame-0 drag, tiktok_preflight)
+    from news import fushi as fushi_mod, voice as voice_mod
+    from news.custom import Music as _Music
+    from news.story import Beat as _Beat
+    import tiktok_preflight as pf_mod
+
+    render_mod.use_style("misuteri")
+    render_mod.use_voice(2.4)
+    _, mis_aud_map = render_mod.music_args(_Music("/tmp/flute.mp3", "flute", "", "", "", 0.44, 0.0), 65.0)
+    mis_aud_graph = " ".join(mis_aud_map)
+    render_mod.use_style("news")
+    audio_v51_ok = (
+        "loudnorm=I=-14.5:TP=-1.5:LRA=6,asplit=2[v_main][sc]" in mis_aud_graph
+        and "equalizer=f=1100:t=q:w=1.2:g=-3.5" in mis_aud_graph
+        and "equalizer=f=2600:t=q:w=1.4:g=-2.5" in mis_aud_graph
+        and "equalizer=f=880" not in mis_aud_graph
+        and "volume=13." not in mis_aud_graph
+        and any(f"loudnorm=I=-{lv}" in mis_aud_graph for lv in ("35.", "36.", "37.", "34."))
+        and "alimiter=limit=0.95" in mis_aud_graph
+    )
+
+    # K05 fushi v5.1: crimson cover box, solid dark/crimson ink law banner (zero white-on-white), Yen stat_card
+    f_cov = fushi_mod._cached_white_cover_header("昇給100万円なのに\n[手取り半減の罠]", "")
+    f_cov_arr = np.asarray(f_cov.convert("RGB"), dtype=np.int16)
+    has_crimson_box = bool(((f_cov_arr[..., 0] >= 185) & (f_cov_arr[..., 1] <= 35) & (f_cov_arr[..., 2] <= 65)).sum() >= 500)
+    f_law = fushi_mod._cached_law_banner("1. 隠れ社会保険15万円\n手取りは実質半分")
+    f_law_rgb = np.asarray(f_law.convert("RGB"), dtype=np.int16)
+    f_law_a = np.asarray(f_law.getchannel("A"), dtype=np.uint8)
+    # Interior text area must have dark/crimson ink pixels (never washed-out white-on-white)
+    f_law_ink = ((f_law_a[22:-22, 22:-22] > 200) & (f_law_rgb[22:-22, 22:-22, 1] < 90)).sum()
+    f_stat = fushi_mod._render_fushi_stat_card({
+        "title": "年収850万円の手取り現実",
+        "rows": [{"label": "昇給額", "value": "+100万円"}, {"label": "手取り増", "value": "+52万円", "accent": True}],
+    })
+    fushi_v51_ok = (
+        has_crimson_box
+        and int(f_law_ink) >= 200
+        and f_stat.width >= 760 and f_stat.height >= 240
+        and any("<= 28 chars" in p for p in custom.fushi_economy_problems({
+            "style": "fushi", "date": "2027-01-01", "title": "手取りの罠",
+            "scenes": [
+                {"lines": [{"text": "昇給100万円なのに手取りが半分消えてしまう本当に残酷な日本の税金の罠について。", "say": "しょうきゅうひゃくまんえんなのにてどりがはんぶんきえるわな。"}]},
+                *[{"lines": [{"text": f"年間{i * 10}万円と30%の壁が2027年も続く。", "say": "ねんかんじゅうまんえんとさんじゅっぱーせんとのかべがつづく。"}] * 3} for i in range(1, 6)],
+            ],
+        }))
+    )
+
+    # K10 misuteri v5.1: brighter #FF1E27 title + hybrid aerial Scene 1 allowed on 2027-01-01
+    k10_rev_v51 = misuteri_mod._cached_center_reveal_layer("", "禁足地", ())
+    k10_rev_arr = np.asarray(k10_rev_v51.convert("RGB"), dtype=np.int16)
+    k10_bright_red = int(((k10_rev_arr[..., 0] >= 240) & (k10_rev_arr[..., 1] <= 45) & (k10_rev_arr[..., 2] <= 55)).sum())
+    k10_hybrid_ok = not custom.ai_fleet_problems({
+        "style": "misuteri", "date": "2027-01-01", "stage": "render",
+        "searches": ["wiki:仁徳天皇陵", "file:stories/media/k10/shot_01.jpg"],
+        "scenes": [
+            {"photo": [{"pick": "1-1"}, {"pick": "2-1"}], "lines": ["a"]},
+            {"photo": [{"pick": "2-1"}, {"pick": "2-1"}], "lines": ["b"]},
+        ],
+    })
+
+    # K12 kotoba v5.1: localized dark scrim behind bright-white anime background while keeping x>=930 untouched
+    k12_white_bg = _PilImg.new("RGB", (1080, 1920), (244, 244, 244))
+    kotoba_mod._draw_book_story_caption(k12_white_bg, "ただ静かに皿を下げます。", "#ffffff", 0.01, span=2.0)
+    k12_scrim_darkened = float(np.asarray(k12_white_bg.crop((320, 910, 760, 1010)).convert("L"), dtype=np.float32).mean()) < 225.0
+    k12_rail_clean = all(k12_white_bg.getpixel((x, 960)) == (244, 244, 244) for x in range(930, 1080))
+
+    # K13 otona v5.1: Scene 1 must NOT render bottom Washi pill (only final scene), + 2-role voice_credit
+    with _tempfile.TemporaryDirectory() as td_k13:
+        td13 = Path(td_k13)
+        ot_rel = SrcRelease("", "夫婦", dt_date(2027, 1, 1), "", (), "otona", "毎日の一言が夫婦を救う", None, 1.13, 0.24, 0.40, None, 2.4, "長年連れ添った夫婦の差")
+        ot_beats = [
+            _Beat("1", "", ("長年連れ添った夫婦が静かにすれ違う瞬間。",), "photo"),
+            _Beat("2", "", ("毎日の小さな一言が二人の未来を変える。",), "photo"),
+        ]
+        ot_dark_ph = _SNS(image=_PilImg.new("RGB", (1080, 1920), (42, 48, 56)), title="a.jpg", file="a.jpg", page="", move="push-in", focus=(0.5, 0.5), depth=False, clip=None, footage=None)
+        kotoba_mod.stills_cinema_v3(ot_beats, ot_rel, {0: [ot_dark_ph], 1: [ot_dark_ph]}, td13)
+        sc1_im = np.asarray(_PilImg.open(td13 / "scene-01.jpg").convert("L"), dtype=np.float32)
+        sc2_im = np.asarray(_PilImg.open(td13 / "scene-02.jpg").convert("L"), dtype=np.float32)
+        # Bottom pill zone y=1425..1436 (strictly below max_y_bot=1424 of glass pill, inside Washi pill y=1374..1438)
+        k13_sc1_no_pill = float(sc1_im[1425:1436, 360:720].mean()) < 100.0
+        k13_sc2_has_pill = float(sc2_im[1425:1436, 360:720].mean()) > 175.0
+    duo_credit = voice_mod.voice_credit("", beats=[_Beat("1", "", ("a", "b"), "photo", voice_roles=("husband", "aivis:まお/おちつき"))])
+
+    # K11/K14 chiri v5.1 + tools/tiktok_preflight.py gates
+    cs_bare = chiri_mod.draw_cross_section_card(
+        _PilImg.new("RGBA", (1080, 1920), (0, 0, 0, 0)),
+        {"title": "岩手県の標高断面", "points": [[0, 0], [5, 1900], [10, 0]]},
+        progress=1.0,
+    )
+    cs_bare_arr = np.asarray(cs_bare.convert("RGB"), dtype=np.int16)
+    # Auto peak yellow dot/label appears in upper plot zone (y=520..680)
+    cs_has_auto_peak = int(((cs_bare_arr[520:680, 220:860, 0] >= 240) & (cs_bare_arr[520:680, 220:860, 1] >= 210) & (cs_bare_arr[520:680, 220:860, 2] <= 90)).sum()) >= 30
+    k11_bad_cap_caught = any(
+        "あなたの県" in p
+        for p in custom.caption_v51_problems(
+            "世界地図\nすごい。\nあなたの県ではどう？\n\n#世界地図 #地理 #雑学 #日本\n\n画像出典: credits.txt",
+            {"style": "chiri", "chiri": {"scope": "world"}},
+        )
+    )
+    credits_leak_caught = any(
+        "credits.txt" in p
+        for p in custom.caption_v51_problems(
+            "題\n文です。文です。\n\n#歴史 #日本 #政治 #雑学\n\n画像出典: イメージ画像（credits.txt）",
+            {"style": "magazine"},
+        )
+    )
+    with _tempfile.TemporaryDirectory() as td_pf:
+        pf_d = Path(td_pf)
+        (pf_d / "stills").mkdir()
+        for idx_dk in range(2, 6):
+            _PilImg.new("RGB", (1080, 1920), (14, 14, 16)).save(pf_d / "stills" / f"scene-0{idx_dk}.jpg")
+        pf_bad_cap = pf_d / "bad.txt"
+        pf_bad_cap.write_text("題\n文1。文2。\n\n#a #b #c #d #e #f #g\n\n画像出典: credits.txt\n", encoding="utf-8")
+        pf_good_cap = pf_d / "good.txt"
+        pf_good_cap.write_text("題\n文1。文2？\n\n#歴史 #日本 #政治 #雑学\n\n画像出典: イメージ画像・公的資料より作成\n", encoding="utf-8")
+        pf_probs = pf_mod.run_preflight(pf_d, {"style": "otona", "date": "2027-01-01"}, caption_path=pf_bad_cap, duration=78.5)
+        pf_clean_probs = pf_mod.run_preflight(None, {"style": "magazine", "date": "2027-01-01"}, caption_path=pf_good_cap, duration=65.0)
+
+    checks.append((
+        audio_v51_ok
+        and fushi_v51_ok
+        and k10_bright_red >= 300 and k10_hybrid_ok
+        and k12_scrim_darkened and k12_rail_clean
+        and k13_sc1_no_pill and k13_sc2_has_pill and duo_credit == "VOICEVOX:青山龍星、AivisSpeech:まお"
+        and cs_has_auto_peak and k11_bad_cap_caught and credits_leak_caught
+        and any("preflight brightness" in p for p in pf_probs)
+        and any("preflight pacing" in p for p in pf_probs)
+        and any("credits.txt" in p for p in pf_probs)
+        and not pf_clean_probs,
+        "Cinema v5.1 Master Upgrade passes all audio (-14.5 LUFS + Vocal Pocket EQ), K05 crimson/dark-ink/stat_card, K10 aerial+122px, K12 scrim, K13 Scene-1 pill fix + 2-role voice, K11/K14 auto-peak & tiktok_preflight gates",
     ))
 
     failed = [what for passed, what in checks if not passed]

@@ -1,6 +1,6 @@
-# BÀN GIAO HỆ THỐNG `CINEMA v5.0` (`29/12/2026`) — 9 KÊNH CONTENT TỰ XÂY (`7 SHORT + 2 LONG 16:9`) & 5 KÊNH TRANSFORMATIVE REUP
+# BÀN GIAO HỆ THỐNG `CINEMA v5.1` (`31/12/2026`) — 9 KÊNH CONTENT TỰ XÂY (`7 SHORT + 2 LONG 16:9`) & 5 KÊNH TRANSFORMATIVE REUP
 
-Cập nhật chính thức: `29/12/2026` (`Cinema v5.0` Production Architecture)
+Cập nhật chính thức: `31/12/2026` (`Cinema v5.1` — Broadcast `-14.5 LUFS` Audio, 1 Vỏ/Kênh, 5-Gate `tiktok_preflight.py`, Zero-`credits.txt` Captions)
 
 ---
 
@@ -47,4 +47,5 @@ Toàn bộ tài liệu của 7 kênh tạp học cũ đã nghỉ hưu (`KENH-02.
 python tools/video_issue_test.py
 python tools/rekishi_test.py
 python tools/reup_test.py
+python tools/tiktok_preflight.py --dist dist --story stories/<slug>.json --caption captions/<slug>.txt
 ```

@@ -1,6 +1,6 @@
-# Japan Video Factory — `Cinema v5.0` (`29/12/2026`)
+# Japan Video Factory — `Cinema v5.1` (`31/12/2026`)
 
-Hệ thống sản xuất tự động **14 Kênh Video Nhật Bản** chuẩn **`Cinema v5.0`**:
+Hệ thống sản xuất tự động **14 Kênh Video Nhật Bản** chuẩn **`Cinema v5.1`** (**1 Vỏ Nhận Diện Duy Nhất/Kênh** · **Broadcast Audio `-14.5 LUFS` Vocal-First** · **5-Gate `tools/tiktok_preflight.py`**):
 - **9 Kênh Content Tự Xây (`7 Kênh Short 9:16` + `2 Kênh Dài Tài Liệu Lịch Sử 16:9`)**
 - **5 Kênh Reup Bình Luận Khóa Phách Video (`Transformative Beat-Locked Commentary 9:16`)**
 
@@ -10,7 +10,7 @@ Hệ thống sản xuất tự động **14 Kênh Video Nhật Bản** chuẩn *
 
 ## 1. Danh Mục 14 Kênh Chính Thức (`Cinema v5.0`)
 
-### A. 7 Kênh Short Tự Xây (`9:16` · `1080×1920 @ 30fps` · `62 – 74 giây` BKT)
+### A. 7 Kênh Short Tự Xây (`9:16` · `1080×1920 @ 30fps` · `60 – 69 giây` BKT)
 
 | Kênh | Định vị nội dung | Style Engine | Giọng đọc | Hồ sơ & 30 Chủ đề |
 | :---: | :--- | :---: | :--- | :--- |
@@ -56,10 +56,11 @@ Hệ thống sản xuất tự động **14 Kênh Video Nhật Bản** chuẩn *
 python tools/setup_local.py
 python tools/setup_local.py --check
 
-# Chạy toàn bộ bộ kiểm thử tự động Cinema v5.0:
+# Chạy toàn bộ bộ kiểm thử tự động & Cổng Tiền Kiểm TikTok Cinema v5.1:
 python tools/video_issue_test.py
 python tools/rekishi_test.py
 python tools/reup_test.py
+python tools/tiktok_preflight.py --dist dist --story stories/<slug>.json --caption captions/<slug>.txt
 
 # Kiểm tra kịch bản mới & mở phiếu 9 kênh tự xây trong 14 kênh (1, 5, 6, 8, 10, 11, 12, 13, 14):
 python -m news.custom stories/<slug>.json

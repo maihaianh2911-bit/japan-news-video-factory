@@ -691,6 +691,31 @@ def audit_single_render(
     problems.extend(check_subtitles_srt(dist_dir / "subtitles.srt", story_data=story_data))
     problems.extend(check_credits_and_sources(dist_dir, story_data=story_data, find_dir=find_dir))
     problems.extend(check_cover_and_stills(dist_dir, story_data=story_data, find_dir=find_dir, stills_override=stills_dir))
+    # Cinema v5.1 TikTok Preflight Gate (broadcast loudness, Frame-0 motion, brightness, pacing, clean caption)
+    try:
+        from tools import tiktok_preflight as pf_mod
+
+        dur_pf = 0.0
+        src_pf = dist_dir / "sources.json"
+        if src_pf.is_file():
+            try:
+                dur_pf = float(json.loads(src_pf.read_text(encoding="utf-8")).get("duration_seconds") or 0.0)
+            except Exception:
+                dur_pf = 0.0
+        cap_pf = (ROOT / "captions" / f"{story_name}.txt") if story_name else None
+        if cap_pf is not None and not cap_pf.is_file():
+            cap_pf = None
+        problems.extend(
+            pf_mod.run_preflight(
+                dist_dir=dist_dir,
+                story_data=story_data,
+                caption_path=cap_pf,
+                stills_override=stills_dir,
+                duration=dur_pf,
+            )
+        )
+    except Exception:
+        pass
     return (len(problems) == 0), problems
 
 

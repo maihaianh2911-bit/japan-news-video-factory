@@ -11,8 +11,9 @@ Format (owner, 16/11/2026), UTF-8, Japanese, at most 2000 characters:
                   ※動画内の〇〇の話は噂として伝えられているもので、事実とは確認されていません。
     one line      4 to 6 hashtags (3-4 broad channel tags + 1-2 video-specific tags; legacy up to 8 allowed)
     blank line
-    last line     the credit line, starting with 画像出典 (e.g. 画像出典: … ／ 詳しくは credits.txt; say 元動画 when
-                  pictures of the source video are used)
+    last line     the credit line, starting with 画像出典 (Cinema v5.1: clean native Japanese attribution such as
+                  画像出典: イメージ画像・公的資料より作成 or 画像出典: Wikimedia Commons・国土地理院 — never leak
+                  internal filename credits.txt on date >= 2027-01-01; say 元動画 when source video frames are used)
 """
 from pathlib import Path
 import re

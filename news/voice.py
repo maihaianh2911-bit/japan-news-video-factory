@@ -250,8 +250,17 @@ def _rekishi_aivis_spoken(line: str, fallback_say: str = "") -> str:
 
 def resolve_koshitsu_role_voice(role: str, speakers_cache=None) -> tuple[str, str]:
     r = (role or "").strip()
-    if not r or r.upper() == "A":
+    rl = r.lower()
+    if not r or r.upper() == "A" or rl in ("husband", "male", "narrator", "夫", "男"):
         return SPEAKER, STYLE
+    if rl in ("wife", "female", "woman", "妻", "女"):
+        if speakers_cache:
+            avail = {sp.get("name") for sp in speakers_cache if isinstance(sp, dict)}
+            for cname, cstyle in (("No.7", "アナウンス"), ("四国めたん", "ノーマル"), ("冥鳴ひまり", "ノーマル")):
+                if cname in avail:
+                    return cname, cstyle
+            return SPEAKER, STYLE
+        return "No.7", "アナウンス"
     if r.upper() in ("B", "2", "ELDER", "RIVAL"):
         if speakers_cache:
             avail = {sp.get("name") for sp in speakers_cache if isinstance(sp, dict)}
@@ -316,14 +325,26 @@ def voice_credit(choice="", others=(), beats=(), multi_voice=False):
     if is_aivis_choice(choice):
         return f"AivisSpeech:{parse_aivis_voice(choice)[0]}"
     names = []
+    aivis_names = []
     for one in (choice, *others):
+        if is_aivis_choice(one):
+            an = parse_aivis_voice(one)[0]
+            if an not in aivis_names:
+                aivis_names.append(an)
+            continue
         name = voice_name(one)[0]
         if name not in names:
             names.append(name)
     if beats:
         for beat in beats:
             for r_tok in getattr(beat, "voice_roles", ()) or ():
-                if r_tok:
+                if not r_tok:
+                    continue
+                if is_aivis_choice(r_tok):
+                    an = parse_aivis_voice(r_tok)[0]
+                    if an not in aivis_names:
+                        aivis_names.append(an)
+                else:
                     rname = resolve_koshitsu_role_voice(r_tok)[0]
                     if rname not in names:
                         names.append(rname)
@@ -334,7 +355,8 @@ def voice_credit(choice="", others=(), beats=(), multi_voice=False):
                 rname = role_voice(info[0] if info else "")[0]
                 if rname not in names:
                     names.append(rname)
-    return "、".join(f"VOICEVOX:{name}" for name in names)
+    parts = [f"VOICEVOX:{name}" for name in names] + [f"AivisSpeech:{name}" for name in aivis_names]
+    return "、".join(parts)
 
 
 def speaker_id_for(name: str, wanted: str, speakers_cache=None) -> int:
@@ -480,20 +502,51 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
                     f"(silent male VOICEVOX fallback is disabled)"
                 ) from exc
     ids = {}
+    aivis_ids = {}
     speakers_list = None
+    aivis_speakers_list = None
+    default_vv_base = os.environ.get("VOICEVOX_URL") or VOICEVOX
+    aivis_base_url = os.environ.get("AIVIS_URL") or AIVIS
 
-    def line_voice_id(beat, index: int) -> int:
-        nonlocal speakers_list
+    def line_voice_target(beat, index: int) -> tuple[int, bool, str]:
+        """Return `(speaker_id, is_aivis_line, base_url)` allowing mixed 2-character dialogue (e.g. K13 husband+wife)."""
+        global _ACTIVE_BASE_URL
+        nonlocal speakers_list, aivis_speakers_list
         v_roles = getattr(beat, "voice_roles", ()) or ()
         role_tok = v_roles[index].strip() if index < len(v_roles) and isinstance(v_roles[index], str) else ""
+        if role_tok and is_aivis_choice(role_tok) and not multi_voice:
+            prev_u = _ACTIVE_BASE_URL
+            try:
+                with urlopen(Request(aivis_base_url + "/version"), timeout=2.0):
+                    _ACTIVE_BASE_URL = aivis_base_url
+                if aivis_speakers_list is None:
+                    aivis_speakers_list = json.loads(request("/speakers"))
+                sp_n, st_n = parse_aivis_voice(role_tok)
+                akey = (sp_n, st_n)
+                if akey not in aivis_ids:
+                    aivis_ids[akey] = speaker_id_for(sp_n, st_n, aivis_speakers_list)
+                return aivis_ids[akey], True, aivis_base_url
+            except Exception as exc:
+                _ACTIVE_BASE_URL = prev_u
+                if os.environ.get("ALLOW_AIVIS_FALLBACK") == "1":
+                    role_tok = "wife"
+                else:
+                    raise RuntimeError(
+                        f"AivisSpeech per-line voice_role ({role_tok!r}) unavailable at {aivis_base_url}"
+                    ) from exc
+            finally:
+                _ACTIVE_BASE_URL = prev_u
         if role_tok and not use_aivis and not multi_voice:
+            _ACTIVE_BASE_URL = default_vv_base
             if speakers_list is None:
                 speakers_list = json.loads(request("/speakers"))
             v_key = resolve_koshitsu_role_voice(role_tok, speakers_list)
             if v_key not in ids:
                 ids[v_key] = speaker_id_for(v_key[0], v_key[1], speakers_list)
-            return ids[v_key]
+            return ids[v_key], False, default_vv_base
         if not multi_voice:
+            active_u = aivis_base_url if use_aivis else default_vv_base
+            _ACTIVE_BASE_URL = active_u
             if "default" not in ids:
                 if use_aivis:
                     sp_n, st_n = parse_aivis_voice(speaker_choice)
@@ -501,14 +554,15 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
                     ids["default"] = speaker_id_for(sp_n, st_n, speakers_list)
                 else:
                     ids["default"] = speaker_id()
-            return ids["default"]
+            return ids["default"], use_aivis, active_u
+        _ACTIVE_BASE_URL = default_vv_base
         info = beat.posts[index] if getattr(beat, "posts", ()) and index < len(beat.posts) else None
         v_key = role_voice(info[0] if info else "")
         if v_key not in ids:
             if speakers_list is None:
                 speakers_list = json.loads(request("/speakers"))
             ids[v_key] = speaker_id_for(v_key[0], v_key[1], speakers_list)
-        return ids[v_key]
+        return ids[v_key], False, default_vv_base
 
     is_rekishi_doc = len(chapter_leads) > 0
     captions = []
@@ -535,8 +589,9 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
                     position += (len(chime_raw) // 2) / rate
             b_punch = punchlines[b_idx] if b_idx < len(punchlines) else ()
             for index, line in enumerate(beat.lines):
-                speaker = line_voice_id(beat, index)
-                eff_lp_pre = line_pause if is_rekishi_doc else min(line_pause, 0.10 if use_aivis else 0.14)
+                speaker, line_is_aivis, line_base_url = line_voice_target(beat, index)
+                _ACTIVE_BASE_URL = line_base_url
+                eff_lp_pre = line_pause if is_rekishi_doc else min(line_pause, 0.10 if line_is_aivis else 0.14)
                 if index in beat.quotes and index:
                     silence(eff_lp_pre)
                 chunks = caption_chunks(line)
@@ -547,7 +602,7 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
                     output.writeframesraw(frames)
                     times = None
                 else:
-                    if use_aivis and (is_rekishi_doc or warm):
+                    if line_is_aivis and (is_rekishi_doc or warm):
                         raw_say = beat.say[index] if beat.say and index < len(beat.say) else ""
                         spoken = _rekishi_aivis_spoken(line, raw_say)
                     else:
@@ -562,10 +617,11 @@ def narration(beats, destination: Path, speed, line_pause=0.0, scene_pause=0.0, 
                         query.update(speedScale=q_spd, pitchScale=0.0, intonationScale=1.0,
                                      prePhonemeLength=0.08, postPhonemeLength=0.14,
                                      pauseLengthScale=0.96, outputSamplingRate=rate, outputStereo=False)
-                    elif use_aivis:
-                        # Short-form AivisSpeech (`kotoba` まお/おちつき etc.): keep pitchScale=0.0 & intonationScale=1.0
-                        # for pure Style-Bert-VITS2 neural prosody, tighten phoneme tails, and lift まお's slow base tempo.
-                        sp_aivis, _ = parse_aivis_voice(speaker_choice)
+                    elif line_is_aivis:
+                        # Short-form AivisSpeech (`kotoba` まお/おちつき or K13 wife dialogue): pure Style-Bert-VITS2 neural prosody
+                        v_roles_ln = getattr(beat, "voice_roles", ()) or ()
+                        r_tok_ln = v_roles_ln[index] if index < len(v_roles_ln) else ""
+                        sp_aivis, _ = parse_aivis_voice(r_tok_ln if is_aivis_choice(r_tok_ln) else speaker_choice)
                         base_spd = min(1.26, speed * 1.08) if sp_aivis == "まお" else speed
                         q_spd = max(1.06, base_spd * 0.97) if index in beat.quotes else base_spd
                         query.update(speedScale=q_spd, pitchScale=0.0, intonationScale=1.0,

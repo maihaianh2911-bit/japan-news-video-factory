@@ -1,14 +1,17 @@
-# KÊNH 5 (`style: "fushi"` — `Cinema v5.0`) — Kinh Tế Thực Chiến, Thuế, Bảo Hiểm Xã Hội & Toán Dòng Tiền Nhật Bản (`風刺経済絵本` · `@user3583451029447`)
+# KÊNH 5 (`style: "fushi"` — `Cinema v5.1`) — Kinh Tế Thực Chiến, Thuế, Bảo Hiểm Xã Hội & Toán Dòng Tiền Nhật Bản (`風刺経済絵本` · `@user3583451029447`)
 
 > [!IMPORTANT]
-> **Trạng thái Khóa Cứng `Cinema v5.0` (`29/12/2026` — `KENH-05-FUSHI-KEIZAI` · Vỏ Tranh Biếm Họa Bìa Trắng `@makotosan1.3` × Ruột Toán Tiền Yên/Thuế Thật Nhật Bản · `0%` Đạo Lý Lò AI):**
-> 1. **Kiến trúc Thị giác `@makotosan1.3` (`news/fushi.py`) — Bìa Trắng Cố Định + Tranh Biếm Họa Màu Nước `9:16` Zoom C1 Mượt**:
->    - **Scene 1 (`0.0s` tới hết câu đọc tiêu đề + `cover.jpg` ở `0.04s`)**: Phông trắng tinh `#FFFFFF` (`1080×1920`). Nửa trên (`y = 220..835`, `cx = 540`, `x < 916`) ghim cố định `3–4` dòng chữ đen Heavy Mincho `#111111` cực đậm, dòng đặt trong ngoặc vuông `[...]` được phủ hộp nền xám nhạt `#EAEAEA` chuẩn `@makotosan1.3`. Nửa dưới (`x = 104..976, y = 858..1678`, khung `872×820`) là tranh biếm họa mực tàu & màu nước (`風刺絵本`) zoom đẩy mượt **`+24.5%`** (kết hợp `+7.5%` whole-card push-in không bao giờ cắt chữ) đúng suốt thời gian giọng đọc tiêu đề!
->    - **Thân bài (`Scenes 2..N`, `>= 14` cú cắt)**: Tranh biếm họa màu nước ấm tràn `100%` màn hình `1080×1920` (`0%` màn sương đen che tranh), chuyển động camera **1 lượt `cv2.warpAffine` (`INTER_CUBIC | WARP_INVERSE_MAP`) mượt tuyệt đối `+21.5% – +24.5%`** (`0` rung giật, `0` chớp biên cắt), cắt gắt `0.04s`.
->    - **Phụ đề Heavy Mincho `52px` (`cx = 540, cy = 1135`, `x < 916`)**: Thoại thường màu trắng `#FFFFFF` viền đen `4.4px` tách vế ngắn `<= 13` chữ/dòng; câu chốt sự thật phũ phàng (`"yellow": true` hoặc `"strong": true`) bật viền đỏ thẫm `#c80e14` + hào quang đỏ `#e61922`; thẻ quy luật đánh số (`scene.value`) hiện trên dải kính trắng mờ chữ Mincho viền đỏ.
-> 2. **Luật Sắt Nội Dung `fushi_economy_problems` — `>= 3` Con Số Yên/`%` Thật & Cấm Tuyệt Đối Đạo Lý Self-Help Lò AI**:
->    - Toàn bộ kịch bản phải bóc tách **Kinh tế Nhật Bản thật, Thuế (`所得税・住民税・相続税・固定資産税`), Bảo hiểm xã hội (`社会保険料・年収の壁`), Cơ chế lương thưởng & Toán thu–chi kinh doanh bằng tiền Yên/`%` cụ thể (`>= 3` mốc `万円 / 億円 / 円 / % / 割 / 年`)**.
->    - **Chặn tự động 100% rác đạo lý lò AI**: `部屋が汚い人は一生貧乏`, `引き寄せの法則`, `スポンジの法則`, `ハイエナ理論`, `ザリガニ理論`, `人間バンパイア`, `モチベーション` (và đã gỡ bỏ hoàn toàn khung `ura` `KUROMEN` cũ!).
+> **Trạng thái Khóa Cứng `Cinema v5.1` (`31/12/2026` — `KENH-05-FUSHI-KEIZAI` · 1 Vỏ Nhận Diện Duy Nhất `fushi` Nâng Cấp Tương Phản Cao + Thẻ Bảng Yên `stat_card` · `0%` Đạo Lý Lò AI):**
+> 1. **Kiến trúc Thị giác `fushi` v5.1 (`news/fushi.py`) — Bìa Trắng Chữ Khổng Lồ Đỏ Đậm + Tranh Biếm Họa `9:16` + Bảng So Sánh Tiền Yên (`scene.fushi.card`)**:
+>    - **Scene 1 (`0.0s` – `<= 2.2s` nhanh dứt khoát & `cover.jpg` ở `0.04s`)**: Phông trắng tinh `#FFFFFF` (`1080×1920`). Nửa trên (`y = 200..752`, `cx = 540`, `x = 128..912`) ghim chữ đen Heavy Mincho cỡ lớn **`74–82px`**, dòng chốt bọc trong `[...]` nổi bật trên **hộp Đỏ Tạp Chí `#C8102E` chữ Trắng `#FFFFFF`** (đập tan lỗi bìa chữ bé xíu trên hộp xám mờ cũ!). Nửa dưới phóng to khung tranh biếm họa lên **`912×864`** (`y = 774..1638`) zoom đẩy `+22.5%` mượt C1 ngay từ Frame 0. **Câu 1 đọc bìa khóa `<= 28` chữ (`<= 2.2s`)** để cắt ngay vào thân bài, tuyệt đối không treo bìa `4.5s`!
+>    - **Thân bài (`Scenes 2..N`, `>= 14` cú cắt)**: Tranh biếm họa màu nước ấm tràn `100%` màn hình `1080×1920`, zoom 1 lượt `cv2.warpAffine` mượt `+19.5% – +21.5%`, cắt gắt `0.04s`.
+>    - **Thẻ Quy Luật (`scene.value`) & Thẻ Bảng Tiền Yên (`scene.fushi.card`)**:
+>      - **Đã vá triệt để lỗi chữ trắng trên nền trắng**: Thẻ `scene.value` nay in **chữ Đỏ Đậm `#B91C1C` & Đen Mực `#141418`** trên nền kem `#FAF8F4` viền đỏ đậm!
+>      - **Hỗ trợ mới `scene.fushi.card`**: Hiện bảng so sánh tiền Yên 2 cột sạch sang cùng đúng 1 vỏ kem–đỏ của K05 (VD: `会社負担 46万円 vs 手取り 31万円` / `昇給+100万円 → 手取り+52万円`) để kéo tỷ lệ **Save (`保存`) `40–62%`** như các kênh tài chính triệu view Nhật mà **100% giữ nguyên nhận diện kênh**!
+>    - **Phụ đề Heavy Mincho `62px` (`cx = 540, cy = 1135`, `x = 132..916`)**: Viền đen dày `6.6px` + **gối bóng tối mờ lông vũ (`soft dark contrast scrim`)** phía sau chữ nên không bao giờ bị chìm trên nền tiền vàng sáng; câu đinh (`"yellow": true` / `"strong": true`) bật viền đỏ `#b91018` + hào quang đỏ rực.
+> 2. **Audio & Caption `Cinema v5.1` (`date >= 2027-01-01`)**:
+>    - Broadcast `-14.5 LUFS` Vocal-First Mixer (BGM `-35.5 LUFS` cắt Vocal Pocket `-3.5dB @ 1.1kHz`, `0%` tiếng bơm nền).
+>    - Kịch bản gọn sắc **`420–520` chữ (`530–660` mora = `61–69s`)**, `>= 3` con số Yên/`%`/năm thật, `0%` self-help lò AI. Caption sạch bản xứ `4–6` hashtag + câu hỏi tranh luận (`あなたの給与明細は？`), **CẤM `credits.txt`**!
 
 ---
 
@@ -18,6 +21,7 @@
 | --- | --- | --- | --- |
 | **`@makotosan1.3`** *(風刺絵本・お金の法則)* | https://www.tiktok.com/@makotosan1.3 | `687.3K` · `241.5K` · `238.5K` views | Vỏ thị giác dừng ngón tay trong `0.2s`: Bìa trắng chữ Heavy Mincho đen + hộp xám `#EAEAEA` + tranh biếm họa màu nước ấm áp, phụ đề Mincho viền đỏ phát sáng ở câu đinh. |
 | **`@burugori_official`** *(裏のお金・リアル円計算)* | https://www.tiktok.com/@burugori_official | `551K` (Gクラス) · `451.6K` (廃タイヤ) · `398.7K` (駐車場) | Ruột nội dung giữ chân `100%`: Phải có phép tính tiền Yên / thuế / BHXH thật qua nhân vật cụ thể (`社長 / 会社員 / 地主 / 店主`), không giảng đạo lý suông. |
+| **8 Creators Tài Chính Nhật (`55-Video Audit v5.1`)** | TikTok / Shorts JP (`@money_sensei` · `@zeirishi_okane` · `@tedori_lab`...) | `600K – 3.98M` views (**`40–62%` Save**) | Bìa chữ lớn tương phản cao cắt nhanh `<= 2.2s` + bảng đối chiếu 2 cột tiền Yên (`stat_card`) cho người đi làm chụp màn hình/lưu lại. |
 
 ---
 
@@ -26,10 +30,10 @@
 | Hạng mục | Chuẩn khóa cứng `Cinema v5.0` |
 | --- | --- |
 | **Tài khoản & Khung** | `@user3583451029447` · `"style": "fushi"` · `1080×1920 @ 30fps` (`fx.depth: false`, single-pass `cv2.warpAffine`) |
-| **Scene 1 — Bìa Trắng `@makotosan1.3`** | `"masthead"`: `3–4` dòng ngăn bởi `\n` (`<= 12` chữ/dòng), dòng chốt bọc trong `[...]` để tô hộp nền xám `#EAEAEA` (VD: `"なぜ賞与100万円でも\n手取りが激減するのか？\n会社員が知らない\n[社会保険30%の罠]"`). `scenes[0].lines` gồm **1 câu đọc khớp tiêu đề bìa**; `cover.jpg` trích nét ở `t = 0.04s`. |
-| **Scenes 2..N — Tranh Biếm Họa `9:16`** | `>= 6` scenes, **`>= 14` shots `file:` tranh biếm họa mực tàu & màu nước `9:16`** (`strictly zero text/kanji inside artwork`), luân chuyển `push-in`, `pull-back`, `pan-right`, `pan-left`, `punch-in`. |
-| **Toán Kinh Tế & Văn Thể** | Bắt buộc **`>= 3` con số Yên / `%` / Năm cụ thể** (`万円`, `億円`, `兆円`, `円`, `%`, `割`, `年`), `100%` câu có `"say"` thuần kana, thống nhất văn thể **`常体` sắc gọn** (`<= 44` chữ/câu), tổng **`420 – 560` chữ (`530 – 710` mora) = `63 – 73 giây`**. |
-| **Giọng đọc & Nhạc nền** | `VOICEVOX:青山龍星` · `"pace": {"speed": 1.15, "line_pause": 0.18, "scene_pause": 0.28}` · `"voice": 2.4` · BGM `stories/media/music/kagaku-scifi-tension.mp3` (`"volume": 0.26`, `Presence Mix`). |
+| **Scene 1 — Bìa Trắng v5.1** | `"masthead"`: `3–4` dòng ngăn bởi `\n` (`<= 12` chữ/dòng), dòng chốt bọc trong `[...]` để tô hộp Đỏ Tạp Chí `#C8102E` chữ trắng (`74–82px`). `scenes[0].lines` gồm **1 câu cực gọn `<= 28` chữ (`<= 2.2s`)** đọc khớp bìa; khung tranh `912×864` zoom `+22.5%` mượt C1. |
+| **Scenes 2..N — Tranh Biếm Họa & `stat_card`** | `>= 6` scenes, **`>= 14` shots `file:` tranh biếm họa `9:16`** (`strictly zero text inside artwork`). Khuyến nghị chèn `1–2` thẻ bảng tiền Yên `"fushi": {"card": {"title": "...", "rows": [{"label": "...", "value": "...", "accent": true}]}}` ở các cảnh công bố phép tính thuế/thực lĩnh để tăng tỷ lệ Save! |
+| **Toán Kinh Tế & Văn Thể** | Bắt buộc **`>= 3` con số Yên / `%` / Năm cụ thể** (`万円`, `億円`, `兆円`, `円`, `%`, `割`, `年`), `100%` câu có `"say"` thuần kana, thống nhất văn thể **`常体` sắc gọn** (`<= 44` chữ/câu), tổng **`420 – 520` chữ (`530 – 660` mora) = `61 – 69 giây`**. |
+| **Giọng đọc, Audio & Caption** | `VOICEVOX:青山龍星` · `"pace": {"speed": 1.15, "line_pause": 0.18, "scene_pause": 0.28}` · `"voice": 2.4` · BGM `kagaku-scifi-tension.mp3` (`"volume": 0.24`, Broadcast `-14.5 LUFS` / BGM `-35.5 LUFS`). Caption sạch `4–6` hashtag + câu hỏi cuối, **CẤM `credits.txt`**. |
 
 ---
 

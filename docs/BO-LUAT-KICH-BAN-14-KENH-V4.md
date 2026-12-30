@@ -1,9 +1,9 @@
-# 📜 Bộ Luật Kịch Bản Chuẩn `Cinema v5.0` (`29/12/2026`) — 9 Kênh Content Tự Xây (`7 Short + 2 Long 16:9`) & 5 Kênh Transformative Reup
+# 📜 Bộ Luật Kịch Bản Chuẩn `Cinema v5.1` (`31/12/2026`) — 9 Kênh Content Tự Xây (`7 Short + 2 Long 16:9`) & 5 Kênh Transformative Reup
 
 > [!IMPORTANT]
-> **Triết lý cốt lõi `Cinema v5.0`:**
-> - **Đã xóa bỏ 100% quy tắc của 7 kênh tạp học cũ đã nghỉ hưu** (`K02 kagaku, K03 jintai, K04 yasei, K06 showa_cinema, K07 okane, K08 edo, K09 shoku, ura, jinja, tabi`). Chỉ giữ quy chuẩn sắc bén nhất cho **9 Kênh Content Tự Xây + 5 Kênh Bình Luận Reup**.
-> - **Vào thẳng xung đột / chủ thể ở `0.0s` — `0%` câu độn vô nghĩa — `0%` mùi văn dịch AI — `100%` nhất quán văn thể (`文体統一`) — `100%` chuẩn phát âm NHK**.
+> **Triết lý cốt lõi `Cinema v5.1` (Khóa từ 55 Video Viral Nhật & Số Liệu TikTok Studio Thực Chiến):**
+> - **1 Kênh = 1 Vỏ Nhận Diện Duy Nhất**, nhưng bên trong vỏ kênh được đa dạng hóa cơ chế kể chuyện (câu hỏi ngược, bảng so sánh Yên `stat_card`, danh sách `3選`, giả thuyết `もしも`, hội thoại 2 vai vợ–chồng) để người xem nhận ra kênh sau `0.2s` mà không bị nhàm chán.
+> - **Thời lượng vàng BKT `60 – 69 giây` (`0%` lê thê `75–79s`)** + **Caption Bản Xứ Sạch (`4–6` hashtag + câu hỏi tương tác, CẤM `credits.txt` từ `2027-01-01`, CẤM copy-paste `あなたの県では` sang K11)**.
 
 ---
 
@@ -21,8 +21,9 @@
    - Ở mốc `40–65%` thời lượng, bắt buộc lật ra cơ chế tầng 2 (luật thuế ẩn phía sau, bí mật bị phong ấn, sai lầm chiến lược trên địa hình 3D hoặc sự thật tâm lý ngược trực giác).
 6. **Luật Chung 6 — "Cắt Gọn Ở Đỉnh" (`ピーク切り・余韻止め`)**:
    - Tung xong dữ kiện đắt nhất là khép ngay trong `1–2` câu sắc lạnh hoặc châm ngôn đối xứng; tuyệt đối cấm nối đuôi khuyên răn đạo lý kiểu tập làm văn.
-7. **Luật Chung 7 — Chuẩn Khung Thời Lượng Kiếm Tiền & `100%` `"say"` Thuần Kana**:
-   - **7 Kênh Short (`9:16`)**: Vùng ngọt **`63 – 72 giây`** (`440 – 530` chữ / `550 – 660` mora ở tốc độ tự nhiên `1.12x – 1.16x`).
+7. **Luật Chung 7 — Chuẩn Khung Thời Lượng Kiếm Tiền BKT & `100%` `"say"` Thuần Kana + Caption Sạch (`v5.1`)**:
+   - **7 Kênh Short (`9:16`)**: Vùng ngọt **`60 – 69 giây`** (`400 – 520` chữ / `510 – 650` mora ở tốc độ tự nhiên `1.12x – 1.16x`; preflight chặn cứng `> 74.5s` từ `2027-01-01`).
+   - **Caption Bản Xứ (`date >= 2027-01-01`)**: `4–6` hashtag tìm kiếm tiếng Nhật + câu hỏi cuối body, dòng cuối ghi nguồn tự nhiên (VD `画像出典: イメージ画像・公的資料より作成`), **CẤM `credits.txt`**.
    - **2 Kênh Dài (`16:9`)**: Vùng ngọt **`7.5 – 8.5 phút`** (`2,650 – 3,100` chữ ở nhịp tài liệu `~355–360 chữ/phút`, cấu trúc Hook + 5 Chương + `ruby` Furigana).
 
 ---

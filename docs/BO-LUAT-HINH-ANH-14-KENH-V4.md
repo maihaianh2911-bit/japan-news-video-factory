@@ -1,9 +1,9 @@
-# 🎥 Bộ Luật Hình Ảnh & Đạo Diễn Khung Hình Chuẩn `Cinema v5.0` (`29/12/2026`) — 9 Kênh Content Tự Xây (`7 Short + 2 Long 16:9`) & 5 Kênh Transformative Reup
+# 🎥 Bộ Luật Hình Ảnh & Đạo Diễn Khung Hình Chuẩn `Cinema v5.1` (`31/12/2026`) — 9 Kênh Content Tự Xây (`7 Short + 2 Long 16:9`) & 5 Kênh Transformative Reup
 
 > [!IMPORTANT]
-> **Triết lý Thị giác `Cinema v5.0` (Khớp Từng Pixel Với Mã Nguồn Renderer):**
-> - **Đã xóa sạch 100% quy tắc hình ảnh của 7 kênh cũ đã nghỉ hưu**.
-> - **3 Trụ Cột Chất Lượng `v5.0`**: **① `0%` chữ Hán giả loạn nét AI (`AI文字化けゼロ`) & `0%` watermark** · **② Chuyển động camera float32 `cv2.warpAffine` 1 lượt mượt như lụa (`0` rung lắc `breath`, `0` double-zoom giật giữa cảnh, `0` chớp biên cắt)** · **③ `0.0px` chữ đè mặt chủ thể hay chạm cột nút TikTok (`cx = 540`, `x < 916`, `y < 1470`)**.
+> **Triết lý Thị giác `Cinema v5.1` (Khớp Từng Pixel Với Mã Nguồn Renderer & `tools/tiktok_preflight.py`):**
+> - **1 Kênh = 1 Vỏ Nhận Diện Duy Nhất**: Không pha trộn vỏ kênh khác nhau trên cùng 1 tài khoản; tối ưu độ sắc nét di động, ánh sáng và chuyển động ngay từ Frame `0.0s` trong đúng 1 vỏ khóa cứng của từng kênh.
+> - **4 Trụ Cột Chất Lượng `v5.1`**: **① Broadcast Audio `-14.5 LUFS` sạch không bơm nhiễu nền** · **② Chuyển động ngay `0.0s` (`Frame-0 Motion Gate`: kẹp `drag.span[0] <= 0.02`, cắt bìa `<= 2.2s`)** · **③ Tương phản chữ di động >7:1 (`62px` + gối nền mờ K05/K12, mực đỏ/đen thẻ luật K05, `122px` đỏ tươi K10, vá lỗi chồng 3 khối chữ Cảnh 1 K13 + Kodak Portra sáng ấm)** · **④ `0.0px` chữ đè mặt hay chạm cột nút TikTok (`cx = 540`, `x < 916`, `y < 1470`)**.
 
 ---
 
@@ -27,28 +27,27 @@
 - **Cửa sổ ảnh `1080×1000` (`y = 0..1000`) + Trang giấy kem `#fbfaf7` (`y = 1009..1920`)**: `100%` ảnh/phim tư liệu lịch sử thật (`wiki:`, `jps:`, `video:`), **`0%` AI**.
 - **Frame `0.0s` bắt buộc**: Chân dung cận mặt chính khách/nhân vật Hoàng thất dễ nhận diện (`focus: [0.42..0.56, 0.12..0.26]`, né dấu đỏ `kicker` góc trên–trái `x = 48..264, y = 190..248`) + thẻ định danh đỏ `era` chính tâm `cx = 540` + `headline` bối cảnh xung đột. Văn kiện/tiền cổ phẳng chỉ đưa vào thân bài với `"fit": "contain", "depth": false` (`move` thuộc `"push-in" | "pull-back" | "hold"`).
 
-### 2. Kênh 5 (`style: "fushi"`, `9:16`) — Bìa Trắng `@makotosan1.3` + Tranh Biếm Họa Kinh Tế Màu Nước
-- **Scene 1 (`0.0s` & `cover.jpg`)**: Nền trắng `#FFFFFF`, nửa trên (`y = 220..835`, `cx = 540`) ghim tĩnh `3–4` dòng Heavy Mincho đen + hộp xám `#EAEAEA` cho dòng `[...]`; nửa dưới (`872×820`) tranh biếm họa zoom mượt `+24.5%`.
-- **Scenes 2..N (`>= 14` shots)**: `100%` `file:` tranh biếm họa mực tàu & màu nước ấm (`風刺絵本`) tràn `1080×1920` (`0` màn tối che tranh), zoom/pan C1 `+21.5..+24.5%`, phụ đề Heavy Mincho `52px` tại `cy = 1135` (bật hào quang đỏ `#e61922` ở câu `"yellow": true`).
+### 2. Kênh 5 (`style: "fushi"`, `9:16`) — Bìa Trắng Đỏ Đậm `v5.1` + Tranh Biếm Họa Kinh Tế & Bảng Yên `stat_card`
+- **Scene 1 (`0.0s – <= 2.2s` & `cover.jpg`)**: Nền trắng `#FFFFFF`, nửa trên (`y = 200..752`, `cx = 540`, `x = 128..912`) chữ Heavy Mincho **`74–82px`** + hộp **Đỏ Tạp Chí `#C8102E` chữ trắng** cho dòng `[...]`; nửa dưới khung tranh lớn `912×864` zoom `+22.5%` mượt C1.
+- **Scenes 2..N (`>= 14` shots)**: Tranh biếm họa màu nước ấm tràn `1080×1920`, thẻ luật `scene.value` in **mực Đỏ `#B91C1C` / Đen `#141418`** trên nền kem `#FAF8F4` (diệt lỗi trắng-trên-trắng), phụ đề **`62px`** có gối bóng mờ lông vũ (`stroke 6.6px`), hỗ trợ bảng tiền Yên `scene.fushi.card` để kéo tỷ lệ Save `40–62%`.
 
-### 3. Kênh 10 (`style: "misuteri"`, `9:16`) — Điện Ảnh Tối Bí Ẩn Lịch Sử & Đất Cấm `@yofukashi_misuteri`
-- **Full-Bleed `1080×1920` Dark Cinema (`>= 14` shots `file:` AI `9:16`, `fx.depth: false`)**: Camera đẩy mạnh **`+28%..+34%` (`~+30%`)** + pan chéo `11..16%` ngay từ Frame 0, đi kèm **2 lớp sương đêm trôi ngược chiều + hạt tàn lửa/linh quang vàng cổ & đỏ thẫm 30fps**.
-- **Typography (`0` hộp băng-rôn đỉnh)**: `中央大見出し` (`scenes[*].misuteri`) chữ `ShipporiMinchoB1-ExtraBold` Đỏ Huyết `#E11D24` + Trắng Ngà `#F8FAFC` tại `cx = 540, y ~ 760..910` có chữ **Furigana `ルビ` trắng viền đen** trên đỉnh Hán tự; phụ đề đáy `58–62px` Mincho không hộp đen, tô Vàng Cổ `#FFCF56` số liệu & Đỏ `#F04438` từ khóa cấm địa.
+### 3. Kênh 10 (`style: "misuteri"`, `9:16`) — Điện Ảnh Tối Bí Ẩn Lịch Sử & Không Ảnh Thật `v5.1`
+- **Full-Bleed `1080×1920` Dark Cinema (`>= 14` shots `9:16`, `>= 50%` AI `file:`, cho phép không ảnh/vệ tinh thật Cảnh 1, `fx.depth: false`)**: Camera đẩy `+28..34%` + sương đêm/tàn lửa 30fps, gỡ đè midtone tối xỉn (`0.97 + 0.06*norm`) giữ rõ chi tiết di động.
+- **Typography**: `中央大見出し` phóng lớn **`122px` (`<= 5` chữ) / `106px` (`6–7` chữ)** Đỏ Tươi `#FF1E27` kèm Furigana `ルビ`; phụ đề đáy `58–62px` Mincho không hộp đen.
 
 ### 4. Kênh 11 (`style: "chiri"`, `scope: "world"`, `9:16`) — Bản Đồ Vệ Tinh Thế Giới & `250` Quốc Kỳ Offline
-- **Vệ tinh tối Esri + `world_countries.json.gz` + `world_flags.zip` (`250` quốc kỳ)**: Kéo polygon Nhật Bản/quốc gia theo **tỷ lệ diện tích cầu thật (`geodesic equal-area`)** đè lên châu Âu/Mỹ, khóa `"locked": true` qua cú cắt cảnh.
-- **Gắn quốc kỳ sắc nét** lên cả `map_labels` (`"flag": "GB"`) và thẻ kính mờ `glass_cards` (`"flags": ["JP", "GB"]`). **`0%` ảnh vuông Wikipedia (`photo` bị cấm cứng)**; `masthead` 2 dòng (`<= 17` chữ/dòng) tự ẩn sau Cảnh 1.
+- **Vệ tinh tối Esri + `world_countries.json.gz` + `world_flags.zip` (`250` quốc kỳ)**: Kéo polygon cầu thật **bắt đầu ngay Frame 0 (`drag.span[0] <= 0.05`)**, `>= 9` cảnh (`10–14` khuyến nghị), khóa `"locked": true` qua cú cắt cảnh. **`0%` ảnh vuông Wikipedia**; `masthead` 2 dòng tự ẩn sau Cảnh 1.
 
-### 5. Kênh 12 (`style: "kotoba"`, `9:16`) — Trang Sách Mở `縦書き` + Anime Màu Nước `@shinrinomado`
-- **Scene 1**: Phôi sách `file:stories/media/assets/kotoba_book_base.jpg` (`depth: false`) in chữ dọc + mascot mèo, **zoom `+24.5%` giữ liền mạch tới khi giọng `aivis:まお/おちつき` đọc hết câu tiêu đề sách**.
-- **Scenes 2..N (`>= 18` góc máy)**: `100%` `file:` anime màu nước sáng tràn `1080×1920`, camera `+22..26%` (`push-in / pan-right / punch-in / pull-back`), cắt `0.08s` trong cảnh + `0.46s` `暗転` (Dip-to-Black) chuyển cảnh, phụ đề trắng tuyết `#FFFFFF` Mincho `50px` tại chính tâm `cx = 540, cy = 960` (`0%` rác `TOP5`/pill cũ).
+### 5. Kênh 12 (`style: "kotoba"`, `9:16`) — Anime Màu Nước Chữa Lành & Sách Mở Nhanh `v5.1`
+- **Scene 1**: Mở sách `kotoba_book_base.jpg` (`<= 2.2s`, `<= 20` chữ) kèm hạt nắng ấm bay từ `0.0s`, HOẶC mở thẳng `0.0s` bằng cảnh cận anime `9:16` (`2027-01-01+`).
+- **Scenes 2..N (`>= 18` góc máy)**: Anime màu nước sáng tràn `1080×1920`, `暗転` rút gọn `0.16s`, phụ đề trắng tuyết Mincho **`62px`** (`stroke 5.8px`) có gối nền mờ lông vũ (`x = 132..916`) và chuyển vế tức thì (`0` chớp fade).
 
-### 6. Kênh 13 (`style: "otona"`, `9:16`) — Điện Ảnh Nhiếp Ảnh `35mm` Gia Đình Nhật Bản
-- **`100%` `file:` ảnh tả thực `35mm` (`Kodak Portra 400 · v3.2-deplastic`, `>= 15` shots)**: Nội suy `warpAffine` êm mượt (**`0` lắc `breath`, `0` `punch-in`, `0` nảy phụ đề**).
-- **Bố cục 3 pha Washi (`cx = 540`)**: Cảnh 1 bật Thẻ Washi Đỉnh `masthead` (`y = 194..388`, đặt mặt nhân vật ở `focus_y = 0.43..0.46`); Cảnh 2..N mở thoáng `y = 200..1040` trên phụ đề Mincho `58px`; Cảnh Kết bật Pill Washi Đáy `kicker` (`y = 1374`).
+### 6. Kênh 13 (`style: "otona"`, `9:16`) — Điện Ảnh Nhiếp Ảnh `35mm` Kodak Portra Sáng Ấm `v5.1`
+- **`100%` `file:` ảnh tả thực `35mm` sáng ấm (`Brightness 1.07`, `Color 1.06`, bỏ màn tối đỉnh, giảm màn đáy `<= 92`, `>= 15` shots)**: Nội suy `warpAffine` êm mượt (`0` lắc `breath`, `0` `punch-in`).
+- **Bố cục Washi chuẩn (`cx = 540`)**: Cảnh 1 CHỈ bật Thẻ Washi Đỉnh cỡ lớn **`58px`** (`x = 128..912`) + Phụ đề (đã vá lỗi chồng Pill Đáy lên Cảnh 1!); Cảnh Kết mới bật Pill Washi Đáy `kicker` (`y = 1374`).
 
-### 7. Kênh 14 (`style: "chiri"`, `scope: "japan"`, `9:16`) — Bản Đồ Vệ Tinh 47 Tỉnh Thành `@nekosukizugi`
-- **Vệ tinh tối GSI + `japan_prefs.json.gz` + Biển đêm sâu**: Polygon tỉnh nổi khối 3D phát sáng, kéo tỉnh đè so diện tích thật ngay giây `1.5s` (`"zoom_curve": "hook_slam"`, khóa `"locked": true` ở cảnh sau), kết hợp `glass_cards`, `routes` và mặt cắt `cross_section` (đối chiếu `東京タワー 333m`). **`0%` ảnh vuông Wikipedia (`photo` bị cấm cứng)**; `masthead` 2 dòng tự ẩn sau Cảnh 1.
+### 7. Kênh 14 (`style: "chiri"`, `scope: "japan"`, `9:16`) — Bản Đồ Vệ Tinh 47 Tỉnh Thành `v5.1`
+- **Vệ tinh tối GSI + `japan_prefs.json.gz`**: Kéo polygon 3D tỉnh **ngay Frame 0 (`drag.span[0] <= 0.05`)**, `>= 9` cảnh (`10–14` khuyến nghị), `cross_section` tự chú thích `海面 0m` & `最高標高/最深` khi chỉ truyền `points`. **`0%` ảnh vuông Wikipedia**.
 
 ### 8. Kênh 8 (`Long-01` · `style: "rekishi"`, `theme: "nihonshi"`, `16:9` `1920×1080`) — Tài Liệu Lịch Sử Nhật Bản
 - **Bảng màu**: Sumi-Black `#0B0A0A` + Vermilion `#D63826` + Antique Gold `#D8B15B`.

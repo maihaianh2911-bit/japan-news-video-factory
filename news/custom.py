@@ -57,7 +57,7 @@ STAGES = ("script", "find", "render")
 NEW_RULES = "2026-12-09"   # stories dated from this day: no picture or cut twice in a video, source cuts apart
 COLOUR = re.compile(r"^#[0-9a-fA-F]{6}$")
 SCENE_KEYS = {"label", "headline", "lines", "value", "evidence", "photo", "cut", "why", "era", "speaker", "points",
-              "product", "map", "neon", "ura", "yasei", "okane", "tabi", "jintai", "koshitsu", "kagaku", "rekishi", "misuteri"}
+              "product", "map", "neon", "ura", "yasei", "okane", "tabi", "jintai", "koshitsu", "kagaku", "rekishi", "misuteri", "fushi"}
 LINE_KEYS = {"text", "say", "quote", "sound", "who", "post", "reply", "tag", "strong", "yellow", "voice_role", "ruby"}
 QUOTE_MOST = 56   # characters of a quote line: 4 rows (owner, 21/11/2026: 3 rows, 42; 25/11/2026: "Cho phép kể hết ý chứ k ép xuống 3 dòng")
 PHOTO_KEYS = {"pick", "focus", "fit", "move", "tone", "depth", "start", "seconds", "enhance", "note", "line"}
@@ -460,6 +460,15 @@ def validate(data, name=None):
                 problems.append(f'{where}: "misuteri" must be an object on a "style": "misuteri" scene')
             else:
                 problems += unknown(scene["misuteri"], {"lead", "title", "ruby", "hold"}, where + ".misuteri")
+        if "fushi" in scene and scene["fushi"] is not None:
+            if data.get("style") != "fushi" or not isinstance(scene["fushi"], dict):
+                problems.append(f'{where}: "fushi" must be an object on a "style": "fushi" scene')
+            else:
+                problems += unknown(scene["fushi"], {"card"}, where + ".fushi")
+                fcard = scene["fushi"].get("card")
+                if fcard is not None:
+                    if not isinstance(fcard, dict) or not isinstance(fcard.get("rows"), list) or not fcard["rows"]:
+                        problems.append(f'{where}.fushi.card: must be an object with non-empty "rows" list')
         for key in ("label", "value", "evidence", "era"):
             problems += text_problem(scene.get(key), f'{where}: "{key}"', required=False)
         lines = scene.get("lines")
@@ -557,6 +566,7 @@ def validate(data, name=None):
 
 
 CINEMA_V5_FROM = "2026-12-31"
+CINEMA_V5_1_FROM = "2027-01-01"
 CINEMA_V5_ACTIVE_STYLES = ("magazine", "fushi", "misuteri", "chiri", "kotoba", "otona", "rekishi")
 TEN_CHANNEL_STYLES = ("magazine", "koshitsu", "kagaku", "jintai", "yasei", "ura", "fushi", "kiroku", "okane", "edo", "shoku", "jinja", "misuteri", "tabi", "2ch",
                       "kotoba", "otona", "showa_cinema")
@@ -1511,8 +1521,21 @@ def fushi_economy_problems(data, extra_caption=""):
         problems.append('Channel 5 "fushi" requires >= 3 concrete Yen / % / year economy numbers so scripts never degenerate into vague self-help')
     tot_c = len("".join(spoken))
     tot_m = _count_say_moras("".join(says))
-    if not (420 <= tot_c <= 560) or not (530 <= tot_m <= 710):
-        problems.append(f'Channel 5 "fushi" 63–73s BKT window requires 420–560 chars and 530–710 moras (got {tot_c} chars, {tot_m} moras)')
+    v5_1_f = d_str[:10] >= CINEMA_V5_1_FROM
+    max_c_f, max_m_f = (520, 660) if v5_1_f else (560, 710)
+    if not (420 <= tot_c <= max_c_f) or not (530 <= tot_m <= max_m_f):
+        problems.append(
+            f'Channel 5 "fushi" 61–69s BKT window requires 420–{max_c_f} chars and 530–{max_m_f} moras '
+            f'(got {tot_c} chars, {tot_m} moras)'
+        )
+    if v5_1_f and scenes:
+        sc0_lines = scenes[0].get("lines") or []
+        if sc0_lines:
+            l0_f = (sc0_lines[0] if isinstance(sc0_lines[0], str) else str(sc0_lines[0].get("text") or "")).strip()
+            if len(l0_f) > 28:
+                problems.append(
+                    f'scene 1, line 1: Channel 5 v5.1 cover hook must be <= 28 chars (~2.2s fast cover cut, never 4.5s drag; got {len(l0_f)} chars)'
+                )
     if data.get("stage") == "render":
         picks = [p for sc in scenes for p in picks_of(sc)]
         if len(picks) < 14:
@@ -2625,8 +2648,31 @@ def chiri_problems(data, extra_caption=""):
             )
         if len(CHIRI_METRIC_RE.findall(" ".join(ch_spoken))) < 3:
             problems.append('"chiri" v3.0 requires >= 3 concrete geographic/infrastructure numbers (e.g. 14キロ, 水深460メートル, 47都道府県, 40キロ)')
-        if extra_caption and not any(hc in extra_caption for hc in CHIRI_HOMETOWN_CTA):
-            problems.append('caption: "chiri" v3.0 caption.txt must ask a hometown/prefecture comment question (e.g. あなたの県では…？ / どちら派ですか？)')
+        if extra_caption:
+            v5_1_ch = isinstance(data.get("date"), str) and data["date"] >= CINEMA_V5_1_FROM and not data.get("trial")
+            if v5_1_ch and ch_scope_now == "world":
+                if "あなたの県" in extra_caption:
+                    problems.append(
+                        'caption: Channel 11 world-map ("scope": "world") forbids domestic copy-paste phrase "あなたの県" '
+                        '(ask a world/country/map question instead, e.g. どの国が一番意外でしたか？)'
+                    )
+                if not any(wc in extra_caption for wc in ("？", "?", "コメント", "教え", "どの国", "どれ", "知って")):
+                    problems.append('caption: Channel 11 world-map caption.txt must ask a world/country comment question')
+            elif not any(hc in extra_caption for hc in CHIRI_HOMETOWN_CTA):
+                problems.append('caption: "chiri" v3.0 caption.txt must ask a hometown/prefecture comment question (e.g. あなたの県では…？ / どちら派ですか？)')
+        if isinstance(data.get("date"), str) and data["date"] >= CINEMA_V5_1_FROM and not data.get("trial"):
+            if len(scenes) < 9:
+                problems.append(f'"chiri" v5.1 rapid map-beat lock requires >= 9 scenes (~5-6s/scene, 10-14 recommended; got {len(scenes)})')
+            m0_v51 = scenes[0].get("map") if isinstance(scenes[0].get("map"), dict) else {}
+            for l_i, ly in enumerate(m0_v51.get("layers") or (), 1):
+                dg = ly.get("drag") if isinstance(ly, dict) else None
+                if isinstance(dg, dict) and not dg.get("locked"):
+                    sp_dg = dg.get("span")
+                    if isinstance(sp_dg, list) and len(sp_dg) == 2 and float(sp_dg[0]) > 0.05:
+                        problems.append(
+                            f'scene 1, layer {l_i}: "chiri" v5.1 Frame-0 Motion lock requires opening drag.span[0] <= 0.05 '
+                            f'(zero 1.3s static map freeze; got {sp_dg[0]})'
+                        )
         if v4_1_chiri:
             if tot_chc > 530 or tot_chm > 670:
                 problems.append(
@@ -4133,12 +4179,19 @@ def kotoba_problems(data, extra_caption=""):
                     )
                 ot_polite = 0
                 ot_plain = 0
-                for t_ln in ot_spoken:
-                    nq = re.sub(r"[。！？!?」』）)\s]+$", "", re.sub(r"「[^」]*」", "", t_ln))
-                    if nq.endswith(("です", "ます", "ました", "でした", "ません", "ましょう", "ください", "でしょうか")):
-                        ot_polite += 1
-                    elif nq.endswith(("だ", "である", "だった", "のだ", "なのだ", "ない", "いい", "なる", "する", "いく", "くる", "れる", "せる", "える", "う", "く", "す", "つ", "む", "ぶ")):
-                        ot_plain += 1
+                for s_ot in scenes:
+                    for raw_ln_ot in (s_ot.get("lines") or []):
+                        t_ln = (raw_ln_ot if isinstance(raw_ln_ot, str) else str(raw_ln_ot.get("text") or "")).strip()
+                        # Cinema v5.1: allow natural 2-character spoken dialogue lines (`voice_role` or full quote 「…」) without triggering narrator register clash
+                        if isinstance(raw_ln_ot, dict) and raw_ln_ot.get("voice_role"):
+                            continue
+                        if t_ln.startswith(("「", "『")) and t_ln.endswith(("」", "』", "」。", "』。")):
+                            continue
+                        nq = re.sub(r"[。！？!?」』）)\s]+$", "", re.sub(r"「[^」]*」", "", t_ln))
+                        if nq.endswith(("です", "ます", "ました", "でした", "ません", "ましょう", "ください", "でしょうか")):
+                            ot_polite += 1
+                        elif nq.endswith(("だ", "である", "だった", "のだ", "なのだ", "ない", "いい", "なる", "する", "いく", "くる", "れる", "せる", "える", "う", "く", "す", "つ", "む", "ぶ")):
+                            ot_plain += 1
                 if ot_polite > 0 and ot_plain > 0:
                     problems.append(
                         f'"otona" v4.1 strict 文体統一 requires 100% single register across all lines '
@@ -4220,7 +4273,16 @@ def ai_fleet_problems(data):
 
     ai_cnt = sum(1 for p in picks if _is_ai_shot(p))
 
-    if st in AI_TIER_A_STYLES:
+    v5_1_ai = d_str[:10] >= CINEMA_V5_1_FROM
+    if st == "misuteri" and v5_1_ai:
+        # Cinema v5.1: Channel 10 supports real aerial/satellite Wikimedia/GSI photographs (including Scene 1 opener)
+        # alongside custom 9:16 dark-mystery AI art (>= 50% custom AI backbone).
+        if ai_cnt / len(picks) < 0.50:
+            problems.append(
+                f'"misuteri" v5.1 hybrid aerial+AI mystery requires >= 50% custom "file:" 9:16 shots '
+                f'(got {ai_cnt}/{len(picks)} = {ai_cnt * 100 // len(picks)}%)'
+            )
+    elif st in AI_TIER_A_STYLES:
         if ai_cnt < len(picks):
             problems.append(
                 f'"{st}" (Tier-A 100% AI storyboard channel) requires 100% custom "file:" 9:16 AI shots '
@@ -5074,6 +5136,7 @@ def load_story(path, pictures=None):
                        "scene_koshitsus": [s.get("koshitsu") for s in data["scenes"]],
                        "scene_rekishis": [s.get("rekishi") for s in data["scenes"]],
                        "scene_misuteris": [s.get("misuteri") for s in data["scenes"]],
+                       "scene_fushis": [s.get("fushi") for s in data["scenes"]],
                        "line_rubies": [tuple(str(ln.get("ruby") or "") if isinstance(ln, dict) else ""
                                              for ln in s["lines"]) for s in data["scenes"]],
                        "line_yellows": [tuple(bool(isinstance(ln, dict) and (ln.get("yellow") or ln.get("strong")))
@@ -5210,6 +5273,30 @@ def review_warnings(data):
     return said
 
 
+def caption_v51_problems(cap_text, data=None):
+    """Cinema v5.1 native TikTok Japan caption gate (active from 2027-01-01):
+    blocks internal filename bot-leaks (`credits.txt`), caps hashtags at 4-6 focused Japanese tags,
+    and prevents cross-channel template copy-paste bugs."""
+    found = []
+    txt = cap_text or ""
+    if "credits.txt" in txt.lower():
+        found.append(
+            "caption: Cinema v5.1 bans leaking internal filename 'credits.txt' in public TikTok captions "
+            "(write clean native Japanese attribution like '画像出典: イメージ画像・公的資料より作成')"
+        )
+    tags = re.findall(r"#[^\s#]+", txt)
+    if len(tags) > 6:
+        found.append(f"caption: Cinema v5.1 caps hashtags at 4–6 focused Japanese search tags (got {len(tags)})")
+    if isinstance(data, dict) and data.get("style") == "chiri":
+        scope = str((data.get("chiri") if isinstance(data.get("chiri"), dict) else {}).get("scope") or "").strip().lower()
+        if scope == "world" and "あなたの県" in txt:
+            found.append(
+                "caption: Channel 11 world-map caption contains domestic phrase 'あなたの県' "
+                "(replace with a world/country/map comment question)"
+            )
+    return found
+
+
 def caption_hashtag_problems(cap_text):
     """Ban #shorts and zero-search frame-seal hashtags (e.g. #皇室の物語, #原材料チェック, #神社の作法) in posting captions."""
     found = []
@@ -5254,6 +5341,8 @@ def main():
             problems += [f"{caption}: {p}" for p in kotoba_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in chiri_problems(data, extra_caption=cap_text) if p.startswith("caption:")]
             problems += [f"{caption}: {p}" for p in caption_hashtag_problems(cap_text)]
+            if data["date"] >= CINEMA_V5_1_FROM:
+                problems += [f"{caption}: {p}" for p in caption_v51_problems(cap_text, data)]
         if problems:
             sys.exit("error: " + "\n  - ".join([f"{len(problems)} caption problem(s):"] + problems))
         print(f"{caption}: OK")

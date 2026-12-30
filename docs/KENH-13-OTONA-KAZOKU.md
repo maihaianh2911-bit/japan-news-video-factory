@@ -1,15 +1,12 @@
-# KÊNH 13 (`style: "otona"` — `Cinema v5.0`) — Điện Ảnh Tả Thực 35mm Gia Đình, Vợ Chồng Lâu Năm & Cha Mẹ – Con Cái Trưởng Thành Nhật Bản (`大人の家族と人生の知恵` · `@reiwa_gokazoku`)
+# KÊNH 13 (`style: "otona"` — `Cinema v5.1`) — Điện Ảnh Tả Thực 35mm Sáng Ấm Gia Đình, Vợ Chồng Lâu Năm & Cha Mẹ – Con Cái Nhật Bản (`大人の家族と人生の知恵` · `@reiwa_gokazoku`)
 
 > [!IMPORTANT]
-> **Trạng thái Khóa Cứng `Cinema v5.0` (`29/12/2026` — `KENH-13-OTONA-KAZOKU` · Điện Ảnh Tả Thực `35mm` Gia Đình & Cha Mẹ – Con Cái Nhật Bản · Camera `warpAffine` Mượt `0` Lắc `breath`, `0` Giật Phụ Đề):**
-> 1. **Định vị Đề Tài Chạm Trái Tim Tệp `40–75+` (`実家・親子・熟年夫婦・家族の転機`)**:
->    - Khác hẳn Kênh 12 (`kotoba` — trang sách mở + anime màu nước chữa lành tâm lý cá nhân/công sở), Kênh 13 là **Điện Ảnh Nhiếp Ảnh Tả Thực 35mm (`Leica 50mm f/1.4 · Kodak Portra 400 · v3.2-deplastic`)** chuyên sâu về **Con cái trưởng thành về thăm cha mẹ già (`帰省・実家`), Tình nghĩa không lời của vợ chồng lâu năm (`熟年夫婦の絆`), Bước ngoặt gia đình khi con ra riêng / cha mẹ nghỉ hưu & Khoảng cách ấm áp tuổi `50+`** (`0%` hẹn hò yêu đương trẻ con `恋愛心理 / モテテク`).
-> 2. **Chuyển Động Camera Mượt Tuyệt Đối & Giao Diện Washi 3 Pha Tinh Tế (`news/kotoba.py`)**:
->    - **Zero `breath` wobble · Zero cut blink · Zero subtitle bounce**: Chuyển toàn bộ khung hình `9:16` sang nội suy 1 lượt `cv2.warpAffine` mượt êm như máy quay điện ảnh trên dolly, tắt hoàn toàn hiệu ứng lắc `handheld_breath` và khóa cứng tọa độ phụ đề Mincho (`0.0px` nảy dọc).
->    - **3 Pha Thẻ Giấy Washi Trắng Ngà Chính Tâm `cx = 540` (`x = 172..908 < 920`)**:
->      - **Cảnh 1 & `cover.jpg`**: Thẻ Washi Đỉnh `masthead` (`1–28` chữ, `y = 194..388`) tự mờ sạch sau Cảnh 1 để nhường trọn không gian cho ánh sáng ngôi nhà Nhật.
->      - **Thân bài (`Scenes 2..N`)**: Phụ đề nổi `ShipporiMinchoB1-ExtraBold` `58px` viền đen sâu `#0a0d14` + điểm nhấn Vàng Văn Học `#f4c87a`.
->      - **Cảnh Kết**: Pill Washi Chốt Hạ Đáy `kicker` (`6–26` chữ tại `y = 1374`) đồng bộ 1:1 với câu đúc kết sắc gọn cuối bài (`ピーク切り`) kích thích lượt bấm **Save (`保存`)** tối đa.
+> **Trạng thái Khóa Cứng `Cinema v5.1` (`31/12/2026` — `KENH-13-OTONA-KAZOKU` · PA1 Vá Lỗi Chồng 3 Khối Chữ Cảnh 1 + Màu Phim Kodak Portra Sáng Ấm + Hỗ Trợ Hội Thoại 2 Giọng Vợ–Chồng):**
+> 1. **Tín hiệu thực chiến cực sáng từ `#439`**: Dù dính lỗi code chồng 3 khối chữ ở giây `0.0s`, `#439` vẫn đạt tỷ lệ tim **4.5% (`5❤️ / 111 views`)** — chứng minh đề tài gia đình/vợ chồng chạm trúng tim tệp khán giả Nhật! `Cinema v5.1` giữ nguyên **1 vỏ nhận diện duy nhất `otona` 35mm** và vá sạch 4 điểm nghẽn:
+>    - **Vá triệt để lỗi code Cảnh 1 (`news/kotoba.py`)**: Pill Washi Đáy (`kicker`) nay **CHỈ hiện duy nhất ở Cảnh Kết**, tuyệt đối không chồng lên Cảnh 1 nữa! Khung `0.0s` chỉ còn 2 khối sạch sẽ: Thẻ Washi Đỉnh cỡ lớn **`58px`** (`x = 128..912`) + Phụ đề rõ nét.
+>    - **Màu phim Kodak Portra 35mm Sáng Ấm (`Brightness 1.07`, `Color 1.06`, xóa màn đen đỉnh, giảm màn tối đáy `148 -> 92`)**: Không còn `16/16` khung nâu tối u ám — ánh nắng chiều, căn bếp sáng, gương mặt ấm áp giữ mắt người xem trên feed di động.
+>    - **Hỗ trợ mới Hội Thoại 2 Vai Vợ–Chồng (`"voice_role": "wife"` / `"aivis:まお/おちつき"` + `"husband"` / `VOICEVOX:青山龍星`)**: Lấy cảm hứng từ video gia đình `828K` views trong 3 ngày (`@LV1-2-3`), cho phép lồng 2–4 câu thoại đời thực giữa vợ và chồng ngay trong cùng 1 vỏ `otona` (hệ thống tự miễn lỗi `文体統一` cho các dòng thoại có `voice_role` hoặc `「…」`, và GitHub Actions tự bật AivisSpeech khi kịch bản có `voice_role: "aivis:..."`).
+>    - **Broadcast Audio `-14.5 LUFS` & Caption Sạch**: BGM `-35.5 LUFS` cắt Vocal Pocket EQ (`0%` nhiễu nền). Caption `4–6` hashtag + câu hỏi tương tác, **CẤM `credits.txt`**!
 
 ---
 
@@ -28,9 +25,9 @@
 | Hạng mục | Chuẩn khóa cứng `Cinema v5.0` |
 | --- | --- |
 | **Tài khoản & Khung** | `@reiwa_gokazoku` · `"style": "otona"` · `1080×1920 @ 30fps` · `100%` `file:` ảnh tả thực `35mm` gia đình Nhật `9:16` (`>= 15` cú cắt mượt `push-in`, `pull-back`, `pan-right`, `pan-left`; **cấm** `punch-in` và **cấm** `cut: "zoom" / "flash"`). |
-| **Thẻ Washi `masthead` & `kicker`** | `"masthead"`: `1–2` dòng (`1–28` ký tự không tính `\n`) · `"kicker"`: `6–26` ký tự châm ngôn đúc kết hiện trên Pill Washi đáy. |
-| **Giọng đọc & Nhạc nền** | `VOICEVOX:青山龍星` · `"pace": {"speed": 1.13, "line_pause": 0.24, "scene_pause": 0.40}` (khung cho phép `speed: 1.09–1.18`) · `"voice": 2.4` · BGM `stories/media/music/kotoba-modern-rhodes.mp3` hoặc `bach-prelude-c-warm.mp3` (`"volume": 0.24–0.28`, trần cứng `<= 0.34`). |
-| **Văn thể & Thời lượng** | `>= 6` scenes, `>= 14–16` câu ngắn `<= 38` chữ, **thống nhất `100%` một văn thể (`文体統一`: toàn bộ `常体` hoặc toàn bộ `です・ます`, cấm trộn lẫn)**, tổng **`435 – 525` chữ (`545 – 655` mora `"say"` thuần kana) = `64 – 72 giây`**. Câu cuối khép bằng mệnh đề khẳng định sắc nét (`ピーク切り`), câu hỏi thảo luận đặt ở `caption.txt`. |
+| **Thẻ Washi `masthead` & `kicker`** | `"masthead"`: `1–2` dòng (`1–28` ký tự, chữ `58px` x=`128..912`, **chỉ Cảnh 1**) · `"kicker"`: `6–26` ký tự châm ngôn đúc kết (**CHỈ hiện trên Pill Washi đáy ở Cảnh Kết**!). |
+| **Giọng đọc, 2-Vai & Nhạc nền** | `VOICEVOX:青山龍星` (`speed: 1.13, line_pause: 0.24, scene_pause: 0.40`, Broadcast `-14.5 LUFS`) + tùy chọn hội thoại 2 vai (`"voice_role": "wife"` / `"aivis:まお/おちつき"` cho lời vợ, `"husband"` cho lời chồng) · BGM `kotoba-modern-rhodes.mp3` (`"volume": 0.24`, `-35.5 LUFS`). |
+| **Văn thể, Ánh sáng & Caption** | `>= 6` scenes, `>= 14–16` câu ngắn `<= 38` chữ, ảnh sáng ấm tự nhiên (không tối u ám, preflight chặn `>50%` ảnh tối `<36 luma`), tổng **`420 – 515` chữ (`530 – 645` mora) = `61 – 69s`**. Caption `4–6` hashtag + câu hỏi tương tác, **CẤM `credits.txt`**. |
 
 ---
 

@@ -1,13 +1,12 @@
-# KÊNH 14 (`style: "chiri"`, `scope: "japan"` — `Cinema v5.0`) — Bí Ẩn Bản Đồ Vệ Tinh 47 Tỉnh Thành, Kéo Tỉnh Đè So Diện Tích Thật & Nghịch Lý Eo Biển Nhật Bản (`日本の地図ミステリー` · `@inochi_no_ketsudan`)
+# KÊNH 14 (`style: "chiri"`, `scope: "japan"` — `Cinema v5.1`) — Bí Ẩn Bản Đồ Vệ Tinh 47 Tỉnh Thành, Kéo Tỉnh Đè So Diện Tích Thật & Nghịch Lý Eo Biển Nhật Bản (`日本の地図ミステリー` · `@inochi_no_ketsudan`)
 
 > [!IMPORTANT]
-> **Trạng thái Khóa Cứng `Cinema v5.0` (`29/12/2026` — `KENH-14-NIHON-CHIRI` · Chuẩn 1:1 `@nekosukizugi` `522.4K` Views · Vệ Tinh Tối GSI + Kéo Tỉnh 3D `drag` Ở `1.5s` + Thẻ Kính Mờ `glass_cards` · `0%` Ảnh Vuông Wikipedia Che Bản Đồ):**
-> 1. **Nâng cấp 100% lên Giao Diện Bản Đồ Vệ Tinh Đêm Sâu `@nekosukizugi` (`news/chiri.py`, `chiri.theme: "nekosuki"`)**:
->    - **Nền Vệ Tinh Tối GSI + Biển Đêm Sâu + Polygon Tỉnh Nổi Khối 3D Phát Sáng (`news/data/japan_prefs.json.gz`)**: Đường bờ biển và ranh giới 47 tỉnh thành (`県境線`) sắc nét ngay trong `0.1s`.
->    - **Kéo Tỉnh Đè Trực Tiếp So Diện Tích / Tách Ghép Vùng Ở Giây `1.5s` (`layers[*].drag` + `"zoom_curve": "hook_slam"`)**: Ví dụ kéo nguyên tỉnh Iwate (`15,275km²`) trượt đè nuốt trọn cả thủ đô Tokyo + Kanagawa + Saitama + Chiba (`1都3県 = 13,565km²`), khóa `"locked": true` qua các cảnh tiếp theo không bao giờ nhảy giật lùi!
->    - **`0%` Ảnh Chụp Vuông Wikipedia (`photo` Bị Cấm Cứng Trong `chiri_problems`)**: Xóa sổ hoàn toàn kiểu thẻ ảnh chữ nhật `inset_photo_card` cũ che khuất bản đồ; thay `100%` bằng **Thẻ kính mờ `glass_cards` + Đường tuyến `routes`/`arrows` + Mặt cắt địa hình `cross_section` (đối chiếu `東京タワー 333m`)**.
->    - **Tiêu đề Đỉnh 2 Dòng `masthead` Tự Ẩn Sau Cảnh 1**: Mở thoáng toàn bộ bản đồ từ Cảnh 2 trở đi; phụ đề `60px` Trắng + Vàng `#ffe618` căn chính tâm `CHIRI_SAFE_CX = 540` (`x = 172..908 < 920`) nét `100%` từ Frame 0 + Seamless Loop cuối video.
-> 2. **Nhịp Câu Ngắn Gãy Gọn Chuẩn Thuyết Minh Bản Đồ**: Câu gọn sắc (mục tiêu `<= 32` chữ, trần cứng `<= 46` chữ, bắt buộc `>= 2` câu phanh nhịp `<= 25` chữ trước khi chuyển lớp bản đồ / bung `glass_cards` hoặc `cross_section`), giọng `VOICEVOX:青山龍星` `1.15x` + BGM `chiri-pulse-discovery.mp3`.
+> **Trạng thái Khóa Cứng `Cinema v5.1` (`31/12/2026` — `KENH-14-NIHON-CHIRI` · Chuyển Động Bản Đồ Ngay `0.0s` + Nhịp Cắt `10–14` Cảnh + Mặt Cắt `cross_section` Tự Chú Thích Đỉnh/Đáy):**
+> 1. **1 Vỏ Nhận Diện Duy Nhất `chiri` Japan Satellite (`news/chiri.py`, `theme: "nekosuki"`) — Vá Đứt 3 Lỗi Giảm Retention Từ `#440`**:
+>    - **Diệt đứng hình `0.0–1.3s`**: Renderer kẹp `drag.span[0] <= 0.02` ở Cảnh 1 (và validator chặn `drag.span[0] > 0.05` từ `2027-01-01`), đảm bảo tỉnh nổi 3D bắt đầu nhấc & trượt ngay khoảnh khắc video mở lên (`0.0s`)! Đặt tâm camera Cảnh 1 sao cho đỉnh tỉnh không bị chữ `masthead` đè lên.
+>    - **Mật độ chuyển cảnh nhanh (`>= 9` cảnh bắt buộc, khuyến nghị `10–14` cảnh mỗi `~4.5–5.5s`)**: Chặn tụt người xem ở giữa video. Đa dạng hóa đề tài trong đúng 1 vỏ K14: *Kéo tỉnh đè so diện tích*, *Giả thuyết `もしも〇〇県だけ`*, *Đố địa lý loại trừ 47 tỉnh*, *Nghịch lý eo biển `cross_section`*.
+>    - **Mặt cắt `cross_section` không bao giờ trống trơn**: Tự động in mốc `海面 0m` và `最高標高 / 最深 ...m` ngay cả khi script chỉ truyền `points`, không bao giờ xuất tam giác xám không chữ.
+>    - **Broadcast Audio `-14.5 LUFS` & Caption Sạch**: BGM `chiri-pulse-discovery.mp3` `-35.0 LUFS` kèm Vocal Pocket EQ. Caption hỏi quê quán cuốn cả 47 tỉnh (kể cả 8 tỉnh `海なし県`), `4–6` hashtag, **CẤM `credits.txt`**!
 
 ---
 
@@ -27,7 +26,7 @@
 | --- | --- |
 | **Tài khoản & Khung** | `@inochi_no_ketsudan` · `"style": "chiri"` · `"kicker": "日本の地図ミステリー"` · `"chiri": {"theme": "nekosuki", "canvases": {..., "source": "gsi"}, "polygons": {...}}` · `"fx": {"motion": true, "depth": false, "text": true, "enhance": true}`. |
 | **Cấm `photo` & Khóa `masthead`** | **`0` phần tử `"photo"`** trong mọi scene. `"masthead"` bắt buộc đúng **2 dòng, mỗi dòng `<= 17` chữ** (`x < 908`), tự tắt sau Cảnh 1. Không dùng ký tự emoji thô (`⚡/⚠`) trong nhãn bản đồ để tránh ô vuông tofu. |
-| **Kịch bản, Giọng đọc & BGM** | `>= 7` cảnh (`100%` cảnh có `map` sống), `>= 14` câu gọn (mục tiêu `<= 32` chữ, trần cứng `<= 46` chữ, `>= 2` câu phanh `<= 25` chữ), `>= 3` số liệu địa lý thật, `100%` `"say"` thuần kana chuẩn địa danh NHK (`伊方町→いかたちょう`, `海釜→かいふ`, `豊予海峡→ほうよかいきょう`), tổng **`440 – 530` chữ (`550 – 670` mora) = `63 – 72s`**. `VOICEVOX:青山龍星` `speed: 1.15` (`line_pause: 0.18–0.20, scene_pause: 0.24–0.34`) + BGM `chiri-pulse-discovery.mp3` (`volume: 0.25–0.28`). |
+| **Kịch bản, Giọng đọc & Caption** | **`>= 9` cảnh** (`10–14` khuyến nghị, `100%` cảnh có `map` sống; Cảnh 1 bắt buộc `drag.span[0] <= 0.05`), `>= 14` câu gọn (`<= 32` chữ mục tiêu, `>= 2` câu phanh `<= 25` chữ), `>= 3` số liệu địa lý thật, tổng **`440 – 530` chữ (`550 – 670` mora) = `61 – 70s`**. `VOICEVOX:青山龍星` `1.15x` + BGM `chiri-pulse-discovery.mp3` (Broadcast `-14.5 LUFS`). Caption `4–6` hashtag + hỏi quê quán cả 47 tỉnh, **CẤM `credits.txt`**. |
 | **Tường lửa Chống Đụng K11** | Kênh 14 độc quyền **Bản đồ Nội địa 47 Tỉnh thành, Eo biển, Đèo núi & Hạ tầng Nhật Bản** (`0%` bản đồ các nước Âu/Mỹ/Phi thuộc Kênh 11 `KENH-11-SEKAI-CHIRI`). Câu kết mở rộng cho cả 47 tỉnh thành (bao gồm 8 tỉnh nội lục `海なし県`). |
 
 ---
@@ -74,7 +73,7 @@
           {
             "poly": "iwate",
             "fill": 196,
-            "drag": { "from": [141.35, 39.6], "to": [139.82, 35.72], "span": [0.22, 0.78], "ghost": true }
+            "drag": { "from": [141.35, 39.6], "to": [139.82, 35.72], "span": [0.00, 0.72], "ghost": true }
           }
         ]
       },
