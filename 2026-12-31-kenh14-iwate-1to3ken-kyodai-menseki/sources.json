@@ -1,0 +1,228 @@
+{
+  "demo": false,
+  "duration_seconds": 66.72,
+  "release": {
+    "url": "",
+    "published": "2026-12-31",
+    "publisher": "国土地理院 全国都道府県市区町村別面積調（岩手県 15,275km² ・ 1都3県合計 13,565km² ・ 四国4県合計 18,803km²）",
+    "title": "岩手県の広さは実は「1都3県」よりデカい！？東京・神奈川・埼玉・千葉がたった1県に丸ごと収まる衝撃の地図ミステリー"
+  },
+  "photos": [],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "chiri-pulse-discovery.mp3",
+    "page": "",
+    "creator": "Title: Map Discovery Kalimba Pulse (Original Procedural Synthesis)",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "岩手県の面積は、実は首都圏の1都3県をすべて合わせたより広いのです。",
+        "そのまま関東の上に重ねてみましょう。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "いわてけんのめんせきは、じつはしゅとけんのいっとさんけんをすべてあわせたよりひろいのです。",
+        "そのままかんとうのうえにかさねてみましょう。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "東京・神奈川・埼玉・千葉の4つが、たった1つの県に丸ごと収まります。",
+        "東京都だけなら約7個分もの広さです。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "とうきょう、かながわ、さいたま、ちばのよっつが、たったひとつのけんにまるごとおさまります。",
+        "とうきょうとだけならやくななこぶんものひろさです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "1都3県には日本の約3割にあたる3700万人が暮らしています。",
+        "一方、岩手県の人口は約115万人しかいません。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "いっとさんけんにはにほんのやくさんわりにあたるさんぜんななひゃくまんにんがくらしています。",
+        "いっぽう、いわてけんのじんこうはやくひゃくじゅうごまんにんしかいません。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "移動の距離も桁違いです。",
+        "東北新幹線で走っても、同じ岩手県を抜けるだけで1時間以上かかります。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "いどうのきょりもけたちがいです。",
+        "とうほくしんかんせんではしっても、おなじいわてけんをぬけるだけでいちじかんいじょうかかります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "なぜこれほど巨大な県が生まれたのでしょうか。",
+        "県土の約8割を標高2038メートルの岩手山や険しい北上高地が占めているからです。",
+        "山が深すぎて細かく県を分けられなかったのです。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "なぜこれほどきょだいなけんがうまれたのでしょうか。",
+        "けんどのやくはちわりをひょうこうにせんさんじゅうはちメートルのいわてさんやけわしいきたかみこうちがしめているからです。",
+        "やまがふかすぎてこまかくけんをわけられなかったのです。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "さらに岩手県を西日本の四国4県の上に並べてみましょう。",
+        "たった1県で、四国全体の8割以上に匹敵するサイズがあります。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "さらにいわてけんをにしにほんのしこくよんけんのうえにならべてみましょう。",
+        "たったいっけんで、しこくぜんたいのはちわりいじょうにひってきするサイズがあります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "盛岡から三陸の宮古へ行くだけでも、車で約2時間の山越えになります。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "もりおかからさんりくのみやこへいくだけでも、くるまでやくにじかんのやまごえになります。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    },
+    {
+      "label": "ニュース",
+      "headline": "",
+      "lines": [
+        "北海道に次ぐ全国第2位の面積は、まさに本州の怪物県です。",
+        "47都道府県の皆さんの地元では、端から端まで車で何時間かかりますか。"
+      ],
+      "visual": "document",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ほっかいどうにつぐぜんこくだいにいのめんせきは、まさにほんしゅうのかいぶつけんです。",
+        "よんじゅうななとどうふけんのみなさんのじもとでは、はしからはしまでくるまでなんじかんかかりますか。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": null,
+      "image_urls": []
+    }
+  ]
+}
