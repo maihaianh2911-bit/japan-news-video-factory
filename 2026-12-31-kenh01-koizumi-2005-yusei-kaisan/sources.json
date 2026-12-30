@@ -1,0 +1,337 @@
+{
+  "demo": false,
+  "duration_seconds": 73.89,
+  "release": {
+    "url": "",
+    "published": "2026-12-31",
+    "publisher": "首相官邸アーカイブ・衆議院議事録（平成17年8月8日 郵政解散・第44回衆議院議員総選挙）",
+    "title": "「自民党をぶっ壊す！」反対する味方の大臣までその場で罷免した小泉純一郎・2005年郵政解散の決断"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Junichiro_Koizumi_20010426.jpg",
+      "title": "Junichiro Koizumi 20010426.jpg",
+      "creator": "内閣官房内閣広報室",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Chamber_of_the_House_of_Representatives_of_Japan.jpg",
+      "title": "Chamber of the House of Representatives of Japan.jpg",
+      "creator": "Kimtaro",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Junichiro_Koizumi,_Brasilia,_September_2004.jpg",
+      "title": "Junichiro Koizumi, Brasilia, September 2004.jpg",
+      "creator": "Roberto Barroso/ABr",
+      "license": "CC BY 3.0 br",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Junichiro_Koizumi_20010426_(cropped).jpg",
+      "title": "Junichiro Koizumi 20010426 (cropped).jpg",
+      "creator": "内閣官房内閣広報室",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Junichir%C5%8D_Koizumi_Cabinet_20010426.jpg",
+      "title": "Junichirō Koizumi Cabinet 20010426.jpg",
+      "creator": "内閣官房内閣広報室",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Guide03_03.jpg",
+      "title": "Guide03 03.jpg",
+      "creator": "内閣官房内閣広報室",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:National_Diet_Building_-_Tokyo,_Japan_-_DSC06736.JPG",
+      "title": "National Diet Building - Tokyo, Japan - DSC06736.JPG",
+      "creator": "Daderot",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Junichiro_Koizumi_2010.jpg",
+      "title": "Junichiro Koizumi 2010.jpg",
+      "creator": "Fabio Rodrigues Pozzebom",
+      "license": "CC BY 3.0 br",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kantei_PM_Japan_Residence.jpg",
+      "title": "Kantei PM Japan Residence.jpg",
+      "creator": "内閣官房内閣広報室",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Guide02_11.jpg",
+      "title": "Guide02 11.jpg",
+      "creator": "内閣官房内閣広報室",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Japan_Post.jpg",
+      "title": "Japan Post.jpg",
+      "creator": "Ons",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Tsutomu_Takebe_2001.jpg",
+      "title": "Official portrait of Tsutomu Takebe 2001.jpg",
+      "creator": "内閣官房内閣広報室",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:9%E6%9C%8811%E6%97%A5(%E6%97%A5)_%E8%A1%86%E8%AD%B0%E9%99%A2%E8%AD%B0%E5%93%A1%E9%81%B8%E6%8C%99_(44298375).jpg",
+      "title": "9月11日(日) 衆議院議員選挙 (44298375).jpg",
+      "creator": "Photocapy",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%9B%BD%E4%BC%9A%E8%AD%B0%E4%BA%8B%E5%A0%82_%E8%A1%86%E8%AD%B0%E9%99%A2%E8%AD%B0%E5%A0%B4-1.jpg",
+      "title": "国会議事堂 衆議院議場-1.jpg",
+      "creator": "DS80s at Japanese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Koizumi_2010_cropped_(2).jpg",
+      "title": "Koizumi 2010 cropped (2).jpg",
+      "creator": "Fabio Rodrigues Pozzebom/ABr",
+      "license": "CC BY 3.0 br",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Koizumi_2010_cropped.png",
+      "title": "Koizumi 2010 cropped.png",
+      "creator": "Fabio Rodrigues Pozzebom/ABr",
+      "license": "CC BY 3.0 br",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "owner-flute-1-long.mp3",
+    "page": "",
+    "creator": "提供音源",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "ニュース",
+      "headline": "参議院で郵政法案が否決され\n反対派が勝利を確信した午後",
+      "lines": [
+        "郵政法案が否決された日、反対派は小泉純一郎の敗北を確信して歓声を上げた。",
+        "2005年8月8日、与党の造反で法案は17票差で葬られた。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "ゆうせいほうあんがひけつされたひ、はんたいははこいずみじゅんいちろうのはいぼくをかくしんしてかんせいをあげた。",
+        "にせんごねんはちがつようか、よとうのぞうはんでほうあんはじゅうななひょうさでほうむられた。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "第87代首相・小泉純一郎（2005年8月8日）",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Junichiro_Koizumi_20010426.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Junichiro_Koizumi_20010426.jpg",
+        "https://commons.wikimedia.org/wiki/File:Chamber_of_the_House_of_Representatives_of_Japan.jpg"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "自らの政党に刃を向けた\n前代未聞の宣戦布告",
+      "lines": [
+        "だが小泉は一歩も引かず、かねて宣言していた切り札を抜いた。",
+        "「郵政民営化に反対なら、この小泉が自民党をぶっ壊す！」"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "だがこいずみはいっぽもひかず、かねてせんげんしていたきりふだをぬいた。",
+        "ゆうせいみんえいかにはんたいなら、このこいずみがじみんとうをぶっこわす！"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "総理大臣官邸・緊迫の臨時閣議",
+      "quotes": [
+        1
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Junichiro_Koizumi,_Brasilia,_September_2004.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Junichiro_Koizumi,_Brasilia,_September_2004.jpg",
+        "https://commons.wikimedia.org/wiki/File:Junichiro_Koizumi_20010426_(cropped).jpg"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "解散書類への署名を拒んだ\n閣僚たちの徹底抗戦",
+      "lines": [
+        "その夜、小泉は衆議院の解散を決断し、全閣僚に署名を求めた。",
+        "ところが島村農水大臣らが徹底抗戦し、署名を拒否したのである。",
+        "憲法上、大臣全員の署名がなければ解散はできない。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そのよる、こいずみはしゅうぎいんのかいさんをけつだんし、ぜんかくりょうにしょめいをもとめた。",
+        "ところがしまむらのうすいだいじんらがてっていこうせんし、しょめいをきょひしたのである。",
+        "けんぽうじょう、だいじんぜんいんのしょめいがなければかいさんはできない。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "平成17年8月8日夜・解散詔書",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Junichir%C5%8D_Koizumi_Cabinet_20010426.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Junichir%C5%8D_Koizumi_Cabinet_20010426.jpg",
+        "https://commons.wikimedia.org/wiki/File:Guide03_03.jpg",
+        "https://commons.wikimedia.org/wiki/File:National_Diet_Building_-_Tokyo,_Japan_-_DSC06736.JPG"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "反対大臣をその場で罷免し\n自ら兼任して署名した夜",
+      "lines": [
+        "官邸が凍りつく中、小泉は迷わず島村大臣をその場で罷免した。",
+        "さらに自ら大臣を兼任して二役分の署名を行い、解散を断行した。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "かんていがこおりつくなか、こいずみはまよわずしまむらだいじんをそのばでひめんした。",
+        "さらにみずからだいじんをけんにんしてふたやくぶんのしょめいをおこない、かいさんをだんこうした。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "官邸の密室・憲法68条の強権",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Junichiro_Koizumi_2010.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Junichiro_Koizumi_2010.jpg",
+        "https://commons.wikimedia.org/wiki/File:Kantei_PM_Japan_Residence.jpg"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "造反議員37人の選挙区へ\n容赦なく放たれた対立候補",
+      "lines": [
+        "会見に立った小泉は、テレビの向こうの国民へ真っ直ぐ問いかけた。",
+        "「郵便局は役人がいいのか民間がいいのか、国民に直接問いたい！」",
+        "反対した37人の造反議員を公認せず、すべての選挙区に対立候補を送り込んだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "かいけんにたったこいずみは、テレビのむこうのこくみんへまっすぐといかけた。",
+        "ゆうびんきょくはやくにんがいいのかみんかんがいいのか、こくみんにちょくせつといたい！",
+        "はんたいしたさんじゅうななにんのぞうはんぎいんをこうにんせず、すべてのせんきょくにたいりつこうほをおくりこんだ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "2005年8月・国民への直球勝負",
+      "quotes": [
+        1
+      ],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Guide02_11.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Guide02_11.jpg",
+        "https://commons.wikimedia.org/wiki/File:Japan_Post.jpg",
+        "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Tsutomu_Takebe_2001.jpg"
+      ]
+    },
+    {
+      "label": "ニュース",
+      "headline": "歴史的296議席の圧勝と\n翌年の潔い退陣",
+      "lines": [
+        "苦戦の予想を覆し、投票率は67パーセントへ急上昇した。",
+        "9月11日、自民党は単独で296議席を獲得し、歴史的な圧勝を収める。",
+        "法案成立後、小泉は権力に固執せず翌年9月に潔く官邸を去った。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "くせんのよそうをくつがえし、とうひょうりつはろくじゅうななパーセントへきゅうじょうしょうした。",
+        "くがつじゅういちにち、じみんとうはたんどくでにひゃくきゅうじゅうろくぎせきをかくとくし、れきしてきなあっしょうをおさめる。",
+        "ほうあんせいりつご、こいずみはけんりょくにこしつせずよくねんくがつにいさぎよくかんていをさった。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "2005年9月11日・第44回総選挙",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:9%E6%9C%8811%E6%97%A5(%E6%97%A5)_%E8%A1%86%E8%AD%B0%E9%99%A2%E8%AD%B0%E5%93%A1%E9%81%B8%E6%8C%99_(44298375).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:9%E6%9C%8811%E6%97%A5(%E6%97%A5)_%E8%A1%86%E8%AD%B0%E9%99%A2%E8%AD%B0%E5%93%A1%E9%81%B8%E6%8C%99_(44298375).jpg",
+        "https://commons.wikimedia.org/wiki/File:%E5%9B%BD%E4%BC%9A%E8%AD%B0%E4%BA%8B%E5%A0%82_%E8%A1%86%E8%AD%B0%E9%99%A2%E8%AD%B0%E5%A0%B4-1.jpg",
+        "https://commons.wikimedia.org/wiki/File:Koizumi_2010_cropped_(2).jpg",
+        "https://commons.wikimedia.org/wiki/File:Koizumi_2010_cropped.png"
+      ]
+    }
+  ]
+}
