@@ -97,14 +97,6 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Kumamoto_Castle_oldphoto_1874.jpg",
-      "title": "Kumamoto Castle oldphoto 1874.jpg",
-      "creator": "Tomishige Rihei",
-      "license": "Public domain",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
       "page": "https://commons.wikimedia.org/wiki/File:Kirino_toshiaki.jpg",
       "title": "Kirino toshiaki.jpg",
       "creator": "Utagawa Kunisada III",
@@ -217,14 +209,6 @@
       "edits": "Cropped and animated for the vertical frame"
     },
     {
-      "page": "https://commons.wikimedia.org/wiki/File:Steam-Locomotive-on-the-coast-in-Yokohama-1874-Utagawa-Hiroshige-III.png",
-      "title": "Steam-Locomotive-on-the-coast-in-Yokohama-1874-Utagawa-Hiroshige-III.png",
-      "creator": "Utagawa Hiroshige III",
-      "license": "Public domain",
-      "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
       "page": "https://commons.wikimedia.org/wiki/File:Commanders_of_the_Kumamoto_garrison.jpg",
       "title": "Commanders of the Kumamoto garrison.jpg",
       "creator": "富重利平",
@@ -270,14 +254,6 @@
       "creator": "Unknown authorUnknown author",
       "license": "Public domain",
       "license_url": "",
-      "edits": "Cropped and animated for the vertical frame"
-    },
-    {
-      "page": "https://commons.wikimedia.org/wiki/File:1974_Japan_Sakurajima.jpg",
-      "title": "1974 Japan Sakurajima.jpg",
-      "creator": "No machine-readable author provided. Roger McLassus 1951 assumed (based on copyright claims).",
-      "license": "CC BY-SA 3.0",
-      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
       "edits": "Cropped and animated for the vertical frame"
     },
     {
@@ -436,7 +412,7 @@
         "彼らの最初の目標は、九州鎮圧の拠点である熊本鎮台、すなわち熊本城を一気に踏み潰すことだった。",
         "薩摩軍が携えた大砲と食糧はわずか数週間分に過ぎず、短期決戦だけが唯一の勝機だった。"
       ],
-      "visual": "photo",
+      "visual": "document",
       "value": "",
       "evidence": "",
       "say": [
@@ -453,10 +429,8 @@
       "sounds": [],
       "posts": [],
       "voice_roles": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Kumamoto_Castle_oldphoto_1874.jpg",
-      "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Kumamoto_Castle_oldphoto_1874.jpg"
-      ]
+      "image_url": null,
+      "image_urls": []
     },
     {
       "label": "第二章",
@@ -564,7 +538,7 @@
         "政府は全国に張り巡らせた電信網で即座に指令を飛ばし、三菱の蒸気船団で兵員と弾薬を薩摩軍の背後である八代へピストン輸送したのである。",
         "電信と蒸気船、そして中央銀行の信用力を束ねた近代国家の前に、一地方の武士団はあまりにも無力だった。"
       ],
-      "visual": "photo",
+      "visual": "document",
       "value": "",
       "evidence": "",
       "say": [
@@ -581,10 +555,8 @@
       "sounds": [],
       "posts": [],
       "voice_roles": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:Steam-Locomotive-on-the-coast-in-Yokohama-1874-Utagawa-Hiroshige-III.png",
-      "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:Steam-Locomotive-on-the-coast-in-Yokohama-1874-Utagawa-Hiroshige-III.png"
-      ]
+      "image_url": null,
+      "image_urls": []
     },
     {
       "label": "第四章",
@@ -636,7 +608,7 @@
         "険しい山岳地帯400キロを14日間かけて踏破した西郷たちは、9月1日、ついに桜島を望む鹿児島の城山へ辿り着いた。",
         "残された仲間はわずか370名、それを取り囲む政府軍は4万人を超えていた。"
       ],
-      "visual": "photo",
+      "visual": "document",
       "value": "",
       "evidence": "",
       "say": [
@@ -652,10 +624,8 @@
       "sounds": [],
       "posts": [],
       "voice_roles": [],
-      "image_url": "https://commons.wikimedia.org/wiki/File:1974_Japan_Sakurajima.jpg",
-      "image_urls": [
-        "https://commons.wikimedia.org/wiki/File:1974_Japan_Sakurajima.jpg"
-      ]
+      "image_url": null,
+      "image_urls": []
     },
     {
       "label": "第五章",
